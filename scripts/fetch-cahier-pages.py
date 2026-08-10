@@ -13,7 +13,23 @@ path via the metadata API, then pulls each leaf through BookReaderImages.php
 
 Coverage: archive.org has 72 of ~300 cahier volumes (CAHIER_IDS below). For a
 cahier not listed, pass --id with a Gallica/other source handled separately,
-or find the BnF Gallica ark (fuller Cahiers coverage) — TODO: gallica fetcher.
+or find the BnF Gallica ark (fuller Cahiers coverage).
+
+Gallica fetcher: INVESTIGATED 2026-08-10, NOT BUILT — gallica.bnf.fr blocks
+scripted HTTP clients at the TLS/connection level (curl and Playwright's
+Chromium both got the TCP connection reset right after the TLS handshake,
+before any HTTP response — DNS and cert are fine, so this isn't an outage).
+Confirmed with Wilson it's Chrome-specific: his own regular Chrome also gets
+blocked, but Safari reaches gallica.bnf.fr fine. No safe automation path was
+found in that session — driving Wilson's real Safari via AppleScript's
+`document 1` is unreliable (it grabbed his actual frontmost tab, e.g. Gmail,
+instead of the newly-opened one) and risks touching unrelated tabs, so that
+approach was abandoned rather than hardened. If revisited: either (a) have
+Wilson manually grab real ark IDs + leaf ranges from Gallica and hand them
+over so this script's IIIF-fetch logic can be written/tested against real
+data without ever automating his live browser, or (b) find a way to isolate
+a dedicated Safari window/profile with rock-solid tab targeting before
+trying AppleScript-driven fetching again.
 
 Run:
   python3.11 scripts/fetch-cahier-pages.py --cahier s01-c01 --leaves 50-65
