@@ -2,9 +2,8 @@
 
 ## Flag counts
 
-- **COM_PLACEHOLDER**: 34
+- **COM_MISSING**: 267
 - **LOW_PROSE_EN**: 17
-- **COM_MISSING**: 16
 - **EMPTY_EN**: 9
 - **NO_EN**: 6
 - **AUTHOR_MISMATCH**: 4
@@ -19,59 +18,57 @@
 
 ## COM_MISSING
 
-- s09-c03--the-socialist-party-and-the-trade-unions: Le parti socialiste et les syndicats  *etienne-buisson*
-- s09-c14--jean-christophe-in-paris-i-the-fair-on-the-square-2: Jean-Christophe in Paris. I. The Fair on the Square. 2  *romain-rolland*
-- s11-c06--le-mystere-de-la-charite-de-jeanne-d-arc: Le mystère de la charité de Jeanne d'Arc  *charles-peguy*
-- s11-c13--the-milliets-i-up-to-the-threshold-of-exile: Les Milliet. I — Jusqu'au seuil de l'exil  *paul-milliet*
-- s11-c14--the-milliets-ii-farewells: Les Milliet. II — Adieux  *paul-milliet*
-- s12-c03--my-first-testament: Mon premier testament  *julien-benda*
-- s12-c10--les-milliet: Les Milliet (VII — Adrien de Tucé, Cinq ans au Mexique)  *paul-milliet*
-- s12-c10--oeuvres-choisies-postface: Œuvres choisies (postface)  *charles-peguy*
-- s13-c02--a-new-theologian-m-fernand-laudet: Un nouveau théologien, M. Fernand Laudet  *charles-peguy*
-- s13-c07--the-milliets-x-the-commune-and-the-second-siege-of-paris: Les Milliet. X — La Commune et le second siège de Paris  *paul-milliet*
-- s13-c12--le-mystere-des-saints-innocents: Le mystère des saints Innocents  *charles-peguy*
-- s14-c08--les-chants-de-l-ame-reveillee: Les chants de l'âme réveillée  *rene-salome*
-- s14-c11--mes-cahiers-rouges: Mes cahiers rouges. IX — Lettres et témoignages  *maxime-vuillaume*
-- s15-c03--la-loi-militaire: La loi militaire  *joseph-reinach*
-- s15-c06--l-exode: L'Exode  *georges-delahache*
-- s15-c10--nous: Nous  *francois-porche*
-
-## COM_PLACEHOLDER
-
+- s01-c01--lettre-du-provincial: Lettre du Provincial  *charles-peguy*
+- s01-c01--reponse-au-provincial: Réponse au Provincial  *charles-peguy*
+- s01-c01--le-triomphe-de-la-republique: le "triomphe de la République"  *charles-peguy*
+- s01-c01--l-affaire-liebknecht: L'affaire Liebknecht  *charles-peguy*
 - s01-c02--du-second-provincial-reponse-provisoire-la-preparation-du-congres-socialiste-national: Du second Provincial. Réponse provisoire. La préparation du congrès socialiste national  *charles-peguy*
 - s01-c03--pour-ou-contre-le-socialisme-la-preparation-du-congres-socialiste-national: Pour ou contre le socialisme. La préparation du congrès socialiste national  *charles-peguy*
+- s01-c04--de-la-grippe: De la grippe  *charles-peguy*
 - s01-c05--la-consultation-internationale-ouverte-a-la-petite-republique-sur-l-affaire-dreyfus-et-le-cas-millerand: La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand  *charles-peguy*
 - s01-c06--de-la-grippe: De la grippe  *charles-peguy*
 - s01-c06--la-meme-consultation-internationale: La même consultation internationale  *charles-peguy*
+- s01-c07--annonce-au-provincial-toujours-de-la-grippe: Annonce au Provincial, Toujours de la grippe  *charles-peguy*
+- s01-c07--la-lumiere: La lumière  *jerome-et-jean-tharaud*
+- s01-c08--premiere-annonce-deuxieme-annonce-la-meme-consultation-internationale: Première annonce, deuxième annonce. La même Consultation internationale  *charles-peguy*
+- s01-c08--la-lumiere: La lumière  *jerome-et-jean-tharaud*
+- s01-c09--entre-deux-trains: Entre deux trains  *charles-peguy*
+- s01-c09--le-socialisme-et-les-intellectuels: Le Socialisme et les intellectuels  *paul-lafargue*
+- s01-c10--communications-les-petits-teigneux: Communications. Les Petits Teigneux  *charles-peguy*
+- s01-c10--socialisme-et-collectivisme: Socialisme et collectivisme  *emile-vandervelde*
+- s01-c11--reponse-breve-a-jaures: Réponse brève à Jaurès  *charles-peguy*
+- s01-c11--le-socialisme-et-les-intellectuels: Le Socialisme et les intellectuels  *charles-peguy*
+- s01-c12--deuxieme-serie-au-provincial: Deuxième série au Provincial  *charles-peguy*
+- s01-c12--administration: Administration  *charles-peguy*
+- s01-c12--nouvelles-communications: Nouvelles communications  *charles-peguy*
+- s02-c01--ajournement: Ajournement  *charles-peguy*
+- s02-c01--nouvelles-communications: Nouvelles communications  *charles-peguy*
+- s02-c01--nos-annonces: nos annonces  *charles-peguy*
+- s02-c02--vers-l-action: Vers l'action  *rene-salome*
+- s02-c03--pour-ma-maison: Pour ma maison  *charles-peguy*
+- s02-c03--administration: Administration  *charles-peguy*
+- s02-c03--le-theatre-social: Le théâtre social  *jean-jaures*
+- s02-c04--les-intellectuels-devant-le-socialisme: Les Intellectuels devant le socialisme  *hubert-lagardelle*
+- s02-c04--l-amnistie-et-les-socialistes: L'amnistie et les socialistes  *hubert-lagardelle*
+- s02-c05--pour-moi: Pour moi  *charles-peguy*
+- s02-c05--contribution-aux-preuves: Contribution aux Preuves  *charles-peguy*
+- s02-c05--courrier-de-chine: Courrier de Chine  *lionel-landry*
+- s02-c06--danton-trois-actes: Danton, trois actes  *romain-rolland*
+- s02-c07--administration: Administration  *charles-peguy*
+- s02-c07--casse-cou: Casse-cou  *charles-peguy*
+- s02-c07--librairie-des-cahiers: librairie des cahiers  *charles-peguy*
+- s02-c07--pour-et-contre-diderot: Pour et contre Diderot  *charles-peguy*
+- s02-c08--bacchus-trois-actes: Bacchus, trois actes  *lionel-landry*
+- s02-c09--proces-verbaux: Procès-verbaux  *charles-peguy*
+- s02-c09--intellectuels-et-socialisme: Intellectuels et socialisme  *paul-mantoux-charles-guieysse*
+- s02-c09--quatre-jours-a-montceau: Quatre jours à Montceau  *andre-bourgeois*
 - s02-c10--cahier-d-annonces: Cahier d'annonces  *charles-peguy*
-- s02-c15--memoires-et-dossiers-pour-les-libertes-du-personnel-enseignant-en-france: Mémoires et dossiers pour les libertés du personnel enseignant en France  *charles-peguy*
-- s02-c16--congres-socialiste-international-paris-1900: Congrès socialiste international Paris 1900  *charles-peguy*
-- s04-c17--affaire-dreyfus-debats-parlementaires: Affaire Dreyfus. Débats parlementaires  *charles-peguy*
-- s05-c11--le-monde-sans-dieu: Le monde sans Dieu  *mangasarian*
-- s05-c12--petites-garnisons: Petites garnisons  *charles-peguy*
-- s06-c06--juifs-russes: Juifs russes  *georges-delahache*
-- s12-c02--les-amis-des-cahiers: "Les amis des cahiers"  *paul-milliet*
-- s12-c04--vies-paralleles: Vies parallèles  *paul-milliet*
-- s12-c06--les-milliet-v-jours-heureux: Les Milliet. V. Jours heureux  *paul-milliet*
-- s12-c07--tolstoi-vivant: Tolstoi vivant  *andre-suares*
-- s12-c08--mes-maitres-et-mes-amis: Mes maîtres et mes amis  *paul-milliet*
-- s12-c09--l-ordination: L'ordination  *julien-benda*
-- s13-c01--voyage-d-etudes-en-italie: Voyage d'études en Italie  *paul-milliet*
-- s13-c03--la-guerre-de-france: La guerre de France  *paul-milliet*
-- s13-c04--le-porche-du-mystere-de-la-deuxieme-vertu: Le porche du mystère de la deuxième vertu  *charles-peguy*
-- s13-c06--jean-christophe-le-buisson-ardent-2: Jean-Christophe. Le buisson ardent. 2  *romain-rolland*
-- s13-c08--dostoievski: Dostoïevski  *andre-suares*
-- s13-c09--un-cas-de-conscience: Un cas de conscience  *paul-milliet*
-- s13-c10--l-ami-desabuse: L'ami désabusé  *joseph-melon*
-- s13-c11--deux-drames: Mes cahiers rouges. VIII. Deux drames  *maxime-vuillaume*
-- s14-c02--jean-christophe-la-nouvelle-journee-1: Jean-Christophe. La nouvelle journée. 1  *romain-rolland*
-- s14-c05--la-tapisserie-de-sainte-genevieve-et-de-jeanne-d-arc: La tapisserie de sainte Geneviève et de Jeanne d'Arc  *charles-peguy*
-- s15-c02--une-philosophie-pathetique: Une philosophie pathétique  *julien-benda*
-- s15-c04--eve: Eve  *charles-peguy*
-- s15-c05--francois-villon: François Villon  *andre-suares*
-- s15-c07--notre-pays: Notre pays  *rene-salome*
-- s15-c08--note-sur-m-bergson-et-la-philosophie-bergsonienne: Note sur M. Bergson et la philosophie bergsonienne  *charles-peguy*
-- s15-c09--mes-cahiers-rouges-x-proscrits: Mes cahiers rouges. X. Proscrits  *maxime-vuillaume*
+- s02-c11--compte-rendu-de-mandat: Compte rendu de mandat  *charles-peguy*
+- s02-c12--jean-coste-ou-l-instituteur-de-village: Jean Coste ou l'instituteur de village  *antonin-lavergne*
+- s02-c13--librairie-des-cahiers: Librairie des cahiers  *charles-peguy*
+- s02-c13--quelques-mots-sur-proudhon: Quelques mots sur Proudhon  *georges-sorel*
+- s02-c14--expulsion-de-nicolas-paouli: Expulsion de Nicolas Paouli  *charles-peguy*
+- ... and 217 more
 
 ## EMPTY_EN
 

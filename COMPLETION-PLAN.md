@@ -64,10 +64,23 @@ noise into EN. A+B before C.
       **DONE 2026-07-16**: 18,209 words. Caught and fixed a real
       batch-boundary gap (17 pages, incl. the start of the "Les amis
       des cahiers" bulletin itself, nearly dropped between two agents).
-- [ ] `s11-c09` Vuillaume — **Wilson supplies content-filter splices**
-      (manual transcription of blocked pages); splice + finalize.
-      **BLOCKED on Wilson — he expects to have the splice text ready
-      the week of 2026-07-20.**
+- [ ] **Filter-blocked pieces — BRACKETED, addressed together at the end
+      of the corpus** (Wilson's call, 2026-08-10). Do not keep
+      re-attempting these piecemeal each round. Full roster + scouted
+      leaf ranges + already-saved partials in
+      `audit-screens/filter-blocked-pieces.md`. As of 2026-08-10: `s11-c09`
+      Vuillaume (still needs Wilson's splice text — expected week of
+      2026-07-20, now overdue), `s07-c05` courrier-de-russie, `s04-c01`
+      crainquebille, `s04-c05` textes-et-commentaires-emile-zola, `s09-c01`
+      situation-parti-intellectuel (best-positioned — 18,830w of 3 parts
+      already clean, only the tail ~65 leaves blocked). Confirmed
+      model-independent 2026-08-10: all 4 non-Vuillaume pieces were
+      re-attempted under Opus after failing under Sonnet and blocked
+      again in the same place — this is a content property, not a
+      model-tier weakness. (`s04-c18` affaire-dreyfus was ALSO on this
+      list from an earlier round and turned out non-deterministic — it
+      went through clean this round. Worth one more retry per piece at
+      the closing pass before assuming permanently blocked.)
 - [x] Salvage the two `.com` migration gaps (s03-c04, s14-c02) — split
       existing EN into piece files; no retranslation.
       **DONE 2026-07-16**: s03-c04 études-socialistes — ported the
@@ -87,6 +100,15 @@ noise into EN. A+B before C.
 - [ ] Finish the re-OCR bucket program: **62 old-Gallica targets** on
       `audit-corpus-noise.py` ledger, worst-first (existing
       `reocr-*.workflow.js` harnesses; rounds 17–22 pattern).
+      **Round 23 (2026-08-10, Sonnet + Opus): 2 of 6 Group A (archive.org-
+      scan-available) targets DONE** — `s04-c18` affaire-dreyfus
+      (21,448→17,797w) and `s04-c11` la-politique-clericale-et-le-
+      socialisme (15,595→10,850w; also fixed a real cataloging error
+      found in the transcription — the piece is Péguy's own signed
+      Avertissement, not an essay by Berth; author/isAvertissement
+      corrected). The other 4 Group A targets are now bracketed off as
+      filter-blocked (see the item above) — this round is what
+      established that they're model-independent.
 - [ ] **16 back-matter targets** — apply gate-1 decision (re-OCR the
       "Péguy wrote it" set; headnote standard for catalog matter).
 - [ ] Work the `audit-screens/verify-peguy-worklist.md` eyeball pass
