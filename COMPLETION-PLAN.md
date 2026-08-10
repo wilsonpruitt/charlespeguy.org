@@ -26,14 +26,17 @@ not the tracker.
 
 ## Decision gates (Wilson answers before the phase that needs them)
 
-1. **Back-matter EN policy** — annonces / librairie catalogs / indexes /
-   administration pieces (~16 targets, low-hundreds-of-k words). Full
-   translation, or a documented "presented in French with EN headnote"
-   standard? Recommendation: full EN for anything Péguy *wrote*
-   (Administration, Pour moi, etc.); headnote standard for pure catalog
-   matter (Librairie des cahiers, Petit index alphabétique, Inventaire).
-2. **Ève** — memory says Wilson has his own EN translation of Ève ready.
-   Ingest that (preferred), or run the verse pipeline on it?
+1. ~~**Back-matter EN policy**~~ — **DECIDED 2026-08-10: split standard.**
+   Full EN for anything Péguy *wrote* (Administration, Pour moi, his own
+   annonces); French-with-EN-headnote for pure catalog matter (Librairie
+   des cahiers, Petit index alphabétique, Inventaire). Headnoted pieces
+   count as COMPLETE, not as gaps. Exact standard in
+   `TRANSLATION-CONVENTIONS.md` §8.
+2. ~~**Ève**~~ — **DECIDED 2026-08-10: ingest Wilson's own translation.**
+   No machine verse translation, and therefore no verse-conventions file
+   is frozen. C2 = alignment + ingestion + Wilson's review. See
+   `TRANSLATION-CONVENTIONS.md` §9. ⏳ Wilson still needs to hand over
+   the file.
 3. **Model + go for the EN volume run** — hard stop #6. Estimated burn
    once-through, incl. chunking overhead: Péguy slice ≈ 1.6M in / 1.4M out
    (Opus per feedback_opus-for-authored-prose); other-author slice ≈
@@ -97,12 +100,14 @@ noise into EN. A+B before C.
 Wave structure, mirroring the old prose waves. Freeze the translation
 prompt before wave 1; carry `translationDate` + provenance frontmatter.
 
-- [ ] **C0 — conventions:** freeze prose-translation prompt in-repo
-      (register, names, "race"=lineage note, italics, page markers).
-      If gate 2 = translate Ève here, run the verse-convention pilot
-      first (calibrate against Wilson's Ève excerpts; freeze verse
-      conventions file) — this pilot is Fable/Opus-shaped, do it while
-      available.
+- [x] **C0 — conventions: DONE 2026-08-10 (Opus).** Frozen in
+      `TRANSLATION-CONVENTIONS.md` — register/fidelity rules, names and
+      the "race"=lineage false friend, the mechanical table (calibrated
+      against actual corpus majorities, not invented), frontmatter
+      contract, extension rules per audit category, serial glossaries,
+      both gate decisions, and a §10 normalization backlog of pre-C0
+      defects found while calibrating. No verse pilot — gate 2 removed
+      the need for one.
 - [ ] **C1 — Péguy prose gap (41 pieces / ~825k w) — Opus.** Waves of
       ~10 pieces, biggest first (Waldeck-Rousseau 83k, Congrès de
       Dresde 58k, Texte sans commentaires 42k, Petites garnisons 42k…).
@@ -124,6 +129,13 @@ prompt before wave 1; carry `translationDate` + provenance frontmatter.
 - [ ] Spot-QA sample per wave (1 piece per wave, rendered-page read).
 - [ ] Fix the 4 AUTHOR_MISMATCH flags via an exemption list (known
       false positives — title mentions ≠ author).
+- [ ] **Work the pre-C0 normalization backlog** —
+      `TRANSLATION-CONVENTIONS.md` §10: unrendered `[^n]` footnotes (11
+      files, real reader-facing data loss — do this one first),
+      `notebook[cahier]` gloss artifacts, duplicate H2s, `titleEn`
+      backfill (0/267 populated), `translationDate` backfill (45/261),
+      and a register sample of the pre-C0 "full" translations — "full"
+      currently means long enough, not good.
 
 ## Phase E — Data integrity + definition of done (Haiku/Sonnet)
 
