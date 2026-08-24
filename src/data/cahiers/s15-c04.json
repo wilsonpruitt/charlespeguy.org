@@ -10,7 +10,8 @@
       "slug": "eve",
       "titleFr": "Eve",
       "author": "charles-peguy",
-      "isAvertissement": false
+      "isAvertissement": false,
+      "titleEn": "Eve"
     }
   ],
   "partOfWorks": [],

@@ -87,14 +87,14 @@ s04-c07,villon-tolstoi-tharaud-gillet-cahier-de-noel,"Villon, Tolstoi, Tharaud, 
 s04-c08,monsieur-matou,Monsieur Matou,rene-salome,1552,0.95,288,0.95,COM_MISSING
 s04-c09,almanach-des-cahiers-pour-l-an-1903,Almanach des cahiers pour l'an 1903,charles-peguy,1164,0.93,65,0.81,COM_MISSING
 s04-c10,vie-des-hommes-illustres-beethoven,"Vie des hommes illustres, Beethoven",romain-rolland,241,0.76,30,0.75,COM_MISSING
-s04-c11,la-politique-clericale-et-le-socialisme,La politique cléricale et le socialisme,edouard-berth,1415,0.96,24,0.71,COM_MISSING
+s04-c11,la-politique-clericale-et-le-socialisme,La politique cléricale et le socialisme,charles-peguy,94,0.98,24,0.71,COM_MISSING
 s04-c12,introduction-a-la-metaphysique,Introduction à la métaphysique,henri-bergson,1953,0.96,26,0.74,COM_MISSING
 s04-c13,impressions-sur-java,Impressions sur Java,felicien-challaye,1803,0.96,33,0.66,COM_MISSING
 s04-c14,le-temps-viendra-trois-actes,"Le temps viendra, trois actes",romain-rolland,2118,0.90,922,0.48,COM_MISSING|LOW_PROSE_EN
 s04-c15,la-chanson-du-roi-dagobert,La chanson du roi Dagobert,pierre-baudouin,573,0.78,537,0.60,COM_MISSING
 s04-c16,les-vaincus-joseph-d-arimathee,Les Vaincus. Joseph d'Arimathée,gabriel-trarieux,1584,0.92,454,0.46,COM_MISSING|LOW_PROSE_EN
 s04-c17,affaire-dreyfus-debats-parlementaires,Affaire Dreyfus. Débats parlementaires,charles-peguy,5545,0.93,1592,0.83,COM_MISSING
-s04-c18,affaire-dreyfus-cahiers-de-la-quinzaine,Affaire Dreyfus. Cahiers de la Quinzaine,charles-peguy,1744,0.95,28,0.82,COM_MISSING
+s04-c18,affaire-dreyfus-cahiers-de-la-quinzaine,Affaire Dreyfus. Cahiers de la Quinzaine,charles-peguy,200,0.89,28,0.82,COM_MISSING
 s04-c19,le-rhin-allemand,Le Rhin allemand,gaston-raphael,1756,0.93,53,0.75,COM_MISSING
 s04-c20,affaire-dreyfus-reprise-politique-parlementaire,Affaire Dreyfus. Reprise politique parlementaire,charles-peguy,3058,0.95,27,0.79,COM_MISSING
 s04-c21,edgar-quinet,Edgar Quinet,henry-michel,1935,0.95,32,0.86,COM_MISSING
@@ -259,7 +259,7 @@ s14-c11,mes-cahiers-rouges,Mes cahiers rouges. IX — Lettres et témoignages,ma
 s15-c01,ecoute-israel,Ecoute Israël,edmond-fleg,1278,0.84,1281,0.83,COM_MISSING
 s15-c02,une-philosophie-pathetique,Une philosophie pathétique,julien-benda,2805,0.93,426,0.86,COM_MISSING
 s15-c03,la-loi-militaire,La loi militaire,joseph-reinach,1548,0.98,0,,COM_MISSING|NO_EN
-s15-c04,eve,Eve,charles-peguy,7535,0.99,1,0.33,COM_MISSING|LOW_PROSE_EN
+s15-c04,eve,Eve,charles-peguy,7535,0.99,7267,0.97,COM_MISSING
 s15-c05,francois-villon,François Villon,andre-suares,1511,0.95,201,0.57,COM_MISSING
 s15-c06,l-exode,L'Exode,georges-delahache,5016,0.91,334,0.88,COM_MISSING
 s15-c07,notre-pays,Notre pays,rene-salome,1452,0.94,1,0.33,COM_MISSING|LOW_PROSE_EN
