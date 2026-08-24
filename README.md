@@ -23,4 +23,6 @@ Astro 5 (static site generation), TypeScript, content collections for cahiers / 
 
 ## Status
 
-Initial scaffold 2026-05-24. Content migrated from `~/charlespeguy.com/` (older site, English-only, custom build script).
+**Live plan: `COMPLETION-PLAN.md` (v2, 2026-08-24); session entry point: `CLAUDE.md`.**
+
+Initial scaffold 2026-05-24. Content migrated from the old `charlespeguy.com` repo (now archived off-disk; see `CLAUDE.md`).
