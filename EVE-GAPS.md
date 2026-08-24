@@ -1,3 +1,30 @@
+> # ⚠️ DO NOT FILL THIS IN YET — the slot positions are wrong
+>
+> Verified by hand 2026-08-24, after Wilson queried Run 1:
+>
+> * **French quatrains 1–8 all have English (EN 1–8).** Run 1's slot, which
+>   claims FR 1 has no English, is an artefact. Your opening is intact.
+> * There are **no gaps at all through FR 84.** The first real gap is at
+>   **FR 85 or 86** (FR 84 ↔ EN 84, but FR 87 ↔ EN 86).
+> * The second real gap is **FR 143** (FR 142 ↔ EN 141, FR 143 has no English).
+>   Run 2 happened to be right.
+> * Spot-verified offsets further in: FR 240 ↔ EN 235, FR 1200 ↔ EN 1177,
+>   FR 1900 ↔ EN 1865 — i.e. all 35 gaps fall before FR 1900.
+>
+> **What is certain:** the count. 1,911 French quatrains − 1,876 English
+> = **35 missing**. That is arithmetic, not alignment.
+>
+> **What is not:** where they are. Three automatic methods were tried
+> (proper-noun alignment, cognate block-scan, litany-run sizes) and all
+> three disagree with what reading the text shows. The translation is
+> idiomatic rather than cognate-heavy, and the litany variants differ by a
+> single word, so machine alignment has nothing solid to grip.
+>
+> The run/slot positions below are therefore **unverified guesses** and at
+> least Run 1 is known wrong. Filling them in as they stand would put your
+> stanzas in the wrong places. The fix is a verified sweep — see the report
+> in the session, or ask for it.
+
 # Ève — worksheet for the 35 untranslated quatrains
 
 Generated 2026-08-24. **A fill-in form, not a report.**
