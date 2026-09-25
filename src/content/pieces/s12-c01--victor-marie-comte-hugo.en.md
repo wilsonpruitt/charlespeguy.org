@@ -609,7 +609,7 @@ The stars dotted the sky, deep and dark [sombre];
 The thin, clear crescent among these flowers of shadow [ombre]  
 Shone in the west, and Ruth wondered [se demandait],_
 
-_ Motionless, half opening his eyes under his veils.   
+_ Motionless, half opening her eyes under her veils.   
 What a god, what a reaper of eternal summer [été]  
 Had, in departing, negligently thrown [jeté]  
 This golden sickle into the field of stars [étoiles]._[^134]
@@ -704,7 +704,7 @@ Some half-famous, and filling all the innumerable crowd of obscure ones. But as 
 _A race rose there like a long chain._
 
 This carnal chain, this chain of race, Luke takes it, the doctor Luke, unlike Matthew, but it's the same chain. On the contrary, he takes it, that is to say in the opposite direction, Matthieu lowers it, Luke (re)raises it, but it's the same chain.
-Matthew lowers time, Luc raises it. But it's the same time. Matthew begins by laying down the _Book of the generation of Jesus Christ, son of David, son of Abraham_. He places himself in Abraham. Then he descends from cascade to cascade, from rank to rank, he deduces from father to son, from carnal generation to carnal generation. Luke, on the contrary, places himself in Jesus, and not only in Jesus, but in Jesus _beginning about when he was thirty years old_, and situating himself there, starting from there, going up from son to father, _who was, who was_, from carnal generation to carnal generation, from grade to grade it goes back to the first Adam, who fled God. What mysterious carnal filiation there is in the very first Adam, in the creation of the first Adam, in the carnal creation of the carnal Adam, what thus there is of carnality in the _Pater Noster_ itself, in the _Our_ **Father**, and that it is indeed a question of a real father, a father for good, all this mystery is already, marvelously collected, in this _who was_ coming continuously, without anything distinguishes, without anything separating it, in a continuous series, in a homogeneous series after these innumerable _who was_, without anything distinguishing it from them. without anything separating it, by this identical, homogeneous term coming in a continuous series after so many other terms, after so many same terms, after so many other same terms, by what in continuous crowning of the continuous series of all these others. Nothing distinguishes him, except that he is the last, that he is the supreme; that there is none after.
+Matthew lowers time, Luc raises it. But it's the same time. Matthew begins by laying down the _Book of the generation of Jesus Christ, son of David, son of Abraham_. He places himself in Abraham. Then he descends from cascade to cascade, from rank to rank, he deduces from father to son, from carnal generation to carnal generation. Luke, on the contrary, places himself in Jesus, and not only in Jesus, but in Jesus _beginning about when he was thirty years old_, and situating himself there, starting from there, going up from son to father, _who was, who was_, from carnal generation to carnal generation, from grade to grade it goes back to the first Adam, who was of God. What mysterious carnal filiation there is in the very first Adam, in the creation of the first Adam, in the carnal creation of the carnal Adam, what thus there is of carnality in the _Pater Noster_ itself, in the _Our_ **Father**, and that it is indeed a question of a real father, a father for good, all this mystery is already, marvelously collected, in this _who was_ coming continuously, without anything distinguishes, without anything separating it, in a continuous series, in a homogeneous series after these innumerable _who was_, without anything distinguishing it from them. without anything separating it, by this identical, homogeneous term coming in a continuous series after so many other terms, after so many same terms, after so many other same terms, by what in continuous crowning of the continuous series of all these others. Nothing distinguishes him, except that he is the last, that he is the supreme; that there is none after.
 
 Matthew's generation is as it were. Placed first in Abraham, it descends from grade to grade as if following the laws of gravity. Of a material heaviness, of a carnal heaviness. Naturally heavy. It is historic. It follows the thread of the event, the meaning of the event, the thread of the race. It follows the movement of history. It takes its time. The story took it well. It follows the passage of time. It is binary. Each name appears twice. Like son, like father._ Qui filius, idem pater. Qui genitus, idem genuit_. He proceeds, he dies. Luke recedes. Luke goes back. Luke regresses. It's like a judicial inquiry that he is pursuing. It is like an investigation, a justice operation, a recovery of justice. A request. It goes up; it continues like an inquisition, a search going up step by step. A requisition. Starting from Jesus, whom he has, he goes up the thread to the last term, to the first, to the first author, to the first father. It is a search, a request, an ascending requisition. It is a claim of paternity. Starting from Jesus, whom it holds, it goes back to the point of origin. It is in more of a hurry. It climbs. It (re)climbs from rank to rank, greeting the great, the known, passing by strangers, treating them all equally, princes and poor people, kings and shepherds, criminals and poor honest people, greeting the some, saluting the others, also with a single nod, with just one, with a simple who was, for there is a time. Going up this Jacob's ladder of a linear series;
 
@@ -789,7 +789,7 @@ The different terrains, the different layers, the different strata appear very c
 _The stars dotted the deep and dark sky [sombre];   
 The thin, clear crescent among these shade flowers [fleurs de l’ombre]   
 Shone in the west._
-_Immobile, half opening his eyes under his veils._
+_Immobile, half opening her eyes under her veils._
 
 In this sediment, in this fat silt and _Ruth wondered [Ruth se demandait_, at the end of the stanza, announcing the decisive strophe, the coronal strophe, isolating it, cutting it too, leaving it suspended, suspended over our heads like a block, like a square mountain, was itself its indispensable cornerstone, rectangular, quadrangular, its hewn stone, its stone which does not move. It had to be like that, and like that in the rhyme at the end of the stanza. It is the cornerstone. It's all up to her. So there had to be this other rhyme in _dait_.
 
@@ -798,7 +798,7 @@ It would be necessary to have in typography as in geology colors to mark the dif
 _All rested in Ur and in Jerimadeth; _
 The stars dotted the deep and dark sky [sombre];    
 The thin, clear crescent among these shade flowers [fleurs de l’ombre]    
-Shined in the west, **and Ruth wondered,** [Ruth se demandait
+Shone in the west, **and Ruth wondered,** [Ruth se demandait
 
 Motionless, half-opening its eyes under its veils.   
 _What a god_, **what a reaper of eternal summer**   
@@ -815,7 +815,7 @@ Should we finally go into the end of the work, into the last profession, into th
 _All rested in Ur and in Jerimadeth;   
 The stars dotted the deep and dark sky [sombre];    
 The thin, clear crescent among these shade flowers [fleurs de l’ombre]    
-Shined in the west, and Ruth wondered, [Ruth se demandait._
+Shone in the west, and Ruth wondered, [Ruth se demandait._
 
 And everything remains in the air.
 
