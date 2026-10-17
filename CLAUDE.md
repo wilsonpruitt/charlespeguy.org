@@ -25,4 +25,5 @@ those two files is outdated.
   (`audit-screens/filter-blocked-pieces.md`) — don't retry them per round.
 - Hard stops per `~/.claude/CLAUDE.md`: the EN run gates (G3), push to
   main (G5), prod deploy. The open gate list is in COMPLETION-PLAN.md §2.
-- 8 GB RAM: ≤5 vision agents; `/clear` between cahiers for OCR work.
+- Vision agents: the old ≤5 cap was the 8 GB Air's RAM; on the Pro size batches by token burn.
+  Still `/clear` between cahiers for OCR work (context, not RAM).
