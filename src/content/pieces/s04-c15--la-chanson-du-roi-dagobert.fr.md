@@ -5,121 +5,8 @@ lang: fr
 title: La chanson du roi Dagobert
 author: pierre-baudouin
 isAvertissement: false
-wordCount: 9308
+wordCount: 4245
 ---
-J'ai tué! Mon enfant a tué. Le crime est entré,
-par moi, dans le cœur de mon enfant!
-Comment l'a-t-on laissé approcher?
-— Le maréchal avait donné l'ordre de le laisser
-venir à toute heure.
-Debora se lève brusquement, et veut s'approcher de Clifford
-MRS. SIMPSON, la repoussant
-Allez-vous-en! Etes-vous sans pudeur?
-DEBORA, joignant les mains
-Oh! je vous en prie, je voulais, … je voudrais le
-Il est bien temps!
-Laissez-la.
-
-De la toile.
-Elle court dans la maison.
-Apportez-moi l'enfant.
-On apporte le petit David, qui a peur, se débat, et pleure.
-
-Ne pleure pas: ce n'est pas ta faute. — Docteur,
-je vous le recommande. Vous veillerez sur lui. Je
-veux, vous entendez. — Mon petit garçon!
-Regarde-moi... Tu t'es vengé. Je t'ai fait mourir.
-Pauvre martyr de nos ambitions et de nos haines,
-tu es venu ici souffrir et mourir.
-
-LES OFFICIERS, entre eux
-Je t'ai fait souffrir dans tous les petits enfants de
-ce peuple, que j'ai persécuté. Je voulais l'empêcher.
-Je n'en ai pas la force. Pardon, innocentes
-victimes! Nous sommes tous victimes. Il fallait être
-plus grand que nous pour résister. Je n'étais pasun
-héros. Debora est revenue, et panse la blessure de Clifford.
-Merci. Vous ne me haïssez donc plus? Debora fait signe …
-farouchement que si. Ne haïssez plus. Ceux qui font
-le mal sont assez malheureux.
-Que nous resterait-il, si nous n'avions plus la
-force de haïr nos oppresseurs?
-
-Imbécile! — Vous avez frappé celui qui vous protégeait.
-Elle a bien fait. Le plus coupable de tous, est celui
-qui fait le mal par faiblesse, sachant qu'il le fait, et
-en ayant le regret.
-Owen s'est agenouillé devant Clifford, et lui baise la main.
-Clifford lui donne une petite tape amicale sur la tête.
-: Il meurt. — On se presse autour de lui. — Debora se lève,
-regarde autour d'elle, avec une expression de folie désespérée, puis court vers la citerne, repoussant ceux qui sont
-sur son passage.
-DEBORA, avec désespoir
-Je ne peux plus... je ne peux plus haïr!
-Elle se jette dans la citerne.
-: « Criez et hurlez, vaisseaux de la mer! Elle sera
-détruite, Tyr, reine des villes, dont les marchands
-
-4 étaient des princes, dont les vendeurs étaient les
-maîtres éclatants de la terre! Criez et hurlez, …
-vaisseaux de la mer, car toute votre force sera
-GRAHAM arrive avec un groupe d'officiers, couverts de poussière
-et de sang. Il droit à Clifford mort, se découvre, le regarde,
-un instant très bref, se retourne vers les autres officiers, et
-montre les prisonniers.
-Sur un rang. On aligne les prisonniers, — à l'exception du à
-président. — Graham les compte, en désigne un par cinq. — Aux
-
-UN DES PRISONNIERS DÉSIGNÉS, se jette äterre,etlabaiss
-Ma terre! on ne me séparera pas de toi! “4
-Arrêtez ces femmes, ces enfants. Tous sont complices. Brûlez les fermes. Cette canaille partira
-demain sous escorte pour la côte. Ce peuple veut
-être exterminé. le sera. À
-On emmène la foule des prisonniers.
-« Tout finira bien. » (1)
-Et celui-là, qui est-il?
-
-Il refuse de se battre.
-GRAHAM, indiquant le groupe des condamnés
-Avec les autres!
-Il monte l'escalier de la maison, suivi de ses officiers. — On
-emporte le corps de Clifford. — Les prisonniers s'éloignent,
-chantant un psaume. — Owen se dirige à leur suite,
-poussé par deux soldats. — Il est calme et serein.
-« Le temps viendra, quand tous les hommes
-sauront la vérité, quand ils fondront les piques
-pour des faux, les sabres pour des herses, et quand
-le lion s'étendra près de l'agneau, — Le temps
-
-Fini d'imprimer deux mille mplaires de ce
-quatorzième cahier le jew mars 1903
-à l''Imprimerie de esnes
-
-Fini d'imprimer deux mille exemplaires de ce
-quatorzième cahier le jeudi 12 mars 1903
-à l'Imprimerie de Suresnes
-9, rue du Pont
-
-J'ai engagé plusieurs fois nos abonnés à compléter
-leurs collections autant qu'ils peuvent, c'est-à-dire
-autant-que les prix des cahiers qui leur manquent leur
-sont restés abordables. Je me permets d'insister en particulier pour qu'ils nous demandent les œuvres de Rolland qu'ils n'ont pas. La plupart de ces œuvres s'épuisent rapidement. À la date d'aujourd'hui mardi
-10 mars, il ne nous reste plus que
-
-73 — de Danton, sixième cahier de la
-
-279 du 14 Juillet, onzième cahier de la:
-
-355 — de Beethoven, dixième cahier de la
-
-Nous avons donné le bon à tirer après corrections
-pour deux mille exemplaires de ce quatorzième cahier
-le mardi 10 mars 1903.
-
-Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
-
-Les œuvres de Romain Rolland paraissent
-
 paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
 
@@ -863,3 +750,142 @@ LEAVE Lui dit à mon roi, 14100
 Le roi est mort: vive le roi! ta
 
 .
+
+Devint ainsi ntair
+Devint alors
+Lui dit roi
+— Aveugle le roi
+Je fais, défais la loi
+Imitant un aveugle
+Imitant un camelot, pui:
+Demandez le repass le rapetassi
+« sa la chanson du roi Dagobert
+Le bon roi Dagobert AS
+A tout venant disait mon cher; GORE
+Le grand saint Éloi 5500
+Lui dit ô mon roi, es
+Vous serrez les mains
+De tous ces vilains?
+— Ils votent, dit le roi, A
+Le bon roi Dagobert
+À tout venant dit: Bonjour, cher:
+Le grand saint Eloi #8
+Lui dit ô mon roi,
+Courez tant d'amis
+— Ami suis, dif le roi,
+Non de leur cœur, mais de leurs voix. Ru.
+
+Le bon roi Dagobert
+Devint ainsi parlementaire;
+ques Le grand saint Eloi,
+Lui dit Ô mon roi,.
+“5 — Je suis sourd, dit le roi;
+: 220 Il pleut sur ma profession d'foi.
+Le bon roi Dagobert
+Devint alors autoritaire;
+Le grand saint Éloi
+Lui dit à mon roi,
+— Aveugle, dit le roi,
+Je fais, défais, refais la loi.
+ù Imitant un aveugle:
+Ayez pitié d'un pauvre aveugle!
+5% Imitant un camelot, puis un ouvrier:
+« 8 Demandez le repasseur, le rapetasseur, le rafisla chanson du roi Dagobert
+toleur, le rapetisseur, le rapapilloteur, le raccommodeur, le rétameur de lois; avez-vous des ciseaux,
+des couteaux à repasser? voilà le repasseur, voilà
+le rémouleur. SAS
+Le bon roi Dagobert « TE
+Le grand saint Eloi SA
+Lui dit à mon roi, mo:
+Vous pouvez rouler
+— J'ai peur, lui dit le roi,
+D'étouffer dessous tous ces quais.
+Pour un temps Dagobert.
+Ici brisa la rime en ert; A
+Le grand saint Eloi ne:
+Lui dit Ô mon roi,
+Tant avons chanté +108
+— Ne pouvons, dit le roi, “0
+Battre tant longtemps que beffroi.
+
+Vient de paraitre
+De l'Académie Française
+Avec 7 compositions dont un portrait d'Émile Zola
+Gravées par FROMENT et PERRICHON
+Une plaquette petit quarto, tirage en noir et rouge,
+100 exemplaires sur vélin à la forme des papeteries du
+Marais, au prix net de 30 francs
+Il a été tiré en outre:
+12 collections d'épreuves d'artiste signées, sur chine, au
+prix net de 15 francs
+6 collections d'épreuves d'artiste signées, sur japon ancien,
+au prix net de É 20 francs
+Plus 25 épreuves d'artiste signées du portrait d'Émile Zola:
+5 sur japon ancien, au prix net de 10 francs
+20 sur chine, au prix net de 6 francs
+
+Vient de paraitre
+
+Gravées par ERNEST FLORIAN
+
+Grand et petit quarto, imprimé en quatre couleurs par
+
+l'Imprimerie Nationale, tirage limité à 400 exemplaires
+Un exemplaire — numéro 1 — sur whatman, contenant
+4 tous les dessins originaux, plus une double collection
+d'épreuves d'artiste, sur japon mince et sur chine;
+Un exemplaire — numéro 2 — sur whatman, contenant
+4 une double collection d'épreuves d'artiste, sur japon
+mince et sur chine;
+
+20 exemplaires — numéros 3 à 22 — sur japon ancien ou
+sur grand vélin, contenant une collection d'épreuves
+d'artiste sur chine, au prix net de 350 francs
+
+10 exemplaires — numéros 23 à 32 — sur chine, au prix
+4 net de 175 francs
+; 368 exemplaires — numéros 33 à 400 — sur vélin à la forme
+1 des papeteries du Marais, filigrané KTHMA AEI, au
+4 prix de 50 franes
+IL a été tiré en outre:
+20 collections d'épreuves monochromes et polychromes, sur » Chine, de toutes les gravures, au prix net de 100 francs
+
+De l'Académie Française
+Une plaquette petit quarto
+exemplaires sur vélin à la forme des papeteries du
+Marais, au prix net de 30 francs
+Il a été tiré en outre:
+10 collections d'épreuves d'artiste signées, sur chine, au
+prix net de; 15 francs
+5 collections d'épreuves d'artiste signées, sur japon ancien,
+au prix net de 20 francs
+Plus 12 épreuves d'artiste signées du portrait de Pierre
+Laflitte, sur chine, au prix net de; 6 francs à
+
+De l'Académie Française
+De l'Académie Française
+
+ni d'imprimer deux mille exemplaires de ce PER
+zième cahier le jeudi 26 mars 1903 ERA
+
+à l'Imprimerie de Suresnes ne
+À eee 9, rue du Pont L]; FOSSES
+
+L'affaire Crainquebille, d'Anatole France, a été
+1 publiée pour la première fois en entier dans les éditions
+d'art de M. Édouard Pelletan: elle a été publiée pour
+
+la deuxième et pour la dernière fois en entier, — sous
+sa forme de conte, — dans les Cahiers de la Quinzaine,
+à où elle fait le premier cahier de la quatrième série.
+Ce cahier, marqué un franc, a été retiré du commerce et réservé par les cahiers pour le service de leur,
+abonnement. Il faut donc, pour avoir un texte entier
+de affaire Crainquebille, s'abonner à la quatrième
+série des cahiers. — S'adresser à M. André Bourgeois,
+: administrateur des cahiers, 8, rue de la Sorbonne, rezde-chaussée, Paris, cinquième arrondissement.
+: Nous avons donné le bon à tirer après corrections
+
+pour deux mille exemplaires de ce quinzième cahier
+le mardi 24 mars 1903.
+
+À DePnMntE DE Suueswes (E. Paxex, administrateur), 9, rue du Pont. — 7312

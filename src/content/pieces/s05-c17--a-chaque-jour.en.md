@@ -5,9 +5,8 @@ lang: en
 title: A chaque jour
 author: francois-porche
 isAvertissement: false
-wordCount: 4034
+wordCount: 5365
 ---
-
 ## Childhood
 
 When the city, at Christmas, kneels around
@@ -127,7 +126,7 @@ Images, on the ceiling, of poplars, of vines
 And meadows flooded by April, to the lines
 Of the hillsides, where always an old windmill,
 Armless, its roof leaning over the horizon, listens
-To see if the miller's donkey is still climbing the road.
+To see if the miller's donkey still climbs the road.
 
 Province, in this cold night, whose ray
 Of dawn will tomorrow awaken the landscape,
@@ -492,6 +491,181 @@ And it is the hour when one knocks at the doors of inns.
 
 ---
 
+## Dawn of July
+
+*to Jérôme and Jean Tharaud*
+
+Above the rooftops, a milky glow
+Appears and, refracted in the bronze basin,
+Glazes the nymphs with blue, slides a flash
+Along a thread of water that murmurs. Nothing in the air,
+The night's miasmas dispersed, weighs.
+The city on the breast of dawn grows calm,
+Barely breathes and takes on a childlike brow.
+One would say, though in summer, that a sudden April
+Silvers the quays where the river laps.
+A dome gleams, burnished with new light.
+In the squares it is, as in the fields, an awakening
+Of birds, an expectation, in the treetops, of the sun.
+
+Mists velvet the lawns, the bark,
+Brown and wet, has a varnish-like strength,
+And cheerful, on a wineskin, a black faun dances!
+Morning! dew and breeze, shivers of hope!
+O lustral clarity that metamorphoses
+Cities, jaws of hell, into rosy virgins,
+And, streaming through the windows, enlarges
+With all the blue sky that opens the hovels,
+Morning, wash my brow, absolve it, leave upon it
+Only what is needed to live well, of weakness,
+True pity, humble, and indulgent love!
+Already, on the carts, heading
+In masses toward the market halls, the fresh vegetables
+Perfume the mists with rustic odors,
+And in the dawn, at the corner of a street, an oven
+Of a baker smokes for the bread of the day.
+
+---
+
+## In the Evening
+
+You please me, so shy and so awkward and so white,
+With your ringless hands, your fine neck that bends,
+Your hair swept up revealing your brow,
+And your childlike cheek with its firm, round contour.
+But I tremble, truly I tremble that my mouth,
+When we talk beneath the lampshade, in a low voice,
+Might take a fold, might say a word that startles you,
+A brand, sad echo of the shames of the past.
+
+And still more I fear those times of silence
+When my blood hums in my ears and wells up,
+When the city, far off, rumbles and heaves a dull groan,
+When, always, like an afflicted heart that leaps,
+Through the fog and the soot of the evening,
+A whistle rises and goes to die in the black sky...
+
+Yes, I am afraid, for I know, and my soul recoils,
+I know of what troubled thing, at twilight,
+Silences like these, elsewhere, were followed.
+I fear that an impure shadow, O virgin, might brush you,
+I fear that my very fear, grazing your shoulder,
+Might be, for the bright swarm of your ravished dreams,
+For all that dear happiness that makes you so rosy,
+The choking smoke in which the bees die.
+
+Listen, I would like, as I have changed my soul,
+To change my mask as well, change my eyes...
+
+---
+
+## Wanderers
+
+Pity for the poor desires dragging their leg
+From street to street, in this long June evening that blazes,
+Pity for these shamefaced ones, these solitaries, for
+All the prowlers who go brushing, sniffing at love.
+
+Dust floats very low, vapors tremble
+In spirals, the walls, the rows of trees seem
+To move in a russet haze, in the blood
+And the cries, one would say, of a battle ending...
+
+Sad brothers! no doubt, in some narrow,
+Stifling room, they paced, their eyes wild, their skin moist
+With fever. They were alone. But no, in every corner,
+They found old sorrows and, in the mirror,
+Their whole life with its wrinkles, face to face.
+Groping, down the dark stairway, they fled far
+From themselves. In the street one walks, one has the crowd,
+The lights, the shoulder bumps where one rolls
+Unknown, the cafes, the smell, on the sidewalks,
+Of spirits, the noises, the augers, the punches
+On the skull, of noises, boring, breaking the fixed
+Idea, and one walks, one walks, the head emptied.
+Then, in the street one believes in chances, one believes
+One can hook hope by dint of going straight
+Ahead, far. The street is gruff and rough...
+All the same, love passes there, one brushes it.
+
+---
+
+## Suburbs
+
+### I
+
+Tall new houses, vague open spaces,
+Hovels, further off, lying low in ambush.
+
+There, networks of rails gleam. How many wires
+Tangle their lines against the sky! Where do they go?
+Where does the sly twilight go upon the road?
+Like a thug it prowls, then stops, listens.
+Nothing on the road. In the distance the city muffles its cries
+In the fog where a gray dome dissolves.
+
+The evening leans over the edge of a crime... Oh! come home quickly
+From school. If you knew, poor little one!
+
+### II
+
+A day of biting wind in a sky bristling with suffering
+Harsh and dry, a day grayish in appearance,
+Ordinary, we were following the road that runs alongside
+The open spaces of a racecourse at the edge of the woods.
+How that day, since, has blossomed, how deeply it drives
+Its roots into my heart! I see again
+Your fine face pink with cold and your air
+Fragile in that bare winter landscape,
+Between the cracked meadows and the rusted fences
+Of villas where the stripped branches were cracking.
+Our very young love already had tears
+Of tenderness, a dull and doleful ardor of blood,
+A mysterious depth of fear, sudden
+Pallors, and its excessive joy was heavy.
+
+You walked on my arm, a refugee and weary,
+Then we entered a tavern to sit down.
+Men, in a corner of the room, in low voices
+Were arguing. How they stared at you! And the evening
+Was falling. The sharp frost scratched the blue panes,
+And the murderous vise of the frost, for miles
+Around, was tightening, crushing the long roads.
+Our love, like the tree, to the sorrows of the earth
+Was clinging, clutching its solitary trunk.
+We stayed without speaking, my hands searching for your hands.
+
+### III
+
+A Sunday of bright leaves, of white flowers,
+In the crowd of a suburban park, torn open
+By trains whistling on embankments among the branches.
+
+A face glimpsed of a boy has entered
+My soul, and, since then, flaxen blond, his cheek
+All pale, strangely spotted with fire,
+When I find again in me that poor child at play,
+How he disturbs me with his ardor at the game!
+
+Bareheaded, his supple body in its gray rags,
+In the path, at the edge of the pond, where the families
+Move their motley groups, he frolics,
+Throws bread on the water, and when he sees his prey,
+The swan, beautifully approaching, his heart beats
+For himself alone, his heart does not share his joy.
+
+The little faun of the suburbs, I cherish him,
+But everything in him, his fixed blue gaze, his real
+Ease in the crowd already, everything frightens me,
+And I hear such loud clamors in his cries.
+
+Clamors! that rises, one evening, from the depths of the streets,
+That advances in dark bands quickly swelling,
+That sings in the dust irresistible,
+And it is like another springtime far more terrible.
+
+---
+
 ## For Verlaine
 
 ### I --- Cour Saint-François
@@ -590,6 +764,33 @@ Make you miss the street of vagabonds?
 
 But you flee... in the wind your red scarf floats.
 Nothing more, but that reflection in the gray water that moves...
+
+---
+
+## Nuits
+
+### II
+
+A silent couple, they go, in summer, to sit
+In the shadowy corners of gardens and, a whole evening,
+Feel, from one to the other, through their bare hands,
+Their life flow. O deep springs, come
+From so far, from a dormant and hidden depth!
+
+A breath passes, takes their detached soul,
+Disperses it, and the scent of the lawns is she.
+Rested, softened, and that swallow's cry,
+The shrill cry of your little games, little girls,
+She! and those dust-motes of stars, she again!
+
+Around them, a murmur rolls, points of gold
+Glide between the dark trees, along the fences.
+But the calm vapor of moonlight that stretches
+Over the lawns isolates and protects their dream.
+Then, all falls silent, the lights die, they forget
+The city and the cares of living there that bind them.
+What do they know? Long they have in sadness,
+Side by side, long journeyed... When was that?
 
 ---
 

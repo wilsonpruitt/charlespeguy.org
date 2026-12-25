@@ -5,7 +5,7 @@ lang: fr
 title: Les Universités Populaires
 author: charles-guieysse
 isAvertissement: false
-wordCount: 11872
+wordCount: 11669
 ocrSource: "Archive.org vision OCR 2026-05-25 (Round 8). Volume s3cahiersdelaquinz01pg, leaves 0096–0153. Performed by 4 parallel general-purpose subagents reading the IIIF JPGs."
 translationNotes: "GAP in the source scan: pp.18–23 (~6 pages) are missing from the Archive.org scan — leaves 0103–0104 are partial / obstructed by a hand and binding signature, and body text jumps from p.17 (end of leaf 0102) to p.24 (leaf 0105). The existing EN translation (s03-c02--les-universites-populaires.en.md, ~12,652 words) was prepared from a different / earlier source and likely contains the missing pp.18–23 content — useful for any future back-fill of the FR side. Colophon at leaf 0155 (bon à tirer 17 octobre 1901, 3000 exemplaires); the cahier's printed range is leaves 81–155 (the migration's 81–150 was short). Cahier also includes a Péguy avertissement *Vraiment vrai*, which already lives at s03-c02--vraiment-vrai. Light OCR garble preserved per project rule (don't invent)."
 ---
@@ -476,3 +476,57 @@ et doit faire, sans réunir autour d'elle, étroitement, organiquement, les U. P
 Quant aux liens qui pourront et devront exister entre une U. P. et les autres institutions ouvrières de la même localité, il est prématuré d'en parler, car nous ne possédons que peu de données expérimentales; il ne nous suffit pas de savoir que plusieurs Bourses du Travail ont fondé des U. P., et qu'*une* Coopérative loge une
 
 Et sur quoi il importe avant tout d'insister aujourd'hui, c'est sur ceci que parce que l'U. P. est l'institution la plus récente et la plus faible aujourd'hui, il n'y a aucune raison cependant pour qu'elle se soumette aux autres institutions politiques et économiques. Elle a comme but essentiel de maintenir le principe de liberté au milieu des événements divers qui marquent la lutte de classe; et travaillant pour sa part à développer la conscience ouvrière, son besoin paraît être de rappeler que l'union de toutes les forces peut et doit se faire sans servitudes nouvelles, que l'ordre et la méthode peuvent et doivent s'établir sans créer de nouvelles hiérarchies sociales, et que si dans le grand mouvement d'émancipation de la classe ouvrière, celle-ci perd un seul instant le souci de la liberté, le mouvement n'aboutira pas.
+
+— Qu'il me soit donc permis de renouveler formellement
+à Jaurès l'assurance de mon ancienne amitié. Elle vaut
+ce qu'elle vaut. Elle n'est pas l'amitié d'un puissant
+…. de ce monde. Elle est rugueuse. Maïs elle est gardée;.
+… contre certaines amnésies. L'homme qui s'est littéralement épuisé le corps et la force dans la grande grève
+_de Carmaux, l'homme qui s'est épuisé dans l'affaire à
+reyfus mérite qu'on le combatte loyalement. Et tout
+… homme a droit qu'on le combatte loyalement. « +.
+… Je prends donc date et je m'inscris pour ceci: que
+j'attends pour dire tout ce que je crois avoir à dire sur
+et contre la politique de Jaurès, la tactique de Jaurès,
+faction de Jaurès, la philosophie de Jaurès, la théorie
+et la pratique de Jaurès, que la ruée odieuse des bar- À
+-bares et des ingrats, des muflles et des envieux, des
+ationalistes et des antisémites, et des militaristes, des
+brutes et des rageurs, des ennemis et des faux amis se
+soit un peu apaisée.
+Enlin je m'inscris pour ceci: J'admire plus que personne l''ardeur de M. Gohier. Je déclare qu'il a un
+talent presque unique. J'ajoute qu'il a très souvent
+
+À raison. Il peut redevenir un des soutiens de la Répue
+blique. Mais s'il se met sur le pied de nous mener dans”
+marche pas.
+Je ne veux pas engager les cahiers dansune aussi grave
+déclaration personnelle. Mais on admettra qu'ayant
+sauvegardé ici autant que j'ai toutes les libertés,
+et la parfaite liberté de tous nos collaborateurs, je
+sauvegarde aussi la mienne.
+Nous mettons ce cahier dans le commerce: nous le
+vendons un franc.
+Nous en fournissons huit cents exemplaires à. la
+Société des Universités populaires, qui les envoie aux
+sociétaires et aux universités.
+Pages libres, 8, rue de la Sorbonne, au rez-dechaussée, paraît tous les;samedis, généralement. sur
+2/% pages, souvent sur 32 Pages, quelquefois plus.
+Pages libres a des illustrations.
+Pages libres a un format double de celui des cahiers.
+Pages libres publie des numéros composés en‘unr tout
+complet: ainsi ses numéros sur la Grève de Montceau,
+4 contre la guerre de Chine, sur la Russie en révolte,
+avant le congrès de Lyon.
+Pages libres est administré par Édouard Dujardin,
+Demander un specimen à M. Georges Moreau, 8, rue
+de la Sorbonne.
+L'abonnement normal à Pages libres est de huit francs
+
+Je prie ceux de nos abonnés qui connaîtraïent à Paris
+des leçons de' sciences — mathématiques; physiques,
+chimiques — à donner dès la rentrée de novembre,
+de vouloir bien nrécrire pour me les indiquer.
+
+É Nous avons donné le bon à tirer après corrections
+pour trois mille exemplaires de ce deuxième cahier le

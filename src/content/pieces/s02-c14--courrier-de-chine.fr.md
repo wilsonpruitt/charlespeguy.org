@@ -5,7 +5,7 @@ lang: fr
 title: Courrier de Chine
 author: lionel-landry
 isAvertissement: false
-wordCount: 1639
+wordCount: 2046
 ocrSource: "Extracted 2026-05-25 from conflated ~/charlespeguy.com/raw/s02-c14-expulsion-de-nicolas-paouli.txt lines 2994–3279; identified by running headers 'Lionel Landry / COURRIER DE CHINE' and Tien-Tsin datelines."
 translationNotes: "OCR garble preserved (e.g. 'fé^Tier' → février, 'Landrj-' → Landry, page-number artifacts). The trailing editorial note (lines 281–286) is Péguy's notice that Landry's letters arrived in time and a full cahier on the expedition will follow in series III. The migration parser had dumped the entire cahier into s02-c14--expulsion-de-nicolas-paouli; this portion is reattributed here."
 ---
@@ -214,3 +214,96 @@ dans les Journaux que les corps expéditionnaires
 ami nous sera revenu, nous lui demanderons tout un
 cahier sur cette expédition. — Ce cahier passera dans
 la troisième série.
+
+L'École des Hautes Études Sociales annonce pour la
+deuxième année de ses cours plusieurs leçons qui
+intéressent les Universités populaires. Nous nous
+sommes assuré que nous publierons ces lecons dans la
+1roisième série de nos cahiers.
+
+Notre ami Lionel Landry nous a envoyé. deux
+nouveaux courriers. Nous en attendons un troisième.
+
+Vient de paraître chez Fasquelle, éditeur, en un a
+volume de la Bibliothèque Charpentier
+Pris dans nos bureaux ou franco
+Seul ou dans une commande inférieure
+Dans une commande égale ou supérieure
+à onze francs 3 francs Le
+
+du même auteur: “4
+Le Trésor des Humbles
+- Sagesse et Destinée
+pour paraître prochainement:
+le Mystère de la Justice
+
+cahier a été composé par des ouvriers syndiqués
+
+Nous tenons gratuitement à la disposition de nos
+Marcel et Pierre Baudouin: Jeanne d'Arc, drame en
+
+Jérôme et Jean Tharaud: la lumière
+Pierre Baudouin: Marcel, premier dialogue de la
+
+Envoyer un franc pour les frais d'envoi.
+
+Adresser à M. André Bourgeois, administrateur des
+cahiers, 16, rue de la Sorbonne, Paris, la correspondance d'administration et de librairie: abonnements et
+réabonnements, rectifications et changements d'adresse,
+cahiers manquants, mandats, indication de nouveaux
+abonnés. N'oublier pas d'indiquer dans la correspondance le numéro de l'abonnement, comme il est inscrit
+sur l'étiquette, avant le nom.
+
+Adresser à M. Charles Péguy, gérant des cahiers,
+rue de la Sorbonne, Paris, la correspondance de
+rédaction et d'institution. Toute correspondance d'administration adressée à M. Péguy peut entraîner pour
+la réponse un retard considérable.
+
+M. André Bourgeois, administrateur des cahiers,
+reçoit pour l'administration et pour la librairie tous.
+les jours de la semaine, le dimanche excepté, — de
+huit heures à onze heures et de une heure à sept heures.
+M. Charles Péguy, gérant des cahiers, reçoit pour
+la rédaction
+
+le jeudi soir de deux heures à cinq heures.
+
+Dernière heure: Puisqu'avec la complicité du parti
+socialiste officiellement organisé le gouvernement de la
+République attente aux libertés civiques du corps
+enseignant, il faut que les citoyens défendent eux-
+
+- mêmes leurs libertés. Nous commencerons la troisième
+série par des mémoires et dossiers pour la défense de
+ces libertés.
+Nous avons donné le bon à tirer après corrections
+pour deux mille exemplaires de ce quatorzième cahier
+Monsieur Gaston Stiegler, du
+MATIN, fait le tour du monde
+l'endroit.
+Monsieur Henri Turot, du
+JOURNAL, fait le tour du monde
+à l'envers.
+Qui des deux arrivera le plus
+Monsieur Gaston Stiegler est bien celui qui
+a fourni régulièrement des chroniques théä-
+trales à la Revue Socialiste.
+
+Le Matin est bien ce journal qui n'a commencé par faire semblant d'être honnête que
+pour vendre plus cher ses chantages, ramages,
+nationalismes et roucoulements.
+
+Monsieur Henri Turot est bien celui qui,
+
+sous le nom de citoyen Henri Turot, a combattu vivement pour la révolution sociale.
+
+Enfin le Journal est bien cette feuille que
+nos journalistes professionnels ont accoutumé de flétrir, la nommant la maison Letellier. L'argent du Journal est donc ent de
+réclames et d'annonces désormais célèbres.
+
+Depuis Philéas Fogg l'endroit pour un tour
+
+du monde consiste à marcher de l'ouest
+a l'est, et l'envers de l'est à l'ouest.
+
+rue de la Sorbonne, au second

@@ -1,14 +1,13 @@
-# Pieces audit — 267 (cahier, piece) entries
+# Pieces audit — 266 (cahier, piece) entries
 
 ## Flag counts
 
 - **COM_MISSING**: 266
 - **LOW_PROSE_EN**: 16
 - **EMPTY_EN**: 8
-- **NO_EN**: 7
+- **NO_EN**: 8
 - **AUTHOR_MISMATCH**: 4
 - **LOW_PROSE_FR**: 1
-- **ORPHAN_FILE**: 1
 
 
 ## AUTHOR_MISMATCH
@@ -108,6 +107,7 @@
 
 ## NO_EN
 
+- s05-c19--les-hobereaux: Les hobereaux  *jerome-et-jean-tharaud*
 - s12-c06--les-milliet-v-jours-heureux: Les Milliet. V. Jours heureux  *paul-milliet*
 - s12-c10--les-milliet: Les Milliet (VII — Adrien de Tucé, Cinq ans au Mexique)  *paul-milliet*
 - s12-c10--oeuvres-choisies-postface: Œuvres choisies (postface)  *charles-peguy*
@@ -115,7 +115,3 @@
 - s14-c11--mes-cahiers-rouges: Mes cahiers rouges. IX — Lettres et témoignages  *maxime-vuillaume*
 - s15-c03--la-loi-militaire: La loi militaire  *joseph-reinach*
 - s15-c10--nous: Nous  *francois-porche*
-
-## ORPHAN_FILE
-
-- s08-c02--l-abdication:   **

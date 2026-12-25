@@ -5,7 +5,7 @@ lang: fr
 title: Congrès de Lyon
 author: louise-levi
 isAvertissement: false
-wordCount: 13560
+wordCount: 13085
 ---
 AUGAGNEUR est élu président. Le Congrès lui adjoint
 Renou et Gérault-Richard comme assesseurs, Briand eomme
@@ -1405,3 +1405,74 @@ sur l'État, obligations du Crédit foncier ou valeurs garanties par l'Etat ou l
 ARTICLE 18. — Le minimum de la cotisation annuelle est
 fixé à 6 francs. Elle peut être payée en deux fois.
 La cotisation est due intégralement pour l'année de Vadmission..
+
+Les sociétaires peuvent s'exonérer définitivement de la
+cotisation en versant, en une fois, une somme de 200 francs.
+
+ARTICLE 19. — Au mois de décembre de chaque année, le -
+Comité d'administration arrête le budget des recettes et
+dépenses prévues pour l'année suivante.
+
+Le Comité présente au mois de janvier sôn compte de
+gestion pour l'année expirée.
+
+ARTICLE 20. — Le rapport du Trésorier sera vérifié par
+une commission de trois membres nommée en assemblée
+
+Assemblées généräles
+ARTICLE 21, — L'Assemblée générale des membres
+de PAssociation se réunit une fois par an et chaque fois
+qu'elle est convoquée par le Comité d'administration ou
+
+sur la demande de cinquante au moins de ses membres.
+
+Son ordre du jour est réglé par le Conseil d'administration.
+
+ARTICLE 22. — Les membres de l'Association peuvent
+voter par procuration sur les questions portées à l'ordre
+du jour. Le mandataire doit être sociétaire; il ne peut
+réunir plus de cinq voix, y compris la sienne.
+
+ARTICLE 23. — Le Comité peut convoquer, par lettres
+adressées quinze jours à l'avance aux sociétaires, une
+
+Sur demande motivée signée de cinquante sociétaires
+au moins, le Comité est tenu de convoquer, dans le
+délai maximum d'un mois, une Assemblée générale
+
+ARTICLE 24. — Toute revision des présents statuts ne
+peut être faite que par une Assemblée générale extraquatorzième cahier de la deuxième série
+ordinaire convoquée expressément à cet effet, soit sur
+l'initiative du Comité, soit sur demande signée de
+cinquante sociétaires au moins, et ne peut être votée
+qu'àla majorité des deux tiers des membres présents.
+ARTICLE 25. — Tout changement aux présents statuts
+devra être approuvé par l'autorité compétente.
+ARTICLE 26. — Toute question proposée par un ou
+plusieurs sociétaires, pour être portée à l'ordre du jour
+d'une Assemblée générale ordinaire, doit être envoyée
+au Comité au moins trois semaines avant la date de
+cette Assemblée. Les questions sont mises à la suite
+de l'ordre du jour du Comité.
+Arricze 27. — Les Assemblées générales ordinaires
+sont valables, quel que soit le nombre des membres présents, mais les Assemblées extraordinaires doivent
+comprendre au moins un nombre égal au quart des
+Démission et Radiation. — Dissolution
+doit être adressée au Secrétaire général qui la transmet au
+ARTICLE 29. — La radiation est prononcée pour motifs
+graves par le Comité d'administration, le membre intéressé
+ayant été préalablement appelé à fournir des explications,
+sauf recours à l'Assemblée générale; ou par l'Assemblée
+générale sur le rapport du Comité d'administration.
+- ARTICLE 30. — Tout ancien membre de l'Association qui,
+ayant été rayé pour quelque cause que ce soit, demandera
+sa réintégration, sera soumis aux mêmes formalités que le
+candidat qui se présente pour la première fois.
+ARriGLe 31. — La dissolution est prononcée par une
+ment à cet effet, et qui doit comprendre la moitié plus un
+des membres inscrits. Si cette proportion n'est pas atteinte,
+l'Assemblée est convoquée de nouveau à quinze jours au
+moins d'intervalle, et cette fois, elle peut valablement délibérer quel que soit le nombre des membres présents. Dans
+tous les cas, la dissolution ne peut être votée qu'à la majorité des deux tiers des membres présents.
+ARTICLE 32. — En cas de dissolution de l'Association,
+l'actif social est versé à des Sociétés d'instruction et d'éducation populaires, désignées par l'Assemblée générale.

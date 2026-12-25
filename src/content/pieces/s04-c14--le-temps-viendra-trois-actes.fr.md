@@ -5,7 +5,7 @@ lang: fr
 title: Le temps viendra, trois actes
 author: romain-rolland
 isAvertissement: false
-wordCount: 26469
+wordCount: 20230
 ---
 Nous demandons à nos abonnés de distribuer autant qu'ils pourront le faire utilement ces vient de
 
@@ -2659,3 +2659,116 @@ vient des hommes. Mais celui-ci vient de Dieu. Cet
 être sans raison ne fut que son instrument.
 Le docteur, Mrs. Simpson, et quelques autres, s'empressent
 autour de Clifford.,
+
+J'ai tué! Mon enfant a tué. Le crime est entré,
+par moi, dans le cœur de mon enfant!
+Comment l'a-t-on laissé approcher?
+— Le maréchal avait donné l'ordre de le laisser
+venir à toute heure.
+Debora se lève brusquement, et veut s'approcher de Clifford
+MRS. SIMPSON, la repoussant
+Allez-vous-en! Etes-vous sans pudeur?
+DEBORA, joignant les mains
+Oh! je vous en prie, je voulais, … je voudrais le
+Il est bien temps!
+Laissez-la.
+
+De la toile.
+Elle court dans la maison.
+Apportez-moi l'enfant.
+On apporte le petit David, qui a peur, se débat, et pleure.
+
+Ne pleure pas: ce n'est pas ta faute. — Docteur,
+je vous le recommande. Vous veillerez sur lui. Je
+veux, vous entendez. — Mon petit garçon!
+Regarde-moi... Tu t'es vengé. Je t'ai fait mourir.
+Pauvre martyr de nos ambitions et de nos haines,
+tu es venu ici souffrir et mourir.
+
+LES OFFICIERS, entre eux
+Je t'ai fait souffrir dans tous les petits enfants de
+ce peuple, que j'ai persécuté. Je voulais l'empêcher.
+Je n'en ai pas la force. Pardon, innocentes
+victimes! Nous sommes tous victimes. Il fallait être
+plus grand que nous pour résister. Je n'étais pasun
+héros. Debora est revenue, et panse la blessure de Clifford.
+Merci. Vous ne me haïssez donc plus? Debora fait signe …
+farouchement que si. Ne haïssez plus. Ceux qui font
+le mal sont assez malheureux.
+Que nous resterait-il, si nous n'avions plus la
+force de haïr nos oppresseurs?
+
+Imbécile! — Vous avez frappé celui qui vous protégeait.
+Elle a bien fait. Le plus coupable de tous, est celui
+qui fait le mal par faiblesse, sachant qu'il le fait, et
+en ayant le regret.
+Owen s'est agenouillé devant Clifford, et lui baise la main.
+Clifford lui donne une petite tape amicale sur la tête.
+: Il meurt. — On se presse autour de lui. — Debora se lève,
+regarde autour d'elle, avec une expression de folie désespérée, puis court vers la citerne, repoussant ceux qui sont
+sur son passage.
+DEBORA, avec désespoir
+Je ne peux plus... je ne peux plus haïr!
+Elle se jette dans la citerne.
+: « Criez et hurlez, vaisseaux de la mer! Elle sera
+détruite, Tyr, reine des villes, dont les marchands
+
+4 étaient des princes, dont les vendeurs étaient les
+maîtres éclatants de la terre! Criez et hurlez, …
+vaisseaux de la mer, car toute votre force sera
+GRAHAM arrive avec un groupe d'officiers, couverts de poussière
+et de sang. Il droit à Clifford mort, se découvre, le regarde,
+un instant très bref, se retourne vers les autres officiers, et
+montre les prisonniers.
+Sur un rang. On aligne les prisonniers, — à l'exception du à
+président. — Graham les compte, en désigne un par cinq. — Aux
+
+UN DES PRISONNIERS DÉSIGNÉS, se jette äterre,etlabaiss
+Ma terre! on ne me séparera pas de toi! “4
+Arrêtez ces femmes, ces enfants. Tous sont complices. Brûlez les fermes. Cette canaille partira
+demain sous escorte pour la côte. Ce peuple veut
+être exterminé. le sera. À
+On emmène la foule des prisonniers.
+« Tout finira bien. » (1)
+Et celui-là, qui est-il?
+
+Il refuse de se battre.
+GRAHAM, indiquant le groupe des condamnés
+Avec les autres!
+Il monte l'escalier de la maison, suivi de ses officiers. — On
+emporte le corps de Clifford. — Les prisonniers s'éloignent,
+chantant un psaume. — Owen se dirige à leur suite,
+poussé par deux soldats. — Il est calme et serein.
+« Le temps viendra, quand tous les hommes
+sauront la vérité, quand ils fondront les piques
+pour des faux, les sabres pour des herses, et quand
+le lion s'étendra près de l'agneau, — Le temps
+
+Fini d'imprimer deux mille mplaires de ce
+quatorzième cahier le jew mars 1903
+à l''Imprimerie de esnes
+
+Fini d'imprimer deux mille exemplaires de ce
+quatorzième cahier le jeudi 12 mars 1903
+à l'Imprimerie de Suresnes
+9, rue du Pont
+
+J'ai engagé plusieurs fois nos abonnés à compléter
+leurs collections autant qu'ils peuvent, c'est-à-dire
+autant-que les prix des cahiers qui leur manquent leur
+sont restés abordables. Je me permets d'insister en particulier pour qu'ils nous demandent les œuvres de Rolland qu'ils n'ont pas. La plupart de ces œuvres s'épuisent rapidement. À la date d'aujourd'hui mardi
+10 mars, il ne nous reste plus que
+
+73 — de Danton, sixième cahier de la
+
+279 du 14 Juillet, onzième cahier de la:
+
+355 — de Beethoven, dixième cahier de la
+
+Nous avons donné le bon à tirer après corrections
+pour deux mille exemplaires de ce quatorzième cahier
+le mardi 10 mars 1903.
+
+Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
+
+Les œuvres de Romain Rolland paraissent

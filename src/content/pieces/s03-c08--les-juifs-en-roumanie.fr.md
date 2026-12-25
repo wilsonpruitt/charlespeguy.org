@@ -5,7 +5,7 @@ lang: fr
 title: Les Juifs en Roumanie
 author: bernard-lazare
 isAvertissement: false
-wordCount: 32052
+wordCount: 28141
 ---
 Juan Jaurès. — Études Socialistes, un volume de
 2! 276 pages, édité par la Société d'Editions
@@ -3041,3 +3041,63 @@ le pays. La proportion de nos abonnés varie beaucoup
 par départements et régions. Ces variations sont.en
 partie déterminées, en partie fortuites, en partie commandées par la propagande et le travail de nos abonnés
 anciens. Nous n'avons aucun abonné dans les départements suivants: Aube, Haut-Rhin (territoire de Belfort),
+
+Vient de paraître à la Société Nouvelle delibrairieet
+d'édition, dans la Bibliothèque Socialiste, numéro
+36 à en vente à la librairie des cahiers:
+a Wiczram Morris. — Nouvelles de nullepart.(News
+from nowhere) — Extraits traduits par P. La Chesnais. Le.
+I. une brochure o france
+La deuxième partie de ces extraits sera le numéro 12 PSS
+de la Pibliothèque.
+Édité par la Société Nouvelle de librairie et d'édition,
+en vente à la librairie des cahiers:
+Hexri-CHaRLes LEA. — Histoire de l'Inquisition #4
+au Moyen-Age, ouvrage traduit sur l''exemplaire revu
+et corrigé de l'auteur, par SALOMON REINACH, précédé Me
+d'une introduction historique de Paul Fredericq, pro-
+L. fesseur à l'Université de Gand.
+É 4 Tome premier. — Origines et procédure de Fes
+l'Inquisition, un fort volume de 632 pages très denses
+Tome II. — L'Inquisition dans les divers pays
+de la chrétienté, un très fort volume de 682 pages
+très denses, avec un portrait de l'auteur 3 francs
+Le tome III est sous presse.
+di: Mêmes éditeurs, en vente à la librairie des cahiers: “1
+; Cu.-V. LaxGLois. — L'Inquisition, d'après des travaux récents, un volume de 144 pages 1frane Ne:
+Le Vient de paraitre chez Alcan, dans la Bibliothèque;
+a générale des Sciences sociales. en vente à la librairie à
+: des cahiers
+Paur BUREAU. — Le contrat de travail, le rôle
+des syndicats industriels, un volume inoctavo carré
+de 276 pages, cartonné à l'anglaise 6 francs
+
+- Vient de paraître chez Schleicher, en vente àla
+librairie des cahiers
+FERNAND PELLOUTIER. — Histoire des Bourses du
+; posthume. Fernand Pelloutier était secrétaire général
+de la Fédération des Bourses du Travail de France et
+des colonies. Préface par Georges Sorel. Notice biographique par Victor Dave. Un volume de 232 pages
+Ceux de nos abonnés qui travaillent aux sciences ou
+à la philosophie liront utilement dans la Revue géné-
+; rale des Sciences" pures et appliquées, numéro du
+15 janvier 1902, un article de Noël Bernard intitulé
+Infection et Tubérisation chez les Végétaux. Cet article
+est, en partie, le résumé d'un travail plus étendu:
+Études sur la Tubérisation, Thèse de Doctorat, Paris
+1901, et Revue Générale de Botanique, tome XVI,
+1902. La Revue générale des Sciences vaut 1 franc
+le numéro.
+Nous mettons ce cahier dans le commerce; nous le
+Pour la propagande nous en vendons
+six exemplaires pour neuf francs
+douze exemplaires pour seise francs
+vingt exemplaires pour vingt-quatre franes. à
+
+Pour savoir ce que sont les Cahiers de la Quinzaine,
+: il suffit d'envoyer un mandat de trois francs cinquante ni
+à M. André Bourgeois, administrateur des cahiers,
+8, rue de la Sorbonne, Paris. On recevra en spécimens
+six cahiers de la deuxième et de la troisième série. 4 il
+Nous avons donné le bon à tirer après corrections
+pour quatre mille exemplaires de ce huitième cahier le

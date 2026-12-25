@@ -18,18 +18,21 @@ No translation has run since v2. `translate-batch.ts` is not built.
 2. **Model: Opus 5.6 through the Batch API** ($2 / $10 per MTok). Estimate for all
    143: about $90, budget $130. Sonnet 5.6 is half that. Token ratios are assumed, not
    measured; the pilot's `usage` figures replace them before the full run.
-3. **NEW GATE, B0: fix the piece boundaries before paying for translation.** Several files
-   carry a neighbouring cahier's text. Evidence: `audit-screens/overlap-verse-2026-12-24.txt`.
-   Worst: s08-c02 L'Abdication is 95% *Vie de Michel-Ange*; s08-c10 is 44% *Jean-Christophe*;
-   s06-c02 holds about 24k words of s06-c03; s13-c10 holds 24k of s13-c11; s12-c05/c06 share
-   13k, s10-c12/c13 share 14k, s04-c11/s05-c11 share 9k; s05-c14 and s05-c13 are mostly
-   inside s05-c11. Roughly 150k words are duplicated. Not all overlap is error: Péguy reprinted
-   texts (s01-c02/s03-c12 may be that). The overlap test cannot see text misfiled only once:
-   s06-c11 *Élektre* opens with some 41k words that look like s06-c10 *Yves Madec* and ends in
-   s06-c12 *Spartacus*. So check the opening, the end and any title page inside each of the 143.
+3. **B0, piece boundaries: DONE 2026-12-24** (`scripts/fix-piece-boundaries.py` and `-2.py`, one-off).
+   About 25 files had carried a neighbouring cahier's text. Fixed at printed title pages:
+   *Yves Madec* rejoined from three files (now 66.9k words); *Élektre*, *Spartacus*, *Les Hobereaux* and
+   *À chaque jour* each have their own text; *Hypathie*, *Gaston Paris* and *Juifs russes* had held none of
+   their own French and were restored from the archive.org text layers; s04-c11 is Berth's essay again (the
+   2026-08-10 re-OCR had read V-11's avertissement, which now opens V-11); s08-c02 *L'Abdication* was a
+   duplicate entry and is gone. **New totals: 266 pieces, 142 to translate, 3.43M FR words**
+   (Péguy 38 / 713k, others 104 / 2.71M). These replace the figures at the top.
+   Left alone: s01-c02, s01-c03, s03-c12 and s03-c15 overlap because Péguy seems to reprint himself; s06-c04's
+   two pieces share 3.7k words. Still open: s10-c13's French (12.4k) is shorter than its English (18.9k, made
+   from Wikisource), so re-pull the French from Wikisource. The English under s05-c13 and s05-c14 is
+   a summary written without the source: replace it whole, never extend it.
 4. **Verse is held out of the prose batch.** By line shape: s06-c15, s07-c07, s07-c08, s08-c07,
    s08-c08, s08-c15, s10-c06, s11-c02, s14-c08, s15-c07, s15-c10, about 119k words, plus the
-   *Élektre* proper. (s05-c19 also trips the test; check it.) Needs a verse pilot, per §9.
+   *Élektre* proper and s13-c10. (s05-c19 had tripped the test only because it held Porché's poems; it is prose.) Needs a verse pilot, per §9.
    **Prose pilot:** s01-c06 (missing), s02-c13 (excerpt to extend), s04-c21 (noisy FR).
 5. **Ève: Wilson's gap hunt is done** (`eve-parallel.csv` is now his version, from
    `eve-parallel.numbers`, 2026-09-04). He supplied 4 quatrains; **31 are still blank**.
@@ -43,7 +46,7 @@ No translation has run since v2. `translate-batch.ts` is not built.
 6. **G5 done** (main = origin). **G6 done** (`raw/` ignored). The live site is still the
    2026-09-25 deploy and does not have the Ève English; that deploy is its own OK.
 
-**Order:** ~~Ève fill and splice~~ (site done, provisional) → deploy → B0 boundaries → build + pilot → Péguy slice →
+**Order:** ~~Ève fill and splice~~ (site done, provisional) → deploy → ~~B0 boundaries~~ (done) → build + pilot → Péguy slice →
 other authors → verse → back-matter headnotes → EN checks → filter-blocked pieces → deploy.
 
 ---

@@ -50,21 +50,21 @@ s02-c13,librairie-des-cahiers,Librairie des cahiers,charles-peguy,433,0.93,90,0.
 s02-c13,quelques-mots-sur-proudhon,Quelques mots sur Proudhon,georges-sorel,1083,0.96,37,0.76,COM_MISSING
 s02-c14,expulsion-de-nicolas-paouli,Expulsion de Nicolas Paouli,charles-peguy,236,0.94,48,0.74,COM_MISSING
 s02-c14,boecklin-chez-les-francais,Boecklin chez les Français,leon-deshairs,205,0.97,15,0.88,COM_MISSING
-s02-c14,congres-de-lyon,Congrès de Lyon,louise-levi,1196,0.97,177,0.92,COM_MISSING
-s02-c14,courrier-de-chine,Courrier de Chine,lionel-landry,161,0.94,0,0.00,COM_MISSING|EMPTY_EN
-s02-c15,memoires-et-dossiers-pour-les-libertes-du-personnel-enseignant-en-france,Mémoires et dossiers pour les libertés du personnel enseignant en France,charles-peguy,1809,0.93,441,0.81,COM_MISSING
+s02-c14,congres-de-lyon,Congrès de Lyon,louise-levi,1249,0.96,177,0.92,COM_MISSING
+s02-c14,courrier-de-chine,Courrier de Chine,lionel-landry,222,0.91,0,0.00,COM_MISSING|EMPTY_EN
+s02-c15,memoires-et-dossiers-pour-les-libertes-du-personnel-enseignant-en-france,Mémoires et dossiers pour les libertés du personnel enseignant en France,charles-peguy,1533,0.94,441,0.81,COM_MISSING
 s02-c16,congres-socialiste-international-paris-1900,Congrès socialiste international Paris 1900,charles-peguy,5652,0.95,1005,0.92,COM_MISSING
 s03-c01,compte-rendu-de-congres,Compte rendu de congrès,charles-peguy,292,0.91,217,0.94,COM_MISSING
 s03-c02,vraiment-vrai,Vraiment vrai,charles-peguy,63,0.91,19,0.83,COM_MISSING
-s03-c02,les-universites-populaires,Les Universités Populaires,charles-guieysse,234,0.99,206,0.97,COM_MISSING
-s03-c03,de-l-eglise-et-de-l-etat-fragments,"De l'Église et de l'État, fragments",georges-sorel,1781,0.94,159,0.90,COM_MISSING
+s03-c02,les-universites-populaires,Les Universités Populaires,charles-guieysse,281,0.98,206,0.97,COM_MISSING
+s03-c03,de-l-eglise-et-de-l-etat-fragments,"De l'Église et de l'État, fragments",georges-sorel,1635,0.94,159,0.90,COM_MISSING
 s03-c04,de-la-raison,De la raison,charles-peguy,41,0.98,41,0.95,COM_MISSING
 s03-c04,etudes-socialistes,Études Socialistes,jean-jaures,5296,0.95,679,0.92,COM_MISSING
 s03-c05,juifs,Juifs,georges-delahache,1634,0.95,169,0.88,COM_MISSING
 s03-c06,la-greve-trois-actes,"La Grève, trois actes",jean-hugues,1372,0.89,508,0.69,COM_MISSING
 s03-c07,m-gustave-tery,M. Gustave Téry,charles-peguy,1767,0.94,323,0.86,COM_MISSING
-s03-c08,les-juifs-en-roumanie,Les Juifs en Roumanie,bernard-lazare,2600,0.96,214,0.95,COM_MISSING
-s03-c09,une-lettre-inedite-a-romain-rolland,Une lettre inédite à Romain Rolland,leon-tolstoi,663,0.98,90,0.89,COM_MISSING|AUTHOR_MISMATCH(leon-tolstoi→romain-rolland)
+s03-c08,les-juifs-en-roumanie,Les Juifs en Roumanie,bernard-lazare,2653,0.95,214,0.95,COM_MISSING
+s03-c09,une-lettre-inedite-a-romain-rolland,Une lettre inédite à Romain Rolland,leon-tolstoi,610,0.98,90,0.89,COM_MISSING|AUTHOR_MISMATCH(leon-tolstoi→romain-rolland)
 s03-c10,les-universites-populaires-1900-1901-paris-et-banlieue,"Les Universités Populaires 1900-1901, Paris et banlieue",charles-guieysse,1249,0.94,218,0.73,COM_MISSING
 s03-c11,le-14-juillet-action-populaire-trois-actes,"Le 14 Juillet, action populaire, trois actes",romain-rolland,1601,0.52,1090,0.79,COM_MISSING
 s03-c12,monographies-personnalites,Monographies. Personnalités,charles-peguy,143,0.99,125,0.82,COM_MISSING
@@ -90,9 +90,9 @@ s04-c10,vie-des-hommes-illustres-beethoven,"Vie des hommes illustres, Beethoven"
 s04-c11,la-politique-clericale-et-le-socialisme,La politique cléricale et le socialisme,edouard-berth,1415,0.96,24,0.71,COM_MISSING
 s04-c12,introduction-a-la-metaphysique,Introduction à la métaphysique,henri-bergson,1953,0.96,26,0.74,COM_MISSING
 s04-c13,impressions-sur-java,Impressions sur Java,felicien-challaye,1803,0.96,33,0.66,COM_MISSING
-s04-c14,le-temps-viendra-trois-actes,"Le temps viendra, trois actes",romain-rolland,2118,0.90,922,0.48,COM_MISSING|LOW_PROSE_EN
-s04-c15,la-chanson-du-roi-dagobert,La chanson du roi Dagobert,pierre-baudouin,573,0.78,537,0.60,COM_MISSING
-s04-c16,les-vaincus-joseph-d-arimathee,Les Vaincus. Joseph d'Arimathée,gabriel-trarieux,1584,0.92,454,0.46,COM_MISSING|LOW_PROSE_EN
+s04-c14,le-temps-viendra-trois-actes,"Le temps viendra, trois actes",romain-rolland,2207,0.90,922,0.48,COM_MISSING|LOW_PROSE_EN
+s04-c15,la-chanson-du-roi-dagobert,La chanson du roi Dagobert,pierre-baudouin,588,0.78,537,0.60,COM_MISSING
+s04-c16,les-vaincus-joseph-d-arimathee,Les Vaincus. Joseph d'Arimathée,gabriel-trarieux,1480,0.93,454,0.46,COM_MISSING|LOW_PROSE_EN
 s04-c17,affaire-dreyfus-debats-parlementaires,Affaire Dreyfus. Débats parlementaires,charles-peguy,5545,0.93,1592,0.83,COM_MISSING
 s04-c18,affaire-dreyfus-cahiers-de-la-quinzaine,Affaire Dreyfus. Cahiers de la Quinzaine,charles-peguy,200,0.89,28,0.82,COM_MISSING
 s04-c19,le-rhin-allemand,Le Rhin allemand,gaston-raphael,1756,0.93,53,0.75,COM_MISSING
@@ -102,8 +102,8 @@ s04-c22,courriers-de-macedoine,Courriers de Macédoine,maurice-kahn,2461,0.94,53
 s05-c01,les-massacres-de-kichinef,Les massacres de Kichinef,henri-dagan,2658,0.95,57,0.69,COM_MISSING
 s05-c02,la-vie-d-evariste-galois,La vie d'Evariste Galois,paul-dupuy,2398,0.96,37,0.93,COM_MISSING
 s05-c03,le-monument-de-renan,Le monument de Renan,charles-peguy,2328,0.95,39,0.76,COM_MISSING
-s05-c04,le-theatre-du-peuple,Le Théâtre du Peuple,romain-rolland,323,0.85,48,0.81,COM_MISSING
-s05-c05,discours-pour-la-liberte,Discours pour la liberté,georges-clemenceau,3863,0.95,86,0.88,COM_MISSING
+s05-c04,le-theatre-du-peuple,Le Théâtre du Peuple,romain-rolland,667,0.89,48,0.81,COM_MISSING
+s05-c05,discours-pour-la-liberte,Discours pour la liberté,georges-clemenceau,3519,0.95,86,0.88,COM_MISSING
 s05-c06,histoire-de-quatre-ans-1997-2001,"Histoire de quatre ans, 1997-2001",daniel-halevy,593,0.89,390,0.86,COM_MISSING
 s05-c07,notes-sur-la-hollande,Notes sur la Hollande,henri-michel,1802,0.96,37,0.90,COM_MISSING
 s05-c07,moines-de-l-athos,Moines de l'Athos,jerome-et-jean-tharaud,1434,0.96,6,0.75,COM_MISSING
@@ -116,17 +116,17 @@ s05-c13,les-vaincus-hypathie,Les Vaincus. Hypathie,gabriel-trarieux,615,0.46,22,
 s05-c14,gaston-paris,Gaston Paris,joseph-bedier,286,0.78,20,0.74,COM_MISSING
 s05-c15,jean-des-brebis,Jean des Brebis,emile-moselly,4646,0.96,68,0.81,COM_MISSING
 s05-c16,le-congres-de-dresde-edition-gaston-raphael,"Le congrès de Dresde, édition GASTON RAPHAEL",charles-peguy,965,0.81,92,0.75,COM_MISSING
-s05-c17,a-chaque-jour,A chaque jour,francois-porche,75,0.93,441,0.90,COM_MISSING
-s05-c18,prologue-d-une-revolution,Prologue d'une Révolution,louis-menard,7819,0.94,84,0.71,COM_MISSING
-s05-c19,les-hobereaux,Les hobereaux,jerome-et-jean-tharaud,926,0.94,489,0.87,COM_MISSING
+s05-c17,a-chaque-jour,A chaque jour,francois-porche,1001,0.94,583,0.89,COM_MISSING
+s05-c18,prologue-d-une-revolution,Prologue d'une Révolution,louis-menard,6514,0.95,84,0.71,COM_MISSING
+s05-c19,les-hobereaux,Les hobereaux,jerome-et-jean-tharaud,1305,0.92,0,,COM_MISSING|NO_EN
 s05-c20,congres-des-u-p-mai-1904,Congrès des U.P. mai 1904,charles-peguy,2971,0.90,105,0.54,COM_MISSING
-s06-c01,texte-sans-commentaires-catalogue-analytique-sommaire,Texte sans commentaires. Catalogue analytique sommaire,charles-peguy,3704,0.94,43,0.80,COM_MISSING
-s06-c02,l-egalite-devant-l-instruction,L'égalité devant l'instruction,alexis-bertrand,4044,0.94,71,0.75,COM_MISSING
+s06-c01,texte-sans-commentaires-catalogue-analytique-sommaire,Texte sans commentaires. Catalogue analytique sommaire,charles-peguy,4074,0.93,43,0.80,COM_MISSING
+s06-c02,l-egalite-devant-l-instruction,L'égalité devant l'instruction,alexis-bertrand,3674,0.95,71,0.75,COM_MISSING
 s06-c03,zangwill,Zangwill,charles-peguy,161,0.88,162,0.89,COM_MISSING
 s06-c03,chad-gadya,Chad Gadya!,israel-zangwill,60,0.94,64,0.82,COM_MISSING
 s06-c04,un-essai-de-monopole,Un essai de monopole,charles-peguy,127,0.98,19,0.95,COM_MISSING
 s06-c04,l-enseignement-primaire-a-madagascar,L'enseignement primaire à Madagascar,raoul-allier,569,0.79,20,0.69,COM_MISSING
-s06-c05,le-testament-politique-de-waldeck-rousseau,Le testament politique de Waldeck-Rousseau,charles-peguy,7636,0.95,9,0.90,COM_MISSING
+s06-c05,le-testament-politique-de-waldeck-rousseau,Le testament politique de Waldeck-Rousseau,charles-peguy,3314,0.94,9,0.90,COM_MISSING
 s06-c06,juifs-russes,Juifs russes,georges-delahache,461,0.77,481,0.75,COM_MISSING
 s06-c07,les-primitifs-francais-contes-de-la-vierge,"Les primitifs français, contes de la Vierge",jerome-et-jean-tharaud,1582,0.95,30,0.79,COM_MISSING
 s06-c08,jean-christophe,Jean-Christophe. III. L'adolescent,romain-rolland,888,0.88,806,0.80,COM_MISSING
@@ -259,10 +259,9 @@ s15-c01,ecoute-israel,Ecoute Israël,edmond-fleg,1278,0.84,1281,0.83,COM_MISSING
 s15-c02,une-philosophie-pathetique,Une philosophie pathétique,julien-benda,2805,0.93,426,0.86,COM_MISSING
 s15-c03,la-loi-militaire,La loi militaire,joseph-reinach,1548,0.98,0,,COM_MISSING|NO_EN
 s15-c04,eve,Eve,charles-peguy,7535,0.99,7406,0.97,COM_MISSING
-s15-c05,francois-villon,François Villon,andre-suares,1511,0.95,201,0.57,COM_MISSING
+s15-c05,francois-villon,François Villon,andre-suares,1434,0.95,201,0.57,COM_MISSING
 s15-c06,l-exode,L'Exode,georges-delahache,5016,0.91,334,0.88,COM_MISSING
 s15-c07,notre-pays,Notre pays,rene-salome,1452,0.94,1,0.33,COM_MISSING|LOW_PROSE_EN
 s15-c08,note-sur-m-bergson-et-la-philosophie-bergsonienne,Note sur M. Bergson et la philosophie bergsonienne,charles-peguy,123,1.00,124,1.00,COM_MISSING
 s15-c09,mes-cahiers-rouges-x-proscrits,Mes cahiers rouges. X. Proscrits,maxime-vuillaume,1765,0.96,1,0.33,COM_MISSING|LOW_PROSE_EN
 s15-c10,nous,Nous,francois-porche,1604,0.89,0,,COM_MISSING|NO_EN
-s08-c02,l-abdication,,,,,,,ORPHAN_FILE
