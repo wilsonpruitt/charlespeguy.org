@@ -36,11 +36,14 @@ No translation has run since v2. `translate-batch.ts` is not built.
    At several blanks the neighbouring English opens with one French stanza and closes
    with the other (e.g. 176/177, 383/384, 1346/1347), so those neighbours need repair along
    with the fill. The FR 240, 1200 and 1900 anchors all hold. `EVE-GAPS.md` is deleted.
+   **DRAFTED 2026-12-24:** all gaps (32, counting the unfinished 166) carry provisional machine drafts,
+   and 16 neighbours are repaired; see `eve-drafts.csv`. To replace one, edit its `english` cell and run
+   `python3 scripts/build-eve.py`. The print edition waits for Wilson's own versions.
    His version also has the stray verse numbers stripped and small fixes: ingest all of it.
 6. **G5 done** (main = origin). **G6 done** (`raw/` ignored). The live site is still the
    2026-09-25 deploy and does not have the Ève English; that deploy is its own OK.
 
-**Order:** Ève fill and splice → deploy → B0 boundaries → build + pilot → Péguy slice →
+**Order:** ~~Ève fill and splice~~ (site done, provisional) → deploy → B0 boundaries → build + pilot → Péguy slice →
 other authors → verse → back-matter headnotes → EN checks → filter-blocked pieces → deploy.
 
 ---

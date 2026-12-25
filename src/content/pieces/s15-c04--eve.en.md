@@ -5,19 +5,15 @@ lang: en
 title: Eve
 author: charles-peguy
 isAvertissement: false
-translationDate: "2026-05-28"
+translationDate: "2026-12-24"
 translationNotes: >-
   Translated by Wilson Pruitt; ingested 2026-08-24 from the Wroot Press 
-  edition text (`wroot-press/peguy/edited/eve.md`, copy-edited 
-  2026-05-28), not machine-translated. INCOMPLETE: the English carries 
-  1,876 of the French's 1,911 quatrains — 35 quatrains (140 lines) have no 
-  English, all of them interior variants inside Péguy's anaphoric 
-  litanies. Opening and closing stanzas both match, so nothing is 
-  truncated. The 21 affected regions are listed in `EVE-GAPS.md` at the 
-  repo root. The opening line renders the French epigraph 'FIDELI FIDELIS 
-  Jésus parle.'; the print edition set 'Jesus Speaks' as a section heading 
-  instead.
-wordCount: 66995
+  edition text, with his corrections of 2026-09-04. PROVISIONAL: 32 of the
+  poem's 1,911 quatrains had been skipped or left unfinished in the English.
+  They were filled with machine-drafted lines on 2026-12-24, as were some
+  lines in 16 neighboring quatrains, pending his own version. The opening
+  line renders the French epigraph 'FIDELI FIDELIS Jésus parle.'
+wordCount: 68079
 ---
 
 ## Eve
@@ -72,7 +68,7 @@ And the people lost to innumerable udders
 Of a nature much chaster than a carnal one.  
 
 You have no longer known either this easy field,  
-Nor silence and shadow of this heavy cluster,	        10  
+Nor silence and shadow of this heavy cluster,  
 Nor the ocean of wheat and this heavy blanket,  
 And happy days following each other in line.  
 
@@ -112,7 +108,7 @@ You have no longer known around the same springtime
 The long swaying of the seasons so prostrated.  
 
 You have no longer known the flowers born anew  
-Shooting up to the heights in enormous cascades;	        	18  
+Shooting up to the heights in enormous cascades;  
 You have no longer known the depth of the arcades  
 And from the top of cypresses the shadows prized.  
 
@@ -147,7 +143,7 @@ And the diversion and whiteness of the shoulder
 Of a season which dies for all eternity.  
 
 What since that day has become murky and muddy  
-Was then the flowing juices of the fecund earth.    		25  
+Was then the flowing juices of the fecund earth.  
 And no one knew the hereditary trouble.  
 And no one knew the digger trowel and the hoe.  
 
@@ -182,7 +178,7 @@ Respected of the beasts administered these bands
 As an amiable and natural shepherd.  
 
 And God himself wholly youthful yet eternal  
-Was resting and leaning upon his creation.    	32  
+Was resting and leaning upon his creation.  
 And the filial love and the paternal love  
 Was nourishing for tribute and for libation.  
 
@@ -222,7 +218,7 @@ Calm and leaving to go down a paternal gaze,
 He saw what it is like this reflection of God.  
 
 And God himself wholly youthful yet eternal  
-Regarded what it is about the time and place.    40  
+Regarded what it is about the time and place.  
 Calm and leaving to fall a paternal regard,  
 He saw what it is about the image of God.  
 
@@ -267,7 +263,7 @@ Father he regarded from a paternal gaze
 A mother leaning on the edge of two cradles.  
 
 God himself leaning over the eternal love  
-Saw it bloom again in impoverished hamlets.	49  
+Saw it bloom again in impoverished hamlets.  
 Father he considered from a maternal love  
 Doubly sharing between the two beautiful twins.  
 
@@ -312,7 +308,7 @@ From a gaze always young and always paternal
 He regarded a young and wise world growing old.  
 
 And God himself full of wisdom yet eternal  
-Considered his own work and found that it is good.     58  
+Considered his own work and found that it is good.  
 From the first diamond until the last piece of coal,  
 He enveloped it all from a paternal gaze.  
 
@@ -352,7 +348,7 @@ A world without offense, a world without a pardon
 Developed the folds of a solemnal order.  
 
 A new God wholly himself and yet eternal  
-Regarded what is like a youthful novelty.         66  
+Regarded what is like a youthful novelty.  
 Father and letting go down a paternal gaze,  
 He saw what is like the incipient beauty.  
 
@@ -397,7 +393,7 @@ And the happiness of the man was then so vast
 That the man’s kindliness was a bottomless well.  
 
 You no longer knew the innocence of the world  
-And granaries crowded up to the portal. 		75  
+And granaries crowded up to the portal.  
 You no longer knew about this fecund people  
 And overflowing meadows of immense livestock.  
 
@@ -437,7 +433,7 @@ And from the top of the hill of undisturbed pines.
 And the beginning of inexplicable days.  
 
 You have only known about exhaustible wells,  
-And on the thin fields and the thinner laborers.      83  
+And on the thin fields and the thinner laborers.  
 And on the thin years and all the thinner lovers.  
 And from the top of the rotten cedar plateau.  
 
@@ -445,6 +441,11 @@ From the height of the sin of corruptible souls.
 From the height of the trellis a perishing vine.  
 From the height of love the bitterness of hatred.  
 And the shame of the master and of the servant.  
+
+From the height of happiness death and the testing,  
+From the height of honor the struggle and the pain.  
+From the height of love the bitterness and hatred.  
+The mistresses shame and the shame of the servant.  
 
 From the height of death the impassable boundary.  
 And the faith that is always full and disappointing.  
@@ -477,7 +478,7 @@ And in this amplitude and this satisfaction
 Everyone a drowned person in their own candor.  
 
 This rest of a heart which does not lack for anything,  
-Which knows itself to serve for all eternity, 		91  
+Which knows itself to serve for all eternity,  
 Who receives his master and possesses his goods  
 In a solemnal and trembling unity.  
 
@@ -522,7 +523,7 @@ Grandmother of the herdsmen and of the first pastors,
 And me I saved you O first following woman.  
 
 And me, I saved you O woman vainly living  
-And vainly offered to the poor troubled people,		100  
+And vainly offered to the poor troubled people,  
 And the most preoccupied and the most knowing  
 And the most sad after the seven sadnesses.  
 
@@ -567,7 +568,7 @@ And wheat on its pedestal and the blessed harvest.
 Taking the census again of respectful wheat.  
 
 You have no longer known the presumptuous wheat  
-Governing the seasons as an eternity,		109  
+Governing the seasons as an eternity,  
 Anticipating time by all impunity,  
 You no longer knew all the torrentuous wheat.  
 
@@ -607,7 +608,7 @@ You have no longer known impudent attrition
 Of a world drunken from sap and vitality.  
 
 You have only known the water from a canal.  
-And all the precaution and the lock and the reach.       117  
+And all the precaution and the lock and the reach.  
 And the government under a leader so poor.  
 And the great lantern under a meager light source.  
 
@@ -652,7 +653,7 @@ When we had the grace and this cumbersome prairie
 And the happiness that no one economized.  
 
 When we had the honor in these premier moments,  
-No one bowed down their forehead before the giver.     	126  
+No one bowed down their forehead before the giver.  
 And the happiness, promise to graver torments,  
 Did not lower the eyes before the spectator.  
 
@@ -697,7 +698,7 @@ And most enchained to masters of the festival.
 And the most anxious and the most solicitous.  
 
 And me I knew you O so silently alone  
-And shipwrecked alone at the banks of memory.	134  
+And shipwrecked alone at the banks of memory.  
 And attended alone at shelves of the wardrobe.  
 And diligently and officiously alone.  
 
@@ -731,8 +732,13 @@ You have only known a people which says no.
 From Judean towns to Maintenon north of Paris  
 You have only perceived a negative voice.  
 
-You have only known of an inventive people.  
-You have only known of a people who say no.	144  
+You have no longer known the positive people.  
+You have no longer known a people who say no.  
+From the chateaus of Judea up to Chinon  
+You no longer perceived save the negative voice.  
+
+You have no longer known of an inventive race.  
+You have only known of a people who say no.  
 From the voice of Judith to the voice of Manon  
 You have only known an inaccurate people.  
 
@@ -777,7 +783,7 @@ You would arrange the offense, and power supreme,
 If he came to pass one day before your reason.  
 
 What did you not arrange of the divine anger.  
-What did you not wash of the grand iniquity.		153  
+What did you not wash of the grand iniquity.  
 It was the season then. What did you leave behind,  
 When it was time of the hollow of the ravine.  
 
@@ -811,13 +817,18 @@ When it was already a timid, little bud.
 What did you arrange of all the Latin anger  
 When it was already an incipient cause.  
 
+What did you arrange of this red and wild rose  
+When it was still only a budding wild rose.  
+What did you arrange of the Latin vitriol  
+When it was already still a newly born cause.  
+
 What did you arrange, the derisory scepter  
 When it was already drop of dew.  
 What did you arrange of the illusory crown  
 When it was already such a fragile network.  
 
 What did you arrange to take place for the first time  
-When the tree was already quite a fragile shrub.		161  
+When the tree was already quite a fragile shrub.  
 The double destiny tree, the double seal tree,  
 The tree of all knowledge and the tree of the cross.  
 
@@ -836,6 +847,11 @@ My own forehead bloody before it was bleeding.
 What do you have then, O so great washing machine,  
 You have washed my pale face and my majestic side.  
 
+What did you have still, O woman of the washing,  
+You have washed my red beard and my hair all bloody.  
+What do you have then, maternal and pensive one,  
+You have held up my weakness and my faltering steps.  
+
 What do you have then, grandmother to the shaky chief,  
 When I was full of wounds and covered from insults,  
 What do you have then, grandmother to the trembling chief,  
@@ -852,7 +868,7 @@ And swept the flowers for my final expiration,
 And swept up death itself for my final Supper.  
 
 What have you also swept away of the soldiers,  
-And the injustice seated at the tribunal heart.	170  
+And the injustice seated at the tribunal heart.  
 And the thirteenth apostle and the venal kiss,  
 And the acquiescence to the lips of Judas.  
 
@@ -886,13 +902,18 @@ To distinguish the interest with the capital;
 And the community from the dotal regime.  
 But when we had it all, we still added nothing.  
 
+You know today the sum that each of them brings in,  
+And what each of them costs, and how, and just how much.  
+O vainly seated there on the outside of the door:  
+But when we had it all, we took nothing away.  
+
 You know today what everyone of them supports,  
 And what each one of them costs, and how, and how much.  
 O vainly seated by the outside of the door:  
 But when we had it all we subtracted nothing.  
 
 You know today what everyone of them supports,  
-And the furniture and building and goat and dog.	179  
+And the furniture and building and goat and dog.  
 O vainly seated at the other door’s threshold:  
 But when we had it all, we reported nothing.  
 
@@ -937,7 +958,7 @@ And it is the old trestles of false certitude.
 It is the course fold of the lips of the victor.  
 
 And it is the liaisons of old fortitude.  
-It is the old lanterns of his barracks buildings.	188  
+It is the old lanterns of his barracks buildings.  
 And it is the old jail cells of his internments.  
 It is the curvatures of its decrepitude.  
 
@@ -977,7 +998,7 @@ You have kissed so much until in their sepulcher
 The sons of all your love and of your misery.  
 
 You know today the manner in which man is caught.  
-And it is in the networks of the ancient trapper.		196  
+And it is in the networks of the ancient trapper.  
 But over there you know where all men surrender.  
 And it is under the poles of the oldest fear.  
 
@@ -1022,7 +1043,7 @@ But what he does of foolishness and of derangement,
 This is the clean sure effect of his intelligence.  
 
 That little good that he does is only by chance  
-And by the double game of his double fortune.		205  
+And by the double game of his double fortune.  
 But what he does alone is his low resentment,  
 His head of cardboard and his heart of the bazaar.  
 
@@ -1067,7 +1088,7 @@ In the disuse and in all of the idleness.
 In the contempt of the chaste and solemn silence.  
 
 You know today what everyone of them deports  
-Towards the deportation of eternal exile.			214  
+Towards the deportation of eternal exile.  
 And over there you know what everyone transports  
 In the transportation of eternal peril.  
 
@@ -1112,7 +1133,7 @@ And you thus know by which such a frightening road
 A condemned went up until the final high place.  
 
 You know today what everyone of them reports.  
-You have well established this frightening account.	222  
+You have well established this frightening account.  
 O vainly seated at the other door’s threshold:  
 The man reports so little for what he has cost.  
 
@@ -1153,7 +1174,7 @@ The robust tree of pears and the pale fernery;
 
 You who know how to settle on the fragile shelf  
 flowers of memory and flowers of regret;  
-You know to settle in the hollow of a box.    231  
+You know to settle in the hollow of a box.  
 The ash of the debris from a foreign trouble.  
 
 You know to settle in the pit of a secret  
@@ -1197,7 +1218,7 @@ You have been able to note, exact messenger,
 For how much of a return this side that was piercèd.  
 
 You have been able to count, vigilant shepherd,  
-How much of my lambs are under the teeth of wolves.	240  
+How much of my lambs are under the teeth of wolves.  
 You have been able to note, passing grandmother,  
 How much of my martyrs are in the fools’ hands.  
 
@@ -1237,7 +1258,7 @@ You have been able to note, prior grandmother,
 If I am seated upon an infamous bench.  
 
 You have been able to count, confident grandma,  
-At what rate I placed on my head the crown of thorns.	248  
+At what rate I placed on my head the crown of thorns.  
 You have been able to note, quite prudent grandma,  
 All the things that I learned from my strict disciplines.  
 
@@ -1267,6 +1288,11 @@ To draw the same water from inexhaustible wells.
 And to draw Man finally from a vulgar race.  
 
 O women who arrange in a secret hollow  
+A delinking that is from now on unfaithful.  
+Grandmother who watches for the final swallow  
+To lock the winter up inside a last coffer.  
+
+O women who arrange in a hollow of regret  
 A delinking that is from now on quite useless  
 And who knows to classify on a poor booklet  
 At any time of the day mercantile savings:  
@@ -1277,7 +1303,7 @@ You have been able to arrange all Tyr’s treasures.
 And all the gold amassed for these unique parties.  
 
 And all of the blood shed by the mouth of the beasts.  
-And the blood of the martyr and the tormentor.		257  
+And the blood of the martyr and the tormentor.  
 You have been able to arrange the vile tomb  
 And the boats escaped at the mouth of the tempests.  
 
@@ -1317,7 +1343,7 @@ You have been able to arrange the Roman lance
 And Pilate and Judas, but when he hated me.  
 
 You have been able to arrange Caiaphas, priest,  
-And the healed soldier Malchus: after he had served.	266  
+And the healed soldier Malchus: after he had served.  
 You arrange all form and you arrange all being  
 And you rivet the irons when man is enslaved.  
 
@@ -1362,7 +1388,7 @@ O medical woman and O nursing woman,
 You sponge up the blood, after it has flowed from me.  
 
 Women, I say it, you would arrange the altar.  
-You would arrange the host, and oil, and chrism.		274  
+You would arrange the host, and oil, and chrism.  
 You would arrange the Pope and the supreme power.  
 You would arrange the offenses and the mortal sin.  
 
@@ -1407,7 +1433,7 @@ You watch to reveal all the deepness of this wave,
 You watch to grow and augment the great mortal sin.  
 
 You watch to reveal all the waves of luxury,  
-O vainly seated at the purity threshold.		283  
+O vainly seated at the purity threshold.  
 You watch to reveal this flow of obduracy  
 Of the heart and so much shame and so much wilting.  
 
@@ -1452,7 +1478,7 @@ You see yourself inflate this repugnant treasure.
 You see to purify the double rottenness.  
 
 You regard to show this doubled escapade,  
-The luxury of heart, the luxury of blood.		292  
+The luxury of heart, the luxury of blood.  
 You regard to reveal the double forfeiture  
 As a double lance to my unfortunate side.  
 
@@ -1492,7 +1518,7 @@ You arrange the bravery and the work of arms.
 You arrange the gaze under the heavy eyelid.  
 
 You arrange the voice up to the base of the throat.  
-You arrange the tears up to the end of the eyes.  300  
+You arrange the tears up to the end of the eyes.  
 You arrange the Lord up to the end of the skies.  
 You arrange the burning at the base of the forge.  
 
@@ -1537,7 +1563,7 @@ You see this double decency is succumbing,
 The decency to love and decency to fail.  
 
 You regard this double clemency is seeking,  
-The clemency of love and of fraternity.		309  
+The clemency of love and of fraternity.  
 You regard to reveal this double dementia,  
 The dementia of hate and inhumanity.  
 
@@ -1569,6 +1595,11 @@ You collect the boxwood with the oleander.
 When the effect is passed by, you collect the cause.  
 You collect the honor, after it has wilted.  
 You arrange the happiness, after it perished.  
+You put the linden tree beside the hollyhock.  
+
+You collect the grace, after it has been given.  
+You collect the source after it has run dry.  
+You arrange the sorrow when its flowers are gone.  
 You arrange the harvest when it is harvested.  
 
 You have picked up the little pebbles and the stones:  
@@ -1577,7 +1608,7 @@ You collect the horror and the fear of leaving:
 When they came down under the arch of the eyelids.  
 
 You have been able to arrange Mount Calvary  
-And collected my body: when they took it down.		318  
+And collected my body: when they took it down.  
 You arrange the remorse, the most severe regret.  
 You collect my body: when they depend on it.  
 
@@ -1617,7 +1648,7 @@ Will you arrange the frightfulness and the seizure
 Of suspended man on a final barricade.  
 
 Will you arrange the small boat and the government.  
-And all your sons carried away on a frail raft.		326  
+And all your sons carried away on a frail raft.  
 Will you arrange the lamp and the last curtain.  
 Will you arrange the port and the debarkation.  
 
@@ -1662,7 +1693,7 @@ When we will no longer see on oceans of heads
 Falling the Dominus and the Benedicat  
 
 Vos omnipotens Deus in centuries of  
-Centuries, we will no longer show Hosanna, 	335  
+Centuries, we will no longer show Hosanna,  
 And the hard Sabaoth and the Alleluia,  
 And the tragic Agnus; woman, you understand;  
 
@@ -1707,7 +1738,7 @@ When the pack and the flight of the chaste hosannas
 Will no longer take off winning from step to step;  
 
 When the great organ’s heights will no longer descend  
-The celebration of beautiful days of life,				344  
+The celebration of beautiful days of life,  
 But when the great morgues will themselves collapse from high  
 And with the sin of pride and the sin of envy;  
 
@@ -1747,7 +1778,7 @@ And when will arise in the heart of every man
 The long recollection of all its vagrancy;  
 
 And when on the parvis of the high cathedrals  
-The peoples freed from the vast necropolises,	352  
+The peoples freed from the vast necropolises,  
 In Paris and Reims and in the metropolis,  
 Will transport the horror of sepulcher chambers;  
 
@@ -1792,7 +1823,7 @@ And the chair and the master and the august word,
 And the card and the stere and the gram and the franc;  
 
 When everyone will rise for an apparatus  
-Which will be the last of the apparatusments,	361  
+Which will be the last of the apparatusments,  
 When everyone will rise for a final shipwreck  
 Which will be the first one of the establishments;  
 
@@ -1837,7 +1868,7 @@ Everyone prohibited to be thus poor and nude,
 Still everyone appearing in their carnal sheath;  
 
 Still everyone dumbfounded that this day has come,  
-And evil reaccustomed to just use itself,	370  
+And evil reaccustomed to just use itself,  
 Already all overcome with regret returned,  
 To no longer be a man, no longer a king;  
 
@@ -1877,7 +1908,7 @@ Everyone lost the habits of the old city
 Which posed on the faces a salvific order;  
 
 When we will only hear of the dismemberment  
-Of a world which is going away as quartered,		378  
+Of a world which is going away as quartered,  
 When we will only see the dilapidation  
 Of a world which knocks itself down like a cracked wall;  
 
@@ -1903,7 +1934,12 @@ Of his own house and looks for all of his valets
 
 Who could reanimate all these great devises,  
 And the thrown room and the room of the sacraments,  
-And his sword of pure gold and the purple and tree,  
+And his sword of pure gold and his scepter of pearl,  
+And could sweep out the floor of the council chamber;  
+
+And could show him again his military guard,  
+And the central doorway and the forecourt of marble,  
+The cauldron of pure water and the purple and tree,  
 And could save him from his hereditary race;  
 
 When man will go away into the starry night,  
@@ -1917,7 +1953,7 @@ When he will gaze out towards a supreme location,
 Already thunderstruck to be thus transferèd;  
 
 When man will go away into a profound night,  
-Still all heavier to be reintegrated,			387  
+Still all heavier to be reintegrated,  
 And to be reinscribed and reincarnated,  
 Still everyone mute in this fracas of a world;  
 
@@ -1962,7 +1998,7 @@ But when will stand the highest of patronages
 For the most complete sacramental reversals,  
 
 When in the same place the highest of characters  
-Will not be greater than the latest of comers,		396  
+Will not be greater than the latest of comers,  
 When the heaviest dais, and most outlandish,  
 Will not be worth more than the poorest of households,  
 
@@ -2002,7 +2038,7 @@ When you children lost, perishable grandmother,
 Will advance themselves thus on the lowest terrace,  
 
 For the final imprint and the final marking,  
-And when they will tread upon the lavender and thyme,	404  
+And when they will tread upon the lavender and thyme,  
 When they will advance themselves in their last morning  
 Towards the final courtroom and the final monarch,  
 
@@ -2047,7 +2083,7 @@ We arranged ourselves under a belief so pure,
 Grandmother of the despot and conspirator.  
 
 You would have been able to arrange sheep and lamb  
-And the shepherd himself: after he had perished.		413  
+And the shepherd himself: after he had perished.  
 You arrange the sheepfold, you arrange the goat’s kid.  
 And you arrange the wolf: when it is satisfied.  
 
@@ -2092,7 +2128,7 @@ You arrange the three crosses on the last high place.
 You arrange the heart: after it no longer beats.  
 
 You arrange the martyr: at the base of the cart.  
-And you arrange the crowd: after it has followed.		422  
+And you arrange the crowd: after it has followed.  
 You have been able to arrange sword and scabbard  
 And the soldier himself: after he would have served.  
 
@@ -2132,7 +2168,7 @@ You have been able to count what cost was a shroud
 When a whole universe descends in the darkness.  
 
 You have been able to count, tireless steward,  
-At what cost was the space, and the time and the place.	430  
+At what cost was the space, and the time and the place.  
 You have been able to count how much man returns,  
 And that we had to pay from the blood of a God.  
 
@@ -2177,7 +2213,7 @@ And that there is no place inside of his light head
 Nor for a great respect nor for a great sermon.  
 
 You who know so well to double a capital,  
-And to ask it again when we made it for you,		439  
+And to ask it again when we made it for you,  
 Make the addition and put down all the total:  
 And we only have me who lends to the lost funds.  
 
@@ -2222,7 +2258,7 @@ And it is to evade the days of his honor.
 And make a pledge for it and put it up for sale.  
 
 And you also know what it is that tempts all men:  
-It is to escape the pathways of salvation.		448  
+It is to escape the pathways of salvation.  
 And it is to evade from an absolute good,  
 To consume himself in a vain expectation.  
 
@@ -2262,7 +2298,7 @@ And he makes of himself and his redoubling
 And his eternal strength and his exactitude.  
 
 And the being of God grows up incessantly  
-To its level of life at the same altitude,		456  
+To its level of life at the same altitude,  
 And he makes of himself and his retripling  
 And his eternal life and the beatitude.  
 
@@ -2307,7 +2343,7 @@ And his sliding ruler and his double compass,
 It is a single word dropped on this multitude.  
 
 It is a single word of mine dropped on this crowd,  
-The day that I will cry upon this multitude.			465  
+The day that I will cry upon this multitude.  
 Here is his rudder in this immense swell of waves,  
 His compass and his north and all of his studies.  
 
@@ -2352,7 +2388,7 @@ And only you hang out among such kindliness
 The noble memory of time we had nothing.  
 
 Some of them are arranged among such nobleness  
-That they have the heart higher than cornelien.		474  
+That they have the heart higher than cornelien.  
 With them you hang out among this higher people  
 The simple memory of time we had nothing.  
 
@@ -2392,7 +2428,7 @@ Between the bad sons and between the bad barons,
 You are here henceforth in any of this wallow.  
 
 You are here henceforth in any of this mire.  
-You are here henceforth in the oblique and the bent.	482  
+You are here henceforth in the oblique and the bent.  
 You are here henceforth in the false and deceitful.  
 You are here henceforth in the scholarship and change.  
 
@@ -2416,6 +2452,11 @@ And the little that he figures between God’s hands,
 And the little that he detains in time and place,  
 Since he was kneaded well from the premier clay.  
 
+And by there you know the little that man does weigh,  
+Four ounces of coal dust in the palm of the hand.  
+Four feet of garden soil in the hollow of the road.  
+And the turning over into the premier clay.  
+
 But you also know about what man derogates.  
 It is of his origin and nobility.  
 And of his heights of man and of his highness.  
@@ -2432,7 +2473,7 @@ And the right to sink without being put to the side.
 And the right to break when the rule is so broken.  
 
 And by there you know by what man loses himself.  
-He wants to be tall and not see that he is low.		491  
+He wants to be tall and not see that he is low.  
 He wants to be strong when he cedes and shrinks himself.  
 He wants to be free, and not see how much he serves.  
 
@@ -2477,7 +2518,7 @@ And the new beginning of an also pure life
 And the crowning of an expected happiness.  
 
 You mostly know what it is that man avenges.  
-It is the good we do for him and want from him.	500  
+It is the good we do for him and want from him.  
 And this after taste for the junk and the mire.  
 And to make evil by any means that he can.  
 
@@ -2509,10 +2550,15 @@ Nor for a great refusal nor an observance.
 But you also know he does not exaggerate  
 When he says that he is nude and that he trembles.  
 And that he is unfortunate and all together  
+Under the blow of death and the blow of the frost.  
+
+But you also know he does not exaggerate  
+When he says he is foolish and that he trembles.  
+And that it is absurd to want it all together  
 To lead the same life in some of the new climates.  
 
 But you also know he does not exaggerate  
-When he says he is double and that he trembles,	508  
+When he says he is double and that he trembles,  
 He looks for his way and wants it all together  
 To advance smoothly and to make many missteps.  
 
@@ -2557,7 +2603,7 @@ Here are our great savants who make us preservers.
 But when we had it all, we conserved none of it.  
 
 We did not nourish well the seven meager cows  
-Towards the donating Nile beautiful fat cows.	517  
+Towards the donating Nile beautiful fat cows.  
 We did not spare the sources and the thanksgivings.  
 All of them flowed always and remained integral.  
 
@@ -2602,7 +2648,7 @@ The circumspections which are only bad poses.
 The dams less beautiful than any overflows.  
 
 The reparations more vile than an offense.  
-And the confessions less noble than the avowal.	526  
+And the confessions less noble than the avowal.  
 And the confusions among some lower nephew  
 Full of ridicule and full of indecency.  
 
@@ -2642,7 +2688,7 @@ You have poured so much on your ennobled people
 The long dismemberment of your quite fragile ways.  
 
 And me I greet you in the name of your people,  
-Grandmother of the vanquished and soon triumphant.	534  
+Grandmother of the vanquished and soon triumphant.  
 You have poured so much on your impoverished children  
 The long memory of all the morsels of grace.  
 
@@ -2687,7 +2733,7 @@ This new herd which advanced itself in the same way
 To the lambs charged with an absolute courage.  
 
 You have put so much of it in the secret of tombs,  
-The only one who never more will be unveiled, 543  
+The only one who never more will be unveiled,  
 The only one who never more will be revealed.  
 From these children fallen down like the slaughter.  
 
@@ -2721,13 +2767,18 @@ First one of man liable to the law of death,
 First one of man exposed to the law of destress,  
 And first one exposed to the blows of a new fate.  
 
+I love you so much O my soul, O my mother,  
+First one of man liable to the laws of poverty,  
+First one of man liable to the law of misery,  
+First one of man liable to the laws of liberty.  
+
 I love you so, unalterable grandmother,  
 First one liable to the law of tenderness,  
 Who in this abandonment and in this distress  
 Perish the last one and the most miserable.  
 
 And I love you so, invincible grandmother,  
-First one liable to the law of servitude,	552  
+First one liable to the law of servitude,  
 Who among so much offense and inquietude,  
 Remain the last one and the most miserable.  
 
@@ -2757,12 +2808,17 @@ The others have only known their new partition.
 But you have known to be the separated one.  
 
 The others have only known this shaven prairie.  
+But you have known this slope that is descending down.  
+The others have known the marshland and the mire.  
+But you have known the fountain and the living water.  
+
+The others have only known their common lineage.  
 But you have known to have degenerated much.  
 The others have only known to follow the trace.  
 But you have known to have deliberated much.  
 
 The others have known to be inside this kingdom.  
-But you have known to descend down into this place.	560  
+But you have known to descend down into this place.  
 The others have only known the straw and the thatch.  
 And you have known to descend all the way to God.  
 
@@ -2807,7 +2863,7 @@ And the severities of our quite hard boredom
 Not worth a quarter of any antique softness.  
 
 Only you know it all our oeuvres of today  
-Not worth a quarter of the antique nobleness.	569  
+Not worth a quarter of the antique nobleness.  
 And the mortalities of our quite poor boredom  
 Not worth a quarter of any antique wisdom.  
 
@@ -2852,7 +2908,7 @@ The decantations of our troubling boredom
 Not worth a quarter of the older outpouring.  
 
 Only you know of our perishable wishes  
-And our activities of the work of today		578  
+And our activities of the work of today  
 And our fragilities that are not worth the games  
 Which descended from a world and shows up in him.  
 
@@ -2892,7 +2948,7 @@ And all the funding of our deceitful boredom
 Not worth a quarter of the antique decency.  
 
 Only you know about all our celebrations  
-Not worth a quarter of your mass from long before.		586  
+Not worth a quarter of your mass from long before.  
 Only you know about our unique promises  
 Are only pale reflections of your libations.  
 
@@ -2937,7 +2993,7 @@ And we do not value in all our being crushed
 What man valued in all his own exactitude.  
 
 And we do not value in our abnegations  
-What man valued in all of his inaptitude.		595  
+What man valued in all of his inaptitude.  
 And we do not value in all our entrenchments  
 What man valued in all of this great plenitude.  
 
@@ -2982,7 +3038,7 @@ The others have only known to be so painful.
 You invented to enter in the painfulness.  
 
 The others have only known the common level.  
-But you have known the delevelling of it all.			604  
+But you have known the delevelling of it all.  
 The others have only known such a poor gutter.  
 But you have known so much about the great runoff.  
 
@@ -3022,7 +3078,7 @@ The others have only known of the derision.
 But you have then known that one can be debaptized.  
 
 The others have only known of their own lowness.  
-But you have known well about the same abasement. 612  
+But you have known well about the same abasement.  
 The others have only known of this littleness.  
 But you have then known all about the shortening.  
 
@@ -3067,7 +3123,7 @@ You alone who grazed all along the sea of Death
 The wings of death and of the destiny of all.  
 
 The others have only known of this platitude.  
-But you have known all about this declivity.		621  
+But you have known all about this declivity.  
 The others have only known a long habitude.  
 The others have only known the captivity.  
 
@@ -3112,7 +3168,7 @@ But you have known all about this first agreement
 And the grape vines climbing all along the high hills.  
 
 The others have only known how to plant their tent  
-In the middle desert of an immense plateau.		630  
+In the middle desert of an immense plateau.  
 But you have known of the ravine and the feeling  
 And the horizon sprung from the top of the hill.  
 
@@ -3152,7 +3208,7 @@ And we came back in the first of the silt stringers,
 In the algae of the sea and the common law.  
 
 And we climbed up and we climbed on the highest dune.  
-And we saw nothing around but the spell of fate.			638  
+And we saw nothing around but the spell of fate.  
 And we are driven, premier inopportune one,  
 Your small boat standing by the crossing of the port.  
 
@@ -3160,6 +3216,16 @@ And you have touched on the edge of another age,
 As a child who touching the edge of another time.  
 And you have touched inside of the common shipwreck  
 To the other side’s edge and on a floating mast.  
+
+And you have played upon the edge of another age,  
+As a child who plays on the edge of another time.  
+You have approached inside of the common shipwreck  
+To the other side’s edge and on a floating mast.  
+
+Like the shipwrecked approaching into the islands,  
+You are approached at the edge of another time.  
+You are approached so to the civil warfare  
+Upon a contrivance and toward inhabitants.  
 
 Like the shipwrecks approached into the small cities,  
 You are approached at the edge of another time.  
@@ -3187,7 +3253,7 @@ And you so have kissed the premier sarcophagus
 Before turning back upon our impoverished tombs.  
 
 And you have affected towards an ancient barrage,  
-Of times it was full of tumultuous water.		647  
+Of times it was full of tumultuous water.  
 It was an old pond all full of Scabiosa plants,  
 A coat entirely draped of first age flowers.  
 
@@ -3217,6 +3283,11 @@ And it is since this day that you sang with your voice
 A harder song at the feet of another day.  
 
 And it is since this day that you have ascended  
+Steps that are more arduous than are steps of marble.  
+And it is since this day that you have counted up  
+Your eternal accounts in another tree’s shade.  
+
+And it is since this day that you have ascended  
 A staircase harder than the staircase of exile.  
 And it is since this day that you have sung with your voice  
 A farewell more poignant than a song of April.  
@@ -3227,7 +3298,7 @@ And it is since this day that you have led so well
 A secret stolen in the folds of a long grief.  
 
 The others have just known to be unfortunate.  
-But you have known the way to invent the secret.	656  
+But you have known the way to invent the secret.  
 And you have known the way to invent the regret.  
 And to lock them up tightly in a painful heart.  
 
@@ -3267,7 +3338,7 @@ And it is since this day that you have passed by so well
 Under the plaster hanger and ivy arches.  
 
 And it is since this day that you smoldered  
-A secret fomented in the depth of the heart.	664  
+A secret fomented in the depth of the heart.  
 And it is since this day that you have discovered  
 A regret prolonged up to the choir confines.  
 
@@ -3303,11 +3374,16 @@ The ulcerous hearts of any laceration.
 
 Only you know that money is the sole master  
 And it was put on his throne in the place of God.  
-And its altar of money on the mortal sin.  
+And its altar of money on the last high place.  
+And its priest of money in the place of the priest.  
+
+And its throne of money installed upon the Throne.  
+And its belly of money on the last altar.  
+And its drool of money on the mortal sin.  
 And its word of money installed within the crown.  
 
 The others have only known to be degraded.  
-But you have known all about the degradation.	673  
+But you have known all about the degradation.  
 The others have only known of the prostration.  
 But you have known all about how to be ordered.  
 
@@ -3352,7 +3428,7 @@ Our blows of success and all our happiest fates
 Do not wash a quarter of all our inactions.  
 
 Only you know it, all of our indignations  
-Never move themselves as when it is just too late.	682  
+Never move themselves as when it is just too late.  
 When the murder is past all along the rampart,  
 So we are able to raise our executions.  
 
@@ -3392,7 +3468,7 @@ We never bring along to all the painful hearts
 Only hearts contracted from the tribulations.  
 
 Only you know it, all of our supplications  
-Never bend save at the altars of the false gods.		690  
+Never bend save at the altars of the false gods.  
 We never bring along on the final high places  
 Only hearts crushed from all of the consternations  
 
@@ -3414,6 +3490,11 @@ Only vows all moistened from the vegetation.
 Only you know it, that all of our delations  
 Never denounce the poor ones and the naked ones.  
 We never bring up onto a well known altar  
+Only hearts sewn over from the lacerations.  
+
+Only you know it, all of our consolations  
+Leave a taste of gall at the bottom of memory.  
+We never bring up to the shelf of the armoire  
 Only hearts washed out from all the profanations.  
 
 Only you know it all of our tribulations  
@@ -3432,7 +3513,7 @@ We never bring on the table of offering
 Only hearts full of mire and of corruptions.  
 
 Only you know it all, only you count it all:  
-Our tribulations they are not even great ones.	699  
+Our tribulations they are not even great ones.  
 We never bring on the table of offering  
 Only the rest of the hearts that we have lent out.  
 
@@ -3477,7 +3558,7 @@ We never bring in an ephemeral temple
 Only the hearts and the vows and the devotions.  
 
 Only you know it, all of our contemplations  
-Never contemplate save a dispossessed heaven.	708  
+Never contemplate save a dispossessed heaven.  
 We never bring in any of our libations  
 Only a constrained lip and an obsessive heart.  
 
@@ -3517,7 +3598,7 @@ We never bring on to a majestic table
 Only hearts and vows dug out from the ambitions.  
 
 Only you know it, all of our reclamations  
-Never reclaim only for all the carnal goods.		716  
+Never reclaim only for all the carnal goods.  
 We do not reclaim these great eternal objects,  
 The objects humility, love, and contrition.  
 
@@ -3556,8 +3637,13 @@ Never surge up to the feet of the king of kings.
 We never bring up to the king of the nations  
 Only hearts of earthenware and wooden sabers.  
 
+Only you know it, that all of our summonses  
+Are never addressed but to surrendered places.  
+We only take by storm the cities that were sold.  
+Here then is our courage and here our profusions.  
+
 Only you know it, all of the consummations  
-Of the centuries will pass briefer than a morn.		725  
+Of the centuries will pass briefer than a morn.  
 And the days will leave their mantles of satin  
 For the apparel of grief and of contritions.  
 
@@ -3586,6 +3672,11 @@ Never contradict only the pure and the just.
 We never bring up on the august altar  
 Only hearts tapped, tormented by contradictions.  
 
+Only you know it, that our confirmations  
+Never confirm anything but the false report.  
+We never fill up our poor brain with anything  
+But a jumble of text and of discussions.  
+
 Only you know it, that all our formations  
 Are hollow inside, O mother of the soldiers.  
 We never bring to the terrestrial combats  
@@ -3597,7 +3688,7 @@ We never bring only the courser remedies
 To those lacking decency and the prescriptions.  
 
 Only you know it, all of our reformations  
-Are worse than the evil we pretend to reform.	734  
+Are worse than the evil we pretend to reform.  
 And our rules about morals and our collusions  
 Are worse than the abscess we pretend to reform.  
 
@@ -3637,7 +3728,7 @@ We will only lodge on the eternal table
 Hearts that are full of war and full of sedition.  
 
 You see us marching here among all the nations.  
-We will always battle for four corners of earth.	742  
+We will always battle for four corners of earth.  
 We will never place upon the table of war  
 Only hearts full of haughtiness and rebellions.  
 
@@ -3682,7 +3773,7 @@ Happy are those who have died in an antique war.
 Happy the pure vases, happy all the crowned kings.  
 
 Happy are those who have died, because they returned  
-In the first spot of earth and in the discipline.	751  
+In the first spot of earth and in the discipline.  
 They have become again the poorest figurine.  
 They have become again all the fashioned vases.  
 
@@ -3727,7 +3818,7 @@ They went back to bed inside of this hosanna
 That they had thus unlearned before that to be born.  
 
 Happy are those who have died, because they returned  
-In the first humus soil fed from their body,			760  
+In the first humus soil fed from their body,  
 In the first vault, in the peat moss and in the coal.  
 Happy the great vanquished ones, the kings disabused.  
 
@@ -3767,7 +3858,7 @@ That God puts with them a little of this silt shelf
 That they were in principle and became again.  
 
 Mother here are your children who are so beaten.  
-That they are not weighed as one would weigh a spirit.	768  
+That they are not weighed as one would weigh a spirit.  
 That they are rather judged as we judge an outcast  
 Who re-enters hiding from it by lost pathways.  
 
@@ -3812,7 +3903,7 @@ And what permits itself is never permitted,
 But what defends itself is truly defended.  
 
 What compromises itself still compromised.  
-But what remains pure is never at all assured.	777  
+But what remains pure is never at all assured.  
 Because what commits is never so committed.  
 But what is betrayed is always so delivered.  
 
@@ -3852,7 +3943,7 @@ Let them be counted as an arterial blood
 And from lamentable and safe reasonings.  
 
 Let them not be so weighed by the eternal weights.  
-Let them not be so judged upon a low ship jail.	785  
+Let them not be so judged upon a low ship jail.  
 Let them be kissed again, as the prodigal son  
 Returning, and falling upon paternal knees.  
 
@@ -3897,7 +3988,7 @@ And of the hollow vein and the blood of hatred
 And the blood stains on the arms of the conquerer.  
 
 And it is also the blood of a poor anger  
-Who lifts himself in vain with such a poor, poor heart.	794  
+Who lifts himself in vain with such a poor, poor heart.  
 It is also the blood of a poor misery  
 Who revolts in vain under the conquerer’s fists.  
 
@@ -3942,7 +4033,7 @@ And when I fell down low by human weakness
 On the palms of my hands and upon my two knees;  
 
 The blood that I poured out under the lance of Rome,  
-The blood that I poured out under the holly bush;	803  
+The blood that I poured out under the holly bush;  
 And when I fell down low by my weakness of man  
 On my hands, on my face, and upon my two knees;  
 
@@ -3963,6 +4054,11 @@ The grain that I sowed into every parable;
 
 The blood that I poured out under the white hawthorn,  
 The blood that I have lost in my humanity;  
+The tears that I poured out within the deep ravine,  
+The blood that I have lost in my eternity;  
+
+The tears that I have lost in my mercifulness,  
+The blows that I received in my humanity;  
 The offense and outrage at the hands of this hord,  
 The blows that I received in my eternity;  
 
@@ -3977,7 +4073,7 @@ And the rage and the shape, the scepter and the rope,
 The unfailing blood and the sacramental blood;  
 
 The blood that I will pour the day I am a priest  
-The day I officiated the first altar;				811  
+The day I officiated the first altar;  
 The day I pour out and the day I make reborn,  
 The renewable and the sacramental blood;  
 
@@ -4022,7 +4118,7 @@ My most ancient and only authentic portrait,
 Only one no forgetting will ever undo,  
 
 Only one no forgetting ever exceeded,  
-Only one which was saved from their ingratitude,	820  
+Only one which was saved from their ingratitude,  
 Only one which was saved from the decrepitude,  
 Only one that no drawing has ever surpassed,  
 
@@ -4067,7 +4163,7 @@ And your son reduced by this quite miniscule rank,
 It was the same earth and the same Hebrew peoples.  
 
 This surging crowd, and this crowd which wanted my blood,  
-And who cried with joy at the cadaverous words,		828  
+And who cried with joy at the cadaverous words,  
 These unleashed groups, all of these grimacing people,  
 It was the same earth and the same Hebrew people.  
 
@@ -4107,7 +4203,7 @@ Under the lance and the rod and the heavy hands
 And under the heavy horse of equestrians.  
 
 Lord who had kneaded and molded all of the earth,  
-You are not surprised that they had found the earthlings.	837  
+You are not surprised that they had found the earthlings.  
 You had riveted them on the heavy galley.  
 Don’t be surprised that they were once the galley slaves.  
 
@@ -4152,7 +4248,7 @@ You have kneaded them this humble misery.
 Don’t be surprised that they are miserable.  
 
 You who have made all of them from a vulgar clay,  
-Don’t be surprised that they are discovered leprous.	846  
+Don’t be surprised that they are discovered leprous.  
 And you who have delivered them to the earthworms,  
 Don’t be surprised that they are discovered wormy.  
 
@@ -4197,7 +4293,7 @@ And every soul who touches supreme approaches
 Is like a reaper on the night of the harvest.  
 
 Every soul who is saved buries still his body,  
-As an older sister borrows a nourishment.		855  
+As an older sister borrows a nourishment.  
 And every soul who touches the supreme ledges  
 Is like a reaper at the edge of the harvest.  
 
@@ -4237,7 +4333,7 @@ Is sleeping in the hay and the ball and the sound,
 His two knees folded under her carnal belly.  
 
 And her pretty eyelids closed under the arched eyes  
-No longer considered his enormous kingdom.		863  
+No longer considered his enormous kingdom.  
 And the shepherds come along by the paths of stones  
 Regarded him sleeping in the hay and the thatch.  
 
@@ -4282,7 +4378,7 @@ Everything was weighed down within this profound night,
 The same night which fell upon a supreme mourning.  
 
 Everything in him rested and his milky lips  
-Laughed and half-opened like in an enclosed flower.	872  
+Laughed and half-opened like in an enclosed flower.  
 And the newborn blood remaining on his pink lips  
 Ran throughout in the open network of the veins.  
 
@@ -4327,7 +4423,7 @@ Because the eternal and sacramental life
 Is not an infirm and contracted enterprise.  
 
 The joists of the roof were acting like an archway.  
-The bright rays of the sun were bathing the blond head.	881  
+The bright rays of the sun were bathing the blond head.  
 All being pure then and the master of the world  
 Was just a youthful child in a poor cradle.  
 
@@ -4367,7 +4463,7 @@ Was lit just in the stable and the humble crèche
 A young child swollen from a youthful season.  
 
 And this blood which should by difficult ministry  
-Flow out on the earth as a pure and bloody dew,	889  
+Flow out on the earth as a pure and bloody dew,  
 The blood of sacrifice, the blood of Calvary  
 Was just a handsome network of interlaced veins.  
 
@@ -4412,7 +4508,7 @@ Which is played and foiled in the folds of the vast world.
 That one has placed on the Latin small boat.  
 
 It was a beating like the network of the sea  
-Which is rolling and unrolling in the round waves.	898  
+Which is rolling and unrolling in the round waves.  
 It was a floating that was like a bitter net  
 That we have rolled all the way back in the deep waves.  
 
@@ -4457,7 +4553,7 @@ At the time when the hornet and the moving bee
 Comes to be reflected on the white of the cloth.  
 
 And this blood which was to someday on Calvary  
-To fall down like the rain on the sands of the strand	907  
+To fall down like the rain on the sands of the strand  
 Was inside of this inn and in this youthful dream  
 Only the irrigation of a pink eyelash.  
 
@@ -4497,7 +4593,7 @@ Was only in a cradle sneakily hidden
 A little vigilance and human tenderness.  
 
 And this blood which should upon the final high place  
-Rain like manna in the desert of Exodus		915  
+Rain like manna in the desert of Exodus  
 Was only in this happy and soft period  
 The interlacing of a pink and blue network.  
 
@@ -4515,6 +4611,11 @@ So man was only just a little Benjamin,
 A new little Benjamin under a new Joseph.  
 And all the honor of man and all human hope  
 Were holding in the vessel of this unique ship.  
+
+And all men were only a new Benjamin,  
+A new little Benjamin under a new Joseph.  
+And all the wealth of man and all human hope  
+Were holding in this instant implacably brief.  
 
 And all men were only a final Benjamin,  
 A final Benjamin under a last Joseph.  
@@ -4537,7 +4638,7 @@ And all these days were only still like a chapel
 Of happiness threaded under the son of honor.  
 
 And all this blood was only still a blood of milk  
-Flowering of good grace and the happy seeding.	924  
+Flowering of good grace and the happy seeding.  
 And all these days were only still like a chapel  
 Of good days threaded in the network of honor.  
 
@@ -4582,7 +4683,7 @@ And these guards of the body and two witnesses
 In order to shunt the cold had not breathed on it.  
 
 Under the gaze of the cow and of the donkey  
-This child breathed well in his first night of sleeping.	933  
+This child breathed well in his first night of sleeping.  
 The beasts calculating inside their double skull  
 Were waiting for the signal of the first waking.  
 
@@ -4622,7 +4723,7 @@ Then the two sated ones and these two nourishers
 Were watching him sleeping for the world’s salvation.  
 
 And these advantaged ones and these two old grumpies  
-Were nodding their hairy snouts towards the young baby.	941  
+Were nodding their hairy snouts towards the young baby.  
 And these two sharing ones and these two companions  
 Were dropping their noses on this poor little kid.  
 
@@ -4667,7 +4768,7 @@ And these two presidents and these two men of State
 Considered this being where everything is based.  
 
 And these two governments and these two majordomos.  
-From the top of their muzzle weighed the Grand Dauphin.		950  
+From the top of their muzzle weighed the Grand Dauphin.  
 And these two increases and these two fine muzzles  
 Contemplated the heirs of the kings and the kingdoms.  
 
@@ -4703,11 +4804,16 @@ Made the radiant ones and the intelligent.
 
 And these two lovers and these handsome athletes  
 Played their double game for all the meager public.  
-And these two languorous ones and conservators  
+And these two languorous ones and these rough ascetics  
+Softened themselves a bit for this youthful layman.  
+
+And these men of substance, these administrators  
+In their double brain calculated the expense.  
+And these legislators and these conservators  
 Were swinging their lovely sides among their bellies.  
 
 And these halberdiers were showing their double guard.  
-And these old pertuisanes made the double hedgerow.	959  
+And these old pertuisanes made the double hedgerow.  
 And these gonfaloniers sported their cockade:  
 And these two pennons of white hair cut by a line.  
 
@@ -4747,7 +4853,7 @@ And all our quietude and our intermittence
 Abandoned the infant to these two accountants.  
 
 And these two estafiers and these two gendarmes  
-Surround the beautiful infant showed their twin guard.	967  
+Surround the beautiful infant showed their twin guard.  
 Now this infant came for all of our salvation,  
 Where did we leave him in the fracas of armies.  
 
@@ -4792,7 +4898,7 @@ Have we brought up onto the highest of towers
 The vast isolation of forgetting and pain.  
 
 Have we deposited on the most cherished feet  
-The textiles untangled from an immense concourse.	976  
+The textiles untangled from an immense concourse.  
 Have we been able to bring in our feeble rescue  
 And our moronic help to the poorest of clerks.  
 
@@ -4837,7 +4943,7 @@ Have we freed from the hodgepodge of all our hatreds
 The silent feet of the king of the final day.  
 
 Have we dropped off the stepladders for our façades  
-Under the dearest and most unfortunate feet.		985  
+Under the dearest and most unfortunate feet.  
 Have we extended the mantle of our wishes  
 Between an august face and a final affront.  
 
@@ -4857,6 +4963,11 @@ Have we been able to wipe the tears of our eyes.
 All of the dust and the mud of the last affronts.  
 
 Have we inclined the stepladder of all our heads  
+Under the dearest and the most revered of feet.  
+Have we dressed up within the mantle of our feasts  
+The poorest of the poor among the most sacred.  
+
+Have we set down the stepladder of all our brows  
 Under the dearest and bloodiest of feet.  
 Have we wiped away from the whitest of linens  
 The mark of the kiss and the last of the affronts.  
@@ -4872,7 +4983,7 @@ Have we wiped away from the whitest of linens
 The most stained feet and the most beautiful of feet.  
 
 Have we extended the mantle of tenderness  
-Under the purest and under the most murdered of feet.		993  
+Under the purest and under the most murdered of feet.  
 Have we refolded the fabric of laziness  
 To unhook from them the feet of those proscribed ones.  
 
@@ -4917,7 +5028,7 @@ Have we gathered up in a mortuary sheet
 These confounded members and these secrets published.  
 
 Have we introduced the strength of all of our arms  
-Between the bleeding back and the heavy baton.  	1002  
+Between the bleeding back and the heavy baton.  
 Are we worth these valets, these large a fat pages  
 Who kept their lord at the bottom of a barracks.  
 
@@ -4962,7 +5073,7 @@ Then the child slept inside his blonde misfortune.
 He was going to begin what an immense feast.  
 
 Then the child was sleeping in this scarcity.  
-He was going to begin what immense fortune.     1011  
+He was going to begin what immense fortune.  
 Then the child slept right at the side of Mary.  
 She was going to begin what huge misfortune.  
 
@@ -5002,7 +5113,7 @@ Then the infant slept in the fauna and flora
 Before beginning what an enormous nature.  
 
 Then the infant slept in the reign of herbivores.  
-And the flower and beast around him were watching.   1019  
+And the flower and beast around him were watching.  
 And the infant rested in fauna and flora.  
 And the flower and beast around him were praying.  
 
@@ -5047,7 +5158,7 @@ Then the infant slept in his youthful indolence.
 He was going to begin what eternal school.  
 
 Then the infant slept within his premier cradle.  
-He was going to begin what vicissitude.    1028  
+He was going to begin what vicissitude.  
 Then the infant slept in this very solitude  
 Before governing what an enormous beast herd.  
 
@@ -5092,7 +5203,7 @@ He was going to begin new regulations.
 He was going to begin the heart of new men.  
 
 Lost, the child slept in the depths of his first nap.  
-He was going to begin all the renewal.    1037  
+He was going to begin all the renewal.  
 To create the new God in this redoubling,  
 To create the Son of Man in the new man’s heart.  
 
@@ -5132,7 +5243,7 @@ But the daughter of the king, who played with scissors,
 Was not even rushed by this very first peril.  
 
 As slept Moses on the banks of the large Nile,  
-Then the infant slept in his impoverished cradle.     1045  
+Then the infant slept in his impoverished cradle.  
 But the daughter of the king, who played with bushels,  
 Was not even rushed by this very vast peril.  
 
@@ -5177,7 +5288,7 @@ Then the infant slept inside of this lower crypt,
 Under these poor festoons and these impoverished scrolls.  
 
 Then the governor as well as the first-born son,  
-Then the lost infant inside of his cradle.      1054  
+Then the lost infant inside of his cradle.  
 But the young princess who was with her young lady  
 Of honor did watch on the newborn infant.  
 
@@ -5222,7 +5333,7 @@ He was going to begin what immense regret.
 He was going to begin Israel’s regret.  
 
 Then the infant slept inside of his premier peace.  
-He was going to begin what immense battle.      1063  
+He was going to begin what immense battle.  
 Then the infant slept under all of these valets.  
 He was going to begin what a huge trial.  
 
@@ -5262,7 +5373,7 @@ And already the wood of elm and wood of birch
 And wood of pine were forming his very first bed.  
 
 Then the infant slept without a word or a fold.  
-He was going to begin the huge inscription.    1071  
+He was going to begin the huge inscription.  
 He was going to try the giant exception,  
 And the long resurgency of the buried man.  
 
@@ -5307,7 +5418,7 @@ He was going to apply what resignation,
 And what renouncing in the heart of every man.  
 
 He was going to inherit the Roman land  
-And the wine-dark sea and the bitter Zion hills.   1080  
+And the wine-dark sea and the bitter Zion hills.  
 He was going to invoke what resignation,  
 And what extraction in the heart of every man.  
 
@@ -5352,7 +5463,7 @@ He was going to consign in his white temples
 The total fading away of the eastern world.  
 
 He was going to inherit the western world,  
-From a transparent sea together that profound.    1089  
+From a transparent sea together that profound.  
 He was going to press under folds of this wave  
 And under all of this ocean the eastern world.  
 
@@ -5392,7 +5503,7 @@ And from all of the crushes of a hoarser voice
 And from the destruction of a gigantic world.  
 
 He was going to inherit the western world,  
-And the small fishing boats and the cargo vessels.    1097  
+And the small fishing boats and the cargo vessels.  
 He was going to swallow under a large sea  
 All of the circumspections of the eastern world.  
 
@@ -5437,7 +5548,7 @@ He was going to inherit original worlds,
 Of a creation antique and quite piled up.  
 
 He was going to inherit vaster kingdoms  
-And the prefects that are lost in the governments.    1106  
+And the prefects that are lost in the governments.  
 He was going to inherit more modest thatch  
 And the peoples bent down in all the prostrations.  
 
@@ -5482,7 +5593,7 @@ And the properties that by all our strength we push
 Up to the parvis of the holy cathedrals.  
 
 He was going to inherit the cadastral lists,  
-From the laws that we cut and those that we cut out,    1115  
+From the laws that we cut and those that we cut out,  
 And the penalties that by all our strength we push  
 Up to the parvis of the holy cathedrals.  
 
@@ -5522,7 +5633,7 @@ And the moralities that by our strength we push
 Up to the parvis of the holy cathedrals.  
 
 He was going to inherit the cadastral lists,  
-Of the most beloved hearts that we all have lost,      1123  
+Of the most beloved hearts that we all have lost,  
 Of the most cherished beings, that we have rendered  
 To the undisputed lord of high cathedrals.  
 
@@ -5567,7 +5678,7 @@ And in these lovely valleys which we are unfit
 Before falling back to the cathedral’s threshold.  
 
 He was going to inherit the cadastral lists,  
-Of our meager paths which are leaving in the stones    1132  
+Of our meager paths which are leaving in the stones  
 And who stroll all along the reeds of the rivers  
 Before returning to the cathedral’s threshold.  
 
@@ -5612,7 +5723,7 @@ Of the good ones that we win and that we break up,
 Of the dead sleeping at the feet of cathedrals.  
 
 He was going to inherit the cadastral lists,  
-Of the divisions of our parts of misery          1141  
+Of the divisions of our parts of misery  
 And of the housing estates of our lots of dust  
 And our lots of pride at the feet of cathedrals.  
 
@@ -5652,7 +5763,7 @@ In the incessant buzzing of the moving bees
 Before returning to the feet of cathedrals.  
 
 He was going to inherit the cadastral lists,  
-Of our lost pathways which go into the alleys    1149  
+Of our lost pathways which go into the alleys  
 And among water jets and among the arbors  
 Before falling back at the feet of cathedrals.  
 
@@ -5697,7 +5808,7 @@ Our titles of nobleness and fatality,
 The right that we have in the sepulcher chambers.  
 
 The steps of all of the legions had marched for him.  
-The sails of all the boats were inflated for him.      1158  
+The sails of all the boats were inflated for him.  
 For him the greatness of the autumn suns had him.  
 The sails of all of the boats for him were folded.  
 
@@ -5742,7 +5853,7 @@ He was going to inherit mercenaries,
 All the leather harnesses like the predators.  
 
 He was going to inherit heavy legions,  
-All in muscles made of iron like breast plates.    1167  
+All in muscles made of iron like breast plates.  
 He was going to inherit mercenaries,  
 All in newly made packages like predators.  
 
@@ -5782,7 +5893,7 @@ He was going to inherit the Maccabees.
 He was going to inherit mercenaries.  
 
 He was going to inherit heavy legions  
-Barded, plated, bladed like all of the breast plates.   1175  
+Barded, plated, bladed like all of the breast plates.  
 He was going to inherit mercenaries  
 Beaten, hit , tended just like all the predators.  
 
@@ -5827,7 +5938,7 @@ But these profound people, the heavy legionaires
 Paid each other to have made an immense nature.  
 
 And these shady peoples, meager mercenaries  
-Paid each other with gold, silver, wealth, and with smears.   1184  
+Paid each other with gold, silver, wealth, and with smears.  
 But these earthy peoples, the heavy legionaires  
 Paid each other to have an immense structure.  
 
@@ -5872,7 +5983,7 @@ He was going to inherit barbarian heirs.
 He was going to inherit the Latin heirs.  
 
 He was going to inherit numidian  
-Knights and Ashurbanipal and Masinissa.    1193  
+Knights and Ashurbanipal and Masinissa.  
 He was going to inherit rude Micipsa.  
 He was going to inherit high Pyramids.  
 
@@ -5912,7 +6023,7 @@ For him the old pine trees and bent themselves over.
 For him the winds of winter and autumn had fled.  
 
 And all of the steps of Caesar had marched for him,  
-From the great depths of Gaul to the shores of Memphis.   1201  
+From the great depths of Gaul to the shores of Memphis.  
 Every man succeeded at the divine son’s feet.  
 And he had come to them like a thief in the night.  
 
@@ -5957,7 +6068,7 @@ The suns of returning for him alone had it
 From Troas’s edge to Eleusis’s temple.  
 
 And all of the dreams of Plato had marched for him  
-From Socrates’s cell to Sicily’s prisons.     1210.  
+From Socrates’s cell to Sicily’s prisons.  
 All of the ideal suns for him alone had it.  
 And for him alone sang the giant Aeschylus.  
 
@@ -6002,7 +6113,7 @@ Like a negotiator governs his affairs,
 He was going to govern the works of the mind.  
 
 He was going to inherit a world still old.  
-Yet he was going to rebuild it as a child.      1219.  
+Yet he was going to rebuild it as a child.  
 As an old country person, before responding,  
 Consults the apparatus of earth and heaven.  
 
@@ -6042,7 +6153,7 @@ God who will govern another good disaster
 That all our blows of misfortune and our earthworks;  
 
 O Lord who will sort for a final register  
-Our titles of fortune and of vulgarity,       1227  
+Our titles of fortune and of vulgarity,  
 Lord who will arrange in this common disaster  
 Our titles of resentment and precarity;  
 
@@ -6087,7 +6198,7 @@ You truly dispense to us goods less natural.
 You truly spare us all your magisterium.  
 
 You truly deprive us of all our refuse.  
-You truly dress us up from all your purity.     1236  
+You truly dress us up from all your purity.  
 You truly deprive us of our investitures.  
 You truly dress us up from your severity.  
 
@@ -6132,7 +6243,7 @@ Of the palaces, castles, and the partitions.
 He was going to inherit rostrum columns.  
 
 He was going to inherit naval victories,  
-Of Crete and of Malta and of the Latin Sea.     1245  
+Of Crete and of Malta and of the Latin Sea.  
 He was going to inherit old disasters,  
 And the collapsing of the walls of Palestine.  
 
@@ -6172,7 +6283,7 @@ He was going to inherit the profound wave
 And the crushing of a temple in Palestine.  
 
 He was going to inherit nautical bends  
-And the great ship as much as the cargo on it.   1253  
+And the great ship as much as the cargo on it.  
 He was going to inherit antique wisdom  
 And the delirium as much as right reason.  
 
@@ -6217,7 +6328,7 @@ He was going to inherit Roman breaches
 And the more indigent and more unfortunate.  
 
 He was going to inherit the Latin prose.  
-He would make of it the Mass and Gregorian.   1263  
+He would make of it the Mass and Gregorian.  
 He was going to inherit the red dog rose.  
 He would make it the rose and oratorian.  
 
@@ -6262,7 +6373,7 @@ He was going to inherit the aruspice.
 He would make of it his debt and oratory.  
 
 He was going to inherit our flesh lepers.  
-He would make of them injury and contrition.   1271.  
+He would make of them injury and contrition.  
 The interior leper and the remission,  
 And the itchiness of the eternal lepers.  
 
@@ -6302,7 +6413,7 @@ The old pennons he would make of them examples.
 And the old swells he would make of them puppets.  
 
 He was going to inherit Roman breaches.  
-And the one who has nothing, a great peddling.    1279  
+And the one who has nothing, a great peddling.  
 He was going to inherit human breaches.  
 And the one who has nothing, a great salvation.  
 
@@ -6347,7 +6458,7 @@ He was going to inherit soul poverty.
 And the one who has nothing, he dies standing up.  
 
 He was going to inherit antique planking  
-And the military port and rearmaments.    1288  
+And the military port and rearmaments.  
 He was going to inherit the last boarding  
 And all the throw-downs and all of the collapsings.  
 
@@ -6376,6 +6487,11 @@ Of those who make us master and lord of the earth
 And who make us reign in all the rural cantons  
 In the name of civil rights by notary’s hands.  
 
+He was going to inherit our greedy masters,  
+Of those who make us say: A science is our own.  
+Lord we have nothing except our empty satchels  
+And the abdication of our unbending knees.  
+
 He was going to inherit paraphern goods.  
 He would make of them his dowry and his mother’s.  
 He was going to inherit a hellish palace.  
@@ -6387,7 +6503,7 @@ As we lost a paper we had in the armoire
 And which would commemorate well a poor event.  
 
 He was going to inherit cadastral name,  
-Of those who make us say so well: One earth is ours.    1297  
+Of those who make us say so well: One earth is ours.  
 O Lord we have nothing at all save our stiff knees  
 And the government of all these rural cantons.  
 
@@ -6416,13 +6532,18 @@ That we will carry off on our special galley.
 And these are not by the notes of philologies  
 That we will justify all our old carcasses.  
 
+These are not the dials and the bad compasses  
+That we will carry off on the day of this hunt.  
+This is not with canned goods and with a bad meal  
+That we will have filled up our own meager satchel.  
+
 This is not a jumble of physiologies  
 That we will carry off on the day of anger.  
 This is not the guidance of genealogies  
 That we will bring for the day of the salary.  
 
 And this will not at all be a meager compass  
-That we will consult well in its dreadful cockpit.   1305  
+That we will consult well in its dreadful cockpit.  
 And our bulwark will be another great banner.  
 And our chests will be another tabernacle.  
 
@@ -6467,7 +6588,7 @@ These are not the placards and these are not posters,
 The day of regulation and of salary.  
 
 This is not the archive and conservatory  
-That we will arm ourselves on the day of judgement.  1314.  
+That we will arm ourselves on the day of judgement.  
 And these are not the games of history professors  
 That we will win on the day of regulation.  
 
@@ -6512,7 +6633,7 @@ These are not dossiers and prothonotaries
 That we will allege at the atemporal edge.  
 
 We will have left them among their sculpture gardens  
-Among their ashtrays looking for all the ashes.   1323  
+Among their ashtrays looking for all the ashes.  
 Another will raise up our heavy mortgages.  
 Another will enfranchise our absurd burrows.  
 
@@ -6557,7 +6678,7 @@ Another will wipe off from our tables of bronze
 The dust and the blood from the sweetest first name.  
 
 Another will wipe off from the skin of our napes  
-The bluish groove made from our necklaces of bolts.    1332  
+The bluish groove made from our necklaces of bolts.  
 Another will wipe off from our lapsed tables  
 The hollowed inscription of our sweetest first name.  
 
@@ -6592,7 +6713,7 @@ Another will wipe off from the bark of the ash
 The trace of the only name that we had engraved.  
 
 But no one will wipe off from our books of sorrow  
-The trace of an _Our Father_ and of an _Hail Mary_.  
+The trace of an *Our Father* and of an *Hail Mary*.  
 Because no one will wipe off the bark of the oak  
 The trace of the torment which was reserved for us.  
 
@@ -6602,7 +6723,7 @@ Another will wipe off from the bark of willows
 The morsel of the beak and the straw of the nest.  
 
 Another will wipe off from our being’s secret  
-The trace of the torment was banished for us.    1341  
+The trace of the torment was banished for us.  
 Another will wipe off from the bark of willows  
 The scratch of the nail and the lukewarm of the nest.  
 
@@ -6626,18 +6747,23 @@ And these are not the eyes of history professors
 Who will regard us at the interrogation  
 When we will sit down on the eternal benches.  
 
+And this is not the weight they have in their balances  
+Which will tell our weights the time when we will be weighed.  
+And these are not their laws and equipollences  
+Which will make our own law when we will be so judged.  
+
 And these are not their weights and equivalences  
 Which will tell our weights the time when we will be weighed.  
 And these are not the laws and double balances  
 Which will secure the fate when we will be so dosed.  
 
-And these are their weight and their counted-balances  
+And these are their weights and their counted-balances  
 Which will then weigh all the shadows that we will be.  
 And these are not laws and prizes of excellence  
 Which will then classify the little we will make.  
 
 This is not their tent and these are not their prize room  
-That such misfortune will then be so recompensed.   1349  
+That such misfortune will then be so recompensed.  
 These are not their expertly well-balanced speeches  
 Which will rekindle us when we will be perished.  
 
@@ -6677,7 +6803,7 @@ These are not the beggars and hammock carriers
 Who will catch up to us with all their analogs.  
 
 These are not the arms that are full of glossaries  
-Which will bring back for us upon our final rafts.   1357  
+Which will bring back for us upon our final rafts.  
 These are not blue ones and onlookers at the port  
 Who will catch up to us from garrisoner hands.  
 
@@ -6722,7 +6848,7 @@ These are not their sentences of practitioners
 Who will tell our fate when we will be dosed by them.  
 
 This is not their balances made with precision  
-Which will tell our weight when we will be weighed by them.   1366  
+Which will tell our weight when we will be weighed by them.  
 This is not their sentence and not their decision  
 Which will tell our fate when we will be dosed by them.  
 
@@ -6767,13 +6893,13 @@ And our eyes will search well for this recovery
 The dazzling mantle of a young Advocate.  
 
 And our eyes will search well for the laureate soul  
-Another coverage, another covering.    1375  
+Another coverage, another covering.  
 And our eyes will search well for this recovery  
 The dazzling mantle of a young Advocate.  
 
-_Advocata nostra_, what we will be seeking,  
+*Advocata nostra*, what we will be seeking,  
 It is the recovery of a great mantle.  
-_Et spes nostra salve_, what we will be finding,  
+*Et spes nostra salve*, what we will be finding,  
 It is the door and access to a great castle.  
 
 It is not in their tent and their ambulance bed  
@@ -6807,7 +6933,7 @@ It is not by their drug and in their sleepiness
 That we will achieve all our dreams of woundedness.  
 
 It is not the degrees of their amphitheater  
-That the word and the peroration will go down.      1383  
+That the word and the peroration will go down.  
 The piece will be performed for another theater.  
 The curtain will fall down for another season.  
 
@@ -6836,10 +6962,15 @@ Who will pass before us all the divine judge.
 And it is not their lancers and their haversacks  
 Who will be our guard and our beautiful refuge.  
 
-It is not their _means_and not their jurisprudence  
+It is not their *means* and not their jurisprudence  
 That we will invoke in the eternal debate.  
 It is not their wisdom and even their prudence  
 That we will evoke in the eternal combat.  
+
+It is not their mace-bearers and briefcase carriers  
+Who will pass in our place before the divine judge.  
+It is not their bailiffs and those who bring the nags  
+Who will be our asylum and our fine refuge.  
 
 It is not their snouts, even their symbolic ones,  
 Which will have looked themselves on the divine child.  
@@ -6847,7 +6978,7 @@ It is not their nostrils, however bucolic,
 Which will have looked themselves on a triumphant king.  
 
 It is not their records, even procedural  
-That we will carry upon our meager shoulders.    1392  
+That we will carry upon our meager shoulders.  
 It is not their steels, even if they were welded  
 Which will govern us from one pole to another.  
 
@@ -6892,7 +7023,7 @@ It is not their battens and their masters of dance
 Who will make us living when we will be so dead.  
 
 It is not their tables, even the concordance,  
-Which will establish us in our supreme accord.     1401  
+Which will establish us in our supreme accord.  
 It is not their onlookers and masters of dance  
 Who will make us living when we will be so dead.  
 
@@ -6932,7 +7063,7 @@ It is not their compasses and their scroll holders
 Who will know how to find the place of the last North.  
 
 And it is not their weights and their double weighings  
-Which will tell our weight inside another balance.      1409  
+Which will tell our weight inside another balance.  
 And it is not their laws and not their naughty words  
 Which will break the seal of all the lips of silence.  
 
@@ -6964,6 +7095,11 @@ Because Jesus Christ had depended on them all.
 And we will trust in nothing save the yards of prayer  
 Because it is Jesus who nailed them to us.  
 And we will trust nothing save the yards of misery  
+Because it is Jesus who knotted them for us.  
+
+And we will trust in nothing save the yards of prayer  
+Because it is Jesus who crossed them all for us.  
+And we will trust nothing save the yards of misery  
 Because it is Jesus who looked at them for us.  
 
 And we will trust in nothing save the veils of prayer  
@@ -6972,7 +7108,7 @@ And we will trust nothing save the cords of misery
 Because it is Jesus who raged at them for us.  
 
 And we will trust in nothing save the veils of prayer  
-Because it is Jesus who left them all for us.   1418  
+Because it is Jesus who left them all for us.  
 And we will only put it on the low rivers  
 Because it is Jesus who dredged them all for us.  
 
@@ -7017,8 +7153,8 @@ And we will trust nothing save the carnal attachments
 Because it is Jesus Christ who loosed us from them.  
 
 And we will trust in nothing save eternal yards  
-Because it is Jesus who hung them all for us.     1427.  
-And we will trust nothing save the carnal maneouvers  
+Because it is Jesus who hung them all for us.  
+And we will trust nothing save the carnal maneuvers  
 Because Jesus Christ depended on them for us.  
 
 And then we fell right into the net of Peter  
@@ -7057,7 +7193,7 @@ And these will not be the lamentable beings
 Who will equip us on the day of trembling.  
 
 And these are not the sons and not the young dandies  
-Who adorn us upon the day of anger.    1435  
+Who adorn us upon the day of anger.  
 And this will not be young horses and fallow dear,  
 The day of regulation and of salary.  
 
@@ -7102,8 +7238,8 @@ This is not the workers of moles and blush sellers
 Who will then cut back for us the skin of our face.  
 
 This is not the sorcerers and apparitors  
-Who will make us to enter by the central door.   1444  
-These are not the sorcerers and solliciters  
+Who will make us to enter by the central door.  
+These are not the sorcerers and solicitors  
 Who will reanimate for us our dead carcass.  
 
 And these will not be the master leather-tiers  
@@ -7147,7 +7283,7 @@ This is not the reliefs of their meager feast-days
 Which will reanimate all our desouled bodies.  
 
 This is not their dampness which will seek our fevers  
-Among the orange trees and the thick myrtle trees.   1453  
+Among the orange trees and the thick myrtle trees.  
 This is not their muzzles which will seek our lips  
 In order to come to pose there our kiss of peace.  
 
@@ -7187,7 +7323,7 @@ And this will not be these poor grimaces,
 The day of the distress and of omnipotence.  
 
 And this will not be then the poor plumassiers  
-Who will remake the bed of our inadvertence.    1461  
+Who will remake the bed of our inadvertence.  
 And this will not be then these meager earthworkers,  
 The day of justice and the day of competence.  
 
@@ -7232,7 +7368,7 @@ And these will not be the masters of the inquests
 Who will mount us that we are unworthy.  
 
 And these will not be the masters of eloquence  
-Who will speak for us in the final tournaments.   1470  
+Who will speak for us in the final tournaments.  
 And this will not be the people of consequence  
 Who will harness us down on our final harness.  
 
@@ -7261,6 +7397,11 @@ Which will make us move inside of our appartments.
 These are not the rustlers and the badge guards  
 Who will come to find us in the departments.  
 
+These are not the gawkers and the most worthy men  
+Who will come to find us inside our rottenness.  
+These are not the beadles and those who bring cuttings  
+Who will come to find us in our wheat and our vines.  
+
 And these will not be the masters of the requests  
 Which will align us then in the final design.  
 And these will not be the masters of the inquests  
@@ -7272,7 +7413,7 @@ These are not the courtiers with their swinging arms
 By the door of horns and by the door of amber.  
 
 These are not the porters and the grand chamberlains  
-By the door of ivory and by the door of the horns.    1479  
+By the door of ivory and by the door of the horns.  
 These are not the courtiers with their swinging arms  
 By the door of oak and the ornamented doors.  
 
@@ -7312,7 +7453,7 @@ These are not the thrift stores and not the gift holders
 Who will then reanimate a buried body.  
 
 These are not the tripe sellers and the gut holders  
-Who will come to untangle the thread of entrails.   1487  
+Who will come to untangle the thread of entrails.  
 These are not the firefighters and hose-holders  
 Who will come to find us among the funerals.  
 
@@ -7357,7 +7498,7 @@ These are not the troopers and the cartridge holders
 Which will then reanimate a buried being.  
 
 And these are not their barbers and their modern soap  
-Which will make us the hair, and the leather and the skin.   1496  
+Which will make us the hair, and the leather and the skin.  
 And this will not be their pavilions at half-mast  
 Which will replace us within all our unique flags.  
 
@@ -7402,7 +7543,7 @@ And this will not be their cords of long necklaces
 Who will reattach our double nature to us.  
 
 And this will not be sons of apothecaries  
-Who will pick us up on the edge of a pavement.   1505  
+Who will pick us up on the edge of a pavement.  
 And these will not be the dreadful antiquarians  
 Who will pick us up at the bottom of armrests.  
 
@@ -7442,7 +7583,7 @@ This is not the candle and the voiceless lantern
 Which will repulse for us the sun of tomorrow.  
 
 This is not their boron and vapors of sulfur  
-Which will come to whiten us from our abjections.   1513  
+Which will come to whiten us from our abjections.  
 And this is not their chlorine and their objections  
 Which will come and pull us from the chasm’s bottom.  
 
@@ -7487,7 +7628,7 @@ And this will not be their impoverished heresies
 Which will come to look for us under the last vault.  
 
 And these will not then be their meager fantasies  
-Which will then guide our steps towards a new century.    1522  
+Which will then guide our steps towards a new century.  
 And this will not then be all their flattened frenzies  
 Which will come to look for us under the last vault.  
 
@@ -7532,7 +7673,7 @@ And this is not then in their ashes of soda
 That we will go to wash all our pale jealousies.  
 
 And this will not then be in their paralysis  
-That we will go look for the game of our soft neck.   1531  
+That we will go look for the game of our soft neck.  
 And this will not be in their abdominal dropsy  
 That we will recover with a caduceus strength.  
 
@@ -7572,7 +7713,7 @@ And it is here nearby, inside a narrow pit,
 That a grand constable will come to find for us.  
 
 And this will not then be among their heresies  
-That we will research for our final destiny.   1539  
+That we will research for our final destiny.  
 And this will not then be in their Melanesias  
 That we will see rise up on our final morning.  
 
@@ -7617,7 +7758,7 @@ And this will not be these simulated grandeurs
 Which will introduce us to absolute grandeurs.  
 
 And this will not be simulated tenderness  
-Which will replace for us a word from our mother.  1548  
+Which will replace for us a word from our mother.  
 And this will not be simulated distresses  
 Which will replace for us an august misery.  
 
@@ -7662,7 +7803,7 @@ And this will not be on the bench of the rowers
 That we will heat ourselves in the fire of dry hearts.  
 
 And this will will not then be the colorless tinkers  
-Who will refit for us our final vessel.     1557  
+Who will refit for us our final vessel.  
 And this will not be the colorless embalmers  
 Who will restore for us our very first cradle.  
 
@@ -7699,12 +7840,12 @@ Who will come pull us from this kingdom of shadows.
 And this will not then be from these perfect cleaners  
 Who will come to find us among the detritus.  
 And this will not then be these master gravediggers  
-Who will recite well for us our final _Agnus_.  
+Who will recite well for us our final *Agnus*.  
 
 And this will not then be these delicate authors  
-Who will come to find us in our final humus.    1565  
+Who will come to find us in our final humus.  
 And this will not be these scholarly candidates  
-Who will recite well for us our final _Deus_.  
+Who will recite well for us our final *Deus*.  
 
 And this will not be the dresses of the lawyers  
 Who will come to find us in our final humus.  
@@ -7747,7 +7888,7 @@ This is not their arrogance and lovely presence
 Which will come to find us in the base of sewers.  
 
 And this will not be their old cistern foundations  
-Which will then replace for us a far deeper source.   1574  
+Which will then replace for us a far deeper source.  
 And this will not then be the first kings of the world  
 That will then make us pass to the final postern.  
 
@@ -7792,7 +7933,7 @@ And this will not be the hunters of the conquests
 Who will weigh for us both the gram and the scruple.  
 
 And this will not be the brokers of justice folk  
-Who will rule for us the order and procedure.        1583  
+Who will rule for us the order and procedure.  
 And this will not be the searchers of the hitches  
 Who will come to find us in trouble and in filth.  
 
@@ -7832,7 +7973,7 @@ And this will not be the carriers of constraint
 Who will teach all of us with a term that I know.  
 
 And this will not be all of the corset covers  
-Who will tear us away from another embrace.   1591  
+Who will tear us away from another embrace.  
 And this is not their cords and not their entwining  
 Which will teach us all the single knot that I know.  
 
@@ -7877,7 +8018,7 @@ And this will not be all the master houseworkers
 Which will make our firm and will make our patronage.  
 
 And these will not be the bearers of the saddlebags  
-Which will introduce us by the doors of maple.           1600  
+Which will introduce us by the doors of maple.  
 And this will not be the lovers of the crooked nails  
 Who will teach us an unalterable choir.  
 
@@ -7922,14 +8063,14 @@ And this will not be all of their colorful troops
 Who will come to raise us out of a sordid death.  
 
 And this will not be all the casquets with the good beaks  
-Who will replace for us the triple _Gloria_.   1609  
+Who will replace for us the triple *Gloria*.  
 And this is not then all of their salamalecs  
-Who will replace for us an _Ave, Maria_.  
+Who will replace for us an *Ave, Maria*.  
 
 And this will not be the illustrious white beaks  
-Who will replace for us the triple _Hosanna_.  
+Who will replace for us the triple *Hosanna*.  
 And this will not be all of their salamalecs  
-Who will replace for us a _Salve, regina_.  
+Who will replace for us a *Salve, regina*.  
 
 And this will not be their illustrious good words  
 Which will then replace for us a majestic speech.  
@@ -7949,6 +8090,11 @@ Which will come to find us deep inside the hamlets.
 And this will not then be their vague hyperboles  
 Which will replace for us such an authentic Word.  
 And this will not be all of their tools for farming  
+Which will have bound for us our own eternal sheaf.  
+
+And this will not then be these amateurs of words  
+Who will replace for us the august parable.  
+And this will not be their agricultural fair  
 Which will replace for us our day of all the Twigs.  
 
 And this will not be the inventors of gestures  
@@ -7957,7 +8103,7 @@ And this will not be the complimentarians
 Who will come find us in deplorable remains.  
 
 And this will not be the debtors of the gestures  
-Who will come find us in elementary bodies.   1617  
+Who will come find us in elementary bodies.  
 And this will not be all the supplementaries  
 Who will come find us in lamentable remains.  
 
@@ -8002,7 +8148,7 @@ And this will not be all these frail aspiring ones
 Who will go and fight in the reeds of the river.  
 
 And this will not be all these very thin suitors  
-Who will pursue well this falsely perceived widow.   1626  
+Who will pursue well this falsely perceived widow.  
 And this will not be all these frail aspiring ones  
 Who will be able to triumph in the last test.  
 
@@ -8047,7 +8193,7 @@ These are not the scholars and the masters of study
 Who will come to find us when we will be afraid.  
 
 It is not their dusky skin and their polished face  
-Which will come to find us inside our burial.     1635  
+Which will come to find us inside our burial.  
 This is not their flat skin and their bewilderment  
 Which will come to raise us from our melancholy.  
 
@@ -8087,7 +8233,7 @@ And this will not then be their eternal study
 Who will not prevent them being the orators.  
 
 This is not the creamy and great geographies  
-Who will come to find us inside our lost country.  1643  
+Who will come to find us inside our lost country.  
 This is not the foamy ones and beautiful maps  
 Who will be able to raise relaxed members.  
 
@@ -8118,6 +8264,11 @@ Who will be able to raise our relaxed members.
 
 And this will not be the makers of epigraphs  
 Who will introduce us to the source of being.  
+And this will not be the stenobiographers  
+Who will come to find us in the beech and bramble.  
+
+And this will not be the telephonographers  
+Who will introduce us to the roots of being.  
 And this will not be the stenologographers  
 Who will come to find us in the beech and bramble.  
 
@@ -8127,7 +8278,7 @@ And this will not then be all their formal vigor
 Which will be able to raise our rotten members.  
 
 And this will not then be their interrupted words  
-Which will then make us win the central part of it.  1652  
+Which will then make us win the central part of it.  
 And this will then not be all their severed vigor  
 Who will be able to raise our rotten members.  
 
@@ -8166,8 +8317,13 @@ Which will take us away in a final assault.
 And this will not then be all their vain balistics  
 Which will make us jump in a final projection.  
 
+And this will not then be their doubtful practices  
+Which will take us away in a final impulse.  
+This is not their program and this is not their plan  
+Which will replace for us our own hard dogmatics.  
+
 And this will not then be their softer pragmatics  
-Which will take us away in a final assault.     1660  
+Which will take us away in a final assault.  
 And this will not be their hieratic gestures  
 Which will make us jump a step from the final jump.  
 
@@ -8207,7 +8363,7 @@ This is not their distress and not their idleness
 Which will then walk around all of our dead remains.  
 
 And this will not be these powerful thousand-feet  
-Who will then walk around among our pale faces.  1669  
+Who will then walk around among our pale faces.  
 And this will not then be the illustrious troops  
 Who will pick us up from our sordid carcasses.  
 
@@ -8252,7 +8408,7 @@ And this will not be the impoverished bakers
 Who will then cut for us the bread of earthly loves.  
 
 And this will not then be the noble foreigners  
-Who will then bake for us the bread of each day.   1678  
+Who will then bake for us the bread of each day.  
 And this will not be the impoverished bakers  
 Who will then cut for us the bread of carnal loves.  
 
@@ -8287,12 +8443,17 @@ And this will not then be all of the half-colonels
 Who will know to carry the undivided fort.  
 
 And this will not then be the falsely passionate ones  
+Who will know how to carry the heart of the house.  
+And this will not then be the falsely rational ones  
+Who will know how to carry the heart of reason.  
+
+And this will not then be the falsely passionate ones  
 Who will know how to greet the heart of their season.  
 And this will not then be the falsely rational ones  
 Who will know how to greet the heart of their reason.  
 
 And this will not be the unipersonal ones  
-Who will then know how to greet the triple person. 1687  
+Who will then know how to greet the triple person.  
 And this will not then be the falsely carnal ones  
 Who will know how to receive an impoverished crown.  
 
@@ -8332,7 +8493,7 @@ And this will not then be all of their flannel vests
 Who will know how to greet them with the thrill of death.  
 
 And this will not then be the shady sentinels  
-Who will guard the warhead and fort battlements.   1695  
+Who will guard the warhead and fort battlements.  
 And this will not then be all of their flannel vests  
 Who will know how to greet them with the lips of death.  
 
@@ -8377,7 +8538,7 @@ And this will not be the constructors of phases
 Who will then come to give to us our kiss of peace.  
 
 And this will not be these antiphrase makers  
-Who will come to find us under the thick shadows.   1704  
+Who will come to find us under the thick shadows.  
 And this will not then be their soft paraphrases  
 Which will come to cut up the genus and species.  
 
@@ -8422,7 +8583,7 @@ And this will not then be all of their amused lips
 Which will then come to give to us our kiss of peace.  
 
 And this will not be their little, saucy faces  
-Which will come to find us under the chaste cypress.  1713  
+Which will come to find us under the chaste cypress.  
 And this will not then be all of their fluffy lips  
 Which will then come to give to us our kiss of peace.  
 
@@ -8462,7 +8623,7 @@ And these will not then be in these broken lips
 That we will then ask to give us our kiss of peace.  
 
 And these will not be the resellers of exits  
-Who will come to find us under the chaste cypress. 1721  
+Who will come to find us under the chaste cypress.  
 And these will not then be in their disjointed lips  
 Who will then come to give to us our kiss of peace.  
 
@@ -8507,7 +8668,7 @@ These are not the canvas workers and the farmers
 Who will come find us under bramble and roses.  
 
 These are not the gabiers and the wine growers  
-Who will come to find us among hollyhocks.    1730  
+Who will come to find us among hollyhocks.  
 These are not barbers and horticulturalists  
 Who will unlace us from lilacs and from roses.  
 
@@ -8552,7 +8713,7 @@ And this will not then be all of the gloved mittens
 Who will then break down a final door for us all.  
 
 And this will not then be all of the frail captains  
-Which will then bring us back to the poor and strong place.   1739  
+Which will then bring us back to the poor and strong place.  
 And this will not then be all of the gloved mittens  
 Who will know to bring together the last cohort.  
 
@@ -8587,7 +8748,12 @@ And this will not then be all of the gloved mittens
 Who will then snatch us all up from a poor distress.  
 
 And this will not then be the bold captains  
-Who will bring us back into the unique and strong place.   1747  
+Who will then take for us the unbending fortress.  
+And this will not then be all of the gloved mittens  
+Who will then snatch us all up from a soft distress.  
+
+And this will not then be the bold captains  
+Who will bring us back into the unique and strong place.  
 And this will not then be all of the gloved mittens  
 Who will then come to find us in the profound vase.  
 
@@ -8632,7 +8798,7 @@ And this will not then be on all of their sweet lips
 That we will then ask well for our own kiss of peace.  
 
 And this will not be in their indented faces  
-Which will come to find us under the thick elm trees. 1756  
+Which will come to find us under the thick elm trees.  
 And this is not their teeth and mother-of-pearl lips  
 Who will then come to give to us our kiss of peace.  
 
@@ -8678,7 +8844,7 @@ That we will then collide in the horizon’s wall.
 
 And this will not be the guardians of prison  
 Who will then call us at the threshold of our jail.  
-And this will not be what is over their shoulders.  1765  
+And this will not be what is over their shoulders.  
 That we will contemplate an immense horizon.  
 
 And this will not be the guardians of prison  
@@ -8717,7 +8883,7 @@ In the name of your grace and of the first author.
 In the name of our pain and our gloomy anguish.  
 
 They will not go to find in the final alcove  
-The name which distinguishes us and loses us.     1773.  
+The name which distinguishes us and loses us.  
 The name which assembles us all and which serves us.  
 The name which pleases us and the one which saves us.  
 
@@ -8762,7 +8928,7 @@ And the sassiest will be the good apostle.
 And our final suns will then be on their declines.  
 
 And us Parisians we will follow another.  
-And we will spin softly we other clever ones.  1782  
+And we will spin softly we other clever ones.  
 And the stupidest will be the good apostle.  
 And the suns of winter will be on their decline.  
 
@@ -8807,7 +8973,7 @@ Among the men of arms and the senior curates
 The other is dead amid an immense contest.  
 
 Eyes on a cross, without hate and without discourse,  
-The one is dead amid such an older parish.   1791  
+The one is dead amid such an older parish.  
 The eyes on a cross, after some sort of discourse,  
 The other is dead amid an older parish.  
 
@@ -8847,7 +9013,7 @@ His beautiful hair knotted by the killer’s hand,
 The other is dead amid a faithful people.  
 
 These eyes which had watched so many of the swallows  
-No longer watch any save gifts of the Spirit.  1799  
+No longer watch any save gifts of the Spirit.  
 These eyes which had watched so many of the swallows  
 No longer watch any save to see Jesus Christ.  
 
@@ -8856,7 +9022,7 @@ The one is dead amid all christianity.
 Diligent shepherd and tireless guardian,  
 The other, dead, amid all christianity.  
 
-Diligent shepherd, grandma and parishioner,  
+Vigilent shepherd, grandma and parishioner,  
 The one is dead amid all christianity.  
 Diligent shepherd, child and parishioner,  
 The other, dead, amid all christianity.  
@@ -8876,6 +9042,11 @@ The most attached to gifts of the Holy Spirit.
 The most displayed to the book of the apostle.  
 And the most approached to the heart of Jesus Christ.  
 
+And we other French, we will follow our own ones.  
+The most acquainted with gifts of the Holy Spirit.  
+The most attested to the book of the apostle.  
+And the most imitated in the heart of Jesus Christ.  
+
 In a valley sown well with birch trees and beech trees.  
 The one is then dead amid a prostrate people.  
 On a scaffolding of birch trees and beech trees  
@@ -8887,13 +9058,13 @@ Amid the soldiers, executioners, and priests,
 The other is dead amid a cast-off people.  
 
 In the proper land of his simple ancestors  
-The one is dead amid a people who were crowned. 1808.  
+The one is dead amid a people who were crowned..  
 Amid the doctors and the scholars and the traitors  
 The other is dead amid a ransomed people.  
 
 In the proper country of his work of the fields  
 The one is dead amid a well fashioned people.  
-_Under the darting gaze of all of the windows_  
+*Under the darting gaze of all of the windows*  
 The other is dead amid a pardoned people.  
 
 Amid the flock of the sheep led by its pastors,  
@@ -8933,7 +9104,7 @@ The other is dead amid the plebs of Christians.
 
 Diligent and attentive and candid doyenne,  
 The one is dead amid such a great assembly.  
-Diligent and attentive and young citizen,  1817  
+Diligent and attentive and young citizen,  
 The other is dead amid a great assembly.  
 
 And the one was wrinkled and it was an ancient.  
@@ -8972,7 +9143,7 @@ And to make a woman and make a grandmother.
 And to cut the borders of our absolute age.  
 
 And the earth is charged, and it is there its office,  
-To cut the borders of our real and true age,   1825  
+To cut the borders of our real and true age,  
 Without any device or any artifice,  
 From the first day of Kings until the last Noel.  
 
@@ -9017,7 +9188,7 @@ Which introduces us nearby the greatest king
 And which makes the route of all of our overruns.  
 
 And the earth registers and it makes the statement.  
-It inscribes for ever the hollowed inscription.    1834  
+It inscribes for ever the hollowed inscription.  
 From the spiritual bread and from the mustard seed  
 She makes the inventory and the description.  
 
@@ -9062,7 +9233,7 @@ It is she who retreats to the soul’s horizon
 The immense destiny of temporal Paris.  
 
 Nothing can supply all of these registrations  
-As well as this inscription and experience.     1843  
+As well as this inscription and experience.  
 Nothing can replace all of the dates of payment  
 And the procession and the enumeration.  
 
@@ -9102,7 +9273,7 @@ As a king hesitates between prerogatives
 And does not know which makes the most lovely challenge.  
 
 And the one in paradise has the age God wants.  
-God only chooses between these beautiful shares. 1851  
+God only chooses between these beautiful shares.  
 As a king hesitates between such bailiwicks  
 And does not know which will receive his confession.  
 
@@ -9147,7 +9318,7 @@ Or if it is the season of profound plowing,
 Or the sway from the wind of the vast harvesters,  
 
 And as we do not know between all the honors  
-What we love best, if it is a nice ice sheet,    1860  
+What we love best, if it is a nice ice sheet,  
 Or the expansive snow far from the flat country,  
 Or the gathering of the moronic gleaners.  
 
@@ -9192,7 +9363,7 @@ And for which to hold and if he really must put
 The love of the father after the love of God.  
 
 So God does not know between such beautiful days,  
-From loveliest child to loveliest grandma,  1869  
+From loveliest child to loveliest grandma,  
 What he then loves the best with all of his loves,  
 If he does not love best an errant, single soul.  
 
@@ -9232,7 +9403,7 @@ In the valley seeded with birch and with beech trees
 Happy are those who could form well a final wish.  
 
 And the one in heaven has the age that God wants.  
-Happy are people here who will see it appear. 1877  
+Happy are people here who will see it appear.  
 As a beloved girl at the divine master’s feet  
 And who will formulate a perishable wish.  
 
@@ -9277,7 +9448,7 @@ Because this statesman and this military chief
 Was never a humble and courageous child.  
 
 And the other in heaven is just a young child  
-Such it is that she leaves from the youthful Lorraine.   1886.  
+Such it is that she leaves from the youthful Lorraine.  .  
 Because still this man of war and this great captain  
 Was never a humble and courageous child.  
 
@@ -9322,7 +9493,7 @@ Such that we saw her at her cottage’s threshold,
 Or we saw her among her frail and leaping herds.  
 
 Because this great general won twenty battles  
-As we win heaven and then this triumphant chief  1895  
+As we win heaven and then this triumphant chief  
 Under the beaten helmet, under the chain mail  
 Was never more than a humble, courageous child.  
 
@@ -9362,7 +9533,7 @@ When this great general and this triumphant chief
 Will gather his troops at the feet of our master.  
 
 And the one is dead one night, January 3rd.  
-All of a people assembled watched her dying.    1903  
+All of a people assembled watched her dying.  
 The bourgeois, the peasant, the shepherd, and herdsmen  
 Were crying and silent and watched as she parted.  
 
