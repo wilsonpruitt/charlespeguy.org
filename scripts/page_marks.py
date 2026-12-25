@@ -47,7 +47,7 @@ def spot(b, at):
     return at
 
 # page numbers read by eye on the scans while proofreading: volume -> [(first image, last image, image minus number)]
-SEEN = {'s1cahiersdelaqui05pg': [(6, 77, 5)], 's2cahiersdelaquinz05pg': [(366, 419, 365)]}
+SEEN = {'s1cahiersdelaqui05pg': [(6, 77, 5)], 's2cahiersdelaquinz11pg': [(346, 397, 345)], 's2cahiersdelaquinz05pg': [(366, 419, 365)]}
 
 def main(apply):
     M = json.load(open(IA + 'page-map.json')); add_roman(M)
