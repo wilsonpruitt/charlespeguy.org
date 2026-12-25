@@ -46,8 +46,17 @@ def spot(b, at):
     while at and b[at-1] in '*_«"“‘(\u00a0\u202f—': at -= 1
     return at
 
+# page numbers read by eye on the scans while proofreading: volume -> [(first image, last image, image minus number)]
+SEEN = {'s1cahiersdelaqui05pg': [(6, 77, 5)]}
+
 def main(apply):
-    M = json.load(open(IA + 'page-map.json')); add_roman(M); by = collections.defaultdict(list)
+    M = json.load(open(IA + 'page-map.json')); add_roman(M)
+    for v in SEEN:
+        for a, z, off in SEEN[v] if v in M else []:
+            for p in M[v]:
+                if a <= p['n'] <= z:
+                    assert p['num'] in (None, p['n'] - off), (v, p['n']); p['num'] = p['n'] - off
+    by = collections.defaultdict(list)
     for v in M:
         for p in M[v]:
             if p['piece'] and p['at'] is not None and p['num'] is not None and not p['absent']: by[p['piece']].append(p)

@@ -6,13 +6,13 @@ title: La Consultation internationale ouverte à la Petite République sur l'aff
   Dreyfus et le cas Millerand
 author: charles-peguy
 isAvertissement: false
-wordCount: 22346
-sourceProvenance: "Archive.org s1cahiersdelaqui05pg leaves 7-80 (printed p.1-74), vision re-OCR (Opus 4.8) 2026-06-20 — 3-batch transcription; replaces noisy prior OCR"
+wordCount: 22648
+sourceProvenance: "Archive.org s1cahiersdelaqui05pg leaves 7-80 (printed p. 1-72) and the inside back cover; every page proofread against the scan 2026-12-25"
 ---
 
 # LA CONSULTATION INTERNATIONALE
 
-*La Petite République* du jeudi 20 juillet avait publié la communication suivante :
+[p. 1] *La Petite République* du jeudi 20 juillet avait publié la communication suivante :
 
 ### Lettre du citoyen Anseele
 
@@ -34,55 +34,55 @@ La même *Petite République* avait donné les citations suivantes :
 
 Le *Vorwaerts* publie le manifeste du Parti ouvrier français et du Parti socialiste révolutionnaire et le fait suivre des commentaires que voici :
 
-Nous ne pouvons qu’exprimer l’espoir que nos camarades français tireront de cette crise cette leçon que *l’unité d’action n’est pas possible sans l’unité d’organisation*. Et comme Jaurès, dans le numéro précédent de *la Petite République*, se prononce pour la création d’une organisation unique qui rendrait impossible à l’avenir tous les incidents comme l’entrée de Millerand dans un ministère sans *une décision de l’ensemble du parti*, nous ne perdons pas l’espoir que les antagonismes seront résolus par là.
+Nous ne pouvons qu’exprimer l’espoir que nos camarades français tireront de cette crise cette leçon que *l’unité d’action n’est pas possible sans l’unité d’organisation*. Et comme Jaurès, dans le numéro précédent de *la Petite République*, se prononce pour la création d’une organisation unique qui rendrait impossible à l’avenir tous les incidents comme l’entrée de Millerand dans un ministère sans *une décision [p. 2] de l’ensemble du parti*, nous ne perdons pas l’espoir que les antagonismes seront résolus par là.
 
 ### L’*Avanti*
 
 L’*Avanti* de Rome, organe central du parti socialiste italien, consacre à la crise qui travaille en ce moment le socialisme français un long article que nous traduisons presque en entier, laissant de côté seulement les citations empruntées au premier article de Jaurès sur la question.
 
-L’article de l’*Avanti*, quoique signé du citoyen Bonomi, doit s’être interprété comme l’expression de la pensée de la rédaction tout entière et avant tout autre de l’avis du député Bissolati, directeur du journal, un des socialistes les plus méritants, écrivain et penseur en même temps qu’un lutteur, toujours prêt à payer de sa personne, à accepter la bataille sans compter les dangers, parce qu’il pense comme nous que la lutte de tout instant est un devoir pour le Parti socialiste.
+L’article de l’*Avanti*, quoique signé du citoyen Bonomi, doit être interprété comme l’expression de la pensée de la rédaction tout entière et avant tout autre du député Bissolati, directeur du journal, un des socialistes les plus méritants, écrivain et penseur en même temps qu’un lutteur, toujours prêt à payer de sa personne, à accepter la bataille sans compter les dangers, parce qu’il pense comme nous que la lutte de tout instant est un devoir pour le Parti socialiste.
 
-Après avoir rappelé la surprise produite par la publication du manifeste de Guesde et Vaillant, l’*Avanti* reconnaît que l’accusé principal demeure Dreyfus, coupable d’avoir entrepris seul la lutte en faveur de Dreyfus contre toutes les réactions coalisées.
+Après avoir rappelé la surprise produite par la publication du manifeste de Guesde et Vaillant, l’*Avanti* reconnaît que l’accusé principal demeure Jaurès, coupable d’avoir entrepris seul la lutte en faveur de Dreyfus contre toutes les réactions coalisées.
 
 Qui ne comprend que le grand dupeur du prolétariat est Jaurès et que la politique de compromissions n’est autre chose que la défense de la République et l’intervention dans la lutte entre la réaction et la liberté ?
 
-Guesde, Vaillant et Lafargue ont cette conception de la lutte de classe que le prolétariat ne doit pas participer aux luttes des fractions bourgeoises sous peine de modifier son caractère et de perdre de vue son but. Il doit demeurer neutre, marquer les grandes batailles de la vie politique moderne, frapper ses coups des adversaires avec la même impartialité qu’un témoin qui assiste à un duel, tirer des victoires et des défaites des adversaires les conséquences qui servent son but. Mais le prolétariat ne doit jamais sortir de la tour d’ivoire de son idéal pour défendre la liberté menacée par la réaction, l’innocence opprimée par le mensonge, la République étouffée par le militarisme, la vérité offusquée par les ténèbres.
+Guesde, Vaillant et Lafargue ont cette conception de la lutte de classe que le prolétariat ne doit pas participer aux luttes des fractions bourgeoises sous peine de modifier son caractère et de perdre de vue son but. Il doit demeurer neutre dans les grandes batailles de la vie politique moderne, marquer les coups des adversaires avec la même impartialité qu’un témoin qui assiste à un duel, tirer des victoires et des défaites des adversaires les conséquences qui servent son but. Mais le prolétariat ne doit jamais sortir de la tour d’ivoire de son idéal pour défendre la liberté menacée par la réaction, l’innocence opprimée par le mensonge, la République étouffée par le militarisme, la vérité offusquée par les ténèbres.
 
 A l’heure du danger, lorsque dans les nouveaux comités de salut public on appellera les socialistes à prendre la responsabilité du pouvoir, il faudra répondre toujours *non*.
 
-*Non* aux démocrates, *non* aux radicaux, *non* à tous ceux qui ne sont pas des prolétaires victorieux en train d’instaurer le régime collectiviste. Est-ce qu’ils ont, peut-être, l’intention de discuter si Millerand, en participant à un cabinet de défense républicaine, a cédé à une nécessité suprême créée par les événements, ou bien s’il a suivi seulement son ambition ? Les guesdistes ne se soucient pas de rechercher cela : ils affirment qu’aucun socialiste ne peut aller au pouvoir sinon avec un gouvernement socialiste. Et puis, que leur importe un Dreyfus ? Il est — écrivait il y a quelques jours Lafargue — un fils de la bourgeoisie et nous devons nous occuper des enfants du prolétariat dont beaucoup souffrent autant que lui et plus que lui. Lutte de classe donc et dans sa signification la plus étroite : que chacun lutte pour les siens, que chacun enterre ses morts.
+[p. 3] *Non* aux démocrates, *non* aux radicaux, *non* à tous ceux qui ne sont pas des prolétaires victorieux en train d’instaurer le régime collectiviste. Est-ce qu’ils ont, peut-être, l’intention de discuter si Millerand, en participant à un cabinet de défense républicaine, a cédé à une nécessité suprême créée par les événements, ou bien s’il a suivi seulement son ambition ? Les guesdistes ne se soucient pas de rechercher cela : ils affirment qu’aucun socialiste ne peut aller au pouvoir sinon avec un gouvernement socialiste. Et puis, que leur importe un Dreyfus ? Il est — écrivait il y a quelques jours Lafargue — un fils de la bourgeoisie et nous devons nous occuper des enfants du prolétariat dont beaucoup souffrent autant que lui et plus que lui. Lutte de classe donc et dans sa signification la plus étroite : que chacun lutte pour les siens, que chacun enterre ses morts.
 
-Mais cette lutte de classe de Guesde et Vaillant, qui paraît un féroce défi de guerre et semble devoir continuer sans trêve ni merci, se résout en définitive dans l’attente la plus stérile. Elle ressemble à notre paix armée pendant laquelle les généraux, lorsqu’ils veulent faire quelque chose, n’ont d’autres moyens que de se faire arrêter comme espions.
+Mais cette lutte de classe de Guesde et Vaillant, qui paraît un féroce défi de guerre et semble devoir continuer sans trêve ni merci, se résoud en définitive dans l’attente la plus stérile. Elle ressemble à notre paix armée pendant laquelle les généraux, lorsqu’ils veulent faire quelque chose, n’ont d’autres moyens que de se faire arrêter comme espions.
 
 Le reproche de Jaurès est précisément celui-ci : « A l’instant même où les luttes politiques se rallument dans toute l’Europe avec une étrange fréquence et partout poussent des forces nouvelles, même là où le sol paraissait plus réfractaire et plus dur, c’est se rendre stériles par sa propre volonté, c’est se fermer l’avenir que de se retrancher du monde pour s’extasier dans la contemplation de l’avenir, en laissant tomber de temps en temps de son observatoire solitaire quelque prophétie sur les événements de la vie quotidienne. »
 
 Le conflit entre les amis de Guesde et ceux de Jaurès est donc inconciliable : ou bien les socialistes français acceptent de se mêler à toutes les luttes tout en gardant leur idéal, ou bien ils désertent le champ de la véritable lutte politique et se renferment dans l’affirmation monotone de leur succès à venir. Entre les deux tendances il n’y a pas de milieu et il est même à souhaiter que la décision soit claire et sans équivoque.
 
-Pour ce qui concerne notre opinion, il n’y a pas de doute possible. Sans vouloir nous octroyer le droit d’intervenir en qualité de juges dans les différends des socialistes français… nous sommes pour la participation du prolétariat à toutes les luttes politiques, à tous les grands conflits sociaux qui se préparent en Europe.
+[p. 4] Pour ce qui concerne notre opinion, il n’y a pas de doute possible. Sans vouloir nous octroyer le droit d’intervenir en qualité de juges dans les différends des socialistes français… nous sommes pour la participation du prolétariat à toutes les luttes politiques, à tous les grands conflits sociaux qui se préparent en Europe.
 
-Un parti qui veut avoir pour lui l’avenir ne peut pas s’écarter du monde et ne peut non plus vivre toujours dans la crainte que tout contact ébouriffe sa chevelure bien peignée. L’ancienne conception — que la lutte de classe se manifeste avec la concentration de tous les partis bourgeois en un seul bloc réactionnaire, tandis que les prolétaires du monde entier montent avec un mouvement parallèle à l’assaut de toutes les forteresses du pouvoir — est désormais sûrement détruite par l’expérience. Ce qui pourra peut-être se réaliser pendant l’agonie du régime capitaliste n’est pas vrai pendant la préparation de cet avenir éloigné.
+Un parti qui veut avoir pour lui l’avenir ne peut pas s’écarter du monde et ne peut non plus vivre toujours dans la crainte que tout contact ébouriffe sa chevelure bien peignée. L’ancienne conception — que la lutte de classe se manifeste avec la concentration de tous les partis bourgeois en un bloc réactionnaire, tandis que les prolétaires du monde entier montent avec un mouvement parallèle à l’assaut de toutes les forteresses du pouvoir — est désormais sûrement détruite par l’expérience. Ce qui pourra peut-être se réaliser pendant l’agonie du régime capitaliste n’est pas vrai pendant la préparation de cet avenir éloigné.
 
-Nous autres socialistes nous avons trouvé dans cette vieille Europe des partis en lutte, des révolutions accomplies, des révolutions initiées, des conquêtes réalisées au nom de la liberté. des ruines soigneusement gardées par la réaction. Nous avons trouvé tous les restes de plusieurs siècles d’histoire, et derrière elles l’enchevêtrement de choses et d’idées une classe sans aspirations à elle, sans une ligne de conduite à elle, esclave de tous les conquérants qui eussent voulu l’appeler afin qu’elle pesât de sa force dans les combats de l’histoire humaine. Eh bien nous l’avons éduquée cette classe de prolétaires, nous lui avons imprimé une direction et donné un but, nous l’avons soustraite à jamais aux tromperies des dupeurs.
+Nous autres socialistes nous avons trouvé dans cette vieille Europe des partis en lutte, des révolutions accomplies, des révolutions initiées, des conquêtes réalisées au nom de la liberté, des ruines soigneusement gardées par la réaction. Nous avons trouvé tous les restes de plusieurs siècles d’histoire… et derrière cet enchevêtrement de choses et d’idées une classe sans aspirations à elle, sans une ligne de conduite à elle, esclave de tous les conquérants qui eussent voulu l’appeler afin qu’elle pesât de sa force dans les combats de l’histoire humaine. Eh bien nous l’avons éduquée cette classe de prolétaires, nous lui avons imprimé une direction et donné un but, nous l’avons soustraite à jamais aux tromperies des dupeurs.
 
 Mais devons-nous prétendre peut-être que, parce que nous avons accompli et accomplissons encore cette besogne, toutes les passions doivent se taire ?
 
-Devons-nous attendre que, parce que nous préparons en silence cette grande marche, l’histoire doive s’arrêter ?
+Devons-nous nous attendre que, parce que nous préparons en silence cette armée nouvelle, l’histoire doit s’arrêter ?
 
 Non, elle continue sa marche. Les passions politiques s’entrechoquent autant qu’avant, les grands conflits nationaux et sociaux éclatent aussi fréquents qu’avant.
 
-Et nous, avec notre armée de prolétaires, nous ne pouvons demeurer avec les armes au pied en attendant que prenne fin la lutte des autres et que nos ennemis, avertis de notre présence, contractent une alliance entre eux. Au contraire, il faut que cette alliance n’ait lieu que bien tard et, s’il est possible, jamais ; il faut, dans l’intérêt de la civilisation, que la besogne du prolétariat qui lutte pour Dreyfus ne soit pas écrasée par la bourgeoisie qui demande un dernier soldat. Il faut que les libéraux de Belgique et de Vienne ne soient pas opprimés par la réaction cléricale. Il faut que l’Italie démocratique ne soit pas étranglée par les phalanges vendéennes de M. Pelloux.
+Et nous, avec notre armée de prolétaires, nous ne [p. 5] pouvons demeurer avec les armes au pied en attendant que prenne fin la lutte des autres et que nos ennemis, avertis de notre présence, contractent une alliance entre eux. Au contraire, il faut que cette alliance n’ait lieu que bien tard et, s’il est possible, jamais. Il faut, dans l’intérêt de la civilisation, que la bourgeoisie qui lutte pour Dreyfus ne soit pas écrasée par la bourgeoisie qui demande un dictateur soldat. Il faut que les libéraux de Belgique et de Vienne ne soient pas opprimés par la réaction cléricale. Il faut que l’Italie démocratique ne soit pas étranglée par les phalanges vendéennes de M. Pelloux.
 
-Et celle-ci n’est pas une politique de compromissions. Lorsque le prolétariat est assez fort pour ne pas se laisser absorber par les partis avec lesquels il lutte, il transforme cette même lutte, de combat entre différentes fractions de la bourgeoisie, comme il était à son origine, en lutte de classe pour ses fins révolutionnaire.
+Et celle-ci n’est pas une politique de compromissions. Lorsque le prolétariat est assez fort pour ne pas se laisser absorber par les partis avec lesquels il lutte, il transforme cette même lutte, de combat entre différentes fractions de la bourgeoisie, comme il était à son origine, en lutte de classe avec tout son feu révolutionnaire.
 
 Regardez la Belgique. Ce n’est pas la bourgeoisie qui lutte pour le suffrage électoral : elle est passée au deuxième rang. C’est au contraire le prolétariat qui lutte pour la défense de ses droits. Et de même à Vienne, en Allemagne, en Italie.
 
-Que seraient nos radicaux, si le parti socialiste italien ne s’était proposé avant tous les autres de se reconquérir la liberté ? La démocratie bourgeoise se serait repliée sur l’ancien parti de gauche si toutefois elle n’eût pas été écrasée par la réaction.
+Que seraient nos radicaux, si le parti socialiste italien ne s’était proposé avant tous les autres de reconquérir la liberté ? La démocratie bourgeoise se serait repliée sur l’ancien parti de gauche si toutefois elle n’eût pas été écrasée par la réaction.
 
-L’attitude des socialistes français qui suivent Jaurès est parfaitement semblable à la nôtre. Ils luttent en faveur d’un innocent contre la conspiration des généraux et des prêtres. Nous luttons pour la liberté de l’Italie contre l’oppression de ses dominateurs. Là, il s’agit d’un homme ; ici, d’une nation entière. Le drame italien revêt plus d’ampleur, une solennité plus grande. Voilà la seule différence.
+L’attitude des socialistes français qui suivent Jaurès est parfaitement semblable à la nôtre. Il lutte en faveur d’un innocent contre la conspiration des généraux et des prêtres. Nous luttons pour la liberté de l’Italie contre l’oppression de ses dominateurs. Là, il s’agit d’un homme ; ici, d’une nation entière. Le drame italien revêt plus d’ampleur, une solennité plus grande. Voilà la seule différence.
 
 Par conséquent, de même que nous avons accepté de nous lier avec cette partie de la bourgeoisie qui veut sauver l’Italie de l’abîme où elle se précipite, de même nous soutenons de nos applaudissements celui qui, à l’instar de Jaurès, a mené le prolétariat dans le combat pour la justice contre le moyen âge essayant de revivre.
 
-*La Petite République* du mercredi 19 avait publié les communications suivantes :
+[p. 6] *La Petite République* du mercredi 19 avait publié les communications suivantes :
 
 ### Lettre de Hyndman, secrétaire général de la Social-Democratic-Federation
 
@@ -110,7 +110,7 @@ Je suis probablement un inconnu pour vous, mais j’ai éprouvé le besoin de vo
 
 Si les socialistes intransigeants comprenaient à quel traitement nous a réduits la monarchie de Savoie, ils changeraient de tactique et ils songeraient avant tout à conserver la République.
 
-En formant les vœux les plus ardents pour la prospérité de la France et de vos libres institutions, je me dis,
+[p. 7] En formant les vœux les plus ardents pour la prospérité de la France et de vos libres institutions, je me dis,
 
 Votre bien dévoué
 
@@ -132,7 +132,7 @@ Membres de la démocratie socialiste internationale, nous ne croyons pas manquer
 
 Sachant que c’est votre plus cher désir, nous sommes fraternellement à vous,
 
-VANDERVELDE, CAVROT, ANSEELE, LAMBILLOTTE, DENIS, MANSART, BERLOZ, BERTRAND, WETTINCK, BRENEZ, SMEETS, FURNEMONT, BASTIEN, MAROILLE, L. DEFUISSEAUX, A. DEFUISSEAUX, HUBIN, DEMBLON, PAQUAY, WALTHÉRY, Léonard, GRIMARD, DEFNET.
+VANDERVELDE, CAVROT, ANSEELE, LAMBILLOTTE, DENIS, MANSART, BERLOZ, BERTRAND, WETTINCK, BRENEZ, SMEETS, FURNEMONT, BASTIEN, MAROILLE, L. DEFUISSEAUX, A. DEFUISSEAUX, HUBIN, DEMBLON, PAQUAY, WALTHÉRY, LÉONARD, GRIMARD, DEFNET.
 
 Il manque la signature de cinq députés socialistes qui n’assistaient pas, mercredi, à la séance de la Chambre.
 
@@ -157,7 +157,6 @@ Le Congrès national socialiste français, qui est en préparation, aura très p
 Il nous semble qu’il y a le plus haut intérêt à ce que ces questions soient examinées à fond par le prolétariat [p. 9] français, avant la tenue du Congrès, et nous avons projeté d’ouvrir là-dessus une libre et amicale consultation, auprès de nos amis de France et des autres pays.
 
 Il nous paraît, en effet, que les questions posées ont un intérêt international et qu’il serait bon, pour les résoudre, d’avoir les lumières du socialisme international. Nous vous serons donc très reconnaissants de nous adresser sur ce sujet une lettre ou un article que nous publierons intégralement dans *la Petite République*.
-blique.
 
 Nous adressons notre requête à nos excellents et éminents camarades :
 
@@ -247,7 +246,7 @@ QUESTION II
 
 *Dans quelle mesure le prolétariat socialiste peut-il participer au pouvoir bourgeois ; et le principe de la lutte de classes s’oppose-t-il absolument et dans tous les cas à la prise de possession partielle de la puissance ministérielle par le parti socialiste ?*
 
-Cette grave question, qui gagnera chaque jour plus [p. 13] d’importance dans les luttes de notre temps, ne peut recevoir une réponse générale. Il faudrait examiner chaque cas spécial, d’après le parti, le développement économique, l’histoire parlementaire et la lutte actuelle des classes, en un mot d’après les forces en conflit.
+Cette grave question, qui gagnera chaque jour plus [p. 13] d’importance dans les luttes de notre temps, ne peut recevoir une réponse générale. Il faudrait examiner chaque cas spécial, d’après le pays, le développement économique, l’histoire parlementaire et la lutte actuelle des classes, en un mot d’après les forces en conflit.
 
 La question est tellement compliquée et demande la comparaison de circonstances si diverses, que dans chaque pays où le parti socialiste est suffisamment organisé, il faudra la faire résoudre par un Congrès national.
 
@@ -255,15 +254,15 @@ La question est tellement compliquée et demande la comparaison de circonstances
 
 Les réformes efficaces de notre programme minimum ne seront réalisées qu’au moment où les socialistes disposeront au moins en partie du pouvoir gouvernemental.
 
-Qui veut la fin, doit vouloir les moyens. Dans beaucoup de cas, de plus en plus fréquents, il sera de notre devoir non seulement d’entrer dans les conseils communaux et les Parlements, mais aussi d’envoyer des nôtres aux mairies et aux ministères, le drapeau socialiste en main.
+*Qui veut la fin, doit vouloir les moyens.* Dans beaucoup de cas, de plus en plus fréquents, il sera de notre devoir non seulement d’entrer dans les conseils communaux et les Parlements, mais aussi d’envoyer des nôtres aux mairies et aux ministères, le drapeau socialiste en main.
 
-Ce ne sera pas d’un seul coup que nous nous emparerons du pouvoir, ce n’est que pas à pas, par un remplacement lent et perpétuel des éléments bourgeois par des éléments ouvriers, que nous arriverons à voir notre influence et nos idées régneront dans la société et que nos idées régneront dans l’État.
+Ce ne sera pas d’un seul coup que nous nous emparerons du pouvoir, ce n’est que pas à pas, par un remplacement lent et perpétuel des éléments bourgeois par des éléments ouvriers, que nous deviendrons la classe dirigeante dans la société et que nos idées régneront dans l’État.
 
 Nous devrons d’abord donner des preuves de capacité, montrer une honnêteté au-dessus de tout soupçon, et pour cela il faut que les nôtres exercent le pouvoir et le partagent temporairement avec d’autres partis.
 
-Si en prenant une des rênes du gouvernement nous gardons pur l’idéal socialiste, nous restons fidèles à ses principes sans compromis ni transaction, ; si alors, restant sur le terrain de la lutte des classes, nous nous montrons ennemis des riches et amis des déshérités, si alors nous luttons sans relâche au nom du socialisme contre le régime [p. 14] capitaliste qui lentement doit disparaître… nous remplirons un grand et utile devoir.
+Si en prenant une des rênes du gouvernement nous gardons pur l’idéal socialiste, nous restons fidèles à ses principes sans compromis ni transigeance ; si alors, restant sur le terrain de la lutte des classes, nous nous montrons ennemis des riches et amis des déshérités, si alors nous luttons sans relâche au nom du socialisme contre le régime [p. 14] capitaliste qui lentement doit disparaître… *nous remplirons un grand et utile devoir.*
 
-Mais ce devoir, la prise de possession partielle de la puissance ministérielle, devient un devoir sacré dans le cas tel que celui de Millerand. Quand la pourriture gagne le corps social et gouvernemental, quand une contre-révolution se prépare, quand nos libertés politiques les plus chères sont en jeu, il faut s’asseoir à un poste de combat.
+Mais ce devoir, la prise de possession partielle de la puissance ministérielle, devient un devoir sacré dans un cas tel que celui de Millerand. Quand la pourriture gagne le corps social et gouvernemental, quand une contre-révolution se prépare, quand nos libertés politiques les plus chères sont en jeu, il faut être au poste de combat.
 
 Il faut aider à couper d’une main ferme le cancer qui gangrène le cœur de nos institutions et ne pas repousser le couteau que le hasard et les circonstances inattendues mettent à la portée de notre main.
 
@@ -271,7 +270,7 @@ Pour combattre, pour écraser la contre-révolution, Millerand devait agir, il a
 
 Malgré l’horreur qu’inspire un bourreau de la Commune comme Galliffet — le cas échéant il s’en trouvera d’autres tout aussi féroces — Millerand devait remplir le devoir urgent que la destinée lui imposait et aider à purifier la France de toutes les immondices accumulées pendant les années où le peuple a sommeillé.
 
-Tout socialiste devait le soutenir dans ses efforts pour combattre les préjugés, tuer la réaction relevant partout la tête et empêcher que la France ne soit remise à sa ruine. On foulait aux pieds les droits les plus sacrés, on devait relever le gant au nom de la démocratie, du progrès et de la révolution.
+Tout socialiste doit le soutenir dans ses efforts pour combattre les préjugés, tuer la réaction relevant partout la tête et empêcher que la France ne soit menée à sa ruine. On foulait aux pieds les droits les plus sacrés, on devait relever le gant au nom de la démocratie, du progrès et de la révolution.
 
 Il fallait des *actes* ; la critique ne pouvait plus suffire, il était urgent de prouver que les socialistes savent non seulement démolir mais sont aussi capables de jeter les fondements d’un pouvoir nouveau.
 
@@ -281,7 +280,7 @@ Le pouvoir politique menaçait de tomber aux mains de ses pires ennemis, il fall
 
 [p. 15] Plus grand sera notre pouvoir dans l’État, plus grands seront les résultats qu’on obtiendra.
 
-Trop faibles encore pour imposer la volonté du prolétariat, nous devons accepter tout ce qui peut améliorer la situation de la classe ouvrière, augmenter ses droits, agrandir sa puissance. « Accepter le progrès le plus minime quand il est seul possible » (Vaillant) est souvent notre devoir. La théorie anarchiste du *tout ou rien* a en son temps, elle n’a entravé que trop longtemps le mouvement ouvrier en marche vers la victoire.
+Trop faibles encore pour imposer la volonté du prolétariat, nous devons accepter tout ce qui peut améliorer la situation de la classe ouvrière, augmenter ses droits, agrandir sa puissance. « *Accepter le progrès le plus minime quand il est seul possible* » (Vaillant) est souvent notre devoir. La théorie anarchiste du *tout ou rien* a eu son temps, elle n’a entravé que trop longtemps le mouvement ouvrier en marche vers la victoire.
 
 Si c’est possible, nous devons éviter la révolution violente en favorisant par des réformes efficaces et continues l’évolution politique et sociale du genre humain.
 
@@ -291,7 +290,7 @@ Nous devons être la force motrice dans la rue et dans les Parlements, dans les 
 
 C’est malgré eux qu’ils subissent notre présence, signe certain de leur affaiblissement, présage heureux de notre pouvoir naissant.
 
-En plantant fièrement au Parlement le drapeau rouge du prolétariat, en faisant pénétrer l’esprit et la réalité prolétaires dans les palais bourgeois, nous ferons œuvre difficile, mais utile et inévitable. Le combat sera dur et sans trêve, peut-être succomberons-nous dans la lutte, mais nous garderons intacts l’esprit et les principes socialistes en accomplissant notre destin.
+En plantant fièrement au Parlement le drapeau rouge du prolétariat, en faisant pénétrer l’esprit et la politique prolétariens dans les palais bourgeois, nous ferons œuvre difficile, mais utile et inévitable. Le combat sera dur et sans trêve, peut-être succomberons-nous dans la lutte, mais nous garderons intacts l’esprit et les principes socialistes en accomplissant notre devoir.
 
 Puisse le Congrès national socialiste français, qui formera la cour suprême dans cette question de tactique, appuyer [p. 16] Millerand à son poste de combat en prenant, au nom du socialisme pratique, les garanties nécessaires et jamais superflues !
 
@@ -334,7 +333,7 @@ Dans leur tendance naturelle à acquérir de la puissance et de l’influence da
 
 Pour les élections au Reichstag qui se font au suffrage universel égal, secret et direct — avec la condition de vingt-cinq ans d’âge, il est vrai — la situation est très simple. Ici la vieille tactique du parti consiste à présenter des candidats partout où il a des partisans. Lorsque les candidatures présentées ne sont pas maintenues au deuxième tour de scrutin, le parti accorde ses voix à celui des partis bourgeois qui est prêt à soutenir certaines revendications minima formulées par le parti.
 
-Cette tactique a été suivie malgré certaines hésitations qui ont surgi, parce que, à la suite de l’irritation provoquée par l’attitude des partis bourgeois les plus rapprochés dans les questions importantes, on avait décidé de s’abstenir au scrutin de ballotage entre plusieurs candidats bourgeois. Mais lorsqu’on arrivait au combat, la sagesse pratique l’emportait toujours sur l’animosité et les scrupules.
+Cette tactique a été suivie malgré certaines hésitations qui ont surgi, parce que, à la suite de l’irritation provoquée par l’attitude des partis bourgeois les plus rapprochés dans les questions importantes, on avait décidé de s’abstenir au scrutin de ballottage entre plusieurs candidats bourgeois. Mais lorsqu’on arrivait au combat, la sagesse pratique l’emportait toujours sur l’animosité et les scrupules.
 
 * * *
 
@@ -348,7 +347,7 @@ Mais pour arriver à ce but final avec plus de facilité, elle doit considérer 
 
 Dans la mesure où nos efforts en vue d’améliorations dans le cadre de la société actuelle sont soutenus par des partis bourgeois, nous n’avons aucune raison de refuser leur aide. Nous devrions même considérer comme notre devoir d’aiguillonner les partis bourgeois à nous soutenir dans ces efforts.
 
-A plus forte raison lorsqu’il s’agit non pas de faire des progrès, mais d’empêcher un recul, le parti est *obligé*, dans son propre intérêt, de marcher côte à côte avec les fractions bourgeoises qui luttent contre ces tentatives de recul. Cela paraît une chose tellement évidente qu’il n’y a pas à discuter sur ce sujet. C’est cette attitude que nous imposent à la fois la tactique et l’instinct de conservation.
+A plus forte raison lorsqu’il s’agit non pas de faire des progrès, mais d’empêcher un recul, le parti est *obligé*, dans son propre intérêt, de marcher côte à côte avec les fractions bourgeoises qui luttent contre ces tentatives de recul. Cela paraît une chose tellement évidente qu’il n’y a pas à discuter sur ce sujet. C’est une attitude que nous imposent à la fois la tactique et l’instinct de conservation.
 
 La même tactique est valable pour toutes les circonstances dans lesquelles le droit, la justice et l’humanité sont en jeu.
 
@@ -370,15 +369,15 @@ II
 
 La deuxième question n’est pas si simple.
 
-Tous les États modernes possèdent en tant qu’États de classe des institutions que le socialisme doit combattre en [p. 21] toute circonstance, mais qu’aucun gouvernement bourgeois n’est susceptible d’abandonner : le militarisme, le « militarisme », les impôts indirects, l’attitude de l’État vis-à-vis de l’Église, la façon dont sont dirigées les affaires étrangères et coloniales, l’usage qui est fait de l’administration, etc. Ensuite, donnant lieu à des divergences profondes, les revendications relatives à la protection ouvrière et aux réformes sociales incisives.
+Tous les États modernes possèdent en tant qu’États de classe des institutions que le socialisme doit combattre en [p. 21] toute circonstance, mais qu’aucun gouvernement bourgeois n’est susceptible d’abandonner : le militarisme, le « marinisme », les impôts indirects, l’attitude de l’État vis-à-vis de l’Église, la façon dont sont dirigées les affaires étrangères et coloniales, l’usage qui est fait de l’administration, etc. Ensuite, donnant lieu à des divergences profondes, les revendications relatives à la protection ouvrière et aux réformes sociales incisives.
 
-La question de savoir si un socialiste peut entrer dans un gouvernement bourgeois ne peut être prise en considération que dans les États qui sont des démocraties pures, comme la Suisse, ou dans les États gouvernés parlementairement, c’est-à-dire dans lesquels le chef de l’État est toujours forcé de prendre ses ministres dans la majorité parlementaire. du moment. Ne peuvent être comptés parmi ces États ni l’Empire allemand, ni les différents États allemands. Là domine encore, malgré la représentation populaire parlementaire, la volonté du prince régnant, qui choisit ses ministres d’après son propre jugement et sans tenir compte de la majorité parlementaire.
+La question de savoir si un socialiste peut entrer dans un gouvernement bourgeois ne peut être prise en considération que dans les États qui sont des démocraties pures, comme la Suisse, ou dans les États gouvernés parlementairement, c’est-à-dire dans lesquels le chef de l’État est toujours forcé de prendre ses ministres dans la majorité parlementaire du moment. Ne peuvent être comptés parmi ces États ni l’Empire allemand, ni les différents États allemands. Là domine encore, malgré la représentation populaire parlementaire, la volonté du prince régnant, qui choisit ses ministres d’après son propre jugement et sans tenir compte de la majorité parlementaire.
 
 Admettons maintenant le cas où dans un État parlementaire existe une majorité socialiste à la Chambre. Alors les socialistes seraient naturellement obligés de prendre le gouvernement. Leur devoir serait de manier le pouvoir dans le sens de la majorité du peuple qu’ils auraient derrière eux et de transformer l’État et la société.
 
-Mais la question se présente sous un jour bien différent : Un socialiste entre dans un ministère dont la grande majorité est la représentation de partis bourgeois, parce que la majorité parlementaire est essentiellement composée de ces partis.
+Mais la question se présente sous un jour différent : Un socialiste entre dans un ministère dont la grande majorité est la représentation de partis bourgeois, parce que la majorité parlementaire est essentiellement composée de ces partis.
 
-Un gouvernement doit être, en principe, composé d’éléments homogènes, ou il n’est pas un gouvernement. Un gouvernement qui est divisé sur toutes les questions importantes ne peut pas durer longtemps. Un ministre socialiste, auquel ses collègues du parti doivent demander d’agir selon ses propres convictions, entrera forcément en conflit avec ses collègues et ne pourra, en dehors de petites réformes qu’il sera à même de réaliser dans son [p. 22] département, atteindre rien d’essentiel. Sur toutes les questions sérieuses il sera en guerre permanente avec ses collègues.
+Un gouvernement doit être, en principe, composé d’éléments homogènes, ou il n’est pas un gouvernement. Un gouvernement qui est divisé sur toutes les questions importantes ne peut pas gouverner longtemps. Un ministre socialiste, auquel ses camarades du parti doivent demander d’agir selon ses propres convictions, entrera forcément en conflit avec ses collègues et ne pourra, en dehors de petites réformes qu’il sera à même de réaliser dans son [p. 22] département, atteindre rien d’essentiel. Sur toutes les questions sérieuses il sera en guerre permanente avec ses collègues.
 
 Pour ces raisons, un socialiste ne pourra devenir dans un ministère bourgeois ni ministre de la guerre, ni ministre de la marine, ni ministre des cultes, ni ministre de l’intérieur ou des affaires étrangères. On lui donnera la place dans laquelle il sera le moins nuisible.
 
@@ -390,12 +389,11 @@ Il s’ensuit que si le parti garde son attitude de principe comme représentant
 
 Ou bien le parti soutient le gouvernement pour faire plaisir au socialiste qui en fait partie : alors il commet une trahison à l’égard de ses principes, il provoque le gâchis et la division dans ses propres rangs et se détruit lui-même.
 
-La question se présenterait sous un aspect un peu différent au cas où la majorité parlementaire serait composée de socialistes et de bourgeois radicaux disposés à marcher la main dans la main pour réaliser les revendications que nous réclamons de l’État et de la société *actuelle*. Mais un tel parti radical n’existe ni en France ni ailleurs et, par conséquent, nous n’avons pas à nous occuper de cette [p. 23] éventualité. D’autant plus que c’est un fait acquis que les bourgeois radicaux deviennent partout d’autant plus réactionnaires que la démocratie socialiste devient plus puissante.
+La question se présenterait sous un aspect un peu différent au cas où la majorité parlementaire serait composée de socialistes et de bourgeois radicaux disposés à marcher la main dans la main pour réaliser les revendications que nous réclamons de l’État et de la société *actuelle*. Mais un tel parti radical n’existe ni en France ni ailleurs, et, par conséquent, nous n’avons pas à nous occuper de cette [p. 23] éventualité. D’autant plus que c’est un fait acquis que les bourgeois radicaux deviennent partout d’autant plus réactionnaires que la démocratie socialiste devient plus puissante.
 
 * * *
 
-Mais on peut encore imaginer le cas suivant. Un ministère se forme pour la solution d’une question spéciale, tel le ministère actuel, dont fait partie le camarade Millerand, et dont la tâche doit consister, comme on le sait, à liquider nu
-l’affaire Dreyfus dans le sens conforme à la justice et à la loi.
+Mais on peut encore imaginer le cas suivant. Un ministère se forme pour la solution d’une question spéciale, tel le ministère actuel, dont fait partie le camarade Millerand, et dont la tâche doit consister, comme on le sait, à liquider l’affaire Dreyfus dans le sens conforme à la justice et à la loi.
 
 Il faut reconnaître que, dans ce cas, la question se présente un peu différemment. Mais le même but ne pourrait-il pas être atteint sans que Millerand entrât au ministère ? Lorsque les socialistes déclarent à la Chambre : Nous soutiendrons un gouvernement qui promette d’intervenir pour faire respecter la justice et la loi dans l’affaire Dreyfus, le résultat cherché était pleinement atteint.
 
@@ -405,17 +403,15 @@ C’est, certes, une belle et bonne chose que Millerand, par les réformes qu’
 
 Et maintenant comment faut-il envisager l’entrée d’un socialiste au gouvernement dans un État démocratique ? On a indiqué dans la presse socialiste allemande au sujet du cas Millerand que nos camarades suisses ont déjà donné l’exemple en acceptant le pouvoir, et il n’y a eu jusqu’ici à ce sujet aucune protestation.
 
-a’i
-
 [p. 24] Dans chacun des gouvernements des cantons de Genève et de Zurich siège un socialiste. Pourquoi donc ce que l’on trouve naturel à Genève et à Zurich serait-il déplacé à Paris ?
 
-Mais la situation est essentiellement différente en France et en Suisse. Les cantons suisses ne sont pas, comme on le sait, des États gouvernés parlementairement, mais des démocraties. Le pouvoir législatif est le peuple lui-même, éventuellement un conseil cantonal nommé selon une loi électorale très démocratique ; mais, en dernière instance, c’est toujours l’ensemble du peuple qui décide sur les lois, chaque fois qu’un nombre déterminé d’électeurs le propose, ou lorsqu’une proposition de loi donnée venant de l’initiative cantonale est adoptée par la majorité du peuple.
+Mais la situation est essentiellement différente en France et en Suisse. Les cantons suisses ne sont pas, comme on le sait, des États gouvernés parlementairement, mais des démocraties. Le pouvoir législatif est le peuple lui-même, éventuellement un conseil cantonal nommé selon une loi électorale très démocratique ; mais, en dernière instance, c’est toujours l’ensemble du peuple qui décide sur les lois, chaque fois qu’un nombre déterminé d’électeurs le propose, ou lorsqu’une proposition de loi donnée venant de l’initiative populaire est adoptée par la majorité du peuple.
 
 D’autre part, il n’y a pas dans les cantons de Chambre haute (Sénat) ; le gouvernement cantonal n’a pas non plus le droit de *veto* ; il n’a qu’à exécuter ce que le peuple ou éventuellement ses représentants élus ont décidé : le gouvernement des cantons n’est pas pris dans la majorité des conseils cantonaux, mais il est élu pour un temps déterminé *par le peuple*.
 
-La démocratie socialiste dispose donc d’autant de force qu’elle peut en conquérir aux élections. Si celui qui a est élu membre du gouvernement ne remplit pas son devoir et la tâche que l’on attend de lui, il ne sera plus réélu. Les conditions sont donc essentiellement différentes de celles que présentent la France et les autres pays. Je considère donc qu’il faut répondre à votre deuxième question de la façon suivante :
+La démocratie socialiste dispose donc dans le gouvernement d’autant de force qu’elle peut en conquérir aux élections. Si celui qui a été élu membre du gouvernement ne remplit pas son devoir et la tâche que l’on attendait de lui, il ne sera plus réélu. Les conditions sont donc essentiellement différentes de celles que présentent la France et les autres pays. Je suis donc forcé de répondre à votre deuxième question de la façon suivante :
 
-Je considère comme une erreur et même comme une cause de désorganisation pour le parti l’entrée d’un socialiste dans le gouvernement d’un État parlementaire ;
+Je considère comme une erreur et une cause de désorganisation pour le parti l’entrée d’un socialiste dans le gouvernement d’un État parlementaire ;
 
 Que pour une tâche spéciale, un socialiste entre dans un ministère, je considère cela comme très délicat et ne pouvant être admis qu’avec le consentement du parti.
 
@@ -441,7 +437,7 @@ A cette première question, je conçois à peine qu’un socialiste puisse répo
 
 « Je suis homme, et rien de ce qui est humain ne peut m’être étranger. »
 
-Prétendre que le prolétariat doit rester indifférent à tout conflit dans lequel ses intérêts de classe ne sont pas directement engagés, c’est diminuer le socialisme et rétrécir le concept de la lutte des classes, au point de le défigurer.
+Prétendre que le prolétariat doit rester indifférent à tout conflit dans lequel ses intérêts de classe ne sont pas directement engagés, c’est diminuer le socialisme et rétrécir le concept de la lutte des classes, au point de la défigurer.
 
 Telle n’était certes pas la pensée de Marx et d’Engels, alors que, dans le Manifeste du Parti communiste, ils recommandaient aux prolétaires conscients d’appuyer les autres partis, dans leur lutte pour la conquête des libertés modernes. Et ce qui est vrai de la liberté politique ne l’est [p. 26] pas moins des autres droits de l’homme, menacés par la réaction cléricale et militariste.
 
@@ -457,7 +453,7 @@ Et cela quand il s’agit de sauver, en même temps, tout ce qui vaut la peine d
 
 Je ne veux pas entrer dans l’examen du cas particulier qui vous amène à poser cette question.
 
-Notre ami Millerand a-t-il bien ou mal fait d’entrer dans un ministère bourgeois, *sous sa responsabilité personnelle ?*
+Notre ami Millerand a-t-il bien ou mal fait d’entrer dans un ministère bourgeois, *sous sa responsabilité personnelle* ?
 
 Avec nos habitudes de discipline et d’action en commun, nous ne pouvons que regretter qu’en l’absence d’une organisation unitaire des socialistes français un militant puisse prendre des décisions aussi graves sous sa responsabilité personnelle.
 
@@ -487,11 +483,11 @@ Avec mes vœux les plus ardents pour que l’union socialiste triomphe dans votr
 
 ÉMILE VANDERVELDE
 
-## [p. 28] La Petite République du vendredi 22 septembre publiait trois réponses :
+[p. 28] *La Petite République* du vendredi 22 septembre publiait trois réponses :
 
 ### GEORGE PLEKHANOV
 
-George Plekhanov est l’éminent théoricien de la socialdémocratie russe, qui avec un talent d’écrivain très ligne et une énergie admirable a puissamment contribué à la diffusion des idées marxistes en Russie. Par ses écrits il a conquis une grande place parmi les théoriciens du socialisme international.
+George Plekhanov est l’éminent théoricien de la socialdémocratie russe, qui avec un talent d’écrivain hors ligne et une énergie admirable a puissamment contribué à la diffusion des idées marxistes en Russie. Par ses écrits il a conquis une grande place parmi les théoriciens du socialisme international.
 
 Traqué par la police du tsar pour sa participation au mouvement révolutionnaire, il se réfugia en Suisse, où il dirigea une revue importante, *le Socialdemokrat.*
 
@@ -501,7 +497,7 @@ Chers citoyens,
 
 Vous me faites l’honneur de vouloir connaître mon opinion sur les questions suivantes :
 
-*1.— Le prolétariat socialiste peut-il, sans manquer au principe de la lutte des classes, intervenir dans les conflits des diverses fractions bourgeoises, soit pour sauver la liberté politique, soit, comme dans l’affaire Dreyfus, pour défendre l’humanité ?*
+*1. — Le prolétariat socialiste peut-il, sans manquer au principe de la lutte des classes, intervenir dans les conflits des diverses fractions bourgeoises, soit pour sauver la liberté politique, soit, comme dans l’affaire Dreyfus, pour défendre l’humanité ?*
 
 *2. — Dans quelle mesure le prolétariat socialiste peut-il participer au pouvoir bourgeois ; et le principe de la lutte des classes s’oppose-t-il absolument, et dans tous les cas, à la prise de possession partielle de la puissance ministérielle par le parti socialiste ?*
 
@@ -511,11 +507,11 @@ Voici donc ce que je pense là-dessus :
 
 Il me semble que le prolétariat socialiste a non seulement le droit, mais le devoir d’intervenir dans les conflits des diverses fractions bourgeoises, toutes les fois qu’il le trouvera utile pour les intérêts du mouvement révolutionnaire. Mais cette intervention ne saurait être utile aux intérêts du [p. 29] mouvement révolutionnaire, et ne devrait avoir lieu, que dans les cas où elle pourrait rendre plus active et plus énergique la lutte entre la bourgeoisie — c’est-à-dire les possesseurs des moyens de production — d’un côté, et le prolétariat — c’est-à-dire la classe exploitée par les possesseurs de ces moyens — de l’autre.
 
-Pour que la lutte entre la bourgeoisie et le prolétariat devienne plus active et plus énergique, il faut que le prolétariat soit de plus en plus pénétré par la conscience de l’antagonisme de ses intérêts et de ceux de ses exploiteurs. La conscience révolutionnaire du prolétariat, c’est la terrible dynamite des socialistes qui fera sauter la société bourgeoise. Tout ce qui rend cette conscience plus nette qu’elle n’a été doit être considéré comme un moyen révolutionnaire et par conséquent accepté par les socialistes.
+Pour que la lutte entre la bourgeoisie et le prolétariat devienne plus active et plus énergique, il faut que le prolétariat soit de plus en plus pénétré par la conscience de l’antagonisme de ses intérêts avec ceux de ses exploiteurs. La conscience révolutionnaire du prolétariat, c’est la terrible dynamite des socialistes qui fera sauter la société actuelle. Tout ce qui rend cette conscience plus nette qu’elle n’a été doit être considéré comme un moyen révolutionnaire et par conséquent accepté par les socialistes.
 
 Tout ce qui la rend moins nette qu’auparavant est antirévolutionnaire et par conséquent doit être condamné et rejeté par nous. C’est là le grand principe sur lequel doit se baser toute notre tactique.
 
-En me plaçant à ce point de vue, je suis très en état de dire que la participation des socialistes au pouvoir bourgeois nous coûterait plus cher que ne vaudrait, parce qu’elle aurait pour conséquence l’affaiblissement de la conscience révolutionnaire du prolétariat. Je suis pourtant qu’il n’y a pas de règle sans exception et que tout principe conçu d’une façon absolue devient par cela même métaphysique. J’admets donc la possibilité des cas exceptionnels où le parti socialiste se verrait forcé de faire entrer un de ses représentants dans un ministère bourgeois, mais c’est toujours au parti tout entier et non pas à tel ou tel de ses membres pris individuellement qu’appartient le droit de se prononcer dans de pareils cas. Il faut ajouter aussi à bien noter que la résolution de participer au pouvoir bourgeois ne saurait être prise par les socialistes que dans le but immédiat et nettement posé d’accélérer la dissolution de la société actuelle.
+En me plaçant à ce point de vue, je suis très enclin à dire que la participation des socialistes au pouvoir bourgeois nous coûterait plus cher qu’elle ne vaudrait, parce qu’elle aurait pour conséquence l’affaiblissement de la conscience révolutionnaire du prolétariat. Je sais pourtant qu’il n’y a pas de règle sans exception et que tout principe conçu d’une façon absolue devient par cela même métaphysique. J’admets donc la possibilité des cas exceptionnels où le parti socialiste se verrait forcé de faire entrer un de ses représentants dans un ministère bourgeois, mais c’est toujours au parti tout entier et non pas à tel ou tel de ses membres pris individuellement qu’appartient le droit de se prononcer dans de pareils cas. Il faut ajouter aussi et bien noter que la résolution de participer au pouvoir bourgeois ne saurait être prise par les socialistes que dans le but immédiat et nettement posé d’accélérer la dissolution de la société actuelle.
 
 Agréez, chers citoyens, l’assurance de mon amicale considération.
 
@@ -523,7 +519,7 @@ GEORGE PLEKHANOV
 
 ### [p. 30] PABLO IGLESIAS
 
-Pablo Iglesias est depuis vingt ans l’âme du Parti ouvrier espagnol. C’est lui qui a arraché les travailleurs socialistes de la péninsule aux erreurs et aux incohérences de la théorie et de la tactique anarchiste où les a amenés à se grouper pour une action concertée sur le terrain de la lutte de classe.
+Pablo Iglesias est depuis vingt ans l’âme du Parti ouvrier espagnol. C’est lui qui a arraché les travailleurs socialistes de la péninsule aux erreurs et aux incohérences de la théorie et de la tactique anarchiste et les a amenés à se grouper pour une action concertée sur le terrain de la lutte de classe.
 
 Publiciste à la plume acerbe, il mène avec vigueur dans *El Socialista* la lutte contre le capitalisme et ses suppôts, le militarisme et le cléricalisme. Orateur à la parole entraînante et chaude, il multiplie les meetings et les réunions sur la surface entière de l’Espagne.
 
@@ -531,7 +527,7 @@ Madrid, 7 septembre 1899,
 
 *Honorables citoyens Gérault-Richard et Jaurès,*
 
-Je ne puis répondre à l’ampleur nécessaire à votre enquête relative à la question Dreyfus et au cas Millerand. J’ai été malade et suis maintenant dans la période de convalescence.
+Je ne puis répondre avec l’ampleur nécessaire à votre enquête relative à la question Dreyfus et au cas Millerand. J’ai été malade et suis maintenant dans la période de convalescence.
 
 Je dirai donc brièvement, sur la première question, que le parti socialiste doit intervenir en tout ce qui peut servir à la défense des libertés politiques et à la formation au sein du prolétariat de la conscience de ses intérêts, en tout ce qui amène l’organisation et une plus grande liberté pour travailler à la disparition du régime bourgeois.
 
@@ -555,39 +551,37 @@ Prison de Imola (Italie), septembre 99,
 
 Mes chers amis,
 
-C’est ici, en prison, où je me trouve depuis le 1ᵉʳ juillet et où je resterai une quarantaine de jours encore pour y escompter une de ces condamnations qui sont comme nos honoraires à nous, députés socialistes, en Italie ; c’est ici, dis-je, que j’ai reçu votre lettre ; et vous comprenez de suite, mes chers amis, que d’ici, je ne suis pas en condition de vous répondre : d’abord parce que, manquant de nos journaux et du reste, voilà deux mois que je ne suis au courant de rien ; ensuite parce que, même si j’avais les éléments pour me former un jugement complet, je n’aurais pas assez de liberté pour vous répondre entièrement. A la prison comme à la prison !
+C’est ici, en prison, où je me trouve depuis le 1ᵉʳ juillet et où je resterai une quarantaine de jours encore pour y escompter une de ces condamnations qui sont comme nos honoraires à nous, députés socialistes, en Italie ; c’est ici, dis-je, que j’ai reçu votre lettre ; et vous comprenez de suite, mes chers amis, que, d’ici, je ne suis pas en condition de vous répondre : d’abord parce que, manquant de nos journaux et du reste, voilà deux mois que je ne suis au courant de rien ; ensuite parce que, même si j’avais les éléments pour me former un jugement complet, je n’aurais pas assez de liberté pour vous répondre entièrement. A la prison comme à la prison !
 
 Je dois donc me borner, mes chers amis, à vous envoyer mes salutations cordiales et à vous souhaiter, ainsi qu’à tous nos amis et compagnons de France, assez d’abnégation et de constance pour traverser la douloureuse période présente.
 
 ANDREA COSTA
 
-## [p. 32] La Petite République du lundi 25 septembre publiait la réponse de Enrico Ferri :
+[p. 32] *La Petite République* du lundi 25 septembre publiait la réponse de Enrico Ferri :
 
 ### ENRICO FERRI
 
-Enrico Ferri est en Italie l’un des représentants les plus autorisés, sinon le plus autorisé, du socialisme scientifique. Sociologue d’une renommée européenne, Ferri était professeur à l’Université de Pise quand, en 1893, il adhéra publiquement au socialisme et se vit pour ce fait révoqué de la gouvernement. Depuis, il n’a cessé de pourrir la lutte sur tous les terrains contre la classe capitaliste. Conférencier, publiciste, orateur, il est presque aussi connu à Paris et à Bruxelles qu’à Rome ou à Florence. Enrico Ferri représente à la Chambre italienne la circonscription de Mantoue.
+Enrico Ferri est en Italie l’un des représentants les plus autorisés, sinon le plus autorisé, du socialisme scientifique. Sociologue d’une renommée européenne, Ferri était professeur à l’Université de Pise quand, en 1893, il adhéra publiquement au socialisme et se vit pour ce fait révoqué par le gouvernement. Depuis, il n’a cessé de poursuivre la lutte sur tous les terrains contre la classe capitaliste. Conférencier, publiciste, orateur, il est presque aussi connu à Paris et à Bruxelles qu’à Rome ou à Florence. Enrico Ferri représente à la Chambre italienne la circonscription de Mantoue.
 
 Pour donner une réponse aux deux questions qui agitent maintenant les différents groupes du parti socialiste français, il faut d’abord s’entendre sur ce que c’est que le socialisme, en tant qu’il est le programme et la boussole d’un parti politique militant.
 
-J’entends par socialisme la doctrine, en même temps sociologique et politique, que Marx surtout a établie sur les lignes fondamentales en accord complet (et c’est là sa force) avec l’orientation expérimentale et scientifique de la pensée contemporaine, qui va du transformisme universel (évolution) et du transformisme biologique (lamarckisme et darwinisme) au transformisme social (marxisme).
+J’entends par socialisme la doctrine, en même temps sociologique et politique, que Marx surtout a établie dans ses lignes fondamentales en accord complet (et c’est là sa force) avec l’orientation expérimentale et scientifique de la pensée contemporaine, qui va du transformisme universel (évolution) et du transformisme biologique (lamarckisme et darwinisme) au transformisme social (marxisme).
 
 * * *
 
-La doctrine marxiste n’est pas, naturellement, le produit immuable d’une intelligence surhumaine ; elle est — comme toute autre doctrine scientifique — susceptible de développement et de correction, tout en restant positive et inébranlable dans ses lignes essentielles.
+La doctrine marxiste n’est pas, naturellement, le produit immuable d’une intelligence surhumaine ; elle est — comme toute autre doctrine scientifique — susceptible de développement et de correction, tout en restant positive et inébranlable dans ses lignes fondamentales.
 
-Le fait et l’induction du surtravail (salariat) comme effet inséparable de la forme capitaliste de la propriété privée, qui est la grande découverte marxiste sur le terrain technique de l’économie politique, est la grande découverte nécessaire et constitution du prolétariat en parti de classe, fonciérement opposé à tous les partis bourgeois, quelle que soit leur nuance.
+Le fait et l’induction du surtravail (salariat) comme effet inséparable de la forme capitaliste de la propriété privée, qui est la grande découverte marxiste sur le terrain technique de l’économie politique, détermine nécessairement la constitution du prolétariat en parti de classe, foncièrement opposé à tous les partis bourgeois, quelle que soit leur nuance.
 
 L’inévitabilité de la socialisation des moyens de [p. 33] production et de travail — comme processus naturel et évolutif de la société bourgeoise — constitue la donnée sociologique fondamentale et partant la boussole du prolétariat, en tant que parti politique.
 
-Enfin, ce qu’on appelle le matérialisme historique et que je préfère appeler déterminisme économique, est la boussole scientifique pour voir clair et loin dans la mêlée des faits sociaux et politiques, dans ce sens que — ainsi que dans la vie psychologique les *sensations* sont la base déterminante de tout autre phénomène, tel que les *sentiments* et les *idées* — de même dans la vie sociale les conditions économiques (dont les pôles essentiels sont la paix et l’amour) constituent la base déterminante de tout autre phénomène, tel que les mœurs, les croyances, le droit, l’arrangement politique.
+Enfin, ce qu’on appelle le matérialisme historique et que je préfère appeler déterminisme économique est la boussole scientifique pour voir clair et loin dans la mêlée des faits sociaux et politiques, dans ce sens que — ainsi que dans la vie psychologique les *sensations* sont la base déterminante de tout autre phénomène, tel que les *sentiments* et les *idées* — de même dans la vie sociale les conditions économiques (dont les pôles essentiels sont la paix et l’amour) constituent la base déterminante de tout autre phénomène, tel que les mœurs, les croyances, le droit, l’arrangement politique.
 
-Mais avec ce corollaire, que tout effet devient, à son tour, une cause et tout phénomène déterminé devient, à son tour, un phénomène déterminant. Dans la vie psychologique les sentiments et les idées deviennent et modifient, à leur tour, les sensations ; et dans la vie sociale les mœurs et l’arrangement juridique et politique ont un contrecoup plus ou moins profond sur les conditions économiques.
+Mais avec ce corollaire, que tout effet devient, à son tour, une cause et tout phénomène déterminé devient, à son tour, un phénomène déterminant. Dans la vie psychologique les sentiments et les idées déterminent et modifient, à leur tour, les sensations ; et dans la vie sociale les mœurs et l’arrangement juridique et politique ont un contrecoup plus ou moins profond sur les conditions économiques.
 
-De sorte que, la *conscience socialiste* qui est, selon moi, la force la plus révolutionnaire de la vie individuelle et sociale — tout en restant le produit des conditions économiques de notre siècle (forme capitaliste de la propriété privée et prolétariat salarié) comprend nécessairement toutes les manifestations évolutives les plus avancées de la conscience humaine contemporaine.
+De sorte que la *conscience socialiste* — qui est, selon moi, la force la plus révolutionnaire de la vie individuelle et sociale — tout en étant le produit des conditions économiques de notre siècle (forme capitaliste de la propriété privée et prolétariat salarié) comprend nécessairement toutes les manifestations évolutives les plus avancées de la conscience humaine contemporaine. Un socialiste conscient qui serait, par exemple, clérical ou militariste, ou dogmatique, ou traditionaliste, etc., n’est pas concevable et serait une contradiction vivante.
 
-Tout individu socialiste conscient qui serait, par exemple, clérical ou militariste, ou dogmatique, ou traditionaliste, etc., serait pour cela inconcevable et serait une contradiction vivante.
-
-La conscience socialiste — qui est donc le déterminant de la conduite morale, sociale et politique de tous ceux qui, même sans être de vrais prolétaires salariés, en ressentent tous les frémissements rénovateurs dans leur cerveau — la conscience socialiste peut répéter dans un sens absolu ce que le poète latin a dit : *homo sum et nihil humani a me alienum puto.*
+La conscience socialiste — qui est donc le déterminant de la conduite morale, sociale et politique de tous ceux qui, même sans être de vrais prolétaires salariés, en ressentent tous les frémissements rénovateurs dans le cœur et dans le cerveau — la conscience socialiste peut répéter dans un sens absolu ce que le poète latin a dit : *homo sum et nihil humani a me alienum puto.*
 
 [p. 34] Je suis homme, et tout ce qui est *humain* — dans le sens le plus moderne et évolué du mot — constitue mon essence et ma force : depuis la condition économique jusqu’aux floraisons sociales de l’art, de la morale, du droit, de la politique, de la science.
 
@@ -617,7 +611,7 @@ II. Si le ministère n’est que le comité d’affaires politiques de la classe
 
 Mais il doit s’en emparer *en tant que parti de classe,* qui sait bien que la société ne peut pas être changée d’aujourd’hui au lendemain par un coup de baguette magique ou par des barricades, comme un décor de théâtre (et c’est là la grande vérité scientifique du marxisme), car toute société change, à chaque heure, graduellement et partiellement.
 
-Et, partant, les socialistes ne doivent pas escompter une révolution totale et monolithique, mais participer à l’administration privée (coopératives) et publique (communes, œuvres pies, etc.), pour apprendre à connaître et régler la réalité des choses sociales. Mais ils doivent toujours le faire *en vue* de l’idéal socialiste (lutte de classe et propriété collective). Autrement ils s’atrophient et dégénèrent dans le réformisme stérile, en perdant toute force révolutionnaire de régénération sociale et humaine.
+Et, partant, les socialistes ne doivent pas escompter une révolution totale et monolithique, mais participer à l’administration privée (coopératives) et publique (communes, œuvres pies, etc.), pour apprendre à connaître et régler la réalité des choses sociales. Mais ils doivent toujours le faire *en vue* et *au nom* de l’idéal socialiste (lutte de classe et propriété collective). Autrement ils s’atrophient et dégénèrent dans le réformisme stérile, en perdant toute force révolutionnaire de régénération sociale et humaine.
 
 [p. 36] Vis-à-vis de la misère, par exemple, on peut prendre l’attitude de la bienfaisance (réformisme) ou bien de la socialisation des moyens de production (révolution sociale).
 
@@ -627,13 +621,13 @@ Le parti socialiste approuve et accepte les réformes compatibles avec le régim
 
 Et alors : peuvent-ils, les socialistes, aller au gouvernement de l’État de même qu’ils vont à l’administration d’une commune ?
 
-Évidemment, oui ! Et c’est là la tactique marxiste qu’on appelle « conquête des pouvoirs publics ». Et c’est là arriver à donner, avec l’organisation économique et politique en parti de classe, valeur de *majorité légale* aux travailleurs (manuels et intellectuels) qui maintenant sont une *majorité de fait,* mais une *minorité de droit.*
+Évidemment, oui ! Et c’est là la tactique marxiste qu’on appelle « conquête des pouvoirs publics », c’est-à-dire arriver à donner, avec l’organisation économique et politique en parti de classe, valeur de *majorité légale* aux travailleurs (manuels et intellectuels) qui maintenant sont une *majorité de fait,* mais une *minorité de droit.*
 
 Mais *comment* peuvent-ils, les socialistes, aller au gouvernement ?
 
-Évidemment, en tant que parti de classe, qui arrive à conquérir la majorité légale, c’est-à-dire lorsque le poussin dans l’œuf est assez grand pour pouvoir rompre la coque.
+Évidemment, en tant que parti de classe, qui arrive à conquérir la majorité légale ; c’est-à-dire lorsque le poussin dans l’œuf est assez grand pour pouvoir rompre la coque.
 
-Un socialiste pourrait-il, en tant qu’individu, entrer dans une administration municipale, sans qu’il soit le mandataire du parti ? Et pourrait-il entrer dans un conseil municipal avant que le parti ne soit arrivé à la majorité légale dans le conseil communal ?
+Un socialiste pourrait-il, en tant qu’individu, entrer dans une administration municipale, sans qu’il soit le mandataire du parti ? Et pourrait-il être le mandataire du parti avant que le parti ne soit arrivé à la majorité légale dans le conseil communal ?
 
 Évidemment, non.
 
@@ -653,7 +647,7 @@ Dans ce cas, on a une position difficile et délicate, qui, en vue de quelques a
 
 ENRICO FERRI
 
-## La Petite République du mardi 26 septembre publiait deux réponses :
+*La Petite République* du mardi 26 septembre publiait deux réponses :
 
 ### WILHELM LIEBKNECHT
 
@@ -735,11 +729,11 @@ Voilà, chers camarades, l’humble avis de votre dévoué
 
 LOUIS BERTRAND
 
-## La Petite République du jeudi 28 septembre publiait la réponse de Kautsky :
+*La Petite République* du jeudi 28 septembre publiait la réponse de Kautsky :
 
 ### KARL KAUTSKY
 
-Karl Kautsky, le théoricien le plus autorisé du socialisme scientifique, qui a créé, pour soutenir les idées de Marx, l’organe *die Neue Zeit* (l’Ère nouvelle), qu’il dirige depuis 1883 avec un tact et un talent admirables. *Die Neue Zeit* a conquis une notoriété universelle. Les socialistes du monde entier y collaborent. Dans ses nombreux écrits il vulgarise et développe les idées de Marx et de Engels. Son ouvrage [p. 42] sur la question agraire marque une date dans la littérature socialiste. Son dernier livre, destiné à un grand succès, combat avec vigueur les tendances opportunistes de Bernstein.
+Karl Kautsky, le théoricien le plus autorisé du socialisme scientifique, qui a créé, pour soutenir les idées de Marx, l’organe *die Neue Zeit* (*l’Ère nouvelle*), qu’il dirige depuis 1883 avec un tact et un talent admirables. *Die Neue Zeit* a conquis une notoriété universelle. Les socialistes du monde entier y collaborent. Dans ses nombreux écrits il vulgarise et développe les idées de Marx et de Engels. Son ouvrage [p. 42] sur la question agraire marque une date dans la littérature socialiste. Son dernier livre, destiné à un grand succès, combat avec vigueur les tendances opportunistes de Bernstein.
 
 Berlin-Friedenau, 12/8 1899,
 
@@ -773,23 +767,23 @@ En Suisse et en Angleterre une telle participation me paraît possible ; en Alle
 
 Son activité dans un tel ministère ne pourrait avoir d’autre résultat que de le corrompre et de le compromettre lui-même, ainsi que le parti qui le soutient. Je ne voudrais pas prétendre par cela que, sans violer le principe de la lutte de classe, les socialistes ne puissent pas, dans des [p. 45] circonstances *exceptionnelles* et pour un but *déterminé,* collaborer avec des démocrates bourgeois dans le même pouvoir exécutif contre un ennemi commun. Un tel acte reste toujours dangereux et risqué quelles que soient les circonstances, mais on peut imaginer des situations difficiles qui pourraient à la rigueur le justifier.
 
-Je ne voudrais donc pas considérer la question qui nous occupe comme une question de principe, mais comme une question de tactique. J’ai déjà expliqué dans le *Vorwaerts* ce que je pense du cas concret dont il s’agit spécialement en l’occurrence. Ici je n’ai à le prononcer que sur le côté général de la question, et, à ce sujet, je ne puis que déclarer que je ne conçois pas la lutte de classe dans un sens qui exclut d’une façon absolue, quelles que soient les circonstances, l’entrée d’un socialiste dans un ministère bourgeois, bien que j’estime qu’un tel acte soit toujours anormal, qu’il soulève de très grosses responsabilités, et ne puisse être entrepris que dans un cas d’extrême nécessité.
+Je ne voudrais donc pas considérer la question qui nous occupe comme une question de principe, mais comme une question de tactique. J’ai déjà expliqué dans le *Vorwaerts* ce que je pense du cas concret dont il s’agit spécialement en l’occurrence. Ici je n’ai à me prononcer que sur le côté général de la question, et, à ce sujet, je ne puis que déclarer que je ne conçois pas la lutte de classe dans un sens qui exclut d’une façon absolue, quelles que soient les circonstances, l’entrée d’un socialiste dans un ministère bourgeois, bien que j’estime qu’un tel acte soit toujours anormal, qu’il soulève de très grosses responsabilités, et ne puisse être entrepris que dans un cas d’extrême nécessité.
 
 Mais ce que le principe de la lutte de classe exige dans toutes les circonstances, c’est l’organisation du prolétariat en un parti *indépendant et fermé.*
 
-Cela est surtout important aux moments qui sont à ce point critiques qu’ils amènent mainte membre du parti à envisager comme opportune l’entrée d’un socialiste dans un cabinet bourgeois. Là où Le rôle du prolétariat socialiste est uni, fortement organisé et indépendant, il saura aussi le mieux parer aux dangers qui pourraient surgir pour lui de la participation à la démocratie bourgeoise.
+Cela est surtout important aux moments qui sont à ce point critiques qu’ils amènent maint membre du parti à envisager comme opportune l’entrée d’un socialiste dans un cabinet bourgeois. Là où le prolétariat socialiste est uni, fortement organisé et indépendant, il saura aussi le mieux parer aux dangers qui peuvent surgir pour lui de la coopération avec la démocratie bourgeoise.
 
-Les socialistes en dehors de la France attendent avec impatience la résolution du Congrès national sur le cas Millerand. Mais quelle que soit l’opinion que chacun de nous puisse avoir sur ce cas, nous nous trouvons unanimes — je puis l’affirmer sans crainte — dans le désir ardent que le Congrès réussisse à resserrer de la façon la plus étroite les liens qui unissent le prolétariat de France pour qu’il devienne l’armée la plus puissante dans la grande lutte contre le militarisme et le cléricalisme qui agite actuellement ce pays.
+Les socialistes en dehors de la France attendent avec impatience la résolution du Congrès national sur le cas Millerand. Mais quelle que soit l’opinion que chacun de nous puisse avoir sur ce cas, nous nous trouvons unanimes — je puis l’affirmer sans crainte — dans le désir ardent que le Congrès réussisse à resserrer de la façon la plus étroite les liens qui unissent le prolétariat de France pour qu’il devienne l’arme la plus puissante dans la grande lutte contre le militarisme et le cléricalisme qui agite actuellement ce pays.
 
 KARL KAUTSKY
 
-## [p. 46] La Petite République du vendredi 29 septembre publiait deux réponses :
+[p. 46] *La Petite République* du vendredi 29 septembre publiait deux réponses :
 
 ### ÉDOUARD BERNSTEIN
 
 Édouard Bernstein est un des plus vieux lutteurs et un des meilleurs publicistes du parti socialiste allemand. Lorsqu’après le vote de la loi d’exception contre les socialistes, en 1878, le parti fonda à Zurich le journal *le Socialdemokrat,* qui lui servit d’organe principal, c’est à Bernstein qu’il confia sa direction. En 1888, Bernstein ainsi que ses co-rédacteurs au *Socialdemokrat* furent expulsés de Suisse à la suite de la pression exercée par Bismarck sur le gouvernement fédéral. Ils se réfugièrent à Londres, où fut aussi transférée, quelques mois après, la rédaction du *Socialdemokrat.*
 
-En 1890, année de la faillite du système bismarckien et de l’abolition de la loi d’exception, la publication du *Social,* devenu désormais inutile, cessa. Mais Bernstein, auquel la réaction allemande n’a jamais pardonné sa vigoureuse campagne, ne pouvant pas rentrer en Allemagne, parce que condamné à l’exil, resta dans la capitale de l’Angleterre. Il ne cessa point pour cela de travailler au développement du parti, ainsi que le montrent de nombreux et remarquables articles publiés dans *die Neue Zeit* (l’Ère nouvelle) et ses correspondances dans les quotidiens, comme le *Vorwaerts.* Ces temps derniers, la polémique doctrinale engagée entre Bernstein et Kautsky a fait grand bruit en Allemagne et dans tous les milieux socialistes internationaux.
+En 1890, année de la faillite du système bismarckien et de l’abolition de la loi d’exception, la publication du *Social,* devenu désormais inutile, cessa. Mais Bernstein, auquel la réaction allemande n’a jamais pardonné sa vigoureuse campagne, ne pouvant pas rentrer en Allemagne, parce que condamné à l’exil, resta dans la capitale de l’Angleterre. Il ne cessa point pour cela de travailler au développement du parti, ainsi que le montrent de nombreux et remarquables articles publiés dans *die Neue Zeit* (*l’Ère nouvelle*) et ses correspondances dans les quotidiens, comme le *Vorwaerts.* Ces temps derniers, la polémique doctrinale engagée entre Bernstein et Kautsky a fait grand bruit en Allemagne et dans tous les milieux socialistes internationaux.
 
 London, août 1899,
 
@@ -801,7 +795,7 @@ Voici ma réponse aux deux questions que vous avez bien voulu me poser.
 
 Dans la société moderne, où les privilèges légaux de classes, d’états ou de castes ont disparu, ou sont en train de disparaître, les conflits des partis politiques, bourgeois ou non, intéressent presque toujours la classe ouvrière.
 
-Or, que penser d’un principe qui défend à celle-ci d’intervenir dans ces conflits au moment où ils cessent d’être simples querelles entre des boutiques et deviennent des batailles ayant pour enjeu la liberté politique ou l’humanité ? Cela équivaudrait pour le prolétariat à une interdiction de défendre ses propres intérêts et ses idées [p. 47] humanitaires. On se trouverait alors en face d’un principe d’imbécillité, mais pas d’un principe de lutte de classe.
+Or, que penser d’un principe qui défend à celle-ci d’intervenir dans ces conflits au moment où ils cessent d’être simples querelles intimes de boutiques et deviennent des batailles ayant pour enjeu la liberté politique ou l’humanité ? Cela équivaudrait pour le prolétariat à une interdiction de défendre ses propres intérêts et ses idées [p. 47] humanitaires. On se trouverait alors en face d’un principe d’imbécillité, mais pas d’un principe de lutte de classe.
 
 La non-intervention peut être défendue en se basant sur la faiblesse ou l’inexpérience d’un parti, ou sur la futilité de l’objet en question, mais jamais au nom du principe de la lutte de classe. Au contraire, aussitôt qu’un intérêt vital de liberté politique est en question, ce serait manquer au principe de la lutte de classe de ne pas intervenir.
 
@@ -819,7 +813,7 @@ Quand on admet la nécessité de l’action politique en général et quand on r
 
 A cet égard il y aura presque toujours des difficultés et des discussions provenant des différences de tempérament, de jugement et d’expérience, mais ce n’est pas une raison suffisante pour se soustraire à l’embarras du choix par une déclaration abstraite d’abstention. Je ne connais pas chose plus insipide en politique que les renonciations générales. Elles aboutissent presque toujours à des infractions à la promesse donnée et nécessitent, pour passer outre, l’emploi d’une chicanerie casuistique, soit qu’il s’agisse de l’acte de renonciation d’un Cromwell ou des engagements analogues pris par le socialisme à son berceau.
 
-Pour un parti qui sait ce qu’il veut et qui se considère comme le gardien des intérêts d’une classe ouvrière, il est plus digne de se déclarer résolu à agir d’après les exigences du moment et d’assumer toutes les responsabilités qui en résultent.
+Pour un parti qui sait ce qu’il veut et qui se considère comme le gardien des intérêts d’une classe, il est plus digne de se déclarer résolu à agir d’après les exigences du moment et d’assumer toutes les responsabilités qui en résultent.
 
 Salut cordial et fraternel.
 
@@ -899,20 +893,19 @@ En second lieu, je crois que la plupart des socialistes de notre époque admette
 
 Ce point de départ une fois admis, il serait utile, il me semble, dans tout problème un peu douteux de la politique socialiste, de remonter aux questions fondamentales : tel ou tel autre plan d’action est-il en harmonie avec la tendance humanitaire du socialisme considéré comme ayant pour but de fonder le règne de la justice sur la base de la solidarité internationale des travailleurs ? Ce plan d’action peut-il servir à préparer d’une manière utile l’avènement du régime socialiste ?
 
-A l’apparition de l’Internationale on avait pu croire que [p. 53] l’organisation du prolétariat en sections, en conseils fédéraux, et en congrès ouvriers internationaux, avec l’organe permanent d’un Conseil général, pourrait devenir immédiatement la base de la préparation d’un état social réalisant l’union internationale des travailleurs, union qui étoufferait dans les mailles innombrables de ce réseau les éléments actuels du monde capitaliste, qui a pour base la concurrence des individus, la lutte des groupes, la haine des nations et des États. Mais le courant des événements a prouvé que l’avènement du régime socialiste demande encore une période de préparation : il s’agit encore actuellement de préparer le prolétariat des divers pays à la conception socialiste des rapports sociaux, car on est encore bien loin du moment où tous les travailleurs des nations qui assument le droit de se nommer nations civilisées feront partie de la grande union du prolétariat socialiste ; il s’agit encore de préparer dans chaque pays le terrain qui rendrait possible soit l’union et le développement légal du prolétariat socialiste, soit son triomphe par des voies révolutionnaires.
+A l’apparition de l’Internationale on avait pu croire que [p. 53] l’organisation du prolétariat en sections, en conseils fédéraux, et en congrès ouvriers internationaux, avec l’organe permanent d’un Conseil général, pourrait devenir immédiatement la base et la préparation d’un état social réalisant l’union internationale des travailleurs, union qui étoufferait dans les mailles innombrables de ce réseau les éléments actuels du monde capitaliste, qui a pour base la concurrence des individus, la lutte de groupes, la haine des nations et des États. Mais le courant des événements a prouvé que l’avènement du régime socialiste demande encore une période de préparation : il s’agit encore actuellement de préparer le prolétariat des divers pays à la conception socialiste des rapports sociaux, car on est encore bien loin du moment où tous les travailleurs des nations qui assument le droit de se nommer nations civilisées feront partie de la grande union du prolétariat socialiste ; il s’agit encore de préparer dans chaque pays le terrain qui rendrait possible soit l’union et le développement légal du prolétariat socialiste, soit son triomphe par des voies révolutionnaires.
 
-Nous sommes au moment de cette action préparatoire et c’est dans la conception claire et définie de cette préparation qu’il s’agit de chercher la solution de mille problèmes particuliers, soit théoriques, soit pratiques, qui se posent nécessairement dans différents pays sous l’influence non seulement de leur état économique, mais surtout de leur état légal et politique.
+Nous sommes au moment de cette action préparatoire et c’est dans la conception claire et définie de cette préparation qu’il s’agit de chercher la solution de mille problèmes particuliers, soit théoriques, soit politiques, qui se posent nécessairement dans différents pays sous l’influence non seulement de leur état économique, mais surtout de leur état légal et politique.
 
-S’il ne s’agissait que de la lutte des classes, d’une victoire ou d’une défaite partielle dans cette lutte, on se trouverait trop souvent en face de questions insolubles, car bien des victoires momentanées n’aboutissent qu’à un état de choses qui détermine la démoralisation des combattants et même une série de défaites des plus graves. Mais lorsqu’on prend en considération le grand but de la solidarité internationale des travailleurs vl l’avènement du règne de la justice sociale, ou lorsqu’on se représente clairement les suites de telle ou telle autre manière d’agir pour la préparation de la future révolution sociale, les questions particulières présentent bien souvent, il me semble, moins de difficultés.
+S’il ne s’agissait que de la lutte des classes, d’une victoire ou d’une défaite partielle dans cette lutte, on se trouverait trop souvent en face de questions insolubles, car bien des victoires momentanées n’aboutissent qu’à un état de choses qui détermine la démoralisation des combattants et même une série de défaites des plus graves. Mais lorsqu’on prend en considération le grand but de la solidarité internationale des travailleurs et l’avènement du règne de la justice sociale, ou lorsqu’on se représente clairement les suites de telle ou telle autre manière d’agir pour la préparation de la future révolution sociale, les questions particulières présentent bien souvent, il me semble, moins de difficultés.
 
 [p. 54] Si le socialisme est au fond la forme actuelle qu’admet la lutte pour la solidarité universelle et pour la justice sociale, on ne saurait douter que toute question *humanitaire* ne soit en même temps une question *socialiste* dans le sens le plus strict du terme. Ceci une fois admis, immédiatement disparaît la difficulté de résoudre la question de savoir si le prolétariat socialiste organisé a à prendre parti dans une lutte sociale — quels que soient les partis qui y sont le plus immédiatement intéressés — où il s’agit de questions humanitaires. Dès que nous y avons constaté un élément strictement socialiste nous ne pouvons éluder la conséquence que le devoir des socialistes est d’y prendre part. Mais il y a encore autre chose. Il me paraît évident que, pour préparer son avènement historique, le socialisme a le devoir, dans un cas de lutte pour une question de cet ordre, de se mettre *à la tête* d’un pareil mouvement, d’y prendre l’*initiative*, de le faire *sien*.
 
-Car c’est de cette manière — et peut-être même uniquement de celle-là — que les socialistes habitueront les masses à voir que c’est leur parti qui fournit les lutteurs les plus avancés dans toutes les combinaisons des événements historiques. Et, par suite, c’est une des préparations les plus efficaces à l’avènement du socialisme. Partant de ce point de vue, il me paraît évident, par exemple, que l’antisémitisme absurde et criminel (dont l’affaire Dreyfus a été une des manifestations des plus révoltantes) est une question strictement socialiste pour le prolétariat international. Aussi m’a-t-il paru fort regrettable que ce n’ait pas été le parti socialiste qui ait pris immédiatement l’initiative du grand mouvement social français à propos des événements des deux dernières années, et j’ai été fort heureux de voir qu’ensuite il y a joué un si beau rôle.
+Car c’est de cette manière — et peut-être même uniquement de celle-là — que les socialistes habitueront les masses à voir que c’est leur parti qui fournit les lutteurs les plus avancés dans toutes les combinaisons des événements historiques. Et, par suite, c’est une des préparations les plus efficaces à l’avènement du socialisme. Partant de ce point de vue, il me paraît évident, par exemple, que la lutte contre l’antisémitisme absurde et criminel (dont l’affaire Dreyfus a été une des manifestations des plus révoltantes) est une question strictement socialiste pour le prolétariat international. Aussi m’a-t-il paru fort regrettable que ce n’ait pas été le parti socialiste qui ait pris immédiatement l’initiative du grand mouvement social français à propos des événements des deux dernières années, et j’ai été fort heureux de voir qu’ensuite il y a joué un si beau rôle.
 
 * * *
 
-Mais c’est un cas trop simple et, à ce qu’il me paraît, trop évident. Il y en a de plus difficiles ou, au moins, de plus compliqués. Dans tel pays, il y a une lutte entre un parlement [p. 55] bourgeois ou agrarien et un semi-absolutisme militariste. L’un et l’autre sont ennemis du socialisme. Une alliance avec l’un ou avec l’autre serait une trahison, non seulement au principe de la lutte des classes, mais encore au principe du socialisme prolétarien. Cependant, il me semble que le parti socialiste n’a pas à se désintéresser de cette lutte et à laisser indifféremment triompher, selon l’occasion, l’un ou l’autre parti politique. Toute opposition à un absolutisme, même mitigé, est une meilleure préparation à l’avènement du socialisme que le triomphe de l’absolutisme.
-tisme.
+Mais c’est un cas trop simple et, à ce qu’il me paraît, trop évident. Il y en a de plus difficiles ou, au moins, de plus compliqués. Dans tel pays, il y a lutte entre un parlement [p. 55] bourgeois ou agrarien et un semi-absolutisme militariste. L’un et l’autre sont ennemis du socialisme. Une alliance avec l’un ou avec l’autre serait une trahison, non seulement au principe de la lutte des classes, mais encore au principe du socialisme prolétarien. Cependant, il me semble que le parti socialiste n’a pas à se désintéresser de cette lutte et à laisser indifféremment triompher, selon l’occasion, l’un ou l’autre parti politique. Toute opposition à un absolutisme, même mitigé, est une meilleure préparation à l’avènement du socialisme que le triomphe de l’absolutisme.
 
 Donc, au nom des intérêts *socialistes*, il n’y a pas à s’abstenir, mais à voter, dans le sens d’une opposition au parti le plus dangereux. Il est encore plus évident, à ce qu’il me paraît, que dans un empire franchement absolu et réactionnaire les socialistes non seulement n’ont pas le droit, au nom de leurs principes, d’ignorer la question politique et de s’occuper uniquement de la lutte contre le capitalisme, mais que c’est leur devoir *socialiste* de prendre l’initiative du mouvement politique et révolutionnaire contre l’absolutisme.
 
@@ -958,7 +951,7 @@ Londres, septembre 1899,
 
 Chers citoyens,
 
-Il est très difficile de résoudre d’une façon purement abstraite les deux problèmes sur lesquels vous me demandez mon opinion. Mon ami Belfort Bax, l’homme le mieux doué que je connaisse pour l’analyse abstraite, pourra peut-être traiter la question au point de vue de la théorie pure ; quant à moi, je ne crois pouvoir y répondre qu’en m’appuyant sur les événements actuels. De toutes façons, les réponses à faire dépendent nécessairement de la situation du parti socialiste dans le pays où se pose à lui le problème. Sans [p. 59] quoi, une discussion de cette nature ne serait-elle pas un peu « à la recherche de l’absolu » dans le domaine politique ?
+Il est très difficile de résoudre d’une façon purement abstraite les deux problèmes sur lesquels vous me demandez mon opinion. Mon ami Belfort Bax, l’homme le mieux doué que je connaisse pour l’analyse abstraite, pourra peut-être traiter la question au point de vue de la théorie pure ; quant à moi, je ne crois pouvoir y répondre qu’en m’appuyant sur les événements actuels. De toutes façons, les réponses à faire dépendent nécessairement de la situation du parti socialiste dans le pays où se pose à lui le problème. Sans [p. 59] quoi, une discussion de cette nature ne serait-elle pas un peu « la recherche de l’absolu » dans le domaine politique ?
 
 Je vais donc m’efforcer de vous donner mon opinion, rien que mon opinion personnelle, d’ailleurs.
 
@@ -966,15 +959,15 @@ I
 
 Il est évident pour moi que du moment où le prolétariat socialiste prend part à la lutte politique, il doit inévitablement intervenir dans les conflits qui s’élèvent entre les diverses fractions de la classe dominante, sans qu’il ait nullement besoin pour cela de manquer au principe de la lutte de classe. En Angleterre par exemple, l’*impérialisme* et les questions diverses de politique étrangère constituent à l’heure actuelle les questions essentielles à l’ordre du jour. La déplorable administration de l’Inde britannique que l’on est en train de complètement ruiner, pour des générations sans doute, ne regarde pas directement les socialistes anglais et n’a rien à voir avec la lutte de classe. Nous avons, cependant, pris résolument le parti des indigènes opprimés et affamés, nous avons accueilli avec joie l’appui de beaucoup de non-socialistes : propriétaires fonciers, capitalistes, gens de professions diverses, aussi bien que prolétaires salariés, dans notre lutte pour obtenir réparation des maux causés par le système économique et politique actuel, quoique nous sachions bien que le socialisme, en tant que tel, ne peut avoir d’influence dans l’Inde avant bien longtemps.
 
-De même nous luttons de toute une fraction du parti libéral contre l’ensemble du parti conservateur et la plus grande partie des libéraux dans la question du Transvaal. Là aussi il ne s’agit nullement de la lutte de classe. Il s’agit simplement d’obtenir le respect de la justice à l’égard d’un petit peuple ignorant, bigot, cruel, peut-être pas exempt de toute corruption, mais qui est menacé d’une guerre par l’immense empire britannique, s’il ne consent pas à se laisser majoriser par un certain nombre de flibustiers interlopes qui le chasseraient du pays que tous les traités lui reconnaissent. Rester silencieux en ce moment, refuser d’agir, en de telles circonstances, d’accord avec des gens qui [p. 60] ont été à vrai dire presque toujours en opposition complète avec nous, serait montrer que nous ne sommes pas bien sûrs de nos propres principes.
+De même nous luttons en ce moment avec une fraction du parti libéral contre l’ensemble du parti conservateur et la plus grande partie des libéraux dans la question du Transvaal. Là aussi il ne s’agit nullement de la lutte de classe. Il s’agit simplement d’obtenir le respect de la justice à l’égard d’un petit peuple ignorant, bigot, cruel, peut-être pas exempt de toute corruption, mais qui est menacé d’une guerre par l’immense empire britannique, s’il ne consent pas à se laisser majoriser par un certain nombre de flibustiers interlopes qui le chasseraient du pays que tous les traités lui reconnaissent. Rester silencieux en ce moment, refuser d’agir, en de telles circonstances, d’accord avec des gens qui [p. 60] ont été à vrai dire presque toujours en opposition complète avec nous, serait montrer que nous ne sommes pas bien sûrs de nos propres principes.
 
 De même, quoique les Irlandais soient presque tous catholiques fanatiques et complètement en désaccord avec nous sur des questions que nous considérons comme primordiales, nous n’avons cependant pas hésité à agir avec le parti irlandais, quoique purement bourgeois, dans le Parlement comme le pays, afin d’obtenir pour eux cette justice politique et sociale que nous demandons pour nous-mêmes.
 
 La question religieuse ne peut être considérée, aussi bien chez nous que dans les autres pays, comme ayant quelque rapport avec la lutte de classe. Cependant les socialistes se voient obligés, même en Angleterre, de se déclarer contre le haut clergé, aussi bien anglican que catholique, et en agissant ainsi nous nous trouvons plus ou moins sur un terrain commun avec les protestants dissidents et autres non conformistes, dont nous sommes sur d’autres points les adversaires résolus.
 
-Assurément si un cas comme celui du capitaine Dreyfus s’était produit en Angleterre, nous aurions, nous les socialistes anglais, demandé justice pour l’innocent, et nous aurions montré dans de telles circonstances un courage et un dévouement aussi grand que nos camarades français. Inutile de dire que nous aurions accueilli sur ce terrain, même s’il l’eut fallu, des hommes avec lesquels nous sommes d’ordinaire en désaccord à tous les points de vue.
+Assurément si un cas comme celui du capitaine Dreyfus s’était produit en Angleterre, nous aurions, nous les socialistes anglais, demandé justice pour l’innocent, et j’espère que nous aurions montré dans de telles circonstances un courage et un dévouement aussi grand que nos camarades français. Inutile de dire que nous aurions accueilli sur ce terrain, comme ils l’ont fait, des hommes avec lesquels nous sommes d’ordinaire en désaccord à tous les points de vue.
 
-Je répondrai donc à votre première question que pour ce qui est de la tactique et de la lutte quotidienne, il est absolument impossible de manquer au socialisme, en tant que parti politique militant, de ne pas tenir compte d’événements qui intéressent l’ensemble de la société, quand bien même leur action les mettrait en contact et les ferait lutter d’accord, temporairement, avec d’autres partis. Ceci ne me semble pas devoir le moins du monde compromettre le principe de l’antagonisme des classes sur le terrain économique ou même politique. C’est ainsi que par exemple que socialistes et libéraux font en Belgique cause commune à propos du [p. 61] suffrage universel. Mais le jour où ils auront obtenu l’égalité politique, ils seront aussi antagonistes qu’auparavant. Ils ne sont d’accord que pour atteindre un but nettement défini.
+Je répondrai donc à votre première question que pour ce qui est de la tactique et de la lutte quotidienne, il est absolument impossible au socialisme, en tant que parti politique militant, de ne pas tenir compte d’événements qui intéressent l’ensemble de la société, quand bien même leur action les mettrait en contact et les ferait lutter d’accord, temporairement, avec d’autres partis. Ceci ne me semble pas devoir le moins du monde compromettre le principe de l’antagonisme des classes sur le terrain économique ou même politique. C’est ainsi par exemple que socialistes et libéraux font en Belgique cause commune à propos du [p. 61] suffrage universel. Mais le jour où ils auront obtenu l’égalité politique, ils seront aussi antagonistes qu’auparavant. Ils ne sont d’accord que pour atteindre un but nettement défini.
 
 II
 
@@ -986,9 +979,9 @@ Mais, dans tous ces cas, il ne s’agit pas de situation malencontreuse. Par exe
 
 Je reconnais parfaitement que dans une période de transition nous avons tout intérêt, qu’on peut même juger que c’est nécessaire pour nous d’agir d’accord avec les adversaires du militarisme, de l’*impérialisme*, du cléricalisme et que même cela peut aller jusqu’à nous obliger à entrer dans un ministère radical en France, en Belgique, en Italie ou même dans des pays protestants comme l’Angleterre. Mais je ne crois pas que le droit de décider dans un cas aussi grave, dont le contre-coup se fait sentir indirectement sur le socialisme international, puisse être laissé aux chefs du parti, quelque estimés et éminents qu’ils puissent être.
 
-Il me semble, en effet, que le devoir d’hommes auxquels leur intelligence et leurs qualités morales ont donné une influence exceptionnelle est de donner l’exemple de la soumission à la majorité de leurs camarades de lutte. Qu’il y ait danger de ce que cette opinion soit erronée, je n’en doute pas — compter le nombre des voix *pour* et *contre* ne fournit pas infailliblement le criterium de la vérité — mais c’est un danger bien moindre que de laisser à quelques-uns le soin de résoudre une question aussi importante. Les démocrates, et surtout les démocrates socialistes, sont souvent dans l’erreur et victimes des préjugés, mais elles deviennent graduellement des organismes conscients et intelligents. C’est pourquoi tout acte qui va à l’encontre de leur sentiment a beaucoup de chances de faire plus de mal dans l’avenir qu’il ne peut faire de bien au point de vue de la tactique immédiate.
+Il me semble, en effet, que le devoir d’hommes auxquels leur intelligence et leurs qualités morales ont donné une influence exceptionnelle est de donner l’exemple de la soumission à la majorité de leurs camarades de lutte. Qu’il y ait danger que cette opinion soit erronée, je n’en doute pas — compter le nombre de nez *pour* et *contre* ne fournit pas infailliblement le criterium de la vérité — mais c’est un danger bien moindre que de laisser à quelques-uns le soin de résoudre une question aussi importante. Les démocraties, et surtout les démocraties socialistes, sont souvent dans l’erreur et victimes des préjugés, mais elles deviennent graduellement des organismes conscients et intelligents. C’est pourquoi tout acte qui va à l’encontre de leur sentiment a beaucoup de chance de faire plus de mal dans l’avenir qu’il ne peut faire de bien au point de vue de la tactique immédiate.
 
-En attendant, et quelle que soit l’impression désagréable que me cause la présence de Millerand dans le même cabinet que Gallifet et Waldeck-Rousseau, j’espère que le prochain Congrès national du Parti socialiste français saura prouver votre dévouement absolu et celui de vos collaborateurs à la cause de la justice et de la liberté et déclarera nettement que vous n’avez jamais voulu subordonner la grande cause du socialisme international et des avantages passagers de tactique.
+En attendant, et quelle que soit l’impression désagréable que me cause la présence de Millerand dans le même cabinet que Galliffet et Waldeck-Rousseau, j’espère que le prochain Congrès national du Parti socialiste français reconnaîtra votre dévouement absolu et celui de vos collaborateurs à la cause de la justice et de la liberté, et déclarera nettement que vous n’avez jamais voulu subordonner la grande cause du socialisme international à des avantages passagers de tactique.
 
 HENRY HYNDMAN
 
@@ -1000,7 +993,7 @@ Le parti socialiste de Danemark est un des plus fortement organisés d’Europe.
 
 On l’a bien vu lors du *lock-out* qui vient à peine de prendre fin. Dans cette lutte gigantesque engagée par le patronat tout entier contre la classe ouvrière tout entière, le socialisme, après une résistance héroïque de six mois, a remporté une mémorable victoire.
 
-La consultation que nous donnons aujourd’hui bas émane de trois des meilleurs militants de ce parti, qui bientôt sera le maître de la terre danoise, les citoyens Sigvald Olsen, P. Knudsen et A.-C. Meyer.
+La consultation que nous donnons plus bas émane de trois des meilleurs militants de ce parti, qui bientôt sera le maître de la terre danoise, les citoyens Sigvald Olsen, P. Knudsen et A.-C. Meyer.
 
 #### Classe ouvrière et bourgeoisie
 
@@ -1014,27 +1007,29 @@ Par la première question, telle qu’elle nous est posée par nos confrères G�
 
 *1. — Le prolétariat socialiste peut-il, sans manquer au principe de la lutte des classes, intervenir dans les conflits des diverses fractions bourgeoises, soit pour sauver la liberté politique, soit, comme dans l’affaire Dreyfus, pour défendre l’humanité ?*
 
-[p. 64] Nous jugeons que les partis ouvriers *non seulement peuvent* se mêler aux conflits des fractions bourgeoises, mais qu’ils ont la charge de le faire. En voici pour quelles raisons :
+[p. 64] Nous jugeons que les partis ouvriers *non seulement peuvent* se mêler aux conflits des fractions bourgeoises, mais qu’*ils ont la charge* de le faire. Et voici pour quelles raisons :
 
-La démocratie socialiste n’est pas une secte dont les adeptes sont revêtus d’un uniforme rouge pour se distinguer des autres partis. Sa tâche consiste à utiliser toute situation en faveur du progrès matériel, intellectuel et moral de la classe ouvrière. Par conséquent, dans sa lutte contre la réaction noire, la démocratie socialiste se rangera du côté du bleu politique, soit de la bourgeoisie, tandis que, dans la lutte contre la politique conservatrice, elle se rangera du côté radical.
+La démocratie socialiste n’est pas une secte dont les adeptes sont revêtus d’un uniforme rouge pour se distinguer des autres partis. Sa tâche consiste à utiliser toute situation en faveur du progrès matériel, politique et moral de la classe ouvrière. Par conséquent, dans sa lutte contre la réaction noire, la démocratie socialiste se rangera du côté du bleu politique, soit de la bourgeoisie, tandis que, dans la lutte contre la politique conservatrice, elle se tiendra du côté radical.
 
 Nos adversaires ne se ressemblent qu’autant qu’ils ne sont pas démocrates socialistes. Dans leurs rapports mutuels ils sont souvent divisés et se combattent avec acharnement. Dans aucun pays, nous paraît-il, ce fait ne s’est constaté d’une manière plus flagrante qu’en France, dont la fière histoire est connue en Danemark mieux que celle d’aucune autre nation. Les défaites qu’a souffertes le prolétariat n’ont fait que l’endurcir, et lui ont appris, au lieu de tomber dans la dépendance de la bourgeoisie oppositionnelle, à forcer celle-ci à régler sa tactique sur la politique de la démocratie socialiste.
 
-Sous les drapeaux du Parti ouvrier, il n’existe qu’une seule politique, c’est-à-dire celle du prolétariat socialiste ; elle a pour but de réunir tout ce qui rentre dans la conception socialiste et de profiter des divergences existant, au point de vue économique et moral, entre les diverses fractions de la bourgeoisie. Toute émeute se produisant dans le camp capitaliste est un gain pour la classe ouvrière. Quand le libre-échange est aux prises avec le protectionnisme, le régime socialiste et le système de Manchester, la libre société et l’orthodoxie, c’est là autant de chances pour la démocratie socialiste et dont elle devra tirer avantage, non au préjudice de son programme, mais aux dépens des autres partis politiques.
+Sous les drapeaux du Parti ouvrier, il n’existe qu’une seule politique, c’est-à-dire celle du prolétariat socialiste ; elle a pour but de réunir tout ce qui n’est pas capitaliste et de profiter des divergences existant, au point de vue économique et moral, entre les diverses fractions de la bourgeoisie. Toute émeute se produisant dans le camp capitaliste est un gain pour la classe ouvrière. Quand le libre-échange est aux prises avec le protectionnisme, le régime socialiste avec le système de Manchester, la libre pensée avec l’orthodoxie, c’est là autant de chances pour la démocratie socialiste et dont elle devra tirer avantage, non au préjudice de son programme, mais aux dépens des autres partis politiques.
 
 La démocratie socialiste de Danemark a lutté à côté du libéralisme contre la réaction, et à côté du radicalisme [p. 65] contre la modération : dans l’un et l’autre cas, elle a réussi à consolider ou à étendre les droits politiques de l’ouvrier, qui forment sa meilleure arme pour l’obtention du pouvoir et l’amélioration des conditions du prolétariat.
 
 Nous sympathisons de cœur avec nos camarades français dans la lutte qu’ils livrent pour sauver un martyr ; pour nous, comme pour eux, il s’agit moins de la personne de Dreyfus que du triomphe de l’humanité ; car ce sera aussi celui de la justice sociale : l’humanité est un affluent du socialisme, dont elle renforcera le courant.
 
-Mais si nous suivons cette affaire avec un intérêt tout particulier, c’est parce qu’elle constitue un combat entre les amis de la civilisation et les chauvinistes, entre la démocratie socialiste et la dictature de l’État-Major. Dans la fraternité des peuples nous voyons le plus puissant levier de la paix internationale et de l’organisation du travail social. Partout où domine l’étendard du militarisme, la liberté est en danger. Pour notre part, nous opérons dans un pays qui a durement expié les folies commises par le chauvinisme ; aussi une de nos premières tâches a-t-elle été de faire toujours front au militarisme, soit qu’il se manifestât en coups de trompettes pour la guerre, soit qu’il s’agit de se rendre aux appels réitérés en faveur des exigences toujours croissantes de la défense. Les projets de revanche et les accommodements avec les militaristes sont à nos yeux inconciliables avec la politique démocrate-socialiste et la fraternité internationale des ouvriers. Nous désirons donc voir s’effondrer l’oligarchie exercée par l’État-Major de France, et espérons qu’on ne négligera aucun moyen pour obtenir ce but.
+Mais si nous suivons cette affaire avec un intérêt tout particulier, c’est parce qu’elle constitue un combat entre les amis de la civilisation et les chauvinistes, entre la démocratie socialiste et la dictature de l’État-Major.
+
+Dans la fraternité des peuples nous voyons le plus puissant levier de la paix internationale et de l’organisation du travail social. Partout où domine l’étendard du militarisme, la liberté est en danger. Pour notre part, nous opérons dans un pays qui a durement expié les folies commises par le chauvinisme ; aussi une de nos premières tâches a-t-elle été de faire toujours front au militarisme, soit qu’il se manifestât en coups de trompettes pour la guerre, soit qu’il s’agît de se rendre aux appels réitérés en faveur des exigences toujours croissantes de la défense. Les projets de revanche et les accommodements avec les militaristes sont à nos yeux inconciliables avec la politique démocrate-socialiste et la fraternité internationale des ouvriers. Nous désirons donc voir s’effondrer l’oligarchie exercée par l’État-Major de France, et espérons qu’on ne négligera aucun moyen pour obtenir ce but.
 
 * * *
 
 *2. — Dans quelle mesure le prolétariat socialiste peut-il participer au pouvoir bourgeois ; et le principe de la lutte des classes s’oppose-t-il absolument, et dans tous les cas, à la prise de possession partielle de la puissance ministérielle par le parti socialiste ?*
 
-[p. 66] En continuation de ce que nous avons allégué ci-dessus, nous nous permettons de faire observer que la résistance qu’on a opposée à ce que la démocratie socialiste renonce à son maintien négatif cache la crainte qu’elle ne se laisse entraîner en dehors de son programme. Or nous ne partageons pas cette crainte. Car s’il y avait aucun danger de ce qu’un démocrate-socialiste fût incorporé dans un ministère, le danger y serait déjà du moment que des représentants de la classe ouvrière siègent dans les assemblées législatives, où la bourgeoisie est toujours en majorité absolue. Mais la politique socialiste réclame justement que ses représentants entrent aussi bien dans les Chambres législatives que dans les Conseils municipaux ; elle veut pénétrer partout où l’on constate la moindre brèche dans la construction sociale de la bourgeoisie, afin d’y opérer l’explosion, qui fera s’écrouler les vieilles lois et institutions. Voilà la révolution parlementaire, moins violente, mais plus radicale que les combats dans la rue et les conspirations dans les caves.
+[p. 66] En continuation de ce que nous avons allégué ci-dessus, nous nous permettons de faire observer que la résistance qu’on a opposée à ce que la démocratie socialiste renonce à son maintien négatif cache la crainte qu’elle ne se laisse entraîner en dehors de son programme. Or nous ne partageons pas cette crainte. Car s’il y avait aucun danger à ce qu’un démocrate-socialiste fût incorporé dans un ministère, le danger y serait déjà du moment que des représentants de la classe ouvrière siègent dans les assemblées législatives, où la bourgeoisie est toujours en majorité absolue. Mais la politique socialiste réclame justement que ses représentants entrent aussi bien dans les Chambres législatives que dans les Conseils municipaux ; elle veut pénétrer partout où se constate la moindre brèche dans la construction sociale de la bourgeoisie, afin d’y opérer l’explosion, qui fera s’écrouler les vieilles lois et institutions. Voilà la révolution parlementaire, moins violente, mais plus radicale que les combats dans la rue et les conspirations dans les caves.
 
-Les ouvriers français ont fait entrer dans le ministère un de leurs représentants, socialiste et démocrate. La question est maintenant de savoir si la couleur va ternir. Le siège à côté du meurtrier de la Commune, de Gallifet. Mais Gallifet fut-il Lucifer en personne, il s’agit pour le socialiste Millerand de mettre en jeu l’énergie même de Lucifer pour étrangler le jésuitisme et détrôner le militarisme. Que la tentative échoue, Millerand n’en restera pas moins socialiste. Mais si elle réussit, ce sera un grand pas en avant pour le prolétariat ; de nouvelles coalitions se formeront contre les principes dont Gallifet est le symbole, et la classe travailleuse, encouragée par ses succès, s’acheminera à pas rapides vers le pouvoir, vers la réalisation de ses nobles aspirations.
+Les ouvriers français ont fait entrer dans le ministère un de leurs représentants, socialiste et démocrate. La question est maintenant de savoir si sa couleur va ternir. Il siège à côté du meurtrier de la Commune, de Galliffet. Mais Galliffet fût-il Lucifer en personne, il s’agit pour le socialiste Millerand de mettre en jeu l’énergie même de Lucifer pour étrangler le jésuitisme et détroniser le militarisme. Que la tentative échoue, Millerand n’en restera pas moins socialiste. Mais si elle réussit, ce sera un grand pas en avant pour le prolétariat ; de nouvelles coalitions se formeront contre les principes dont Galliffet est le symbole, et la classe travailleuse, encouragée par ses succès, s’acheminera à pas rapides vers le pouvoir, vers la réalisation de ses nobles aspirations.
 
 Nous accompagnons de nos meilleurs vœux nos vaillants camarades de France dans la lutte qu’ils ont entreprise pour la conquête de la liberté politique, des droits de l’humanité et de l’équité sociale ; et nous prononçons l’espoir que vous *saurez sauvegarder l’union du prolétariat, car l’union fait la force*.
 
@@ -1042,7 +1037,7 @@ Nous accompagnons de nos meilleurs vœux nos vaillants camarades de France dans 
 
 ### HENRY QUELCH
 
-Henry Quelch est, avec William Thorne, Tom Mann et quelques autres, un des ces admirables ouvriers manuels qui, par leur sens pratique, leur intelligence claire et nette, rendent aujourd’hui de si grands services à la cause de l’émancipation de la classe ouvrière d’outre-Manche.
+Henry Quelch est, avec William Thorne, Tom Mann et quelques autres, un de ces admirables ouvriers manuels qui, par leur sens pratique, leur intelligence claire et nette, rendent aujourd’hui de si grands services à la cause de l’émancipation de la classe ouvrière d’outre-Manche.
 
 Rédacteur en chef de *Justice*, l’organe central de la Social Democratic Federation, Quelch est dans cette organisation socialiste anglaise un des militants les plus dévoués, les plus énergiques. Il est en même temps à la tête de l’imprimerie coopérative « The Twentieth Century », à laquelle on doit entre autres une magnifique édition des *Economics of Socialism*, de Hyndman, dont il est l’ami et le compagnon de lutte estimé.
 
@@ -1050,60 +1045,87 @@ Londres, septembre,
 
 Chers camarades,
 
-Les deux questions que vous me posez sont d’un intérêt si capital pour les socialistes de tous les pays, que je crois qu’il n’y aurait aucune excuse à une telle réponse d’y répondre.
+Les deux questions que vous me posez sont d’un intérêt si capital pour les socialistes de tous les pays, que je crois qu’il n’y aurait aucune excuse à un refus d’y répondre.
 
-Je crois qu’il est non seulement possible au Parti socialiste de prendre part aux conflits qui se surgissent périodiquement entre les partis bourgeois, sans violer d’aucune façon le principe de la lutte des classes, mais je crois encore que c’est son devoir absolu de le faire, dans l’intérêt du socialisme lui-même ainsi bien que dans celui de la justice, de la liberté et de la démocratie.
+Je crois qu’il est non seulement possible au Parti socialiste de prendre part aux conflits qui se produisent périodiquement entre les partis bourgeois, sans violer d’aucune façon le principe de la lutte des classes, mais je crois encore que c’est son devoir absolu de le faire, dans l’intérêt du socialisme lui-même aussi bien que pour la cause de la justice, de la liberté et de l’humanité.
 
-C’est ainsi qu’à la Fédération Démocrate-Socialiste, à laquelle on a reproché souvent d’être trop exclusive et trop doctrinaire, nous nous sommes joints aussi libéraux et à quelques autres non-socialistes pour condamner les évictions en Irlande, la guerre du Soudan, les agressions contre les Boers, le déplorable gouvernement de l’Inde. Et C’est pourquoi je me félicite de tout mon cœur pour votre action dans l’affaire Dreyfus, pour la justice et pour l’humanité.
+C’est ainsi qu’à la Fédération Démocrate-Socialiste, à laquelle on a reproché souvent d’être trop exclusive et trop doctrinaire, nous nous sommes joints aux libéraux et à quelques autres non-socialistes pour condamner les évictions en Irlande, la guerre du Soudan, les agressions contre les Boers, le déplorable gouvernement de l’Inde. Et c’est pourquoi je vous félicite de tout mon cœur pour votre action dans l’affaire Dreyfus, pour la justice et pour l’humanité.
 
 Cette action bénéficiera d’une façon incroyable à la cause du socialisme non seulement en France, mais dans le monde entier.
 
-Pour ce qui est de votre deuxième question, il me semble que le principe de la lutte des classes, que le caractère de [p. 68] classe du socialisme est en absolue opposition avec la participation de socialistes à un gouvernement bourgeois et à l'acceptation d'un portefeuille dans un ministère capitaliste. 11 est difficile de concevoir qu'un socialiste puisse prendre sa part de responsabilité dans les actes d'un gouvernement dont le but est la défense et le maintien de la société capitaliste.
+Pour ce qui est de votre deuxième question, il me semble que le principe de la lutte des classes, que le caractère de [p. 68] classe du socialisme est en absolue opposition avec la participation de socialistes à un gouvernement bourgeois et à l’acceptation d’un portefeuille dans un ministère capitaliste. Il est difficile de concevoir qu’un socialiste puisse prendre sa part de responsabilité dans les actes d’un gouvernement dont le but est la défense et le maintien de la société capitaliste.
 
-Je suis cependant prêt à admettre qu'il est possible que se produise une crise politique telle que les libertés politiques étant en danger ou un coup d'État à craindre, la gravité de la situation justifie l'entrée de socialistes au pouvoir. Mais un acte politique aussi grave ne saurait être possible qu'après qu'il a été expressément approuvé par le parti socialiste. Quoiqu'il en soit, le poste devrait être quitté dès que la crise serait terminée.
+Je suis cependant prêt à admettre qu’il est possible que se produise une crise politique telle que les libertés politiques étant en danger ou un coup d’État à craindre, la gravité de la situation justifie l’entrée de socialistes au pouvoir. Mais un acte politique aussi grave ne saurait être possible qu’après qu’il a été expressément approuvé par le parti socialiste. Quoiqu’il en soit, le poste devrait être quitté dès que la crise serait terminée.
 
-La nation française a traversé une grande et redoutable crise. C'est grâce au dévouement des socialistes français à la cause des libertés publiques et de la justice, c'est grâce aux services qu'ils ont rendus à cette cause que de terribles désastres ont pu être jusqu'ici évités. Si donc, dans cette lutte admirable et grandiose, quelques erreurs partielles ont été commises, si des actes politiques ont été commis que quelques socialistes peuvent ne pas approuver, cette désapprobation ne saurait être une condamnation, ni cette critique un blâme. Par-dessus tout, il est nécessaire que toutes les difficultés qui ont pu surgir soient résolues parle Congrès qui se tiendra le mois prochain, que de ce Congrès sortent l'union et l'accord parfait de tous les socialistes français, afin que ce soit un parti socialiste français unifié qui reçoive, en 1900, les délégués du grand Congrès socialiste international.
+La nation française a traversé une grande et redoutable crise. C’est grâce au dévouement des socialistes français à la cause des libertés publiques et de la justice, c’est grâce aux services qu’ils ont rendus à cette cause que de terribles désastres ont pu être jusqu’ici évités. Si donc, dans cette lutte admirable et grandiose, quelques erreurs partielles ont été commises, si des actes politiques ont été commis que quelques socialistes peuvent ne pas approuver, cette désapprobation ne saurait être une condamnation, ni cette critique un blâme. Par-dessus tout, il est nécessaire que toutes les difficultés qui ont pu surgir soient résolues par le Congrès qui se tiendra le mois prochain, que de ce Congrès sortent l’union et l’accord parfait de tous les socialistes français, afin que ce soit un parti socialiste français unifié qui reçoive, en 1900, les délégués du grand Congrès socialiste international.
 
-Henry Qcflch
+HENRY QUELCH
 
-La Petite République du mercredi 11 octobre publiait la réponse de Labriola :
+*La Petite République* du mercredi 11 octobre publiait la réponse de Labriola :
 
-ANTONIO LABRIOLA
+### ANTONIO LABRIOLA
 
-Antonio Labriola, professeur de philosophie à l'Université de Rome, est un des théoriciens les plus distingués du socialisme international. Tout le monde connaît ses essais sur la conception [p. 69] matérialiste de l'histoire et sur le manifeste communiste, qui ont eu l'honneur de plusieurs traductions. Ils ont paru aussi en français chez Giard et Brière, suivis bientôt d'un deuxième volume, recueil de lettres spirituelles adressées au citoyen Sorel sur des questions philosophiques et d'histoire.
+Antonio Labriola, professeur de philosophie à l’Université de Rome, est un des théoriciens les plus distingués du socialisme international. Tout le monde connaît ses essais sur la conception [p. 69] matérialiste de l’histoire et sur le manifeste communiste, qui ont eu l’honneur de plusieurs traductions. Ils ont paru aussi en français chez Giard et Brière, suivis bientôt d’un deuxième volume, recueil de lettres spirituelles adressées au citoyen Sorel sur des questions philosophiques et d’histoire.
 
-Antonio Labriola collabore à tous les périodiques socialistes de son pays et à un grand nombre de revues savantes. Le parti socialiste italien lui sait gré d'avoir coopéré à ses brillants et rapides succès par des conseils éclairés autant que désintéressés, par sa science profonde, et par son dévouement envers la cause du prolétariat.
+Antonio Labriola collabore à tous les périodiques socialistes de son pays et à un grand nombre de revues savantes. Le parti socialiste italien lui sait gré d’avoir coopéré à ses brillants et rapides succès par des conseils éclairés autant que désintéressés, par sa science profonde, et par son dévouement envers la cause du prolétariat.
 
 Portici (Napoli), septembre 1899,
 
-En m'excusant du retard dû à la lenteur avec laquelle la poste est venue me chercher hors de ma résidence ordinaire — c'est-à-dire Rome — je me hâte de répondre à votre cii-»- culaire du 29 du mois passé.
+En m’excusant du retard dû à la lenteur avec laquelle la poste est venue me chercher hors de ma résidence ordinaire — c’est-à-dire Rome — je me hâte de répondre à votre circulaire du 29 du mois passé.
 
-Comme il me semble que ce n'est pas le cas d'occuper les colonnes de la Petite République avec un article compose à la façon des argnmentateurs, je répondrai sans circonlocutions et avec franchise et concision.
+Comme il me semble que ce n’est pas le cas d’occuper les colonnes de *la Petite République* avec un article composé à la façon des argumentateurs, je répondrai sans circonlocutions et avec franchise et concision.
 
-Je prends la plume pour vous écrire précisément au moment où m'arrive ici l'annonce certaine de la nouvelle honte de Rennes, à l'occasion de laquelle on voit l'infamie du militarisme férocement obstiné et borné se doubler de restrictions mentales et de lâcheté jésuitique. Naples — toute proche d'ici — qui, du reste, est bien loin d'être en contact intime avec la France, ce qui est le propre de Turin et de Milan, en a été vivement touchée comme si c'était un désastre national.
+Je prends la plume pour vous écrire précisément au moment où m’arrive ici l’annonce certaine de la nouvelle honte de Rennes, à l’occasion de laquelle on voit l’infamie du militarisme férocement obstiné et borné se doubler de restrictions mentales et de lâcheté jésuitique. Naples — toute proche d’ici — qui, du reste, est bien loin d’être en contact intime avec la France, ce qui est le propre de Turin et de Milan, en a été vivement touchée comme si c’était un désastre national.
 
-C'est en considération de ce sens intuitif de la grande « Affaire », que je croirais manquer aux plus élémentaires principes du devoir et de la convenance, en me mettant à disserter en faveur du brave, du courageux, de l'éloquent, de l'infatigable Jaurès. 11 n'a pas besoin de demander aux camarades un « bill d'indemnité », et les socialistes qui auraient l'intention de le lui accorder ne feraient que tort à eux-mêmes, accusant ainsi leur manque de bon sens.
+C’est en considération de ce sens intuitif de la grande « Affaire », que je croirais manquer aux plus élémentaires principes du devoir et de la convenance, en me mettant à disserter en faveur du brave, du courageux, de l’éloquent, de l’infatigable Jaurès. Il n’a pas besoin de demander aux camarades un « bill d’indemnité », et les socialistes qui auraient l’intention de le lui accorder ne feraient que tort à eux-mêmes, accusant ainsi leur manque de bon sens.
 
-Ceux qui entrent en lutte — on le sait bien — ne peuA'ent choisir toujours le champ où ils descendront pour y combattre bravement. C'est pour cette raison qu'à nous socialistes, qui jusqu'à ce moment ne sommes pas les maîtres du monde, les hasards heureux de la vie échoient comme aux autres mortels. Mais pnuvail-il advenir à un parti une meilleure fortune que de pouvoir atteindre, en même temps, comme en un seul point, le militarisme qui dévoile avec si peu de retenue ses hontes et ses tares, le jésuitisme qui redresse la tête au nom de la patrie, et le capitalisme qui est incapable de soutenir la France sans tomber dans les embûches d'une nouvelle Ligue ?
+Ceux qui entrent en lutte — on le sait bien — ne peuvent choisir toujours le champ où ils descendront pour y combattre bravement. C’est pour cette raison qu’à nous socialistes, qui jusqu’à ce moment ne sommes pas les maîtres du [p. 70] monde, les hasards heureux de la vie échoient comme aux autres mortels. Mais pouvait-il advenir à un parti une meilleure fortune que de pouvoir atteindre, en même temps, comme en un seul point, le militarisme qui dévoile avec si peu de retenue ses hontes et ses tares, le jésuitisme qui redresse la tête au nom de la patrie, et le capitalisme qui est incapable de soutenir la France sans tomber dans les embûches d’une nouvelle Ligue ?
 
-Mais, disent quelques-uns, est-ce qu'il n'est pas dangereux pour notre cause d'avoir presque confondu le dreyfusisme et le socialisme? Éloigné comme je le suis je ne saurais dire si vraiment ce danger existe, ni en certifier l'existence, ni en apprécier la portée. Mais son existence admise, il est nécessaire de le conjurer immédiatement, dans les faits comme dans l'opinion. Les conditions actuelles du socialisme français, et la nécessité de l'entente entre les différentes fractions, qui subsiste depuis quelque temps déjà, et qui je l'espère est le présage de la A'éritable union définitive, ne souffriront pas, en tout cas, qu'un semblable péril — résultat probable d'un simple malentendu — iiersiste longtemps. Jaurès sera le premier qui trouvera la manière et l'occasion pour démontrer avec évidence, par les faits et par sa puissante éloquence, que ce qui peut être occasion ou opportunité de lutte n'en est jamais le but.
+Mais, disent quelques-uns, est-ce qu’il n’est pas dangereux pour notre cause d’avoir presque confondu le dreyfusisme et le socialisme ? Éloigné comme je le suis je ne saurais dire si vraiment ce danger existe, ni en certifier l’existence, ni en apprécier la portée. Mais son existence admise, il est nécessaire de le conjurer immédiatement, dans les faits comme dans l’opinion. Les conditions actuelles du socialisme français, et la nécessité de l’entente entre les différentes fractions, qui subsiste depuis quelque temps déjà, et qui je l’espère est le présage de la véritable union définitive, ne souffriront pas, en tout cas, qu’un semblable péril — résultat probable d’un simple malentendu — persiste longtemps. Jaurès sera le premier qui trouvera la manière et l’occasion pour démontrer avec évidence, par les faits et par sa puissante éloquence, que ce qui peut être occasion ou opportunité de lutte n’en est jamais le but.
 
-Quant à la seconde question, je ne puis répondre d'une manière affirmative.
+* * *
+
+Quant à la seconde question, je ne puis répondre d’une manière affirmative.
 
 Pour sauver la République, faire pénétrer le socialisme dans le gouvernement de la bourgeoisie — Millerand devenant ministre avec notre agrément — et finalement admettre la thèse que les socialistes puissent participer actuellement au gouvernement, je ne me sens pas le courage de suivre les traces douteuses et dangereuses de telles propositions.
 
-Comme étranger et éloigné de la scène parisienne je ne suis vraiment pas à même de descendre à l'anecdotique entrée de Millerand au gouvernement; d'autant plus qu'ici les opinions des camarades français apparaissent très discordantes sur ce point et que le récit de Rouanet dans la Revue socialiste est venu rendre encore plus diflicile l'appréciation exacte du cas dans ses minuties. En face des optimistes qui entrevoient déjà le commencement de la République sociale, en face des pessimistes, qui dénoncent les corruptions de l'ambition, moi pour mon compte je ne vois dans l'acte de Millerand rien autre chose qu'une simple erreur. Je ne parle pas dans le sens personnel du cas de conscience, d'autant plus que je n'ai pas tout à fait précise et bien proOlée devant moi la personnalité de Millerand, mais je parle de l'erreur dans le sens réel et positif de ce qui est politiquement inutile ou nuisible.
+Comme étranger et éloigné de la scène parisienne je ne suis vraiment pas à même de descendre à l’anecdotique entrée de Millerand au gouvernement ; d’autant plus qu’ici [p. 71] les opinions des camarades français apparaissent très discordantes sur ce point et que le récit de Rouanet dans *la Revue socialiste* est venu rendre encore plus difficile l’appréciation exacte du cas dans ses minuties. En face des optimistes qui entrevoient déjà le commencement de la République sociale, en face des pessimistes, qui dénoncent les corruptions de l’ambition, moi pour mon compte je ne vois dans l’acte de Millerand rien autre chose qu’une simple erreur. Je ne parle pas dans le sens personnel du cas de conscience, d’autant plus que je n’ai pas tout à fait précise et bien profilée devant moi la personnalité de Millerand, mais je parle de l’erreur dans le sens réel et positif *de ce qui est politiquement inutile ou nuisible.*
 
-Le mécanisme de l'état moderne bourgeois et capitaliste, surtout en F"rance, où à la disparition de toute trace de selfgovernment correspond une centralisation intense, ne donne pas faculté au socialiste, qui arrive tout seul au gouvernement, de faire quoi que ce soit qui dépasse le décret platonique, ou l'ordre... qu'on n'écoute pas.
+Le mécanisme de l’état moderne bourgeois et capitaliste, surtout en France, où à la disparition de toute trace de *selfgovernment* correspond une centralisation intense, ne donne pas faculté au socialiste, qui arrive *tout seul* au gouvernement, de faire quoi que ce soit qui dépasse le décret platonique, ou l’ordre… qu’on n’écoute pas.
 
-Mais il s'agissait de sauver la République ! répète-t-on. Certainement les socialistes peuvent, et selon le cas doivent être les alliés naturels des fractions de la bourgeoisie qui se trouvent combattre, dans les différents pays, ou les restes de la féodalité, ou la réaction catholique, ou l'empire du sabre, bref toutes les autres formes de réaction. Mais ils doivent être et rester alliés aux mains nettes. Ils doivent être alliés en tant qu'organisation politique du prolétariat, rpii du fait de son indépendance conserve son initiative propre et la liberté de ses mouvements. Dans tous les cas ils doivent être alliés sans aucune de ces connivences qui se résolvent, à la fin, en dangereuses responsabilités et en vaines promesses, tandis qu'elles portent dans les rangs du prolétariat le sentiment de l'incertitude et de la défiance.
+Mais il s’agissait de sauver la République ! répète-t-on. Certainement les socialistes peuvent, et selon le cas doivent être les alliés naturels des fractions de la bourgeoisie qui se trouvent combattre, dans les différents pays, ou les restes de la féodalité, ou la réaction catholique, ou l’empire du sabre, bref toutes les autres formes de réaction. Mais ils doivent être et rester alliés aux mains nettes. Ils doivent être alliés en tant qu’organisation politique du prolétariat, qui du fait de son indépendance conserve son initiative propre et la liberté de ses mouvements. Dans tous les cas ils doivent être alliés sans aucune de ces connivences qui se résolvent, à la fin, en dangereuses responsabilités et en vaines promesses, tandis qu’elles portent dans les rangs du prolétariat le sentiment de l’incertitude et de la défiance.
 
-Millerand pourra demander un Mil d'indemnité, el jic crois que les socialistes auront d'ici peu l'occasion de le lui accorder, parce qu'il le demandera comme ministre démissionnaire et comme camarade désabusé.
+Millerand pourra demander un *bill d’indemnité*, et je crois que les socialistes auront d’ici peu l’occasion de le lui accorder, parce qu’il le demandera comme ministre démissionnaire et comme camarade désabusé.
 
-Dans cette réponse je me rapproche, comme vous voyez, pour ce qui est des conclusions, mais non du ton, du coloris et des motifs, de l'opinion de Kautsky,que je trouve reproduite dans le Mouvement socialiste. Mais moi je ne demanderai pas pardon, comme mon ami Kautsky, de me prononcer d'une façon approfondie sur les événements français. Vous Français, vous êtes si proches de nous, par antique et par récent commerce ! Est-ce que, par exemple, quand je lis les romans d'Anatole France, je ne dis pas continuellement : voilà, je suis chez moi ?
+Dans cette réponse je me rapproche, comme vous voyez, pour ce qui est des conclusions, mais non du ton, du coloris [p. 72] et des motifs, de l’opinion de Kautsky, que je trouve reproduite dans *le Mouvement socialiste.* Mais moi je ne demanderai pas pardon, comme mon ami Kautsky, de me prononcer d’une façon approfondie sur les événements français. Vous Français, vous êtes si proches de nous, par antique et par récent commerce ! Est-ce que, par exemple, quand je lis les romans d’Anatole France, je ne dis pas continuellement : voilà, je suis chez moi ?
 
-Agréez mes souhaits pour la prochaine constitution du parti socialiste français un et indivisible.
+Agréez mes souhaits pour la prochaine constitution *du parti socialiste français un et indivisible.*
 
-Antonio Labriola A finir
+ANTONIO LABRIOLA
 
-Le Gérant : Charles Péguy
+*A finir*
+
+*Le Gérant* : CHARLES PÉGUY
+
+Ce cahier est composé par des ouvriers syndiqués
+
+Suresnes. — Imprimerie G.-A. RICHARD & Compagnie, 9, rue du Pont. — 2036
+
+---
+
+*Nous publions vraiment notre état de situation : nous avons tiré le quatrième cahier à 800 exemplaires ; outre 196 exemplaires d’abonnements annuels gratuits et 21 exemplaires d’abonnements annuels gratuits payés d’ailleurs,*
+
+*nous l’avons envoyé à 116 abonnés ferme,*  
+*— à 188 abonnés éventuels ;*  
+*nous avons fait 8 services d’échange,*  
+*et — 5 services aux imprimeurs.*
+
+*Nous publions le 20 de chaque mois l’état de notre situation financière à la fin du mois précédent.*
+
+*Nous finirons dans le prochain cahier de publier les consultations internationales données à la Petite République sur l’affaire Dreyfus et le cas Millerand.*
+
+*Vient de paraître à la Société Nouvelle de Librairie et d’Édition, 17, rue Cujas, Paris : la Question de l’Enseignement secondaire en France et à l’étranger, par Ch.-V. Langlois, un volume de 140 pages, petit in-18, à 1 franc 50, livre que nous aurons sans doute à citer quand nous présenterons les raisons pour et contre la liberté de l’enseignement.*
+
+*Vient de paraître à la même librairie : la Réforme militaire, Vive la Milice, par Gaston Moch, ancien capitaine d’artillerie ; M. Gaston Moch a réuni et composé les articles qu’il avait donnés à la Petite République ; une forte brochure de 64 pages, in-8°, à 0 fr. 30 ; pour la propagande, 50 exemplaires, 12 fr. 50, et 100 exemplaires 20 francs.*
+
+*Au moment où nous mettons sous presse, notre camarade Charles Péguy nous fait téléphoner qu’il vient d’avoir une rechute, légère, de grippe. Il recommence donc à s’excuser auprès de ses correspondants.*

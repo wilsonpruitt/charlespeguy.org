@@ -1112,10 +1112,19 @@ Antonio Labriola
 
 ---
 
+We really do publish the state of our affairs: we printed 800 copies of the fourth cahier; besides 196 copies for free annual subscriptions and 21 copies for free annual subscriptions paid for elsewhere,
+
+we sent it to 116 firm subscribers,  
+— to 188 possible subscribers;  
+we supplied 8 copies in exchange,  
+and — 5 copies to the printers.
+
+On the 20th of each month we publish the state of our finances at the end of the preceding month.
+
 We shall finish in the next cahier publishing the international consultations given to the *Petite République* on the Dreyfus Affair and the Millerand case.
 
-There has just appeared from the Société Nouvelle de Librairie et d'Édition, 17, rue Cujas, Paris: *The Question of Secondary Education in France and Abroad*, by Ch.-V. Langlois, a volume of 150 pages, small in-18, at 1 franc 50, a book which we shall no doubt have to cite when we present the reasons for and against the liberty of education.
+There has just appeared from the Société Nouvelle de Librairie et d'Édition, 17, rue Cujas, Paris: *The Question of Secondary Education in France and Abroad*, by Ch.-V. Langlois, a volume of 140 pages, small in-18, at 1 franc 50, a book which we shall no doubt have to cite when we present the reasons for and against the liberty of education.
 
-There has just appeared from the same publisher: *Military Reform. Long Live the Militia*, by Gaston Moch, former captain of artillery: M. Gaston Moch has gathered and composed the articles he had given to the *Petite République*; a substantial brochure of 64 pages, in-8°, at 0 fr. 50; for propaganda, 50 copies, 12 fr. 50, and 100 copies 20 francs.
+There has just appeared from the same publisher: *Military Reform. Long Live the Militia*, by Gaston Moch, former captain of artillery: M. Gaston Moch has gathered and composed the articles he had given to the *Petite République*; a substantial brochure of 64 pages, in-8°, at 0 fr. 30; for propaganda, 50 copies, 12 fr. 50, and 100 copies 20 francs.
 
 At the moment when we are going to press, our comrade Charles Péguy telephones us that he has just had a slight relapse of the flu. He therefore begins again to excuse himself to his correspondents.
