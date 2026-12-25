@@ -44,7 +44,7 @@ s02-c09,proces-verbaux,Procès-verbaux,charles-peguy,292,0.91,39,0.80,COM_MISSIN
 s02-c09,intellectuels-et-socialisme,Intellectuels et socialisme,paul-mantoux-charles-guieysse,624,0.92,96,0.92,COM_MISSING
 s02-c09,quatre-jours-a-montceau,Quatre jours à Montceau,andre-bourgeois,764,0.93,97,0.95,COM_MISSING
 s02-c10,cahier-d-annonces,Cahier d'annonces,charles-peguy,1412,0.86,129,0.81,COM_MISSING
-s02-c11,compte-rendu-de-mandat,Compte rendu de mandat,charles-peguy,246,0.90,200,0.84,COM_MISSING
+s02-c11,compte-rendu-de-mandat,Compte rendu de mandat,charles-peguy,247,0.89,232,0.84,COM_MISSING
 s02-c12,jean-coste-ou-l-instituteur-de-village,Jean Coste ou l'instituteur de village,antonin-lavergne,5502,0.92,1098,0.91,COM_MISSING
 s02-c13,librairie-des-cahiers,Librairie des cahiers,charles-peguy,431,0.86,90,0.80,COM_MISSING
 s02-c13,quelques-mots-sur-proudhon,Quelques mots sur Proudhon,georges-sorel,1136,0.93,37,0.76,COM_MISSING
@@ -54,7 +54,7 @@ s02-c14,congres-de-lyon,Congrès de Lyon,louise-levi,1238,0.92,177,0.92,COM_MISS
 s02-c14,courrier-de-chine,Courrier de Chine,lionel-landry,221,0.87,0,0.00,COM_MISSING|EMPTY_EN
 s02-c15,memoires-et-dossiers-pour-les-libertes-du-personnel-enseignant-en-france,Mémoires et dossiers pour les libertés du personnel enseignant en France,charles-peguy,1498,0.91,441,0.81,COM_MISSING
 s02-c16,congres-socialiste-international-paris-1900,Congrès socialiste international Paris 1900,charles-peguy,5576,0.92,1005,0.92,COM_MISSING
-s03-c01,compte-rendu-de-congres,Compte rendu de congrès,charles-peguy,293,0.91,217,0.94,COM_MISSING
+s03-c01,compte-rendu-de-congres,Compte rendu de congrès,charles-peguy,292,0.90,287,0.89,COM_MISSING
 s03-c02,vraiment-vrai,Vraiment vrai,charles-peguy,65,0.86,19,0.83,COM_MISSING
 s03-c02,les-universites-populaires,Les Universités Populaires,charles-guieysse,282,0.98,206,0.97,COM_MISSING
 s03-c03,de-l-eglise-et-de-l-etat-fragments,"De l'Église et de l'État, fragments",georges-sorel,1596,0.92,159,0.90,COM_MISSING
@@ -67,7 +67,7 @@ s03-c08,les-juifs-en-roumanie,Les Juifs en Roumanie,bernard-lazare,2583,0.93,214
 s03-c09,une-lettre-inedite-a-romain-rolland,Une lettre inédite à Romain Rolland,leon-tolstoi,602,0.96,90,0.89,COM_MISSING|AUTHOR_MISMATCH(leon-tolstoi→romain-rolland)
 s03-c10,les-universites-populaires-1900-1901-paris-et-banlieue,"Les Universités Populaires 1900-1901, Paris et banlieue",charles-guieysse,1225,0.91,218,0.73,COM_MISSING
 s03-c11,le-14-juillet-action-populaire-trois-actes,"Le 14 Juillet, action populaire, trois actes",romain-rolland,1609,0.52,1090,0.79,COM_MISSING
-s03-c12,monographies-personnalites,Monographies. Personnalités,charles-peguy,146,0.99,125,0.82,COM_MISSING
+s03-c12,monographies-personnalites,Monographies. Personnalités,charles-peguy,153,0.98,150,0.95,COM_MISSING
 s03-c13,dingley-l-illustre-ecrivain,"Dingley, l'illustre écrivain",jerome-et-jean-tharaud,1477,0.91,326,0.83,COM_MISSING
 s03-c14,socialismes-nationaux,Socialismes nationaux,georges-sorel,1677,0.93,61,0.81,COM_MISSING
 s03-c15,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,anatole-france,850,0.89,85,0.78,COM_MISSING
