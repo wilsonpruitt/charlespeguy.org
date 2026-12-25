@@ -13,7 +13,7 @@ translationNotes: >-
   They were filled with machine-drafted lines on 2026-12-24, as were some
   lines in 16 neighboring quatrains, pending his own version. The opening
   line renders the French epigraph 'FIDELI FIDELIS Jésus parle.'
-wordCount: 68079
+wordCount: 68092
 ---
 
 ## Eve
@@ -782,19 +782,19 @@ If he came to pass one day in front of your house.
 You would arrange the offense, and power supreme,  
 If he came to pass one day before your reason.  
 
-What did you not arrange of the divine anger.  
-What did you not wash of the grand iniquity.  
-It was the season then. What did you leave behind,  
-When it was time of the hollow of the ravine.  
+Why did you not arrange all of the divine anger.  
+Why did you not wash away the grand iniquity.  
+It was the season then. Why did you not leave behind,  
+When it was time for it, the hollow of the ravine.  
 
 I say it to you, you would arrange the lightning,  
 If God sent it outside of your own house.  
 You would arrange grace, and the power to absolve,  
 If God visited you inside of this prison.  
 
-What did you arrange of the first anathema,  
-This time that he fell upon your own solitude.  
-What did you put of it inside of your system  
+Why did you not arrange the first anathema,  
+This time that it fell upon your own solitude.  
+Why did you not put it inside of your system  
 Of good government and of holy gentleness.  
 
 Women you would arrange til baptismal water,  
@@ -804,83 +804,83 @@ If man were coming back into the first garden.
 
 Women you would arrange inside of your kitchen  
 With the bread of the body, the spiritual bread.  
-What did you arrange until in its rootedness,  
-(It was the season then), the contractual tree.  
+Why did you not arrange, right down into its root,  
+(It was the season then), the intellectual tree.  
 
-What did you arrange of the perpetual tree  
-This time that he gushes at the ravine’s hollow.  
-What did you arrange of the contractual tree  
-This time that he gushes at the side of the hill.  
+Why did you not arrange the perpetual tree  
+This time that it gushes at the ravine’s hollow.  
+Why did you not arrange the contractual tree  
+This time that it gushes at the side of the hill.  
 
-What did you arrange of the holy crown of thorns  
-When it was already a timid, little bud.  
-What did you arrange of all the Latin anger  
-When it was already an incipient cause.  
+Why did you not arrange the holy crown of thorns  
+When it was still only a timid, little bud.  
+Why did you not arrange this white hawthorn blossom  
+When it was still only a candid, little shoot.  
 
-What did you arrange of this red and wild rose  
+Why did you not arrange this red and wild rose  
 When it was still only a budding wild rose.  
-What did you arrange of the Latin vitriol  
-When it was already still a newly born cause.  
+Why did you not arrange the Latin vitriol  
+When it was still only a newly born cause.  
 
-What did you arrange, the derisory scepter  
-When it was already drop of dew.  
-What did you arrange of the illusory crown  
-When it was already such a fragile network.  
+Why did you not arrange the derisory scepter  
+When it was still only a very fragile reed.  
+Why did you not arrange the illusory crown  
+When it was still only such a fragile network.  
 
-What did you arrange to take place for the first time  
-When the tree was already quite a fragile shrub.  
+Why did you not arrange for the very first time  
+When it was still only quite a fragile shrub  
 The double destiny tree, the double seal tree,  
 The tree of all knowledge and the tree of the cross.  
 
-What did you arrange in such an absolute age  
-When it was already an adolescent tree,  
+Why did you not arrange in such an absolute age  
+When it was still only an adolescent tree,  
 The double destiny tree, the double seal tree,  
 The tree of gallows and the tree of salvation.  
 
-What did you arrange in an absolute order  
+Why did you not arrange in an absolute order  
 Before it had entered under the second law,  
 The double destiny tree, the tree of the faith,  
 The tree of credence and the tree of salvation.  
 
-What did you wash, diligent woman of washing,  
-My own forehead bloody before it was bleeding.  
-What do you have then, O so great washing machine,  
-You have washed my pale face and my majestic side.  
+Why did you not wash, diligent woman of washing,  
+My own forehead bloodied before it was bleeding.  
+Why did you not then, O so great a laundress,  
+Wash all of my pale face and my majestic side.  
 
-What did you have still, O woman of the washing,  
-You have washed my red beard and my hair all bloody.  
-What do you have then, maternal and pensive one,  
-You have held up my weakness and my faltering steps.  
+Why did you not then, O woman of the washing,  
+Wash all of my red beard and my hair all bloody.  
+Why did you not then, maternal and pensive one,  
+Hold up all my weakness and my faltering steps.  
 
-What do you have then, grandmother to the shaky chief,  
-When I was full of wounds and covered from insults,  
-What do you have then, grandmother to the trembling chief,  
-You have tried this ordure and this ignominy.  
+Why did you not then, grandmother of the shaky head,  
+When I was full of wounds and covered with insults,  
+Why did you not then, grandmother of the trembling head,  
+Wipe away this ordure and this ignominy.  
 
-What do you have then, O woman of the daytime,  
-You have prepared the house for the last festival.  
-What do you have then, O fiercest washing woman,  
-You have washed my red hair and my defeated beard.  
+Why did you not then, O woman of the daytime,  
+Prepare all of the house for the last festival.  
+Why did you not then, O fiercest washing woman,  
+Wash all of my red hair and my defeated beard.  
 
-What do you have then, grandmother and chatelaine,  
-You have swept the castle for my ultimate meal,  
-And swept the flowers for my final expiration,  
-And swept up death itself for my final Supper.  
+Why did you not then, grandmother and chatelaine,  
+Sweep all of the castle for my ultimate meal,  
+And sweep up the flowers for my final expiration,  
+And sweep up death itself for my final Supper.  
 
-What have you also swept away of the soldiers,  
-And the injustice seated at the tribunal heart.  
+Why did you not also sweep away the soldiers,  
+And the injustice seated at the tribunal’s heart.  
 And the thirteenth apostle and the venal kiss,  
-And the acquiescence to the lips of Judas.  
+And the acquiescence on the lips of Judas.  
 
-What do you have then, O woman of the cleaning,  
-You have tried the sin before it was committed.  
-What do you have finally in your neighborhood  
-You greeted the savior before he was promised.  
+Why did you not then, O woman of the cleaning,  
+Wipe away all the sin before it was committed.  
+Why did you not finally in your neighborhood  
+Welcome in the savior before he was promised.  
 
-What do you have then, O my soul, O my mother,  
-You have tried the two tears flowing from the same eyes.  
-What do you have then, hundred times centenary,  
-Gathered the sole cry uttered towards other heavens.  
+Why did you not then, O my soul, O my mother,  
+Wipe away the two tears flowing from the same eyes.  
+Why did you not then, hundred times centenary,  
+Gather the sole cry uttered towards other heavens.  
 
 You know today to govern all of your people,  
 You know how to distinguish, you know yours and mine.  
@@ -1940,7 +1940,7 @@ And could sweep out the floor of the council chamber;
 And could show him again his military guard,  
 And the central doorway and the forecourt of marble,  
 The cauldron of pure water and the purple and tree,  
-And could save him from his hereditary race;  
+And could save for him his hereditary race;  
 
 When man will go away into the starry night,  
 Still everyone lost from this consolidation,  
@@ -2670,7 +2670,7 @@ The adorations full of any lassitude.
 The revolutions deadlier than any thrones.  
 The progress more broken than the old way of life.  
 The secrets more known than Louis XI.  
-The evolutions more wise than any of the princes.  
+The evolutions more wise than any of the sermons.  
 
 And me I greet you O Lady full of disgrace.  
 You have led so many of the ploughs and cattle.  
@@ -3380,7 +3380,7 @@ And its priest of money in the place of the priest.
 And its throne of money installed upon the Throne.  
 And its belly of money on the last altar.  
 And its drool of money on the mortal sin.  
-And its word of money installed within the crown.  
+And its word of money installed within the pulpit.  
 
 The others have only known to be degraded.  
 But you have known all about the degradation.  
