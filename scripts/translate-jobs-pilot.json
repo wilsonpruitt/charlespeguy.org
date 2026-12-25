@@ -1,0 +1,8 @@
+{
+  "run": "pilot",
+  "jobs": [
+    { "piece": "s01-c06--la-meme-consultation-internationale", "mode": "fresh" },
+    { "piece": "s02-c13--quelques-mots-sur-proudhon", "mode": "extend", "startAt": "Tu m'as demandé de mettre au point le différend" },
+    { "piece": "s04-c21--edgar-quinet", "mode": "extend", "startAt": "Mais aucun de ces clergés, aucune de ces morales" }
+  ]
+}
