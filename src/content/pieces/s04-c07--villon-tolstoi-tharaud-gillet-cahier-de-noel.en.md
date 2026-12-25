@@ -217,11 +217,11 @@ She forgot the world, gave to God her body and her heart. She became a nun. From
 
 -- Pilgrim of which saint, of which tomb?
 
--- I am a pilgrim of the king of glory, of the Holy Sepulchre in the city of Jerusalem.
+-- I am a pilgrim of the king of glory, of the Holy Sepulcher in the city of Jerusalem.
 
 -- Mercy! cried the lady, who had never yet in her life seen a traveler bound for the holy tomb. Long is the road.
 
--- Longer still shall be the grace, said the wayfarer. Whoever has seen the Holy Sepulchre may die: his soul goes straight to Paradise.
+-- Longer still shall be the grace, said the wayfarer. Whoever has seen the Holy Sepulcher may die: his soul goes straight to Paradise.
 
 -- I would follow you -- ah! what desire and what regret! -- if I were not already old, weak, and nearly blind. But for God's sake, for God's sake, fair sir, when you are in the city where the mother of the judge of truth saw her son nailed to the cross, think of the sinner who opened her door to you this evening, and if you ever pass this way again, bring her in your cloak an image of Our Lady of Jerusalem. My weary soul, my weary body would have great joy if in my oratory were the face of the sweet mother of God.
 
@@ -231,7 +231,7 @@ The next morning, when he departed, his hostess reminded him of his promise:
 
 -- Do not forget my image, fair most gentle sir, and may Saint James keep you!
 
-The pilgrim after months arrived joyously in the city of Jerusalem. When he had visited the Holy Sepulchre, adored and kissed all the relics, he knew that the contemplation of the holy places would not suffice to fill his heart. Boredom seized him, and longing for his country.
+The pilgrim after months arrived joyously in the city of Jerusalem. When he had visited the Holy Sepulcher, adored and kissed all the relics, he knew that the contemplation of the holy places would not suffice to fill his heart. Boredom seized him, and longing for his country.
 
 After a week he was already thinking of returning. Of the nun or the image he did not remember... He took up his walking staff again and set out, happy to have come, happier still to leave: he stopped under a tree at the point where the road turns and from where for the last time the departing pilgrim can see the walls of the city of Jerusalem. The cleric gazed at the city he thought he would never see again, to retain a clear memory of it and be able to say, in his country, to those who would ask him:
 

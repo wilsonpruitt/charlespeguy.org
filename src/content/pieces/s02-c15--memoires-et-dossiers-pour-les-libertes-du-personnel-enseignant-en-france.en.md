@@ -48,9 +48,9 @@ When the affair became known to the primary inspectors, to the academy inspector
 
 (1) The session was presided over by M. Barbey, vice-president.
 
-One of them was very energetically defended by a radical general councillor, and M. Edgar Monteil did not insist. Another defended herself by herself, and it is precisely she who had committed the imprudence of having herself presented to a lecturer: she was the daughter of the worshipful master of the lodge; she was left untouched. (*Various movements*) And then they fell upon two headmistresses who, for ten or twelve years already, had been at Limoges; they had won, by dint of labor and devotion, this title of headmistress of a school in the chief town of the department, and moreover they were, from the professional point of view, both of them admirably rated, and from the republican point of view, solidly connected within the department itself.
+One of them was very energetically defended by a radical general councilor, and M. Edgar Monteil did not insist. Another defended herself by herself, and it is precisely she who had committed the imprudence of having herself presented to a lecturer: she was the daughter of the worshipful master of the lodge; she was left untouched. (*Various movements*) And then they fell upon two headmistresses who, for ten or twelve years already, had been at Limoges; they had won, by dint of labor and devotion, this title of headmistress of a school in the chief town of the department, and moreover they were, from the professional point of view, both of them admirably rated, and from the republican point of view, solidly connected within the department itself.
 
-But the one was defended only by an opportunist general councillor (*Laughter*), and the other by an official, an old servant of the Republic, but who is not a radical. They were sacrificed.
+But the one was defended only by an opportunist general councilor (*Laughter*), and the other by an official, an old servant of the Republic, but who is not a radical. They were sacrificed.
 
 And yet these two ladies had — I was telling you a moment ago — quite remarkable service records. One of them, Mademoiselle Carlux, for two years at the head of the school of the Pont-Neuf, had found 180 pupils when she took over its direction. When she was struck, this number had reached 330, in spite of the competition of neighboring congregationist establishments, which proves quite well, it seems to me, that this schoolmistress was struggling for the secular spirit.
 
@@ -743,7 +743,7 @@ SONG
 I
 
 Not long ago, I was a peasant;  
-I gaily pushed the plough  
+I gaily pushed the plow  
 Beneath the scorching sun  
 Or the surly north winds,  
 And I was quite happy, down there!  

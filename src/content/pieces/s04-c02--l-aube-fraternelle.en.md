@@ -197,7 +197,7 @@ He is greeted with cries, joyous exclamations.
 
 He approaches, with a grunt, grabs a handful of fire in passing, and heads for his bed, sullen. His forage cap is pulled down to his ears, the collar of his greatcoat turned up to his eyes. You can barely glimpse a corner of his puffy, gleaming face; he breathes noisily, like a beast at its manger. On the threadbare black cloth, stained with grease and engine oil, snowflakes finish melting, trickling; a puddle spreads at his feet. He undresses; his canvas smock underneath is soaked and clings to his shoulders. He mumbles confused things between his teeth: "Pig of a job."
 
-I see him better now. He is fat as lard, his small eyes with pale lashes are sunk in the fat that cushions his cheeks, a few wisps of moustache droop at the corners of his lips. His features are frozen in a dull stupor.
+I see him better now. He is fat as lard, his small eyes with pale lashes are sunk in the fat that cushions his cheeks, a few wisps of mustache droop at the corners of his lips. His features are frozen in a dull stupor.
 
 The veterans fill us in.
 
@@ -217,7 +217,7 @@ The hours pass: roll call, the duty sergeant passes in a rush through the room; 
 
 Suddenly, the door opens softly: mysterious shadows slip into the room, a lit lantern casts dancing gleams on the walls and lets us — us greenhorns, gaping on our beds — glimpse a squad of men in full-dress uniform, white gloves, chin-strap down, dress dolman, stiff under arms.
 
-Another, hooded in a cloak with a cape, with nothing visible of his face but a long curling moustache, approaches Émile's bed and wakes him. They read him his sentence, arrived by telegram from the Ministry of War. They show him the order, covered with stamps and signatures affixed at the office. He is condemned for a grave offense to be shot.
+Another, hooded in a cloak with a cape, with nothing visible of his face but a long curling mustache, approaches Émile's bed and wakes him. They read him his sentence, arrived by telegram from the Ministry of War. They show him the order, covered with stamps and signatures affixed at the office. He is condemned for a grave offense to be shot.
 
 Mad with terror, he burrows into his bed, sheets over his head, comes out again frantic, crawls, shirt flying, across the floor, begs for mercy.
 

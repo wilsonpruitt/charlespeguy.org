@@ -42,7 +42,7 @@ album 6 francs
 STEINLEN. — *Contes enfantins* [*Children's Tales*], drawings.
 album 3 francs 50
 
-CHRISTOPHE. — *La Famille Fenouillard.* — *L'idée fixe du savant Cosinus* [*The Obsession of Professor Cosinus*], humorous albums, in colour.
+CHRISTOPHE. — *La Famille Fenouillard.* — *L'idée fixe du savant Cosinus* [*The Obsession of Professor Cosinus*], humorous albums, in color.
 each album bound 10 francs
 
 HENRI HAUSER. — *L'Or* [*Gold*], illustrated.
@@ -89,7 +89,7 @@ cloth-bound 2 francs 25
 P. DE MUSSET. — *Monsieur le Vent et Madame la Pluie* [*Mister Wind and Madam Rain*].
 paperback 1 franc
 
-TOM TIT. — *Pour amuser les petits ou Les joujoux que l'on peut faire soi-même* [*To Amuse the Little Ones, or Toys You Can Make Yourself*], text and colour drawings.
+TOM TIT. — *Pour amuser les petits ou Les joujoux que l'on peut faire soi-même* [*To Amuse the Little Ones, or Toys You Can Make Yourself*], text and color drawings.
 album 3 francs
 
 TOM TIT. — *La science amusante* [*Amusing Science*], three volumes.
@@ -142,7 +142,7 @@ The proof that *The Strike* is well made, classical, sincere, is that all the pr
 
 ---
 
-The text was difficult to establish. It is obvious that for performance the characters must speak in the manner of workers and peasants. We have altered the standard French of the printed page only to the extent that this was indispensable. There would be a kind of affectation in transcribing typographically all the nuances of popular speech when it is not a matter of dialect proper. Typographical alterations are much more disagreeable to the eye than spoken alterations or alienations are to the ear. The actors will do what is necessary. They will achieve a popular speech not by vulgarising literary speech, but by imitating popular speech itself.
+The text was difficult to establish. It is obvious that for performance the characters must speak in the manner of workers and peasants. We have altered the standard French of the printed page only to the extent that this was indispensable. There would be a kind of affectation in transcribing typographically all the nuances of popular speech when it is not a matter of dialect proper. Typographical alterations are much more disagreeable to the eye than spoken alterations or alienations are to the ear. The actors will do what is necessary. They will achieve a popular speech not by vulgarizing literary speech, but by imitating popular speech itself.
 
 ---
 
@@ -164,7 +164,7 @@ MM. LATOUR, worker: MM. Grisier, clerk.
 GUÉRIN, worker: Repiquet, worker at the Tobacco works.  
 LANTIER, striker: Martin, electrician.  
 MAUTARD, blacksmith: Paul Aubriot, clerk.  
-LE PARISIEN, worker: Daunay, jewellery worker.  
+LE PARISIEN, worker: Daunay, jewelry worker.  
 L'ORATEUR, mechanical worker: de Pinto, clerk.  
 ROLLET, tavern keeper: Martin, electrician.  
 LE PAYSAN: Ducocq, tortoiseshell worker.  
@@ -256,7 +256,7 @@ MADAME LATOUR, *affecting cheerfulness*. — There's gloom for you! And what for
 
 LATOUR. — Well, I'm lucky to have found a solid woman and —
 
-MADAME LATOUR, *setting the pot on the table*. — That's enough; eat... you can court me afterwards. *Laughing.* If you still remember. *They eat. — Silence.*
+MADAME LATOUR, *setting the pot on the table*. — That's enough; eat... you can court me afterward. *Laughing.* If you still remember. *They eat. — Silence.*
 
 MADAME LATOUR. — Well then! How was it today?
 
@@ -300,7 +300,7 @@ LATOUR. — You'll have a glass?
 
 GUÉRIN. — I won't say no.
 
-LATOUR. — Come on, wife, go fetch us some wine; it'll put colour in your cheeks. *He smiles.*
+LATOUR. — Come on, wife, go fetch us some wine; it'll put color in your cheeks. *He smiles.*
 
 MADAME LATOUR. — I'm going, drunkard. *She smiles and exits.*
 
@@ -442,7 +442,7 @@ OLD MAUTARD. — I should have liked to see you there. — Well, the footman com
 
 A WORKER (2). — He had all that said, the coward; he didn't come and say it himself.
 
-OLD MAUTARD. — He didn't dare, and a good thing too! My friends, true as true, we didn't recognise ourselves. — Good God, we were ready to smash the whole place up; to make a revolution, as they say. Some were clenching their fists, others had eyes wide as saucers and blazing like embers. Little Vertillet shouted in the entrance hall: "The foreman is a swine!"
+OLD MAUTARD. — He didn't dare, and a good thing too! My friends, true as true, we didn't recognize ourselves. — Good God, we were ready to smash the whole place up; to make a revolution, as they say. Some were clenching their fists, others had eyes wide as saucers and blazing like embers. Little Vertillet shouted in the entrance hall: "The foreman is a swine!"
 
 A WOMAN (1). — Oh my God! Vertillet said that!
 
@@ -575,7 +575,7 @@ THE SPEAKER. — Know this, comrades: your bosses formed a union before you, aga
 
 A VOICE. — No one.
 
-THE SPEAKER. — You have said it, comrades: no one. Forward, then! *Raising his voice and gesturing broadly.* Set the good example, so that, deep in the provinces, the France of 1789 may prepare for the proletariat of the entire world the triumph of labour over capital, of the worker over the idler, of the exploited over the exploiter! *Applause, cries: Yes! The strike! The strike! — That's it! — Death to the bosses! We don't need bosses any more! Gradually the noise subsides, and, in the half-silence, a voice rises and says:*
+THE SPEAKER. — You have said it, comrades: no one. Forward, then! *Raising his voice and gesturing broadly.* Set the good example, so that, deep in the provinces, the France of 1789 may prepare for the proletariat of the entire world the triumph of labor over capital, of the worker over the idler, of the exploited over the exploiter! *Applause, cries: Yes! The strike! The strike! — That's it! — Death to the bosses! We don't need bosses any more! Gradually the noise subsides, and, in the half-silence, a voice rises and says:*
 
 — It's easier said than done.
 
@@ -617,9 +617,9 @@ OLD MAUTARD. — If we let this injustice pass without having our say, we'd be c
 
 VOICES. — The strike! The strike!
 
-OLD MAUTARD. — Listen now! You're going to choose. — If you choose the strike, it means no work, no more pay, it means the fight today, tomorrow. Think carefully before you decide, because once the strike is declared, you'd be liars and traitors if you didn't hold firm. Remember, my friends, that you are taking a pledge of honour. On one side: go back to the workshop, and eat your soup as before. On the other: you'll tighten your belts for a while, but you'll have done your duty, and that counts for something. That's what I had to say. *Applause; the Chairman rises. — Silence.*
+OLD MAUTARD. — Listen now! You're going to choose. — If you choose the strike, it means no work, no more pay, it means the fight today, tomorrow. Think carefully before you decide, because once the strike is declared, you'd be liars and traitors if you didn't hold firm. Remember, my friends, that you are taking a pledge of honor. On one side: go back to the workshop, and eat your soup as before. On the other: you'll tighten your belts for a while, but you'll have done your duty, and that counts for something. That's what I had to say. *Applause; the Chairman rises. — Silence.*
 
-THE CHAIRMAN, *speaking awkwardly*. — Before putting the strike to your... your consideration... the fellow from Paris tells me, so that I can tell you... that his organisation in Paris —
+THE CHAIRMAN, *speaking awkwardly*. — Before putting the strike to your... your consideration... the fellow from Paris tells me, so that I can tell you... that his organization in Paris —
 
 THE SPEAKER. — Yes, the union.
 
@@ -729,7 +729,7 @@ LE CORNEC. — You tell them straight: "You're drinking the bread of your wife a
 
 SEVERAL VOICES. — Understood, count on us.
 
-OLD MAUTARD. — Good, you're fine lads. You mustn't flinch. You look like a crew that's up to the task — that'll do; we're counting on you. If you happen to see some going pale, who aren't true colours, you give them a good shake to put some colour back. In a battle — and this is a battle we're fighting, isn't it? — a few good lads with some fire are enough to carry the rest. I saw the same thing during the war.
+OLD MAUTARD. — Good, you're fine lads. You mustn't flinch. You look like a crew that's up to the task — that'll do; we're counting on you. If you happen to see some going pale, who aren't true colors, you give them a good shake to put some color back. In a battle — and this is a battle we're fighting, isn't it? — a few good lads with some fire are enough to carry the rest. I saw the same thing during the war.
 
 A WORKER. — I saw it too, same as you; but that was over there, in Tonkin.
 
@@ -813,7 +813,7 @@ THE SPEAKER, *more forcefully*. — Yes, it's I who say so, and I say it again �
 
 LE PARISIEN. — As you say, it can succeed — it will succeed.
 
-THE SPEAKER, *with force, emphasising the first syllables*. — I don't know! You may fail, but next time you will succeed. A strike will stir your friends more in a week than a speaker in eight years. During the shutdown, the men have time to be bored and to think. They suffer, they understand, and when they've understood, they talk to each other, they discuss subjects that had been foreign to them; they unite — and then victory is always ours. You see, nothing is useless, but you must see further than your belly.
+THE SPEAKER, *with force, emphasizing the first syllables*. — I don't know! You may fail, but next time you will succeed. A strike will stir your friends more in a week than a speaker in eight years. During the shutdown, the men have time to be bored and to think. They suffer, they understand, and when they've understood, they talk to each other, they discuss subjects that had been foreign to them; they unite — and then victory is always ours. You see, nothing is useless, but you must see further than your belly.
 
 OLD MAUTARD. — We're brutes, begging your pardon. There's no denying it — you Parisians can hold an argument like no one around here.
 
@@ -1010,7 +1010,7 @@ OLD MAUTARD. — Yes! yes! Latour voted against his will.
 
 LATOUR. — Who says otherwise? Well, now I think we did right.
 
-BONTEMPS. — I don't recognise the cautious Latour.
+BONTEMPS. — I don't recognize the cautious Latour.
 
 GROS-JEAN, *mocking*. — That we did right — now that it's over, that's easy to say...
 
@@ -1054,7 +1054,7 @@ BONTEMPS, *to Gros-Jean*. — Well answered, lad. You've a nimble tongue.
 
 GROS-JEAN. — That's how it is... At your service. Nobody fools me, you know, old boy.
 
-BONTEMPS. — One can see that. Well then, let's talk straight, like brothers. *They form a circle.* Do you think that, knowing we were fighting Parisol, the workers from other countries would have scrambled to take our jobs?... Now, in all conscience, do you believe that? *To the workers.* Do you believe that? *Signs of ignorance.* No, you don't believe it! And anyway, what I'm telling you isn't new — they suffer over there as much as here. Our lots aren't so different, or so good, that we should be proud towards one another.
+BONTEMPS. — One can see that. Well then, let's talk straight, like brothers. *They form a circle.* Do you think that, knowing we were fighting Parisol, the workers from other countries would have scrambled to take our jobs?... Now, in all conscience, do you believe that? *To the workers.* Do you believe that? *Signs of ignorance.* No, you don't believe it! And anyway, what I'm telling you isn't new — they suffer over there as much as here. Our lots aren't so different, or so good, that we should be proud toward one another.
 
 A WOMAN (1). — Lord no. Instead of fighting —
 
@@ -1066,7 +1066,7 @@ BONTEMPS. — Yes, and even if they were Jews? Don't hunger and exhaustion kill 
 
 A WOMAN (2). — Yes, but Jews are thieves; they're all rich — that's a fact.
 
-BONTEMPS. — Come now, my good Irma, look around you. Hermann, who is a labourer, is a Jew: is he rich? Parisol, who is rich — is he a Jew?
+BONTEMPS. — Come now, my good Irma, look around you. Hermann, who is a laborer, is a Jew: is he rich? Parisol, who is rich — is he a Jew?
 
 A WORKER. — One man is worth as much as another.
 
@@ -1254,7 +1254,7 @@ OLD MAUTARD. — That's more like it! I can still see it... There we were on the
 
 Ah, well...
 
-A WORKER (4). — I should think so — they'd drawn their sabres!
+A WORKER (4). — I should think so — they'd drawn their sabers!
 
 ANOTHER WORKER (5). — You value your skin... we were afraid of a nasty quarter of an hour.
 
@@ -1313,11 +1313,11 @@ Paris, August 1900
 
 In this theatrical cahier, we protest with all our might against the barbarous hatchet job published in the *Petite République* dated Tuesday the 24th of December, for the anniversary of Racine, under the signature of M. Camille de Sainte-Croix:
 
-> But how much talent these artists must have to keep acceptable the dreadfully flat, spineless, and frigid poetry of the illustrious Racine! It is not on the morrow of a production of *Peer Gynt* and during rehearsals of *Siegfried* that one feels ready for the least indulgence towards this great overrated figure. In the tragic repertoire, there are a hundred authors who are his equal: Crébillon, Rotrou, Pradon, Lafosse, Raynouard, M.-J. Chénier. That is no reason to exhume them. But it is entirely sufficient reason to think of finally putting away for good this cumbersome and superfluous puppet who overshadows the monument of the great Corneille.
+> But how much talent these artists must have to keep acceptable the dreadfully flat, spineless, and frigid poetry of the illustrious Racine! It is not on the morrow of a production of *Peer Gynt* and during rehearsals of *Siegfried* that one feels ready for the least indulgence toward this great overrated figure. In the tragic repertoire, there are a hundred authors who are his equal: Crébillon, Rotrou, Pradon, Lafosse, Raynouard, M.-J. Chénier. That is no reason to exhume them. But it is entirely sufficient reason to think of finally putting away for good this cumbersome and superfluous puppet who overshadows the monument of the great Corneille.
 
-M. Camille de Sainte-Croix had accustomed us to some standards. He is most obliging towards all his contemporaries. He neglects, he mistreats no vaudeville. One might have hoped that he did not unreservedly endorse the few cold absurdities uttered last year by M. Bjornstjerne Bjornson. It is today a failure of standards to oppose so crudely *Peer Gynt* and *Siegfried* to French works. It is a failure of standards to oppose so crudely Corneille to Racine. It is a failure of standards to reproach Racine for the anniversary performance of *Athalie*, organised last Sunday by the Odéon.
+M. Camille de Sainte-Croix had accustomed us to some standards. He is most obliging toward all his contemporaries. He neglects, he mistreats no vaudeville. One might have hoped that he did not unreservedly endorse the few cold absurdities uttered last year by M. Bjornstjerne Bjornson. It is today a failure of standards to oppose so crudely *Peer Gynt* and *Siegfried* to French works. It is a failure of standards to oppose so crudely Corneille to Racine. It is a failure of standards to reproach Racine for the anniversary performance of *Athalie*, organized last Sunday by the Odéon.
 
-M. Camille de Sainte-Croix belongs to a newspaper where young upstarts, who push themselves towards greatness through an exploitation of art, celebrate their own anniversaries, after one year of their existence, at resounding banquets, under the chairmanship and with the assistance of political men.
+M. Camille de Sainte-Croix belongs to a newspaper where young upstarts, who push themselves toward greatness through an exploitation of art, celebrate their own anniversaries, after one year of their existence, at resounding banquets, under the chairmanship and with the assistance of political men.
 
 These young men would do well to feast a little less and produce something. They talk well, but they talk too much. They eat and drink well, and they propose fine toasts. That is not enough for their most generally respected elder to treat Racine so crudely for the edification of the people. It is demagoguery to mock, for the amusement of the mob, the snobs, and the social climbers, a great poet who is dead.
 
@@ -1335,7 +1335,7 @@ Several of our subscribers asked us what short play to perform at a popular ente
 >
 > Maurice Bouchor
 
-We shall publish by Romain Rolland a cahier on popular theatre.
+We shall publish by Romain Rolland a cahier on popular theater.
 
 ---
 
@@ -1374,17 +1374,17 @@ You daily journalists have a formidable power, an authority. You sometimes use i
 
 An inexact quip: I did not accuse you of intolerance in so many words. I noted your article as a disturbing symptom of growing intolerance. I am not by nature an accuser, nor a condemner, nor a stigmatiser. Not everyone is a congress.
 
-You did in fact contribute to drowning out an opponent's speech under clamour. I said and I maintain that, in our present circumstances, every time articulate speech is drowned out by noise, by inarticulate clamour — even when the speech is that of our worst enemies, and even when the clamour is from our friends — for anyone who can see to the bottom, it is we who are defeated.
+You did in fact contribute to drowning out an opponent's speech under clamor. I said and I maintain that, in our present circumstances, every time articulate speech is drowned out by noise, by inarticulate clamor — even when the speech is that of our worst enemies, and even when the clamor is from our friends — for anyone who can see to the bottom, it is we who are defeated.
 
 I shall not examine here whether liberty is merely an empty word or an empty form. But I believe profoundly that we must safeguard as much and as well as we can the habits of intellectual liberty, of intellectual patience, of intellectual deliberation.
 
-The subscribers to the cahiers had in my article your entire article, in keeping with the method that, at the cahiers, seems to us alone just. They therefore had the sentence omitted by Count de Mun. There is a logical and moral contradiction between your two positions. If you truly wished to engage the abbé Denis in a courteous discussion, you ought to have protested against the clamour that had already crushed that discussion in advance.
+The subscribers to the cahiers had in my article your entire article, in keeping with the method that, at the cahiers, seems to us alone just. They therefore had the sentence omitted by Count de Mun. There is a logical and moral contradiction between your two positions. If you truly wished to engage the abbé Denis in a courteous discussion, you ought to have protested against the clamor that had already crushed that discussion in advance.
 
 I shall not treat the question in substance here. I am not ready. I shall treat it in the cahiers as soon as I can. I am not a daily publication. I am not obliged to treat questions I have not studied. I maintain only that the question of freedom of teaching within independent education is morally the gravest and most important one of this year.
 
 I shall not treat even historically the Deherme question. It is bound up with the general question. I wished to protest — and I stand by my protest — against the zeal with which people hastened to break Deherme's back. If you break the back of Deherme, who is an honest man, from all I have been told, what will you do to Edwards, who is a dishonest man, as everyone knows? Measure your punishments. Fit your sanctions. Do not forget that you pronounce for two hundred thousand consciences. And where what is needed is reasons, exhortations, distinctions, reservations, deliberations, blame at most — in your view — let us avoid the breaking of backs.
 
-I take the liberty of recommending to all revolutionary socialists — I use "recommend" here in the therapeutic sense — the reading of the book very recently published by M. Aulard: *Histoire politique de la Révolution française* [*Political History of the French Revolution*]. There one may read what becomes of a revolution that practises too much mutual back-breaking. The first part is entitled: *The Origins of Democracy and the Republic*; the second: *The Democratic Republic*; the third: *The Bourgeois Republic*; the fourth: *The Plebiscitary Republic*. The following parts would be called: the Empire; the Restoration; Louis-Philippe; the Second Empire; the Bourgeois Republic.
+I take the liberty of recommending to all revolutionary socialists — I use "recommend" here in the therapeutic sense — the reading of the book very recently published by M. Aulard: *Histoire politique de la Révolution française* [*Political History of the French Revolution*]. There one may read what becomes of a revolution that practices too much mutual back-breaking. The first part is entitled: *The Origins of Democracy and the Republic*; the second: *The Democratic Republic*; the third: *The Bourgeois Republic*; the fourth: *The Plebiscitary Republic*. The following parts would be called: the Empire; the Restoration; Louis-Philippe; the Second Empire; the Bourgeois Republic.
 
 Charles Péguy
 

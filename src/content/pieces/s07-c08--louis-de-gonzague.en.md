@@ -22,7 +22,7 @@ Louis Gillet -- The Tower of Armor -- gwerz of Cornwall;
 
 Eighth cahier, January first of the fourth series, a white cahier of 96 pages, ready for press Saturday the 27th, finished printing Tuesday December 30, 1902, two francs.
 
-Rene Salome -- Monsieur Matou and the circumstances of his life; see below the true image of Monsieur Matou; the linen wardrobe and the salamander; the sewing table; the ball of grey wool; Monsieur Matou music lover; Monsieur Matou and the araucaria; the story of Monsieur Mouton, told to Monsieur Matou; Monsieur Matou as property owner; wisdom of Monsieur Matou; a voyage of Monsieur Matou; Monsieur Matou at the fountain; caprices; circumstances of his life; letter to Monsieur Matou;
+Rene Salome -- Monsieur Matou and the circumstances of his life; see below the true image of Monsieur Matou; the linen wardrobe and the salamander; the sewing table; the ball of gray wool; Monsieur Matou music lover; Monsieur Matou and the araucaria; the story of Monsieur Mouton, told to Monsieur Matou; Monsieur Matou as property owner; wisdom of Monsieur Matou; a voyage of Monsieur Matou; Monsieur Matou at the fountain; caprices; circumstances of his life; letter to Monsieur Matou;
 
 ### LOUIS DE GONZAGA
 

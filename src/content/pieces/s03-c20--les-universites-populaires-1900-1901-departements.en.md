@@ -201,7 +201,7 @@ ANGOULEME
 
 April 7, 1901
 
-Our Popular University is not yet a year old. It was founded and organized during the month of November 1900, thanks to the initiative of the unions of the Bourse du Travail. They sent a delegate to the person signing these lines to ask him to join with them in this work of mutual education and solidarity. Soon a committee was formed, composed in equal parts of university professors of all ranks and workers. The inauguration of the Popular University took place on November 24, under the presidency of M. Mulac, mayor of Angouleme, accompanied by a large portion of the municipal councillors.
+Our Popular University is not yet a year old. It was founded and organized during the month of November 1900, thanks to the initiative of the unions of the Bourse du Travail. They sent a delegate to the person signing these lines to ask him to join with them in this work of mutual education and solidarity. Soon a committee was formed, composed in equal parts of university professors of all ranks and workers. The inauguration of the Popular University took place on November 24, under the presidency of M. Mulac, mayor of Angouleme, accompanied by a large portion of the municipal councilors.
 
 Our headquarters are the Bourse du Travail, which generously offers us hospitality, puts at our disposal a magnificent lecture hall, and another room for the meetings of our Committee.
 

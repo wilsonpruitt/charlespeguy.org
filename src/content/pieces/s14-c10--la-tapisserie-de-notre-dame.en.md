@@ -65,7 +65,7 @@ Vessel of wheat, of rye, and of soul's just measure,
 Of humility, of pride, and of simple verbena;  
   
   
-Our fathers have filled you with such a long labour,  
+Our fathers have filled you with such a long labor,  
 Since a thousand and a thousand years you come to the wave,  
 That no cargo is so heavy upon the oar,  
 And no vessel has its belly so full.
@@ -73,7 +73,7 @@ And no vessel has its belly so full.
   
   
 But we shall bring a regret so severe,  
-And so nourished with honour, and so hollowed with flame,  
+And so nourished with honor, and so hollowed with flame,  
 That the captain will take it for a sack of prayer,  
   
   
@@ -171,7 +171,7 @@ Round as towers, opulent and alone
 Like a row of castles on the admiral's barque.  
   
   
-Two thousand years of labour have made of this earth  
+Two thousand years of labor have made of this earth  
 An endless reservoir for the ages to come.  
 A thousand years of your grace have made of these works  
 An endless resting-altar for the solitary soul.  
@@ -254,12 +254,12 @@ The irreproachable spire that cannot fail.
   
 It is the sheaf and the wheat that shall not perish,  
 That shall not wither in September's sun,  
-That shall not freeze in December's rigours,  
+That shall not freeze in December's rigors,  
 It is your servant and it is your witness.  
   
   
 It is the stem and the wheat that shall not rot,  
-That shall not wilt in the ardours of summer,  
+That shall not wilt in the ardors of summer,  
 That shall not moulder in a spoiled winter,  
 That shall not be chilled in the common passing.  
   
@@ -280,12 +280,12 @@ The wool and the spindle of the most modest lots.
 We come toward you from the distant Parisis.  
 We have for three days quitted our shop,  
 And archaeology along with semantics,  
-And the meagre Sorbonne and its poor little ones.  
+And the meager Sorbonne and its poor little ones.  
   
   
 Others shall come toward you from the distant Beauvaisis.  
 We have for three days left our business,  
-And the giant rumour and the colossal city,  
+And the giant rumor and the colossal city,  
 Others shall come toward you from the distant Cambrésis.  
   
   
@@ -365,7 +365,7 @@ The bread was cut for us by a maternal hand.
   
 All our youth was there solemn.  
 For us the Benedicite was pronounced.  
-Four centuries of honour and fidelity  
+Four centuries of honor and fidelity  
 Made of the bedsheets an eternal couch.
 
   
@@ -476,7 +476,7 @@ We have begun it, we shall eat it all.
   
   
 We know what it is, a stretch added  
-To the stretch already done and what a kilometre  
+To the stretch already done and what a kilometer  
 Asks of the hams and what one must put in:  
 We shall pass this evening by the bridge and the vault  
   
@@ -534,7 +534,7 @@ Behold the only purpose that completes itself and endures.
 Behold the monument, all the rest is lining.  
 And behold our love and our understanding.  
 And our carriage of head and our appeasement.  
-And the trifle of lace and the exact moulding.  
+And the trifle of lace and the exact molding.  
   
   
 Behold the fair oath, the rest is forfeiture.  
@@ -599,7 +599,7 @@ He was gaining each day all that we are losing.
 And yet it was for him that you were destined,  
   
   
-O death who wast vanquished in a first sepulchre.  
+O death who wast vanquished in a first sepulcher.  
 He had set his steps in our same imprints.  
 But the single failing of a single one of the fears  
 Let death pass through by a new path.  
@@ -689,7 +689,7 @@ Be pleased to recall your mercy.
 We ask for nothing, refuge of the sinner,  
 But the last place in your Purgatory,  
 To weep long over our tragic history.  
-And contemplate from afar your young splendour.
+And contemplate from afar your young splendor.
 
 ‌
 
@@ -937,7 +937,7 @@ And the ancient heritage and the devolved estate.
   
   
 Behold the place in the world where everything becomes a child,  
-And above all this old man with his grey beard,  
+And above all this old man with his gray beard,  
 And his hair mingled with the breath of the breeze,  
 And his modest gaze once triumphant.  
   
@@ -961,7 +961,7 @@ Is here but a sun on the rim of the horizon.
 
   
   
-What everywhere else is a hard ploughing  
+What everywhere else is a hard plowing  
 Is here but harvest and relinquishment.  
 What everywhere else is the decline of an age  
 Is here but a candid and dear aging.  
@@ -982,7 +982,7 @@ Is here but weakness and uplifting.
 What everywhere else is a rule of conduct  
 Is here but happiness and reinforcement;  
 What everywhere else is savings produced  
-Is here but an honour and a grave oath.  
+Is here but an honor and a grave oath.  
   
   
 What everywhere else is a stiffness  
@@ -1012,7 +1012,7 @@ Is here but expenditure and relinquishment.
   
 What everywhere else keeps to the defensive  
 Is here but jubilation and dismantling;  
-And the forgetting of the injury and the forgetting of the offence  
+And the forgetting of the injury and the forgetting of the offense  
 Is here but idleness and banishment.  
   
   
@@ -1066,7 +1066,7 @@ What everywhere else is an illustrious pain
 Is here but a deep and pure springing-forth.  
   
   
-What everywhere else is quarrelled and taken  
+What everywhere else is quarreled and taken  
 Is here but a fair river at the borders of its source,  
 O queen and it is here that every soul yields itself  
 Like a young warrior fallen again in his course.  
@@ -1143,12 +1143,12 @@ Ever be freed from this heavy cope.
 We do not ask that this august table  
 Be ever set again, unless for a God,  
 But we do not hope that the great constable  
-Warm his hands twice at so meagre a fire.  
+Warm his hands twice at so meager a fire.  
   
   
 We do not ask that a soul gone astray  
 Be ever replaced upon the road of happiness.  
-O queen it is enough for us to have kept our honour  
+O queen it is enough for us to have kept our honor  
 And we do not wish that a pitying help  
   
   
@@ -1204,7 +1204,7 @@ As one chooses a cedar and the wood of a casket.
 And not at all from virtue for we have little,  
 And not at all from duty for we love it not,  
 But as a carpenter arms himself with his compass,  
-From a need to set ourselves at the centre of misery,  
+From a need to set ourselves at the center of misery,  
   
   
 And to place ourselves rightly in the axis of distress,  
@@ -1216,8 +1216,8 @@ And to take the evil in its full just measure.
   
 By this old knack, by this same skill,  
 That will serve no more to chase happiness,  
-May we, O regent, at least hold honour,  
-And keep for honour alone our poor tenderness.
+May we, O regent, at least hold honor,  
+And keep for honor alone our poor tenderness.
 
 ‌
 
@@ -1264,7 +1264,7 @@ We no longer breathe toward our native land.
   
   
 We have incurred such high fortunes,  
-O key of the only honour that shall not perish,  
+O key of the only honor that shall not perish,  
 We have stripped off such base grudges,  
 Queen of the testimony and of the double witness.
 
@@ -1284,7 +1284,7 @@ We have no more taste for new hazards.
   
 We have sinned so much, refuge of the sinner,  
 We have no more taste for delays,  
-We have searched so much, miracle of candour,  
+We have searched so much, miracle of candor,  
 We have no more taste for teachings.  
   
   
@@ -1303,7 +1303,7 @@ We are this internal and profound lineage.
   
 We ask no more for these perishable goods,  
 We ask no more for your graces of happiness,  
-We ask no more but for your graces of honour,  
+We ask no more but for your graces of honor,  
 We shall build no more our houses upon these sands.  
   
   
@@ -1351,7 +1351,7 @@ And the journeying of the graces of misery;
   
   
 And the procession of the graces of distress,  
-And the ploughed fields and the beaten paths,  
+And the plowed fields and the beaten paths,  
 And the lacerated hearts and the aching loins,  
 We ask for nothing, vigilant mistress.  
   

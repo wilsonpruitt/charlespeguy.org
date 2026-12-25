@@ -94,7 +94,7 @@ Seeing that oblique and taciturn group pass,
 The bell-towers of Paris, ringing the nocturnal hour,  
 Strove in vain to imitate the tocsin;  
 The paving-stones of July cried: To the assassin!  
-All the bloody spectres of the ancient carnages,  
+All the bloody specters of the ancient carnages,  
 Awakened, pointed out those personages;  
 The Marseillaise, archangel of aerial chants,  
 Murmured in the heavens: To arms, citizens!
@@ -152,7 +152,7 @@ What exact reconstitution of bells, of the great bell, by the rhythm, by the rhy
 
 But it seems one is awakening!  
 Is it thou whom I have in my ear,  
-Humming of the sombre swarm?  
+Humming of the somber swarm?  
 In the hive the bee shivers;  
 I hear a vague tocsin welling up.  
 The Caesars, forgetting that there are gibbets,  
@@ -240,7 +240,7 @@ I ask, these unforgettable verses, these military verses, culmination of war and
 
 Alas! Napoleon, bent over his guard,  
 Was looking on; and, as soon as they had emerged  
-Under the dark cannons spitting jets of sulphur,  
+Under the dark cannons spitting jets of sulfur,  
 Saw, one after another, in that horrible gulf,  
 Melting those regiments of granite and of steel.  
 As wax melts at the breath of a furnace.
@@ -256,7 +256,7 @@ Were great; they had conquered all the earth,
 Driven out twenty kings, crossed the Alps and the Rhine,  
 And their soul sang in the bronze clarions!
 
-These verses are so well-made, are printed in memory so sovereignly, that afterwards they present themselves all together, on a single and vast plane of representation, and that it no longer matters from what end one begins to recite the poem to oneself:
+These verses are so well-made, are printed in memory so sovereignly, that afterward they present themselves all together, on a single and vast plane of representation, and that it no longer matters from what end one begins to recite the poem to oneself:
 
 In the twinkling of an eye,  
 As a burning straw flies in the wind,  
@@ -606,12 +606,12 @@ It is difficult to verify these pieces of geographical and historical informatio
 Sometimes he comes, borne upon the Numidian hurricane,  
 Taking for pedestal the great pyramid,  
 To contemplate the deserts, sandy oceans;  
-There, his shadow, awakening the sonorous sepulchre,  
+There, his shadow, awakening the sonorous sepulcher,  
 As for the battle resurrects there once more  
 The forty giant centuries.
 
 He says: "Up!" Suddenly each century rises,  
-These bearing the sceptre and those girded with the sword,  
+These bearing the scepter and those girded with the sword,  
 Satraps, pharaohs, magi, frozen people.  
 Immobile, dusty, mute, his voice counts them;  
 All seem, adoring his brow which surmounts them,  

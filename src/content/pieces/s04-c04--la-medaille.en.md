@@ -52,7 +52,7 @@ No, one did not fool M. Lassalle, who had a habit of telling us:
 
 "I am too old a monkey for anyone to teach me what grimaces are."
 
-Aged between forty-five and fifty, M. Lassalle was a rather tall man, thin, with prominent cheekbones; the drooping tips of his gray moustache surrounded, like a crescent, his thin mouth and square chin; in the depths of his hollow eyes, under the thick brush of his eyebrows, shone a sharp, hard, and implacable gaze that held us immobile during class, and in the hours of anger, fascinated us like a kite's eye upon a brood of trembling fledglings.
+Aged between forty-five and fifty, M. Lassalle was a rather tall man, thin, with prominent cheekbones; the drooping tips of his gray mustache surrounded, like a crescent, his thin mouth and square chin; in the depths of his hollow eyes, under the thick brush of his eyebrows, shone a sharp, hard, and implacable gaze that held us immobile during class, and in the hours of anger, fascinated us like a kite's eye upon a brood of trembling fledglings.
 
 M. Lassalle spoke little and in a thin but severe voice, so as to spare his tired bronchial tubes. It is true that the slaps his dry hand dealt out, the ferule strokes he lavished on grave occasions, made us dread him to the point of not even daring to stir in his presence.
 

@@ -35,7 +35,7 @@ The same *Petite République* had given the following citations:
 
 The *Vorwaerts* publishes the manifesto of the French Workers' Party and of the Revolutionary Socialist Party and follows it with these comments:
 
-We can only express the hope that our French comrades will draw from this crisis the lesson that unity of action is not possible without unity of organization. And as Jaurès, in the previous number of the *Petite République*, declares himself in favour of the creation of a single organization that would make impossible in future all incidents such as the entry of Millerand into a ministry without a decision of the party as a whole, we do not lose hope that the antagonisms will be resolved thereby.
+We can only express the hope that our French comrades will draw from this crisis the lesson that unity of action is not possible without unity of organization. And as Jaurès, in the previous number of the *Petite République*, declares himself in favor of the creation of a single organization that would make impossible in future all incidents such as the entry of Millerand into a ministry without a decision of the party as a whole, we do not lose hope that the antagonisms will be resolved thereby.
 
 ### L'Avanti
 
@@ -43,15 +43,15 @@ The *Avanti* of Rome, central organ of the Italian Socialist Party, devotes to t
 
 The article of the *Avanti*, although signed by the citizen Bonomi, must be interpreted as the expression of the thought of the entire editorial staff and above all of the deputy Bissolati, director of the paper, one of the most deserving socialists, both certain and thinker, at the same time a fighter, always ready to pay with his person, to accept battle without counting the dangers, because he thinks as we do that the struggle of every instant is a duty for the Socialist Party.
 
-After having recalled the surprise produced by the publication of the manifesto of Guesde and Vaillant, the *Avanti* recognizes that the principal accused remains Jaurès, guilty of having undertaken alone the struggle in favour of Dreyfus against all the coalesced reactions.
+After having recalled the surprise produced by the publication of the manifesto of Guesde and Vaillant, the *Avanti* recognizes that the principal accused remains Jaurès, guilty of having undertaken alone the struggle in favor of Dreyfus against all the coalesced reactions.
 
-Who does not understand that the great duper of the proletariat is Jaurès and that the policy of compromises is nothing other than the defence of the Republic and intervention in the struggle between reaction and liberty?
+Who does not understand that the great duper of the proletariat is Jaurès and that the policy of compromises is nothing other than the defense of the Republic and intervention in the struggle between reaction and liberty?
 
 Guesde, Vaillant and Lafargue have this conception of the class struggle that the proletariat must not take part in the struggles of the bourgeois factions without risk of modifying its character and losing sight of its goal. It must remain neutral in the great battles of modern political life, mark the blows of the adversaries with the same impartiality as the witness who attends a duel, draw from the victories and defeats of the adversaries the consequences that serve its goal. But the proletariat must never leave the ivory tower of its ideal to defend liberty threatened by reaction, innocence oppressed by falsehood, the Republic stifled by militarism, truth obscured by darkness.
 
 At the hour of danger, when in the new assemblies of public safety the socialists are called upon to take responsibility for power, one will always have to answer no.
 
-No to the democrats, no to the radicals, no to all those who are not victorious proletarians in the process of establishing the collectivist regime. Have they perhaps the intention of dissolving — Millerand, by participating in a cabinet of republican defence, yielded to a supreme necessity created by events, or did he follow only his ambition? The Guesdists do not trouble to investigate that: they affirm that no socialist may go to power except with a socialist government. And besides, what does a Dreyfus matter to them? He is — wrote Lafargue a few days ago — a son of the bourgeoisie and we must occupy ourselves with the children of the proletariat, many of whom suffer as much as he and more than he. Class struggle in its narrowest sense: let each fight for his own, let each bury his dead.
+No to the democrats, no to the radicals, no to all those who are not victorious proletarians in the process of establishing the collectivist regime. Have they perhaps the intention of dissolving — Millerand, by participating in a cabinet of republican defense, yielded to a supreme necessity created by events, or did he follow only his ambition? The Guesdists do not trouble to investigate that: they affirm that no socialist may go to power except with a socialist government. And besides, what does a Dreyfus matter to them? He is — wrote Lafargue a few days ago — a son of the bourgeoisie and we must occupy ourselves with the children of the proletariat, many of whom suffer as much as he and more than he. Class struggle in its narrowest sense: let each fight for his own, let each bury his dead.
 
 But this class struggle of Guesde and Vaillant, which appears a war force and seems destined to be carried on without truce or mercy, resolves itself in the end into the most sterile waiting. It resembles our armed peace, during which the generals, when they wish to do something, have no other means than to have men arrested as spies.
 
@@ -75,11 +75,11 @@ And we, with our army of proletarians, cannot remain with arms at our feet await
 
 And this is not a policy of compromise. When the proletariat is strong enough not to let itself be absorbed by the parties with which it struggles, it transforms this very struggle, from a combat between different factions of the bourgeoisie, as it was at its origin, into class struggle with all its revolutionary élan.
 
-Look at Belgium. It is not the bourgeoisie that fights for electoral suffrage: it has passed to the last rank. It is on the contrary the proletariat that fights for the defence of its rights. And so likewise in Vienna, in Germany, in Italy.
+Look at Belgium. It is not the bourgeoisie that fights for electoral suffrage: it has passed to the last rank. It is on the contrary the proletariat that fights for the defense of its rights. And so likewise in Vienna, in Germany, in Italy.
 
 What would our radicals be, if the Italian Socialist Party had not, before all the others, proposed to itself to reconquer liberty? The bourgeois democracy would have fallen back upon the old party of the Left and would in any case have been crushed by reaction.
 
-The attitude of the French socialists who follow Jaurès is perfectly similar to ours; they fight in favour of an innocent man against the conspiracy of the generals and of the priests. We fight for the liberty of Italy against the oppression of its dominators. There, it is a question of one man; here, of an entire nation. The Italian drama takes on more amplitude, a greater solemnity. That is the only difference.
+The attitude of the French socialists who follow Jaurès is perfectly similar to ours; they fight in favor of an innocent man against the conspiracy of the generals and of the priests. We fight for the liberty of Italy against the oppression of its dominators. There, it is a question of one man; here, of an entire nation. The Italian drama takes on more amplitude, a greater solemnity. That is the only difference.
 
 Consequently, just as we have agreed to bind ourselves with that part of the bourgeoisie which wishes to save Italy from the abyss into which it is rushing, so likewise we wish well to and we applaud him who, after the example of Jaurès, has led the proletariat into combat for justice against the Middle Ages attempting to live again.
 
@@ -213,7 +213,7 @@ The *Petite République* of Monday 28 August published the following communicati
 
 Carpi, 25 August.
 
-The socialist parliamentary group met today for the direction of the party. It sends to you and, through your intermediary, sends also to the comrades of the French Socialist Party the expression of its enthusiastic solidarity in the noble and courageous struggle engaged, with revolutionary conscience, for the defence of justice and of civilization. It wishes that to the latter the definitive victory may be assured.
+The socialist parliamentary group met today for the direction of the party. It sends to you and, through your intermediary, sends also to the comrades of the French Socialist Party the expression of its enthusiastic solidarity in the noble and courageous struggle engaged, with revolutionary conscience, for the defense of justice and of civilization. It wishes that to the latter the definitive victory may be assured.
 
 The secretary of the socialist parliamentary group
 ALFREDO BERTESI
@@ -234,13 +234,13 @@ To pose the question is to resolve it. The socialist proletariat will not be abl
 
 They demand equal rights for all; they must require equal duties of the great and of the small, and refuse all leniency even to the worker if he strays from the right path, the only one that leads to victory.
 
-Jaurès throwing himself into the fray to save an innocent man, victim of clerical encroachments and of militarist demoralization, has saved the honour of French socialism. Later the blind masses will be grateful to him for his glorious campaign in the service of justice, under the banner of truth.
+Jaurès throwing himself into the fray to save an innocent man, victim of clerical encroachments and of militarist demoralization, has saved the honor of French socialism. Later the blind masses will be grateful to him for his glorious campaign in the service of justice, under the banner of truth.
 
 The working mass will possess a powerful lever of agitation and of propaganda when, the confusion having come to an end, it will feel its heart beat for all the great causes.
 
 Let us stir up the masses, but let us also improve them!
 
-Let us raise them to the height of the great task they have to fulfil, of the fine and noble role that history has imposed upon them. Noblesse oblige also for the socialist proletariat! Never must its actions be inspired by a narrow and petty party spirit, instead of being animated by an ideal of goodness, of justice, and of humanity.
+Let us raise them to the height of the great task they have to fulfill, of the fine and noble role that history has imposed upon them. Noblesse oblige also for the socialist proletariat! Never must its actions be inspired by a narrow and petty party spirit, instead of being animated by an ideal of goodness, of justice, and of humanity.
 
 #### QUESTION II
 
@@ -252,7 +252,7 @@ The question is so complicated and requires the comparison of circumstances so d
 
 Given the present situation of France, in view of the mortal danger that the Republic and the democratic institutions conquered at the price of so many efforts and so many sacrifices are running, while reaction, clericalism and militarism deliver a furious assault on every velleity of progress, the duty of the socialist is to seize hold of the public powers as far as possible.
 
-The effective reforms of our minimum programme will not be realized until the moment when the socialists shall dispose at least in part of governmental power.
+The effective reforms of our minimum program will not be realized until the moment when the socialists shall dispose at least in part of governmental power.
 
 He who wills the end must will the means. In many cases, more and more frequent, it will be our duty not only to enter the communal councils and the Parliaments, but also to send our own to the town halls and to the ministries, the socialist flag in hand.
 
@@ -260,7 +260,7 @@ It will not be at a single stroke that we shall seize power; it is only step by 
 
 We shall first have to give proofs of capacity, to show an honesty above all suspicion, and for this it is necessary that our own should exercise power and share it temporarily with other parties.
 
-If in taking the reins of government we keep faith with the socialist ideal, if we remain faithful to its principles without compromise or accommodation; if then, remaining on the terrain of the class struggle, we show ourselves enemies of the rich and friends of the disinherited; if then we struggle without respite in the name of socialism against the capitalist regime that must slowly disappear... we shall fulfil a great and useful duty.
+If in taking the reins of government we keep faith with the socialist ideal, if we remain faithful to its principles without compromise or accommodation; if then, remaining on the terrain of the class struggle, we show ourselves enemies of the rich and friends of the disinherited; if then we struggle without respite in the name of socialism against the capitalist regime that must slowly disappear... we shall fulfill a great and useful duty.
 
 But this duty, the partial taking of possession of ministerial power, would become a sacred duty in a case such as that of Millerand. When rottenness invades the social and governmental body, when a counter-revolution is preparing, when our most cherished political liberties are at stake, one must be at the post of combat.
 
@@ -268,7 +268,7 @@ One must act, cut with a firm hand the cancer that is gangrening the heart of ou
 
 To combat, to crush the counter-revolution, Millerand had to act, he has acted and he will act still better if he is supported.
 
-Despite the horror inspired by an executioner of the Commune like Gallifet — should occasion arise there will be found others just as ferocious — Millerand had to fulfil the urgent duty that destiny imposed upon him and to help purify France of all the filth accumulated during the years when the people slumbered.
+Despite the horror inspired by an executioner of the Commune like Gallifet — should occasion arise there will be found others just as ferocious — Millerand had to fulfill the urgent duty that destiny imposed upon him and to help purify France of all the filth accumulated during the years when the people slumbered.
 
 Every socialist must support him in his efforts to combat prejudices, when reaction was raising its head everywhere, and to prevent France from being led to her ruin.
 
@@ -286,9 +286,9 @@ Still too weak to impose the will of the proletariat, we must accept everything 
 
 The anarchist theory of all-or-nothing has had its day; it has held back the workers' movement on its march toward victory for too long.
 
-And if it is possible, we must avoid violent revolution by favouring through effective and continuous reforms the political and social evolution of the human kind.
+And if it is possible, we must avoid violent revolution by favoring through effective and continuous reforms the political and social evolution of the human kind.
 
-And if serious reforms are wanted, it will be necessary, within the measure of our means, to seize power, to perform acts, to show results. The recruiting force of the socialist party will be tenfold, and, having right on our side, we shall little by little dispose of the force necessary to favour the coming of the new era.
+And if serious reforms are wanted, it will be necessary, within the measure of our means, to seize power, to perform acts, to show results. The recruiting force of the socialist party will be tenfold, and, having right on our side, we shall little by little dispose of the force necessary to favor the coming of the new era.
 
 We must be the motive force in the street and in the Parliaments, in the factories as in the ministries, to go forward everywhere and always, to put the socialist leaven in every law, in every act of power where we can bring our influence to bear. There is a long road to traverse, and it is step by step that we must advance in enemy terrain, but one must never hesitate to enter full foot into the camp of the adversaries.
 
@@ -340,13 +340,13 @@ This tactic has been followed despite certain hesitations that have arisen, beca
 
 \*
 
-From this attitude of the party it results that everywhere it is too weak to act with its own forces, it prefers to elect the closest bourgeois candidate in order to keep from Parliament the most dangerous enemy. Between two evils, it chooses the lesser. It will be forced to follow a similar tactic everywhere it takes part in an electoral struggle in which the mode of election will be little favourable to it.
+From this attitude of the party it results that everywhere it is too weak to act with its own forces, it prefers to elect the closest bourgeois candidate in order to keep from Parliament the most dangerous enemy. Between two evils, it chooses the lesser. It will be forced to follow a similar tactic everywhere it takes part in an electoral struggle in which the mode of election will be little favorable to it.
 
-Socialist democracy has two different roles. Its principal role is the realization of its programme, that is to say the transformation of the present organization into socialist society. To gain to this programme adherents, it must make propaganda everywhere the opportunity presents itself.
+Socialist democracy has two different roles. Its principal role is the realization of its program, that is to say the transformation of the present organization into socialist society. To gain to this program adherents, it must make propaganda everywhere the opportunity presents itself.
 
 \*
 
-But to attain this final goal with greater ease, it must consider as its most immediate goal to enlarge its terrain of struggle and to give it a more favourable configuration. For this, it needs social reforms which render the working class more apt to action and more resistant in its struggle against the depressive powers of the capitalist economic order; it also needs political rights and liberties, so as to be able to combat with all the greater vigour for the social raising up of the working class and the conquest of political power.
+But to attain this final goal with greater ease, it must consider as its most immediate goal to enlarge its terrain of struggle and to give it a more favorable configuration. For this, it needs social reforms which render the working class more apt to action and more resistant in its struggle against the depressive powers of the capitalist economic order; it also needs political rights and liberties, so as to be able to combat with all the greater vigor for the social raising up of the working class and the conquest of political power.
 
 In the measure in which our efforts toward improvements in the framework of present society are supported by bourgeois parties, we have no reason to refuse their aid. We must even consider as our duty to spur on the bourgeois parties to support us in these efforts.
 
@@ -354,15 +354,15 @@ All the more so when it is a question not of making progress, but of preventing 
 
 The same tactic is valid for all the circumstances in which right, justice, and humanity are at stake.
 
-Certainly, we are a proletarian party which must make class politics, but socialist democracy is at the same time the party of all the victims of misfortune and of oppression, for it struggles for liberty and justice in favour of all who bear a human face. Whatever the place where injustice and violence are produced by abuse of authority, socialist democracy must be ready to struggle. This is imposed upon it not only by its programme, but also from a point of view of pure tactics, in this sense that such intervention in favour of right and of justice will be able to neutralize numerous adversaries, indeed even to win them to the party.
+Certainly, we are a proletarian party which must make class politics, but socialist democracy is at the same time the party of all the victims of misfortune and of oppression, for it struggles for liberty and justice in favor of all who bear a human face. Whatever the place where injustice and violence are produced by abuse of authority, socialist democracy must be ready to struggle. This is imposed upon it not only by its program, but also from a point of view of pure tactics, in this sense that such intervention in favor of right and of justice will be able to neutralize numerous adversaries, indeed even to win them to the party.
 
 \*
 
-Thus, for example, from the moment when one had acquired the certainty that Dreyfus had been unjustly condemned, every socialist, merely by placing himself at a simply human point of view, ought to intervene in favour of the revision of the trial. But when, through the linking together of the most diverse circumstances, the Dreyfus trial became an event of the first order, behind which great and powerful parties were sheltering their projects directed against the people and tending to nothing less than the overthrow of the republican Constitution, then it was a duty for the socialist party to intervene as a party in favour of Dreyfus, with all the means and all the forces at its disposal. It is in spite of Dreyfus that his cause has become the cause of justice and of the liberty of the citizen.
+Thus, for example, from the moment when one had acquired the certainty that Dreyfus had been unjustly condemned, every socialist, merely by placing himself at a simply human point of view, ought to intervene in favor of the revision of the trial. But when, through the linking together of the most diverse circumstances, the Dreyfus trial became an event of the first order, behind which great and powerful parties were sheltering their projects directed against the people and tending to nothing less than the overthrow of the republican Constitution, then it was a duty for the socialist party to intervene as a party in favor of Dreyfus, with all the means and all the forces at its disposal. It is in spite of Dreyfus that his cause has become the cause of justice and of the liberty of the citizen.
 
 I do not conceal that the immense majority of German comrades have not been able to understand, and still do not understand, how in the Dreyfus Affair the French Socialist Party could have divided itself.
 
-Supposing that the Dreyfus case with all its consequences, instead of being produced in France, had been produced in Germany, there is no doubt that in favour of Dreyfus the whole of German socialist democracy would have intervened unanimously, with Liebknecht at its head.
+Supposing that the Dreyfus case with all its consequences, instead of being produced in France, had been produced in Germany, there is no doubt that in favor of Dreyfus the whole of German socialist democracy would have intervened unanimously, with Liebknecht at its head.
 
 Why must it be otherwise in France than in Germany? That escapes me.
 
@@ -390,7 +390,7 @@ For these reasons, a socialist will not be able to become in a bourgeois ministr
 
 A consideration must be added. A party that has a minister in a government is bound with respect to the whole of that government. It is impossible for it to limit itself to protecting only the minister who represents it and to persist toward the others in its attitude of opposition and consequently to help one fine day by its vote in the overthrow of the government of which one of its members forms part.
 
-It follows that if the party keeps its attitude of principle as representative of the conscious proletariat, it multiplies the embarrassments for its delegate in the government. It will even be forced, in the case where the latter has declared himself in solidarity with his colleagues, to vote against him. In a word, the socialist minister will be forced to quit his place at the earliest. The beauties and splendours of government will therefore have soon come to an end.
+It follows that if the party keeps its attitude of principle as representative of the conscious proletariat, it multiplies the embarrassments for its delegate in the government. It will even be forced, in the case where the latter has declared himself in solidarity with his colleagues, to vote against him. In a word, the socialist minister will be forced to quit his place at the earliest. The beauties and splendors of government will therefore have soon come to an end.
 
 Or the party supports the government to please the socialist who is part of it: then it commits a treason with regard to its principles, it provokes confusion and division in its own ranks and destroys itself.
 
@@ -414,7 +414,7 @@ But the situation is essentially different in France and in Switzerland. The Swi
 
 On the other hand, there is in the cantons no upper Chamber (Senate); the cantonal government has not the right of veto either; it has only to execute what the people or eventually its elected representatives have decided: the government of the cantons is not taken from the majority of the cantonal councils, but is elected for a determined time by the people.
 
-Socialist democracy disposes therefore in the government of as much force as it can conquer at the elections. If he who has been elected member of the government does not fulfil his duty and the task expected of him, he will not be re-elected. The conditions are therefore essentially different from those presented by France and the other countries. I am therefore forced to answer your second question as follows:
+Socialist democracy disposes therefore in the government of as much force as it can conquer at the elections. If he who has been elected member of the government does not fulfill his duty and the task expected of him, he will not be re-elected. The conditions are therefore essentially different from those presented by France and the other countries. I am therefore forced to answer your second question as follows:
 
 I consider as an error and a cause of disorganization for the party the entry of a socialist into the government of a parliamentary State.
 
@@ -428,7 +428,7 @@ The *Petite République* of Thursday 21 September published Vandervelde's reply:
 
 Émile Vandervelde, lawyer at the Court of Appeal of Brussels, represents the electoral college of Charleroi in the Chamber of Deputies of Belgium.
 
-All the readers of the *Petite République* know our friend and all are in a position to have savoured what is published, in our columns, of his communications. They would be more frequent if the necessities of propaganda and of struggle did not oblige Vandervelde to carry on at the same time a great number of tasks of which a single one would suffice to fill and to illustrate the life of a militant. Orator and professor of the first order, publicist whose articles and pamphlets are authoritative in the scientific circles of the Old and the New World, Vandervelde is one of the forces of international socialism.
+All the readers of the *Petite République* know our friend and all are in a position to have savored what is published, in our columns, of his communications. They would be more frequent if the necessities of propaganda and of struggle did not oblige Vandervelde to carry on at the same time a great number of tasks of which a single one would suffice to fill and to illustrate the life of a militant. Orator and professor of the first order, publicist whose articles and pamphlets are authoritative in the scientific circles of the Old and the New World, Vandervelde is one of the forces of international socialism.
 
 Brussels, September 1899.
 
@@ -498,7 +498,7 @@ Geneva, September 1899.
 
 Dear citizens,
 
-You do me the honour of wishing to know my opinion on the following questions:
+You do me the honor of wishing to know my opinion on the following questions:
 
 1. — *Can the socialist proletariat, without failing in the principle of the class struggle, intervene in the conflicts of the various bourgeois factions, either to save political liberty, or, as in the Dreyfus Affair, to defend humanity?*
 
@@ -528,21 +528,21 @@ George PLEKHANOV
 
 Pablo Iglesias has for twenty years been the soul of the Spanish Workers' Party. It is he who has wrested the socialist workers of the peninsula from the errors and incoherences of anarchist theory and tactics and has led them to group themselves for concerted action on the terrain of the class struggle.
 
-Publicist of the acerbic pen, he wages with vigour in *El Socialista* the struggle against capitalism and its supports, militarism and clericalism. Orator of a captivating and warm speech, he multiplies meetings and gatherings over the whole surface of Spain.
+Publicist of the acerbic pen, he wages with vigor in *El Socialista* the struggle against capitalism and its supports, militarism and clericalism. Orator of a captivating and warm speech, he multiplies meetings and gatherings over the whole surface of Spain.
 
 Madrid, 7 September 1899.
 
-Honourable citizens Gérault-Richard and Jaurès,
+Honorable citizens Gérault-Richard and Jaurès,
 
 I cannot answer with the necessary fullness your enquiry relating to the Dreyfus question and the Millerand case. I have been ill and am now in the period of convalescence.
 
-I shall therefore say briefly, on the first question, that the socialist party must intervene in all that can serve in the defence of political liberties and in the formation within the proletariat of the consciousness of its interests, in all that brings about organization and a greater liberty to work toward the disappearance of the bourgeois regime.
+I shall therefore say briefly, on the first question, that the socialist party must intervene in all that can serve in the defense of political liberties and in the formation within the proletariat of the consciousness of its interests, in all that brings about organization and a greater liberty to work toward the disappearance of the bourgeois regime.
 
 I believe that intervention in the Dreyfus Affair was necessary in order to combat the reactionary currents that were involved in it. However I am also of the opinion that some among the socialists who took part in the agitation went further than they should have, by giving it an importance superior to that which it has in reality for the working class.
 
 The Dreyfus Affair, when one considers it exclusively from the point of view of the injustice committed by the tribunals toward a man, must not assume for the socialists more importance than all the other infamies so often committed toward proletarians.
 
-With regard to the second question, it appears to me that the socialists must accept no responsibility nor any political function in any bourgeois government. The socialist party must not authorize the presence of one or several of its members in governments that have for mission the defence of the wage-earning regime.
+With regard to the second question, it appears to me that the socialists must accept no responsibility nor any political function in any bourgeois government. The socialist party must not authorize the presence of one or several of its members in governments that have for mission the defense of the wage-earning regime.
 
 The socialists cannot participate in power to have the laws made by the exploiting class executed with the aim of maintaining the producers in slavery, in misery, and in ignorance. They must seize hold of it only to destroy all, absolutely all the capitalist privileges.
 
@@ -558,7 +558,7 @@ Prison of Imola (Italy), September 99.
 
 My dear friends,
 
-It is here, in prison, where I have been since 1 July and where I shall remain about forty days more to fulfil one of those condemnations which are like our honoraria for us, socialist deputies, in Italy; it is here, I say, that I have received your letter; and you understand at once, my dear friends, that, from here, I am not in condition to answer you; first because, lacking our newspapers and everything else, for two months I have been up to date on nothing; then because, even if I had the elements to form a complete judgment, I would not have enough liberty to answer you entirely. *À la prison comme à la prison!*
+It is here, in prison, where I have been since 1 July and where I shall remain about forty days more to fulfill one of those condemnations which are like our honoraria for us, socialist deputies, in Italy; it is here, I say, that I have received your letter; and you understand at once, my dear friends, that, from here, I am not in condition to answer you; first because, lacking our newspapers and everything else, for two months I have been up to date on nothing; then because, even if I had the elements to form a complete judgment, I would not have enough liberty to answer you entirely. *À la prison comme à la prison!*
 
 I must therefore confine myself, my dear friends, to sending you my cordial greetings and to wishing you, as well as all our friends and companions of France, enough abnegation and constancy to traverse the painful present period.
 
@@ -570,7 +570,7 @@ The *Petite République* of Monday 25 September published Enrico Ferri's reply:
 
 Enrico Ferri is in Italy one of the most authoritative representatives, if not the most authoritative, of scientific socialism. Sociologist of a European reputation, Ferri was professor at the University of Pisa when, in 1893, he publicly adhered to socialism and saw himself for this fact dismissed by the government. Since then, he has not ceased pursuing the struggle on every terrain against the capitalist class. Lecturer, publicist, orator, he is almost as well known in Paris and in Brussels as in Rome and in Florence. Enrico Ferri represents in the Italian Chamber the constituency of Mantua.
 
-To give a reply to the two questions which now agitate the various groups of the French Socialist Party, one must first agree on what socialism is, inasmuch as it is the programme and the compass of a militant political party.
+To give a reply to the two questions which now agitate the various groups of the French Socialist Party, one must first agree on what socialism is, inasmuch as it is the program and the compass of a militant political party.
 
 I understand by socialism the doctrine, at once sociological and political, that Marx above all has spread out in its fundamental lines in complete accord (there is its strength) with the experimental and scientific orientation of contemporary thought, which goes from universal transformism (evolution) and biological transformism (Lamarckism and Darwinism) to social transformism (Marxism).
 
@@ -578,11 +578,11 @@ I understand by socialism the doctrine, at once sociological and political, that
 
 The Marxist doctrine is not, naturally, the immutable product of a superhuman intelligence; it is — like every other scientific doctrine — susceptible of development and of correction, while remaining positive and unshakeable in its fundamental lines.
 
-The fact and the induction of surplus labour (wage-earning) as the inseparable effect of the capitalist form of private property, which is the great Marxist discovery on the technical terrain of political economy, necessarily determined the constitution of the proletariat as a class party, fundamentally opposed to all bourgeois parties, whatever their shade.
+The fact and the induction of surplus labor (wage-earning) as the inseparable effect of the capitalist form of private property, which is the great Marxist discovery on the technical terrain of political economy, necessarily determined the constitution of the proletariat as a class party, fundamentally opposed to all bourgeois parties, whatever their shade.
 
-The inevitability of the socialization of the means of production and of labour — as the natural and evolutionary process of bourgeois society — constitutes the fundamental sociological datum and consequently the compass of the proletariat, inasmuch as it is a political party.
+The inevitability of the socialization of the means of production and of labor — as the natural and evolutionary process of bourgeois society — constitutes the fundamental sociological datum and consequently the compass of the proletariat, inasmuch as it is a political party.
 
-Finally, what is called historical materialism and what I prefer to call economic determinism is the scientific compass for seeing clearly and far in the mêlée of social and political facts, in this sense that — just as in psychological life the sensations are the determining base of every other phenomenon, such as sentiments and ideas — likewise in social life the economic conditions (whose essential poles are the earth and labour and love) constitute the determining base of every other phenomenon, such as customs, beliefs, law, political arrangement.
+Finally, what is called historical materialism and what I prefer to call economic determinism is the scientific compass for seeing clearly and far in the mêlée of social and political facts, in this sense that — just as in psychological life the sensations are the determining base of every other phenomenon, such as sentiments and ideas — likewise in social life the economic conditions (whose essential poles are the earth and labor and love) constitute the determining base of every other phenomenon, such as customs, beliefs, law, political arrangement.
 
 But with this corollary, that every effect becomes, in its turn, a cause and every determined phenomenon becomes, in its turn, a determining phenomenon. In psychological life the sentiments and ideas determine and modify, in their turn, the sensations; and in social life customs and the juridical and political arrangement have a more or less profound counter-effect on the economic conditions.
 
@@ -624,7 +624,7 @@ In the face of misery, for example, one can take the attitude of beneficence (re
 
 And in the face of a man who is hungry, the reformist and the revolutionary can accomplish the same act (for example by giving him to eat), but for the reformist this aid is the end of his activity; for the revolutionary it is only the beginning of it.
 
-The socialist party approves and accepts the reforms compatible with the bourgeois regime (for example the eight hours, cooperation, pensions for the invalids of labour, etc.) but always taking them as a departure station toward the socialist ideal, instead of taking them as an arrival station at the improvement of present society, reformed in its details, but preserved on its fundamental bases (private property and, consequently, class domination).
+The socialist party approves and accepts the reforms compatible with the bourgeois regime (for example the eight hours, cooperation, pensions for the invalids of labor, etc.) but always taking them as a departure station toward the socialist ideal, instead of taking them as an arrival station at the improvement of present society, reformed in its details, but preserved on its fundamental bases (private property and, consequently, class domination).
 
 And then: can they, the socialists, go to the government of the State just as they go to the administration of a commune?
 
@@ -638,13 +638,13 @@ Could a socialist, as an individual, enter a municipal administration, without b
 
 Evidently, no.
 
-In a commune where the electors and the socialist elected are, for example, the twentieth part of the electoral body and of the communal council, what kind of socialist could be the mayor or the assessor, lost in the crowd of bourgeois councillors and assessors?
+In a commune where the electors and the socialist elected are, for example, the twentieth part of the electoral body and of the communal council, what kind of socialist could be the mayor or the assessor, lost in the crowd of bourgeois councilors and assessors?
 
 I believe that one would never admit this, for this participation would be only a personal participation, too dangerous for the party absorbed and, in any case, a tree without roots in the terrain of the socialist collectivity.
 
 \*
 
-That is why, to the second question, I answer that when in a Parliament the socialist deputies come to be the majority or even a group preponderant enough to attract into its orbit that fluctuating and colourless mass, which is always with the strongest, then the socialist party can and must go to the government of the State, just as it goes to the administration of a commune.
+That is why, to the second question, I answer that when in a Parliament the socialist deputies come to be the majority or even a group preponderant enough to attract into its orbit that fluctuating and colorless mass, which is always with the strongest, then the socialist party can and must go to the government of the State, just as it goes to the administration of a commune.
 
 But when the legal majority of Parliament and, consequently, of its ministerial committee is only bourgeois to the highest degree (for example Waldeck-Rousseau and Gallifet), then an individual socialist, even if he has the skill of a Millerand, ought not — tree without root — participate in bourgeois power, where he will not be able, for the individual cannot act on social and political history except inasmuch as he sums up in himself the energies of a collectivity, he will not be able to force the reality of things, nor to outstrip the historical and political moment, nor realize decisive reforms (which are departure stations toward the socialist ideal) and where therefore he cannot be the mandatary of the socialist party.
 
@@ -678,7 +678,7 @@ Wilhelm LIEBKNECHT
 
 ### LOUIS BERTRAND
 
-Louis Bertrand is in Belgium one of the militants of the first hour. He fought from 1886 onwards beside César de Paepe, Brismée, and Volders. To him in part therefore belongs the honour of having constituted that admirable Belgian Workers' Party, the most coherent and the richest that perhaps exists.
+Louis Bertrand is in Belgium one of the militants of the first hour. He fought from 1886 onwards beside César de Paepe, Brismée, and Volders. To him in part therefore belongs the honor of having constituted that admirable Belgian Workers' Party, the most coherent and the richest that perhaps exists.
 
 Representative, in the Chamber of Deputies, of the district of Soignies, alderman of Schaerbeek, Louis Bertrand attaches himself above all to the obtaining of immediate reforms that can alleviate the miseries of the proletariat.
 
@@ -704,7 +704,7 @@ A man is drowning, is about to be devoured by the flames. What must one do? One 
 
 Dreyfus was the victim of an abominable crime against justice and humanity. Should one disinterest oneself from his cause because he is a bourgeois and a Jew? That would be monstrous!
 
-So Jaurès, in taking up the defence of the victim of the General Staff, has rendered an enormous service to the socialist idea; we are all in agreement here on this point, and we congratulate him fraternally.
+So Jaurès, in taking up the defense of the victim of the General Staff, has rendered an enormous service to the socialist idea; we are all in agreement here on this point, and we congratulate him fraternally.
 
 He has, moreover, made a double stroke: he has posed first an act of humanity and of justice; then, he has made war on clericalism and on militarism, those two sworn enemies of socialist democracy in every country.
 
@@ -716,7 +716,7 @@ On this second question, here is what my sentiment is. What goal do we pursue? W
 
 But we know that it will not be the work of a single day; we know that the society of our dreams will not be realized by a wave of a magic wand, that it will be necessary, on the contrary, to struggle without truce, to deliver many battles before triumphing.
 
-There is more: Before arriving at the ideal, we must pass through a period of transition and of preparation. That is why all the socialist parties, alongside their declarations of principles, have drawn up a programme of practical reforms.
+There is more: Before arriving at the ideal, we must pass through a period of transition and of preparation. That is why all the socialist parties, alongside their declarations of principles, have drawn up a program of practical reforms.
 
 The goal is to render men happier, materially, and better, morally.
 
@@ -726,7 +726,7 @@ And then this question is posed: can this work of material and moral improvement
 
 To refuse to enter a ministry not completely socialist would be, in my opinion, as senseless as to refuse to enter a parliament, or a municipal council before being majority.
 
-My profound conviction is therefore that the interest of the socialist party is to practise everywhere its action can be beneficial, without any sort of abdication, of course.
+My profound conviction is therefore that the interest of the socialist party is to practice everywhere its action can be beneficial, without any sort of abdication, of course.
 
 But I also think that this decision must be concerted. It is the elected who must pronounce, each time, on the solution to intervene. But, for this, it is indispensable that we have a well-united party and not — as is unfortunately the case among you — factions that often divide!
 
@@ -740,7 +740,7 @@ The *Petite République* of Thursday 28 September published Kautsky's reply:
 
 ### KARL KAUTSKY
 
-Karl Kautsky, the most authoritative theoretician of scientific socialism, who has created, to sustain the ideas of Marx, the organ *die Neue Zeit* (*the New Era*), which he directs since 1883 with an admirable tact and talent. *Die Neue Zeit* has won a universal notoriety. The socialists of the entire world collaborate there. In his numerous writings he popularizes and develops the ideas of Marx and of Engels. His work on the agrarian question marks a date in socialist literature. His latest book, destined for a great success, combats with vigour the opportunist tendencies of Bernstein.
+Karl Kautsky, the most authoritative theoretician of scientific socialism, who has created, to sustain the ideas of Marx, the organ *die Neue Zeit* (*the New Era*), which he directs since 1883 with an admirable tact and talent. *Die Neue Zeit* has won a universal notoriety. The socialists of the entire world collaborate there. In his numerous writings he popularizes and develops the ideas of Marx and of Engels. His work on the agrarian question marks a date in socialist literature. His latest book, destined for a great success, combats with vigor the opportunist tendencies of Bernstein.
 
 Berlin-Friedenau, 12/8 1899.
 
@@ -754,7 +754,7 @@ Marx and Engels are sometimes accused of having taught this narrow conception of
 
 Already in the *Manifesto of the Communist Party* they declared: "In France the communists rally to the democratic socialist party against the conservative and radical bourgeoisie, while reserving the right to criticize the phrases and illusions bequeathed by the revolutionary tradition, etc."
 
-When later Lassalle declared that in the face of the working class the other classes formed only a single reactionary mass and when this phrase was introduced into the programme of German socialist democracy (1875), Marx rose up against this formula which could only too easily lead us to neglect the importance of the antagonisms and of the intestine struggles between the non-proletarian classes.
+When later Lassalle declared that in the face of the working class the other classes formed only a single reactionary mass and when this phrase was introduced into the program of German socialist democracy (1875), Marx rose up against this formula which could only too easily lead us to neglect the importance of the antagonisms and of the intestine struggles between the non-proletarian classes.
 
 The International also did not disinterest itself from the internal struggles of the non-proletarian classes; it took part for all the oppressed, for the independence of Poland, for Home Rule in Ireland, for the States of the North against the States of the South during the War of Secession.
 
@@ -762,7 +762,7 @@ The intervention of the socialist parties in the intestine struggles of the bour
 
 It is a disagreeable, but inevitable fact, that the growth of the socialist parties is effected to the detriment of bourgeois radicalism; for it is precisely the popular layers where bourgeois democracy recruits its most energetic elements that are most accessible to socialist propaganda. And, in proportion as the proletarians pass from bourgeois democracy to socialist democracy, the bourgeois, hitherto radicals, lose all taste for bourgeois democracy; they begin to be afraid of the proletariat and become reactionary. At the same time as socialism, reaction grows.
 
-In this way the radical bourgeois parties weaken and crumble on both sides as a result of the progress of socialist propaganda and become more and more incapable of fulfilling their historical role. But, if the socialists weaken by their propaganda bourgeois democracy and at the same time remain aloof in its struggles against the growing reaction, what is that to say, if not to favour the latter? The more we weaken bourgeois democracy by our propaganda and render it incapable of fulfilling its historical mission, the more we are forced to substitute ourselves for it in this mission. It is only on the base of a democratic republic that a socialist republic can rise up.
+In this way the radical bourgeois parties weaken and crumble on both sides as a result of the progress of socialist propaganda and become more and more incapable of fulfilling their historical role. But, if the socialists weaken by their propaganda bourgeois democracy and at the same time remain aloof in its struggles against the growing reaction, what is that to say, if not to favor the latter? The more we weaken bourgeois democracy by our propaganda and render it incapable of fulfilling its historical mission, the more we are forced to substitute ourselves for it in this mission. It is only on the base of a democratic republic that a socialist republic can rise up.
 
 \*
 
@@ -804,7 +804,7 @@ Now, what is to be thought of a principle that forbids the latter to intervene i
 
 Non-intervention can be defended by basing oneself on the weakness or inexperience of a party, or on the futility of the object in question, but never in the name of the principle of the class struggle. On the contrary, as soon as a vital interest of political liberty is in question, it would be to fail in the principle of the class struggle not to intervene.
 
-As to humanitarian questions, the simple fact that the socialist workers' party is the party of the oppressed already indicates that none of these questions can be foreign to it. It suffices here to recall the attitude of the International in face of the civil war of the United States, that sole grandiose event of modern history, as Marx called it in *Capital*. Although the Yankees of the North were bourgeois, the International pronounced itself in their favour.
+As to humanitarian questions, the simple fact that the socialist workers' party is the party of the oppressed already indicates that none of these questions can be foreign to it. It suffices here to recall the attitude of the International in face of the civil war of the United States, that sole grandiose event of modern history, as Marx called it in *Capital*. Although the Yankees of the North were bourgeois, the International pronounced itself in their favor.
 
 Those who deny the interest of the socialist party in the Dreyfus Affair, because Dreyfus is a bourgeois, seem to confuse the class struggle in modern society with the class struggle in the Middle Ages. For serfs, the violation of the code of the nobles could indeed be a thing very indifferent, but the modern worker is not a serf and cannot have the narrow conception of a villein.
 
@@ -918,7 +918,7 @@ Therefore, in the name of socialist interests, there is not to abstain, but to v
 
 I come to the most complicated case, and it is that of which the questions proposed to me by the editorial staff of the *Petite République* particularly treat. Do the principles of socialism permit the participation of a socialist in a ministry, as by a bourgeois Parliament, which possesses — at least officially — the supreme power in the State, and, by that very fact, represents no element of opposition to the direction of affairs in the sense of capitalist interests?
 
-For those who see in present socialism uniquely the class struggle, the problem admits of different solutions according to entirely contingent circumstances. It is a question of appreciating the combinations that would permit a socialist individuality — and that I suppose completely sincere in his convictions — to give to the legislation of the country a push in a sense favourable to socialism as principle and to the proletariat as social class. To a question posed in so particular a sense it is almost impossible to reply in a more or less general manner. Wishing, as I have said, to remain in the generalities (especially as a foreigner), I abstain from replying to it.
+For those who see in present socialism uniquely the class struggle, the problem admits of different solutions according to entirely contingent circumstances. It is a question of appreciating the combinations that would permit a socialist individuality — and that I suppose completely sincere in his convictions — to give to the legislation of the country a push in a sense favorable to socialism as principle and to the proletariat as social class. To a question posed in so particular a sense it is almost impossible to reply in a more or less general manner. Wishing, as I have said, to remain in the generalities (especially as a foreigner), I abstain from replying to it.
 
 Even by placing oneself at a broader point of view on socialism, one finds oneself in the presence of great complications. Let us admit that it is a question of an historical moment where the struggle of the parties is very ardent, where the reactionary parties are grouped in a rather menacing opposition, while the ministry is momentarily — perhaps uniquely until the next meeting of the Chambers — the representative of more liberal tendencies. What is the line of action that the socialist party can accept, in the name of socialism considered as tending to universal solidarity and in the name of its duty to prepare the advent of the social revolution? Would it be useful, in this case, that an eminent personality of the socialist party should accept a ministerial role to prepare the future revolution?
 
@@ -944,7 +944,7 @@ Henry Hyndman, the founder and principal leader of the Social Democratic Federat
 
 He made brilliant studies at the University of Cambridge and then devoted some fifteen years to roaming the world from the Indies to Canada. At first a radical, he then passed to socialism under the influence of the writings of Marx.
 
-Brilliant writer, learned economist, orator of great bearing, full of ardour, Hyndman is a superior man as much from the moral point of view as from the intellectual point of view.
+Brilliant writer, learned economist, orator of great bearing, full of ardor, Hyndman is a superior man as much from the moral point of view as from the intellectual point of view.
 
 His principal work, *The Ideal of a Socialist Democrat*, has made an epoch in England.
 
@@ -956,7 +956,7 @@ Dear citizens,
 
 It is very difficult to resolve in a purely abstract way the two problems on which you ask my opinion. My friend Belfort Bax, the man best gifted that I know for abstract analysis, will perhaps be able to treat the question from the point of view of pure theory; as for me, I do not believe I can answer it except by leaning on actual events. In any case, the replies to be made depend necessarily on the situation of the socialist party in the country in which the problem is posed to it. Otherwise, would not a discussion of this nature be a little "the search for the absolute" in the political domain?
 
-I shall therefore endeavour to give you my opinion, nothing but my personal opinion, moreover.
+I shall therefore endeavor to give you my opinion, nothing but my personal opinion, moreover.
 
 #### I
 
@@ -974,11 +974,11 @@ I would therefore reply to your first question that as far as tactics and the da
 
 #### II
 
-It is much more difficult to reply to the second question than to the first. No one disputes, except the anarchists, that one must penetrate where it is possible into the municipal councils. Once there, the socialists cannot but take part in the administrative work, side by side with their bourgeois enemies. Socialist town-hall administrations, even of the French Workers' Party, are not, so far as I know, unknown in France. In England, we have aldermen (mayors), socialist municipal councillors of conviction. Their duty is evidently to use the powers at their disposal to improve, within the limits of the possible, the present conditions of existence of the workers, while preparing the complete reconstruction of tomorrow, without forgetting that, representatives of the oppressed class, they must make every effort to obtain all that will be useful for the ulterior pursuit of the class struggle.
+It is much more difficult to reply to the second question than to the first. No one disputes, except the anarchists, that one must penetrate where it is possible into the municipal councils. Once there, the socialists cannot but take part in the administrative work, side by side with their bourgeois enemies. Socialist town-hall administrations, even of the French Workers' Party, are not, so far as I know, unknown in France. In England, we have aldermen (mayors), socialist municipal councilors of conviction. Their duty is evidently to use the powers at their disposal to improve, within the limits of the possible, the present conditions of existence of the workers, while preparing the complete reconstruction of tomorrow, without forgetting that, representatives of the oppressed class, they must make every effort to obtain all that will be useful for the ulterior pursuit of the class struggle.
 
 I do not believe that any English socialist would make the least objection to our having, if we could, a social-democrat appointed as Lord Mayor of London. We would understand that he would conserve himself exclusively, as long as he was in office, to the improvement of the lot of the workers of London and to the diffusion of the principles of socialism.
 
-But, in all these cases, there is no question of a malfeasant situation. For example M. Asquith (radical minister in 1895) took upon himself to have the striking miners of Featherstone fired upon and wished afterwards to justify this murder, energetically supported, moreover, by John Burns. Could we have brought Quelch, Bax, Cunningham, Graham, Lansbury, Thorn, Burrows or myself, into a cabinet of which M. Asquith would have been a member? Certainly not. Unless the entire socialist party, by a general referendum or by the voice of its delegates, had declared itself by an enormous majority in favour of our entry into such a government.
+But, in all these cases, there is no question of a malfeasant situation. For example M. Asquith (radical minister in 1895) took upon himself to have the striking miners of Featherstone fired upon and wished afterward to justify this murder, energetically supported, moreover, by John Burns. Could we have brought Quelch, Bax, Cunningham, Graham, Lansbury, Thorn, Burrows or myself, into a cabinet of which M. Asquith would have been a member? Certainly not. Unless the entire socialist party, by a general referendum or by the voice of its delegates, had declared itself by an enormous majority in favor of our entry into such a government.
 
 I recognize perfectly that in a period of transition we have every interest, that we may be judged that it is necessary for us to act in accord with the adversaries of militarism, of imperialism, of clericalism and that this can even go so far as to oblige us to enter a radical ministry in France, in Belgium, in Italy or even in Protestant countries like England. But I do not believe that the right to decide in a case as grave, of which the counter-blow is felt indifferently on international socialism, can be left to the chiefs of the party, however esteemed and eminent they may be.
 
@@ -1012,11 +1012,11 @@ By the first question, as it is put to us by our confrères Gérault-Richard and
 
 We judge that the workers' parties not only can mingle in the conflicts of the bourgeois factions, but that they are charged to do so. And here are the reasons for which:
 
-Socialist democracy is not a sect whose adepts are clothed in a red uniform to distinguish themselves from the other parties. Its task consists in using every situation in favour of the material, political and moral progress of the working class. Consequently, in its struggle against the black reaction, socialist democracy will range itself on the side of liberalism, that is to say of the bourgeoisie, while, in the struggle against conservative politics, it will hold itself on the radical side.
+Socialist democracy is not a sect whose adepts are clothed in a red uniform to distinguish themselves from the other parties. Its task consists in using every situation in favor of the material, political and moral progress of the working class. Consequently, in its struggle against the black reaction, socialist democracy will range itself on the side of liberalism, that is to say of the bourgeoisie, while, in the struggle against conservative politics, it will hold itself on the radical side.
 
 Our adversaries resemble each other only insofar as they are not socialist democrats. In their mutual relations they are often divided and combat each other relentlessly. In no country, it appears to us, has this fact been observed in a more striking manner than in France, whose proud history is known in Denmark better than that of any other nation. The defeats the proletariat has suffered have only hardened it, and have taught it, instead of falling into the dependence of the oppositional bourgeoisie, to force the latter to regulate its tactic on the politics of socialist democracy.
 
-Under the flags of the Workers' Party, there exists only one policy, that is to say that of the socialist proletariat; it has for goal to reunite all that is not capitalist and to profit from the divergences existing, from the economic and moral point of view, between the various factions of the bourgeoisie. Every uprising occurring in the capitalist camp is a gain for the working class. When free-trade is at grips with protectionism, the socialist regime with the Manchester system, free thought with orthodoxy, these are so many chances for socialist democracy and from which it will have to draw advantage, not at the prejudice of its programme, but at the expense of the other political parties.
+Under the flags of the Workers' Party, there exists only one policy, that is to say that of the socialist proletariat; it has for goal to reunite all that is not capitalist and to profit from the divergences existing, from the economic and moral point of view, between the various factions of the bourgeoisie. Every uprising occurring in the capitalist camp is a gain for the working class. When free-trade is at grips with protectionism, the socialist regime with the Manchester system, free thought with orthodoxy, these are so many chances for socialist democracy and from which it will have to draw advantage, not at the prejudice of its program, but at the expense of the other political parties.
 
 The socialist democracy of Denmark has fought beside liberalism against reaction, and beside radicalism against moderation: in the one and the other case, it has succeeded in consolidating or extending the political rights of the worker, which form its best weapon for obtaining power and improving the conditions of the proletariat.
 
@@ -1024,13 +1024,13 @@ Our heart-sympathies are with our French comrades in the struggle they wage to s
 
 But if we follow this affair with an altogether particular interest, it is because it constitutes a combat between the friends of civilization and the chauvinists, between socialist democracy and the dictatorship of the General Staff.
 
-In the brotherhood of peoples we see the most powerful lever of international peace and of the organization of social labour. Everywhere the standard of militarism is given, liberty is in danger. For our part, we hope that in a country that has bitterly expiated the follies committed by chauvinism; thus one of our first tasks has been always to make front against militarism, whether it manifested itself in trumpet-blasts for war, or whether it was a question of yielding to the reiterated appeals in favour of the ever-growing demands of defence. The projects of revenge and the accommodations with the militarists are in our eyes irreconcilable with socialist-democratic politics and the international brotherhood of the workers. We desire therefore to see crumble the oligarchy exercised by the General Staff of France, and hope that no means will be neglected to obtain this goal.
+In the brotherhood of peoples we see the most powerful lever of international peace and of the organization of social labor. Everywhere the standard of militarism is given, liberty is in danger. For our part, we hope that in a country that has bitterly expiated the follies committed by chauvinism; thus one of our first tasks has been always to make front against militarism, whether it manifested itself in trumpet-blasts for war, or whether it was a question of yielding to the reiterated appeals in favor of the ever-growing demands of defense. The projects of revenge and the accommodations with the militarists are in our eyes irreconcilable with socialist-democratic politics and the international brotherhood of the workers. We desire therefore to see crumble the oligarchy exercised by the General Staff of France, and hope that no means will be neglected to obtain this goal.
 
 \*\*
 
 2. — *To what extent can the socialist proletariat participate in bourgeois power; and does the principle of the class struggle oppose absolutely, and in every case, the partial taking of possession of ministerial power by the socialist party?*
 
-In continuation of what we have alleged above, we allow ourselves to observe that the resistance opposed to socialist democracy renouncing its negative maintenance conceals the fear that it may let itself be drawn outside its programme. Now we do not share this fear. For if there were any danger in a socialist-democrat being incorporated into a ministry, the danger would already be there from the moment when representatives of the working class sit in the legislative assemblies, where the bourgeoisie is always in absolute majority.
+In continuation of what we have alleged above, we allow ourselves to observe that the resistance opposed to socialist democracy renouncing its negative maintenance conceals the fear that it may let itself be drawn outside its program. Now we do not share this fear. For if there were any danger in a socialist-democrat being incorporated into a ministry, the danger would already be there from the moment when representatives of the working class sit in the legislative assemblies, where the bourgeoisie is always in absolute majority.
 
 But socialist politics requires precisely that its representatives enter as well into the legislative Chambers as into the Municipal Councils; it wishes to penetrate everywhere where the least breach is observed in the social construction of the bourgeoisie, in order to operate the explosion there, which will cause the old laws and institutions to crumble. There is the parliamentary revolution, less violent, but more radical than the combats in the street and the conspiracies in the cellars.
 
@@ -1058,7 +1058,7 @@ It is thus that in the Social Democratic Federation, which has often been reproa
 
 This action will benefit in an incredible way the cause of socialism not only in France, but in the entire world.
 
-As to your second question, it appears to me that the principle of the class struggle, that the class character of socialism is in absolute opposition with the participation of socialists in a bourgeois government and with the acceptance of a portfolio in a capitalist ministry. It is difficult to conceive that a socialist could take his share of responsibility in the acts of a government whose aim is the defence and the maintenance of capitalist society.
+As to your second question, it appears to me that the principle of the class struggle, that the class character of socialism is in absolute opposition with the participation of socialists in a bourgeois government and with the acceptance of a portfolio in a capitalist ministry. It is difficult to conceive that a socialist could take his share of responsibility in the acts of a government whose aim is the defense and the maintenance of capitalist society.
 
 I am however ready to admit that it is possible for a political crisis to be produced such that political liberties being in danger or a coup d'État being to be feared, the gravity of the situation justifies the entry of socialists into power. But a political act as grave could only be possible after it has been expressly approved by the socialist party. Whatever the case, the post should be quitted as soon as the crisis would be over.
 
@@ -1070,7 +1070,7 @@ The *Petite République* of Wednesday 11 October published Labriola's reply:
 
 ### ANTONIO LABRIOLA
 
-Antonio Labriola, professor of philosophy at the University of Rome, is one of the most distinguished theoreticians of international socialism. Everyone knows his essays on the materialist conception of history and on the communist manifesto, which have had the honour of pleasing translations. They have appeared also in French at Giard and Brière, soon followed by a second volume, a collection of spiritual letters addressed to the citizen Sorel on questions of philosophy and of Italy.
+Antonio Labriola, professor of philosophy at the University of Rome, is one of the most distinguished theoreticians of international socialism. Everyone knows his essays on the materialist conception of history and on the communist manifesto, which have had the honor of pleasing translations. They have appeared also in French at Giard and Brière, soon followed by a second volume, a collection of spiritual letters addressed to the citizen Sorel on questions of philosophy and of Italy.
 
 Antonio Labriola collaborates on all the socialist periodicals of his country and on a great number of learned reviews. The Italian socialist party knows itself grateful to him for having cooperated in its brilliant and rapid successes by enlightened as much as disinterested counsels, by his profound science, and by his devotion to the cause of the proletariat.
 
@@ -1082,7 +1082,7 @@ As it appears to me that this is not the case for occupying the columns of the *
 
 I take up the pen to write to you precisely at the moment when there reaches me the certain announcement of the new shame of Rennes, on the occasion of which one sees the infamy of militarism finally laid bare and shame redoubled by mental restrictions and Jesuitic cowardice. Naples — quite near here — which, moreover, is far from being in intimate contact with France, as is proper to Turin and to Milan, has been keenly touched by it as if it were a national disaster.
 
-It is in consideration of this intuitive sense of the great "Affair", that I would believe I was failing in the most elementary principles of duty and of propriety, by setting myself to dissert in favour of the brave, the courageous, the eloquent, the indefatigable Jaurès. He has no need to ask the comrades for a "bill of indemnity", and the socialists who would have the intention of according it to him would only do harm to themselves, thus accusing their lack of good sense.
+It is in consideration of this intuitive sense of the great "Affair", that I would believe I was failing in the most elementary principles of duty and of propriety, by setting myself to dissert in favor of the brave, the courageous, the eloquent, the indefatigable Jaurès. He has no need to ask the comrades for a "bill of indemnity", and the socialists who would have the intention of according it to him would only do harm to themselves, thus accusing their lack of good sense.
 
 Those who enter into struggle — one knows it well — cannot always choose the field where they descend to combat bravely. It is for this reason that for us socialists, who up to this moment are not the masters of the world, the happy hazards of life fall as upon the other mortals. But could there befall a party a better fortune than to be able to strike, at the same time, as at a single point, militarism which unveils with so little restraint its shames and its blemishes, Jesuitism which raises its head in the name of the fatherland, and capitalism which is incapable of sustaining France without falling into the ambushes of a new League?
 
@@ -1098,11 +1098,11 @@ As a foreigner and far from the Parisian scene I am truly not in a position to d
 
 The mechanism of the modern bourgeois and capitalist State, above all in France, where to the disappearance of every trace of self-government corresponds an intense centralization, does not give facility to the socialist, who arrives all alone at the government, to do anything that goes beyond the platonic decree, or the order... that is not executed.
 
-But it was a question of saving the Republic! one repeats. Certainly socialists can, and according to the case must be the natural allies of the factions of the bourgeoisie that find themselves combating, in different countries, either the remains of feudalism, or the Catholic reaction, or the empire of the sabre, in short all the other forms of reaction. But they must be and remain allies with clean hands. They must be allies as political organization of the proletariat, which by the fact of its independence preserves its own initiative and the liberty of its movements. In every case they must be allies without any of those connivances which resolve themselves, in the end, into dangerous responsibilities and into vain promises, while they bring into the ranks of the proletariat the sentiment of uncertainty and of mistrust.
+But it was a question of saving the Republic! one repeats. Certainly socialists can, and according to the case must be the natural allies of the factions of the bourgeoisie that find themselves combating, in different countries, either the remains of feudalism, or the Catholic reaction, or the empire of the saber, in short all the other forms of reaction. But they must be and remain allies with clean hands. They must be allies as political organization of the proletariat, which by the fact of its independence preserves its own initiative and the liberty of its movements. In every case they must be allies without any of those connivances which resolve themselves, in the end, into dangerous responsibilities and into vain promises, while they bring into the ranks of the proletariat the sentiment of uncertainty and of mistrust.
 
 Millerand will be able to ask for a bill of indemnity, and I believe that the socialists will have shortly the occasion of according it to him, because he will demand it as a disabused minister and as a disabused comrade.
 
-In this reply I draw near, as you see, as to the conclusions, but not as to the tone, the colouring and the motives, to the opinion of Kautsky, which I find reproduced in the *Mouvement socialiste*. But I for my part shall not ask pardon, as my friend Kautsky does, for pronouncing in a thorough manner on French events. You French, you are so near to us, by ancient and by recent commerce! Is it not that, for example, when I read the novels of Anatole France, I do not say continually: there, I am at home?
+In this reply I draw near, as you see, as to the conclusions, but not as to the tone, the coloring and the motives, to the opinion of Kautsky, which I find reproduced in the *Mouvement socialiste*. But I for my part shall not ask pardon, as my friend Kautsky does, for pronouncing in a thorough manner on French events. You French, you are so near to us, by ancient and by recent commerce! Is it not that, for example, when I read the novels of Anatole France, I do not say continually: there, I am at home?
 
 Accept my wishes for the next constitution of the French socialist party one and indivisible.
 

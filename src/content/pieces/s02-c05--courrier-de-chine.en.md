@@ -40,7 +40,7 @@ Brought back to Tientsin by the onset of winter, I can at last send you these lo
 
 Not precisely the information I had announced regarding the transport of troops: there is far less to say about that than I had supposed, and it is a subject that can wait. From the moment of my arrival I saw things more interesting to record, and sadder too — things that have led old colonial hands to say that, up to now, they had never seen anything like it.
 
-I crossed the country between Tientsin and Peking twice. It is deserted and devastated. Over an area of perhaps ten thousand square kilometres, all the inhabitants have fled and the villages are half destroyed.
+I crossed the country between Tientsin and Peking twice. It is deserted and devastated. Over an area of perhaps ten thousand square kilometers, all the inhabitants have fled and the villages are half destroyed.
 
 Tongku, the port of Tientsin, opposite Taku, is in ruins. Only the Europeans and their coolies remain.
 
@@ -54,7 +54,7 @@ Yangtsun, which had between 40,000 and 60,000 inhabitants, is now populated by 3
 
 On both sides of the road, on both banks of the river, the houses, the farms, the villages are looted and abandoned — except for a few old people who could not flee and are dying where they stand.
 
-Tongzhou, a considerable city, centre of the porcelain industry, to which 200,000 or 300,000 inhabitants were attributed, now shelters perhaps 10,000. It is, in everyone's estimation, the most tragic sight to be found in China, and in the estimation of certain officers returned from the Sudan or Tonkin, it surpasses the ordinary horrors of colonial wars.
+Tongzhou, a considerable city, center of the porcelain industry, to which 200,000 or 300,000 inhabitants were attributed, now shelters perhaps 10,000. It is, in everyone's estimation, the most tragic sight to be found in China, and in the estimation of certain officers returned from the Sudan or Tonkin, it surpasses the ordinary horrors of colonial wars.
 
 This unhappy city had welcomed the allied troops in a friendly manner; they left it intact on their way to Peking. The detachments that followed, the stragglers, the marauders and latecomers of all nations then massacred and looted it to the point of annihilation. There, without question, women and children were killed — elsewhere too, probably. The Russians burned and sacked immense
 
@@ -74,7 +74,7 @@ There was not to be found in the high command, once it was assumed by General Fr
 
 After Tientsin there was no more fighting; an army of looters can no longer fight. These were Dupont's soldiers between Cordoba and Baylen. There was no resistance along the road; Peking, if defended, would have been impregnable.
 
-The looting of Peking was thorough, and the example came from on high. What I bring here are not accusations, for I have no absolute proof, but facts true in their broad outlines, generally verified by me as to their results, and which characterise the work being accomplished here.
+The looting of Peking was thorough, and the example came from on high. What I bring here are not accusations, for I have no absolute proof, but facts true in their broad outlines, generally verified by me as to their results, and which characterize the work being accomplished here.
 
 The imperial palace was completely emptied; yet a few cups were seen there last week; they will not remain.
 
@@ -82,13 +82,13 @@ Many military and civilian visitors girded themselves with binocular cases or ca
 
 It seems that M. Pichon reconstituted and then some the furnishings destroyed in the French legation while he was safe in the British legation. It is said that Madame Pichon had furniture earmarked for barracks and field hospitals added to the collection.
 
-M. Favier had remained at his post at the Peitang. He had the misfortune, if not of having the palace of Prince Li doused with petroleum and partially set ablaze — as he is accused of doing — at least of buying from looters, in exchange for cheques payable in France, the most precious objects, which he has put up for sale, at rather high prices moreover, for he is a connoisseur. He will be able to explain himself on this matter in Rome, where it is said he is going.
+M. Favier had remained at his post at the Peitang. He had the misfortune, if not of having the palace of Prince Li doused with petroleum and partially set ablaze — as he is accused of doing — at least of buying from looters, in exchange for checks payable in France, the most precious objects, which he has put up for sale, at rather high prices moreover, for he is a connoisseur. He will be able to explain himself on this matter in Rome, where it is said he is going.
 
 The nuns had themselves assigned fatigue parties of orderlies, whom they led to the good spots; they unearthed from beneath the ruins objects of great value — furs, furniture, and the like. For that matter, they do not keep shop with them and generously pass them on to the sick; needless to say, the orderlies did not forget themselves.
 
-There is debate over the number of crates carried off by a very high-ranking officer. Some say two hundred, others two thousand. An officer saw crate Series H, number 47; the number is surely considerable. Duplicate items from the collection were sent to the Ministry of the Navy, the Louvre, and the President of the Republic. This last crate caused much talk along the route, on account of the particular care with which it was surrounded. I do not know whether the recipient gave it the welcome it deserves. Another crate, labelled "porcelain" and more discreetly transported, contained, it is said, gold ingots. I do not wish, I repeat, to formulate accusations here, but to note a state of mind and certain tendencies. A naval surgeon, more clever, dispatches his crates one by one on various convoys. On departure, he will go, like Hippocrates, with regulation trunks only. And then there are strange and murky stories of prize shares: I saw — this is certain — officers protesting loudly against fate because their share was only 1,500 francs.
+There is debate over the number of crates carried off by a very high-ranking officer. Some say two hundred, others two thousand. An officer saw crate Series H, number 47; the number is surely considerable. Duplicate items from the collection were sent to the Ministry of the Navy, the Louvre, and the President of the Republic. This last crate caused much talk along the route, on account of the particular care with which it was surrounded. I do not know whether the recipient gave it the welcome it deserves. Another crate, labeled "porcelain" and more discreetly transported, contained, it is said, gold ingots. I do not wish, I repeat, to formulate accusations here, but to note a state of mind and certain tendencies. A naval surgeon, more clever, dispatches his crates one by one on various convoys. On departure, he will go, like Hippocrates, with regulation trunks only. And then there are strange and murky stories of prize shares: I saw — this is certain — officers protesting loudly against fate because their share was only 1,500 francs.
 
-Ferocity has equalled greed.
+Ferocity has equaled greed.
 
 At the beginning the massacre was general; the Chinese were killed for sport, or because their hands could not be seen. Later, they only fired on those who did not carry the flag of one of the powers.
 
@@ -104,7 +104,7 @@ I heard a naval surgeon say to soldiers boarding junks: "Don't
 
 take any firewood; you'll take the coolies' firewood. There's no point setting up a stove; you'll take the Chinese stove — those people don't need to eat."
 
-Generally speaking the officers are outraged and distressed by the very excess and futility of these devastations. I saw, I repeat, old colonial hands, returned from the Sudan and Madagascar. This is the Voulet-Chanoine mission over ten thousand square kilometres, with a million victims. Energetic officers are trying to restore order; there are deplorable elements — half the marine infantry, all the reservists, who came to loot summer palaces. The brigands of the 16th Marine Infantry are coming down from Peking loaded with booty, which they hawk from door to door. One is driven to dream of courts-martial.
+Generally speaking the officers are outraged and distressed by the very excess and futility of these devastations. I saw, I repeat, old colonial hands, returned from the Sudan and Madagascar. This is the Voulet-Chanoine mission over ten thousand square kilometers, with a million victims. Energetic officers are trying to restore order; there are deplorable elements — half the marine infantry, all the reservists, who came to loot summer palaces. The brigands of the 16th Marine Infantry are coming down from Peking loaded with booty, which they hawk from door to door. One is driven to dream of courts-martial.
 
 The general indignation of all thinking people, the honest leadership of General Voyron, have now more or less put a stop to the looting. But the damage is irreparable.
 
@@ -134,7 +134,7 @@ me so — for the part of the city occupied by French troops. He refused a rathe
 
 But disorder resumes as soon as the soldiers are no longer under the eye of their commanders.
 
-For some, it is a habit that has taken hold. For others, it is the effect of the brigand stories with which their heads were filled, and of the marvellous tales circulating about the riches of the country.
+For some, it is a habit that has taken hold. For others, it is the effect of the brigand stories with which their heads were filled, and of the marvelous tales circulating about the riches of the country.
 
 Our troops are those that loot the least and are least ferocious.
 
@@ -154,15 +154,15 @@ I interviewed an officer who gave me his impressions. I present them in a genera
 
 "In fact, with the exception of a few brigands in the marine infantry (and they have officers who have reflected, who understand things and who keep them in check, for example Captain D**** at T******), our troops are still those that have looted the least. I have met those so elegant German officers who come back down from Peking parading furs that did not cost them much. In fact, a given German lieutenant has six thousand francs in savings; we have none yet."
 
-"General Bailloud brought honour to himself and to us at Paotingfu."
+"General Bailloud brought honor to himself and to us at Paotingfu."
 
-"Militarily speaking, the only serious forces here are the French, German, and Japanese forces. The Americans are a fine band of adventurers, very handsome men and well equipped. The Indians are handsome opera brigands. The Russians are vile. They have done nothing for us, opposed difficulties to everything we asked of them, and have yielded to the Germans everything of value. They have the advantage of being somewhat in their own country and of having the equipment and organisation that the situation requires, etc., etc."
+"Militarily speaking, the only serious forces here are the French, German, and Japanese forces. The Americans are a fine band of adventurers, very handsome men and well equipped. The Indians are handsome opera brigands. The Russians are vile. They have done nothing for us, opposed difficulties to everything we asked of them, and have yielded to the Germans everything of value. They have the advantage of being somewhat in their own country and of having the equipment and organization that the situation requires, etc., etc."
 
 Here I break off my interlocutor. I shall not return, I think, to the subject of looting. You have had the first impression, which was one of grief and outrage; I have since seen that there has been improvement, and that the very excess had struck ordinary minds and brought about a salutary reaction.
 
 Besides, people will talk about all this in France, and there will be those who bell the cat. You have here sincere impressions, as accurate as possible, and stripped of partisanship.
 
-There is much to say about the question of the missionaries. I have gathered a great many unfavourable impressions about them, but I owe it to myself to discuss and verify them.
+There is much to say about the question of the missionaries. I have gathered a great many unfavorable impressions about them, but I owe it to myself to discuss and verify them.
 
 These notes were written in haste and I have not had time to reread them. Correct them if need be; you know that I leave you complete freedom.
 

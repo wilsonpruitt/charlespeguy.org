@@ -53,7 +53,7 @@ For us, the Waldeck ministry was at once the Dreyfus ministry and the foreigner'
 
 In this long series of shady incidents, carefully hidden from the nation, we from now on followed the series of audacities and ruses played out exceptionally multiplied for the salvation, then for the rehabilitation of Dreyfus. Perhaps it would be denied despite the categorical assertions of M. General de Galliffet, if his letter, launched at the decisive hour, of imperturbable significance, did not survive the storm.
 
-There is the conclusion that is to be drawn from M. General de Galliffet's sentence, there is the right that is claimed; there is the right that is founded on a testimony consigned to the annexes of his report, M. Syveton and the witnesses afterward — that of Galliffet, the political party which submits to the direction of the foreigner. (Applause on the left. — Denials in the centre.)
+There is the conclusion that is to be drawn from M. General de Galliffet's sentence, there is the right that is claimed; there is the right that is founded on a testimony consigned to the annexes of his report, M. Syveton and the witnesses afterward — that of Galliffet, the political party which submits to the direction of the foreigner. (Applause on the left. — Denials in the center.)
 
 There is the brand; and to the brand is added the threat:
 
@@ -61,13 +61,13 @@ M. de Galliffet is assuredly armed. His intact treasure of observations, notes, 
 
 M. Syveton, in his turn, took responsibility for these conclusions; he said that the demonstration made against the ministry of the foreigner gave him the right to say that M. Mesureur, who had supported this ministry, was the candidate of the foreigner.
 
-It is in these terms that the inquiry was conducted. And do you know, gentlemen, what judgment the commission passes on these procedures of defamation against our whole party, against the whole Republican party? (Interruptions in the centre. — Applause on the left and on the extreme left.)
+It is in these terms that the inquiry was conducted. And do you know, gentlemen, what judgment the commission passes on these procedures of defamation against our whole party, against the whole Republican party? (Interruptions in the center. — Applause on the left and on the extreme left.)
 
 M. THE COUNT DU PÉRIER DE LARSAN. — You are not the only ones in the Republican party.
 
 M. JAURÈS. — I thank you for protesting and for joining me in hastening to recognize you: I place you outside M. Judet's insults. (Renewed applause on the left and on the extreme left.)
 
-M. JULES-LOUIS BRETON. — And outside the Republican party. (Exclamations in the centre.)
+M. JULES-LOUIS BRETON. — And outside the Republican party. (Exclamations in the center.)
 
 M. JAURÈS. — I exclude no one, I judge no one, I am trying to continue my demonstration. I say that the commission has made, on these procedures of polemic, on these procedures of defamation against a whole party, no serious reservation. It has confined itself to regretting the violence of the posters exchanged, as if it were a matter of one of the banal violences of the electoral period, as if the accusation brought by Frenchmen against a whole party and against the power that governs in the name of that party of systematically submitting to the direction of the foreigner were one of those banal insults that it suffices to efface by a regret. (Very good! very good! on the left and on the extreme left.)
 
@@ -75,7 +75,7 @@ Gentlemen, the question that arises is this: it is a matter of knowing whether t
 
 Well, I say that we must not be the dupes of the perfidious tactic of the enemy. (Very good! very good! on the extreme left and on the left.) He claims to consider the agitation closed for us and to continue it for himself, he has given the amnesty a one-sided interpretation. He demands of us, he claims to forbid us to continue, in the interest of what we have believed and what we believe to be the truth and the right, legitimate investigations; and he, he lets no occasion pass to exploit against us what he wishes to leave still of obscurity in people's minds.
 
-There are the elections: ministry of the foreigner, party of the foreigner; there is the Humbert affair which opens. An attempt is made, through the deposition of M. du Paty de Clam, to attach the Dreyfus affair to it and to drown us all in the mire of the Humbert affair. (Applause on the left and on the extreme left. — Murmurs in the centre and on the right.)
+There are the elections: ministry of the foreigner, party of the foreigner; there is the Humbert affair which opens. An attempt is made, through the deposition of M. du Paty de Clam, to attach the Dreyfus affair to it and to drown us all in the mire of the Humbert affair. (Applause on the left and on the extreme left. — Murmurs in the center and on the right.)
 
 That is how the amnesty is understood, that is how appeasement is practiced.
 
@@ -83,9 +83,9 @@ I say that this perfidious policy gives us the right and creates for us the duty
 
 You have claimed, it has been said in the testimonies inspired in the report, that the presumed intervention of the government, after the Rennes trial, was a sort of episode in a long series of shady operations — and these are the very words of M. Judet, M. Syveton's witness. It was said in the very depositions that this shady action had been exerted first to try to falsify the very verdict of the council.
 
-Gentlemen, I could reply that if something at the Rennes trial could astonish and scandalize, it was the weakness of that government whose alleged violences you denounce. (Exclamations on the right and in the centre.)
+Gentlemen, I could reply that if something at the Rennes trial could astonish and scandalize, it was the weakness of that government whose alleged violences you denounce. (Exclamations on the right and in the center.)
 
-There was this unprecedented fact that the magistrate of the Court of Cassation proclaimed, all Chambers united, that everything — the handwriting, the paper — indicated that the *bordereau* on which Dreyfus was condemned... (Renewed murmurs in the centre and on the right. — Applause on the left and on the extreme left.)
+There was this unprecedented fact that the magistrate of the Court of Cassation proclaimed, all Chambers united, that everything — the handwriting, the paper — indicated that the *bordereau* on which Dreyfus was condemned... (Renewed murmurs in the center and on the right. — Applause on the left and on the extreme left.)
 
 It is astonishing that before men who have so long demanded against us respect for the *res judicata*, I cannot recall the decisions of the Court of Cassation. (Applause on the left.)
 
@@ -145,7 +145,7 @@ Let the Dreyfus affair be reopened! The country will hear no more of it. (Noise.
 
 M. THE PRESIDENT. — I invite you, gentlemen, to listen to the speaker.
 
-In the centre and on the right. — We are listening to him.
+In the center and on the right. — We are listening to him.
 
 M. JAURÈS. — I do not complain of the attention of the Chamber, I thank it for it on the contrary; but I would have the right to complain if there were a systematic attempt to hinder the course of my discussion.
 
@@ -257,7 +257,7 @@ And thus, well assured that he had firmed up the ground under his feet, well ass
 
 The day after the day when M. Paléologue received from Colonel Henry the confidence of the false letter of Wilhelm II, the *Libre Parole* said — the conversation is of 3 November, the article of the *Libre Parole* is of 4 November... (Interruptions and noises on the right.)
 
-You will see, gentlemen, that we have all been very imprudent and very thoughtless not to attach sufficient importance to the articles of your press. People have been content far too much with shrugging their shoulders before the violence and the enormity of certain affirmations; but this campaign is only the prolongation, throughout this country, of the lie and of the forgery organized by Lieutenant-Colonel Henry at the centre of the general staff.
+You will see, gentlemen, that we have all been very imprudent and very thoughtless not to attach sufficient importance to the articles of your press. People have been content far too much with shrugging their shoulders before the violence and the enormity of certain affirmations; but this campaign is only the prolongation, throughout this country, of the lie and of the forgery organized by Lieutenant-Colonel Henry at the center of the general staff.
 
 The *Libre Parole* of the 4th says:
 
@@ -396,7 +396,7 @@ As to the invitation you address to me, monsieur Jaurès, I shall reply with the
 
 You ask me for a precise indication; you ask me to indicate here, at the tribune, under what conditions a revelation or a piece of information that concerns my country may have been given to me. I refuse in the most absolute fashion (Exclamations on the left and on the extreme left), because the debate raised at this moment, and which you wish to reduce to proportions which I do not accept, to the proportions of a sort of party duel or of a group duel, is infinitely more extended.
 
-You forget that what is at stake at this moment is your country, France (Applause on the right and in the centre. — Noise on the left), to which for four years you have done much harm by going to seek arguments in foreign newspapers. (Protests on the extreme left.)
+You forget that what is at stake at this moment is your country, France (Applause on the right and in the center. — Noise on the left), to which for four years you have done much harm by going to seek arguments in foreign newspapers. (Protests on the extreme left.)
 
 In saying this, I am speaking for you no doubt, but above all for those of your auxiliaries...
 
@@ -454,7 +454,7 @@ M. THE PRESIDENT. — No comedy is played here.
 
 M. GODEFROY CAVAIGNAC. — ... and as for the judgment which you claim to make use of here and which General de Pellieux is said to have passed on his superiors, I declare that I took no account of it. (Noise.)
 
-Since the fact is there, I take the responsibility of bringing here, to the men who have been called into question and against whom one directs vaguely I know not what insinuations or accusations of which one does not even dare to take the complete responsibility, the testimony of my entire confidence in their loyalty and their good faith. (Applause on the right and on various benches in the centre.)
+Since the fact is there, I take the responsibility of bringing here, to the men who have been called into question and against whom one directs vaguely I know not what insinuations or accusations of which one does not even dare to take the complete responsibility, the testimony of my entire confidence in their loyalty and their good faith. (Applause on the right and on various benches in the center.)
 
 M. HENRI BRISSON. — Gentlemen, I wish here only to make a statement. I already knew, from the deposition of M. Captain Cuignet before the Court of Cassation, that M. Cavaignac, minister of war, was, as of 14 August — it is the very expression of M. Captain Cuignet — convinced that what has been called the Henry forgery was a forgery. Now, he warned the president of the council of it only on 30 August, and I now learn that on 31 August, the day when Colonel Henry died under your bolts, you wrote this letter of General de Pellieux!
 
@@ -464,15 +464,15 @@ M. HENRI BRISSON. — You knew, on 31 August, that General de Pellieux had writt
 
 Ah! I see clearly the sequence of your acts. Between 14 August, the day when you were convinced of the Henry forgery and when you had brought it to this tribune, between 14 August and 30 August, you went to Le Mans to preside over the general council, says M. Captain Cuignet; but at Le Mans you met and no doubt had occasion to concert on the line to follow with the general commanding the army corps, M. General Mercier. (Vigorous applause on the left and on the extreme left.)
 
-The sequel of this concert would have been to push you to hide decisive documents from the Government of which you were part and whose loyalty rested upon your reputation. (Applause on the left and on the extreme left. — Murmurs in the centre and on the right.)
+The sequel of this concert would have been to push you to hide decisive documents from the Government of which you were part and whose loyalty rested upon your reputation. (Applause on the left and on the extreme left. — Murmurs in the center and on the right.)
 
 That is what you did, monsieur Cavaignac. There it is! (Renewed applause on the left and on the extreme left.)
 
-Well! bless the amnesty, for had it not been voted, you would deserve to be impeached. (Vigorous applause on the left and on the extreme left. — Noise on the right and in the centre.)
+Well! bless the amnesty, for had it not been voted, you would deserve to be impeached. (Vigorous applause on the left and on the extreme left. — Noise on the right and in the center.)
 
 But what need would there be of material chastisement in the presence of the moral chastisement that weighs upon you and reaches you? (Applause on the left and on the extreme left.) That party which covered you with its acclamations a few years ago, when you deposited democratic reform projects — that party, look at it, hear it, listen to it! (Renewed applause on the left and on the extreme left.)
 
-Among those who praised you, I have the right to rank myself. In June, at the tribune, I recalled that, a few days before, you had deposited a proposal of fiscal and social reform, of democratic reform, and I congratulated you on walking in the footsteps of the one whose name and first name you bore, of that Godefroy Cavaignac whose tradition you seemed to follow. For long days, alas! I pass at the cemetery of Montmartre before his statue and I sadly salute that bronze. Well! I ask myself at this hour when the revelation that you have just heard resounds in this tribune, whether that bronze is not going to rise up and, holding between its clenched fingers the pen and the sword that Rude had placed there as if to express that this paladin of the Republic gave to his cause both his soul and his life — I ask myself whether it is not going to rise up before you and cry to you: "You are no longer in the Republic; you are no longer of our lineage!" (Vigorous applause on the left and on the extreme left. — Noise on various benches in the centre and on the right.)
+Among those who praised you, I have the right to rank myself. In June, at the tribune, I recalled that, a few days before, you had deposited a proposal of fiscal and social reform, of democratic reform, and I congratulated you on walking in the footsteps of the one whose name and first name you bore, of that Godefroy Cavaignac whose tradition you seemed to follow. For long days, alas! I pass at the cemetery of Montmartre before his statue and I sadly salute that bronze. Well! I ask myself at this hour when the revelation that you have just heard resounds in this tribune, whether that bronze is not going to rise up and, holding between its clenched fingers the pen and the sword that Rude had placed there as if to express that this paladin of the Republic gave to his cause both his soul and his life — I ask myself whether it is not going to rise up before you and cry to you: "You are no longer in the Republic; you are no longer of our lineage!" (Vigorous applause on the left and on the extreme left. — Noise on various benches in the center and on the right.)
 
 M. GODEFROY CAVAIGNAC. — I have three things to reply to M. Henri Brisson... (Interruptions.)
 
@@ -482,7 +482,7 @@ M. KRAUSS. — Paris answered you yesterday!
 
 M. GODEFROY CAVAIGNAC. — He did not fear to say that on the question of the Henry forgery my conviction was formed on 14 August; that is not true.
 
-M. CHARLES BOS. — It was made before. (Noise in the centre.)
+M. CHARLES BOS. — It was made before. (Noise in the center.)
 
 M. GODEFROY CAVAIGNAC. — My conviction was made on the Henry forgery only on the day when, after having gone voluntarily out of the regular procedures, I had brought before me the man who had committed this act, and when, by the force of my resolution and my will, I obtained from him an avowal that no one other than I could have torn from him.
 
@@ -490,15 +490,15 @@ Ah yes! if I had wished to do what you appear to insinuate without daring to say
 
 M. PAJOT. — That is what you had the intention of doing!
 
-M. GODEFROY CAVAIGNAC. — ... to one, monsieur Henri Brisson, of those judicial proceedings in which you have known how to multiply the guarantees for the accused to such an extent that there remain no further any for the search for truth. (Applause on various benches in the centre and on the right. — Exclamations on the extreme left.)
+M. GODEFROY CAVAIGNAC. — ... to one, monsieur Henri Brisson, of those judicial proceedings in which you have known how to multiply the guarantees for the accused to such an extent that there remain no further any for the search for truth. (Applause on various benches in the center and on the right. — Exclamations on the extreme left.)
 
 M. ARISTIDE BRIAND. — You preferred to send him a razor. (Noise.)
 
-M. GODEFROY CAVAIGNAC. — Perhaps also, monsieur Henri Brisson, to one of those parliamentary inquiries of which one speaks to us today, one of which you have directed and in which you know so well how easily truth escapes those who seek it. (Applause and laughter on the same benches in the centre and on the right.)
+M. GODEFROY CAVAIGNAC. — Perhaps also, monsieur Henri Brisson, to one of those parliamentary inquiries of which one speaks to us today, one of which you have directed and in which you know so well how easily truth escapes those who seek it. (Applause and laughter on the same benches in the center and on the right.)
 
 Well, no! I went voluntarily out of the regular paths; I brought the guilty man before me, and I obtained from him what those voices issued from your ranks have one day called, in fits of frankness, the only atom of proved truth there is in this affair; I tore from him by my resolution and by my will the avowal which you are trying today to exploit against us. (Noise on the extreme left.)
 
-You have again, monsieur Henri Brisson, insinuated or affirmed that I had established a concert here with the commandant of the fourth corps. On that point, it is quite simple: I oppose to you the most clear and most formal denial. (Applause on various benches, in the centre and on the right.)
+You have again, monsieur Henri Brisson, insinuated or affirmed that I had established a concert here with the commandant of the fourth corps. On that point, it is quite simple: I oppose to you the most clear and most formal denial. (Applause on various benches, in the center and on the right.)
 
 As to that other affirmation which you have been singularly imprudent to put forward here, monsieur Henri Brisson, according to which I would have dissimulated from you the document of which M. Jaurès has spoken, I never, for my part, knew of this document; none of the persons with whom I was in relation at the ministry of war ever breathed to me a single word of it.
 
@@ -518,7 +518,7 @@ M. GODEFROY CAVAIGNAC. — I ask in what an appraisal produced, formulated by M.
 
 I repeat that the entire dossier was placed at the disposal of M. Henri Brisson, who recognized it himself at this tribune, in the sitting of 18 December.
 
-M. Henri Brisson ended by mixing into this affair politics and party excommunications. (Ironic exclamations on the same benches.) He pronounced judgments in the name of the universal conscience, as if our conscience, ours, were not worth at least as much as his. (Applause in the centre and on the right. — Noise on the left.)
+M. Henri Brisson ended by mixing into this affair politics and party excommunications. (Ironic exclamations on the same benches.) He pronounced judgments in the name of the universal conscience, as if our conscience, ours, were not worth at least as much as his. (Applause in the center and on the right. — Noise on the left.)
 
 You are not judges; you are political adversaries, and political adversaries whom we shall combat without relaxation.
 
@@ -532,7 +532,7 @@ M. JULES-LOUIS BRETON. — If we were the Convention, you would have been guillo
 
 M. THE PRESIDENT. — Monsieur Breton, I call you to order.
 
-M. GODEFROY CAVAIGNAC. — ... those who founded the Republican party in the face of the parliamentary monarchy of July — I should like that they could be asked whether the regime of today resembles more the one of which they had dreamed or those they fought and overthrew. (Applause in the centre.)
+M. GODEFROY CAVAIGNAC. — ... those who founded the Republican party in the face of the parliamentary monarchy of July — I should like that they could be asked whether the regime of today resembles more the one of which they had dreamed or those they fought and overthrew. (Applause in the center.)
 
 M. THE PRESIDENT. — The floor is given to M. Jaurès.
 
@@ -558,7 +558,7 @@ M. JAURÈS. — There is a fact that it will really be worthwhile to clear up.
 
 It will be a matter of knowing who took the responsibility, in this crisis, of keeping for himself a document which, in our view, could have illuminated the problem with a decisive light. What seems to have escaped — unless they saw it too well — those who kept this document for themselves, is that it is grave, particularly grave, in that General de Pellieux, who had conducted the Esterhazy inquiry which served as the basis for all the later development, in that General de Pellieux, recalling his memories, enlightening them in the light of Henry's avowal, accuses certain of his superiors, not of having been mistaken like himself, but of having systematically and deliberately deceived him... (Various movements.)
 
-When he says: "Duped by men without honor," and when he adds that "he cannot retain his confidence in those of his superiors who made him work on forgeries," it is the direct accusation of moral complicity with Henry that General de Pellieux brings. (Applause on the left and on the extreme left. — Exclamations in the centre and on the right.)
+When he says: "Duped by men without honor," and when he adds that "he cannot retain his confidence in those of his superiors who made him work on forgeries," it is the direct accusation of moral complicity with Henry that General de Pellieux brings. (Applause on the left and on the extreme left. — Exclamations in the center and on the right.)
 
 And note that he says he was "made to work on forgeries," that is, that the inquiry from which light and appeasement were to result for this country was led astray on false documents.
 
@@ -568,13 +568,13 @@ But, gentlemen, let me tell you — and this is closely bound up with the plan I
 
 M. GEORGES GROSJEAN. — General de Pellieux's testimony was not lacking to Dreyfus, since it was collected in the inquiry of the Criminal Chamber.
 
-M. JAURÈS. — I ask the Chamber, being tired today, permission to put off until tomorrow, at the beginning of the sitting, the continuation of this discussion. (Vigorous applause on the extreme left and on various benches on the left. — Exclamations on various benches on the right and in the centre.)
+M. JAURÈS. — I ask the Chamber, being tired today, permission to put off until tomorrow, at the beginning of the sitting, the continuation of this discussion. (Vigorous applause on the extreme left and on various benches on the left. — Exclamations on various benches on the right and in the center.)
 
 M. GABRIEL SYVETON. — I ask for the floor.
 
 M. THE PRESIDENT. — The floor is given to M. Syveton.
 
-M. GABRIEL SYVETON. — If the Chamber wishes to continue tomorrow to occupy itself with the Dreyfus affair, I for my part see no inconvenience in it; but it seems to me that we must not forget the point of departure, which is the election of the second arrondissement of Paris. (Very good! very good! on the right and in the centre. — Interruptions on the extreme left.)
+M. GABRIEL SYVETON. — If the Chamber wishes to continue tomorrow to occupy itself with the Dreyfus affair, I for my part see no inconvenience in it; but it seems to me that we must not forget the point of departure, which is the election of the second arrondissement of Paris. (Very good! very good! on the right and in the center. — Interruptions on the extreme left.)
 
 You might perhaps, gentlemen, by judging the electoral case at once give satisfaction to universal suffrage, which, after all, has sent me here. (Noise on the left.)
 
@@ -598,7 +598,7 @@ It is quite natural that M. Jaurès should request the postponement until tomorr
 
 I am saying nothing here that could wound anyone. I am anxious to clear the responsibility of the commission... (Renewed interruptions on the same benches.)
 
-It is a question of relief: the commission asks that the Chamber decide on the postponement of this discussion until tomorrow, and that it then pronounce on the election in question. (Very good! very good! in the centre and on various benches. — Various movements.)
+It is a question of relief: the commission asks that the Chamber decide on the postponement of this discussion until tomorrow, and that it then pronounce on the election in question. (Very good! very good! in the center and on various benches. — Various movements.)
 
 M. THE PRESIDENT. — I consult the Chamber on the request for the postponement of the continuation of the discussion.
 
@@ -827,7 +827,7 @@ This is the Henry forgery.
 
 ... is today recognized as false. It is established that General de Pellieux was unworthily deceived. He has explained himself with brutal frankness in the letter he addressed yesterday to M. the military governor of Paris. — The letter was addressed to the minister; but, following the hierarchical channel, it reached the general governor of Paris — and by which he requested to be placed on the retired list to avoid being confounded with men without honor.
 
-This text establishes that the existence of the letter, its general sense, and even principal sentences were known by 2 September 1898. (Very good! very good! on the right and on various benches in the centre. — Noise on the left.)
+This text establishes that the existence of the letter, its general sense, and even principal sentences were known by 2 September 1898. (Very good! very good! on the right and on various benches in the center. — Noise on the left.)
 
 M. JAURÈS. — My observation remains entirely intact. I maintain in the most clear fashion that there is an abyss... (Noise on the right.)
 
@@ -901,7 +901,7 @@ M. JAURÈS. — It is therefore understood that M. Lasies's friends will not del
 
 M. MASSABUAU. — He will not be allowed to speak.
 
-M. JAURÈS. — M. Grosjean — and this is the second observation that had escaped me and which I take up in a word, I saw it afterwards in the *Journal officiel* — said to me: but what does it matter that the letter of M. General de Pellieux was not first known in its authentic text? M. General de Pellieux was nevertheless heard by the Court of Cassation, which was able to collect his testimony.
+M. JAURÈS. — M. Grosjean — and this is the second observation that had escaped me and which I take up in a word, I saw it afterward in the *Journal officiel* — said to me: but what does it matter that the letter of M. General de Pellieux was not first known in its authentic text? M. General de Pellieux was nevertheless heard by the Court of Cassation, which was able to collect his testimony.
 
 Gentlemen, in very good faith M. Grosjean has committed a material error which, in a moment, I make it my duty to point out to him. There are in the annexes of the Court of Cassation incidents in which M. General de Pellieux intervenes; but they relate to disciplinary inquiries on Esterhazy prior to the discovery of the Henry forgery. M. General de Pellieux was not heard as a witness before the Court of Cassation; it is probable that he would have been at the request of the defense if the latter had been seized of the authentic text of the letter; — and there is one of the effects of the silence kept by the honorable M. Cavaignac.
 
@@ -1101,7 +1101,7 @@ M. LUCIEN MILLEVOYE. — I ask for the floor.
 
 M. JAURÈS. — You shall have it: for the moment, I have it.
 
-What a triumph, for me, to make you howl by citing your press to you! (Lively protests on the right and in the centre. — Applause on the left.)
+What a triumph, for me, to make you howl by citing your press to you! (Lively protests on the right and in the center. — Applause on the left.)
 
 M. PRACHE. — Who paid yours?
 
@@ -1227,7 +1227,7 @@ It is understood, gentlemen, it is we who fabricated the false annotated *border
 
 But I retain — you may smile and fine wits may mock at it; but this remains, this will have its consequences, this will bear its fruits — I retain that the party of the general staff and of forgery had converted Colonel Stoffel to the idea of the annotated *bordereau*. (Applause on the extreme left and on the left.)
 
-I retain that Colonel Stoffel had made himself the agent of this propaganda; I retain that Colonel Stoffel affirmed the existence of this letter, of this document; and it is easy, after having disavowed, at least half-way, the press which publicly carried the legend and the forgery, it is easy to laugh under one's breath when one brings to this tribune that sort of occult and worldly propaganda; but it is in your habits, it is one of the secrets of your action (Applause on the left and on the extreme left); it is one of the subtle means by which one falsifies the opinion of the salons, which falsifies, little by little, the opinion of a wider world; and as the officers frequent the world where you have these false documents carried about, as the caste from which will issue the judges who shall judge tomorrow the trial also frequents this world... (Exclamations in the centre and on the right.)
+I retain that Colonel Stoffel had made himself the agent of this propaganda; I retain that Colonel Stoffel affirmed the existence of this letter, of this document; and it is easy, after having disavowed, at least half-way, the press which publicly carried the legend and the forgery, it is easy to laugh under one's breath when one brings to this tribune that sort of occult and worldly propaganda; but it is in your habits, it is one of the secrets of your action (Applause on the left and on the extreme left); it is one of the subtle means by which one falsifies the opinion of the salons, which falsifies, little by little, the opinion of a wider world; and as the officers frequent the world where you have these false documents carried about, as the caste from which will issue the judges who shall judge tomorrow the trial also frequents this world... (Exclamations in the center and on the right.)
 
 Oh! I say "tomorrow" referring back to 1898, do not be alarmed before the hour (Applause on the left and on the extreme left); and as you knew well that the officers, who may eventually be called to judge these sorts of trials, meet and undergo, in this world, this sort of propaganda; as you knew that it was thus easy to propagate, from mouth to mouth, the monstrous legend, after having shown the photograph of the false document in a few salons, it was easy to prepare thus the occult action that this false document would play in the military courtrooms. (Vigorous applause on the extreme left and on the left.)
 
@@ -1239,7 +1239,7 @@ M. THE MARQUIS DE DION, ironically. — That is very grave!
 
 M. JAURÈS. — It is not grave, but it is a more serious indication than you imagine. When the occult and obscure effort you made to deceive opinion is caught out, you shrug your shoulders: "It is a trifle!" But it is by this patient, obscure, subtle work of daily lies, by propaganda in all worlds, that you operate little by little and that you falsify judgments. (Applause on the left and on the extreme left.)
 
-This double propaganda — propaganda by the press and worldly propaganda — of which General Mercier was the principal artisan and the centre, lo, on the eve of the opening of the Rennes trial, sets before General Mercier a formidable problem and creates for him a grave responsibility. General Mercier had the right to be preoccupied when the Rennes trial was about to open. A letter of accusation before the High Court had been deposited against him by a minister who himself was perhaps astonished the next day to have risked it, by the honorable M. Charles Dupuy; but the Chamber ruled that the vote on the referral of General Mercier to the High Court should be deferred until the council of war at Rennes had pronounced. So that the council of war at Rennes was going to decide not only on Dreyfus, but on General Mercier, and General Mercier was driven into a corner if he did not want to see opening before him the doors of the High Court. (Applause on the same benches.)
+This double propaganda — propaganda by the press and worldly propaganda — of which General Mercier was the principal artisan and the center, lo, on the eve of the opening of the Rennes trial, sets before General Mercier a formidable problem and creates for him a grave responsibility. General Mercier had the right to be preoccupied when the Rennes trial was about to open. A letter of accusation before the High Court had been deposited against him by a minister who himself was perhaps astonished the next day to have risked it, by the honorable M. Charles Dupuy; but the Chamber ruled that the vote on the referral of General Mercier to the High Court should be deferred until the council of war at Rennes had pronounced. So that the council of war at Rennes was going to decide not only on Dreyfus, but on General Mercier, and General Mercier was driven into a corner if he did not want to see opening before him the doors of the High Court. (Applause on the same benches.)
 
 He asked himself whether he was going to make public use, before the council of war at Rennes, of the photographed document that for months had served to confirm the wavering conviction of his friends; many of those around him who had propagated the legend considered that the hour had come for him to discharge himself, that the hour had come for him to uncover himself. They said to him: You made our conviction by means of the annotated *bordereau* and the photograph that was shown to us by Colonel Stoffel and by others; you must, before the judges at Rennes, produce at last the truth, the whole truth.
 
@@ -1405,7 +1405,7 @@ No, M. de Bréon was not disputing him with his confessor; an attempt was being 
 
 A member on the right. — Are you sure of that, monsieur Jaurès?
 
-M. GEORGES BERTHOULAT. — You have no right to make the great dead speak! (Exclamations on the extreme left. — Applause in the centre and on the right.) I protest! If you had heard, as I did, Colonel de Villebois-Mareuil before his departure for his campaign to the Transvaal, you would know what great ideal of patriotism animated him, an ideal which you are perhaps incapable of understanding. (Renewed applause in the centre and on the right. — Noise on the left.)
+M. GEORGES BERTHOULAT. — You have no right to make the great dead speak! (Exclamations on the extreme left. — Applause in the center and on the right.) I protest! If you had heard, as I did, Colonel de Villebois-Mareuil before his departure for his campaign to the Transvaal, you would know what great ideal of patriotism animated him, an ideal which you are perhaps incapable of understanding. (Renewed applause in the center and on the right. — Noise on the left.)
 
 M. JAURÈS. — I do not wish there to be any misunderstanding, and I do not wish in any way to force the sense of M. Syveton's declarations. I note only, according to him...
 
@@ -1433,11 +1433,11 @@ M. JAURÈS. — Another officer, his cousin — I do not contest it was his righ
 
 M. THE COUNT DE LA ROCHETHULON. — That is not worthy of you, monsieur Jaurès.
 
-M. JAURÈS. — Gentlemen, almost the whole clergy, regular or secular, had taken sides in the affair... (Lively protests in the centre and on the right.)
+M. JAURÈS. — Gentlemen, almost the whole clergy, regular or secular, had taken sides in the affair... (Lively protests in the center and on the right.)
 
 M. AYNARD. — That is not exact! (Yes! yes! on the left.)
 
-M. JAURÈS. — I said: almost the whole clergy; I do not claim that there were not numerous and noble exceptions. But the immense majority of the regular and secular clergy considered that the acquittal of the Jew condemned by authority would be a defeat for the Church itself and for the principle of authority. (Applause on the extreme left and on various benches on the left. — Lively protests on the right and on various benches in the centre.)
+M. JAURÈS. — I said: almost the whole clergy; I do not claim that there were not numerous and noble exceptions. But the immense majority of the regular and secular clergy considered that the acquittal of the Jew condemned by authority would be a defeat for the Church itself and for the principle of authority. (Applause on the extreme left and on various benches on the left. — Lively protests on the right and on various benches in the center.)
 
 M. GAYRAUD. — How can you say that? You know very well that it is false!
 
@@ -1637,7 +1637,7 @@ M. THE COUNT DU PÉRIER DE LARSAN. — We are all of that opinion.
 
 M. THE PRESIDENT. — Of course, everyone shares this sentiment.
 
-M. THE MINISTER OF WAR. — I shall not follow the honorable M. Jaurès in the study he has made of this affair. I hold to the judgment of the last council of war. (Vigorous applause in the centre and on the right.)
+M. THE MINISTER OF WAR. — I shall not follow the honorable M. Jaurès in the study he has made of this affair. I hold to the judgment of the last council of war. (Vigorous applause in the center and on the right.)
 
 M. THE MINISTER OF WAR. — But I consider that the conscience of this country has been singularly disturbed by the appearance of extenuating circumstances in a crime of this nature. (Various movements.)
 
@@ -1753,15 +1753,15 @@ It was on this occasion that, having learned from M. General Zurlinden, governor
 
 M. GUSTAVE ROUANET. — Then it had not appeared in the newspapers?
 
-M. CAMILLE KRANTZ. — It is not in the newspapers that the minister of war is accustomed to seek what concerns officers on whose fate he may have to pronounce. (Applause on the right and in the centre.)
+M. CAMILLE KRANTZ. — It is not in the newspapers that the minister of war is accustomed to seek what concerns officers on whose fate he may have to pronounce. (Applause on the right and in the center.)
 
-I took cognizance of this letter; I had General de Pellieux come to my cabinet and, after having heard him, I absolutely refused to displace him. (Applause in the centre and on the right.)
+I took cognizance of this letter; I had General de Pellieux come to my cabinet and, after having heard him, I absolutely refused to displace him. (Applause in the center and on the right.)
 
-M. JULES-LOUIS BRETON. — That does not prevent the letter from having been spirited away by M. Cavaignac. (Exclamations and noise in the centre and on the right.)
+M. JULES-LOUIS BRETON. — That does not prevent the letter from having been spirited away by M. Cavaignac. (Exclamations and noise in the center and on the right.)
 
 M. THE PRESIDENT. — The floor is given to M. Cavaignac.
 
-M. GODEFROY CAVAIGNAC. — I have first only to renew here the declaration I made yesterday before the Chamber. That declaration was this: I take the responsibility for everything that has been done and I consider that in the presence of a letter like that of General de Pellieux, the minister of war had only one resolution to take, that was to take no account of it. (Ironic exclamations on the extreme left and on the left. — Applause on the right and in the centre.)
+M. GODEFROY CAVAIGNAC. — I have first only to renew here the declaration I made yesterday before the Chamber. That declaration was this: I take the responsibility for everything that has been done and I consider that in the presence of a letter like that of General de Pellieux, the minister of war had only one resolution to take, that was to take no account of it. (Ironic exclamations on the extreme left and on the left. — Applause on the right and in the center.)
 
 This first declaration made, in order that no one may suppose that in the examination of the facts I am seeking to clear myself of responsibility, I come to precise statements on facts which have, moreover in my eyes, I repeat it, no importance. (Ironic laughter on the left.)
 
@@ -1799,7 +1799,7 @@ M. GODEFROY CAVAIGNAC. — I shall speak as suits me, and since I am being inter
 
 M. THE PRESIDENT. — Gentlemen, you cannot prevent M. Cavaignac from explaining himself. He has been called to the tribune, he must have the right to discuss freely. Your dignity is engaged in listening to him in the most complete silence.
 
-M. GODEFROY CAVAIGNAC. — Do you imagine that we shall take in your presence the attitude of accused men? (Yes! yes! on the extreme left. — Applause on the right and on various benches in the centre.) We are in the presence of political adversaries, and if it pleases you to raise here personal incidents... (Noise.)
+M. GODEFROY CAVAIGNAC. — Do you imagine that we shall take in your presence the attitude of accused men? (Yes! yes! on the extreme left. — Applause on the right and on various benches in the center.) We are in the presence of political adversaries, and if it pleases you to raise here personal incidents... (Noise.)
 
 M. THE PRESIDENT. — I shall not tolerate it.
 
@@ -1835,7 +1835,7 @@ M. JULES-LOUIS BRETON. — You have engaged it there all alone.
 
 M. THE PRESIDENT. — Monsieur Breton, I call you to order.
 
-M. GODEFROY CAVAIGNAC. — I tell you: do not worry about how you may escape; my responsibility, I engage it before you. I declare first that I take, as chief, the responsibility for what M. General Zurlinden did, you understand well; and I declare next that if the letter, instead of having come into his hands and having remained there, had come into mine, I would have done exactly what he did, I would have considered that this letter was an unreflective and unimportant act (Applause on the right and on several benches in the centre. — Interruptions and noise on the left), and I would have asked him to withdraw it.
+M. GODEFROY CAVAIGNAC. — I tell you: do not worry about how you may escape; my responsibility, I engage it before you. I declare first that I take, as chief, the responsibility for what M. General Zurlinden did, you understand well; and I declare next that if the letter, instead of having come into his hands and having remained there, had come into mine, I would have done exactly what he did, I would have considered that this letter was an unreflective and unimportant act (Applause on the right and on several benches in the center. — Interruptions and noise on the left), and I would have asked him to withdraw it.
 
 M. VIOLLETTE. — You said the contrary yesterday.
 
@@ -1843,21 +1843,21 @@ M. GODEFROY CAVAIGNAC. — I therefore take clearly today, as I took it yesterda
 
 And now, gentlemen, I reply to M. Jaurès. M. Jaurès has put the nationalist party into question here. He has spoken of those accusations that were brought against the present majority in the course of the electoral operations, which we are supposed to be discussing. I have not to speak here of the form of these attacks. It is not of the form but of the substance that I wish to speak. The nationalist party has been put into question.
 
-Well! yes, we found ourselves during the last electoral campaign facing M. Jaurès, and we told the country that they were being drawn there into an enterprise of national disorganization. (Interruptions on the left. — Applause on the right and on various benches in the centre.)
+Well! yes, we found ourselves during the last electoral campaign facing M. Jaurès, and we told the country that they were being drawn there into an enterprise of national disorganization. (Interruptions on the left. — Applause on the right and on various benches in the center.)
 
 M. Jaurès and the majority replied to us at that moment that the question was not there; that the debate between us was purely political, that it was solely a matter of the defense of the Republic and of democratic progress.
 
-Well! I say that today by engaging, by imposing upon the Chamber the debate that he has brought here, M. Jaurès has taken upon himself to prove that we were right. He has thus manifested, by the very futility of the arguments that have been brought to this tribune (Applause on the right and on various benches in the centre), that this is a political enterprise. It will not be claimed that it was from love of truth that the allegations we have heard, and what concerns particularly the letter of General de Pellieux, were brought here. We find ourselves in the presence of a clearly characterized political enterprise! You are not here the servants of truth, you are simply the slaves of your passions and of your political rancors. (Renewed applause on the same benches.)
+Well! I say that today by engaging, by imposing upon the Chamber the debate that he has brought here, M. Jaurès has taken upon himself to prove that we were right. He has thus manifested, by the very futility of the arguments that have been brought to this tribune (Applause on the right and on various benches in the center), that this is a political enterprise. It will not be claimed that it was from love of truth that the allegations we have heard, and what concerns particularly the letter of General de Pellieux, were brought here. We find ourselves in the presence of a clearly characterized political enterprise! You are not here the servants of truth, you are simply the slaves of your passions and of your political rancors. (Renewed applause on the same benches.)
 
 M. OCTAVE VIGNE. — You will not succeed in deceiving the country.
 
-M. GODEFROY CAVAIGNAC. — That is the importance of today's sitting; M. Jaurès has imposed on the majority a new enterprise which proves right everything we said in the course of the electoral campaign; (Applause on the right) he has just dragged the Chamber into this enterprise which seemed to absorb its attention, into this enterprise in which it has transformed the old anti-clerical policy of the Republican party, which was a policy of religious neutrality, in which it has transformed it into an enterprise in which it places the power of the State at the service of another religious doctrine. (Applause on various benches in the centre and on the right.) M. Jaurès has succeeded in imposing upon the majority, which did not want it, the continuation of what we have called and what we still call a work of disorganization and national denial. (Applause on the same benches.)
+M. GODEFROY CAVAIGNAC. — That is the importance of today's sitting; M. Jaurès has imposed on the majority a new enterprise which proves right everything we said in the course of the electoral campaign; (Applause on the right) he has just dragged the Chamber into this enterprise which seemed to absorb its attention, into this enterprise in which it has transformed the old anti-clerical policy of the Republican party, which was a policy of religious neutrality, in which it has transformed it into an enterprise in which it places the power of the State at the service of another religious doctrine. (Applause on various benches in the center and on the right.) M. Jaurès has succeeded in imposing upon the majority, which did not want it, the continuation of what we have called and what we still call a work of disorganization and national denial. (Applause on the same benches.)
 
 If there could be doubt on the very nature and character of this enterprise, ah! I would easily find proof of it in the successive declarations of M. Jaurès; he himself avowed one day before his party that what he presented elsewhere as a campaign of justice and truth was at bottom only an enterprise against the military organization itself.
 
 M. JULES-LOUIS BRETON. — That is not clear. (Exclamations on the right.)
 
-M. GODEFROY CAVAIGNAC. — Then he pronounced here even, at this tribune, in the month of June last, words of national denial (Applause on various benches in the centre and on the right), when he said that we should proclaim to the face of the country the bankruptcy of — that France no longer had anything in the bottom of her conscience that prevented her from demanding the simultaneous disarmament of peoples. (Applause on the same benches.)
+M. GODEFROY CAVAIGNAC. — Then he pronounced here even, at this tribune, in the month of June last, words of national denial (Applause on various benches in the center and on the right), when he said that we should proclaim to the face of the country the bankruptcy of — that France no longer had anything in the bottom of her conscience that prevented her from demanding the simultaneous disarmament of peoples. (Applause on the same benches.)
 
 What is aimed at is not this or that personality, but the military institution itself. This avowal escaped M. Jaurès in the surprise of his debate the other day with M. Ribot; he pronounced here words that I wish to cite textually; he said...
 
@@ -1879,7 +1879,7 @@ M. THE PRESIDENT. — It belongs to the president...
 
 M. JAURÈS. — I ask for the floor... (Very good! very good! on the extreme left.)
 
-Let me say that I have not been, that I am not, and that I will not be the dupe of M. Cavaignac's gross diversion. This premeditated and personal provocation, which nothing in my words had justified (Applause on the left. — Exclamations on the right), and which is simply the desperate convulsion of a man at bay, deserves only my disdain. (Vigorous applause on the extreme left and on various benches on the left. — Murmurs on the right and on various benches in the centre.)
+Let me say that I have not been, that I am not, and that I will not be the dupe of M. Cavaignac's gross diversion. This premeditated and personal provocation, which nothing in my words had justified (Applause on the left. — Exclamations on the right), and which is simply the desperate convulsion of a man at bay, deserves only my disdain. (Vigorous applause on the extreme left and on various benches on the left. — Murmurs on the right and on various benches in the center.)
 
 M. THE PRESIDENT. — After M. Jaurès's reply, I believe that the rules no longer have to intervene. (Marks of assent.)
 
@@ -1891,7 +1891,7 @@ On the right. — It is M. Jaurès who is dictator.
 
 M. THE PRESIDENT. — I still occupy the chair, gentlemen, and I myself have given the floor to M. Cavaignac.
 
-M. GODEFROY CAVAIGNAC. — I return to my discussion and I have only one more word to add. I say that it is clear, today more than ever, that we are in the presence of an enterprise of national disorganization. (Applause on various benches in the centre and on the right. — Lively protests on the left.)
+M. GODEFROY CAVAIGNAC. — I return to my discussion and I have only one more word to add. I say that it is clear, today more than ever, that we are in the presence of an enterprise of national disorganization. (Applause on various benches in the center and on the right. — Lively protests on the left.)
 
 And when you claim that it is not the military institution itself that you attack, and that you do not try, after having succeeded in undermining the national thought, to break in France's hands the instrument which is the guarantee of her greatness and of her security, I reply to you by the very words you have pronounced at this tribune. (Noise on the left. — Applause on the right.)
 
@@ -1901,11 +1901,11 @@ And when the country as a whole, when the honest men who are in the purple of th
 
 (Applause on the extreme left and on various benches on the left.)
 
-Applaud, gentlemen, I take it as argument. Thus it is well established by your own avowal and by the applause that M. Jaurès's sentence has just received, it is well understood that it is not this or that person you aim at here, and if there are any whom you aim at more particularly because they have had the honor, in difficult circumstances, to be the defenders of the ideas you attack — of that too we are proud. Know it well, opposite you, opposite those whom you avow today, you are going to find yourselves armed with an unshakable resolve. (Applause on various benches on the right and in the centre.)
+Applaud, gentlemen, I take it as argument. Thus it is well established by your own avowal and by the applause that M. Jaurès's sentence has just received, it is well understood that it is not this or that person you aim at here, and if there are any whom you aim at more particularly because they have had the honor, in difficult circumstances, to be the defenders of the ideas you attack — of that too we are proud. Know it well, opposite you, opposite those whom you avow today, you are going to find yourselves armed with an unshakable resolve. (Applause on various benches on the right and in the center.)
 
 It is possible that we may be only a minority. (Yes! yes! on the extreme left.)
 
-It is possible, I say, that we may be only a minority, but we are a resolute minority and a strong minority... (Ironic exclamations on the left and on the extreme left. — Applause on various benches on the right and in the centre.)... strong with what was formerly the greatness and honor of the Republican party and of the Socialist party itself...
+It is possible, I say, that we may be only a minority, but we are a resolute minority and a strong minority... (Ironic exclamations on the left and on the extreme left. — Applause on various benches on the right and in the center.)... strong with what was formerly the greatness and honor of the Republican party and of the Socialist party itself...
 
 M. JULES-LOUIS BRETON (Cher). — You dare to claim that your party is a Republican party!
 
@@ -1919,7 +1919,7 @@ M. PAUL CONSTANS (Allier). — The speaker has no right, monsieur Cavaignac, to 
 
 M. THE PRESIDENT. — I call you to order.
 
-M. GODEFROY CAVAIGNAC. — ... strong with an indestructible faith in the power and in the future of the ideas we represent. (Applause on various benches in the centre and on the extreme left. — Murmurs on the extreme left and on the left.)
+M. GODEFROY CAVAIGNAC. — ... strong with an indestructible faith in the power and in the future of the ideas we represent. (Applause on various benches in the center and on the extreme left. — Murmurs on the extreme left and on the left.)
 
 M. HENRI BRISSON. — I ask for the floor on a personal matter. (Vigorous applause on the left and on the extreme left.)
 
@@ -1945,7 +1945,7 @@ M. THE PRESIDENT. — You have no right to protest thus, gentlemen. The speaker 
 
 M. GODEFROY CAVAIGNAC. — It remains established that it was not following a conversation that did not take place that M. General de Pellieux withdrew his letter.
 
-It remains established that, contrary to what you yourself affirmed, the letter of General de Pellieux was never at the ministry of war. (Applause on the right and in the centre. — Exclamations on the left and on the extreme left.)
+It remains established that, contrary to what you yourself affirmed, the letter of General de Pellieux was never at the ministry of war. (Applause on the right and in the center. — Exclamations on the left and on the extreme left.)
 
 M. GENERAL ANDRÉ, Minister of War. — I ask for the floor. (Applause on the left and on the extreme left.)
 
@@ -1969,7 +1969,7 @@ M. FRANÇOIS FOURNIER. — You said it!
 
 M. GUSTAVE ROUANET. — In the *Journal officiel*.
 
-M. MAUJAN. — You corrected yourself afterwards!
+M. MAUJAN. — You corrected yourself afterward!
 
 M. GODEFROY CAVAIGNAC. — I did not at all (Noise on the extreme left), at least, in order that there might be no equivocation, interrupted M. Jaurès after he had resumed speaking — and each one remembers it. To make quite precise what was the sense of my declarations, I said: "I have taken and I take, I repeat it, the responsibility of everything that may have been done in regard to the letter of General de Pellieux." (Exclamations on the extreme left.)
 But, gentlemen, there is the *Journal officiel*.
@@ -1990,7 +1990,7 @@ M. GODEFROY CAVAIGNAC. — I shall ask you what is your singular conception of l
 
 On the extreme left. — You have no right to say that!
 
-M. GODEFROY CAVAIGNAC. — If you claim to take a part of a man's thought without taking the rest... (Applause at the centre and on various benches)
+M. GODEFROY CAVAIGNAC. — If you claim to take a part of a man's thought without taking the rest... (Applause at the center and on various benches)
 
 M. GUSTAVE ROUANET. — You are making two contradictory passages.
 
@@ -2006,7 +2006,7 @@ M. GODEFROY CAVAIGNAC. — That is a bit much!
 
 M. MAURICE VIOLLETTE. — You said almost textually that you had received it and that you had taken no account of it, and that is why I answered you in an interruption.
 
-M. GODEFROY CAVAIGNAC. — You will labour in vain to introduce into this debate the disloyalty of your interruptions. (Exclamations on the extreme left)
+M. GODEFROY CAVAIGNAC. — You will labor in vain to introduce into this debate the disloyalty of your interruptions. (Exclamations on the extreme left)
 
 M. MAURICE VIOLLETTE. — It is you who...
 
@@ -2016,7 +2016,7 @@ M. GODEFROY CAVAIGNAC. — I therefore repeat here what was yesterday the meanin
 
 Monsieur le député...
 
-M. CHARLES BOS. — Is the signature legalised? (Exclamations at the centre)
+M. CHARLES BOS. — Is the signature legalized? (Exclamations at the center)
 
 On the extreme left. — What is the date of this letter?
 
@@ -2032,29 +2032,29 @@ Immediately after the discovery of the Henry forgery, general Borius, then comma
 
 (Ah! ah! on the extreme left)
 
-I immediately summoned general de Pellieux. He was very moved, excited, very irritated at the idea that he might be accused of having too lightly endorsed a false piece in the Zola trial; painfully preoccupied above all by the thought that his children might one day reproach him for not having sufficiently defended the honour of their name.
+I immediately summoned general de Pellieux. He was very moved, excited, very irritated at the idea that he might be accused of having too lightly endorsed a false piece in the Zola trial; painfully preoccupied above all by the thought that his children might one day reproach him for not having sufficiently defended the honor of their name.
 
 (Vigorous applause on a great number of benches)
 
 I tried to calm him, to ask him for explanations on the accusations he was formulating; but I could obtain nothing of the sort from him; and I remained convinced that there was nothing in it today, — that general de Pellieux had on that day yielded to a first impulse of anger and revolt that were quite understandable; and that he had first thought, in the indignation provoked by this state of mind in this former officer, that it mattered to try to keep him in the army.
 
-At the centre. — There is the truth!
+At the center. — There is the truth!
 
 M. GODEFROY CAVAIGNAC. —
 
 ... I concluded by telling him that I wished to give him time for reflection before transmitting his request; that I would keep his letter for two or three days; that I would then send it back to him by general Borius, so that he might act with a clear head...
 
-M. RIBOT. — This letter is very honourable for general Zurlinden. (Applause)
+M. RIBOT. — This letter is very honorable for general Zurlinden. (Applause)
 
 M. GODEFROY CAVAIGNAC. — Perfectly.
 
 M. MAURICE DUTREIL. — That is how a chief mindful of his duties ought to act. (Hear, hear! hear, hear!)
 
-M. JULES-LOUIS BRETON. — Do you find that this letter is honourable for M. Cavaignac? (Noise at the centre)
+M. JULES-LOUIS BRETON. — Do you find that this letter is honorable for M. Cavaignac? (Noise at the center)
 
 M. PAUL GUEYSSE. — Then, monsieur Cavaignac, what M. the minister of war read from general Zurlinden would, in your view, be a forgery?
 
-M. GODEFROY CAVAIGNAC. — As M. Ribot has just said, it is a very honourable letter for general Zurlinden, and I consider that I honour myself in covering what he did with my responsibility, by declaring, as I have done repeatedly, that in his place and had I been seized of the letter, I should have acted as he did. (Interruptions on the extreme left. — Applause at the centre and on various benches)
+M. GODEFROY CAVAIGNAC. — As M. Ribot has just said, it is a very honorable letter for general Zurlinden, and I consider that I honor myself in covering what he did with my responsibility, by declaring, as I have done repeatedly, that in his place and had I been seized of the letter, I should have acted as he did. (Interruptions on the extreme left. — Applause at the center and on various benches)
 
 M. ARISTIDE BRIAND. — It is you who need to be covered! (Noise)
 
@@ -2103,11 +2103,11 @@ M. GODEFROY CAVAIGNAC. — I finish the letter.
 
 It is for another affair also concerning general de Pellieux that I was able, with my former minister, perhaps M. Krantz, to summon this general officer to his office.
 
-I authorise you to make of this letter at the tribune of the Chamber whatever use will seem to you suitable.
+I authorize you to make of this letter at the tribune of the Chamber whatever use will seem to you suitable.
 
 I ask you in truth, gentlemen, what you are looking for. You are looking, when men bring you, concerning events that took place five years ago, recollections that are not of absolute precision, you are looking to know how things took place. What interest has that, since I declare to you that if M. general de Pellieux had come to find me, I should have done precisely what you think you can reproach me for having done? (Applause on the right and on various benches) What then is the interest of this debate? What are you trying to do? You are trying here to create equivocations. (Interruptions on the left)
 
-What interest has it that things took place in one way or another, that M. general Zurlinden himself did what he honours himself in having done, or that I myself had done what I should honour myself in having done — what importance has it for the political aim you are pursuing? (Applause on the right and on various benches. — Noise on the left)
+What interest has it that things took place in one way or another, that M. general Zurlinden himself did what he honors himself in having done, or that I myself had done what I should honor myself in having done — what importance has it for the political aim you are pursuing? (Applause on the right and on various benches. — Noise on the left)
 
 M. GUSTAVE ROUANET. — The question is to know if you betrayed your president of the council.
 
@@ -2129,7 +2129,7 @@ M. GUSTAVE ROUANET. — One ought not to have accepted the testimony of M. Judet
 
 M. SAVARY DE BEAUREGARD. — You will not throw us off the scent.
 
-M. LASIES. — Gentlemen, in a recent debate, when there was a sensational incident concerning the honourable M. Ribot and the honourable M. Jaurès, I said to M. Jaurès: "You wish to take the responsibility of awakening the Dreyfus affair; I leave it to you." M. Jaurès from his place answered me: "I accept it."
+M. LASIES. — Gentlemen, in a recent debate, when there was a sensational incident concerning the honorable M. Ribot and the honorable M. Jaurès, I said to M. Jaurès: "You wish to take the responsibility of awakening the Dreyfus affair; I leave it to you." M. Jaurès from his place answered me: "I accept it."
 
 He has shown today that he accepted in fact the whole responsibility; he took up the affair again from its origins. I thought that at least the minister of war would have the intention closed, that the council of war had rendered its verdict and that there was no longer any need to discuss it.
 
@@ -2139,7 +2139,7 @@ M. LASIES. — Now, to our great astonishment, we have seen M. the minister of w
 
 On the left. — Do his duty.
 
-M. LASIES. — ... and declare that he was going to make himself the auxiliary, I will not say the accomplice, of those who wish to renew the agitation of the Dreyfus affair. (Applause on the right and at the centre. — Noise on the left and on the extreme left)
+M. LASIES. — ... and declare that he was going to make himself the auxiliary, I will not say the accomplice, of those who wish to renew the agitation of the Dreyfus affair. (Applause on the right and at the center. — Noise on the left and on the extreme left)
 
 M. HENRI MICHEL (Bouches-du-Rhône). — Of those who wish light and truth.
 
@@ -2191,7 +2191,7 @@ Yes! You take the formulas of those who applaud you and support you. Light and t
 
 Light! Truth! You dare come and say that you are going to march with those who demand them! Well then, I, I wish to defend myself against the accusations carried against me, my party, by M. Jaurès. M. Jaurès has said, and he wishes to make this doubt hover over the whole country, that we were the party of the forgers.
 
-Yes, I remember that the honourable M. Breton, at the time of the discussion on the amnesty, mounted this tribune to tell us that we were the party of the forgers. I mounted the tribune after him and I said what I tell you again today! We have had enough of your declarations. The forgers are with you. (Applause on the right)
+Yes, I remember that the honorable M. Breton, at the time of the discussion on the amnesty, mounted this tribune to tell us that we were the party of the forgers. I mounted the tribune after him and I said what I tell you again today! We have had enough of your declarations. The forgers are with you. (Applause on the right)
 
 M. JULES-LOUIS BRETON. — You said it, but it had to be demonstrated.
 
@@ -2209,7 +2209,7 @@ So M. Michel tells us that it is you others who denounce forgeries; and in a dis
 
 M. VAZEILLE. — Of what forgery do you speak?
 
-M. LASIES. — M. Jaurès, in order to bolster his discussion, went to fetch all the nationalist newspapers that conducted the campaign; he went to fetch a word spoken by our honourable colleague M. Millevoye, in a public meeting at Suresnes.
+M. LASIES. — M. Jaurès, in order to bolster his discussion, went to fetch all the nationalist newspapers that conducted the campaign; he went to fetch a word spoken by our honorable colleague M. Millevoye, in a public meeting at Suresnes.
 
 Well, I say to M. Jaurès:
 
@@ -2221,7 +2221,7 @@ M. LASIES. — Certainly, we should never have spoken of this affair which we th
 
 It would be very convenient for you, if we were silent, to say in your newspapers and in public meetings that we are the party of the forgers and of the staff. But I do not wish the country to remain under this impression, to believe for a single instant that you wish for light and truth. You speak of it too much to wish for it.
 
-The light, you do not wish for it, no, you do not wish for it and you dread it, I shall prove it to you. And your minister who places himself at your devotion to accomplish this sad task does not wish for it any more. (Applause on the right and on various benches at the centre) For, if you had wished for it, you could have made the light.
+The light, you do not wish for it, no, you do not wish for it and you dread it, I shall prove it to you. And your minister who places himself at your devotion to accomplish this sad task does not wish for it any more. (Applause on the right and on various benches at the center) For, if you had wished for it, you could have made the light.
 
 There was a moment when, at this tribune, another forgery was denounced. By whom was it denounced? Was it by the first comer? No. Who had discovered the Henry forgery? It was commandant Cuignet.
 
@@ -2229,7 +2229,7 @@ M. FERNAND ENGERAND. — A valiant soldier and a great honest man! (Hear, hear! 
 
 M. LASIES. — When commandant Cuignet discovered that forgery, you bowed before this officer of the staff who, as you said, was by chance an honest man. He had discovered the Henry forgery, and as soon as he had discovered it, he had not hesitated to show it to his minister.
 
-But this man discovered another forgery, and when he came to tell you: A forgery has been committed by the defenders of Dreyfus, you put a gag on his mouth and you cast him into the oubliettes at Mont-Valérien. (Applause at the centre and on the right)
+But this man discovered another forgery, and when he came to tell you: A forgery has been committed by the defenders of Dreyfus, you put a gag on his mouth and you cast him into the oubliettes at Mont-Valérien. (Applause at the center and on the right)
 
 M. FERNAND ENGERAND. — It is the exact truth!
 
@@ -2239,7 +2239,7 @@ M. Jaurès came to read us a document which he declared unpublished and which wa
 
 I, I come to read another document which has dragged through no editorial office, which was my secret all to myself and of which I have hitherto not wished to speak. It is you who have obliged me to do so. Yes, to defend myself, I wish to attack you. I have had enough! (Applause on the right)
 
-This document, this minister must hear it, this minister who said at the tribune, to flatter you, that he wished to favour the discovery of light, (Applause on the same benches) this minister who thinks far more of his role as politician than of his duty as a soldier. (Further applause on the same benches. — Vigorous protests on the left)
+This document, this minister must hear it, this minister who said at the tribune, to flatter you, that he wished to favor the discovery of light, (Applause on the same benches) this minister who thinks far more of his role as politician than of his duty as a soldier. (Further applause on the same benches. — Vigorous protests on the left)
 
 M. LE PRÉSIDENT. — Monsieur Lasies, I invite you to watch your words.
 
@@ -2257,7 +2257,7 @@ What did this minister of war do? As I said, he cast this officer into the oubli
 
 But it happened that through the bars of the prison a particle of truth was able to reach me. I did not wish to publish it then; but now you oblige me; you shall bear the responsibility for it. (Applause on the right)
 
-This letter, I have no need to ask its author for permission to publish it because he would have said to me: "From the moment that it can serve a patriotic cause, publish it and do not worry about me." (Applause on the right) This officer has already broken his career for the defence of the national cause; if you break it once more, little does it matter to him! (Applause on the right and on various benches)
+This letter, I have no need to ask its author for permission to publish it because he would have said to me: "From the moment that it can serve a patriotic cause, publish it and do not worry about me." (Applause on the right) This officer has already broken his career for the defense of the national cause; if you break it once more, little does it matter to him! (Applause on the right and on various benches)
 
 The Panizzardi forgery denounced at the tribune, M. Jaurès could well have reread the explanations that M. Delcassé gave that day, to the question I put to him; that ought to have interested him more than the account of the public meeting where M. Millevoye spoke at Suresnes or the letter of general de Pellieux. He ought to have consulted the records of our debates; he would have seen there that there are points on which the light had to be thrown; and perhaps then M. Jaurès, an independent man, would have been with us to ask us to make it.
 
@@ -2275,7 +2275,7 @@ I read in the press this morning that efforts are being made with a view to maki
 
 In reply to this insinuation, will you simply make known the following:
 
-The Panizzardi dispatch contains the formal avowal of the guilt of Dreyfus and of the complicity of the Italian military attaché. When I signalled the existence of the dispatch, and I was the first and the only one to make known its text, a true panic in the camp of Dreyfus's defenders. They attached themselves abroad to obtain arguments; and the assistance of foreign countries was paid for by an act of treason committed by Frenchmen against France.
+The Panizzardi dispatch contains the formal avowal of the guilt of Dreyfus and of the complicity of the Italian military attaché. When I signaled the existence of the dispatch, and I was the first and the only one to make known its text, a true panic in the camp of Dreyfus's defenders. They attached themselves abroad to obtain arguments; and the assistance of foreign countries was paid for by an act of treason committed by Frenchmen against France.
 
 (Various movements)
 
@@ -2291,7 +2291,7 @@ M. LASIES. — Listen to the rest of this letter:
 
 I denounced all these crimes with supporting proofs to the government of M. Dupuy; the Government did nothing about it. I then wished to denounce these facts to the court of cassation, all chambers united: I was prevented from speaking; I shall prove it by witnesses.
 
-I was placed on inactive status, not for the article in the *Petit Journal*, but because I wished, in spite of everything, to make the truth known. M. Krantz, the minister who proposed, outside his initiative and after the fact, my placement on inactive status, will recognise the exactness of what I advance, I shall furnish witnesses. At Rennes, I was prevented from speaking and now they are beginning again to act upon me; attempts at rapprochement were tried by M. Paléologue. I shall furnish witnesses. I shall say why I could not speak at Rennes and why I wish to speak now. Let it not be said that there is nothing in the affair; there is the crime of forgery, the crime of forfeiture, the crime of treason, without counting the rest.
+I was placed on inactive status, not for the article in the *Petit Journal*, but because I wished, in spite of everything, to make the truth known. M. Krantz, the minister who proposed, outside his initiative and after the fact, my placement on inactive status, will recognize the exactness of what I advance, I shall furnish witnesses. At Rennes, I was prevented from speaking and now they are beginning again to act upon me; attempts at rapprochement were tried by M. Paléologue. I shall furnish witnesses. I shall say why I could not speak at Rennes and why I wish to speak now. Let it not be said that there is nothing in the affair; there is the crime of forgery, the crime of forfeiture, the crime of treason, without counting the rest.
 
 Ah! if there is nothing in the Cuignet affair, why not confound me? It would be so easy! They throw me in prison, they treat me, by order of the Government, in a humiliating fashion; the regime reserved for officers punished with fortress arrest for debts has been applied. It required my protests to make this regime cease.
 
@@ -2303,19 +2303,19 @@ Signed: CUIGNET
 
 M. FERNAND ENGERAND. — There is the language of a Frenchman: the country will hear it! Will the minister of war, this time, let commandant Cuignet speak?
 
-M. FRANCIS DE PRESSENSÉ. — M. Lasies has just read us a letter of commandant Cuignet, dated December 1902, if I am not mistaken, and so I put this question: Is it true that commandant Cuignet, jointly with general Chamoin, before the court of cassation, all chambers united, signed a procès-verbal by which he declared he recognised the absolute authenticity of the Panizzardi dispatch and withdrew all the articulations he had uttered against it. (Applause on the extreme left and on the left)
+M. FRANCIS DE PRESSENSÉ. — M. Lasies has just read us a letter of commandant Cuignet, dated December 1902, if I am not mistaken, and so I put this question: Is it true that commandant Cuignet, jointly with general Chamoin, before the court of cassation, all chambers united, signed a procès-verbal by which he declared he recognized the absolute authenticity of the Panizzardi dispatch and withdrew all the articulations he had uttered against it. (Applause on the extreme left and on the left)
 
 M. LASIES. — Gentlemen, one cannot applaud me. M. de Pressensé, with a good faith to which I pay homage, has just committed a very great imprudence. Yes, monsieur de Pressensé, there was in fact a procès-verbal signed by commandant Cuignet and general Chamoin; and M. Delcassé read this procès-verbal at the tribune, when I asked to interpellate on the Panizzardi affair; but this procès-verbal is false; I asked again for the floor and I said to M. Delcassé: Why do you read truncated pieces, you, minister of foreign affairs? Ah! you come to tell us that there is a procès-verbal signed Chamoin and Cuignet...
 
-M. FRANCIS DE PRESSENSÉ. — Which recognises the authenticity of the piece.
+M. FRANCIS DE PRESSENSÉ. — Which recognizes the authenticity of the piece.
 
-M. LASIES. — ... recognising that the figures of the so-called tracing correspond to the text given by the foreign affairs. Yes! there is a procès-verbal; but beside it, bearing the following number, there is another procès-verbal signed by the same signatories, commandant Cuignet and general Chamoin, and which M. Paléologue refused to sign, another procès-verbal in which general Chamoin and commandant Cuignet declare that, in the piece that was communicated to them, the writing of the address in clear and of the signature is not that of M. Panizzardi, that it is a forgery. (Applause on the right and on several benches at the centre)
+M. LASIES. — ... recognizing that the figures of the so-called tracing correspond to the text given by the foreign affairs. Yes! there is a procès-verbal; but beside it, bearing the following number, there is another procès-verbal signed by the same signatories, commandant Cuignet and general Chamoin, and which M. Paléologue refused to sign, another procès-verbal in which general Chamoin and commandant Cuignet declare that, in the piece that was communicated to them, the writing of the address in clear and of the signature is not that of M. Panizzardi, that it is a forgery. (Applause on the right and on several benches at the center)
 
 M. FRANCIS DE PRESSENSÉ. — So, monsieur Lasies, commandant Cuignet and general Chamoin, after having signed a procès-verbal proclaiming the authenticity of the Panizzardi dispatch...
 
 M. FIRMIN FAURE. — The exactness of the version, that...
 
-M. FRANCIS DE PRESSENSÉ. — ... would then have made reservations bearing on the writing. But how shall I be made to believe, when it is a question of a ciphered dispatch, that these dispatches are not written by the hand of the sender, but by that of the cipherer, and that all the difficulty bore on the interpretation of those figures, that they were able to recognise what makes the writing of Panizzardi recognisable? (Vigorous applause and laughter on the extreme left and on the left)
+M. FRANCIS DE PRESSENSÉ. — ... would then have made reservations bearing on the writing. But how shall I be made to believe, when it is a question of a ciphered dispatch, that these dispatches are not written by the hand of the sender, but by that of the cipherer, and that all the difficulty bore on the interpretation of those figures, that they were able to recognize what makes the writing of Panizzardi recognizable? (Vigorous applause and laughter on the extreme left and on the left)
 
 M. JULES-LOUIS BRETON. — You are wrong to speak of the Dreyfus affair, monsieur Lasies, you do not know the first word of it.
 
@@ -2367,7 +2367,7 @@ The undersigned, general Chamoin and commandant Cuignet, have operated the decip
 
 This tracing was remitted to the court by the administration of posts and telegraphs. It is signed: Panizzardi.
 
-The examination of the writing, both of the signature, has permitted to recognise that the said writing is not by the hand of Panizzardi.
+The examination of the writing, both of the signature, has permitted to recognize that the said writing is not by the hand of Panizzardi.
 
 The undersigned have made this finding known to M. Paléologue.
 
@@ -2375,9 +2375,9 @@ Signed: General CHAMOIN.
 
 Commandant CUIGNET.
 
-No! we do not wish to be treated as the party of the forgers. When a crime has been committed among ours, it was immediately denounced and punished. It was denounced by this officer whom you afterwards struck down, by commandant Cuignet. He was an honest man when he discovered the Panizzardi forgery.
+No! we do not wish to be treated as the party of the forgers. When a crime has been committed among ours, it was immediately denounced and punished. It was denounced by this officer whom you afterward struck down, by commandant Cuignet. He was an honest man when he discovered the Panizzardi forgery.
 
-Yes, at that moment, he was an upright and clear-sighted mind, when he denounced a forgery that could favour your schemes and your projects.
+Yes, at that moment, he was an upright and clear-sighted mind, when he denounced a forgery that could favor your schemes and your projects.
 
 But, I ask you, all of you, what would you have said to M. Cavaignac if, when commandant Cuignet discovered the Henry forgery, he had acted toward him as general André acted when commandant Cuignet discovered the Panizzardi forgery? (Repeated applause on the right)
 
@@ -2403,7 +2403,7 @@ There is what you said to commandant Cuignet! (Applause on the right)
 
 M. FERNAND ENGERAND. — Does monsieur le ministre de la guerre deny this fact?
 
-M. LE MINISTRE DE LA GUERRE. — Gentlemen, it is absolutely a parliamentary tradition that an interpellation be not addressed to a minister in the course of a sitting. M. Lasies addresses to me an interpellation to which I cannot reply. (Murmurs on the right and on various benches at the centre) I do not recall whether the truth in question was inflicted by my predecessor, I cannot affirm it. (Noise on the same benches)
+M. LE MINISTRE DE LA GUERRE. — Gentlemen, it is absolutely a parliamentary tradition that an interpellation be not addressed to a minister in the course of a sitting. M. Lasies addresses to me an interpellation to which I cannot reply. (Murmurs on the right and on various benches at the center) I do not recall whether the truth in question was inflicted by my predecessor, I cannot affirm it. (Noise on the same benches)
 
 M. FERNAND ENGERAND. — I repeat to you that it was inflicted by you, monsieur le ministre!
 
@@ -2417,31 +2417,31 @@ M. LASIES. — The discussion is so delicate and difficult that it is impossible
 
 M. LE PRÉSIDENT. — Monsieur Krantz, M. Lasies asks to continue.
 
-M. LASIES. — The minister of war reproaches me with addressing an interpellation to him. Gentlemen, for two days what has M. Jaurès been doing if not an interpellation of us all? Because he expresses your ideas, you do not complain of it. You claim to be partisans of truth; well, with me, the truth holds you by the throat and it shall not let you go. (Applause on the right and on several benches at the centre)
+M. LASIES. — The minister of war reproaches me with addressing an interpellation to him. Gentlemen, for two days what has M. Jaurès been doing if not an interpellation of us all? Because he expresses your ideas, you do not complain of it. You claim to be partisans of truth; well, with me, the truth holds you by the throat and it shall not let you go. (Applause on the right and on several benches at the center)
 
-You had no right to make yourself the accomplice of M. Jaurès and his friends; they are in their role, they, in seeking to perpetuate here an agitation provoked by the Dreyfus affair, which is and must remain a closed affair. If they have new arguments to put forward, let them address themselves to justice. But, for the honour of the army, you ought never, you, to have let them have their way. (Applause on the same benches)
+You had no right to make yourself the accomplice of M. Jaurès and his friends; they are in their role, they, in seeking to perpetuate here an agitation provoked by the Dreyfus affair, which is and must remain a closed affair. If they have new arguments to put forward, let them address themselves to justice. But, for the honor of the army, you ought never, you, to have let them have their way. (Applause on the same benches)
 
 They have cast the accusation against us; we defend ourselves. You are on their side; that is your affair, general André.
 
-M. Jaurès has told us that we are renouncing the nationalists; no, we have not renounced them; and one must do him the justice that he does not renounce the writings of his friends. When, at the tribune, we read libels saying to the young soldiers that there was no longer a fatherland, no longer a flag, that one must desert the barracks, M. Ribot, accomplishing the duty you should have accomplished, turned to M. Jaurès and asked him whether he renounced these writings, very abruptly, M. Jaurès refused to renounce them. There are your friends, general André. (Applause on the right and on various benches at the centre) It is with them that you wish to recommence the battle; it is you who declared war on us. Well then! we accept this battle, we shall make plain to the country that it is you who took the responsibility for it in this difficult hour from which we are scarcely emerging, you are again about to unleash. (Interruptions and noise on the left) Gentlemen, if I wished to go to the bottom of your thought, I would perhaps discover the true object. Should I go so far as to say that M. Jaurès and his friends wish to destroy in France every idea of patriotism? (Protests on the left and on the extreme left) I will not go so far, convinced moreover that patriotism is above their attacks.
+M. Jaurès has told us that we are renouncing the nationalists; no, we have not renounced them; and one must do him the justice that he does not renounce the writings of his friends. When, at the tribune, we read libels saying to the young soldiers that there was no longer a fatherland, no longer a flag, that one must desert the barracks, M. Ribot, accomplishing the duty you should have accomplished, turned to M. Jaurès and asked him whether he renounced these writings, very abruptly, M. Jaurès refused to renounce them. There are your friends, general André. (Applause on the right and on various benches at the center) It is with them that you wish to recommence the battle; it is you who declared war on us. Well then! we accept this battle, we shall make plain to the country that it is you who took the responsibility for it in this difficult hour from which we are scarcely emerging, you are again about to unleash. (Interruptions and noise on the left) Gentlemen, if I wished to go to the bottom of your thought, I would perhaps discover the true object. Should I go so far as to say that M. Jaurès and his friends wish to destroy in France every idea of patriotism? (Protests on the left and on the extreme left) I will not go so far, convinced moreover that patriotism is above their attacks.
 
 M. MARCEL SEMBAT, ironically. — You are too moderate.
 
-M. LASIES. — I have only put a question mark. (Interruptions on the extreme left) Let me finish. If you do not wish to go so far, it is easy to unmask your hidden goal: there is a question that is liquidated, it is the question of the congregations. The congregations, you have executed them, you have left and the first part of your programme, but at present you find yourself faced with your economic programme and as you do not wish to execute it,
+M. LASIES. — I have only put a question mark. (Interruptions on the extreme left) Let me finish. If you do not wish to go so far, it is easy to unmask your hidden goal: there is a question that is liquidated, it is the question of the congregations. The congregations, you have executed them, you have left and the first part of your program, but at present you find yourself faced with your economic program and as you do not wish to execute it,
 
-you seek a diversion in the Dreyfus affair. (Applause on the right and on several benches at the centre. — Exclamations and interruptions on the left)
+you seek a diversion in the Dreyfus affair. (Applause on the right and on several benches at the center. — Exclamations and interruptions on the left)
 
 There is what you wish, monsieur Jaurès, with all your friends.
 
 Ah! there were other questions of importance to be dealt with at this tribune. There was the question of workers' pensions; there was the question of the income tax, but your Government told you that it did not want them, and so for diversion, since there are no more monks and there will soon be no more priests, you have succeeded in resurrecting the Dreyfus affair, there is the truth. (Exclamations on the left and on the extreme left. — Applause on the right)
 
-And I say to M. Jaurès: You and your friends, in complicity with the present Government, you deceive the working masses; you do not wish to execute the economic programme by means of which you captured their confidence. (Vigorous protests on the left and on the extreme left) You do not wish to keep your promises and your commitments; you have taken all these admirable living forces of the French proletariat.
+And I say to M. Jaurès: You and your friends, in complicity with the present Government, you deceive the working masses; you do not wish to execute the economic program by means of which you captured their confidence. (Vigorous protests on the left and on the extreme left) You do not wish to keep your promises and your commitments; you have taken all these admirable living forces of the French proletariat.
 
 M. PAUL CONSTANS. — You treat them, you, as the father of M. Cavaignac and Galliffet did.
 
 M. LASIES. — Do not speak of Galliffet! You licked his boots. (Noise)
 
-No, you do not believe you are facing your economic programmes because the Government you support, which holds you, does not want these economic reforms.
+No, you do not believe you are facing your economic programs because the Government you support, which holds you, does not want these economic reforms.
 
 M. PAUL CONSTANS. — We shall see whether you vote them.
 
@@ -2469,7 +2469,7 @@ M. LE PRÉSIDENT. — Truly you abuse!
 
 M. LASIES. — On descending from this tribune, I defy you to let commandant Cuignet speak and to let the light be made. If presently M. Jaurès proposes to us a draft resolution, we shall make an addition to it and we shall see whether monsieur le ministre de la guerre and his friends accept it. You wish to uncover the responsibilities for the Henry forgery, very well! but you shall also have to resign yourselves to uncovering all the responsibilities for the Panizzardi forgery.
 
-You are on Dreyfus's side, general André, stay there; we, we are and remain on the side of France! (Vigorous applause on the right and on various benches at the centre. — The speaker, on returning to his bench, receives the congratulations of his friends)
+You are on Dreyfus's side, general André, stay there; we, we are and remain on the side of France! (Vigorous applause on the right and on various benches at the center. — The speaker, on returning to his bench, receives the congratulations of his friends)
 
 M. LE PRÉSIDENT. — The floor is given to M. de Pressensé.
 
@@ -2483,7 +2483,7 @@ M. LE PRÉSIDENT. — M. de Pressensé has the floor, you do not claim, I imagin
 
 M. FRANCIS DE PRESSENSÉ. — ... but that it was our party because, according to our colleague, the Panizzardi dispatch is a forgery.
 
-I shall make a first remark: it is that commandant Cuignet, the same officer who, from the depths of his cell at Mont-Valérien, wrote the letter in which he renewed his accusations, had signed before the court of cassation, jointly with general Chamoin, a procès-verbal by which he declared he recognised the exactness of the translation...
+I shall make a first remark: it is that commandant Cuignet, the same officer who, from the depths of his cell at Mont-Valérien, wrote the letter in which he renewed his accusations, had signed before the court of cassation, jointly with general Chamoin, a procès-verbal by which he declared he recognized the exactness of the translation...
 
 M. FERNAND ENGERAND. — You play with words.
 
@@ -2497,15 +2497,15 @@ M. FERNAND ENGERAND. — That one was, therefore you prove that it was a forgery
 
 M. LASIES. — I ask for the floor.
 
-M. FRANCIS DE PRESSENSÉ. — ... that one has never put anything other than a seal of a nature to make recognisable the origin of the dispatch.
+M. FRANCIS DE PRESSENSÉ. — ... that one has never put anything other than a seal of a nature to make recognizable the origin of the dispatch.
 
-I add that when it is claimed that the Panizzardi dispatch is a forgery, the history of this piece has been singularly forgotten. Does its appearance in the Dreyfus affair date from 1899 and the procedure before the court of cassation? Was it not already in 1895, at the moment when the trial was beginning, that it was deposited and that the chief of the bureau of intelligence at that moment, colonel Sandherr, who had received and given the first interpretation entirely unfavourable to the accused of this dispatch, consented to make the test which was made on the very bases indicated by him? This test gave the result that was recognised and proclaimed authentic by colonel Sandherr and the bureau of intelligence in 1895 and proved that the Panizzardi dispatch had to be translated as the ministry of foreign affairs had translated it the first time.
+I add that when it is claimed that the Panizzardi dispatch is a forgery, the history of this piece has been singularly forgotten. Does its appearance in the Dreyfus affair date from 1899 and the procedure before the court of cassation? Was it not already in 1895, at the moment when the trial was beginning, that it was deposited and that the chief of the bureau of intelligence at that moment, colonel Sandherr, who had received and given the first interpretation entirely unfavorable to the accused of this dispatch, consented to make the test which was made on the very bases indicated by him? This test gave the result that was recognized and proclaimed authentic by colonel Sandherr and the bureau of intelligence in 1895 and proved that the Panizzardi dispatch had to be translated as the ministry of foreign affairs had translated it the first time.
 
-There is the truth about the history of the Panizzardi dispatch; even in the bureau of the staff in 1895, it was recognised as authentic by colonel Sandherr and by the bureau of intelligence itself. Those who since then have striven to make it pass for a forgery either have forgotten this history, or they are trying once more to deceive the country, themselves deceived by forgeries of which they are the fabricators. (Applause on the extreme left and on various benches on the left. — Noise on the right and at the centre)
+There is the truth about the history of the Panizzardi dispatch; even in the bureau of the staff in 1895, it was recognized as authentic by colonel Sandherr and by the bureau of intelligence itself. Those who since then have striven to make it pass for a forgery either have forgotten this history, or they are trying once more to deceive the country, themselves deceived by forgeries of which they are the fabricators. (Applause on the extreme left and on various benches on the left. — Noise on the right and at the center)
 
 M. LE PRÉSIDENT. — The floor is given to M. Lasies.
 
-M. LASIES. — It is not I who reopened the debate; only we were summoned to battle; I answered you that we would be present. You wish us to fight, let us fight! You shall see who will carry off the victory. (Applause on the right and at the centre)
+M. LASIES. — It is not I who reopened the debate; only we were summoned to battle; I answered you that we would be present. You wish us to fight, let us fight! You shall see who will carry off the victory. (Applause on the right and at the center)
 
 M. de Pressensé has just told us that in 1894 the Panizzardi dispatch had been spoken of; I know well that multiple versions circulated. Now, that is why monsieur le ministre de la guerre ought to have listened to commandant Cuignet when he wished to make the light on this obscure side.
 
@@ -2523,7 +2523,7 @@ M. FRANCIS DE PRESSENSÉ. — We demand that it bear on everything.
 
 M. LASIES. — Each one of us will bring his contribution by making known what we know.
 
-M. de Pressensé has said that commandant Cuignet and general Chamoin had recognised the exactness of the text of the Panizzardi dispatch. They recognised that the cipher that was submitted to them did indeed correspond to the text given by the ministry of foreign affairs; but in another procès-verbal, they declared that the tracing being communicated could only be a forgery, because the address and signature were not Panizzardi's. M. de Pressensé says that dispatches are never sent in clear. There was a simple way to verify whether it was a forgery; it was to produce the original. (Noise on the extreme left)
+M. de Pressensé has said that commandant Cuignet and general Chamoin had recognized the exactness of the text of the Panizzardi dispatch. They recognized that the cipher that was submitted to them did indeed correspond to the text given by the ministry of foreign affairs; but in another procès-verbal, they declared that the tracing being communicated could only be a forgery, because the address and signature were not Panizzardi's. M. de Pressensé says that dispatches are never sent in clear. There was a simple way to verify whether it was a forgery; it was to produce the original. (Noise on the extreme left)
 
 Will you allow me to finish with a very brief anecdote? M. de Freycinet was minister of war; commandant Cuignet had long demanded communication of the original of the Panizzardi dispatch and, at the ministry of posts, they answered: the original has been destroyed, in accordance with the regulation; three months later, all dispatches are destroyed and that is why only a tracing is given, the original has been destroyed.
 
@@ -2543,21 +2543,21 @@ Commandant Cuignet took in his hands the tracing that the president of the counc
 
 While he was examining it, M. Dupuy approached commandant Cuignet and said to him: "You see, it is indeed the original."
 
-"No, said commandant Cuignet, it is not the original. It is a tracing. — In short, said M. Dupuy, a tracing or an original is the same thing; but, in any case, you do recognise the writing of Panizzardi. There, look, added M. the president of the council, see the signature of M. Panizzardi with this particular singularity that he put one z in the German manner and the other in the French manner."
+"No, said commandant Cuignet, it is not the original. It is a tracing. — In short, said M. Dupuy, a tracing or an original is the same thing; but, in any case, you do recognize the writing of Panizzardi. There, look, added M. the president of the council, see the signature of M. Panizzardi with this particular singularity that he put one z in the German manner and the other in the French manner."
 
 Commandant Cuignet said to M. Dupuy, in front of M. de Freycinet, minister of war: This piece is a forgery, the writing is not Panizzardi's, I have here in my briefcase two hundred specimens of Panizzardi's writing, will you compare?
 
 M. Dupuy dismissed commandant Cuignet and would not hear him.
 
-A few days later M. de Freycinet had resigned, he had not wished to dip into a beginning of forgery you were preparing. (Applause on various benches at the centre and on the right. — Noise on the extreme left)
+A few days later M. de Freycinet had resigned, he had not wished to dip into a beginning of forgery you were preparing. (Applause on various benches at the center and on the right. — Noise on the extreme left)
 
-M. FERNAND ENGERAND. — Has not the commission of the court of cassation recognised that this tracing was a forgery? It would be interesting to have on this point the testimony of M. Mazeau and that of M. de Freycinet.
+M. FERNAND ENGERAND. — Has not the commission of the court of cassation recognized that this tracing was a forgery? It would be interesting to have on this point the testimony of M. Mazeau and that of M. de Freycinet.
 
-M. LASIES. — Consequently, until light is made, it is you who are the forgers, and if you wish to wash yourselves of this accusation, you must have commandant Cuignet summoned. (Applause on the right and on various benches at the centre)
+M. LASIES. — Consequently, until light is made, it is you who are the forgers, and if you wish to wash yourselves of this accusation, you must have commandant Cuignet summoned. (Applause on the right and on various benches at the center)
 
-M. FRANCIS DE PRESSENSÉ. — I myself belonged to the diplomatic service for a certain time. As cipherer in an embassy, I was constantly charged with ciphering dispatches, sometimes for the ambassador, sometimes for the military attaché. If at some moment one had recognised not a dispatch of the French military attaché at Constantinople, it would no less have been authentic, since I was the cipherer, and one could have said that it was not the writing of the French military attaché. If you base yourselves on such suppositions, you are wrong and you betray a complete ignorance of the things of diplomacy.
+M. FRANCIS DE PRESSENSÉ. — I myself belonged to the diplomatic service for a certain time. As cipherer in an embassy, I was constantly charged with ciphering dispatches, sometimes for the ambassador, sometimes for the military attaché. If at some moment one had recognized not a dispatch of the French military attaché at Constantinople, it would no less have been authentic, since I was the cipherer, and one could have said that it was not the writing of the French military attaché. If you base yourselves on such suppositions, you are wrong and you betray a complete ignorance of the things of diplomacy.
 
-Moreover allow me to remark to you that if the translation of the dispatch of 1895 was falsified — which is absurd — it is not by M. Delcassé, who was not minister of foreign affairs at that moment, but by M. Hanotaux, who is not, I think, suspect to you. Now this dispatch was placed in the debate; it was recognised as authentic by the intelligence service itself, and you can have on this point nothing serious to allege against it. (Hear, hear! hear, hear! on various benches on the left)
+Moreover allow me to remark to you that if the translation of the dispatch of 1895 was falsified — which is absurd — it is not by M. Delcassé, who was not minister of foreign affairs at that moment, but by M. Hanotaux, who is not, I think, suspect to you. Now this dispatch was placed in the debate; it was recognized as authentic by the intelligence service itself, and you can have on this point nothing serious to allege against it. (Hear, hear! hear, hear! on various benches on the left)
 
 M. GEORGES GROSJEAN. — Colonel Panizzardi's cipher was particular to him; it was not that of the embassy.
 
@@ -2585,7 +2585,7 @@ Paris, 11 February 1899
 
 My dear mother,
 
-I saw M. yesterday morning, and I wanted to write you in the afternoon; but I then had to attend the magnificent conference of M. Quesnay de Beaurepaire which I attended yesterday evening, after having naturally taken the defence of one of my means, of the campaign which has just resulted in the dispossession of the ignoble criminal chamber.
+I saw M. yesterday morning, and I wanted to write you in the afternoon; but I then had to attend the magnificent conference of M. Quesnay de Beaurepaire which I attended yesterday evening, after having naturally taken the defense of one of my means, of the campaign which has just resulted in the dispossession of the ignoble criminal chamber.
 
 (Exclamations on the left)
 
@@ -2601,7 +2601,7 @@ M. GUSTAVE ROUANET. — He was credulous!
 
 M. LASIES. — ... I should moreover not be astonished if a *coup de théâtre* were produced. Dreyfus, seeing his affairs turning out badly, will renew his confessions, if not his accomplices, — for he has some, — and those whom the Jews fear.
 
-Dreyfus's confession, we have had it! He has accepted his pardon which he drags today like a ball, of which he would like to be rid. (Applause on various benches on the right and at the centre)
+Dreyfus's confession, we have had it! He has accepted his pardon which he drags today like a ball, of which he would like to be rid. (Applause on various benches on the right and at the center)
 
 M. LE PRÉSIDENT. — The floor is given to M. the rapporteur.
 
@@ -2613,7 +2613,7 @@ Is the postponement insisted upon? (No! no!)
 
 The floor is given to M. the rapporteur.
 
-M. PAUL BEAUREGARD, rapporteur. — The Chamber will easily recognise that, mounting the tribune as rapporteur of the commission of inquiry, I find myself in a rather singular situation.
+M. PAUL BEAUREGARD, rapporteur. — The Chamber will easily recognize that, mounting the tribune as rapporteur of the commission of inquiry, I find myself in a rather singular situation.
 
 For two days we have been discussing the subject of the election of the second arrondissement of Paris.
 
@@ -2627,23 +2627,23 @@ M. LE RAPPORTEUR. — I shall precisely reply on this point.
 
 M. LAMENDIN. — If you spoke of the Syveton election! (Laughter. — Various movements)
 
-M. LE RAPPORTEUR. — I know well that one would be happy to make the commission of inquiry responsible for the awakening of the affair, but the procedure is really too simplistic. The commission of inquiry had a perfectly defined mission: the election of the second arrondissement was attacked, the commission was to receive all the witnesses addressed to it by the complainants, as it was to receive those whom the defence addressed to it. (Hear, hear! hear, hear! at the centre)
+M. LE RAPPORTEUR. — I know well that one would be happy to make the commission of inquiry responsible for the awakening of the affair, but the procedure is really too simplistic. The commission of inquiry had a perfectly defined mission: the election of the second arrondissement was attacked, the commission was to receive all the witnesses addressed to it by the complainants, as it was to receive those whom the defense addressed to it. (Hear, hear! hear, hear! at the center)
 
 That is what it did. It did not admit — and you would not admit, gentlemen, — that it might arrogate to itself the right to suppress any testimony whatever. As for me, I do not take it upon myself to suppress pieces. We heard a certain number of depositions, we have reproduced in the annexes the depositions received; but if you wish, on the other hand, to know what the spirit of the commission was, allow me to tell you that you have only to read the eleven pages that compose all of my report, and you will then see that we have been careful not to give to certain depositions which had as their very precise object to justify the contents of a poster, and which I consider unjust. We have, I say, been careful not to give to these depositions an exceptional importance.
 
 Here, in fact, is how the question is dealt with in my report:
 
-Inspiring ourselves with the motive of deference which had guided the ninth bureau, we set aside from the outset, in a domain which appears to us fatally irritating, the posters put up by such-and-such two candidates. It will suffice for us to note that, if violences and reciprocal accusations were exchanged, no poster of M. Syveton offers the character of a disloyal manoeuvre and that it was open to his adversary to reply to each of them. We shall add, especially as concerns the poster which M. Berteaux had particularly aimed at — it was the poster called "of the foreigner" — that the only testimonies we gathered on the subject of M. Syveton's posters contributed, as far as possible — the affirmation of the fragment of letter that forms its basis.
+Inspiring ourselves with the motive of deference which had guided the ninth bureau, we set aside from the outset, in a domain which appears to us fatally irritating, the posters put up by such-and-such two candidates. It will suffice for us to note that, if violences and reciprocal accusations were exchanged, no poster of M. Syveton offers the character of a disloyal maneuver and that it was open to his adversary to reply to each of them. We shall add, especially as concerns the poster which M. Berteaux had particularly aimed at — it was the poster called "of the foreigner" — that the only testimonies we gathered on the subject of M. Syveton's posters contributed, as far as possible — the affirmation of the fragment of letter that forms its basis.
 
 M. GUSTAVE ROUANET. — Read then the deposition of M. Judet, of which you will have taken no account!
 
-M. LE RAPPORTEUR. — Monsieur Rouanet, you eternally repeat the same phrases without ever listening to the answers that are made to them. It is a system that is particular to you. (Hear, hear! hear, hear! at the centre) Whatever it may be, I shall not waste my time defending the election of the second arrondissement against accusations that have not been brought forth.
+M. LE RAPPORTEUR. — Monsieur Rouanet, you eternally repeat the same phrases without ever listening to the answers that are made to them. It is a system that is particular to you. (Hear, hear! hear, hear! at the center) Whatever it may be, I shall not waste my time defending the election of the second arrondissement against accusations that have not been brought forth.
 
 I confine myself to bringing you, in the name of the commission of inquiry, the following declaration: We have examined the various heads of accusation; we have found nothing.
 
 The election of the second arrondissement was a loyal election — yes, all the declarations received, like the examination of the facts themselves, have demonstrated to us that the election of M. Syveton was an election resulting from the movement which had been produced in Paris. Note well, moreover, gentlemen, that this election was all prepared by the municipal elections which had preceded it, that this Parisian population had had M. Syveton represent it had triumphed; and in the fourth one had arrived in a sense at equality since there was a difference of a single vote.
 
-Under these conditions, we can only ask you to follow the majority of your commission. I know — and I am not too astonished by it, knowing as you do the passions that agitate us in this enclosure — that there are on these benches a good number of deputies who would ask for nothing better than to invalidate M. Syveton; that is incontestable. We know very well that M. Syveton assumes upon his head a great number of rancours, but what would you have? I am obliged to tell you: You will not be able to invalidate him. (Hear, hear! hear, hear! at the centre) You were largely represented in the commission; for the whole majority constituted by six members, you, you had a minority represented by five members.
+Under these conditions, we can only ask you to follow the majority of your commission. I know — and I am not too astonished by it, knowing as you do the passions that agitate us in this enclosure — that there are on these benches a good number of deputies who would ask for nothing better than to invalidate M. Syveton; that is incontestable. We know very well that M. Syveton assumes upon his head a great number of rancors, but what would you have? I am obliged to tell you: You will not be able to invalidate him. (Hear, hear! hear, hear! at the center) You were largely represented in the commission; for the whole majority constituted by six members, you, you had a minority represented by five members.
 
 Well! these members of the minority followed the sittings of the commission of inquiry. I see opposite me one of them, M. Morel, to whom I am particularly happy to pay homage, for he was truly of an exactness equal to a loyalty and good faith to which we all render justice. (Hear, hear! hear, hear!)
 
@@ -2659,7 +2659,7 @@ Our colleagues, not wishing to appear to cover them by a positive vote, abstaine
 
 That is, I believe, the only path you can follow. I do not see, gentlemen, how you could go further. It would seem incomprehensible to me that the Chamber, without even having attacked my report, should substitute a partisan opinion for the reflective opinion of the commission.
 
-I repeat, those who have too much desire to invalidate abstain and let others do it; those others will perform an act of justice. As rapporteur of the commission, gentlemen, I close by saying to you: in the name of loyalty, in the name of justice, validation is imperative. (Hear, hear! hear, hear! at the centre and on various benches)
+I repeat, those who have too much desire to invalidate abstain and let others do it; those others will perform an act of justice. As rapporteur of the commission, gentlemen, I close by saying to you: in the name of loyalty, in the name of justice, validation is imperative. (Hear, hear! hear, hear! at the center and on various benches)
 
 M. LE PRÉSIDENT. — Does anyone else ask for the floor?... (No! no!)
 
@@ -2733,13 +2733,13 @@ M. JAURÈS. — That is what I am doing, monsieur Ribot.
 
 M. LE PRÉSIDENT. — It is the only one which takes note of the declarations of the Government.
 
-M. RIBOT. — Very well. We have assisted, I say it for the first time, at a new fashion of practising the parliamentary regime.
+M. RIBOT. — Very well. We have assisted, I say it for the first time, at a new fashion of practicing the parliamentary regime.
 
-It was rumoured, for some days, in this Chamber, of the almost unanimous intention of the majority to set aside, as it ought and as at bottom it wishes, this miserable affair brought up by M. Jaurès, in agreement with M. the minister of war, and which we saw re-entering with its sad cortege of violences and hatreds that were thought extinct. (Applause at the centre and on the right)
+It was rumored, for some days, in this Chamber, of the almost unanimous intention of the majority to set aside, as it ought and as at bottom it wishes, this miserable affair brought up by M. Jaurès, in agreement with M. the minister of war, and which we saw re-entering with its sad cortege of violences and hatreds that were thought extinct. (Applause at the center and on the right)
 
 M. MAURICE VIOLLETTE. — It is M. Syveton who unleashed it.
 
-M. RIBOT. — It was only a question, for several days, of setting aside any motion whatever, which would again throw the Chamber into all the perils of this affair. And yesterday again a group, to which I have not the honour of belonging, which is closer to M. Jaurès than I am, did not hide its thought.
+M. RIBOT. — It was only a question, for several days, of setting aside any motion whatever, which would again throw the Chamber into all the perils of this affair. And yesterday again a group, to which I have not the honor of belonging, which is closer to M. Jaurès than I am, did not hide its thought.
 
 M. CHARLES BOS. — I ask for the floor.
 
@@ -2749,15 +2749,15 @@ M. GUSTAVE ROUANET. — You never discussed it moreover!
 
 M. RIBOT. — No, monsieur; I never discussed it.
 
-M. J. THIERRY. — And we honour ourselves for it.
+M. J. THIERRY. — And we honor ourselves for it.
 
 M. RIBOT. — ... and, in not discussing it, I obeyed a law that ought to have imposed itself on all.
 
-I did not wish to mingle, as you have done, you, in a party interest, politics with justice. (Applause at the centre and on the right)
+I did not wish to mingle, as you have done, you, in a party interest, politics with justice. (Applause at the center and on the right)
 
-I was among those who, from the first days — and we were only 75 in this Chamber — voted an order of the day saying that never, under any pretext, would we enter into this affair, that it is not here that it should be discussed with our passions, with all that distorts, all that obscures as well the work of justice. I voted this order of the day. We were only 75, I recall it to our honour. (Hear, hear! hear, hear! at the centre and on the right) I have been faithful to this point of view. I was so, just as you, monsieur Jaurès, went to Lille to explain, as you did, the interest you had in throwing yourself into this affair and how you were working for a party interest and against what you have called militarism and what I shall call, I, the military spirit and the French army. (Applause at the centre and on the right)
+I was among those who, from the first days — and we were only 75 in this Chamber — voted an order of the day saying that never, under any pretext, would we enter into this affair, that it is not here that it should be discussed with our passions, with all that distorts, all that obscures as well the work of justice. I voted this order of the day. We were only 75, I recall it to our honor. (Hear, hear! hear, hear! at the center and on the right) I have been faithful to this point of view. I was so, just as you, monsieur Jaurès, went to Lille to explain, as you did, the interest you had in throwing yourself into this affair and how you were working for a party interest and against what you have called militarism and what I shall call, I, the military spirit and the French army. (Applause at the center and on the right)
 
-I have had in this affair no other interest than that of justice, I know of no other. And if presently some fact whatever were revealed which was a new fact and which permitted us to take up this affair again, but to take it up, as it ought to be, before the competent judges, with the procedure that the law has traced, I should be the first to rejoice in it and no one here in this Chamber could afflict himself at it, for the rehabilitation of a French officer, we all wish to desire it with all our wishes, with all our soul. (Applause at the centre, on the right and on various benches on the left) But it must be done as the law has wished, according to the legal forms and not in the tumult of a parliamentary fray where one comes to recall all the burning memories of the electoral struggle, all the hatreds ill-suppressed, all the angers and all the passions, that is to say all that is the contrary, the very negation of justice. (Applause on the same benches)
+I have had in this affair no other interest than that of justice, I know of no other. And if presently some fact whatever were revealed which was a new fact and which permitted us to take up this affair again, but to take it up, as it ought to be, before the competent judges, with the procedure that the law has traced, I should be the first to rejoice in it and no one here in this Chamber could afflict himself at it, for the rehabilitation of a French officer, we all wish to desire it with all our wishes, with all our soul. (Applause at the center, on the right and on various benches on the left) But it must be done as the law has wished, according to the legal forms and not in the tumult of a parliamentary fray where one comes to recall all the burning memories of the electoral struggle, all the hatreds ill-suppressed, all the angers and all the passions, that is to say all that is the contrary, the very negation of justice. (Applause on the same benches)
 
 What I say there — you all think it — is what a hard and cruel experience had taught your predecessors and of which you yourselves knew the truth.
 
@@ -2765,7 +2765,7 @@ M. GUSTAVE ROUANET. — You should have said so to the commission.
 
 M. RIBOT. — Yes, when your predecessors saw the harm that this affair had done to the country, when they had diverted it from the judicial terrain to bring it onto the political terrain, when they saw this tearing, when they saw how much we were giving those who look on at this unhappy France tearing herself with her own hands an afflicting spectacle, they said in a commitment toward themselves; they said in an order of the day presented by M. Chapuis and which here gathered 425 votes against 70: whatever may be said to us henceforth at this tribune, whatever the eloquence that pours forth in it, no, we shall not forget what happened, the harm that was done to our country; under no pretext shall we let the affair be taken up under the form of a political agitation. Is it not that which we voted and which 425 votes expressed?
 
-M. CHAPUIS. — Permit me to say a single word: you recall the order of the day of the Chamber which I had the honour to present in the course of the last legislature, and I do not regret it.
+M. CHAPUIS. — Permit me to say a single word: you recall the order of the day of the Chamber which I had the honor to present in the course of the last legislature, and I do not regret it.
 
 M. RIBOT. — Nor I either.
 
@@ -2775,7 +2775,7 @@ But allow me to add that I was able, following this discussion, to regret person
 
 I regret for this reason that if I had known the letter of general de Pellieux, I should have been among those who would have thought, while differing in opinion from several of my political friends, that there was occasion, in the interest of justice, to make the revision. (Applause on the extreme left and on the left)
 
-M. RIBOT. — I applaud all the more willingly the words of the honourable M. Chapuis, in that he expresses a sentiment which has been mine. (Noise on the left)
+M. RIBOT. — I applaud all the more willingly the words of the honorable M. Chapuis, in that he expresses a sentiment which has been mine. (Noise on the left)
 
 After the discovery of this crime — for this forgery by colonel Henry was a crime — there ought to have been only one voice in this country to make the revision. And I permit myself to say to M. Cavaignac, without wishing in the least to attack him... (Various movements on the extreme left) You have not to do the work you have done, it is not my role. But I know what it would have been to me if very courageously he had announced to this country that he had discovered this forgery which he had had the misfortune to have accused on the walls of France, he would have rendered to our country an immense service for which we should all be grateful to him, had he himself taken the direction of this revision trial. He would have had it accepted by everyone. (Hear, hear! hear, hear!)
 
@@ -2797,19 +2797,19 @@ M. GODEFROY CAVAIGNAC. — ... in the Zola trial, without communication of it be
 
 On the second point, I have only a word to say. You say: Why, monsieur Cavaignac, when you had discovered the crime and torn the avowal from it, did you not allow the affair to be liquidated by accepting the revision and giving your assent to it?
 
-Ah! monsieur Ribot, I did not do so because my conscience was engaged by a declaration I had brought to this tribune on the day when I declared there that never, as for me, would I appeal to reason of State or to the reason of public salvation to keep an innocent man at hard labour; but where I declared at the same time that as long as I had, I, the conviction that the man was guilty, never would I give my assent to revision. (Exclamations on the extreme left)
+Ah! monsieur Ribot, I did not do so because my conscience was engaged by a declaration I had brought to this tribune on the day when I declared there that never, as for me, would I appeal to reason of State or to the reason of public salvation to keep an innocent man at hard labor; but where I declared at the same time that as long as I had, I, the conviction that the man was guilty, never would I give my assent to revision. (Exclamations on the extreme left)
 
 M. JAURÈS. — You wish to be sole judge!
 
-M. GODEFROY CAVAIGNAC. — If, after the declaration I had made, if, contrary to what had remained in my conscience, my conviction, I had then brought my adhesion to revision, I understand well that all the attacks from this side (the left) would have disappeared; another language would today be held. But I should at the same time, I who had declared that I would only accept the revision if I believed the man innocent, I should at the same time have brought my testimony to a cause which, in my conscience, I did not believe just. There is why I did not wish to commit myself to revision. (Applause at the centre and on the right)
+M. GODEFROY CAVAIGNAC. — If, after the declaration I had made, if, contrary to what had remained in my conscience, my conviction, I had then brought my adhesion to revision, I understand well that all the attacks from this side (the left) would have disappeared; another language would today be held. But I should at the same time, I who had declared that I would only accept the revision if I believed the man innocent, I should at the same time have brought my testimony to a cause which, in my conscience, I did not believe just. There is why I did not wish to commit myself to revision. (Applause at the center and on the right)
 
 M. JAURÈS. — Sole judge!
 
-M. RIBOT. — The honourable M. Cavaignac acted no doubt in the sincerity of his conscience; I regret that he did not know, at that moment, with the situation he had, to put himself what was suited to the tearings of this country. But he will note, and the Chamber will see the extreme danger there is in bringing before it, in submitting to its deliberations, documents which cannot be brought to this tribune. Whether you wish it or not, monsieur Cavaignac, you have to regret — and you certainly do regret it — that all of us who had not been able to verify the authenticity of this document, who had to believe, on his word, the responsible minister of war, you certainly regret that we gave our vote to have posted a declaration whose material falsity was afterwards recognised.
+M. RIBOT. — The honorable M. Cavaignac acted no doubt in the sincerity of his conscience; I regret that he did not know, at that moment, with the situation he had, to put himself what was suited to the tearings of this country. But he will note, and the Chamber will see the extreme danger there is in bringing before it, in submitting to its deliberations, documents which cannot be brought to this tribune. Whether you wish it or not, monsieur Cavaignac, you have to regret — and you certainly do regret it — that all of us who had not been able to verify the authenticity of this document, who had to believe, on his word, the responsible minister of war, you certainly regret that we gave our vote to have posted a declaration whose material falsity was afterward recognized.
 
 (M. Cavaignac makes a sign of assent)
 
-What does that prove? It proves that politics ought not to enter into justice. (Applause at the centre and on the right) That proves that never, under any pretext, ought you to establish us here as judges, as you have just done, listening to the echoes...
+What does that prove? It proves that politics ought not to enter into justice. (Applause at the center and on the right) That proves that never, under any pretext, ought you to establish us here as judges, as you have just done, listening to the echoes...
 
 On the extreme left. — But no!
 
@@ -2817,13 +2817,13 @@ M. RIBOT. — How: no! But one would have thought it was a question of the epilo
 
 M. GUSTAVE ROUANET. — It is the epilogue of my reply to a report.
 
-M. RIBOT. — Pleadings and also passions are brought here from both sides, it was inevitable. What can the members of this Assembly do? How can they appreciate whether a document is true or false? How can they determine its judicial bearing? Is that our task? No, when we take it on, we usurp a right and we introduce into this country a ferment of disorder, a germ of danger, because we are here to do the country's affairs, to oppose doctrine to doctrine and not to judge; we cannot in any degree judge, we are too numerous, we are not prepared; we have not the judicial forms, we are at the mercy of the surprises of an inflamed eloquence in which passions collide, we are not judges; we cannot be. (Applause at the centre and on the right)
+M. RIBOT. — Pleadings and also passions are brought here from both sides, it was inevitable. What can the members of this Assembly do? How can they appreciate whether a document is true or false? How can they determine its judicial bearing? Is that our task? No, when we take it on, we usurp a right and we introduce into this country a ferment of disorder, a germ of danger, because we are here to do the country's affairs, to oppose doctrine to doctrine and not to judge; we cannot in any degree judge, we are too numerous, we are not prepared; we have not the judicial forms, we are at the mercy of the surprises of an inflamed eloquence in which passions collide, we are not judges; we cannot be. (Applause at the center and on the right)
 
 M. FRANCIS DE PRESSENSÉ. — We ask for judges!
 
 M. RIBOT. — It is not here that you must ask for them!
 
-M. JAURÈS. — Yes! (Exclamations at the centre)
+M. JAURÈS. — Yes! (Exclamations at the center)
 
 M. RIBOT. — And there is why, in 1900, we cast that vote so considerable by the number of suffrages that it rallied, and there is why M. Waldeck-Rousseau, seizing upon this vote, said: I see in it the will of the country, the country no longer wishes to leave in the hands of the parties this deadly army of the Dreyfus affair, I take the vote and I draw the consequence from it. — And he brought to the Senate and to the Chamber a proposal of amnesty which was to extinguish all hatred, all recrimination, and was to, not to obstruct a legal revision if it appeared possible, but to drive from our deliberations all the ferments, all the detritus of this miserable affair, to abolish if possible the memory of it. I recall the language M. Waldeck-Rousseau held. It is true that this is already very old history and that M. Waldeck-Rousseau, if he sees where they are about to lead the majority that he contributed to forming with his own hands, must, at this hour, have many subjects for reflection and perhaps for anxiety!
 
@@ -2841,7 +2841,7 @@ M. RIBOT. — No, it is not a question of political responsibility.
 
 M. ARISTIDE BRIAND. — But yes!
 
-M. RIBOT. — No, monsieur Briand. When a minister does what the law does not permit him to do, you have no right to cover him; (Hear, hear! hear, hear! at the centre) the constitution is violated and the law disregarded. It is the keeper of the seals, the keeper of the seals alone who can be seized of it. (Applause at the centre)
+M. RIBOT. — No, monsieur Briand. When a minister does what the law does not permit him to do, you have no right to cover him; (Hear, hear! hear, hear! at the center) the constitution is violated and the law disregarded. It is the keeper of the seals, the keeper of the seals alone who can be seized of it. (Applause at the center)
 
 M. FRANCIS DE PRESSENSÉ. — You know the great English inquiries?
 
@@ -2849,7 +2849,7 @@ M. RIBOT. — The great English inquiries never bear on questions of justice.
 
 M. FRANCIS DE PRESSENSÉ. — At this moment, there is a great inquiry being made in England into the war.
 
-M. RIBOT. — When you wish to make an inquiry into the war in China, we shall be ready to make it. (Hear, hear! hear, hear! at the centre)
+M. RIBOT. — When you wish to make an inquiry into the war in China, we shall be ready to make it. (Hear, hear! hear, hear! at the center)
 
 M. FRANCIS DE PRESSENSÉ. — Why on the war in China and not on something else?
 
@@ -2863,7 +2863,7 @@ M. ÉMILE COMBES, president of the council, minister of the interior and of reli
 
 M. RIBOT. — How! no?
 
-At the centre. — Yes! yes! he said so!
+At the center. — Yes! yes! he said so!
 
 M. RIOTTEAU and several of his colleagues. — We all heard it!
 
@@ -2871,13 +2871,13 @@ M. LE PRÉSIDENT DU CONSEIL, minister of the interior and of religions. — I as
 
 M. LE PRÉSIDENT. — The floor is given to M. the president of the council, with the assent of M. Ribot.
 
-M. ÉMILE COMBES, president of the council, minister of the interior and of religions. — I do not recall very exactly the expressions M. the minister of war used, but I know what he had a mission to declare. (Applause on the right and at the centre. — Various movements. — Noise)
+M. ÉMILE COMBES, president of the council, minister of the interior and of religions. — I do not recall very exactly the expressions M. the minister of war used, but I know what he had a mission to declare. (Applause on the right and at the center. — Various movements. — Noise)
 
-M. MASSABUAU. — There is the telegraphic account which is posted in the corridors! (Applause on the right and at the centre)
+M. MASSABUAU. — There is the telegraphic account which is posted in the corridors! (Applause on the right and at the center)
 
 M. LE PRÉSIDENT. — The floor is given to M. the president of the council and not to M. Massabuau.
 
-M. LE PRÉSIDENT DU CONSEIL, minister of the interior and of religions. — It appears that these gentlemen of the right wish to judge without hearing — they probably have the habit. As for me, I always listen to my adversaries and have never, by clamour, prevented them from explaining themselves. (Hear, hear! hear, hear! on the left)
+M. LE PRÉSIDENT DU CONSEIL, minister of the interior and of religions. — It appears that these gentlemen of the right wish to judge without hearing — they probably have the habit. As for me, I always listen to my adversaries and have never, by clamor, prevented them from explaining themselves. (Hear, hear! hear, hear! on the left)
 
 On the right. — But we are listening to you!
 
@@ -2897,13 +2897,13 @@ Here moreover is the passage from the telegraphic account. I read exactly what M
 
 M. SIMYAN. — The minister of war said nothing else!
 
-M. RIBOT. — I welcome very willingly the explanation of M. the president of the council. He will permit me to tell him that it surprises me a little, and I do not believe that in a country like ours the minister of war, holder of this dossier, has need to defend himself against suspicions. (Applause at the centre. — Exclamations on the extreme left and on the left) So be it!...
+M. RIBOT. — I welcome very willingly the explanation of M. the president of the council. He will permit me to tell him that it surprises me a little, and I do not believe that in a country like ours the minister of war, holder of this dossier, has need to defend himself against suspicions. (Applause at the center. — Exclamations on the extreme left and on the left) So be it!...
 
 M. JAURÈS. — Do you recall, monsieur Ribot, to what calumnies, to what inventions was subjected not an individual, but a collectivity: the criminal chamber? M. the minister of war has the right to wish not to be dispossessed as the criminal chamber was! (Applause on the extreme left and on the left. — Noise)
 
 M. RIBOT. — Then, monsieur Jaurès, the minister of war must be supervised, vouched for by the magistrates of the court of cassation, and I think M. the minister of war will in his turn vouch for the criminal chamber.
 
-Gentlemen, this is unworthy of us! (Murmurs on the extreme left) When one says that one will invite high magistrates of this country to make the sifting of a dossier, that has never meant that one will invite them to guarantee that no piece had been removed. (Interruptions on the extreme left) No, it is not for that that magistrates are made. For after all, what role will you have them play? I should wish M. the minister of justice were at his bench, I would ask him what he thinks of this role destined for the magistrates of the Republic? I would ask him whether there is a magistrate who would accept such a task, a function so humiliated! (Applause at the centre and on various benches)
+Gentlemen, this is unworthy of us! (Murmurs on the extreme left) When one says that one will invite high magistrates of this country to make the sifting of a dossier, that has never meant that one will invite them to guarantee that no piece had been removed. (Interruptions on the extreme left) No, it is not for that that magistrates are made. For after all, what role will you have them play? I should wish M. the minister of justice were at his bench, I would ask him what he thinks of this role destined for the magistrates of the Republic? I would ask him whether there is a magistrate who would accept such a task, a function so humiliated! (Applause at the center and on various benches)
 
 So be it! you wish it, you will do as you wish, but you are entering upon a procedure illegal in its principle, strange in its methods, which opens anew the era of agitations.
 
@@ -2913,7 +2913,7 @@ That M. Jaurès triumph, that is permitted him...
 
 M. JAURÈS. — Am I triumphing?
 
-M. RIBOT. — You have a modest triumph, I recognise.
+M. RIBOT. — You have a modest triumph, I recognize.
 
 M. JAURÈS. — It is a lasting modesty!
 
@@ -2923,7 +2923,7 @@ M. CHARLES BOS. — I have asked for the floor to explain myself.
 
 M. RIBOT. — You ask for the floor, you refused to follow him and said that if a motion were proposed, you would reply with the pure and simple order of the day?... Is that not exact? Is there anyone who can dispute it? What will tomorrow be your reflections if you, members of the majority?
 
-And then what is this majority then? What is this Government? When a man to whom warnings have been lavished, who has been told not to follow his course, who proposes nevertheless not to prevent this unhappy affair, and who went in the morning to find the minister of war and in agreement with him organised this inquiry... (Noise on the extreme left)
+And then what is this majority then? What is this Government? When a man to whom warnings have been lavished, who has been told not to follow his course, who proposes nevertheless not to prevent this unhappy affair, and who went in the morning to find the minister of war and in agreement with him organized this inquiry... (Noise on the extreme left)
 
 M. JAURÈS. — How is that! monsieur Ribot? I give you my word that you are misinformed!
 
@@ -2935,7 +2935,7 @@ M. PAUL BEAUREGARD. — This is a hypocrisy. (Noise)
 
 I note that you have in no way attacked my report.
 
-M. RIBOT. — Well! monsieur Jaurès, that proves to me only one thing, it is that M. the minister of war anticipated it, that he hastened toward this request for an inquiry that your strict duty would have been to stop. (Vigorous applause at the centre and on the right. — Interruptions on the extreme left)
+M. RIBOT. — Well! monsieur Jaurès, that proves to me only one thing, it is that M. the minister of war anticipated it, that he hastened toward this request for an inquiry that your strict duty would have been to stop. (Vigorous applause at the center and on the right. — Interruptions on the extreme left)
 
 M. LEVRAUD. — How!
 
@@ -2949,7 +2949,7 @@ M. RIBOT. — M. Jaurès let it be heard yesterday when he said, to the applause
 
 M. FRANCIS DE PRESSENSÉ. — See then what general de Pellieux wrote in his letter!
 
-M. RIBOT. — ... to throw, if possible, a little more mud upon this unhappy French army. (Vigorous applause at the centre and on the right. — Interruptions on the extreme left and on the left)
+M. RIBOT. — ... to throw, if possible, a little more mud upon this unhappy French army. (Vigorous applause at the center and on the right. — Interruptions on the extreme left and on the left)
 
 Ah! think of it! One must explain oneself to the end.
 
@@ -2961,7 +2961,7 @@ M. FRANCIS DE PRESSENSÉ. — That is not it!
 
 On the right. — Read the text!
 
-M. RIBOT. — Oh! I shall read. (Applause at the centre and on the right)
+M. RIBOT. — Oh! I shall read. (Applause at the center and on the right)
 
 It was not time wasted, for while these crimes were being displayed, while you were learning to know all these shames, all these lies, all these machinations, the prestige of militarism descended every day in the minds of men.
 
@@ -2975,7 +2975,7 @@ Militarism? Dangerous, know it, not only because it is the armed guardian of cap
 
 ... by I know not what lie of devotion and sacrifice.
 
-(Murmurs at the centre and on the right)
+(Murmurs at the center and on the right)
 
 M. JAURÈS. — I maintain that absolutely.
 
@@ -2985,19 +2985,19 @@ When one has seen that this idol, so gloriously painted and so superb, when one 
 
 (Hear, hear! hear, hear! on the extreme left)
 
-... When one has seen that it was rotten, that it contained only dishonour, treason, intrigue, lies...
+... When one has seen that it was rotten, that it contained only dishonor, treason, intrigue, lies...
 
-(Prolonged murmurs at the centre and on the right)
+(Prolonged murmurs at the center and on the right)
 
 M. LASIES. — Long live the army! (Noise on the left)
 
-Several members on the right and at the centre. — Yes! long live the army! (Interruptions on the left)
+Several members on the right and at the center. — Yes! long live the army! (Interruptions on the left)
 
 M. RIBOT. —
 
 ... Then, militarism received a mortal blow and the social revolution lost nothing thereby.
 
-There is how you speak of the army in France. (Protests on the extreme left. — Applause at the centre and on the right)
+There is how you speak of the army in France. (Protests on the extreme left. — Applause at the center and on the right)
 
 M. DE PRESSENSÉ. — Not of the army, of militarism!
 
@@ -3005,7 +3005,7 @@ M. RIBOT. — Well! I pity the Government obliged to follow you as it has done.
 
 (M. Walter interrupts violently amid the noise.)
 
-(Vigorous protests at the centre and on the right. — Cries: Order. — Prolonged noise)
+(Vigorous protests at the center and on the right. — Cries: Order. — Prolonged noise)
 
 M. LE PRÉSIDENT. — I call M. Walter to order. (Noise)
 
@@ -3017,7 +3017,7 @@ M. LE PRÉSIDENT. — Gentlemen, there are words which the dignity of an assembl
 
 On the right. — Censure!
 
-M. LE PRÉSIDENT. — You insist on a word I did not hear. (Interruptions at the centre and on the right)
+M. LE PRÉSIDENT. — You insist on a word I did not hear. (Interruptions at the center and on the right)
 
 Several members on the right. — But we heard it, we!
 
@@ -3031,7 +3031,7 @@ M. ROGER-BALLU. — It is an ignominy!
 
 M. LIEUTENANT-COLONEL ROUSSET. — Let us go.
 
-(A great number of members of the centre and the right prepare to leave the hall of sittings. — Prolonged agitation)
+(A great number of members of the center and the right prepare to leave the hall of sittings. — Prolonged agitation)
 
 M. LASIES. — Monsieur Ribot, do not continue.
 
@@ -3053,11 +3053,11 @@ M. LIEUTENANT-COLONEL ROUSSET. — M. Walter said that there were p......... (1)
 
 M. WALTER. — I ask for the floor.
 
-M. LE PRÉSIDENT. — The floor is given to M. Walter. (Vigorous murmurs and protests at the centre and on the right) Permit M. Walter to explain himself.
+M. LE PRÉSIDENT. — The floor is given to M. Walter. (Vigorous murmurs and protests at the center and on the right) Permit M. Walter to explain himself.
 
 M. WALTER. — For the needs of your cause, (Noise on the right) you wished to hear something other than what I said. (Vigorous protests on the same benches)
 
-I repeat my words: I said that one has never attacked the army as a whole, but those who, in the army, like Esterhazy, were p......... (Applause on various benches on the extreme left — Vigorous interruptions on the right and at the centre. — Prolonged noise)
+I repeat my words: I said that one has never attacked the army as a whole, but those who, in the army, like Esterhazy, were p......... (Applause on various benches on the extreme left — Vigorous interruptions on the right and at the center. — Prolonged noise)
 
 M. LE PRÉSIDENT. — I call you to order with inscription in the procès-verbal.
 
@@ -3073,9 +3073,9 @@ The floor is given to M. Ribot.
 
 M. RIBOT. — Gentlemen, I have only remounted the tribune out of deference for M. the president of the Chamber, for I had finished what I had to say.
 
-I was closing by sincerely pitying M. the president of the council, M. the minister of war, and this unhappy country which could certainly with better fortune not be thus troubled (Applause at the centre and on various benches) by all this violent and disorderly policy.
+I was closing by sincerely pitying M. the president of the council, M. the minister of war, and this unhappy country which could certainly with better fortune not be thus troubled (Applause at the center and on various benches) by all this violent and disorderly policy.
 
-The day before yesterday, M. the minister of war, who was not present at the sitting where there was being discussed however a bill of law concerning his department, took the floor at the tribune of a radical newspaper [and let fall] some of the words he allowed to drop. He said: I obey the public invitation and I depart from my natural role of guardian of national defence to make politics, and what politics!
+The day before yesterday, M. the minister of war, who was not present at the sitting where there was being discussed however a bill of law concerning his department, took the floor at the tribune of a radical newspaper [and let fall] some of the words he allowed to drop. He said: I obey the public invitation and I depart from my natural role of guardian of national defense to make politics, and what politics!
 
 He said:
 
@@ -3083,13 +3083,13 @@ Yes, in this country of France there is a sentiment of generosity, but today we 
 
 There is the language M. the minister of war held! (Hear, hear! hear, hear! on the extreme left) That pleases you?
 
-Who then was speaking a few months ago of this country of appeasement and of concord? There is in what derisory fashion one answers these words of peace. You wish to push to the end all your advantages, to trouble this country down to its deepest masses. So be it! but the day when you reawaken it, it will judge your policy; it will judge you, monsieur le ministre de la guerre, and the disastrous policy by which you compromise all the gravest interests of France. (Vigorous applause at the centre and on various benches. — The speaker, on returning to his bench, receives the congratulations of a great number of his colleagues)
+Who then was speaking a few months ago of this country of appeasement and of concord? There is in what derisory fashion one answers these words of peace. You wish to push to the end all your advantages, to trouble this country down to its deepest masses. So be it! but the day when you reawaken it, it will judge your policy; it will judge you, monsieur le ministre de la guerre, and the disastrous policy by which you compromise all the gravest interests of France. (Vigorous applause at the center and on various benches. — The speaker, on returning to his bench, receives the congratulations of a great number of his colleagues)
 
 M. MAGNIAUDÉ. — I ask for the floor on my order of the day.
 
 M. LE PRÉSIDENT. — The floor is given to M. the president of the council.
 
-M. LE PRÉSIDENT DU CONSEIL, minister of the interior and of religions. — Before the last words spoken by M. Ribot, who clearly repelled the policy of the cabinet and put the question on the political terrain, the Government might have hesitated... (Exclamations at the centre and on the right)
+M. LE PRÉSIDENT DU CONSEIL, minister of the interior and of religions. — Before the last words spoken by M. Ribot, who clearly repelled the policy of the cabinet and put the question on the political terrain, the Government might have hesitated... (Exclamations at the center and on the right)
 
 The pure and simple order of the day in fact left subsisting the Government's declarations and was not contrary to it; that is why I say that before M. Ribot's intervention, the Government could hesitate in the thought of gathering on the pure and simple order of the day a greater number of republican votes. (Hear, hear! hear, hear!)
 
@@ -3109,37 +3109,37 @@ M. MAGNIAUDÉ. — I shall tell you, my dear colleague.
 
 That certainly earns us very many speeches that I listen to with attention and that I even reread. But I deplore that the radical party and the radical-socialist party are in some sense stifled between these two policies which do not represent the opinion of the country's majority. (Hear, hear! hear, hear! on the right) Our party is a party of reforms and, in this Chamber, one is busy with everything except reforms. (Applause on various benches on the left)
 
-If M. Jaurès, like M. Lasies, have new facts to present in the Dreyfus affair, they have only, it seems to me, to submit them to M. the keeper of the seals who will do what is necessary. But when we see what is happening in this Chamber today, and concerning this affair whose debate is not even opened, judge what it will be afterwards when this debate is reopened. (Applause on various benches on the left)
+If M. Jaurès, like M. Lasies, have new facts to present in the Dreyfus affair, they have only, it seems to me, to submit them to M. the keeper of the seals who will do what is necessary. But when we see what is happening in this Chamber today, and concerning this affair whose debate is not even opened, judge what it will be afterward when this debate is reopened. (Applause on various benches on the left)
 
 In the course of the magnificent speeches we have heard, the beautiful word of justice was pronounced at different times. Justice! we call for it with all our wishes; but we call for it particularly for the people who always wait with an inexhaustible patience that I admire. We have only one means of achieving this justice, it is to study good and wise laws and to discuss them with all the maturity they demand. These laws are in our minds and in our hearts, but to succeed in carrying them through, we must envisage clearly the goal we propose for ourselves. To reach it, we must follow the straight path, without letting ourselves be diverted into the thorny paths down which we are being led...
 
 On the extreme left. — These are mere words!
 
-M. MAGNIAUDÉ. — ... by taking up the Dreyfus affair again which has, you will admit, only a very distant relation with fiscal and social reforms. (Applause at the centre and on various benches)
+M. MAGNIAUDÉ. — ... by taking up the Dreyfus affair again which has, you will admit, only a very distant relation with fiscal and social reforms. (Applause at the center and on various benches)
 
 In closing, I can do no better than to evoke the memory of the so lofty and so wise words of our very distinguished president, M. Léon Bourgeois, when he said on 28 May 1900:
 
 I am among those who desire, whoever they may be at present, whether a party, or the partisans of a certain policy, who may be interested in reviving and agitating the Dreyfus affair. They are those who perceive in the phases which accompanied it and which will begin again if it should be reborn, a weakening for the Republic itself.
 
-I am therefore resolved, added the honourable M. Bourgeois,
+I am therefore resolved, added the honorable M. Bourgeois,
 
 to combat and condemn every act by which the Government might try to resuscitate the Dreyfus affair.
 
 (Applause)
 
-It is these words so wise, so clear-sighted, so impregnated with the purest patriotism, that I ask you today to confirm by voting the order of the day which I had the honour to deposit on the desk of the Chamber. (Hear, hear! hear, hear!)
+It is these words so wise, so clear-sighted, so impregnated with the purest patriotism, that I ask you today to confirm by voting the order of the day which I had the honor to deposit on the desk of the Chamber. (Hear, hear! hear, hear!)
 
 M. ÉMILE CHAUTEMPS. — I ask for the floor.
 
 M. LE PRÉSIDENT. — The floor is given to M. Charles Bos.
 
-M. CHARLES BOS. — The honourable M. Ribot has just said that a political group very close to that of the honourable M. Jaurès had decided first of all that if the affair which was the object of the Rennes trial were evoked apropos of the validation of M. Syveton, it would close the debate with the pure and simple order of the day. I recognise that M. Ribot could believe himself authorised to speak thus. It is exact, in fact, that a communication was made to the press, I know not by whom, saying that the group to which I have alluded had voted this order of the day.
+M. CHARLES BOS. — The honorable M. Ribot has just said that a political group very close to that of the honorable M. Jaurès had decided first of all that if the affair which was the object of the Rennes trial were evoked apropos of the validation of M. Syveton, it would close the debate with the pure and simple order of the day. I recognize that M. Ribot could believe himself authorized to speak thus. It is exact, in fact, that a communication was made to the press, I know not by whom, saying that the group to which I have alluded had voted this order of the day.
 
 But I must re-establish the facts.
 
 The group dealt with the debate that was to be raised by M. Jaurès, but it took no decision. Each of its members reserved to himself to take a resolution following the revelations M. Jaurès would bring. The facts are re-established exactly and I do not believe that any of the members of our group having attended this meeting can register denial of what I have just said.
 
-The honourable M. Ribot spoke just now of the amnesty. His language ought to be listened to by all the world if one did not wish to interpret against us alone the amnesty voted three years ago by the Chamber.
+The honorable M. Ribot spoke just now of the amnesty. His language ought to be listened to by all the world if one did not wish to interpret against us alone the amnesty voted three years ago by the Chamber.
 
 The commission was singularly imprudent in hearing MM. Lemaître and Judet, who had nothing to do with the Syveton election, and it is certain that if the commission had not gathered these interested depositions, M. Jaurès would not have brought this debate to the tribune. (Various movements)
 
@@ -3153,9 +3153,9 @@ M. ÉMILE CHAUTEMPS. — I wish to make a simple declaration in the name of some
 
 M. the president of the council, by his declarations, has shifted the debate. Just now we were called to vote on the question brought to the tribune by M. Jaurès, and we did not wish to follow M. Jaurès. It is now a question of general policy and we remain in agreement with the Government. (Hear, hear! hear, hear! on various benches)
 
-But it must be well known, we are very numerous in this Chamber, infinitely more numerous still in the country, who have the firm purpose of holding ourselves, as regards the Dreyfus affair, to that word of a former minister of war: "The incident is closed." (Applause on various benches. — Various movements at the centre)
+But it must be well known, we are very numerous in this Chamber, infinitely more numerous still in the country, who have the firm purpose of holding ourselves, as regards the Dreyfus affair, to that word of a former minister of war: "The incident is closed." (Applause on various benches. — Various movements at the center)
 
-Another consideration permits us to vote the motivated order of the day which the Government adopts: it is that, to hold to the letter of this order of the day, it is simply a question of taking note of the declarations of M. the minister of war, and not of approving them. (Ironic exclamations at the centre and on the extreme left)
+Another consideration permits us to vote the motivated order of the day which the Government adopts: it is that, to hold to the letter of this order of the day, it is simply a question of taking note of the declarations of M. the minister of war, and not of approving them. (Ironic exclamations at the center and on the extreme left)
 
 Eh yes! we shall take note of the declarations of general André without approving them, and if we wished just now to vote the pure and simple order of the day, it was precisely because we did not approve the minister of war for having engaged us light-heartedly in an inquiry that was not asked of him. (Various movements) The declaration of M. the president of the council transforms the vote we are about to cast into a vote on the general policy of the cabinet, and we are more than ever resolved to support this policy. (Applause on the left and on various benches)
 
@@ -3179,7 +3179,7 @@ The fifth draft resolution is M. Astier's.
 
 Is the pure and simple order of the day maintained?
 
-At the centre. — Yes! yes!
+At the center. — Yes! yes!
 
 M. LE PRÉSIDENT DU CONSEIL, minister of the interior and of religions. — The Government rejects the pure and simple order of the day.
 
@@ -3193,7 +3193,7 @@ There is the meaning we attach to the pure and simple order of the day.
 
 If that is the meaning M. Chapuis attaches to his order of the day, I am quite ready, wishing the Chamber to be able to pronounce itself with clarity, to withdraw our order of the day, by voting on M. Chapuis's order of the day and asking for division.
 
-You cannot ask me to give a vote of confidence to the Government; if I had wished to give it lately, I could have done so, but I never had this temptation; you consider that the attitude it held in this sitting is not of a nature to make me change resolution. The majority may renew its confidence in the ministry; it will renew it as often as it wishes until the day when it perceives where it is being led, that is its affair and not mine. I shall not vote confidence, but I am ready to spare a trouble to this country... (Interruptions on the extreme left. — Applause at the centre) yes, there is something which weighs more for me than the question of whether M. Combes shall remain a few weeks more on the benches of the ministry, that is a contingent question; there is a much graver question, it is to know whether the country is going to be troubled anew against its will, because you know it as well as I; well, if you wish, I shall withdraw my order of the day and shall myself ask you to vote the second part of the order of the day of M. Chapuis; it will be the order of the day of 1900 that will be recalled to this Chamber and consecrated anew. But it will be also the condemnation and repudiation of the initiative taken by M. Jaurès. (Applause at the centre and on the right. — Interruptions on the left)
+You cannot ask me to give a vote of confidence to the Government; if I had wished to give it lately, I could have done so, but I never had this temptation; you consider that the attitude it held in this sitting is not of a nature to make me change resolution. The majority may renew its confidence in the ministry; it will renew it as often as it wishes until the day when it perceives where it is being led, that is its affair and not mine. I shall not vote confidence, but I am ready to spare a trouble to this country... (Interruptions on the extreme left. — Applause at the center) yes, there is something which weighs more for me than the question of whether M. Combes shall remain a few weeks more on the benches of the ministry, that is a contingent question; there is a much graver question, it is to know whether the country is going to be troubled anew against its will, because you know it as well as I; well, if you wish, I shall withdraw my order of the day and shall myself ask you to vote the second part of the order of the day of M. Chapuis; it will be the order of the day of 1900 that will be recalled to this Chamber and consecrated anew. But it will be also the condemnation and repudiation of the initiative taken by M. Jaurès. (Applause at the center and on the right. — Interruptions on the left)
 
 M. LE PRÉSIDENT. — The pure and simple order of the day is withdrawn.
 
@@ -3203,7 +3203,7 @@ M. CHAPUIS. — I ask for the floor.
 
 M. LE PRÉSIDENT. — The floor is given to M. Chapuis.
 
-M. CHAPUIS. — After the declarations that have been made by the Government, telling us that it had no intention, in consulting the dossier, of reopening the affair (Murmurs at the centre and on the right) and of beginning again here discussions which divide the country, I have deposited an order of the day. Contrary to the personal opinion of M. Ribot, I have confidence in the Government, I approve its policy. It presented us with a law against the congregations, and in honour of having voted it. (Interruptions on the right) That is my affair; you make the policy that suits you, I make that which seems good to me.
+M. CHAPUIS. — After the declarations that have been made by the Government, telling us that it had no intention, in consulting the dossier, of reopening the affair (Murmurs at the center and on the right) and of beginning again here discussions which divide the country, I have deposited an order of the day. Contrary to the personal opinion of M. Ribot, I have confidence in the Government, I approve its policy. It presented us with a law against the congregations, and in honor of having voted it. (Interruptions on the right) That is my affair; you make the policy that suits you, I make that which seems good to me.
 
 Desiring above all that the Dreyfus affair not leave the judicial domain, I thought I should indicate it in the order of the day. I consider that the Chamber can vote it; we shall affirm in this way on the one hand the confidence we have in the Government we support; we shall affirm on the other hand the necessity of not reopening before Parliament an affair that has so divided us. (Hear, hear! hear, hear! on the left)
 
@@ -3279,9 +3279,9 @@ For adoption . . . . . . . . . . . . . 212
 
 Against . . . . . . . . . . . . . . . . . 318
 
-The Chamber of Deputies has not adopted. (Applause at the centre and on the right)
+The Chamber of Deputies has not adopted. (Applause at the center and on the right)
 
-M. CHAPUIS. — I ask for priority in favour of my order of the day.
+M. CHAPUIS. — I ask for priority in favor of my order of the day.
 
 M. LE PRÉSIDENT. — Priority was asked, in the second place, by M. Magniaudé. Does he insist?
 
@@ -3323,11 +3323,11 @@ For adoption . . . . . . . . . . . . 367
 
 Against . . . . . . . . . . . . . . . . 178
 
-The Chamber of Deputies has adopted. (Applause at the centre and on various benches)
+The Chamber of Deputies has adopted. (Applause at the center and on various benches)
 
 M. LE PRÉSIDENT. — I consult the Chamber on the substance.
 
-At the centre. — We ask for the division.
+At the center. — We ask for the division.
 
 M. LE PRÉSIDENT. — Division is asked for after the words:
 
@@ -3511,7 +3511,7 @@ M. Dunaime, recorded as having voted against in the above ballot, declares he ha
 
 BALLOT
 
-On priority in favour of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan.
+On priority in favor of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan.
 
 Number of voters . . . . . . . . . 500
 
@@ -3553,7 +3553,7 @@ But, after verification, these numbers have been rectified in conformity with th
 
 BALLOT
 
-On priority in favour of the order of the day of M. Chapuis
+On priority in favor of the order of the day of M. Chapuis
 
 Number of voters . . . . . . . . . 472
 
@@ -3723,13 +3723,13 @@ But, after verification, these numbers have been rectified in conformity with th
 
 Rectifications entered in the *Journal officiel* of Thursday 9 April:
 
-It is by reason of a material error that the name of M. the marquis de l'Estourbeillon does not appear in any of the categories of the ballot of 7 April on the whole of the order of the day of M. Chapuis; the honourable member had voluntarily abstained and his name was to be transferred to the list of members not having taken part in the vote in lieu and place of that of M. l'Estourbeillon who, regularly excused, appears moreover in the list of those absent on leave.
+It is by reason of a material error that the name of M. the marquis de l'Estourbeillon does not appear in any of the categories of the ballot of 7 April on the whole of the order of the day of M. Chapuis; the honorable member had voluntarily abstained and his name was to be transferred to the list of members not having taken part in the vote in lieu and place of that of M. l'Estourbeillon who, regularly excused, appears moreover in the list of those absent on leave.
 
 In the ballot of 7 April on the conclusions of the commission of inquiry tending to the validation of the electoral operations of the second arrondissement of Paris:
 
 M. Capéran, recorded as having voted for, declares he had intended to vote against.
 
-In the ballot of 7 April, on priority in favour of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan:
+In the ballot of 7 April, on priority in favor of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan:
 
 M. Jehanin declares that he was recorded by mistake as having voted for, and that in reality he had voted against.
 
@@ -3739,7 +3739,7 @@ M. Paul Meunier declares that he was recorded by mistake as having voted against
 
 M. Isnard declares that he was recorded by mistake as not having taken part in the vote, and that in reality he had voted for.
 
-In the ballot of 7 April, on priority in favour of the order of the day of M. Chapuis:
+In the ballot of 7 April, on priority in favor of the order of the day of M. Chapuis:
 
 M. Capéran declares that he was recorded by mistake as not having taken part in the vote, and that in reality he had voted for.
 
@@ -3789,11 +3789,11 @@ M. Paul Lerolle makes the same declaration.
 
 M. Debaune declares that he was recorded by mistake as having voted against, and that in reality he had voted for.
 
-M. Cloarec, prevented from attending the sitting of 7 April, declares that, if he had been present, contrary to what was recorded by mistake, he would have voted: 1° for priority in favour of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan; 2° for priority in favour of the second part of the order of the day of M. Chapuis; 3° for the same order of the day; as having voted against the whole of the same order of the day, and that had he been present, he would have voted against in the first two ballots and abstained in the third.
+M. Cloarec, prevented from attending the sitting of 7 April, declares that, if he had been present, contrary to what was recorded by mistake, he would have voted: 1° for priority in favor of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan; 2° for priority in favor of the second part of the order of the day of M. Chapuis; 3° for the same order of the day; as having voted against the whole of the same order of the day, and that had he been present, he would have voted against in the first two ballots and abstained in the third.
 
-M. Carpot declares that he was recorded by mistake, in the ballots of 7 April, as having voted for priority in favour of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan, as having voted against priority in favour of the order of the day of M. Chapuis, and as having abstained on the whole of the same order of the day, and that in reality he had abstained in the first two ballots and had voted for in the last.
+M. Carpot declares that he was recorded by mistake, in the ballots of 7 April, as having voted for priority in favor of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan, as having voted against priority in favor of the order of the day of M. Chapuis, and as having abstained on the whole of the same order of the day, and that in reality he had abstained in the first two ballots and had voted for in the last.
 
-In the ballot of the same day on priority in favour of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan, M. François Arago declares that he was recorded by mistake as not having taken part in the vote and that in reality he had voted against.
+In the ballot of the same day on priority in favor of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan, M. François Arago declares that he was recorded by mistake as not having taken part in the vote and that in reality he had voted against.
 
 Rectifications entered in the *Journal officiel* of Saturday 11 April:
 
@@ -3801,15 +3801,15 @@ In the ballot of 7 April on the second part of the order of the day of M. Chapui
 
 M. Emmanuel Arène declares that he was recorded by mistake as having voted for, and that in reality he had abstained.
 
-In the ballot of 7 April on priority in favour of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan:
+In the ballot of 7 April on priority in favor of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan:
 
 M. Gervais (Seine) declares that he was recorded by mistake as having voted against, and that in reality he had voted for.
 
-M. Buyat declares that he was recorded, in the ballots of 7 April, as having voted for priority in favour of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan, as not having taken part in the vote on priority in favour of the order of the day of M. Chapuis; as having voted against priority in favour of the order of the day of M. Chapuis, and that in reality he had intended to abstain in the first and second ballots and to vote for in the three others.
+M. Buyat declares that he was recorded, in the ballots of 7 April, as having voted for priority in favor of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan, as not having taken part in the vote on priority in favor of the order of the day of M. Chapuis; as having voted against priority in favor of the order of the day of M. Chapuis, and that in reality he had intended to abstain in the first and second ballots and to vote for in the three others.
 
 Rectifications entered in the *Journal officiel* of Sunday 12 April:
 
-In the ballot of 7 April on priority in favour of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan:
+In the ballot of 7 April on priority in favor of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan:
 
 M. Saumande declares that he was recorded by mistake as having voted for, and that in reality he had voted against.
 
@@ -3817,17 +3817,17 @@ In the ballot of 7 April on the whole of the order of the day of M. Chapuis:
 
 M. Claude Rajon declares that he was recorded by mistake as not having taken part in the vote, and that in reality he had voted for.
 
-M. Albert Sarraut declares that, momentarily absent from the hall of sittings, he was recorded in the ballots of 7 April, as having abstained on priority in favour of the order of the day of M. Chapuis and on the second part of the same order of the day, and that if he had been present, he would have voted against in the first two ballots and abstained in the third.
+M. Albert Sarraut declares that, momentarily absent from the hall of sittings, he was recorded in the ballots of 7 April, as having abstained on priority in favor of the order of the day of M. Chapuis and on the second part of the same order of the day, and that if he had been present, he would have voted against in the first two ballots and abstained in the third.
 
 Rectifications entered in the *Journal officiel* of Wednesday 15 April:
 
-It is by reason of a material error that M. d'Estournelles de Constant is recorded as having been absent from the ballots of the sitting of 7 April. In reality, the honourable member had voted for priority in favour of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan, priority in favour of the order of the day of M. Chapuis; he had abstained on the second part as well as on the whole.
+It is by reason of a material error that M. d'Estournelles de Constant is recorded as having been absent from the ballots of the sitting of 7 April. In reality, the honorable member had voted for priority in favor of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan, priority in favor of the order of the day of M. Chapuis; he had abstained on the second part as well as on the whole.
 
-M. Mas, recorded in the sitting of 7 April as having abstained on priority in favour of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan, declares that he was absent at the moment of the ballot and that, had he been present, he would have voted for. The honourable member declares likewise that, recorded as having voted against the priority of the order of the day of M. Chapuis he would have voted against had he been present. Finally, recorded as having voted for the second part of the order of the day of M. Chapuis, he would have voted against.
+M. Mas, recorded in the sitting of 7 April as having abstained on priority in favor of the order of the day of MM. Jaurès, Henri Brisson, Jean Codet and Maujan, declares that he was absent at the moment of the ballot and that, had he been present, he would have voted for. The honorable member declares likewise that, recorded as having voted against the priority of the order of the day of M. Chapuis he would have voted against had he been present. Finally, recorded as having voted for the second part of the order of the day of M. Chapuis, he would have voted against.
 
 Rectifications entered in the *Journal officiel* of Thursday 16 April:
 
-M. Peureux declares that he had been prevented from attending the sitting of 7 April and that, had he been present, he would have abstained in the ballot on the validation of the electoral operations of the second arrondissement of Paris. The honourable member declares likewise that he would have voted against the priority of the order of the day of M. Jaurès and for the priority of the order of the day of M. Chapuis.
+M. Peureux declares that he had been prevented from attending the sitting of 7 April and that, had he been present, he would have abstained in the ballot on the validation of the electoral operations of the second arrondissement of Paris. The honorable member declares likewise that he would have voted against the priority of the order of the day of M. Jaurès and for the priority of the order of the day of M. Chapuis.
 
 ───
 

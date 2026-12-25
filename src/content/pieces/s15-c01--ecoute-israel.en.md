@@ -1169,7 +1169,7 @@ And of the ulcer with its gaping mouth
 Devouring every eye,  
 As on the day of night falling upon Mitsraim,  
 Pharaoh said: "I have not seen this Elohim!"  
-Then behold, a grey dawn  
+Then behold, a gray dawn  
 Rose slowly under the hand of Moses;  
 And from all Mitsraim a murmur rose,  
 When at the edges of the black sky the gold of the sun appeared;  
@@ -1282,8 +1282,8 @@ And God said: "Look!" And behold,
 Job, lying in filth,  
 Saw with his eyes touched by Elohim,  
 A sea. And the sea opened.  
-And the floods, ploughed by the unknown force  
-Of an invisible plough,  
+And the floods, plowed by the unknown force  
+Of an invisible plow,  
 Rose face to face in two walls of blue day;  
 And the ploughshare furrowed the vanished waves  
 With a peaceful furrow where the Hebrews walked.
@@ -1585,7 +1585,7 @@ God said to his prophet:
 But when the man of God had climbed to the summit,  
 He saw in death only the horror of ending.  
 For at the feet of Moses  
-Slept the grey line  
+Slept the gray line  
 Of the Promised Land;  
 And in the clear of evening,  
 He knew the misery  

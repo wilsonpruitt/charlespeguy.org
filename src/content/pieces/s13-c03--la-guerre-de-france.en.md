@@ -1298,7 +1298,7 @@ Six soldiers of the 113th of the line were found frozen the other night in the t
 
 Reassure yourself, dear mother, the life we lead is tiring, but I bear it very well so far… For some time we no longer work at night, that is a great point, for we need a little sleep.
 
-The cold is very rigorous. Our poor soldiers have pitiful looks. One must have the courage not to remain still a minute, not to sit down, not to fall asleep. It is even better to avoid approaching the fire, for afterwards the cold seems even sharper.
+The cold is very rigorous. Our poor soldiers have pitiful looks. One must have the courage not to remain still a minute, not to sit down, not to fall asleep. It is even better to avoid approaching the fire, for afterward the cold seems even sharper.
 
 We leave here each morning at daybreak, and do not come back until night to eat. We take during the day only a very small piece of bread and chocolate.
 

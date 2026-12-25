@@ -306,7 +306,7 @@ Paul to Alix
 
 *Rome, 8 Sept. 72.*
 
-Among the habitués of our eating-house, one of the most original is Doctor Schiff, an American half French and first cousin of the celebrated neurologist. He has for Rome a veritable passion; he finds everything there admirable, the Romans, the Roman women, their types, their filth, and their manners. It is certain that the Hippopotamus is becoming almost clean; the doctor prefers the old *osterie* where they throw the bones on the beaten earth and where the hostess turns the salad with her hands. — Materialist, sceptic, socialist, and philanthropist, the doctor does much good around him, he is very learned and is an excellent republican. (1)
+Among the habitués of our eating-house, one of the most original is Doctor Schiff, an American half French and first cousin of the celebrated neurologist. He has for Rome a veritable passion; he finds everything there admirable, the Romans, the Roman women, their types, their filth, and their manners. It is certain that the Hippopotamus is becoming almost clean; the doctor prefers the old *osterie* where they throw the bones on the beaten earth and where the hostess turns the salad with her hands. — Materialist, skeptic, socialist, and philanthropist, the doctor does much good around him, he is very learned and is an excellent republican. (1)
 
 (1) It is he who saved me afterward from a continual fever, called a larvated fever, of which the Academy's physician had understood nothing.
 
@@ -770,7 +770,7 @@ We have received your letter, dear child; I thank you and am grateful to you for
 
 The price that has been promised you for your copy is inferior to that which is given to most analogous works. You will have spent three thousand francs to do it; the remuneration is only just… You may be grateful to M. Ch. Blanc for his confidence, but it is recognizing it very badly to wish to fasten on him a part of the responsibility. Now he can say: "I was ignorant of it." When I have made him your confidence, he will no longer be able to.
 
-I went to consult M. Juif; you know his affection for you, in memory of his son (a friend of Paul's, dead during the first siege of Paris); you know also his discretion; I was therefore able to make him our confidences. He is a stubborn radical, that one; he is no centre-left. Well, I have the chagrin to tell you that he finds you even more radically in the wrong than we do. I read him your letter. He finds that you are partly right in what you say of the exploit, but that Thiers is the necessary man at this moment. Without him, we should perhaps no longer have the Republic. "But what relation has M. Thiers's manner of persevering with your son's picture? What! because there are vexations, crimes even, committed under this government, your son will refuse to deliver to it a work! But in what way does he serve it?"
+I went to consult M. Juif; you know his affection for you, in memory of his son (a friend of Paul's, dead during the first siege of Paris); you know also his discretion; I was therefore able to make him our confidences. He is a stubborn radical, that one; he is no center-left. Well, I have the chagrin to tell you that he finds you even more radically in the wrong than we do. I read him your letter. He finds that you are partly right in what you say of the exploit, but that Thiers is the necessary man at this moment. Without him, we should perhaps no longer have the Republic. "But what relation has M. Thiers's manner of persevering with your son's picture? What! because there are vexations, crimes even, committed under this government, your son will refuse to deliver to it a work! But in what way does he serve it?"
 
 With Alix we said: M. Thiers leans too much to the right, Paul cannot deliver his picture; oh, if he leaned to the left, it would be quite different, but he remains in equilibrium, so he keeps it.
 
@@ -901,7 +901,7 @@ My poor darling, but you really have the air of a criminal who imagines that eve
 
 There is talk of revising certain judgments, I have been told; yours would probably be among those annulled; but until then, for the love of heaven, keep quiet! Send your picture as soon as possible, I shall await its arrival, and I shall know well how to bring the journey to its end. You will have to go afterward to wait at Florence, that will rest you.
 
-Your father has spoken of your affair to M. Belin, councillor of the prefecture. The latter said to him: "Let your son accept commissions then as long as he is given any. The future is ours; what he does, he does well for the Republic."
+Your father has spoken of your affair to M. Belin, councilor of the prefecture. The latter said to him: "Let your son accept commissions then as long as he is given any. The future is ours; what he does, he does well for the Republic."
 
 *4:30.*
 
@@ -958,7 +958,7 @@ I greatly long to see your picture; I am sure that it will be one of the best co
 
 In the matter of politics, you must know the good news: the abdication of Amadeo and the proclamation of the Republic in Spain. The right is bristling.
 
-I go to paint at the Louvre on Thursday and Friday; my grisaille has been done for a long time, but M. Bourdon (1) does not come to let me put on the glazes; he becomes a driveller and a bore. He claims that there are hardnesses in my flesh-tints and makes me put on scumblings of white and vermilion; he stuffs it in everywhere, it destroys the drawing, and it must be done over. Then he makes me put on glazes again which he butters with his fingers, going beyond all the contours.
+I go to paint at the Louvre on Thursday and Friday; my grisaille has been done for a long time, but M. Bourdon (1) does not come to let me put on the glazes; he becomes a driveler and a bore. He claims that there are hardnesses in my flesh-tints and makes me put on scumblings of white and vermilion; he stuffs it in everywhere, it destroys the drawing, and it must be done over. Then he makes me put on glazes again which he butters with his fingers, going beyond all the contours.
 
 (1) Friend of M. Gleyre and a skilled copyist; he was a man of systems.
 
@@ -1168,7 +1168,7 @@ Alix to her brother Paul
 
 Here once again the journey to Italy is delayed, and this time (you are going to be vexed with me about it), it is I who am the cause of it. You already know that M. Bouillette was proposing a marriage for me to mama. As I had divined at once, it is indeed Édouard Lockroy who is in question. You know that I have no desire to remarry, and it is solely because it is Lockroy, whose ideas are so conformable to ours, that I decide to give a sequel to this project. All that we know of him so far is in his favor. You see already that he holds in no way to fortune, and yet his position is fine enough to allow him to make a rich marriage. He wants, he has told M. Bouillette, a wife who is reasonable enough to accept his position with all the disagreeable consequences that may flow from it, that is to say, prison, duels, exile perhaps; he wants a soul who understands and shares his opinions. He heard me spoken of at M. Bouillette's and desired to know me. Before our seeing each other, I wished him to be informed of what had happened to Henri, and now, within a few days, there will probably be a solemn interview. You think how worried I should be. Is there anything more difficult than such a position? I laugh at it, for I imagine that it is not I who am in question. He is 35 years old, but appears 30. According to M. Bouillette, he is an only son: his father, formerly director of the Théâtre-Français, has a rather fine fortune; the son is received as the child of the house at Victor Hugo's; you see that I should be there in full radicalness.
 
-I should be, good for nothing as I am, in great difficulty, for I have no worldly experience. The wife of a municipal councillor must be able to do the honors; now, as fashion has it that I would be a poor figure for this office… and then, he too has the right not to find me to his taste. Louise is greatly interested in this romance, and poor Bonti always has a worry for one of her children.
+I should be, good for nothing as I am, in great difficulty, for I have no worldly experience. The wife of a municipal councilor must be able to do the honors; now, as fashion has it that I would be a poor figure for this office… and then, he too has the right not to find me to his taste. Louise is greatly interested in this romance, and poor Bonti always has a worry for one of her children.
 
 When I manage to persuade myself that it is serious, I am tempted to find that it is too much so. However, I feel myself stronger than I have ever been, and if I accepted, it would be because I should believe myself sure of being the wife that this brave fellow so disinterested is seeking.
 
@@ -1370,7 +1370,7 @@ What unforeseen events! (1) I have sent you a mass of newspapers which must have
 
 (1) The triumph of the right, Thiers overthrown.
 
-For my part, I find what is happening very unfortunate. Fortunately the three monarchist parties, which came to an understanding to overthrow Thiers, will not be in agreement for long. Already they are making Mac-Mahon feel that he has taken a mannequin, and they have not allowed him to take a minister suspected of being centre-left. You can have no idea to what point the right detests Thiers. *La Patrie* calls him "a baneful man, a petroleur; it is impossible to bear him in France, he must be expelled." Let them arrange it among themselves!
+For my part, I find what is happening very unfortunate. Fortunately the three monarchist parties, which came to an understanding to overthrow Thiers, will not be in agreement for long. Already they are making Mac-Mahon feel that he has taken a mannequin, and they have not allowed him to take a minister suspected of being center-left. You can have no idea to what point the right detests Thiers. *La Patrie* calls him "a baneful man, a petroleur; it is impossible to bear him in France, he must be expelled." Let them arrange it among themselves!
 
 The money is ready to pay the Prussians; on that side all will go well; if we could once for all be rid of them, it would be a great relief and we should have a freer hand. The troops are confined to barracks, there are only a few patrols by precaution.
 

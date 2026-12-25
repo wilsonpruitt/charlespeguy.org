@@ -533,7 +533,7 @@ Now mud must not cross the threshold of the door.
 
 When the guest arrives at the host's let him simply wipe his feet before entering  
 
-Let him enter clean and with clean feet and let him afterwards  
+Let him enter clean and with clean feet and let him afterward  
 Not always think of his feet and of the mud of his feet.  
 
 Now you are my guests, says God, and I am surely worth that God who was the God of guests.  
@@ -609,7 +609,7 @@ And for not having committed them.
 When you have passed over your sins, you make them as great as mountains, says God.  
 It is at the moment of passing them that one must see that they are indeed mountains and that they are dreadful.  
 
-You are virtuous afterwards. Be then virtuous before  
+You are virtuous afterward. Be then virtuous before  
 And during.  
 
 The hour that strikes has struck. The day that passes has passed. Tomorrow alone remains, and the day after tomorrow
@@ -964,7 +964,7 @@ When he has said to me those three or four words.
 
 When he has begun by making march before him those three or four words.  
 
-Afterwards he can continue, he can say to me what he will.  
+Afterward he can continue, he can say to me what he will.  
 You understand, I am disarmed.  
 And my son knew it well.
 
@@ -1446,7 +1446,7 @@ They are my own men. Am I going to set about
 
 Decimating my own men.
 
-I should make a fine battle, afterwards.
+I should make a fine battle, afterward.
 
 Oh I know well that they are not perfect.
 
@@ -2700,7 +2700,7 @@ being already old.
 
 Jeannette
 
-And he had had a coat of many colours made for him.
+And he had had a coat of many colors made for him.
 
 Madame Gervaise
 
@@ -2796,7 +2796,7 @@ He said this in the design of drawing him out of their hands, and of giving him 
 
 Madame Gervaise
 
-As soon then as he was come near his brothers, they took off his coat of many colours which covered him down to the bottom;
+As soon then as he was come near his brothers, they took off his coat of many colors which covered him down to the bottom;
 
 Jeannette
 
@@ -2922,7 +2922,7 @@ Meanwhile the Madianites sold Joseph into Egypt.
 
 A man had twelve sons. Now the one he loved more than all the others (Israel loved Joseph more than
 
-all his other children, because he had had him being already old, and he had had a coat of many colours made for him) that very one was a slave in Egypt and he believed that he was dead.
+all his other children, because he had had him being already old, and he had had a coat of many colors made for him) that very one was a slave in Egypt and he believed that he was dead.
 
 Now it is for that very reason that he had later that great joy.
 
@@ -2954,7 +2954,7 @@ He changed also his name, and called him in the Egyptian tongue…
 
 Jeannette
 
-…the Saviour of the World.
+…the Savior of the World.
 
 Madame Gervaise
 
@@ -2974,11 +2974,11 @@ There was also stored away in all heaven this great abundance of graces.
 
 Madame Gervaise
 
-For there was so great a quantity of wheat, that it equalled the sand of the sea, and that it could not even be measured.
+For there was so great a quantity of wheat, that it equaled the sand of the sea, and that it could not even be measured.
 
 Jeannette
 
-For there was so great a quantity of graces, that it equalled the sand of the sea, and that it could not even be measured.
+For there was so great a quantity of graces, that it equaled the sand of the sea, and that it could not even be measured.
 
 Madame Gervaise
 
@@ -3084,7 +3084,7 @@ And people came from all the provinces into Egypt to buy something to live on, a
 
 Jeannette
 
-in the rigour of this famine.
+in the rigor of this famine.
 
 Meanwhile Jacob having heard that wheat was being sold in Egypt, said to his children: Why do you neglect (it)?
 
@@ -3296,7 +3296,7 @@ Finally take your brother with you, and go to that man.
 
 Jeannette
 
-I pray my God the almighty to make him favourable to you, that he send back with you your brother whom he holds prisoner, and Benjamin: meanwhile I shall remain alone, as though I were without children.
+I pray my God the almighty to make him favorable to you, that he send back with you your brother whom he holds prisoner, and Benjamin: meanwhile I shall remain alone, as though I were without children.
 
 Madame Gervaise
 
@@ -3346,7 +3346,7 @@ They answered him: Our father your servant is still alive, and he keeps well: an
 
 Jeannette
 
-Joseph raising his eyes saw Benjamin his brother, son of Rachel his mother, and said to them: Is this the youngest of your brothers of whom you spoke to me? My son, he added, I pray God that he be always favourable to you.
+Joseph raising his eyes saw Benjamin his brother, son of Rachel his mother, and said to them: Is this the youngest of your brothers of whom you spoke to me? My son, he added, I pray God that he be always favorable to you.
 
 Madame Gervaise
 
@@ -3424,7 +3424,7 @@ Joseph said to them: Why have you acted thus? Do you not know that there is no o
 
 Jeannette
 
-Judah said to him: What shall we answer my Lord? What shall we say to him, and what can we represent to him with any shadow of justice for our defence? God has found the iniquity of your servants. We are all the slaves of my Lord, we and the one on whom the cup has been found.
+Judah said to him: What shall we answer my Lord? What shall we say to him, and what can we represent to him with any shadow of justice for our defense? God has found the iniquity of your servants. We are all the slaves of my Lord, we and the one on whom the cup has been found.
 
 Madame Gervaise
 
@@ -3506,7 +3506,7 @@ He spoke to them softly, and said to them: Come near to me. And having drawn nea
 
 Fear not and grieve not for having sold me into this country: for God has sent me into Egypt before you for your salvation.
 
-It is already two years since the famine began upon the earth, and there remain yet five, during which one will be able neither to plough nor to gather.
+It is already two years since the famine began upon the earth, and there remain yet five, during which one will be able neither to plow nor to gather.
 
 God has made me come here before you, to preserve your life, and so that you may have provisions to subsist on.
 
@@ -3526,7 +3526,7 @@ And having cast himself on the neck of Benjamin his brother to embrace him, he w
 
 Joseph embraced also all his brothers, he wept over each of them; and after that they took heart to speak to him.
 
-At once there spread a great rumour throughout all the Court of the King, that Joseph's brothers had come. Pharaoh rejoiced at it with all his house.
+At once there spread a great rumor throughout all the Court of the King, that Joseph's brothers had come. Pharaoh rejoiced at it with all his house.
 
 And he told Joseph to give this order to his brothers: Load your asses with wheat, return to Canaan;
 
@@ -3636,7 +3636,7 @@ The King having asked him what age he was:
 
 Jeannette
 
-he answered him: It is a hundred and thirty years that I have been a traveller, and this little number of years, which has not come to equalling that of the years of my fathers, has been crossed with many evils.
+he answered him: It is a hundred and thirty years that I have been a traveler, and this little number of years, which has not come to equaling that of the years of my fathers, has been crossed with many evils.
 
 Madame Gervaise
 
@@ -3654,7 +3654,7 @@ He lived there seventeen years; and the whole time of his life was one hundred a
 
 As he saw that the day of his death was approaching, he called his son Joseph, and said to him: If I have found grace before you, put your hand under my thigh, and give me this mark of the kindness that you have for me, of promising me with truth, that you will not bury me in Egypt;
 
-but that I shall rest with my fathers; that you shall transport me out of this country, and shall put me in the sepulchre of my ancestors. Joseph answered him: I shall do what you command me.
+but that I shall rest with my fathers; that you shall transport me out of this country, and shall put me in the sepulcher of my ancestors. Joseph answered him: I shall do what you command me.
 
 Swear it to me then, said Jacob. And while Joseph was swearing, Israel adored God, turning toward the head of his bed.
 
@@ -3666,7 +3666,7 @@ And
 
 He made them also this commandment, and said to them: I am going to be reunited to my people; bury me with my fathers in the double cavern that is in the field of Ephron the Hittite.
 
-which looks toward Mambre in the country of Canaan, and which Abraham bought of Ephron the Hittite, with all the field where it is, to have his sepulchre there.
+which looks toward Mambre in the country of Canaan, and which Abraham bought of Ephron the Hittite, with all the field where it is, to have his sepulcher there.
 
 It is there that he was buried with Sarah his wife. It is also where Isaac was buried with Rebecca his wife, and where Leah is still buried.
 
@@ -3686,7 +3686,7 @@ Was found again upon the throne,
 
 Governing the house of Pharaoh
 
-And revictualling all the kingdom of Egypt.
+And revictualing all the kingdom of Egypt.
 
 And the one of Jesus on the contrary, (it is always the contrary),
 
@@ -3698,7 +3698,7 @@ The one of Jesus was found again as he came back from governing a flock of swine
 
 And I think that his thirty or forty pigs,
 
-He was revictualling them with acorns and perhaps with some filthy slop.
+He was revictualing them with acorns and perhaps with some filthy slop.
 
 It is thus, my child. Thus is the old, thus is the new testament.
 
@@ -3950,7 +3950,7 @@ and the step. She alone leads to the threshold but she does not cross the
 
 threshold, she does not pass the doorway. She does not prolong herself within the castle. But the quadrangular castle of the new testament Opens at this threshold and the long avenue of poplars does not
 
-continue there. But the court of honour opens there, and the buildings of the
+continue there. But the court of honor opens there, and the buildings of the
 
 castle. And the beautiful perron for going up and the quadrangular
 
@@ -4443,7 +4443,7 @@ honey came from the very streams. And having gone as far as the Brook-of-the-clu
 
 they cut down a branch of vine with its cluster, which two men bore upon a pole. They took also pomegranates and figs of that place,
 
-which was afterwards called Nehel-escol, the Brook-of-the- Cluster, because the children of Israel carried thence that cluster of grapes.
+which was afterward called Nehel-escol, the Brook-of-the- Cluster, because the children of Israel carried thence that cluster of grapes.
 
 They told them: We came into the land whither you sent us, and where there truly flow streams of milk and honey, as one may know by these fruits.
 
@@ -4719,7 +4719,7 @@ Shall not have unfolded, shall not have unwrinkled souls. And that the rack itse
 
 won, Is not the same as that which has never been lost. And that a whitened paper is not a white paper. And that a whitened fabric is not a white cloth. And that a whitened soul is not a white soul. And that the closest to me will be these milky white
 
-children Who have never known anything of life and have done nothing of existence But receive a good stroke of the sabre, I mean placed at the right moment.
+children Who have never known anything of life and have done nothing of existence But receive a good stroke of the saber, I mean placed at the right moment.
 
 At that time, the Angel of the Lord appeared in a dream to Joseph, saying: Arise, and take thy child, and his mother, and flee into Egypt, and stay there until I tell thee. For it shall come to pass that Herod will seek the child to destroy him. Who arising, took the child, and his mother, by night, and withdrew into Egypt: and he stayed there until the death of Herod: that what was said by the Lord speaking through his Prophet might be fulfilled: Out of Egypt have I called my son. Then Herod, seeing that he had been mocked by the Magi entered into a great wrath, and sent to kill all the children, who were in Bethlehem, and in all its country, from two years old and under, according to the time which he had inquired of the Magi. Then was fulfilled what was said by the Prophet Jeremy saying: Vox in Rama audita est, ploratus et ululatus multus: Rachel plorans filios suos, et noluit consolari, quia non sunt.
 
@@ -4865,7 +4865,7 @@ and the young man, and the lion, and the bull, and the eagle;
 
 Nemo, no one, that is to say not even Peter the Founder;
 
-And not even those who met death fighting for the deliverance of the Holy Sepulchre;
+And not even those who met death fighting for the deliverance of the Holy Sepulcher;
 
 Nemo poterat dicere canticum, no one could utter
 
@@ -4909,7 +4909,7 @@ So many others have died on lost roads in
 
 lost plains marching to the deliverance of the
 
-Holy Sepulchre. Loins broken, lying on the ground, dying of fatigue. Dying of hunger, dying of thirst, dying of sand. Ribs cracked, laid on the ground, eighteen hundred
+Holy Sepulcher. Loins broken, lying on the ground, dying of fatigue. Dying of hunger, dying of thirst, dying of sand. Ribs cracked, laid on the ground, eighteen hundred
 
 leagues from their castle. Dying of their wounds. Drained of their blood like
 
@@ -4919,7 +4919,7 @@ drank, and that was lost in the sand, Until the resurrection of the bodies). So 
 
 So many others set out, so many others died. Dead of battle, dead of misery, dead of leprosy. And to so many others.
 
-(And they had set out for the deliverance of the Holy Sepulchre. And they found Only the kingdom of God and life eternal).
+(And they had set out for the deliverance of the Holy Sepulcher. And they found Only the kingdom of God and life eternal).
 
 To so many others. To all those other witnesses, to all those
 
@@ -4981,7 +4981,7 @@ came That a horde of brute soldiers, who were doing their
 
 trade, OF THE HOLY INNOCENTS (But who were exceeding it perhaps a little) A rush of brutes passed, sorts of gendarmes,
 
-ogres as in fairy tales, Bogeymen for children. Bearing sabres which were like great cutlasses. And these were the soldiers of Herod. A rush, a tumult. A din, arms rolled up.
+ogres as in fairy tales, Bogeymen for children. Bearing sabers which were like great cutlasses. And these were the soldiers of Herod. A rush, a tumult. A din, arms rolled up.
 
 A clamor. Cries. Teeth. Gleaming looks. Women fleeing, women biting As they always bite when they are not
 
@@ -5215,7 +5215,7 @@ He had not yet at the corners the fold of not being able to forget.
 
 He still ignored, as man he ignored the vicissitudes. He ignored, as man he ignored what will leave
 
-an eternal trace, the crown of thorns and the reed sceptre, and that frightful agony of Calvary, and that agony still more frightful of the evening before on the mount of Olives. Like them he was a vase of alabaster That no trace had yet soiled, No dregs of any foam. And it is the sixth reason, says God, and the seventh, they
+an eternal trace, the crown of thorns and the reed scepter, and that frightful agony of Calvary, and that agony still more frightful of the evening before on the mount of Olives. Like them he was a vase of alabaster That no trace had yet soiled, No dregs of any foam. And it is the sixth reason, says God, and the seventh, they
 
 remind me of my son. As he was if he had not changed since, when he
 

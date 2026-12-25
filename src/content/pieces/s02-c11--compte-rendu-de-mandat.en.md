@@ -48,7 +48,7 @@ My cousin looked at him steadily, recognized his man — the one who would prete
 
 — You are wrong. If all those who call themselves socialists gave up bad drink, the true social revolution would be advanced by more than seventy-one years. We are cowards.
 
-— I am wrong, I am wrong, but do you know, sir, that you are a singular man. You are something new, you are. You are a man who has audacity. You are teaching me new words. A new word. You claim that I am wrong. Do you know that you are the first person who has ever dared to tell me I am wrong? When I go see the municipal councillors in my district, at election time, they do not tell me I am wrong; they always tell me I am right, that they share my opinion, that I must vote for them. Never has a district councillor, nor a departmental councillor, nor a deputy told me I was wrong. And yet these are men placed high, capable men, freely chosen by the votes of their fellow citizens. They must know a little more about it than you do. Why do you also say that there are capitalists who have themselves called socialists? Never have M. de Rothschild, M. Lebaudy, M. Schneider, or M. Chagot had themselves called revolutionary socialists.
+— I am wrong, I am wrong, but do you know, sir, that you are a singular man. You are something new, you are. You are a man who has audacity. You are teaching me new words. A new word. You claim that I am wrong. Do you know that you are the first person who has ever dared to tell me I am wrong? When I go see the municipal councilors in my district, at election time, they do not tell me I am wrong; they always tell me I am right, that they share my opinion, that I must vote for them. Never has a district councilor, nor a departmental councilor, nor a deputy told me I was wrong. And yet these are men placed high, capable men, freely chosen by the votes of their fellow citizens. They must know a little more about it than you do. Why do you also say that there are capitalists who have themselves called socialists? Never have M. de Rothschild, M. Lebaudy, M. Schneider, or M. Chagot had themselves called revolutionary socialists.
 
 — Nor is it them I meant to speak of. But we have journalists who draw ten, twelve, and fifteen hundred francs.
 
@@ -482,6 +482,6 @@ We looked at each other, dumbfounded.
 
 This word had a prodigious effect on my cousin. The whole time my two friends had been declining to answer, he had been beaming, waiting for the schoolteacher. But at the word "patriotic" he gave a prodigious start.
 
-— So it is true, he roared with terrible fury, I had been told all right that you were betraying the Republic! You are going to vote for a filthy nationalist, for a militarist, for this Comte de Caraman whose tricolour posters I have seen on the road.
+— So it is true, he roared with terrible fury, I had been told all right that you were betraying the Republic! You are going to vote for a filthy nationalist, for a militarist, for this Comte de Caraman whose tricolor posters I have seen on the road.
 
-— No, the tricolour posters were M. l'abbé Louis Georges's. I am going to vote for M. Olivier Bascou, candidate of the republican defence. He is the one who put on a poster: patriot above all, in letters as thick as your finger.
+— No, the tricolor posters were M. l'abbé Louis Georges's. I am going to vote for M. Olivier Bascou, candidate of the republican defense. He is the one who put on a poster: patriot above all, in letters as thick as your finger.

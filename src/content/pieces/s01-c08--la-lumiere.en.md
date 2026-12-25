@@ -14,7 +14,7 @@ wordCount: 7198
 
 #### To our Master Villiers de l'Isle-Adam
 
-**Light**: He who loses his eyes loses the beauty of the Universe and remains like a man who would be enclosed alive in a sepulchre where there would be movement and life.  
+**Light**: He who loses his eyes loses the beauty of the Universe and remains like a man who would be enclosed alive in a sepulcher where there would be movement and life.  
 — Leonardo da Vinci
 
 ---
@@ -273,7 +273,7 @@ Reims hesitated: Zachée accused him of cowardice: "Will you not inform his moth
 
 — I am afraid of losing his friendship.
 
-Clément wrote to him: "Rejoice, if you love me. I am like a man who would emerge from a sepulchre where he had been enclosed alive. I had never heard a sound, smelled a flower, touched a happy form. — All my senses are opening to life: it seems to me that I see."
+Clément wrote to him: "Rejoice, if you love me. I am like a man who would emerge from a sepulcher where he had been enclosed alive. I had never heard a sound, smelled a flower, touched a happy form. — All my senses are opening to life: it seems to me that I see."
 
 Zachée: "You see indeed. Nature is enveloping him with her spells."
 

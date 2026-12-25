@@ -222,7 +222,7 @@ Crainquebille tried to tell him his story, which was not easy for him, as he was
 
 "Hmm! Hmm! I don't see any of that in the file."
 
-Then, with some weariness, he said, stroking his blond moustache:
+Then, with some weariness, he said, stroking his blond mustache:
 
 "In your interest, it might be better to confess. For my part, I consider your system of absolute denial to be signally unwise."
 
@@ -467,7 +467,7 @@ Crouching in his cart, above the poisoned waters, in the company of spiders, rat
 
 He got up and went out into the street. It was barely past eleven. The weather was bitter and black. A drizzle was falling, colder and more penetrating than rain. Rare passersby slid along the walls.
 
-Crainquebille walked along the church of Saint-Eustache and turned into the rue Montmartre. It was deserted. A guardian of the peace stood rooted on the sidewalk at the apse of the church, under a gas lamp, and one could see, around the flame, a fine reddish rain falling. The constable received it on his hood. He looked frozen, but whether he preferred the light to the darkness, or was tired of walking, he stayed under his streetlight, and perhaps made of it a companion, a friend. This trembling flame was his only company in the solitary night. His immobility did not seem entirely human; the reflection of his boots on the wet sidewalk, which resembled a lake, prolonged him downward and gave him from a distance the look of an amphibious monster, half emerged from the waters. Closer up, hooded and armed, he had a monastic and military air. The heavy features of his face, still enlarged by the shadow of the hood, were peaceful and sad. He had a thick, short, gray moustache. He was an old cop, a man of about forty.
+Crainquebille walked along the church of Saint-Eustache and turned into the rue Montmartre. It was deserted. A guardian of the peace stood rooted on the sidewalk at the apse of the church, under a gas lamp, and one could see, around the flame, a fine reddish rain falling. The constable received it on his hood. He looked frozen, but whether he preferred the light to the darkness, or was tired of walking, he stayed under his streetlight, and perhaps made of it a companion, a friend. This trembling flame was his only company in the solitary night. His immobility did not seem entirely human; the reflection of his boots on the wet sidewalk, which resembled a lake, prolonged him downward and gave him from a distance the look of an amphibious monster, half emerged from the waters. Closer up, hooded and armed, he had a monastic and military air. The heavy features of his face, still enlarged by the shadow of the hood, were peaceful and sad. He had a thick, short, gray mustache. He was an old cop, a man of about forty.
 
 Crainquebille approached him softly and, in a hesitant, weak voice, said to him:
 

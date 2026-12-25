@@ -24,7 +24,7 @@ Comrade Émile Boivin has severely pointed out to us that I mentioned him twice 
 
 #### To our Master Villiers de l'Isle-Adam
 
-He who loses his eyes loses the beauty of the Universe and remains like a man who would be enclosed alive in a sepulchre where there would be movement and life.  
+He who loses his eyes loses the beauty of the Universe and remains like a man who would be enclosed alive in a sepulcher where there would be movement and life.  
 — Leonardo da Vinci
 
 ---

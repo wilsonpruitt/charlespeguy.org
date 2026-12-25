@@ -28,7 +28,7 @@ Our free subscribers had become dear to us.
 
 Carefully recruited, they read us attentively. They circulated the cahiers among those around them. The discontinuation of free subscriptions should therefore be seen only as a provisional expedient forced upon us by the extremity of our poverty. We have truly exhausted our finances, and the time has come to jettison some ballast. By maintaining free subscriptions that were so costly to us for as long as we did, we truly gave all that could be asked of us.
 
-The greatest advantage we can henceforth offer our poor subscribers is the propaganda subscription, at eight francs. We accept payment of these eight francs in monthly instalments of one or two francs. Several of our former free subscribers have already taken out propaganda subscriptions payable in monthly instalments. Several of our former free subscribers have also organised collective subscriptions — that is, subscriptions paid by several persons who arrange things among themselves. Groups are odious when they are meeting-places for blather, envy, and authority; they are invaluable when they are centres of work, reading, and freedom.
+The greatest advantage we can henceforth offer our poor subscribers is the propaganda subscription, at eight francs. We accept payment of these eight francs in monthly installments of one or two francs. Several of our former free subscribers have already taken out propaganda subscriptions payable in monthly installments. Several of our former free subscribers have also organized collective subscriptions — that is, subscriptions paid by several persons who arrange things among themselves. Groups are odious when they are meeting-places for blather, envy, and authority; they are invaluable when they are centers of work, reading, and freedom.
 
 We have been able to reconstitute, from our returns, a few complete first series. We sell them at the price of an ordinary subscription. We sell them only to our subscribers.
 
@@ -44,13 +44,13 @@ We must give up publishing an index of the first two series at the end of this y
 
 [Catalogue of available publications omitted]
 
-We must regretfully forgo publishing at the end of this month the financial statement we are obliged to produce. We shall prepare it for the end of the school year, at the end of July or the beginning of August. We can already believe that this statement will not be unfavourable.
+We must regretfully forgo publishing at the end of this month the financial statement we are obliged to produce. We shall prepare it for the end of the school year, at the end of July or the beginning of August. We can already believe that this statement will not be unfavorable.
 
 The very serious appeal we recently addressed to our friends and subscribers had the singular result that our friends and subscribers redoubled their effective zeal on our behalf. Not one of them said: Since things are getting difficult, I shall leave. But most of them said: Since things are getting difficult, let us work harder. By this result we learned that the common cowards had not waited for this moment to abandon us.
 
 We renew this appeal today, and we do not wish there to be any misunderstanding about the meaning we give it.
 
-Everything leads us to believe that from the third series onward, the Cahiers will be financially self-sustaining. They will live by their own means. I mean by this that the proceeds from extraordinary subscriptions and regular monthly subscriptions, from benefactor subscriptions, ordinary subscriptions, and propaganda subscriptions, reinforced by the profits we make from the bookshop trade, will cover expenses. The growth of subscriptions has been marvellous. We had 263 firm subscribers at the end of the first series. We now have approximately 1,200. We have thus gained at least 1,000 subscribers, since we had at least 100 cancellations at the beginning of the second series.
+Everything leads us to believe that from the third series onward, the Cahiers will be financially self-sustaining. They will live by their own means. I mean by this that the proceeds from extraordinary subscriptions and regular monthly subscriptions, from benefactor subscriptions, ordinary subscriptions, and propaganda subscriptions, reinforced by the profits we make from the bookshop trade, will cover expenses. The growth of subscriptions has been marvelous. We had 263 firm subscribers at the end of the first series. We now have approximately 1,200. We have thus gained at least 1,000 subscribers, since we had at least 100 cancellations at the beginning of the second series.
 
 The level of subscriptions has very honestly progressed. We have five or six benefactor subscriptions, approximately 600 ordinary subscriptions, and approximately 600 propaganda subscriptions.
 
@@ -74,15 +74,15 @@ The first operation dates from 15 February 1901.
 
 The figures in the first column are the number of volumes we purchased from publishers for our subscribers. The figures in the second column represent the sums we received from our subscribers for the volumes we sold them.
 
-If one considers that our bookshop service has barely begun to operate, and that it began operating in the least favourable months, one will be pleased with this first result. Such a beginning allows us to hope that from the next school year, in the good months of October, November, December, and January, we shall do a great deal of business.
+If one considers that our bookshop service has barely begun to operate, and that it began operating in the least favorable months, one will be pleased with this first result. Such a beginning allows us to hope that from the next school year, in the good months of October, November, December, and January, we shall do a great deal of business.
 
-It is known that the bookshop's profits are paid in their entirety into the budget of the cahiers. We repeat that the bookshop of the cahiers costs the cahiers nothing but labour. Under these conditions we can estimate the profit at approximately one-fifth of the selling price. This is to say that since its founding, the bookshop of the cahiers has brought in to the cahiers, which sorely needed it, approximately two hundred and fifty francs — roughly half the cost of manufacturing an ordinary cahier.
+It is known that the bookshop's profits are paid in their entirety into the budget of the cahiers. We repeat that the bookshop of the cahiers costs the cahiers nothing but labor. Under these conditions we can estimate the profit at approximately one-fifth of the selling price. This is to say that since its founding, the bookshop of the cahiers has brought in to the cahiers, which sorely needed it, approximately two hundred and fifty francs — roughly half the cost of manufacturing an ordinary cahier.
 
 We ask all our subscribers to please purchase all their books from the bookshop of the cahiers.
 
 There is every advantage for us in this arrangement.
 
-We have for our cahiers a staff and overhead expenses. Without increasing either this staff or these overhead expenses, we can handle commissions for all books for all our subscribers. The staff in service is freely and entirely devoted to the cahiers. The punctual administrator who so perfectly organised the administration of our publications has no less punctually organised the administration of the bookshop.
+We have for our cahiers a staff and overhead expenses. Without increasing either this staff or these overhead expenses, we can handle commissions for all books for all our subscribers. The staff in service is freely and entirely devoted to the cahiers. The punctual administrator who so perfectly organized the administration of our publications has no less punctually organized the administration of the bookshop.
 
 We accept subscriptions to all periodicals at no charge. And this operation is greatly to our advantage.
 
@@ -104,7 +104,7 @@ Those of our subscribers who intend to place large orders may deposit sums with 
 
 To make our work easier, we ask our subscribers to send us order sheets or cards with precisely stated requests.
 
-To make certain choices easier for them, we announce new publications. We cannot undertake to announce specialised new publications. But among the thousands of books that appear each year, there are at most fifty that every honest person and every honest society ought to have in their library. We announce these honest books, not by judging and absolving them, but by saying, as briefly and as well as we can, whenever we can, what is in them. Which is to say that we most often proceed by means of quotations, tables of contents, and summaries.
+To make certain choices easier for them, we announce new publications. We cannot undertake to announce specialized new publications. But among the thousands of books that appear each year, there are at most fifty that every honest person and every honest society ought to have in their library. We announce these honest books, not by judging and absolving them, but by saying, as briefly and as well as we can, whenever we can, what is in them. Which is to say that we most often proceed by means of quotations, tables of contents, and summaries.
 
 We draw our subscribers' attention to the parasitic nature of ordering elsewhere the books they have learned about only through us.
 
@@ -188,9 +188,9 @@ REPORT ON OUR MANDATE
 
 We read in *Le Socialiste*, the central organ of the Parti ouvrier français, in the issue of 9–16 June:
 
-> *Le Loiret* — Orléans. — Citizen Lucien Roland, member of the National Council, gave a talk on the situation of the socialist party in France to the social studies group. After this talk, a reading was given of a pamphlet in which a certain Péguy tries to be clever by criticising the members of the social studies group of Orléans. The following resolution, proposed, was voted unanimously:
+> *Le Loiret* — Orléans. — Citizen Lucien Roland, member of the National Council, gave a talk on the situation of the socialist party in France to the social studies group. After this talk, a reading was given of a pamphlet in which a certain Péguy tries to be clever by criticizing the members of the social studies group of Orléans. The following resolution, proposed, was voted unanimously:
 >
-> The members of the social studies group, having taken note of a certain publication in which a M. Charles Péguy gives free rein to his malice by stupidly criticising the activists, declare that they attach no importance to this gossip, congratulate the Parti Ouvrier français for having been, in recent times, the faithful guardian of true socialism, and affirm that citizen Roland has always faithfully fulfilled the various mandates entrusted to him at the congresses.
+> The members of the social studies group, having taken note of a certain publication in which a M. Charles Péguy gives free rein to his malice by stupidly criticizing the activists, declare that they attach no importance to this gossip, congratulate the Parti Ouvrier français for having been, in recent times, the faithful guardian of true socialism, and affirm that citizen Roland has always faithfully fulfilled the various mandates entrusted to him at the congresses.
 >
 > The group further decides to support, in the forthcoming legislative elections, a clearly socialist and revolutionary candidacy.
 
@@ -210,7 +210,7 @@ We have received this letter:
 
 I maintain my position.
 
-I am preparing a memorandum to definitively ensure my personal defence and that of the cahiers. This memorandum will not be published in the series of the cahiers.
+I am preparing a memorandum to definitively ensure my personal defense and that of the cahiers. This memorandum will not be published in the series of the cahiers.
 
 Charles Péguy
 

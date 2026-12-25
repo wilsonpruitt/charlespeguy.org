@@ -310,7 +310,7 @@ Right up to the foot of the cross, it is this scorn
 Right up to the foot of death and it is the brusqueness  
   
 Of the executioner, of the troop and of the government,  
-It is the cold of the sepulchre and it is the burial,  
+It is the cold of the sepulcher and it is the burial,  
 The arms of Jesus are the disarmament;  
   
 The affront and the outrage, there is his industry,  
@@ -393,7 +393,7 @@ It is that brow which love and grace surround,
 And the eternal flower that flowers upon his skin;  
   
 The pearl that comes down upon his lessened face  
-And that comes to moisten his shrivelled tongue,  
+And that comes to moisten his shriveled tongue,  
 There is his strongbox and his jewel-trade;  
   
 The arms of Jesus are our forfeiture,  

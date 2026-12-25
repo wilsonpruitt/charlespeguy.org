@@ -174,7 +174,7 @@ Citizen Frebourg (P.O.S.R.). — I propose that the bureau we have just elected 
 
 Citizen Journoud (Federation of Saône-et-Loire). — I propose to the French section to decide, as a general rule, that the bureau which has presided over a session shall no longer be eligible for re-election. (Various movements. Uproar.)
 
-Citizen Tanger (P.S.R.). — We cannot, citizens, constitute our bureau before the mandates of the delegates have been verified. Let us verify them first: we shall elect the bureau afterwards. (Applause from the P.O.F. and the P.S.R.)
+Citizen Tanger (P.S.R.). — We cannot, citizens, constitute our bureau before the mandates of the delegates have been verified. Let us verify them first: we shall elect the bureau afterward. (Applause from the P.O.F. and the P.S.R.)
 
 Citizen Devernay (P.O.F.). — Citizens, I do not put in doubt the good faith of anyone. But we, in the North, where our Federation is so strong, have habits of organization. I am quite willing to believe that all the mandates are regular; that is possible. But it is none the less true that they must be examined before we can take a valid decision. (Approbations on the benches of the P.O.F. and P.S.R.)
 
@@ -259,7 +259,7 @@ Citizen Pete Curran, president of the English section. (1) — The English secti
 
 Citizen Hyndman, of the English section. (1) — May it be permitted me, before we listen to the fraternal greeting of our comrades from abroad, to address to the German delegates a word of sympathy and condolence for the loss they have suffered and which the international proletariat has suffered in the person of our regretted Liebknecht. (All the congress-members rise and approve by unanimous applause the words of our comrade.) ... Liebknecht lives at this moment in this assembly. (Applause.) French, English, Belgian, Italian, etc. socialists, let us all send our greeting to the widow of Liebknecht and to the German comrades. (Long emotion. All the delegates are standing acclaiming the memory of Liebknecht.)
 
-[note: (1) Of the Independent Labour Party (party of Keir Hardie).]
+[note: (1) Of the Independent Labor Party (party of Keir Hardie).]
 
 [note: (1) Of the Social-democratic Federation.]
 
@@ -520,7 +520,7 @@ Citizen Pete Curran. (2) — I took part in the verification of the mandates of 
 
 [note: (1) Of the Social-democratic Federation (party of Hyndman).]
 
-[note: (2) Of the Independent Labour Party (party of Keir Hardie).]
+[note: (2) Of the Independent Labor Party (party of Keir Hardie).]
 
 The delegate of Austria, Karpeles. — I indicate that for Austria, it is the same thing as for England: Parliament has just been dissolved; the Socialist Party must prepare for the electoral campaign which is soon going to open, and it has been under the necessity of holding back a certain part of its forces in the country. The Austrian delegation is composed of ten delegates: the political organizations count five of them, the workers' syndicates two, the workers' groups of the different industries count three. There have been no contestations concerning their mandates, which have all been accepted. (Applause.)
 
@@ -999,7 +999,7 @@ Session of Wednesday 26 September 1900
 
 The session is opened at ten o'clock, under the presidency of citizen Vandervelde (Belgium), assisted by citizen Adler (Austria).
 
-The president. — Comrades, the order of the day has been fixed thus: We shall finish the discussion begun yesterday, that is to say the discussion on the report of the third commission; then, immediately afterwards, we shall undertake the discussion of the report of the ninth commission on political alliances and the eventual participation of a socialist in a bourgeois ministry. (Movement.) On the subject of the mode of voting on the different reports, the bureau has found itself unanimous in proposing the following measures: to accord to each of the nationalities two votes, and when, unhappily, one of the nationalities finds itself irreducibly divided into two fractions, to give to each of these fractions one vote. The sanction of these divisions will therefore be to neutralize in the vote the opinion of such countries. (1)
+The president. — Comrades, the order of the day has been fixed thus: We shall finish the discussion begun yesterday, that is to say the discussion on the report of the third commission; then, immediately afterward, we shall undertake the discussion of the report of the ninth commission on political alliances and the eventual participation of a socialist in a bourgeois ministry. (Movement.) On the subject of the mode of voting on the different reports, the bureau has found itself unanimous in proposing the following measures: to accord to each of the nationalities two votes, and when, unhappily, one of the nationalities finds itself irreducibly divided into two fractions, to give to each of these fractions one vote. The sanction of these divisions will therefore be to neutralize in the vote the opinion of such countries. (1)
 
 [note: (1) This mode of voting constitutes a generalization of what had been done in 1896: France had then been divided into two groups; the Guesdists were then the allies of Jaurès against the Blanquists, the Allemanists, and the syndicate delegates, who formed the majority of the delegation; the two currents were regarded as equivalent and France was neutralized, as it is going to be again at the Congress of 1900.]
 
@@ -1193,7 +1193,7 @@ I say, in favor of this socialist unity which is the desire, the ideal, and the 
 
 And under these conditions, is agreement not possible? Is it not natural? Is it not inevitable? Evidently yes, it will come about in France as in the other countries. Two weeks ago I was in Rome, at our national Congress; I presented the same resolution that I present here, and I was defeated by the current represented by my friend Turati; but we were brothers and friends the next day as on the eve.
 
-At present one could say, could one not, looking at the left side and the right side: See how united they are!... Yes, during the international Congress! (Laughter) like the clericals and the nationalists during the Exposition! Well, we socialists, we say to you: Forget questions of personalities to remember the proletarian roots of the universal mass of workers; and let this attitude of peace and conciliation not be like the oil one spreads on the sea to have a moment of fleeting calm, only afterwards to see the storm unleashed with greater violence — at the National Congress. You must, French comrades, forget, I repeat, questions of personalities, and take a bath of health and regeneration in the deep, collective mass of the French proletariat. (Renewed applause)
+At present one could say, could one not, looking at the left side and the right side: See how united they are!... Yes, during the international Congress! (Laughter) like the clericals and the nationalists during the Exposition! Well, we socialists, we say to you: Forget questions of personalities to remember the proletarian roots of the universal mass of workers; and let this attitude of peace and conciliation not be like the oil one spreads on the sea to have a moment of fleeting calm, only afterward to see the storm unleashed with greater violence — at the National Congress. You must, French comrades, forget, I repeat, questions of personalities, and take a bath of health and regeneration in the deep, collective mass of the French proletariat. (Renewed applause)
 
 That is why the ninth commission wanted to do the inverse of Solomon's judgment, and instead of cutting in two the French Socialist Party, it wanted to gather it together and unite it.
 
@@ -1494,7 +1494,7 @@ It has been said at the Congress that it is vague; that is true; I would have li
 
 Comrade Guesde found in the Kautsky resolution admirable things; I also found some there. I am notably happy that international socialism has dared to say before the world that the triumph of the working class will be a slow, long, and painful work! (Applause on the right)
 
-The characteristic side of the resolution is not, in my view, all that Guesde found in it: it is this one phrase, in my opinion. It is the working class daring to avow to itself that it will take a long time and that every day and every minute, it will be necessary to be on the breach for the definitive triumph. (Renewed applause on the right) From this point of view, today's Congress breaks with the past. One could believe that we were like the Church, which says: Believe in God, and the rest will be given to you in heaven; — one could believe that we were like the bourgeoisie, which says: Believe in liberty, and the rest will be given to you besides; — and that we were saying: Believe in the Revolution, and the rest shall be given to you afterwards...
+The characteristic side of the resolution is not, in my view, all that Guesde found in it: it is this one phrase, in my opinion. It is the working class daring to avow to itself that it will take a long time and that every day and every minute, it will be necessary to be on the breach for the definitive triumph. (Renewed applause on the right) From this point of view, today's Congress breaks with the past. One could believe that we were like the Church, which says: Believe in God, and the rest will be given to you in heaven; — one could believe that we were like the bourgeoisie, which says: Believe in liberty, and the rest will be given to you besides; — and that we were saying: Believe in the Revolution, and the rest shall be given to you afterward...
 
 Well, from today, international socialism says: Prepare yourselves for the great final day; but enter into action every day and every minute; and leave no means of propaganda unused. (Lively applause on the right)
 

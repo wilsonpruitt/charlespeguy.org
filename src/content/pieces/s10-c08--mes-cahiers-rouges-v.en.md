@@ -595,7 +595,7 @@ The absent, those who have been replaced, are somewhere. Out there. Perhaps it i
 
 — In eight days — or later.
 
-Among our typesetters there is a fine fellow, a colossus with a muscular neck, his biceps bulging like two cannonballs. He has shoulders made for lifting a cart all by himself. Every evening, when the *Pere Duchene* is locked up, his little vanity is to take a form on each arm and walk around the workshop before going to set them on the press — those old flatbed presses that no one knows anymore today — with the same nonchalance as if he were carrying a couple of litre bottles.
+Among our typesetters there is a fine fellow, a colossus with a muscular neck, his biceps bulging like two cannonballs. He has shoulders made for lifting a cart all by himself. Every evening, when the *Pere Duchene* is locked up, his little vanity is to take a form on each arm and walk around the workshop before going to set them on the press — those old flatbed presses that no one knows anymore today — with the same nonchalance as if he were carrying a couple of liter bottles.
 
 His feats have earned our good colossus the nickname of "the Hercules."
 

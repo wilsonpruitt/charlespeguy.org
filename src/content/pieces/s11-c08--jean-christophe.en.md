@@ -837,7 +837,7 @@ di cosa alcuna, la mia risponsione
 sarebbe stata solamente AMORE
 con viso vestito d'umiltà...
 
-All Saints' Day. Grey light and cold wind outside. Christophe was at Cécile's. Cécile was near the child's cradle, over which Mme Arnaud was leaning --- she had stopped in on her way past. Christophe was dreaming. He felt that he had missed happiness; but he had no thought of complaint: he knew that happiness existed... *Sun, I have no need to see you to love you! Through these long winter days when I shiver in the dark, my heart is full of you; my love keeps me warm: I know that you are there...*
+All Saints' Day. Gray light and cold wind outside. Christophe was at Cécile's. Cécile was near the child's cradle, over which Mme Arnaud was leaning --- she had stopped in on her way past. Christophe was dreaming. He felt that he had missed happiness; but he had no thought of complaint: he knew that happiness existed... *Sun, I have no need to see you to love you! Through these long winter days when I shiver in the dark, my heart is full of you; my love keeps me warm: I know that you are there...*
 
 And Cécile was dreaming too. She gazed at the child and had come to believe that it was her own child. O blessed power of dreams, imagination that creates life! Life... What is life? It is not what cold reason and our eyes show it to be. Life is what we dream it. The measure of life is love.
 

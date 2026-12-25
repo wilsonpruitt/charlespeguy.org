@@ -340,7 +340,7 @@ No, however powerful one may be, no, whether one laughs or weeps,
 None makes you speak, none can before the hour  
 Open your cold hand,  
 O mute phantom, O our shadow, O our host,  
-Spectre always masked who follows us side by side,  
+Specter always masked who follows us side by side,  
 And whom one names tomorrow!  
 
 Oh! tomorrow, that is the great thing!  

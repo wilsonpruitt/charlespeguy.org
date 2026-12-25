@@ -277,7 +277,7 @@ He would have wished to furnish the schools the resources necessary to resolve t
 
 At the National Library, J. Vincent, an incompetent administrator, was replaced by my learned friend, Élie Reclus. This choice was excellent.
 
-At a moment when one scarcely thought of diverting oneself, Vaillant understood the educational importance of public festivities. — As to the theatres, he wished to suppress the subsidies that create privileges, and to replace the officially imposed directors by free associations among the actors.
+At a moment when one scarcely thought of diverting oneself, Vaillant understood the educational importance of public festivities. — As to the theaters, he wished to suppress the subsidies that create privileges, and to replace the officially imposed directors by free associations among the actors.
 
 ### 8
 
@@ -492,7 +492,7 @@ Dombrowski had installed his staff that day in a greenhouse, at the bottom of a 
 
 (1) Our complement was far from being full and, after long fatigues, married men had at times leave to spend the night with their families.
 
-we did not know, arrived early in the morning. The general was seated before a table covered with plans. He was a man of small stature, with a blond moustache, with pale-blue eyes, scrutinizing and penetrating behind their gold spectacles. His physiognomy was calm, impassive and energetic. He rose and gave our officers very precise instructions: "You will cross the rue Perronet. A Versailles mitrailleuse is installed at the end of this street, which it sweeps regularly. You will wait until it has fired, and you will give your men the order to cross rapidly, sheltering their heads by means of the shovels and the pickaxes. You will replace troops who have spent the whole night in the houses of the boulevard d'Argenson. The Versaillais occupy the other side of this boulevard. Pile furniture and obstacles behind the carriage doors; hang the mattresses of the bed before the windows and recommend not to raise them except to fire on the assailants. You will be replaced at the fall of night."
+we did not know, arrived early in the morning. The general was seated before a table covered with plans. He was a man of small stature, with a blond mustache, with pale-blue eyes, scrutinizing and penetrating behind their gold spectacles. His physiognomy was calm, impassive and energetic. He rose and gave our officers very precise instructions: "You will cross the rue Perronet. A Versailles mitrailleuse is installed at the end of this street, which it sweeps regularly. You will wait until it has fired, and you will give your men the order to cross rapidly, sheltering their heads by means of the shovels and the pickaxes. You will replace troops who have spent the whole night in the houses of the boulevard d'Argenson. The Versaillais occupy the other side of this boulevard. Pile furniture and obstacles behind the carriage doors; hang the mattresses of the bed before the windows and recommend not to raise them except to fire on the assailants. You will be replaced at the fall of night."
 
 These counsels were excellent; they were followed to the letter. Arrived at the corner of the rue Perronet, we waited for the mitrailleuse to have fired. The shots followed one another at short intervals, with a formidable regularity. Scarcely had the noise of the discharge been heard when we leapt forward at the run. But we were greeted by a lively fusillade. I had at my side a good young and vigorous lad named Lazergues; he fell struck by five wounds and dragged me down with him crying: "Long live the Commune!" His body had protected me; no ball had reached me. I rose briskly and we entered through the gardens into the house we were charged with defending.
 
@@ -544,7 +544,7 @@ M. Delbrouck and another gentleman, furnished with a pass from the Commune, went
 
 By what right does the Assembly come to meddle in the affairs
 
-of Paris? This flock of geese has done nothing, except evil. The Commune, itself, has burned the guillotine; its decrees are always aimed at the physical and moral improvement of the people. — The victims of Saint-Jacques have been regularized. Brigitte and Madeleine (Pape) saw them crossing the church all bewildered. They were disguised as men, with false moustaches and collars. They kept their top hat to hide their tonsure; they had a cigar in their mouth and a lady on their arm.
+of Paris? This flock of geese has done nothing, except evil. The Commune, itself, has burned the guillotine; its decrees are always aimed at the physical and moral improvement of the people. — The victims of Saint-Jacques have been regularized. Brigitte and Madeleine (Pape) saw them crossing the church all bewildered. They were disguised as men, with false mustaches and collars. They kept their top hat to hide their tonsure; they had a cigar in their mouth and a lady on their arm.
 
 Madame Milliet to M. Félix Milliet
 

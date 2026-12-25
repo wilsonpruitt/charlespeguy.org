@@ -679,7 +679,7 @@ LEWIS-BROWN, distributing effusive handshakes right and left, which the others a
 
 Thank you, gentlemen, thank you!
 
-He exits with Clodds, who returns at once. They fall silent and avoid looking at each other. Clifford chews his moustache; Miles gives a little ironic laugh; and Graham suppresses a violent gesture, looking at the door through which Lewis has left. They remain for a moment thus, humiliated and ashamed.
+He exits with Clodds, who returns at once. They fall silent and avoid looking at each other. Clifford chews his mustache; Miles gives a little ironic laugh; and Graham suppresses a violent gesture, looking at the door through which Lewis has left. They remain for a moment thus, humiliated and ashamed.
 
 CLIFFORD, irritated
 

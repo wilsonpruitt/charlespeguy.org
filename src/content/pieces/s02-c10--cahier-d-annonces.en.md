@@ -152,13 +152,13 @@ In the meantime, an incident of another order came to increase the discontent: a
 
 The students assembled, a forbidden thing; they wished "to oppose to the outrages a collective denial." A police inspector entered the meeting, which dispersed at the first summons.
 
-The repression of the offence was on this occasion extremely mild: only the chairman of the meeting and the two assessors had a few days of academic imprisonment inflicted on them, a wholly anodyne punishment. But as they wished the object of their meeting to be taken seriously and their grievances to reach the rector by some path other than a police report, those who had been punished had recourse to the tactic much employed in Russia under the name of *passive resistance*: they did not go to the prison and were excluded from the University for insubordination.
+The repression of the offense was on this occasion extremely mild: only the chairman of the meeting and the two assessors had a few days of academic imprisonment inflicted on them, a wholly anodyne punishment. But as they wished the object of their meeting to be taken seriously and their grievances to reach the rector by some path other than a police report, those who had been punished had recourse to the tactic much employed in Russia under the name of *passive resistance*: they did not go to the prison and were excluded from the University for insubordination.
 
 The students then organized a new meeting at the University itself, in the hope of inducing the rector to come to it. They went in at noon to a lecture-room which they found open. The room was rather small: some four hundred of them crowded into it and gave notice that they would wait for the rector until the moment when he should consent to hear them. At three o'clock, the usual hour of closing, the rector, without having given them any reply, left the University and warned the police. The University buildings were at once surrounded by a cordon of troops, gendarmes, Cossacks and foot-soldiers, with rifles loaded. The "rioters" continued to wait for their rector. They had lunched on a little bread and charcuterie; as they were stifling in the room, too small, with the double windows nailed and caulked, they broke a few panes and continued to wait.
 
 It was the head of the gendarmerie, General Novitzky, who first lost patience.
 
-At eight o'clock in the evening, he enters the room with about ten gendarmes, sabres drawn. The students persisting in asking for the rector, the general sends for him; the rector comes: "Monsieur the rector," says the chairman of the meeting, "we have been waiting for you for eight hours; take the chair, we have requests to lay before you." The general, after some discussion, summons the students to come out thirty by thirty so that their names may be taken; this order is executed without resistance.
+At eight o'clock in the evening, he enters the room with about ten gendarmes, sabers drawn. The students persisting in asking for the rector, the general sends for him; the rector comes: "Monsieur the rector," says the chairman of the meeting, "we have been waiting for you for eight hours; take the chair, we have requests to lay before you." The general, after some discussion, summons the students to come out thirty by thirty so that their names may be taken; this order is executed without resistance.
 
 The next day, the three hundred and ninety-two students whose presence had thus been ascertained were referred to a mixed commission, specially convoked, by the minister of Public Instruction (1).
 
@@ -170,7 +170,7 @@ Here, textually translated, are articles 1 and 2 of this *ukase*, entitled: *Pro
 
 *Article 1.* — Pupils of higher schools, for the collective organization of disorders inside the schools or outside, or for the incitement to such disorders; for the organized abstention from scholastic exercises, or for the incitement to such abstention, shall be excluded from the schools and incorporated into regiments, even when they have an exemption acquired either by their family situation, or by their degree of instruction, or even when they have not yet reached the age of conscription, or again when they have drawn a number that exempts them from service.
 
-*Article 2.* — To take cognizance of the offences enumerated in article 1, there shall be instituted at each higher school a council composed of the curator of the school district, as president; of the members of the academic council who hold disciplinary power; of the representatives of the ministries of War, of the Interior, and of Justice.
+*Article 2.* — To take cognizance of the offenses enumerated in article 1, there shall be instituted at each higher school a council composed of the curator of the school district, as president; of the members of the academic council who hold disciplinary power; of the representatives of the ministries of War, of the Interior, and of Justice.
 
 (1) I have been assured that the professors of Kiev had asked to be allowed to assemble in order to examine the affair and that permission had been refused them.
 
@@ -250,15 +250,15 @@ of the University of Paris
 
 We read in the *Petite République* dated Sunday 24 March the text announced by Lapicque of the great Russian protest. We reproduce this text:
 
-We the undersigned, Russian men of letters, deprived of the possibility of expressing freely our ideas on the needs of our poor fatherland, prevented by the censorship from speaking of what is going on under our eyes, from indicating an issue from the appalling situation in which our society is struggling, conscious of our duties towards the people, have recourse to our foreign confrères in order to put the civilized world in possession of the atrocities which are being committed among us.
+We the undersigned, Russian men of letters, deprived of the possibility of expressing freely our ideas on the needs of our poor fatherland, prevented by the censorship from speaking of what is going on under our eyes, from indicating an issue from the appalling situation in which our society is struggling, conscious of our duties toward the people, have recourse to our foreign confrères in order to put the civilized world in possession of the atrocities which are being committed among us.
 
 On 17 March, on the place of Kazan at Petersburg, the police hurled itself upon a harmless and unarmed crowd of several thousand persons, men, women, and children, and without any provocation set itself to strike with a brutality and a ferocity without equal. The Cossacks, encircling the crowd and preventing it from moving about, charged without summons the compact mass, made up for the most part of onlookers, striking with their whips and literally crushing the unfortunate ones who fell under the pressure of the horses.
 
-The police seized at hazard the people who fell under their hand and struck them without mercy, with fists or with sabres. Those of the public, even officers in uniform, who implored the cessation of the carnage, were brutalized or even arrested.
+The police seized at hazard the people who fell under their hand and struck them without mercy, with fists or with sabers. Those of the public, even officers in uniform, who implored the cessation of the carnage, were brutalized or even arrested.
 
 Such are the facts of which several of us were eye-witnesses. Analogous atrocities have been committed recently in other towns of Russia.
 
-Full of terror and anguish before the future reserved for our country delivered up to the whips of Cossacks and the sabres of police-thugs;
+Full of terror and anguish before the future reserved for our country delivered up to the whips of Cossacks and the sabers of police-thugs;
 
 Convinced that our indignation is shared by all our Russian confrères whose signatures we have not had time to obtain, by all intellectual Russian society, by all in whom the sentiments of dignity and of humanity have not yet been destroyed;
 

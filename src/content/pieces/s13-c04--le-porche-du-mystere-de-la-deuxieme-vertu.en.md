@@ -1740,9 +1740,9 @@ Which is the side of the good,
 And the body half rolled all around about the neck and around the nape,  
 
 About the neck in a half-crown,  
-Like a woollen scarf that keeps warm.  
+Like a woolen scarf that keeps warm.  
 So the sheep herself keeps warm her own pastor,  
-The woollen sheep.  
+The woolen sheep.  
 The two forefeet duly and properly held in the right hand,  
 Which is the good side,  
 Held and clasped,  
@@ -1756,7 +1756,7 @@ On the two shoulders,
 
 The right leg in the right hand, the left leg in the left hand.  
 
-Thus the Saviour, thus the good pastor, which means the good shepherd  
+Thus the Savior, thus the good pastor, which means the good shepherd  
 Carries back astride this sheep that had been lost,
 
 that was about to be lost  
@@ -2091,7 +2091,7 @@ The anxiety of not finding her again. Of not knowing.
 Of never finding her again. The human anxiety.  
 The mortal anxiety of having to condemn her.  
 But finally he is saved.  
-He himself the saviour he is saved.  
+He himself the savior he is saved.  
 He is saved from having to condemn her.  
 As he breathes again.  
 That is always one saved.  
@@ -2166,29 +2166,29 @@ And the soul is bound to the mud and to the ashes.
 To the mud when it rains and to the ashes when it is dry.  
 And yet bound thus the soul must make her salvation.  
 
-Like a good plough-horse, like a loyal and vigorous beast, like a big Lorraine beast that draws the plough.  
-By her vigour and her strength it is not only that she must move herself, draw herself, drag herself along.  
+Like a good plow-horse, like a loyal and vigorous beast, like a big Lorraine beast that draws the plow.  
+By her vigor and her strength it is not only that she must move herself, draw herself, drag herself along.  
 
 That she must carry herself on her four feet.  
 
-But by this same vigour and strength she must also move and draw and drag the inert plough.  
+But by this same vigor and strength she must also move and draw and drag the inert plow.  
 Inert without her, which cannot move itself alone, draw itself, drag itself alone,  
 
 Move itself, drag itself, draw itself without her.  
 
 Inert without her but laborious with her, working through her, acting through her.  
 
-That plough which behind her ploughs the Lorraine earth.  
-(But which ploughs it on one condition, which is that one draw it).  
+That plow which behind her plows the Lorraine earth.  
+(But which plows it on one condition, which is that one draw it).  
 
-Like the plough-horse, the good beast must not only carry itself and move itself,  
+Like the plow-horse, the good beast must not only carry itself and move itself,  
 
 On its four legs, on its four feet,
 
-But together drag this plough which, thus animated, behind it ploughs the earth,  
+But together drag this plow which, thus animated, behind it plows the earth,  
 
-Thus the soul, that beast of labour, and of a terrestrial labour,  
-Of a carnal labour,  
+Thus the soul, that beast of labor, and of a terrestrial labor,  
+Of a carnal labor,  
 
 Not only must the soul move and carry herself on the four virtues,  
 
@@ -2196,12 +2196,12 @@ Draw and drag herself.
 But she must move and carry,  
 Still she must draw and drag  
 
-This body sunk in the earth which behind her ploughs the glebe of the earth.  
+This body sunk in the earth which behind her plows the glebe of the earth.  
 
 This inert body, without her inanimate.  
 Inert without her, laborious through her,  
-Which animated by her working can plough this earth,  
-Succeeds in ploughing it.  
+Which animated by her working can plow this earth,  
+Succeeds in plowing it.  
 
 It is not only that she must make her salvation, she for herself, she for self.  
 She must also make her salvation for him, her salvation, hers the soul, for him the body.  
@@ -2227,12 +2227,12 @@ For an eternal captivity.
 
 
 
-Like a good ploughman to plough this heavy earth,  
-Which sticks to the share of the plough,  
-Yokes to the vigorous horse the plough (itself vigorous,  
+Like a good plowman to plow this heavy earth,  
+Which sticks to the share of the plow,  
+Yokes to the vigorous horse the plow (itself vigorous,  
 But in itself inert),  
-(And he does not put the plough before the oxen),  
-Thus the Lord God to plough this carnal earth,  
+(And he does not put the plow before the oxen),  
+Thus the Lord God to plow this carnal earth,  
 This fat earth which sticks to the body and the heart of man,  
 This heavy earth,  
 This earthly earth,  
@@ -2243,7 +2243,7 @@ And of-the-earth,
 Thus the Lord God has yoked the body to the soul.  
 
 
-And as the plough-horse must draw for itself and for the plough,  
+And as the plow-horse must draw for itself and for the plow,  
 
 So the soul must draw also for herself and for the body,  
 That she may make her salvation, their salvation, for herself and for the body.  
@@ -2524,7 +2524,7 @@ Of his carnal life,
 The thirty years of his private life,  
 The three years of his public life,  
 The three days of his passion and his death,  
-(And in the limbo the three days of his sepulchre),  
+(And in the limbo the three days of his sepulcher),  
 He did not put, he did not employ, he did not spend all that,  
 
 His thirty years of work and his three years of preaching and his three days of passion and of death.  
@@ -2540,12 +2540,12 @@ His life of man and his life of workman and his life of priest and his life of s
 
 His life of faithful,  
 His life of Jesus,  
-To come afterwards (at the same time) to peddle silliness to us.  
+To come afterward (at the same time) to peddle silliness to us.  
 He did not put, he did not employ, he did not spend all that,
 
 He did not make all this expense  
 Considerable  
-To come to give us, to give us afterwards  
+To come to give us, to give us afterward  
 Riddles  
 To guess  
 Like a sorcerer.  
@@ -2571,7 +2571,7 @@ The words of life, the living words can only be preserved living,
 Nourished living,  
 Nourished, borne, warmed, warm in a living heart.  
 
-Not at all preserved mouldy in little boxes of wood or of cardboard.  
+Not at all preserved moldy in little boxes of wood or of cardboard.  
 
 As Jesus took, was forced to take a body, to put on flesh  
 To pronounce these (carnal) words and to make them heard,  
@@ -2694,11 +2694,11 @@ poor life-tenant women who work like hired hands,
 who stop in a country only to make the harvest only or the vintage,  
 who hire themselves for a wage for a fortnight three weeks only,  
 
-and who immediately afterwards set out again upon the road,  
+and who immediately afterward set out again upon the road,  
 on the way,  
 turn at the corner of the poplars,  
-we simple travellers, poor travellers, fragile travellers,  
-precarious travellers,  
+we simple travelers, poor travelers, fragile travelers,  
+precarious travelers,  
 eternal tramps,  
 who enter into life and immediately go out,  
 like tramps who enter a farm for a meal only,  
@@ -2991,7 +2991,7 @@ He did not lose, he did not spend all that, all his being, all.
 He did not spend himself, all, himself, he did not make this enormous, this dreadful expense  
 
 Of self, of his being, (of) all,  
-To come afterwards, with that, by means of that, at that price,  
+To come afterward, with that, by means of that, at that price,  
 To come at that price to give us puzzlement  
 To decipher.  
 
@@ -4519,7 +4519,7 @@ By order. By cleanliness, by probity; by clarity.
 
 By a virtue that is in you, by a virtue proper, by a unique virtue.
 
-Gardener people, who plough and who harrow,  
+Gardener people, who plow and who harrow,  
 
 Who digs and who rakes,  
 Who tills creation itself.  
@@ -5098,7 +5098,7 @@ With unbowed neck,
 So in the little, in the long procession, in the hard procession of life she spares nothing  
 
 Neither her steps nor ours  
-In the ordinary, in the grey, in the common procession  
+In the ordinary, in the gray, in the common procession  
 Of every day  
 (For it is not every day Corpus Christi).  
 She does not spare her steps, and as she treats us like herself  
@@ -5956,7 +5956,7 @@ O sweet, O great, O holy, O beautiful night, perhaps the most holy of my daughte
 Thou recallest to me that great silence which there was in the world  
 Before the beginning of the reign of man.  
 Thou announcest to me that great silence which there will be  
-After the end of the reign of man, when I shall have taken up my sceptre again.  
+After the end of the reign of man, when I shall have taken up my scepter again.  
 
 And I think of it sometimes in advance, for this man truly makes much noise.  
 
@@ -5995,7 +5995,7 @@ What had to be. As it had had to be. As my prophets had foretold it. The veil of
 
 The earth had trembled; rocks had split.  
 
-Sepulchres had opened, and many bodies of the saints who were dead had risen again.  
+Sepulchers had opened, and many bodies of the saints who were dead had risen again.  
 
 And about the ninth hour my Son had uttered  
 

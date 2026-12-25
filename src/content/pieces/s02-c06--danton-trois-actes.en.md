@@ -26,7 +26,7 @@ SAINT-JUST, 27 years old. — Long blond hair, powdered, blue eyes. Oval face, w
 
 HÉRAULT DE SÉCHELLES, 34 years old. — A handsome man, and elegant. The last representative in the Convention of the manners and the spirit of the old regime. A mixture of irony and affectionate indulgence. Very peaceful, very self-possessed.
 
-BILLAUD-VARENNE, 38 years old. — Tall stature, broad and pale face. Wig of red hair. Wide shoulders. Sombre, absorbed by fixed ideas; crushed by fatigue, often with a wild air, with starts of mad exasperation.
+BILLAUD-VARENNE, 38 years old. — Tall stature, broad and pale face. Wig of red hair. Wide shoulders. Somber, absorbed by fixed ideas; crushed by fatigue, often with a wild air, with starts of mad exasperation.
 
 VADIER, 58 years old. — "The Gascon Voltaire." A tall and bony old man; the nose hooked, the chin pointed, the eyebrows thick, the mouth thin, wide and pinched, the face yellow. "Bent in two, raising his white head to snicker under his breath, with a dry and shrill sound, that vibrated without echoing."
 
@@ -80,7 +80,7 @@ Come and see our old friends, Hérault! The general of the clubs, Bonsin; and Vi
 
 LUCILE, *to her child.*
 
-Look, Horace, look at these rascals. And commander Hanriot, galloping with his great sabre, do you see, darling?
+Look, Horace, look at these rascals. And commander Hanriot, galloping with his great saber, do you see, darling?
 
 PHILIPPEAUX.
 
@@ -201,7 +201,7 @@ France hates Tartuffe. Let us flog the pedant and cudgel Basile!
 
 PHILIPPEAUX.
 
-I have done my duty: let each man do the same! I have dragged into broad daylight the brigands of the Army of the West, the staff at Saumur. I have bitten these wretches by the throat; and nothing will make me let go, save the fall of my head. I have no illusions: I know what it costs to attack General Rossignol and his pimps. The Committee is collecting itself at this moment; but it is the better to ruin me. What infamy are they seeking to make me bear? I have a fever at the thought of it. Let them guillotine me if they will; but let them not touch my honour!
+I have done my duty: let each man do the same! I have dragged into broad daylight the brigands of the Army of the West, the staff at Saumur. I have bitten these wretches by the throat; and nothing will make me let go, save the fall of my head. I have no illusions: I know what it costs to attack General Rossignol and his pimps. The Committee is collecting itself at this moment; but it is the better to ruin me. What infamy are they seeking to make me bear? I have a fever at the thought of it. Let them guillotine me if they will; but let them not touch my honor!
 
 HÉRAULT.
 
@@ -349,7 +349,7 @@ Look at him: does not our Camille's duty seem to you to be happy?
 
 CAMILLE.
 
-It is true; I have a marvellous vocation for happiness. There are people who are made for suffering. I — suffering disgusts me: I will have none of it.
+It is true; I have a marvelous vocation for happiness. There are people who are made for suffering. I — suffering disgusts me: I will have none of it.
 
 LUCILE.
 
@@ -459,7 +459,7 @@ THE SAME, DANTON, WESTERMANN.
 
 DANTON.
 
-Danton carouses. Danton caresses the girls. Danton rests from his labours by other labours, like Hercules!
+Danton carouses. Danton caresses the girls. Danton rests from his labors by other labors, like Hercules!
 
 *Desmoulins goes to meet Danton and shakes his hand, laughing. Westermann remains aside, and keeps an anxious look.*
 
@@ -469,7 +469,7 @@ Hercules does not throw down his club so long as there remain monsters to kill.
 
 DANTON.
 
-Do not speak of killing! That word horrifies me. France steams with blood; the odour of slaughtered meat rises from the earth as from a butcher's shop. I have just crossed the Seine; the sun was setting: the Seine was red: it seemed to roll waves of human blood. If our rivers too are befouled, where shall we wash our rivers, where shall we wash our hands? Enough of the dead! Let us make the Republic fruitful. Let harvests and men spring up from the rejuvenated country! Let us make love, and cultivate our fields.
+Do not speak of killing! That word horrifies me. France steams with blood; the odor of slaughtered meat rises from the earth as from a butcher's shop. I have just crossed the Seine; the sun was setting: the Seine was red: it seemed to roll waves of human blood. If our rivers too are befouled, where shall we wash our rivers, where shall we wash our hands? Enough of the dead! Let us make the Republic fruitful. Let harvests and men spring up from the rejuvenated country! Let us make love, and cultivate our fields.
 
 CAMILLE.
 
@@ -485,15 +485,15 @@ That you help us to fight!
 
 DANTON.
 
-What need have you of me? Must I always do everything? You are all alike. There is Westermann. Yet he is a man, that one! He has waged war, he has saved the country three or four times; before sitting down to table he cuts a man's throat to give himself an appetite. And I must help him too! Must I get on a horse and sabre in his place?
+What need have you of me? Must I always do everything? You are all alike. There is Westermann. Yet he is a man, that one! He has waged war, he has saved the country three or four times; before sitting down to table he cuts a man's throat to give himself an appetite. And I must help him too! Must I get on a horse and saber in his place?
 
 WESTERMANN.
 
-If it is a matter of fighting, I yield my place to no one. Lead me to a plain; show me a crowd to sweep aside, and you will see if I do not acquit myself. But to speak, to answer the phrasemongers of the Convention, to thwart the foul machinations of the scoundrels of the Committee who labour at my ruin, I do not know how. I feel lost in this town: they are a pack snapping at my heels, and I am forbidden to budge; I must endure everything, without doing anything to defend myself. Will you let me be devoured without coming to my aid? Thousand thunders! I fought for you in the past, I have the same enemies. My cause is also yours, — yours, Danton, — yours, Philippeaux, you know it well!
+If it is a matter of fighting, I yield my place to no one. Lead me to a plain; show me a crowd to sweep aside, and you will see if I do not acquit myself. But to speak, to answer the phrasemongers of the Convention, to thwart the foul machinations of the scoundrels of the Committee who labor at my ruin, I do not know how. I feel lost in this town: they are a pack snapping at my heels, and I am forbidden to budge; I must endure everything, without doing anything to defend myself. Will you let me be devoured without coming to my aid? Thousand thunders! I fought for you in the past, I have the same enemies. My cause is also yours, — yours, Danton, — yours, Philippeaux, you know it well!
 
 PHILIPPEAUX.
 
-I know it, Westermann; it is because you have attacked, like me, Rossignol, Ronsin, all the scoundrels who dishonour the army, that the Jacobins pursue you with their furious clamours. We will not abandon you.
+I know it, Westermann; it is because you have attacked, like me, Rossignol, Ronsin, all the scoundrels who dishonor the army, that the Jacobins pursue you with their furious clamors. We will not abandon you.
 
 CAMILLE, *to Danton.*
 
@@ -509,7 +509,7 @@ You disappear from the arena, you let yourself be forgotten. Show yourself. What
 
 DANTON.
 
-I embrace the native soil, to draw from it, like Antaeus, a new vigour.
+I embrace the native soil, to draw from it, like Antaeus, a new vigor.
 
 PHILIPPEAUX.
 
@@ -622,7 +622,7 @@ Meanwhile, you compromise your reputation; opinion follows your acts; and what w
 
 DANTON.
 
-Opinion is a whore, honour a piece of nonsense, posterity a stinking pit.
+Opinion is a whore, honor a piece of nonsense, posterity a stinking pit.
 
 PHILIPPEAUX.
 
@@ -670,7 +670,7 @@ Later.
 
 PHILIPPEAUX.
 
-Your enemies stir. Billaud-Varenne is pouring out furious words against you. Vadier jests about your coming fall. The rumour of your arrest has already run through Paris.
+Your enemies stir. Billaud-Varenne is pouring out furious words against you. Vadier jests about your coming fall. The rumor of your arrest has already run through Paris.
 
 DANTON, *shrugging.*
 
@@ -814,7 +814,7 @@ What is your thought, then?
 
 DANTON.
 
-To spare the country. To save it at all cost from our sacrilegious quarrels. Do you know the disease of which the Republic is dying? It lacks mediocrity. Too many intellects busy themselves with the State. It is too much for one nation to have had Mirabeau, Brissot, Vergniaud, Marat, — Danton, — Desmoulins, Robespierre. A single one of these geniuses would have made Liberty triumph. United, they devour one another, and France is bloodied by their hatreds. I have taken too great a part in it myself, although my heart renders me this justice, that I have never fought a Frenchman without being constrained to do so in defence of my life, and that even in the fury of combat, I have done everything to save my fallen enemies. I will not go now, for a personal interest, to engage in a struggle with the greatest man of the Republic, after myself. The forest thins around us; I do not want to depopulate the Republic. — I know Robespierre: I saw him emerge from the earth, growing from day to day by his tenacity, his labour, his faith in his ideas; and his ambition grew at the same time, conquering the assembly, imposing himself on France. One man alone still casts a shadow on him; my popularity counterbalances his own, and his sickly vanity bleeds at it. Several times — I render him this justice — he has tried to impose silence on his instincts of envy. But the fatality of events, his jealousy stronger than reason, my furious enemies who excite him, all leads us to the assault. Whatever the result may be, the Republic will be shaken to its foundations. Well then! it is for me to give the example of sacrifice. Let his ambition no longer be troubled by mine! I have drunk largely of this bitter drink, and it has left my mouth bitter. Let Robespierre finish the cup, if he will! I withdraw beneath my tent. Less rancorous than Achilles, I shall wait patiently for him to hold out his hand.
+To spare the country. To save it at all cost from our sacrilegious quarrels. Do you know the disease of which the Republic is dying? It lacks mediocrity. Too many intellects busy themselves with the State. It is too much for one nation to have had Mirabeau, Brissot, Vergniaud, Marat, — Danton, — Desmoulins, Robespierre. A single one of these geniuses would have made Liberty triumph. United, they devour one another, and France is bloodied by their hatreds. I have taken too great a part in it myself, although my heart renders me this justice, that I have never fought a Frenchman without being constrained to do so in defense of my life, and that even in the fury of combat, I have done everything to save my fallen enemies. I will not go now, for a personal interest, to engage in a struggle with the greatest man of the Republic, after myself. The forest thins around us; I do not want to depopulate the Republic. — I know Robespierre: I saw him emerge from the earth, growing from day to day by his tenacity, his labor, his faith in his ideas; and his ambition grew at the same time, conquering the assembly, imposing himself on France. One man alone still casts a shadow on him; my popularity counterbalances his own, and his sickly vanity bleeds at it. Several times — I render him this justice — he has tried to impose silence on his instincts of envy. But the fatality of events, his jealousy stronger than reason, my furious enemies who excite him, all leads us to the assault. Whatever the result may be, the Republic will be shaken to its foundations. Well then! it is for me to give the example of sacrifice. Let his ambition no longer be troubled by mine! I have drunk largely of this bitter drink, and it has left my mouth bitter. Let Robespierre finish the cup, if he will! I withdraw beneath my tent. Less rancorous than Achilles, I shall wait patiently for him to hold out his hand.
 
 CAMILLE.
 
@@ -914,7 +914,7 @@ Danton has a half-share in all our thoughts.
 
 ROBESPIERRE.
 
-So public rumour says. I hesitated to believe it.
+So public rumor says. I hesitated to believe it.
 
 DANTON.
 
@@ -966,7 +966,7 @@ Happiness! There is the fatal word, with which you draw to yourselves all egoism
 
 CAMILLE, *in a tone of courteous mockery, which abruptly, at the end of the tirade, becomes incisive and cutting.*
 
-Maximilien, as I listen to you, a passage of Plato comes to my mind: "When I hear," said the good general Laches, "when I hear a man who speaks well of virtue and is a true sans-culotte, worthy of the words he speaks, it is for me an inexpressible pleasure; it seems to me that he is the only musician who renders a perfect harmony: for all his actions accord with all his words, not according to the Jacobin or Genevan modes, but according to the French tone, which alone deserves the name of republican harmony. When such a man speaks to me, he fills me with joy, and there is no one but believes I am mad with his discourses, so eagerly do I drink his words. But he who sings a virtue he does not practise afflicts me cruelly, and the better he seems to speak, the more aversion he gives me for his music."
+Maximilien, as I listen to you, a passage of Plato comes to my mind: "When I hear," said the good general Laches, "when I hear a man who speaks well of virtue and is a true sans-culotte, worthy of the words he speaks, it is for me an inexpressible pleasure; it seems to me that he is the only musician who renders a perfect harmony: for all his actions accord with all his words, not according to the Jacobin or Genevan modes, but according to the French tone, which alone deserves the name of republican harmony. When such a man speaks to me, he fills me with joy, and there is no one but believes I am mad with his discourses, so eagerly do I drink his words. But he who sings a virtue he does not practice afflicts me cruelly, and the better he seems to speak, the more aversion he gives me for his music."
 
 *At the end of this passage, Desmoulins turns his back on Robespierre, who rises, without gesture and without words, to leave. Lucile, uneasy at the turn the conversation has taken, and who does not take her eyes off Robespierre, takes his hand and tries to make light of it.*
 
@@ -978,11 +978,11 @@ This naughty boy must always contradict. If you knew how he angers me sometimes!
 
 DANTON, *changing tone and advancing toward Robespierre with sincere cordiality.*
 
-Robespierre, all three of us are in the wrong. Let us be men who obey only reason, and let us know how to sacrifice our rancours to the country. I come to you, and I offer you my hand. Forgive me a movement of impatience.
+Robespierre, all three of us are in the wrong. Let us be men who obey only reason, and let us know how to sacrifice our rancors to the country. I come to you, and I offer you my hand. Forgive me a movement of impatience.
 
 ROBESPIERRE.
 
-Danton believes that a word suffices to erase his outrages. The offender has no trouble forgetting his offences.
+Danton believes that a word suffices to erase his outrages. The offender has no trouble forgetting his offenses.
 
 DANTON.
 
@@ -1038,7 +1038,7 @@ You have said too much, Danton; you have wounded his self-love.
 
 DANTON.
 
-In the name of the country, Robespierre, of this country we adore with the same ardour, and to which we have given everything, let us make complete amnesty for all, friends and enemies, provided they love France! Let this love wash away all suspicions and all faults! Without it, no virtue. With it, no crime.
+In the name of the country, Robespierre, of this country we adore with the same ardor, and to which we have given everything, let us make complete amnesty for all, friends and enemies, provided they love France! Let this love wash away all suspicions and all faults! Without it, no virtue. With it, no crime.
 
 ROBESPIERRE.
 
@@ -1126,7 +1126,7 @@ The Committee did its own.
 
 DANTON, *bursting out.*
 
-Jean-foutre, you provoke me! So you mean to butcher us all, one after another? You strip the oak of its mighty branches before splitting its trunk?… My roots sink to the depths of the earth, into the heart of the people of France. You would tear them up only by killing the Republic. My fall will crush you all, and the filthy rats that gnaw at me will be the first victims. My long-suffering encourages you? The vermin climbs brazenly up my body… It is too much! The lion shakes himself… But, little wretch, do you not know that if I wished, I would crush you in my fingers like a louse? Long live war, since you want it! The ardour of the old struggles rises again to my brain. This voice too long repressed will at last make itself heard, and will launch the nation to the assault of the tyrants.
+Jean-foutre, you provoke me! So you mean to butcher us all, one after another? You strip the oak of its mighty branches before splitting its trunk?… My roots sink to the depths of the earth, into the heart of the people of France. You would tear them up only by killing the Republic. My fall will crush you all, and the filthy rats that gnaw at me will be the first victims. My long-suffering encourages you? The vermin climbs brazenly up my body… It is too much! The lion shakes himself… But, little wretch, do you not know that if I wished, I would crush you in my fingers like a louse? Long live war, since you want it! The ardor of the old struggles rises again to my brain. This voice too long repressed will at last make itself heard, and will launch the nation to the assault of the tyrants.
 
 CAMILLE.
 
@@ -1470,7 +1470,7 @@ I pity the man who can no longer hear the voice of remorse.
 
 WESTERMANN *forces himself to be calm; but his voice trembles with pain and rage.*
 
-I have only one remorse: it is to have sacrificed my life to so ungrateful a country. For thirty years I have suffered for her all manner of miseries. I have saved her ten times from invasion. Never has she recognised my services. The first sycophant comes and denounces me: they listen to the anonymous letters of soldiers whose cowardice I have punished; they accuse me, they threaten me, they break me of my rank; and fools, goitred ones, scoundrels, ride over my back; I must obey a Rossignol, a stupid goldsmith, who knows nothing of war, who has made himself known only by his blunderings, and whose only titles are the dirt of his origin and the protection of the Jacobins. Kléber, Dubayet and Marceau eat their hearts out in trifling posts, and a shopkeeper of Niort commands two armies!
+I have only one remorse: it is to have sacrificed my life to so ungrateful a country. For thirty years I have suffered for her all manner of miseries. I have saved her ten times from invasion. Never has she recognized my services. The first sycophant comes and denounces me: they listen to the anonymous letters of soldiers whose cowardice I have punished; they accuse me, they threaten me, they break me of my rank; and fools, goitred ones, scoundrels, ride over my back; I must obey a Rossignol, a stupid goldsmith, who knows nothing of war, who has made himself known only by his blunderings, and whose only titles are the dirt of his origin and the protection of the Jacobins. Kléber, Dubayet and Marceau eat their hearts out in trifling posts, and a shopkeeper of Niort commands two armies!
 
 ROBESPIERRE.
 
@@ -1514,7 +1514,7 @@ You outrage the greatness of war.
 
 ROBESPIERRE.
 
-There is no greatness but virtue. Wherever she is to be found: soldiers, workmen, lawmakers, the Republic honours her. But let the criminal tremble! Nothing shall shield them from her blows, neither their titles, nor their swords.
+There is no greatness but virtue. Wherever she is to be found: soldiers, workmen, lawmakers, the Republic honors her. But let the criminal tremble! Nothing shall shield them from her blows, neither their titles, nor their swords.
 
 WESTERMANN.
 
@@ -1582,7 +1582,7 @@ Citizen Fouché also came; but they did not receive him, according to your order
 
 ROBESPIERRE.
 
-My door is forever closed to him who dishonoured the majesty of the Terror in the massacres of Lyon.
+My door is forever closed to him who dishonored the majesty of the Terror in the massacres of Lyon.
 
 ÉLÉONORE.
 
@@ -1598,7 +1598,7 @@ He has gone to your sister, to beg her to intercede for him.
 
 ROBESPIERRE, *changing expression, uneasy, timid.*
 
-Ah! my God, she is going to come!… The rogue has persuaded her that he loves her; she does not esteem him; but praises always flatter a woman, from whatever quarter they come. She will take his defence. In the name of heaven, do not let her come in! Tell her I am busy, that I cannot see anyone.
+Ah! my God, she is going to come!… The rogue has persuaded her that he loves her; she does not esteem him; but praises always flatter a woman, from whatever quarter they come. She will take his defense. In the name of heaven, do not let her come in! Tell her I am busy, that I cannot see anyone.
 
 ÉLÉONORE, *smiling.*
 
@@ -1638,7 +1638,7 @@ You distrust someone?
 
 ROBESPIERRE.
 
-I distrust all men. I read the lie in their gazes, I see the trickery lurking under protestations. Their eyes, their mouths, their handshakes, their whole bodies lie. Suspicion poisons all my thoughts. I was made for sweeter sentiments. I love men, I would believe in them. But how to believe in them still, when one sees them, as I do, each day, perjure themselves ten times, sell themselves, sell their friends, sell their armies, sell their country, by fear, by ambition, by debauchery, by malevolence? I have seen Mirabeau, Lafayette, Dumouriez, Custine, the king, the aristocrats, the Girondins, the Hébertists betray. The troops would have delivered the invaded country twenty times over, if they had not constantly felt at their backs the shadow of the guillotine. Three-quarters of the Convention conspire against the Convention. The vices are uneasy beneath the heroic discipline the Revolution imposes on them. They dare not attack virtue head-on; they mask themselves with pity, with clemency, to deceive opinion, to move it in favour of scoundrels, to stir it up against patriots. I will tear off the masks, I will force the Assembly to see what they conceal: the hideous face of treason; I will compel the disguised accomplices of the conspirators to condemn them with me, or perish with them: the Republic will conquer. But, O God! amid how many ruins! Vice is like the Hydra. Each drop of blood that falls gives birth to new monsters. The best let themselves be caught, one after another, by the contagion. The day before yesterday, Philippeaux; yesterday, Danton: today, Desmoulins… Desmoulins, my childhood friend, my brother!… Who will betray tomorrow?
+I distrust all men. I read the lie in their gazes, I see the trickery lurking under protestations. Their eyes, their mouths, their handshakes, their whole bodies lie. Suspicion poisons all my thoughts. I was made for sweeter sentiments. I love men, I would believe in them. But how to believe in them still, when one sees them, as I do, each day, perjure themselves ten times, sell themselves, sell their friends, sell their armies, sell their country, by fear, by ambition, by debauchery, by malevolence? I have seen Mirabeau, Lafayette, Dumouriez, Custine, the king, the aristocrats, the Girondins, the Hébertists betray. The troops would have delivered the invaded country twenty times over, if they had not constantly felt at their backs the shadow of the guillotine. Three-quarters of the Convention conspire against the Convention. The vices are uneasy beneath the heroic discipline the Revolution imposes on them. They dare not attack virtue head-on; they mask themselves with pity, with clemency, to deceive opinion, to move it in favor of scoundrels, to stir it up against patriots. I will tear off the masks, I will force the Assembly to see what they conceal: the hideous face of treason; I will compel the disguised accomplices of the conspirators to condemn them with me, or perish with them: the Republic will conquer. But, O God! amid how many ruins! Vice is like the Hydra. Each drop of blood that falls gives birth to new monsters. The best let themselves be caught, one after another, by the contagion. The day before yesterday, Philippeaux; yesterday, Danton: today, Desmoulins… Desmoulins, my childhood friend, my brother!… Who will betray tomorrow?
 
 ÉLÉONORE.
 
@@ -1760,7 +1760,7 @@ Who acts more than you? The liberty of the world is enclosed in Paris.
 
 ROBESPIERRE.
 
-Here one feels withered with fighting vice. It soils in spite of oneself. I confess, when I see the mud of crimes the torrent of the Revolution rolls pell-mell with virtue, I fear to be soiled in the eyes of posterity by the impure neighbourhood of perverse men.
+Here one feels withered with fighting vice. It soils in spite of oneself. I confess, when I see the mud of crimes the torrent of the Revolution rolls pell-mell with virtue, I fear to be soiled in the eyes of posterity by the impure neighborhood of perverse men.
 
 SAINT-JUST.
 
@@ -1804,7 +1804,7 @@ A child, the dupe of his friends and of his wit.
 
 SAINT-JUST.
 
-Wit too is a crime, when France is in danger. The misfortunes of the country have spread over the whole State a sombre and religious tinge. I distrust those who laugh.
+Wit too is a crime, when France is in danger. The misfortunes of the country have spread over the whole State a somber and religious tinge. I distrust those who laugh.
 
 ROBESPIERRE.
 
@@ -1842,7 +1842,7 @@ ROBESPIERRE, *incredulous.*
 
 What sin of youth?
 
-SAINT-JUST, *sombre.*
+SAINT-JUST, *somber.*
 
 I have been at the edge of the abyss; I have seen the crime at the bottom, ready to devour me. Since then, I have sworn to destroy it in the world, as in myself.
 
@@ -1860,7 +1860,7 @@ Here are Billaud-Varenne and Vadier.
 
 ROBESPIERRE, SAINT-JUST, BILLAUD-VARENNE, VADIER.
 
-*Billaud-Varenne, head bowed, sombre, looking crushed with fatigue, eyes a little haggard. Vadier, lips pinched, sneering, bitter. — Robespierre and Saint-Just rise very coldly. They greet each other with a small, brief and dry nod, without shaking hands.*
+*Billaud-Varenne, head bowed, somber, looking crushed with fatigue, eyes a little haggard. Vadier, lips pinched, sneering, bitter. — Robespierre and Saint-Just rise very coldly. They greet each other with a small, brief and dry nod, without shaking hands.*
 
 BILLAUD-VARENNE.
 
@@ -1914,7 +1914,7 @@ The guillotine!
 
 SAINT-JUST, *reading with Robespierre.*
 
-He is a wench. He suffers from the disease of dishonouring himself.
+He is a wench. He suffers from the disease of dishonoring himself.
 
 ROBESPIERRE.
 
@@ -1978,7 +1978,7 @@ He has the effrontery to claim that "the War offices appoint to the head of the 
 
 VADIER.
 
-To disorganise the Defence, to debase the nation before the foreigner — nothing stops him, when his babbling, stammering tongue burns him.
+To disorganize the Defense, to debase the nation before the foreigner — nothing stops him, when his babbling, stammering tongue burns him.
 
 BILLAUD.
 
@@ -2274,7 +2274,7 @@ Who will draft the act of accusation?
 
 VADIER.
 
-Saint-Just. The young man acquits himself marvellously. Each of his sentences is worth a stroke of the guillotine.
+Saint-Just. The young man acquits himself marvelously. Each of his sentences is worth a stroke of the guillotine.
 
 SAINT-JUST.
 
@@ -2290,7 +2290,7 @@ He has such for each of his friends.
 
 ROBESPIERRE.
 
-Let us not do Danton the honour of a trial for him alone: it would draw too much the eyes of the nation upon him.
+Let us not do Danton the honor of a trial for him alone: it would draw too much the eyes of the nation upon him.
 
 BILLAUD.
 
@@ -2322,7 +2322,7 @@ It will be well to add to the accused Hérault, the friend of the émigrés.
 
 SAINT-JUST.
 
-Before all, Philippeaux, the disorganiser of the army, the destroyer of discipline.
+Before all, Philippeaux, the disorganizer of the army, the destroyer of discipline.
 
 ROBESPIERRE.
 
@@ -2396,7 +2396,7 @@ He who wants the end wants the means.
 
 SAINT-JUST.
 
-I do not strike an unarmed enemy. Put me face to face with Danton: such combats ennoble the Republic; but your proposal dishonours her: I spurn it with my foot.
+I do not strike an unarmed enemy. Put me face to face with Danton: such combats ennoble the Republic; but your proposal dishonors her: I spurn it with my foot.
 
 BILLAUD.
 
@@ -2450,7 +2450,7 @@ It is a matter of knowing, not whether a man will be judged according to the law
 
 SAINT-JUST, *holding his breast with both hands, like the Robespierre of David in the painting of the Tennis Court Oath.*
 
-O Republic, take then my honour, since you will it, take me, drink me, devour me whole!
+O Republic, take then my honor, since you will it, take me, drink me, devour me whole!
 
 BILLAUD, *vibrating, jerky.*
 
@@ -2490,7 +2490,7 @@ ROBESPIERRE.
 
 Sad necessity. We mutilate the Republic in order to save her.
 
-SAINT-JUST, *sombre and exalted.*
+SAINT-JUST, *somber and exalted.*
 
 The philosopher Jesus said to his disciples: "If thy hand make thee fall into sin, cut it off; if thy foot make thee fall into sin, sever it; if thine eye make thee fall into sin, pluck it out: for it is better for thee to enter into the kingdom of God having but one eye and the body mutilated, than to have two eyes and to be cast into the gehenna of fire." — And I say: If thy friend is corrupt and corrupts the Republic, cut him off from the Republic; if thy brother is corrupt and corrupts the Republic, cut him off from the Republic. And if the blood of the Republic, if your own blood flows from the gaping wound, let it flow: let the Republic be pure, or let her perish! The Republic is virtue. Where there is taint, the Republic is no longer.
 
@@ -2510,7 +2510,7 @@ You have signed.
 
 BILLAUD.
 
-I do not remember. — What have I done? Have I done well?… *Tristis est anima mea!*… Oh! to stretch out in the meadows, on the fresh earth; to smell the balsamic odour of the woods; a brook between the willows! Rest! Rest!…
+I do not remember. — What have I done? Have I done well?… *Tristis est anima mea!*… Oh! to stretch out in the meadows, on the fresh earth; to smell the balsamic odor of the woods; a brook between the willows! Rest! Rest!…
 
 ROBESPIERRE.
 
@@ -2530,7 +2530,7 @@ THE REVOLUTIONARY TRIBUNAL
 
 THE PRESIDENT, *to the Freys.*
 
-You are the agents of Pitt. You wished to corrupt the Convention. To favour your speculations and your rapines, you formed the project of buying the representatives of the people. You set a tariff on each conscience.
+You are the agents of Pitt. You wished to corrupt the Convention. To favor your speculations and your rapines, you formed the project of buying the representatives of the people. You set a tariff on each conscience.
 
 DANTON, *resounding.*
 
@@ -2574,7 +2574,7 @@ Hush and be prudent.
 
 THE PRESIDENT, *to the Freys.*
 
-You are Jews by birth, originally from Moravia; you are named Tropuscka. You then took the name Schoenfeld, under which you bought in Austria letters of nobility; then you passed into France, and you call yourselves Frey, for the moment. One of your sisters has received baptism, and is kept by a German baron. The other has married Chabot, formerly a Capuchin, now a representative in the Convention. You associated with some adventurers of doubtful race like yourselves: Diederischen, originating from Holstein, bank employee in Vienna; Gusman, called the Spaniard, who passed himself off as a German baron; the former abbé d'Espagnac, supplier to the armies. The complicity of some bought deputies favoured your speculations. Chabot served you as intermediary with his colleagues. He had valued himself at 150,000 livres. He took it upon himself, on your behalf, to take 100,000 to Fabre d'Églantine. Fabre falsified for this price the Convention's decree relating to the liquidation of the East India Company. I pass the original under the eyes of the jury.
+You are Jews by birth, originally from Moravia; you are named Tropuscka. You then took the name Schoenfeld, under which you bought in Austria letters of nobility; then you passed into France, and you call yourselves Frey, for the moment. One of your sisters has received baptism, and is kept by a German baron. The other has married Chabot, formerly a Capuchin, now a representative in the Convention. You associated with some adventurers of doubtful race like yourselves: Diederischen, originating from Holstein, bank employee in Vienna; Gusman, called the Spaniard, who passed himself off as a German baron; the former abbé d'Espagnac, supplier to the armies. The complicity of some bought deputies favored your speculations. Chabot served you as intermediary with his colleagues. He had valued himself at 150,000 livres. He took it upon himself, on your behalf, to take 100,000 to Fabre d'Églantine. Fabre falsified for this price the Convention's decree relating to the liquidation of the East India Company. I pass the original under the eyes of the jury.
 
 VADIER, *gently opening the wicket of the door, signals to General Hanriot, standing near the door.*
 
@@ -2678,7 +2678,7 @@ Halt! *Ne sutor ultra crepidam…* Messieurs of the pit, I take you as witnesses
 
 FOUQUIER.
 
-An unhealthy curiosity has made you regard the Assembly of the Nation as a kind of theatre, where you sought to play upon the secret springs of the soul. You made use of everything: the ambition of some, the laziness of others, anxiety, envy — everything was good to you. This impudent skill has made of you the chief of a veritable system of counter-revolution, whether your effrontery and your meddling humour delighted to upset the established order, by I know not what unhealthy contempt for human reason, or rather your avowed aristocratism and your cupidity received long since earnest-money from Pitt to ruin the Republic. In '92, we find you already conspiring with the enemies. Danton sends you to Dumouriez for those criminal negotiations, which saved the Prussians, on the verge of being annihilated. — But this brings us to the other defendants. I leave you, since they are in such haste that I should tear off their masks. I shall take you up again presently, and show the knot that binds together all the threads of this monstrous intrigue.
+An unhealthy curiosity has made you regard the Assembly of the Nation as a kind of theater, where you sought to play upon the secret springs of the soul. You made use of everything: the ambition of some, the laziness of others, anxiety, envy — everything was good to you. This impudent skill has made of you the chief of a veritable system of counter-revolution, whether your effrontery and your meddling humor delighted to upset the established order, by I know not what unhealthy contempt for human reason, or rather your avowed aristocratism and your cupidity received long since earnest-money from Pitt to ruin the Republic. In '92, we find you already conspiring with the enemies. Danton sends you to Dumouriez for those criminal negotiations, which saved the Prussians, on the verge of being annihilated. — But this brings us to the other defendants. I leave you, since they are in such haste that I should tear off their masks. I shall take you up again presently, and show the knot that binds together all the threads of this monstrous intrigue.
 
 *The accused stir. The people grow more attentive. Danton speaks a few brief words of encouragement to his own.*
 
@@ -2696,7 +2696,7 @@ The late Hérault-Séchelles. Formerly advocate-general at the Châtelet: I sat 
 
 THE PRESIDENT.
 
-You are an aristocrat. Your fortune dates from your relations with the court, and from your presentation to the woman Capet by the Polignac. You never broke off your relations with the émigrés; you were the friend of Proly the Austrian, bastard of Prince Kaunitz, guillotined last month. You divulged the secrets of the Committee of Public Safety, and delivered important papers to foreign courts. Despite the law, you gave asylum to the former commissary of war, Catus, pursued as émigré and conspirator. You pushed audacity to the point of going to claim him and take his defence at the section Lepelletier, where he was arrested.
+You are an aristocrat. Your fortune dates from your relations with the court, and from your presentation to the woman Capet by the Polignac. You never broke off your relations with the émigrés; you were the friend of Proly the Austrian, bastard of Prince Kaunitz, guillotined last month. You divulged the secrets of the Committee of Public Safety, and delivered important papers to foreign courts. Despite the law, you gave asylum to the former commissary of war, Catus, pursued as émigré and conspirator. You pushed audacity to the point of going to claim him and take his defense at the section Lepelletier, where he was arrested.
 
 HÉRAULT.
 
@@ -2748,7 +2748,7 @@ The age of the sans-culotte Jesus when he was sacrificed: thirty-three.
 
 THE PRESIDENT.
 
-You are accused of having defamed the Republic. You have slandered the acts of the State, compared the glory in which we live to the turpitudes of the Roman Caesars. You have rekindled the hopes of the aristocrats, excited suspicion against the necessity of repressions, hindered the work of national defence. With a simulated humanity, that your past character belies, you wished to open the prisons to suspects, in order to submerge the Republic beneath the flood of counter-revolutionary vengeance. — What have you to answer?
+You are accused of having defamed the Republic. You have slandered the acts of the State, compared the glory in which we live to the turpitudes of the Roman Caesars. You have rekindled the hopes of the aristocrats, excited suspicion against the necessity of repressions, hindered the work of national defense. With a simulated humanity, that your past character belies, you wished to open the prisons to suspects, in order to submerge the Republic beneath the flood of counter-revolutionary vengeance. — What have you to answer?
 
 CAMILLE, *very troubled, tries to answer, stammers, raises his hand to his brow, with anguish. His friends watch him, uneasy.*
 
@@ -2818,7 +2818,7 @@ You know he is sensitive and impressionable: you wish to profit by a weakness to
 
 HÉRAULT, *ironic.*
 
-It is the duel of Emperor Commodus, who, armed with a cavalry sabre, forced his enemy to fight him with a cork-tipped foil.
+It is the duel of Emperor Commodus, who, armed with a cavalry saber, forced his enemy to fight him with a cork-tipped foil.
 
 THE PRESIDENT.
 
@@ -2826,7 +2826,7 @@ Silence!
 
 THE FOUR.
 
-Silence yourself, hangman! People, protect our rights, the sacred rights of the defence!
+Silence yourself, hangman! People, protect our rights, the sacred rights of the defense!
 
 *The people stir.*
 
@@ -2844,7 +2844,7 @@ Do not address the people.
 
 CAMILLE.
 
-To whom do you wish me to address myself? To the aristocrats? — I asked for a Committee of clemency; I wished that this people might at last enjoy the liberty which it seems to have conquered only to satisfy the rancours of a handful of scoundrels. I wished that men might put an end to their quarrels, and that love might make of them a great family fraternally united. It appears that such wishes are a crime. — And I, I call a crime the furious policy which debases the nation, which defames the people, by making it lay its hand in innocent blood, in the face of the universe.
+To whom do you wish me to address myself? To the aristocrats? — I asked for a Committee of clemency; I wished that this people might at last enjoy the liberty which it seems to have conquered only to satisfy the rancors of a handful of scoundrels. I wished that men might put an end to their quarrels, and that love might make of them a great family fraternally united. It appears that such wishes are a crime. — And I, I call a crime the furious policy which debases the nation, which defames the people, by making it lay its hand in innocent blood, in the face of the universe.
 
 THE PRESIDENT.
 
@@ -2894,7 +2894,7 @@ But you regret it today?
 
 CAMILLE, *without answering.*
 
-O my colleagues! I will tell you as Brutus told Cicero: "We fear too much death and exile and poverty. *Nimium timemus mortem et exilium et paupertatem*." Does this life deserve, then, that we prolong it at the expense of honour? There is none of us who has not reached the summit of the mountain of life. It remains for us only to descend it through a thousand precipices, inevitable even for the most obscure man. This descent will offer us no landscapes, no sites which have not offered themselves a thousand times more delightfully to that Solomon who said, amid his seven hundred wives, and treading all that furniture of happiness: "I have found that the dead are happier than the living, and that the happiest is he who was never born."
+O my colleagues! I will tell you as Brutus told Cicero: "We fear too much death and exile and poverty. *Nimium timemus mortem et exilium et paupertatem*." Does this life deserve, then, that we prolong it at the expense of honor? There is none of us who has not reached the summit of the mountain of life. It remains for us only to descend it through a thousand precipices, inevitable even for the most obscure man. This descent will offer us no landscapes, no sites which have not offered themselves a thousand times more delightfully to that Solomon who said, amid his seven hundred wives, and treading all that furniture of happiness: "I have found that the dead are happier than the living, and that the happiest is he who was never born."
 
 *He sits down.*
 
@@ -2934,7 +2934,7 @@ Liberty conspires against Liberty! Danton conspires against Danton! — Scoundre
 
 THE PRESIDENT.
 
-I do not ask your eulogy, but your defence.
+I do not ask your eulogy, but your defense.
 
 DANTON.
 
@@ -2972,7 +2972,7 @@ These indecent outbursts can only harm your cause. Those who accuse you enjoy pu
 
 DANTON.
 
-Do not pour out all at once! Recork the cask of your eloquence; dispense it drop by drop, that none of it be lost. — Of what am I accused? Of loving life, of enjoying it?… Certainly, I love life. All the pedants of Arras and of Geneva will not succeed in smothering the joy that ferments in the soil of Champagne, swelling the buds of vines and the desires of men. Am I to blush at my strength? Nature has given me as my portion athletic forms and vast needs. Exempt from the misfortune of being born of a privileged and effete race, I have preserved, through the storms of a devouring career, all my native vigour. What do you complain of? It is that vigour which has saved you. What does it matter to you that I pass my nights at the Palais-Royal? I deprive Liberty of not a single caress. My flanks suffice for every embrace. Do you proscribe pleasure? Has France taken a vow of chastity? Have we fallen under the rule of a sullen schoolmaster, or, because an old fox has had his tail cut, must we lose ours?
+Do not pour out all at once! Recork the cask of your eloquence; dispense it drop by drop, that none of it be lost. — Of what am I accused? Of loving life, of enjoying it?… Certainly, I love life. All the pedants of Arras and of Geneva will not succeed in smothering the joy that ferments in the soil of Champagne, swelling the buds of vines and the desires of men. Am I to blush at my strength? Nature has given me as my portion athletic forms and vast needs. Exempt from the misfortune of being born of a privileged and effete race, I have preserved, through the storms of a devouring career, all my native vigor. What do you complain of? It is that vigor which has saved you. What does it matter to you that I pass my nights at the Palais-Royal? I deprive Liberty of not a single caress. My flanks suffice for every embrace. Do you proscribe pleasure? Has France taken a vow of chastity? Have we fallen under the rule of a sullen schoolmaster, or, because an old fox has had his tail cut, must we lose ours?
 
 THE PRESIDENT.
 
@@ -2980,7 +2980,7 @@ You are accused of having diverted to your profit a portion of the money entrust
 
 DANTON.
 
-I have already answered these foolish inventions. When I was minister of the Revolution, fifty millions were deposited with me: I acknowledge it; I have offered to render a faithful account of it. Cambon gave me 400,000 livres for secret expenses. I spent 200,000 of it openly. I gave a blank cheque to Fabre, to Billaud. These funds were the levers with which I raised the departments. — As for the ridiculous story of the archduchess's napkins, brought back from Belgium and unmarked by me — do they take me for a thief of handkerchiefs? They opened my trunks at Béthune; they drew up a report; there was nothing but my old clothes and a flannel corset. Does that corset offend Robespierre's modesty? Is that what is reproached to me?
+I have already answered these foolish inventions. When I was minister of the Revolution, fifty millions were deposited with me: I acknowledge it; I have offered to render a faithful account of it. Cambon gave me 400,000 livres for secret expenses. I spent 200,000 of it openly. I gave a blank check to Fabre, to Billaud. These funds were the levers with which I raised the departments. — As for the ridiculous story of the archduchess's napkins, brought back from Belgium and unmarked by me — do they take me for a thief of handkerchiefs? They opened my trunks at Béthune; they drew up a report; there was nothing but my old clothes and a flannel corset. Does that corset offend Robespierre's modesty? Is that what is reproached to me?
 
 THE PRESIDENT.
 
@@ -2988,7 +2988,7 @@ The proof of your rapines is in the lavish life you have been leading for two ye
 
 DANTON.
 
-With the reimbursement of my charge as advocate to the councils, I bought a small property in the district of Arcis. I assured small annuities to mother, to my father-in-law, to the worthy citizeness who nursed me. These sums do not exceed the value of my charge before the Revolution. — As for the life I have led in Paris or Arcis, it may be that I did not bind myself to a base economy. I do not oblige my friends, when I receive them, to mother Duplay's herb-soup. I no more know how to be stingy for myself than for others. Are you not ashamed to quibble with Danton about what he drinks and eats? A contemptible hypocrisy threatens to infect the nation. She blushes at nature; energy frightens her, she veils her face before a free gesture. Negative virtues take the place of others. Provided a man has a bad stomach and atrophied senses, provided he lives on a bit of cheese and sleeps in a narrow bed, you name him Incorruptible, and that word dispenses him from courage and from spirit. I despise these anaemic virtues. Virtue is to be great, for oneself and for the country. When you have the good fortune of having a great man among you, do not reproach him his bread. Needs, passions, sacrifices, everything in him is built on another plan than in others. Achilles ate an ox's back at his meal. If a Danton requires vast nourishment to feed his furnace, throw it in without counting: here is the conflagration whose flames protect you against the wild beasts that watch the Republic.
+With the reimbursement of my charge as advocate to the councils, I bought a small property in the district of Arcis. I assured small annuities to mother, to my father-in-law, to the worthy citizeness who nursed me. These sums do not exceed the value of my charge before the Revolution. — As for the life I have led in Paris or Arcis, it may be that I did not bind myself to a base economy. I do not oblige my friends, when I receive them, to mother Duplay's herb-soup. I no more know how to be stingy for myself than for others. Are you not ashamed to quibble with Danton about what he drinks and eats? A contemptible hypocrisy threatens to infect the nation. She blushes at nature; energy frightens her, she veils her face before a free gesture. Negative virtues take the place of others. Provided a man has a bad stomach and atrophied senses, provided he lives on a bit of cheese and sleeps in a narrow bed, you name him Incorruptible, and that word dispenses him from courage and from spirit. I despise these anemic virtues. Virtue is to be great, for oneself and for the country. When you have the good fortune of having a great man among you, do not reproach him his bread. Needs, passions, sacrifices, everything in him is built on another plan than in others. Achilles ate an ox's back at his meal. If a Danton requires vast nourishment to feed his furnace, throw it in without counting: here is the conflagration whose flames protect you against the wild beasts that watch the Republic.
 
 THE PRESIDENT.
 
@@ -3118,7 +3118,7 @@ I take pleasure again in the light. A moment ago, it seemed to me extinguished, 
 
 DANTON.
 
-It is not the light that has recovered its colours, it is you. You were not looking so brave just now.
+It is not the light that has recovered its colors, it is you. You were not looking so brave just now.
 
 CAMILLE.
 
@@ -3168,7 +3168,7 @@ Thirty-five years.
 
 THE PRESIDENT.
 
-You attempted to paralyse the national defence, during your mission in the Vendée; you wished to cast discredit on the Committee of Public Safety, by injurious pamphlets; you formed part of the conspiracy of Danton and of Fabre to re-establish royalty.
+You attempted to paralyze the national defense, during your mission in the Vendée; you wished to cast discredit on the Committee of Public Safety, by injurious pamphlets; you formed part of the conspiracy of Danton and of Fabre to re-establish royalty.
 
 PHILIPPEAUX.
 
@@ -3180,7 +3180,7 @@ Your duty was — in the implacable struggle of which France is the prize — to
 
 PHILIPPEAUX.
 
-Ronsin and Rossignol dishonour humanity.
+Ronsin and Rossignol dishonor humanity.
 
 FOUQUIER-TINVILLE.
 
@@ -3266,7 +3266,7 @@ I will have you sent back to prison for insults to justice, and judged without b
 
 WESTERMANN.
 
-At fifteen, I was a soldier. On the 10th of August, I commanded the people at the taking of the Tuileries. I fought at Jemmapes. Dumouriez abandoned me in Holland, amid the enemies; I brought my legion back to Antwerp. Then I went to the Vendée; I gave hard work to the brigands of Charette and Cathelineau. Savenay, Ancenis, Le Mans are fat with their carrion. The jean-foutres accuse me of having been cruel? They do not say enough: I have been ferocious to the cowards. Do you want proofs against me? Here are some: at Pontorson, I had my cavalry charge my own soldiers who were fleeing. At Châtillon, I split open the face of a cowardly officer with sabre-blows. I would have had my army burned, if it had been necessary, for victory… I have plundered, you say? How does that concern you? You are fools. I have done my soldier's trade; I am not a merchant. My duty is to defend the land of my country, by every means: I have fulfilled it for thirty years, sparing neither my sweat nor my blood. I have received seven wounds, all in front; I have only one in the back: my act of accusation.
+At fifteen, I was a soldier. On the 10th of August, I commanded the people at the taking of the Tuileries. I fought at Jemmapes. Dumouriez abandoned me in Holland, amid the enemies; I brought my legion back to Antwerp. Then I went to the Vendée; I gave hard work to the brigands of Charette and Cathelineau. Savenay, Ancenis, Le Mans are fat with their carrion. The jean-foutres accuse me of having been cruel? They do not say enough: I have been ferocious to the cowards. Do you want proofs against me? Here are some: at Pontorson, I had my cavalry charge my own soldiers who were fleeing. At Châtillon, I split open the face of a cowardly officer with saber-blows. I would have had my army burned, if it had been necessary, for victory… I have plundered, you say? How does that concern you? You are fools. I have done my soldier's trade; I am not a merchant. My duty is to defend the land of my country, by every means: I have fulfilled it for thirty years, sparing neither my sweat nor my blood. I have received seven wounds, all in front; I have only one in the back: my act of accusation.
 
 THE PRESIDENT.
 
@@ -3282,7 +3282,7 @@ You acknowledge the conspiracy?
 
 WESTERMANN.
 
-What do you speak of conspiracy? I have thought alone. I have acted alone. I am not the friend of any of those who are here. I have spoken sometimes with Danton, I esteem his energy; but he too is a lawyer, and I have no confidence in lawyers. France cannot be saved by speeches, but by sabres.
+What do you speak of conspiracy? I have thought alone. I have acted alone. I am not the friend of any of those who are here. I have spoken sometimes with Danton, I esteem his energy; but he too is a lawyer, and I have no confidence in lawyers. France cannot be saved by speeches, but by sabers.
 
 THE PRESIDENT.
 
@@ -3290,9 +3290,9 @@ That is enough. The case is clear.
 
 WESTERMANN.
 
-Guillotine me! The guillotine too is a sabre-stroke. I ask only one thing: that I be laid on my back; I want to face the blade.
+Guillotine me! The guillotine too is a saber-stroke. I ask only one thing: that I be laid on my back; I want to face the blade.
 
-*Vadier and Billaud-Varenne enter. Fouquier rises and goes to shake their hands. Rumour in the crowd.*
+*Vadier and Billaud-Varenne enter. Fouquier rises and goes to shake their hands. Rumor in the crowd.*
 
 BILLAUD-VARENNE, *in a half-voice.*
 
@@ -3346,7 +3346,7 @@ DANTON, *shaking his fist at Fouquier.*
 
 Scoundrels! Scoundrels! they have invented this plot to ruin us!
 
-*Rumour of the people.*
+*Rumor of the people.*
 
 FOUQUIER, *continuing to read, dominating the noise, succeeding in recapturing the interest of the crowd.*
 
@@ -3436,7 +3436,7 @@ I am the friend of Robespierre! I cannot be condemned…
 
 WESTERMANN, *to Danton.*
 
-Prevent that wretch from dishonouring himself.
+Prevent that wretch from dishonoring himself.
 
 DANTON, *crestfallen.*
 
@@ -3546,7 +3546,7 @@ Come, Danton, it is comforting to die as one has lived.
 
 DANTON.
 
-I have committed every crime for Liberty. I have shouldered every dreaded task that the hypocrisy of others fled. I have sacrificed all to the Revolution, and I see well now that it is in vain. This jade has deceived me; she sacrifices me today; she will sacrifice Robespierre tomorrow; she will give herself to the first adventurer who enters her bed. — No matter! I regret nothing; I love her, I am content to have dishonoured myself for her. I pity the poor wretches who will not have rubbed their skin to that of Liberty. When once one has kissed the divine wench, one can die: one has lived.
+I have committed every crime for Liberty. I have shouldered every dreaded task that the hypocrisy of others fled. I have sacrificed all to the Revolution, and I see well now that it is in vain. This jade has deceived me; she sacrifices me today; she will sacrifice Robespierre tomorrow; she will give herself to the first adventurer who enters her bed. — No matter! I regret nothing; I love her, I am content to have dishonored myself for her. I pity the poor wretches who will not have rubbed their skin to that of Liberty. When once one has kissed the divine wench, one can die: one has lived.
 
 *He goes out with Philippeaux.*
 
@@ -3592,7 +3592,7 @@ VADIER, *continuing.*
 
 …brings to the public's knowledge the arrival this evening of a convoy of flour and wood at the port of Bercy.
 
-*A great clamour rises. General stampede. The crowd jostles and fights to get out. Only a small number of obstinate curiosity-seekers remain until the end of the trial.*
+*A great clamor rises. General stampede. The crowd jostles and fights to get out. Only a small number of obstinate curiosity-seekers remain until the end of the trial.*
 
 VADIER, *looking at the crowd, with a jeering air.*
 
@@ -3656,7 +3656,7 @@ THE PRESIDENT.
 
 In consequence, the tribunal pronounces that Georges-Jacques Danton, Lucie-Simplice-Camille Desmoulins, Marie-Jean Hérault-Séchelles, Philippe-François-Nazaire Fabre called d'Églantine, Pierre-Nicolas Philippeaux, François-Joseph Westermann, are condemned to the penalty of death; — orders that this judgment be notified to them between the two wickets of the prison of the Conciergerie by the clerk of the tribunal; — to be executed this day, 16 germinal, on the Place de la Révolution.
 
-*The crowd flows out. Outside, distant rumours that gradually die away. — Saint-Just, Vadier, Billaud-Varenne, remaining at the front of the stage, look at each other, implacable and mute.*
+*The crowd flows out. Outside, distant rumors that gradually die away. — Saint-Just, Vadier, Billaud-Varenne, remaining at the front of the stage, look at each other, implacable and mute.*
 
 VADIER.
 
@@ -3678,7 +3678,7 @@ SAINT-JUST.
 
 Ideas have no need of men. Peoples die, that God may live.
 
-1. *Only a portion of the movements and clamours of the crowd has been noted. These indications must vary with the elements available, on the stage.*
+1. *Only a portion of the movements and clamors of the crowd has been noted. These indications must vary with the elements available, on the stage.*
 2. *This tirade is taken from the* Vieux Cordelier.
 
 &nbsp;
@@ -3757,7 +3757,7 @@ Ideas have no need of men. Peoples die, that God may live.
 
 27. *A man.* — He is turning faint.
 
-    *The knitter.* — Miss has her vapours!
+    *The knitter.* — Miss has her vapors!
 
     *A girl.* — Poor little one, he is all pale.
 
@@ -3801,7 +3801,7 @@ Ideas have no need of men. Peoples die, that God may live.
 
 44. Bravos.
 
-45. *The greater part of the crowd approves. David and his neighbours protest.*
+45. *The greater part of the crowd approves. David and his neighbors protest.*
 
 46. *A woman, in a deeply moved tone.* — The martyr!
 
@@ -3831,7 +3831,7 @@ Ideas have no need of men. Peoples die, that God may live.
 
 57. A few voices. — The witnesses!
 
-    *David, to his neighbour.* — Will you shut up! Take care of yourself. Are you defending the traitors? They will put your head in the window too.
+    *David, to his neighbor.* — Will you shut up! Take care of yourself. Are you defending the traitors? They will put your head in the window too.
 
 58. Yes! yes!
 
@@ -3883,7 +3883,7 @@ Ideas have no need of men. Peoples die, that God may live.
 
 81. A few applauses, and agitation. One feels the crowd has sympathy for Westermann; but it watches itself, and awaits, in order to take sides, an initiative that does not come.
 
-82. Clamour. — Ah! the reply! the reply! the reply of the Convention! of the Convention!…
+82. Clamor. — Ah! the reply! the reply! the reply of the Convention! of the Convention!…
 
 83. Profound and mute agitation.
 
@@ -3903,7 +3903,7 @@ Ideas have no need of men. Peoples die, that God may live.
 
 91. The people approve and grow indignant. — The noise continues throughout the rest of Fouquier's reading, and bursts out more violently afterward.
 
-92. Clamours.
+92. Clamors.
 
 93. The people, moved, interested, jubilate and applaud. — He is choking! He foams! It is magnificent! What a voice he has!… Bravo!
 

@@ -124,7 +124,7 @@ You have no longer known about an equal spring
 The equal progress of the governèd seasons.  
 
 You have no longer known the seasons returnèd  
-Towards an equal happiness and towards the same time;  
+Toward an equal happiness and toward the same time;  
 You have no longer known about the same springtime  
 The supple unwinding of diverted seasons.  
 
@@ -485,12 +485,12 @@ In a solemnal and trembling unity.
 
 And I love you so much, mother of our mother,  
 You have cried so much with all the tears of your eyes.  
-You have raised so much towards the poorer of heaven  
+You have raised so much toward the poorer of heaven  
 A gaze that was invented for another light.  
 
 You have cried so much with all your premier strength.  
 You have veiled so much with the regard of your eyes.  
-You have raised so much towards the poorer of heaven  
+You have raised so much toward the poorer of heaven  
 Your hesitating voice to the threshold of prayer.  
 
 And I love you so much, commoner grandmother.  
@@ -498,14 +498,14 @@ You have washed so much with the regard of your eyes.
 You have stooped so much under the wrath of heaven  
 Your neck and your kidneys tremble in misery.  
 
-You have raised so much towards a different tempest  
+You have raised so much toward a different tempest  
 A declining voice that is trembling with love.  
-You have raised so much towards a poor celebration  
+You have raised so much toward a poor celebration  
 An invented gaze for a whole different day.  
 
 You have raised so much with the brow of your own head  
-Towards the rethinking of a more noble journey.  
-You have raised so much towards the height of the tower  
+Toward the rethinking of a more noble journey.  
+You have raised so much toward the height of the tower  
 Your exhausted minds of an exhausted quest.  
 
 And me, I saved you O first woman of the earth  
@@ -649,7 +649,7 @@ But when we had it all, O great audacious one,
 When we constantly had we never counted it.  
 
 When we had the source and the cumbersome fountain  
-And the diversion that no one was channelling.  
+And the diversion that no one was channeling.  
 When we had the grace and this cumbersome prairie  
 And the happiness that no one economized.  
 
@@ -799,7 +799,7 @@ Why did you not put it inside of your system
 Of good government and of holy gentleness.  
 
 Women you would arrange til baptismal water,  
-If John descended again towards a new Jordan.  
+If John descended again toward a new Jordan.  
 You would arrange the host, the oil, and chrism  
 If man were coming back into the first garden.  
 
@@ -881,7 +881,7 @@ Welcome in the savior before he was promised.
 Why did you not then, O my soul, O my mother,  
 Wipe away the two tears flowing from the same eyes.  
 Why did you not then, hundred times centenary,  
-Gather the sole cry uttered towards other heavens.  
+Gather the sole cry uttered toward other heavens.  
 
 You know today to govern all of your people,  
 You know how to distinguish, you know yours and mine.  
@@ -1019,17 +1019,17 @@ But over there you know of what the seal is hiding
 The ancient obedience to rules of honor.  
 
 You know today from what man himself is keeping.  
-And it is to turn himself towards the Lord his God.  
+And it is to turn himself toward the Lord his God.  
 But over there you know what and how man regards.  
 It is the poorest ash and meagerest fire.  
 
 You know today from what man himself is keeping.  
-It is to turn ourselves towards the Lord his father.  
+It is to turn ourselves toward the Lord his father.  
 But over there you know what and how man regards:  
 It is the most quavering and caducious light.  
 
 You know today from what man himself is keeping.  
-It is to turn ourselves towards our unique lady.  
+It is to turn ourselves toward our unique lady.  
 But over there you know what and how man regards:  
 The most disappointing and vacillating flame.  
 
@@ -1049,14 +1049,14 @@ But what he does alone is his low resentment,
 His head of cardboard and his heart of the bazaar.  
 
 You know today from what man himself is keeping  
-And it is to turn towards the threshold of the tomb.  
+And it is to turn toward the threshold of the tomb.  
 But over there you know what and how man regards.  
 It is the palest flame and the meagerest torch.  
 
 You know today what every one of them prefers,  
 It is to settle in an illustrious port.  
 But over there you know that every one differs:  
-It is to turn himself towards the day of his death.  
+It is to turn himself toward the day of his death.  
 
 You know today what every one of them prefers.  
 And it is to settle under a lustrous fate.  
@@ -1064,17 +1064,17 @@ But over there you know that every one differs:
 It is to stoop over on the day of his death.  
 
 You know today from what man himself is keeping.  
-And it is to turn towards his master and his God.  
+And it is to turn toward his master and his God.  
 But over there you know what and how man regards:  
 It is the poorest flame and the meagerest fire.  
 
 You know today from what man himself is keeping.  
-It is to turn towards his master and his father.  
+It is to turn toward his master and his father.  
 But also you know what it is that despairs him.  
 What makes his eyes hollow out and his face haggard.  
 
 You know today from what man himself is keeping.  
-And it is to turn towards our unique Lady.  
+And it is to turn toward our unique Lady.  
 But also you know what he makes of his own soul.  
 And like he bartered the ancient holy safeguard.  
 
@@ -1089,12 +1089,12 @@ In the disuse and in all of the idleness.
 In the contempt of the chaste and solemn silence.  
 
 You know today what everyone of them deports  
-Towards the deportation of eternal exile.  
+Toward the deportation of eternal exile.  
 And over there you know what everyone transports  
 In the transportation of eternal peril.  
 
 You know today what everyone of them reports  
-Towards the reporting of an eternal exile.  
+Toward the reporting of an eternal exile.  
 O vainly seated at the other door’s threshold.  
 Vainly relegated into this carnal world.  
 
@@ -1510,7 +1510,7 @@ Is this where the salvation we have cherished is.
 
 Everything boasts and shows off and wears to the hall.  
 You think to your sons born to other destinies.  
-You regard to reveal towards another morning  
+You regard to reveal toward another morning  
 The long development of the coarsest scandal.  
 
 You have been able to set Peter’s denial.  
@@ -1546,7 +1546,7 @@ The monstrous effort of the world which rises up.
 You regard to reveal this double avarice,  
 The failure of the heart and the lack of the blood.  
 You regard the bleeding from the double scarring,  
-The attack towards the heart, the attack towards the side.  
+The attack toward the heart, the attack toward the side.  
 
 You see the bleeding of the double withering.  
 You pursue the pride until the base of the wound.  
@@ -1698,7 +1698,7 @@ Centuries, we will no longer show Hosanna,
 And the hard Sabaoth and the Alleluia,  
 And the tragic Agnus; woman, you understand;  
 
-When we will no longer see towards the Christ days  
+When we will no longer see toward the Christ days  
 In the straw and the space and the stable and time  
 Birthing the last one born of Israel’s children,  
 And Joseph covering him with important looks;  
@@ -1885,23 +1885,23 @@ Which posed on the faces a statuary mask;
 
 When they will advance themselves in this solitude,  
 Evil reaccustomed to walk it step by step,  
-When they will advance themselves towards a last passing,  
-Or towards the premier day of a beatitude  
+When they will advance themselves toward a last passing,  
+Or toward the premier day of a beatitude  
 
 Near to whom every happiness is from command,  
-And towards the premier day of this tranquility  
+And toward the premier day of this tranquility  
 Near to whom every grace is of the government,  
-And towards the premier day of this strong certitude  
+And toward the premier day of this strong certitude  
 
 Near to whom all knowledge is an overcrowding,  
-And towards the premier day of this exactitude  
+And toward the premier day of this exactitude  
 Near to whom every rule is from acquiescence,  
-And towards the premier day of this wide plenitude  
+And toward the premier day of this wide plenitude  
 
 Near whom every joy is an insufficiency,  
-And towards the premier day of this contentedness,  
-And towards the final term of the only presence,  
-And towards the premier edge of the lone overflow;  
+And toward the premier day of this contentedness,  
+And toward the final term of the only presence,  
+And toward the premier edge of the lone overflow;  
 
 When they will advance so in this adversity,  
 Everyone unaccustomed to paths of the earth,  
@@ -1950,7 +1950,7 @@ Still everyone confounded from this transference;
 
 When man will go away into a tacit night,  
 Still everyone benumbed to be thus remembered,  
-When he will gaze out towards a supreme location,  
+When he will gaze out toward a supreme location,  
 Already thunderstruck to be thus transferèd;  
 
 When man will go away into a profound night,  
@@ -1969,7 +1969,7 @@ When they will rediscover the antique torments,
 The powder and the debris from a torn up heart;  
 
 When they will journey all along the far journeys  
-Who were always brought back towards the same woundedness,  
+Who were always brought back toward the same woundedness,  
 When they will journey all along these many days  
 Who always brought back the same bodily bruises;  
 
@@ -2041,7 +2041,7 @@ Will advance themselves thus on the lowest terrace,
 For the final imprint and the final marking,  
 And when they will tread upon the lavender and thyme,  
 When they will advance themselves in their last morning  
-Towards the final courtroom and the final monarch,  
+Toward the final courtroom and the final monarch,  
 
 When they will in a band with priests at the head,  
 When they will contemplate the final tribunal,  
@@ -2531,7 +2531,7 @@ However to win his eternal salvation.
 He wants to win two times in the game that he plays.  
 To win the ephemeral with the eternal.  
 And the derision of the bellows on my cheek,  
-He wants to turn it still towards a temporal game.  
+He wants to turn it still toward a temporal game.  
 
 He wants to win two times by just betting one game.  
 He wants to win his soul with his corporeal,  
@@ -2604,7 +2604,7 @@ Here are our great savants who make us preservers.
 But when we had it all, we conserved none of it.  
 
 We did not nourish well the seven meager cows  
-Towards the donating Nile beautiful fat cows.  
+Toward the donating Nile beautiful fat cows.  
 We did not spare the sources and the thanksgivings.  
 All of them flowed always and remained integral.  
 
@@ -2674,7 +2674,7 @@ The secrets more known than Louis XI.
 The evolutions more wise than any of the sermons.  
 
 And me I greet you O Lady full of disgrace.  
-You have led so many of the ploughs and cattle.  
+You have led so many of the plows and cattle.  
 You have poured so much on your impoverished people  
 The long disarmament of your sterilized ways.  
 
@@ -2695,7 +2695,7 @@ The long memory of all the morsels of grace.
 
 And me, I salute you O premier laborer.  
 First one who is liable to the law of work.  
-You have raised so many towards the premier doorway  
+You have raised so many toward the premier doorway  
 The eyes all weighed down from a heavy, dreary prayer.  
 
 And me I salute you O most miserable.  
@@ -2726,7 +2726,7 @@ Who walked to the death temerarious, alone.
 You have put so much inside these heavy shackles,  
 The single ones who will never become untied,  
 These poor children who walked  naked and serious  
-Towards eternal death immediately forgot.  
+Toward eternal death immediately forgot.  
 
 You have put so much in this heavy equipment,  
 The single one who will never become resolved,  
@@ -3243,17 +3243,17 @@ You have approached so well upon such new climates.
 You are nevertheless here queen among the dead,  
 Passenger escaped all along some of the masts.  
 
-And you have affected towards another courage,  
+And you have affected toward another courage,  
 As men of honor trembling under injury.  
-And you have affected towards an other seashore  
+And you have affected toward an other seashore  
 Before falling again into a perjured world.  
 
-And you have affected towards an old village  
+And you have affected toward an old village  
 Before returning in our impoverished hamlets.  
 And you so have kissed the premier sarcophagus  
 Before turning back upon our impoverished tombs.  
 
-And you have affected towards an ancient barrage,  
+And you have affected toward an ancient barrage,  
 Of times it was full of tumultuous water.  
 It was an old pond all full of Scabiosa plants,  
 A coat entirely draped of first age flowers.  
@@ -3265,7 +3265,7 @@ Passed under the dock and underneath the headland.
 
 It was an older pond withdrawn from the village  
 In a solitude and in a meditation.  
-And you have affected towards an ancient trimming  
+And you have affected toward an ancient trimming  
 Before the days of study and of leaf-stripping.  
 
 And you have passed beside an ancient passageway  
@@ -3574,12 +3574,12 @@ We never bring up to the king of the nations
 Only hearts full of foam and hearts full of bile.  
 
 Only you know it, all of our acclamations  
-Never rise up themselves than towards the temporal.  
+Never rise up themselves than toward the temporal.  
 We never bring just to the bodily temple  
 Our heart and our vows and all of our donations.  
 
 Only you know it, all of our acclamations  
-Never rise up themselves than towards the carnal kings.  
+Never rise up themselves than toward the carnal kings.  
 We never bring up to the eternal temples  
 Our heart and our vows and all of our vocations.  
 
@@ -3614,7 +3614,7 @@ We only bear for ourselves our most cherished goods,
 Our hearts rotted from pride and from the pretensions.  
 
 Only you know it, all of our acclamations  
-Never rise up towards the leader of the army.  
+Never rise up toward the leader of the army.  
 We never bring up to the king of the nations  
 Only remaining pieces of a started love.  
 
@@ -3624,7 +3624,7 @@ We never bring up to the drawbars of justice
 Only the false witnessing of the inventions.  
 
 Only you know it, all of our acclamations  
-Never surge up towards the leader of the army.  
+Never surge up toward the leader of the army.  
 We never bring up to the king of the nations  
 Only the final morsel of a started love.  
 
@@ -3658,7 +3658,7 @@ That the unwrapped wheat crumbled itself into twists.
 And the goodness of the soul was thus so heavy  
 That all the animals left in embassies  
 
-Towards the man priest and king by hands of the sole kings.  
+Toward the man priest and king by hands of the sole kings.  
 And the wheat unwrapped was made up of all the skeins.  
 And the donkeys among the magnificent hairs  
 Led the same train among the same crew for horses.  
@@ -3699,12 +3699,12 @@ We never bring up to the celestial lights
 Only the eyes of darkness and of confusion.  
 
 Only you know it, all of our conformations  
-Never go back all the way towards the antique forms.  
+Never go back all the way toward the antique forms.  
 We never bring up to the celestial songs  
 Only souls of mire and of explications.  
 
 Only you know it, all of our transformations  
-Never transform save towards the forms that are lowest.  
+Never transform save toward the forms that are lowest.  
 We never bring into all of our creations  
 Only hearts relaxed and only the souls loosened.  
 
@@ -4648,7 +4648,7 @@ This child rested in the purity of light.
 And in the golden day of the old thatched cottage  
 Lit up his unbelievably new and clear eyes.  
 
-The infant was raising his eyes towards two large heads,  
+The infant was raising his eyes toward two large heads,  
 Walking his gaze around these two monuments.  
 These neighbors gave him inconceivable parties,  
 Swinging from the castle like they were two buildings.  
@@ -4658,12 +4658,12 @@ Swings from the mast ropes and from the bending castles,
 When the sea is bonace and when the sweet zephyrs  
 Are amused to play in all the portmanteaus.  
 
-The infant was raising its eyes towards the great eyes  
+The infant was raising its eyes toward the great eyes  
 More profound and more sweet than the giant Ocean.  
 Novice he contemplated in this great mirror  
 The depth of the seas and reflection of heaven.  
 
-The infant was raising its eyes towards the mirror  
+The infant was raising its eyes toward the mirror  
 Where all the goodness of this world was reflected.  
 A love painted itself upon a profound face,  
 Drowned in reflections of palpable nothingness.  
@@ -4724,7 +4724,7 @@ Then the two sated ones and these two nourishers
 Were watching him sleeping for the world’s salvation.  
 
 And these advantaged ones and these two old grumpies  
-Were nodding their hairy snouts towards the young baby.  
+Were nodding their hairy snouts toward the young baby.  
 And these two sharing ones and these two companions  
 Were dropping their noses on this poor little kid.  
 
@@ -4885,7 +4885,7 @@ Between the first term and the last demarcation.
 
 Have we unrolled all along the length of the path  
 The long defilement of our cares of each day.  
-Have we been able to bring towards a unique love  
+Have we been able to bring toward a unique love  
 Of uncircumsized hearts and entire beings.  
 
 Have we unwound inside of the great alleyways  
@@ -4904,11 +4904,11 @@ Have we been able to bring in our feeble rescue
 And our moronic help to the poorest of clerks.  
 
 Have we come back here by such a noble detour  
-Towards the returning of all of our youthful years.  
+Toward the returning of all of our youthful years.  
 Can we go up again by a final return  
 Up to the revovery of our youthful days.  
 
-Have we been able to bring towards a final stay  
+Have we been able to bring toward a final stay  
 The long proofing of all our days of youthfulness.  
 Have we brought up onto the highest of towers  
 The vast isolation of our days of distress.  
@@ -5045,7 +5045,7 @@ We left the child to these two fat Gascon men.
 
 And these two plumpy ones and these good apostles  
 Nearby the divine Lord had taken their service.  
-And these plush bourgeoisie and these eaters of spelt  
+And these plush bourgeoisie and these eaters of spelled  
 Nearby the Great Dauphin pursued their offices.  
 
 Then the child slept under this double muzzle,  
@@ -5558,7 +5558,7 @@ The ditches, the battlements, and the retranchements.
 He was going to erect the high cathedrals  
 On the moving debris of all our extractions.  
 
-He was going to inherit the sepulchre.  
+He was going to inherit the sepulcher.  
 He was going to inherit the farm tower.  
 He was going to erect the high cathedrals  
 On the moving debris of the firmest of loves.  
@@ -5791,7 +5791,7 @@ And even on benches of cathedral choirs.
 He was going to tease at the cadastral stains  
 The textiles of contours of our proprieties,  
 The networks of returns of our heredity,  
-The rights that we have in the sepulchre chambers.  
+The rights that we have in the sepulcher chambers.  
 
 He was going to find at the cadastral stains  
 Our titles of origin and propriety,  
@@ -6339,7 +6339,7 @@ He was going to inherit what lacks in Rome.
 And the one who has nothing makes absolute gifts.  
 
 He was going to inherit older lepers.  
-He would make of it the offence and mortal sin.  
+He would make of it the offense and mortal sin.  
 He was going to inherit older altars.  
 He would make of it the altar of mass and prayers.  
 
@@ -6499,7 +6499,7 @@ He was going to inherit a hellish palace.
 He would make of them his lot and his father’s one.  
 
 He was going to inherit memorials.  
-But could we lose them all on the day of judgement  
+But could we lose them all on the day of judgment  
 As we lost a paper we had in the armoire  
 And which would commemorate well a poor event.  
 
@@ -6524,7 +6524,7 @@ And this is not a plan and a topography
 That we will provide for this register.  
 
 And these are not the maps of the geographies  
-That we will carry off to the day of judgement.  
+That we will carry off to the day of judgment.  
 And these are not the plans and the topographies  
 That we will carry off on all of our buildings.  
 
@@ -6589,7 +6589,7 @@ These are not the placards and these are not posters,
 The day of regulation and of salary.  
 
 This is not the archive and conservatory  
-That we will arm ourselves on the day of judgement.  
+That we will arm ourselves on the day of judgment.  
 And these are not the games of history professors  
 That we will win on the day of regulation.  
 
@@ -6614,7 +6614,7 @@ And this is not their scepter with their diagrams
 That we will consult in order to leave the tomb.  
 
 And these are not the renters and functionaries  
-Who will guard all the doors on the day of judgement.  
+Who will guard all the doors on the day of judgment.  
 And these are not the taupiers and sentinels  
 Who will ascend the guard on the day of rulings.  
 
@@ -6775,17 +6775,17 @@ Which will revoke us when we will be so perished
 
 This is not their tent and this is not their prize room  
 That we the other sinners take our recompense.  
-It is not towards their face and their meager paunches  
+It is not toward their face and their meager paunches  
 That we will bring with our impoverished debris.  
 
 This is not their tent and this is not their prize room  
 That we, though bankrupt, will settle our expenses.  
-This is not towards their face and their august paunches  
+This is not toward their face and their august paunches  
 That we will bring with our impoverished contempt.  
 
 And these are not either to Monsieur the prefect  
 That we will bring up along the little that we make.  
-It is towards the other cause and other effect  
+It is toward the other cause and other effect  
 That we will bring up the nothing that we will be.  
 
 And these are not their weights posed in their balances  
@@ -6824,7 +6824,7 @@ This is not the balance with all the rubber
 Which will weigh the blood he poured out on Calvary.  
 
 And these are not their weights among the pharmacists  
-Who will weigh out the offence and the mortal sin.  
+Who will weigh out the offense and the mortal sin.  
 And these are not their laws among practitioners  
 Who will wash off the blood on the final altar.  
 
@@ -7629,7 +7629,7 @@ And this will not be their impoverished heresies
 Which will come to look for us under the last vault.  
 
 And these will not then be their meager fantasies  
-Which will then guide our steps towards a new century.  
+Which will then guide our steps toward a new century.  
 And this will not then be all their flattened frenzies  
 Which will come to look for us under the last vault.  
 
@@ -9003,7 +9003,7 @@ The one is dead amid such a summoned people.
 Eyes raised to heaven, not without anxiety,  
 The other is dead amid a summoned people.  
 
-The lovely joints of his fingers raised towards mercy,  
+The lovely joints of his fingers raised toward mercy,  
 The one is dead amid such a speechless people.  
 His two wrists are tied up in knots with a rough rope,  
 The other is dead amid a speechless people.  
