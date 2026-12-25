@@ -5,7 +5,7 @@ lang: en
 title: Lettre du Provincial
 author: charles-peguy
 isAvertissement: false
-wordCount: 4794
+wordCount: 4611
 ---
 
 *Charles Péguy*
@@ -55,14 +55,4 @@ If finally someone puts a copy in your hands, attach it to the notebooks. I will
 It will be an optional part of the notebooks, optional for you, optional especially for us.
 I do not ask you to send me a history of the world per fortnight, or a geography of the world per fortnight, or a chronology of the world per fortnight. I beg you to send me notebooks of information, without party spirit, on what interests me.
 
-The Provincial  
-
-# REPLY
-### Paris, Monday December 25, 1899,
-##### My dear friend,
-For a year, and on a trial basis, I will do everything I can to send you these information notebooks.
-The first book will leave on January 5. I will send you on the 20th of each month the notebook of the first half and on the 5th the notebook of the second half of the previous month.
-I want to reassure you now on this Triumph of the Republic. As much as we can count such a grand demonstration, at least two hundred and fifty thousand citizens marched. We can evaluate at least an equal number of citizens who cheered the parade, who cheered socialism. So _la Petite République_ and _l’Aurore_ were also right. We always have to get along.
-I had prepared an account of this celebration, not for you, but for a friendly magazine. As an exception, I will send you this report in my first notebook. I will add the main documents from the Liebknecht case, and some notes on the last events of December 1899.
-
----
+The Provincial
