@@ -98,6 +98,7 @@ These match the corpus majority; they are the frozen standard.
 | Author byline | `*Author Name*` on its own line, after the H2 | 198 files |
 | Emphasis / italics | `*asterisks*`, never `_underscores_` | 220 vs 26 |
 | Internal section headings | `### Heading`; numbered divisions `##### 1` | 12 files |
+| Spelling | **American** (*color, center, organize, toward, gray*). French words, titles and names keep their own spelling; *catalogue* and *dialogue* stay. `scripts/american_spelling.py` reports or converts | Wilson's decision, 2026-12-25 |
 | Quotation marks | straight `"…"` — convert `«  »` and `“ ”` | 209 vs 16 vs 7 |
 | Dashes | em-dash `—` for Péguy's interruptive dash; keep them, they are voice | 131 files |
 | Footnotes | **`(1)` in the text, `[footnote: (1) text]` on its own line at the point of reference** | see below |
