@@ -60,7 +60,7 @@ No translation has run since v2. `translate-batch.ts` is not built.
    **Re-run on the restored French (`pilot2`), same day:** 12 of 12 passed, $0.93, illegible marks 160 → 47. Full run
    at that rate: about $95. Awaiting Wilson's reading. Spelling settled: AMERICAN (Wilson, 2026-12-25; conventions §4).
 
-9. **Missing French restored + page numbers added, 2026-12-25** (local, free, not pushed or deployed).
+9. **Missing French restored + page numbers added, 2026-12-25** (free; everything through commit 5802b3b pushed and live 2026-12-25).
    Archive.org's page text for 70 volumes was matched against all French pieces. About 248,000 words were put back from it:
    Péguy's s06-c01 *Catalogue analytique* had lost pp. 134-389; whole openings or endings were gone from s09-c02, s08-c13,
    s09-c16, s08-c12, s09-c07, s09-c10, s09-c11, s05-c04 and others. 15 short texts the site never had were added as new pieces.
