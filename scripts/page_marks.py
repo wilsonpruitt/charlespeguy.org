@@ -47,7 +47,7 @@ def spot(b, at):
     return at
 
 # page numbers read by eye on the scans while proofreading: volume -> [(first image, last image, image minus number)]
-SEEN = {'s1cahiersdelaqui05pg': [(6, 77, 5)], 's2cahiersdelaquinz11pg': [(346, 397, 345)], 's2cahiersdelaquinz05pg': [(366, 419, 365)], 's3cahiersdelaquinz01pg': [(6, 77, 5)]}
+SEEN = {'s1cahiersdelaqui05pg': [(6, 77, 5)], 's2cahiersdelaquinz11pg': [(346, 397, 345)], 's2cahiersdelaquinz05pg': [(366, 419, 365)], 's3cahiersdelaquinz01pg': [(6, 77, 5)], 's3cahiersdelaquinz12pg': [(6, 75, 5)]}
 # Pages whose first words the scan's own text garbles: found by eye, (volume, n): (piece, first words).
 SEEN_AT = {('s3cahiersdelaquinz01pg', 39): ('s03-c01--compte-rendu-de-congres', 'série plusieurs lettres signées'),
            ('s3cahiersdelaquinz01pg', 58): ('s03-c01--compte-rendu-de-congres', 'et le travail d’autant plus libre')}
