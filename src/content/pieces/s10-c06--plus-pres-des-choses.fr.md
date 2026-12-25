@@ -99,7 +99,7 @@ Demi-garçons par la figure et par la voix:
 Et l'art de moduler au creux sonnant des flûtes,:
 Nés des plantes dont les mains versent à leur nuque
 L'ombre qui les chatouille et rôde au jeu des muscles,:
-Les Faunes vont dansant, folàtrant ou s'embusquent
+Les Faunes vont dansant, folâtrant ou s'embusquent
 Pour guetter un reflet sous le treillis des branches,
 Ou poursuivent l'agreste nymphe qui s'épanche
 Soudain parmi les buissons floconneux en source
@@ -192,7 +192,7 @@ Des hommes blonds, vendeurs de peaux et de duvets
 Le Ainsi les souvenirs nautiques se suivaient
 Et se mêlaient au fond des âmes mercantiles
 A l'aspect du tissu mauve qui vêtait l'ile,
-Et la crainte divine enchaïna leur élan.
+Et la crainte divine enchaîna leur élan.
 Ile feuillue, beau corps de Nymphe aux souffles lents,
 Tu vis la chèvre asiatique se tourner
 Vers le rougeûtre continent dont tu es née,
@@ -429,7 +429,7 @@ Ses lettres et ses mots ne font ni rues, ni murs,
 Ni angles droits, ni cercles aux nobles coulés,
 Ni chemins ondulés, mesurés, calculés;
 Où l'on cheminerait en pensant aux atomes
-à RDe Démocrite, aux ifs qui figurent des cônes 1174
+à RDe Démocrite, aux ifs qui figurent des cônes
 En des jardins purgés de rêve et de mystère,
 Et aux façons de se représenter l'éther
 Par des schémas qui nous sont venus d'Angleterre
@@ -628,7 +628,7 @@ Mieux vaut baigner ton cœur dedans l'huile et le miel
 Des méditations que t'envoie Notre Dame
 Et qui, fins ruisselets, humectent les arcanes
 De ta pensée fleurie comme les parchemins.
-Fuïs les charmes nouveaux du poète romain,
+Fuis les charmes nouveaux du poète romain,
 fille de barbare au nom rude et qui sonne
 Du son des flots heurtés sur les dunes frisonnes
 Les saints moines ont baptisé, absout, bénit
@@ -658,7 +658,7 @@ Font danser des garçons velus aux chevelures Mêlées de ceps tordus, de laurie
 Dont le sang noir s'égoutte au duvet de leurs joues; De
 . Et non loin, des mers bleues roucoulent, que des proues
 De cèdre et des dauphins et des juments piaffantes
-Et des filles vêtues de coquillages fendent L'1RUteS
+Et des filles vêtues de coquillages fendent
 
 [p. 37] Agilement parmi les rires et les rides:
 Entrebäillés sur l'eau Et sur le plan liquide
@@ -941,7 +941,7 @@ Minutieux qui des ciseaux et de la lime
 
 SOU NES es et CRE ;
 
-_Taïllaient [p. 53] les membres fins de l'outillage infime
+_Taillaient [p. 53] les membres fins de l'outillage infime
 Dont le maniement s'accompagne de légendes,
 De chansons, de récits d'un autre âge, et se scande, CE,
 Au murmure lointain des âmes étouffées.
@@ -1003,7 +1003,7 @@ Jadis au fond des temps où croissaient leurs aïeules
 Et ont de degré en degré, de seuil en seuil,
 Laissant les frêles et les blessées à mi-pente,
 Atteint la roche austère et glacée dont les fentes Les
-Lie Abritent leur pelit corps nerveux et tassé. à
+Lie Abritent leur petit corps nerveux et tassé. à
 Autour du vieux chapeau tu vois se balancer
 Leur front vite oublieux de la gloire passée.
 
@@ -1187,7 +1187,7 @@ Et je poursuis ma lecture parmi la fugue.
 J'entrevois dans une automnale solitude
 Monsieur Hamon qui marche avec l'enfant Racine,;
 Lui dit les simples dont on fait les médecines,
-La joie d'aller sur un àänon paisible et sage
+La joie d'aller sur un ânon paisible et sage
 Dès l'aube visiter les pauvres des villages,
 Sourit à la beauté des petites mésanges
 Et prend dans son bissac un pain de chien, qu'il mange
@@ -1456,7 +1456,7 @@ Vous effleure, la source et toi, d'un vol pointu;
 Et les femmes d'en haut, long voilées, long vêtues,
 Quand vous entremêlez de nocturnes soupirs
 Descendent du logis les outres à remplir
-En chuchotant pour ne pas attirer les Mànes
+En chuchotant pour ne pas attirer les Mânes
 O marronnier, l'aube paraît, les petits ânes
 Viennent des champs avec des courges et du lait;
 Tu vois, non loin, voler le disque ou le palet
@@ -1554,7 +1554,7 @@ Elle sait qui je suis, ma souche, ma lignée,
 Mais n'est point sur le temps moderne renseignée,
 Ignore même si le temps moderne existe,
 Sa pensée a des horizons de vieux droguiste
-Enclos dans une oflicine provinciale
+Enclos dans une officine provinciale
 
 [p. 86] Où les mêmes instants, d'un glissement égal, )
 Où les mêmes instants qu'aux époqués rouillées
@@ -1652,7 +1652,7 @@ Dita sais également les rêves qui bourdonnent
 Et rôdent dans l'or fin des âmes juvéniles.
 Les bagues d'aujourd'hui parlent de vœux débiles,,
 Toi tu parles des vœux continus des lignées,
-Des vœux profonds qui semblent éelore et baigner ne
+Des vœux profonds qui semblent éclore et baigner ne
 ? Par la racine dans une aurore de mythes, ca,
 De vœux lointains qui ne connaissent de limite
 Ni dans le temps vécu, ni dans le temps à vivre.
@@ -1670,7 +1670,7 @@ Où la race depuis les vieux héros chemine.
 Il est l'essaim des nobles élans que fulmine
 La jeunesse dans la maison hautaine et forte;
 Il est l'invincible poussée contre les portes
-Des destinées couvant leurs embüches de bêtes;
+Des destinées couvant leurs embûches de bêtes;
 est le tourbillon d'amour et de conquête
 Allant dans l'avenir ambigu s'enfoncer
 La bague des aïeux me confie ses pensées.

@@ -168,7 +168,7 @@ courriers des cahiers, dont on a pu lire ci-dessus un
 Comme son titre l'indique, il est et il forme un témoignage direct sur cette précédente reprise de la Révolution en Russie que furent les événements du 22 janvier
 dernier.
 
-Mon vieux camarade, condisciple et ami et notre collaborateur Étienne Avenard était parti à SaintPétersbourg comme correspondant de l'Humanité. Je
+Mon vieux camarade, condisciple et ami et notre collaborateur Étienne Avenard était parti à Saint-Pétersbourg comme correspondant de l'Humanité. Je
 dois rappeler ici, avant toute considération, cette circonstance, et je ne puis la rappeler sans une certaine
 mélancolie. La dernière fois que je vis Jaurès, en effet,
 c'était pendant les mois où justement il préparait la publication de cette même Humanité. Que les temps sont.
@@ -407,7 +407,7 @@ Je me présentai chez lui. Je croyais qu'il avait quelque;
 chose à me dire. Il n'avait rien. Il était un tout autre
 homme. Vieilli, changé, on ne sait combien. Cette dernière entrevue fut sinistre. C'est une grande pitié quand
 deux hommes, qui ont vécu ensemble d'une certaine
-vie, après une longue et définitive interruption d'euxmêmes se remettent ou par les événements sont remis
+vie, après une longue et définitive interruption d'eux-mêmes se remettent ou par les événements sont remis
 dans les conditions extérieures de cette ancienne vie.
 Nulle conjoncture, autant que ce rapprochement, n'imprime en creux dans le cœur la trace poussiéreuse et
 creuse de la vanité des destinées manquées. Il sortit. Je
@@ -499,7 +499,7 @@ tout au contraire, brusquement, rupture de la défense
 républicaine jusque dans les utilités où elle était légitime; c'est-à-dire ici capitulation devant la vieille démagogie guesdiste et devant la démagogie hervéiste,
 
 :3180 récente; toujours cette maladie et cette manie de quelque
-©4163 unité, unité socialiste, unité républicaine, et derechef
+unité, unité socialiste, unité républicaine, et derechef
 
 unité socialiste, qui dans sa tête fatiguée successivement
 se battent; pour ne point parler de cette louche et trouble
@@ -549,7 +549,7 @@ législatives dans la deuxième circonscription de Toulouse. On se doute un peu 
 les élections toulousaines, et la politique toulousaine.
 On sait ce qu'elles sont particulièrement devenues depuis
 que les socialistes ont imaginé de faire cause commune
-avec les réactionnaires à seule fin d'embêter les radicaux de la Dépéche.
+avec les réactionnaires à seule fin d'embêter les radicaux de la Dépêche.
 
 [On me pardonnera de ne pas savoir s'il faut écrire
 Gabriel-Ellen Prévost ou Gabriel Ellen-Prévost. Je ne
@@ -619,7 +619,7 @@ par mois, qui enfin donneraient cent cinquante-et-un
 ans de la vie de la cité socialiste pour seulement passer à
 
 [p. XXVIII] Voilà des accidents que Jaurès n'eût pas craints s'il
-n'avait point été chercher ses hommes ailleurs, si luimême il n'était point parti se balader ailleurs, dans des
+n'avait point été chercher ses hommes ailleurs, si lui-même il n'était point parti se balader ailleurs, dans des
 pays perdus; voilà des accidents qu'il n'eût point eu à
 redouter, des petits lâchages qu'il n'eût point risqué
 d'avoir à subir, s'il n'eût point pris des hommes comme
@@ -679,7 +679,7 @@ XXIX Avenard.
 
 possible. » J'ai eu, continue notre collaborateur, j'ai
 eu avec le journal d'excellents rapports. J'étais parti
-412 pour un mois. La grève éclatant, on m'a envoyé des
+pour un mois. La grève éclatant, on m'a envoyé des
 fonds pour pouvoir y rester le double...
 Moi aussi je présenterai donc ce cahier comme un
 exemple éminent de ce que nous eussions pu faire

@@ -23,8 +23,7 @@ patrie est un être sacré: il ne fait
 pas seulement métier de soldat, il
 fait métier de christ, de sauveur et, PHASE
 s'il vient à mourir, ce n'est pas une
-victime simplement, c'est un mar- RCE.
-tyr, car il a combattu pour les
+victime simplement, c'est un martyr, car il a combattu pour les
 foyers et les autels.
 (Évangile selon SAINT... OLIVIER)
 Enfin, depuis, il ne se passe guère de semaine sans
@@ -248,7 +247,7 @@ Waterloo; qu'une deuxième fois, au Deux Décembre,
 elle a fusillé le peuple pour installer au pouvoir un
 second Napoléon qui lui aussi, a conduit le pays à la
 
-ruine et à l'invasion; je penserais que ces deux expériences suflisent; que le général qui voudrait débaucher
+ruine et à l'invasion; je penserais que ces deux expériences suffisent; que le général qui voudrait débaucher
 
 ses troupes pour tenter une troisième expérience se
 
@@ -557,7 +556,7 @@ d'une assemblée où l'adhésion des groupements corporatifs
 entraînerait la reconnaissance par ceux-ci de la nécessité
 d'une action politique socialiste.
 C'est dans cet esprit que fut rédigée la première circulaire
-que nous adressämes à nos camarades des deux mondes.
+que nous adressâmes à nos camarades des deux mondes.
 C'est dans cet esprit aussi que se présentèrent à la conférence de Bruxelles, que nous avions convoquée, les délégués des cinq organisations adhérentes au Comité d'entente socialiste français.
 Mais ici une difficulté surgit. Le bureau permanent de
 Londres, convoqué également à Bruxelles, ne voulait se
@@ -654,7 +653,7 @@ Le Congrès s'ouvrira le dimanche 23 septembre 1900, salle
 Wagram, avenue Wagram, à dix heures précises du
 matin.
 La première séance sera consacrée à la vérification des
-mandats des nationalités étrangères; la séance de l'aprèsmidi, à partir de deux heures précises, à la vérification des
+mandats des nationalités étrangères; la séance de l'après-midi, à partir de deux heures précises, à la vérification des
 mandats de la nationalité française.
 Il est bien entendu que la validation des mandats au
 Congrès international ne préjuge pas de celle qui aura lieu
@@ -849,7 +848,7 @@ vous apporter le salut cordial de vos frères militants de
 toutes les races, de toutes les nations.
 La démocratie allemande est unanimement convaincue de la nécessité de marcher la main dans la main
 avec les socialistes prolétaires de tous les pays, pour
-briser le joug du capitalisme et arriver à l'expropriation économique de la bourgeoisie. Justement le Congrès de Mayence a rappelé ce souvenir qu'il y a vingtcinq ans il y avait au sein de la démocratie socialiste
+briser le joug du capitalisme et arriver à l'expropriation économique de la bourgeoisie. Justement le Congrès de Mayence a rappelé ce souvenir qu'il y a vingt-cinq ans il y avait au sein de la démocratie socialiste
 
 [p. 16] allemande les mêmes dissensions, les mêmes différences d'opinions qu'actuellement dans le parti socialiste français. La démocratie socialiste allemande a
 triomphé de ces dissensions en s'inspirant de cette idée
@@ -1155,7 +1154,7 @@ sans vérification aucune des pouvoirs, profitant de l'absence.
 d'un grand nombre de délégués, il a été procédé à la constitution d'un bureau n'ayant aucune qualité pour parler
 au nom de la délégation française
 Le Parti Ouvrier Français, le Parti Socialiste Révolutionnaire, l'Alliance communiste, la Fédération des syndicats
-de Saône-et-Loire, la Fédération autonome de Saône-etLoire, les Fédérations autonomes de la Haute-Saône, du
+de Saône-et-Loire, la Fédération autonome de Saône-et-Loire, les Fédérations autonomes de la Haute-Saône, du
 Doubs et du Haut-Rhin protestent auprès de tous les partis
 socialistes, représentés au Congrès international.
 le secrétaire, Guesde. Pour l'Alliance communiste: le secrétaire, Marchand. Pour la Fédération des syndicats ouvriers
@@ -1360,7 +1359,7 @@ commissions; et nous éviterons ainsi toute sorte de
 conflit et toute sorte de confusion. (Nombreuses approbations)
 
 Le citoyen DELoRY. — Pour ma part, je ne vois pas
-d'inconvénient à procéder comme le demande GéraultRichard; si j'avais proposé une autre procédure, c'était
+d'inconvénient à procéder comme le demande Gérault-Richard; si j'avais proposé une autre procédure, c'était
 pour qu'il ne parût rien au dehors de nos divisions;
 nous admettons les deux manières de procéder, pourvu
 que nous ne fassions pas perdre de temps à nos camarades étrangers. (Applaudissements) Une fois qu'on
@@ -1850,7 +1849,7 @@ boulangers et bouchers, deux délégués pour les ouvriers
 auxiliaires; les autres mandats sont pour les mouleurs
 et chauffeurs, la marine, les ouvriers du port. Alors que
 nous n'avions envoyé que neuf délégués au Congrès de
-Londres, nous avons pu en envoyer cette fois-ci dixneuf; vous voyez que malgré le récent lock-out nous
+Londres, nous avons pu en envoyer cette fois-ci dix-neuf; vous voyez que malgré le récent lock-out nous
 avons fait des progrès en fait de socialisme international.
 
 Le délégué de la Hollande Vax Koz. — Le Parti démocrate-socialiste de la Hollande est représenté par neuf
@@ -1940,7 +1939,7 @@ la section nationale d'Irlande ». (Hamon. Op. cit., page 142.) La séparation d
 
 ne. [p. 52] trois délégués, et c'est là l'indication d'un grandpr ogrès,
 de voir que dans un pays aussi malheureux, aussi
-“160 retardataire, un pays d'agriculture, dépourvu de ressources comme l'Irlande, aient pu se développer et
+retardataire, un pays d'agriculture, dépourvu de ressources comme l'Irlande, aient pu se développer et
 se former des associations socialistes.
 Le délégué de la NorvèGE. — Au nom de l'Extrême-
 Nord de l'Europe, je viens vous exprimer nos sentiments de solidarité. Aux élections générales, il
@@ -2838,7 +2837,7 @@ travail aux États et aux particuliers.
 
 J'indique que les délégués allemands ont voté contre
 la résolution de la commission, mais c'est parce qu'il
-nous en avait été fait une traduction inexacte. Maïntenant que nous en connaissons le texte vrai, nous nous
+nous en avait été fait une traduction inexacte. Maintenant que nous en connaissons le texte vrai, nous nous
 y rallions tous; c'est donc à l'unanimité que ce texte
 est proposé au Congrès.
 
@@ -2907,7 +2906,7 @@ manifester contre le militarisme. (Hamon. Op. cit., page 167.)
 [p. 83] - la valeur et toute la portée d'une réduction des heures
 de travail.
 
-Le citoyen Journoup (Fédération de Saône-etLoire). — La section française était une des deux
+Le citoyen Journoup (Fédération de Saône-et-Loire). — La section française était une des deux
 nations qui ont demandé que sur la dixième question,
 celle du Premier Mai, on demandât à toutes les nationalités de s'engager d'une façon plus ferme et surtout
 plus obligatoire pour faire la manifestation. Il était
@@ -3425,7 +3424,7 @@ prise: de coopération, d'alliance avec les partis bourgeois, il ne peut pas êt
 manière durable et permanente, car ce serait aller
 A l'encontre du principe fondamental de notre Parti, qui
 est de nous placer sur le terrain de la lutte de classe.
-Tout au plus, peutil être question, dans des circonstances exceptionnelles, dans des cas d'urgente
+Tout au plus, peut-il être question, dans des circonstances exceptionnelles, dans des cas d'urgente
 nécessité, de coalitions temporaires, accidentelles dans
 un but déterminé; et notre camarade Ferri indiquait
 d'une manière saisissante la portée d'une pareille résolution en disant ceci: Supposez que dans un pays où
@@ -3636,7 +3635,7 @@ nombre d'entre nous, qui peut-être adopteraient la tactique qui a été inaugur
 camarades, le plus grand nombre s'est trouvé d'accord
 pour voter par esprit de conciliation l'ordre du jour
 Kautsky.
-Et maintenant, pour finir, chers camarades, laissezmoi vous dire qu'autant nous considérons la question
+Et maintenant, pour finir, chers camarades, laissez-moi vous dire qu'autant nous considérons la question
 des coalitions comme fondamentale — parce qu'elle
 intéresse tous les pays ici représentés, parce qu'elle se
 pose dans toutes les circonstances auxquelles se mêle
@@ -3998,7 +3997,7 @@ militaristes et cléricales sans s'en défendre — elle risque
 de laisser disparaître la République qu'elle avait gagnée
 en 1870, cette bourgeoisie libérale sent la nécessité de
 l'appui du socialisme, de cette jeune sève, qui est venue
-donner la victoire à la civilisation contre le MoyenAge! (Applaudissements)
+donner la victoire à la civilisation contre le Moyen-Age! (Applaudissements)
 
 La classe bourgeoise a alors vu le parti socialiste
 d'un œil moins sévère qu'autrefois;, elle a vu un nouveau moyen d'éviter le danger de l'infection socialiste,
@@ -4082,7 +4081,7 @@ majorité socialiste dans le conseil communal; il peut
 arriver qu'il soit maire d'une commune et porte-drapeau
 du parti socialiste sans qu'il y ait aucune alliance;
 mais pour le ministre, est-ce que cela peut arriver?.…
-Je crois qu'une fois qu'on admet la possibilité, soitelle transitoire et exceptionnelle, de l'entrée d'un ministre socialiste dans un gouvernement ou d'un maire
+Je crois qu'une fois qu'on admet la possibilité, soit-elle transitoire et exceptionnelle, de l'entrée d'un ministre socialiste dans un gouvernement ou d'un maire
 socialiste dans une municipalité où la majorité ne soit
 pas socialiste, on vient à contredire le principe de l'interdiction des alliances avec une fraction de la bourgeoisie.
 C'est pour cela que j'avais proposé, moi, une motion
@@ -4611,13 +4610,13 @@ debout, tellement elles sont contradictoires. (Protestations et applaudissements
 aboutissez à ces cordons de caoutchouc qui vous permettent des alliances et qui ne vous les permettent pas, qui
 vous permettent telle attitude
 ttent telle attitude et qui ne vous la
-permettent pas. “100
+permettent pas.
 Eh bien, nous, nous vous disons que chaque fois que
 le sentiment humain est attaqué, que chaque fois que,
 comme dans l'affaire Dreyfus, à laquelle il a été fait
 allusion, toute une nation se précipite contre un individu pour une question de race, le prolétariat doit être
 Her debout! (Vifs applaudissements et protestations)
-“188 Le citoyen Hynpmax. — La section anglaise propose
+Le citoyen Hynpmax. — La section anglaise propose
 . Une voix. — Après les orateurs inscrits.
 Le citoyen PRÉSIDENT. — Le citoyen Jules Guesde est
 le premier orateur inscrit, mais il ne reste plus que cinq
@@ -5478,7 +5477,7 @@ me soit réservée. Je tenais, en effet, à indiquer, alors
 que notre ami Ferri a présenté au Congrès de Paris
 à peu près la même résolution qu'il avait présentée au
 Congrès de Rome, que celle-ci a été repoussée par le
-Congrès de Rome par cent six voix contre soixanteneuf. Vous comprenez bien que nous ne pouvions pas
+Congrès de Rome par cent six voix contre soixante-neuf. Vous comprenez bien que nous ne pouvions pas
 laisser croire aux socialistes des différents pays que
 c'était notre ami Ferri qui représentait l'opinion des
 délégués italiens ou de la majorité...
@@ -5762,7 +5761,7 @@ Le citoyen HyxpMax (Angleterre). (1) — Nous tenons
 nous ne sommes pas partisans de cette guerre que
 poursuit notre nation en Afrique, que nous la haïssons,
 
-(1) Il prononce son discours en français. Il appartient à la Socialdemocratic Federation.
+(1) Il prononce son discours en français. Il appartient à la Social-democratic Federation.
 
 me [p. 176] et que nous offrons notre sympathie et que nous expliquons notre honte à nos camarades hollandais, pour ce qui se passe dans l'Afrique du Sud. (Vifs applaudisse- A
 a ments) LES
@@ -5849,7 +5848,7 @@ la parole à ce congrès, je crois que c'est une occasion
 pour nous de faire acte de présence devant toute l''Europe et le monde civilisé.
 Je ressens une humiliation profonde de me trouver ici
 à Paris et d'être membre d'une nation qui, par sa politique, s'est couverte de honte devant le monde civilisé.
-Je suis le représentant de cinquante mille ouvriers Sÿndiqués, d'usine; j'ai la même opinion socialiste que les
+Je suis le représentant de cinquante mille ouvriers Syndiqués, d'usine; j'ai la même opinion socialiste que les
 camarades Hyndman et Quelch; mais ces cinquante
 mille ouvriers ne sont pas tous des socialistes; ils SOnt
 (1) De l'Independent Labour Party.
@@ -6529,8 +6528,7 @@ sera réalisée;
 [p. 196] Le Congrès international de 1900 déclare: Que tous les socialistes ont pour devoir, sans méconnaître
 l'importance de la politique générale, de faire comprendre
 et apprécier l'activité municipale, d'accorder aux réformes
-communales l'importance que leur donne leur rôle « d'em- de
-a bryons de la société collectiviste » et de s'appliquer à faire
+communales l'importance que leur donne leur rôle « d'embryons de la société collectiviste » et de s'appliquer à faire
 des services communaux: transports urbains, éclairage,
 eaux, distribution de la force motrice, bains, lavoirs, ce
 alimentaire, enseignement, service médical, hôpitaux,

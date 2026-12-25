@@ -134,7 +134,7 @@ sorti de la même race allemande, menaçant ce même
 ancien peuple de la même subversion totale; et ce
 grand et vieux peuple ne se réveillant que lentement
 de sa paresse acquise, de sa lenteur acquise, de sa
-114 lâcheté moderne acquise; de sa faiblesse acquise; enfin,.
+lâcheté moderne acquise; de sa faiblesse acquise; enfin,.
 complices de la brutalité allemande, ce vieux et ce premier peuple trouvant en lui-même les manifestations
 nouvelles de la trahison la plus authentique.
 Hervé traître. Le traître Hervé. De tous les spectacles
@@ -584,7 +584,7 @@ cahier en voie d'épuisement...... dix francs...
 
 [p. 20] Charles Péguy,— du second Provincial; réponse provisoire; la préparation du congrès socialiste national;
 travail des enfants; quinzaine; — un cahier en voie
-à — la préparation du congrès socialiste nalional; travail des enfants; — un cahier en voie
+à — la préparation du congrès socialiste national; travail des enfants; — un cahier en voie
 — — de la grippe; la préparation du congrès
 socialiste national; travail des enfants; — un cahier
 en voie d'épuisement............ huit francs... 12 et
@@ -812,7 +812,7 @@ François Porché, — à chaque jour, — poèmes.........
 [p. 28] Francis de Pressensé, — dossier Clemenceau-Pressensé
 pour et contre les libertés internationales, deux francs
 La Propagande socialiste, — dans le cahier d'annonces,
-un cahier en voie d'épuisement....... douze franes
+un cahier en voie d'épuisement....... douze francs
 Proudhon, — références par Georges Sorel... un franc
 Jean Psichari, gendre d'Ernest Renan, parle au nom de
 la famille à l'inauguration du monument de Renan.….
@@ -889,7 +889,7 @@ Nr. Georges Sorel, — quelques mots sur Proudhon; réfé-
 DE — — Jean Coste, — étude brève, deux francs
 — — Socialismes nationaux........ un france
 Laurent Taïlhade (en citation, et non point à titre de
-110 collaborateur), — courrier de barbarie, — lettre familière à M. Joseph Viollet, ratichon......... un frane
+collaborateur), — courrier de barbarie, — lettre familière à M. Joseph Viollet, ratichon......... un franc
 Jules Tannery, sous-directeur de l'École normale supérieure, — un avertissement à la vie d'Évariste Galois
 deux francs
 : 1 Les Petits Teigneux, — documents, — un cahier en voie à à
@@ -897,7 +897,7 @@ LA Émile Terquem, — dossier de l'élection Beauregard …
 Gustave Téry (non point à titre de collaborateur, mais
 en citation), — polémiques et dossiers, une réponse à
 M. Charles Péguy, —‘un cahier épuisé, n'est plus mis
-1118 en vente que dans les collections complètes de la
+en vente que dans les collections complètes de la
 
 troisième série Ii3 [p. 32] Jérôme et Jean Tharaud, — Le Coltineur débile:
 l'Echafaudage, la Merveille, sur les routes, la
@@ -1035,7 +1035,7 @@ de XVI 216 pages, grand jésus, bon à tirer du
 
 cahier pour cette reprise ;
 
-Charles Péguy, — Testament politique de WaldeckRousseau; — avec la plaquette de Vernon;
+Charles Péguy, — Testament politique de Waldeck-Rousseau; — avec la plaquette de Vernon;
 Le testament politique de Waldeck-Rousseau;
 Documents du Figaro et de la Revue politique et parlementaire; l'interprétation et l'exécution de la loi de
 1901; lettre à M. Delcassé; premier bureau pour la
@@ -1312,7 +1312,7 @@ table alphabétique provisoire très sommaire de la
 sixième série,
 Nos abonnés nous demandaient depuis longtemps un;
 
-index qui permit d'amorcer toute recherche à commencer dans l'énorme catalogue analytique sommaire cidessus désigné; moi-même j'éprouvais depuis longtemps le désir et le besoin de dresser un index; mais
+index qui permit d'amorcer toute recherche à commencer dans l'énorme catalogue analytique sommaire ci-dessus désigné; moi-même j'éprouvais depuis longtemps le désir et le besoin de dresser un index; mais
 on ne travaille pas quand et comme on veut; on travaille quand et comme on peut. Je ne suis point de ces
 grands génies qui font plier les éléments. Je ne commande point aux marées. Je suis un pauvre homme qui
 travaille quand les événements le lui permettent. Et ce

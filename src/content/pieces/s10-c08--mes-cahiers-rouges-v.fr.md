@@ -245,7 +245,7 @@ causent, rient, fument leurs longues pipes. En voici un,
 accrochée à un bouton de sa veste, sa blague à tabac.
 Un gamin l'approche. Il touche la blague, la fait sauter
 d'une chiquenaude. Le Prussien ne bronche pas. Le
-.galopin s'enbardit, ricane au nez du colosse.
+.galopin s'enhardit, ricane au nez du colosse.
 — Toi Prussien. Mangeur de saucisses.
 Le soldat ne dit rien.
 — Cochon de Prussien!.…
@@ -414,7 +414,7 @@ si affairés tous deux, que j'oublie totalement de lui
 faire raconter l'histoire, qui doit être passablement
 joyeuse, de la chemise de la belle cantinière.
 Nous remontons rapidement le boulevard, dont les
-boutiques sont encore closes. Au coin du pont SaintMichel, un détachement de gardes nationaux campent
+boutiques sont encore closes. Au coin du pont Saint-Michel, un détachement de gardes nationaux campent
 J'arme au pied. A l'entrée de la rue Montmartre, collée
 sur le mur de Saint-Eustache, une grande affiche blanche
 devant laquelle on s'arrête, la proclamation du gouvernement, annonçant la reprise des canons.
@@ -509,7 +509,7 @@ Il est à peu près neuf heures ou neuf heures et demie,
 quand nous arrivons rue Duperré. Par-dessus les têtes,
 nous voyons se détacher, sur toute la largeur de la
 
-[p. 170] place, les uniformes bleus des chasseurs. Mais n'allonsnous pas trouver un poste d'observation?
+[p. 170] place, les uniformes bleus des chasseurs. Mais n'allons-nous pas trouver un poste d'observation?
 
 — Eh! parbleu! dit Gill, un ami a son atelier au
 quatrième. Nous allons être là aux premières loges.
@@ -694,7 +694,7 @@ représentent chacune un tiers de l'épaisseur du tube de
 pierre — et non de bronze, le bronze ne formant qu'un
 mince revêtement. Par la manœuvre du cabestan, la
 colonne doit céder à sa base, et son sommet tomber le
-premier sur le lit de fascines et de fumier qui a été préparé au-dessous d'elle. La colonne, n'ayant que trentequatre mètres de hauteur, ne peut, renversée, atteindre
+premier sur le lit de fascines et de fumier qui a été préparé au-dessous d'elle. La colonne, n'ayant que trente-quatre mètres de hauteur, ne peut, renversée, atteindre
 l'entrée de la rue de la Paix.
 La barricade traversée, nous nous dirigeons vers le
 ministère de la justice. Nous avons là nos meilleurs
@@ -871,8 +871,8 @@ saient, sur la calotte supérieure, le César jeté bas par
 la Commune.
 quatre ans après
 Un jour de mai 1875, j'étais allé voir Élisée Reclus (2)
-à Vevey. Le savant m'avait retenu à sa table. Les déjeuners ne se prolongeaient guère chez lui. Une demiheure de causerie rapide. Une bonne poignée de main,
-et au large. Dans la salle du bas on büûchaït ferme. La
+à Vevey. Le savant m'avait retenu à sa table. Les déjeuners ne se prolongeaient guère chez lui. Une demi-heure de causerie rapide. Une bonne poignée de main,
+et au large. Dans la salle du bas on bûchait ferme. La
 Géographie universelle, dont les deux premiers volumes seuls étaient publiés, réclamait tous les instants
 du savant.
 Dans la rue, je croise mon ami Slom, ancien secrétaire de Rigault.
@@ -947,7 +947,7 @@ la nuit du 3 avril
 
 Paris ne reverra jamais l'extraordinaire spectacle de
 la nuit du 2 au 3 avril 1871, la veillée d'armes de la première bataille. Ceux qui n'avaient point alors l'âge
-d'homme se le représenteront diflicilement. Ceux qui
+d'homme se le représenteront difficilement. Ceux qui
 ont pu le contempler en garderont jusqu'au dernier
 souflle l'indestructible souvenir.
 
@@ -1351,7 +1351,7 @@ sous la Commune. Frère du député de Paris, Léonce Levraud.
 [p. 198] Lorsque je suis arrivé, après maints dangers, de l'autre
 côté du mur qui clôt le parc, j'entendais encore les cris
 de ceux qu'on fusillait... Mais il n'y avait plus moyen
-de retourner en arrière. Les Versaillais nous canardaïent
+de retourner en arrière. Les Versaillais nous canardaient
 par les créneaux...
 
 — Vous connaissez tous le couvent des Oiseaux
@@ -1609,7 +1609,7 @@ Ce sont ceux que les Versaillais appellent des brigands.
 Ah! les beaux brigands!
 Point d'uniformes. Parfois point de képis. Des vareuses
 du siège, usées, loqueteuses, des pantalons serrés dans
-la botte, eflilochés sur de vieux godillots, des bérets,
+la botte, effilochés sur de vieux godillots, des bérets,
 des bonnets fourrés, des casquettes.
 D'où sortaient-ils? Quels étaient leurs chefs?
 Et comme ils hurlaient, sous les fenêtres de la Commune, des « Vive la Sociale » retentissants, à faire
@@ -2114,7 +2114,7 @@ Mais notre attention est autre part.
 — Dommage, me dit Gill, je n'ai pas de crayon. Je
 cela.
 Dans la nef, une centaine d'auditeurs. Pas plus. Une
-douzaine de femmes. Les hommes en fédérés. Quelquesuns fument. Les femmes en caracos. Adossés à un pilier,
+douzaine de femmes. Les hommes en fédérés. Quelques-uns fument. Les femmes en caracos. Adossés à un pilier,
 deux gardes assis devant une chaise vide, sur laquelle
 
 [p. 227] ils viennent de poser un litre, un verre et une miche de
@@ -2459,7 +2459,7 @@ crois ne pas me tromper — à Louis-le-Grand, M. Lehugeur.
 
 un pavé, citoyen
 
-Onze heures. Je suis allé voir mon vieil ami PagetLupicin à l'Hôtel-Dieu. Me voici, au retour, place
+Onze heures. Je suis allé voir mon vieil ami Paget-Lupicin à l'Hôtel-Dieu. Me voici, au retour, place
 Michel.
 
 [p. 243] Allons, citoyen, votre pavé...
@@ -2659,7 +2659,7 @@ de cartouches rangés au milieu. Je leur fais observer; a
 qu'ils sont à découvert de tous les côtés.
 — Qu'ést-ce que ça nous fout? Nous tirerons couchés.
 Sur le balcon de la maison qui fait l'angle du boulevard et de la rue Soufllot, une demi-douzaine de jeunes
-gens, le fusil en bandoulière. J'en reconnais quelquesuns. Maroteau, avec sa figure de Christ. Larochette, du
+gens, le fusil en bandoulière. J'en reconnais quelques-uns. Maroteau, avec sa figure de Christ. Larochette, du
 Vengeur, de Pyat. D'autres.
 Voici Vallès. Malade, me dit-il, éreinté. Trois nuits
 sans dormir. Il est en pantoufles de feutre, au bras
@@ -2862,7 +2862,7 @@ Roullier — est-il besoin de le dire? — ignore l'orthographe. Et il s'en fait
 — Je ne suis pas comme vous, sales petits bourgeois,
 qui avez eu des parents pour vous faire donner de
 l'instruction! clame-t-il dans sa longue barbe d'insurgé.
-Un jour de Février 1870, quand je faisais, avec Passe_ douet, mort en Calédonie, un petit brülot, la Misère, (2)
+Un jour de Février 1870, quand je faisais, avec Passe_ douet, mort en Calédonie, un petit brûlot, la Misère, (2)
 (1) La « boutique à Roullier » occupait les locaux du rez-dechaussée, aujourd'hui dépendance du Collège de France, numéro
 de la place Marcellin-Berthelot.;
 (2) La Misère, petite feuille in-quarto. Sept numéros, du 6 au
@@ -2883,7 +2883,7 @@ cela. Ce n'est plus du Roullier. Je ne suis pas un écrivain, moi!
 Roullier habite, avec sa femme, blanchisseuse, la
 rue Montagne Sainte-Geneviève. IL a d'innombrables
 
-enfants, qu'il traîne après lui à la brasserie SaintSéverin, où il vient en longue blouse bleue, bien repassée. Un soir, à la fermeture, il en oublia un, qui
+enfants, qu'il traîne après lui à la brasserie Saint-Séverin, où il vient en longue blouse bleue, bien repassée. Un soir, à la fermeture, il en oublia un, qui
 pionçait sur la banquette. Le gosse y passa la nuit.
 Roullier n'avait cependant pas oublié, à son départ tardif pour le logis, l'éternel volume de Proudhon qu'il
 portait toujours sous son aisselle, comme un bréviaire. —
@@ -2914,7 +2914,7 @@ Roullier' n'est pas que proudhonien. Il teinte son
 [p. 259] admiration pour Proudhon d'une violente couleur d'anarchie. (1) Avec quelques amis de la Montagne Saïnte-
 à Geneviève, il a fondé la Ligue des Antiproprios. Tout
 membre de la Ligue s'engage à ne jamais payer
-son terme. Le déménagenrent à la cloche de bois est
+son terme. Le déménagement à la cloche de bois est
 de rigueur. Chaque membre doit son aide au camarade menacé par Monsieur Vautour. De temps à autre,
 Roullier arrive nous rejoindre au café — à l'un des
 cinq ou six cafés qui possédèrent, l'un après l'autre,,
@@ -3121,7 +3121,7 @@ premier exemplaire de souche, exemplaire du gérant;
 
 deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de limprimeur ;
 
-168 dix exemplaires d'abonnement, numérotés de 1 à
+dix exemplaires d'abonnement, numérotés de 1 à
 
 exemplaires d'abonnement ;
 
@@ -3157,7 +3157,7 @@ cinq francs à M. André Bourgeois, même adresse; on
 recevra en retour le catalogue analytique sommaire,
 1900-1904, de nos cinq premières séries, premier cahier
 de la sixième série, un très fort cahier de XI1+408
-pages très denses, grandjésus, marqué cinq francs.
+pages très denses, grand-jésus, marqué cinq francs.
 
 Pour s'abonner à la dixième série des cahiers, qui
 est la série en cours, envoyer en un mandat à M. André

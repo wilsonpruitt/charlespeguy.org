@@ -86,7 +86,7 @@ les insurgés; les insurgés et les puissances............
 PIERRE Mie. — Au Congo belge, — avec des notes
 et des documents récents relatifs au Congo français; —
 Armand Colin et Ci: éditeurs, 1899; caractéristiques du
-Congo Belge; le bas fleuve; de Matadi au StanleyPool; le chemin de fer; le système d'exploitation; l'État
+Congo Belge; le bas fleuve; de Matadi au Stanley-Pool; le chemin de fer; le système d'exploitation; l'État
 et son souverain; le Congo français; les sociétés dans
 les deux Congos; les points faibles du Congo léopoldien........................... trois francs cinquante
 
@@ -94,7 +94,7 @@ VAN PEU à ?
 LCR COR TE A ete LACET PNR ARE
 
 en vente à la librairie des cahiers
-Pierre Mille. — Sur La Vaste Terre; — CalmannLévy éditeurs, 4906; — Ramary et Kétaka; Barnavaux,
+Pierre Mille. — Sur La Vaste Terre; — Calmann-Lévy éditeurs, 4906; — Ramary et Kétaka; Barnavaux,
 général; Ruy Blas; Barnavaux, homme d'État; la précaution inutile; Kidi; le dieu; la vengeance de madame
 les Chinois; l'aveugle
 PIERRE Mie. — Barnavaux et quelques femmes;
@@ -217,7 +217,7 @@ leur bouche et à leur front; ils se prosternaient jusqu'à
 terre, et ils l''appelaient rabbi. Mais il n'en éprouvait;
 aucune vanité, puisque nul éloge ne peut égaler la
 puissance divine. C'était comme si quelqu'un eût appelé
-le grand Salomon « capitaine de cent hommes JérachSatan fut déçu de ce côté. Mais Joël lui donna des consolations. Ayant été miraculé, il en éprouva beaucoup
+le grand Salomon « capitaine de cent hommes Jérach-Satan fut déçu de ce côté. Mais Joël lui donna des consolations. Ayant été miraculé, il en éprouva beaucoup
 
 [p. 19] d'orgueil. « Car, songea-t-il, si la faveur divine s'est
 manifestée sur moi d'une façon si singulière, c'est que
@@ -310,7 +310,7 @@ Quel est le devoir du jour? demanda-t-il.
 — C'est sur les nombres, répondit Ahira, et nous n'y
 comprenons rien: Un chameau tire d'une noria cent
 oques d'eau par heure, et le bassin qui est au-dessous
-de la noria est rempli en trois heures. Combien faudraitil pour remplir le bassin à un autre chameau, qui tirerait cent cinquante oques dans le même temps?
+de la noria est rempli en trois heures. Combien faudrait-il pour remplir le bassin à un autre chameau, qui tirerait cent cinquante oques dans le même temps?
 
 La nature divine qui était dans l'Enfant-Dieu voyait
 tout: le passé, le présent, l'avenir. Il dit, comme s'il
@@ -772,7 +772,7 @@ d'attenter à ses droits. Un jour, l'administration décida
 de faire passer sur ses terres une nouvelle route départementale. Bellamano s'en applaudit d'abord: il allait
 toucher une indemnité d'expropriation. Mais il jugea
 ensuite que l'indemnité offerte n'était pas suffisante:.
-avec la dignité qui ne l'abandonnaït jamais, il s'en plaignit au maire de Roccanera.
+avec la dignité qui ne l'abandonnait jamais, il s'en plaignit au maire de Roccanera.
 
 — Nous plaiderons, dit-il, nous plaiderons! Le jury
 d'expropriation nous rendra justice.
@@ -825,7 +825,7 @@ tous points agréable à ses goûts. L'agitation de la ville
 lui plut, le climat lui parut presque aussi doux que celui
 de la Corse, et il sentait passer Sur sa tête, comme dans
 son pays, l'air de la mer, seulement un peu chargé des
-odeurs d'un grand port. Il vivait en patriarche: il mangeait, comme en son village, des châtaignes, des ragoüts
+odeurs d'un grand port. Il vivait en patriarche: il mangeait, comme en son village, des châtaignes, des ragoûts
 de chevreau, des fruits et des légumes, qu'il aimait à la
 passion.
 Mais il arriva qu'un jour les fruits et les légumes
@@ -899,14 +899,14 @@ déplorables spectacles, et il mourut bientôt le cœur brisé.
 Touloumès, qui parlait voluptueusement du nez à travers
 sa pipe: la patrie de l'héroïsme est ici. C'est prouvé
 
-depuis le temps des camisards, et d'Estelle et Némorin.
-Estelle, Némorin et Cavalier, le chef des camisards,
+depuis le temps des camisards, et d'Est-elle et Némorin.
+Est-elle, Némorin et Cavalier, le chef des camisards,
 sont les trois gloires qu'on révère au pied des Cévennes,
 
 sur les bords des deux Gardons, celui d'Anduze et celui
 
 d'Alais. Et ne dites jamais aux habitants de Ners, ou
-qu'Estelle et Némorin n'ont pas existé. Ils ne vous croiraient pas, et vous passeriez pour un mauvais esprit,
+qu'Est-elle et Némorin n'ont pas existé. Ils ne vous croiraient pas, et vous passeriez pour un mauvais esprit,
 capable de tout, même de voter pour la candidature
 réactionnaire.
 J'étais d'autant moins disposé à discuter que, dans
@@ -1042,8 +1042,8 @@ pour chasser, chez l'autre pour les vendanges, chez tout
 le monde pour les noces et les baptêmes. J'ai toujours
 le temps de causer, n'ayant rien à faire. Sans moi les
 gens mourraient d'ennui. Je suis un enfant de lumière,
-je vais, je viens, je ris, je chante l'opéra, et il y a toujours des élections dans un coin ou un autre. Croyezvous qu'on puisse faire une élection sans moi? Qu'est-ce
-que je coûte? Un verre de vin et un repas. Qu'estce
+je vais, je viens, je ris, je chante l'opéra, et il y a toujours des élections dans un coin ou un autre. Croyez-vous qu'on puisse faire une élection sans moi? Qu'est-ce
+que je coûte? Un verre de vin et un repas. Qu'est-ce
 que je donne? Eh! je donne moi!
 — C'est bien payé, dit Touloumès sérieusement.
 — Je fais ce que je peux, reconnut le Monarque. Il n'y
@@ -1196,7 +1196,7 @@ leur métier ajouta-t-il, la bouche un peu de travers,
 et entre ses dents.;
 
 On entendit le bruit gai que font les fers des chevaux
-sur les cailloux, et le crissement des souliers aux trentesept clous réglementaires parmi les feuilles sèches et
+sur les cailloux, et le crissement des souliers aux trente-sept clous réglementaires parmi les feuilles sèches et
 les herbes. Puis tout redevint tranquille.
 
 — À vous maintenant, messieurs! dit le commandant.
@@ -1216,7 +1216,7 @@ leur fait peur. Un sergent dit
 
 Le village était muet, aussi muet qu'une tombe. Les
 maisons, horriblement délabrées, restaient closes; la
-porte de l'église était close; la porte de la mairie, audessus de laquelle on lisait, en lettres noires effacées:
+porte de l'église était close; la porte de la mairie, au-dessus de laquelle on lisait, en lettres noires effacées:
 Hôtel de Ville, était close.
 
 Le commandant, sachant qu'il devait donner l'exemple du courage, empoignant le loquet du vantail, le
@@ -1520,14 +1520,14 @@ vous paraissent diaboliques et damnables?
 ils nous donnent la liberté, puisqu'ils nous devraient
 obéir. —
 
-[p. 59] Vouère, demanda Panurge. Mais paravant étiezvous leurs maîtres?
+[p. 59] Vouère, demanda Panurge. Mais paravant étiez-vous leurs maîtres?
 — Non pas, fit Albian Camar, car ils nous payaient.
 — Et manquiez-vous à leur obéir?
 — Cela n'était point aisé.
-— Tandis que maintenant, ne les pourrez-veus point
+— Tandis que maintenant, ne les pourrez-vous point
 — Davantage, avoua Camar, davantage. Mais ce
 n'est pas le point: ils veulent nous spolier de nos cloches. De l'argent, n'en veulent guère donner; et pourtant gardent les cloches.
-— Elles n'étaient point à vous, dirent ici les Lanternoïs; et garderez l'usage de vos cloches, les grosses,
+— Elles n'étaient point à vous, dirent ici les Lanternois; et garderez l'usage de vos cloches, les grosses,
 les moyennes, les petites, moyennant une livre parisis
 à l'année: une livre parisis pour toutes cloches clochantes en clochers. Est-ce le pis du panier?
 — Vouère, répondit Camar. Mais ce serait péché
@@ -1569,7 +1569,7 @@ sens. —
 Et avez-vous intelligence de la réponse qui vous fut
 demanda Pantagruel aux Lanternois. —
 
-C'est langage sonnant d'ile Sonnante, répondirentils. Nous ne savons pas s'ils veulent dire oui. Nous ne
+C'est langage sonnant d'ile Sonnante, répondirent-ils. Nous ne savons pas s'ils veulent dire oui. Nous ne
 savons pas s'ils veulent dirent non. Nous ne savons pas
 non plus s'ils nous ont compris, ou s'ils font exprès de
 ne pas comprendre.
@@ -1578,7 +1578,7 @@ ne pas comprendre.
 interprète ! —
 
 Ouais, dit Panurge, vois-je pas l'entrée de la
-nasse: vous voudriez d'abord qu'on vous renvoyät
+nasse: vous voudriez d'abord qu'on vous renvoyât
 le truchement que les Lanternois nourrissaient chez « vous?
 
 — Seigneur, répondit Camar, c'est vous qui l'avez
@@ -1671,7 +1671,7 @@ Suis-je né pour boire sucre, et non vin? Qu'on me donne
 beignets, en crêpes; mais qu'on ne me gâte mon piot.
 
 — Vouère, fit Anarque, vous avez raison. Mais ce
-n'est pas le pis des hottées: on verse aussi eau en vin.
+n'est pas le pis des bottées: on verse aussi eau en vin.
 
 — De l'eau! dit frère Jean, de l'eau! Qu'avons-nous
 à faire d'eau en futailles? N'a-t-il pas plu à la Saint-
@@ -1704,7 +1704,7 @@ poivre en barils. Qu'on mange sec, on boira d'autant.
 
 — Ceci me plaît mieux, dit Pantagruel. Mais sans
 épices même, puis vous tirer de méchef, car j'ai grand
-soif. Entendez: je tousse! Et très bien boirais vingtsept mille milliards de pintes: vos tonneaux me sont
+soif. Entendez: je tousse! Et très bien boirais vingt-sept mille milliards de pintes: vos tonneaux me sont
 gobelets. Où sont vos vendanges d'Albingois? Ne me
 faut qu'une petite heure, je n'en laisse rien.
 
@@ -1729,7 +1729,7 @@ fol, mon pauvre, ou vas-tu mourir?
 
 — Seigneur, dit Panurge, tout estuvé de chaudes
 larmes, seigneur... On y met de l'eau, on y met du
-sucre, on y met de tout: ce sont ces Albingois euxmêmes qui le disent. Est-ce ci du vin?
+sucre, on y met de tout: ce sont ces Albingois eux-mêmes qui le disent. Est-ce ci du vin?
 — C'est juste, dit Pantagruel en rêvant, c'est juste.
 
 quand Panurge ressuscita FRS
@@ -1741,7 +1741,7 @@ donc, ainsi qu'un enfant une balle de feurre, jeta
 Pantagruel du plus fort qu'il put, par grand dépit, le
 foudre dédaigné dans la ville; et tombant ce foudre en
 éclats sur la place majeure, du coup tua un chat brûlé, une chatte mouillée, une cane pétière, deux coquecigrues
-et quatre-vingt-dix-neuf oisons bridés, qui bayaïent aux
+et quatre-vingt-dix-neuf oisons bridés, qui bayaient aux
 corneilles, comme de coutume.
 
 Et ainsi manquèrent les Albingois à faire boire leur
@@ -2021,7 +2021,7 @@ le serpent rail-de-tramway, les pavés. Je gémis:
 — Nous avons traversé le Puy sans le voir!
 Pour une fois mon ami le chauffeur fut stupéfait.
 
-— Sans le voir, sans le voir! fitil. Alors ça n'existe
+— Sans le voir, sans le voir! fit-il. Alors ça n'existe
 pas, le Puy! Ça se saurait, si on l'avait traversé. Si on ne l'a pas vu c'est que c'est une bourgade, rien du tout,
 un pâté de masures au fond d'un trou. Ah! je les retiens
 les papiers du Touring-Club!
@@ -2073,7 +2073,7 @@ par Craponne et tombait sur le Puy.
 , Donc nous fîmes arrêter nos bœufs devant l'auberge
 de la mère Gaytte, et nous eûmes l'absinthe, le vin de
 côte et les perdreaux. M. Oustachon y ajouta un plat
-de champignons qu'il avait cueillis; il tint à le confectionner lui-même, avec des raflinements que les anges
+de champignons qu'il avait cueillis; il tint à le confectionner lui-même, avec des raffinements que les anges
 ne connaissent point. Quand le repas fut terminé, il
 alluma sa pipe d'un air fort voluptueux et nous dit,
 sans bouger de sa chaise:
@@ -2273,7 +2273,7 @@ roches la ceignent et l'isolent, des murailles abruptes,
 plus qu'abruptes: elles ont des balcons, des consoles
 qui surplombent. Même les hommes modernes ont profité de ces balcons et de ces consoles. La plupart de
 ces anfractuosités sauvages, ils les ont fermées dun.
-rideau de pierres. Encore aujourd'hui, à LaugerieBasse, à Laugerie-Haute, aux Eyzies, des demeures
+rideau de pierres. Encore aujourd'hui, à Laugerie-Basse, à Laugerie-Haute, aux Eyzies, des demeures
 s'adossent au roc vif; des celliers, des étables s'y
 creusent; et des bœufs mugissent dans l'ombre de ces
 crèches, comme à Bethléem il y a dix-neuf cents ans.
@@ -2400,7 +2400,7 @@ chasseurs, qui jouissaient si visiblement de la joie de » reproduire les formes
 
 cerveaux, ont disparu, — ils n'ont pas disparu; — mais
 
-pourquoi ils cessèrent de peindre et de graver. Quelquesuns suivirent les rennes, quand ceux-ci, troublés par
+pourquoi ils cessèrent de peindre et de graver. Quelques-uns suivirent les rennes, quand ceux-ci, troublés par
 
 l'attiédissement du climat, gagnèrent le nord de l'Europe.
 
@@ -2456,7 +2456,7 @@ Je viens d'apprendre, comme tout le monde, que
 l'Angleterre, par raison d'économie, et parce que toute
 occupation militaire y était devenue depuis bien des
 années un luxe inutile, va rappeler la garnison qu'elle
-entretenait à Sainte-Hélène. L'ile se dépeuplaïit déjà:
+entretenait à Sainte-Hélène. L'ile se dépeuplait déjà:
 les trois ou quatre mille habitants qui ne l'ont pas
 encore abandonnée n'y subsistaient guère que des
 dépenses faites par les soldats; la plupart vont émigrer,
@@ -2670,7 +2670,7 @@ trop tard. Mais pour les goûter pleinement, pour les
 voir comme les empereurs de la Byzance grecque les
 virent, peut-être faut-il aller visiter les trésors des vieux
 palais des sultans, à la pointe de Stamboul, trésors
-d'une richesse écrasante et puérile. Aux aïgrettes des
+d'une richesse écrasante et puérile. Aux aigrettes des
 turbans énormes, coiffures des anciens souverains, des
 émeraudes et des rubis gros comme des œufs de pigeon, taillés en cabochons, brillent avec tant de naïveté
 qu'ils ont l'air d'être faux; des trônes vastes comme
@@ -2821,7 +2821,7 @@ geste aisé, une minute de galop les met au sommet de
 la pente, et le ministre de la guerre, les vieux généraux,
 les vizirs, les fonctionnaires blanchis sous le harnoïs
 courent à pied derrière lui, trébuchent, repartent,
-halettent, s'obstinent: fourreaux d'épées, qui s'emmélent, cliquetis de décorations, spectacle inoubliable qui
+halettent, s'obstinent: fourreaux d'épées, qui s'emmêlent, cliquetis de décorations, spectacle inoubliable qui
 dure le temps d'un éclair.
 
 Le hodja. — Tout en haut de Stamboul, par de
@@ -3178,7 +3178,7 @@ mosquée verte, c'est l'impression qu'on en reçoit. Ces
 bleus profonds dont je viens de parler sont verdis par
 des rosaces d'or presque imperceptibles, l'air est teint,
 impressionné, imprégné par le décor général; et c'est
-alors la couleur des cyprès, celle des chênes, des platanes, des müriers et des vignes; celle de l'eau des
+alors la couleur des cyprès, celle des chênes, des platanes, des mûriers et des vignes; celle de l'eau des
 mers et des sources, celle des aïigues-marines, des
 pierres de la Mecque et des émeraudes. Voilà ce que
 produit l'enchantement des reflets, divin mensonge,
@@ -3231,7 +3231,7 @@ noble et charmante. Montez sur ce tertre où souvent le
 souverain qui voulut qu'on y élevât sa dernière demeure
 était venu s'asseoir. La ville dévale sous les yeux:
 toits bruns par milliers mais cachés sous les arbres,:
-platanes vieux de cinq siècles, acacias, müriers. Brousse
+platanes vieux de cinq siècles, acacias, mûriers. Brousse
 est comme un nid dans les branchages, a dit un poète
 turc. Derrière elle, c'est le grand mont, lOlympe de
 Bithynie, altier, trapu, attirant les nuages comme Paimant le fer. Des eaux de toutes parts en sourdent et en
@@ -3587,7 +3587,7 @@ Mars, de forcer des murailles, dompter les nations, et
 [p. 137] « sur de grands exploits bâtir sa renommée ». Le
 comte et don Diègue s'abandonnent aux discours les
 plus sanguinaires: et ces pauvres Maures sont excessivement maltraités. Si encore c'étaient des chrétiens! On
-en pourraït dire du mal: mais ce sont des Maures, et
+en pourrait dire du mal: mais ce sont des Maures, et
 ils devraient nous être aussi sympathiques que les Japonais et les Marocains. Je n'insiste pas davantage. Il
 suffit que le sujet même, et le dénouement de la pièce,
 soit, comme tout le monde le sait, que Rodrigue épouse:
@@ -3655,7 +3655,7 @@ belle-mère. On ne saurait se représenter, sans une légitime épouvante, l'att
 celle-ci en face d'un gendre qui lui avait occis son
 
 « Le divorce n'existant pas, à cette époque barbare
-et reculée, il n'a pu résulter du mariage ChimèneRodrigue, qu'un ou plusieurs assassinats. Voilà ce que
+et reculée, il n'a pu résulter du mariage Chimène-Rodrigue, qu'un ou plusieurs assassinats. Voilà ce que
 c'est que d'épouser l'homme qui a tué votre père. Et
 c'est bien fait. »
 Je persiste à soutenir qu'un tel examen: logique,
@@ -3676,7 +3676,7 @@ les raconte, et que même c'est le contraire qui a dû
 arriver. Je vais prendre quelques exemples et vous ne
 tarderez pas à partager mon opinion: les fondements
 en sont inébranlables...
-L'apologue ayant pour titre le Chéne et le Roseau est
+L'apologue ayant pour titre le Chêne et le Roseau est
 bien connu, On célèbre la sagesse de sa morale. Cette
 morale est invraisemblable et absurde. Le chêne porte
 la tête au ciel et les pieds jusque dans l'empire des
@@ -3800,7 +3800,7 @@ Gagayous est le plus grand voyou d'Alger, et mon ami intime. Heureusement pour m
 
 Je ne veux pas dire que les « Gagayous » soient jamais lus en France par un grand nombre de persomies : ils sont écrits en patois d'Alger. Mais voulez-vous que je vous di^e ? c'est justement par quoi ils m'intéressent, et passiomiément. Gar je serais très recomiaissant à quiconque pourrait me citer des exemples d'une œuvre littéraire originale, portant la marque du sol et des habitants, enfin écrite dans une langue neuve et [p. 147] constituant un apport au trésor commun de la langue — pareille, si vous voulez, à ce que M. Albert Le Roy a fait, avec Jacqiioii le Croquant, poiu* le Périg-ord, — issue d'une colonie française, espagnole ou portugaise. Je ne crois pas que l'espagnol écrit des journaux et des livres publiés dans les colonies espagnoles d'Amérique diffère beaucoup de celui qui s'écrit en Gastille, et l'architecture elle-même s'y est figée telle qu'elle était à Madrid ou à Séville, au dix-septième siècle. Enfin, je ne vois pas clairement en quoi 1' « accident » de leur naissance a modifié le talent ou le style de Leconte de Lisle, de José-Maria de Hérédia, ou même de Bernardin de Saint- Pierre. Car ce n'est pas tout que de placer des personnages dans un « milieu » exotique ; il faudrait que ce milieu eût changé i'àme et l'allure des personnages, et c'est ce que je n'aperçois pas trop, je l'avoue, dans Paul et Virginie.
 
-Il n'en est pas ainsi dans la littérature anglo-américaine, puisqu'il est éAident, à la simple lecture, que la langue anglaise a évolué en Amérique; et ni les personnages de Bret H art, ni ceux de Hamlin Garland, ni peutêtre même, plus anciennement, ceux de Hawthorne, ne parlent, ne pensent ni n'agissent comme des Anglais. Et au contraire, quand j'ouvi^e un journal d'Indo-Ghine, si j'y trouve un essai littéraire, je suis à peu près sûr qu'il sera dans le genre de Loti, même de Villiers de risle-Adam, si c'est de la prose, ou dans la manière déjà périmée des symbolistes, si c'est un poème. Gela est fort explicable. Dans nos lycées, il y a quinze ou vingt ans, on ne nous apprenait guère qu'à écrire. De ceux d'entre nous qui en sortirent, la plupart sont restés en France ; mais le métier d'écrivain ne nourrissant [p. 148] qu'assez rarement son homme, quelques-uns ont émigré en Asie : et ils s'y sont figés dans la forme de style qui était à la mode lorsqu'ils fréquentaient Montmartre ou le quartier latin. Dans une colonie plus ancienne que le Tonldn, on trouverait peut-être encore, derrière un bm^eau d'administrateur, de vieux disciples de l'école naturaliste ! Et tout ce qui, même en matière exotique, n'est pas du « déjà ati » continue à être fait par des gens qui ont gardé mi contact étroit avec la France et Paris.
+Il n'en est pas ainsi dans la littérature anglo-américaine, puisqu'il est éAident, à la simple lecture, que la langue anglaise a évolué en Amérique; et ni les personnages de Bret H art, ni ceux de Hamlin Garland, ni peut-être même, plus anciennement, ceux de Hawthorne, ne parlent, ne pensent ni n'agissent comme des Anglais. Et au contraire, quand j'ouvi^e un journal d'Indo-Ghine, si j'y trouve un essai littéraire, je suis à peu près sûr qu'il sera dans le genre de Loti, même de Villiers de risle-Adam, si c'est de la prose, ou dans la manière déjà périmée des symbolistes, si c'est un poème. Gela est fort explicable. Dans nos lycées, il y a quinze ou vingt ans, on ne nous apprenait guère qu'à écrire. De ceux d'entre nous qui en sortirent, la plupart sont restés en France ; mais le métier d'écrivain ne nourrissant [p. 148] qu'assez rarement son homme, quelques-uns ont émigré en Asie : et ils s'y sont figés dans la forme de style qui était à la mode lorsqu'ils fréquentaient Montmartre ou le quartier latin. Dans une colonie plus ancienne que le Tonldn, on trouverait peut-être encore, derrière un bm^eau d'administrateur, de vieux disciples de l'école naturaliste ! Et tout ce qui, même en matière exotique, n'est pas du « déjà ati » continue à être fait par des gens qui ont gardé mi contact étroit avec la France et Paris.
 
 Une vue très profonde de M. Michel Bréal peut donner, je crois, la raison de ce phénomène. Il a expliqué, d'une façon parfaitement claire, comment s'était formé l'anglais : « Les classes supérieures de la société, dit-il, en se servant du français pendant plusieurs siècles, avaient abandomié l'usage de l'anglais aux classes populaires. Or, c'est la partie la plus cultivée de la nation qui ralentit l'évolution du langage. Là où les aristocrates se désintéressent de la langue nationale, cette évolution prend une marche accélérée. »
 
@@ -3830,7 +3830,7 @@ Et que d'autres types bien marqués, inoiil)liables î Voici Calcidone, le pêch
 
 On rit, parce qu'il ne prend au sérieux ni sa vie ni même ses malhems. Il a le bon sens de Sancho Pança, l'ingéniosité de Panurge, avec son aff'ection pour les mots de haulte graisse, son mépris et sOn incompréhension des femmes, le verbe imagé de Stenterello, le joyeux Stenterello, délices du théâtre populaire de Florence. Son créateur, M. Robinet, l'a défini d'un mot : c'est un Latin d'Afrique. Et si quelqu'un a pu dire que quelques-uns de nos compatriotes de Toulon, de Marseille ou de Grasse étaient déjà du Midi trois quarts, quelle avance encore doit avoir un Latin d'Afrique !
 
-[p. 153] Ce Cagayous ! Il répond avant qu'on lui parle I Alger ? C'est lui cp-ii l'a fait, et il en est roi, ayant remplacé l'antijuivisme déjà siu-anné par « lantitoutisme » qui est encore quelque chose de bien plus fort et surtout « de plus rigolo ». Faut-il nager? Coumient voulezvous qu'il plonge ? « x\ l'aricade, à la bombe, à la mauresciue, à l'anglaise, à Talgériemie avec le souprieux (le saut périlleux) double ; de dos, de panse, de flanc, de pieds, de tète, à pic, à plat? Demandez, ho! » Et dans cette verbosité, ces accumulations de vocables, cette façon de parler pour la galerie, on croit tout de même entendre un petit écho de la grande voix de Rabelais. Parlez-vous théâtre ? Il n'y a qu'un théâtre : celui où l'on chante l'opéra. Et Cagayous, il le connaît bien, rOpéra, allez I II a été figurant dans toutes les pièces, et le lustre, c'est lui qui l'a « haïsse ». Le café-concert? Basta ! petite musique : mais la Favorite, mais Si j'étais roi, mais les Huguenots, écoutez ! — Et Cagayous chante. Les femmes ? Il aune bien Mariquita ; mais « toutes les autres femmes qu'on veut, aussi il se les aime ». Est-ce poiu* le bon motif? «Le motif, il est toujours bon, vous parlez de choses que vous connaissez pas. » Brave? II Test, chose curieuse, à la façon d'un rustre anglais. Rien ne l'amuse comme de taper et d'être tapé, et s'il est battu il ne réclame pas. Tout ce qu'on peut faire avec les poings, les pieds ou à coups de tête, il sait le faire. Mais des coups de couteau, il en reçoit, il n'en donne pas. C'est sa manière d'avoir des manières, et de l'honneur.
+[p. 153] Ce Cagayous ! Il répond avant qu'on lui parle I Alger ? C'est lui cp-ii l'a fait, et il en est roi, ayant remplacé l'antijuivisme déjà siu-anné par « lantitoutisme » qui est encore quelque chose de bien plus fort et surtout « de plus rigolo ». Faut-il nager? Coumient voulez-vous qu'il plonge ? « x\ l'aricade, à la bombe, à la mauresciue, à l'anglaise, à Talgériemie avec le souprieux (le saut périlleux) double ; de dos, de panse, de flanc, de pieds, de tète, à pic, à plat? Demandez, ho! » Et dans cette verbosité, ces accumulations de vocables, cette façon de parler pour la galerie, on croit tout de même entendre un petit écho de la grande voix de Rabelais. Parlez-vous théâtre ? Il n'y a qu'un théâtre : celui où l'on chante l'opéra. Et Cagayous, il le connaît bien, rOpéra, allez I II a été figurant dans toutes les pièces, et le lustre, c'est lui qui l'a « haïsse ». Le café-concert? Basta ! petite musique : mais la Favorite, mais Si j'étais roi, mais les Huguenots, écoutez ! — Et Cagayous chante. Les femmes ? Il aune bien Mariquita ; mais « toutes les autres femmes qu'on veut, aussi il se les aime ». Est-ce poiu* le bon motif? «Le motif, il est toujours bon, vous parlez de choses que vous connaissez pas. » Brave? II Test, chose curieuse, à la façon d'un rustre anglais. Rien ne l'amuse comme de taper et d'être tapé, et s'il est battu il ne réclame pas. Tout ce qu'on peut faire avec les poings, les pieds ou à coups de tête, il sait le faire. Mais des coups de couteau, il en reçoit, il n'en donne pas. C'est sa manière d'avoir des manières, et de l'honneur.
 
 Je vais vous dire la chose dernière : Cagayous a reçu le mauvais sort. Il se marie; sa femme le bat. Il est allé au régiment ; c'était un excellent soldat, mais on [p. 154] l'insulte, un caporal le soufflette, et il perd la tête, — toujours l'idée d'honneiu^. On le condamne à trois ans de travaux publics. Et pourtant Cagayous n'est pas triste. Regardez-le partir pour le pénitencier : « Qu'importe, dit-il, marche la route ! Aucun, qu'il soye civil ou militaire, il empêchera que je chante ma chanson à moi, cpiand le soleil il me dit bonjour ! » Et comme, malgré son mépris pour les Arabes, le fatalisme musulman a pénétré dans son crâne, il ajoute : « Gomme ça devait venir, c'est venu. »
 
@@ -4018,7 +4018,7 @@ Je ne puis pas vous citer le reste, parce que ce n'est pas convenable. Ces jeune
 
 Et il faudra aussi que je m'arrête au beau milieu du pastiche de Barrés, le meilleur de tous, je crois, saisi [p. 168] avec une pointe de malignité sans fiel... Mais l'auteur de Huit jours chez M. Renan peut-il s'en fâcher ? Cela s'appelle le Potager d'Iphigénie.
 
-Les environs de Ponl-à-Mousson participent des sentiments les plus âpres et les plus nobles du monde... J'y avais découvert un petit domaine où j'étais venu me fixer en compagnie de la jeune Iphigénie, une aimable fille de dixhuit ans dont le visage aux traits purs rappelait celui de la Victoire de Samolhrace...
+Les environs de Ponl-à-Mousson participent des sentiments les plus âpres et les plus nobles du monde... J'y avais découvert un petit domaine où j'étais venu me fixer en compagnie de la jeune Iphigénie, une aimable fille de dix-huit ans dont le visage aux traits purs rappelait celui de la Victoire de Samolhrace...
 
 Je suis disposé à croire que c'est après avoir eu communication de cette phrase étonnante que la célèbre statue a perdu la tête ! Mais je continue :
 
@@ -4058,7 +4058,7 @@ Le plus petit œil de la lune A fait cuire la sorcière. C'est pourquoi le jeune
 
 Ces vers sont incompréhensibles afin de marquer fortement que personne ne doit rien y comprendre, parce qu'elle est devenue folle. Alors le duc s'écrie : « Enfer! » et il se tue pour faire comme les autres.
 
-C'est bien mal de dire du mal de Shakespeare, n'estce pas? Mais que c'est joli d'être jeune, d'être impertinent, d'être encore dans les pages, d'avoir la route, toute la route devant soi ! Même pour les autres, ceux qui regardent...
+C'est bien mal de dire du mal de Shakespeare, n'est-ce pas? Mais que c'est joli d'être jeune, d'être impertinent, d'être encore dans les pages, d'avoir la route, toute la route devant soi ! Même pour les autres, ceux qui regardent...
 
 [p. 172] littérature policière
 
@@ -4070,7 +4070,7 @@ Lorsque M. Favet, son anii, fut introduit chez le professeur Paulin Gostepierre,
 
 — Hélas ! dit Favet avec franchise, faut-il te révéler, mon ami, que lu n'as aucune imagination?
 
-— Tu ne me le révèles pas, répliqua M. Costepierre ingénument, et je me suis fait cette objection à moimême. Mais après y avoir mûrement réfléchi, je me suis aperçu que cet obstacle n'était pas insurmontable. Il suffit d'aborder un genre où il n'est nullement besoin non seulement de style, mais du talent et de Tmiagina.- tion qu'il faut pour inventer des péripéties et créer des caractères.
+— Tu ne me le révèles pas, répliqua M. Costepierre ingénument, et je me suis fait cette objection à moi-même. Mais après y avoir mûrement réfléchi, je me suis aperçu que cet obstacle n'était pas insurmontable. Il suffit d'aborder un genre où il n'est nullement besoin non seulement de style, mais du talent et de Tmiagina.- tion qu'il faut pour inventer des péripéties et créer des caractères.
 
 — Il me semble pourtant, repartit M. Favet, que ces qualités sont nécessaires.
 

@@ -321,7 +321,7 @@ quand le cortège passerait le long de sa cour, devant
 ce tas d'ordure. Que diraient le sous-préfet et le député,
 
 qui devait prononcer un grand discours, dans ce jour
-de fête et d'assemblée solennelle? Quelle figure feraientils quand ils recevraient en plein nez l'odeur de son
+de fête et d'assemblée solennelle? Quelle figure feraient-ils quand ils recevraient en plein nez l'odeur de son
 encensoir? Et les gens du pays environnant, venus à
 plus de six lieues à la ronde, comme ils se gausseraient
 de Sexey-aux-Groseilles!
@@ -517,7 +517,7 @@ détrempés, on n'avait pu désormais se le figurer dans
 une autre condition, et le nom lui était resté, un de
 ces sobriquets comme on en donne si facilement aux
 
-[p. 25] misérables à la campagne, et qui sont un peu infamanis.
+[p. 25] misérables à la campagne, et qui sont un peu infamants.
 
 De fait, il pratiquait toutes sortes de métiers, n'ayant
 pas le droit d'être difficile. C'est lui qui gardait les chevaux des riches fermiers, à la porte des cafés, pendant
@@ -592,11 +592,11 @@ de bois sec. Alors la flamme montait, fouillant la
 pénombre de la grande pièce où le jour mourait doucement, faisant étinceler sur des rayons les cuivres des
 lourdes bassines, astiquées pour la circonstance.
 
-Rosalie Mächefer, une vieille femme dont le bonnet
+Rosalie Mâchefer, une vieille femme dont le bonnet
 de travers, les jupes tournées sur les hanches montraient bien l'affairement et le désarroi, donnait des
 ordres à ses valets, répondait aux clients, plongeait
 ses mains dans les poches de son tablier où des
-poignées de billon sonnaïillaient. — Pour rendre la monnaie, elle tirait les gros sous qu'elle comptait avec des
+poignées de billon sonnaillaient. — Pour rendre la monnaie, elle tirait les gros sous qu'elle comptait avec des
 mouvements rapides de ses doigts gourds.….
 
 Jean des Brebis l'avait abordée doucement:
@@ -914,7 +914,7 @@ j'saurai bientôt plus le nombre de mes années.
 Il restait là tout rêveur, les yeux clignotant dans
 l'immense clarté.
 
-— De quoi que j'buvons, fit Jean des Brebis, voulezvous de la bière?
+— De quoi que j'buvons, fit Jean des Brebis, voulez-vous de la bière?
 
 — Point de bière, mon fi, point de ces saletés d'inventions qui vous mettent du feu dans l'estomac et le
 cuisant à la gorge, mais du bon vin de la vigne.
@@ -1008,7 +1008,7 @@ Le vieux Matouillot grattait le sol du bout de son|},
 il semblait chercher des choses lointaines parmi les:
 brins d'herbe qu'il arrachait.
 
-— Des fêtes, j'en ai vu des plus belles que celles-là, fitil tout à coup. C'était en Quarante-huit, que je me rappelle; tous les soirs, le ciel était rouge par dessus les
+— Des fêtes, j'en ai vu des plus belles que celles-là, fit-il tout à coup. C'était en Quarante-huit, que je me rappelle; tous les soirs, le ciel était rouge par dessus les
 côtes; on se battait à Paris, à ce qu'on disait. Puis
 ç'avait été tout d'un coup l'égalité, la fraternité, un tas
 d'blagues, quoi. On dansait dans le pré, tout le
@@ -1151,7 +1151,7 @@ surtouts de ruolz et les chauffe-plats ornés de ciselures,
 somptueux comme des monceaux d'argent, et cherchant
 vainement à en deviner l'usage, concluaient qu'on
 devait manger des denrées diantrement bonnes, dans
-des plats aussi précieux. Des farceurs humaïient l'air
+des plats aussi précieux. Des farceurs humaient l'air
 au passage des mannes d'osier renfermant les [p. 43] victuailles et se passaient la main sur le ventre d'un air
 goguenard.
 
@@ -1197,7 +1197,7 @@ Derrière s'avançaient en bon ordre les autorités. Le
 sous-préfet marchait au premier rang: un petit homme
 chauve,ventru, à lunettes d'or, à qui son habit noir, fleuri
 de broderies d'argent, ne parvenait pas à donner une
-mine imposante. Puis le conseil municipal de Sexey-auxGroseilles. C'était un défilé de notables qui avaient
+mine imposante. Puis le conseil municipal de Sexey-aux-Groseilles. C'était un défilé de notables qui avaient
 sorti de l'armoire pour la circonstance d'antiques chapeaux hauts de forme, dont l'ensemble composait sur
 leurs têtes une sorte d'exposition rétrospective du
 couvre-chef. Toutes les formes étaient représentées,
@@ -1205,7 +1205,7 @@ depuis le chapeau tromblon du temps de Louis-Philippe,
 jusqu'au tuyau de poêle moderne, d'une correction plus
 étriquée et moins romantique. Des gibus hérissés
 comme des barbets qui ont couru dans les broussailles,
-s'eflilaient en cônes, montaient en pain de sucre, s'aplatissaient bizarrement sur des ailes grandes ouvertes.
+s'effilaient en cônes, montaient en pain de sucre, s'aplatissaient bizarrement sur des ailes grandes ouvertes.
 
 Enfin, il venait, LUI, le député, l'Arsène Mitouret,
 comme on chuchotait dans la foule: un bel homme, très
@@ -1319,7 +1319,7 @@ que les cuivres rugissaient une Marseillaise héroïque,
 une main dans la poche, appuyé sur la table couverte
 d'un tapis vert, dans une attitude pleine de nonchalance
 et de noblesse, il passait l'autre main sur son front,
-ramenant sur sa tête ses cheveux longs et cosmétiqués
+ramenant sur sa tête ses cheveux longs et cosmétiques
 qui lui descendaient sur les yeux, comme pour rassembler l'essaim tumultueux de ses pensées.
 
 Une voix clama :
@@ -1577,7 +1577,7 @@ profondes de leur cœur.
 Le cheval était plus misérable encore. Pauvre vieille
 haridelle, à la peau galeuse et rongée de plaques saignantes, au poil jadis roux, maintenant jaunâtre, usé,
 couvert de larges plaques de boue qui s'écaillaient,
-elle avait l'air de chanceler dans les soufles âpres du
+elle avait l'air de chanceler dans les souffles âpres du
 vent, qui balayait l'étroit couloir de roches. Vrai chele livre de la misère
 
 [p. 60] val de l'Apocalypse, par quel effort de volonté obscure,,
@@ -1599,7 +1599,7 @@ sa grande tête décharnée avec un air inexprimable de
 misère et d'abandon, ayant dans toute son allure
 comme une inertie somnolente, on ne savait quelle stupeur passive et résignée!
 
-La montée se faisait plus âpre encore; la bête bronchaït, glissait sur l'argile molle et détrempée.
+La montée se faisait plus âpre encore; la bête bronchait, glissait sur l'argile molle et détrempée.
 
 Alors l'homme et la femme qui marchaient auprès du
 cheval, s'attelèrent eux aussi, résolument, comme des
@@ -1708,7 +1708,7 @@ Ils vivaient ainsi. Pourtant c'étaient des hommes.
 Il y avait même entre eux quelque chose de doux et
 de fort qui les unissait, qui leur donnait le courage de
 
-supporter cette vie d'embûüches et de misères. Quand
+supporter cette vie d'embûches et de misères. Quand
 ce petit leur était venu, ils s'étaient mis à l'aimer simplement, d'une affection instinctive, ardente, brutale,
 un peu comme des bêtes, le prenant dans leurs bras
 tour à tour et le mangeant de caresses, avec des grondements confus de satisfaction et de plaisir, prêts
@@ -1765,7 +1765,7 @@ poche, ils avaient de quoi passer les mauvais jours.
 Mais ça n'avait qu'un temps, ces « veines-là ». D'ordinaire l'homme, assis sur le talus des routes, les
 jambes étendues sur l'herbe rase, fabriquait de menus
 ouvrages de vannerie: des corbeilles d'osier et des paniers de vendange. Ses seuls outils étaient un couteau
-bien aflilé et une petite enclume qui lui servait à marteler les osiers verts, pour les dépouiller de leur écorce.
+bien affilé et une petite enclume qui lui servait à marteler les osiers verts, pour les dépouiller de leur écorce.
 Il savait aussi confectionner des jardinières, qu'on
 offrait à la porte des maisons riches; bourrées de
 mousse, il les enjolivait avec des pendeloques de
@@ -1829,7 +1829,7 @@ Les pauvres gens repartirent.
 
 Le cheval butait, fléchissait sur ses genoux saignants,
 manquait de tomber à chaque pas. Ses flancs maigres
-et décharnés haletaient comme un soufilet de forge, et
+et décharnés haletaient comme un soufflet de forge, et
 chaque respiration profonde faisait saillir le cercle de
 ses côtes. L'air était si froid qu'une vapeur tiède sortait de ses naseaux, comme une fumée.
 
@@ -2002,7 +2002,7 @@ oiseau de nuit, que leur passage effara, partit soudain
 d'un vol lourd, secouant la torpeur de la nuit du battement de ses ailes ouatées.
 
 Comme envahie par la contagion de la peur, la
-maigre haridelle bronchaït, s'effarait, s'arrêtait, les
+maigre haridelle bronchait, s'effarait, s'arrêtait, les
 naseaux au ras du sol et soufflant de peur, à l'aspect
 des formes vagues, tas de fagots ou souches noueuses,
 qui se dressaient confusément sur le bord de la route.
@@ -2222,7 +2222,7 @@ cette voix qui sortait de la nuit. On voyait très bien
 qu'il avait peur: son buste rejeté en arrière, ses bras
 levés esquissant un geste de protection, faisant un
 rempart à son visage, il croyait à une attaque nocturne.
-Et il avait envie de fuir, une envie lâche, aiguë, aflolante, qui lui faisait jeter des regards autour de lui et
+Et il avait envie de fuir, une envie lâche, aiguë, affolante, qui lui faisait jeter des regards autour de lui et
 mesurer la hauteur du mur et de la haïe voisine, comme
 s'il avait voulu sauter par dessus et prendre sa course
 à travers champs. Mais se sentant pris, il s'affermit, se
@@ -2365,7 +2365,7 @@ et cela le fouetta, lui donna un nouveau sursaut d'énergie. Mais peu à peu le 
 tant plu, cette journée là, que le sentier était changé
 en un torrent d'eau glacée, coulant des hauteurs de
 la pente, roulant avec bruit de grosses pierres qui
-râclaient le fond caïllouteux. Il avait de l'eau jusqu'à
+râclaient le fond caillouteux. Il avait de l'eau jusqu'à
 la ceinture. N'importe, il avançait, se jetant à travers les
 vignes pour arriver plus vite au sommet du plateau. Il
 était arrêté par de grands murs qu'on avait élevés de
@@ -2691,7 +2691,7 @@ gestes décidés, tranchants comme des coups de sabre,
 s'agenouillait coup sur coup. On eut la sensation que
 tout était fini avant d'avoir commencé.
 
-A travers champs, on gagna le cimetière situé à micôte.
+A travers champs, on gagna le cimetière situé à mi-côte.
 
 Il fallait traverser un coin de la forêt, qui arrivait
 presque derrière les maisons du bourg.
@@ -3057,7 +3057,7 @@ que vous nous voulez?
 
 Alors il se décida:
 
-— Eh ben v'là, fitil. Quelqu'un m'a dit vot nom,
+— Eh ben v'là, fit-il. Quelqu'un m'a dit vot nom,
 quand j'suis sorti de la maison, où qu'vous m'aviez
 mis, là-bas, à la ville. Oh! dame, le pays n'est
 pas si grand, et tout finit bien par se savoir. Jai
@@ -3600,7 +3600,7 @@ bruyamment et poussant de gros soupirs de satisfaction, lorsque l'ouvrage toucha
 promenée sur la muraille blanchie à la chaux, répétait
 tous ses mouvements avec des déformations grimaçantes et toutes sortes de gesticulations grotesques.
 
-Somme toute, c'était un bon soldat. Jusqu'aux sousofficiers, d'habitude si enragés, si prompts à vous coller « quatre crans sur le coin de la gueule », qui s'amadouaient devant lui et, subitement désarmés par sa
+Somme toute, c'était un bon soldat. Jusqu'aux sous-officiers, d'habitude si enragés, si prompts à vous coller « quatre crans sur le coin de la gueule », qui s'amadouaient devant lui et, subitement désarmés par sa
 mine souriante, par ses airs goguenards et bon enfant,
 lui éclataient de rire au nez, ne pouvant garder leur
 sérieux, n'ayant plus le courage de le boucler, quand il
@@ -3754,7 +3754,7 @@ ingénieusement des détails de notre équipement. Ils
 nous renvoyaient à la chambrée pour rajuster notre
 
 [p. 130] tenue, sans nous dire ce qui n'était pas à l'ordonnance. Alors on rentrait, rouge de honte et balbutiant de colère; on s'inspectait scrupuleusement, vérifiant les plis de la capote, l'astiquage des boutons et
-le luisant de la chaussure. On repartait: un « demitour » brutal vous coupait net aux lèvres le sourire
+le luisant de la chaussure. On repartait: un « demi-tour » brutal vous coupait net aux lèvres le sourire
 d'assurance à demi ébauché, vous fermait l'espoir d'une
 sortie et d'un moment d'oubli avec les camarades,
 auprès d'un poêle rougi à blanc, dans une guinguette
@@ -3824,7 +3824,7 @@ Ouvre ton cœur à l'amour...
 
 Et nous chantions et nous répétions le refrain en
 chœur, rassurés par le son de nos voix au fond de tout
-ce noir, sentant la mélodie banale palpiter et vivre audessus de nos têtes, comme une caresse confuse, comme
+ce noir, sentant la mélodie banale palpiter et vivre au-dessus de nos têtes, comme une caresse confuse, comme
 un battement d'ailes insaisissable, dont la tiédeur
 vivante nous caressait et nous enveloppait.
 
@@ -3906,7 +3906,7 @@ il Jui cria:
 
 Mais Jean Deloison avait pris son bidon à la tête de
 son lit, et le tenant par la courroie, il le fit tourner
-comme une fronde, mettant le vide entre lui et le gèneur
+comme une fronde, mettant le vide entre lui et le gêneur
 par ce moulinet terrible.
 
 — Chahute pas, vieux, fit-il, tâche un peu dem' foutre
@@ -4319,7 +4319,7 @@ connu, que nous avions aimé pour sa bonne humeur,
 et que personne ne verrait plus, que personne n'entendrait plus.
 
 Aussi bien, je puis le raconter, cet enterrement du
-Bouïf, puisque j'y ai assisté, puisque ce souvenir me
+Bouif, puisque j'y ai assisté, puisque ce souvenir me
 revient encore, hallucinant et tenace, aux heures mauvaises où l'on se prend à haïr la vie, où l'on désespère
 de tout, aux heures de boue et d'angoisse, où l'on
 voudrait s'évader dans un monde meilleur, loin du
@@ -4376,13 +4376,13 @@ posée sur deux tréteaux. Un des coins du lourd drap
 mortuaire, galonné d'argent, s'étant relevé, on entrevoyait un peu la blancheur des planches, dont la
 misère et la nudité vous faisaient frissonner, quand on
 
-[p. 148] pensait que le pauvre bougre devait avoir froid làdedans, dans ce suaire de toile mince que l'administration accorde parcimonieusement aux morts.
+[p. 148] pensait que le pauvre bougre devait avoir froid là-dedans, dans ce suaire de toile mince que l'administration accorde parcimonieusement aux morts.
 
 Elle était aussi bien froide et toute nue, cette chapelle
 qui ressemblait plutôt à l'intérieur compassé d'un
 oratoire protestant. Pas un tableau, pas une statue,
 pas un de ces bouquets de clinquant, de ces fleurs de
-chrysocale que la religion catholique entasse d'ordinaire devant les tabernacles. Rien qui égayät la
+chrysocale que la religion catholique entasse d'ordinaire devant les tabernacles. Rien qui égayât la
 froideur, la monotonie glaciale de ces grandes murailles
 blanches; au fond du chœur, les marbres du maîtreautel dressaient leur éclat dur et miroitant, le pâle
 reflet de leurs formes rigides. L'air qu'on respirait
@@ -4411,7 +4411,7 @@ cru sous le grand jour.
 [p. 149] Mais l'aumônier était arrivé: un vieux tout blanc
 qui se mit à oflicier avec lenteur.
 
-Tout au fond de la chapelle, dans une tribune, audessus de nos têtes, un harmonium geignait: une
+Tout au fond de la chapelle, dans une tribune, au-dessus de nos têtes, un harmonium geignait: une
 musique pleurarde et essoufflée sortait péniblement
 du ventre de l'instrument poussif.
 
@@ -4458,7 +4458,7 @@ Elle prit fin, cette cérémonie navrante, me laissant
 dans le cœur je ne sais quelle impression d'abandon et
 de misère.
 
-Nous hissämes le brancard sur nos épaules. Le cortège s'engagea dans une des allées humides et détrempées de l'Esplanade, sous les tilleuls ébranchés dont
+Nous hissâmes le brancard sur nos épaules. Le cortège s'engagea dans une des allées humides et détrempées de l'Esplanade, sous les tilleuls ébranchés dont
 les troncs moussus suintaient des traînées verdâtres.
 Par place, une branche folle qu'on avait épargnée, dessinait sur le ciel brumeux sa maigreur grelottante. On
 marchait le long des vieux murs lézardés, dont le
@@ -4845,7 +4845,7 @@ pousser, le bon soleil, comme les choux et les carottes.
 On n'y était pas encore, mais ça ne tarderait pas.
 Vers l'est, au-dessus de la rivière, le voile de nuées
 pluvieuses qui s'éloignait, laissait traîner sur le sol des
-lambeaux de brumes bleuâtres, légères, efilochées, qui
+lambeaux de brumes bleuâtres, légères, effilochées, qui
 se déchiraient aux cimes des grands peupliers dépouillés. Vers le couchant le ciel était limpide et clair, empli
 de cette grande clarté froide qu'il a dans les pays du
 nord, à la fin des longs hivers.
@@ -4889,7 +4889,7 @@ satisfait.
 
 C'était, ce Marquemal, un grand homme maigre,
 dégingandé, ayant de grands bras et de grandes
-jambes. Il se dandinaïit gauchement sur la route, ayant
+jambes. Il se dandinait gauchement sur la route, ayant
 l'air d'être embarrassé de ses membres, ne sachant
 qu'en faire. Sur sa tête, une casquette de peau de loutre,
 enfoncée jusqu'aux yeux, donnait un aspect animal à sa
@@ -4950,7 +4950,7 @@ qu'ils avaient comme ça, et dont ils ne pouvaient se
 défaire, même quand il n'y avait pas de danger! Ils
 écoutaient dans le vent, ils épiaient les bruits, et quand
 ils rencontraient un promeneur attardé, regagnant la
-ville, ils sifilotaient entre leurs dents serrées des airs de
+ville, ils sifflotaient entre leurs dents serrées des airs de
 danse, et causaient entre eux, à haute voix, de choses
 indifférentes, comme s'ils s'étaient « balladés eux
 aussi, pour leur plaisir.
@@ -5297,7 +5297,7 @@ couverture, il la tira à lui vigoureusement:
 — L'autre se retournait, ramenait à son menton la
 
 [p. 184] couverture et tout endormi, se débattait sous la voix
-brutale en roulant des veux bouflis de sommeil. Il était
+brutale en roulant des veux bouffis de sommeil. Il était
 grotesque sous son bonnet de coton dont la houppe
 voltigeait autour de ses joues, et se frottant les yeux à
 poings fermés, il faisait tous ses efforts pour comprendre. A la fin la notion de la chose pénétra en lui,
@@ -5460,7 +5460,7 @@ les murs, conduisaient aux cellules, à la prison, à la
 salle de police, où l'on enfermait les disciplinaires,
 comme on disait là-bas, d'un mot solennel et administratif qui vous faisait peur.
 
-Ayant avisé un homme de garde qui musardaïit dans
+Ayant avisé un homme de garde qui musardait dans
 la cour, le nez au vent et les mains dans les poches, le
 
 brigadier Joachim linterpella d'une voix joyeuse et
@@ -5978,7 +5978,7 @@ paille, que le vent d'automne s'amusait à faire tournoyer
 
 Nul accès de rage! Aucun projet de vengeance! Le
 coup de massue qu'il avait reçu sur la tête, agissant à la
-façon d'un anesthésique, lui enlevait presque la sensation de sa propre existence. Ce qui surnageaït dans
+façon d'un anesthésique, lui enlevait presque la sensation de sa propre existence. Ce qui surnageait dans
 ce vaste naufrage, c'était un immense étonnement, qui
 montait, qui s'étalait, comme un large flot, où allaient
 sombrer toutes choses.

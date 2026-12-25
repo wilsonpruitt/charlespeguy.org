@@ -348,10 +348,10 @@ ont lieu. (1) Ré.
 
 Les correspondances fournies par les phénomènes «
 naturels — c'est-à-dire par le monde extérieur n'ayant
-subi aucune modification de la part de l'homme — sontelles des correspondances logiques? Montrer quelle réponse — consciente ou inconsciente — firent à cette
+subi aucune modification de la part de l'homme — sont-elles des correspondances logiques? Montrer quelle réponse — consciente ou inconsciente — firent à cette
 question les physiciens anciens, et quelle les physiciens
 modernes, tel est l'objet du suivant article de M.Georges
-Les physiciens anciens — entendons jusqu'à ces trente 55200
+Les physiciens anciens — entendons jusqu'à ces trente
 dernières années — répondaient: oui, les correspondances fournies par les phénomènes naturels sont
 
 (1) « Nos équations expriment des rapports et, si ces équations
@@ -363,7 +363,7 @@ images substituées aux objets réels que la nature nous cachera
 éternellement. Les rapports véritables entre ces objets réels sont
 la seule réalité que nous puissions atteindre, et la seule condition,
 c'est qu'il y ait les mêmes rapports entre ces objets qu'entre les
-images que nous sommes forcés de mettre à leur place. Si ces +400
+images que nous sommes forcés de mettre à leur place. Si ces
 rapports nous sont connus, qu'importe si nous jugeons commode
 de remplacer une image par une autre. » (Science et Hypothèse,
 page
@@ -419,7 +419,7 @@ même temps qu'ils posent le miracle, de poser l'existence d'un être semblable 
 l'Etre infini,..….) au regard de qui le miracle cesse d'être
 miracle pour devenir chose logique. (2) On peut ajouter
 
-que ces savants, — en professant que, s'il est possible {008
+que ces savants, — en professant que, s'il est possible
 
 que l'homme réussisse un jour à établir partout des
 
@@ -633,7 +633,7 @@ qu'il soit utile de rechercher serait une connaissance
 "plus ou moins grossière de faits qui ne comporteraient
 aucune détermination précise; on devrait se déclarer
 satisfait quand on aurait une approximation suffisante
-pour les besoins de la pratique. Aïnsi la science, bien
+pour les besoins de la pratique. Ainsi la science, bien
 loin de connaître les lois générales du monde, se bornerait
 à de bonnes recettes un peu plus perfectionnées
 seulement que celles de l'ancien empirisme. Il nous faut
@@ -670,7 +670,7 @@ en apparence très éloignés... Dans les prémisses de
 
 ces théories, ce qu'il y a de vrai, c'est ce qui est commun
 
-à tous les auteurs; c'est l'affirmation de tel ou tel rapport entre certaines choses que les uns appellent d'un °508
+à tous les auteurs; c'est l'affirmation de tel ou tel rapport entre certaines choses que les uns appellent d'un
 
 nom et les autres d'un autre. » Si" l'on peut ainsi
 
@@ -696,13 +696,13 @@ même quelque chose de plus paradoxal encore: jadis
 (2) M. Poincaré pense que « l'apparence concrète [est exigée par]
 la faiblesse de notre esprit ». Si je comprends bien sa pensée, les
 
-mathématiques pourraient être conçues sans les images concrètes 1100
+mathématiques pourraient être conçues sans les images concrètes
 et, en cela, elles seraient supérieures à la physique. Je crois qu'il
 
 y aurait beaucoup de réserves à faire à ce sujet et je pense que; 11148
 les images sont exigées moins par la faiblesse de notre esprit que
 par l'insuffisance des mathématiques. Je suis persuadé que les
-mathématiques ne sauraient se développer si elles n'avaient pour 1110
+mathématiques ne sauraient se développer si elles n'avaient pour
 soutiens des systèmes d'images qui opèrent, d'une manière inconm
 . sciente, chez le géomètre et qui en font un artiste. 2 (rie
 
@@ -766,8 +766,7 @@ observe M. Poincaré, (3) seraient demeurés inaperçus si l'on s'était douté 
 qu'ils relient. C'est un malheur pour une science de
 prendre naissance trop tard, quand les moyens d'observation sont devenus trop parfaits. C'est ce qui arrive
 aujourd'hui à la physico-chimie; ses fondateurs sont
-gênés par la troisième et la quatrième décimales; heu-: »
-1 reusement ce sont des hommes d'une foi robuste. »
+gênés par la troisième et la quatrième décimales; heureusement ce sont des hommes d'une foi robuste. »
 Autant dire qu'ils sont obligés de tricher et de ne pas
 tenir complètement compte de l'expérience; le fait est
 subordonné à la commodité théorique.
@@ -936,13 +935,13 @@ savants regardèrent le principe de l''équivalence comme
 
 ; 4 Le principe de la thermodynamique auquel on donne
 
-114 le nom de second principe, est beaucoup plus ancien
+le nom de second principe, est beaucoup plus ancien
 
 que celui de Mayer et de Joule; il avait été énoncé sous
 
 une forme particulière en 1824 par Sadi Carnot (1) et
 
-développé en 1834 par Clapeyron; comment se faitil
+développé en 1834 par Clapeyron; comment se fait-il
 
 qu'on lui ait donné la deuxième place! Cela paraît
 d'autant plus singulier que ce principe est peut-être plus
@@ -951,7 +950,7 @@ important que l'autre pour la physique. C'est Clausius
 
 qui a fait adopter cet ordre et, s'il avait consulté son
 
-amour-propre, il auraït plutôt intérêt à prendre le
+amour-propre, il aurait plutôt intérêt à prendre le
 
 parti contraire, car il a beaucoup perfectionné la thèse
 de Carnot, à tel point que J. Bertrand a pu dire (2) que
@@ -1005,9 +1004,7 @@ l'esprit des mathématiciens est plus satisfait, mais les
 lois fondamentales semblent dépendre d'heureux hasards; la thermodynamique est arrivée au même but
 que la mécanique rationnelle; le lien qui la rattachait à
 la réalité devient obscur.
-(a) M. Poincaré estime que cela n'est point possible. (Thermody- 17241000
-
-namique, chapitre XVII) de:
+(a) M. Poincaré estime que cela n'est point possible. (Thermodynamique, chapitre XVII) de:
 6) Poincaré, la Science et l'hypothèse, page 155. R!:
 
 [p. 40] La mécanique rationnelle conserve encore beaucoup
@@ -1427,7 +1424,7 @@ naturel qu'on apportât un soin méticuleux à la construction des sphères armi
 observait le ciel; les fondeurs et ciseleurs grecs étaient
 assez adroits pour résoudre le problème pratique qui
 leur était proposé. C'est donc sur l'industrie d'art que se
-fonda tout d'abord la science. 4040
+fonda tout d'abord la science.
 
 [p. 56] Le constructeur moderne s'efforce de disposer les
 appareils de telle sorte qu'il puisse raisonner sur eux
@@ -1510,7 +1507,7 @@ l'hypothèse qui offre le plus d'homogénéité avec le mécanisme expérimental
 les aspirations de la science. (3)
 Le but de la séience expérimentale est donc de
 à (r) Je me permets de revenir à ce que j'ai dit déjà sur ce point
-dans la Revue de Métaphysique et de Morale, numéro de noyembre
+dans la Revue de Métaphysique et de Morale, numéro de novembre
 1903, page 720. Les anciens imaginaient dans le ciel des sphères
 portant des épicycles et ils n'admettaient pas qu'un astre pût venir
 choquer une sphère; Faye montre comment cette considération
@@ -1700,7 +1697,7 @@ pet A.
 à. L'LONS
 
 [p. 65] La mécanique rationnelle sait fort bien qu'elle ne
-saurait identifier ses résultats avec les faits; depuis 01008
+saurait identifier ses résultats avec les faits; depuis
 longtemps on a pris l'habitude de distinguer entre
 
 la théorie et la pratique. Il est regrettable que, pour
@@ -1912,7 +1909,7 @@ dans le temps avec une connexité entre leurs états successifs identique à cel
 31 mécanique' était possible; À
 4 2° Chaque groupe de phénomènes se produit comme,
 s'il dépendait d'un mécanisme à liaisons si complètes
-113 que le mouvement d'un point y détermine les mouvements de tous les autres points;
+que le mouvement d'un point y détermine les mouvements de tous les autres points;
 ï 3 Les divers groupes sont reliés entre eux d'une manière aussi nécessitante que le sont les diverses parties
 d'un même groupe, en sorte que le monde entier
 dépende du mouvement astronomique.

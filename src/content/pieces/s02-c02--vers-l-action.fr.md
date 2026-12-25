@@ -99,7 +99,7 @@ pesante atmosphère du logis, les boiseries sèches, les
 par où je me figurais leur donner l'illusion de la
 vie. Dehors, tout m'irrite par son air indifférent
 les prés roussis que cerne le froncement des haies,
-l'ondulation noble des plaines, les chénaies meurtries de taches brunes, et même cette chère avenue
+l'ondulation noble des plaines, les chênaies meurtries de taches brunes, et même cette chère avenue
 d'ormes qui longe le canal bi-centenaire.
 
 Mon doux Maurice, que faites-vous? A-t-il aménagé, là-bas, sa maison familiale, pour notre existence conçue laborieusement selon nos cœurs, notre
@@ -522,7 +522,7 @@ vous isoler. Ce ne fut là qu'un incident: y suspendrez-vous toute voire existen
 Ne vous imposez point de discipline qui endurcisse et stérilise. Craignez pour vous-même et pour
 autrui le fanatisme de la raison. Ne vous passionnez
 [p. 27] point pour des doctrines qui tueraient en vous le
-sentiment de la réalité vivante. Ne iyrannisez pas
+sentiment de la réalité vivante. Ne tyrannisez pas
 les naïfs, ne troublez pas les convaincus.
 
 Chère petite, j'ai soixante-trois ans : j'ai eu jadis
@@ -710,7 +710,7 @@ phrases, d'ailleurs, aucune émotion. Ses yeux luisent davantage quand il parle 
 
 Il part. Les deux vieux Suréda s'érigent en tribunal et, dardant sur moi des regards de batraciens,
 m'interrogent: Sentez-vous tout le louche de votre
-situation? Ne vous aigrissez-vous point dans la solitude? La religion et l'opinion publique ne sontelles point pour le mariage? Tout ça pour aboutir
+situation? Ne vous aigrissez-vous point dans la solitude? La religion et l'opinion publique ne sont-elles point pour le mariage? Tout ça pour aboutir
 à: Que pensez-vous de M. Valentin Latour? Son
 
 père vous trouve sortable et lui charmante.
@@ -1266,7 +1266,7 @@ ou causait parce que la musique, remuant une forêt
 d'images, dispose l'idée à la vie concrète. Elle donnait ces explications avec une gravité toute britannique.
 
 Être raisonnable, pour elle, cela consistait encore
-à sentir, agir et penser flegmatiquement. Aïnsi
+à sentir, agir et penser flegmatiquement. Ainsi
 l'aspect ou l'idée d'une misère ne semblait lui causer ni révolte, ni répulsion, ni dégoût. Elle voulait
 n'en souffrir que comme d'un syllogisme mal [p. 65] conclu, — d'une souffrance intellectuelle. Elle nommait
 ses nombreuses libéralités non point des aumônes,
@@ -1483,14 +1483,14 @@ lumière passaient et clairsemaient de taches vertes
 mots, je relevai la tête et vis que Delbove gesticulait violemment, les muscles raidis, les poings sans
 cesse projetés en avant, comme pour écarter d'invisibles agresseurs. Aurélia, tête basse, devait
 écouter sans dire mot: sa démarche s'était alentie,
-ses bras ballaïient, une étrange faiblesse brisait son
+ses bras ballaient, une étrange faiblesse brisait son
 allure.
 
 Ils marchèrent autour des chaumières. Un instant
 je ne les vis plus. Quand ils revinrent vers moi, les
 rôles étaient intervertis. Delbove, fort abattu,
 laissait traîner sa canne au bout des doigts, à peine
-serrés autour du pommeau; sa raideur s'était relàchée; ses vêtements, quoique de bonne coupe,
+serrés autour du pommeau; sa raideur s'était relâchée; ses vêtements, quoique de bonne coupe,
 tombaient flasques et piteux. Quant à Aurélia, très
 calme, économe de gestes, elle parlait. Elle devait
 parler lentement, avec douceur et fermeté, si j'ai
@@ -1518,7 +1518,7 @@ symphoniques de Schumann, inquiétant de passion
 mélancolique, d'héroïsme et de joie profonde les
 solives desséchées et les murailles dormantes de la
 maison. Je vis se maculer de signes étranges les
-marges de son Carlyle. Aïdée de grammaires
+marges de son Carlyle. Aidée de grammaires
 savantes et de lexiques spéciaux, elle déchiffra de
 vieux textes anglo-saxons. Le soir, elle nous entretenait de questions sociales: elle disait gravement,
 avec simplicité, telle un aède des temps primitifs,
@@ -1543,7 +1543,7 @@ passé
 Maurice Dubreuil étant mort à Nancy (Meurtheet-Moselle) dans une maison de santé, maître Napoléon Houlet, notaire à Saint-Sauge (Nièvre), avisa
 Aurélia que le défunt laissait un fils non reconnu,
 nommé Jacques, et âgé de onze ans. — C'était là,
-précisait maître Houlet, le fruit de ‘blämables et
+précisait maître Houlet, le fruit de ‘blâmables et
 bien parisiennes débauches. Une artiste lyrique, la
 demoiselle Claudine Berthier, tante de l'enfant, le
 gardait chez elle à Paris. La mère, autre artiste
@@ -1663,7 +1663,7 @@ l'impérieuse nécessité de dormir. Moi, assise à côté
 de lui, je lutinais des doigts ses cheveux de fille et
 
 [p. 80] lui montrais des images, les Illustrations de l'Arioste
-par Doré: tout un moyen-âge eflilé, aérien, baigné
+par Doré: tout un moyen-âge effilé, aérien, baigné
 d'argent lunaire, avec, et là, des ventripotences
 drôlatiques. Mais bientôt sa jolie tête vint choir sur
 ma poitrine, et je lui vis alors les paupières closes,
@@ -1697,7 +1697,7 @@ Alors, je compris ce sentiment de gêne qui venait
 de me serrer le cœur. L'idée que ce n'était pas là
 mon fils, et qu'une autre, dans un spasme de bête,
 m'avait préparé ces instants d'amour pieux, elle
-s'aiguisait et s'aflilait, glaciale. Ah! Je pouvais m'ingénier à ce rôle de mère fortuite; je pouvais prendre
+s'aiguisait et s'affilait, glaciale. Ah! Je pouvais m'ingénier à ce rôle de mère fortuite; je pouvais prendre
 ma joie de ce mignon dormeur; je pouvais organiser à mon aise notre vie, mélée d'entretiens graves
 et de rires éperdus. Toujours, je devais m'aheurter
 aux angles des faits persistants: chasteté froide,
@@ -1888,7 +1888,7 @@ larmes, son nez se pince, ses lèvres fines se resserrent. Doucement, l'ayant at
 consolé: Tu sens bien bon.
 [p. 91] Ces jours-ci, je ne l'ai guère quitté; et nous
 sommes de grands amis. Nous nous promenions au
-bois sur les feuilles jaunes et rouges, dans un demijour de rouille. Il bavardait et j'étais d'une gaîté
+bois sur les feuilles jaunes et rouges, dans un demi-jour de rouille. Il bavardait et j'étais d'une gaîté
 folle, Je me faisais extrêmement naïve pour parler
 son langage et insensiblement, je l''amenais à dire
 des choses sensées.
@@ -1896,7 +1896,7 @@ Ce matin encore, je lui expliquais des vers qu'il
 devait apprendre par cœur. C'est un petit poème de
 Hugo intitulé la Bible. Jacques répétait mes explications avec ferveur, dans un langage puéril, mais
 net, et qu'il égayait d'hypothèses merveilleuses.
-Parfois j'efileurais ses cheveux doux et fins du bout
+Parfois j'effleurais ses cheveux doux et fins du bout
 de mes doigts, et alors nous échangions un sourire.
 
 — Chère sœur, le petit garçon dit
@@ -2105,7 +2105,7 @@ lui manquait.
 
 Il y eut un silence gêné; puis il murmura: J'ai
 bien mal là. Je m'aperçus qu'il se tenait le front
-dans les mains. Une idée effroyable fulgura; tremblante j'allai vers lui. — Quelqués minutes après,
+dans les mains. Une idée effroyable fulgura; tremblante j'allai vers lui. — Quelques minutes après,
 nous sortions bras dessus bras dessous, lui content
 de ma familiarité reconquise, moi encore émue de
 cette alerte.
@@ -2388,7 +2388,7 @@ pas au-dessus de la loi. L'adoption de ce petit, qui
 d'ailleurs est un amour, ce n'est ni la conclusion
 d'un raisonnement ni le résultat d'une expérience.
 Vous avez fait ça parce que vous avez besoin d'aimer, et non pas n'importe qui, mais Lui, le disparu,
-et tout ce qui se rattache à Lui. Et peut-être n'avezvous jamais agi, sur moi, sur d'autres, sur cet
+et tout ce qui se rattache à Lui. Et peut-être n'avez-vous jamais agi, sur moi, sur d'autres, sur cet
 ‘enfant, sur vous-même, que selon vos regrets violents et selon vos rêves stérilisés.
 
 C'est avec faiblesse, d'une voix ténue et lente, la

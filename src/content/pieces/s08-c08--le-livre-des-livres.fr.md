@@ -168,7 +168,7 @@ D'une miniature à fleurs de bréviaire.
 68 — Comme le diaphane et mystique reflet
 Demeuré dans les yeux des vierges à jamais
 LE La patine des mains et la rouille des âges;
-Pour que vos doigts légers qui le frôlent à peine [248
+Pour que vos doigts légers qui le frôlent à peine
 D'une caresse émue et lente d'amoureux,
 Se fassent très câlins, très doux et très pieux
 Au souvenir vivant des caresses anciennes.;
@@ -237,7 +237,7 @@ Dans le demi-jour vert des vitrines dormeuses,
 L'exemplaire royal des œuvres de Pétrarque.
 Le long filet doré qui serpente et se noue,
 Éraflé sur les plats et bruni par le temps, 1108
-Semble l'äpre fil d'ombre aux quenouilles flottant
+Semble l'âpre fil d'ombre aux quenouilles flottant
 Que sur l'estampe antique et le long de sa joue
 Dévide à son fuseau l'inexorable Parque.
 
@@ -246,7 +246,7 @@ Et de fauves reflets nuancent le vélin
 41 ui, fané dans son rêve et pâle en son destin
 Imite la douceur pieuse d'une châsse: “pe
 Que ferment les volets d'un diptyque d'ivoire.
-7101 Le silence lui pèse et les siècles l'écaillent,
+Le silence lui pèse et les siècles l'écaillent,
 ‘SR Et l'ombre se dessine à ses plats endormis Es
 Et ma main, au toucher de sa peau, a frémi, À:
 Comme sous un baiser une femme tressaille,
@@ -322,7 +322,7 @@ Du rythme aérien de sa ligne élancée
 
 Que les balbutiements confus de phrases mortes
 
-Que la poussière efface et que blèmit le temps,
+Que la poussière efface et que blêmit le temps,
 
 Sur les riches vélins d'écriture amassée.
 
@@ -591,7 +591,7 @@ La tranche est rouge brique ainsi qu'aux vieux volumes;
 Le titre, aquarellé sur esquisse à la plume,
 
 Représente une source avec des jones au bord
-Et des myosotis sur fond d'herbe verdätre
+Et des myosotis sur fond d'herbe verdâtre
 Qu'ombrage un bouleau blanc et gris comme du plâtre.
 11 s'exhale un parfum fade et vieillot de foin;
 
@@ -638,14 +638,14 @@ Le rosaire argenté des étoiles anciennes. ne «
 [p. 52] Que de fois dans le vide et l'ennui des journées,
 À plat ventre étendu, les coudes au parquet,
 Devant la Bible immense appuyée à la table
-pics Comme une chàsse ouverte aux deux portes ornées,
+pics Comme une châsse ouverte aux deux portes ornées,
 J'ai cru revivre un peu la candeur idéale,
 Que l'homme à son premier réveil d'enfant goûtait,
 Sous le souffle attiédi de la page tournée.;
 Je les revois encore en leur suite rêveuse
 Ces vieux dessins naïfs et mal coloriés
-4108 Depuis le jardin blond du Paradis terrestre
-Plein d'arbres et de fleurs et de bêtes fläneuses
+Depuis le jardin blond du Paradis terrestre
+Plein d'arbres et de fleurs et de bêtes flâneuses
 Avec Adam et Eve errants en dieux sylvestres,
 Jusqu'à l'Ascension du Christ magnifié
 Dans un ciel violet de pourpre glorieuse.
@@ -788,7 +788,7 @@ Le Comme les vierges d'or des anciens bréviaires,
 Le cortège chantant de mes illusions.
 Vous êtes des amis de toutes les minutes, “4
 No: Les plus vivants, les plus discrets, les plus intimes,
-HAUT Mélés sur mes rayons à la foule anonyme
+HAUT Mêlés sur mes rayons à la foule anonyme
 Des livres empruntés, roman, théâtre ou vers,
 « 21. Étrangers qu'un cachet d'encre grasse rebute
 A tout dessin hors texte et dans la marge en clair.
@@ -884,7 +884,7 @@ Les lieux vers lesquels tu fais voiles,
 Sont des pays riants de fable et de mensonges
 Qu'illuminent d'autres étoiles.
 On part à l'improviste, on va de ciel en ciel
-Au souffle aérieñ des mots
+Au souffle aérien des mots
 Vers d'autres orients, où l'on croit éternel
 Le chant de source des échos.
 O Livre, nef de fleurs dans la brise des roses. Mais bleus et voiles en guirlande

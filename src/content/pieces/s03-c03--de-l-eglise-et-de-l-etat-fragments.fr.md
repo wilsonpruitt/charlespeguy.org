@@ -137,7 +137,7 @@ auront seulement l'administration de certains biens,
 affectés aux usages en vue desquels l'État les autorise à fonctionner. Mais si elles viennent à être dissoutes, les donateurs pourront revendiquer les
 biens, sans qu'on puisse leur opposer la prescrip_ tion; et ce qui n'aura pas été vendu deviendra bien
 sans maître. (2) Je crois que cette doctrine est celle
-1070 qui correspond le plus exactement à la vraie nature
+qui correspond le plus exactement à la vraie nature
 des choses. L'Église est impuissante à posséder.
 En politique comme en économie, on a fini par
 admettre que la sagesse est dispersée dans la masse,
@@ -234,9 +234,9 @@ sur des principes généraux, la qualité des plaideurs
 n'entrant pas en ligne de compte, le citoyen peut se
 défendre contre l'autorité en invoquant le droit.
 Les formalités du droit civil ont acquis une telle
-110 importance que pour assurer des garanties aux
+importance que pour assurer des garanties aux
 accusés, on n'a pas trouvé de meilleur moyen que
-711 de copier, en matière criminelle, la procédure
+de copier, en matière criminelle, la procédure
 civile.
 Contre ce procédé, les criminologistes contemporains ont élevé beaucoup d'objections: il leur est
 facile, évidemment, de montrer que le procès civil
@@ -260,7 +260,7 @@ décisif dans le sens des garanties juridiques en
 accordant à l'accusé le droit d'avoir un défenseur
 pendant l'information. Sous l'Ancien Régime il n'en
 avait à aucun moment du procès; il devait se en,
-- défendre lui-même et, par un comble de logique, il +104
+- défendre lui-même et, par un comble de logique, il
 ne pouvait être admis à faire la preuve que sur les
 faits justificatif s choisis par le juge: la conscience
 du magistrat était souveraine. (1) Un dernier reste
@@ -275,7 +275,7 @@ légale) il n'était pas admis qu'il y eût une preuve contraire à
 tenter.
 
 [p. 10] rateurs » (article 6); comme dans beaucoup de
-238 mesures prises par le gouvernement révolutionnaire on retrouve ici l'influence de l'esprit d'Ancien
+mesures prises par le gouvernement révolutionnaire on retrouve ici l'influence de l'esprit d'Ancien
 Régime si puissant chez Robespierre.
 L'Église —comme les modernes criminologistes —
 ne comprend pas que l'accusé puisse prétendre se
@@ -505,7 +505,7 @@ recherches d'érudition et de politique. On sait que
 Rossi (1) fut longtemps accusé par les théologiens
 d'accumuler des hérésies dans ses publications sur
 l'archéologie chrétienne; ces attaques ne l'ont pas
-100 empêché de faire une œuvre utile et considérable,
+empêché de faire une œuvre utile et considérable,
 qui ne comporte, en définitive, aucune conclusion
 théologique.
 (1) J'emprunte ce renseignement à une notice de l'abbé Duchesne,
@@ -590,7 +590,7 @@ Quand l'État républicain résolut d'établir l'éduca-
 
 Galilée, page 171. (2) Taine. Op. cit., page 151. [p. 22] tion populaire laïque, il n'était pas sous l'impression
 de mobiles métaphysiques: le but à atteindre était
-118 très prochain et tout matériel. Les hommes qui
+très prochain et tout matériel. Les hommes qui
 venaient de conquérir le pouvoir étaient persuadés
 qu'il était nécessaire, pour assurer la durée de la
 République, d'habituer les nouvelles générations à
@@ -608,7 +608,7 @@ servant des acquisitions les plus anciennes de
 notre mémoire. Les hommes qui ont reçu l'enseignement primaire dans les écoles publiques créées
 depuis la guerre ne peuvent parler d'histoire et de
 politique sans utiliser le vocabulaire extrêmement
-2°106 restreint qu'on leur a appris à manier, et ce vocabulaire est républicain et nationaliste. Ils sont
+restreint qu'on leur a appris à manier, et ce vocabulaire est républicain et nationaliste. Ils sont
 (1) M. Buisson a pu s'en apercevoir quand les patriotes l'ont honni à
 cause de son rôle dans l'affaire Dreyfus.
 (2) Sur la grande importance de la langue, lire le chapitre
@@ -700,7 +700,7 @@ monde laisse opérer à sa guise, sans se préoccuper
 de leurs procédés de recherche. Lorsque furent
 définis les dogmes de l'Immaculée-Conception et de
 l'Infaillibilité papale, quelques personnes se demandèrent si ces nouveautés n'allaient pas amener des
-+150 scissions dans l'Église: les faits ont montré que
+scissions dans l'Église: les faits ont montré que
 peu de gens s'occupèrent de se former une opinion
 sur ces dogmes, qui furent acceptés sans diflicultés.
 LA Le catholicisme donna ainsi la preuve qu'en
@@ -742,13 +742,13 @@ les rites que des incantations de sorciers qu'il paie.
 1460 [p. 28] Aujourd'hui le paysan abandonne le chemin de
 l'église, non point qu'il ait été converti à des idées
 nouvelles par des libres-penseurs urbains, mais
-744 parce qu'il n'a plus peur de son curé autant qu'autrefois. M. Gebhardt dit à propos de l'Italie
+parce qu'il n'a plus peur de son curé autant qu'autrefois. M. Gebhardt dit à propos de l'Italie
 “9 moderne: (1) « Depuis qu'un régime libéral a
 dispensé les Italiens d'un faux semblant de religiosité politique, le trait caractéristique du catholicisme, c'est l'indifférence. Elle n'empêche point
 une pratique languissante, distraite, pour ainsi dire
 morcelée ou fortuite du culte ou de la discipline
 sacramentelle. Cette piété n'est point l'effet d'une
-104 religion sérieuse; elle n'a sur la vie morale de
+religion sérieuse; elle n'a sur la vie morale de
 l'individu aucune répercussion bienfaisante. »
 00 pourrait en dire tout autant d'une grande partie de
 la France: la libération politique fait perdre à
@@ -796,11 +796,11 @@ pour acquérir la claire conscience de ses principes,
 plus aussi elle a compris que son essence était
 l'obéissance au pontife romain. Il n'y a aucune
 raison pour que cette constitution, si sévèrement
-1008 monarchique, (1) se modifie dans l'avenir, comme
+monarchique, (1) se modifie dans l'avenir, comme
 l'ont rêvé quelques personnes il y a un demi-siècle
 “UMA le parlementarisme ne viendra pas s'implanter dans
 l'Eglise par voie d'imitation; il n'aurait ici aucune
-144 raison d'être, puisqu'il est fondé sur une conception
+raison d'être, puisqu'il est fondé sur une conception
 
 de la recherche du mieux par une voie tout opposée
 aux voies catholiques.
@@ -845,7 +845,7 @@ périra pas; la faculté mystique est chose très réelle
 ne diminue pas d'intensité au travers des âges; elle
 reste aussi puissante aujourd'hui qu'elle a toujours
 été; elle n'est pas affaiblie par le développement
-scientifique. Je crois, avec Taïne, (1) qu'au premier
+scientifique. Je crois, avec Taine, (1) qu'au premier
 siècle de notre ère, cette faculté mystique, dirigée
 par des causes intellectuelles complexes, a fait une
 création tout à fait originale; elle a découvert ce
@@ -1132,7 +1132,7 @@ elle ne considère l'amélioration relative qui peut
 en résulter; elle la juge d'après sa conformité au
 but final; elle se demande si cette mesure constitue un acheminement vers l'état de raison qu'elle prétend réaliser dans l'avenir. Il y a une grande analogie
 
-entre son attitude et celle de certains socialdémo- crates allemands, le mouvement et le but final remplaçant l'hypothèse et la thèse des catholiques. (1)
+entre son attitude et celle de certains social-démo- crates allemands, le mouvement et le but final remplaçant l'hypothèse et la thèse des catholiques. (1)
 
 (1) On pourrait poursuivre le rapprochement très loin; de même que les orateurs, les hymnologues et les liturgistes catholiques
 s'efforcent d'introduire dans leurs écrits le plus de mots et de morceaux de phrase extraits des Écritures, de même certains marxistes
@@ -1213,7 +1213,7 @@ l'espoir de gêner le gouvernement; aujourd'hui il À
 
 [p. 47] maintient cette tactique, par nécessité, bien qu'elle
 ne gêne pas du tout la marche des affaires de
-l'État. Les catholiques prennent part aux élections 4408
+l'État. Les catholiques prennent part aux élections
 administratives, ont des représentants dans les
 assemblées communales et provinciales; mais un.
 parti catholique à la Chambre pourrait compromettre gravement la papauté. Il semble, d'ailleurs,
@@ -1311,7 +1311,7 @@ droits du peuple foulés aux pieds par la bourgeoisie
 orléaniste; en 1848, ils se signalent parmi les plus
 
 ardents républicains et prononcent des sermons au
-pied des arbres de la liberté; mais l'expédition de +210
+pied des arbres de la liberté; mais l'expédition de
 Rome vient bientôt les brouiller avec les démocrates; cette affaire fut, de leur part, la plus grande
 imprudence qu'ils aient commise en un demi-siècle,
 Quand arrive le coup d'État, la « bohème »
@@ -1739,7 +1739,7 @@ dans la lettre sur le programme de Gotha.
 Les socialistes votent, en quelque sorte d'instinct,
 toutes les mesures anticléricales que propose le
 ; Marx. À propos d'unité, Lettre sur le programme de Gotha,
-traduction française, pages 39-41. (2) Bernstein. Socialisme théorique et socialdémocratie pratique,
+traduction française, pages 39-41. (2) Bernstein. Socialisme théorique et social-démocratie pratique,
 1% Dans l'adresse de l'Internationale, traduite sous le titre:
 Commune de Paris, pages 36-43.
 

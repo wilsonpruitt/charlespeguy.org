@@ -270,7 +270,7 @@ des hommes comme nos maîtres M. Andler et M. Lanson soient d'aussi fermes répu
 ne connaissent point, ils ne peuvent pas soupçonner
 toute l'étendue de leur pouvoir. Et si même ils en avaient
 connaissance, heureusement que nous avons la certitude
-qu'ils n'en abuseraïent point. On ne sait pas ce que
+qu'ils n'en abuseraient point. On ne sait pas ce que
 seraient capables de faire pour eux des jeunes gens
 entièrement désintéressés. On ne soupçonne pas, nos
 maîtres ne suspectent point eux-mêmes quelles troupes
@@ -321,7 +321,7 @@ atteint, qui entame justement les âmes élevées, d'ailleurs
 inattaquables, ne serait pas devenue, elle aussi, dans
 le monde moderne, une tentation de domination temporelle, d'autant plus pernicieuse qu'elle est plus insidieuse,
 d'autant plus redoutable qu'elle ëst plus insinuante et
-qu'elle se glisse à des âmes plus précieuses ayant ellemême revêtu les aspects presque d'une vertu, presque
+qu'elle se glisse à des âmes plus précieuses ayant elle-même revêtu les aspects presque d'une vertu, presque
 d'un devoir, presque d'une obligation métaphysique et
 morale.
 De bons esprits s'aperçoivent aisément, de naissance,
@@ -508,7 +508,7 @@ et à des fins de mois, — et où trouver de l'argent pour
 ces traites? — un homme qui n'a point eu à établir un
 budget et qui n'a point incessamment à recommencer,
 un homme qui n'a point entièrement un budget de droit
-commun, un budget privé, un budget particulier, entièrement nourri de recettes privées, commerciales, ellesmêmes de droit commun, sinon entièrement dépensé en
+commun, un budget privé, un budget particulier, entièrement nourri de recettes privées, commerciales, elles-mêmes de droit commun, sinon entièrement dépensé en
 dépenses privées, il faut avoir été serré au larynx et
 avoir eu la colique dans le ventre par cette anxiété
 atroce des échéances, il faut avoir été roulé soi-même et
@@ -524,7 +524,7 @@ En ce sens, nous l'avons dit, nous y reviendrons, il
 faut le dire, et je suis assuré que Berth et que M. Sorel
 m'entendront bien, il y a une parenté profonde entre le
 patron et l'ouvrier. Les relations de fait, les relations
-de réalité des ouvriers et des patrons, ou, si l'on veut 1110
+de réalité des ouvriers et des patrons, ou, si l'on veut
 parler un langage un peu conceptuel, de l'ouvrier et du ) (1
 patron, entre l'ouvrier et le patron, sont beaucoup plus ( à
 mélées, emmélées, compliquées, impliquées que ne les
@@ -830,7 +830,7 @@ comme un cas désintéressé, mais très réel, et très réel lement réalisabl
 se propose de devenir successivement conseiller municipal d'une petite commune, conseiller général, sénateur, ministre afin de rendre dans ces successives situations temporelles et par ces moyens temporels autant de
 services qu'il en pourra rendre au public; il peut ainsi
 lui rendre, il peut rendre ainsi beaucoup de services
-141 publics, temporels, et même, sans aucune gêne, sans À
+publics, temporels, et même, sans aucune gêne, sans À
 ‘Fa aucun inconvénient, spirituels, ou du moins intellectuels.
 Non seulement cela est légitime; mais cela peut faire
 un bon emploi de vie, un très bon plan, un très bon
@@ -890,7 +890,7 @@ hommes enfin comme les honorables MM. Aulard et
 Charles Cinq Langlois, pour ne citer que ces deux historiens, pour ne citer que des historiens. Car les sociologues, il faudrait tous les citer.
 C'est la qu'est le danger, la tyrannie insupportable;
 c'est là qu'est le danger, l'inendurable audace de la
-5 tyrannie; la menace qüe nul ne supportera; c'est là,
+5 tyrannie; la menace que nul ne supportera; c'est là,
 
 [p. 39] c'est alors que se produit cette espèce de contamination, cette sorte d'intoxication, cette quelque simonie
 dont nous parlions tout au commencement de cette #4)
@@ -918,7 +918,7 @@ temps modernes. On oublie trop que le monde moderne,
 sous une autre face est le monde bourgeois, le monde
 capitaliste. C'est même un spectacle amusant que de
 voir comment nos socialistes antichrétiens, particulièrement anticatholiques, insoucieux de la contradiction,
-……. cncensent le même monde sous le nom de moderne et le
+……. encensent le même monde sous le nom de moderne et le
 
 … flétrissent, le même, sous le nom de bourgeois et de
 
@@ -966,7 +966,7 @@ riche de puissances. Puissances d'armes et surtout puissances de race; puissance
 gantelet, puissance de la dague, puissance de la tradition, elle-même demi-intellectuelle ou spirituelle, puissance de tant de rythmes qui battaient tant de cœurs,:
 Ne: puissances de tant de vies qui battaient leur mesure,
 puissances de tant de corps qui n'étaient point asservis, Et
-De puissances de la hiérarchie, elles-mêmes demi-intellectuelles ou demi-spirituelles, puissances de la cité, puissances de la commune, puissances civiques, puissances 121008
+De puissances de la hiérarchie, elles-mêmes demi-intellectuelles ou demi-spirituelles, puissances de la cité, puissances de la commune, puissances civiques, puissances
 de la communauté, demi temporelles et demi d'esprit,
 puissance nautique (Athènes) ou puissance de chevalerie, et sur tout puissances de la race, alors les plus fortes
 de toutes, et les plus belles, puissances réellement
@@ -1005,7 +1005,7 @@ force et d'esprit s'y combinaient et s'y balançaient pour
 que les puissances d'esprit n'y fussent point infailliblement soumises, qui pour elles est autant dire mortes,
 pour que chaque puissance d'esprit en particulier y fût
 en définitive ou y devint libre et survivante, Autant
-qu'elle voulait. C'est-à-dire autant qu'elle avait -en [p. 43] ellemême de force, et ainsi de raison d'être et de justification. De quelques déséquilibres, de quelques troubles Re:
+qu'elle voulait. C'est-à-dire autant qu'elle avait -en elle-même [p. 43] de force, et ainsi de raison d'être et de justification. De quelques déséquilibres, de quelques troubles Re:
 3 et de quelques désordres que ces équilibres, ensuite,
 fussent coupés successivement, comme ces déséquilibres avaient, au fond, exactement le même principe
 et le même habitus et la même attitude que leurs
@@ -1108,7 +1108,7 @@ comme un pied de violettes de chien, dans quelque
 joint de quelque pierre de quelque mur, et, parties de
 
 là, prospérer et fleurir. Elles le pouvaient d'autant plus
-440 qu'en outre, et en deuxième degré d'accroissement,
+qu'en outre, et en deuxième degré d'accroissement,
 
 dans tout ce monde inépuisablement vigoureux elles ne.
 FER étaient elles-mêmes d'une vigueur que tous les âges de
@@ -1154,12 +1154,12 @@ apparence de raison, le jugement de quelque honnête
 homme, s'il en était surnagé un seul, ou de quelque
 
 [p. 48] homme intelligent, si un seul par hasard avait survécu
-1108 aux assassinats des anciens carnages, cet agglomérat
+aux assassinats des anciens carnages, cet agglomérat
 congloméré, ou ce conglomérat aggloméré a imaginé
 d'inventer un certain ancien régime qui fût, pour lui, de
 tout repos. On sait comme il a procédé. Il fallait faire
 un certain ancien régime, qui naturellement ne fût pas
-0108 le vrai, c'était la première condition, un ancien régime
+le vrai, c'était la première condition, un ancien régime
 inoffensif, j'entends pour les temps modernes par comparaison, un régime ancien qui fût sans nocuité. On
 sait assez comment le parti a procédé. Taine était là,
 pour un coup. Pour constituer cet ancien régime non
@@ -1232,7 +1232,7 @@ système. Un système aurait l'air d'aller, de marcher
 (13 tout nu dans le monde s'il n'avait point passé son petit
 ‘#0 vêtement scientifique. On l'enfermerait certainement
 comme fou. Et on le doucherait. Il fallait trouver à
-cette opération un vêtement scientifique. Taïne était là.
+cette opération un vêtement scientifique. Taine était là.
 Taine ancien régime. Taine devint ainsi le fournisseur,
 __attitré, mais Le fournisseur de confections, toutes faites,
 toujours un peu raides, et qui font des plis, justement
@@ -1254,7 +1254,7 @@ d'exporter beaucoup à l'étranger, ce que l'autre ne fait
 à beaucoup près pas autant, il rattrape par et sur l'universelle régularité de ce commerce gouvernemental off-:
 ciel ce qu'il perd, ce qui lui manque, ce qu'il manque à
 gagner, ce qu'il a de moins par l'insuffisance comparée
-de son commerce parisien.) Nous dirons donc le peutêtre un peu moins grand Boucicaut de cet assurément
+de son commerce parisien.) Nous dirons donc le peut-être un peu moins grand Boucicaut de cet assurément
 au moins aussi grand Bon Marché, de ce très grand
 Bon Marché qu'est devenu le grand marché intellectuel:
 du monde moderne et c'est toute la science moderne
@@ -1280,7 +1280,7 @@ de nous accompagner: ils ne cesseront point de nous
 0 serons point de leur être fidèles aussi, et à leur bon
 accompagnement. Jusqu'à l'achèvement, au couronnement de ces études, si nous parvenons jamais à cet
 achèvement. Seulement, quand on eut fini d'expliquer
-aux petits garçons ce qu'il y avait dans Taïne ancien
+aux petits garçons ce qu'il y avait dans Taine ancien
 régime, on se garda bien de leur expliquer ce qu'il y
 avait dans Taine Révolution et Empire et République
 et tout le tremblement. Tout le nouveau régime. Les
@@ -1394,14 +1394,14 @@ terme, dans tout le sens et la force du mot technique.
 Moderne est la pierre cherchée, Tu es Petrus, Tu es
 Pierre, comme nous l'écrivait récemment notre collaborateur de Pulligny, conformément à Matthieu, XVI,
 Exe 18, 19. Moderne est la pierre cherchée, et comme il est
-1200 aussi un bloc, il est ainsi un bloc de pierre, la pierre
+aussi un bloc, il est ainsi un bloc de pierre, la pierre
 qu'il fallait pour une inscription monumentairé, le titre;
 lapidaire. Au lieu que contemporaine. Moderne est en
 pierre. Contemporaine est en dentelle. Et quand même
 ce serait, ou ce voudrait être une dentelle de pierre, une
 ( dentelle de pierre est encore plus éloignée de la pierre,
 plus étrangère à la pierre, si possible, qu'une simple dentelle, que la dentelle ordinaire de fil et de lin. Moderne
-110 est dur. Contemporaine est presque élégant. Contemporaine est la borne qui se déplacerait avec le terrain, « avec le champ de la course ou avec le champ fixe de labourage ou de toute culture ou jachère ou inculture.
+est dur. Contemporaine est presque élégant. Contemporaine est la borne qui se déplacerait avec le terrain, « avec le champ de la course ou avec le champ fixe de labourage ou de toute culture ou jachère ou inculture.
 Contemporaine est un terme qui bougerait, qui ne serait donc point un dieu Terme. Moderne est un peu!
 ; 3 âcre au goût, un peu âpre, amer. Un peu vert, un peu
 sur. Contemporaine a je ne sais quoi d'un peu sucré. Il
@@ -1498,7 +1498,7 @@ Comment ces pauvres petits garçons s'apercevraient-ils
 traditionnellement les fonds de leurs culottes sur les
 bancs de nos écoles, combien peut-il y en avoir qui
 208 s'apercevront un jour que de bons maîtres leur ont fait
-d'excellents contes. Il faudrait pour cela ou qu'euxmêmes un jour fissent des lectures. Mais Dieu merci il
+d'excellents contes. Il faudrait pour cela ou qu'eux-mêmes un jour fissent des lectures. Mais Dieu merci il
 
 n'y a pas un Français sur un million, qui de lui-même
 et sans aucun enseignement puisse avoir l'idée de recourir à un texte. Ou qu'ils devinssent traditionnellement,
@@ -1508,7 +1508,7 @@ suivant la filière, des élèves de nos enseignements
 secondaires ou de nos enseignements supérieurs. De
 l'un et de l'autre, ou de l'un ou de l'autre. Heureusement, — heureusement pour la tranquillité du gouvernement du parti intellectuel, — ce n'est pas pour les
 timides tentatives de cultures de l'enseignement secondaire, c'est encore moins pour les dangereuses quoique
-108 timides tentatives de libertés de l'enseignement supérieur que nos plus de cent mille instituteurs dévoués et
+timides tentatives de libertés de l'enseignement supérieur que nos plus de cent mille instituteurs dévoués et
 autres maîtres primaires apprennent à plus de cinq ou
 
 six millions de leurs bons élèves à lire, à écrire et à
@@ -1572,7 +1572,7 @@ même elles ne l'eussent pas voulu, naturellement, quand
 même elles n'en eussent pas eu l'essence, la vie, le génie
 intérieur, la nature, qu'elles avaient. Elles y étaient
 contraintes. Autrement elles étaient peu à peu, elles
-“110 étaient enfin finalement éliminées, comme une substance
+étaient enfin finalement éliminées, comme une substance
 morte d'un corps vivant, de tout corps vivant, comme
 une esquille ou un croûton de cicatrice. Dans un organisme bien vivant, c'est-à-dire bien organisé, bien organisme, une tare morte, un résidu mort ne reste point,
 tranquille. Dans un organisme total, général, bien
@@ -1586,7 +1586,7 @@ beaucoup d'autres, mais c'est beaucoup pour cette raiD). son que l'enseignement 
 encore plus l'enseignement supérieur sont devenus à ce
 point suspects à la démocratie, et qu'on les a tant maltraités, et que l'on a fait tout ce que l'on a pu pour les.
 M. démolir, sans toujours en avoir l'air. Il y a tant de
-moyens, doucereux ou aïgres, sournois ou violents, de
+moyens, doucereux ou aigres, sournois ou violents, de
 démolir un enseignement qui à cessé de plaire, un
 enseignement d'État, quand on est l'État. Il y a le remana: nierent incessant des programmes, savamment conduit,
 
@@ -1697,7 +1697,7 @@ créatures qu'un gouvernement politique parlementaire,
 
 aussi, dans les postes moins importants les véritables
 
-100 et les purs universitaires, dans les postes dits sacrifiés,
+et les purs universitaires, dans les postes dits sacrifiés,
 
 dans les postes disgraciés. J'irai jusqu'à dire que c'est.
 
@@ -1862,7 +1862,7 @@ fête de Jeanne d'Arc. Et quand l'honorable M. Fallières
 fut en vue et prêt d'entrer, un des huissiers criant au
 chef de musique, dans le tumulte général, dans le brouhaha tumultueux des femmes de défense républicaine,
 dans les sornettes qui sonnaient, dans les balivernes
-qui bavaïent, dans ce brouhaha de place publique
+qui bavaient, dans ce brouhaha de place publique
 transportée à l'intérieur d'un temple, dans ces potins,
 dans ces murmures, dans ces vanités, dans ces fatuités, Fr.
 … dans ces curiosités malsaines un huissier mal élevé, un
@@ -1916,7 +1916,7 @@ supplémentaire, mais, tout le monde le sent bien, pour
 en faire le cœur même et la substance de la cérémonie.
 Pour être tout ce qui compte dans la cérémonie.
 È après (ou avant), le lendemain (ou la veille), on rencontre des gens qui vous disent: J'ai été (ou j'irai) à tel Re.
-À, enterrement (ou à tel mariage); on y a fait (ou on y fera) 4210
+À, enterrement (ou à tel mariage); on y a fait (ou on y fera)
 de la bien belle musique. Je ne sais pas comment cela
 se fait, je n'ai peut-être pas l'âme assez moderne, mais
 je suis choqué par de tels propos. Il me semble qu'au-!
@@ -1963,7 +1963,7 @@ faible, naturellement, il faudrait commencer par établir
 
 un bilan sérieux. Et dans ce bilan ce ne seraient pas
 
-seulement les quantités qui seraient difliciles à calculer.
+seulement les quantités qui seraient difficiles à calculer.
 
 Ce ne seraient pas même seulement les qualités, natures, espèces et valeurs des marchandises qui seraient
 difficiles. A déterminer. Il faudrait d'abord bien faire
@@ -1979,11 +1979,11 @@ signe. Je prends cette expression dans le sens le plus
 par erreur au lieu du signe ni le signe — par erreur
 au lieu du signe. Le monde moderne essaie plus ou
 moins inconsciemment de donner le change, (c'est-à-dire,:
-très précisément, de faire tromper de signe) — et peutêtre est-il en cela plus ou moins confusément sincère,
+très précisément, de faire tromper de signe) — et peut-être est-il en cela plus ou moins confusément sincère,
 — sur le tien et le mien, sur ce qui est de lui et sur ce;
 qui n'est pas de lui. Sur ce qui donc est du plus, et sur
 ce qui est du moins. Ou du zéro, dans les inventaires. En,
-réalité, avec un aplomb imperturbable, et qui est peutêtre sa seule invention et tout ce qu'il y a de lui dans
+réalité, avec un aplomb imperturbable, et qui est peut-être sa seule invention et tout ce qu'il y a de lui dans
 l'ensemble du mouvement, il vit presque entièrement sur
 les humanités passées, qu'il méprise, et feint d'ignorer,
 dontil'ignore très réellement les réalités essentielles, dont
@@ -2064,7 +2064,7 @@ qui est du zéro, ce qui est du pour et du contre, du plus
 et du moins, de l'allant et du venant, du descendant et
 
 [p. 78] du remontant, du sens et du contre-sens. Bien faire
-3444 attention que les mêmes mots recouvrent, peuvent re- de
+attention que les mêmes mots recouvrent, peuvent re- de
 4 couvrir des réalités différentes, même contraires, que
 réciproquement des noms, des mots différents, même
 contraires, recouvrent, peuvent recouvrir les mêmes
@@ -2077,7 +2077,7 @@ l'on démolit au besoin, le même, sous le nom de parlementaire.
 à Il est heureux pour le monde moderne, qui d'ailleurs
 s'en sert très libéralement, avec une aisance non
 affectée, il est heureux pour lui, et pour nous qui le
-570 regardons s'en servir, que d'autres mondes ses pères
+regardons s'en servir, que d'autres mondes ses pères
 soient venus au monde avant lui, et que ces foutues
 bêtes de mondes, qui d'ailleurs n'existaient point,
 140 n'existent point et n'ont jamais existé, qui n'existeront
@@ -2108,7 +2108,7 @@ monument des monuments, monument capital de tant
 de monuments élémentaires, ville monument, capitale
 monument, ce peuple de maisons, de rues et de monuments, ce peuple de pignons et de toits, qui tous encore
 
-ne sont point modernes, et ainsi ne sont point tous 1108
+ne sont point modernes, et ainsi ne sont point tous
 laids, la ville aux trois collines, équidistantes, équilatérales, équitables, et à ce cercle de collines, à ce cirque,
 plus ou moins extérieures aujourd'hui, circonféren-
 è tielles, qui toutes seront graduellement mangées, et
@@ -2161,7 +2161,7 @@ toujours, la ville quand même qui a le plus souffert, qui
 a le plus travaillé, qui a le plus prié pour un salut qui
 dépasse infiniment le salut temporel; cette première
 
-[p. 81] ville du monde; capitale du royaume; ville unique du 2114
+[p. 81] ville du monde; capitale du royaume; ville unique du
 monde; la plus intellectuelle, hélas, pour les intellectuels; et au contraire la plus voluptueuse pour les
 voluptueux, la plus charnelle pour les charnels; et aussi
 
@@ -2288,7 +2288,7 @@ grande) Hollande pour les philosophes. Ville quand on
 veut de la plus grande solitude. De la plus sincère, de
 la plus authentique, de la plus fructueuse. Ville du plus
 de faux et du plus de vrai, du plus de snob et du plus
-534 de sincère, du plus de cabotinage et du plus d'art, de
+de sincère, du plus de cabotinage et du plus d'art, de
 philosophie, de sciences, de lettres. Sincères. Vraies.
 Ville du plus de culture..
 Ville odieuse du plus de pépiaillerie, et ville respectable, ville respectueuse, ville quand on veut du plus;
@@ -2395,10 +2395,10 @@ peu pompes, même funèbres, un peu corbillard, avec
 ces touffeteaux d'ornements en zinc ou en bronze qui
 
 veulent se faire passer pour de la plume ou de l'or monumentale, un peu ornemental, un peu surchargé, un
-peu ornement luimême, un peu ornementaire, un peu
+peu ornement lui-même, un peu ornementaire, un peu
 réception de rois et d'empereurs, par conséquent
 
-500 [p. 88] un peu trop pont de défense et d'alliance républicaines,
+[p. 88] un peu trop pont de défense et d'alliance républicaines,
 à qui pourtant il faut rendre cette justice que vu d'en
 
 bas, d'en dessous, il fait une belle voussure pour laisser
@@ -2461,7 +2461,7 @@ qui regardent toujours devant eux, regardent toujours
 
 les Invalides; et moi je suis derrière; alors je ne peux
 
-pas voir ces beaux monuments modernes; quand on [118
+pas voir ces beaux monuments modernes; quand on
 voudra que je voie des beaux monuments modernes, je
 crois bien qu'il faudra qu'on ne me les mette pas à
 portée des Invalides;) c'est pour cette avenue, pour
@@ -2488,7 +2488,7 @@ impériale de la retraite de Russie, comme il n'y a jamais qu'une neige qui soit
 retraite impériale de Russie, il n'y a jamais eu qu'une
 neige impériale, une neige de l'Empereur, et par un singulier rapprochement, par un profond accord intérieur,
 100 c'est la neige de Hugo, la neige qui jamais plus ne
-cessera de tomber dans les Chätiments, dans l'Expia-
+cessera de tomber dans les Châtiments, dans l'Expia-
 -XFSS tion: Il neigeait, il neigeait toujours! Les Châtiments,
 le plus grand monument, avec l'Arc de Triomphe, que;
 l'on ait élevé à la gloire de l'Empire. Il neigeait. On
@@ -2504,7 +2504,7 @@ tous beaux, selon la beauté de leur âge; tous donc, tous
 ainsi merveilleusement accordés, d'un seul accord
 accordés entre eux directement; et tous ensemble
 accordés au beau fleuve; accord mutuel direct, accord
-avec le fleuve; réprésentant, symbolisant, ‘ramassant
+avec le fleuve; représentant, symbolisant, ‘ramassant
 Me. ainsi, dans ce raccourci linéaire, toute la beauté de
 
 [p. 91] cette ville où tant de beautés de tant d'âges se marient
@@ -2692,7 +2692,7 @@ les deux tiges végétales des deux tours de Notre-Dame,
 la galerie des rois, la galerie des vides, ou galerie des
 anges, la nef d'Amiens, la flèche de Chartres, mais
 
-pourquoi détailler, pourquoi démembrer, qu'on lui aït Re:
+pourquoi détailler, pourquoi démembrer, qu'on lui ait Re:
 fait et qu'on lui ait donné tant d'admirables cathédrales
 françaises tout entières, Notre-Dame toute entière,
 Amiens tout entière, Chartres tout entière, toutes les
@@ -2784,7 +2784,7 @@ océan de blés; non pas un de ces parfaits vallonnements d'avant et d'après; m
 autre ordre, d'un ordre infiniment plus grave; ou plutôt
 un pays qui dépasse tout art, toute interprétation, tout
 dessin; mais un plateau parfait, sans un accroc, sans
-4 un amusement, sans un seul pittoresque, säns une frivolité, sans un impair, sans une vanité; sans une frimousse, sans une friperie, sans une fripure, sans donc
+4 un amusement, sans un seul pittoresque, sans une frivolité, sans un impair, sans une vanité; sans une frimousse, sans une friperie, sans une fripure, sans donc
 8 aucune fripouillerie; sans rien que ces quelques plis à
 très grands développements, à très petite pliure, sans
 cassures, qui sont les plis du vêtement même de la
@@ -2836,7 +2836,7 @@ parade. Plaine où le soleil monte, plaine où le soleil
 plane, plaine où le soleil descend également pour tout
 le monde, sans faire à nulle créature particulière l'hommage, à toute la création l'injure de quelque immonde
 accroche-cœur, d'une affection, d'nne attention particulière. Plaine de la totale et universelle présence de tout
-118 le soleil, pour toute la terre. Puis de sa totale et univer-
+le soleil, pour toute la terre. Puis de sa totale et univer-
 5 selle absence. Plaine où le soleil naît et meurt également pour toute la création, sans une faveur, sans une
 bassesse, pour toute la création de la terre dans la
 même calme inaltérable splendeur.,
@@ -2908,7 +2908,7 @@ malheur.
 Bâtiments de blé, insubmersibles aux tempêtes de
 terre, qui debout contre le vent, contre les larges vents
 d'automne, contre les durs vents d'hiver, contre les
-565 mous vents d'ouest, contre les secs vents d'est, contre
+mous vents d'ouest, contre les secs vents d'est, contre
 la neige, contre la grêle, contre les interminables pluies,
 contre ces pluies inépuisables d'automne et des hivers
 doux, contre ces éternités de pluies figurations d'éter- « Le nités, où tout l'air pleut, où le vent pleut, où le ciel
@@ -3083,7 +3083,7 @@ presque aussi rare que d'avoir des souliers, leur sac
 n'était point cet énorme sac moderne raide des armées
 LEUR modernes, ce sac scientifique, où lon a tout mis, où l'on
 a tout prévu, excepté, ce sac ennemi de l'homme, scientifiquement fait, scientifiquement établi, scientifiquement construit, scientifiquement imaginé, ‘où l'on a
-170 scientifiquement tout mis, scientifiquement tout prévu,
+scientifiquement tout mis, scientifiquement tout prévu,
 4 hormis, excepté qu'on a scientifiquement oublié d'y
 mettre ceci: que l'homme aurait envie de le porter; de
 l'avoir, de le garder, sur ses deux épaules, de marcher
@@ -3134,7 +3134,7 @@ Quand il était léger, c'était bien, parce qu'il n'était pas
 lourd à porter. On y mettait ce qu'on pouvait, ce cpi'on trouvait, ce qu'il y avait dans le patelin, ce qu'on -.
 besoin d'y mettre, quoi. Et quand il était lourd, c'était
 bien. C'était mieux encore: c'était qu'on y avait mis ce
-110 qu'on avait besoin. Parce qu'il n'était point lourd de
+qu'on avait besoin. Parce qu'il n'était point lourd de
 quantités incroyables de tripoli calculées scientifiquement. Par additions, multiplications et divisions de
 jours et d'hommes. Maïs il était lourd de ce qu'on avait
 trouvé, de ce qu'on avait pu y mettre, de ce qu'on avait
@@ -3143,12 +3143,12 @@ envie et besoin d'y mettre, vous le savez aussi bien que
 moi, Halévy, puisque vous vous êtes fait un si bon marcheur: c'était à boire et à manger; allons donc; parce
 que, n'est-ce pas, il ne faut pas nous conter des « ‘oires, et vouloir nous faire croire que tous ces gens-là
 ont conquis le monde, traversé l'Europe vingt fois, sans
-310 compter les batailles, sans mânger et sans boire un seul
-112 instant. Et encore je ne parle pas de la Fontaine IX,
+compter les batailles, sans mânger et sans boire un seul
+instant. Et encore je ne parle pas de la Fontaine IX,
 he: Et le peu d'administration qu'il faut qu'il y ait dans
 un sac, eux-mêmes l'administraient.;
 Le boire et le manger, sans quoi l'homme n'a jamais
-114 rien fait dans le monde. Le
+rien fait dans le monde. Le
 “4 C'étaient des hommes, de pauvres hommes comme.
 nous.
 Quand donc ils portaient leur sac, ils en étaient heureux, de leur sac. Et de le porter. C'était un ami. Ce
@@ -3195,7 +3195,7 @@ l'oubliera jamais; ceux qui n'avaient pas de souliers
 avaient des sabots; ceux qui n'avaient pas de sabots
 marchaient les pieds nus; ceux qui avaient des sabots
 10 marchaient généralement les pieds nus aussi; quelque101 » fois ils mettaient leurs sabots, pour marcher; parce que
-1204 le sabotier leur avait dit, avait voulu leur faire croire
+le sabotier leur avait dit, avait voulu leur faire croire
 que c'était fait pour ça; mais généralement, suivant.;
 l'instinct (et la raison, parce que c'est un des plus grands
 principes (de morale rationnelle) que le sabot prime le
@@ -3205,7 +3205,7 @@ comme ces grands gamins maraudeurs et dénicheurs de
 l'école primaire) ils mettaient leurs sabots, quand ils en
 avaient, où nous avons dit, sur leur épaule, sur le sac,
 sur ce sac; ils gardaient leurs sabots pour les grandes
-128 occasions; ils ménageaient leurs sabots, les avaricieux;.
+occasions; ils ménageaient leurs sabots, les avaricieux;.
 ne ils se disaient que de la peau de bonne race repousse
 toujours pour faire de bonnes semelles de cuir de peau;
 1, et qu'une seielle de bois, quand elle est usée, il faut
@@ -3245,7 +3245,7 @@ a tiré depuis.
 
 [p. 114] Nul homme, isolé, nul grand homme n'en a tiré depuis
 
-544 un retentissement de cette résonance. Et encore moins
+un retentissement de cette résonance. Et encore moins
 
 nuls hommes en troupes.
 
@@ -3292,7 +3292,7 @@ Compagnons du tour d'Europe. A condition que l'Europe ce soil le monde. Ce qu'el
 [p. 115] temps-là. Presque. En tout cas beaucoup plus qu'à pré- à à
 sent. Et je ne parle pas seulement de l'Égypte et de l'Asie
 plus ou moins Mineure, de la plus antique Egypte et des
-pestes de Jaffa et de Saïnt-Jean-d'Acre. Ils n'ont pas seulement fait une partie de l'ancien continent, désiré l'Inde
+pestes de Jaffa et de Saint-Jean-d'Acre. Ils n'ont pas seulement fait une partie de l'ancien continent, désiré l'Inde
 et le plus grand Orient (Bonaparte). Ils n'ont pas seulement épuisé presque le monde méditerranéen, de l'Espagne au Caire, et aux Pyramides. Ils avaient commencé
 par l'autre continent. Ils avaient commencé par la fin,
 parle (petit) dernier. Ce qui ne pouvait qu'entrer joyeusement dans leur méthode générale. Ils avaient com- Le À
@@ -3432,12 +3432,12 @@ cette attribution (temporelle), enfin leur propre grandeur que
 on Charles Péguy UMA LUE
 [p. 120] (temporelle). Pour cela, il faudrait pour cela supposer
 un cas qui me paraît bien extraordinaire, une puissance
-temporelle qui attendrait pour se révéler, une désignation, une attribution, une élection temporelle qui n'éclaterait pas; qui se dissimulérait un temps, une explosion!
+temporelle qui attendrait pour se révéler, une désignation, une attribution, une élection temporelle qui n'éclaterait pas; qui se dissimulerait un temps, une explosion!
 1 temporelle qui ferait long feu, qui attendrait, sous
 quelle cendre, pour éclater, la mort du titulaire même.
 Une sorte de secret de puissance temporelle qui attendrait pour plus tard, qui se garderait. C'est bien improbable. Autant une telle démarche est naturelle et
 fréquente pour une puissance spirituelle, autant nous
-en connaïssons d'exemples, pour une désignation, pour;
+en connaissons d'exemples, pour une désignation, pour;
 une vocation spirituelle, autant elle paraît peu indiquée
 pour une destination, pour une fortune temporelle. On
 ne voit pas une fortune temporelle attendant, quoi, pour
@@ -3573,7 +3573,7 @@ raideur. Sans trimer. Sans suer.
 Le héros temporel joue son temps. Il n'a aucune raison,
 aucune envie, aucune idée, aucune image même de
 geindre et ne geint pas. Il ne geint pas parce que dans
-le mode ïil n'a aucun sentiment, aucun soupçon de
+le mode il n'a aucun sentiment, aucun soupçon de
 peiner d'aucune sorte. Il ne geint pas parce que dans
 l'événement il n'a aucun sentiment, aucun soupçon de
 tenir à l'événement, à l'issue, au résultat, à la réussite
@@ -3595,7 +3595,7 @@ homme, dans le temporel, n'exprime pas autant, ne
 Un homme, quoi qu'il y paraisse, rend moins, rend
 toujours moins qu'un peuple, que son peuple.
 La vie d'héroïsme, pour qui n'emploie pas ce mot
-dans un vague sens de littérature, est ‘infiniment, (temporellement) infiniment une opération de joié. Ne les
+dans un vague sens de littérature, est ‘infiniment, (temporellement) infiniment une opération de joie. Ne les
 plaignons donc pas. Envions-les plutôt. Quand ils ne se
 plaignaient pas, ne les plaignons pas, pour eux, ne leur
 faisons pas l'injure de les plaindre, pour eux, Quand
@@ -3694,7 +3694,7 @@ contrariétés infinies qui trahissent, qui représentent,
 
 qui manifestent, inéluctablement qui sortent cet écart,
 cette irréduction, cette distance, cette irréductibilité h:.
-absolue, cette opposition, cette contrariété, cette incompétence et cette incompatibilité absolue, infinie, ellemême éternelle, de l'éternel au temporel. Celui qui est
+absolue, cette opposition, cette contrariété, cette incompétence et cette incompatibilité absolue, infinie, elle-même éternelle, de l'éternel au temporel. Celui qui est
 du temps, le héros qui est du temps aime infiniment
 
 [p. 128] jouer (son temps); il aime infiniment mieux jouer sans
@@ -3799,7 +3799,7 @@ Parfait allégement des monuments architectoniques ; parfaite arcliitecture, par
 
 Fleuve qui chantes éternellement le poème de la solitude et de la tranquillité infinie, le seul pourtant qui ait une 'cour, le seul qui par une merveilleuse contradiction intérieure vive en effet dans la solitude la plus éternelle, dans la quiétude et dans la tranquillité la plus infinie, dans la paix du cœur et dans le noble seul et seul digne silence, et qui dans le même temps et pourtant, par une admirable contrariété intime , est aussi le seul qui se soit fait plus qu'un cortège, plus qulune cour : le seul qui ait pu se faire tout un peuple de châteaux.
 
-Architectures admirablement ordonnées de pierre et de brique, où la brique donne le plein de la matière, mariage parfait où le rouge de la brifjue donne le plein, le sang de la matière, où la blancheur éclatante, puis vieillie, passée, jaunie comme vm parchemin, crème, crémeuse, ivoire, blonde presque ainsi que les grèves elles-mêmes, dorée prescjue autant que les grèves [p. 141] subtersinueuses , où la blancheur autrefois éclatante, aujourd'hui éclatante passée, où la blancheur ancienne éclatante, patinée de la savante et parfaite et parfaitement rectangulaire pierre de taille apporte, donne la Ligne, fait l'information, donne la noblesse arrêtée, la décision, la délibération de la forme, marque le trait, souUgne le geste, fait la limite, arrête et limite la matière, donne la verticale, donne l'horizontale, donne la fenêtre, donne la porte, donne la barre et la hauteur d'appui, donne la courbe vivante et patiemment ascensionnelle de l'escalier, donne la rampe, impose l'imposte, prépare la gouttière même, (sot qui mépriserait la gouttière; la cathédrale, qui n'était point sotte, ne la méprisait point, ne la cachait point, la montrait plutôt, s'en amusait sans doute, avec ime espèce d'ostentation; sot qui l'eût -méprisée sous le nom de gargouille ; sot aussi qui la mépriserait sous le plus modeste nom, plus allongé, lui aussi plus hnéaire, sous la plus modeste forme, linéaire, de chéneau; quand toute cette Loire, qu'est-ce enfin que l'immense et centrale gouttière de tant de gouttières secondaires de toutes les pluies de tout ce château de terrains, de ce gr.and château de terrains qu'est son bassin fluvial.) dessine le coin, coupe la fenêtre et la porte, éternellement rappelle à la matière, discrètement mais avec ime invincible fermeté rappelle à la matière, au plein rouge ardent et vivant de la matière de brique, et même au plan bleu luisant incliné si étrangement vibrant par plaques, moiré, changeant, luisant quelquefois en rose et en plaques mouillées, presque de rouge, de l'ardoise, où le vieux blanc passé de la noble pierre de taille rappelle à toute cette matière, si noble soit-elle elle-même, aux pleins et [p. 142] aux plans de toute cette matière, qu'il y a une forme, qu'il y a une limite, qu'il y a une ligne; et tj\[ue pour la couleur même il n'y a pas seulement le rouge du sang des artères et le bleu du ciel, quïl n'y a pas seulement le rouge de la cuisson des briques et le bleu du ciel repeint en plaques luisantes plus marquées mais changeantes sur rinclinaison aiguë la plus immédiatement proche des toits, mais qu'il y a aussi le blanc, le noble blanc, la lumière pure, la ligne pure, le blanc terme, le blanc limite, au-delà de qui nul ne passe; matière luimême; mais matière de quelles formes; matière hellénique du marbre de la statuaire; particulièrement chargée de rappeler à toute cette matière que dans le monde il y a une forme, que dans la création il y a une ligne ; pierre de taille fondamentale, éternelle comme la géométrie elle-même, dont elle est une expression, une représentation concrétisée mais parfaitement exacte et pure, particulièrement chargée de rappeler à toute cette matière de la création, — la brique étant essentiellement moléculaire, élémentaire, atomistique, équivalentielle, — particulièrement chargée de rappeler à toute cette brique matérielle, à tout ce contenu, sm* un ton calme et courtois, mais ferme, dans un langage droit et posé, mais ferme, et dont elle ne se départit jamais, — car elle s'en acquitte, — cjue l'élément n'est pas tout, qii'il y a l'ensemble ; que la cellule n'est pas tout, qu'il y a le tissu; cjnele membre n'est pas tout, qu'il y a le corps; (lu'il y a une armature et une ossature; que le contenu n'est pas tout, qu'il y a une borne, qu'il y a une géométrie, qu'il y a une droite, une horizontale, une verticale, qu'il ne s'agit pas de déborder, inconsidérément, d'avoir des ventres et des creux, mais qu'il y a la ligne droite, [p. 143] la limitation parfaite, la périphérie et le périmètre, le tour, le détour et le pourtour; le contour; et au titre de la matière pierre de taille particulièrement chargée de rappeler aux couleurs matérielles qu'il y a aussi une matière éminente, une lumière pure, le blanc du marbre de la statuaire ; particulièrement chargée de rappeler à notre dame l'architecture, dans im langage courtois mais ferme, dans un langage par définition mesuré, qu'il y a notre dame la sculpture, qu'il y a la sculpture statuaire; ou plutôt qui de ces châteaux mêmes et de ces palais, de ces bâtiments vraiment organiques, de ces monimients véritablement corporels, corps euxmêmes, fait autant de statues, d'admirables, de \dvantes, de parfaites statues, qui de toutes ces architectures elles-mêmes fait autant de sculptures et autant de statuaires; qui dans ces châteaux enfin, et dans ces palais, et toujours comme matière, au titre de la matière, fait la seule matière de tant d'admirables détails, fouillés, poussés, non chargés, d'une justesse courtoise, qu'il ne faut point nommer ornements, mais qu'il ne faut point nommer du tout, car ils sont les artères mêmes du corps, pour la forme, les veines qpii courent, montent, rampent à fleur de peau, les filets des nerfs, le liséré, le trait même et le soulignement, à qui donc il ne faut donner aucun nom général ni générique d'ornement, et dont vous me direz les noms de détail, les noms particuliers, les noms techniques, les noms propres, Fritel, pendant cent sept heures, et les sources, et les causes, et les origines, toutes moulures et nervures, feuilles et fleurs de pierre, floraisons, fleurons, frondaisons, racines et tiges de pierre de taille dont inlassablement vous me feriez le dessin le plus scrupuleux.
+Architectures admirablement ordonnées de pierre et de brique, où la brique donne le plein de la matière, mariage parfait où le rouge de la brifjue donne le plein, le sang de la matière, où la blancheur éclatante, puis vieillie, passée, jaunie comme vm parchemin, crème, crémeuse, ivoire, blonde presque ainsi que les grèves elles-mêmes, dorée prescjue autant que les grèves [p. 141] subtersinueuses , où la blancheur autrefois éclatante, aujourd'hui éclatante passée, où la blancheur ancienne éclatante, patinée de la savante et parfaite et parfaitement rectangulaire pierre de taille apporte, donne la Ligne, fait l'information, donne la noblesse arrêtée, la décision, la délibération de la forme, marque le trait, souUgne le geste, fait la limite, arrête et limite la matière, donne la verticale, donne l'horizontale, donne la fenêtre, donne la porte, donne la barre et la hauteur d'appui, donne la courbe vivante et patiemment ascensionnelle de l'escalier, donne la rampe, impose l'imposte, prépare la gouttière même, (sot qui mépriserait la gouttière; la cathédrale, qui n'était point sotte, ne la méprisait point, ne la cachait point, la montrait plutôt, s'en amusait sans doute, avec ime espèce d'ostentation; sot qui l'eût -méprisée sous le nom de gargouille ; sot aussi qui la mépriserait sous le plus modeste nom, plus allongé, lui aussi plus hnéaire, sous la plus modeste forme, linéaire, de chéneau; quand toute cette Loire, qu'est-ce enfin que l'immense et centrale gouttière de tant de gouttières secondaires de toutes les pluies de tout ce château de terrains, de ce gr.and château de terrains qu'est son bassin fluvial.) dessine le coin, coupe la fenêtre et la porte, éternellement rappelle à la matière, discrètement mais avec ime invincible fermeté rappelle à la matière, au plein rouge ardent et vivant de la matière de brique, et même au plan bleu luisant incliné si étrangement vibrant par plaques, moiré, changeant, luisant quelquefois en rose et en plaques mouillées, presque de rouge, de l'ardoise, où le vieux blanc passé de la noble pierre de taille rappelle à toute cette matière, si noble soit-elle elle-même, aux pleins et [p. 142] aux plans de toute cette matière, qu'il y a une forme, qu'il y a une limite, qu'il y a une ligne; et tj\[ue pour la couleur même il n'y a pas seulement le rouge du sang des artères et le bleu du ciel, quïl n'y a pas seulement le rouge de la cuisson des briques et le bleu du ciel repeint en plaques luisantes plus marquées mais changeantes sur rinclinaison aiguë la plus immédiatement proche des toits, mais qu'il y a aussi le blanc, le noble blanc, la lumière pure, la ligne pure, le blanc terme, le blanc limite, au-delà de qui nul ne passe; matière lui-même; mais matière de quelles formes; matière hellénique du marbre de la statuaire; particulièrement chargée de rappeler à toute cette matière que dans le monde il y a une forme, que dans la création il y a une ligne ; pierre de taille fondamentale, éternelle comme la géométrie elle-même, dont elle est une expression, une représentation concrétisée mais parfaitement exacte et pure, particulièrement chargée de rappeler à toute cette matière de la création, — la brique étant essentiellement moléculaire, élémentaire, atomistique, équivalentielle, — particulièrement chargée de rappeler à toute cette brique matérielle, à tout ce contenu, sm* un ton calme et courtois, mais ferme, dans un langage droit et posé, mais ferme, et dont elle ne se départit jamais, — car elle s'en acquitte, — cjue l'élément n'est pas tout, qii'il y a l'ensemble ; que la cellule n'est pas tout, qu'il y a le tissu; cjnele membre n'est pas tout, qu'il y a le corps; (lu'il y a une armature et une ossature; que le contenu n'est pas tout, qu'il y a une borne, qu'il y a une géométrie, qu'il y a une droite, une horizontale, une verticale, qu'il ne s'agit pas de déborder, inconsidérément, d'avoir des ventres et des creux, mais qu'il y a la ligne droite, [p. 143] la limitation parfaite, la périphérie et le périmètre, le tour, le détour et le pourtour; le contour; et au titre de la matière pierre de taille particulièrement chargée de rappeler aux couleurs matérielles qu'il y a aussi une matière éminente, une lumière pure, le blanc du marbre de la statuaire ; particulièrement chargée de rappeler à notre dame l'architecture, dans im langage courtois mais ferme, dans un langage par définition mesuré, qu'il y a notre dame la sculpture, qu'il y a la sculpture statuaire; ou plutôt qui de ces châteaux mêmes et de ces palais, de ces bâtiments vraiment organiques, de ces monimients véritablement corporels, corps eux-mêmes, fait autant de statues, d'admirables, de \dvantes, de parfaites statues, qui de toutes ces architectures elles-mêmes fait autant de sculptures et autant de statuaires; qui dans ces châteaux enfin, et dans ces palais, et toujours comme matière, au titre de la matière, fait la seule matière de tant d'admirables détails, fouillés, poussés, non chargés, d'une justesse courtoise, qu'il ne faut point nommer ornements, mais qu'il ne faut point nommer du tout, car ils sont les artères mêmes du corps, pour la forme, les veines qpii courent, montent, rampent à fleur de peau, les filets des nerfs, le liséré, le trait même et le soulignement, à qui donc il ne faut donner aucun nom général ni générique d'ornement, et dont vous me direz les noms de détail, les noms particuliers, les noms techniques, les noms propres, Fritel, pendant cent sept heures, et les sources, et les causes, et les origines, toutes moulures et nervures, feuilles et fleurs de pierre, floraisons, fleurons, frondaisons, racines et tiges de pierre de taille dont inlassablement vous me feriez le dessin le plus scrupuleux.
 
 Poèmes qui parlez comme la pierre, aussi dur sous l'ongle, aussi ferme, aussi courtois, aussi architecture et statuaire ; pierre, châteaux et palais qui très exactement parlez le langage de Ronsard.
 

@@ -48,7 +48,7 @@ En ceste foy vueil viure et mourir.
 ENVOI
 
 Vous portastes, digne Vierge, princesse,
-Jesus regnant, qui n'a ne fin ne cesse.
+Jesus régnant, qui n'a ne fin ne cesse.
 Le Tout-Puissant, prenant nostre foiblesse,
 Laissa les cieulx et nous vint secourir,
 Offrit à mort sa très chiere ieunesse.
@@ -209,7 +209,7 @@ dès le premier mois, et les enfants encore plus.
 Si vous pouvez ajouter à ceci le travail de la
 terre, quand ce ne serait qu'un jardin potager, ce
 sera bien, quoique cela ne devienne souvent qu'un
-simple passe-temps. La nécessité de se servir soimême et de porter ses eaux sales est admise par
+simple passe-temps. La nécessité de se servir soi-même et de porter ses eaux sales est admise par
 toutes les meilleures écoles telles que Bedales, où le
 directeur de l'école prend sa part de l'ouvrage.
 
@@ -750,7 +750,7 @@ marchait à côté du chevalier, le visage voilé par un
 pan de sa cornette. Beowulfe ne pouvait détacher
 ses yeux de la nuque blanche et délicate où jouait
 l'ombre des cheveux fous rebelles à l'emprisonnement du béguin. D'un pas égal et souple elle foulait
-l'herbe; des gouttes de rosée perlaïent sur ses pieds
+l'herbe; des gouttes de rosée perlaient sur ses pieds
 nus chaussés de sandales de bois.
 
 Beowulfe aurait accompagné la nonnain à Jérusalem! Et déjà il fallait se séparer! Avant qu'il fût
@@ -908,7 +908,7 @@ chevalier ne trouva plus ni trou pour engager la
 pointe de ses pieds, ni pierre où crisper ses doigts:
 il se tenait contre la muraille, la face levée vers
 son amie, toutes les veines de son visage gonflées
-dans un terrible effort. Apollonie lui dit à miVoix:
+dans un terrible effort. Apollonie lui dit à mi-Voix:
 
 — Pour l'amour de Dieu, redescendez. Vous êtes
 perdu.
@@ -956,7 +956,7 @@ la lumière sur sa fenêtre allumée, dans ces ténèbres
 son ami ne la verrait pas. Elle sent que son heure
 est venue, qu'il va périr, elle se jette à genoux
 devant une image de Notre Dame et supplie la
-reine de miséricorde qu'elle aït pitié d'elle et de lui.
+reine de miséricorde qu'elle ait pitié d'elle et de lui.
 Et le chevalier, las de lutter contre les vagues
 infatigables, remet son âme entre les mains de
 Notre Dame Sainte Marie, dit trois fois Ave Maria
@@ -1426,7 +1426,7 @@ dans ses cheveux, la caresse de ses doigts fins;
 sur sa main la brûlure de son baiser. Une envie
 de se retourner, d'aller à Domitille, de la prendre
 dans ses bras, l'envahissait, irrésistible comme
-le sommeil... Il ouvrit lentement les yeux: audessus de l'autel, devant les cierges, une reine
+le sommeil... Il ouvrit lentement les yeux: au-dessus de l'autel, devant les cierges, une reine
 passait de blanc vêtue; un diadème de saphirs
 posé sur ses cheveux d'or fin. Elle passait si diaFE
 
@@ -1542,7 +1542,7 @@ extraite du Barzaz-Breiz, où elle se lit en effet (neuvième édition, page 490
 de critique qui s'est fait depuis trente ans sur le
 « macphersonnage » de Hersart de la Villemarqué: on
 peut lire sur la composition de ces pastiches ce qu'en
-page 284), et le petit travail qu'il a consacré au BarzazBreiz (Bouillon, éditeur).
+page 284), et le petit travail qu'il a consacré au Barzaz-Breiz (Bouillon, éditeur).
 
 Je ne saurais toutefois déterminer dans quelle mesure
 mon original breton est un faux, et jusqu'à quel point
@@ -1650,9 +1650,9 @@ De l'écraser avec ses œufs.
 Hobhé! souffleurs,! de l'haleine!
 Hohé! soufflons,! des poumons.
 bons gars, à bouche pleine.
-Souflions ce feu comme démons.
-J'ai beau soufiler, j'y perds ma peine.
-Soufllez, soufllez. Qu'a-t-il ce feu?
+Soufflions ce feu comme démons.
+J'ai beau souffler, j'y perds ma peine.
+Soufllez, soufflez. Qu'a-t-il ce feu?
 C'est du bois sec, monsieur, du frêne,
 Qu'est-ce qu'il a ce bois, bon Dieu?
 

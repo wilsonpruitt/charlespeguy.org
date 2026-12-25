@@ -41,7 +41,7 @@ chercher des abonnés nouveaux.
 Le cahier que l'on va lire a été établi par la Fédération
 des Universités populaires de Paris et banlieue; il est
 le compte rendu officiel du congrès tenu à Paris les
-178 dimanche 22 et lundi 23 mai, — Pentecôte, — 1904
+dimanche 22 et lundi 23 mai, — Pentecôte, — 1904
 par les Universités populaires de tout le pays. “ARE
 
 EN La copie a été refondue par M. Maurice Kahn, les
@@ -155,7 +155,7 @@ Charles GUIEYSSE
 il En vous communiquant cette circulaire, j'ajoute que
 des démarches seront faites pour obtenir la réduction
 de 50 o/o sur les chemins de fer, et pour obtenir les
-120 meilleures conditions de logement. Ni
+meilleures conditions de logement. Ni
 
 : Persuadé que vous enverrez votre réponse le plus
 
@@ -267,7 +267,7 @@ salutations.
 Pour le Comité: Te
 Toute la correspondance doit être adressée à H. Ablonet,
 QUE Voici la liste des Universités populaires qui, à la
-100 suite de cette circulaire, [p. 25] ont envoyé leur adhésion au congrès:
+suite de cette circulaire, [p. 25] ont envoyé leur adhésion au congrès:
 
 je CONS Kate Es
 
@@ -667,7 +667,7 @@ et de mauvaise santé, elle a trouvé des fonds et a pu organiser des colonies d
 Un camarade de l'Université populaire de Saint-Gilles
 (Belgique) dit qu'ils ont organisé à leur Université populaire desgroupes de jeunes gens et de jeunes filles, se
 réunissant plusieurs fois par semaine; à ces réunions on
-114 fait des causeries, on organise des jeux, il y a un choral,
+fait des causeries, on organise des jeux, il y a un choral,
 des cours de diction, et enfin on initie toute cette jeunesse
 à l'administration de l'Université populaire, de manière à
 en faire plus tard de futurs membres ayant tout à la fois
@@ -855,7 +855,7 @@ des locaux qui pourraient être mis à leur disposition,
 sur des points différents de leur ressort. On obtiendrait
 sans doute des résultats avantageux.
 
-Le rapport très intéressant de madame DesparmetRuello, présidente de l'Université populaire lyonnaise,
+Le rapport très intéressant de madame Desparmet-Ruello, présidente de l'Université populaire lyonnaise,
 
 nous dit:
 
@@ -1552,7 +1552,7 @@ leur solidarité, de leurs droits et de leurs devoirs dans «
 envoyés au congrès par la Fédération des Universités populaires
 Pyrénéennes, les Universités populaires de Lyon, Brest, Limoges,
 Laval, Caveirac, Fontenay-le-Comte, Sens, Saint-Quentin, Angers,
-Auvers-sur-Oise, Les Lilas, Choisy-le-Roï, Meaux, Nancy, Le Mans,
+Auvers-sur-Oise, Les Lilas, Choisy-le-Roi, Meaux, Nancy, Le Mans,
 Montreuil, la Société d'enseignement populaire de l'Hérault, la
 Fédération post-scolaire de Saint-Gilles, les Universités populaires
 parisiennes du Grand-Montrouge, des troisième, sixième, treizième,
@@ -1560,7 +1560,7 @@ quatorzième, dix-septième, vingtième arrondissements.
 
 [p. 75] tous les emplois de leur activité; il habitue à penser et
 à raisonner, à rechercher librement la justice et la
-vérité; il sert enfin à former et afliner le goût.
+vérité; il sert enfin à former et affiner le goût.
 Tout en restant populaire, accessible à tous ceux qui
 n'ont fait que des études primaires, il est toujours
 scientifique, rationnel, social.
@@ -1789,7 +1789,7 @@ qu'ils auraient mieux fait de rester chez eux.
 
 L'Université Populaire de Montrouge ajoute:
 
-Il serait bon qu'il s'organisät des sortes de causeries au
+Il serait bon qu'il s'organisât des sortes de causeries au
 cours desquelles chacun des adhérents viendrait à tour de
 rôle... exposer ses idées personnelles sur tel ou tel sujet
 qui lui serait familier, avec le pourquoi de ces idées. Peut-
@@ -1832,7 +1832,7 @@ comme le réclame l'Université populaire fontenaisienne; elles feraient penser.
 Lectures. — Pour suppléer au manque de conférenciers ou pour varier l'enseignement nous signalons aussi
 les lectures à haute voix. Elles ont été employées dès
 1848 à l'éducation populaire. (1) Elles permettent de
-passer en revue, sans fatigue de préparation, des chefsd'œuvre de prose ou de poésie des genres les plus
+passer en revue, sans fatigue de préparation, des chefs-d'œuvre de prose ou de poésie des genres les plus
 divers, les textes et documents historiques les plus significatifs. Si on ne fait pas connaître un ouvrage entier,
 soit parce qu'il est trop long, soit parce que tout n'y
 est pas attrayant ou utile, on choisit des fragments;
@@ -2136,7 +2136,7 @@ A chaque Université populaire, si elle le veut et le
 peut, d'organiser telle visite particulière qui s'ajuste
 mieux à son enseignement; exemple: à la suite d'une
 conférence sur l'origine des espèces, une visite au
-Museum. (1) C'est alors la leçon de choses, l'enseignement par l'aspect.
+Muséum. (1) C'est alors la leçon de choses, l'enseignement par l'aspect.
 Dans les départements, ces moyens d'action ont été
 employés avec succès à Montpellier, à Nimes, à
 Caveirac (promenades à Arles, au Pont-du-Gard, à
@@ -2220,7 +2220,7 @@ Dans les mêmes ou dans d'autres, il y a des cours de
 diction.
 Il appartient aussi à chaque Université populaire
 d'instituer, suivant le vœu d'une d'elles, « des fêtes
-éducatives mensuelles on y ferait entendre les chefsd'œuvre des génies dramatiques ou des grands maîtres
+éducatives mensuelles on y ferait entendre les chefs-d'œuvre des génies dramatiques ou des grands maîtres
 de la musique.
 Cette tentative a très bien réussi déjà dans quelques
 arrondissements: au troisième, au treizième, au qua-
@@ -2530,7 +2530,7 @@ point donné encore tous les résultats qu'on en espérait.
 
 [p. 107] C'est tout au plus si chaque consulté a reçu deux ou
 trois demandes de renseignements, par mois, — en
-dehors des avis que les Universités populaires ellesmêmes ont réclamés de l'un d'eux relativement à leurs
+dehors des avis que les Universités populaires elles-mêmes ont réclamés de l'un d'eux relativement à leurs
 rapports avec la Société des auteurs de musique, —
 question dont nous aurons à entretenir le Congrès dans
 la deuxième partie de ce Rapport.
@@ -2819,7 +2819,7 @@ laïques et pour la constitution desquels il serait bon
 de désigner une commission d'amis compétents.
 Le succès de nos efforts à ces divers points de vue
 sera facilité par les cours de musique, de chant et de
-déclamation qui existent dans presque toutes les Universités populaires, et dont nous n'avons ici qu'à constater l'existence en leur souhaitant le plus de prospérité "552
+déclamation qui existent dans presque toutes les Universités populaires, et dont nous n'avons ici qu'à constater l'existence en leur souhaitant le plus de prospérité
 possible.
 
 [p. 118] Ces cours spéciaux, comme toutes ces distractions,
@@ -3387,7 +3387,7 @@ Camarades,
 La fête qui nous réunit ce soir a été organisée à l'occasion du premier congrès des Universités populaires de
 France, par la Fédération des Universités populaires de
 Paris et de la banlieue.
-La pièce que vous allez entendre, — et dont, rassurezvous, je ne retarderai pas bien longtemps la représentation, — appartient au répertoire du Théâtre du Peuple de;
+La pièce que vous allez entendre, — et dont, rassurez-vous, je ne retarderai pas bien longtemps la représentation, — appartient au répertoire du Théâtre du Peuple de;
 Bussang.
 Un certain hasard, sans doute, n'est pas étranger à cette
 rencontre, si l'on appelle hasard le rapprochement involontaire d'hommes attelés à des besognes différentes et qui,
@@ -3750,7 +3750,7 @@ concluent logiquement à créer, après la Fédé- Me
 
 ration Nationale, une Fédération Internatio- 1%
 
-nale des Universités populaires ou organisations similaires; Auvers-sur-Oise; Fontenayen-Vendée; Fédération post-scolaire des DeuxSèvres; le Mans; Montreuil; la Fraternelle;
+nale des Universités populaires ou organisations similaires; Auvers-sur-Oise; Fontenayen-Vendée; Fédération post-scolaire des Deux-Sèvres; le Mans; Montreuil; la Fraternelle;
 rejette la création d'une fédération nationale;
 discussion, réponse, d'accord avec la majorité;
 l'Effort de Montrouge; un Bulletin des Universités populaires; une mutualité des Universités

@@ -388,7 +388,7 @@ ouvrière, subsistent une bourgeoisie moyenne, une petite bourgeoisie et une pet
 très considérables, — et l'on ne peut plus compter,
 pour amener leur réduction, sur la fameuse loi de
 concentration capitaliste, reconnue aujourd'hui tout
-au moins inexacte, — la politique socialiste peutelle se ramener aux proportions resserrées d'une
+au moins inexacte, — la politique socialiste peut-elle se ramener aux proportions resserrées d'une
 simple politique prolétarienne? Ne doit-elle pas
 forcément s'élargir en une politique démocratique?
 Les socialistes ne doivent-ils pas s'allier aux représentants des parties avancées de la bourgeoisie pour
@@ -472,7 +472,7 @@ saurait être absolue; elle n'est qu'une délégation de
 la loi civile; celle-ci peut intervenir chaque fois
 qu'il y a abus, et en fait, elle intervient déjà de par
 les lois de fabrique et la loi de 1889 sur les enfants
-moralement abandonnés. Or n'y at-il pas un véritable abus de la puissance paternelle lorsque celleci attente à la liberté intellectuelle de l'enfant”? Et
+moralement abandonnés. Or n'y at-il pas un véritable abus de la puissance paternelle lorsque celle-ci attente à la liberté intellectuelle de l'enfant”? Et
 un enseignement aussi partial que celui de l'Église
 n'est-il pas, par définition, un attentat à la liberté
 de l'esprit? L'État ne saurait donc le supporter,
@@ -534,7 +534,7 @@ lutte contre l'Église qui est le point capital. Aussi
 les socialistes hésitent-ils à se servir de l'État pour
 diminuer l'influence de l'Église; ils craignent de
 jouer un jeu de dupes. Les démocrates ne sont
-jamais même eflleurés par une pareille crainte:
+jamais même effleurés par une pareille crainte:
 tout ce qui est gagné par l'État sur l'Église est à
 leurs yeux un gain absolu pour la Liberté. Être
 libre, pour un démocrate, c'est avoir rejeté le joug
@@ -686,7 +686,7 @@ France. » (x) Et Sorel nous semble avoir donné la
 véritable interprétation de la lutte des classes et
 indiqué au devenir prolétarien son orientation
 
-“Yéritable, lorsqu'il fait dépendre du développement
+“Véritable, lorsqu'il fait dépendre du développement
 autonome des syndicats l'avenir du socialisme.
 Dira-t-on que le mouvement ouvrier en France a
 peu de chance de prendre cette direction, que, lui
@@ -896,7 +896,7 @@ limitation de la liberté de la presse.
 ÆEt puis, en définitive, n'a-t-on pas exagéré l'incompatibilité entre le catholicisme et l'esprit moderne? Sans doute, si l'homme était partout et
 toujours un tout psychologique parfaitement cohérent dans toutes ses parties et logiquement systématisé, il y aurait, à notre sens, incompatibilité
 absolue entre le catholicisme et l'esprit moderne.
-Un catholicisme libéral est, au fond, un pur nonsens. Mais l'homme n'est nullement ce tout bien
+Un catholicisme libéral est, au fond, un pur non-sens. Mais l'homme n'est nullement ce tout bien
 coordonné, rigoureusement agencé; c'est un mélange complexe, chaotique, où peuvent coexister
 les états les plus contradictoires. Des savants
 comme Pasteur, des philosophes comme Lachelier,
@@ -924,7 +924,7 @@ pourtant c'est là que se déploie la plus vive activité
 question de race, et ne faut-il pas distinguer, avec
 M. Le Bon, les Anglo-Saxons et les Latins? Les
 peuples imprègnent beaucoup plus une religion de
-leur esprit que la religion ne les imprègne euxmêmes du sien. Sans doute, il y a réaction de la
+leur esprit que la religion ne les imprègne eux-mêmes du sien. Sans doute, il y a réaction de la
 
 [p. 41] religion sur l'homme, et renforcement par elle des
 qualités ou défauts naturels d'un peuple. Mais en
@@ -1003,7 +1003,7 @@ non plus que la caractéristique de l'ère moderne,
 c'est la mise au second plan des facteurs biologiques et purement psychologiques désormais
 dominés par le facteur économique. Avouons donc,
 au lieu de gémir sur l'infériorité du mouvement
-ouvrier en France, que les socialistes ont peutêtre dans cette infériorité leur part de responsabilité. Comptant trop, précisément, sur l'État,
+ouvrier en France, que les socialistes ont peut-être dans cette infériorité leur part de responsabilité. Comptant trop, précisément, sur l'État,
 attendant leur salut d'un miracle politique, ou
 d'une catastrophe révolutionnaire, les ouvriers
 français ont trop négligé leur organisation économique pour perdre leur temps et leurs forces dans
@@ -1134,7 +1134,7 @@ Mais si vraiment nous avons besoin de tutelle, si
 nous sommes indignes de la liberté et avons soif
 de servitude, qu'importe alors la nature de cette
 servitude: autant l'Église que l'État! La meilleure
-manière de restreindre la liberté de ses antagonistes, c'est d'être plus actif, plus inventif qu'euxmêmes; c'est de démontrer par l'effet, pratiquement,
+manière de restreindre la liberté de ses antagonistes, c'est d'être plus actif, plus inventif qu'eux-mêmes; c'est de démontrer par l'effet, pratiquement,
 la supériorité de son principe; c'est de se développer
 hardiment dans le sens de ses idées. A la civilisation moderne donc de faire éclater en des œuvres
 concrètes et vivantes la beauté supérieure et la
@@ -1268,7 +1268,7 @@ lui suffit. On parle toujours de l'impossibilité pour
 la classe ouvrière de résister à elle seule à une coalition de toutes les puissances réactionnaires. On
 assure que si l'État ne venait mettre sa force au service de la démocratie, l'Église, unie au capital, arriverait vite à écraser tout mouvement ouvrier. Mais
 les meilleures lois sociales, si la classe ouvrière
-est trop faiblement organisée pour en assurer [p. 57] ellemême l'exacte application, sont, on le sait bien, la
+est trop faiblement organisée pour en assurer elle-même [p. 57] l'exacte application, sont, on le sait bien, la
 chose la plus vaine du monde. Rien ne saurait dispenser le prolétariat de défendre lui-même tous ses
 droits, y compris sa liberté de conscience. Le paternalisme clérical d'un Schneider ou d'un Chagot
 suppose une classe ouvrière encore inorganique.
@@ -1279,7 +1279,7 @@ qui donc, au moment même où les capitalistes commençaient à se fatiguer de g
 au moment où les grèves du Creusot et de Montceau-les-Mines venaient de démontrer l'impossibilité de maintenir longtemps des prolétaires modernes sous une tutelle philanthropique et cléricale,
 qui donc est venu fournir aux patrons un précepte
 légal à s'immiscer dans les affaires de leurs ouvriers?
-N'est-ce pas le ministère Waldeck-RousseauMillerand, qui, s'inspirant des idées démocratiques
+N'est-ce pas le ministère Waldeck-Rousseau-Millerand, qui, s'inspirant des idées démocratiques
 courantes, a créé les conseils du travail, cet essai
 de parlementarisme industriel, où la pointe révolutionnaire des revendications prolétariennes viendra s'émousser dans l'eau dormante des discussions
 académiques? C'est un exemple saisissant du caractère équivoque de cette législation soi-disant sociale
@@ -1664,7 +1664,7 @@ la publication commencera dans le courant de février.
 Sinon, les souscriptions versées seront retournées aux
 souscripteurs, et tout sera dit.
 
-La promesse ou la résolution d'acheter le Vieux Cordelier au numéro ne sufliraient pas. La vente au numéro sert
+La promesse ou la résolution d'acheter le Vieux Cordelier au numéro ne suffiraient pas. La vente au numéro sert
 à la propagande sans fournir d'aide financière au journal.
 
 Prière d'adresser au soussigné soit un mandat-carte de

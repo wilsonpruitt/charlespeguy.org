@@ -83,10 +83,10 @@ remontait, gagnant son entrepôt signalé par une grappe
 de raisin dorée sous verre. Les vestiges des élections
 ; 2 lent aux murs des maisons, en titres d'affiches:
 Ce Crissot, vins et spiritueux en gros, jouissait dela
-… faveur des fonctionnaires et des gens établis. La Saiïnte- Le
+… faveur des fonctionnaires et des gens établis. La Sainte- Le
 Église le jugeait détestable et les ouvriers se méfiaient
 de ce bourgeois anticlérical. Il se tenait très droit, la
-TA ête haute; la maturité de son ventre indiquait quarantecinq ans et convenait à ses fonctions. Vêtu de flanelle blanche à raies bleues, le panama en bataille, il allait
+TA ête haute; la maturité de son ventre indiquait quarante-cinq ans et convenait à ses fonctions. Vêtu de flanelle blanche à raies bleues, le panama en bataille, il allait
 à petits pas marqués du talon, le pied fier de ses souliers aussi jaunes que des pattes d'oie.
 En haut de la rue fermée par les croisillons de fer du
 passage à niveau, roulait le train de Charleville. Les
@@ -168,7 +168,7 @@ au pied des maisons. Au-dessus des fermes souillées
 par le fumier des bêtes et des hommes jouait le souffle
 profond des bois antiques. Encensoir de l'infini, la terre
 répandait ses parfums d'une étoile à l'autre. Il passait
-dans le vent des baumes inconnus, suaves, venus peutêtre des autres mondes.
+dans le vent des baumes inconnus, suaves, venus peut-être des autres mondes.
 
 Un conducteur de train rentrait du service, lanterne.
 allumée; le balancement de son bras éclipsait tantôt le
@@ -236,7 +236,7 @@ De la viande au même point — « à point » — serait
 bonne à manger.
 A six mètres du four, au bord de la « place » tra
 vaillent les deux autres hommes de l'équipe: le souffleur et son aide, le « grand garçon ». L'espace réduit
-rend dangereux l'un pour l'autre ces trois ouvriers portant du feu. Le cueïlleur tient haute sa canne pour ôter
+rend dangereux l'un pour l'autre ces trois ouvriers portant du feu. Le cueilleur tient haute sa canne pour ôter
 la charge de flamme de la proximité des gestes voisins.
 Il la guide afin d'éviter aux autres et à lui, tous presque
 nus, le danger des bolides précipités de l'étoile qu'il
@@ -253,7 +253,7 @@ le corps un peu en avant, son buste suit le rythme des FHUARN
 bras aux coudes soulevés tour à tour selon une oscillation de balançoire.
 Au bas bout de la canne qu'il vire par son extrémité
 froide, le verre rouge parcourt le marbre poli. Il faut
-du soin à ce travail de serrer la pâte. Si des souflures SEAT
+du soin à ce travail de serrer la pâte. Si des soufflures SEAT
 y demeurent, la bouteille moins résistante à la pression
 du vin mousseux est disqualifiée et le salaire de l'ouvrier
 “baisse. Pour les sept cents à sept cent cinquante bouteilles que léquipe de trois hommes fabrique dans sa
@@ -290,7 +290,7 @@ des ouvriers dans l'équipe soudée à quatre hommes:
 cueilleur, grand garçon, souffleur et porteur, diminue le
 gain de tous.
 Ils touchent par cent bouteilles de bonne qualité: les
-souflleurs, deux francs quarante-cinq; les grands
+souffleurs, deux francs quarante-cinq; les grands
 garçons, un franc vingt; les cueilleurs soixante-quinze
 centimes. Leurs salaires tiennent entre treize et quinze
 francs; sept et huit francs; quatre et cinq francs, après
@@ -371,14 +371,14 @@ perdait pour son métier un temps qu'il ne rattraperait
 plus. On ne devenait pas verrier si on commençait
 après neuf ans.
 Processionnant comme des fourmis depuis la place
-des souflleurs jusqu'aux fours à recuire, ils battaient la
+des souffleurs jusqu'aux fours à recuire, ils battaient la
 terre de leurs pieds nus, rapides.
 Sur leur front plissé par la résistance contre le sommeil siégeait une gravité d'ancêtres.
 
 [p. 23] Enfants bien bordés, enfants bercés, enfants qui
 avez: le « Notre-Père », dormez, beaux enfants, dormez;
 il est deux heures du matin.
-Le bruit des cannes raclant le bord des cuves animait la nuit. Quelquefois, l'appel rude d'un grand garçon retardé par le cueïlleur ou la colère d'un souffleur
+Le bruit des cannes raclant le bord des cuves animait la nuit. Quelquefois, l'appel rude d'un grand garçon retardé par le cueilleur ou la colère d'un souffleur
 contre un enfant ralenti.
 De sa maison enclose dans l'usine, à cent mètres du
 four, le directeur s'assurait de l'activité du travail au bruit des coups de voix et de barres de fer de l'équipe
@@ -394,7 +394,7 @@ déchirait sur l'horizon le bord de la nuit et de ses “ui
 pâlies, comme peureuses à son approche.
 Quatre heures du matin. Le travail cessa; vingt minutes de repos coupaient les huit heures. Amoureux du
 froid, mais prudents, les ouvriers fermaient leur paletot siu" leur poitrine inondée avant de s'asseoir sous les ouvertures. )
-Les souflleurs ne mangeaient pas: souffler après
+Les souffleurs ne mangeaient pas: souffler après
 avoir mangé fait vomir. Ils buvaient. Charlet renversait
 dans sa bouche un litre où la boisson soulevée battait Root
 … le verre comme un torrent ses roches. Les enfants mordaient dans leurs tartines à trottoir: sans beurre sur
@@ -500,7 +500,7 @@ noire et dure comme une route des mines sortaient
 les choux malingres: quatre feuilles sur un bâton.
 Un parc de jeunes carottes en retard étendait son tapis
 
-La trace du pied des marmaiïlles, égalant le cheval
+La trace du pied des marmailles, égalant le cheval
 d'Attila, se voyait aux places où plus rien ne poussait.
 Lecat regardait un lopin dont le précédent locataire
 avait arraché tout. La mauvaise herbe ne voulait pas y
@@ -563,7 +563,7 @@ depuis vingt ans à Hornis, possède deux maisons à un
 [p. 29] étage. les loue chacune dix-sept francs par mois. Il
 travaille encore pour que ses deux garçons ne soient
 pas verriers. LE
-lis ne feront pas de bouteilles, ditil, j'y ai a
+lis ne feront pas de bouteilles, dit-il, j'y ai a
 Certaines verreries renoncent à loger les ouvriers; ils abîment les maisons; on est à leur merci. Les
 congédiés refusent de quitter les lieux; ils ne savent )
 “où aller. L'inertie est la puissance des faibles. Que ta
@@ -596,7 +596,7 @@ M. [p. 30] Brizet en conversation avec le receveur de lenregistrement. Ce foncti
 du directeur, était curieux de voir la maison.
 — « Nous fabriquons le gaz pour notre four à réverbère, disait M. Brizet, avec de houille de Chocques,
 ; de Nœux, d'Hénin mélangée à du charbon belge de
-Flénu ou de Mons. Nous brüûlons cinq cents tonnes par
+Flénu ou de Mons. Nous brûlons cinq cents tonnes par
 mois. Voilà nos six foyers. A
 Des ouvriers à quatre francs par jour, fardés de « poussier, piquaient le mâchefer des grilles avec de
 longs ringards qu'ils retiraient rouges. La flamme
@@ -640,9 +640,9 @@ onze ans. Il en avait quarante sur ses papiers, beaucoup plus sur sa mine d'homm
 messieurs le gênant pour pelleter du côté du mur, il se jui De
 . de dos au feu; ses guenilles roussies fumaient. Il
 gagnait six francs par jour. PAS
-. arrivèrent au soufllage pour voir bouler, tête première, Mondrot, un porteur sorti hier de l'école du
+. arrivèrent au soufflage pour voir bouler, tête première, Mondrot, un porteur sorti hier de l'école du
 4 age où on lui avait appris que le travail rend heureux, Trois petits camarades le portèrent sous le han-
-4 »gar où l'on criblaït le sable. Le sang d'une écorchure
+4 »gar où l'on criblait le sable. Le sang d'une écorchure
 coulait sur sa figure noircie dans la chute. Il dit: à
 le firent boire, puis coururent vite rattraper leur
 besogne en retard.
@@ -709,13 +709,13 @@ alu travailler chez eux. On fondait dans des fours à
 oufles que nos très vieux ouvriers ont connus. On appelait les hommes dès la fusion prête et ils soufflaient tant
 “qu'il restait du verre dans les pots. Cela pouvait durer
 à ouze heures. quinze heures. Il fallait marcher. On ne
-…_sait pas trop ce qui se passait. Quand les soufileurs
+…_sait pas trop ce qui se passait. Quand les souffleurs
 finissaient, les fourniers revenaient et recommençaient
 à fondre.
 « Encore, il y a trente ans, on réveillait aussi bien les;:
 ouvriers à dix heures du soir qu'à trois heures du matin.
 L'homme venait prendre la canne pour un temps dont
-il ignorait la durée précise; elle dépendait de la quantité de verre, du nombre des soufileurs, de leur activité.
+il ignorait la durée précise; elle dépendait de la quantité de verre, du nombre des souffleurs, de leur activité.
 « Le four à réverbère, permettant une liquéfaction
 [p. 34] continue, a régularisé le travail. Nos coupes de huit
 heures avec relais sont la meilleure organisation possible. Et l'ouvrier gagne. »
@@ -782,7 +782,7 @@ la peine des hommes
 [p. 36] entraient à l'estaminet du Bout du Monde tenu en
 face l'entrée de la Verrerie par Charlier qui vendait de
 la bière d'Armentières amère et de la bière de Charleville plus douce, au goût des gens du Nord ou de l'Est.
-Les verriers blémis tenaient dans leurs mains rudes
+Les verriers blêmis tenaient dans leurs mains rudes
 les grosses chopes de verre blanc pleines de bière sans
 mousse. Las, ils s''appuyaient des deux coudes sur les
 tables vernies; la fatigue écrasait leurs épaules de son
@@ -811,7 +811,7 @@ mise en train de la coupe fraîche. Il alluma sa cigarette
 [p. 37] Vieux routier habile, plein d'expérience directe, il
 con naissait l'augmentation de force des hommes qui
 sympathisent et composait les équipes de caractères
-assortis. Il n'assemblaït jamais à un souffleur le fils de
+assortis. Il n'assemblait jamais à un souffleur le fils de
 son voisin, car de porte en porte les femmes aiment il
 - nourrir des querelles que parfois les hommes sou-
 IL entretint M. Brizet et M. Tavaux de la réparation annuelle du four, arrêtant huit jours la fabrication. — «
@@ -822,7 +822,7 @@ l'année dernière. »
 Un ouvrier le cherchait pour ouvrir un four à recuire.
 On les fermait au cadenas, une aération maladroite ou
 malveillante avant les sept jours de recuisson perdant la
-“ES Chauffés à neuf cents degrés, leur température égalait celle de la bouteille apportée du soufllage et cueillie
+“ES Chauffés à neuf cents degrés, leur température égalait celle de la bouteille apportée du soufflage et cueillie
 à douze cents degrés. Il reste trois cents degrés dans
 les manipulations.
 Une équipe vidait un four refroidi. Les bouteilles en
@@ -838,7 +838,7 @@ l'air empoisonné.:
 
 à la peine des hommes Mes
 [p. 38] Hors du four, un homme prenant les bouteilles tendues les mettait en brouettes roulées au magasin où
-M. Rambaud vérifiait le poids et la contenance: trentedeux onces pour quatre-vingt-deux centilitres.
+M. Rambaud vérifiait le poids et la contenance: trente-deux onces pour quatre-vingt-deux centilitres.
 Des ouvriers les miraient, mettant au premier choix:
 trente-six francs le cent, celles sans bulles ni plis; les
 autres aux choix inférieurs : quinze francs, douze
@@ -848,7 +848,7 @@ cherche d'abord à vendre le stock de bouteilles riches
 aux grandes marques de champagne, très sévères sur
 l'achat de leur verrerie. es.
 M. Brizet y excellait. De janvier à mars, mois précédant la mise en bouteilles de printemps, il expédiait
-quarante mille champenoises par jour à Reims et Épernay où il se rendait deux fois par semaine placer luimême la marchandise. =*à
+quarante mille champenoises par jour à Reims et Épernay où il se rendait deux fois par semaine placer lui-même la marchandise. =*à
 Après preuve sur échantillons de sa résistance à
 la presse hydraulique, la fournée alla au stock empilé tout
 autour de la verrerie sous des hangars de briques dont
@@ -877,7 +877,7 @@ maison Hartmann à qui M. Brizet fournissait chaque
 année cinq cent mille bouteilles. A
 De enfants de l'équipe de nuit arrivaient de La
 Capelle et de Neuve-Maison par le train de sept heures. de
-couchaient, en attendant d'éveiller les soufileurs, RSR
+couchaient, en attendant d'éveiller les souffleurs, RSR
 dans un logis de briques meublé d'une planche inclinée.
 On y étalait des paillasses garnies de foin et de puces. À “4
 et leur litre de boisson, puis jouèrent au bouchon
@@ -912,7 +912,7 @@ attaqués par le mildiou.
 Les manches de sa chemise retroussées sur ses bras
 bruns, il vaporisait sur les plantes souffrantes la liqueur LAS
 
-de cuivre qui le patinaït en statue de bronze.
+de cuivre qui le patinait en statue de bronze.
 Sous le bord baissé de son grand chapeau de paille,
 
 ses y eux bleus visaient plus haut sur la côte Posier, qui
@@ -924,7 +924,7 @@ feuillage vert-de-gris sur l'espace sulfaté. Ils marchaient
 
 Des taches de rouille plumetaient les endroits où le mildiou ne lâchait plus. Minouflet claquait sa langue en
 clignant de l'œil, car moins de feuilles grillées marquaient
-son bien et il n'aimait pas Posier, un républicain. 5502
+son bien et il n'aimait pas Posier, un républicain.
 Minouflet, son réservoir vide, gagnait le chemin où,
 sur sa charrette à deux roues, chauffait au soleil le tonneau de bouillie fabriquée avec trois livres de sulfate,
 une livre ‘et demie de chaux grasse et cent litres d'éau. FLE
@@ -1013,7 +1013,7 @@ ses semelles luisaient au milieu du chemin. Il prit du
 
 pain dans son carnier.
 
-Face à lui, une femme désherbaït un plant. Quand la:
+Face à lui, une femme désherbait un plant. Quand la:
 
 marche de son travail l'eut rapprochée, il lui demanda:
 
@@ -1284,7 +1284,7 @@ entraient aux auberges. — «
 Tiens ta langue, dit le vieux Moreau, tu vendras
 
 point ton vin. Te faudra le boire, mon gars!
-« Je le boiraï, dit Posier, j'aurai point le gosier sec
+« Je le boirai, dit Posier, j'aurai point le gosier sec
 
 de trop dire ce que je pense. Et si tout le monde pensait "Se
 com me moi, on serait tous plus riches. …
@@ -1400,10 +1400,9 @@ pourriture du rot brun, gäièrent le commencement de la vendange. On manquait d
 niriplait la besogne. Les herbagers, les vanniers, les
 laboureurs qui venaient chaque automne après la mois-: si
 - son, restaient cette année chez eux, craignant de ne ini
-de. vien gagner en pays de misère, Les rôdeurs, accou- Sa
-“_tumés à suivre leur cure de raisins, ne manquaient
+de. vien gagner en pays de misère, Les rôdeurs, accoutumés à suivre leur cure de raisins, ne manquaient
 pas.
-Lis grappillaïent ou cherchaïent lembauchage pour se
+Lis grappillaient ou cherchaïent lembauchage pour se
 régaler plus tranquillement.
 On réclamait des mains à son de caisse: deux francs
 cinquante les cueilleurs, trois francs sans le repas du
@@ -1469,13 +1468,13 @@ M. Maiberg goûta le grain dans une caque d'osier où
 Rostchild vidait son panier puis examina le bois jaune Me
 
 la peine des hommes
-[p. 58] Les gouttes vertes du dernier sulfatage grélaient la
+[p. 58] Les gouttes vertes du dernier sulfatage grêlaient la
 feuille saine. Dans l'étendue des plants, les pampres
 mildiousés posaient des tons noirs, les pampres mûrs
 des tons rouges. Sur le grand tapis vert taché tendu sur
 les collines, les routes tissaient des ornements blancs.
 Au bord du chemin, les femmes assises autour des
-; clayeties d'osier, y triaient la récolte, détournant
+; clayettes d'osier, y triaient la récolte, détournant
 le vert et le pourri. Le beau grain rivé, bijou bruni, sur:
 la tige verte tombait sexl dans le panier de choix.
 Le vin de Champagne est soigné de la grappe à la
@@ -1550,7 +1549,7 @@ rouges et des yeux canailles.:
 Son Corsage mince indiquait trop les seins. Dix pas.!
 derrière elle, un homme saoul dormait en marchant,
 achevé par la chaleur.
-Une sirène sonnaït l'approche d'une automobile. La
+Une sirène sonnait l'approche d'une automobile. La
 machine puissante frôla son sommeil, emportant à cent
 kilomètres à l'heure, la vision d'un homme à barbe
 blanche qui clignait les yeux contre le vent de la
@@ -1669,7 +1668,7 @@ d'osier blanc. «
 Le commerce de Reims va perdre. Après la vendange, les vignerons allaient se rhabiller, chercher ce
 qui manque et s'amuser un peu... »
 A la lumière alanguie du soleil penché, on voyait les
-hordons de femmes, panier au bras, descendre dans
+bordons de femmes, panier au bras, descendre dans
 les chemins de craie, derrière les enfants agiles.
 Les grandes vagues vertes des collines de vignes
 rejetaient sur les routes les hommes éreintés de peiner
@@ -1840,7 +1839,7 @@ leur fermentation sous verre les vins de petite carte. La.
 ; mousse, ce qui permettait de finir et de vendre le vin:;
 plus tôt. Les champenoises empilées sur lattes traçaient
 d'un bout à l'autre du cellier l'alignement parfait des
-cubes de goulots et de tessons montés impeecablement
+cubes de goulots et de tessons montés impeccablement
 droits.
 Les grandes cuvées prenaient leur mousse en cave, la
 température basse créait le grain plus fin et l'échappement plus long; les vins activés détonnent, éclaboussent, puis meurent.
@@ -1861,7 +1860,7 @@ crayère aux parois de quarante mètres tapissées de
 champignons noirs. Le brouillard sué par la carrière
 humide matait la lumière de l'orifice étroit. Cinq gale-
 « ries rayonnaient vers d'autres puits striés par l'outil des Se
-._ ancêtres qui taïllèrent là les pierres de leurs maisons
+._ ancêtres qui taillèrent là les pierres de leurs maisons
 disparues. Dans les berceaux creusés aux parois vieil-
 … lissaïent les masses de bouteilles dont on ne voyait que des
 4 les premiers rangs vêtus d'une moisissure épaisse. Les et
@@ -2030,7 +2029,7 @@ mais ces vieux, satisfaits, rebutent tout groupement
 libre. L' «
 Association des tonneliers et ouvriérs de caves »
 n'est qu'une société d'agrément docile aux négociants.;
-Moins pénétrés de servilité, les travailleurs calculeraïent
+Moins pénétrés de servilité, les travailleurs calculeraient
 qu'une maison qui réalise plusieurs millions de bénéfice
 par an, peut augmenter ses salaires. La baisse venue, « il serait trop tard pour l'exiger. L'homme à cent sous
 par jour perdait sa chance de rectifier la répartition
@@ -2218,7 +2217,7 @@ fermentation a converti le sucre du vin en alcool; il est
 demande huit pour cent de liqueur; l'allemand, dix. Les
 Russes, aimant la sucrerie comme des ours, vont
 jusqu'à vingt pour cent. Il faut aux Anglais un vin sans
-défaut, qui se suflise avec ses qualités propres, développées par les années de cave, le sucre n'intervenant
+défaut, qui se suffise avec ses qualités propres, développées par les années de cave, le sucre n'intervenant
 pas pour en masquer les vices.
 
 Des machines en métal argenté permettent le dosage
@@ -2267,7 +2266,7 @@ de l'atelier d'habillage. Tous passaient, mélés, sous
 
 l'arcade en pierre de taille de la grande entrée ornée
 de l'inscription dorée: « Hartmann et Ci° ». Leur
-foule en habits pauvres déparaïit le décor magnifique
+foule en habits pauvres déparait le décor magnifique
 des bâtiments luxueux. Aucun vêtement corporatif
 
 ne signalait les cavistes. La casquette seule leur était
@@ -2340,7 +2339,7 @@ times sous la capsule et de confier le secret aux gar- |..
 pre M. P.-K. Hartmann conduisait plus sérieusement sa
 
 la peine des hommes SCI
-[p. 86] publicité. IL approvisionnaït ses vendeurs à la commission en France et ses agents en gros à l'étranger, de
+[p. 86] publicité. IL approvisionnait ses vendeurs à la commission en France et ses agents en gros à l'étranger, de
 couteaux de poche, de seaux à glace en simili-argent,
 de tableaux-réclame sur carton glacé.
 Leur exposition rétrospective ornait le mur au pied
@@ -2352,7 +2351,7 @@ avant de clouer le couvercle inscrit au feu W. N. Bal
 combe. London.
 D'autres portaient des noms de pays lointains:
 Mexico.
-New-York. Johannesburg. Des vanniers, maniant une alène d'acier, épaisse
+New-York. Johannesburg. Des vanniers, maniant une alêne d'acier, épaisse
 comme une corne de bœuf, liaient d'osier rouge les
 paniers blancs pour l'expédition continentale.
 L'odeur du bois roussi venait du fourneau où un
@@ -2439,7 +2438,7 @@ mangé son pain. Montant sur sa machine qui sifflait,
 au pas derrière le pilote, il retourna à Calais Triage,
 chercher les wagons attendus.
 Les champagnes embarquaient dans l'avant-port, en
-face le hangar Paul Devot où s'effectuaient toutes les
+face le hangar Paul Dévot où s'effectuaient toutes les
 opérations et écritures de cette marchandise voyageant
 en régie.
 Le bureau de la douane touchait celui du chemin de
@@ -2623,7 +2622,7 @@ solennités officielles.
 Les trois captains goûtèrent encore un moment la
 forte joie de se regarder sans rien dire, puis Mr. Harry
 Pimple et son secrétaire continuèrent leur route vers le:
-bout de la jetée d'où ils pêchaïent leur repas dans le. A
+bout de la jetée d'où ils pêchaient leur repas dans le. A
 Un chien aurait sauté sous leur bras arrondi en cerceau, car ils marchaient à la manière « smart » de
 
 [p. 95] Londres, semblant porter sous chaque aisselle un très
@@ -2823,7 +2822,7 @@ pas s'y fier. Le personnel redoutait les taquineries de
 
 ce mal-venu. M. Alphonse Sirop le surnommait le Péril
 
-Jaune à cause de son beau teint citron et de la sournoïserie de ses approches. M. Lévèque, moins venimeux,
+Jaune à cause de son beau teint citron et de la sournoiserie de ses approches. M. Lévèque, moins venimeux,
 exaspérait ses subalternes sans méchante intention.
 Encombrant leur travail, il les talounaïit pour des choses
 mesquines. Son bourdonnement donnait envie de l'écraser comme une mouche.
@@ -3119,7 +3118,7 @@ en sifflement de bête furieuse.
 Des conducteurs descendaient tenir leurs chevaux?
 À effrayés. Dans « Great Tower Street », où les attelages
 chargés aux docks de « Lower Thames » ont un mal
-d'enfer à remonter la pente pavée de grès, l'encombrement eflila la colonne.
+d'enfer à remonter la pente pavée de grès, l'encombrement effila la colonne.
 La voix jeune de l'officier donna un ordre; le vieux
 « … sergent le répéta à voix rauque. L'effort de crier fit
 vaciller son bonnet à poil.
@@ -3152,7 +3151,7 @@ La firme importait et exportait, en bouteilles et en
 cercles, les Portos, Sherries, Clarets, Hocks, Brandies, À
 Whiskies, Champagnes et toutes les choses bonnes à
 boire dans le monde entier. 5%
-L'office de Saint-Edward's lane voyait les grosses cargaisons venues par Anvers, les affrétements pour les
+L'office de Saint-Edward's lane voyait les grosses cargaisons venues par Anvers, les affrètements pour les
 colonies britanniques et l'entreposage aux docks. Les
 
 [p. 111] caves ouvrant au ras du trottoir leur grille ouvragée ne contenaient que des échantillons dédouanés servant de
@@ -3166,7 +3165,7 @@ a reine! »
 Les vins d'Australie signalaient leur infériorité
 par des appels au sentiment national: « Support the Colonies ».
 La banderole de Hartmann:
-Bille Passe avant meïllor » enrubannaït une bouteille
+Bille Passe avant meïllor » enrubannait une bouteille
 en émail d'or sur laque blanche.
 Tous ces produits attestaient: « special appoint-
 1 ment » leur consommation par la famille royale, ce qui
@@ -3200,7 +3199,7 @@ poigne brusque la batterie des quatre leviers de pompe
 — « Mild and bitter », demanda Tom Sheperd. Le
 barman mêla un jet de bière douce à un jet de bière.
 . amère et posa devant le livreur la chope de nickel où
-la mousse bombaiït, puis il asséna la monnaie à rendre « d'un coup de plat de main comme s'il tuait une
+la mousse bombait, puis il asséna la monnaie à rendre « d'un coup de plat de main comme s'il tuait une
 mouche.
 Des tonnelets en verre tendaient leurs robinets d'étain
 où il tira du « scotch whisky » pour deux femmes hissées sur le perchoir des tabourets..
@@ -3318,8 +3317,7 @@ lui, la porte ouverte.
 Lord Pimkins ajusta son monocle: guidant le rond
 
 de verre sous le sourcil, il l''emboîta par écarquillements
-successifs entre la pommette et l'arcade; la bouche sui-
-É … vant le même mouvement, s'ouvrait et se fermait. IL
+successifs entre la pommette et l'arcade; la bouche suivant le même mouvement, s'ouvrait et se fermait. IL
 semblait essayer de happer au vol les mouches attirées
 par la lumière.
 Assuré de la solide position de son morceau de verre,
@@ -3371,7 +3369,7 @@ Elle comprenait cela très bien; à son geste, un cab,
 Les Anglaises offraient leurs grands yeux candides,
 leur peau fine et leur corps maigre, vêtu à dessein a
 
-. Les Luxembourgeoïises, plus exactement moulées,
+. Les Luxembourgeoises, plus exactement moulées,
 
 tendaient de toute la force de leur chair opulente les ‘se
 … courbes pures des costumes tailleur.
@@ -3418,7 +3416,7 @@ colère de Dieu:;
 relèverai tes pans sur ton visage... Je montrerai ta
 nudité aux nations. et ta honte aux royaumes! »
 Mabel causait à deux jeunes gens qui biberonnaient
-les païlles d'un « lemon squash ». Un col garçon présentait le visage frais de cette fine anglaise souriante,
+les pailles d'un « lemon squash ». Un col garçon présentait le visage frais de cette fine anglaise souriante,
 vêtue de noir. à
 
 Ni [p. 121] pas un cheveu fou ne rompait la discipline de sa
@@ -3637,7 +3635,7 @@ pages leurs cuvées réservées, dry, brut, nature, extra
 Humdrum. Ces messieurs exécraient la fantaisie qui
 
 vicie les fortes habitudes. Leur marque favorite étaitle 1 FER
-Hartmann and Private Cuvee. Extra sec 19. vendue CE « y
+Hartmann and Private Cuvée. Extra sec 19. vendue CE « y
 
 8 shellings 3 par W. N. Balcombe et cotée à Pau
 
@@ -3806,7 +3804,7 @@ tour du monde. »
 Le révérend Humdrum joignit ses mains sur son
 genou et ouvrit grande sa bouche noire habituée à précher les foules.
 « Tant vaut la chaussure, tant vaut l'homme. »
-— « Que penseriez-vous de toasts aux anchoïs? »
+— « Que penseriez-vous de toasts aux anchois? »
 Présenter parmi les bouteilles pleines, une bouteille
 payée et inachevée à une autre table, n'intimidait pas «
 Angelo Bozzoni. Ici, il jouait franc jeu, ces messieurs
@@ -3816,7 +3814,7 @@ d'anchois rouges d'épices, sur des croûtes grillées.
 Les trois gentlemen prirent une attitude extrêmement
 correcte, assis raides, deux pieds à terre et mangèrent, silencieux.
 Hanz Becker alignait au bord du tapis les bouteilles
-vides soufilées par les verriers d'Hornis. W. N. Balcombe les reprenait pour trois pence la douzaine.
+vides soufflées par les verriers d'Hornis. W. N. Balcombe les reprenait pour trois pence la douzaine.
 Lord Pimkins allongeant le bras pour prendre sam
 coupe, tomba court. Il croyait la table plus près. Hanz:
 Becker la rapprocha.

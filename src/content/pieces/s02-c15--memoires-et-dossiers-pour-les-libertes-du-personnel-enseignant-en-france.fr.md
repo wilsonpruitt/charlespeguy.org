@@ -123,7 +123,7 @@ Il chercha à corser son acte d'accusation, et c'est alors
 qu'il commit un acte particulièrement grave pour un préfet.
 Il fit appeler dans son cabinet M. Gourdon, inspecteur
 primaire; il commença par lui dire qu'il n'était pas content
-de lui, lui reprochant de ne pas insufller suflisamment l'esprit laïque à ses instituteurs; il l'invita à demander son
+de lui, lui reprochant de ne pas insuffler suflisamment l'esprit laïque à ses instituteurs; il l'invita à demander son
 changement. M. Gourdon, qui depuis longtemps est
 à Limoges où il est estimé de tout le monde, fut un peu abasourdi de la sortie que lui faisait le préfet. Il se réclama
 des appréciations infiniment flatteuses des prédécesseurs de
@@ -194,7 +194,7 @@ M. LE Ministre. — Messieurs, je passe aux incidents qui
 ont été la cause véritable de l'interpellation que M. Lavertujon vient de développer devant vous.
 
 [p. 7] A la date du 13 mars dernier, paraissait un mouvement
-dans le personnel de l'enseignement primaire de la HauteVienne. Aussitôt des protestations s'élevaient dans certains
+dans le personnel de l'enseignement primaire de la Haute-Vienne. Aussitôt des protestations s'élevaient dans certains
 milieux; une certaine émotion se produisait à Limoges, des
 polémiques très vives s'engageaient dans la presse locale et
 même dans la presse parisienne.
@@ -444,7 +444,7 @@ l'inévitable et douloureux conflit de devoirs que la discordance présente du m
 dans la vie intime et familiale, je les plains plus encore
 
 [p. 14] que je ne les méprise. L'Église, et c'est son droit,
-triomphe de ces contradictions; mais peut-être commetelle en cela quelque imprudence, car elle souligne ellemême la gravité des conflits de conscience que suscite
+triomphe de ces contradictions; mais peut-être commetelle en cela quelque imprudence, car elle souligne elle-même la gravité des conflits de conscience que suscite
 la persistance de la tradition religieuse. Et l'implacable
 calcul politique par lequel elle met en scène ces mystères
 mêmes de la vie de famille qui devraient lui être le plus
@@ -798,7 +798,7 @@ maître s'exprime en ces termes
 pour dent.
 « Et moi je vous dis: ne résistez point au mal, mais si quelqu'un te frappe à la joue droite, présente-lui aussi
 l'autre.
-« Et si quelqu'un veui plaider contre toi et t'ôter ta robe,
+« Et si quelqu'un veut plaider contre toi et t'ôter ta robe,
 laisse-lui encore le manteau.
 « Et si quelqu'un veut te contraindre d'aller avec lui une:
 lieue, vas-en deux. «
@@ -1047,7 +1047,7 @@ les dangers, de se laisser jeter sur le pavé et de signer
 quand même; il ne manque pas, parmi nos adversaires,
 de bons apôtres pour nous donner ces conseils désintéressés. Ces conseils, je les trouve excellents à ne pas
 suivre; ma poltronnerie — puisque poltronnerie il y a
-— a d'ailleurs des limites: si mes articles contenaïient
+— a d'ailleurs des limites: si mes articles contenaient
 jamais une diffamation à l'égard d'un particulier, ou
 des propos subversifs et immoraux suséeptibles de tomber sous le coup des justes lois, qu'on me poursuive;
 on verra que je ne me terrerai pas, que je ne me déroberai pas derrière notre camarade gérant. Je connais
@@ -1258,7 +1258,7 @@ vingt francs dans le tronc de la veuve à la prochaine tenue
 solennelle de la loge maçonnique. Belle et unique occasion; )
 dont il voudra profiter, en faveur des frères et amis, pour
 faire pleuvoir sur le temple une manne inattendue et pour
-prélever sur un profane, en faveur des chers afliliés, un
+prélever sur un profane, en faveur des chers affiliés, un
 tribut extraordinaire.
 EMILE OLIVIER ES à
 Archiprètre de Sens
@@ -1578,8 +1578,7 @@ tiques, ont savouré, comme elle le méritait, la phrase
 où M. l'abbé Olivier me déclare qu'il persiste à trouver
 
 4 commentaire ». Cette phrase est un pur chef-d'œuvre
-de casuistique. En bon français, cette phrase alam-…
-biquée et entortillée signifie simplement que ma tra=
+de casuistique. En bon français, cette phrase alambiquée et entortillée signifie simplement que ma tra=
 
 [p. 53] duction est exacte, mais que mon commentaire, mon
 interprétation du texte évangélique ne l'est pas. Autrement dit, l'Évangile dit bien: « Ne résiste point à la
@@ -1692,7 +1691,7 @@ termes clairs et indiscutables. Mais, alors, quel doit
 être, au moment de la levée des conscrits, le rôle du
 prêtre opportuniste qui trouve trop radicale et trop
 subversive la pure doctrine évangélique, mais qui veut
-pourtant faire entendre quelque écho, si affaibli soitil,
+pourtant faire entendre quelque écho, si affaibli soit-il,
 de la parole du maitre galiléen? Son devoir est tout
 tracé. Il doit rappeler à ces jeunes hommes que l'idéal
 à atteindre c'est la fin de toute haine nationale, de toute »
@@ -1789,7 +1788,7 @@ occupaient Jérusalem: ce furent les cmæisades. Lors de
 [p. 60] la première, il y eut un tel carnage d'infidèles que dans
 l'un de leurs temples, le sang s'élevait jusqu'à la bride
 des chevaux, à quelques pas de l'endroit où avait été
-“304 crucifié celui qui avait apporté au monde l'Évangile de
+crucifié celui qui avait apporté au monde l'Évangile de
 fraternité universelle. Rappellerai-je les massacres
 d'Albigeois, les milliers de victimes de l'Inquisition, les
 horreurs de la Saint-Barthélemy allumées par les prédications des moines? A quoi bon puisqu'il n'y a pas un

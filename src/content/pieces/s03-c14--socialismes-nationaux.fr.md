@@ -34,7 +34,7 @@ peuple, au premier acte surtout, demeure presque un
 modèle du genre. Mais Gémier manqua de constance.
 en dix minutes.
 
-La situation de Gémier au Théâtre de la Renaïssance
+La situation de Gémier au Théâtre de la Renaissance
 n'est pas sans analogie avec la situation que nous
 avons aux Cahiers. On nous dit qu'il veut former un.
 public de spectateurs comme ici nous formons un public
@@ -184,7 +184,7 @@ d'historiens ont conté la démocratie, le peuple souverain, le peuple roi.
 Le peuple est environné de gens —
 
 Le roi est environné de gens qui ne pensent qu'à
-divertir le roi, et l'empécher de penser à lui. Car il est
+divertir le roi, et l'empêcher de penser à lui. Car il est
 malheureux, tout roi qu'il est, S'ily pense.
 
 Voilà tout ce que les hommes ont pu inventer pour se
@@ -302,10 +302,10 @@ personnes de grande condition, qu'ils ont un nombre de
 personnes qui les divertissent, et qu'ils ont le pouvoir de
 se maintenir en cet état.
 
-[p. 14] Prenez-y garde. Qu'est-ce autre chose d'être surintendant, chancelier, premier président, sinon d'étre en
+[p. 14] Prenez-y garde. Qu'est-ce autre chose d'être surintendant, chancelier, premier président, sinon d'être en
 une condition où l'on a dès le matin un grand nombre
 de gens qui viennent de tous côtés pour ne leur laisser
-pas une heure en la journée où ils puissent penser à euxmêmes? Et quand ils sont dans la disgrâce et qu'on les
+pas une heure en la journée où ils puissent penser à eux-mêmes? Et quand ils sont dans la disgrâce et qu'on les
 renvoie à leurs maisons des champs, où ils ne manquent
 ni de biens, ni de domestiques pour les assister dans
 leurs besoins, ils ne laissent pas d'être misérables et
@@ -327,7 +327,7 @@ et veuille toujours étre tendu, il n'en sera que plus sot,
 parce qu'il voudra s'élever au-dessus de l'humanité, et il
 nest qu'un homme, au bout du compte, c'est-à-dire
 capable de peu et de beaucoup, de tout et de rien: il
-est niange, ni béte, mais homme.]
+est niange, ni bête, mais homme.]
 
 Les hommes s'occupent à suivre une balle et un lièvre;
 c'est le plaisir méme des rois.
@@ -695,7 +695,7 @@ vendais la brochure pour un sou.
 
 [p. 31] Le Jaurès à qui on demandait tant de travail gratuit,
 dont on monnayait la gloire, — pour le bien du Mouvement, je le sais, mais dont on monnayait la gloire, —
-était pourtant le Jaurès de la Dépéche et le Jaurès de
+était pourtant le Jaurès de la Dépêche et le Jaurès de
 l'article aujourd'hui inculpé.
 Comme cet âge est mort, et comme les amis de
 Lagardelle, que je ne confonds pas avec son entourage,
@@ -851,7 +851,7 @@ informées, assurent que l'État français fait de sérieuses
 il peut acheter des allumettes sur le marché international, au lieu de les faire fabriquer dans ses manufactures.
 Enfin l'idée, si fortement médiévale, du juste prix
 s'est si fortement maintenue dans la jurisprudence
-anglaise que nous la trouvons appliquée aux ÉtatsUnis dans les relations des gouvernements avec les
+anglaise que nous la trouvons appliquée aux États-Unis dans les relations des gouvernements avec les
 compagnies de chemins de fer. Il y a une trentaine
 d'années, la Cour suprême décidait (2) que, d'après la
 common law, les pouvoirs publics peuvent fixer des
@@ -1053,7 +1053,7 @@ pas que l'état ‘arriéré qu'il signale dans les usines
 anglaises, provient surtout de la formation de l'ouvrier
 anglais. En Amérique, tout le monde est animé d'un
 même esprit progressif; en Allemagne, la routine des
-ouvriers a été vaineue grâce à la formation spéciale des.:
+ouvriers a été vaincue grâce à la formation spéciale des.:
 ingénieurs sortis des écoles scientifiques et à l'exacte
 discipline militaire imposée à tout le monde.
 Pour l'Angleterre, nous devons continuellement nous
@@ -1396,7 +1396,7 @@ grève assez mystérieuse, qui a commencé et s'est
 terminée si bien à point que des gens du pays ont cru
 y reconnaître la main du gouvernement; — enfin les
 menaces de grève générale que font les mineurs,
-rendent les plus grands services à M. WaldeckRousseau que les modérés n'osent renverser.
+rendent les plus grands services à M. Waldeck-Rousseau que les modérés n'osent renverser.
 Cette déviation de l'action ouvrière conduit les
 travailleurs à penser qu'au lieu de discuter avec leurs
 patrons sur leurs intérêts économiques, il serait beaucoup plus avantageux pour eux de s'adresser aux
@@ -1719,7 +1719,7 @@ cette fois-ci: « Le gouverneur, dit-il, a reçu il y a un mois
 un télégramme du ministre de la police ordonnant de vous interdire l'entrée du territoire russe. Il n'est pas douteux qu'il s'agisse de vous; l'ordre indique vos nom et prénoms,
 votre titre même de docteur en philosophie ».. Stupéfait,
 je demande la raison de la décision prise contre moi; mon
-interlocuteur sourit: « Ce n'est pas l'usage en Russie, ditil, de donner aucune explication en pareil cas. » Cependant
+interlocuteur sourit: « Ce n'est pas l'usage en Russie, dit-il, de donner aucune explication en pareil cas. » Cependant
 j'allègue ma qualité de professeur envoyé en mission par
 
 Université de Paris, je montre les lettres données par
@@ -1761,7 +1761,7 @@ généreuse nature: il a dû être arrêté, condamné peut-être;
 on a dû saisir chez lui ma lettre, et, dans cette lettre purement amicale, sans contenu politique, découvrir des sous-\
 entendus mystérieux et compromettants: Cest la seule,
 
-[p. 67] explication que je puisse conceyoir de la mesure prise
+[p. 67] explication que je puisse concevoir de la mesure prise
 contre moi.
 Vers dix heures du soir, je quitte un moment ma cabine
 pour regarder briller dans la nuit les lumières de Vladixostock. Accoudé sur le bastingage, tout près de ma porte,

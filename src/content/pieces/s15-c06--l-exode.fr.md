@@ -117,7 +117,7 @@ malgré la conquête étrangère, à prolonger son souvenir
 et son esprit dans le pays qui n'était plus français.
 Partir... mais partir, n'était-ce pas faire place nette
 devant les hommes d'outre-Rhin? leur ouvrir l'Alsace
-comme un bief qui se remplirait peu à peu et qui peutêtre se déverserait plus tard, en un nouveau torrent,
+comme un bief qui se remplirait peu à peu et qui peut-être se déverserait plus tard, en un nouveau torrent,
 sur la France? Rester... mais, en restant, combien de
 temps pourrait-on garder la tradition intacte? les fils la
 sauveraient-ils en eux'aussi facilement que les pères,
@@ -555,7 +555,7 @@ séparation d'avec la France, Bischwiller ne s'est pas
 fut d'abord, non pas la misère: on l'a évitée
 en fuyant devant elle, — mais la désolation, dans
 le sens originel des livres sacrés, le vide, l'abandon,
-— une malédiction qui avait passé, destructrice [p. 41] peutêtre de l'avenir même. Puis, ceux des fabricants qui
+— une malédiction qui avait passé, destructrice peut-être [p. 41] de l'avenir même. Puis, ceux des fabricants qui
 étaient restés, essayèrent de reprendre courage, se
 remirent au travail; et quelques-uns sont venus à bout,
 tant bien que mal, des difficultés créées par la situation nouvelle. Au bon temps, deux fois par année,
@@ -731,7 +731,7 @@ véhiculer les petits quand ils étaient fatigués C'était
 en Le père ne trouvait plus de travail régulier làbas, ses six frères avaient été soldats français; il ne
 voulait plus rester. Il aurait bien pu emprunter quelque
 argent pour voyager d'une autre manière; mais il aurait
-fallu, pour cela, parler, écrire, apitoyer, attendre, [p. 47] peutêtre aussi se priver d'un plaisir très alsacien: celui de
+fallu, pour cela, parler, écrire, apitoyer, attendre, peut-être [p. 47] aussi se priver d'un plaisir très alsacien: celui de
 montrer aux camarades de quoi on est capable, pour
 venir les rejoindre... Ils firent la route en trente-trois
 jours. A la frontière, le douanier français était de
@@ -915,7 +915,7 @@ Dominique Didelot curé Pfallzbourg, frappez par le glaive
 Brazl, ministre de la Parole de Dieu en l'Église réformée dudit
 Pfallzbourg; « Colonne de Diamant érigée sur le cénotaphe, ou
 tombeau vide basti par Est. Bouchard, hérétique, à trois
-facultés de médecine, grec et poésie, enrichie de notes et apostilles », par te R. P. Nie. Oudé de la Compagnie de Jésus, Ponl-à-
+facultés de médecine, grec et poésie, enrichie de notes et apostilles », par te R. P. Nie. Oudé de la Compagnie de Jésus, Pont-à-
 Mousson, Dans la Religion prétendue mourante, le R. P. Oudé
 appelait déjà Bouchard ce « médecin huguenot... plus propre à
 faire mourir les âmes qu'à ressusciter les corps..., qui tranche de
@@ -1256,7 +1256,7 @@ municipalité avec le fisc: la ville payait francs par
 an à l'État français pour participation aux frais de
 
 [p. 68] casernement; les Allemands, maintenant, demandent
-4.000 francs. Aujourd'hui, discussion avec la souspréfecture: le nouvel instituteur catholique ne sait pas
+4.000 francs. Aujourd'hui, discussion avec la sous-préfecture: le nouvel instituteur catholique ne sait pas
 le français, or, plus du tiers des élèves ne comprend
 pas un mot d'allemand, les deux autres tiers ne savent
 ni lire ni écrire cette langue... Au collège, on ne fut pas
@@ -1328,7 +1328,7 @@ plus loin, à Lunéville ou à Baccarat... Un millier de
 personnes environ sont parties, sur trois mille à trois
 mille cinq cents que comptait Phalsbourg avec ses
 dépendances. Depuis, peu à peu, les vides ont été
-comblés: des gens sont venus d'alentour, de la campagne, se repliant sur la ville, ou de plus loin, d'audelà du Rhin, employés de l'administration, sousofficiers rengagés; quelques boutiquiers aussi. Image
+comblés: des gens sont venus d'alentour, de la campagne, se repliant sur la ville, ou de plus loin, d'au-delà du Rhin, employés de l'administration, sous-officiers rengagés; quelques boutiquiers aussi. Image
 assez exacte de la population ainsi défaite et refaite:
 on ne trouve plus dans le Conseil municipal les noms
 
@@ -1465,7 +1465,7 @@ siècle, dans Belfort, chantier permanent, les constructions militaires se press
 
 [p. 79] « Quartier du Moulin », « Quartier de l'Hôpital
 », « Quartier à droite de la Porte de France », « Quartier
-à gauche de la Porte de France », pavillon pour les officiers de cavalerie, pavillon pour les officiers d'infanterie, arsenal, manège pour la garnison... Un aprèsmidi d'octobre 1790, contre les officiers du Royal-
+à gauche de la Porte de France », pavillon pour les officiers de cavalerie, pavillon pour les officiers d'infanterie, arsenal, manège pour la garnison... Un après-midi d'octobre 1790, contre les officiers du Royal-
 Liégeois dont les cris vouaient « au diable la nation/»,
 la résistance civique fut menée par 1' « inspecteur des
 bâtiments du district », un Strasbourgeois de naissance, carrure et coeur de soldat: Kléber; en 1814» dans
@@ -1795,7 +1795,7 @@ appréhension: la main-d'oeuvre y était moins coûteuse,
 les ouvriers vivaient d'un peu de fromage et de café,
 touchaient franc par jour (au lieu de 3 francs ou
 3 francs à Mulhouse), les patrons, pourvu qu'ils fussent
-actifs et entreprenants, même s'ils n'avaient pas d'argent, commençaient à en trouver. Aussi bien les filatours et tisseurs ne représentaient pas toute l'industrie
+actifs et entreprenants, même s'ils n'avaient pas d'argent, commençaient à en trouver. Aussi bien les filateurs et tisseurs ne représentaient pas toute l'industrie
 mulhousienne; et, pour d'autres, la situation n'était pas
 moins grave, ou l'était plus encore. Les constructeurs
 de machines n'avaient peut-être rien à craindre en ce
@@ -2185,7 +2185,7 @@ la Marseillaise, rue Quand-Même. Tous les jours,
 le Mûlhauser Tagblatt arrive par ballots. Le patois dans
 les rues, non pas le patois d'ici, déjà roman, un peu
 vosgien, avec des intonations traînantes, mais le patois
-de l'autre côté, des yô! dont le circonflexo s'allonge à
+de l'autre côté, des yô! dont le circonflexe s'allonge à
 n'en plus finir, et nos jurons d'Alsace sonores comme
 des tambours, et les appellations familières entre Haut*
 Rhinois et Bas-Rhinois: « Overlânderl Unterlânder! »
@@ -2221,7 +2221,7 @@ leur entretien, l'un d'explication, l'autre de consolation:
 — Nous avons fait Belfort. »
 
 [p. 109] Quand la garnison française sortit de Mclz, dans la
-matinée du 29 octobro 1870, les Messins, si désespérés
+matinée du 29 octobre 1870, les Messins, si désespérés
 qu'ils fussent, ne mesuraient pas encore toute l'étendue
 de leur malheur. Avec ces convois de soldats déjà
 désarmés que des sous-officiers conduisaient aux avantpostes pour les « livrer » à l'ennemi, les Messins
@@ -2319,7 +2319,7 @@ doute l'autorité du maître-échevin s'évanouit, puis son
 titre même; mais, de cette vie civique d'autrefois, des
 souvenirs demeurèrent, prêts à se réveiller aux époques
 de crise, comme les visions d'enfance dans un soudain
-péril. Le vieux titre échcvinal, à une heure tragique,
+péril. Le vieux titre échevinal, à une heure tragique,
 d'instinct, le peuple messin le retrouva. « Notro mattreéchevin», ce fut, un jour, Félix Maréchal, le maire
 de 1870... La lignée des caractères s'était perpétuée. Égal
 amour de l'ordre et de la liberté, dévouement passionné
@@ -2339,7 +2339,7 @@ ville. S'il voulait rester à Metz, surtout s'il voulait
 convertir cette protection en souveraineté, il lui faudrait,
 comme à ses prédécesseurs, pour assurer son pouvoir,
 pour appuyer le Roy sur la Loy, l'autorité dévouée des
-gens de justice. Aussi, dès Henri cnvoya-t-il à
+gens de justice. Aussi, dès Henri envoya-t-il à
 Metz un « président royal », président sans présidés,
 d'abord, mais qu'entourèrent bientôt un greffier et des
 huissiers, puis un procureur général, puis des gradués.
@@ -2656,7 +2656,7 @@ général, Af. Poulet, avocat général à Alger(depuis le avril 1831),
 mats, précédemment, substitut du procureur général à Metz;
 M. Godelle, avocat général à Metz, passa aussi, comme procureur
 général, à Nancy. (i) Décrets du 3o mars et du a3 juin 1872: MM. Limbourg [de Florange], président honoraire; Gougeon, de Turmel [de Metz];
-Dufour, De nengeot [de Bar-le-Duc] et Viliard [de RethelJ, conseillers honoraires. (M. Gougeon avait déjà l'honorartat à Metz avant
+Dufour, De nengeot [de Bar-le-Duc] et Viliard [de RethelJ, conseillers honoraires. (M. Gougeon avait déjà l'honorariat à Metz avant
 la guerre). 11 faut ajouter à cette liste des « Messins » devenus
 « honoraires » à Nancy: M. Grand, qui ne se trouve pas dans ces
 décrets (je ne sais pourquoi, car, retraité comme M. de Turmel ou
@@ -2932,7 +2932,7 @@ La population messine d'avant la guerre ne comprenait guère que des originaires
 qu'il y eût alors à Metz 1 i/a 0/0 d'habitants venus
 d'Allemagne; tous les autres, sauf quelques excep-
 
-(1) Le Nouvelliste d'Alsace-Lorralne, du 11 janvier
+(1) Le Nouvelliste d'Alsace-Lorraine, du 11 janvier
 (a) Discours de Paul Bezanson au Reichstag, mars
 (S) Nous savons ce que nous perdons, disait, à cette époque,
 un haut fonctionnaire allemand de Metz, et nous connaissons
@@ -2983,7 +2983,7 @@ pleines de passé, d'autant plus pénibles qu'elles sont
 plus bizarres: « Compagnon, Colonel Potier », « De
 Richard d'Aboncourl, Major a. D., Lille Qraf de
 la Rochethulon, General, Paris », « Maizières, Brben
-« Michel Bmil, Haaptmann, Lorlent, Frankr. » (i); nonseulement parce que les petites étoiles, c'est Pont-à-
+« Michel Bmil, Haaptmann, Lorlent, Frankr. » (i); non-seulement parce que les petites étoiles, c'est Pont-à-
 Mousson, c'est Bar-le-Duc, c'est Verdun, c'est Vitry-le-
 François, c'est Paris, c'est Nancy, et encore Nancy, et
 toujours Nancy; mais simplement parce que ces maisons, c'étaient, autrefois, la maison Pierson, la maison
@@ -3221,7 +3221,7 @@ laborieux, de mains calleuses habituées à faire jaillir la
 richesse des flancs de la terre... Vous doublerez notre
 production et notre commerce; vous nous initierez à
 vos industries... Algérie Alsacefor evert » (i) L'opinion pourtant ne fut pas unanime. M. Raudot, député de
-l'Yonne, se fit, devant l'Assemblée Nationale, le porteparole des prudents et des sceptiques. Offrir aux Alsaciens et aux Lorrains des facilités particulières en
+l'Yonne, se fit, devant l'Assemblée Nationale, le porte-parole des prudents et des sceptiques. Offrir aux Alsaciens et aux Lorrains des facilités particulières en
 Algérie, c'est « exciter ces populations si patriotiques à
 quitter l'Alsace et la Lorraine », au lieu qu'en restant
 « elles y seraient un obstacle aux projets des Allemands
@@ -3321,7 +3321,7 @@ durer un an ou deux, peut-être davantage, un crédit de
 5.000 francs, pourraient obtenir des concessions avec propriété
 immédiate. Mais le titre II permit d'accorder des concessions à
 tous les Français, Alsaciens ou non, ayant ou n'ayant pas de
-ressources, moyennant un loyer de frane par an et à la condition
+ressources, moyennant un loyer de franc par an et à la condition
 que la toute-propriété des terres n'appartiendrait aux concessionnaires qu'après une résidence effective de neuf ans et la mise en
 culture de leur concession. — Voir Annexe VI, le texte de la loi
 du septembre et celui du décret du octobre.
@@ -3650,7 +3650,7 @@ ses magasins le plus abondamment possible: 600 paires
 de guêtres en drap, 800 capuchons en drap noir, des
 capotes d'infanterie, des guêtres blanches, des vareuses,
 des pantalons, des blouses, des tuniques, par milliers.
-Quand l'administration militaire ne fournit pas ellemême, c'est toujours elle qui transporte. De temps en
+Quand l'administration militaire ne fournit pas elle-même, c'est toujours elle qui transporte. De temps en
 temps, un convoi d'artillerie arrive, apportant un peu
 de tout cela, et des brouettes, des pelles, des pioches,
 des matelas, et des vêtements de femmes et d'enfants,
@@ -4007,7 +4007,7 @@ beaucoup de colons de la colonisation. Ci, une population mal recrutée aurait c
 résistance moindre, Haussonvillers s'est maintenu, et
 la poussée des Arabes qui, depuis plusieurs années,
 achetant ou louant, reprennent sur Haussonvillers de
-leurs anciennes terres, serait encore plus forte et peutêtre plus inquiétante sans ce fonds de colons solides,
+leurs anciennes terres, serait encore plus forte et peut-être plus inquiétante sans ce fonds de colons solides,
 venus* d'Ettendorf, d'Artolsheim, de Garrebourg, de
 Domnom, d'Eckarlswiller, de Schorbach.
 
@@ -4188,7 +4188,7 @@ lorraine; parler de Wissembourg avec M. Eininger,
 de Saverne avec M. Streicher, de Trimbach avec Kast
 
 [p. 176] l'exode-
-Mathieu, d'Etlendorf avec Muller Xavier, le gardechampêtre, et, tout en causant, répondre par un salut
+Mathieu, d'Etlendorf avec Muller Xavier, le garde-champêtre, et, tout en causant, répondre par un salut
 militaire aux Arabes qui passent, les jambes pendantes,
 sur leurs mules, suivre longuement du regard, dans le
 crépuscule d'Orient, le jeune pâtre biblique qui conduit
@@ -4198,7 +4198,7 @@ journée est finie; depuis longtemps, les Kabyles sont
 remontés vers leurs gourbis; dans la rue, l'obscurité
 profonde et le silence; la promenade du soir. Quelques
 formes humaines, que je devine mal, et des voix. Des
-voix, avec les intonations, tes idiofismes, tout l'accent
+voix, avec les intonations, tes idiotismes, tout l'accent
 de chez nous. «... Comment, une grande fille comme
 toi qui veut être méchante? Quand tu n'es pas sage, je
 te laisse dehors... Si la soeur de Froeliger ira à Paris,
@@ -4625,7 +4625,7 @@ de moitié à celui qu'il touchait comme titulaire à
 Ballersdorf (Haut-Rhin), ou de M. Eschenbrunner, exinstituteur à Lixheim, nommé au Saulcy (Vosges), où il
 vient d'arriver, après un déménagement coûteux, avec
 sa femme et onze enfants; — ou encore, recommandées
-au préfet par le conservateur des forêts, « quarantecinq demandes de secours présentées par les préposés
+au préfet par le conservateur des forêts, « quarante-cinq demandes de secours présentées par les préposés
 forestiers des Vosges, repliés de l'Alsace-Lorraine »... (i)
 Certains, voyant passer la foule de ces Français d'hier,
 songèrent aussitôt à les fixer là, pour le plus grand
@@ -5248,7 +5248,7 @@ même, dans son article 1", « que les deux Conventions ne
 forment qu'un seul et unique traité » et que les stipulations
 de la première « ne pourront être mises à exécution si, contre
 toute attente, la ratification de l'autre devait faire défaut
-de la part de la France ». (1) M. Thiers a rendu compte luimême de ces diverses négociations et de leur dépendance
+de la part de la France ». (1) M. Thiers a rendu compte lui-même de ces diverses négociations et de leur dépendance
 réciproque dans son message du 7 décembre 1831 à l'Assemblée Nationale (dont il est question également, à propos de
 faits d'un autre ordre, page ifo du présent livre).
 
@@ -5464,7 +5464,7 @@ déchéance, il sera procédé conformément aux règles établies
 de tous impôts qui pourraient être établis sur la propriété
 immobilière en Algérie. 5. — Chaque colonie sera constituée en commune de plein
 exercice aussitôt l'arrivée dés deux tiers des habitants qui
-doivent la former. En conséquence; les conditions de [p. 227] peuplemcnt «front réglées pour chacune d'elles de façon à ce
+doivent la former. En conséquence; les conditions de [p. 227] peuplement «front réglées pour chacune d'elles de façon à ce
 que cette proportion puisse correspondre à l'existence d'un
 corps électoral de cent citoyens français au moins.
 

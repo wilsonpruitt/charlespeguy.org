@@ -50,7 +50,7 @@ Quand j'eus reconnu la grippe solennelle je me couchai
 de mon long dans mon lit bien chaud. Le médecin vint.
 Je suivis ponctuellement ses ordonnances. Il me commanda de cesser tout travail. Je reposai pendant deux
 jours, dormant ou sommeillant, la tête aussi débarbouillée de soucis que si je ne dusse plus jamais fournir de copie et n'eusse pas signé pour des échéances
-mensuelles des traites lourdes. Je vais mieux. Laissezmoi dormir. Demain je me lèverai. Après-demain je
+mensuelles des traites lourdes. Je vais mieux. Laissez-moi dormir. Demain je me lèverai. Après-demain je
 travaillerai. Ne bravons pas. Suivons les méthodes
 révolutionnaires. —
 
@@ -105,7 +105,7 @@ se surcharge de considérations doctrinaires, c'est-à-dire
 sociaux et la loi d'évolution qui impose à toute pensée
 révolutionnaire une longue période de préparation économique et politique.
 
-Longtemps on a cru qu'i suflirait de briser quelques
+Longtemps on a cru qu'i suffirait de briser quelques
 rouages du mécanisme capitaliste, pour le remplacer tout
 entier. On le conçoit aujourd'hui « comme un organisme transformable », qui doit évoluer vers le socialisme,
 sous la direction consciente du prolétariat organisé. Longtemps aussi on a cru utile, pour animer le prolétariat
@@ -174,7 +174,7 @@ Il faudra reprendre le mouvement de la pensée humaine
 depuis Kant jusqu'à Renan, en passant par Hegel, Comte
 et Marx. Il faudra reprendre le mouvement de la science
 de Laplace à Maxwell, en passant par Darwin, proposer les
-principaux résultats et les tendances principales au prolétariat qui veut vivre de la pleine vie et projeter sur l'univers une ardente lumière où les clartés de la pensée individuelle se méleront à l'ardentrayonnement de la vie sociale.
+principaux résultats et les tendances principales au prolétariat qui veut vivre de la pleine vie et projeter sur l'univers une ardente lumière où les clartés de la pensée individuelle se mêleront à l'ardentrayonnement de la vie sociale.
 Cette organisation vivante d'une Encyclopédie socialiste!
 sera une des plus hautes tâches qui s'imposeront demain
 à notre parti et à l'humanité.
@@ -405,7 +405,7 @@ ou bien vous oubliez ce que c'est qu'un philosophe, ou
 bien vous vous moquez de nous, pauvres pécheurs, pour
 la plus grande gloire de l'unité socialiste.
 
-Quand vous dites que le citoyen Vaillant s'élève audessus des querelles et des dissentiments, vous nous
+Quand vous dites que le citoyen Vaillant s'élève au-dessus des querelles et des dissentiments, vous nous
 mentez, pour l'unité socialiste. Vous savez bien que le
 vieux conspirateur blanquiste romantique jouit dans
 les dissentiments, les querelles et les combinaisons.
@@ -546,8 +546,8 @@ lui tous les phénomènes de l'immense univers, toutes les
 forces en apparence les plus diverses ou les plus contraires se ramènent à l'unité de principe, de substance
 ou de loi. Amertume et vanité. Que nommez-vous unité?
 Serait-ce comme l'unité socialiste? Que nommez-vous
-principe? Que nommez-vous substance? Que nommezvous loi? Que nommez-vous forces? Que nommez-vous
-apparence? Que nommez-vous diverses? Que nommezvous contraires? Quelle définition hâtive, incomplète.
+principe? Que nommez-vous substance? Que nommez-vous loi? Que nommez-vous forces? Que nommez-vous
+apparence? Que nommez-vous diverses? Que nommez-vous contraires? Quelle définition hâtive, incomplète.
 
 Et surtout quelle définition dangereuse. Par là si vous
 entendez qu'au moment que Deniel tenaille Dreyfus,
@@ -756,8 +756,8 @@ années, que le monisme, qu'il fût matérialiste ou
 idéaliste, répondait en tout cas au besoin de la pensée
 qui aspire à unifier le monde. On m'a répété tout au
 long de mes classes que la pensée humaine éprouvait
-le besoïn d'unifier le monde. Je croyais que c'était vrai,
-parce que j'étais un enfant docile. Je l'ai répété moimême aussi longtemps que je fus un élève discipliné.
+le besoin d'unifier le monde. Je croyais que c'était vrai,
+parce que j'étais un enfant docile. Je l'ai répété moi-même aussi longtemps que je fus un élève discipliné.
 Cette répétition me valut des prix et des accessits.
 Elle n'en était pas moins la répétition d'une insincérité.
 Quand je m''interrogeai moi-même, il me sembla que je
@@ -876,7 +876,7 @@ Comte et Marx. Il faudra reprendre le mouvement de
 la science de Laplace à Maxwell, en passant par
 Darwin, proposer les principaux résultats et les tendances principales au prolétariat qui veut vivre de la
 pleine vie et projeter sur l'univers une ardente lumière
-à où les clartés de la pensée individuelle se méleront
+à où les clartés de la pensée individuelle se mêleront
 l'ardent rayonnement de la vie sociale. Cette organisation
 vivante d'une Encyclopédie socialiste sera une des plus
 hautes tâches qui s'imposeront demain à notre parti et
@@ -959,7 +959,7 @@ pas ou ne méconnaissaient pas, ils se les appropriaient
 souvent, les adaptaient, les adoptaient, les accaparaient
 un peu. Ils ne se considéraient pas comme les transmetteurs fidèles de la pensée humaine, comme les gardiens, comme les intendants de l'humanité. Ils n'avaient
 pour la plupart aucun soin d'assurer l'unité linéaire de
-la pensée humaine, l'unité de la pensée humaine à travers l'histoire. Tout au plus faisaient-ils aboutir à euxmêmes ce qu'ils connaissaient de l'histoire de la pensée
+la pensée humaine, l'unité de la pensée humaine à travers l'histoire. Tout au plus faisaient-ils aboutir à eux-mêmes ce qu'ils connaissaient de l'histoire de la pensée
 humaine. La plupart négligeaient de fabriquer cette
 singulière unité de la pensée humaine à laquelle vous
 tenez tant, parce que vous voulez préposer l'unité historique à l'unité socialiste et à l'unité métaphysique. Les
@@ -1268,7 +1268,7 @@ comme je le crois, l'universitaire est sérieux, si vraiment
 le crime de M. Brunetière est comme le crime de
 M. Esterhazy, le même crime emporte la même sanction
 et vous apercevez le chemin qui mène au bûcher des
-livres, en attendant le bûcher des auteurs. Si l'universitaire n'est pas tout à fait sérieux, de quel droit n'écritil pas sérieusement pour le peuple qui lit sérieusement
+livres, en attendant le bûcher des auteurs. Si l'universitaire n'est pas tout à fait sérieux, de quel droit n'écrit-il pas sérieusement pour le peuple qui lit sérieusement
 son journal?
 
 Ailleurs que chez vous les symptômes se multiplient.
@@ -1435,13 +1435,13 @@ sans risquer pour l'avenir, d'en compromettre d'autres, également chères et é
 Mais que, par amour de leurs fictions réalisées, et par
 superstition de leurs systèmes inadéquats à la vie concrète
 du droit et des mœurs, ces délégués à la formule juridique
-aboutissent à gêner les mouvements de la démocratie ellemême alors qu'ils ont pour seule mission de gêner ceux de
+aboutissent à gêner les mouvements de la démocratie elle-même alors qu'ils ont pour seule mission de gêner ceux de
 ses adversaires, voilà ce que la volonté démocratique ne
 comprendra et ne supportera pas. Le but ne sera pas, par
 nous, subordonné aux moyens.
 
 Il faut espérer, pour la part du but qui nous est commune, et pour le succès de l'œuvre totale, amorcé ou compromis au premier détail, que les divergences pressenties
-dans le bloc de la majorité, dont le cabinet WaldeckRousseau a jusqu'ici mérité et obtenu l'appui, sauront
+dans le bloc de la majorité, dont le cabinet Waldeck-Rousseau a jusqu'ici mérité et obtenu l'appui, sauront
 s'atténuer et devenir entente nouvelle et meilleure, assez
 vite et assez tôt pour que le commun et attentif adversaire
 soit une fois encore déçu.

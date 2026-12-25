@@ -418,7 +418,7 @@ d'avoir abattu la rosée avec la queue en passant
 parmi les prés, mais non pas d'avoir mangé la
 volaille du pauvre homme!
 
-Les prêtres restèrent confondus. Les enfants euxmêmes les huaient! Ami menait le branle. Ce fut
+Les prêtres restèrent confondus. Les enfants eux-mêmes les huaient! Ami menait le branle. Ce fut
 un beau massacre. On déniche les Christs, les
 Vierges et les Saints. N'est-il pas écrit dans la Loi:
 « Tu mettras bas les idoles par toute la terre Mille
@@ -436,7 +436,7 @@ hosties consacrées, et les jetant à son chien Barbet:
 manger par mon chien! » Les dalles des tombes
 furent descellées: on les donna aux lavandières,
 et les trois pierres d'autel furentréservées, pour son
-gibet, à Monsieur le bourreau. 247108
+gibet, à Monsieur le bourreau.
 On remit les églises aux prêcheurs. Les offices de
 Rome ne se déroulèrent plus dans leur pompe
 
@@ -657,7 +657,7 @@ rides, la bouche amère, le front et les tempes serrés
 dans sa calotte noire, lisait, de sa voix toujours
 puissante, les nouvelles qui lui étaient parvenues de
 ses églises: énumération monotone de martyres, —
-büûchers, femmes enterrées vives. Puis il se tut.
+bûchers, femmes enterrées vives. Puis il se tut.
 On crut qu'il avait épuisé le martyrologe; un
 soupir sortit de toutes les poitrines; mais après un
 long accès de toux il reprit sa lecture et il raconta le
@@ -1074,7 +1074,7 @@ sacrés: de classe. Mais nous finirions par nous en
 consoler, et peut-être même que nous nous y habituerions.
 Ce qui revient à dire tranquillement que tous les articles que l'on peut mettre dans une revue, notamment
 les articles de théories économiques, ne vaudront
-jamais une bonne histoire économique de la revue ellemême.
+jamais une bonne histoire économique de la revue elle-même.
 Seulement, c'est justement cela qu'on ne nous donnera
 pas. On nous donnera tout, excepté cela.
 Pareillement Jaurès, plus que tout autre je suis assuré
@@ -1304,7 +1304,7 @@ Le rêve de tous ces socialistes forcenés, qui nous;
 saturent de raisonnements et d'enseignements impérieux
 sur le fonctionnement de l'économique, était, particulièrement pour nous, mais généralement pour tout, de ne
 pas payer leur abonnement, c'est-à-dire de recevoir un;
-objet fabriqué, de toucher de la valeur, ayant elle-même incorporé un certain nombre de valeurs, et de ne 1148
+objet fabriqué, de toucher de la valeur, ayant elle-même incorporé un certain nombre de valeurs, et de ne
 pas acquitter le montant de cette valeur. La voilà bien,
 la théorie définitive de la valeur. Il est inutile de la
 chercher plus longtemps. Leur théorie de la valeur, c'est
@@ -1406,7 +1406,7 @@ J'ai mis la dernière main à ma réputation d'administrateur au commencement de
 
 de ma blanche main je rayai définitivement: rayer,
 
-radier pour les scientifiques, — plus de cent quatrevingts de ces infatigables, onéreux; et comme il est
+radier pour les scientifiques, — plus de cent quatre-vingts de ces infatigables, onéreux; et comme il est
 quelquefois bon d'émonder un arbre vigoureux, et de:
 
 couper les gourmands, cette opération a été immédiatement récompensée, puisque Bourgeois nous rend
@@ -1458,7 +1458,7 @@ Bourgeois. D'une manière générale, adresser toute commande de librairie à M.
 teur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée,;
 : Paris, cinquième arrondissement. Toute commande de
 librairie adressée à M. André Bourgeois reçoit satisfaction par le retour du courrier.
-Pareïllement il a été entendu entre M. Romain
+Pareillement il a été entendu entre M. Romain
 Rolland et nous que les épisodes à venir du [p. 66] Jean-
 
 Christophe, — je me sers de ce mot d'épisode comme
@@ -1535,7 +1535,7 @@ bien je suis occupé à donner réponse à notre maître
 M. Gabriel Monod, je me rappelle à présent que je suis
 resté sous le coup d'une rectification assez dure que
 M. Gabriel Monod m''envoya au cours de la série précédente et que je me suis hâté de publier aussitôt que je
-l'eus reçue, dans le dixième cahier de cette même précédente sixième série. Naturellement ïil ne s'agissait
+l'eus reçue, dans le dixième cahier de cette même précédente sixième série. Naturellement il ne s'agissait
 point d'une rectification à ce que j'avais dit, mais, si je
 puis dire, d'une rectification au fait que j'avais publié
 une lettre de M. Gabriel Monod à M. Bouglé dans le
@@ -1545,7 +1545,7 @@ ne pouvait naturellement pas être mis en cause.
 Avant toute réponse de ma part et toute rectification
 nouvelle à cette ancienne rectification, je dois commencer par mettre hors de cause notre collaborateur
 M. Bouglé. Le seul tort de M. Bouglé fut de ne pas faire
-lui-même son cahier, de ne pas établir son dossier luimême, auquel cas il va de soi que je me fusse interdit;
+lui-même son cahier, de ne pas établir son dossier lui-même, auquel cas il va de soi que je me fusse interdit;
 rigoureusement d'y introduire aucune.collaboration
 d'aucune sorte. La mienne moins que toute autre. C'est
 
@@ -1602,7 +1602,7 @@ naturellement lente, — ne m'étaient venus, —bien tard,
 plusieurs des démarches que nous fîmes pendant cette
 inoubliable affaire.
 Je dirai donc deux mots de la question en elle-même,
-et sans m'en référer à cet illustre précédent. Quelquesuns de nos plus anciens abonnés se rappellent peut-être
+et sans m'en référer à cet illustre précédent. Quelques-uns de nos plus anciens abonnés se rappellent peut-être
 encore un certain nombre de démonstrations que je
 m'efforçai de faire, dans les deux ou trois toutes
 premières séries des cahiers, sur cette question difficile
@@ -1763,7 +1763,7 @@ jouent séparément; l'important est de reconnaître que
 non seulement elles ne coïncident pas, mais qu'elles sont
 différentes et jouent séparément, différemment, sur des
 plans différents non parallèles; ni le personnel ne coïncide avec le privé, ni ni l'un ni l'autre ne coïncident
-avec le non-officiel; et il y aurait encore à faire la distinction du particulier et du général, qui se distingue ellemême des trois autres; et de l'individuel et du collectif,
+avec le non-officiel; et il y aurait encore à faire la distinction du particulier et du général, qui se distingue elle-même des trois autres; et de l'individuel et du collectif,
 qui se distingue elle-même encore des quatre autres, des
 quatre premières; et du singulier et du pluriel, qui des
 -cinq autres; et du propre et du commun, qui des six
@@ -1784,7 +1784,7 @@ l'impersonnel ne coïncide avec le public, ni que ni l'un
 ni l'autre ne coïncident avec l'officiel; et par voie de
 conséquence distinguons enfin, et tenons-nous-en là
 pour aujourd'hui, que ni la distinction du personnel
-d'avec l'inpersonnel ne coïncide avec la distinction
+d'avec l'impersonnel ne coïncide avec la distinction
 du privé d'avec le public, ni que ni l'une ni l'autre ne
 
 [p. 77] coïncident avec la distinction du non-officiel d'avec
@@ -1874,7 +1874,7 @@ question difficile de la définition et de la distinction;
 mais j'en ai pu dire assez pour me permettre d'avancer
 un peu dans l'examen des exemples qui se sont trouvés;
 sur le chemin de ma réponse. ,
-En résumé la question de personnalité est une question d'auteur; publique ou privée, oflicielle ou non-off-
+En résumé la question de personnalité est une question d'auteur; publique ou privée, officielle ou non-off-
 ? cielle, une opération est personnelle au sens et dans la
 mesure où l'auteur de cette opération est une personne
 ; elle est impersonnelle au sens et dans la mesure où l'auteur de cette opération n'est pas une personne; Si Vous.

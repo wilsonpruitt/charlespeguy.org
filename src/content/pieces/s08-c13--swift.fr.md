@@ -138,7 +138,7 @@ Sir William mourut sans avoir rien fait pour son secrétaire. Il lui léguait se
 
 (i) Le pamphlet circula parmi les amis de Sir William Temple mais ne fut publié qu'en 1:704, après sa mort.
 
-[p. 24] Swift devint secrétaire et chapelain de lord Berkeley, (i) gouverneur d'Irlande. Là, il montra vite qu'il avait appris à se faire respecter et même à se faire craindre. Un certain Bushe ayant réussi à lui enlever sa place de secrétaire et à l'empêcher d'obtenir le beau doyenné de Derry, Swift se vengea de la bassesse du personnage et de la faiblesse de son maître en les accouplant tous deux dans une cruelle satire en vers. (La Découverte) Il obtint Laracor et deux autres petites cures en guise de compensation, et, craint et respecté tout ensemble, demeura chapelain de lord Berkeley, au grand plaisir de la partie féminine de la maison : Lady Berkeley, ses filles (Lady Mary, Lady Elizabeth, qui devait rester l'amie fidèle de Swift jusqu'à sa mort), et la pauvre et jolie dame de compagnie, Biddie Floyd. Il écrivit pour elles ses vers les plus alertes et les plus spirituels, les petits incidents de la vie quotidienne lui servant de prétexte. (2) Elles furent au besoin les victimes complaisantes et amusées de son humour. Lady Berkeley ellemême ne fut pas épargnée, puisqu'il écrivit pour elle et intercala dans une lecture pieuse, sans qu'elle s'en aperçut, la fameuse Méditation sur un manche à balai. (3) En 1700, il quitte Dublin et s'installe à Laracor, où Stella vient le rejoindre. Elle s'établit à Trim avec une amie plus âgée, d'esprit simple et d'humeur paisible,
+[p. 24] Swift devint secrétaire et chapelain de lord Berkeley, (i) gouverneur d'Irlande. Là, il montra vite qu'il avait appris à se faire respecter et même à se faire craindre. Un certain Bushe ayant réussi à lui enlever sa place de secrétaire et à l'empêcher d'obtenir le beau doyenné de Derry, Swift se vengea de la bassesse du personnage et de la faiblesse de son maître en les accouplant tous deux dans une cruelle satire en vers. (La Découverte) Il obtint Laracor et deux autres petites cures en guise de compensation, et, craint et respecté tout ensemble, demeura chapelain de lord Berkeley, au grand plaisir de la partie féminine de la maison : Lady Berkeley, ses filles (Lady Mary, Lady Elizabeth, qui devait rester l'amie fidèle de Swift jusqu'à sa mort), et la pauvre et jolie dame de compagnie, Biddie Floyd. Il écrivit pour elles ses vers les plus alertes et les plus spirituels, les petits incidents de la vie quotidienne lui servant de prétexte. (2) Elles furent au besoin les victimes complaisantes et amusées de son humour. Lady Berkeley elle-même ne fut pas épargnée, puisqu'il écrivit pour elle et intercala dans une lecture pieuse, sans qu'elle s'en aperçut, la fameuse Méditation sur un manche à balai. (3) En 1700, il quitte Dublin et s'installe à Laracor, où Stella vient le rejoindre. Elle s'établit à Trim avec une amie plus âgée, d'esprit simple et d'humeur paisible,
 
 (i) Swift n'accepta cette nouvelle situation dépendante qu'après une tentative infructueuse pour obtenir une prébende à Westminster ou à Cauterbury.
 
@@ -146,7 +146,7 @@ Sir William mourut sans avoir rien fait pour son secrétaire. Il lui léguait se
 
 (3) Dont voici la conclusion : « et, je vous prie, qu'est-ce que l'homme, sinon une créature sens dessus dessous, dont les instincts animaux dominent perpétuellement les facultés rationnelles, avec la tète à l'endroit où il devrait avoir les talons, balayant le sol ? » (grovelling on the earth).
 
-[p. 25] Mrs. Ding-ley. On jasa beaucoup dans le voisinage, puis on finit par se taire devant la réserve et la parfaite dignité que tous deux surent garder. Swift la voyait chaque jour, mais en présence de Mrs. Dingley, et ne lui témoignait qu'une franche et vive amitié. Existaitil entre eux un engagement secret et Stella considéraitelle la pauvreté de Swift comme le seul obstacle à leur mariage ? Ni l'un ni l'autre ne l'ont jamais laissé entendre clairement. Elle voyait peu de femmes. Elle vivait au milieu d'un cercle d'hommes dont elle aimait la conversation et qui prisaient fort sa sincérité, son esprit et la solidité de son jugement. Elle avait de la gaieté, de la malice, le don des réparties piquantes, beaucoup de charme féminin allié à beaucoup de sang-froid et de courage, (i) L'influence de Swift avait dû contribuer à développer la raison en elle ; et l'on devine d'ailleurs qu'elle était trop spirituelle et trop sensée pour être naturellement sentimentale. (2) Elle fut plusieurs fois demandée en mariage, par ïisdal, entre autres, à qui Swift écrit en Avril 1704 :
+[p. 25] Mrs. Ding-ley. On jasa beaucoup dans le voisinage, puis on finit par se taire devant la réserve et la parfaite dignité que tous deux surent garder. Swift la voyait chaque jour, mais en présence de Mrs. Dingley, et ne lui témoignait qu'une franche et vive amitié. Existait-il entre eux un engagement secret et Stella considéraitelle la pauvreté de Swift comme le seul obstacle à leur mariage ? Ni l'un ni l'autre ne l'ont jamais laissé entendre clairement. Elle voyait peu de femmes. Elle vivait au milieu d'un cercle d'hommes dont elle aimait la conversation et qui prisaient fort sa sincérité, son esprit et la solidité de son jugement. Elle avait de la gaieté, de la malice, le don des réparties piquantes, beaucoup de charme féminin allié à beaucoup de sang-froid et de courage, (i) L'influence de Swift avait dû contribuer à développer la raison en elle ; et l'on devine d'ailleurs qu'elle était trop spirituelle et trop sensée pour être naturellement sentimentale. (2) Elle fut plusieurs fois demandée en mariage, par ïisdal, entre autres, à qui Swift écrit en Avril 1704 :
 
 D'abord, il me semble vous avoir déjà dit que si ma position et mon caractère me permettaient de penser à cet état
 
@@ -240,7 +240,7 @@ Pour ses amis, il se dépensait avec une inlassable activité. Il aida Pope à p
 
 [p. 37] Vis-à-vis des grands, il affectait la morgue par plaisir et par politique, exigeant que les plus hauts personnages vinssent à lui les premiers. Le duc de Buckingliam ayant souhaité de faire sa connaissance, il répondit que c'était impossible « parce qu'il n'avait pas fait les avances suffisantes ». Et comme le duc de Shrewsbury lui dit que le duc de Buckingham n'a pas l'habitude de faire les premiers pas : « Je dis que je n'y pouvais rien; car plus la qualité d'un homme est élevée, plus j'ai toujours attendu qu'il me fît d'avances; et j'en attends plus d'un duc que de tout autre. »
 
-Parlant de la Cour, où il va tous les huit jours, il écrit à Stella : « La Cour me sert de café; une fois par semaine, j'y rencontre mes connaissances qu'autrement je ne verrais pas une fois tous les trois mois. » — Et un autre jour : « Je connais généralement une trentaine de personnes dans le Salon, et je suis si fler que j'oblige tous les Lords à venir à moi; on passe là une demiheure assez agréable... » On devine l'amusement intérieur de Swift en voyant ce jeu réussir. Son mépris des hommes n'en devait pas diminuer. Tout ce qui serait vanité puérile chez un autre apparaît bien chez lui comme la revanche de ses humiliations de jadis et comme le calcul très conscient d'un homme qui doit se montrer exigeant, s'il ne veut pas s'abaisser au rang d'inférieur ou de parasite. Le docteur Swift refusait les invitations à dîner qui ne lui plaisaient pas, et n'en acceptait d'autres qu'à la condition de choisir le menu et les convives, (i)
+Parlant de la Cour, où il va tous les huit jours, il écrit à Stella : « La Cour me sert de café; une fois par semaine, j'y rencontre mes connaissances qu'autrement je ne verrais pas une fois tous les trois mois. » — Et un autre jour : « Je connais généralement une trentaine de personnes dans le Salon, et je suis si fler que j'oblige tous les Lords à venir à moi; on passe là une demi-heure assez agréable... » On devine l'amusement intérieur de Swift en voyant ce jeu réussir. Son mépris des hommes n'en devait pas diminuer. Tout ce qui serait vanité puérile chez un autre apparaît bien chez lui comme la revanche de ses humiliations de jadis et comme le calcul très conscient d'un homme qui doit se montrer exigeant, s'il ne veut pas s'abaisser au rang d'inférieur ou de parasite. Le docteur Swift refusait les invitations à dîner qui ne lui plaisaient pas, et n'en acceptait d'autres qu'à la condition de choisir le menu et les convives, (i)
 
 (i) « Je suis allé à la Cour aujourd'hui et personne ne m'a invité, sauf une ou deux personnes chez qui je ne me souciais pas de dîner ; aussi j'ai dîné chez Mrs. Vanhomrigh. » — « Le comte d'Abingdon
 
@@ -322,7 +322,7 @@ Bolingbroke, cependant, s'employait pour lui avec zèle, parlait de nouveau d'un
 
 (2) Le don fut annulé par la mort d'Anne.
 
-[p. 47] de Somerset. Lady Masham le conjurait en termes pathétiques de ne pas « abandonner » la reine. Peutêtre la carrière politique de Swift se fùt-elle r'ouverte, si la mort presque subite d'Anne n'eût ruiné définitivement le parti tory. Bolingbroke et Ormond s'enfuirent en France. Swift dut regagner l'Irlande en toute hâte» Il y rentrait en suspect, (i) aigri par la chute de son parti autant que par ses désappointements personnels. Il y fut assailli de libelles, insulté dans les rues, menacé dans sa sécurité personnelle et obligé de soustraire ses papiers aux recherches des agents du gouvernement.
+[p. 47] de Somerset. Lady Masham le conjurait en termes pathétiques de ne pas « abandonner » la reine. Peut-être la carrière politique de Swift se fùt-elle r'ouverte, si la mort presque subite d'Anne n'eût ruiné définitivement le parti tory. Bolingbroke et Ormond s'enfuirent en France. Swift dut regagner l'Irlande en toute hâte» Il y rentrait en suspect, (i) aigri par la chute de son parti autant que par ses désappointements personnels. Il y fut assailli de libelles, insulté dans les rues, menacé dans sa sécurité personnelle et obligé de soustraire ses papiers aux recherches des agents du gouvernement.
 
 (i) Voir lettre de Lewis, 4 Novembre 1714, le pressant de mettre ses papiers en lieu sûr. Voir aussi dans la correspondance, les allusions aux lettres décachetées par le cabinet noir. Une lettre d'Addison à Pope montre qu'il était dangereux alors d'être l'ami de Swift. Addison se dit rassuré, mais avoue qu'il a craint tout d'abord que l'amitié de Swift n'ait entraîné Pope dans quelque danger. Voir aussi une lettre de l'archevêque King : il ne lui déplaît pas d'insinuer que l'accusation de jacobitisme pèse sur Swia.
 
@@ -344,7 +344,7 @@ Ci) « C'était aujourd'hui l'anniversaire de la fille de Mrs. Vanhomrigh. Mr. F
 
 (a) Voir ses Avis à une toute jeune femme récemment mariée.
 
-[p. 51] ner le meilleur de lui-même à l'amié qui l'attendait à
+[p. 51] ner le meilleur de lui-même à l'amie qui l'attendait à
 Dublin, tandis qu'il causait, faisait des impromptus
 badins ou philosophait dans le salon de Bury-Street.
 Vanessa n'avait pas vingt ans, Swift en avait déjà
@@ -356,7 +356,7 @@ quand Vanessa lui avoua son amour. Son secret lui
 échappa lorsqu'elle apprit qu'il allait partir. Elle espérait que Swift l''épouserait. Elle ignorait qu'une autre
 avait sur lui des droits plus anciens et plus sacrés que
 les siens. Une sorte de pudeur portait toujours Swift à
-éviter les sujets très intimes. Peut-être son silence vintil aussi d'un sentiment de prudence. Un certain cynisme
+éviter les sujets très intimes. Peut-être son silence vint-il aussi d'un sentiment de prudence. Un certain cynisme
 contraignait son cœur et il devait souffrir toute sa vie
 de cette « froideur » dont il parle dans une lettre de
 jeunesse. La vie du cœur, si profonde chez lui sous sa
@@ -586,7 +586,7 @@ n'accepta sans doute cette satisfaction dérisoire que
 
 pour sauvegarder son honneur aux yeux de la posté- A
 de (à) L'histoire du mariage secret est confirmée par le témoignage
-108 d'amis intimes. Le Dr. Sheridan, Mrs. Whiteway, le Dr. Delany, y
+d'amis intimes. Le Dr. Sheridan, Mrs. Whiteway, le Dr. Delany, y
 croyaient fermement. (
 
 [p. 59] Delany raconte que vers l'époque où le mariage eut
@@ -650,7 +650,7 @@ réserve d'activité qui fermentait en lui. La chute du
 Ministère le rendit malgré lui à la vie privée. Il y devait
 gagner de s'élever bien au-dessus de l'esprit de parti et
 
-de combattre enfin pour une cause plus généreuse. Il 7140
+de combattre enfin pour une cause plus généreuse. Il
 allait devenir le champion de l'Irlande opprimée.;
 Swift avait toujours considéré l'Irlande comme une
 
@@ -920,7 +920,7 @@ comme autrefois d'art, de politique ou de philosophie.
 Swift se sentait plus à sa place parmi ces « honnêtes
 gens » que dans le chœur de Saint-Patrick. le à
 
-ne [p. 70] Il était d'ailleurs profondément attaché à quelquesuns d'entre eux. Il aimait le bon Gay, si candide, si,
+ne [p. 70] Il était d'ailleurs profondément attaché à quelques-uns d'entre eux. Il aimait le bon Gay, si candide, si,
 négligent, qui devait rester enfant toute sa vie; il
 aimait Pope, dont les petits côtés, la vanité littéraire et
 les susceptibilités féminines, étaient rachetés à ses
@@ -1234,7 +1234,7 @@ aimer que des individus. » Il dit ailleurs: « J'abhorre et.
 bien que j'aime de tout mon cœur Jean, Pierre,
 Thomas, etc... »
 
-7400 Le sens de la justice, si passionné chez lui, s'exaspéra
+Le sens de la justice, si passionné chez lui, s'exaspéra
 
 jusqu'à la fureur. Cette souffrance, née de la raison, se
 
@@ -1336,7 +1336,7 @@ At) 4 que d'a 1 qu'il put écc
 Mr: miser 500 livres, il en constitua un premier fonds destiné à de.
 petits prêts; l'argent devait être restitué peu à peu, chaque
 semaine, par sommes insignifiantes. On laccusa naturellement de
-2 108 faire de l'usure. On raconte qu'un jour, un homme très pauvre
+faire de l'usure. On raconte qu'un jour, un homme très pauvre
 vint lui demander à emprunter un peu d'argent. Interrogé sur les
 
 [p. 81] Le ton pessimiste de ses lettres aux amis d'Angle- l'AS
@@ -1359,7 +1359,7 @@ Ne répétez jamais cette triste et tendre parole, « que
 sûr de ne jamais pouvoir vous oublier, jusqu'au jour où
 je rencontrerai (ce qui est impossible) un autre homme
 
-dont la conversation me donne les mêmes joies que celle 1100
+dont la conversation me donne les mêmes joies que celle
 du docteur Swift: et cependant, ceci est la plus insignifiante des raisons pour lesquelles je devrais tenir à hi.
 : vous. Cette cordiale et sincère amitié, la candeur
 simple et ouverte de votre commerce, voilà ce que je
@@ -1506,7 +1506,7 @@ A la fin, n'osant plus sortir, il parcourait sa maison de À
 plus tard dans ses papiers, où il divisait ses amis en « reconnaissants, ingrats, indifférents et douteux ».
 
 [p. 86] haut en bas, ou marchait dans sa chambre pendant
-des heures. IL souhaïtait mourir et sans doute ne
+des heures. IL souhaitait mourir et sans doute ne
 se reconnaissait pas le droit de se tuer. Mais il dit
 un jour, quand une glace tomba juste à l'endroit qu'il
 
@@ -1576,7 +1576,7 @@ trois ans; son embonpoint revint, ses rides s'effacèrent,
 et sous ses cheveux d'un blanc de neige, son visage, dit
 Mrs.Whiteway, prit une expression douce et enfantine. il
 À Quelques mots lui échappaient de temps en temps, « une
-1148 ou deux fois par semaine ». Ayant un jour vainement
+ou deux fois par semaine ». Ayant un jour vainement
 essayé de dire quelque chose, il ajouta: « Je suis un +4
 Du imbécile. » On le vit aussi se contempler dans la glace
 avec pitié, puis dire: « Pauvre vieux! » — Et comme
@@ -1587,7 +1587,7 @@ ce farouche esprit de résistance qui l'avait animé toute
 sa vie, enfin, s'avouait-il vaincu...
 Il ne connut le grand repos définitif que trois ans plus
 tard. Après trente-six heures de convulsions, il s'éteignit
-244 sans souffrances le 19 Octobre 1745. Il consacrait toute
+sans souffrances le 19 Octobre 1745. Il consacrait toute
 sa fortune à bâtir un hôpital de fous.
 
 [p. 91] Épitaphe rédigée par Swift. Dans son:
@@ -1609,7 +1609,7 @@ La vie et les œuvres du Dr. Swift, par Prévost-Paradol. ne
 
 Œuvres de Swift
 
-Consequences they had upon both those States.
+Conséquences they had upon both those States.
 A short Character his Excellency Thomas, Earl à
 
 [p. 96] The Conduct the Allies; and the late Ministry, be- TA
@@ -1620,7 +1620,7 @@ Et: seven Lords the Committee appointed examine
 
 Lord Bishop Saint-Asaph, the Name the Kitcat
 
-1 - A Preface the Bishop Sarum''s Introduction the third
+1 - A Préface the Bishop Sarum''s Introduction the third
 
 The public Spirit the Whigs, set forth their generous
 
@@ -1773,7 +1773,7 @@ envoyés aux souscripteurs dans des enveloppes-sacs.
 L'abonnement ordinaire cesse de fonctionner pour "410
 chaque série au plus tard le 31 décembre qui suit
 l'achèvement de cette série; ainsi jusqu'au 31 décembre
-À 1906 on pouvait encore avoir pour vingt francs les dixneuf cahiers de la septième série complète.
+À 1906 on pouvait encore avoir pour vingt francs les dix-neuf cahiers de la septième série complète.
 A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins
 au total des prix marqués; ainsi depuis le premier 4 À

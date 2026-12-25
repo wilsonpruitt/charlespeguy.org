@@ -95,7 +95,7 @@ quatre grandes Puissances.
 
 Et par là même furent réveillés le souvenir douloureux de 1815 et le désir de la revanche. Les quatre
 
-Puissances signataires du traité de Londres n'étaientelles pas les alliées de 1813 et 1815? N'était-ce pas la
+Puissances signataires du traité de Londres n'étaient-elles pas les alliées de 1813 et 1815? N'était-ce pas la
 Coalition qui se reformait au moment où la France
 souffrait encore, la Sainte-Alliance au moment où les
 cendres de Napoléon premier revenaient en France, (4)
@@ -204,7 +204,7 @@ l'activité les jeunes gens encore disponibles des classes
 de la marine de 10.000 matelots, 5 vaisseaux de ligne,
 13 frégates, 9 bâtiments à vapeur. Le 29 septembre il
 crée 12 nouveaux régiments d'infanterie et 5 de cavalerie. Le 21 septembre il ordonnance plus de 100 millions
-110 pour le matériel et l'effectif. Enfin il ordonnance un
+pour le matériel et l'effectif. Enfin il ordonnance un
 autre crédit supérieur à 100 millions pour commencer
 immédiatement à construire les fortifications autour de
 Paris. La Chambre légitima plus tard cette dépense par
@@ -526,7 +526,7 @@ avec enthousiasme; dans toutes les réunions, dans
 toutes les rues, partout où jouait un orgue de Barbarie,
 partout on entendait l'inévitable: Ils ne lauront
 opposition à a Marseillaise, le Journal de Leipzig
-11008 proposa de surnommer le Rheinlied, die Colognaise. Un
+proposa de surnommer le Rheinlied, die Colognaise. Un
 débat sérieux et vif s'ouvrit dans le journal sur l'opportunité de ce surnom.
 Les compositions du Rheinlied affluèrent. Leur
 nombre dépassa deux cents. (3) Le seul Methfessel en
@@ -576,7 +576,7 @@ Réveiller l'écho de nos rives.
 Jurons-le tous: ils ne l'auront
 Le beau Rhin de la Germanie,
 Que quand ses flots engloutiront
-2108 Le dernier fils de la patrie! (1)
+Le dernier fils de la patrie! (1)
 . En France il parut une traduction qui en général
 précède les réponses de Lamartine et de Musset dans
 les diverses éditions. Elle ne se compose que de six
@@ -875,7 +875,7 @@ Qu'enveloppent l'haleine et les parfums de la poésie, —
 PRCÉRES Tu n'es pas un garde-frontière, pas un sergent, —
 Pas un valet, bon pour un service de fonctionnaire —
 Qui se tiendrait aux portes de l'Allemagne —
-À 240 Comme s'il nous était solennellement assermenié. —
+À 240 Comme s'il nous était solennellement assermenté. —
 Es-tu donc dressé comme un chien de chasse —
 Qui flaire avidement le sang français 2 —
 Veux-tu, comme on te l'a imputé, —
@@ -1115,7 +1115,7 @@ proposait une solution personnelle. Le dépérissement de l'Empire ottoman l'ava
 
 malade à ne plus se rétablir. D'un autre côté il constatait le malaise où se débattait l'Europe, où s'agitait
 
-comme un cauchemar la France. « La France, disaitil, est une nation qui s'ennuie. » Et les progrès de
+comme un cauchemar la France. « La France, disait-il, est une nation qui s'ennuie. » Et les progrès de
 
 l'instruction, les progrès de la civilisation, donnent à la
 société des besoins nouveaux. « Il lui faut une sphère
@@ -1128,7 +1128,7 @@ politique qui conclut le récit de son voyage, il demande
 
 dans tous ses discours: puisque l'empire ottoman se
 
-meurt, puisque l'Europe a besoin de colonies, ne voyezvous pas que son intérêt lui commande de se partager
+meurt, puisque l'Europe a besoin de colonies, ne voyez-vous pas que son intérêt lui commande de se partager
 l'Orient? Ne vous battez pas. Mais au lieu de redouter
 
 le partage de l'Orient, négociez en paix et avec fran-
@@ -1586,7 +1586,7 @@ La coupe où tu verses la mort.
 Ne livrons pas si tôt la France en sacrifice
 A ce nouveau Baal qu'on appelle unité.;
 ‘on Sur ce vague bûcher où tout vent est propice,
-Ne brûülons pas nos dieux devant l'humanité.
+Ne brûlons pas nos dieux devant l'humanité.
 L'holocauste n'est plus le culte de notre âge. A
 Comme Isaac pliant sous le glaive jaloux,
 Pourquoi tenir courbé ce peuple sous l'outrage?
@@ -1613,7 +1613,7 @@ Dans la cité du Scorpion?
 [p. 63] L'humanité n'est pas la feuille vagabonde,
 Sans pays, sans racine, enfant de l'aquilon.
 C'est le fleuve enfermé dans le lit qu'il féconde,
-Parent, époux des cieux mélés à son limon. 5210
+Parent, époux des cieux mélés à son limon.
 Au peuple ne dis pas: « Abandonne ta rive. »
 Quand lherbe boit le flot promis à l'Océan,
 C'est qu'aux sommets sacrés d'où l'avenir dérive,
@@ -1659,7 +1659,7 @@ Roulent ensemble au même port.
 Aux troupeaux divisons la source de nos pères.
 Quand ils ont sur la rive assis la liberté,
 Craignaient-ils d'éveiller les gothiques vipères?
-à Goüûtons l'eau du torrent par droit de parenté.
+à Goûtons l'eau du torrent par droit de parenté.
 Avec les rois Germains tout nous réconcilie.
 Dans leur nid féodal nos aigles sont éclos.
 Sans qu'au bruit de leur pas notre écho s'humilie,
@@ -1774,7 +1774,7 @@ Sans peur narguez notre vaillance!;
 Mais nous l'aurons, ce Rhin, le jour fatal s'avance,
 Vous tremblerez alors comme ses flots émus...
 Et la France enfin libre, il ne le sera plus!!!
-(1) Il disait dans la préface: « Mùû par le sentiment d'une sainte
+(1) Il disait dans la préface: « Mû par le sentiment d'une sainte
 et patriotique indignation, je n'ai pas craint de saisir la plume à
 défaut de l'épée pour renvoyer la menace et le mépris à celui qui,
 sans pudeur, par un défi téméraire a osé insulter au lion muselé.
@@ -1813,7 +1813,7 @@ Oui nous l'aurons, ce Rhin, dévorant sa colère;
 Car la France enfin libre, il ne le sera plus!!!
 ; Nous t'aurons, Rhin si fier, avant dix ans peut-être,
 Des déjà blanchis, sur tes bords écumants,
-Verronts'amonceler de nouveaux ossements 2148
+Verronts'amonceler de nouveaux ossements
 Réunis par la main d'un maître.
 
 Nous t'aurons, Rhin si fier ou qui veux le paraître;
@@ -1833,7 +1833,7 @@ non pas comme des corbeaux. Et chacun vantait la Font +43
 strophe qu'il préférait. Voilà ma strophe, disait Théophile Gautier; voilà la mienne, disait M. de Balzac;
 ces vers-là sont bien beaux, reprenait M. Ménecuchet, et
 il lisait admirablement, comme vous savez. M. Alfred de
-Musset était assis dans un coin du salon. Moi, ditil, “4
+Musset était assis dans un coin du salon. Moi, dit-il, “4
 voilà les vers que j'aime le mieux; et il récita par cœur
 cette strophe magnifique
 Amis, voyez là-bas! — La terre est grande et plane!
@@ -2039,7 +2039,7 @@ Revue politique et parlementaire du 10 novembre 1902, page
 reçut d'Allemagne des provocations émanant d'officiers
 
 et il répondit qu'il se battrait volontiers, mais seule-: BEEN
-ment avec l'auteur du Rheïnlied. (1) Un Allemand répondit en français: A
+ment avec l'auteur du Rheinlied. (1) Un Allemand répondit en français: A
 
 Monsieur A. de Musset Réponse à sa chanson: « Nous l'avons eu votre Rhin
 allemand. »

@@ -160,7 +160,7 @@ nos revues et nos journaux, lorsque nous concentrions tous
 nos efforts dans la lutte suprême, c'est à ce moment que
 M. Millerand acceptait de nos bourreaux une décoration,
 quelque Sainte-Anne ou Saint-Stanislas. Et le coup était
-d'autant plus terrible que les journaux réactionnaires soulignaïent ce fait. Ah! citoyen Jaurès, quel dégoût inspira
+d'autant plus terrible que les journaux réactionnaires soulignaient ce fait. Ah! citoyen Jaurès, quel dégoût inspira
 cette lâcheté de votre ami et camarade, membre de votre
 parti, non seulement à nous autres révolutionnaires, mais
 même à nos libéraux les plus timides!

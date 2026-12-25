@@ -209,7 +209,7 @@ spirituel et du temporel, poussée à fond, se réduit en
 théorie à une absurdité et dans la pratique à une hypocrisie, ce n'est pas par de tels moyens que les croyances
 se démolissent et que les Eglises et les sectes se détruisent.
 La philosophie seule, et la plus radicale, agissant lentement sur les intelligences libres, est ici compétente. Tout
-ce que peut un gouvernement ordinaire, obligé à la tolé- PAR CRE » rance des opinions et des cultes, est de laisser faire au temps?
+ce que peut un gouvernement ordinaire, obligé à la tolérance des opinions et des cultes, est de laisser faire au temps?
 - et de s'abstenir de toute initiative. Des brouillons menacent la Papauté de schisme, voire même de protestantisme;
 léon de se déclarer le chef du spirituel aussi bien que
 du temporel. On peut juger, d'après ces rêves, du désarroi
@@ -256,7 +256,7 @@ copiée d'Henri VIII; pis que cela, quelque nouveau culte
 de l'Être suprême ou de la Raison, une théophilanthropie,
 un Mapa ou toute autre folie spiritiste ou mormonique.
 
-Dans le délabrement des âmes, je crois, en fait de superstition, tout possible. Notre prétendu voliairianisme ne me
+Dans le délabrement des âmes, je crois, en fait de superstition, tout possible. Notre prétendu voltairianisme ne me
 rassure pas; je n'ai nulle confiance en des esprits forts qui
 ne savent que plaisanter et jouir. La philosophie, si elle
 n'est cuirassée de vertu, ne m'inspire que du dédain. Voilà
@@ -330,10 +330,10 @@ cette morale austère? Jamais, je le déclare, je n'ai lu ni
 entendu rien de cette force. Prétendait-elle que des époux
 ne dussent pas s'aimer?.. Eh! non: elle avait deviné, par
 un sentiment élevé du mariage, ce que l'analyse philosophique nous a démontré: que l'amour doit être noyé dans
-la Justice; que caresser cette passion, c'est s''amoindrir soimême et déjà se corrompre; que par lui-même l'amour n'est
+la Justice; que caresser cette passion, c'est s''amoindrir soi-même et déjà se corrompre; que par lui-même l'amour n'est
 pas pur; qu'une fois son office rempli par la révélation de
 l'idéal et l'impulsion donnée à la conscience, nous devons
-l'écarter, comme le berger, après avoir fait caïller le lait,
+l'écarter, comme le berger, après avoir fait cailler le lait,
 en retire la présure; et que toute conversation amoureuse,
 même entre fiancés, même entre époux, est messéanie,
 4, destructive du respect domestique, de l'amour du travail et
@@ -387,8 +387,8 @@ querelle et demanda aux deux adversaires de s'expliquer devant lui. Voici commen
 N'ayant aucune animosité contre Gohier, peu satisfait de
 paraître faire le jeu des nationalistes en leur aidant à attaquer un champion qui, je ne le nie pas, leur taille de bonnes croupières, je répondis à Vaughan que, devant la façon
 de procéder de Gohier, il m'était permis de douter de sa
-sincérité, mais que je ne demandais pas mieux que d'arréter cette discussion. J'allais le soir même à l'Aurore.. Nous
-exposämes nos mutuels griefs et Vaughan conclut: Mais
+sincérité, mais que je ne demandais pas mieux que d'arrêter cette discussion. J'allais le soir même à l'Aurore.. Nous
+exposâmes nos mutuels griefs et Vaughan conclut: Mais
 certainement nous sommes d'accord, il faut arrêter cela;
 nous profiterons d'une occasion pour nous rendre mutuellement justice. Envoyez-nous un article, nous l'insérerons;
 ça ne sera pas la première fois du reste.
@@ -535,7 +535,7 @@ C'est drôle? Non: c'est clair.
 Nos amis sont patients. Moi, pas. J'ai déjà expliqué que
 l'état-major de la rue Mouffetard et le pape de la Montagne
 Sainte-Geneviève ne m'effraient pas plus que l'état-major
-de la rue Saint-Dominique ou le pape du Vatican. Voyezvous que j'aie chassé Boisdeffre du ministère et bravé la
+de la rue Saint-Dominique ou le pape du Vatican. Voyez-vous que j'aie chassé Boisdeffre du ministère et bravé la
 Société de Jésus pour subir les. sévérités de M. Jean Grave,
 ci-devant savetier, « tombé » journaliste ?
 Ce publiciste éminent nous reproche de manquer d'artuments. Nous devons en avoir, puisqu'il les prend et fabrique
@@ -797,7 +797,7 @@ ensuite que dans d'autres occasions Grave a fait tout son devoir; je crois qu'il
 veux, pour qu'on partage ma croyance, conter une histoire que Gohier connaît très bien, mais que le public
 ne connaît pas encore. L'occasion fut plus critique qu'à
 la journée de Longchamp, plus dangereuse que l'équipée de Déroulède à Reuilly: l'armée était en effet à ce
-moment sous les ordres du général Chanoïne, qui trahissait la République, et en qui les Républicains avaient
+moment sous les ordres du général Chanoine, qui trahissait la République, et en qui les Républicains avaient
 confiance encore. C'était un jeudi d'octobre 1898; dans
 la journée on avait perquisitionné au syndicat des chemins de fer, qui préparait la grève. Nous apprîmes dans
 la soirée, avant le gouvernement, que le coup d'État
@@ -1103,7 +1103,7 @@ l'art va disparaître, ils pleurent l'exil prochain de la
 
 beauté qu'ils se croient seuls à retenir encore parmi
 nous. Rassurons-nous. L'art s'abaisse quand il ne sert
-plus qu'à rafliner les plaisirs d'une aristocratie blasée,
+plus qu'à raffiner les plaisirs d'une aristocratie blasée,
 il s'élève toutes les fois qu'il exprime l'idéal collectif
 d'un peuple. Les maisons des citoyens d'Athènes étaient
 très modestes, alors que le Parthénon debout sur
@@ -1304,7 +1304,7 @@ Eugène CARRIÈRE, artiste peintre.
 Victor CHARBONNEL, homme de lettres.
 Georges CLEMENCEAU, homme de lettres.
 Docteur DELBET, député.
-Hector DEpasse, homme de lettres.
+Hector Dépasse, homme de lettres.
 Lucien Descaves, homme de lettres.
 Docteur Paul Dubuisson, médecin-chef de l'asile
 Sainte-Anne.

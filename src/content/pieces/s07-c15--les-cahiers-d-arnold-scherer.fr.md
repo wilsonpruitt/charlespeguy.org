@@ -172,7 +172,7 @@ Quand on réfléchit aux dons qu'il tenait de la nature, à la
 puissance du travail et d'une direction comme celle qu'il
 recevait, on se demande, et c'est l'éloge singulier de ce
 
-A jeune homme de dix-neuf ans, ce que le pays aussi a peutêtre perdu. a.
+A jeune homme de dix-neuf ans, ce que le pays aussi a peut-être perdu. a.
 Telle fut cette destinée, plus touchante d'être si
 brève, pareille à ces marbres brisés que, malgré leur BRL!
 _mutilation, on sent animés d'un beau rythme. Elle
@@ -304,7 +304,7 @@ même ne pouvait plus rien pour le sauver; il le ranima
 
 un moment, et après l'endormit comme le voilà.
 
-Je ne dirai pas ce que cette perte est pour quelquesuns: je dirai certainement ce que pensent en ce moment
+Je ne dirai pas ce que cette perte est pour quelques-uns: je dirai certainement ce que pensent en ce moment
 
 ceux qui ont connu Arnold. Quand on réfléchit aux
 
@@ -344,7 +344,7 @@ publiques, que vous leur devez, avec votre part, la part
 d'Arnold, et qu'il y a encore beaucoup à faire pour la
 vérité et la liberté. Vous avez tous les deux la douleur
 généreuse qui se modère par peur de la douleur que
-l'on sent près de soi; puissiez-vous étre récompensés de
+l'on sent près de soi; puissiez-vous être récompensés de
 votre bonté, et puisse la paix rentrer un jour dans vos cœurs! ne
 
 des cahiers d'Arnold Scherer
@@ -509,7 +509,7 @@ disposée pacifiquement: mais on refuse de traiter avec
 Ce sera pour ce soir. M. Délerot, M. Saglio moi nous
 allons à la Préfecture raconter les faits au préfet. Je
 fais mes adieux à Jules Charton qui part pour Tours,
-comme chef de cabinet de Laurier — Je rentre chez 1126
+comme chef de cabinet de Laurier — Je rentre chez
 moi, annoncer cela à mon père, manger un morceau
 — J'écris ces lignes à 5 h. Je vais ressortir, sans
 doute pour être témoin de leur arrivée — Pauvre
@@ -563,7 +563,7 @@ tion: h.je commence à rédiger un bulletin politique.
 On m'annonce le commencement du défilé Prussien — (
 Je cours à la place d'armes. De 2 h. jusqu'à 5 h. 1/2, ils
 n'ont cessé de défiler sur la place d'Armes, traversant
-la ville pour aller à Germain — A 5 h. l'arrièregarde bivouaque sur la place d'Armes les avenues —
+la ville pour aller à Germain — A 5 h. l'arrière-garde bivouaque sur la place d'Armes les avenues —
 Ce défilé a été douloureux — Il a passé environ 40, ou +20
 50 000 h. Les bruits sont contradictoires sur le résultat
 de la bataille du matin. Des voitures de blessés arrivent. Dans le défilé, on acclame les prisonniers français. Les Prussiens jouent notre Marseillaise. C'est
@@ -687,7 +687,7 @@ de l'avenue de Paris. Après diner, nous avons été chez *NISN
 M. Charton. Nous y avons vu M.M Délerot Bersot.
 Le canon a grondé dans la direction de... toute la
 journée. Il est impossible de préciser: peut-être Germain, peut-être Saint-Denis.
-Deux ballons (à nacelle) ont passé aujourd'hui audessus de Versailles, dans la direction de Dreux, à peu
+Deux ballons (à nacelle) ont passé aujourd'hui au-dessus de Versailles, dans la direction de Dreux, à peu
 près.
 M. Boullin-Saint-Amand, est parti pour Tours, chargé
 de recueillir de l'argent pour l'Internationale. Je l'ai
@@ -831,7 +831,7 @@ la cour du Château.
 [p. 32] Mon père a fait aujourd'hui la connaissance du
 Sheridan, qui est avec l'armée Prussienne — 11 demeure
 aux Réservoirs. Hier, il a vu Gustave d'Alaux, correspondant militaire des Débats, qui revient de Sedan.
-On dit le prince de Würtemberg blessé.
+On dit le prince de Wurtemberg blessé.
 Il est probable qu'il y a à Versailles en ce moment,
 environ 5 ou 6 000 soldats fixes. Maïs il est difficile de
 calculer tout ce qui a passé par la ville depuis le
@@ -1151,7 +1151,7 @@ bois; (les bois des Hubies, tous ceux qui sont au sud
 de Jardy,) en deça des bois, une grande plaine. La
 bataille est à deux lieues de Versailles à peine; c'est
 une sortie considérable, appuyée par les canons du
-Valérien. Audessus du bois, on voit paraître à chaque
+Valérien. Au-dessus du bois, on voit paraître à chaque
 
 [p. 43] instant les obus qui éclatent en fumée blanche. Ce
 matin, nous dit-on, la fumée blanche paraissait à
@@ -1268,7 +1268,7 @@ aussitôt.
 Mardi 25. Départ de notre lieutenant Prussien, assez
 souffrant, avec son brosseur
 - Rien de nouveau du tout. Travaillé &lu des journaux — à
-Mercredi 26. Bonnes nouvelles de Bazaïne. Il
+Mercredi 26. Bonnes nouvelles de Bazaine. Il
 aurait fait une sortie heureuse pour se ravitailler.
 Bonnes nouvelles de Dreux de Châteaudun.
 M.M. Bersot, Délerot Gustave d'Alaux viennent le
@@ -1521,7 +1521,7 @@ les propositions d'emprunt ont déjà été repoussées une
 rère fois. (IL est évident que Brauchitsch est associé à
 Baron à Betzold) Le mot forcer (la ville) revient
 plusieurs fois le rapport de Baron.
-Cependant aujourd'hui Jeudi (17 nov. 1870) un concurrent, s'est présenté, offrant de livrer des marchandises à meilleur prix que Baron, de les amener luimême à Versailles, de Nogent l'Artaud. Il est probable
+Cependant aujourd'hui Jeudi (17 nov. 1870) un concurrent, s'est présenté, offrant de livrer des marchandises à meilleur prix que Baron, de les amener lui-même à Versailles, de Nogent l'Artaud. Il est probable
 "que c'est encore un tour de Brauchitsch.— Rien de nouveau, sinon la confirmation des nouvelles d'Orléans.
 Promené les bois avec mon père, M.M. Housay,:
 Mainguet Barbu; D'alaux le soir — À
@@ -1656,9 +1656,7 @@ l'ordre de départ. La journée est tranquille.
 
 Le soir, mon père continue ses lectures sur les Alpes
 
-le Mont Blanc, à l'école des adultes — Nous recon- à
-
-1 duisons d'Alaux Délerot chacun chez lui
+le Mont Blanc, à l'école des adultes — Nous reconduisons d'Alaux Délerot chacun chez lui
 
 Le Moniteur Prussien constate des engagements victorieux pour les Prussiens de divers côtés, mais aucun
 succès extraordinaire — il y a une dépêche de Fréd-;
@@ -1669,7 +1667,7 @@ l'avait dit,
 En rentrant chez nous vers 11 heures, nous entendons 5 ou 6 coups de canons espacés
 
 [p. 59] Mercredi 30. Le canon a tonné violemment toute la
-nuit. Ce matin, j'ai été, après déjeûner, à la grille de 1118
+nuit. Ce matin, j'ai été, après déjeûner, à la grille de
 l'avenue de Paris; j'ai entendu le roulement inces- \NÈNSE
 sant des mitrailleuses, entremêlé de canon
 Vers 1 h. le canon s'est à peu près tu, les mitrailleuses seules grondaient — à 2 h. le canon a repris
@@ -1754,7 +1752,7 @@ Dee envoyer un commissaire sur les lieux pour se convaincre
 de la situation, pour conférer avec le gouvt. de Tours.
 On parle aussi d'armistice — Mais le canon, qui continue
 
-3500 à tonner de loin en loin semble démentir ces bruits.
+à tonner de loin en loin semble démentir ces bruits.
 
 Mercredi 7. On reçoit des nouvelles un peu meilleures — Orléans serait repris — Paladine n'aurait pas
 
@@ -1766,7 +1764,7 @@ nous.
 Jeudi 8. La situation paraît de nouveau moins bonne.:
 
 Fox Les Prussiens deviennent monstrueux. Hier, ils ont
-4 150 demandé la liste de tous les hommes de 20 à 45 ans,
+demandé la liste de tous les hommes de 20 à 45 ans,
 susceptibles de faire partie de la levée en masse, menaçant d'une amende les familles de ceux qui se déroberaient clandestinement. Aujourd'hui, 4 omnibus, par
 eux demandés, n'ayant pas été fournis à temps, ils ont
 
@@ -1895,7 +1893,7 @@ Bruits vagues — Arrivée de 150 marins Prussiens — Assez
 forte canonnade la journée surtout le matin —
 
 30) [p. 67] Mercredi 27. On a vu, lundi soir, une vive lumière, Hal
-“SO tantôt blanche, tantôt rouge, audessus de la Préfecture
+“SO tantôt blanche, tantôt rouge, au-dessus de la Préfecture
 — Les uns ont cru que c'était une lumière électrique, les
 autres un feu. Ceux-ci avaient raison — Il paraît que les
 députés du Reichstag ont été lundi à Saint-Cloud qu'on
@@ -2255,7 +2253,7 @@ gisant brisé ds. une cuisine, où l'on reconnaît encore
 le fourneau. Le grand escalier est en train de tomber,
 
 la balustrade est toute rouillée, le palier qui n'est Ne
-plus soutenu cède peu à peu. Audessus de ce palier est ‘TES
+plus soutenu cède peu à peu. Au-dessus de ce palier est ‘TES
 
 un charmant bas relief fortement écorné. Deux statues TER
 
@@ -2284,7 +2282,7 @@ ds. cette direction: elle n'était donc pas préparée pour
 une sortie, mais bien pour le bombardement de Paris.
 De la Lanterne, j'ai très bien distingué Issy, avec ses
 casernes percées effondrées, le drapeau allemand
-flottant audessus, Bicêtre, avec son toit rouge de briques, la redoute des Hautes-Bruyères ses terrassements jaunes, enfin la Tour de pierre, où s'étaient avancées les dernières batteries allemandes, les plus
+flottant au-dessus, Bicêtre, avec son toit rouge de briques, la redoute des Hautes-Bruyères ses terrassements jaunes, enfin la Tour de pierre, où s'étaient avancées les dernières batteries allemandes, les plus
 rapprochées du fort d'Issy.
 Je suis ensuite redescendu vers le château de là
 j'ai été dans la ville même, qui est plus triste à voir que
@@ -2382,7 +2380,7 @@ as fait de nous ce que nous sommes! C'est toi qui as
 distillé dans nos veines ce poison du fanatisme dogmatique. qui a rendu possible un Robespierre! C'est toi
 qui as excité dans le peuple la soif du sang, la faim de
 chair humaine! C'est toi qui as préludé aux massacres
-de septembre aux massacres de 1871 par la SaintBarthélemy, à la guillotine par le bûcher, à Louis XVI
+de septembre aux massacres de 1871 par la Saint-Barthélemy, à la guillotine par le bûcher, à Louis XVI
 par Jeanne d'Arc, au tribunal Révolutionnaire par l'Inquisition. C'est toi qui as bu le plus pur de notre sang,
 qui veux encore aujourd'hui saigner notre pauvre
 France anémique & souffrante. Malheur à toi! sois maudit devant les hommes que tu
@@ -2549,7 +2547,7 @@ lui citai ce mot surtout: « Jamais personne, disait le
 camarade de Rossel, ne m'a fait mieux comprendre, À à
 comme volonté, comme intelligence, ce que devait. ‘al
 être Napoléon I. » Joly fut vivement frappé de cette
-comparaison, de sa justesse. « Je suis convaincu, ditil, que si Rossel eut vécu, si les événements n'avaient
+comparaison, de sa justesse. « Je suis convaincu, dit-il, que si Rossel eut vécu, si les événements n'avaient
 pas brisé sa carrière, il fut arrivé à dominer: il avait
 d'ailleurs, de Napoléon la froide dureté; il présida si
 sévèrement la Cour Martiale, que la Commune fut forcée
@@ -2609,7 +2607,7 @@ Joly l'avait vu après sa mort, à l'hôpital militaire, où
 on l'avait embaumé. Il n'avait pas eu la force d'assister
 à l'exécution, l'avait quitté au moment où il montait
 dans la voiture. Il le retrouva nullement défiguré. La
-balle qui avait atteint le menton n'avait laissé qu'un 1114
+balle qui avait atteint le menton n'avait laissé qu'un
 petit trou noir. « Sa mort a été belle », me dit Joly
 en terminant. — « Il n'a eu ni pose, ni faiblesse : il a été
 humain, vrai, courageux, sans se soucier de l'effet DEN
@@ -2651,7 +2649,7 @@ proposait d'adopter, lui paraissait donner assez bien
 l'idée de la séance. « Jeune homme! lui dit Victor Hugo; de
 l'idée n'est rien: le mot est tout!
 
-Il cause longtemps bien, d'abord debout, le chapeau 1130
+Il cause longtemps bien, d'abord debout, le chapeau
 à la main, derrière un fauteuil auquel il s'appuie des
 mains, puis assis dans le même fauteuil, penché en
 arrière, les bras étendus, la tête renversée; mais toujours d'une voix très-faible, comme pour mieux se faire
@@ -2858,7 +2856,7 @@ me prévenait de ton départ pour Genève; alors le 7, j'écri
 combien il ten manque. Quant à Louise, je lui ai écrit
 le 23 sept. et les 1” et 7 octobre. J'ajoute que j'ai pu, par
 une voie obligeante, envoyer deux fois quelques lignes à LA
-5] Estelle. Je passe aux lettres que j'ai reçues; le compte en est (it A
+5] Est-elle. Je passe aux lettres que j'ai reçues; le compte en est (it A
 bientôt fait. D'abord celle d'Eugène du 3 oct., reçue le 6,
 m'annonçant ton départ, et indiquant assez par ses termes
 que n'aviez rien reçu de moi; je lui ai répondu le
@@ -2920,7 +2918,7 @@ toute la journée par des militaires qui viennent demander me
 des logements, des vivres, toute espèce de choses. Un jour, De
 er, c'est 180 mille chemises de flanelle, un autre jour 150 [p. 105] tonpeaux de vin, un 3 une contribution de guerre de
 400.000 fr. Le conseil a été très digne et ferme, au total,
-faisant le nécessaire pour empêcher qu'on ne pillàt les magasins ou les habitants, refusant net les demandes
+faisant le nécessaire pour empêcher qu'on ne pillât les magasins ou les habitants, refusant net les demandes
 extravagantes. Ah! quelle vie et quel apprentissage! Bersot!
 et Délerot sont aussi du Conseil et naturellement ne.
 sommes assis près les uns des autres. Rameau est maire et » à
@@ -2937,7 +2935,7 @@ fois, j'ai été avec Bersot, à la préfecture, pour déclarer
 que n'en ferions rien; une 2° fois, avons préféré
 cesser de paraître. Arnold depuis lors s'occupe avec
 Bersot de la correspondance des blessés, puis, comme il a
-beaucoup de temps de reste et flänerait trop, j'ai insisté
+beaucoup de temps de reste et flânerait trop, j'ai insisté
 pour qu'il reprit ses études; je lui ai indiqué des lectures à
 faire, des travaux, et cela va. Il est très gentil et m'est d'un ( ni)
 immense secours et consolation. Le 27 sept. j'ai eu la
@@ -2998,7 +2996,7 @@ beau-frère, lequel est dans l'armée prussienne, en le priant
 de me la faire tenir. Comme M. de Rauch (je crois que c'est
 le nom), est au quartier général, cela pourra durer aussi
 longtemps que le restera ici. J'avais pensé à M. de
-Roeder et à l'intervention de M°*° Favre; cela n'est peutêtre pas à dédaigner, parle-lui en. Fais-lui aussi mes
+Roeder et à l'intervention de M°*° Favre; cela n'est peut-être pas à dédaigner, parle-lui en. Fais-lui aussi mes
 amitiés, remercie-la affectueusement de sa lettre, et excuse- mous
 moi de ne pas y répondre pour le moment; tu lui raconteras
 moi-même mon histoire. Comme elle doit être heureuse des
@@ -3023,7 +3021,7 @@ Ma chère femme, je veux te donner une idée de nos journées;
 c'est la meilleure manière de te mettre au fait et au
 
 [p. 108] courant de notre genre de vie. J'ai insisté pour qu'A* se
-He, levàät un peu de bonne heure; il se lève donc vers 7 h. et
+He, levât un peu de bonne heure; il se lève donc vers 7 h. et
 commence tantôt par sa toilette, tantôt par ses lectures.
 Moi, qui veille assez souvent et assez longtemps pour profiter de la chaleur du feu et de la clarté de la lampe, je ne
 suis guère sur pieds avant 8 h. surtout maintenant qu'il
@@ -3296,7 +3294,7 @@ la continuation d'une guerre sans espoir et qui conduira à à
 ne des désastres; c'est surtout la dissolution de la France qui
 va s'en aller en morceaux. Je m'attends à voir une grande
 révolte contre un gouvernement incapable et violent; chaque
-242 province, chaque département tirera à soi. Et en attendant
+province, chaque département tirera à soi. Et en attendant
 le siège de Paris va durer, notre position s'aggraver, notre
 séparation se prolonger indéfiniment. Mais les douleurs
 personnelles n'ont pas le droit de compter en ce moment.

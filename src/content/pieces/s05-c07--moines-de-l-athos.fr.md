@@ -76,13 +76,13 @@ Nous acquiesçons de la tête. La conversation se
 serait ainsi poursuivie quelques minutes en allemand,
 — Sa Sainteté Joachim a étudié dans des universités
 allemandes, —.si des roulements de voiture ne s'étaient
-fait entendre dans la cour du Phanar. C'est le grandduc! Sa Sainteté visiblement est émue. Elle nous
+fait entendre dans la cour du Phanar. C'est le grand-duc! Sa Sainteté visiblement est émue. Elle nous
 expédie en hâte. Nous aurons notre lettre pour le protaton! C'est tout ce que nous demandons et nous exécutons une retraite rapide à travers des couloirs
 bruissant. L'arrivée du grand-duc met le Phanar sens
 dessus dessous. Que de péchés de curiosité ce matinlà! Tous les religieux sont aux fenêtres. Sa Sainteté,
 dans son cabinet, doit être un peu nerveuse.
 
-Quelques jours plus tard Elle réparaïit le négligé de
+Quelques jours plus tard Elle réparait le négligé de
 sa réception par une lettre fleurie où Elle nous présentait aux épitropes des monastères comme des voyageurs « très pieux, très généreux et très nobles ».
 
 La seconde lettre de recommandation nécessaire pour
@@ -320,7 +320,7 @@ son sabot au point exact qu'il a choisi! Dans létroit
 chemin nous sommes frôlés au passage par des
 buissons d'églantines, de clématites en fleurs: des
 odeurs d'herbes parfumées et brûlées par le soleil,
-le pas de nos mulets, le scintillement de la mer audessous de nous, l'éclat du ciel, le sentiment délicieux
+le pas de nos mulets, le scintillement de la mer au-dessous de nous, l'éclat du ciel, le sentiment délicieux
 
 d'un peu de vie primitive, tout concourt à nous assoupir
 doucement, nous fait fermer à demi les yeux de volupté.
@@ -352,7 +352,7 @@ croupes montagneuses: il est dominé par des forêts de
 chênes et de noisetiers et entouré de jardins. Dans les
 rues pavées de cailloux pointus sur lesquelles s'ouvrent
 des maisons qui sont toutes des boutiques, — objets
-de piété, sculptures sur bois, selliers, corroyeurs, morteurs de bâts, — nul cri d'enfants, nul bavardage de
+de piété, sculptures sur bois, selliers, corroyeurs, monteurs de bâts, — nul cri d'enfants, nul bavardage de
 femmes: il n'y a à Karyès ni femmes ni enfants.
 Nous faisons halte dans une épicerie qui est aussi
 une auberge. Dans le jardin où nous nous attablons
@@ -559,7 +559,7 @@ de malheurs, qu'il ne s'explique pas, il s'est engagé à
 l'Athos depuis six mois. Il est venu espérant devenir le
 médecin officiel des moines.
 
-Alors il déraiïlle: il les haït, ces moines. On dirait
+Alors il déraille: il les haït, ces moines. On dirait
 que le séjour dans cet étrange pays a achevé de détraquer cette faible cervelle. Il parle à mots couverts de
 
 choses abominables qui se passent dans les couvents.
@@ -589,7 +589,7 @@ mont Athos : —
 Les nuages amèneront une flotte. Et alors, vous
 devinez !
 
-Et il rit d'un rire convaincu et plein de sousentendus.
+Et il rit d'un rire convaincu et plein de sous-entendus.
 
 Il accuse les moines de conspirer la chute de l'empire
 ottoman : —
@@ -675,7 +675,7 @@ verres de vin, d'autres gâteaux acidulés au goût douceâtre.
 Le lendemain nous avons vite fait de visiter le Seraï.
 Dans l'église entrevue hier à la lueur des cierges tout
 est neuf, clair, verni, doré, rutilant et d'un goût plus
-détestable que celui des magasins de la rue SaintSulpice. Nous regrettons l'intimité de la vieille église
+détestable que celui des magasins de la rue Saint-Sulpice. Nous regrettons l'intimité de la vieille église
 du protaton au jour discret, imbibée d'encens et de
 prières.
 
@@ -995,7 +995,7 @@ A l'intérieur, devant l'iconostase, l'image miraculeuse
 de saint Georges, le patron du couvent, attire le regard;
 elle est ornée d'ex-voto qui sont des merveilles: médailles grecques anciennes, bijoux d'or et d'argent,
 pierres de prix. Jadis, selon la légende, cette figure
-à l'expression archaïque et lointaine est venue d'ellemême de Palestine se placer dans l'église. Elle n'est
+à l'expression archaïque et lointaine est venue d'elle-même de Palestine se placer dans l'église. Elle n'est
 pas l'œuvre d'un peintre, mais bien du saint lui-même,
 108) dont les traits apparaissent fixés sur la toile en
 
@@ -1065,7 +1065,7 @@ On ne saurait en dire autant du père Euphorion. Le
 pauvre homme semble bien déprimé. Il ne parle que
 par monosyllabes, avec un bizarre sourire ennuyé, qui
 seul anime parfois sa face ridée, d'un jaune tabac. On
-dirait qu'il est entouré d'embüûches. En route, quand il
+dirait qu'il est entouré d'embûches. En route, quand il
 ne sera plus écrasé par les murailles de son couvent,
 il s'égaiera un peu, jusqu'à l'indécence. Notre ami
 Johann, que les punaises du Zôgraphe ont empêché
@@ -1230,7 +1230,7 @@ occupe la pointe nord, s'élève, aussi sur un promontoire de rochers entaillés
 frère Alexis. Le couvent était silencieux et comme
 inhabité. Le grand soleil qui tombait d'aplomb sur ses
 pierres noircies l'attristait encore de sa lumière vivante
-et dorée. Les pointes de quelques cyprès émergeant audessus des toits bruns, des loques pendues aux fenêtres,
+et dorée. Les pointes de quelques cyprès émergeant au-dessus des toits bruns, des loques pendues aux fenêtres,
 le bruit d'une simandre, — plaque de bois que l'on
 frappe avec un marteau de même matière, — appelant
 les moines à un office, nous signifièrent que tout n'était
@@ -1380,7 +1380,7 @@ abriter une foule: la simandre n'appelle aux offices
 Par la beauté de son site, par le pittoresque, l'imprévu de ses architectures multicolores, Lavra est la
 merveille de l'Athos. Le voyageur qui n'aurait visité
 que ce seul couvent emporterait de la montagne sainte
-144 une vision éternelle de beauté. L'antique enceinte
+une vision éternelle de beauté. L'antique enceinte
 
 [p. 83] carrée, flanquée de tours aux quatre angles, est restée
 debout. et là dans la muraille, des lézardes, envahies
@@ -1683,7 +1683,7 @@ mobile facile à retirer pendant l'assaut. Simopétra a
 une légende: lors de la fondation du monastère, l'architecte s'était refusé à construire une bâtisse à une
 pareille hauteur, mais le fondateur, le saint ermite
 Simon, exigea qu'il se mît à l'œuvre. Cemme les
-mages à la naissance du Christ, il avait vu briller audessus du rocher une nouvelle étoile à l'éclat radieux.
+mages à la naissance du Christ, il avait vu briller au-dessus du rocher une nouvelle étoile à l'éclat radieux.
 Le jour où il allait être terminé, le couvent entier
 s'écroula d'un coup. Mais le lendemain l'architecte
 stupéfait put le voir debout, miraculeusement redressé

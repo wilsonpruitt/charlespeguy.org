@@ -551,8 +551,7 @@ prétendue insuffisance qui garantit la science au regard
 
 du véritable savant, comme si cette impuissance impolitique de la science n'était pas, aux yeux du véritable
 
-; [p. XXVII] savant, sa marque même, la cause de sa grandeur émi-.:
-nente, la condition de sa dignité.
+; [p. XXVII] savant, sa marque même, la cause de sa grandeur éminente, la condition de sa dignité.
 Quand un démagogue met une grande S à Science et
 
 quand il essaie de constituer un culte rituel de la
@@ -627,7 +626,7 @@ vanité des cérémonies, dans la grandeur des majuscules, que le monde moderne 
 la philosophie se débarrasse des politiciens, que le
 socialisme, que le monde ouvrier se débarrasse des
 politiciens, que l'enseignement se débarrasse des politiciens, que le premier dreyfusisme revienne à sa
-pureté première, se débarrasse des politiciens; peutêtre alors des hommes qui ne mentiront pas auront-ils
+pureté première, se débarrasse des politiciens; peut-être alors des hommes qui ne mentiront pas auront-ils
 quelque droit de parler à la jeunesse; et n'y ayant plus
 cette crise de vie, peut-être alors n'y aura-t-il plus de
 crise de l'enseignement.
@@ -676,7 +675,7 @@ peu fatigué, avec un retard de sommeil; mon catalogue
 
 aussi en était retardé; je suis retombé en septembre
 
-sur la fabrication forcenée de ce catalogue; à peine estil sorti, à peine est-il parvenu à nos abonnés, que je
+sur la fabrication forcenée de ce catalogue; à peine est-il sorti, à peine est-il parvenu à nos abonnés, que je
 retombe sur la fabrication, sur le lancement, sur le
 
 commencement, sur la mise en train d'une sixième série
@@ -1321,7 +1320,7 @@ d'études du premier cycle. D'autre part il existe depuis
 longtemps un certificat d'études primaires supérieures
 réservé aux élèves qui ont achevé le cours de lécole
 primaire supérieure. Dans ces dénominations, quelque
-peu surchargées d'épithètes, il saute aux yeux qu'élementaires abaisse pour ainsi dire d'un degré le mot
+peu surchargées d'épithètes, il saute aux yeux qu'élémentaires abaisse pour ainsi dire d'un degré le mot
 secondaires, tandis que supérieures élève à son tour
 d'un degré le mot primaires. Pourquoi ces deux certificats, qui ont bien la prétention de désigner deux cultures différentes, de donner deux droits inégaux? Je
 sais bien qu'entre la note supérieure bémolisée et la
@@ -1653,7 +1652,7 @@ situation anti-sociale et pleine de périls. Il ne faut pas
 simplement l'octroyer au peuple, il faut le déclarer un
 droit du peuple, le rachat et la rédemption de la pau- À
 
-Je plaïdais un jour la cause de l'instruction, et particulièrement des études secondaires, dans un milieu
+Je plaidais un jour la cause de l'instruction, et particulièrement des études secondaires, dans un milieu
 plutôt socialiste. Après ma conférence, deux « militants » me firent des objections qui me donnèrent beaucoup à réfléchir. — L'instruction! disait le premier,;
 c'est fort beau; mais aux yeux du parti ouvrier, c'est
 
@@ -2231,7 +2230,7 @@ rencontré, pour l'approuver sans restriction, que ces
 [p. 62] Pandores de la pédagogie dont le veule éclectisme,
 230 l'optimisme béat dit à chaque système: Brigadier, vous
 avez raison! s'inclinent avec onction et componction
-devant celui qui triomphe aujourd'hui, faisant en euxmêmes cette prudente restriction mentale: demain tu
+devant celui qui triomphe aujourd'hui, faisant en eux-mêmes cette prudente restriction mentale: demain tu
 n'auras pas de plus féroce adversaire.
 Je résumerais volontiers toutes mes critiques en deux
 É mots: instruction encyclopédique par les cycles, cyclo1% péenne par les sections des cycles. Vous savez que le
@@ -2321,7 +2320,7 @@ chasse les ténèbres de notre esprit, les litanies de
 Minerve, « Notre Dame d'Athènes », telles que les
 archéologues les ont reconstituées: la Victorieuse,
 armée de la lance qui brille au soleil; la Pacifique, qui
-fait jaillir du sol attique le fécond olivier; l'Industrieuse, qui insufile à la matière l'âme et la pensée, lui
+fait jaillir du sol attique le fécond olivier; l'Industrieuse, qui insuffle à la matière l'âme et la pensée, lui
 communique l'eurythmie et l'harmonie; la Salutaire,
 qui incarne la santé des corps et l'équilibre des esprits,
 inspire les bonnes pensées et les volontés justes. Je
@@ -2928,7 +2927,7 @@ cette époque parce que plusieurs de nos sciences, et
 non des moins importantes, la biologie, la sociologie,
 aux yeux des pédagogues timides, n'étaient pas encore
 entrées dans le corpus scientiarum, dans la « somme »
-scientifique de notre siècle, et, comme la chimie ellemême, n'étaient encore qu'à leur aurore. Sur ce point,
+scientifique de notre siècle, et, comme la chimie elle-même, n'étaient encore qu'à leur aurore. Sur ce point,
 Comte est un bien meilleur guide que Bacon. Sachons
 nous servir, sans nous inféoder à aucune école, de la
 grande lumière qu'il a fait briller aux yeux des savants
@@ -3029,7 +3028,7 @@ ici de vanité personnelle ni de priorité de découverte;
 c'est que la rencontre de la théorie et de la pratique, de
 la spéculation et de l'action est plus qu'une rencontre de
 
-hasard, c'est une preuve ou du moins une contreépreuve éminemment propre à rassurer les indécis et à
+hasard, c'est une preuve ou du moins une contre-épreuve éminemment propre à rassurer les indécis et à
 raffermir les convaincus.
 
 « Les études sont trop longues, écrit M. Gabriel Hanotaux. On reste beaucoup trop tard sur les bancs du Collège. Nous voyons passer, dans les rues, des hommes à
@@ -3287,7 +3286,7 @@ comme Platon, qu'il faut chercher la vérité « avec l'âme
 tout entière ». Et par parenthèse, je ne sais rien de plus
 platonicien que le plan d'éducation de Comte. On m'a
 accusé d'un rapprochement forcé; un rapprochement
-forcé, c'est souvent celui dont on ne s'est pas avisé soimême. Je le maintiens, l'éducation positiviste est une
+forcé, c'est souvent celui dont on ne s'est pas avisé soi-même. Je le maintiens, l'éducation positiviste est une
 éducation platonicienne.
 On s'effraye parfois de ces grands mots de Biologie
 et de Sociologie. C'est encore la faute du grec et du
@@ -3388,7 +3387,7 @@ dans ce siècle, pas même M. Th. Ribot, n'a eu plus
 claire conscience de la véritable méthode psychologique. Psychologie purement objective, j'en conviens,
 mais très riche et très informée, qu'il est permis de
 compléter, mais qu'il est singulièrement injuste de
-méconnaître. Beaucoup d'autres explications préliminaires seraient nécessaires. Je fais appel à la pénétration du lecteur en l'avertissant seulement que les dixhuit articles de la constitution du Lycée supposent dixhuit chapitres explicatifs, c'est-à-dire un volume
+méconnaître. Beaucoup d'autres explications préliminaires seraient nécessaires. Je fais appel à la pénétration du lecteur en l'avertissant seulement que les dix-huit articles de la constitution du Lycée supposent dix-huit chapitres explicatifs, c'est-à-dire un volume
 entier (1) destiné à éclaircir les difficultés et à écarter
 les objections.
 
@@ -3694,7 +3693,7 @@ maire de Lyon, dont le suffrage universel vient de
 renouveler le mandat, et à la municipalité lyonnaise, de
 es m'avoir procuré la rare satisfaction de voir mon rêve
 réalisé, mon « utopie » implantée en pleine et vivante
-114 réalité. J'ai la conviction que si la centralisation ne
+réalité. J'ai la conviction que si la centralisation ne
 soustrayait pas totalement notre Lycée, partiellement
 nos Écoles primaires supérieures à la juridiction municipale, une réforme analogue les aurait déjà mis en
 harmonie avec les données certaines de la science

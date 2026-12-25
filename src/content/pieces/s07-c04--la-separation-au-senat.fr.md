@@ -573,7 +573,7 @@ la peine d'un débat théologique? C'est précisément
 de l'établissement ecclésiastique supprimé.
 Il va sans dire que des raisonnements analogues,
 mutatis mutandis, s'appliqueraient fort bien à d'autres
-cultes. Aussi bien l'idée que je viens de développer estelle illustrée par ce qui est arrivé dans une Église
+cultes. Aussi bien l'idée que je viens de développer est-elle illustrée par ce qui est arrivé dans une Église
 d'Écosse. L'Église libre de ce pays a certainement
 dévié de son calvinisme primitif. Une très petite minorité a trouvé que la majorité était infidèle aux principes
 posés en 1843; elle a prétendu être la seule héritière des
@@ -704,7 +704,7 @@ du temple par les deux confessions, du moment que le seigneur ou
 la commune ne voulait pas construire une seconde église. Cette
 mesure aurait pu même paraître tout à fait équitable, si on l'avait (
 étendue, par une juste réciprocité, aux petites minorités protestantes qui se seraient formées, par la suite, dans les localités absolument catholiques jusque-là. Mais on avait recours à des manipulations frauduleuses pour arriver à cette prise de possession. »
-M. Rodolphe Reuss cite des exemples dont je reproduis quelquesuns. (L'Alsace au dix-septième siècle, tome IE, pages 547-548).
+M. Rodolphe Reuss cite des exemples dont je reproduis quelques-uns. (L'Alsace au dix-septième siècle, tome IE, pages 547-548).
 
 [p. 23] huit jours avant la déclaration du 4 avril, il participait
 encore à la Sainte-Cène: maintenant il se dit catholique. Le quatrième est le porcher adjoint, arrivé dans
@@ -752,7 +752,7 @@ les protestants disséminés dans les régions catholiques:
 aient trouvé dans les églises de leurs adversaires l''hospitalité que ceux-ci leur arrachaient par la violence dans
 leurs temples.
 Voilà ce que fut la fondation du simultaneum en
-Alsace. Sauf exception insignifiante qu'il serait peutêtre possible de découvrir, elle ne fut pas différente
+Alsace. Sauf exception insignifiante qu'il serait peut-être possible de découvrir, elle ne fut pas différente
 ailleurs, notamment dans les petits pays qui dépendaient
 jadis de la principauté de Montbéliard. (2) Lorsque le
 Parlement de Besançon décida, en 1698, que la souveraineté du roi de France s'étendait sur les seigneuries
@@ -842,7 +842,7 @@ habitants restés fidèles à leur foi. » Op. cit., II, page
 [p. 27] gieuse, mais de psychologie simplement humaine.
 Quand deux familles sont en des rapports un peu
 délicats, il ne faut pas les contraindre à demeurer
-dans la même maison: ce serait le meïlleur moyen de
+dans la même maison: ce serait le meilleur moyen de
 les brouiller. Séparées, logeant chacune chez soi, évitant
 les froissements, elles arriveront plus tôt à se rendre
 justice. Les Églises sont comme des familles susceptibles.
@@ -884,7 +884,7 @@ avec toutes les charges et obligations qui les grèvent.
 Je rends hommage, bien volontiers, aux intentions de
 ceux qui ont imaginé ce système. Ils pourraient dire
 qu'ils se sont inspirés d'une idée qui a été lancée, dans
-le Siècle, par M. Henri Brisson. M. J. Caïllaux l'a
+le Siècle, par M. Henri Brisson. M. J. Caillaux l'a
 défendue, dans ce journal, avec cette précision juridique
 
 [p. 29] qui éclaire les problèmes et qui ravit l'assentiment.Il s'agit,
@@ -1158,7 +1158,7 @@ l'État mettait la main sur ces biens, dont il concédait la
 jouissance aux associations cultuelles dans la mesure
 de leurs besoins. La concession n'était, d'ailleurs, que
 pour dix ans et l'on ne promettait pas, — bien au
-contraire! — qu'elle serait renouvelée. La théorie sousentendue était très simple: les établissements publics.
+contraire! — qu'elle serait renouvelée. La théorie sous-entendue était très simple: les établissements publics.
 des cultes sont des personnes morales qui prennent fin;
 les biens qu'elles possédaient deviennent vacants; l'État
 fait donc aux sociétés cultuelles, par son régime de
@@ -1321,7 +1321,7 @@ Si l'on y réfléchit, on s'aperçoit vite qu'il n'y a, dans
 
 aucun de ces cas, une « reconnaissance », au sens légal
 du mot, d'un droit ecclésiastique quelconque. Le terme
-de « droit canon » nous effarouche. Nous avons peutêtre l'affolement facile. Le tribunal applique le droit
+de « droit canon » nous effarouche. Nous avons peut-être l'affolement facile. Le tribunal applique le droit
 ecclésiastique, non pas comme une loi proprement dite,
 mais comme il appliquerait les statuts d'une société
 entre membres de cette société. Je suppose une association de pêcheurs à la ligne. Elle exige que, pour être
@@ -1378,7 +1378,7 @@ de l'article 4, il a fait distribuer plusieurs amendements
 aux articles 14, 16, 17 et 18, qui ont pour but de corriger ce qu'il y a de dangereux, à son sens, dans la concession faite au centre et à la droite. M. Buisson a mis
 
 [p. 47] dans ces rédactions nouvelles tout son souci de tenir;
-compte des complexités de la vie et sa volonté d'empêcher des injustices, Il est possible de discuter quelquesunes des solutions qu'il nous offre; mais il serait mal
+compte des complexités de la vie et sa volonté d'empêcher des injustices, Il est possible de discuter quelques-unes des solutions qu'il nous offre; mais il serait mal
 de ne! pas rendre hommage aux intentions qui les inspirent.
 
 Il y a, d'ailleurs, un point sur lequel, à moins de parti
@@ -1955,7 +1955,7 @@ constatera si la liste des fondateurs à convoquer atteint
 réellement le quorum imposé par la loi. C'est un calcul
 d'arithmétique qui n'implique aucune prétention canonique. Et si cette condition est véritablement observée,
 si l'assemblée générale de fondateurs représente « le
-dixième des personnes majeures habitant la circonscription et inscrites sur les registres paroïissiaux [p. 67] l'association qui sera formée n'aura rien de fictif; elle sera
+dixième des personnes majeures habitant la circonscription et inscrites sur les registres paroissiaux [p. 67] l'association qui sera formée n'aura rien de fictif; elle sera
 sérieuse dès son origine.
 
 Cette assemblée, régulièrement convoquée, votera les
@@ -1990,7 +1990,7 @@ qui ne serait en rien contraire aux idées les plus arrétéés de notre démocr
 Pour bien expliquer ma pensée, je reviens à un de ces
 
 [p. 68] « libres entretiens » de l'Union pour l'action morale,
-dont j'ai déjà parlé. C'était le 19 février. M. l'abbé Kleïn
+dont j'ai déjà parlé. C'était le 19 février. M. l'abbé Klein
 avait dit: On appelle catholiques des gens qui se rangent dans une certaine organisation religieuse avec un
 évêque et le pape. » M. Leclerc de Pulligny s'était écrié
 là-dessus: « C'est donc au pape qu'il faudra s'adresser
@@ -2107,7 +2107,7 @@ lus pour lesdits paroissiens et ledit prieur contradictoirement, et rédigés mo
 aux auditeurs, au sujet de la définition, convention et transaction entre le susdit sieur prieur et leurs procurateurs, le
 notaire a requis à haute voix Guillaume du Travès, etc.
 {suivent vingt-deux noms), et d'une manière générale tous
-les autres hommes de la ville et de la paroisse dudit SaintJean, réunis et convoqués..., de déclarer expressément que
+les autres hommes de la ville et de la paroisse dudit Saint-Jean, réunis et convoqués..., de déclarer expressément que
 ladite transaction est louée, approuvée, homologuée, ratifiée
 et confirmée par eux, afin que dans la suite il ne puisse
 naître entre eux aucune difficulté. Les hommes ci-dessus
@@ -2313,7 +2313,7 @@ première année, aux deux tiers pour la seconde,
 
 Le chiffre des pensions, en tout cas, est à reviser.
 Mais avant de toucher ce point, il faut remarquer à
-quelles conditions elles seraient accordées. Les vingtcinq années de services, exigées pour les obtenir, sont
+quelles conditions elles seraient accordées. Les vingt-cinq années de services, exigées pour les obtenir, sont
 
 [p. 80] vingt-cinq années de services salariés par l'État, les
 départements ou les communes, dont vingt au moins
@@ -2587,7 +2587,7 @@ cultuelles une vraie donation de ce qui n'appartient pas
 actuellement aux Églises. La proposition de M. Étienne
 Flandin était plus modérée; elle consistait à concéder
 aux associations la jouissance des édifices « par baux
-emphytéotiques consentis pour une durée de quatrevingt-dix-neuf ans, moyennant un loyer annuel de
+emphytéotiques consentis pour une durée de quatre-vingt-dix-neuf ans, moyennant un loyer annuel de
 1 franc ». La prise en considération de cet amendement:
 a été significative.
 
@@ -2661,7 +2661,7 @@ Il paraît bien difficile que l'on arrête des prescriptions identiques pour des
 [p. 92] pas disposée à concéder pour plus de deux ans la jouissance gratuite de ces palais que sont les évêchés et les
 archevêchés. Mais, franchement, y at-il lieu de traiter
 les desservants de village tout à fait comme les prélats?
-Dans une multitude de localités, les presbytères ne sontils pas presque aussi indispensables que les églises à
+Dans une multitude de localités, les presbytères ne sont-ils pas presque aussi indispensables que les églises à
 l'entretien du culte? Comment vivraient aujourd'hui,
 avec leurs pauvres honoraires, le prêtre ou le pasteur,
 s'ils n'avaient pas leur petite maison ou leur indemnité
@@ -3120,7 +3120,7 @@ le fait du législateur lui-même. Faut-il qu'elle soit purement et simplement s
 d'après les lois en vigueur et non d'après celles que
 nul, à l'avance, ne pouvait connaître?
 
-Voilà des jeunes gens qui ont vingt-quatre ou vingtcinq ans. Les uns sont entrés dans le ministère ecclésiastique. Les autres vont y entrer. Parlons d'abord des
+Voilà des jeunes gens qui ont vingt-quatre ou vingt-cinq ans. Les uns sont entrés dans le ministère ecclésiastique. Les autres vont y entrer. Parlons d'abord des
 premiers. L'an prochain, à l'heure précise où ils devront
 fournir le certificat obligatoire, l'établissement public
 du culte aura vécu. Faudra:t-il qu'ils rejoignent leurs
@@ -3295,7 +3295,7 @@ pense, l'avis du juriste qui a bien voulu m'honorer de
 cette communication, — l'intention du législateur n'était
 pas d'aboutir à des conséquences aussi vexatoires; je
 n'en veux d'autre preuve que les paroles prononcées,
-dans la séance du 15 juin, par le Ministre des Cultés, à
+dans la séance du 15 juin, par le Ministre des Cultes, à
 propos du texte primitif. Je les cite:
 
 « M. Ribot me paraît avoir interprété cette disposition d'une façon un peu excessive, quand il a dit qu'elle
@@ -3382,8 +3382,7 @@ le monde », et qui, par conséquent, était daccord avec la doctrine
 proposé et voté dans une excellente intention, peut devenir dangereux sil prête, dans sa lettre, à un contre-sens. Il est de toute
 nécessité que ce danger soit écarté par le Sénat.
 
-[p. 118] des associations extrêmement restreintes qui se substi- 7 )
-tueront aux paroisses et agiront à leur place. Avec elle,
+[p. 118] des associations extrêmement restreintes qui se substitueront aux paroisses et agiront à leur place. Avec elle,
 ils peuvent essayer d'une organisation plus souple, plus
 large, et créer des associations représentant la collectivité des fidèles. Je ne dis pas qu'ils le feront. Mais
 je trouverais impardonnable que la loi les en empéchât.
@@ -3682,11 +3681,11 @@ Pourquoi ne pas exiger que les associations déclarées,
 pour devenir attributaires de ces biens, sollicitent et se
 mettent en état d'obtenir la reconnaissance d'utilité
 publique? On n'a pas oublié le système proposé par
-MM. Caïllaux, Leygues et leurs amis, pour les biens
+MM. Caillaux, Leygues et leurs amis, pour les biens
 destinés au culte. Aux termes de leur proposition, au
 moment de la séparation, les établissements ecclésiastiques disparaissaient en tant qu'établissements publics,
 mais leurs administrateurs leur substituaient, par une
-désignation expresse faite à la préfecture ou à la souspréfecture, une association formée pour l'exercice du
+désignation expresse faite à la préfecture ou à la sous-préfecture, une association formée pour l'exercice du
 culte; et celle-ci revêtait ipso facto le caractère d'utilité
 publique. Ainsi se maintenaient les fonctions de tutelle
 et de contrôle que l'État avait exercées jusque-là. C'est
@@ -3773,7 +3772,7 @@ communes, à défaut de presbytère, par application de
 l'article 136 de la loi du 5 avril 1884, resteront à leur
 charge pendant le délai de cinq ans. » Un oubli a été
 commis: outre la loi du 5 avril 1884, il fallait viser l'article 30 de la loi du 18 juillet 1837. C'est, en effet, par
-cette loi que Paris est actuellement régi. IL serait inexplicable que l'on exemptät, par mégarde, la capitale de
+cette loi que Paris est actuellement régi. IL serait inexplicable que l'on exemptât, par mégarde, la capitale de
 ce que l'on impose aux petites communes.
 
 Une autre correction sera plus discutée; maïs, somme
@@ -4190,7 +4189,7 @@ moins un esprit d'impartialité qui passait alors pour un
 
 [p. 146] esprit nouveau, et conduire à bon terme une séparation
 qu'il dépendait d'eux de reculer, maïs non d'esquiver à A
-jamais. » Mais, depuis l'échec de Lamennaïs, ils s'évertuent à jeter le discrédit sur ce mode d'existence, « et
+jamais. » Mais, depuis l'échec de Lamennais, ils s'évertuent à jeter le discrédit sur ce mode d'existence, « et
 ils se sont, en quelque sorte, interdit par là de profiter
 des occasions favorables pour obtenir de l'État une
 séparation tout à fait amiable ou même libérale et
@@ -4404,7 +4403,6 @@ prospérité des associations, au développement des
 œuvres paroissiales, que s'ils participent en quelque
 
 mesure à l'administration des finances des associations, soit par les bureaux élus des associations, soit
-153 9-
 
 [p. 154] à titre de membres des assemblées générales. » C'est
 l'évidence même.
@@ -4436,7 +4434,7 @@ large et moderne dans sa manière de construire un
 
 [p. 155] budget, d'administrer le produit des offrandes et contributions volontaires des fidèles, enfin de rendre ses
 comptes. C'est d'abord le budget des associations cultuelles dont il faudra donner le compte rendu dans les
-assemblées générales. Mais c'est aussi celui des associations diocésaines qui doit être soumis au même régime; c'est aussi celui des unions ou fédérations d'associations. Il y a de la franchise hardie dans ces propos. Les trois mots que j'ai soulignés sonneront peutêtre étrangement à certaines oreilles. Ce sont là des
+assemblées générales. Mais c'est aussi celui des associations diocésaines qui doit être soumis au même régime; c'est aussi celui des unions ou fédérations d'associations. Il y a de la franchise hardie dans ces propos. Les trois mots que j'ai soulignés sonneront peut-être étrangement à certaines oreilles. Ce sont là des
 conseils intelligents et pratiques. M. Hemmer les prolonge en un rêve audacieux. (1) Écoutons-le:
 
 « Si la chose dépendait de moi, ce serait même le
@@ -4737,7 +4735,7 @@ les supérieurs temporels et diffamer discrètement le
 chef de l'État ou les ministres de la République. De
 même les évêques ne peuvent ni tourner un compliment,
 ni bouder le gouvernement, sans être soupçonnés à
-droite ou à gauche de servilité ou d'ingratitude. Peutêtre la séparation rendra-t-elle à des évêques nommés;
+droite ou à gauche de servilité ou d'ingratitude. Peut-être la séparation rendra-t-elle à des évêques nommés;
 en dehors de l'État la possibilité d'être dignes et polis
 dans leur indépendance sans mécontenter ni l'État ni
 leurs fidèles. »
@@ -4784,8 +4782,6 @@ d'Orléans. »
 
 D'après certains renseignements qui me sont fournis, ces
 groupes ne sont ni très nombreux ni très importants.
-
-165 -
 
 [p. 166] Toutes ces nuances de sentiment et de pensée, le
 peuple ne les analyse pas. Il serait fort embarrassé
@@ -4892,7 +4888,7 @@ appliquer une règle, non pas de droit civil, non pas même de
 droit canonique, mais simplement du Syllabus et des écoles [p. 170] gré-
 
 Il y a quelque vingt ans, un document publié par la
-Critique religieuse, de Renouvier, soulignaït ce fait
+Critique religieuse, de Renouvier, soulignait ce fait
 « Jose affirmer, en disait le rédacteur anonyme, que, si
 cette méthode était appliquée, l'immense majorité des
 prêtres qui occupent les grandes cures de la France ne
@@ -4931,7 +4927,7 @@ de trouver parmi eux des curés pour les principales
 églises de Paris et des évêques pour les sièges provinciaux. C'était un effort pour réveiller les études ecclésiastiques. Maïs le premier acte de son successeur,
 M. Guibert, fut de supprimer les examens et de reléguer
 dans des emplois inférieurs les prêtres qui s'étaient
-montrés dignes d'entrer dans le chapitre de SainteGeneviève.
+montrés dignes d'entrer dans le chapitre de Sainte-Geneviève.
 Autre point. La loi canonique veut que tout curé soit
 inamovible. Mais, en vertu du Concordat, il n'y a, pour
 chaque canton, qu'un seul curé qui soit proprement
@@ -4999,7 +4995,7 @@ l'officialité. Que sont devenus ces tribunaux? Est-ce que
 leur disparition n'a pas amené, pour les accusés, celle
 de la défense possible? N'est-il pas fâcheux que le condamné ne puisse plus faire appel de l'officialité diocésaine à l'officialité métropolitaine? Combien de ces
 abus de pouvoir dont on parle tant n'auraient pas été
-possibles avec le maintien des vieilles règles? Et qu'estce qui est responsable de cette étrange situation de
+possibles avec le maintien des vieilles règles? Et qu'est-ce qui est responsable de cette étrange situation de
 l'Église, si ce n'est le Concordat?
 
 Maintenant, je pense que deux choses nous paraîtront
@@ -5086,7 +5082,7 @@ des prêtres et qui formaient un contrepoids à la toutepuissance des évêques.
 que M. Hemmer ne l'a point fait dans sa brochure. Évidemment, il suppose que tout cela est très connu. Il se
 trompe charitablement. Rien n'est plus ignoré du public.
 Je me souviendrai toujours de la sensation d'étonnement que M. Hemmer provoqua lui-même, un jour, à
-« Union pour l'action morale », en rappelant quelquesuns de ces faits.
+« Union pour l'action morale », en rappelant quelques-uns de ces faits.
 Il est intéressant, — et utile, — de se demander comment un prêtre intelligent, et qui a conscience des difficultés réelles, représente l'organisation de l'Église catholique au lendemain de la séparation. D'abord M. Hemmer.
 ne désire pas ce qui, de toute évidence, est impossible,
 je veux dire la résurrection pure et simple de l'ancien
@@ -5249,7 +5245,7 @@ ecclésiastique recevrait immédiatement trois « visiteurs » chargés de proc�
 
 détaillée sur la situation de chaque diocèse et de chaque paroisse.
 
-« Quelques-uns de nos futurs « visiteurs » sont déjà avertis oflicieusement. Les principaux d'entre eux sont ceux qui, dans le midi
+« Quelques-uns de nos futurs « visiteurs » sont déjà avertis officieusement. Les principaux d'entre eux sont ceux qui, dans le midi
 de l'Italie, ont donné des preuves de leur fermeté! Quelques-uns,
 qui ne savaient pas le français, sont en train de l'apprendre.
 De plus, pour ménager des susceptibilités, ils ont reçu des titres qui
@@ -5297,7 +5293,7 @@ ce concile aurait pour but d'étudier les différents problèmes que
 soulève la nouvelle organisation de l'Eglise. Les évêques devraient,
 notamment, soumettre au pape un projet touchant le meilleur
 mode de nomination des évêques. Après la rupture du Concordat,
-la nomination des évêques appartiendra exclusivement au SaintSiège; mais Pie comprend parfaitement l'opportunité et la convenance de donner au clergé et à l'épiscopat français une part
+la nomination des évêques appartiendra exclusivement au Saint-Siège; mais Pie comprend parfaitement l'opportunité et la convenance de donner au clergé et à l'épiscopat français une part
 dans cette nomination, comme c'est le cas en Angleterre et aux
 Etats-Unis, où le pape choisit l'évêque sur une liste de trois candidats qui lui est présentée par les autres évêques de la province
 
@@ -5520,7 +5516,7 @@ Les pensions et allocations prévues ci-dessus serontinces- à
 
 [p. 193] sibles et insaisissables dans les mêmes conditions que les
 pensions civiles. Elles cesseront de plein droit en cas de
-condamnation à une peine afilictive ou infamante ou en cas
+condamnation à une peine afflictive ou infamante ou en cas
 de condampation pour l'un des délits prévus aux articles
 
 34 et 35 de la présente loi. Le droit à l'obtention ou à la jouissance d'une pension ou
@@ -6579,7 +6575,7 @@ incapable d'aucun progrès, parce que parfaite dès son existence. Ce qui lui do
 l'esprit qui l'anime et le but final qu'elle poursuit. Quant
 aux moyens, ils pourront varier, suivant les lieux, les
 
-[p. 225] époques et les circonstances. Ce sont là des points secondaires. Aïnsi en va-t-il de la faculté de réserver aux femmes
+[p. 225] époques et les circonstances. Ce sont là des points secondaires. Ainsi en va-t-il de la faculté de réserver aux femmes
 quelques places dans le conseil. L'essentiel était de l'ouvrir
 librement aux influences nouvelles et légitimes qui viendraient à se faire jour. On'a donc laissé entendre qu'il
 serait désirable que les conseillers sortants, partout où
@@ -6975,7 +6971,7 @@ associations cultuelles seront-elles acceptées par le chef de
 [p. 237] l'Église, et regardées par lui comme pouvant être substituées aux fabriques?
 C'est une grave question qui s'agite dans le clergé de
 France aujourd'hui, qui sera scrupuleusement étudiée par
-les évêques et résolue d'une façon définitive par le SaintSiège, après la promulgation de la loi.
+les évêques et résolue d'une façon définitive par le Saint-Siège, après la promulgation de la loi.
 Et qu'on se rende bien compte de la situation du pape en
 face du problème posé par les associations dites cultuelles.
 C'est pour ces motifs qu'il faut, dit le cardinal Lecot,
@@ -7070,7 +7066,7 @@ lons la lettre suivante, que M. Nottin, archiprêtre à
 Vitry-le-François, adresse à ses paroissiens:
 
 Notre association paroissiale est née, forte et bien vivante,
-Dans quelques jours elle marchera calme et sûre d'ellemême.
+Dans quelques jours elle marchera calme et sûre d'elle-même.
 
 [p. 240] On disait: c'est inutile.
 L'objection est tombée; je crois qu'elle ne signifiait rien
@@ -7129,7 +7125,7 @@ associations non déclarées au rroins pour le moment.
 
 On sait que les associations non déclarées sont légales,
 
-(1) Cette association était naguëe donnée comme le type à imiter. Mais l'abbé Nottin a, paraîtil, des déboires. Le Bulletin religieux du diocèse de Tarentaise (numéro du premier octobre) dit:
+(1) Cette association était naguëe donnée comme le type à imiter. Mais l'abbé Nottin a, paraît-il, des déboires. Le Bulletin religieux du diocèse de Tarentaise (numéro du premier octobre) dit:
 « Avec un zèle fort louable, il a fadé et organisé, voici deux mois,
 une association paroissiale qui nœs était donnée comme un modèle
 du genre. Presque tous les paroi. siens avaient répondu à son appel
@@ -7752,7 +7748,7 @@ de l'association, le Conseil désigne un ou plusieurs commis-
 (1) Si l'on adopte la variante indiquée sous l'article 5 et diminuant les droits du Conseil, intercaler ici: et adopte le budget préparé par le Conseil. Elle approuve les délibérations du Conseil
 d'administration relatives aux acquisitions, échanges et aliénations
 immobilières, aux aliénations de biens dépendant du droit de réserve,
-aux emprunts et constitulions d'hypothèques. Elle
+aux emprunts et constitutions d'hypothèques. Elle
 
 (2) On peut, si l'on préfère, supprimer ce paragraphe.
 
@@ -8194,7 +8190,7 @@ capacité civile ;
 6° Autorise l'Assemblée générale des membres de lAssociation à déléguer tout ou partie des droits de contrôle et
 d'approbation des actes de gestion ou d'administration à
 un Comité directeur composé du nombre minimum de
-membres exigé par l'article 19 pour l'Association ellemême;
+membres exigé par l'article 19 pour l'Association elle-même;
 
 7° Donne capacité aux Associations déclarées de recevoir
 des dons et des legs, avec charge d'entretien des ministres
@@ -8322,7 +8318,7 @@ milieu de très grandes villes, par suite du petit nombre
 de leurs membres, dans cette pénurie que le législateur
 a voulu prévenir. Mais il n'y en a pas une seule qui
 puisse bénéficier de la mesure adoptée.
-D'après les déclarations mêmes de M. BienvenuMartin, plus de 28.000 communes, sur 36.000 environ,
+D'après les déclarations mêmes de M. Bienvenu-Martin, plus de 28.000 communes, sur 36.000 environ,
 ont une population inférieure à 1.000 habitants. Donc
 l'immense majorité des prêtres catholiques recevront
 pendant huit ans au lieu de quatre les allocations prévues par la loi. Il ne faut pas le regretter; car cela
@@ -8471,7 +8467,7 @@ d'un schisme dans une paroisse catholique.
 Pourquoi, s'ils sont la très grande majorité,
 n'auraient -ils pas la jouissance de l'édifice
 concédé par la commune à l'ancienne association ? )
-Amendements de M. Buisson rectifiés par luimême. Son idée véritable: non point provoquer
+Amendements de M. Buisson rectifiés par lui-même. Son idée véritable: non point provoquer
 des schismes, mais empêcher l'expropriation des
 fidèles catholiques. Comment faire une assemblée de fondateurs dans une Eglise sans registre
 électoral. L'assemblée votera les statuts. Importance d'une clause donnant satisfaction à la
@@ -8479,11 +8475,11 @@ hiérarchie. A « Union pour l'action morale ».
 : Comment jugerait le tribunal en cas de schisme.
 Une erreur de méthode dans tout le débat.
 Article 17 aurait dû être discuté avant article 4- Associations cultuelles seront-elles petits comités
-expropriant la paroisse? Autrefois. À « SaintJean-de-Gardonnenque » en 1341. A Blancafort
+expropriant la paroisse? Autrefois. À « Saint-Jean-de-Gardonnenque » en 1341. A Blancafort
 (Cher), dans les débuts du Concordat. Une
 assemblée paroissiale en l'an XI. Impossible de
 revenir d'emblée en 1802. Impossible également
-d'imiter les cantons suisses. Post-scriplum:
+d'imiter les cantons suisses. Post-scriptum:
 Solution écartée. La vraie question n'a pas été
 vue. La concession apparente, faite à M. Buisson, gène la liberté des cultes.
 Sur le sort des ministres des cultes. Le chiffre
@@ -8644,7 +8640,7 @@ Nottin (note) 289 Un opposant. — L'évèque de Grenoble 241 Les frais du culte
 245 Au diocèse de Cambrai. — Communiqué de l'archevêque 247 Au diocèse de Dijon. — Association des catholiques de
 Un autre opposant. — L'évêque de Cahors........... 9251
 Autre critique. — L'Ami du Clergé. — Observations
-du Journal des Débats (mote).:: 12.242208. Lima
+du Journal des Débats (note).:: 12.242208. Lima
 Modèles de statuts et formalités......................
 Synode général officieux de Reims. — Ordre du jour.
 Consistoire de Paris. — Ordre du jour................

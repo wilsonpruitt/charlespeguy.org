@@ -349,10 +349,10 @@ On ne le peut nier: les conclusions les plus archaïques sont toujours celles qu
 du concile de Trente au concile du Vatican; les décrets
 de 1870 renouvellent purement et simplement lanathème porté par les décrets de 1563 contre « qui ne recevrait pas pour sacrés et canoniques, en entier avec
 toutes leurs parties », les livres sacrés tels qu'on les lit
-dans la Vülgate, et, bien plus, pour interdire qu'on apportât quelque souplesse à la doctrine de l'inspiration
+dans la Vulgate, et, bien plus, pour interdire qu'on apportât quelque souplesse à la doctrine de l'inspiration
 divine, il était promulgué que celle-ci devait s'entendre
 au sens strict, les livres saints ayant « Dieu pour
-auteur et ayant été confiés comme tels à l'Église ellemême ». Par conséquent « non licet, il n'est permis à
+auteur et ayant été confiés comme tels à l'Église elle-même ». Par conséquent « non licet, il n'est permis à
 personne d'interpréter la sainte Écriture contrairement au
 sens qu'a tenu et que tient notre sainte mère l'Église ».
 
@@ -390,7 +390,7 @@ Sisyphe est tout de suite retombée.
 Il faut remarquer encore que le progrès de la pensée
 critique est tout individuel; c'est une courbe ascensionnelle que suit tel ou tel catholique à mesure qu'il
 s'instruit et réfléchit, et qui s'arrête à sa mort. Chacun
-part, au petit catéchisme, de la même littéralité naïvé
+part, au petit catéchisme, de la même littéralité naïve
 dont se satisfaisait, au treizième siècle, un lecteur du
 Speculum majus de Vincent de Beauvais; puis, peu à peu,
 par ses seules forces, se soulève à une compréhension
@@ -443,7 +443,7 @@ Mais les apologistes tirent avantage des institutions
 de science qui ont été, depuis un siècle, ouvertes aux
 clercs. On cite cinq ou six fondations successivement
 essayées, avant la loi de 1875, en vue de balancer la
-Sorbonne, tenue pour gallicane, et d'élargir SaintSulpice, c'est-à-dire en vue de former une nouvelle génération de prêtres plus savants qu'on ne l'est au sortir du
+Sorbonne, tenue pour gallicane, et d'élargir Saint-Sulpice, c'est-à-dire en vue de former une nouvelle génération de prêtres plus savants qu'on ne l'est au sortir du
 séminaire, savants pour savoir, et plutôt encore savants
 pour défendre solidement la foi: l'école des deux La
 Mennais, celle de l'abbé Bautain, l'oratoire restauré de
@@ -503,7 +503,7 @@ même temps que les jeunes couvées du paradis terrestre,
 comme on sème quelques ruines pour l'ornement d'un
 jardin: « Dieu, dit-il, ne fut pas un si méchant dessinateur des bocages d'Éden que les incrédules le prétendent. » Victor de Bonald, le fils, oppose à la théorie des
 mouvements de la terre ses répugnances d'homme
-élevé dans le protocole: « Aïnsi, dit-il, du haut des
+élevé dans le protocole: « Ainsi, dit-il, du haut des
 cieux, les anges contempleraient, au milieu des ouvrages
 de la création, celui qui en est le chef-d'œuvre et le roi,
 non dans l'attitude majestueuse et grave d'un prince au
@@ -514,7 +514,7 @@ quelque chose qui refroidit involontairement pour le
 système reçu. » Ces raisonnements de vicomtes se
 retrouvent dans presque tous les écrits traditionnistes
 du dix-neuvième siècle. Celui qu'on vient d'entendre, de
-Victor de Bonald, reparaît, non moins élégant, soixantecinq ans plus tard, en 1900, dans les conférences ecclésiastiques du diocèse de Versailles. Comme il s'agit
+Victor de Bonald, reparaît, non moins élégant, soixante-cinq ans plus tard, en 1900, dans les conférences ecclésiastiques du diocèse de Versailles. Comme il s'agit
 d'examiner la conclusion des historiens critiques, qui
 met à néant la légende de disciples immédiats de Jésus
 s'en venant en Gaule fonder les évêchés, les curés de
@@ -572,7 +572,7 @@ de la méthode en passant au crible et à létrille les
 publications sans méthode. Du coup les études ecclésiastiques sentirent la secousse, la science « édifiante »
 ne régna plus avec autant d'assurance.
 
-L'abbé Duchesne, à la différence de M. Loïsy, ne
+L'abbé Duchesne, à la différence de M. Loisy, ne
 semble pas un esprit philosophe, c'est-à-dire qu'il
 semble, — si on ne le connaît que par ses livres, —
 éprouver fort peu le besoin d'organiser les résultats,
@@ -604,7 +604,7 @@ apparaissaient locales, récentes, changeantes, adventices; la part de l'immuabl
 plus qu'humain, allait se rétrécissant.
 
 Alors les gardiens de la tradition sentirent d'instinct
-que leur crédit était miné. M. Icard, supérieur de SaintSulpice, défendit à ses séminaristes d'assister au cours
+que leur crédit était miné. M. Icard, supérieur de Saint-Sulpice, défendit à ses séminaristes d'assister au cours
 de M. Duchesne. L'Institut catholique est patronné par
 un comité d'évèques; plusieurs de ceux-ci virent avec
 déplaisir que certaines légendes consacrées par leur
@@ -639,7 +639,7 @@ la critique sur l'Ancien Testament, il fut éliminé tout à
 fait de l'Institut catholique, sans bruit, sans blâme,
 
 [p. 25] sans débat. C'était la même semaine justement où paraissait l'encyclique Providentissimus qui fut un cordial
-pour les conservateurs inquiets. M. d'Hulst, visé luimême,abandonna son professeur. Laissé seul, M. Loisy
+pour les conservateurs inquiets. M. d'Hulst, visé lui-même,abandonna son professeur. Laissé seul, M. Loisy
 se replia; il cessa la publication de l'Enseignement
 biblique, et dans sa petite chambre de la rue d'Assas,
 visitée seulement de quelques indépendants qui
@@ -677,14 +677,14 @@ intégrale en deux livres qui ne sont plus du tout d'un
 ecclésiastique prudent. Enfin les récentes censures ou condamnations, en l'amenant à se retirer de
 l'École des Hautes Études et du Corpus inscriptionum
 semiticarum, vont concentrer son effort sur l'achèvement du commentaire des Évangiles synoptiques, qui
-s'annonce comme une grande œuvre... Aïnsi chaque
+s'annonce comme une grande œuvre... Ainsi chaque
 prohibition fournit à M. Loisy une étape de son avancement intellectuel, ce qui n'était pas sans doute l'intention de ses empêcheurs. Au contraire d'autres, à qui
 leurs audaces ont mieux réussi, deviennent de plus en
 plus incurieux à mesure qu'ils s'élèvent.
 En vérité, cet homme frêle, valétudinaire, de contenance modeste, d'écriture minuscule, de voix nette et
 faible, est difficile à abattre. C'est un obstacle sérieux,
 
-[p. 27] plus sérieux que Lamennaïs, car sa force n'est pas dans
+[p. 27] plus sérieux que Lamennais, car sa force n'est pas dans
 un tempérament fougueux, mais dans une pensée froidement objective, impassionnée, dépersonnalisée, sans
 emphase et sans égotisme, imployable à cause de cela.
 Avec lui aucun argument hominem ne vaut, aucune
@@ -721,7 +721,7 @@ Simon. Voyez-en les effets: d'abord le dégagement sans
 secousse, la caresse quotidienne de ses idées les lui
 fait paraître simples et toutes naturelles, proportionnées
 au public à qui il les destine. En fait, il faudrait que
-celui-ci müûrisse de cent cinquante ans pour s'y accommoder. Le critique passe légèrement sur ce qu'il suppose
+celui-ci mûrisse de cent cinquante ans pour s'y accommoder. Le critique passe légèrement sur ce qu'il suppose
 accordé: il se permet des raccourcis de démonstration
 dont se trouble le lecteur ingénu. Plus le livre est
 réduit, — comme l'Évangile et l'Église, — plus le défaut
@@ -729,7 +729,7 @@ de préparation et d'avenues le fait paraître téméraire.
 Un autre inconvénient du travail isolé, c'est que la pensée se systématise. Faute d'être contredite, elle emploie
 à ses constructions aussi bien des éléments de fait, très
 sûrs, et des éléments d'opinion, dont la certitude ne luit
-qu'à l'auteur. M. Loïsy, sans le vouloir peut-être, prolonge en une théorie du développement chrétien rectiligne, qui est probable et vaut pour lui, provisoirement,
+qu'à l'auteur. M. Loisy, sans le vouloir peut-être, prolonge en une théorie du développement chrétien rectiligne, qui est probable et vaut pour lui, provisoirement,
 ses inductions sur les textes, qui sont acquises et valent
 absolument et gagneraient à être présentées à part de
 toute théorie. Ainsi la condition d'anachorète où
@@ -861,7 +861,7 @@ toujours à la charge de celui qui s'écarte de la tradition, — c'est ce qu'af
 croire trop, ils s'exposent au danger bien autrement
 sérieux de ne pas croire assez. » Les catholiques doivent
 donc disputer pied à pied à la critique les positions
-traditionnelles et, comme le dit dom Guéranger luimême, « ne céder qu'après avoir épuisé tous les moyens
+traditionnelles et, comme le dit dom Guéranger lui-même, « ne céder qu'après avoir épuisé tous les moyens
 de défense, car c'est ici une question d'honneur ». Pour
 recueillir de bons échantillons de ce conservatisme par
 provision, il suflit d'ouvrir n'importe quel livre d'histoire sacrée muni de l'imprimatur. Prenez par exemple
@@ -921,7 +921,7 @@ la vérité dans toute la fraîcheur de l'imprévu.
 Autre divergence. Tandis que le procédé orthodoxe
 
 [p. 38] est d'affirmer vrais et historiques tous les faits dont la
-a dogmatique a besoïn pour autoriser ses thèses, par ce
+a dogmatique a besoin pour autoriser ses thèses, par ce
 tour syllogistique, que, si ces faits n'étaient point vrais,
 la construction dogmatique qui s'y fonde vacillerait,
 mais que la solidité de celle-ci nous est garantie d'ailleurs, et qu'ainsi les faits sont vrais parce qu'il faut
@@ -1022,7 +1022,7 @@ N'admettons pas, toutefois, qu'il y ait, sur un fait,
 sur un texte, un point de vue « croyant » et un point
 de vue « savant », bien distincts et opposés l'un à
 l'autre nettement, comme deux citadelles fermées qui
-se menacent, et qu'il suflise de passer de l'une à
+se menacent, et qu'il suffise de passer de l'une à
 
 l'autre pour avoir d'emblée une vue scientifique des
 objets. C'est peu à peu, au prix d'un renoncement persévérant, que la vue se fait plus scientifique; on progresse
@@ -1056,7 +1056,7 @@ encore sur les hauteurs, — ce que ne dit point l'évangéliste. Puis, neuf ans
 ne rien mettre du sien dans les textes, il reconnaît que
 « plaine » ne veut rien dire que « plaine », et qu'ainsi il
 faut bien avouer un désaccord entre la mise en scène
-de Mathieu et celle de Luc. Pour faire saïllir loyalement cette contradiction, il juxtapose les deux textes
+de Mathieu et celle de Luc. Pour faire saillir loyalement cette contradiction, il juxtapose les deux textes
 parallèles; mais alors il s'avise que la mention d'une
 montagne dans Mathieu n'est pas sans intention; il observe que dans la préoccupation de l'évangéliste la Loi
 Nouvelle est symétrique de l'Ancienne Loi qu'elle parachève, et il est conduit à cette conjecture, que le rédacteur l'a voulu faire promulguer du haut d'une montagne,
@@ -1494,7 +1494,7 @@ celle du pur érudit pour qui le fait matériel, date d'une
 naissance ou d'une mort, itinéraire d'un voyage, prix
 d'une denrée, couleur d'un habit, est l'élément solide et:
 irréductible de lhistoire. Le critique considère que la
-représentation altérée, imaginaire des faits est ellemême un fait, de cet ordre de faits où justement la philologie s'exerce.
+représentation altérée, imaginaire des faits est elle-même un fait, de cet ordre de faits où justement la philologie s'exerce.
 Mais plus encore que de l'érudit, le critique est distant du théologien. Celui-ci s'installe d'emblée dans
 l'intemporel. Il part de la cause première; il ne redescend aux faits que par déduction. Hélas! pourquoi y
 redescend-il? Son domaine propre, qui est celui de la
@@ -1661,7 +1661,7 @@ augustinienne de la Trinité; les montanistes préludent
 [p. 67] de l'orthodoxie; les gnostiques préludent à la métaphysique des théologiens; ainsi de ces riches surgeons
 dont on serait tenté de déplorer le retranchement, aucun ne sera perdu. Seulement l'intégration est lente, la
 perfection s'élabore. C'est un sujet de surprise pour
-l'historien, d'édification pour le lecteur pieux, que d'assister à ce müûrissement; on démêle ainsi, dans les
+l'historien, d'édification pour le lecteur pieux, que d'assister à ce mûrissement; on démêle ainsi, dans les
 textes, comme des « anticipations anciennes » de formules ultérieures; pour n'en citer qu'un exemple, saint
 Ignace d'Antioche paraît deviner la christologie non
 formée encore; n'est-ce pas un signe aussi du droit développement? Alors se découvre la « suite logique on
@@ -1800,14 +1800,14 @@ passées en effet du mieux qu'il se pouvait, selon les intérêts de votre Égli
 constituer en série à part de tous les autres. Ceci n'est
 plus de l'histoire, mais de la théologie, et comme une
 transposition, selon les idées évolutionnistes, du Discours sur l'Histoire universelle...
-Aïnsi demeure isolé, du moins quant à présent, l'ingénieux conciliateur de l'absolu théologique avec l'histoire contingente et fluide.
+Ainsi demeure isolé, du moins quant à présent, l'ingénieux conciliateur de l'absolu théologique avec l'histoire contingente et fluide.
 
 .
 
 M. [p. 73] Loisy reste cependant catholique, par adhésion
 délibérée. Il veut toujours, selon le mot énergique de
 Bossuet, « être un, même avec ceux qui ne veulent pas
-être un avec lui ». Il ne se retranchera donc pas luimême de ce qu'il appelle « la Société des Amis » du
+être un avec lui ». Il ne se retranchera donc pas lui-même de ce qu'il appelle « la Société des Amis » du
 Christ. Les bonnes personnes qui comptaient sur une
 éclatante infidélité de ce catholique trop intelligent,
 feront bien de quitter cet espoir. Il faut désabuser les
@@ -1833,7 +1833,7 @@ catholicité, dont sa pensée conçoit, accepte et s'assimile
 le principe. Quelques incompatibilités entre la façon
 dont lui-même entend ce principe, et la façon dont on
 l'entend, à la mode d'aujourd'hui ou d'hier, quelques
-brouilles avec les défenseurs attitrés de cette interprélation courante, n'empêchent point qu'au principe même
+brouilles avec les défenseurs attitrés de cette interprétation courante, n'empêchent point qu'au principe même
 il ne se croie fidèle. Et non seulement au principe, mais
 aux développements du principe dans l'histoire, de
 sorte qu'il reconnaît justifiées, eu égard aux circonstances, les formules même qu'il repousse dans le passé,
@@ -1851,7 +1851,7 @@ pour le christianisme réduit des confessions protestantes)?
 [p. 75] Mais il a souvent énoncé que le rationalisme absolu
 lui paraît maigre, et décidément incompétent dans les
 choses religieuses. Excellent comme filtre de la tradition, le rationalisme ne saurait être la source de rien.
-Ce n'est qu'une discipline critique, laquelle vaut seulement pour les aflirmations conditionnées et relatives.
+Ce n'est qu'une discipline critique, laquelle vaut seulement pour les affirmations conditionnées et relatives.
 Mais il y a une pétition de principes à lui subordonner:
 également toute affirmation, comme s'il ne pouvait y en
 avoir que de cet ordre. Le rationalisme même, que vous
@@ -1901,13 +1901,13 @@ vérité. L'étude des textes et le raisonnement sur les
 textes déterminent donc le symbole de foi. Terrible
 
 [p. 77] importance d'une généalogie d'idées: des conversions
-d'individus et de nations y sont suspendues... (Hâtonsnous d'ajouter que ceci n'est que théorie; car en fait,
+d'individus et de nations y sont suspendues... (Hâtons-nous d'ajouter que ceci n'est que théorie; car en fait,
 les habitudes héréditaires, les plis d'éducation, bref les
 raisons irraisonnées ont plus de force pour transformer
 doucement les textes, que les textes n'en ont pour les
 vaincre. On voit donc la gravité de la controverse
 entre le professeur Harnack et l'abbé Loisy. Celui-ci
-s'est trouvé, quoique sans délégation officielle, le porteparole de la catholicité à ce nouveau colloque de Fontainebleau; — de quoi d'ailleurs la catholicité ne l'a pas
+s'est trouvé, quoique sans délégation officielle, le porte-parole de la catholicité à ce nouveau colloque de Fontainebleau; — de quoi d'ailleurs la catholicité ne l'a pas
 jusqu'ici payé par un chapeau rouge. — Il a ramené le
 débat entre protestants et catholiques à une question de
 
@@ -2051,7 +2051,7 @@ tout notre Occident, qu'il fût possible, en 1904, avec
 des conclusions sur les livres saints certainement plus
 radicales que celles de Renan, de rester fidèle catholique.
 Mais cela est-il possible?
-La congrégation du SaintOffice paraît incliner à répondre que non.
+La congrégation du Saint-Office paraît incliner à répondre que non.
 Elle est qualifiée pour prononcer, au lieu que nous
 ne le sommes point. C'est l'affaire de l'Église de dire ce
 que l'Église peut admettre. Reconnaissons, en effet,
@@ -2386,7 +2386,7 @@ entendre que ces décisions sont prématurées. » — Il
 s'agit de la Lettre apostolique instituant la Commission
 de biblica. — « Donc, que nos frères dans le sacerdoce, à qui Dieu a fait ce don précieux, le goût des
 sciences scripturaires, nous permettent de leur adresser
-une prière: Attendons! » Aïnsi l'heure de la discussion
+une prière: Attendons! » Ainsi l'heure de la discussion
 est passée depuis quinze siècles, et en même temps elle
 n'est pas encore venue; nous sommes dans l'entre-deux,
 où il sied aux catholiques de rester cois. )
@@ -2809,7 +2809,7 @@ se lit l'effort pour comprendre, ces regards baignés de
 tendresse, ces têtes courbées sous la contrition ou relevées par l'espérance ou penchées par un désir de familiarité, ces larmes de pitié, de honte et de joie mêlées,
 cet émerveillement d'être sauvé, quoique indigne, toute
 cette vie multiforme dont le principe est une histoire
-unique, une personne unique, une idée unique, seraitelle tarie d'un coup si ces cœurs ardents et affirmatifs
+unique, une personne unique, une idée unique, serait-elle tarie d'un coup si ces cœurs ardents et affirmatifs
 
 catholicisme et critique
 

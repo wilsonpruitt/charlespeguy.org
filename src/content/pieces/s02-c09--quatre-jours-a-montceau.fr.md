@@ -153,7 +153,7 @@ lutte acharnée, malgré toutes les fraudes électorales
 que purent commettre les agents de la Compagnie
 (électeurs décédés ou absents que l'on fit voter, etc...),
 les Rouges l'emportèrent sur toute la ligne et nommèrent
-un conseil entièrement composé d'ouvriers du Syndicat; le citoyen Bouveri, ouvrier mineur âgé de trentehuit à quarante ans, fut élu maire. Ce fut, ce jour-là
+un conseil entièrement composé d'ouvriers du Syndicat; le citoyen Bouveri, ouvrier mineur âgé de trente-huit à quarante ans, fut élu maire. Ce fut, ce jour-là
 et les suivants, le triomphe du peuple; son anxiété
 avait été grande, sa joie fut immense. Les femmes
 étaient encore plus excitées que les hommes. On avait
@@ -761,7 +761,7 @@ Il y a, près de la mairie, un café qui s'appelle Café
 de l'Hôtel-de-Ville, mais que l'on ne désigne que sous.
 le nom de Fort-Chabrol, parce que cest là que les
 jaunes se réunissent. Or, en attendant Guesde et
-Lafargue, on surveillait du coin de lœil le FortChabrol, et voilà que, tout d'un coup, on y voit entrer,
+Lafargue, on surveillait du coin de lœil le Fort-Chabrol, et voilà que, tout d'un coup, on y voit entrer,
 se suivant de près et narguant la foule, deux jaunes
 des plus connus. Alors, il y eut une poussée; les
 femmes arrivaient, voulant voir: « Fallait-il qu'ils en
@@ -821,7 +821,7 @@ Voilà à peu près ce que dit Maxence; alors on applaudit
 Mais de l'autre côté du canal, la Compagnie anxieuse
 voit ses machines inertes s'abîmer, les boisements fléchir, les galeries s'emplir d'eau, de gaz irrespirables,
 ou de feu. Les puits Saint-François, Sainte-Eugénie,
-Jules-Chagot et Maugran sont en feu. Les puits SaintLouis, Sainte-Marie, Magny ont cent pieds d'eau. Au
+Jules-Chagot et Maugran sont en feu. Les puits Saint-Louis, Sainte-Marie, Magny ont cent pieds d'eau. Au
 puits Sainte-Marie les pompes qui puisaient un mètre
 cube d'eau par coup de piston sont cassées et l'on n'a
 pas encore pu les réparer. On retire l'eau avec les bennes

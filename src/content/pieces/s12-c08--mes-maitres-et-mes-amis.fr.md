@@ -202,7 +202,7 @@ que je crois à ses retours futurs. La vérité que je tiens, me console
 de celles qui me manquent. En voulant toujours défendre les
 autres du scepticisme, j'y ai toujours échappé moi-même. Sur
 l'échelon dernier gravi, je vois au-dessous les brouillards où
-d'autres grimpeurs s'entretiennent, rient ou se lamentent. Audessus le brouillard reprend, mais je sais que l'échelle monte.
+d'autres grimpeurs s'entretiennent, rient ou se lamentent. Au-dessus le brouillard reprend, mais je sais que l'échelle monte.
 jusqu'au soleil. »
 
 porte vers l'Éternité. Fais-tu de ces réflexions tristes dans
@@ -506,7 +506,7 @@ dessin serré et consciencieux, mais il n'est point tyrannique et laisse chacun 
 actions. Voici quelques sujets de compositions qu'il nous a
 É donnés: Le banquet de Platon. — Thémistocle: « Frappe
 mais écoute. » — Joseph et madame Putiphar. — Ruth et
-Booz. J'ai fait le concours des places à l'École des BeauxArts, mais je n'ose espérer d'être reçu, car le nombre des
+Booz. J'ai fait le concours des places à l'École des Beaux-Arts, mais je n'ose espérer d'être reçu, car le nombre des
 concurrents est grand (300) et le nombre des acceptés n'est
 que'de 89. On dit que les recommandations ne sont pas
 inutiles pour obtenir le succès. L'examen consiste en un
@@ -617,7 +617,7 @@ comme si c'était un autre qui dût s'en aller: j'écris, je réponds, je cours,
 de ma vie, celle qui m'inquiète le plus, qui m'empêche de
 dormir, mais on dirait tout à fait que c'est du dévouement.
 Viendra aussi pour moi l'heure où je verrai fuir mon pays,
-les montagnesique je n'ai jamais quitiées… à
+les montagnesique je n'ai jamais quittées… à
 
 Cher ami, j'ai trouvé, j'ai trouvé! Je pars à la fin de ce;
 mois pour l'Allemagne. Tout est au-delà de mes plus audacieuses espérances. Mon élève n'est pas un de ces bambins
@@ -926,7 +926,7 @@ française », où nous fabriquions des passages de vieux
 chroniqueurs, en mettant de la naïveté dans notre orthographe? Et ces lectures d'Homère, à tout moment interrompues par un silence d'admiration, ou bien encore par
 des commentaires très éloignés du texte, et qui nous [p. 37] ramenaient à la Société de Belles-Lettres, aux intrigues électorales et à la chasse au candidat. Quelquefois ne comprenant
 pas bien le grec, nous imaginions un sens et nous faisions
-:dire à Homère des choses magnifiques. Quel génie! disionsnous, et quels étaient nos rires, quand la traduction latine
+:dire à Homère des choses magnifiques. Quel génie! disions-nous, et quels étaient nos rires, quand la traduction latine
 nous montrait notre erreur!
 
 J'espère que tu m'écriras. Tu ne peux te figurer combien
@@ -967,7 +967,7 @@ arracher le peu d'âme et d'idée qu'ils avaient; de sorte que
 leurs figures, tout en étant, dit-on, très ressemblantes, ont
 de l'expression et de la beauté. Dans une collection de nains
 difformes, Vélasquez déploie un extrême réalisme. Il y a.
-également le comte duc d'Olivarez regardé comme son chefd'œuvre. Mes visites au musée sont rares et ne me profitent
+également le comte duc d'Olivarez regardé comme son chef-d'œuvre. Mes visites au musée sont rares et ne me profitent
 pas beaucoup, obligé que je suis de traîner toujours avec
 moi mes deux enfants terribles qui bâillent et frappent du
 pied devant chaque belle chose où je m'arrête un peu.
@@ -1017,7 +1017,7 @@ deux bambins qui sont toujours à ma suite pour écouter
 les sages conseils que je leur donne, il me semble que je
 
 J'ai eu pourtant, il y a deux mois, quelques heures de
-joie et de poésie. Nous avons été voir l'Escurial le VendrediSaint. Je connaissais l'Escurial par la géographie, par
+joie et de poésie. Nous avons été voir l'Escurial le Vendredi-Saint. Je connaissais l'Escurial par la géographie, par
 
 l'histoire et surtout par ce vers de Ruy-Blas:
 Seul dans l'Escurial parmiiles morts qu'il foule.
@@ -1326,7 +1326,7 @@ la connaissance pratique du mal.
 Ainsi j'ai déjà vu, de mes propres yeux vu, d'horribles
 choses, mais tout cela ne m'a pas fait plus d'impression
 qu'un rêve ridicule, et je me trouve aussi naïf que
-lorsque je ne voulais pas X... à la Société de BellesLettres, parce qu'il allait très souvent au café, sans demander la permission à son oncle.
+lorsque je ne voulais pas X... à la Société de Belles-Lettres, parce qu'il allait très souvent au café, sans demander la permission à son oncle.
 
 Me voici de retour dans mes quartiers d'hiver, à cinq
 cents lieues de Paris et sans aucune espérance probable d'y
@@ -1369,7 +1369,7 @@ dans la Revue des Deux Mondes, et de M. Caro un livre. Vidée de Dieu, qui m'a b
 autre chose est de lire un livre, autre chose d'entendre un
 orateur.
 C'est ce que j'éprouve encore pour Hernani. Je suis sûr
-que si j'avais été avec toi le voir jouer au ThéâtreFrançais, (1) j'aurais su apprécier cette œuvre qui est après
+que si j'avais été avec toi le voir jouer au Théâtre-Français, (1) j'aurais su apprécier cette œuvre qui est après
 (1) Par Sarah-Bernhardt et Mounet-Sully, jeunes tous les deux
 alors.
 
@@ -1444,7 +1444,7 @@ Saint-Pétersbourg ne doit pas être gai. Pour moi, quand
 le ciel est gris, je vois les choses couleur du temps et je
 désespère de la peinture. Elle m'apparaît avec la sculpture
 et l'architecture comme trois vieilles édentées, à la tête
-branlante, qui rabächent d'une voix éteinte les souvenirs
+branlante, qui rabâchent d'une voix éteinte les souvenirs
 de leur jeunesse. Accablées sous le poids de leur propre
 
 [p. 51] histoire, elles ont perdu toute liberté d'allure, et n'ont
@@ -1614,7 +1614,7 @@ ne semblent pas se douter du profit qu'ils retireraient
 
 de ces études respectueuses, patientes et approfondies.
 
-Ils se trompent ceux qui croient connaître un chefd'œuvre, parce qu'ils l'ont regardé pendant cinq minutes.
+Ils se trompent ceux qui croient connaître un chef-d'œuvre, parce qu'ils l'ont regardé pendant cinq minutes.
 
 Ce coup d'œil rapide, jeté en passant, ne suffit pas.
 
@@ -2099,7 +2099,7 @@ l'ombre mystérieuse de quelque portique, ces femmes
 aux nobles traits, aux silhouettes grandioses, aux attitudes lasses et profondément attristées, sublimes dans
 leur familiarité, qui poursuivent leur rêve douloureux
 dans les pendentifs de la Chapelle Sixtine. — Si les
-transformistes ne se trompent pas, ils exagèrent peutêtre un peu; les hommes du moins ne semblent pas
+transformistes ne se trompent pas, ils exagèrent peut-être un peu; les hommes du moins ne semblent pas
 avoir beaucoup changé. Depuis de longs siècles, ils ont
 conservé les mêmes traits, les mêmes passions, les
 mêmes vices, les mêmes angoisses et les mêmes douleurs.
@@ -2114,7 +2114,7 @@ médailles dans ce royaume des aveugles. J'ai toujours
 ne savent pas surmonter leur répugnance pour ces études
 qui leur semblent arides; ils ont le plus grand tort.
 Dans la vaste salle de l''Hémicycle des Beaux-Arts,
-Taïne faisait alors devant un nombreux auditoire un
+Taine faisait alors devant un nombreux auditoire un
 cours d'esthétique et d'histoire de l'art. Les vieux amateurs s'y pressaient en foule, mais avec la plupart de
 mes camarades, j'estimais inutile de perdre mon temps
 à écouter des anecdotes sur la vie intime des artistes,
@@ -2126,7 +2126,7 @@ de vérité, dans ce qu'elles ont de banal, et une part
 d'erreur, dans ce qu'elles ont d'exagéré.
 Assurément on trouve dans ses livres de très brillantes
 descriptions d'œuvres d'art et même quelques jugements à la fois exacts et nouveaux sur les grands
-maîtres. C'est que, bien probablement, ce jour-là Taïne
+maîtres. C'est que, bien probablement, ce jour-là Taine
 avait été inspiré par quelque artiste de ses amis. Malgré
 son talent d'écrivain, qui est de premier ordre, on devine,
 même dans ses meilleurs ouvrages, qu'il n'était pas
@@ -2198,7 +2198,7 @@ A côté des savantes leçons d'archéologie, plus d'un
 
 mes maîtres et mes amis 15 VANAEROEES
 [p. 80] aurait besoin de demander aussi à M. Heuzey quelques … 3)
-leçons de goût. Nos plus illustres acteurs braiïllent
+leçons de goût. Nos plus illustres acteurs braillent
 comme de vrais barbares; ils sont loin de la sobriété
 grecque, soit dans leurs gestes dégingandés, soit dans
 leur façon mélodramatique de déclamer.
@@ -2270,7 +2270,7 @@ courant, si vous y tenez. » — Bien, dis-je, et je remportai
 piteusement mon chevalet, mon tabouret et ma toile cirée.
 A midi je revins. Le gardien me fit reproche sur la grandeur
 de mon carton, et, pour avoir la paix, je fus forcé de lui
-demander quel était le nombre de centimètres réglementaire pour un croquis. J'étais dans les règles; je taillaiïs, il
+demander quel était le nombre de centimètres réglementaire pour un croquis. J'étais dans les règles; je taillais, il
 est vrai, mon crayon par terre, mais j'étais debout et fatigué; le gardien était content.
 Je viens donc, Monsieur le Directeur, vous demander la
 permission de m'asseoir.Je regrette vivement de vous déranger pour si peu de chose, mais je me verrai pourtant forcé
@@ -2290,8 +2290,7 @@ Bachelier ès lettres,
 Elève de M. Gleyre et de l'Ecole Impériale
 et Spéciale des Beaux-Arts.
 
-[p. 83] Le lendemain une estafette, en brillante livrée et cara-
-_colant sur un superbe cheval, entrait dans la cour de la
+[p. 83] Le lendemain une estafette, en brillante livrée et caracolant sur un superbe cheval, entrait dans la cour de la
 maison que j'habite encore. Confiant sa monture au
 concierge ébahi, le messager officiel m'apporta solennellement un grand pli cacheté aux armes de
 M. le Surintendant des Beaux-Arts. C'était une convocation qui m'était adressée par ce haut fonctionnaire de
@@ -2554,7 +2553,7 @@ tête, il ne peut s'empêcher de jeter un regard de côté vers
 la belle jeune fille qui s'avance avec une expression d'une
 admirable simplicité. Aucune trace de fausse modestie, ni
 de timidité apprise. Elle ne baisse pas les yeux, et pourquoi
-les baïisserait-elle? Le vieux Joseph présente l'anneau avec
+les baisserait-elle? Le vieux Joseph présente l'anneau avec
 un sourire de bonté toute paternelle. Il porte à la main une
 baguette qui se couvre de fleurs. Derrière lui les jeunes
 prétendants évincés marquent leur dépit; l'un donne sur
@@ -3244,7 +3243,7 @@ poésie que vous voulez bien me consacrer! L'idole ne
 vaut pas un pareil encens, et vous avez bien de la
 modestie, quand vous semblez vouloir m'emprunter ma
 pauvre musette. Je ne doute pas que ces belles strophes
-aient de dignes sœurs dans votre portefeuille. Croyezmoi, mademoiselle, bercez-les longtemps sur vos
+aient de dignes sœurs dans votre portefeuille. Croyez-moi, mademoiselle, bercez-les longtemps sur vos
 genoux, avant de les livrer au public. On publie touJours trop tôt. Les vers ressemblent à ces fruits qui ne
 mûrissent que longtemps après la cueillette.
 
@@ -3344,7 +3343,7 @@ philosophe. Ou bien encore, que de fois n'ai-je pas
 regretté de n'être pas un bon médecin de village! Votre
 petit volume me prouve que vous pensez comme moi,
 mais vous agissez plus conséquemment. Honneur à vous!
-Toutefois, aux heures de liberté, rimez encore quelquesuns de ces morceaux qui vous ont fait connaître. Il y a
+Toutefois, aux heures de liberté, rimez encore quelques-uns de ces morceaux qui vous ont fait connaître. Il y a
 trop de poésie dans un cœur comme le vôtre pour
 l'étouffer en vous.
 
@@ -3415,7 +3414,7 @@ toujours préoccupé les esprits droits qui souhaitent une
 plus juste répartition des biens entre les hommes.
 À Paris, madame Jules Mallet dota généreusement une
 École normale maternelle, qui prit plus tard le nom de
-Cours pratique des Salles d'asile, et madame PapeCarpantier fut appelée à la direction de cet établissement. Cest là que pendant vingt-sept années d'enseignement elle forma plus de quinze cents élèves.
+Cours pratique des Salles d'asile, et madame Pape-Carpantier fut appelée à la direction de cet établissement. Cest là que pendant vingt-sept années d'enseignement elle forma plus de quinze cents élèves.
 
 De grands progrès commençaient à s'accomplir dans
 
@@ -3470,7 +3469,7 @@ auxquelles elle parle, de leurs petites facultés, de leurs
 petites passions, et surtout par l'art admirable qu'elle
 apporte à se faire écouter et comprendre. (2)
 Les enfants, écrit M. Loubens, ne sauraient entrer dans
-la vie par une voie plus heureuse. Ces petits êtres, réchauftés
+la vie par une voie plus heureuse. Ces petits êtres, réchauffés
 sur le sein maternel, trouvent dans les Asiles des cœurs de
 mères qui les choient, en retour de leurs inclinations affectueuses et dociles. C'est par l'amour qu'on les initie au
 devoir qu'ils ne comprennent pas encore. On leur fait aimer

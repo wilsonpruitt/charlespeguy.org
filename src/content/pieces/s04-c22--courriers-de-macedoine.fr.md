@@ -95,7 +95,7 @@ celui de la découvrir.
 
 Désireux avant tout d'exposer des faits précis, j'ai
 
-1114 dû nécessairement limiter le champ de mes investigations. Je me suis occupé fort peu de la politique des
+dû nécessairement limiter le champ de mes investigations. Je me suis occupé fort peu de la politique des
 Puissances. (4) Je ne me suis pas occupé du tout de la
 
 (1) Numéro 109, du 31 janvier 1903.
@@ -148,7 +148,7 @@ Quelque soin que j'aie pris de contrôler scrupuleuse ment tous mes renseignemen
 es j'ai signalé toutes celles qui sont venues à ma connaissance. J'ai corrigé seulement les fautes d'orthographe
 d'impression et de ponctuation. Pour le reste je n'ai rien ajouté, rien retranché, rien modifié. Je me suis
 contenté d'indiquer en note l'origine de l'erreur com
-111 0 mise, ou dans quelle mesure l'assertion, sans être
+mise, ou dans quelle mesure l'assertion, sans être
 absolument erronée, cependant ne laisse pas de n'être
 pas absolument exacte.
 J'ai le devoir, en terminant, et je ne veux pas manque
@@ -328,7 +328,7 @@ Il semble donc que le gouvernement impérial soit
 disposé à tenir ses promesses. Il en a l'air. Mais il est:
 incontestable qu'il s'exécute de très mauvaise grâce.
 Les ambassadeurs des Puissances discutent actuellement à Constantinople sur la manière dont sera établi
-le contrôle des consuls en Macédoine; il ne serait peutêtre pas inutile que leur conférence aboutit à un résultat
+le contrôle des consuls en Macédoine; il ne serait peut-être pas inutile que leur conférence aboutit à un résultat
 prochain et efficace. (1)
 (1) Ce bruit a couru avec persistance à Monastir. En réalité, les:
 ambassadeurs n'ont jamais conféré. Ils savent trop que le contrôle
@@ -512,8 +512,8 @@ Il devra présenter, comme caution, un individu connu
 et qui accepte de répondre pour lui. Dans les villages
 dont la population sera en majorité chrétienne, le
 garde-champêtre sera chrétien. Dans les villages dont:
-la population sera en majorité musulmane, le gardechampêtre sera musulman. Dans les villages en majorité chrétiens, mais où diverses populations chrétiennes se trouvent réunies, si les habitants n'arrivent
-point à s'entendre, la commission choisira un gardechampêtre chrétien. Dans les villages assez importants
+la population sera en majorité musulmane, le garde-champêtre sera musulman. Dans les villages en majorité chrétiens, mais où diverses populations chrétiennes se trouvent réunies, si les habitants n'arrivent
+point à s'entendre, la commission choisira un garde-champêtre chrétien. Dans les villages assez importants
 pour nécessiter la nomination de plusieurs gardeschampêtres, si la population est partagée entre
 chrétiens et musulmans, il pourra y avoir gardeschampêtres chrétiens et gardes-champêtres musulmans,
 proportionnellement aux deux populations. Conformément aux nouvelles mesures, l'autorité procédera au
@@ -641,7 +641,7 @@ ses idées, et c'est à quoi je ne manque pas.
 Pourra-t-il agir? C'est une question. — Et à supposer
 qu'il ait les mains libres, saura-t-il? C'en est une autre.
 
-— Et à supposer qu'il sache, comme ïil est probable,;
+— Et à supposer qu'il sache, comme il est probable,;
 voudra-t-il? Voudra-t-il faire tout ce qu'il souhaiterait;
 qui fût fait? C'en est une troisième, qu'il faut bien se
 poser quand on connaît le respectueux attachement (1)
@@ -923,7 +923,7 @@ qui lui avait été donné jadis par intelligence »
 russe: elle « allait au peuple ». Il n'est pas indifférent
 de constater que ces premières démarches furent l'origine des premiers rêves de liberté.
 (1) Peut-être de la part des fondateurs; mais il ne faut pas
-oublier, et j'aurais dû le rappeler, que le mouvement scolaire luimême était de la part de la Bulgarie un acte de propagande nationale très net. La propagande scolaire des Bulgares en Macédoine 15500
+oublier, et j'aurais dû le rappeler, que le mouvement scolaire lui-même était de la part de la Bulgarie un acte de propagande nationale très net. La propagande scolaire des Bulgares en Macédoine
 s'est surtout développée depuis la reconnaissance de l'Exarchat (1870)
 et d'une manière particulièrement active depuis 1885.
 [p. 38] Dix années de propagande ont suffi à rendre la révolution imminente, d'aucuns disent inévitable. Les deux
@@ -1200,7 +1200,7 @@ des années, autant en finir d'un coup. Tel est leur
 raisonnement: et quand on sait que ces gens-là n'ont
 plus à proprement parler que leur vie, — et quelle
 vie! — on ne s'étonne pas qu'ils en fassent si bon marché! »
-Mêmes appréhensions chez le publiciste Radeff". Celuici est un type intéressant et profondément sympathique.
+Mêmes appréhensions chez le publiciste Radeff". Celui-ci est un type intéressant et profondément sympathique.
 Il est né en Macédoine, à Resné, près Monastir, et pour;
 ses vingt-sept ans occupe à Sofia une situation brillante. Il a fait ses études à Genève, où il a séjourné
 cinq ans. Il a vécu à Paris, par périodes intermittentes,
@@ -1340,7 +1340,7 @@ trois vilayets et de différents cazas. En outre un blessé
 fut fait prisonnier. »
 La version de source bulgare allègue que le prétendu; -
 sous-lieutenant du nom de Pando ne serait pas un officier bulgare mais un homme de la bande, réellement
-nommé Pando, et qui aurait endossé l'uniforme de souslieutenant pour se donner du prestige. Des différences
+nommé Pando, et qui aurait endossé l'uniforme de sous-lieutenant pour se donner du prestige. Des différences
 beaucoup plus importantes sont à relever, et des détails;
 très précis nous sont fournis dans ce rapport du témoin
 bulgare : «
@@ -1409,7 +1409,7 @@ qui aurait attaqué la bande: la troupe serait venue,;
 
 sachant la présence de la bande et dans le but de la
 
-chasser. Les Turcs se plaignent des bandes qui, disentils, continuent leurs menées. Les Bulgares se plaignent.
+chasser. Les Turcs se plaignent des bandes qui, disent-ils, continuent leurs menées. Les Bulgares se plaignent.
 
 En des Turcs qui, disent-ils, provoquent les bandes et font
 
@@ -1854,7 +1854,7 @@ On sait d'autre part que parmi les officiers, même
 bulgares, un bon nombre, sinon la totalité, sont favorables à la cause macédonienne. Parmiles sous-officiers:
 - il en est de même. Si les chefs des postes installés à là
 frontière ferment les yeux, par qui le gouvernement
-bulgare peut-il faire surveiller les officiers et les sousofficiers ?
+bulgare peut-il faire surveiller les officiers et les sous-officiers ?
 Dans l'intention évidente de dégager la Bulgarie du
 mouvement insurrectionnel macédonien, les chefs de
 l'Organisation intérieure ont décidé que le point central
@@ -1889,7 +1889,7 @@ victimes de la part des partisans des comités tendent à
 aggraver la situation. Hilmi pacha, interrogé par moi,
 n'a pu me citer aucun cas précis concernant le vilayet
 de Kossovo. De même, pour ce qui est de l'importance
-des bandes, le chiffre de cent hommes lui paraît audessus de la vérité. L'inspecteur n'est pas suspect de tendresse pour les Æomitadjis. Ses dénégations me confirment dans l'opinion que le consul russe d'Uskub — ou
+des bandes, le chiffre de cent hommes lui paraît au-dessus de la vérité. L'inspecteur n'est pas suspect de tendresse pour les Æomitadjis. Ses dénégations me confirment dans l'opinion que le consul russe d'Uskub — ou
 le Messager officiel — a confondu le vilayet de Kossovo avec celui de Salonique et surtout avec celui de
 Monastir.
 Dans la région de Salonique, les « affaires » sont
@@ -2070,7 +2070,7 @@ on ne supprimera pas aussi aisément le second fléau
 qui désole la Macédoine, je veux dire la misère.
 
 Elle est profonde, lugubre et irrémédiable. Le paysan
-macédonien meurt souvent assassiné. L'Albanaïs, le
+macédonien meurt souvent assassiné. L'Albanais, le
 Turc et les komitadjis se partagent, selon pays et occasions, le soin d'abréger sa vie. Quand une mort
 
 violente lui est épargnée, le paysan macédonien est
@@ -2137,7 +2137,7 @@ places, dans les rues, paysans et paysannes des environs. Ils descendent de leur
 courrier de Macédoine, mercredi 15 avril 1903
 [p. 82] la ville fromages, œufs, volailles, cochons et fleurs. J'ai
 
-vu les mâles robustes, les femmes gaïllardes, avec
+vu les mâles robustes, les femmes gaillardes, avec
 
 d'énormes bras rouges bronzés au soleil. Leur mise
 
@@ -2146,7 +2146,7 @@ d'énormes bras rouges bronzés au soleil. Leur mise
 la jupe courte soutachée de riches broderies; la chemise longue garnie de volants, les cheveux, coiffés plat
 sur la tête, tombant dans le dos en nattes fines et aussi
 
-nombreuses que possible, — j'ai compté jusqu'à vingtcinq nattes chez certaines beautés opulentes; — et des
+nombreuses que possible, — j'ai compté jusqu'à vingt-cinq nattes chez certaines beautés opulentes; — et des
 rubans, et des fleurs, et des plumes, et des colliers, et
 
 des bracelets, bijoux rustiques déjà luxueux. Un parfum de nature brutale, mais saine et heureuse, se
@@ -2368,7 +2368,7 @@ rocailleuses et abandonnées depuis longtemps sont
 rebelles à toute autre culture. Encore faudrait-il que les
 distributions gratuites fussent accompagnées de cours
 pratiques, qu'une véritable éducation séricicole fût
-donnée. Estil téméraire de penser qu'une œuvre aussi.
+donnée. Est-il téméraire de penser qu'une œuvre aussi.
 : longue et aussi délicate risque de se heurter à bien des
 empêchements? Est-il excessif d'ajouter que la sériciculture ne suffira pas à relever l'agriculture, et qu'un
 des moyens d'y arriver serait, par exemple, de diminuer
@@ -2432,7 +2432,7 @@ macédonien, plus haut, page
 Imipotspeciak sun id) vigne). sit SANS
 Impôt spécial sur animaux, — un cochon,... 1 40 A
 Capitation, —exemption du service militaire payé à
-par tous les chrétiens de quinze à soixantedix ans, — et prestation, — impôt pour l'entre- PAS
+par tous les chrétiens de quinze à soixante-dix ans, — et prestation, — impôt pour l'entre- PAS
 Redevance au maire, sur laquelle est prélevée
 l'allocation du garde-champêtre........ TA à
 Nourriture et entretien de gendarmes traversant
@@ -2444,7 +2444,7 @@ Et encore une fois cette famille est parmi les favorisées: elle habite à quatr
 trois hommes dans la force de l'âge et qui travaillent;
 elle n'est particulièrement éprouvée ni par le dîmier, ni
 É par les bandes; si l'intérêt qu'elle paye annuellement
-pour sa dette est vraiment fantastique, la dette en ellemême n'est point considérable. Pourtant, défalquez du
+pour sa dette est vraiment fantastique, la dette en elle-même n'est point considérable. Pourtant, défalquez du
 4 total de ses dépenses tout ce qui n'est pas employé à sa
 consommation personnelle, vous trouverez une somme
 à de 1.442 francs, qui, partagée entre 11 personnes, donne à
@@ -2468,7 +2468,7 @@ je Les responsabilités. — La répression.
 Il y a quinze jours que se sont produits ici les effroya- (ANNEE
 bles attentats à la dynamite; et, bien qu'on voie un
 peu plus clair que le premier jour dans la situation, il
-est trop tôt encore pour pouvoir déterminer exactement 4468
+est trop tôt encore pour pouvoir déterminer exactement
 si l'on se trouve en présence d'un acte émanant des
 comités bulgares, de l'Organisation intérieure macédonienne, ou d'un groupe anarchiste isolé, opérant pour
 son propre compte. Saura-t-on jamais la vérité exacte?

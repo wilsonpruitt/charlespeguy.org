@@ -97,7 +97,7 @@ envieraient la concision.
 Oui, du moment que sa présentation au lecteur s'impose, ou du moins que nous la lui imposons, je crois
 bien qu'il se contenterait parfaitement de brèves indications comme celles-ci:
 Né « à Saclas, en Beauce, vingt-cinq ans avant la
-guerre, d'un père franc-comtois. Fut l'élève, à SainteBarbe, d'Eugène Despois, l'auteur du Vandalisme révolutionnaire. Bachelier. Court passage à l'Ecole des
+guerre, d'un père franc-comtois. Fut l'élève, à Sainte-Barbe, d'Eugène Despois, l'auteur du Vandalisme révolutionnaire. Bachelier. Court passage à l'Ecole des
 Mines, puis, en 1869, débuts dans la petite presse d'opposition à l'Empire... »
 Mais cette manière expéditive, bonne pour les dictionnaires et les encyclopédies, convient moins à un
 avant-propos, et j'ai l'agréable devoir, étant un peu
@@ -145,7 +145,7 @@ Et nous terminerons même, si vous voulez, la tournée, par une mention aux caf�
 Quartier, Huber, Kreber, Hoffmann, d'Harcourt, Soufflet, Rhin, Jeune-France, Salamandre enfin, dit Café des
 
 politiques, où venait parfois Vermorel.
-Un autre lieu de rendez-vous mémorable était l'imprimerie de la rue du Jardinet, d'où partaient les brülots,
+Un autre lieu de rendez-vous mémorable était l'imprimerie de la rue du Jardinet, d'où partaient les brûlots,
 
 d'où partaient La Rue de Vallès et Le Père Duchéne (le
 
@@ -230,7 +230,7 @@ pour s'apercevoir que ses mains étaient noires d'encre
 et non pas de'suie, à quoi bon soutenir la fable et le ton
 du marchand de fourneaux?
 Ce qui irritait Barbey d'Aurevilly, quand il entendait
-la Bordas chanter La Canaille, c'était surtout que celleci fût chantée par une femme en robe de velours noir à
+la Bordas chanter La Canaille, c'était surtout que celle-ci fût chantée par une femme en robe de velours noir à
 traîne et en torsade d'or. La discordance l'offusquait
 beaucoup plus que le refrain. J'en pense autant du Père
 Duchéne renouvelé.
@@ -288,7 +288,7 @@ vous et comme vous galvaudant leur talent et leur élocution pour donner au mouv
 l'élément ouvrier, le plus douteux des gages d'inclination.
 
 Passons. Vuillaume, Vermersch et Humbert n'avaient
-pas quatre-vingts ans à eux trois. Erreurs de nos vingtcinq ans, que ne pouvons-nous vous commettre encore!
+pas quatre-vingts ans à eux trois. Erreurs de nos vingt-cinq ans, que ne pouvons-nous vous commettre encore!
 
 Après la défaite, Vuillaume se réfugia en Suisse.
 
@@ -387,7 +387,7 @@ Vous auriez tort également de chercher dans ces
 Souvenirs une peinture à la brosse de l'insurrection.
 Voyez-la plutôt exprimée par cet enragé, resté seul,
 accroupi dans un kiosque à journaux de la rue de
-Rennes, et tiraïllant de là sur la gare de Montparnasse
+Rennes, et tiraillant de là sur la gare de Montparnasse
 au pouvoir des Versaillais. Et considérez, par ailleurs,
 cet étonnant Paget-Lupicin pêchant tranquillement à la
 ligne dans les « cagnards » de l'ancien Hôtel-Dieu, tandis que la Préfecture de police flambe et que l'armée
@@ -412,9 +412,9 @@ d'un flotteur, l'image ardente de son drapeau!
 Aussi bien, il y a de ces phénomènes d'abstraction
 des exemples plus illustres.
 
-C'est Hégel, distrait de sa métaphysique par la canonnade d'Iéna, et disant à sa gouvernante: « Arrangezvous comme vous voudrez, mais que ce vacarme
+C'est Hégel, distrait de sa métaphysique par la canonnade d'Iéna, et disant à sa gouvernante: « Arrangez-vous comme vous voudrez, mais que ce vacarme
 
-Et c'est encore l'admirable César Franck, pareillement dérangé, dans son domicile du boulevard SaintMichel, au temps du Siège. Il mettait au monde cette
+Et c'est encore l'admirable César Franck, pareillement dérangé, dans son domicile du boulevard Saint-Michel, au temps du Siège. Il mettait au monde cette
 joie, ce chef-d'œuvre: Les Béatitudes.… Et dans les
 douleurs de la composition, sous les obus prussiens qui
 fouillaient son quartier, le grand dispensateur d'extases
@@ -573,7 +573,7 @@ pas autre chose à faire.
 Brave homme de garçon! Il a déjà deviné, avant
 même que je l'aie interrogé. Vite il va me chercher
 son chapeau rond à lui.
-— Monsieur, ils sont descendus toute la nuit, me ditil rapidement, étouffant sa voix. Il y en a plein le jardin. Moi, j'ai déjà jeté ma vareuse et tout le reste.
+— Monsieur, ils sont descendus toute la nuit, me dit-il rapidement, étouffant sa voix. Il y en a plein le jardin. Moi, j'ai déjà jeté ma vareuse et tout le reste.
 dort.
 Nous sortons, l'ami qui est venu me retrouver dans
 ma chambre, et moi. Le cœur me bat certainement
@@ -659,7 +659,7 @@ et chante en brandissant je ne sais quoi dans son bras
 levé. Il me semble que c'est un corsage déchiré de
 femme...
 
-De la petite rue qui longe la bibliothèque SainteGeneviève débouche un détachement de lignards. Une
+De la petite rue qui longe la bibliothèque Sainte-Geneviève débouche un détachement de lignards. Une
 cinquantaine de prisonniers au milieu d'eux. Des
 femmes suivent.
 
@@ -1474,7 +1474,7 @@ Les détonations se faisaient entendre, de plus en plus pressées, tout autour d
 
 — Tiens ! Un pompier ! cria subitement im agent. Ah !
 
-[p. 64] ça va pas être long de lui faire son affaire à celuilà. (I)
+[p. 64] ça va pas être long de lui faire son affaire à celui-là. (I)
 
 Et, après un moment de silence :
 
@@ -1490,7 +1490,7 @@ Il ne me restait plus qu'à me boucher de mon mieux les oreilles, à laisser ven
 
 — Que faites-vous ici, me dit-il brusquement? Vous êtes étudiant. Je m'en doute à votre brassard...
 
-Je n'avais point remarqué jusque-là le jemie sousofficier qui m'adressait la parole. Si j'avais pu songer un moment à m'échapper de cet enfer, ce n'était point vers les soldats que mes pensées s'étaient dirigées. Encore moins vers les officiers et sous-officiers, que je voyais, depuis des heures et des heures de poignante faction, le veston déboutoruié, causant et blaguant, sans un regard de pitié pour cette foule misérable dont on venait, toutes les dix minutes, détacher im paquet pour la mort.
+Je n'avais point remarqué jusque-là le jemie sous-officier qui m'adressait la parole. Si j'avais pu songer un moment à m'échapper de cet enfer, ce n'était point vers les soldats que mes pensées s'étaient dirigées. Encore moins vers les officiers et sous-officiers, que je voyais, depuis des heures et des heures de poignante faction, le veston déboutoruié, causant et blaguant, sans un regard de pitié pour cette foule misérable dont on venait, toutes les dix minutes, détacher im paquet pour la mort.
 
 Le sergent continuait :
 
@@ -1582,7 +1582,7 @@ Je fixais imperturbablement cet angle de muraille, derrière lequel peut-être, 
 
 — Vous deux, là-bas, cria à haute voix le sous-officier, avec mi geste d'appel autoritaire, venez ici...
 
-Ce « venez ici » me perça comme une baUe... Ici ! Au lieu de m' annoncer la délivrance, ce venez ici, crié d'un ton dur, était-il pour moi l'avant-com'eur de l'exécution? Car, j'avais trompé le sergent. Je ne lui avais pas raconté complètement mon arrestation, ma réception, mon signalement par l'agent. Je n'avais rien dit de l'épisode du « citoyen »... S'il avait changé d'avis! S'il s'était douté, grâce aux renseignements complémentaires qu'il avait recueillis, que j'étais un vrai coupable... Miséricorde! S'il avait appris, s'il savait qui je suis en réalité... que la veille encore, j'avais passé la moitié de l'aprèsmidi avec Rigault... (i)
+Ce « venez ici » me perça comme une baUe... Ici ! Au lieu de m' annoncer la délivrance, ce venez ici, crié d'un ton dur, était-il pour moi l'avant-com'eur de l'exécution? Car, j'avais trompé le sergent. Je ne lui avais pas raconté complètement mon arrestation, ma réception, mon signalement par l'agent. Je n'avais rien dit de l'épisode du « citoyen »... S'il avait changé d'avis! S'il s'était douté, grâce aux renseignements complémentaires qu'il avait recueillis, que j'étais un vrai coupable... Miséricorde! S'il avait appris, s'il savait qui je suis en réalité... que la veille encore, j'avais passé la moitié de l'après-midi avec Rigault... (i)
 
 — Allons! allons! Et vite..., ajouta-t-il.
 

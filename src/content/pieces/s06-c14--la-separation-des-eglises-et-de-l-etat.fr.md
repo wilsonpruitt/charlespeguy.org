@@ -443,7 +443,7 @@ Aussi bien n'est-ce pas là ce qui fait la difficulté, mais
 l'existence des sociétés religieuses et notamment de la plus
 puissante de toutes, de l'Église catholique. L'Église, autrefois, gouvernait et réglait de haut toutes choses; rien
 n'échappait à son empire: ni le for intérieur, ni le for
-extérieur, ni la règle des mœurs, ni l'éducation, ni l'instruction publique, ni, pourrait-on dire, les sciences ellesmêmes. Depuis, que de choses ont été sécularisées, laïcisées
+extérieur, ni la règle des mœurs, ni l'éducation, ni l'instruction publique, ni, pourrait-on dire, les sciences elles-mêmes. Depuis, que de choses ont été sécularisées, laïcisées
 comme on dit aujourd'hui, et qui, jadis et naguères, étaient
 dans le domaine de l'Église! La séparation de l'Église et de
 l'État, ou plutôt la séparation des intérêts religieux et des
@@ -553,7 +553,7 @@ pays républicain, ont revu, comme ramassée en un raccourci puissant, toute la 
 a entraîné la France depuis plus de cinquante ans:
 ; l'expédition de Rome et ses conséquences, — notre isolement de 1870, — la démence des évêques français pétitionnant en 1871, quand l'ennemi campait encore sur
 notre territoire, en faveur du rétablissement du pouvoir
-temporel par les armes françaises; — les pèlerinages provoquants conduits à Rome par nos jésuites; — la TripleAlliance nouée par Victor-Emmanuel à Vienne et à Berlin, au lendemain d'une de ces provocations; — le
+temporel par les armes françaises; — les pèlerinages provoquants conduits à Rome par nos jésuites; — la Triple-Alliance nouée par Victor-Emmanuel à Vienne et à Berlin, au lendemain d'une de ces provocations; — le
 mai; — le 16 mai; — le Sacré-Cœur; — la Boulange;
 
 [p. XX] —le Nationalisme; — les scènes de Reuilly et d'Auteuil,
@@ -743,7 +743,7 @@ catholique. » Sans le vouloir, sans y penser même, sous
 l'obsession d'une crainte juste, l'auteur du projet a
 rédigé un article qui équivaut, pour les Églises protestantes, à leur arrêt de mort. (2)
 
-(1) Voir plus loin, à l'enquêle du Siècle. -
+(1) Voir plus loin, à l'enquête du Siècle. -
 
 À 2) Je qualifie seulement ce que la mesure a l'air de vouloir être.
 Je ne dis pas que ces groupements religieux en mourraient. Je
@@ -839,7 +839,7 @@ Ce n'est pas tout. En 18/48, un certain nombre de
 réformés ont estimé que le principe de la séparation
 des Églises et de l'État primait tout. Ils ont voulu réaliser ce principe, sans attendre plus longtemps. Ils ont
 constitué des Églises; ils ont bâti leurs temples; ils ne
-demandent aucun subside à l'État; ils assurent [p. 9] euxmêmes le traitement de leurs pasteurs. Ces groupements, souvent très éloignés les uns des autres, ont
+demandent aucun subside à l'État; ils assurent eux-mêmes [p. 9] le traitement de leurs pasteurs. Ces groupements, souvent très éloignés les uns des autres, ont
 formé une fédération connue sous le nom d' « Union
 des Églises évangéliques libres de France ils ont leur
 synode général qui se réunit tous les deux ans. (1) L'Empire a respecté ce synode. Après l'avoir toléré plus de
@@ -955,7 +955,7 @@ nombre.
 
 Ces Églises locales, dispersées sur toute l'étendue du
 territoire français, ne se trouvent-elles pas parfois
-devant des questions qui les intéressent toutes? N'ontelles pas à pourvoir à des besoins pour lesquels il leur
+devant des questions qui les intéressent toutes? N'ont-elles pas à pourvoir à des besoins pour lesquels il leur
 
 est indispensable de se concerter. Et si elles ont certains intérêts en commun, pourquoi cette communauté
 d'intérêts et la nécessité de les étudier ensemble ne se
@@ -987,12 +987,12 @@ de la troisième République, en 1848 et en 1872, un (1) Voici la liste complèt
 (Hérault, Aude, Pyrénées-Orientales), Besançon (Doubs,
 Jura, Haute-Saône), Bourges (Cher, Indre, Nièvre, Allier), Brest (Finistère, Ille-et-Vilaine, Côtes-du-Nord, Morbihan), Caen (Calvados, Orne, Manche), Castres (Tarn, Aude), Dijon (Côte-d'Or,
 Haute-Marne, Saône-et-Loire), Lusignan (Vienne, Haute-Vienne),
-Lyon (Rhône, Ain), Marseille (Bouches-du-Rhône, Var, AlpesMaritimes, Corse), Meaux (Seine-et-Marne, Aube, Aisne), Melle
+Lyon (Rhône, Ain), Marseille (Bouches-du-Rhône, Var, Alpes-Maritimes, Corse), Meaux (Seine-et-Marne, Aube, Aisne), Melle
 (Deux-Sèvres, Charente), Mens (Isère, Savoie, Haute-Savoie),
 Nancy (Meurthe-et-Moselle, Meuse), Mantes (Loire-Inférieure,
 Maine-et-Loire, Mayenne, Sarthe), Négrepelisse (Tarn-et-Garonne,
 Lot), Orléans (Loiret, Loir-et-Cher, Indre-et-Loire, Yonne),
-pierre (Hautes et Basses-Alpes), Orthez (Basses-Pyrénées, HautesPyrénées, Landes), Rouen (Seine-Inférieure, Eure), Saint-Étienne
+pierre (Hautes et Basses-Alpes), Orthez (Basses-Pyrénées, Hautes-Pyrénées, Landes), Rouen (Seine-Inférieure, Eure), Saint-Étienne
 (Loire, Puy-de-Dôme, Creuse, Corrèze, Cantal), Saint-Quentin à
 Garonne, Tarn, Aude, Gers), Versailles (Seine-et-Oise, Oise,
 Eure-et-Loir).
@@ -1099,7 +1099,7 @@ cinquante-quatrième, moins de 1.000; dès le soixantehuitième, moins de 500. E
 
 (page 453) complète cette indication comme suit: « 24 départements
 ne comptent chacun qu'une seule paroisse réformée, 17 autres départements en comprennent chacun deux; dans 7, il y en a trois;
-dans 2, quatre; dans 4, cing. Sauf quelques rares exceptions,
+dans 2, quatre; dans 4, cinq. Sauf quelques rares exceptions,
 comme Lyon, Marseille, Nancy, Reims, Saint-Étienne, Toulouse,
 Versailles, toutes ces paroisses sont parmi les moins populeuses.
 Le chiffre des fidèles y varie de 200 à 1.800, et, dans le plus grand
@@ -1252,7 +1252,7 @@ pour elles, absolument inadmissible. Remarquons
 dabord que cet adjectif de « protestantes » ne désigne
 rien de précis, j'entends au point de vue-de la loi. Il y a
 
-[p. 24] des Églises protestantes de diverses dénominations: réformées, luthériennes, libres, méthodistes, etc. Quelquesunes de ces familles religieuses comptent très peu de
+[p. 24] des Églises protestantes de diverses dénominations: réformées, luthériennes, libres, méthodistes, etc. Quelques-unes de ces familles religieuses comptent très peu de
 membres. Elles n'ont pas pensé, pour faire plaisir à un
 chef de gouvernement, à se parquer chacune dans une.
 région déterminée. Elles ont leurs petits centres sur les
@@ -1274,11 +1274,11 @@ fondamental en les contraignant à se diviser en tron- …
 sont au nombre de 61: Paris, 5; Ardèche, 5; Gard, 8; Hérault,
 Bouches-du-Rhône, 1; Alpes-Maritimes, 1; Loÿère, 2; Puy-de-Dôme,
 
-1; Haute-Loire, 1; Tarn, 7; Aveyron, 2; Tarn-et-Garonne, 1; BassesPyrénées, 1; Gironde, 3; Dordogne, 2; Charente, 3; Charente-Inférieure, 2; Deux-Sèvres, 1; Vienne, 1; Haute-Vienne, 1; Maine-etLoire, 1; Eure-et-Loir, 1; Loire, 2; Saône-et-Loire, 3; Rhône,
+1; Haute-Loire, 1; Tarn, 7; Aveyron, 2; Tarn-et-Garonne, 1; Basses-Pyrénées, 1; Gironde, 3; Dordogne, 2; Charente, 3; Charente-Inférieure, 2; Deux-Sèvres, 1; Vienne, 1; Haute-Vienne, 1; Maine-et-Loire, 1; Eure-et-Loir, 1; Loire, 2; Saône-et-Loire, 3; Rhône,
 Doubs,
 
 Voici la répartition des groupements méthodistes: Gard,
-Hérault, 1; Drôme, Puy-de-Dôme, 1; Ille-et-Vilaine, 1; Côtes-duNord, 1; Manche, 1; Calvados, 2; Seine-Inférieure, 2; Seine, 3;,
+Hérault, 1; Drôme, Puy-de-Dôme, 1; Ille-et-Vilaine, 1; Côtes-du-Nord, 1; Manche, 1; Calvados, 2; Seine-Inférieure, 2; Seine, 3;,
 Meurthe-et-Moselle, 1; Pas-de-Calais, 2; Algérie,
 
 [p. 25] çons ‘informes et à régler leur vie sur un arbitraire
@@ -1599,7 +1599,7 @@ les unions d'associations qui correspondent aux diverses
 catégories de ses circonscriptions. Dans l'Église réformée et dans l'Église luthérienne, il y a, au-dessus de la
 paroisse, le consistoire qui comprend un certain nombre
 de paroisses, le synode régional qui réunit plusieurs
-consistoires, et enfin le synode national qui se superpose à l'ensemble. Dans les Églises libres, il y a, audessus de la paroisse, le groupe avec sa conférence
+consistoires, et enfin le synode national qui se superpose à l'ensemble. Dans les Églises libres, il y a, au-dessus de la paroisse, le groupe avec sa conférence
 annuelle, puis le synode général. Dans les Églises
 méthodistes, la série des conseils est analogue: la
 paroisse, le district, le synode. Dans le nouveau régime,
@@ -1681,7 +1681,7 @@ sujet dans un autre. Elle n'aurait d'autre logique que
 celle des émotions éprouvées. Elle nous conduirait à
 perdre de vue des détails qui semblent, au premier]
 abord, secondaires, et dont l'importance pourtant, à les
-considérer de près, est loin d'être médiocre. Tächons
+considérer de près, est loin d'être médiocre. Tâchons
 d'épuiser ce qui concerne les associations de culte.
 
 Nous avons vu que, d'après le projet, elles ne peuvent
@@ -1741,7 +1741,7 @@ pas désarmé contre lui. Ce qui doit donner du souci à
 société laïque, c'est la prétention du pape à diriger
 les catholiques, non seulement par les évêques, mais
 surtout par des missi dominici, par des « visiteurs
-par des « enquêteurs », qui agiront au nom du SaintSiège, le mettront courant de ce qui se passera dans
+par des « enquêteurs », qui agiront au nom du Saint-Siège, le mettront courant de ce qui se passera dans
 les diocèses et mèneront à la baguette les évêques sus
 pects d'indépendance. (1) Ces personnages ne seront
 
@@ -1792,7 +1792,7 @@ fonctions, de faire de la politique, il s'expose, d'après
 toutes les lois proposées, à des pénalités fort sévères.
 Dans le cas où il n'appartient pas à la nationalité française, il est, comme tous les agitateurs étrangers, à la
 merci d'un arrêté d'expulsion. C'est un signe de faiblesse pour l'État que de ne pas user des armes qu'il
-possède et d'en réclamer toujours de nouvelles. Servezvous de celles que vous avez, avant de forger, à tout
+possède et d'en réclamer toujours de nouvelles. Servez-vous de celles que vous avez, avant de forger, à tout
 propos, des lois d'exception. (1)
 Et la mesure inutile qu'on propose est, en outre, une
 façon de se leurrer soi-même. Si quelque cardinal Satolli a mission de venir régenter, de la part du pape
@@ -1978,7 +1978,7 @@ figurera dans le livre des recettes. À quoi donc aura servi
 la loi? À suggérer la tentation de la tourner. Eh bien,
 
 [p. 52] je me fais de la loi une idée trop haute pour admettre
-qu'on la rabaiïsse au niveau d'une invitation perpétuelle
+qu'on la rabaisse au niveau d'une invitation perpétuelle
 et officielle à l'hypocrisie.
 
 Passons à un autre point. Les associations devrontelles se résigner à vivre au jour le jour, sans ressources
@@ -1999,7 +1999,7 @@ excellent.
 
 Avec le projet de M. Combes, tout change. Il déclare:
 les associations « peuvent constituer un fonds de réserve dont le montant ne devra pas être supérieur au tiers
-de l'ensemble de leurs recettes annuelles ». Aïnsi une
+de l'ensemble de leurs recettes annuelles ». Ainsi une
 association dont le budget est de 10.000 francs sera autorisée à mettre de côté 3.333 francs 33. C'est se moquer
 lourdement que d'appeler cela une réserve. Il n'y a là,
 comme le disait justement M. Méjan dans sa réponse à
@@ -2091,7 +2091,7 @@ Sous le régime de la séparation, l'État ne connaîtra
 plus les Églises comme telles. Il ne connaîtra que des
 associations formées pour l'exercice des cultes. Nous
 avons vu comment celles-ci se constitueront et comment
-la vie leur sera rendue possible ou difficile. Quelquesuns des problèmes que nous avons rencontrés à ce sujet étaient déjà singulièrement délicats. A plus d'une
+la vie leur sera rendue possible ou difficile. Quelques-uns des problèmes que nous avons rencontrés à ce sujet étaient déjà singulièrement délicats. A plus d'une
 reprise, la liberté nous a paru compromise. Si nous considérons la façon dont les associations, d'après le projet Combes succéderont aux Églises et continueront
 leur œuvre, d'autres principes essentiels sont, de toute
 évidence, mis en péril.
@@ -2143,12 +2143,12 @@ C'est du collectivisme avant la lettre, appliqué, non
 par conviction, mais par raison de combat et surtout
 par désir de vexation, à des gens qui ne réclament que
 le bénéfice de la loi française. Il ne s'agit pas de savoir
-si le collectivisme est faux ou vrai comme théorie. Estil admissible que, dans une société qui n'est pas
+si le collectivisme est faux ou vrai comme théorie. Est-il admissible que, dans une société qui n'est pas
 organisée d'après les principes de cette doctrine,
 
 un gouvernement qui ne professe pas ces principes, et qui les repousserait à l'occasion, dépouille
 arbitrairement une catégorie d'associations, se déclare
-seul propriétaire de certains biens et s'en confère à luimême la gérance universelle et omnipotente?
+seul propriétaire de certains biens et s'en confère à lui-même la gérance universelle et omnipotente?
 
 Il ne s'agit pas ici d'une propriété contestable, mais
 d'une propriété aussi certaine que celle de n'importe
@@ -2167,7 +2167,7 @@ ecclésiastique seront possédés à perpétuité par ledit
 
 Les mots: donnés, acquérir, appartenant, possédés
 sont suflisamment clairs. Aussi, pour désigner les biens
-sur lesquels l'État doit mettre la main, M. Combes luimême a-t-il dû s'exprimer ainsi: « Les biens appartenant. aux établissements publics préposés aux cultes ». La confiscation est criante.
+sur lesquels l'État doit mettre la main, M. Combes lui-même a-t-il dû s'exprimer ainsi: « Les biens appartenant. aux établissements publics préposés aux cultes ». La confiscation est criante.
 
 Une chinoiserie juridique est sous-entendue, si l'on y
 prend garde, par cet article 3. Elle consiste à prétendre
@@ -2206,7 +2206,7 @@ liberté de conscience et de culte. Le gouvernement,
 d'après le projet, ne s'engage pas à concéder, même à
 titre précaire, aux associations cultuelles les biens sur
 lesquels il aura mis la main. Il ne leur fera cette gracieuseté que « dans les limites de leurs besoins ». Et
-qui sera juge de ces besoins? Le gouvernement luimême. Étrange séparation des Églises et de l'État, qui
+qui sera juge de ces besoins? Le gouvernement lui-même. Étrange séparation des Églises et de l'État, qui
 doit permettre à l'État d'intervenir sans cesse dans la
 vie des Églises par le retrait ou loctroi de faveurs
 arbitraires. Celles qui seront bien en cour auront par
@@ -2402,7 +2402,7 @@ attributaires, des établissements d'utilité publique, plutôt que des
 Et d'autres hommes, les éternels ennemis de la
 République, sont prêts à aller plus loin. Ils ont besoin,
 dans l'intérêt du parti réactionnaire et clérical, de présenter le régime de la séparation comme un régime de
-persécution. Ils ne se priveront d'aucune criaïllerie. Ils
+persécution. Ils ne se priveront d'aucune criaillerie. Ils
 dénonceront des iniquités imaginaires. Ils exploiteront
 tout pour exciter des colères. Il ne faut pas qu'ils puissent exploiter des griefs fondés. Ces griefs fondés
 feraient passer les autres. La réalité perçue de quelques
@@ -2559,7 +2559,7 @@ qu'une tactique pour amener le grand débat à une date
 prochaine, elle a exigé que M. Combes lui fasse, sur
 des points qui ne sont pas de minime importance,
 quelques concessions. Elle a demandé en particulier
-qu'un article aflirmât la propriété de l'État ou des communes sur certains biens ecclésiastiques.
+qu'un article affirmât la propriété de l'État ou des communes sur certains biens ecclésiastiques.
 M. Combes y a consenti et l'article 5 du projet amendé
 commence par ce paragraphe: « Les édifices antérieurs
 au Concordat qui ont été affectés à l'exercice des cultes
@@ -2820,7 +2820,7 @@ façon. C'est le cas de beaucoup d'édifices municipaux. L'Eglise
 catholique et le presbytère d'Epiré (commune de Savenières, « Maine-et-Loire) ont été construits en entier sur un terrain appartenant à madame Emmanuel de Las-Cases et exclusivement à ses
 frais. A la suite de longues difficultés, la commune a été autorisée
 à échanger l'église ancienne et l'ancien presbytère, deux masures,
-contre la nouvelle église et le presbytère neuf. D'après les renseignements qüe je reçois depuis que j'ai commencé ce travail, on
+contre la nouvelle église et le presbytère neuf. D'après les renseignements que je reçois depuis que j'ai commencé ce travail, on
 pourrait multiplier indéfiniment ces exemples.
 
 XII
@@ -3648,7 +3648,7 @@ heure, la question est tragique.
 
 D'après l'article 8 du projet de la commission, on
 allouera une pension viagère « aux ministres des cultes
-actuellement en service qui auront au moins quarantecinq ans d'âge et vingt ans de fonctions rémunérées
+actuellement en service qui auront au moins quarante-cinq ans d'âge et vingt ans de fonctions rémunérées
 par l'État, les départements ou les communes ». « Cette
 pension, dit l'article 9, basée sur le traitement et proportionnelle au nombre des années rétribuées.…, ne
 pourra être supérieure à 1.200 francs. » Comparée à celle d'un évêque ou d'un archevêque, qui atteindra sans
@@ -3684,7 +3684,7 @@ gens qui ont subi l'action de ces encouragements et de
 ces promesses, on propose de dire: « Je vous mets sur
 le pavé; arrangez-Vous. » S'il ne s'agissait de religion,
 comment qualifierait-on le procédé
-On répond: « Vous faites injure aux Églises ellesmêmes en admettant que leurs ministres seront ainsi
+On répond: « Vous faites injure aux Églises elles-mêmes en admettant que leurs ministres seront ainsi
 réduits à la misère. Les Églises vont-elles donc disparaître? Si C'était vrai, le Concordat aurait donc été un
 moyen artificiel de maintenir des religions? » Non, je
 ne crois pas cela; mais je soutiens que la question n'est
@@ -4255,7 +4255,7 @@ suffisantes, il émettrait un avis défavorable; et tout serait dit.
 
 L'Édit de Nantes (article 42 des Particuliers) accordait
 aux hérétiques et à leurs Églises ce droit de recevoir
-des donations et legs. Louis XIV leur a reconnu luimême ce droit par les Déclarations du 2 avril 1666 et
+des donations et legs. Louis XIV leur a reconnu lui-même ce droit par les Déclarations du 2 avril 1666 et
 du 1% février 1667. J'ai quelque idée que la République
 
 [p. 133] pourrait se hausser jusqu'au libéralisme d'un monarque
@@ -4495,7 +4495,7 @@ Toutes les ligues de combat sont possibles, en vertu
 de la loi de Elles sont en droit de centraliser,
 comme il leur plaît, leur direction et leurs capitaux, et
 elles échappent forcément à toute surveillance. Au [p. 142] contraire, les fédérations que l'on autorise seront soumises
-aux mêmes règlements que les associations ellesmêmes. Leur richesse sera limitée. L'emploi de leurs
+aux mêmes règlements que les associations elles-mêmes. Leur richesse sera limitée. L'emploi de leurs
 fonds sera contrôlé. Leur but sera strictement déterminé. Si elles sortent de leurs attributions et font de la
 politique, elles s'exposeront à des ennuis très grands,
 et, en particulier, à la dissolution. Toutes les ressources
@@ -4532,7 +4532,7 @@ avait mise elle-même dans son propre avant-projet. Subitement, elle a décidé 
 réserve, et non plus son revenu, ne devrait pas dépasser
 la moyenne indiquée. J'avoue franchement que je ne
 demanderai pas le maintien du chiffre primitif. Au
-point de vue politique, celui-ci ne m'eflraierait pas,
+point de vue politique, celui-ci ne m'effraierait pas,
 lemploi des fonds étant soumis au contrôle de lautorité publique. Aussi bien neuf associations sur dix
 seraient toujours incapables de l'atteindre. Mais au
 point de vue religieux lui-même, la constitution de telles
@@ -4622,7 +4622,7 @@ bien que l'histoire ne nous révèle souvent que ce qui
 ne doit pas être imité. Mais il y a d'autres précédents
 ou, si l'on veut, d'autres exemples en faveur de ces
 précautions spéciales. Ils sont inscrits dans nos codes,
-et personne n'admettrait qu'on les en biffät. Accepteraiton que le médecin ou le pharmacien, auteur ou complice du crime d'avortement, ne soit pas plus puni
+et personne n'admettrait qu'on les en biffât. Accepteraiton que le médecin ou le pharmacien, auteur ou complice du crime d'avortement, ne soit pas plus puni
 qu'un individu quelconque? Faut-il renoncer à menacer
 d'une sévérité particulière, en cas de vol, hôtelier ou
 le voiturier? Dans une affaire de mœurs, traiterait-on
@@ -4858,7 +4858,7 @@ réduire cette liberté comme il réduisait toutes les autres.
 Le décret du 25 mars 1852 rendit pleine vigueur aux articles 297, 292 et 294 du Code pénal, en déclarant qu'ils
 étaient applicables à toutes les réunions, de quelque
 nature qu'elles fussent. Des procès s'engagèrent un peu
-partout. Il y eut des incarcérations, dans la HauteVienne, pour délit de prières non autorisées. La Cour
+partout. Il y eut des incarcérations, dans la Haute-Vienne, pour délit de prières non autorisées. La Cour
 de cassation sanctionna l'éxégèse étroite de la loi (arrêt
 du 9 décembre 1853, affaire Porchat. (1) Un des hommes
 les plus infatigables dans la lutte pour le droit fut Edmond de Pressensé. Ses incessantes et éloquentes protestations contribuèrent certainement à faire rendre le
@@ -4887,7 +4887,7 @@ M. Bardoux le 23 janvier 1877, et par M. Seignobos le
 1880, elle fut transmise au Sénat.
 
 Eugène Pelletan, nommé rapporteur, conclut à l'adoption de la proposition. Il disait notamment dans son
-rapport: qui distingue la religion de la philosophie, c'est qu'il lui faut un culte, c'est-à-dire un rendezvous spirituel où les hommes séparés par leur genre de
+rapport: qui distingue la religion de la philosophie, c'est qu'il lui faut un culte, c'est-à-dire un rendez-vous spirituel où les hommes séparés par leur genre de
 vie, mais réunis par leur croyance, viennent publiquement, solennellement, à certaines heures prescrites et
 dans des lieux consacrés, témoigner ensemble de leur
 foi et renouveler leur pacte avec l'idée de divinité... La
@@ -5008,7 +5008,7 @@ Ne parlons plus du catholicisme tel que nous le connaissons. Personne n'est en �
 que la séparation lui prépare. Restera-t-il dans son imposante unité? Sera-t-il travaillé par des schismes? Il
 est possible de disserter sans fin sur ce sujet. Ce qui est
 certain, c'est que des personnages qui comptent dans
-l'Église ne sont pas rassurés du tout. Ont-ils tort? Ontils raison? Si la séparation est votée, nous ne tarderons
+l'Église ne sont pas rassurés du tout. Ont-ils tort? Ont-ils raison? Si la séparation est votée, nous ne tarderons
 pas à être fixés. Attendons.
 
 Mais, en attendant, rendons-nous un compte exact du
@@ -5052,7 +5052,7 @@ La question est très grave. (1)
 
 A plusieurs reprises, au cours du siècle dernier, le problème
 s'est présenté, devant la conscience protestante, de savoir si elle
-ne devrait pas prendre linitiative de la séparation. Voici quelquesunes des raisons pour lesquelles le pasteur Grandpierre, en 1848,
+ne devrait pas prendre linitiative de la séparation. Voici quelques-unes des raisons pour lesquelles le pasteur Grandpierre, en 1848,
 
 a fait écarter cette idée. Je ne puis citer qu'un court fragment de
 
@@ -5074,7 +5074,7 @@ que ce ne soit une « Mère de l'Église interdire au pasteur de penser et surto
 de la misère ni sa nécessité pour l'épanouissement d'une
 et le degré de liberté laissée, en raison de l'éloignement de ceux
 qui contribuent au traitement du pasteur. Une administration centrale éloignée porte moins atteinte à l'indépendance du ministère
-que la communauté qui en est le plus rapprochée. Représentezvous un pasteur en chaire s'adressant à un auditoire qui le fait
+que la communauté qui en est le plus rapprochée. Représentez-vous un pasteur en chaire s'adressant à un auditoire qui le fait
 vivre, où il peut discerner sans peine parmi ses ouailles celles qui
 contribuent le plus largement à son traitement, supposez-le aussi
 noble de sentiments, aussi ferme de caractère, aussi pénétré de sa
@@ -5218,7 +5218,7 @@ lâchée en toute liberté. Est-il bien sûr que tous nos
 hommes d'État distinguent clairement ce fait?
 
 Le premier inconvénient de ces exagérations serait
-de donner à la politique de la République une apparence de persécution légale. Un régime se mine luimême, dès qu'il est infidèle à son principe ou qu'il
+de donner à la politique de la République une apparence de persécution légale. Un régime se mine lui-même, dès qu'il est infidèle à son principe ou qu'il
 semble l'être. Un gouvernement républicain ne saurait
 être qu'un gouvernement de liberté. Certes, il ne doit
 être ni dupe ni complice des habiles gens qui lui
@@ -5569,7 +5569,7 @@ ont réalisé plus de trois cents ans avant la Révolution le
 régime parlementaire. Chez nous, pas de cléricalisme: les
 laïques ont toujours la prépondérance du nombre dans nos
 assemblées délibérantes. A la base, le conseil presbytéral
-(notre conseil municipal), élu au suffrage universel; audessus le consistoire (conseil d'arrondissement); plus haut,
+(notre conseil municipal), élu au suffrage universel; au-dessus le consistoire (conseil d'arrondissement); plus haut,
 les synodes particuliers (conseils généraux); enfin, au sommet, le synode général (notre Parlement) qui agit par le
 moyen d'une commission responsable devant lui. Ce régime
 traditionnel peut seul, en maintenant dans notre Église
@@ -6194,7 +6194,7 @@ Le législateur, en retirant aux Églises le concours finanl'enquête du Siècle
 [p. 206] cier qu'il leur accordait depuis un siècle, doit plus que
 jamais respecter le principe de la propriété individuelle ou
 collective; c'est ce principe que la commission parlementaire
-avait affirmé en autorisant les établissements religieux actuels, conseils presbytéraux et consistoires, à répartir euxmêmes les biens dont ils étaient détenteurs entre les associations formées pour l'exercice et l'entretien du culte dans
+avait affirmé en autorisant les établissements religieux actuels, conseils presbytéraux et consistoires, à répartir eux-mêmes les biens dont ils étaient détenteurs entre les associations formées pour l'exercice et l'entretien du culte dans
 les diverses circonscriptions religieuses. Ce sont les représentants légaux des Églises protestantes qui désignent les
 associations qui les représenteront dans l'avenir et leur
 attribuent les biens destinés à l'entretien et à l'exercice du
@@ -6235,7 +6235,7 @@ testateur.
 D'après cette disposition, le conseil presbytéral pouvait
 attribuer les biens destinés au soulagement des pauvres
 protestants à des établissements protestants reconnus d'utilité publique, et le Conseil d'État devait ratifier cette dévolution. Nous aurions voulu que le projet de la commission fût
-plus large encore et qu'il autorisät la dévolution des biens
+plus large encore et qu'il autorisât la dévolution des biens
 destinés à une œuvre de bienfaisance à des associations
 formées conformément à la loi de 1901 et qui auraient pu
 répondre plus exactement aux besoins de l'heure actuelle;
@@ -6666,7 +6666,7 @@ commission qui admettait la propriété d'un capital dont
 l'intérêt fût suffisant pour couvrir les dépenses moyennes
 d'une année, me paraît acceptable. Soit une Église qui
 dépense 10.000 francs par an: dans le projet de la commission,
-elle pourra se constituer un capital de 250.000 à 300.000 franes,
+elle pourra se constituer un capital de 250.000 à 300.000 francs,
 suivant qu'il produira 3 ou 4 0/0; dans le projet du [p. 219] gouvernement, elle ne pourra se constituer qu'un capital de
 francs, presque cent fois moins!
 
@@ -6811,8 +6811,6 @@ contre cette disposition.
 Enfin, comme dans le projet de la commission, les peines
 édictées par l'article 10 contre les directeurs ou administrateurs d'une association cultuelle qui auraient contrevenu
 
-222,
-
 [p. 223] aux dispositions des articles 6, 7, 8 et 9 ne sont-elles pas
 excessives ?
 Veuillez agréer, monsieur le rédacteur, l'assurance de mes
@@ -6852,7 +6850,7 @@ France, nous n'avons usé de notre liberté pour détruire la
 liberté d'autrui; jamais, nulle part en France, nous n'avons
 voulu associer l'État, ses ressources et sa puissance, à notre
 désir, d'ailleurs légitime, de rendre nos croyances prépondérantes. Tout au contraire, en vertu de nos traditions et
-de nos principes, nos pères ont été et nous sommes nousmêmes des champions de la liberté de conscience, du respect mutuel des convictions, en un mot, de la justice. Dès
+de nos principes, nos pères ont été et nous sommes nous-mêmes des champions de la liberté de conscience, du respect mutuel des convictions, en un mot, de la justice. Dès
 lors, tout ce que nous demandons, c'est d'être traitées non
 pas comme des institutions ennemies de l'État, cherchant
 à le maîtriser, à l'asservir, pour en faire l'exécuteur de leurs
@@ -6884,7 +6882,7 @@ Car, tel est, pour moi, le vice fondamental du projet
 Évidemment, la célèbre formule de Cavour, « l'Église
 libre dans l'État libre », n'est plus de mise. Voici pourquoi: Ce que l'Église catholique appelle sa liberté, C'est, —
 relisez l''Encyclique de 1864 et le Syllabus, — c'est la liberté
-de soumettre les consciences à la loi vivante, au pape viceDieu; c'est la liberté de faire de l'État le ministre docile de
+de soumettre les consciences à la loi vivante, au pape vice-Dieu; c'est la liberté de faire de l'État le ministre docile de
 ses volontés en vue de supprimer les dissidents et les noncroyants; c'est la liberté d'établir dans notre pays une
 monarchie absolue, une théocratie. Que l'État se défie de
 cette Église, qu'il prenne ses précautions contre elle, qu'il
@@ -6931,7 +6929,7 @@ exemple, l'article 8 du projet gouvernemental, stipulant que
 les associations religieuses pourront constituer des unions
 ne dépassant pas les limites d'un département, cet article
 ne gênera l'Église catholique en rien, mais déterminera la
-disparition d'un grand nombre d'Églises protestantes. Estce là ce qu'on appelle un traitement égal? Et qui ne voit
+disparition d'un grand nombre d'Églises protestantes. Est-ce là ce qu'on appelle un traitement égal? Et qui ne voit
 que la République réserve ainsi ses faveurs pour sa pire ennemie et ses rigueurs pour ses alliées naturelles?
 
 Il en est temps encore. Que nos législateurs veuillent bien
@@ -7196,7 +7194,7 @@ seront les dispensateurs nécessaires de cette vie à tant de
 communautés si inégalement pourvues et réparties.
 
 Les Églises presbytériennes, dotées ou non par l'État,
-vivent librement sous ce régime dans tous les pays démocratiques ou monarchiques qui nous entourent, GrandeBretagne, Pays-Bas, Belgique, cantons suisses. Et même ces
+vivent librement sous ce régime dans tous les pays démocratiques ou monarchiques qui nous entourent, Grande-Bretagne, Pays-Bas, Belgique, cantons suisses. Et même ces
 Églises réformées d'Alsace-Lorraine, dont nous avons été
 séparés par le traité de Francfort, et que régit toujours la
 loi du 18 germinal an maintenue par le gouvernement
@@ -7558,7 +7556,7 @@ général.
 
 Sur le principe lui-même de la séparation, je suis d'accord avec ceux qui la désirent. Et je suis un de ceux qui
 ont conseillé aux protestants, depuis deux années, d'en
-prendre pour leurs Églises l'initiative et de rompre euxmêmes pour eux-mêmes le lien concordataire. Je crois que
+prendre pour leurs Églises l'initiative et de rompre eux-mêmes pour eux-mêmes le lien concordataire. Je crois que
 la séparation sera bienfaisante à la fois pour l'État et pour
 les Églises, à condition qu'elle soit opérée dans un esprit
 de justice et dans le respect des droits acquis.
@@ -7575,7 +7573,7 @@ et le devoir d'exiger en retour des Églises qu'elles ne se
 mêlent pas de vouloir le dominer, de le façonner à leur gré.
 Je pense que dans cette appréciation du rôle de l'État vis-
 à-vis des Églises je suis en communion d'idées avec tous les
-démocrates et un grand nombre de libres-penseurs euxmêmes.
+démocrates et un grand nombre de libres-penseurs eux-mêmes.
 
 Mais il en est d'autres qui rêvent de détruire par la loi
 toute Église et toute religion. Ils nourrissent le rêve criminel et insensé de tous les despotes, qui, toujours, ont voulu
@@ -7627,7 +7625,7 @@ grande inquisition du moyen âge, avec son terrorisme, a-telle empêché l'avèn
 libre ?
 
 En résumé, liberté d'association pour tous, et pour ménager la transition, libre jouissance aux Églises de tous les
-biens qu'elles possèdent actuellement. Voïlà, d'après moi, le
+biens qu'elles possèdent actuellement. Voilà, d'après moi, le
 seul moyen de détacher les Eglises de l'État sans risquer
 la guerre civile.
 
@@ -7765,13 +7763,13 @@ toute tentative de séparation.
 
 Espérons que M. Combes reviendra à une vue plus juste
 des choses. IL a déjà fait une concession au sujet de la
-faculté pour les associations religieuses de se fédérer audelà des limites d'un département. Comme on la fort
+faculté pour les associations religieuses de se fédérer au-delà des limites d'un département. Comme on la fort
 
 [p. 250] bien indiqué, c'eût été la mort de nombreuses communautés protestantes, et aussi, à plus forte raison, de nombreuses
 communautés israélites. Voici, par exemple, ce que serait
 devenue l'Église de la confession d'Augsbourg, vulgairement dite luthérienne. Cette Église comprend environ
 60.000 adhérents. On l'eût sectionnée en six tronçons inégaux: Paris, une paroisse à Lyon, une à Nice, 31 paroisses
-dans le Doubs, 12 dans la Haute-Saône et 2 dans le HautRhin.
+dans le Doubs, 12 dans la Haute-Saône et 2 dans le Haut-Rhin.
 
 Le plus grave reproche, à mon avis, qu'on puisse faire
 aux divers projets enfantés jusqu'à ce jour, est de prévoir
@@ -7781,7 +7779,7 @@ Ou bien l'État connaît les Églises, comme actuellement, et
 en ce cas il est naturel qu'il édicte des lois spéciales à leur
 égard. Ou bien l'État se sépare des Églises, et il ne les connaît plus, sinon comme des associations quelconques:
 alors pourquoi une police spéciale à l'égard des cultes?
-Y a-t-il une police spéciale à l'égard des sociétés de librepensée, qui sont bien des sortes d'Églises, puisqu'elles
+Y a-t-il une police spéciale à l'égard des sociétés de libre-pensée, qui sont bien des sortes d'Églises, puisqu'elles
 
 prennent généralement le contre-pied des Églises? Y en at-il à l'égard des groupements socialistes, dont les dogmes
 ne sont souvent guère moins mystérieux que ceux des
@@ -7895,7 +7893,7 @@ nous n'ayons rien fait pour la déchaîner. Mais s'il ne doit
 pas y avoir de différence en notre faveur, il nous semble
 qu'il ne doit point y en avoir non plus à notre détriment.
 Or, c'est ce qui risque d'arriver. Certaines dispositions du
-projet Combes, qui eflleureront à peine l'Église romaine,
+projet Combes, qui effleureront à peine l'Église romaine,
 sans ébranler sa forte organisation, frapperont en plein nos
 faibles communautés dispersées sur un grand territoire,
 habituées dès longtemps à observer les lois, même mauvaises, et inhabiles à les tourner. Chose remarquable, il va
@@ -8029,7 +8027,7 @@ le principe de la séparation. Aucun des corps ecclésiastiques de l'Église ré
 sens contraire.
 
 Ce que nous avons toujours demandé, c'est que la loi de
-séparation s'inspirät des principes de liberté et de justice
+séparation s'inspirât des principes de liberté et de justice
 dont la République s'est proclamée la gardienne, et qu'elle
 se montrât équitable et bienveillante envers les personnes.
 
@@ -8446,7 +8444,7 @@ services essentiels et, en particulier, l'enseignement laïque.
 Sans cette mesure préalable, il risquait par trop d'être
 désarmé devant les attaques d'un cléricalisme déchaîné.
 
-A cette heure, je n'aflirmerai pas qu'il n'y ait plus aucun
+A cette heure, je n'affirmerai pas qu'il n'y ait plus aucun
 virus césarien dans l'opinion publique. Il me semble parfois
 en distinguer des traces même chez nos partis les plus
 avancés. Mais toute discussion sur ce point serait superflue.
@@ -8717,7 +8715,7 @@ du gouvernement m'importe peu. Je ne blâme pas, je nai
 jamais blâmé la République; ce que je blâme, ce sont les
 décrets, les actes que l'on fait ou que l'on veut faire au nom
 de la République. Et si une monarchie agissait de la même
-façon, je blämerais une monarchie. Quant à la République,
+façon, je blâmerais une monarchie. Quant à la République,
 à l'institution en elle-même, je la mets au-dessus des actes
 qu'on fait en son nom et je suis très loin d'être son adversaire.. très loin...
 
@@ -8967,13 +8965,13 @@ soi-disant à l'État, c'est-à-dire ceux qui appartenaient au
 clergé avant la Révolution, qui lui ont été enlevés par la
 violence, mais qui, depuis, sont légalement la propriété de
 l'État, puisque la loi, qui purifie tout, a purifié et ratifié des
-actes que la saine probité réprouve, et que, depuis, nousmêmes nous les avons acceptés pour admissibles, puisqu'en
+actes que la saine probité réprouve, et que, depuis, nous-mêmes nous les avons acceptés pour admissibles, puisqu'en
 compensation nous émargeons au budget; 2° les immeubles
 qui, comme le Sacré-Cœur de Paris et tant d'autres, n'ont
 été construits que par des libéralités personnelles et [p. 289] particulières et ont été offerts au clergé pour la célébration du
 culte, c'est-à-dire qui sont des biens propres.
 
-Pour les premiers, s'il plaît à l'État de se les louer à luimême, libre à lui, je n'y vois pas d'inconvénient, car remarquez-le bien, l'État, cest les contribuables. Or si l'État
+Pour les premiers, s'il plaît à l'État de se les louer à lui-même, libre à lui, je n'y vois pas d'inconvénient, car remarquez-le bien, l'État, cest les contribuables. Or si l'État
 loue aux contribuables ce qu'ils ont payé ou ce qui leur
 appartient, c'est tirer de la poche gauche pour mettre dans
 la poche droite; mais je pense que les contribuables ne
@@ -9025,7 +9023,7 @@ Monsieur, Dieu veut que ses ministres aient à subir des
 vexations et des à-coups dans leur marche; certes nous
 aurons nos pleurs et nos grincements de dents, mais le
 culte survivra. Si le gouvernement veut le supprimer, il
-peut essayer; je suis sans crainte, le gouvernement. luimême ne sera pas le plus fort. Bonaparte l'avait bien compris, et Bonaparte, qui était une intelligence, s'est rallié au
+peut essayer; je suis sans crainte, le gouvernement. lui-même ne sera pas le plus fort. Bonaparte l'avait bien compris, et Bonaparte, qui était une intelligence, s'est rallié au
 culte, quand il a vu qu'il serait vaincu par lui.
 
 Moi, monsieur, j'attends et je ne crains pas.
@@ -9046,7 +9044,7 @@ irrévocablement prise: dans mon diocèse, nous ne louerons
 (1) M. de Briey.
 
 [p. 291] appartiennent de droit. Le Concordat dit en effet: « Les édifices seront rendus au culte. » Si l'on ose nous les reprendre,
-on nous dépouille de ce qui nous appartient! Je n'y souserirai pas. Tenez, monsieur, on m'offrirait pour cinq francs
+on nous dépouille de ce qui nous appartient! Je n'y souscrirai pas. Tenez, monsieur, on m'offrirait pour cinq francs
 par an la cathédrale de Meaux que je refuserais, de même
 pour cet évêché que j'habite depuis vingt-cinq ans. Oh!assurément ce ne sera pas sans un chagrin profond que je l'abandonnerai pour aller me loger n'importe où, dans un petit
 appartement en ville, mais plutôt que de verser un centime
@@ -9095,7 +9093,7 @@ sollicitude du prêtre, comment ferons-nous pour leur garder
 leurs curés ?
 
 Tout cela, monsieur, est bien malheureux et bien regrettable, mais je veux espérer encore que le Parlement aura
-la sagesse de ne pas briser le Concordat; encore faudraitil que nos dirigeants comprissent, et, hélas! il y en a qui
+la sagesse de ne pas briser le Concordat; encore faudrait-il que nos dirigeants comprissent, et, hélas! il y en a qui
 sont un peu ignorants. Ce trait, dont je vous garantis l'authenticité, va vous le prouver.
 
 Évêque de Meaux, je m'occupe depuis de longues années
@@ -9961,7 +9959,7 @@ culte seront mis gratuitement à la disposition des associations (article 2) et 
 périodes successives de dix ans.
 
 Mais ces concessions se feront dans les limites des besoins
-des associations (article 3, paragraphe 2, et article 5, paragraphe 2). Or, qui sera juge de ces besoins? L'État francmaçon et persécuteur.
+des associations (article 3, paragraphe 2, et article 5, paragraphe 2). Or, qui sera juge de ces besoins? L'État franc-maçon et persécuteur.
 
 L'État, propriétaire des édifices, les louera donc pour dire
 la messe; l'État, propriétaire des vases sacrés, les prêtera
@@ -10145,7 +10143,7 @@ protection.
 4° L'association s'interdit toute affaire de spéculation et
 toute discussion politique.
 
-5° Elle prend le nom d'association paroissiale de SaintSalvy d'Albi. — Elle a son siège à Albi, rue de la Mairie, 14.;
+5° Elle prend le nom d'association paroissiale de Saint-Salvy d'Albi. — Elle a son siège à Albi, rue de la Mairie, 14.;
 Toute modification du siège sus-indiqué peut être décidée
 par le conseil des directeurs.
 
@@ -10163,7 +10161,7 @@ L'affiliation ne donne pas le droit de prendre part aux
 délibérations.
 
 7° La cotisation annuelle de tous les membres associés ou
-afliliés est fixée à un franc au moins. — Elle pourra être
+affiliés est fixée à un franc au moins. — Elle pourra être
 modifiée par décision du conseil des directeurs.
 
 [p. 325] SAINT-SALVY D ALBI 8° La qualité de membre de l'association se perd par démission, par trois refus consécutifs de cotisation, par radiation prononcée sans appel par le conseil des directeurs,
@@ -10177,7 +10175,7 @@ et six femmes.
 l'assemblée générale des associés, à la majorité des membres
 présents, absolue au premier tour, relative au second tour.
 Ils sont élus pour quatre ans et ne sont rééligibles que deux
-fois de suite. En cas de vacance, le conseil pourvoit par luimême au remplacement des membres manquants pour le
+fois de suite. En cas de vacance, le conseil pourvoit par lui-même au remplacement des membres manquants pour le
 temps restant à courir.
 
 — Le conseil sera renouvelé par moitié chaque deux ans.
@@ -10902,7 +10900,7 @@ avec un soin jaloux. Leur mission est d'apprécier les doctrines et les tendance
 sont contraires à la loi de Dieu, de prêcher la foi et la morale du Christ, de maintenir leur liberté religieuse et celle
 des fidèles disciples de Jésus-Christ. En cela, ils ne réclament
 que le droit commun. A quel libre-penseur, à quel sectaire
-refuse-t-on le droit illimité de les attaquer et de les combattre? Pourquoi donc les catholiques et les clercs seraientils privés du droit et des moyens de se défendre?
+refuse-t-on le droit illimité de les attaquer et de les combattre? Pourquoi donc les catholiques et les clercs seraient-ils privés du droit et des moyens de se défendre?
 
 C'est le droit de Dieu et son ordre exprès que sa parole
 soit prêchée; nous n'y pouvons faillir, même au péril de
@@ -11034,7 +11032,7 @@ traitement du clergé a été déclaré insaisissable. Le Concordat de 1807, art
 Enfin, ces traitements sont une dette de justice, parce que
 les prêtres aujourd'hui en fonctions sont entrés dans le
 clergé et dans ces fonctions avec l'assurance que ces traitements leur seraient payés. Or, le projet de séparation accorde une pension bien inférieure à leur traitement aux
-prêtres qui exercent le ministère depuis au moins vingtcinq ans. Il accorde aux autres prêtres un secours de
+prêtres qui exercent le ministère depuis au moins vingt-cinq ans. Il accorde aux autres prêtres un secours de
 
 [p. 349] moindre valeur et pour quelques années seulement. De plus,
 ces pensions ou ces secours peuvent être supprimés ou retenus au gré du gouvernement.
@@ -11538,7 +11536,7 @@ Que voulez-vous? C'est un fait que j'ai été poursuivi et
 condamné en 1875 pour cause de liberté religieuse. J'ai dit
 que c'était un honneur, j'aurais pu ajouter que c'était un
 privilège d'avoir souffert, si peu que ce fût, pour la liberté,
-en ces jours mauvais, où l'honorable M. de Marcère luimême était obligé de nous dire, à nous ses électeurs: « Je
+en ces jours mauvais, où l'honorable M. de Marcère lui-même était obligé de nous dire, à nous ses électeurs: « Je
 suis venu parmi vous, il y a quelques semaines, comme
 ministre, j'y reviens presque comme proscrit. »
 
@@ -11579,7 +11577,7 @@ et de culte, dans les limites exigées par l'ordre public ».
 La liberté pour tous, la liberté entière, sans autorisation
 préalable, pour l'ouverture d'un lieu de culte non plus que
 pour une réunion religieuse, voilà ce que nous demandons
-avant tout le reste, — et ce que vous allez demander vousmême, je n'en saurais douter, dans la suite de vos articles.
+avant tout le reste, — et ce que vous allez demander vous-même, je n'en saurais douter, dans la suite de vos articles.
 
 Je ne parle pas en mon nom personnel seulement et je
 
@@ -12222,7 +12220,7 @@ par des associations religieuses, est contraire à la tendance
 que montre la législation moderne à autoriser et à encourager les grandes fédérations nationales; qu'il équivaudrait,
 de plus, à rendre le culte catholique à peu près impossible
 dans les régions pauvres et à supprimer en beaucoup de
-départements le culte protestant, à moins qu'on ne créàt
+départements le culte protestant, à moins qu'on ne créât
 pour celui-ci un régime d'exception, ce qui serait un remède
 aussi fâcheux que le mal.
 
@@ -12325,7 +12323,7 @@ ceux-ci pourront recevoir des associations religieuses destinées à prendre la 
 
 GEORGES RENARD
 
-(1) Le Bulletin officiel de l'Association Nationale des LibresPenseurs de France fait suivre la publication de ce rapport de la
+(1) Le Bulletin officiel de l'Association Nationale des Libres-Penseurs de France fait suivre la publication de ce rapport de la
 note suivante :
 
 Le rapport de M. Georges Renard a été lu et discuté à la réunion
@@ -12762,7 +12760,7 @@ vœux solennels; de même, elle peut Supprimer complètement ces
 mêmes communautés religieuses, aussi bien que les églises collégiales et bénéfices simples, même de droit de palronage, attribuer
 
 J.-L. de Lanessan
-[p. 400] clame de nouveau la souveraineté temporelle de l'Église audessus de toutes les souverainetés, aussi bien celle des chefs
+[p. 400] clame de nouveau la souveraineté temporelle de l'Église au-dessus de toutes les souverainetés, aussi bien celle des chefs
 d'État et des peuples que celle du père de famille.
 
 Le 4 juillet 1870, à la suite de la proclamation du dogme de l'infaillibilité du pape par le concile du
@@ -13191,7 +13189,7 @@ Séparation de l'Église et de l'État?
 de cette solution que le Siècle fut accusé, à la tribune
 de la Chambre, par le Président du Conseil d'alors, de
 faire une politique de « surenchère ». Et cela parce que
-nous aflirmions la nécessité de procéder sans retard
+nous affirmions la nécessité de procéder sans retard
 à l'abrogation du Concordat et à la Séparation des
 Églises et de l'État.
 
@@ -13481,7 +13479,7 @@ d'elle-même, comme celle de deux associés dont la communauté des intérêts a
 s'en vont mener tranquillement, chacun de son côté, une
 paisible existence.
 Pour qu'une aussi tranquille évolution eût pu se produire,
-il aurait fallu que lui-même en provoquât et en surveillät
+il aurait fallu que lui-même en provoquât et en surveillât
 les phases successives. Sous son habile et prudente direction, les faits auraient peut-être pu se dérouler avec l'harmonie nécessaire pour que le pays n'en fût pas troublé. Le
 destin ne l'a pas voulu.
 Faut-il en conclure que l'évolution provoquée par son
@@ -13623,7 +13621,7 @@ Pourquoi, dira-t-on, ne pas remettre les biens et les
 répond le bon sens, pour que pareille transmission pût
 être faite, il faudrait reconnaître officiellement ces
 Églises, ce qui serait contraire au principe même de la
-Séparation. Le résultat immédiat et nécessaire de celleci, c'est l'obligation pour les Églises de se constituer en
+Séparation. Le résultat immédiat et nécessaire de celle-ci, c'est l'obligation pour les Églises de se constituer en
 sociétés civiles. Ce sont ces sociétés qui sont visées par!
 le projet de loi; c'est à elles qu'il remet les biens et les
 édifices des divers cultes.
@@ -13631,7 +13629,7 @@ le projet de loi; c'est à elles qu'il remet les biens et les
 C'est ce fait inéluctable, conséquence logique et fatale
 du principe de la Séparation, qui inquiète l'évêque de
 Quimper: « En ce qui touche l'Église, la Séparation,
-a-t-il déclaré à notre collaborateur, amènera infaiïlliblement un schisme. » Pourquoi? Parce que, d'après lui,
+a-t-il déclaré à notre collaborateur, amènera infailliblement un schisme. » Pourquoi? Parce que, d'après lui,
 en accordant la liberté aux associations cultuelles, le
 projet de loi supprimerait « le pouvoir hiérarchique » des
 évêques et du clergé et « la direction du.Saint-Père
@@ -13883,7 +13881,7 @@ est pour la liberté religieuse, contre la tyrannie de la
 libre-pensée et des sectes occultes ». La formule est
 assez vague pour que beaucoup puissent la signer;
 cependant, il faudrait savoir exactement ce que veulent »
-dire « liberté religieuse » et « tyrannie de la librepensée ».
+dire « liberté religieuse » et « tyrannie de la libre-pensée ».
 
 La seconde obligation imposée par M. Lacroix aux
 membres de ses associations cultuelles nous semble
@@ -13978,7 +13976,7 @@ somme, la constitution, après la Séparation, d'une Église
 catholique fermée, comme l'étaient les premières communautés chrétiennes. Les conditions d'admission seraient très rigoureuses, et l'exclusion serait suivie d'une
 partie des conséquences qu'entraînait autrefois l''excommunication.
 
-Il n'est pas douteux qu'une Eglise catholique constituée de la sorte serait extrêmement forte, très redoutable même pour les pouvoirs publics, Mais la foi estelle encore assez vive, dans notre pays, pour que l'on
+Il n'est pas douteux qu'une Eglise catholique constituée de la sorte serait extrêmement forte, très redoutable même pour les pouvoirs publics, Mais la foi est-elle encore assez vive, dans notre pays, pour que l'on
 puisse trouver beaucoup de citoyens résolus à faire
 céder devant les considérations d'ordre religieux tous
 
@@ -14146,7 +14144,7 @@ révolutions et d'enchaîner les factions. Deux Églises
 Pourquoi? Bonaparte le disait lui-même aux curés de
 Milan, le 5 juin 1800: parce que « la religion catholique, apostolique et romaine est la seule qui puisse
 procurer un bonheur véritable à une société bien ordonnée, et affermir les bases d'un bon gouvernement ». IL
-dévoilait avec plus de netteté encore ses pensées secrètes, lorsqu'il introduisait dans le Concordat luimême cet article 6, en vertu duquel les évêques devaient, « avant d'entrer en fonctions, prêter directement, entre les mains du premier Consul, le serment »
+dévoilait avec plus de netteté encore ses pensées secrètes, lorsqu'il introduisait dans le Concordat lui-même cet article 6, en vertu duquel les évêques devaient, « avant d'entrer en fonctions, prêter directement, entre les mains du premier Consul, le serment »
 par lequel ils s'engageaient non seulement à être fidèles
 à la Constitution, mais encore à « faire savoir au gouvernement » tout ce qui, dans leur diocèse, pourrait
 être « tramé au préjudice de l'État c'est-à-dire contre
@@ -14454,7 +14452,7 @@ aveugle ou des intérêts de parti. On sait trop ce que devient
 une justice semblable. La loi a pour fondement la justice
 éternelle, qui domine l'homme, règle ses droits, lui prescrit
 ses devoirs et garantit toute liberté légitime contre les
-appétits et les convoitises. Or, cette justice, où la trouvezvous, sinon dans la religion? Qui l'inspirera, qui la gardera
+appétits et les convoitises. Or, cette justice, où la trouvez-vous, sinon dans la religion? Qui l'inspirera, qui la gardera
 toujours saine, pure, sans alliage, sinon la religion? Venue
 de Dieu, comme la justice elle-même, la religion en est la
 
@@ -14471,7 +14469,7 @@ et protestants se sont condamnés réciproquement à
 l'exil, à la confiscation, à la mort? que les Églises ont
 béni tour à tour les rois et les républiques, les faiseurs
 de révolution et les fauteurs de coup d'État? N'est-ce
-point cette justice qui fit boire la ciguë à Socrate, crucifia Jésus, brüla Jean Huss et Michel Servet? Et n'est-ce
+point cette justice qui fit boire la ciguë à Socrate, crucifia Jésus, brûla Jean Huss et Michel Servet? Et n'est-ce
 point la justice « venue des hommes » qui a rendu plus
 humaine, peu à peu, lentement, au prix d'efforts inouïs,
 la justice « venue de Dieu? » Les erreurs et les vices de
@@ -14591,7 +14589,7 @@ l'Église protestante espère-t-elle tirer quelque profit des
 dissensions qui se produiront inévitablement dans la société catholique, des schismes plus ou moins importants que provoqueront les divergences d'opinion des
 prêtres au sujet de certains dogmes et des conflits qui
 éclateront entre les associations cultuelles. Il y a, en
-effet, des régions de la France, le sud-ouest et le sudest, par exemple, où le protestantisme a fait quelques
+effet, des régions de la France, le sud-ouest et le sud-est, par exemple, où le protestantisme a fait quelques
 gains depuis une quinzaine d'années. Il en pourra faire
 d'autres, plus importants, après la séparation des
 Églises et de l'État. Il suffit, d'ailleurs, que ses fidèles en
@@ -15091,7 +15089,7 @@ neront à l'état ecclésiastique. clésiastique sans la permission
 Article 26. — Ils ne pourront du Gouvernement.
 Jrpnre EuCUn ecclésiastique Article 33 2 Toute fonction
 LE est interdite à tout ecclésias-,
-s'il ne justifie d'une propriété, produisant au moins un revenu annuel de trois cents francs; s'il n'a atteint l'âge de vingtcinq ans et s'il ne réunit les Article 54. — Un prêtre ne
+s'il ne justifie d'une propriété, produisant au moins un revenu annuel de trois cents francs; s'il n'a atteint l'âge de vingt-cinq ans et s'il ne réunit les Article 54. — Un prêtre ne
 qualités requises par les canons Pourra quitter son diocèse pour
 reçus en France, aller desservir dans un autre
 
@@ -15355,7 +15353,7 @@ par la réunion des vingt-cinq l'enseignement de la doctrine
 chefs de famille protestants les et la conduite des affaires eccléplus imposés au rôle des contri- siastiques. Toutes les décisions
 butions directes. Cette réunion qui émaneront d'eux, de quel-
 n'aura lieu qu'avec lautorisation que nature qu'elles soient, seet en la présence du préfet ou ront soumises à l'approbation
-du sous-préfeL. du Gouvernement.;
+du sous-préfet. du Gouvernement.;
 Article 25. — Les pasteurs ne Article 31. — Les synodes ne
 pourront être destitués qu'à la pourront s'assembler que 10rScharge de présenter les motifs qu'on en aura rapporté la per:
 de la destitution au Gouverne- mission du Gouvernement, On
@@ -15408,7 +15406,7 @@ tous les trois ans. Sont électeurs se Len pas
 
 les membres de PEglise portés en paie
 
-sur le registre paroissial ra, aprés avis du consistoire,
+sur le registre paroissial ra, après avis du consistoire,
 
 AS lui donner le titre de président
 
@@ -15773,7 +15771,7 @@ consistoire départemental, et Labitants de la ville où siège le
 avec l'approbation de notre eonsistoire.
 ministre des cultes, ordonner
 le changement de résidence Article 15. — Le grand-rabbin
-des rabbins communaux dans le ressort du consistoire. » Le consistoire central a le droit de censure à l'égard des grands -rabbins consistoriaux, mais seulement sur la plainte de leurs consistoires respectifs. Il peut provoquer auprès de notre ministre des cultes leur suspension ou leur révocation, suivant les cas. Il a directement, après avoir pris l'avis du consistoire et du grand-rabbin, le droit de censure à l'égard des rabbins communaux. Il peut prononcer leur suspension pour un an au plus. Il prononce leur révocation, sauf la confirmation de notre ministre des cultes. Il statue sur la révocation des ministres officiants, proposée par les consistoires départementaux. Article i3. — Le consistoire central peut être dissous par ordonnance royale. Dans ce cas, l'administration du culte israélite est déléguée, jusqu'à l'installation du nouveau consistoire, à une commission composée de grandsrabbins et de quatre notables désignés par notre ministre des cultes. Paragraphe 2. — Des consistoires départementaux Article 14. — Chaque consistoire départemental se compose d'un grand-rabbin de la circonscription et de quatre membres laïques, dont deux au moins sont choisis parmi les habitants de la ville où siège le consistoire. Article i5. — Le grand-rabbin et les membres laïques sont
+des rabbins communaux dans le ressort du consistoire. » Le consistoire central a le droit de censure à l'égard des grands -rabbins consistoriaux, mais seulement sur la plainte de leurs consistoires respectifs. Il peut provoquer auprès de notre ministre des cultes leur suspension ou leur révocation, suivant les cas. Il a directement, après avoir pris l'avis du consistoire et du grand-rabbin, le droit de censure à l'égard des rabbins communaux. Il peut prononcer leur suspension pour un an au plus. Il prononce leur révocation, sauf la confirmation de notre ministre des cultes. Il statue sur la révocation des ministres officiants, proposée par les consistoires départementaux. Article i3. — Le consistoire central peut être dissous par ordonnance royale. Dans ce cas, l'administration du culte israélite est déléguée, jusqu'à l'installation du nouveau consistoire, à une commission composée de grands-rabbins et de quatre notables désignés par notre ministre des cultes. Paragraphe 2. — Des consistoires départementaux Article 14. — Chaque consistoire départemental se compose d'un grand-rabbin de la circonscription et de quatre membres laïques, dont deux au moins sont choisis parmi les habitants de la ville où siège le consistoire. Article i5. — Le grand-rabbin et les membres laïques sont
 le ressort du consistoire. élus par l'assemblée des notaLe consistoire central a le bles de la circonscription.
 grands-rabbins consistortaux, Article 10. — Les membres
 mais seulement sur la plainte laïques sont choisis parmi Jes
@@ -16066,7 +16064,7 @@ VÉNÉRABLES FRÈRES,
 Salut et Bénédiction apostolique.
 Tous ont appris, tous savent, et vous mieux que personne,
 vénérables Frères, avec quelle sollicitude, avec quelle vigilance pastorale les Pontifes Romains nos prédécesseurs ont
-rempli la charge et le devoir qui leur a été confié par JésusChrist lui-même, dans la personne du Bienheureux Pierre,
+rempli la charge et le devoir qui leur a été confié par Jésus-Christ lui-même, dans la personne du Bienheureux Pierre,
 Prince des Apôtres, de paître les agneaux et les brebis:
 jamais ils n'ont cessé de nourrir fidèlement des paroles de
 la foi et de la doctrine du salut tout le troupeau du Seigneur
@@ -16268,7 +16266,7 @@ la foi et des mœurs, on peut refuser de s'y conformer et den
 
 [p. 505] s'y soumettre sans péché et sans aucun détriment pour la
 profession du catholicisme ». Combien une pareille prétention est contraire au dogme catholique de la pleine autorité,
-divinement donnée par Notre-Seigneur Jésus-Christ luimême au Pontife Romain, de paître, de régir et de gouverner l'Église universelle! Il n'est personne qui ne le voie
+divinement donnée par Notre-Seigneur Jésus-Christ lui-même au Pontife Romain, de paître, de régir et de gouverner l'Église universelle! Il n'est personne qui ne le voie
 clairement et qui ne le comprenne.
 
 Donc, au milieu de cette perversité d'opinions dépravées,
@@ -16385,7 +16383,7 @@ nos demandes se fait attendre parce que nous avons grièvement péché, frappons
 frappe, pourvu que ce qui frappe la porte, ce soient les.
 prières, les gémissements et les larmes, dans lesquels nous
 devons insister et persévérer, et pourvu que la prière soit
-unanime...; que chacun prie Dieu non seulement pour luimême, mais pour tous ses frères, comme le Seigneur nous a
+unanime...; que chacun prie Dieu non seulement pour lui-même, mais pour tous ses frères, comme le Seigneur nous a
 enseigné à prier. » Et, afin que Dieu exauce plus facilement
 nos prières et nos vœux, les vôtres et ceux de tous les
 fidèles, prenons en toute confiance pour avocate auprès de
@@ -16394,7 +16392,7 @@ Marie. Elle a détruit toutes les hérésies dans le monde;
 entier; Mère très aimante de nous tous, « elle est toute
 suave..…, et pleine de miséricorde... elle se montre accessible à toutes les prières et, très clémente pour tous, elle
 embrasse tous nos besoins avec une immense affection et
-une tendre pitié ». Debout, en sa qualité de Reïne, à la
+une tendre pitié ». Debout, en sa qualité de Reine, à la
 droite de son Fils unique Notre-Seigneur Jésus-Christ, ornée
 d'un vêtement d'or et de parures diverses, il n'est rien
 qu'elle ne puisse obtenir de lui. Demandons encore les!

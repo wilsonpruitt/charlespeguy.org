@@ -427,7 +427,7 @@ y renoncer. Soit. Cette afliche, moitié plus petite, rappelait assez fidèlemen
 
 des. Mais les cartes réservées ne se trouvaient pas aux
 même adresses. En particulier la librairie Giard et
-Brière, 16, rue Soufilot, remplaçait la Société nouvelle
+Brière, 16, rue Soufflot, remplaçait la Société nouvelle
 de librairie et d'édition. Un passant rapide et non
 averti pouvait n'en pas voir et n'en pas faire la différence. Le Groupe des redouta sans doute, cette fois
 encore, la confusion, car je lis dans l'Aurore du jeudi
@@ -762,7 +762,7 @@ rangs de son armée de soldats pris au pays ennemi? Ne
 serait-ce pas le comble de la folie? Prendre dans notre
 organisation, qui est une armée pour la lutte de classe, des
 adversaires qui ont des buts et des intérêts opposés aux
-nôtres, serait plus qu'une folie, un suicide. 1088
+nôtres, serait plus qu'une folie, un suicide.
 Sur le terrain de la lutte de classe, nous sommes invincibles; si nous le quittons, nous sommes perdus, parce que
 nous ne sommes plus des socialistes. La force du socialisme est dans le fait qu'il y a une lutte de classe, que la
 classe travaillante est exploitée et opprimée par la classe
@@ -897,7 +897,7 @@ l'on appelle la question sociale, ces questions n'étant pas
 indépendantes de tous les autres phénomènes de la vie
 sociale. Chaque changement de l'atmosphère politique et
 morale dans laquelle vit la société a une répercussion inévitable sur le sort de la lutte des classes et sur les intérêts
-immédiats de la classe ouvrière. Aïnsi la conquête des
+immédiats de la classe ouvrière. Ainsi la conquête des
 nouveaux droits politiques, la défense de la justice sociale
 et de l'humanité, le triomphe de la science et de la recherche libre sur les ténèbres de l'ignorance, du principe
 de la fraternité internationale sur le chauvinisme et l'antagonisme des nations, de la tolérance vraie sur le fanatisme
@@ -1171,7 +1171,7 @@ projets de réforme d'un ministre socialiste,
 Je sais bien que le parti radical, en tant qu'organisation,
 n'existe que de nom, tandis que l'organisation du parti
 socialiste et, par conséquent, sa puissance de contrôle,
-devient de plus en plus forte et eflicace. Mais cela veut dire
+devient de plus en plus forte et efficace. Mais cela veut dire
 
 seulement que le ministre socialiste, en tout moment
 effectivement responsable envers son parti, serait bientôt

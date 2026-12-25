@@ -73,7 +73,7 @@ V. — l'abattoir du Luxembourg; errant; dénonciations;
 
 VI. — Petites cours martiales; l'Opéra; Au mur les godillots; le charnier de Charonne; le puits des Fédérés;
 
-408; le compte des morts;
+le compte des morts;
 
 un cahier blanc de 108 pages, marqué... deux francs
 
@@ -301,7 +301,7 @@ drame de Sainte-Pélagie? Observer, d'une fenêtre élevée, le mouvement des tr
 
 « Toujours est-il qu'au moment même où Rigault, très
 myope, sonnait à la porte de l'hôtel, les soldats de
-Versailles envahissaient les rues Saint-Jacques et GayLussac, ouvertes par la prise de la barricade de la rue
+Versailles envahissaient les rues Saint-Jacques et Gay-Lussac, ouvertes par la prise de la barricade de la rue
 de l'Abbé-de-l'Épée.
 
 Lignards et chasseurs, qui ont aperçu de loin l'officier.
@@ -397,7 +397,7 @@ Le fusillé était étendu à l'endroit où il avait été tué. On
 
 l'avait recouvert avec sa tunique.
 
-Je me baïissai pour examiner son visage.
+Je me baissai pour examiner son visage.
 
 Ce fut alors que je reconnus, dans le commandant de la
 Commune, mon ancien camarade du lycée Saint-Louis,
@@ -459,7 +459,7 @@ Le lendemain, je le revis encore. Dans le crâne défoncé
 on avait poussé un bouchon de paille.
 
 Le soir du jeudi, on enleva le cadavre, et je sus qu'on
-l'avait porté rue Saint-Jacques, tout près de l'église SaintJacques du Haut-Pas, dans une maison (aujourd'huilen° 250),
+l'avait porté rue Saint-Jacques, tout près de l'église Saint-Jacques du Haut-Pas, dans une maison (aujourd'huilen° 250),
 où sous le siège, avait été établie une ambulance. Onl'étendit
 sur une grande table. Le lendemain, le public défila devant
 ce cadavre, que la décomposition gagnait déjà.
@@ -484,7 +484,7 @@ Tout à coup, à dix pas de nous, Lisbonne, en uniforme
 de colonel, fléchit et s'aflaisse.
 — Lisbonne... Lisbonne blessé! s'écrie Vermorel...
 Vermorel n'a pas achevé, que je sens son bras s'appuyer
-sur mon épaule. Il chancelle, pälit, Une balle l'a frappé au
+sur mon épaule. Il chancelle, pâlit, Une balle l'a frappé au
 haut de la cuisse, tout près de laine, trouant l'écharpe
 
 quelques-uns de la Commune
@@ -610,7 +610,7 @@ de la Commune.
 
 Le cadavre de Delescluze, après avoir été exposé,
 avec une centaine d'autres, sur les marches qui sont
-à l'entrée du boulevard des Filles-du-Caivaire, audessous de la porte du théâtre Déjazet, fut transporté
+à l'entrée du boulevard des Filles-du-Caivaire, au-dessous de la porte du théâtre Déjazet, fut transporté
 
 dans l'église Saintc-Élisabeth, en face le marché du
 Temple.
@@ -772,7 +772,7 @@ route avaient refusé le passage à Delescluze.
 — Encore un, avait dit durement l'un d'eux, qui veut
 foutre le camp.
 
-Delescluze était rentré à la mairie, découragé. Une demidouzaine de membres de la Commune étaient assis autour
+Delescluze était rentré à la mairie, découragé. Une demi-douzaine de membres de la Commune étaient assis autour
 de la grande table où nous siégicens. Dans une pièce voisine,
 Franckel (3) blessé, et, près de lui, madame Dmitrieff, la
 
@@ -1004,7 +1004,7 @@ l'hôpital qu'une petite chambrette, semblable à celle
 que je lui connais depuis deux ans dans un modeste
 hôtel meublé. Pas de service spécial pour le citoyen
 directeur. Pas de domestiques autres que ceux qui servent les malades. Sur la table, dans une assiette, un
-paquet de cigares « d'un sou », les mêmes qui ornaïent
+paquet de cigares « d'un sou », les mêmes qui ornaient
 les soucoupes du ministère de l'instruction publique,
 pendant son intérim après le 18 mars.
 
@@ -1342,7 +1342,7 @@ La femme de Besson, une forte et gentille ménagère,
 qui était un peu de mon pays, avait bien fait les choses.
 Elle nous avait préparé un dîner exquis. Pauvre femme!
 Elle avait apporté là toute sa batterie de cuisine, qui
-reluisait, apperdue aux murs, comme un arsenal.
+reluisait, appendue aux murs, comme un arsenal.
 
 Besson, lui, avait voulu dîner dans son fauteuil, qu'il
 ne quittait plus.
@@ -1441,7 +1441,7 @@ entamé, et, la pipe fumante aux dents, s'assied au
 tabouret.
 Rebecca revêt, pour la soirée chantante, un vague
 costume de Suissesse, jupe rouge et corsage de velours
-noir à chaïînettes d'argent, suffisamment décolleté pour
+noir à chaînettes d'argent, suffisamment décolleté pour
 découvrir la naissance d'une gorge opulente et rose.
 Quand le silence s'est fait, la chanteuse ronronne, d'une
 voix fluette et chevrotante, une rengaine idiote, toujours la même. Je l'ai entendue si souvent, que jai
@@ -1575,7 +1575,7 @@ Le 10 janvier, avant diner, je fais les cent pas autour
 des billards, dans la salle déserte. J'attends une figure
 amie... Un homme débouche de l'escalier qui descend
 au rez-de-chaussée. C'est Sornet, qui, plus tard, après
-avoir été le gérant du petit brülot, la Misère, que je fis
+avoir été le gérant du petit brûlot, la Misère, que je fis
 avec Passedouet, (1) sera gérant du Père Duchéne.:
 : ( La Misère, journal quotidien, format quarto, sept numéros,
 du 6 au 12 février 1870. Bureaux: 52-80, boulevard Montparnasse,
@@ -1729,7 +1729,7 @@ Flamant de Sapho. Flamant, le graveur qui, par amour
 de sa maîtresse, fabrique de faux billets de banque.
 
 Kræber, le patron qui a donné son nom à la brasserie d'en face Cluny, devait nous quitter d'étrange façon.
-Un beau jour, — c'était en septembre, avant l'investissement, — nous nous heurtämes à une devanture baissée. Qu'y a-t-il? Plus de Krœber? Krœber, blond, maigre, la physionomie plutôt
+Un beau jour, — c'était en septembre, avant l'investissement, — nous nous heurtâmes à une devanture baissée. Qu'y a-t-il? Plus de Krœber? Krœber, blond, maigre, la physionomie plutôt
 bonasse, de rapports aimables, — il ne réclame que
 
 quelques-uns de la Commune
@@ -1779,7 +1779,7 @@ d'Hoffmann.
 Hier, à minuit, comme un vrai Flamand,
 J'allais, chez Hoffmann, manger la choucroute.
 La bière, en chantant, tombant goutte à goutte,
-Joyeuse, emplissait le moos éecumant.
+Joyeuse, emplissait le moos écumant.
 Toute une bande d'artistes, peintres, sculpteurs du
 quartier, vient chez Hoffmann. Des modèles, qui
 
@@ -2017,7 +2017,7 @@ Rogeard a terminé les cinq ans de proscription
 Fe, Beaucoup de nous, la plupart, ne connaissent pas
 
 encore Rogeard. Les plus vieux avaient vingt ans quand
-parut le célèbre pamphlet. Aussi nous apprètons-nous
+parut le célèbre pamphlet. Aussi nous apprêtons-nous
 
 à faire fête au vieux maître.
 
@@ -2047,12 +2047,12 @@ Sur la table, une longue boîte en carton. L'oflicier
 l'ouvre et en retire un superbe claque, avec un bouquet
 de plumes tricolores.
 
-L'oflicier est le capitaine Blot, instructeur à SaintCyr.
+L'oflicier est le capitaine Blot, instructeur à Saint-Cyr.
 
 De temps à autre, Blot vient nous surprendre à la
 brasserie de la rue Saint-Séverin. En civil. Quand il
 arrive en uniforme, c'est qu'il doit faire quelque part,
-au ministère de la guerre ou ailleurs, une visite d'apparat. Peu désireux de descendre le boulevard SaintMichel coiffé de son chapeau à plumes, il vient en képi,
+au ministère de la guerre ou ailleurs, une visite d'apparat. Peu désireux de descendre le boulevard Saint-Michel coiffé de son chapeau à plumes, il vient en képi,
 le carton renfermant le fameux chapeau à la main.
 
 [p. 84] Un soir, quelques mois plus tard, Blot nous surprendra.
@@ -2113,7 +2113,7 @@ zélé a fait voler en éclats la glace de sa devanture.
 quelques-uns de la Commune fs.
 [p. 86] — Mais, fait observer l'un de nous, on n'a pas encore
 abattu les aigles de la fontaine Michel...
-Nous sortons. A deux pas. 3208
+Nous sortons. A deux pas.
 Les deux énormes aigles en plomb, qui, aux deux
 angles de la corniche, tout là-haut, étendent leurs ailes,
 sont bien là.
@@ -2395,7 +2395,7 @@ quelques-uns de la Commune
 La voix de notre ami Roullier.
 Briosne a fini. Je le vois qui s'en va, la face blème
 couverte de gouttes de sueur...
-La longue blouse bleu pâle de Roullier flotte audessus de l'estrade.
+La longue blouse bleu pâle de Roullier flotte au-dessus de l'estrade.
 — Vous avez entendu le citoyen Briosne, commence
 Roullier.. Eh bien! jurons tous ici de mourir plutôt
 que de nous rendre aux Prussiens.
@@ -2747,7 +2747,7 @@ Massenet.
 
 — Quoi? —
 
-Diraiton pas le père Gaillard... Là. En face de
+Dirait-on pas le père Gaillard... Là. En face de
 nous, avec Claris?
 
 Le père Gaillard — Gaillard père, disait-on, à la fin
@@ -2771,7 +2771,7 @@ depuis quelques semaines. Un homme tout vêtu de noir,
 le visage complètement rasé, l'accompagne.:
 
 — Cest bien lui, me souffle Massenet. Je vous dis que
-c'est le père Gaïllard.. Voyez son nez... Il n'y a qu'un;
+c'est le père Gaillard.. Voyez son nez... Il n'y a qu'un;
 nez comme ça sur la terre...
 
 Le nez du père Gaillard est, en effet, unique au monde.
@@ -2779,7 +2779,7 @@ Le nez du père Gaillard est, en effet, unique au monde.
 Ce nez est un signalement à lui tout seul. Comment
 diable les argousins ont-ils pu laisser passer à la frontière un nez qui dénonce son homme à première vue!
 Jamais appendice nasal d'honnête homme — car le père
-Gaïllard est un brave homme s'il en fut, travailleur et
+Gaillard est un brave homme s'il en fut, travailleur et
 probe, — n'a été plus bizarrement retourné, contourné,
 aplati. Notre ami Léon Massol, qui, en qualité d'ingénieur de la ligne en construction Genève-Annemasse,
 a des mathématiques, trouvera, dès sa première rencontre avec le père Gaillard, que ce nez est en paraboloïde hyperbolique!
@@ -2846,7 +2846,7 @@ grande insurrection parisienne.
 Quelques semaines après sa première visite au café
 du Nord, je rencontrai Gaillard. Il avait laissé croître
 la barbe, qu'il portait d'habitude entière. Tête nue,
-comme toujours, la crinière au vent, il déambulaïit d'un
+comme toujours, la crinière au vent, il déambulait d'un
 pas alerte. Une serge à La main.
 
 — Où vas-tu? —
@@ -3094,7 +3094,7 @@ bombes à la volée... Je ne sais pourquoi, je fais quelques pas en arrière... 
 aplati comme une punaise... Un commandant, mon
 vieux. Oui, un commandant... Avec une vareuse à longs
 poils et ses quatre galons d'argent cousus dessus... Je
-l'empoigne par la peau du... dos. Je lui fais faire demitour. Je le mets debout.
+l'empoigne par la peau du... dos. Je lui fais faire demi-tour. Je le mets debout.
 dire:
 Razoua s'était rapproché.
 — Eh bien! C'était.

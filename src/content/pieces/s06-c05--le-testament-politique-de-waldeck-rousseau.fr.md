@@ -204,7 +204,7 @@ que nous en avons établi une édition savante, une édition
 
 scientifique; mais je dirai que nous en avons fait une
 édition honnête; cette copie grande et triste nous a été
-remise en mains propres par M. René WaldeckRousseau; notre collaborateur M. Jacques Maritain l'a
+remise en mains propres par M. René Waldeck-Rousseau; notre collaborateur M. Jacques Maritain l'a
 lue, déchiffrée, recopiée pour les imprimeurs beaucoup
 mieux que je ne l'aurais pu faire moi-même; nous avons
 soiunis à M. René Waldeck-Rousseau quelques lectiu-es particulièrement difficiles; M. René Waldeck-Rousseau a bien voulu me dire que la copie de M. Maritain était
@@ -225,7 +225,7 @@ ainsi de l'orthographe et de la grammaire.
 
 Nous avons publié ces notes inédites exactement dans
 l'ordre où elles étaient quand elles sont venues dans
-nos mains; nous n'avons point voulu nous livrer nousmêmes au travail, ou au jeu, de refaire indéfiniment le
+nos mains; nous n'avons point voulu nous livrer nous-mêmes au travail, ou au jeu, de refaire indéfiniment le
 plan de ces pensées; mieux valait, pour cette édition
 première, garder rigoureusement l'ordre premier, le
 seul ordre que nous connaissions directement, immédiatement, le seul en définitive dont, au fond, nous
@@ -242,7 +242,7 @@ propre typographie rend imparfaitement la vie et la
 mémoire d'un tel texte manuscrit; nous nous contenterons pourtant de cette image imparfaite, mais honnête;
 on ne peut photographier tout; cela ferait un cercle
 vicieux; car nous serions tous forcés de refaire le travail de lecture que Maritain a fait une fois pour toutes,
-et pour nous tous; et il y aurait de l'affectation peutêtre, justement pour un homme qui fut le plus étranger
+et pour nous tous; et il y aurait de l'affectation peut-être, justement pour un homme qui fut le plus étranger
 à toute affectation.
 
 Pour les trois premières pages de ces notes, nous
@@ -468,7 +468,7 @@ aux établissements régulièrement ouverts avant le
 1® juillet, aussi longtemps qu'aucune modification ne
 serait apportée à leur personnel enseignant ou à leur
 local. Une seconde catégorie comprenait les établissements ouverts par des congrégations reconnues, depuis
-le 1° juillet 1907. IL n'était pas douteux que la loi nouvelle leur fût applicable. A cette époque, cent soixantequinze s'étaient ouverts avec demande au Conseil
+le 1° juillet 1907. IL n'était pas douteux que la loi nouvelle leur fût applicable. A cette époque, cent soixante-quinze s'étaient ouverts avec demande au Conseil
 
 [p. 15] à d'État du décret d'autorisation, deux cent huit avaient
 omis cette formalité. Je proposai, et le Conseil accepta
@@ -749,7 +749,7 @@ que je me suis rallié aux conclusions de Rabier. Depuis
 le jour où je me suis expliqué au Sénat, sur la procédure à suivre, le texte de la loi de 1901 n'a pas changé
 — et mon opinion non plus.
 
-[p. 29] Résumé d'une allocution prononcée par M. WaldeckRousseau au groupe de l'Union républicaine du Sénat,
+[p. 29] Résumé d'une allocution prononcée par M. Waldeck-Rousseau au groupe de l'Union républicaine du Sénat,
 quelques jours avant son premier discours du 27 juin 1903.
 J'ai pris l'initiative de la loi de 1901. Je la jugeais
 nécessaire. Mon appréciation n'a pas varié. Je resterai,
@@ -853,7 +853,7 @@ Paris. Mais j'espère, en mangeant un peu plus, retrouver
 un peu de forces et mon ambition ne va pas présentement au delà.
 Votre tout dévoué ami,
 
-Ce projet de discours au Sénat fut écrit par M. WaldeckRousseau, après son dernier ministère.
+Ce projet de discours au Sénat fut écrit par M. Waldeck-Rousseau, après son dernier ministère.
 
 Sans doute, il voulait être prêt à tout événement, ou
 peut-être employa-t-il la forme oratoire qui lui était familière comme la plus convenable pour rassembler avec
@@ -900,7 +900,7 @@ Saint-Siège.
 
 Au sens du Concordat, — car on peut imaginer la
 nomination d'un évêque sans l'intervention de Rome,
-dans une Église affranchie de l'autcrité spirituelle de
+dans une Église affranchie de l'autorité spirituelle de
 Rome, c'est-à-dire dans une Église schismatique; mais
 c'est là une supposition qui est exclue précisément par
 l'intervention d'un Concordat, dont cette exclusion
@@ -1005,7 +1005,7 @@ envisageant non plus seulement les difficultés théoriques, mais les conditions
 
 faisons ici de la politique et non de la philosophie.
 
-« Et nous disons: la paix publique, les libertés politiques, l'état social issu de la Révolution française, ontils à gagner ou à perdre à la suppression immédiate du
+« Et nous disons: la paix publique, les libertés politiques, l'état social issu de la Révolution française, ont-ils à gagner ou à perdre à la suppression immédiate du
 budget des cultes, à la séparation des Églises et de
 l'État? Et c'est la considération de ces intérêts;
 
@@ -1220,7 +1220,7 @@ personnes a-t-elle été ordonnée?
 
 Une surveillance est-elle exercée sur elles?
 
-Les époux Parayre auraient une fille qui habiteraïit la
+Les époux Parayre auraient une fille qui habiterait la
 campagne: l'a-t-on recherchée? a-t-on perquisitionné
 chez elle?
 
@@ -1413,7 +1413,7 @@ contractés; j'admettais une transaction à l'origine, un
 litige réel. Le fait d'un procès concluait à la réalité de
 l'héritage. Les Humbert, sans l'inventer, voyaient se
 former et produire ses effets ce syllogisme à la Descartes: On attaque le testament, donc il existe; je
-plaide, donc j'hérite. Puis, les Crawford venant peutêtre à disparaître, on continuait de plaider en leur nom.
+plaide, donc j'hérite. Puis, les Crawford venant peut-être à disparaître, on continuait de plaider en leur nom.
 Cette hypothèse était aventureuse, sans doute, mais
 
 [p. 54] moins étrange que celle des gens inventant spontanément par le seul effort de leur imagination cette prodigieuse comédie.
@@ -1630,7 +1630,7 @@ a, paraît-il, auprès du ministre, un parti qui le représente
 comme desservant son chef pour le remplacer. Mais je
 lui ai dit que s'il devait, à mon sens, rester à son poste,
 il devait refuser catégoriquement de se prêter à des
-pratiques aussi « extraordinaires, aussi blämables et
+pratiques aussi « extraordinaires, aussi blâmables et
 aussi inadmissibles » que celle qu'il me signalait, et
 de laisser figurer dans les renseignements personnels
 ceux puisés aux sources les moins autorisées et qui
@@ -1647,7 +1647,7 @@ indiquais.
 
 [p. 65] décembre. — Vu Combes. Je lui ai rapporté la
 conversation précédente. Mon avis est que le procédé
-mis en vigueur à la guerre est inadmissible et déchaïînera
+mis en vigueur à la guerre est inadmissible et déchaînera
 de légitimes colères quand il sera connu. Combes en
 convient. Il ne connaissait pas les feuilles avec renvoi
 aux fiches. Tout cela doit cesser; mais il attend Delpech
@@ -1655,7 +1655,7 @@ après les élections sénatoriales.
 
 Nous ne nous bornons pas à donner la copie du document:
 nous reproduisons dans sa partie essentielle la photographie
-exacte du texte lui-même afin que les amis de M. WaldeckRousseau puissent vérifier par l'écriture la sincérité et
+exacte du texte lui-même afin que les amis de M. Waldeck-Rousseau puissent vérifier par l'écriture la sincérité et
 lauthenticité de ce témoignage posthume si accablant:
 
 [Suivait dans le Figaro une épreuve du cliché de cette
@@ -1669,7 +1669,7 @@ Suite de la discussion du projet de loi, adopté par la
 Chambre des députés, modifiant la procédure instituée par l'article de la loi du 20 mars 1883 et
 par les articles 41 à 50 du décret du 7 avril 1887
 pour la construction d'office des maisons d'école. —
-Suite de la discussion générale: MM. Béraud, rapporteur; Sébline, Bruman, commissaire du Gouvernement; Combes, président du conseil; WaldeckRousseau. — Clôture de la discussion générale. —
+Suite de la discussion générale: MM. Béraud, rapporteur; Sébline, Bruman, commissaire du Gouvernement; Combes, président du conseil; Waldeck-Rousseau. — Clôture de la discussion générale. —
 Scrutin sur le passage à la discussion des articles.
 M. Sébline. — Je ne sais pas qui l'a dit; mais si
 cette loi ne peut pas être appliquée sans une série de
@@ -2219,7 +2219,7 @@ ce qui se passe dans d'autres pays. Nous n'avons pas
 le bonheur, nous, d'être un pays neuf comme cette autre
 république si jeune et déjà si forte des États-Unis, où il
 semble que tout ait surgi simultanément, et l'organisme
-gouvernemental le plus puissant, le mieux réglé peutêtre, et l'organisation la plus libre de tous les cultes les
+gouvernemental le plus puissant, le mieux réglé peut-être, et l'organisation la plus libre de tous les cultes les
 plus différents, où nul, pour se faire une place, n'a dû
 prendre celle de personne (Très bien! très bien! au
 centre et à droite) et où la nécessité de réagir contre
@@ -2256,7 +2256,7 @@ latins, nous sommes de cette race à laquelle la loi écrite
 
 a paru plus nécessaire, qui n'y voit pas seulement des
 synthèses abstraites, mais la mesure et la sauvegarde de
-ses droits; et c'est parce que nous sommes un paÿs de
+ses droits; et c'est parce que nous sommes un pays de
 légalité, qu'ayant rencontré dans d'autres entreprises
 des résistances non moins formidables, nous les avons
 surmontées.
@@ -2691,7 +2691,7 @@ gouvernement qui ne proposerait pas cette mesure ne
 ferait pas son devoir de gouvernement républicain. »
 
 Messieurs, je dis, moi, que la mesure qu'on vous demande d'adopter ne confère au Gouvernement aucune
-force dont il ne dispose. J'ajoute qu'elle lui a paru inutile, car, dans le projet déposé par le Gouvernément,
+force dont il ne dispose. J'ajoute qu'elle lui a paru inutile, car, dans le projet déposé par le Gouvernement,
 elle ne figurait pas. (Très bien! très bien! au centre)
 Je me trompe: il l'avait exclue.
 
@@ -2955,7 +2955,7 @@ plus d'une fois mêlé — mes collègues les ont plutôt
 
 adoucies et je leur en sais gré.
 
-On m'a reproché d'avoir gardé le silence, que n'euton pas dit s'il avait paru que je rendisse plus difficile la
+On m'a reproché d'avoir gardé le silence, que n'eut-on pas dit s'il avait paru que je rendisse plus difficile la
 tâche de mes successeurs. On me reprocher® d'avoir
 parlé, mais ne m'accablerait-on pas si je refusais de
 répondre à des interpellations si pressantes.
@@ -3100,7 +3100,7 @@ la loi de 1901 (x) à la pensée politique qui la (2) domine.
 (2) la en surcharge. [p. 130] Une autorisation a été jugée nécessaire pour qu'une
 congrégation pût se former légalement.
 Les ordres religieux qui n'avaient qu'une existence
-de fait ont été mis en demeure de régulariser leur situation — Demandes formées. Le Sénat est saisi de quelquesunes.
+de fait ont été mis en demeure de régulariser leur situation — Demandes formées. Le Sénat est saisi de quelques-unes.
 
 Chacune d'elles doit être examinée en elle-même.
 Pour qu'elle soit accueillie il faut que l'œuvre à laquelle
@@ -3484,7 +3484,7 @@ C'est contre cette fin de non recevoir que je me suis
 élevé dans le bureau —
 pour m'y résoudre je n'ai eu qu'à me poser cette
 question: si en 1901 j'avais indiqué cette forme d'exécution sommaire, cette loi si combattue, dont tous les
-articles ont été conquis pied à pied, et au prix, laissezmoi le dire, de quelle persévérance!.… cette loi auraitelle été votée? Personne ne pourrait avec q.q. raison
+articles ont été conquis pied à pied, et au prix, laissez-moi le dire, de quelle persévérance!.… cette loi aurait-elle été votée? Personne ne pourrait avec q.q. raison
 le prétendre.:
 Eh bien, M.M, il ne faut pas ruser avec les lois, il
 faut passez-moi cette expression risquée que la loi soit
@@ -4074,7 +4074,7 @@ les temps les événements les difficultés qui ont rempli
 ce long ministère et si q. uns en ont perdu la
 mémoire, ce n'est pas à moi de m'en souvenir.
 
-On m'a reproché d'avoir gardé le silence? Que n'eûton pas dit, avec plus de justice, si j'avais paru me proposer d'augmenter les [en marge une ligne verticale descendant]
+On m'a reproché d'avoir gardé le silence? Que n'eût-on pas dit, avec plus de justice, si j'avais paru me proposer d'augmenter les [en marge une ligne verticale descendant]
 difficultés naturelles de la tâche léguée à mes successeurs.
 
 [à l'encre sur feuille blanche épinglée à la précédente et aux deux suivantes]
@@ -4452,7 +4452,7 @@ politique et parlementaire du lendemain;
 1.— L'interprétation et l'exécution de la loi de 1901.
 Lettre écrite par M. Waldeck-Rousseau, président du Conseil, au garde des sceaux pour fixer
 l'interprétation de la loi de 1901 sur les associations;
-Lettre écrite à M. Delcassé par M. WaldeckRousseau au retour du premier voyage qu'il-fit
+Lettre écrite à M. Delcassé par M. Waldeck-Rousseau au retour du premier voyage qu'il-fit
 à sa sortie du ministère en août 1902; commentaire;
 
 le testament politique de Waldeck-Rousseau
@@ -4470,7 +4470,7 @@ aux journaux, qui la publièrent; texte de la
 première analyse;
 
 Conversation avec M. Combes.........
-Récit, daté et écrit de la main de M. WaldeckRousseau, de sa conversation avec M. Combes;
+Récit, daté et écrit de la main de M. Waldeck-Rousseau, de sa conversation avec M. Combes;
 opinion très ferme sur la procédure que commandait la loi de 1901; 35, rue de l'Université,
 8 mars; Autre lettre 27 Télégramme à M. Georges Leygues; même
 de Rabier;
@@ -4492,7 +4492,7 @@ Résumé de l'affaire et documents annotés; un
 télégramme circulaire de la Sûreté aux commissaires spéciaux, du 9 mai 1902, jour de la fuite
 des Humbert, à cinq heures du soir; en marge,
 une note de M. Waldeck-Rousseau; un télégramme de service sans intérêt; une note en
-marge d'une réquisition du procureur de la République, du même jour, 9 mai 1902, à la Süreté
+marge d'une réquisition du procureur de la République, du même jour, 9 mai 1902, à la Sûreté
 pour la prier d'assurer la transmission d'un
 télégramme circulaire du juge d'instruction;
 note sur une cote; notes détaillées à l'adresse

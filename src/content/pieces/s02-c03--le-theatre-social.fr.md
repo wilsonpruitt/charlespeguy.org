@@ -430,7 +430,7 @@ véritable personnage, c'est cette foule incroyablement souffrante et incroyable
 Cest donc dès maintenant un progrès social
 tardivement enregistré par le théâtre, — et c'est
 bien la vérification de la loi que je traduisais au
-début, car la classe, ouvrière, comme classe consciente, dénommée, existe au moins depuis un demisiècle; elle existe au moins depuis les journées de
+début, car la classe, ouvrière, comme classe consciente, dénommée, existe au moins depuis un demi-siècle; elle existe au moins depuis les journées de
 juin 1848; à cette époque, elle s'est nettement séparée, nettement distinguée des autres classes et nettement séparée de la démocratie bourgeoise, pour
 
 [p. 72] constituer une classe nouvelle. Il y a donc au moins
@@ -507,7 +507,7 @@ pensées personnelles de Brieux, maïs je dis qu'il a
 fait œuvre révolutionnaire, parce que la Révolution
 elle-même, à son insu, au moment où il mettait le
 scalpel dans la société, lui a poussé le bras pour
-qu'il l'enfonçät.…
+qu'il l'enfonçât.…
 
 J'ai donc le droit de dire que sous cette forme
 variée, multiple, se prépare, en effet, une sorte de

@@ -126,7 +126,7 @@ Pour ce qui est de la France, c'est une tâche qui (22
 revient de droit à M. Félicien Challaye. Le Cahier
 +. 9 les deux Congo. —1. A
 
-dont ïil est l'auteur a servi très utilement la cause,
+dont il est l'auteur a servi très utilement la cause,
 non seulement de l'humanité, mais aussi des véritables principes de la colonisation. Et il a réalisé
 tout ce qu'on pouvait attendre d'un homme très droit,
 très sage, et le plus simplement courageux que je
@@ -241,7 +241,7 @@ Enfin, le projet de M. Clémentel ne touchait pas aux
 
 [p. 14] droits exclusifs des sociétés concessionnaires. Mais il
 n'a pas repoussé formellement la solution proposée par
-M. Caïllaux, celle du cantonnement. M. Challaye expliquera dans le détail en quoi elle consiste. On peut dire
+M. Caillaux, celle du cantonnement. M. Challaye expliquera dans le détail en quoi elle consiste. On peut dire
 en un mot qu'il s'agit d'abandonner en toute propriété
 aux sociétés une partie de leur concession, à condition:
 qu'elles renoncent à leurs droits sur le reste. M. Clémentel a répondu, — et il était dans le vrai, — que cette
@@ -533,7 +533,7 @@ aucune bonne raison pour cacher au public le rapport
 (1) Journal officiel du 20 février 1906, pages 862-863. #3
 
 [p. 26] de la Commission présidée par lui. Alors M. Clémentel
-se résigna à accepter la publication à l'Oficiel du
+se résigna à accepter la publication à l'Officiel du
 
 rapport de la Commission de Lanessan. Il faut espérer
 que son successeur se considérera comme engagé par:
@@ -605,7 +605,7 @@ Ces deux fonctionnaires ont laissé au Congo une réputation
 parfaite, de compétence, de justice, de ferme ne
 5) douceur.
 En ce qui concerne les réformes administratives décidées par M. Clémentel, que penser de l'œuvre accomplie?
-Le Congo sera désormais divisé en trois colonies 5440
+Le Congo sera désormais divisé en trois colonies
 administrativement et financièrement autonomes: le
 Gabon (accru de la région côtière qui en est le prolongement naturel), le Moyen-Congo, l'Oubangui-Chari-
 Tchad. Le Gabon continuera à être placé sous l'autorité d'un lieutenant-gouverneur; le Moyen-Congo sera
@@ -662,7 +662,7 @@ de recruter les travailleurs nécessaires; il faudra avoir
 soin de proportionner l'œuvre à entreprendre aux forces
 du pays.
 
-Aïnsi, de minutieuses études devront précéder l'effort
+Ainsi, de minutieuses études devront précéder l'effort
 pour réaliser, sans précipitation, le programme des
 travaux publics nécessaires au développement économique de la colonie.
 
@@ -796,7 +796,7 @@ concessionnaires, c'est ce qu'un petit fait révèle::
 . l'organe de ces Sociétés, la Dépêche coloniale, dans le
 compte rendu analytique très complet qu'elle a donné
 des séances de la Chambre, a purement et simplement
-omis l'intervention de M. Caïllaux! (1)
+omis l'intervention de M. Caillaux! (1)
 On a signalé, à la Chambre, l'immoralité de ces
 sociétés, dont les bénéfices disparaissent on ne sait où.
 Rouanet a emprunté à l'un des rapports remis au
@@ -825,7 +825,7 @@ côté signalé le fait que les concessions prétendent avoir perdu
 officiel du 22 février, page 920)
 
 [p. 36] voyance inouïes… Elles ont presque rasé ces forêts. »(1)
-M. Caïillaux a clairement exposé à la Chambre comment
+M. Caillaux a clairement exposé à la Chambre comment
 « les produits récoltés par les Compagnies concessionnaires proviennent non de la mise en valeur du sol,
 mais de l'évulsion, de l'arrachage »; comment les précautions prises par l'État « ne sont pas observées »; comment il en résulte « que la colonie est dévastée ». (2)
 Tous les orateurs ont signalé les torts graves dont se
@@ -862,7 +862,7 @@ que « les centres hostiles encore existants se trouvent!
 dans le voisinage immédiat des factoreries », ce qui
 démontre le « rôle néfaste joué par les agents commerciaux dans cette région où l'absence de tout contrôle et
 de toute autorité leur a permis de se livrer aux pires
-M. Caïllaux surtout, découvrant les causes profondes.!
+M. Caillaux surtout, découvrant les causes profondes.!
 du mal, a montré qu' « il y a une connexité indissoluble entre le régime économique adopté dans tout le
 bassin conventionnel du Congo et le traitement des
 indigènes ». Les Compagnies concessionnaires, « pressées de s'enrichir », exigent que leurs agents « aillent
@@ -873,7 +873,7 @@ dividendes tout de suite... On commence par inciter
 l'indigène au travail, puis on veut l'y contraindre. Pour
 y parvenir, on abuse, et des abus aux atrocités que l'on
 vous a décrites, il n'y a qu'un pas. Insensiblement on le
-franchit ». (Applaudissements) Et M. Caïllaux montre,
+franchit ». (Applaudissements) Et M. Caillaux montre,
 en particulier, comment l'organisation actuelle de l'impôt
 profite aux Compagnies concessionnaires: « L'indigène
 fournit, à titre d'impôt, une quantité de caoutchouc qui
@@ -886,7 +886,7 @@ nue Félicien Challaye
 [p. 38] société concessionnaire retient le surplus. Elle encaisse
 les quatre cinquièmes, les cinq sixièmes, quelquefois
 les neuf dixièmes de l'impôt total réellement exigé. ». de.
-É Enfin M. Caïllaux, après Rouanet, a fait une brève
+É Enfin M. Caillaux, après Rouanet, a fait une brève
 allusion aux « graves embarras diplomatiques » et aux
 « fâcheuses surprises » qui peuvent résulter du régime
 des grandes concessions. (2)
@@ -899,8 +899,7 @@ Re: il tenu cette promesse? Ses successeurs se considéreront-ils comme engagés
 du passé justifie pour l'avenir tous les doutes, toutes les
 ci'aintes. — A la séance de la Chambre, M. Clémentel a déclaré (tous les auditeurs s'en souviendront) qu'il ma
 personnellement jamais accordé de concession. La
-phrase est supprimée dans le compte rendu sténogra-:
-- … phique, revu et corrigé. M. Clémentel avait oublié sans es
+phrase est supprimée dans le compte rendu sténographique, revu et corrigé. M. Clémentel avait oublié sans es
 à doute, il a dû se rappeler ensuite que le Journal
 officiel du 27 mars 1905 renferme un décret de concession signé de son nom: la Compagnie N'Goko- A"ÿ à
 Sangha, résultant de la fusion de deux sociétés voi
@@ -1010,7 +1009,7 @@ même sur les terrains réservés aux indigènes.
 C'est en vain que M. Le Hérissé, reprenant les termes
 de la Commission d'enquête, a demandé au Ministre
 d'assurer « en face des sociétés, la concurrence bienfaisante des exploitations libres ». (1) C'est en vain que
-M. Caïllaux surtout a proclamé l'absolue nécessité « de
+M. Caillaux surtout a proclamé l'absolue nécessité « de
 transformer, de faire évoluer le système ». Il a invité le
 Ministre à imiter ce qu'ont fait les Allemands au Cameroun: ayant reconnu les inconvénients des grandes
 concessions, « ils ont effectué une opération analogue à
@@ -1042,7 +1041,7 @@ De … M. Clémentel s'est borné à répondre que la solution
 du cantonnement pourrait bien être la meilleure; mais
 que l'État est lié par les contrats passés avec les Compagnies; il a dit avoir proposé aux Sociétés une revision
 du Cahier des Charges, sans expliquer en quoi consisterait cette revision. IL n'a pas osé s'engager, comme le
-lui demandait en termes si forts M. Caïllaux, à faire!;
+lui demandait en termes si forts M. Caillaux, à faire!;
 — évoluer dans le sens d'une honnête liberté commerciale
 l'injuste régime des grandes concessions.
 D'où viennent ces hésitations, ces scrupules, ces timidités? L'explication est difficile. La seule certitude,
@@ -1306,7 +1305,7 @@ progrès économique (page 152), à instaurer les plus criants
 Cette situation, la Commission ne s'en cache pas, n'a que
 trop duré, elle ne peut se continuer davantage.
 
-[p. 55] Aïnsi les missions catholiques, qui jusqu'ici l'avaient
+[p. 55] Ainsi les missions catholiques, qui jusqu'ici l'avaient
 nié, le reconnaissent: le rapport de la Commission
 d'enquête constate que le régime actuel du Congo
 Léopoldien supprime toute liberté individuelle, étouffe
@@ -1438,7 +1437,7 @@ faits définitivement établis, se fût exposé à des poursuites.
 ,.… Le rapport de la Commission d'enquête a sonné le glas
 de la politique coloniale suivie au Congo; ses plus aveugles
 défenseurs s'en apercevront avant longtemps. C'est en vain
-qu'on essaiera de temporiser, de recourir à des demimesures; la mainmise sur les terres des indigènes, la monopolisation des produits du sol, l'impôt en travail, l''absolutisme sont condamnés à disparaître. Aux maux constatés, il
+qu'on essaiera de temporiser, de recourir à des demi-mesures; la mainmise sur les terres des indigènes, la monopolisation des produits du sol, l'impôt en travail, l''absolutisme sont condamnés à disparaître. Aux maux constatés, il
 faut se hâter de trouver des solutions intégrales.
 .… J'ai la ferme croyance que, non seulement le Congo est;
 utile et nécessaire à la Belgique, mais encore qu'elle n'y
@@ -1447,7 +1446,7 @@ morale, sans formuler un dangereux aveu d'impuissance.
 L'annexion immédiate m'est bientôt apparue comme la
 seule issue honorable à la situation actuelle. Elle s'imposera
 
-[p. 59] demain, dans des conditions difliciles pour la dynastie,
+[p. 59] demain, dans des conditions difficiles pour la dynastie,
 lorsque s'ouvriront les successions aux trônes de Belgique
 et du Congo. Elle peut être réalisée aujourd'hui sans
 danger.
@@ -1460,7 +1459,7 @@ d'enquête, « des passages qui présentent le caractère
 d'une interpolation » et « une plume plus lourde que
 celle du rédacteur opinion qui n'est pas flatteuse
 pour les talents littéraires des amis du roi! Il dénonce,
-comme nous l'avons fait, la suppression des procèsverbaux rédigés au cours des audiences de la Commission d'enquête. « La pitié humaine, dit-il sévèrement, a
+comme nous l'avons fait, la suppression des procès-verbaux rédigés au cours des audiences de la Commission d'enquête. « La pitié humaine, dit-il sévèrement, a
 besoin pour se mettre en mouvement de faits précis et
 concrets. La constatation des crimes les plus atroces,
 faite en termes généraux, n'excite point l'émotion. La
@@ -1773,7 +1772,7 @@ diatement apte au service militaire, la taille dépassant
 15 francs par enfant mâle. Ces enfants, qui devront
 avoir une taille minimum de 1"20, devront être suffisamment
 forts pour supporter les fatigues de la route.
-« La prime sera portée à 130 franes pour les hommes
+« La prime sera portée à 130 francs pour les hommes
 mariés. «
 La prime ne sera due que pour ceux qui auront été
 livrés au chef-lieu du district. »
@@ -1962,7 +1961,7 @@ préférable au régime actuel.
 
 J'espère que, en me répondant, on ne cherchera pas de
 dérivatif en m'accusant, par exemple, de manquer de patriotisme. Le vrai patriotisme exige non pas que les abus soient
-célés, mais dissipés.
+celés, mais dissipés.
 
 Quand nous interpellions jadis, on avait le droit de ne pas
 nous croire et de suspecter nos intentions; mais aujourd'hui
@@ -2025,7 +2024,7 @@ belges. En effet, il emprunta clandestinement environ
 
 remboursé par le trésor belge.
 
-Voilà done 31.500.000 francs prêtés par la Belgique sans
+Voilà donc 31.500.000 francs prêtés par la Belgique sans
 
 intérêt. C'est un cadeau annuel de 1.200.000 francs!
 
@@ -2082,7 +2081,7 @@ de choix: beaucoup n'avaient pas confiance et il a bien fallu
 faire appel à tous les hommes de bonne volonté; mais le
 personnel s'est successivement épuré et s'épurera encore. »
 Nous devons à la mémoire des Belges qui se consacrèrent, dans les débuts, à l'œuvre du Roi, de protester À
-énergiquement: le personnel blanc des débuts fut peutêtre le plus pur, le plus dévoué, le plus enthousiaste, le
+énergiquement: le personnel blanc des débuts fut peut-être le plus pur, le plus dévoué, le plus enthousiaste, le
 plus désintéressé dont jamais colonieait disposé.
 M. Woeste défendit ensuite le régime foncier et le
 régime de l'impôt en travail. Il continua en ces termes
@@ -2292,7 +2291,7 @@ absolue ou extinction complète. C'est dans cette prévision
 que j'envoie mon boy rappeler son père pour lui épargner
 un réveil désagréable, Prévenez encore une toute dernière
 fois les gens d'Inoryo et mettez au plus tôt votre projet à
-exécution de les accompagner dans le bois, ou bien rendezvous au village avec une bonne trique. Au premier chimbèque adressez-vous au propriétaire: « Voilà un panier, tu
+exécution de les accompagner dans le bois, ou bien rendez-vous au village avec une bonne trique. Au premier chimbèque adressez-vous au propriétaire: « Voilà un panier, tu
 vas le remplir de caoutchouc. Allez, file dans le bois et
 tout de suite, et si dans huit jours tu n'es pas revenu
 avec les 5 kilogrammes, je flambe ton chimbèque! » et vous.
@@ -2381,7 +2380,7 @@ pour m'y acheter des esclaves. /Nouvelles exclamations)
 route. »
 Je le demande. Pouvons-nous prêter des ofliciers belges
 au Congo pour acheter des esclaves et lancer des menaces
-tendant à exterminer les nègres jusqu'au dernier? Prèter
+tendant à exterminer les nègres jusqu'au dernier? Prêter
 ainsi des officiers au Congo ce n'est pas développer l'esprit
 militaire dans l'armée belge; c'est au contraire la déshoLS norer! /Très bien! à l'extrême gauche)
 La discussion se termina dans la séance du 2 mars.

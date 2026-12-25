@@ -927,7 +927,7 @@ D'éloigner de vos mains facilement tendues
 Les désirs dévorants, les heures éperdues,
 Hélas! et votre soif d'un instant a suffi
 Pour fixer votre sort du geste qu'elle fit!.
-Comme un vin dont le goût égaie et désalière
+Comme un vin dont le goût égaie et désaltère
 Vous avez partagé, le croyant salutaire
 Et bon pour cette simple et vulgaire action,
 Le vin brûlant d'amour et de perdition!
@@ -936,9 +936,9 @@ SCENE
 
 Dispensateurs de paix au marin qui chavire,
 Bienfaisants aquilons, vous sous qui le navire
-Räle comme un mourant, immenses chiens hurleurs
+Râle comme un mourant, immenses chiens hurleurs
 Dont le grand magicien des froids et des chaleurs
-Déchaïne et fait cesser les clameurs prophétiques,
+Déchaîne et fait cesser les clameurs prophétiques,
 Enveloppez Iseut de vos brises mystiques
 Et caressez, à vents frais de l'immensité,
 De vos souflles calmants son front persécuté!
@@ -1078,7 +1078,7 @@ Que du funeste jour où je vous aperçus!
 O gaîté du départ d'Irlande, quand la croupe
 Des premiers coursiers blancs se courba sous la poupe:
 O vœux impatients dont nous implorions
-Les soufles descendus des froids septentrions:
+Les souffles descendus des froids septentrions:
 Et toi, qui réveillais ma bravoure coquette,
 Ardeur d'aller à Marc raconter ma conquête,
 Qu'êtes-vous devenus? Ce jour-là, dans votre œil,
@@ -1094,7 +1094,6 @@ Souvent un juste sort punit l'indifférent;
 Mais les infortunés dont l'âme saigne et crie
 Quelquefois, de leurs mains, vengent la raillerie!
 Elle descend dans le vaisseau.
-,128
 
 [p. 45] Princesse! Qu'avez-vous compris? Malheur! Malheur!
 Dans le silence, un chant d'alouette monte sur la mer.
@@ -1529,7 +1528,7 @@ Penses-tu qu'entre nous elle se soit dressée?
 Quoi! tu prétends cela? Je jurerais, Frocin,
 Que Tristan ne m'a point fait un lâche larcin
 De mon bonheur, et même alors qu'ils se seraient
-Aïmés ces lèvres-là, mes lèvres, jureraient!
+Aimés ces lèvres-là, mes lèvres, jureraient!
 S'aimer! L'ont-ils donc pu? Hélas! le lent roulis
 Les a bercés longtemps sous la tente aux cent plis,
 Presque seuls au milieu d'une foule asservie,
@@ -1610,7 +1609,7 @@ Et, ne découvrant rien, cependant m'irriter
 Dans l'attente et toujours, encore la tenter!
 Amour noble et candide! Amitié diaphane!
 Le vulgaire envieux vous frôle et vous profane,
-Et bien que son contact ne vous puisse fèler,
+Et bien que son contact ne vous puisse fêler,
 La tristesse plane où son souffle vint souffler.
 Lâche menteur! En lui ni sagesse, ni force.
 La haine niche seule en sa hideuse écorce;
@@ -1974,9 +1973,9 @@ Nous recommencerons le passé; — mais d'abord
 Il faut nous séparer, mon fils; — quitte le bord
 De Cornouailles !
 Quoi? Vous m'exilez! Le pacte:
-Est bien rompu, qui nous enchaïnait, et votre acte
+Est bien rompu, qui nous enchaînait, et votre acte
 Impitoyable, à roi! Terre! Terre où mon pié
-Aïmait à se poser, à qui je m'élais fié;
+Aimait à se poser, à qui je m'étais fié;
 Château qui vis longtemps, sans qu'un chagrin me naisse,
 Dans sa gloire et sa paix s'écouler ma jeunesse,
 
@@ -1992,7 +1991,7 @@ Choses! Pitié !
 MARC
 Mon cœur, un jour rasséréné,
 
-Des fils qui me naïîtront rappellera l'aîné;
+Des fils qui me naîtront rappellera l'aîné;
 Car, je le sens déjà, Tristan, et te l'atteste,
 Je te rappellerai. Va! que ton pas soit leste;
 
@@ -2184,7 +2183,7 @@ la tragédie de Tristan et Iseut
 Viens donc et que la brise errant au ras de l'herbe
 De la chanson dans l'air éparpille la gerbe!
 SCENE
-Personne! Maïîtrisez encore quelque peu
+Personne! Maîtrisez encore quelque peu
 De votre impatience irascible le feu;
 Ils ne vont pas tarder à vous revenir puisque
 Leur amour ne sait pas ce qu'en ces lieux il risque.
@@ -2495,7 +2494,7 @@ Mais sans voir leurs yeux! Leurs yeux flamboyants sont pleins
 De magie, et devant eux mes esprits enclins
 
 À la faiblesse! Allez! Sortez! Mais non! les branches
-Vous cacheraïient bientôt, fuyant, à mes revanches!
+Vous cacheraient bientôt, fuyant, à mes revanches!
 Restez! O forêt vierge, inspire-moi le bien!
 Laisse-moi méditer en toi, sois mon soutien!
 
@@ -2752,7 +2751,7 @@ Je veux vivre, Brangien, vivre, que la mort veuille:
 Ou non, vivre jusqu'à ce qu'il revienne et cueille
 L'âme pleine de lui dans un dernier baiser!
 Qu'on le cherche, Brangien: mon corps s'épuiser!
-viendra, car, s'il tarde, il a craint des embüches
+viendra, car, s'il tarde, il a craint des embûches
 Pour moi, craint que pour moi ne s'allument les bûches;
 Son retard autrement ne saurait s'expliquer;
 Il viendra puisque Iseut n'a plus rien à risquer!

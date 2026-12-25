@@ -217,7 +217,7 @@ républicaine, mais à des corporations de servitude
 romaine qui annihilent l'homme, qui le suppriment pour
 la domination.
 
-Vous citerai-je les paroles de Barthélemy-SaintHilaire disant: « Ce n'est pas la liberté qu'on nous
+Vous citerai-je les paroles de Barthélemy-Saint-Hilaire disant: « Ce n'est pas la liberté qu'on nous
 demande, ce n'est pas la liberté d'enseignement, c'est
 la liberté d'être les maîtres. »
 
@@ -600,7 +600,7 @@ aux prises avec la réalité.
 
 Croyez-vous que je n'aie jamais changé dans ma vie?
 
-Ce serait le plus grand mal que je pusse dire de moimême. (Très bien! à gauche)
+Ce serait le plus grand mal que je pusse dire de moi-même. (Très bien! à gauche)
 
 Et vous cherchez un dogme! L'Église possède son
 dogme; elle sait très bien pourquoi il lui faut le monopole de l'enseignement. M. Lucien Brun vous l'a dit tout;
@@ -658,7 +658,7 @@ qui les continue et leur donne une victoire?
 Vous ne pouvez pas ne pas en parler. Il faudra bien
 avoir une doctrine là-dessus, dire s'ils ont eu tort ou
 raison, si l'Église a bien fait de brûler Jean Huss ou si
-vous l'en blâämez.
+vous l'en blâmez.
 
 Oui, quand vous aurez à parler de cette grande époque
 de la Réforme, comment ferez-vous? Quel concile, —
@@ -1118,7 +1118,7 @@ plus redoutable, celle qui répond bien ou mal à toutes
 les questions, qui a la solution de tous les problèmes.
 Tous ces problèmes que vous n'aurez pas osé aborder,
 on ira en chercher la solution de l'autre côté de la rue.
-11 se trouvera que vous aurez travaillé contre vousmêmes.;
+11 se trouvera que vous aurez travaillé contre vous-mêmes.;
 
 Oh! je sais bien, il y a des initiatives de liberté qui
 pourraient proposer aux enfants, aux lieu et place des
@@ -1418,7 +1418,7 @@ de la liberté et un nouveau soldat de la République, et
 j'aurai fait la paix là où vous organisez la guerre.
 
 Si vous voulez savoir ce que peut produire ce régime,
-regardez l'étonnante floraison des écoles aux ÉtatsUnis d'Amérique.
+regardez l'étonnante floraison des écoles aux États-Unis d'Amérique.
 
 Ah! oui, je le sais, vous ferez un peuple d'automates
 avec des gestes machinés de démocratie. Mais pendant
@@ -1871,7 +1871,7 @@ servir.
 Messieurs, j'ai fini. Je vous demande pardon d'avoir
 occupé cette tribune si longtemps. (Non! non! — Parlez!)
 
-Vous me rendrez cette justice, qu'en m'élevant audessus des considérations de groupes et d'amitiés, j'ai
+Vous me rendrez cette justice, qu'en m'élevant au-dessus des considérations de groupes et d'amitiés, j'ai
 uniquement cherché à servir, dans la mesure de mes
 forces, l'idée républicaine. Cette idée, je la résume
 d'un mot.
@@ -2613,7 +2613,7 @@ opinion, il a vraiment commis l'erreur la moins pardon
 nable. En cette délicate matière, je m'en tiens, jusqu'à
 nouvel ordre, à la doctrine de Gambetta: n'en parler
 jamais, y penser toujours. Mais, s'il faut en parler, —
-et cela, en effet, arrive quelquefois, — encore devonsnous être attentifs à ne le faire, sous les yeux du conquérant étranger, que pour montrer l'unité du sentiment
+et cela, en effet, arrive quelquefois, — encore devons-nous être attentifs à ne le faire, sous les yeux du conquérant étranger, que pour montrer l'unité du sentiment
 national sans lequel il n'est point de peuple digne de ce
 nom. Cette considération, à mon avis, doit dominer
 toutes les autres, car, pour opérer la rénovation sociale
@@ -2745,7 +2745,7 @@ j'ose le dire, qui avons à redouter la comparaison avec
 les plus bruyants des exploiteurs du chauvinisme.
 
 Ceci dit, je regrette que, faute de vous reporter à
-l'Oficiel, vous ayez, — involontairement, j'en suis sûr, —
+l'Officiel, vous ayez, — involontairement, j'en suis sûr, —
 faussé ma pensée et mutilé ma déclaration. Vous dites
 que, d'après moi, il faut passer l'éponge sur la question
 d'Alsace et de Lorraine et se résigner d'avance à la
@@ -2766,7 +2766,7 @@ cet attentat, la conscience proteste, et elle le fait
 d'autant plus efficacement qu'elle répudie toute idée de
 recours aux mêmes moyens et que ce n'est pas au Dieu
 des batailles qu'elle demande, avec la restauration
-pure et simple du droit de l'Alsace-Lorraine sur [p. 89] ellemême, la solution d'un douloureux conflit. — Quant à
+pure et simple du droit de l'Alsace-Lorraine sur elle-même, [p. 89] la solution d'un douloureux conflit. — Quant à
 la revanche, ce n'est pas seulement l'idée impie et
 sacrilège que seule une guerre peut réparer ce qu'une
 guerre a fait (et cela seul suflirait à nous enfermer
@@ -2783,7 +2783,7 @@ cela est si vrai que nul parmi ceux qui invoquent la
 revanche n'a jamais songé, je ne dis pas à en provoquer,
 mais même à en saisir les occasions; chaque fois que la
 guerre a surgi à l'horizon, tout le monde a tout fait
-pour en exorciser le spectre. L'alliance russe ellemême, nul ne l'ignore, a été contractée en réalité, non
+pour en exorciser le spectre. L'alliance russe elle-même, nul ne l'ignore, a été contractée en réalité, non
 pour préparer la revanche, mais pour consolider le
 statu quo et garantir l'uti possidetis.
 Donc, en fait, nul ne veut, nul n'a jamais voulu de la
@@ -2822,7 +2822,7 @@ lequel une grande guerre heureuse ne se conçoit même
 pas, et je me rangerais docilement derrière M. Paul
 Déroulède, seul champion logique de la vraie doctrine.
 Il n'est qu'une politique qui me semble inintelligible
-c'est celle de ceux qui, tout en répétant, — en bélant,
+c'est celle de ceux qui, tout en répétant, — en bêlant,
 puisque le mot est de vous, — les formules de tolstoïsme
 
 [p. 91] pacifiste et christicole, professent la nécessité, — non
@@ -3492,7 +3492,7 @@ l'Europe en misérable posture.
 
 La réforme administrative qui, à l'organisation despotique de l'an VIII, devait d'abord substituer l'organisation de liberté républicaine.
 
-La réforme religieuse que Jaurès, avec MM. WaldeckRousseau et Millerand, entreprend d'accomplir par les
+La réforme religieuse que Jaurès, avec MM. Waldeck-Rousseau et Millerand, entreprend d'accomplir par les
 moyens où échoua la monarchie, tandis qu'on écarte
 la seule solution de justice et de liberté qui donna sept
 
@@ -3620,7 +3620,7 @@ de force ou de faiblesse de la France, selon Jaurès? de
 [p. 119] séquent de la Petite République. Je veux parler de la
 « revanche ».
 Surtout rien ne pourra abolir, rien ne pourra rayer de
-l'ordre du jour de la France cette question vitale: Voulonsnous être un peuple de guerre ou un peuple de paix? Et la
+l'ordre du jour de la France cette question vitale: Voulons-nous être un peuple de guerre ou un peuple de paix? Et la
 grandeur de notre pays exige-t-elle qu'il retrouve, même
 par la force, les frontières perdues en 1870? Ou exige-t-elle:
 au contraire qu'il répudie définitivement toute pensée
@@ -3897,7 +3897,7 @@ raison d'État. Le ministère et la loi d'amnistie: « Je n'ai
 rien contre MM. Waldeck-Rousseau et Millerand que
 d'avoir trahi leur parole ».
 Le Jésuite de l'État-Major. — Le rôle du Père Du Lac dans
-l'Affaire Dreyfus. La collusion Du Lac-Boisdeffre. Entrevue Du Lac-Reinach. La collusion Du Lac-WaldeckRousseau.
+l'Affaire Dreyfus. La collusion Du Lac-Boisdeffre. Entrevue Du Lac-Reinach. La collusion Du Lac-Waldeck-Rousseau.
 en dehors des collections, 140 exemplaires, dont les
 cent premiers o franc 50, les vingt suivants o franc 80,:
 les vingt derniers un franc.
@@ -3948,7 +3948,7 @@ en vue des élections législatives du printemps 1902. Le
 président Loubet, partisan de la république des moines.
 Tendance du ministère à fuir au lieu de combattre, tactique renouvelée de l'amnistie de l'affaire Dreyfus.
 
-Boisdeffre et la défense républicaine (le Jésuite de l'EtatMajor).
+Boisdeffre et la défense républicaine (le Jésuite de l'Etat-Major).
 
 Nos missionnaires: les Jésuites de Shanghaï exploitent des
 « maisons de tolérance ».
@@ -4545,7 +4545,7 @@ doute, est, dès à présent, de tout faire pour hâter ce
 progrès. Mais il est bien clair, n'est-ce pas, qu'on
 n'aboutira, en cas de succès, qu'à un simple déplacement de la force, non à la suppression de la violence
 armée. Encore ne serons-nous pas sûrs d'éviter ainsi la
-guerre, comme l'a démontré l'expérience des ÉtatsUnis d'Amérique par l'effroyable déchirement de la
+guerre, comme l'a démontré l'expérience des États-Unis d'Amérique par l'effroyable déchirement de la
 Sécession. Je n'insiste pas. Quelle distance de nos
 magnifiques espoirs à la plus modeste réalisation de
 pacifique justice !
@@ -4598,7 +4598,7 @@ Non je n'ai rien oublié. Seulement, mes articles ne sauraient être une distrib
 d'une phrase sommaire au cours d'un bref développement.
 Je sais tout ce qu'a fait Bernard-Lazare et je lui rends hommage. Il a parlé le premier, mais Zola a mis le monde en
 mouvement par un acte admirable qui est le vrai point de
-départ de l'affaire. Le colonel Picquart, Leblois, ScheurerKestner, ont bien eu aussi leur mot à dire dans cette histoire. Ni eux, ni aucun des leurs n'auraient eu l'idée de
+départ de l'affaire. Le colonel Picquart, Leblois, Scheurer-Kestner, ont bien eu aussi leur mot à dire dans cette histoire. Ni eux, ni aucun des leurs n'auraient eu l'idée de
 réclamer.
 
 Un de nos abonnés relève la phrase du même article où
@@ -4682,7 +4682,7 @@ batailles, et que la grosse caisse, en particulier, fait
 
 plus que l'artillerie pour effondrer les carrés; nous
 savons cela; c'est la croyance commune, universelle,
-et, pour prononcer le mot sacré, c'est la foi démocratique; on l'enseigne des heures innombrables dans les [p. 156] écoles innombrables; cela réussit auprès des élèves, auprès des foules, auprès des troupes, auprès des électeurs ; partout on enseigne à tout venant que le pas de charge, que les tambours et clairons battant et sonnant la charge faisaient la conquête, et le gain des batailles ; mais entre nous enfin, hors de la politique, hors des manifestations scolaires, hors des élections, n'allonsnous pas savoir que toute victoire et que toute bataille, que tout travail réside aux volontés constantes et fidèles des hommes, aux pertinacités des peuples et des races, aux intensités cérébrales, aux longévités volontaires intelligentes ; n'allons - nous pas savoir distinguer de l'éloquence et de ses foudres, de la repré- . sentation, de la manifestation, de la musique et du retentissement, des cymbales et des rangées de tambours la haute et froide maîtrise, l'intelligente et rare volonté, le génie même, car c'est lui; sommes-nous tombés si bas dans la défiguration politique parlementaire que nous ne sachions plus distinguer des Mirabeau et des Danton, des Jaurès et des paroliers, l'ardente et froide volonté géniale d'un Richelieu, d'un Robespierre, et d'un Saint-Just.
+et, pour prononcer le mot sacré, c'est la foi démocratique; on l'enseigne des heures innombrables dans les [p. 156] écoles innombrables; cela réussit auprès des élèves, auprès des foules, auprès des troupes, auprès des électeurs ; partout on enseigne à tout venant que le pas de charge, que les tambours et clairons battant et sonnant la charge faisaient la conquête, et le gain des batailles ; mais entre nous enfin, hors de la politique, hors des manifestations scolaires, hors des élections, n'allons-nous pas savoir que toute victoire et que toute bataille, que tout travail réside aux volontés constantes et fidèles des hommes, aux pertinacités des peuples et des races, aux intensités cérébrales, aux longévités volontaires intelligentes ; n'allons - nous pas savoir distinguer de l'éloquence et de ses foudres, de la repré- . sentation, de la manifestation, de la musique et du retentissement, des cymbales et des rangées de tambours la haute et froide maîtrise, l'intelligente et rare volonté, le génie même, car c'est lui; sommes-nous tombés si bas dans la défiguration politique parlementaire que nous ne sachions plus distinguer des Mirabeau et des Danton, des Jaurès et des paroliers, l'ardente et froide volonté géniale d'un Richelieu, d'un Robespierre, et d'un Saint-Just.
 
 Non pas que j'en aie à M. Clemenceau; lui-même entraîné dans l'afî'aire et depuis lors y marchant librement de son pas, lui-même emporté dans le prodigieux tourbillonnement, dans l'ardente action de cette affaire unique, il a pu sincèrement oublier comme elle avait commencé; remontant les souvenirs de sa mémoire, il a pu s'arrêter lui-même ébloui au foudroyant J'accuse de Zola; c'est à ce coup de foudre que s'arrête généralement aujourd'hui la foule des dreyfusistes, — puisque il y a, hélas, une foule des [p. 157] dreyfusistes; — mais un honime comme Clemenceau, que son goût de la réalité doit pousser justement à rechercher les causes antérieures dans les événements de l'histoire et dans les actes, parce que dans l'immense majorité des faits et des résultats elles sont les \Taies causes, un homme comme Clemenceau dont le talent oratoire est violemment ennemi de la redondance, n'aime que les foudres sèches, un homme comme Clemenceau se devait à lui-même de retrouver au delà de ce J'accuse éblouissant Faction unique, déterminante, fondamentale, originaire de Bernard-Lazare.
 

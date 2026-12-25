@@ -131,7 +131,7 @@ nous offre du plaisir, ne le refusons pas. Votre association est de cet avis. El
 avec des pensées utiles, des pensées agréables, qui
 sont utiles aussi. Elle vous fera connaître les grands
 poètes: Racine, Corneille, Molière, Victor Hugo,
-Shakespeare. Aïnsi nourris, vos esprits croîtront
+Shakespeare. Ainsi nourris, vos esprits croîtront
 en force et en beauté.
 Et il est temps, citoyens, qu'on sente votre force,
 et que votre volonté, plus claire et plus belle, s'impose pour établir un peu de raison et d'équité dans
@@ -258,7 +258,7 @@ nard précieux et qui se répand en bienfaits, c'est
 Michel-Ange peignant la chapelle Sixtine ou les
 députés à l'Assemblée nationale dans la nuit du
 Août, c'est le don répandu dans sa plénitude heureuse, l'argent coulant pêle-mêle avec l'amour et la
-pensée. Nous n'avons rien en propre que nousmêmes. On ne donne vraiment que quand on donne
+pensée. Nous n'avons rien en propre que nous-mêmes. On ne donne vraiment que quand on donne
 son travail, son âme, son génie. Et cette offrande
 magnifique de tout soi à tous les hommes enrichit
 le donateur autant que la communauté.
@@ -324,7 +324,7 @@ tristesse: — Ne me demande pas de prophétiser, mon enfant. Ce n'est pas sans 
 considéré le pouvoir de percer l'avenir comme
 le don le plus funeste que puisse recevoir un
 homme. S'il nous était possible de voir ce qui
-viendra, nous n'aurions plus qu'à mourir, et peutêtre tomberions-nous foudroyés de douleur ou d'épouvante. L'avenir, il y faut travailler comme les
+viendra, nous n'aurions plus qu'à mourir, et peut-être tomberions-nous foudroyés de douleur ou d'épouvante. L'avenir, il y faut travailler comme les
 tisseurs de haute lice travaillent à leurs tapisseries,
 sans le voir.
 
@@ -384,7 +384,7 @@ inévitables, à ces maux à la fois vulgaires et augustes
 qui résultent de la condition humaine ne s'ajouteront plus les maux artificiels qui résultent de notre
 condition sociale. Les hommes ne seront plus déformés par un travail inique dont ils meurent plutôt
 qu'ils ne vivent. L'esclave sortira de l'ergastule et
-l'usine ne dévorera plus les corps par millions. » Cette délivrance, je l'attends de la machine ellemême. La machine qui a broyé tant d'hommes
+l'usine ne dévorera plus les corps par millions. » Cette délivrance, je l'attends de la machine elle-même. La machine qui a broyé tant d'hommes
 viendra en aide doucement, généreusement à la
 tendre chair humaine. La machine, d'abord cruelle
 et dure, deviendra bonne, favorable, amie. Comment changera-t-elle d'âme? Écoute. L'étincelle qui
@@ -486,7 +486,7 @@ au contraire l'abstraction que je subordonne à la
 réalité, l'État que je supprime en l'identifiant
 à toute l'activité sociale. » Si même cette république ne devait jamais
 exister, je me féliciterais d'en avoir eu l'idée. Il est
-permis de bâtir en Utopie. Et Auguste Comte luimême, qui se flattait de ne construire que sur les
+permis de bâtir en Utopie. Et Auguste Comte lui-même, qui se flattait de ne construire que sur les
 données de la science positive, a placé Campanella
 dans le calendrier des grands hommes. » Les rêves des philosophes ont de tout temps
 suscité des hommes d'action qui se sont mis
@@ -668,7 +668,7 @@ Puisque nous pouvons et devons faire des personnalités,
 dans l'ordre de la connaissance, voulez-vous que nous
 reconnaissions l'action personnelle de Jaurès dans les
 récents événements. J'avais préparé pour une revue
-allemande une histoire et un portrait de Jaurès. Voulezvous que je vous en donne connaissance?
+allemande une histoire et un portrait de Jaurès. Voulez-vous que je vous en donne connaissance?
 
 Je tirai la copie de ma serviette et le docteur lut
 patiemment l'étude un peu longue et lourde que je lui
@@ -854,7 +854,7 @@ Mais ce qui donnait à tout cela une valeur incomparable,
 c'était le sentiment intérieur que nous avons dit. Autant
 il avait de joie exubérante et saine, autant la joie florissante s'échappait de son corps, de ses mains et de
 ses yeux quand il parlait pour convertir, autant ceux
-qui le connaissaient bien devinaient en lui un arrièreplan de sincère tristesse quand il parlait pour combattre. Jamais il ne s'est profondément réjoui de ces
+qui le connaissaient bien devinaient en lui un arrière-plan de sincère tristesse quand il parlait pour combattre. Jamais il ne s'est profondément réjoui de ces
 ignominies bourgeoises qui paraissent illustrer la doctrine socialiste et qui paraissent avancer l'heure de la
 révolution sociale. Sans doute le sursaut d'indignation
 que donne à tout homme juste le spectacle d'une scandaleuse injustice bourgeoise pouvait lui sembler un
@@ -923,7 +923,7 @@ continuait jusqu'au parfait achèvement. Une fois,
 quelques-uns eurent la malencontreuse idée lui faire
 du bruit. Pour donner l'impression du socialisme qui
 monte et fond la bourgeoisie capitaliste, Jaurès avait
-redemandé à l'antiquité grecque la comparaison homérique de la mer qui monte et fond la neige; quelquesuns trouvèrent la comparaison déplacée, la croyant
+redemandé à l'antiquité grecque la comparaison homérique de la mer qui monte et fond la neige; quelques-uns trouvèrent la comparaison déplacée, la croyant
 solennelle, n'interrompirent pas, mais firent du bruit.
 Jaurès brusquement s'arrêta —
 (Et c'est nous! » s'écria-t-il,« c'est nous qui sommes
@@ -1178,7 +1178,7 @@ esprit, c'est lui qui la rapetissait au contraire au cercle
 étroit de sa vision, au cercle plus étroit de sa pensée.
 Et après tout, puisqu'il ne pouvait agir sur le monde,
 puisqu'il ne pouvait conduire au gré de sa moisson les
-forces naturelles, pourquoi se fûüt-il perdu en stériles
+forces naturelles, pourquoi se fût-il perdu en stériles
 soucis? » Mais voici que sur son champ de blé passent non
 plus des forces naturelles, mais des forces économiques,
 des forces sociales, des forces humaines. Il laboure, il
@@ -1303,7 +1303,7 @@ pour devenir ces citoyens.
 Non seulement les hommes, les individus, mais les
 peuples. C'est pour cela que Jaurès était intervenu si
 passionnément dans la discussion des interpellations
-relatives aux affaires d'Orient, et c'est pour cela que luimême il avait interpellé. Déjà quelques-uns des socialistes européens prêchaient l'abstention, cette abstention
+relatives aux affaires d'Orient, et c'est pour cela que lui-même il avait interpellé. Déjà quelques-uns des socialistes européens prêchaient l'abstention, cette abstention
 
 dont on a fait depuis la forme la plus pure d'une action
 qui se dit purement socialiste. N'allait-on pas faire le
@@ -1345,7 +1345,7 @@ lequel l'Europe avait échangé plus d'une fois, gravement,
 socialisme européen prit dès à présent la succession de
 la bourgeoisie indigne: «.. Il y a quelque chose de plus
 grave et de plus significatif, c'est que ce soit justement
-à propos de cet Orient où le christianisme il y a dixhuit siècles avait surgi en annonçant une sorte d'universelle douceur et d'universelle paix, que ce soit précisément à propos de cet Orient et des questions qui s'agitent
+à propos de cet Orient où le christianisme il y a dix-huit siècles avait surgi en annonçant une sorte d'universelle douceur et d'universelle paix, que ce soit précisément à propos de cet Orient et des questions qui s'agitent
 là-bas, de Trébizonde à Jérusalem, qu'éclate la faillite
 morale de la vieille Europe chrétienne et capitaliste! Et
 alors, puisque les gouvernements, puisque les nations
@@ -1666,7 +1666,7 @@ les conseils de guerre, la haute armée, la magistrature
 
 [p. 66] civile, les ministères modérés, les ministères radicaux,
 
-la presse, l'opinion, le suffrage universel et Bourrat luimême. » Mais, malgré tous ces appuis, le monstrueux système de trahison et de mensonge croulera bien un jour
+la presse, l'opinion, le suffrage universel et Bourrat lui-même. » Mais, malgré tous ces appuis, le monstrueux système de trahison et de mensonge croulera bien un jour
 et la France réveillée demandera sans doute des comptes
 aux adorateurs d'Esterhazy qui veulent aujourd'hui
 exterminer à son profit tous les hommes libres. » En attendant, acte est donné à Bourrat de sa requête
@@ -1952,7 +1952,7 @@ qu'ils ne sont pas des croyants. Ce qui condamne la
 combinaison par laquelle une partie de la bourgeoisie
 effrayée voudrait ramener le pays à l'antique foi, c'est-à-dire à l'antique docilité, c'est que cette foi elle-même fait
 défaut à ceux qui la voudraient rétablir chez les autres.
-Ils sentent très bien qu'ils ne peuvent rendre ni à euxmêmes ni aux classes dirigeantes la sincérité de la
+Ils sentent très bien qu'ils ne peuvent rendre ni à eux-mêmes ni aux classes dirigeantes la sincérité de la
 croyance; ils se bornent à dire: « Nous avons trop parlé, » taisons-nous. Si nous ne pouvons plus croire, pour les » foules au moins faisons semblant. »
 
 PRÉPARATION DU CONGRÈS » » [p. 77] Il est trop tard, et on ne trompera plus personne. Si
@@ -2244,7 +2244,7 @@ au matérialisme étroitement global et incompréhensif et
 inintelligent. Le matérialisme est préférable comme
 antithèse à un idéalisme efflanqué. La synthèse des
 deux est dans le réel antérieure aux deux thèses.
-Quand nous voulons en faire des synthèses [p. 87] nousmêmes, elles sont en général beaucoup moins réussies
+Quand nous voulons en faire des synthèses nous-mêmes, [p. 87] elles sont en général beaucoup moins réussies
 que la synthèse réelle initiale préalable, parce qu'il y a
 quelqu'un qui a beaucoup plus d'esprit que M. Tout le
 Monde, qui lui-même a beaucoup plus d'esprit que
@@ -2316,7 +2316,7 @@ bientôt plus question que de la discipline rationnelle.
 est qu'il est très vieux: les quatre mois qu'il a me paraissent un grand espace de temps. Il est devenu passé,
 périmé, faux. Vous avez écrit que l'affaire Dreyfus avait
 modifié si profondément l'aspect et la situation des
-partis et des hommes. C'était une imagination. Voyezvous comme les partis et les hommes se revêtent hâtivement de leurs anciens aspects?
+partis et des hommes. C'était une imagination. Voyez-vous comme les partis et les hommes se revêtent hâtivement de leurs anciens aspects?
 
 — Nous en causerons, docteur, quand je vous aurai
 apporté les documents et les renseignements que j'aurai recueillis sur la décomposition du dreyfusisme en
@@ -2658,7 +2658,7 @@ et contre l'humanité, Guesde et Vaillant auront, par l'effet déplorable d'une 
 responsabilité dans ce désastre.
 
 D'avance, nous protestons. Nous affirmons que la classe
-ouvrière n'est pas retirée sous sa tente; nous aflirmons
+ouvrière n'est pas retirée sous sa tente; nous affirmons
 qu'elle est émue à la fois dans son humanité et dans son
 instinct révolutionnaire par le grand drame où se jouent
 l'honneur de notre pays et la liberté républicaine. Guesde
@@ -3089,7 +3089,7 @@ Vous-même, l'an dernier, avez invoqué la nécessité d'une
 coalition pareille, pour déterminer les républicains à vous
 donner leurs voix. Et les républicains ont répondu à votre
 appel. Ils ont fait triompher votre candidature, parce qu'ils
-considéraient qu'un socialiste, mieux que tout autre, déjouerait à la Chambre les tentatives criminelles d'un ÉtatMajor clérical et césarien prêt à tout.
+considéraient qu'un socialiste, mieux que tout autre, déjouerait à la Chambre les tentatives criminelles d'un État-Major clérical et césarien prêt à tout.
 
 Et aujourd'hui, vous condamnez Jaurès qui ne fut pas
 seulement l'ouvrier du Droit et de la Justice, mais encore la
@@ -3552,7 +3552,7 @@ bien! à gauche)
 
 CADENAT.— Eh bien, monsieur Mesureur, il y a un autre
 
-de nos collègues qui fut aussi ministre du commerce et savezvous ce qu'il me disait hier? « Moi-même j'ai voulu faire appliquer la loi; j'ai même fait dresser des procès-verbaux
+de nos collègues qui fut aussi ministre du commerce et savez-vous ce qu'il me disait hier? « Moi-même j'ai voulu faire appliquer la loi; j'ai même fait dresser des procès-verbaux
 contre les industriels qui ne s'y conformaient pas, mais —
 ajouta-t-il — savez-vous ce qui est arrivé? C'est que les préfets se sont arrangés pour faire acquitter les industriels
 par les tribunaux. » /Exclamations et rires sur divers bancs)
@@ -4007,7 +4007,7 @@ par les gouvernements des États, aussi bien que par le gouvernement des États-
 à tous les points de vue, soit à celui du travail national, soit
 à celui de l'ouvrier, de cet établissement de la journée de!
 huit heures. D'ailleurs, les États-Unis n'ont pas été les premiers à l'établir chez eux. La colonie de Victoria en Australie l'a établie et a démontré, par les faits, l'excellence de
-cette réforme. Elle l'a fait même dans des conditions peutêtre difficiles. La colonie de Victoria avait été, en effet, un
+cette réforme. Elle l'a fait même dans des conditions peut-être difficiles. La colonie de Victoria avait été, en effet, un
 lieu de déportation pénale. Eh bien, la journée de huit
 heures fut l'un des éléments de la régénération de cette
 colonie. Il n'y a pas actuellement un pays où la classe ouvrière, à tous les égards, soit dans un état aussi prospère
@@ -4299,7 +4299,7 @@ Nous vendons l'exemplaire au prix marqué: nous
 vendons pour la propagande
 
 Administration et rédaction le lundi et le jeudi, de
-heures à 7 heures. — Envoyer toute la correspondance à M. Charles Péguy. 19, rue des Fossés-SaintJacques.
+heures à 7 heures. — Envoyer toute la correspondance à M. Charles Péguy. 19, rue des Fossés-Saint-Jacques.
 
 Nous publions vraiment notre état de situation: nous
 avons tiré ce troisième cahier à Soo exemplaires

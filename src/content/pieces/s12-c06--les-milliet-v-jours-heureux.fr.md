@@ -300,7 +300,7 @@ qui chante admirablement, mais en faisant beaucoup trop:
 
 de grimaces; et j'ai vu son bras de bois qui, à dire vrai,
 
-m'a causé autant d'admiration que sa voix. C'est un chefd'œuvre que ce bras; il remue jusqu'aux doigts, il prend,
+m'a causé autant d'admiration que sa voix. C'est un chef-d'œuvre que ce bras; il remue jusqu'aux doigts, il prend,
 
 il tient avec cette main; je crois que si je n'avais rien
 
@@ -423,7 +423,7 @@ par un jour de beau temps, accusez-en la jeunesse et son
 besoin d'activité, soyez indulgents; les Sciences et les
 Lettres semblent s'unir pour vous y inviter. L'histoire ne
 dit-elle pas que, pour commander aux peuples, l'affection
-est plus forte que la violence. Les Sciences exactes ellesmêmes, malgré leurs lois inflexibles, savent bien que, dans
+est plus forte que la violence. Les Sciences exactes elles-mêmes, malgré leurs lois inflexibles, savent bien que, dans
 certains systèmes, il est avec les faits des accommodements,
 et pour certaines hypothèses hardies, un peu de bonne
 volonté n'est pas toujours inutile. La philosophie s'élève
@@ -531,7 +531,7 @@ C'est la première fois que nous nous trouverons séparées.
 le premier jour de l'an, aussi je ne le vois pas venir sans
 un certain serrement de cœur. Ah, si je pouvais avoir mes
 cinq enfants autour de moi, ce serait un bien beau jour!
-C'est égal, je suis moins triste que tu ne le penses peutêtre, chère enfant; je te sais, je te sens heureuse et aimée,
+C'est égal, je suis moins triste que tu ne le penses peut-être, chère enfant; je te sais, je te sens heureuse et aimée,
 cela ne doit-il pas me suflire, ou du moins compenser un
 peu ma privation? Puis enfin nous avons l'avenir devant
 nous, et j'espère un jour réunir autour de nous tous nos
@@ -961,7 +961,7 @@ brave garçon, nous allons donc le voir!
 Les journaux disent qu'au Mexique la fièvre jaune a complètement cessé. Le général Saragozza est mort. L'armée
 mexicaine ne compte que quinze mille hommes et les
 Français attendent l'arrivée d'un second corps, pour commencer les hostilités. Ce second corps est commandé par le
-général Bazaïne. Sais-tu si mon oncle en fait partie? te
+général Bazaine. Sais-tu si mon oncle en fait partie? te
 
 Ma chère fille,
 
@@ -1100,7 +1100,7 @@ selon ses œuvres. » « La pire des utopies est celle qui
 veut faire rebrousser chemin à l'humanité. Les fleuves ne
 se trompent pas, et ils submergent les fous qui veulent les
 arrêter.
-Alix à sa mére
+Alix à sa mère
 M. et madame Payen sont revenus de Londres et l'on va
 commencer l'inventaire annuel, ce qui n'est pas très «
 
@@ -1176,7 +1176,7 @@ Fol Amour, drame lyrique en trois actes, tiré de Henri Heine, 1862,
 manuscrit.
 Sigismond ou la Vie est un songe, opéra en trois actes, tiré de
 Calderon, manuscrit.
-La Tempéte, opéra en trois actes et un prologue.
+La Tempête, opéra en trois actes et un prologue.
 Almanzor et Zuleima, en trois actes, d'après Henri Heine.:
 Le Geôlier de soi-même, comédie en quatre actes en vers, d'après
 Calderon, 1869, manuscrit.
@@ -2038,7 +2038,7 @@ Aujourd'hui son corps usé mérite assez bien le nom de
 « guenille ». Il porte lunettes, il a loreille dure et la
 mâchoire dégarnie. Il marche le dos voûté, et l'appui d'une
 canne est devenu nécessaire à ses pas chancelants. En vain
-il essaie de se redresser; il ne fait plus illusion qu'à [p. 76] luimême. Persuadé que « le cœur n'a pas de rides », et
+il essaie de se redresser; il ne fait plus illusion qu'à lui-même. [p. 76] Persuadé que « le cœur n'a pas de rides », et
 croyant toujours avoir vingt ans, il ne saurait entrevoir
 une jolie femme, sans en tomber sur le champ éperdument
 amoureux: Fleurs, quatrains, madrigaux et acrostiches
@@ -2286,7 +2286,7 @@ humains de grandeur, de puissance, de justice, etc.…,
 À que reste-t-il?
 Cependant, par une bizarre contradiction, j'avais
 
-160 [p. 84] parfois des crises de mysticisme; je restais attaché de
+[p. 84] parfois des crises de mysticisme; je restais attaché de
 cœur aux croyances spiritualistes. La poésie pleine de
 charme, l'éloquence, la chaleur persuasive de Fénelon
 me séduisaient, bien que je reconnusse la faiblesse de
@@ -2464,7 +2464,7 @@ la basse jalousie, injuste, souillée de haine, et d'autre part,
 le sentiment très légitime que nous éprouvons en présence
 de ce qui est beau et bien. Cette envie-là, toute mêlée d'admiration enthousiaste, de respect et de sympathie, est une
 envie joyeuse qui rend meilleur. Tout au plus laisse-t-elle
-au fond du cœur un vague regret de ne pas posséder soimême des qualités si précieuses.
+au fond du cœur un vague regret de ne pas posséder soi-même des qualités si précieuses.
 
 — Quand on est toujours mécontent des autres, c'est
 qu'on n'a pas sujet d'être bien content de soi-même.
@@ -2754,7 +2754,7 @@ Viens sous la forêt profonde,
 Je veux au sein de mon onde,
 Palpitant te recevoir.
 Chut! chut! vers nous il s''avance,
-Flots babillards, taisous-nous!
+Flots babillards, taisons-nous!
 Glissons, glissons en silence
 Sur la mousse et les cailloux,
 Lykos, en écoutant de loin les flots rapides
@@ -2847,7 +2847,7 @@ Un arbre sur son front répandait son ombrage
 Et le cristal des flots reflétait sa beauté.
 Dans l'onde il regardait l'image renversée
 
-D'un chêne centenaire où nichaïient les oiseaux:
+D'un chêne centenaire où nichaient les oiseaux:
 
 Il admirait la branche à la branche enlacée
 
@@ -2987,7 +2987,7 @@ Avouons-le pourtant, sans lui, ce beau pays nous serait
 peut-être inconnu. Sachons-lui gré de nous avoir frayé les
 routes. Mais que l'artiste ne s'abaisse pas aux méthodes
 
-rigoureusement scientifiques! La fraîcheur de ses impressions est plus précieuse que le plus exact des procèsverbaux. Il étudiera, mais librement, à ses heures. La
+rigoureusement scientifiques! La fraîcheur de ses impressions est plus précieuse que le plus exact des procès-verbaux. Il étudiera, mais librement, à ses heures. La
 science ne lui sera qu'un marchepied pour s'élever jusqu'à
 la beauté. L'artiste qui fait parade de sa science ressemble
 à ces gentlemen qui se font les cochers de leur groom. Les
@@ -3285,7 +3285,7 @@ nous ne voyons parmi les jeunes filles spartiates aucune
 trace de désordres qui, s'ils eussent été fréquents,
 n'auraient pas échappé à la malveillance des observateurs. »
 A Athènes, après la victoire de Salamine, une fête
-imposante célébra cet événement, le plus grand peutêtre de l'histoire du monde, car il marque le triomphe
+imposante célébra cet événement, le plus grand peut-être de l'histoire du monde, car il marque le triomphe
 de la liberté sur le despotisme.
 Le jeune Sophocle (2) avait été choisi pour diriger le
 chœur des éphèbes. Défilé inoubliable! On le vit s'avancer
@@ -3372,7 +3372,7 @@ Dxrpuse et une belle chevelure noire, entre un ruban bleu
 [p. 118] pâle et des cheveux blonds ne sont pas choses indifférentes.
 Ces rapprochements, en exaltant l'éclat des tons, les nuancent d'un charme imprévu, soit par la vigueur des contrastes,
 soit par des « harmonies d'analogue ».
-Les couleurs ont un symbolisme (r) et les tissus euxmêmes en ont un. Il y a des mousselines aériennes, subtiles, éthérées, qui semblent faites pour les anges du ciel;
+Les couleurs ont un symbolisme (r) et les tissus eux-mêmes en ont un. Il y a des mousselines aériennes, subtiles, éthérées, qui semblent faites pour les anges du ciel;
 ; il y a des velours somptueux, étalant une majesté souveraine, des satins frissonnants qui pétillent de lumière
 comme un trait d'esprit, des robes d'un drap tout uni, mat,
 solide et simple, qui ont l'air honnête, et dont la sobre gravité inspire le respect. — Lorsqu'il y a accord entre la toilette et la personne, le costume devient un interprète révélateur de l'âme et du caractère. Si les femmes comprenaient
@@ -3419,7 +3419,7 @@ nous suit nous donne l'illusion d'un arrêt dans le flux du
 temps. Nous croyons nous accrocher au rivage; nous
 respirons, nous détournons un instant les yeux de l'irrésistible nécessité qui charrie toutes choses et nous roule sans
 relâche de lindividualité à la désagrégation. Salutaire
-illusion. Le devoir est de vivre, de travailler pour soimême et pour les autres; il faut aimer, telle est la
+illusion. Le devoir est de vivre, de travailler pour soi-même et pour les autres; il faut aimer, telle est la
 véritable loi morale. N'écoutez pas ceux qui vous disent:
 « Frère, il faut mourir. » Cette parole est impie. Rien n'est
 plus déprimant, plus antisocial, plus immoral que ce rappel

@@ -194,7 +194,7 @@ le premier prix à Boecklin me paraît mal convenir
 à l'appréciation des œuvres d'art. Boecklin est-il plus grand
 que Burne Jones, que Lenbach, que Segantini, que
 Puvis de Chavannes? — Je ne sais. Daumier aussi,
-dont on exposait récemment l'œuvre à l'école des BeauxArts, est très grand. L'est-il plus, l'est-il moins que tel
+dont on exposait récemment l'œuvre à l'école des Beaux-Arts, est très grand. L'est-il plus, l'est-il moins que tel
 autre? — Il l'est autrement.
 
 Oui, tous nos critiques ont fait des réserves sur l'originalité et la perfection de l'œuvre de Boecklin. Ils n'ont

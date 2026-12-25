@@ -109,7 +109,7 @@ scène : scène: Au centre il y a une grande table où sont les
 autorités de la douane, les officiers de service. Au
 milieu d'eux, debout, souriant, allant de l'un à l'autre
 et leur tapant familièrement sur l'épaule, je reconnais
-2030 un voyageur que j'ai déjà vu dans le train. C'est un
+un voyageur que j'ai déjà vu dans le train. C'est un
 : Russe; j'ai pu m'en assurer à son air, à ses manières, à
 sa parole. Mais, à n'en pas douter aussi, c'est un personnage de marque: dans le train allemand, il se rendait -
 À ne après le repas ordinaire, pour éviter la promiscuité des
@@ -326,7 +326,7 @@ régime constitutionnel où ils savent qu'ils auront beaucoup à gagner et peu d
 
 J'ai pu causer avec quelques-uns d'entre eux. Cela ne
 veut pas dire que j'aie mis les pieds au Palais de Justice.
-En ce moment, c'est aïlleurs que l'on rencontre ceux
+En ce moment, c'est ailleurs que l'on rencontre ceux
 qui politiquement sont le plus actifs. Ils collaborent
 aux journaux « libéraux », et il est facile de les trouver
 dans les rédactions de Nacha Jizn (Notre Vie) ou de
@@ -595,7 +595,7 @@ compter d'avance qu'il sera toujours payé avec usure
 pour le bien qu'il aura fait ou permis. Ce serait un
 étrange défi à la raison et à la conscience humaines que
 de se venger sur la Finlande de ce que son passé lui
-1204 donne pour le présent un minimum de droits imprescriptibles et de ce que le travail fervent et les heureuses
+donne pour le présent un minimum de droits imprescriptibles et de ce que le travail fervent et les heureuses
 qualités de ses habitants lui méritent pour l'avenir plus
 encore qu'elle n'a jamais obtenu. (1)
 04 la manifestation du 11 décembre Pétersbourg, lundi 29 novembre/12 décembre
@@ -1034,8 +1034,8 @@ seulement certains faits marquants des derniers jours:
 ii, répression violente de la manifestation des étudiants; le
 13, suspension pour trois mois du journal le Fils de la
 Patrie, et deuxième avertissement au journal le Droit;
-le 14, refus du prince Mirski de transmettre à l'empereur la résolution des avocats de Moscou et de SaintPétersbourg; enfin, le 16, interdiction formelle de
-discuter communiquée au conseil municipal de SaintPétersbourg. Sans doute le banquet des écrivains du
+le 14, refus du prince Mirski de transmettre à l'empereur la résolution des avocats de Moscou et de Saint-Pétersbourg; enfin, le 16, interdiction formelle de
+discuter communiquée au conseil municipal de Saint-Pétersbourg. Sans doute le banquet des écrivains du
 3 décembre, la réunion des avocats le 4, les assemblées
 d'avocats dans toute la Russie pour fêter le quarantième
 anniversaire du nouveau régime judiciaire et réclamer
@@ -1058,7 +1058,7 @@ ordres du jour, résolutions, adresses, déclarations,
 
 le mouvement libéral constitutionnel
 [p. 38] nifestes, etc., votés ou signés dans les innombrables
-réunions officielles ou privées qui se tiennent non seulement dans les grands centres comme Moscou et SaintPétersbourg, mais jusque dans les coins les plus reculés
+réunions officielles ou privées qui se tiennent non seulement dans les grands centres comme Moscou et Saint-Pétersbourg, mais jusque dans les coins les plus reculés
 de limmense Empire. L'universalité et la fréquence de
 ces revendications, la hardiesse et le retentissement de
 certaines d'entre elles ont causé un émoi si profond, —
@@ -1078,7 +1078,7 @@ tsarisme. On parle beaucoup ces jours-ci d'une nouvelle
 manifestation de l'opposition constitutionnelle. C'est
 une déclaration rédigée par les ingénieurs à une réunion
 qu'ils tinrent dimanche dernier, sous la présidence du
-professeur Kirpitchov au restaurant Contant, à SaintPétersbourg. Cette déclaration est peut-être plus nette
+professeur Kirpitchov au restaurant Contant, à Saint-Pétersbourg. Cette déclaration est peut-être plus nette
 et plus ferme encore que toutes les autres. (1) C'est une
 condamnation formelle du régime actuel au nom des
 
@@ -1608,7 +1608,7 @@ beaucoup d'entre eux, — j'en sais quelque chose, — durent passer les nuits s
 des salles à manger.
 
 [p. 57] La première journée de l'assemblée a été capitale.
-L'affaire s'est jouée en deux passes, la première l'aprèsmidi, l'autre dans la soirée; et cette deuxième séance
+L'affaire s'est jouée en deux passes, la première l'après-midi, l'autre dans la soirée; et cette deuxième séance
 s'est terminée à une heure du matin sur deux votes qui
 
 proclamaient la victoire des libéraux.
@@ -1726,7 +1726,7 @@ séance de vendredi à Tver venant après celle de mardi
 dans toute la Russie. Quand les zemstvos se réuniront,
 
 très nombreux, en janvier, ils auront des précédents
-autorisés pour leur dicter leur conduite. Les quarantecinq de Moscou et les soixante-dix de Tver étaient des
+autorisés pour leur dicter leur conduite. Les quarante-cinq de Moscou et les soixante-dix de Tver étaient des
 
 minorités qui dans leurs assemblées respectives ont entraîné les indécis. Il est probable que le même fait se
 
@@ -1889,7 +1889,7 @@ Bogatstwo (la Richesse russe). C'est un homme d'âge, cheveux blancs, air sympat
 du banquet des écrivains du 3 décembre.
 
 [p. 65] Après lui, le correspondant d'un journal russe en Mandchourie vient raconter ce qu'il a vu. Il lit une interminable
-correspondance littéraire sur les événements d'Extrème-
+correspondance littéraire sur les événements d'Extrême-
 Orient.
 
 Une femme écrivain déclare qu'il y a dix mois elle avait
@@ -2307,7 +2307,7 @@ faits vous donneraient un démenti assez inquiétant.
 
 Vous apprendriez que les désertions se sont multipliées,
 et vous verriez peut-être comment on emprisonne préalablement, à plusieurs, dans des cachots trop étroits,
-ceux qu'on va bientôt envoyer soutenir en ExtrêmeOrient l'honneur des armes russes. Les Polonais ne
+ceux qu'on va bientôt envoyer soutenir en Extrême-Orient l'honneur des armes russes. Les Polonais ne
 tiennent nullement à la gloire qu'on leur impose, d'avoir
 fourni jusqu'à présent 24 0/0 des troupes mobilisées,
 quand ils représentent au plus 5 0/0 de la population
@@ -2431,7 +2431,7 @@ de tranquillité intérieure que nous apporte la trêve coutumière de Noël; le
 
 nouvelle année, et le premier vœu, le plus ardent, que
 
-j'entende exprimer de toutes parts, c'est: « Puissionsnous être bientôt délivrés du comité des ministres et ne
+j'entende exprimer de toutes parts, c'est: « Puissions-nous être bientôt délivrés du comité des ministres et ne
 pas avoir à subir ses réformes! »
 
 M. Witte, qui a, dit-on, l'oreille fine, n'est certainement pas sans avoir lui-même entendu ou deviné ce
@@ -2467,9 +2467,9 @@ reconnaître que c'est un homme habile. Dans un Empire
 autocratique, la plus grande habileté consiste naturellement à conquérir à ce point la faveur du maître qu'il
 vous accorde toute liberté d'action indépendamment de
 vos collègues ou même contre vos collègues. M. Witte
-108 a su en arriver là. Comment? Ce n'est pas par sympathie ni par admiration que l'empereur a abdiqué entre
+a su en arriver là. Comment? Ce n'est pas par sympathie ni par admiration que l'empereur a abdiqué entre
 ses mains. L'empereur a peur de son ministre, une peur
-188 organique en quelque sorte. Il se sent faible, incapable
+organique en quelque sorte. Il se sent faible, incapable
 de vouloir et de réagir en face de lui. M. Witte a une
 (ie force de parole et de persuasion à laquelle l'empereur
 : 10 même du ministre. Mais aujourd'hui les circonstances
@@ -2482,7 +2482,7 @@ fatalement à accepter le système Witte.
 Pendant l'entr'acte, nous avons vu sur la scène le
 prince Sviatopolk-Mirski. Qu'on ne s'y trompe pas: ce
 passage au pouvoir d'un honnête ministre libéral a fait
-le jeu de M. Witte. CÇ'aura été une transition que celuici jugeait nécessaire pour transformer en certitude la
+le jeu de M. Witte. CÇ'aura été une transition que celui-ci jugeait nécessaire pour transformer en certitude la
 probabilité de son avènement. A la mort de Plehve,
 M. Witte était à Berlin. Le bruit courut qu'il allait être!
 … nommé ministre de l'Intérieur. Et, de fait, il revint précipitamment à Pétersbourg, mais avant de passer par
@@ -2856,7 +2856,7 @@ n'est pas lui, ce sera une de ses créatures.
 
 — Eh quoi! vous ne savez pas? Mais Sviatopolk-
 
-… Mirski se retire! C'est une chose faite. Que voulezvous? Sa situation n'était plus tenable. Il a tout promis
+… Mirski se retire! C'est une chose faite. Que voulez-vous? Sa situation n'était plus tenable. Il a tout promis
 
 à l'opinion libérale, et les circonstances l'obligent à ne
 
@@ -2958,7 +2958,7 @@ toujours sur chaque question deux projets en poche, et
 
 qu'il est bien difficile de savoir celui qu'il fera définitivement triompher. La seule chose qu'on assure, c'est”
 
-4 à que le ministre s'arrangera toujours pour sortir toutpuissant de la passe difficile où le gouvernement se
+4 à que le ministre s'arrangera toujours pour sortir tout-puissant de la passe difficile où le gouvernement se
 
 trouve acculé. Les pessimistes disent: « Soyez certain
 que Witte ne fera rien pour les libéraux. Son projet sur
@@ -2967,7 +2967,7 @@ libre. » Les optimistes répliquent: « Witte est intelligent. Il n'oserait pas
 Risquer sa tête? Est-ce que vraiment?.. Oui, pourquoi ne pas le dire? On parle d'actes terroristes. Les
 révolutionnaires ont juré de tout temps que les constitutionnels obtiendraient peut-être du gouvernement de
 belles promesses, mais qu'ils n'aboutiraient jamais pratiquement à rien qui vaille. Et, jusqu'à présent, ceux
-441 qui parlent ainsi n'ont pas tout à fait tort. Les zemstvos
+qui parlent ainsi n'ont pas tout à fait tort. Les zemstvos
 ont réclamé, et on leur a répondu.par l'oukase. Ils
 
 É [p. 99] clameront encore, et on leur répondra par les réformes
@@ -3040,7 +3040,7 @@ sur le trône, et il se rappelait aussi la promesse faite à
 
 [p. 101] Pobiédonostsev, etrécemment encorerenouvelée. Comme
 on le pressait avec trop d'insistance, il se troubla et eut
-d'abord une réponse malheureuse. « Eh bien! soit! fitil... je veux bien... mais à condition que je conserve
+d'abord une réponse malheureuse. « Eh bien! soit! fit-il... je veux bien... mais à condition que je conserve
 mon autorité souveraine, que je demeure monarque
 absolu... » Sa voix hésitait un peu, mais il espérait vaguement qu'un des ministres allait venir à son aide.
 Witte se dévoua pour expliquer que ce que l'Empereur
@@ -3123,7 +3123,7 @@ D'ailleurs, il y a bien des gens que la grève intéresse
 au dernier point. Le bruit s'est répandu cet après-midi
 qu'un attentat venait d'être commis contre le tsar. Pendant la cérémonie de la bénédiction des eaux de la
 Néva, un canon de la première batterie de l'artillerie de
-108 la garde, placée près de la Bourse, de l'autre côté de la
+la garde, placée près de la Bourse, de l'autre côté de la
 Néva, en face du Palais d'Hiver, a tiré un coup à
 mitraille au lieu de faire feu à poudre seulement. Les
 vitres de quatre fenêtres du palais ont été brisées, et un
@@ -3590,8 +3590,6 @@ sa confiance par des faits et non par des manifestes.
 
 Une copie de ce qui précède a été dressée comme document justificatif du caractère moral de la pétition et sera
 portée à la connaissance de tout le peuple russe.
-
-120,
 
 [p. 121] La lettre était signée de Gapone et des onze représentants de l'Union russe ouvrière.
 
@@ -4067,7 +4065,7 @@ retournai; deux cosaques s'étaient arrêtés à l'entrée du
 
 pont, hésitant s'ils iraient droit devant eux ou nous
 
-pom'suivraient le long du canal. Mais bientôt ils se précipitaient sur nous, excitant leurs chevaux et poussant
+poursuivraient le long du canal. Mais bientôt ils se précipitaient sur nous, excitant leurs chevaux et poussant
 
 des cris sauvages. La grille d'une maison était ouverte.
 
@@ -4472,7 +4470,7 @@ la masse prolétarienne. Et dès maintenant il emploie
 pour cette besogne les agents les plus louches et les
 moyens les plus scandaleux. Il sait qu'il y a les ouvriers
 éclairés et les ouvriers ignorants; c'est auprès de ceux-ci
-qu'il cherche à agir en déchaïînant leurs passions et en
+qu'il cherche à agir en déchaînant leurs passions et en
 s'appuyant sur leurs préjugés.
 On a parlé de guerre civile à propos des journées
 sanglantes; à combien plus juste titre peut-on nommer
@@ -4535,7 +4533,7 @@ répandu dernièrement pour semer la défiance; il
 déclare injurieux pour le peuple russe de prétendre que
 le mouvement révolutionnaire a été suscité et soutenu « 1 par les 18 millions d'un syndicat anglo-japonais. (1) Lancer une pareille nouvelle sans autre appui que les télégrammes suspects d'une agence sans autorité ne suffit
 pas; exploiter dans un but politique les sentiments de
-de haïne de race ou de nationalité, qu'on affuble pour la
+de haine de race ou de nationalité, qu'on affuble pour la
 je (1) Voir aux annexes.
 
 [p. 151] circonstance du nom de patriotisme, c'est tromper vilement les ignorants et impudemment calomnier le prolétariat qui s'éveille à la conscience de ses droits. Si les
@@ -4891,7 +4889,7 @@ histoire, — à moins de remonter jusqu'au seizième siècle.
 En province, l'opinion ne se prononce pas moiïns éner-
 4 une protestation hardie contre les événements de
 Pétersbourg. Mais la censure du maître de police est
-intervenue pour empêcher qu'on publiât cette protestation dans les journaux. Pareïlles mesures ne cachent
+intervenue pour empêcher qu'on publiât cette protestation dans les journaux. Pareilles mesures ne cachent
 rien, et surtout ne sont pas faites pour amener l'apaisement. Maintenant les conseillers municipaux réclament
 la suppression de toute censure relative aux délibérations des assemblées publiques. IL faut commencer par
 le commencement, et la Russie n'en est pas encore arrivée là. Les professeurs sont encore moins heureux que les
@@ -5015,8 +5013,7 @@ prévenir le lecteur chaque fois que j'aurai des doutes
 sur la valeur d'un témoignage ou l'authenticité d'un fait.
 On se souvient que la grève éclata le lundi 3/ 16 janvier à l'usine Poutilov, sur la question du renvoi non
 justifié de quatre ouvriers. Purement locale et purement
-économique en son principe, elle devint presque immé-
-_diatement générale et, aux revendications économiques,
+économique en son principe, elle devint presque immédiatement générale et, aux revendications économiques,
 “ajouta des revendications politiques. C'est de cette
 
 enquête sur les journées révolutionnaires
@@ -5062,7 +5059,7 @@ l'effet dans la réalité. Gapone était un homme pratique.
 Il laissa ou il fit parler, ou il parla lui-même, incidemment, des questions politiques dans les réunions qui
 eurent lieu de la fin de décembre au 9 janvier. Il tâtait
 le terrain, et il put constater que les ouvriers, sous la
-lente et opiniâtre action des social-démocrates, et peutêtre aussi sous l'influence de la presse libérale, n'étaient
+lente et opiniâtre action des social-démocrates, et peut-être aussi sous l'influence de la presse libérale, n'étaient
 {pas absolument réfractaires à admettre les revendications politiques. Cependant au moment décisif, il était
 capital de savoir si on adjoindrait un programme politique au programme économique dans la pétition au
 tsar. Dès le 5, la question fut discutée, mais franchement cette fois, dans les réunions des sections. L'idée
@@ -5085,7 +5082,7 @@ n'insista pas, et, dans sa pétition, il n'introduisit pas
 cette question. Ce serait aux représentants du peuple à
 décider de la guerre comme de toute question politique.
 Autre exemple: quelques jours avant la manifestation,
-des pourparlers eurent lieu entre Gapone et les socialdémocrates; ceux-ci insistaient pour que Gapone invitât
+des pourparlers eurent lieu entre Gapone et les social-démocrates; ceux-ci insistaient pour que Gapone invitât
 les ouvriers à prendre des armes, disant que les
 ouvriers en avaient assez d'être battus et tués. Gapone
 refusa. Il savait qu'il valait mieux manifester sans
@@ -5792,7 +5789,7 @@ jeu d'un absolutisme féroce paraît décidément dangereux à M. Witte, et il c
 
 « vous de son innocence? Je vous apporte un témoignage
 
-qui en fait preuve, — le témoignage de M. Witte luimême, et je vous donne scrupuleusement les circonstances dans lesquelles il a été produit.
+qui en fait preuve, — le témoignage de M. Witte lui-même, et je vous donne scrupuleusement les circonstances dans lesquelles il a été produit.
 
 Lundi dernier, 17 (30) janvier, un jeune maître de conférences, préparateur à l'Université, reçoit un coup de
 
@@ -6703,7 +6700,7 @@ Le salaire normal.
 Voilà, Sire, les besoins principaux que nous sommes
 venus te présenter. Ordonne et juge de les faire exécuter,
 et tu rendras la Russie glorieuse et heureuse, et tu laisseras
-gravé pour jamais ton nom dans les cœurs de nos petitsfils et de nos arrière-petits-fils. Mais si tu ne l'ordonnes
+gravé pour jamais ton nom dans les cœurs de nos petits-fils et de nos arrière-petits-fils. Mais si tu ne l'ordonnes
 pas, si tu ne réponds pas à nos prières, nous mourrons
 sur cette place même, devant ton palais.
 
@@ -6833,7 +6830,7 @@ de 100 lames de sabres. On parvint cependant à leur arra-
 
 Les émeutiers ont détruit les câbles téléphoniques et renversé les poteaux télégraphiques dans le premier et le
 second quartier de Vassili-Ostrov; ils ont attaqué l'édifice
-où se trouve le commissariat de police N" 2 de VassiliOstrov et en ont complètement détruit le local.
+où se trouve le commissariat de police N" 2 de Vassili-Ostrov et en ont complètement détruit le local.
 
 Le soir cinq magasins ont été pillés sur la Grande et
 la Petite Perspectives du Vieux-Pétersbourg.
@@ -6871,7 +6868,7 @@ Nous avons jugé nécessaire d'instituer dans ce but les,
 fonctions de gouverneur-général de Saint-Pétersbourg, sur
 la base des lois relatives à l'administration supérieure des
 provinces et des règles suivantes:
-1) Les pouvoirs du gouverneur-général de Saïnt-Pétersbourg s'étendent à la ville et au gouvernement de Saint-
+1) Les pouvoirs du gouverneur-général de Saint-Pétersbourg s'étendent à la ville et au gouvernement de Saint-
 Pétersbourg;
 2) Dans le domaine des questions ayant trait à la sauvegarde de l'ordre et de la sécurité publique, les pouvoirs du
 gouverneur-général s'étendent à toutes les administrations
@@ -6923,7 +6920,7 @@ Tsarskoïé Sélo, le 11 janvier 1905
 
 {[p. 236] page 165 du cahier]
 Par ordre de S. M. l'Empereur, le ministre des finances
-et le gouverneur-général de Saïnt-Pétersbourg portent
+et le gouverneur-général de Saint-Pétersbourg portent
 ce qui suit à la connaissance publique
 Le cours normal de la vie publique à Saint-Pétersbourg a
 été troublé par la suspension du travail dans les fabriques
@@ -7194,7 +7191,7 @@ Et c'est ainsi que commencèrent les plus lourdes épreuves!
 de notre foi, de notre humilité.
 Notre armée chrétiennement inspirée a offert au monde
 des miracles de bravoure et de patience dans un pays lointain et étranger. Malgré la constance de ses héroïques
-défenseurs, nous avons vu tomber notre citadelle d''ExtrêmeOrient, la forteresse de Port-Arthur, et, par la volonté de
+défenseurs, nous avons vu tomber notre citadelle d''Extrême-Orient, la forteresse de Port-Arthur, et, par la volonté de
 Dieu, nous ne sommes pas encore parvenus à la fin d'une
 lutte pour laquelle doivent être mises en œuvre toutes les
 forces de la nation.
@@ -7243,7 +7240,7 @@ eux qu'elle a erû et est devenue forte; sans eux elle disparaîtrait.
 
 Quelle douleur! Des Russes, des chrétiens orthodoxes se
 lèvent contre le pouvoir légal, se font la guerre les uns les
-autres au moment où leurs frères combattent en ExtrèmeOrient, où notre Empereur et LL. MM. les Impératrices
+autres au moment où leurs frères combattent en Extrème-Orient, où notre Empereur et LL. MM. les Impératrices
 sont constamment préoccupés de soulager le pénible sort
 des combattants malades et blessés qui ont souffert pour la
 gloire de la patrie.;
@@ -7295,7 +7292,7 @@ vous imprimerez en vos cœurs la vraie doctrine qui vous
 [p. 247] est ici apportée, et il appelle sur vous la bénédiction apostolique. «
 Que Dieu multiplie en vous la miséricorde, la paix et la
 charité ! »
-En humilité ANTON, métropolite de SaintPétersbourg et
+En humilité ANTON, métropolite de Saint-Pétersbourg et
 cou et Kolomna.
 En humilité FLAvIAN, métropolite de Kiev
 et Galitch.

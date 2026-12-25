@@ -105,7 +105,7 @@ humaine...
 Et les hommes se suivent, du même pas rythmique et
 balancé, qui fait plier la passerelle. Ils vont, sans se
 hâter, remontés comme des machines. L'eau ruisselle
-sur les torses nus, sur les poitraïils embroussaillés; le
+sur les torses nus, sur les poitrails embroussaillés; le
 soleil mord les nuques couleur de brique; et le travail
 s'accomplit, implacable, sans trêve, comme une besogne
 de forçat.
@@ -126,7 +126,7 @@ jonc. —
 Salut! dit l'homme. Des fois, y aurait-y de l'embauche?
 Le chef de chantier ne répondit pas.
 
-Il toïisait l'homme, qui, la main dans la poche, silo he"
+Il toisait l'homme, qui, la main dans la poche, silo he"
 tait un air entre ses dents serrées, s'efforçant de prendre
 une attitude indifférente. Sa mise n'inspirait pas
 confiance. Il avait dû faire une longue route. Ses espadrilles étaient blanches de poussière; son orteil saignant passait par un trou. La défroque qui pesait à ses ni
@@ -183,7 +183,7 @@ Assis sur la berge vaseuse, les hommes tiraient des
 provisions de leurs bissacs, et ils mangeaient, placides
 et lents, avec un remuement tranquille des mâchoires.
 Ils cassaient les morceaux de pain savoureux, dont la
-mie blanche tachaït vaguement leurs mains noires. Le:
+mie blanche tachait vaguement leurs mains noires. Le:
 lard savonneux s'écrasait sous leurs pouces gras, et ils
 
 [p. 17] en coupaient des tranches avec précaution, la lame
@@ -259,9 +259,9 @@ fréquentations défendues. Not' voisine, comme ça, si
 avait défoncée. Tu comprends. Il avait profité du
 moment qu'elle était à la messe. Ça en a fait du scandale! ._
 Aux premiers mots, l'homme avait tressailli. Une
-montée de terreur fit vaciller son regard dans ses prunelles vitreuses. Puis il baissa la tête, et dit d'une 1100
+montée de terreur fit vaciller son regard dans ses prunelles vitreuses. Puis il baissa la tête, et dit d'une
 voix sourde, qui tremblait:
-— Comment t'appelles-tu petiot? 1308
+— Comment t'appelles-tu petiot?
 — Jules Lexandre, Mon père est le Titisse, le pécheur.
 L'homme rentra encore plus la tête dans ses épaules.
 Le mousse se mit à lui donner des explications; il
@@ -279,7 +279,7 @@ compagnie, qu'y dit, comme ça, et y prend une chaise.
 On ne lui répond pas. Y tenait une miche de pain noir
 sur ses genoux; même qu'elle avait dû rouler dans les
 fossés, la croûte était pleine de boue. — C'est la boule
-de son, qu'y dit comme ça, j'en ai mangé cent quatrevingts en tout. Ça fait un compte. Des fois le pain était:
+de son, qu'y dit comme ça, j'en ai mangé cent quatre-vingts en tout. Ça fait un compte. Des fois le pain était:
 si gluant, qu'on le jetait contre le mur, et qu'y restait
 collé. Nos cochons n'en voudraient pas. — De quoi, qu'y
 dit le vieux, t'as pas honte, c'est le pain du déshonneur,
@@ -310,7 +310,7 @@ On n' l'a jamais revu. L'homme avait écouté le récit, avec une sorte d'angois
 front, d'un air égaré. Il dit en manière de conclusion,
 d'une voix sourde
 — C'est triste, tout ça. Petiot, faut pas se hâter de
-446 condamner les gens. Tu ne sais pas, 'es trop jeune,
+condamner les gens. Tu ne sais pas, 'es trop jeune,
 ça viendra. La vie n'est pas drôle tous les jours.
 À ce moment le chef de chantier reparut. Il dit'à
 l'homme: Me
@@ -335,8 +335,8 @@ sangles en travers de leur poitrine. Ils donnèrent un
 vigoureux coup de reins, et la barque se mit en mouvement, avec lenteur. Ils marchèrent. Leurs pieds, retombant en cadence, battaient lourdement les larges dalles
 
 du chemin. Leur groupe confus mettait une blancheur
-vague au fond du crépuscule. Les dos se courbaïent,
-les nuques se penchaient, les échines s'arc-boutaïient. À
+vague au fond du crépuscule. Les dos se courbaient,
+les nuques se penchaient, les échines s'arc-boutaient. À
 Attachée au bout de la corde, la grappe humaine
 s'avançait d'un effort pesant et continu. Puis elle se
 perdait dans l'éloignement, et parmi les berges poussiéreuses, dans la monotonie des eaux livides, le travail des misérables se rapetissait, devenait un grêle
@@ -359,7 +359,7 @@ jours, l'anéantissement de la pensée qui somnole, tour-
 Et [p. 23] ant dans un cercle étroit, comme un cheval de mamonta dans la nuit, ce chant désespéré, cherchant
 à étendre ses ailes dans l'air pesant, embrasé, où les
 
-11108 créatures étouffaient. Plus haut, là haut, bien haut, il
+créatures étouffaient. Plus haut, là haut, bien haut, il
 cherchait les grands souffles vivifiants, les haleines qui
 sortaient des bois de sapins, chargées d'arômes résineux,
 les nappes d'air froid, où palpitent les étoiles. On
@@ -535,7 +535,7 @@ mort.
 Dès lors un immense apaisement parut flotter sur ses
 traits. Le trou à la tempe ne saignait plus. Une mèche
 de cheveux blonds, légère comme une soie floche, s'était
-collée dans les caïllots de sang. La contraction des
+collée dans les caillots de sang. La contraction des
 muscles de la face se détendait peu à peu, faisait place
 à une impression de sérénité. Parti pour la région lointaine, il y marchait paisiblement et son visage, qui dans
 sa rigidité semblait enfermer un secret, laissait par
@@ -615,7 +615,7 @@ Le cortège s'engagea dans les ruelles, à travers les
 jardins. L'orage avait dû glisser le long des côtes. Des
 
 [p. 31] draps que des femmes avaient mis sécher, sur des cordeaux, s'agitaient vaguement, comme des blancheurs
-spectrales. Mince comme un fil, le croissant de la [118
+spectrales. Mince comme un fil, le croissant de la
 lune, à son dernier quartier, flottait mélancolique-; Fo.
 54 ment dans les couches d'air bleuâtre: Et la lueur
 qu'elle versait sur les champs se noyait étrangement
@@ -661,7 +661,7 @@ grange. L'animal, fou de peur, avait flairé au passage
 une chose insolite. On l'entendait se démener, collant
 son museau au bas de la porte et poussant un souffle
 
-bruyant. Puis son aboiïement se termina en un Ne à
+bruyant. Puis son aboiement se termina en un Ne à
 étranglé d'épouvante. Il aboyait à la mort. Et d'autres
 chiens lui répondaient, là-bas, au fond des fermes perdues dans la campagne...
 
@@ -760,7 +760,7 @@ Mais non. Il dormait toujours.
 Le mousse se décida: — Faut en finir.
 É se dirigea résolument vers la porte. On entendit
 ses souliers ferrés qui roulaient pesamment sur les
-dalles du corridor. “3408
+dalles du corridor.
 Les hommes regardaient par la fenêtre. ‘(0
 Et Le mousse entra dans la chambre. Les vieux se
 réveillèrent au bruit, un peu honteux d'être surpris: Ils se frottaient les yeux. L'enfant prononça quelques
@@ -787,7 +787,7 @@ la chandelle, que le vieux tenait très haut, près des
 solives brunes du plafond.
 
 La clarté tombant d'aplomb fouillait la maigre poitrine, où les côtes saillaient. Et le masque tragique
-déjà modelé par le pouce de la destructrice, se nimbaït
+déjà modelé par le pouce de la destructrice, se nimbait
 dans un large assoupissement: on eût dit que le miséreux était content de rentrer dans sa maison, de
 retrouver l'abri des jours heureux, après avoir trimé
 sur la grand route.
@@ -957,7 +957,7 @@ s'accrochant aux branches frileuses des pruniers. Une
 odeur de galette au lard et de pain chaud flottait,.
 exquise, sortait des bougeries et des hangars, pénétrait
 [p. 45] le village entier. Puis venait la fête: après la grand
-121 messe, les familles s'attablaient dans les cassines ombreuses, pour lamper le vin gris, manger les quiches
+messe, les familles s'attablaient dans les cassines ombreuses, pour lamper le vin gris, manger les quiches
 aux quouèches et les tartes au semsan qu'on servait sur
 des volettes d'osier et qu'on fendait en deux d'un coup
 de couteau. Et le soir, dans la grande salle du père
@@ -1439,7 +1439,7 @@ perd sa place.
 
 [p. 58] Puis il insista: à 211600
 1 — Puisqu'on se retrouvait, on ne se ferait pas la
-figure. On boiraïit un coup ensemble et on se quitterait
+figure. On boirait un coup ensemble et on se quitterait
 bons amis.
 Jean Gérard accepta.
 Ils habitaient tout à l'extrémité du village, une maison

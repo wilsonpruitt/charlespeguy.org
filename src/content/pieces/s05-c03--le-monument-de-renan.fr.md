@@ -240,7 +240,7 @@ de peuple pour nourrir et inspirer le génie, il n'y a rien,
 apprends-nous à extraire le diamant des foules impures.
 Providence de Jupiter, ouvrière divine, mère de toute
 industrie, protectrice du travail, Ô Ergané, toi qui fais
-la noblesse du travailleur civilisé et le mets si fort audessus du Scythe paresseux; Sagesse, toi que Zeus
+la noblesse du travailleur civilisé et le mets si fort au-dessus du Scythe paresseux; Sagesse, toi que Zeus
 enfanta après s'être replié sur lui-même, après avoir respiré profondément; toi qui habites dans ton père, entièrement unie à son essence; toi qui es sa compagne et
 sa conscience; Énergie de Zeus, étincelle qui allumes
 
@@ -531,7 +531,7 @@ L'hommage est grandiose, digne de la grande mémoire
 Au spectacle de cette cérémonie, ma pensée ne peut:
 s'empêcher de se reporter en arrière, d'évoquer le souve-?
 nir des passions, des calomnies, des outrages, des haines
-qui se déchaïnèrent jadis contre Renan, avec quelle violence sauvage, vous le savez; de se rappeler ce gouvernement d'alors, partageant ces passions ou en ayant
+qui se déchaînèrent jadis contre Renan, avec quelle violence sauvage, vous le savez; de se rappeler ce gouvernement d'alors, partageant ces passions ou en ayant
 peur, fermant la porte du Collège de France au maître qui
 devait y enseigner avec tant d'éclat, et dont ces disgrâces
 et ces orages ne parvenaient pas à troubler la fière sérénité.
@@ -584,7 +584,7 @@ l'amour passionné de la vérité. « Quoi qu'on dise, a-t-il
 
 écrit, elle est supérieure à toutes les fictions. On ne doit
 jamais regretter d'y voir plus clair et plus tard, jetant
-un regard en arrière et se rendant témoignage à luimême il s'écriait: « Je veux qu'on mette sur ma tombe:
+un regard en arrière et se rendant témoignage à lui-même il s'écriait: « Je veux qu'on mette sur ma tombe:
 Veritatem dilexi. Oui, j'ai aimé la vérité, je l'ai cherchée, je l'ai suivie où elle m'a appelé, sans regarder
 aux durs sacrifices qu'elle m'imposait. J'ai déchiré les
 liens les plus chers pour lui obéir, je suis sûr d'avoir
@@ -866,7 +866,7 @@ C'est à ce point de vue que se plaça Renan quand il
 entreprit d'étudier d'une façon purement rationnelle la
 création du christianisme, avec son mélange de grandes
 vérités morales et de grandes erreurs scientifiques. « Le
-livre le plus imposant du dix-neuvième siècle, écrivaitil alors, avec l'enthousiasme d'un novateur, devrait
+livre le plus imposant du dix-neuvième siècle, écrivait-il alors, avec l'enthousiasme d'un novateur, devrait
 avoir pour titre: Histoire critique des Origines du
 Christianisme. »
 
@@ -1034,7 +1034,7 @@ sujet.
 Renan avait l'esprit fait pour sentir très vite la difficulté de croire. Tout jeune, au séminaire, il esquissa
 
 [p. 36] dans son esprit une philosophie des sciences. Il n'avait
-pas entendu parler de Lamarck, ni de Geoffroy SaintHilaire. Darwin n'avait pas encore publié son livre.
+pas entendu parler de Lamarck, ni de Geoffroy Saint-Hilaire. Darwin n'avait pas encore publié son livre.
 sur l'Origine des espèces. Écartant, comme enfantine et
 fabuleuse, l'idée de la création telle qu'elle est exposée
 dans les vieilles cosmogonies, sans initiateur et sans
@@ -1502,7 +1502,7 @@ faisait, il l'ignorait toujours. On pourrait lui appliquer
 ce vers de Sophocle: « Je naquis pour partager l'amour
 et non la haine. »
 
-Voilà l'homme sur lequel l'Église a, pendant un demisiècle, versé l'injure et l'outrage. Il les souffrit avec une
+Voilà l'homme sur lequel l'Église a, pendant un demi-siècle, versé l'injure et l'outrage. Il les souffrit avec une
 tranquillité souriante. Il disait dans une de ses préfaces de la Vie de Jésus : «
 
 J'écris pour proposer mes idées à ceux qui
@@ -1709,7 +1709,7 @@ France républicaine, auxquelles le gouvernement de la
 France donnent aujourd'hui un éclat glorieux. Tréguier, dont
 l'ardeur a si bien défendu cette haute mémoire, les « Bleus »
 qui la font triompher avec poésie et courage, tant de communes bretonnes et, pour ne point les oublier, Louannec,
-où repose la petite Noémi des Souvenirs d'enfance, PerrosGuirec, où Renan, un mois avant de mourir, se promenait
+où repose la petite Noémi des Souvenirs d'enfance, Perros-Guirec, où Renan, un mois avant de mourir, se promenait
 encore, trouvent une récompense supérieure dans l'amour
 même qu'a su leur inspirer une grande cause et une grande
 idée.
@@ -1758,7 +1758,7 @@ secret de son style, ce style dont il s''étonnait qu'on vantât
 le charme, alors que lui, il écrivait parce qu'il tâchait
 avant tout d'avoir quelque chose à dire.
 
-Magnum opus facio, et non possum descendere, se plaïsait-il à nous répéter. Cher père! Il ne descendra pas de
+Magnum opus facio, et non possum descendere, se plaisait-il à nous répéter. Cher père! Il ne descendra pas de
 son piédestal. Rendons honneur au statuaire. Renan eût
 aimé à se voir sous la protection de la déesse dont il
 comprit si bien le culte, de cette déesse étrange qui devait
@@ -1795,7 +1795,7 @@ l'U. P. brestoise avait été rédigée par notre camarade,
 secrétaire de cette U. P.:
 
 [p. 64] De 1842 à 1845, toute la vie de Renan se décide.
-Avant 1842, il est encore, chez les prêtres de SaintNicolas-du-Chardonnet, et même d'Issy, l'élève docile
+Avant 1842, il est encore, chez les prêtres de Saint-Nicolas-du-Chardonnet, et même d'Issy, l'élève docile
 que les prêtres de Tréguier ont préparé à devenir
 prêtre. En 1845, il a cessé non seulement d'être clerc,
 mais d'être catholique; il sera un savant laïque, libre
@@ -2114,7 +2114,7 @@ cependant reviennent toujours dans son esprit, parce
 que toujours la réalité est là qui le choque. Et quand
 on le voit écrire à sa sœur: « Hélas! ma bonne Henriette, je ne me flatte point le tableau... Mais que
 veux-tu donc que je fasse? », (7) on ne peut s'empécher de s'attendre à le voir trouver bientôt une autre
-réponse à cette question désolée. 7404
+réponse à cette question désolée.
 Il n'en a pas hâte cependant; toutes ces incertitudes
 
 (1) Lettres intimes, pages 118.
@@ -2132,7 +2132,7 @@ Il n'en a pas hâte cependant; toutes ces incertitudes
 (7) Ibid., page 117.
 
 [p. 77] lui sont pénibles, mais plus pénible lui serait
-encore une décision, qu'elle l'enchaïinât pour toujours
+encore une décision, qu'elle l'enchaînât pour toujours
 à la discipline, ou qu'elle lui fit rompre des liens qui si
 
 longtemps ont été pour lui des soutiens. Avant de s'engager ou de se dégager, il goûte longuement le plaisir
@@ -2239,7 +2239,6 @@ d'Issy à Saint-Sulpice; « l'envie, le petit esprit » de
 ceux qui l'entourent le font de plus en plus souffrir.
 ; C'est à ce moment qu'on lui propose de prendre un
 premier engagement de vie cléricale, en recevant la
-7,265
 tonsure. (3) On juge de ses hésitations. C'est le sujet
 de longs entretiens avec son directeur, M. Gosselin, à
 qui il confie l'état de son âme. En effet, « ce n'est pas;

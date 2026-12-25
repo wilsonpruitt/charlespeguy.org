@@ -194,10 +194,10 @@ plus forte.
 Une fois les communications coupées avec les frères
 
 de race, la langue devient vite un dialecte sans portée,
-qui n'intéresse plus que les savants. Et ce dialecte 4804
+qui n'intéresse plus que les savants. Et ce dialecte
 même recule sans cesse devant la langue de l'envahisseur.
 
-Sa dernière retraite est l'église, car la religion est 2284
+Sa dernière retraite est l'église, car la religion est
 éminemment conservatrice. Mais lorsque de là aussi il
 est chassé, c'en est fait: un peuple de plus est mort. Ne:
 
@@ -325,7 +325,7 @@ Pour la statistique ancienne, il est bon de se rappeler que, de
 réunies en une seule province.
 
 [p. 20] nais y occupent cependant de solides positions. Dantzig
-et ses environs, Marienwerder et tout le coin du sudouest (Deutsch-Krone, Schlochau) leur échappent. Mais,
+et ses environs, Marienwerder et tout le coin du sud-ouest (Deutsch-Krone, Schlochau) leur échappent. Mais,
 par Tuchel et Karthaus, ils rejoignent la mer (vers
 Neustadt et Putzig), tandis qu'au sud-est, par Strasburg
 et Lôübau, ils tendent la main aux Masoures de la Prusse
@@ -364,7 +364,7 @@ Polonais, et la cause nationale n'a pas de plus chauds
 partisans.
 A l'Ouest, les Polonais dépassent un peu la frontière
 provinciale et pénètrent en Poméranie. (2) Lors des élections pour le Reichstag, en 1898 et en 1903, ils n'ont pas,
-craint de se compter dans les circonscriptions de StolpLauenburg et de Butow-Rummelsburg; leur candidat
+craint de se compter dans les circonscriptions de Stolp-Lauenburg et de Butow-Rummelsburg; leur candidat
 recueillit quelques centaines de voix. L'action nationale
 s'est fait sentir jusque-là: des sociétés polonaises ont
 surgi et des bibliothèques ont été créées, à la grande
@@ -388,7 +388,7 @@ langue slave a eu lieu à Glowitz, en 1886. Le Renekol,
 le mont sacré des Cassubes poméraniens, célébré dans
 mainte légende, ne voit déjà plus que des villages allemands autour de lui.
 La Prusse Orientale est en grande majorité allemande. Pourtant elle renferme deux groupes polonais
-: 0 distincts: les Polonaïs catholiques de la Warmie et les
+: 0 distincts: les Polonais catholiques de la Warmie et les
 protestants de la Masourie.
 La Warmie (Ærmeland en allemand) est un territoire qui faisait partie de la Pologne royale et s'avançait
 comme une presqu'île vers l'intérieur de la Prusse ducale.
@@ -400,7 +400,7 @@ JE errain. (3) Il a fallu des circonstances particulièrement
 favorables, pour qu'aux élections de 1893, le candidat
 polonais fût nommé au Reichstag. Depuis lors, le Centre
 “2 reconquis cette circonscription, qu'il est habitué à
-su (1) Voyez Tetzner: Ouvrage cité, pagés 388-440, avec bonne
+su (1) Voyez Tetzner: Ouvrage cité, pages 388-440, avec bonne
 bibliographie et carte.
 La traduction cassube du catéchisme de Luther a encore été de
 1:10 (2) Voyez Tetzner: Ouvrage cité, pages 441-468, avec bibliographie
@@ -422,7 +422,7 @@ dans les environs de Lôtzen et d'Angerburg. Vers Sol-
 et à mesure qu'on se rapproche de la frontière
 russe, on trouve un polonais plus pur. Du reste, la
 langue. écrite est le polonais littéraire, qui seul est employé pour les prédications. Il faut noter aussi
-( Aux élections pour le Reïchstag, le candidat polonais obtint, 2)
+( Aux élections pour le Reichstag, le candidat polonais obtint, 2)
 men obtenait plus que 3.862 contre 10.376 pour le Centre.
 (2) Sur la Masourie, voyez
 Tetzner: Ouvrage cité, pages 181-211, avec carte.
@@ -594,8 +594,8 @@ en 1845, 6,84 0/0 de la population; en 1871, 7,9 0/0; en 1895, 9,4;; 0/0. (2) Vo
 
 ste [p. 29] Pourtant, ces dernières années, les Polonais ont fait
 quelques efforts pour gagner les Masoures à leur cause,
-mais sans méthode et sans continuité. Un journal antiallemand, la Gazeta ludora, qu'ils essayèrent de lancer
-à Lyck, dura peu. (1) Les élections au Reïchstag ont
+mais sans méthode et sans continuité. Un journal anti-allemand, la Gazeta ludora, qu'ils essayèrent de lancer
+à Lyck, dura peu. (1) Les élections au Reichstag ont
 cependant prouvé qu'un parti polonais, ou du moins
 masoure, pouvait se constituer. Dans la circonscription
 Sensburg-Ortelsburg, le candidat polonais obtint en;
@@ -698,15 +698,15 @@ moins ils étaient persuadés que, dans cette province si
 tranquille, il n'y avait nulle crainte à avoir, ni pour le
 présent ni pour l'avenir. L'année 1848 passa, (1) la révolution de 1863 ébranla les frontières, mais en Silésie
 rien ne remua. Chose singulière, c'est Bismarck qui a
-donné le branle au mouvement national de la HauteSilésie.
+donné le branle au mouvement national de la Haute-Silésie.
 L'influence du Kulturkampf sur le polonisme n'a pas
 été assez mise en lumière. Avant le Kulturkampf, il n'y
 avait pas de question polonaise en Silésie. Lorsque le
 clergé catholique se leva pour la lutte mémorable que
 l'on connaît, il chercha des alliés et s'appuya sur le
-peuple; et comme ïil avait besoin des Polonais, le
+peuple; et comme il avait besoin des Polonais, le
 Centre lia partie avec eux. C'est alors que fut fondé
-(1) Au Landtag uni de 1847, Wodiczka, député de la HauteSilésie à la curie des Etats, demandait simplement que les Polonaïs silésiens fussent traités comme leurs frères allemands, Voyez
+(1) Au Landtag uni de 1847, Wodiczka, député de la Haute-Silésie à la curie des Etats, demandait simplement que les Polonais silésiens fussent traités comme leurs frères allemands, Voyez
 Matter: La Prusse et la Révolution de 1848, page
 32,
 
@@ -950,7 +950,7 @@ crée évidemment des difficultés spéciales.
 
 Tout cela agace formidablement les autorités allemandes, et pourtant tout cela est absolument naturel.
 
-N'oublions pas que dans les cercles de GelsenkirchenCampagne et de Recklinghausen, il y a un Polonais sur
+N'oublions pas que dans les cercles de Gelsenkirchen-Campagne et de Recklinghausen, il y a un Polonais sur
 
 cinq habitants.
 
@@ -1080,7 +1080,7 @@ Provinz Posen. Posen, 1903.
 Voyez aussi les chiffres indiqués par Dix: Die Vôlkerwanderung
 (2) Ainsi une statistique linguistique des enfants des écoles primaires indique pour la ville de Wreschen, en 1886, 55,9 d'élèves
 dont la langue maternelle serait l'allemand. Cinq ans après, il n'y
-112 en a plus que 24,7 0/0. Cela paraît impossible.
+en a plus que 24,7 0/0. Cela paraît impossible.
 
 [p. 45] Pour établir les proportions ethniques des deux
 groupes nationaux avant 1890, on est obligé d'avoir
@@ -1390,7 +1390,7 @@ but qu'il s'était fixé, mais sa méthode était exempte de
 brutalité aussi bien que de mesquines tracasseries.
 Il a résumé ses principes dans un mémoire, dont on a
 beaucoup parlé ces dernières années. (2) Il s'occupa de
-la question scolaire, créa des écoles maternelles, développa l'enseignement de l'allemand; ïil fit aussi construire des routes et chercha à unir plus étroitement sa
+la question scolaire, créa des écoles maternelles, développa l'enseignement de l'allemand; il fit aussi construire des routes et chercha à unir plus étroitement sa
 province au reste du royaume. Son attention se porta
 en même temps sur la propriété terrienne, et fut le
 .
@@ -1689,7 +1689,7 @@ finit le Parlement de Francfort. L'échec du libéralisme enlevait à la populat
 immédiat.
 La nouvelle constitution prussienne du 5 décembre
 1849 s'appliquait au royaume entier, y compris la Posnanie. Les projets de partage et d'autonomie furent
-abandonnés. En réalité, la cause polonaise aurait peutêtre perdu à leur réalisation. Une autonomie précaire
+abandonnés. En réalité, la cause polonaise aurait peut-être perdu à leur réalisation. Une autonomie précaire
 n'aurait pas permis aux Polonais de faire plus de progrès que ceux qu'ils ont faits au milieu de la lutte pour
 la vie. Quant aux cercles mixtes des frontières,
 ils auraient été beaucoup plus facilement germanisés..
@@ -1832,7 +1832,7 @@ réclamations polonaises, dans la séance du 14 mars 1883.
 Polonais et Prussiens Si
 [p. 70] ne s'est jamais montrée très habile. Impatient, autoritaire, son gouvernement prétend parfois solliciter des;
 affections sur un ton cassant, brusquer des amitiés de
-158 commande, décréter la fidélité. C'est, il est vrai, l'ordinaire psychologie rudimentaire des conquérants. Pourtant peu de nations ont montré en pareille matière une
+commande, décréter la fidélité. C'est, il est vrai, l'ordinaire psychologie rudimentaire des conquérants. Pourtant peu de nations ont montré en pareille matière une
 naïveté aussi grande, on pourrait dire aussi grossière,
 que la Prusse. Car le gouvernement prussien ne se,
 ! contentait pas d'une obéissance passive comme Napoléon premier, d'une soumission purement formelle à la
@@ -1892,14 +1892,14 @@ sa réputation chevaleresque, avec son luxe, avec ce je ne
 sais quoi de romantique, de brillant et de séduisant qui
 la caractérise, faisait assez bonne impression sur
 l'empereur, ami du clinquant et du pittoresque. Le: À
-comte de Koscielski, membre de la Chambre des Seigneurs et chef du « parti de la cour » au Reïchstag,
+comte de Koscielski, membre de la Chambre des Seigneurs et chef du « parti de la cour » au Reichstag,
 devint un de ses familiers.
 Les Polonais firent le premier pas, en votant les
 crédits pour l'armée et la marine. Déjà en juin 1890, le
-député Komierowski, en déclarant au Reïchstag que
+député Komierowski, en déclarant au Reichstag que
 lui et ses amis donneraient leurs voix au projet de crédits militaires, avait terminé par ces mots significatifs: À
 « Sion ne comprend pas mes intentions et si une
-entente ne s'établit pas prochainement entre le gouvernement et les Polonais, ce ne sera pas la faute de ceuxci. » L'empereur ne tarda pas à répondre à ces avances.
+entente ne s'établit pas prochainement entre le gouvernement et les Polonais, ce ne sera pas la faute de ceux-ci. » L'empereur ne tarda pas à répondre à ces avances.
 En mars 1891, au diner parlementaire donné chez le
 ministre de Boeticher, il remercia les députés polonais
 présents d'avoir voté les crédits militaires. Peu après,
@@ -1929,7 +1929,7 @@ Le plus grand avantage que la politique d'entente,
 valut aux Polonais fut la nomination d'un des leurs,
 Stablewski, au siège archiépiscopal de Posen (1891).;
 Pour qui connaît l'influence immense qu'exerce l'archevêque de Posen-Gnesen et le prestige dont il jouit, la
-(1) Après la chute de Caprivi, toutes ces concessions furent retirees.
+(1) Après la chute de Caprivi, toutes ces concessions furent retirées.
 
 [p. 74] nomination d'un Polonais était un réel succès. Les
 archevêques de Gnesen étaient autrefois non seulement
@@ -2061,7 +2061,7 @@ Cette fois il brisait nettement avec la cour. Stablewski
 chercha en vain, en se faisant interviewer, à atténuer
 les choses. Ce fut la ruine définitive du parti de la
 conciliation. Du reste, la chute de Caprivi changea
-118 complètement la politique du gouvernement envers les
+complètement la politique du gouvernement envers les
 Polonais.
 Les débris du parti de la cour cherchèrent un refuge.
 ni dans le « parti national », parti d'opposition franche,
@@ -2101,7 +2101,7 @@ violentes.
 Deutsches Wochenblatt du avril et du 5 juillet 1394. Voyez aussi
 74 article de Tiedemann dans l''Ostmark,
 Un procès entre l''Ostmarkenverein et Delbrück ne fut évité que
-grâce à un accord (octobre 1904). 22008
+grâce à un accord (octobre 1904).
 
 [p. 80] Dès lors commence la lutte ardente, où tous les
 efforts tendent d'un côté à tuer une nationalité, de
@@ -2624,8 +2624,8 @@ exemplaires sur whatman sont tous recommandés et
 À chaque série au plus tard le 31 décembre qui suit
 ; l'achèvement de cette série; ainsi jusqu'au 31 décembre
 
-1906 on pouvait encore avoir pour vingt francs les dixneuf cahiers de la septième série complète.
+1906 on pouvait encore avoir pour vingt francs les dix-neuf cahiers de la septième série complète.
 A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins
 4 au total des prix marqués; ainsi depuis le premier
-janvier 1907 la septième série complète se vend quarantetrois francs.
+janvier 1907 la septième série complète se vend quarante-trois francs.

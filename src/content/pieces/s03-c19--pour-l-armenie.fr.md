@@ -657,7 +657,7 @@ la patte, je prends l'argent; quand l'argent ne peut pas
 jouer son rôle, c'est alors que je prends l'épée. » Ses
 parents, un certain Tahir agha entre autres, travaillent
 
-148 à son exemple: ils lèvent l'impôt, prennent sans payer
+à son exemple: ils lèvent l'impôt, prennent sans payer
 dans les boutiques les objets à leur gré, envahissent les maisons pendant la nuit et tuent les gens récalcitrants qui ne donnent pas assez vite l'argent caché.
 
 Mais aussi Zékhi a sa part du butin; il reçoit chaque
@@ -956,8 +956,7 @@ trois cents morts, les fédaïs quinze seulement.
 Mais après Le départ de la bande, les Kurdes se vengèrent terriblement sur le village de Khassdour: ils
 tuèrent plus de deux cents hommes, femmes et enfants,
 xiolèrent et enlevèrent toutes les jeunes filles, pillèrent
-les maisons et les deux églises de l'endroit, la grégo-
-—_…rienne et la catholique. Puis ils attaquèrent et
+les maisons et les deux églises de l'endroit, la grégorienne et la catholique. Puis ils attaquèrent et
 dévastèrent de même les villages avoisinants de Zekkan,
 Koschian, Amad, Eghin Tépé et Moilah Suleïman.
 Comme de coutume un iradé impérial survint aussitôt
@@ -1008,11 +1007,11 @@ venus d'Europe, ils levèrent le drapeau rouge dans la
 [p. 39] vallée de Kazanlikdéré. Le 30 octobre, ils obligeaient la
 garnison à capituler, et dès lors traitaient leurs prisonniers comme des amis.
 
-144 1 Je leur ai répondu que nous les considérions comme nos
+Je leur ai répondu que nous les considérions comme nos
 hôtes et qu'ils pouvaient être sûrs de leur vie et del'honneur
 de leurs femmes. Nous les avons placés dans les maisons
 — arméniennes, et nous avons rigoureusement ordonné aux
-182 combattants de ne pas toucher aux ornements et aux bijoux
+combattants de ne pas toucher aux ornements et aux bijoux
 dont les femmes turques étaient chargées; les Arméniennes
 leur firent, d'ailleurs, un accueil amical; elles leur distribuèrent des fruits, des confitures, et leur donnèrent à boire.
 Ce fut une journée de gloire et d'allégresse pour le peuple de Zeïtoun.
@@ -1049,7 +1048,7 @@ l'impôt foncier, délai de paiement.
 La note suivante était annexée à l'acte de reddition
 En ce qui concerne les garanties qu'Edhem pacha offre
 aux réfugiés, les consuls devront dresser avec les commissaires ottomans un acte spécial dans la forme qui leur
-paraîtra offrir le plus de sécurité. Ils en surveiïlleront euxmêmes l'exécution.
+paraîtra offrir le plus de sécurité. Ils en surveiïlleront eux-mêmes l'exécution.
 Au cours de l'insurrection, les Turcs avaient perdu
 20.000 hommes; les Zeïtouniotes 125 combattants et des
 milliers de victimes mortes de froid et de faim. Une
@@ -1431,7 +1430,7 @@ Arméniens. Il en est de même à Smyrne: si dans le
 haut commerce, la banque et le barreau il s'y trouve
 beaucoup d'Arméniens très riches, les terrassiers, portefaix, tailleurs, bouchers, etc.,sont aussi des Arméniens.
 
-Encore ces Arméniens des villes littorales ne peuventils pas être tenus comme les véritables et les plus nombreux représentants de la race: c'est sur les gens des
+Encore ces Arméniens des villes littorales ne peuvent-ils pas être tenus comme les véritables et les plus nombreux représentants de la race: c'est sur les gens des
 provinces et de l'intérieur qu'il la faut peser pour la
 juger justement. Elle est différente de l'espèce urbaine.
 
@@ -1919,7 +1918,7 @@ pour la cause se manifesta de façon touchante: dans
 un des villages traversés, une vieille femme tenant un
 enfant par la main s'en vint trouver le chef et le supplia
 d'adopter le petit: « Prenez-le, disait-elle, emmenez-le
-à avec vous et qu'il aille combattre avec vous. » Aïlleurs
+à avec vous et qu'il aille combattre avec vous. » Ailleurs
 une mère conduisit elle-même au camp son fils unique.
 Puis ce fut une femme de trente ans qui voulut être
 È enrôlée: « Je suis veuve, je n'ai qu'un enfant de cinq
@@ -1957,7 +1956,7 @@ acte aussi légitime. »
 de travaux forcés en Sibérie. Ils firent appel devant le
 tribunal de Tiflis: le premier jugement fut confirmé; et
 en dernier ressort, le Sénat de Pétersbourg prononça
-la même sentence. Aïnsi, après trois ans de prison
+la même sentence. Ainsi, après trois ans de prison
 préventive, les condamnés, au nombre de vingt-sept,
 furent dirigés vers la Sibérie orientale et l'île de
 Sakhaline. Quelques-uns d'entre eux sont encore à
@@ -2574,7 +2573,7 @@ En 1873, nouvelle tentative de ce Vasile Levski, au
 tombeau duquel les révolutionnaires de Sofia ont manifesté après les pendaisons d'Andrinople.
 
 ; et 763 Bulgares massacrés; après Klisoura, Batak,
-58 villages détruits et 1.500 « rebelles » égorgés en vingtsix jours, la grande insurrection éclata.
+58 villages détruits et 1.500 « rebelles » égorgés en vingt-six jours, la grande insurrection éclata.
 
 Trois ans plus tard, le sang des révolutionnaires [p. 94] bul-
 
@@ -3482,7 +3481,7 @@ gendarmerie et une milice locale sans distinction de race
 et de religion, organisée et commandée par des officiers à
 européens.
 
-Cf. Règlement organique du Mont Liban. Réglement
+Cf. Règlement organique du Mont Liban. Règlement
 organique de la Roumélie Orientale. Traité de Berlin,
 
 14° Un règlement rigoureusement uniforme pour le port
@@ -3531,7 +3530,7 @@ désastreuse et inique situation qui est faite à notre peuple.
 Nous protestons contre la systématique persécution dont
 notre peuple est l'objet, surtout ces quelques années, persécution érigée par la Sublime Porte en principe gouvernemental ayant pour seul but de faire disparaître les Arméniens de leur propre pays — fait abondamment prouvé
 d'un côté par les rapports des consuls et des correspondants
-de journaux européens et d'un autre par les rapports oflciels et les plaintes continuelles qui affluent au patriarcat
+de journaux européens et d'un autre par les rapports officiels et les plaintes continuelles qui affluent au patriarcat
 national.
 Nous protestons contre l'état de siège que subit notre
 pays depuis quelques années — siège qui est la source!
@@ -4320,7 +4319,7 @@ aux environs même du palais impérial.
 l'arrêter. Conduit au palais de Yildiz, ily a été accueilli.
 par les gens de service comme une de leurs connaissances.
 
-7. Deux Tures employés par des Européens, qui avaient
+7. Deux Turcs employés par des Européens, qui avaient
 disparu pendant les deux jours des massacres, ont déclaré
 à leur retour qu'ils avaient été réquisitionnés et armés de
 couteaux et de gourdins pour tuer des Arméniens.
@@ -4351,7 +4350,7 @@ soin de soumettre à une investigation spéciale.
 Menez 9, rue du Pont
 
 [p. 153] Comité de Rédaction
-Paraïit le 140 et le 25 de chaque mois
+Paraît le 140 et le 25 de chaque mois
 ADMINISTRATION: 10, rue Monsieur-le-Prince
 Ù Pro Armenia est destiné à faire connaître par des
 documents officiels et de nombreuses correspondances

@@ -79,6 +79,9 @@ No translation has run since v2. `translate-batch.ts` is not built.
      161 pieces, 40,757 stray marks/running heads out, 24,984 mends, 8,486 restorations; 110 pieces left alone (Wikisource, already clean, or archive.org text).
      Known error rate ~1% of mends (300 read; examples dites>dîtes). Still unsettled there: 41,137 spots, 17,812 where our own word looks wrong.
      One-off: do NOT re-run on corrected text (it overwrites raw/ia/collation-log.json, the undo log). Next: page_map, page_marks after any French edit.
+     **Second free pass 2026-12-25** (`scripts/unsettled.py`, `settle_french.py --apply`, dictionary = macOS French spell checker): 2,607 more changes in 151 pieces
+     (1,076 of them hyphens lost when lines were joined: euxmêmes, WaldeckRousseau). Most of the "17.8k wrong" were correct rare words, names or punctuation.
+     Really left: ~6,500 garbled spots on ~4,070 pages in 158 pieces, + ~2,100 unknown names/capitals. Those need the page images (costs money: test, price, ask).
      It cannot help text restored from archive.org (one reading only).
 
 **Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →

@@ -88,7 +88,7 @@ son père, vieil ouvrier aux allures ballantes, qui
 portait une valise assez lourde. Une jeune fille,
 Adeline, sa camarade, son amie, presque sa fiancée,
 l'accompagnait, appuyée à son bras droit.
-— Monte là, fitelle soudain, désignant, du doigt
+— Monte là, fit-elle soudain, désignant, du doigt
 un compartiment vide.
 Julien regarda, monta sans mot dire. Son père lui
 tendit la valise. Il la posa sur une banquette et se
@@ -353,7 +353,7 @@ pensée de réconfort.
 — J'aimerais mieux qu'il soit malade, et très
 malade, dit-elle, et qu'on me dise le nom de sa
 maladie. J'aimerais mieux qu'il soit tuberculeux.
-Je le soignerais alors, je le guérirais peutêtre... —
+Je le soignerais alors, je le guérirais peut-être... —
 C'est le cerveau qui est touché.
 La jeune fille semblait absorbée par son émotion.
 Et tout à coup avec un long sanglot qui lui rompit
@@ -657,7 +657,7 @@ Marot déjà levé pour sortir: je vous les ai racontés.
 La vie des révolutionnaires n'est pas riante, vous
 devez le savoir.
 Rudoul approuva d'un hochement de tête. Groslay, chagrin et décontenancé comme un enfant, marchait dans la salle.
-— C'est l'ignorance, répétaitil, c'est l'ignorance
+— C'est l'ignorance, répétait-il, c'est l'ignorance
 qui cause tout le mal. Mais voyez: nous avons ouvert notre université, personne n'y vient.
 — L'ignorance, fit Marot; croyez-vous? Les
 bourgeois savent le grec, l'orthographe et le latin:
@@ -822,7 +822,7 @@ une les tristesses de son état. Un bruit de pas montait de la rue. « Ils vont 
 pas. » Il lui semblait qu'il se fût déshonoré en
 concédant une si vulgaire démarche. « Je ne le dois
 pas », prononça-t-il avec fierté. Puis il songea:
-« Que faire alors? Me tuer peutêtre? » Il considéra
+« Que faire alors? Me tuer peut-être? » Il considéra
 cette nouvelle idée; il la considéra sans trouble,
 sans hâte, comme une chose ingénieuse et belle; il
 répéta, pour mieux goûter le son des mots: « Me
@@ -899,7 +899,7 @@ Quand tu seras poli! fit-elle.
 
 Son indignation était sincère, l'impériosité de
 
-Guinou ne l'était pas. IL baïssa les yeux; Adeline
+Guinou ne l'était pas. IL baissa les yeux; Adeline
 devina cet instant de faiblesse.
 
 — Julien, dit-elle, parle-moi; dis-moi depuis
@@ -992,7 +992,7 @@ Dorsel eut pitié d'elle.
 jamais détestée. Il avait eu l'imprudence de la cherAL 4 'FOl
 
 [p. 46] cher: l'ayant revue, et repris dans ses bras la faible
-habitude de vivre, il se trouvait sans force. Si ellemême fût revenue ce matin-là, Julien lui eût sans
+habitude de vivre, il se trouvait sans force. Si elle-même fût revenue ce matin-là, Julien lui eût sans
 doute confié le secret qu'il avait retenu la veille à
 grand peine. Il eût en pleurant tout avoué, tout promis comme un lâche enfant qui a peur.
 
@@ -1140,7 +1140,7 @@ même sans éprouver rien qu'un mouvement de
 
 colère. Il monta dans une rue voisine et, reconnaissant soudain la devanture mal éclairée d'un mastroquet, il s'arrêta, il regarda, il fut ému: c'était là que
 se réunissait le groupe anarchiste, c'était là qu'il était
-devenu anarchiste et heureux. Entre seize et dixhuit ans, il avait traversé ce rêve. Chaque soir,
+devenu anarchiste et heureux. Entre seize et dix-huit ans, il avait traversé ce rêve. Chaque soir,
 laissant gronder sa mère, silencieux comme pour
 
 une œuvre grande et mystérieuse, il filait au
@@ -1339,7 +1339,7 @@ Il trouva Dorsel assis devant sa table de travail, le ramena tout aussitôt : le
 
 [p. 62] pâle, relut plusieurs fois la lettre et demanda quelques explications; le patron n'en savait aucune.
 
-Dorsel obéit aux désirs de Guinou. Il reconnut le cadavre, fit prévenir Mégy et voulut prévenir luimême le père. En route il se dit plusieurs fois : Mégy le connaît, mieux que moi il aurait pu... Plusieurs fois, et sur l'escalier même, il se sentit faible au point de reculer. Mais il pensa qu'il devait en tout obéir à Guinou. Il sonna à la porte indiquée : une petite fille ouvrit, sans doute la sœur du mort. Son père n'était pas là : il travaillait encore, elle ne pouvait dire où, et ne rentrerait pas avant l'heure du dîner.
+Dorsel obéit aux désirs de Guinou. Il reconnut le cadavre, fit prévenir Mégy et voulut prévenir lui-même le père. En route il se dit plusieurs fois : Mégy le connaît, mieux que moi il aurait pu... Plusieurs fois, et sur l'escalier même, il se sentit faible au point de reculer. Mais il pensa qu'il devait en tout obéir à Guinou. Il sonna à la porte indiquée : une petite fille ouvrit, sans doute la sœur du mort. Son père n'était pas là : il travaillait encore, elle ne pouvait dire où, et ne rentrerait pas avant l'heure du dîner.
 
 Dorsel descendit, laissa à la concierge des explications très longues et une lettre, puis revint à l'hôtel et s'assit au chevet du mort qui était seul. Il portait contre lui, dans son portefeuille, le dur avertissement qu'il avait reçu. Le cadavre avait un air calme et la tête un peu retombée vers la droite, dans l'attitude où l'asphyxie l'avait surprise, comme si elle eût considéré sans haine ce visiteur qui était là.
 

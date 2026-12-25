@@ -167,7 +167,7 @@ Les Allemands procédant avec une méthode presque
 scientifique, il faut faire de même, et dans cette lutte à
 4 ‘vraiment digne d'être suivie de près, les chefs doivent
 être économistes et juristes avant d'être des politiciens.
-Dans les deux camps, les efforts de l'initiative privée 11104
+Dans les deux camps, les efforts de l'initiative privée
 sont remarquables. Mais sur ce terrain, ce sont les
 Polonais qui se sont organisés les premiers. «
 De bonne heure, ils ont compris la force que l'on ne
@@ -329,7 +329,7 @@ très avisée, on a évité d'englober dans cette vaste organisation toutes les 
 Mais le président de chaque association est membre de
 
 droit de la Fédération, dont le but est indiqué par le
-400 paragraphe 2 des statuts.
+paragraphe 2 des statuts.
 Assistance judiciaire, organisation d'assemblées populaires, relations avec la presse, enseignement du polonais, tels sont les points principaux du programme de
 cette fédération. Elle a créé des comités très actifs. L'un
 gère les fonds de Saint-Josaphat, dont les intérêts
@@ -387,7 +387,7 @@ sait revêtir des formes ingénieuses. Lors de la domination napoléonienne, les
 servis avantageusement des sociétés de gymnastique
 pour réveiller le sentiment national. Ce qui était louable
 au temps du père Jahn ne peut, en bonne justice, être
-à condamnäble lorsqu'il s'agit de Polonais.
+à condamnable lorsqu'il s'agit de Polonais.
 Ce n'est pas sans raison que le Sokol de Breslau fit
 consacrer son drapeau à Cracovie. Le calendrier édité
 par le Goniec Wielkopolski pour l'année 1897 indique; A
@@ -420,7 +420,7 @@ Allemands attendaient. En 1905, les délégués de la
 Fédération des Sokols, réunis à Posen, décidèrent,
 puisqu'on mettait obstacle à leurs exercices, de s'occuper de la renaissance polonaise par des cours de lecture, des conférences sur l'histoire nationale, etc.
 Il ne serait pas surprenant que le gouvernement
-n'interdise, un jour ou l'autre, les sociétés de gymnastique polonaises. Elles renaïîtraient alors sous une autre
+n'interdise, un jour ou l'autre, les sociétés de gymnastique polonaises. Elles renaîtraient alors sous une autre
 forme; voilà tout. Combien de ligues irlandaises ont
 été dissoutes! N'ont-elles pas toujours trouvé le moyen
 de ressusciter sous un autre nom?
@@ -525,7 +525,7 @@ Hi: le camp polonais. (1) Fircks se contentait du chiffre de
 45.000; il est vrai qu'il écrivait à une époque antérieure Il semble probable que le chiffre de 50.000 n'est pas
 
 exagéré. (2) Comme preuve de cette assimilation, il y a
-104 les nombreux Polonais portant des noms allemands. (3)
+les nombreux Polonais portant des noms allemands. (3)
 En 1884, dans les écoles primaires de la ville de Posen,
 À 79 enfants à noms allemands recevaient l'enseignement
 religieux en polonais, parce que leurs familles ne parlaient que cette langue. Très souvent les Allemands ont
@@ -641,8 +641,7 @@ gouvernement dans sa politique anti-polonaise et même
 trop hésitant.
 
 Cette société se constitua en automne 1894, peu après
-le fameux pèlerinage des Allemands de Posnanie à Var-
-‘#08 zin, auprès de Bismarck. Elle commença par s'appeler
+le fameux pèlerinage des Allemands de Posnanie à Varzin, auprès de Bismarck. Elle commença par s'appeler
 14 « Société pour le soutien du germanisme dans les
 Marches de l'Est ». (1) Mais ce nom un peu long fut remplacé, en 1900, par celui plus court de « Deutscher Ostmarkenverein » (Société allemande des Marches de
 l'Est). A la tête de cette organisation se trouvaient trois sul
@@ -848,7 +847,7 @@ mesure à semer la haine.,
 je Lors de sa fondation, l'ancien député polonais
 Dr. Skarzynski écrivit une brochure de protestation:
 Nasza sprawa (Notre cause). Les paroles que lui dicte
-104 son indignation sont vives, mais elles correspondent à
+son indignation sont vives, mais elles correspondent à
 la réalité :
 Des lèvres d'hommes d'État allemands, des lèvres de la
 majorité du Reichstag, dans la presse comme dans la littérature et l'histoire, retentit, du Rhin à la Wartha, sous le
@@ -962,11 +961,11 @@ avec leurs poules et leurs cochons. Voyez aussi la description burlesque d'un ha
 l'article violent des Dziennik Polski du 25 mai 1897.
 
 de la résistance du peuple polonais Faut TE
-[p. 146] presse qui est haïneux, (1) ce sont les actes des autorités qui deviennent de plus en plus... russes.
+[p. 146] presse qui est haineux, (1) ce sont les actes des autorités qui deviennent de plus en plus... russes.
 Les étudiants polonais de l'école technique de Dresde
 avaient formé une société, la « Letichia ». Cette société
-1148 fut dissoute, parce qu'elle n'avait pas participé au
-188 « Kommers » organisé par les étudiants allemands pour
+fut dissoute, parce qu'elle n'avait pas participé au
+« Kommers » organisé par les étudiants allemands pour
 fêter l'anniversaire de l'empereur. (2) Que dire de ces
 réjouissances de commande, de ces fêtes imposées, de
 cette hypocrisie ordonnée? Pas un Allemand n'a songé
@@ -980,7 +979,7 @@ Volksseitung, organe catholique allemand.
 :410 Quand il s'agit d'un journal polonais, les amendes
 sont beaucoup plus fortes; ce détail ne manque pas de
 saveur. Un article contre l'Association des Marches de
-140 l'Est coûte au Xuryer Poznanski 500 marks. Pour le
+l'Est coûte au Xuryer Poznanski 500 marks. Pour le
 même crime, le rédacteur du Goniec Wielkopolski,
 (à) La Kreuzseitung (15 janvier 1896) part en guerre parce que
 les programmes imprimés de concerts donnés à Posen comportent
@@ -1134,8 +1133,7 @@ conditions économiques des provinces orientales. Les
 Allemands l'ont compris sur le tard. Aussi se sont-ils
 mis fiévreusement au travail, compulsant les statistiques, faisant enquête sur enquête, nommant des commissions de spécialistes. De ce labeur est sorti un vaste (7510
 programme, très étudié, très solide, dont tous les points
-tendent au même but: augmenter le nombre des Alle- 2488
-mands, de manière à noyer l'élément polonais, à le submerger, pour arriver à l'engloutir. Tant que les Polo- CNPAU
+tendent au même but: augmenter le nombre des Allemands, de manière à noyer l'élément polonais, à le submerger, pour arriver à l'engloutir. Tant que les Polo- CNPAU
 nais formeront une majorité compacte, il n'y aura pas
 moyen de les germaniser.
 
@@ -1196,7 +1194,7 @@ sont pas moins misérables, si on les compare avec les
 provinces occidentales. La population est habituée à se
 1 (1) Das Forstwesen von Westpreussen. Voyez Vallentin: Ouvrage
 
-71008 cité, pages 34 et suivantes.
+cité, pages 34 et suivantes.
 
 4 [p. 153] passer de tout confort. Dans beaucoup de grands
 domaines, il n'y a ni lits ni même de couvertures pour
@@ -1398,7 +1396,7 @@ La commission, qui dépend directement du ministère
 
 de l'intérieur, comprend les deux présidents supérieurs
 
-1104 de la Posnanie et de la Prusse Occidentale, cinq commissaires représentant les principaux ministères, le président de la « Commission générale » de Bromberg, le
+de la Posnanie et de la Prusse Occidentale, cinq commissaires représentant les principaux ministères, le président de la « Commission générale » de Bromberg, le
 
 « “ape 06 » de Posen, plus cinq
 
@@ -1490,7 +1488,7 @@ fumier et d'engrais artificiels. Les fonds marécageux
 
 sont convertis en prés. Les routes sont empierrées; des
 
-184 1 chemins sont tracés ou régularisés. En même temps, il
+chemins sont tracés ou régularisés. En même temps, il
 s'agit de construire les bâtiments nécessaires, fermes,
 
 à De 1886 à fin septembre 1903, la commission a acquis
@@ -1770,8 +1768,7 @@ Il y a donc danger que les enfants ne se polonisent peu
 
 On a aussi fait remarquer que ces achats de terrains
 étaient une aubaine excellente pour les Polonais, qui
-peuvent se défaire à de bons prix de propriétés gre- À
-a. vées de lourdes hypothèques. Les Preussische Jahrf bächer (3) citent quinze Polonais, propriétaires de
+peuvent se défaire à de bons prix de propriétés grevées de lourdes hypothèques. Les Preussische Jahrf bächer (3) citent quinze Polonais, propriétaires de
 biens équestres, qui avec l'argent reçu de la Commission de colonisation ont immédiatement racheté des
 terres. Delbrück (4) raconte le cas suivant, qui est
 encore plus typique. Deux voisins, un Allemand et un

@@ -23,7 +23,7 @@ Supérieure.
 Je suis profondément heureux que des amis éprouvés
 garantissent ma défense. Ils me laissent ainsi le loisir
 de travailler. Nos abonnés trouveront annoncés dans ce
-cahier plusieurs moyens de travailler eflicacement. Nos
+cahier plusieurs moyens de travailler efficacement. Nos
 abonnés universitaires trouveront en particulier, page
 et suivantes, les éléments d'une action urgente.
 
@@ -187,7 +187,7 @@ Sibérie. — C'est avec un douloureux serrement de cœur
 que nous songeons à tous ceux qui, expulsés de l'Université
 ou incarcérés, ont perdu brusquement tout espoir d'avenir.
 
-D'accord avec nos professeurs, nous aflirmons que l'indépendance absolue de la juridiction universitaire peut seule
+D'accord avec nos professeurs, nous affirmons que l'indépendance absolue de la juridiction universitaire peut seule
 assurer l'ordre et la liberté dans les études, nécessaires aux
 progrès de la science et de la pensée. C'est pour l'existence
 même des Universités que vous luttez; professeurs et étudiants sont tous de cœur avec vous.
@@ -423,7 +423,7 @@ Russie, on a là-dessus un autre standard que nous) qu'à
 Les étudiants des autres Universités se solidarisèrent
 avec leurs camarades de Kiev. Ils tinrent des réunions,
 
-ou bien ils cessèrent simplement d'aller au cours. » Nouvelle série de répressions; l'abstention tombe ellemême sous le coup de l'oukase. A Pétersbourg, l'oukase
+ou bien ils cessèrent simplement d'aller au cours. » Nouvelle série de répressions; l'abstention tombe elle-même sous le coup de l'oukase. A Pétersbourg, l'oukase
 
 est appliqué une deuxième fois; avec plus de modération, avec quelque honte, semble-t-il, vingt-huit condamnations seulement.
 
@@ -627,7 +627,7 @@ de la Démocratie et de la République 1789 — 1804 A. AULARD Professeur à la 
 Ce livre est le premier en date qui mérite le nom
 d'histoire de la Révolution française. Extrait de l'avertissement
 [p. 26] Dans cette histoire politique de la Révolution française, je me propose de montrer comment les principes
-de la Déclaration des droiïts furent, de 1789 à 1804, mis
+de la Déclaration des droits furent, de 1789 à 1804, mis
 en œuvre dans les institutions, ou interprétés dans les
 discours, dans la presse, dans les actes des partis, dans
 les diverses manifestations de l'opinion publique. Deux,
@@ -745,7 +745,7 @@ seconde ou de troisième main. Pour l'histoire politique,
 
 [p. 30] si on la réduit aux faits que j'ai choisis, il est possible
 à un homme, en une vingtaine d'années, de lire les lois
-de la Révolution, les journaux influents, les correspondances, les délibérations, les discours, les procèsverbaux d'élection, la biographie des personnages qui
+de la Révolution, les journaux influents, les correspondances, les délibérations, les discours, les procès-verbaux d'élection, la biographie des personnages qui
 ont joué un rôle. Or, voilà un peu plus de vingt ans que
 j'ai entrepris cette lecture. J'ai commencé, en 1879, par
 étudier les discours des orateurs, et, depuis quinze ans,
@@ -792,7 +792,7 @@ et documents annexes. Deux volumes 10 francs
 l''Affaire Dreyfus. — La revision du procès à la Cour
 de cassation (27, 28 et 29 octobre 1898). Compte rendu
 sténographique extenso. Un volume 2 francs;
-l'Affaire Dreyfus. — La revision du procès. Enquéte
+l'Affaire Dreyfus. — La revision du procès. Enquête
 de la Cour de cassation. Instruction de la Chambre criminelle. Instruction des Chambres réunies. Pièces annexes.
 Deux gros volumes 7 francs; l'Affaire Dreyfus. — La revision du procès. Débats
 de la Cour de cassation. Rapport de M. Ballot-Beaupré,
@@ -1119,7 +1119,7 @@ jamais un sectaire.
 Ses opinions et ses sentiments conduisirent sa vie même.
 Il ne voulut point passer riche parmi les pauvres, et appliquant ses principes jusqu'en leurs extrêmes conséquences,
 il vécut à peu près comme un ouvrier. Sa famille indignée
-le combattit, ses chefs le méconnurent, ses amis le raiïllèrent. Il ne se laissa pas entamer. Mais c'était un de ces cœurs
+le combattit, ses chefs le méconnurent, ses amis le raillèrent. Il ne se laissa pas entamer. Mais c'était un de ces cœurs
 de fabrique trop fine qui ont besoin de l'amitié de ce quiles
 entoure. Il mourut de chagrin le »5 octobre 1900, âgé de
 trente et un ans.
@@ -1351,7 +1351,7 @@ en relation amicale et suivie avec la famille dont il a
 pris la charge; il va la voir chez elle, lui donne des conseils, des recommandations, l'aide dans ses démarches
 il lui prête sur l'honneur des sommes assez élevées, qui
 lui sont remises par le groupe ou section de quartier
-auquel il est aflilié. Quant aux renseignements dont le
+auquel il est affilié. Quant aux renseignements dont le
 visiteur a besoin pour découvrir des emplois ou donner
 des conseils, il les trouve au bureau central où sont
 organisés divers services: 1° de relations avec les
@@ -1447,7 +1447,7 @@ Lévy (Paris). — Jean Longuet (Paris). — A.
 Marpaux (Dijon). — Is. Marx (Paris). — Maurice Magre (Paris). — Marcel Mauss (Paris). — Octave Mirbeau (Paris). — Bernard
 Monod (Paris). — Anatole de Monzie (Paris). — A. Morizet
 (Paris). — Marins Moutet (Lyon). — Charles Péguy (Paris). — Fernand Pelloutier (Bruyères-de-Sèvres). — Eugène Petit
-(Paris). — Francis de Pressensé (Paris). — Ponard (SaintClaude). — P. Poux (Paris). — Docteur Rappoport (Paris).
+(Paris). — Francis de Pressensé (Paris). — Ponard (Saint-Claude). — P. Poux (Paris). — Docteur Rappoport (Paris).
 — Louis Révelin (Paris). — Albert Richard (Paris). — Jules
 
 dixième cahier de la deuxième série
@@ -1472,7 +1472,7 @@ Berxsren: Des forces de la Démocratie industrielle. —
 Démocratie industrielle et démocratie politique. — Démocratie et socialisme. — Edouard Berth: A propos de la
 lutte de classe. — Pauz DramaAs: Le cas Millerand, —
 Excecs: Lettres inédites sur la politique socialiste. —
-A. GRAZrADEI: La théorie du profit (réponsê à Jaurès). —
+A. GRAZrADEI: La théorie du profit (réponse à Jaurès). —
 
 J. Gozpsreix: La question de la dépopulation en France.
 — JEAN Jaurès: Bernstein et l'évolution de la méthode

@@ -602,7 +602,7 @@ comme l'a dit, sans une nuance même d'exagération, un
 des orateurs de la Chambre belge, « toute la population
 est organisée en vastes troupeaux d'esclaves travaillant
 sous l'empire de la menace et de la contrainte régime
-sous lequel la population disparaît. Comment en seraitil autrement?;
+sous lequel la population disparaît. Comment en serait-il autrement?;
 
 « Le droit d'imposer des contributions est un droit
 dont disposent les États », chantent en chœur les défenseurs du régime léopoldien. Qui le conteste? Mais où
@@ -866,7 +866,7 @@ otages. Après toutes les dénégations des années écoulées, après toutes ce
 jamais été tenues, après toute cette hécatombe de vies,
 sciemment sacrifiées au Moloch de la cupidité cynique,
 — nous sommes invités aujourd'hui à donner carte
-blanche sans contrôle aucun aux coupables euxmêmes!
+blanche sans contrôle aucun aux coupables eux-mêmes!
 Pour ma part, je refuse d'admettre une telle argumen-
 
 [p. 29] ( Il ne faut pas que le Congo français devienne une nouvelle galla. ai
@@ -932,9 +932,7 @@ aujourd'hui en pleine prospérité coloniale, il y a tant de;
 syndiqués, mais si peu de collectivistes. Une autre rai-.;
 son de la répugnance des socialistes à accepter la colonisation, raison plus extérieure, — je ne dis pas moins
 
-sérieuse, — ce sont les abus de pouvoir de la race colo-”
-
-1 nisante contre la race colonisée. Horrible danger, de
+sérieuse, — ce sont les abus de pouvoir de la race colonisante contre la race colonisée. Horrible danger, de
 nouveau, des généralisations à la française: ils vous
 disent que toute œuvre de colonisation porte avec elle
 
@@ -1018,9 +1016,9 @@ régime est mauvais? Justement à la quantité et au
 
 caractère des défaillances. Elles sont rares ailleurs, ici
 
-tellement fréquentes et de telle nature qu'il est impos-
+tellement fréquentes et de telle nature qu'il est [p. 34] impos-
 
-1114 [p. 34] sible de s'y tromper: le Congo belge est l'exemple
+sible de s'y tromper: le Congo belge est l'exemple
 d'une mauvaise colonie. (1) LIRE
 ES En quoi cela intéresse-t-il les Français? C'est qu'on a
 introduit dans notre Congo, un régime analogue qui a
@@ -1072,7 +1070,7 @@ Africaine, créée par Léopold II, roi des Belges, après
 les grandes explorations de Stanley, fut reconnue par
 tous les États civilisés comme formant un État Indé
 pendant. Cet Etat se déclarait « perpétuellement neutre »
-et il adhéraït à l'Acte général de la Conférence de Berlin, réunie sur l'initiative de M. de Bismarck. L'objet de
+et il adhérait à l'Acte général de la Conférence de Berlin, réunie sur l'initiative de M. de Bismarck. L'objet de
 cette conférence était d'établir une entente internationale sur le régime commercial des bassins du Niger et
 du Congo, et sur les obligations politiques et morales
 des puissances possédant des établissements dans
@@ -1638,8 +1636,8 @@ pour l'engager à s'opposer résolument à toute enquête. Ils
 l'ont complimenté de s'être rendu compte que si de pareils
 sophismes peuvent satisfaire ses amis, dans aucun pays du
 monde l'élite intellectuelle, qui guide et dirige l'opinion
-348 publique, ne pourrait comprendre et admettre qu'ayant
-raison, l'État du Congo parüt redouter l'occasion de le
+publique, ne pourrait comprendre et admettre qu'ayant
+raison, l'État du Congo parut redouter l'occasion de le
 prouver.
 Ces premières appréciations que la nouvelle de la mesure
 prise par l'État a provoquées ont certainement été inspi-!
@@ -1750,7 +1748,7 @@ traduction des témoignages, parce que la pudeur
 anglaise a empêché les journaux et les brochures d'en
 parler autrement qu'avec mystère. J'ai écrit à M. Morel
 pour lui dire qu'en France nous pourrions être moins
-réservés. Voici ce qu'il m'a répondu, — et peut-être estil bon de citer ce passage de sa lettre. Il est d'un tel
+réservés. Voici ce qu'il m'a répondu, — et peut-être est-il bon de citer ce passage de sa lettre. Il est d'un tel
 ton, d'un tel élan qu'il est difficile de croire, après
 lavoir entendu, qu'on puisse s'abuser sur la sincérité
 d'un tel homme:
@@ -1967,13 +1965,13 @@ l'expiration de leur contrat, le monopole d'acheter ce
 que les indigènes auront récolté, non pas celui de leur
 vendre seules des marchandises, qu'elles s'arrogent
 actuellement. L'étendue des territoires concédés sera
-400 fixé avec précision.
+fixé avec précision.
 Les fonctionnaires de l'État auront auprès d'elles le
 rôle de contrôleurs, et non pas d'agents dévoués à leurs
 intérêts par tous les moyens.
 La mission d'accomplir ces réformes sera confiée,
 non pas au roi Léopold II, mais à la Belgique elle-même. Et là-dessus, entendons-nous bien. On prête au
-roi Léopold, harcelé, acculé, l'intention de proposer luimême cette reprise, et de la faire à sa manière, c'est-à-dire en maintenant les abus qui lui sont profitables, à
+roi Léopold, harcelé, acculé, l'intention de proposer lui-même cette reprise, et de la faire à sa manière, c'est-à-dire en maintenant les abus qui lui sont profitables, à
 lui et à quelques intéressés. Ce ne serait alors qu'une
 façade neuve, plaquée sur les abominations de l'ancienne geôle. Il faut davantage, il faut la reprise par la
 Belgique, mais avec un régime assurant à l'indigène le
@@ -2363,7 +2361,7 @@ SACS le Congo léopoldien
 je R. [p. 80] — Oui, par exemple, les quarante heures de travail
 par mois qui sont censées être données à l'État sont une
 représentation absolument fausse de la vérité. La récolte!
-FER du bois à brüler, (1) à elle seule, prend plus de temps que
+FER du bois à brûler, (1) à elle seule, prend plus de temps que
 cela. Cette imposition à elle seule est suffisante sans
 d'autres impôts. Il y a très peu de canots.
 D. — M. Malfeyt dit qu'on a tort de prendre des canards,
@@ -2524,7 +2522,7 @@ des meurtres et des outrages, y compris le cannibalisme.:
 Puis nous passâmes à l'incarcération d'hommes, femmes et
 enfants, après quoi je fis remarquer à la Commission la
 destruction du village de Baringa et la famine partielle qui
-en fut la conséquence. Nous mentionnämes que des hommes,
+en fut la conséquence. Nous mentionnâmes que des hommes,
 des femmes et des enfants avaient été emprisonnés pour les
 forcer à créer une plantation de caoutchouc sur l'emplacement de leur ancien village, et que deux hommes avaient
 été tués durant le travail. Puis vinrent les irrégularités de
@@ -2645,7 +2643,7 @@ des sentinelles de l'A. B. I. R., il le nia, mais avoua que ses
 gens avaient percé de lances trois esclaves d'une sentinelle.
 Il raconte comment le Blanc lui a fait la guerre, et après la
 bataille, lui avait montré les cadavres de ses hommes en
-disant: « Maintenant tu vas apporter du caoutchouc, n'estce pas? » A quoi il répondit, « Oui. » Les cadavres furent
+disant: « Maintenant tu vas apporter du caoutchouc, n'est-ce pas? » A quoi il répondit, « Oui. » Les cadavres furent
 découpés et mangés par les combattants de M. Forcie. IL
 dit aussi qu'il avait reçu la chicotte et avait été emprisonné pot
 
@@ -2803,7 +2801,7 @@ et les visites récentes du juge Bosco. (1)
 Quand un officier de police vient à la Concession, c'est.:
 généralement à la requête de l'A.B.L.R., pour régler quelque
 palabre, et naturellement on ne lui laisse voir que ce que!
-lon veut. En général c'est parce que les indigènes n'apportent pas assez de caoutchouc, ou bien parce qu'un gardeforestier a été tué. On ne lui dit rien des difficultés qu'ont
+lon veut. En général c'est parce que les indigènes n'apportent pas assez de caoutchouc, ou bien parce qu'un garde-forestier a été tué. On ne lui dit rien des difficultés qu'ont
 les indigènes pour récolter le caoutchouc; des mauvais traitements dont ils sont l'objet, et du fait probable que la sentinelle a sans doute tué nombre de gens. Personne ne prend
 leur parti, à eux. Quand l'officier de police arrive avec ses
 soldats, le peuple croit que c'est pour combattre contre eux,
@@ -2991,7 +2989,7 @@ Nous lui donnâmes à manger et à boire, ce qu'il fit avec
 le Congo léopoldien
 ù [p. 98] avidité, mais la nourriture arrivait trop tard. IL mourut et
 fut enseveli par sa tribu. Un autre mourut à Boyéla; on n'a
-174 plus entendu parler des deux autres, — ils sont probablement morts dans la brousse en regagnant leurs foyers.
+plus entendu parler des deux autres, — ils sont probablement morts dans la brousse en regagnant leurs foyers.
 L. lors de la visite du juge Rossi. Nous en avons compté cent
 six qui ont passé près d'ici. Parmi eux se trouvaient des;.
 vieillards aux cheveux gris, de vieilles femmes, des mères
@@ -3375,7 +3373,7 @@ Refusa de donner des bananes aux sentinelles de en
 réclamaient, fut menacé par Bôngwalanga, et fusillé
 peu après.
 Sentinelles envoyées par Nina au village, les habitants s'enfuirent, laissant un garçon, Mpota, malade
-(sa femme) dans une hutte. Sentinelles le découvrirent, le jetèrent dans le feu et l'y laissérent périr.
+(sa femme) dans une hutte. Sentinelles le découvrirent, le jetèrent dans le feu et l'y laissèrent périr.
 Caoutchouc à Bassankusu; sept hommes emRE pendant environ trois semaines.*Le déunt fut battu par les sentinelles, et après avoir été
 libéré, mourut le jour de son arrivée au village.
 (sœur) Deux hommes emprisonnés par Nina, — le défunt et
@@ -3550,7 +3548,7 @@ le cadavre de son père.
 Vers le commencement de 1904, l'agent blanc à Boyeka
 (nom indigène Lokoka) envoya la sentinelle Eyoka au village de Nkoli chercher la quantité voulue de caoutchouc,:
 c'est-à-dire trente corbeilles. Cependant, un indigène s'étant
-échappé du village, il ne s'en trouvait que vingt-neuf. Làdessus, la sentinelle abattit un indigène nommé Lokambo;
+échappé du village, il ne s'en trouvait que vingt-neuf. Là-dessus, la sentinelle abattit un indigène nommé Lokambo;
 d'un coup de feu. Il ne mourut pas tout de suite, et les
 hommes du village le portèrent à l'agent en protestant.;
 Celui-ci répondit que la sentinelle avait fait son devoir, et
@@ -3908,7 +3906,7 @@ Ces juges devraient faire des visites périodiques dans les
 sections ou districts soumis à leur contrôle. Il ne devrait
 plus être permis aux officiers militaires, aux commissaires, etc., de prononcer des jugements arbitraires contre le
 peuple. Je citai, comme exemple de jugement capricieux, le
-cas de Nangumbé, rapporté dans le Congo Supplement de
+cas de Nangumbé, rapporté dans le Congo Supplément de
 juillet de la West African Mail. J'allais citer beaucoup
 d'autres cas, lorsque le président m'arrêta en disant que
 c'était un exemple caractéristique.;
@@ -3918,7 +3916,7 @@ vie, au lieu de ne rien faire dans les postes de l'État; cela”
 aiderait à diminuer les fardeaux du peuple. Les indigènes
 travaillent actuellement pour fournir de la nourriture aux
 soldats et à leurs femmes, qui les volent, les attaquent et
-les maltraitent chaque fois qu'ils en ont l'occasion. Je parlai des razzias et des mauvais traitements que j'avais moimême observés; je m'étais adressé à l'État et n'en avais
+les maltraitent chaque fois qu'ils en ont l'occasion. Je parlai des razzias et des mauvais traitements que j'avais moi-même observés; je m'étais adressé à l'État et n'en avais
 reçu aucun secours pour les indigènes; aussi avais-je agi
 de ma propre initiative et forcé les soldats à restituer le
 produit de leurs vols. La Commission approuva mon action.
@@ -4023,7 +4021,7 @@ chose. On peut dire qu'il en est de même dans le cas de
 M. Scrivener et d'autres, dans leurs domaines relatifs. De
 sorte que les quinze ou vingt missionnaires qui se sont
 plaints en représentent en réalité le triple.
-De plus, il est dit que nous accusons le peuple belge luimême. Cela est faux, car au service de l'État se trouvent
+De plus, il est dit que nous accusons le peuple belge lui-même. Cela est faux, car au service de l'État se trouvent
 [p. 134] des Italiens, des Suédois, des Danois, etc., etc., et en général
 nous ne connaissons les blancs que sous leurs sobriquets
 indigènes, sans savoir, par conséquent, à quelle nationalité
@@ -4075,7 +4073,7 @@ sommes pas des agents politiques, et nous ne nous soucions
 pas de ceux qui gouvernent le pays, pourvu que nous ayons
 la liberté de mener à bien notre œuvre religieuse, et que les;
 indigènes soient traités avec justice et équité en toutes
-choses. Mais lorsque nous les voyons écrasés, que devonsnous faire? En appeler à l'administration du Congo? Nous
+choses. Mais lorsque nous les voyons écrasés, que devons-nous faire? En appeler à l'administration du Congo? Nous
 l'avons fait, et nous avons perdu notre temps, notre papier
 et nos timbres. Que devons-nous faire? Rester tranquilles,
 parce que nous sommes censés être en pays étranger? Mais
@@ -4126,7 +4124,7 @@ pour voir s'il exagérait, mais tous mes efforts ne réussirent
 qu'à me convaincre que sous certains rapports son récit
 était au-dessous de la vérité.
 Ses gens furent soit pendus, soit égorgés, soit tués à
-coups de lance, mais surtout à coups de fusil. Quelquesunes des femmes furent suppliciées en leur perçant l'utérus;
+coups de lance, mais surtout à coups de fusil. Quelques-unes des femmes furent suppliciées en leur perçant l'utérus;
 au moyen d'un pieu enfoncé dans le vagin. J'avais connaissance de cas pareils, mais afin de l'éprouver, je lui demandai de citer un exemple: « Ils ont tué ma fille Nsinga de
 cette manière; j'ai trouvé le pieu enfoncé dans son corps. »
 Il cita beaucoup d'autres cas de terrible brutalité, de torture et de meurtre, que je ne veux pas répéter, non par
@@ -4435,7 +4433,7 @@ quantité insuffisante. Les Commissaires avaient déclaré que
 . VA. B. I. R. n'avait pas le pouvoir d'envoyer des hommes
 armés dans les villes pour y fouetter les gens et les chasser
 [p. 148] dans la forêt à la recherche du caoutchouc; c'étaient simplement des « gardes forestiers » et rien de plus. Quand
-nous attiràmes l'attention de M. Delvaux sur ce fait, il s'en
+nous attirâmes l'attention de M. Delvaux sur ce fait, il s'en
 moqua et dit que le nom ne voulait rien dire; qu'on pouvait
 appeler les gardes par un nom ou par un autre. Nous fîmes
 remarquer que les indigènes n'étaient pas forcés de payer
@@ -4496,7 +4494,7 @@ des le Congo léopoldin
 parce que vous vendez de la viande aux missionnaires et
 que vous ne travaillez pas le caoutchouc « lankesa la
 lokolo » (jour et nuit); nous viendrons tuer beaucoup:
-d'entre vous et nous yous exterminerons, »
+d'entre vous et nous vous exterminerons, »
 Permettez-moi de faire les observations suivantes
 1.— Nous avons cru comprendre que selon la Commission
 d'enquête, le devoir des « gardes-forestiers » était de protéger les vignes, et non de forcer les indigènes à aller dans
@@ -4811,7 +4809,7 @@ production forcée de vastes quantités de caoutchouc. C'est
 une pratique que l'on ne semble en aucune façon désirer de
 faire disparaître, puisque le Gouverneur général de l'État
 du Congo actuel, le baron Wahis, qui a été réintégré dans
-ses fonctions et possède le pouvoir exécutif suprême, a luimême autorisé par écrit (1) des pratiques déclarées « illégales » et parfois même punies de court emprisonnement,
+ses fonctions et possède le pouvoir exécutif suprême, a lui-même autorisé par écrit (1) des pratiques déclarées « illégales » et parfois même punies de court emprisonnement,
 dans le cas de fonctionnaires subalternes, mais autorisées
 et encouragées par le Pouvoir Exécutif lui-même.
 Voici d'ailleurs d'autres documents qui jettent une lumière.

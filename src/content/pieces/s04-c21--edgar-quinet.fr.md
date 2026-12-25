@@ -342,8 +342,8 @@ n'a pas d'autre sens, elle n'a pas d'autre fin. Tous les
 peuples connaîtront un jour la liberté et la démocratie,
 la liberté par la démocratie. La France a été la première àles connaître, à les expérimenter. Elle a souffert,
 au cours de ces expériences. Elle souffrira encore. Mais
-elle remplira sa tâche jusqu'au bout. La Révolution Rise ce
-française se continue dans les cœurs, comme dans les Rens 1%
+elle remplira sa tâche jusqu'au bout. La Révolution
+française se continue dans les cœurs, comme dans les
 faits. Or la Révolution, loin d'être la négation du
 christianisme, constitue l'une des « époques » de son
 développement. La Révolution amène au jour, plus net,
@@ -423,7 +423,7 @@ obligé de maudire la croyance juive? Qui enseignera à
 Luther l'amour du papiste? Est-ce Luther? Qui enseignera au papiste l'amour de Luther? Est-ce le Pape?
 Il faut pourtant que ces trois ou quatre mondes, dont: À
 la loi est de s'exécrer mutuellement, soient réunis
-dans une même amilié. Qui fera ce miracle? Qui réunira ces trois ennemis acharnés, irréconciliables? Évidemment, un principe supérieur et plus universel, Ce
+dans une même amitié. Qui fera ce miracle? Qui réunira ces trois ennemis acharnés, irréconciliables? Évidemment, un principe supérieur et plus universel, Ce
 
 [p. 22] principe, qui n'est celui d'aucune église, voilà la pierre bi:
 3% de fondation de l'enseignement laïque. » (1) RER.
@@ -465,8 +465,7 @@ maîtres de Port-Royal; depuis Rousseau et Kant, jusqu'à Fræbel et Pestalozzi;
 et Bain, — sans oublier le vieux Comenius, — ont été
 vantés, prônés, célébrés dans ces dernières années.
 Seul, Quinet a été oublié. Notre pays n'a pas l'air de
-se douter qu'il possède en Quinet un éducateur incom- 1 <a:
-parable.
+se douter qu'il possède en Quinet un éducateur incomparable.
 Si la voix de Quinet eût été écoutée, cette conception
 de l'école laïque et de la morale laïque aurait pénétré,
 il y a plus d'un demi-siècle, dans nos lois.
@@ -537,7 +536,7 @@ son successeur. Avisant un volume sur une étagère, il
 
 : l'IRORS Henng Michel: "17" 0 NES
 
-[p. 26] le prit, en disant au nouveau ministre: « Celuï-là, je
+[p. 26] le prit, en disant au nouveau ministre: « Celui-là, je
 l'emporte, c'est mon bréviaire. » C'était un volume
 Qu'est-ce enfin que l'esprit laïque, tel que Quinet le
 conçoit ? «
@@ -574,7 +573,7 @@ comptait tirer quelque chose de son manuscrit. Les circonstances l'en ont empêc
 livres, quel qu'en soit le sujet, si éloigné qu'il puisse
 sembler de ce sujet-là, tournent autour de la notion de
 personnalité, ou y prennent leur point d'appui. C'est
-par la claire vue du rôle dévolu à la personnalité 2408
+par la claire vue du rôle dévolu à la personnalité
 humaine qu'Edgar Quinet échappe à une sorte d'ivresse panthéiste, où l'entraînait son admiration pour
 Herder. Et c'est en faisant intervenir la personnalité
 humaine, qu'il donne plus de consistance et de rigueur
@@ -659,7 +658,7 @@ Channing, — la notion que le dix-huitième siècle français s'était faite du
 s'attachait surtout au progrès de l'intelligence, au proVEo., grès des moyens de connaître et des données de la
 connaissance. Il devait entraîner, comme conséquence
 première, l'amélioration matérielle de la condition
-“430 humaine, comme conséquence ultérieure, quoique:
+humaine, comme conséquence ultérieure, quoique:
 ; directe encore, le perfectionnement moral de l'homme
 Edgar Quinet se soucie peu, et même, à vrai dire, il se
 soucie trop peu, en son ascétisme, des satisfactions
@@ -679,11 +678,11 @@ la conscience aura ordonné elle-même et sanctionné
 toutes les relations établies entre les citoyens, les relations économiques, autant que les relations spirituelles ?
 Edgar Quinet a droit à une consécration solennelle.
 Il y a droit de par son œuvre, et de par sa vie.
-Il y a droit aussi à titre de réparation nationale. Quinet est +510
+Il y a droit aussi à titre de réparation nationale. Quinet est
 mort en pleine période de réaction. $es funérailles n'ont
 eu aucun caractère officiel. Le bureau de l'Assemblée,
 qui aurait dû y assister, s'est abstenu. Quinet, constant
-aux convictions de toute sa vie, avait voulu être enterré +200
+aux convictions de toute sa vie, avait voulu être enterré
 civilement. Le gouvernement de la République, en conviant les grands corps de l'État au Panthéon, le 17 février 1903, ne fera qu'acquitter, bien tard, une dette
 sacrée. Dès la première heure de l'exil, Quinet disait à
 sa patrie, sans se plaindre, stoïquement: « Tu as été
@@ -794,7 +793,7 @@ Le charmant jeune homme s'établit à Paris et tous
 les mondes le fêtèrent. Il fréquenta madame Récamier et.
 : 48 son petit cercle, M. de Gérando et les philhellènes, et
 toute la société libérale du « Globe », depuis Guizot
-514 jusqu'à Sainte-Beuve et Pierre Leroux. Mais le plus:
+jusqu'à Sainte-Beuve et Pierre Leroux. Mais le plus:
 ME souvent il dînait chez Michelet qui, mal portant et
 casanier, sortait peu. « Si je ne te dis rien de lui,
 
@@ -833,7 +832,7 @@ Quoique très avare de son temps, il avait pris en main
 l'administration financière de ses publications et tenait »
 ! sa comptabilité avec le soin minutieux qu'il mettait à
 toutes choses. Les caractères de Michelet et de Quinet
-divergeaient en mürissant, et leur amitié n'en était pas-_
+divergeaient en mûrissant, et leur amitié n'en était pas-_
 Un. diminuée: au contraire, ils semblaient prendre plaisir …
 Enfin, en 1838, le gouvernement alors plus favorable
 au libéralisme offrit à Quinet une chaire à Lyon.:
@@ -1031,7 +1030,7 @@ mais Quinet et Michelet, rendus casaniers par l'âge,
 restaient seuls à causer dans le verger dont la pente
 allait glissant jusque sous les eaux bleues du lac. Ils
 s'entretenaient d'histoire naturelle, leur dernière et
-commune passion, aussi heureux que lorsque, à vingtcinq ans, à l'aurore du siècle, ils dissertaient sur le
+commune passion, aussi heureux que lorsque, à vingt-cinq ans, à l'aurore du siècle, ils dissertaient sur le
 progrès dans l'histoire humaine. En 1827, Quinet avait
 écrit à Michelet: « C'est par l'histoire que notre pays
 doit se calmer, se fortifier; c'est elle qui doit ramener
@@ -1063,7 +1062,7 @@ que l'Oiseau, l'Insecte, étaient ses œuvres. Quinet avait
 son éternel malade.
 Quinet publiait à ce moment même son histoire de la
 Révolution, qui est une œuvre belle, mais amère. Il
-s'était demandé pourquoi, malgré l'effort de 1789, la 2100
+s'était demandé pourquoi, malgré l'effort de 1789, la
 France était restée déséquilibrée au point d'accepter la
 dictature de Napoléon II, et il avait cherché dans la
 Révolution même une faute initiale. IL avait écrit
@@ -1084,7 +1083,7 @@ jusqu'au dix-neuvième siècle. Un grand dîner fut offert
 à l'illustre ménage et Quinet, avec une émotion extrême,
 porta un toast à son ami: « Je bois à une chose immortelle, l'Histoire de France; le monument est achevé! »
 Peut-être y eut-il dans cette émotion, non certes de
-l'envie, mais un retour un peu mélancolique sur soimême, une inquiétude pour les pauvres livres disparates
+l'envie, mais un retour un peu mélancolique sur soi-même, une inquiétude pour les pauvres livres disparates
 qu'il laissait, un regret enfin pour sa popularité et sa
 gloire compromises parce qu'il avait donné la meilleure
 de ses peines, non à une œuvre écrite, mais à une
@@ -1098,7 +1097,7 @@ sensibles à l'exilé. Celui-ci croyait bien deviner quelle;:
 force étrangère lui prenait son faible ami. Mais que
 pouvait-il contre elle? « Nous sommes unis, cher ami,
 et nous devons rester unis. répondait-il avec tendresse;
-aimons-nous et serrons-nous contre ce nouveau soufile CORTE
+aimons-nous et serrons-nous contre ce nouveau souffle CORTE
 de réaction déchaînée.… » Il écrivit à plusieurs reprises,
 et ses lettres étaient longues, — trop longues même.
 Leur dimension trahissait l'ennui de l'exil. Michelet
@@ -1393,7 +1392,7 @@ Veytaux, devant le grandiose décor des Alpes. Quand
 M. Buisson, l'autre jour, répondait au président du Conseil, il ne faisait que reproduire ces fortes paroles de
 ; Quinet: « Voulez-vous affranchir l'enseignement laïque?
 Osez affirmer ce que trois siècles ont affirmé avant
-À vous: qu'il se suffit à lui-même, qu'il existe par luimême, qu'il est lui-même croyance et science. Nulle
+À vous: qu'il se suffit à lui-même, qu'il existe par lui-même, qu'il est lui-même croyance et science. Nulle
 mesure fiscale, matérielle, administrative, ne peut le
 dispenser de cet acte de foi. »
 Un acte de foi: c'est sur ces mots que logiquement
@@ -2084,7 +2083,7 @@ et qui ne sont pas encore entièrement recensés.
 Tome I. — Le Génie des Religions; l'Origine des Dieux.
 Tome IL. — Les Jésuites; l'Ultramontanisme. ARE.
 Tome HI. — Le Christianisme et la Révolution française. se
-Tome VI. — Marnix de Sainte-Aldegonde; Philosophie 1140
+Tome VI. — Marnix de Sainte-Aldegonde; Philosophie
 de l'Histoire de France.
 Tome VII. — Les Roumains; Allemagne et Italie.:
 Tome VIII. — Premiers Travaux; Introduction à la Philosophie de l'Histoire de l'Humanité; Essai sur Herder; 1100

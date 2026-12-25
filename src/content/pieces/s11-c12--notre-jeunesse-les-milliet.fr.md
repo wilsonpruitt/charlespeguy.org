@@ -576,8 +576,7 @@ dans la même période, qu'elles parcourent ensemble le:
 même long palier. C'est qu'elles mènent la même vie, au
 fond, la même diète. Là-dessus les républicains et les
 monarchistes font des raisonnements contraires, le
-même raisonnement contraire, ils font des raisonne- -
-É. ments conjugués. Nous au contraire, nous autres, nous
+même raisonnement contraire, ils font des raisonnements conjugués. Nous au contraire, nous autres, nous
 plaçant sur un tout autre terrain, descendant sur un
 tout autre plan, essayant d'atteindre à de tout autres
 profondeurs, nous pensons, nous croyons au contraire
@@ -665,7 +664,7 @@ demeurent des républicains; que les républicains soient
 des républicains.
 Et j'ajouterai, et ce ne sera pas seulement pour la
 symétrie, complémentairement j'ajoute: que les royalistes soient, demeurent des royalistes. Or
-c'est peutêtre ce qu'ils ne font pas en ce moment-ci même, où très
+c'est peut-être ce qu'ils ne font pas en ce moment-ci même, où très
 sincèrement ils croient le faire le plus, l'être le plus.
 Vous nous parlez toujours de la dégradation républicaine. N'y a-t-il point eu, par le même mouvement,
 n'y a-t-il point une dégradation monarchiste, une dégradaplus qu'analogue. C'est-à-dire, proprement parlant, une
@@ -1343,7 +1342,7 @@ des grands déchirements mystiques. Ils créent ainsi des:
 Nous en avons eu un exemple éminent dans cette;
 immortelle affaire Dreyfus continuée en affaire Dreyfusisme. S'il y en eut une qui sauta par dessus son point
 de discernement, ce fut celle-là. Elle offre, avec une
-perfection peut-être unique, comme une réussite peutêtre unique, comme un exemple unique, presque comme
+perfection peut-être unique, comme une réussite peut-être unique, comme un exemple unique, presque comme
 un modèle un raccourci unique généralement de ce que
 c'est que la dégradation, l'abaissement d'une action
 humaine, mais non pas seulement cela: particulièrement, proprement un raccourci unique, (comme) une
@@ -1398,7 +1397,7 @@ pour l'autre, et que des peuples tout entiers, tant
 presque totalité soient marqués au contraire pour le
 silence et l'ombre, pour la nuit et le silence, pour tomber dans un silence, ne se lèvent que pour tomber, c'est
 un mystère que nous ne voyons pas, comme tous les plus
-grands mystères, précisément parce que nous y baïgnons, comme dans tous les plus grands mystères;
+grands mystères, précisément parce que nous y baignons, comme dans tous les plus grands mystères;
 enfin qu'il y ait non seulement des hommes et pour ainsi
 dire des dieux temporellement élus, mais des peuples
 entiers temporellement élus et peut-être plus, c'est certainement peut-être le plus grand mystère de l'événement, le plus poignant problème de l'histoire. Qu'il y
@@ -1509,7 +1508,7 @@ On peut commencer demain matin la publication de
 mes œuvres complètes. On pourrait même y ajouter la
 publication de mes propos, de mes paroles complètes.
 Il n'y a pas, dans tous ces vieux cahiers, un mot que
-je changeraïis, excepté quatre ou cinq mots que je;
+je changerais, excepté quatre ou cinq mots que je;
 connais bien, sept ou huit mots de théologie qui pour- à
 5 raient donner matière à un malentendu, être interprétés
 à contre-sens, parce qu'ils sont au style indirect et que l'on ne voit pas assez dans la phrase qu'ils sont au style
@@ -1555,7 +1554,7 @@ pour cela que quand je lisais en épreuves le cahier de
 notre collaborateur je voyais venir ce malentendu, je
 voyais prendre corps ce contre-sens. Je voyais poindre
 ce double sens et la confusion de ce double sens. C'est
-pour cela que j'avais une sourde révolte, sourde naturellement parce que je ne suis pas éloquent. Je ronchonnaïs, je marmonnais, je marmottais, tout en lisant
+pour cela que j'avais une sourde révolte, sourde naturellement parce que je ne suis pas éloquent. Je ronchonnais, je marmonnais, je marmottais, tout en lisant
 mes épreuves, et plus je trouvais que le cahier est beau,
 plus je trouvais qu'il est bon, plus.je me révoltais. Parce
 que plus je pensais qu'il serait écouté. Plus je pensais
@@ -1877,7 +1876,7 @@ une bonne plaine, bien grasse, où coulent les ruisseaux:
 de lait et de miel, il ne demande qu'à ne pas remonter
 sur la montagne, cette montagne fût-elle la montagne
 de Moïse. Israël a fourni des prophètes innombrables;:
-plus que cela elle est elle-même prophète, elle est ellemême la race prophétique. Toute entière, en un seul
+plus que cela elle est elle-même prophète, elle est elle-même la race prophétique. Toute entière, en un seul
 corps, un seul prophète. Mais enfin elle ne demande que;
 ceci: c'est de ne pas donner matière aux prophètes à
 s'exercer. Elle sait ce que ça coûte. Instinctivement,
@@ -2308,7 +2307,7 @@ L'honneur d'avoir fait l'affaire Dreyfus lui collait aux
 pas une revue n'acceptait, ne tolérait sa signature. On
 eût pris peut-être à la rigueur un peu de sa copie, en la
 maquillant, en l'avachissant, en la sucrant. Surtout en
-284;. enlevant, en effaçant cette diablesse de signature. Il
+enlevant, en effaçant cette diablesse de signature. Il
 revenait naturellement vers nous. Il n'y avait plus
 qu'aux cahiers qu'il pût parler, écrire, publier, — causer
 même. Quand on faisait des pourparlers pour créer un
@@ -2341,7 +2340,7 @@ silence plus sourd, plus obstiné. Quelques-uns, dans la
 criminelle pénombre de l'arrière-pensée, commençaient.
 à laisser se penser en eux qu'il était peut-être bien
 heureux, qu'il mourait peut-être juste à temps pour
-sa gloire. Quelques-uns le pensaient peut-être, quelquesuns le pensaient sans doute. Le fait est, il faut
+sa gloire. Quelques-uns le pensaient peut-être, quelques-uns le pensaient sans doute. Le fait est, il faut
 lui rendre cette justice qu'il mourait opportunément,
 commodément pour beaucoup. Presque pour tout le
 monde. Quelques personnes qu'il avait fait abonner
@@ -2352,10 +2351,10 @@ pendant l'affaire Dreyfus, comme on disait déjà. Nous
 reçûmes le désabonnement de M. Louis Louis-Dreyfus
 dans la quinzaine ou dans le mois, peut-être dans la
 semaine qui suivit la mort de Bernard-Lazare.
-Ceux qu'il avait sauvés étaient les plus pressés. Luimême le savait très bien. On a beau savoir aussi que
+Ceux qu'il avait sauvés étaient les plus pressés. Lui-même le savait très bien. On a beau savoir aussi que
 c'est la règle. A chaque fois c'est toujours nouveau. Et:
 , c'est toujours dur à avaler.
-Lui-même ïil ne se faisait aucune illusion sur les
+Lui-même il ne se faisait aucune illusion sur les
 hommes qu'il avait défendus. Il voyait partout les politiques, les hommes politiques arriver, dévorer tout,
 dévorer, déshonorer son œuvre. Je dirai tout ce qu'il
 m'a dit. Il atteignait, il obtenait une profondeur de
@@ -2479,7 +2478,7 @@ seuls, qu'il n'y a que nous qui depuis quinze ans ayons:
 cette mystique. Là était notre force. Et aujourd'hui,
 obscure avec nous, ignorée avec nous, conservée avec
 
-2258 [p. 91] nous, par nos soins, aujourd'hui par nos soins, avec;
+[p. 91] nous, par nos soins, aujourd'hui par nos soins, avec;
 nous cette mystique naturellement apparaît.
 Elle était notre force, à nous autres faibles, à nous
 autres pauvres. La mystique est la force invincible des
@@ -2551,7 +2550,7 @@ cet honneur n'ont point à demander pardon pour ceux
 qui l'ont suivi, qui le suivent.
 Quand de loin en loin je viens en relations avec
 quelqu'un de ces anciens adversaires, je lui dis: Vous
-243 ne nous connaissez pas. Vous ne nous soupçonnez peutêtre pas. Vous en avez le droit. Tant des nôtres ne
+ne nous connaissez pas. Vous ne nous soupçonnez peut-être pas. Vous en avez le droit. Tant des nôtres ne
 nous connaissent pas. Nos politiciens ont tout fait pour
 nous dérober à vous, pour nous masquer à vous, pour
 nous désavouer, pour nous renier, pour nous trahir,
@@ -2858,7 +2857,7 @@ deux origines. Premièrement, par une sorte d'équilibre,
 de balancement, d'équité, d'égalité, de justice, de santé
 politiques, de répartition équitable il ne voulait pas
 qu'on fit aux autres ce que les autres vous avaient fait,
-mais qu'on ne voulait pas qu'ils vous fissent. Les cléricaux nous ont embétés pendant des années, disait-il, et
+mais qu'on ne voulait pas qu'ils vous fissent. Les cléricaux nous ont embêtés pendant des années, disait-il, et
 plus énergiquement encore, il ne s'agit pas à présent
 d'embéter les catholiques. On n'a jamais vu un Juif
 aussi peu partisan, aussi peu pensant, aussi peu concevant du talion. Il ne voulait pas rendre précisément le
@@ -3017,12 +3016,12 @@ maladie forcenée. Qui ne fût point le couronnement de
 cette cruauté. On lui avait conté des histoires sur sa
 maladie, des histoires et des histoires. Qu'en croyait-il? 11 faisait, comme tout le monde, semblant de les
 
-croire. Qu'en croyaitil, c'est le secret des morts.
+croire. Qu'en croyait-il, c'est le secret des morts.
 Morientium mortuorum. Dans cette incurable
 lâcheté du monde moderne, où nous osons tout dire à
 É lhomme, excepté ce qui l'intéresse, où nous n'osons
 pas dire à l'homme la plus grande nouvelle, la nouvelle
-de la seule grande échéance nous avons menti nousmêmes tant de fois, nous avons tant menti à tant de
+de la seule grande échéance nous avons menti nous-mêmes tant de fois, nous avons tant menti à tant de
 mourants et à tant de morts qu'il faut bien espérer que:
 quand c'est notre tour nous ne croyons pas nous-mêmes
 
@@ -3130,7 +3129,7 @@ pour le niveau de la justice.
 Je le regardais donc ce matin-là. 7, rue de Florence.:
 Et je l'écoutais. J'étais assis au pied de son lit à gauche
 comme un disciple fidèle. Tant de douceur, tant de
-mansuétude dans une si cruelle situation me [p. 113] désarmaït, me dépassait. Tant de douceur pour ainsi dire
+mansuétude dans une si cruelle situation me [p. 113] désarmait, me dépassait. Tant de douceur pour ainsi dire
 inexpiable. J'écoutais dans une piété, dans un demi-
 ; 4 silence respectueux, affectueux, ne lui fournissant que
 le propos pour se soutenir. Le Beethoven de Romain
@@ -3298,7 +3297,7 @@ ait jamais eu de cette règle générale que nous posions
 plus haut.
 On pourrait même dire que l'affaire Dreyfus fut un
 
-beau cas de religion, de mouvement religieux, de [p. 118] commencement, d'origine de religion, un Cas rare, peutêtre un cas unique.
+beau cas de religion, de mouvement religieux, de [p. 118] commencement, d'origine de religion, un Cas rare, peut-être un cas unique.
 La mystique dreyfusiste enfin fut pour nous essentiellement une crise de (la) mystique française. Cette
 affaire fut pour nous et par nous très exactement dans
 la ligne française. Comme elle avait été très exactement
@@ -3341,7 +3340,7 @@ famille et quelques très rares personnes exceptées), on
 peut dire qu'elle monta, qu'à travers des soubresauts
 de toute sorte, des fluctuations politiques et historiques
 comme il ne manque jamais de s'en produire pour ces
-7260 sortes de courbes elle monta constamment jusqu'au
+sortes de courbes elle monta constamment jusqu'au
 jour où le bateau qui ramenait Dreyfus en France introduisit parmi nous le corps même du débat. Dès lors,
 malgré les apparences, malgré un palier apparent,
 malgré une apparence d'horizontalité, en réalité elle
@@ -3376,7 +3375,7 @@ croissants et l'extinction finale, l'extinction historique.
 ; qu'il y a de remarquable, c'est combien cette situation, ce palier intermédiaire est commode, du pays coupé
 en deux, combien nous nous y sommes arrêtés complaisamment, commodément, à la montée, comment, combien nous nous y sommes retrouvés aisément, rapidement à la descente. Commodément. Combien nous nous y
 mouvions aisément, naturellement à la montée, en pleine
-bataille, combien nous y bataiïllions aisément, naturellement, comme chez nous, et combien nous nous y sommes
+bataille, combien nous y bataillions aisément, naturellement, comme chez nous, et combien nous nous y sommes
 même attardés. Et combien au retour, à la descente.
 
 [p. 121] nous l'avons retrouvé aisément, combien rapidement
@@ -3451,7 +3450,7 @@ dans l'application combiste de cette loi; créant ainsi
 cette illusion, politique, que le mouvement dreyfusiste
 était un mouvement antichrétien; il ne nous trahissait
 pas seulement, il ne nous faisait pas seulement dévier,
-il nous déshonoraïit. Il ne faut jamais oublier que le
+il nous déshonorait. Il ne faut jamais oublier que le
 combisme, le système combiste, la tyrannie combiste,:
 d'où sont venus tous ces maux, a été une invention de
 Jaurès, que c'est Jaurès qui par sa détestable force politique, par sa force oratoire, par sa force parlementaire a imposé cette invention, cette tyrannie au pays,
@@ -4540,7 +4539,7 @@ me sens petit garçon à côté de ces hommes, à côté d'un
 Guesde, à côté surtout d'un Hervé.
 
 Et ce goût de l'ingratitude, que j'ai, qui est au fond le
-même que le goût de l'avanie. Voyez comme aujourd'hui je traite et laisse traiter (ou fais traiter) GéraultRichard qui pendant huit ans s'est battu pour moi.
+même que le goût de l'avanie. Voyez comme aujourd'hui je traite et laisse traiter (ou fais traiter) Gérault-Richard qui pendant huit ans s'est battu pour moi.
 
 Ainsi parle Jaurès. Deuxièmement, dit-il, si je suis
 resté avec Hervé, c'est précisément pour laffaiblir, pour
@@ -4549,7 +4548,7 @@ pernicieux, dangereux, autant que possible je m'en
 mrts. Mais généralement comme j'en suis j'y reste. Mais
 alors j'y reste complaisamment. J'y adhère. Je m'y colle.
 Je parle. Je parle. Je suis éloquent. Je suis orateur. Je
-suis oratoire. Je redonde. J'inonde. Je reçois précisément ces coups de pied au quelque part que fort ingratement vous me reprochez. (Pourquoi me les reprochezvous, vous à moi, puisque moi je ne les reproche pas à
+suis oratoire. Je redonde. J'inonde. Je reçois précisément ces coups de pied au quelque part que fort ingratement vous me reprochez. (Pourquoi me les reprochez-vous, vous à moi, puisque moi je ne les reproche pas à
 ceux qui me les donnent). Mais ces coups de pied, ça
 n'empêche pas de parler, au contraire. Ça lance pour
 parler. Enfin bref, ou plutôt long, après un certain
@@ -4761,7 +4760,7 @@ Comment nos ennemis, comment nos adversaires le
 sauraient-ils, quand nos amis (je veux dire ceux de:
 : notre parti, de notre bord, les politiques, les historiens
 
-de notre bord) quand nos amis mêmes ne s'en aperçoivent même pas. Sur ce point particulier des anarchistes, par exemple, ne leur demandez point à euxmêmes des renseignements sur eux-mêmes. Ils vous
+de notre bord) quand nos amis mêmes ne s'en aperçoivent même pas. Sur ce point particulier des anarchistes, par exemple, ne leur demandez point à eux-mêmes des renseignements sur eux-mêmes. Ils vous
 jureraient leurs grands dieux, si je puis dire, qu'ils n'ont
 jamais été aussi indisciplinés. Les gens sont tous et si
 profondément intellectualistes qu'ils aiment mieux
@@ -4782,7 +4781,7 @@ intellectuel. Je me permettrai de dire à mon tour, et en
 retour, que cette idée même me paraît être le résultat
 d'une construction intellectuelle. Si l'on engageait la
 conversation, je dis une conversation un peu suivie
-avec les hommes de ce parti, on (dé)montrerait peutêtre aisément, on en viendrait, je crois, rapidement à
+avec les hommes de ce parti, on (dé)montrerait peut-être aisément, on en viendrait, je crois, rapidement à
 
 poser qu'ils sont et surtout qu'ils se croient les grands
 
@@ -4921,7 +4920,7 @@ Napoléons. Ils seraient peut-être, sans doute des tyrans
 . [p. 174] encore. Mais'ils seraient des grands tyrans, des tyrans
 considérables, des maîtres, des réalistes. Tout ce que
 précisément nous leur nions. Ils seraient des tyrans
-comme Richelieu et Napoléon. Ils baïigneraient, ils:
+comme Richelieu et Napoléon. Ils baigneraient, ils:
 tremperaient, ils commanderaient dans la réalité.
 On nous abuse beaucoup, les historiens, sur la
 valeur des préparations historiques. En 1870 même, au
@@ -5142,7 +5141,7 @@ circulaire qui accordait à tous les israélites alors à
 Kieff sans droit légal de résidence la permission d'y: es
 rester. Tous les israélites pouvant prouver qu'en 1906
 ils résidaient légalement à Kieff sont laissés tranquilles; à
-: mais ceux au contraire qui s'y trouvaient alors [p. 182] illégalement tombent sous le coup d'arrétés d'expulsion.
+: mais ceux au contraire qui s'y trouvaient alors [p. 182] illégalement tombent sous le coup d'arrêtés d'expulsion.
 Chaque jour, de nouveaux groupes de victimes sont
 chassés de la ville. (Times.)
 Et dans le méme numéro du Matin, pour que ce soit
@@ -5166,7 +5165,6 @@ trouvés, dans cette matière même, sur ce point même
 les antisémites sont beaucoup trop modernes. Ils sont
 beaucoup plus modernes que nous. Ils sont beaucoup
 plus modernes qu'ils ne le veulent. Ils sont beaucoup
-182 -
 
 [p. 183] plus modernes qu'ils ne le croient. Ils sont beaucoup
 plus enfoncés dans le monde moderne qu'ils ne le
@@ -5241,7 +5239,7 @@ philosophie de M. Bergson, qui demeurera dans l'histoire, qui sera comptée parm
 philosophies, de tout le monde, ne sont point détestées,
 haïes, combattues par personne, dans le parti intellectuel, autant que par certains, par quelques professeurs juifs notamment de philosophie), le mutuel appui
 qu'ils se prêtent est amplement compensé, plus que comE- pensé par cette effrayante, par cette croissante poussée
-224 de l'antisémitisme qu'ils reçoivent tous ensemble. Qu'ils
+de l'antisémitisme qu'ils reçoivent tous ensemble. Qu'ils
 ont constamment à repousser, à réfuter, à rétorquer tous
 
 [p. 186] ensemble. Combien n'ai-je point connu de carrières de
@@ -5544,7 +5542,7 @@ comme si on nous avait fait entrer dans une famille
 [p. 196] sans bien nous demander notre avis, un peu inconsidérément, un peu indiscrètement, tant nous avons pris
 l'habitude de ne vouloir connaître en Dreyfus que
 l'homme public, de ne vouloir le traiter qu'en homme
-public, durement comme un homme public. Laïssant de
+public, durement comme un homme public. Laissant de
 côté, non seulement devant une réalité, mais devant
 une aussi saisissante, aussi tragique, aussi poignante
 réalité laissant de côté tout l'appareil des méthodes
@@ -5776,7 +5774,7 @@ aux premiers pourparlers, au premier contact tout le
 [p. 203] monde avait eu brusquement l'impression qu'il y avait
 
 une paille, que ce n'était pas cela, qu'il était comme il
-était, et non point comme nous l'avions rêvé. Quelquesuns déjà se plaignaient. Quelques-uns, sourdement,
+était, et non point comme nous l'avions rêvé. Quelques-uns déjà se plaignaient. Quelques-uns, sourdement,
 bientôt publiquement l'accusaient. Sourdement, publiquement Bernard-Lazare le défendait. Aprement, obstinément. Tenacement. Avec cet admirable aveuglement volontaire de ceux qui aiment vraiment, avec cet
 acharnement obstiné invincible avec lequel l'amour
 défend un être qui a tort, évidemment tort, publiquement tort. — Je ne sais pqs ce qu'ils veulent, disait-il,
@@ -6162,7 +6160,7 @@ parlementaire, une réduction, un rabattement, une
 projection, un report sur le plan politique, parlementaire. Ainsi ils n'y entendent, ils n'y comprennent rien,
 
 et ils empêchent les autres d'y rien comprendre. Ils nous
-déforment, ils nous dénaturent incessamment et en euxmêmes dans leur propre imagination et auprès de ceux
+déforment, ils nous dénaturent incessamment et en eux-mêmes dans leur propre imagination et auprès de ceux
 qui les suivent, de ceux qui en sont, dans les imaginations de ceux qui les suivent. Tout ce que nous
 disons, tout ce que nous faisons, ils le traduisent, ils le
 
@@ -6189,7 +6187,7 @@ ce qui est infiniment pire, ils traduisent vos mystiques
 par des bassesses politiques, par de basses politiques.
 Et ce que nous avons fait pour nos mystiques, l'ayant
 interprété pour leurs politiques, pour les politiques:
-correspondantes, pour les politiques issues, c'est làdessus précisément qu'ils se fondent, c'est là-dessus
+correspondantes, pour les politiques issues, c'est là-dessus précisément qu'ils se fondent, c'est là-dessus
 qu'ils arguënt pour nous lier à leurs politiques, à ces
 politiques, pour nous interdire les autres mystiques,
 transférant ainsi, transférant arbitrairement dans le

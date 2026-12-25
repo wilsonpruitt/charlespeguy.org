@@ -527,7 +527,7 @@ Tanyou ou Okio, comme tel autre du grand artiste
 
 Ce qu'il faut indiquer encore, c'est que, si le bon
 marché des gravures de l'école réaliste a rendu possible
-à tous d'en acquérir, la contemplation des chefsd'œuvre anciens de l'art classique est accessible aussi à
+à tous d'en acquérir, la contemplation des chefs-d'œuvre anciens de l'art classique est accessible aussi à
 tout Japonais. La peinture, au Japon, a un rôle décoratif; elle est conçue comme une dépendance de l'archix
 
 [p. 20] lecture: les grandes œuvres pictoriales du passé
@@ -686,7 +686,7 @@ alimenter ce grand commerce, ils ont créé d'importantes industries à l'europ�
 ces usines sont les seuls moments vraiment tristes de
 mon séjour au Japon, tant il m'a été pénible de voir
 comment notre industrialisme attriste, écrase déjà
-cette race heureuse; tant m'a douloureusement impressionné le contraste entne la joyeuse vie populaire à la
+cette race heureuse; tant m'a douloureusement impressionné le contraste entre la joyeuse vie populaire à la
 japonaise et la sombre vie ouvrière à l'européenne. —
 Enfin dans la mesure même où le réclamait la transformation économique et militaire du pays, ils ont modidifié leur système d'enseignement. — Toutes ces modifications procèdent uniquement de l'énergique volonté
 qu'a ce peuple de rester libre pour garder sa propre
@@ -810,7 +810,7 @@ ville; elle n'est pas belle, mais j'allai la voir, parce que
 j'avais conservé un souvenir ému de la lecture de
 Conrad Wallenrod et des Aïeux.
 
-Je vis ensuite Gnesen et sa cathédrale, où ofliciait
+Je vis ensuite Gnesen et sa cathédrale, où officiait
 jadis le primat de Pologne. Je vis aussi la campagne,
 où les villages sordides se tassent au milieu des étangs
 et des marais. Partout, dans les manoirs comme dans
@@ -1528,7 +1528,7 @@ peut aller se rendre compte des rassemblements. Sa
 première pensée est de recourir à la troupe. Le colonel
 Carlstedt — s'il faut l'en croire lui-même — essaie de l'en
 dissuader; rien n'y fait. Le gouverneur général est
-absent, son adjoint aussi. Kaïgorodoff est seul; peutêtre veut-il en profiter pour faire du zèle; peut-être
+absent, son adjoint aussi. Kaïgorodoff est seul; peut-être veut-il en profiter pour faire du zèle; peut-être
 a-t-il perdu la tête. Au lieu même de faire sortir une
 compagnie de la garde finlandaise, Kaigorodoff appelle
 sur la place la sotnia des cosaques d'Orenbourg en
@@ -1655,7 +1655,7 @@ mettre en sûreté fut renversée deux fois de suite par nue COURRIER DE FINLAND
 Cependant nombre de personnes avaient essayé de
 rétablir l'ordre. Des conseillers municipaux se répandaient dans la foule pour engager les gens à se retirer;
 sans succès d'ailleurs; les Finlandais voulaient que la
-gouverneur Kaigorodoff: un des bourgmestres, le gouverneur de la province d''Abo, un pasteur, le viceprésident du Sénat. Leurs efforts furent longtemps
+gouverneur Kaigorodoff: un des bourgmestres, le gouverneur de la province d''Abo, un pasteur, le vice-président du Sénat. Leurs efforts furent longtemps
 inutiles. Pourtant le gouverneur dut voir qu'il ne gagnerait rien. Il renvoya vers sept heures et demie son
 infanterie, et retira ses cosaques dans la cour de la!
 police. Le pasteur Murén engagea la foule à se disperser. Mais on savait les cosaques tout près. Il fallut,

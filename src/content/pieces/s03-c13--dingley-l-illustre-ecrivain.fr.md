@@ -444,12 +444,12 @@ flambaient au bout des cannes.
 croyance à l'envoûtement n'est pas morte!
 
 . — Cest vrai, répondit Jeanne; nos contempo-
-. rains brülent Krüger en effigie, comme au MoyenAge bon percçait d'une aiguille le cœur figuré en cire de son ennemi.
+. rains brülent Krüger en effigie, comme au Moyen-Age bon percçait d'une aiguille le cœur figuré en cire de son ennemi.
 
 De toutes ces impressions l'écrivain avait composé
 la première partie de son roman. L'œuvre était
 bien venue; les gaies histoires d'embauchage de
-soldats se mêlaient aux scènes sinistres du WarOffice; les cris de la rue au silence des âmes
+soldats se mêlaient aux scènes sinistres du War-Office; les cris de la rue au silence des âmes
 inquiètes pour des vies chères. Dans les chapitres
 suivants il décrivait le départ de Barr pour
 l'Afrique et sa vie à bord. Il avait assisté à bien des
@@ -642,7 +642,7 @@ dans le salon réservé aux officiers supérieurs.
 Dingley, peu soucieux du punch et des toasts imminents, demanda à visiter le bateau. Le capitaine,
 un petit homme, propre, très propre, extrêmement
 propre, lui expliqua la répartition du chargement.
-L'arrière était réservé aux officiers. Les sousofliciers campaient au gaillard d'avant, les soldats
+L'arrière était réservé aux officiers. Les sous-ofliciers campaient au gaillard d'avant, les soldats
 dans la cale et l'entrepont.
 
 [p. 33] — Hätons-nous, commandant. Il faudra bientôt
@@ -728,7 +728,7 @@ foin s'étaient accrochés à ses cheveux, ses bottines
 
 des fonds de gamelle. Quand il entra dans la cabine
 de bain, Archie était tout nu, dans un tub, au milieu.
-Sa peau treïllissée d'un réseau de mailles humides
+Sa peau treillissée d'un réseau de mailles humides
 brillait sous la lumière électrique. Dingley le sou [p. 36] leva dans ses bras, fier que ce vigoureux enfant fût
 son fils.
 
@@ -925,7 +925,7 @@ visiter les champs de bataille, les ambulances, les
 hôpitaux, les camps, de rassembler tous les documents nécessaires à la composition du tableau
 saisissant et vrai de cette guerre.
 
-Le paquebot atterrit quelques heures à SainteHélène. Il fut permis à Dingley et à sa femme de
+Le paquebot atterrit quelques heures à Sainte-Hélène. Il fut permis à Dingley et à sa femme de
 visiter les prisonniers boers. Ils étaient bien tels
 
 . quetous les journaux illustrés du monde les avaient
@@ -1081,7 +1081,7 @@ de celles qu'ils venaient d'abandonner. Le deuxième
 assaut fut semblable au premier. A la halte qui
 précéda le dernier bond, je cherchai Thibert des
 yeux. Un lieutenant me montra du doigt, au milieu
-d'un champ, une forme humaine ramassée sur ellemême, comme un chien qui dort
+d'un champ, une forme humaine ramassée sur elle-même, comme un chien qui dort
 — C'est votre ami le photographe, me dit-il.
 J'étais à côté de lui quand il est tombé.
 
@@ -1411,7 +1411,7 @@ locomotive était trouée de balles.
 C'est bien le premier et le dernier train qui
 passera dans la journée, annonça le mécanicien.!
 Dingley se logea dans le tender, la seule place libre
-de blessés et qui n'empestät pas le iodoforme. Le
+de blessés et qui n'empestât pas le iodoforme. Le
 ballast de la voie récemment réparée n'était pas
 sûr: le train n'avançait qu'avec une extrême
 lenteur. De loin en loin, des fermes en ruines, des
@@ -1524,7 +1524,7 @@ goutte. Sir John Carey m'assure que vous revenez
 Je pars ce soir. Mon fils est malade.
 Mr. Colgrave fit la grimace:
 — Mauvaise affaire pour les enfants d'être
-malades en ce moment, dans ce pays! Imaginezvous, ils meurent comme des mouches.
+malades en ce moment, dans ce pays! Imaginez-vous, ils meurent comme des mouches.
 Dingley connaissait les dernières statistiques: la
 mortalité infantile était terrifiante. Maïs tant que
 Archie avait été bien portant, il n'en avait pas eu

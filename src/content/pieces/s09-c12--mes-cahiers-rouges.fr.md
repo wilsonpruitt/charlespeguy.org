@@ -436,7 +436,7 @@ Né à Poitiers (1845).
 (6) Passedouet (Auguste), journaliste. Maire du treizième arrondissement. Condamné à la déportation. Mort en Calédonie.
 
 [p. 267] Eugène Mourot, (1) moi — on avait décidé de lancer
-quelque brülot, on frappait à la porte de la mère Gaittet.
+quelque brûlot, on frappait à la porte de la mère Gaittet.
 Je revois encore, à bientôt quarante années en
 arrière, la porte-cochère en plein cintre de la rue, l'allée
 sombre au milieu de laquelle coulait perpétuellement
@@ -895,7 +895,7 @@ la place de l'Hôtel-de-Ville est en fête. On proclame
 officiellement la Commune. Mais l'article! Il faut
 rester.
 
-Boum... Un coup de canon... Je dresse l'oreille. Fautil reprendre le porte-plume.
+Boum... Un coup de canon... Je dresse l'oreille. Faut-il reprendre le porte-plume.
 
 Vite! Vite à la place de Grève.
 
@@ -1276,7 +1276,7 @@ montai sur le glacis, tout comme si j'eusse eu en partage l'héroïsme de race d
 moi aussi, d'un œil tranquille, les lourds nuages blancs
 qui s'estompaient à l'horizon, et qui étaient les décharges
 des pièces versaillaises.:
-Eux, les braves gens, noirs de poudre, déchirés, saignants, le feu dans les yeux, chargeaient et rechargeaïent
+Eux, les braves gens, noirs de poudre, déchirés, saignants, le feu dans les yeux, chargeaient et rechargeaient
 sans relâche, sans souci de la mort qu'ils côtoyaient.
 Quand je descendis, je les aurais tous embrassés.
 Devant ces héros au cœur simple, inaccessibles à la
@@ -1462,7 +1462,7 @@ les couronnes, couché sur le catafalque, le dernier linceul de gloire, le drape
 
 Les membres de la Commune conduisent le deuil.
 
-Ils sont une dizaine. Félix Pyat, qui domine ses collègues de sa haute taille. Malon, Amouroux, (1) Arthur
+Ils sont une dizaine. Félix Pyat, qui domine ses collègues de sa haute taille. Malon, Amoureux, (1) Arthur
 Arnould.
 
 (2) Des bataillons suivent, et encore des bataillons, et
@@ -1795,7 +1795,7 @@ Ce fut Rossel (1) qui me reçut. Il n'était que depuis
 peu de jours en fonctions, ayant commandé, après son
 arrivée à Paris, la 17° légion.
 
-Quelques jours plus tard, je l''amenais au Pèêre;
+Quelques jours plus tard, je l''amenais au Père;
 
 De taille moyenne, veston et chapeau mou, la barbe
 
@@ -1809,7 +1809,7 @@ avant son départ pour Paris — les yeux brillants,
 enfoncés dans l'orbite, derrière le lorgnon, le front
 haut, la lèvre mince, Rossel n'avait rien de l'allure militaire. Il parlait doucement, sans éclats de voix, sans
 que rien sur sa figure trahît l'émotion qu'il communiquait à ses auditeurs. Il était, au ministère, le plus parfait contraste avec la manière bohème et la jactance
-è débraïllée de son chef Cluseret, très brave, du reste.
+è débraillée de son chef Cluseret, très brave, du reste.
 
 Nous emmenâmes Rossel à notre restaurant habituel,
 un marchand de vins qui faisait l'angle de la place des
@@ -2079,13 +2079,13 @@ aux officiers qui l'escortent. Le groupe disparaît sous
 le portail de l'hôtel de l'état-major, en face.
 
 Un coup de canon, un autre, dix, une pétarade en
-règle, éclate. Nous quittons le balcon. A peine avionsnous mis le pied sur le parquet de la salle qu'un bruit
+règle, éclate. Nous quittons le balcon. A peine avions-nous mis le pied sur le parquet de la salle qu'un bruit
 de dispute monte et nous ramène à notre poste d'observation.
 
 En bas, à quelques mètres de la grille qui encadre le
 piédestal de la colonne, des gens vocifèrent. Au milieu (
 d'eux, un homme en vêtements civils, la face complètement rasée. Deux gardes fédérés lui ont mis la main à
-l'épaule et le rudoïent. Son col est arraché. On le:
+l'épaule et le rudoient. Son col est arraché. On le:
 
 pousse, on le bouscule jusqu'au poste qui garde l'entrée
 du ministère — de la délégation.
@@ -2248,7 +2248,7 @@ répétant: Civis romanus sum. Je trouve donc étrange
 que le témoin me fasse un crime d'avoir prononcé le
 nom de citoyen.
 Le président du conseil de guerre intervint à ce moment.
-— Ne faites pas de citation, dit-il à l'accusé. Avezvous, oui ou non, prêché le désordre?
+— Ne faites pas de citation, dit-il à l'accusé. Avez-vous, oui ou non, prêché le désordre?
 — Je nie absolument le fait, répond l'abbé Perrin. Je (
 crois avoir fait mon devoir mieux que le témoin. Je ne
 veux point rappeler certains détails qui lui seraient peu
@@ -2659,7 +2659,7 @@ est calme. Et il tire, tire.
 Jusqu'au Père-Lachaise
 
 Quand tout fut fini, je restai longtemps sans nouvelles de l'ami qui avait commandé notre cohorte.
-Pendant deux mois, je le crus mort, fusillé au PèreLachaise. C'est le bruit qui courait dans la proscription
+Pendant deux mois, je le crus mort, fusillé au Père-Lachaise. C'est le bruit qui courait dans la proscription
 de Genève. Enfin, je reçus une lettre de lui. Il était
 dans son pays natal. Les deux pages que j'extrais de
 cette lettre ont l'inappréciable mérite d'avoir été vécues,
@@ -2816,7 +2816,7 @@ Rossel (pages 119 et suivantes) et la Commune vécue de G. Costa
 [p. 354] main, la rue de Moscou était occupée. Adieu, les rêves
 de dictature, les meubles laqués et dorés, la vaisselle
 plate. Adieu Rachel...
-Le Père Duchëne a vécu
+Le Père Duchêne a vécu
 Lundi 22 mai. J'ai passé la nuit sur mon balcon,;
 ; attendant les premières lueurs du jour.
 
@@ -2985,7 +2985,7 @@ Blanqui! Adieu, corridor Barbès! corridor Proudhon,
 corridor Lamennais bien entendu, je ne réponds pas
 des noms que je cite — je ne vous reverrai plus!
 Demain, dans huit jours, un pinceau réactionnaire aura
-détruit l'œuvre de mon ami Paget... Saint-Pierre, SaintPaul et tous les saints du paradis auront repris leur
+détruit l'œuvre de mon ami Paget... Saint-Pierre, Saint-Paul et tous les saints du paradis auront repris leur
 place. —
 Faites attention, nous descendons,me dit l'infirmier.
 Je sens une fraîcheur tomber sur mes épaules. Nous

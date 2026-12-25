@@ -118,7 +118,7 @@ l'histoire des critiques adressées à toutes les époques à
 l'école allemande. Mais il semble que rarement elles
 furent aussi nombreuses et acerbes que dans les récentes
 années, qui suivirent l'apparition du livre de l'auteur
-anonyme. Ce fut comme un sculèvement général où les
+anonyme. Ce fut comme un soulèvement général où les
 hommes de métier se joignirent aux profanes pour
 donner l'assaut à une autre Bastille. Les réunions et les
 congrès retentirent du bruit des doléances unanimes.
@@ -228,7 +228,7 @@ lieu de huit à une heure ou de sept heures à midi en
 été. L'après-midi est réservée aux exercices exigeant un
 effort moindre : musique, chant, gymnastique, etc.
 Souvent elle est entièrement libre. Le travail essentiel
-est donc fait dans la matinée. Cela ne va point sans in_ convénients: « Que des profanes ou même des médecins affirment mille fois, que l'enseignement de l'aprèsmidi reste sans valeur et sans résultats, il était en tout
+est donc fait dans la matinée. Cela ne va point sans in_ convénients: « Que des profanes ou même des médecins affirment mille fois, que l'enseignement de l'après-midi reste sans valeur et sans résultats, il était en tout
 cas, surtout pour de jeunes élèves, beaucoup moins
 antinaturel que cette file bien trop longue des heures de
 matinée; qui se termine souvent par des maux de
@@ -238,7 +238,7 @@ matinée; qui se termine souvent par des maux de
 La succession même des classes ne contribue pas
 pour peu à ce surmenage des enfants. S'ils assistent à
 cinq classes dans la matinée, ils changent cinq fois de
-matière, Leur attention, à peine arrêtée sur une explication latine, doit se porter au son de la cloche annonçant l'heure suivante sur de la gécgraphie. A celle-ci
+matière, Leur attention, à peine arrêtée sur une explication latine, doit se porter au son de la cloche annonçant l'heure suivante sur de la géographie. A celle-ci
 succède une leçon d'allemand, puis une de langues
 vivantes, puis une de sciences peut-être. Enfin le
 
@@ -304,7 +304,7 @@ ou non, qui s'appelle une zensur.
 
 Sans doute il ne faudrait pas attribuer au vocable
 allemand la valeur du français censure. Toujours est-il
-que tout professeur doit étre un « censeur ». La plume
+que tout professeur doit être un « censeur ». La plume
 rouge à la main ou la parole prête à s'échapper de ses
 lèvres, toute la journée ii juge ses élèves, ou les jauge
 si l'on veut. Bienheureux lorsqu'un directeur méticuleux
@@ -524,7 +524,7 @@ de journaux ou revues.
 de nos autorités scolaires soit celui de ce ministre français du second Empire qui se félicitait en pensant qu'à
 une certaine heure dans toutes les écoles du pays on
 faisait le même exercice. » (1) Il est juste d'ajouter que
-les ministres, comme ïil arrive assez fréquemment en
+les ministres, comme il arrive assez fréquemment en
 Allemagne, se montrent moins exigeants que leurs
 subordonnés. Un ancien ministre de l'instruction publique en Prusse, le ministre Bosse déclarait un jour:
 « L'excès des prescriptions empêche les maîtres de
@@ -731,7 +731,7 @@ PER les maîtres
 Lorsque les Allemands se prirent à réfléchir sur leurs
 campagnes victorieuses contre l'Autriche et la France,
 ils décowvrirent que l'enthousiasme populaire n'avait
-pas été moins eflicace que la science de la guerre et la
+pas été moins efficace que la science de la guerre et la
 précision des armes. Ils aflirmèrent bientôt que les
 instituteurs allemands et peut-être un peu tous les professeurs avaient gagné les batailles de Sadowa et de
 Sedan. Ils le dirent si souvent et si fort qu'on les crut.
@@ -739,7 +739,7 @@ On se représentait l'école comme aimée, le professeur
 allemand comme estimé et recherché par ses conci_ toyens.
 Me: » C'est une erreur. Au moment même où l'on reconnaît
 la nécessité et la valeur de l'école et des maîtres, on les
-souffre plus qu'on ne les aime. « Maïtres et écoles sont
+souffre plus qu'on ne les aime. « Maîtres et écoles sont
 aux yeux d'une grande partie de notre peuple un mal
 inévitable. Et la plus grande part des efforts qu'ils ré-
 Ne W. Rein: Xirche, Slaat und Sthule. Page
@@ -944,7 +944,7 @@ Allemands parlent non sans orgueil de leurs Universités
 où règne la plus grande liberté. L'étudiant n'y est plus
 astreint à suivre certains cours, ni surtout comme en
 France à y accomplir des tâches fixées, tâches de
-nature scolaire bien souvent. L'enseignément y est vraiment supérieur et scientifique. Il ne s'agit pas, comme.
+nature scolaire bien souvent. L'enseignement y est vraiment supérieur et scientifique. Il ne s'agit pas, comme.
 le disait un jour l'historien Henri de Sybel: « de faire
 pénétrer dans la mémoire des étudiants sous une forme
 résumée le bagag= de connaissances qui peut leur être
@@ -1159,7 +1159,7 @@ peuvent nier un air de ressemblance avec le vieux gymnase leur ancêtre. Dans de
 Lorsqu'on parle de programmes le premier reproche
 qu'on leur adresse est d'être trop chargés. Non sans
 raison. Les Allemands n'y ont point manqué. De plus
-en plus on veut que les élèves aient des notions, fussentelles sommaires, de toutes les connaissances humaines.
+en plus on veut que les élèves aient des notions, fussent-elles sommaires, de toutes les connaissances humaines.
 Or celles-ci s'accroissent avec chaque jour. Les programmes suivent ce mouvement et bientôt une nouvelle
 matière s'ajoute aux précédentes, tandis que celles-ci
 ne manquent pas de croître de leur côté.
@@ -1268,8 +1268,7 @@ Est-ce dans ce sens que travaille le gymnase? Il ne
 le semble pas. Il a bien admis d'autres disciplines, mais
 il a conservé l'esprit d'autrefois. Il poursuit toujours la
 recherche de cet idéalisme dit classique qui a son origine dans l'ascétisme mystique du moyen-âge « et dans
-les auteurs romains, surtout chez Cicéron et son bavardage plutôt superficiel sur la valeur idéale de toute ac-
-_tivité purement intellectuelle, par quoi il s'opposait au
+les auteurs romains, surtout chez Cicéron et son bavardage plutôt superficiel sur la valeur idéale de toute activité purement intellectuelle, par quoi il s'opposait au
 
 [p. 58] matérialisme obtus des Romains embourbés dans toutes
 les jouissances et tous les vices ». (1) De là la prépondérance de l'esprit sur le corps, de l'abstraït sur le concret, de la forme sur la matière, en un mot de l'idéal!
@@ -1355,7 +1354,7 @@ cultiver les esprits, de nouveau on s'est plu toujours
 davantage dans l'analyse. Les protestations qui s'élèvent
 aujourd'hui de toutes parts, contiennent beaucoup d'exagération et réclament souvent des choses dangereuses
 ou impossibles, mais au fond le sentiment est compréhensible et justifié: on interprète, commente, analyse
-beaucoup trop pour que le plaisir de goûter les chefsd'œuvre pût encore exister. » (1) Ou plus brièvement: À
+beaucoup trop pour que le plaisir de goûter les chefs-d'œuvre pût encore exister. » (1) Ou plus brièvement: À
 « On met le génie en bouteilles au lieu d'en laisser
 jouir à la source même. » (2) Et au congrès d'éducation
 artistique tenu à Weimar en 1903 un délégué du ministre, plus prévoyant que maint professeur, signala
@@ -1367,7 +1366,7 @@ gymnase — dérivent du même esprit et se conforment
 aux mêmes habitudes. Ils se ramènent au commentaire,
 à la paraphrase, à l'analyse. Comme pour être bien faits
 ils supposeraient des esprits déjà mûris et des connaissances étendues, il arrive que ces exercices soient trop
-difficilés pour la majorité des élèves. Ils les font cependant — au prix de quelles peines ou de quelles complaisances? — sans bien les comprendre. Leur tendance
+difficiles pour la majorité des élèves. Ils les font cependant — au prix de quelles peines ou de quelles complaisances? — sans bien les comprendre. Leur tendance
 à ne considérer que l'extérieur s'aggrave. Ils répètent
 ce qu'ils ont lu ou entendu. Ils tombent sous l'esclavage
 du mot. On ne les habitue pas à observer, on attire sans
@@ -1516,7 +1515,7 @@ comme réponse une phrase entière. Mais le second mouvement des élèves est de
 vérité, si les interrogations n'avaient point d'autre
 résultat, ce serait piètre. Ce serait enseigner tout bonnement le psittacisme. Aussi faut-il reconnaître que l'on
 exige encore autre chose des enfants. On réclame d'eux
-une réponse exprimée en une phrase complète et con__ struite par eux-mêmes. Mais en fuyant un éeueil on
+une réponse exprimée en une phrase complète et con__ struite par eux-mêmes. Mais en fuyant un écueil on
 
 [p. 68] tombe dans un autre. On exige que cette phrase personnelle soit correcte. Dès lors, l'attention de l'élève se
 porte sur la réponse à construire plutôt que sur la chose
@@ -1577,7 +1576,7 @@ Cela s'appelle-t-il aider au développement harmonieux
 de la personnalité ou bien au contraire accroître l'impression de disharmonieux, de fragmentaire que produit souvent l'école?
 Dangereuse cette méthode l'est surtout parce qu'elle
 est trompeuse. Regardez attentivement en effet une
-classe et recherchez d'où vient cette animation et cetté:
+classe et recherchez d'où vient cette animation et cette:
 vie dont on tire vanité. Mais presque uniquement du
 professeur. C'est lui qui toujours en scène conduit la
 
@@ -1629,7 +1628,7 @@ caractère national allemand. « Il n'est point exagéré de dire que
 lenseignement dans les écoles allemandes est entièrement oral...
 Et lorsque j'indiquais la grande valeur du travail fait par les
 enfants eux-mêmes, dans le silence et sans aide, plus d'une fois on
-ma répondu: « Oui, vos enfants anglais peuvent le fajre; ils peu_ « vent travailler d'eux-mêmes; les nôtres ne le peuvent pas; ils
+ma répondu: « Oui, vos enfants anglais peuvent le faire; ils peu_ « vent travailler d'eux-mêmes; les nôtres ne le peuvent pas; ils
 « ont besoin d'être guidés et aidés; si nous les laissions seuls, ils
 « feraient des non-sens. La différence est dans le caractère natio-;
 . « mal; ce n'est pas simplement une différence dans les méthodes -
@@ -1643,7 +1642,7 @@ qui doivent inciter à la prudence lorsqu'on emprunte à un pays
 ; nécessairement qu'ils le soient aussi pour de jeunes Français ou
 de jeunes Anglais.
 
-[p. 72] était infime et « que le cerveau des jeunes gens de dixsept et dix-huit ans ressemblait à un chaudron récuré
+[p. 72] était infime et « que le cerveau des jeunes gens de dix-sept et dix-huit ans ressemblait à un chaudron récuré
 
 à neuf ». (1) À quoi avaient donc servi ces leçons si
 parfaites ?
@@ -1803,11 +1802,11 @@ et obligatoires pour la religion. Les élèves sont invités
 de sermon ou chanté un cantique. Les œuvres pieuses
 de toute nature sont autorisées à recruter des adhérents
 ou faire des quêtes dans les écoles. Au village, le prêtre
-est presque partout l'inspecteur. Aïlleurs, il a le droit de:
+est presque partout l'inspecteur. Ailleurs, il a le droit de:
 contrôle.
 Il y a plus. Non seulement les élèves sont instruits de
 la Bible et des choses religieuses, mais les autres enseignements — en particulier l'histoire et la littérature —
-doivent concourir à l'affermissement du sentiment religieux. « Il faut qu'à côté du récit des.événements euxmêmes, léclaircissement des circonstances intimes
+doivent concourir à l'affermissement du sentiment religieux. « Il faut qu'à côté du récit des.événements eux-mêmes, léclaircissement des circonstances intimes
 occupe une place plus large que dans les classes précédentes, où elles étaient restées naturellement au dernier.
 plan. L'essentiel est de développer par là l'intelligence
 des rapports pragmatiques que les événements ont
@@ -2014,7 +2013,7 @@ rappeler que ce sont tous les professeurs à tour de rôle
 et non pas les prêtres seuls — ne se mêlent point de
 faire la critique de la Bible, ni même de les informer
 des derniers résultats de l'exégèse. Les orthodoxes
-. veïllent (1) et ils risqueraient leur situation. Ce que les
+. veillent (1) et ils risqueraient leur situation. Ce que les
 élèves apprennent c'est la religion sous sa forme traditionnelle et vulgaire. Naturellement aussi on leur
 enseigne respectivement que leur religion est la meilleure et la seule vraie. Ils s'accoutument donc à tenir
 les fidèles des autres religions, juifs, brahmanistes ou
@@ -2100,7 +2099,7 @@ naissance et la fortune font la vie facile, ou que les
 livres continuent à aveugler ne connaissent peut-être
 pas ce sentiment. Mais chez les autres il est très vif.
 Commerçants et industriels, les artistes aussi se rendent
-compte que la voie sur laquelle on roule ne sauraït conduire vers un avenir riant. Quant aux prolétaires
+compte que la voie sur laquelle on roule ne saurait conduire vers un avenir riant. Quant aux prolétaires
 ouvriers et paysans, lorsqu'ils ont pu réfléchir, ils comprennent que ces théories et pratiques pédagogiques
 dissimulent mal sous de nobles paroles des tendances
 réactionnaires. Ils s'aperçoivent « que l'école secondaire
@@ -2140,7 +2139,7 @@ du corps. Trop soucieux de cultiver l'esprit, l'école allemande oubliait que le
 revendique contre elle les droits du corps et des sens.
 Il y a conflit sur la question du but à donner aux
 études. Et là l'école se trouve en présence de deux contradicteurs. Le premier lui dit: « Vous prétendez enseigner aux hommes à lever les yeux vers le ciel et à
-ne pas les baïsser toujours sur la réalité. Mais votre
+ne pas les baisser toujours sur la réalité. Mais votre
 ciel n'est qu'un amas de nuages et votre élève n'aura
 pas fait vingt pas dans la vie qu'il donnera du nez
 
@@ -2156,7 +2155,7 @@ culture générale est peut-être le chemin le plus rapide
 sinon le plus direct vers l'acquisition de connaissances
 utilitaires. Mais ne vous abusez pas sur la valeur de
 votre idéalisme. Il est vide et vain. Point n'est besoin de
-méconnaître ou de mépriser la réalité pour s'élever audessus d'elle. La beauté ne se sépare point du réel.
+méconnaître ou de mépriser la réalité pour s'élever au-dessus d'elle. La beauté ne se sépare point du réel.
 Vous façonnez des romantiques neurasthéniques alors
 que l'Allemagne a besoin de vigoureux classiques. »
 ANCIL y à conflit enfin sur le principe d'autorité. Pour des
@@ -2310,7 +2309,7 @@ SOMMAIRE BIBLIOGRAPHIQUE
 Conférez les articles et brochures de Johannes Müller,
 — Revues pédagogiques
 Zeitung.
-Zeitschrift für die Reform der hôheren Schulen. Organ des
+Zeitschrift fur die Reform der hôheren Schulen. Organ des
 Revue pédagogique.
 Revue internationale de l'enseignement.
 Revue Bleue.

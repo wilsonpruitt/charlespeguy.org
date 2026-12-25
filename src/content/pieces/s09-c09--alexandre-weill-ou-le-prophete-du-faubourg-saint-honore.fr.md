@@ -240,7 +240,7 @@ de fixer « âme lorraine ».. Et je me permis d'expliquer
 aux autres Français de tous les groupes et de toutes les
 provenances, pour être tentés ou capables d'exprimer
 une sensibilité, des idées et des tendances différentes et
-proprement juives, que nous ne trouvons plus en nousmêmes. (1) — Mais dans le passé, ajoutai-je, le livre que
+proprement juives, que nous ne trouvons plus en nous-mêmes. (1) — Mais dans le passé, ajoutai-je, le livre que
 vous souhaitez existe; ce sont les souvenirs d'Alexandre
 Weil... — Oui, répondit M. Barrès, je les ai lus; et il
 me confia son goût pour ce livre.
@@ -314,7 +314,7 @@ de la Révolution française. (1)
 Nous rechercherons dans Ma Jeunesse la première
 étape de ce développement et de cette rupture.
 
-Abraham-Alexandre Weill naquit à Schirhoffen (BasRhin), le 10 mai 1811. Son père était marchand de
+Abraham-Alexandre Weill naquit à Schirhoffen (Bas-Rhin), le 10 mai 1811. Son père était marchand de
 bestiaux. Sa mère était fille du rabbin de Bischeim.
 Elle avait vu, dans sa jeunesse, le moine roux Euloge
 {1) « Sciemment ou inconsciemment, ces principes ont été empruntés par les grands hommes de 89 aux principes fondamentaux
@@ -358,7 +358,7 @@ d'eux, protégés pourtant par quelques maires voltairiens
 et de rares curés philosophes.
 
 Au village, les enfants chrétiens jouaient à l'écart des
-enfants juifs. Certes, le petit Weïll n'eût pas mieux
+enfants juifs. Certes, le petit Weill n'eût pas mieux
 demandé que de vivre en bonne amitié avec tous les
 
 [p. 31] petits garçons et surtout avec toutes les petites filles
@@ -500,7 +500,7 @@ Eve, celle du déluge m'arrachèrent aux mystères de la création. »
 tendait à se perdre, surtout dans la Lorraine française,
 où les notables juifs commençaient à se montrer oublieux
 de l'antique solidarité.
-Alors s'ouvre pour Alexandre Weïll une vie nomade,
+Alors s'ouvre pour Alexandre Weill une vie nomade,
 dont les aventures ne me paraissent comparables qu'à
 celles de ce jeune Espagnol qui, voici trois siècles, s'en
 allait étudier à l'université de Salamanque.. Il devient
@@ -539,7 +539,7 @@ sacrés le vendredi soir.
 
 Chaque matin, les étudiants s'assemblaiïient chez le
 
-grand-rabbin Trier. Alexandre Weïll nous a conservé
+grand-rabbin Trier. Alexandre Weill nous a conservé
 un tableau très mouvementé des disputes talmudiques
 d'alors. Le voici, — il a pour nous son intérêt et son
 importance, si nous songeons que bien plus tard, séparé
@@ -789,7 +789,7 @@ une langue maternelle et surtout que j'allais vite, abattant
 le service au galop (ce qui leur allait très bien), on me priait
 de continuer mon service. La cause fut portée devant un lit
 de justice composé de trois rabbins.On me priait de revenir
-sur mon obstination, mais mon parti était pris. Je maïintins
+sur mon obstination, mais mon parti était pris. Je maintins
 ma démission, en leur disant que depuis longtemps je n'étais
 ( plus digne de leur servir ni de lecteur, ni de chanteur, et
 depuis ce jour je n'ai plus revu cette sainte synagogue que quarante ans plus tard, et qui aujourd'hui n'existe plus du tout. (x)
@@ -966,8 +966,8 @@ il était né, demeuré juif et Alsacien. Tout de suite, à
 Heine, dont il devint vite commensal et, si j'ose dire,
 la doublure... Henri Heine, voilà à qui il faut toujours
 songer pour comprendre et hiérarchiser Alexandre;
-Weill. C'est un Henri Heïne, moins le sourire diabolique
-et le génie lyrique. C'est un Henri Heïne moins favorisé.
+Weill. C'est un Henri Heine, moins le sourire diabolique
+et le génie lyrique. C'est un Henri Heine moins favorisé.
 Dans les cénacles artistiques où cette protection un
 peu narquoise de Henri Heine l'avait introduit, on s'amusait du petit Weill, on lui infligeait même parfois
 des moqueries assez pénibles; mais on l'aimait bien. (1)
@@ -990,7 +990,7 @@ et philosophiques. Mais j'étais décidé, dussé-je mourir de faim, à
 briser ma plume allemande et à ne plus écrire que dans la langue
 sacrée de ma patrie, à laquelle je ne préfère que lhébreu. » (La
 
-Mission nouvelle, préface) [p. 50] Et Henri Heine d'intervenir en riant: « Bien répondu... » disait-il. Et il ajoutait: « Weïll, tu as dû
+Mission nouvelle, préface) [p. 50] Et Henri Heine d'intervenir en riant: « Bien répondu... » disait-il. Et il ajoutait: « Weill, tu as dû
 
 voler ce motlà quelque part! » (x)
 
@@ -1007,7 +1007,7 @@ jeunesse le justifiait de la ressentir. Elle était immense.
 Elle éclate, incommensurable, dans tout ce qu'Alexandre Weill a écrit. Et tantôt elle fait sourire, tantôt elle
 arrête et force presque à l'admiration. Dans le fatras
 de son œuvre si incohérente et confuse, si quelques
-pages ou quelques paroles méritent de survivre, n'estce point cet orgueil qui leur confère de l'éloquence?
+pages ou quelques paroles méritent de survivre, n'est-ce point cet orgueil qui leur confère de l'éloquence?
 
 En voici, je crois, le plus magnifique exemplaire. Je
 le relève dans l'Histoire véridique et vécue de la Révolution de 1848, à l'endroit où Alexandre Weill conte
@@ -1057,7 +1057,7 @@ Et mon nom est Alexandre!
 
 ! [p. 52] cien déraciné, couve encore le feu sacré et crépitent
 parfois les étincelles du prophétisme d'Israël.
-Je ne suivrai pas Alexandre Weïll dans sa carrière
+Je ne suivrai pas Alexandre Weill dans sa carrière
 parisienne, car il nous faudrait étudier presque toute
 l'histoire littéraire, politique et morale du dernier siècle,
 à laquelle il s'est mêlé en tirailleur isolé et petit combattant. Certes, il pourrait être piquant et instructif de
@@ -1117,10 +1117,10 @@ par ma pensée que corroborées par ma science, feront
 existantes. Je sais aussi, comme dit David, qu'on partagera ma robe en lambeaux, chacun inventera quelque
 partie de mes découvertes et la déclarera sienne; mais,
 au fond, on ne pourra que glaner dans un champ
-labouré, ensemencé et moïissonné par moi. » (1) ni
+labouré, ensemencé et moissonné par moi. » (1) ni
 Réconforté par cette espérance indestructible, qui
 n'anime pas au même degré tous les auteurs incompris,
-Alexandre Weïll patiente et continue à faire imprimer
+Alexandre Weill patiente et continue à faire imprimer
 des livres qui ne rencontrent pas d'acheteurs et pour
 lesquels il n'essaie même plus de découvrir des éditeurs. (2) Assurément, ce n'est point dans un espoir de
 lucre, mais dans un esprit mêlé d'orgueil, de désintéressement, de « devoirs » à remplir envers Dieu et le genre
@@ -1184,7 +1184,7 @@ le mariage, depuis 1847 jusqu'à 1878, où Alexandre Weill a imprimé, sans la m
 [p. 58] Mais d'abord, qu'est-ce qu'un prophète?
 — Prophète, dit Littré, celui qui, chez les Hébreux,
 inspiré de Dieu, prédisait l'avenir. »
-Si tels sont les dons auxquels se reconnaît le « prophète », Alexandre Weïll fut véritablement le dernier
+Si tels sont les dons auxquels se reconnaît le « prophète », Alexandre Weill fut véritablement le dernier
 prophète d'Israël: chez les Hébreux, il se tenait
 pour inspiré de Dieu (1) et il se flattait de savoir
 l'avenir. Depuis cette nuit mystique où une figure étincelante

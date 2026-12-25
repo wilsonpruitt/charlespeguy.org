@@ -152,7 +152,7 @@ erreur, La foule, hélas! continue d'aboyer au misérable: soit qu'elle se refus
 ou par diabolique entêtement, à examiner même la
 question, soit que, comme il arrive à chacun dans
 la vie de tous les jours, elle sente confusément que
-les géneurs peuvent avoir raison, et qu'elle se mette
+les gêneurs peuvent avoir raison, et qu'elle se mette
 à trépigner avec d'autant plus de frénésie qu'il faut
 étouffer en soi la voix du doute et l'appel de la
 conscience... « A bas les Juifs! » Par ce vocable
@@ -334,7 +334,7 @@ terne à perpétuité... Et après des luttes pénibles,
 dans un moment de dépit, on donne sa démission,
 on profite de relations non encore perdues et d'une
 jeunesse encore hardie pour « chercher autre chose
-; une situation moins dépendante des administrations oflicielles, et plus lucrative: car voici que se
+; une situation moins dépendante des administrations officielles, et plus lucrative: car voici que se
 réveillent des désirs qu'autrefois, dans l'orgueil de
 leur mandarinat, ces jeunes gens méprisaient ou
 blämaient autour d'eux, jusque chez ceux dont la.
@@ -352,7 +352,7 @@ femme et vos enfants, fermer votre boutique ou
 envoyer votre démission au ministre?... Et voilà
 comment, au lieu de se reposer de père en fils sur
 un domaine une fois acquis, sur une fortune une
-fois faite, sur un nom une fois établi, et de s'abàtardir de génération en génération dans la nonchalance d'une existence assurée, presque tous les
+fois faite, sur un nom une fois établi, et de s'abâtardir de génération en génération dans la nonchalance d'une existence assurée, presque tous les
 hommes de ce peuple, perpétuellement fouetté par
 des persécutions violentes ou sournoises, sont contraints de faire eux-mêmes leur apprentissage et
 leur vie, d'adapter leurs organes à des fonctions
@@ -481,7 +481,7 @@ d'entrer, de rompre les ponts derrière soi; et les cas
 
 [p. 19] que je pourrais citer sont nombreux, où, au lieu
 d'accueillir aimablement le jeune homme qui s'efforçait d'être jugé dignus intrare à son tour, on le
-recevait avec une froideur volontiers hostile: peutêtre mal dégrossi, encore imprégné sans doute des
+recevait avec une froideur volontiers hostile: peut-être mal dégrossi, encore imprégné sans doute des
 habitudes anciennes, il pouvait compromettre, en
 rappelant par sa seule présence le milieu ancien,
 une situation bien établie dans le milieu nouveau
@@ -714,7 +714,7 @@ circonstances toutes formelles et contingentes. Ils
 ignorent sans doute la belle définition de Michelet:
 « la patrie est une grande amitié », ils ne tiennent
 pas compte des conditions morales, des lois de l'habitude et de l'éducation, ils suppriment, en somme,
-ce qui est l'âme même de la patrie. Car, fûtil petitfils d'Esquimaux et de Soudanais, le bébé qui fait
+ce qui est l'âme même de la patrie. Car, fût-il petit-fils d'Esquimaux et de Soudanais, le bébé qui fait
 rouler son cerceau sur le gravier des Tuileries, le
 gosse qui joue à la marelle sur les dalles du boulevard Richard-Lenoir, quand il aura usé ses pantalons sur les bancs de la « laïque » ou du « bazar à
 LE: et chanté, sac au dos, sur la route de Louviers
@@ -796,7 +796,7 @@ comité Bonvalot, M. Jules Lemaître n'y voit rien! Les Juifs de France, dont le
 encore sous les piqûres d'épingle de l'injure [p. 32] quotidienne, devaient souffrir péniblement de tant
 d'inconséquences. Mais c'était pour eux autre
 chose qu'une souffrance intellectuelle et théorique
-en doutant de leur patriotisme, on touchait peutêtre à la corde la plus sensible de leur être intime.
+en doutant de leur patriotisme, on touchait peut-être à la corde la plus sensible de leur être intime.
 Les « vieux Français » avaient en effet une
 excellente raison d'aimer la France: c'est que,
 sans la France, ils n'étaient rien. S'ils sont quelque
@@ -806,7 +806,7 @@ bienfait précis, a toujours été très vif jusque chez
 les plus ignorants et chez les plus humbles. Ils éprouvaient tous et toujours une fierté un peu hautaine,
 devant les Juifs étrangers, au récit de quelque
 odieuse persécution, à dire qu'en France « cela ne
-se passait pas ainsi », qu'ils étaient égaux aux nonJuifs, qu'ils pouvaient aspirer comme eux aux plus
+se passait pas ainsi », qu'ils étaient égaux aux non-Juifs, qu'ils pouvaient aspirer comme eux aux plus
 hautes situations. Je me rappelle une page de
 J.-J. Weiss, un peu oubliée peut-être, qu'il écrivit
 il y a quinze ans au retour d'un voyage en Alsace.
@@ -1084,7 +1084,7 @@ contre le Juif. En face d'eux alors les autres se sont
 levés, et non pas seulement ceux qui au principe
 d'autorité absolue opposeraient volontiers le principe de liberté absolue, mais ceux qui simplement
 n'acceptent pas sans discussion et sans examen le
-mot d'ordre, l'opinion hiérarchique, l'interprétation traditionnelle, tous ceux qui regrettent peutêtre la tranquillité d'âme et de conscience que donne
+mot d'ordre, l'opinion hiérarchique, l'interprétation traditionnelle, tous ceux qui regrettent peut-être la tranquillité d'âme et de conscience que donne
 la Foi, mais qui ne se résoudront jamais à étrangler
 en eux la Raison. Le jour où le capitaine Alfred
 Dreyfus reçut l'ordre de se rendre au ministère de
@@ -1385,7 +1385,7 @@ armées de la République obligent le peuple chinois à
 accepter par la force nos produits et nos mœurs.
 « Il n''éprouve que de la pitié et de la honte pour les
 machines humaines qui vont là-bas, par ordre, fusiller
-des Chinoïs qui sont chez eux, comme sur un ordre de
+des Chinois qui sont chez eux, comme sur un ordre de
 leurs chefs ils fusilleraient impitoyablement n'importe
 lequel de vos camarades en grève.
 « La municipalité de Marseille s'abstiendra donc de
@@ -1756,7 +1756,7 @@ son agrégation par dessus sa licence, la première fois
 qu'il se trouve devant un auditoire non figuré d'élèves,
 il commence un nouvel apprentissage, l'apprentissage
 de la réalité. Quand ensuite il continue son métier,
-tout le monde sait qu'il faut, qu'il se rafraiîchisse
+tout le monde sait qu'il faut, qu'il se rafraîchisse
 perpétuellement l'esprit. On aura beau avoir été reçu
 premier au brevet supérieur; on aura beau avoir
 amplement passé l'agrégation; même on aura beau

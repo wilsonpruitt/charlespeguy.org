@@ -647,7 +647,7 @@ la salle des Menus, en présence de 1177 assistants dont
 (1) Il faut dire que l'évêque de Nancy, M. de la Fare, avait flétri
 les abus de l'ancien régime et principalement la mauvaise administration du pays. — Note du traducteur.
 
-595 [p. 28] membres du tiers état. Mais le nombre des représentants s'éleva plus tard à 1214, —les quarante députés
+[p. 28] membres du tiers état. Mais le nombre des représentants s'éleva plus tard à 1214, —les quarante députés
 de Paris, par exemple, n'ayant pu se joindre que le
 25 mai aux États généraux. C'est donc la plus grande
 assemblée parlementaire qui ait jamais été réunie. On
@@ -680,7 +680,7 @@ la réunion. Une partie des nobles, écrit-il à Buissart, « les plus
 [p. 29] ne lui inspirait pas une grande estime, vers cette
 époque: « Il est nul parce que son caractère lui a ôté
 toute confiance. » Il faut mentionner également la
-réponse qu'il fit à l'évêque d'Aïx lorsque celui-ci voulut
+réponse qu'il fit à l'évêque d'Aix lorsque celui-ci voulut
 amener les députés du tiers à se joindre au clergé en
 faisant une peinture émouvante de la misère du peuple:
 « Allez dire à vos collègues, s'écria Robespierre, qu'ils
@@ -690,7 +690,7 @@ vendez vos équipages superbes, vos meubles somptueux, et de ce superflu, contra
 premiers chrétiens, faites aux malheureux d'immenses
 aumônes. » Lorsqu'on procéda le 19 juin à l'organisation des bureaux, Robespierre fut désigné pour le quinzième. (1)
 
-Le serment du Jeu de Paume, — dans la rue SaintFrançois, — décida au 20 juin, de la victoire du Tiers;
+Le serment du Jeu de Paume, — dans la rue Saint-François, — décida au 20 juin, de la victoire du Tiers;
 deux jours après, 148 membres du clergé et 2 membres
 de la noblesse vinrent se joindre à lui; ils furent suivis
 le 25 juin par 47 membres de la noblesse au nombre
@@ -727,7 +727,7 @@ leur reprochant d'avoir négligé jusqu'à ce jour d'envoyer, comme d'autres vil
 était encore peu connu en constatant que ses propres
 collègues ne savaient pas toujours exactement son nom;
 et que Mirabeau, par exemple, l'appelle, dans son
-Courrier de Provence, Robertspierre, tandis que Prudhomme, dans les Révolutions de Paris, écrit RobertPierre, et d'autres, Robert (Pierre).
+Courrier de Provence, Robertspierre, tandis que Prudhomme, dans les Révolutions de Paris, écrit Robert-Pierre, et d'autres, Robert (Pierre).
 Il n'entre pas dans nos desseins de raconter l'histoire
 de la Constitution de 1791 qui résume toute l'œuvre de
 devait se modifier aux alentours du 14 juillet, il écrit alors à Buissart: « Vous connaissez sans doute une adresse au roi, présentée
@@ -752,7 +752,7 @@ d'assurer un tel idéal; il ne voyait pas qu'elle le pouvait aussi peu que la mo
 régime.
 
 Le 20 juillet, un mois après le serment du Jeu de
-Paume et six jours après la prise de la Bastille, LallyTollendal proposa d'adresser une proclamation d'apaisement aux habitants de Paris, proclamation dans
+Paume et six jours après la prise de la Bastille, Lally-Tollendal proposa d'adresser une proclamation d'apaisement aux habitants de Paris, proclamation dans
 laquelle on déclarerait la Révolution terminée. Sans se
 laisser intimider par les railleries des membres de la
 noblesse, Robespierre combattit cette motion: « Il faut
@@ -955,7 +955,7 @@ bras droit le commandant de la Garde nationale, La
 « l'ayette. Comme nous venons de le dire, la bourgeoisie
 aperçut dans ce malheureux événement une occasion
 arrivée à souhait pour obtenir, au moyen d'une loi
-martiale, la permission de tirer sur le peuple, qui cominençait depuis longtemps à la gêner. Robespierre lutta;
+martiale, la permission de tirer sur le peuple, qui commençait depuis longtemps à la gêner. Robespierre lutta;
 en vain contre le torrent: « Ce ne sont pas des [p. 38] mesures violentes qu'il faut prendre, mais des décrets
 sages pour découvrir la source de nos maux; pour
 déconcerter la conspiration qui, peut-être, dans le moment où je parle, ne nous laisse plus d'autres ressources qu'un dévouement illustre. IL faut nommer un
@@ -1204,7 +1204,7 @@ marc d'argent. La « contradiction apparente aux principes démocratiques » ét
 faveur d'une province. Sur ce dernier point, Robespierre obtint en
 partie gain de cause. — Note du traducteur.
 
-[p. 46] enfin qu'il veut un traitement égal pour tous les cidevant moines, (1) soit qu'ils appartiennent aux ordres
+[p. 46] enfin qu'il veut un traitement égal pour tous les ci-devant moines, (1) soit qu'ils appartiennent aux ordres
 mendiants ou qu'ils fassent partie des ordres rentés.
 Mais deux discours surtout méritent d'être reproduits
 extenso. Le premier est du 9 février. Robespierre le
@@ -1368,7 +1368,7 @@ cet objet une séance extraordinaire. Prévenons ce
 malheur; réparons-le par une loi que la liberté et la raison commandent à tout peuple qui veut être libre,
 qu'elles ont commandée à une nation qui s'en sert avec
 une respectueuse constance pour maintenir une constitution à laquelle elle reconnaît des vices; mais ne proclamons pas une nouvelle loi martiale contre un peuple
-qui défend ses droits, qui recouvre sa liberté. Devonsnous déshonorer le patriotisme en l'appelant esprit de
+qui défend ses droits, qui recouvre sa liberté. Devons-nous déshonorer le patriotisme en l'appelant esprit de
 sédition, et honorer l'esclavage par le nom d'amour
 de l'ordre et de la paix? Non; il faut prévenir les
 troubles par des moyens plus analogues à la liberté. Si
@@ -1966,7 +1966,7 @@ que le droit commun des autres citoyens. Il est de principe qu'aucune puissance 
 corps représentatif de la Nation, qu'aucun
 4 décider des destinées des représentants... Mais, dira-
 t-on, s'ils sont coupables, ils doivent être punis! Oui,
-sans doute, il faut réduire la question à ce point. Peutil exister un tribunal qui puisse déclarer coupables les
+sans doute, il faut réduire la question à ce point. Peut-il exister un tribunal qui puisse déclarer coupables les
 représentants de la nation? Si l'on répond affirmativement, il est évident que ce tribunal sera l'arbitre de
 leur destinée. S'il ne peut décider de leur sort sous
 forme de procès, il le pourra avec des formes et par
@@ -2131,7 +2131,7 @@ vôtre! Si Rome donnait le droit de cité aux peuples qu'elle avait
 vaincus, pourquoi repousserions-nous des frères, vainqueurs comme
 nous du despotisme, et destinés à combattre avec nous pour la conservation de la liberté commune? Voilà la seule politique qui
 puisse faire le bonheur des hommes; voilà du moins ma profession
-de foi... » En différant l'incorporation à la France du ComtatVenaissin, alors que tout le peuple avignonnais réclamait l'annexion,
+de foi... » En différant l'incorporation à la France du Comtat-Venaissin, alors que tout le peuple avignonnais réclamait l'annexion,
 l'Assemblée nationale fut la complice involontaire des affreux massacres de la glacière d'Avignon. — Note du traducteur.:
 (1) Ces infortunés soldats de Châteauvieux ont été en butte, eux
 aussi, à toutes les calomnies. Les actes d'insubordination prenaient
@@ -3191,7 +3191,7 @@ pas l'expérience qui justifie mon opinion; mais, dans ce cas-là
 même, une consolation me restera: je pourrai attester à mon pays
 que je n'aurai point contribué à sa ruine. »
 Brissot répliqua par un discours dans lequel il reprocha à Robespierre d'avoir avili le peuple en doutant des progrès de la,
-liberté; d'avoir calomnié Narbonne; — celui-ci avoua plus tard luimême qu'il avait songé uniquement à former une armée pour
+liberté; d'avoir calomnié Narbonne; — celui-ci avoua plus tard lui-même qu'il avait songé uniquement à former une armée pour
 appuyer le roi; — de s'être laissé aller à des craintes chimériques
 tirées de l'exemple de César; — l'avenir donna trop raison à Robespierre; — Brissot eut le tort, en outre, de s'abaisser à des personnalités regrettables.
 Robespierre répondit par son grand discours du 2 janvier 1792,
@@ -3229,7 +3229,7 @@ Girondins, il croit devoir les combattre:
 
 « Vous promenez notre armée triomphante chez tous les
 peuples voisins; vous établissez partout des municipalités, des
-directoires, des assemblées nationales, et vous vous écriez vousmêmes que cette pensée est sublime, comme si le destin des
+directoires, des assemblées nationales, et vous vous écriez vous-mêmes que cette pensée est sublime, comme si le destin des
 empires se réglait par des figures de rhétorique...
 
 « Il est fâcheux que la vérité et le bon sens démentent ces magnifiques prédictions; il est dans la nature des choses que la marche
@@ -3314,15 +3314,13 @@ du gouvernement représentatif et par l'apologie des œuvres de la
 paix.
 
 On a dit qu'il haïssait la guerre par timidité d'homme d'étude et
-par lâcheté naturelle de tempérament. D'autres estimeront peutêtre, et avec plus de justesse, que Robespierre montra en cette circonstance un courage civique admirable. — Les citations sont
+par lâcheté naturelle de tempérament. D'autres estimeront peut-être, et avec plus de justesse, que Robespierre montra en cette circonstance un courage civique admirable. — Les citations sont
 empruntées: pour le discours du 2 janvier, à la publication spéciale
 qu'en fit la Société des Jacobins; pour les autres discours, au
 journal du club. — Note du traducteur.
 
 (1) Paroles adressées par Barère mourant au sculpteur David
 (d'Angers) et recueillies par celui-ci. — Note du traducteur.
-
-107 -
 
 [p. 108] de la naissance; en un mot, les Droits de l'Individu,
 tel était le credo politique des Girondins. La liberté,
@@ -3640,7 +3638,7 @@ dans son discours; il faut seulement qu'il soit bien défendu. C'est
 le dégrader que de croire qu'il est sensible à des marques [p. 118] exté-
 
 Dumouriez au club des Jacobins, lorsqu'un assistant
-couvrit d'un bonnet rouge la tête de Robespierre, celuici jeta, indigné, sur le sol, l'emblème cher aux Girondins.
+couvrit d'un bonnet rouge la tête de Robespierre, celui-ci jeta, indigné, sur le sol, l'emblème cher aux Girondins.
 
 Du reste, il n'avait pas plus confiance dans le ministère girondin, auquel le roi avait été obligé de recourir
 le 23 mars, que dans le ministère précédent, composé
@@ -3981,7 +3979,7 @@ Robespierre réfutait aux Jacobins les calomnies girondines. Dans
 son discours du 27 avril, il répondit magistralement à Brissot et à
 Guadet: « Je ne viens pas vous occuper ici, quoi qu'on en puisse
 dire, de l'intérêt de quelques individus ni du mien; c'est la cause
-publique qui est l'unique objet de toute cette contestation: gardezvous de penser que les destinées du peuple soient attachées à
+publique qui est l'unique objet de toute cette contestation: gardez-vous de penser que les destinées du peuple soient attachées à
 quelques hommes, gardez-vous de redouter le choc des opinions et
 les orages des discussions politiques, qui ne sont que les douleurs
 de l'enfantement de la liberté. Cette pusillanimité, reste honteux de:
@@ -4028,9 +4026,7 @@ de la patrie, et s'il est utile à sa cause de me sacrifier: ils vous
 diraient que, membre d'un très petit tribunal, je repoussai, par les
 principes de la souveraineté du peuple, ces édits de Lamoignon
 auxquels les tribunaux supérieurs n'opposaient que des formes. Ils
-vous diraient qu'à l'époque des premières assemblées, je les déter-?
-
-minai moi seul, non pas à réclamer mais à exercer les droits du
+vous diraient qu'à l'époque des premières assemblées, je les déterminai moi seul, non pas à réclamer mais à exercer les droits du
 souverain; ils vous diraient qu'ils ne voulurent pas être présidés
 ‘par ceux que le despotisme avait désignés pour exercer cette fonction, mais par des citoyens qu'ils choisirent librement. Ils vous
 diraient que, tandis qu'ailleurs le tiers-état remerciait humblement les nobles de leur prétendue renonciation à des privilèges
@@ -4272,7 +4268,7 @@ que cette déclaration, signée de son président et des secrétaires,
 serait imprimée à ses frais et envoyée à toutes les sociétés affiliées.
 — Note du traducteur.
 
-20.000 [p. 135] fédérés, c'est-à-dire 20.000 gardes-nationaux
+[p. 135] fédérés, c'est-à-dire 20.000 gardes-nationaux
 venus de la province. Mais Dumouriez décida le roi à
 opposer son veto à ce décret, — que Robespierre aussi,
 d'ailleurs, avait déclaré inutile et dangereux, en disant:
@@ -4438,7 +4434,7 @@ derniers événements, quand il fit cette déclaration:
 « Un changement de ministres ne peut suffire. »
 Ils eurent alors recours à un autre moyen pour recouvrer le pouvoir, dont la perte les avait laissés inconsolables. Ils se rapprochèrent de la cour. Quoiqu'ils l'aient
 nié plus tard, et déguisé autant que possible, il y eut
-au mois de juillet, dans une maison voisine du PontTournant, des conférences entre Vergniaud et un agent
+au mois de juillet, dans une maison voisine du Pont-Tournant, des conférences entre Vergniaud et un agent
 de la cour, le peintre Boze. Les Girondins posèrent les
 conditions de leur concours: ministère pris dans leurs
 rangs, sanction des deux décrets dont il a été question
@@ -4535,7 +4531,7 @@ Il n'y a qu'un peuple esclave dont les destinées soient attachées à
 un individu ou à une famille; la liberté et le bonheur public
 dépendent de la nature du gouvernement, et du résultat des institutions politiques. » Il réclama alors une Convention. Déjà, quelques
 jours auparavant, le 20 juillet, il s'était écrié: « Si vous ne voulez
-pas sauver le peuple, déclarez-le donc, afin qu'il se sauve luimême », formule solennelle qu'on ne trouve dans la bouche de
+pas sauver le peuple, déclarez-le donc, afin qu'il se sauve lui-même », formule solennelle qu'on ne trouve dans la bouche de
 
 [p. 142] pour çoncerter les mesures à prendre; il était composé
 des personnes suivantes: de Vaugeois, Debessé, du

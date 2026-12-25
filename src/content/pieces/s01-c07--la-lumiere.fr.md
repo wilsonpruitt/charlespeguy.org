@@ -377,7 +377,7 @@ mer s'assourdit mais devint plus sinistre. L''allée
 suivait la pente d'une ancienne dune d'où l'on découvrait au loin la mer. Clément ne percevait plus
 qu'à de rares intervalles le fracas des lames éboulées
 et chaque fois il tournait involontairement la tête
-mais seuls, l'abbé Reims et Majorel pouvaient apercevoir, à travers les branches emmélées des arbres,
+mais seuls, l'abbé Reims et Majorel pouvaient apercevoir, à travers les branches emmêlées des arbres,
 les mâts du navire en fuite et la fumée des machines.
 
 [p. 75] Clément était seul. On apporta pour lui une

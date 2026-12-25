@@ -100,7 +100,7 @@ le Correspondant.
 
 Le texte que l'on va lire est exactement celui qui fut publié
 dans le Correspondant, numéro du 25 avril 1904; ni Gillet ni
-moi nous ne l'avons ni remanié ni relouché; à ces textes qui sont
+moi nous ne l'avons ni remanié ni retouché; à ces textes qui sont
 nés à une certaine date, dans l'ardeur et dans l'émoi de la
 découverte, et pour ainsi dire dans le feu de l'invention même, il
 faut soigneusement laisser toute l'entièreté de l'enthousiasme et
@@ -140,7 +140,7 @@ Pour faire un cahier de Noël avec l'exposition des Primitifs
 français, il fallait des images; nous devons remercier grandement
 
 la Gazette des Beaux-Arts, 8, rue Favart, Paris, deuxième arrondissement, qui avec une parfaite bonne volonté confraternelle a
-bien voulu nous louer ses propres clichés; la Gazette des BeauxArts avait fait deux éditions qui portaient sur l'Exposition des
+bien voulu nous louer ses propres clichés; la Gazette des Beaux-Arts avait fait deux éditions qui portaient sur l'Exposition des
 Primitifs; elle avait édité le catalogue même de cette Exposition:
 
 . Les Primitifs Français exposés au Pavillon de Marsan et à la
@@ -187,7 +187,7 @@ le moyen le plus exact; il aidera au rappel des souvenirs; il fixera les souveni
 ramènera les journées qui furent passées alors dans la compagnie
 de ces anciens; il rassemblera les images aujourd'hui dispersées;
 il reconduira, en toute révérence, en tout bien, ces images que le
-frottement des préoccupations journalières et modernes émousserail peut-être.
+frottement des préoccupations journalières et modernes émousserait peut-être.
 Pour ceux de nos abonnés qui demeurant en province n'ont
 pu, dans les soucis de la vie ouvrière, se découper le temps
 
@@ -261,7 +261,7 @@ voulu nous aider à récrire une page de notre histoire.
 [p. 21] L'idée ou, si l'on veut, l'audace, vint, il y a deux ans, à
 
 Bruges. On se rappelle de quel éclat l'Exposition organisée
-alors dans la cité défunte illustra l'art primitif flamand. Ne pouvaiton en France tenter quelque entreprise semblable? Réunir tout ce
+alors dans la cité défunte illustra l'art primitif flamand. Ne pouvait-on en France tenter quelque entreprise semblable? Réunir tout ce
 qu'on pourrait des ouvrages de nos plus vieux maîtres, des restes
 d'un lointain passé; rechercher au fond des fabriques, dans les
 chapitres de couvents, dans les cabinets de province, partout où
@@ -326,7 +326,7 @@ d'Assise. Au reste, à défaut de ces grands ouvrages, la peinture
 reparaît dans mille usages quotidiens. Au treizième siècle tout se
 peint: les missels, les plafonds, les statues, les corniches. On
 peint les écussons, les meubles, les cierges. L'armoire de Noyon
-est peinte. La chäâsse d'Albi est peinte. On peint surtout une foule
+est peinte. La châsse d'Albi est peinte. On peint surtout une foule
 de ces chapelles de menuiserie, se refermant sur une statuette,
 dont le type, se simplifiant et se compliquant tour à tour, donnera
 naissance à toutes les variétés du diptyque: on en verra, à
@@ -618,7 +618,7 @@ Jean Malouel et son élève, Henri Bellechose, l'un Gueldrois,
 l'autre Brabançon, établis en France. Les deux morceaux sont
 beaux, d'un esprit et d'une conception identiques, mais l'élève
 tranche par une touche plus sèche et plus brusque, une couleur
-plus äpre et plus sourde, en un mot cet accent plus rude qui, à
+plus âpre et plus sourde, en un mot cet accent plus rude qui, à
 quelque temps de là, s'appellera l'accent allemand. La Vie de
 saint Denis, au contraire, est de tout point charmante. La réalité,
 qui est horrible (il s'agit d'un triple supplice), s'y tempère d'une
@@ -746,7 +746,7 @@ entier dans les frères de Limbourg. Le malheur veut que leur histoire ne soit g
 et c'est ce qui nous touche, qu'ils ont fait leur apprentissage à
 Paris. On sait encore, chose plus importante, qu'ils travaillent
 pour le due de Berry. Enfin, ce qui vaut mieux que tout, nous
-possédons un de leurs ouvrages: c'est le chef-d'œuvre de l'enluminure, les Très Riches Heures de Chantilly. Au reste, qui sontils? d'où viennent-ils? Mystère. Voici les quelques bribes qu'on a
+possédons un de leurs ouvrages: c'est le chef-d'œuvre de l'enluminure, les Très Riches Heures de Chantilly. Au reste, qui sont-ils? d'où viennent-ils? Mystère. Voici les quelques bribes qu'on a
 
 [p. 39] pu arracher aux textes: ils s'appelaient Paul, Hermann et Jean
 Malouel, et ils étaient les neveux du premier Jean Malouel, de qui
@@ -808,7 +808,7 @@ Le tableau du Couronnement, au premier regard, est terne. IL
 y à peu d'années, il était d'une conservation parfaite: un admirateur trop zélé, cherchant à lui donner encore plus d'éclat, lui a
 ôté toute sa fraîcheur. Il n'est que l'ombre de lui-même. IL se
 devine comme au travers d'une vapeur, mais ce voile a son
-charme: à force d'attention, on croit le voir se relever et le chefd'œuvre apparaît à l'esprit dans toute sa jeunesse antique.
+charme: à force d'attention, on croit le voir se relever et le chef-d'œuvre apparaît à l'esprit dans toute sa jeunesse antique.
 C'est moins un tableau qu'un poème, un poème qui serait un
 monde. Il y a là tout le sujet d'une Divine Comédie: le ciel et l'enfer, les démons et les anges, Rome et Jérusalem, la croix au milieu
 comme trait d'union des deux mondes; au-dessus, le Christ dans
@@ -843,7 +843,7 @@ l'extase. Sa robe bleue s'étale sur un disque blanc de nuages,
 dont l'obre protège la terre: « Cieux, enfantez votre rosée. »
 Et aux yeux éblouis des séraphins d'azur, des chérubins de feu,
 la Trinité couronne la Vierge immaculée. Incomparable groupe!
-Le Père, le Fils ont tous les deux les traits du Christ: l'un n'estil pas le Verbe de l'autre? Tous deux ont pour nimbe la croix de
+Le Père, le Fils ont tous les deux les traits du Christ: l'un n'est-il pas le Verbe de l'autre? Tous deux ont pour nimbe la croix de
 rayons: comme le Fils a fait pour son Père, le Père a souffert
 pour son Fils. Entre eux plane le Saint-Esprit: les extrémités de
 ses ailes reposant sur leurs bouches, animées de leur souflle,
@@ -867,7 +867,7 @@ rayon de la bouche de Dieu, vient frapper le sein de sa mère
 comme une balle.
 
 Le génie sauvage du Midi perce à nu, au contraire, dans trois
-Dépositions ou Pitiés du plus farouche accent. Elles se ressemblent toutes trois par la violence du rythme, l'äpreté de l'effet, et
+Dépositions ou Pitiés du plus farouche accent. Elles se ressemblent toutes trois par la violence du rythme, l'âpreté de l'effet, et
 l'uniforme bizarrerie d'une silhouette en dents de scie. Dans les
 deux meilleures (celles de Montpellier et de l'hospice de Villeneuve), les deux plus belles parties sont les deux donateurs; le
 chevalier chauve au profil crochu, anguleux de tous les côtés, et
@@ -985,7 +985,7 @@ ont été les premiers morceaux populaires de notre ancien art, et
 nous ont appris la nouvelle que nous avions alors un peintre. On
 en a fêté comme un bonheur publie le retour à la France. Il leur
 en demeure attaché, entre tous ses ouvrages, un souvenir radieux
-et reconnaissant. C'est un peu d'injustice pour tant d'autres chefsd'œuvre, même de ce genre un peu menu, qu'il sut faire si grand.
+et reconnaissant. C'est un peu d'injustice pour tant d'autres chefs-d'œuvre, même de ce genre un peu menu, qu'il sut faire si grand.
 Il faudrait feuilleter encore, à la Bibliothèque Nationale, le
 Josèphe, les Grandes chroniques, étudier la page peinte des Statuts
 de l'ordre de Saint-Michel, aller voir à Munich ce tableau surprenant de deux cents personnages, écrit sur le premier feuillet des
@@ -1516,7 +1516,7 @@ Félicien lui représenta qu'il se damnait. Gilles répondit qu'il
 aimait mieux mourir que de renoncer à la joie de voir la
 paysanne.
 
-Pour le sauver des embüches du démon, Félicien dénonça
+Pour le sauver des embûches du démon, Félicien dénonça
 son ami au prieur. Gilles fut condamné à une étroite prison jusqu'au jour où l'esprit du mal ne le dominerait plus.
 
 [p. 140] Fier de son impitoyable vertu, Félicien continua de promener sur la terrasse sa science des choses divines.

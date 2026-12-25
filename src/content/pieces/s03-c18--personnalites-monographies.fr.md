@@ -100,7 +100,7 @@ l'avertir franchement, comme on fait entre amis.
 
 Chacun a sa façon d'envisager les choses et il se peut
 fort bien que la mienne ne soit pas la meilleure; mais
-j'estime que le conseil que me donnait Malon il y a vingtdeux ans, peut être, aujourd'hui, soumis aux réflexions de
+j'estime que le conseil que me donnait Malon il y a vingt-deux ans, peut être, aujourd'hui, soumis aux réflexions de
 tous les électeurs socialistes. Ils n'en feront toujours qu'à
 leur guise.
 
@@ -160,7 +160,7 @@ Vendredi soir, Urbain Gohier apportait au journal un
 article sur l'élection de Carmaux, dont il demandait l'insertion immédiate. Les précédents, à côté de celui-là, peuvent
 passer pour d'innocentes berquinades. J'aurais voulu voir
 mon collaborateur pour essayer de lui démontrer que ses
-exagérations allaient plutôt à l'encontre de son but. Peutêtre, toutefois, eussé-je fait passer l'article quand je trouvai, à mon adresse, la lettre de démission que voici
+exagérations allaient plutôt à l'encontre de son but. Peut-être, toutefois, eussé-je fait passer l'article quand je trouvai, à mon adresse, la lettre de démission que voici
 
 Comme vous l'écrivez fort bien, il faut que chacun
 puisse dire ce qu'il pense.
@@ -411,7 +411,7 @@ Or, c'est une méprise. Je ne suis ni un instrument
 aveugle ni une dupe. J'entends combattre les jésuites
 rouges avec la même vigueur que les jésuites noirs, et
 secouer les galons des états-majors Portefoin avec la
-même irrévérence que les plumets de l'état-major SaintDominique. Si je retrouve Baïhaut, Wilson, Esterbazy,
+même irrévérence que les plumets de l'état-major Saint-Dominique. Si je retrouve Baïhaut, Wilson, Esterbazy,
 Caffarel, Chagot, Motte, Rodin sous de nouveaux
 masques, je revendique mon droit de les démasquer,
 sans m'occuper de leurs alliances.!
@@ -823,7 +823,7 @@ d'un ressentiment légitime contre lui.
 
 NE. ÉLECTION BEAUREGARD
 
-[p. 23] Aux premiers rangs de l'opposition dépuis que le Ministère WALDECK-MILLERAND est au pouvoir, fort de ma
+[p. 23] Aux premiers rangs de l'opposition depuis que le Ministère WALDECK-MILLERAND est au pouvoir, fort de ma
 conscience, appuyé sur mes actes, je méprise les insinuations d'adversaires qui, pour expliquer leurs candidatures,
 sont bien obligés de trouver quand même quelque chose à
 dire.
@@ -915,7 +915,7 @@ suivante? Quid, si c'est un examen, où le nombre des élus
 
 est indéterminé, et non un concours?
 
-Quid, encore, si le candidat est à la fois juif et francmaçon? Quelle savante combinaison de vos statistiques lui
+Quid, encore, si le candidat est à la fois juif et franc-maçon? Quelle savante combinaison de vos statistiques lui
 appliquerez-vous?
 
 Quid, enfin pour la statistique, et quid pour le crible de
@@ -1214,7 +1214,7 @@ Qu'il faut donner tous vos suffrages,
 A Cornet, c'vieux républicain Et surtout pas de ballottage,
 Soit « Lucien Cornet
 », Faut qu'Fillot reste à sa mercerie,!
-C'est pourquoi Hui'peau
+C'est pourquoi Hurpeau
 Et tous les corbeaux,
 Lui tiendront sa queue de pie. {bis}
 
@@ -1418,7 +1418,7 @@ pour les socialistes — n'a vraiment trouvé contre lui que
 les paroles enflammées de Zévaès, qui, répondant aux
 basses injures arrachées à tous les professionnels du patriotisme par la lecture des beaux articles d'Hervé, a rappelé à
 un silence plus modeste les tenanciers de l'internationalisme
-capitaliste. Peut-être eùt-il mieux valu qu'il s'abstint d'appels à la reprise des grosses fortunes qui relèvent plus de
+capitaliste. Peut-être eût-il mieux valu qu'il s'abstint d'appels à la reprise des grosses fortunes qui relèvent plus de
 l'antisémitisme démagogique que du socialisme révolutionnaire. Mais il n'en a pas moins affirmé avec éclat nos
 principes internationalistes, en face du nationalisme ministériel. Et de tels actes de courage, la prudence de beaucoup
 d'élus se réclamant du socialisme nous avait, depuis longtemps, déshabitués!
@@ -1564,7 +1564,7 @@ décide que ceux-là seuls seront « considérés comme socialistes qui auront, 
 présente, signé et affiché la déclaration de principes et le
 programme du parti ». Il est bien vrai que des avis réitérés
 invitent « de la façon la plus pressante » les secrétaires des
-fédérations à se munir des afliches que le Comité interfédéral à fait imprimer. Mais, cette déclaration et ce programme mêmes, que Lagardelle apprécie d'autre part, n'ont
+fédérations à se munir des affiches que le Comité interfédéral à fait imprimer. Mais, cette déclaration et ce programme mêmes, que Lagardelle apprécie d'autre part, n'ont
 que de très lointains rapports avec ceux qu'on nous a donnés jusqu'ici; et si vraiment, comme le porte l'article 30 des
 résolutions de Tours, le « groupe parlementaire du Parti
 socialiste français (Unité fédérative), est formé des députés qui ont été élus dans les conditions déterminées
@@ -1576,7 +1576,7 @@ a vus surgir, par exemple, des antichambres ministérielles,
 il n'y aurait pas lieu de s'en étonner. Tandis que le propre
 secrétaire du ministre du commerce, M. Violette, renonce
 avec une franchise qui l'honore et dont on ne saurait trop
-lui savoir gré, à l'étiquette socialiste qu'il arboraït il y a
+lui savoir gré, à l'étiquette socialiste qu'il arborait il y a
 quatre ans, pour prendre celle de « républicain démocrate
 tandis qu'il répudie nettement l'apparence même d'une solidarité quelconque avec les groupes socialistes de Dreux,
 on voit, en effet, des comités qui s'intitulent socialistes,
@@ -1593,7 +1593,7 @@ pas, il y a quatre ans, assez d'anathèmes pour ce dernier,
 le « salue, non comme un concurrent, mais comme un
 camarade de lutte ». Ce n'est même pas du programme de
 Tours qu'ils s'occupent; c'est des « intérêts si légitimes du
-petit commerce c'est du triomphe « des droits de la Raïson ». Sur leurs professions de foi, comme le disait dernièrement Parvus, la Déclaration des Droits de l'Homme à
+petit commerce c'est du triomphe « des droits de la Raison ». Sur leurs professions de foi, comme le disait dernièrement Parvus, la Déclaration des Droits de l'Homme à
 remplacé le Manifeste Communiste.
 Et il ne s'agit pas d'un cas isolé. Lisez les comptes rendus
 de réunions, les communiqués de la Petite République: la
@@ -1611,7 +1611,7 @@ commerce républicain de la Chapelle à se rallier à la
 ; L'exemple vient de haut; c'est dans la deuxième circonscription &'Albi, à Carmaux, que le théoricien du « Parti
 socialiste », M. Jaurès, s'est chargé de le donner.
 
-Quelques jours après l'élection de Bouveri à Chalon-surSaône, on pouvait lire dans la Dépêche de Toulouse (2) un
+Quelques jours après l'élection de Bouveri à Chalon-sur-Saône, on pouvait lire dans la Dépêche de Toulouse (2) un
 article dans lequel, examinant les conditions de la lutte que
 venaient de soutenir nos camarades de Saône-et-Loire, il
 posait d'une façon très nette les règles qui devaient guider les socialistes aux élections de 1902. « Les élections prochaines et la prochaine Chambre, écrivait-il, dépendent,
@@ -1653,7 +1653,7 @@ décidé de soutenir exclusivement la candidature de notre
 éminent ami Jaurès et même de combattre toute candidature républicaine, füt-elle radicale, qui pourrait mettre en
 suspens l'élection du leader socialiste. On se souvient,
 ajoutait non sans ironie l'auteur, que le Parti Socialiste,
-par l'organe de M. Jaurès, nous notilia ici même son intention de susciter ici et là des candidatures socialistes, même
+par l'organe de M. Jaurès, nous notifia ici même son intention de susciter ici et là des candidatures socialistes, même
 et surtout dans les circonscriptions à tendances radicales.
 
 Il n'y avait rien à redire... nous ne pûmes que souscrire à cette décision... Mais l'exemple de Carmaux vient à son heure. Les radicaux ont commencé. Aux socialistes de
@@ -2021,7 +2021,7 @@ La foule est dense sur la place de la Chapelle et dans
 les rues étroites qui y débouchent: peu de femmes,
 beaucoup de jeunes ouvriers en veston et en melon,
 rien que des gens du quartier parlant cet affreux flamand du centre de Bruxelles, qui foisonne de mots
-wallons, français et espagnols à préfixes et suflixes
+wallons, français et espagnols à préfixes et suffixes
 germaniques.
 (Les ouvriers des faubourgs restent dans les faubourgs. Ici chaque faubourg est une commune indépendante. Quelques faubourgs pauvres ont une Maison
 du Peuple. Les habitués de la grande Maison du Peuple
@@ -2062,7 +2062,7 @@ cris de terreur, une ruée aveugle: les gendarmes chargent de nouveau. Je me col
 Deux jeunes ouvriers me poussent dans un estaminet.
 L'orage s'éloigne.
 Redescendant en ville, je croise les gendarmes, géants
-massifs, qui s'en reviennent vers la Maïson du Peuple.
+massifs, qui s'en reviennent vers la Maison du Peuple.
 Aucune lueur d'intelligence sur ces machines à cogner.
 [p. 63] Un bon bourgeois m'a dit le lendemain:
 — Hier soir, j'étais de garde près de la Maison du

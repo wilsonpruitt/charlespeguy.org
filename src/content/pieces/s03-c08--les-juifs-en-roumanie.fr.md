@@ -379,7 +379,7 @@ terriens, les boïars, roumains ou roumanisés, et parmi
 eux des Grecs venus avec les princes phanariotes, —ils:
 étaient en tout soixante-quinze en Valachie, trois cents en
 Moldavie, — exempte de toutes les charges, avait seule
-le droit d'occuper les hautes fonctions de l'État. Audessous, une petite noblesse grossière, exerçant les
+le droit d'occuper les hautes fonctions de l'État. Au-dessous, une petite noblesse grossière, exerçant les
 emplois publics subalternes, ou vivant du sol; à côté,
 un clergé de moines, de moines grecs, possédant un
 cinquième de la terre roumaine; en bas, la masse des
@@ -558,7 +558,7 @@ Vaiachie 269.015 Juifs (x). Si l'on veut calculer l'accroissement normal en cent
 moment là, M. Stourdza donnait à la tribune du Parlement le nombre de 482.188.
 
 [p. 28] en assez grand nombre, fut annexée en 1812 à la Russie,
-l'envahissement des Juifs étrangers, hongroïs ou galiF ciens, fut moins sérieux qu'on ne l'a dit. Il fut cependant
+l'envahissement des Juifs étrangers, hongrois ou galiF ciens, fut moins sérieux qu'on ne l'a dit. Il fut cependant
 réel et inévitable, les villes roumaines et les campagnes faisant sans cesse appel à la production et au
 travail étrangers.
 Il y a donc 269.000 Juifs en Roumanie. Que leur
@@ -916,7 +916,7 @@ de résidence, « peut être naturalisé, sur sa demande et
 sur l'initiative du prince, par le corps législatif, s'ils'est
 à montré par sa conduite et ses actes utile au pays ».
 D'une part, les Gouvernements anglais et français
-280 protestèrent contre cette conception d'après laquelle
+protestèrent contre cette conception d'après laquelle
 les Juifs étaient considérés comme étrangers, ce que
 nulle nation ne pouvait admettre, puisqu'on les déclarait nés dans le pays et soumis au service militaire.
 D'autre part les antisémites roumains ne voulaient
@@ -999,7 +999,7 @@ note identique dont voici le texte:
 Puissances signataires du traité de Berlin les dispositions constitutionnelles nouvelles dont il lui a été donné
 connaissance et, en particulier, celles d'où il résulte
 pour les personnes de rite non chrétien domiciliées en
-Roumanie, et n'appartenant d'ailleurs à aucune nationalité étrangère, la nécessité de se soumetire aux
+Roumanie, et n'appartenant d'ailleurs à aucune nationalité étrangère, la nécessité de se soumettre aux
 formalités d'une naturalisation individuelle.
 « Toutefois, confiant dans la volonté gouvernement princier de se rapprocher de plus en plus, dans
 l'application de ces dispositions, de la pensée libérale.
@@ -1077,7 +1077,7 @@ la tête de l'armée, — le général Manou, ministre de la
 guerre, déclara que seuls les Roumains pourraient,
 obtenir le grade d'officier. À ceux qui firent observer
 que « ceux qui servent la patrie doivent également
-260 jouir des droits de citoyens », le général Manou répliqua: « L'impôt du sang qu'on paie n'a rien à faire
+jouir des droits de citoyens », le général Manou répliqua: « L'impôt du sang qu'on paie n'a rien à faire
 avec la naturalisation. Un fils d'étranger né dans le
 pays peut tirer au sort et servir dans l'armée autant
 qu'il le pourra, il ne deviendra pas pour cela citoyen
@@ -1087,7 +1087,7 @@ libéral Bratiano, président du Conseil, répondit que les
 États européens, étant maintenant devenus antisémites,
 n'interviendraient pas..
 La loi fut votée, mais d'après ses stipulations, le Juif
-228 ne pouvait désormais ni s'engager comme volontaire,
+ne pouvait désormais ni s'engager comme volontaire,
 ni avancer en grade, ni se rengager, ni bénéficier des
 dispenses que confèrent certains diplômes, ni prendre
 4 du service dans la gendarmerie rurale. La Chambre à
@@ -1096,7 +1096,7 @@ soldat tout en n'en faisant pas un citoyen était résolu,
 et elle pensa avoir répondu par avance aux représen-
 (1) D'après l'article 2 de la loi: « Les enfants des étrangers nés
 dans le pays ne pourront pas être exemptés du service militaire
-114 s'ils ne font pas constater qu'ils ont rempli cette obligation dans
+s'ils ne font pas constater qu'ils ont rempli cette obligation dans
 un autre pays. »
 
 [p. 47] talions des Puissances, toujours à craindre sous la
@@ -1377,7 +1377,7 @@ enferma le renard dans un cercle de plus en plus
 
 étroit, si bien que celui-ci ne trouva plus de quoi
 
-engraisser; il perdit ses forces, redevint maigre, décharné, et enfin se sauva par le trou qu'il avait luimême ouvert. » Cette parabole constatait un fait (2) et
+engraisser; il perdit ses forces, redevint maigre, décharné, et enfin se sauva par le trou qu'il avait lui-même ouvert. » Cette parabole constatait un fait (2) et
 
 traçait un programme. On le suivit. La période tumultuaire et imprudente de l'antisémitisme parut close et
 
@@ -1476,7 +1476,7 @@ ne permet pas d'en exclure les Juifs, l'arbitraire ministériel y supplée en st
 en adjudication que seuls les Roumains et naturalisés
 « peuvent y prendre part.
 
-1088 [p. 60] Pour les simples commerçants, qu'on ne pouvait directement atteindre, on les entrava. Bien que, Juifs et
+[p. 60] Pour les simples commerçants, qu'on ne pouvait directement atteindre, on les entrava. Bien que, Juifs et
 4 étrangers, ils formassent l'immense majorité, on refusa
 de les accepter dans les chambres de commerce et d'industrie, et la loi du 1° mars 1886 voulut que ceux qui
 en éliraient les membres « payassent une patente de,
@@ -1786,7 +1786,7 @@ boulangerie, etc., ne pourra être ouvert sans l'autorisation du
 conseil communal et l'approbation du préfet ». Et
 l'article 44: « Seuls les Roumains et les naturalisés
 pourront obtenir l'autorisation d'ouvrir un établissement public ». Arriver à considérer le petit détaillant, l'infime épicier, le petit quincaillier, le boulanger,comme
-une sorte de fonctionnaire préposé à la gérance d'établissements publics, c'est le chef-d'œuvre du protectionnisme roumain. Un autre article atteint, indirectement mais très eflicacement, — car il met en jeu « l'intérêt patronal,— l'ouvrier juif, c'est l'article 18, ainsi
+une sorte de fonctionnaire préposé à la gérance d'établissements publics, c'est le chef-d'œuvre du protectionnisme roumain. Un autre article atteint, indirectement mais très efficacement, — car il met en jeu « l'intérêt patronal,— l'ouvrier juif, c'est l'article 18, ainsi
 rédigé: « Les personnes qui emploient des ouvriers
 étrangers devront faire une déclaration par laquelle ils
 s'engagent: à acquitter les impôts fiscaux, départementaux et municipaux dus par les ouvriers étrangers durant leur séjour dans le pays; à assumer la responsabilité de tout dommage causé à la commune ou à ses
@@ -2054,7 +2054,7 @@ de tout accepter et, dans un peuple à demi barbare
 
 encore comme le peuple roumain, qui sous un vernis
 
-superficiel de civilisation a un fond de cruauté orientale, on accepte sans difliculté cette idée de l'existence
+superficiel de civilisation a un fond de cruauté orientale, on accepte sans difficulté cette idée de l'existence
 
 d'une catégorie de parias sur lesquels chacun peut
 frapper. À un imprimeur de Bucarest qui vient protester contre l'arrestation d'une de ses parentes, le
@@ -2089,11 +2089,11 @@ Et tout contribue à maintenir, à développer même
 cet état d'esprit: l'école, la presse, les organisations
 antisémites. Dans certaines classes, on place les élèves
 israélites sur des bancs séparés et le professeur donne
-le signal des moqueries et des apostrophes. On propose 1154
+le signal des moqueries et des apostrophes. On propose
 des sujets de dissertations antijuives, qui figurent
 dans les ouvrages classiques, dans les grammaires de la
 langue roumaine destinées aux écoles secondaires. On
-oblige les enfants juifs à les traiter. En voici quelquesuns: « Il ne faut pas ajouter foi aux paroles d'un Juif,
+oblige les enfants juifs à les traiter. En voici quelques-uns: « Il ne faut pas ajouter foi aux paroles d'un Juif,
 même lorsqu'il est à l'heure de la mort. » — « Presque
 dans tous les villages de la Moldavie les cabarets sont
 tenus par des Juifs qui, comme des sangsues, poussent
@@ -2168,7 +2168,7 @@ l'Alliance.!
 avec les alliances antisémites de l'étranger.
 Comme partout ailleurs, comme en Autriche, comme
 en Allemagne, comme en France, les antisémites
-249 mettent, en Roumanie, leur programme économique
+mettent, en Roumanie, leur programme économique
 sous la protection. de la Croix, du Christ et des.
 archanges. En réalité, ils ne séparent pas leurs intérêts
 Es commerciaux et industriels de leurs préjugés religieux
@@ -2802,7 +2802,7 @@ Ici tout est sincère et véridique; point de tirades
 [p. 108] cornéliennes débitées par des guignols. Jean Coste
 est trop pauvre et trop malheureux pour pouvoir
 être un stoïcien et un révolté, ce luxe est permis
-seulement aux riches (1): tous les jours ne voyonsnous pas avec quelle simplicité les petites gens
+seulement aux riches (1): tous les jours ne voyons-nous pas avec quelle simplicité les petites gens
 quittent la vie sans songer à rien briser dans ce
 monde qui a été si mauvais! Quand on habite un
 hôtel somptueux et qu'on écrit sur un bureau chargé

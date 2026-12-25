@@ -563,7 +563,7 @@ organisés. — Le corps humain. — Les microbes. — La brasserie.
 Géographie. — Algérie et Tunisie. — Japon. — Chine.
 Transvaal.
 
-Hygiène. — La phtisie. — Les maladies des peintres. 70408
+Hygiène. — La phtisie. — Les maladies des peintres.
 
 Droit. — Explication du Code (questions nouvelles). — à
 
@@ -993,7 +993,7 @@ En octobre dernier, c'est à une assemblée générale d'une
 société ouvrière de secours mutuels que la fondation prochaine de l'U. P. fut formellement annoncée. A la suite
 d'une réunion préparatoire, un comité composé du contreamiral Réveillère; docteur Alain, conseiller général;
 Aubert, horloger; Bernus, Litalien, professeurs au lycée;
-fit aflicher un appel: « Aux travailleurs qui comprennent
+fit afficher un appel: « Aux travailleurs qui comprennent
 que leur perfectionnement intellectuel et moral est la condi- 1— DÉPARTEMENTS
 [p. 29] tion nécessaire de toute amélioration durable de leur sort,
 et de tout progrès réel pour la société tout entière; aux
@@ -1239,7 +1239,7 @@ et pour nous très précieux, ayant trouvé à ce moment un
 apôtre très dévoué sur notre chemin, nous commençâmes,
 Alf, Mity, Julien et moi, nos premiers pas dans l'œuvre
 aujourd'hui prospère. Deux ou trois jours après, une
-réunion fut tenue chez C. L** et nous décidämes d'aller
+réunion fut tenue chez C. L** et nous décidâmes d'aller
 demander l'avis du corps enseignant d'Épernaÿ en consultant M. l'Inspecteur primaire et M. le Principal du Collège.
 Ces messieurs nous encouragèrent à persévérer dans notre
 œuvre; spontanément ils nous offrirent leur précieux concours et celui des professeurs et instituteurs. Notre idée
@@ -1249,12 +1249,12 @@ salle que nous louâmes à cet effet. L'accord fut parfait et
 le Comité provisoire désigné.
 
 Les réunions succédèrent aux réunions; nous parlâmes
-du grand événement prochain et nous nous assuràmes du
+du grand événement prochain et nous nous assurâmes du
 concours de quelques personnes dont le désintéressement!
 est une vertu et le sacrifice un devoir. Un programme de
 matinée fut affiché en ville; des feuilles d'adhésions, avec
 extraits des statuts disséminés un peu partout, et, le Théâtre
-ayant été prêté par la municipalité pour la cérémonie, celleci eut lieu avec un succès qui dépassa nos espérances.
+ayant été prêté par la municipalité pour la cérémonie, celle-ci eut lieu avec un succès qui dépassa nos espérances.
 On put évaluer à 800 auditeurs notre salle; M. Allard,
 le dévoué Inspecteur primaire, eut très souvent la voix
 couverte par des applaudissements frénétiques. Après avoir
@@ -1393,7 +1393,7 @@ notre chère Université populaire.
 
 Voici une petite ville de 11.000 âmes, toute industrielle,
 
-… quiest dotée d'une Université Populaire type, pourrionsnous dire, et fondée à bien peu de frais.
+… quiest dotée d'une Université Populaire type, pourrions-nous dire, et fondée à bien peu de frais.
 
 [p. 40] Le fondateur de cette Université est M. G. Lemyre, rédacteur au Progrès du Nord, de Lille.
 
@@ -1616,7 +1616,7 @@ en deux sections et créera dans les divers quartiers de la
 ville, à mesure que ses ressources le lui permettront, des
 sections nouvelles.
 
-Section de la Croix-Rousse. — La section de la CroixRousse qui compte 300 membres participants (voir les deux
+Section de la Croix-Rousse. — La section de la Croix-Rousse qui compte 300 membres participants (voir les deux
 premiers numéros des Annales de l'Université populaire
 lyonnaise) est organisée d'une manière définitive et puissamment assise.
 
@@ -2183,7 +2183,7 @@ Notre U. P. possède, 4, rue de Bétheny, un siège social
 gracieusement offert par un républicain éprouvé, M. Charles
 Arnould, maire de la ville de Reims. — Constituée d'après
 des statuts régulièrement approuvés, elle compte aujourd'hui exactement quatre cent trente-quatre membres adhérents. — Ses ressources ne comprennent jusqu'ici que les
-cotisations des adhérents, soit environ 1.100 franes. — Plus
+cotisations des adhérents, soit environ 1.100 francs. — Plus
 de cent conférences ont été données par l''U. P. de Reims,
 pendant l'hiver 1900-1901. Elles avaient lieu dans les écoles
 primaires, où nous trouvions le chauffage et l'éclairage
@@ -2295,7 +2295,7 @@ Ce n'est pas, à vrai dire, un système. Ce sont des liens
 spontanés, naturels, fondés sur un sentiment d'égalité
 absolue entre jeunes hommes ayant le même idéal de vie.
 N'y a-t-il pas là comme un commencement de réalisation
-du beau rêve qu'avait esquissé Michelet, il y a un demisiècle?
+du beau rêve qu'avait esquissé Michelet, il y a un demi-siècle?
 
 Que ferons-nous l'année prochaine? Tout d'abord, nous
 
@@ -2519,7 +2519,7 @@ de nos projets pour la campagne prochaine.
 
 [p. 72] SAINT-QUENTIN
 
-La Mutualité Intellectuelle, Université Populaire de SaintQuentin, se réunit dans une ancienne salle de café, dépendant du théâtre, et qui lui a été gracieusement octroyée
+La Mutualité Intellectuelle, Université Populaire de Saint-Quentin, se réunit dans une ancienne salle de café, dépendant du théâtre, et qui lui a été gracieusement octroyée
 par la Municipalité socialiste. Ce local ne lui est pas spécialement consacré; tous les mercredis, les membres de
 l'Université y organisent des conférences, mais les autres
 jours de la semaine sont réservés à des sociétés musicales
@@ -2582,7 +2582,7 @@ leur concours à l'œuvre obscure et l'on obtient de l'inspecteur d'Académie un
 janvier 1901 je suis invité à faire des conférences hebdomadaires devant cet auditoire de vingt ouvriers environ,
 soit pour ajouter quelque intérêt à ces cours d'un caractère
 trop technique, soit pour retenir les inconstants, dont la
-défection compromettre cet essai d'enseignement posiscolaire. Non seulement ces conférences (données sous le
+défection compromettre cet essai d'enseignement postscolaire. Non seulement ces conférences (données sous le
 titre d'éducatives) ont pu sauver l'œuvre, mais dès ma
 deuxième conférence le nombre des auditeurs était passé
 de vingt à cinquante, et dès la troisième mon auditoire
@@ -3109,7 +3109,7 @@ ces sortes de réunions.
 
 Nous n'avons pas en réalité d'organisation, nous sommes
 une simple association de bonnes volontés. Pourtant, faisant acte de président, je réunissais tous les collaborateurs
-dans mon cabinet une fois par mois pour établir le programme à aflicher des conférences. Je présidais à part les
+dans mon cabinet une fois par mois pour établir le programme à afficher des conférences. Je présidais à part les
 réunions des lecteurs populaires, pour décider des coupures
 et adaptations.
 ; [p. 89] Enfin, je groupais à mon domicile particulier les douze à
@@ -3207,7 +3207,7 @@ verra, un caractère particulier; pour la même son
 14 nous avons donné tout au long les documents annexés
 à ces notices.
 
-[p. 93] Brioux-sur-Boutonne (Deux-Sèvres). — Societé d'instruction et d'éducation populaire
+[p. 93] Brioux-sur-Boutonne (Deux-Sèvres). — Société d'instruction et d'éducation populaire
 
 Le 13 janvier dernier, je faisais appel à toutes les bonnes
 volontés de Brioux dans le but d'organiser une Université
@@ -3242,7 +3242,7 @@ de constituer un budget destiné à faire face aux frais divers
 La société d'instruction et d'éducation populaire peut
 organiser sous sa direction et sous sa responsabilité des
 sections susceptibles d'entrer dans le cadre du but poursuivi. C'est ainsi qu'elle a créé, à l'usage de ses membres,
-une section de tir, avec des séances régulières, les aprèsmidi du dimanche de deux heures à six heures. Une section
+une section de tir, avec des séances régulières, les après-midi du dimanche de deux heures à six heures. Une section
 d'orphéon a été également organisée. Les répétitions ont
 lieu le lundi et le jeudi de chaque semaine. Un article
 défend de fumer pendant les répétitions et les conférences.
@@ -3446,7 +3446,7 @@ crue faite exprès et y a vu des personnalités, notamment,
 sous les traits de l'imbécile M. de Laversée, Le baron que
 l'arrondissement, dans un moment d'oubli de ce qu'il se
 devait à lui-même, s'est donné comme député. On a bien ri.
-Au programme également, entre autres, Solidarité de SullyPrudhomme, le Ban des vendanges, de Jules Claretie.
+Au programme également, entre autres, Solidarité de Sully-Prudhomme, le Ban des vendanges, de Jules Claretie.
 Pour la seconde fête de cette année, il y a de grands projets. On voudrait revenir aux vers et aux costumes à grand
 effet. Le poète Auguste Gaud écrit pour la Coopération
 une pièce antique, à portée sociale, sorte de mystère, qu'il
@@ -3631,7 +3631,7 @@ doit être élu par la majorité absolue des membres.
 
 Article 5. — Avant le vote, les candidatures peuvent
 être discutées; tout membre qui propose un candidat doit
-se porter garant de son acceptation. D'autre part, un procèsverbal d'élection n'est porté au registre qu'après acceptation écrite de l'élu.
+se porter garant de son acceptation. D'autre part, un procès-verbal d'élection n'est porté au registre qu'après acceptation écrite de l'élu.
 
 Article 6. — La cotisation est fixée, pour tous les
 membres et membres correspondants, à au moins 10 francs
@@ -3671,7 +3671,7 @@ Article 11. — La femme et le mari, le père et le fils, deux
 frères ne peuvent être élus membres en même temps.
 
 Article 12. — L'Université poitevine est administrée par
-un bureau annuel qui comprend un président, un viceprésident, un secrétaire et un trésorier.
+un bureau annuel qui comprend un président, un vice-président, un secrétaire et un trésorier.
 
 Article 13. — Le même président ne peut être élu deux
 ans de suite.
@@ -3704,7 +3704,7 @@ cet effet, et sera soumise à l'approbation de l'autorité compétente.
 STATUTS PROVISOIRES
 Article premier. — Les membres de droit et les membres ci-contre désignés se réuniront à Melle, sur la convocation et sous la présidence de M. le Sous-Préfet, à l'effet
 d'élire quinze autres membres.
-Article 2. — Sur nouvelle convocation de M. le SousPréfet, moins d'un mois après la première, l'Université
+Article 2. — Sur nouvelle convocation de M. le Sous-Préfet, moins d'un mois après la première, l'Université
 poitevine tiendra sa première séance dont l'ordre du jour
 1° Lecture du procès-verbal d'élection des membres ayant: À
 accepté leurs fonctions, par M. Lalot, secrétaire de la première séance; Vote des statuts; se à
@@ -3747,7 +3747,7 @@ se sont-ils plaints de ne guère connaître certains auteurs
 que par des extraits ou des commentaires. Au Poitou, ils
 voient comblé leur ardent désir de puiser directement aux
 sources.
-L'Université poilevine ouvre des concours, qui encouragent
+L'Université poitevine ouvre des concours, qui encouragent
 les recherches personnelles et contribuent à donner une
 vie propre au « pays ».
 
@@ -3805,7 +3805,7 @@ animent ses premiers membres.
 Tout d'abord, ils sont français: tous leurs noms le disent
 et il n'est pas inutile de l'aflirmer, sans viser à la grandiloquence ni à la vérité de La Palisse; ils sont français de
 sentiments, de traditions et d'esprit. S'ils se gardent du
-chauvinisme, leur amour de la culture intellectuelie n'a pas
+chauvinisme, leur amour de la culture intellectuelle n'a pas
 fait d'eux des sceptiques du patriotisme, ni de vagues humanitaires, leur dévouement aux problèmes sociaux des
 internationalistes (libertaires ou ultramontains), leur admiration pour des sites, des mœurs, des œuvres, des hommes
 de l'étranger, des cosmopolites. Et ils ne bornent pas leur
@@ -3837,7 +3837,7 @@ ce sens que non seulement elles se traitent au grand jour,
 mais que chaque citoyen soit apte à les comprendre et à les
 juger, ce qui est proprement former une démocratie: une
 suite de conférences sera donnée sur les pères de la démocratie française; les chercheurs, les travailleurs de la pensée sont excités par des encouragements, une bibliothèque
-de travail — moyennant trois francs par an — à la disposition de quiconque voudra y puiser; les membres. euxmêmes se tiennent à la disposition de ceux qui désireraient
+de travail — moyennant trois francs par an — à la disposition de quiconque voudra y puiser; les membres. eux-mêmes se tiennent à la disposition de ceux qui désireraient
 faire appel à leur concours comme conférenciers: ils ne
 dédaignent aucun public, si petit soit-il. Faire profiter les
 autres de ce qu'ils possèdent, voilà le programme démocratique des membres de l'Université; ils aspirent, non à dominer, mais à servir; et, si c'est un honneur d'être des
@@ -3919,8 +3919,8 @@ Article 2. — Toute discussion politique et religieuse y est
 interdite.
 Article 3. — Elle est composée de membres, dont dix de
 droit, sous réserve de leur acceptation préalable (MM. le.
-Sous-Préfet, le Président du Conseïl d'arrondissement, le
-Maire, le Président du Tribunal, le Procureur de la République, l'Inspecteur de l'enseignement primaire, le CuréDoyen, le Pasteur, président du Conseil presbytéral, le Principal, le Juge de paix), résidant dans l'arrondissement de
+Sous-Préfet, le Président du Conseil d'arrondissement, le
+Maire, le Président du Tribunal, le Procureur de la République, l'Inspecteur de l'enseignement primaire, le Curé-Doyen, le Pasteur, président du Conseil presbytéral, le Principal, le Juge de paix), résidant dans l'arrondissement de
 Melle, et de membres correspondants, dont le nombre ne
 doit pas dépasser celui des membres. Il ne peut être élu de
 membre ou de membre correspondant qu'à une place devenue vacante.
@@ -3928,7 +3928,7 @@ Article 4.— Tout membre ou membre correspondant doit
 être majeur et être élu par la majorité absolue des membres. Le vote par correspondance est admis.
 Article 5. — Avant le vote, les candidatures peuvent être
 discutées; tout membre qui propose un candidat doit se!
-porter garant de son acceptation. D'autre part, un procèsverbal d'élection n'est porté au registre qu'après acceptation écrite de l'élu.
+porter garant de son acceptation. D'autre part, un procès-verbal d'élection n'est porté au registre qu'après acceptation écrite de l'élu.
 Article 6. — La cotisation est fixée, pour tous les membres
 et membres correspondants, à au moins dix francs par
 
@@ -3949,7 +3949,7 @@ droits que les membres.
 Article 11. — La femme et le mari, le père et Le fils, deux
 frères ne peuvent être en même temps membres élus.
 Article 12. — L'association est administrée par un bureau
-annuel, élu en juillet, qui comprend un président, un viceprésident, un secrétaire et un trésorier.
+annuel, élu en juillet, qui comprend un président, un vice-président, un secrétaire et un trésorier.
 Article 13. — Le même président ne peut être élu deux
 ans de suite.
 Article 14. — Une commission de la bibliothèque et une
@@ -4352,7 +4352,7 @@ un volume L'Ecclésiaste, traduit de l'hébreu, avec une étude sur
 l'âge et le caractère du livre, un volume
 Histoire générale des langues sémitiques un volume
 Histoire du peuple d'Israël, cinq volumes
-Études d'histoire religicuse, un volume
+Études d'histoire religieuse, un volume
 Nouvelles études d'histoire religieuse, un volume
 Averroës et l'averroïsme, essai historique, un volume
 Essais de morale et de critique, un volume

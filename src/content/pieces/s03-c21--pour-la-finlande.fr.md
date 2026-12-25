@@ -493,7 +493,7 @@ qui cédait la Finlande à la Russie, la Suède sanctionnait implicitement l'act
 qu'elle l'invoquait.
 
 D'autre part, les polémistes russes, dans la discussion
-qu'ils font de la question juridique, nient que les promesses d'Alexandre aïent le sens et la valeur que
+qu'ils font de la question juridique, nient que les promesses d'Alexandre aient le sens et la valeur que
 leur attribuentles Finlandais. (1)
 
 Sur le sens. — Les mots « constitution » et « lois
@@ -601,7 +601,7 @@ est incontestable, et sûrement de la main de l'empereur.
 Alexandre I. Une nouvelle période s'ouvrait pour le
 
 pays. Le tsar recueillit bientôt les fruits de sa modération politique. La Finlande se trouva bien de sa situation autonome; pendant la guerre contre Napoléon, des
-volontaires finlandais assurèrent la garde de SaintPétersbourg.
+volontaires finlandais assurèrent la garde de Saint-Pétersbourg.
 
 Mais on put bientôt voir le principal défaut de la
 situation politique de la Finlande. Le fonctionnement de la constitution dépendait en somme de la volonté
@@ -679,7 +679,7 @@ Pour la Finlande
 
 est peu connu, et ensuite parce qu'il constitue le meilleur résumé de la constitution finlandaise (1):
 Sa Majesté Impériale, est-il dit, a daigné ordonner que la
-Commission qui sera chargée de l'élaboration des amendements et compléments aux lois fondamentales du GrandDuché que Sa Majesté, à l'ouverture de la dernière Diète, a
+Commission qui sera chargée de l'élaboration des amendements et compléments aux lois fondamentales du Grand-Duché que Sa Majesté, à l'ouverture de la dernière Diète, a
 déclarés nécessaires, devra faire en sorte:
 
 Que la Forme de Gouvernement du 21 août 1772 et l'Acte
@@ -700,7 +700,7 @@ travaux de rédaction de la Commission
 l'Empire Russe, est indissolublement uni à cet Empire
 ; 2° Que le Grand-Duché est gouverné d'après sa Forme de
 Gouvernement et ses lois;
-3° Que l'Empereur de Russie est en même temps GrandDuc de Finlande, en suite de quoi, en ce qui regarde l'ordre
+3° Que l'Empereur de Russie est en même temps Grand-Duc de Finlande, en suite de quoi, en ce qui regarde l'ordre
 
 (1) J'emprunte ce document à un article de la Revue de droit international, 1900, tome 2, sur la situation politique de la Finlande.
 
@@ -1086,7 +1086,7 @@ On crut l'orage passé; et cette confiance aveugle n'est
 pas un des phénomènes les moins curieux de toute
 cette période.
 Il est vrai de dire, à l'excuse des Finlandais, que
-personne ne les avertit. Le départ de Heiden tient peutêtre à ce qu'il savait quels desseins on nourrissait à
+personne ne les avertit. Le départ de Heiden tient peut-être à ce qu'il savait quels desseins on nourrissait à
 Saint-Pétersbourg, desseins auxquels il ne voulait pas se
 prêter. En tous cas, quand on songe que la convocation
 à la Diète parut en juillet 1898, il semble bien invraisemblable qu'en juin le ministre von Dæhn r'ait rien
@@ -1162,7 +1162,7 @@ diète, mais en termes si vagues et si obscurs que le
 ministre de Finlande fit des réserves formelles. La
 question fut rapportée au tsar par Pobedonostseff, sans
 
-que Procopé protestàt contre cet empiétement sur ses attributions. On présenta au tsar et le projet et les
+que Procopé protestât contre cet empiétement sur ses attributions. On présenta au tsar et le projet et les
 réserves de Procopé; le tsar écrivit en marge:
 
 « sanctionné », sans dire s'il sanctionnait le projet ou
@@ -1222,12 +1222,9 @@ pour tous ceux qui vivent sous le sceptre puissant du tsar, le:
 ! qu'une seule qualité de sujets et un même amour pour la!
 patrie...
 
-C'est dans ces conditions qu'il fut procédé aux élec- {RES
-tions à la diète; et celle-ci s'ouvrit au jour fixé. La
+C'est dans ces conditions qu'il fut procédé aux élections à la diète; et celle-ci s'ouvrit au jour fixé. La
 nomination des commissions, la distribution des propositions prit plusieurs jours. D'autre part, et jusqu'au.
-19 mai, le travail devait rester concentré dans les commissions, qui siégeaient à huis clos. Il était donc impos- NTUREES
-
-sible de savoir, autrement que par conjecture, quelle;
+19 mai, le travail devait rester concentré dans les commissions, qui siégeaient à huis clos. Il était donc impossible de savoir, autrement que par conjecture, quelle;
 attitude prendrait la diète. Par suite, il ne semble pas
 tout à fait exact de dire que le manifeste de février 1899
 a été provoqué par l'attitude de la diète.
@@ -1330,13 +1327,13 @@ l'Empire, y compris le Grand-Duché de Finlande, est effectuée chaque fois avec
 de l'administration, il deviendra nécessaire de rédiger une
 nouvelle ordonnance ou de modifier une loi existante.
 2. Cet ordre sera observé tant par rapport aux lois dont
-l'action est générale pour tout l'Empire, y compris le GrandDuché de Finlande, que pour les lois appliquées dans les
+l'action est générale pour tout l'Empire, y compris le Grand-Duché de Finlande, que pour les lois appliquées dans les
 limites du Grand-Duché si elles ont trait à des nécessités
 communes à tout l'Empire, ou si elles sont en connexion
 avec la législation de l'Empire.
 3. L'autorisation suprême pour la publication des lois
 précitées et 2) est demandée par le ministre compétent
-de l'Empire et par le ministre secrétaire d'État du GrandDuché de Finlande, après communication préalable entre
+de l'Empire et par le ministre secrétaire d'État du Grand-Duché de Finlande, après communication préalable entre
 eux à ce sujet. Le gouverneur général de la Finlande,
 quand il trouve nécessaire, d'après la marche de l''administration [p. 45] du Grand-Duché, de compléter les lois existantes du
 pays dans l'ordre indiqué par les présents règlements,
@@ -1502,7 +1499,7 @@ expliqué à Sa Majesté Impériale quelle grave atteinte les règlements annex�
 jurée à la Finlande par ses souverains, et par suite au droit RTHE
 - du peuple finlandais tout entier. Jose supposer, d'autre
 part, que Sa Majesté Impériale, instruite de cet état de
-choses par un exposé respectueux des faits, daigneraït soit
+choses par un exposé respectueux des faits, daignerait soit
 retirer ledit manifeste, soit tout au moins publier une déclaration assurant que ce manifeste n'a pas pour but de priver
 la diète de son droit de légiférer même dans les questions
 visées par le manifeste. J'estime par suite que le Sénat
@@ -1556,7 +1553,7 @@ mal. En cédant une première fois, le sénat enlevait
 
 toute valeur à une opposition ultérieure; il la rendait
 même pratiquement impossible; et de fait le sénat,
-depuis lors, a toujours cédé. Au contraire, que pouvaitil résulter d'un refus de promulguer? En mettant les choses au pis, la suppression du sénat. Mais cette mesure eût presque mieux valu que l'état actuel; elle eût empêché la formation du parti de « conciliation à qui a été en pratique celui des concessions. D'ailleurs rien ne prouve qu'on en fût venu là. Le général Bobrikoff était encore peu solide, peu assuré de la faveur
+depuis lors, a toujours cédé. Au contraire, que pouvait-il résulter d'un refus de promulguer? En mettant les choses au pis, la suppression du sénat. Mais cette mesure eût presque mieux valu que l'état actuel; elle eût empêché la formation du parti de « conciliation à qui a été en pratique celui des concessions. D'ailleurs rien ne prouve qu'on en fût venu là. Le général Bobrikoff était encore peu solide, peu assuré de la faveur
 impériale; d'autre part, une personne qui a étudié la se situation à Pétersbourg au mois de juin 1899 m'a dit en
 avoir emporté l'impression que le tsar avait été très travaillé après la publication du manifeste, qu'il avait eu
 des hésitations; dans la lutte des influences qui se disputaient la faveur impériale, le refus du sénat pouvait être l'appoint décisif qui eût fait pencher la balance se de l'autre côté. Enfin le sénat, en donnant l'exemple de la résistance, aurait indiqué aux fonctionnaires et au
@@ -1826,7 +1823,7 @@ comités russes, avec des commentaires, dont lun concernait « la suppression, d
 des paragraphes qui ont reçu le caractère de lois fondamentales ».
 
 (1) Ce passage porterait à croire que le discours du trône a été
-iuspiré ou rédigé par un des membres qui siégeaient dans la commission qui prépara le manifeste.
+inspiré ou rédigé par un des membres qui siégeaient dans la commission qui prépara le manifeste.
 
 [p. 64] Les projets de loi et d'ordonnance tendaient à une
 réorganisation de l'armée finlandaise qui lui enlevait
@@ -2030,7 +2027,7 @@ conséquence, avoir en Finlande le caractère sacré de la loi.
 
 En particulier, une loi sur le service militaire des habitants de la Finlande ne peut donc, sans violation de la
 Constitution du pays, être promulguée comme loi d'Empire
-ou consacrée de toute autre façon par l'Empereur et GrandDuc sans avoir été adoptée par les États.
+ou consacrée de toute autre façon par l'Empereur et Grand-Duc sans avoir été adoptée par les États.
 
 La loi actuelle sur le service militaire, qui a été créée selon
 la procédure prescrite par la Constitution du pays, ne peut
@@ -2442,7 +2439,7 @@ plénière; les deux autres ordonnances furent remises au
 économique, une opposition se produisit. Mais la majorité n'eut pas le courage de se ranger à cet avis: pour
 la seconde fois, on décida de promulguer. Le 3 juillet,
 les deux ordonnances paraissaient dans les journaux
-ofliciels.
+officiels.
 
 Sur le manifeste, la décision fut plus lente à venir.
 Lors de la première séance, tenue le 30 juin, il fut décidé
@@ -2736,7 +2733,7 @@ l'ordre et de la moralité ». Plus tard, il envoya au sénat
 une note où il proposait de faire payer cette gendarmerie par le budget finlandais (avril 1907). Ce plan a échoué
 jusqu'à présent. »
 
-[p. 101] ni Enire autres tracasseries imaginées par le général Bo_brikoff, il faut signaler la remise en vigueur, pendant
+ni [p. 101] Entre autres tracasseries imaginées par le général Bo_brikoff, il faut signaler la remise en vigueur, pendant
 l'été de 1900, d'une vieille ordonnance d'Alexandre II
 sur l'obligation du passeport pour la sortie et l'entrée.
 L'ordonnance était, tombée en désuétude. Bobrikoff
@@ -2833,7 +2830,7 @@ fut mise à l'ordre du jour du conseil de l'empire. Elle.
 devait être discutée en janvier 1901 par le conseil de
 l'empire renforcé de deux sénateurs finlandais. Le
 gouverneur-général fit nommer le chef de la section
-des affaires militaires, le général von Blom, et le viceprésident Linder. Sur le refus de celui-ci, on désigna
+des affaires militaires, le général von Blom, et le vice-président Linder. Sur le refus de celui-ci, on désigna
 le sénateur Bæœhm.
 
 Le ministre de la guerre avait dressé en automne un
@@ -3014,7 +3011,7 @@ qu'ils se plieraient à tout.
 Effectivement, lorsque la question se présenta, le
 30 juillet, il n'y eut pas de longues discussions. Le
 secrétaire référendaire avait préparé un résumé de la
-loi et une discussion de la question juridique. Le viceprésident Linder l'interrompit assez brusquement. On
+loi et une discussion de la question juridique. Le vice-président Linder l'interrompit assez brusquement. On
 
 [p. 111] vota immédiatement. Quatre sénateurs, MM. Heïkel, Homén, Nummelin et Ramsay, votèrent contre, tous les
 
@@ -3038,7 +3035,7 @@ avait provoqué un grand émoi dans le peuple, le sénat
 demandait à l'empereur « d'adresser au peuple finlandais une nouvelle assurance qu'on maintiendrait aussi
 dans l'avenir ses institutions demande incompréhensible de la part des sénateurs.
 
-L'empéreur rejeta cette supplique. La réponse impériale ne fut pas même transmise au sénat; le ministre
+L'empereur rejeta cette supplique. La réponse impériale ne fut pas même transmise au sénat; le ministre
 de Finlande en communiqua le sens. Il déclarait que
 l'empereur n'avait pas jugé à propos de répéter l'assurance demandée, car aucun de ses fidèles sujets ne
 doute de ses bonnes intentions. « Les appréhensions et
@@ -3070,7 +3067,7 @@ juristes. Un mouvement d'opinion très net se dessinait.
 — Mais on revit encore le même spectacle que dans les
 
 [p. 114] administrations à propos des manifestes de 1900
-c'est que les chefs n'eurent pas le courage de leurs subordonnés. L'archevèque Johansson envoya une circulaire secrète au clergé pour lui commander de céder.
+c'est que les chefs n'eurent pas le courage de leurs subordonnés. L'archevêque Johansson envoya une circulaire secrète au clergé pour lui commander de céder.
 En voici les passages essentiels (1)
 Une rude épreuve a frappé notre peuple; son sentiment
 juridique a subi une profonde atteinte. Nous ne pouvions
@@ -3122,7 +3119,7 @@ De leur côté, beaucoup de pasteurs refusaient net de
 se soumettre aux prescriptions de l'archevêque; d'autres
 
 demandaient au souverain, par voie de supplique au
-sénat, à être dispensés d'une obligation qui les plaçait en face d'une crise de conscience des plus pénibles. 2108
+sénat, à être dispensés d'une obligation qui les plaçait en face d'une crise de conscience des plus pénibles.
 
 Le sénat s'était informé en octobre auprès des gouverneurs de province pour savoir où en était la question.
 Les réponses donnaient les résultats suivants (1)
@@ -3209,7 +3206,7 @@ Dans toutes les communes du pays, dans toutes les
 classes de la population, on a regardé comme un devoir
 patriotique d'adresser à Votre Majesté Impériale un exposé
 véritable et sincère de la situation. Nous avons surtout
-insisté sur ce fait que les dernières ordonnances sur le service militaire, contraires aux lois fondamentales du GrandDuché solennellement confirmées, ne peuvent être reconnues
+insisté sur ce fait que les dernières ordonnances sur le service militaire, contraires aux lois fondamentales du Grand-Duché solennellement confirmées, ne peuvent être reconnues
 comme une loi valable. Nous ajoutons que ce qui est surtout douloureux aux yeux des Finlandais, c'est moins le
 poids du service militaire en lui-même que la fin d'un
 régime fixé par la loi, et la perte de la sécurité qui en
@@ -3319,7 +3316,7 @@ Le manifeste de 1901 avait décidé que, jusqu'en
 1903, on se contenterait d'incorporer le nombre de
 jeunes gens nécessaire pour compléter les deux
 
-[p. 122] corps subsistanis. Le contingent pour 1902 avait été
+[p. 122] corps subsistants. Le contingent pour 1902 avait été
 fixé en conséquence, pendant l'automne, à cinq cents
 hommes. Le régiment de dragons ayant été licencié par la suite, il ne restait à compléter que le
 bataillon de la garde. Le contingent fut abaissé à
@@ -4021,7 +4018,7 @@ RAR, NÉS ARE a
 événements en Finlande, c'est la volonté bien arrêtée,
 chez le gouvernement russe, de poursuivre jusqu'au
 bout l'œuvre de destruction qu'il a entreprise. En 1899,
-devant une ferme résistance du sénat, il aurait peutêtre reculé. Le gouvernement russe n'aime guère le
+devant une ferme résistance du sénat, il aurait peut-être reculé. Le gouvernement russe n'aime guère le
 
 scandale; et une démission en masse des sénateurs, ou
 la perspective d'avoir à les révoquer tous lui eût inspiré de la prudence. Mais le temps des hésitations est
@@ -4770,7 +4767,7 @@ Renouvelle aujourd'hui ses protestations antérieures, Et dénonce comme contrai
 catholiques auxquels plus de cent mille Français ont confié
 leurs enfants.
 
-Aux termes des déclarations expresses de M. WaldeckRousseau, ces établissements ne sont pas visés par la loi
+Aux termes des déclarations expresses de M. Waldeck-Rousseau, ces établissements ne sont pas visés par la loi
 nouvelle. Si on prétend que l'auteur même de la loi en a
 
 méconnu, à la face du pays, le sens vrai, si on veut que ce
@@ -4980,7 +4977,7 @@ dire. A la violence et à la bassesse de ces injures, je
 connus que les deux communications avaient porté.
 Naturellement nos journaux, conformément à la
 méthode antidreyfusiste, omettaient soigneusement de
-reproduire les textes qu'ils incriminaïent. Il devenait
+reproduire les textes qu'ils incriminaient. Il devenait
 donc doublement indispensable de constituer le présent
 dossier. Ce fut alors que je demandai à Bernard Lazare,
 pour nous éclairer, la consultation que l'on va lire.
@@ -5134,7 +5131,7 @@ ministère de défense républicaine laissait ouvrir des
 écoles nouvelles par des congréganistes, s'ils établissaient que la maison d'école était la propriété de tiers.
 Aucun député ne se trouva pour contester cette procédure, qui paraissait conforme à l'esprit de la loi.
 Le Conseil d'État, par un avis émis le 27 janvier
-1902, n'approuva pas l'interprétation de M. WaldeckRousseau. Il déclara que « dans le cas de déclaration
+1902, n'approuva pas l'interprétation de M. Waldeck-Rousseau. Il déclara que « dans le cas de déclaration
 d'ouverture d'une école par un congréganiste, cette école,
 même si elle fonctionne dans un local appartenant à un
 tiers et avec des allocations fournies par lui, n'en conserve pas moins son caractère d'établissement de la
@@ -5159,7 +5156,7 @@ dernière mise en demeure, le gouvernement ne pourrait
 qu'user des pouvoirs qui lui sont conférés par la loi.
 Vous aurez soin de faire remarquer au supérieur qu'il
 s'exposerait aux mêmes sanctions s'il ouvrait désormais un
-nouvel établissement sans en avoir obtenu au préalable 217}
+nouvel établissement sans en avoir obtenu au préalable
 l'autorisation.
 S'il est un fait qui semble incontestable, une lecture
 attentive des seuls documents valables que nous venons
@@ -5256,7 +5253,7 @@ privilèges indépendants de ses membres. A ces hommes
 qui aujourd'hui nous parlent de justice et clament sur
 les places et les voies publiques: Vive la liberté! nous
 devons dire: Ce cri vous est défendu; nous pouvons,
-nous, parler au nom de la liberté, vous non. Où étiezvous, où était votre protestation quand les bandes antisémites, à Alger, urinaient sur le ventre des femmes
+nous, parler au nom de la liberté, vous non. Où étiez-vous, où était votre protestation quand les bandes antisémites, à Alger, urinaient sur le ventre des femmes
 enceintes, saccageaient les quartiers ouvriers israélites
 et assommaient les habitants à coups de matraque; Le
 quand, selon le mot de Croix: « le Christ régnait à

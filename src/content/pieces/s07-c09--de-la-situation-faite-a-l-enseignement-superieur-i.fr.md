@@ -204,7 +204,7 @@ Hubert Lagardelle, — les Intellectuels devant le socialisme; l'amnistie et les
 
 Adolphe Landry, — annonce d'un article, la superstition des principes... :..:.!.:.-.:........... un franc,
 Antonin Lavergne, — Jean Coste ou l'instituteur de
-108 village, — un cahier épuisé, n'est plus mis en vente
+village, — un cahier épuisé, n'est plus mis en vente
 que dans les collections complètes de la deuxième À à
 que - — — Jean Coste, édition Ollendorff............ LA
 
@@ -629,7 +629,7 @@ scientifiques).
 2 l'Institut für experimentelle Therapie, 54.750 marks. A Cologne, le
 Zoologischer Garten a 300.000 marks par an. À Hambourg, lObservatoire dispose de 350.000 marks, l'Institut Municipal de Chimie,
 de 65.000; l'institut de Physique, de 50.000; l'Institut de Botanique,;
-de 127.000; le Museum d'Histoire Naturelle, de 124.000, etc., etc. J'ai;
+de 127.000; le Muséum d'Histoire Naturelle, de 124.000, etc., etc. J'ai;
 laissé de côté le Lyceum Hosianum, les lycées (théologiques) de
 Bavière. Enfin, depuis que ce travail a été rédigé, une nouvelle
 Université a été fondée à Posen. En réalité, à l'heure qu'il est, le
@@ -1016,7 +1016,7 @@ entre en ligne de compte.
 La cinquième section (Sciences religieuses) à un caractère tout à fait spécial: C'est une sorte de Faculté de
 théologie rationaliste. Quant aux trois premières sections, elles sont formées de laboratoires, mais ne donnent
 plus d'enseignement. Une exception doit être faite
-pour la « Psychologie expérimentale ». Aussi avonsnous joint le personnel qui traite de cette science dans
+pour la « Psychologie expérimentale ». Aussi avons-nous joint le personnel qui traite de cette science dans
 la troisième section au professeur de la quatrième
 section qui enseigne la « Structure du système nerveux
 central ».
@@ -1080,7 +1080,7 @@ et de l'Allemagne, — cet inconvénient est provisoire.
 Il n'a pas été tenu compte des « cours libres » pour la.
 France. Ils sont fort irréguliers, portent sur des sujets
 trop divers, enfin sont très peu nombreux (une dizaine
-à Paris, autant en province). Ils n'enrichiraïent que de
+à Paris, autant en province). Ils n'enrichiraient que de
 bien peu le total français. Aucune assimilation n'est
 possible entre le professeur « libre » et le dozent allemand, suisse, italien, scandinave, russe. On n'exige;
 aucun grade du premier et il n'a aucun avantage en
@@ -1308,9 +1308,9 @@ néant. Pas un cours, pas une conférence!;
 (1) J'avais dit vingt-six dans ma communication à la Société
 d'histoire moderne. Les chiffres ne peuvent être rigoureusement
 fixés, certains dozents ou même « lehrer » devenant professeurs
-extraordinaires, certains « extraordinaires » pouvant suspendre lenseignement pendant un semestre. En prenant la moyenne de vingtcinq on ne risquera de se tromper qu'à une ou deux unités près,
+extraordinaires, certains « extraordinaires » pouvant suspendre lenseignement pendant un semestre. En prenant la moyenne de vingt-cinq on ne risquera de se tromper qu'à une ou deux unités près,
 ce qui est, en l'espèce, insignifiant. Par contre, mon chiffre de
-trente-trois pour l'art moderne est trop faible: il faut lire trentehuit.;
+trente-trois pour l'art moderne est trop faible: il faut lire trente-huit.;
 
 [p. 41] Si l'on additionne l'Histoire de l'art musical à l''His- A » toire des arts plastiques on constate ceci: l'Allemagne
 qui, en 1891, comptait 36 maîtres (dont 17 professeurs)
@@ -1461,7 +1461,7 @@ IV. Une lacune singulière dans le haut enseignement
 c'est l'omission de toute chaire ou conférence sur la
 langue et la littérature portugaises. Se doute-t-on que
 cette langue est parlée par près de vingt millions
-d'hommes? que les États-Unis du Brésil, grands dixhuit fois comme la France, sont appelés à jouer un
+d'hommes? que les États-Unis du Brésil, grands dix-huit fois comme la France, sont appelés à jouer un
 grand rôle au cours du présent siècle. Le portugais sera
 d'ici cinquante ans parlé par plus d'hommes sur la terre
 que ne le sera le français. Il semble qu'il serait bon de
@@ -1578,7 +1578,7 @@ On lira plus loin qu'il paraît impossible d'introduire
 d'une manière scientifique l'enseignement de l'Histoire
 de la Sociologie religieuse sans l'appui des langues
 orientales.
-l'Extréme-Orient. — Les trois langues principales
+l'Extrême-Orient. — Les trois langues principales
 sont le Chinois, l''Annamite, le Japonais, cette dernière;.
 totalement différente des deux premières. En dehors de;
 Paris, on ne trouve qu'un seul cours (de chinois) à Lyon.
@@ -1935,7 +1935,7 @@ Clermont, à Dijon, à Grenoble, à Poitiers.
 ZOOLOGIE, ANATOMIE COMPARÉE
 Grâce au Muséum, Paris semblerait l'emporter de
 beaucoup sur Berlin pour la richesse du personnel.Mais:
-il faut remarquer que l'on n'a compté du côté allemand ni les 12 custodes, ni les 3 assistants du Zoologischer Museum, — qui ne figurent pas dans les cadres
+il faut remarquer que l'on n'a compté du côté allemand ni les 12 custodes, ni les 3 assistants du Zoologischer Muséum, — qui ne figurent pas dans les cadres
 « professoraux » de l'Université de Berlin; si bien que
 la supériorité de Paris se trouve en fin de compte tout
 à fait fictive.
@@ -2188,7 +2188,7 @@ Arrêtons-nous ici. Nous n'avons pas tout signalé. Il y
 aurait encore beaucoup à dire. (1)
 130]. Totalisons maintenant pour les Facultés des Lettres
 l'ensemble des desiderata. Si aux 133 chaires à conférences nécessaires pour la province nous ajoutons
-14 chaïres à conférences de sociologie religieuse et
+14 chaires à conférences de sociologie religieuse et
 ? Ainsi il n'existe pour toute la France qu'une seule chaire de
 sociologie générale (à Bordeaux). Il n'y en a pas à Paris à la Sorbonne.
 La Science de l'Éducation est aussi beaucoup trop délaissée. On
@@ -2251,7 +2251,7 @@ logie, Pétrographie, sont enseignées par un unique professeur, auquel on impos
 fort lourde: ainsi à Besançon, à Caen, à Poitiers, à +470
 Rennes, à Marseille même. Mais, en somme, l'ensemble
 de ces lacunes ne dépasse pas la trentaine et toutes ne
-sont pas urgentes à combler. 7344
+sont pas urgentes à combler.
 
 Ce que l'on appelle Faculté de Droit en France est
 en réalité une triple Faculté, juridique, administrative
@@ -2415,7 +2415,7 @@ Dans la seconde, — qui sera vide d'intérêt militaire, — les jeunes
 
 gens qui se préparent aux grades de licenciés ès-lettres ou èsTANe sciences (ou aux agrégations si Ton voulait être sévère), au doctorat en droit ou en médecine, — seraient autorisés à faire leur ser-
 ï vice militaire dans une ville universitaire et ils auraient le droit
-112 de suivre les cours l'après-midi.:
+de suivre les cours l'après-midi.:
 Il va sans dire que toute absence non justifiée entraînerait le
 retrait de cette faveur. L'instruction militaire n'y perdrait absolument rien; les professeurs auraient des auditeurs d'une assiduité
 — inespérée; enfin les jeunes gens gagneraient par leurs études

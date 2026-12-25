@@ -41,7 +41,7 @@ cahier de 72 pages, un franc
 Le courrier que l'on va lire a été publié pour la
 première fois dans Jean-Pierre, journal pour enfants,
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement; Challaye l'a remis en forme,
-et en âge, pour les cahiers. C'est aussi dans le JeanPierre qu'avait paru, de René Salomé, ce monsieur
+et en âge, pour les cahiers. C'est aussi dans le Jean-Pierre qu'avait paru, de René Salomé, ce monsieur
 Matou dont nous avons fait un si beau cahier du
 premier janvier.
 
@@ -76,7 +76,7 @@ d'une beauté vraiment sculpturale. Toute la journée,
 dans les eaux jaunâtres des canaux, se baigne toute la
 population : enfants, jeunes gens, jeunes filles, hommes
 et femmes de tout âge. D'autres femmes y lavent du
-linge. Le vêtement mouillé, collé au corps, révèle l'harmonie des belles formes: ces groupes de baïgneuses et
+linge. Le vêtement mouillé, collé au corps, révèle l'harmonie des belles formes: ces groupes de baigneuses et
 de laveuses sont pittoresques et séduisants.
 
 Beaucoup de Chinois aussi dans les rues, la tête couverte de chapeaux pointus, la natte continuée très bas
@@ -563,7 +563,7 @@ chacune d'elles, en des niches, un grand nombre de
 statues de Bouddha; autour de chaque terrasse tourne
 
 une galerie, entre deux murs portant une succession
-ininterrompue de bas-reliefs sculptés dans la pierre. Audessus des cinq terrasses carrées, trois terrasses circulaires, plus petites, avec des coupoles en ruines contenant
+ininterrompue de bas-reliefs sculptés dans la pierre. Au-dessus des cinq terrasses carrées, trois terrasses circulaires, plus petites, avec des coupoles en ruines contenant
 des statues du Dieu; tout au sommet, une grande coupole
 
 Les détails du monument valent certainement mieux
@@ -1152,7 +1152,7 @@ soient respectés dans leurs coutumes et leurs religions,
 comme à Java; qu'ils soient protégés dans leurs propriétés individuelles ou collectives, comme à Java;
 
 (1) « A l'époque actuelle, une colonie ne saurait être qu'un marché
-privilégié de vente et d'achat. » Capitaine Fernand Bernard. L'IndoChine (page 208).
+privilégié de vente et d'achat. » Capitaine Fernand Bernard. L'Indo-Chine (page 208).
 
 [p. 40] qu'ils soient gouvernés par des administrateurs de leur
 race, dirigés eux-mêmes par des Européens connaissant
@@ -1198,7 +1198,7 @@ prestige de M. Dominique Bertagna, maire de Bône.
 Quant aux quatre autres candidats républicains, ils
 étaient blackboulés par les candidats antijuifs. A Constantine, M. Morinaud battait M. Cuttoli, qui avait
 essayé de prendre la succession de M. Thomson; à
-Oran, M. Firmin Faure l'emportait sur M. SaintGermain, député sortant; à Alger (deuxième [p. 44] circonsceription), M. Marchal triomphait de M. Mauguin, ancien
+Oran, M. Firmin Faure l'emportait sur M. Saint-Germain, député sortant; à Alger (deuxième [p. 44] circonsceription), M. Marchal triomphait de M. Mauguin, ancien
 sénateur, qui se présentait à la place de M. Bourlier,
 député sortant; et dans la première circonscription
 M. Édouard Drumont écrasait M. Samary, député sortant de nuance antisémite modérée, et M. Bertrand,
@@ -1389,7 +1389,7 @@ développer dans la suite. Cependant les ouvriers français, quelque petit que f
 d'une certaine force. Il y avait donc intérêt pour les
 antisémites à aiguiller les socialistes vers l'antisémitisme. Ils n'y manquèrent pas. Un ancien employé de
 chemin de fer, M. Lucien Chaze, aujourd'hui maire de
-Mustapha, (1) homme de valeur, qui s'est formé luimême par des lectures et un travail opiniâtre, consacra
+Mustapha, (1) homme de valeur, qui s'est formé lui-même par des lectures et un travail opiniâtre, consacra
 ses efforts à cette tâche. Il organisa des réunions et
 
 (1) La commune de Mustapha forme avec les communes de
@@ -1453,7 +1453,7 @@ chez l'employé la même complaisance que le contribuable chez le rond de cuir. 
 que le Juif draine vers son magasin l'argent des acheteurs de toutes les races et de tous les milieux, celui de
 l'indigène, du Français, de l'étranger, du riche, du
 bourgeois, de l'ouvrier, et même de l'antijuif le plus
-exalté; car l'antijuif se sert chez le Juif. Et dès lors, estce merveille si les négociants sont férus d'antisémitisme, s'ils subventionnent les comités et les journaux
+exalté; car l'antijuif se sert chez le Juif. Et dès lors, est-ce merveille si les négociants sont férus d'antisémitisme, s'ils subventionnent les comités et les journaux
 antijuifs? Le commerçant est antijuif, parce que le Juif.
 est un concurrent; il serait antiitalien, antiespagnol,
 
@@ -1555,7 +1555,7 @@ puis, devenus riches, ils appliquent leur esprit retors et
 madré à des entreprises de maçonnerie et de charroi.
 Quant aux Espagnols, ils n'ont pas de préférence;
 cependant ceux qui viennent des Baléares, — et ils sont
-légion, — s'occupent volontiers des cultures maraïchères: les « huertas » d'Hussein-dey et de MaisonCarrée n'appartiennent guère qu'à des Mahonnais.
+légion, — s'occupent volontiers des cultures maraîchères: les « huertas » d'Hussein-dey et de Maison-Carrée n'appartiennent guère qu'à des Mahonnais.
 
 Mais quels que soient leurs travaux, quel que soit
 leur pays d'origine, qu'ils viennent de La Valette, de
@@ -1583,7 +1583,7 @@ ondulaient jusqu'aux premières maisons de Bône; et la
 ville étincelait, très blanche, dans la verdure. Charmé
 par la joie apaisante du paysage, je disais au prêtre la
 douceur de vivre là, sur la colline aux souvenirs sacrés,
-dans la sérénité de la nature. « Sans doute réponditil: et après un instant de silence, il reprit: « Hélas!
+dans la sérénité de la nature. « Sans doute répondit-il: et après un instant de silence, il reprit: « Hélas!
 pourquoi faut-il que la plupart de mes paroissiens me
 viennent d'Italie? Ils sont pieux certes, mais d'une
 piété que faussent mille préjugés. Dans notre religion
@@ -1763,7 +1763,7 @@ lutte habile et acharnée des républicains judaïsants:
 enfin, certaines circonstances qu'on ne pouvait prévoir.
 C'eût été une surprise que de voir une amitié étroite
 continuer à unir des gens dont les uns étaient des républicains et les autres des réactionnaires. Aussi, dès le
-début, M. Marchal, député d'Alger (deuxième circonscription), s''apprèta-t-il à se séparer sans bruit de
+début, M. Marchal, député d'Alger (deuxième circonscription), s''apprêta-t-il à se séparer sans bruit de
 M. Édouard Drumont, dont il avait pourtant soutenu
 la candidature. On se souvient, en effet, qu'à l'immense banquet antijuif du Jardin d'Essai (près
 d'Alger), M. Marchal, désireux de vaincre la froideur
@@ -2094,11 +2094,11 @@ ans né en Algérie de parents français, il voulait en
 substituer une nouvelle n'accordant ce même droit que
 sur la demande expresse de l'intéressé; de la sorte il y
 aurait des chances pour que les naturalisés fussent
-désormais de bons Français, puisqu'ils auraient euxmêmes sollicité l'honneur de le devenir. Mais à peine
+désormais de bons Français, puisqu'ils auraient eux-mêmes sollicité l'honneur de le devenir. Mais à peine
 eut-on entendu parler de ce rapport, qu'une vive effervescence se manifesta en Algérie. Les néo-Français
 tinrent des réunions pour protester; en plusieurs
 endroits on télégraphia au président du Conseil; un
-Algérois, M. Mélé, vint même à Paris et obtint une
+Algérois, M. Mêlé, vint même à Paris et obtint une
 audience. Cependant les élections approchaient, le
 projet de loi fut ajourné. Mais la menace n'avait pas
 disparu; et les naturalisés se convainquirent aisément

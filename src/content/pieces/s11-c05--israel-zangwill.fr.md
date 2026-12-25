@@ -44,7 +44,7 @@ travail.
 curieux, si subtil, si mobile. Et au moment où allait se
 décider sa carrière il avait été si malheureux.
 Son père était Galicien; naturalisé Français. Pendant
-un hiver qu'il passait à Munich pour y copier les chefsd'œuvre de la Pinacothèque, sa jeune femme accoucha.. à
+un hiver qu'il passait à Munich pour y copier les chefs-d'œuvre de la Pinacothèque, sa jeune femme accoucha.. à
 Mon ami aurait pu naître à Florence, à Rome, à Londres,
 à Pétersbourg, dans l'une quelconque des grandes.
 villes où son père fut obligé de résider pour étudier la, 2504
@@ -440,7 +440,7 @@ est surtout le peintre de l'Inde et de la jungle, Zangwill
 est surtout le peintre du ghetto. Il le décrit dans une
 quarantaine de contes, histoires humoristiques, grandes
 nouvelles, réunis sous divers titres: Ghetto Tragédies,
-Ghetto Comedies, The King Schnorrers, Dreamers the Ghetto et un roman ou plutôt une suite de
+Ghetto Comédies, The King Schnorrers, Dreamers the Ghetto et un roman ou plutôt une suite de
 En France, on chercherait en vain une œuvre comparable à celle de Zangwill. Robert Dreyfus dans un petit
 livre sur l'écrivain Alexandre Weill (1) explique pour.
 (1) Robert Dreyfus: Alexandre Weil, ou le prophète du faubourg
@@ -453,7 +453,7 @@ Français de tous les groupes et de toutes les provenances pour être tentés ou
 
 sensibilité, des idées et des tendances différentes et
 
-proprement juives [qu'ils ne trouvent] plus en euxmêmes. » C'est exact; les Juifs de France ont été trop
+proprement juives [qu'ils ne trouvent] plus en eux-mêmes. » C'est exact; les Juifs de France ont été trop
 peu nombreux et trop dispersés pour former une classe
 
 à part. Ils ont pu prendre place dans la société, non pas
@@ -609,7 +609,7 @@ s'est figée une pensée rudimentaire, immuable, et pour
 Le réalisme de Zangwill ne se complaît pas au milieu
 des mœurs des apaches et si son amour pour l'analyse
 psychologique et le détail la conduit parfois à étudier
-la sensibilité complexe des classes les plus raflinées,
+la sensibilité complexe des classes les plus raffinées,
 son instinct le ramène sans cesse vers le travail,
 
 Mais il existe une classe ouvrière sans résignation ni
@@ -735,7 +735,7 @@ l''abnégation... Quand elle lisait un de ses livres de prix,
 ses yeux se remplissaient de larmes, sa poitrine de résolutions désintéressées, et de volonté d'être juste... Elle
 menait une double vie, de même qu'elle parlait deux
 langues. L'idée qu'elle était une Juive, que son peuple
-avait une histoire particulière, était toujours à l'arrièreplan de sa conscience. Parfois, cette idée était brusquement
+avait une histoire particulière, était toujours à l'arrière-plan de sa conscience. Parfois, cette idée était brusquement
 tirée au premier plan, quand des enfants chrétiens la raillaient avec leurs couplets moqueurs, lui criaient qu'ils QUE
 à avaient piqué un morceau de porc au bout d'une fourchette
 et l'avaient donné à quelqu'un de sa race. Maïs avec bien
@@ -948,7 +948,7 @@ les chances qui s'offrent de nouveau, car le bonheur,
 dans un Univers si misérable, lui paraît une sorte de
 monstrueuse exception à la vie normale de l'humanité.
 Et, quand Raphaël Léon, l'ayant rencontrée sur le
-perron du British Museum, la prie de l'aider dans
+perron du British Muséum, la prie de l'aider dans
 les œuvres qu'il a entreprises, la supplie de le laisser
 la sauver et lui demande sa main, elle lui répond:
 « C'est moi qu'il faut laisser vous sauver de vous-même,
@@ -1015,7 +1015,7 @@ hommes, a beaucoup raillé les hommes, et Cervantès,
 qui ayant gâché sa vie par son caractère chimérique, a
 écrit un livre immortel pour se railler soi-même. Le rire
 du Juif est volontaire, strident, amer, hystérique. Il rit
-d'un rire qui fait mal. Mais il rit. C'est Henri Heïne.
+d'un rire qui fait mal. Mais il rit. C'est Henri Heine.
 
 Et c'est Zangwill. C'est parce que Zangwill, comme
 Heine, a sucé dans son enfance le lait grossier de la
@@ -1034,7 +1034,7 @@ Zangwill s'enquérait de la valeur de quelques
 hommes, qui avaient offert de s'intéresser à la cause
 juive. —
 
-Et le docteur Ebenezer, disait-il, qu'en pensezvous? — C'est un très honnête homme, répondit l'autre.
+Et le docteur Ebenezer, disait-il, qu'en pensez-vous? — C'est un très honnête homme, répondit l'autre.
 
 Mais..., connaissez-vous l'histoire de ce Polak à qui
 
@@ -1091,7 +1091,7 @@ Casinos, les Cercles, il s'en fabrique partout où sont:
 groupés, pour le travail, la religion, ou le plaisir, les
 représentants de cette race susceptible et railleuse. Car
 le Juif est moqueur, comme le Français. Comme le
-Français poli et plein de soi, il aime à se railler soimême par politesse et par orgueil. Il parle de ses qualités à voix basse et à voix haute de ses travers. (1)
+Français poli et plein de soi, il aime à se railler soi-même par politesse et par orgueil. Il parle de ses qualités à voix basse et à voix haute de ses travers. (1)
 Sentences du Talmud, op. cit.
 
 ISRAËL
@@ -1199,7 +1199,7 @@ l''amusement d'un peuple de gens d'affaires.
 Quel est donc le point d'honneur de l'intermédiaire?
 Imposer sa marchandise, et ne quitter la place que son
 marché en poche. Il a toujours le dernier mot le Schadchen, le fabricant de mariages, l'agent matrimonial, «
-toujours à l'affût de jeunes hommes à marier. La bellemère ne me plaît pas, lui objecte-t-on; c'est une femme
+toujours à l'affût de jeunes hommes à marier. La belle-mère ne me plaît pas, lui objecte-t-on; c'est une femme
 stupide et méchante. —. Ce n'est pas la belle-mère,
 c'est la fille que vous épousez. — Mais elle n'est plus
 (1) Alexandre Weill, Sagesse et fleurs d'esprit des rabbins, page ne
@@ -1360,7 +1360,7 @@ frappa légèrement à la porte de la chambre, et l'ouvrit, puis
 il baisa la mezouzah clouée sur le chambranle; il s'avança
 vers la Rabbine, lui saisit la main qui portait la cafetière et
 la baisa avec une égale dévotion... Enfin il se pencha et
-pressa de ses lèvres la redingote du Reb. Je suis venu, ditil, pour vous prier de me faire l'honneur d'accepter un
+pressa de ses lèvres la redingote du Reb. Je suis venu, dit-il, pour vous prier de me faire l'honneur d'accepter un
 exemplaire de mon nouveau recueil de poèmes intitulé:
 les Flammes du Métamoron. N'est-ce pas un beau titre?
 Quand Enoch fut enlevé tout vif au ciel, il fut changé en
@@ -1538,7 +1538,7 @@ de pures constructions de l'esprit, de la raison. La vie
 casse ce qui est rationnel, systématique, classé, codifié.
 « Les choses parfaites sont des choses mortes; la loi
 de vie est imperfection et mouvement. La vie n'est
-jamais logique, elle est simplement vivante. » (2) Peutêtre vers quarante-cinq ans, comme tant d'autres enthousiastes, il regrettera, dans les heures de fatigue nerveuse, d'avoir si peu connu la douceur de vivre. Mais
+jamais logique, elle est simplement vivante. » (2) Peut-être vers quarante-cinq ans, comme tant d'autres enthousiastes, il regrettera, dans les heures de fatigue nerveuse, d'avoir si peu connu la douceur de vivre. Mais
 quelques jours de soleil, un peu de repos, une petite réussite, et il comprendra qu'il a joui de la seule espèce de
 plaisir qui soit donnée à sa nature passionnée: dépenser son enthousiasme; que ce qui importe ce n'est pas
 les « résultats, mais l'action elle-même ». (3) Car il
@@ -1593,7 +1593,7 @@ Fidèles amis de nos ennemis, esclaves d'une dédaigneuse clique,
 En Europe les seuls chrétiens qui présentent l'autre joue...
 Pour nos pays risquant nos vies, fiers des drapeaux de nos patries,
 En paiement mis à la porte, nos haillons sanglants sur les bras.
-O Fantale-Protée des Peuples, la sécurité vient du dedans!
+O Tantale-Protée des Peuples, la sécurité vient du dedans!
 Lion de Juda, où es-tu? Une peau d'âne sur le dos! (2)
 
 Et puis au fur et à mesure que les événements se déroulaient, que les expulsions et les massacres se préci-
@@ -1646,7 +1646,7 @@ ville. Les Cent Noirs, leur dit-il, vont bientôt être
 lâchés sur le quartier juif. Mais les Juifs ne doivent plus
 se laisser conduire à la boucherie comme des agneaux.
 Trop longtemps, lorsqu'ils ont reçu des coups sur une
-joue, ils ont tendu l'autre. Il faut se défendre soimême... Il faut acheter des brownings. Mais l'aubergiste, le marchand de bois, le marchand de chevaux,
+joue, ils ont tendu l'autre. Il faut se défendre soi-même... Il faut acheter des brownings. Mais l'aubergiste, le marchand de bois, le marchand de chevaux,
 pleurent et tremblent. Le Rabbin propose un jour de
 jeûne et de prière. Les autres pensent qu'il est préférable de faire une collecte et d'en envoyer le produit
 au Gouverneur. Le pogrome lui rapportera davantage,
@@ -1969,7 +1969,7 @@ de Russie en 1906 après les grands pogromes peut être
 évalué à deux cent mille. De Roumanie, de Galicie, de:
 Jérusalem même, des Juifs partent sans cesse; les Juifs
 viennent d'être chassés du Maroc. L'argent dépensé par
-les Juifs dans cette émigration incessante excède vingtcinq millions par an: le budget d'un petit État.
+les Juifs dans cette émigration incessante excède vingt-cinq millions par an: le budget d'un petit État.
 
 Dans la plupart des cas, cette émigration juive est
 une émigration d'expulsion. En route, les émigrants
@@ -2139,7 +2139,7 @@ les protègent contre les mauvais traitements. En arrivant aux États-Unis, les 
 salaires supérieurs et ont travaillé tout de suite aux
 conditions des Unions ouvrières, de sorte qu'ils ne
 sont pas mal accueillis par les ouvriers américains
-comme les Juifs qui encombrent le marché de NewYork.;
+comme les Juifs qui encombrent le marché de New-York.;
 
 Voilà les résultats des efforts de trois années. L'Ito
 remédie donc dans la mesure de ses forces aux maux du

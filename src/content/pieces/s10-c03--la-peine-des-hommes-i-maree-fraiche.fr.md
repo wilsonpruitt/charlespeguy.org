@@ -57,7 +57,7 @@ Pierre Hamr. — dix contes écrits dans le Nord: pre de
 ES un brave homme;
 - une bonne âme;
 Buvons la bière du Nord! une ville riche;
-la plus grande canaiïlle de la terre;
+la plus grande canaille de la terre;
 deuxième cahier de la dixième série; un cahier blanc
 de 120 pages; grand jésus........ deux francs
 
@@ -72,7 +72,7 @@ on les métiers aimables?
 Sous la dureté du labeur, la révolte devient le réve
 des hommes, et l'oisiveté, leur recherche.
 mer travail où l'on ne chante plus, se fait un grand
-œuvre d'abétissement humain. L'ouvrier n'aime plus son
+œuvre d'abêtissement humain. L'ouvrier n'aime plus son
 [p. 17] métier, et cela ébranle le monde.
 
 mémoire de petit Jean François Desjardins "SAN
@@ -185,7 +185,7 @@ Tant était grande la presse des barques que pas une
 n'accostait de flanc; elles n'avaient place que de pointe,
 sauf une insolente petite chaloupe, rentrée de bonne
 heure, qui se prélassait tout de son long.:
-A bord, un matelot seul limaït des hameçons. Il continua sa besogne sous les objurgations ascendantes de
+A bord, un matelot seul limait des hameçons. Il continua sa besogne sous les objurgations ascendantes de
 M. Létoile et l''égouttement de son parapluie furibond.
 Comment se mouvoir, lui petit, encogné par cette cohue
 de grosses barques.
@@ -238,7 +238,7 @@ atteindre les pêches de fond, vers l'Irlande ou l'Espagne,
 
 On le haie de quatre en quatre heures, à toutes mains.
 Celui de tribord file aussitôt celui de babord amené.
-Il faut quarante-cinq minutes pour le sortir, une demiheure pour le mouiller. Les hommes allongent souvent
+Il faut quarante-cinq minutes pour le sortir, une demi-heure pour le mouiller. Les hommes allongent souvent
 le quart pour le raccommodage des déchirures.
 
 Plus heureux, les chauffeurs ont des repos de six
@@ -251,7 +251,7 @@ de la ville marchande de marée; ils déchargent des
 fortunes.
 
 D'un bout à l'autre du quai assiégé de bateaux, la
-marée touchait terre. Au bord, les hommes halaïent à
+marée touchait terre. Au bord, les hommes halaient à
 la corde, comme du fond d'un puits, les paniers pleins.
 
 [p. 23] Sur les planchers gluants, les matelots marchaient à
@@ -653,7 +653,7 @@ aux mains gercées. « 3 La fumée qui dore les harengs teignait en roux les
 cheveux des saurières, bises de peau et sèches d'habit.
 Peu de beaux visages: des profils vigoureux aux
 es brusques.
-Parmi le peuple des matelotes signalées par la tradition du costume et de la coiffure, tranchaïent les femmes
+Parmi le peuple des matelotes signalées par la tradition du costume et de la coiffure, tranchaient les femmes
 des métiers nouveaux qui créent la race nouvelle: les
 ouvrières des fabriques de plumes à écrire, Blanzy,
 Poure et Ci, vêtues sans uniformité et coiffées selon
@@ -856,7 +856,7 @@ large. Ses mâts craquant sous la folie de la toile ivre
 de brise, elle fila dans le travers des lames, la proue
 saluée par leurs bonds d'écume.
 Du vent et de la vague : du temps de marin.
-mereux au Portel, l'eau assaillant la côte, savonnaït, « à
+mereux au Portel, l'eau assaillant la côte, savonnait, « à
 de sa perpétuelle mousse blanche, les murs de falaise
 et les plages de sables.
 Les plus robustes lames gravissaient le parapet du
@@ -968,10 +968,9 @@ dit qu'on venait de le pêcher.
 Cette excitation ne modifiait rien; elle passait inaperçue dans le tumulte du roulement des brouettes.
 Cependant, Narcisse Belleau disait vrai: pas assez de
 place. Un seul quai où, dans les jours laissés entre les
-tampons des wagons, les voitures de mareyeurs accos-
-: ‘taient à reculons, roue sur roue.: xPET
+tampons des wagons, les voitures de mareyeurs accostaient à reculons, roue sur roue.: xPET
 frubes chevaux, alignés de front, se flattaient des
-naseaux, et leur patience heureuse rehaussaïit le malheur
+naseaux, et leur patience heureuse rehaussait le malheur
 des hommes frénétiques derrière eux.
 Enfin placé, Narcisse Belleau travaillant de la langue, des bras et des oreilles, s'empara de deux
 brouettes. —
@@ -1197,7 +1196,7 @@ Il n'y a pas de chefs! Ils se cachent tous! Sale
 compagnie! Pas de personnel. »
 L'Administration eût gagné à recruter, pour sa
 défense, un homme aussi éloquent que Narcisse Belleau.
-Coïffé d'une casquette à inscription de laine rouge, il
+Coiffé d'une casquette à inscription de laine rouge, il
 aurait fortement exprimé au « sale Public » les sentiments du Personnel: Te
 « Donnez jamais de pourboire. Pas seulement un
 verre de cric. S'esquinter pour votre poisson pourri!
@@ -1324,7 +1323,7 @@ vapeurs, semblaient des fruits luisant dans la mie
 blanche d'un gâteau frais. La 2.638 buta sur le talon de
 l'aiguille de la station de Pont-de-Briques où les filles
 de Boulogne dansent l'été.
-Taïllandier n'appréciait pas le paysage. Pourvu qu'il
+Taillandier n'appréciait pas le paysage. Pourvu qu'il
 vit clair et loin sur le rail, le pays était beau.:
 Dans le fourgon de tête, le conducteur Auguste
 Daret, maudissait la gare de Boulogne qui lui avait
@@ -1345,7 +1344,7 @@ rester en route. »
 Folliette précipitait des volées de charbon dans l'abîme de flamme du foyer ronflant.
 Repartis, il prit dans un coffre du tender un flacon où:
 
-[p. 57] noussait de la bière agitée par la marche et but,
+[p. 57] moussait de la bière agitée par la marche et but,
 après Taillandier, dans un quart militaire désaffecté, » ASP.. ES
 À que la trépidation lui envoyait dans
 le nez. Une grande fatigue venait du tremblement de la machine et du vacarme sans fin de la chaudière bouillante.
@@ -1480,7 +1479,7 @@ Elle toussait du froid de leurs doigts et les mena se chauffer au feu d'une frit
 La flamme remuante mit un vif jeu d'ombres sur Fr)
 ; leurs figures abruties. Ils étaient six jeunes gens aux
 lèvres pendantes et dont les yeux clignaient, tous commis épicerie, réunis pour fêter l'arrivée d'un « pays »
-qu'ils bumiliaient en lui frappant dans le dos ou sur le
+qu'ils humiliaient en lui frappant dans le dos ou sur le
 « Eh! mon vieux; on ne voit pas ça à Poitiers? »
 nait la fille moins que les autres mais la regardait plus.
 Elle mangeait ses pommes frites, aussi peu surprise
@@ -1506,7 +1505,7 @@ d'un radis noir comme leur conscience de prostituées:
 Elles ne marchandaient pas.
 La couleur de leurs robes salies seulement de taches
 de vin étonnait entre les blouses cassées des métiers
-rudes, et leurs figures imbibées de vice marquaiïent
+rudes, et leurs figures imbibées de vice marquaient
 parmi les têtes ordinaires occupées du souci journalier
 de payer les épinards un sou moins cher. 0)
 Mettant bas ses deux paniers, une vieille, bras:
@@ -1565,7 +1564,7 @@ examinait le lot de M. Turine, son fournisseur habituel:
 L'accent de Gascogne embaumait ses paroles. Il avait
 la figure blémie par la chaleur des fourneaux, le ventre
 épanoui de boire à sa soif qui était grande. La lippe
-pendante et les paupières soufilées jusqu'au milieu des
+pendante et les paupières soufflées jusqu'au milieu des
 
 joues témoignaient le goût des plaisirs du corps.
 Homme très fort dans son métier, il écrivait des recettes

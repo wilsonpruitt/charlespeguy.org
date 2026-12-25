@@ -184,8 +184,8 @@ mutilations. Deuils dans les familles, irréparables: les
 pères pleurant leurs fils; les femmes, leurs époux.
 Épidémies féroces accompagnant les armées: typhus,
 peste, choléra, dysenterie, qui font plus de victimes que
-les mitraïlles et les bombardements. Villes prises
-d''ässaut, ou subissant de longs sièges, prisonniers
+les mitrailles et les bombardements. Villes prises
+d''assaut, ou subissant de longs sièges, prisonniers
 traînés sur les routes, ou languissant dans des case-;
 
 ponts détruits; gaspillage en quelques heures de forces
@@ -508,7 +508,7 @@ là un fait indéniable. On devine ce que font des hommes
 
 armés, victorieux ou vaincus, que la discipline ne contient plus qu'à peine: tous les instincts sanguinaires de
 
-l'animalité se déchaïnent; tout le vieil héritage de
+l'animalité se déchaînent; tout le vieil héritage de
 
 [p. 17] barbarie légué par nos ancêtres reparaît en toute sa
 force.
@@ -939,7 +939,7 @@ confiante dans l'accroissement de sa population, aura
 tourné toute son énergie vers le commerce, l'industrie,
 
 la science et les arts de la paix: en quoi la victoire des
-armées françaises aflirmerait-elle l'infériorité morale des
+armées françaises affirmerait-elle l'infériorité morale des
 Allemands ? «
 Conclure de la supériorité militaire, sur un ou plusieurs champs de bataille, à la supériorité d'une nation
 sur une autre, ce serait tout aussi absurde que de
@@ -952,7 +952,7 @@ Et puis ce mot de meilleur et de plus moral, appliqué
 On peut dire que partout la civilisation et la moralité
 sont aujourd'hui à peu près les mêmes: Angleterre,
 
-[p. 31] France, Allemagne, Autriche-Hongrie, Italie, ÉtatsUnis, ces six grandes nations sont, à quelques nuances
+[p. 31] France, Allemagne, Autriche-Hongrie, Italie, États-Unis, ces six grandes nations sont, à quelques nuances
 près, égales. (Je ne parle pas de la Russie, puissance » presque asiatique, dont la civilisation, dans la grande
 masse de la population, est encore rudimentaire.) Si
 donc un conflit survenait entre deux de ces nations, ce
@@ -1665,7 +1665,7 @@ d'appartenir à telle ou telle nationalité. Il n'y a ni
 gloire, ni mérite à être Français, ou Anglais, ou Italien,
 ou Allemand; pas plus que, dans une armée, il n'est de
 gloire ou de mérite à être hussard, ou artilleur, ou voltigeur, ou zouave. Napoléon, quand il voulait obtenir
-de ses soldats quelque redoutable sacrifice d'euxmêmes, leur disait: « Souvenez-vous que vous êtes du
+de ses soldats quelque redoutable sacrifice d'eux-mêmes, leur disait: « Souvenez-vous que vous êtes du
 4° régiment de ligne », ou du 5°, ou du 6°, selon les cas.
 De même, lorsqu'on veut pousser les peuples à se ruer
 les uns contre les autres, on leur dit, de l'un et de:

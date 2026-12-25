@@ -241,9 +241,9 @@ prendre l'air et pour se donner de l'exercice, parce qu'il
 derniers mois de cette ancienne législature. Il avait
 alors, dans cette ancienne Chambre, à lutter contre
 presque tout le monde. Il tenait bon tant qu'il pouvait.
-Il était fatigué, enroué, rouge, rauque, peiné, triste. Il 2018
+Il était fatigué, enroué, rouge, rauque, peiné, triste. Il
 allait ne pas être réélu. Ce fut son temps de peine et de ‘10100
-véritable honneur. Sur le boulevard, un peu avant d'arriver à la Chambre, nous croisämes sur le trottoir üwn
+véritable honneur. Sur le boulevard, un peu avant d'arriver à la Chambre, nous croisâmes sur le trottoir üwn
 petit vieillard, à l'œil vif, regard vivace, front serré,
 ménu, têtu, menton rasé, nez pincé, nez de procureur, ou
 
@@ -271,7 +271,7 @@ Vous ne pouvez vous imaginer à quel point je suis
 obsédé. Le travail que je fournis en séance et que vous
 connaissez par les journaux, — [il avait parlé à la tribune
 récemment, et dans des conditions particulièrement
-à excédanies], — n'est rien en comparaison du travail que
+à excédantes], — n'est rien en comparaison du travail que
 je suis forcé de fournir dans les réunions du groupe.
 Les ennemis et les adversaires ne sont rien. Ce sont les
 amis. Vous ne pouvez pas savoir à quel point je suis
@@ -349,7 +349,7 @@ Jaurès et de plusieurs s'est constituée, confirmée puis
 outrée dans le sens d'une autorité de commandement.
 
 [p. 11] C'est une pente habituelle à presque tous lés hoñimes,
-que de glisser à exercer une autorité de commañdement.
+que de glisser à exercer une autorité de commandement.
 C'est une pente habituelle à beaucoup de Méridionaux, à
 aux pays de chaleur et d'enthousiasme, — et nos 53)
 abonnés méridionaux se plaignent souvent à nous de
@@ -361,7 +361,7 @@ aux pays romains, aux pays du commandement romain,
 de la paix romaine et de l'autorité romaine, de l'empire
 et de la domination romaine, aux pays de sénat et de consuls; c'est une pénte habituelle aux pays vraiment et profondément parlementaires, aux pays originaires de la
 politique, aux municipes, aux villes de forum, aux cités
-d'agora. C'est donc aussi une pente habitüelle aux
+d'agora. C'est donc aussi une pente habituelle aux
 orateurs surtout. Qu'est le véritable orateur dans une
 assemblée, qu'est le grand orateur dans congrès,
 qu'est-ce que Jaurès dans un meeting, Sinon un homme.!
@@ -369,7 +369,7 @@ qui par la verts de son éloquence exerce un empire,
 une autorité de commandement, la plus soudaine et en
 ce sens la moins dynastique autorité de commande:
 ment, mais les autorité» de commandement lés moins
-dynastiques ne sont pas toujours les moins entièrés, —
+dynastiques ne sont pas toujours les moins entières, —
 puisqu'elle naît improvisée à mesure que naît à lotie
 la voix de l'orateur, et au regard son geste, la plus
 profonde et la plus inévitable aussi autorité de commandement, puisqu'au lieu de saisir les biens, comme
@@ -467,7 +467,7 @@ a pas fait seulement du dreyfusisme parlementaire; il
 nous a fait du dreyfusisme oratoire. Et il a voulu nous
 à ï imposer une certaine autorité de commandement. Il
 
-108 nous à fait du dreyfusisme impérieux.
+nous à fait du dreyfusisme impérieux.
 C'est enfin la pente naturelle des politiques, et des
 politiques parlementaires. Une assemblée parlementaire
 étant une assemblée, en particulier la Chambre devenant de plus en plus tous les jours une réunion publique,
@@ -637,7 +637,7 @@ que Jaurès n'admet plus la contestation, et que ses
 adversaires n'ont plus à choisir, pour périr, qu'entre
 l'étouffement et lécrasement, létouffement du silence
 concerté, l'écrasement de l''anathème. L'orateur sacré
-[p. 20] du haut de la chaire exerce l'autorité de commandement la plus grande, car il parle au nom d'un Dieu toutpuissant, et sa propre autorité de commandement n'est
+[p. 20] du haut de la chaire exerce l'autorité de commandement la plus grande, car il parle au nom d'un Dieu tout-puissant, et sa propre autorité de commandement n'est
 pas tant limitée par la présence universelle de l'autorité
 de son Dieu qu'elle n'est renforcée, authentiquée de cette
 présence même et de la délégation qu'il en reçoit. — Il est
@@ -760,7 +760,7 @@ en diminue l'intensité. Mais toutes choses égales d'ailvingtième cahier de la
 [p. 24] leurs, dans une société peu nombreuse la proximité du:
 maître, la restriction du champ de la servitude en:
 à accroît considérablement l'intensité. Ainsi les groupes
-parlementaires constitués officiellement et les sousgroupes parlementaires fonctionnant officieusement ont
+parlementaires constitués officiellement et les sous-groupes parlementaires fonctionnant officieusement ont
 des chefs et des maîtres parlementaires beaucoup plus
 réellement, beaucoup plus lourdement que l'assemblée
 parlementaire toute n'a des chefs parlementaires. Les
@@ -800,7 +800,7 @@ et en face le besoin d'être asservi, d'être gouverné, de
 subir une autorité de commandement, qui fait un vice
 irrésistible chez la plupart. Aujourd'hui le gouvernement parlementaire, dégénéré en gouvernement de
 partis, est soudé en mosaïque de gouvernements de
-groupes. Dans l'assemblée même les besoins de commander étaient limités et dilués, limités à d'autres 2560
+groupes. Dans l'assemblée même les besoins de commander étaient limités et dilués, limités à d'autres
 chefs, à d'autres besoins du même ordre, dilués dans
 l'objet et dans la matière de leur commandement.
 Dans le groupe au contraire le vice et le besoin
@@ -882,7 +882,7 @@ autres groupes républicains ; représentant, porte-parole
 de ce groupe en ces comités officiels ou officieux d'entente et vraiment de gouvernement où s'exerce loin de
 toute publicité le gouvernement parlementaire du bloc,
 et ainsi tout le gouvernement parlementaire de toute la
-France, comités où le gouvernement se transporte luimême et rend un compte qu'il ne doit qu'aux assemblées régulièrement convoquées; délégué enfin par ce
+France, comités où le gouvernement se transporte lui-même et rend un compte qu'il ne doit qu'aux assemblées régulièrement convoquées; délégué enfin par ce
 groupe auprès des autres groupes républicains pour
 être le candidat commun à la vice-présidence de la
 Chambre et bientôt l'élu commun, Jaurès ne voulut pas,
@@ -897,7 +897,7 @@ quatre groupes républicains bloqués. Il ne pouvait pas,
 il ne voulut pas entamer une aussi grosse action politique parlementaire que lui semblait être son recommencement de l'affaire sans avoir averti, entretenu ses
 camarades, ses collègues des groupes ainsi bloqués.
 On doit attribuer pour la plus grande part à cette préoccupation le soin qu'il eut d'en faire la divulgation prématurée. S'il parla de l'affaire et du recommencement
-qu'il en voulait tenter dans quelques réunions publiques 11110
+qu'il en voulait tenter dans quelques réunions publiques
 et dans son journal, ce fut en partie pour émousser
 une opinion publique, et surtout parlementaire, qui
 pouvait devenir hostile; c'était en partie pour émousser
@@ -983,7 +983,7 @@ général en Amérique la démission du possesseur
 [p. 32] nationaliste, M. Pierre-Marie Richard. Notons que
 M. Combes désobéit à ses propres circulaires. Il a
 formellement commandé à ses subordonnés de réserver
-les faveurs gouvernementales aux combistes, et luimême on vient de noter qu'il réserve beaucoup de ces
+les faveurs gouvernementales aux combistes, et lui-même on vient de noter qu'il réserve beaucoup de ces
 faveurs à des nationalistes. Il est vrai que c'est pour
 les acheter. — Le général André candidat sera comme
 tous les candidats,
@@ -1061,7 +1061,7 @@ On peut à peu près résumer le mode, la méthode, le
 sens de ce recommencement en disant que Jaurès a
 traité les dreyfusistes, sans leur demander leur avis,
 comme un groupe politique parlementaire et que s'étant
-investi lui-même ïil s'est conduit comme le chef de ce
+investi lui-même il s'est conduit comme le chef de ce
 groupe. Qu'on se rappelle aujourd'hui comment fut résolu
 le recommencement de cette affaire capitale. Depuis de
 longs mois tout était prêt, — au moins ce qui fut jamais
@@ -1432,7 +1432,7 @@ savoir, et il ne sait pas, et il ne sait pas qu'il ne sait (10
 pas. Le peuple suit des discours entiers, des sessions: LAON
 entières, des législatures entières, des régimes entiers
 sans y entendre un mot; mais il croit qu'il entend parce?:
-qu'il suit tous les mots et toutes les relations formelles 1163
+qu'il suit tous les mots et toutes les relations formelles
 des mots entre eux. Il y a ainsi entre le pays et sa
 
 représentation non pas un inentendu, ce qui serait
@@ -1494,7 +1494,7 @@ voit pas la fin.
 
 Il y aura beaucoup à dire de ce mensonge fondamental de la politique parlementaire, et de la situation du
 peuple envers ce mensonge. Le peuple est victime sans
-doute; mais il est en même temps complice; ou plutôt "112
+doute; mais il est en même temps complice; ou plutôt
 il est victime des politiques parlementaires; et il est en
 même temps victime de soi, qui aime les politiques
 parlementaires, qui leur est complaisant. Le peuple se
@@ -1696,7 +1696,7 @@ commandement oratoire, du commandement parlemen- « taire, du commandement profe
 d'un de ces tics littéraires comme on en trouve dans
 l'œuvre des meilleurs orateurs et des meilleurs écrivains. Il s'agit du ton même, c'est-à-dire de ce qu'il y a
 de plus profond, de personnel, — car Le style est de
-l'homme méme, — dans un discours ou dans un article,
+l'homme même, — dans un discours ou dans un article,
 qui est devenu dans Jaurès essentiellement, inévitablement, le ton parlementaire et le ton du commandement. Ce ne sont nulles raisons, nulles démonstrations,
 nulles propositions. Ce ne sont qu'exhortations, encouragements, feintes et assurances, feintes assurances,
 admonestations, vigueurs, tambours et clairons. Ce
@@ -1724,7 +1724,7 @@ enfin cela ne se manifesta pas. Ce n'était pas le ton
 du moment, le ton de cette grande crise et de cette
 grande compagnie. Dans les temps d'extrême danger,
 et d'extrême importance, il y a des idées, petites, qui
-ne viennent pas. +340
+ne viennent pas.
 Mais en même temps qu'il amnistiait les criminels
 antidreyfusistes, en même temps qu'il amnistiait ses
 amis politiques et ses ennemis, Jaurès lui-même s'accordait à lui-même cette amnistie mentale et morale
@@ -1773,7 +1773,7 @@ Recommencer l'affaire Dreyfus par les moyens parlementaires politiques, reprendr
 la politique, ainsi réciproquement que reprendre la
 politique par le dreyfusisme, c'était une gageure, et
 pour tout logicien, pour tout philosophe, une impossibilité. On ne résout pas de telles contradictions intérieures, de telles impossibilités logiques. On ne concilie pas des idées aussi totalement contradictoires.
-Tout philosophe en était averti. Jaurès, qui est, je - 1210
+Tout philosophe en était averti. Jaurès, qui est, je
 pense, agrégé de philosophie, et qui a enseigné, devait À
 y prendre garde. Nous verrons que dans le détail, dans
 l'événement, dans le fait, et parlant comme historiens, #3
@@ -1839,7 +1839,7 @@ sincèrement et librement, une surenchère d'hostilité.
 Le peuple de Jaurès admet plus volontiers les calomnies
 sur Jaurès que la vérité. Jaurès lui-même a souvent
 pardonné à ses calomniateurs. Il ne pardonne pas à
-ceux qui lui disent, ou qui disent de lui, la vérité. Il saït, 12 “4
+ceux qui lui disent, ou qui disent de lui, la vérité. Il sait, 12 “4
 pour lavoir lui-même éprouvé, que la calomnie est en
 politique moins gênante que la manifestation de la vérité.
 — Quand le grand orateur disait que la Triple Alliance
@@ -1860,12 +1860,12 @@ A nés entre Jaurès et Millerand, Jaurès et Rouanet. Quand
 Jaurès dit évidemment, cela veut dire sans doute; quand
 il dit à coup sûr, au lieu de assurément, ce qui est un
 de ses tics, cela veut dire peut-étre; quand il émet une
-1078 hypothèse où il ne croit qu'à moitié, il dit seulement
+hypothèse où il ne croit qu'à moitié, il dit seulement
 qu'elle est inévitable; mais quand il n'y croit pas du
 tout, c'est alors qu'il dit qu'elle est indubitable. Et
 quand il dit indubitablement, cela veut dire je le
 présume, et quand il dit infailliblement, cela veut
-su dire: j'ai bien peur de me tromper. Il est inévitable que les justes revendications... Aïnsi la force
+su dire: j'ai bien peur de me tromper. Il est inévitable que les justes revendications... Ainsi la force
 du mot remplace la force de la chose; de l'idée, dunue fait, de l'hypothèse même; et plus la chose manque de
 réalité, plus il faut que le mot, pour compenser, ait de violence artificielle. Beaucoup de difficultés seront
 éclairées dans ce recommencement de l'affaire si l'on
@@ -1932,7 +1932,7 @@ plus puissamment et inévitablement, un magistrat
 un maître du peuple par l'autorité du commandement du verbe. La plupart de nos grands tribuns
 nous sont venus des pays romains, des pays de consuls,
 Mirabeau, Gambetta, Jaurès; qui voudrait faire de
-164 l'histoire à la Taine, il y aurait ici une belle occasion
+l'histoire à la Taine, il y aurait ici une belle occasion
 d'oublier Danton; je ne l'oublie pas, mais peut-être
 Danton n'est-il pas un tribun exactement comme le
 Provençal, comme le Génois et comme le Toulousain.
@@ -1999,7 +1999,7 @@ dreyfusiste, parmi nous tous. La raison, la justice, la
 vérité, — au sens français et non pas au sens parlementaire, — nourrissaient alors ses discours. C'était la
 puissance tribunitienne qui, pendant tout ce temps,
 gisait amnistiée. Pour que la puissance tribunitienne
-revécüût, il fallait que l'affaire Dreyfus au contraire fût
+revécût, il fallait que l'affaire Dreyfus au contraire fût
 amnistiée. On l'amnistia. Et c'est elle aujourd'hui qui
 gît amnistiée. La puissance va bien. Sans doute il veut
 à l'amnistie des causes nombreuses, politiques, sociales,
@@ -2186,8 +2186,7 @@ evenue modeste, voûtée, moussue. Ils nous ont quittés
 our l'injustice et pour le mensonge. Ils nous ont laissé:
 à justice et la vérité redevenue miséreuse.
 Nous n'en tirons nulle vanité. Nous n'avons gardé NISSS
-our nous que les tristesses de la maison. Nous gar- +4
-ons sans orgueil et sans vanité la profondeur et la
+our nous que les tristesses de la maison. Nous garons sans orgueil et sans vanité la profondeur et la
 onstance de notre ancien dreyfusisme. Et nous n'en
 oulons tirer non plus aucune autorité de commandenent. Nous savons que la constance ni la fidélité ne
 onfère aucune autorité de commandement. Rien ne
@@ -2306,7 +2305,7 @@ les arbitres. Deuxièmement ce qui était en cause n'était
 pas nos intentions envers eux, notre collaboration
 envers eux, mais au contraire leurs intentions envers
 nous, leur collaboration avec nous, l'accueil que nous
-108 leur ferions, l'hospitalité que nous leur accorderions, et
+leur ferions, l'hospitalité que nous leur accorderions, et
 le travail utile de justice dont ils récompenseraient
 
 cette hospitalité.
@@ -3088,7 +3087,7 @@ Cette objection, la voici
 Le fameux bordereau attribué à Dreyfus a été livré à
 Henry par un agent subalterne, sans qu'aucun témoin
 assistât à la scène. Or, si Henry avait été le complice
-d'Esterhazy, si, comme l'affirme M. Reïnach, il avait
+d'Esterhazy, si, comme l'affirme M. Reinach, il avait
 reconnu du premier coup d'œil l'écriture de l'autre
 traître, il est contraire à la saine raison d'admettre qu'il
 ait remis bénévolement à ses chefs une pièce qui pouF vait le perdre.
@@ -3106,7 +3105,7 @@ condamnation.
 
 [p. 109] Voilà donc toute l'affaire Dreyfus expliquée en deux
 mots. Y a-t-il rien de plus clair?
-Malheureusement pour le système de M. Reïnach, les
+Malheureusement pour le système de M. Reinach, les
 enquêtes et les débats judiciaires qui ont eu lieu depuis
 lors ont prouvé surabondamment que c'est bien Henry
 qui a reçu le bordereau des mains d'un agent, hors la
@@ -3177,7 +3176,7 @@ degrés de la hiérarchie, de reconnaître et d'apprécier
 infiniment plus le dévouement à leur personne que les
 services rendus à la chose publique.
 En tous cas Henry, légué pour ainsi dire au général
-de Boïsdeffre par le général de Miribel, resta attaché
+de Boisdeffre par le général de Miribel, resta attaché
 après la mort de celui-ci au bureau des renseignements
 et par conséquent à l'état-major de l'armée, poste envié; Lo.
 entre tous. Pourtant son instruction générale et son
@@ -3240,13 +3239,13 @@ qu'un trahissait au deuxième bureau, et pourquoi le
 nom d'Henry a été plusieurs fois mis en avant par des
 agents ayant leurs attaches en Allemagne. Ravary, le
 rapporteur du procès Esterhazy, m'a parié, en 1897, de
-cette accusation portée contre Henry, et Henry luimême en a parlé au général de Pellieux.
-D'ailleurs, M. Reïnach lui-même nous fait pressentir
+cette accusation portée contre Henry, et Henry lui-même en a parlé au général de Pellieux.
+D'ailleurs, M. Reinach lui-même nous fait pressentir
 par quelle voie il a été amené sur la piste d'Henry quand
 il dit, dans un article du 6 décembre 1898: « Je sais
 aujourd'hui, depuis quelques jours, que cette complicité
 n'a été si longtemps un mystère que pour nous. Il y a
-des mois et des mois qu'elle est connue à SaintPétersbourg, à Berne, ailleurs encore. »
+des mois et des mois qu'elle est connue à Saint-Pétersbourg, à Berne, ailleurs encore. »
 Mais des propos de ce genre ont besoin d'être étayés
 par des preuves solides. Ils ne signifient rien par mêmes.
 Qu'Esterhazy ait eu un informateur et même pluM: sieurs, conscients ou non, ce n'est pas douteux, et on

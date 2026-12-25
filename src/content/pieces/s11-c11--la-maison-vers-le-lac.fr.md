@@ -107,7 +107,7 @@ Et n'être qu'un décor qu'on pose au ras du sol
 Sous l'outremer joyeux d'un vaste parasol.
 Ils ne voient point la nuit qui crève et qui déforme
 Les yeux de la Couleur et les bras de la Forme,
-Et qui, pour travailler seule dans les sillons iosbe De,
+Et qui, pour travailler seule dans les sillons
 Jette au puits où l'on dort les êtres par millions; AGE
 Et si parfois l'enfant s'éveille, sans rancune, à si
 à. Il adresse un baiser à madame la lune!
@@ -291,7 +291,7 @@ Et dans les Océans met sa gloire aux tombeaux;
 L'horizon a pâli, la coupole se creuse,
 Sa voûte s'élargit sur la plaine peureuse,
 Mais-bientôt quelques-uns viennent sonner du cor
-Sous les astres naïissants et sous la lune d'or!
+Sous les astres naissants et sous la lune d'or!
 Or, le marais s'éveille au soir qui le délivre,
 Il accorde sa voix. La lune aussi fait vivre,
 Et son rayon blafard dans l'office des nuits;
@@ -491,7 +491,7 @@ Et l'étoile au ciel noir veille sur sa colombe; REESE
 Elle gémit d'espoir dans le vent qui s'en va
 Porter à l'infini l'amour qu'elle rêva,
 Tandis que le rocher, le vallon et la dune
-Absorbent l'àme fraîche et triste de la lune! AR.
+Absorbent l'âme fraîche et triste de la lune! AR.
 
 [p. 30] En attendant.
 
@@ -778,7 +778,7 @@ D'un solitaire oiseau qui monte dans le noir!; De
 Les jours ainsi passés sont des lampes éteintes; à
 Sur la carte du monde et la carte des cieux, GRR.
 Ce sont des cris perdus en appels anxieux HECTARES
-ê Dans le désert perdu des neiges sans empreintes. … 2500
+ê Dans le désert perdu des neiges sans empreintes.
 
 [p. 47] De tout ce qui passait rien n'est resté vivant;
 

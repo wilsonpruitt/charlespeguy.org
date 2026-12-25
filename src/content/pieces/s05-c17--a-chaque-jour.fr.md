@@ -264,7 +264,7 @@ D'aiguiser longuement ses ongles, et sa grâce
 A piquer vite son chapeau devant la glace...
 
 [p. 37] La maison pleure dans sa gouttière,
-Dans l'âtre brüle un feu de charbon,
+Dans l'âtre brûle un feu de charbon,
 Le thé, par le bec de la théière,
 Fume et sent bon,.
 Et je rêve d'amours anciennes,
@@ -431,9 +431,9 @@ Dans le fouillis des pins dressant leurs hampes fines,
 Loin, si loin, par delà l'écho même du bois,;
 Avec son vieux cocher excitant de la voix
 
-Sa paire de chevaux efllanqués dont les côtes
+Sa paire de chevaux efflanqués dont les côtes
 
-Saillaient sous le poil jaune et qui bronchaïient aux côtes,:
+Saillaient sous le poil jaune et qui bronchaient aux côtes,:
 
 [p. 56] Loin, si loin, dans les flaques de boue et les rais RAS
 Des taillis ruisselants, la patache fantôme PARUS
@@ -555,10 +555,10 @@ D'une chambre à l'autre, et ces repas
 Muets. Bientôt l'oubli l'aurait prise.
 Mais non, sur mon chemin cette voix!
 La mer, basse alors, les pins, la dune,
-Reconnaïs-toi, mon cœur d'hier, vois
+Reconnais-toi, mon cœur d'hier, vois
 Comme à jamais luit ce soir de lune.
 
-[p. 66] La voix montait grave, jaillissant UN Nine
+[p. 66] La voix montait grave, jaillissant
 A flots de cette poitrine aux astres,
 Clamant, pleur éternel, tes désastres,
 Amour, ta triste furie, Ô sang!
@@ -708,7 +708,7 @@ Des cours, dans les bureaux où pèse le plafond “Lee
 l'AUEs
 
 [p. 78] Sur les têtes, et sous le toit vibrant de vitres
-7008 Des fabriques, parmi ce bruissement d'élytres:;
+Des fabriques, parmi ce bruissement d'élytres:;
 Que font en s'allumant les lampes.
 O doux son;
 
@@ -781,7 +781,7 @@ Si tous les yeux, ce soir, ceux-là rougis qu'éteint
 La fatigue, et ceux-là d'un feu sombre en un teint
 De fièvre, si, penchés sous les lampes pour lire,
 Les yeux dans toutes les maisons allaient sourire...
-Entends-les, pêle-mêle, essoufilés, éperdus,
+Entends-les, pêle-mêle, essoufflés, éperdus,
 Ils se hâtent... Comme ils se savent attendus!;
 S'engouffrent par milliers dans les gares, reniflent,
 Sous les halls clairs, dans le vacarme des départs,

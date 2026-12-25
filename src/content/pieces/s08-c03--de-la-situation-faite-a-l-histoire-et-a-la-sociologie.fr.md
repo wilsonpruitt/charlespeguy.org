@@ -250,7 +250,7 @@ Ceux qui appartiennent à l'enseignement primaire sont
 
 officiellement chargés, sous le gouvernement des prépeuple une histoire gratuite, laïque et obligatoire; sous
 
-le gouvernement de la République ils sont tenus d'enseigner au peuple une histoire de défense [p. 16] républicaïine; sous un gouvernement réactionnaire ils seraient
+le gouvernement de la République ils sont tenus d'enseigner au peuple une histoire de défense [p. 16] républicaine; sous un gouvernement réactionnaire ils seraient
 contraints, plus brutalement encore, d'enseigner au
 peuple une histoire de défense réactionnaire. Et quand
 même ils auraient la liberté politique et sociale d'enseigner une histoire simplement historique, il n'est point
@@ -511,7 +511,7 @@ Ninus a eu deux femmes. On lui dit que le roi jouit
 d'une santé parfaite; et il se souvient que Thetmosis,
 un roi d'Égypte, était valétudinaire, et qu'il tenait cette
 complexion de son aïeul Alipharmutosis. Que ne sait-il
-point? quelle chose lui est cachée de la vénérable antiquité? Il vous dira que Sémiramis, ou, selon quelquesuns,
+point? quelle chose lui est cachée de la vénérable antiquité? Il vous dira que Sémiramis, ou, selon quelques-uns,
 
 Sérimaris, parlait comme son fils Nynias; qu'on
 ne les distinguait pas à la parole: si c'était parce que
@@ -578,8 +578,7 @@ l'histoire moderne était d'épuiser le détail infini de
 
 l'événement proposé. A ce résultat nous avait conduits
 
-[p. 27] ne analyse un peu poussée de cette méthode si singu- Del
-1604 lière des inépuisables circumnavigations de Taine. A ce
+[p. 27] ne analyse un peu poussée de cette méthode si singulière des inépuisables circumnavigations de Taine. A ce
 résultat nous avaient conduits beaucoup moins les
 procédés que certains aveux de Renan.
 De tous les historiens modernes Renan était éminemment désigné pour apercevoir les immenses difficultés
@@ -749,7 +748,7 @@ dont il n'y a plus, absolument pas à s'occuper.
 Pour un homme comme Michelet ce point de distraction, qui existe et qui est capital pour tous les autres
 hommes, n'existe pas.
 Non seulement il n'existe pas pour lui en ce sens qu'il
-réussirait à le passer, avec une certaine difliculté,
+réussirait à le passer, avec une certaine difficulté,
 moyennant un certain effort, mais il n'existe absolument
 pas pour lui, en ce sens que ce passage ne correspond
 absolument chez lui à aucune difficulté, à aucun effort,
@@ -850,7 +849,7 @@ plus. Erreur grossière: ils ne passent jamais ce point;
 ‘mais tantôt ils sont d'un côté tantôt ils sont de l'autre,
 n'étant pas les mêmes hommes, et n'ayant pas de communication avec soi-même. Quand Renan est hanté de
 préoccupations métaphysiques, il n'est plus, il n'est pas
-un historien. Quand ïil s'adonne à ses occupations
+un historien. Quand il s'adonne à ses occupations
 d'historien, il n'est plus, il n'est pas un philosophe. Ses
 occupations et ses préoccupations ne sont pas du même
 monde. Un Michelet au contraire n'est jamais discernable comme historien de ce qu'il est comme philosophe,
@@ -876,7 +875,7 @@ concessions au siècle n'étaient qu'un revêtement. Et le
 souci métaphysique était dans l'organisme même.
 Nulle part ce souci dans Renan n'apparaît autant que
 dans ce livre singulier, singulièrement copieux, unique
-de forme et de teneur dans toute son œuvre, qu'il a luimême intitulé l'Avenir de la Science (pensées de 18/48).
+de forme et de teneur dans toute son œuvre, qu'il a lui-même intitulé l'Avenir de la Science (pensées de 18/48).
 à Testament avant la vie, peut-être les plus sincères de
 tous, testament au seuil de sa vie d'homme: c'est lui ni
 À qui nous le dit: nunc ossibus meis et caro de
@@ -949,7 +948,7 @@ de se fatiguer longtemps dans ces choses; mais il suffit
 d'avoir connu le premier livre des Principes, dans lequel
 sont contenues ces [choses] qui tirées des Métaphysiques pour les Physiques etc. sont nécessaires à savoir..
 Telles sont les limites et les conditions imposées par
-un Descartes à l'administration de la métaphysique dans nos administrations générales. Au moiïns pour le
+un Descartes à l'administration de la métaphysique dans nos administrations générales. Au moins pour le
 temps, l'importance, la relation. Pour l'usage, lutilsation. Mais le souci métaphysique ressort toujours,
 déborde des limites, brise les conditions. Il est difficile
 de faire une fois pour toutes, semel, sa part à Finquiétude métaphysique. Descartes lui-même, nous ne
@@ -1106,12 +1105,12 @@ ne faut pas traiter ce livre comme un livre de jeunesse,
 malgré les apparences, et malgré la présentation que
 Renan lui-même nous en fait. A cette date, me dit-on,
 Renan n'était plus jeune, en supposant, ce qui est fort
-contestable, qu'il eût été jeune jamais. Il avait vingtcinq ans en 1848. Mais ce n'étaient pas les vingt-cinq ans;
+contestable, qu'il eût été jeune jamais. Il avait vingt-cinq ans en 1848. Mais ce n'étaient pas les vingt-cinq ans;
 de tout le monde: c'étaient vingt-cinq ans de Renan; et
 les années de séminaire avaient compté double. Au moins
 comme avertissement, prétérition, timidité, méfiance,
 contrariété intérieure, analyse, pénétration, confession,
-retour sur soi-même, et sur les autres, défiance de soimême et des autres, désenchantement, enseignement de
+retour sur soi-même, et sur les autres, défiance de soi-même et des autres, désenchantement, enseignement de
 silence, leçon d'extrême prudence. Connaissance du
 monde et des dangers qu'il y a dans la vie. C'est-à-dire,
 en dernière analyse, comme vieillissement. En outre sa
@@ -1445,7 +1444,7 @@ par derrière un mur d'isolement. Car les amis peuvent
 devenir ennemis. Et ils ne s'en privent pas. Et les ennemis pourraient devenir amis. Et ils s'en privent. Mais
 les anciens amis devenus ennemis jamais plus ne
 redeviendront amis. Et ils sont au contraire des
-ennemis de prédilection. Aïnsi s'organisent dans le
+ennemis de prédilection. Ainsi s'organisent dans le
 monde moderne autour d'un homme, autour d'une
 œuvre, autour d'une vie, autour d'une action, un de ces
 parfaits silences qui pour cette sorte sont plus mortels
@@ -1462,7 +1461,7 @@ sanctions redoutables. Souvent mortelles. Souvent elles À
 étaient capitales. Elles atteignaient peut-être moins Ne.
 Sûrement leur effet, sinon leur objet, elles atteignaient
 beaucoup moins gravement et moins définitivement les
-libertés intellectuelles que ne les atteint le savant 2100
+libertés intellectuelles que ne les atteint le savant
 boycottage organisé dans le monde moderne par le
 monde moderne contre tout ce qui toucherait à la domination du moderne. C'est une des raisons pour lesquelles
 et cela sans aucun doute, les activités intellectuelles
@@ -1709,7 +1708,7 @@ L'abonnement ordinaire cesse de fonctionner pour “4
 chaque série au plus tard le 31 décembre qui suit -
 l'achèvement de cette série; ainsi du premier octobre on
 au 31 décembre 1906, et sauf épuisement de la septième
-série, on peut encore avoir pour vingt francs les dixneuf cahiers de cette septième série complète. A
+série, on peut encore avoir pour vingt francs les dix-neuf cahiers de cette septième série complète. A
 A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins
 au total des prix marqués; ainsi à dater du premier

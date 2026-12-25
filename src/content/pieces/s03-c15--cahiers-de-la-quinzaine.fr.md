@@ -160,7 +160,7 @@ sont utiles aussi. Elle vous fera connaître les grands
 
 [p. 14] poètes : Racine, Corneille, Molière, Victor Hugo,
 
-Shakespeare. Aïnsi nourris, vos esprits croîtront
+Shakespeare. Ainsi nourris, vos esprits croîtront
 en force et en beauté.
 
 Et il est temps, citoyens, qu'on sente votre force,
@@ -170,7 +170,7 @@ l'égoïsme et de la peur. Nous avons vu ces derniers
 temps la société bourgeoise et ses chefs incapables
 de nous assurer la justice, je ne dis pas la justice
 idéale et future, mais seulement la vieille justice
-boiteuse, survivanie des âges rudes. Celle-là,
+boiteuse, survivante des âges rudes. Celle-là,
 qui les protégeait dans leur folie, ils viennent de
 lui porter un coup mortel. Nous les avons vus
 triompher dans le mensonge, aspirer à la plus brutale des tyrannies, souffler dans les rues la guerre
@@ -459,7 +459,7 @@ ici des hommes, au bout de huit jours il n'en resterait pas un. Les femmes n'ont
 favorable à leur santé physique et morale. Je ne me
 charge plus de les garder si vous leur imposez la
 torture du silence. »
-L'infirmerie et les dortoirs, que nous visitämes
+L'infirmerie et les dortoirs, que nous visitâmes
 ensuite, étaient installés dans de grandes salles
 blanchies à la chaux, et qui ne gardaient plus de
 leur antique splendeur que des cheminées monumentales de pierre grise et de marbre noir surmontées de pompeuses Vertus en ronde bosse. Une
@@ -989,7 +989,7 @@ passe. Vous avez vu, il y a trois ans, défiler les
 premières bannières. Moines portant une cuirasse
 sur le froc retroussé, sorbonagres jetant à la foule
 ahurie des libelles démagogiques, capitans, fier-àbras, avaleurs de charrettes ferrées et dépendeurs
-d'andouilles. (Applaudissements et rires) Maiïntenant, ce sont les candidats qui défilent, doux,
+d'andouilles. (Applaudissements et rires) Maintenant, ce sont les candidats qui défilent, doux,
 mielleux, onctueux et menus, menus, menus pour
 se couler par la fente des boîtes électorales. ( Applaudissements et rires prolongés)
 

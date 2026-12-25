@@ -477,7 +477,7 @@ Lorraine une sorte de marche: le glacis de l'empire.
 
 Le corps d'armée de Metz (16°), celui de Strasbourg (15°), et, en Haute-Alsace, une partie du corps
 
-d'armée badoïs (14°), sont établis dans nos anciennes
+d'armée badois (14°), sont établis dans nos anciennes
 
 provinces pour y jouer à l'égard du reste de l'armée le
 rôle de troupes de couverture. Cela veut dire qu'en cas
@@ -496,7 +496,7 @@ force offensive et défensive suffisante.
 
 C'est ainsi que les compagnies d'infanterie de la plupart des régiments stationnés en Alsace-Lorraine comptent, non pas 175 à 180 hommes, comme on l'a affirmé,
 mais 160 sous-ofliciers et soldats (exactement 159). Cet
-effectif est propre aux troupes de couverture d'AlsaceLorraine, et, conformément à d'anciennes traditions,
+effectif est propre aux troupes de couverture d'Alsace-Lorraine, et, conformément à d'anciennes traditions,
 aux neuf plus anciens régiments de la garde. Tous les
 autres régiments d'infanterie allemande ont un effectif
 de 140 hommes seulement par compagnie.
@@ -618,7 +618,7 @@ natale, et l'on sait si dans ces régions le dévouement
 est grand, le patriotisme ardent.
 Par contre, je doute fort que les Allemands aient
 jamais songé à confier la défense de Metz aux Messins,
-ou celle de Strasbourg aux Strasbourgeoïs, et s'il est un
+ou celle de Strasbourg aux Strasbourgeois, et s'il est un
 pays où l'on risque de voir des réservistes gagner le
 large, ou même passer de l'autre bord, c'est bien l'Alsace-Lorraine.
 Que diraient les semeurs de panique si la défense de
@@ -995,7 +995,7 @@ La Si l'Angleterre éprouve le besoin de disposer de
 forces plus considérables, soit pour intervenir efficace ment sur un échiquier européen, soit simplement pour
 mieux assurer la défense du Royaume-Uni, il est
 nécessaire qu'elle les crée de toutes pièces en ayant
-3060 recours au service militaire obligatoire, mitigé ou non.
+recours au service militaire obligatoire, mitigé ou non.
 Le recrutement par voie d'engagements volontaires est
 incapable de les lui fournir.
 La puissance de l'armement moderne
@@ -1004,7 +1004,7 @@ vraiment extraordinaire les instruments de mort que les
 peuples civilisés emploient pour faire la guerre.
 Toute armée qui se respecte possède aujourd'hui un
 fusil à tir rapide dont les balles atteignent efficacement
-"4108 l'adversaire à 2.000 mètres et plus.
+l'adversaire à 2.000 mètres et plus.
 
 [p. 31] Notre canon de campagne, une merveille du genre,
 tire vingt coups à la minute. Il envoie jusqu'à 5 kilomètres un obus dont l'explosion couvre le sol d'une
@@ -1108,9 +1108,8 @@ et d'hommes dispersés). C'est là tout le dommage qu'ont
 pu produire l'entrain japonais et la ténacité russe
 opposés l'un à l'autre dans des combats d'une longueur
 de a Comment expliquer cette anomalie entre l'effet terrible des armes modernes et le résultat pratique obtenu ?
-FER Quand les fusils portaient efficacement à 2 ou 300mè-
-14 tres; quand les canons ne commençaient à cracher la
-144 mitraille qu'à 4 ou mètres, les troupes marchaient
+FER Quand les fusils portaient efficacement à 2 ou 300mètres; quand les canons ne commençaient à cracher la
+mitraille qu'à 4 ou mètres, les troupes marchaient
 à la bataille en lignes serrées ou en colonnes profondes.
 Les gens des premiers rangs voyaient distinctement
 leurs adversaires bien avant que l'on en vint aux mains.
@@ -1786,7 +1785,7 @@ sans rien dire, sans même que nous puissions faire
 
 [p. 57] entendre une plainte, dont le résultat le moins douteux
 serait la rupture diplomatique et l'entrée en campagne
-immédiate de forces déjà constituées, déjà rendues peutêtre sur le lieu de l'offensive. »
+immédiate de forces déjà constituées, déjà rendues peut-être sur le lieu de l'offensive. »
 
 A qui M. de Lanessan fera-t-il croire que le gouvernement de Berlin peut procéder à une mobilisation
 générale « sans rien dire ». Et quelle faible idée se
@@ -1955,13 +1954,13 @@ non-belligérants à fournir des indications sur les mouvements de leur armée n
 secrets militaires de leurs compatriotes. Et le Grand
 État-Major ajoute textuellement: « La plupart des
 auteurs, de toutes les nations, sont d'accord pour
-condamner de semblables procédés. Néanmoïns on ne
+condamner de semblables procédés. Néanmoins on ne
 pourra pas toujours s'en dispenser; on les emploiera
 sans doute à regret, mais les exigences de la guerre
 forceront souvent d'y avoir recours. »
 Le livre n'indique pas les violences que l'on mettra
 en œuvre pour obliger à des actes de trahison vis-à-vis
-228 de leurs compatriotes les non-belligérants, c'est-à-dire
+de leurs compatriotes les non-belligérants, c'est-à-dire
 des êtres sans défense, femmes, enfants, gens âgés, etc.;
 
 mais il est facile de concevoir qu'à cette besogne
@@ -2028,7 +2027,7 @@ L'un d'entre eux, Pertev Bey, ayant servi auprès du
 [p. 65] comte de Haeseler, alors commandant du 16° corps
 d'armée à Metz, a même écrit sur son ancien chef un
 livre fort intéressant, fort attrayant, plein d'aperçus
-ingénieux et dans lequel ïil reconnaît au vieux
+ingénieux et dans lequel il reconnaît au vieux
 général les solides vertus qui distinguent un bon musulman! -
 
 Devant une union si touchante, devant l'appui si
@@ -2173,7 +2172,7 @@ chevaux pour traîner tant de voitures, ce sera le cas
 d'étudier l'emploi de la traction automobile, du moins
 pour les échelons les plus éloignés du champ de bataille.
 Lundi premier janvier 1906
-Dans quelques semaines, dans quelques jours peutêtre, paraîtront les tableaux d'avancement des officiers
+Dans quelques semaines, dans quelques jours peut-être, paraîtront les tableaux d'avancement des officiers
 de l'armée française pour 1906; tableaux « impatiemment attendus », suivant l'expression consacrée; source
 de joie pour quelques-uns, cause de dépit et de découragement pour le plus grand nombre, car si la foule est
 grande, de ceux qui prétendent y figurer, le chiffre des
@@ -2223,8 +2222,7 @@ dans le choix des candidats provenant du rang, etc., etc.
 Pour l'établissement du tableau d'avancement de
 1906, le système adopté est le suivant: le général de de
 brigade réunit ses colonels; le général de division
-réunit ses brigadiers; le général en chef réunit ses divi- à À
-sionnaires, et de ces conférences successives sort, dans
+réunit ses brigadiers; le général en chef réunit ses divisionnaires, et de ces conférences successives sort, dans
 chaque corps d'armée, un tableau des officiers proposés
 pour le grade supérieur, classés suivant l'ordre de préférence définitivement arrêté par le commandant de
 corps.
@@ -2458,7 +2456,7 @@ soldats en congé.
 Il était donc indispensable que ces armées fussent
 dotées en tout temps des services administratifs et sanitaires qui leur étaient nécessaires le jour d'une entrée en
 campagne : trains, infirmiers, boulangers, etc.
-Pareïllement il fallait que les corps eussent à leur disposition, d'une manière permanente, des tailleurs, des
+Pareillement il fallait que les corps eussent à leur disposition, d'une manière permanente, des tailleurs, des
 bottiers, des selliers, des bourreliers ou autres ouvriers
 du même genre.
 Enfin, comme la durée du service atteignait huit,

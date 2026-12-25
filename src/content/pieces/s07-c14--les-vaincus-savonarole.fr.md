@@ -163,7 +163,7 @@ et le présent cahier.
 tee
 
 JÉROME SAVONAROLE, moine dominicain, prieur du
-2328 couvent de Saint-Marc.
+couvent de Saint-Marc.
 SANDRO BOTTICELLI, peintre florentin.
 BERNARDO RIDOLFI, riche gentilhomme, chef du parti
 des Médicis.
@@ -262,7 +262,7 @@ UNE VOIX, au dehors
 
 « La jeunesse est une hirondelle,
 « Elle s'envole à tire d'aile..…
-« Cueïlle le bonheur sous ta main,
+« Cueille le bonheur sous ta main,
 
 « Tu n'es pas sûr du lendemain! »
 
@@ -295,7 +295,7 @@ SA. Tume païieras cela, Sandro! 1/7
 ne: Quand tu voudras.…. Va faire un somme.
 Pescaire et Vitellozo) Prenez-le par le bras, vous
 
-100 autres... Il va tomber au premier tournant... nes
+autres... Il va tomber au premier tournant... nes
 
 BE, Comment vous nommez-vous, messire?
 
@@ -473,7 +473,7 @@ ai Je n'aime pas cette sorte de jeu...
 Pourquoi? C'est un joli bûcher, tout petit, un bûcher pour rire... Ton long corps de Platonicien
 n'y rôtirait pas tout entier.
 Il n'y a pas là de quoi rire... Quand on allume
-238 un feu de paille, un feu de sapins peut s'ensuivre. "4
+un feu de paille, un feu de sapins peut s'ensuivre. "4
 On ne sait jamais qui sera brûlé.
 MACHIAVEL, lui frappant sur l'épaule.
 Tu viens d'être profond, Bautista…
@@ -887,7 +887,7 @@ fraîche, et qui tord ses cheveux... Son costume vous
 jupons.. Ah! mais... Qu'est-ce que ces figures?.…
 Vous n'avez jamais regardé une femme? Vous en
 êtes tous sortis, j'imagine...
-Silence, frère, tu t'égares. Nous brülons ici en
+Silence, frère, tu t'égares. Nous brûlons ici en
 holocauste toutes les vanités dont meurt Florence.
 
 DANSE A
@@ -895,7 +895,7 @@ DANSE A
 [p. 32] Vois, chacun a donné son offrande, tes aînés avant
 toi. Imite-les.. Brûle cette œuvre de Satan!.…
 Ah! le corps de la femme est une vanité? C'est ce
-qu'on enseigne à Florence?.. Brülez donc la chair » toute vive, ce n'est pas assez de la toile! Brûlez
+qu'on enseigne à Florence?.. Brûlez donc la chair » toute vive, ce n'est pas assez de la toile! Brûlez
 toutes les belles filles de la terre, si leur image vous
 fait honte... Satan, comme tu l'appelles, moine,
 régnera tant que l'homme sera jeune et verra passer
@@ -976,7 +976,7 @@ Mon bréviaire…
 [p. 36] MACHIAVEL, regardant le volume
 Voyons... un superbe exemplaire de notre Dante
 Alighieri!.…. Ces lettres ont la vigueur de frappe de
-141 la pensée qu'elles expriment, et ce fermoir d'argent
+la pensée qu'elles expriment, et ce fermoir d'argent
 massif est un noble et parfait joyau.
 
 Je suis assez fier du volume. Il vient de la BibliothèqueLaurentienne.Lechancelier du roide France,
@@ -1098,7 +1098,7 @@ paix avec le Pape et les autres maisons d'Italie, et
 nous nommons duc un des nôtres. Je me fais
 
 gouverneur de Pise, l'ambassade de Rome est pour
-À Merci, et comptez sur mon zèle. La partie m'intéresse en elle-même. Je regretterai la victoire, peutêtre: ce Frate a voulu de grandes choses. S'il
+À Merci, et comptez sur mon zèle. La partie m'intéresse en elle-même. Je regretterai la victoire, peut-être: ce Frate a voulu de grandes choses. S'il
 
 échoue, ce sera manque d'équilibre et d'un peu de
 
@@ -1183,7 +1183,7 @@ Que veux-tu, mon enfant?
 à Assiedstoi, Nourrice, assieds-toi.. Ainsi, là...
 Donne-moi tes mains... Je vais me mettre à tes
 genoux, comme autrefois, tu sais. Voici... C'est
-cela, n'estce pas?
+cela, n'est-ce pas?
 LA NOURRICE, souriant
 idée!
 4 “4 Dis-moi, Nourrice, suis-je belle, ce soir? Je:
@@ -1240,7 +1240,7 @@ pense. cela, tu ne peux pas savoir! (Un silence. Elle;
 va à la fenêtre) Le soleil commence à descendre... la
 place est couverte par l'ombre... Je vois des gens
 qui vont à l'église. je vois une foule d'hirondelles;
-tourner dans le soleil, tourner autour de SainteMarie-des-Fleurs.. Je vois. Ah! Nourrice, laisseL
+tourner dans le soleil, tourner autour de Sainte-Marie-des-Fleurs.. Je vois. Ah! Nourrice, laisseL
 La Nourrice la regarde avec anxiété, secoue la tête et sort
 par la gauche. Françoise reste debout près de la fenêtre,
 mais tournée vers l'intérieur de la pièce, les yeux fixés
@@ -1507,7 +1507,7 @@ veux pas vous voir souffrir... Ne me regardez pas
 
 ainsi... Parlez, dites-moi ce qu'il faut faire... Ce que
 
-410 vous voudrez, je le veux...:
+vous voudrez, je le veux...:
 
 TANT
 
@@ -1537,7 +1537,7 @@ route pour y faire tarir toute joie! Ah! je comprends enfin l'obstacle qui nous 
 l'autre. je comprends le secret de votre visage.
 1117 ste SA
 À Mais écoutez-moi, écoutez! Je ne lui céderai pas
-<140 la victoire!... je l'écarterai par la force! je vous
+la victoire!... je l'écarterai par la force! je vous
 arracherai à lui! Nous nous aimerons malgré ce
 moine, car vous le suivez malgré vous!
 Hélas! hélas! quelle agonie :
@@ -1777,7 +1777,7 @@ cependant à leurs pièges, à ne pas me livrer avant Mal
 l'heure. Merci... — Ce matin, l'estrade où je prêche
 était pleine de clous et d'ordures.….
 VALORI
-Tu les as trop ménagés, Frate... Maintenant, ils 111008
+Tu les as trop ménagés, Frate... Maintenant, ils
 sifflent tout haut. Si tu m'avais écouté, naguère,
 ils ne pourraient nuire aujourd'hui.
 Tu veux parler de l'amnistie, que j'ai fait voter ANUS
@@ -1786,7 +1786,7 @@ Tu veux parler de l'amnistie, que j'ai fait voter ANUS
 que les hommes de la même cité ne se déchirent pas
 les uns les autres, qu'ils s'unissent dans un même
 Ur, effort. Soit! je ne regrette pas ma clémence, si
-1164 mes amis restent fidèles. Et parmi les nôtres, quels
+mes amis restent fidèles. Et parmi les nôtres, quels
 
 VALORI, avec embarras
 
@@ -1843,7 +1843,7 @@ et folle équipée l'a rendu plus sage sans doute, et je
 près de lui par le cardinal de Saint-Pierre-aux-Liens,
 l'adversaire né des Borgia... Suppose que ma voix
 le décide: Florence est reine de l'Italie, et Jésus roi
-de la chrétienté!... (Un silence) Connaïs-tu un sûr
+de la chrétienté!... (Un silence) Connais-tu un sûr
 messager ?
 VALORI
 D'assez sûr pour un tel message, je ne connais
@@ -2086,7 +2086,7 @@ Du droit qu'a le Pécheur du Christ d'accueillir
 une âme qui naufrage et pousse vers sa barque un
 appel... Et toi, de quel droit la poursuis-tu?
 ( Je l'aime, vous le savez déjà... et elle m'aime
-aussi, elle m'aime! Elle n'a pu mentir même 1115
+aussi, elle m'aime! Elle n'a pu mentir même
 à vous!
 Elle m'a parlé comme une femme pure, anxieuse
 de garder sa couronne... Je la défendrai selon mon
@@ -2947,7 +2947,7 @@ le suivent et sortent ensemble.
 FRANCESCO PUGLIA, avec emphase, montrant le poing
 Judas!... éclate de rire.) Tu vas sauter dans la poêle.
 à frire, mon petit frère, tu vas sauter! (Sinclinant:
-très bas) Salut, Frate!.. (11 le souflette.);
+très bas) Salut, Frate!.. (11 le soufflette.);
 SANDRO, voulant s'élancer sur lui
 Brute!
 
@@ -2977,7 +2977,7 @@ beau! Si je pouvais descendre, et me battre!.…
 [p. 130] Mon Dieu, pitié pour ceux qui frappent! Miséricorde à ceux qui meurent!..…
 La porte! entendez-vous la porte?.. On la bat
 en brèche, on l'enfonce!.… elle cède, elle tombe sous
-les coups! Ils montent! ils montent! Qui estce?.. (Un silence. Voix plus rapprochées: Viva Gesu!… Vioa ni:
+les coups! Ils montent! ils montent! Qui est-ce?.. (Un silence. Voix plus rapprochées: Viva Gesu!… Vioa ni:
 Gesa!.…) Viva Gesu!.. des Piagnoni!…
 Lutte confuse dans la salle voisine. Des hommes d'armes
 sont renversés. Valori fait irruption, suivi d'une poignée
@@ -3080,7 +3080,7 @@ ne sent plus rien. C'est de la folie pure. À
 [p. 137] Oui, celle des premiers chrétiens. Vous êtes mal
 tombé, je l'avoue... Sans Geccone, qui est passé
 maître en l'art de forger un procès-verbal, vous
-étiez dans un mauvais pas. Encore, ce procèsverbal infidèle, Jérôme ne l'ayant point signé, il est
+étiez dans un mauvais pas. Encore, ce procès-verbal infidèle, Jérôme ne l'ayant point signé, il est
 nul, ainsi que vous ne l'ignorez.. À
 Qu'importe, si le peuple y croit?..
 MACHIAVEL
@@ -3126,7 +3126,7 @@ MACHIAVEL
 Les maximes sont dangereuses; le contraire souvent arrive... Un ennemi mort devient plus grand.,
 Messire Machiavel, brisons là... J'ai en poche un
 ordre du Pape m'enjoignant de sévir sans retard;
-quand ce moine, que Dieu confonde, serait JeanBaptiste en personne. je ne discute jamais un
+quand ce moine, que Dieu confonde, serait Jean-Baptiste en personne. je ne discute jamais un
 Vous avez raison, messire Cardinal. C'est un
 point de vue indiscutable. Vous ne restez jamais
 sans réponse.
@@ -3411,7 +3411,7 @@ vagabond... Ah! j'aurais donné en ces heures une
 le trésor des journées disparues, et sangloter comme
 jadis, la tête sur les genoux de ma mère, sangloter
 d'un désir d'enfant! Vous... vous pour qui le
-jour se lève à peine... hâtez-vous de vivre! hâtezvous!
+jour se lève à peine... hâtez-vous de vivre! hâtez-vous!
 Un silence.
 à voix basse
 Si vous restiez avec nous, mon Père, oh! qu'ensemble nous serions heureux!;

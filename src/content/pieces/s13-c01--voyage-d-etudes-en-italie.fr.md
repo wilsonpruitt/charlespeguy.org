@@ -19,7 +19,7 @@ Hamadryade. Sa mère et ses sœurs étaient allées à
 Genève; son père se reposait à la Colonie de Condé.
 Paul M. à sa sœur Louise
 
-è Je suis allé chez M. Gleyre et je l'attends demain. Peutêtre l'attendrai-je longtemps. Je lui ai fait une longue visite
+è Je suis allé chez M. Gleyre et je l'attends demain. Peut-être l'attendrai-je longtemps. Je lui ai fait une longue visite
 et j'avais grand plaisir à l'entendre parler d'art. Mais il est
 très spirituel, très moqueur, et moi je suis tellement intimidé que je dois lui paraître bête comme une oie.
 
@@ -346,7 +346,7 @@ mystère. Ce beau groupe flotte en silence dans un ciel d'un
 
 blanc laiteux, au-dessus d'un sarcophage décoré de deux
 
-sirènes en bas-relief. Ces êtres amphibjes symbolisent la
+sirènes en bas-relief. Ces êtres amphibies symbolisent la
 double vie des hommes, celle que nous connaissons sur la
 terre, la vie réelle, et l'autre (?).
 
@@ -386,7 +386,7 @@ blanche.
 Lundi dernier je suis allé à Saronno par une pluie
 battante. Le pays est bien cultivé, mais peu pittoresque;:
 c'est un vaste jardin potager, planté régulièrement de
-müriers où grimpent des vignes. On comprend que ces.
+mûriers où grimpent des vignes. On comprend que ces.
 grasses et riches contrées aient attiré tant de fois les;
 rapaces envahisseurs.
 A l'époque de la Renaissance, les moindres bourgades bâtissaient à l'envi de jolies églises, pas religieuses du tout,:
@@ -436,7 +436,7 @@ faire un vacarme assourdissant. Cest un tutti à grand
 orchestre: les cuivres rugissent, les clarinettes nasillent,
 les petites flûtes gazouillent, les harpes lancent au ciel
 leurs arpèges enthousiastes, violes et violons, luths,
-guitares et mandolines accompagnent de pizzicali joyeux
+guitares et mandolines accompagnent de pizzicati joyeux
 les fioritures suraiguëés des petits soprani célestes qui
 braillent à gorge déployée: Hosanna! Gloria excelsis! Et
 
@@ -622,7 +622,7 @@ ils ont réfléchi plus longtemps que toi. Rien ne serait plus
 facile que de te « coller ». Tu dis par exemple: Tout ce
 qu'il y a de vrai, de beau et de bien dans l'Univers émane
 de Dieu. — Mais le reste, ce Vrai qui n'est pourtant ni beau
-ni bien, de qui émane-t-il? — Tu aflirmes qu'après la mort,
+ni bien, de qui émane-t-il? — Tu affirmes qu'après la mort,
 les âmes retournent vers Dieu et s'absorbent en lui.— Mais
 puisqu'il n'y a pas d'âmes parfaites, leurs imperfections:
 vont se trouver en Dieu. Et son unité, qu'en fais-tu?
@@ -654,7 +654,7 @@ dans l'âme humaine des racines profondes. Ceux-là même
 qui les nient y croient si bien au fond, que tu les verras
 
 [p. 29] s'indigner contre une mauvaise action, admirer le
-410 dévouement, le sacrifice, et réfuter par là leurs propres
+dévouement, le sacrifice, et réfuter par là leurs propres
 doctrines,
 Louise M. à son frère
 “5. Ton enthousiasme pour Luini est contagieux; nous
@@ -762,7 +762,7 @@ Les Anglais admirent de confiance: leur guide leur a dit
 d'admirer. Les Français sont plus sots, ils blaguent Giotto:
 
 « Voyez donc ces Chinois-là. Quelles grimaces! Ils ont l'air
-de rire au lieu de pleurer. Sontils laids! Sont-ils laids! »
+de rire au lieu de pleurer. Sont-ils laids! Sont-ils laids! »
 — Et moi de répliquer tout bas: Sont-ils bêtes!,
 
 Pourtant, à la réflexion, leur sottise n'est peut-être pas
@@ -1064,7 +1064,7 @@ caractère.
 Louise à son frère
 .… Tu n'es pas avantageusement remplacé par M. Carré.
 Le jour de ma première leçon, il avait mal aux dents et,
-avec un emplâätre sur la joue, il était laid à faire peur. Je
+avec un emplâtre sur la joue, il était laid à faire peur. Je
 lui ai montré mes livres, je lui ai expliqué la méthode de
 A (1) Je n'avais pas encore vu les admirables fresques qu'il a
 peintes au Vatican.
@@ -1091,7 +1091,7 @@ sort par l'autre; mais il n'y a pas moyen de prendre des
 notes, il ne s'arrête pas un instant, c'est un vrai moulin à
 paroles. A la fin de la leçon, on est tout abasourdie.
 Louise M. à son frère:
-M. Carré n'a plus mal aux dents, mais il a un rhumatisme dans l'œil, et sa femme a reçu un tuyau de poële dans
+M. Carré n'a plus mal aux dents, mais il a un rhumatisme dans l'œil, et sa femme a reçu un tuyau de poêle dans
 la joue; ces gens-là ont toujours quelque chose. Pour le
 grec (le Dialogue des Morts) il me l'avait expliqué, se servant de grands mots que lui comprend, mais moi pas toujours; me demandant pardon pour les expressions peu
 choisies dont se sert Crésus en parlant de « ce chien de
@@ -1143,7 +1143,7 @@ Paul M. à sa sœur Louise
 C'est ici qu'il faut venir pour apprendre à connaître les
 dangers de l'idéalisme. Les mosaïstes byzantins n'ont jamais
 regardé le monde réel, à quoi bon? L'artiste passait alors sa
-vie à se préparer à la mort, à rêver de l'Au-delà. Aïnsi faisaient ces solitaires qui, perchés sur une haute colonne,:
+vie à se préparer à la mort, à rêver de l'Au-delà. Ainsi faisaient ces solitaires qui, perchés sur une haute colonne,:
 restaient là, immobiles, à jeun, contemplant pendant de
 longues heures leur nombril, pour en voir jaillir la lumière
 céleste. Ces exagérations d'un spiritualisme ascétique, ce
@@ -1353,7 +1353,7 @@ Nouvelle. Leur programme est très curieux pour l'histoire
 de l'enseignement. Il y a là quatorze figures allégoriques,
 représentant les Sciences que l'on étudiait alors, et à leurs
 pieds un savant célèbre. Te l'avouerai-je, quelques-unes de
-ces célébrités je ne les connais guère que de nom. Serionsnous moins instruits que les gens du moyen âge?
+ces célébrités je ne les connais guère que de nom. Serions-nous moins instruits que les gens du moyen âge?
 
 Dans la même chapelle, d'autres peintures rappellent les
 controverses théologiques qui passionnaient alors le peuple
@@ -1362,7 +1362,7 @@ tout entier: Peut-on gagner le ciel en s'en tenant aux
 anciens dogmes de l'Eglise, ou bien faut-il se soumettre
 respectueusement aux dogmes récents? Cela ne te [p. 56] tourmente pas outre mesure, mais c'est le dernier avis que
 soutenait l'Inquisition par les moyens persuasifs que tu
-connais. — Des brebis couchées aux pieds du pape Benoït
+connais. — Des brebis couchées aux pieds du pape Benoit
 figurent les croyants. Ces chiens tachetés de blanc et de
 noir, ce sont les Dôminicains, domini canes (calembour
 latin); ils triomphent de l'hérésie représentée par des loups
@@ -1522,7 +1522,7 @@ faire de superbes tapisseries.
 
 C'est en 1407, à la suite d'un concours, que Ghiberti,
 âgé de 23 ans, fut chargé d'exécuter la première de ces
-portes, celle qui devait déjà rivaliser avec le chefd'œuvre d'Andrea Pisano. Donatello n'avait encore que
+portes, celle qui devait déjà rivaliser avec le chef-d'œuvre d'Andrea Pisano. Donatello n'avait encore que
 18 ans, et en cette même année naissait Masaccio, on
 pourrait dire naissait l'art moderne. En ce temps-là les
 artistes avaient le désir de bien faire et non de gagner
@@ -1612,7 +1612,7 @@ caractère. Ne songez pas à des corrections impossibles!
 
 Cet aspect nécessaire, inchangeable, est celui des véritables créations artistiques. L'œuvre s'impose; ses
 
-défauts, si elle en a, font si bien partie intégrante d'ellemême, qu'on ne peut les corriger sans qu'elle cesse
+défauts, si elle en a, font si bien partie intégrante d'elle-même, qu'on ne peut les corriger sans qu'elle cesse
 
 d'être.
 
@@ -1717,7 +1717,7 @@ il sait mieux coordonner les scènes et reste plus égal à
 lui-même. Chez Donatello, à côté de trouvailles admirables, on rencontre des faiblesses et des exagérations
 de violence qui refroidissent l'émotion.
 
-Les bas-reliefs des deux chaires de l'église SaintLaurent, par exemple, nous montrent une recherche
+Les bas-reliefs des deux chaires de l'église Saint-Laurent, par exemple, nous montrent une recherche
 excessive de l'expression dramatique. Les personnages
 
 sont entassés confusément, c'est une cohue de gens qui
@@ -1792,7 +1792,7 @@ peindre, comme il y a plusieurs sortes de beauté,
 
 [p. 68] mais l'entente sculpturale des formes. Il distribue les ombres
 par larges masses qui déterminent les grands plans. Un
-statuaïre pourrait modeler d'après ces figures si bien
+statuaire pourrait modeler d'après ces figures si bien
 construites.
 
 Compare l''Adam et Êve de Van Eyck, ou bien les espèces
@@ -1884,7 +1884,7 @@ j'ai eu raison de ne pas aller à Venise! Il y a des moments
 où je suis un peu las de copier des dessins d'enfants;
 Michel-Ange, qui a déjà tourné la tête à tant de gens, n'a
 pas encore fini. — D'autres fois je me souviens de Phidias,!
-et il faut un peu l'oublier, si l'on veut admirer la Renaïssance sans restrictions. Auprès des Grecs, tout cet art
+et il faut un peu l'oublier, si l'on veut admirer la Renaissance sans restrictions. Auprès des Grecs, tout cet art
 florentin semblerait un peu tourmenté dans sa grâce, incorrect même, malgré toute sa science.
 
 Voilà ce que me dit ce Monsieur en habit noir qui
@@ -1901,7 +1901,7 @@ son âpre génie, sa douleur tragique ne valent pas la sérénité grecque.
 Tu le vois, je suis toujours le même esprit flottant et
 inquiet, toujours en quête du mieux, n'admirant que d'un?
 
-- œil et ne sachant m'arrêter à rien. Entre Giotto et MichelAnge, il y a un abîme; eh bien, je suis au fond; je grimpe
+- œil et ne sachant m'arrêter à rien. Entre Giotto et Michel-Ange, il y a un abîme; eh bien, je suis au fond; je grimpe
 tantôt à droite, tantôt à gauche, perdant en continuelles
 hésitations tout le fruit de mes études.
 
@@ -1973,7 +1973,7 @@ M. Perrin est venu chez nous, c'est bien beau de sa part.
 11 a d'abord regardé mon Hercule et Antée et m'a montré avec
 
 [p. 73] le compas des fautes d'aplomb. Mes fleurs d'après nature
-lui ont béaucoup plu, il a dit que c'était fait simplement,
+lui ont beaucoup plu, il a dit que c'était fait simplement,
 qu'on voyait que je n'avais pas copié de modèles de fleurs;
 il a cependant trouvé quelques verts un peu louches.
 Ensuite venait un âne d'après un plâtre; il a trouvé la tête
@@ -2040,7 +2040,7 @@ aristos tout frais sortis de quelque jésuitière. Ah! qu'ils
 avaient bien profité des excellents principes inculqués par
 nos Révérends Pères! L'un d'eux racontait avec maints
 détails cyniques ses précoces fredaines, dont il semblait
-très fier. Et comme son père avait exigé qu'il notät très
+très fier. Et comme son père avait exigé qu'il notât très
 exactement toutes ses dépenses, son calepin portait certains:
 frais ingénieusement inscrits sous cette rubrique à double
 entente: « Œuvres; sans préciser, disait-il, s'il s'agissait de
@@ -2159,7 +2159,7 @@ velours; alors, le dos au feu, béatement renversé dans un « grand fauteuil, i
 de chartreuse, couleur de topaze, et me dit en prenant un « air de componction: « Oui, je viens en pèlerinage faire ma
 visite à saint François. » Il était devenu très causant, [p. 81] spirituel, gai, presque tendre, quand soudain une petite moue plissa le coin de ses lèvres sensuelles, une ombre passa sur sa ligure grassouillette, la colère brilla dans ses beaux yeux et il éprouva le besoin de me faire connaître la cause de son dépit : « Je m'étais arrêté à Pérouse, et je demandai à dire ma messe. On me montra de superbes vêtements sacerdotaux, de véritables œuvres d'art, et je me réjouissais déjà d'officier en public sous ces riches ornements, lorsqu'un vieux prêtre, jaloux sans doute, me donna dédaigneusement une chasuble noire à broderies d'argent, aussi vieille et aussi laide que lui. Cela ne se fait pas ! C'est comprendre bien mal les devoirs de l'hospitalité. Dans l'église, il y avait beaucoup de femmes... et même des dames... Ce n'est pas pour moi, mais dans l'intérêt de la religion, qpie je regrette une superbe chasuble en velours cramoisi, toute brodée d'or et de perles ; elle me faisait grande envie, j'en conviens. »
 
-Humble saint François, apôtre de la Pauvreté, qu'eussiezvous dit de votre pèlerin ?
+Humble saint François, apôtre de la Pauvreté, qu'eussiez-vous dit de votre pèlerin ?
 
 CAMPAGNE ROMAINE
 
@@ -2248,7 +2248,7 @@ quand il a fallu enlever le moule.
 
 Henri a l'intention d'aller à Nice et il est question aussi
 de ce voyage pour Alix. Comme j'ai dit que je ne trouvais
-pas raisonnable qu'elle s'absentät en même temps que son
+pas raisonnable qu'elle s'absentât en même temps que son
 
 — mari, on ne m'en parle plus, mais je crois bien, — la raison
 n'étant pas positivement leur guide, — qu'elle ira le
@@ -2474,7 +2474,7 @@ mosaïque qui soit au monde.
 
 Figure-toi dans un ciel bleu de lin, strié de grands
 nuages gris, les monstrueux symboles des quatre Évangélistes surgissant, à peine eétrevus, comme dans un
-rêve. Dans le bas, quelques personnages coupés à micorps: sainte Pudentienne et sainte Praxède tenant des
+rêve. Dans le bas, quelques personnages coupés à mi-corps: sainte Pudentienne et sainte Praxède tenant des
 couronnes au-dessus des têtes de saint Pierre et de saint,
 Paul. Au fond, un portique en hémicycle, dont les sombres
 
@@ -2628,7 +2628,7 @@ occupé d'elle, l'a beaucoup flattée.
 Paul M. à Louise
 Rome,
 Je t'étonnerai peut-être, mais je suis un peu de l'avis de
-ta maîtresse d'école. IL n'est pas bon d'avoir des idées audessus de son âge. Cette maxime n'est pas aussi absurde
+ta maîtresse d'école. IL n'est pas bon d'avoir des idées au-dessus de son âge. Cette maxime n'est pas aussi absurde
 que tu le penses. J'aime d'ailleurs ton indignation. Tu
 trouves qu'il n'y a rien de trop haut pour toi, et c'est une
 chose excellente que de chercher à s'élever l'esprit; mais il
@@ -3045,7 +3045,7 @@ vers le ciel, il a fait descendre une ombre tragique, celle
 de la mort.
 
 C'est à Sienne que se trouvent les plus belles peintures du
-Sodoma. L'Évanouissement de sainte Catherine est un chefd'œuvre à la fois de sentiment tendre et d'exacte observation; l'attitude abandonnée de la jeune sainte que soutiennent
+Sodoma. L'Évanouissement de sainte Catherine est un chef-d'œuvre à la fois de sentiment tendre et d'exacte observation; l'attitude abandonnée de la jeune sainte que soutiennent
 avec un empressement charitable deux de ses compagnes,
 la pâleur subite de son visage d'où le sang se retire, ces
 
@@ -3084,7 +3084,7 @@ corsage collant moule les formes sculpturales, et dont la
 croupe est élégamment drapée d'une double jupe retroussée,
 verse à boire, le coude levé, dans une attitude à la fois très
 vraie et très gracieuse. Une autre soubrette timide s'empresse avec de petits airs tout à fait dévots. Près de la cheminée l'hôtesse donne des ordres à une vieille servante qui
-gravit un escalier. Nos deux bons moines auraieni-ils l'intention de découcher? Je le crains. — Au fond, par la porte
+gravit un escalier. Nos deux bons moines auraient-ils l'intention de découcher? Je le crains. — Au fond, par la porte
 entr'ouverte, on aperçoit un paysage ensoleillé, sur lequel
 
 se détache la fière silhouette d'un jeune homme qui semble
@@ -3170,7 +3170,7 @@ et raffinée produira un art moins pur, moins élevé, plus
 sensuel que celui des anciens maîtres.
 
 Mais je m'arrête, ce sont là des critiques de vieux pédants
-et je n'en crois pas un mot. En présence des grands chefsd'œuvre, ne faut-il pas tout d'abord tâcher de comprendre
+et je n'en crois pas un mot. En présence des grands chefs-d'œuvre, ne faut-il pas tout d'abord tâcher de comprendre
 
 et admirer? Qu'il est difficile de garder une juste mesure
 dans le blâme ou dans l'éloge! La critique est moins aisée
@@ -3185,7 +3185,7 @@ esprit, je me dis toujours que celui qui admire le plus est
 celui des deux qui a le mieux compris. Souvent les défauts
 sont réels, et il n'est pas inutile de les reconnaître, mais il
 faut surtout savoir les oublier. Admirer les qualités supérieures, s'incliner avec respect devant le génie, c'est une
-grande joie. Rien en ce monde n'est parfait, les maîtres euxmêmes sont des hommes. Plaignons ceux qui ne s'aperçoivent pas que les grands hommes sont grands.
+grande joie. Rien en ce monde n'est parfait, les maîtres eux-mêmes sont des hommes. Plaignons ceux qui ne s'aperçoivent pas que les grands hommes sont grands.
 
 1869-1870
 
@@ -3304,7 +3304,7 @@ Tu me parles de Rome, mais de la Rome antique, de
 sa force, de ses conquêtes, de sa civilisation si peu difrérente de la nôtre; mais dans la Rome des Papes il ne reste.
 
 rien de cela. J'ai été véritablement attristé, et, sans les
-chefs-d'œuvre qui font oublier tout le reste, on se dégoüterait vite de cette sale ville et de son sale peuple. Je ne
+chefs-d'œuvre qui font oublier tout le reste, on se dégoûterait vite de cette sale ville et de son sale peuple. Je ne
 
 suis pas encore arrivé à comprendre la beauté des tas
 d'ordures.

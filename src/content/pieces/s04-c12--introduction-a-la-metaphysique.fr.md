@@ -324,7 +324,7 @@ Mais la sonde jetée au fond de la mer ramène une
 masse fluide que le soleil dessèche bien vite en
 grains de sable solides et discontinus. Et l'intuition
 de la durée, quand on l'expose aux rayons de l'entendement, se prend bien vite aussi en concepts
-figés, distinets, immobiles. Dans la vivante mobilité
+figés, distincts, immobiles. Dans la vivante mobilité
 des choses l'entendement s'attache à marquer des
 stations réelles ou virtuelles, il note des départs et
 
@@ -464,7 +464,7 @@ rigides et déjà constitués de notre entendement,
 c'est (à moins de supposer une harmonie préétablie)
 que notre entendement organise lui-même la nature
 et s'y retrouve comme dans un miroir. D'où la
-possibilité de la science, qui devra toute son eflicacité à sa relativité, et l'impossibilité de la métaphysique, puisque celle-ci ne trouvera plus rien à
+possibilité de la science, qui devra toute son efficacité à sa relativité, et l'impossibilité de la métaphysique, puisque celle-ci ne trouvera plus rien à
 
 [p. 20] faire qu'à parodier, sur des fantômes de choses, le
 travail d'arrangement conceptuel que la science
@@ -540,7 +540,7 @@ pourvu qu'on ne prenne pas la métaphysique figée
 et morte dans des thèses, mais vivante chez des
 philosophes. Gertes, les divergences sont frappantes entre les écoles, c'est-à-dire, en somme,
 entre les groupes de disciples qui se sont formés
-autour de quelques grands maîtres. Mais les trouverait-on aussi tranchées entre les maîtres [p. 23] euxmêmes? Quelque chose domine ici la diversité des
+autour de quelques grands maîtres. Mais les trouverait-on aussi tranchées entre les maîtres eux-mêmes? [p. 23] Quelque chose domine ici la diversité des
 systèmes, quelque chose, nous le répétons, de
 simple et de net comme un coup de sonde dont on
 sent qu'il est allé toucher plus ou moins bas le fond
@@ -891,7 +891,7 @@ complètement. Les informations qu'on aurait pu découvrir
 dans les collections d'anciens journaux, dans des articles
 
 [p. 35] de revue, brochures, ou même dans des ouvrages plus ou
-moins importants ou des documents ofliciels, attendaient
+moins importants ou des documents officiels, attendaient
 encore la mise en œuvre scientifique. Il s'agissait d'introduire pour la première fois dans la science tout cet ordre
 de faits. Après avoir jeté un coup d'œil sur l'organisation
 des partis anglais, je me suis tourné vers l'Amérique, où
@@ -1027,7 +1027,7 @@ Le gouvernement suprême dans le Caucus;
 Organisations auxiliaires et rivales;
 Le bilan.
 TOME SECOND (États-Unis d'Amérique)
-Les premières organisations de partis aux ÉtatsUnis;
+Les premières organisations de partis aux États-Unis;
 L'établissement du système des conventions;
 L'évolution du système des conventions;
 Les conventions ;
@@ -1066,7 +1066,7 @@ l'Angleterre, le bilan des Américains, et la conclusion.
 
 Voici, d'après la table des matières, la teneur de ces
 trois chapitres :
-tome premier, livre troisième, chapitre VIII, le biian:
+tome premier, livre troisième, chapitre VIII, le bilan:
 
 Vue d'ensemble sur le rôle du Caucus. Son entreprise
 tendant à rendre plus démocratique le gouvernement de partis n'a obtenu qu'un succès très limité,
@@ -1524,7 +1524,7 @@ V. Comment la notion conventionnelle de parti a diminué la force de la puissanc
 constitue la grande supériorité du gouvernement
 démocratique. L'arme de la contrainte morale exercée par l'opinion a été arrachée aux citoyens et
 retournée contre eux par le loyalisme de parti. En
-tout cas. l'opinion, même soulevée, n'aflirmait son
+tout cas. l'opinion, même soulevée, n'affirmait son
 pouvoir que par intervalles et d'une manière répressive, son pouvoir préventif restait en souffrance.
 Comment d'autre part la notion conventionnelle de
 parti a accentué la faiblesse que le pouvoir d''intimidation [p. 54] sociale recèle, en laissant la pression brutale
@@ -1714,7 +1714,7 @@ l'une et à l'autre ne seront que mieux remplies, et
 toute l'activité de la Chambre ne deviendra que plus
 ordonnée et plus féconde. Comment les résultats
 qu'amènerait la suppression de la responsabilité collective des ministres dans les gouvernements du
-type anglais ne sauraient être réalisés aux ÉtatsUnis que par la suppression de l'élection populaire
+type anglais ne sauraient être réalisés aux États-Unis que par la suppression de l'élection populaire
 du président. Comment ces changements dans l'organisation de l'exécutif et dans les méthodes parlementaires auront décapité les partis permanents, et
 achevé la victoire sur le formalisme dans le gouvernement démocratique.
 
@@ -2343,7 +2343,7 @@ Je voulais traiter d'ensemble ces grosses questions;
 mais pour les traiter même utilement, il fallait s'inscrire
 en temps utile. Par exemple notons dès à présent les
 efforts faits par M. Jean Dupuy, quand il était ministre
-de l'agriculture dans le ministère de M. WaldeckRousseau, pour susciter les découvertes ci-dessus
+de l'agriculture dans le ministère de M. Waldeck-Rousseau, pour susciter les découvertes ci-dessus
 demandées de chimie industrielle.
 Notons aussi qu'on ne repousse les bouilleurs qu'en
 s'appuyant sur les zoniers; ainsi on contrarie les uns

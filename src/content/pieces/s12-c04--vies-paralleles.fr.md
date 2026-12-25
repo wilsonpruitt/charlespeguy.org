@@ -164,7 +164,7 @@ C'est seulement dans les romans qu'on trouve des
 héros parfaits; les hommes réels ont des moments de
 
 faiblesse et je me propose de faire ici des portraits
-ressemblants, je ne flatterai donc ni les autres ni moimême.
+ressemblants, je ne flatterai donc ni les autres ni moi-même.
 Nous dormions, Fernand et moi, dans une petite;
 chambre donnant sur une cour intérieure. Souvent mon
 
@@ -191,7 +191,7 @@ ami de mes parents déjeunait chez nous; sa conversation intéressante me fit ou
 devions apprendre par cœur. J'eus alors l'idée plus
 ingénieuse qu'honnête d'écrire sur mes ongles quelques. À
 mots qui m'aideraient à me souvenir des autres. Nous
-520 récitions par écrit, méthode excellente, adoptée par les
+récitions par écrit, méthode excellente, adoptée par les
 maîtres qui veulent bien consacrer leurs veilles à la
 fastidieuse correction des copies. Peu expert dans l'art.
 de tromper, je fus pincé, et la gravité de ma faute
@@ -323,7 +323,7 @@ Artiste? « La nature a été bien avare envers moi sous
 le rapport artistique: Pour la musique, elle m'a doué
 d'une voix fausse; pour la peinture, d'une main maladroite, et pour la poésie, d'une âme très peu poétique. »
 SRE « Que reste-t-il donc? — Le commerce. Mais quelle
-espèce de commerce choïsirai-je? Naturellement ce n'est
+espèce de commerce choisirai-je? Naturellement ce n'est
 pas celui qui est restreint dans une boutique, où RUE
 marchand, s'il veut s'enrichir, est forcé de devenir un
 voleur. (2) Ce que je veux, c'est être commerçant en
@@ -471,7 +471,7 @@ cause. Si vous saviez ce que j'ai souffert pour me séparer
 ainsi de vous, sans vous dire adieu! Mais ma résolution
 — était prise et, maintenant que tout est fait, je ne m'en repens
 
-pas. Si ce n'était votre souvenir qui m'attriste. Ah! voyezvous, je ne peux pas penser à vous sans pleurer. Que de
+pas. Si ce n'était votre souvenir qui m'attriste. Ah! voyez-vous, je ne peux pas penser à vous sans pleurer. Que de
 
 … (1) Le major et le capitaine inspecteur ne purent s'empêcher de
 
@@ -647,7 +647,7 @@ l'occasion de voir de près Garibaldi, et chaque fois sa présence
 soulevait les mêmes acclamations passionnées. Il ne portait plus
 la chemise rouge; son costume était arrangé avec art: toque élégante, cache-nez jeté en écharpe, manteau de drap gris, drapé à
 antique. A première vue, cela nous semblait manquer de simplicité et répondre un peu trop au goût théâtral des Italiens; mais
-188 lorsqu'on observait cette belle tête, aux traits réguliers, ce grand
+lorsqu'on observait cette belle tête, aux traits réguliers, ce grand
 front intelligent, on y voyait resplendir le calme de la vraie bravoure, la sérénité d'une conscience droite, avec une expression de
 franchise et de bonté si puissante, qu'elle attirait irrésistiblement
 
@@ -689,7 +689,7 @@ trop bon à manger sec, surtout celui-là qui l'est diablement.
 
 [p. 34] Dis bien à papa que si j'ai eu un instant l'intention
 d'entrer dans l'armée française, c'est en la voyant si belle,
-mais je savais combien cela aurait déplu à papa, et moimême en y réfléchissant je n'ai pas voulu...
+mais je savais combien cela aurait déplu à papa, et moi-même en y réfléchissant je n'ai pas voulu...
 Notre capitaine parle très bien français; il veut que sa
 compagnie soit la première, c'est ce que nous nous efforçons tous de faire. C'est incroyable le mélange de gens qu'il
 y a dans notre régiment: des Italiens de tous les pays, des
@@ -782,7 +782,7 @@ Re:: La bataille de Solférino commença à quatre heures
 du matin. D'un côté 170.000 Autrichiens et 500 pièces
 me d'artillerie; de l'autre, 150.000 hommes et 400 pièces. La
 lutte dura pendant seize heures. Les Français avaient
-dû traverser des champs entourés de müriers; et les
+dû traverser des champs entourés de mûriers; et les
 guirlandes de vignes grimpantes, qui reliaient les arbres
 entre eux, formaient autant d'obstacles à l'élan de la
 cavalerie. Les Autrichiens occupaient les hauteurs, d'où
@@ -1004,7 +1004,7 @@ ai demandé à qui j'avais l'honneur de parler. Il a fallu qu'il
 {1) Notaire à Valence, ami d'enfance de M. Milliet.
 
 vies parallèles d'un soldat et d'un écolier se
-[p. 46] déclinàt le nom de Fernand pour me mettre sur la voies
+[p. 46] déclinât le nom de Fernand pour me mettre sur la voies
 alors la connaissance a été bientôt refaite. Chez madame:
 ; Marquet, (1) ça s'est mieux passé; on a dit: « Mais je crois
 que c'est Fernand! » Une dame qui était en visite, madame
@@ -1098,7 +1098,7 @@ docteur et a suivi les différents exercices de la journée. Ce
 matin il est venu me voir; il se trouve parfaitement bien
 couché, bien nourri (il n'est pas difficile) et, en revenant de
 me promener à cheval, je l'ai aperçu en tenue qui portait la
-414 soupe aux prisonniers. Il avait emprunté une veste, car il
+soupe aux prisonniers. Il avait emprunté une veste, car il
 n'est pas encore habillé; il ne le sera que demain. Il paraît
 dans de très bonnes dispositions et fort peu effrayé des durs
 moments qu'il aura quelquefois à passer.
@@ -1313,7 +1313,7 @@ conviction par le futur prédicateur Balavoine. J'avais accepté celui
 
 de Zago, dont personne ne voulait, mais comment trouver une;
 Desdémone? Un travesti eût été ridicule; le rôle fut sans façon
-supprimé. L'inconsciencé de la jeunesse a seule de pareilles
+supprimé. L'inconscience de la jeunesse a seule de pareilles
 
 audaces.
 
@@ -1571,7 +1571,7 @@ les plus mal famés de la ville. 11 nous faudra, moi et toi, et
 tous les antithuniens, et tous les honnêtes étudiants change
 la face des affaires ou décamper. À bientôt. (1)
 Mon ami savait très bien d'ailleurs passer à l'occasion du plaisant au sévère. Plus d'une fois, il nous
-apporta des vers pleins de soufile et de vigueur. Je lui
+apporta des vers pleins de souffle et de vigueur. Je lui
 (1) Mon ami, qui a conservé une excellente mémoire, me donne
 de nouveaux et amusants détails sur ses débuts dans le professorat
 « Je me rappelle très bien la dictée extraite de la Chaumière;
@@ -2000,9 +2000,7 @@ sage et une anticipation de la mort ». (1) Mais la vie.
 
 contemplative ne convient qu'à un bien petit nombre
 
-4 d'esprits supérieurs. Trop longtemps a régné un spiri- +4
-
-a tualisme excessif qui prenait pour idéal une âme sans,
+4 d'esprits supérieurs. Trop longtemps a régné un spiritualisme excessif qui prenait pour idéal une âme sans,
 
 corps. Dangereuse et funeste doctrine. Une connaissance plus exacte de la nature humaine _nous fait
 aujourd'hui chercher la sagesse dans l'harmonie de noS
@@ -2067,7 +2065,7 @@ Genève d'abord, puis à Versailles, où mon ancien professeur, M. Fleury, avait
 (1) Ludovici Magni morientis pareum puerum, regni heredem et
 
 [p. 79] Adrien de Tucé et son neveu. — Baalbeck, Jérusalem,: Au
-À Le gouvernement ture avait nommé un Xaïmakan où
+À Le gouvernement turc avait nommé un Xaïmakan où
 - lieutenant druse (1) pour les districts du sud de la
 Syrie où les Druses et les chrétiens Maronites étaient
 mélangés. Ces derniers beaucoup plus riches que les
@@ -2184,7 +2182,7 @@ turc. Vous pouvez penser, d'après cela, que l'armée turque
 chargée de marcher en première ligne pour châtier les
 1817. Il descendait par son père de l'une des familles les plus
 anciennes et les plus notables du Maine, et, par sa mère, de la
-famille Huë de Montaigu, dont un membre, M. Gabriel-NicolasAdrien, ancien major au Royal-Cravattes, fils du maréchal
+famille Huë de Montaigu, dont un membre, M. Gabriel-Nicolas-Adrien, ancien major au Royal-Cravattes, fils du maréchal
 s'est allié, en 1790, à la famille Fredureau de Villedrouin, l'une des
 plus honorables du Bas-Vendômois. — Sorti en 1839 de l'Ecole
 Militaire de Saint-Cyr, il fut, en qualité de sous-lieutenant, incorporé au 7° lanciers, où il acquit les grades de lieutenant et de
@@ -2393,7 +2391,7 @@ d'un couteau n'entre pas dans leurs interstices. »
 Ces colonnes sont en granit blanc, à grandes facettes
 luisantes. Dans la carrière qui règne sous toute la ville,
 on voit encore une pierre taillée sur trois faces qui a
-vingt-trois mètres de long. « Comment les Anciens ontils manié de telles masses? C'est un problème de mécanique curieux à résoudre. Les habitants de Baalbeck
+vingt-trois mètres de long. « Comment les Anciens ont-ils manié de telles masses? C'est un problème de mécanique curieux à résoudre. Les habitants de Baalbeck
 l'expliquent commodément en supposant que cet édifice
 a été construit par les Djénoûns, ou Génies, sous les
 ordres du roi Salomon; ils ajoutent que le motif de tant
@@ -2593,7 +2591,7 @@ des Oliviers. — Sans commerce et sans industrie, la ville
 est peu animée (elle n'a que 28.000 habitants). Les chrétiens
 habitent autour du Saint-Sépulcre, les musulmans autour
 
-[p. 94] de la Mosquée d'Omar. (1) Mais si vous voulez la deseription de ces lieux, des nommés Chateaubriand et Lamartine
+[p. 94] de la Mosquée d'Omar. (1) Mais si vous voulez la description de ces lieux, des nommés Chateaubriand et Lamartine
 l'ont faite bien mieux que je ne saurais la faire.
 Nous avons ensuite fait le voyage au couvent grec de
 Saint-Saba, à la Mer Morte, au Jourdain, Jéricho, Béthanie, a
@@ -2725,7 +2723,7 @@ l'herbe des champs et le blé en herbe, je l'ai vu. Notre
 marche avait pour but de nous sortir de Kabélias, d'abord
 pour prendre un peu d'exercice, puis pour rassurer les
 chrétiens du pays, sous le coup de menaces continuelles
-de la part des Turcs, des Druses et des Métualis. De DjobDjennin nous sommes allés à Der-el-Ahmar, village ruiné:
+de la part des Turcs, des Druses et des Métualis. De Djob-Djennin nous sommes allés à Der-el-Ahmar, village ruiné:
 dans les derniers massacres; au dessus, dans la montagne se trouve Racheya, ville assez importante, où les:
 . chrétiens ont été massacrés aussi. Il n'y en reste que de
 trop misérables pour fuir ou tenter la cupidité des musulmans.

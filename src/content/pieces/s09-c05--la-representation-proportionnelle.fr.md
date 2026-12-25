@@ -325,8 +325,7 @@ les fonctions attribuées dans cette loi au magistrat.
 
 [p. 23] La liste électorale est dressée pour le district de vote par Ba.
 L. son comité électoral.
-Dans les villes divisées en districts de vote, la liste électo- 11100
-je rale de chaque district est dressée par le magistral.
+Dans les villes divisées en districts de vote, la liste électorale de chaque district est dressée par le magistral.
 Dans le mois de janvier de l'année au cours de laquelle
 expire le terme de trois ans depuis les dernières élections à
 la diète, le greffier chargé du rôle des impôts remettra au
@@ -336,7 +335,7 @@ propriété, ou, dans les villes, par quartiers et îlots de maisons, de toutes 
 vote d'après le rôle des impôts pour l'année précédente, et
 qui au commencement de l'année ont atteint l'âge de vingt-
 quatre ans.
-Outre cette liste, le greflier dressera trois listes complémentaires, une pour la première, une pour la seconde et.
+Outre cette liste, le greffier dressera trois listes complémentaires, une pour la première, une pour la seconde et.
 une pour la troisième des trois années suivantes, comprenant, chacune dans le même ordre, les personnes domiciliées dans le district de vote qui, pendant l'année précédant
 L:. "œelle pour laquelle la liste est faite, ont atteint vingt-quatre
 ans.
@@ -344,7 +343,7 @@ Les listes sont rédigées sur des formulaires fournis aux à
 grefliers par les soins du sénat.
 S'il y a un motif connu qui prive du droit de vote une
 personne comprise sur la liste, mention en sera faite en
-regard de son nom. 1318
+regard de son nom.
 
 [p. 24] Dès que la liste dont il est parlé dans l'article 7 lui sera
 parvenue, le comité électoral lexaminera soigneusement; il
@@ -491,7 +490,7 @@ de la déclaration ont bien signé elles-mêmes et ont le droit
 de vote, et que les candidats proposés sont prêts à accepter
 la charge de député à la diète. (3)
 La demande doit être pourvue de l'attestation écrite d'un
-notaire publie, procureur fiscal, baïlli ou président de commission communale et d'un témoin, portant que le délégué
+notaire publie, procureur fiscal, bailli ou président de commission communale et d'un témoin, portant que le délégué
 a signé lui-même la demande.
 Si le délégué a certifié de propos délibéré ou par négligence des faits contraires à la vérité, où commis:
 autre faute dans l'exercice de son mandat, il sera puni
@@ -640,7 +639,7 @@ Le timbre électoral doit être identique pour tous les districts de vote dans l
 HA CHAPITRE
 Le premier juillet de l'année au cours de laquelle expire » 4008
 de délai de trois ans depuis les dernières élections à la
-diète, les opérations du serutin commencent dans chaque
+diète, les opérations du scrutin commencent dans chaque
 district de vote à neuf heures du matin et se poursuivent A
 jusqu'à huit heures du soir, et le lendemain également de
 meuf heures à huit heures, chaque jour avec une [p. 34] suspen-
@@ -774,7 +773,7 @@ le nombre des bulletins émis et des personnes qui ont voté,
 ont été fermées. Une empreinte des sceaux employés est
 marquée sur le procès-verbal.
 
-[p. 38] Les opérations se terminent par la lecture du procèsverbal et l'annotation faite par le président du comité que
+[p. 38] Les opérations se terminent par la lecture du procès-verbal et l'annotation faite par le président du comité que
 le procès-verbal est exact. Ensuite le procès-verbal est placé
 dans une enveloppe adressée au comité central du cercle
 électoral.
@@ -979,7 +978,7 @@ attestation servira de mandat de député. » Lieu et date.
 dans une enveloppe qui est scellée des sceaux du comité
 central et du président, et conservée jusqu'à la fin des élections suivantes.
 Tous les calculs doivent être reliés ensemble, placés de
-même sous pli scellé et conservés comme annexe au procèsverbal. ;
+même sous pli scellé et conservés comme annexe au procès-verbal. ;
 En cas d'interruption dans les opérations de scrutation,
 tous les bulletins de vote et calculs doivent être conservés
 de telle sorte que personne n'y puisse avoir accès.
@@ -994,7 +993,7 @@ des bulletins nuls dans chaque district de vote.
 Le procès-verbal est signé par le secrétaire; son exactitude
 est attestée par le président.
 
-[p. 45] Lors de la fixation des résultats du scrutin, le procèsverbal doit contenir les noms à la fois des élus et de ceux
+[p. 45] Lors de la fixation des résultats du scrutin, le procès-verbal doit contenir les noms à la fois des élus et de ceux
 qui en cas de vacance doivent entrer à leur place.
 
 Chacun d'eux est mentionné avec l'indication de ses nom,
@@ -1021,14 +1020,14 @@ CHAPITRE VIN
 Celui qui veut contester une élection de député à la diète
 doit le faire par écrit, et remettre sa plainte au gouverneur,
 …._ au plus tard le quatorzième jour avant midi après le jour
-où les résultats du vote ont été aflichés conformément à
+où les résultats du vote ont été affichés conformément à
 
 [p. 46] Si des contestations touchant une élection lui sont par- (oh
 “TA venues, le gouverneur demandera aussitôt les renseigne ments et explications auxquelles les plaintes donnent lieu,
 et prononcera au plus vite son arrêt dans l'affaire.
 Concernant la publication de l'arrêt du gouverneur, l'avis
 à en donner aux parties, et l'appel à faire de cet arrêt, on
-“110 appliquera les prescriptions des articles 12 et 13. MA
+appliquera les prescriptions des articles 12 et 13. MA
 Toutes les dépenses des comités électoraux seront payées
 par les communes; le prix des bulletins de vote et toutes
 les dépenses des comités électoraux centraux sont payés
@@ -1162,7 +1161,7 @@ cette inégalité, en fixant à 10 le maximum des sièges par cercle
 qu'une des stupidités du projet (à moins que cette disposition restrictive ne soit calculée pour conserver soigneusement la tyrannie
 des directions de parti).
 
-(2) Les colonies sont des exceptions insignifiantes; encore peuton réunir celles qui sont voisines: l'Inde, les Antilles, l'Algérie
+(2) Les colonies sont des exceptions insignifiantes; encore peut-on réunir celles qui sont voisines: l'Inde, les Antilles, l'Algérie
 peuvent former chacune un groupe.
 
 [p. 53] entrer de minorités. Or il y a des minorités infimes et
@@ -1172,7 +1171,7 @@ questions d'ordre idéal, et les font passer avant les intérêts de parti, ne s
 leurs voix réunies formeraient peut-être un total suflisant pour assurer l'élection d'un député représentant
 leurs intérêts. C'est le cas pour les artistes, les gens
 préoccupés de l'avenir des travaux scientifiques. Nous
-en dirons autant du groupe des « techniciens » forcément disséminés sur le territoire. Pourquoi les beauxarts n'auraient-ils pas leurs représentants aussi bien que
+en dirons autant du groupe des « techniciens » forcément disséminés sur le territoire. Pourquoi les beaux-arts n'auraient-ils pas leurs représentants aussi bien que
 les betteraves ou les soieries?
 
 Mais, pour que ce résultat soit atteint, il ne suffit plus
@@ -1322,7 +1321,7 @@ entre membres de partis adverses. Il n'est pas besoin
 d'expliquer un fait aussi clair. Maïs, pour qui veut
 
 prendre la peine de réfléchir, un groupement de la
-Chambre en bouilleurs et antibouilleurs apparaîtra plus
+Chambre en bouilleurs et anti-bouilleurs apparaîtra plus
 profond, plus réel que le groupement en arc-en-ciel qui
 est la formule officielle. Toute la politique et le travail
 parlementaire gagneraient en netteté si les abstractions
@@ -1484,8 +1483,7 @@ politiques ou autres pour n'être embrassée par aucun
 ou ne vouloir figurer sur la liste d'aucun. Ajoutons que
 . cette combinaison n'aurait pas besoin de se reproduire
 à toutes les élections. Les raisons qui peuvent faire es":
-. désirer la présence de telle personne dans telle législa- »
-. ture peuvent ne plus exister à la suivante. Ici encore le (
+. désirer la présence de telle personne dans telle législature peuvent ne plus exister à la suivante. Ici encore le (
 principe des ligues passagères l'emporterait sur celui LE
 des partis permanents.
 4 (1) M. von Wendt propose qu'en pareil cas l'électeur se procure
@@ -1670,7 +1668,7 @@ seront alors:!
 des candidats. En suivant la règle indiquée pour les
 chiffres de comparaison que j'ai appelés secondaires,
 on voit que la liste devient
-La liste a 4.950 suflrages; malgré des changements
+La liste a 4.950 suffrages; malgré des changements
 isolés, l'ordre des candidats subsiste. La liste a
 1900 bulletins, et les changements de classement
 
@@ -1913,9 +1911,9 @@ ou présenter des listes non alliées aux siennes: le résultat serait une perte
 des candidats du parti ayant une limite supérieure in-
 il y a un intérêt de premier ordre à
 s'orienter pour savoir les noms qui ont les plus grandes
-chances de succès. Les nuances ressortent d''ellesmêmes, puisqu'on va au-devant d'elles.
+chances de succès. Les nuances ressortent d''elles-mêmes, puisqu'on va au-devant d'elles.
 
-[p. 81] Les combinaisons de noms, sauf la réserve cidessus, n'ont pas de limite. Le parti a intérêt à en
+[p. 81] Les combinaisons de noms, sauf la réserve ci-dessus, n'ont pas de limite. Le parti a intérêt à en
 tolérer beaucoup, et à chercher quelles sont celles qui
 plaisent aux différents groupes d'électeurs: elles se
 manifestent dans ces votes préliminaires. On ne voit
@@ -1932,7 +1930,7 @@ liance et disparaissent. Ah a pour chiffre pri-
 ï Les chiffres secondaires ne changent pas de valeur,
 mais de titulaires. est devenu 3° et a 2.500; est
 l'alliance disparaît, et passe au second rang
-143 avec le chiffre primaire 3.550 et le chiffre secondaire
+avec le chiffre primaire 3.550 et le chiffre secondaire
 3.425, tandis que prend le chiffre secondaire 2.283 Le
 devient 4° et a le chiffre secondaire 1.712 ‘/,.
 Les candidats communs à une alliance et à une liste

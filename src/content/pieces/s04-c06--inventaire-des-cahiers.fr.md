@@ -225,7 +225,7 @@ directeur de la revue die Fackel, supplément à
 l'affaire Dreyfus; un article de la Libre Parole, mardi
 5 décembre 1899, W. Liebknecht et l'affaire Dreyfus;
 un article de la Petite République, lundi 11 décembre,
-l'article de Liebknecht; un incident au punch de SaintMandé, d'après la Petite République du mardi 12 décembre; explications, deux lettres de Liebknecht, présentées par Gérault-Richard dans la Petite République
+l'article de Liebknecht; un incident au punch de Saint-Mandé, d'après la Petite République du mardi 12 décembre; explications, deux lettres de Liebknecht, présentées par Gérault-Richard dans la Petite République
 du mercredi 20 décembre; chez Liebknecht, interview
 
 [p. 12] à
@@ -238,15 +238,15 @@ au même, publiée dans l'Écho de Paris du samedi
 23 décembre; le parti socialiste français et l'Affaire, le!
 cas de M. Millerand, — Liebknecht et Jules Guesde; —
 une lettre de M. Henri Vaugeois, directeur de L'Action
-française, à l'Écho de Paris: une réponse de GéraultRichard à M. Henri Vaugeois, dans La Petite République
+française, à l'Écho de Paris: une réponse de Gérault-Richard à M. Henri Vaugeois, dans La Petite République
 du dimanche 24 décembre; chez Liebknecht, troisième
 interview, dans l'Écho de Paris du dimanche 24 décembre, le général Mercier sénateur, — en France et
 en Allemagne, la situation en Allemagne, — Liebknecht
 à Paris: — commentaires ;
 Avant la première quinzaine: chronique financière
 de l'Aurore; départ de M. Clemenceau; l'affaire Zola,
-lettres de Zola au général de Gallifet et à M. WaldeckRousseau, la réponse de M. Waldeck-Rousseau; la
-ligue des Droits de l'Homme: la grâce de LiardCourtois, la ligue des Droits de l'Homme et les massacres d'Arménie; de l'affaire Dreyfus, une assignation
+lettres de Zola au général de Gallifet et à M. Waldeck-Rousseau, la réponse de M. Waldeck-Rousseau; la
+ligue des Droits de l'Homme: la grâce de Liard-Courtois, la ligue des Droits de l'Homme et les massacres d'Arménie; de l'affaire Dreyfus, une assignation
 du colonel Picquart, une lettre de Philippe, duc
 d'Orléans, au duc de Luynes, Dampierre, de Kis-Jenoë,
 Populaire contre les courses de taureaux;
@@ -357,12 +357,12 @@ Jaurès, portant note de son expulsion de la commission
 administrative du Parti socialiste révolutionnaire,
 expulsion remontant au 27 juin 1899, provoquée par une
 lettre de lui; dans la même Petite République, une
-lettre du citoyen Coutant, et la réponse de GéraultRichard à Coutant, émancipons-nous; dans la Petite
+lettre du citoyen Coutant, et la réponse de Gérault-Richard à Coutant, émancipons-nous; dans la Petite
 République du jeudi 20, de Gustave Rouanet, une lettre
 ouverte au citoyen Bénézech, député de l'Hérault; dans
 la même Petite République, une protestation de Bernard Cadenat, député, contre le manifeste; une déclaration du citoyen Pastre, député du Gard, et de son
 comité, datée du Vigan, 18 juillet, 5 heures 35, soir;
-une déclaration de Maxence Roldes, Montceau-lesMines, 18 juillet, 3 heures 55, soir, adressée au citoyen
+une déclaration de Maxence Roldes, Montceau-les-Mines, 18 juillet, 3 heures 55, soir, adressée au citoyen
 Jean Jaurès; dans la Petite République du vendredi
 21 juillet, un article de Maxence Roldes, parlons net;
 une lettre du citoyen Carnaud, en réponse à l'article du
@@ -470,7 +470,7 @@ belge, datée de Gand, 14 juillet 99, chambre des représentants, adressée mon 
 République du jeudi 20 juillet; dans la même Petite
 République une citation du Vorwaerts et une citation
 de l'Avanti: dans la Petite République du mercredi
-une lettre de Hyndman, secrétaire général de la SocialDemocratic-Federation, datée de London, 17 juillet
+une lettre de Hyndman, secrétaire général de la Social-Democratic-Federation, datée de London, 17 juillet
 1899, adressée mon cher Gérault-Richard; une lettre
 d'un démocrate italien, D'' Napoléon Colajanni, député
 au Parlement italien, datée de Rome, le 27 juin 1899,
@@ -495,7 +495,7 @@ camarades; dans la Petite République du jeudi 21 septembre, notice, réponse de
 dans la Petite République du vendredi 22 septembre,
 notice, réponse de George Plekhanov, datée de Genève,
 septembre 1899, adressée chers citoyens ; notice,
-réponse de Pablo Iglesias, datée de Madrid, 7 septembre 1899, adressée honorables citoyens GéraultRichard et Jaurès; notice, réponse de Andrea Costa,
+réponse de Pablo Iglesias, datée de Madrid, 7 septembre 1899, adressée honorables citoyens Gérault-Richard et Jaurès; notice, réponse de Andrea Costa,
 datée de Prison de Imola (Italie), septembre 99, adressée mes chers amis; dans la Petite République du lundi
 25 septembre, notice, réponse de Enrico Ferri; dans
 la Petite République du mardi 26 septembre, notice,
@@ -684,7 +684,7 @@ texte revu par l'auteur;
 cahier marqué un franc; en dehors des collections
 complètes, il n'en reste que
 
-Onsième cahier de la première série, un cahier de
+Onzième cahier de la première série, un cahier de
 90 pages, bon à tirer du mardi 3 et du mercredi 4 juillet 1900:
 
 Réponse brève à Jaurès; à
@@ -1048,7 +1048,7 @@ Jean Jaurès, Vérité, un article dans la Petite République du jeudi 11 couran
 Attentats dans l'Yonne: qu'il ne faut jamais se
 brouiller avec son curé; en avril 1900, la Fédération
 socialiste de l'Yonne fit paraître à Sens un organe hebdomadaire: Le Travailleur Socialiste: Archiprétre et
-les conscrits, article du Sans-Patrie dans le Travailleur, novembre 1900; l'archiprétre et les conscrits,
+les conscrits, article du Sans-Patrie dans le Travailleur, novembre 1900; l'archiprêtre et les conscrits,
 deuxième article; l'archiprétre et les conscrits, troisième article; christianisme et catholicisme: l'archiprêtre et les conscrits, la troisième de M. l'Archiprètre;
 christianisme et catholicisme, suite; l'archiprétre et les
 conscrits, la quatrième et dernière de M. l'Archiprètre;
@@ -1375,7 +1375,7 @@ complètes, il en reste
 
 1.224 exemplaires, à un franc, 734 francs
 
-Onsième cahier de la troisième série, un cahier de
+Onzième cahier de la troisième série, un cahier de
 252 pages, bon à tirer du mardi 18 mars, fini d'imprimer du jeudi 20 mars 1902:
 
 Romain RoLLAND. — Le 14 Juillet, action populaire,
@@ -1906,7 +1906,7 @@ Paris, 21 juillet, publié par les journaux du mardi
 signé pour le Comité L. Chaine, J. Quincampoix, Paul
 Viollet, membre de l'Institut; une lettre de M. René
 Goblet, adressée monsieur le directeur de l'Éclair, dans
-l'Éclair du jeudi 24 jüillet; une lettre de M. Goblet au
+l'Éclair du jeudi 24 juillet; une lettre de M. Goblet au
 Progrès de la Somme, adressée monsieur le rédacteur,
 dans le Temps du vendredi premier août; dans le même
 Temps, une lettre de M. Gabriel Monod, Paris, le 29 juillet, adressée à M. Viollet, mon cher ami, signée votre
@@ -1991,7 +1991,7 @@ L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui-suit
 l'achèvement de cette série; ainsi du premier août au
 31 décembre 1902 on peut encore avoir pour vingt francs
-les vingt et un cahiers de la troisième série énoncés cidessus.
+les vingt et un cahiers de la troisième série énoncés ci-dessus.
 
 A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins au

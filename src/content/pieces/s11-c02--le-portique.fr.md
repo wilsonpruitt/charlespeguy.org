@@ -425,7 +425,7 @@ Décliner lentement, dans la brume obseurci!
 
 [p. 39] n'irons plus au Bois, les roses sont coupées
 Sur la pelouse rase à l'ombre du couvent
-Dont naguère nous fleurissions dans les cepées
+Dont naguère nous fleurissions dans les cépées
 Nos fronts suaves, où souillait le léger vent!
 Nous n''irons plus au Bois, les roses sont coupées!
 Dans la ronde les morts se mêlent aux vivants;
@@ -481,7 +481,7 @@ Se déroule un triomphe d'orgues et d'encens, ESA
 Fronts sonores aussi de chantantes pensées. Rue
 ke. PAS: 3 Elles s'en vont, les Vierges blondes, cœurs ravis;
 Leur pied indolemment foule sur le parvis RARE à
-Pix. Les myrtes nupliaux en neigeuses jonchées,
+Pix. Les myrtes nuptiaux en neigeuses jonchées,
 El ces Enfants d'hier encor ne savent pas De À
 a Que ces débris de fleurs qui craquent sous leurs pas
 Sont leurs illusions à tout jamais fauchées!
@@ -756,7 +756,7 @@ Sur un océan lisse, immobile et lointain,
 Avec, peut-être, un vol de plumes en voyage... ÉTAT
 Car ton âme un peu triste a la sérénité
 De la mer, qu'à jamais enchante une clarté, DE à
-LE “En Azur tendre, ou mélancolique elair de lune. Et ta
+LE “En Azur tendre, ou mélancolique clair de lune. Et ta
 vie est pareille aux purs sables dormants PARU:
 Oùse déplie, emblème exact des cœurs aimants
 Qui ne fleurissent qu'une fois, le lis des dunes, ne. LEE

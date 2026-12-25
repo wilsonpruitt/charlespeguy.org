@@ -341,7 +341,7 @@ Et la Bergère et le Prince et le Roi,
 Les pas hardis, les courses, les querelles,
 Brises passant en rapides bouffées,
 Et l'or divin qui jaillit des prunelles,
-Les bras ballants, les têtes décoiftées,
+Les bras ballants, les têtes décoiffées,
 Les doigts unis, les cercles, les poursuites,
 Les grands saluts qu'enseignèrent les fées,
 Brocéliande, Urgèle, avec leur suite,
@@ -808,7 +808,7 @@ Où, l'amitié, l'amour et l'oraison::
 Et les beaux vœux des fidèles en rangs! CE
 « La nuit énorme enserre la maison,
 La horde immonde enserre mon vouloir,; 5 es
-Et contre moi se tasse l'horizon... » 1020
+Et contre moi se tasse l'horizon... »
 Il va trouver sa compagne du soir, TES
 En: Sa pauvre lampe aux clartés incertaines LÉO
 A Et lui demande une goutte d'espoir...
@@ -922,7 +922,7 @@ Taillaient la toile en honnêtes chemises
 Et que les bœufs soufflaient dans leurs naseaux, - {Te
 Le gas tanné par la flamme et la bise 1%
 . Pour conserver la robe des églises, La
-Qui besognaït pour qu'on donne les soins
+Qui besognait pour qu'on donne les soins
 Qu'il faut donner à la huche, au berceau,
 À Au blanc bonnet, à la guimpe, au pourpoint,
 A la culotte, à la botte, aux houseaux,
@@ -1231,7 +1231,7 @@ Ils vendraient Reims et ses anges de pierre,
 É Vendraient aussi les saints par Dieu commis me
 TA A nos terroirs, à nos bourgs, à nos cœurs,
 Quand nous veillons ou sommes endormis,
-Vendraïent aussi, dans leur ignoble peur,
+Vendraient aussi, dans leur ignoble peur,
 Denis, Martin, Geneviève et ce roi ‘KE
 
 Mais il n'est pas

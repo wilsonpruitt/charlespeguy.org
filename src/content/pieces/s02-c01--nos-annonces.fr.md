@@ -62,7 +62,7 @@ au lycée Louis-le-Grand. — Marcel Bernés, professeur
 au lycée Louis-le-Grand. — BerrTRéLEMY, professeur à la
 Faculté de droit de l'Université de Paris. — BERTHELOT,
 sénateur, ancien ministre de l'instruction publique. —
-BourGrois, maître de conférences à l'Ecole normale supérieure. — Léon BourGEoïs, député, ancien
+BourGrois, maître de conférences à l'Ecole normale supérieure. — Léon Bourgeois, député, ancien
 ministre de l'instruction publique, — Aporpne BrissoN,
 rédacteur au Temps. — FERDINAND Buisson, professeur
 à la Faculté des lettres de l'Université de Paris. — Jures
@@ -228,7 +228,7 @@ Conférences
 MORALE ET CIVILISATION
 M. Émixe Bourroux, président du Conseil de direction de
 l'Ecole des Hautes Etudes sociales
-Exposilion et critique
+Exposition et critique
 Deux Conférences M. DarLu, maître de conférences à l'École normale de
 Sèvres
 MORALE ET SOCIALISME M. Eugène Fournière, député
@@ -997,7 +997,7 @@ tout naturel qu'un homme qui est habitué depuis si longtemps à vibrer au conta
 patriotique — continue ici son œuvre de consolateur.
 Le cours de M. Mariilier sur l'obligation morale et la
 coutume; le cours de M. Charles Guieysse sur la morale et
-l'armée sont aussi des cours qui s'expliquent par euxmêmes, ou du moins dans lesquels le nom du conférencier
+l'armée sont aussi des cours qui s'expliquent par eux-mêmes, ou du moins dans lesquels le nom du conférencier
 indique tout de suite quel sera le caractère du cours. Il
 s'agit de cette question toujours présente: la lutte de la loi
 morale contre les conditions extérieures, qui quelquefois

@@ -538,7 +538,7 @@ Et que, dans la forêt des astres,
 Le Maître au redoutable cor
 Sonne les gloires, les désastres;
 De ceux qui furent trépassés
-De cette terre où nous vécümes,
+De cette terre où nous vécûmes,
 Mais sont les troupeaux harassés
 Perdus dans d'éternelles brumes,
 
@@ -565,7 +565,7 @@ Sur des voluptés anticipe,
 Qui dureront l'éternité,
 A moins cependant qu'on te pipe!
 Mais si l'on est sûr du néant,
-Oh! la lamentable aventure! ‘55000
+Oh! la lamentable aventure!
 Le vrai, c'est le poing du géant Er:
 mix Sur la plus dolente figure;
 
@@ -716,7 +716,7 @@ Par l'abnégation du corps devant l'esprit.
 Quel ange à ton berceau, sur sa lyre d'ivoire
 Murmura les secrets d'une plus neuve gloire,
 La chaste injonction d'une autre royauté
-Brülante en sacrifice et lourde en majesté?
+Brûlante en sacrifice et lourde en majesté?
 Car La voix qui t'apprit la destinée amère
 N'était point de ton roi, non plus que de ta mère.
 L'Esprit guettait tes pas dans les bois et les parcs
@@ -764,7 +764,7 @@ Tendre son tablier aux rayons du soleil,
 Ou, sur l'herbe, cueillir la perle qui la penche.
 Des plantes et des fleurs on sait les simples maux,
 Et notre doux vouloir guérit les animaux.:
-On tend de purs hamaes, lits de sollicitudes
+On tend de purs hamacs, lits de sollicitudes
 Dans les arbres qui sont de chères habitudes,
 Jusqu'au soir de printemps où les appels des cors
 Annoncent aux guerriers nos âmes et nos corps.
@@ -778,7 +778,7 @@ Demeurer face à face avec l'instinct méchant
 Et les caprices durs du mâle et du marchand.
 
 Notre esprit reste enclos dans d'étroites enceintes,
-Ce n'est que paï les flancs que nous sommes enceintes
+Ce n'est que pai les flancs que nous sommes enceintes
 On construira sans nous les systèmes, les lois,
 Les écoles n'auront que l'écho de nos voix,
 Et lorsque nous voudrons sortir de notre gangue,

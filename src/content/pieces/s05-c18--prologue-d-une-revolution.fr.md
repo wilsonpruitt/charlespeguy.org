@@ -40,7 +40,7 @@ de nous faire un cahier de la double révolution de
 1848; il avait des documents intéressants; j'avais
 retenu ce cahier pour devenir un cahier de commémoration, le cahier de juin de la cinquième série.
 Avant de se mettre au travail, il voulut me montrer
-les textes et documents qu'il avait; à peine y avionsnous jeté les yeux que d'un commun accord et spontanément nous résolûmes de commencer par publier, en
+les textes et documents qu'il avait; à peine y avions-nous jeté les yeux que d'un commun accord et spontanément nous résolûmes de commencer par publier, en
 réimpressions, ces textes et ces documents, aujourd'hui
 rares ou définitivement épuisés.
 
@@ -85,7 +85,7 @@ Louis Ménard qu'on l'avait rendue pendant la semaine
 de juin; on sait que la revue blanche avait dans son
 numéro précédent, du 15 mars 1897, ouvert une vaste enquête sur la Commune auprès des personnes qualifiées; M. Vuillaume a publié tout récemment dans le
 Radical, en feuilleton, une étude assez brève sur le
-massacre des otages, de l'archevéque de Paris.
+massacre des otages, de l'archevêque de Paris.
 
 Le Prologue d'une Révolution, dans l'édition originale, 1849, forme un volume octavo de
 316 pages, y compris la table des matières; nous
@@ -664,7 +664,7 @@ accepter d'eux, et les supplièrent d'épargner leurs
 maris.
 
 [p. 15] Cependant, la fusillade se fit bientôt entendre de
-toutes parts. Le foyer de la lutte était entre la rue SaintMartin et la rue du Temple, dans les rues Transnonain,
+toutes parts. Le foyer de la lutte était entre la rue Saint-Martin et la rue du Temple, dans les rues Transnonain,
 Beaubourg, du Cloître-Saint-Merry. Le peuple s'empara
 de plusieurs postes et y mit le feu après avoir désarmé
 les soldats et les avoir mis en liberté.
@@ -732,7 +732,7 @@ on criait: « À bas le système! pas de ministère Molé! »
 De nouvelles barricades s'élevaient dans le Marais. Des
 
 [p. 17] hommes du peuple disaient, en voyant les lampions
-s'allumer: « Ils sont bien pressés de se réjouir; pensentils donc que tout est fini? — Que voulez-vous donc,
+s'allumer: « Ils sont bien pressés de se réjouir; pensent-ils donc que tout est fini? — Que voulez-vous donc,
 leur répondait-on? — Nous voulons la République! »
 
 Ainsi, tout se préparait pour une lutte nouvelle. Mais
@@ -1842,7 +1842,7 @@ Ledru-Rollin d'avoir fait prévenir le gouvernement belge
 de l'arrivée des colonnes républicaines; la réaction lui
 reprocha au contraire d'avoir favorisé une agression
 contre un gouvernement allié. Enfin, quelques-uns des
-chefs de l'expédition furent accusés par les Belges euxmêmes d'avoir servi d'agents provocateurs. C'est sous
+chefs de l'expédition furent accusés par les Belges eux-mêmes d'avoir servi d'agents provocateurs. C'est sous
 ces tristes auspices que s'ouvrit la croisade républicaine.
 
 Tous les peuples de l'Europe saluèrent avec joie l'avènement de la République française. Quant aux gouvernements, rassurés par la circulaire de Lamartine, ils se
@@ -1865,7 +1865,7 @@ leur conduite.
 Quelques mesures furent prises en deux ou trois fois.
 Ainsi la prorogation de l'échéance des effets de commerce à dix jours fut décrétée d'abord pour Paris, puis
 
-[p. 61] pour les départements de la Seine et de la SeineInférieure, enfin pour toute la France. Mais il fallait un
+[p. 61] pour les départements de la Seine et de la Seine-Inférieure, enfin pour toute la France. Mais il fallait un
 expédient énergique pour relever le crédit et rendre à
 l'industrie et au commerce leur activité. On crut l'avoir
 trouvé en acquittant par anticipation le semestre des
@@ -1960,7 +1960,7 @@ le Peuple, au moment des élections, avec la corruption
 Enfin, les clubs prirent la résolution d'organiser une
 manifestation imposante dans ce but.
 
-L'occasion leur en fut fournie par l'aristocratie ellemême. Il avait été décidé que tout le Peuple ferait
+L'occasion leur en fut fournie par l'aristocratie elle-même. Il avait été décidé que tout le Peuple ferait
 partie de la garde nationale, et, pour opérer, s'il se
 pouvait, une fusion entre les anciens et les nouveaux
 gardes nationaux, Ledru-Rollin avait décrété le changement des anciens cadres, et la dissolution des compagnies de grenadiers et de voltigeurs, remplies, en
@@ -2171,7 +2171,7 @@ délibérer en toute liberté.
 
 Le Peuple se retira en effet, confiant dans la parole
 du Gouvernement. Le cortège se dirigea vers la colonne
-de Juillet aux cris de vive la République, vive LedruRollin! Sur le boulevard, le général Courtais, qui, la
+de Juillet aux cris de vive la République, vive Ledru-Rollin! Sur le boulevard, le général Courtais, qui, la
 veille, avait énergiquement blâmé la manifestation de la
 
 bourgeoisie, félicita le Peuple de son enthousiasme patriotique, promit de hâter l'armement de tous les
@@ -2204,10 +2204,10 @@ fait de Lamartine le drapeau de son parti, le véritable
 chef de la réaction était le maire de Paris, Armand
 Marrast. La coterie bourgeoise craignit les résultats
 d'un rapprochement entre Lamartine et les chefs de
-clubs. On lança dans le public une pièce trouvée, disaiton, dans les papiers d'un ministre de la monarchie et
+clubs. On lança dans le public une pièce trouvée, disait-on, dans les papiers d'un ministre de la monarchie et
 contenant des révélations sur les anciennes sociétés
 secrètes; on attribua cette note à Blanqui; vraie ou
-fausse, elle devait le perdre aux yeux de son parti luimême. Dès lors l'influence du plus actif des chefs de la
+fausse, elle devait le perdre aux yeux de son parti lui-même. Dès lors l'influence du plus actif des chefs de la
 démocratie fut momentanément annulée, et le Gouvernement provisoire put éluder toutes ses promesses du
 Mars.
 
@@ -2346,7 +2346,7 @@ anéanti ces espérances insensées, et fait de ce jour
 de péril un jour de triomphe pour l'ordre et la société,
 
 etc. Le délégué de la garde nationale répondit par des
-protestations de dévouement: « Tous ces hommes, ditil, qui couvrent la place de leurs flots frémissants de
+protestations de dévouement: « Tous ces hommes, dit-il, qui couvrent la place de leurs flots frémissants de
 bonheur, envoient toutes leurs bénédictions autour de
 vos têtes sacrées (sic); vous résumez en vous la pensée
 sublime de notre révolution; vous serez le phare qui
@@ -4231,7 +4231,7 @@ faire exécuter sans retard les décrets. S'apercevant
 
 qu'un des délégués, nommé Pujol, prenait plusieurs fois « la parole, il s'emporta contre lui, et dit aux autres avec
 
-colère: « Pourquoi ne vous expliquez-vous pas vousmêmes? Êtes-vous les esclaves de cet homme? » Telle
+colère: « Pourquoi ne vous expliquez-vous pas vous-mêmes? Êtes-vous les esclaves de cet homme? » Telle
 
 est du moins l'explication donnée par M. Marie. Ce qui
 
@@ -4290,7 +4290,7 @@ sa main, qu'elle fût massée et lancée ensuite sur les
 points attaqués. L'honneur de l'armée, disait-il, exige
 que je persiste dans mon système: si une de mes compagnies était désarmée, je me brüûülerais la cervelle;
 que la garde nationale attaque les barricades. Si elle
-est battue, j'aime mieux me retirer dans la plaine SaintDenis, et y livrer bataille à l''émeute. Cavaignac voulait
+est battue, j'aime mieux me retirer dans la plaine Saint-Denis, et y livrer bataille à l''émeute. Cavaignac voulait
 une victoire. La Commission s'aperçut trop tard qu'elle
 s'était donné un maître, et céda. Cavaignac fut investi
 du commandement de toutes les troupes, garde nationale, garde mobile, armée.
@@ -4356,7 +4356,7 @@ ne fut commise par le Peuple dans les quartiers où il
 protégé par les insurgés, et personne dans les barricades ne voulut s'affranchir de l'impôt. A la barricade
 de la rue Culture-Sainte-Catherine, un insurgé ivre;
 s'étant mis à crier: Incendions! fut conduit par ses
-camarades à un poste de pompiers. Dans la rue SaintMartin, une seule boutique resta ouverte, celle d'un
+camarades à un poste de pompiers. Dans la rue Saint-Martin, une seule boutique resta ouverte, celle d'un
 bijoutier, dont l'étalage était aussi complet que s'il eût;
 régné le plus grand calme, tandis qu'à quelque distance
 de là le Peuple cherchait à enfoncer la boutique d'un
@@ -4416,7 +4416,7 @@ qui disait qu'il voulait mourir pour son empereur. Mais,
 à peine les barricades furent-elles abandonnées, que,.
 malgré la capitulation, une décharge de mitraille
 accueillit les fugitifs et le capitaine de ligne qui les
-accompagnait. Les prisonniers furent conduits à SaintLazare dans une salle encore tachée du sang d'un autre
+accompagnait. Les prisonniers furent conduits à Saint-Lazare dans une salle encore tachée du sang d'un autre
 prisonnier qu'un officier de la garde nationale venait
 de tuer d'un coup d'épée. Au bout de quelque temps ils
 parvinrent à s'évader.
@@ -4427,7 +4427,7 @@ plus loin que le faubourg Poissonnière: c'était une rue de quartier
 et non une grande artère. — Note des éditeurs.
 
 (2) C'était alors et uniquement la rue actuelle de Strasbourg, sans
-la gare de l'Est, ni l'énorme ouverture du boulevard de Strasbourg. Elle allait du faubourg Saint-Martin au faubourg SaintDenis, qu'elle rejoignait au point où celui-ci est aujourd'hui traversé par la trouée du boulevard Magenta. — Note des éditeurs.
+la gare de l'Est, ni l'énorme ouverture du boulevard de Strasbourg. Elle allait du faubourg Saint-Martin au faubourg Saint-Denis, qu'elle rejoignait au point où celui-ci est aujourd'hui traversé par la trouée du boulevard Magenta. — Note des éditeurs.
 
 [p. 153] Dans la cité, sur le parvis Notre-Dame, combat
 de trois heures s'engagea entre le Peuple et la troupe
@@ -4454,7 +4454,7 @@ par dire qu'il n'a pas à répondre à des hommes qui
 
 étaient sur les barricades.
 
-« Nous en élevions ensemble en 1832, lui réponditon. Vous ne vous souvenez donc plus du cloître Saini-
+« Nous en élevions ensemble en 1832, lui répondit-on. Vous ne vous souvenez donc plus du cloître Saini-
 
 Merry ? »
 
@@ -4532,10 +4532,10 @@ toits, où les balles des assaillants les atteignirent.
 
 (1) Il y a ici une légère erreur: ce qu'on croit d'ordinaire la
 partie inférieure de la rue Saint-Jacques, s'appelle en réalité, à
-partir de la rue Galande et de la rue Saint-Séverin, rue du PetitPont; elle aboutit à une petite place, qui porte le même nom et qui
+partir de la rue Galande et de la rue Saint-Séverin, rue du Petit-Pont; elle aboutit à une petite place, qui porte le même nom et qui
 
 occupe en partie depuis 1783 l'emplacement du Petit-Châtelet. C'est
-sur cette place qu'était situé, face à la Seine, le magasin des DeuxPierrots, dont il est question plus bas. — Note des éditeurs.
+sur cette place qu'était situé, face à la Seine, le magasin des Deux-Pierrots, dont il est question plus bas. — Note des éditeurs.
 
 [p. 156] De ce nombre était Belval, le commandant de la barricade, homme d'un courage et d'un sang-froid remarquables, qui avait proposé à ses compagnons de se
 barricader dans la maison, de détruire l'escalier et
@@ -4830,7 +4830,7 @@ place Saint-Michel, sur l'emplacement du boulevard Saint-Michel.
 (2) Elle était alors séparée du marché des Carmes par un pâté de
 maisons qu'on a détruit pour la percée du boulevard Saint-Germain.
 Ce n'était qu'un élargissement sans forme régulière de la rue
-du Haut-Pavé par laquelle elle aboutissait au quai. La rue MaîtreAlbert donne une idée de tout ce qui aboutissait alors à cette place.
+du Haut-Pavé par laquelle elle aboutissait au quai. La rue Maître-Albert donne une idée de tout ce qui aboutissait alors à cette place.
 
 (3) Il n'en reste plus qu'un côté qui appartient au côté impair du
 boulevard Saint-Germain et se trouve en contre-bas depuis la
@@ -4860,7 +4860,7 @@ la garde nationale fait prisonnier place Maubert fut
 également renvoyé à son bataillon. Les vainqueurs
 agirent tout autrement à l'égard de leurs prisonniers.
 La plupart des ouvriers pris à la barricade de la rue
-des Noyers et aux autres barricades de la rue SaintJacques, furent conduits au poste de la rue des Mathurins, hôtel de Cluny, et fusillés. L'un d'eux reçut une
+des Noyers et aux autres barricades de la rue Saint-Jacques, furent conduits au poste de la rue des Mathurins, hôtel de Cluny, et fusillés. L'un d'eux reçut une
 première décharge de six coups de feu sur la petite
 place du cloître Saint-Benoît. (1) Les chairs de ses bras
 (1) A l'endroit où la rue des Écoles, devant la nouvelle Sorbonne,
@@ -4880,7 +4880,7 @@ avant qu'il eût achevé.
 Une des salles de l'hôtel de Cluny avait été transformée en ambulance; un jeune médecin pansait des blessés appartenant au Peuple, lorsque des gardes mobiles
 se précipitèrent sur eux et les réclamèrent à grands
 cris pour les fusiller. Les énergiques réclamations du
-médecin furent inutiles; on le menaça de le fusiller luimême, et il dut se retirer sans avoir pu sauver ces malheureux. Les cadavres furent étendus sous les arceaux
+médecin furent inutiles; on le menaça de le fusiller lui-même, et il dut se retirer sans avoir pu sauver ces malheureux. Les cadavres furent étendus sous les arceaux
 de l'hôtel de Cluny. En présence de ces actes commis
 au grand jour et devant témoins, on frémit en pensant
 à ceux qui durent être ensevelis dans l'ombre des vastes
@@ -5012,7 +5012,7 @@ dans la salle Saint-Jean.
 
 A ce moment la Cité et les abords de l'Hôtel-de-Ville
 étaient au pouvoir des troupes. Le Peuple était refoulé
-dans le faubourg du Temple, dans le faubourg SaintAntoine et à l'extrémité du faubourg Poissonnière. Sur
+dans le faubourg du Temple, dans le faubourg Saint-Antoine et à l'extrémité du faubourg Poissonnière. Sur
 
 la rive gauche, il occupait seulement l'extrémité des
 
@@ -5111,7 +5111,7 @@ quartiers de l'insurrection, les uns comme messagers
 autres dans un but de pacification: aucun n'eut à
 souffrir de mauvais traitements de la part du Peuple.
 Deux d'entre eux cependant, Pierre Lefranc et Gambon,
-étaient au milieu des insurgés de la rue SaintAntoine, au moment où deux parlementaires, envoyés
+étaient au milieu des insurgés de la rue Saint-Antoine, au moment où deux parlementaires, envoyés
 par ceux-ci, furent tués, pendant une trève, l'un d'un
 coup de fusil à bout portant par la garde mobile,
 
@@ -5255,7 +5255,7 @@ soirée au pouvoir des troupes. Les soldats, les gardes
 nationaux et les mobiles se répandirent aussitôt dans
 les maisons et y firent de nombreux prisonniers. Un
 grand nombre furent fusillés dans diverses maisons.
-Dans une cour, rue Vieïlle-du-Temple, on en fusilla
+Dans une cour, rue Vieille-du-Temple, on en fusilla
 trente-cinq. Au coin de la rue de l'Hôtel-de-Ville,
 soixante-quinze, qui s'étaient réfugiés dans une cave,
 en sortirent pour rendre leurs armes et furent fusillés.
@@ -5309,7 +5309,7 @@ en fusilla plusieurs, avenue Parmentier, (4) en face des abattoirs Popincourt; l
 de la rue des Francs-Bourgeois à la rue des Filles-du-Calvaire.
 — Note des éditeurs.
 
-(3) Aujourd'hui la partie de la rue du Chemin-Vert qui est audelà de la rue Popincourt. — Note des éditeurs.
+(3) Aujourd'hui la partie de la rue du Chemin-Vert qui est au-delà de la rue Popincourt. — Note des éditeurs.
 
 (4) Beaucoup plus courte alors qu'aujourd'hui, elle n'allait que de
 
@@ -5350,7 +5350,7 @@ se trouve aujourd'hui un dépôt d'omnibus. — Note des éditeurs.
 
 (3) Son nom officiel était place du Marché Saint-Jean. Le percement de la rue de Rivoli l'a fait disparaître. Le coin où eut lieu la
 fusillade se trouvait à peu près à l'angle que fait la caserne Napoléon sur la rue de Rivoli et la place Baudoyer. En face, de l'autre
-côté de la rue de Rivoli, l'élargissement de la rue du BourgTibourg est un reste de la place Saint-Jean. — Note des éditeurs.
+côté de la rue de Rivoli, l'élargissement de la rue du Bourg-Tibourg est un reste de la place Saint-Jean. — Note des éditeurs.
 
 [p. 183] trouve à l'extrémité de la rue Lobeau, (1) on leur criait
 d'en bas: « Nous n'avons plus de place, donnez-leur de
@@ -5390,7 +5390,7 @@ en fortes colonnes sur quelques points importants, le
 système de concentration adopté par Cavaignac avait
 parfaitement réussi. L'insurrection avait été peu à peu
 refoulée vers les barrières, et, dans la soirée du
-samedi, le Peuple n'occupait plus que le faubourg SaintAntoine et l'extrémité du faubourg Poissonnière.
+samedi, le Peuple n'occupait plus que le faubourg Saint-Antoine et l'extrémité du faubourg Poissonnière.
 Dans ce dernier quartier, le Peuple s'était retranché
 dans le clos Saint-Lazare (1) et dans les bâtiments d'un
 (1) Ce clos, encore immense au commencement du siècle, s'était
@@ -5518,7 +5518,7 @@ la Bastille, accompagné de ses deux grands vicaires et
 d'un jeune homme en blouse qui portait une branche
 d'arbre. Il obtint que les troupes suspendissent le feu,
 et s'avança sur la barricade; Les ouvriers, quittant leurs
-armes, vinrent à sa rencontre; mais, à peine leur avaitil adressé quelques paroles qu'un coup de fusil part,
+armes, vinrent à sa rencontre; mais, à peine leur avait-il adressé quelques paroles qu'un coup de fusil part,
 les insurgés crient à la trahison, l'archevèque tombe
 dans leurs bras frappé d'une balle qui l'avait atteint
 dans les reins, et qui, par conséquent, ne pouvait venir
@@ -5653,13 +5653,13 @@ passèrent pendant ou après la lutte, nous les rappelons
 avant de terminer ce récit. Nous avons hâte d'en finir
 avec ces horreurs.
 
-Comme les autres quartiers, le faubourg SaintAntoine fut après le combat le théâtre de perquisitions,
+Comme les autres quartiers, le faubourg Saint-Antoine fut après le combat le théâtre de perquisitions,
 d'arrestations sans nombre, d'exécutions et même de
 pillage; plusieurs femmes furent violées; trois furent
 précipitées d'une fenêtre rue de Charenton.
 
 (1) Le passage Ronce était alors hors Paris; il existe toujours, près
-de l'avenue Gambetta qui borne au Nord le cimetière du PèreLachaise (vingtième arrondissement). — Note des éditeurs.
+de l'avenue Gambetta qui borne au Nord le cimetière du Père-Lachaise (vingtième arrondissement). — Note des éditeurs.
 
 (2) Probablement la rue Vilin aujourd'hui. — Note des éditeurs.
 
@@ -5805,10 +5805,10 @@ Note des éditeurs.
 marcher avec les prisonniers.
 
 Les prisonniers étaient souvent fusillés dans leur
-propre maison ou au coin des rues. Dans la rue ClochePerce, des insurgés, en se Sauvant, avaient jeté leurs
+propre maison ou au coin des rues. Dans la rue Cloche-Perce, des insurgés, en se Sauvant, avaient jeté leurs
 fusils par le soupirail d'une cave dans laquelle un vieux
 concierge impotent s'était caché; il fut pris et fusillé
-dans sa cour. On fusilla aussi, rue Culture-SainteCatherine, le garçon d'un café, parce qu'on avait trouvé
+dans sa cour. On fusilla aussi, rue Culture-Sainte-Catherine, le garçon d'un café, parce qu'on avait trouvé
 
 dans la cave un fusil jeté par le soupirail; un concierge,
 après avoir conduit, dans toutes les chambres, des
@@ -5833,7 +5833,7 @@ Foin, (3) près la rue Saint-Jacques, à la caserne de la
 nom de rue Commines. Il s'agit de l'angle des rues Turenne et
 Commines. — Note des éditeurs.
 
-(3) Dans la rue du Foin-Saint-Jacques, qui allait de la rue SaintJacques à la rue de la Harpe; cette rue avait de trois à cinq mètres
+(3) Dans la rue du Foin-Saint-Jacques, qui allait de la rue Saint-Jacques à la rue de la Harpe; cette rue avait de trois à cinq mètres
 de largeur: le boulevard Saint-Germain l'a fait disparaître. La
 caserne se trouvait à l'angle de la rue Boutebrie. — Note des [p. 200] édirue des Grés, (1) occupée par la garde républicaine; un
 habitant de cette rue qui causait avec le commandant
@@ -5848,8 +5848,7 @@ plusieurs gardes nationaux; l'un de ceux-ci parvint à
 sauver un prisonnier au péril de sa vie; deux autres le
 conduisirent à la caserne de la rue de Tournon; on
 ouvrit la porte d'une cave qui servait de prison, et les
-deux gardes nationaux reculèrent devant l'odeur pesti-
-_lentielle qui s'en exhala: le prisonnier les regarda avec;
+deux gardes nationaux reculèrent devant l'odeur pestilentielle qui s'en exhala: le prisonnier les regarda avec;
 dédain et descendit d'un pas ferme dans la cave.
 Non loin de là, rue Racine, un capitaine de la garde
 nationale parvint à sauver deux prisonniers, en les
@@ -5906,7 +5905,7 @@ la garde des Tuileries. Il y avait environ un millier de
 prisonniers dans le souterrain étroit de la terrasse du
 bord de l'eau. De tous les prisonniers, ce furent ceux-là
 qui souffrirent le plus. On leur donna du pain et de
-l'eau, mais en quantité si insuflisante, que quelquesuns burent leur urine. L'air méphytique et irrespirable
+l'eau, mais en quantité si insuflisante, que quelques-uns burent leur urine. L'air méphytique et irrespirable
 de ce caveau forçait les prisonniers à s'approcher des
 soupiraux pour chercher un peu d'air. Alors les sentinelles tiraient par les lucarnes. IL en avait un qui
 racontait qu'il avait été pris au moment où il allait
@@ -5966,7 +5965,7 @@ la place du Carrousel. — Note des éditeurs.
 
 [p. 204] Louvre: quand le jour fut venu, des femmes les dénoncèrent à des gardes nationaux, qui les lardèrent de
 
-coups de baïonnette. Cette exécution dura une demiheure; ils étaient déjà morts, mais on les frappait toujours. Le lendemain, on versa du sable sur la place pour
+coups de baïonnette. Cette exécution dura une demi-heure; ils étaient déjà morts, mais on les frappait toujours. Le lendemain, on versa du sable sur la place pour
 couvrir le sang. Comme il y avait eu des gardes nationaux tués, on ne pouvait cacher ce massacre comme on
 avait caché ou cru cacher les autres; on l'attribua à un
 hasard, à une tentative d'évasion, etc.
@@ -6007,7 +6006,7 @@ l'on craignait qu'en le parcourant on ne découvrit une
 vérité terrible. Le mur porte, dans plusieurs endroits,
 des traces de balles.
 
-On dit qu'il y eut des prisonniers fusillés à l'ÉcoleMilitaire; ce qui est certain c'est qu'on y entendit plusieurs fois, la nuit, des feux de peloton; un capitaine
+On dit qu'il y eut des prisonniers fusillés à l'École-Militaire; ce qui est certain c'est qu'on y entendit plusieurs fois, la nuit, des feux de peloton; un capitaine
 de la ligne, en recevant un envoi d'environ 250 prisonniers, dit à l'officier de la garde nationale qui les conduisait que le lendemain il n'en serait plus question;
 sur le passage d'un autre convoi de prisonniers, dans
 la direction du Champ-de-Mars, un officier entrait dans
@@ -6173,7 +6172,7 @@ passions au lieu de s'élever à ce calme religieux qui
 convenait aux représentants d'un grand Peuple; il
 remarqua que pas un des prêtres qui étaient dans
 l'Assemblée ne vint parler de clémence et de fraternité.
-Caussidière engagea aussi l'Assemblée à s'élever audessus de la haine et de la vengeance et à respecter la
+Caussidière engagea aussi l'Assemblée à s'élever au-dessus de la haine et de la vengeance et à respecter la
 justice. « Moi aussi j'ai souffert, dit-il; n'ai-je pas eu
 un frère percé de soixante-quatre coups de baïonnettes
 et blessé de trois coups de feu? N'ai-je pas vu mon
@@ -6209,7 +6208,7 @@ quelques jours après une ambassade à Londres.
 
 Les royalistes triomphaient; grâce à eux, la République honnête et modérée, comme on continuait à
 l'appeler, avait fait oublier non seulement les massacres de septembre, mais les fureurs réactionnaires
-du Directoire, du Consulat et de la Restauration ellemême. Pour trouver quelque chose de pareil, il faut
+du Directoire, du Consulat et de la Restauration elle-même. Pour trouver quelque chose de pareil, il faut
 remonter jusqu'à la Saint-Barthélemy et aux dragonnades.
 
 Pendant une des dernières séances de juin, Lamennais, entouré, dans la salle des Pas-Perdus, d'un grand
@@ -6285,7 +6284,7 @@ et meurent sur la paille, en proie à la gangrène, soignés par des enfants san
 misère. »
 
 Proudhon terminait par une espérance d'amnistie. Le
-lendemain, il s'adressa à la petite bourgeoisie ellemême, à ces boutiquiers condamnés à la misère après
+lendemain, il s'adressa à la petite bourgeoisie elle-même, à ces boutiquiers condamnés à la misère après
 
 avoir fusillé leurs pratiques. «
 
@@ -6370,7 +6369,7 @@ une agence de dénonciations; comme il n'est pas
 m'était sûr de son lendemain. La négligence à faire le
 service de la garde nationale, des amis reçus trop tard:
 ou trop matin, une nuit passée hors du logis, pouvaient
-devenir des crimes politiques. Le dossier de quelquesuns des condamnés portait pour unique charge:
+devenir des crimes politiques. Le dossier de quelques-uns des condamnés portait pour unique charge:
 opinions avancées. On arrêta des femmes en couche et
 des paralytiques, on porta sur la liste de transportation
 un homme mort depuis plusieurs mois, et un autre qui,
@@ -6459,7 +6458,7 @@ l'avoua plus tard, les hommes qu'il choisit étaient les
 plus propres à attaquer toutes les libertés. On trancha
 la question du prolétariat par une dissolution pure et
 simple des ateliers nationaux; on soumit les clubs à
-une législation hypocrite qui les annulaït; on établit
+une législation hypocrite qui les annulait; on établit
 contre la presse des lois plus oppressives que celles de
 la monarchie. Quelques jours après le vote de ces lois,
 Cavaignac suspendit quelques journaux, sans daigner
@@ -6773,7 +6772,7 @@ Conférence entre Marie et les délégués des ateliers nationaux. — Préparat
 
 Résistance de Cavaignac. — Ressources du pouvoir.
 
-Journée du 93 juin. — Étendue de l'insurrection. — Modération du Peuple. — Premiers combats à la porte SaintDenis, au faubourg Poissonnière, et aux abords de la
+Journée du 93 juin. — Étendue de l'insurrection. — Modération du Peuple. — Premiers combats à la porte Saint-Denis, au faubourg Poissonnière, et aux abords de la
 Cité.
 Journée du 24 juin. — Proclamation de l'état de siége et de
 la dictature militaire. — Suppression des journaux.
@@ -6904,7 +6903,7 @@ Qui tournez sans remords vos armes parricides
 Contre vos frères enchaînés,
 Et vous, vils trafiquants, race basse et rampante,
 Qui, dans ces jours maudits, alliez
-Soülant d'or et de vin la horde rugissante
+Soûlant d'or et de vin la horde rugissante
 Loin d'ici! vous souillez l'air pur de la patrie.
 Déjà terrible et menaçant,
 Le peuple est là qui veille: oh! fuyez, qu'il oublie
@@ -6995,7 +6994,7 @@ qualité d'historien et aux cent mille lecteurs du Peuple,
 de prouver que je n'ai raconté que la vérité souvent atténuée.
 Sur les affaires de Rouen on peut consulter l'enquête de
 M. Théodore Bac, représentant du Peuple; les faits déplorables qu'il cite sont trop nombreux pour que je les rapporte ici, mais on peut lire son plaidoyer dans la Réforme
-du 13 décémbre.
+du 13 décembre.
 Mon récit des journées de Juin est puisé à trois sources:
 pièces officielles, documents imprimés et documents inédits. En tête des pièces officielles se placent les dépositions
 faites au mois de Juillet devant la commission d'enquête.
@@ -7061,7 +7060,7 @@ sabre. Il ne dit pas combien; cela en valait la peine pourtant. M. Lefèvre ajou
 individus. Que se passait-il donc quand il n'était plus? là
 M. Flottard pourra, dit-il, l'attester. Je prie M. Flottard de
 démentir cette déposition. Tout cela n'est pas possible. On
-aurait poursuivi ceux qui hachaïent ainsi les prisonniers.
+aurait poursuivi ceux qui hachaient ainsi les prisonniers.
 Ce doit être fait qualifié crime par la loi.
 M. Mayet (page 324) vit des gardes nationaux qui voulaient fusiller Lagrange, représentant du Peuple. Cela n'est
 pas croyable; cependant M. Mayet dépose sous la foi du
@@ -7119,7 +7118,7 @@ mauvais de dire ce qu'il est bon de faire?
 Plusieurs assassinats de prisonniers ont été révélés
 devant les conseils de guerre. A l'audience du 14 novembre
 M. Demarguet cite un homme fusillé devant ses yeux, rue
-Beaubourg. A celle du 11 septembre, M. Chaix-d'EstAnge cite un nommé Vanden, linger, qui fut pris rue Saint-
+Beaubourg. A celle du 11 septembre, M. Chaix-d'Est-Ange cite un nommé Vanden, linger, qui fut pris rue Saint-
 Hyacinthe (1) et fusillé. A celle du 12 septembre, M. Trélat,
 représentant du Peuple, affirme que le commandant Gobert
 qui accompagna le général de Bréa à la barrière Fontainebleau, faillit être fusillé comme insurgé par la garde nationale. A l'audience du 21 février, M. Blancq, qui fut acquitté
@@ -7142,14 +7141,14 @@ ne répond rien; il paraît qu'on trouvait cela tout simple.
 A l'audience du 1* février, (affaire Bréa), M. Mathé, représentant du Peuple, raconte l'assassinat de Raguinard, ou
 Redinard, caporal, qui fut pris dans la cour d'une pension
 et fusillé rue Soufflot. J'avais raconté ce fait et nommé
-(1) Il y avait alors deux rues de ce nom: la rue Saint-HyacintheSaint-Michel et la rue Saint-Hyacinthe-Saint-Honoré. La deuxième
+(1) Il y avait alors deux rues de ce nom: la rue Saint-Hyacinthe-Saint-Michel et la rue Saint-Hyacinthe-Saint-Honoré. La deuxième
 seule l'a gardé; il est probable qu'il s'agit ici de la première, qui
 allait de la rue de la Harpe à la rue Saint-Jacques, et dont ce qui
 subsiste porte aujourd'hui le nom de rue Malebranche. — Note des
 
 [p. 249] Raguinard avant M. Mathé, dont la déposition démontre
 l'exactitude de mon récit. Le maître de pension chez qui
-cet homme fut pris s'appelle Amiel, et demeure rue SaintJacques à deux pas de la rue Soufllot. On peut le consulter.
+cet homme fut pris s'appelle Amiel, et demeure rue Saint-Jacques à deux pas de la rue Soufllot. On peut le consulter.
 
 M. Mathé avait été conduit sur le lieu de l'exécution par
 le capitaine qui la commanda. Indigné de cet assassinat, il
@@ -7355,7 +7354,7 @@ et qu'il avait montré sa crosse cassée, des cheveux des victimes, des traces d
 de son arme. Il ajoute que, le corps dont cet homme faisait partie n'étant pas de service, il n'était allé là que pour
 le plaisir de tuer.
 
-M. Charpentier, répétiteur, rue des Francs-BourgeoisSaint-Michel, 7, (1) m'a remis un mémoire de son frère sur
+M. Charpentier, répétiteur, rue des Francs-Bourgeois-Saint-Michel, 7, (1) m'a remis un mémoire de son frère sur
 les caveaux des Tuileries, les massacres du Carrousel et les
 
 (1) Aujourd'hui rue Monsieur-le-Prince. — Note des éditeurs.
@@ -7433,7 +7432,7 @@ rue du Rempart, 11, (1) avait vu tuer à coups de sabre un
 prisonnier qui se sauvait; que M. Pintard avait fait entrer
 six autres prisonniers au poste des Tuileries, en recommandant de ne pas leur faire de mal, mais que le lendemain ils
 étaient tués. M. Hanneton me parle aussi de cinq hommes
-tués et de trente-six blessés par les soupiraux de l'ÉcoleMilitaire.
+tués et de trente-six blessés par les soupiraux de l'École-Militaire.
 
 M. Samson, déjà cité, me parle aussi des tortures des pri-
 
@@ -7710,7 +7709,7 @@ et le tuèrent, et celui à qui il demandait grâce l'acheva.
 M. Gourse, rue du Cygne, 17, m'écrit que, le dimanche
 un des prisonniers du Luxembourg, ayant voulu ouvrir la
 fenêtre pour prendre l'air, fut atteint d'une balle par un factionnaire. Il mourut laissant un père de 80 ans. Le lundi,
-M. Gourse vit, sur le quai de l'Hôtel-de-Ville, vingt à vingtcinq mobiles traîner un malheureux puis le faire tomber et:
+M. Gourse vit, sur le quai de l'Hôtel-de-Ville, vingt à vingt-cinq mobiles traîner un malheureux puis le faire tomber et:
 lui décharger leurs armes dans le dos. Ils traînèrent ensuite son corps à l'eau. Sur le quai, une femme poussait des
 cris affreux; on disait que c'était celle de ce malheureux.
 
@@ -7719,7 +7718,7 @@ que son camarade de chambre reçut une balle pour s'être
 approché de la fenêtre, plus de trois semaines après les
 affaires de Juin.
 
-M. Grielenz, rue Lamartine 12, m'écrit qu'après la bataille, derrière le Château-Rouge (1) et dans la plaine SaintDenis, on poursuivait à coups de fusil tous ceux qui
+M. Grielenz, rue Lamartine 12, m'écrit qu'après la bataille, derrière le Château-Rouge (1) et dans la plaine Saint-Denis, on poursuivait à coups de fusil tous ceux qui
 s'étaient sauvés de Paris; il y eut des femmes et des
 
 enfans tués dans cette chasse. M. Abel Aguogué, rue de
@@ -7748,7 +7747,7 @@ mire à des mobiles qui tiraient sur eux comme à la cible;
 : on voyait ces malheureux aller et venir tout éperdus, supplier et crier, et puis tomber. M. Abel Agogué offre des
 témoins oculaires pour tous ces faits: il cite notamment
 M. Millet, marchand de meubles, rue de Charenton,
-M. Fossard, marchand de meubles, rue Traversière-SaintAntoine.
+M. Fossard, marchand de meubles, rue Traversière-Saint-Antoine.
 M. Couderc, ex-lieutenant du 4° bataillon 9° légion, condamné par le conseil de guerre, ex-chef d'escouade des ateliers nationaux, m'a écrit que le 23, sa brigade se rendant
 sans armes au rendez-vous pour la paie, reçut une décharge
 de la garde nationale, dans la rue des Nonaïindières. (1) Le
@@ -7776,7 +7775,7 @@ l'un d'eux fut fusillé.
 
 Madame C. Collard, faubourg Saint-Denis, 21, étant le
 dans le faubourg Saint-Denis, 104, vit un convoi d'une
-centaine de prisonniers conduits dans la cour de SaintLazare, puis trois décharges retentirent; elle cite comme
+centaine de prisonniers conduits dans la cour de Saint-Lazare, puis trois décharges retentirent; elle cite comme
 témoins mesdames Danjou et Dietrick. Madame Danjou, faubourg Saint-Denis, 104 bis, m'a écrit le même fait. M. Gibert,
 
 98, faubourg Saint-Denis, me l'a également attesté.
@@ -7819,7 +7818,7 @@ sur les fusillades des premiers jours. Tous les journaux
 républicains ont reproduit d'après le Représentant du
 Peuple l'histoire de ce vieillard qui fut atteint d'une balle
 au moment où il était à genoux, occupé à prier devant une
-meurtrière au fort de Romainville. M. Chapel, rue SaintAmbroise, 1, me raconte ce fait en y ajoutant un détail
+meurtrière au fort de Romainville. M. Chapel, rue Saint-Ambroise, 1, me raconte ce fait en y ajoutant un détail
 navrant: au moment où le coup de fusil retentit, les prisonniers saisis d'effroi entendirent ces mots: Mon Dieu, ma
 
 fille! et le pauvre vieillard tomba. Son assassin fut promu
@@ -8010,7 +8009,7 @@ comme moi des douleurs de ces femmes malheureuses qui
 venaient au Représentant du Peuple nous demander
 quelques sous pour acheter du pain; de ces femmes qui
 ont perdu leurs maris, sans peut-être qu'ils soient morts,
-mais elles n'en ont point de nouvelles et n'en auront peutêtre jamais!.. À
+mais elles n'en ont point de nouvelles et n'en auront peut-être jamais!.. À
 Il y en a plus de douze cents encore à cette heure dans le
 douzième (1) arrondissement qui ne savent pas si elles sont
 veuves. Eh bien! si le citoyen avocat-général eût assisté
@@ -8144,7 +8143,7 @@ adressée à M. Péguy peut entraîner pour la réponse
 un retard considérable.
 
 [p. 282] L'an mil neuf cent quatre, le vingt-cinq juin;
-A la requête de M. l'abbé Dissard, Chanoïne de la
+A la requête de M. l'abbé Dissard, Chanoine de la
 Cathédrale demeurant à Laval. Avenue de la Gare.
 Pour lequel domicile est élu à Paris rue de la
 Banque 1 en l'étude de Me Pierre Launay avoué
@@ -8171,7 +8170,7 @@ un article diffamatoire pour le requérant; — le dit
 
 [p. 283] article intitulé « la France vu de Laval » commençant
 par ces mots « Vers la psychologie d'une petite ville »
-et finissant par ceux-ci « les hypocrisies de Laval-laMorte ».
+et finissant par ceux-ci « les hypocrisies de Laval-la-Morte ».
 
 Attendu en effet qu'au cours de cet article et à
 diverses reprises, l'auteur de l'article incriminé s'est

@@ -137,18 +137,18 @@ Bernus et Péguy
 14. [p. 226] Note du gérant. — De ce petit index il résulte que
 le présent travail de Bernus paraît en trois cahiers. Fe.
 Fi Comme on a pu le voir dans le deuxième et comme on
-11508 peut le voir ici dans le troisième de ces cahiers, ces trois
+peut le voir ici dans le troisième de ces cahiers, ces trois
 cahiers sont paginés en une seule suite. Un des principaux avantages de cette méthode est de simplifier les
 À 358 citations. Un auteur dès lors qui veut citer du Bernus
 n'a plus qu'à indiquer le nom, le titre et la page.
 Il n'a point à point.à indiquer le cahier, qui résulte automatiquement
 du numéro de la page.
-1148 Le présent travail ne peut évidemment se conclure
+Le présent travail ne peut évidemment se conclure
 que sur la situation présente. Le moment n'est pas venu,
 m'écrit l'auteur, de faire l'historique de la grève scolaire, vu qu'elle n'est pas finie. D'autres cahiers, dans
 d'autres séries, mettront cet historique au point, à
 mesure que se développerdnt les événements qui en
-110 forment la matière. — Charles Péguy LE COM
+forment la matière. — Charles Péguy LE COM
 
 . [p. 227] Venons-en maintenant au centre du combat, c'est-à-dire
 à l'attaque et à la défense de la langue polonaise.
@@ -165,7 +165,7 @@ garanties de cette soumission ou de cet abandon de
 tout rêve d'avenir national? Les Allemands savent fort
 bien que tant que les Polonais parleront leur idiome,: à
 ils conserveront une âme polonaise. Aussi ce que l'on
-veut, c'est extirper l'usage du polonais, pour y substituer 41800
+veut, c'est extirper l'usage du polonais, pour y substituer
 l'allemand. Et comme il s'agit en définitive d'arracher
 à un peuple ce qu'il a de plus précieux, ce qui constitue sa personnalité, comme une pareille opération est
 
@@ -222,14 +222,14 @@ Les vrais hakatistes sont logiques, lorsqu'ils refusent
 de se servir du polonais en quoi que ce soit; pour eux,
 apprendre la langue des ennemis, c'est déjà une sorte
 de trahison. Les commerçants polonais qui ne veulent pont
-pas parler allemand doivent être inexorablement boycotiés. Pour cette croisade, il faut embrigader jusqu'aux
+pas parler allemand doivent être inexorablement boycottés. Pour cette croisade, il faut embrigader jusqu'aux
 enfants: « Le marchand, à qui vous achetez quelque
 chose, doit vous répondre en allemand; sans quoi vous
 devez simplement sortir du magasin. Et alors, il faut
 prier vos parents de ne plus jamais vous envoyer là-bas,
 mais de ne vous faire faire des emplettes que là où l'on
 vous parlera allemand. » (1) Ni
-Dans la même brochure, destinée à entraîner les 1108
+Dans la même brochure, destinée à entraîner les
 petits Allemands dans l'âpreté de la lutte nationale, on
 les avertit de ne jamais se permettre un seul mot polo
 pais en jouant avec leurs camarades slaves: « Tout
@@ -399,7 +399,7 @@ fonctionnaires des provinces orientales une augmentation de traitement (Ostmarke
 ordinaires. Les professeurs de l'enseignement secondaire de Posnanie et de la Prusse Occidentale adressent une pétition à la!
 Chambre des députés pour obtenir ce dixième « colonial ». (Voyez
 
-2404 Schlesische Schulzeitung, 18 février 1904.) Dans sa séance du 29 octobre 1905, le comité de l'Ostmarkenverein demande que ce traitement de faveur soit accordé aussi aux instituteurs de la Haute-;
+Schlesische Schulzeitung, 18 février 1904.) Dans sa séance du 29 octobre 1905, le comité de l'Ostmarkenverein demande que ce traitement de faveur soit accordé aussi aux instituteurs de la Haute-;
 1100 Silésie et de la Warmie. Voyez Ostmark, 11, page
 (as é (3) Voyez le récit d'un ancien instituteur: Ostmark, II,
 
@@ -436,7 +436,7 @@ du catéchisme.
 Il est aisé de comprendre combien il est difficile d'obtenir de bons résultats en donnant à des enfants tout
 l'enseignement dans une langue étrangère, qu'ils ne
 comprennent pas au début, qu'ils détestent, parce
-104 qu'elle leur est imposée. A cette difficulté spéciale s'en
+qu'elle leur est imposée. A cette difficulté spéciale s'en
 ajoutent d'autres, qui font de la tâche d'un instituteur
 une des plus pénibles qu'on puisse imaginer. Les provinces orientales de la Prusse souffrent d'une « crise de
 l'enseignement primaire » autrement grave que celle
@@ -503,7 +503,7 @@ et le ministre de l'instruction publique.
 Telles sont, en résumé, les doléances de notre institu-
 « 1 teur. Pour qu'il ait eu le courage de les publier, en les
 signant, dans un important journal pédagogique, il faut
-108 vraiment que l'état des écoles soit lamentable. Et tel est
+vraiment que l'état des écoles soit lamentable. Et tel est
 le cas, car les instituteurs silésiens se sont solidarisés
 avec leur collègue et ont déclaré que sa description
 n'est en rien exagérée.
@@ -520,20 +520,19 @@ Gusty a, en 1904, appelé l'attention sur des chiffres
 vraiment effrayants. (2) A Possadowo, un maître a plus
 de 130 élèves, à Zalesik 160, à Csolkowo 150, à Graponop 144. A Plonkowo, un seul instituteur à à donner
 l'enseignement, dans deux classes, à 236 enfants! En
-1904, dans l'école catholique de Bukowiec, pendant 14108
+1904, dans l'école catholique de Bukowiec, pendant
 plusieurs mois, 235 élèves n'ont eu qu'un seul maître.
 Rien qu'en Posnanie, on a dû refuser, faute de place,
-Le fait est que l'État lésine sur les écoles primaires. 11100
+Le fait est que l'État lésine sur les écoles primaires.
 Elles n'ont pas été augmentées proportionnellement à Ni
 Aussi la germanisation a fait peu de progrès, si nous
 
 (à) Voyez Herr: Ouvrage cité, page 77. Conférez les discours du
 député Kindler à la Chambre des députés de Prusse, en 1902
 
-(Berichte, 1, page 182), et du député Ernst (id., III, page 2799). 4100
+(Berichte, 1, page 182), et du député Ernst (id., III, page 2799).
 (2) Voyez Schlesische Schulzeitung du 18 février 1904.
-(3) Cette pénurie de maîtres est un mal déjà ancien. Il est stupé- 1238
-fiant que le gouvernement prussien n'ait pas pris de mesures
+(3) Cette pénurie de maîtres est un mal déjà ancien. Il est stupéfiant que le gouvernement prussien n'ait pas pris de mesures
 pour y remédier. En 1881, on dut refuser 812 enfants en Prusse
 Occidentale, 1.019 en Prusse Orientale et 4.893 en Posnanie. Voyez
 
@@ -585,7 +584,7 @@ pédagogique est finie. Les bourreaux sont des germanisateurs sans doute; ils ne
 
 Les incidents de Wreschen ont soulevé à juste titre
 
-l'indignation de l'Europe. (2) Dans l'école primaire de 2108
+l'indignation de l'Europe. (2) Dans l'école primaire de
 
 cette ville, absolument polonaise, on introduisit, en 1901,
 l'enseignement religieux en allemand. Cette innovation:
@@ -659,7 +658,7 @@ A Brenno (cercle de Fraustadt), l'instituteur Schulz
 
 défend à ses élèves de participer à la fête organiséepar. 47 de
 la Société polonaise de Saint-Joseph. Plusieurs élèves y ques
-vont néanmoins avec leurs parents. Le lendemain, ils 11208
+vont néanmoins avec leurs parents. Le lendemain, ils
 
 sont punis, mais un d'entre eux lance une pierre contre
 son maître. (2)
@@ -686,7 +685,7 @@ me réjouis d'être Allemande! » s'écria: « Je me réjouis de ne pas: (NES
 être une Allemande! » Voyez Ostmark, IV, 7, page 57. A Bukowiec
 (Posnanie), la fille d'un maître d'école répondit à un autre instituteur,
 
-qui faisait chanter « Ich bin ein Preusse « Je ne suis pas 11.110
+qui faisait chanter « Ich bin ein Preusse « Je ne suis pas
 Prussienne, je suis Polonaise. » Son père fut déplacé.
 
 [p. 244] En ler et de Herder, n'hésitent pas à violer l'âme des
@@ -1082,7 +1081,7 @@ députés, le ministre de l'intérieur annonçait en effet
 cette loi, que le parti hakatiste n'a cessé de réclamer.
 depuis lors.
 (3) Les protagonistes de la germanisation ne s'arrêtent pas en si beau chemin. L'un voudrait que le droit
-d'élection au Landtag et au Reïchstag fût enlevé à tout
+d'élection au Landtag et au Reichstag fût enlevé à tout
 Polonais qui ne saurait pas l'allemand. (4) Un autre
 désirerait que l'on pût dissoudre les sociétés dont les
 débats auraient lieu en polonais.
@@ -1187,7 +1186,7 @@ Depuis sa fondation, en 1880, jusqu'en 1900, la société
 l'enjeu, les Polonais ont pu tenir bon jusqu'ici, et cela
 malgré la pression gouvernementale, malgré la caserne
 et malgré l'école.
-11008 Nous allons voir que sur le terrain politique, ils n'ont
+Nous allons voir que sur le terrain politique, ils n'ont
 pas non plus reculé.
 (1) Voyez Gazeta Opolska du 22 mars 1901. Conférez Polenstimmen,
 va (6) En 1903, la société a 23.329 marks de recettes. Avec cette
@@ -2254,7 +2253,7 @@ polonais s'est rapproché des socialistes allemands.
 Dans le congrès qu'il a tenu à Kattowitz (avril 1906), il
 a décidé de se réconcilier avec le grand parti allemand,
 dont il adopte le programme. Mais il garde son organisation spéciale.
-3744 Les Allemands n'ont pas plus désarmé que les Polonais, cela va sans dire. L'Ostmarkenverein continue à
+Les Allemands n'ont pas plus désarmé que les Polonais, cela va sans dire. L'Ostmarkenverein continue à
 mobiliser les partisans de la germanisation brutale. (1)
 En août 1906, les hakatistes ont célébré une grande
 fête à Marienburg. Ils furent récompensés de leur loyalisme bruyant par un télégramme de l'empereur ainsi
@@ -2374,7 +2373,7 @@ opprimés non seulement retentissent sans écho, mais encore;
 le gouvernement de Votre Majesté y répond par des lois
 qui, même aux étrangers, paraissent des mesures de haine,
 de violence, on dirait de vengeance. (1)
-La fraction polonaise du Reïchstag, mollement soutenue par le Centre, a interpellé le gouvernement sur
+La fraction polonaise du Reichstag, mollement soutenue par le Centre, a interpellé le gouvernement sur
 l'internement des enfants prononcé par arrêt de tribunal.
 Cette protestation n'eut, bien entendu, aucun résultat
 pratique. Maïs elle fut hautement typique, parce qu'elle
@@ -2522,7 +2521,7 @@ envoyés aux souscripteurs dans des enveloppes-sacs.
 L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui suit
 l'achèvement de cette série; ainsi jusqu'au 31 décembre
-1906 on pouvait encore avoir pour vingt francs les dixneuf cahiers de la septième série complète.
+1906 on pouvait encore avoir pour vingt francs les dix-neuf cahiers de la septième série complète.
 
 A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins

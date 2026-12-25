@@ -267,7 +267,7 @@ J'ai tenu à rappeler que le socialisme moderne
 est avant tout un mouvement prolétarien, parce que
 ce fait est souvent méconnu. On considère parfois
 le socialisme comme le produit de conceptions philosophiques ou idéologiques, — ou encore comme
-le développement progressif des institutions étaliques. C'est une double erreur. Insistons d'autant
+le développement progressif des institutions étatiques. C'est une double erreur. Insistons d'autant
 
 [p. 12] plus sur ce fait qu'il est travesti: que le socialisme
 ruine les systèmes d'idées et d'institutions existants,
@@ -880,7 +880,7 @@ intellectuels et la modèrent. Ces représentants naturels de la classe ouvrièr
 nouvelle: Les intellectuels du prolétariat.
 
 Je ne prétends pas d'ailleurs que ces intellectuels
-du prolétariat, ainsi sélectionnés, soient euxmêmes moins à contrôler que les intellectuels de la
+du prolétariat, ainsi sélectionnés, soient eux-mêmes moins à contrôler que les intellectuels de la
 bourgeoisie. Nous savons que parfois les ouvriers
 qui émergent au-dessus de leur classe ont des mentalités de parvenus, et qu'eux aussi peuvent devenir
 des chefs despotiques et autoritaires. Mais je veux
@@ -1095,7 +1095,7 @@ pleine fantaisie. Les fractions, dans le combat qu'elles mènent les unes contre
 ensuite d'être forcées d'accepter toutes sortes d'éléments douteux, qui, quoique sans valeur ni moralité, peuvent leur rendre des services. Il est possible
 qu'elles soient amenées à couvrir ces intellectuels
 parasites, à dissimuler les agissements de cette
-clientèle, par crainte de se déconsidérer ellesmêmes dans des divulgations compromettantes. La
+clientèle, par crainte de se déconsidérer elles-mêmes dans des divulgations compromettantes. La
 division socialiste est une prime à l'envahissement
 du parti par les éléments contestables du prolétariat
 intellectuel.

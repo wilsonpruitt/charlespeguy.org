@@ -208,7 +208,7 @@ Il est condamné deux ou trois fois à
 mort. Il passe des mois au cachot, sur la
 paille, dans les prisons de Meung-sur-Loire
 et de Paris. La potence le guette, où il a
-ou hisser plusieurs de ses amis. À trentetrois ans, il disparaît, qu'il soit mort de maladie, qu'il ait fait retraite, ou autrement.
+ou hisser plusieurs de ses amis. À trente-trois ans, il disparaît, qu'il soit mort de maladie, qu'il ait fait retraite, ou autrement.
 
 Plus près de nous que pas un autre,
 
@@ -496,7 +496,7 @@ heureuse, la luxure est l'inquiétude +700
 passionnée des sens, et l'ardente recherche
 d'une satisfaction qui fuit toujours plus
 lointaine, si même elle n'est pas inaccessible. Elle est le luxe des puissances
-55164 charnelles, leur propre cruauté et leur.
+charnelles, leur propre cruauté et leur.
 noir ennui. La luxure est la part de
 l'esprit dans la volupté, et la folie de l'imagination amoureuse.
 Combien d'amants se sont promis la
@@ -658,12 +658,12 @@ morillon: et il le préfère d'Anjou et de Bourgogne. [p. 45] De l'argent! de l'
 È On vole comme on joue. Et on joue
 pour gagner de l'argent. Villon est
 joueur à perdre son âme, jusqu'à jouer
-sa mie. Un jour, il a laissé ses braiïes en
+sa mie. Un jour, il a laissé ses braies en
 gage. Il friponne pour faire la fête.:
 45 est le pauvre qui veut avoir sa part de
 liesse. On ne fut jamais si peu stoïque;?
 on ne s'en soucia jamais moins. Le viveur.,;
-; ou l'homme à la mode, l'estil davantage
+; ou l'homme à la mode, l'est-il davantage
 sur le boulevard? de
 Vous ne me ferez pas croire que la
 Grosse Margot soit d'une espèce si rare
@@ -779,7 +779,7 @@ Beaucoup veulent être vrais, qui ne le
 sont pas de nature; et c'est en vain, dès
 lors, qu'ils s'efforcent de l'être: ils dissimulent, à leur insu; le choix est fait en
 eux, et non par eux, de ce qu'ils doivent
-dire. Ou bien, ils se trompent sur euxmêmes; ils se voient comme ils voudraient
+dire. Ou bien, ils se trompent sur eux-mêmes; ils se voient comme ils voudraient
 qu'on les vit. Ils sont incapables de se
 connaître. Villon est vrai, de nature. Il
 voit vraiment, et il fait voir. Il peint
@@ -1056,7 +1056,7 @@ des Cayeux, Regnier de Montigny, Gui
 Tabarie, ils ont bel et bien tiré la langue
 à Montfaucon, les camarades..
 Dans cette sorte de tempérament, un;
-élément se cache qui reste innommeé. Gêné
+élément se cache qui reste innommé. Gêné
 par la misère, l'insatiable est presque
 toujours cynique. On ne peut rien changer
 dans un homme comme Villon, nature
@@ -1464,7 +1464,7 @@ violence ou l'horreur même, cette exquise
 
 [p. 91] à Beethoven l'a mal servi. C'est la moindre
 partie de son œuvre, la seule où il enfle la
-voix, où il déclame. Aïlleurs, on lui sent la
+voix, où il déclame. Ailleurs, on lui sent la
 foi, autant ou peut-être plus qu'il ne l'a; ici,
 
 où il est si fidèle, il paraît moins croire à
@@ -1636,7 +1636,7 @@ de la nuit.
 II Dans son portrait par lui-même, Naudin a
 le visage creux et usé avant le temps, des
 yeux mordants et caressants, le cheveu rare.
-une grande bouche spirituelle, le front réveur:
+une grande bouche spirituelle, le front rêveur:
 une tête de prêtre, qui a beaucoup regardé la
 misère des humains, qui l'a sans doute éprouvée et beaucoup confessée, sans dire si elle l'a
 secourue. Il a donné de ses traits à Villon; et

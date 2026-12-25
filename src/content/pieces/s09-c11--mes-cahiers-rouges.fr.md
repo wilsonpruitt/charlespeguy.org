@@ -670,9 +670,9 @@ abords de la mairie et de la prison.
 Les hommes du peloton avaient raconté les détails
 du drame. L'odeur de sang qui flottait depuis le matin
 
-(1) Jourde (François), membre de la Commune (einquième arrondissement
+(1) Jourde (François), membre de la Commune (cinquième arrondissement
 
-(2) Theïsz (Albert), membre de la Commune (douzième arrondissement); délégué aux postes et télégraphes (6 avril).
+(2) Theisz (Albert), membre de la Commune (douzième arrondissement); délégué aux postes et télégraphes (6 avril).
 
 ARMES
 
@@ -1096,7 +1096,7 @@ qu'il était Jecker.
 un peu de vérité sur la mort des otages
 LIRE [p. 178] Le commandant Liberton, revolver au poing, précédait le groupe.
 — Où allons-nous? demanda quelqu'un.
-— Allons aux Partanis! répondit Clavier. Comme cela,
+— Allons aux Partants! répondit Clavier. Comme cela,
 nous verrons si l'on a envoyé nos canons au Trône!
 La montée
 Après avoir suivi la rue de la Roquette, jusqu'au
@@ -1157,7 +1157,7 @@ De l'autre côté du mur, un terrain aujourd'hui en
 
 (1) Aujourd'hui rue des Pyrénées.
 
-(2) Il y avait alors deux rues des Gâtines, la rue des HautesGâtines (aujourdhui rue Orfila) et la rue des Basses-Gâtines (aujourd'hui rue des Gâtines). Le mur contre lequel fut adossé Jecker
+(2) Il y avait alors deux rues des Gâtines, la rue des Hautes-Gâtines (aujourdhui rue Orfila) et la rue des Basses-Gâtines (aujourd'hui rue des Gâtines). Le mur contre lequel fut adossé Jecker
 est donc actuellement à l'angle de la rue des Gâtines et de la rue
 de la Chine. L'hôpital Tenon, la mairie du vingtième et le square
 qui les sépare aujourd'hui, n'existaient pas en 1871. Les terrains
@@ -1216,7 +1216,7 @@ par les coups de feu, arrivèrent en courant.
 L'un de ces hommes était Émile Gois, président de la
 cour martiale qui avait siégé rue Sedaine, lors du jugement du capitaine de Beaufort.
 
-Goïs était en uniforme de colonel fédéré, sabre au!
+Gois était en uniforme de colonel fédéré, sabre au!
 côté, revolver à la ceinture. L'autre officier, C..…., en
 vareuse de fédéré et képi de capitaine.
 
@@ -1287,7 +1287,7 @@ dernier eut une hésitation:
 — Vois s'ils veulent venir avec toi! dit-il à Gois, mais,
 pour moi, je ne leur donne aucun ordre.
 
-Goïs ne se découragea pas pour cela. Il quitta Eudes,
+Gois ne se découragea pas pour cela. Il quitta Eudes,
 racola, avec G.., une vingtaine d'Enfants Perdus,
 trouva, dans la foule des combattants en retraite, une
 dizaine d'hommes de son peloton d'exécution, et,
@@ -1303,13 +1303,13 @@ une Société civile a acquis le terrain, et, au-dessus de la porte
 d'entrée, on voit resplendir, en lettres dorées, ce titre: Villa des
 
 un peu de vérité sur la mort des otages
-[p. 186] en tout, il redescendit avec G. vers le Père-Lachaïse et
+[p. 186] en tout, il redescendit avec G. vers le Père-Lachaise et
 la Roquette, où l'attendaient depuis de longues heures
 ses compagnons.
 Il m'en faut cinquante.
 Ces préparatifs avaient pris toute la matinée. Il était
 déjà deux heures quand les cinq exécuteurs de Jecker,
-Goiïs, C... et leur troupe armée, se présentèrent à la
+Gois, C... et leur troupe armée, se présentèrent à la
 prison.
 
 La scène du matin se renouvela.
@@ -1363,7 +1363,7 @@ tout cela.
 — Mais, objecta encore François, où les conduis-ta?
 — Que t'importe! Allons! fais vite copier la liste. Et
 en marche!
-La liste recopiée au greffe, Goïs la parcourut, la confronta avec celle qu'il avait dressée, compta encore une
+La liste recopiée au greffe, Gois la parcourut, la confronta avec celle qu'il avait dressée, compta encore une
 fois les noms. Un quart d'heure après, les otages voués
 à la mort étaient réunis dans le préau central.
 Trente-six gardes de Paris, la plupart faits prisonniers
@@ -1381,7 +1381,7 @@ parce qu'il a compté lui-même les otages à la Roquette, et aussi
 parce qu'il a assisté, avant la fusillade, à leur partage en cinq
 groupes de dix dans la cour où ils attendaient.
 
-[p. 188] un ordre bref de Goïs, se dirigèrent vers l'entrée de la
+[p. 188] un ordre bref de Gois, se dirigèrent vers l'entrée de la
 prison. Placés sur les deux côtés de l'allée d'arbres où
 se trouvaient, avant leur enlèvement, les cinq pierres
 de la guillotine, (1) les Enfants Perdus attendaient,
@@ -1429,7 +1429,7 @@ Les autres écoutaient sans mot dire.
 — Bah! dit Gois, il vaut bien mieux leur régler leur
 compte ensemble.
 
-Quelques minutes après, on se dirigeait vers le PèreLachaise et Belleville.
+Quelques minutes après, on se dirigeait vers le Père-Lachaise et Belleville.
 
 les quatre otages civils
 
@@ -1480,7 +1480,7 @@ du procès de la Renaissance (décembre 1866 — janvier
 1867) à côté de cette jeunesse qui devait, pour une bonne
 part, être de la Commune.
 
-Ruault parut dans le procès dit de l'OpéraComique. (1) Il était lié avec Delescluze. Un de ceux
+Ruault parut dans le procès dit de l'Opéra-Comique. (1) Il était lié avec Delescluze. Un de ceux
 
 ( Les débats du procès dit de l'Opéra-Comique se déroulèrent
 du 9 au 16 novembre 1853, sous la présidence de Zangiacomi. Dans
@@ -1566,7 +1566,7 @@ le 4 septembre. On savait seulement qu'il habitait
 Belleville.
 
 On eut l'idée de chercher sur les états de la garde
-nationale, qui révélèrent son inscription dans une compagnie sédentaire du 47° bataïllon. La compagnie était
+nationale, qui révélèrent son inscription dans une compagnie sédentaire du 47° bataillon. La compagnie était
 de garde au ministère des finances.
 
 Lorsque Giffault, chargé d'arrêter Largillière, entra
@@ -1916,7 +1916,7 @@ Un homme alla ouvrir une grille qui donnait accès à
 une étroite et longue allée.
 
 Une soixantaine de pas et les otages se trouvèrent
-rassemblés dans un terrain vague, bordé par un bâtiment à un seul étage surmonté d'un clocheton, audessous duquel courait un balcon en bois.
+rassemblés dans un terrain vague, bordé par un bâtiment à un seul étage surmonté d'un clocheton, au-dessous duquel courait un balcon en bois.
 
 A quelques pas, les frondaisons vertes du jardin, et,
 à travers les feuilles, un haut mur noir.
@@ -2217,7 +2217,7 @@ les otages, « comme des lapins dans une clairière », ou
 dans des circonstances identiques à celle qui coûta la
 vie à l'homme au complet verdâtre?
 
-Quand le compte des morts fut bien établi, Goïs et
+Quand le compte des morts fut bien établi, Gois et
 C. quittèrent le jardin lugubre.
 
 Ils passèrent la nuit dans un garni voisin.
@@ -2272,7 +2272,7 @@ dans les rangs des fédérés.
 Aucun de ceux qui avaient pris l'initiative du massacre ne fut poursuivi.
 
 Leurs noms ne furent même pas prononcés au procès,
-sauf celui de Goïs, dans la dernière audience. (r)
+sauf celui de Gois, dans la dernière audience. (r)
 
 Quand, la vérité connue, on relit les débats, on ne
 peut se défendre d'une sensation de véritable effroi.
@@ -2320,7 +2320,7 @@ tout le monde — l'a connu.
 
 « Saint-Omer, nous raconta son ancien Compagnon,
 était un homme d'environ quarante-cinq ans, à l'allure
-de Don Quichotte. Il était le propre fils du fameux SaintOmer, professeur, avec Brard, de calligraphie. Henri
+de Don Quichotte. Il était le propre fils du fameux Saint-Omer, professeur, avec Brard, de calligraphie. Henri
 Monnier rendit illustres les deux associés. Il avait été
 négociant à Cuba, et il était arrivé en France aux premiers jours de la guerre. Garde national, Saint-Omer
 s'était battu à Champigny et à Buzenval, où il fut
@@ -2544,7 +2544,7 @@ Le citoyen auquel s'adresse notre collègue s'éloigne atterré.
 — Non. —
 C'est Moreau, du Comité Central. Les hommes du 166°
 viennent de fusiller de Beaufort, son beau-frère.
-Beaufort était donc, d'après Lefrançais, le propre beaufrère d'Édouard Moreau. Gouhier (voir note page 146)
+Beaufort était donc, d'après Lefrançais, le propre beau-frère d'Édouard Moreau. Gouhier (voir note page 146)
 dit qu'il n'était que cousin du membre du Comité cenun peu de vérité sur la mort des otages.
 [p. 224] tral. Cette parenté explique, dans l'un ou l'autre £as,
 l'adhésion de Beaufort à la Commune.
@@ -2628,7 +2628,7 @@ Tuileries, mais quant à l'archevêque de Paris, je crois
 pouvoir assurer Votre Sainteté qu'elle ne le trouvera jamais
 parmi les ennemis de l'Église. » — « Speramio », répliqua le
 pape en italien, puis il ajouta en français: « Il eût été
-beaucoup mieux ambassadeur à Londres qu'archevèque de
+beaucoup mieux ambassadeur à Londres qu'archevêque de
 Paris. »
 
 Monseigneur Darboy — la parole de Pie IX le confirme

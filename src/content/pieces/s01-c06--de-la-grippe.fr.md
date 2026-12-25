@@ -13,8 +13,8 @@ plus d'un mois passé — le citoyen docteur socialiste révolutionnaire moralis
 voir. Il avait à la main, — et non pas sous le bras, car
 on n'a jamais porté pour marcher un livre sous le bras,
 — il avait un livre de bibliothèque. J'allais encore un
-peu mieux, Mais j'avais toujours des essoufllements qui
-m'inquiétaient. Ces essoufilements pouvaient présager
+peu mieux, Mais j'avais toujours des essoufflements qui
+m'inquiétaient. Ces essoufflements pouvaient présager
 la rechute légère que j'eus depuis.
 
 — Citoyen malade, nous avons hier oublié le principal. —
@@ -39,7 +39,7 @@ pour donner réponse à vos interrogations. Je n'étais pas
 bien fort sur l'analyse quand j'étais malade. Il y avait
 en moi des sentiments et des raisons pour lesquelles je
 voulais guérir. Mais le désir et la volonté que j'en avais
-me paraissaiert tellement naturels que je ne cherchais
+me paraissaient tellement naturels que je ne cherchais
 pas à en discerner les causes.
 — Le devoir et le savoir ne sont pas identiquement
 conformes à la nature. Je vous aiderai. Nous commencerons par les raisons, parce que c'est plus commode,
@@ -101,7 +101,7 @@ C'est-à-dire travaillé.
 que c'est qu'un style qui n'est pas travaillé, qui n'est
 pas voulu. Ou plutôt je crois savoir que ce n'est pas un
 style. On se moquerait beaucoup d'un sculpteur qui
-taillerait un Balzac sans s'en apercevoir. Pourquoi veuton que l'écrivain taille et découpe sans l'avoir voulu?.
+taillerait un Balzac sans s'en apercevoir. Pourquoi veut-on que l'écrivain taille et découpe sans l'avoir voulu?.
 Laissons ces plaisanteries. Je ne prétends pas que le
 
 travail puisse rien tirer du néant, du moins le travail
@@ -158,7 +158,7 @@ Mais ce sont nos découpages qui parfois sont conformes
 aux séparations du réel, et souvent sont arbitraires.
 
 — Particulièrement arbitraires quand nous traitons
-des hommes et des sociétés qu'ils ont formées. — Avezvous au moment du danger pensé à ceci: à l'immortalité de l'âme ou à sa mortalité?
+des hommes et des sociétés qu'ils ont formées. — Avez-vous au moment du danger pensé à ceci: à l'immortalité de l'âme ou à sa mortalité?
 
 — Non, docteur, puisque je vous ai dit que je ne me
 
@@ -260,7 +260,7 @@ son charbon de terre, ses métaux, ses forces vives, ses
 races. La destinée de la Terre, en effet, n'est pas infinie,
 ainsi que vous le supposez. Comme tous les corps qui
 roulent dans l'espace, elle tirera de son sein ce qui est
-susceptible d'en être tiré; mais elle mourra, et, croyezle, elle mourra, comme dit, dans le livre de Job, le sage
+susceptible d'en être tiré; mais elle mourra, et, croyez-le, elle mourra, comme dit, dans le livre de Job, le sage
 de Théman, « avant d'avoir atteint la sagesse ».
 
 — Je reconnais, docteur, et je ressens cette sérénité.
@@ -458,7 +458,7 @@ n'attendez jamais les enregistrements ni les explications. —
 Pardonnez-moi, docteur, et supposons que je ne
 suis pas retombé. Ainsi nous continuerons Ce que nous
 avons commencé, comme si de rien n'était. La Petite
-République d'hier matin, datée d'aujourd'hui mardi G mars, nous a donné l'allocution attendue. [p. 17] Devonsnous la relire ici-même ou devons-nous la garder pour
+République d'hier matin, datée d'aujourd'hui mardi G mars, nous a donné l'allocution attendue. Devons-nous [p. 17] la relire ici-même ou devons-nous la garder pour
 quand nous recueillerons les documents et les renseignements pour et contre les universités populaires.
 — Mieux vaut, mon ami, les relire aujourd'hui. Cette
 allocution de France accompagne aisément celle que
@@ -654,11 +654,11 @@ feraient pardonner aux jésuites leurs —
 Vous parlez de Kant, mon ami: quelle ignorance
 — voulue — ou quelle méconnaissance des frontières
 kantiennes, frontières non revisées pourtant, et frontières sans doute inrevisables. Tout comme l'auteur,
-ayant inscrit Probabilités au fronton du second dialogue et Réves au fronton du troisième, a négligé un
+ayant inscrit Probabilités au fronton du second dialogue et Rêves au fronton du troisième, a négligé un
 peu dans son texte même que les probabilités n'étaient
 pas certaines et que les rêves étaient improbables,
 tout à fait ainsi, ayant nommé Kant, par Eudoxe, au
-commencement des Certitudes, se heurtant aux antinomies de Kant, par Euthyphron, à la fin des Réves, il
+commencement des Certitudes, se heurtant aux antinomies de Kant, par Euthyphron, à la fin des Rêves, il
 a dans son texte même oublié un peu ce que je me
 permets de nommer la prudence et que l'on pourrait
 aller jusqu'à nommer la mégarde kantienne. Et même
@@ -1041,7 +1041,7 @@ viande — viande, c'est-à-dire sans doute nourriture —
 agréable, à cause des dégoûts à quoi il était sujet,
 jamais il n'a dit: Voilà qui est bon; et encore lorsqu'on lui servait quelque chose de nouveau selon les
 saisons, si l'on lui demandait après le repas s'il l'avait
-trouvé bon, ïil disait simplement: Il fallait m'en
+trouvé bon, il disait simplement: Il fallait m'en
 avertir devant, car je vous avoue que je n'y ai point
 pris garde. Et, lorsqu'il arrivait que quelqu'un admirait
 la bonté de quelque viande en sa présence, il ne le pouvait souffrir: il appelait cela être sensuel, encore même
@@ -1256,7 +1256,7 @@ reçut le saint viatique et l'extrême-onction avec des sentiments si tendres, q
 car, après avoir fait son action de grâces, un moment
 après ses convulsions le reprirent, qui ne le quittèrent
 plus, et qui ne lui laissèrent pas un instant de liberté
-d'esprit: elles durèrent jusqu'à sa mort, qui fut vingtquatre heures après, le dix-neuvième d'août mil six cent
+d'esprit: elles durèrent jusqu'à sa mort, qui fut vingt-quatre heures après, le dix-neuvième d'août mil six cent
 soixante-deux, à une heure du matin, âgé de trente-neuf
 ans deux mois. »
 

@@ -419,7 +419,7 @@ alors!... Dommage que tu ne m'aies pas connu! SE
 
 [p. 23] Tu n'aurais pas oublié, certes! Pour un sou je
 faisais tout nu le pitre, — et tout ce qu'on pouvait
-misère! Et comme s'il ne suflisait pas d'avoir dû me:
+misère! Et comme s'il ne suffisait pas d'avoir dû me:
 Le tirer moi-même hors de ce dégoûtant marmot, voilà
 que j'en refais un tout pareil!..
 L'émotion de Cyrille était trop manifeste pour que
@@ -693,7 +693,7 @@ pu croire négligemment, les yeux toujours vers Rémy.
 l'heure. —
 Qu'est-ce que tu as donc dit?
 Et imperceptiblement, elle commença de s'abandonner contre Cyrille. —
-J'en étais sûr, fitil: tante Lucrèce a une
+J'en étais sûr, fit-il: tante Lucrèce a une
 imagination
 Elle se retourna, prudente, puis brusquement lui
 enlaça le cou:
@@ -701,7 +701,7 @@ enlaça le cou:
 années, sans savoir si tu m'aimeras encore à ton
 retour! J'avais pu patienter deux ans, mais trois!
 Et en t'apercevant, me remettre à trembler comme
-144 une petite fille! — Et songer que toute ma vie tu me
+une petite fille! — Et songer que toute ma vie tu me
 feras peur ainsi...
 
 [p. 35] DE bon matin, Cyrille fut chez Rémy.
@@ -1103,7 +1103,7 @@ veux?Ta promets, dis?
 Petit à petit, contre son bras, les épaules raides! A
 il. s'amollirent, les omoplates cédèrent, la tête se ren- 1108
 versa. Et Cyrille sentit à sa joue le chuchotement
-d'une voix fraîche. 1100
+d'une voix fraîche.
 
 [p. 49] — Donne-moi la clef de la mansarde, dit
 Cyrille. J'ai à fouiller dans de vieilles malles.
@@ -1124,7 +1124,7 @@ Là encore, le jour n'était que douteux. La targette
 [p. 50] rouillée résistait. Il secoua si rudement la croisée
 
 qu'un carreau fêlé sauta dans le vide.
-Alors, sous la matinale lumière, le détail du dessin sortit. Cyrille absorbaïit des yeux, jusqu'à
+Alors, sous la matinale lumière, le détail du dessin sortit. Cyrille absorbait des yeux, jusqu'à
 n'y plus voir, un fouillis de traits au crayon. Il s'écartait, se rapprochait.….
 Quand il descendit de ce grenier, un seul souvenir
 lui demeurait: l'étrange son qu'avait eu sa propre
@@ -1230,7 +1230,7 @@ sais pas ce que j'avais... je ne sais pas...
 oui, tu pleures!... Tu as du chagrin!
 — Pas du chagrin! Ça, non. C'est bête.
 — Tu as quelque chose... Tu ne pleurerais pas.
-— Je te jure que ce n'est pas du chagrin... Saït-on
+— Je te jure que ce n'est pas du chagrin... Sait-on
 pourquoi ça vous prend tout à coup?.. Et d'abord
 c'est fini... Puisque je te dis que c'étaient des vieux
 souvenirs.
@@ -1263,7 +1263,7 @@ Tu es sûre?... Ce n'est pas possible... Tu n'as
 jamais pleuré pour... autre chose?!
 Elle réfléchit: —
 
-Une fois... lors de l'abordage du Goëland,
+Une fois... lors de l'abordage du Goéland,
 quand je t'ai su parti sur un autre paquebot.
 
 — Tu as pleuré? Et c'était... dis, c'était?
@@ -1312,7 +1312,7 @@ te dis que je suis pressé.
 
 [p. 57] matin, tandis qu'à sa table, feignant
 d'écrire, il réfléchissait, Claire vint s'accouder au dossier de sa chaise. Il demanda: à
-— Où donc Rémy s'estil fourré? Je le cherche
+— Où donc Rémy s'est-il fourré? Je le cherche
 partout. —
 Je ne lai pas vu non plus.
 Et doucement, lui passant un bras sous le menton,
@@ -1323,7 +1323,7 @@ du grenier. » Il resta maître de ses mouvements et,:
 immobile, attendit qu'elle fût dehors.;
 Son premier geste rencontra la clef, au fond de la
 poche, comme la veille. « Alors c'est qu'elle vient
-de l'y remettre. » Comment, tout le matin, n'y avait- [p. 58] n'y avaitil pris garde? Il se souvint seulement d'avoir, à
+de l'y remettre. » Comment, tout le matin, n'y avait- n'y avait-il [p. 58] pris garde? Il se souvint seulement d'avoir, à
 
 son réveil, surpris Claire rôdant déjà par la chambre. — IL songea: « Pas mal joué! » puis se porta,
 
@@ -1421,7 +1421,7 @@ mieux n'y plus penser du tout. Mais au premier mot
 que tu as dit.
 : Cyrille se rapprocha. Son anxiété semblait disparue. Il contemplait l'enfant; il se retenait, comme
 dans la crainte qu'une trop brusque tendresse ne
-l'effarouchàt:
+l'effarouchât:
 — Tu ne sais pas quel bonheur tu m'as donné!
 Ab, je ne m'y attendais pas! Moi qui te croyais
 sans ambition, oui, indolent. Il ne faut pas, mon
@@ -1448,7 +1448,7 @@ sur le perron, poussiéreuse, en désordre, les cheveux
 collés. Elle l'aperçut, parut ne pas savoir de quel
 côté fuir, finit par se jeter dans la maison. Il demanda, repris d'angoisse
 — Qu'avait-elle affaire à La poste?
-Et il ramassa une feuilie de timbres qu'elle avait
+Et il ramassa une feuille de timbres qu'elle avait
 laissé choir. —
 La receveuse était gravement souffrante, dit
 la vieille dame. Mais je la croyais guérie. — Vastu cesser de chiffonner ces timbres!
@@ -1899,8 +1899,7 @@ C'en fut trop.
 — Te valoir! Cette fille peut-être? Ab, ïls ontsu Me
 te démoraliser! Te voir si peu fier me fait mal. Si
 tu savais pourtant... si tu pouvais comprendre à
-quel point ce sont eux qui se trompent... qui men- È #4
-tent...! Ce qu'ils savent de toi... ce que tu sais toimême... c'est l'apparence... inexacte! En un quart
+quel point ce sont eux qui se trompent... qui mentent...! Ce qu'ils savent de toi... ce que tu sais toi-même... c'est l'apparence... inexacte! En un quart
 d'heure on n'apprend pas les dessous d'une fa-.
 Ces généralités frappaient le vide.
 — Aucune insulte ne te touche, aucune! Qu'est

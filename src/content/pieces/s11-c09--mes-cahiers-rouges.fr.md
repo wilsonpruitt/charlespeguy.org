@@ -30,7 +30,7 @@ AT: À;: quand il y a lieu, c'est-à-dire pour nos
 éditions antérieures et pour nos cinq premières séries, la page du catalogue analytique sommaire où ce cahier se trouve aie
 PRE catalogué.
 Maxime Vuillaume, — mes cahiers rouges, — 1. — une
-journée à la cour martiale du Luxembourg; — avantpropos de Lucien Descaves (1X-10, mardi 4 février 1908... Eve
+journée à la cour martiale du Luxembourg; — avant-propos de Lucien Descaves (1X-10, mardi 4 février 1908... Eve
 deux francs —
 mes cahiers rouges, — II. — un peu de vérité
 sur la mort des otages, — 24 et 26 mai 1871 (IX-11, mardi Es
@@ -157,7 +157,7 @@ Et Pilotell frappait de la main sur la dalle tragique.
 tout fracassé.…
 (1) Ce furent les seules paroles prononcées par Veysset. Lissagaray
 (ist. Comm. Dentu) attribue à Veysset, d'après Wurth, ces mots
-ai « Vous répondrez de ma mort au comte de Fabrice. » Jamaïs ces
+ai « Vous répondrez de ma mort au comte de Fabrice. » Jamais ces
 (as paroles ne furent prononcées. Pilotell, qui était à deux pas de
 Veysset, quand il fut fusillé, les eût entendues,
 
@@ -220,7 +220,7 @@ cigarette.
 À L'affaire des Dominicains, la fusillade de l'avenue
 d'Italie, dans l'après-midi du jeudi 25 mai: l'un des
 incidents les plus obscurs, les moins expliqués encore,
-de la tragique Semaïne. Comme pour les autres exécutions, celle de l'Archevêque, celle de la rue Haxo, des
+de la tragique Semaine. Comme pour les autres exécutions, celle de l'Archevêque, celle de la rue Haxo, des
 légendes se sont établies, qui paraissent indéracinables.
 Serizier. (1) Toujours Serizier. Rien que Serizier.
 C'est Serizier qui a tout fait. C'est lui qui a commandé
@@ -279,7 +279,7 @@ gardes nationaux du 14:° bataillon, je crois, avaient été
 surpris pendant la nuit par des gendarmes de l'armée de;
 … Versailles, dans un des postes avancés de mon extrême
 droite appelé le Moulin à Moutard. La plupart des hommes:
-endormis avaient été dépèchés à coups de revolver, tandis
+endormis avaient été dépêchés à coups de revolver, tandis
 que les sentinelles, à qui les gendarmes avaient donné le
 mot, étaient tuées à l'arme blanche. Or, les gendarmes qui
 exécutèrent cette opération avaient trouvé le moyen de
@@ -382,10 +382,9 @@ nes ‘aatres otages an.
 ee. quelques-uns ne se traduisait que par quelques plaisanteries
 …._ 7 d'un goût douteux que je fis cesser immédistement
 Cependant je ne pouvais rester là toute La soirée, mes
-occupations m'appelant ailleurs, et quitiant l'École, je ne
+occupations m'appelant ailleurs, et quittant l'École, je ne
 4 pouvais plus répondre de rien. Que faire! Pour apprécier à
-sa juste valeur la résolution que j'ai prise alors, je vous con-;
-ne seillerai de prendre l'avis de M. Turquet (1) et des généraux
+sa juste valeur la résolution que j'ai prise alors, je vous conseillerai de prendre l'avis de M. Turquet (1) et des généraux
 Chanry Langourian, à qui je n'ai pu rendre service qu'en
 les jetant en prison et le revolver au poing. Je rassemblai
 donc quelques hommes de cœur que je chargeai à haute
@@ -403,7 +402,7 @@ EU. - m'avoir fait son récit.
 Le soir, les Dominicains furent appelés au fort, et, àce —
 que je chargeai d'informer immédiatement, et, dans des
 _…. circonstances aussi graves, Lucipia n''hésita pas à m'eider
-PPT en acceptant ces comprometiantes fonctions. Il y passa
+PPT en acceptant ces compromettantes fonctions. Il y passa
 presque toute La nuit. Pendant ce temps, je me rendais au quartier général de
 Wroblevski, pour savoir comment un pareil acte avait pu -
 _.. -
@@ -495,7 +494,7 @@ Vengeur est le mot d'ordre.
 
 L'homme passe. Mais à peine s'est-il avancé, que
 d'autres le suivent, terrassent les sentinelles, envahissent le camp. Tout y repose. Les hommes des 1'° et
-3° compagnies du 120° dorment sous la tente. Quelquesuns déchaussés, pour se reposer des fatigues du
+3° compagnies du 120° dorment sous la tente. Quelques-uns déchaussés, pour se reposer des fatigues du
 
 jour. Les Versaillais — les envahisseurs sont des
 soldats de Versailles — tuent à coups de baïonnette et
@@ -885,7 +884,7 @@ avait fallu céder aux violents, les arracher de leurs casemates et les joindre 
 
 Un jour, je mis la conversation sur Serizier..
 
-— Serizier! Un häbleur! Rossel lavait nommé colonel
+— Serizier! Un hâbleur! Rossel lavait nommé colonel
 
 de la légion sans consulter personne... On m'a toujours dit
 qu'il n'était pas à l'avenue d'Italie quand on a fusillé les
@@ -1112,7 +1111,7 @@ Longtemps, bien longtemps après, je publiais, dans
 ; VAurore, une chronique sur Razoua. Les journaux
 
 mar 1 Rañtres hormimes" SES
-: [p. 48] avaient annoncé la mort d'Antonio d'Ezpeleta, l'eserimeur célèbre. Le mort était-il celui qui avait sauvé
+: [p. 48] avaient annoncé la mort d'Antonio d'Ezpeleta, l'escrimeur célèbre. Le mort était-il celui qui avait sauvé
 notre ami? Je racontai, tel que Razoua nous l'avait
 dit à Genève, le court récit de l'évasion. Quelques jours "4
 De après, je recevais de M. Sylvère d'Ezpeleta la lettre
@@ -1727,7 +1726,7 @@ Comité central et ma signature.
 
 En effet, à onze heures et demie, il arrivait me remercier,
 et voulait à toute force que j'aille jusqu'à sa voiture pour
-que sa future me remerciàt elle-même. Ce à quoi je me;
+que sa future me remerciât elle-même. Ce à quoi je me;
 refusai, me trouvant largement récompensé par ces révélations.
 
 J'appris que Rigault étant absent, ce fut son secrétaire
@@ -1760,7 +1759,7 @@ moi, à Brévannes, où Descaves a lui aussi, un vieil ami,
 Mathey, qui commanda pendant une quinzaine de jours,
 en mai, le fort de Vanves.;:
 
-Mathey, qui fut lié avec Félix Pyat, a quatre-vingtcinq ans sonnés. Toujours alerte, il nous accompagna
+Mathey, qui fut lié avec Félix Pyat, a quatre-vingt-cinq ans sonnés. Toujours alerte, il nous accompagna
 dans une promenade sous les grands arbres du parc.
 — Vous savez, nous dit-il brusquement. Oudet est
 toujours ici.
@@ -1963,7 +1962,7 @@ Il la voulut, il la réclama dès le premier jour.
 
 [p. 72] la fit réclamer, par son ami Advenant, au Père
 Duchéne.
-Le motif qui poussait Delescluze à poursuivre Chaudey de ses haïines?
+Le motif qui poussait Delescluze à poursuivre Chaudey de ses haines?
 Ce jour-là Delescluze était avec Razoua, Cournet,
 Edmond Levraud, Arthur Arnould, d'autres, chez
 Lefebvre-Roncier (1) qui habitait, au 60 de la rue de
@@ -2174,7 +2173,7 @@ Tout était définitivement perdu. Il n'y avait plus qu'à fuir.
 — Allons, filons, dis-je au gosse. Séparons-nous. Chacun
 pour son compte... C'est plus sûr.
 Le gamin me quitta. Où alla--il? Je n'en sais rien. Je
-754 n'ai jamais plus entendu parler de lui.
+n'ai jamais plus entendu parler de lui.
 
 [p. 79] Je cachai mes deux chassepots dans les broussailles.
 Pourquoi? Je me le demande encore... Puisque je fuyais.
@@ -2184,7 +2183,7 @@ Dès que je fus sur le faîte, je reconnus — je l'avais
 oublié — que la rue était à trois ou quatre mètres en contrebas... Après m'être assuré que tout était désert, que pas un
 être humain ne pouvait me voir, j'enjambai la crête du
 mur et je me suspendis par les mains dans le vide. Je
-Ta làchai. et je me trouvai, sans une égratignure, solide sur
+Ta lâchai. et je me trouvai, sans une égratignure, solide sur
 pattes, droit sur le pavé...
 Maintenant il fallait se garer.
 Mes mains étaient noires de poudre. Je sentais mon
@@ -2549,7 +2548,7 @@ s'accrochant aux broussailles, rampant.… —
 
 Vive la ligne!
 
-[p. 93] — Ne tirez pas!erie-t-on aux gardes qui sont à l'avant.
+[p. 93] — Ne tirez pas!crie-t-on aux gardes qui sont à l'avant.
 Sonnerie là-haut. La sonnerie que nous connaissons
 
 tous.
@@ -2739,9 +2738,9 @@ incidents auxquels nous venions d'être mêlés..
 Je n'abandonnais pas cependant le projet.
 Je décidai de me rendre à la porte de Montreuil.
 Toujours accompagné du parlementaire, je franchis avee
-plus grande difliculté les barricades.
+plus grande difficulté les barricades.
 J'arrivai enfin à la porte.
-Les Bavaroïs s'étaient avancés jusqu'à une centaine de
+Les Bavarois s'étaient avancés jusqu'à une centaine de
 mètres du rempart.
 Le parlementaire se rendit près d'eux.
 D'après ce qu'il me dit au retour, il aurait été mis en
@@ -2838,7 +2837,7 @@ nombreuses démarches pour faire mettre en liberté Monseigneur
 Darboy.
 
 ï [p. 102] Pourquoi aurait-il inventé cette fable?
-Le secrétaire particulier de l'ambassadeur des ÉtatsUnis était alors M. Mac-Kean, (1) nommé à plusieurs
+Le secrétaire particulier de l'ambassadeur des États-Unis était alors M. Mac-Kean, (1) nommé à plusieurs
 reprises par M. Washburne dans la brochure relatant
 ses démarches auprès de la Commune, en vue de l'élargissement de l'archevêque de Paris.
 M. Mac-Kean, qui avait accompagné M. Washburne
@@ -3344,7 +3343,7 @@ faire rejeter la pièce.
 as chirure n'a laissé subsister que les lettres éal, très nettes.
 Ce n'est pas ial, mais éal, l'é avec boucle et accent.
 Or, depuis le samedi 19 mai, nous ne sommes plus en
-Florëal, mais en Prairial. Les otages ont été exécutés, non
+Floréal, mais en Prairial. Les otages ont été exécutés, non
 pas en Floréal, mais les 5 et 7 Prairial (mercredi 24 à la Roquette, vendredi 26 à la rue Haxo).
 Rigault n'aurait certainement pas commis cette faute
 grave de faire mentir le calendrier révolutionnaire.
@@ -3443,7 +3442,7 @@ confronté l'écriture et la signature avec d'autres pièces
 émanant de R. Rigault.
 
 (1) Cest bien en effet l'original (et non une reproduction) que
-possède M. Sombardier. Il a bien voulu, fort aïmablement, me
+possède M. Sombardier. Il a bien voulu, fort aimablement, me
 l'écrire, en réponse à la demande que je lui avais adressée. Il me
 renouvelle l'affirmation que les fragments de l'ordre à Latronche
 furent découverts, dans le courant de l'automne 1871, parmi l'emballage de pièces de draperie que renvoyait à Vienne un négociant parisien de la place des Victoires. Le document fut communiqué par M. A. Jullien, manufacturier, à lAutographe, qui, après
@@ -3707,7 +3706,7 @@ enfin la place Voltaire.
 Il était environ quatre heures quand nous traversâmes
 la place, pleine de bataillons, prêts à partir aux avancées.
 
-Nous croisàmes le groupe qui, à ce moment même, conduisait Beaufort au mur où il fut fusillé. Nous le vîmes, au
+Nous croisâmes le groupe qui, à ce moment même, conduisait Beaufort au mur où il fut fusillé. Nous le vîmes, au
 milieu d'une foule exaspérée, l'uniforme déchiré, la poitrine nue... (1)
 
 ressort du récit de Camelinat que Beaufort aurait été fusillé
@@ -3947,7 +3946,7 @@ Connaissant (?) leurs amours entières,
 Les moineaux, ces parisiens,
 ï Cancanent comme des portières,
 
-À NE AU -Brochant sur mille et mille riens. 11724
+À NE AU -Brochant sur mille et mille riens.
 
 [p. 137] Mais les légères alouettes
 Allant se perdre dans le ciel,

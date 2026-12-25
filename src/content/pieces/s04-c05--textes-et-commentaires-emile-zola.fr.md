@@ -204,7 +204,7 @@ d'aujourd'hui, au lieu d'être comme jadis parquées dans une
 case étroite de la ruche sociale, s'irradient dans la société
 tout entière; puisqu'on les peut considérer chacune, sans
 forcer l'artifice, comme une société en petit, où la grande
-se résume et s'abrège, il incorporera dans ses RougonMacquart l'effectif total des représentants d'une époque, et,
+se résume et s'abrège, il incorporera dans ses Rougon-Macquart l'effectif total des représentants d'une époque, et,
 en racontant leur histoire intime, il racontera celle de la
 France durant un quart de siècle.
 
@@ -898,7 +898,7 @@ est sans aucun doute un des plus beaux monuments
 littéraires que nous ayons, et je me permets d'y
 insister.
 
-Je ne connais rien, même dans Les Chätiments, qui
+Je ne connais rien, même dans Les Châtiments, qui
 soit aussi beau que cette architecture d'accusations,
 que ces J'accuse alignés comme des strophes. C'était
 de la belle prophétie, puisque la prophétie humaine ne
@@ -1029,7 +1029,7 @@ s'ils produisent beaucoup et ne consomment guère, ils
 enrichiront le domaine commun de l'humanité. » Je
 donne ce raisonnement pour ce qu'il vaut: il est provisoirement, grossièrement, moyennement exact.
 
-Si l'on admet ce raisonnement provisoire, la difliculté
+Si l'on admet ce raisonnement provisoire, la difficulté
 redoutable apparaît: l'enfantement ne se justifie socialement que par ce que les enfants seront dans la cité. Or
 on est rigoureusement assuré que les enfants demanderont à la cité les moyens de leur éducation, mais on ne
 sait pas quel travail les enfants donneront à la cité. Il
@@ -1093,7 +1093,7 @@ une ancienne humanité.
 Mieux vaut sans doute une ancienne humanité saine
 qu'une ancienne humanité malade. Il n'en est pas moins
 vrai que cet Ambroise, qui dispose agréablement des
-surprises pour les fêtes villageoïises, pour les noces de
+surprises pour les fêtes villageoises, pour les noces de
 diamant, est un homme redoutable:
 « La fortune d'Ambroise s'était décuplée en dix ans.
 À quarante-cinq ans à peine, il régnait sur le marché
@@ -1144,7 +1144,7 @@ son poème: « Déesse Vénus, mère des Énéades, volupté
 des hommes et des dieux... » continue assez vite, et
 assez bien: « Alors que la vie humaine gisait salement
 sous les yeux, écrasée sur terre sous la lourde religion,
-qui des régions du ciel montrait la tête, menaçante audessus des mortels par l'horreur de son aspect, pour la
+qui des régions du ciel montrait la tête, menaçante au-dessus des mortels par l'horreur de son aspect, pour la
 
 (1) Article cité.
 
@@ -1162,7 +1162,7 @@ n'était point seule à nourrir, la sève d'avril gonflait les
 labours, agitait les bois d'un frisson, soulevait les
 herbes hautes où elle était noyée. Et, sous elle, du sein
 de la terre en continuel enfantement, elle sentait bien
-ce flot qui la gagnait, qui l'emplissait, qui lui redonnaït
+ce flot qui la gagnait, qui l'emplissait, qui lui redonnait
 du lait, à mesure que le lait ruisselait de sa gorge. Et
 c'était là le flot de lait coulant par le monde, le flot
 d'éternelle vie pour l'éternelle moisson des êtres. Et,
@@ -1215,7 +1215,7 @@ donne pour fonder sa race. Or il est permis de dire que
 la charité est impuissante, quand on l'a essayée sérieusement: il est permis de déclarer que tous les efforts
 donnés à la charité sont vains, sont perdus, mais à une
 condition: c'est que de la charité abandonnée on monte
-à une action plus eflicace, à la solidarité, mais non pas
+à une action plus efficace, à la solidarité, mais non pas
 que l'on redescende à la bourgeoise acquisition des
 richesses. Quand un bourgeois qui monte s'arrête à la
 charité, il s'arrête beaucoup trop tôt. Mais cela vaut
@@ -1269,7 +1269,7 @@ des biens. Ces Froment vivent en bourgeois. Denis,
 succédant à l'usine à son frère Blaise assassiné, veut
 cependant que l'on prélève « sur les bénéfices une pension pour Charlotte, la veuve ». (1) Et l'auteur estime
 que c'est par une honnêteté délicate. Parmi les « cent
-cinquants-huit enfants, petits-enfants, arrière-petitsenfants, sans compter quelques petits derniers-nés, ceux
+cinquants-huit enfants, petits-enfants, arrière-petits-enfants, sans compter quelques petits derniers-nés, ceux
 de la quatrième génération » (2) qui figurent uniformément au grand banquet des noces de diamant, il doit y
 avoir, si le livre est conforme aux réalités de la vie,
 sous l'apparente uniformité de la fète en commun, des
@@ -1285,7 +1285,7 @@ de place pour fonder, pour commander, pour être à son;
 ses sœurs, avant que son tour fût venu, avaient déjà
 pris toutes les terres environnantes, à ce point qu'il
 étouffait, menacé de famine, en quête du large champ
-rêvé, qu'il cultiveraït, où il moissonnerait son pain. »(1}
+rêvé, qu'il cultiverait, où il moissonnerait son pain. »(1}
 Or si un homme peut commander à des plaines illimitées, aucun homme ne peut labourer des plaines sans
 limites. C'est pour ne pas partager avec ses frères la
 terre labourable que Nicolas va chercher fortune au
@@ -1337,7 +1337,7 @@ Je demande ce que deviendront les Froment quand
 le Père et la Mère seront morts. S'ils ne font qu'une
 nation de plus parmi les nations, que m'importe? S'ils
 ne font qu'une jeune nation parmi les vieilles nations,
-que m'importe? Auront-ils des guerres civiles, aurontils entre eux l'horreur des guerres fraternelles? Mais
+que m'importe? Auront-ils des guerres civiles, auront-ils entre eux l'horreur des guerres fraternelles? Mais
 toutes les guerres ne sont-elles pas des guerres [p. 49] fraternelles? Et quand les Froment seront nombreux comme
 les Anglais, quand leur envahissement sera barré,
 feront-ils des expéditions pour passer le Vaal? Feront-ils
@@ -1558,13 +1558,13 @@ le laid comme le Dieu d'Aristoie ignorait le monde
 imparfait. Il est malsain que les enfants emportent
 et gardent dans leur mémoire l'image laide des ilotes
 ivres. Il est malsain que les enfants qui passent rue
-Souflot gardent dans leur mémoire les images d'ivrognerie que la maison Delagrave exposait derrière les
+Soufflot gardent dans leur mémoire les images d'ivrognerie que la maison Delagrave exposait derrière les
 barreaux de ses vitrines. Les images de la laideur sont
 laides. Les images de la laideur sont, en un sens, plus
 redoutables que la laideur même, étant pour ainsi dire
 authentiquées par ce que l'image dessinée ou l'image
 écrite a de définitif, d'officiel. En ce sens un ivrogne
-représenté sur un tableau scolaire enlaïdit plus gravement la mémoire et l'imagination des enfants qu'un
+représenté sur un tableau scolaire enlaidit plus gravement la mémoire et l'imagination des enfants qu'un
 ivrogne rencontré dans la rue. De même la plupart des
 
 anciens personnages de Zola sont d'une fréquentation
@@ -1656,7 +1656,7 @@ deuxième série.
 
 Vérité est en cours de publication dans Aurore depuis
 le mercredi septembre 1902; il paraîtra ensuite
-chez Fasquelle en un volume de la BibliothèqueCharpentier, à trois francs cinquante; nous annoncerons son apparition.
+chez Fasquelle en un volume de la Bibliothèque-Charpentier, à trois francs cinquante; nous annoncerons son apparition.
 
 Justice n'est pas fait.
 
@@ -1680,7 +1680,7 @@ francs cinquante. Elle y est précédée, au verso du fauxtitre, de la déclarat
 
 Ces pages ont paru dans l'Aurore, le 13 janvier 1898.
 
-Ce qu'on ignore, c'est qu'elles furent d'abord imprimées en une brochure, comme les deux Letires précédentes. (1) Au moment de mettre cette brochure en
+Ce qu'on ignore, c'est qu'elles furent d'abord imprimées en une brochure, comme les deux Lettres précédentes. (1) Au moment de mettre cette brochure en
 vente, la pensée me vint de donner à ma Lettre une
 publicité plus large, plus retentissante, en la publiant
 dans un journal. L'Aurore avait déjà pris parti, avec
@@ -1831,7 +1831,7 @@ terribles, de ces trahisons monstrueuses qui indignent
 l'Histoire; (2) et naturellement la nation s'incline. Il n'y
 a pas de châtiment assez sévère, elle applaudira à la
 dégradation publique, elle voudra que le coupable reste
-sur son rocher d'infamie, dévoré par le remords. Estce donc vrai, les choses indicibles, les choses dangereuses, capables de mettre l'Europe en flammes, qu'on
+sur son rocher d'infamie, dévoré par le remords. Est-ce donc vrai, les choses indicibles, les choses dangereuses, capables de mettre l'Europe en flammes, qu'on
 a dû enterrer soigneusement derrière ce huis clos? Non!
 il n'y a eu, derrière, que les imaginations romanesques
 et démentes du commandant du Paty de Clam. Tout
@@ -1976,7 +1976,7 @@ il est des secrets qu'il ne fait pas bon d'avoir surpris.
 À Paris, la vérité marchait, irrésistible, et l'on sait de
 quelle façon l'orage attendu éclata.M. Mathieu Dreyfus
 dénonça le commandant Esterhazy comme le véritable
-auteur du bordereau, au moment où M. ScheurerKestner allait déposer, entre les mains du garde des
+auteur du bordereau, au moment où M. Scheurer-Kestner allait déposer, entre les mains du garde des
 sceaux, une demande en revision du procès. Et c'est ici
 que le commandant Esterhazy paraît. Des témoignages
 le montrent d'abord affolé, prêt au suicide ou à la fuite.
@@ -2128,7 +2128,7 @@ la fripouille de Paris, de sorte que voilà la fripouille
 qui triomphe insolemment, dans la défaite du droit et
 de la simple probité. C'est un crime d'avoir accusé de
 troubler la France ceux qui la veulent généreuse, à la
-tête des nations libres et justes, lorsqu'on ourdit soimême l'impudent complot d'imposer l'erreur, devant le
+tête des nations libres et justes, lorsqu'on ourdit soi-même l'impudent complot d'imposer l'erreur, devant le
 monde entier. C'est un crime d'égarer l'opinion, d'utiliser pour une besogne de mort celle opinion qu'on a
 pervertie, (1) jusqu'à la faire délirer. C'est un crime
 d'empoisonner les petits et les humbles, d'exaspérer
@@ -2285,7 +2285,7 @@ Page 69, ligne 17: l'Histoire, et naturellement, la
 
 nation.
 
-Page 72, ligne 26: que le bordereau füût….;
+Page 72, ligne 26: que le bordereau fût….;
 
 Page 74, ligne 6: de plus en plus loin, jusqu'en..;
 
@@ -2542,7 +2542,7 @@ ont des nerfs sensibles de jeune fille. Il est bien évident que
 mon œuvre appartient à mes juges, et qu'ils peuvent la
 trouver nauséabonde sans que j'aie le droit de réclamer.
 Ce dont je me plains, c'est que pas un des pudiques journalistes qui ont rougi en lisant Thérèse Raquin ne me
-paraît avoir compris ce roman. S'ils l'avaient compris, peutêtre auraient-ils rougi davantage, mais au moins je goûterais à cette heure l'intime satisfaction de les voir écœurés
+paraît avoir compris ce roman. S'ils l'avaient compris, peut-être auraient-ils rougi davantage, mais au moins je goûterais à cette heure l'intime satisfaction de les voir écœurés
 à juste titre. Rien n'est plus irritant que d'entendre d'honnêtes écrivains crier à la dépravation, lorsqu'on est intimement persuadé qu'ils crient cela sans savoir à propos de
 quoi ils le crient.
 
@@ -2945,7 +2945,7 @@ Les documents humains ; ;
 Les frères Zemganno.—1.La Préface;
 Le Livre ;
 Le Réalisme ;
-Les chroniques de SainteBeuve:
+Les chroniques de Sainte-Beuve:
 — Hector Berlioz:
 II. — Chaudes-Aigues et Balzac;
 UT. — Jules Janin et Balzac;
@@ -3069,7 +3069,7 @@ complète en un volume, 422 pages;
 Les études que je réunis aujourd'hui ont toutes paru dans
 le Messager de l'Europe, une revue de Saint-Pétersbourg,
 à laquelle j'envoyais une correspondance mensuelle.
-Plusieurs sont insuflisantes, entre autres l'étude sur
+Plusieurs sont insuffisantes, entre autres l'étude sur
 Musset. Si je les publie en volume, c'est uniquement pour
 ne rien supprimer de la campagne littéraire que j'ai faite
 en Russie. D'ailleurs elles se tiennent, et même dans les
@@ -3365,7 +3365,7 @@ Raquin jusqu'au bout, dans une stupeur pleine de malaise,
 et, s'il n'a protesté que par deux ou trois coups de sifflet
 timides, c'est, m'a-t-on dit plus tard, que je l'avais rendu
 malade. On a laissé passer les Héritiers Rabourdin sans trop
-les bousculer; pour cette fois, le mépris suflisait sans
+les bousculer; pour cette fois, le mépris suffisait sans
 doute, Quant au Bouton de Rose, il a soulevé de telles clameurs, de telles huées, un déchaînement de fureur si tempêtueux, que l'artiste, chargé de dire mon nom, a dû le lancer au petit bonheur, dans l'orage. Une partie de la salle
 hurlait: « Pas l'auteur! pas l'auteur! » Mon nom aurait été
 
@@ -3379,7 +3379,7 @@ Un jour, je compte en secouer la poussière et faire un petit
 travail. Certaines citations, avec le temps, pourront prendre
 de l'intérêt.
 
-Voilà les faits. J'ai voulu les constater et dresser moimême le procès-verbal. Lorsque j'ai commencé à écrire mes
+Voilà les faits. J'ai voulu les constater et dresser moi-même le procès-verbal. Lorsque j'ai commencé à écrire mes
 romans, il y a eu contre eux, dans le publie et dans la
 presse, des violences pareilles. Pendant dix années, on m'a
 traité en paria: ni talent d'aucune sorte, ni même de la
@@ -3410,12 +3410,12 @@ et de la critique à mon égard, c'est une appréciation plus
 nette et plus juste de ce que je suis et de ce que je veux.
 J'ai beaucoup d'entêtement et de patience. On a bien fini
 par lire mes romans, on finira par écouter mes pièces.
-pour la première fois à Paris, sur le théâtre de la Renaïssance, le 11 juillet 1873;
+pour la première fois à Paris, sur le théâtre de la Renaissance, le 11 juillet 1873;
 Les Héritiers Rabourdin, comédie en trois actes,
 représentée pour la première fois, à Paris, sur le théâtre
 Cluny, le 3 novembre 1874;
 Le Bouton de rose, comédie en trois actes, représentée
-pour la première fois, à Paris, sur le théâtre du PalaisRoyal, le 6 mai 1878.
+pour la première fois, à Paris, sur le théâtre du Palais-Royal, le 6 mai 1878.
 
 [p. 121] EN COLLABORATION
 
@@ -3467,7 +3467,7 @@ Conçu il y a trois ans, alors que Zola proscrit, outragé
 dans les siens, presque déchu de la qualité de citoyen
 français, attendait dans un silence voulu et douloureux
 l'heure de la justice, ce travail n'était pas destiné à la
-publicité; il devait être offert à l'auteur des RougonMacquart en un exemplaire unique, comme l'hommage tout
+publicité; il devait être offert à l'auteur des Rougon-Macquart en un exemplaire unique, comme l'hommage tout
 personnel d'un passant, d'un admirateur inconnu. Mais,
 après examen, on a pensé que le public et le monde littéraire accueilleraient avec faveur cette sorte de table
 analytique, véritable annexe utile à tous ceux qui, désormais, voudront étudier rationnellement « Histoire naturelle et sociale d'une famille sous le second Empire ». Si,
@@ -3563,7 +3563,7 @@ l'empereur se précisera à nos yeux, d'abord dans tout l'éclat:
 d'un bal officiel aux Tuileries avec Renée Saccard, puis à
 Compiègne et à Saint-Cloud avec Clorinde; le major Bouroche nous le montrera à Reims, la face très pâle, les yeux
 vacillants; et, dès lors, Napoléon III, incarnation du régime
-où se sont développés et satisfaits Les appétits des RougonMacquart, nous suivra comme un fantôme. Nous le retrouverons au Chêne-Populeux, chez le notaire Desroches; le
+où se sont développés et satisfaits Les appétits des Rougon-Macquart, nous suivra comme un fantôme. Nous le retrouverons au Chêne-Populeux, chez le notaire Desroches; le
 fabricant Delaherche notera son allure silencieuse et morne
 à la ferme de Baybel et sur la route de Balan; la petite
 Rose, fille du concierge de la sous-préfecture de Sedan,
@@ -3661,7 +3661,7 @@ la scène de l'Académie Nationale de Musique, le
 
 [p. 129] L'Ouragan, drame lyrique en quatre actes, poème de
 Émire ZocA, musique de Arrrep BRUNEAU, représenté
-pour la première fois sur le Théâtre National de l'OpéraComique, le 29 avril 1907; le poème, un volume grand
+pour la première fois sur le Théâtre National de l'Opéra-Comique, le 29 avril 1907; le poème, un volume grand
 de 54 pages, Paris, Fasquelle, 1901, un franc
 
 Le Rêve, drame lyrique en quatre actes, huit tableaux, d'après le roman de ÉmIre ZoLA, poème de
@@ -3673,7 +3673,7 @@ de 66 pages, Fasquelle, sans date, un franc
 
 L'Attaque du Moulin, drame lyrique en quatre
 actes, d'après Émixe ZoLA, poème de Louis GALLET,
-musique de ALFRED BRUNEAU, représenté, pour la première fois, à Paris, sur le Théâtre national de l'OpéraComique, le 23 novembre 1893, direction de M. Léon
+musique de ALFRED BRUNEAU, représenté, pour la première fois, à Paris, sur le Théâtre national de l'Opéra-Comique, le 23 novembre 1893, direction de M. Léon
 Carvazno; le poème, un volume grand de
 66 pages, Paris, Fasquelle, 1894, un franc
 
@@ -3863,7 +3863,7 @@ démarche du célèbre tribun. Je n'y avais pas assisté.
 M. de Pressensé en fut témoin. Quand le citoyen Jaurès
 couvrit de fange l'homme qu'il avait sollicité, pour le
 punir de son refus, M. de Pressensé me fit comprendre
-limmoralité de cette conduite et me dit: « N'en ferezvous pas justice? »
+limmoralité de cette conduite et me dit: « N'en ferez-vous pas justice? »
 
 Antérieurement, déjà, M. de Pressensé m'avait
 adressé une invitation analogue. M. le colonel de Saxcé

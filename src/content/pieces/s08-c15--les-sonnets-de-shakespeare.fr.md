@@ -295,7 +295,7 @@ Je vis ou je crus voir que vos beautés sans art
 Surpassaient la stérile offrande d'un poète.
 Et j'ai laissé dormir ma Muse, en votre honneur: Et
 Vous seul et c'est assez pour afficher la honte
-Et l'impuissant effort d'un banal crayonneur 41410
+Et l'impuissant effort d'un banal crayonneur
 A figurer la somme où vos trésors se comptent.
 Ce silence, vous me l'imputez à péché;
 Mais, c'est ma gloire à moi si mes accents succombent;
@@ -769,7 +769,7 @@ Il semble toujours voir, mais il est aveuglé.
 À l'âme qui s'enquiert, les formes qui le frappent
 D''oiseaux ou de corolle, il ne les transmet plus
 Sa vision ne retient plus ce qu'elle attrape;
-L'esprit reste étranger à ses objets confus. 4120
+L'esprit reste étranger à ses objets confus.
 Trouve-t-il une vue ou très douce ou très rude,
 Des visages exquis, les êtres les plus laids,
 L'ombre ou le jour, la mer, les monts, la solitude,
@@ -855,7 +855,7 @@ Et de là j'ai tiré la leçon qui m'absout:
 Remèdes sont poisons quand on souffre de vous.
 
 [p. 157] Je me suis abreuvé des larmes de sirène
-Que distillaient les flancs d'alambies infernaux!
+Que distillaient les flancs d'alambics infernaux!
 La haine armant l'amour, l'amour armant la haine,
 J'ai perdu, croyant vaincre en ces sanglants assauts!
 Mon cœur, en qui sourdait félicité bénite,
@@ -989,7 +989,7 @@ Mais la brune à présent à la blonde succède: ‘Si
 Le Beau s'abâtardit de cheveux empruntés!
 Depuis que chaque femme, en grimant la nature,
 Embellit la laideur du masque faux de l'art,
-Sans honneur et sans nom le Beau se voit exclure "100
+Sans honneur et sans nom le Beau se voit exclure
 De ses temples sacrés et honnir en bâtard.
 Les cheveux de ma mie ont le noir du corbeau;
 Ses yeux portent le deuil, vêtus des mêmes teintes,
@@ -1156,7 +1156,7 @@ En ce golfe d'erreur où tous les hommes rament,:1104
 Ont mouillé dans la nuit, pourquoi de tes cils faux 1408
 As-tu forgé des crocs où suspendre mon âme?
 
-; Pourquoi vois-tu, mon cœur, un domaine privé 17108
+; Pourquoi vois-tu, mon cœur, un domaine privé
 En ce pré communal ouvert à tout le monde?
 Pourquoi nier faits éclatants, yeux dépravés,
 Et vouloir mettre un masque beau sur face immonde?
@@ -1355,7 +1355,7 @@ Tu me fais démentir ma propre clairvoyance
 
 Et jurer que le jour au soleil ne doit rien.
 D'où vient ce gracieux accord de forces viles?
-“148 D'où vient que le rebut de tes faits les plus noirs
+D'où vient que le rebut de tes faits les plus noirs
 Contient tant d'excellence et de vigueur habile?
 
 Plus claire est ta noirceur que blancheur du devoir!
@@ -1445,7 +1445,7 @@ envoyés aux souscripteurs dans des enveloppes-sacs.
 L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui suit
 l'achèvement de cette série; ainsi jusqu'au 31 décembre
-1906 on pouvait encore avoir pour vingt francs les dixneuf cahiers de la septième série complète.;
+1906 on pouvait encore avoir pour vingt francs les dix-neuf cahiers de la septième série complète.;
 A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins
 au total des prix marqués; ainsi depuis le premier

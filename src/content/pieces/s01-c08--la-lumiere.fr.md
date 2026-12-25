@@ -288,7 +288,7 @@ l'Univers grec, près de Tarente, Pythagore enseigna
 par des lois immuables.
 — Pythagore! le plus singulier de ces Sages, en
 vérité: ne croyait-il pas que le Nombre était la
-réalité suprème de l'Univers — 4 fut juste — 7 fut
+réalité suprême de l'Univers — 4 fut juste — 7 fut
 sacré — l'octave fut l'accord parfait.
 — Les astres, en tournant, donnaient une note.
 
@@ -328,7 +328,7 @@ Florence? —
 
 Cela est impossible.
 
-Ils suivirent la crête des monts et ne traversérent
+Ils suivirent la crête des monts et ne traversèrent
 pas la ville des musées. Majorel voulait éviter
 à l'aveugle des regrets.
 
@@ -359,7 +359,7 @@ voulut deviner l'énigme d'une fresque de Giotto.,
 Sur les murs était représentée cette légende si populaire du Moyen-Age: Un roi, une reine suivis de
 toute leur cour, arrivaient à cheval sur une place
 où des échevins faisaient pendre un homme. Le roi
-et la reine intercédérent pour le misérable.
+et la reine intercédèrent pour le misérable.
 Les Échevins répondirent brutalement
 . — Cet homme a mérité d'être pendu; il sera pendu
 à moins que vous ne rachetiez sa vie pour cent
@@ -496,12 +496,12 @@ La barque du pilote avait abordé le navire qui
 avançait très lentement. Clément entendit arrimer
 une passerelle et dans la foule des voyageurs qui «
 descendaient, il sentit autour de son cou la forte
-étreinte de deux bras. Des larmes jaillies d'une +138
+étreinte de deux bras. Des larmes jaillies d'une
 source profonde sortirent de ses yeux. Il rendit à sa
 mère tous ses baisers.
 — Montre tes yeux. Ils sont toujours beaux. Si tu
 savais comme j'ai désiré les revoir, souvent ils me
-sont apparus dans leur sérénité vraie, mais parfois 24008
+sont apparus dans leur sérénité vraie, mais parfois
 ils m'ont regardée avec mélancolie, et il y a des jours
 où ils m'ont regardée avec haine. M'as-tu souvent
 reproché, en toi-même, de t'avoir abandonné?
@@ -538,7 +538,7 @@ moi les prières du matin et du soir. Laissez-nous
 tous les deux, vous, qui n'avez pas su défendre
 l'âme que je vous avais confiée, et vous, qui me
 l'avez volée. Vous m'avez trompée tous les deux.
-— Mère, ne soyez pas injuste pour ces deux hommes. Ils m'aiment de tout leur cœur. Ils m'ont peutêtre trop aimé.
+— Mère, ne soyez pas injuste pour ces deux hommes. Ils m'aiment de tout leur cœur. Ils m'ont peut-être trop aimé.
 Reims et Majorel s'éloignèrent ensemble, et pour
 la première fois depuis le temps lointain où ils
 vivaient à l'Université, ils se sentirent l'un pour

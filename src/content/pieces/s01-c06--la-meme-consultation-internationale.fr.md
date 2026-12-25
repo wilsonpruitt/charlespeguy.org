@@ -806,7 +806,7 @@ cette réponse:
 
 Paul Singer, député socialiste au Reichstag depuis 1884, représente
 
-la sixième circonscription de Berlin. Singer est un des porteparole les plus remarquables de la Social-Démocratie allemande,
+la sixième circonscription de Berlin. Singer est un des porte-parole les plus remarquables de la Social-Démocratie allemande,
 un de ses membres les plus influents. Il préside régulièrement tous
 les Congrès du parti avec un tact et une impartialité reconnus par
 tous, Ses discours au Reichstag sont toujours très remarqués par les

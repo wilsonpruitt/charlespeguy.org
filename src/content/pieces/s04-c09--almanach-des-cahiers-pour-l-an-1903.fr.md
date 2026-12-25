@@ -372,7 +372,7 @@ et leur demander de venir bien exactement à la réunion
 Je reçus cette réponse:
 Mon cher ami,
 Je vous serais reconnaissant de me signer un chèque
-de trois cents francs (ci-joint le carnet) et, au paragraphe deux, je vous prie de recevoir l'annonce oflicielle
+de trois cents francs (ci-joint le carnet) et, au paragraphe deux, je vous prie de recevoir l'annonce officielle
 de mon mariage, qui aura lieu samedi prochain. Je
 
 regrette d'être forcé de m'en tenir là et de ne pouvoir y
@@ -792,7 +792,7 @@ J'ajoute que je suis personnellement ravi d'être conjoint à de bons b....f....
 
 Cordialement,
 
-Villa Maurice à Saint-Malo ou hôtel DuguayTrouin à Paramé..
+Villa Maurice à Saint-Malo ou hôtel Duguay-Trouin à Paramé..
 
 Cette lettre nous faisait une obligation de contracter
 pour les Journaux au même titre que pour nous. Nous
@@ -956,7 +956,7 @@ avons reçu hier de vous une lettre de plaisanteries
 C'était une rupture sans phrases.
 
 Cependant, pour épuiser tous les moyens doux, je fis
-faire par M. Boivin une dernière démarche. M. Boïvin
+faire par M. Boivin une dernière démarche. M. Boivin
 dont M. Péguy prenait si chaudement la défense qu'il
 nous accusait de vouloir opérer à son détriment un
 « coup de force », M. Boivin m'écrivait le 16 juillet,
@@ -1062,8 +1062,8 @@ digne d'être cloué au même pilori qu'eux.
 
 Certaines personnes me conseillaient de vous « payer
 de la même monnoie ». J'ai bec et ongles et je crois que
-ce n'était pas au-dessus de mes moyens; mais, voyezvous, à mon âge, on ne se refait plus: bien que, selon
-vous, je ne sois qu'un grossier pornographe, j'ai conservé cependant assez de dignité et de respect de moimême pour me croire plus honoré d'être parmi les
+ce n'était pas au-dessus de mes moyens; mais, voyez-vous, à mon âge, on ne se refait plus: bien que, selon
+vous, je ne sois qu'un grossier pornographe, j'ai conservé cependant assez de dignité et de respect de moi-même pour me croire plus honoré d'être parmi les
 insultés que parmi les insulteurs. C'est une habitude
 que j'ai prise pendant l'affaire Dreyfus; vous, Monsieur,
 vous avez changé de camp.
@@ -1174,7 +1174,7 @@ mais, dès le premier jour, il apprit par une dépêche que
 les mineurs de la compagnie de l'Escarpelle, à Dorignies
 (Nord), s'étaient mis en grève, au nombre de 500 environ, sans attendre sa décision. Les délégués de la
 région du Nord au congrès adressèrent en hâte à Dorignies une dépêche sommant les ouvriers de reprendre le
-travail. La réponse parvint à deux heures de l'aprèsmidi: les ouvriers refusaient de se remettre au travail
+travail. La réponse parvint à deux heures de l'après-midi: les ouvriers refusaient de se remettre au travail
 et suppliaient le congrès de prendre une décision immédiate sur la grève générale. Un membre du syndicat du
 Pas-de-Calais se rendit à Dorignies, le 25 septembre, et
 tenta vainement de faire changer la résolution des grévistes. Le 27, alors que le Congrès, après avoir voté à
@@ -1253,7 +1253,7 @@ délai pour consulter leurs conseils d'administration.
 
 Le 19 octobre, la grève atteignit son maximum d'intensité. Elle était générale dans 11 départements; on
 comptait 111.266 grévistes, appartenant à 51 compagnies. Après le Nord et le Pas-de-Calais, la Loire et le
-bassin du Cantal, du Puy-de-Dôme et de la HauteLoire, où les ouvriers n'avaient pas attendu la décision
+bassin du Cantal, du Puy-de-Dôme et de la Haute-Loire, où les ouvriers n'avaient pas attendu la décision
 du comité national, les Bouches-du-Rhône, le Gard, le
 Tarn, avaient cessé le travail le 9 octobre, l'Allier, le
 
@@ -1586,7 +1586,7 @@ renseignements officiels et mensongers de notre presse
 et de nos grandes revues s'étonneront qu'un civilisé,
 qu'un Français, puisse regretter de ne pouvoir légalement battre l'Annamite à la « cadouille », — « faire
 voltiger en l'air à coups de rotin les lambeaux de la
-chair » de l'indigène. Mais ceux qui ont visité l'IndoChine, et qui y ont vu le Français maltraiter systématiquement l'Annamite, retrouveront dans l'article cité
+chair » de l'indigène. Mais ceux qui ont visité l'Indo-Chine, et qui y ont vu le Français maltraiter systématiquement l'Annamite, retrouveront dans l'article cité
 l'expression brutale et naïve du sentiment presque
 général des colons. On devine par quelles violences,
 par quelles cruautés se manifeste un pareil état d'esprit.

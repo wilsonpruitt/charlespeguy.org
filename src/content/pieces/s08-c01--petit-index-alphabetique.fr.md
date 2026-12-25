@@ -329,7 +329,7 @@ le congrès de Dresde, — textes et documents, — septembre
 L'Afjaire Dreyfus, — textes et documents (1-1, 5 janvier
 1900, un cahier en voie d'épuisement.... dix francs
 1901, un Cahier en voie d'épuisement... huit francs
-— — docteur Oÿon, — précis de l'affaire Dreyfus,
+— — docteur Oyon, — précis de l'affaire Dreyfus,
 lettre à un ami qui ne sait pas, préface d'Anatole France,
 éditions de Pages libres, annonce (IV-13, mardi 24 février
 
@@ -654,7 +654,7 @@ cahiers....! un franc cinquante 334 Paul Mantoux, — Intellectuels et socialism
 Marcel, — par Pierre Baudouin, — premier dialogue de la
 cité harmonieuse, juin 1898.............. deux francs
 à Ludovic Marchand, — Jean Grave et Urbain Gohier, dos- ne
-AE] Eddy Marix, — la tragédie de Tristan et Iseut, — einq DUR
+AE] Eddy Marix, — la tragédie de Tristan et Iseut, — cinq DUR
 Clément Marot, — une réponse à L. Maillard (IV-3, mardi
 Dit monsieur Matou et les circonstances de sa vie, — de René
 Salomé, — avec le portrait authentique de M. Matou (IV-8, Si
@@ -1188,7 +1188,7 @@ le Triomphe de la Raison, — trois actes, de Romain
 [p. 53] Le tragédie de Tristan et Iseut, — cinq actes, — de Eddy
 4 note sur Le roman de Tristan et Iseut, de Joseph Bédier
 Heureux qui comme Ulysse, — de Jean Schlumberger
-È Sociélé des Universités Populaires, — annonce (I-14,
+È Société des Universités Populaires, — annonce (I-14,
 les Universités Populaires et le mouvement ouvrier, — par;
 À Charles Guieysse jeudi 15 octobre 1901, un france
 La les Universités Populaires, 1 900-1901, — 1. — Paris et ban-

@@ -32,7 +32,7 @@ Et si l'on te demande où gisent tous tes charmes, 3 il
 te Et l'ancienne vigueur de tes jours défleuris,
 Oser montrer tes yeux ravinés par les larmes
 Sera te mettre en butte à l'affront qui meurtrit.
-Combien plus de louange orneraït ton courage
+Combien plus de louange ornerait ton courage
 Si tu pouvais répondre: « Il est, ce fils, à moi;
 Il vient solder mon compte, excuser mon grand âge, »
 — Fils dont la beauté veut qu'il soit sorti de toi!
@@ -149,7 +149,7 @@ Qui contre soi descend au meurtre le plus bas. “is
 
 NE [p. 22] Avoue, ingrat, que c'est n avoir aucun amour
 
-1100 Que de montrer pour soi si mince prévoyance; a
+Que de montrer pour soi si mince prévoyance; a
 On t'adore à la ville, on t'adore à la cour,
 
 Mais il est clair que toi, tu n'es qu'indifférence. Si À
@@ -638,7 +638,7 @@ Quand sur lui tu répands les flots sacrés de l'art?
 Sois la dixième Muse, Ami, dix fois plus tendre
 Que les Neuf d'autrefois, chères aux ménestrels, "+1
 te Et donne à ton poète aimé, pour le défendre
-Des embüches du Temps, les nombres éternels. Ni
+Des embûches du Temps, les nombres éternels. Ni
 À Si mon humble vers plaît à ces jours curieux,
 mA) A moi la peine, à toi le laurier glorieux!
 [p. 51] MARNE
@@ -676,8 +676,8 @@ a ENTRER
 
 [p. 53] Tous ces mignons péchés que commet le caprice:
 Quand je me trouve absent de ton cœur oublieux
-Es. -Voni bien à ton printemps, à ta beauté complice,
-Car la tentation suit tes pas en tous lieux. Etre si tendre, c'est vouloir qu'on vous séduise; “560
+Es. -Vont bien à ton printemps, à ta beauté complice,
+Car la tentation suit tes pas en tous lieux. Etre si tendre, c'est vouloir qu'on vous séduise;
 Être si beau, c'est inviter aux doux assauts;
 Quel fils de femme fuit femme qui le courtise LICE
 5108 Et, par dédain, la force à brûler ses vaisseaux? ns.
@@ -718,7 +718,7 @@ Dans l'ombre et te révèle à mes regards sans vue!
 OR! si mes yeux, comblés de tes rayons bénis,
 Pouvaient te voir surgir dans la lumière vive,
 
-Toi qui, dans la nuit morte, apporte aux yeux ternis 11728
+Toi qui, dans la nuit morte, apporte aux yeux ternis
 
 Le fantôme imparfait d'une beauté fictive! 1084
 
@@ -789,7 +789,7 @@ Mes plus menus bijoux sous de très forts verroux;
 En un repos tranquille ils sont, pour mon usage,
 Sauvés des ravisseurs par des gardiens jaloux.
 Toi, près de qui joyaux ne sont que bagatelles,
-Toi, suprème délice et suprême douleur,
+Toi, suprême délice et suprême douleur,
 Toi, le plus cher souci qui toujours me harcèle,;
 Toi, je te laisse en proie aux plus abjects voleurs!
 Toi, point ne t'enfermai dans aucuns de mes coffres, ne À
@@ -1011,7 +1011,7 @@ C'est un autre moi-même, Ami, que j'adorais!
 
 [p. 75] Sur mon amour comme sur moi la main perfide
 Du Temps va s'alourdir, l'écraser, le meurtrir, (
-L'Heure draïner son sang, herser son front de rides,
+L'Heure drainer son sang, herser son front de rides,
 Et son jeune matin, d'un souple élan, gravir
 Les sommets escarpés de la nuit vieillissante;
 Et toutes les beautés dont il était le roi
@@ -1059,7 +1059,7 @@ Ne rende à mon amour la vie avec la gloire!
 
 [p. 78] de tout j'aspire au repos de la mort;
 
-500, 15 Las de voir la vertu vivre déguenillée,
+Las de voir la vertu vivre déguenillée,
 La nullité drapée en ses oripeaux d'or, Ne
 ; Et la plus pure foi méchamment violée;
 MA Et l'argent de l'honneur au déshonneur payé,

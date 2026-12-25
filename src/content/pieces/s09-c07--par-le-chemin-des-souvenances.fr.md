@@ -1335,7 +1335,7 @@ Monique, Agnès et vous, Sylvie, sœurs libertines; à
 Et qui cachiez dans vos tiroirs de quoi farder:
 Vos jolis dessous d'yeux et vos lèvres hautaines,
 Avec des almanachs grivois et des mitaines
-En fils de soie que prohibaïent les règlements,
+En fils de soie que prohibaient les règlements,
 Vous vous glissez encore sous les arceaux romans
 Du dortoir à piliers que vous disiez gothique.
 
@@ -1376,7 +1376,7 @@ Il était membre de l'Académie française,
 Pour avoir fait de petits vers, étant abbé.
 
 Monique, Agnès et vous, Sylvie, les scarabées
-Aïlés, les sphinx, les bourdons passent repassent:
+Ailés, les sphinx, les bourdons passent repassent:
 Le long des avenues où vous jouiez aux grâces
 Et qu'envahit le flot des plantains et des ronces
 Entre les treillis verts qui ferment les quinconces.
@@ -1463,7 +1463,7 @@ polecilesttr Tout fil
 bon coteaux sont tracés d'un crayon ferme et sûr;;
 Qui sait bien où il va et qui craint les fissures CE A
 Ou les crochets dont d'autres lieux sont coutumiers; DES
-Leurs beaux flanes sont piqués de bouquets de pommiers
+Leurs beaux flancs sont piqués de bouquets de pommiers
 Dont les ombres bleuies s'arrondissent en dômes
 se Sur les labours cuivrés, les prairies et les chaumes. A
 Et la plaine, à leurs pieds s'étend, puis se redresse
@@ -1667,7 +1667,7 @@ Est apparue avec ses souliers mordorés,
 Sa robe en mousseline, ses gants blancs du Dimanche
 Qui se hissaient péniblement par dessus manches,
 Ses cheveux pommadés et son col.de dentelles,
-Une enfant qu'on nommait Mademoiselle Estelle
+Une enfant qu'on nommait Mademoiselle Est-elle
 Et dont le père était régisseur au château.
 Ses regards étaient doux, profonds, sentimentaux.
 Elle avait appris l'art vieillot des révérences

@@ -87,7 +87,7 @@ je pourrais les lire d'homme à homme, sincèrement.
 Nous venons de le faire, en première lecture, pour quelques passages d'une histoire qui est en effet une introduction naturelle aux Pensées. Pourrons-nous faire un
 
 jour les lectures suivantes, les deuxième, troisième et
-suivantes lectures, toujours plus approfondies. Feronsnous jamais quelque lecture qui soit définitive.
+suivantes lectures, toujours plus approfondies. Ferons-nous jamais quelque lecture qui soit définitive.
 
 — Je ne pense pas que jamais nos lectures soient
 finales. Et d'abord savons-nous ce que c'est que lire, et
@@ -960,7 +960,7 @@ Pour que sa mort ne puisse entacher la cité.
 Avez-vous un Sophocle, mon ami?
 
 [p. 33] — Sans doute, que j'en ai un, docteur.
-Nous cherchâämes longtemps le Sophocle que je
+Nous cherchâmes longtemps le Sophocle que je
 croyais avoir. Il n'y en avait pas.
 — Je vous demande pardon, docteur, d'avoir été ainsi
 présomptueux. Je croyais bien avoir un Sophocle. Je
@@ -974,7 +974,7 @@ seulement pas de me faire de mémoire une citation
 correcte. — Il est vrai.
 —
 Un bon souvenir ne vaut pas un bon texte. Quand
-vous irez à Paris vous achèterez pour quelques sous une 110 nt,
+vous irez à Paris vous achèterez pour quelques sous une
 petite édition classique nouvelle. —
 Je n'y manquerai pas. Ne confondons pas, docteur:
 avoir une représentation fidèle d'une statue ou d'un
@@ -983,7 +983,7 @@ opérations distinctes. Les identifier supposerait que la
 représentation d'une statue est une petite statue et que
 la représentation d'un texte est un petit texte. Beaucoup
 d'anciens se le sont représenté communément. Mais
-nous avons renoncé à ces psychologies un peu enfantines. Souvent je préfère la représentation que j'ai à l'objet lui-même, ce qui revient à dire que je préfère la 2120
+nous avons renoncé à ces psychologies un peu enfantines. Souvent je préfère la représentation que j'ai à l'objet lui-même, ce qui revient à dire que je préfère la
 représentation que j'ai dans ma mémoire, l'image où;.
 tous mes souvenirs ont travaillé, à la nouvelle pré-! 1800
 sentation que j'aurais. Mais si vous préférez les textes, 1794
@@ -1071,7 +1071,7 @@ Borée étant son père.
 Affrontaient le tonnerre
 Sur les monts orageux!
 Sur la glace, intrépide
-Et fière et plus rapide 71160
+Et fière et plus rapide
 Qu'un cheval furieux
 Elle allait sans rien craindre.
 La Parque sut atteindre
@@ -1101,7 +1101,7 @@ chœur vous paraissaient harmonieuses représentées sur
 la scène aux Français. Nul doute qu'elles ne fussent
 harmonieuses représentées devant les Athéniens. Mais
 j'ai peur que dès ce temps-là, mon ami, la maladie et
-la souffrance, la mort et l'exil ne fussent pas harmonieux aux misérables qui les enduraïent dans la réalité.
+la souffrance, la mort et l'exil ne fussent pas harmonieux aux misérables qui les enduraient dans la réalité.
 Il y a loin de la douleur tragique aux laideurs de la
 réalité. Vous n'avez pas oublié toutes les horreurs de
 l'histoire ancienne, les horreurs barbares, que les Hellènes ont connues, et, aussi, les horreurs helléniques,
@@ -1163,7 +1163,7 @@ convalescents. Puis c'est vous qui reviendrez chez moi.
 doivent aux moralistes. Revenez vite, monsieur l'honorable, revenez bientôt.
 — Je ne saurais, car j'ai beaucoup de commissions
 ) faire à Paris.
-— Hâtez-vous, monsieur le commissionnaire, hâtezvous, car j'attends mon cousin.
+— Hâtez-vous, monsieur le commissionnaire, hâtez-vous, car j'attends mon cousin.
 — Qui donc ce cousin?
 . — Et quand mon cousin est là, docteur, on ne peut
 plus causer tranquille. Mon cousin n'aimera pas beaucoup les lenteurs et les longueurs de nos dialectiques
@@ -1371,7 +1371,7 @@ délégués au Congrès général du 3 décembre.
 
 1— La lutte des classes et la conquête des pouvoirs publics.
 a) Dans quelle mesure, et conformément au principe de la
-latte de classe, base même de l'organisation du Parti, celuici peut-il participer au pouvoir dans la commune, le département et l'État?
+latte de classe, base même de l'organisation du Parti, celui-ci peut-il participer au pouvoir dans la commune, le département et l'État?
 
 Voies et moyens pour la conquête du pouvoir. Action
 politique {électorale ou révolutionnaire). Action économique
@@ -1385,7 +1385,7 @@ primordial de ne jamais perdre ni laisser perdre de vue en
 aucun cas, il ne s'ensuit pas nécessairement que la lutte
 des classes, elle-même, dans ses phases multiples et successives, soit réduite à une forme unique et à une méthode
 immuable. Plus logiquement, on peut penser qu'elle doit
-être adaptée aux conditions successives de milieu et de circonstances, pour sa plus grande eflicacité..
+être adaptée aux conditions successives de milieu et de circonstances, pour sa plus grande efficacité..
 Dans le milieu présent et dans les conditions où fonctionnent les pouvoirs publics en France par le mécanisme
 actuel du suffrage universel, il est logique d'admettre que
 l'introduction constante et incessante des militants socialistes dans tous les pouvoirs publics sans distinction —

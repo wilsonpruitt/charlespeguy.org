@@ -230,7 +230,7 @@ le parti radical s'approprie une partie de notre programme
 en se découvrant un programme économique, afin que lors
 des élections une confusion funeste au socialisme ne puisse
 pas s'établir. »
-Moxxier, au nom de la fédération du Nord et du Pas-deCalais, demande la clôture de la discussion générale après
+Moxxier, au nom de la fédération du Nord et du Pas-de-Calais, demande la clôture de la discussion générale après
 que trois orateurs encore auront pris la parole; il demande
 aussi que la commission ait un rapporteur de la majorité et
 un rapporteur de la minorité.
@@ -302,7 +302,7 @@ La proposition De la Porte est en conséquence renvoyée
 heures.
 
 du Haut-Rhin et du Doubs, considérant que la proposition
-De la Porte est primordiale, demande que eette proposition
+De la Porte est primordiale, demande que cette proposition
 soit examinée avant tout et que le Congrès s'ajourne
 jusqu'à ce que la commission ait apporté ses conclusions.
 
@@ -727,13 +727,13 @@ avaient lieu. Le soir des amis de Millerand annonçaient
 à mes amis que le ministère était constitué et le lendemain
 on annonçait à Dubreuilh comme le tenant de Jaurès que
 le ministère était définivement constitué avec Galliffet.
-J'écrivis à Millerand une lettre aussi chaleureuse que possible le priant de démentir. Depuis le discours de SaintMandé nous considérions Millerand comme un candidat
+J'écrivis à Millerand une lettre aussi chaleureuse que possible le priant de démentir. Depuis le discours de Saint-Mandé nous considérions Millerand comme un candidat
 possible au ministère et nous ne pensions pas qu'il y eût
 autre chose à faire qu'à dégager le Parti, mais je demandais à Millerand de dégager sa solidarité avec l'assassin de
 1871. Nous avons pensé qu'il n'y aurait pas de protestation
 trop vive contre l'entrée de Millerand au ministère, et lorsque Millerand répondit à mon télégramme par un autre
 télégramme où il disait qu'il avait cru faire son devoir et
-que l'avenir le jugerait, nous portämes immédiatement
+que l'avenir le jugerait, nous portâmes immédiatement
 notre protestation à l'agence Havas. Puis vint notre manifeste avec un exposé doctrinal condamnant s'entrée d'un
 socialiste au ministère car nous pensons que le Socialisme
 ne peut avoir de délégué à un pouvoir bourgeois. Si Millerand a été compromis depuis, il l'a été surtout par ses amis”
@@ -933,7 +933,7 @@ seront lus.
 ALLEMAXE dit qu'il est partisan de la ratification ultérieure du projet par les groupes du P. O.S.
 Des délégués du P. O.S. R. viennent déclarer qu'ils ont
 reçu mandat d'établir l'unité. D'autres délégués de la même
-organisation aflirment au contraire qu'ils ont mandat de
+organisation affirment au contraire qu'ils ont mandat de
 maintenir les anciennes organisations sans faire une unité
 
 [p. 45] prématurée, mais en recherchant les moyens propres
@@ -1153,8 +1153,7 @@ délégué pour vingt-cinq mandats, ou par fraction égale ou
 supérieure à dix. «
 
 [p. 51] « Toutes les fédérations qui ont été représentées au
-Congrès de Lyon, quel que soit le nombre de leurs man-
--dats, auront droit à un délégué au moins. »
+Congrès de Lyon, quel que soit le nombre de leurs mandats, auront droit à un délégué au moins. »
 ARTICLE 38. — « Le Comité général est chargé de préparer
 un projet de constitution des groupes socialistes du département de la Seine, d'ouvrir une consultation auprès de
 tous les groupes et de soumettre ce projet au prochain
@@ -1219,7 +1218,7 @@ Les deux annonces qui suivent compléteront utilement
 nos annonces de la deuxième série::
 
 [p. 53] La Bibliothèque Ouvrière Socialiste est fondée pour aider
-de tous les moyens en son pouvoir à réaliser l'énancipation des travailleurs par les travailleurs eux-mêmes.
+de tous les moyens en son pouvoir à réaliser l'émancipation des travailleurs par les travailleurs eux-mêmes.
 
 Le parti socialiste grandit. Dans la décomposition sociale
 qui s'accentue de plus en plus, le socialisme apparaît

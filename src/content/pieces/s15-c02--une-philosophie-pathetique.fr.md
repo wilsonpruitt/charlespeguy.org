@@ -470,7 +470,7 @@ religion ne saurait abolir. Que d'âmes recueille
 le Bergsonisme, qui, assoiffées de mystère,
 ne peuvent pourtant plus s'arranger d'un
 « verbe qui se fait chair » ou d'une « onction
-qui nous apprend tout ». Aïnsi venaient jadis
+qui nous apprend tout ». Ainsi venaient jadis
 aux prêtresses de Cybèle des âmes avides
 d'émoi sacré qui ne se pouvaient plus émouvoir de l'urne de Minos ou des noires grenouilles du Styx.
 Cette confusion Ce désir d'une confusion dans les termes
@@ -482,7 +482,7 @@ vrai que le prestige de la philosophie en tant
 que distincte de la religion est aussi chose
 récente.
 Belle fierté d'un Marquons à ce propos l'inconvenante joie
-ancien chrélien. que prennent aujourd'hui tant de chrétiens à
+ancien chrétien. que prennent aujourd'hui tant de chrétiens à
 voir leurs dogmes soutenus par des philosophies. Citons en regard cette belle fierté d'un
 croyant d'autrefois: « L'éloignement où Régis
 
@@ -809,7 +809,7 @@ trafic de paroles creuses » (31). Bien que cette?
 volonté d'une communion pâmée avec l'essence
 des choses ait existé de tout temps chez les
 sociétés élégantes, je veux dire chez ces
-groupes de personnes oïisives et bien nourries
+groupes de personnes oisives et bien nourries
 qui viennent satisfaire aux produits de l'imagination un pléthorique besoin de sentir, bien
 qu'elle n'ait point été inconnue d'une de ces
 sociétés que certains s'imaginent toute éprise
@@ -968,7 +968,7 @@ confuse espérance. Volontiers même, après
 coup, tant est vive l'impression de vérité, on
 croirait reconnaître ce qu'on découvre, comme
 si toujours on l'avait obscurément pressenti,
-dans une pénombre mystérieuse, à l'arrièreplan de la conscience » :
+dans une pénombre mystérieuse, à l'arrière-plan de la conscience » :
 ce caractère très particulier de spontanéité,
 d'immédiateté dans l'adhésion du grand public
 à cette philosophie; rien ici de ces hésitations,
@@ -1053,7 +1053,7 @@ de chaud on substitue la lecture d'un degré,
 
 [p. 52] le Bergsonisme entend revenir à la chaleur
 
-elle-même, à la courbe elle-même, au son luimême, à la pure perception, à la pure sensation. Le lecteur voudra bien décider auquel
+elle-même, à la courbe elle-même, au son lui-même, à la pure perception, à la pure sensation. Le lecteur voudra bien décider auquel
 de ces deux mouvements inverses convient le
 nom de progrès, notamment de progrès moral;
 il voudra bien se demander aussi quel est le
@@ -1134,7 +1134,7 @@ peigne. »
 pense sa joie quand un philosophe vient lui
 dire que le mouvement est la seule chose réelle.
 
-Et ce philosophe promet le mouvement luimême! Les autres, annonce-t-il, ne vous ont
+Et ce philosophe promet le mouvement lui-même! Les autres, annonce-t-il, ne vous ont
 apporté sous le nom de mouvement, sous le On promet le.
 nom d'évolution, que des arrêts très rappro- pur devenir ».
 chés, que de l'épolué très divisé; je vais vous
@@ -1157,7 +1157,7 @@ de l'àme moderne.
 (43) Cest cette sensation, au fond, qu'ils espèrent de
 cet art pictural qui veut peindre à la fois tous les aspects
 de la chose. Pourtant chaque aspect n'est qu'un « arrêt ».
-et le maître leur a enseigné qu' « avec des arrêts fussentils en nombre infini on ne fera jamais de mouvement ».….
+et le maître leur a enseigné qu' « avec des arrêts fussent-ils en nombre infini on ne fera jamais de mouvement ».….
 N'importe: on essaye tout de même. — Au reste notre
 manifeste futuriste porte: « Le geste que nous voulons
 reproduire sur la toile ne sera plus un instant fixé du,
@@ -1370,7 +1370,7 @@ philosophique, avril 1913.
 point.
 Enfin remarquons ce dédain pour les choses
 non vivantes, lesquelles n'ont besoin, elles,
-pour être atteintes au plus profond d'elles-mêmes, que de la « connaissance ordimaire »!...
+pour être atteintes au plus profond d'elles-mêmes, que de la « connaissance ordinaire »!...
 En tout cela nous touchons du doigt, là
 encore, un important changement dans l'attiDéchéance du tude des hommes en face de la nature: alors
 « monde total » que depuis qu'ils existent leur intérêt semblait
@@ -1440,7 +1440,7 @@ toute scorie conceptuelle: au reste souvent dans le Bergsonisme (voir, par exemp
 comme celle qu'il faut réaliser. Pour M. G. Sorel « l'instinct de l'animal est divin » (l'Indépendance, 1° mai 1911).
 
 [p. 67] n'en fussent point pour des philosophes et
-qu'elles ne suflissent point pour leur faire:
+qu'elles ne suffissent point pour leur faire:
 oublier que la philosophie est le problème de
 l'Être avant que le problème de la Vie.
 La « durée ». — Ses attraits. — Conclusion.
@@ -1688,7 +1688,7 @@ contentements que ce désir, si légitime en des
 âmes généreuses, aura reçus des philosophes:
 assez bien contenté, il y a trois mille ans, par
 cette philosophie (64) qui faisait descendre le
-monde d'un conflit de l'Amour et de la Haïne,
+monde d'un conflit de l'Amour et de la Haine,
 mieux contenté encore, plus tard, par celles (65)
 qui le tiraient d'un attrait — devenu ensuite
 amour (66) — d'un supérieur pour un plus
@@ -1766,7 +1766,7 @@ des grottes. Je me dissous dans la joie du
 devenir. Je m'abandonne au délice d'être une
 réalité jaillissante. Je ne sais plus si je vois
 des parfums, si je respire des sons ou si je
-savoure des couleurs. Est-ce que j'aime? Estce que je pense? La question ne signifie plus
+savoure des couleurs. Est-ce que j'aime? Est-ce que je pense? La question ne signifie plus
 rien pour moi. Je suis moi-même et tout entier. À
 chacune de mes attitudes, chacun de mes
 changements... »
@@ -2394,7 +2394,7 @@ Tolède que vit le Greco à la fin du seizième siècle, mais de
 dire limpression produite par celle Tolède sur l'âme du
 Greco, chose qui eût « procuré à l'âme beaucoup de profit
 », pour parler avec le savoureux écrivain. Il y avait à faire
-là un travail de reconstitution d'âme très difficile, peutêtre impossible (encore qu'un Sainte-Beuve semble y avoir
+là un travail de reconstitution d'âme très difficile, peut-être impossible (encore qu'un Sainte-Beuve semble y avoir
 réussi pour les habitants de Port-Royal), mais dont il était
 peut-être plus fier de dire l'impossibilité que de faire croire
 qu'on l'a fait alors qu'on ne l'a même pas tenté.
@@ -2571,7 +2571,7 @@ dira: « Je me trouve assez sage comme cela. Je me
 soucie bien de devenir un Arcésilas ou un de ces
 Solons chagrins qui, la tête penchée, le regard fiché;
 en terre, marmottent. je ne sais quoi, ont l'air de
-frénétiques qui màchent du silence /rabiosa silentia
+frénétiques qui mâchent du silence /rabiosa silentia
 rodunt), qui pèsent des mots sur leur lèvre allongée
 et s'en vont méditant des rêves de quelque vieux
 cerveau malade, des rêves comme celui-ci: que rien
@@ -2614,7 +2614,7 @@ doucement (Renan et ses disciples) (2); les autres
 (2) On sait combien Renan, si respectueux du caractère
 des philosophes, est disposé à sourire de leurs travaux.
 Au reste, son impuissance, ou plutôt sa paresse, [p. 113] à comse fâchent (Brunetière, Sainte-Beuve). Voici de ce
-dernier une page où mainte personne, croyonsnous, aura le plaisir de reconnaître ses propres:
+dernier une page où mainte personne, croyons-nous, aura le plaisir de reconnaître ses propres:
 sentiments :
 
 M. de Rémusat, dans les trois derniers chapitres
@@ -3451,7 +3451,7 @@ comprend rien aux écrits contemporains sur la
 médecine, la physique et la chimie. Je pense donc
 qu'il est indispensable d'appeler un professeur
 chargé d'enseigner ce système. (Rapport du Ministre
-de l'Instruction publique Schukmann à FrédéricGuillaume III, cité par M. E. Lavisse, Etudes sur
+de l'Instruction publique Schukmann à Frédéric-Guillaume III, cité par M. E. Lavisse, Etudes sur
 l'Histoire de Prusse, p. 339)
 
 On voit que le système de Schelling fut plus

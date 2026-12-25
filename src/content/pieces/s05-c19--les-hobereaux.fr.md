@@ -143,7 +143,7 @@ région du Périgord le caractère d'une forêt, bien
 que les grands bois y soient rares.
 Un homme accourait vers le village à travers
 champ. Vivans reconnut Plus-Petit, le porteur de
-dépêches, qui avait hérité ce surnom de son [p. 15] grandpère, le plus petit de quatorze enfants. Il se hâtait,
+dépêches, qui avait hérité ce surnom de son grand-père, [p. 15] le plus petit de quatorze enfants. Il se hâtait,
 sautant les haies, traversant les blés noirs, disparaissant dans les chemins creux; il apparut derrière le mur du verger.
 — Plus-Petit! annonça Vivans.
 Les hobereaux se turent, anxieux comme des
@@ -535,7 +535,7 @@ froid qu'elle leur donnait tous les soirs. Les jeunes
 
 gens restèrent quelques minutes sur le palier devant
 sa porte refermée, cherchant d'autres paroles que
-184 celles qu'ils se disaient en se séparant tous les soirs.
+celles qu'ils se disaient en se séparant tous les soirs.
 Ils ne trouvèrent rien.
 
 [p. 29] — Bonne nuit, dit Pierre, en tendant la main à
@@ -622,7 +622,7 @@ Jérôme et Jean Tharaud MAENNER
 148 [p. 32] — Vois-tu, dit Jean, si on desséchait cet étang
 
 on aurait une terre magnifique, on cultiverait ce
-188 qu'on voudrait, même du blé et de la vigne.
+qu'on voudrait, même du blé et de la vigne.
 
 — Laisse donc le pays comme il est, il y a du
 poisson et du gibier. Que veux-tu de plus?
@@ -637,7 +637,7 @@ essayait de sortir les moutons de la lande où il
 
 avait planté de jeunes arbres.
 
-128 — Guenon! Je te l'ai dit cent fois de ne pas mener
+— Guenon! Je te l'ai dit cent fois de ne pas mener
 tes moutons là-dedans. Tu vois bien que tes bêtes
 mangent les pousses, regarde. regarde.
 
@@ -725,7 +725,7 @@ Allons, mon vieux...
 
 Ils s''embrassèrent. Pierre escalada son wagon, le;
 chef de gare courut à la salle d'attente et revint
-portant sous ses bras des couflins de dindes qui
+portant sous ses bras des couffins de dindes qui
 emplirent la campagne de cris affreux. Il faisait
 voyage sur voyage, il n'en finissait plus d'embarquer
 les dindes.
@@ -787,7 +787,7 @@ route. La petite bergère avait ramené ses bêtes dans
 ses moutons au pied de son arbre. Il haussa les
 épaules. Pourquoi crier, se fâcher, injurier, tout. RES
 était bien inutile.
-La large façade de Vivans apparut, tranquille audessus du pré: le château de l'ennui. Il en voulait à
+La large façade de Vivans apparut, tranquille au-dessus du pré: le château de l'ennui. Il en voulait à
 ses terres d'être pauvres, à ses paysans de leur
 routine, à sa mère d'être malade, à lui-même d'être
 boiteux et à Pierre d'être parti.
@@ -1250,8 +1250,7 @@ Il voulait paraître supérieur à son infortune et
 depuis le matin courait chez ses amis, tâchant de
 mettre les rieurs de son côté. Mais Jean le sentait
 
-[p. 54] humilié, furieux. Il lui servit une tranche de galan-
-à tine —
+[p. 54] humilié, furieux. Il lui servit une tranche de galantine —
 Fameux!... je mourais de faim... A propos, ça
 ne marche pas là-bas!
 — Qu'y a-til encore qui ne marche pas? demanda
@@ -1751,7 +1750,7 @@ France perdue.
 
 USERS FANS
 
-Fini d'imprimer trois mille exemplaires de ce ‘25788
+Fini d'imprimer trois mille exemplaires de ce
 dix-neuvième cahier le samedi 16 juillet igo4 à l'Imprimerie de Suresnes (Ed. Grenier, directeur) 9, rue du Pont 1904 Sn.
 9, rue du Pont
 

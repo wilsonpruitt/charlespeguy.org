@@ -60,7 +60,7 @@ l'avenir est une hypothèse raisonnable, appuyée sur des
 [p. 16] éléments scientifiques. Mais c'est tout, c'est tout. De'
 grâce, ne ressuscitons point l'économie politique orthodoxe.
 Il y a des gens en habit noir et en cravate blanche —
-on les appelle MM. Anatole Leroy-Beaulieu, Paul LeroyBeaulieu, Paul Beauregard — gros comme le bras —
+on les appelle MM. Anatole Leroy-Beaulieu, Paul Leroy-Beaulieu, Paul Beauregard — gros comme le bras —
 qui répètent du haut de chaires plus ou moins officielles
 que la science proclame l'éternité des concurrences illimitées, que La science condamne l'intervention de l'État
 dans le contrat de travail, que La science démontre l'impossibilité du régime collectiviste. A vrai dire, ils parlent comme le mort hypnotisé d'Edgar Poë, dans le cas
@@ -631,7 +631,7 @@ finisse par s'apercevoir que ce qui tient au livre est
 d'une action plus efficace profondément que ce qui tient
 au parloir.
 
-Nos aînés ne nous ont pas gâtés. Sans doute GéraultRichard a'eu la bonne idée d'annoncer le Danton. Mais
+Nos aînés ne nous ont pas gâtés. Sans doute Gérault-Richard a'eu la bonne idée d'annoncer le Danton. Mais
 si Clemenceau avait produit dans le Bloc une contribution aux Preuves aussi sérieuse que celle que Pierre
 Félix a publiée dans nos cahiers, il est évident que
 Jaurès eût au moins discuté cette contribution.
@@ -701,7 +701,7 @@ Nous envoyons franco à domicile en province et
 à l'étranger avec les plus fortes réductions usuelles, c'est-
 à-dire exactement aux prix de l'Odéon, pour toute commande égale ou supérieure à onze francs.
 
-Notre service de librairie est rigoureusemeñt réservé
+Notre service de librairie est rigoureusement réservé
 à nos abonnés et aux abonnés de Pages libres.
 
 N'ayant aucune avance, nous ne pourrons opérer

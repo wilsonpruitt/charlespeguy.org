@@ -184,7 +184,7 @@ seul.
 Au retour de me poursuivre, les gendarmes vinrent.
 aussi pour l'arrêter, voulant au moins en avoir un. On
 fouilla toutes les maisons et dans toutes les maisons, on
-disait: « Les coquiaux ils ont des aïles:... les coquiaux
+disait: « Les coquiaux ils ont des ailes:... les coquiaux
 ils ont du bec... »
 
 Peut-être, voyez-vous, si les gens d'ici avaient tenu
@@ -265,7 +265,7 @@ prières, des yeux bruns piqués d'or.
 Elle annonçait des punitions terribles contre tout ce
 tumulte, mais embrassait à chaque minute des museaux
 mouillés. En quatre jours, quatre furent donnés; Lydie
-pleura quatre fois et chaque fois plus fort. Aïmant les à
+pleura quatre fois et chaque fois plus fort. Aimant les à
 nu cinq petits chiens de tout son cœur, avec toute sa force je
 3 d'amour, elle en avait moins à aimer à mesure qu'ils
 partaient, mais sans pour cela aimer moins; de sorte, )
@@ -702,7 +702,7 @@ La divine paix des jours qui meurent planait sur le MEME
 À tumulte de ces hommes aux âmes obscures. Quittant le mur et les pintes, ils se serrèrent à nouveau autour du parc. On apportait d'autres coqs. CE
 
 -5 [p. 39] un bon ouvrier
-3 [p. 41] LES maisons d'articles de voyage recherchaïent les
+3 [p. 41] LES maisons d'articles de voyage recherchaient les
 apprentis de M; Victor. C'était un de ces ouvriers
 
 de qui on dit qu'ils travaillent « en conscience », cela
@@ -802,7 +802,7 @@ ARTE un quart militaire désaffecté; un homme, la face vers.
 Il s'arrêtait auprès du soupirail et cachait le jour à
 M. Victor qui ne voyait plus ses clous dans ses sébilles
 la cave s'emplissait de cris:
-Sa « Avôgle!.… A la fleur de l'äâge!.. Seul dans la vie!...
+Sa « Avôgle!.… A la fleur de l'âge!.. Seul dans la vie!...
 ren) Il mettait des accents circonflexes sans compter. Son
 chien salissait les dalles. M. Victor, le marteau en
 arrêt, attendait la lumière.
@@ -834,7 +834,7 @@ Il siégeait à l'estaminet Tricoux, à l'enseigne
 Ici on est mieux qu'en face.
 C'était un ancien boulanger, vieil homme à peau;
 duvetée par quarante ans d'enfarinage.
-La plaque en cuivre de son képi municipal ressemblaït, sur sa tête blanche, à un diadème de roi d'opérette. Il s'appelait Baptiste Géneaux. La blanchisseuse,
+La plaque en cuivre de son képi municipal ressemblait, sur sa tête blanche, à un diadème de roi d'opérette. Il s'appelait Baptiste Géneaux. La blanchisseuse,
 rendue méchante par les belles affaires de M. Victor,
 envoya ses ouvrières en camisole blanche verser, de
 leurs bras nus, de l'eau dans son soupirail. M. Victor
@@ -898,7 +898,7 @@ Peu de monde aux champs: une vieille accroupie dans
 une pâture emplissait un sac d'herbe pour ses lapins.
 On entendait, sous sa main sèche, craquer les poignées
 de verdure tordue. Sur la route venaient, claquant leurs
-énormes sabots emplâtrés de terre, des journaliers de
+énormes sabots emplâtres de terre, des journaliers de
 moisson vêtus de gros velours couleur de glèbe.
 Un mouchoir flamand, tout neuf, coloré comme un
 drapeau, leur flottait autour du cou. Quelque colporteur
@@ -1066,7 +1066,7 @@ racheter les péchés de son mari. Elle ermita dans le
 château de famille échoué au bord d'un bois du Nord,
 profond comme la mer et où l'on ne chassait plus.
 Monsieur de Samer et ses amis y avaient accompli des
-prouesses dont les plus jolies villageoïises gardaient le
+prouesses dont les plus jolies villageoises gardaient le
 souvenir. Sa veuve laissa vivre en paix le gibier qu'il
 Sur le sol vert des routes mortes, les lapins jouaient
 maintenant en famille. On voyait, parmi leurs cabrioles,
@@ -1212,7 +1212,7 @@ la redoutable évidence. Il fallut pourtant s'y rendre. Ce » fut la panique:
 qu'est dans le bahut. Et les petits papiers d'argent
 prêté... Et la vaque!… Et le viau! Tire dessus!
 Les flammes ondoyaient comme les longs cheveux
-d'une baïgneuse surprise par une bourrasque. Des
+d'une baigneuse surprise par une bourrasque. Des
 bandes de rats, la queue ondulant au vent de leur fuite,
 enfilaient la route, vers les paisibles champs noirs que
 saupoudraient les étincelles; vers le bois propice de
@@ -1223,7 +1223,7 @@ femmes implorait le ciel. Quelques hommes pensèrent
 prendre feu. Rien à faire que fuir. Dans un paysage de
 cauchemar, chariots, bêtes et gens passaient chargés
 de dépouilles. Les flammes parcourant les ténèbres, y
-lançaient des aïgrettes d'étincelles qui s'éteignaient là
+lançaient des aigrettes d'étincelles qui s'éteignaient là
 haut, très haut, vers le calme énorme des étoiles. La
 silhouette des charrettes hérissées de meubles et les
 grandes oreilles des ânes inquiets marquaient noires
@@ -1486,7 +1486,7 @@ les troncs sombres des peupliers. Entraînés l'un par.
 
 l'autre, retenus l'un par l'autre, ils parcouraient la route
 
-en travers, se heurtant aux arbres qui chantaient audessus d'eux.
+en travers, se heurtant aux arbres qui chantaient au-dessus d'eux.
 
 Un moment, ils s'arrêtèrent exactement au milieu du
 
@@ -1639,7 +1639,7 @@ bas, les volets craquent; de la porté montent ces plaintes
 
 sonores et ces craquements menus du bon bois que l'on
 
-défonce; puis, dans le salon envahi, un enfant de dixhuit ans, un flambeau de bronze dans chaque maiïn,
+défonce; puis, dans le salon envahi, un enfant de dix-huit ans, un flambeau de bronze dans chaque maiïn,
 
 ï frappe en mesure dans la glace dont de grands triangles
 
@@ -1755,7 +1755,7 @@ Passé la mairie, dans les rues de corons, les plaques
 en fonte des regards d'égouts, brisées pour former
 trappe sous le pas des chevaux pendant la charge,;
 n'étaient pas encore replacées. Les vitres des énormes
-usines noires mitraillées de caïlloux pointaient des dents;
+usines noires mitraillées de cailloux pointaient des dents;
 de scie. Tout en haut, il en demeurait une entière..
 Dimanche, les feux éteints, lon voyait, ainsi qu'en
 temps de grève, toutes les cheminées sans fumée.
@@ -1789,7 +1789,7 @@ madame Vandermer nous avertit que les cavaliers
 
 avaient frappé, de leur corde à fourrage, les gens qui
 
-étaient aux portes. Nous reculâämes dans la boutique
+étaient aux portes. Nous reculâmes dans la boutique
 
 close. Au milieu de la rue, en face de nous, nous
 
@@ -1861,7 +1861,7 @@ Quelle exaspération, ces rideaux! Pas un coin soulevé!
 
 Derrière leurs mailles fines, le silence. On éprouvait
 la même angoisse que devant les yeux obstinément
-fermés des gens qui souffrent. Est-ce qu'ils étaient làdedans, les cents et les cents qui n'avaient pas de travail et les familles des petites qui demandaient l'aumône
+fermés des gens qui souffrent. Est-ce qu'ils étaient là-dedans, les cents et les cents qui n'avaient pas de travail et les familles des petites qui demandaient l'aumône
 à la gare?
 
 Encore une ruelle mourant dans la terre brune d'un
@@ -1894,7 +1894,7 @@ mal à l'aise, tenant le moins de place possible. Cela
 ! ressemblait aux sanglots d'un enfant déshérité, très
 sensible et très fier, et qui ne veut pas qu'on entende
 ses pleurs. J'aurais aimé savoir son visage. Était-il
-à vieux? Étaitil jeune? Jamais, jamais je ne le saurai.
+à vieux? Était-il jeune? Jamais, jamais je ne le saurai.
 
 C'était une plainte suave, derrière un rideau très
 
@@ -1987,7 +1987,7 @@ Or, il arriva que Sac d'Os hérita. Il avait, du côté
 piété, mourut sans onction et intestat, parce que subitement. Ainsi Sac d'Os dépouilla l'Église et cependant
 devint cher au curé de son pays qui entreprit d'avoir
 plus de chance que son collègue et de ramener à une
-vie meilleure et à une meilleure mort, ce vieïllard sans
+vie meilleure et à une meilleure mort, ce vieillard sans
 enfants. Mais il devint semblable au chien qui trouve
 un et s'éloigna de tous. Les vieilles femmes du bourg,
 vivant tout le jour au guet pour dire, le soir, qui a passé
@@ -2009,7 +2009,7 @@ respect. Il ne s'en montra pas digne car il se saoula
 bientôt d'une façon dégoûtante, mais il grandit dans
 l'estime de l'Hôtel de la Gare dont il devint un excellent
 client. Assis auprès du poêle, il tisonnait en buvant du
-vin et s'irritait contre le garçon joufllu s'il ne servait,
+vin et s'irritait contre le garçon joufflu s'il ne servait,
 pas de préférence.
 
 — « Je suis pas un malheureux. J'ai de l'argent pour
@@ -2232,7 +2232,7 @@ SERRE sauter son corset, le garde lenvoya d'un coup de pied
 rouler dans la paille et referma la porte.
 Dès que tombé, l'homme s'endormit. A l'aide d'un
 tre brandon de papier passé par le guichet, on le vit, couché en chien de fusil, les mains jointes entre les
-4 « Le voïlà tranquille, dit Blondeau; si seulement, DE
+4 « Le voilà tranquille, dit Blondeau; si seulement, DE
 PAU pouvait toujours dormir. »
 Le meunier devint inquiet
 — « Il va geler sec. Faudrait le couvrir. Il n'est pas

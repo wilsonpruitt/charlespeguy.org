@@ -201,7 +201,7 @@ qui n'ont pas d'intérêt immédiat pour votre pays — n'y
 
 fera rien.
 
-Si vous désirez tant la liberté des races opprimées, commencez done par donner l'exemple vous-même et évacuez
+Si vous désirez tant la liberté des races opprimées, commencez donc par donner l'exemple vous-même et évacuez
 Madagascar,
 trois possessions où vous n'avez réussi qu'à implanter des
 douaniers, des fonctionnaires et des dévoyés, lie de votre
@@ -353,7 +353,7 @@ Orchidée, ce M. Ernest La Jeunesse, les frères OHenstadt et même ce memento b
 
 Il me quitta sur ces paroles menaçantes. Je cherche
 depuis lors, mais je n'ai pu trouver une seule différence.
-Faudra-t-il que je fasse mon discours moi-même”? Aidemoi de ta subtilité. Fais appel au besoïin à notre fameux ami don Ruy le Subtil. Moi je suis vidé. (1)
+Faudra-t-il que je fasse mon discours moi-même”? Aidemoi de ta subtilité. Fais appel au besoin à notre fameux ami don Ruy le Subtil. Moi je suis vidé. (1)
 
 (1) Notre ami Anselme Legourd a dû faire et prononcer lui-même
 son discours, qui fut excellent, sur le souci de la vérité dans l'histoire de la littérature française.
@@ -373,8 +373,8 @@ Je sais bien que la forme de chacune des lettres est
 différente, puisque celle de La Petite République est
 adressée à Deschanel, et que celle du Socialiste est
 adressée aux membres de la Commission consultative
-de la Bourse du Travail, de telle sorte qu'il n'y a peutêtre pas un faux au sens bourgeois, mais il n'en résulte
-pas moins que: une décision oflicielle, émanée des représentants officiels du prolétariat parisien, à été modifiée par l'un ou l'autre journal.
+de la Bourse du Travail, de telle sorte qu'il n'y a peut-être pas un faux au sens bourgeois, mais il n'en résulte
+pas moins que: une décision officielle, émanée des représentants officiels du prolétariat parisien, à été modifiée par l'un ou l'autre journal.
 
 Si c'est au Socialiste qu'incombe la faute, il est certes
 inutile de parler du fait dans vos cahiers, ce journal en
@@ -420,13 +420,13 @@ boulevard Émile Augier, Paris
 seulement avec nos abonnés. Des hommes libres se tirent d'affaire eux-mêmes librement. Comme collaborateurs nous prions nos
 
 [p. 19] Je profite de la même occasion pour vous signaler les
-poursuites dirigées par le gouvernement contre DuboisDesaulle, et contre lesquelles La Petite République n'a
+poursuites dirigées par le gouvernement contre Dubois-Desaulle, et contre lesquelles La Petite République n'a
 pas protesté; — je ne crois même pas qu'elle les ait
 signalées.
 
 Dans le numéro du Socialiste que je vous envoie, j'ai
 aûssi souligné un article intitulé Pleurs et Regrets, et
-où, sous la forme haïineuse habituelle au Socialiste, on
+où, sous la forme haineuse habituelle au Socialiste, on
 trouve certains reproches adressés à la Petite République qui sont incontestablement fondés, au sujet de la
 manière dont elle interprète souvent certains faits
 sociaux, en particulier les grèves, que certainement elle
@@ -434,7 +434,7 @@ interpréterait de tout autre façon si le ministère n'était
 pas le même. (2) LOUAON
 
 Je lis dans l'Aurore de ce matin, memento bibliographique
-Le succès du Journal d'une Femme de Chambre, le chefd'œuvre de notre collaborateur et ami Octave Mirbeau,
+Le succès du Journal d'une Femme de Chambre, le chef-d'œuvre de notre collaborateur et ami Octave Mirbeau,
 abonnés de vouloir bien écrire très lisiblement, d'un seul côté de la
 page, et de nous donner toujours des références exactes complètes.
 Ne jamais nous citer un journal sans nous indiquer le numéro.
@@ -461,7 +461,7 @@ livre dont nous donnons sous ce titre: « Au bureau de placement » un extrait �
 Chez Fasquelle, 11, rue de Grenelle.
 Le succès du Journal d'une Femme de chambre ne
 dépasse nullement nos prévisions: les livres sales se
-sont toujours bien vendus. Ce Journal n'est ni un chefd'œuvre ni une œuvre. M. Octave Mirbeau a surtout.
+sont toujours bien vendus. Ce Journal n'est ni un chef-d'œuvre ni une œuvre. M. Octave Mirbeau a surtout.
 collaboré à l'Aurore en lui fournissant un nombre assez
 considérable de points de suspension. Je ne sais si
 M. Octave Mirbeau est ami de l'Aurore.Je me demande
@@ -503,7 +503,7 @@ plus désagréable que la prose de M. Mirbeau. Je trouve
 que précisément il est d'un Tartuffe et d'un Basile de
 nommer d'avance Tartufe et Basile toutes les bonnes
 gens qui, dégoûtées de ce roman, diront tout uniment
-qu'elles en sont dégoûütées. Quelle démagogie écœurante!
+qu'elles en sont dégoûtées. Quelle démagogie écœurante!
 
 qui empoisonnerait le plus grand nombre serait une
 action mauvaise, comme d'empoisonner un abreuvoir

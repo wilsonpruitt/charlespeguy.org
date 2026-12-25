@@ -142,7 +142,7 @@ suffit de feuilleter le premier cahier pour s'apercevoir
 que non. C'est une idée ancienne et individualiste, il me
 semble, que de faire des revues séparément complètes
 
-[p. 5] selon cette idée une revue essaye de se suffire à ellemême, elle essaye de se comporter comme si elle était
+[p. 5] selon cette idée une revue essaye de se suffire à elle-même, elle essaye de se comporter comme si elle était
 seule dans le monde, elle traite en ennemie et concurrente et rivale toute revue amie, ainsi qu'on la nomme
 alors. Étant collectiviste, j'ai pensé que les cahiers
 seraient ma partie dans un tout collectif, dans un ensemble; je n'ai pas supposé qu'il n'y avait jamais eu
@@ -337,7 +337,7 @@ quoi, dira le voisin, peu au courant de la rhétorique
 
 et des antithèses, en quoi les bombes sont-elles plus
 des éléments, et les cartouches plus des hommes? »
-Que saurons-nous répondre à ces bonnes gens? Ironsnous enseigner plus savant que nous?
+Que saurons-nous répondre à ces bonnes gens? Irons-nous enseigner plus savant que nous?
 
 Il ne suflit pas de propager, propager. Nous devons
 faire attention à ce que nous propageons. Toute propagande qui n'est pas de vérité entière est mauvaise.
@@ -501,7 +501,7 @@ que depuis trop longtemps on s'efforçait de substituer
 prolétariat militant et du parti socialiste.
 
 La contradiction entre ces deux politiques devait infailliblement se manifester un jour ou l'autre. Et par
-l'entrée d'un socialiste dans un ministère WaldeckRousseau, la main dans la main du fusilleur de mai,
+l'entrée d'un socialiste dans un ministère Waldeck-Rousseau, la main dans la main du fusilleur de mai,
 elle s'est manifestée dans des conditions de gravité et
 de scandale telles qu'elle ne permettait plus aucun
 accord entre ceux qui avaient compromis l'honneur et
@@ -597,7 +597,7 @@ D'ailleurs, plus rien n'est à craindre, car il ne pourra
 être prononcé au Congrès aucune parole plus âpre et
 plus blessante que celles que le manifeste contient
 contre nous. En tout cas, nous, nous voulons discuter,
-et dès maintenant la discussion est ouverte. Nous saurons, pour l'honneur de notre parti, la maintenir audessus de nos justes ressentiments.
+et dès maintenant la discussion est ouverte. Nous saurons, pour l'honneur de notre parti, la maintenir au-dessus de nos justes ressentiments.
 
 La lutte de classe est le principe, la base, la loi même
 de notre parti. Ceux qui n'admettent pas la lutte de
@@ -660,7 +660,7 @@ Quelle diminution pour lui s'il laissait à cette classe
 bourgeoise, qu'il veut éliminer de l'histoire, l'honneur
 d'avoir cherché la vérité et rétabli la justice! Quoi
 Ce sont des socialistes, ce sont des révolutionnaires,
-qui voulaient que, seuls, Trarieux, Reinach, WaldeckRousseau, Scheurer-Kestner, fissent jaillir la lumière et
+qui voulaient que, seuls, Trarieux, Reinach, Waldeck-Rousseau, Scheurer-Kestner, fissent jaillir la lumière et
 éclater la vérité vengeresse! Ce sont des apôtres de la
 lutte de classe, qui voulaient laisser à la classe bourgeoise, à la classe ennemie, toute la gloire et toute la
 force morale de ce combat!
@@ -775,7 +775,7 @@ tactique inaugurée par quelques-uns de nos amis politiques,
 appartenant au groupe des indépendants, je n'ai pu donner
 mon entière adhésion à une action qui nous faisait coudoyer
 des ennemis déclarés du parti socialiste et des gens
-tarés, tels que les Reinach, les Trarieux, les WaldeckRousseau, etc. Ces réserves faites, je n'ai pu cependant me
+tarés, tels que les Reinach, les Trarieux, les Waldeck-Rousseau, etc. Ces réserves faites, je n'ai pu cependant me
 refuser à constater les services rendus à notre cause par
 une campagne qui a mis à nu les plaies du militarisme.
 
@@ -888,7 +888,7 @@ rappeler à Jaurès un souvenir. Il y a un an, je l'ai rencontré sur le bouleva
 l'affaire Dreyfus: il m'a dit que Dreyfus était innocent,
 et que les crimes de l'État-Major, quand on les aurait
 expliqués à la France, hâteraient le discrédit du militarisme. Je ne le croyais pas alors. Aujourd'hui, je le
-crois: Oui, Dreyfus est innocent et les crimes de l'ÉtatMajor retomberont sur le militarisme tout entier. »
+crois: Oui, Dreyfus est innocent et les crimes de l'État-Major retomberont sur le militarisme tout entier. »
 Coutant fut acclamé par toute la salle. Maintenant,
 nous publions le nom de Thomas et le nom de Coutant
 au bas du manifeste qui condamne toute notre attitude
@@ -954,7 +954,7 @@ compromis ou fait dévier le socialisme? Tant pis pour
 ceux qui sentent le flot monter et qui le jugeant trop
 fort et trop vaste pour l'étroite barque où les groupes
 de la première heure sont resserrés, au lieu d'accuser
-l'étroitesse de la barque, dénoncent la puissance croissante et l'ampleur du flot. Tous ensemble, et avec ceuxlà même qui aujourd'hui nous accusent, nous construirons le grand et beau navire d'unité où il y aura place
+l'étroitesse de la barque, dénoncent la puissance croissante et l'ampleur du flot. Tous ensemble, et avec ceux-là même qui aujourd'hui nous accusent, nous construirons le grand et beau navire d'unité où il y aura place
 pour la multitude accrue des militants, et où le socialisme assignera à chacun son poste de combat sous le
 rouge drapeau frissonnant au vent du large.
 
@@ -1035,7 +1035,7 @@ serons tous apaisés et disciplinés par la volonté générale
 du parti unifié.
 
 En attendant, nos camarades socialistes comprendront
-qu'en face de cette agression inqualifiable, nous adoptions la règle de conduite que nous impose notre honneur. Je suis sûr de traduire le sentiment de GéraultRichard, de Rouanet, de Fournière, de Viviani, de Calvinbac, de tous ceux que Guesde et Vaillant ont traités
+qu'en face de cette agression inqualifiable, nous adoptions la règle de conduite que nous impose notre honneur. Je suis sûr de traduire le sentiment de Gérault-Richard, de Rouanet, de Fournière, de Viviani, de Calvinbac, de tous ceux que Guesde et Vaillant ont traités
 en indignes en quittant le groupe socialiste sans même
 leur donner un mot d'explication. Leur crime, c'était
 d'avoir lutté, aux élections dernières, à côté de Vaillant
@@ -1274,7 +1274,7 @@ précise, avec les partis radicaux. Si Guesde et Vaillant
 le contestaient, je multiplierais les exemples.
 
 Ils admettent aussi ce que j'appellerai les cartels parlementaires. Quand on a pu croire que la démission
-inconstitutionnelle du général Chanoïne, trahissant le
+inconstitutionnelle du général Chanoine, trahissant le
 ministère Brisson à la Chambre même en plein combat,
 se rattachait à un plan d'insurrection militaire et de
 coup d'État nationaliste, le groupe socialiste de la
@@ -1387,7 +1387,7 @@ républicaine ?
 Je me garderai bien de forcer ou de fausser par des
 citations partielles la pensée de nos camarades du
 dehors, et j'ai hâte de dire que le journal socialiste et
-révolutionnaire de Saxe l'Arbeiter Zeitung désapprouve l'entrée de Millerand dans le ministère WaldeckRousseau: mais c'est pour des raisons d'espèce. En
+révolutionnaire de Saxe l'Arbeiter Zeitung désapprouve l'entrée de Millerand dans le ministère Waldeck-Rousseau: mais c'est pour des raisons d'espèce. En
 principe il s'approprie une déclaration de la citoyenne
 Rosa Luxemburg, qui représentait au récent Congrès
 de Stuttgart la tendance révolutionnaire marxiste
@@ -1792,7 +1792,7 @@ j'avais connu qu'il y a des actions apparemment laides
 qui non seulement sont morales mais qui sont rigoureusement commandées par la loi morale. J'étais donc
 malheureux d'avoir eu l'air mufle, ou grossier, ou impoli. Mais je ne savais pas assurément si j'avais eu
 tort. Mon trouble n'a point cessé. Je vous pose donc la
-[p. 62] question. Est-il permis de faire des personnalités? Doiton faire des personnalités?
+[p. 62] question. Est-il permis de faire des personnalités? Doit-on faire des personnalités?
 
 — Cette expression: faire des personnalités a deux
 sens un peu distincts selon que nous l'employons dans
@@ -2236,7 +2236,7 @@ M. Le MINISTRE... réclamé depuis très longtemps par tous
 ceux qui veulent que les lois sur le travail soient appliquées
 {Interruptions à droite), attendu qu'avec quatre ou cinq catégories de travailleurs ayant des durées d'heures différentes,
 il est impossible aux inspecteurs d'inspecter d'une façon
-suflisamment eflicace et par conséquent impossible d'assurer
+suflisamment efficace et par conséquent impossible d'assurer
 le respect de la loi. /Très bien! très bien! à gauche et sur divers bancs au centre)
 Mais il y a dans les résolutions de la commission un
 second point qui n'est pas d'une moindre importance. La
@@ -2333,7 +2333,7 @@ M. LE PRÉSIDENT. — Je mets aux voix la motion de
 M. Vaillant, tendant à renvoyer la discussion après le budget. M. Lemire a retiré sa motion tendant au renvoi
 à demain.
 
-Il y a une demande de scrutin signée de MM. GuyotDessaigne, Maret, Bérard, Babaud-Lacroze, Gabriel-Denis,
+Il y a une demande de scrutin signée de MM. Guyot-Dessaigne, Maret, Bérard, Babaud-Lacroze, Gabriel-Denis,
 
 Le scrutin est ouvert.
 
@@ -2642,7 +2642,7 @@ rester les enfants dans les usines et les manufactures douze,
 treize, quatorze et même quinze heures. Voilà ce qu'on a
 fait.
 
-M. LAURENT BOUGÈRE. — On devrait dresser des procèsverbaux.
+M. LAURENT BOUGÈRE. — On devrait dresser des procès-verbaux.
 
 M. Épouarp VAILLANT. — Monsieur Ricard, nous serons
 avec vous le jour où vous proposerez directement d'interdire ces relais.
@@ -3539,7 +3539,7 @@ appliquer rigoureusement la disposition de la loi sur la réduction du travail d
 janvier prochain. En un mot, non seulement vous permettez au patronat de violer la loi, mais vous faites disparaître toute loi qui pourrait réprimer l'exploitation de
 l'enfant.
 
-Quant à la réduction du travail des adultes, si vous inserivez la discussion de la totalité de la loi à votre ordre du
+Quant à la réduction du travail des adultes, si vous inscrivez la discussion de la totalité de la loi à votre ordre du
 jour, si vous ne prononcez pas la disjonction, vons pourrez
 y introduire des améliorations; rien ne vous en empêche;
 et vous renverrez la loi devant le Sénat avec des améliorations appuyées de l'approbation ouvrière. Nous inscrirons
@@ -3735,7 +3735,7 @@ pendant six ans! Qui nous garantit qu'au bout de trois ans
 par exemple, il y aura un ministre qui voudra faire exécuter
 la loi /Mouvements divers), puisque, depuis sept ans que
 cette loi est votée, aucun ministre jusqu'ici n'a voulu ou
-n'a pu prendre l'initiative de cette application? /Trés bien!
+n'a pu prendre l'initiative de cette application? /Très bien!
 très bien! à l'extrême gauche et sur divers autres bancs) IL
 a fallu qu'un ministre socialiste arrivât au pouvoir pour
 dire aux industriels qu'au 1° janvier 1900 la loi serait appliquée dans toute sa teneur.
@@ -3867,7 +3867,7 @@ Dufaure, avec cette rude éloquence qui portait parfois
 de si terribles coups, appelait ses adversaires le « parti
 sans nom ». Nous pouvons ajourd'hui reprendre cette
 expression. Quel nom donner, en effet, à ceux que nous
-avons en face de nous? Quel nom prennent-ils euxmêmes? Sont-ce des royalistes? Sont-ce des impérialistes? Ils le savent peut-être, ils le savent certainement,
+avons en face de nous? Quel nom prennent-ils eux-mêmes? Sont-ce des royalistes? Sont-ce des impérialistes? Ils le savent peut-être, ils le savent certainement,
 mais ils se gardent bien de le dire. (Sourires)
 Entre eux, même, y a-t-il un accord sur quelque programme d'action au lendemain de leur victoire, si
 jamais ils étaient vainqueurs? Pas davantage. Ils se
@@ -4112,7 +4112,7 @@ qui se réclament de nous des déclarations précises
 Puisqu'on parle de politique nationale, nous ferons,
 en agissant ainsi, de la politique républicaine, cela
 est certain, et de la politique nationale, c'est non
-moins certain. Je lisais dans la Dépéche, ces jours-ci,
+moins certain. Je lisais dans la Dépêche, ces jours-ci,
 une citation d'un livre intitulé La France noire, qui
 contient des renseignements très intéressants et très
 autorisés, paraît-il, sur l'organisation actuelle du parti
@@ -4328,7 +4328,7 @@ animées d'un esprit antnational.
 Sur ce point encore, M. Léon Bourgeois est très net:.
 et il ne se contente pas de flétrir le cléricalisme au
 masque tricolore; il ne se contente pas de dénoncer
-l'éternelle manœuvre de l'Église contre la France ellemême et son libre génie. Il indique très nettement qu'il”
+l'éternelle manœuvre de l'Église contre la France elle-même et son libre génie. Il indique très nettement qu'il”
 faut voter, sans délai, une loi sur les associations qui
 surveille et limite les biens de main-morte et qui brise
 la propagande factieuse des Assomptionnistes.
@@ -4425,7 +4425,7 @@ Ce deuxième cahier vaut 1 fr.
 Nous vendons l'exemplaire au prix marqué; nous
 vendons pour la propagande: à
 Administration et rédaction le lundi et le jeudi, de
-heures à 7 heures. — Envoyer toute la correspondance à M. Charles Péguy, 19, rue des Fossés-SaintJacques.
+heures à 7 heures. — Envoyer toute la correspondance à M. Charles Péguy, 19, rue des Fossés-Saint-Jacques.
 Nous publions vraiment notre état de situation: nous
 avons tiré ce deuxième cahier à 1,300 exemplaires:
 outre 225 exemplaires d'abonnements annuels gra « tuits et exemplaire d'abonnement annuel gratuit

@@ -392,13 +392,13 @@ Le maire — c'était lui — nous fit entrer dans son cabinet et nous offrit gr
 
 Nous restâmes seuls avec le magistrat municipal.
 
-— Messieurs, commença le maire, vous voudrez bien m' excuser de vous avoir dérangés. Vous êtes au [p. 310] chàteau, chez mon ami S... (le nom du propriétaire). Je sais bien que vous êtes en règle. Mais, vous ne l'ignorez pas, nous avons des ordres. Aucun étranger au pays ne peut, depuis les événements, séjourner sans montrer ses papiers. Donnez-moi vos passeports, et je ne vous dérangerai plus.
+— Messieurs, commença le maire, vous voudrez bien m' excuser de vous avoir dérangés. Vous êtes au [p. 310] château, chez mon ami S... (le nom du propriétaire). Je sais bien que vous êtes en règle. Mais, vous ne l'ignorez pas, nous avons des ordres. Aucun étranger au pays ne peut, depuis les événements, séjourner sans montrer ses papiers. Donnez-moi vos passeports, et je ne vous dérangerai plus.
 
 Le maire était un homme de trente à trente-cinq ans, à la figure franche et ouverte.
 
 Je le vois encore, comme je vois tous ceux qui m'ont, de près ou de loin, côtoyé dans ces jours d'angoisse, avec ses yeux clairs, sa barbe entière et soigneusement peignée, attendant notre réponse.
 
-Je fouillai le premier ma poche. J'en retirai un paquet de lettres, dont je m'étais muni à tout hasard, lettres et adresses, à de faux noms bien entendu. Je les alignai soigneusement sur la table, et, en prenant quelquesunes :
+Je fouillai le premier ma poche. J'en retirai un paquet de lettres, dont je m'étais muni à tout hasard, lettres et adresses, à de faux noms bien entendu. Je les alignai soigneusement sur la table, et, en prenant quelques-unes :
 
 — Voici des lettres qui me sont adressées... J'interrogeais en même temps le visage du maire,
 
@@ -432,7 +432,7 @@ Et je me vis entre les deux gendarmes, conduit à la prison, au chemin de fer, �
 
 Le maire rentra.
 
-— Je suis allé éloigner mon garde champêtre, nous dit-il. Il vient de Paris, et j'ignore s'il a des instructions spéciales... Maintenant, il vous faut filer, et vite... Pour rien au monde, je ne voudrais qu'il vous arrivât malheur par ma faute... Et, cependant, j'ai eu une maison détruite par l'incendie, rue (il nous cita une rue dont je n'ai point retenu le nom). Je vais vous conduire moimême chez le jardinier du château. Vous ferez vos paquets. Ne perdez pas une minute... Je ne puis répondre de mon garde champêtre, qui pourrait vous poursuivre, vous arrêter à nouveau...
+— Je suis allé éloigner mon garde champêtre, nous dit-il. Il vient de Paris, et j'ignore s'il a des instructions spéciales... Maintenant, il vous faut filer, et vite... Pour rien au monde, je ne voudrais qu'il vous arrivât malheur par ma faute... Et, cependant, j'ai eu une maison détruite par l'incendie, rue (il nous cita une rue dont je n'ai point retenu le nom). Je vais vous conduire moi-même chez le jardinier du château. Vous ferez vos paquets. Ne perdez pas une minute... Je ne puis répondre de mon garde champêtre, qui pourrait vous poursuivre, vous arrêter à nouveau...
 
 Brave cœur !
 

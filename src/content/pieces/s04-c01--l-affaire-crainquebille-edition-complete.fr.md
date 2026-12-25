@@ -178,7 +178,7 @@ pas un mot de droit canon et n'avait jamais entendu
 parler des sacrées Décrétales.
 Alors il était loisible à Crainquebille de répondre : —
 Le Christ de l'Évangile était un bousingot. De
-plus, il subit une condamnation que, depuis dixneuf cents ans, tous les peuples chrétiens considèrent comme une grave erreur judiciaire. Je vous
+plus, il subit une condamnation que, depuis dix-neuf cents ans, tous les peuples chrétiens considèrent comme une grave erreur judiciaire. Je vous
 défie bien, monsieur le président, de me condamner, en son nom, seulement à quarante-huit heures
 de prison.
 Mais Crainquebille ne se livrait à aucune considération historique, politique ou sociale. Il demeurait dans l'étonnement. L'appareil: dont il était
@@ -582,7 +582,7 @@ Jérôme Crainquebille à quinze jours de prison et
 francs d'amende. Le Tribunal avait fondé sa;
 conviction sur le témoignage de l'agent Matra.
 Mené par les longs couloirs sombres du Palais,
-Crainquebille ressentit un immense besoïin de sympathie. Il se tourna vers le garde de Paris qui le
+Crainquebille ressentit un immense besoin de sympathie. Il se tourna vers le garde de Paris qui le
 conduisait et l'appela trois fois:
 Et il soupira:
 — 11 y a seulement quinze jours, si on m'avait
@@ -728,7 +728,7 @@ vous suflit d'imaginer que j'ai agi inversement.
 [p. 42] Vous verrez tout de suite que c'eût été absurde. Car
 si je jugeais contre la force, mes jugements ne seraient pas exécutés. Remarquez, messieurs, que les
 juges ne sont obéis que tant qu'ils ont la force avec
-eux. Sans les gendarmes, le juge ne serait qu'un « pauvre rêveur. Je me nuiraïs si je donnais tort à un
+eux. Sans les gendarmes, le juge ne serait qu'un « pauvre rêveur. Je me nuirais si je donnais tort à un
 gendarme. D'ailleurs le génie des lois s'y oppose.
 Désarmer les forts et armer les faibles ce serait:
 changer l'ordre social que j'ai mission de conserver.
@@ -862,7 +862,7 @@ carottes! Une vieille ménagère qui s'était approchée, lui disait en tâtant 
 — Qu'est-ce qui vous est donc arrivé, père [p. 50] Crainquebille? Il y a bien trois semaines qu'on ne vous
 a pas vu. Vous avez été malade? Vous êtes un peu
 pâle. —
-Je vas vous dire, m'ame Maiïlloche, j'ai fait le
+Je vas vous dire, m'ame Mailloche, j'ai fait le
 rentier.
 Rien n'est changé dans sa vie, à cela près qu'il
 va chez le troquet plus souvent que d'habitude,
@@ -908,7 +908,7 @@ Laure, d'une voix plaintive et brisée:
 
 — C'est pas bien de me faire des infidélités.
 
-Madame Laure, comme elle le reconnaissait ellemême, n'était pas duchesse. Ce n'est pas dans le
+Madame Laure, comme elle le reconnaissait elle-même, n'était pas duchesse. Ce n'est pas dans le
 monde qu'elle s'était fait une idée du panier à
 
 salade et du Dépôt. Mais on peut être honnête dans
@@ -976,7 +976,7 @@ en avait maintenant avec tout le monde. Pour un
 rien, il disait leur fait aux chalandes, et sans mettre
 de gants, je vous prie de le croire. Si elles tâtaient
 un peu longtemps la marchandise, il les appelait
-proprement ràleuses et purées: pareillement chez
+proprement râleuses et purées: pareillement chez
 le troquet, il engueulait les camarades. Son ami, le
 marchand de marrons, qui ne le reconnaissait plus,
 déclarait que ce sacré père Crainquebille était un
@@ -989,7 +989,7 @@ idées sur les vices du système et sur les réformes
 nécessaires, et que ses pensées ne se déroulaient
 pas dans sa tête avec ordre et mesure.
 Le malheur le rendait injuste. Il se revanchait
-sur ceux qui ne lui voulaient pas de mal et quelquefois sur de plus faibles que lui. Aïnsi quil
+sur ceux qui ne lui voulaient pas de mal et quelquefois sur de plus faibles que lui. Ainsi quil
 donna une gifle à Alphonse, le petit du marchand
 de vin, qui lui avait demandé si l'on était bien à
 l'ombre. Il le gifla et lui dit:
@@ -1085,7 +1085,7 @@ l'on voyait, autour de la flamme, tomber une petite
 pluie rousse. L'agent la recevait sur son capuchon,
 
 il avait l'air transi, mais soit qu'il préférât la lumière à l'ombre, soit qu'il fût las de marcher, il
-restait sous son candélabre, et peut-être s'en faisaitil un compagnon, un ami. Cette flamme tremblante
+restait sous son candélabre, et peut-être s'en faisait-il un compagnon, un ami. Cette flamme tremblante
 
 était son seul entretien dans la nuit solitaire. Son
 immobilité ne paraissait pas tout à fait humaine;

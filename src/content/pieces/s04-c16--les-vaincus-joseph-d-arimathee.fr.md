@@ -204,7 +204,7 @@ NICODÈME
 J'arrive de Béthanie, où je passe les nuits dans;
 ma ferme pour veiller aux moissons prochaines.;
 A l'aube, cet apôtre des douze, le fils de Jona, est
-venu tout en larmes. Il m'a dit l'embüûche d'hier
+venu tout en larmes. Il m'a dit l'embûche d'hier
 soir, à Gethsémani, l'Iscariote menant les torches,
 la fuite des autres. J'ignore le reste.
 L'Iscariote?.. c'était donc bien lui.
@@ -424,7 +424,7 @@ sont revenus de Babylone sur les ruines de Jérusalem, ils ont détaché la harp
 rebâti l'arche, et fait régner la loi! ils sont morts,
 sous les Macchabées, pour garder la Judée toute
 vierge des conquérants grecs, et leur mort ne fut
-pas inféconde! Je vendrais ma vie comme euxmêmes, pour chasser comme eux les Barbares!.…
+pas inféconde! Je vendrais ma vie comme eux-mêmes, pour chasser comme eux les Barbares!.…
 
 Pharisien, Caïphe, oui! C'est pourquoi je ne suis
 
@@ -445,7 +445,7 @@ un Galiléen... — Mais je vois ici d'autres hommes,
 que j'ai coutume de nommer frères... Pharisiens,
 fils de Hillel, sous qui le Sanhédrin fut grand,
 est-ce bien vous? Si vous tenez pour rien la voix
-du peuple, si vous cessez de sentir avec lui, comptezvous le sauver encore, en le méprisant? N'étiezvous pas de cœur avec le Gaulonite, quand il arrachait de ses mains, des portes du temple, l'aigle
+du peuple, si vous cessez de sentir avec lui, comptez-vous le sauver encore, en le méprisant? N'étiez-vous pas de cœur avec le Gaulonite, quand il arrachait de ses mains, des portes du temple, l'aigle
 d'or impie? N'êtes-vous pas venus au devant du
 Baptiste recevoir sur vos fronts l'eau du fleuve?..
 Mais quand celui-ci, l'autre soir, chassait les vendeurs sur les marches, je vous ai entendus l'applaudir! Aquiba, Phabi, Gamaliel, toi qui l'as fait
@@ -624,7 +624,7 @@ blasphème sans exemple encore.
 
 [p. 30] PONCE PILATE
 
-Les blasphèmes vous regardent, jugez-en vousmêmes. Je n'ai pas qualité pour savoir ce qui peut
+Les blasphèmes vous regardent, jugez-en vous-mêmes. Je n'ai pas qualité pour savoir ce qui peut
 offenser votre Dieu.;
 CAÏPHE
 Nous avons une sentence de mort, mais un rescrit
@@ -689,7 +689,7 @@ et le Berger peut-être est loin... (11 s'approche de la baïe
 etregarde.) Voici que Jérusalem s'éveille…. les hommes
 s'en vont à leurs besognes, et les pierres ne crieront
 pas qu'un prophète ici mourir!
-Jésus est-il perdu sans ressources? Ne gardezvous aucun espoir?
+Jésus est-il perdu sans ressources? Ne gardez-vous aucun espoir?
 Il n'y en a plus de la part des hommes.
 NICODÈME
 Ah! si j'étais un fils du peuple et qu'il m'eût choisi pour apôtre, tous les Galiléens seraient sur
@@ -765,7 +765,7 @@ je n'ai pas connu de visage dont toute mon âme ait
 tremblé, comme du sien.
 CÉPHAS
 C'est vrai! Moi non plus, et pourtant.
-Il faut patienter pour comprendre... Peut-être estil plus grand que nous le savons.
+Il faut patienter pour comprendre... Peut-être est-il plus grand que nous le savons.
 NICODÈME
 Oui, oui... mais il sera trop tard! Que nous restera-t-il, demain?
 CÉPHAS
@@ -1134,7 +1134,7 @@ Oublies-tu le sort du mésith, même après la
 croix?.. la Géhenne, l'infâme vallée où son corps
 est traîné?.. Je savais que Hanan et Caïphe n'auraient pas lâché leur proie morte avant cette insulte
 suprême, s'ils avaient pu la dérober. Les vautours
-devaient seuls achever leur œuvre... Aïnsi, ce que
+devaient seuls achever leur œuvre... Ainsi, ce que
 nous venons de faire, la haine, à défaut de l'amour,
 l'aurait fait.
 J'aurais dû songer à cela... Oui, sans doute...
@@ -1700,7 +1700,7 @@ conduits ce qu'il appelle ma sagesse! J'ai voulu
 comme un autre, me mêler d'agir. Je l'ai enseveli... sans encombre... J'ai tout fait, depuis lors,
 pour qu'arrive le silence... et je suis l'artisan du
 scandale, moi qui n'attends point de Messie.
-L'artisan?.. plutôt le prétexte... A défaut de celuici, sans doute, un autre se serait rencontré. et
+L'artisan?.. plutôt le prétexte... A défaut de celui-ci, sans doute, un autre se serait rencontré. et
 l'orage se serait déchaîné encore... Rien ne peut
 empêcher et l'amour et la haine de se battre sur ce
 sépulcre comme ils se battaient sur ses pas.…
@@ -1919,7 +1919,7 @@ PIERRE
 C'est lui-même qui s'est tué?
 Sans doute... On l'a vu passer comme un démo-
 soit loué! 1408
-DEUXIÈME DISCIPLE 1208
+DEUXIÈME DISCIPLE
 La justice se lève !
 Ils périront tous par la corde! 4 3 ES
 
@@ -1959,7 +1959,7 @@ parlent? » IL nous dit: « Eh quoi? » Et Cléopas:
 « Ce qui est arrivé l'avant-veille... la mort de Jésus
 de Nazareth, un prophète puissant en paroles et en
 œuvres... Ce sont les docteurs et les scribes qui
-l'ont mis à mort, et Joseph d'Arimathée l'a enseveli, et maintenant le tombeau est vide... MarieMadeleine et deux apôtres disent qu'ils l'ont vu,
+l'ont mis à mort, et Joseph d'Arimathée l'a enseveli, et maintenant le tombeau est vide... Marie-Madeleine et deux apôtres disent qu'ils l'ont vu,
 au matin... mais nous ne savons pas ce qu'il faut
 croire... et voici déjà le troisième jour... » Alors
 cet étranger de nous répondre: « N'avez-vous
@@ -2009,7 +2009,7 @@ PIERRE
 O gloire soit à Toi, Seigneur.
 PLUSIEURS VOIX
 Parle-nous, Simon... Parle-nous!...
-Les deux Pélerins se joignent au groupe. Plusieurs des
+Les deux Pèlerins se joignent au groupe. Plusieurs des
 disciples s'asseoient sur le sol pour écouter. Les femmes
 sont à gauche, debout. Pendant toute cette scène Joseph
 d'Arimathée demeure impassible et comme étranger à ce

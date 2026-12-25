@@ -135,7 +135,7 @@ cuisine.
 À gauche, une cloison qui s'avance du fond sépare une
 salle plus petite.
 Tables et escabeaux grossiers, poteries vulgaires, inscriptions et dessins peu décents sur les murailles nues.
-Au cours de l'acte, entrent, sortent et circulent libilum.
+Au cours de l'acte, entrent, sortent et circulent libitum.
 des artisans, des gueux, des gladiateurs, des filles.:
 UN ANCIEN GLADIATEUR, UN ANCIEN LÉGIONNAIRE, UN
 SOYEUR, UN MENDIANT, attablés dans la grande salle,
@@ -214,7 +214,7 @@ servir comme gladiateur.
 
 tribun. Ton Spartacus méritait d'être crucifié. J'espère bien qu'il aura son compte aujourd'hui.
 
-Tu aurais bien dû te charger de le lui régler toimême, son compte. Tu ne connais pas le gaillard,
+Tu aurais bien dû te charger de le lui régler toi-même, son compte. Tu ne connais pas le gaillard,
 
 mon camarade. Il est entré quarante-sept fois dans
 
@@ -271,7 +271,7 @@ Par Venus, elle est admirable.
 C'est une vraie déesse. Je prenais ses ordres pour
 la litière, quand Sylla s'est tourné vers le consulaire
 
-[p. 11] Cornelius Dolabella et lui a dit: « Tu crois peutêtre que cette plèbe m'applaudit? Non, mon cher,
+[p. 11] Cornelius Dolabella et lui a dit: « Tu crois peut-être que cette plèbe m'applaudit? Non, mon cher,
 elle applaudit mes cuisiniers, qui l'ont gavée de,
 viandes et de vin... Tourbe servile! a-til ajouté,
 j'ai eu beau refuser la tyrannie, tu sauras bien trou-
@@ -1023,7 +1023,7 @@ Il sera demain ce qu'il voudra dans la République.
 Tribun, préteur, consul: à son choix. Il achètera
 la plèbe, ou bien le Sénat... Tandis que nous, qui
 sommes de vieille souche patricienne, qui avons du
-tempérament, de la volonté, qui saurions tous remplir quelque haute destinée, nous pouvons solliciter 50608
+tempérament, de la volonté, qui saurions tous remplir quelque haute destinée, nous pouvons solliciter
 une magistrature ou un commandement!.…::
 CETEGUS
 Oui, nous serons bien reçus.
@@ -1962,7 +1962,7 @@ Lupercus... Ils sortent. Les musiciens et les danseuses se sont éclipsés.
 En parlant, Valeria s'est avancée vers la gauche; elle
 a passé Spartacus, qui se trouve donc à droite, près du
 groupe des gladiateurs.
-Les gladiateurs font un mouvement pour suivre les 3118
+Les gladiateurs font un mouvement pour suivre les
 convives. le.
 - à VALERIA, leur montrant les portes de droite, de gauche,
 et le fond de l'estrade Veillez là... et là... Les trois hommes sortent par les:
@@ -2062,8 +2062,7 @@ supposé que Trebonius, par intérêt pour toi seul,
 s'exposerait à la rigueur des lois, comme receleur
 d'une esclave fugitive? Non. Trebonius est à mon
 service; il a ma confiance; il m'a raconté l'événement. Ce matin même, il était chez le maître de ta
-sœur, avec le prix de sa rançon... Mirza m'appar-
--tient; elle est ici, dans ma maison. Quand mes
+sœur, avec le prix de sa rançon... Mirza m'appartient; elle est ici, dans ma maison. Quand mes
 soins auront effacé de son souvenir l'horrible cauchemar, quand elle aura repris goût à la vie, je
 l'affranchirai.. Libre, elle me quittera, si tu le
 souhaites... Mais quel asile sera plus sûr que mon
@@ -2449,7 +2448,7 @@ Oses-tu dire ce mot abominable!
 EUTIBIDE
 
 Oui, frappe-moi, guerrier sans peur. Devant ton
-maître, qui se joue de toi, qui te trahit, tu baïssais
+maître, qui se joue de toi, qui te trahit, tu baissais
 la tête, humblement. Ton courage va se déployer
 
 sans risque, et ta brutalité s'exercer sans frein
@@ -2666,7 +2665,7 @@ comme le dictateur de Rome!
 DEUXIÈME SOLDAT
 Mais qui sera licteur? nous voulons tous l'être.
 CRISSUS
-Non. Faïtes marcher devant lui les licteurs
+Non. Faites marcher devant lui les licteurs
 romains qu'il a pris à Fondi, avec les faisceaux de
 
 la République.
@@ -3179,7 +3178,7 @@ Sulpicius, porteras-tu la main sur Valeria Mesni) sala 7...
 LE CENTURION, écartant de la main les soldats
 La veuve de Sylla!
 VALERIA
-Non. La femme de Spartacus!.. Comme vousmêmes, j'ai subi le tyran. Je me suis donnée librement à l'homme libre... Ah! Romains, vous avez
+Non. La femme de Spartacus!.. Comme vous-mêmes, j'ai subi le tyran. Je me suis donnée librement à l'homme libre... Ah! Romains, vous avez
 honoré comme un dieu le Dictateur qui vous faisait
 plus esclaves que vos derniers esclaves, et vous
 avez égorgé le Héros qui vous eût appris la liberté.

@@ -627,7 +627,7 @@ je retrouve toute ma liberté pour répondre à votre première question et vous
 Les catalogues de la « Bibliothèque socialiste »
 
 et de la Société nouvelle de librairie et d'édition (17, rue Cujas), de
-la Librairie de propagande socialiste (31, rue Croix-desPetits-Champs), de la Bibliothèque ouvrière socialiste
+la Librairie de propagande socialiste (31, rue Croix-des-Petits-Champs), de la Bibliothèque ouvrière socialiste
 (12, rue du Commandeur), de la Librairie des Cahiers de la
 Quinzaine (16, rue de la Sorbonne), de la Librairie Cornély
 (101, rue de Vaugirard) vous offriront de quoi satisfaire le
@@ -731,7 +731,7 @@ d'amitié. Il croit que l'amitié se manifeste par un privilège qui lui-même r
 simple justice. Quand je lui offrais largement facilité
 de réponse dans les cahiers mêmes, je ne faisais que
 
-mon oflice de gérant. C'était de la justice, non de
+mon office de gérant. C'était de la justice, non de
 
 [p. 21] l'amitié ni de la charité. Les journalistes sont si habitués à la prévarication de leur puissance que, accordant
 le droit, ils croient conférer une faveur. C'est par un
@@ -829,7 +829,7 @@ M. Gallouédec, de qui est née la Société Condorcet,
 voulait qu'elle restât, veut qu'elle redevienne universitaire. Téry l'a fait tomber et la veut maintenir dans la
 politique. $. —
 Je n'ai pas été chargé de faire un sort. Je ne suis
-jamais chargé de rien par personne. Je me charge moimême, tout seul. Pour faire les cahiers, et aussi parce
+jamais chargé de rien par personne. Je me charge moi-même, tout seul. Pour faire les cahiers, et aussi parce
 que c'est mon droit et mon devoir de citoyen, de
 socialiste, je cherche à me renseigner sur l'action.
 publique. L'affaire Hervé était devenue, au premier
@@ -889,7 +889,7 @@ les mobiles secrets de certaines prudences. Si nous sommes lâches, ou politicie
 $. — Votre ami est condamné, et c'est votre faute n'est
 pas injurieux, mais historiquement vrai.
 
-$. — Ces paroles valaient leur prix, et par ellesmêmes, et parce qu'elles venaient à la culminaison
+$. — Ces paroles valaient leur prix, et par elles-mêmes, et parce qu'elles venaient à la culminaison
 d'une affaire capitale.
 
 $.— Il n'y avait pas insinuation, mais accusation
@@ -908,7 +908,7 @@ Si un troisième a'" donnait
 La guerre est déclarée
 S'il y avait encore beaucoup de manuscrits @y, Gys.. à
 donnant quelque chose d'approchant, et si ces manuscrits étaient aussi incertains que la mémoire de Téry,
-tous les philologues supposcraient que ces leçons
+tous les philologues supposeraient que ces leçons
 [p. 27] variables, flottantes, à forme littéraire, seraient les déformations littérarisées d'une leçon non littéraire
 primitive. Et la leçon non littéraire primitive que l'on
 supposerait dans le manuscrit père inconnu À serait
@@ -923,7 +923,7 @@ a'. — Tant a”. — Tant a”. — Tant Ai, A, A
 mieux! Main- mieux! La mieux! La Quelque chotenant nous situation est guerre est dé- se d'approsavons à quoi nette; le pro- clarée. chant.
 nous en te- blème est ponir. se.
 Je ne prétends pas que cette méthode suffise à donner la certitude historique. Si je n'avais que les leçons de
-Téry, je n'aflirmerais pas que la leçon primitive est
+Téry, je n'affirmerais pas que la leçon primitive est
 celle que je donne. Ce serait la plus vraisemblable des
 conjectures, mais ce ne serait qu'une conjecture. Je dis
 seulement que dans la discussion de mon texte, apporté
@@ -1217,7 +1217,7 @@ la publicité qu'il paie.
 $. — Les formes de l'arrivisme sont innombrables.
 $. — Il est vrai, je le dis, qu'il a traité l'affaire Hervé
 non pas en universitaire, mais en journaliste.
-$. — Il est vrai qu'il est, qu'ils sont assoïffés de réclame.
+$. — Il est vrai qu'il est, qu'ils sont assoiffés de réclame.
 $. — Cela prouve, comme il y a longtemps que je l'ai
 dit, que les collaborateurs de la Petite République, ou
 
@@ -1269,7 +1269,7 @@ article pour une encyclopédie, mettre en latin une thèse
 de doctorat, comme on dit que cela se fait, n'a rien de
 déshonorant.
 
-ï $. — Réve orgueilleux de vie et de pensée libres.
+ï $. — Rêve orgueilleux de vie et de pensée libres.
 Allons, allons, du calme.
 
 ) $. — Qui de ses adversaires ou de ses ennemis a-t-il
@@ -1490,7 +1490,7 @@ peut-être les défauts qui sont indispensables pour tenir
 le rôle convenablement; enfin, ily de par le monde,
 assez d'universitaires en rupture de chaire, sortis de
 l'Université avec fracas, pour se tailler une petite
-réclame et grimper sur un des fauteuils du PalaisBourbon pour que je ne contribue pas, pour ma part, à
+réclame et grimper sur un des fauteuils du Palais-Bourbon pour que je ne contribue pas, pour ma part, à
 augmenter la démoralisation du peuple et à lui faire
 voir partout des arrivistes et des ambitieux.
 
@@ -1660,7 +1660,7 @@ ce fut un Cambodgien, avec qui je causai quelquefois
 était dans le ravissement. « Tout le monde, expliquait-il,
 me traite si bien sur ce bateau: quelle différence avec
 les Français de chez nous! Quand ils nous rencontrent
-dans la rue... » Comme ïil savait mal le français, il ne
+dans la rue... » Comme il savait mal le français, il ne
 trouva pas le mot propre, compléta sa phrase en lançant dans l'air un formidable coup de pied.
 Quand j'allai de Marseille à Saïgon, sur l'Océanien,
 il y avait parmi les passagers un fonctionnaire annamite intelligent, cultivé, parlant très bien le français;
@@ -1892,14 +1892,14 @@ toute entreprise coloniale, me paraissent coupables
 [p. 62] aussi, à leur manière, coupables de dangereuse impraticité. Les protestations verbales stériles dispensent
 trop aisément d'études précises, de projets de réformes
 pratiques et féconds. En reconnaissant comme nécessaire, donc en acceptant le fait de la colonisation, on
-peut eflicacement travailler à en atténuer les horreurs,
+peut efficacement travailler à en atténuer les horreurs,
 à en accroître les conséquences favorables. Pour
 délivrer les Annamites des brutalités qu'ils subissent,
 nous pouvons agir par l'opinion publique sur le Parlement, par le Parlement sur le Ministère, par le Ministère
 sur le Gouvernement général, les fonctionnaires et les
 colons de l'Indo-Chine.
 
-Pour quelqu'un qui a vécu en Extrème-Orient, ne
+Pour quelqu'un qui a vécu en Extrême-Orient, ne
 fût-ce que quelques mois, rien n'est irritant comme
 d'entendre l'éternelle apologie du rôle qu'y jouent les
 missionnaires. Beaucoup de républicains croient encore,
@@ -1923,7 +1923,7 @@ brisés.
 
 C'est la Société des Missions Étrangères de la rue du
 Bac qui a, avec les missionnaires espagnols au Tonkin,,
-le monopole de la propagande catholique en IndoChine. De l'aveu de tous, les missionnaires de cette
+le monopole de la propagande catholique en Indo-Chine. De l'aveu de tous, les missionnaires de cette
 Société se donnent, avant tout, pour tâche d'enrichir la
 communauté, par divers moyens, notamment par
 l'exploitation des terres et certaines formes de commerce. À cela, pas d'inconvénient en principe: le
@@ -1995,7 +1995,7 @@ La Mission jouit d'une puissance incompréhensible et
 réelle et terriblement dangereuse, dans les hauts milieux
 indo-chinois. Il semble qu'on y ait peur d'elle; que, par
 peur, on y fasse tout ce qu'elle veut. N'est-ce pas elle
-qui, en déchaïînant en France une violente campagne
+qui, en déchaînant en France une violente campagne
 de presse contre Laroche, l'a fait rappeler de Madagascar? En Indo-Chine, comme à Madagascar, il vaut
 
 mieux avoir pour soi que contre soi la Mission.
@@ -2003,7 +2003,7 @@ mieux avoir pour soi que contre soi la Mission.
 Dans un cas spécial, bien caractéristique, les Pères
 recrutent leur main-d'œuvre par la force. C'est une
 histoire extraordinaire, à peine croyable, vraie pourtant; j'ai recueilli là-dessus des témoignages décisifs,
-indubitables. Les Pères de la Mission des Bahnars et de celle du Bas Laos achètent aux sauvages Moïs les
+indubitables. Les Pères de la Mission des Bahnars et de celle du Bas Laos achètent aux sauvages Mois les
 
 Annamites que ceux-ci vont voler dans la plaine; ils
 
@@ -2014,11 +2014,11 @@ ensuite ils les renvoient, vieux ou incapables de travail, dans leur famille, mo
 
 sais s'il est exact, comme on l'aflirme, dans les régions
 
-de l'Annam limitrophes des territoires Moïs, que les
+de l'Annam limitrophes des territoires Mois, que les
 
 [p. 66] Pères organisent eux-mêmes ces expéditions: il suffit
 qu'ils les encouragent indirectement, en récompensant
-à bon prix (un buflle et deux marmites, dit-on) les Moïs
+à bon prix (un buflle et deux marmites, dit-on) les Mois
 qui se livrent à ce commerce. Les Pères nomment cet
 achat d'esclaves d'un nom plus doux, plus évangélique
 le rachat des captifs.

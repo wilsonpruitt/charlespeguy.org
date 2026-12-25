@@ -232,7 +232,7 @@ Lui dit Ô mon roi,
 — C'est vrai, lui dit le roi,
 Quand tes gris, marches-tu plus droit.
 
-74000 [p. 27] Quand Dagobert mourut,
+[p. 27] Quand Dagobert mourut,
 Le diable aussitôt accourut;
 Le grand saint Éloi
 Lui dit à mon roi,
@@ -292,7 +292,7 @@ Lui dit Ô mon roi,:
 - De sa candidature.
 — Ils sont trop verts pour moi,
 Ils sont trop verts, dit-il, et bons pour des goujats. (1).
-À (1) Fitil pas mieux que de se plaindre?
+À (1) Fit-il pas mieux que de se plaindre?
 
 PREMIÈRE CHANSONNÉE
 
@@ -504,7 +504,7 @@ Casseurs ou cassés
 Sans aucun recours
 Voleurs ou volés;
 Sans aucun secours
-Tueurs ou tués; N'estil pas un tiers
+Tueurs ou tués; N'est-il pas un tiers
 Acheminement ; —
 Je ferai, dit le roi,
 L'apologue du pot de bois. À

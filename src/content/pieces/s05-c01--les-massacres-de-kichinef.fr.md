@@ -742,7 +742,7 @@ connaissait, dix femmes vont être expulsées de leur ville,
 de leur foyer, loin de leurs maris, de leurs enfants, de
 leurs intérêts et de leurs affections. L'hiver est rude, le
 ménage pauvre et dehors il vente et neige à faire pitié;
-n'importe, la loi est formelle: « seront expulsés immédiatement ». Ce qui est plus extraordinaire que le jugement luimême, c'est qu'il se soit trouvé des juges pour appliquer
+n'importe, la loi est formelle: « seront expulsés immédiatement ». Ce qui est plus extraordinaire que le jugement lui-même, c'est qu'il se soit trouvé des juges pour appliquer
 une loi datant du Moyen-Age, et qu'ils n'aient pas reculé
 devant la pensée des malheurs et des misères que leur
 jugement entraîne avec lui.
@@ -970,7 +970,7 @@ Cela eût été plus agréable au lecteur; mais la vérité
 aurait pu en souffrir. Il ne s'agit pas ici de plaire, mais
 d'instruire. Nous ne faisons pas œuvre de littérateur,
 mais d'historien impartial. Nous laisserons donc parler
-souvent les faits; nous apporterons les documents euxmêmes, articles de journaux russes, lettres privées de
+souvent les faits; nous apporterons les documents eux-mêmes, articles de journaux russes, lettres privées de
 correspondants, rapports officiels, etc. C'est le seul
 moyen de ne pas altérer la vérité et de faire un contrôle
 par la comparaison des sources.
@@ -1092,7 +1092,7 @@ que les coups cessèrent. Maintenant je soigne ma blessure.
 J'ai exposé tout cela en détail au procureur de la cour de
 justice d'Odessa.
 
-[p. 44] Voici maintenant un récit emprunté au journal Viedomosti, de Saïnt-Pétersbourg, numéro 100, 15-28 avril;
+[p. 44] Voici maintenant un récit emprunté au journal Viedomosti, de Saint-Pétersbourg, numéro 100, 15-28 avril;
 correspondance de Kichinef: (
 Depuis l'apparition dans Bessarabetz, dans le Novoie
 Vremia et dans le Sviet des articles qu'on connaît relatifs
@@ -1967,7 +1967,7 @@ devant ces meurtres et ces désastres? Pour le savoir
 il faut lire la circulaire officielle adressée par M. de
 Plehwe aux gouverneurs, maires et chefs de police:
 Les 6 et 7 avril, à Kichinef, une foule d'individus appartenant pour la plupart aux classes inférieures de la société,
-a attaqué la population israélite de cette ville. Quarantecinq personnes ont été tuées et ont succombé à leurs
+a attaqué la population israélite de cette ville. Quarante-cinq personnes ont été tuées et ont succombé à leurs
 blessures, sept ont été grièvement blessées et trois cent
 cinquante légèrement. Ces troubles ont été accompagnés
 de pillage. Sept cents maisons et six cents boutiques
@@ -2963,7 +2963,7 @@ On ne peut les élire aux fonctions de maire, ni d'adjoint
 au maire, (3) ni de président du conseil municipal, (4)
 ni de conseiller de police. (5) Dans les dix gouvernements de la Pologne ils ne peuvent être nommés « Anciens » d'un hameau, à moins que tous les habitants de
 ce hameau ne soient juifs. (6) Les comités de corporation composés de chrétiens et de juifs ne peuvent
-choisir un juif ni comme président, ni comme viceprésident. (7) Les juifs ne peuvent pas être nommés
+choisir un juif ni comme président, ni comme vice-président. (7) Les juifs ne peuvent pas être nommés
 membres de la commission de recrutement par les
 habitants de la ville où ils demeurent. (8)
 
@@ -3039,7 +3039,7 @@ entreprise!.… Et les exclusions légales dont nous n'avons
 pas épuisé la liste, s'aggravent encore des interdictions
 prononcées par des corporations privées que le zèle ou
 légoïsme pousse à imiter le gouvernement. Parmi ces
-mesures il en est de tristes: les pharmaciens de SaintPétersbourg ont décidé en 1891 de ne plus accepter d'apprentis juifs et de fermer ainsi ce métier aux israélites. (2)
+mesures il en est de tristes: les pharmaciens de Saint-Pétersbourg ont décidé en 1891 de ne plus accepter d'apprentis juifs et de fermer ainsi ce métier aux israélites. (2)
 Il en est aussi de grotesques comme lorsqu'un club de
 joueurs d'échecs, dont les meilleurs joueurs sont israélites,
 décide de ne plus recevoir de juifs à l'avenir. (3)
@@ -3373,7 +3373,7 @@ M. Jurkovski, directeur de la police; nouvelles
 instructions du même; instructions exécutées;
 Kief, expulsions ; autres expulsions ; Kalouga,
 expulsions, d'après le correspondant du Times
-du 5 mai; circulaire du gouverneur de SaintPétersbourg, datée du 15 mars 1891, portant sur
+du 5 mai; circulaire du gouverneur de Saint-Pétersbourg, datée du 15 mars 1891, portant sur
 les enseignes des magasins juifs; troubles à
 du commissaire M. Ivachenko; graves émeutes
 à Starodoub; autres persécutions; le tribunal de

@@ -60,7 +60,7 @@ mairie, d'un préau d'école; il en est de nomades qui
 se transportent dans la ville d'un faubourg à l'autre,
 qui hors de la ville vont dans des villages voisins, dans
 des centres ouvriers, étendant dans la mesure de leurs
-forces le cercle de leur action. Aïnsi, à considérer
+forces le cercle de leur action. Ainsi, à considérer
 les U. P. du dehors, dans leurs ressources, dans leur
 organisation, dans leurs procédés, il n'est rien de plus
 divers; chacune naît de l'initiative de ses propres
@@ -368,7 +368,7 @@ centre intellectuel, un foyer d'éducation mutuelle et émancipatrice, Les résu
 [p. 15] Il y a, cependant, une proposition toute personnelle que
 je tiens à vous faire, et qui n''émane de personne, je veux
 dire que j'en suis responsable. Étant essentiellement communiste, et très épris de l'art social, je voudrais que chaque
-citoyen apportât son quantum d'art à nos P.; done qu'il
+citoyen apportât son quantum d'art à nos P.; donc qu'il
 fût fondé une sorte de musée social, dans un des locaux
 d'U. P., où chacun apporterait quelque chose de beau et de
 vraiment artistique, d'une façon anonyme, rien que pour
@@ -670,7 +670,7 @@ Les lundis et vendredis ont lieu des cours de photographie et de sténographie a
 un cours de musique.
 À Quelques sections de syndicats ouvriers ont établi des
 réunions hebdomadaires dans nos locaux. SA
-La bibliothèque est ouverte tous les soirs, sauf le dimanche. Nous avons organisé le mardi de chaque semaine, l'aprèsmidi, des réunions consacrées à des questions intéressant.
+La bibliothèque est ouverte tous les soirs, sauf le dimanche. Nous avons organisé le mardi de chaque semaine, l'après-midi, des réunions consacrées à des questions intéressant.
 particulièrement les femmes. Les conférences, faites
 
 en [p. 25] général par des femmes, sont suivies de lectures et de
@@ -705,7 +705,7 @@ sa destination, et notre salle prit un aspect clair et gai
 tout à fait engageant.
 
 [p. 26] Désirant faire de notre inauguration une solennité
-( publique et... grandiose, nous décidàmes qu'elle aurait lieu
+( publique et... grandiose, nous décidâmes qu'elle aurait lieu
 non dans notre local que nous jugions trop étroit, mais
 dans un préau d'école, et le 9 décembre, sous la présidence
 de M. Louis Havet, nous eûmes la grande joie de voir plus
@@ -797,7 +797,7 @@ une profonde émotion. Mais parmi eux l'un des plus attachés à la Fondation es
 La qui, sur la lecture d'un journal parlant de la F. U. B., était
 venu de Londres, où il travaillait, chercher parmi nous une
 solide éducation intellectuelle qui en lui donnant la possibilité d'entrer dans le métier des lettres auquel il se sentait
-“400 destiné, lui permit de remplir le rôle social qu'il ambitionnait. — Il devait trouver à la Fondation, outre des amitiés profondes et sûres, le moyen, par la discussion sérieuse
+destiné, lui permit de remplir le rôle social qu'il ambitionnait. — Il devait trouver à la Fondation, outre des amitiés profondes et sûres, le moyen, par la discussion sérieuse
 et le contact incessant avec des hommes d'éducations et de
 vies très diverses, d'enrichir le fond de ses connaissances,”
 A d'agrandir le champ de ses observations. Il est certes à
@@ -925,9 +925,9 @@ poète Maurice Bouchor. Elle est, je crois, la dernière née
 de toutes les U. P. de Paris. Son noyau fondamental était
 composé de mécaniciens. Depuis, le nombre des adhérents
 étant de 238, tous Les corps de métiers sont à peu près représentés. De suite la Semaille s'installa, au 13 de la rue du
-1040 Cambodge, dans un local composé de deux pièces; celle
+Cambodge, dans un local composé de deux pièces; celle
 d'entrée réservée au bureau ainsi qu'à la bibliothèque
-108 (contenant environ 800 volumes et brochures), et l'autre,
+(contenant environ 800 volumes et brochures), et l'autre,
 plus grande, servant de salle de conférences et de lieu de
 1728 réunion.
 Notre université fonctionne sous la direction d'un secrétaire assisté d'un sous-secrétaire ainsi que d'un trésorier,
@@ -938,7 +938,7 @@ Jusqu'à présent, sauf au début un don (400 francs je
 crois), la Semaille a pu subvenir à ses besoins par ses seules
 
 [p. 33] ressources provenant des cotisations de ses membres à raison de
-son de o france 50 par personne et o franc 75 par famille. 3 008"
+son de o france 50 par personne et o franc 75 par famille.
 Nous n'avons pu jusqu'à ce jour donner à nos camarades
 que trois conférences par semaine: les mardis, jeudis,
 samedis. Ces conférences sont tour à tour historiques,
@@ -1113,7 +1113,7 @@ Nous sommes d'ailleurs tous convaincus que parmi les
 organisations existantes, seules, les Universités Populaires,
 dégagées de toutes coteries politiques et de tout sectarisme,
 peuvent préparer des hommes véritablement dignes de la
-172 cité libre et juste de l'avenir.
+cité libre et juste de l'avenir.
 
 La Vérité, Levallois-Perret
 Admirateurs fervents de l'œuvre des U. P., conscients du
@@ -1276,7 +1276,7 @@ habitudes de la vie journalière, l'adhérent à l'U.,P. vient
 Ma: lui-même verser sa cotisation. Ce système est EP:
 
 en ce sens qu'il permet l'accumulation des cotisations en retard, et éloigne ainsi de l'U. P. des travailleurs qui à la
-[p. 43] rigueur peuvent verser 50 centimes ou 1 frane, Due de
+[p. 43] rigueur peuvent verser 50 centimes ou 1 franc, Due de
 peuvent débourser 2 francs 50 ou 3 francs d'un seul coup.
 La perception de la cotisation peut-elle se faire autrement,
 à domicile par exemple? je ne le crois pas, avec l'organisation actuelle.
@@ -1290,7 +1290,7 @@ de présenter à la ménagère un reçu de cotisation pour une NE
 7200 œuvre dont elle ignore le fonctionnement, à laquelle me
 , 2380 surtout elle ne voit pas de but immédiat. Qu'on ne se
 méprenne pas sur le sens de ce que j'écris; j'entends dire
-140 par là, que la ménagère n'a pas toujours le temps de
+par là, que la ménagère n'a pas toujours le temps de
 fréquenter VU. P., quand elle travaille au dehors, et
 surtout si le ménage a des enfants. Qu'a-t-on fait pour. À
 elle? les conférences pour la plus grande partie ne sont
@@ -1406,7 +1406,7 @@ faut quelquefois faire des sacrifices.
 « Quand par malheur la maladie entre au foyer, c'est
 souvent la misère et toutes ses conséquences.
 « On n'a pas été prévoyant, par négligence si ce n'est par
-ignorance, on ne s'est pas aflilié à une société de secours
+ignorance, on ne s'est pas affilié à une société de secours
 mutuels, et dans les moments douloureux et difficiles, on
 se trouve seul pour lutter contre l'adversité.
 « Ne pensez-vous pas qu'il y aurait là une question à À

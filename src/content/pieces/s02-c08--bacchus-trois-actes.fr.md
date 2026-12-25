@@ -184,7 +184,7 @@ caverne se nommait Ekhthrantre, et un monstre
 mais par la puissance d'un vieux conte, et cela, que
 nul n'osait regarder son visage, capable, disait-on,
 de pétrifier le plus audacieux — et, superstitieuse
-influence, une grande Méduse enchaïînait les hommes, qui préféraient se laisser opprimer par leurs
+influence, une grande Méduse enchaînait les hommes, qui préféraient se laisser opprimer par leurs
 maîtres, et terrifier par le vol sinistre d'un oiseau
 moules cris rauques d'une pythonisse. Et comme je
 ne craignais point, je suis venu, et j'ai tué Méduse.
@@ -250,7 +250,7 @@ PENTHÉE
 Entre les murs d'une tour sombre.
 Enchaînée à un rocher, face à la mer. Te
 qui est-elle offerte, sacrifice expiatoire?
-la haine de Héra aux yeux de bœuf. 2000
+la haine de Héra aux yeux de bœuf.
 PENTHÉE
 Quelle est la cause de cette haine? AS
 Héra maudit la souveraine beauté d'Andromède.
@@ -385,7 +385,7 @@ l'impunité! Cet homme-là a un meurtre sur la conscience.
 GLAUCOS
 De plus il révèle les mystères.
 PENTHÉE
-Crime digne de mort. Répète-moi encore quelquesuns de ses enseignements.
+Crime digne de mort. Répète-moi encore quelques-uns de ses enseignements.
 GLAUCOS
 Il pousse ouvertement à la division dans les
 familles; il dit: Je ne suis pas venu apporter la
@@ -647,7 +647,7 @@ et je compte sur toi pour les maintenir dans le
 devoir, dans le respect de leur roi et dans le culte
 des anciens dieux.
 TIRÉSIAS
-J'approuve tes intentions, Penthée. Mais ne réfléchis-tu pas que si tu convaines Bacchus d'imposture,
+J'approuve tes intentions, Penthée. Mais ne réfléchis-tu pas que si tu convaincs Bacchus d'imposture,
 tu flétris le sang de ton aïeul Cadmus? Lors même
 que ce jeune homme ne serait pas dieu, tu devrais
 encore aflirmer qu'il l'est et, par un honnête mensonge, assurer à Sémélé la gloire d'avoir enfanté un
@@ -1241,7 +1241,7 @@ isole l'homme; il l'incline, il le prosterne, il l'écrase
 dans la poudre devant des dieux tout puissants et
 des prêtres redoutés. Il excite et flagelle ses sens,
 
-[p. 60] par l'aitrait de la crainte et l'image de la faute
+[p. 60] par l'attrait de la crainte et l'image de la faute
 défendue multipliée par son culte; il prêche aux
 hommes une oisiveté démoralisante, qui peut les
 amener aussi bien aux privations insensées qu'on
@@ -1442,9 +1442,9 @@ Famille antique! — Et c'est à Athènes que je connus un homme, de la race anc
 et qui fut pour mon âme un vrai Secours; et cet
 homme, par la Science, me guérit des vaines Terreurs.
 
-[p. 69] ne 'énseigna le mépris des dieux.
+[p. 69] ne 'enseigna le mépris des dieux.
 DIOMÉDON
-Ou bien, disaitil, les dieux n'existent pas, ou
+Ou bien, disait-il, les dieux n'existent pas, ou
 bien, éloignés du monde par leur immensité même,
 ils sont incapables de s'occuper des affaires terrestres.
 ANTENOR
@@ -1537,7 +1537,7 @@ contempteur des dieux. vive sensation.
 
 DIOTIMOS
 
-Ces trois formes de la divinité de Bacchus sontelles successives ou simultanées, distinctes ou confondues?
+Ces trois formes de la divinité de Bacchus sont-elles successives ou simultanées, distinctes ou confondues?
 
 Elles sont à la fois distinctes et confondues, de
 même que, dans le triangle qui en est l'emblème,

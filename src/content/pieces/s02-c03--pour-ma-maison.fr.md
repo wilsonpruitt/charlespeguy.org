@@ -91,7 +91,7 @@ tout journal, à moins qu'il ne soit un journal positif,
 un journal qui incite à l'action vraie. »
 
 Nous croyons que c'est à nous, socialistes, qu'il
-revient de fonder un tel journal. M. Anatole LeroyBeaulieu représente que « le socialisme, à l'affût
+revient de fonder un tel journal. M. Anatole Leroy-Beaulieu représente que « le socialisme, à l'affût
 des causes de destruction, se réjouit, avec une
 cynique logique, de cette corruption qui nous
 attriste et nous indigne, se félicitant de tout ce qui

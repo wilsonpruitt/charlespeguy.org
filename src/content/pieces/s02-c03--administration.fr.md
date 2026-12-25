@@ -669,7 +669,7 @@ bourgeois; nous ferons leur éducation, ils en ont besoin.
 
 Mais nous prévenons nos abonnés à 10, 20, francs
 que nous ne les remercions pas autrement que nous ne
-remercions Jean Prolète et leurs camarades de leurs trenteneuf sous trimestriels.
+remercions Jean Prolète et leurs camarades de leurs trente-neuf sous trimestriels.
 
 Nous n'aurons pas pour eux une reconnaissance proportionnelle au prix de leur abonnement.
 
@@ -1065,7 +1065,7 @@ de vains polémistes. Nous ne sommes pas amateurs de
 scandales. Ceux qui savent beaucoup nous reprocheraient plutôt de n'en pas dire assez. Nous risquons, il
 est vrai, de sérieux mécomptes personnels. Nous le
 faisons tout exprès pour assainir les mœurs patronales
-du public. Au lieu donc de nous maltraiter, GéraultRichard doit s'appuyer sur nous pour faire la réforme,
+du public. Au lieu donc de nous maltraiter, Gérault-Richard doit s'appuyer sur nous pour faire la réforme,
 et, s'il est nécessaire, la révolution de son journal.
 Tout le monde commence à en avoir assez de certaines
 annonces. Dans la polémique récemment ouverte

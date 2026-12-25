@@ -159,7 +159,7 @@ Médecine sont à l'autre bout de la ville.
 On trouvera encore pour les Facultés des Sciences,
 quelquefois de Médecine, des installations suffisantes. (1)
 À -. Mais, partout, les Facultés des Lettres et les Facultés
-150 de Droit sont logées d'une façon honteuse et parfois
+de Droit sont logées d'une façon honteuse et parfois
 vraiment infime. Même dans les Facultés des grandes
 1 ) villes, dans celles qu'on a récemment bâties (Lyon,
 Lille, Toulouse) la situation laisse à désirer. Ni les architectes, ni l'Administration, ni les professeurs eux-mêmes, n'ont eu la conception claire de ce que doit être
@@ -277,7 +277,7 @@ des départements de l'antique Normandie, Bretagne, (3)
 (1) On ne saurait croire combien la dispersion des bâtiments
 nuit au prestige d'une Université. Les Allemands le savent bien.
 A Strasbourg ils ont eu soin de grouper les services universitaires
-sur une magnifique avenue longue peut-être comme les ChampsElysées, bornée aux extrémités par l'Observatoire et le palais de
+sur une magnifique avenue longue peut-être comme les Champs-Elysées, bornée aux extrémités par l'Observatoire et le palais de
 l'Empereur. Pour qui vient de France le spectacle est impressionnant.
 
 (2) Signalons cependant que l'Université de Lyon a engagé toutes
@@ -1035,7 +1035,7 @@ d'Économie politique. Une année commune, propédeu
 hu. tique, serait de la plus haute utilité pour les uns et pour
 les autres. Elle pourrait comprendre par exemple: 1° une
 partie commune avec des notions générales de droit, le
-173 droit constitutionnel et l'histoire du droit français, un
+droit constitutionnel et l'histoire du droit français, un
 
 cours d'économie politique; l'histoire contemporaine
 
@@ -1048,9 +1048,9 @@ D'autres combinaisons sont également possibles. La
 Faculté des Lettres, avec un personnel supplémentaire;
 fourni par les professeurs de Droit, serait parfaitement
 
-+158 désignée pour cette tâche.
+désignée pour cette tâche.
 
-La grande objection c'est qu'on allongeraït ainsi d'un
+La grande objection c'est qu'on allongerait ainsi d'un
 
 0 _an les études de la licence en droit. Mais serait-ce un
 
@@ -1258,7 +1258,7 @@ On peut les rassurer par la combinaison suivante:
 es couper en 2 semestres l'année scolaire ainsi que cela se
 pratique en Allemagne, en Suisse, etc. Un semestre
 sera consacré à l'enseignement, un autre à la recherche
-000 personnelle et à la préparation des cours et conférences
+personnelle et à la préparation des cours et conférences
 de l'année suivante. Ce procédé serait, je crois, excellent.
 Poursuivre de front le travail personnel et la besogne
 (1) On doit peut-être moins demander au maître de conférences,
@@ -1352,7 +1352,7 @@ sais, une impression pénible. (2)
 
 Cette année le Ministre vient de renouveler la mesure
 et il est évident qu'à l'avenir elle sera maintenue.
-Raïson de plus pour adopter le système semestriel: Les
+Raison de plus pour adopter le système semestriel: Les
 professeurs en congé le 1° mars, feraient passer les
 examens de baccalauréat et de licence à la session de
 juillet; ceux qui finissent l'année le 14 juillet, feraient
@@ -1368,11 +1368,11 @@ Etudes n'a pas d'examens.
 À l'Agrégation. Tel est l'emploi le plus sérieux de leur
 temps.
 Laissons pour l'instant l'agrégation. Depuis trente
-108 ans on a tout dit sur ce fléau national, mais personne
+ans on a tout dit sur ce fléau national, mais personne
 44 n'a tenté sérieusement d'y porter remède. Nous verEEE rons en terminant s'il n'est pas possible d'en diminuer
 la malfaisance. — L'agrégation, étant un concours préparatoire à l'Enseignement secondaire, n'avait rien à
 faire, en bonne justice, avec l'Enseignement scientifique
-514 d'une Faculté. On semble l'avoir compris et la récente
+d'une Faculté. On semble l'avoir compris et la récente
 réforme confie cette préparation à l'École Normale de
 la rue d'Ulm. Nos Facultés vont donc être débarrassées
 de ce gros souci.
@@ -2042,7 +2042,7 @@ est la phrase qu'on entend répéter quand on propose
 
 des réformes. Mais ce n'est qu'une phrase.
 Laissant de côté les Universités comme Lyon, Bordeaux, Toulouse, Montpellier, etc., où l'on reconnaît
-qu'il y a tout de même des étudiants en lettres, bornonsnous à parler des « petites » Universités, Dijon, Caen,
+qu'il y a tout de même des étudiants en lettres, bornons-nous à parler des « petites » Universités, Dijon, Caen,
 
 Poitiers, etc.
 
@@ -2069,7 +2069,7 @@ des professeurs était déjà extrêmement considérable, et
 les Universités allemandes étaient les premières du
 monde.
 Actuellement même, quand on voit les totaux imposants des Philosophische Fakultäten, il ne faut pas
-144 oublier que la « Faculté de philosophie » allemande
+oublier que la « Faculté de philosophie » allemande
 comprend à la fois la Faculté des Sciences et la Faculté
 des Lettres et, en outre, la Pharmacie, enfin les étudiants, — fort nombreux, — en Économie politique et
 sociale. On sait, en effet, que chez nos voisins les
@@ -2189,7 +2189,7 @@ d'étudiants en France! » Mais si! Elles en ont tout de
 
 même. Seulement le public d'étudiants de la Faculté ne
 
-122 se transporte pas en bloc de cours en cours: il se scinde
+se transporte pas en bloc de cours en cours: il se scinde
 
 chez nous en quatre ou cinq morceaux. Et c'est si vrai
 
@@ -2213,7 +2213,7 @@ restreint. En Belgique, tout le monde, futurs historiens,
 
 de Philosophie et de Lettres ». Puis vient une période
 
-107 de trois ans d'études « spéciales ». Ce système est
+de trois ans d'études « spéciales ». Ce système est
 
 excellent. Il combine les mérites des méthodes allemandes et françaises et en supprime les inconvése nients. (1) Que voyez-vous dans les deux premières
 
@@ -2229,7 +2229,7 @@ ancienne. C'est absurde, même scandaleux. Qu'est-ce que peut bien
 
 être l'acquisition des langues et littératures anciennes si le professeur sait des mots mais est autorisé à ignorer de l'Antiquité son
 
-[p. 173] années: dans les cours d'histoire contemporaine où 1088
+[p. 173] années: dans les cours d'histoire contemporaine où
 doivent assister les futurs juristes aussi bien que les
 futurs historiens, des auditoires qui rappellent les
 énormes rhétoriques françaises d'il y a trente ans. Puis,
@@ -2242,7 +2242,7 @@ Nous n'en sommes pas là, même dans la plus petite
 Faculté française, sauf à Aix, mais j'ai dit pourquoi les
 étudiants restent à Marseille. — Je dois ajouter, du;
 reste, que la chose n'étonne ni ne scandalise nos voisins
-belges. Etant donné le système, elle est forcée. Même +200
+belges. Etant donné le système, elle est forcée. Même
 dans les énormes Universités américaines, le public débordant qui remplit les cours des quatre premières
 années, — à peu près communes à tous, — se restreint;
 dans des proportions extrêmes dans le Graduate depart- ‘id
@@ -2258,14 +2258,14 @@ Depuis les réformes de Wolf ils sont « philologues » jusqu'à la
 moelle.
 Les nouvelles conditions exigées pour l'agrégation de grammaire #1
 (18 juin 1904, arrêté) marquent un recul à ce point de vue. La leçon
-d'institutions antiques cesse d'être demandée au candidat. Par une 2702
+d'institutions antiques cesse d'être demandée au candidat. Par une
 contradiction amusante on exige, — et c'est une innovation excel- Fais
 lente,— une composition sur la civilisation des candidats aux agrégations de langue vivante (allemand, anglais, espagnol, italien). —
 La civilisation gréco-latine, cela n'offre donc aucun intérêt au regard:L'
 de la civilisation espagnole!
 
 "4 [p. 174] la spécialisation. J'en sais, pour les plus grands centres
-204. d'Amérique, des exemples à peine croyables.,
+d'Amérique, des exemples à peine croyables.,
 
 LACS Qu'on cesse donc de se récrier sur la faiblesse numérique du public scolaire de nos Facultés des Lettres et
 
@@ -2322,7 +2322,7 @@ chiffre global des étudiants d'une telle Faculté serait
 nécessairement élevé.
 Avec notre système, au contraire, les têtes de bois de
 la rue de Grenelle ne peuvent s'y résoudre. Comment Ne
-admettre qu'on crée des chaires ou des conférences pour 21008
+admettre qu'on crée des chaires ou des conférences pour
 une Faculté des « Lettres » qui a si peu d'élèves! — On
 oublie que les enseignements qui nous manquent
 dépassent très souvent le cercle très restreint de la
@@ -2443,12 +2443,12 @@ nulle, — par malheur.?
 [p. 180] chique. (1) Il n'existe donc plus de raison profonde
 pour réduire à un chiffre aussi bas le nombre de nos
 Universités, voilà ce qu'il faut se dire et non pas répéter
-538 machinalement une opinion vieillie.
+machinalement une opinion vieillie.
 Au reste, Liard et Lavisse devaient succomber justement en 1892, dans leur premier projet, parce que leur
 proposition renfermait une contradiction secrète. Ils
 voulaient décentraliser fortement et ils auraient abouti
 contre leur gré à augmenter l'engorgement de Paris.
-7448 Tous deux ont montré avec beaucoup de force l'inconvénient que présentait la dispersion des Facultés. Poussant à l'extrême ce système, ils disaient: Il n'y a d'Université véritable que là où sont réunies quatre Facultés,
+Tous deux ont montré avec beaucoup de force l'inconvénient que présentait la dispersion des Facultés. Poussant à l'extrême ce système, ils disaient: Il n'y a d'Université véritable que là où sont réunies quatre Facultés,
 Lettres, Sciences, Droit, Médecine. — La conséquence
 ) c'est que les petites Universités devaient disparaître.
 Elles auraient disparu, mais sans augmenter sensiblement les 7; ou 8 « grandes » qu'on voulait conserver.
@@ -2464,7 +2464,7 @@ Louis-Philippe et de l'Empire, à l'égard de la culture intellectuelle.
 Et les « ruraux » de l'Assemblée Nationale de 1872-1877. Comme ils
 auraient écrasé l'Enseignement Supérieur, s'ils en avaient eu le
 Elle va certainement en augmenter le nombre. L'Académie de,
-a Posen a été créée il y a deux ans. Hambourg, Francfort et peutêtre Cologne peuvent transformer d'un moment à l'autre leurs
+a Posen a été créée il y a deux ans. Hambourg, Francfort et peut-être Cologne peuvent transformer d'un moment à l'autre leurs
 riches établissements de haute Science. D'autres villes suivront.
 Avant dix ans l'Allemagne comptera trente Universités.
 
@@ -2556,7 +2556,7 @@ Je ne fais état que des importantes Universités: 50 à 60 pour les
 pour une population double de la nôtre, les États-Unis ont,
 déduction faite des non-valeurs, — un nombre d'Universités quadruple.
 
-[p. 184] Comment expliquer que Leïpzig, à son tour, ne nuise
+[p. 184] Comment expliquer que Leipzig, à son tour, ne nuise
 nullement à la prospérité de Halle qui est plus importante que Lyon même, notre première Université pro-
 à vinciale. Et Halle est à une heure d'express de Leipzig!
 Gættingue, à son tour, est proche de Halle. Giessen
@@ -2628,7 +2628,7 @@ française qui ait une tradition ininterrompue et qui
 [p. 186] ressemble à une bonne petite Université allemande où
 4 suisse. Il eût été impie de toucher à Nancy, succédané
 de Strasbourg. Quant à Lille, c'est la force même des
-1160 choses qui avait poussé l'État à y concentrer toutes les
+choses qui avait poussé l'État à y concentrer toutes les
 Facultés,en 1888. Le succès de l'Université catholique,?
 “L.* établie déjà en cette ville, montrait la nécessité de
 grouper tous les établissements d'enseignement supérieur et de n'en point laisser la moitié à Douai.
@@ -2853,7 +2853,7 @@ qui sont la raison d'être, la gloire de cette école? (2) Se
 
 doute-t-onde ce que cela demande de temps et d'efforts?: » AXE
 J'ai fait à ce propos une petite enquête auprès d'anciens condisciples renommés pour leur force de travail.
-L'opinion unanime a été que s'ils avaient été obligés de 1288
+L'opinion unanime a été que s'ils avaient été obligés de
 préparer leur licence ès-lettres concurremment avec leur
 (1) On ne peut presque rien faire des rares élèves de la Faculté
 des Lettres qui s'avisent d'aller à l'Ecole des Hautes-Etudes. Ils ne (14
@@ -2873,7 +2873,7 @@ fond des choses, peuvent, avec les meilleures intentions
 du monde, commettre des sottises irréparables.
 II
 LE DOCTORAT EN DROIT
-La loi de 1889 avait eu pour résultat de mültiplier les
+La loi de 1889 avait eu pour résultat de multiplier les
 candidats au doctorat en droit, qui devenaient de plus
 en plus rares. Au début, les professeurs de Droit, les
 Civilistes surtout, gémirent. Ils prédirent un abaissement
@@ -3069,7 +3069,7 @@ Hat 1.500 qui restent, il n'y en a eu que 765 d'effectifs. Il est vrai que.
 M. Croiset ajoute que « ce chiffre même (765) n'exprime pas toute
 la réalité », mais faisons la part de optimisme officiel.
 
-7480 (2) Pour justifier ces derniers chiffres, il me faudrait produire ici
+(2) Pour justifier ces derniers chiffres, il me faudrait produire ici
 des renseignements confidentiels. Je préfère m'en abstenir pour
 l'instant, mais je mets au défi l'Administration de me contredire.
 
@@ -3217,7 +3217,7 @@ considérable par la soustraction de tous les traitements
 de ce personnel « inférieur 2° en France, ajouter, aux
 chiffres des contributions de l'État français, les ressources provenant des droits des travaux pratiques, etc.
 C'est à cette double opération que je me suis livré pour
-140 composer les tableaux ci-joints.
+composer les tableaux ci-joints.
 J'ai étendu mes recherches non seulement aux établissements relevant de ce que nous appellerions en France
 Facultés des Sciences, mais aux Lettres, (2) au Droit, à
 nous faut suivre. — Pour le Mecklembourg et l'Alsace-Lorraine, je
@@ -3319,7 +3319,7 @@ tableau n" 3, pour ne pas multiplier les rubriques, on a réuni
 24.350 marks représentent la portion de la dotation en Matériel de LEE
 VInstitut d'Océanographie; pour Bonn (240 marks), le Musée des
 Antiquités Rhénanes; pour Kiel (3.150 marks), le Museum oaterlän- lié de
-._ discher Alterthümer; pour Würtzburg (11.000 marks), le Wagnerischer Museum; les 5.400 marks de Leipzig se décomposent en
+._ discher Alterthümer; pour Würtzburg (11.000 marks), le Wagnerischer Muséum; les 5.400 marks de Leipzig se décomposent en
 6.800 marks pour le Séminaire de Pédagogie, 600 marks pour une
 collection de Numismatique; de même à Rostock, les 150 marks
 s'appliquent à la Numismatique; à Strasbourg (2.500 marks), à
@@ -3381,7 +3381,7 @@ qu'elles font de préférence porter leurs économies. Si bien
 que nos Museums municipaux de province sont plutôt
 une virtualité qu'une réalité concrète. (3)
 (1) Le plus souvent il est impossible de distinguer les sommes
-consacrées en Allemagne à l'Institut, au Museum, au Jardin nique. Je lai fait pourtant chaque fois que je lai pu. — De
+consacrées en Allemagne à l'Institut, au Muséum, au Jardin nique. Je lai fait pourtant chaque fois que je lai pu. — De
 même, pour la minéralogie et la géologie, on réunit souvent en un
 seul le budget combiné de ces deux services que l'on porte tantôt
 à l'une, tantôt à l'autre rubrique.
@@ -3600,7 +3600,7 @@ qu'aux professeurs. Cette subvention n'est pas à dédaigner puisqu'elle atteign
 elle est mal répartie et n'a point de fixité, La comparaison avec les Universités allemandes montre que, —
 exception faite de Paris, de Lyon, de Bordeaux quiont
 
-Toulouse 2.333. — L'extrême irrégularité de ces chiffres, qui ne 1140
+Toulouse 2.333. — L'extrême irrégularité de ces chiffres, qui ne
 tiennent aucunement compte de l'importance respective des
 Universités, suffit à montrer qu'il s'agit en réalité de crédits
 extraordinaires. ce
@@ -3655,9 +3655,9 @@ Ceci obtenu, je crois que l'on pourrait estimer que
 notre situation est, sinon brillante, du moins honorable. (2)
 (1) Voyez la préface de M. Liard à la Statistique décennale
 de l'Enseignement supérieur (1889-1898) pages XXVI-XXVII.
-(2) Je laisse de côté la question du Museum de Paris. Il est trop
+(2) Je laisse de côté la question du Muséum de Paris. Il est trop
 clair que, en regard des revenus du Botanischer Garten, ainsi que
-du Museum et Instituts zoologiques de Berlin, les sommes affectées
+du Muséum et Instituts zoologiques de Berlin, les sommes affectées
 aux services similaires français sont affligeantes.
 
 rez-de-chaussée, Paris, cinquième arrondissement.

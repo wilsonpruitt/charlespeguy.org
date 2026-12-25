@@ -142,7 +142,7 @@ sont de plus en plus dangereux parce que nous avons à
 les battre périodiquement tous les dix ans. A force
 d'avoir des crises parfaitement régulières, il finira par
 y avoir une crise qui ne ressemblera pas aux autres, et
-qui emporterait la République. Aïnsi procèdent les
+qui emporterait la République. Ainsi procèdent les
 volcans et les tremblements de terre.
 Ce qui revient à dire, et nous y parvenons ainsi par
 une première voie, que si nous employons aussi mal et
@@ -150,7 +150,7 @@ aussi peu le décennat qui vient que le décennat quis'en
 est allé, nous serons de grands insensés devant le
 pays et de grands coupables.
 
-[p. 5] Par l'effort des antiministériels, et surtout des nationalistes, la bataïlle à fini par se livrer à peu près partout entre les ministériels et les antiministériels. Ainsi
+[p. 5] Par l'effort des antiministériels, et surtout des nationalistes, la bataille à fini par se livrer à peu près partout entre les ministériels et les antiministériels. Ainsi
 engagée, elle s'est terminée par un certain agrandissement des ministériels et un certain amoindrissement
 des antiministériels. Un classement ainsi obtenu a
 d'ailleurs un sens politique marqué. Mais ces résultats
@@ -267,7 +267,7 @@ avait pas eu d'amnistie. En réalité ce ne fut pas son
 qu'il fit en 1902.
 
 Cette méthode réussit; elle devait réussir; on
-embèêta les autres candidats républicains du département et de la région avec l'affaire Dreyfus, dont ils
+embêta les autres candidats républicains du département et de la région avec l'affaire Dreyfus, dont ils
 n'avaient pas fait beaucoup. Mais on ne pouvait pas
 
 embêter Jaurès. — Nous ne pouvons pas lui reprocher
@@ -584,7 +584,7 @@ faire de politique.
 
 Sa circonscription se creusait, se vidait, s'effondrait.
 
-Je consens qu'on rabaïisse M. Viviani et les politiciens interfédéraux; mais il ne faut pas que ce soit
+Je consens qu'on rabaisse M. Viviani et les politiciens interfédéraux; mais il ne faut pas que ce soit
 devant les politiciens socialistes révolutionnaires.
 
 Dans beaucoup de circonscriptions les guesdo-blanquistes ont fait au second tour et même au premier
@@ -718,7 +718,7 @@ qu'un guesdiste, et Jaurès qu'un rédacteur à la Petite
 République. [p. 26] Personnalité. On a voulu nous faire de l'élection
 Pressensé une élection éminente. C'est déjà beaucoup
 qu'elle fut une bonne élection. Je fus au courant de
-l'élection Pressensé peut-être avant le candidat luimême; je connais assez l'initiateur, l'inventeur de la
+l'élection Pressensé peut-être avant le candidat lui-même; je connais assez l'initiateur, l'inventeur de la
 ; candidature Pressensé; il est aujourd'hui totalement
 débordé par son invention; nous avons pour cet inventéur une estime respectueuse, beaucoup d'estime; je lui
 dis dès le principe combien cette invention, combien
@@ -1138,7 +1138,7 @@ par mettre dans l'action tout ce qu'ils avaient.
 Je n''admets donc pas que Pressensé fût dans l'Aurore moins engagé que les autres; je regrette qu'il
 ait rompu un engagement constitutionnel; je regrette
 
-[p. 40] que cette rupture ait été fomentée, vantée, féêtée,
+[p. 40] que cette rupture ait été fomentée, vantée, fêtée,
 
 Plus je vais, et l'expérience des cahiers ne fait que
 « me confirmer dans cette opinion, plus je crois profondément qu'il n'y a rien au monde qui pour laction
@@ -1469,7 +1469,7 @@ commémorations. Ne faisons pas comme les militaristes
 français, qui célèbrent les anniversaires de toutes nos
 défaites militaires. Nous n'avons déjà pas à être si fiers?
 de ce que nous avons fait, de ce qui nous est arrivé, de
-ce que nous avons obtenu. Le droit est resté violé. Nousmêmes nous avons oublié nos méthodes.
+ce que nous avons obtenu. Le droit est resté violé. Nous-mêmes nous avons oublié nos méthodes.
 Si la Ligue veut restituer l'ancienne activité dreyfusiste, elle n'y parviendra point en instituant un parti
 dreyfusiste, un parti politique dreyfusiste. Composé des
 anciens éléments dreyfusistes, ce parti dreyfusiste n'aurait aucun programme politique. M. Ludovic Trarieux,
@@ -1702,7 +1702,7 @@ sanctions économiques.
 
 Un avenir prochain fera voir qui étaient les véritables
 amis de Lagardelle, de ceux qui ont tout fait, qui ont
-risqué la rupture même et l'inimitié pour l'empécher de
+risqué la rupture même et l'inimitié pour l'empêcher de
 tomber dans la politique et dans le journal, ou de ceux
 qui, parce qu'ils y avaient avantage, l'y ont encouragé.
 
@@ -1938,7 +1938,7 @@ Je ne recherche pas le souci par plaisir. De mon
 naturel j'aimerais mieux n'en pas avoir. Mais je ne
 puis fuir les redoutables soucis des responsabilités matérielles que j'encours. Depuis trente mois je me demande
 au commencement de chaque mois et tout le long du
-mois si je pai'viendrai à faire mes traites pour la fin du
+mois si je parviendrai à faire mes traites pour la fin du
 mois. Ma valeur de travail en est considérablement
 diminuée. Il est temps que cela cesse. Il me faut des
 successeurs. Une responsabilité financière qui écrase

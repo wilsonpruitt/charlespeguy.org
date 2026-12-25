@@ -72,7 +72,7 @@ revues spéciales, — que ce soit de médecine ou que ce
 soit d'agronomie; — cette presse forme pour ainsi dire
 des départements intellectuels; comme la presse
 
-départementale proprement dite, et plus encore peutêtre, elle représente un grand nombre de lecteurs
+départementale proprement dite, et plus encore peut-être, elle représente un grand nombre de lecteurs
 sérieux.
 
 Enfin et surtout nous demandons à nos abonnés, à
@@ -322,9 +322,9 @@ Bah! c'est toujours ainsi. Si les forts ne mangeaient pas les faibles, il n'y au
 CLIFFORD
 C'est bien possible.
 Il bâille.
-MILES 1108
+MILES
 Cette grande maison vide est lugubre. Invitons
-les camarades à venir pendre la crémaillère. Voulezvous
+les camarades à venir pendre la crémaillère. Voulez-vous
 que j'aille le leur dire? BEA.
 
 CLIFFORD
@@ -629,7 +629,7 @@ CLIFFORD les regarde, hausse les épaules, et dit avec une
 Que voulez-vous? Il faut se faire à ce que les
 bonnes intentions ne soient jamais comprises. —
 Continuons malgré tout à faire ce que nous voulons
-faire, et tâchons de les rassurer. — Clodds, avezvous rédigé cette proclamation que je vous avais
+faire, et tâchons de les rassurer. — Clodds, avez-vous rédigé cette proclamation que je vous avais
 dictée ?
 CLODDS
 Oui, maréchal.
@@ -877,7 +877,7 @@ C'est évident. Il n'y a qu'à introduire dans le
 texte quelques formules simples, qui nous laissent
 la liberté d'agir à notre gré. — Voyons la proclamation. Vous permettez, maréchal? Il la prend des mains;
 de Clodds, et lit. Fort bien. C'est du meilleur effet.
-« … garantissons la sûreté personnelle, l'immunilé de toute vexation. » Voilà qui est digne de
+« … garantissons la sûreté personnelle, l'immunité de toute vexation. » Voilà qui est digne de
 l'armée de Sa Majesté et de son illustre chef. — Il
 me semble seulement... (C'est parfait. Je vous
 présente mes modestes observations... Vous en ferez
@@ -1606,7 +1606,7 @@ ces drôlés nous coûte 10 shillings par semaine? En
 six mois, nous avons dépensé 480.000 livres pour
 septembre 1901.)
 
-40.000 [p. 65] femmes et enfants, répartis entre les divers
+[p. 65] femmes et enfants, répartis entre les divers
 camps, pourvus de tout: nourriture, logement,
 vêtements, couvertures, médecins. Jusqu'à des
 écoles! Mrs. Simpson a déjà commencé, ce matin,
@@ -1969,7 +1969,7 @@ nos maux: ils ne les connaîtront que trop tôt.
 Il se baisse vers l'enfant, qui, familiarisé avec lui, le regarde, et joue avec la dragonne de son sabre.
 
 (1) « Vous pouvez bombarder nos villes et détruire nos villages,
-massacrér les jeunes gens, les vieillards et les enfants. Vous pacifierez l'Afrique comme ïil y a trois siècles Cromwell a pacifié
+massacrér les jeunes gens, les vieillards et les enfants. Vous pacifierez l'Afrique comme il y a trois siècles Cromwell a pacifié
 l'Irlande. Ce sera le silence, mais ce ne sera pas la paix. Exterminez,
 si vous le pouvez, toute la population mâle. Pourvu qu'il reste
 cinq mille femmes africaines enceintes, elles reconstitueront un
@@ -1989,7 +1989,7 @@ morte avant lui?
 CLIFFORD
 Elle a vécu après. TES ENS
 Pauvre femme! Clifford embrasse l'enfant. Monsieur,
-vous avez connu la souffrance; comment pouvezvous avoir la cruauté de la causer autour de vous?
+vous avez connu la souffrance; comment pouvez-vous avoir la cruauté de la causer autour de vous?
 CLIFFORD
 Nous ne faisons pas ce que nous voulons. On
 nous attribue nos actions, parce que nous sommes
@@ -1997,7 +1997,7 @@ nous attribue nos actions, parce que nous sommes
 [p. 82] les chefs. Plus haut nous sommes dans le commandement, plus nous devons servir.
 DEBORA
 Je n'admets point ces tristes excuses. Chacun est
-responsable de ce qu'il fait. Vous l'avez dit vousmême. J'aime mieux vous haïr que vous mépriser.
+responsable de ce qu'il fait. Vous l'avez dit vous-même. J'aime mieux vous haïr que vous mépriser.
 CLIFFORD
 J'accepte la responsabilité de mes actes; mais
 l'ordre ne vient pas de moi, il vient de la patrie. Je
@@ -2137,7 +2137,7 @@ Vous tolérerez. Ce qui est dit, est dit.
 LEWIS-BROWN
 
 Mais c'est la ruine!... Considérez, je vous prie,.…
-froidement.,.… ne vous fàchez pas. Les mines
+froidement.,.… ne vous fâchez pas. Les mines
 inondées.. Si l'on n'agit de suite, il faudra une
 année avant de pouvoir reprendre les travaux...
 Comment voulez-vous que je fasse?
@@ -2280,7 +2280,7 @@ MILES
 Quoi? cet enfant? Je ne comprends pas.
 CLIFFORD
 Tout le reste, voyez-vous, tout le reste, mais pas
-cela! — Assez là-dessus. J'ai trop lutté contre moimême. Je m'arrête enfin.
+cela! — Assez là-dessus. J'ai trop lutté contre moi-même. Je m'arrête enfin.
 
 [p. 93] MILES
 
@@ -2499,7 +2499,7 @@ cessé.
 ALAN
 Je ne sais pas ce que j'ai. Je suis triste.
 OWEN
-Moï aussi. Cela n'est pas gai.
+Moi aussi. Cela n'est pas gai.
 ALAN
 Enfin!
 s'éloigne.
@@ -2610,7 +2610,7 @@ OWEN
 aussi...
 
 EBENEZZER. — Je n'écoute rien. IL faut être un
-damné coquin pour résister aux soldats du Roï.
+damné coquin pour résister aux soldats du Roi.
 Quand l'Angleterre demande à un pays de sesou
 mettre, il doit être trop honoré qu'on l'ait choisi
 

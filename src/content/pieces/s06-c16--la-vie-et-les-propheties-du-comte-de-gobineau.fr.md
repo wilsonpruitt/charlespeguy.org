@@ -164,7 +164,7 @@ bien voulu me communiquer madame Jules Comte.
 Il y a ceux aussi, — du moins, c'est une conjecture dont je demande la permission d'ajourner les
 preuves, — qui, selon toute apparence, ne peuvent
 
-{4) Strasbourg, F. Staat, 1899. Deux volumes — En soustitre: La Démocratie voilà l'Ennemi.
+{4) Strasbourg, F. Staat, 1899. Deux volumes — En sous-titre: La Démocratie voilà l'Ennemi.
 
 [p. 7] ignorer entièrement ce Gobineau, dont ils sont
 comme imprégnés; ceux qui paraissent avoir accommodé sa pensée à leur usage et contribuent à
@@ -215,7 +215,7 @@ si la mémoire et l'œuvre entière du comte de Gobi-
 (1) Plon, 1903. — Ce volume est le premier d'une série consacrée
 par M. Ernest Seillière à La Philosophie de l'Impérialisme. Le
 second volume a pour titre Apollôn ou Dionysos; étude sur Frédéric Nietzsche et l'utilitarisme impérialiste. — Sur la parenté de Gobineau et de Chamberlain, on lira avec profit les articles de
-M. Seillière sur La Religion de l'Impérialisme (Revue des DeuxMondes, 1* et 15 décembre 1903 et 1* janvier 1904) et sur La Mission de l'empereur Guillaume II (Journal des Débats, 17 août 1904).
+M. Seillière sur La Religion de l'Impérialisme (Revue des Deux-Mondes, 1* et 15 décembre 1903 et 1* janvier 1904) et sur La Mission de l'empereur Guillaume II (Journal des Débats, 17 août 1904).
 
 (3) Précurseurs et Révoltés, Perrin, 1904.
 
@@ -256,7 +256,7 @@ quelque agrément à rendre une justice tardive à un
 écrivain qui, de son vivant, a souffert de l'inattention, voire de l'hostilité de ses contemporains.
 Mais ce ne serait pas de quoi nous retenir.
 Nous nous saurions gré d'avoir accompli cette tâche
-raflinée et pieuse. Mais nous en serions vite lassés.
+raffinée et pieuse. Mais nous en serions vite lassés.
 Et nous détournant vers des besognes plus actives,
 nous aurions hâte de solliciter d'autres œuvres, plus
 proches de nos préoccupations présentes.
@@ -473,7 +473,7 @@ jeune, habile aux jeux du raisonnement, exercé au
 sport des idées générales, d'élucider et de régenter
 tout par la logique et la magie d'une seule formule.
 Gobineau était alors obsédé par la formule de race,
-comme M. Taïne, un peu plus tard, fut obsédé par
+comme M. Taine, un peu plus tard, fut obsédé par
 la formule du milieu. Or, la pureté de race lui paraissait, en ce temps-là, la seule marque certaine
 d'aristocratie. Et comme, d'autre part, il apprenait
 de l'histoire que jamais les races ne se peuvent
@@ -745,7 +745,7 @@ Fôrster. Il s'est adressé à M. le professeur Overbeck, qui fut jadis l'intime
 M. Overbeck se souvient qu'au temps de ses séjours
 
 à Bâle, Nietzsche connaissait déjà Gobineauettenait!
-en très haute estime cet écrivain français, dont luimême entendit ainsi parler pour la première fois.
+en très haute estime cet écrivain français, dont lui-même entendit ainsi parler pour la première fois.
 Mais il ne peut dire si les impressions de Nietzsche
 se référaient à ses lectures, à des relations personnelles et suivies avec Gobineau, ou à des communications de Wagner. A cette dernière hypothèse,
 M. Kretzer objecte avec raison que Wagner fut
@@ -853,7 +853,7 @@ Peut-être aussi donnait-il à sa réponse une sorte
 de sens symbolique. « Les intelligences modernes,
 disait-il, aiment à détailler les choses. » (x) Lui ne
 détaillait point, et se souciait peu que, sous ce nom
-d'Odin, se dressaät « un dieu, un éponyme, ou la
+d'Odin, se dressât « un dieu, un éponyme, ou la
 personnification d'une race entière ». (2) Odin fut-il
 dieu, héros ou peuple? M. de Gobineau n'en décidait pas. Mais il tenait pour certain qu'un « souffle
 surnaturel » (3) eût présidé à la naissance et aux
@@ -939,9 +939,9 @@ C'est le père de notre écrivain..
 
 Joseph-Arthur, comte de Gobineau, vint au monde
 à Ville-d'Avray, le 14 juillet 1816, et grandit dans
-un entourage entièrement royaliste et dévot, peutêtre assez libre d'esprit. N'a-t-il pas conté que son
+un entourage entièrement royaliste et dévot, peut-être assez libre d'esprit. N'a-t-il pas conté que son
 père croyait à Voltaire comme au diable, tenait
-Charles pour un saint, — et les admiraït également? (1)
+Charles pour un saint, — et les admirait également? (1)
 
 On lui donna comme précepteur un étudiant de
 l'Université d'Iéna, qui lui fit aimer les Mille et une
@@ -959,7 +959,7 @@ jour vint le rejoindre, et plusieurs mois l'emmena
 vivre dans un vieux château altier du grand-duché
 de Bade. En 1830, comme il venait d'avoir quatorze
 ans, les Français obéirent soudain aux ardeurs de
-la saison chaude, changèrent leur roï, chassèrent
+la saison chaude, changèrent leur roi, chassèrent
 du trône les protecteurs de sa famille et de son
 avenir.
 
@@ -986,7 +986,7 @@ son indifférence, il a résolu de se brûler la cervelle
 dans sa maison! (1)
 Étonné et un peu inquiet, l'autre admire l'ingéniosité énergique de cette menace, s'humanise pour
 son gentil neveu, et l'institue son héritier.!
-C'était vers 1833, année brillante dans la chronique des salons du faubourg Saint-Germain. JosephArthur de Gobineau devenait alors un grand jeune
+C'était vers 1833, année brillante dans la chronique des salons du faubourg Saint-Germain. Joseph-Arthur de Gobineau devenait alors un grand jeune
 homme pâle et mince, aux manières avantageuses,
 candide, spirituel, et prodigieusement volontaire.
 
@@ -1144,7 +1144,7 @@ tomes de l'Essai sur l'inégalité des races humaines.
 
 Cet ouvrage rencontra tout de suite plus de faveur
 auprès des Germains que des Celtes. À Francfort,
-M. de Prokesch-Osten, diplomate autrichien et luimême éminent égyptologue, s'émerveille de la
+M. de Prokesch-Osten, diplomate autrichien et lui-même éminent égyptologue, s'émerveille de la
 science de l'auteur:
 
 — Ce monsieur de Gobineau, qui a écrit sur les
@@ -1186,7 +1186,7 @@ audace et son plaisir. Et si, chez tout penseur, la
 
 [p. 52] suprême réussite est peut-être de savoir caractériser, par une symbolique d'idées majestueuses et
 claires, les tendances cachées et fortes qui, menant
-certaines catégories d'hommes, le possèdent luimême, aucun philosophe, — mieux que ce fils d'émigrés et « petit-fils d'Odin — n'a assimilé la science
+certaines catégories d'hommes, le possèdent lui-même, aucun philosophe, — mieux que ce fils d'émigrés et « petit-fils d'Odin — n'a assimilé la science
 de son siècle, pour en extraire une pensée si docilement obéissante aux appels de sa nature.
 
 M. de Gobineau a regardé l'histoire du monde et
@@ -1240,12 +1240,11 @@ la vie et les prophéties du comte de Gobinean
 [p. 54] l'alternance des civilisations qui brillent, puis
 s'éclipsent, sur toute l'étendue de la planète, le long
 des siècles échelonnés. Dans ces combinaisons ethniques qui gouvernent en secret les oscillations de l'humanité sans cesse en mouvement, les hautes races
-jouent le rôle exclusif d'agents fécondants, civilisa-
-‘teurs, unificateurs. Maïs elles s'abâtardissent et se
+jouent le rôle exclusif d'agents fécondants, civilisateurs, unificateurs. Maïs elles s'abâtardissent et se
 perdent en composant avec les races viles, de beaucoup les plus nombreuses. Tandis que, par cette
 fusion, ces dernières ne s'élèvent jamais qu'à une
 très médiocre qualité humaine.
-Aïnsi, la hiérarchie s'efface par degrés; l'égalité
+Ainsi, la hiérarchie s'efface par degrés; l'égalité
 se réalise, mais dans le composite et le stérile. Et
 l'humanité dégénère, à mesure qu'elle se civilise.
 Car sa loi l'emporte vers l'uniformité ethnique, qui
@@ -1568,7 +1567,7 @@ Sa sincérité d'historien l'avertit d'abord que la;
 victoire sur l'exclusivisme ethnique est accessible
 aux seules rages douces pour le progrès humain: il
 découvre ainsi une vue scientifique d'un grand
-prix. Mais cette vue tend à déboucher sur une philosophie de l'histoire qui risquerait d'être une apologie de la mésalliance.. Son idiosynerasie nobiliaire s''éveille à ce péril; elle se révolte; elle lui
+prix. Mais cette vue tend à déboucher sur une philosophie de l'histoire qui risquerait d'être une apologie de la mésalliance.. Son idiosyncrasie nobiliaire s''éveille à ce péril; elle se révolte; elle lui
 commande de déshonorer le « mélange », par où
 s'oblitère la pureté des races de héros, et de nier le
 progrès, — füt-ce au prix d'un désaccord, — plutôt
@@ -1587,7 +1586,7 @@ L'expression des instincts apportés par moi en naissant. J'ai
 [p. 67] été avide, dès le premier jour où j'ai réfléchi, et j'ai réfléchi
 de bonne heure, de me rendre compte de ma propre nature, parce que fortement saisi par cette maxime: « Connais-toi toi-même », je n'ai pas estimé que je pusse me
 connaître, sans savoir ce qu'était le milieu dans lequel je
-vénais vivre et qui, en partie, mattirait à lui par la sympathie la plus passionnée et la plus tendre, en partie me
+venais vivre et qui, en partie, mattirait à lui par la sympathie la plus passionnée et la plus tendre, en partie me
 dégoûtait et me remplissait de haine, de mépris et d'horreur. (1)
 
 Son temps est rebelle à la notion de hiérarchie:
@@ -1604,7 +1603,7 @@ Et la théorie des mélanges de races le mènera
 une philosophie du « progrès », s'il s'était senti des
 préférences humanitaires.
 
-(1) Avant-propos de la deuxième édition de l'Essai (FirminDidot. 1884).
+(1) Avant-propos de la deuxième édition de l'Essai (Firmin-Didot. 1884).
 
 [p. 71] Méthode historique
 
@@ -1712,7 +1711,7 @@ centrale au sud-ouest.
 LIVRE TROISIÈME. — Civilisation antique rayonnant de
 l'Asie centrale vers le sud et le sud-ouest.
 
-LIVRE QUATRIÈME. — Civilisations sémitisées du sudouest.
+LIVRE QUATRIÈME. — Civilisations sémitisées du sud-ouest.
 
 Livre SsIIÈME. — La Civilisation occidentale.
 
@@ -1763,7 +1762,7 @@ aise. Ils n'ont rien altéré des constatations acquises. Je suis
 satisfait que les témoignages acquis par l'expérience aient
 encore plus démontré la réalité de l'inégalité des Races.
 
-[p. 77] Aïnsi, ce à quoi il tenait, c'était à sa divination:
+[p. 77] Ainsi, ce à quoi il tenait, c'était à sa divination:
 la « réalité de l'inégalité des Races ». Il tenait
 à la notion de hiérarchie ethnique, plutôt qu'aux
 applications immédiates et finies de cette idée. Et par
@@ -1829,7 +1828,7 @@ d'idées semblables et avec des instincts identiques. (1)
 
 Déjà, cette formule permet d'apercevoir à quelle
 
-infériorité l'auteur de Essai abaïssera les idées, en
+infériorité l'auteur de Essai abaissera les idées, en
 comparaison des tendances instinctives. Pour qu'il
 y ait « société », au sens gobinien, il faut que les
 instincts soient « identiques il suffit que les idées
@@ -1956,7 +1955,7 @@ temps où, dans son désir d'expliquer pourquoi
 Israël fut amené à la notion d'un Dieu unique, il se
 contentait d'indiquer: « Le désertest monothéiste.… »
 — Et nous savons quel emploi brillant, mais peutla vie et les prophéties du comte de Gobineau
-[p. 84] être assez artificiel, fit, plus tard, M. Taïne de la
+[p. 84] être assez artificiel, fit, plus tard, M. Taine de la
 « théorie des milieux
 
 Suivant cette doctrine, une île ne verra point, en fait
@@ -2113,7 +2112,7 @@ pût les dénoncer constamment, et servir à constater, dans
 tous les cas, leur existence, j'ai trouvé l'aptitude à créer
 la civilisation, mise en regard de l'impossibilité de concevoir
 cet état. C'est de cette recherche que je sors en ce moment.
-Maintenant, quel est le premier point dont je dois m'occuper? C'est incontestablement, après avoir reconnu en ellemême la cause latente de la vie ou de la mort des sociétés
+Maintenant, quel est le premier point dont je dois m'occuper? C'est incontestablement, après avoir reconnu en elle-même la cause latente de la vie ou de la mort des sociétés
 à un signe naturel et constant, d'étudier la nature intime
 de cette cause. J'ai dit qu'elle dérivait du mérite relatif des
 races. La logique exige donc que je précise immédiatement
@@ -2187,7 +2186,7 @@ dédain, parce qu'elle est stupide.
 « théorie des races » en elle-même, mais de la
 suivre chez Gobineau. Pourtant, vous me permettrez de concentrer devant vous les conclusions
 de M. Salomon Reinach, afin de montrer, — si je
-puis, — que, malgré les apparences, elles sont peutêtre moins éloignées des théories de Gobineau que
+puis, — que, malgré les apparences, elles sont peut-être moins éloignées des théories de Gobineau que
 nous ne serions tentés de croire.
 
 À première vue, cette assertion peut paraître
@@ -2256,7 +2255,7 @@ C'est l'essentiel, à ce qu'il semble. Et voici maintenant la seule divergence.
 A l'intérieur des grands types généraux, selon la
 couleur, Gobineau paraît admettre l'existence séparée et durable de types spéciaux. Et il les nomme:
 ce seront les Sémites, ce seront les Aryens. Tandis
-que, pour M. Salomon Reïnach, il n'y a point
+que, pour M. Salomon Reinach, il n'y a point
 d'« Aryens point de « Sémites », devant la science.
 Les vrais savants ont renoncé à faire mouvoir ces
 fantômes, qui peuplent seulement les polémiques de
@@ -2265,7 +2264,7 @@ temps qu'un Ernest Renan, un Max Müller, après
 avoir, « dans leur jeunesse, partagé et propagé l'erreur commune, n'ont pas hésité, quand ils ont vu la
 vérité, à y revenu' ». Consultons ici Gobineau. Je n'en disconviens
 pas: il nomme les Aryens, il nomme les Sémites; À
-il en fait les agents permanents, eflicaces, civilisateurs, — les moteurs de l'histoire du monde. Mais
+il en fait les agents permanents, efficaces, civilisateurs, — les moteurs de l'histoire du monde. Mais
 quelle notion se fait-il au juste de l'Aryen et du
 
 [p. 99] Sémite purs? À quel endroit les fait-il apparaître
@@ -2275,7 +2274,7 @@ humaines ?
 Pour Gobineau, l'individu adamite, ou de type
 primaire, contemporain de l'apparition de l'homme
 sur la terre, échappe, — vous le savez, — aux
-prises de la science: « Laïssons-le, tout-à-fait, ditil, en dehors de la controverse. » (1) Quels seront
+prises de la science: « Laissons-le, tout-à-fait, dit-il, en dehors de la controverse. » (1) Quels seront
 les types secondaires? Gobineau les identifie avec
 les « races bien caractérisées » (2) par la couleur.
 Puis, à l'intérieur de ces races proprement dites, il
@@ -2313,7 +2312,7 @@ quatrième (ou de n°*) ordre, c'est apparemment
 qu'il admet l'antériorité de types plus simples? A la
 vérité, il ne les nomme point, tandis que M. de
 Gobineau se hasarde à les nommer. Mais tous deux
-s'accordent à constater que ce sont des types disparus. — Aïnsi réduite à ce qu'elle est en réalité,
+s'accordent à constater que ce sont des types disparus. — Ainsi réduite à ce qu'elle est en réalité,
 leur divergence me paraît peu considérable. Et
 vous verrez sans doute comme moi une singulière
 garantie de la prudence et du sérieux de la théorie
@@ -2367,7 +2366,7 @@ M. Færster est devenu, comme on sait, le beau-frère de Nietzsche.
 M. de Wolzogen, ami et disciple de Wagner, est membre du
 Comité directeur de la Gobineau-Vereinigung.
 
-[p. 103] le feraitil? Notre temps est pourri, à l'en croire,
+[p. 103] le ferait-il? Notre temps est pourri, à l'en croire,
 par la gangrène des mélanges qui se sont propagés
 partout. Et il ne témoigne ni aversion, ni mépris
 au Sémite originaire, — exemplaire de lespèce
@@ -3086,7 +3085,7 @@ sémitisèrent. Et, s'étant sémitisés, ils déchurent.
 Ulysse fut l'enfant de ces métissages:
 
 Voilà bien le type du Grec trempé de phénicien; voilà
-lhomme qui nommerail certainement, dans sa généalogie,
+lhomme qui nommerait certainement, dans sa généalogie,
 plus de mères chananéennes que de femmes arianes. Courageux, mais seulement quand il le faut, astucieux par préférence, sa langue est dorée, et tout imprudent qui l'écoute
 plaider est séduit. Nul mensonge ne l'effraye, nulle fourberie
 ne l''embarrasse, aucune perfidie ne lui coûte. Il sait tout.
@@ -3317,7 +3316,7 @@ sans rémission, étant vidée de vestiges purs.
 Reste l'Amérique.
 
 Passant l'Océan, l'auteur de l'Essai recherche si
-là-bas, dans le Nouveau-Monde, s'accumulent peutêtre les réserves d'énergie ethnique qui pourraient
+là-bas, dans le Nouveau-Monde, s'accumulent peut-être les réserves d'énergie ethnique qui pourraient
 galvaniser encore la puissance et l'activité humaines.
 Mais vite il renonce à cet espoir. En effet, les
 trois civilisations, — alléghanienne, péruvienne et
@@ -3378,7 +3377,7 @@ aussi: supériorité des blancs sur les noirs et sur les
 jaunes, et, parmi les blancs, supériorité infinie du
 rameau aryen.
 
-Aïnsi dessinée, l'histoire est une fresque où
+Ainsi dessinée, l'histoire est une fresque où
 chaque peuple étend l'enduit de son sang et de sa
 couleur. L'art de l'histoire se transforme en une
 chimie de la nuance. A l'historien de déméler les
@@ -3428,7 +3427,7 @@ l'ironie d'un Gobineau sape et punit cette erreur:
 L'idée d'une inégalité native, originelle, tranchée et permanente entre les diverses races, est dans le monde une
 des opinions les plus anciennement répandues et adoptées;,
 et, vu l'isolement primitif des tribus, des peuplades, et ce
-relirement vers elles-mêmes que toutes ont pratiqué à une
+retirement vers elles-mêmes que toutes ont pratiqué à une
 époque plus où moins lointaine, et d'où un grand nombre.
 n'est jamais sorti, on n'a pas lieu d'en être étonné. A l'exception de ce qui s'est passé dans nos temps les plus modernes, cette notion a servi de base à presque toutes les
 théories gouvernementales. Pas de peuple, grand ou petit,
@@ -3543,7 +3542,7 @@ précéder le dernier soupir de notre espèce, en se détournant
 de ces âges envahis par la mort, où le globe, devenu muet,
 continuera, mais sans nous, à décrire dans l'espace ses
 orbes impassibles, je ne sais si l'on n'est pas en droit d'appeler la fin du monde cette époque moins lointaine qui
-verra déjà l'abaissement complet de notre espèce. Je n'aflirmerai pas non plus qu'il fût bien facile de s'intéresser avec
+verra déjà l'abaissement complet de notre espèce. Je n'affirmerai pas non plus qu'il fût bien facile de s'intéresser avec
 
 (à) Essai, Conclusion générale.
 
@@ -3663,7 +3662,7 @@ Les théoriciens lettrés du nationalisme français
 ignorent-ils l'œuvre de Gobineau? La connaissent-ils mal? C'est ce qu'on ne saurait croire d'écrivains si cultivés. Mais s'ils savent leur Gobineau,
 comment ont-ils à ce point négligé de définir leur
 parenté philosophique avec l'auteur de l'Essai sur;
-l'inégalité des races humaines? Pourquoi se sontils abstenus de lui conférer cette qualité d'initiateur,
+l'inégalité des races humaines? Pourquoi se sont-ils abstenus de lui conférer cette qualité d'initiateur,
 qu'ils attribuent si volontiers à Joseph de Maistre,
 à M. de Bonald, et, — bien plus arbitrairement,
 
@@ -3704,7 +3703,7 @@ Sur ce point de fait, nous ne pouvons attendre
 une entière clarté que de leur propre témoignage.
 
 Et un enquêteur littéraire semblerait fort avisé,
-qui irait trouver ces messieurs, et leur dire: (Avezvous Gobineau? Si vous l'avez lu (et même
+qui irait trouver ces messieurs, et leur dire: (Avez-vous Gobineau? Si vous l'avez lu (et même
 si vous ne l'avez pas lu), que pensez-vous de
 
 [p. 161] lui? Acceptez-vous de le classer parmi vos ancêtres? »
@@ -3741,7 +3740,7 @@ l'Essai sur l'inégalité et de l'Histoire d'Ottar Jarl
 sur la liste de ceux qu'il appelait récemment les
 « profonds observateurs du siècle dernier, depuis
 Bonald jusqu'à Taine, en passant par Balzac, Comte
-et Le Play... » (2) — Souhaïtons que M. Paul Bourget ne tarde pas à rendre plus hautement hommage
+et Le Play... » (2) — Souhaitons que M. Paul Bourget ne tarde pas à rendre plus hautement hommage
 à la mémoire du comte de Gobineau, qu'il admire!
 
 Enfin, j'ai feuilleté l'Enquête sur la Monarchie,
@@ -4040,7 +4039,7 @@ de la beauté, mais ne l'atteignent pas.
 
 Ceux qui y touchent de plus près sont nos plus proches
 parents: telles la famille ariane dégénérée de l'Inde et de la
-Perse, et les populations sémitiques les moins rabaïissées
+Perse, et les populations sémitiques les moins rabaissées
 par le contact noir.
 
 (Il est à remarquer que les mélanges les plus heureux, au
@@ -4097,7 +4096,7 @@ d'Auguste, comme Shylock au roi Salomon.
 
 Le Romain mentait, et ceux qui, dans le monde moderne,
 par haine de nos origines germaniques et de leurs conséquences gouvernementales au moyen-àge, ont amplifié ces
-häbleries, n'ont pas été plus véridiques. (1)
+hâbleries, n'ont pas été plus véridiques. (1)
 
 Mais ailleurs, comme s'il avait honte de cet hommage consenti à la force brute, si empreinte de vulgarité, et départie au hideux matelot malais comme
 à l'Aryen magnifique, Gobineau raffine: il spiritualise la force, tend à la confondre avec l'énergie,
@@ -4352,7 +4351,7 @@ on prétend découvrir entre eux quelque parenté de
 vues ethnologiques, il serait tout au plus permis de
 supposer que l'influence de l'Essai avait pu s'exercer
 sur Taine par voie détournée, à son insu, et justement à travers l'Histoire générale des langues
-sémitiques, d'Ernest Renan, que Taïne avait lue et
+sémitiques, d'Ernest Renan, que Taine avait lue et
 qu'il a citée.
 Le problème de l'influence de Essai sur Taine se
 trouve ainsi ramené au problème de cette même
@@ -4371,7 +4370,7 @@ problèmes scientifiques qui étaient leur souci commun, il avait ainsi le privi
 érudit et philologue qu'était alors Ernest Renan.
 
 Je tiens pour certain que M. Renan, au contraire
-de Taïne, n'est pas mort sans avoir lu l'Essai sur
+de Taine, n'est pas mort sans avoir lu l'Essai sur
 l'inégalité des races. (x) Et même, M. de Gobineau
 confiait sur le tard à une personne de ses amies
 « qu'il avait vu son Essai tout noté en marge de la
@@ -4717,7 +4716,7 @@ pressenti, lui donne cet avertissement discret:
 place marquée à l'Académie des Inscriptions... » (2)
 
 La guerre éclata. Pour l'auteur de l'Essai sur l'inégalité, ce fut un rude coup, accompagné de prévisions sinistres. Autant qu'il lui parût permis de rattatorique que l'on connaisse, entre un chef-d'œuvre du Lorrain et
-un miracle du Véronèse? On l'a comparé aussi à la baie de RioJaneiro. Mais qu'est-ce que cet enchevêtrement superbe d'innombrables bassins se succédant sous des montagnes déchiquetées,
+un miracle du Véronèse? On l'a comparé aussi à la baie de Rio-Janeiro. Mais qu'est-ce que cet enchevêtrement superbe d'innombrables bassins se succédant sous des montagnes déchiquetées,
 dont les nervures verticales hérissées de forêts semblent des
 orgues où se, montre seule la nature physique, où aucun souvenir
 humain ne parle, où les yeux seuls sont étonnés, éblouis, qu'est-ce
@@ -5428,7 +5427,7 @@ naître, avait besoin de l'âge et se trouve jeune dans la
 vieillesse.
 
 Lorsqu'il écrivit sur le tard cette page si sereine
-et si haute, je suis tenté de croire que M. de [p. 229] Gobineau n'était pas sans songer quelque peu à luimême. Lui aussi, dans les tourments d'une vie
+et si haute, je suis tenté de croire que M. de [p. 229] Gobineau n'était pas sans songer quelque peu à lui-même. Lui aussi, dans les tourments d'une vie
 moins bien récompensée, il avait constamment
 essayé de se prendre à toutes les anfractuosités de
 la nature. Lui aussi, dans un âge avancé, il sut
@@ -5487,7 +5486,7 @@ Quand la nature physique,
 disait-il,
 n'est pas imprégnée de la
 nature morale, elle donne peu d'émotions à l'âme, et c'est
-pourquoi les scènes les plus éblouissantes du NouveauMonde ne sauraient jamais égaler les moindres aspects de
+pourquoi les scènes les plus éblouissantes du Nouveau-Monde ne sauraient jamais égaler les moindres aspects de
 l'ancien.
 
 Et pourtant, dans le récit de son Voyage à
@@ -5678,7 +5677,7 @@ frappe pas, à moins de circonstances rares. C'est un tapage,
 des cris, des rires, des gémissements, des poussées à faire
 tomber les voûtes, et souvent aussi elles ne résistent pas.
 Car, bâties en briques crues en beaucoup d'endroits et
-eimentées à la grosse, elles s'écroulent avec fracas, surtout
+cimentées à la grosse, elles s'écroulent avec fracas, surtout
 aux approches du printemps, et on ne peut nier qu'elles
 n'écrasent et là quelques causeurs. Mais c'est un accident considéré avec beaucoup de philosophie, et on ne voit
 pas que personne en soit contrarié ni préoccupé.
@@ -5768,7 +5767,7 @@ les siècles passés aussi bien qu'aujourd'hui, des talismans
 qu'elles ont vus en contemplant les inscriptions cunéiformes
 de tous les genres. Les premiers explorateurs européens de
 la Perse ont appris des indigènes à en juger de même. [p. 241] Personne, jusque dans ces derniers temps où la science allemande et anglaise est venue émettre une autre hypothèse,
-n'avait soupçonné qu'il en püt être différemment, soit sur
+n'avait soupçonné qu'il en pût être différemment, soit sur
 ne s'est jamais imaginé que les caractères creusés sur la
 pierre vive, par une main mystérieuse, pussent avoir servi
 à fixer le souvenir des événements historiques dans des contrées où, depuis les jours d'Assuérus jusqu'à nos temps, les
@@ -6175,7 +6174,7 @@ que doivent s'adresser provisoirement les hommages. Mais
 voici qui est très remarquable, et j'y faisais allusion tout-à-
 l'heure en disant que la révélation nouvelle a des caractères
 qui lui sont spéciaux: Dieu n'a pas voulu cette fois laisser
-croire à l'humanité qu'elle était arrivée à son terme, et surtout que la révélation qui lui était faite se renfermäât dans
+croire à l'humanité qu'elle était arrivée à son terme, et surtout que la révélation qui lui était faite se renfermât dans
 un homme. Le Bäb, pour grand qu'il puisse être, n'est pas
 à lui seul le prophète, ou si l'on aime mieux, la prophétie
 
@@ -6409,8 +6408,8 @@ observée et de poésie. Et lui-même, il ne pensait
 comme très directement émanés de ses carnets de
 voyageur.
 
-Souvenirs de voyage; Céphalonie, Naxie et TerreNeuve... (1) Tel est le titre négligent de son premier
-recueil de nouvelles. — Et c'est seulement en soustitre qu'il donne leurs noms aux trois récits situés
+Souvenirs de voyage; Céphalonie, Naxie et Terre-Neuve... (1) Tel est le titre négligent de son premier
+recueil de nouvelles. — Et c'est seulement en sous-titre qu'il donne leurs noms aux trois récits situés
 dans les pays qu'il venait de voir: Le Mouchoir
 rouge; Akrivie Phrangopoulo; et la Chasse au
 
@@ -6429,7 +6428,7 @@ beaucoup d'entre elles peuvent être qualifiées en toute justice de rochers st�
 où la main des dieux les ont semés, ces rochers brillent
 comme autant de pierres précieuses. La lumière qui les
 inonde au milieu d'une atmosphère sans tache, et les flots
-d'azur qui les enchässent, en font, suivant les heures du
+d'azur qui les enchâssent, en font, suivant les heures du
 jour, autant d'améthystes, de saphirs, de rubis, de topazes.
 La réalité est stérile, pauvre, assez nue, certainement mélancolique; mais ces inconvénients s'effacent sous une majesté
 et une grâce incomparables. Les Cyclades donnent l'idée de
@@ -6621,7 +6620,7 @@ d'agir s'était présentée, il ne l'avait jamais laissée échapper.
 En aucun cas il n'avait permis à la rêverie d'intervenir
 entre lui et les faits; le monde ambiant n'avait connu de
 son âme que le côté pratique et l'âpreté judicieuse, honorala pie et les prophéties du comte de Gobineau
-[p. 276] ble, mais enfin l'äpreté au succès. Et c'était à ce moment où,
+[p. 276] ble, mais enfin l'âpreté au succès. Et c'était à ce moment où,
 parvenu jeune à un degré supérieur dans son état, tout lui
 devenant plus facile, promenant sur ce tout un regard
 désenchanté, il se demandait à lui-même quelle était la valeur intrinsèque des biens pour lesquels il avait si obstinément
@@ -7011,7 +7010,7 @@ terre dormait. Les eaux du lac, striées de bandes lumineuses, ondoyaient sous l
 — Je voudrais, dit Wilfrid en serrant les dents et parlant
 à voix basse, je voudrais qu'au lieu de cette scène de repos,
 nous puissions voir ici à plein, des yeux du corps, les
-royaumes du monde et leurs magnificences. Mais regardonsles des yeux de l'esprit. Contemplons ces multitudes qui
+royaumes du monde et leurs magnificences. Mais regardons-les des yeux de l'esprit. Contemplons ces multitudes qui
 grouillent et s''amassent, pomponnées, ornées, parées ou en
 guenilles. N'excluons personne. Reconnaissez-vous la barbarie toute pleine, non pas cette barbarie juvénile, brave,
 
@@ -7232,14 +7231,14 @@ temps. Vous y resterez; vous y tiendrez ma place. La conduite du gouvernement se
 aurez le droit d'ouvrir et de lire les dépêches, de prendre
 les résolutions et de donner les ordres... Vous allez ainsi,
 Lucrèce, diriger mes États, l'Église et le monde. Je vous
-sais digne de comprendre la valeur d'une pareille tàche.
+sais digne de comprendre la valeur d'une pareille tâche.
 
 [p. 297] Croyez-moi. Renoncez à des pleurs indignes de vous, par
 cela seul qu'ils sont inutiles... Sachez désormais que pour
 ces sortes de personnes que la destinée appelle à dominer
 sur les autres, Les règles ordinaires de la vie se renversent et
 le devoir devient tout différent. Le bien, le mal, se transportent ailleurs, plus haut, dans un autre milieu, et les
-mériles qui se peuvent approuver dans une femme ordinaire
+mérites qui se peuvent approuver dans une femme ordinaire
 deviendraient chez vous des vices, par cela seul qu'ils ne
 seraient que des causes d''achoppement, de ruine. Or, la
 grande loi du monde, ce nest pas de faire ceci ou cela,
@@ -7395,7 +7394,7 @@ prend à cette heure?.….
 Si je n'avais copié comme son élève, comme le plus
 attentif et le plus humble des élèves, l'inimitable carton de
 Pise; si mon oncle Bramante, en me faisant pénétrer secrètement dans la Sixtine, ne m'eût donné ce bonheur inappréciable de contempler les créations de cet homme tout-puissant, je ne serais pas ce que je suis, je ne pourrais seulement
-rêver ce que je saurai faire. Pourquoi baïsses-tu la tête?
+rêver ce que je saurai faire. Pourquoi baisses-tu la tête?
 J'exécuterai de plus grandes, de plus nobles choses que lui,
 bien qu'il soit un plus grand inventeur que moi... Pour moi,
 mon amie, je ne suis peut-être pas autant que lui, le Jéovah
@@ -7406,7 +7405,7 @@ ce qui est à moi a été à d'autres. Mais quoi! j'ai tout élargi,
 je me loue moi-même pour te rassurer et pour te plaire.
 Mais je te montre mon esprit tel que le ciel l'a fait, et non
 tel qu'une affection extrême l'imagine à tort. Je ne m'exalte
-pas, je ne me fais pas plus petit, et j'ai, par-dessus MichelAnge et bien d'autres, une prérogative dont tu ne me parles
+pas, je ne me fais pas plus petit, et j'ai, par-dessus Michel-Ange et bien d'autres, une prérogative dont tu ne me parles
 pas et qui vaut mieux, à elle seule, que tout ce qu'ils possèdent.
 LA DAME
 Je la connais, je la vois, je la respire !
@@ -7447,7 +7446,7 @@ L'auteur entreprend d'établir comme quoi les
 comtes de Gobineau, issus de libres bourgeois de
 Bordeaux, mais se rattachant, dans le passé, à une
 très vieille famille seigneuriale de Normandie et
-d'Angleterre, représentèrent jusqu'à lui la descendance du pirate norvégien Ottar Jarl, lequel fut luimême une émanation d'Odin. Des assertions si positives veulent être accompagnées de preuves. L'auteur les répand. Depuis les antiques « sagas » de Norvège, jusqu'aux archives du département de la
+d'Angleterre, représentèrent jusqu'à lui la descendance du pirate norvégien Ottar Jarl, lequel fut lui-même une émanation d'Odin. Des assertions si positives veulent être accompagnées de preuves. L'auteur les répand. Depuis les antiques « sagas » de Norvège, jusqu'aux archives du département de la
 Gironde, — en passant par le nobiliaire de Guyenne
 et par la Chronique rimée des anciens ducs de [p. 309] Normandie, — il a fouillé tous les cartons. et puisé à
 toutes les sources: il nous ouvre tout son trésor: il
@@ -7962,14 +7961,14 @@ sa noblesse pût paraître suspecte à un rigoriste tel
 à une situation considérée », surent s'y maintenir.
 Du quinzième au dix-huitième siècle, ces fiers
 bourgeois, ses ancêtres, derniers héritiers de l'Aonneur, — sinon du sang d'Ottar Jarl, — achètent des -
-terres à Izon, près d'Anglade et de la Mothe SaintSulpice, dans le voisinage de Libourne:
+terres à Izon, près d'Anglade et de la Mothe Saint-Sulpice, dans le voisinage de Libourne:
 
 Il est curieux de voir que Matthieu de Gournay, le sénéchal des Landes, avait des droits à Izon comme prévôt de
 l'Entre-deux-mers, et en même temps que les Gobineau s'y
 établirent, d'autres Gournay y parurent, ainsi que dans les
 localités voisines, St-Loubès, Nérigean, Vayres. Enfin, les
 armes de la branche de Nigel, le palé de six pièces, sont
-gravées sur la muraille à la gauche du portail de SaintMartin d'Izon. Sept générations de descendants du Norvégien ont été, en partie, enterrées dans cette église à compter
+gravées sur la muraille à la gauche du portail de Saint-Martin d'Izon. Sept générations de descendants du Norvégien ont été, en partie, enterrées dans cette église à compter
 de la seconde partie du xvi' siècle. Mais, de nos jours,
 le cardinal-archevêque de Bordeaux ne s'est fait nul scrupule de supprimer ces tombes et les a remplacées par un
 pavé quadrillé plus agréable à son goût. Quant aux ossements, on en a fait ce qu'en font les révolutionnaires. L'autorité ecclésiastique s'est montrée dans tous les temps, dans

@@ -68,7 +68,7 @@ des fuyards: trois morts et de nombreux blessés.
 
 Ont comparu, la semaine dernière, dix des manifestants
 arrêtés au cours des désordres.
-Le premier des inculpés est Bonvois-Marinier, âgé de dixhuit ans, né à Lille, sans domicile fixe, évadé de la colonie
+Le premier des inculpés est Bonvois-Marinier, âgé de dix-huit ans, né à Lille, sans domicile fixe, évadé de la colonie
 pénitentiaire de Boulogne en juillet 1898; il y était enfermé
 depuis 1896 pour vagabondage.
 Le procureur requiert une peine sévère.
@@ -138,8 +138,7 @@ son influence, évolue vers la religion du Christ. Néron et
 l'Apôtre Pierre dominent les événements et les déterminent.
 Le géant Ursus, l'athlète Croton, le Chilon Chilonidès, cent
 autres comparses mouvementent l'action. Sans que l'originalité foncière de l'œuvre en soit un instant compromise,
-telles parties feront songer à l'éclat descriptif d'un Flau- DE
-5008 Bert (festin au Palatin, incendie de Rome, scènes du Cirque),
+telles parties feront songer à l'éclat descriptif d'un Flaubert (festin au Palatin, incendie de Rome, scènes du Cirque),
 à la rudesse d'un Kipling (mort de Néron), à la simplicité
 persuasive d'un Tolstoi (supplice de Pierre), au scepticisme supérieur d'un France (conversations de Pétrone): infinie fai
 var été de tons dont les contrastes s'unifient dans l'harmonieuse coulée du style de Sienkiewicz; variété infinie
@@ -343,7 +342,7 @@ rendre attrayante la lecture d'un roman social en laissant
 se dégager, de l'action même, les idées et les théories. Dans
 le Journal d'une femme de chambre, qui paraît aujourd'hui chez Fasquelle, en un volume de la Bibliothèque Si
 Charpentier, l'auteur a certainement choisi le meilleur poste
-d'observation, celui d'où l'on peut le mieux voir se 1.208
+d'observation, celui d'où l'on peut le mieux voir se
 dérouler les tableaux de corruption, de misère, parfois aussi
 de grandeur, dans les milieux les plus divers de la société
 Celle-ci est un peu violente, comme on dit familière
@@ -746,7 +745,7 @@ blanche publie les saletés de Mirbeau, je suis de quinzaine en quinzaine envahi
 [p. 43] croissait et me mangeait. Je suis né rageur. Je suis
 devenu rageur. Je suis rageur. Si j'avais un mètre
 sta et les muscles que j'ai toujours!
-vainement souhaïtés, je ragerais moins. Mais je n'ai,
+vainement souhaités, je ragerais moins. Mais je n'ai,
 ajoutés au mètre habituel, que soixante centimètres.
 Avec cela coléreux et, disent mes amis, violemment
 autoritaire. Donc je rage perpétuellement. Et depuis
@@ -808,7 +807,7 @@ parce que je suis anti-alcoolique. Bien sûr, dit-il à mon
 collègue d'anglais qui cherchait le rapprochement. Bien
 sûr: si ces gamins-là nous avaient apporté une bouteille
 d'absinthe qu'ils auraient bue en lisant, vous-même,
-monsieur Boisdenier, qui êtes un homme patient, vousmême vous auriez foutu la bouteille dans la cheminée.
+monsieur Boisdenier, qui êtes un homme patient, vous-même vous auriez foutu la bouteille dans la cheminée.
 [p. 45] Boisdenier ne répondait pas. — Tout de même,
 continua M. Thomas, vous n'allez pas vous faire malheureux pour toutes ces saletés. Allez déjeuner et venez
 tous les deux avec nous. Vous traiterez la question en
@@ -832,7 +831,7 @@ n'avons-nous pas énoncés sur la liberté de la presse, de
 l'écriture et de l'impression. Avons-nous assez tapé sur
 l'ancien régime et sur la Bastille, sur la censure et sur
 lInquisition, sur le pilon et sur les bûchers de livres, et
-sur le Saint-Office et la congrégation de l'Index. Avonsnous assez spirituellement raillé les Russes, qui étendent
+sur le Saint-Office et la congrégation de l'Index. Avons-nous assez spirituellement raillé les Russes, qui étendent
 sur les passages interdits une épaisse et noire tartine. Avons-nous assez raillé Monsieur le Censeur examinant les livres de messieurs les potaches. Et voilà
 
 [p. 46] qu'à la première occasion sérieuse mon premier
@@ -861,7 +860,7 @@ et c'est en définitive une opération désagréable que de
 libérer sa conscience, comme on disait naguère. Enfin me
 je ne t'en veux pas trop. C'est le métier qui déteint.
 sur toi.
-L'abondance de ces communications nous force à en pres et.
+L'abondance de ces communications nous force à en
 remettre la suite à un prochain cahier,
 
 [p. 47] Nous publions cette réponse comme elle était prête à
@@ -995,7 +994,7 @@ souverains qui étaient de bonne foi sont devenus
 Pour, cause de difficultés le Comité général a été
 transféré en face, au 18, une boutique sur la rue. La
 séance du 35 juillet commença comme d'habitude. Le
-citoyen Grados présidait. A neuf heures on lut le procèsverbal
+citoyen Grados présidait. A neuf heures on lut le procès-verbal
 de la précédente séance. Il y eut quelques réclamations, suivies de quelques rectifications, parce que
 la rédaction du citoyen Dubreuilh était un peu trop intelligente. La requête figurait au seuil de l'ordre du a
 "jour: Bien qu'on l'y eût placée d'un commun accord à
@@ -1382,7 +1381,7 @@ un intellectuel pour embêter les intellectuels.
 Considérant que le premier devoir du Parti Socialiste unitairement constitué est d'assurer la victoire du
 
 Prolétariat dans la lutte que la classe ouvrière soutient
-contre la classe capitaliste; 131"
+contre la classe capitaliste;
 Regrettant que l'on ose proposer au Prolétariat des
 devoirs de luxe quand le peuple suffit à peine au come
 

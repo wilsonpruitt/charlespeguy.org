@@ -182,7 +182,7 @@ Je distinguai l'un d'entre eux comme le type le plus
 achevé de cette brocante spirituelle.
 Sa curiosité s'étendait des tragédies de Racine
 aux chansons de ces peuplades ouralo-altaïques qui
-vivent dans les foundras de la Sibérie septentrionale de poisson, de lait de renne et de graisse de
+vivent dans les toundras de la Sibérie septentrionale de poisson, de lait de renne et de graisse de
 phoque. Mais je crois qu'il eût donné volontiers son
 érudition linguistique qui était prodigieuse pour
 savoir tenir proprement une fourchette.
@@ -367,7 +367,7 @@ l'honneur de monsieur votre père qui sera loin de
 vous en savoir aucun gré et dont vous ferez fermer
 la boutique. Les intelligences de votre espèce sont
 trop rares dans votre pays pour que vous vous
-exposiez aux prisons de François-Joseph. Si j'ai un 1308
+exposiez aux prisons de François-Joseph. Si j'ai un
 conseil à vous donner, le voici: J'imagine que
 depuis quelque. vingt-cinq ans que votre père se
 livre au négoce, il doit avoir amassé de sérieuses
@@ -409,7 +409,7 @@ l'histoire et à la sociologie et de la situation faite au
 parti intellectuel dans le monde moderne. — Les recherches que nous avons commencées sous ce titre sont
 si difficiles par elles-mêmes et si longues, la réalité où
 nous les poursuivons depuis le Zangwill est par elles
-même si invinciblement inépuisable que ces recherches 4700
+même si invinciblement inépuisable que ces recherches
 non seulement ne s'achèveraient point, mais que même
 sans doute elles n'avanceraient pas si nous y inter- « LES
 calions, à mesure qu'elles se produisent, et les objections, et les réponses aux objections. C'est alors que
@@ -484,7 +484,7 @@ parti intellectuel moderne d'avoir une métaphysique
 officielle, une métaphysique d'État, et de vouloir
 l'imposer à tout le monde par les moyens de la force
 gouvernementale. Ce qui est attentatoire à notre vieille
-114 amie la très honorablement connue liberté de con- À
+amie la très honorablement connue liberté de con- À
 Le science, 'et très formellement aux principes et au texte
 de la déclaration des droits de l'homme et du citoyen.
 Hélas il [en] est bien incapable!
@@ -497,7 +497,7 @@ pour avoir sa métaphysique, — et même sa religion,
 Du même, — où cette religion, — a pour ainsi dire de à
 “4 Faire de la métaphysique, avoir une métaphysique,
 avoir sa métaphysique, — sa religion, — n'est pas en
-162 soi-même et par le fait une opération supérieure, de je
+soi-même et par le fait une opération supérieure, de je
 ne sais quelle supériorité mystérieuse. Tout le monde de
 44 au contraire a sa métaphysique, profonde ou superficielle, forte ou faible, bonne ou mauvaise, grossière
 ou fine, ou déliée. Rien n'est aussi commun que la
@@ -585,12 +585,12 @@ Je n'accuse pas le bloc ni le parti moderne intellectuel d'être capable. J'accu
 
 [p. 34] le bloc le parti intellectuel moderne récemment aggloméré d'avoir une métaphysique, de la vouloir imposer à
 tout le monde par les moyens de la force gouvernementale, en matière d'histoire et dans la matière de la sociologie, par un abus de l'histoire et par un usage de la
-173 sociologie, pour assurer leur domination dans le temporel en l'ayant assurée dans le spirituel.
+sociologie, pour assurer leur domination dans le temporel en l'ayant assurée dans le spirituel.
 En un mot et en définitive j'accuse en effet le bloc, et
 dans le bloc j'accuse capitalement le parti intellectuel
 moderne assez récemment aggloméré de vouloir assurer
-7100 et d'avoir commencé d'assurer par les moyens de la
-204 force gouvernementale temporelle une domination
+et d'avoir commencé d'assurer par les moyens de la
+force gouvernementale temporelle une domination
 ET ‘semble et étroitement mêlée et confondue temporelle et
 1 a aux principes, et au principe, de la République, redoutablement contraire aux principes et au principe de la
 Révolution, infiniment contraire au principe de liberté,
@@ -598,7 +598,7 @@ Révolution, infiniment contraire au principe de liberté,
 Mais je reprends ma citation de la grande écriture de
 notre collaborateur.
 Ce que je veux noter encore seulement, d'un mot,
-dans ceci, que tout le monde a sa métaphysique, c'est +458
+dans ceci, que tout le monde a sa métaphysique, c'est
 que sont ou deviennent seules véritablement insupportables les métaphysiques, — les religions, — qui se
 renient, qui ne se veulent point donner pour ce qu'elles LA
 12 sont, qui se veulent donner pour des physiques.
@@ -623,8 +623,7 @@ quant à ceux de ses
 membres qui pensent à remonter aux causes premières
 (combien peu!) ily en a je pense plusieurs qui admettent les propositions suivantes: à
 Moi je ris (en moi-même), non point de me voir si:!
-À belle, mais de voir venir d'un bon pas régimentaire plusieurs belles propositions bien alignées, qui nous servi- 1}
-4 ront toute la vie de vis-à-vis et qui sauront bien entretenir la conversation.
+À belle, mais de voir venir d'un bon pas régimentaire plusieurs belles propositions bien alignées, qui nous serviront toute la vie de vis-à-vis et qui sauront bien entretenir la conversation.
 1 plusieurs qui admettent les propositions suivantes
 De. 1° les métaphysiques des diverses religions sont des
 contes de fées pour bébés sauvages
@@ -632,8 +631,8 @@ hi. C'est là ce que je nomme un raccourci de l'histoire
 des religions. Nous ne sommes pas près de finir d'en
 entendre parler quand dans nos recherches de la situation faite à l'histoire nous en viendrons particulièrement
 
-1100 [p. 36] à la situation faite à l'histoire des religions dans le
-440 monde moderne. Maïs aujourd'hui je préfère passer
+[p. 36] à la situation faite à l'histoire des religions dans le
+monde moderne. Maïs aujourd'hui je préfère passer
 tout de suite à la proposition deuxième.
 0 2° les métaphysiques des plus célèbres philosophes
 grecs et celles de quelques notoires modernes qui se sont
@@ -703,10 +702,10 @@ ce qui vient, dans une différence, totale, de la différence
 de langage, et de la différence de la réalité.
 Pour moi personnellement je me fais fort et je me
 chargerais, pourvu que j'eusse trente ou quarante ans
-devant moi, et que l'on voulût bien me rendre mon premier clerc, de répérer dans toutes ces théories modernes ou prétendues telles et d'en sortir notamment
+devant moi, et que l'on voulût bien me rendre mon premier clerc, de repérer dans toutes ces théories modernes ou prétendues telles et d'en sortir notamment
 tant de théories antiques, — transposées? — à peine;
 de dire: ceci est proprement atomistique; et: ceci au
-4508 contraire est proprement éléatique; ceci vient des
+contraire est proprement éléatique; ceci vient des
 
 : Pythagoriciens; mais: ceci vient d'Aristote et n'est
 point platonicien. Toute la différence qu'il y a, c'est
@@ -762,7 +761,7 @@ je prie que l'on ne se scandalise point, s'il est vrai que
 rien ne peut nous servir autant de comparaison et de
 repère et de référence pour les événements d'alimentation mentale et sentimentale que les événements sensiblement correspondants de l'alimentation charnelle.
 Donc je suppose que je demande à un monsieur:
-monsieur le délicat moderne et le cérémonieux, voulezvous bien vouloir bien me dire ce que vous pensez de
+monsieur le délicat moderne et le cérémonieux, voulez-vous bien vouloir bien me dire ce que vous pensez de
 
 l'alimentation carnée et que d'un air de dégoût il me
 
@@ -833,7 +832,7 @@ grandes théories antiques, ni même les filiales, mais où
 nous puissions seulement reconnaître des théories antiques transposées, à la moderne.
 Et par ces articles de M. Duhem, — et par ces idées
 que nous retrouverons, — nous joignons cette idée de
-notre maître M. Sorel, — combien, et de combien, n'estil pas notre maître, ingénieur, dans toutes ces questions
+notre maître M. Sorel, — combien, et de combien, n'est-il pas notre maître, ingénieur, dans toutes ces questions
 qui touchent à la technique, à l'industrie, au sens de la
 technique et de l'industrie, à la relation de l'industrie,:
 moderne, à la science, moderne, — cette idée que nous
@@ -1076,7 +1075,7 @@ souffre pas d'être contrefaite. Non seulement elle ne
 peut pas être contrefaite par un imposteur, mais elle
 ne peut être ni refaite ni doublée par l'homme et par le
 peuple de la meilleure volonté. Le plus grand philosophe du monde, la plus grande philosophie du monde,: VOS
-grande en ellemême et par la considération de sa 1550
+grande en elle-même et par la considération de sa 1550
 valeur intrinsèque et de son mécanisme intérieur
 propre, est aussi démunie qu'un enfant quand il s'agit
 de recréer d'une autre philosophie. Je ne dis pas seulement l'homme le plus savant, ce qui n'est que trop
@@ -1314,7 +1313,7 @@ n'arrivait pas, que l'on fait, qui se fait, ou qui ne se faisait pas. Quand c'es
 En ce sens qu'on ne le redouble pas, mais non pas en;
 ce sens qu'on ne peut pas le perdre. Quand ce n'est pas
 fait, quand c'est raté, il se peut que ce ne soit fait
-+114 jamais, que ce soit raté une fois pour toutes.
+jamais, que ce soit raté une fois pour toutes.
 Cette confusion de la métaphysique du parti intellectuel moderne entre le progrès linéaire des techniques,
 réel, et un progrès linéaire, imaginaire, des théories,
 1108 vient elle-même enfin d'une incapacité, originelle, plus;
@@ -1377,7 +1376,7 @@ recouvre pas, loin de là, cette autre distinction, infiniment plus profonde et 
 +4 è Il n'y a qu'un mot à dire, et les personnes qui savent;
 et qui ont réfléchi combien les opérations du jeu entrent
 profondément dans les opérations de la vie, les personnes qui ont pensé un peu à cette entrée, à cette
-510 pénétration, si inquiétante et si profondément, si
+pénétration, si inquiétante et si profondément, si
 naturellement et si tranquillement immorale, si mystérieuse, ne seront point étonnées que ce mot soit un mot
 qui à pris particulièrement un sens tout particulier dans:
 un jeu, et dans le jeu qui est devenu comme le représentant éminent et comme le symbole essentiel du jeu,
@@ -1448,7 +1447,7 @@ faiblesse, comme le défaut de l'armure, presque initial,
 particulièrement bien placé, particulièrement bien
 trouvé, sinon de tout le kantisme, au moins de tout le
 kantisme critique, ou de tout le criticisme kantiste, que
-cette assimilation et que ce parallélisme a été nié, critiqué lui-même, qu'ainsi le critique a été critiqué, luimême, et qu'enfin nous sommes donc là en présence
+cette assimilation et que ce parallélisme a été nié, critiqué lui-même, qu'ainsi le critique a été critiqué, lui-même, et qu'enfin nous sommes donc là en présence
 d'un fait nouveau, d'un fait acquis, une fois pour toutes,
 d'un progrès, comme il y en a dans la science.
 
@@ -1659,7 +1658,7 @@ C'est vraiment en ce sens que le moderne est libre.
 En ce seul sens. Il y a seulement une différence. Quand
 cette liberté fonctionne à son avantage, quand elle fait
 -le jeu de ses intérêts, le moderne se vante, et hautement, de cette liberté. Il n'en a pas toujours été ainsi.
-Il n'en est pas ainsi dans notre commune estimation de 1214
+Il n'en est pas ainsi dans notre commune estimation de
 la mise au linceul des mondes précédents. Si la mémoire
 d'Hypatie demeure une des plus hautement honorées
 entre toutes les mémoires humaines, si elle a une situation presque unique dans un Panthéon des mémoires

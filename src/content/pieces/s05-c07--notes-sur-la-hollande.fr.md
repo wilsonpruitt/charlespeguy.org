@@ -48,7 +48,7 @@ premier cahier supplémentaire de la quatrième série,
 — notre nouveau collaborateur M. Henri Michel,
 conservateur de la bibliothèque d'Amiens:
 
-Le goût de l'aventure et celui de l'intimité sont peutêtre les deux sentiments primitifs dont les alternances
+Le goût de l'aventure et celui de l'intimité sont peut-être les deux sentiments primitifs dont les alternances
 et les conflits expliqueraient le mieux le rythme de la
 sensibilité humaine. Vivre en soi et sortir de soi, c'est
 toujours l'un ou l'autre de ces vœux qui préside à
@@ -154,7 +154,7 @@ lient aux jours, apportant de semblables pensées et
 prolongeant les mêmes soucis; d'une existence non pas
 inerte et vainement immobile, mais que remplit toute
 une seule étude et qui demeure, dans son progrès, longuement fidèle à quelque façon de sentir et de vivre
-qui s'afline et s'approfondit par sa durée même.
+qui s'affine et s'approfondit par sa durée même.
 
 C'est ainsi, d'ailleurs, que vécut le plus souvent le
 peuple de ce pays. Le réalisme de ses peintres est toujours comme pénétré de conscience. Descartes le choisit
@@ -453,7 +453,7 @@ fleurs; des fleurs encore derrière les vitres des vérandas; et, parfois, par u
 tenture, l'angle d'un haut buffet ou, dans l'ombre, le
 cuivre luisant d'un lustre. Sans doute il n'y a rien là de
 bien rare, et ce sont choses que l'on peut voir partout.
-Mais il en est des images de la vie comme des chefsd'œuvre de l'art; leur valeur expressive tient à d'imque l'analyse ne peut atteindre et que l'à peu près du
+Mais il en est des images de la vie comme des chefs-d'œuvre de l'art; leur valeur expressive tient à d'imque l'analyse ne peut atteindre et que l'à peu près du
 langage est impuissant à exprimer. Je me souviens, à
 l'angle de deux canaux, d'une maison d'apparence
 plutôt modeste, tout enveloppée de feuillage, la pierre
@@ -568,7 +568,7 @@ Guyane, des îles de la Sonde. C'est la vision d'un
 étrange Orient, plus lointaine et plus pénétrante sous
 les fins brouillards du Zuiderzée qui l'enveloppent. Au
 Jardin zoologique, une merveille, l'aquarium, tout un
-raccourci des féeries monstrueuses de la mer. Aïlleurs,
+raccourci des féeries monstrueuses de la mer. Ailleurs,
 ce sont d'autres richesses dont l'aménagement témoigne
 des mêmes goûts. Le rez-de-chaussée du musée royal
 est un admirable bric-à-brac où sont entassées dans la
@@ -680,7 +680,7 @@ cours en a brisé la force. Son glissement invisible ne
 fait qu'accumuler de nouveaux sables au long des;
 dunes. La mer est plus redoutable, et l'on a dû, de ce
 
-[p. 26] côté, élever contre elle la plus robuste digue des PaysBas. Dunes et digues encerclent l'ile tout entière et la
+[p. 26] côté, élever contre elle la plus robuste digue des Pays-Bas. Dunes et digues encerclent l'ile tout entière et la
 séparent des autres terres. Une haute clôture barre
 partout l'horizon comme les bords d'une large coupe.
 L'intérieur, avec sa petite ville centrale de Middelbourg, ses villages tranquilles, ses routes étroites, ses
@@ -761,7 +761,7 @@ propriation est, assurément, l'un des plus irréductibles
 qui soient dans le cœur de l'homme. N'est-il pas une
 
 forme de la loi plus générale qui fait de chaque parcelle
-de l'être un foyer de force attractive? Quand les pauvres enfants s'écrient: « Ce chien est à moi », gardonsnous bien de dire que c'est le commencement de
+de l'être un foyer de force attractive? Quand les pauvres enfants s'écrient: « Ce chien est à moi », gardons-nous bien de dire que c'est le commencement de
 l'usurpation; ils collaborent sans le savoir à la consistance universelle, et c'est au contraire le commence.
 ment de l'amour. (1) Car si l'amour est un don, il est
 aussi une prise. Toute affection est jalouse et veut tout
@@ -949,7 +949,7 @@ ardent ce qu'ils avaient cru trouver d'un cœur paisible
 et pour avoir poussé jusqu'à l'extrême leur souci d'intimité, sut toucher au fond mystérieux des âmes et
 des êtres et jusqu'au solitaire infini qu'ils recèlent
 intérieurement. Ces limites dernières de l'émotion et
-de la pensée que d'autres atteignirent, comme MichelAnge, par lhéroïque emportement d'un idéalisme hautain, ou, comme Shakespeare, par une clairvoyance
+de la pensée que d'autres atteignirent, comme Michel-Ange, par lhéroïque emportement d'un idéalisme hautain, ou, comme Shakespeare, par une clairvoyance
 qui pénètre tous les secrets, Rembrandt y parvint par
 la voie intérieure et souterraine. Il s'enferme à son
 tour dans la douce maison hollandaise, mais il la
@@ -971,7 +971,7 @@ ensemble; il parle, on voit trembler ses lèvres; et ses
 pieds de voyageur qu'on distingue dans l'ombre sont
 plus rassurants encore dans leur pose familière.
 Et pourtant qu'il demeure lointain! Une clarté surnaturelle baigne son front et ruisselle avec ses cheveux; un souffle de miracle est entré avec lui dans la
-salle étroite, et la joie des disciples, s'étonnant d'ellemême, s'exprime en des gestes craintifs. Le mystère
+salle étroite, et la joie des disciples, s'étonnant d'elle-même, s'exprime en des gestes craintifs. Le mystère
 dont ils ont senti la présence leur est plus cher et plus
 poignant de toute la frêle sécurité qui l'enclôt. A ces
 cœurs simples, il vient d'être donné de comprendre et
@@ -1123,7 +1123,7 @@ grévistes, eut un entretien avec le président du syndicat patronal, qui ajourn
 la foule des grévistes manifesta son mécontentement.
 Des désordres se produisirent à Armentières. Nombre
 d'individus étrangers à la grève profitèrent du conflit
-pour commettre des actes de pillage qui furent immédiatement blâmés et désavoués par les maires d'Armentières et d'Houplines, au nom des grévistes euxmêmes.
+pour commettre des actes de pillage qui furent immédiatement blâmés et désavoués par les maires d'Armentières et d'Houplines, au nom des grévistes eux-mêmes.
 
 Le préfet proposa alors aux patrons, en vue de mettre
 fin au conflit, la constitution d'une commission mixte
@@ -1167,7 +1167,7 @@ ne se trouvassent pas, du fait de l'augmentation des
 
 [p. 104] frais de main-d'œuvre, en état d'infériorité vis-à-vis de
 leurs concurrents. Par lettre du 26 octobre, les patrons
-repoussèrent cette proposition. Le même jour, une filature d'Armentières rallumaïit ses feux et 192 ouvriers,
+repoussèrent cette proposition. Le même jour, une filature d'Armentières rallumait ses feux et 192 ouvriers,
 sur 485 que comptait l'établissement, regagnaient l'atelier. Le Comité de la grève demanda au préfet de provoquer une entrevue entre les patrons et une délégation
 ouvrière. Les patrons, saisis de cette demande par le
 préfet, se réunirent à Lille le 29 octobre et refusèrent
@@ -1725,7 +1725,7 @@ vanité; par votre demande même; par le spectacle
 de votre misère; et quand nous aurons bien vu, alors,
 vous pourrez alors venir nous demander notre argent.
 
-On ne saura jamais tout le mal que l'argent demibourgeois, bourgeoisement donné, mal prêté, aura fait
+On ne saura jamais tout le mal que l'argent demi-bourgeois, bourgeoisement donné, mal prêté, aura fait
 aux institutions populaires, aux institutions révolutionnaires. « Et l'instinct qui éloignait de nos cahiers l'argent
 demi-bourgeois demi-capitaliste était un instinct parfaitement justifié.
 
@@ -1736,7 +1736,7 @@ de l'affaire Dreyfus; et commençant à se rassurer, elle
 [p. 126] commençait à redevenir elle-même; je veux dire qu'elle
 commençait à redevenir paresseuse, avaricieuse; elle
 se désintéressait rapidement des entreprises qu'elle
-avait encouragées, fomentées, des entreprises qu'ellemême elle avait formées; par inertie elle condamnait à
+avait encouragées, fomentées, des entreprises qu'elle-même elle avait formées; par inertie elle condamnait à
 mort les institutions, les œuvres qu'elle avait pris la
 responsabilité de lancer elle-même dans la circulation
 pragmatique, dans la vie, dans la dure vie économique
@@ -1798,7 +1798,7 @@ malheur cette idée naît sans nous, malgré nous, même
 alors nous devons croire que nous en sommes en un
 certain sens responsables; nous en sommes comme coupables; et nous devons tout faire pour l'effacer; l'autorité d'entraînement est l'autorité de commandement la
 plus redoutable; l'exercice d'un entraînement est l'exercice du gouvernement le plus dangereux; si je pensais
-que ces cahiers dussent devenir jamais un moyen d'entraînement, je commencerais par les supprimer moimême; et ce serait le plus beau combat que je pourrais
+que ces cahiers dussent devenir jamais un moyen d'entraînement, je commencerais par les supprimer moi-même; et ce serait le plus beau combat que je pourrais
 jamais donner pour la liberté.
 
 [Je sais parfaitement pourquoi j'ai mis ci-dessus les

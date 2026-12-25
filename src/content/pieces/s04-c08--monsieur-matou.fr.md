@@ -190,7 +190,7 @@ Mais qu'importe à monsieur Matou la querelle des
 aiguilles et des ciseaux. Monsieur Matou continue à
 friper ses fourrures café au lait contre le faîte des
 cloisons et les angles des boîtes. Il relève son nez
-couleur d'anémone vers la lucarne qui bâille audessus de l'escalier, et de ses yeux mi-clos, il regarde
+couleur d'anémone vers la lucarne qui bâille au-dessus de l'escalier, et de ses yeux mi-clos, il regarde
 
 [p. 20] le troupeau des nuages se mouvoir dans le ciel. La
 brise du dehors entre et joue parmi les poils de son
@@ -538,7 +538,7 @@ poète et musicien allemand.
 Monsieur Matou aime beaucoup la musique.
 Souvent monsieur Matou s'assied auprès du piano
 quand les Doigts agiles et spirituels se démènent
-sur les planchettes et les bätonnets d'ivoire, comme
+sur les planchettes et les bâtonnets d'ivoire, comme
 des souris sur les tablettes du grenier. Et trouvant
 fort à son goût les brèves fantaisies de Schumann
 ou même les longues fugues de Bach, monsieur
@@ -569,7 +569,7 @@ crient toutes à la fois sur toute l'étendue des deux
 pages, — il est fort avantageux pour monsieur Matou
 et pour les gens du logis que toutes ces voix soient
 infiniment discrètes et lointaines, car si elles se
-déchaïînaient dans des tuyaux de cuivre et sur des
+déchaînaient dans des tuyaux de cuivre et sur des
 cordes bien tendues, monsieur Matou deviendrait
 certainement sourd et, les gens du logis se trouveraient en réel péril de devenir idiots.
 
@@ -616,7 +616,7 @@ Le voyez-vous, bien tranquillement assis sur les
 croches, les doubles croches et les triples croches
 de monsieur Richard Wagner, poète et musicien
 allemand? Il examine avec attention une grosse
-mouche bleuâtre qui tournoie en bourdonnant audessus des livres, des cahiers et des manuscrits.
+mouche bleuâtre qui tournoie en bourdonnant au-dessus des livres, des cahiers et des manuscrits.
 Aussi ne saurais-je peindre l'indignation des croches, des doubles croches et des triples croches:
 leur clameur est de moins en moins conforme aux
 lois éternelles de l'harmonie. Et c'est en vain que
@@ -634,7 +634,7 @@ Matou a-t-il l'intention de se concilier les croches,
 les doubles croches et les triples croches? Veut-il
 pénétrer les secrets de l'Art wagnérien? Mystère.
 Ce qu'il y a de sûr c'est qu'il a baissé vers les gentilles taches noires aux formes elliptiques son petit
-nez couleur d'anémone, et qu'il s'occupe à ràper
+nez couleur d'anémone, et qu'il s'occupe à râper
 consciencieusement les deux pages avec sa petite
 langue rose qui gratte en léchant,.
 
@@ -772,7 +772,7 @@ lui suggère une explication rationnelle.
 
 [p. 42] attrait qu'exerce le vilain petit arbre sur
 monsieur Matou n'a rien de mystérieux. Les ancêtres lointains de monsieur Matou vivaient librement dans d'épaisses forêts; ils faisaient partie de
-ces épaisses forêts; ils se coulaient et se vautraïent
+ces épaisses forêts; ils se coulaient et se vautraient
 sous des végétaux enchevêtrés; ils se frottaient le
 dos et le nez aux lianes, aux rameaux griffus, poilus ou feuillus qui tombaient d'aplomb ou s'inclinaient vers le sol; ils regardaient parfois vers la
 cime des arbres, parmi l'inextricable réseau des
@@ -970,7 +970,7 @@ ravauder, repriser et coudre. Et, à cause de ça, à
 cause aussi de ce qu'il était sérieux, digne et d'excellente compagnie, la vieille dame en bonnet à
 rubans bleus qui se tenait chaque jour dans sa bergère, tout contre une fenêtre de la salle à manger,
 souffrait monsieur Mouton sur sa robe de soie puce,
-pendant qu'elle relisait pour la vingtième fois le JuifErrant ou le Lys dans la Vallée. Aïnsi donc monsieur Mouton ne manquaitpointdelettres, ce quivous
+pendant qu'elle relisait pour la vingtième fois le Juif-Errant ou le Lys dans la Vallée. Ainsi donc monsieur Mouton ne manquaitpointdelettres, ce quivous
 explique bien pourquoi il répondait soit mia, soit
 mia, mia, d'une petite voix éteinte, à ceux qui lui
 posaient des questions.
@@ -1321,14 +1321,14 @@ l'âme égoïste et glacée.
 
 Pourtant notre ami le jeune moineau a raison. Il
 n'a pas tout à fait perdu son temps à l'école des
-Moïneaux. Monsieur Matou étudie les choses du
+Moineaux. Monsieur Matou étudie les choses du
 dehors.
 
 Les choses du dehors sont très considérables et
 vont bien au delà des murs à l'âme égoïste et glacée.
 Les choses du dehors consistent en tours et détours
 étranges, en enfants mal intentionnés, en bruits
-redoutables, en chiens qui aboïent et en véhicules
+redoutables, en chiens qui aboient et en véhicules
 qui écrasent. Il s'y rencontre aussi nombre de soupiraux entr'ouverts sur des caves où il est bien
 chanceux de s'engoufirer, car beaucoup s'y aventurèrent qui jamais plus n'en sortirent. Monsieur
 Matou sait tout cela, confusément peut-être, mais
@@ -1647,7 +1647,7 @@ caressait de sa petite langue rose qui gratte en
 léchant, la surface du contenu liquide et incolore.
 Mais alors, c'était dans l'ancienne maison: un
 porteur montait l'eau de la cour au second étage. A
-présent, dans le nouveau logis, l'eau vient d'ellemême là où il est bon qu'elle vienne, de sorte que
+présent, dans le nouveau logis, l'eau vient d'elle-même là où il est bon qu'elle vienne, de sorte que
 les seaux ne servent plus guère. C'est pourquoi
 
 [p. 78] monsieur Maiou
@@ -1744,7 +1744,7 @@ dangereux. Mais la sagesse des ancêtres parle
 toujours en lui.
 
 Monsieur Matou couche volontiers dans les
-armoires entrebäillées et dans les tables à ouvrage.
+armoires entrebâillées et dans les tables à ouvrage.
 
 Quand une malle est ouverte sur le palier,
 monsieur Matou couche dans la malle.

@@ -98,7 +98,7 @@ l''énumération des devoirs qu'il leur imposait. On
 remarquera que, des dix-sept articles composant « les
 avertissements », il n'en est pas un seul d'ordre pédagogique.
 
-Chanoiïne et Scholastique de l'Église d'Orléans, Chancelier
+Chanoine et Scholastique de l'Église d'Orléans, Chancelier
 de l'Université de ladite ville. Étant informé des bonnes
 vie, mœurs et capacité de la personne de Paul Voisin
 
@@ -187,7 +187,7 @@ semaine, deux fois par jour, matin et soir, à l'exception
 de l'après-midi du Jeudi, qui sera accordée aux Écoliers
 pour leur servir de délassement.
 : 10° Les Maîtres d'Écoles entretiendront la paix et l'union
-entre eux: et en cas qu'ils aient quelque différent concernant le fait des Écoles, ils se pourvoiront pardevant
+entre eux: et en cas qu'ils aient quelque différent concernant le fait des Écoles, ils se pourvoiront par-devant
 Nous, pour être réglé ce qu'il appartiendra. Ils ne se diffage meront point les uns les autres, et ne diront aucunes
 injures, sous peine de destitution.
 11° Aucun Maître ne prendra un logement dans la même
@@ -345,7 +345,7 @@ communauté, il en fût donné avis aux administrateurs
 de la province, qui en inscriraient le nom, l'âge et la
 qualité sur un registre, et qu'il ne pût en être destitué
 que de l'autorité des administrateurs, et pour des causes
-légitimes, et bien et duement vérifiées. Les maîtres euxmêmes ne pourraient changer ou quitter leurs fonctions,
+légitimes, et bien et duement vérifiées. Les maîtres eux-mêmes ne pourraient changer ou quitter leurs fonctions,
 sans en avoir obtenu la permission, et après avoir
 déduit leurs raisons. » (Extrait des « Doléances à présenter aux États Généraux par les instituteurs de la
 jeunesse des petites villes, bourgs et villages de la province de Bourgogne »).
@@ -842,7 +842,7 @@ définitive et ont été replacés dans les cadres des lycées.
 
 Et c'est ce chef, à qui tout est inconnu de l'enseignela solution du problme”
 [p. 34] ment primaire, qui peut-être ne le comprendra jamais
-ou ne l'aimera jamais, qui se dégage diflicilement, ainsi
+ou ne l'aimera jamais, qui se dégage difficilement, ainsi
 que la pratique le démontre, des préventions de son
 origine, préventions relatives à la valeur des personnes
 et de l'enseignement lui-même; c'est à lui qu'incombe
@@ -912,7 +912,7 @@ de service responsable, par l'inspecteur d'académie,
 on a vu, on voit toujours, des inspecteurs primaires,
 de leur autorité propre, sans ordre ni autorisation
 préalables, prescrire dans leur circonscription des
-mesures dont ils exigent l'application rigoureuse. Peutêtre leurs instructions sont-elles très justes, très pratiques, peut-être même sont-elles de beaucoup supérieures
+mesures dont ils exigent l'application rigoureuse. Peut-être leurs instructions sont-elles très justes, très pratiques, peut-être même sont-elles de beaucoup supérieures
 à ce qui se faisait, à ce qui leur était ordonné parles
 règlements ou par leur chef direct? mais là n'est pas la
 question.
@@ -1161,7 +1161,7 @@ aliments qui feront apparaître et qui entretiendront
 d'un éclat chaque jour plus vif la flamme sacrée qui:
 doit les animer sans cesse, qui maintiendront constamment en leur esprit et en leur cœur une bienfaisante
 inquiétude, une soif ardente de savoir en vue des
-victoires quotidiennes qu'ils doivent remporter sur euxmêmes avant de devenir de vrais éducateurs.
+victoires quotidiennes qu'ils doivent remporter sur eux-mêmes avant de devenir de vrais éducateurs.
 
 « Il faut qu'ils se sentent obligés aux mêmes labeurs
 acharnés, astreints aux mêmes initiatives fécondes,
@@ -1419,7 +1419,7 @@ publiques, que les ouvrages classiques figurant sur
 LA liste départementale dressée et arrêtée dans les mêmes
 
 formes que la liste des ouvrages autorisés à circuler « dans les écoles publiques.
-Pour terminer, demandons que l'essai préconisé cidessus, d'une organisation nouvelle de l'enseignement
+Pour terminer, demandons que l'essai préconisé ci-dessus, d'une organisation nouvelle de l'enseignement
 primaire privé, soit tenté. Quitte, ensuite, si la mesure
 
 était jugée insuflisante ou inefficace, à y apporter les
@@ -1606,7 +1606,7 @@ Facultés primaires, les écoles normales, seraient des
 [p. 59] externats. La mesure qui eût été prématurée et dangereuse même pour le recrutement des écoles normales,
 il y a vingt ans, serait aujourd'hui vue sans crainte et
 acceptée des familles qui se sont familiarisées avec
-l'idée qu'un jeune homme ou qu'une jeune fille de dixsept ou de dix-huit ans, peuvent, sans courir de dangers
+l'idée qu'un jeune homme ou qu'une jeune fille de dix-sept ou de dix-huit ans, peuvent, sans courir de dangers
 
 pour leur moralité, ne pas être internés jusqu'à l'achèvement complet de leurs études. Ce serait à désespérer
 
@@ -2376,7 +2376,7 @@ Agent d'information et d'exécution, collaborateur
 
 avisé de son chef immédiat, il l'éclaire, le documente,
 discute avec lui et avec ses collègues toutes les questions intéressant l'éducation et l'enseignement, exerce
-une autorité effective et de bon aloi sur toutes les personnalités qui gravitent autour de l'école, attire à celleci des sympathies précieuses et des appuis efficaces.
+une autorité effective et de bon aloi sur toutes les personnalités qui gravitent autour de l'école, attire à celle-ci des sympathies précieuses et des appuis efficaces.
 Préoccupé sans cesse, parce que c'est le côté le plus
 beau de sa tâche, de faire valoir le mérite des autres,
 il ne recherche pour lui-même qu'une récompense, une
@@ -3513,7 +3513,7 @@ d'inspecteurs d'académie, d'inspecteurs primaires et de
 professeurs d'école normale bien convaincus de La
 nécessité de la réforme dans les conditions prescrites.
 Si les essais réussissaient, et il est certain qu'ils
-408 doivent réussir, on étendrait graduellement la mesure,,
+doivent réussir, on étendrait graduellement la mesure,,
 de façon à ne nuire à personne, car il faut respecter les
 droits acquits par l'âge et par les services rendus,
 Quant au personnel des écoles normales d'institutrices, appelé à disparaître, au moins en partie, il trouverait aisément, et au fur et à mesure, sa place dans les

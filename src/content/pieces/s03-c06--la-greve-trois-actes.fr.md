@@ -287,7 +287,7 @@ soupe de ce matin lui est descendue dans les talons.
 ; j'ai une soupe comme tu n'en as jamais mangé.
 Larour, brusquement, lui donnant de l'argent, — Tiens,
 Er. la mère, la paie de cette semaine. Y a pas gras, vingtue huit francs quatre-vingts.
-Mapame LATOUR, faisant disparaître l'argent. — Vingthuit francs quatre-vingts! Latour. — Dame, tu le sais bien... La semaine
+Mapame LATOUR, faisant disparaître l'argent. — Vingt-huit francs quatre-vingts! Latour. — Dame, tu le sais bien... La semaine
 dernière c'était le même prix.
 Madame Latour. — C'est vrai! Vingt-huit,
 quatre-vingts !
@@ -306,7 +306,7 @@ sont partis chez le médecin pour le petit... Tiens, il
 me prend des envies de me croiser les bras et de ne
 plus rien faire. Avoir sué sang et eau, n'avoir
 jamais rigolé pour en arriver là... Madame Latour. — Allons! mon gars, ne te
-laisse pas monter la tête, toi si raisonnable. Qu'estce que ça y changera ?
+laisse pas monter la tête, toi si raisonnable. Qu'est-ce que ça y changera ?
 
 Jean Hugues. — la Grève
 [p. 12] Latour. — Les patrons veulent toujours gagner
@@ -738,7 +738,7 @@ grève! une grève! Mais nous n'en avons jamais
 [p. 30] fait, de grève; nous ne saurons jamais; à ceux-là,
 camarades, je répondrai: On sait toujours quand
 on veut, on peut toujours quand on veut! ApplaudisseÀ ments. Est-ce que vos amis de chez Gillard, en
-Auvergne, avaient jamais fait grève? Ne se sontils point décidés? N'ont-ils pas été payés de leur
+Auvergne, avaient jamais fait grève? Ne se sont-ils point décidés? N'ont-ils pas été payés de leur
 petit sacrifice par une victoire glorieuse et profif; table? Si! Vous aussi, camarades, vous réussirez...
 Une voix. (2) — Ne manquerait plus que Ça. Rires.
 L'ORATEUR. — Sachez ceci, camarades: vos
@@ -942,7 +942,7 @@ fieux. Faudra pas flancher. Vous êtes là une équipe
 qui avez l'air à la hauteur, suflit, on compte sur
 vous. Si des fois, vous en voyez qui deviennent
 pâles, qui ne sont pas bon teint, vous me les secouerez pour leur donner des couleurs. Dans une bataille — et c'est une bataille, qu'on livre, pas vrai?
-— quelques bons gars un peu chauds suflisent pour
+— quelques bons gars un peu chauds suffisent pour
 entraîner tous les autres. J'ai bien vu chose pareille
 pendant la guerre.
 Un ouvrier. — Moi, je l'ai vu comme toi; mais
@@ -984,7 +984,7 @@ L'ORATEUR. — Mais si, mais si, mais on ne bâtit
 bientôt plus enragés que les autres.
 Le PÈRE MauTARD. — Ça n'est pas difficile. :
 jourd'hui, c'est étonnant, ce sont les meilleurs qui
-sont les plus froids. Voyons, toi, le Parisien, qu'estce que tu dis? T'es muet comme une poutre, sauf
+sont les plus froids. Voyons, toi, le Parisien, qu'est-ce que tu dis? T'es muet comme une poutre, sauf
 ton respect, toi qu'es plus bavard qu'un moulin.
 « LE PARISIEN. — Moi? J'ai besoin de rien dire, je
 dis rien. Pause. Tous paraissent réfléchir profondément.
@@ -1110,7 +1110,7 @@ J'irai demain au marché pour les provisions.
 Rangeant un journal. Encore une loi sur les établissements publics où l'on débite des boissons. ES
 Un impôt sur l'alcool. Notre député va la danser.
 Il avait bien promis, pourtant... Mais voilà... une
-fois à Paris. ils ne pensent qu'à un tas de saloperies, qui ruinent leur santé, et qui bäfrent notre
+fois à Paris. ils ne pensent qu'à un tas de saloperies, qui ruinent leur santé, et qui bâfrent notre
 argent... Mélancolique avec un soupir. Ah! ils se fichent
 pas mal de nous. Entre un paysan en blouse bleue, un
 chapeau melon sur la tête.
@@ -1191,7 +1191,7 @@ rien du tout. Il faut qu'il y ait des riches et des
 pauvres.
 Rollet. — Il y en a toujours eu.
 LE PAYSAN. — Y en aura toujours. Comme vous
-dites. On ne peut changer ça. Et quel profit ontils retiré de ce beau coup, sans vous commander?
+dites. On ne peut changer ça. Et quel profit ont-ils retiré de ce beau coup, sans vous commander?
 celui pour lequel on chômait. Il a gardé les autres
 parce qu'il en avait besoin. Maïs... 11 s'arrête,
 LE

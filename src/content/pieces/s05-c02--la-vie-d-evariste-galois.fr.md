@@ -279,7 +279,7 @@ un intérêt d'histoire s'ajoutait ainsi pour moi à un
 
 [p. 13] intérêt de biographie. Mon souhait essentiel est de
 substituer un portrait exact de cet illustre mathématicien aux vagues croquis que l'on en possédait; mais
-j'avoue que ce serait aussi pour moi une vive satisfaction, si l'on jugeait qu'en racontant la vie de Galoïs j'ai
+j'avoue que ce serait aussi pour moi une vive satisfaction, si l'on jugeait qu'en racontant la vie de Galois j'ai
 pu éclairer d'un jour curieux quelques coins de la
 Révolution de 1830, et des années troublées et si
 vivantes entre lesquelles elle s'insère.
@@ -290,7 +290,7 @@ vert et en Saumon et de s'appeler pour le Parisien Villa
 de Bourg-la-Reine, cette maison était naguère encore
 une institution de jeunes gens, dont l'origine remontait
 au delà de la Révolution. Elle avait eu alors pour propriétaire le grand-père d'Évariste, Loin de souffrir de
-la Révolution, le grand-père Galois lui avait dû au contraire la prospérité de son pensionnat: le Bourg-laReine, devenu le Bourg-l'Égalité, jouissait d'un calme
+la Révolution, le grand-père Galois lui avait dû au contraire la prospérité de son pensionnat: le Bourg-la-Reine, devenu le Bourg-l'Égalité, jouissait d'un calme
 relatif à petite distance de Paris; la plupart des collèges ou des autres pensionnats, tenus presque tous
 par des prêtres, avaient disparu ou étaient devenus
 suspects: c'étaient autant de circonstances favorables
@@ -371,7 +371,7 @@ jusqu'à l'imprévoyance; il m'est arrivé même de l'entendre taxer d'originali
 devoir le noter, parce que cela aussi aide à expliquer
 des jugements analogues portés sur son fils, qui tenait
 assurément d'elle les principaux traits de sa personne
-morale. Quant à lui, mort si jeune et depuis soixantequatre ans, les parents ou les amis qui l'ont connu,
+morale. Quant à lui, mort si jeune et depuis soixante-quatre ans, les parents ou les amis qui l'ont connu,
 lorsqu'il était encore l'élève de sa mère, sont devenus
 très rares, et les souvenirs qu'ils ont gardés de ce
 temps, bien lointains et bien vagues. Cependant sa cousine germaine, madame Bénard, née Demante, fille et
@@ -391,7 +391,7 @@ encore dans la mémoire de madame Bénard; je n'ai
 [p. 17] pas osé insister pour obtenir de sa complaisance ces
 vers, qui n'ont sans doute aucun autre intérêt que
 celui de souvenirs intimes. Mais ce que madame Bénard m'a dit très volontiers, c'est, en contraste avec
-la gaîté juvénile des années passées au Bourg-laReine, le vide laissé par le départ de Galois, lorsqu'il entra à Louis-le-Grand, et, bientôt après, le
+la gaîté juvénile des années passées au Bourg-la-Reine, le vide laissé par le départ de Galois, lorsqu'il entra à Louis-le-Grand, et, bientôt après, le
 changement de caractère qui coïncida avec la première éclosion de son génie mathématique et préluda
 aux dernières années de sa vie, si pleines, si agitées,
 si étranges.
@@ -413,7 +413,7 @@ passion des souvenirs de la Révolution et de l'Empire,
 haine et mépris de la réaction légitimiste. Depuis 1815
 les révoltes n'y avaient pas cessé; deux proviseurs s'y
 étaient déjà usés en huit ans: le premier, M. Taillefer,
-parce que sa présence seule était une cause de mutinerié; le second, M. Malleval, au contraire, parce que,
+parce que sa présence seule était une cause de mutinerie; le second, M. Malleval, au contraire, parce que,
 
 (1) Archives du Ministère de l'Instruction publique.
 
@@ -437,7 +437,7 @@ au banquet; il décapita ainsi son collège. (1)
 Galois ne comptait pas encore parmi les tout premiers de sa classe à la fin de janvier 1824, puisqu'il ne
 fut pas expulsé. Peut-être même le prix et les trois
 accessits qu'il obtint à la distribution furent-ils dus en
-partie à ce bouleversement; ils suflirent en tout cas
+partie à ce bouleversement; ils suffirent en tout cas
 pour attester que l'enfant avait fait honneur aux leçons
 de sa mère et n'avait pas perdu les habitudes de travail régulier qu'elle lui avait données. Cependant,
 lorsqu'on sait la suite, il faut bien penser que ce qu'il
@@ -489,7 +489,7 @@ sa consigne rondement et sans faiblesse, en bon capitaine de gendarmerie; quant 
 tout à fait incapable: en dehors de l'émulation, il ne
 voyait pas bien ce qui aurait pu déterminer un élève à
 travailler plutôt qu'à ne rien faire. Il ne s'apercevait
-pas qu'une sourde transformation s'opérait dans l'intelligence de Galoïs, que l'enfant était las des exercices
+pas qu'une sourde transformation s'opérait dans l'intelligence de Galois, que l'enfant était las des exercices
 scolaires où l'on prétendait enfermer l'activité de son
 esprit, et, au moment même où cette lassitude se manifestait à des signes certains, il prétendait lui faire piétiner une seconde fois la route où s'était endormi son
 ennui.
@@ -657,7 +657,7 @@ entra tout droit dans celle de spéciales.
 Cette classe avait alors pour professeur à Louis-leGrand un homme dont le nom est resté en vénération à
 tous ceux qui l'ont approché: M. Richard était justement un esprit capable d'apprécier à sa valeur exacte
 le talent de Galois. Il savait, dit la Notice que
-M. O. Terquem publia sur lui, en 1849, dans les Nouvelles Annales de Mathématiques, il savait s'élever audessus des programmes ofliciels: toujours au courant
+M. O. Terquem publia sur lui, en 1849, dans les Nouvelles Annales de Mathématiques, il savait s'élever au-dessus des programmes officiels: toujours au courant
 
 des progrès de la science, auditeur assidu de M. Chasles
 
@@ -681,7 +681,7 @@ Pendant cette année, en effet, Galois publia son premier Mémoire, Démonstrati
 fractions continues périodiques, dans le cahier du
 premier mars 1829 des Annales de Gergonne. Il fit aussi
 sa première communication à l'Académie des Sciences.
-« Cette même année, dit Auguste Chevalier, (1) à dixsept ans, Galois fit des découvertes de la plus haute
+« Cette même année, dit Auguste Chevalier, (1) à dix-sept ans, Galois fit des découvertes de la plus haute
 importance sur la théorie des équations. Cauchy se
 chargea de présenter à l'Académie des Sciences un
 extrait de la théorie conçue par le jeune collégien; il
@@ -696,7 +696,7 @@ devaient se succéder de plus en plus vives. »
 Si du moins il avait pu se consacrer tout entier à ses
 recherches mathématiques. Mais non: d'autres obligations de travail et de discipline venaient à la traverse; il n'avait plus de classes de lettres, mais une
 classe de physique à suivre et c'était un autre sujet de
-discorde entre l'administration du collège et lui. Celleci ne pouvait prendre son parti de la note « travail
+discorde entre l'administration du collège et lui. Celle-ci ne pouvait prendre son parti de la note « travail
 nul » que le professeur, M. Thillaye, inscrivait régulièrement, à la fin de chaque trimestre, devant le nom
 de Galois elle persistait à juger que c'était là une
 bizarrerie voulue, affectée; peut-être même ne se trompait-elle pas tout à fait, et en tout cas ce jugement
@@ -737,7 +737,7 @@ tragiques.
 La lutte entre les libéraux et le clergé avait pris partout une intensité extrême à la suite des élections de
 1827; partout l'hostilité du roi contre le ministère Martignac, en excitant audace du parti réactionnaire,
 faussait les ressorts de la vie publique. Un jeune
-prêtre, récemment nommé à la cure du Bourg-laReine, y prit position contre le maire, qui depuis quinze
+prêtre, récemment nommé à la cure du Bourg-la-Reine, y prit position contre le maire, qui depuis quinze
 ans avait su conserver son indépendance. Il lia partie
 avec un adjoint pour supplanter M. Galois: une cabale
 fut montée, des couplets à la fois bêtes et licencieux
@@ -1063,7 +1063,7 @@ trois jours, l'ostentation avec laquelle tous les journaux du 30 annoncèrent qu
 fit souffrir comme une odieuse réclame; il vit avec rage
 la mort de Farcy exploitée par des gens qui n'étaient
 pas descendus dans la rue à l'heure du danger. Si
-l'on ajoute à tout cela que l'avènement de LouisPhilippe lui parut un coup de surprise et sa politique
+l'on ajoute à tout cela que l'avènement de Louis-Philippe lui parut un coup de surprise et sa politique
 (1) Détail fourni par M. Bénard,
 (2) La porte particulière du Plessis sur la rue Saint-Jacques était
 alors condamnée.
@@ -1179,7 +1179,7 @@ le voir, sabrant les agitateurs, écrasant les folliculaires,
 faisant guerre à mort aux utopies dangereuses. Il est,
 en vérité, tout à fait amusant! » Qui est-ce, Sphynx?
 L'éditeur des lettres de Burnouf s'est bien gardé de
-nous le dire. Mais, d'après l'allusion aux études [p. 44] religieuses, il semble bien que ce soit M. Guigniault luimême. Il avait en effet fort à faire avec les folliculaires, représentés par un petit journal universitaire.
+nous le dire. Mais, d'après l'allusion aux études [p. 44] religieuses, il semble bien que ce soit M. Guigniault lui-même. Il avait en effet fort à faire avec les folliculaires, représentés par un petit journal universitaire.
 très hardi et très méchant, la Gazette des Écoles, dont
 le rédacteur en chef était M. Guillard, agrégé pour les
 mathématiques au collège de Louis-le-Grand. M. Guillard avait, avant Juillet, fait courageusement campagne
@@ -1219,7 +1219,7 @@ tant que l'École normale n'avait été que l'École préparatoire, et que les m
 le système des examens de passage en particulier était
 gros de menaces pour Galois. On sentait trop qu'une
 main vigoureuse venait de se poser sur l'École et ne la
-lächerait plus: Galois en fit personnellement l'expérience, et, vers la fin de novembre, se vit infliger par
+lâcherait plus: Galois en fit personnellement l'expérience, et, vers la fin de novembre, se vit infliger par
 M. Guigniault une consigne indéfinie. (2) À ce moment
 même, les élèves de l'École polytechnique s'assem_ blaient pour délibérer et voter sur leur règlement, en
 
@@ -1556,7 +1556,7 @@ intraitable, dans l'espoir, non pas de changer son
 moral, mais de le conduire à la fin de ses deux années,
 sans ravir à l'Université ce qu'elle avait droit d'attendre
 de lui. » Mais comme il se trompait déjà, en taxant de
-paresse l'indiscipline intellectuelle de Galoïs, et comme
+paresse l'indiscipline intellectuelle de Galois, et comme
 il se trompait davantage encore, en assurant, pour terminer, qu'il n'y avait plus de sentiment moral chez le
 jeune homme, et peut-être depuis longtemps. Ce n'est
 pas assez dire que, pour un génie comme celui de Galois
@@ -1688,7 +1688,7 @@ quelques autres passaient par la fenêtre dans le jardin
 (1) Gazette des Écoles.
 
 [p. 60] pour ne pas se compromettre, (1) la plupart des assistants acclamèrent Galois: on l'imita, en levant les bras
-avec des gestes de menace et en répétant: « À LouisPhilippe! à Louis-Philippe! » Après quoi les plus
+avec des gestes de menace et en répétant: « À Louis-Philippe! à Louis-Philippe! » Après quoi les plus
 jeunes, s'étant formés en bande, descendirent sur le
 boulevard, le parcoururent en poussant des cris et
 finirent leur soirée en allant danser autour de la co-
@@ -1826,7 +1826,7 @@ jeunes gens, descendant la rue de Thionville (rue
 Dauphine), déboucha sur le Pont-Neuf pour aller à la
 Grève par le Châtelet; deux tout jeunes gens la précédaient, habillés en artilleurs de la garde nationale et
 armés de carabines: l'un d'eux était Galois, l'autre un
-de ses amis, Duchâtelet, étudiant en droit. Le PontNeuf était un des passages les plus surveillés: la
+de ses amis, Duchâtelet, étudiant en droit. Le Pont-Neuf était un des passages les plus surveillés: la
 police laissa les deux chefs s'engager sur le pont, et,
 les prenant par derrière, leur mit aussitôt la main au
 collet en les séparant de leur bande, qui fut dispersée.
@@ -1843,7 +1843,7 @@ allonger démesurément la détention. Tous deux avaient
 dépôt de la préfecture de police, et là, Duchâtelet avait
 
 [p. 65] eu la fâcheuse idée de crayonner sur les murs de sa
-chambre la tête du roi à côté d'une guillotine et, audessous, cette inscription: Philippe portera sa tête sur
+chambre la tête du roi à côté d'une guillotine et, au-dessous, cette inscription: Philippe portera sa tête sur
 ton autel, 6 Liberté! On en profita pour le poursuivre
 de ce chef en correctionnelle avant d'engager l'autre
 affaire: mesure inique en ce qui concerne Galois
@@ -2025,7 +2025,7 @@ au sacrifice de soi-même, qui n'est jamais plus fort que
 vers la vingtième année, et qui l'était chez lui à un si
 haut degré.
 Un soir, la scène grandiose eut une fin terrible pour
-lui. Il était à peine arrivé depuis une semaine à SaintePélagie, lorsqu'on y célébra par une messe solennelle
+lui. Il était à peine arrivé depuis une semaine à Sainte-Pélagie, lorsqu'on y célébra par une messe solennelle
 l'anniversaire des journées de Juillet. Les prisonniers,
 s'emparant du catafalque qui avait été dressé dans la
 chapelle, le transportèrent dans leur cour, et le 27, le
@@ -2153,7 +2153,7 @@ mortellement, il était las de son amour, et plus
 désespéré, plus violent que jamais; mais il était libre,
 puisqu'il se proposait d'aller à Ménilmontant le premier
 juin et de partir pour le Dauphiné le 15. Quel est l'incident qui détermina ce duel? On ne sait. Son cousin,.
-M. Gabriel Demante, m'a écrit qu'à un dernier rendezvous, Galoïs se serait trouvé en présence d'un prétendu
+M. Gabriel Demante, m'a écrit qu'à un dernier rendez-vous, Galois se serait trouvé en présence d'un prétendu
 oncle et d'un prétendu fiancé, et que chacun d'eux
 l'aurait provoqué en duel. Mais cette version n'est pas
 du tout conciliable avec celle que Raspail indique par
@@ -2210,7 +2210,7 @@ venu, le lendemain même du duel, faire une visite à la
 mère de Galois. Peut-être les témoins étaient-ils partis
 
 à la recherche d'une voiture ou d'un médecin, lorsque
-Galoïs fut trouvé par un paysan, qui passait avec sa
+Galois fut trouvé par un paysan, qui passait avec sa
 charrette auprès de l'étang de la Glacière, sur le territoire de Gentilly, et amené par cet homme à l'hôpital
 Cochin.
 
@@ -2390,7 +2390,7 @@ lui déclarant et d'Adélaïde-Marie Demante, sa femme, et
 auquel il a déclaré vouloir donner le nom d'Évariste,
 lesdites déclaration et présentation faites en présence de
 M. Thomas-François Demante, président du Tribunal civil
-séant à Louviers, département de l'Eure, âgé de cinquanteneuf ans, grand-père maternel de l'enfant, et de M. PierreAmbroise Gandu, maître d'écriture, âgé de cinquante-trois
+séant à Louviers, département de l'Eure, âgé de cinquante-neuf ans, grand-père maternel de l'enfant, et de M. PierreAmbroise Gandu, maître d'écriture, âgé de cinquante-trois
 ans, demeurant en cette commune, et ont les père et
 témoins signé avec nous, maire, le présent acte de naissance
 après lecture faite.
@@ -2454,7 +2454,7 @@ et quelques-uns avec ardeur et goût, se rebute facilement
 quand la matière ne lui plaît pas, et alors il néglige le devoir. Il en est de même pour les leçons qu'il sait généralement bien, mais quelquefois qu'il n'apprend pas du tout.
 Jamais il ne sait mal une leçon: ou il ne l'a pas apprise du
 tout ou il la sait bien. Quant à ses qualités personnelles,
-elles sont bien difliciles à définir. Il n'est pas méchant,
+elles sont bien difficiles à définir. Il n'est pas méchant,
 mais frondeur, singulier, bavard, aime à contrarier et à
 taquiner ses camarades.
 Seconde Note de M. Saint-Marc-Girardin. — Son travail n'est pas
@@ -2468,7 +2468,7 @@ Progrès........ Peu satisfaisants.
 Caractère Caché et original.
 Cet élève, sauf depuis quinze jours à peu près qu'il travaille un peu, n'a cultivé les facultés de sa classe que par
 la crainte de pensum, et par suite'à coups de punitions;
-tantôt, et c'était le plus souvent, il ne faisait pas la dernière partie de ses devoirs, et tantôt il les brochaït, et pour
+tantôt, et c'était le plus souvent, il ne faisait pas la dernière partie de ses devoirs, et tantôt il les brochait, et pour
 quelques narrations latines, il ne faisait que transcrire
 la matière. Son ambition, son originalité souvent affectée,
 et la bizarrerie de son caractère le séparent de ses camarades.
@@ -2479,7 +2479,7 @@ moins pour les lettres que pour les mathématiques; mais
 jusqu'ici il a négligé beaucoup ses devoirs de classe. Voilà
 pourquoi il n'a pas été bien placé dans ses compositions.
 Il paraît décidé à donner désormais plus de temps et plus
-de soins à la Rhétorique; nous avons fait ensemble làdessus une distribution de temps. Nous verrons s'il se tient
+de soins à la Rhétorique; nous avons fait ensemble là-dessus une distribution de temps. Nous verrons s'il se tient
 à lui-même sa propre parole. Il ne paraît pas manquer de
 sentiments religieux. La santé est bonne, mais délicate.
 
@@ -2776,7 +2776,7 @@ bassement mensongères. Tu penses quel effet a produit
 cette lettre et sur l'esprit du directeur, et sur les esprits des
 élèves. Il y eut grande rumeur, on lança des soupçons, on
 se réunit et l'on convint de le démentir publiquement par
-la voie du même journal qui avait eu l'impudeur d'accueillir ses pitoyables calomnies. Nous envoyämes donc [p. 97] à
+la voie du même journal qui avait eu l'impudeur d'accueillir ses pitoyables calomnies. Nous envoyâmes donc [p. 97] à
 Guyard une lettre justificative signée de tous les élèves
 alors présents à l'École. Le sieur Guyard ne voulut pas
 insérer la lettre sous prétexte que certains élèves avaient
@@ -2856,7 +2856,7 @@ acte de notoriété reçu le 31 mars 1848 par maître Bournet-Verron.
 Extrait du registre des actes de décès de la douzième
 mairie du premier juin 1832, à midi. Acte de décès d'Évariste Galois, décédé hier, à dix heures du matin, à Paris,
 à l'hôpital Cochin, âgé de 21 ans, mathématicien, né à
-Bourg-la-Reine (Seine), célibataire, fils de feu NicolasGabriel Galois et d'Adélaïde-Marie Demante. Sur la déclaration de Paul Sylvestre, âgé de 38 ans, et de Charles
+Bourg-la-Reine (Seine), célibataire, fils de feu Nicolas-Gabriel Galois et d'Adélaïde-Marie Demante. Sur la déclaration de Paul Sylvestre, âgé de 38 ans, et de Charles
 Chapais, âgé de 26 ans, employés audit hôpital, y demeurant, lesquels ont signé par devant nous, maire du
 
 [p. 100] douzième arrondissement de Paris, lecture faite dudit acte.:

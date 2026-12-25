@@ -79,7 +79,7 @@ qu'un immense désespoir passait dans ses yeux vitreux.
 Puis cela même s'apaisa. À mesure que la maladie
 le minait plus profondément, les forces de résistance
 s'usaient et avec elles, le déchirement des regrets. Il
-mourut sans convulsions, sans agonie, dans un demisommeil, inconscient et léger. Ses voisins ne s'en aperçurent même pas. Un matin, la sœur qui le secouait
+mourut sans convulsions, sans agonie, dans un demi-sommeil, inconscient et léger. Ses voisins ne s'en aperçurent même pas. Un matin, la sœur qui le secouait
 
 pour le réveiller, s'aperçut qu'il était mort. La vie
 s'était détachée dans un souffle, tombant dans le néant
@@ -343,7 +343,7 @@ des répliques amusantes, d'un pittoresque inventif,
 comme en prodiguent les rivalités de races, piquées
 au vif, où s'est étudié l'esprit des générations: « Chez
 vous, on vendange avec des perches », dit l'un. L'autre
-répond: « Taïs-toi, chez vous les rats descendent du
+répond: « Tais-toi, chez vous les rats descendent du
 grenier à la cave avec des larmes dans les yeux. ».
 Parmi ces lourdeurs épanouies, passent, maigres,
 souples, des silhouettes d'ouvriers parisiens; museaux
@@ -597,7 +597,7 @@ deux gabions un petit coin propice. Au bas du mur à
 pic, s'étalent les eaux vertes du canal, où passent de
 lourds chalands, peinturlurés de couleurs vives. Des
 sonnailles s'égrènent sur le chemin de halage, des chiens
-aboiïent, des fouets claquent.
+aboient, des fouets claquent.
 
 En face, au-dessus du colombier militaire, un vol de
 
@@ -907,7 +907,7 @@ râclent le fond de rocaille.
 
 La nuit semble plus lourde et plus noire. Derrière le
 mur de ténèbres s'agitent des épouvantes. À tendre
-l'oreille, à écarquiller les yeux, mes sens éveillés, frémissants, se siu'excitent jusqu'à l'hallucination; il me
+l'oreille, à écarquiller les yeux, mes sens éveillés, frémissants, se surexcitent jusqu'à l'hallucination; il me
 semble que je vois des formes confuses passer dans le
 noir et que j'entends des bruits. Je reste aux aguets, le
 cœur battant, un frisson le long de l'échine, prêt à donner l'alarme, à appeler. Et malgré moi passent dans
@@ -1087,7 +1087,7 @@ des camarades, en prononçant ces seuls mots où il fait
 tenir des abîmes de tendresse:
 — toi, le frère!
 Mais quand l'un d'eux prononce qu'il faut faire un
-brülot avec l'eau-de-vie, c'est une clameur enthoul'Aube fraternelle
+brûlot avec l'eau-de-vie, c'est une clameur enthoul'Aube fraternelle
 [p. 44] siaste. Dans les quarts, où l'on a mis des morceaux de
 sucre, la flamme bleue de l'alcool danse, fouillant les
 masques, les éclairant de lueurs fantastiques.
@@ -1096,7 +1096,7 @@ C'est le moment des chansons, des joyeuses improvisations du dessert.
 Et du fond obscur de la tente où il était blotti sous la
 toile, lapant à petites gorgées la bonne eau-de-vie
 sucrée et chaude, Boulas se traîne dans le rond lumineux que la chandelle projette sur le sol, il lève vers
-nous sa bonne face joufilue, luisante de graisse, fronce (
+nous sa bonne face joufflue, luisante de graisse, fronce (
 ses gros sourcils en broussaille et docile, plein d'une
 bonne volonté niaise, commence une « fiaue », un de ces
 récits de veillée que content les paysans vosgiens dans
@@ -1374,7 +1374,7 @@ brume, alors que des brouillards blancs emplissent les
 vallées, déferlent doucement, s'élèvent à l'horizon en
 vagues de fumées. Rien n'est beau comme la lutte du
 
-soleil et des brumes qui se déchirent, s'eflilochent sous
+soleil et des brumes qui se déchirent, s'effilochent sous
 ses rayons, tandis que les clochers aigus pointent, et
 que l'astre triomphe dans la lumière et la chaleur. J'y
 suis aussi par les soirs pleins d'ombres immenses, alors
@@ -1510,7 +1510,7 @@ cathédrales. Je l'aime comme l'image du peuple douloureux.
 Son âme est simple et nue et j'aime à me pencher sur
 elle comme sur une eau calme.
 
-D'ailleurs il n'a pas les pensées lugubres qui conviendraïent à sa physionomie. Il est volontiers jovial et
+D'ailleurs il n'a pas les pensées lugubres qui conviendraient à sa physionomie. Il est volontiers jovial et
 farceur. Je le soupçonne d'être heureux.
 
 [p. 60] Il s'est confié à moi.
@@ -1570,7 +1570,7 @@ la « troisième du quatre ».
 Justement voici une occasion de bien prendre notre
 revanche.
 
-Notre petit chien Canon joue avec le chien des sousofficiers d'infanterie.
+Notre petit chien Canon joue avec le chien des sous-officiers d'infanterie.
 
 Car nous avons un chien à nous, un méchant petit
 roquet jaune, qui boitille, sa patte ayant été écrasée
@@ -1632,7 +1632,7 @@ des travailleurs forestiers, ils ont un air de misère qui
 étreint le cœur. Les rues étaient vides, les maisons
 désertes, les fenêtres sans rideaux aux vitres verdies
 par temps étaient fermées, les hommes partis à la
-forêt, les femmes aux champs. Quelques poules picoraiïent sur les fumiers et des chats maigres se hérissaient
+forêt, les femmes aux champs. Quelques poules picoraient sur les fumiers et des chats maigres se hérissaient
 à la porte des granges...
 
 J'ai passé toute cette journée de dimanche dans la
@@ -1800,7 +1800,7 @@ de suite le roc, il faut creuser des trous dans la pierre
 avec la barre à mine et y enfoncer le piquet à coups
 de masse.
 
-Je suis trop maladroit pour ce gros travail. Le sousofficier m'a mis dans une équipe de coaltariseurs.
+Je suis trop maladroit pour ce gros travail. Le sous-officier m'a mis dans une équipe de coaltariseurs.
 
 D'abord je me suis réjoui. Je n'ai pas été long à
 m'apercevoir que c'était un mauvais poste.
@@ -1997,7 +1997,7 @@ béante. C'est étrange et terrible: on dirait un monstrueux travail de Cyclopes
 
 Tout à coup une voix lointaine sort d'un cornet
 acoustique: en avant; la machine sifile, soufile, la
-vapeur fuse, les engrenages du treuil de fer grinceni,
+vapeur fuse, les engrenages du treuil de fer grincent,
 
 Et là haut sur nos têtes, une détonation formidable.
 retentit, les deux pièces partent à la fois. L'air vibre et
@@ -2396,7 +2396,7 @@ déchirent à la cime des bois. Et le soleil emplit la
 plaine, sous le ciel bleu, où montent en chantant des
 alouettes.
 
-Voilà que les nôtres, ragaïllardis, chantent aussi.
+Voilà que les nôtres, ragaillardis, chantent aussi.
 
 Quelle drôle de chanson et comme elle me déconcerte
 avec son mélange saugrenu de sagesse philosophique

@@ -492,7 +492,7 @@ Dort sans joie au seuil de son œuvre: il n'accomplira pas
 
 [p. 22] Joyeusement le labour de la vengeance joyeuse;
 n'achèvera son sillon que piqué par les taons,
-Et sous l'äpre aiguillon de la tristesse amère.
+Et sous l'âpre aiguillon de la tristesse amère.
 Ainsi, l'acte pour lui n'aura pas le bonheur
 Qu'il eût fallu! Mais soit! Faisons d'abord ce qu'il faut faire!
 Glaïa embrasse Oreste.
@@ -523,7 +523,7 @@ Regarde: dis, ne me reconnais-tu pas, chère tête?
 ( C'est toi, nourrice, chère vieille? Je te reconnais.
 Frère chéri!.… Hâte-toi, Glaïa: Va où je t'ai dit.
 GLAIA
-Chère vie, Oreste, oh te revoir! Chaïr de mon lait,
+Chère vie, Oreste, oh te revoir! Chair de mon lait,
 y Oui, c'est moi, et c'est toi ici!
 Je reconnais, je reconnais: le rêve n'est pas pire.
 Ne pleure plus: pourquoi pleurer? il faut ici
@@ -554,7 +554,7 @@ La nuit est loin encore.:
 
 Que cherches-tu des yeux? La
 La chienne noire que j'ai vue.
-Où donc? en vérité, c'est un rève. à
+Où donc? en vérité, c'est un rêve. à
 Oui, un rêve.
 Toute la race des vipères dardait.
 Que dis-tu ?
@@ -937,7 +937,7 @@ Que dans l'espoir de ton retour, et lasse de l'attendre,
 
 Elektre et [p. 44] Oreste
 
-Elektre, une fille parler ainsi? Non, je te bläme.
+Elektre, une fille parler ainsi? Non, je te blâme.
 Elle m'a mise au bas bout de la table, et m'a jeté
 Comme à la chienne Takhys les restes de son mâtin. Si
 Elle l'a fait, il n'y a pas un mois, devant ces princes
@@ -1040,7 +1040,7 @@ Elles sont si froides!
 ELEKTRE, avec joie
 Il va les plonger dans le feu.
 GLAIA, triste, avec importance
-Laïsse-le se faire à l'idée terrible, Elektre.
+Laisse-le se faire à l'idée terrible, Elektre.
 Vois-tu, il est tendre: c'est un enfant comme il y en a peu...
 Tu ne le connais pas comme moi.
 Je ne suis pas changé pour toi, bonne nourrice, dis,:
@@ -1410,7 +1410,7 @@ ORESTE, comme s'il écoutait
 
 Je tremblais ainsi: c'était l'hiver; j'avais froid au ventre.
 
-Oreste! — Et cette voix de feu brülait mes tempes.
+Oreste! — Et cette voix de feu brûlait mes tempes.
 
 Depuis, la tête me fait mal. Et j'écoutais
 
@@ -2047,7 +2047,7 @@ C'est toi qui te réponds, toi seul.
 Il faut tuer.
 Il le faut. Le fils pour le père.
 Nos morts nous poursuivent comme une meute, la nuit,
-Ils aboïent dans le sommeil.
+Ils aboient dans le sommeil.
 
 Ils chassent la bête puante.
 Nirepos, ni rachat...
@@ -2795,7 +2795,7 @@ Le misérable triomphant, L'usurpateur sans nom de la gloire et du lit,;
 De ses rapines;
 Mais, tandis que tu ris entre Les vils complices,
 Tu ne te doutes pas, 6 roi, 6 vil Ægisthe,
-Que le Destin lui-même affüte le couteau
+Que le Destin lui-même affûte le couteau
 Pour ton supplice.
 C''en est fait: peux revenir:
 Jamais plus, jamais plus tu ne repasseras
@@ -3008,7 +3008,7 @@ Fire ELEKTRE, léger rire
 As-tu peur de deux femmes?
 J'ai peur de toi, Elektre.:
 J'ai peur de t'aimer. Tu ris?
-ELEKTRE, léger rire, réprimé 15608
+ELEKTRE, léger rire, réprimé
 Pourquoi pas?
 Crains pourtant d'être entendu de Klytemnestre.
 GLAIA,
@@ -3023,11 +3023,11 @@ Elektre et [p. 148] Oreste
 : Meurs, chien. Meurs, infàâme. il frappe
 Le, Qui est là? Ha!
 amis! Ho! Malheur à moi. Ægisthe lutte.
-Oui, maiheur! Frappe encore.
+Oui, malheur! Frappe encore.
 Qui donc...
 Agamemnon !
 Frappe une autre fois.
-ORESTE, la hache levée "417
+ORESTE, la hache levée
 Non, attends. Écoute: je suis Oreste.
 
 Ha! Oreste? — toi? Ou l'ombre...?
@@ -3346,7 +3346,7 @@ Le ORESTE court sur elle
 Ce n'est pas moi qui ai frappé. KLYTEMNESTRE Ha, maudit! -
 Meurs! s'arrête. Non... Je ne puis.
 ELEKTRE, voix altérée
-Frappe done, frappe! -
+Frappe donc, frappe! -
 Frappe et ne la regarde pas.
 Klytemnestre crie, elle cherche à se relever.
 
@@ -3571,7 +3571,7 @@ Horrible, en vérité, horrible et nécessaire!:
 Mais pour la reine, je ferai moi-même ce qu'il faut.
 Sur elle je ramènerai d'abord sa robe ouverte;
 Et je lui voilerai le visage.
-1140 ELEKTRE, au chœur
+ELEKTRE, au chœur
 Vous, fidèles, annoncez dans la ville
 Le retour d'Oreste, votre roi.
 
@@ -3763,7 +3763,7 @@ Ne me quitte pas, j'ai peur.
 Elektre et Oreste
 [p. 186] ELEKTRE, étouffant un sanglot
 Va, pauvre enfant.
-Je suis là, je te berceraï; essuie-lui les yeux,
+Je suis là, je te bercerai; essuie-lui les yeux,
 Glaïa: il pleure. +. à
 Allez-vous-en, toutes deux; laissez-moi. ELEKTRE
 Pleurer ainsi! Souffrir ainsi, et se désespérer!
@@ -3826,7 +3826,7 @@ Le même pied, la même empreinte, la même boue,
 des ACTE TROISIÈME .
 
 [p. 189] La même horreur, jusqu'au genou, — la même fin pour tous;
-Et sous l'äpre aiguillon, la même chute au même tas.
+Et sous l'âpre aiguillon, la même chute au même tas.
 Mon frère, ma douleur! J'apprends une angoisse nouvelle,
 (C'est toi qui me l'enseignes: te voir dans cette mort, hélas!
 O destin, c'en est trop, et je m'y perds enfin.;
@@ -4020,7 +4020,7 @@ Je vis! Arrache-leur la vie, si tu veux vivre.
 Destin, as-tu même connu les forfaits des ancêtres?
 TANTALE
 Cest toi qui les connais. Ils se sont réjouis.
-Réjouis-toi, à làche.
+Réjouis-toi, à lâche.
 Et toi, encore toi, ma mère?
 N'as-tu pas eu ton temps de joie, après le crime?
 Laisse-moi le mien, à présent.
@@ -4682,7 +4682,7 @@ A un aussi grand nombre d'adhésions nouvelles, elle reçoit
 aussi un très grand nombre de cotisations nouvelles;
 à il faut, dit-il, ou bien qu'il ne soit pas vrai que la Ligue
 reçoive un aussi grand nombre d'adhésions, ou bien
-qu'il ne soit pas vrai qu'elle ait besoïn de faire des
+qu'il ne soit pas vrai qu'elle ait besoin de faire des
 économies; et dans cette seconde hypothèse le prétexte
 avancé par la Ligue pour se désabonner des cahiers ne
 serait-il pas un de ces bons prétextes politiques officiels
@@ -4729,7 +4729,7 @@ cinq francs à M. André Bourgeois, méme adresse; On
 recevra en retour le catalogue analytique sommaire,
 1900-1904, de nos cinq premières séries, premier cahier
 de la sixième série, un très fort cahier de XI1+408
-pages très denses, grandjésus,marqué cinq francs.
+pages très denses, grand-jésus,marqué cinq francs.
 
 Pour s'abonner à la sixième série des cahiers, quiest
 la série en cours, envoyer un mandat de vingt francs”

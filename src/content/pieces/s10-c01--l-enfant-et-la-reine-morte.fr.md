@@ -297,7 +297,7 @@ Ainsi ces deux moyens se contrôleront et
 se confirmeront eux-mêmes entre eux.
 Ce bordereau fera lui-même automati- (
 quement le livre d'or de la décennale des
-Le format adopté est le in-folio grandjésus. C'est le plus grand des formats typographiques. C'est le seul aussi où les
+Le format adopté est le in-folio grand-jésus. C'est le plus grand des formats typographiques. C'est le seul aussi où les
 grands papiers puissent développer leur
 pleine beauté.
 Les papiers seront gradués, et proportionnellement les prix seront eux-mêmes
@@ -534,7 +534,7 @@ dans les boutiques; et aussi des rois qui règnent
 aujourd'hui, à l'étranger, et dont on n'entend jamais
 dire que du bien, puisque c'est défendu d'en dire du
 mal! Tandis que c'est le contraire pour les petites gens
-qui nous gouvernent. Les journaux qui ne les rouleraïent
+qui nous gouvernent. Les journaux qui ne les rouleraient
 pas dans la boue n'auraient-ils point l'air payés? Tout
 cela vient rétablir, dans notre bourgeoisie française,
 celle qui est riche, très riche, et qui peut remonter à
@@ -832,7 +832,7 @@ habitué à être logé si grandement. Je me trouve tout
 désorienté. Aussi M. Mac Cormick, ainsi que le général
 
 ; [p. 62] Horace Porter, se sont-ils mis aimablement à ma disposition pour choisir avec moi mon installation définitive.
-Je penchais pour le modern style, mais le général
+Je penchais pour le modem style, mais le général
 Horace Porter s'est écrié:
 
 — Ne commettez pas cette faute de goût. Cet art
@@ -1095,7 +1095,7 @@ pour la publicité, et je suis stupéfait — stupéfait et heureux, tout à la 
 douté. Nos statuts sont déposés, nos actions vont être
 émises, et je ne vous dis pas cela pour vous en placer
 un paquet, tout est pris; le syndicat des grandes
-banques parisiennes ne les lâchera plus que bien audessus du pair. En même temps, quelles splendeurs défileront par les rues! Imaginez quelle pompe auront les
+banques parisiennes ne les lâchera plus que bien au-dessus du pair. En même temps, quelles splendeurs défileront par les rues! Imaginez quelle pompe auront les
 funérailles, qui pourtant seront toutes gratuites, dès
 qu'on voudra bien s'adresser à nous! Oui, plus il y aura
 de chars empanachés, d'ordonnateurs, de couronnes,
@@ -1113,7 +1113,7 @@ Je n'ai pas besoin d'ajouter que nous ferons la
 même chose pour les tombeaux, dont nous prendrons
 la construction à nos frais. « Si son automobile avait
 eu les pneumatiques Clou d'Or, il n'aurait pas fait
-pänache! » Voilà ce qu'on pourra lire dans nos
+panache! » Voilà ce qu'on pourra lire dans nos
 nécropoles, illustré par des monuments dus à des
 prix de Rome, autant que possible, à cause de la souplesse démocratique de leur talent.
 — Hélas! lui dis-je, et moi qui ne voulais que posséder un beau jardin et vivre à l'orée d'un bois...
@@ -1181,7 +1181,7 @@ solution du problème, je résolus de n'épargner ni les
 méditations ni les démarches. Que mes confrères sont
 donc dépourvus d'imagination! Eh quoi! ils ont fait
 chercher au public, dans les Champs Élysées, à Saint- à
-Cloud, jusque sous les ombrages de la forêt de SaintGermain, des rouleaux d'or cachés dans des pots de,
+Cloud, jusque sous les ombrages de la forêt de Saint-Germain, des rouleaux d'or cachés dans des pots de,
 fleurs, des tuyaux d'arrosage ou des boîtes de sardines,
 ils lui ont fait compter trois milliards de grains de blé:
 dans un bocal, ils lui ont fait parcourir, en canots automobiles, vingt mille lieues sous les mers — car nul
@@ -1368,7 +1368,7 @@ répondirent qu'ils étaient en villégiature. Mais, grâce à
 des procédés télépathiques de mon invention, et qui,
 j'ose le dire, me créent dans le journalisme parisien une
 situation exceptionnelle, j'obtins trois ou quatre interviews bien précieuses.
-— Maïtre, demandai-je un peu brusquement à
+— Maître, demandai-je un peu brusquement à
 M. Gréard, pourquoi l'Académie, qui enregistre « faire
 du froufrou », dans le sens de faire des embarras, n'enregistre-t-elle pas « faire du chichi;
 — Du chichi, s'écria M. Gréard, quel est ce mot et que )
@@ -1400,7 +1400,7 @@ mon exposition, il dit: à
 
 que j'écris pas comme Feuillet, croyez que je vais marcher, chiner l'Académie? Non, vous les broutez, les
 pâturages de l'erreur! Le contraire, je ferai. A l'Académie, veillerai avec soin sur la pureté de la langue.
-Ferai rayer du dictionnaire tous les mots d'argot. Feraï
+Ferai rayer du dictionnaire tous les mots d'argot. Ferai
 rayer bûche, pelle, tourte, fourneau, la peau, concombre,
 galette, ponte, rosse.….. —
 Marcheur aussi, suggérai-je, illuminé.
@@ -1426,7 +1426,7 @@ avaient coutume de faire quand approchaient des
 étrangers, c'est-à-dire des ennemis. Ils payaient volontairement de la sorte l'hospitalité qu'on leur donnait.
 Car les chiens, vous l'ignorez peut-être, ne furent point
 
-domptés à la manière des chevaux ou des oragres:
+domptés à la manière des chevaux ou des onagres:
 mais, de leur libre volonté, ils s'associèrent aux
 hommes et vécurent en communauté avec eux. C'est
 pourquoi je tiens ces animaux en estime particulière.
@@ -1573,7 +1573,7 @@ peintres nous aiment, nous sommes l'orgueil des cuisinières. Quel crime avons-n
 le même nom que vous à quelques-uns de nos congénères qui ont la mauvaise habitude d'aller raconter,:
 dans une intention désobligeante, et même de noter sur
 de petits morceaux de papier, nommés fiches, les actions des autres hommes, en attribuant à celles-ci les
-motifs les plus bas ou les plus cocasses: comme par “210
+motifs les plus bas ou les plus cocasses: comme par
 exemple, d'aller à la messe pour y conspirer contre le
 gouvernement. —
 Quel rapport, s'écria-t-elle indignée, y a-t-il entre
@@ -1590,7 +1590,7 @@ appeler casseroles, et que le ministère ne tomberait
 pas, ce qui vous priverait d'une distraction. Telle est,
 de nos jours, la manière des Français d'entendre la politique. Ah! il n'en était pas ainsi, sous Vatel!
 Je fus profondément attristé de voir que cette casserole était monarchiste, comme M. Baudry d'Asson en
-personne. Où irons-nous, si les objets inanimés euxmêmes abandonnent le gouvernement! De plus, cet
+personne. Où irons-nous, si les objets inanimés eux-mêmes abandonnent le gouvernement! De plus, cet
 ustensile paraissait douter, de la façon la plus injurieuse, que je prisse la politique au sérieux, et les
 crises ministérielles au tragique. Le plus grave, c'est
 qu'il avait peut-être raison.
@@ -1701,7 +1701,7 @@ j'avais rendu de si longs et fidèles services, ne m'a
 même pas défendue. La faiblesse qu'elle a montrée
 contre mes calomniateurs a mis le comble à mon écœurement, Au fond, elle ne pensait qu'une chose, ma
 
-Compagnie: « Pourquoi cette brute de locomotive n'estelle pas allée faire ça ailleurs, à Rouen, si elle le voulait, ou à Beuzevilie, ou au Havre? On n'en aurait jamais
+Compagnie: « Pourquoi cette brute de locomotive n'est-elle pas allée faire ça ailleurs, à Rouen, si elle le voulait, ou à Beuzevilie, ou au Havre? On n'en aurait jamais
 « rien su. Mais elle éclate à Paris: Paris n'est pas Port-
 
 Arthur, les torpilleurs n'y arrivent pas. Cette machine-là est plus impertinente qu'un Japonais. »
@@ -1889,7 +1889,7 @@ Pierrefonds, le discours d'usage. Certes, son éloquence
 est digne d'un plus grand théâtre; combien le gouvernement eût montré d'atticisme, en lui faisant prendre la
 place, dans un lycée de Paris, de M. Faguet ou de
 M. Gebhart, que des circonstances indépendantes de
-leur volonté ont empêché de prouver leur zèle! Avouonsle: M. Leygues a manqué une spirituelle occasion de
+leur volonté ont empêché de prouver leur zèle! Avouons-le: M. Leygues a manqué une spirituelle occasion de
 montrer tout le bien qu'il pense du féminisme. Mais
 madame Séverine, par la plus délicate des vengeances,
 n'en a pas tenu rigueur à l'Instruction publique. Vaillant
@@ -1907,7 +1907,7 @@ près de ces oubliettes qui jadis auraient étouffé ma
 voix et ma vie? Ils ont vu Bosquiaux des Armagnacs,
 Rieux le coupeur de bourses, Villeneuve le Malcontent,
 un empereur, une impératrice, un enfant, passer, rire,;
-passer encore, s'en aller... Ah! misère de moi, où sontils allés! Je suis républicaine, puisque je suis Séverine;
+passer encore, s'en aller... Ah! misère de moi, où sont-ils allés! Je suis républicaine, puisque je suis Séverine;
 que dis-je, je suis la République elle-même et la Révolution, je suis une tricoteuse qui crie: Mort à l'échafaud!
 Telle est ma nature, délicieusement contradictoire: j'ai
 toujours sur la main mon cœur tumultueux, il n'y a pas
@@ -2432,7 +2432,7 @@ manière que tout le monde.
 Nous demandons à pouvoir voter pour l'un de nous.
 Nous demandons à pouvoir tenir des réunions électorales.
 Nous demandons à avoir nos journaux. Il s'est moqué
-de nous, ce M. de Vogüé, avec ses Morts qui parlent!
+de nous, ce M. de Vogué, avec ses Morts qui parlent!
 Nous ne pouvons jamais nous faire entendre..
 — Il est vrai, dus-je admettre, qu'il y a là, pour vous,
 un état de déplorable infériorité. Mais vous avez, précisément, le bulletin de vote pour soutenir vos revendications
@@ -2922,7 +2922,7 @@ sentir heureux; et son esprit demeurant actif dans son
 corps alangui, ils'occupa de polir sa théorie de lamour.
 .… Mais on bavarda, du côté de l'escalier de service. Deux petites bonnes parurent, allant aux provisions
 L'une était grande et mince, avec des yeux chauds;
-l'autre blonde, très jeune: un duvet lumineux doraït sa
+l'autre blonde, très jeune: un duvet lumineux dorait sa
 peau tendre. À sa grande terreur elles entrèrent dans
 la loge; la plus grande s'inclina au-dessus de sa tête,
 tandis que la belle blonde se plaçait devant lui. Et lan
@@ -2948,7 +2948,7 @@ et s'enfuit. L'honnête académicien savait lire. Il éprouvait de plus, par rou
 ont passé leur vie à cet exercice, l'irrésistible besoin de
 lire tout ce qui lui tombait sous la main. Il parcourut
 donc la lettre, presque involontairement. Elle commençait ainsi: A
-« Les petites filles s'ennuient tant, à Paris! Ne sontelles pas excusables de faire un peu la cour à leur
+« Les petites filles s'ennuient tant, à Paris! Ne sont-elles pas excusables de faire un peu la cour à leur
 concierge ? »
 M. Paulin Costepierre continua, étonné. Puis il devint
 rouge jusqu'aux oreilles.
@@ -3004,7 +3004,7 @@ nous leur faisions savoir à quelles difficultés matérielles,
 vains procédés de réclame. La méthode historique est
 la seule que nous emploierons ici; nous ne livrerons
 que nos résultats, sans même nous vanter des efforts
-qu'ils nous ont coûtés; et les faits parleront d'euxmêmes, avec simplicité.
+qu'ils nous ont coûtés; et les faits parleront d'eux-mêmes, avec simplicité.
 .… Le 10 septembre 1905, des gendarmes s'étaient
 aventurés sur les pentes du Mont-Valérien. On n'ignore
 pas que ces parages sont dangereux: il s'y est commis
@@ -3024,8 +3024,7 @@ parquet, qui attira sur lui les premiers soupçons et fit
 présumer que son cas était grave. Le procureur général
 répondit que s'il pouvait prouver qu'il avait des dettes
 qu'il avait perdu à la Bourse une quarantaine de mil
-lions qui n'étaient pas à lui, il fallait le relâcher immé-"
-diatement; mais que s'il se contentait de n'avoir pas le
+lions qui n'étaient pas à lui, il fallait le relâcher immédiatement; mais que s'il se contentait de n'avoir pas le
 
 [p. 143] sou, cet individu devait être considéré comme très
 suspect et l'arrestation maintenue,
@@ -3170,8 +3169,7 @@ Les mirs devinrent des syndicats agricoles. Les
 industries furent groupées également en vastes syndicats, miroirs démocratiques et démesurés des trusts de.
 ; l'Amérique du Nord. D'autres syndicats se formèrent
 pour administrer la religion et l'instruction publique.
-Enfin, l'armée et la marine elles-mêmes se reconsti-…
-tuèrent sous la forme d'une redoutable et curieuse”
+Enfin, l'armée et la marine elles-mêmes se reconstituèrent sous la forme d'une redoutable et curieuse”
 association autonome, intitulée « Syndicat industriel.
 des entreprises de destruction », qui se chargeait, à
 prix débattu ou par abonnement, de toutes les guerres
@@ -3282,7 +3280,7 @@ nationaliste, décida naturellement de lui dépêcher, à lan
 gare même, un de ses reporters, M. Léger, chargé de
 lui arracher quelques mots, avant même qu'il descendit
 la dernière marche de son compartiment,
-M. Léger, comme ïil convient, était un tout jeune”
+M. Léger, comme il convient, était un tout jeune”
 homme. Son esprit était enthousiaste, son cœur passionné, son âme naïve. À mesure que son fiacre,
 presque rapide, le rapprochait du but, il sentait croître
 et s'épanouir en lui la belle fleur des émotions juvéniles.
@@ -3551,7 +3549,7 @@ plein air sans avoir été admis à l'école seront déclarés: de
 contrefacteurs, poursuivis comme tels et condamnés; a.
 - aux peines les plus graves, comme de peindre le
 Triomphe de la Démocratie ou la Distribution des
-récompenses ou des Cardinaux jouant à la main chaude. 2008
+récompenses ou des Cardinaux jouant à la main chaude.
 D'ailleurs la police, les gendarmes et les gardes champêtres seront chargés de les arrêter et de les conduire
 au violon s'ils sont jamais rencontrés, dans un champ #1
 ou au coin d'un bois, se livrant à leur coupable industrie.
@@ -3578,7 +3576,7 @@ j'ai donné des ordres impérieux pour qu'un reporter
 fût, sans perdre une minute, envoyé dans la région « d'Étampes. Ce jeune homme, intelligent, vif, adroit,
 rompu à tous les sports, devra nous rendre compte,
 sans jamais omettre un seul détail, des événements singuliers dont cet arrondissement est le théâtre depuis la
-disparition de l'abbé Delarue. Avant toutes choses, estil besoin de le dire, il lui a été recommandé de [p. 163] s'attacher aux pas de l'hyène qu'un de nos confrères vient
+disparition de l'abbé Delarue. Avant toutes choses, est-il besoin de le dire, il lui a été recommandé de [p. 163] s'attacher aux pas de l'hyène qu'un de nos confrères vient
 d'engager comme collaborateur, de ne la quitter ni jour
 ni nuit, et de tenir un registre exact et complet de ses
 
@@ -3753,7 +3751,7 @@ copie, et ceux de ses confrères qui voudront lui soumettre humblement une obser
 [p. 169] Dès ce matin, à la première heure, nous nous sommes: 1 il
 rendu chez lui. Hâtons-nous de le dire, il nous a reçu
 avec la dignité la plus affable. Il y avait de la race
-dans la façon dont il nous a lui-même ouvert sa porte. 7.748
+dans la façon dont il nous a lui-même ouvert sa porte.
 Et comme un homme qui devra maintenant traiter
 chaque jour les plus grandes affaires, il entra tout de
 suite dans le vif de la question.
@@ -3832,7 +3830,7 @@ milices. Chaque citoyen sera tenu d'accomplir un service de trois semaines tous 
 recommandés par leurs députés seront tous exemptés,
 cela va de soi.
 Le port d'armes est supprimé.:
-Le demi-tour par principes est supprimé. On fera demitour comme on voudra.
+Le demi-tour par principes est supprimé. On fera demi-tour comme on voudra.
 Les officiers sont supprimés. RER
 L'uniforme est supprimé.
 En temps de guerre, à l'arrivée de l'ennemi, les troupes
@@ -4047,7 +4045,7 @@ de la République, de ma conduite à son égard. Il dit
 que, étant donné la façon particulièrement honorable
 dont on l'a reçu, — le traitant partout en souverain et
 d'égal à égal, — il est certain que je méconnais mes
-ordres; car je persiste à l'empêcher de percevoir luimême, et de garder pour ses besoins personnels, le
+ordres; car je persiste à l'empêcher de percevoir lui-même, et de garder pour ses besoins personnels, le
 montant des impôts; de vendre celles de ses femmes
 qui ont cessé de lui plaire, et de rendre la justice à sa
 façon. «
@@ -4450,7 +4448,7 @@ Les Cahiers de la Quinzaine sont composés à la main,
 en caractères fin dix-huitième siècle (Didot) de la fonderie Mayeur (Allainguillaume et compagnie successeurs), 217, rue du Montparnasse, à Paris, sixième
 
 Ne. Pour savoir ce que sont les Cahiers de la Quinzaine,
-—. il sufiit d'envoyer un mandat de trois francs cinquante
+—. il suffit d'envoyer un mandat de trois francs cinquante
 à M. André Bourgeois, administrateur des cahiers,
 \. 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers
@@ -4463,7 +4461,7 @@ cinq francs à M. André Bourgeois, même adresse; on
 recevra en retour le catalogue analytique sommaire,
 1900-1904, de nos cinq premières séries, premier cahier
 de la sixième série, un très fort cahier de XI1+408
-pages très denses, grandjésus,marqué cinq francs.
+pages très denses, grand-jésus,marqué cinq francs.
 Pour s'abonner à la huitième série des cahiers, qui -
 
 Pour s'abonner à la neuvième série des cahiers, qui

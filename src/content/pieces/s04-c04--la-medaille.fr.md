@@ -34,7 +34,7 @@ que dans les collections complètes.
 Vient de paraître du même auteur, en vente à la
 librairie des cahiers:
 
-Jean Coste, ou l'Instiiuteur de village, nouvelle édition, Société d'éditions littéraires et artistiques, —
+Jean Coste, ou l'Instituteur de village, nouvelle édition, Société d'éditions littéraires et artistiques, —
 librairie Ollendorff, — un beau volume de 314 pages,
 couverture reliée toile illustrée de H. Goussé,
 
@@ -100,7 +100,7 @@ inattentifs, s'il recourait plus volontiers à notre mémoire
 qu'à notre jugement, il avait cependant une certaine
 
 [p. 7] expérience, savait nous faire travailler dur et nous
-obligeait à apprendre par cœur nos leçons sans escamoter une seule syllabe. Bronchaït-on seulement trois
+obligeait à apprendre par cœur nos leçons sans escamoter une seule syllabe. Bronchait-on seulement trois
 fois, pas une de plus, au cours d'une récitation, il avait
 une façon de nous regarder en dessous qui nous donnait
 le frisson et nous faisait, tout penauds, regagner notre
@@ -192,7 +192,7 @@ petite tête ne donnaient qu'à moitié raison à M. Lassalle.
 J'aimais trop le doux et chantant parler d'oc qu'employaient, autour de moi, parents, amis et voisins, pour
 ne pas être un tantinet froissé du jugement, sévère et
 injuste, porté par notre maître. Les miens n'étaient ni
-des voyous, ni des charretiers grossiers: pauvres peutêtre et des paysans, mais honnêtes, estimés de tous et
+des voyous, ni des charretiers grossiers: pauvres peut-être et des paysans, mais honnêtes, estimés de tous et
 même d'une vieille famille sortie de la glèbe! Quelle
 que fût la peur respectueuse que m'inspirait M. Lassalle,
 toutes mes affections protestaient contre ses paroles
@@ -447,7 +447,7 @@ confiance mise en lui ».
 
 Cette défiance était inutile. M. Lassalle ne l'ignorait
 pas et n'agissait ainsi que par! extrême prudence, pour
-rafliner à mieux dire. En effet, les enfants sont comme
+raffiner à mieux dire. En effet, les enfants sont comme
 les hommes, sinon pires: celui qui détient une part
 d'autorité en est très flatté, très orgueilleux et se sent
 porté à en abuser volontiers. On éprouve toujours de
@@ -598,7 +598,7 @@ au repos et au jeu, les gamins d'Aniane, quittant leur
 quartier respectif, descendaient en bandes au Roc. On
 appelle ainsi une rue déclive et très large, située sur
 le derrière des maisons dont la principale est le café
-Alphonse, et bordée de l'autre côté par un parapet audessous duquel coule, dans un lit vaste, le ruisseau ou
+Alphonse, et bordée de l'autre côté par un parapet au-dessous duquel coule, dans un lit vaste, le ruisseau ou
 
 [p. 22] plutôt un filet d'eau nauséabond, servant de déversoir
 aux tanneries qui se trouvent en amont; sur l'autre
@@ -732,7 +732,7 @@ Parfois M. Lassalle déclare que le mot pouvait être
 ignoré et qu'il n'y a pas à sévir. Par exemple, un
 élève, allant chez un jardinier et interrogé insidieusement par le porteur de la médaille, lui a répondu:
 
-— baïs cercer de forte pour ma mère.
+— bais cercer de forte pour ma mère.
 
 Le cas est douteux; il peut y avoir ignorance réelle
 du terme français correspondant. M. Lassalle croise les
@@ -939,7 +939,7 @@ heures du soir, sans récréations, n'ayant pour déjeuner,
 
 [p. 32] à midi, qu'un morceau de pain et quelques amandes
 et, de plus, obligé de griffonner je ne sais combien de
-fois par jour la conjugaison de ce verbe incommensurable: Je m'entéte à parler charabia et à jeter la
+fois par jour la conjugaison de ce verbe incommensurable: Je m'entête à parler charabia et à jeter la
 médaille sur les toits, malgré les trop justes défenses
 de mon maître.
 
@@ -1155,7 +1155,7 @@ ce village perdu, M. Bastoul était retourné, petit à petit,
 à la simplicité des braves pacans qu'étaient ses ancêtres.
 
 Cependant la matinée devenait radieuse. Déjà, les
-laboureurs étaient partis un à un du village et l'on entendait, par les chemins caiïllouteux, s'éloigner leurs
+laboureurs étaient partis un à un du village et l'on entendait, par les chemins caillouteux, s'éloigner leurs
 cris gutturaux et le grincement strident des roues de
 
 [p. 42] fer dans l'essieu desquelles s'emboîte le soc long et
@@ -1179,7 +1179,7 @@ cour de l'école, où piaillaient des voix aiguës d'enfants.
 Inconsciemment, il subissait le charme paisible de ces
 heures, passées en plein air. Heureux, il souriait à ses
 chères fleurs, redressait d'un geste tendre quelques
-tigelles, secouait ses arbustes où des fourmis processionnaient, débarrassait ses plates-bandes des mauvaises herbes si promptes à croître et à grener. En luimême, il se promettait pour le lendemain jeudi, —
+tigelles, secouait ses arbustes où des fourmis processionnaient, débarrassait ses plates-bandes des mauvaises herbes si promptes à croître et à grener. En lui-même, il se promettait pour le lendemain jeudi, —
 toute une grande journée de congé! — une bonne promenade à travers les combes. Peut-être, dans ses recherches, découvrirait-il quelque plante rare dont s'enrichirait son herbier?... Malgré ses cinquante ans,
 
 M. Bastoul avait encore bon pied et bon œil. Les
@@ -1570,7 +1570,7 @@ ses élèves, parfois, une heure de plus par jour... Ça fait
 [p. 54] la balance, au bout de l'an. Soit! mais il outrepasse ses
 droits, il est en faute.
 
-Par aiïlleurs, quand ses élèves sont occupés à écrire
+Par ailleurs, quand ses élèves sont occupés à écrire
 un long devoir, ne les laisse-t-il pas sous la surveillance
 du plus grand, — cela pour monter chez lui, faire un
 brin de causette avec sa femme, ou encore pour s'en
@@ -1585,7 +1585,7 @@ doute, les enfants font cela de bon gré, avec plaisir;
 mais des parents, eux, sans oser se plaindre haut,
 n'ont-ils pas, à diverses reprises, prétendu que leurs
 fils perdaient leur temps? L'un d'eux n'est-il pas allé,
-un jour, jusqu'à insinuer que madame Bastoul ellemême ne se gênait guère, lorsqu'elle envoyait les élèves
+un jour, jusqu'à insinuer que madame Bastoul elle-même ne se gênait guère, lorsqu'elle envoyait les élèves
 de son mari chez l'épicier ou le boucher, à l'instar d'une
 servante, et cela pendant la classe?
 
@@ -1662,7 +1662,7 @@ vase mouvante des soupçons et ne revenait un instant
 de ces courses éperdues que pour chercher sous l'écriture quelconque de la lettre de convocation, une certitude qui se dérobait sans fin.
 
 Il en fut de même tout le long de la nuit. L'idée que,
-dans quelques heures, il comparaïîtrait devant l'inspecteur d'académie, juge souverain et implacable, qu'à;
+dans quelques heures, il comparaîtrait devant l'inspecteur d'académie, juge souverain et implacable, qu'à;
 
 [p. 57] son âge il allait recevoir une réprimande, être tancé
 vertement, « savonné » dur, enfiévrait le pauvre
@@ -1729,9 +1729,9 @@ avec le garde-barrière. Puis, comme il est seul, il
 époussète avec son mouchoir ses souliers et son chapeau, essuie le bas de son pantalon et sa lévite qu'il a
 ôtée.
 
-[p. 59] Le sol trépide, le train sifile, s'arrête une minute et
+[p. 59] Le sol trépide, le train siffle, s'arrête une minute et
 repart. Dans le wagon, où il se rencogne sans rien dire
-aux voyageurs, qui parlent haut et gesticulent à l'avenant; à Paulhan, où il est obligé de s'arrêter une demiheure encore avant de prendre le train qui vient de
+aux voyageurs, qui parlent haut et gesticulent à l'avenant; à Paulhan, où il est obligé de s'arrêter une demi-heure encore avant de prendre le train qui vient de
 Béziers; dans le nouveau wagon, où il se case difficilement, M. Bastoul reste silencieux, la mine tirée, de
 plus en plus malheureux, à mesure que l'heure fatale
 approche... Et chimères de papillonner, et appréhensions de croître. Oh! sa pauvre tête!.…
@@ -2202,7 +2202,7 @@ privée.
 Ce que je vous reproche c'est d'avoir abandonné, dans un:
 
 [p. 79] débat qui vous touche de fort près par vos affections, cette
-méthode seientifique des exposés impartiaux et documentaires qui est la force et la raison d'être de votre œuvre,
+méthode scientifique des exposés impartiaux et documentaires qui est la force et la raison d'être de votre œuvre,
 pour recourir à la méthode des allusions et des gros mots,
 en haine de laquelle vous condamnez le parlementarisme
 du journal et des assemblées.
@@ -2486,7 +2486,7 @@ aussitôt après la rupture, 8, rue de la Sorbonne, à
 madame Émile Boivin, qui était venue au bureau de
 
 [p. 88] Jean Pierre, et parlant de M. Émile Boivin: Nous en
-ferons un patron, phrase qui n'avait aucun sens en ellemême, et que nous avons interprétée ainsi: Nous en
+ferons un patron, phrase qui n'avait aucun sens en elle-même, et que nous avons interprétée ainsi: Nous en
 ferons un gérant libre; cette phrase était-elle une vague
 formule de politesse mondaine ou, au contraire, ainsi
 que nous l'avons pensé, une promesse ferme, un eng'agement moral ?
@@ -2517,7 +2517,7 @@ par M. Colomb?
 Z. — M. Terquem a-t-il ou n'a-t-il pas accepté que les
 fonds de premier établissement et de roulement fussent
 avancés à la nouvelle œuvre sur le budget pourtant si
-misérable des cahiers; cette avance était-elle ou n'étaitelle pas tout à fait indispensable au fonctionnement, à
+misérable des cahiers; cette avance était-elle ou n'était-elle pas tout à fait indispensable au fonctionnement, à
 la fondation de la nouvelle œuvre; M. Terquem sait-il
 ou ne sait-il pas que cette avance ne nous a pas encore
 été remboursée; qu'elle nous fait faute; que pourtant je
@@ -2564,7 +2564,7 @@ aquarelle militaire, et militariste, mais tout à fait idiote,
 j'entends comme sujet traité. Elle s'intitule en effet en
 reconnaissance (souvenir des grandes manœuvres),
 aquarelle d'Alphonse Lalauze. Or elle représente un
-sous-lieutenant de dragons. Naturellement ce souslieutenant de dragons saute un ruisseau, qui, comme par
+sous-lieutenant de dragons. Naturellement ce sous-lieutenant de dragons saute un ruisseau, qui, comme par
 hasard, traverse de biais au premier plan; mais ce n'est
 pas de cela que je lui en veux; dans les images les
 sous-lieutenants de dragons ne passent leur temps qu'à
@@ -2581,7 +2581,7 @@ on n'a jamais vu un général envoyer son fanion en
 réconnaissance, — parce qu'il risquerait de le perdre,,
 — et parce que tout le monde croirait que le général se
 balade avec son fanion; le fanion d'un général, monsieur, c'est un écriteau qui marche avec lui; ce n'est
-pas un ornement supplémentaire à l'uniforme d'un souslieutenant de dragons. Un général envoie ses officiers
+pas un ornement supplémentaire à l'uniforme d'un sous-lieutenant de dragons. Un général envoie ses officiers
 d'ordonnance ou les officiers de son état-major porter
 ses ordres; il fait faire les reconnaissances par ses officiers de cavalerie; à la rigueur, et en cas d'extrême
 urgence, il peut faire faire une reconnaissance par un
@@ -2594,7 +2594,7 @@ et ne pas être vu, — avec un appendice fabriqué pour
 
 J'ouvre ce Soleil; il n'est pas moins intelligent que la
 plupart des journaux illustrés; mais il ne l'est pas plus
-des vers; des lignes; le dimanche d'un député d'avantgarde, caricatures hostiles par Mauryce Motet: ce
+des vers; des lignes; le dimanche d'un député d'avant-garde, caricatures hostiles par Mauryce Motet: ce
 journal-ci est donc un journal réactionnaire; un article,
 saint Hubert, par M. Ernest Laut, à la fois sainte;
 nitouche et qui ne veut pas avoir l'air d'y couper, mais
@@ -2841,7 +2841,7 @@ laborieuse, humaine, inlassablement patiente ?
 
 Non. M. Colomb a trouvé le joint, comme il dirait.
 Pour ne pas entrer en conflit, pour se mettre bien avec
-ses lecteurs, avec ses patrons, avec ses collaborateurs, avec les cuirassés dernier modèle, avec le souslieutenant qui a chipé le fanion du général, avec le bon
+ses lecteurs, avec ses patrons, avec ses collaborateurs, avec les cuirassés dernier modèle, avec le sous-lieutenant qui a chipé le fanion du général, avec le bon
 sergent qui explique bien la théorie aux bons soldats,
 avec la bonne histoire bretonne bien bête, il apporte:
 aux lecteurs du Soleil une science non moins bête, une
@@ -3156,7 +3156,7 @@ plus qu'on n'abandonne les autres innocents, ne vient
 qu'après. Je n'oublie pas que mon premier devoir est
 d'assurer le bon fonctionnement des cahiers; mon premier devoir est de publier des contributions, des documents, des renseignements et des œuvres. Je n'y manquerai pas. Ces polémiques ingrates ne viendront
 jamais qu'en supplément. C'est tout ce qu'elles valent.
-6734 Le gérant : CHARLES PÉGUY
+Le gérant : CHARLES PÉGUY
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
 Un certain nombre de nos abonnés nous ont demandé
@@ -3175,7 +3175,7 @@ qui réussiront en feuilleton bref ou en variétés à suivre.
 Je suis heureux de noter le Progrès du Loiret, d'Orléans, parmi les journaux qui ont reproduit le Jean
 Coste en feuilleton.
 
-Gollège de France. — Premiér semestre 1902-1903.
+Gollège de France. — Premier semestre 1902-1903.
 — MM. les lecteurs et professeurs ouvriront leurs ours
 le premier décembre 1902. ECTS NES
 Philosophie grecque et latine. — M. Bergson étudie a

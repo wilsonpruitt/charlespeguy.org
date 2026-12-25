@@ -75,7 +75,7 @@ partout des cahiers, et que par conséquent nous sommes
 évidemment très à l'aise pour les fabriquer.
 
 Nego consequentiam. Je nie cette conséquence. Il
-faut rompre cetie conséquence, il faut dissiper cette
+faut rompre cette conséquence, il faut dissiper cette
 confusion. Je reconnais moi-même qu'elle est toute
 naturelle. Quand nos abonnés reçoivent de quinzaine
 en quinzaine, avec une régularité aussi ponctuelle, des
@@ -752,7 +752,7 @@ nous traiter négligemment d'imbéciles. Pour avoir tant
 mis dans un tel mécanisme. En quoi elle se tromperait,
 du tout au tout. Mais elle y est accoutumée.
 Contre ce verdict où serait d'ailleurs l'appel temporel?
-Nous paraïîtrions les mains vides. Mais nous ne paraîtrons même pas. Nous n'irons jamais jusqu'à l'audience, et à la présentation à cette reine des temps
+Nous paraîtrions les mains vides. Mais nous ne paraîtrons même pas. Nous n'irons jamais jusqu'à l'audience, et à la présentation à cette reine des temps
 
 modernes, souveraine incontestée des temps futurs.
 
@@ -926,7 +926,7 @@ mille morts, trente mille fusillés. Et pour Paris l'auréole,
 la tragique auréole de ce double siège. Non, n'est-ce
 pas. Alors de quoi parlez-vous? Apportez-moi donc
 seulement vos morts. Voyons, comptons-les.
-Où est votre semaine. Quelle sera votre féte? Quel
+Où est votre semaine. Quelle sera votre fête? Quel
 voire anniversaire? Quel jour sera le jour de votre
 commémoration? Quel jour les petits arrivistes ultérieurs célébreront-ils, organiseront-ils votre glorieux.
 cinquantenaire, votre centenaire, votre bi-, votre cing-
@@ -1125,7 +1125,7 @@ prendre la Bastille, qui aurait été difficile. Tout vient
 du moment où on tombe. Et, ce qui est le même, de la
 place où on tombe. Toutes les petites blanchisseuses
 de Paris étaient amoureuses de tous les garde française. C'est connu. Nous avons tous appris ça dans
-madame Sans-Géne. Seulement, voilà, c'était la Bastille. Il y avait dix siècles de monarchie derrière.
+madame Sans-Gêne. Seulement, voilà, c'était la Bastille. Il y avait dix siècles de monarchie derrière.
 Il y avait la fête nationale devant. Cinq siècles selon
 les historiens; mais au moins dix siècles en comptant
 
@@ -1358,7 +1358,7 @@ malades dans cette maison de santé.
 ‘Laissons dire Clio, fille de Mémoire. La mère a d'autres filles; la vieille mère, la première mère, la mère;
 commune. Laissons dire et parler celle qui fait profession, qui fait métier de dire et de parler, mais qui
 a reçu ce don de ne pouvoir dire et de ne pouvoir
-parler que par (des) échos. Laïssons retentir ces échos
+parler que par (des) échos. Laissons retentir ces échos
 indéfiniment prolongés. Nourris dans d'autres disciplines, non seulement nous savons le prix et la valeur
 du silence, et la grande connaissance obtenue dans le
 silence; non seulement nous savons le prix et la valeur
@@ -1383,7 +1383,7 @@ mémoire, puisqu'en dernière analyse l'histoire n'est et
 ne peut être et ne peut faire qu'un exercice et tout au
 plus une accommodation de la mémoire, memento, qu'elle
 se souvienne, qu'elle se rappelle donc; et qu'elle se
-rappelle d'elle-même, qu'elle pense d'abord à ellemême; que sur elle d'abord, sur soi elle exerce sa
+rappelle d'elle-même, qu'elle pense d'abord à elle-même; que sur elle d'abord, sur soi elle exerce sa
 propre mémoire; qu'elle se rappelle d'abord, qu'elle
 commence par se rappeler; qu'elle se rappelle qu'elle
 est cendre elle-même; et poussière et poudre; la première et la dernière de toutes et plus que toutes, que
@@ -1535,7 +1535,7 @@ avons voulu faire depuis quinze ans est commandé
 [p. 54] par le souvenir, par un souvenir implacable, par la
 trace de ce désastre antécédent, par ce désastre antécédent même. Par la situation qu'il nous a faite dans
 le monde et par la situation qu'il nous a faite en
-nous-mêmes. À nous-mêmes dans le monde; à nousmêmes en nous-mêmes. Nous avions cru, un'peu naïvement peut-être, que nous pourrions parler comme si
+nous-mêmes. À nous-mêmes dans le monde; à nous-mêmes en nous-mêmes. Nous avions cru, un'peu naïvement peut-être, que nous pourrions parler comme si
 nous n'avions pas été battus en 70. L'événement nous a
 rappelé, comme toujours, un peu durement, un peu
 
@@ -1639,7 +1639,7 @@ acquis, est de plein droit, n'a donc plus besoin d'être
 même dit) c'était de savoir ce que l'Europe fera (on dit
 l'Europe par habitude et parce que c'est le plus près)
 (mais de proche en proche bientôt ce sera le monde);
-c'est-à-dire que ce sera de savoir exactement, et peutêtre et sans doute en plus grand, ce que c'était de
+c'est-à-dire que ce sera de savoir exactement, et peut-être et sans doute en plus grand, ce que c'était de
 
 savoir il y a cent vingt ans; et que pour la Révolution
 syndicaliste qui est prête, et qui sera une Révolution
@@ -1679,7 +1679,7 @@ intentionnellement, que le peuple français à la veille
 de cette grande secousse, militaire. Une moitié l'était
 spirituellement, hélas, avec Voltaire; une moitié avec
 Rousseau l'était sensiblement. Jamais on ne fut tant
-aux larmes, et au bélement de la paix. Quelques années
+aux larmes, et au bêlement de la paix. Quelques années
 ne s'étaient point écoulées que ce peuple inscrivait la
 plus merveilleuse épopée militaire que le monde ait.
 jamais eu à enregistrer. Aujourd'hui nous sommes

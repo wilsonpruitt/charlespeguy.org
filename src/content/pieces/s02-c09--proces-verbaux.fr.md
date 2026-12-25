@@ -30,7 +30,7 @@ le devoir de demander.
 
 Je reste à Paris le vendredi pour assister au cours de
 M. Bergson et le samedi pour assister aux cours de
-l'école socialiste. Je puis donner ou accepter des rendezvous pour ces deux jours, à condition qu'ils soient
+l'école socialiste. Je puis donner ou accepter des rendez-vous pour ces deux jours, à condition qu'ils soient
 arrêtés par avance.
 
 Comme gérant des cahiers, et conformément aux
