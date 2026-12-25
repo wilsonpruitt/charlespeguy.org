@@ -79,18 +79,18 @@ plus près des choses
 plus près,
 
 HER [p. 11] Île feuillue, ceinturée de porphyre A
-ARE feuillue, ceinturée de porphyre et d'algues, -
+ARE feuillue, ceinturée de porphyre et d'algues,
 Faisant traîner sur le flot qui rit et divague;:
-: 54 - Tes longs cheveux d'Océanide et le touchant
-De tes longs doigts harpeurs qui évoquent le chant
+Tes longs cheveux d'Océanide et le touchant
+De les longs doigts harpeurs qui évoquent le chant
 Des filles bleues cachées sous les plantes marines;;
 Ile feuillue où se vivifient les narines
-Aux baumes résine:'x des cèdres et pins,
+Aux baumes résine:'x des cèdres et d:s pins,
 
-[p. 12] Et dans la même bouffée d'air, au soufile sain
+[p. 12] Et dans la même bouffée d'air, au souffle sain
 Des eaux salées qui de toutes parts s'entrebâillent,:
 Tu nous as dit, du haut de tes rouges murailles,;
-Ton premier rêve, et renais dans un passé
+Ton premier rêve, et lu renais dans un passé
 Divin, sur les émaux liquides balancée,
 Patrie des Faunes végétaux et des Dryades.
 Or, joufflus, roux, demi-chevreaux par les gambades
@@ -108,35 +108,35 @@ Et la prise de leurs mains griffues et velues.
 Et vers le soir »rçons filles se äiluent
 
 ; [p. 13] En poudre mauve ou ambrée que l'on voit s'étendre:
-; Au ras du sol, ou disparaissent dans les antres À rer,
-Que dérobent le lierre et les vignes sauvages. 4 AU
+; Au ras du sol, ou disparaissent dans les antres
+Que dérobent le lierre et les vignes sauvages.
 Ile feuillue, sans cesse autour de tes flancs nagent;
 Pour écouter la musique des chalumeaux,.
 La mélopée des voix liquides et les mots
 Soutenus longuement au gosier des arondes,
 Les dieux glauques vaguant à la cime des ondes,
 Pasteurs des bœufs d'écume aux lourdes voix d'airain.
-soufllent l'eau verdâtre et le sable marin
+Ils souillent l'eau verdâtre et le sable marin
 De leurs narines avec des rumeurs de conque,
-Émergeant hors du flot qui les roule et les tronque, EYE
-À Et ils implorent des rieuses et des rieurs
+Émergeant hors du flot qui les roule et les tronque,
+Et ils implorent des rieuses et des rieurs
 Juchés ou déchaînés là-haut parmi les fleurs,
 Ils implorent des airs de flûte ou des chansons:
-Ou des récits, car les voix de cette île sont Tes
+Ou des récits, car les voix de cette île sont
 Un miel qui doucement coule dans leur poitrine; 1]
-lle feuillue, à l'heure où le soleil incline L+e
-_Sa course à l'eau vineuse, entre les plis fleuris es
+lle feuillue, à l'heure où le soleil incline
+Sa course à l'eau vineuse, entre les plis fleuris
 De la tunique d'un soir passant qui charrie
-Paisiblement sur les flois ses tamis de cendre,
+Paisiblement sur les flots ses tamis de cendre,
 Tu vis poindre, avec des ailes en lilas tendre,
-Une nef aux formes d'oiseau, travail humain, ire
+Une nef aux formes d'oiseau, travail humain,
 La première des nefs qui suivit ce chemin,
 Le long du continent lointain dont tu es née, DE
 Due.
 
 [p. 14] Elle glissait, quêteuse et fine, ayant glané
 
-Des coquilles et des herbes dent sa carène
+Des coquilles et des herbes dont sa carène
 
 $'avivait, et, portant en proue, déesse ou reine
 
@@ -168,7 +168,7 @@ Sous ton feuillage, île feuillue, et sous tes pierres,
 
 À fait gauchir son vol de bête carnassière.
 
-ont passé, craignant les visions qui trompent:
+Ils ont passé, craignant les visions qui trompent:
 
 Les sirènes; les géants mangeurs d'hommes; l'onde
 
@@ -176,24 +176,24 @@ Soulevée en troupeau de fumantes génisses;
 
 La brume sans lumière et sans voix où l'on glisse
 
-[p. 15] Parmi les ombres des défunts; les eaux changées me
+[p. 15] Parmi les ombres des défunts; les eaux changées
 En sang visqueux; la nef lente à se dégager
 EDS plaine liquide étoupée d'herbes grasses;
 Les torches remuées dans la nuit; les espaces
-: … De cuivre où les cheveux brülent, où les gosiers:;
-Durcissent, où la poix comme au feu d'un brasier é LA
+De cuivre où les cheveux brûlent, où les gosiers:;
+Durcissent, où la poix comme au feu d'un brasier
 Coule en nappe sur le bois qui roussit et craque;
-Et, lorsqu'on va le long des fleuves et des lacs, NE”
-… Les arbres parfumés qui endorment ou grisent;
-Etles piliers des Iles de l''Étain, balises » LA
+Et, lorsqu'on va le long des fleuves et des lacs,
+Les arbres parfumés qui endorment ou grisent;
+Et les piliers des Iles de l''Étain, balises
 De l'extrême Océan, et les dunes de chanvre;
 Et les golfes profonds taillés dans la roche, antres
-! à Des hommes blonds, vendeurs de peaux et de duvets
+Des hommes blonds, vendeurs de peaux et de duvets
 Le Ainsi les souvenirs nautiques se suivaient
 Et se mêlaient au fond des âmes mercantiles
 A l'aspect du tissu mauve qui vêtait l'ile,
 Et la crainte divine enchaïna leur élan.
-Ile feuillne, beau corps de Nymphe aux souffles lents,
+Ile feuillue, beau corps de Nymphe aux souffles lents,
 Tu vis la chèvre asiatique se tourner
 Vers le rougeûtre continent dont tu es née,
 
@@ -202,7 +202,7 @@ D'un glissement furtif de lionne en maraude
 Et des rires légers fusèrent dans tes vagues,
 Ile feuillue, ceinturée de porphyre et d'algues.
 
-[p. 17] Sur COLLUNE, entre les pins
+[p. 17] Sur la colline, entre les pins
 la colline, entre les pins et les cyprès,
 Le long des haïes formées de cactus et d'agaves,
 Dans la nuit que la mer emplissait d'un chant grave,
@@ -210,8 +210,6 @@ Dans la nuit où les dieux répandus murmuraient
 Parmi les branches et les fins ruisseaux qui gravent
 Leurs dessins onduleux au porphyre et au grès;
 Sur les nocturnes flancs de la colline agreste,
-
-à PTE y
 
 [p. 18] Issue des monts, et qui d'un lent et noble geste -
 plonger dans les flots sa tunique de pourpre; à
@@ -229,17 +227,17 @@ Et ces antiques nuits me reviennent, dociles,
 Et baignent les cyprès, les pins, les oliviers,
 Et font sur le feuillage osciller et briller
 Les lampes des héros qui vers l'ombre cheminent.
-là, sous les rosiers grimpants et les glycines,
+Or là, sous les rosiers grimpants et les glycines,
 Ce petit clos où la lune frôleuse étire
 Son léger voile ourdi par des femmes de Tyr,
 
-[p. 19] Est la maison d'un artisan qui vint des îles à
+[p. 19] Est la maison d'un artisan qui vint des îles
 Qu'on dit flotter sur des flots d''hydromel ou d'huile
 Au pays qui sait l'art de façonner l'argile
-“SA Et d'y fixer les cortèges dansants des vierges -
+Et d'y fixer les cortèges dansants des vierges
 Ou des enfants qui jouent de la flûte ou des chefs
 _Immolant un taureau ou des frises de lierre
-Etce colon jadis débarqué de la nef
+; Et ce colon jadis débarqué de la nef
 Où voyageaient ses dieux par les eaux d'où émerge
 
 Here défilé constant des porteurs de lumière,
@@ -249,17 +247,17 @@ Sur la colline, en cet abri calme, où les jours
 
 Semblent se modeler au rythme de son tour.
 
-Etles gens d'en bas lui charrient de leur sol rouge;
-Et lui rêévant de fruits, citron, orange, ou courge,
+Et les gens d'en bas lui charrient de leur sol rouge;
+Et lui rêvant de fruits, citron, orange, ou courge,
 
 Et de fleurs allongeant leur col, ouvrant leur bouche,
 
-de füts de palmiers et de vierges farouches,
+de fûts de palmiers et de vierges farouches,
 
 Dont les bras relevés et partagés en fourche
 
 Tendent la toile humide aux angles d'un rocher
-É Plein de ces rêves, passants d'un rêve, nochers
+Plein de ces rêves, passants d'un rêve, nochers
 
 Du fleuve qui circule en son âme tranquille,
 Ce potier fait tourbillonner la molle argile,
@@ -269,18 +267,18 @@ La bombant de la paume et la creusant du pouce,
 Et l'eflile, et l'évase en calice, et retrousse:
 
 ; 14 Les bords déchus et effondrés et — la nuit douce
-y Écoutant sa chanson lointaine et régulière
+Écoutant sa chanson lointaine et régulière
 
 [p. 20] Il impose l'idée des fermes familières.;
 Au sol gras et teinté du sang des premiers dieux.;
 Sur la noble colline issue des monts neigeux
-Dont la nuque soutient des cieux nouveaux et barre -
-Les chemins qui tendraient à lOurse des barbares,
+Dont la nuque soutient des cieux nouveaux et barre
+Les chemins qui tendraient à l'Oui'se des barbares,
 J'ai aperçu debout au bord de l'ombre mauve,
 Debout au seuil, dieu rocheux qui garde et qui sauve
 Des hasards de la route et des rigueurs de l'air,
 J'ai aperçu, nocturne et mince filandière
-Venue respirer les souflles de la mer
+Venue là respirer les souflles de la mer
 Et frissonner un peu d'une crainte divine,
 J'ai aperçu entre les grappes des glycines
 La fille du potier interrogeant la nuit.
@@ -288,38 +286,37 @@ Et les lampes d'en haut qui cheminent sans bruit
 Vers le fleuve Océan dont notre terre est ceinte
 Lui versaient des clartés de lys et de jacinthe
 
-: Sur les plis verticaux de sa molle tunique.
-Vierge adroiïte à combler les heures domestiques,
+Sur les plis verticaux de sa molle tunique.
+Vierge adroite à combler les heures domestiques,
 O diligente, il est l'heure de reposer,
 Car le dieu seul parmi la lune et la rosée
 Peut sans péril se répandre en clartés fuyantes.
 Toi, tu es lasse, et l'huile a tari dans la lampe
 
-[p. 21] Daiotre que ton père a façonnée jadis;
+[p. 21] De terre que ton père a façonnée jadis;
 Tes yeux ne suivraient plus tes doigts en leur office,
-. Car une âcre buée les accable et les dompte;,
+Car une âcre buée les accable et les dompte;,
 Ta journée fut mieux que remplie, tu peux sans honte, te
 ; ménagère, après ta besogne d'abeille,
 Aux toisons des brebis demander le sommeil
-RoR Et accueillir les visiteurs légers, les songes
-: 5 De bonheur qui cherchent un asile et qui plongent À
+Et accueillir les visiteurs légers, les songes
+De bonheur qui cherchent un asile et qui plongent
 Leur frais visage dans l'eau fraîche des cœurs purs.
 Mais des dieux ignorés la fixent au seuil dur.
-DANCE ;
 Sur la colline qui de noble et fière allure:
 ‘fi Se détache des monts et chevauche l'azur,
-La fille du potier déploie son äme fine,!
+La fille du potier déploie son âme fine,
 Voile au tissu d'argent que le désir incline
 Le l'inconnu des rochers mauves et des cimes
 Neigeuses, loin du port bâti au creux d'une anse;
-Sous le bois de cyprès, loin des flots qui balancent fe,
-Des nefs que fait sonner la chanson des rameurs, Epa
-Loin du temple aux füts brillants, où avec des fleurs
-. Nouvelles des fruits on offre des colombes,
+Sous le bois de cyprès, loin des flots qui balancent
+Des nefs que fait sonner la chanson des rameurs,
+Loin du temple aux fûts brillants, où avec des fleurs
+. Nouvelles et des fruits on offre des colombes,
 Loin de la foule du marché roulant ses ondes
 ET _Frôleuses comme un champ de maïs au Zéphyr
 
-[p. 22] Et censervant parmi sa rumeur et ses rires:
+[p. 22] Et conservant parmi sa rumeur et ses rires:
 La modulation du parler d'Ionie,
 Loin de la blanche et bourdonnante colonie
 Parsemée sous les mimosas d'or et les palmes,:
@@ -338,17 +335,17 @@ Mais la vierge, parmi la nuit guetteuse, étend
 Son âme vers les monts d'où bondit la colline
 Et en esprit, en volonté, elle chemine:
 Par delà ces géants rigides et glacés
-Qui murent des pays dont la seule pensée à
+Qui murent des pays dont la seule pensée
 Est hivernale et ténébreuse, et fait pencher
 L'âme vers les marais du souterrain nocher.
 Elle y songe pourtant; car un jour, au marché,
-Des vendeurs de peaux d'ours, de cailloux verts et d'ambre, à
+Des vendeurs de peaux d'ours, de cailloux verts et d'ambre,
 Massifs, vêtus de poils conquis parmi les antres,
 
-[p. 23] L'œil aigu et les bras cerclés d'or et de cuivre, y RER
-L'ont frôlée et lui ont fait signe de les suivre, Eee
+[p. 23] L'œil aigu et les bras cerclés d'or et de cuivre,
+L'ont frôlée et lui ont fait signe de les suivre,
 En souriant et décelant des dents pointues, se
-: Là-bas, par où les monts s'écartent et se livrent A
+: Là-bas, par où les monts s'écartent et se livrent
 Elle a passé; mais le souvenir s'évertue Se
 ; A demeurer, et la vaste nuit des barbares 14 pet
 Plane en son cœur autrefois sagace et l'égare
@@ -357,13 +354,12 @@ Dans leur cité de marbre égayée de fontaines
 Qui semblaient un essaim de joueuses de flûtes. K'« ile
 O Vigilante, va, n'écoute plus la chute
 Non rythmée des ruisseaux qui tombent du mystère. Pas
-. dormir, ton devoir est certain et la terre CRT
-Qui reçue veut tes offrandes et tes soins
+. dormir, ton devoir est certain et la terre
+Qui t'a reçue veut tes offrandes et les soins
 Et ton labeur discret et ta grâce qui joint:
 Des vertus que l'on trouve aux herbes et aux nymphes; ni
-N'écoute plus, au fond de ton âme, ces plaintes, a
-Ges soupirs d'un hiver qui gèle en son étreinte
-: #. Les forêts étendues sous le Signe de l'Ourse.
+N'écoute plus, au fond de ton âme, ces plaintes, Ces soupirs d'un hiver qui gèle en son étreinte
+Les forêts étendues sous le Signe de l'Ourse.
 Mais laisse aux Lumineux dont la nocturne course » Déjà s'incline à l'Occident, laisse à ces dieux
 La vision des êtres fauves et des lieux that
 
@@ -375,7 +371,7 @@ Et ne frémissent pas et suivent leur chemin
 D'un pas égal. Mais toi, à fille des humains,
 Crains le rêve et la nuit et les désirs qui volent
 Au delà du circuit tracé par les paroles
-Du sage par les circonstances familières.
+Du sage et par les circonstances familières.
 Dors ce soir et demain suis la voie coutumière.
 Ainsi tu orneras, enfant, comme un beau lierre
 Orne le chêne où ses doigts se sont incrustés,
@@ -395,68 +391,68 @@ L'une au gazon bordé de tilleuls chuchotants, Ces
 L'autre sur le rond-point de lilas aux voix douces ) NE:
 2: TVA. « les étés bourdonne en ruche, et qui s'étend
 Jusqu'au mur où le poulailler caquette et glousse.
-Dar la bibliothèque il fait moile et tranquille, sa
+Dans la bibliothèque il fait moile et tranquille, sa
 Le. 25 plus près. — a
 
-[p. 26] a Il y règne une odeur de cuir, d'encre de Chine,
-pee è De vieux bois que jadis on nommait bois des Îles SCENE
+[p. 26] Il y règne une odeur de cuir, d'encre de Chine,
+De vieux bois que jadis on nommait bois des Îles SCENE
 … Et aussi le parfum des livres qui somnolent
-Le Et dont la plupart sont de très doctes personnes
+Et dont la plupart sont de très doctes personnes
 si ont instruit beaucoup d'enfants qui sont des hommes
 
-TUE Ou des vieillards ou des ombres des jours passés. Ne Se;
+Ou des vieillards ou des ombres des jours passés.
 
 Le petit être obscur et f'ou dont les pensées
-ne Ressemblent aux buées qu'on voit sous les ramures
-Est souvent juché sur un haut tabouret 1 La
-.., D'architecte et s'occupe à d'àpres écritures
+Ressemblent aux buées qu'on voit sous les ramures
+Est là souvent juché sur un haut tabouret 1 La
+.., D'architecte et s'occupe à d'âpres écritures
 
 ere se mêlent et se hérissent en forêts. -
 
-es - Les iivres n'ont pour lui pitié ni indulgence Re.
+es - Les livres n'ont pour lui pitié ni indulgence Re.
 “ee Et semblent un conseil de vieux maîtres grognons,
 Férus d'orthodoxies, de disciplines rances. a.
 “ROSE Ils s'indignent des doigts saccadés et brouillons, SSH
 se Des petits doigts sans méthode et sans assurance,
 Car ce sont livres d'assurance et de méthode, Se ras
-Leurs raisonnements sont de bons raisonnementst
-É. Leurs jugements sont des lois et des vérités:
+Leurs raisonnements sont de bons raisonnements:
+Leurs jugements sont des lois et des vérités:
 Et ils n'ont de penchant que pour l'autorité, ('IALeS #0
 Surtout ceux-là qui recherchent et qui expliquent
 
 Le (Car tout dans leur esprit s'enchaîne avec rigueur).
 PENSE
 
-[p. 27] Mais l'enfant persévère en sa damnable erreur a
-… Et n'entend point leurs critiques et leurs murmures. on
-Ses lettres et ses mots ne font ni rues, ni murs, La
-Ni angles droits, ni cercles aux nobles coulés, À
-… Ni chemins ondulés, mesurés, calculés;
+[p. 27] Mais l'enfant persévère en sa damnable erreur
+Et n'entend point leurs critiques et leurs murmures.
+Ses lettres et ses mots ne font ni rues, ni murs,
+Ni angles droits, ni cercles aux nobles coulés,
+Ni chemins ondulés, mesurés, calculés;
 Où l'on cheminerait en pensant aux atomes
 à RDe Démocrite, aux ifs qui figurent des cônes 1174
 En des jardins purgés de rêve et de mystère,
-Etaux façons de se représenter l'éther LE
-… Par des schémas qui nous sont venus d'Angleterre
-… Et qui sont des engins de sport ou des machines. En
+Et aux façons de se représenter l'éther
+Par des schémas qui nous sont venus d'Angleterre
+Et qui sont des engins de sport ou des machines.
 L'enfant, loin du courroux qui mijote en sourdine,.
-S'extasie au fouillis noir de son écriture TA
-Etil y voit tout ce qu'il sait de la nature,:
+S'extasie au fouillis noir de son écriture
+Et il y voit tout ce qu'il sait de la nature,:
 Tout ce qui tous les jours le hante et le caresse
 - Etfait monter en lui des joies et des détresses;
 y voit les fourrés au sein du bois dormant.
 Avec des troncs moussus qui sortent des arbustes
-- Et des licornes ou des guivres qui s''embusquent; LE
+Et des licornes ou des guivres qui s''embusquent; LE
 : Derrière un chêne aux longs bras de moine en prière,
-Et des charbonniers à l'ouvrage, et des clairières à
-Où des marais ‘leux sont frèlés par les branches
+Et des charbonniers à l'ouvrage, et des clairières
+Où des marais ‘leux sont frôlés par les branches
 Des châtaigniers qui vers l'eau en velours se penchent
 Pour surprendre et toucher ce qu'on y fait d'étrange;
 
 [p. 28] Il y voit les brouillards d'automne sur les chaumes
-Avec les feux de la Saint-Jean fumant au ras à
+Avec les feux de la Saint-Jean fumant au ras
 Des coteaux; il y voit des rangées de fantômes
-; Qui sont les cyprès qu'on entend parler tout bas
-A la nuit quand on craint de s'éloigner des lampes, à
+Qui sont les cyprès qu'on entend parler tout bas
+A la nuit quand on craint de s'éloigner des lampes,
 Et aussi des osiers, des genêts, d'autres plantes;
 Qu'il imagine en les pays où sont les nègres
 Et qui ressemblent à des gens qu'il croit connaître,
@@ -479,32 +475,32 @@ De l'écolier qui est chose parmi les choses.
 Et c'est pourquoi les vieux livres sont irrités,
 Eux pour qui rien n'est bon que la rigidité
 
-[p. 29] Des jugements bien établis et les idées CPR
+[p. 29] Des jugements bien établis et les idées
 Géométriquement unies et accordées CE
 - A la façon des ornements de la pendule.
 ; chacun d'eux pronostiquant dans sa cellule,;.
 _Émet l'avis que cet enfant tournera mal
-ù Et qu'il ne verra rien sous un angle normal
+Et qu'il ne verra rien sous un angle normal
 A l'opposé de son grand père et de son oncle
 Ou de son petit cousin qui montre des ongles
-“23 Si bien tenus, ne salit point ses tabliers SUN
+Si bien tenus, ne salit point ses tabliers
 Et dont l'écriture est toute en menus piliers er,
-? Bien verticaux qui et portent des voûtes
-Et des cônes aigus que les vieux livres goùtent,
+? Bien verticaux qui et là portent des voûtes
+Et des cônes aigus que les vieux livres goûtent,
 Car ils y voient des entrelacs de théorèmes
 C'est pourquoi leur indignation se démène Le
 "Al Entre tant de feuillets où les méthodes sûres;
 Se couvrent lentement de fines moisissures.
 Mais ce courroux lointain ne trouble pas l'enfant 1 OCR
 … Des êtres dont il a peuplé son écriture.
-Et du dehors voici qu'avec un long murmure eat
-Et des parfums, les arbres les arbrisseaux « S'allongent et font un grand voyage et pénètrent
+Et du dehors voici qu'avec un long murmure
+Et des parfums, les arbres et les arbrisseaux « S'allongent et font un grand voyage et pénètrent
 Discrètement, comme un zéphyr, par la fenêtre
 Ds. Et là, feuillus, chargés de fleurs, grouillants d'oiseaux,
 4 ne penchent au cahier où l'enfant fait éclore
-Ce noirâtre univérs dont la faune et la flore:
+Ce noirâtre univers dont la faune et la flore:
 
-[p. 30] À Semblent les échappés de quelque préhistoire. À
+[p. 30] Semblent les échappés de quelque préhistoire.
 Et tous regardent au cahier comme au miroir
 Magique où ils verront leurs troubles origines.
 Le jardin tout entier les suit; la vie chemine
@@ -528,17 +524,17 @@ Feuillus ou souterrains; voici des sauterelles,
 Un merle, un écureuil et le fouillis des ailes
 Des pies et des corbeaux, balancées en cadence,
 Et des pigeons dont l'un fait songer à Constance,
-La femme de Pierrot, notre garde-champèêtre;
+La femme de Pierrot, notre garde-champêtre;
 Et sous le bercement des trembles et des hêtres,
 Voici venir un cerf escorté de trois biches;
 
 [p. 31] Et voici tout le long des chaumes et des friches
-tout le long des haies noires des chemins creux,.
-S'approcher de vieux paysans qui sont noueux, Je
+Et tout le long des haies noires des chemins creux,.
+S'approcher de vieux paysans qui sont noueux,
 Ridés, parcheminés, vêtus de-rude écorce,
-é 4 A demi confondus avec les noyers torses
+A demi confondus avec les noyers torses
 Qui marchent avec eux vers l'étrange écriture.
-D. Et tout ce que l'enfant connaît de la nature
+Et tout ce que l'enfant connaît de la nature
 Vient consulter l'histoire et s'examiner là,
 Tout jusqu'au figuier du coin du mur qui parla
 Souvent dans un langage obscur et que les livres,
@@ -549,21 +545,21 @@ Pour ce pèlerinage au lierre, à l'orme, au chêne;
 Et leurs bras, en souplesse et en vigueur, enchaînent
 Et couvrent d'un feuillage obscur et frémissant;.
 grimaçant et pleins de rumeurs et d'accents
-Le Les livres obligés à garder le silence
+Les livres obligés à garder le silence
 Sous l''envahissement des choses en démence;
 à Et les livres s'en vont et ils n'existent plus
 Ils se sont dans le noir confondus et perdus
 Car la bibliothèque est un monde où le flux
-Etle reflux des multitudes végétales
-a Et des bêtes se répandent en Bacchanales ni
+Et le reflux des multitudes végétales
+Et des bêtes se répandent en Bacchanales
 Et en forme de houle et en courses sous bois
 Eten lumière ou en frissons de chairs dorées
 
 [p. 32] Et en beaux déploiements de cheveux décorés
-De fruits vermeils, de baïes noirâtres, de châtaignes.
-Et iout cela ondoie sans que l'écolier craigne
+De fruits vermeils, de baies noirâtres, de châtaignes.
+Et tout cela ondoie sans que l'écolier craigne
 De se voir submergé parmi ces flots vivants
-De nature imprégnée de parfums et d'aromes,
+De nature imprégnée de parfums et d'arômes,
 Et où dans la feuillée que hante un léger vent
 Pointent ici et là les oreilles d'un Faune.
 
@@ -586,34 +582,32 @@ Tandis que j'en scrutais la pesante écriture
 Un soir, il m'a parlé doucement de la nonne
 
 [p. 34] Lointaine qui, au fond d'une abbaye saxonne, LL'RESSS
-Le déroulait et annotait dans sa cellule, CAE De”
-Se la voici, devant ma pensée incrédule:
+Le déroulait et annotait dans sa cellule. Et la voici, devant ma pensée incrédule:
 Et déshabituée de suivre les fantômes; HEIN sa ee:
 Rene La voici lisant, non l'Écriture ou les Psaumes, FREE
 Mais des fables qui font converser en cadence
-2) Les animaux ou des comédies de Térence LEE LFRESR RER
+Les animaux ou des comédies de Térence LEE LFRESR RER
 de LAfricain, poète au langage caressant.
 Elle murmure et met le poids de son accent SISENES
 LE Farouche au tintement des syllabes latines.
-its Toute blanche en sa tunique fourrée d'hermine, SE
+Toute blanche en sa tunique fourrée d'hermine,
 Une coiffe de lin attachée sur le seigle 1 6 PES
-ES De ses cheveux, massive, avec un œil espiègle, 2 FRS
+ES De ses cheveux, massive, avec un œil espiègle,
 De fortes joues et un gros nez d'évêque en pierre,
-a Elle écoute bruire ainsi qu'une prière 5 SES
-Bourdonrante sous des cintres et des voussures, “ÉRE ES EME
+Elle écoute bruire ainsi qu'une prière Bourdonnante sous des cintres et des voussures,
 Les voix des temps païens sortant de l'Écriture
 dr, Fleurie où son regard amoureusement trempe
-: Et la jaseuse et molle clarté de sa lampe
+Et la jaseuse et molle clarté de sa lampe
 De cuivre, ciselée en manière d'oiseau
-+an Par un ciseleur byzantin dont le ciseau FER
+Par un ciseleur byzantin dont le ciseau FER
 SET Pour les coulées d'émail creusa mainte nervure, ENT
 à La clarté s'épanche et ondoie en chevelure LATE
 ere D'ambre doré qui fait se dissoudre les murs; Ce
-La clarté monte en jets diffus de houblonnière. TRS] "4
+La clarté monte en jets diffus de houblonnière.
 Et sur le chapiteau d'un pilier nain le lierre
 Et la vigne parmi les fuseaux de lumière
 
-[p. 35] Tendent leurs bras chargés de feuilles et de grappes AS
+[p. 35] Tendent leurs bras chargés de feuilles et de grappes
 Qui chuchotent bizarrement et d'où s'échappent
 Les souflles végétaux des champs — Et la cellule
 S'emplit d'air libre, et des murmures y circulent
@@ -625,7 +619,7 @@ es vassaux, troupeau roux que gouverne ta voix,
 à vie des hommes saints d'hier et d'autrefois
 Avec les oraisons que chacun d'eux préfère
 Mieux vaut au bois cueillir les simples de la terre
-. Dont tu sais composer des breuvages calmants;
+Dont tu sais composer des breuvages calmants;
 Mieux vaut dans la chapelle égrener lentement
 Vers le soir ou quand l'aube enlumine les voûtes.
 Les mélopées qui sont des chansons pour la route
@@ -633,35 +627,34 @@ Que font les âmes, pèlerins allant au ciel;
 Mieux vaut baigner ton cœur dedans l'huile et le miel
 Des méditations que t'envoie Notre Dame
 Et qui, fins ruisselets, humectent les arcanes
-: De ta pensée fleurie comme les parchemins.
+De ta pensée fleurie comme les parchemins.
 Fuïs les charmes nouveaux du poète romain,
 fille de barbare au nom rude et qui sonne
 Du son des flots heurtés sur les dunes frisonnes
-. Les saints moines ont baptisé, absout, bénit
-… Les mers crayeuses, les étangs, les forêts, nids
+Les saints moines ont baptisé, absout, bénit
+Les mers crayeuses, les étangs, les forêts, nids
 
-Se [p. 36] De dieux glauques et verts qui rampent et qui grimpent,
-Le Les cavernes hantées de naïns riches en feintes GRIS
+[p. 36] De dieux glauques et verts qui rampent et qui grimpent,
+Les cavernes hantées de nains riches en feintes GRIS
 se Et en métiers, les idoles taillées dans l'orme, CA.
 Fed Les ruisseaux, gais harpeurs que suivent les licornes,
-Les géants vêtus d'ours et de loups, les clairières ee:
+Les géants vêtus d'ours et de loups, les clairières
 D'en haut que chevauchaient de fumantes guerrières,
-Et les oiseaux qui savaient parler, et le seuil THEN
-Des huttes. Et voici que la pierre et les feuilles -
-Et les eaux et le sol nourri d'ossements rudes, DE
+Et les oiseaux qui savaient parler, et le seuil
+Des huttes. Et voici que la pierre et les feuilles
+Et les eaux et le sol nourri d'ossements rudes,
 Voici que tout s'est revêtu de quiétude LORS
 Et s'est uni dans le murmure des prières.
-Mais la vierge saxonne écarte ses paupières à
+Mais la vierge saxonne écarte ses paupières
 Lourdes sur ses gros yeux d'enfant rieuse et forte;
 Et elle accueille les rumeurs que lui apportent
 -Les signes fermement ouvrés sur la peau d'âne.
 Et son âme se sent frôlée par d'autres âmes
-Qui Jui semblent délicates et balsamiques;
+Qui lui semblent délicates et balsamiques;
 Les pierres du caveau s'allongent et s'expliquent
-. En jardins où la vigne embrasse les ormeaux ne
-Et où des pâtres nus jouant du chalumeau À
-Font danser des garçons velus aux chevelures à
-Méêlées de ceps tordus, de lauriers et de müres:
+En jardins où la vigne embrasse les ormeaux
+Et où des pâtres nus jouant du chalumeau
+Font danser des garçons velus aux chevelures Mêlées de ceps tordus, de lauriers et de mûres:
 Dont le sang noir s'égoutte au duvet de leurs joues; De
 . Et non loin, des mers bleues roucoulent, que des proues
 De cèdre et des dauphins et des juments piaffantes
@@ -673,14 +666,14 @@ Se mire une cité blanche qui est sans doute;
 _Rome la Grande avec ses foires et ses joutes
 MCE ses donjons carrés où les païens écoutent
 Des joueuses de harpe et des gnômes subtils;
-Et les pelites rues entrecroisent leurs fils
+Et les petites rues entrecroisent leurs fils
 araignées à travers la masse des repaires:
 Où des dames, volées du château de leur père
-Et vendues par des pirates, sont les esclaves,
-._ Du rufien griffu et morose qui brave
+Et vendues par des pirates, sont les esclaves
+Du rufien griffu et morose qui brave
 La loi du Christ étant fidèle de Mahom.
 _La petite cellule est pleine de voix d'hommes,
-De bôtes, d'arbrisseaux, d'ondes frôlées de rames,
+De bêtes, d'arbrisseaux, d'ondes frôlées de rames,
 De temples, de marchés que parcourent des femmes,
 De vergers où tressant des couronnes de roses
 _S'amusent des enfants charnus. Le flux des choses
@@ -690,23 +683,21 @@ Et le manuscrit d'où ces apparus rayonnent,:
 Le manuscrit gonflé, palpitant, divisé,
 … S'éparpille en essaim de colombes, rosées
 
-[p. 38] aurore, qui vont indolemment se poser
+D [p. 38] aurore, qui vont indolemment se poser
 Sur les rameaux jaillis de la terre du rêve
-Et la liseuse sent des bras qui la souièvent!
+Et la liseuse sent des bras qui la soulèvent!
 
-[p. 39] Fille entrevue.
-
-ExILLE entrevue sur des feuillets de parchemin
+[p. 39] Fille entrevue... FILLE entrevue sur des feuillets de parchemin
 Remplis de votre apport et de vos hoirs futurs,
 en mots d'ancienne procédure
 Et noircis d'un grimoire touffu, par la main
 De certain clerc pressé d'aller joindre sa mie,
-Vous n'éliez pas si bien dissoute et endormie
+Vous n'étiez pas si bien dissoute et endormie
 ans ces dossiers fleurant la vieille encre et la poudre,
-Jar vous ne cessez plus, à lointaine, d'en sourdre
+Car vous ne cessez plus, à lointaine, d'en sourdre
 En eau fraîche ou en bourgeonnement d'émeraude
 
-[p. 40] à Et votre image autour de moi s'installe, et rôde et
+[p. 40] Et votre image autour de moi s'installe, et rôde
 A pas discrets de souris et de Carmélite.:
 
 Vous vous rendez très familière, et si vous dites
@@ -714,11 +705,11 @@ Vous vous rendez très familière, et si vous dites
 Peu de chose, et ce peu équivalant à rien,
 
 Néanmoins je vous vois et je vous connais bien, DS.
-Aux yeux baissés, qui ne rêviez malice ou noise à
+Aux yeux baissés, qui ne rêviez malice ou noise
 Et que sa mère avait nourrie aux bons propos.
 Car vous saviez bien coudre et surveiller le pot
 Dans la cuisine aux parfums d'herbes et d'épices,
-Composer doctement des pâtes de réglisse Se
+Composer doctement des pâtes de réglisse
 Et des onguents, de la vulnéraire ou des baumes, »
 
 Et vous aviez jadis épelé vos Sept Psaumes
@@ -738,7 +729,7 @@ Dans un caquet menu de poules en discorde
 Mais le caquet, les airs de luth ou les chansons
 Ne vous causaient humeurs ni vapeurs ni frissons.
 
-[p. 41] Je ois aller chez vous, Javotte, sans façons,
+[p. 41] Je crois aller chez vous, Javotte, sans façons,
 En voisin, sans laquais pour m'annoncer, un soir;
 De Mai. Votre logis frèle d'un pignon noir
 Le ciel tissé de fils d'argent et de soies mauves.
@@ -754,7 +745,7 @@ Porta, pour éclaircir, avant de les coiffer,
 bre cheveux des forêts, des jardins et des parcs
 Et qui en gémissant se ferment et s'écartent.
 Et vous êtes là-haut dans la salle en pénombre
-; _musent des rayons attardés à l'encontre
+Où musent des rayons attardés à l'encontre
 es faïences, du chène et des ferronneries.
 Indifférente et close aux rumeurs de Paris
 Qui tinte et carillonne et siffle et ronfle et grince,
@@ -768,11 +759,11 @@ A Saint-Denis, devant que d'aller, à Javotte,
 Vous adjoindre au troupeau marmonnant des dévotes
 Qui venaient de complimenter Monsieur le Saint.: Ne
 Et ce clair souvenir dedans votre âme est peint
-De la couleur des vitraux de votre paroisse. À
+De la couleur des vitraux de votre paroisse.
 J'entre. Il n'y a ni gaîté folle, ni angoisse,
 Ni surprise parmi le gîte où vous ouvrez: À
 Les bons ouvrages de la reine Berthe, au gré
-De voire mère, énorme dame en coiffe et guimpe, Ge:
+De voire mère, énorme dame en coiffe et guimpe,
 Dont tout le long du jour vous entendez les plaintes
 Et les sermons contre le luxe d'à présent:
 Mais n'avez-vous pas d'autres soins? En artisans
@@ -812,10 +803,10 @@ Pour la première fois vous semblerez heureuse \4
 [p. 44] De me voir, et je vous conduirai par la main,
 Fille entrevue sur des feuillets de parchemin
 
-[p. 45] À Le vieux porte-carte en crocodile
+[p. 45] Le vieux porte-carte en crocodile
 {4 Bien des années parmi l'ombre du secrétaire;
 somnolait dans l'inertie et le mystère
-EL: Comme au sein d'une Administration d'État.
+Comme au sein d'une Administration d'État.
 
 Son cas est vraiment si moderne et si banal!
 N'envions point sa vie dormante de canal,
@@ -830,7 +821,7 @@ Par la main d'un Sancho goutteux et maniaque.
 
 Le porte-carte en crocodile s'enfle et craque
 De documents qui lui tiennent lieu de pensées.
-vois que j'ai toujours dans un brumeux passé
+J'y vois que j'ai toujours dans un brumeux passé
 Payé mes contributions aux gens du fisc;
 Et j'y vois, ornées de Libertés dans un disque,
 Les quittances momifiées des premiers termes; à
@@ -838,7 +829,7 @@ J'y vois que de tout temps je fus rigide et ferme
 En mon propos de régler à point mes factures; à
 Et voici pour ceux qui dans un vague futur
 Éplucheront cette Troisième République
-(Et ce sera suivant des Méthodes critiques à
+(Et ce sera suivant des Méthodes critiques
 Qui videront tout le contenu du réel)
 L'adresse d'un député ministériel,
 Les prénoms d'un évêque aujourd'hui cardinal,
@@ -851,17 +842,17 @@ Des confidences de ce précieux paquet.
 en PRE
 
 O [p. 47] porte-carte en peau rugueuse, tu craquais:
-Autrefois de métaphysique et d'aveux FOR
+Autrefois de métaphysique et d'aveux
 D'amour et de grands vers tirés par les cheveux
-Et de billets sertis de feuillus ornements +4
-… Où roucoulaient des colombes sentimentales +70
+Et de projets de tragédies et de romans Et de billets sertis de feuillus ornements
+Où roucoulaient des colombes sentimentales
 Tu étais un boudoir qui rit, un hôpital
 De sentences tirées (plus ou moins) de l'Éthique,
 Un cloître que hantait le péché romantique,
 Une officine, une académie, un musée,
 Presque une âme, et fouiller tes flancs, c'était causer;
-Avec des gens, des faits, des choses, des fantômes, sw.
-Avec toute la vie, c'était flairer l'arome “.
+Avec des gens, des faits, des choses, des fantômes,
+Avec toute la vie, c'était flairer l'arôme
 Des hasards trouvés et cueillis Le long des jours,
 , C'était se ressaisir parfois dans l'instant court
 Et fugace où l'invention joyeuse éclate
@@ -869,18 +860,17 @@ Et te voici fonctionnaire et bureaucrate,
 Parmi la nuit et la poussière qui te cernent!
 Ton cas est vraiment si banal — et si moderne
 
-[p. 48] piquais dans la soie des épingles ténues; à
+[p. 48] Tu piquais dans la soie des épingles ténues; à
 L'Automne aux alentours et sur les avenues
 De notre âme estompait des formes surannées.
-Tu nr'as dit: « Au fin fond de mes primes années,
+Tu m'as dit: « Au fin fond de mes primes années,
 Lorsqu'enfant j'habitais un vieux logis bien sage
 Et que par les casiers des boîtes à ouvrages
 
 [p. 49] Mes doigts faiseurs de désarroi se promenaient
 .% Palpant les souples écheveaux, le cordonnet,
-Le ruban, les boutons d'os et de porcelaine,:
-“#1 és, les grands ciseaux criards, les
-Les dés, 1 a ards, les bas de laine à
+Le ruban, les boutons d'os et de porcelaine, Les dés, les grands ciseaux criards, les
+Les dés, 1 a ards, les bas de laine
 Qu'on tricotait au coin du feu en devisant,
 J'ai trouvé ce qu'on ne trouve plus à présent,
 Des épingles à double tête, au corps trapu,
@@ -889,24 +879,24 @@ Car muettes aux vieux, ces épingles ménagent:
 Aux petits des leçons charmantes et des contes +1
 Et s'abstiennent de toucher au bel acier mat
 Elles avaient ces épingles de vieille date
-Es. Uni sur de tendres cœurs nourris de fadaises
+Uni sur de tendres cœurs nourris de fadaises
 Les coins des légers fichus de toile irlandaise
 Et dans les falbalas qui déferlent en mousse
 Elles s'étaient au gré de l'index ou du pouce
 Glissé pour maintenir le rêve des écharpes,
 Aux assemblées pourvues de joueuses de harpes
-Et de sensibles fredonneuses de romances.… FRE
+Et de sensibles fredonneuses de romances.…
 Ah! ces épingles, je revois leur front qui pense
 Et connaît; je revois leur taille ronde et forte!
 Pour moi chacune était faite et marquée de sorte
-Pa. Qu'elle était une vraie personne, différente
+Qu'elle était une vraie personne, différente
 
-[p. 50] En traits, mœurs et goûts de Mesdames ses parentes SEE
-Ou compagnes logées dans le même réduit. FES
+[p. 50] En traits, mœurs et goûts de Mesdames ses parentes
+Ou compagnes logées dans le même réduit.
 Chacune à sa façon trompait les jours d'ennui
-: Au songe du passé plein de mythes berceurs,
+Au songe du passé plein de mythes berceurs,
 Alors qu'il n'est en vous, épingles d'aujourd'hui,
-: Anonymes et falotes petites sœurs,;
+Anonymes et falotes petites sœurs,;
 Nulle âme pour garder quelque trace des heures ETS
 es Dont le cheminement d'aveugles vous traverse ES
 .
@@ -914,29 +904,22 @@ es Dont le cheminement d'aveugles vous traverse ES
 Jetaient de petits grains pointus contre nos vitres
 Et que tes doigts, clercs ingénieux qui déchiffrent
 Le grimoire des soies plissées où ils cheminent,
--
-Fixaient les petites épingles anonymes. FES
-
-4 -
-
--
-.
-4 [p. 51] menu de la vie que l'on mène
-; Chaque jour au foyer hanté d'ombres humaines,
-È De traditions de vagues souvenances,
+Fixaient les petites épingles anonymes.
+[p. 51] menu de la vie que l'on mène
+Chaque jour au foyer hanté d'ombres humaines,
+De traditions et de vagues souvenances,
 L'outillage quotidien dont ne penses
 ê Ni bien ni mal, dont on ne pense rien ou guère,
 Parce que ce seraient des pensées terre-à-terre,
 L'outillage dont tu ne saurais Le passer
 Pour tes ouvrages ondoyants de gynécée,
 Rien n'en reste dans les choses ni les mémoires
-,
 
 [p. 52] Quand il a disparu des coffrets, des tiroirs,
-; Des étuis, du vieux linge en charpie et des loques Ne
+Des étuis, du vieux linge en charpie et des loques
 
-Les aiguilles n'ont pas aux replis des époques 2 À
-Fait leur trouée continuelle et perspicace; TÈE
+Les aiguilles n'ont pas aux replis des époques
+Fait leur trouée continuelle et perspicace;
 Les épingles bombées n'ont point laissé de traces
 Au tissu chiffonné des années et des jours;
 Tant de bouts de rubans, flore d'anciens atours, a.
@@ -961,9 +944,9 @@ SOU NES es et CRE ;
 _Taïllaient [p. 53] les membres fins de l'outillage infime
 Dont le maniement s'accompagne de légendes,
 De chansons, de récits d'un autre âge, et se scande, CE,
-Au murmure lointain des âmes étouffées. 1 De
+Au murmure lointain des âmes étouffées.
 L'outillage menu des elfes et des fées ù si
-Fe) S'est dissout dans l'éther où tant de passé vogue, LL.
+Fe) S'est dissout dans l'éther où tant de passé vogue,
 Pour n'être point classé par les archéologues. Aie
 
 ris de ma bibliothèque tournante
@@ -974,18 +957,18 @@ En eau fraîche qui tasse et peigne son lit d'herbes
 « Tes livres sérieux et recueillis s'énervent
 
 [p. 55] A la longue de leur sagesse d'écoliers;
-rêvent de feuillets minces éparpillés A
-; Dans la brise et de majuscules qui tournoient FRS
+rêvent de feuillets minces éparpillés
+Dans la brise et de majuscules qui tournoient
 Et de signes menus présentant leur minois; piece
-Enfantin au cristal imagier des fontaines es
+Enfantin au cristal imagier des fontaines
 « Ils se donnent un peu les âmes incertaines
-Des tout petits qui se plaisent à imiter Me
-La danse des objets dansant à leurs côtés es
+Des tout petits qui se plaisent à imiter
+La danse des objets dansant à leurs côtés
 Et pour eux seuls, des danses pour nous invisibles. Poe
 Savent que le délire est aux sources de l'Etre es ©.‘
 4 14 Et qu'il faut délirer quelquefois pour connaître: de
 Ce que n'atteint jamais la bovine raison
-« les bons livres, sans sortir de la maison, "ir
+« Or les bons livres, sans sortir de la maison,
 Grâce aux rayons de chêne au pivot suspendus, TE
 Se figurent lancés dans la course éperdue
 Des atomes qui se cherchent et se poursuivent ee”
@@ -994,7 +977,7 @@ Livres, vous vous croyez ou feignez de vous croire
 Sur les chevaux de bois qui tournent à la foire »
 
 [p. 56] Autour de mon vieux chapeau verdâtre
-UTOUR de mon vieux chapeau verdâtre, la frise
+AUTOUR de mon vieux chapeau verdâtre, la frise
 De fleurs cueillies tout en grimpant de roche en roche,
 Se dessèche et se pulvérise et s'efliloche
 Avec le souvenir des marches dans la brise
@@ -1004,32 +987,32 @@ Aujourd'hui de leurs délicats minois en loques,
 Ce furent, au désert des sapins et des rocs,
 Les héroïnes guerrières et décidées
 
-ne [p. 57] Qui luttaient et peinaient sous le vent, les ondées, 2)
+[p. 57] Qui luttaient et peinaient sous le vent, les ondées,
 Les frimas, l'éboulis des pierrailles coupantes,
 Le ciel clair mais pauvre et avare, les tourmentes
-à me Floconneuses, les eaux qui ravinent les pentes “0
-Et bondissent avec des cris et des rumeurs. “3
+Floconneuses, les eaux qui ravinent les pentes
+Et bondissent avec des cris et des rumeurs.
 Autour du vieux chapeau les vaillantes se meurent.
 Elles n'ont pas choisi les coins de terre grasse
-“2 Et tiède où le zéphir est sage, mais l'espace
+Et tiède où le zéphir est sage, mais l'espace
 Béant, que les piliers et clochers empourprés:
 Be: Déchiquètent, le diaphane et vaste pré
-Du ciel où les tempêtes sans merei chevauchent.
-; 5 Elles ont pris jadis un élan roide et gauche,
-+4 Jadis au fond des temps où croissaient leurs aïeules
+Du ciel où les tempêtes sans merci chevauchent.
+Elles ont pris jadis un élan roide et gauche,
+Jadis au fond des temps où croissaient leurs aïeules
 Et ont de degré en degré, de seuil en seuil,
 Laissant les frêles et les blessées à mi-pente,
 Atteint la roche austère et glacée dont les fentes Les
 Lie Abritent leur pelit corps nerveux et tassé. à
 Autour du vieux chapeau tu vois se balancer
-Leur front vite oublieux de la gloire passée. a à
+Leur front vite oublieux de la gloire passée.
 
 [p. 58] En voici trois, emmitouflées de blanche hermine,
-Trois princesses d'en haut, que leur génie inciine
-A bourrer et fourrer des capuchons, des houppes, +0
+Trois princesses d'en haut, que leur génie incline
+A bourrer et fourrer des capuchons, des houppes,
 Des loups mystérieux de poils blancs qui étoupent
 Et calfeutrent leur figure de fée mutine; à
-- Aux toisons des nuées lentes qui encourtinent LEEN
+- Aux toisons des nuées lentes qui encourtinent
 Les rinceaux et les dentelures de la roche,
 Elles ont enlevé des duvets et des floches,
 Le long des siècles accoudés sur les sommets.;
@@ -1043,22 +1026,22 @@ Autour du vieux chapeau verdâtre les pelisses
 Et les houppes des fleurs se dépouillent et glissent:
 Le long de leurs membres fluets d'enfants malades.
 Les princesses d'en haut esquivent l'embrassade;
-Mortelle de la cinglante bise et des neiges à
+Mortelle de la cinglante bise et des neiges
 Et des brumes, géants fumeux qui les assiègent; -
 Elles semblent trotter gaîment sur les lichens
 Vers les étoiles défilant, rieuses naines,
 Entre les pignons et les flèches écarlates.
 Mais, vois ces autres fleurs, pinceaux noirs à stigmates
 
-[p. 59] PiGr sâtres, qui tragiquement dressent la tête 1 ÉFOIRE
-. Comme pour écouter la venue des tempêtes PES
+[p. 59] Grisâtres, qui tragiquement dressent la tête 1 ÉFOIRE
+. Comme pour écouter la venue des tempêtes
 Ou l'approche de la destinée aux pas lourds..
 Vois et surprends le souvenir aigu des jours
-é De deuil et de tourments appesantis sur elles; -
-Surprends leur volonté griffue qui n'a plus d'ailes, AN
-Mais qui s'accroche en désespérée au présent;
-È out qui pince les grains des blocs tordus gisant
-Pêle-mêle en un champ de bataille sanglante. #4
+De deuil et de tourments appesantis sur elles; -
+Surprends leur volonté griffue qui n'a plus d'ailes,
+Mais qui s'accroche en désespérée au présent Et
+qui pince les grains des blocs tordus gisant
+Pêle-mêle en un champ de bataille sanglante.
 Autour du vieux chapeau, agonisent les plantes! A
 Ces pinceaux noirs ocellés de points gris, férus
 D'ascensions au chef des montagnes bourrues,
@@ -1074,8 +1057,8 @@ Et sûres du prochain désastre, elles s'enchässent
 Mieux que jamais entre les dalles congelées,. LE
 
 O [p. 60] frileuse qui vas glissant dans les allées
-De nos tièdes jardins et dans les chambres closes, à
-Et goûtes lentement la vie par menues doses, “4
+De nos tièdes jardins et dans les chambres closes,
+Et goûtes lentement la vie par menues doses,
 Les princesses et les aventurières des nues
 Demeureront pour toi d'étranges inconnues
 Dont ta sagesse qui raisonne et qui sourit
@@ -1085,22 +1068,22 @@ Et les efforts constants et les travaux obscurs
 Écarlates et nus que la tempête hante
 Autour du vieux chapeau se meurent les vaillantes.
 
-4 [p. 61] du ciel, je l'ai souvent dans l'humble vie
+[p. 61] Feu du ciel, je l'ai souvent dans l'humble vie
 Doucement cadencée aux rêves du logis,.
 Les soirs d'hiver quand rôde en moi la nostalgie
-… Des chemins d'ombre que les aïeux ont suivis.
+Des chemins d'ombre que les aïeux ont suivis.
 C'est dans la salle ornée d'assiettes et de cruches
-… De grès où vient danser le sourire des bûches,
+De grès où vient danser le sourire des bûches,
 Cependant que les doigts ravaudent et tricotent
 … Et que discrètement bourdonne la parlote:
 Où lon gémit de ce que les mœurs dégénèrent;
 
-[p. 62] Et le chat blane, familial et sanguinaire,
-: Ronronne près de moi devant le bois qui chante a
+[p. 62] Et le chat blanc, familial et sanguinaire,
+Ronronne près de moi devant le bois qui chante
 
 Et la fée des labeurs domestiques, la lampe:
 
-Fait son crachotement sous sa guimpe en papier À
+Fait son crachotement sous sa guimpe en papier
 
 Et aussi m'élevant sur la pointe des pieds,
 
@@ -1128,6 +1111,8 @@ Ta voix close dans la fonte semblait poursuivre;
 
 Un discours violent de nuée qui s'approche.
 
+Je t'ai revu en banderoles et en floches
+
 Ondoyantes rôder sur l'or d'une omelette,,
 
 Gondole naviguant dans la nuit violette
@@ -1144,11 +1129,11 @@ tu grimpais vers les épaules, vers les yeux,
 
 [p. 63] Vers les nez étonnés des enfants curieux,
 Vers les cheveux cendrés et bouclés d'une aïeule.
-Et les cloisons vêtues de rameaux et de feuilles, “si
+Et les cloisons vêtues de rameaux et de feuilles,
 Le linge qui fleurait le camphre, les Limoges;
-Et les Rouen du mur, les boiseries, l'horloge « à
+Et les Rouen du mur, les boiseries, l'horloge
 En marbre noir qui porte un appareil en cuivre,
-Tout, bleuätre et mouvant, simulait les flots ivres
+Tout, bleuâtre et mouvant, simulait les flots ivres
 De mers illuminées que frôlent des musiques. «.
 O feu d'en haut, follet rieur et pacifique,
 Souffle rauque et courroucé des nuées d'orage,
@@ -1157,8 +1142,8 @@ Où éclosent pour les petits enfants sauvages,
 Pour les vieux, ballottés parmi les souvenances, ER,
 Pour les pensées qui dans le rêve se balancent, à
 Tant de figures, tant de rêves, tant de jardins,
-Ù Tant de plantes, de fleurs, de ruisselets soudains
-Dont les ondes sont des chevelures frisées; #7
+Tant de plantes, de fleurs, de ruisselets soudains
+Dont les ondes sont des chevelures frisées;
 Feu de chez nous qui sais comment il faut causer
 Avec le chat frileux grillant son museau rose;
 … Et qui évoques dans les âmes et dans les choses
@@ -1168,12 +1153,12 @@ _Agni le bienfaisant, l'éternel, [p. 64] feu d'ici,
 
 “2 Confident des jours clos jadis entre nos murs, a a
 Se ne. Ame des actes et des ouvrages qui durent
-ne Et dureront tant qu'il y aura la maison, DEL 1208
+Et dureront tant qu'il y aura la maison, DEL 1208
 ._ Gaïîté, lumière et chaud de l'ouvrable saison,
-CEE Elan de ce qui fut vers ce qui pourrait être, LA
+Elan de ce qui fut vers ce qui pourrait être, LA
 2 feu, notre fiévreux captif et notre maitre, VAE
 Demeure, et sois longtemps répandu parmi nous,
-Et fais que les petits se tenant à genoux SUN
+Et fais que les petits se tenant à genoux
 Devant toi quand un soir d'hiver cause ettricote,
 Entendent dans tes voix la rumeur des Cyclopes
 
@@ -1186,17 +1171,17 @@ J'ai refermé le petit livre janséniste,
 
 [p. 66] Vêtu de truie olivâtre et parcheminée,
 Où quelques noms du grand siècle sont griffonnés
-. D'une encre pâle avec deux devises latines
+D'une encre pâle avec deux devises latines
 Et les dates de mystérieux faits intimes
-Dont ces pages sont les discrètes confidentes. se
+Dont ces pages sont les discrètes confidentes.
 Le feu craque, la soie filtre l'or, le thé chante,
 La fugue dit son héroïsme calme et fort
 Le petit livre janséniste est là qui dort, À
 Mais les âmes dont il est imbu se réveillent
 Et tiennent, près de nous, un suprême conseil
 Dans ton salon d'accorte et fine ménagère.
-La grand ville en clinquant fait silence et digère À
-Très loin de nous ses turpitudes modernistes. 2.30%
+La grand ville en clinquant fait silence et digère
+Très loin de nous ses turpitudes modernistes.
 J'ai refermé le petit livre janséniste.
 Et je poursuis ma lecture parmi la fugue.
 J'entrevois dans une automnale solitude
@@ -1204,10 +1189,8 @@ Monsieur Hamon qui marche avec l'enfant Racine,;
 Lui dit les simples dont on fait les médecines,
 La joie d'aller sur un àänon paisible et sage
 Dès l'aube visiter les pauvres des villages,
-Sourit à la beauté des petiles mésanges
-Et prend dans son bissac un pain de chien, qu'il mange À
-
-de non ne
+Sourit à la beauté des petites mésanges
+Et prend dans son bissac un pain de chien, qu'il mange
 
 [p. 67] D'un cœur humble et joyeux, en admirant la grâce
 Qu'il a reçue de réparer ses forces lasses..
@@ -1215,40 +1198,40 @@ Et tous deux dans cette solitude automnale,
 Le vieux maître et l'enfant marchant près du canal
 S'exercent à rester humbles dans leurs propos. À de
 . Mais deux cygnes passant en blancheur les troupeaux; “ii
-Des nuées qu'Apollon dans ses étables range LA
+Des nuées qu'Apollon dans ses étables range
 D'après les auteurs lus à l'École des Granges,
-Deux cygnes sont venus tout près sillonnant l'eau, A
+Deux cygnes sont venus tout près sillonnant l'eau,
 Et l'enfant pense au grec de Monsieur Lancelot,
 Et Monsieur Hamon pense aux âmes innocentes...
 : 1 feu craque, la soie filtre l'or, le thé chante,
-. La fugue est une vie austère, simple et tendre NUL:
+La fugue est une vie austère, simple et tendre
 Qui chemine d'un pas certain loin des méandres
 de: où vague la cohue de nos âmes fanées.:
 J'y vois dans la pâleur de lointaines années
-Le bon vieux médecin que raconte mon livre Due,
+Le bon vieux médecin que raconte mon livre
 Et l'enfant inquiet des choses qui l'enivrent::
 Bien qu'il soit prémuni contre les goûts du siècle,:
 Car sa tante, Madame Agnès de Sainte-Thècle:
 - Et les doctes Messieurs qu'il entendit ou lut:
 … Lui ont décrit la voie chanceuse du salut
-est troublé par les idoles de ses yeux,
+Il est troublé par les idoles de ses yeux,
 … Par les cygnes ployant leur long cou sinueux,
 Par la buée qui voile, en rôdant, les prairies.
 
-LE a 7% [p. 68] Mais le vieux maître est plein d'onction, et sow
+[p. 68] Mais le vieux maître est plein d'onction, et sow
 En signalant des oies sauvages dans l'espace.
-Ayant fini son pain de chien, il ditses grâces, NÉE
-Un peu honteux d'avoir véeu dans l'abondance.
-A Le thé chante, la soie filtre l'or, le feu danse
+Ayant fini son pain de chien, il dit ses grâces,
+Un peu honteux d'avoir vécu dans l'abondance.
+Le thé chante, la soie filtre l'or, le feu danse
 Det jette des reflets qui marchent dans la fugue. LICE:
 … L'héroïsme lointain pénètre et nous subjugue;
 STE La ville de clinquant ne tient plus nos pensées. Dee
-ne Je sens tout près de moi ton âme balancée, MU.
+ne Je sens tout près de moi ton âme balancée,
 Et les ombres des solitaires se dessinent
-ta TES Dans ton salon de ménagère accorteet fine. ne
+Dans ton salon de ménagère accorteet fine. ne
 
 Levlong du Jour d'été
-[p. 69] long du jour d'été qui bourdonne en suspens
+[p. 69] Le long du jour d'été qui bourdonne en suspens
 à Aux tuiles du village et au front des charmilles,
 L. Le marronnier dans la paisible cour épand
 Son tissu d'ombre vers la besogne des filles.
@@ -1256,20 +1239,20 @@ Son tissu d'ombre vers la besogne des filles.
 D'un côté le jardin, en face la cuisine
 
 [p. 70] Où sifflote la voix constante des bouillottes
-Puis un mur où le lierre obseurément chemine,
-? Au plâtre lézardé agrippant ses menottes
-Puis un petit bûcher qui porte un réservoir. RDS
+Puis un mur où le lierre obscurément chemine,
+Au plâtre lézardé agrippant ses menottes
+Puis un petit bûcher qui porte un réservoir.
 Le marronnier remplit simplement son devoir,
-- Simplement, d'un air doux et quasi paternel, 7:58
-Un peu bureaucratique, et du matin au soir, <4
+Simplement, d'un air doux et quasi paternel,
+Un peu bureaucratique, et du matin au soir,
 Il rafraîchit les laveuses qui entremêlent
-Des complaintes et des sentences du terroir. LE -
+Des complaintes et des sentences du terroir.
 Le marronnier déploie son ombre bienfaisante
 Sur la cuve de bois où les bras nus se trempent;
 : L'eau est cendrée; le linge écume et s'arrondit
 Et se gonfle; mais les bras fumants et hardis
-L'attaquent; le voici tordu, voici couler a
-Sa mousse pénétrante sa forme exilée Sn:
+L'attaquent; le voici tordu, voici couler
+Sa mousse pénétrante et sa forme exilée
 Et l'arbre met des tons mauves à ce tableau,
 Et l'ouvrage ruisselle et jaillit, et des flots
 De gaîté par accès montent du sein des femmes.
@@ -1277,30 +1260,28 @@ Le grave marronnier semble étaler des palmes
 
 à Pre NE à ci ME
 
-[p. 71] tuellement sur des têtes de sultanes, Le
+[p. 71] Rituellement sur des têtes de sultanes,
 Car son bois est hanté d'une âme orientale, “AS Ne
 etqre dieu hindou y continue son rève
-Lent qui se ramifie et monte avec la sève. TRS
-Mais les filles d'en bas n'en poursuivent pas moins COR
+Lent qui se ramifie et monte avec la sève.
+Mais les filles d'en bas n'en poursuivent pas moins
 
-Les rustiques propos, les chansons et les soins a
-. Qu'il sied de prendre en des logis qui se respectent
+Les rustiques propos, les chansons et les soins
+Qu'il sied de prendre en des logis qui se respectent, Parfois, dans la pénombre où quêtent les insectes, Ne
 
-rfois, dans la pénombre où quêtent les insectes, Ne
-
-Les bustes relevés se cambrent et les bras 5 A
+Les bustes relevés se cambrent et les bras
 
 Bleuis se dressent vers l'immobile entrelacs de
 
 . Des mains vertes aux doigts palmés qui versent l'ombre;
 
 Et un instant le joyeux effort plie et tombe,
-es yeux soudain voilés s'imprègnent de langueur
+Les yeux soudain voilés s'imprègnent de langueur
 
 Puis, la fatigue exclue, un long rire moqueur! LE
 Éclate, l'eau jaillit et mousse, les chants fusent; ce
 Et le linge clapote avec des voix confuses
-Etse gonfle et retombe et se gonfle à nouveau.
+Et se gonfle et retombe et se gonfle à nouveau.
 
 Le marronnier est un artiste et les travaux
 
@@ -1312,8 +1293,8 @@ Qu'il fait choir goutte à goutte aux cheveux des laveuses,
 
 [p. 72] A leur nuque brunie et lourde, à l'eau mousseuse
 Qui bouillonne, au beau linge assoupli qui en sort
-En flancs bombés, aux gestes mesurés et forts Lex
-Dont les filles ont le secret et la cadence. à
+En flancs bombés, aux gestes mesurés et forts
+Dont les filles ont le secret et la cadence.
 Et tout cela frémit de sourires et danse
 Une danse étouffée de Naïade entrevue.:; À
 Au loin, ce sont les vêpres des champs qui remuent
@@ -1327,24 +1308,24 @@ Et les rires et les gestes vaillants y volent,
 Et la toile blanchie est une voix qui chante.
 Le marronnier déploie son ombre bienfaisante.
 
-A. [p. 73] La chambre bleue dormait RAM
+[p. 73] La chambre bleue dormait RAM
 A chambre bleue dormait sur la petite cour A - « 11 Où le bon marronnier avec ses rameaux lourds
-Versait de l'ombre et de la fraicheur aux laveuses.
-es feuilles, éventails de reines paresseuses, #4
-Venaient toucher les persiennes et les croisées A.
+Versait de l'ombre et de la fraîcheur aux laveuses.
+Les feuilles, éventails de reines paresseuses,
+Venaient toucher les persiennes et les croisées
 De la chambre et voulaient peut-être s'y poser;,
 Sur le marbre rafraichissant du secrétaire, Sn:
 Meuble empire, tenancier des graves mystères
 Familiaux qui font que la maison chuchote. Je
 
 O [p. 74] chambre bleue, douce et somnolente dévote,
-Amoureuse de vieux parfums de pénombre,:
+Amoureuse de vieux parfums et de pénombre,:
 Te revoici, volets clos, et des mèches blondes
 Ou mauves de soleil roulent sur les tentures.;
-Languissamment tu t''éveilles dans Faube pure;
-Où passent les appels répétés des arondes. £ee
+Languissamment tu t''éveilles dans l'aube pure
+Où passent les appels répétés des arondes.
 O chambre bleue, où, long voilés, tournent en ronde
-Les souvenirs de l'âme enfantine et hardie À
+Les souvenirs de l'âme enfantine et hardie
 Qui gîtait là dans un tissu de rêve, ourdi
 Par d'invisibles fées venues avec les branches.
 Tous les matins semblent des matins de Dimanche
@@ -1357,7 +1338,7 @@ L'une en argent bruni et la deuxième en corne
 Et chacune portant au cadran sa devise.
 Et les yeux, imprégnés d'apparitions, lisent
 Péniblement les gros et ronds chiffres arabes
-; Où les aiguilles, doigts en ferraille, par saccades,
+Où les aiguilles, doigts en ferraille, par saccades,
 Comme accablées de paralysie et de goutte,
 Poursuivent néanmoins d'un pas constant la route
 Qu'elles firent pour nos aïeux et nos aïeules.
@@ -1366,14 +1347,14 @@ LA CRÉe ; que
 
 [p. 75] chambre bleue qui sens la sauge et le tilleul
 Et le camphre et la désuète bergamote
-. Grâce aux deux montres dont les aiguilles tremblotent
+Grâce aux deux montres dont les aiguilles tremblotent
 Et dont les voix s'enrouent, tu restes balancée
 Sur les bras maternels des heures du passé
 Que l'enfant curieux interroge et eflleure.
-Et soit que la gaîté mouille son âme en fleurs, ne CAS
+Et soit que la gaîté mouille son âme en fleurs,
 Soit qu'un vague désir le gène et le tourmente,
 Les heures du passé, graves ou fredonnantes,
-. Lui accordent leur sympathie et leurs conseils.
+Lui accordent leur sympathie et leurs conseils.
 chambre bleue, musée de mèches de soleil,
 Tu sais combien la montre d'argent parle vite!
 Elle entretient l'enfant de choses déjà dites
@@ -1389,14 +1370,14 @@ De son humeur dansante et parfois querelleuse;
 … Et les heures qu'elle a stylées glissent et jouent
 Par la chambre avec de longs bruissements de soie
 Et vont pinçant du luth et doucement s'assoient
-. Sur la bergère ou bien se font des révérences.
+Sur la bergère ou bien se font des révérences.
 
-O [p. 76] chambre bleue, faiseuse d'ombre et d'indolence,
-Tu sais combien la montre de corne est bourrue; à
+[p. 76] chambre bleue, faiseuse d'ombre et d'indolence,
+Tu sais combien la montre de corne est bourrue;
 Elle marque le pas des soldats dans la rue
 Ou ceux de l'artisan voyageur sur les routes;
 Sa voix mordante et dûment cadencée, boute
-Au cœur de l'incertain le goût des äâpres luttes,
+Au cœur de l'incertain le goût des âpres luttes,
 Des étapes forcées et chantées vers un but
 Fuyant toujours, l'amour des ouvrages finis,
 Bien ajustés, fouillés, révélant un génie
@@ -1406,29 +1387,29 @@ Doit conserver les tours de mains et les recettes
 Les aiguilles ont l'air d'avoir mis.des lunettes
 Pour mieux voir si le geste ou le pas sont bien nets,
 Si les doigts à propos et dans la bonne voie
-Poussenti l'outil, si par les champs et par les bois
+Poussent l'outil, si par les champs et par les bois
 Les compagnons cambrent le buste et sont dispos.
 Et la durée, insoucieuse du repos
 Des âmes où la vie s'écoule monotone,
-L'héroïque durée de guerre de besogne,
+L'héroïque durée de guerre et de besogne,
 Emplit la chambre bleue de sa noble rumeur
 D''atelier et fait sourdre au fond de la demeure
 Des musiques de marche et des bruits de métal.
 O chambre bleue révant d'un rêve végétal
 Et te parant de perles de feu qui s'étalent
 
-[p. 77] En écli 8 sur ton tapis et sur tes murs, pri
+[p. 77] En éclipses sur ton tapis et sur tes murs, pri
 mes plus que tout somnoler au murmure.
-De luth ou de satin froissé que font les heures 1%.
+De luth ou de satin froissé que font les heures
 Issues de la montre d'argent — et tu as peur DATE
-De l'héroïsme àgé de la montre de corne. Se
-Mais l'enfant l'aime bien, la tient pour sage et forme RAS
+De l'héroïsme âgé de la montre de corne.
+Mais l'enfant l'aime bien, la tient pour sage et forme
 Des rêves de conquête et de Travaux ardus À DHETE
 En l'entendant qui marque le pas et gradue: RER
 es efforts patients des mains et des pensées VAS
 2, de sa persistante et robuste poussée,
-Fait craquer les cloisons de ton rêve fermé, NE
-. O chambre bleue, dormeuse obscure et parfumée.
+Fait craquer les cloisons de ton rêve fermé,
+O chambre bleue, dormeuse obscure et parfumée.
 
 [p. 78] J'ai révé que le marronnier
 - rêvé que le marronnier de notre cour,
@@ -1439,26 +1420,26 @@ Les personnages des contes de nos grands mères,
 En des brouillards confus de temps qui s'agglomèrent
 Avec des ombres de géants et de vieux mythes,
 J'ai rêvé que le marronnier, paisible ermite
-Qui poursuit dans nos murs ses premières exlases,
+Qui poursuit dans nos murs ses premières extases.
 
-é _Commençait [p. 79] un voyage très lent et dont les phases
+[p. 79] Commençait un voyage très lent et dont les phases
 Duraient chacune beaucoup plus de cent années.
 O voyageur feuillu de mon rêve étonné,
-Tu Vapproches tout doucement de la demeure; » ‘Tu vas suivant les jeux des petits doigts que leurrent
-- Tes boules peintes et vernies comme des vases.
+Tu l'approches tout doucement de la demeure; » ‘Tu vas suivant les jeux des petits doigts que leurrent
+Tes boules peintes et vernies comme des vases.
 En tous lieux tu poursuis tes premières extases
 Et tu charmes le seuil des maisons et des huttes.
 ; Que sais-tu de ta direction, de ton but,
 Du pourquoi de ta course inégale et chanceuse?
 Le meus dans le temps d'une âme paresseuse » Vers le temple des dieux qui peignent les couchants.
-; Tu ne l'avises pas de comprendre le chant
+Tu ne l'avises pas de comprendre le chant
 — Varié suivant les climats où tu circules,
-… Des oiseaux confiés à ton doux crépuscule.
+Des oiseaux confiés à ton doux crépuscule.
 Tu souffres, dans le voile étendu par tes mains,
 Les différents travaux des différents humains.
 Leurs différents loisirs, leurs morales diverses,
-Et sur tout sur Lous, ton ombre se déverse
-- Avec la mème paix et la même bonté.
+Et sur tout et sur tous, ton ombre se déverse
+Avec la mème paix et la même bonté.
 Je Le vois somnolent auprès d'une cité
 Qui mire le tissu fin de ses pierres blanches
 
@@ -1472,7 +1453,7 @@ Sur les rochers moussus d'où l'eau timide sourd
 Goutte à goutte avant de s'enfuir en nobles ondes.
 O marronnier, l'aile anguleuse des arondes
 Vous effleure, la source et toi, d'un vol pointu;
-Et les femmes d'en haui, long voilées, long vêtues,
+Et les femmes d'en haut, long voilées, long vêtues,
 Quand vous entremêlez de nocturnes soupirs
 Descendent du logis les outres à remplir
 En chuchotant pour ne pas attirer les Mànes
@@ -1513,9 +1494,9 @@ Ettu erres, tu séjournes dans les cités;
 
 René Salomé l'a TSH AIRES
 [p. 82] Tu charmes les entours des maisons et des huttes;
-Dans les clos, dans les cours où les gerbes d'eau flûtent, -
-: Doucement et sans y penser tu t'insinues.
-è On s'accouitume à ta bienveillance ingénue
+Dans les clos, dans les cours où les gerbes d'eau flûtent,
+Doucement et sans y penser tu t'insinues.
+On s'accouitume à ta bienveillance ingénue
 Qui protège les longs travaux, les confidences;
 Et les entretiens où coulent d'abondance;
 Les eaux de la sagesse et du savoir antiques.
@@ -1538,23 +1519,23 @@ Sur le tissu bombé de sa guimpe flamande
 Les doigts, frôleurs de soie et de velours, quémandent.
 On la dénomme Calypso, Vénus, Armide;
 
-_._ [p. 83] On choit dans la mythologie galante et vide;
-D_On jargonne en latin, on italianise;
-…._ On boit; on fait tinter les verres de Venise.
+_._ [p. 83] On choit dans la mythologie galante et vide; On
+jargonne en latin, on italianise;
+On boit; on fait tinter les verres de Venise.
 _._ Ettrois nonnains pinçant du luth et du théorbe
 …._ Soupirent un motet de leurs voix qui s'accordent
-…. Languissamment avec les voix de La feuillée.
-É … L'abbesse enfant essuie ses paupières mouillées,
-: Car dans les vers sonnants que la musique avive,
-._ Elle se reconnait sous le feint nom d'Olive
+Languissamment avec les voix de La feuillée.
+L'abbesse enfant essuie ses paupières mouillées,
+Car dans les vers sonnants que la musique avive,
+Elle se reconnaît sous le feint nom d'Olive
 ; Enveloppé de vœux, de regrets, de prières
 C'est là que tu poursuis tes extases premières
 Dans le cloître égayé d'arceaux et de gargouilles.
 O voyageur, tu muses longtemps, tu te rouilles
-à Dans les cloitres, le long des avenues sournoises,
-; Près du puits de la cour des demeures bourgeoises,
+Dans les cloîtres, le long des avenues sournoises,
+Près du puits de la cour des demeures bourgeoises,
 À Sur les places des bourgs frémissants de caquets
-Où les cleres attablés combinent un piquet,
+Où les clercs attablés combinent un piquet,
 Au soir, quand l'Angélus rôde parmi les tuiles,
 Sous la fenêtre du philosophe tranquille,
 Dans les jardins où vont des ombres de marquise
@@ -1572,14 +1553,14 @@ De jaspe où s'éternise une mouche de sang
 Elle sait qui je suis, ma souche, ma lignée,
 Mais n'est point sur le temps moderne renseignée,
 Ignore même si le temps moderne existe,
-4.__ Sa pensée a des horizons de vieux droguiste
+Sa pensée a des horizons de vieux droguiste
 Enclos dans une oflicine provinciale
 
 [p. 86] Où les mêmes instants, d'un glissement égal, )
 Où les mêmes instants qu'aux époqués rouillées
-Se promènent parmi des bêtes empaillées Le
+Se promènent parmi des bêtes empaillées
 Qui ne ferment jamais des yeux de porcelaine,
-Mais la bague, dans ce passé captive, est pleine à
+Mais la bague, dans ce passé captive, est pleine
 Des sentiments drus, vigoureux et juvéniles;
 Qu'on retrouve aux chansons des aïeules qui filent
 Sur le vitrail imaginaire des légendes.
@@ -1598,21 +1579,22 @@ Elle est la fée de l'assemblée silencieuse À
 Comme un bois composé de hêtres et d'yeuses
 Sous l'été qui somnole et ne souflle qu'à peine:
 On est ensemble, lèvres closes, les haleines
-Diserètement chantent un chant vague de brise;
+Discrètement chantent un chant vague de brise;
 On est ensemble; il fait un silence d'église, À
 
-[p. 87] que les âmes se recherchent et s'écoutent.
+[p. 87] Vu que les âmes se recherchent et s'écoutent.
 On recueille sa vie, on la boit goutte à goutte,
 Et l'on sent bien que c'est une vie très humaine.
 La bague des aïeux en rêve se promène
-; Dans les maisons où l'on fut heureux d'être ensemble,
+Dans les maisons où l'on fut heureux d'être ensemble,
 On recueille sa vie, on la savoure, on tremble
 De la voir tout-à-coup rompue et dispersée:
 Les ombres du logis planent sur ces pensées;
-; Les travaux en commun des cœurs, des bras, des sens
+Les travaux en commun des cœurs, des bras, des sens
 Renaissent finement sous l'intime silence
 À Des heures d'autrefois, un peu sèches et prudes,
 S'installent, se dérident volontiers, racontent
+Ce qu'il en a coûté d'audaces, de mécomptes,
 De jours patiémment taillés et ciselés
 Pour faire la maison durable et bien calée,
 ; Et comment tel vieux bisaïeul ou trisaïeul
@@ -1622,17 +1604,17 @@ La timbale fit la campagne de Russie;
 Et comment telle dame en robe feuille-morte
 Astiquait les verrous et les boutons des portes,
 Et comment le passé dans le présent s'obstine
-à La bague des aïeux rêve sous sa patine,
+La bague des aïeux rêve sous sa patine,
 A l'humanité juste et sage que ce fut.
 
 [p. 88] La bague des aïeux n'a point l'esprit confus
 Des bagues d'aujourd'hui qui sont des fleurs malades.
 Elle a le sentiment des dignités, des grades,
-Du rang qu'il faut que dans la maison chacun tienne, à
+Du rang qu'il faut que dans la maison chacun tienne,
 Elle adhère au statut des familles païennes
 Dans les temps des cités dures et primitives.
 Quand, au passé, dont elle est volontiers captive,
-à Elle erre sous sa figure humaine de fée,
+Elle erre sous sa figure humaine de fée,
 Je l'entrevois en toge de pourpre étoffée,
 Plissée, drapée sur la tunique des Romaines.
 Elle dit aux enfants les mythes qui ramènent
@@ -1654,31 +1636,30 @@ La violence aux biens qu'ont fondés les ancêtres,
 Soit que le père, dispensateur, juge et prêtre
 Divise les quartiers de brebis et de porc,
 
-[p. 89] Soit qu'aux pointes des peupliers qui s'évaporent RAS as
+[p. 89] Soit qu'aux pointes des peupliers qui s'évaporent
 Vesper luise, annonçant le cortège des ombres, 1 ES
 La bague des aïeux empêche de se fondre, »
 Serre, maintient, unit, noue de liens têtus,
-Groupe autour de la pierre où le feu perpétue TAN
+Groupe autour de la pierre où le feu perpétue
 L'inquiète pensée des morts toujours présents,; TE
 Ceux et celles qui vont du même effort creusant
 Un unique sillon dans l'histoire diverse. te
 Elo bague des aïeux, juriste qui converse
 Des choses établies par la force, l'usage,
-É Les mois divins, les destins lus dans les présages 1 Le
+Les mois divins, les destins lus dans les présages
 Et le génie caché dans les fibres des hommes,
-Dita sais également les rêves qui bourdonnent CPE
+Dita sais également les rêves qui bourdonnent
 Et rôdent dans l'or fin des âmes juvéniles.
-“1 Les bagues d'aujourd'hui parlent de vœux débiles,,
+Les bagues d'aujourd'hui parlent de vœux débiles,,
 Toi tu parles des vœux continus des lignées,
 Des vœux profonds qui semblent éelore et baigner ne
 ? Par la racine dans une aurore de mythes, ca,
 De vœux lointains qui ne connaissent de limite
-NP: Ni dans le temps vécu, ni dans le temps à vivre.
+Ni dans le temps vécu, ni dans le temps à vivre.
 Ton rêve se balance un peu flou, un peu ivre
-; Sur les torches, les cris, les danses, les étreintes
--
+Sur les torches, les cris, les danses, les étreintes
 
-[p. 90] La noce dessous la nuit d'étoiles ceinte;
+[p. 90] La noce va dessous la nuit d'étoiles ceinte;
 Elle conduit au seuil de l'époux l'épousée;
 Mais dans ton rêve fou de déesse grisée,
 Le cortège toujours s'avance et se déploie;
@@ -1714,7 +1695,7 @@ Se dressent orgueilleux, ou, très humbles, s'inclinent.
 D'autres soleils, moins flamboyants, mais d'origine
 Qui ne le cède en rien aux lignées végétales,
 Sur les vases de fonte et les ferronneries
-: De la maison qui de ses fins carreaux sourit
+De la maison qui de ses fins carreaux sourit
 Et grignote tout bas ses briques fendillées.
 Les grands soleils se balancent sous la feuillée
 Et les soleils de cuivre ont de minces visages
@@ -1725,24 +1706,24 @@ Du soir qui sent les fleurs, les feuilles — et qui tinte.
 Tu regardes les toits d'ardoise dont l'étreinte
 Se resserre autour du jardin et des soleils.
 Tu ne lis plus, il te semble que tu l'éveilles
-Dedans un crépuscule archaïque de livre. à
+Dedans un crépuscule archaïque de livre.
 Les grands soleils du mur et les soleils de cuivre
 
-[p. 93] Te salnent en princesse et te font les yeux doux;
-Les rameaux d'un laurier s'approchent de ton cou +4
-Et huchotent des compliments en madrigal; FIM à
-"La petite maison basse et fourbue s'égale
+[p. 93] Te saluent en princesse et te font les yeux doux;
+Les rameaux d'un laurier s'approchent de ton cou
+Et chuchotent des compliments en madrigal; La
+petite maison basse et fourbue s'égale
 Par l'ampleur et le style au palais de Versailles.
 Au jardin clos sont un Amour et des rocailles,:
 Elles et lui moussus, mutilés et noircis,
 Mais tout se régénère au miracle précis;! dei
-De la soirée qui feint d'être une renaissance. TA
+De la soirée qui feint d'être une renaissance.
 Les grands soleils du mur et les autres l'encensent; SUR
-Les rameaux du laurier lissent tes cheveux d'or; Dre
+Les rameaux du laurier lissent tes cheveux d'or;
 Et tu entends la voix d'un jet d'eau qui s'endort
 Aux vasques fin veinées d'un pare imaginaire.
 
-… Dans un passé qui près de toi se régénère,; crêl:
+Dans un passé qui près de toi se régénère,; crêl:
 Que feras-tu pour te divertir et berner
 L'ennui si naturel aux personnes bien nées?
 
@@ -1769,12 +1750,12 @@ Sur le mail ou le long des berges du canal.
 Là tu disserteras sur les causes finales
 Avec M. Marphurius le philosophe;
 Le poète Tircis modulera des strophes;
-Et l'on conversera des tragédies que lut
+Et l'on conversera des tragédies que lui
 Madame la baillive ou Madame l'Élue
 
 [p. 95] Les grands soleils dorés l'approchent et tournoient;
-ce Ceux cuivre avec leurs ironiques minois
-Ne Pronostiquent, pendant que l'ombre s'accélère,.
+ce Ceux de cuivre avec leurs ironiques minois
+Pronostiquent, pendant que l'ombre s'accélère,.
 L'automne des grandeurs et des pompes solaires.
 
 [p. 96] ET noir, le chat blanc et le Terre-Neuve,
@@ -1789,33 +1770,33 @@ A l'inverse de nos petits bouts d'arrivistes.
 Le chien, le chat, l'enfant flairent du nez la piste
 Des âmes qui vaguaient dans la forêt des temps
 
-[p. 97] Parmi l'album ouvert pour eux seuls et content RER
+[p. 97] Parmi l'album ouvert pour eux seuls et content
 D'être questionné par quatre créatures.
-. Il sent bien, cet album vieillot, que la nature se
-vivants n'est point si moqueuse et desséchée, à
+Il sent bien, cet album vieillot, que la nature se
+vivants n'est point si moqueuse et desséchée,
 Puisqu'il peut retenir attentifs et toucher. et
 a vec des visions l'enfant et les trois bêtes, EN
 Le plus sage, le plus calme, le plus honnète
 En sa façon d'écouter et d'être courtois, - ANT LE
 Celui qui rend le plus simplement ce qu'il doit Per
 À l'âge et à l'expérience de l'album,
-Le plus homme du monde et le plus galant homme, une
+Le plus homme du monde et le plus galant homme,
 Le plus grave sans aucun air impertinent, "FUN
-me est classique, il est correct, on a soigné Ne!
-Son éducation, outre que sa lignée 1 ral a
+me est classique, il est correct, on a soigné
+Son éducation, outre que sa lignée
 Est fameuse par l'élégance des manières.
 Je présume qu'il eut des tantes douairières
-Et des oncles dont on conserve les portraits
+» Et des oncles dont on conserve les portraits
 En quelque galerie d'aïeux où les secrets
-De famille se voient aux physionomies. Ce
-L'album obseurément le tient pour son ami
-. Le plus intime et le mieux apte à concevoir
+De famille se voient aux physionomies.
+L'album obscurément le tient pour son ami
+Le plus intime et le mieux apte à concevoir
 Que grouper les images aux teintes d'ivoire ‘LEE
 
 [p. 98] Des ancêtres, parents, cousins et familiers
-Est au logis un ministère singulier dla
-; Requérant soin, discrétion et diligence.
-: L'épagneul et l'album ont des intelligences
+Est au logis un ministère singulier
+Requérant soin, discrétion et diligence.
+L'épagneul et l'album ont des intelligences
 
 Communes dans le fond reculé de leur moi;
 Tous deux gens de foyer, de passé, d'esprit coi,
@@ -1846,16 +1827,16 @@ Quand il va les toucher de sa tête de phoque,
 Surtout le guéridon, fantôme sans époque,
 Sans style, sans confort et sans stabilité.
 Mais l'album n'ose point gémir ou s'irriter
-à Contre le Terre-Neuve aux bourrades lourdaudes,
+Contre le Terre-Neuve aux bourrades lourdaudes,
 Il souffre doucement son museau qui maraude
-À Tout près du fin bristol et des portraits jaunis,
+Tout près du fin bristol et des portraits jaunis,
 y Car il connaît la Surhumaine et l'infinie
 Bonté du chien nageur à la tête de phoque.
 Et les meubles tassés dans le salon baroque
 N'osent pas critiquer les avis de l'album.
 Le chat couché en rond sur le lapis vert-pomme
 Du guéridon, tout près de la grand coupe où musent
-y Les cartes des bourgeois et de ceux que les Muses
+Les cartes des bourgeois et de ceux que les Muses
 Pourvurent d'un bon naturel et destinèrent
 À figurer dans les corps de fonctionnaires,
 Le chat ronronne, et c'est la façon dont il cause
@@ -1868,20 +1849,20 @@ Pelotonné, laissant à peine la lumière
 Se glisser par l'incision de ses paupières,
 
 [p. 100] Il les a vus rôder au bosquet des lilas;:
-Il quand il chassait en mesurant ses pas,
+Il a, quand il chassait en mesurant ses pas,
 Dans les chambres abandonnées et les soupentes,
 Connu tout le passé furtif et doux qui hante
-- La maison, s'insinue dans les recoins, sourit
+La maison, s'insinue dans les recoins, sourit
 Dans les reflets et fait craquer les boiseries.
 Avant de regarder leurs falotes images,
-Il ce chat (nous dirons qu'il est un chat mage,
+Il a, ce chat (nous dirons qu'il est un chat mage,
 O vieil ami, comme autrefois, en Rhétorique),:
 . a senti leur présence mélancolique
-: Diffuse parmi les gazons clairs, les feuillages,
+Diffuse parmi les gazons clairs, les feuillages,
 L'ombre moite et fleurie des chambres à ramages,
 Les greniers, les placards, les armoires normandes.
 L'album auprès de lui parfois se documente
-Ou voudrait se documenter, mais le chat blane,
+Ou voudrait se documenter, mais le chat blanc,
 Chasseur insidieux, artiste en faux-semblants,
 Agile aux bonds elliptiques parmi les plantes,
 Ne sait que ronronner d'une voix indolente,:
@@ -1889,42 +1870,40 @@ Somnoler, cacher son nez rose en sa fourrure,
 Dès qu'ayant pris congé de la fauve nature
 Il redevient l'hôte du logis qu'il connaît.
 L'album inquisiteur le trouve un peu benêt
-Au lieu de préciser les rêves qui s'écoulent
+De ronronner et de se ramasser en boule Au lieu de préciser les rêves qui s'écoulent
 Dans son âme affinée de chat visionnaire.
 Dans le salon peuplé de choses qu'on vénère,
 
-_L'Épagneul [p. 101] noir, le Chat blanc et le Terre-Neuve
-Avec l'enfanf, voilà les seules gens qui peuvent pes
-Etre admis aux secrets paisibles de l'album. “ITS
-. L'enfant, qui ne saurait traduire amo Deum,
-Ne - Est du passé reclus l'interprète zélé.
+[p. 101] L'Épagneul noir, le Chat blanc et le Terre-Neuve
+Avec l'enfant, voilà les seules gens qui peuvent
+Etre admis aux secrets paisibles de l'album.
+L'enfant, qui ne saurait traduire amo Deum,
+Est du passé reclus l'interprète zélé.
 Les sages animaux l''écoutent moduler Pret
 Dansce langage humain qui les trouble et les charme,
 La légende de ces Messieurs et de ces Dames
 Qui s'érigent silencieux dans les cartons,;
-Si grêles, si fanés, si päles avortons,
-Si loin du monde où chiens et chats vivent leur vie. » à
+Si grêles, si fanés, si pâles avortons,
+Si loin du monde où chiens et chats vivent leur vie.
 L'enfant qui ne sait rien des chemins qu'ont suivis.
 Ces fantômes de la monarchie de Juillet,
 Les explique, les commente, les étiquette,
 Dit leur âme d'un geste ou d'un mot qui s'envole.
 {2 Et l'album goûte sa mimique et ses paroles
-Qui sont bien ce qu'il faut pour expliquer des âmes. 1%
+Qui sont bien ce qu'il faut pour expliquer des âmes.
 L'épagneul noir, chien de société, se condamne » A l'immobilité grave sur un fauteuil; a
 Le Terre-Neuve, surveillé du coin de l'œil
 Par l'enfant qui ne permet pas qu'on soit distrait,
 Caresse du museau l'ivoire des portraits;
 
 [p. 102] Le chat blanc qui s'est mis en boule et qui ronronne
-Se dit qu'il connaît mieux ici-bas que personne À
+Se dit qu'il connaît mieux ici-bas que personne
 Tout le passé berceur diffus dans la maison.
 Les gens sensés, pleins d'ironie et de raison,
 Sont très loin, à leurs occupations diverses,
 L'album, l'enfant, le chat et les deux chiens conversent
 En plein rêve, parmi le monde chuchotant
 Des âmes qui vaguaient dans la forêt du temps.
-
-,
 
 [p. 103] Les gens qui dans l'album
 Es gens qui dans l'album élurent domicile
@@ -1934,7 +1913,6 @@ De leur maison, de leurs fauteuils, de leur sourire.
 Mais les vivants distraits ne rendent plus visite
 À ceux qui dans l'album ont élu domicile.
 Les images ne causent plus qu'avec les simples,
-,
 
 [p. 104] Les meubles d'autrefois, le chat qui voit les minces
 Clartés des revenants et qui entend leurs plaintes:
@@ -1956,51 +1934,50 @@ L'enfant explique aux animaux tout ce passé.
 L'enfant module aussi de subtiles remarques
 Qui font rêver ses auditeurs à quatre pattes.
 dit: j'aurais voulu connaître ces deux dames
-: Et jouer avec leurs bracelets et leurs bagues;
+Et jouer avec leurs bracelets et leurs bagues;
 Voyez, elles ont l'air de rentrer dans les cartes.
 Pour l'oncle Antoine, il est vraiment comme un cheval
 Nous n'aurions pas voulu nous piquer à sa barbe.
 On m'a conté qu'il aimait beaucoup la salade
 
-[p. 105] On aime ce qui est très-fort quand on est brave. 21"
-Que viennent faire ici Monsieur Thiers et le pape à ges
+[p. 105] On aime ce qui est très-fort quand on est brave.
+Que viennent faire ici Monsieur Thiers et le pape
 Qui ne sont rien à ces Messieurs et à ces Dames? FAIRE
 L'enfant module ainsi de subtiles remarques.
 Les défunts sont charmés des légères paroles
 ai frémissent comme un insecte sur l'album.
-Ils trouvent à l'enfant plus de savoir qu'aux hommes, LUE »
-Car les hommes sourient, se moquent et raisonnent Es
+Ils trouvent à l'enfant plus de savoir qu'aux hommes,
+Car les hommes sourient, se moquent et raisonnent
 Et ne respectent pas les portraits de l'album.
 Mais pour ces quatre si délicates personnes OÉE
-monts rient, sourient, se meuvent et s'approchent, EAU
-Les Messieurs font la roue et les dames fredonnent — Le
+monts rient, sourient, se meuvent et s'approchent,
+Les Messieurs font la roue et les dames fredonnent —
 Les défunts sont charmés des légères paroles.
-Cet album est sorti de la mémoire humaine. -
+Cet album est sorti de la mémoire humaine.
 Les hommes font ce qu'ils ont coutume de faire,
-Chacun à son plaisir ou dans son ministère, PAU
-Et croient leurs actions bien neuves et bien fraiches..
-Maïs les gens de l'album à l'enfant et aux bêtes
+Chacun à son plaisir ou dans son ministère,
+Et croient leurs actions bien neuves et bien fraîches. Mais les gens de l'album à l'enfant et aux bêtes
 Enseignent les idées et les faits des ancêtres
 Et que ces actions sont vieilles et dointaines —
 Cet album est sorti de la mémoire humaine,
 
 [p. 106] Servantes, lavez bien
 ERVANTES, lavez bien le perron et Le seuil.
-) Les deux lauriers qui nous sourient nous accueillent
+) Les deux lauriers qui nous sourient et nous accueillent
 Dès que nous revenons des champs ou du village
 Se montrent soucieux du coutumier lavage
 Car ils aiment le lustre et la beauté du seuil.
 Eux-mêmes sont jaloux de l'éclat de leurs feuilles
 
 . Dont le vernis miroite aux touches de la brise.
-. Servantes, imitez les deux lauriers-cerises
+Servantes, imitez les deux lauriers-cerises
 Quand vous brossez le seuil et les degrés en pierre
-… À l'aube qui vous teint de sa fraiche lumière
+… À l'aube qui vous teint de sa fraîche lumière
 Et lisse vos cheveux aux souflles de sa brise.
 —. Les deux lauriers saluent de leurs feuilles précises
-- Le jour qui naît si pâle au toit de la maison
+Le jour qui naît si pâle au toit de la maison
 Et divague parmi les voiles du gazon —
-… Ce nouveau jour se vêl de toile fine et blanche
+Ce nouveau jour se vêt de toile fine et blanche
 Dont les plis, à lauriers, s'écartent sur vos branches
 Et viennent essuyer le seuil de la maison.
 … Servantes, que l'eau mousse en légère Loison
@@ -2011,10 +1988,9 @@ Car vous savez qu'aux seuils dont la pierre est luisante
 … Les heures de lumière et de gaité s'arrêtent,
 7:. «. Les heures habillées de linge blane sont prêtes
 . À visiter le seuil au cours de la journée.
-4,
 
 Les lauriers leur diront des phrases bien tournées
-qu'ils furent nourris aux préceptes des grâces
+Vu qu'ils furent nourris aux préceptes des grâces
 Et parent les instants de la journée qui passe
 Avec le souvenir des antiques journées.
 
@@ -2062,11 +2038,11 @@ Des temples émergeant d'un fauve crépuscule
 Entre des pointes de cyprès et de vieux rouvres;
 0 figuier, si l'enfant l'approche, tu découvres
 - À son âme des bois sacrés et des prairies, » Des dieux adolescents qui jasent et qui rient
-. En buvant du miel roux dans des coupes de hêtre;
+En buvant du miel roux dans des coupes de hêtre;
 — Des bergers copiant l'exemple des ancêtres:
 Et, avec le limon, la résine ou la cire,
 - Assemblant des roseaux qui déjà réussirent
-- Sur l'onde et sous la brise à moduler des plaintes.
+Sur l'onde et sous la brise à moduler des plaintes.
 
 O figuier, quel passé gémit sous ton étreinte
 À la venue du soir et quand souflle l'Automne?
@@ -2082,7 +2058,7 @@ Les poules qui du bec et des ergots ponctuent
 Quelques vieux choux et quelques feuilles de laitues,
 La cuisine, la cour et l'honnête maison
 Dont la nuque soutient les mois et les saisons,
-Tous ceux-là te voyant, V'écoutant chanter, rêvent
+Tous ceux-là te voyant, t'écoutant chanter, rêvent
 De jours plus transparents, d'une plus jeune sève
 Dans les rameaux, de voix et gestes cadencés,
 De dieux épars, venus des lointains du passé,
@@ -2090,7 +2066,7 @@ Qui par les cieux, les eaux et les plantes cheminent;
 Les choses entassées dans la pénombre fine
 Espèrent tes leçons de force et de beauté
 Je suis donc revenu vers le figuier hanté
-: Que vénéraient la cour, les colombes, les poules
+Que vénéraient la cour, les colombes, les poules
 Et tous ceux dont la vie régulière s'écoule
 En ce coin de constante et chantante habitude
 La cuisine dormait, close; la solitude,
@@ -2105,7 +2081,7 @@ Le figuier n'était plus qu'une tige pourrie.
 vignoble qui ceint les ormeaux de nos rêves,
 à A Amie, aura toujours sa douce et jeune sève,
 À Même s'il ne suit pas l'exemple de l'yeuse
-… Dont les bras souterrains vont plongeant et se creusent
+Dont les bras souterrains vont plongeant et se creusent
 Des chemins tortueux vers les antres du sol.
 Le vignoble qui nous enchante et nous console,
 
@@ -2148,12 +2124,11 @@ Le parler simple et cadencé de mon amie
 O bergers, quelque dieu déjà sur nous gémit,
 La poix revêt la nue de fumée âcre et dense.
 Bergers, veillez au feu qui ondoie et qui danse
-Près du boïs d'oliviers où nos rêves défilent
+Près du bois d'oliviers où nos rêves défilent
 Quand nous lisons tous deux dans le même Virgile,
 
-; Quand nous passons au bois —
-
-A Et te, Bacche, cocant per carmina laeta, tibique
+; Quand nous passons au bois
+Et te, Bacche, cocant per carmina laeta, tibique
 
 UAND nous passons au bois des soucis et des craintes
 
@@ -2163,11 +2138,11 @@ Quand l'air épais résiste aux flèches de l'Archer,
 Quand nous sentons nos pieds glisser vers la nuit elose,
 a Alors, amie, aux doigts des pins qui s'ankylosent
 
-suspendre les figurines délicates
+Va suspendre les figurines délicates
 
 Du dieu par qui la joie universelle éclate.
 
-É Nous les avons taillées dans l'os et dans l''aubier
+Nous les avons taillées dans l'os et dans l''aubier
 
 Ou façonnées avec l'argile du potier
 Le long des jours qui rient et des heures chantantes.
@@ -2194,11 +2169,11 @@ Nous avons bu la joie et la flamme guerrières
 … La tiédeur des maisons n'a point rompu nos forces.
 Voici que notre sève, amie, bout dans l'écorce
 
-Du plant divin qui multiplie de jeunes plants; je
+Du plant divin qui multiplie de jeunes plants;
 
 Et c'est le temps d'aller émondant ou sarclant
 Disputer notre vigne à la saison fleurie,
-Tous deux bons vignerons, dès que l'aube sourit, <3
+Tous deux bons vignerons, dès que l'aube sourit,
 
 Faisons luire et crier la serpe dans les pousses;
 Et ne crains pas, amie, que le fil s'en émousse: ES
@@ -2222,22 +2197,21 @@ Et qu'un feu de bois sec à l'horizon rougeoie.
 et Ma nets
 Il a été tiré de ce cahier seize exemplaires sur
 éarnan ainsi distribués:
-premier exemplaire de souche, exemplaire dugérant;
+premier exemplaire de souche, exemplaire du gérant;
 deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de lim
 primeur;
 dix exemplaires d'abonnement, numérotés de 1 à
-exemplaires d'abonnement ; :
+exemplaires d'abonnement ;
 et trois exemplaires d'auteur numérotés
 exemplaires d'auteur.
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
 tirages d'exemplaires sur whatman sont rigoureusestant souscrits; nous ne vendons point d'exemplaires
 sur whatman en dehors de l'abonnement; l'abonnement
-“4 sur whalman à cette dixième série est de deux cents
-, rancs pour tous pays.
+sur whatman à cette dixième série est de deux cents
+francs pour tous pays.
 Les Cahiers de la Quinzaine sont composés à la main,
-en caractères fin dix-huitième siècle (Didot) de la fonderie Mayeur (Allainguillaume et compagnie succes-
-‘El seurs), 21, rue du Montparnasse, à Paris, sixième
+en caractères fin dix-huitième siècle (Didot) de la fonderie Mayeur (Allainguillaume et compagnie successeurs), 21, rue du Montparnasse, à Paris, sixième
 
 rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordi3 naires; la souscription ne confère aucune autorité sur
@@ -2279,20 +2253,18 @@ demander un abonnement recommandé; tous les cahiers
 de l'abonnement recommandé sont empaquetés à part et
 recommandés à la poste; la recommandation postale,
 
-. comportant une transmission de signature, garantit le
-… destinataire contre certains abus; pour cette recom-
-
-._ mandation, pour tous pays, en sus, cinq francs.
+comportant une transmission de signature, garantit le
+destinataire contre certains abus; pour cette recommandation, pour tous pays, en sus, cinq francs.
 Automatiquement et sans augmentation de prix les
-… exemplaires sur whatman sont tous recommandés et
-à envoyés aux souscripteurs dans des enveloppes-sacs.
+exemplaires sur whatman sont tous recommandés et
+envoyés aux souscripteurs dans des enveloppes-sacs.
 L'abonnement ordinaire cesse de fonctionner pour
-- chaque série au plus tard le 31 décembre qui suit
+chaque série au plus tard le 31 décembre qui suit
 l'achèvement de cette série; ainsi jusqu'au 31 décembre
 1908 on peut encore avoir pour vingt francs les onze
 cahiers non épuisés de la neuvième série.
 
-._ A partir du premier janvier qui suit l'achèvement
-- d'une série, le prix de cette série est porté au moins
+A partir du premier janvier qui suit l'achèvement
+d'une série, le prix de cette série est porté au moins
 au total des prix marqués; ainsi à dater du premier
 janvier 1909 la neuvième Série incomplète se vendra

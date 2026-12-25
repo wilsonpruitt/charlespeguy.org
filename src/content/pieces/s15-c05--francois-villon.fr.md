@@ -31,21 +31,20 @@ couronne, 1912.
 Chronique de Caerdal, 2 volumes couronne, 1912-1913.
 
 BR: gens, qui l'irez sans doute voir
-pendre à Montfaucon, voyez le mau-
-3 vais garçon se promener, ce soir, au Cime- AN
-5 tière des Innocents. Vous riez,etilritplus
+pendre à Montfaucon, voyez le mauvais garçon se promener, ce soir, au Cime- AN
+5 tière des Innocents. Vous riez, et il rit plus
 que vous. Vous buvez, et il boit. Il court
 la fille; et peut-être, glissant un billet
-dans la main de la jeune voisine, il fait ne
+dans la main de la jeune voisine, il fait
 la bourse au bourgeois son père. Il est;
-fertile en bons tours. Il passe entre la ne
+fertile en bons tours. Il passe entre la
 chaperonnière et son vieux mari, et il:
 trouve moyen de baiser Jeannette aux;
 lèvres; même, il lui tire un peu la langue
 
 entre les dents. Il est connu pour poète,
-1 le bon folâtre; mais beaucoup plus comme
-à fameux écornifleur. Et toutefois, maître
+le bon folâtre; mais beaucoup plus comme
+fameux écornifleur. Et toutefois, maître
 François n'est pas un ribleur ordinaire:
 il est savant, presque d'Église sera
 peut-être docteur, ou grand juge, ou
@@ -57,13 +56,13 @@ monde tourne et tourne entre les tombes:
 c'est le jardin de Paris, en ces vieux
 temps. On va y humer l'air frais. Ici, l'on
 chante et l'on s'amuse. On y danse même,
-baise.
+on s'y poursuit; on sjy pince et Von se baise.
 
 Cependant, jour même de juin n'est pas
 si long qu'il ne s'achève ; et le crépuscule
 vient, qui fait le lit pour la très chaude
 
-Tous les vivants s'en vont souper, et
+nuit. Tous les vivants s'en vont souper, et
 quittent les morts qui sont là, depuis:
 quinze cents ans, par millions et millions
 
@@ -73,7 +72,7 @@ myriades de pauvres gens, qui ont bien
 ri, eux aussi, on ne sait plus quand. Et
 s'ils avaient des yeux encore, ils verraient
 leurs enfants, cette foule qu'ils portent,
-; qui les a quittés pour se mettre à table,
+qui les a quittés pour se mettre à table,
 Pour dormir tout à l'heure et pour se
 caresser d'amour, jusqu'à demain, où ce
 sera leur tour d'être couchés là-dessous,
@@ -92,7 +91,7 @@ tombes fraîches se pressent sous ses pas,
 tête queue, tête bêche, les cent mille
 brebis qui dorment contre terre, blêmes
 et tondues. Et pas une ne rêve.
-Quatre galeries font le tour du jardin,: #5
+Quatre galeries font le tour du jardin,:
 à plus d'un étage. Et sous les arcs, les
 foules défuntes et les millions de jours,
 qui furent le peuple de Paris, font des
@@ -100,15 +99,15 @@ montagnes de débris. Les derniers venus
 sont encore des squelettes; mais comme
 dans la forêt les plus basses branches
 tombent en miettes et se confondent avec
-les feuilles mortes, sous les pantins À
+les feuilles mortes, sous les pantins
 d'hommes, c'est une carrière d'ossements
 disjoints, tout un sable jauni, où les
-cailloux furent vivants, le tibia dans le à
+cailloux furent vivants, le tibia dans le
 vomer, le fémur dans la bouche, les dents
 dans l'ischion, les tarses et les carpes
 dans la sébille iliaque, et les beaux
 osselets du cou pour jouer, la nuit, quand
-la peine et l'oubli font leur partie sur un à
+la peine et l'oubli font leur partie sur un
 tapis de funérailles.
 Voilà pourtant le corps suave des jeunes:
 
@@ -122,26 +121,25 @@ premier, pourrit. Voilà les frères et les
 sœurs. Voilà les amants enivrés pour qui
 le monde n'est point monde, sinon la
 bouche qu'ils pressent et les Jeux qu'ils
-cherissent. Où sont les lèvres de l'amour?
+chérissent. Où sont les lèvres de l'amour?
 Où la forte main de l'homme, qui donne,
 qui accueille et qui redresse? Où le sein
 de la mère? et la joue des enfants,
 comme la première pomme rouge entre
 les feuilles et la rieuse Aubépine?
 Villon, ce fils de fée, il va et vient dans
-les g'aleries. Il convoque par devers lui ce -
+les g'aleries. Il convoque par devers lui ce
 peuple des peuples: ceux qui furent et
 ceux qui sont, certes bien égaux et pareils
-: dans leurs os. Là, les filles folles; et les
+dans leurs os. Là, les filles folles; et les
 rois, et les reines; et les riches, toujours
 avares; et les pauvres, toujours avides; et
 les magistrats qui jugent, et qui trichent
 
-- portraits 2 de
 [p. 18] toujours avec le juste; et les violents qui
 font le mal, et les faibles qui le subissent. Et les poètes, puisqu'il en est enfin,
 qui sont tout, à la fois, violents et faibles,
-à riches et pauvres, reines et rois; et même
+riches et pauvres, reines et rois; et même
 juges, quand la manie les prend.:
 La mort en tout, et partout, et elle
 seule. C'est ici que Villon apprend à lire,
@@ -154,7 +152,7 @@ pour soi-même et son fils, en grande peur
 de l'enfer bouillant, et en vive espérance
 du doux paradis, il frémit, et ses Jeux se
 brouillent; et lui aussi, François Villon,
-plus que douteur, esprit qui nie, il se
+plus que douleur, esprit qui nie, il se
 tourne vers Jésus et la Vierge, perdu s'il
 ne les craint, perdu s'il ne les croit, et
 par trop mort dans cette vie horrible et
@@ -163,7 +161,7 @@ délicieuse, où vivre est réve vain, et l'uni- À
 [p. 19] verselle mort le réveil éternel sur le bord
 de l'abime prédit.
 Mais quoi, pauvre âme d'homme? Plus
-é la mort t'environne et t'assiège, plus le
+la mort t'environne et t'assiège, plus le
 désir de la vie te presse. Et l'amour
 l'aiguillonne.
 La volupté est le lit du rêve, si tout est
@@ -183,7 +181,7 @@ Jour même où les Anglais brüûlèrent
 
 : portraits te ne SE
 [p. 20] Jehanne, la bonne Lorraine, à Rouen,
-- François Villon naissait à Paris, près A
+François Villon naissait à Paris, près
 Pontoise.
 Ses parents étaient pauvres. Sa bonne
 mère toute simple, pieuse et sans lettres.
@@ -200,7 +198,7 @@ un chaos dans le chaos, Villon a vécu
 Jollement, sans frein ni règles, toujours
 aux tavernes, avec les turbulents, les;
 escrocs et les filles.
-rang dans la pègre. Il a connu les;
+Il a volé; il a été ruffian; il a pris rang dans la pègre. Il a connu les;
 Coquillards, la plus fameuse troupe de ce
 siècle, en fait de ribauds, de voleurs et de
 
@@ -212,9 +210,9 @@ paille, dans les prisons de Meung-sur-Loire
 et de Paris. La potence le guette, où il a
 ou hisser plusieurs de ses amis. À trentetrois ans, il disparaît, qu'il soit mort de maladie, qu'il ait fait retraite, ou autrement.
 
-É Plus près de nous que pas un autre,
+Plus près de nous que pas un autre,
 
-; Villon n'est sorti de la légende que pour
+Villon n'est sorti de la légende que pour
 nous. Les trois derniers siècles ont pu le
 lire: ils ne l'ont pas senti. Il fallait un
 monde qui meurt, et le désordre universel
@@ -228,19 +226,18 @@ les convulsions à ressusciter sous une
 forme nouvelle.
 
 [p. 22] Enfin, il a fallu Verlaine. Le pauvre
-Lélian, comme Villon, à la même 5, ESS
-c. heure du siècle, lui a succédé de toutes
-ne. les manières, puisqu'il semble avoir com- ce
-mencé sa vraie vie de poète vagabond et
-+4 sacré, à l'âge où Villon termina la sienne.
+Lélian, comme Villon, à la même
+heure du siècle, lui a succédé de toutes
+les manières, puisqu'il semble avoir commencé sa vraie vie de poète vagabond et
+sacré, à l'âge où Villon termina la sienne.
 cet Et, en vérité, c'est bien selon cet ordre
 qu'ils se succèdent. Villon est un Verlaine,
 bien plus mâle et plus vert, qui s'en va, #OES
 MÉTS. tout jeune homme, à trente ans; tandis Le
 Le que Verlaine, bien plus tendre et plus, Si
 défait, errant dans les parcs de l'automne es
-à pluvieuse, et pleurant sous le porche de de
-l'église, est un Villon.de la trentième +48
+à pluvieuse, et pleurant sous le porche de
+l'église, est un Villon.de la trentième
 année à la cinquantième.
 
 [p. 23] DE LA POESIE
@@ -260,33 +257,30 @@ l'amour ou la haine, la prière ou l'invective. Ici, la passion qui roule comme
 
 [p. 24] une marée; ou bien l'homme qui se perd De
 é dans la nature, sans autre élan que de
-prêter. Là, celui qui décrit les objets,
-à comme s'il faisait un inventaire, ou qu'ils à
+s y prêter. Là, celui qui décrit les objets,
+comme s'il faisait un inventaire, ou qu'ils
 fussent distincts de lui, et qu'il voulût en
-a fournir la preuve. Ou encore, l'imagi- LE
-nation toute puissante, qui s'efface des
+fournir la preuve. Ou encore, l'imagination toute puissante, qui s'efface des
 sentiments et des êtres, pour les reformer
 à sa propre image, sans même s'en
-douter. .
-Mais Villon n'est pas dupe. Non seule- À
-ment il voit: il sait qu'il voit. Il se penche
+douter.
+Mais Villon n'est pas dupe. Non seulement il voit: il sait qu'il voit. Il se penche
 sur lui-même par vocation, sans le vouloir,
 sans y lâcher. Sa passion est celle-là, et
 voilà tout. Bien plus, sa maîtresse passion
 est de les comprendre toutes, même les
-plus secrètes, de les saisir par l'esprit, et En.
+plus secrètes, de les saisir par l'esprit, et
 de les renouveler ainsi pour son plaisir
 et son tourment. Comme il bouffonne avec
 génie, il avait l'étoffe d'un grand poète
 comique.
-Voulant se connaître, tantôt il se #4
-
-é [p. 25] possède à fond; tantôt il s'égare: mais
+Voulant se connaître, tantôt il se
+[p. 25] possède à fond; tantôt il s'égare: mais
 toujours il s'interroge et se prend à
 partie. Ce que les Grecs ont fait pour les
 actions et les objets, le poète de France
 l'a fait pour soi-même et pour la vie
-“intérieure. Même les plus paiens, il n'est
+“intérieure. Même les plus païens, il n'est
 grand poète, en France, qui ne soit
 chrétien, si l'essence de l'âme chrétienne
 est le regard intérieur, la confession des
@@ -297,8 +291,8 @@ Le poète de France, à la Villon, est
 réaliste quoi qu'il en ait. La rhétorique
 seule vient à bout de la réalité. Je hais à
 ce point les orateurs, en vers ou en prose,
-que je veux même pas penser. Les RUE
-seuls vers de Villon, qui ne soient pas à
+que je n'j' veux même pas penser. Les
+seuls vers de Villon, qui ne soient pas
 dignes de lui, sont un essai à l'éloquence.
 Pareillement, ce ton odieux a faussé deux
 ou trois fois les orgues de Baudelaire et
@@ -306,7 +300,7 @@ la viole de Verlaine.
 
 [p. 26] Ici, le cœur n'est jamais tout à fait la
 victime de l'esprit, ni son tyran. Ici,
-: l'esprit n'est jamais tout à fait le jouet du
+l'esprit n'est jamais tout à fait le jouet du
 cœur. Dans les ténèbres les plus noires,
 dans le plus rouge égarement des passions,
 une lueur veille: le fond clair de l'intelligence. Et sur les ruines les plus funestes
@@ -323,7 +317,7 @@ qui se torture: le débat du corps et du
 cœur, comme dit Villon; et l'esprit
 jugeant, tantôt en juge cruel qui raille,
 tantôt en père pitoyable: c'est la grande
-poésie de France, unique au monde par je
+poésie de France, unique au monde par
 la vertu pensante, jusque dans l'abandon
 
 [p. 27] de toute pensée. Ce reste d'âme dans les
@@ -353,7 +347,7 @@ comme les chevaux de l'attelage sous les
 rênes: le front porte pensée; l'esprit tient
 
 [p. 28] les brides même aux sentiments les plus
-É débridés. Enfin, jamais l'intelligence n'est
+débridés. Enfin, jamais l'intelligence n'est
 muette.
 Les émotions de Villon sont violentes et;
 profondes. Mais elles ne le privent pas
@@ -371,9 +365,9 @@ au bec des corbeaux.
 
 Sa mémoire, qui retient les formes avec
 fidélité, les transmet toutes à la faculté
-qui discerne, et qui est impatiente de À
+qui discerne, et qui est impatiente de
 connaître. Si le Dieu est intelligence, il
-5 a son beau jardin en terre, au royaume:
+a son beau jardin en terre, au royaume:
 ; de France; et maître François est de ses
 petits jardiniers.
 Qui, avant lui, Dante seul excepté, a
@@ -405,14 +399,14 @@ lui-même et son destin, les grandeurs du:
 “Legs hasards et les vicissitudes. Il hausse les
 épaules; il rit, il semble se plaire aux
 bons mots, et aux tours de bateleur; mais
-Le il place toutes gens à leur rang, dans la
-La danse macabre, et toutes choses.; à
-TNA Gai pourtant, gai merle de Paris, en
-TA dépit de ce vaste front, parce que le vin
-est bon, et friandes les repues franches, ue,
+il place toutes gens à leur rang, dans la
+danse macabre, et toutes choses.
+Gai pourtant, gai merle de Paris, en
+dépit de ce vaste front, parce que le vin
+est bon, et friandes les repues franches,
 parce que la chair est suave des folles
-se femmes, Villon pare la morne ronde en
-carnaval, et à tous ces morts il met ur.
+femmes, Villon pare la morne ronde en
+carnaval, et à tous ces morts il met un.
 masque.
 
 [p. 31] Le sincère Villon. Si vrai même, que
@@ -424,7 +418,7 @@ Le génie de Villon est la clairvoyance.
 
 Il est admirable pour voir soi-même et les
 
-autres; surprenant ensuite, pour peindre ®.
+autres; surprenant ensuite, pour peindre
 ce qu'il voit. Avant Baudelaire, il est le
 
 plus réaliste et le plus confident des poètes.
@@ -438,17 +432,17 @@ La doute sur lui-même est à la racine de sa »
 
 : double nature. Tout ce qu'il tente contre
 
-: les autres, il l'achève contre lui. Ses mots
+les autres, il l'achève contre lui. Ses mots
 
 sont vrais; et plus qu'il n'est ordinaire
 
-4 aux poètes. Il n'accommode pas la vérité:
+aux poètes. Il n'accommode pas la vérité:
 à l'opinion qu'il veut donner de soi: il
 
-[p. 32] ne s'en fait pas une parure. Il n'avoue pas #3
+[p. 32] ne s'en fait pas une parure. Il n'avoue pas
 une faiblesse, pour s'orner de cent vertus.
 Sa misère, ses péchés; ses besoins, ses
-amours patibulaires; ses plaisirs prostilues, son repentir et ses rechutes; ses de
+amours patibulaires; ses plaisirs prostitués, son repentir et ses rechutes; ses
 chaudes lippées dans la fang'e, et toujours
 sans vergogne; ses terreurs et ses Sueurs
 froides, tout le mal qu'on peut dire de
@@ -458,7 +452,7 @@ s'épargne pas.
 D'où vient le charme unique de Villon?
 
 Il est la rose parlante de sa sincérité,
-l'ail dur et le coquelicot aussi. Sa SUR
+l'ail dur et le coquelicot aussi. Sa
 langue n'est pas la plus belle de France;
 
 et elle plaît, comme si elle avait plus de
@@ -470,69 +464,68 @@ est sa campagne; ses couchers de soleil,
 les rixes dans la rue.
 Cette langue plaît par la saveur
 
-[p. 33] “oyable du mot à côté du mot. Etle
+[p. 33] oyable du mot à côté du mot. Et le
 mot jaillit de la chose, comme source du
-rocher sous bois. La courte phrase est un ES
+rocher sous bois. La courte phrase est un
 mets simple, de qualité parfaite, assaisonné de parfaites épices. Toute la bouche
 en est enchantée. Le palais se parfame. es
 La saveur se répand dans toute la tête.
 On goûte ce qu'il dit.
-LE avec lui: on y est. LTÉE
+LE avec lui: on y est.
 
 [p. 35] PIE S'* n'ayment fors que pour l'argent,
-Le: On ne les ayme que pour l'eure. TE
+On ne les ayme que pour l'eure.
 Et m''eust il fait les rains trayner, 1 FES
 LIRE S'il m'eust dit que je le baisasse….
 Mais que ce jeune bacheler;
 2: Laissast ces jeunes bacheletes? AURA
-paie Faulse beauté qui tant me couste chier, Le.
-Charme felon, la mort d'ung povre cuer,…
+paie Faulse beauté qui tant me couste chier,
+Charme félon, la mort d'ung povre cuer,…
 
 ne [p. 36] Et à pour mieulx des corps s'aisier… FPE
 A Tout aux tavernes et aux filles.
 SUR Où mieulx te plaist qu'onneur ceste meschance.
-Villon, le premier aussi,sme semble
+Villon, le premier aussi, me semble
 avoir connu l'extrême dépit de la luxure.
-à Elle est ce qui déçoit le plus, en ne Se
-cessant jamais de séduire. je
+Elle est ce qui déçoit le plus, en ne
+cessant jamais de séduire.
 Où commence la luxure? et qu'est-ce
 enfin ?
-Innocente comme le plaisir, mais moins à
+Innocente comme le plaisir, mais moins
 heureuse, la luxure est l'inquiétude +700
 passionnée des sens, et l'ardente recherche
-Le d'une satisfaction qui fuit toujours plus
-lointaine, si même elle n'est pas inacces- #4
-de sible. Elle est le luxe des puissances
+d'une satisfaction qui fuit toujours plus
+lointaine, si même elle n'est pas inaccessible. Elle est le luxe des puissances
 55164 charnelles, leur propre cruauté et leur.
-É noir ennui. La luxure est la part de
+noir ennui. La luxure est la part de
 l'esprit dans la volupté, et la folie de l'imagination amoureuse.
 Combien d'amants se sont promis la
 
 [p. 37] luxure, qui ne peuvent même pas s'assurer:
 un peu de vrai plaisir. Les luxurieux sont
 rares, qui ne le sont pas seulement
-; d'intention. Et comme ils manquent au
+d'intention. Et comme ils manquent au
 propos pour lequel ils vivent, ils sont en
 faute, étant en défaut, et se sentent
 coupables. Leur péché n'est point tant de
 luxure, que de n'y pas suffire. Et ils sont
-be: damnés, non moins que l'avare mourant à
-É de faim et de froid, une nuit d'hiver, sur:
+damnés, non moins que l'avare mourant
+de faim et de froid, une nuit d'hiver, sur:
 son fumier d'or.
-Le commun peuple, qui s'indigne contre à
+Le commun peuple, qui s'indigne contre
 la luxure, serait frappé d'étonnement, s'ils
 entraient dans l'âme luxurieuse du poète.
 Ils la verraient dévorée de désir, et vouée
 aux délices, comme aux tortures de
 l'imagination. Ha, belles victimes sans
-repos, de Villon à Baudelaire et à VerEL laine. Je crois les grands artistes capables
+repos, de Villon à Baudelaire et à Verlaine. Je crois les grands artistes capables
 de tout, comme on dit; et surtout de se
-paincre; mais non pas tous, ni en tout
-3 temps. Et enfin, leur curiosité est
+vaincre; mais non pas tous, ni en tout
+temps. Et enfin, leur curiosité est
 
 [p. 38] tiable, même quand ils refusent de la
 satisfaire.
-4. Tous les vrais artistes, ou à peu près, je
+Tous les vrais artistes, ou à peu près,
 sont doués de luxure: ou atteints, si l'on
 ; veut. Je ne le dis pas pour les en vanter.
 Ni pour leur en faire reproche.;
@@ -540,10 +533,10 @@ C'est pourquoi on incrimine volontiers
 leurs mœurs. Elles sont toujours un peu
 suspectes. On y soupçonne telles violences
 ou tels détours de l'instinct, qui sont les
-fareurs de l'imagination. Et l'on cherche
+fureurs de l'imagination. Et l'on cherche
 ce qui pourrait bien être dit contre eux,
 quand il n'y a rien à en dire.
-Mais la luxure se parle cruellement à 5“
+Mais la luxure se parle cruellement à
 elle-même, sans remuer les lèvres. Et
 plus: il est silencieux, plus son péché est
 paroles intérieures. Car la luxure est
@@ -552,14 +545,13 @@ pas plus forte, dans Villon, que n'est
 partout présente la repentance.
 
 [p. 39] Sans remords, il n'est pas de vraie
-: luxure. Elle porte avec elle une supplica-
-; tion de Psyché, noyée dans les maléfices
+: luxure. Elle porte avec elle une supplication de Psyché, noyée dans les maléfices
 du désir.
 Le remords charnel est la forme
-54 suprême du regret: non pas le repentir
+suprême du regret: non pas le repentir
 tout à fait; mais le désespoir de manquer
 son rêve nourrit un regret terrible.
-; Il est si propre à la luxure, qu'elle ne
+Il est si propre à la luxure, qu'elle ne
 se conçoit pas sans lui. Et telle est sa
 tristesse. Car si la luxure pouvait être
 satisfaite, elle ne serait que l'habitude du
@@ -569,39 +561,38 @@ la luxure est le recours de l'imagination
 contre toute habitude. La luxure est
 d'abord l'appétit que l'habitude dégoûte.
 Tout poète, tout artiste, en son temps
-; de luxure, fait oraison:
+de luxure, fait oraison:
 « Seigneur, vous voyez la fureur de
 mon péché, et si j'en soufre.
 
 [p. 40] SES « J'y suis lié, comme la femme du
-A sultan nouée au chat et à la vipère, dans pes
+sultan nouée au chat et à la vipère, dans pes
 es le sac qu'on jette au Bosphore. Jen suis me
 tee torturé, jusqu'à ce que je meure, comme
-le scorpion, qui fait l'anneau avec la scor-:
-; pionne, pour qu'elle le dévore; comme les Ne
+le scorpion, qui fait l'anneau avec la scorpionne, pour qu'elle le dévore; comme les
 chiens cordés l'un à l'autre par le roide
 désir, et qui gémissent de ne pouvoir plus
 se séparer; où comme le prince des
-À abeilles, qui expire dans le corps de sa
+abeilles, qui expire dans le corps de sa
 reine enivrante et fécondée.;
-« Sinon vous, Seigneur, rien ne peut Fe.
+« Sinon vous, Seigneur, rien ne peut
 m'arracher à cette prise profonde. Rien Vel
 ne peut me sauver. Et nul ne peut rompre
 que vous, Seigneur, cette attache cruelle. »
 Quelle que soit sa repentance, Villon
-à bondit sur le premier espoir qu'il Le
-rencontre; et il se prend à rire. Il fait la :
+bondit sur le premier espoir qu'il
+rencontre; et il se prend à rire. Il fait la
 cabriole devant le gibet, et le pied de nez
 au bourreau. La raillerie est sa luxure
-spirituelle, non moins vive que l'autre. À
+spirituelle, non moins vive que l'autre.
 
-[p. 41] A deux doigts de la hart, il lègue aux Lite
-aveugles des Quinze Vingts ses grandes A
-4 lunettes, sans l'étui, pour qu'ils séparent,
+[p. 41] A deux doigts de la hart, il lègue aux
+aveugles des Quinze Vingts ses grandes
+lunettes, sans l'étui, pour qu'ils séparent,
 dans le cimetière, « les gens de bien des
 Il a horreur de la mort,
-35 mais il lui fait la nique. Il faut qu'il a
-5 se moque, il faut qu'il beffle sa terreur
+mais il lui fait la nique. Il faut qu'il
+se moque, il faut qu'il beffle sa terreur
 même, et même sa chère vie. Passant de a
 Re: la mort à la volupté, sans cesse, et sans NUE
 ES lassitude du désir à l'effroi, ayant celle-là,
@@ -609,142 +600,140 @@ il a toutes les luxures.
 C'est de quoi il est mort, sauvé d'être
 
 [p. 42] Plus noir que mère, plus maigre que
-es chimère. à ne.
+chimère.
 Les yeux vifs comme émerillon. Tout
-à brun, tout sec. Agile et prompt à la
-fuite, quand il faut; lent, quand il peat,
-; et plein de nonchaloir. Un petit homme au
-5. regard perçant, dans une orbite creuse.
+brun, tout sec. Agile et prompt à la
+fuite, quand il faut; lent, quand il peut,
+et plein de nonchaloir. Un petit homme au
+regard perçant, dans une orbite creuse.
 Le poil rare, et de bonne heure le front;
 chauve. Il portait volontiers la tonsure, ne
-a perdant rien à passer pour un clerc.
+perdant rien à passer pour un clerc.
 et là, dans ses prisons, on lui faisait la
-tête rase, chef, barbe et sourcil, comme +08
-“4. un navet quon râäpe.
+tête rase, chef, barbe et sourcil, comme
+un navet qu'on râpe.
 Un grand crâne tondu, un front haut
-à et nu; la figure longue et hâve; ni joues
+et nu; la figure longue et hâve; ni joues
 ni lèvres. Des durs sous une peau
 
 [p. 43] tendue, un vrai cuir de grande route,
 rôti par le soleil, tanné par le vent et les
 pluies. L'air équivoque de ceux qui
-Ê toujours se cachent, ayant souvent quelque
-à chose à cacher. Mais non pas les façons
+toujours se cachent, ayant souvent quelque
+chose à cacher. Mais non pas les façons
 louches, ni l'œil fuyant qu'on veut dire.
 Villon est bien plutôt insolent. Même
-4 cauteleux, ce sourire en coin n'est pas
+cauteleux, ce sourire en coin n'est pas
 timide: il enfonce l'ironie, et il provoque.
-; Maître François est poli, s'il lui plaît, il
-à est courtois. Il a haute mine, pour un
+Maître François est poli, s'il lui plaît, il
+est courtois. Il a haute mine, pour un
 voleur; et même pour un prince. Baissât-il
 la tête, il n'est pas si humble qu'il
-semble: l'orgueil de l'esprit brille là-
-: dessous, et peut-être le feu du poète.
+semble: l'orgueil de l'esprit brille là-dessous, et peut-être le feu du poète.
 Rieur de toute risée, et vite aux
 pleurs; très dur à tous les maux de
 misère, et tendre comme une femme à la
 peur, aux coups, aux cachots, aux
-supplices. Il a une forte santé de pêlerin,
-: que n'a pas usée la débauche ni la
+supplices. Il a une forte santé de pèlerin,
+que n'a pas usée la débauche ni la
 prison. Tout plaisir lui plaît et l'appelle.
 
-Le Il [p. 44] aime tout ce que la fortune donne, et
+[p. 44] aime tout ce que la fortune donne, et
 en qu'il n'a pas : il le prend.
 Maigre, maigre! Tous les petits Pari- À
 4: siens furent maigres en ce temps-là et
-. ne ceux qui ne devinrent pas chanoines, le ne:
+ceux qui ne devinrent pas chanoines, le
 restèrent. C'est le temps, où les loups à
 es entraient dans Paris et mangeaient des
-4: enfants entre Vincennes et la Bastille. ns.
+enfants entre Vincennes et la Bastille.
 Maigre, fort maigre. Il a eu faim, ne:
 2: bien des jours durant et des semaines, au
 pain sec et à l'eau crue; il a tâté des
 basses fosses; on lui a ferré les pieds
-è dans un cep. On lui a fait boire bien de
+dans un cep. On lui a fait boire bien de
 l'eau, à l'entonnoir de la question,
-54 pauvre Villon, lui, si bon buveur de vin
+pauvre Villon, lui, si bon buveur de vin
 
-[p. 45] De l'argent! de l'argent! il lui faut
+morillon: et il le préfère d'Anjou et de Bourgogne. [p. 45] De l'argent! de l'argent! il lui faut
 È On vole comme on joue. Et on joue
-; pour gagner de l'argent. Villon est
-È joueur à perdre son âme, jusqu'à jouer
-4 sa mie. Un jour, il a laissé ses braiïes en
-; gage. Il friponne pour faire la fête.:
+pour gagner de l'argent. Villon est
+joueur à perdre son âme, jusqu'à jouer
+sa mie. Un jour, il a laissé ses braiïes en
+gage. Il friponne pour faire la fête.:
 45 est le pauvre qui veut avoir sa part de
-liesse. On ne fut jamais si peu stoique;?
+liesse. On ne fut jamais si peu stoïque;?
 on ne s'en soucia jamais moins. Le viveur.,;
 ; ou l'homme à la mode, l'estil davantage
 sur le boulevard? de
 Vous ne me ferez pas croire que la
 Grosse Margot soit d'une espèce si rare
-2 dans les palais et les hôtels des riches.
-! Tout infâme qu'elle est, la Grosse Margot
-! a des vertus que vos maudites vertus de la
+dans les palais et les hôtels des riches.
+Tout infâme qu'elle est, la Grosse Margot
+a des vertus que vos maudites vertus de la
 Cinquième Avenue n'ont pas, et moins
 
 [p. 46] encore si elles étaient jetées à la rue,
 réduites à leur corps sans chemise. À vos
-peu que l'enseigne. La Grosse Margot
-paie de sa personne. ‘SOS
+femmes de maudisson, il ne manque un peu que l'enseigne. La Grosse Margot
+paie de sa personne.
 Il lui faut de l'argent, à ce Villon. A
-A: VOUS aussi. …
-Pour en avoir, vous ne volez, ni ne EVE
+A: VOUS aussi.
+Pour en avoir, vous ne volez, ni ne
 pillez? Tant mieux pour vous: c'est que
 vous en avez. Vous ne ruffiannez point?
-Voire. :
+Voire.
 Mais il tue? — La belle affaire: c'est
-ce que vous ne feriez pas. D'ailleurs, il à
+ce que vous ne feriez pas. D'ailleurs, il
 ne tue pas, ce qui s'appelle tuer: il se
 défend. Il se bat; il rend les coups. Il ne
 veut pas qu'on lui dérobe sous le bras
-- gauche sa mie, ni sa vie.
+gauche sa mie, ni sa vie.
 
 [p. 47] Une tristesse qui va bien loin, parce
 14 qu'elle paraît nécessaire: elle accompagne
-une oue supérieure des passions. Voilà à
+une vue supérieure des passions. Voilà à
 4 l'accent moderne, qu'on ne trouve nulle Se
 É part chez les Anciens, si ce n'est dans la
 Bible. Et pour l'avoir eu, avec une voix
-s. si puissante, Dante, le grand poète du
-À moyen âge, vit encore parmi nous, et -
-; peut-être pour tous les temps. À
+si puissante, Dante, le grand poète du
+moyen âge, vit encore parmi nous, et
+peut-être pour tous les temps.
 Cette fatale tristesse descend dans Lee
 l'homme à de telles profondeurs, qu'elle
 porte tous les palais enchantés de l'espémort partout présente est l'une de ses
 
-si [p. 48] racines: et l'autre, l'instinct de raillerie:
+[p. 48] racines: et l'autre, l'instinct de raillerie:
 Se le besoin de moquer la réalité et de
-a. bafouer le siècle, cet appétit d'ironie
-RAA occupe la colère d'un grand cœur. Ainsi “50
-50 le Florentin superbe, qui aurait nourri sa
+bafouer le siècle, cet appétit d'ironie
+occupe la colère d'un grand cœur. Ainsi
+le Florentin superbe, qui aurait nourri sa
 fureur, sa rancune et ses dédains, s'il ne:
 a leur avait livré en pâture les vainqueurs
 de ce monde? L'ironie les flagelle, les
-macère, les cuit et les recuit. Elle donne KES
-à le change à l'insatiable colère, comme si
+macère, les cuit et les recuit. Elle donne
+le change à l'insatiable colère, comme si
 le bafouement réussissait enfin à corriger.
-toutes les injustices de la terre, à punir « à
+toutes les injustices de la terre, à punir
 toutes les prostitutions de l'opinion, et à
 en tirer vengeance.
-Comme il a bien plus d'esprit que Ver- A
-laine, il est aussi bien plus riant. Verlaine
-de est trop tendre pour rire: tous ses senti- on
+Comme il a bien plus d'esprit que Verlaine, il est aussi bien plus riant. Verlaine
+est trop tendre pour rire: tous ses [p. 49] senti-
 
-[p. 49] ments trempent dans les larmes, ou dans
+ments trempent dans les larmes, ou dans
 
-4 le sang pervers des baisers. Villon est
+le sang pervers des baisers. Villon est
 
 d'humeur plus mâle.
 
 Quel garçon c'est là! Comme on voit
 
-4 qu'il est jeune! Une folle gaîté traverse
+qu'il est jeune! Une folle gaîté traverse
 
 son Testament, suspendue aux legs comme
 
-. une guirlande de lanternes, dans une
+une guirlande de lanternes, dans une
 
-: nuit de fête; et les arceaux gothiques du
+nuit de fête; et les arceaux gothiques du
 
 cimetière sont illuminés comme les autres.
 
@@ -752,10 +741,10 @@ D'ailleurs, la gaîté de Villon n'est pas si
 
 légère: elle est toujours bouffonne; et au
 
-; bout de la corde, il y a peut-être un pendu.
+bout de la corde, il y a peut-être un pendu.
 C'est le don de l'esprit, qu'il ne cesse pas
 
-4 de saisir les ridicules de l'action, les facéties du hasard, et l'inépuisable dérision
+de saisir les ridicules de l'action, les facéties du hasard, et l'inépuisable dérision
 de la vie. Le jeune homme est plus sensible au drame de l'existence qu'à la
 comédie; mais il s'en amuse presque également. Quand la passion ne prête pas son
 sérieux à la vie, et n'en fait pas une
@@ -774,23 +763,22 @@ le plus involontaire. On ne sait pas ce
 qu'eût été Villon dans son âge plus mûr.
 : Je ne vois rien, dans Villon, de cette
 étrange perversité qu'on lui attribue, plus
-qu'on ne la lui reproche. S'il était pervers, ne serait pas si fort.
-Au contraire, il est criminel avec inno- *.
-cence. Comme Verlaine, et encore plus. À
+qu'on ne la lui reproche. S'il était pervers, il ne serait pas si fort.
+Au contraire, il est criminel avec innocence. Comme Verlaine, et encore plus.
 Une perversité sans dessein n'est pas fort
 
 [p. 51] coupable. Les actions ne sont pas si perverses que la conscience. Enfin la perversité n'est point tant à méfaire, qu'au
-4 plaisir qu'on y prend.
+plaisir qu'on y prend.
 On a fait de Villon un monstre de
-4 duplicité, de fourbe pateline, de souplesse
-et de mensonge. Je ne connaïs rien de si
-Jaux que cette vue. Dans ses vers, Villon
+duplicité, de fourbe pateline, de souplesse
+et de mensonge. Je ne connais rien de si
+faux que cette vue. Dans ses vers, Villon
 est le plus sincère des hommes. Il ne se
 vante même pas de ses péchés ni de ses vices.
 Beaucoup veulent être vrais, qui ne le
 sont pas de nature; et c'est en vain, dès
 lors, qu'ils s'efforcent de l'être: ils dissimulent, à leur insu; le choix est fait en
-eux, non par eux, de ce qu'ils doivent
+eux, et non par eux, de ce qu'ils doivent
 dire. Ou bien, ils se trompent sur euxmêmes; ils se voient comme ils voudraient
 qu'on les vit. Ils sont incapables de se
 connaître. Villon est vrai, de nature. Il
@@ -818,7 +806,7 @@ mélancolie.
 
 Il n'est pas du tout populaire. Sa verve
 
-Jfait croire à la verdeur du peuple; mais
+fait croire à la verdeur du peuple; mais
 
 sa force jeune est à lui. Il a le ton
 
@@ -833,7 +821,7 @@ l'élite, gens d'esprit et de bonne culture.
 Il est par fois subtil comme Verlaine; mais
 comme il sied à la différence des temps,
 peintre autant que Verlaine est musicien.
-Il a le don de la couleur et du trait fort .
+Il a le don de la couleur et du trait fort
 
 dans la lumière. Il n'est pas seulement
 réaliste à la flamande ou à l'espagnole;
@@ -844,27 +832,27 @@ ou, il ajoute son âme même à la peinture.
 
 Pourquoi ne veut-on pas quil soit
 martyr d'amour? Parce qu'il aime des
-femmes indignes? La belle raison. Et si À
-; elle est bonne, un tel amour plus qu'un
-autre est martyre. Il le dit au pied du à
+femmes indignes? La belle raison. Et si
+elle est bonne, un tel amour plus qu'un
+autre est martyre. Il le dit au pied du
 gibet. Faudrait-il pas qu'il fût vierge
 aussi ?
 Il aime la femme, on le sent trop,
 jusqu'à les aimer et les haïr toutes. Il ne
-peut pas se passer d'elles; il les désire a
+peut pas se passer d'elles; il les désire
 autant qu'il les méprise. Ses baisers sont.
 lacés d'invectives; et les injures cousent,:
 d'un fil sanglant, ses lèvres aux lèvres
 qu'il caresse.
-Il aime; il est trompé. Mauvais ruffian à
+Il aime; il est trompé. Mauvais ruffian
 de gueuses, mal propre à son métier,
-) voleur, volé, on ne l'aime que pour son BEL:
+) voleur, volé, on ne l'aime que pour son
 
 [p. 55] argent, quand il en a. Il bat les femmes,
 et il est battu comme linge qu'on essange.
-, Celle qu'il chérit par tendresse, lui est
+Celle qu'il chérit par tendresse, lui est
 dure et félonne. Ardent au plaisir,
-désespère de l'amour; et faute d'une
+il désespère de l'amour; et faute d'une
 amoureuse, il est toujours en quête de
 maîtresse, pour maudire son supplice ou
 pour avilir sans merci. L'indignité
@@ -880,27 +868,27 @@ Son monde est celui du Palais, pêlemêle les condamnés avec les juges, les
 grands prévôts et les crocheteurs, les
 
 [p. 56] pendeurs et les pendus. a pas
-grande différence, après tout. Qui
+si grande différence, après tout. Qui
 regarde au fond de l'homme, il y voit
 le limon de la mère commune. Surtout
-es en des siècles bien barattés par la
+en des siècles bien barattés par la
 discorde, comme ceux-là, où quelque
 Le violence vient toujours à point pour tout
-confondre, la crème avec le petit lait; et je
-tout par terre, devant que le beurre
+confondre, la crème avec le petit lait; et
+tout va par terre, devant que le beurre
 soit fait, le seau renversé dans la cour
 de la ferme, l'eau du puits par là-dessus,
 les brins de paille et le purin. se
-. Est-ce que je calomnie ces docteurs et sis
+. Est-ce que je calomnie ces docteurs et
 ces mortes hermines? De quoi se plain- à
 ; draient-ils, tous? Bien leur prend d'avoir
 connu Villon, et de l'avoir mis à mal.
 S'ils ont encore un nom, c'est grâce à
-: lui. Sans ce vaurien qu'ils ont tourmenté,
+lui. Sans ce vaurien qu'ils ont tourmenté,
 nous ne pourrions même pas nous moquer;
-de leurs trognes. Tant pis pour eux, s'ils 2 À
-, l'ont traqué, s'ils l'ont mis à la torture,
-: trop durs et sans pitié. Villon le leur à à
+de leurs trognes. Tant pis pour eux, s'ils
+l'ont traqué, s'ils l'ont mis à la torture,
+trop durs et sans pitié. Villon le leur
 
 [p. 57] avait prédit: « Tel lui soit Dieu, qu'il
 La même fatalité pousse les des
@@ -923,28 +911,26 @@ boutiques. Les enseignes lui sont des
 M. les interpelle; elles lui parlent:
 ne bouffonne avec elles, qui bouffonnent
 avec lui. Paris a déjà quinze siècles.
-Pour Villon, Paris est déjà une Rome. Le
+Pour Villon, Paris est déjà une Rome.
 La ville des papes n'est guère plus
-5 ancienne que la ville des rois.
-La mère de Villon élait sans doute
-2 angevine. Lui, Villon, est Parisien de:
-à Paris, s'il en fut jamais un. Et là encore, Es
+ancienne que la ville des rois.
+La mère de Villon était sans doute
+angevine. Lui, Villon, est Parisien de:
+à Paris, s'il en fut jamais un. Et là encore,
 le premier.
 
 Merle plus que rossignol: merle de la
-: montagne Sainte-Geneviève où, depuis
+montagne Sainte-Geneviève où, depuis
 cinq ou six cents ans, toute la volière de
-l'Occident s'exerce au chant de l'intelli-
-
-; gence. Ici, compère Guilleri brave les à
+l'Occident s'exerce au chant de l'intelligence. Ici, compère Guilleri brave les
 
 dangers en toutes saisons. On n'arrive pas
-: à lui casser les deux ailes. Sans perdre
+à lui casser les deux ailes. Sans perdre
 
 [p. 59] la voix, il hante les bois d'une vie bien
 plus dure que celle des forêts, plus
 hérissée de caprices et de violences.
-perche sur les potences, et il siffle dans
+Il perche sur les potences, et il siffle dans
 les charniers.
 L'esprit dut être sa grâce la plus forte,
 à ce folâtre de Villon. Autant que sa
@@ -954,29 +940,29 @@ s'amuse de lui voir toute sorte d'amis, et
 Jusqu'à la femme du grand prévôt. Il
 était homme à beaucoup plaire, sans
 plaire tout à fait; et à beaucoup déplaire,
-sans se faire hair. On l'aimait avec dépit;
-l'on Jfinissait par rompre, non sans
+sans se faire haïr. On l'aimait avec dépit;
+et l'on finissait par rompre, non sans
 regret.
 XII
 Il donnait à rougir de lui. Ses plaisanteries sont trop bonnes: ce ruffian, ce:
 
-[p. 60] voleur, ce condamné à mort, ce trois fois ce
+[p. 60] voleur, ce condamné à mort, ce trois fois
 pendu et dépendu, qui nomme ses léga- #4
 se laires les plus austères personnages et
 les plus gens de loi! Il charge les
-: conseillers au Parlement de veiller aux a
+conseillers au Parlement de veiller aux
 legs qu'il prétend faire à des condamnés
 comme lui; et des théologiens reçoivent la
 sainte mission d'envoyer en jouissance de
 ses dons burlesques une bande de sacrilèges, de putes et de vauriens.
 XIII
 Comme Verlaine s'en va faire retraite
-à l'hôpital, ou comme il était recueilli par à
+à l'hôpital, ou comme il était recueilli par
 
-quelque ami, entre deux maladies et deux à
+quelque ami, entre deux maladies et deux
 aventures sombres, Villon, d'une potence à
-l'autre et de l'une à l'autre prison, allait À
-faire séjour à la Porte-Rouge, au cloître Re.
+l'autre et de l'une à l'autre prison, allait
+faire séjour à la Porte-Rouge, au cloître
 
 [p. 61] Saint-Benoît, chez maître Guillaume, son
 « plus que père ». Ou bien, il se réfugiait
@@ -995,7 +981,7 @@ que coupable; elle le baisait, en pleurant,
 tantôt les cheveux, tantôt la joue, tantôt
 le front, lui reprochant tant de peine,
 qu'il lui causait toujours: car enfin, il
-Jfaut bien aussi que la mère fasse ses
+faut bien aussi que la mère fasse ses
 reproches. Et lui, voleur, escroc, meurtrier
 d'occasion, marlou, toujours enfant près
 de sa pauvre vieille, et pas plus mauvais
@@ -1004,21 +990,20 @@ douloureusement; il caresse les mains
 
 [p. 62] ridées au lavoir et au fourneau, toutes Le
 noires; toujours finissant par faire rire
-A la pauvre femme, il égaye les yeux rouges -
+la pauvre femme, il égaye les yeux rouges -
 Le de pleurs pourtant; il défronce, pour un
-À instant, le vieux visage plissé par les
-si longues et si creuses de l'an-
-goisse. Et peut-être ne s'en va-t-il pas,
+instant, le vieux visage plissé par les
+si longues et si creuses de l'angoisse. Et peut-être ne s'en va-t-il pas,
 qu'il n'ait dit avec elle Notre Père, ou
 quelque prière à Notre Dame.
 
 Elle le savait bien, elle, que son garçon:
-n'était pas si mauvais. Et Si oif, si
+n'était pas si mauvais. Et si vif, si
 plaisant! Qu'il a d'esprit! Conseiller du
-roi, chancelier même, il aurait l'être,
+roi, chancelier même, il aurait pu l'être,
 
 c'était l'avis de messire Guillaume, un
-tant homme de bien, vénérable, savant, et ne;
+tant homme de bien, vénérable, savant, et
 tout. Pauvre François, si gai, si triste,:
 tout à caprice, hélas, un fol enfant! Et les
 femmes l'ont perdu, Sainte Vierge, et les
@@ -1043,19 +1028,19 @@ plaisir du plaisir, la plus aiguë de la
 volupté est spirituelle: c'est la profonde
 
 [p. 64] raillerie; et qui sait, là où elle pique le
-o cœur si subtilement, qu'elle le fait
-de rencontre, et pas un, sans doute, solide et
+cœur si subtilement, qu'elle le fait
+pleurer. XV Ses amis, allant et menant, il en a de rencontre, et pas un, sans doute, solide et
 de bien fonds. Il aurait fallu être comme
-è lui, de tous rangs et de toutes mœurs à TA
+lui, de tous rangs et de toutes mœurs à
 la fois. IL s'amuse où il peut, et se donne
-ses aises où on l'invite. Il ne boude pas à a
-la vie, la sachant si précaire et si courte, ….
+ses aises où on l'invite. Il ne boude pas à
+la vie, la sachant si précaire et si courte,
 toute plongée dans la mort comme une
-re, touffe de joncs au milieu d'un océan.
-È Par là, d'abord, il est propre à toute
+touffe de joncs au milieu d'un océan.
+Par là, d'abord, il est propre à toute
 société: son caractère le destine à la
-A compagnie d'un prince, et l'acoquine aussi
-bien à des gueux. On lui sent une étonfe nante souplesse d'esprit. Il est courtois et
+compagnie d'un prince, et l'acoquine aussi
+bien à des gueux. On lui sent une étonnante souplesse d'esprit. Il est courtois et
 
 [p. 65] ordurier, exquis et graveleux. Il sait
 ; plaire: c'est son talent et sa perte.
@@ -1063,12 +1048,12 @@ Mais enfin la crapule est mieux son
 fait que la cour des ducs: parce qu'il est
 pauvre; parce qu'il est libre, comme on
 ne le fut jamais, à la Montaigne.
-passion de la liberté est une espèce de
+La passion de la liberté est une espèce de
 folie dans la mauvaise fortune; et elle y
-2 tourne souvent à crime. Les amis de
+tourne souvent à crime. Les amis de
 Villon sont pendus. Et plus d'un: Colin
 des Cayeux, Regnier de Montigny, Gui
-Tabarie, ils ont bel et bien tiré la langue -
+Tabarie, ils ont bel et bien tiré la langue
 à Montfaucon, les camarades..
 Dans cette sorte de tempérament, un;
 élément se cache qui reste innommeé. Gêné
@@ -1078,7 +1063,7 @@ dans un homme comme Villon, nature
 indomptable et fuyante, si vive et si diverse.
 Elles sont bien faites pour un siècle où
 tout est en question, où la règle cède
-: partout au soufle du hasard, et sous le
+partout au souffle du hasard, et sous le
 
 [p. 66] pouce de la violence. Les nécessités de la
 
@@ -1100,7 +1085,7 @@ vie dans l'ennui d'une charge séculière,
 pour finir en bon vieux prêtre, comme son
 père Guillaume, ou devenir un puant
 cafard, avare et froid, comme Thibault
-de Vitry et maître Cotin, l'eût fait sortir à
+de Vitry et maître Cotin, l'eût fait sortir
 au galop d'une société, où tout est prévu,
 moins le génie, et d'ailleurs où le génie
 
@@ -1110,13 +1095,13 @@ en effet fondés que sur lui.
 Ainsi, la crapule peut être la seule
 société, où l'homme non social fasse valoir
 ses droits, et vive un peu à l'aise. Même
-son heure. L'homme à double et triple
+s'il y a la nausée, du moins il vomit à son heure. L'homme à double et triple
 nature, à cent visages, qui ne fait jamais
 que ce qui lui plaît, c'est le poète même.
 Souvent leurs destins sont contraires, et
 les artistes laissent les figures les plus
 différentes dans la mémoire des siècles.
-Mais à ce trait profond, se ressemblent; et à tous les degrés, du pauvre
+Mais à ce trait profond, ils se ressemblent; et à tous les degrés, du pauvre
 écolier au prince des esprits, le même
 homme se fait connaître, qui ne se laisse
 point ployer à la commune contrainte.
@@ -1131,7 +1116,7 @@ puéril, Il n'est ni l'un ni l'autre, étant
 temps. Qu'on le prenne en vrai poète: il
 est tout ce que la nature veut qu'il soit.
 Les contraires sont en lui. À l'occasion
-de ce qu'il est, on sent tout ce qu'il peut va
+de ce qu'il est, on sent tout ce qu'il peut
 être. Enfant pervers, il ne l'est pas plus
 ni moins que Verlaine. Je ne puis oublier
 que nous n'avons rien de lui, passé l'âge
@@ -1145,31 +1130,28 @@ rochers de rhétorique, les poètes illustres,
 dont on fait le tour, une toise à la main.
 Musiciens et poètes de nature, ils sont
 comme les femmes, mais pour une moitié
-seulement. Il faut qu'ils obéissent à la Ne
+seulement. Il faut qu'ils obéissent à la
 lune, que leurs sentiments aient une issue,
 enfin qu'ils éclatent. Leurs émotions ne
 
-1 [p. 69] sont jamais si violentes, que pour avoir
+[p. 69] sont jamais si violentes, que pour avoir
 été contenues. Elles se gonflent en un flot
-; qui les emporte, et où ils s'abandonnent,
-; quoi qu'ils fassent. C'est une de leurs
+qui les emporte, et où ils s'abandonnent,
+quoi qu'ils fassent. C'est une de leurs
 perversités de livrer, tout en sachant
 parfois qu'ils pourraient s'en défendre, et
 souvent qu'ils le devraient. C'en est une
 autre, puissance d'homme, celle-là, qu'ils
-1 préparent le lit à la marée, et qu'ils
-ouvrent au flot une issue calculée et prescrile.
+préparent le lit à la marée, et qu'ils
+ouvrent au flot une issue calculée et prescrite.
 Ni femme, ni enfant, malgré tout, en
-ce qu'ils voient faire. Il n'est pas d'ar- La
-tiste qui ne soit, pour la moitié, son
+ce qu'ils voient faire. Il n'est pas d'artiste qui ne soit, pour la moitié, son
 propre témoin. Là, ils s'entendent rire; et
 là, ils s'écoutent pleurer. Ils goûtent leurs
 propres larmes; si, plus douces; ou si,
 plus amères. Ce n'est pas qu'ils en jouissent toujours: loin de; là mais ils éprouvent le sel, ils pèsent le miel de ces pleurs;
 ils veulent savoir la teneur de fiel ou de
-nectar qui y entre. à
-
-portraits
+nectar qui y entre.
 
 [p. 70] Enfin, il faut qu'ils donnent carrière à
 leur nature, et qu'elle se débonde. Dans
@@ -1195,9 +1177,9 @@ XVII
 
 [p. 71] Villon sait bien sa mauvaise vie. Mais
 il est bon de savoir comme lui qu'il n'en
-3 pouvait pas avoir une autre.
+pouvait pas avoir une autre.
 Au plus bas de l'échelle, les misérables
-é sont les serfs de la misère. Ils sont
+sont les serfs de la misère. Ils sont
 enchaînés dans la galère du pain quotidien. Et ils n'en peuvent pas sortir.
 Au plus haut, dans l'ordre des esprits,
 la pauvreté continue, ou la maladie, ou
@@ -1212,23 +1194,20 @@ détestables dans le dénûüment et à l'hôpital.
 
 [p. 72] Qu'on ne rie pas de Villon accusant la
 54; me fait frémir. Lui, toujours si vrai, il
-. lâche l'aveu que de plus grands n'osent
-pas faire. La misère ne tue peut-être pas T'ES
-le génie; mais elle le déforme, et l'en
-trave; elle en fait ces chênes et ces crypto-
-Se) mères que les Japonais élèvent dans un
-Pour gagner sa vie, on perd ses raisons
-: de vivre. La grande vocation d'une âme +4
+lâche l'aveu que de plus grands n'osent
+pas faire. La misère ne tue peut-être pas
+le génie; mais elle le déforme, et l'entrave; elle en fait ces chênes et ces cryptomères que les Japonais élèvent dans un
+dé à coudre. Pour gagner sa vie, on perd ses raisons
+de vivre. La grande vocation d'une âme
 libre est une raison de vivre si puissante, _.
 ; qu'elle ne peut jamais s''accorder avec le
 besoin de gagner sa vie. Encore moins
-Mr: de's'y soumettre. Les habiles, eux, naïs-
-É 1 sent pour bien gagner leur vie; et le
+Mr: de's'y soumettre. Les habiles, eux, naissent pour bien gagner leur vie; et le
 succès les vante.
-un Il y a donc un parti héroïque, dans le à
+Il y a donc un parti héroïque, dans le à
 PAR Verlaine: ils se sont sacrifiés à leur
-À propre génie. Il en est, peut-être, qui se me.
-He. désespèrent de ne le pouvoir pas: c'est On
+propre génie. Il en est, peut-être, qui se me.
+He. désespèrent de ne le pouvoir pas: c'est
 
 [p. 73] leur faiblesse, qu'ils ont trop d'honneur.
 Avec une âme à la Gœthe, qui serait
@@ -1248,9 +1227,9 @@ souvent.
 Les hommes à conscience ou à imagi-;
 
 [p. 74] nation criminelle savent ce que les esprits
-paisibles ne soupçonnent pas. Les poètes -
+paisibles ne soupçonnent pas. Les poètes
 
-sont du petit nombre, qui visite les abîimes,
+sont du petit nombre, qui visite les abîmes,
 ou qui rêve d'y descendre.
 Tout bien et plein de mal, tout mal et
 plein de bien, amer et doux, repris
@@ -1273,9 +1252,8 @@ selon son propre sentiment.
 
 Cependant la vanité universelle et l'universel hasard le font amèrement sourire.
 
-[p. 75] Sa dérision s'y retrempe. Il se voit lui-
-; même dans le néant, à force de voir le
-- néant du monde. Nihiliste achevé, sa
+[p. 75] Sa dérision s'y retrempe. Il se voit lui-même dans le néant, à force de voir le
+néant du monde. Nihiliste achevé, sa
 malice parisienne le porte à s'en g'ausser,
 même dans le désespoir. Il a tant d'esprit,
 que l'horreur de la vie le cède aux ridicules; la raillerie l'attache au plaisir, loin
@@ -1290,27 +1268,27 @@ crime. Elle tue même l'amour.
 La jeunesse perdue, l'occasion unique
 du bonheur, un souffle, un vol, un peu de
 sable qui s'éparpille. Et pourquoi? On ne
-3 sait même pas comment. Et toujours la
+sait même pas comment. Et toujours la
 
 [p. 76] mort, partout et pour tous. Où sont les
 belles amoureuses? Où sont les amants?:
 Où les grands de la terre? Où les petits?
 Où vais-je moi-même, dit et redit Villon?
-La mort fait la même réponse à toute a.
+La mort fait la même réponse à toute
 question. Et l'horreur de toute question,
 c'est que, moins celle-là, il n'y a pas de:
 réponse. Moi seul pour moi, pense Villon;
-; et ce n'est rien. Il considère la nullité À
+; et ce n'est rien. Il considère la nullité
 universelle avec une sérénité mêlée de
-terreur, et fort étrange. Il plonge, à
-comme pour éprouver toute sa faiblesse, à
+terreur, et fort étrange. Il plonge,
+comme pour éprouver toute sa faiblesse,
 la folie et la méchanceté des hommes.
 Mais les connaître ainsi, c'est pardonner.
 De là, cette tristesse et cette moquerie
-aiguës, cette indulgence sans limites.
+aiguës, et cette indulgence sans limites.
 Il n'y a rien de plus terrible, parfois,
 que l'indulgence de l'esprit qui nie, si ce À
-n'est l'indulgence d'une âme tout intelligente. Villon conclut à la mort comme à à
+n'est l'indulgence d'une âme tout intelligente. Villon conclut à la mort comme à
 la réalité unique, et à la volupté, ici-bas,
 comme paradis.
 
@@ -1318,7 +1296,7 @@ Il [p. 77] croit donc à son malheur, plus qu'à
 
 son indignité. Il ne se sent pas si coupable, sinon contre soi-même. Et puis
 
-; enfin, il va mourir; et qui lui vient à
+enfin, il va mourir; et qui lui vient à
 l'aide? Or, criminel si l'on veut, condamné, misérable, il n'oublie pas Jésus,
 
 qui est pourtant contre les puissants,
@@ -1339,14 +1317,14 @@ Il signe affreusement de son nom l'envoi
 [p. 78] de sa ballade à Margot. Le rire de l'écolier
 cynique ne donne pas le change sur le
 fond ténébreux de sa pensée: elle tient le:
-milieu entre Dieu secret et l'atroce nullité #5
+milieu entre Dieu secret et l'atroce nullité
 du monde. Toute l'ignominie du néant est
 à l'enseigne de la fille, dans ce lit où tous
 les hommes passent, comme la Seine entre
 ses deux rives, se flattant d'y contenter
 leur amour de la vie.
 L'ung vault l'autre.
-- Ordure amons, ordure nous assuit;
+Ordure amons, ordure nous assuit;
 Nous. deffuyons onneur, il nous deffuit,
 En ce bordeau où tenons nostre estat.
 Et pour moi, je sais bien qui Villon met
@@ -1358,19 +1336,19 @@ pas la seule espérance?
 
 , [p. 79] Oui, dans ce néant sans bornes et sans
 exception, Dieu seul nous reste, et Notre
-; Dame à mi-chemin. Tout comme sa mère,
+Dame à mi-chemin. Tout comme sa mère,
 4. pauvre femme, Villon ne se connaît
-4 pas d'autre refuge, pas d'autre asyle, ni
-1 d'autre forteresse, que la Vierge, « Nostre
+pas d'autre refuge, pas d'autre asyle, ni
+d'autre forteresse, que la Vierge, « Nostre
 Maistresse ». Se moquant des prêtres, il
 ne tourne pas l'Église en ridicule: il se
 Sarde d'elle, craintif et narquois, prudent
-: et docile, ambigu et retrait. est
+et docile, ambigu et retrait. Il est
 
 Mais il l'est de la bonne manière: cette
 magnifique intelligence abdique. Sans
 perdre une once de son poids, elle se
-retire deoant le cœur enfant. Voilà par où
+retire devant le cœur enfant. Voilà par où
 Villon est si moderne. Il mord comme
 l'eau forte dans les pensées du néant. Le
 poëte est alors, à mon gré, l'homme par
@@ -1378,24 +1356,24 @@ excellence: celui qui pénètre, entre tous,
 la condition de tous; qui en pâtit pour
 tous, puisqu'entre nous il en a passionnément conscience. Et sa charité fleurit de
 
-se [p. 80] ses transes égoïstes. Le « povre petit.
+[p. 80] ses transes égoïstes. Le « povre petit.
 escollier » a pitié de tous les pauvres,
-Le comme lui. Il oublie l'indulgence terrible,
-: que la vue du néant lui inspire; où …
+comme lui. Il oublie l'indulgence terrible,
+que la vue du néant lui inspire; où …
 plutôt, il en réserve la tendresse à tous
-Es ces petits que la misère foule et que le
-mal atterre. Il a compassion des malades te
-et des captifs, des suppliciés et des filles. A
+ces petits que la misère foule et que le
+mal atterre. Il a compassion des malades
+et des captifs, des suppliciés et des filles.
 Il ne rit pas cruellement de la potence ni
-à de l'hôpital. Il réclame, au nom de Dieu,
+de l'hôpital. Il réclame, au nom de Dieu,
 -qu'on pense un peu à lui. Il a pitié de
 soi, sans vanité et sans complaisance:
 ce regard pour soi-même est ce qu'on peut
 concevoir de plus juste et de plus vrai:
 soi, le pauvre que l'on connaît le mieux.
-; Et, au bout du compte, dans cette mort
+Et, au bout du compte, dans cette mort
 où il est déjà jusqu'au cou, criant à toutes
-de gens merci, il implore une douce pensée,
+gens merci, il implore une douce pensée,
 _et c'est le repos perpétuel qu'il demande.
 Mais certes tous les amants de la vie,
 tous ceux qui savent ce qu'il en coûte de
@@ -1403,10 +1381,10 @@ vivre sans compter, qui ont versé des
 
 [p. 81] trésors dans une heure, et de tout leur
 bonheur nourri les avides instants d'une
-JÉcES chère folie, ceux-là diront toujours plus
+chère folie, ceux-là diront toujours plus
 d'un verset et plus d'un psaume pour l'âme
 du pauvre petit écolier, qui fut nommé
-- François Villon. de
+François Villon. de
 
 [p. 83] A Charnier des Innocents,
 Dans l'éternel tourbillon
@@ -1423,19 +1401,20 @@ Vertus, ni les cent vipères
 Ne te feront plus misère:
 C'est toi le plus innocent,
 
-Sur [p. 84] Tous ceux qui furent paissant
+[p. 84] Tous ceux qui furent paissant
 “4 Dans les pleurs et la misère, Me
 Te chantent avec ta mère: CES
-Dors bien, mon pauvre Villon, ES
+Dors bien, mon pauvre Villon,
 C'est toi le plus innocent.
-ï Plus gras et plus pourrissant
+Plus gras et plus pourrissant
 Dans leurs hautains pavillons,
-Les rois sont au cimetière; LUS
+Les rois sont au cimetière;
 Leur chair pue et leur chef sent.:
-: Bonne nuit et bonne terre, des
+: Bonne nuit et bonne terre,
 Dors bien, mon pauvre Villon:
 C'est toi le plus innocent.
-FAR Princes de l'or et du sang,
+Princes de l'or et du sang,
+Ici, au commun sillon.
 Vos Louvres n'ont plus de pierres; Le
 Le moindre est le plus puissant: «
 Plus que vous, il dure en terre!
@@ -1443,7 +1422,7 @@ Dors bien, ô pauvre Villon:
 C'est toi le plus innocent. LITE
 
 .
-[p. 89] est à Paris un artiste, qui grandit peu à
+[p. 89] IL est à Paris un artiste, qui grandit peu à
 peu en force et en clarté, plein de patience
 et de réflexion, scrupuleux au travail, et s'il
 ne l'est déjà, qui sera de l'ordre le plus élevé.
@@ -1475,7 +1454,7 @@ Il l'est à la française. Il porte la précision de
 l'analyse dans tous les sentiments, et même
 dans le macabre. Son sourire est la plus rare
 des élégances; et l'élégance ne lui manque:
-jamais: elle est sa marque. Je la compare à de
+jamais: elle est sa marque. Je la compare à
 ces mots de délicieux dédain, que les marquises avaient pour la guillotine, comme on
 allait leur couper le cou.
 Partout ce trait d'un œil aigu, ce regard qui
@@ -1516,7 +1495,7 @@ le fauve ébouriffé des chefs d'orchestre allemands; car il n'en est pas un qui
 la tête échevelée de Beethoven et ses yeux en;
 fatales cavernes. Maïs je ris de l'antre; et si
 je dis: « Bien rugi! » c'est à Bottom.:
-; Avec Naudin comme avec Watteau, la à À
+; Avec Naudin comme avec Watteau, la
 grâce de Paris est bien athénienne.
 Dans la rue et dans les salons, à la guerre
 et dans les mansardes, jusque sur les lits
@@ -1536,16 +1515,14 @@ comme si la maréchale, et l'ambre de Watteau
 tempéraient l'odeur puissante de la tubéreuse.
 Là, d'ailleurs, est la faiblesse de Naudin:
 il n'est guère peintre, jusqu'ici. Chez lui, il y
-a beaucoup plus d'intelligence que d''instinct. 7%
-.
-
+a beaucoup plus d'intelligence que d''instinct.
 [p. 93] Son goût n'est pas simple; mais il est
 
-5 exquis. Jamais son tact ne le trompe. Il touche
+exquis. Jamais son tact ne le trompe. Il touche
 
 de l'ongle ce qu'il faut à peine effleurer: et il
 
-À a une hache pour ce qu'il faut frapper avec la
+a une hache pour ce qu'il faut frapper avec la
 hache. Cependant, sa hache est aussi d'une
 forme élégante. Elle est d'acier fin autant que
 tranchant. Elle est montée avec grâce. Naudin
@@ -1573,7 +1550,7 @@ Janson. Mais la boucle de l'E final dérange l'harmonie des:
 lignes, sans que cette fioriture ajoute rien à la beauté du
 texte.
 
-[p. 94] Il a compris l'immense portée de Villon. Ila
+[p. 94] Il a compris l'immense portée de Villon. Il a
 pénétré bien avant dans l'homme et le poème.
 Il les a tant aimés, qu'il a pu les revivre.
 Il n'a pas été seulement celui qui commente; à
@@ -1582,7 +1559,7 @@ vu de ses yeux, et qui se souvient. Il a couché
 près de Villon, en prison et dans les meules.
 Il l'a suivi dans les galetas. IL a connu le
 visage de l'homme seul, quand il rêve ou
-réfléchit, et quand dort. Quelles belles
+réfléchit, et quand il dort. Quelles belles
 images Bernard Naudin pourrait nous donner,
 à présent, de Verlaine.
 Il a vraiment créé un type de Villon, qu'on
@@ -1637,12 +1614,11 @@ vu que de dos; ainsi est sauvée la face. On la
 devine. Enfin, le dernier est à peine indiqué
 dans ses grandes lignes roides et funèbres.
 Combien la hideur de la mort et l'atrocité du
-supplice ne gagnent-elles pas à cette exception? Elles sont dix fois accrues d'être réunies à « sur une seule tête: et l'unique misérable qui
+supplice ne gagnent-elles pas à cette exception? Elles sont dix fois accrues d'être réunies sur une seule tête: et l'unique misérable qui
 l'exhale, fait sentir la puanteur du cadavre
 beaucoup plus que pour trois.
 Et par là, ce Calvaire infâme évoque mieux
-le souvenir de l'autre. Les larrons de Mont- À
-faucon font paraître plus poignante la misère
+le souvenir de l'autre. Les larrons de Montfaucon font paraître plus poignante la misère
 
 [p. 97] de l'homme entre deux. Et ils l'exaltent. La
 Potence est plus haute: et n'a-t-elle pas des
@@ -1657,7 +1633,7 @@ l'hostie qui a besoin du salut, même si elle le
 porte, et qui appelle la rédemption pour tout:
 ce qui trempe, comme elle, dans le plein vase
 de la nuit.
-Dans son portrait par lui-même, Naudin a
+II Dans son portrait par lui-même, Naudin a
 le visage creux et usé avant le temps, des
 yeux mordants et caressants, le cheveu rare.
 une grande bouche spirituelle, le front réveur:
@@ -1669,13 +1645,13 @@ portraits :
 
 [p. 98] bien que Villon se soit décrit petit homme et
 menu, Naudin l'a voulu faire de haute taille.
-On en devine les raisons, et il en tire un si ;
+On en devine les raisons, et il en tire un si
 juste parti qu'on les approuve. Plus grand,
 Villon en est plus dangereux et plus hardi.
-Plus maigre aussi, il paraît plus eynique. Ses
+Plus maigre aussi, il paraît plus cynique. Ses
 longues jambes fauchent mieux l'espace. Il
 doit avoir le coup de pied plus vif et plus
-; étendu dans les rondes bedaines et les usages
+étendu dans les rondes bedaines et les usages
 bien assis. Il lui va, cet air de puissante sauterelle, qui bondit par-dessus les lois et les
 idées reçues, jusqu'à ce qu'on la cloue à la
 muraille, et qu'on l'empale à quelque bon
@@ -1684,15 +1660,15 @@ La raillerie de Villon, telle que Bernard
 Naudin l'a conçue, est trempée de tristesse.
 Elle est parfois terrible, comme un regard
 rieur dans une atroce souffrance. Cette gaîté
-hante trop les charniers, les cours de justice, à
+hante trop les charniers, les cours de justice,
 les cachots, les magistratures fourrées [p. 99] d'hermine et d'hypocrisie, pour n'être pas amère,
 Toutes lès chambres de la question lui sont
 familières, qui sont les logis changeants de la
 vie pour les pauvres, les criminels, les
 malades et tous ceux qui souffrent. Or, si un
 homme a conscience, il est toujours un malade,
-et toujours à la question. Il souflre; et que
-‘ee sert de dire qu'il souffre par sa faute?
+et toujours à la question. Il souffre; et que
+sert de dire qu'il souffre par sa faute?
 Villon le fait sentir dans son rire hardi,
 cruel poète. Dante, au Purgatoire, traverse
 cette région souveraine de la vraie poésie.
@@ -1714,37 +1690,34 @@ pas; mais il sait, il pèse toutes les raisons qu'il
 aurait de s'enfermer dans les remords, s'il. a
 n'était, pour sa peine dernière, au-dessus du
 repentir, le sachant aussi vain que le péché
-est nécessaire. #3
-. La tristesse de Villon est un monde nou-
-à veau. Elle s'est formée lentement dans la.
+est nécessaire.
+La tristesse de Villon est un monde nouveau. Elle s'est formée lentement dans la.
 Bible, et dans les chants de l'Église. Villon
-embrasse la cruelle nécessité de vivre et d'être Fe,
+embrasse la cruelle nécessité de vivre et d'être
 ce qu'on est: d'être-impur, d'être infâme, d'en
 jouir avidement et d'en souffrir. Plus il raille,
 plus il est amer; mais il se moque aussi de
 son amertume. Bernard Naudin la bien vu
-rire à son propre enterrement: il rit de lui, il à
-rit de vous; il rit de ce qu'il n'a paset dece
-qu'il vous laisse; il rit de sa misère et des legs À
-qu'il vous en fait; et dans la mort où le voici, À
+rire à son propre enterrement: il rit de lui, il
+rit de vous; il rit de ce qu'il n'a pas et de ce
+qu'il vous laisse; il rit de sa misère et des legs
+qu'il vous en fait; et dans la mort où le voici,
 il rit de la vie, comme il a de tout, ayant été
 si constamment dans la mort, pendant le
 temps qu'il a vécu.
-A tout reproche, Villon répond par la souf- à
-france. Bien plus, il nous fait répondre pour
-lui. S'il pleure sur lui-même, et s'il crie à #4
+A tout reproche, Villon répond par la souffrance. Bien plus, il nous fait répondre pour
+lui. S'il pleure sur lui-même, et s'il crie à
 l'aide, il ne vante pas ses larmes. Il s'en rirait
 plutôt; à la barbe des bourreaux, pour achever d'être libre, sa souffrance se raille en les
-raillant. Il a fallu quatre siècles, pour quon
+raillant. Il a fallu quatre siècles, pour qu'on
 
-: aât plus loin dans l'émotion et la connais-
-à sance de soi. Telle est l'étonnante nouveauté
-4 de Villon et sa prise originale sur nous: il a
+aât plus loin dans l'émotion et la connaissance de soi. Telle est l'étonnante nouveauté
+de Villon et sa prise originale sur nous: il a
 le génie de la douloureuse conscience. Non:
 seulement Yorick, Villon, c'est le Bon Larron
 à Paris. Et tel il fut, selon moi, tel il est à pré-
 è - sent dans les images de Bernard Naudin, né
-pour le poyre Villon et pour nous le rendre.
+pour le povre Villon et pour nous le rendre.
 
 Ne nier Dieux... 1 et EST -
 I. — Bonnes gens, qui l'irez sans doute voir
@@ -1760,7 +1733,9 @@ cinquième cahier de la quinzième série
 X. — Comme il aime son cher Paris!..
 . XI. — Merle plus que rossignol.........
 XII. — Il donnait à rougir de lui........
-XIII. — Comme Verlaine s'en faire
+XIII. — Comme Verlaine s'en va faire
+retraite 60
+XIV. — Pense-t-on que Villon 63
 XV. — Ses amis allant et venant.........
 XVI. — On le fait ou trop pervers, ou trop
 XVII. — Villon sait bien sa mauvaise vie...
@@ -1770,4 +1745,4 @@ Il croit donc à son malheur, plus qu'à son
 XIX. — Où aller enfin, à travers ce char- LE
 — Il est à Paris un artiste..............
 IL. — Dans son portrait par lui-même......
-III. — La raillerie de Villon, telle que Ber- à
+III. — La raillerie de Villon, telle que Bernard Naudin l'a conçue 98 TABLE DE CE CAHIER io3 de Villon, telle que Ber- à

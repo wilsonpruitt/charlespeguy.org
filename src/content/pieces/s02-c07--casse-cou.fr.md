@@ -9,7 +9,7 @@ wordCount: 13917
 ---
 Quand mes amis me revinrent, ils me trouvèrent
 alité. Une attaque un peu sérieuse de la grippe habituelle m'avait surpris par le mauvais temps dans un
-excès fatigue survenu après un excès de travail. Je
+excès de fatigue survenu après un excès de travail. Je
 me hâfai de les rassurer.
 
 — Je dois vous avouer que cette maladie a fort incommodé le dilettantisme où l'on sait que je me complais.
@@ -42,7 +42,7 @@ grossièrement les aspects de la vie. La méthode révolutionnaire consiste à c
 de vie sociale.
 
 — Tu parles beaucoup pour un malade, interrompit
-Pierre Deloire. II me semble que tu retombes aux
+Pierre Deloire. Il me semble que tu retombes aux
 moyens bourgeois. —
 
 Nous y retombons souvent. Mais cela ne sera rien.
@@ -65,8 +65,8 @@ impatient que tu es, et grand amateur des phrases parlées, qui vont plus vite.
 
 — Assieds-toi là, répondit Pierre Baudouin. Puisque
 
-tu es historien, tu découperas et tu colleras les fragj ments dont je ferai citation.
-à Mon cher Jaurès,
+tu es historien, tu découperas et tu colleras les fragments dont je ferai citation.
+Mon cher Jaurès,
 Dans la Petite République datée du mardi 8 janvier
 6 1907, vous avez publié un article que je vous demande
 la permission de vous reproduire en entier
@@ -78,24 +78,22 @@ méthode. Il reste le révolutionnaire de combat qu'il a toujours été, prêt �
 hier, les mouvements généreux et soudains par lesquels
 les opprimés brisent leurs chaînes. Il lui paraît douloureux que, si souvent, le progrès humain soit acheté au prix
 de la violence, et il désire que le développement intense de
-ï la démocratie, en donnant un jeu plus libre, plus aisé et
+la démocratie, en donnant un jeu plus libre, plus aisé et
 plus vaste à l'action populaire, dispense le prolétariat des
 moyens sanglants qui ont affranchi la bourgeoisie révolutionnaire. Mais il sait qu'il ne dépend pas de la classe
 ouvrière seule de régler les méthodes de révolution. Elle
-r__ aura peut-être à se défendre contre les agressions brutales
+aura peut-être à se défendre contre les agressions brutales
 des dirigeants, contre les violences des privilégiés; et la
-bestiälité que le nationalisme « décerveleur » déchaîne dans
-s. les « hautes » classes et les classes moyennes ne permet
+bestialité que le nationalisme « décerveleur » déchaîne dans
+les « hautes » classes et les classes moyennes ne permet
 guère l'idyllique espérance d'une évolution pleinement
 pacifique.
 Mais, et c'est ici surtout qu'il convient d'insister, il s'en
 faut que le citoyen Vaillant conçoive la révolution sous la
 forme soudaine et théâtrale qu'on lui donne trop souvent,
-4 « Pour être un révolutionnaire de pied en cap, dit-il avec
+« Pour être un révolutionnaire de pied en cap, dit-il avec
 ironie, il faut se créer à soi-même, dans l'illusion optimiste,
 les conditions imaginaires qui mettent le résultat à la portée immédiate de l'effort, »
-
-septième cahier de la deuxième série
 
 Ainsi, ceux qui semblent rêver à tout propos d'un coup
 de main décisif, ou même espérer d'une catastrophe l'entier
@@ -103,23 +101,23 @@ renouvellement social, sont les dupes à demi volontaires
 d'une illusion. Or, selon le citoyen Vaillant, cette illusion
 devient de plus en plus malaisée à mesure que le socialisme
 se surcharge de considérations doctrinaires, c'est-à-dire
-mesure qu'il comprend mieux la complexité des faits
+à mesure qu'il comprend mieux la complexité des faits
 sociaux et la loi d'évolution qui impose à toute pensée
 révolutionnaire une longue période de préparation économique et politique.
 
 Longtemps on a cru qu'i suflirait de briser quelques
 rouages du mécanisme capitaliste, pour le remplacer tout
-entier. On le conçoit aujourd'hui « comme un organisme transformable qui doit évoluer vers le socialisme,
+entier. On le conçoit aujourd'hui « comme un organisme transformable », qui doit évoluer vers le socialisme,
 sous la direction consciente du prolétariat organisé. Longtemps aussi on a cru utile, pour animer le prolétariat
 l'action d'amoindrir dans des prophéties à court terme les
 chances de durée et les forces de résistance du capitalisme.
 
 Il a encore bien des moyens de renouvellement: l''expansion coloniale fournit une issue à sa production surexcitée.
 Il est certainement condamné à périr, mais il serait téméraire d'assigner la date de sa fin: « A travers quelles
-étapes arriverons-nous à notre but? dit lecitoyen Vaillant.
+étapes arriverons-nous à notre but? dit le citoyen Vaillant.
 Nul de nous ne peut le déterminer. »
 
-Nous ne pouvons même dire avec assurance que les progrès prochains des sciences de la mécanique, de l'électricité, de la chimie, créeront automatiquement, par l'accroissement prodigieux dela production, les conditions suflisantes
+Nous ne pouvons même dire avec assurance que les progrès prochains des sciences de la mécanique, de l'électricité, de la chimie, créeront automatiquement, par l'accroissement prodigieux de la production, les conditions suflisantes
 du communisme.
 
 Il faut que le prolétariat connaisse bien le milieu où il
@@ -129,7 +127,7 @@ Vaillant, nous aurons moins d'illusions, mais nous aurons
 moins de déceptions. » Ce n'est point par la vaine excitation
 des songes, c'est par le sévère et noble enthousiasme de la
 vérité que le citoyen Vaillant anime la classe ouvrière
-l'infatigable action, à l'effort continu de révolution.
+à l'infatigable action, à l'effort continu de révolution.
 
 Cette philosophie politique et sociale du citoyen Vaillant
 se rattache à sa philosophie générale de l'univers et de la
@@ -137,8 +135,7 @@ vie. Il déclare souvent qu'il est matérialiste et athée, et
 
 c'est bien, en effet, la traduction la plus populaire, et dans
 la langue de la philosophie française, la plus exacte, de sa
-pensée. Mais, au fond, c'est le grand esprit de la philoso-,
-phie allemande qui l'anime, l'esprit de Spinosa, de Fichte,
+pensée. Mais, au fond, c'est le grand esprit de la philosophie allemande qui l'anime, l'esprit de Spinosa, de Fichte,
 de Hegel et de Feuerbach. Il est moniste, c'est-à-dire que
 pour lui tous les phénomènes de l'immense univers, toutes
 les forces en apparence les plus diverses ou les plus contraires se ramènent à l'unité de principe, de substance ou
@@ -149,7 +146,7 @@ oppression; car des deux forces opposées l'une doit dominer
 l'autre, à moins que ces deux forces ne s'équilibrent et ne
 se neutralisent dans le néant.
 
-, C'est ainsi que l'Église a soumis la vie naturelle à la
+C'est ainsi que l'Église a soumis la vie naturelle à la
 tyrannie de l'âme, artificiellement isolée du corps. C'est
 ainsi que le christianisme et le spiritualisme ont soumis le
 monde à la tyrannie de Dieu. Le dualisme engendre donc
@@ -180,12 +177,12 @@ de Laplace à Maxwell, en passant par Darwin, proposer les
 principaux résultats et les tendances principales au prolétariat qui veut vivre de la pleine vie et projeter sur l'univers une ardente lumière où les clartés de la pensée individuelle se méleront à l'ardentrayonnement de la vie sociale.
 Cette organisation vivante d'une Encyclopédie socialiste!
 sera une des plus hautes tâches qui s'imposeront demain
-notre parti et à l'humanité.
+à notre parti et à l'humanité.
 
 Mais je reviens à la belle conception moniste du citoyen
 Vaillant, et je dis que cette unité profonde de toutes les
 forces, de tous les phénomènes, implique que d'une force
-l'autre, d'un phénomène à l'autre la réalité peut se mouvoir
+à l'autre, d'un phénomène à l'autre la réalité peut se mouvoir
 par des degrés continus. Il y a perpétuelle transformation,
 perpétuel effort, et sous les fausses apparences des formes
 figées, éternelle fluidité, incessante aspiration de la vie. De
@@ -197,8 +194,7 @@ puisse arrêter la poussée des forces économiques et l'élan
 des énergies humaines. Voilà la pensée de révolution. Et
 aussi, même quand il semble qu'il y a passage brusque
 d'une forme de vie à une autre, d'une forme de société à une
-autre, c'est par un sourd travail, c'est par un obscur réar-
-- rangement moléculaire, c'est par l'infatigable rongement du
+autre, c'est par un sourd travail, c'est par un obscur réarrangement moléculaire, c'est par l'infatigable rongement du
 flot sur le roc, du désir et de l'action sur le privilège, que
 les transformations révolutionnaires sont préparées. Le citoyen Vaillant répugne à tout ce qui immobilise et catégorise. Ce qu'il reprochait, par exemple, au programme agraire
 
@@ -206,9 +202,7 @@ du Parti ouvrier français, ce n'était pas de maintenir provisoirement la petit
 
 une transition figée: c'était de ne pas assez dire que, même
 
-avant de se perdre enfin dans le communisme, la petite pro-
-
-à priété paysanne serait déjà modifiée par le contact ou même
+avant de se perdre enfin dans le communisme, la petite propriété paysanne serait déjà modifiée par le contact ou même
 
 par les approches du communisme; c'était de la poser
 comme une pierre au bord du flot, hors du courant des
@@ -238,16 +232,13 @@ au point de vue de la méthode, de l'article qu'il publiait
 
 récemment dans Le Petit Sou, sous le titre: « Assurance
 
-sociale ». Il s'agit d'assurer tous les travailleurs contre l'in-
-
-à tégralité des risques qu'ils courent: accidents, vieillesse où
+sociale ». Il s'agit d'assurer tous les travailleurs contre l'intégralité des risques qu'ils courent: accidents, vieillesse où
 
 « C'est à la contribution propriétaire et patronale de tous
 
 ceux qui sont employeurs de salariés; c'est aux budgets
 actuels de l'assistance de fournir les fonds nécessaires, et
 l'État de compléter annuellement tout ce qui peut manquer
-septième cahier de la deuxième série
 [p. 8] pour le fonctionnement de l'assurance et son développement.
 « Dans l'égalité de fait de la société socialiste, l'assurance disparaîtra à son tour dans les formes plus hautes
 des institutions de solidarité, comme aujourd'hui elle doit,
@@ -255,7 +246,7 @@ absorber et transformer les institutions vieillies de l'assistance et les essais
 charité, l'assistance publique et l'assurance sociale sont
 les trois étapes successives qu'il nous faut franchir avant
 que l'émancipation de la classe ouvrière et la République
-sociale les rendent inutiles. » -
+sociale les rendent inutiles. »
 C'est une vue admirable de netteté, tout ensemble, et
 d'ampleur. J'ajouterai seulement que ce n'est pas sur cette
 seule ligne de l'assistance et de l'assurance que des étapes
@@ -265,8 +256,8 @@ Ainsi, par exemple, de la condition du salarié isolé et dans
 la dépendance absolue du patronat au travailleur pleinement affranchi de la cité communiste, plusieurs transitions
 décisives peuvent être marquées. Mais ce que je retiens,
 c'est l'idée même de ce mouvement, de cette progression.
-? Et je dis qu'à l'heure présente notre effort passionné doit
-tendre à assurer, à hâter celte marche méthodique. Trois
+Et je dis qu'à l'heure présente notre effort passionné doit
+tendre à assurer, à hâter cette marche méthodique. Trois
 conditions, à mon sens, sont nécessaires, que je ne puis.
 aujourd'hui qu'indiquer d'un mot
 1° Il faut qu'une philosophie générale, à la fois révolutionnaire et évolutionniste, se communique peu à peu à l'élite
@@ -289,7 +280,7 @@ populaires, il croit possible un appareil législatif et gouvernemental capable 
 
 Quel sera cet organisme constitutionnel de transition?
 Quelle part y sera faite au parlementarisme transformé, à
-l'initiative populaire, au referendum? Je ne sais. Mais voici
+l'initiative populaire, au référendum? Je ne sais. Mais voici
 ce que je sais bien: la condition première, absolue, de tout
 ce mouvement, de toute cette évolution réglée et hardie que
 le citoyen Vaillant prévoit dans un ordre particulier de
@@ -301,8 +292,7 @@ réaction systématique à la Méline et au chaos impuissant
 et hurlant des bestialités nationalistes.
 
 Voilà pourquoi la formation d'une majorité de gauche,
-si timide qu'elle soit, soutenant avec constance un gouver-,
-nement de gauche, si hésitant ou insuffisant qu'il soit, est
+si timide qu'elle soit, soutenant avec constance un gouvernement de gauche, si hésitant ou insuffisant qu'il soit, est
 mes yeux un fait d'une importance extrême. C'est, selon
 moi, le rudiment informe, mais nécessaire, de l'organisme
 législatif et gouvernemental qui devra diriger prochainement le mouvement de notre société vers les fins suprêmes
@@ -314,9 +304,7 @@ pénétrée de socialisme.
 Il se peut que le gouvernement actuel ne combatte que
 mollement et maladroitement l'Église et le prétorianisme.
 Mais il a contre lui le pape, les congrégations, les coteries
-militaires qui haïssent le général André, et aussi les affa-
-
-à més de servitude cosaque. Il a tout cela contre lui, et il
+militaires qui haïssent le général André, et aussi les affamés de servitude cosaque. Il a tout cela contre lui, et il
 dure. C'est le signe qu'avec un nouvel effort de la démoseptième cahier de la deuxième série
 [p. 10] ‘cratie et avec une organisation plus puissante du prolétariat, des gouvernements de gauche, mais plus hardis et plus
 agissants, seront possibles. Je m'étonne qu'après le règne
@@ -336,7 +324,7 @@ Je voudrais aussi rassurer un peu Lagardelle qui, dans Le
 Mouvement Socialiste, s'afflige de notre racornissement.
 Peut-être pensera-t-il que l'action législative et gouvernementale de notre parti doit se rattacher à sa conception
 
-. générale. Or, si nous devons, comme l'indique avec tant
+générale. Or, si nous devons, comme l'indique avec tant
 de force Vaillant lui-même, passer par une société de transition, il nous faut susciter aussi, dans la démocratie, une
 action législative et gouvernementale de transition. Et il
 ne faut point dédaigner les ébauches qui annoncent, même
@@ -344,16 +332,16 @@ de loin, la possibilité de cet organisme.
 
 Lagardelle, par le docte intermédiaire d'une citation de
 Marx, nous accuse tranquillement de « crétinisme parlementaire ». Non, je me trompe; nous n'y sommes pas tout
-à fait arrivés encore. Là aussi il y a évolution, et nous sommes seulement en marche vers cet état fächeux. Ah! qu'il
+à fait arrivés encore. Là aussi il y a évolution, et nous sommes seulement en marche vers cet état fâcheux. Ah! qu'il
 est donc cruel d'avoir doublé le cap de la quarantaine! Les
 hommes entre deux âges ont toutes les infortunes. Nos
 aînés nous accusent formellement d'intrigue ambitieuse, et
-nos cadets nous accusent presque de « crétinisme avec
+nos cadets nous accusent presque de « crétinisme », avec
 définition doctrinaire, je le veux bien, et atténuante. Nous
 
 [p. 11] sommes dans une ruelle étroite, et des deux toits opposés,
 il pleut également sur nous. Vienne enfin le beau soleil de
-Vunité socialiste pour nous sécher un peu!
+l'unité socialiste pour nous sécher un peu!
 
 Lagardelle est assez grand garçon pour s'expliquer
 avec vous. Péguy aussi vous donnera les explications
@@ -364,8 +352,8 @@ Vos amis avaient remarqué dès longtemps que vous
 introduisiez vos articles sous le couvert d'une autorité
 camarade. Vos formules préférées étaient les suivantes:
 
-. C'est avec beaucoup de raison qu'à la tribune Sembat
-s'est élepé — ou: Dans son dernier article de la Revue
+C'est avec beaucoup de raison qu'à la tribune Sembat
+s'est élevé — ou: Dans son dernier article de la Revue
 Socialiste Rouanet dit fort bien —. Distribution où vos
 ennemis, comme il convient, avaient la meilleure part.
 
@@ -392,7 +380,6 @@ dans l'article que je vous ai reproduit où commence et
 
 où finit ce qui est mis pour faire plaisir à Vaillant et
 
-septième cahier de la deuxième série
 [p. 12] ce qui est mis parce que c'est la vérité, ou du moins
 parce que vous croyez que c'est la vérité.
 
@@ -407,8 +394,8 @@ un qui cède à la peur de déplaire à ses ennemis, à la
 peur de leur faire de la peine, et un peu, à la peur de
 leur autorité.
 
-. Je laisse pour aujourd'hui la politique et m'en tiens
-ce que vous nommez la philosophie de Vaillant. Je ne
+Je laisse pour aujourd'hui la politique et m'en tiens
+à ce que vous nommez la philosophie de Vaillant. Je ne
 puis croire que vous n'ayez pas au moins soupçonné ce
 que c'est. Demi-ingénieur et demi-médecin, empileur
 de lectures et compilateur de textes, Vaillant est l'inépuisable bafouilleur tiède. Nous l'avons entendu dans
@@ -433,7 +420,7 @@ journal d'ignobles affaires comme un asile de la philosophie?
 Pourquoi traitez-vous de passagères les querelles et
 de secondaires les dissentiments qui partagent le socia- »lisme français. Et ne voyez-vous pas que cette habileté
 facile de polémique charitable se retourne contre vous.
-Si des querelles passagères et des dissentiments secondaiïres produisent toutes les colères haïneuses, tous les
+Si des querelles passagères et des dissentiments secondaires produisent toutes les colères haineuses, tous les
 ressentiments envieux et les jalousies recuites que vous
 ne pouvez nous cacher, qu'avons-nous donc à redouter
 d'un dissentiment grave et de querelles qui ne seraient
@@ -464,7 +451,7 @@ naïve sous sa facilité bénévole ou tant d'ignorance voulue que j'en reste id
 Il va donc falloir à présent que l'on soit matérialiste
 et athée. IL va falloir que moi Baudouin, que Deloire,
 que Péguy et tous ses abonnés nous soyons matérialistes et athées avec le citoyen Vaillant. Comme si le
-matérialisme n'était pas une métaphysique, etl'athéisme
+matérialisme n'était pas une métaphysique, et l'athéisme
 une théologie. Quand un bourgeois français inculte et
 grossier proclame qu'il est matérialiste, cela veut dire
 en gros qu'il a envie d'outrager la morale usuelle. Et
@@ -475,9 +462,8 @@ imiter les vieux-radicaux dans leurs infirmités mentales, ou morales.
 [p. 15] On n'a d'ailleurs assuré que le citoyen Vaillant n'entendait pas son matérialisme et son athéisme au sens
 grossièrement vieux-bourgeois, mais en un sens philosophique. Ou plutôt en un sens pseudo-philosophique.
 C'est-à-dire non pas au sens où les entendrait un véritable philosophe, mais au sens où les retiendrait un bon
-ï cuistre de philosophie dont la mémoire inévitable serait
-barbouillée de courtes éruditions livresques inintelligentes. Et c'est ici que toute la gravité de votre imagi- -
-nation redoutable apparaît. C'est ici qu'apparaît tout
+cuistre de philosophie dont la mémoire inévitable serait
+barbouillée de courtes éruditions livresques inintelligentes. Et c'est ici que toute la gravité de votre imagination redoutable apparaît. C'est ici qu'apparaît tout
 l'imprévu de votre invention inconsidérée.
 Pour le philosophe le matérialisme est un système de
 la métaphysique parmi les systèmes assez nombreux
@@ -499,7 +485,6 @@ Le malheur est que cette réduction ne marche pas
 toute seule. Nous avons de la matière une idée plus,
 confuse encore et moins utilisable que celle que nous
 
-septième cahier de la deuxième série
 [p. 16] avons de l'esprit. Placé devant cette idée assez inutile,
 ou bien le matérialiste y réduira brutalement Funivers
 des idées: ce sera pour ainsi dire un coup d'État métaphysique, puisque le matérialiste ne pourra effectuer
@@ -514,8 +499,7 @@ des immatériels dans l'idée confuse que nous pouvons
 avoir de la matière.
 
 Ainsi non seulement le matérialisme est pour le philosophe une métaphysique parmi les métaphysiques, mais
-ce matérialisme, où se résume selon vous la philosophie du citoyen Vaillant, est de toutes les métaphysi- -
-ques la plus intenable, celle qui d'abord présente les
+ce matérialisme, où se résume selon vous la philosophie du citoyen Vaillant, est de toutes les métaphysiques la plus intenable, celle qui d'abord présente les
 difficultés les plus redoutables, et, à dire vrai, les
 impossibilités les plus insurmontables, demandant une
 singulière grossièreté si on l'entend au sens grossier,
@@ -530,7 +514,7 @@ en général. Cet empiétement n'est pas plus justifié que
 [p. 17] celui qui consisterait à sauter du monisme spiritualiste
 au monisme en général.
 Pareillement l'athéisme est une métaphysique et
-une théologie. autant nous entendons ce que nous
+une théologie. Or autant nous entendons ce que nous
 disons quand nous aflirmons que nous ne croyons pas
 au Dieu des chrétiens, en particulier au Dieu des catholiques, ou que nous ne croyons pas aux dieux des païens,
 autant nous serions embarrassés de nous prononcer sur
@@ -541,7 +525,7 @@ après le matérialisme de Vaillant, l'athéisme de Vaillant, vous faites une op
 théologique arbitraire.
 Laissant l'opération, je m'en tiens provisoirement au
 résultat. Nous en sommes au monisme, et vous tenez
-ce que ce monisme soit le grand esprit de la philosophie
+à ce que ce monisme soit le grand esprit de la philosophie
 allemande, l'esprit de Spinosa, de Fichte, de Hegel et
 de Feuerbach. Si vous parlez ainsi pour accompagner
 
@@ -552,7 +536,6 @@ philosophe — Hegel et Feuerbach ont eue dans la formation philosophique des g�
 jusqu'où leur philosophie a-t-elle été allemande, ou hui maine, ou scolaire, ou vivante, ou sociale, ou vaine”? Et
 pourquoi voulez-vous attribuer Spinosa, juif portugais d'Amsterdam, à la famille allemande? Est-ce de
 
-septième cahier de la deuxième série
 [p. 18] la politesse internationale? Ne soyons pas Allemands:
 Ne soyons pas nationalistes allemands. Ne soyons pas
 non plus nationalistes français. Soyons exactement internationalistes, c'est-à-dire français devenus internationalistes.
@@ -601,8 +584,8 @@ sous la forme que vous nous proposez. A la place de la
 Providence chrétienne allons-nous instituer la Providence laïque, sous les espèces du monisme métaphysique. La Providence religieuse, la Providence chrétienne supposait le monisme religieux, le seul Dieu
 chrétien, tout puissant, créateur du ciel et de la terre et
 souverain seigneur de toutes choses. Inversement un
-certain monisme laïque emporte une institution de Providence laïque. Or ne croyez pas que nous ayons reS noncé à l'hypothèse de la Providence religieuse pour
-substituer l'hypothèse de la Providence laïque, du moseptième cahier de la deuxième série
+certain monisme laïque emporte une institution de Providence laïque. Or ne croyez pas que nous ayons renoncé à l'hypothèse de la Providence religieuse pour
+y substituer l'hypothèse de la Providence laïque, du moseptième cahier de la deuxième série
 [p. 20] nisme optimiste, ou de l'optimisme moniste. Vous savez
 pour quelles raisons. Permettez-moi de vous les rappeler à mesure que je relis le texte que vous nous avez
 proposé.
@@ -611,16 +594,16 @@ Le citoyen Vaillant n'admet pas la dualité et l'opposition de ce qu'on appelle 
 esprit; — moi je veux bien, pourvu que le citoyen commence par définir ce qu'il entend par matière, ce qu'il
 entend par esprit, ce qu'il entend par dualité, ce qu'il
 entend par opposition. Quand il nous aura défini ses
-mots, nous pourrons causer; NOUS VEIrOns si NOUS pouvons lui accorder la réduction qu'il nous demande, ou
+mots, nous pourrons causer; nous verrons si NOUS pouvons lui accorder la réduction qu'il nous demande, ou
 
 plutôt que vous semblez nous commander. En attendant
 
-- nous constatons que le réel nous présente non seulement
+nous constatons que le réel nous présente non seulement
 
 des dualités, mais des multiplicités, des pluralités. Que
 
 l'on puisse et que l'on doive réduire ces pluralités
-l'unité, cela est un problème, cela est en question, mais
+à l'unité, cela est un problème, cela est en question, mais
 
 cela n'est pas résolu d'avance, et ne se résout ni par
 
@@ -667,7 +650,6 @@ me répondirent-ils, c'est un article hors série, aussitôt
 oublié. Demain Jaurès n'y pensera plus, et ses lecteurs
 encore moins. — Je crois au contraire, je vous fais
 
-septième cahier de la deuxième série
 [p. 22] l'honneur de croire que cet article travaillé vous exprime profondément, exprime, sincèrement en ces passages, les arrière-pensées, les arrière-idées qui depuis
 longtemps commandent votre politique et toute votre
 action. Je crois que vous êtes profondément moniste en
@@ -695,7 +677,7 @@ spiritualiste. C'est ainsi, dites-vous, que le christianisme
 
 et le spiritualisme ont soumis le monde à la tyrannie de
 
-. Dieu. Le dualisme engendre donc oppression et terreur.
+Dieu. Le dualisme engendre donc oppression et terreur.
 quence. Il paraît plutôt que c'est encore un besoin
 
 [p. 23] mystique de monisme religieux qui a poussé les chrétiens à ramasser en l'unité d'un Dieu créateur l'indéfinie
@@ -714,7 +696,7 @@ extérieur. J'ai peur que cette mutation de servitude
 métaphysique ne symbolise exactement la révolution
 que vous rêvez dans l'installation du parti socialiste.
 Ne peut-on dire, dans l'état des hommes et des événements, que, voulant unifier le parti socialiste, vous ne
-voulez rien que substituer aux haïines extérieures les
+voulez rien que substituer aux haines extérieures les
 déchirements intérieurs, aux envies extérieures les
 ressentiments domestiques.
 
@@ -731,8 +713,7 @@ bonnement, pour ne mécontenter personne, les parois
 de votre unité métaphysique. Par une remarquable
 analogie, en vous la franchise, la droiture philosophique
 
-septième cahier de la deuxième série
-[p. 24] chancelle devant le monisme ainsi que la droiture politique a chancelé devant l'unité. Sitous les phénomènes et
+[p. 24] chancelle devant le monisme ainsi que la droiture politique a chancelé devant l'unité. Si tous les phénomènes et
 tous les êtres sont les manifestations infiniment variées
 d'une méme force ou d'une méme idée, aucun ne peut
 prétendre à opprimer les autres. On serait aussi fondé
@@ -760,14 +741,14 @@ admettez qu'une libre et croissante harmonie des
 mouvante unité. Si vous laissez à la multiplicité des
 énergies et des êtres toute sa valeur, votre unité devient
 surérogatoire et encombrante. Une libre et croissante
-harmonie peut se passer, doit se passer d'une supérieure unité, si mouvante et immense que l'on distende -
+harmonie peut se passer, doit se passer d'une supérieure unité, si mouvante et immense que l'on distende
 cette unité. Si vous laissez vraiment à la multiplicité
 [p. 25] toute sa variété libre, il n'y a aucun avantage à garder
 quelque part, sous le nom d'unité, je ne sais quelle
 survivance d'un Dieu que nous avons renoncé. Quelle
 est la nature de cette force une qui enveloppe à la
 fois ce que nous appelons matière et ce que nous
-appelons esprit? Le citoyen Vaillant paraît consiIl dérer la réponse comme secondaire. Il a tort, et je
+appelons esprit? Le citoyen Vaillant parait considérer la réponse comme secondaire. Il a tort, et je
 vais lui donner une réponse importante: la véritable
 nature de cette force comme il peut se la représenter est
 la nature divine. Il a écrit expressément il y a quelques
@@ -784,14 +765,12 @@ Quand je m''interrogeai moi-même, il me sembla que je
 de la pensée humaine. J'ai connu des paysages variés.
 Je n'ai pas éprouvé le besoin que la plaine fût la montagne ou que le plateau devint identique à la vallée.
 Je n'ai pas même éprouvé le besoin que la vallée de
-l'Yvette fût identique à la vallée de la Bièvre. Aujour-
-d'hui j'éprouve ce besoin moins que jamais. Quand
-è les servitudes économiques me laissent quelque loisir,
+l'Yvette fût identique à la vallée de la Bièvre. Aujourd'hui j'éprouve ce besoin moins que jamais. Quand
+les servitudes économiques me laissent quelque loisir,
 mon esprit se promène en bon bourgeois, je veux
 dire en honnête homme, parmi la variété des phénomènes, parmi la variété des événements, parmi la
 variété des hommes. Je connais Pierre et je connais
 
-septième cahier de la deuxième série
 [p. 26] Paul, et je n'éprouve aucunement le besoin que Pierre
 soit Paul ou que Paul soit Pierre ou que Pierre et Paul
 soientun Tiers supérieur. Pierre est Pierre. Paul est
@@ -818,25 +797,25 @@ les servitudes et les asservissements qui ne sont pas
 variés, ou qui sont le moins variés. Les maladies, qui
 sont en un sens des servitudes, sont beaucoup moins
 variées que les santés. Quand les hommes se libèrent,
-quand les esclaves serévoltent, quand les malades guérissent, bien loin qu'ils avancent dans je ne sais quelle
+quand les esclaves se révoltent, quand les malades guérissent, bien loin qu'ils avancent dans je ne sais quelle
 unité, ils avancent en variations croissantes. Les élèves
 
-[p. 27] l'école ou au catéchisme sont beaucoup plus près de
+[p. 27] à l'école ou au catéchisme sont beaucoup plus près de
 
-l'unité. L'adolescence n'est pas seulement de la crois418 sance en âge et en grandeur et en sagesse: elle est
+l'unité. L'adolescence n'est pas seulement de la croissance en âge et en grandeur et en sagesse: elle est
 avant tout la croissance en variété. Les ouvriers écrasés
 de fatigue sont en général beaucoup plus près d'une
 certaine unité. A mesure que la révolution sociale
 affranchira l'humanité des servitudes économiques, les
-Ne: hommes éclateront en variétés inattendues.
-Ilaécrit expressément il y a quelques années, quele
+hommes éclateront en variétés inattendues.
+Il a écrit expressément il y a quelques années, quele
 …—. monisme, qu'il fût matérialiste ou idéaliste, répondait
-3 … entoutcas au besoin de la vie qui ne veut se plier
-aucune force extérieure. Vous jouez sur les mots.
+en tout cas au besoin de la vie qui ne veut se plier
+à aucune force extérieure. Vous jouez sur les mots.
 L'extérieur ne me restera pas moins extérieur parce que
-“4 nous serons vaguement englobés, lui et moi, dans un
+nous serons vaguement englobés, lui et moi, dans un
 tout externe ou subsumés à un tout supérieur. Vous ne
-: fondez pas le Boxeur dans le chrétien ni le chrétien
+fondez pas le Boxeur dans le chrétien ni le chrétien
 dans le Chinois parce que vous constatez qu'ils appartiennent à la même humanité. Vous ne fondez pas
 l'Anglais et le Boer parce que vous constatez qu'ils
 appartiennent à la même race blanche. Vous ne fondez
@@ -844,13 +823,13 @@ pas le tulliste et son patron quand vous constatez qu'ils
 sont de la même France. Vous ne me fondrez ni avec
 Zévaès ni avec Vaillant quand vous aurez institué entre
 eux une artificielle et formelle unité socialiste. Quand
-à Zévaès veut exercer une autorité sur moi, cette autorité
+Zévaès veut exercer une autorité sur moi, cette autorité
 m'est extérieure. Quand Zévaès, demeurant exactement
 le même à l'égard de la justice et de la vérité, mais
-4! insinué dans l'unité formelle factice, voudra exercer
+insinué dans l'unité formelle factice, voudra exercer
 ï une autorité sur moi qui, du moins je l'espère, serai
 demeuré le même aussi aux mêmes égards, l'autorité
-‘t) de Zévaès ne me sera pas moins extérieure.
+de Zévaès ne me sera pas moins extérieure.
 Nous touchons au point où le danger de votre invenee:
 
 septième cahier de la deuxième série
@@ -859,8 +838,7 @@ approche où le prolétariat socialiste et révolutionnaire
 devra s'approprier une doctrine organisée de l'univers
 et de la vie. Non, citoyen. L'heure approche où le prolétariat socialiste et révolutionnaire devra s'approprier
 au moins les grands moyens de production et d'échange
-ou de communication. Vous êtes séduit par des ana-
-—logies trompeuses. Mais comparaison n'est pas raison.
+ou de communication. Vous êtes séduit par des analogies trompeuses. Mais comparaison n'est pas raison.
 
 Ce qu'a été l'Encyclopédie pour la bourgeoisie révolutionnaire, il faudra qu'une Encyclopédie nouvelle,
 infiniment plus hardie et plus vaste, le soit pour le
@@ -887,7 +865,7 @@ la grande Encyclopédie. Non pas que je ne reconnaisse
 je respecte les précurseurs. Mais, justement parce
 qu'ils furent nos précurseurs, il est probable que nous
 les avons dépassés. Les mépriser serait d'une imbécile
-ï fatuité. Mais les imiter servilement serait d'une admiration docile un peu niaise. Croyez bien que s'il revenait
+fatuité. Mais les imiter servilement serait d'une admiration docile un peu niaise. Croyez bien que s'il revenait
 parmi nous Diderot serait le premier à n'imiter pas
 Diderot, vu qu'il était peu imitateur.
 J'entends bien que vous n'imiteriez pas servilement
@@ -913,7 +891,6 @@ socialiste et prolétarienne dont je parlais plus haut, et
 sur laquelle je reviendrai.
 Je me permets d'arrêter sur ces lignes l'attention des
 
-septième cahier de la deuxième série
 [p. 30] censeurs. Pourquoi vous arrêter, m'a-t-on dit, à ces
 projets en l'air. Je réponds qu'ils sont sérieux, qu'ils
 vous tiennent à cœur, qu'ils sont dans le sens de toute
@@ -924,8 +901,8 @@ tous les fragments de l'unité socialiste, bien peu de vos
 socialiste. Elle est historique. La philosophie n'est pas
 socialiste. Elle est philosophique. Et une véritable Encyciopédie ne sera pas socialiste. Il est déjà impossible
 qu'elle soit encyclopédique.
-Je vous sais gré d'avoir dans le mouvement de la pensée humaine, outrepassant ce que vous nommezla pensée
-allemande, restitué Renan, Comie et Laplace. Mais ce
+Je vous sais gré d'avoir dans le mouvement de la pensée humaine, outrepassant ce que vous nommez la pensée
+allemande, restitué Renan, Comte et Laplace. Mais ce
 légitime élargissement déjà fait éclater à nos yeux la
 variété des philosophes anciens, des philosophies devenues historiques. C'est usurper le passé commun de
 l'humanité que de vouloir y installer une laborieuse unité
@@ -936,13 +913,13 @@ d'une histoire unitaire et moniste. Mais il vous serait
 beaucoup plus impossible, pour ainsi dire, d'accorder
 Kant et Renan, Hegel et Comte, Fichte et Spinosa, que
 de vous arranger avec le citoyen Vaillant. Car les
-grands philosophes aimaïient leur liberté. C'est même
+grands philosophes aimaient leur liberté. C'est même
 un peu pour cela qu'ils furent de grands philosophes.
 Soyez assuré que s'ils vivaient parmi nous les cinq ou
 
 [p. 31] six que vous avez nommés ne tiendraient nullement des
-congrès pour instituer le grand parti de l'unité philoso_, phique. Mais ils vivraient librement, — et sans doute
-‘FA séparément, — leur vie. Librement, — et sans doute
+congrès pour instituer le grand parti de l'unité philosophique. Mais ils vivraient librement, — et sans doute
+séparément, — leur vie. Librement, — et sans doute
 séparément, — ils feraient leur métaphysique ou leur
 physique ou leur philosophie. Professeur plus ou moins
 ignoré, ouvrier syndiqué en instruments de précision,
@@ -962,23 +939,22 @@ en général manifesté aucun enthousiasme pour le travail en commun. Cela ne pr
 commun soit négligeable, mais cela me semble prouver
 que le travail en commun, comme le travail en retraite,
 a son domaine et ses convenances.
-vous plaît que le mouvement de la pensée humaine
-soit un mouvement linéaire pour qu'il soit un mou-
-à vement unitaire, la ligne étant une. Il vous plaît de
+Il vous plaît que le mouvement de la pensée humaine
+soit un mouvement linéaire pour qu'il soit un mouvement unitaire, la ligne étant une. Il vous plaît de
 situer les grands philosophes et les grands savants à la
 queue leu leu comme les petits enfants des écoles.
-[p. 32] vous plaît de vous représenter et de nous représenter
+Il [p. 32] vous plaît de vous représenter et de nous représenter
 les grands cœurs et les grands esprits comme attachés
 à réaliser un progrès continu de la pensée humaine où
 chacun serait le continuateur du précédent et le prédécesseur exact d'un nouveau continuateur. Cette imagi-!
 nation scolaire ne me paraît pas conforme à la réalité.
 Elle n'est pas conforme à l'idée que la plupart des grands
 philosophes ont eue d'eux-mêmes et de leur philosophie.
-moins d'attribuer une assez grossière vanité à des
+A moins d'attribuer une assez grossière vanité à des
 hommes qui n'en paraissent pas tous capables, on est
 forcé de remarquer et d'accepter ce fait considérable, que
 la plupart des grands philosophes ignoraient ou méconnaissaient beaucoup de leurs prédécesseurs et beaucoup
-de leurs contemporains. Et encore ceux qu'ilsn'ignoraient
+de leurs contemporains. Et encore ceux qu'ils n'ignoraient
 pas ou ne méconnaissaient pas, ils se les appropriaient
 souvent, les adaptaient, les adoptaient, les accaparaient
 un peu. Ils ne se considéraient pas comme les transmetteurs fidèles de la pensée humaine, comme les gardiens, comme les intendants de l'humanité. Ils n'avaient
@@ -988,7 +964,7 @@ humaine. La plupart négligeaient de fabriquer cette
 singulière unité de la pensée humaine à laquelle vous
 tenez tant, parce que vous voulez préposer l'unité historique à l'unité socialiste et à l'unité métaphysique. Les
 grands philosophes n'ont pas pensé à continuer et
-compléter leurs prédécesseurs, mais bien plutôt à les
+à compléter leurs prédécesseurs, mais bien plutôt à les
 rafraîchir et à les renouveler. Ils n'ont pas pensé à se
 faire continuer et compléter par leurs successeurs, mais
 ou bien ils croyaient sincèrement tenir la vérité [p. 33] définitive, au moins essentielle, ou bien ils pensaient, ils
@@ -1022,8 +998,7 @@ septième cahier de la deuxième série
 [p. 34] tain sens nous faisons les faits. A plus forte raison la
 philosophie avance-t-elle souvent par sursauts. Le véritable philosophe remet à chaque instant tout en question, ou du moins, si une entière instabilité est intenable,
 au seuil de sa méthode, au seuil de son enquête, au seuil
-de son œuvre, au seuil de sa vie enfin, au seuil d'un tra:
-vail il remet tout en cause. Il utilise ou non ses prédécesseurs: c'est son affaire, sous sa responsabilité personnelle de philosophe. Il est évident qu'en fait il ne les
+de son œuvre, au seuil de sa vie enfin, au seuil d'un travail il remet tout en cause. Il utilise ou non ses prédécesseurs: c'est son affaire, sous sa responsabilité personnelle de philosophe. Il est évident qu'en fait il ne les
 ignore pas. Mais il est incontestable que sa philosophie
 est caractérisée d'abord parce qu'il remet tout en
 cause, absolument, et non parce qu'il utilise plus ou
@@ -1056,7 +1031,7 @@ renseignements, des indications, puisqu'elle n'est qu'une
 enquête poursuivie par l'humanité sur certains objets
 proposés de la réalité. Dès que l'on passe à l'action,
 dès que l'on quitte la connaissance pure, on fait de
-Vart, de la philosophie ou de l'action. C'est-à-dire que
+l'art, de la philosophie ou de l'action. C'est-à-dire que
 l'on remet en cause, et que l'on est révolutionnaire.
 
 La science même est toute enveloppée d'art. Quand
@@ -1072,7 +1047,6 @@ au delà du P. C. N. indispensable, on est tout surpris
 de voir comme le véritable savant est baigné d'art,
 comme les mathématiques sont harmonieuses, plastiques, intuitives, comme l'histoire naturelle suppose de
 
-septième cahier de la deuxième série
 [p. 36] la souplesse et de la mobilité, comme en toute science
 les découvertes, les inventions et le jeu des hypothèses
 demande la fraîcheur, la nouveauté, le renouvellement,
@@ -1096,7 +1070,7 @@ que nous faisons merveilles, mais parce que toute remise
 en cause révolutionnaire sera féconde en résultats.
 
 Il m'a été donné de causer plusieurs fois quelques
-minutes avec Duclaux. Vous ne contesterez pas qu'ilne
+minutes avec Duclaux. Vous ne contesterez pas qu'il ne
 soit un véritable savant. On est tout surpris qu'il ait
 cette souplesse et cette mobilité. Ces hommes sont toujours prêts à douter de tout ce qu'ils ont fait, pourvu
 qu'on leur démontre que cela est douteux. Ils accueiïlleront toujours l'hypothèse nouvelle, pourvu qu'elle soit
@@ -1105,7 +1079,7 @@ même leurs trente ans de laboratoire en seraient [p. 37] inutilisés, quand mê
 C'est en cela qu'ils sont profondément révolutionnaires.
 C'est pour cela que dans la vie publique ils donnent
 quand ils s'y mettent l'action profondément révolutionnaire que vous connaissez. Ils préfèrent la vérité
-l'unité. Ou plutôt ils croient savoir ce que c'est que la
+à l'unité. Ou plutôt ils croient savoir ce que c'est que la
 vérité. Mais quand on leur parle de l'unité, ils se demandent ce que cela peut bien vouloir dire. Ils font profession de chercher et parfois ils trouvent la vérité. Ils ne
 cherchent pas l'unité pour elle-même. Péguy a depuis
 trois mois et publiera dans quelques semaines la sténographie de la leçon que M. Duclaux fit à l'école des hautes
@@ -1114,7 +1088,7 @@ y verrez comme l'auteur est peu préoccupé d'assurer
 unité de l'enseignement. Duclaux doit savoir un peu
 comme on doit enseigner les sciences. Bien loin qu'il
 veuille unifier l'enseignement, c'est-à-dire étendre
-l'enseignement populaire les méthodes et les moyens de
+à l'enseignement populaire les méthodes et les moyens de
 l'enseignement bourgeois, ou à l'enseignement primaire
 les moyens de l'enseignement secondaire, même en
 mathématiques ce révolutionnaire demande que l'on
@@ -1143,8 +1117,7 @@ individuelle de Diderot? Ne vérifierait-elle pas cette loi
 que dans les œuvres collectives qui marchent il y a
 presque toujours quelqu'un?
 
-Pour faire cette Encyclopédie nouvelle vous deman-.
-derez des Encyclopédistes. Nous savons qni vous répondra. Si l'Universitaire avait quitté sa classe pour enseigner la vérité au peuple, s'il avait cessé d'enseigner
+Pour faire cette Encyclopédie nouvelle vous demanderez des Encyclopédistes. Nous savons qui vous répondra. Si l'Universitaire avait quitté sa classe pour enseigner la vérité au peuple, s'il avait cessé d'enseigner
 les fils de bourgeois pour aller enseigner les fils du
 peuple, s'il avait quitté sa classe trop petite pour un
 auditoire plus vaste, nous lui eussions souhaité la bienvenue parmi nous. Mais dans la Petite République datée du vendredi 26 octobre 1900, nous avons lu avec
@@ -1164,17 +1137,16 @@ J'étais là. Tout s'est passé très honnêtement. J'étais venu
 pour entendre l'abbé Denis, curieux de savoir ce qu'il oserait nous dire sur le « rôle social du christianisme ». Et je
 me proposais de lui donner la réplique, de l'inviter en termes courtois à nous commenter deux ou trois articles du
 Syllabus. Mais j'ai pu me rendre compte, dès l'abord, qu'un
-débat contradictoire n'élait pas nécessaire pour éclairer la
+débat contradictoire n'était pas nécessaire pour éclairer la
 religion des fidèles de l'Université populaire. Et je me suis
 réjoui de les entendre crier: « À bas la calotte! » Quand il
-s'agit de réfuter la doctrine du bayado, je goûte fort les objections présentées sous cette forme vigoureuse et sÿnthé-
-tique.
+s'agit de réfuter la doctrine du bayado, je goûte fort les objections présentées sous cette forme vigoureuse et synthétique.
 
 Je sais bien ce que vont nous dire les gazettes bourgeoises,
 ce que nous a dit Deherme avant-hier, lorsqu'il nous a présenté le citoyen-curé
 « A la Coopération des idées, comme son nom l'indique,,
 tout le monde a le droit de formuler sa pensée. On laisse
-chacun le soin de comparer les opinions en présence, d'en
+à chacun le soin de comparer les opinions en présence, d'en
 apprécier la valeur et de se faire une conviction raisonnée. »
 
 Là-dessus, Deherme nous a rappelé quelques phrases éloquentes d'un discours de Gabriel Séailles, et il en a conclu
@@ -1189,18 +1161,17 @@ sophismes des prétendus libéraux, et que son erreur risque
 de compromettre le succès de son œuvre?
 
 Il ne faut pas, en effet, que sous couleur de libéralisme,
-les cléricaux se paient notre tête, — füt-ce au prix de quelques actions d'un futur palais du peuple. Le prêtre qui nous
+les cléricaux se paient notre tête, — fût-ce au prix de quelques actions d'un futur palais du peuple. Le prêtre qui nous
 
-septième cahier de la deuxième série
 [p. 40] fait des avances nous invite à méditer la déclaration cynique de Veuillot: « Nous leur demandons la liberté parce
 qu'elle est dans leurs principes; nous la leur refusons, parce
 qu'elle n'est pas dans les nôtres. » Puisque nous sommes
-prévenus, tàächons de ne pas être dupes. Si cette phrase
+prévenus, tâchons de ne pas être dupes. Si cette phrase
 résume très exactement toute la politique cléricale, elle
 nous indique du même coup quelle attitude nous devons
 observer à l'égard du catholicisme. Cette attitude défiante
 et défensive n'est que trop justifiée. Puisque les cléricaux
-é ne veulent pas de la liberté, ils ne sauraient prétendre
+ne veulent pas de la liberté, ils ne sauraient prétendre
 qu'on la leur refuse. Ils se sont enlevé le droit de se plaindre. Comme le disait Ferry, dont j'aime à évoquer la mémoire, pour faire plaisir au Temps: « Il serait absurde et
 criminel d'avoir de la tolérance pour les intolérants. »
 Non seulement Deherme ne s'est pas conformé à son programme, comme il paraît le croire, mais encore il s'est mis
@@ -1219,7 +1190,7 @@ C'est pourquoi je me joins à Maurice Bouchor pour supplier Deherme de ne pas co
 Qu'il ouvre largement sa porte à ceux qui viennent lui apporter ou lui demander de la lumière; mais qu'il la ferme
 à ceux qui viennent pour souffler sur le flambeau. « A bas
 
-Sans doute il n'eût pas été sans élégance de dire à l'abbé
+la calotte! » signifie: « A bas l'éteignoir! » Sans doute il n'eût pas été sans élégance de dire à l'abbé
 Denis: —
 
 Admirez notre tolérance. Jamais vous n'auriez permis
@@ -1272,7 +1243,7 @@ mais habituel. Écrit par un universitaire il est déplorable. Je vous le dis en
 que la parole articulée est couverte par du bruit, par de
 la clameur inarticulée, quand même la parole serait
 celle de nos pires ennemis, et quand même la clameur
-serait de nos amis, pour qui sait voir au fond, c'estnous
+serait de nos amis, pour qui sait voir au fond, c'est nous
 qui sommes vaincus.
 Les symptômes se multiplient. Aveugle qui ne les
 voyez pas. Dans la Petite République datée du mercredi 9 janvier 1901 le même Universitaire écrit:!
@@ -1316,16 +1287,15 @@ Dans les communes où la municipalité est assez républicaine pour prendre les 
 des électeurs est assez républicaine pour en faciliter
 l'exécution.
 
-Que les anticléricaux fassent done le nécessaire.
+Que les anticléricaux fassent donc le nécessaire.
 
 Qu'on voie des frocs et des soutanes dans les cabarets les
 plus bruyants, dans les établissements les plus mal famés.
 
 Que tous les ivrognes arrêtés sur la voie publique se
 trouvent, comme par hasard, affublés d'une soutane. Que
-Vapparition d'une soutane excite dans le village, comme
+l'apparition d'une soutane excite dans le village, comme
 
-septième cahier de la deuxième série
 [p. 44] par enchantement, les hurlements des chiens et les huées
 des galopins.
 
@@ -1350,7 +1320,7 @@ faut voter oui ou non et donner de son vote des raisons.
 1° Notre cause nous autorise-t-elle à y sacrifier des innocents? Voilà sur quoi d'abord il faut se prononcer. Je
 compte nos otages. Puisque, n'est-ce pas? nous avons confiance dans la partialité de la justice militaire et que même
 un ministre de la guerre dreyfusard, lui ordonnant, par innovation, d'être effectivement une justice, ne serait pas
-obéi, le colonel Picquart, s'il arrive devantle conseil de guerre
+obéi, le colonel Picquart, s'il arrive devant le conseil de guerre
 qui le menace, recevra de deux à cinq ans de prison. Puisque
 nous comptons sur un jury nationaliste à Versailles, Emile
 Zola, qui n'aura pas dans sa poche un ordre écrit donné par
@@ -1393,11 +1363,10 @@ ne peut-il pas purger, par nous seuls, au milieu de nous,
 une peine plus redoutable qu'aucun code ne pourrait lui en
 infliger? Avez-vous déjà rencontré cet homme, dans une
 
-septième cahier de la deuxième série
 [p. 46] rue, l'œil fuyant et malgré tout inquiet, le dandinement de
 la démarche trop « crâne » pour n'être pas affecté?
-Cet homme, je vous le dis, a peur de se sentir reconnu, reconnu de ces passants, de ces enfants qu'il ne connaît nine
-ù reconnaît, lui, — et qui ont la conscience tranquille. Nous,
+Cet homme, je vous le dis, a peur de se sentir reconnu, reconnu de ces passants, de ces enfants qu'il ne connaît ni ne
+reconnaît, lui, — et qui ont la conscience tranquille. Nous,
 simples citoyens, de notre propre et légitime autorité, nous
 pouvons à nous tout seuls décider, et, par des portraits répandus, par des conférences, par une vaste publicité édificatrice, nous pouvons à nous tout seuls faire exécuter ce
 châtiment du général Mercier: que partout, que toujours il
@@ -1426,7 +1395,7 @@ qu'elle représente exactement la mentalité de vos prochains encyclopédistes. 
 [p. 47] tant, le plus important de vos jeunes encyclopédiques.
 Il est agrégé de philosophie. Reçu premier, je crois.
 Il est l'un des quatre auteurs de l'histoire des variations
-de l'État-Major. y aurait à écrire une lamentable
+de l'État-Major. Il y aurait à écrire une lamentable
 histoire des variations des auteurs et des lecteurs de
 l'histoire des variations de l'État-Major. Enfin c'est
 quelqu'un dont M. François Simiand a la plus haute opinion. Dans la revue blanche du premier février 1901,
@@ -1436,23 +1405,20 @@ répète que l'auteur a de hautes ambitions et vous me
 direz si votre conscience d'honnête homme est rassurée.
 Saisis, bon gré mal gré, de la question par le vote de la
 Chambre qui impose à leur attention, dans tous les coins
-- du pays, les grandes affiches blanches portant le discours
+du pays, les grandes affiches blanches portant le discours
 de M. Waldeck-Rousseau, les électeurs vont-ils s'initier
-la controverse subtile des jurisconsultes, prendre parti
+à la controverse subtile des jurisconsultes, prendre parti
 pour ou contre « la cause ou l'objet contraire à l'ordre puble et avoir une opinion précise sur le droit commun ou
 le droit d'exception applicable aux congrégations religieuses?
 Leur jugement, sans doute, sera moins technique et plus
-- simple. Les uns jugeront que « la République » déclare la
-guerre à « la Religion c'est-à-dire à leur religion, au catholicisme. Les autres jugeront que « l'Esprit moderne »
-entame une nouvelle lutte avec « l'Esprit du passé ». Faut-,
-il respecter ou bien faut-il, une fois de plus, essayer d'entraverde catholicisme militant en France? Voilà la question sur laquelle se comptera la majorité.
+simple. Les uns jugeront que « la République » déclare la
+guerre à « la Religion », c'est-à-dire à leur religion, au catholicisme. Les autres jugeront que « l'Esprit moderne »
+entame une nouvelle lutte avec « l'Esprit du passé ». Faut-il respecter ou bien faut-il, une fois de plus, essayer d'entraver «le catholicisme militant en France? Voilà la question sur laquelle se comptera la majorité.
 Les députés peut-être nuancent un peu davantage leur
 jugement, et peut-être s'arrêtent un peu plus à des scrupules de doctrine, par conscience illusoire de législateurs
 dont le grossier empirisme s'imagine volontiers être et développer un système rationnel de principes. Mais, en gros,
 les députés représentent assez exactement le simplisme des
 électeurs.
-
-septième cahier de la deuxième série
 
 [p. 48] Que nous en ayons regret ou non, il ne dépend pas de
 M. Waldeck-Rousseau que la volonté démocratique, dont,

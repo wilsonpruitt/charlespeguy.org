@@ -33,12 +33,12 @@ Il eut la passion des sciences mathématiques, physiques,
 des arts et métiers. Connaître pour aimer fut l'effort de
 sa vie entière. Il aimait les hommes et les œuvres pacifiques des hommes. Il forma le grand dessein de mettre
 septième cahier de la deuxième série
-[p. 66] en honneur les métiers manuels abaïissés par les aristocraties militaires, civiles et religieuses. L'Encyclopédie, dont il conçu le plan avec génie et dont il poursuivit l'exécution si courageusement, l'Encyclopédie est
+[p. 66] en honneur les métiers manuels abaissés par les aristocraties militaires, civiles et religieuses. L'Encyclopédie, dont il conçu le plan avec génie et dont il poursuivit l'exécution si courageusement, l'Encyclopédie est
 le premier grand inventaire du travail fourni par le
 prolétariat à la société. Et cet inventaire, avec quel
 zèle, quelle ardeur, quelle conscience Diderot et ses
 collaborateurs prirent soin de le dresser, c'est ce que le
-prospectus de Encyclopédie nous fait connaitre.
+prospectus de Encyclopédie nous fait connaître.
 
 On s'est adressé, y est-il dit, aux plus habiles —
 ouvriers — de Paris et du royaume; on s'est donné la
@@ -46,7 +46,7 @@ peine d'aller dans leurs ateliers, de les interroger,
 d'écrire sous leur dictée, de développer leurs pensées,
 d'en tirer les termes propres à leurs professions, d'en
 dresser des tables et de les définir, de converser avec
-ceux de qui on avait obtenu des mémoires, et (précaution presque indispensable) de rectifier dans de longset
+ceux de qui on avait obtenu des mémoires, et (précaution presque indispensable) de rectifier dans de longs et
 fréquents entretiens avec les uns ce que d'autres avaient
 imparfaitement, obscurément et quelquefois infidèlement
 exprimé.
@@ -60,12 +60,12 @@ aux yeux.
 
 Citoyens,
 
-l'heure où les ennemis coalisés de la science, de la
+A l'heure où les ennemis coalisés de la science, de la
 paix, de la liberté s'arment contre la République et
 menacent d'étouffer la démocratie sous le poids de tout
 ce qui ne pense pas ou ne pense que contre la pensée,
 
-è [p. 67] vous avez été bien inspirés en rappelant, pour l'honorer,
+[p. 67] vous avez été bien inspirés en rappelant, pour l'honorer,
 
 la mémoire de ce philosophe qui enseigna aux hommes
 le bonheur par le travail, la science et l'amour et qui,
@@ -84,21 +84,20 @@ où le préjugé les a tenus si longtemps. »
 
 Voilà donc au milieu du dix-huitième siècle, les métiers
 honorés, chose étrange, nouvelle, merveilleuse. Les
-traditionnels. Et Diderot leur crie: Relevez-vous. Vous
+artisans demeurent humblement courbés sous les dédains traditionnels. Et Diderot leur crie: Relevez-vous. Vous
 ne vous croyez méprisables que parce qu'on vous a méprisés. Mais de votre sort dépend le sort de l'humanité
 tout entière. Diderot a inséré dans l'Encyclopédie la
 définition que voici de l'ouvrier manuel, du journalier
 « Journalier, ouvrier qui travaille de ses mains et
 qu'on paye au jour la journée. Cette espèce d'hommes
 
-forme la pius grande partie d'une nation; c'est son sort
+forme la plus grande partie d'une nation; c'est son sort
 qu'un bon gouvernement doit avoir principalement en
 vue. Si le journalier est misérable, la nation est misérable. »
 
 Est-ce trop de dire après cela que Diderot dont nous
 célébrons aujourd'hui la mémoire, Diderot mort depuis
 
-septième cahier de la deuxième série
 [p. 68] cent seize ans, nous touche de très près, qu'il est des
 nôtres, un grand serviteur du peuple, un défenseur du
 prolétariat, j'oserai dire, en prenant le mot dans une
@@ -110,7 +109,7 @@ nature même des choses et les conditions de la vie l'ordonnent et la préparent
 avec l'inflexible rigueur d'une construction géométrique.
 Le Socialiste (1) du 5 août publiait dans sa Semaine
 le commentaire suivant
-Les journaux « socialistes » ont fait les honneurs de leurs +4
+Les journaux « socialistes » ont fait les honneurs de leurs
 colonnes au panégyrique de Diderot prononcé par le
 « socialiste » Anatole France.
 Le discours est joli. IL s'y trouve une belle citation, où
@@ -125,13 +124,13 @@ Ce qui est seulement insupportable, c'est de transformer
 l''admirable ouvrier de l'Encyclopédie, l'un des plus puissants artisans de la révolution bourgeoise, en « défenseur
 du prolétariat ».
 
-Nos anciens abonnés se rappellent que le Socialiste est l'organe
+(1) Nos anciens abonnés se rappellent que le Socialiste est l'organe
 officiel du Parti Ouvrier Français.
 
-[p. 69] Quand c'est précisément l'essor de l'industrie, à
-prise de possession du pouvoir politique par le Tiers, qui
+[p. 69] Quand c'est précisément l'essor de l'industrie, dû à
+la prise de possession du pouvoir politique par le Tiers, qui
 a achevé de dégager du milieu économique le type de
-« l'ouvrier libre entièrement séparé des moyens de production et ne vivant exclusivement que du travail de ses
+« l'ouvrier libre », entièrement séparé des moyens de production et ne vivant exclusivement que du travail de ses
 bras.
 
 Confondre avec le mouvement « socialiste » la préparation de la victoire de la bourgeoisie révolutionnaire, qui seule
@@ -159,7 +158,6 @@ pris l'esquisse des machines et des outils; on n'a rien
 omis de ce qui pouvait les montrer distinctement aux
 yeux.
 
-septième cahier de la deuxième série
 [p. 70] Mais ce travail, — celui de d'Alembert lui-même
 tout considérable qu'il est, l'est beaucoup moins que
 celui de M. Diderot, mon collègue. Il est auteur de la
@@ -173,7 +171,7 @@ lira bientôt les noms, ou sur les connaissances qu'il a
 métiers qu'il s'est donné la peine de voir, et dont
 quelquefois il a fait construire des modèles pour les
 étudier plus à son aise. À ce détail qui est immense,
-et dont il s'est acquitté avec beaucoup de soin, ilena
+et dont il s'est acquitté avec beaucoup de soin, il en a
 joint un autre qui ne l'est pas moins, —
 Enfin les noms de ces amateurs et ouvriers
 .. M. Le Romain, ingénieur en chef de l'île de la Grenade, a donné toutes les lumières nécessaires sur les
@@ -224,11 +222,10 @@ sur l'art du gazier qu'il exerce.
 
 M. Barrat, ouvrier excellent dans son genre, a monté
 
-septième cahier de la deuxième série
 et démonté plusieurs fois, en présence de M. Diderot,
 le métier à bas, machine admirable.
 
-des lumières sur la bonneterie.
+M. Pichard, marchand fabricant bonnetier, a donné des lumières sur la bonneterie.
 MM. Bonnet et Laurent, ouvriers en soie, ont monté
 et fait travailler, sous les yeux de M. Diderot, un
 métier à velours, etc., et un autre en étoffe brochée: on
@@ -241,20 +238,19 @@ M. Fournier, très habile fondeur de caractères d'imprimerie, en a fait autant 
 M. Favre a donné des mémoires sur la serrurerie,
 taillanderie, fonte des canons, etc., dont il est bien
 instruit.
-Mallet, potier d'étain, à Melun, n'a rien laissé
-désirer sur la connaissance de son art.:.
+M. Mallet, potier d'étain, à Melun, n'a rien laissé
+à désirer sur la connaissance de son art.:.
 
 M. Hill, Anglais de nation, a communiqué une verrerie
 anglaise exécutée en relief et tous ses instruments,
 avec les explications nécessaires.
 
-de Puisieux, Charpentier, Mabile et de Vienne
+MM. de Puisieux, Charpentier, Mabile et de Vienne
 ont aidé M. Diderot dans la description de plusieurs
 arts. M. Eidous a fait en entier les articles de maréchalerie et de manège, et M. Arnauld, de Senlis, ceux
 qui concernent la pêche et la chasse.
 
-Enfin, un grand nombre d'autres personnes bien in-,
-tentionnées ont instruit M. Diderot sur la fabrication
+Enfin, un grand nombre d'autres personnes bien intentionnées ont instruit M. Diderot sur la fabrication
 des ardoises, les forges, la fonderie, refenderie, tréfi-
 Ce cahier a été composé par des ouvriers syndiqués
 

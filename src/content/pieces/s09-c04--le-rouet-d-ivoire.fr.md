@@ -15,8 +15,8 @@ dans nos cinq premières séries, 1900-1904, un Si
 grand nombre de documents, de textes formant dossiers, de renseignements et de commentaires; — un
 si grand nombre de cahiers de lettres, — nouvelles,
 romans, drames, dialogues, poèmes et contes;
-si grand nombre de cahiers d'histoire et de philosophie; et ces documents, renseignements, textes,
-à dossiers et commentaires, ces cahiers de lettres,
+— un si grand nombre de cahiers d'histoire et de philosophie; et ces documents, renseignements, textes,
+dossiers et commentaires, ces cahiers de lettres,
 d'histoire et de philosophie étaient si considérables
 que nous ne pouvons pas songer à en donner ici
 l'énoncé même le plus succinct; pour savoir ce qui a
@@ -27,34 +27,32 @@ sommaire, 1900-1904, de nos cinq premières séries.
 Ce catalogue a été justement établi pour donner,
 autant qu'il se pouvait, une imag'e en bref, un raccourci,
 
-une idée abrégée, mais complète, de nos éditions anté-
-“ic ne nos cinq premières tout y est classé un
+une idée abrégée, mais complète, de nos éditions antérieures et de nos cinq premières tout y est classé
 dans l'ordre; il suffit de le lire pour trouver, à leur
 As références demandées.
-Ce caialogue, grand jésus, forme un cahier 1 #0
-ESA très épais de XI1+/08 pages très denses, marqué cinq
-RCA, nes; ce cahier comptait comme premier cahier de la
-ème série et nos abonnés l'ont reçu à sa date, le,
+Ce caialogue, grand jésus, forme un cahier
+très épais de XI1+/08 pages très denses, marqué cinq
+francs; ce cahier comptait comme premier cahier de la
+sixième série et nos abonnés l'ont reçu à sa date, le,
 Rois: à. ._
-2 octobre 1904, comme premier cahier de la sixième de.
+2 octobre 1904, comme premier cahier de la sixième
 série; toute personne qui jusqu'au 31 décembre 1905
-s'abonnait rétrospectivement à la sixième série le rece- ‘dé
-3 vait, par le fait même de son abonnement, en tête de la
+s'abonnait rétrospectivement à la sixième série le recevait, par le fait même de son abonnement, en tête de la
 série; nous l'envoyons contre un mandat de cinq francs #4
-toute personne qui nous en fait la demande. -
+toute personne qui nous en fait la demande.
 
 aux Cahiers de la Quinzaine
 Le présent petit index donne automatiquement pour tout volume et pour tout
 cahier indiqué :
 
-le numéro d'ordre de ce cahier dans
+a) le numéro d'ordre de ce cahier dans
 le classement général de nos collections
 complètes, le numéro d'ordre de la série
 étant naturellement composé en grandes
 capitales de romain et le numéro d'ordre
 du cahier lui-même, dans la série ainsi
 
-3 déterminée, en chiffres arabes, de sorte
+déterminée, en chiffres arabes, de sorte
 que par exemple doit évidemment se
 lire dix-septième cahier de la cinquième
 
@@ -67,31 +65,30 @@ défaut, la date du cahier même;
 le prix actuel; A ;
 
 quand il y a lieu, @est-à-dire pour nos
-éditions antérieures pour nos cinq premières séries, la page du catalogue analytique sommaire où ce cahier se trouve
+éditions antérieures et pour nos cinq premières séries, la page du catalogue analytique sommaire où ce cahier se trouve
 catalogué.
-Émile Moselly, — l'aube fraternelle, Yarrivée, au camp,
-— — Jean des Brebis ou le livre de la misère (V-15,
+Émile Moselly, — l'aube fraternelle, l'arrivée, au camp,
+au fort (IV-2, jeudi 23 octobre igo2 un franc 176 — — Jean des Brebis ou le livre de la misère (V-15,
 mardi 26 avril 1904, un cahier épuisé, n'est plus mis en
 vente que dans les collections complètes de la cinquième
 — — Les retours, — les haleurs, le soldat (VII-19, mardi
 
-Note du gérant. — De ce petit index résulte que le
-Jean des Brebis ou le livre de la misère est sensible-
-. ment épuisé dans les éditions des Cahiers; les quelques
-a exemplaires quien restent sont incorporés aux quelques NS.
-« collections complètes qui nous restent de la cinquième
-sérieet ne sont plus mis en vente que dans ces collec-
+24 juillet 1906 deux francs Note du gérant. — De ce petit index il résulte que le
+Jean des Brebis ou le livre de la misère est sensiblement épuisé dans les éditions des Cahiers; les quelques
+exemplaires quien restent sont incorporés aux quelques
+collections complètes qui nous restent de la cinquième
+série et ne sont plus mis en vente que dans ces collec-
 À À De l'annonce qui suit il résulte que le Jean des Brebis
 vient de paraître pour sa deuxième édition chez Plon-
-. Nourrit et Compagnie éditeurs; cette édition est désormais en vente à la librairie des cahiers et c'est la seule 1188
+Nourrit et Compagnie éditeurs; cette édition est désormais en vente à la librairie des cahiers et c'est la seule 1188
 qui y soit en vente; je me permets de recommander à
 ceux de nos abonnés nouveaux qui n'auraient pas le
 cahier de vouloir bien commander le volume à M. André
-Bourgeois. »
-A Je saisis avec empressement et avec beaucoüp de
+Bourgeois.
+Je saisis avec empressement et avec beaucoup de
 plaisir cette occasion de remercier personnellement -
 ne M. Mainguet dont j'ai apprécié, dans la préparation
-que nous avons faite en commun de cette seconde édition, 1%
+que nous avons faite en commun de cette seconde édition,
 toute la haute et courtoise bonne confraternité; que le
 respecté président du Cercle de la librairie veuille
 bien recevoir ici les remerciements respectueux d'un
@@ -101,70 +98,65 @@ Jeter vin fit
 en vente à la librairie des cahiers
 Évxe Moserzy. — Terres Lorraines, — chez Plon A
 trois francs cinquante —
-La vie Lorraine, — à la librairie nationale Ut,
-Me — — Jean des Brebis ou le livre de la misère, —
+La vie Lorraine, — à la librairie nationale deux francs — — Jean des Brebis ou le livre de la misère, —
 chez Plonet Nourrit........... trois francs cinquante de
 
 A. à mon maître de littérature française
 
 « Quand je déposai la pourpre de l'enfance, quand je
-suspendis ma bulle au cou des Lares familiers, à l'heure À
-où la vie hésite et s'assied aux carrefours, je vins me À
-réfugier vers toi: pour accueillir mes tendres années, A
+suspendis ma bulle au cou des Lares familiers, à l'heure
+où la vie hésite et s'assied aux carrefours, je vins me
+réfugier vers toi: pour accueillir mes tendres années,
 tu ouvris la robe de Socrate. »
-Ainsi parle le poète Perse philosophe Cornutus,
+Ainsi parle le poète Perse au, philosophe Cornutus,
 É dans des vers encore tout vibrants d'une émotion que
 les ans n'ont point refroidie. Et moi aussi, 6 mon cher
-maître, je quittai les Pénates enfumés, et le petit en-
-3 clos lorrain, où poussaient quelques groseilliers et le
+maître, je quittai les Pénates enfumés, et le petit enclos lorrain, où poussaient quelques groseilliers et le
 buis séculaire, dont mes mains d'enfant arrachaient les
-L., brins, au jour sacré des Rameaux. Et je trouvai près Kw:
-de vous la même bienveillance et la méme douceur. “1
-ù Aubes délicieuses: jamais plus larges espoirs ne se le-
-1 vèrent à l'horizon. Vous compreniez si bien vos étu-
-En diants ! Audaces romantiques, naïfs paradoxes,
+brins, au jour sacré des Rameaux. Et je trouvai près
+de vous la même bienveillance et la méme douceur.
+Aubes délicieuses: jamais plus larges espoirs ne se levèrent à l'horizon. Vous compreniez si bien vos étudiants ! Audaces romantiques, naïfs paradoxes,
 É maladroits où se révélait l'admiration ingénue des
-E..: maîtres, vous accueilliez tout avec sympathie. Nul plus
-que vous, dans l'Université, ne sut étre un éducateur Le
+maîtres, vous accueilliez tout avec sympathie. Nul plus
+que vous, dans l'Université, ne sut étre un éducateur
 incomparable. Votre bonté ne connaissait pas l'ironie,!
 10 car vous saviez bien qu'il est des sensibilités adolescentes, À
-EN qui se brisèrent, comme un pur cristal, au seul bruit à À
-à d'un éclat de rire.
+EN qui se brisèrent, comme un pur cristal, au seul bruit
+d'un éclat de rire.
 A l'heure où une ombre, tombant des cimes inconnues,
-12.: voile lentement à mes yeux la joie du chemin, et la haie
+voile lentement à mes yeux la joie du chemin, et la haie
 É 4: chantante, et le tumulte de la vie, je viens pieusement,
 6 mon cher maître, vous offrir toute mon enfance.
 
 le rouet d'ivoire (4
-[p. 19] Le toit sur ma tête s'étend, profond comme la voûte LA
-du ciel nocturne: les trous des gouttières resplendissent à
-; » comme des astres. Sous la charpente dressant ses ais
-monstrueux, des pans d'ombre croulent, coupés de rais Rue
+[p. 19] Le toit sur ma tête s'étend, profond comme la voûte
+du ciel nocturne: les trous des gouttières resplendissent
+comme des astres. Sous la charpente dressant ses ais
+monstrueux, des pans d'ombre croulent, coupés de rais
 lumineux où dansent des myriades d'atomes.
-C'est le grenier, dans la maison de mon grand-père. “4
+C'est le grenier, dans la maison de mon grand-père.
 Petit Parisien, transporté soudainement d'une chambre: À
 claire sur les quais, dans la maison lorraine qui enferme
-à dans ses racoïns des profondeurs ténébreuses, je marche
-avec ravissement à la découverte du monde. à
-J'avance à tâtons, si petit, dans l'immensité des terres 0%
+dans ses racoïns des profondeurs ténébreuses, je marche
+avec ravissement à la découverte du monde.
+J'avance à tâtons, si petit, dans l'immensité des terres
 inconnues.
 Jamais matelot d'Ulysse, abordant au pays des Cimmériens, où tourbillonnent dans la brume les âmes
 avides de sang, ne ressentit plus de terreur. Les gerbes
 d'avoine et de blé, entassées sur le trézeau, découpent
-ù dans Pair les silhouettes d'immenses promontoires. Je À
-É les tourne avec émotion, le cœur ravi par les grands
+dans Pair les silhouettes d'immenses promontoires. Je
+les tourne avec émotion, le cœur ravi par les grands
 espaces libres, où s'étale une mer de lumière.
-É Une trouble, un grand filet de pêche, tendu sur ti.
+Une trouble, un grand filet de pêche, tendu sur
 une fourche de bois, semble le travail d'une araignée
 
-gigantesque. …
+gigantesque.
 
 Mon âme toute neuve s'effare, et goûte, dans ce frisson
-de terreur, l'enivrement de la vie. LE:
+de terreur, l'enivrement de la vie.
 
 Dans un coin dort une chose oubliée.
 
-le rouet d'ivoire
 [p. 20] C'est le rouet de ma grand-mère, vieux rouet d'ivoire
 et de buis, qu'on a mis au rancart, depuis qu'on ne file
 plus le chanvre. Sous une couche de poussière transparaissent des incrustations de nacre, des vols d'oiseaux
@@ -173,7 +165,7 @@ Il entra dans la maison avec le ménage de l'épousée;
 il fila les heures laborieuses, et maintenant il meurt, de
 la mort lente des choses.
 Pourtant il semble prêt pour quelque tâche; il porte
-, encore le godet de fer blanc où la fileuse trempe son
+encore le godet de fer blanc où la fileuse trempe son
 doigt pour amenuiser le fil; et la quenouille, légère
 comme une hampe de roseau, sous les toiles d'araignée
 qui la chargent, attend la main de quelque fée.
@@ -186,28 +178,28 @@ entendre une chanson monotone comme un chevrotement d'aïeule.
 O rouet du passé, dévide lentement le fil brillant de
 ma jeunesse!
 
-[p. 21] la cheminée lorraine Le
+[p. 21] la cheminée lorraine
 Les cheminées lorraines sont l'âme des logis froids,
 balayés par les vents.
 La vie du foyer s'y abrite, la vie précaire qui lutte
 contre l'hiver. Un Christ de cuivre les surmonte, qu'on
 ne met jamais à l'encan. Elles sont si hautes qu'un
-homme tient aisément debout sous leur manteau. La De
-pierre se couvre d'un suintement humide quand le temps #10
+homme tient aisément debout sous leur manteau. La
+pierre se couvre d'un suintement humide quand le temps
 va changer.
-À Cheminées pauvres, dont l'âtre croule, où sifile un feu
-1 de bois vert; cheminées riches, qui étalent des chapelets: #3
+Cheminées pauvres, dont l'âtre croule, où sifile un feu
+de bois vert; cheminées riches, qui étalent des chapelets: #3
 À Toute mon enfance a tenu sous la cheminée lorraine.
 Dehors, il fait froid. Des bruits mystérieux ébranlent
 la maison, sortant des murs épais comme des murs de
 forteresse. On dit que les bœufs du voisin font ce
 ; vacarme, en soulevant la crèche avec leurs cornes
-mais j'aime mieux rêver de brigands, de prisonniers, “pal
+mais j'aime mieux rêver de brigands, de prisonniers,
 d'aventures, tandis que les chocs étranges semblent
 vibrer au cœur de la maison.
 J'ai peur.
-Au milieu de l'ombre qui grouille dans les coins, la 5%
-( 6 cheminée projette sur le plancher un rond de clarté
+Au milieu de l'ombre qui grouille dans les coins, la
+cheminée projette sur le plancher un rond de clarté
 dansante. Éclairées par la réverbération, deux figures ‘oh
 surgissent, étrangement précises dans la grisaille des
 souvenirs.
@@ -215,48 +207,42 @@ Le Le grand-père et la grand-mère.
 
 [p. 22] Deux vieux aux figures ratatinées, aux gestes lents,
 
-aux paroles sentencieuses. Grand-mère ticote: les NY" à.
+aux paroles sentencieuses. Grand-mère ticote: les
 aiguilles vont et viennent, entre ses doigts. Parfois elle on
 .s'interrompt, pose son ouvrage sur ses genoux, et me va]
-44 coule un regard par dessus ses lunettes. Elle parle du 2e
-44 temps passé, de son village, des rondioli. Et le coupion, CARE
-la lampe lorraine, pendue à la cheminée par une cré-
-à À maillère de fer, jette sur la scène une lueur qui tremble. #1
-Attirante est la vie de la flamme, avec ses cavernes Let
-10 d'or s'ouvrant dans les braises, ses palais bizarres Je
-5 envolés subitement. Les moindres bruits sont prophéti-
-4 ques: une bûche éclate, comme un pétard; une fusée
-136 de feu jaillit dans un sifflement prolongé; et la vieille ‘fs
-grand-mère lève le doigt et dit tout bas: « Écoutez done
-‘Ne le feu, nous aurons bientôt des nouvelles. » 2} 2)
+44 coule un regard par dessus ses lunettes. Elle parle du
+temps passé, de son village, des rondioli. Et le coupion, CARE
+la lampe lorraine, pendue à la cheminée par une crémaillère de fer, jette sur la scène une lueur qui tremble.
+Attirante est la vie de la flamme, avec ses cavernes
+d'or s'ouvrant dans les braises, ses palais bizarres Je
+5 envolés subitement. Les moindres bruits sont prophétiques: une bûche éclate, comme un pétard; une fusée
+136 de feu jaillit dans un sifflement prolongé; et la vieille
+grand-mère lève le doigt et dit tout bas: « Écoutez donc
+le feu, nous aurons bientôt des nouvelles. » 2} 2)
 de Première révélation du mystère qui bat de ses vagues
 la vie humaine.
 Dans l'âtre reposent des objets familiers: le cramail:
 où l'on pend la marmite du cochon, la taque de fonte
 10 historiée, le soufllet, un vieux canon de fusil. Grand- es
 père y sifflote des airs, promenant ses doigts sur le
-tube comme sur une clarinette. Les ustensiles parlent Hot
-un langage rassurant, évoquent le repos, la soupe …
-1 chaude, devant le coquemar de terre brune qui ron- Ée.
-ronne, le ventre enfoui dans la cendre. à Eur
-à ne L'enfant comprend les voix des choses: il discerne à (
-:1 dans leur inertie des volontés sommeillantes. Les meu- A
-bles sont les génies tutélaires de la maison. La grande
+tube comme sur une clarinette. Les ustensiles parlent
+un langage rassurant, évoquent le repos, la soupe
+chaude, devant le coquemar de terre brune qui ronronne, le ventre enfoui dans la cendre. à Eur
+à ne L'enfant comprend les voix des choses: il discerne
+dans leur inertie des volontés sommeillantes. Les meubles sont les génies tutélaires de la maison. La grande
 armoire bruit doucement, exhalant le souflle des coings
 et des pommes crapies, qui mûrissent sur les rayons.
 L'horloge aussi vit étrangement, tandis que le disque
-À de son balancier passe et repasse devant la fenêtre
+de son balancier passe et repasse devant la fenêtre
 
-4 [p. 23] ronde. Elle parle, elle radote, elle chante comme un
-4 ù bon ouvrier qui fait sa tâche, éparpillant la poussière du temps sur les chaises de boïs et sur la maïe où
+[p. 23] ronde. Elle parle, elle radote, elle chante comme un
+bon ouvrier qui fait sa tâche, éparpillant la poussière du temps sur les chaises de bois et sur la maïe où
 
 l'on pétrit le pain.
 
-Mais grand-père se penche vers moi. À
-; Bonne face de vigneron lorrain, dont les lèvres, rasées
-soigneusement, dessinent le modelé de leur bonté sou-
-
-À riante: sa chemise de toile est gaufrée de plis à l'ancienne mode. Il fume sa pipe à petits coups, et passant de
+Mais grand-père se penche vers moi.
+Bonne face de vigneron lorrain, dont les lèvres, rasées
+soigneusement, dessinent le modelé de leur bonté souriante: sa chemise de toile est gaufrée de plis à l'ancienne mode. Il fume sa pipe à petits coups, et passant
 
 sa main sur ma tête, murmure entre ses dents: la
 « Fins cheveux, fin esprit. »
@@ -264,19 +250,19 @@ Il se baisse, prend un charbon, et le pose sur sa
 pipe. IL recommence le jeu, savourant ma stupeur
 comme une chose rare. Pauvre main de vieux, usée,
 
-calleuse, racornie, j''éprouve en y songeant un serre- Le
+calleuse, racornie, j''éprouve en y songeant un serrement
 
-ment de cœur!
+de cœur!
 
-Les cheminées lorraines sont l'âme des logis froids, à
-balayés par les vents. Toute une vie y tient, depuis la a
-naissance jusqu'à la mort. Heureux celui qui abrite A
+Les cheminées lorraines sont l'âme des logis froids,
+balayés par les vents. Toute une vie y tient, depuis la
+naissance jusqu'à la mort. Heureux celui qui abrite
 
 ses rêves d'adolescent, ses songeries de vieillard sous
 
 le même manteau de pierre brune! O mes enfants, À
 
-puisque nos vies sont des lueurs d'un instant au sein à
+puisque nos vies sont des lueurs d'un instant au sein
 
 de l'ombre infinie, serrez-vous contre moi pour écouter
 
@@ -284,7 +270,7 @@ les récits du vieux temps, sous la cheminée lorraine
 
 Quand l'automne ramène son cortège de bises hurlantes, quand les chdânettes des toits fouettent le pavé
 de leurs trombes, quand des souffles froids rôdent
-. dans la maison, comme si les bêtes de la nuit collaient!
+dans la maison, comme si les bêtes de la nuit collaient!
 
 ne [p. 24] leur museau au bas des portes et reniflaient avidement,
 alors un chant, frileux et triste, se.lève au fond de sue
@@ -293,91 +279,86 @@ k. flamme, les frotte avec satisfaction, puis il échafaude
 4 les ételles de hêtre qu'il prend dans la charpagne. a
 nel Soudain il lève le doigt et dit mystérieusement: De
 « Écoute le cri-cri! » en
-Oh! la musique de songe! L'âtre s'emplit de ce à
+Oh! la musique de songe! L'âtre s'emplit de ce
 grelot métallique, qui verse une sorte d'assoupissement sur les ustensiles familiers, le cramail noir de
-1 suie, le coquemar qui ronronne, le sphinx du chenet
-54 enfoui dans la cendre. La clameur géante de la rafale
-saisit ce bruissement, l'emporte, l'anéantit. Mais le sil:
-4! frisson sonore repart, inlassable, monotone, comme un a
-0 murmure de vie obstinée, tandis que la pluie d'argent DAS:
+suie, le coquemar qui ronronne, le sphinx du chenet
+enfoui dans la cendre. La clameur géante de la rafale
+saisit ce bruissement, l'emporte, l'anéantit. Mais le
+frisson sonore repart, inlassable, monotone, comme un
+murmure de vie obstinée, tandis que la pluie d'argent DAS:
 1 4 1 s'éparpille dans le crépitement des bûches, et la splendeur rouge de la flamme.
 Ce bruit, qu'accompagne la chanson du rouet, semble:
 à à traduire la vie des maîtres, leur chevrotement de vieux,
-, le dur travail de la terre.
+le dur travail de la terre.
 Durant le jour, le cri-cri se tait.
-É Je cherchais souvent à le surprendre, m'avançant dans
-4 ses profondeurs du placard ouvert derrière la taque, où A.
-7 l'on mettait sécher les sabots et les bamboches, quand
-"4 on avait couru, sous la pluie, dans les friches. Le bruit 15120
-ù.. crissait sous mes mains tâtonnantes, se dérobaït soudain, repartait d'un bond, comme une sauterelle déten-;
-
-à dant ses pattes, dans les seigles.:
+Je cherchais souvent à le surprendre, m'avançant dans
+4 ses profondeurs du placard ouvert derrière la taque, où
+l'on mettait sécher les sabots et les bamboches, quand
+on avait couru, sous la pluie, dans les friches. Le bruit
+crissait sous mes mains tâtonnantes, se dérobait soudain, repartait d'un bond, comme une sauterelle détendant ses pattes, dans les seigles.:
 Alors ma jeune imagination vagabondant évoquait
 un animal chimérique; il avait les ailes frémissantes
 4 bleuâtres de la libellule, les antennes soyeuses, les yeux
 
-[p. 25] d'émail noir des sphinx, qui palpitent autour des gueules a
-4 de loup et des hémérocalles!
-; Mai$ grand-père dit un soir: (1
-( « Décidément, le cri-cri chante trop fort; on ne s'en-
-.__ tend plus: nous allons l'échauder, pour voir. » (
-On versa sur la taque l'eau bouillante du coquemar. ds.
-Le cri-cri se tut. La taque levée, on aperçut un grouillement de bestioles noires au ventre mou, mortes, flottant #1 à
+[p. 25] d'émail noir des sphinx, qui palpitent autour des gueules
+de loup et des hémérocalles!
+; Mai$ grand-père dit un soir:
+« Décidément, le cri-cri chante trop fort; on ne s'entend plus: nous allons l'échauder, pour voir. » (
+On versa sur la taque l'eau bouillante du coquemar.
+Le cri-cri se tut. La taque levée, on aperçut un grouillement de bestioles noires au ventre mou, mortes, flottant
 tristement sur l'eau, parmi les poussières de la cendre.
 Premier avertissement donné par la vie!
-4; Avec une ironie hautaine, elle semble livrer son secret Le
+Avec une ironie hautaine, elle semble livrer son secret
 à l'enfant, simplement, du premier coup.
 ne Marche, petit, poursuis ta dure destinée d'homme.
 Que les musiques du chemin fassent naître en toi des
-ï visions de fleurs plus larges, de soleils plus éclatants,
-toujours elle se chargera de te mater d'une poigne vigou-
-l. reuse; elle prendra tes joies pour les meurtrir, tes rêves
-4 pour les rapetisser, et ouvrant sa main contenant des
+visions de fleurs plus larges, de soleils plus éclatants,
+toujours elle se chargera de te mater d'une poigne vigoureuse; elle prendra tes joies pour les meurtrir, tes rêves
+pour les rapetisser, et ouvrant sa main contenant des
 cadavres de bestioles, elle te dira toujours: « Voilà
 l'idéal que tu chantais. » Me
 Le jour décroît lentement. Dans le ciel, les toits,
-: s'assoupissent. C'est l'heure où les souliers ferrés des
+s'assoupissent. C'est l'heure où les souliers ferrés des
 garçons sonnent sur les planches du grenier, quand ils
 glissent le foin dans le râtelier des vaches.
 Seule la trémie d'un van, secouée au fond d'une
-1 grange, sème dans le silence son tic tac menu.
+grange, sème dans le silence son tic tac menu.
 Une vague terreur palpite dans le soir. Les escabeaux,? “3 “te
 À les chaises de bois massif, la mâie où l'on pétrit le pain
 
 É [p. 26] sont accroupis comme des animaux fantastiques. Des.
-choses grouillent étrangement dans les coïns ténébreux,
+choses grouillent étrangement dans les coins ténébreux,
 animées par la lueur dansante du foyer. La silhouette
-connue de la grand-mère, penchée sur la marmite, goû- de
-tant la soupe et prenant une pincée de sel dans le saloir,
-n'arrive pas à dissiper cette impression d'épouvante. NE
-) C'est l'heure où l'on allume les lanternes. Alors les
-ombres s'éveillent sur les grands espages blancs des
+connue de la grand-mère, penchée sur la marmite, goûtant la soupe et prenant une pincée de sel dans le saloir,
+n'arrive pas à dissiper cette impression d'épouvante.
+C'est l'heure où l'on allume les lanternes. Alors les
+ombres s'éveillent sur les grands espaces blancs des
 murs. Les unes dessinent des nez grotesques dans des
 visages sans yeux, des mâchoires monstrueuses dont
-10 on entend presque le claquement; elles surgissent de
+on entend presque le claquement; elles surgissent de
 la paroi par une sorte de prodige, grandissent soudain,
 montent jusqu'au plafond. D'autres, impalpables, effleurent à peine la blancheur du mur de leur frôlement;
 elles jouent, se pourchassent, se recouvrent, comme
 deux papillons voltigeant sur les luzernes chaudes.
-Un garçon atteignit sur la cheminée la lanterne d'écurie, et l'aïluma.
+Un garçon atteignit sur la cheminée la lanterne d'écurie, et l'alluma.
 Alors j'étendis les bras, ayant au cœur un éblouissement. J'agitai des mains tremblantes devant la clarté,
 ravi par la vue de cet astre descendu du ciel, ce soir-là.
 Derrière la vitre de corne, la petite flamme rayonnait,
 et nos gens riaient de ma stupéfaction, tandis que le
-garcon, prolongeant le jeu, à deux pouces de mon nez
+garçon, prolongeant le jeu, à deux pouces de mon nez
 balançait la lanterne.
 — Mon Dieu, que cet enfant est bête! dit grand-mère.
-, — Faudra lui en acheter une demain, répondit grand-
+— Faudra lui en acheter une demain, répondit grand-
 Hères tu
 Jeus la lanterne toute neuve, avec ses petites vitres
 de corne et son anneau de fer-blanc; et, bien qu'elle
 ne fût pas allumée, je la regardais avec adoration.
 Premiers hommes, que la terreur soulevait de vos lits
 
-[p. 27] de feuilles, la lumière du jour s'éteignant; qui erriez à
+[p. 27] de feuilles, la lumière du jour s'éteignant; qui erriez
 dans la nuit, poussiez des cris de terreur, sentant sur:
 votre' échine le souffle des grands fauves, j'éprouve
-quelque chose de vos terreurs ancestrales. À
+quelque chose de vos terreurs ancestrales.
 Ainsi la vie d'un enfant recommence la vie des
 hommes.
 un grand voyage
@@ -385,8 +366,7 @@ Grand-père a dit: « Petit, viens tirer du vin à la
 cave. »
 La porte franchie, nous sommes dans la région
 d'épouvante. Les ténèbres retombent lourdement; l'air
-même semble épais, hostile, recélant dans ses pro-;
-fondeurs des dangers embusqués. De toutes les forces
+même semble épais, hostile, recélant dans ses profondeurs des dangers embusqués. De toutes les forces
 de ma petite main, je me cramponne à la grosse main
 calleuse, dont le rude contact fait passer en moi une
 sorte de confiance.
@@ -396,116 +376,114 @@ Le mystère hante l'écurie qui précède la cave. Parfois
 un fétu de paille luit dans la litière comme un brin d'or,
 et s'allume d'une lueur inexplicable. Dans la nuit dansent
 des flammes verdâtres, aux clartés diaboliques, les yeux
-: des chats que notre passage a dérangés dans leur chasse
-; aux souris. Des chaînes sonnent contre le rebord des
-4 mangeoires, et des souflles courent sur mains, Sur À
-.nos faces, des soufiles chauds, vivants, qui semblent
-à flairer avidement: ce sont les vaches repues, qui, les
+des chats que notre passage a dérangés dans leur chasse
+aux souris. Des chaînes sonnent contre le rebord des
+mangeoires, et des souflles courent sur nos mains, Sur À
+.nos faces, des souffles chauds, vivants, qui semblent
+flairer avidement: ce sont les vaches repues, qui, les
 pattes repliées, et leurs. pis lourds s'étalant sur la
-il paille, ruminent paisiblement devant leurs crèches.
+paille, ruminent paisiblement devant leurs crèches.
 
-[p. 28] « Attention, il y a trois marches dit la voix joyeuse,
+[p. 28] « Attention, il y a trois marches », dit la voix joyeuse,
 très haut, au-dessus de ma tête.
-! Et nous descendons dans la cave. à
+Et nous descendons dans la cave.
 Un rai de lumière tremblant filtre par la lucarne,
-étrangement coloré en vert par les framboisiers, dont À
-les pousses masquent l'ouverture. Cela coule sur les A
-; murs, transparent comme un reflet d'eau, et, quand les
+étrangement coloré en vert par les framboisiers, dont
+les pousses masquent l'ouverture. Cela coule sur les
+murs, transparent comme un reflet d'eau, et, quand les
 feuilles tremblent, toute cette clarté se meut, s'anime,
 prend une vie mystérieuse.
 Je suis stupéfait par le travail qui s'accomplit là, dans
 cette demi-obscurité.
 Filandières infatigables, les araignées emplissent la
-cave de leur agitation silencieuse. Parteut des toiles
+cave de leur agitation silencieuse. Partout des toiles
 poussiéreuses pendent aux solives du plafond, comme
-à les écheveaux de filasse qu'on voit accrochés dans la
+les écheveaux de filasse qu'on voit accrochés dans la
 maison de Colin Michelot, le vieux tisserand. L'air est
-plein de leur glissement agile: les unes se laissent tom-
-; ber, s'arrêtent, et dansent au bout d'un fil qu'on ne voit
+plein de leur glissement agile: les unes se laissent tomber, s'arrêtent, et dansent au bout d'un fil qu'on ne voit
 pas; d'autres, immobiles au centre de leurs toiles,
 DE: les pattes étendues, semblent projeter autour d'elles le
-1 merveilleux rayonnement de leurs fils, dont le réseau
+merveilleux rayonnement de leurs fils, dont le réseau
 ténu s'irise, s'argente, et tremble doucement, quand un
 passe.
 Et ce travail, effrayant dans tout ce silence, devient
-; plus effrayant encore, quand je vois de près une des à
+plus effrayant encore, quand je vois de près une des
 ouvrières, avec ses doigts crochus, ses yeux noirs, les
-; points blancs semés sous son ventre hideux.
+points blancs semés sous son ventre hideux.
 Mais grand-père ne s'attarde pas à ces amusements.
 La cruche de terre bleue remplie, il parcourt la rangée des futailles.
 Elles s'alignent de front sur les madriers, massives,
 puissantes, hautes comme des tours. Les douves de
 
-[p. 29] - chêne ou de châtaignier portent des traits de craie, {4
+[p. 29] chêne ou de châtaignier portent des traits de craie,
 qu'on y a tracés jadis, pour marquer le nombre des
-À charges.
+charges.
 Grand-père est triste. LU
 D. Il s'approche des foudres, et, prenant un maillet,
 frappe leurs membrures puissantes. Des grondements
-: roulent en longs échos dans le ventre des futailles vides.,
+roulent en longs échos dans le ventre des futailles vides.,
 Il dit, avec un hochement de tête:
-À « J'ai tout rempli, moi qui vous parle. »
+À « J'ai vu tout ça rempli, moi qui vous parle. »
 Puis il ajoute, ironique
 si: « Maintenant, ça ne servira plus qu'à loger des
-1 pommes de terre.
-Il reste là, les mains pendantes, -et son regard rêveur
+pommes de terre.
+» Il reste là, les mains pendantes, -et son regard rêveur
 suit le mirage évanoui des récoltes fabuleuses, les
-1% pressoirs craquants, le vin giclant des tendelins, les
-4 tue-chien de vendange qui assemblaïent autour de la
-- table l'armée des porteurs, des tâcherons, des coupeuses
+pressoirs craquants, le vin giclant des tendelins, les
+tue-chien de vendange qui assemblaïent autour de la
+table l'armée des porteurs, des tâcherons, des coupeuses
 de raisin, buvant le vin à même les brocs.
 "1 L'âge d'or des vignerons qui ne reviendra plus!
 Il parle, et j'ai retenu jusqu'au dernier mot de sa
 lamentation :
-3 « Dur métier que le nôtre! On fait la misère. Les (AN
-- vieux sont bien heureux, car ils ne traineront pas la
+« Dur métier que le nôtre! On fait la misère. Les
+vieux sont bien heureux, car ils ne traîneront pas la
 galère pendant des années, comme les jeunes.
 1 a autant dire plus de saisons! On voit la neige sur
-1% les javelles d'avoine au commencement de septembre.
-1 « Tous les ans, la gelée noire: travaille, esquinte-toi,
-4 mon pauvre homme!
-EL. « Les gens de journée vous tuent avec leurs exigences;
+les javelles d'avoine au commencement de septembre.
+« Tous les ans, la gelée noire: travaille, esquinte-toi,
+mon pauvre homme!
+« Les gens de journée vous tuent avec leurs exigences;
 faut leur servir de la viande, la goutte, du café. Dans
 
-mon jeune temps, un bêcheur se payaiït douze sous, et
-4 on dongait du fromage avec des échalotes. à "1
+mon jeune temps, un bêcheur se payait douze sous, et
+on lui donnait du fromage avec des échalotes. à "1
 
 [p. 30] « On faisait beaucoup de vin, qui ne se vendait pas
-1 cher, mais on avait le plaisir de récolter.
-4 « Aujourd'hui le monde devient méchant et orgueil:
+cher, mais on avait le plaisir de récolter.
+« Aujourd'hui le monde devient méchant et orgueil:
 Ieux. Celui qui a quatre sous se-les met sur le dos.
-que Personne ne veut plus travailler la terre. »
-Il continue, entrecoupant sa rêvasserie de longues LA
-Emouvante contradiction! L'espérance a poussé des va »
+Personne ne veut plus travailler la terre. »
+Il continue, entrecoupant sa rêvasserie de longues pauses. Émouvante contradiction! L'espérance a poussé des va »
 
 11 racines profondes au Cœur du vieux vigneron, comme A
-du dans les ceps de verdunois qu'il provigne. Le voilà qui À
-à prépare les broches enveloppées de linges, la mèche à
-soufrer les tonneaux, les feuilles sèches du güya, le Dar.
-1 roseau des étangs, qui sert à calfater les joints des
+du dans les ceps de verdunois qu'il pro vigne. Le voilà qui
+prépare les broches enveloppées de linges, la mèche à
+soufrer les tonneaux, les feuilles sèches du güya, le
+roseau des étangs, qui sert à calfater les joints des
 Il travaille, ragaillardi par la pensée d'une bonne
-récolte. ne
+récolte.
 Puis on sort dans le petit jardin.
-ni Le porc grogne dans son réduit. Rangées sur des
-A perches, le long des murs, les mottes de mare sèchent
-À au soleil, les mottes qui servent à couvrir les feux dorla douceur du jour coulant sur les buis roussâtres,
-41 sur les groseilliers naïns, sur les plants de cinéraires RAS
+Le porc grogne dans son réduit. Rangées sur des
+perches, le long des murs, les mottes de mare sèchent
+au soleil, les mottes qui servent à couvrir les feux dorla douceur du jour coulant sur les buis roussâtres,
+41 sur les groseilliers nains, sur les plants de cinéraires RAS
 1 ‘Oh la joie du grand ciel où filent en tous sens des vols
-- aigus d'hirondelles !
+aigus d'hirondelles !
 récit de guerre
-ta La saison du bêchage revient; les jours s'allongeñt; Ne
+La saison du bêchage revient; les jours s'allongeñt; Ne
 
-la porte reste entrouvérte sur le crépuscule bleu, où
+la porte reste entr'ouverte sur le crépuscule bleu, où
 traînent des meuglements de vaches., À
 
 [p. 31] La cloche sonne l'Angélus. La vieille Babette s'en
-ï va à la prière du soir, trottinant menu, si menu que
-4 son pas soulève à peine l'ourlet de sa robe. Elle tient "4
-4 son missel sur son ventre; la pointe de son fichu blanc
-…._ tombe entre ses omoplates pointues. Elle se coule le
-long des murs, sournoise, silencieuse, les yeux baïissés,
+va à la prière du soir, trottinant menu, si menu que
+son pas soulève à peine l'ourlet de sa robe. Elle tient
+son missel sur son ventre; la pointe de son fichu blanc
+tombe entre ses omoplates pointues. Elle se coule le
+long des murs, sournoise, silencieuse, les yeux baissés,
 comme pour porter à Dieu une âme blanche, toute
-À neuve.
+neuve.
 Avec la chaleur enfin revenue, un vague bien-être
 À envahit la maison, et les murs suintant l'humidité
 È Les vignerons descendent la rue, guëtres de coutil,
@@ -513,32 +491,30 @@ portant au genou la serpette enchâssée dans un anneau
 de bois. Et les hottes où sonnent les pots de fer-blanc
 et les cruchons de grès, balancées à leurs épaules, amplifient le rythme cahoté de leur marche. Leurs quads, à
 À les hoyaux à deux dents qui servent à bêcher, polis:
-par le frottement des terres, jettent une lueur d'acier. Vi:
+par le frottement des terres, jettent une lueur d'acier.
 Grand-père passe ses mains devant la flamme: sa
-È paume saigne, ünë broche taillée en biseau lui a''fait si
+È paume saigne, une broche taillée en biseau lui a''fait si
 cette éraflure.
 Gette saison ramène chaque année la même angoisse:
 « Pensez-vous qu'on aura la guerre? »
-Les vièux S'attristent, tendant au feu leurs mains ger-
-…._ cées par le hâle de mars, et déviennent soudain pensifs:
+Les vieux s'attristent, tendant au feu leurs mains gercées par le hâle de mars, et déviennent soudain pensifs:
 « Pensez-vous qu'on aura la guerre? »
 Piétinée par les invasions, martelée tant de fois par
 la botte du vainqueur, la terre lorraine tressaille au
 moindre bruit. Un long frémissement d'inquiétude court
-dans cés nuits sonores de printemps: on croit entendre QU.
+dans ces nuits sonores de printemps: on croit entendre
 au loin dés piétinements d'armée et des galops chez
 … vaux: chaque pli du terrain est aux écoutes!
 
 [p. 32] Tant de terre remuée n'inspire pas confiance. Partout
-! des forts, des casemates, des batteries. Le silence
-à. bois se dissipe, déchiré de coups de clairons, martelé te
-par les ronflements de la peau d'âne, quand les tam- #04
-bours de la redoute vont à l'école.
+des forts, des casemates, des batteries. Le silence
+à. bois se dissipe, déchiré de coups de clairons, martelé
+par les ronflements de la peau d'âne, quand les tambours de la redoute vont à l'école.
 Voici ce que raconte le grand-père: RUE
-« Les Prussiens arrivaient. On les avait vus du côté Red
+« Les Prussiens arrivaient. On les avait vus du côté
 de Velaine. Nos gens, pris de peur, chassèrent les
 vaches dans les bois, et se réfugièrent dans les trous
-de Saint-Reine. “4/2
+de Saint-Reine.
 « Moi, je dus rester au village, pour garder mon père,
 un vieux, tombé en enfance, qu'avait vu les cosaques.
 Je l'avais surpris un jour dans la bougerie, en train
@@ -547,13 +523,12 @@ d'affiler sa serpe, pour couper la gorge aux Prussiens.
 « Peu à peu les gens revinrent et s'enhardirent. Rien
 m'était changé. Seulement des bandes de Saxons et de
 Poméraniens étaient campés dans les granges.
-« faisaient la soupe dans la marmite du cochon,
+« Ils faisaient la soupe dans la marmite du cochon,
 et mangeaient du pain noir.
-« — Bon schnaps, qu'y disaient, en buvant notre Gta
-eau-de-vie. -
+« — Bon schnaps, qu'y disaient, en buvant notre
+eau-de-vie.
 « Y laissaient sur leur passage une odeur de cuir et
-de bête sauvage. Les nouvelles de nos désastres arri-
-1 vaient, et nous avions le cœur gros.
+de bête sauvage. Les nouvelles de nos désastres arrivaient, et nous avions le cœur gros.
 « — Franzose capout, qu'y disaient avec de gros
 rires. «
 Nous logions une compagnie, mais y nous laissaient,
@@ -561,39 +536,36 @@ tranquilles, rapport au feldwebel, comme qui dirait
 un sergent, qui restait chez nous, et qui matait ses
 hommes. «
 
-[p. 33] Je l'vois encore; y s'appelait Fritz, un homme bien: à
+[p. 33] « Je l'vois encore; y s'appelait Fritz, un homme bien: à
 corporé, moustachu, aux joues rouges. On buvait la
 goutte ensemble, des fois, car on ne peut pas toujours
-À se regarder comme des chiens de faïence. à
-D. « Le siège de Paris terminé, tu étais revenu, toi, À
-; petiot, avec ta mère. L'occupation du territoire conti- à
+se regarder comme des chiens de faïence.
+« Le siège de Paris terminé, tu étais revenu, toi,
+petiot, avec ta mère. L'occupation du territoire conti- à
 4 « — Komme, disait le sergent, en te tendant les bras,
 et tu lui riais, ayant déjà beaucoup de connaissance:
 pour ton âge.
 
 - « Et quand tu serrais les poings, dans tes colères, il:
 à disait encore en plaisantant:
-« — Petit Parisien, très méchant, toujours la Révo-
-
-lation. «
+« — Petit Parisien, très méchant, toujours la Révolution. «
 
 Le Prussien disait ça, en pensant à la Commune,
-qui mettait Paris sens dessusldessous à ce moment-là. je
-« Pour finir, y t'emportait dans le jardin. nous
-4 intriguait, la grand-mère et moi, et un jour nous l'avons à
+qui mettait Paris sens dessusldessous à ce moment-là.
+« Pour finir, y t'emportait dans le jardin. Ça nous
+intriguait, la grand-mère et moi, et un jour nous l'avons
 suivi, à pas de loups.
 « Comment imaginer pareille chose ?
 
-3 « Le Prussien, te tenant toujours dans ses bras, se
+« Le Prussien, te tenant toujours dans ses bras, se
 promenait dans l'allée du fond, et y pleurait, cet
 homme, y pleurait les larmes de son corps, comme ça,
 
 tout seul, s'en donnant à cœur joie.
 « Et comme nous le regardions, consternés
-; « — Moi, dit-il, cing petits comme ça, cinq!
+; « — Moi, dit-il, cinq petits comme ça, cinq!
 
-; « Et sa main se baïssant vers le sol, remontait, tra-
-. çcant dans l'air des échelons pour montrer le niveau A
+; « Et sa main se baissant vers le sol, remontait, traçant dans l'air des échelons pour montrer le niveau
 différent des petites têtes.: à
 « Nous l'avions en pitié, c't homme! »
 
@@ -608,15 +580,15 @@ agitant une brindille enflammée
 le sac de sorbes
 Grand-père braconne à ses moments perdus.
 Au mur est accroché un vieux fusil à piston, dont
-canon, mangé de rouille, est tout pareil au soufliot,
+le canon, mangé de rouille, est tout pareil au soufliot,
 déposé dans la cheminée. Le chien, les garnitures, la
 plaque de crosse, font un bruit de ferraille; mais il
-3 porte juste et loin. Quand grand-père l'ajuste au creux
-de son épaule, coule sur le canon son regard aiguisé
+porte juste et loin. Quand grand-père l'ajuste au creux
+de son épaule, et coule sur le canon son regard aiguisé
 par les heures passées à l'affût, la balle coupe en deux
 la haute-grive, qui chantélau bout d'une branche.
 Il sait encore tendre des lacets faits d'un crin de
-cheval. Parfois, quand il rentre à la tombée de la nuït,
+cheval. Parfois, quand il rentre à la tombée de la nuit,
 un rire contenu plisse sa bouche: sans mot dire, il
 ntr'ouvre les plis de sa blouse, et jette sur la table un
 grand lièvre roux, qu'il tient par les oreilles. La bête
@@ -684,29 +656,28 @@ allonge ses pattes raidies, un caillot de sang collé au
 bout du museau.
 Grand-mère dit chaque fois: (ObE
 — Vous n'êtes pas raisonnable. Y nous arrivera des
-de. histoires. Di.
+histoires. Di.
 (1 Mais elle pèle des oignons, tout de même, l'air satis- A
 Grandpère m'emmène avec lui dans de longues randonnées, à travers champs. L'horizon recule: comme le.
-114 monde est grand! Chemin faisant, il m'apprend les.
-3 choses rustiques, mettant dans cet enseignement
+monde est grand! Chemin faisant, il m'apprend les.
+choses rustiques, mettant dans cet enseignement
 
-[p. 35] sorte de gravité, répétant la leçon que d'autres vieux
+une [p. 35] sorte de gravité, répétant la leçon que d'autres vieux
 lui ont apprise.
 
-Il me montre à marcher dans les terres labourées; de “04
-signes "0 il tire une indication pour la con- à
-naissance du temps; il ramasse une coquille d'escargot,
+Il me montre à marcher dans les terres labourées; de
+signes "0 il tire une indication pour la connaissance du temps; il ramasse une coquille d'escargot,
 
-. et dit: « L'hiver sera long montrant l'épaisseur de la Nu!
+et dit: « L'hiver sera long », montrant l'épaisseur de la Nu!
 
-. cloison qui mure le logis de l'animal. À
+. cloison qui mure le logis de l'animal.
 
 Autres fois, mi-sérieux, mi-plaisant, il raconte des histoires extraordinaires: il parle des loups qui ont les
 côtes en long, et vont droit devant eux, toujours tout
 droit, sans jamais pouvoir plier l'échine; et, quand nous
 
-. nous étendons à midi, au creux d'un sillon, les yeux
-caressés par la houle infinie des trèfles," quand mes #7
+nous étendons à midi, au creux d'un sillon, les yeux
+caressés par la houle infinie des trèfles," quand mes
 
 paupières s'appesantissent sous l'accablement de la
 
@@ -714,8 +685,8 @@ lumière, j'entends comme en rêve sa voix, qui parle du
 
 . chin bianc, du chien qui se couche sur la poitrine des
 
-petits garçons endormis dans les champs, et les plonge je
-dans une invincible somnolence. \18
+petits garçons endormis dans les champs, et les plonge
+dans une invincible somnolence.
 
 Il dit ces fiaues, l'air convaincu, s'amusant de ma
 crédulité.
@@ -724,7 +695,7 @@ Précieux héritage du passé, ces récits sont le trésor
 
 des générations de paysans qui ont bèché la vigne et
 
-labouré la terre. Au penchant de l'âge, les vieux n'ont À
+labouré la terre. Au penchant de l'âge, les vieux n'ont
 
 d'autre mission que d'entretenir chez les enfants la
 
@@ -738,26 +709,22 @@ Nous entrons dans le bois: grand-père se penche et
 
 Oh! la joie du matin nacré trouant, les hêtres de
 
-clartés mouvantes! Le soleil rit dans la rosée; le chemin A
+clartés mouvantes! Le soleil rit dans la rosée; le chemin
 
-disparaît sous des graminées, embrumées d'une pous-;
-sière tremblante; un creux d'eau, large comme la main,
-
-le rouet d'ivoire
+disparaît sous des graminées, embrumées d'une poussière tremblante; un creux d'eau, large comme la main,
 
 [p. 36] s'ouvrant dans une ornière, enferme un large pan‘ de
-ciel, où passent des vols d'oiseaux, où s'agitent doucede ment les feuilles de tremble. Du fond des taillis, baignés
+ciel, où passent des vols d'oiseaux, où s'agitent doucement les feuilles de tremble. Du fond des taillis, baignés
 
 d'un jour verdâtre, sortent des odeurs de fraise, des
 
-souflles vivifiants qui courent sur mes Mempes et les
+souflles vivifiants qui courent sur mes tempes et les
 
 Autour de moi, comme une mer, le chuchotement
 
 inquiet des feuilles.
 
-Un geai s'envole, secouant le silence de son jacas-
-sement. —
+Un geai s'envole, secouant le silence de son jacassement. —
 
 Jacques! Jacques! crie mon grand-père.
 
@@ -766,17 +733,15 @@ Jacques! Jacques! crie mon grand-père.
 Mais on n'est pas là pour s'amuser. Grand-père me
 conduit par des sentes jusqu'à l'endroit où ses lacets
 sont posés. D'autres fois, il s'agit de cueillir les
-sorbes, les fruits rouges qui müûrissent dans l'épaisseur
+sorbes, les fruits rouges qui mûrissent dans l'épaisseur
 des feuillages. Il me fait grimper sur l'arbre; nous
 remplissons nos bissacs. Solidement établi sur la
 
 branche, je porte mon regard sur le moutonnement des
-cimes, à perte de vue, sur toute l'étendue des combes, à
-où monte au loin la fumée bleue d'un feu de charbon- à
-nier.
+cimes, à perte de vue, sur toute l'étendue des combes,
+où monte au loin la fumée bleue d'un feu de charbonnier.
 
-Et une joie s'empare de moi, orgueilleuse et puis- à
-sante, la joie du Jacques qui crie et secouê ses ailes
+Et une joie s'empare de moi, orgueilleuse et puissante, la joie du Jacques qui crie et secouê ses ailes
 dans la lumière.
 
 Grand-père se réjouit à l'idée de jouer un bon tour au
@@ -791,35 +756,35 @@ blouse de grand-père. À
 [p. 37] Quelqu'un vient.
 Justement, le garde débouche d'une tranchée, le nez;
 au vent, comme un bon chien de chasse. Il est grand,
-- rougeaud, avec des mèches de cheveux blancs ébouriffés autour de son képi. La plaque de cuivre, insigne
-1 de la loi, luit sur sa blouse de toile bleue. Ses jambes
-. maigres, guêtrées de coutil, se détendent nerveusement
+rougeaud, avec des mèches de cheveux blancs ébouriffés autour de son képi. La plaque de cuivre, insigne
+de la loi, luit sur sa blouse de toile bleue. Ses jambes
+maigres, guêtrées de coutil, se détendent nerveusement
 « comme des pattes de cerf dit mon grand-père. Il
 
 marche, environné de terreur, faisant des procès aux
-À vignerons qui coupent des macheuils dans les taillis
-4 pour faire des bretelles de tendelins, forçant les vieilles
-: qui ramassent du bois mort à dénouer la hart de leurs à
+vignerons qui coupent des macheuils dans les taillis
+pour faire des bretelles de tendelins, forçant les vieilles
+qui ramassent du bois mort à dénouer la hart de leurs
 fagots !
-à Les deux hommes s'abordent, polis, cérémonieux: À
+Les deux hommes s'abordent, polis, cérémonieux: À
 — Quoi qu'on fait de bon chez vous? demande le
 garde. —
 Pas grand chose, dit grand-père. Des bricoles! Les
 pommes de terre n'ont pas donné, et y en a beaucoup
 
-ù de pourries. On aura bien du mal à nourrir les cochons,
+de pourries. On aura bien du mal à nourrir les cochons,
 cet hiver.
 Grand-père parle, parle, tandis que l'autre tourne
 autour de lui, palpant des yeux le gonflement suspect
-de la blouse. Mais n'ose allonger la main, dans la
+de la blouse. Mais il n'ose allonger la main, dans la
 
 crainte du vieux qu'on respecte dans le pays, et dont
 
 les colères sont terribles.
 
-À On se quitte, après des propos interminables. Quand
+On se quitte, après des propos interminables. Quand
 
-4 la silhoueite a disparu dans les profondeurs de la
+la silhouette a disparu dans les profondeurs de la
 
 tranchée, grand-père se redresse, tout fier, l'œil luisant. Il rit tout seul, en pensant à l'autre qui se
 morfond maintenant, l'oreille basse, sous le sorbier
@@ -830,12 +795,12 @@ dépouillé.
 
 le rouet d'ivoire FRS
 [p. 38] Il crie: Jacques! Jacques! » comme le geai. Sa:
-voix sonne, éclatante sur le silence des combes foresune histoire de revenants
+voix sonne, éclatante sur le silence des combes forestières. une histoire de revenants
 
 On cuit les marcs de raisins pour faire l'eau-de-vie.
 Grand-père a dit: Je passerai la nuit, c'est de
 l'ouvrage bien délicat, qu'y faut mener à la main,
-comme une mariée. aura à surveiller la cuisson du
+comme une mariée. Y aura à surveiller la cuisson du
 À Et j'ai dit à grand-père: « Je te tiendrai compagnie. »
 Il rit, d'un bon rire de vieux, qui plisse sa face sillonnée
 de grosses rides, d'un rire qui ouvre largement sa
@@ -846,13 +811,12 @@ Le souper terminé, je rejoins grand-père dans la bougerie, au coin du hangar o
 Surmontant le motif de maçonnerie, la tête de cuivre
 rouge reflète la lueur de la chandelle, dont la mèche
 champignonne. Une vraie cuisine de sorcier. Des vapeurs
-montent jusqu'au toit, exhalant l'odeur de marc fer- À
-menté, et le serpentin déroule bizarrement ses anneaux
+montent jusqu'au toit, exhalant l'odeur de marc fermenté, et le serpentin déroule bizarrement ses anneaux
 de métal dans le tonneau empli d'eau bouillante. Au
-bout d'un tuyau de chanvre l'eau-de-vie perle en gouttes À
+bout d'un tuyau de chanvre l'eau-de-vie perle en gouttes
 cristallines.
-Par moments, grand-père ouvre la porte du foyer, et À
-jette une büche de hêtre dans la fournaise. À
+Par moments, grand-père ouvre la porte du foyer, et
+jette une bûche de hêtre dans la fournaise.
 Nous suivons des yeux le tremblotement de la flamme il
 qui danse sur les cendres grises, comme un papillon.
 
@@ -869,17 +833,17 @@ sa voix, sortant du nuage, dit ces mots:
 
 « Petiot, y ne fait pas froid ici tout de même. »
 
-À Il m'envoie chercher des mottes de marc, pour couvrir
+Il m'envoie chercher des mottes de marc, pour couvrir
 
-4 le feu, au fond du jardin.
+le feu, au fond du jardin.
 
-À L'air même semble gelé. Les maisons accroupies sous » les chapes blanches de leurs toits, les grands sapins
+L'air même semble gelé. Les maisons accroupies sous » les chapes blanches de leurs toits, les grands sapins
 
-ù chargés de neige, les jardins et les chènevières, tout
+chargés de neige, les jardins et les chènevières, tout
 
 a pris la rigidité cassante du cristal. Dans le ciel
 
-4 vide roule une lune éclatante, magique, la lune qui
+vide roule une lune éclatante, magique, la lune qui
 
 affole les loups et les fait galoper dans la eam-
 
@@ -887,7 +851,7 @@ pagne.
 
 À Je cours avec ma charge de mottes, l'échine vibrante
 
-1 de frissons, n'osant regarder derrière moi, pourchassé
+de frissons, n'osant regarder derrière moi, pourchassé
 
 par mon ombre qui gesticule.
 
@@ -897,7 +861,7 @@ coin de l'alambic, sur le petit banc de pierre; la chaleur
 
 du massif de maçonnerie pénètre nos membres peu à
 
-4 peu, et, la joue appuyée sur l'épaule du vieux, sentant le
+peu, et, la joue appuyée sur l'épaule du vieux, sentant le
 
 contact de son tricot de laine brune, une joie me monte
 
@@ -913,19 +877,19 @@ passée dans une. bougerie où l'on cuisait le marc de
 
 . « Le Tisse, que tu n'as pas connu, aimait bien la
 
-goutte. Il en buvaïit une chopine, le matin, en râclant
+goutte. Il en buvait une chopine, le matin, en râclant
 
 le rouet d'ivoire
 [p. 40] des échalas, une chopine le soir, quand il ‘avait rangé
-À ses bêtes. Ses mains tremblaient, ses yeux pleuraient,
-5 et si la Babette, sa femme, lui faisait des reproches,
+ses bêtes. Ses mains tremblaient, ses yeux pleuraient,
+et si la Babette, sa femme, lui faisait des reproches,
 il emplissait son verre et le vidait d'un trait, avec un air
 « On lui aurait mis une mèche de chanvre dans la
 bouche, que ça aurait flambé comme un brülot.
-« Il répétait : .: « —
+« Il répétait : « —
 Femme, pour boire goutte, je reviendrais de
 cent pieds sous la terre. »
-! « Un jour, la Babette le trouva mort au fond de la
+« Un jour, la Babette le trouva mort au fond de la
 grange, une bouteille d'eau-de-vie à demi entamée à
 côté de lui.
 à « On l'enterra et on n'y pensa plus. «
@@ -1005,63 +969,61 @@ les travailler. Vint une fameuse année où on récolta tant
 de raisin, qu'on ne savait où le rentrer. Babette prit des
 gens de journée. Au pressurage, tout marcha bien. Mais
 quand il fallut cuire les marcs, Babette se désolait, car
-c'est de l'ouvrage trop difficultueux pour une femme. À
-: Elle essaya de les vendre, mais on ne lui offrait pas
+c'est de l'ouvrage trop difficultueux pour une femme.
+Elle essaya de les vendre, mais on ne lui offrait pas
 un bon prix, parce qu'on voulait profiter ‘de son
 embarras. «
 Tant et tant que son voisin, le Fan, Jui dit:
 « — Vous désolez pas, Babette, je mettrai la cuite.
-en route, et vous ferez le reste, à vous seule. » AU
+en route, et vous ferez le reste, à vous seule. »
 « Le feu ronflait, la goutte tombait du serpentin, et la (
 Babette, par une nuit d'hiver comme celle-ci, blottie
-contre les pierres chaudes, jetait de temps en tempsune
+contre les pierres chaudes, jetait de temps en temps une
 bûche dans le fourneau.
-« Elle s'endormit à la longue, n'ayant pas l'habitude. à
+« Elle s'endormit à la longue, n'ayant pas l'habitude.
 
 [p. 41] Alors, la flamme baissa, la goutte ne pleura plus au
-4 bout du chalumeau. Encore un peu, et toute la cuite -
+bout du chalumeau. Encore un peu, et toute la cuite
 était perdue...
 
-4 « Un petit bruit la réveilla à demi, elle ouvrit un œil,
-…—._ et ce qu'elle vit la rejeta, prête à crier, au creux des
+« Un petit bruit la réveilla à demi, elle ouvrit un œil,
+et ce qu'elle vit la rejeta, prête à crier, au creux des
 pierres. «
 Le Tisse était revenu! Le bougre avait senti dans la
 
-2 tombe l'odeur de la goutte, et il travaillait, il travaillait
+tombe l'odeur de la goutte, et il travaillait, il travaillait
 
-4 ferme, pour remettre les choses en bon état.
-« Il se baïssait, souflant par la portière du fourneau;
+ferme, pour remettre les choses en bon état.
+« Il se baissait, soufflant par la portière du fourneau;
 
 ses yeux étaient rouges comme des braises. La flamme
-léclairait ses jambes sèches comme des ételles, qui son-
-ÿ. naient en s'entrechoquant. Des cheveux verts étaient
+éclairait ses jambes sèches comme des ételles, qui sonnaient en s'entrechoquant. Des cheveux verts étaient
 collés sur sa tête. En sautant le mur du cimetière, il
 
-4 avait accroché un brin de lierre qui pendaiït derrière lui. )
+avait accroché un brin de lierre qui pendait derrière lui. )
 Et quand il traversa la cour pour aller chercher du
-À bois dans le hangar, la vieille vit les étoiles qui
-A luisaient à travers sa chemise, mince comme une toile
+bois dans le hangar, la vieille vit les étoiles qui
+luisaient à travers sa chemise, mince comme une toile
 
 d'araignée.
 
-“4 « La Babette demanda doucement
+« La Babette demanda doucement
 « — Tisse, que fais-tu ? »
 
-4 « Il répondit d'une voix terrible:
-4 « — Tu vois, je fais ton ouvrage! »
+« Il répondit d'une voix terrible:
+« — Tu vois, je fais ton ouvrage! »
 
-4 « Elle n'osa pas insister, car le vieux la menaït tamj bour battant, quand il était du monde...
-EL. « Par moments, il prenait l'épreuvette pour mesurer
+« Elle n'osa pas insister, car le vieux la menait tambour battant, quand il était du monde...
+« Par moments, il prenait l'épreuvette pour mesurer
 
-à le degré de la goutte. Tout marchait bien; il frottait ses;
+le degré de la goutte. Tout marchait bien; il frottait ses;
 mains, qui faisaient un bruit d'os — et il buvait des pées de goutte chaude, en poussant des soupirs à fendre
 A « Au petit jour, il partit, et la Babette, qui se frottait «
 les yeux, aurait cru qu'elle avait rêvé, si elle n'avait
 
-le rouet d'ivoire AU
 [p. 42] pas vu le baril de goutte, et le grand brin de lierre qui
-4 traînait sur le sol... »
-Le récit effrayant fait pénétrer dans mes moelles un à
+traînait sur le sol... »
+Le récit effrayant fait pénétrer dans mes moelles un
 frisson aigu, comme une lame d'acier.
 Des bruits sonnent étrangement au cœur de la nuit,
 des bruits qui viennent de très loin, portés sur la nappe
@@ -1072,7 +1034,7 @@ lourds de sommeil: il me semble que je vais voir, moi
 aussi, des apparitions, surgissant du fond de l'Invisible. "1
 Un rai de lune blanc glissant sur le mur paraît se
 mouvoir tout à coup, et fuir, comme une bête surprise.
-Mais non: grand-père se lève, et les nocturnes fans'évanouissent. «
+Mais non: grand-père se lève, et les nocturnes fantômes s'évanouissent. «
 Éclaire-moi, petiot. »
 
 Je tiens la chandelle haute, pour qu'il voie bien clair.
@@ -1089,45 +1051,40 @@ peine.
 Et grand-père dit, satisfait:
 « Le vin sera bon, la goutte sera bonne. »
 Puis il me tend le verre, et commande
-« Trempe ta langue comme les chats. » À
+« Trempe ta langue comme les chats. »
 Il rit de ma grimace.;
 Et la saveur poivrée descend en moi, chauffe mon
 ventre, comme si dans la tête de cuivre rouge, dans le
 serpentin bizarrement enroulé, grand-père distillait du
 soleil.
 
-4.: [p. 43] nuit de Noël
+[p. 43] nuit de Noël
 Le ciel est brillant. Les étoiles luisent avec cet éclat
-4 rigoureux qu'elles ont par les nuits de grand froid. Il a
-« 4 neigé tout le jour. Sortant de l'école, les gamins s'allon-
-; À geaient, les bras en croix, dans cette blancheur, et, se
+rigoureux qu'elles ont par les nuits de grand froid. Il a
+« 4 neigé tout le jour. Sortant de l'école, les gamins s'allongeaient, les bras en croix, dans cette blancheur, et, se
 124 relevant, contemplaient leur empreinte. Les bruits se
-1 sont tus, étouffés dans cette épaisseur ouatée, et les
+sont tus, étouffés dans cette épaisseur ouatée, et les
 fumées montent tout droit dans l'air.
 Près de l'âtre, on boit la lisquette et le vin cuit.
 On nous a parlé, à nous autres enfants, des merveilles
-3 de la messe de minuit, de l'autel rayonnant comme un
+de la messe de minuit, de l'autel rayonnant comme un
 brasier sous des souflles venus de la porte. Mais on
 nous annonce ironiquement que nous ne verrons pas ces
-À splendeurs, et que la messe sera célébrée pour nous
-É dans la chapelle blanche, au creux des draps. Une
-4 somnolence appesantit nos paupières, mais nous lut-
-4 tons, tandis que des carillons éparpillent dans l'air leurs
-ï.; On teille le chanvre, on raconte les fiaues de la veilFL lée. Un vieux dit une histoire qui commence ainsi:
-4 « Y avait une fois un roi et une reine, qui filaient des
-4 étoupes.…. » Les enfants promènent dans la chambre des
-k. croix faites d'un entrelacement de chanvres-nus, frêle
-4 construction qu'un choc vient détruire.
-D. Grand-père fabrique un balai de bouleau. Mais grandhe mère a ouvert l'armoire aux arabesques de cuivre. Elle
+splendeurs, et que la messe sera célébrée pour nous
+dans la chapelle blanche, au creux des draps. Une
+somnolence appesantit nos paupières, mais nous luttons, tandis que des carillons éparpillent dans l'air leurs
+ï.; On teille le chanvre, on raconte les fiaues de la veillée. Un vieux dit une histoire qui commence ainsi:
+« Y avait une fois un roi et une reine, qui filaient des
+étoupes.…. » Les enfants promènent dans la chambre des
+croix faites d'un entrelacement de chanvres-nus, frêle
+construction qu'un choc vient détruire.
+Grand-père fabrique un balai de bouleau. Mais grandhe mère a ouvert l'armoire aux arabesques de cuivre. Elle
 H. Il manque quelque chose à la fête, ce soir-là. Elle
-4 fouille les piles de linge amoncelé, les tiroirs. Un souffle
-43 1110
-
-1 le rouet d'ivoire
+fouille les piles de linge amoncelé, les tiroirs. Un souffle
 
 [p. 44] s'exhale du vieux meuble, un souffle mêlé. à l'arôme
 
-; des pommes et des coings rangés sur les rayons.
+des pommes et des coings rangés sur les rayons.
 Mais elle a trouvé! Triomphante, elle apporteun petit
 
 livre: c'est un cahier jauni, imprimé avec des têtes de
@@ -1137,22 +1094,22 @@ Elle lit et s'esclaffe toute seule. Elle veut chanter, et: à
 a tâtonne, cherchant les airs. Grand-père, qu'elle appelle « (ts
 ù ‘aàla rescousse, a tout oublié, la musique et les paroles!
 Alors ils se regardent tristement. Le cahier reste
-1 grand ouvert sur la table, incompris, inutile. À
-« Un grand fleuve d'oubli enserre le monde a dit le à
+grand ouvert sur la table, incompris, inutile.
+« Un grand fleuve d'oubli enserre le monde », a dit le
 Sage.
-l'eau de Pagney à
+l'eau de Pagney
 Grand-mère a mis son chapeau lorrain, la capote
-à de paille à rubans moirés où son visage disparaît
+de paille à rubans moirés où son visage disparaît
 
 dans une ombre souriante. Elle a passé son bras dans
 ou lanse de son panier et, serrant dans son poing le
 riflard de cotonnade bleue, dont les baleines sont ta
-4 grosses comme le pouce, elle se met en chemin, sans à
-À hâte. (
+4 grosses comme le pouce, elle se met en chemin, sans
+hâte. (
 Des gens qui la croisent, l'interpellent:
 
 — Vous vlà partie, Marguerite.
-À Avenante, elle répond:
+Avenante, elle répond:
 à — Tout de même! J'vas voir nos gens de Pagney.
 
 :148 — Vous aurez du bon temps, Marguerite.:
@@ -1161,44 +1118,42 @@ La route flamboie; pas un chuchotement ne s'éveille
 
 à la cime des peupliers. Parfois, grand-mère s'arrête et
 
-1 [p. 45] colle à mes lèvres le goulot du cruchon de grès bleu,
-; enveloppé d'un linge humide.
-; Puis elle me fait des recommandations
+[p. 45] colle à mes lèvres le goulot du cruchon de grès bleu,
+enveloppé d'un linge humide.
+Puis elle me fait des recommandations
 è — Faudra être bien honnête, mon p'tiot, ôter votre « 4 chapeau en entrant chez le monde, pour que tout chacun
 voie que vous avez de l'esprit!
 …. On traverse Toul. Des choses me déconcertent par
-À leur nouveauté: les chalands trapus qui trempent dans
+leur nouveauté: les chalands trapus qui trempent dans
 l'eau du canal le reflet de leur proue vermillonnée, et la:
 locomotive qui souflle, siffle, crache sa vapeur sur les
-; rails luisants, comme un cheval monstrueux aux membres d'acier.
+rails luisants, comme un cheval monstrueux aux membres d'acier.
 
-à Et voici qu'on a tourné la côte Saint-Michel.
+Et voici qu'on a tourné la côte Saint-Michel.
 
 A perte de vue, des collines fuient en ondulations
 bleuâtres. Un ravissement s'empare de mes yeux,
-À et pour la première fois, je connais l'immensité du.
+et pour la première fois, je connais l'immensité du.
 monde.
-Mais un clocher pointe parmi les arbres. 1 à
-Grand-nière s'arrête, le temps de soufller un peu, et;
-1 pose son panier sur la borne.
-Pauvre grand-mère! à la vue du pays familier mur-;
-murent en son cœur d'ineffables choses anciennes.,
+Mais un clocher pointe parmi les arbres. Grand-mère s'arrête, le temps de soufller un peu, et;
+pose son panier sur la borne.
+Pauvre grand-mère! à la vue du pays familier murmurent en son cœur d'ineffables choses anciennes.,
 Une émotion plisse ses lèvres, plisse le coin de ses
 yeux, où sont creusées tant de rides, et son trouble
-É est si grand, qu'elle porte sa main à son front, éblouie, te
+est si grand, qu'elle porte sa main à son front, éblouie,
 et qu'elle tourne sur ses talons, cherchant le panier,
-; qui lui crève les yeux sur la borne.
-« J'sais pus ce que j'fais: on devient si patraque! » à
-À Elle s'abime dans une longue contemplation.
+qui lui crève les yeux sur la borne.
+« J'sais pus ce que j'fais: on devient si patraque! »
+Elle s'abîme dans une longue contemplation.
 Oh! les bons arbres arrondissant leurs têtes dans les
 
-É vergers, et les belles vignes, plantées d'échalas blancs!
+vergers, et les belles vignes, plantées d'échalas blancs!
 ; Oh! la fine odeur de mirabelle que le vent nous souffle
 
-À le rouet d'ivoire 14 [p. 46] À
-au visage. Le village dégringole la pente, cahin-caha,
-: comme si le diable, dont on parle dans les fiaues,
-l'emportant dans sa hotte, l'avait vidée là, d'un seul A
+À le rouet d'ivoire 14
+[p. 46] au visage. Le village dégringole la pente, cahin-caha,
+comme si le diable, dont on parle dans les fiaues,
+l'emportant dans sa hotte, l'avait vidée là, d'un seul
 coup.
 Moi, j'aime surtout les ruisseaux!:
 Ils frétillent le long des sentiers comme des lézards,;
@@ -1211,14 +1166,14 @@ Et c'est jusqu'au soir la visite des parents, et les
 conversations interminables où l'on parle des mariages,
 des morts, des récoltes qui promettent. « La vigne n'a
 pas coulé, à sa floraison, mais les pommes de terre
-2 embrunissent. » Et grand-mère, ragaillardie par l'odeur à
+embrunissent. » Et grand-mère, ragaillardie par l'odeur
 du passé qui monte par la fenêtre ouverte, grand-mère
 parle avec volubilité, comme pour se rattraper, retrouvant sans efforts le patois de son pays. Elle dit « Abi bai,
-achau, avant achau toutes ces lourdes syllabes qui font
+achau, avant achau », toutes ces lourdes syllabes qui font
 rire grand-père, quand elle les prononce dans notre
 maison. Et les gens la complimentent:
 — Vous avez bonne mémoire, Marguerite.
-Elle sourit silencieusement. à
+Elle sourit silencieusement.
 Des choses, dans ces logis de vignerons, me donnent
 l'impression d'être loin, très loin, dans quelque continent
 mystérieux.
@@ -1227,23 +1182,22 @@ les toits, baigne les meubles d'une lumière crue, sans
 une ombre. Avec le soir qui tombe, le clapotement des
 ruisseaux grand au fond des vergers.
 
-[p. 47] Et je me rappelle un vieux, assis au fond d'une chambre où les épis de maïs pendaient aux solives du plax fond, un vieux aux lèvres rasées, aux joues rondes,
+[p. 47] Et je me rappelle un vieux, assis au fond d'une chambre où les épis de maïs pendaient aux solives du plafond, un vieux aux lèvres rasées, aux joues rondes,
 vêtu d'une houppelande et d'une culotte à pont, comme
-les bourgmestres qu'on voit dans l'almanach de Stras-
-bourg.
+les bourgmestres qu'on voit dans l'almanach de Strasbourg.
 Quelque arrière-grand-cousin, qui m'expliqua gravement nos liens de parenté.
 On apporta une bouteille de vin blanc, respectable
 sous sa poussière. Les verres tintaient avec des sons
 flûtés d''harmonica, et le vieux chanta une chanson à
-boire du temps jadis, d'une voix chevrotante, au timbre -
-fêlé, pareïl au tintement des verres de cristal.
+boire du temps jadis, d'une voix chevrotante, au timbre
+fêlé, pareil au tintement des verres de cristal.
 — Bois ça, petiot,
 J'avalai un grand verre; ma tête tournait. J'en avais
 tant d'autres au cours de la journée!,
 — C'est notre eau, la bonne eau de Pagney, qui:
 source de la côte!
 — Mâtin, elle est bonne.;
-Il parlait sérieusement. La compagnie s'esclaffait. Je À.
+Il parlait sérieusement. La compagnie s'esclaffait. Je
 le croyais, comme on croit à cinq ans, de toutes les
 forces de mon être. Maintenant encore, quand je revois
 ces ruisseaux lavant les pierres blanches, il me semble
@@ -1253,17 +1207,14 @@ Il les accueille cérémonieusement, avec une politesse
 -qui ne varie pas ses formes, qui fait partie des vieux
 usages.
 
-le rouet d'ivoire 40700
-[p. 48] Quand il s'attable avec le pêcheur, un vieux per-
-, clus de rhumatismes à force d'avoir travaillé dans À
+[p. 48] Quand il s'attable avec le pêcheur, un vieux perclus de rhumatismes à force d'avoir travaillé dans
 l'eau, il ne manquerait pas de choquer son verre et de
-4 dire votre santé » chaque fois qu'il boit. L'autre fait
+dire « à votre santé » chaque fois qu'il boit. L'autre fait
 de même, et s'il oubliait cette habitude, ils ne seraient
-A. pas contents, car s'ils aiment le bon vin, ils s'aiment
-ù encore mieux.
+pas contents, car s'ils aiment le bon vin, ils s'aiment
+encore mieux.
 D'autres fois se présentent les membres du conseil de
-fabrique, car grand-père est marguillier de la paroisse. À
-Pénéfrés de l'importance de leurs fonctions, ils discutent
+fabrique, car grand-père est marguillier de la paroisse. Pénétrés de l'importance de leurs fonctions, ils discutent
 gravement les affaires de poids, comme la location des
 bancs à l'église ou l'achat du pain bénit, que la confrérie des vignerons offre le jour de la Saint-Vincent. Et
 grand-père, chaussant son nez de lunettes, prend un
@@ -1278,18 +1229,17 @@ Un homme riche, ce Fanfan, dont la maison crépie à
 le pays. Il a le teint rouge, avec de gros yeux à fleur de
 tête, et il rit à tout propos, d'un rire qui sonne comme
 le hennissement d'un cheval. Il parle fort, tape du poing
-sur la table, braiïlle à tue-tête les propos les plus ordi-
-; naires, sur la pluie et le beau temps. Et quand un malin
-À lui décoche une plaisanterie, il a toujours, comme on
+sur la table, braiïlle à tue-tête les propos les plus ordinaires, sur la pluie et le beau temps. Et quand un malin
+lui décoche une plaisanterie, il a toujours, comme on
 dit, « la pièce pour boucher le trou ».
-Il marche dans le vacarme que sa joie de vivre soun lève autour de lui.
+Il marche dans le vacarme que sa joie de vivre soulève autour de lui.
 On aime surtout entendre son approbation, son » oui
 
-4 [p. 49] qu'il prononce « iau en patois, et qui sous cette forme
-claironne comme un chant de coq. as
-Avez-vous un coq lorrain sur son fumier? Chez
+[p. 49] qu'il prononce « iau », en patois, et qui sous cette forme
+claironne comme un chant de coq.
+Avez-vous vu un coq lorrain sur son fumier? Chez
 nous ils chantent plus clair que dans les autres pays du
-4 monde. Il se dresse sur ses ergots, hérisse les plumes
+monde. Il se dresse sur ses ergots, hérisse les plumes
 de son cou, et battant des ailes, pousse un cocorico plus
 À ‘éclatant que sa crête.;
 Pareillement sonne le « iau » de Fanfan.
@@ -1297,31 +1247,28 @@ Pareillement sonne le « iau » de Fanfan.
 — Jau, mon homme.
 — Fanfan, le cochon est bon à tuer?
 nr” C'est que Fanfan est un homme heureux, et son;
-À bonheur, comme c'est naturel chez les enfants et chez à
+À bonheur, comme c'est naturel chez les enfants et chez
 les simples, se manifeste par du bruit. Personne ne le
 contredit, car il est important d'avoir derrière soi, pour
 4 étayer ses affirmations, du vin plein ses foudres et des
 sacs de blé plein sa grange.
 Il vient ordinairement trouver grand-père à la fin de
 l'hiver, quand on a un moment de répit avant les gros
-L. ouvrages. Alors une gaîté emplit la maison lorraine,
+ouvrages. Alors une gaîté emplit la maison lorraine,
 une gaîté qui vient, du soleil éclaboussant les vitres,
 recommençant sa promenade le long des murs. On a
-D. tué le cochon: la bête suspendue à une échelle montre “4
-he. son ventre béant d'une large estafilade; un filet de sang
-4 coule de son groin et forme sur le plancher une petite
-Ne flaque qu'un chat lèche, à coup de langue précaution- À
-neux.
+D. tué le cochon: la bête suspendue à une échelle montre
+son ventre béant d'une large estafilade; un filet de sang
+coule de son groin et forme sur le plancher une petite
+flaque qu'un chat lèche, à coup de langue précautionneux.
 S. es deux compères causent devant le feu, où, sur les
 charbons, rôtit une tranche de « grillade ».
-nager les bonnes grâces de Fanfan. a
-
-no: le rouet d'ivoire
+nager les bonnes grâces de Fanfan.
 [p. 50] Car Fanfan a une grande fille, qu'on appelle Louise,
 et avec qui j'ai formé le projet de me marier.
 ù bien quelque obstacle venant de la différence de nos
-À âges, car elle a vingt ans et j'en ai six au plus; mais la
-ï volonté d'un enfant ne s'embarrasse pas pour si peu.
+âges, car elle a vingt ans et j'en ai six au plus; mais la
+volonté d'un enfant ne s'embarrasse pas pour si peu.
 
 Louise me donne des dragées, quand elle a été mar-
 
@@ -1369,72 +1316,67 @@ Un visiteur mystérieux entra dans la maison. Il ne fit
 1 pas de bruit, son pied ne heurta pas le seuil, son ombre
 ne glissa pas parmi les ombres qui jouaient diaphanes
 sur les murs. Personne ne vit la couronne de verveine
-qui ceignait son front. Pourtant, il entra, hôte royal et À
-4 muet. Il n'eut qu'à lever la main et tous les trésors de
-à bonheur s'anéantirent, et la maison s'écroula, comme
+qui ceignait son front. Pourtant, il entra, hôte royal et
+muet. Il n'eut qu'à lever la main et tous les trésors de
+bonheur s'anéantirent, et la maison s'écroula, comme
 si le feu calcinant ses murs avait abattu la charpente
-: du toit dans un tourbillon d'étincelles.
+du toit dans un tourbillon d'étincelles.
 Grand-mère mourut, la bonne grand-mère qui tirait
 des armoires les pommes crapies et roulait dans ses
 mains la pâte dorée des micherons quand on chauffait
 le four.
-: Il y a une telle surabondance de vie dans une âme
+Il y a une telle surabondance de vie dans une âme
 d'enfant que ce mot, la mort, n'a pas de sens pour lui.
 Tout au plus, une vague curiosité s'éveille lui et la
-forme rigide qui se dessine sous le drap évoque simple-
-; ment l'idée du sommeil.
+forme rigide qui se dessine sous le drap évoque simplement l'idée du sommeil.
 Il faudra des années et des années pour que ce mot
 prenne sa signification d'épouvante. Non, pas même
-aux heures enivrées de l'adolescence, l'homme n'aper4 çoit cette ombre sinistre, tombant des cimes inconnues,
-4 qui se déroulera à ses pieds, comme une vague, et
+aux heures enivrées de l'adolescence, l'homme n'aperçoit cette ombre sinistre, tombant des cimes inconnues,
+qui se déroulera à ses pieds, comme une vague, et
 noiera, peu à peu, le tumulte bariolé de la vie.
 Pourtant la douleur des vivants frappe l'enfant, parce
-4 qu'elle est réelle, et qu'elle n'échappe pas à la divina-
-; tion de sa sensibilité délicate. À
+qu'elle est réelle, et qu'elle n'échappe pas à la divination de sa sensibilité délicate.
 
-[p. 52] Grand-père se tenait devant lâtre, assis àla petitetable #4
-où il buvait la goutte tous les matins. Pas de protes-
-! tations, pas un cri de révolte: ces simples natures de
+[p. 52] Grand-père se tenait devant lâtre, assis à la petite table
+où il buvait la goutte tous les matins. Pas de protestations, pas un cri de révolte: ces simples natures de
 paysans, peu démonstratives, ont puisé une force de résignation infinie dans leur lutte contre la terre, contre
 les intempéries du ciel. » à
 Il avait l'air d'un étranger dans sa maison, et cela
-était plus triste que tout le reste. Des femmes marchaïient dans la chambre, ouvraicnt les armoires, re-
-; tournaient les piles de linge. Elles s'impatientaient: —
-grand-père répondait à leurs questions d'une voix loinlaine, comme si ces soins ne le regardaient pas, comme
+était plus triste que tout le reste. Des femmes marchaient dans la chambre, ouvraient les armoires, retournaient les piles de linge. Elles s'impatientaient: —
+grand-père répondait à leurs questions d'une voix lointaine, comme si ces soins ne le regardaient pas, comme
 s'ils étaient encore le privilège de celle qui était partie. « Dans la chambre voisine, une forme s'allongeait sous
 le drap, déjà lointaine. Un brin de buis trempait dans
 un verre d'eau, et les visiteurs, qui veillaient la morte,
-À parlaient bas, marchaïient à pas lents, et la maison
-. semblait pleine d'une invisible présence.
+parlaient bas, marchaient à pas lents, et la maison
+semblait pleine d'une invisible présence.
 Grand-père dit ces simples mots, regardant d'un air
-1 tout songeur le bois de la petite table, où les verres
-ont laissé des empreintes: à
-Kai — C'est le premier chagrin qu'elle me cause.
+tout songeur le bois de la petite table, où les verres
+ont laissé des empreintes:
+— C'est le premier chagrin qu'elle me cause.
 Puis il courbe le dos, sous une résignation.
 Depuis la mort de grand-mère, il est devenu tout:
 drôle: il ne sanglote pas, il ne s'enferme pas dans une
-À chambre. Comme par le passé, il va tailler ses ceps,
-4 bêcher la vigne, fauciller son champ d'orge. Seulement
+chambre. Comme par le passé, il va tailler ses ceps,
+bêcher la vigne, fauciller son champ d'orge. Seulement
 le cœur n'y est plus; la façon dont il accomplit ces
 actes trahit, par sa précision même, une pensée
 
-[p. 53] absente. Il ne sait pas, il serait bien en peine d'expli-
-4 quer la chose: il dit seulement, quand on le secoue
+[p. 53] absente. Il ne sait pas, il serait bien en peine d'expliquer la chose: il dit seulement, quand on le secoue
 « C'est plus fort que moi. » Mais quand il voit la table
-! avec la place vide, quand il trouve au jardin une herbe à
-À que grand-mère a plantée, il a un hochement de tête,
+avec la place vide, quand il trouve au jardin une herbe
+que grand-mère a plantée, il a un hochement de tête,
 4 un regard de côté, un silence terriblement significatif.
-À Des fois, il se trompe: ses idées se brouillent, il parle
-À de sa femme comme si elle était vivante. je
-Puis il se met à parler de sa fin prochaine, comme À
+Des fois, il se trompe: ses idées se brouillent, il parle
+de sa femme comme si elle était vivante.
+Puis il se met à parler de sa fin prochaine, comme
 d'une chose nécessaire, attendue, et qui le laisse tout
-fait indifférent.
+à fait indifférent.
 ; Il regarde sa veste de futaine, qu'on a reprisée largement, et il dit: À
 ; — Pas la peine! Je serai usé avant elle. T'ES À
 à Les misères de la vie, la pluie d'orage, les nuits de
 gel ne lui arrachent plus un cri de révolte. Il a accepté
 tout passivement; il a changé; c'est presque avec un
-À accent d'égoïsme qu'il répète::
+accent d'égoïsme qu'il répète::
 — Les jeunes se
 Et toujours ce refrain désolé, qui revient comme une à
 obsession: ne
@@ -1442,17 +1384,15 @@ obsession: ne
 de tabac.
 Quand on essaie de le remonter, de le faire rire, de
 lui raconter les histoires qu'il aimait autrefois, il vous
-: regarde fixement, hébété, et on ne sait s'il va se fâcher;
+regarde fixement, hébété, et on ne sait s'il va se fâcher;
 . ou bien rire.
 Ni l'un, ni l'autre! Il regarde le vide à côté de sa
 chaise.
 Du reste, aucune peur de la mort. Il l'envisage avec
-1 fermeté, lui trouvant plutôt la physionomie souriante.
+fermeté, lui trouvant plutôt la physionomie souriante.
 Et cela aussi est triste quand on y songe: il faut que
 
-le rouet d'ivoire Le:
-
-[p. 54] l'existence ait été bien dure au pauvre vieux, pour Ne.
+[p. 54] l'existence ait été bien dure au pauvre vieux, pour
 qu'il accepte d'en sortir avec une résignation si méprisante.
 
 Plus tard, dans la vie, on la retrouvera, cette crainte
@@ -1506,7 +1446,7 @@ Alors elle prit un air de stupeur lamentable, avec sa
 façade dont le crépi s'écaillait et son toit qui s'en allait
 chaque jour.
 Et le cœur de la maison cessa de palpiter, le cœur vibrant, énervé, qui s'élargissait pour nous contenir tous
-à mesure que des enfants naïssaient, ce cœur dont,
+à mesure que des enfants naissaient, ce cœur dont,
 chaque battement portait dans les profondeurs des
 murs en flot puissant de vie, de beaux rires frais, des
 béêlements de moutons, des claironnements de coq.
@@ -1520,46 +1460,44 @@ remous où tournoient les couleurs, les clartés et les
 sons. Comme l'eau rejaillit en gouttelettes sous les
 mains du nageur, il me semble que chacun de mes
 
-10 le rouet d'ivoire OUR
-[p. 56] mouvements soulève dans le monde des houles innom- à
-à brables' de joie. Cet univers harmonieux, roulant sur
+[p. 56] mouvements soulève dans le monde des hordes innombrables'de joie. Cet univers harmonieux, roulant sur
 son axe d'or, monte dans la clarté ou sombre dans les
 
-ténèbres, suivant le rythme alterné du jouret dela nuit.
+ténèbres, suivant le rythme alterné du jour et de la nuit.
 L'air se peuple de figures mystérieuses que les sens
-, grossiers de l'homme ne perçoivent pas..
+grossiers de l'homme ne perçoivent pas..
 il Il tient dans quatre arpents de terre, cet immense
 univers. Le bois de sapins, qui dresse sur la côte sa
 masse noire, est une région inexplorée, une Cimmérie
 où rôdent des apparitions. Pourtant il déconcerte nos
 pas par l'ampleur de ses proportions; il enferme des
-! clartés insondables, qui depuis se sont éteintes.
+clartés insondables, qui depuis se sont éteintes.
 C'est que nous vivons, comme les enfants, au ras de
 la terre.
 Rien de trivial: aucune chose n'est inerte. Le caillou du chemin avec ses veines bigarrées, le casson
-! de vaisselle, qui luit là-bas, comme un soleil, tombé
-parmi les mauves, le morceau de ferraille arraché à un “4
-tombereau, recèlentdes profondeurs d'amusement. Tant
+de vaisselle, qui luit là-bas, comme un soleil, tombé
+parmi les mauves, le morceau de ferraille arraché à un
+tombereau, recèlent des profondeurs d'amusement. Tant
 de vie est en nous, qu'elle se,communique aux moindres
-À objets par la vertu de notre attouchement.
-À Elle est bonne, la terre. Jamais elle ne nous prodiguera
-3. avec plus d'effusion sa tendresse maternelle! Elle étend
+objets par la vertu de notre attouchement.
+Elle est bonne, la terre. Jamais elle ne nous prodiguera
+avec plus d'effusion sa tendresse maternelle! Elle étend
 ses flancs que le soleil réchauffe, et dont la tiédeur
-À pénètre nos membres quand nous nous roulons sur elle.
+pénètre nos membres quand nous nous roulons sur elle.
 Tout le monde des infiniment petits s'agite dans l'herbe
 haute, le monde bruissant qui nous épouvante et nous
 
-1 ravit. La poussière chaude coule sur nos mains, comme …
+ravit. La poussière chaude coule sur nos mains, comme
 une eau. Une coccinelle monte le long d'un brin de
-chaume, soulève ses élytres, déploie des aïles de gaze
+chaume, soulève ses élytres, déploie des ailes de gaze
 fripée, et s'envole. Nous ramassons les graines rondes
 
 des mauves, qu'on appelle des fromageons, à cause de
 
-. [p. 57] leur forme, et cueillant les fleurs molles de rosée, nous A
-- perçons la corolle d'un trou pour en sucer le miel. ne,
+[p. 57] leur forme, et cueillant les fleurs molles de rosée, nous
+perçons la corolle d'un trou pour en sucer le miel. ne,
 ; Puis l'enfant se hausse, sa taille grandit: alors ses
-4 yeux n'aperçoivent plus le bruissement de la vie, qui
+yeux n'aperçoivent plus le bruissement de la vie, qui
 court au ras du sol, et la souffrance vient à mesure qu'il
 se détache de la terre.
 Tout le secret du bonheur conservé dans l'enfance
@@ -1569,29 +1507,27 @@ Quand je songe à ces premières années, un flot de Fr:
 des villes, escortés d'une domestique, avec des airs
 raisonnables de petits hommes.
 Il était doux d'avoir autour de soi, avec la liberté, la
-vie bruyante d'un village. Il était bon de porter ses à
+vie bruyante d'un village. Il était bon de porter ses
 mains sur de vieilles choses usées au contact des 71100
 hommes et qui avaient pris dans ce commerce une
 À douceur singulière. Les cours où poussaient des fourrés
-d'orties étaient encombrées d'un désarroi detombereaux, #4
-À de herses, de charrues mises au rancart, et ces débris
+d'orties étaient encombrées d'un désarroi de tombereaux.
+de herses, de charrues mises au rancart, et ces débris
 se prêtaient docilement à nos yeux, avec des complaisances de vieux qui entrent dans une ronde d'enfants
 et dansent sur leurs genoux qui flageolent.
 Soyez bénies, vieilles auges de pierre fendues où le
-bétail ne venait plus boire, où l'on se couchaït, les.
-3 membres pénétrés de votre tiédeur! soyez bénis, cha- kr.
-riots délabrés, dont les chaînes nous balançaient +4
+bétail ne venait plus boire, où l'on se couchait, les
+membres pénétrés de votre tiédeur! soyez bénis, chariots délabrés, dont les chaînes nous balançaient +4
 doucement! soyez bénis, vieux puits à la margelle
 creusée par le frottement des cordes, qui conteniez
 le ciel immense!
 Toutes ces vieilleries, qui nous aimaient, s'accroupissaient docilement pour faciliter nos jeux, semblables à
 
-le rouet d'ivoire
 [p. 58] des monstres, qui flattés par une main d'enfant, poussent un grognement de plaisir.
 Elles oubliaient leur décrépitude pour se hausser à
 des emplois glorieux. Un tombereau où l'on rentre les
 pommes de terre devenait un vaisseau dont l'étrave
-fendait la mer. Nous étions de grands artistes, et notrè
+fendait la mer. Nous étions de grands artistes, et notre
 imagination à chaque instant façonnait la réalité, et
 recréait le monde.;
 Où est-il, le sourire adorable qui se devinait derrière
@@ -1604,32 +1540,31 @@ de sa « nouveauté fleurie ». Le merveilleux se dissipe, et
 la raison s'occupe de reconstruire le vaste univers, en
 lui donnant les arêtes géométriques d'un cristal.
 Par moments, quelque ressouvenance de ce bonheur
-primitif, mais combien fugitive! à
+primitif, mais combien fugitive!
 Maintenant, il me semble que je descends dans quelque monstrueux hypogée, dont les parois se resserrent
 de jour en jour. Mes mains tâtonnantes rencontrent la
 muraille froide, et les heurts du chemin font trébucher
 mes pas. Où me conduit-elle cette route inconnue? Elle
 est si pâle, si voilée, quand je me retourne, la clarté que
-ù j'entrevois dans le lointain du monstrueux couloir!
+j'entrevois dans le lointain du monstrueux couloir!
 l'église
 L'église est nue comme une grange. Des touffes d'orties
-obstruent les fenêtres. Seule, une rosace de vitrail surje monte la porte d'entrée.
+obstruent les fenêtres. Seule, une rosace de vitrail surmonte la porte d'entrée.
 
-[p. 59] À Les vêpres finissant, quand les dévotes récitent le
-ï chapelet, le curé se promène entre les bancs; alors les
-; lueurs du vitrail font ruisseler sur son surplis des
-à. pourpres, des ors, des bleus somptueux, comme si le
+[p. 59] Les vêpres finissant, quand les dévotes récitent le
+chapelet, le curé se promène entre les bancs; alors les
+lueurs du vitrail font ruisseler sur son surplis des
+pourpres, des ors, des bleus somptueux, comme si le
 ) bon Dieu voulait le dédommager.
 ) Au mois de Marie, l'église s'emplit de mystiques
-il clartés.
+clartés.
 Une ombre épaisse flotte dans le chœur, et le curé
-y passe devant l'autel, silencieux et blanc, comme une
+passe devant l'autel, silencieux et blanc, comme une
 apparition.
 Il monte en chaire.
 Alors il lit longuement des récits qui font passer dans
 nos âmes le frisson de l'enfer. Il dit l'histoire du Juif
-qui perça d'un poignard la sainte hostie et la vit s'envoler, emplissant la chambre de sa palpitante blan-
-à cheur. Un flot de sang ruisselait de sa blessure.
+qui perça d'un poignard la sainte hostie et la vit s'envoler, emplissant la chambre de sa palpitante blancheur. Un flot de sang ruisselait de sa blessure.
 Puis vient la mort d'un athée, promettant à un ami de;
 lui apporter des nouvelles de l'au-delà. L'ami lisait un:
 livre; sur la page s'était soudain marquée l'empreinte
@@ -1644,24 +1579,22 @@ des buis amers.
 ( Sœur Stanislas garde le troupeau des petites filles.
 Une face de cire, effrayante de rigidité sous sa cornette. À la messe basse, quand sœur Stanislas a comle rouet d'ivoire: ONE
 [p. 60] munié, un frémissement de ferveur court le long de son
-échine; elle baisse son voile noir pour mieux conserver 1]
+échine; elle baisse son voile noir pour mieux conserver
 les délices qui l'inondent, et on ne voit plus que ses
 mains jointes, exsangues.
 Elle fronce les sourcils, quand un garçon remue sur
 son banc.
 Terrible est sœur Stanislas, statue de la dévotion,
-14 dont le profil se détache, très blane, sur le vitrail, àla
-messe basse du matin, tandis que le curé chuchote, que à
+dont le profil se détache, très blane, sur le vitrail, à la
+messe basse du matin, tandis que le curé chuchote, que
 la sonnette éparpille son tintement, tandis que le jour
-1 frôle la vitre de son aile blanche de givre.
+frôle la vitre de son aile blanche de givre.
 Nous avions construit, Simone et moi, une petite
-1 baraque avec des maches de sarments et des planches
-de tombereaux, et, blottis dans ce refuge, nous regar4h dions la rue, le soleil miroitant sur les socs et les poules
-hi. que le vent ébouriffait. 9 À
-
-À ù Nous nous serrions l'un contre l'autre, pleins d'admi-
-1 ration pour notre travail. Elle avait une fenêtre et une
-8 porte, notre petite maison. Eu
+baraque avec des maches de sarments et des planches
+de tombereaux, et, blottis dans ce refuge, nous regardions la rue, le soleil miroitant sur les socs et les poules
+que le vent ébouriffait.
+Nous nous serrions l'un contre l'autre, pleins d'admiration pour notre travail. Elle avait une fenêtre et une
+porte, notre petite maison.
 
 De magnifiques chimères traversaient nos esprits.
 
@@ -1669,20 +1602,20 @@ Simone m'embrassa, de contentement.
 
 Une vieille passa, l'Annette, une mauvaise langue,
 
-34 qui criaillait après son homme au long des jours. Elle
+qui criaillait après son homme au long des jours. Elle
 
-40 entendit le baiser, leva le doigt, et dit d'un air mena-
+entendit le baiser, leva le doigt, et dit d'un air mena-
 
 (4 Vous n'avez pas honte. La chère sœur le saura.
 
-ni Pendant huit jours, je vécus le cœur torturé, épiant y
-10 les allées et venues de la vieille, attendant une inter-
+Pendant huit jours, je vécus le cœur torturé, épiant
+les allées et venues de la vieille, attendant une inter-
 
 La catastrophe m'anéantit.
 
 [p. 61] Il fallut comparaître devant sœur Stanislas.
 Penchée sur sa table, elle repassait un napperon
-. d'autel. Parfois elle approchaït le fer de sa joue pâle,
+d'autel. Parfois elle approchait le fer de sa joue pâle,
 puis l''appuyait de nouveau sur le linge qui fumait, et
 son profil se détachait sur le carreau verdi par l'humidité montant des terres.
 Elle ne parlait pas, toute à sa besogne, prolongeant
@@ -1691,13 +1624,11 @@ Enfin elle dit d'une voix blanche, sans que sa lèvre:
 — Vous avez embrassé Simone!
 Je protestai : —
 
-possible, ma chère sœur? c'est elle qui a com- À
-
-mencé. —
+possible, ma chère sœur? c'est elle qui a commencé. —
 
 Mauvaise raison. L'Annette vous a vus.
 
-; Ma main levée esquissa dans l'air le: serment:
+Ma main levée esquissa dans l'air le: serment:
 « Boule de gomme, boule de fer, si jen ai menti, que
 j'aille en enfer. »
 Mais déjà la sœur cassait net dans ma bouche la protestation, me jetant un brutal:
@@ -1707,11 +1638,10 @@ Mais déjà la sœur cassait net dans ma bouche la protestation, me jetant un br
 Je sanglotai, éperdument, épongeant mes larmes avec
 ma casquette.
 — Péché mortel, péché mortel!
-! Elle me souffletait de son anathème: Péché mortel; je nr.
-ne comprenais pas bien, mais j'étais d'autant plus ter- a
-rifié. Pressentant mon ignorance, sœur Stanislas À
-4 m'expliqua que javais « l'âme toute noire » et qu'une «
-4 bonne confession la lessiverait.:
+Elle me souffletait de son anathème: Péché mortel; je
+ne comprenais pas bien, mais j'étais d'autant plus terrifié. Pressentant mon ignorance, sœur Stanislas
+m'expliqua que javais « l'âme toute noire » et qu'une
+bonne confession la lessiverait.:
 ‘Pour cela il fallait attendre que jaie lâge de ‘Ni
 raison.
 le rouet d'ivoire. — 4 À
@@ -1721,10 +1651,10 @@ ses ges ar: res A
 Souvent, jouant à la marelle, je m'arrêtais le pieden:
 
 ! l'air, fou de terreur en songeant que j'avais l'âme toute
-noire et que « se voyait
-premier maître ».
+noire et que « ça se voyait
+». premier maître ».
 La vendange sur les coteaux mosellans a la beauté
-po, d'une fête antique.
+d'une fête antique.
 Par les chemins s'avance le Silène pansu, à califourchon sur son âne qu'il fouette d'un pampre. Des enfants
 barbouillés grimpent derrière les cuvelles pour voler du
 raisin. Au coin d'un pré, un vigneron foule les grappes,
@@ -1732,12 +1662,12 @@ debout sur un chariot, du soleil plein les yeux, la face:
 épanouie d'un large rire: le rire des bonnes années. Des
 pulpes écrasées et des pépins sont collés à ses jambes
 velues, et des guêpes, l'abdomen cerclé d'or, tourbillonnent autour de la cuve. L'homme se baisse et enfonce
-! une pelle de bois dans l'amoncellement des grappes
+une pelle de bois dans l'amoncellement des grappes
 noires, et le moût gicle, ruisselle, et lèche de son flot
 écumeux les douves de la cuve teintée de pourpre.
 ) Les bandes de vendangeurs se sont égaillés dans les
 vignes. Une femme a suspendu sa camisole au bout d'un
-18 échalas; le haïllon rouge tire l'œil et claque au vent
+échalas; le haillon rouge tire l'œil et claque au vent
 comme un drapeau; et quand le soir vient, des bandes
 d'étourneaux s'abattent du ciel, comme une trombe de
 grêle: on les entend jacasser au ras du sol dans l'épaisseur des ceps.
@@ -1764,34 +1694,30 @@ lumineux. —
 Y a-t-il besoin de travailleurs dans cette maison?
 demanda la voix.
 Ma mère répondit: « Nous avons tout not' monde. »
-Alors l'homme poussa un soupir contenu, une sorte à
+Alors l'homme poussa un soupir contenu, une sorte
 d'exclamation douloureuse.
 Ma mère était bonne. Un obscur instinct de sympathie 'attachait aux chiens errants, aux bêtes brutalisées,
 aux miséreux qui vont de porte en porte, un bissac sur « le dos, murmurant des paroles humbles. Elle se ravisa:
 — Entrez toujours; on verra à s'arranger.
 L'homme prit une chaise, et s'installa près de la porte
-: entr'ouverte, comme s'il n'osait pas pénétrer plus avant.
+entr'ouverte, comme s'il n'osait pas pénétrer plus avant.
 Une langue d'or jaillit, léchant les ételles amoncelées
 dans l'âtre; une clarté dansa sur les murs, et l'étranger
 cligna les yeux, recevant les reflets en plein visage.
 
 le rouet d'ivoire PTIT
 
-[p. 64] Alors on le vit mieux. br:
+[p. 64] Alors on le vit mieux.
 
-Il n'était pas vêtu comme les travailleurs des champs. Ne
+Il n'était pas vêtu comme les travailleurs des champs.
 
 Une jaquette élimée enveloppait son corps maigre; son
 
 cou s'allongeait, avec la pomme d'Adam très sailk
 
-1 lante, sortant de quelque chose de blanc qui ressem-;
-
-blait à un faux-col. Il avait à ses pieds des bottines
-éculées. (
-
-À On eût dit un employé de la ville. Toute sa personne #4
-exhalaït une misère décente qui vous serrait le cœur.
+1 lante, sortant de quelque chose de blanc qui ressemblait à un faux-col. Il avait à ses pieds des bottines
+éculées.
+On eût dit un employé de la ville. Toute sa personne exhalait une misère décente qui vous serrait le cœur.
 
 — D'où venez-vous? demanda ma mère.
 
@@ -1804,35 +1730,32 @@ cherchait ses mots, comme si notre langage ne lui était
 pas familier.
 
 Avec bien des difficultés, il expliqua qu'il exerçait
-la profession de sculpteur, dans une petite ville d'Allemagne. Le père étant mort, laissant les enfants dans À
-
-1 la misère, toute la famille s'était dispersée. Lui s'en
+la profession de sculpteur, dans une petite ville d'Allemagne. Le père étant mort, laissant les enfants dans
+la misère, toute la famille s'était dispersée. Lui s'en
 allait à Paris pour se perfectionner dans son art.
 
-Il disait ce mot, « son art avec une sorte d'orgueil
+Il disait ce mot, « son art », avec une sorte d'orgueil
 et d'exaltation qui nous frappa.
-Chemin faisant, comme il n'était pas riche, il avait "1
-« songé à travailler dans les fermes pour gagner un peu
-d'argent. Les froids d'hiver approchaïent. grelottait
+Chemin faisant, comme il n'était pas riche, il avait
+songé à travailler dans les fermes pour gagner un peu
+d'argent. Les froids d'hiver approchaient. Il grelottait
 sous son mince vêtement, et Paris, qui l'attirait, lui faisait peur.
 Il insistait pour qu'on l'engageät avec les autres travailleurs: il pourrait porter une hotte de raisin, tout;
 comme un autre.
-Ma mère eut un sourire imperceptible, en considérant À
-
-1 [p. 65] ses épaules menues, sa haute taille qni ployait, ses vé-
-; tements décents et misérables.
-: — Restez toujours, on verra à s'arranger.
-: Mais un bruit joyeux retentit. La bande des vendangeurs rentrait, heureux du repos et de la journée faite.
+Ma mère eut un sourire imperceptible, en considérant
+[p. 65] ses épaules menues, sa haute taille qui ployait, ses vêtements décents et misérables.
+— Restez toujours, on verra à s'arranger.
+Mais un bruit joyeux retentit. La bande des vendangeurs rentrait, heureux du repos et de la journée faite.
 Les femmes posaient avec précaution sur la crédence
 les paniers contenant le démel, les belles grappes noires
-1 et bleues qu'on étale pour les conserver sur la paille
+et bleues qu'on étale pour les conserver sur la paille
 des greniers. Les hommes, ayant passé leurs mains
 dans la flamme claire pour se réchauffer les doigts,
 allaient faire un tour dans la bougerie pour voir si la
 cuvée fermentait.
 La table fut mise en un clin d'œil. ne
 Une fumée odorante sortait de la soupière et montait;
-en fine vapeur autour de la lampe de cuivre. Les pommes "4
+en fine vapeur autour de la lampe de cuivre. Les pommes
 de terre farineuses croulaient dans un grand plat, autour
 d'un morceau de lard qui tremblotait.
 — A table! A table!
@@ -1842,48 +1765,47 @@ gaillard taillait à tour de bras dans la miche.
 Faites comme nous, dit ma mère à l'étranger.
 Il s'approcha, hésitant, inquiet, sous les regards qui
 l'observaient. Mais quand il eut mangé une bouchée, il
-; ne se contint plus, et il se mit à dévorer, comme une bête.
+ne se contint plus, et il se mit à dévorer, comme une bête.
 Par moments, il soufflait, et jetait un regard à la
-1 robée sur l'assistance, honteux de son appétit.
+dérobée sur l'assistance, honteux de son appétit.
 Ma mère trouva un mot pour l'excuser:;
 — C'est si dur de pâtir, quand on est jeune.
-à Il comprit, et son œil prit cette expression de douceur
-6 intelligente, qu'on trouve dans les yeux des chiens er- À
-rants que l'on caresse.
+Il comprit, et son œil prit cette expression de douceur
+intelligente, qu'on trouve dans les yeux des chiens errants que l'on caresse.
 65 le rouet d'ivoire.
 
 le rouet d'ivoire
 [p. 66] Après le souper, on faisait ordinairement un grand
-je cercle autour du feu. Les conversations allaient leur
+cercle autour du feu. Les conversations allaient leur
 train, on supputait le rendement des'vignes vendangées
-! dans la journée. On se récréait, car la récolte était
-ï bonne. L'homme prit sa place et nous raconta son histoire.
+dans la journée. On se récréait, car la récolte était
+bonne. L'homme prit sa place et nous raconta son histoire.
 Il dit la mort du père, éparpillant la couvée à tous
 les hasards de l'existence, la nécessité où il se trouvait
-de gagner son pain. Il raconta les jours de vagabondage, la vie erranie, les nuits passées dans le fossé, les
+de gagner son pain. Il raconta les jours de vagabondage, la vie errante, les nuits passées dans le fossé, les
 navets qu'on volait dans un champ, sa seule nourriture
-À pendant des semaines. — Il dit la dureté des refus qui
+pendant des semaines. — Il dit la dureté des refus qui
 vous ferment les portes, et par intervalles, dans cette
 vie de misère, comme des jours lumineux dans une
 ombre infinie, les revenants-bons de cette existence, les
-1 braves gens hospitaliers, dont l'accueil réchauffait le
+braves gens hospitaliers, dont l'accueil réchauffait le
 cœur. —
 Comme ce soir, conclut-il!:
 .. Nous nous taisions, émus devant cette vie pantelante,
-battue de souflle, trouée de misère, comme un haïllon
-accroché à une loque. à
+battue de souflle, trouée de misère, comme un haillon
+accroché à une loque.
 L'homme s'exprimait gauchement, chachant la paille
 140 comme on dit chez nous. Il cherchait ses mots et les
 estropiait, si bien que des rires fusaient autour de lui
 dans le cercle des vendangeuses.
-Alors il tâtonnait, redevenu soudain hésitant et crainüf. Pourtant une fierté perçait dans ses paroles, la
+Alors il tâtonnait, redevenu soudain hésitant et craintif. Pourtant une fierté perçait dans ses paroles, la
 fierté de l'artiste qui vit pour son art. Il nous expliquait
 longuement qu'il n'était pas tailleur de pierre, craignant
 une confusion dans les cerveaux frustes de paysans.
 Avec un luxe de détails que sa prononciation rendait
 comique, il nous décrivit un monument qu'ils avaient
 
-[p. 67] élevé sur la tombe du mort, lui et ses frères: une coFi lonne funéraire portant à son sommet un genius qui
+[p. 67] élevé sur la tombe du mort, lui et ses frères: une colonne funéraire portant à son sommet un genius qui
 tenait une torche.
 Il prononçait Genious à la manière allemande.
 Puis il saisit un long carnet qui se trouvait dans une
@@ -1891,12 +1813,11 @@ poche de sa jaquette et l'entr'ouvrit.
 Première révélation de l'art. Il me parut merveilleux,
 ce cahier, qui enfermait dans ses pages la vie notée en
 esquisses rapides, saisies au vol, immobilisant pour
-jamais, en des attitudes parlantes, toute l'infinie com- À
-plexité de ses mouvements, choisissant le détail évocateur dans le tourbillon incessant de ses métamorphoses.
+jamais, en des attitudes parlantes, toute l'infinie complexité de ses mouvements, choisissant le détail évocateur dans le tourbillon incessant de ses métamorphoses.
 — Ici c'était un bon bourgeois allemand fumant sa
 pipe de porcelaine, criblé de soleil, devant sa chope de
 bière d'où coulait un flot d'écume; plus loin un moulin;
-à vent, tombant en ruines, dessinait sur le ciel le squek lette de ses aïles; ailleurs un chien en arrêt, ayant dans
+à vent, tombant en ruines, dessinait sur le ciel le squelette de ses ailes; ailleurs un chien en arrêt, ayant dans
 l'échine un frisson de convoitise, guettait une perdrix,;
 la patte levée, le nez au vent!
 Les porteurs se récréaient. — Avec cette mobilité
@@ -1905,12 +1826,11 @@ l'homme maintenant, malgré la jaquette mince et les
 bottines éculées. Et les vendangeuses ébouriffées à qui
 il avait promis qu'il dessinerait leur portrait, ne riaient
 plus.
-É L'homme glissa son carnet dans sa poche, simplement, comme s'il ne s'apercevait pas qu'il portait des
+L'homme glissa son carnet dans sa poche, simplement, comme s'il ne s'apercevait pas qu'il portait des
 trésors.
-Puis il alla coucher sur le grenier avec les iravail-
-leurs.
+Puis il alla coucher sur le grenier avec les travailleurs.
 Le lendemain, on vendangea la vigne de Saint-Galas.
-ù Une brume ondoyait sur côte, un brouillard d'automne
+Une brume ondoyait sur côte, un brouillard d'automne
 
 le rouet d'ivoire
 dan que le soleil transperçait, colorant par endroits la masse
@@ -1953,7 +1873,7 @@ regarde bien, comme ça, en fermant à demi les yeux ‘il
 Mystérieux enchaînement de l'Art! La vie naissait
 sur ce papier, courait, frémissait, animant soudain sa
 blancheur d'un bruissement d'images. Sous ces doigts
-ensorcelés des formes s'ébauchaient, qui, précisant
+ensorcelés des formes s'ébauchaient, qui, se précisant
 peu à peu, gardaient pourtant dans leurs contours
 quelque chose de son indécision, de son perpétuel il
 devenir. — Tantôt il dessinait un porteur de tendelins
@@ -2029,13 +1949,13 @@ peu à peu, gardaient pourtant dans leurs contours Ka)
 quelque chose de son indécision, de son perpétuel à
 devenir. — Tantôt il dessinait un porteur de tendelins
 qui descendait la côte, pliant à demi sous le faix, les
-jambes écartées pour mieux se tenir d'aplomb, les nu
+jambes écartées pour mieux se tenir d'aplomb, les
 
 semelles solidement implantées dans la terre croulante
 des sentiers; tantôt il croquait la silhouette d'un saule,
-planté au bord de l'eau, immobile et rêvant, tout pareil. #4
+planté au bord de l'eau, immobile et rêvant, tout pareil.
 à un vieux, avec sa tête grise.
-Et des pampres couraient sur les bords du papier, des te
+Et des pampres couraient sur les bords du papier, des
 pampres flexibles, chargés de feuilles et de grappes,
 pareils aux couronnes que les vendangeurs portaient,
 marchant derrière les chariots.
@@ -2047,7 +1967,6 @@ remuent les vaines dialectiques, il plane, haut et
 clair, comme le chant de la grive à la cime d'un peuplier. Il me rappelle à tout instant cette vérité profonde, Dit
 one par un loqueteux, que le plus noble effort de
 
-le rouet d'ivoire
 [p. 70] l'art doit être de rendre la vie, de l'aimer et de la comprendre, d'en saisir les aspects les plus fugitifs, les mouvements les plus légers, tout le chaos tumultueux des:
 apparences, pour les fixer à jamais sous les espèces de
 la Beauté.
@@ -2055,14 +1974,14 @@ Il l'aimait la vie, le camp-volant, — qui portait sur sa
 jaquette la poussière des grands chemins, mordait à
 pleines dents les grappes, et clignait les yeux, dans le.
 soleil.
-Il avait senti au creux de son estomac la brülure de
+Il avait senti au creux de son estomac la brûlure de
 la faim, il avait tendu le dos sous le cinglement de la
 rafale, il avait mangé des navets qu'il volait dans les
-champs. Pourtant il aimait la vie, et parce qu'il Vaimait, elle lui était bonne, déroulant à sestyeux enivrés
+champs. Pourtant il aimait la vie, et parce qu'il l'aimait, elle lui était bonne, déroulant à ses yeux enivrés
 la grâce de ses lignes, le papillotement de ses couleurs.
-Il partit la vendange terminée. À
+Il partit la vendange terminée.
 On aurait voulu le retenir. Il parlait de son art, de
-: Paris, des visites aux musées.
+Paris, des visites aux musées.
 Il partit, par un soir d'octobre, à l'heure où des
 pourpres sanglantes agonisent dans le soir, à l'heure
 où des ombres endeuillent la plaine, sous le premier
@@ -2077,7 +1996,6 @@ l'air. —
 Un Dieu Faunus, avec des cornes, des pieds de bouc,
 la lèvre courbée sur une flûte de roseaux.
 Il n'est jamais revenu.
-à Mer
 
 [p. 71] nuits lorraines
 
@@ -2093,13 +2011,11 @@ bruits avaient un retentissement mystérieux, au cœur
 
 de la maison.
 
-O nuits lorraines, tour à tour briilantes de gelée ou
+O nuits lorraines, tour à tour brûlantes de gelée ou
 
 balayées de rafales, quelle étrange fascination vous
 
-exerciez sur nos âmes d'enfants, avec vos enchante-:
-
-ments, vos sons de voix, vos apparitions effrayantes ou
+exerciez sur nos âmes d'enfants, avec vos enchantements, vos sons de voix, vos apparitions effrayantes ou
 
 grotesques!
 
@@ -2130,51 +2046,45 @@ Soudain, un choc retentit: la vitre a sonné, frappée
 
 [p. 72] par une main: de la rue monte une voix bizarrement
 déguisée :
-A — Voulez-vous dailler? ne
+— Voulez-vous dailler?
 — Oui.
-ni — Mariez-nous.
-3 — Avec qui? A de;
+— Mariez-nous.
+— Avec qui?
 — Le grand Charles.
-1 — Il est trop petit.
+— Il est trop petit.
 
 — Il est trop bête.
 Des rires de filles sonnent de l'autre côté de la vitre Na)
-Et c'est toute une revue des habitants du village, tour
-nant en ridicule les travers, les gestes familiers à cha-
-à cun, sans trop de malignité.
+Et c'est toute une revue des habitants du village, tournant en ridicule les travers, les gestes familiers à chacun, sans trop de malignité.
 Dans la maison, des filles baissent la tête soudain, et
 rougissent quand on leur jette un nom dans la nuit. Tout
 
-ï un amour qui se croit ignoré, qui a grandi dans le mys-
-
-1 tère et s'effare soudain, dans cette brutale révélation.
-Et l'enfant intrigué rit comme l'assemblée, sans comil prendre, ayant peut-être un pressentiment des passions
-4 qui troublent les hommes.
+un amour qui se croit ignoré, qui a grandi dans le mystère et s'effare soudain, dans cette brutale révélation.
+Et l'enfant intrigué rit comme l'assemblée, sans comprendre, ayant peut-être un pressentiment des passions
+qui troublent les hommes.
 La nuit redevient silencieuse. En
 ï On ne daille plus dans les villages lorrains. Infinie
-41 mélancolie de voir aujourd'hui les villages entassés,
+mélancolie de voir aujourd'hui les villages entassés,
 LAVE biottis au creux des terres, sous les pluies d'automne,
-! sous les rafales de neige dont les blancheurs tourbillon-
-1 nent dans la nuit, sans qu'aucune voix se lève du passé
+sous les rafales de neige dont les blancheurs tourbillonnent dans la nuit, sans qu'aucune voix se lève du passé
 pour les secouer de leur torpeur, ressusciter dans leurs
 rues le mystérieux enchantement du daillage!
-à On vit chez soi, égoïste, calfeutré. La vie se fait dure;
+On vit chez soi, égoïste, calfeutré. La vie se fait dure;
 on pense à la vigne qui gèle tous les ans, au blé qui ne il
 1 se vend pas.
 
 [p. 73] Toute joie a fui de nos mains; ñous ne tenons plus
-que des cendres. (7
+que des cendres.
 Plus encore que la mort des hommes, il faut pleurer
 la mort des vieux usages.
 
 A chaque instant des apparitions surgissent de la
-nuit d'épouvante. Sortant de l'ombre pluvieuse, elles se à (
+nuit d'épouvante. Sortant de l'ombre pluvieuse, elles se
 dressent avec une netteté d'hallucination, et se dessinent »
-dans le cercle de clarté que projettent la lampe et le À
+dans le cercle de clarté que projettent la lampe et le
 rayonnement de l'âtre.
-Venait la Saint-Sylvestre. Des chocs formidables il
-ébranlaïent le corridor. Nous sursautions, et ma mère
-qui tricotait disait simplement: « On brise la vieille A
+Venait la Saint-Sylvestre. Des chocs formidables ébranlaient le corridor. Nous sursautions, et ma mère
+qui tricotait disait simplement: « On brise la vieille
 année! » Partout roulaient, sonnant contre les portes,
 les brechons de laitières, les vieux seaux percés,
 ramassés dans le ruisseau. La nuit, blanche de lune,
@@ -2186,24 +2096,24 @@ prend à se pencher sur la profondeur des temps, pour
 interroger ces vieux usages. Personne ne sait plus, et
 ces choses, maintenant, ont disparu.
 Saint-Nicolas. Le saint, coiffé d'une perruque d'étoupes,
-suivi du père Fouettard, visitait les maisons, et distribuaït aux enfants des noix enveloppées de papier doré. À
-- Mardi-Gras. Oh, les apparitions grotesques! Les
+suivi du père Fouettard, visitait les maisons, et distribuait aux enfants des noix enveloppées de papier doré.
+Mardi-Gras. Oh, les apparitions grotesques! Les
 masques entraient, tourbillonnaient dans un pêle-mêle
-1 joyeux, LE les papillons de les éphémères
-à blanchâtres qui sortent de la rivière, les soirs de cha-
+joyeux, LE les papillons de nuit, les éphémères
+blanchâtres qui sortent de la rivière, les soirs de cha-
 
-4 le rouet d'ivoire ‘NC
-[p. 74] leur, et viennent se brûler les ailes au verre de la lampes
-Masques terrifiants! Ils avaient noirci leur visage de gi:
+4 le rouet d'ivoire. [p. 74] —
+leur, et viennent se brûler les ailes au verre de la lampes
+Masques terrifiants! Ils avaient noirci leur visage de
 suie, et roulaient des yeux blancs qui nous effrayaient.
-D'autres, ayant soufflé dans la farine, montraïient
+D'autres, ayant soufflé dans la farine, montraient
 d'étranges faces lunaires. Sur leur dos pesait la défroque
 héroïque, la friperie glorieuse qu'on avait tirée des
 crédences pour la solennité: schapskas de la grande
-. armée, bonnets de voltigeurs, velus comme des oursons.
+armée, bonnets de voltigeurs, velus comme des oursons.
 La cohue mettait dans la nuit le papillonnement léger
 des ors éteints, des soies passées, des galons défraîchis.
-faisaient trois tours dans la chambre, parlaient
+Ils faisaient trois tours dans la chambre, parlaient
 d'une voix bizarre, et s'évanouissaient dans la nuit
 pluvieuse. ;
 Et d'autres, d'autres, des apparitions de misère! A
@@ -2212,139 +2122,128 @@ se dréssaient dans l'encoignure de la porte, levant des
 faces terreuses. La boue des chemins s'écaillait sur
 leurs loques, et leurs pieds étaient entortillés de
 vieux linges. Ils parlgient d'une voix suppliante, et
-0 sortaient de la nuit, ayant dans les yeux un indicible
-1 effroi: leurs regards cherchaient machinalement la
+sortaient de la nuit, ayant dans les yeux un indicible
+effroi: leurs regards cherchaient machinalement la
 flamme pétillante, les meubles, la soupe chaude. On
 leur faisait une petite place au foyer, et, quand ils
-avaient mangé, et donné leurs allumettes, par craïnte
+avaient mangé, et donné leurs allumettes, par crainte
 des incendies, ils allaient dormir dans l'étable, au pied
 des crèches, sous le souffle des bêtes repues.
 Un martèlement ébranla un jour le corridor. Deux
-coups retentirent à la porte. « Entrez dit mon père.
+coups retentirent à la porte. « Entrez », dit mon père.
 Et la porte s'ouvrit, laissant filtrer dans la rue un rai
 de lumière, où les gouttes de pluie brillaient.
 
-[p. 75] L'homme recut la clarté de la lampe en plein visage. y
+[p. 75] L'homme reçut la clarté de la lampe en plein visage. y
 Ses yeux clignotèrent. Le bas de son corps restait
 dans l'ombre.
-.* On vit une face lamentable, cinglée par l'averse, tra_ gique de soufrance, débonnaire cependant, avec ses
+.* On vit une face lamentable, cinglée par l'averse, tragique de souffrance, débonnaire cependant, avec ses
 traits placides, qu'encadrait une barbe blonde. L'homme,
 tendit la main et dit ces mots:
 — Oh, mes pauv' braves gens!
 ; Ma mère le reconnut:
 ! — Tiens! c'est Philippe.
 — Philippe, hélas oui, mes brav' gens.
-; Alors il fit un pas. Et nous vimes avec stupeur qu'il
-avait les jambes coupées. Les moignons étaient en-, LA
-serrés dans des jambes de bois, formidable appareil,
+Alors il fit un pas. Et nous vîmes avec stupeur qu'il
+avait les jambes coupées. Les moignons étaient enserrés dans des jambes de bois, formidable appareil,
 garni d'un entrelacement de courroies et de boucles. à
-Il s'appuyait sur des béquilles, et chacun de ses pas je
+Il s'appuyait sur des béquilles, et chacun de ses pas
 éparpillait un toc toc lourd, qui sonnait sur le plancher.
 Philippe avait été domestique chez le père Médard, un
-- riche fermier habitant la « maison d'en face ». C'était
-. un gars robuste, alerte, découplé. Sa force était pro-
-. verbiale dans le pays. Il n'avait Pas son pareil pour
+riche fermier habitant la « maison d'en face ». C'était
+. un gars robuste, alerte, découplé. Sa force était proverbiale dans le pays. Il n'avait Pas son pareil pour
 charger une voiture de foin, carrée, haute comme une;
 ( tour, et porter sur la nuque un sac de pommes de
 terre. Un jour, dans la forêt, comme le chariot chargé:
 de troncs énormes de fayards s'enfonçait dans l'argile
 des mauvais chemins, et s'enterrait jusqi''aux moyeux,
 Philippe s'était glissé sous l'essieu, et d'un tour de reins:
-11 avait soulevé toute la charge, pendant que les chevaux, ni
+avait soulevé toute la charge, pendant que les chevaux, ni
 À enveloppés d'un claquement de fouet, donnaient un pie
 ; coup de collier et sortaient du Mauvais pas. Un homme
-comme était aussi fort qu'un cric! A la charrue il
-Bbrenait par la corne les bœufs récalcitrants, et les arré-;
+comme ça était aussi fort qu'un cric! A la charrue il
+prenait par la corne les bœufs récalcitrants, et les arré-;
 
 4 le rouet d'ivoire.
 [p. 76] tait net. Et gai avec tout ça! Il chantait en battant
 lavoine dans sa grange, et quand il menait les bêtes à
-1 l'abreuvoir, les coups de sa grande cougie pétaient …
+l'abreuvoir, les coups de sa grande cougie pétaient
 dans l'air comme des détonations de pistolet.
-IL était parti l'année d'avant, après les semailles …
-
-; “1 d'automne, tourmenté par un désir secret de voir du À
+IL était parti l'année d'avant, après les semailles
+d'automne, tourmenté par un désir secret de voir du
 pays.
 Et voilà qu'il revenait.
 On lui fit place à table; il se décrocha de ses béquilles,
 
-; et s'écroula sur une chaise. Du plat de pommes deterre
+et s'écroula sur une chaise. Du plat de pommes de terre
 montait une fumée qui s'irisait sous la lampe. Il mangea: un flot de sang colora ses pommettes; avec la
 nourriture absorbée, qui faisait couler en lui une chaleur
 ( insinuante, quelque chose réapparut dans cette créature
 affaissée, dans ce reste d'homme, quelque chose qui
-fi ressemblait à de la vie, à de l'espoir.
-Il parla : À
-
-à — Ah, mes pauv braves gens! Faut-y s'voir. Dire
+ressemblait à de la vie, à de l'espoir.
+Il parla :
+— Ah, mes pauv braves gens! Faut-y s'voir. Dire
 que j'ai été le Philippe, le Philippe qu'était fort, hardi,
 vigoureux, le Philippe qu'était dur à l'ouvrage. J'ai pas
-osé rentrer chez le père Médard, rapport à des contes-
-À tations, quand je l'ai quitté. Et j'ai venu chez vous où
+osé rentrer chez le père Médard, rapport à des contestations, quand je l'ai quitté. Et j'ai venu chez vous où
 À « d'jambes pour marcher. Forcé de mendier son
 
 pain au lieu de travailler, c'est ça qu'est dur.
 
-ne « Le malheur-là m'est arrivé dans la Meuse; j'avais -
+« Le malheur-là m'est arrivé dans la Meuse; j'avais
 
-pas d'ouvrage et j'allais sur la route, comme les chemi-
+pas d'ouvrage et j'allais sur la route, comme les chemineaux; une nuit qu'y gelait à pierre fendre, j'ai roulé
 
-4 neaux; une nuit qu'y gelait à pierre fendre, j'ai roulé
-
-4 dans le fossé; le lendemain, on m'a conduit à l'hôpital
+dans le fossé; le lendemain, on m'a conduit à l'hôpital
 
 de Bar-le-Duc, et on m'a coupé les deux jambes: les
-4 médecins ont eu bien du mal après moi.
+médecins ont eu bien du mal après moi.
 
-ï « J'peux pas m'habituer, j'ai des envies de marcher,
+« J'peux pas m'habituer, j'ai des envies de marcher,
 
 [p. 77] de courir, et quand je vois ces deux bâtons, à la place
 de mes jambes, je pleure tout seul dans mon coin. »
-De grosses larmes coulaient de ses yeux, et roulaient (4
+De grosses larmes coulaient de ses yeux, et roulaient
 sur la pomme de terre qu'il épluchait.
 Nous ne soufilions mot, consternés.
 Philippe se raccrocha à ‘ses béquilles; son toc toc;.
 - lourd de nouveau s'éparpilla dans la chambre; on le
 conduisit à l'écurie, où il s'enterra jusqu'au cou dans la
 paille chaude.
-à Il repartit le lendemain, lamentable, nous comblant
+Il repartit le lendemain, lamentable, nous comblant
 « de bénédictions. Sa grande besace de toile grise lui
 battait l'épaule. Ses pilons sonnaient sur les dalles des
-4 caniveaux. Des chiens aboyaient. De loin, il avait l'air
+caniveaux. Des chiens aboyaient. De loin, il avait l'air
 d'un gros insecte, d'un hanneton monstrueux perché sur
 deux jambes grêles.
-Il partit du même cheminement, ce cheminement d'in- à
-firme qui met des heures à faire quelques mètres. à
+Il partit du même cheminement, ce cheminement d'infirme qui met des heures à faire quelques mètres.
 Impression ineffaçable! Pitié sinistre qui glaça mon
 cœur! Elle m'apparut sacrée, la porte de la chambre
-4 chaude, la porte qui s'ouvrait sur la nuit pluvieuse, la
-… porte derrière laquelle rôdaient des créatures de misère,
-À qui tendaient des mains suppliantes, étranges larves A
+chaude, la porte qui s'ouvrait sur la nuit pluvieuse, la
+porte derrière laquelle rôdaient des créatures de misère,
+qui tendaient des mains suppliantes, étranges larves
 humaines, fantômes de détresse, qu'attire un rayon de
 clarté!
-D'où viennent-ils, où vont-ils, ceux qui passent der- à
-… rière la porte?..
-14 1 Depuis ce moment, jamais je n'ai pu la regarder sans à
-"4 un mouvement de pitié et d'effroi, tremblant qu'elle ne
-s'ouvriît sur une de ces apparitions, surgies du fond de
+D'où viennent-ils, où vont-ils, ceux qui passent derrière la porte?..
+Depuis ce moment, jamais je n'ai pu la regarder sans
+un mouvement de pitié et d'effroi, tremblant qu'elle ne
+s'ouvrît sur une de ces apparitions, surgies du fond de
 …. O vous qui avez le souper, la nappe blanche, les rires. À
 d'enfants, pensez-vous aux vieux, aux pauvres, aux
 
-sit le rouet d'ivoire
 [p. 78] infirmes qui se traînent dans la boue d'automne, rôdent
-ï autour des maisons, murmurent des paroles craintives,
+autour des maisons, murmurent des paroles craintives,
 et s'en vont rebutés, tendant le dos sous le cinglement
 de la rafale?
-ï Pieuse et sainte coutume de mon pays, de mon vil à
-4 lage, de ma vieille maison! Chez nous les portes n'ont
+Pieuse et sainte coutume de mon pays, de mon village, de ma vieille maison! Chez nous les portes n'ont
 pas de serrures, de défenses compliquées. La clanche
 en bois suffit, avec la chevillette, comme au temps des
 contes de fées. Oh! laissez les fermetures primitives, les
 clanches de bois, pour que les mains décharnées des
-! pauvres, les mains tremblantes des vieux, puissent les
+pauvres, les mains tremblantes des vieux, puissent les
 ouvrir facilement à leurs soirs de détresse! à
 J'ai un parrain à moi, qui habite un village, de l'autre
-ï côté de l'eau. Il est menuisier de son état, et de temps
+côté de l'eau. Il est menuisier de son état, et de temps
 à autre, on m'emmène passer une semaine dans sa
 maison.
 Il est très droit malgré son grand âge; il a le teint
@@ -2356,7 +2255,7 @@ d'un champ. Il me raconte une histoire de son jeune!
 ! temps: A la pâture, il a tué un loup, qui attaquait ses
 — Alors le loup se jeta sur moi, la gueule. ouverte,
 mais j'enfonçai mon poing dans son ventre. J'ai attrapé
-, sa queue, crac, je l'ai retourné, comme une vieille
+sa queue, crac, je l'ai retourné, comme une vieille
 moule, !
 
 [p. 79] Il fait le geste pour bien n'expliquer.
@@ -2367,23 +2266,22 @@ tranquille extravagance défie la raison. C'est pourquoi
 je l'aime, mon vieux parrain.
 Quelles bonnes heures passées dans sa compagnie,:
 au temps des vacances! De grands rais de soleil traversent la grange, et dorent les copeaux de hêtre qui:
-sortent de sa varlope en rubans blonds. Penché sur à
-. l'établi, il ressemble au Saint-Joseph dessiné dans mon
+sortent de sa varlope en rubans blonds. Penché sur
+l'établi, il ressemble au Saint-Joseph dessiné dans mon
 Histoire Sainte. Il cligne des yeux pour examiner la
-: finesse d'un joint, la solidité d'une mortaise. Au mur
+finesse d'un joint, la solidité d'une mortaise. Au mur
 sont accrochés des outils, dont les formes bizarres font
-travailler mon esprit, équerres contournées, tarières fi.
+travailler mon esprit, équerres contournées, tarières
 gigantesques, compas pour jauger les tonneaux. Et la
 vache Rosette, attachée à sa crèche, lève son mufle où
 filent des baves, tandis que ses yeux jettent dans la
 nuit des feux verts.
 Les coqs chantent d'une voix cuivrée.
-: Parrain tend l'oreille, et dit:
+Parrain tend l'oreille, et dit:
 — Sais-tu ce que disent les cogs?
 J'écarquille les yeux.,
 — Celui du Jamin chante: « Mon maître est riche. »
-Le coq du voisin répond: « Y doit beaucoup. » L'autre re-
-- prend: payera. »—Les canards qui vont à la mare
+Le coq du voisin répond: « Y doit beaucoup. » L'autre reprend: payera. »—Les canards qui vont à la mare
 . demandent: Quand? quand? quand? » Et la chèvre À
 delaLison qui passe son museau par la lucarne répond
 doucement : « Jamais. »
@@ -2391,14 +2289,14 @@ Il imite le nasillemenf des canards et le bêlement,
 de la chèvre. Tout le village défile, avec ses ridicules
 
 [p. 80] frondés par la comédie des bêtes. Parrain, en belle
-humeur, rit de ses inventions. 7%
+humeur, rit de ses inventions.
 
 Tout en parlant, il travaille. Le bois s'amincit, s'al- Le.
 longe sous ses doigts, devient un manche de faulx ou
 une choyotte de laveuse. Et ce spectacle me ravit, car
 je sais combien il est difficile d'enfoncer une seule
 
-À pointe.
+pointe.
 
 Mais une voix bourrue secoue le silence.
 Petite, toute ronde, elle a le visage plissé de rides, si
@@ -2408,12 +2306,12 @@ un contraste amusant avec son homme, dont le calme
 affecté la déconcerte.:
 
 Les plaisanteries ne la dérident pas: elle se hérisse
-dans son coin. A
+dans son coin.
 
-Leurs querelles ne finissent pas. Ils ont raison: dès …
+Leurs querelles ne finissent pas. Ils ont raison: dès
 qu'ils tombent d'accord, ils s'ennuient.
 
-. Les braves gens! La chambre s'emplit du souflle résineux des sapins amoncelés dans la grange; les boiseries
+Les braves gens! La chambre s'emplit du souflle résineux des sapins amoncelés dans la grange; les boiseries
 miroitent le long des murs. Par la fenêtre, on voit un
 coin de prairie, un chemin raviné, un coteau dont la
 rondeur tourne avec une douceur infinie. Et je reste
@@ -2435,7 +2333,7 @@ Parrain parla. —
 L'alouette dit: « Mon Dieu, mon Dieu, élevez-moi
 haut, je ne jurerai plus. » Et le bon Dieu, qui a pitié, lui
 donne la force de monter tout droit dans le ciel. Quand
-elle plane très haut, elle se remet à jurer: « Bigre bougre, bigre bougre et le bon Dieu lui casse les aïles, et
+elle plane très haut, elle se remet à jurer: « Bigre bougre, bigre bougre », et le bon Dieu lui casse les ailes, et
 elle tombe.
 bougre!
 Comme c'est vrai! L'explication s'impose par la force
@@ -2444,7 +2342,7 @@ de son évidence. Le cri des oiseaux sonne sur les campagnes blanches de gelée,
 vrille dans le ciel. Et les alouettes retombent, leur vol
 
 cassé soudain, de la chute lourde d'une pierre.
-Parrain ajoute, d'un ton naturel: (6
+Parrain ajoute, d'un ton naturel:
 — Tout de même, fallait y penser.
 
 Et il a un brin d'ironie au coin des lèvres.
@@ -2463,18 +2361,18 @@ le rouet d'ivoire: ne
 faux niais, qui cache sous sa naïveté une malice.
 Il dit l'histoire des gens qui semèrent des pois devant
 leur église, pour la faire rouler et la descendre au bas
-du coteau; les compères poussaient de l'épaule! Il dit À
+du coteau; les compères poussaient de l'épaule! Il dit
 l'histoire des blés ondulant sous le vent, qui avaient
 l'air de fuir sur le territoire voisin, si bien qu'on
 imagina de planter des haies, pour endiguer ces flots!
 Et c'est l'histoire du sacristain qui mangeait le lard de
-son curé, et qui, pour détourner les soupçons, rangea À
-les saints dans la sacristie, autour d'un feu flambant, A
+son curé, et qui, pour détourner les soupçons, rangea
+les saints dans la sacristie, autour d'un feu flambant,
 tenant chacun une baguette embrochant une tranche de
 lard: le curé qu'il alla chercher, entra dans une grande
 colère, et, prenant un bâton, tapa à tour de bras sur
 l'assemblée des goinfres.
-D'où viennent-ils, ces contes, où des générations lorraines ont déposé leur humeur satirique? Ils sont innombrables, tous pareïls, d'aspect grisâtre, sans poésie et
+D'où viennent-ils, ces contes, où des générations lorraines ont déposé leur humeur satirique? Ils sont innombrables, tous pareils, d'aspect grisâtre, sans poésie et
 sans couleur, comme les tiges de chaume qui hérissent
 les champs. Depuis le passé profond, leur foule anonyme
 bruit confusément sur les lèvres des vieux, dans les
@@ -2515,7 +2413,7 @@ où se tordaient des dragons, exhalaient une odeur aromatique, l'odeur des drogu
 Et compère Cadet tressaillit, quand il vit surgir du
 comptoir un petit homme à la barbe fourchue. Une
 lueur verte, filtrant à travers un bocal de la devanture,
-donnaït à son visage un aspect satanique.
+donnait à son visage un aspect satanique.
 
 Cadet pensa faire le signe de la croix: mais il surmonta sa terreur et bégaya:
 
@@ -2525,7 +2423,6 @@ L'apothicaire toussa, réfléchit. On l'entendit qui maniait dans l'ombre des fi
 Cadet, et dit: « C'est cinq francs. »
 Cadet posa sur le comptoir la roue de derrière.
 
-à “ta. le rouet d'ivoire? “1400
 [p. 84] Il glissa dans sa poche la bouteille, soigneusement
 Comme il revenait par la rue Saint-Jean, il aperçut, à
 l'étal d'un fruitier, une courge qui trônait, énorme, jaune
@@ -2536,15 +2433,14 @@ et ronde comme une pleine lune. Stupéfait, il s'arrêta:
 Un louis de vingt francs.
 Cadet donna le louis, et s'en fut, portant la courge
 ficelée dans son mouchoir à carreaux, suspendue à son
-bâton de cornouiller, qu'il tenait sur l'épaule. ER:
-Chemin faisant, il se réjouissait, à l'idée de son pou
-lain qui ferait des cabrioles.
+bâton de cornouiller, qu'il tenait sur l'épaule.
+Chemin faisant, il se réjouissait, à l'idée de son poulain qui ferait des cabrioles.
 La pluie noyait les labours.
 Arrivé au sommet de la côte de Crépey, il s'arrêta
 pour soufller. Au bas de la pente le village s'étalait;
-des fumées bleues couraient sur les toits; on entendait “4
+des fumées bleues couraient sur les toits; on entendait
 des femmes qui appelaient leurs poules.
-Comme il se remettait en marche, son pied glissa: la À
+Comme il se remettait en marche, son pied glissa: la
 courge tomba et dévala la pente.
 Elle roulait, faisait des bonds, entraînant des cailloux
 sur son passage. Cadet la suivait des yeux douloureusement, faisant des gestes avec ses bras, comme les
@@ -2552,17 +2448,17 @@ joueurs de quille ayant lancé la boule. Elle vint se fra-:
 casser sur une pierre au creux d'un buisson.
 Un grand lièvre qui gitait là, débusqua soudain les
 oreilles droites, et traversa en quatre bonds un champ
-de luzerne. à
+de luzerne.
 Et Cadet, navré, criait: Chouri, chouri, comme on:
 crie à Crépey, quand on secoue une corbeille d'avoine:
 nu pour appeler les poulains.
 
-bre [p. 85] Dans sa déconvenue, un espoir lui restait: beau
+[p. 85] Dans sa déconvenue, un espoir lui restait: beau
 temps. Il prit la précieuse fiole, et la déboucha. Une
-grosse mouche bleue en sortit, qui prit son vol dans ne
+grosse mouche bleue en sortit, qui prit son vol dans
 un bourdonnement.:
 Et Cadet lui traçait la route dans l'air
-— du côté de Crépey.
+— Va du côté de Crépey.
 Au même moment un rai de soleil, filtrant des nuages,
 courut au flanc du coteau, fit miroiter les toits, alluma
 des lueurs aux feuilles pointues d'un cerisier.
@@ -2579,19 +2475,18 @@ des équerres, des rabots, des compas de bois dont les
 branches entravent ma marche, et il dit ces mots
 — Allez-vous-en chez vous. Vous savez votre métier.
 Un large rire secoue la rue sur mon passage.
-Il me joua un tour de sa facon.
-nr? Dans la maison voisine habitait un vieux, un ancien
+Il me joua un tour de sa façon.
+Dans la maison voisine habitait un vieux, un ancien
 soldat. Assis dans l'ombre qui tombait de l'auvent de
 tuiles, son mouchoir à carreaux étalé sur ses genoux, il
 remâchait « des souvenirs. Il vieillissait solitaire, aussi
 
-le rouet d'ivoire (0
 [p. 86] dédaigné que les tombereaux, les herses mises au rancart et qui pourrissent dans les herbes.
 
 Il me racontait ses campagnes, l'assaut de la citadelle
 d'Anvers et du mamelon de Malakoff. Des bouffées de
 
-À vaillance lui montant au cerveau, il brandissait sa
+vaillance lui montant au cerveau, il brandissait sa
 trique de cornouiller comme pour chargeryles Tartares
 et les kaïserlicks. Les poules s'effaraient sur les fumiers.
 J'étais heureux et terrifié.
@@ -2601,8 +2496,8 @@ ment...
 Un jour il m'annonça mystérieusement qu'il allait me
 faire une surprise. Rentrant dans sa cahute, il rapporta?
 son fusil, un fusil de voltigeur. Un éblouissement me
-saisit à la' vue des garnitures du cuivre, du chien ser- de
-rant encore dans sa mâchoire de fer le silex taillé.
+saisit à la' vue des garnitures du cuivre, du chien serrant
+encore dans sa mâchoire de fer le silex taillé.
 
 Je marchais dans une épopée.
 
@@ -2625,7 +2520,7 @@ Ayant saisi un tournevis, il démontait la batterie, le
 canon, les garnitures de cuivre qu'il serrait dans un
 tiroir, et clouait sur le fût une grande latte.
 
-Ce fut une grosse déception, quand on me montra que À
+Ce fut une grosse déception, quand on me montra que
 j'avais été dupe.
 
 [p. 87] Du canon de fusil parrain fit un souflet. Le vétéran
@@ -2634,7 +2529,7 @@ sans gloire, près de la marmite et du cramail.
 Parrain entra chez nous, un soir d'octobre.
 Il était las, affaissé; il nous annonça son intention de
 retourner, pour prendre l'air, dans son pays natal, le
-pays des imbéciles, qui marchaïent dans les houblons,
+pays des imbéciles, qui marchaient dans les houblons,
 en ouvrant une grande bouche.
 Pourtant il retrouva sa belle humeur devant des
 troncs de noyer jonchant le sol; ils avaient été gelés
@@ -2642,63 +2537,63 @@ l'hiver précédent et on les avait abattus. Parrain les
 jaugeait d'un coup d'œil, évaluait le nombre des solives,
 et la vue du bon bois, attendant l'outil du menuisier, lui
 remuait le cœur.
-— a pas de meilleur bois disait-il, on fera des
+— Y a pas de meilleur bois disait-il, on fera des
 belles armoires.
 Puis il s'en retourna.
 Il passa l'eau dans la barque. La nuit roulait lourdement sur les têtes des roseaux. La lanterne posée à l'avant
 du bateau projetait des raies gigantesques sur l'eau noire.
 On aborda., . —
-Portez-vous bien, dit parrain. À
+Portez-vous bien, dit parrain.
 Ses souliers sonnèrent sur le chemin de halage.
 — Hoop, cria mon père.
 — Hoop, répondit une voix, qui montait du fond de
-: la prairie.
+la prairie.
 ‘On ne revit plus parrain. Il mourut, foudroyé par un
 coup de sang. On le retrouva près de son établi, couché
 dans les copeaux de hêtre.
 
 à le rouet d'ivoire (TRIER
-[p. 88] deux vieux —
-Faudra mettre tes bottes de sept lieues, mon à
+[p. 88] deux vieux Père a dit: —
+Faudra mettre tes bottes de sept lieues, mon
 petiot. Nous allons voir nos amis, les Grangier, des
-pauvres gens qui ont de la peine! SI
+pauvres gens qui ont de la peine!
 Et nous voilà dans la campagne. Le vent aiguise la
 lumière. Septembre touchant à sa fin, les houblons
 enguirlandent la cime des perches.
-Deux heures après, nous arrivions. à
+Deux heures après, nous arrivions.
 — Attention, fit mon père, faut pas entrer sans crier
 gare, des vieux si cassés, on pourrait des fois leur
 décrocher le cœur, dans la secousse.
 Appuyés sur le mur bas, nous regardions la maison
 et le petit jardin, une propriété de petits rentiers, jolie:
-et confortable. Éclaboussée de soleil, la façade riait à
+et confortable. Éclaboussée de soleil, la façade riait
 sous son lattis de treillage vert où courait une glycine.
 Un pigeonnier sur le toit s'animait joyeusement d'une À
 palpitation d'ailes blanches. Des dahlias, magnifiques:
 d'orgueil, levaient leurs calices tuyautés au-dessus des
 plates-bandes. Tout au fond, dans la haie de sureaux,
-des moineaux pépiaient, gorgés de baïes rouges. “1
+des moineaux pépiaient, gorgés de baies rouges.
 Une petite vieille marchait dans l'allée, d'un pas si
 menu, que le gravier criait à peine sous son pied …
 Tenant à la main une petite houe, elle se baissait par
 moments pour sarcler une mauvaise herbe; mais elle
 n'avait pas la tête à son ouvrage, la pauvre vieille, car
 elle se relevait et restait là, le regard perdu dans le
-. vide. Alors elle secouait sa tête grise, comme pour
+vide. Alors elle secouait sa tête grise, comme pour
 approuver des réflexions qu'elle faisait tout haut,
 comme c'est l'habitude des vieux, dont la cervelle n'est
 plus solide.
 
-[p. 89] — arrache le cœur, dit mon père. À
+[p. 89] — Ça arrache le cœur, dit mon père.
 Les Grangier avaient perdu leur fils, un officier du,
 génie, mort au Tonkin.
 Nous entrâmes. Au bruit de nos pas, la petite vieille
 porta la main à son front, dans l'éblouissement du
-soleil, et nous vimes un visage menu, encadré de cheveux blancs, serrés sous la cornette. Il y avait tant de
+soleil, et nous vîmes un visage menu, encadré de cheveux blancs, serrés sous la cornette. Il y avait tant de
 bonté semée dans les plis fins de ses rides, au coin de
 ses yeux et de ses lèvres!
 Alors, elle nous reconnut
-— va-t-y bien, dit mon père, d'une grosse voix
+— Ça va-t-y bien, dit mon père, d'une grosse voix
 qui voulait être joyeuse.
 Elle eut un haussement d'épaules d'une lassitude
 infinie. —
@@ -2708,23 +2603,22 @@ chose, soudain les traits fins et menus, les traits semés
 d'une poussière d'ans et de bonté se crispèrent, et silencieusement la petite vieille se mit à pleurer.;
 Pourtant elle se calma, et les mains encore frémissantes, elle voulut nous faire les honneurs de son jardin.
 Petit jardin, qu'elle mettait son orgueil de bonne
-ménagère à planter de balsamines et de dablias, au
+ménagère à planter de balsamines et de dahlias, au
 temps où son garçon était vivant. Maintenant il portait
 des traces imperceptibles de négligence; par la brèche
 ouverte dans la haie, les poules du voisin entraient en
-caquetant: frappant dans les mains, la vieille les ne.
+caquetant: frappant dans les mains, la vieille les
 chassa.
-1 — Que fait Grangier? demanda mon père.
-. Elle jeta un coup d'œil inquiet vers la maison, et dit
+— Que fait Grangier? demanda mon père.
+Elle jeta un coup d'œil inquiet vers la maison, et dit
 tout bas, d'un ton de confidence
 — Ah, ne m'en parlez pas! Tous les jours que Dieu
 
-le rouet d'ivoire
 [p. 90] fasse, y reste au coin du feu à raminer son chagrin,.
-sans qu'on puisse lui tirer une parole. “#4
+sans qu'on puisse lui tirer une parole.
 
 Se raidissant, elle nous précéda dans la maison..
-L'intérieur exhalaït une sensationindéfinissable d'abandon. Une odeur de laitage ancien flottait dans la cuisine; par la lamelle brisée d'un volet qu'on avait négligé
+L'intérieur exhalait une sensation indéfinissable d'abandon. Une odeur de laitage ancien flottait dans la cuisine; par la lamelle brisée d'un volet qu'on avait négligé
 de remplacer, un rai de soleil soulignait les poussières
 accumulées sur les chaises de bois et sur la crédence.:
 L'ombre était bruissante de mouches dont les tourbillons se levaient, à chacun de nos pas.
@@ -2733,7 +2627,7 @@ C'étaient des gens aisés, pourtant. Les meubles étaient
 cossus; le cadran de l'horloge serti de.cabochons jetait
 des étincellements de pierreries!
 
-Nos yeux s'habituaïent à l'obscurité, et nous aperçämes:
+Nos yeux s'habituaient à l'obscurité, et nous aperçûmes:
 le vieux assis dans un fauteuil d'osier, les pieds enfouis
 dans la cendre.
 
@@ -2742,14 +2636,14 @@ Mon père lui frappa l'épaule: ‘il
 — Eh bien, Grangier, on ne connaît plus les amis?
 
 Il tourna lentement la tête, et leva la main, comme
-pour prendre à témoin quelque chose: #4
+pour prendre à témoin quelque chose:
 
 — Nous ne sommes plus rien, nous ne savons plus
 rien, nous ne valons plus rien.
 
 — Du courage, fit mon père.
 
-Le vieux baïssa la tête, et regarda fixement l'âtre
+Le vieux baissa la tête, et regarda fixement l'âtre
 mort. Mais la femme alla pousser le volet, et le grand
 jour éclaira la face du père, ses yeux atones. IL ne
 remuait pas, ses mains crispées se nouaient à ses
@@ -2772,9 +2666,9 @@ tant trimé pour amasser du si bon bien. Et pour qui
 
 — Calme-toi, dit la femme.
 
-, Il secoua la tête, et sa lamentation repartit, monotone.
+Il secoua la tête, et sa lamentation repartit, monotone.
 
-— Y dégoüûtent, quand je les vois venir ici, avec
+— Y m'dégoûtent, quand je les vois venir ici, avec
 leurs yeux luisants. Cousin par ci, cousin par là. Les
 mains leur démangent dans les poches, tellement qu'ys
 ont des envies de tout prendre.
@@ -2788,7 +2682,7 @@ Furtive, une ombre glissa devant la fenêtre.:
 
 — Encore un qui nous-vole, dit le vieux.
 
-Justement, il avait surpris une femme, parente éloignée, qui la semaine précédente rôdait autour du poulaïller.
+Justement, il avait surpris une femme, parente éloignée, qui la semaine précédente rôdait autour du poulailler.
 
 La femme alla voir, pour le calmer.
 
@@ -2806,17 +2700,18 @@ Le vieux restait à sa place, auprès du feu, les pieds
 
 dans la cendre.
 
-[p. 92] Les dimanches, après vêpres, on se faufilait chez
-Bonne dame était la veuve d'un ancien officier aux
-Cent Gardes qui habitait le Château. La tombe du À
-baron Doucet, un lourd sarcophage de marbre, écrasait à
-de sa splendeur les croix de bois blanc, dans le cime- à
-tière.
+[p. 92] Bonne dame
+
+Les dimanches, après vêpres, on se faufilait chez
+Bonne dame. Bonne dame était la veuve d'un ancien officier aux
+Cent Gardes qui habitait le Château. La tombe du
+baron Doucet, un lourd sarcophage de marbre, écrasait
+de sa splendeur les croix de bois blanc, dans le cimetière.
 On ouvrait doucement la porte, sans faire sonner la
-cloche. La bande joyeuse pénétrait dans la cour, rongée à
-d'herbe. Des tilleuls versaient une ombre où flottait une je:
+cloche. La bande joyeuse pénétrait dans la cour, rongée
+d'herbe. Des tilleuls versaient une ombre où flottait une
 odeur de miel. Parfois une fleur se détachant, tombait
-dans le vide en tournant comme un insecte aux ailes À
+dans le vide en tournant comme un insecte aux ailes
 blondes. Il fallait faire un crochet, pour éviter le chien,
 qui sommeillait dans sa niche, le museau sur les pattes.
 Les domestiques fermaient les yeux, ayant reçu des
@@ -2825,11 +2720,11 @@ Bonne dame se tenait habituellement sur le perron,
 assise dans son fauteuil d'osier. Elle avait grand air,:
 gardant une certaine finesse dans les lignes empâtées
 de son visage, que des anglaises blanches encadraient.
-! Elle respirait péniblement. De lourdes bagues chargeaient ses doigts. Un camée fermait son corsage. Elle
+Elle respirait péniblement. De lourdes bagues chargeaient ses doigts. Un camée fermait son corsage. Elle
 était vêtue d'une douillette de soie couleur lilas, qui,
 à chaque mouvement qu'elle faisait, bruissait doucement.
 Son regard errait sur la profondeur de l'avenue, que
-le couchant emplissait d'un poudroïiement doré. À
+le couchant emplissait d'un poudroiement doré.
 Elle avait été fort riche, mais l'argent fondait dans;
 
 [p. 93] ses mains. Elle donnait sans regarder, et entretenait
@@ -2842,9 +2737,9 @@ entre les mélèzes et les pins, emplissait son regard d'un
 indicible effroi.
 
 Elle songeait au passé, aux jours brillants de sa jeunesse, et elle se plongeait dans la mélancolie des
-regrets. :.
+regrets.
 
-Les choses autour d'elle retournaïent au néant. Les
+Les choses autour d'elle retournaient au néant. Les
 dalles du perron, disjointes, oscillaient sous les pas;
 les portes-fenêtres pendaient à leurs gonds rouillés,?
 la couverture de chaume des vide-bouteilles, disséminés dans le parc, se creusait de larges trous. Et
@@ -2856,41 +2751,39 @@ cet abandon!
 
 Assises à côté de Bonne dame, deux femmes se
 tenaient dans une pose déférente, deux épaves de la
-vie, qu'elle gardaït par charité.
+vie, qu'elle gardait par charité.
 
 Une d'elles s'appelait Catherine Macquin. Son masque
 de cire avait une effrayante rigidité. On racontait tout
 bas l'effondrement de sa vie à la suite d'une aventure
 d'amour dont les détails étaient oubliés. Atteinte d'une
-« maladie noire son mal empirait par les soirs trou-
-
-. blants d'été; elle allait s'asseoir au bord des étangs
+« maladie noire », son mal empirait par les soirs troublants d'été; elle allait s'asseoir au bord des étangs
 largement empourprés, à l'heure où des chuchotements
 
 ‘inquiets s'éveillaient dans les roseaux, et elle restait
-sans bouger, le front barré par le plissement de l'idée fixe.
+là sans bouger, le front barré par le plissement de l'idée fixe.
 
 Elle finit par se jeter à l'eau.
 
 le rouet d'ivorre “NS
-[p. 94] L'autre, mam'zelle Annette, était une petite vieille, À
+[p. 94] L'autre, mam'zelle Annette, était une petite vieille,
 fine, proprette, remuante, toujours vêtue coquettement
-de camisoles blanches, bien repassées. Elle avait rôtile
+de camisoles blanches, bien repassées. Elle avait rôti le
 balai dans son jeune temps; son nez rougissait, mais ses:
 yeux étaient restés très beaux sous leurs cils fanés. Il
 lui restait de son passé une sorte de minauderie, et une
 curiosité des choses d'amour qui la rendait indulgente
 aux filles qu'on mettait à mal dans le pays.
 La baronne s'alourdissait entre ces deux débris.
-Pourtant, elle leur parlait doucement, comme à des enfants; sa voix, nuancée d'ironie, quand elle s'adressait à à
-la mam'zelle, se mouillait de pitié quand elle parlait à à
+Pourtant, elle leur parlait doucement, comme à des enfants; sa voix, nuancée d'ironie, quand elle s'adressait à
+la mam'zelle, se mouillait de pitié quand elle parlait à
 la malade.
 Quand nous avions couru dans le pare, et lancé l'escarpolette à toute volée, mam'zelle Annette nous emmenait danser.
 Bonne dame se mettait au piano dans le grand salon
-dont le parquet était soulevé par endroits. Des fêtes À
+dont le parquet était soulevé par endroits. Des fêtes
 galantes peintes au-dessus des portes montraient des
 bergères en paniers, tenant des houlettes ornées de
-rubans. Des trous par places crevaient la toile, et sur à
+rubans. Des trous par places crevaient la toile, et sur
 la cheminée, sur les consoles de marbre étaient amoncelés des bibelots, des reliques à la fois puériles et
 touchantes, dont chacune rappelait des souvenirs.
 Alors la musique commençait.
@@ -2913,7 +2806,7 @@ Alors Bonne dame, nous oubliant, jouait pour elle.
 
 Sous le mystérieux pouvoir de la musique, évocateur
 de songes, on eût dit qu'elle se transformait. Elle redevenait jeune, presque jolie. Le plissement fin d'un sourire animait sa bouche, ses yeux noyés dans une extase
-suivaient le cortège des visions Eeureuses, descendant
+suivaient le cortège des visions heureuses, descendant
 
 les marches de cristal que les sons traçaient dans l'air.
 Les personnages des trumeaux prenaient des attitudes
@@ -2922,7 +2815,7 @@ depuis les temps.
 
 Tout y passait; elle jouait les morceaux de musique
 imitative qui faisaient la joie de nos pères. Le Siège de
-Prague déchaïînaiït le tonnerre des basses, évoquant le
+Prague déchaînait le tonnerre des basses, évoquant le
 grondement du canon et le galop des chevaux, tandis
 que des trilles filaient aigus comme des sifflements de
 balles. Suivant la pente des souvenirs, elle retombait
@@ -2930,7 +2823,7 @@ aux mélodies de sa jeunesse, aux sanglotements romantiques du Plaisir d'Amour, 
 de convention. Elle saccageait les partitions, et les lithographies se succédaient, représentant des poètes mélancoliques au bord des lacs, ou des houris voluptueusement
 étendues dans des Alhambras, meublés bourgeoisement.
 
-Elle défaillait, la main sur les yeux, et s'abimait
+Elle défaillait, la main sur les yeux, et s'abîmait
 dans un douloureux anéantissement. Sans doute elle;
 revoyait la fin du Second Empire, les chasses à courre
 
@@ -2938,7 +2831,7 @@ dans la forêt de Compiègne et les crinolines s'étalant
 sur les pelouses, aux soirées de Saint-Cloud.
 
 le rouet d'ivoire DR.
-LA [p. 96] à La voix de, Catherine coupait ce recueillement.
+LA [p. 96] La voix de, Catherine coupait ce recueillement.
 — Des rengaïines. Tout ça ne donne pas du pain à
 manger.
 Pauvre Bonne dame. Elle nous congédiait, un peu
@@ -2954,11 +2847,11 @@ un coup de vent passait, éveillant dans la profondeur
 des arbres des bruits de voix, et toute la bande prenait la fuite.
 On disait aussi qu'il y avait dans cet étang un brochet
 monstrueux. Les remous qu'il soulevait en chassant les
-! carpes auraient fait tourner un moulin. On lui avait tiré
-vainement des coups'de fusil. Ci
-Nous avions peur. à
+carpes auraient fait tourner un moulin. On lui avait tiré
+vainement des coups'de fusil.
+Nous avions peur.
 Bonne dame laissa couler sa vie, la musique tissant
-entre elle et les réalités son voile ondoyant où s'ébauchaïent des images. À mesure que le sort lui devenait, -
+entre elle et les réalités son voile ondoyant où s'ébauchaient des images. À mesure que le sort lui devenait, -
 plus hostile, elle se réfugia dans la contemplation du
 passé, puisant dans ses regrets l'hébétement d'un narcotique, et sa bonté s'élargissait avec l'âge, une bonté
 faite de veulerie et d'abandon.
@@ -2975,9 +2868,10 @@ Bonne dame les regardait, indifférente.
 Autour des feux crépitants d'automne, dont la flambée illuminait la salle, maintenant une séquelle se
 bousculait, de truands, de miséreux, de galapiats. Ils
 clignotaient d'aise devant l'âtre, et tendaient à la flamme
-. leurs ventres faméliques, lestés d'un bon repas. Les
+leurs ventres faméliques, lestés d'un bon repas. Les
 bougres avaient les dents longues. et mangeaient le
 château, le parc, les bonnes vignes.
+Il fallut vendre.
 Je me rappelle très bien ce jour-là.
 Tac, tac; le marteau d'ivoire sonnant aux mains du
 - commissaire priseur semait sur la table de la grande
@@ -2986,10 +2880,10 @@ bruit, dans le grand silence, tandis que les paysans
 en blouse bleue qui faisaient cercle, se regardaient
 effarés.
 Tac, tac. Personne ne soufflait mot.
-. Le commissaire alluma une à une des bougies
+Le commissaire alluma une à une des bougies
 microscopiques.
 Elles jetaient une lueur tremblotante, qui brillait un
-! instant pour s'éteindre aussitôt. — Une lueur, deux
+instant pour s'éteindre aussitôt. — Une lueur, deux
 lueurs, le marteau ponctuait. — Et les volutes de fumée
 bleue se déroulaient dans l'air immobile.
 Elles déroulaient lentement leurs anneaux bleuâtres,
@@ -2999,21 +2893,21 @@ le rouet d'ivoire
 leur trame tenue emportait au néant une vie jadis »
 opulente, des souvenirs heureux, de rayonnantes visions:
 
-6 chasses à courre galopant dans la forêt de Compiègne, (1
+chasses à courre galopant dans la forêt de Compiègne,
 et les soirées de Saint-Cloud, et les déesses de marbre,
 qui penchaient leur front poli sur le mystère de l'étang.
 
 Les sons du piano arrivaient à la salle, étouffés par »
 l'épaisseur des murs. si
-Le château fut adjugé à un industriel, qui arracha les …
-ï vignes, fit curer la pièce d'eau, et coupa les char
+Le château fut adjugé à un industriel, qui arracha les
+vignes, fit curer la pièce d'eau, et coupa les char
 milles.
 Avant de quitter sa maison, Bonne dame voulut en
-faire le tour, une dernière fois. à
+faire le tour, une dernière fois.
 C'était un dimanche d'octobre, après vêpres. Nous
-avions gauchement dansé, remuant nos membres dans …
+avions gauchement dansé, remuant nos membres dans
 le grand salon, tandis que les sons du piano égrenaient
-dans Fair de mourantes vibrations. Bonne dame eut un -
+dans Fair de mourantes vibrations. Bonne dame eut un
 
 geste d'une résignation infinie, et jetant sur ses épaules
 
@@ -3022,12 +2916,11 @@ un fichu de laine, elle prit le bras d'Annette, et dit en
 jardin.
 Parmi des amoncellements de nuées grises, le soleil
 
-: agonisait. Les feuilles, glissant de branche'en branche,
+agonisait. Les feuilles, glissant de branche'en branche,
 peuplaient les massifs de froissements inquiets, et la
 
 robe de la baronne, frôlant le gravier des allées, faisait
-entendre un susurrement, plus douloureux que le san- …
-glot des futaies hivernales.
+entendre un susurrement, plus douloureux que le sanglot des futaies hivernales.
 
 Elle s'arrêta devant ses vignes.
 Immobile, elle avait un hochement de tête désespéré,
@@ -3035,7 +2928,7 @@ Immobile, elle avait un hochement de tête désespéré,
 [p. 99] à la vue des bonnes terres défoncées, des ceps tordus,
 arrachés. Jadis les évêques de Toul promenaient sur ces
 terrasses la magnificence de leurs airs seigneuriaux, et
-- nostalgiques, venaient y rêver aux splendeurs entrevues
+nostalgiques, venaient y rêver aux splendeurs entrevues
 de Versailles. Elle aussi aimait y causer avec ses
 vignerons, les années de récoltes fameuses. Ils levaient
 leurs fronts ruisselants de sueur, parmi les échalas,
@@ -3065,67 +2958,65 @@ anciens jours. L'air se peuplait d'invisibles présences,
 et des froissements de #feuilles semblaient des pas
 furtifs.
 
-Jadis elle marchaït sous cette charmille, au bras de?
+Jadis elle marchait sous cette charmille, au bras de?
 son mari, alors que les nuits d'été versaient dans leurs
 cœurs des rêves surhumains de tendresse. Appuyés
 
 sur le mur, dont le faîte croulait sous leurs bras, ils
 regardaient la clarté de la lune étalée sur la prairie,
-- et les brumes au loin tournoyant sur les eaux. Ils ne
+et les brumes au loin tournoyant sur les eaux. Ils ne
 parlaient pas. Le bonheur à côté d'eux tombait goutte
 
-le rouet d'ivoire
 [p. 100] à goutte dans le silence. Assis sur cette borne, il lui
-À. avait adressé ce soir-là, des mots si délicieux, que son à
+avait adressé ce soir-là, des mots si délicieux, que son
 âme en était restée, pour la vie, palpitante….
 Le souffle même de l'au-delà n'avait pu glacer la
 volupté ardente de ce souvenir.
 La baronne s'arracha à cette contemplation. Il fallut
 rentrer à pas lents, dans l'universel sanglotement des
-jonchées de feuilles sèches. UNSS
+jonchées de feuilles sèches.
 la Babette
 
 « Méfie-toi des hommes; ils ont tous une dent de
-loup dans la gueule! » ME
+loup dans la gueule! »
 Ayant ainsi parlé, la Babette saisit une poignée de
-. laine, et se mit à l'étirer rageusement.
+laine, et se mit à l'étirer rageusement.
 Notre voisine était cardeuse de matelas.
 La laine blanche foisonnait, couvrant de sa masse
 floconneuse le cendrier de toile grise. Et des brins
-voletaient, et s'accrochaient aux aspérités du crépi, le -
+voletaient, et s'accrochaient aux aspérités du crépi, le
 long du mur.
-Tout en travaillant, elle mâchonnaït une croûte de
+Tout en travaillant, elle mâchonnait une croûte de
 pain. Une seule dent lui restait sur le devant, solide et
 bien plantée.
 Autour de nous, fondait däns l'air une sorte d'alan
 guissement. Emprisonné au coin du mur, le soleil de
-y mars se réchauffait, tourbillonnait comme un bourdon
+mars se réchauffait, tourbillonnait comme un bourdon
 froissant ses ailes à une vitre. Un porc grognait, secouant
 la porte de son réduit. A chaque instant, l'air se rayait
-du vol d'une abeille, qui venait se poser sur les « corbeiïlles d'argent » des plates-bandes. Le printemps
+du vol d'une abeille, qui venait se poser sur les « corbeilles d'argent » des plates-bandes. Le printemps
 charriait des odeurs de terre et ce bourdonnement
 sonore qui semble la voix de la lumière.
 
-[p. 101] ‘La vieille noua ses mains à ses genoux. Elle songeait
+[p. 101] La vieille noua ses mains à ses genoux. Elle songeait
 à des choses, et rien ne trahissait le murmure intérieur
-; de ses pensées, rien que le hochement de sa tête grise,
+de ses pensées, rien que le hochement de sa tête grise,
 et ses lèvres remuant sur ses gencives édentées.
 Elle soupira et dit tout bas
 
 — Le joli bois est fleuri sur la côte.
 
 Quelque chose remua derrière la treille sarmenteuse.
-. — N'aie pas peur, c'est Misti.
+— N'aie pas peur, c'est Misti.
 Le chat montra sa tête, ronde et massive. Des raies
 noires cerclaient ses yeux comme une paire de lunettes.
-Ses griffes éraflaient doucement le mur. Il vint se coucher aux pieds de la Babette, avec un ronron voluptueux, à
+Ses griffes éraflaient doucement le mur. Il vint se coucher aux pieds de la Babette, avec un ronron voluptueux,
 et se coucha sur le dos, les yeux clignotants, tandis
 que la vieille passait sa main dans le poil tiède de son
 ventre.
-À — Goureur! je t'ai entendu raouer, sur les toits, toute
-Il y avait de tout dans son accent, de l'admiration,
-de la tendresse, et un peu de cette rancune qu'elle por-:
-tait aux hommes.
+— Goureur! je t'ai entendu raouer, sur les toits, toute
+la nuit. Il y avait de tout dans son accent, de l'admiration,
+de la tendresse, et un peu de cette rancune qu'elle portait aux hommes.
 Misti prit son élan, et sauta au milieu ‘d'une platebande déjà bêchée. Il s'accroupit, les flancs au ras du
 sol; des souffles câlins soulevaient sur son dos des
 
@@ -3136,26 +3027,25 @@ Le v'là encore qui mange des hannetons, des co-
 Quelle sale habitude!
 Et toute sa tendresse était remuée.
 Rentrant dans la cuisine, elle y prit une assiette
-A pleine de lait.:
+pleine de lait.:
 
 a le rouet d'ivoire
 [p. 102] — Régale-toi!.
 Ce fut un signal. Une armée de chats, maigres et
 faméliques, descendait des bougeries et des chambres
 à four, dont les toits alignaient leurs rangées de tuiles
-sous un miroitement de lumière. Leurs échines anguleuses se dessinaïent sur le ciel, leurs queues galeuses
+sous un miroitement de lumière. Leurs échines anguleuses se dessinaient sur le ciel, leurs queues galeuses
 traînaient. Serrés autour de l'assiette, ils lampaient le
 lait à petits coups de langue rapides et inquiets.
 — Ah! les canailles!
 Le rire de la vieille lui secouait le ventre.
 Une mère aux bêtes, cette Babette. Sa maison était
 une ménagerie: dans tous les coins il y avait des
-grouillements de bestioles. Des cochons d'Inde cou- À
-._ raient au fond d'un vieux tonneau, des lapins dans une
+grouillements de bestioles. Des cochons d'Inde couraient au fond d'un vieux tonneau, des lapins dans une
 baraque approchaient des grillages leurs museaux
 moustachus, plissés de froncements rapides. Bonne à
 vieille! Une bonté qui aimait soigner des bobos et pan
-ser des blessures. Quand un poulet avait la patte écrasée par un cheval, elle lui refaisait une jambe avecun
+ser des blessures. Quand un poulet avait la patte écrasée par un cheval, elle lui refaisait une jambe avec un
 bout de bois, et la bestiole courait, semant sur le plan
 cher son tic tac menu d'infirme.
 Nous restions là, blottis frileusement au coin du
@@ -3170,14 +3060,14 @@ dans le soleil. Puis je distinguai une face rougeaude,
 un grand nez, une moustache retombant lourdement sur
 une bouche lippue. L'homme était coiffé d'une casquette
 
-[p. 103] de soïe dont le vent gonflait la coiffe, comme un ballon
+[p. 103] de soie dont le vent gonflait la coiffe, comme un ballon
 d'enfant. .
 
 La femme dit:
 
 — Faut croire.
 
-— Tu n'as plus le sou. ; —
+— Tu n'as plus le sou. —
 
 Y fait si soif.
 
@@ -3195,7 +3085,7 @@ Il aimait la vie d'auberge, les conversations avec les
 
 gens qui passent, marchands forains, chemineaux, juifs
 acheteurs de bétail. Incapable de résister à l'offre d'un
-verre, il s''abandonnaït aux inspirations de la godaille.
+verre, il s'abandonnait aux inspirations de la godaille.
 Quand il était saoul, il s'attachait aux gens, les harcelait, d'où son nom de Tourment.
 
 En ce moment, il se tapait sur le ventre, et, la mine
@@ -3203,16 +3093,16 @@ goguenarde, tortillant sa bouche lippue, son nez s'allongeant comme pour flairer
 le « gueulard » racontait ses dernières prouesses. A
 Authey il avait mangé des grives, et dans une auberge
 de la Woevre, il s'était régalé de matelotes de tanches,
-qu'on prenait dans le réservoir. On se léchaïit les doigts.
+qu'on prenait dans le réservoir. On se léchait les doigts.
 quand on mangeait la sauce au vin épaisse, odorante,
 savoureuse.
 
-jLa vieille baïissaït la tête, tristement.
+jLa vieille baissait la tête, tristement.
 
-le rouet d'ivoire [p. 104] À
+[p. 104] À
 L'autre redoublait. Il finit par monter au grenier, où
 il se coucha dans le foin.
-La Babette se remit à tirer sa laine. Prise d'un attendrissement soudain, d'un besoin confidence, elle me
+La Babette se remit à tirer sa laine. Prise d'un attendrissement soudain, d'un besoin de confidence, elle me
 raconta ses peines, comme elle les aurait confiées au
 mur, au chat Misti, aiguisant ses griffes sur l'écorce
 d'un prunier.
@@ -3235,13 +3125,13 @@ sur la table. Le Tourment ayant rencontré un camarade
 l'assommait de bourrades enthousiastes, ou faisait
 d'interminables parties de quilles. La boule roulait,
 
-. fracassant les quilles cerclées de fer. Dans les vignes
+fracassant les quilles cerclées de fer. Dans les vignes
 avoisinantes, des dos courbés se relevaient dans l'épaisseur des échalas, et des voix criaient aux joueurs:!
 
 — C'est-y dans vot' chantier qu'on embauche?
 
 [p. 105] Mais le Tourment devenait triste. Une sorte de regret
-l'envahissait, lui mettant au cœur la nostalgie de la vie À
+l'envahissait, lui mettant au cœur la nostalgie de la vie
 errante, et des cuisines savourées dans les auberges. de
 
 à Et il se plaignait de rester oisif. —
@@ -3249,7 +3139,7 @@ errante, et des cuisines savourées dans les auberges. de
 On fait comme les autres, disait Babette. On prend
 une bêche ou une raclotte.
 
-Il haussait les épaules': « La terre est trop basse. »
+« Il haussait les épaules': « La terre est trop basse. »
 
 Elle se taisait, intérieurement flattée par ces airs de
 grand seigneur.
@@ -3259,31 +3149,29 @@ grand seigneur.
 Un soir je trouvai Babette en pleurs. Son homme
 était parti, mais en quittant le pays, il lui avait joué un
 tour de sa façon. Il avait bazardé le saint-frusquin à
-des commères à l'affûüt d'une bonne occasion. Vendue, à
+des commères à l'affût d'une bonne occasion. Vendue,
 la maie de hêtre luisant, vendues les chaises de bois,
 vendu le plumon du lit, empli de duvet tout neuf. La
 vieille se tordait les mains à la vue de sa chambre mise
 au pillage. À!
 
-Cet été-là fut très chaud. Le soleil incendiait les +."
-chaumes moissonnés où grésillait la vibration des sauterelles. Le ciel était plein d'un crépitement de lu- A
-mière.
+Cet été-là fut très chaud. Le soleil incendiait les
+chaumes moissonnés où grésillait la vibration des sauterelles. Le ciel était plein d'un crépitement de lumière.
 
 Alors la vie des bêtes grouillait confusément dans la
-maison de la Babette. Des poules couvaient, arrondissant leurs ailes sur les corbeïlles remplies de paille.
+maison de la Babette. Des poules couvaient, arrondissant leurs ailes sur les corbeilles remplies de paille.
 
-Des bandes de petits canards couraïient dans la basse- À
+Des bandes de petits canards couraient dans la basse- À
 cour, vêtus de duvet jaune drôlement hérissé.
 
 La Babette, assise sur un billot de hêtre, contemplait
-ses nourrissons, souriante, les mains moites, défaillant eh
+ses nourrissons, souriante, les mains moites, défaillant
 de maternité.
 
 Misti ayant cessé ses courses nocturnes sur les toits,
 
-, devenait gras. C'était une boule soyeuse, d'où sortait
+devenait gras. C'était une boule soyeuse, d'où sortait
 
-le rouet d'ivoire
 [p. 106] un ronronnement. Mais il avait un frisson de l'oreille"
 quand un grignotement de souris courait derrière une;
 cloison.
@@ -3293,7 +3181,7 @@ Babette prenait son ouvrage.
 Le couchant rayait les chènevières de grandes ombres.
 
 Des odeurs de, miel montaient des. sureaux. Dans
-le village la vie s'éveillait; des chaînes sonnaïent sur
+le village la vie s'éveillait; des chaînes sonnaient sur
 la margelle des puits. Hèlement d'un marinier, bruit
 d'une gaffe éraflant un bordage, meuglement d'une
 vache, tous ces bruits s'engouffrant dans la chambre y
@@ -3303,7 +3191,7 @@ pareille au bruissement qu'on entend dans les coquillages.
 La Babette tâtonnait pour enfiler son aiguille. Elle
 me tendait le fil en soupirant:
 
-— Faut-y voir si vieux, tout de même!
+— Faut-y s' voir si vieux, tout de même!
 
 J'étais heureux quand elle ouvrait son armoire. Un
 vrai musée. Sur les rayons reposaient dans un pêlemêle bizarre des bibelots, des tasses à café gagnées à la
@@ -3323,8 +3211,7 @@ au moindre choc, prenant au milieu des objets inanimés une apparence de vie.
 
 — Babette, donne-moi l'oiseau.:
 
-[p. 107] Elle disait non, jusqu'au moment où lassée, elle con-
-‘sentit.
+[p. 107] Elle disait non, jusqu'au moment où lassée, elle consentit.
 Mon émotion était telle que je laissai tomber le
 Alors Babette pleura, ramassant les morceaux de
 verre dans son tablier.
@@ -3333,23 +3220,22 @@ jeune temps, quand il se mettait encore en frais de galanterie.
 Les jours diminuaient. On rentrait les pommes de
 terre.
 La porte s'ouvrit.
-La Babette s'écroula sur sa chaïse, à la vue du Tour-
-. ment qui revenait.
+La Babette s'écroula sur sa chaise, à la vue du Tourment qui revenait.
 Dans quel état! IL n'avait plus que la peau et les os;,
 “son nez tombait lamentablement sur sa grosse moustache, et ses mains amaiïgries tremblaient de fièvre.
 Il toussait, une toux rauque qui secouait son corps,
 le faisait vaciller sur ses jambes.
 Où était le large rire des retours d'antan, et la goguenardise de la trogne enluminée? Il pleurnichaït, comme
 un enfant qui ne sait pas dire où est son mal.
-Il avait dû prendre ce « mauvais mal expliquait-il,
-dans un hangar ouvert à tous les venis, où iltravaillait.:
+Il avait dû prendre ce « mauvais mal ». expliquait-il,
+dans un hangar ouvert à tous les vents, où il travaillait.
 Elle fut bonne, la pauvre Babette. Elle ne demanda
 pas de détails inutiles. Atteignant la bassinoire de
 cuivre accrochée à un clou, elle l'emplit de braise
 chaude qu'elle tassait parmi la cendre. En un clin d'œil
 le Tourment fut dévêtu, couché dans le lit chaud, avec
 
-[p. 108] le bonnet de coton enfoncé jusqu'aux yeux et couverture remontée au menton.,. FRS
+[p. 108] le bonnet de coton enfoncé jusqu'aux yeux et là couverture remontée au menton.,. FRS
 
 Puis elle le borda maternellement, et s'assit au chevet
 toute songeuse..
@@ -3361,29 +3247,29 @@ allait plus mal; la Babette le soigna de son mieux,
 coquemar ne quittait plus le coin du feu, contenant des:
 tisanes de toute sorte, la mauve qui est bonne pour
 l'estomac, la bourrache qui fait suer, le bouillon blanc
-quiguérit les rhumes.
+qui guérit les rhumes.
 Ça ne traîna pas. Le Tourment mourut trois jours
 après, et le charron vint le clouer dans la grande boîte,
 avec de gros clous, pour lui ôter l'idée de revenir.
-La Babette fit bien les choses. Elle ne marchanda pas à
+La Babette fit bien les choses. Elle ne marchanda pas
 les cierges du luminaire dont chacun pesait une livre,
 ni les quarante sous qu'on donne à l'enfant de chœurs
 qui porte la croix.
 Au repas funèbre, il y avait bien vingt personnes,
 venues des villages avoisinants.
 Les invités s'en allaient, assis sur des bottes de paille,
-. dans leurs chars à bancs. La Babette soufllait, asgise
+dans leurs chars à bancs. La Babette soufllait, asgise
 sur le banc de pierre devant sa maison.
 Des soucis contraires travaillaient son esprit, À la
 fois triste et soulagée, elle s'applaudissait d'avoir mené
-bien la cuisine pour vingt personnes, et, pensant à son;
+à bien la cuisine pour vingt personnes, et, pensant à son;
 homme, elle sentait un grand vide dans sa maison.
 
 L'air était doux. Les poules rentraient, ramenées par
 leurs coqs. Des feux d'herbes, allumés dans les champs,
 exhalaient une odeur pénétrante.
 
-[p. 109] Toute cette joie faisait mal à la pauvre vieille. Les À
+[p. 109] Toute cette joie faisait mal à la pauvre vieille. Les
 commères redescendaient des vignes, et posant leurs:
 - paniers à terre, elles entreprenaient de consoler la
 Babette avec des paroles bourrues
@@ -3401,20 +3287,18 @@ pays. Personne ne le connaissait. Il ne ressemblait pas
 aux autres mendiants qui vont, de porte en porte,
 marmottant des oremus d'une voix dolente, et remercient humblement, quand on leur a donné le morceau de pain taillé dans la miche. Le vieux était
 étrange et terrible! Sa chemise entrebâillée laissait
-voir les broussailles de sa poitrine. Sa tête était coiflée
-d'un feutre graisseux dont les bords étaient découpés
+voir les broussailles de sa poitrine. Sa tête était coiffée d'un feutre graisseux dont les bords étaient découpés
 en lame de scie. Et il s'appuyait sur une béquille à la
-poignée rembourrée de chiffons, boitant d'une facon trop
+poignée rembourrée de chiffons, boitant d'une façon trop
 étudiée pour être naturelle.; Pole
 - semait la terreur sur son passage; ce malandrin
-demandait l'aumône à sa façon, brutalement, tambouri-
-. nant les cloisons des corridors du gourdin noueux qu'il
-! 109 le rouet d'itoire.
+demandait l'aumône à sa façon, brutalement, tambourinant les cloisons des corridors du gourdin noueux qu'il
+109 le rouet d'itoire.
 
 le rouet d'ivoire de.
-[p. 110] à serraït dans sa main. Quand on tardait à lui ouvrir, il
+[p. 110] serrait dans sa main. Quand on tardait à lui ouvrir, il
 criait d'une voix rauque: ta
-Il n'était jamais content, quoi qu'on lui donnât. Ilréclamaït un sou, des pommes de terre, un morceau
+Il n'était jamais content, quoi qu'on lui donnât. Il réclamait un sou, des pommes de terre, un morceau
 de lard. Le fermier grand Charles qui l'avait secoué,
 l'avait entendu marmoter des menaces; il parlait de
 flanquer le feu aux quatre coins de la cambuse.:;
@@ -3427,20 +3311,20 @@ Un bruit de voix m'arrêta dans le couloir. Ce que je;
 vis me stupéfia. Commodément installé dans le fauteuil
 d'osier qui servait au Tourment pendant sa vie, le
 vieux vagabond fumait sa pipe à petits coups, devant
-lâtre en feu. Ses pieds étaient à l'aise dans les larges À
+lâtre en feu. Ses pieds étaient à l'aise dans les larges
 sabots du mort; et le sacripant se carrait, allongeait
 ses jambes sur la taque chaude.
 Et le soleil pénétrait largement, par les vitres, jetant
 sa gaîté sur les murs. Le matin Hiver était lumineux
 et sonore comme un cristal.
 Sur la petite table où le Tourment avait bu si souvent
-sa chopine, des assiettes contenaïient les restes d'un
-, repas confortable. Une tranche de gruyère s'étalait sur
+sa chopine, des assiettes contenaient les restes d'un
+repas confortable. Une tranche de gruyère s'étalait sur
 un papier, grasse, onctueuse; un litre de vin gris jetait
 sur les faïences un papillotement de lumière.
 Le vieux buvait la goutte, à petites gorgées, relevant
-sa lèvre pour sucer sa moustache” “4
-, — Encore une petite goutte, dit Babette.
+sa lèvre pour sucer sa moustache”
+— Encore une petite goutte, dit Babette.
 — C'est pas de refus, ma bonne dame.
 
 [p. 111] L'homme, se leva, avec des geignements de douleur,
@@ -3461,16 +3345,14 @@ la main du vagabond, humblement, avec une hésita_ tion:
 On entendit la béquille marteler le sol de terre battue
 du corridor, puis la porte se referma, et des chiens
 Et comme je restais là, bouche bée, la Babette se
-moucha, renifla bruyamment, et me dit tout sas en
+moucha, renifla bruyamment, et me dit tout bas en
 manière d'explication : —
 C'est qu'y ressemble tant à mon pauvre homme!:
-! la vie de l'eau
-Retent par un barrage, le fleuve contourne le village.
+! la vie de l'eau Retenu par un barrage, le fleuve contourne le village.
 Charriant des paquets d'herbes et des bois morts, le
 flot lave les grèves, pénètre dans les mortes obstruées
 de joncs vaseux, où s'abattent des vols d'étourneaux,
 
-4] le rouet d'ivoire
 [p. 112] et le cours des eaux fait ruisseler au fond du valune
 sorte de tendresse silencieuse.
 Je passe mes journées au bord de la rivière.
@@ -3484,13 +3366,13 @@ limpidité pénètre votre âme.
 C'était jour de lessive; le cuveau avait coulé dans la
 chambre à four, remplissant la chambre d'une odeur
 d'iris et de cendre chaude. Agenouillées dans leurs »
-caisses bourrées de paille, qu'on appelle des choyottes, …
+caisses bourrées de paille, qu'on appelle des choyottes,
 les lavandières martelaient le linge à coups de battoirs.:
 — Abhi! le gris. Ahi!
-. Un bateau monta vers nous.
+Un bateau monta vers nous.
 Le cheval se ramassait, faisait feu des quatre pieds,
 quand $es fers éraflaient les silex taillés de la route. La
-corde se tendait, fouettait l'eau. Des muscles saïllaient
+corde se tendait, fouettait l'eau. Des muscles saillaient
 sur le poitrail de la bête, ceint d'une résille de ficelle,
 pour le protéger de la morsure des taons.
 Toute une flottille apparut; une drague ouvrait la
@@ -3512,18 +3394,17 @@ Le premier bateau reposait dans une anse, balancé
 sur le flot. C'était une petite maison blanche, joyeuse,
 aux fenêtres fleuries de géraniums, flottant sur un lourd
 ponton. Elle tirait sur ses amarres de filin qui grinçaient
-. doucement, et semblait envahie par une lassitude, une
+doucement, et semblait envahie par une lassitude, une
 sorte de bien-être qui assoupissait sa membrure, au
 sortir d'un long voyage.
 Quand on eut installé la passerelle pliante, une fillette:
 descendit et vint jouer sur le pré.
 Un charme sauvage émanait de ses yeux, de ses cils
-noirs, de ses membres grêles dont les moindres mouve-
-. ments avaient une grâce animale. Ses cheveux noués
+noirs, de ses membres grêles dont les moindres mouvements avaient une grâce animale. Ses cheveux noués
 en touffe sur le sommet de sa tête par un ruban de
 couleur feu, tiraient un peu ses tempes et bridaient
 ses paupières. Son regard coulait, avec une ruse, par
-la rfente
+la fente
 Je lui demandai:
 — D'où viens-tu?
 Elle montra la rivière et dit:.
@@ -3532,8 +3413,7 @@ Elle montra la rivière et dit:.
 Elle rit, haussa les épaules, et montra la cabine qui.
 sommeillait sur l'eau miroitante.
 
-le rouet d'ivoire
-[p. 114] — Si tu tombais-à l'eau en jouant? Ne
+[p. 114] — Si tu tombais-à l'eau en jouant?
 
 Elle répondit fièrement: A
 
@@ -3547,7 +3427,7 @@ prenant par la main, la fillette me conduisait dans sa
 
 maison. (
 
-Il ne ressemblaït pas, ce logis, aux maisons de la
+Il ne ressemblait pas, ce logis, aux maisons de la
 
 terre. Les meubles de sapin verni luisaient, pareils,
 
@@ -3559,9 +3439,7 @@ nickels et toute la chambre était rayée d'une moire.
 papillonnante de lumière, réverbérée par le flot. Par
 un contraste amusant, la destinée s'était plu à exagérer
 les proportions des maîtres du logis. Le père était un
-géant aux moustaches lourdes, dont les biceps rou-
-
-y laient sous l'étoffe rayée de son jersey; et la mère, une
+géant aux moustaches lourdes, dont les biceps roulaient sous l'étoffe rayée de son jersey; et la mère, une
 grande femme dont la coiffure était un étalage savant
 d'accroche-cœur, s'insinuait dans la cuisine avec les
 mouvements onduleux d'une couleuvre pénétrant dans
@@ -3584,21 +3462,20 @@ la tranquille audace me stupéfiait, comme de détacher
 la godille à l'arrière.
 Plus terrifiante encore était sa poupée, une fille aux
 . pren filasse dont les yeux d'émail chaviraïent quand
-on la couchaït sur le dos. Son immuable sourire peint
+on la couchait sur le dos. Son immuable sourire peint
 planait sur nos conversations d'enfants. Elle faisait
 naître en moi des mouvements confus de peur, par
 cette apparence de vie, mécanique, et figée; et je
 préférais jouer avec le petit ménage en poterie de Sarreguemines, qu'on alignait sur le bordage du ponton
 pour jouer à la dinette.
 Parfois nous allions sur la drague où le père d'Amarine était chauffeur. Le tintamarre des chaînes sonnant
-à sur les plaques de tôle nous assourdissait. Par moment
-le bon géant moustachu passait sa tête, luisant de pail_ lettes de charbon, par le hublot de la machine, et ses
+sur les plaques de tôle nous assourdissait. Par moment
+le bon géant moustachu passait sa tête, luisant de paillettes de charbon, par le hublot de la machine, et ses
 yeux blancs, dans sa face noire de fumée, nous souriaient.
 Il m'apparaissait comme un Dieu, domptant le
 monstre au souffle de feu, aux membres de bronze et
 d'acier dont il huilait les articulations. Une puissance
-. inconnue résidait dans sa main, dont un seul mouve-
-. ment mettait en branle la formidable machine.
+inconnue résidait dans sa main, dont un seul mouvement mettait en branle la formidable machine.
 Le printemps vint, le printemps de l'eau plus étrange
 que celui de la terre. Dans les mortes, les réseaux
 d'herbes fluviales se couvrirent d'une mousse de
@@ -3606,7 +3483,7 @@ fleurs blanches. Des hochequeues s'y posaient; les
 carpes venaient frotter sur les pierres leurs ventres flés d'œufs. Leurs nageoires émergeaient des eaux
 parmi les galets.
 Nous étions couchés au bord d'une mare. La poupée,
-à à nos côtés, assistait à nos jeux, ayant dans ses yeux
+à nos côtés, assistait à nos jeux, ayant dans ses yeux
 
 le rouet d'ivoire 1 RNER
 
@@ -3617,8 +3494,8 @@ eaux s'animèrent d'un pullulement prodigieux.:
 hydrophiles bruns plongeaient, emportant dans leurs
 pattes une bulle d'air qui les revêtait d'un corselet. À
 
-d'argent. Des larves visqueuses allongeaïent leur corps
-mou sur les feuilles de nénuphar. Chaque brin deroseau
+d'argent. Des larves visqueuses allongeaient leur corps
+mou sur les feuilles de nénuphar. Chaque brin de roseau
 était la maison d'un insecte, qui sortait sa tête garnie
 de crochets. Toute cette vie grouillante remuait doucement sous le soleil. Alors il nous sembla que les bêtes
 montaient, promenaient sur nos jambes la froideur de
@@ -3632,7 +3509,7 @@ bateaux.
 
 Ils étaient échoués sur la berge vaseuse, parmi des
 ancres rouillées et des débris de cabestan. Leurs tôles
-se gondolaient sous la chaleur, et le goudron des …
+se gondolaient sous la chaleur, et le goudron des
 coques se délayait au fil de l'eau.
 
 Il faisait bon se blottir dans les roufs d'arrière, fermer
@@ -3652,7 +3529,7 @@ le voir inutile. C'était un beau bateau, à l'étrave tranchante, à la coque e
 envahi sa cale, et il se couchait sur le flanc, parmi les
 roseaux.
 Le vieux le plaignait longuement, avec des hoche_ ments'de tête, et il avait beau fourbir les cuivres et
-laver le pont à l'eau courante, la mort planaït sur le
+laver le pont à l'eau courante, la mort planait sur le
 bateau, une mort ignominieuse, dans la vase.
 Un jour, un ordre vint de l'entrepreneur, et la
 Mouette, remise à neuf, vit de nouveau, après des
@@ -3667,37 +3544,37 @@ nous nous taisions, cherchant à passer inaperçus et
 ravis de notre escapade.
 La sirène hurlait, jetant sur le fleuve son cri enivré
 d'espace. Les chalands s'écartaient; le fleuve s'ouvrait
-comme une mer et la houle puissante, que nous soulevions derrière nous, détachait long des berges
-. des mottes de gazon, qui tombaient lourdement dans
+comme une mer et la houle puissante, que nous soulevions derrière nous, détachait le long des berges
+des mottes de gazon, qui tombaient lourdement dans
 leau. .
 Et le vieux, tenant la roue du gouvernail, savourait
 la douceur de cette résurrection.
 Autour de nous, les aspects du pays se déroulaient
-1 comme un décor; des maisonnettes d'éclusiers mettaient
-1 la tache de leurs toits rouges sur le fond vert des
-prairies; des combes forestières s'ouvraient, laissant À
+comme un décor; des maisonnettes d'éclusiers mettaient
+la tache de leurs toits rouges sur le fond vert des
+prairies; des combes forestières s'ouvraient, laissant
 errer sur leurs pentes la fumée bleue d'un feu de
 bûcherons.
 
-[p. 118] Le retour fut triste, dans la nuit noire... Ne
+[p. 118] Le retour fut triste, dans la nuit noire...
 Amarine allait partir, les travaux étaient terminés.
 En vain le père, pour plaisanter, m'avait offert de
 m'emmener dans la cabine flottante, voulant faire de
-moi un bon marinier. \.
+moi un bon marinier.
 Amarine dit, me voyant triste de la séparation pro
 — Laïsse-moi faire, j'ai mon idée.
-Toute la famille dinait dans la petite cour donnant
+Toute la famille dînait dans la petite cour donnant
 sur les jardins, quand la porte s'entr'ouvrit, donnant
 passage à la fillette.
 Elle s'avançait, sérieuse, un pli d'inquiétude barrant
 son front. Toute sa petite personne exhalaït un parfum
 de sauvagerie.
 Elle tendit à mon père une tirelire de porcelaine, où
-sonnaïllaient des gros sous. à
+sonnaïllaient des gros sous.
 — Voilà, dit-elle, d'un ton résolu. Je viens acheter
 votre petit garçon.
 Colin Michelot leya sa faulx en l'air et déclara …
-— Les curés, n'en faut plus. FA:
+— Les curés, n'en faut plus.
 Puis il prit la rafilote et la promena sur la lame
 d'acier qui doucement susurrait, comme une couleuvre
 fuyant dans les pierrailles.
@@ -3717,9 +3594,9 @@ Et le curé continua son chemin, tendant le dos sous
 la huée et serrant son parapluie dans son poing,
 
 Un drôle d'homme, ce Colin Michelot. Une pluie de
-a soleil, tamisée par les trous de son chapeau de jonc,
+soleil, tamisée par les trous de son chapeau de jonc,
 criblaït sa face d'ivrogne, sa barbe jaune, aux poils de
-chiendent. Il clignait de læil et riaïit du nez, un large
+chiendent. Il clignait de læil et riait du nez, un large
 nez sensuel aux narines dilatées, flairant toujours quelque aubaïine. Passeur, cantonnier, appariteur, c'était
 homme de confiance du maire; le reste du temps, il
 buvait la goutte et détestait les curés.
@@ -3746,13 +3623,12 @@ comme inventeur de vocables, je ne lui garde pas rancune. Pauvre Colin! Assis su
 l'heure où le hèlement des faucheurs courait sur la
 rivière, il me montrait l'endroit où remontent les bancs
 de grimilles, les perches goujonnées qui ont dans les
-nageoires un arc-en-ciel. n".
-Il m'emmenait aussi dans les bois. ARE « Grâce à lui, je distinguai rapidement les bruits de la
-forêt, le piétinement du héyisson, le glapissement du
+nageoires un arc-en-ciel.
+Il m'emmenait aussi dans les bois. Grâce à lui, je distinguai rapidement les bruits de la
+forêt, le piétinement du hérisson, le glapissement du
 renard sonnant au fond du crépuscule. Perdu dans la
-houle des feuilles, il m'apprenaïit les essences d'arbres,
-me révélant leurs vertus, l'érable bon pour les menui- De
-siers, le tremble dont les éclats servent à faire des
+houle des feuilles, il m'apprenait les essences d'arbres,
+me révélant leurs vertus, l'érable bon pour les menuisiers, le tremble dont les éclats servent à faire des
 râteaux. Dans la solitude des clairières, trempés de
 rosée, les bouleaux fins frissonnaient. Nous cueillions
 les sorbes et dénichions les étourneaux. Que de fois,
@@ -3779,14 +3655,14 @@ Il ajoute : —
 Le tambour des Suisses!
 Comme nous arrivons au Fond de Chandeleure,
 
-a l'orage éclate. Une trombe s'abat-sur la forêt, criblant
+l'orage éclate. Une trombe s'abat-sur la forêt, criblant
 les feuilles de son crépitement. Sous le cinglement
 
 des lanières, les grands hêtres disparaissent, noyés
 dans une poussière d'eau. Sur les talus, des limaces
 
 rampent, laissant derrière elles une trace argentée.
-. J'écoute le chant de la pluie et le rigolage des ruisseaux, qui entraînent des cailloux, le long des pentes.
+J'écoute le chant de la pluie et le rigolage des ruisseaux, qui entraînent des cailloux, le long des pentes.
 L'averse cesse, la forêt s'égoutte, exhalant une rumeur de vie ardente, sous le soleil...
 Colin Michelot pénétrait dans les fourrés, me traînant
 à sa suite. Il en ressortait pliant sous sa charge de cor-
@@ -3796,8 +3672,7 @@ chaussures, à chaque pas, faisaient entendre une sorte
 de glouglou.
 
 On vint s'installer au-dessus des trous de SaintReine.
-A deux pas, s'ouvrait un précipice, la falaise de calcaire rougeâtre tombait à pic, et des vaches qui pâtu-
-: raient au fond de la vallée, apparaissaient minuscules,
+A deux pas, s'ouvrait un précipice, la falaise de calcaire rougeâtre tombait à pic, et des vaches qui pâturaient au fond de la vallée, apparaissaient minuscules,
 comme des jouets d'enfant.
 
 (Al le rouet d'ivoire A
@@ -3807,7 +3682,7 @@ comme des jouets d'enfant.
 Il se servait de son couteau, dont le manche de
 corne était constellé de clous de cuivre, un outil
 prodigieux qui me surprenait par la diversité de ses
-usages. Colin sifilotait, perçait les trous et taïllait
+usages. Colin sifilotait, perçait les trous et taillait
 les encoches, où viennent s'appuyer les cabillotes,
 les chevilles de bois léger qui sont un perchoir décevant pour les pattes des mésanges et des rohgesgorges.:
 
@@ -3839,7 +3714,7 @@ Le bougre se balançait comme dans un hamac.
 Puis il remonta, se frottant l'échine que les angles
 des rocs avaient meurtrie.
 
-Nous revinmes au village. Chemin faisant, Colin
+Nous revînmes au village. Chemin faisant, Colin
 arrêtait les faucheurs et leur racontait son histoire;
 
 il concluait:
@@ -3847,14 +3722,12 @@ il concluait:
 
 [p. 123] passage d'automne
 
-Comme un Faune ivre de raisin, Colin Michelot émer-
-
-3 gea d'un fourré de vignes sauvages; les larges feuilles
+Comme un Faune ivre de raisin, Colin Michelot émergea d'un fourré de vignes sauvages; les larges feuilles
 rouges enguirlandaient son torse et se collaient sur sa
 trogne, trempée de rosée. Le petit bois des Quatre-
 
 Vents arrondissait ses masses de verdure sous le brouillard, un brouillard blanc d'octobre où le soleil déjà
-haut allumaït des transparences rosées.
+haut allumait des transparences rosées.
 L'oreille tendue, les yeux écarquillés, Colin dit mys-
 — Écoute.
 Un son arriva dans le vent, un son triste et léger,
@@ -3863,26 +3736,24 @@ granges, et qui s'enflait par intervalles.
 Colin ajouta :
 — Passage d'automne.
 Dans les profondeurs de la brume, une nuée grisâtre
-se déploya; elle oscilla quelque temps à la cime du pelit bois, puis soudain elle s'égrena en un vol de petits
+se déploya; elle oscilla quelque temps à la cime du petit bois, puis soudain elle s'égrena en un vol de petits
 oiseaux qui s'abattirent sur les saules,
-Et le bois, le boïs profond se peuplait de sautillements.
+Et le bois, le bois profond se peuplait de sautillements.
 Des mésanges filaient ébouriffées, dans un tournoiement de plumes bleues. On distinguait la mélopée
 monotone des tarins et les notes vibrantes du rouge-
 gorge.
 Colin chuchota à mon oreille:
 — Bouge pas, la journée sera bonne.
-Crice, crac. À la lisière du petit bois, trempée de soleil
+Cric, crac. À la lisière du petit bois, trempée de soleil
 et de rosée, les cabillotes se détendaient, partaient d'un
 
-le rouet d'ivoire
-[p. 124] bond, comme les sauterelles dans les seigles. Chaque -
+[p. 124] bond, comme les sauterelles dans les seigles. Chaque
 raquette retenait un oiseau, la patte prise, saignante
 parfois, et son œil nous regardait, minuscule point de
 jais où palpitait une angoisse immense.
 
 Jusqu'à midi, les cabillotes sautèrent.
-Alors Colin Michelot commença sa tournée. Il cueïl:;
-lait les « petites bêtes mésanges qui becquetaient
+Alors Colin Michelot commença sa tournée. Il cueillait les « petites bêtes mésanges qui becquetaient
 sa main vaillamment, rouges-gorges teints du sang de
 Notre-Seigneur, roitelets guère plus gros que des hannetons quand ils seraient plumés. Il en faisait un cha-
 « pelet qu'il glissait dans sa gibecière.
@@ -3941,8 +3812,8 @@ s'absentait un instant, et nous remettait à la surveillance
 
 d'un moniteur. Grand émoi: la mariée, blanche dans sa
 
-le rouet d'ivoire [p. 126] À
-robe de noce, s'arrêétait, et regardant par la porte vitrée,
+[p. 126] À
+robe de noce, s'arrêtait, et regardant par la porte vitrée,
 nous souriait.
 
 Mais le maître surtout était si amusant! Quel brave
@@ -3966,15 +3837,13 @@ croyants et les martyrs.
 
 Je me rappelle une explication de Lafontaine dont la
 tranquille invraisemblance aurait déconcerté toute critique. On lisait les Animaux malades de la Peste, et
-monsieur Pierson commentait. Alors défilaïent les animaux de haut rang, chamarrés de dignités, le lion avouant
-ses fautes, avec fierté, ainsi qu'il sied à un roi, le renard bon courtisan, bref toute la féodalité. Quand venait À
+monsieur Pierson commentait. Alors défilaient les animaux de haut rang, chamarrés de dignités, le lion avouant
+ses fautes, avec fierté, ainsi qu'il sied à un roi, le renard bon courtisan, bref toute la féodalité. Quand venait
 le tour de l'âne, le pelé, le galeux, un frémissement
 
 [p. 127] d'indignation et de pitié nous soulevait sur nos bancs.
 Les âmes d'enfants sont des mondes où les moindres
-paroles soulèvent de retentissants échos. Nous la con-
-
-à naissions tous cette pauvre bourrique, pour l'avoir vue
+paroles soulèvent de retentissants échos. Nous la connaissions tous cette pauvre bourrique, pour l'avoir vue
 malmenée par le père Lexis, un pauvre âne aux dents
 jaunes, à la peau usée, aux oreilles pendant comme
 des loques, et qui tirait de ses flancs caverneux un
@@ -3990,35 +3859,33 @@ bonhomme mélancolique, à la barbe jaunâtre, gardant
 sur sa face la trace de longs ennuis. Son nez était fleuri
 de bourgeons, car il aimait le vin; sorti de sa chaire,
 il cultivait simplement son jardin, mettant sa gloire à
-faire pousser des « magnum bonum sorte de pommes
+faire pousser des « magnum bonum », sorte de pommes
 de terre monstrueuses, et à prendre les chevesnes, dans
 les remous.
 
 La vie lui avait été dure, car elle ne lui avait pas
 ménagé non pas les catastrophes qui haussent un
 caractère et l'incitent à la fierté, mais les vexations
-et les humiliations qui usent un homme en l'aplatissant. Il avait dû « ravaler bien des affronts comme
+et les humiliations qui usent un homme en l'aplatissant. Il avait dû « ravaler bien des affronts », comme
 on dit en Lorraine, et faire toute sorte de besognes
 pour nourrir sa famille, Il avait chanté au lutrin,
 
-. sonné les cloches, et s'était levé si matin pour tenir
+sonné les cloches, et s'était levé si matin pour tenir
 les écritures de la mairie, qu'il s'endormait parfois
-dans sa classe. Sa pauvre tête grisonnante retombaïit
-sur sa poitrine, avec une sorte de déclanchement lamen-
+dans sa classe. Sa pauvre tête grisonnante retombait siu"
+sa poitrine, avec une sorte de déclanchement [p. 128] lamen-
 
-4 le rouet d'ivoire
-[p. 128] table. Mais rien n'avait altéré la foi profonde qu'il avait “.
+table. Mais rien n'avait altéré la foi profonde qu'il avait “.
 dass la vertu de l'instruction. Quand il avait prononcé
-solennellement ces mots, si l'un de nous faisait preuve de
-d'une intelligence déliée: « encore un qui ne portera pas à
-la hotte l'éloge n'avait pas de prix. Ainsi cet humble;
+solennellement ces mots, si l'un de nous faisait preuve
+d'une intelligence déliée: « encore un qui ne portera pas
+la hotte », l'éloge n'avait pas de prix. Ainsi cet humble;
 contribuait, pour sa part, à entretenir cette montée de:
 sève qui vivifie les démocraties, qui épanouit la substance puisée dans le sol en vigoureuses frondaisons.
-Son expérience de la vie se résumait dans des apho- À
-rismes, des sentences, qui débordaïent intarissablement TE,
+Son expérience de la vie se résumait dans des aphorismes, des sentences, qui débordaient intarissablement
 dans sa conversation, car c'était un sage d'une espèce à
 supérieure, je veux dire ignorant sa sagesse, et de lui, à
-4 bien plus juste titre que de l'orateur ancien, on aurait pu
+bien plus juste titre que de l'orateur ancien, on aurait pu
 dire que la douce persuasion était assise sur ses lèvres.
 Il avait des traits que j'ai retrouvés chez d'autres
 instituteurs. Il parlait des beautés du système métrique
@@ -4029,14 +3896,14 @@ les mesures, montrant dans un bel ordre leurs étains et
 leurs cuivres; et ce mot que nous ne comprenions pas
 prenait une ampleur! Pendant les vacances il s'enfermait dans la classe et décorait les murs de grandes
 cartes peintes à la fresque dont les couleurs claires
-égayaient la rentrée. Il les peignaïit avec une application enivrée. Tout s'y trouvait; la mer bordait les
+égayaient la rentrée. Il les peignait avec une application enivrée. Tout s'y trouvait; la mer bordait les
 côtes de son ondulation bleue mourant en teintes
 fondues, les monts se dressaient en chaînes de bistre,
 et des trains minuscules s'engouffraient dans les tunnels.
 Il fallait voir monsieur Pierson dénombrant les beautés
-8 de notre pays, tenant en main la gaule de coudrier
+de notre pays, tenant en main la gaule de coudrier
 
-[p. 129] dont il menaçait nos épaules, et qui ne servait qu'à des À
+[p. 129] dont il menaçait nos épaules, et qui ne servait qu'à des
 
 usages pacifiques.
 
@@ -4050,7 +3917,7 @@ rudes inflexions lorraines.
 
 Il faut avoir entendu les mères de chez nous adresser
 
-‘ce vocable à leurs enfants, pour savoir ce qu'il contient à
+‘ce vocable à leurs enfants, pour savoir ce qu'il contient
 
 de tendresse injurieuse!
 
@@ -4062,19 +3929,17 @@ hirondelles!
 
 Petit brinquin. — La mère entraîne le marmot qui se:
 
-débat et jette un regard navré sur les jeux des cama-.
-
-rades. Et les petits sabots claquent sur le pavé.
+débat et jette un regard navré sur les jeux des camarades. Et les petits sabots claquent sur le pavé.
 
 Adieu, petit brinquin. — Quand je retourne au pays,
 
-parmi tant d'ombres silencieuses dont le glissement à
+parmi tant d'ombres silencieuses dont le glissement
 
 peuple la rue sous les sureaux en fleurs, parmi tant;
 
 d'oubliés et tant de morts, c'est ton fantôme que je
 
-poursuis, petit être naïf et charmant. Le
+poursuis, petit être naïf et charmant.
 
 J'ai peiné à te retrouver, Ô le meilleur de tous mes
 
@@ -4088,8 +3953,7 @@ sourires pour consoler nos pleurs! Soyons comme des
 
 enfants aux mains de la Vie.;
 
-. [p. 131] Je sais que je ferai un gros plaisir à notre collabo-
-à rateur Émile Moselly en annonçant ici même, en fin
+. [p. 131] Je sais que je ferai un gros plaisir à notre collaborateur Emile Moselly en annonçant ici même, en fin
 d'un cahier qui est sien, une revue où il a mis beaucoup
 de son cœur et où il met beaucoup de son travail, une
 revue à laquelle s'intéressent un très grand nombre de
@@ -4097,20 +3961,20 @@ Lorrains: «. La Revue Le Pays Lorrain, essai de revue régionale,
 publie tout ce qui, dans les branches diverses, peut intéresser
 notre province et servir les idées de décentralisation. Elle
 voudrait mieux faire connaître leur pays aux Lorrains en
-leur rappelant son histoire et ses traditions, signaler toutes À
+leur rappelant son histoire et ses traditions, signaler toutes
 les manifestations artistiques et littéraires de la vie locale,
 développer l'amour de la petite patrie qui fait mieux chérir
 la grande.
 En indiquant qu'elle entend rigoureusement s'abstenir de
 toute politique, elle fait appel à la collaboration de tous
 ceux qui s'intéressent à l'avenir de notre région.
-- Les nombreux collaborateurs qui ont répondu à notre
+Les nombreux collaborateurs qui ont répondu à notre
 appel ont su, croyons-nous, faire de notre Revue une publication intéressante, bien locale, et que nulle part ailleurs
 on ne trouverait pour un prix aussi modique. De jour en
 jour le nombre de nos abonnés a augmenté et il est presque
 arrivé aujourd'hui au chiffre de neuf cents.:
 Collaborateurs du « Pays Lorrain »
-d'Avril, Em. Badel, Fernand Paul Damien, L. Davillé,
+D' Henri Aimé, E. Ambroise, Alfred Antoine, René d'Avril, Em. Badel, Fernand Paul Damien, L. Davillé,
 Baptiste,
 ‘guitte, Charles Berlet, Bouil- G. Flayeux, Fourier de Baly, E. Bour, Félix Bouvier, court, J. Frœlich, G. Garnier,
 Pierre Boyé, P. Braun, Ch.-S. Louis Géhin, L. Germain,
@@ -4128,20 +3992,18 @@ V. de Bouillé, E. Chepfer, Charles Peccatte, Victor
 O. Fischer, E. Friant, Ca- E. des Robert, Ch. Spindler,
 Jacques Gruber, L. Hestaux, ner, etc.
 paraît en fascicules trimestriels de 40 à 48 pages grand
-raisin, avec 5 planches hors texte (eaux-fortes, héliogra- À
-vures, planches en couleurs, phototypies, etc.). Cette revue
+raisin, avec 5 planches hors texte (eaux-fortes, héliogravures, planches en couleurs, phototypies, etc.). Cette revue
 de grand luxe malgré le prix minime de son abonnement,;
 imprimée sur papier fabriqué spécialement, forme un beau
 
-. volume plus de 200 pages.
+volume de plus de 200 pages.
 
-Ceux de nos abonnés, Lorrains et autres, qui voudraient s'abonner au Pays Lorrain et à la Revue Lor-;
-raine illustrée n'auront qu'à nous fairespasser ces ordres
+Ceux de nos abonnés, Lorrains et autres, qui voudraient s'abonner au Pays Lorrain et à la Revue Lorraine illustrée n'auront qu'à nous faire passer ces ordres
 à M. André Bourgeois à la librairie des cahiers. Nous
 serons particulièrement heureux de transmettre ces;
 abonnements, sans frais, à M. Charles Sadoul à Nancy.
 
-[p. 135] été tiré de ce cahier douze exemplaires sur
+// [p. 135] a été tiré de ce cahier douze exemplaires sur
 whatman ainsi distribués:,
 premier exemplaire de souche, exemplaire du gérant;
 deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de l'imprimeur;
@@ -4149,38 +4011,36 @@ neuf exemplaires d'abonnement, numérotés de à
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
 tirages d'exemplaires sur whatman sont rigoureusestant souscrits; nous ne vendons point d'exemplaires
-sur whaitman en dehors de l'abonnement; l'abonnement
+sur whatman en dehors de l'abonnement; l'abonnement
 sur whatman à cette neuvième série est de cent francs
 pour tous pays.:
 Les Cahiers de la Quinzaine sont composés à la main,
-en caractères fin dix-huitième siècle (Didot) de la fon-
-. derie Mayeur (Allainguillaume et compagnie succes-
-:. seurs) 21, rue du Montparnasse, à Paris, sixième
+en caractères fin dix-huitième siècle (Didot) de la fonderie Mayeur (Allainguillaume et compagnie successeurs) 21, rue du Montparnasse, à Paris, sixième
 
 : [p. 137] Pour savoir ce que sont les Cahiers de la Quinzaine,
-; il suffit d'envoyer un mandat de trois francs cinquante
+il suffit d'envoyer un mandat de trois francs cinquante
 à M. André Bourgeois, administrateur des cahiers,?
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers
 de la deuxième, de la troisième, de la quatrième, de la
-a cinquième, de la sixième ou de la septième série.
-à à Pour savoir ce qui a paru dens les cinq premières
+cinquième, de la sixième ou de la septième série.
+Pour savoir ce qui a paru dans les cinq premières
 séries des cahiers, 1900-1904, envoyer un mandat de
 cinq francs à M. André Bourgeois, même adresse: on
-! recevra en retour le catalogue analytique sommaire,
+recevra en retour le catalogue analytique sommaire,
 1900-190/, de nos cinq premières séries, premier cahier
 de la sixième série, un très fort cahier de XI14-408
 pagestrèsdenses,in-18 grand jésus, marqué cinq francs.
 Pour s'abonner à la huitième série des cahiers, qui
 est la dernière série, envoyer en un mandat à M. André
 Bourgeois, même adresse, le prix de l'abonnement; on
-recevra en retour les seize cahiers parus de cette huiD ième série.
+recevra en retour les seize cahiers parus de cette huitième série.
 
 Pour s'abonner à la neuvième série des cahiers, qui
 est La série en cours, envoyer en un mandat à M. André
 Bourgeois, même adresse, le prix de l'abonnement; on
 recevra les cahiers parus, et de quinzaine en quinzaine,
-. à leur date, les cahiers à paraître de cette neuvième
+à leur date, les cahiers à paraître de cette neuvième
 
 rez-de-chaussée, Paris, cinquième arrondissement.
 
@@ -4237,8 +4097,8 @@ LA à LCR
 centimes, six timbres de dix centimes.
 Nous engageons nos abonnés de certains Pays à nous
 demander un abonnement recommandé; tous les cahiers
-ï de l'abonnement recommandé sont empaquetés à part et
-recommandés la poste: la recommandation postale,
+de l'abonnement recommandé sont empaquetés à part et
+recommandés à la poste: la recommandation postale,
 comportant une transmission de signature, garantit le
 destinataire contre certains abus; pour cette recommandation, pour tous pays, en sus, cinq francs.
 Automatiquement et sans augmentation de prix les

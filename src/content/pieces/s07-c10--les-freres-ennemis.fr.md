@@ -22,19 +22,18 @@ Indianistes et indo-germanistes....................
 É Philologie celtique; archéologie préhistorique; antiquités mexicaines; phonétique générale et expé-
 philologie byzantine...............:...
 
-Deuxième section. — Les Facultés des Sciences Rs.
-5 françaiseset les Philosophische Fakultaeten d'Alle- TÉREATE
+Deuxième section. — Les Facultés des Sciences
+françaises et les Philosophische Fakultaeten d'Alle- TÉREATE
 — Remarques préliminaires...............
 
 français et enseignement
 
-Landwirthschaft et Économie agraire..............\ 56 à
+Landwirthschaft et Économie agraire..............\ 56
 Doubles emplois à Paris, et assimilations............ 56, 20%
-Allemagne 1904. — Tableau statistique. — Facultés et
+Allemagne 1904. — Tableau statistique. — Facultés
 
 de philosophie; section des sciences mathématiques,
-physiques et naturelles; personnel enseignant. 58et59
-à France 190%. — Tableau statistique. — Facultés des
+physiques et naturelles; personnel enseignant. . 58 et 59 France 190%. — Tableau statistique. — Facultés des
 Sciences et Écoles spéciales; personnel enseignant. 6oet6r #0
 et » Mathématiques et astronomie.................
 Physique générale et appliquée.......:............
@@ -157,28 +156,26 @@ peut consulter, — provisoirement, — la petite table RUES
 A de ce cahier index.
 
 a en vente à la librairie des cahiers Me:
-Jérôme et Jean Tharaud, — Le Coltineur débile: 41130
-VÉchafaudage, la Merveille, sur les routes, la PPT Par
+Jérôme et Jean Tharaud, — Le Coltineur débile: l'Échafaudage, la Merveille, sur les routes, la PPT Par
 
 de Détresse>. 11700000 2% deux francs
 ne — — la Lumière : le navire, le magicien, Rue
 ces RTC Dingley, Yillustre écrivain... un franc
 — — La légende de la Vierge, dans le
-te premier Cahier de Noël; cinq contes: du moine ‘Te
+premier Cahier de Noël; cinq contes: du moine
 qui voulut voir Notre Dame; l'image; les trois
-roses de Notre Dame Sainte Marie; du cierge qui ETS
-3 vint se poser sur la viole de Pierre de Syglar; du De
-clere qui priait Notre Dame pour sa luxure, un franc 196 ETS pres
+roses de Notre Dame Sainte Marie; du cierge qui
+vint se poser sur la viole de Pierre de Syglar; du clerc qui priait Notre Dame pour sa luxure, un franc 196 ETS pres
 Henri Lebeau, Jérôme et Jean Tharaud, — Moines de APE
 Jérôme et Jean Tharaud, — les hobereaux, — histoire
 vraie; — et trois annonces d'éditions chez Pelletan.. si
 un franc
-5 — — Contes de la Vierge, dans le deuxième SPS
-a Cahier de Noël, où sont les trente reproductions
-5 d'œuvres: Renaud lutte avec les mauvais anges; la #7 1 2 STE
+5 — — Contes de la Vierge, dans le deuxième
+Cahier de Noël, où sont les trente reproductions
+5 d'œuvres: Renaud lutte avec les mauvais anges; la
 Vierge aux colombes, — ou la Vierge ennemie MARS)
 d'orgueilleuse vertu; les trois ducats; la Vierge aux 1 ANT
-voleurs; la Vierge aux oiseaux; celui qui fit pleurer FES Le
+voleurs; la Vierge aux oiseaux; celui qui fit pleurer la rose; la jongleresse qui fut en danger d'être noyée; la statue de Dionysos vingt francs FES Le
 la rose; la jongleresse qui fut en danger d'être A
 noyée; la statue de Dionysos........... vingtfrancs Lie
 
@@ -201,7 +198,7 @@ sortit de la ville.
 quand messer Guido revint à la maison sans ramener;
 ? l'enfant. Elle pleura, gémit, accabla son mari de:
 questions et de reproches. Le banquier, impassible,
-l'assura que son fils était en de bonnes mains et -
+l'assura que son fils était en de bonnes mains et
 refusa de s'expliquer davantage.
 Comme si d'avoir été dépossédée de son fils avait
 tari en elle la source de la vie, la femme du Padouan
@@ -213,7 +210,7 @@ Avec une curiosité insatiable elle s'informait de
 la couleur de ses yeux, et s'il ressemblait à un enfant de Fribourg ou de Padoue.
 — Il ressemble à un ange, répondait messer
 Guido.
-Maisil remarquait non sans tristesse que jamais et
+Mais il remarquait non sans tristesse que jamais
 elle ne s'inquiétait du garçon qu'il avait eu de son:
 premier lit.
 Souvent elle suppliait son mari de l'emmener dans
@@ -226,13 +223,13 @@ barnachement de son cheval, il dit à sa femme:
 — Barbe, vous aurez ce soir une grande joie. de
 À ces mots elle se réjouit grandement, car elle ne
 douta plus qu'elle allait voir son fils, et tout le
-reste du jour, elle occupa sa pensée et ses mains à En.
+reste du jour, elle occupa sa pensée et ses mains à
 préparer la chambre de l'enfant.
-Messer Guido revint à la tombée de la nuit. Deux à
-petits garçons l'accompagnaient. De quel regard RS:
+Messer Guido revint à la tombée de la nuit. Deux
+petits garçons l'accompagnaient. De quel regard
 Barbe Moroni les enveloppa tous les deux! Lequel
 était son fils? Ils ressemblaient l'un et l'autre au
-Padouan et on eût pu les croire nés de la même ne
+Padouan et on eût pu les croire nés de la même
 femme. Elle interrogea des yeux son mari, qui se (or
 contenta de sourire.
 — Merci, dit-elle, d'avoir tenu votre promesse;
@@ -241,13 +238,12 @@ le mien ? —
 Je m'étonne, répondit le banquier, que vous
 n'ayez pas encore deviné les raisons de ma conduite..
 Si je vous ai sevré de votre fils, ce n'est ni cruauté,
-ni fantaisie, mais plutôt prudence et bonté. Savez- es
-
-Jérôme et Jean Tharaud [p. 12] à
+ni fantaisie, mais plutôt prudence et bonté. Savez-
+[p. 12] à
 vous rien de plus triste qu'une enfance sans caresses?
-Je n'ai pas voulu que le premier né de mes fils à
+Je n'ai pas voulu que le premier né de mes fils
 ignorât la douceur des baisers maternels. Donc,
-votre amour, s'il vous plaît, ne distinguerapasentre,
+votre amour, s'il vous plaît, ne distinguera pas entre
 nos deux enfants. Ils sont, au même'titre, vôtres.
 Barbe Moroni resta quelques minutes sans voix:
 — Ah! s''écria-t-elle enfin, vous êtes barbare! A
@@ -277,20 +273,18 @@ de Jean-Baptiste; un mouvement d'Ami lui donnait
 aussitôt une certitude contraire. C'est pourquoi la
 tendresse dont elle enveloppait les garçons était
 changeante et soudaine comme ses pensées. Elle
-, ne cessait de tourmenter le Padouan pour qu'il lui
+ne cessait de tourmenter le Padouan pour qu'il lui
 livrât son secret, mais il restait impénétrable. Un
 temps, ses affaires périclitèrent; il les rétablit par
 un excès de travail qui compromit sa santé; Barbe
 mit à profit cette faiblesse et, s'asseyant, un soir,
 au chevet de son lit:
-— Mon très bon, mon très doux seigneur, voici »
-
-ï Jérôme et Jean Tharaud
+— Mon très bon, mon très doux seigneur, voici
 [p. 14] déjà quatre ans passés que vous m'avez présenté;
-4 nos garçons. Dieu vous bénisse pour la joie que
-vous me fites! Je les chéris, sur mon âme, autant
+nos garçons. Dieu vous bénisse pour la joie que
+vous me fîtes! Je les chéris, sur mon âme, autant
 l'un que l'autre, et vous me rendrez cette justice
-que j'ai toujours partagé entre eux, par égale moitié, eu
+que j'ai toujours partagé entre eux, par égale moitié,
 la brioche. Ne me ferez-vous pas enfin la grâce de
 me dire qui, de Jean-Baptiste ou d'Ami, est mon
 fils? Je vous jure, par mon salut éternel, que je
@@ -299,8 +293,7 @@ cœur.
 Messer Guido arrêta sur sa femme son regard ni
 clairvoyant. —
 Puisque vous ne vous lassez point, lui dit-il,
-de me tourmenter nuit et jour, vous allez être satis-
-à faite.
+de me tourmenter nuit et jour, vous allez être satisfaite.
 A ce moment la porte s'ouvrit et Jean-Baptiste
 parut. —
 Voici votre fils, dit messer Guido.
@@ -311,7 +304,7 @@ colères muettes, cet amour natif des prières, des
 méditations et des choses de l'âme? Ami était le fils
 
 [p. 15] de l'étrangère; il tenait de l'autre femme sa violence,
-ê sa légèreté, son goût des objets riches et brillants,
+sa légèreté, son goût des objets riches et brillants,
 cette sensualité italienne qui éclatait déjà dans ses
 yeux. Jean-Baptiste eut toute son âme, toutes ses
 pensées, tout son cœur.
@@ -320,35 +313,33 @@ enfants, les mêmes soins; un étranger aurait pu
 croire qu'elle ne distinguait pas entre eux, mais
 le banquier sentait une différence infinie dans les
 baisers qu'elle donnait à ses fils. Ami souffrit de ne
-plus être aimé; c'était un tempérament câlin, dok miné par les signes de Saturne et de Vénus; il fut
+plus être aimé; c'était un tempérament câlin, dominé par les signes de Saturne et de Vénus; il fut
 pareil à une fleur qui se replie quand vient la nuit.
 L'antipathie instinctive qui divisait les deux frères
 fut accrue chez l'un par l'orgueil d'être le plus aimé,
 chez l'autre par la jalousie et la déception, tellement
-ù que le Padouan ne put supporter plus longtemps
+que le Padouan ne put supporter plus longtemps
 l'injustice de sa femme.
 — Vous vouliez connaître votre enfant, lui dit-il,
 j'ai fait une épreuve. Elle ne vous a pas été
 favorable. Quand vous me suppliez si ardemment,
-1 l'autre soir, de vous nommer votre fils, nous avons
-1 entendu des pas dans le couloir et je me suis dit
+l'autre soir, de vous nommer votre fils, nous avons
+entendu des pas dans le couloir et je me suis dit
 
-à cpu Jérôme et Jean Tharaud
 [p. 16] en moi-même: « Quel que soit l'enfant qui vienne
 ouvrir la porte, je dirai: Cet enfant est le vôtre. à
-ne ce fut Jean-Baptiste qui ouvrit la porte etje
-1 vous dis: « Voici votre fils. » Mais la vérité vraie,
-a vous ne la connaissez pas.
-È Barbe baissa la tête et pleura. Elle se reprità
+ne ce fut Jean-Baptiste qui ouvrit la porte et je
+vous dis: « Voici votre fils. » Mais la vérité vraie,
+vous ne la connaissez pas.
+Barbe baissa la tête et pleura. Elle se reprità
 “4 chérir Ami avec une passion d'autant plus vive
-4 qu'en lui dérobant, un temps, sa tendresse, elle
+qu'en lui dérobant, un temps, sa tendresse, elle
 redoutait de s'être volée. Cependant, en dépit de
-à l'équité des baisers maternels les enfants conti-
-4 nuèrent de se détester et, à mésure qu'ils granta de raisons précises de haine. te
+l'équité des baisers maternels les enfants continuèrent de se détester et, à mesure qu'ils granta de raisons précises de haine.
 
-[p. 17] vivaient librement dans les rues d'une Genève
+[p. 17] ILS vivaient librement dans les rues d'une Genève
 
-Il joyeuse, libertine et guerrière. C'était le temps
+joyeuse, libertine et guerrière. C'était le temps
 où surgissaient dans la ville les premiers Annonciateurs de la Réforme, gais et hardis messagers.
 Charme de tous les printemps! Aube de la liberté!
 Saint affranchissement de l'âme! Enivrement spirituel qui se confondait chez les fils du Padouan avec
@@ -367,36 +358,36 @@ en la grande salle de Boyttet, près du Molard, à
 [p. 18] Jérôme et Jean Tharaud
 maladies pour rien. »
 Affections de l'âme et non du corps, que guérissait Froment, avec le seul baume du pur Évangile.
-Et n'ouvrait d'autre livre que le livre de son cœur.
+Et il n'ouvrait d'autre livre que le livre de son cœur.
 Homme brave et bon compagnon, prêcheur clandestin qu'abrita longtemps la discrétion des foyers
 domestiques! Prêcheur de cheminée! Un jour vint
 où les maisons furent trop étroites pour enfermer
 l'âme de Froment; elle se répandit par les rues et
 les carrefours, et l'on n'entendit plus dans Genève
-4 que les cris des prêtres et des femmes enragés
+que les cris des prêtres et des femmes enragés
 contre le prêcheur d'idées nouvelles: « Au Rhône!
 Au Rhône! Tue! Tue! » Fuite des Luthériens entre
-les échoppes où les chanoines vendaient des indulk gences et logeaient leurs mules; abri précaire du
+les échoppes où les chanoines vendaient des indulgences et logeaient leurs mules; abri précaire du
 ghetto! Triste hospitalité du quartier des belles
 filles, — asile peu sûr, car des Madeleines impénitentes y retenaient toujours dans leurs bras quelques chanoines si blessés de Vénus qu'ils semblaient
 proprement revenus de la guerre. Courses nocturnes
 sur le lac! Rude accueil des montagnes!
 Ami, tantôt faisait le guet, tantôt servait de gaide,;
 
-[p. 19] rame. Un amour ingénu des coups, ne
+[p. 19] tantôt tenait la rame. Un amour ingénu des coups, ne
 
-A que des sermons, l'engageait dans la suite du out
+A que des sermons, l'engageait dans la suite du
 nouveau prophète; il était tour à tour le lac
-aus voluptueux ou le Rhône héroïque; il avait la gaieté
+voluptueux ou le Rhône héroïque; il avait la gaieté
 batailleuse de Genève, la ville des seigneurs et des
 riches marchands, des filles et des auberges, la
-Vierge folle de son corps. A
-À Son frère demeurait dans sa chambre, lisant les
-Le Écritures et prêchant les serviteurs à qui son humeur #i)
-pan triste inspirait un étonnement mêlé de crainte. ire
+Vierge folle de son corps.
+Son frère demeurait dans sa chambre, lisant les
+Écritures et prêchant les serviteurs à qui son humeur #i)
+pan triste inspirait un étonnement mêlé de crainte.
 Barbe Moroni leur partageait son cœur.
 
-[p. 20] les gens de Genève inclinaient chaque jour
+[p. 20] OR, les gens de Genève inclinaient chaque jour
 plus à l'Évangile et, cette année-là, on proclama à son de trompe une grande dispute théologique, devant la Seigneurie, entre Papistes et
 Luthériens. Au cœur même de la Cathédrale, les
 prédicants soutinrent que la messe ne servait pas
@@ -405,11 +396,11 @@ autres inventions humaines, que les saints ne sont
 pas nos avocats, que les traditions papales étaient
 pernicieuses, que le salut ne se vend pas, mais que
 le sang du Christ avait assez coulé pour racheter
-tous les péchés du monde et que Dieu, notre père À
+tous les péchés du monde et que Dieu, notre père
 céleste, promettait à chacun le pardon de ses fautes,
 sous la condition d'une foi sincère.
 Les prêtres dirent qu'ils ne savaient rien répondre,:
-mais qu'ils étaient simples, qu'ils avaientaccoutumé
+mais qu'ils étaient simples, qu'ils avaient accoutumé
 de vivre comme leurs pères leur avaient appris, et
 
 [p. 21] qu'ils croyaient fermement que le précieux corps de
@@ -434,49 +425,43 @@ Vierges et les Saints. N'est-il pas écrit dans la Loi:
 supercheries papistes imaginées depuis des siècles
 furentdévoilées en une heure. Le crâne de saint Pierre
 n'était qu'une pierre ponce; la voix de saint Pantaléon, un courant d'air dans un tuyau de grès; on
-découvrit dans les sacristies les écrevisses quele
+découvrit dans les sacristies les écrevisses que le
 
 bedeau lâchait, la nuit, par l'église, des chandelettes
 
-[p. 22] allumées sur leur dos, pour faire accroiïre aux gens
-simples que les âmes du purgatoire venaient ré- À
-clamer des messes. Ami enlève au tabernacle les "GR
-hosties consacrées, et les jetant à son chien Barbet: por
-19 « Si ce sont vrais dieux, elles ne se laisseront pas
-HA. manger par mon chien! » Les dalles des tombes
+[p. 22] allumées sur leur dos, pour faire accroire aux gens
+simples que les âmes du purgatoire venaient réclamer des messes. Ami enlève au tabernacle les
+hosties consacrées, et les jetant à son chien Barbet:
+« Si ce sont vrais dieux, elles ne se laisseront pas
+manger par mon chien! » Les dalles des tombes
 furent descellées: on les donna aux lavandières,
-Ne et les trois pierres d'autel furentréservées, pour son
+et les trois pierres d'autel furentréservées, pour son
 gibet, à Monsieur le bourreau. 247108
 On remit les églises aux prêcheurs. Les offices de
-Es Rome ne se déroulèrent plus dans leur pompe
+Rome ne se déroulèrent plus dans leur pompe
 
-PUS dorée. Des murs nus, une grande ombre, une
-à foule en deuil, quelques flambeaux, un homme dans
-54 une chaire. Ce fut l'Eglise réformée. PLATS
+dorée. Des murs nus, une grande ombre, une
+foule en deuil, quelques flambeaux, un homme dans
+une chaire. Ce fut l'Eglise réformée. PLATS
 Les prêtres et les moines furent chassés de
 la ville; les nonnes les suivirent, accompagnées
-‘at jusqu'aux portes par les Syndics et les Sei-.
+jusqu'aux portes par les Syndics et les Seigneurs qui les menèrent à leur bras, comme des
 
-gneurs qui les menèrent à leur bras, comme des
-
-[p. 23] EULE, de toutes les religieuses de Genève,
+[p. 23] SEULE, de toutes les religieuses de Genève,
 Marion de Penneroz, fille d'un petit seigneur:
 savoisien, voulut demeurer dans la ville. On la crut
-conquise au culte nouveau; mais les pieuses personnes qui s'intéressaient à son âme furent bientôt a
-désabusées. Ayant été trois mois la maîtresse du +00
-Prince-Evèque, elle était initiée à toutes les délicatesses de la volupté. Pourtant elle n'avait encore
-jamais aimé. Quand la destinée fit passer Ami sur APE
-1 son chemin, elle frémissait comme une fleur qui,
+conquise au culte nouveau; mais les pieuses personnes qui s'intéressaient à son âme furent bientôt
+désabusées. Ayant été trois mois la maîtresse du Prince-Evêque, elle était initiée à toutes les délicatesses de la volupté. Pourtant elle n'avait encore
+jamais aimé. Quand la destinée fit passer Ami sur
+son chemin, elle frémissait comme une fleur qui,
 guette le pollen dans le vent. Il la rencontra dans
-une compagnie de jeunes hommes et de femmes. À
-Aussitôt éclatèrent les bourgeons de la forêt endor-
-4 mie de son cœur.
+une compagnie de jeunes hommes et de femmes.
+Aussitôt éclatèrent les bourgeons de la forêt endormie de son cœur.
 Les trompettes et le tambour purent sonner et
 battre, la nuit, appelant les citoyens aux remparts,
 quand Ami tint Marion dans ses bras, il oublia
 
-Jérôme et Jean Tharaud LR.
-! [p. 24] les querelles des églises, les dangers de la patrie, la
+[p. 24] les querelles des églises, les dangers de la patrie, la
 défense de la liberté.
 Or, un soir que, penché sur elle, il cherchait dans
 les yeux de sa maîtresse le mystère que les femmes
@@ -499,7 +484,7 @@ flamands, turcs, arabes, qui s'y rencontraient pour
 le commerce et l'amour. Sous la main décharnée du
 Picard, elle devint un séminaire de martyrs, le
 
-[p. 25] cœur des églises réformées. Dans ces sublimités, -
+[p. 25] cœur des églises réformées. Dans ces sublimités,
 elle oublia la joie de vivre et la grâce. Le visage
 qu'elle penche sur les eaux vives de son lac perdit le
 sourire. Par ordre de la Seigneurie, interdites les
@@ -519,64 +504,58 @@ vivrait en concubinage. Les rues, où ne passaient
 des psaumes, des tambourins et des trompettes.
 
 , RUES Jérôme et Jean Tharaud le
-[p. 26] Genève attendait, à toute heure, l'assaut des puise
-20 sances papistes. Mais Dieu faisait le guet.:
-Jean-Baptiste aimait cet homme toujours mou
-Ne. rant, cette ombre de corps, ce jardinier mystique:
-qui greffait sur les âmes les roses du sacrifice. Il à
-respirait dans sa doctrine des soufiles venus du
-Nord, les fleurs desséchées de la discipline inté
-: ê rieure et Calvin lui dispensait en retour cette ten- "es
-0 dresse ardente et glacée qu'il réservait à ses dis-
-ASS ciples, — graine mystique qu'il semait à tous les
-3 vents du monde pour la propagation de sa foi, et
+[p. 26] Genève attendait, à toute heure, l'assaut des puissances papistes. Mais Dieu faisait le guet.:
+Jean-Baptiste aimait cet homme toujours mourant, cette ombre de corps, ce jardinier mystique:
+qui greffait sur les âmes les roses du sacrifice. Il
+respirait dans sa doctrine des souffles venus du
+Nord, les fleurs desséchées de la discipline intérieure et Calvin lui dispensait en retour cette tendresse ardente et glacée qu'il réservait à ses disciples, — graine mystique qu'il semait à tous les
+vents du monde pour la propagation de sa foi, et
 d'où levaient des moissons.
-de Mais son frére exécrait dans le dur régent de sa
-patrie l'homme qui aurait tenaillé les seins mêmede
+Mais son frére exécrait dans le dur régent de sa
+patrie l'homme qui aurait tenaillé les seins même de
 Vénus. La nuit, avec de gais compagnons impatients
-pa: de la tyrannie, il courait les rues, rossant quelqu'un
-4 de ces Français dont la religion fanatique corrompait
-4 la gaie tradition de Genève; il lui tirait la cape des à
-É épaules ou bien, dans la ruelle déserte qu'éclairait
-à la pâle lueur de la lampe de Calvin, il chantait::
+de la tyrannie, il courait les rues, rossant quelqu'un
+de ces Français dont la religion fanatique corrompait
+la gaie tradition de Genève; il lui tirait la cape des
+épaules ou bien, dans la ruelle déserte qu'éclairait
+la pâle lueur de la lampe de Calvin, il chantait::
 Vers toi, Marion, mon cœur monte!
 en dérision du psaume de Marot:
 à : PAPE
-“4 Vers toi, mon Dieu, mon cœur monte!. “4
+“4 Vers toi, mon Dieu, mon cœur monte!.
 
 [p. 27] Sa mère redoutait pour lui les châtiments que
-à la Seigneurie réservait aux libertins.
-à Le conseiller Pierre Ameau avait dû faire amende à
-À honorable devant la maison de ville, à genoux, tête
-4 nue, une torche au poing, et confesser à claire
+la Seigneurie réservait aux libertins.
+Le conseiller Pierre Ameau avait dû faire amende
+honorable devant la maison de ville, à genoux, tête
+nue, une torche au poing, et confesser à claire
 À et haute voix que, contre Dieu, vérité et raison,
-à il avait soutenu que maître Jean Calvin, ministre
-: ‘Re de l'Église de Genève, annonçait une fausse doc-
-; trine en la dite ville, qu'il en criait merci à messeigneurs de la justice, de même qu'au dit sieur Calvin.
-à Un autre familier d'Ami, accusé d'avoir écrit un
+il avait soutenu que maître Jean Calvin, ministre
+de l'Église de Genève, annonçait une fausse doctrine en la dite ville, qu'il en criait merci à messeigneurs de la justice, de même qu'au dit sieur Calvin.
+Un autre familier d'Ami, accusé d'avoir écrit un
 livre plein d'exécrable malice où il traitait Moïse de
 sorcier, David, les Prophètes et les Apôtres de
-3 séducteurs, eut la tête lancée. de dessus les épaules
+séducteurs, eut la tête lancée. de dessus les épaules
 au lieu dit du Champel, et son corps fut cloué à la
-à porte Baudet, la tête entre les jambes.
+porte Baudet, la tête entre les jambes.
 Jean-Baptiste reprochait à son frère de damner;
-2 son âme avec une femme doublement maudite,
+son âme avec une femme doublement maudite,
 courtisane et papiste, mais l'autre répondait
 4 —Tu as trop écouté maître Calvin. Il y a des si
-À paroles qui consument. Tes oreilles sont fermées au à
+À paroles qui consument. Tes oreilles sont fermées au
 plus beau chant de la vie; tu ne peux pas entendre
 
 la musique de mon cœur.
 
-[p. 28] il arriva que le jour de Pâques, lorsque
-O dans Saint-Pierre Ami s'approcha pour la
+[p. 28] OR il arriva que le jour de Pâques, lorsque
+dans Saint-Pierre Ami s'approcha pour la
 communion, Calvin lui refusa la Cène comme à un
 impie et un luxurieux. Abandonné de Dieu, Ami
-; courut chez sa maîtresse. « à
+courut chez sa maîtresse.
 La nuit tombait sur eux, étoilée comme leur cœur.
 Saint-Pierre, accroupi dans le troupeau des maisons
-brunes, pareil à un berger enveloppé d'une mante À
-! usée par les pluies, les couvrait de son ombre, et
+brunes, pareil à un berger enveloppé d'une mante
+usée par les pluies, les couvrait de son ombre, et
 ils se serraient l'un contre l'autre, les lèvres jointes;
 et les membres mêlés.
 Le lendemain, cinquante filles demeurées dans
@@ -609,47 +588,47 @@ vers la frontière de France. Il cherchait en vain
 si bien. Le jour n'était plus retenu que par des
 anneaux de rubis et d'émeraude aux aiguilles des
 
-À glaciers; la nuït et la douleur engourdissaient son
+À glaciers; la nuit et la douleur engourdissaient son
 
 courage, et il lui semblait qu'une rose s'effeuillait
 
-À dans son cœur.
+dans son cœur.
 
 Jérôme et Jean Tharaud, ou
 PACS [p. 30] Soudain le chant d'un psaume monta vers lui.
 Ils chantaient, les bourreaux de Marion! Ivre de
 fureur, il dégringola l'escalier de la tour. Dans
-É. l'église, qui s'était emplie de fidèles pour le prêche à
-4 du soir, Calvin, malade, commençait à parler. Jean-
-Baptiste l'écoutait, assis à ses pieds. Ami fonça sur “4
+l'église, qui s'était emplie de fidèles pour le prêche
+du soir, Calvin, malade, commençait à parler. Jean-
+Baptiste l'écoutait, assis à ses pieds. Ami fonça sur
 le dominateur de Genève et, tirant l'épée
-5 — Scribe et pharisien hypocrite, sépulcre blan-
+5 — Scribe et pharisien hypocrite, sépulcre blanchi
 Il n'en dit pas plus long. Son frère, d'un coup
-d'épée dans la gorge, l'étendit sur les dalles. 2%
+d'épée dans la gorge, l'étendit sur les dalles.
 Dans la nuit, le meurtrier frappait à la porte de
-Dei) Calvin. Le maître et le disciple se regardèrent longY: temps en silence.
+Dei) Calvin. Le maître et le disciple se regardèrent longtemps en silence.
 — Où vas-tu? demanda Calvin.
-Jean-Baptiste cita les champs les plus féconds de "4
+Jean-Baptiste cita les champs les plus féconds de
 martyrs: la France, la Hollande, l'Écosse. Calvin
-À attira la tête de son disciple sur sa houppelande
+attira la tête de son disciple sur sa houppelande
 el. fourrée; Jean-Baptiste sentit sur ses joues la caresse
-à de cette barbe qui se tordait au menton de Calvin
+de cette barbe qui se tordait au menton de Calvin
 comme une flamme.
 La même nuit, il sortait de Genève par cette
 porte Baudet où étaient passées les ribaudes.
 
 [p. 31] on partait seul, sans manteau, sans argent, sans
-tu bâton, avec, pour tout réconfort, l'Evangile et les ne
+bâton, avec, pour tout réconfort, l'Evangile et les ne
 3 serait vain de rapporter ici la douleur de
-A Barbe Moroni quand on lui ramena un corps AU
-inanimé et qu'on lui apprit le nom du meurtrier. FER
+Barbe Moroni quand on lui ramena un corps
+inanimé et qu'on lui apprit le nom du meurtrier.
 Du mort ou du vivant, lequel avait-elle porté?
 Mais lorsque le Padouan voulut lui révéler son
 secret, elle refusa de l'entendre, disant
 0 — Je veux bien pleurer, mais je ne veux pas ES
 Barr.
 
-[p. 32] EAN-BAPrisTE fut l'apôtre des Cévennes désolées. La prière qui monta vers Dieu des landes
+[p. 32] Jean-Baptiste fut l'apôtre des Cévennes désolées. La prière qui monta vers Dieu des landes
 cévenoles et des bois de châtaigniers, les psaumes;
 de Marot furent appris sur ses lèvres. Il était le
 sel, l'esprit vivifiant de cette terre, le feu qui court,
@@ -661,13 +640,13 @@ les pâtres le cachaient dans leurs huttes, les charbonniers dans leurs ventes, 
 étables.
 Un soir, les archers du Roi entourèrent la ferme
 qui lui donnait asile; il put s'enfuir dans un champ
-d'avoine, et, un moment, il se crut sauvé; mais un À
+d'avoine, et, un moment, il se crut sauvé; mais un
 oiseau, voyant une proie dans cet homme immobile,
-. le dénonça aux archers en traçant dans l'air, au-;
+le dénonça aux archers en traçant dans l'air, au-;
 
 [p. 33] dessus de sa tête, des cercles d'un vol étouffé. Ils
 
-; entrèrent dans le champ: on le prit au gîte, comme
+entrèrent dans le champ: on le prit au gîte, comme
 un lièvre, le hardi Annonciateur de la parole de
 Dieu !
 
@@ -691,13 +670,13 @@ assemblée. Alors une voix s'élança:
 
 A toi, mon Dieu, mon cœur monte!
 
-[p. 34] Et l'église, soulevée, bondit au ciel surce bant
+[p. 34] Et l'église, soulevée, bondit au ciel sur ce chant sublime.
 
 Quand Guido et Barbe Moroni furent rentrés
 dans leur maison vide, le Padouan dit à sa SLT
 
 C'est trop de deux enfants à pleurer; au
-vais-je vous dire lequel était le vôtre. 1 La
+moins vais-je vous dire lequel était le vôtre. 1 La
 
 Barbe Moroni lui prit les mains:
 — Gardez votre secret, dit-elle, ils ne sont plus
@@ -758,16 +737,18 @@ CAMILLE MonIER. — Exposé populaire du Positivisme.
 
 DescaRTEs. — Discours de la Méthode.
 
-D'HozBAcx. — Catéchisme de la Nature.
+d'Holbach. — Catéchisme de la Nature.
 
-AuGustTe ComTte. — Discours sur l'Esprit Positif.
+Auguste Comte. — Discours sur l'Esprit Positif.
 
-D:° Pauz Duguisson. — La Morale théorique.
+D' Paul Dubuisson. — La Morale théorique.
 
 — Herbert Spencer.
 
+Chaque volume, net 0 franc 60
+
 Il est tiré, de chaque ouvrage, quelques exemplaires
-à réimposés et numérotés, sur papier de Hollande.
+réimposés et numérotés, sur papier de Hollande.
 
 rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur À
@@ -834,20 +815,20 @@ appartiennent aux cahiers, du seul fait de cette publication, en toute propriét
 ; et sans autre signification ni contrat; les manuscrits
 ; non insérés ne sont pas rendus.
 
-[p. 45] Si j'avais quelque souci de ma réputation littéraire, je à
+[p. 45] Si j'avais quelque souci de ma réputation littéraire, je
 me garderais de mettre de ma prose après un conte des
 Tharaud. Mais je n'ai aucun souci de ma réputation
 littéraire.
-Il faut d'ailleurs que je me dévoue. Les contes et velles ont toujours, par leur nature même, une certaine
+Il faut d'ailleurs que je me dévoue. Les contes et nouvelles ont toujours, par leur nature même, une certaine
 incompatibilité de voisinage. Mais les contes et les nouvelles de Tharaud ont une sorte de force brève et de
-, - brièveté forte telle qu'elle ne supporte absolument plus
-: aucun voisinage. Ou plutôt c'est le voisinage qui ne la
-4 supporte pas. Parce qu'elle est mortelle pour ce voisinage. Toute prose paraît faible et plate ou plutôt
+brièveté forte telle qu'elle ne supporte absolument plus
+aucun voisinage. Ou plutôt c'est le voisinage qui ne la
+supporte pas. Parce qu'elle est mortelle pour ce voisinage. Toute prose paraît faible et plate ou plutôt
 devient réellement faible et plate après la prose de ces
 contes.
-à Ces contes et nouvelles sont même si marqués, ils ont
+Ces contes et nouvelles sont même si marqués, ils ont
 chacun une force brève, une brièveté forte si personnelle et si originale qu'ils ne peuvent pas même voisiner
-, entre eux. L'une fait tort à l'autre, et je préviens les
+entre eux. L'une fait tort à l'autre, et je préviens les
 éditeurs futurs qu'il serait extrêmement difficile de faire
 avec les Tharaud un volume de trois contes. Ces
 contes-ci ont chacun une personnalité, une originalité si
@@ -891,8 +872,7 @@ sous leur étiquette même des cahiers, l'annonce de
 l'Union pour la vérité, association déclarée, siège social:
 
 6, impasse Ronsin, 152, rue de Vaugirard, Paris, quinzième arrondissement. Plusieurs m'ont écrit pour me
-demander quelques renseignements, et, très amicale-
-! ment, ce que cela signifiait.
+demander quelques renseignements, et, très amicalement, ce que cela signifiait.
 
 Pour les renseignements proprement dits, je renvoie
 au Secrétaire de l'Union, comme le porte ce petit
@@ -922,14 +902,13 @@ bleu d'annonce que cette nouvelle Union éditera des
 publications non périodiques et une correspondance
 
 [p. 48] régulière imprimée. J'en suis très heureux et ne m'en
-effraye aucunement. On n'a jamais eu ici, on n'a jamais be:
+effraye aucunement. On n'a jamais eu ici, on n'a jamais
 eu dans ces cahiers Fidée mesquine de quelque concurrence.
 D'une manière générale on se réjouira que nos relations confraternelles avec tous nos confrères soient
 aussi excellentes. On y verra une preuve que nous
 n'avons jamais été, comme un certain nombre de nos
 anciens camarades, normaliens politiques et politiciens
-parlementaires, voulaient le faire croire, un être inso- à
-ciable et une institution condamnée.
+parlementaires, voulaient le faire croire, un être insociable et une institution condamnée.
 Nous recommencerons cet échange d'abonnements
 aussi souvent qu'il se présentera des occasions honnêtes; nous demandons à nos abonnés de donner
 audience, de vouloir bien faire le meilleur accueil à
@@ -938,11 +917,11 @@ Romain Rolland. — Jean-Christophe. — Notre vieil:
 
 : abonné M. Gabriel Monod veut bien me demander
 
-pourquoi les deux premiers Jean-Christophe, l'aube et À
+pourquoi les deux premiers Jean-Christophe, l'aube et
 le matin, qui valaient deux francs l'un dans l'édition
 des cahiers, qui en est la première édition, valent )
 aujourd'hui et sont marqués trois francs cinquante.
-Dans cette même édition. Mon cher maître, ils vaudront à
+Dans cette même édition. Mon cher maître, ils vaudront
 beaucoup plus quand ils seront définitivement en voie
 d'épuisement. Et ils vaudront un prix infini, révérence
 garder et mathématiquement parlant, quand ils seront
@@ -955,13 +934,12 @@ M. Gabriel Monod, dont je m'honore d'être un ancien
 [p. 49] de ces anciens abonnés qui se sont un peu demandé
 quelquefois si j'avais bien les qualités requises d'un
 : administrateur; l'événement les a rassurés; ma réponse
-aujourd'hui achèvera de le rassurer. Je serais un mauvais gérant, je conduirais mal cette gérance et la gestion de ces cahiers dont j'ai la charge et la responsabilitési je négligeais pour eux cette plus-value commerciale
+aujourd'hui achèvera de le rassurer. Je serais un mauvais gérant, je conduirais mal cette gérance et la gestion de ces cahiers dont j'ai la charge et la responsabilité si je négligeais pour eux cette plus-value commerciale
 régulière que donne en matière d'édition l'épuisement
 même ou la simple menace de l'épuisement. Tout ce que
 l'on peut nous demander et tout ce que nous rendons en
 effet, c'est de ne pas spéculer sur l'épuisement de nos
-collections. Et en effet nous ne nous livrons à aucune spé-;
-culation aucune. Quand une série vient en voie d'épuisement nous la portons au prix global de cent francs. Quel
+collections. Et en effet nous ne nous livrons à aucune spéculation aucune. Quand une série vient en voie d'épuisement nous la portons au prix global de cent francs. Quel
 que soit ensuite le degré de l'épuisement, et quand même
 il menacerait de devenir total, et quand même il devient
 total, et quand même il a été total et qu'ensuite par
@@ -980,9 +958,9 @@ venaient en épuisement, quel que fût le degré de cet
 épuisement.
 
 [p. 50] Sous cette réserve, sous cette seule réserve que nous
-ne jouons pas à la Bourse, que nous ne spéculons pas, -
+ne jouons pas à la Bourse, que nous ne spéculons pas,
 — et encore je ne sais pas jusqu'où nous n'en aurions
-; pas le droit, — et peut-être le devoir, — mais il est bien
+pas le droit, — et peut-être le devoir, — mais il est bien
 
 difficile de se débarrasser de tous les scrupules, et de
 tous les préjugés, — et d'être conséquent avec soi-même,
@@ -990,7 +968,7 @@ avec ses principes, avec ses méthodes, — sous cette
 
 seule réserve que nous ne faisons jamais de spéculations
 
-sur les prix d'épuisement des cahierset des séries quiviendraient à épuisement, sous cette seule réserve je maintiens qu'il est évident que je serais un mauvais mandataire, un mauvais administrateur, un mauvais gérant,;
+sur les prix d'épuisement des cahiers et des séries qui viendraient à épuisement, sous cette seule réserve je maintiens qu'il est évident que je serais un mauvais mandataire, un mauvais administrateur, un mauvais gérant,;
 
 que je trahirais administrativement ces cahiers et que
 
@@ -1000,7 +978,7 @@ négligeais de considérer, d'évaluer, de faire entrer en
 
 ligne de compte cette plus-value commerciale, naturelle,.;
 
-régulière, normale qu'apporte aux éditions sérieuses le -
+régulière, normale qu'apporte aux éditions sérieuses le
 
 vieillissement, la rareté, la menace de l'épuisement,
 
@@ -1016,9 +994,7 @@ tenir au moins au niveau des prix courants par l'extrémité où elle donne, où
 
 au-dessous des prix courants par l'extrémité où elle
 
-reçoit, où elle vend. Cette question s'était posée particu-;
-
-lièrement pour nos éditions sur whatman et notamment
+reçoit, où elle vend. Cette question s'était posée particulièrement pour nos éditions sur whatman et notamment
 
 pour nos abonnements sur whatman. Elle se pose;
 
@@ -1051,7 +1027,7 @@ que tant de manifestations, que tant d'agitations tumultueuses nous détournent 
 d'importantes et même de capitales études. Pour moi je
 suis assuré que rien ne serait aussi utile, que rien n'est
 aussi important, aussi capital en économie que l'étude
-1 économique poussée aussi profondément que nous le
+économique poussée aussi profondément que nous le
 
 pourrions d'une situation familière, prochaine, d'un
 
@@ -1059,12 +1035,11 @@ pourrions d'une situation familière, prochaine, d'un
 connue, familiale et familière, analysé sincèrement,
 entièrement, sans aucun masque et sans aucune cache,,
 ni aucun détournement et sans aucun mensonge et sans
-aucune fiction. .
-Le jour où l'on voudra obtenir quelque éclaircisse
-; ment de réalité dans les inextricables matières politiques, économiques et sociales, ce n'est point en manipulant fiévreusement et sans fin des statistiques frelatées,
+aucune fiction.
+Le jour où l'on voudra obtenir quelque éclaircissement de réalité dans les inextricables matières politiques, économiques et sociales, ce n'est point en manipulant fiévreusement et sans fin des statistiques frelatées,
 fausses, officielles, inépuisables, que l'on aboutira
 jamais à quelque aboutissement, mais c'est en prenant
-à quelques faits très simples, comme d'acheter deux sous
+quelques faits très simples, comme d'acheter deux sous
 de pommes de terre frites, et en essayant de les pénétrer d'intuitions de plus en plus profondes.
 
 Je suis assuré qu'en prenant comme exemple, comme
@@ -1086,7 +1061,7 @@ Je suis assuré, Lagardelle, par exemple, que s'il nous;
 donnait une étude complète et aussi approfondie qu'il
 
 [p. 53] pourrait de toute l'histoire propre du Mouvement
-Socialiste depuis sa fondation et depuis même avant sa À
+Socialiste depuis sa fondation et depuis même avant sa
 fondation, de ses tribulations financières, de ses amitiés
 et de ses inimitiés économiques, de ses guérres économiques, de son administration, de son mécanisme, de
 sa gérance, de sa gestion, de sa fabrication, de ses
@@ -1102,25 +1077,25 @@ les articles de théories économiques, ne vaudront
 jamais une bonne histoire économique de la revue ellemême.
 Seulement, c'est justement cela qu'on ne nous donnera
 pas. On nous donnera tout, excepté cela.
-Pareiïllement Jaurès, plus que tout autre je suis assuré
+Pareillement Jaurès, plus que tout autre je suis assuré
 que si Jaurès nous donnait une étude complète et aussi
 approfondie qu'il pourrait, entièrement et parfaitement
 sincère, — mais n'est-il pas devenu incapable de toute;
 sincérité, — de cette aventure que l'on peut nommer
 sans exagération le désastre de l'Humanité, désastre
 matériel autant que moral, s'il nous disait tout, il nous
-1 donnerait, lui aussi, un monument unique, infiniment
+donnerait, lui aussi, un monument unique, infiniment
 supérieur à toutes les éloquences du monde, parce que
 d'abord il serait un monument de réalité, Et cette occuja
 
-[p. 54] pation qu'il se ferait aurait au moins ce premier résultat -
+[p. 54] pation qu'il se ferait aurait au moins ce premier résultat
 et cet avantage que nous n'assisterions plus à ce spectacle, à ce contraste grotesque, d'un homme qui prétend
 gouverner les deux mondes, au moins par le moyen de;
 ses conseils et par le ministère de ses exhortations et
 par la permanente menace de ses objurgations, et qui
 dans son propre pays, où il règne, dans sa propre
 capitale, où il fut maître souverain, lui-même ayant
-disposé de capitaux relativement formidables, — étant A
+disposé de capitaux relativement formidables, — étant
 donné ceux dont il avait besoin, — ne peut pas faire.
 vivre un petit quotidien ordinaire.!;
 : Pour moi, si tant d'agitations tumultueuses voulaient
@@ -1129,25 +1104,22 @@ devoir de me précipiter immédiatement, parce que la
 vie est brève. Et sans être plus malin qu'un autre je me
 fais fort, par la seule valeur, par la seule vertu de ces
 principes et des méthodes je m'assure que je mettrais
-jour quelques résultats qui ne seraient pas négligeables.
+à jour quelques résultats qui ne seraient pas négligeables.
 
 Je n'irais point manipuler des statistiques étrangères,
-frelatées, inconnues, inintelligibles. Mais c'est en pre- à
-nant tout bonnement l'exemple de ces cahiers que je me
+frelatées, inconnues, inintelligibles. Mais c'est en prenant tout bonnement l'exemple de ces cahiers que je me
 charge de mettre au jour de ces résultats. Parler de ce
 que l'on a fait et que l'on connaît, de sa propre expérience, de cette expérience personnelle en un sens
 incommunicable,
 geable, au lieu d'aller quémander pitoyable des exemples
 étrangers, inconnus, ce n'est pas seulement la grande
-règle de modestie, c'est encore, et bien plus essentielle-;
-
-ment, la grande règle de méthode, de toute méthode. Je
+règle de modestie, c'est encore, et bien plus essentiellement, la grande règle de méthode, de toute méthode. Je
 
 [p. 55] prendrais uniquement les cahiers, l'exemple de ces
 cahiers, je conterais leur histoire politique, économique
 et sociale, je procéderais, autant que je le pourrais, par
 approfondissements successifs, approfondissements
-d'analyse, approfondissements d'intuition; rien qu'en :
+d'analyse, approfondissements d'intuition; rien qu'en
 prenant le prix de cet abonnement ordinaire, vingt
 francs, et en essayant de le décomposer de proche en
 proche, de montrer ce que signifie cette somme, ce
@@ -1174,27 +1146,25 @@ Telles seraient les études préliminaires où nous commencerions de précipiter
 
 nous laissaient quelque paix, si tant de lâchetés nous
 laissaient quelque répit, si tant d'agitations tumultueuses
-; nous laissaient quelque loisir et quelques moyens et
+nous laissaient quelque loisir et quelques moyens et
 ) quelque espace de véritable travail. Tant qu'on n'aura
 
 Charles Péguy Hi) je
 [p. 56] pas fait de ces essais d'approfondissements successifs,
 de plus en plus profonds, de plus en plus poussés, par
 
-. les voies de l'analyse, et, autant qu'on le pourrait, par
-.. les voies de la simple intuition, de cas très simples, très
+les voies de l'analyse, et, autant qu'on le pourrait, par
+les voies de la simple intuition, de cas très simples, très
 premiers, très au commencement, au point d'origine, de
-mécanismes très simples, de fonctionnements très sim-:
-ples, très connus, connus personnellement, par une
-expérience personnelle, on s'imaginerait en vair que l'on
+mécanismes très simples, de fonctionnements très simples, très connus, connus personnellement, par une
+expérience personnelle, on s'imaginerait en vain que l'on
 
 peut commencer même à se reconnaître et à tâcher de
 
 se diriger dans tant d'inextricables et jusqu'ici nullement reconnus encore problèmes politiques, économiques;
 
-et sociaux. Ces pénétrations de cas simples sont préli- à
-minaires; elles sont au commencement de tout; elles À
-sont avant le commencement de tout; elles sont inévitables; elles sont indispensables; elles sont au seuil, et au à
+et sociaux. Ces pénétrations de cas simples sont préliminaires; elles sont au commencement de tout; elles
+sont avant le commencement de tout; elles sont inévitables; elles sont indispensables; elles sont au seuil, et au
 commencement du seuil, et sur la première marche du (
 seuil, et avant le seuil, comme ce tapis de pourpre sur
 
@@ -1203,21 +1173,19 @@ Tout ce que je puis et tout ce que je veux dire, avant
 
 de retomber, — et pour quel temps de travail, — dans;
 
-ces lourdes agitations tumultueuses de tant de démago-.
-gies présentes, ce qui résulte pour moi d'une expérience
-personnelle déjà longue, c'est que la première décou- à
-verte que l'on ferait serait sans aucun doute qu'en
-- matière économique il n'y a aucun miracle.
+ces lourdes agitations tumultueuses de tant de démagogies présentes, ce qui résulte pour moi d'une expérience
+personnelle déjà longue, c'est que la première découverte que l'on ferait serait sans aucun doute qu'en
+matière économique il n'y a aucun miracle.
 Aucun miracle économique: ce résultat paraît dérisoire et tout le monde vous dira qu'on le sait bien;
-d'avance et qu'il n'était pas nécessaire de parler si à
+d'avance et qu'il n'était pas nécessaire de parler si
 longtemps et de faire tant de circonlocutions et qu'il ne
 
 serait pas nécessaire de procéder même à une seule analyse ni à une seule intuition pour en arriver seulement
 
 là. Il n'en était pas besoin, dites-vous. S'il n'en était
 
-ï [p. 57] pas besoin, si tout le monde sait bien d'avance qu'il n'y
-- a aucun miracle économique, et peut-être aucun miracle
+[p. 57] pas besoin, si tout le monde sait bien d'avance qu'il n'y
+a aucun miracle économique, et peut-être aucun miracle
 
 social, comment se fait-il donc, citoyens; citoyens et
 
@@ -1252,10 +1220,10 @@ déjà longue, il résulte jusqu'à l'évidence qu'il n'y a aucun
 
 . miracle économique. Cela, un miracle économique, cela
 
-4 ne s'est jamais vu.
+ne s'est jamais vu.
 
 Un député peut demander à la fois qu'on accroisse les
-À charges du budget de l'État et qu'on diminue les impôts;
+charges du budget de l'État et qu'on diminue les impôts;
 
 [p. 58] un conseiller municipal peut demander à la fois qu'on
 accroisse les charges du budget de la ville et qu'on
@@ -1297,12 +1265,12 @@ de la matière fonctionne hermétiquement, où il n'y ait
 absolument aucun merveilleux; du moins, où l'on en
 soit absolument assuré; ce que l'on met quelque part,
 en économique, il faut l'avoir pris ailleurs; l'argent que
-l'ont met quelque part, faut l'avoir pris, ou il faut:
+l'ont met quelque part, il faut l'avoir pris, ou il faut:
 en avoir pris au moins autant ailleurs; — je dis au
 moins autant, — parce que le transport d'argent, sous
 quelque forme qu'il se manifeste, entraîne une perte
 nécessaire, comporte une déperdition, inévitable, qui
-- correspond assez en économique à ce qu'est le frottement dans la science et dans les arts et dans les métiers
+correspond assez en économique à ce qu'est le frottement dans la science et dans les arts et dans les métiers
 de la mécanique.
 Il est assez fréquent, — ou plutôt il était assez fréquent, — car une certaine éducation commence à se
 faire, même dans le public, venue justement de notre
@@ -1313,7 +1281,7 @@ pour eux, quelqu'une de ces odieuses faveurs gouvernementales particulières qui
 dépouillent, qui vendent une institution. L'un voulait
 bien ne pas payer son abonnement. Ne pas payer comme
 tout le monde, rêve de tous nos Français. C'est ce qu'on
-4 nomme le service, ou l'échange, mort de toutes les
+nomme le service, ou l'échange, mort de toutes les
 
 [p. 60] revues. L'autre voulait bien payer, mais payer moins
 cher que les autres, ou payer plus tard, beaucoup plus
@@ -1336,20 +1304,19 @@ Le rêve de tous ces socialistes forcenés, qui nous;
 saturent de raisonnements et d'enseignements impérieux
 sur le fonctionnement de l'économique, était, particulièrement pour nous, mais généralement pour tout, de ne
 pas payer leur abonnement, c'est-à-dire de recevoir un;
-objet fabriqué, de toucher de la valeur, ayant elle-;
-même incorporé un certain nombre de valeurs, et de ne 1148
+objet fabriqué, de toucher de la valeur, ayant elle-même incorporé un certain nombre de valeurs, et de ne 1148
 pas acquitter le montant de cette valeur. La voilà bien,
 la théorie définitive de la valeur. Il est inutile de la
-chercher plus longtemps. Leur théorie de la valeur, c'est à
+chercher plus longtemps. Leur théorie de la valeur, c'est
 de ne pas payer. Et c'est là-dessus qu'en définitive et
 qu'en pratique ils se trouveront tous toujours d'accord.
 
-[p. 61] L'indication limite fut naturellement donnée par un jeune Ni
-savant limite, par mon vieux et bon camarade Bourgin, à
+[p. 61] L'indication limite fut naturellement donnée par un jeune
+savant limite, par mon vieux et bon camarade Bourgin,
 Hubert Bourgin, le même qui depuis a si proprement
 assassiné Proudhon. Mon pauvre Péguy, me dit-il,
 j'ai encore le son de sa voix dans les oreilles; il était
-doux, bon, bénin, bénin, bienveiïllant, bienveïllant, charitable, si ce mot chrétien n'offensera pas sa laïcité
+doux, bon, bénin, bénin, bienveillant, bienveillant, charitable, si ce mot chrétien n'offensera pas sa laïcité
 parfaite, sa laïcité limite elle-même, mielleux comme un
 miel, sucré comme une confiture et pâteux comme une
 pâtisserie, mais, révérence garder, comme une pâtisserie chimiquement laïque, laïquement scientifique; oh!
@@ -1369,11 +1336,11 @@ seulement scientifiquement, ce qui ne serait rien, mais
 savamment, deuxièmement il entra, par un effet de ce
 même dévouement, dans cette association amie de
 boycottage fraternel qui commit deux crimes, dont le
-. premier fut de nous vouloir étrangler, et le deuxième
+premier fut de nous vouloir étrangler, et le deuxième
 de ne point y réussir.
 Ici j'ai un remords, ou un scrupule, mettons un repen-
 
-: [p. 62] tir, enfin ce qu'il ne faut jamais avoir; jene me rappelle
+: [p. 62] tir, enfin ce qu'il ne faut jamais avoir; je ne me rappelle
 pas si exactement il a dit l'homme le moins fait, ou Le
 
 plus incapable, ou le moins capable; cette indistinction
@@ -1397,8 +1364,7 @@ responsabilités économiques: le rêve de tous ces:
 socialistes professionnels qui nous enseignent à tour de
 bras le matérialisme économique de l'histoire..
 
-De ce mal, de cet abus, de cette commune et univer- à
-selle prévarication sont mortes tant de coopératives de
+De ce mal, de cet abus, de cette commune et universelle prévarication sont mortes tant de coopératives de
 production et de consommation qui pouvaient et
 devaient vivre; qui ne demandaient qu'à vivre; et plus
 elles se prétendaient solennellement et bruyamment
@@ -1408,20 +1374,20 @@ De ce mal travaillent et souffrent tant de coopératives
 qui ne sont pas complètement moribondes. C'est une
 extension particulière, particulièrement dangereuse, de
 
-[p. 63] manie politique parlementaire; les administrateurs et
-É les gérants se comportent comme s'ils étaient des députés; les coopérateurs se comportent comme s'ils étaient
+[p. 63] la manie politique parlementaire; les administrateurs et
+les gérants se comportent comme s'ils étaient des députés; les coopérateurs se comportent comme s'ils étaient
 des électeurs. Malheureusement le résultat n'est pas le
 même. Et il ne peut pas être le même. Comme les
-députés leurs électeurs, ils sont liés non par les liens
+députés et leurs électeurs, ils sont liés non par les liens
 organiques d'une administration vivante, mais par les
 liaisons dangereuses de l'odieuse popularité. Les gérants
 et les administrateurs, comme les députés, veulent être
 populaires. Les coopérateurs, comme les électeurs,
-. veulent qu'on leur soit populaire. Les gérants et les
+veulent qu'on leur soit populaire. Les gérants et les
 administrateurs, comme les députés, veulent plaire. Les
 coopérateurs, comme les électeurs, veulent qu'on leur
 plaise. Mais le résultat n'est pas et ne peut pas être le
-: même. Le député, lui, tire sur toutes les autres circonscriptions, il a à tirer sur toutes les autres circonscriptions; il a de quoi tirer; ce qu'il essaye de mettre au
+même. Le député, lui, tire sur toutes les autres circonscriptions, il a à tirer sur toutes les autres circonscriptions; il a de quoi tirer; ce qu'il essaye de mettre au
 pillage, ce sont les autres circonscriptions, c'est le pays
 tout entier; il a de la marge, parce que le pays a montré,
 après tant de pillages de tous les régimes, qu'il avait la vie
@@ -1436,25 +1402,22 @@ un bon ministre, est un être essentiellement désagréable et impopulaire qui d
 
 [p. 64] durables d'une institution contre la ruée infatigable des;
 précaires intérêts particuliers.
-J'ai mis la dernière main à ma réputation d'adminis- À
-
-trateur au commencement de cette septième série quand
+J'ai mis la dernière main à ma réputation d'administrateur au commencement de cette septième série quand
 
 de ma blanche main je rayai définitivement: rayer,
 
 radier pour les scientifiques, — plus de cent quatrevingts de ces infatigables, onéreux; et comme il est
 quelquefois bon d'émonder un arbre vigoureux, et de:
 
-couper les gourmands, cette opération a été immédiatement récompensée, puisque Bourgeois nous rend à
-
-, compte que du premier octobre au 31 décembre du
+couper les gourmands, cette opération a été immédiatement récompensée, puisque Bourgeois nous rend
+compte que du premier octobre au 31 décembre du
 commencement de cette septième série il est entré aux:
 
 cahiers plus de soixante abonnés nouveaux, sérieux. Et
 
-douze ou quinze pendant les seulesvacances dunouvelan. à
+douze ou quinze pendant les seules vacances du nouvel an.
 
-ï Dans le cas particulier de l'épuisement, de librairie et.
+Dans le cas particulier de l'épuisement, de librairie et.
 d'édition, il est évident que je ne puis sans dépouiller
 littéralement les cahiers les déposséder de cette valeur
 économique et sociale croissante qui leur vient naturellement de leur graduel épuisement. J'ajoute que cet
@@ -1470,11 +1433,11 @@ Jean-Christophe qui nous restent, il nous devenait
 impossible de continuer à les vendre deux francs dans à
 le même temps que la librairie Ollendorff mettait en
 
-[p. 65] vente sa nouvelle édition, à trois francs cinquante; il
-c'était pour nous une question de bonne tenue envers A
+[p. 65] vente sa nouvelle édition, à trois francs cinquante;
+c'était pour nous une question de bonne tenue envers
 l'auteur même et envers ses nouveaux éditeurs.
 Je ne puis que le répéter, et il faudra que les lecteurs
-en prennent leur parti. Nos éditions des trois Jean- Lys
+en prennent leur parti. Nos éditions des trois Jean-
 Christophe (l'aube, le matin, l'adolescent) se vendent si
 rapidement que dans quelques jours elles seront en
 voie d'épuisement. Elles ne seront jamais réimprimées.
@@ -1482,22 +1445,21 @@ Aussitôt qu'elles seront officiellement en voie d'épuisement, constaté, les q
 resteront seront portés aux prix marqués de huit,
 douze, seize ou vingt francs l'un. Ceux de nos abonnés
 qui ont prêté leurs exemplaires ou qui les ont donnés,
-à — cela revient pratiquement au même, — feront bien
+— cela revient pratiquement au même, — feront bien
 de se recompléter avant l'instant fatal. A partir du
 moment où nos exemplaires seront annoncés, dénoncés,
-déclarés, proclamés en voie d'épuisement, nous ne FER
+déclarés, proclamés en voie d'épuisement, nous ne
 mettrons plus en vente que les exemplaires des éditions
 Ollendorff. Mais ces exemplaires des éditions Ollendorff continueront de figurer à nos catalogues et index,
 à la suite et pour ainsi dire en remplacement de nos
 propres éditions; et nous continuerons de demander
-nos abonnés de vouloir bien les commander à M. André
+à nos abonnés de vouloir bien les commander à M. André
 Bourgeois. D'une manière générale, adresser toute commande de librairie à M. André Bourgeois, administra-!
 teur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée,;
-: Paris, cinquième arrondissement. Toute commande de -
-librairie adressée à M. André Bourgeois reçoit satisfac-
-; tion par le retour du courrier.
+: Paris, cinquième arrondissement. Toute commande de
+librairie adressée à M. André Bourgeois reçoit satisfaction par le retour du courrier.
 Pareïllement il a été entendu entre M. Romain
-; Rolland et nous que les épisodes à venir du [p. 66] Jean-
+Rolland et nous que les épisodes à venir du [p. 66] Jean-
 
 Christophe, — je me sers de ce mot d'épisode comme
 
@@ -1510,7 +1472,7 @@ en cahiers, un certain temps avant de paraître en
 librairie; les personnes qui voudront avoir de cette
 
 première édition feront donc bien de s'abonner aux
-; Cahiers de la Quinzaine.
+Cahiers de la Quinzaine.
 
 Au moment où nous mettons sous presse, M. Bourgeois
 
@@ -1518,7 +1480,7 @@ nous rend justement compte qu'il a pu récemment, par
 
 le complément de quelques rentrées individuelles,
 
-É reconstituer une première série complète. Conformément à ce que j'écrivais ci-dessus, nous mettons en
+reconstituer une première série complète. Conformément à ce que j'écrivais ci-dessus, nous mettons en
 vente cette première série complète au prix de cent
 francs, qui est le prix fixe de l'épuisement pour les
 séries venues en voie d''épuisement.
@@ -1530,7 +1492,7 @@ huit mois d'intervalle, entre la sortie de cette dernière
 première série, et la reconstitution d'une nouvelle première série par le moyen de rentrées individuelles,
 nous avons donc été nous-mêmes incapables de mettre
 en vente, au bureau des cahiers, même une seule collection complète des cahiers; nous le pouvons aujourd'hui:
-1 aujourd'hui, et jusqu'à ce que cette première série nous
+aujourd'hui, et jusqu'à ce que cette première série nous
 soit de nouveau enlevée, nous sommes en situation de
 mettre en vente une collection des cahiers absolument
 complète, aux prix du catalogue, — sans nous interdire
@@ -1557,29 +1519,25 @@ s'y connaissait, d'avance, comme si elles étaient des
 sortes de petites formalités préjudicielles dont on se
 débarrasse le plus rapidement possible, généralement
 par prétérition, avant de commencer la conversation
-véritable. Je maïintiens au contraire que ce sont elles qui
+véritable. Je maintiens au contraire que ce sont elles qui
 sont la conversation véritable, la seule conversation
 sérieuse et véritable, et qui font le tissu ordinaire
 de nos vies, et que ce sont toutes ces démagogies qui
 sont des hors-d'œuvre, et que rien n'est aussi important dans la vie d'un homme et aussi préliminaire que
-,
-
-5 [p. 68] l'établissement de son budget familial, et que rien n'est
+[p. 68] l'établissement de son budget familial, et que rien n'est
 aussi important et aussi préliminaire dans la vie d'une
 institution que l'établissement de son économie, et que
 dans toute la vie d'un peuple et dans toute la vie
-de toute l'humanité rien n'est aussi capital que l'éta-
-; blissement d'une saine, honnête, ordinaire, humaine
+de toute l'humanité rien n'est aussi capital que l'établissement d'une saine, honnête, ordinaire, humaine
 Économie qui d'ailleurs serait simple.
 Avant de retomber, par naturelle faiblesse, à la discussion de nos actuelles démagogies, et puisque aussi
 bien je suis occupé à donner réponse à notre maître
 M. Gabriel Monod, je me rappelle à présent que je suis
 resté sous le coup d'une rectification assez dure que
-M. Gabriel Monod m''envoya au cours de la série précé-,
-dente et que je me suis hâté de publier aussitôt que je
+M. Gabriel Monod m''envoya au cours de la série précédente et que je me suis hâté de publier aussitôt que je
 l'eus reçue, dans le dixième cahier de cette même précédente sixième série. Naturellement ïil ne s'agissait
 point d'une rectification à ce que j'avais dit, mais, si je
-: puis dire, d'une rectification au fait que j'avais publié
+puis dire, d'une rectification au fait que j'avais publié
 une lettre de M. Gabriel Monod à M. Bouglé dans le
 dossier que nous avions établi de la délation aux Droits
 de l'Homme. Le texte même de la lettre n'était pas et
@@ -1592,15 +1550,13 @@ rigoureusement d'y introduire aucune.collaboration
 d'aucune sorte. La mienne moins que toute autre. C'est
 
 [p. 69] une règle, c'est un principe d'institution absolu dans ces
-cahiers, et qui depuis le commencement de notre exer- #4
-cice n'a souffert absolument aucune exception, que
+cahiers, et qui depuis le commencement de notre exercice n'a souffert absolument aucune exception, que
 l'auteur du cahier est souverainement maître dans son
 cahier. Si donc Bouglé m'avait apporté un cahier fait,
 on peut être assuré que je n'y eusse introduit aucune
-collaboration, aucune décision d'aucune sorte. Mais À
-Bouglé n'avait ni le temps ni les moyens de faire son À
-cahier, parce que l'on était, je crois, en pleines vacances À
-de janvier, et qu'il avait fort à faire de circuler entre À
+collaboration, aucune décision d'aucune sorte. Mais Bougie n'avait ni le temps ni les moyens de faire son
+cahier, parce que l'on était, je crois, en pleines vacances
+de janvier, et qu'il avait fort à faire de circuler entre
 Toulouse et Paris, et retour, et de circuler dans Paris
 même. J'eus le tort, beaucoup plus grave, de lui dire,
 comme gérant, que je ferais le cahier à sa place. En fait
@@ -1624,8 +1580,8 @@ Préalablement je pourrais opposer ici à M. Gabriel
 Monod, je pouvais lui répondre que pendant une affaire
 qu'il n'a sans doute pas oubliée nous ne nous sommes
 
-1 [p. 70] ( jamais fait faute, nous ne nous sommes jamais privés
-0 d'utiliser, de publier toutes les lettres de nos adversaires
+[p. 70] ( jamais fait faute, nous ne nous sommes jamais privés
+d'utiliser, de publier toutes les lettres de nos adversaires
 qui tombaient entre nos mains, sans nous occuper de
 savoir qu'elles fussent personnelles ou impersonnelles,.
 privées ou publiques. Et le traitement que nous avons
@@ -1643,13 +1599,13 @@ dreyfusistes notoires, anciens membres de notre ancien
 — comme les plus lents, — mais j'ai une intelligence
 naturellement lente, — ne m'étaient venus, —bien tard,
 — sur la correction de plusieurs de nos démarches, de?
-plusieurs des démarches que nous fimes pendant cette à
+plusieurs des démarches que nous fîmes pendant cette
 inoubliable affaire.
 Je dirai donc deux mots de la question en elle-même,
 et sans m'en référer à cet illustre précédent. Quelquesuns de nos plus anciens abonnés se rappellent peut-être
 encore un certain nombre de démonstrations que je
 m'efforçai de faire, dans les deux ou trois toutes
-premières séries des cahiers, sur cette question difficile ne.
+premières séries des cahiers, sur cette question difficile
 des personnalités. Le sophisme que nous pouvons nommer sophisme des personnalités est un sophisme si
 universellement répandu, et qui réussit, qui pullule si
 parfaitement aux démagogies que je ne pouvais manquer »
@@ -1657,7 +1613,7 @@ parfaitement aux démagogies que je ne pouvais manquer »
 [p. 71] de m'y heurter dès le commencement du déblaiement de
 toutes sortes, déblaiement intellectuel et moral, qui fut,
 entre autres, la raison d'être toute première de ces
-Je ne me rappelle pas jusqu'où je poussai alors ma
+cahiers. Je ne me rappelle pas jusqu'où je poussai alors ma
 démonstration; — nous avons eu depuis à faire face à
 tant de démagogies successives, incessamment nouvelles, incessamment renaissantes; — mais enfin c'est à
 ces précédentes études, à ces précédentes recherches, que
@@ -1668,9 +1624,9 @@ retrouve moi-même au demi-tour, s'il est vrai que nous
 constatons par ce nouvel exemple qu'en morale, comme
 en économique, et tout autant qu'en matière de fabrication industrielle, ces simples exemples, ces simples cas
 de l'action journalière posent les cas généraux et les problèmes les plus graves de la morale et de l'action, et
-que réciproquement on ne_peut rien entendre non plus
+que réciproquement on ne peut rien entendre non plus
 à ces problèmes les plus graves à moins d'avoir vécu et
-débrouillé pour sa consommation personnelle ces cas à
+débrouillé pour sa consommation personnelle ces cas
 journaliers apparemment simples, avant de les avoir
 analysés, avant d'avoir essayé de les pénétrer d'analyses, d'intuitions de plus en plus approfondies, les plus
 approfondies que l'on pourrait.
@@ -1682,8 +1638,7 @@ faux recouvrement, c'est qu'il y a en réalité, c'est qu'il
 y a de toute antiquité mentale une distinction parfaitement valable, parfaitement utile, parfaitement fondée
 
 [p. 72] entre le public'et le privé. Mais ce que je nie absolument, c'est que premièrement le personnel coïncide
-exactement avec le privé, deuxièmement que en oppo-
-- sition ou en résidu l'inpersonnel coïncide exactement
+exactement avec le privé, deuxièmement que en opposition ou en résidu l'impersonnel coïncide exactement
 avec le public, troisièmement, et en forme de conséquence et de conclusion, que la distinction du public
 d'avec le privé coïncide exactement avec une distinction
 de l'impersonnel d'avec le personnel.
@@ -1691,7 +1646,7 @@ Quand vous écrivez à votre ami pour lui demander
 des nouvelles de sa femme et de ses enfants, pour lui
 donner des nouvelles de votre propre famille, pour lui
 
-: prêter ou pour lui emprunter quelques louis qui feront
+prêter ou pour lui emprunter quelques louis qui feront
 l'un de vos deux termes, pour lui annoncer, professeur,
 que vous avez ou que vous n'avez pas beaucoup de
 répétitions de géographie philologique, enfin que vous
@@ -1723,7 +1678,7 @@ même vous la renieriez; elle sera votre enfant, votre
 œuvre, quand même vous la renonceriez; elle portera
 votre signature, quand même vous eussiez voulu, quand
 même vous eussiez cru la faire cent fois anonyme et
-nuile. À mesure que vous cessez d'exister, à mesure que
+nulle. A mesure que vous cessez d'exister, à mesure que
 vous diminuez d'être, à mesure que vous cessez de
 comprendre, de voir, de savoir même regarder, publique
 ou privée votre lettre devient de moins en moins personnelle, ou, si vous préférez parler le langage contraire,
@@ -1745,65 +1700,62 @@ serez sacré non pas seulement grand homme, non pas
 seulement, ce qui pour eux est infiniment plus, grand
 
 [p. 74] savant, mais le savant limite, le savant modèle, étant
-Fe. celui qui au suprême degré avez atteint à cet imperER sonnalisme objectiviste que l'on s'obstine, je ne sais
-23 pourquoi, sinon par je ne sais quelle indécente plaisan4 terie, que l'on s'obstine à confondre avec le non moins
-pur objectivisme impersonnaliste. Le
+celui qui au suprême degré avez atteint à cet imperER sonnalisme objectiviste que l'on s'obstine, je ne sais
+pourquoi, sinon par je ne sais quelle indécente plaisanterie, que l'on s'obstine à confondre avec le non moins
+pur objectivisme impersonnaliste.
 Voilà ce que c'est que la personnalité.
-Br; Mais si vous êtes membre ou fondateur d'un comité
-2" de la Ligue française pour la défense des Droits de
-Homme et du Citoyen et que vous écriviez à un délégué 8}
+Mais si vous êtes membre ou fondateur d'un comité
+de la Ligue française pour la défense des Droits de
+Homme et du Citoyen et que vous écriviez à un délégué
 important de la Ligue dans le Midi, à un secrétaire eu
 président de section, à Toulouse, et, ce qui est plus
 important, à un délégué moral important et responsable, qui répond pour vous, garantie et autorité,
 grande autorité morale, comme vous un des véritables:
 me, fondateurs de la Ligue à Paris et dans les départements,
-; sur la question de savoir quelle sera l'attitude et quelle 3 à
-1 est enfin la situation de la Ligue envers la délation gou- #4
-vernementale, ce que je nie absolument, c'est que votre
+sur la question de savoir quelle sera l'attitude et quelle
+est enfin la situation de la Ligue envers la délation gouvernementale, ce que je nie absolument, c'est que votre
 lettre, personnelle ou non, puisse être une lettre privée.
-: Quand même vous la mettriez sous un triple sceau,
+Quand même vous la mettriez sous un triple sceau,
 quand même vous la feriez porter à destination par un
-2 messager à vous, ce qui vous mettrait immédiatement
-À en état d'infraction aux lois qui régissent le service des
-é postes pour le transport des messages, ce que je nie
-a absolument, c'est que, venant de vous, allant à lui,
-o portant sur un tel sujet, traitant une telle matière, …
-Der votre lettre puisse être une lettre privée, que cette opé-
-À ration que vous faites en lui envoyant cette lettre soit
-Se une opération privée. Votre opération est publique,
+messager à vous, ce qui vous mettrait immédiatement
+en état d'infraction aux lois qui régissent le service des
+postes pour le transport des messages, ce que je nie
+absolument, c'est que, venant de vous, allant à lui,
+portant sur un tel sujet, traitant une telle matière, …
+Der votre lettre puisse être une lettre privée, que cette opération que vous faites en lui envoyant cette lettre soit
+une opération privée. Votre opération est publique,
 votre lettre est publique, essentiellement publique,
 publique entièrement, que vous le vouliez ou non,et
 
-3 [p. 75] quoi que vous fassiez. Toutes les précautions super2. ficielles, toutes les formalités, tous les déguisements
+[p. 75] quoi que vous fassiez. Toutes les précautions superficielles, toutes les formalités, tous les déguisements
 matériels n'empêcheront pas qu'elle soit publique. Ce
 qui revient à dire qu'en matière publique, matière
 comme était cette question capitale de la délation gouvernementale organisée, d'un homme public à un
 homme public, il ne peut pas y avoir de communication
-: qui ne soit une eommunication publique. Tout au plus
+qui ne soit une communication publique. Tout au plus
 pouvez-vous dire qu'elle n'était pas officielle, et vous
 introduisez par là un nouvel ordre de distinction.
 Nous sommes ainsi conduits, par vous-même et par
 la réalité, nous sommes ainsi conduits à reconnaître, à
-; cet égard, au moins trois ordres de distinctions, trois
+cet égard, au moins trois ordres de distinctions, trois
 distinctions fonctionnant dans trois ordres différents,
 sur trois plans différents non parallèles.
 Nous sommes conduits à reconnaître, à distinguer
 lune de l'autre trois distinctions que l'on confond pour
-ainsi dire toujours dans presque tous les débats, ce qui à
-; permet d'embrouiller les questions, ce qui permet aux
-à responsabilités de s'évanouir, de s'esquiver, ce qui
-É permet aux démagogies de réussir: la distinction
+ainsi dire toujours dans presque tous les débats, ce qui
+permet d'embrouiller les questions, ce qui permet aux
+responsabilités de s'évanouir, de s'esquiver, ce qui
+permet aux démagogies de réussir: la distinction
 de loficiel et du non-officiel, première distinction;
 deuxième distinction, la distinction du public et du
-Ê privé; troisième distinction, la distinction du personnel
+privé; troisième distinction, la distinction du personnel
 et de l'impersonnel. Ni ces distingués ni ces distinctions;
 ; ne se recouvrent. Chacune de ces distinctions fonctionne
 pour son compte, joue dans son ordre et sur son plan,
-Le. sans commander le jeu, le fonctionnement des deux
+sans commander le jeu, le fonctionnement des deux
 autres.
 Nous sommes ainsi conduits, par vous-même et par la
-réalité, nous sommes ainsi conduits à considérer séparé-
-4 ment trois ordres de distinctions qui jouent séparément,
+réalité, nous sommes ainsi conduits à considérer séparément trois ordres de distinctions qui jouent séparément,
 
 [p. 76] sans préjudice de tous autres; peu importe l'ordre où
 nous les mettrons elles-mêmes, puisque justement elles
@@ -1811,7 +1763,7 @@ jouent séparément; l'important est de reconnaître que
 non seulement elles ne coïncident pas, mais qu'elles sont
 différentes et jouent séparément, différemment, sur des
 plans différents non parallèles; ni le personnel ne coïncide avec le privé, ni ni l'un ni l'autre ne coïncident
-avec le non-oficiel; et il y aurait encore à faire la distinetion du particulier et du général, qui se distingue ellemême des trois autres; et de l'individuel et du collectif,
+avec le non-officiel; et il y aurait encore à faire la distinction du particulier et du général, qui se distingue ellemême des trois autres; et de l'individuel et du collectif,
 qui se distingue elle-même encore des quatre autres, des
 quatre premières; et du singulier et du pluriel, qui des
 -cinq autres; et du propre et du commun, qui des six
@@ -1820,20 +1772,20 @@ distinction de nos trois premières distinctions et de leurs
 distingués eux-mêmes; la non distinction, la confusion:
 de ces trois premières distinctions et de leurs distingués
 eux-mêmes est une des plus grandes causes de trouble
-qu'il y ait aujourd'hui dans les esprits; et c'est ce trouble à
+qu'il y ait aujourd'hui dans les esprits; et c'est ce trouble
 qui ouvre les voies à tant de démagogies tumultueuses;
 distinguons; distinguons, comme le disait un prince-;
-évêque de la troisième République, je veux dire un À
+évêque de la troisième République, je veux dire un
 prélat qui était devenu député; je distingue afin de ne
-: point demeurer dans la confusion; en face de nos trois
+point demeurer dans la confusion; en face de nos trois
 premières distinctions de distingués, distinguons bien
 les distingués antagonistes, distinguons bien que ni
-l'impersonnel ne coïncide avec le public, ni que nilun
+l'impersonnel ne coïncide avec le public, ni que ni l'un
 ni l'autre ne coïncident avec l'officiel; et par voie de
 conséquence distinguons enfin, et tenons-nous-en là
 pour aujourd'hui, que ni la distinction du personnel
 d'avec l'inpersonnel ne coïncide avec la distinction
-du privé d'avec le public, ni que ni l'une ni l''autrene
+du privé d'avec le public, ni que ni l'une ni l'autre ne
 
 [p. 77] coïncident avec la distinction du non-officiel d'avec
 l'officiel.
@@ -1870,99 +1822,96 @@ définition véritable, qu'il vaudrait d'ailleurs mieux
 nommer une distinction. Le besoin d'une définition, ou,
 d'une distinction, ne se fait vraiment sentir que quand
 
-LA [p. 78] il y a doute, hésitation, scrupule surlesens ou sur l'usage ES
+[p. 78] il y a doute, hésitation, scrupule sur le sens ou sur l'usage ES
 5 d'un mot, les doutes et les hésitations de sens n'étant
 elles-mêmes, au fond, que des hésitations d'usage,
 puisqu'un mot n'est qu'au sens et dans la mesure oùil
 ë. vit, puisqu'il n'existe qu'au sens et dans la mesure où il
-2 sert, où il travaille. Il ne faut jamais faire une défini
-2 tion, introduire une distinction par désœuvrement, ni
+sert, où il travaille. Il ne faut jamais faire une défini tion, introduire une distinction par désœuvrement, ni
 par exercice, — ni pour s'amuser, ni pour s'exercer,
-comme d'ailleurs on ne doït généralement rien faire, — à
-“6 et on ne peut généralement rien faire de bon, —nipoue ne
+comme d'ailleurs on ne doit généralement rien faire, —
+et on ne peut généralement rien faire de bon, —nipoue ne
 s'amuser ni pour s'exercer, — mais seulement quand et
-a dans la mesure où dans le travail et dans la viele
+dans la mesure où dans le travail et dans la vie le
 besoin s'en fait réellement sentir. Quand donc le besoin “4
 de d'une définition, d'une distinction se fait véritablement
-É et réellement sentir, par exemple pour déméler et vider
-quelque erreur, et, par exemple plus particulier, pour Ee.
+et réellement sentir, par exemple pour déméler et vider
+quelque erreur, et, par exemple plus particulier, pour
 essayer de déméler un peu et vider de son contenu
-à d'erreur quelque erreur de quelque démagogie, alors,
+d'erreur quelque erreur de quelque démagogie, alors,
 mais seulement alors, on peut, et quelquefois on doit
-; essayer de donner quelque définition, ou plutôt d'intro5 duire quelques distinctions; et l'effort que l'on peut faire
-É alors ne peut consister qu'en ceci: fabriquer, monter,
-— un peu artificiellement, je l'avoue, — un petit mécape nisme, un petit rouage, imitant autant que possible un +4
-2 petit organisme naturel, où le mot intéressé entre et joue
+essayer de donner quelque définition, ou plutôt d'introduire quelques distinctions; et l'effort que l'on peut faire
+alors ne peut consister qu'en ceci: fabriquer, monter,
+— un peu artificiellement, je l'avoue, — un petit mécanisme, un petit rouage, imitant autant que possible un
+petit organisme naturel, où le mot intéressé entre et joue
 autant que possible naturellement. Par conséquent, loin
 qu'il faille s'interdire de mettre le défini dans la définir
-É tion, ou au moins quelqu'un de sa famille, qui se fasse à
+É tion, ou au moins quelqu'un de sa famille, qui se fasse
 en quelque manière son garant, au contraire, si vous ne:
-à mettez pas le défini dans la définition, si le défini n'est À
-pas présent dans la définition, vous n'êtes plus assuré « Ê de rien, alors; vous ne savez plus du tout si votre défiKe:
+à mettez pas le défini dans la définition, si le défini n'est
+pas présent dans la définition, vous n'êtes plus assuré de rien, alors; vous ne savez plus du tout si votre défiKe:
 
-[p. 79] à nition est bonne; et même vous êtes assuré qu'elle est
-É mauvaise; vous ne savez plus du tout comment votre me.
+[p. 79] nition est bonne; et même vous êtes assuré qu'elle est
+É mauvaise; vous ne savez plus du tout comment votre
 définition se comporte envers le défini qui était à définir;
 et même vous êtes assuré qu'elle se comporte mal ou
-4 plutôt qu'elle ne se comporte pas du tout, puisque le me:
+plutôt qu'elle ne se comporte pas du tout, puisque le
 défini n'est plus là, pour dire ce qu'il en est, pour dire
-8 ce qu'il en pense, puisqu'il n'est pas présent à la défini- Pt.
-tion, puisqu'il n'est pas, puisqu'il ne joue pas dans la
+ce qu'il en pense, puisqu'il n'est pas présent à la définition,
+puisqu'il n'est pas, puisqu'il ne joue pas dans la
 définition; puisqu'il n'entre pas dans la définition,
-de comment sauriez-vous s'il est content d'elle; puisqu'il à
+comment sauriez-vous s'il est content d'elle; puisqu'il
 ne joue pas en elle, puisqu'il n'a aucune relation avec:
-ne. elle. Dans les exemples que j'ai donnés, ce qui importait, ce qui faisait la définition, la distinction, c'était ces Le
+ne. elle. Dans les exemples que j'ai donnés, ce qui importait, ce qui faisait la définition, la distinction, c'était ces
 mots et ces considérations de matière et de destination, de forme, d'auteur. Dès que ces mots étaient
 donnés, et ces considérations, la définition était faite, la
 distinction acquise, il n'importait pas que les mots à ne
-4 définir fussent dans la définition, dans la distinction, ou “4
-! plutôt il fallait qu'ils y fussent, pour voir un peu comme
+4 définir fussent dans la définition, dans la distinction, ou
+plutôt il fallait qu'ils y fussent, pour voir un peu comme
 ils se comportaient, à présent.
-à Je ne prétends pas épuiser en si peu de mots cette à
-1 question difficile de la définition et de la distinction;
-; mais j'en ai pu dire assez pour me permettre d'avancer 54%
-4 un peu dans l'examen des exemples qui se sont trouvés; 0%
+Je ne prétends pas épuiser en si peu de mots cette
+question difficile de la définition et de la distinction;
+mais j'en ai pu dire assez pour me permettre d'avancer
+un peu dans l'examen des exemples qui se sont trouvés;
 sur le chemin de ma réponse. ,
-En résumé la question de personnalité est une ques- ER:
-tion d'auteur; publique ou privée, oflicielle ou non-off-
+En résumé la question de personnalité est une question d'auteur; publique ou privée, oflicielle ou non-off-
 ? cielle, une opération est personnelle au sens et dans la
-; mesure où l'auteur de cette opération est une personne
-; elle est impersonnelle au sens et dans la mesure où l'au- La
-teur de cette opération n'est pas une personne; Si Vous.
+mesure où l'auteur de cette opération est une personne
+; elle est impersonnelle au sens et dans la mesure où l'auteur de cette opération n'est pas une personne; Si Vous.
 
-É Charles Péguy 7 et"
+É Charles Péguy 7 et
 [p. 80] êtes une personne, vous ne pourrez rien faire, vous ne
 pourrez pas acheter une carte postale de deux sous
-3 sans que votre opération soit personnelle; si vous n'êtes Le
-pas une personne, vous pouvez tout faire, vous pouvez se
+sans que votre opération soit personnelle; si vous n'êtes
+pas une personne, vous pouvez tout faire, vous pouvez
 écrire un discours sur l'histoire universelle: votre opération ne sera personnelle jamais.;
-La considération d'oficialité est une considérationde
-; forme; personnelle ou impersonnelle, publique ou “4
+La considération d'officialité est une considérationde
+; forme; personnelle ou impersonnelle, publique ou
 privée, une opération est officielle quand l'auteur de
 cette opération agit en son office: elle est non-officielle
 quand l'auteur de cette opération n'agit pas en son
-: office; elle est seulement officieuse quand l'auteurestun:
+: office; elle est seulement officieuse quand l'auteur est un
 personnage officiel, mais qui n'agit pas en son office.
 La considération de publicité est une considération de
-è matière et de destination; personnelle ou impersonnelle, officielle, officieuse ou non-officielle, une opération
+matière et de destination; personnelle ou impersonnelle, officielle, officieuse ou non-officielle, une opération
 est publique au sens et dans la mesure où la matière de
 cette opération est publique, et où cette opération
 s'adresse au public; elle est privée au sens et dans la
-5 mesure où la matière de cette opération est privée, et
+mesure où la matière de cette opération est privée, et
 où cette opération s'adresse au privé.
-Cela étant, il suffit de faire jouer les vieux mécanismes “4
-: de l'ancienne logique formelle, ou, comme on dit …
-; aujourd'hui prétentieusement, les — prétendus now
+Cela étant, il suffit de faire jouer les vieux mécanismes
+de l'ancienne logique formelle, ou, comme on dit
+aujourd'hui prétentieusement, les — prétendus now
 veaux — mécanismes de la — soi-disant neuve — logique
 É mathématique pour obtenir, comme par enchantement,
 en leurs parfaites formules, tous les cas particuliers.
 Il suffit de faire jouer la formule où est le
-nombre cherché des combinaisons possibles, — ou à
+nombre cherché des combinaisons possibles, — ou
 existantes, — enfin mettons des combinaisons logiques,:
 — pour ces gens-là il n'y a aucune différence entre le
 
 [p. 81] logique et le réel, et d'ailleurs, s'il y avait quelque différence, entre les deux, ce serait le réel qui aurait tort, et,
-le logique, raison, — le nombre donné des considérations élémentaires initiales, et 2 le nombre donné uniforme des parties élémentaires contradictoires complémentaires entre elles en lesquelles se divise chacune de
+le logique, raison, — a, le nombre donné des considérations élémentaires initiales, et 2 le nombre donné uniforme des parties élémentaires contradictoires complémentaires entre elles en lesquelles se divise chacune de
 
 ces considérations.:
 
@@ -1977,7 +1926,7 @@ thèses contradictoires inconciliables complémentaires
 
 entre elles deux, — une réserve étant faite seulement
 sur et pour l'officieux, qui s'intercale subsidiairement
-entre l'officiel et le non-ofjiciel; — et a vaut 3, puisque
+entre l'officiel et le non-officiel; — et a vaut 3, puisque
 nous n'avons voulu considérer pour aujourd'hui et retenir que trois de ces groupes, trois de ces paires.
 
 Faisant donc jouer cette formule, que l'on eût dite
@@ -1992,33 +1941,28 @@ présenter dans ces enseignements admirables, nous
 obtenons immédiatement, mais astucieusement, que
 dans cet exemple particulier, par le jeu de trois paires
 venues de trois ordres de considérations, nous obtenons
-- huit cas particuliers, huit combinaisons tout élémentaires.
+huit cas particuliers, huit combinaisons tout élémentaires.
 
 MERS: Charles Pégay LE RES
 
-[p. 82] ou première combinaison élémentaire: opération
+a) [p. 82] ou première combinaison élémentaire: opération
 personnelle publique officielle; exemples: quand
 “2 chef de gouvernement, qui est une personne, accomplit,
-Es en son office, un acte de son gouvernement, ou simple-
-: ment quand un électeur quin'est pas une bête voter;
-: ou deuxième combinaison élémentaire: opération é à
-. personnelle publique non-officielle: quand un chef de
+en son office, un acte de son gouvernement, ou simplement quand un électeur qui n'est pas une bête va voter;
+: ou deuxième combinaison élémentaire: opération
+personnelle publique non-officielle: quand un chef de
 gouvernement, qui est une personne, accomplit, en
 matière publique, une opération qui n'est pas officielle,
-2.: par exemple parce qu'elle n'est pas officiellement
+par exemple parce qu'elle n'est pas officiellement
 7208 avouable; ou simplement quand un électeur, qui n'est
-LE pas une bête, exerce, en matière publique, une action
+pas une bête, exerce, en matière publique, une action
 qui n'est point de forme officielle;
 ou combinaison subsidiaire à la deuxième combi- À
 pus officieuse: quand un chef de gouvernement, qui est une
-: personne, accomplit, en matière publique, un acte offi- à
+personne, accomplit, en matière publique, un acte officieux, comme d'envoyer une note à un journal officieux;
 
-; cieux, comme d'envoyer une note à un journal officieux;
-
-: ce qui serait un acte officiel serait par exemple de faire
-24 insérer un décret au Journal officiel: dans ce cas parti-
-8 culier la distance qu'il y a du Journal officiel aux jour
-4 naux officieux, aux journaux inspirés, représente et
+ce qui serait un acte officiel serait par exemple de faire
+insérer un décret au Journal officiel: dans ce cas particulier la distance qu'il y a du Journal officiel aux jour naux officieux, aux journaux inspirés, représente et
 
 mesure assez bien la distance qu'il y a de l'officiel à
 
@@ -2027,28 +1971,24 @@ un exemple encore plus resserré, par la distance qu'ily
 
 FACE dans le même Journal officiel, entre la partie officielle
 
-et la partie non-officielle; plus simplement ily a opéra-
+et la partie non-officielle; plus simplement ily a opération personnelle publique officieuse quand un électeur
 
-6 tion personnelle publique officieuse quand un électeur
-
-ê qui n'est pas une bête fait en matière publique une opé-
-Es ration de forme officieuse, comme de fonder un journal
+qui n'est pas une bête fait en matière publique une opération de forme officieuse, comme de fonder un journal
 politique ;
 
-[p. 83] ou troïsième combinaison élémentaire: opération
+c) [p. 83] OU troisième combinaison élémentaire: opération
 personnelle privée officielle: quand un père de famille,:
 : qui est une personne, envoie dans la forme officielle
-ne son consentement au mariage de son fils; ou quand,:\S
-5: étant le même, il fait son testament; #2
+ne son consentement au mariage de son fils; ou quand,
+étant le même, il fait son testament; d)
 ou quatrième combinaison élémentaire: opération
-; personnelle privée non-officielle: quand un père de à
-famille, qui est une personne, donne à son fils des con-; à
-seils ou des renseignements sans aucune intervention
-formelle de la paternelle autorité; Ù “4
-2 ou combinaison subsidiaire à la quatrième combicieuse: quand un père de famille, qui est une personne,
+personnelle privée non-officielle: quand un père de
+famille, qui est une personne, donne à son fils des conseils ou des renseignements sans aucune intervention
+formelle de la paternelle autorité; d)'
+ou combinaison subsidiaire à la quatrième combicieuse: quand un père de famille, qui est une personne,
 engage avec son fils une conversation de forme offou cinquième combinaison élémentaire: opération
 impersonnelle publique officielle: un chef de gouvernement, qui n'existe pas, accomplit, en son office, en sa
-3 qualité officielle, un acte de son gouvernement; plus
+qualité officielle, un acte de son gouvernement; plus
 ne simplement un électeur, qui est une bête, — il y en — à
 - ou sixième combinaison élémentaire: opération
 4 impersonnelle publique non-officielle: un chef de gou- PS"
@@ -2107,19 +2047,18 @@ des paires, allaient par deux; c'est ce que signifie le
 qui vient en tête de notre formule; si nous avions
 
 [p. 85] affaire à des combinaisons triples ou quadruples, et
-ainsi de suite à volonté, inégalement, à des tri- et quadripartitions et ainsi de suite irrégulières, nous eussions
+ainsi de suite à volonté, inégalement, à des triet quadripartitions et ainsi de suite irrégulières, nous eussions
 eu à multiplier à chaque fois, pour chacune des combinaisons données de plus, par le nombre de thèses
 possibles incluses dans cette combinaison, puisqu'elles
-jouent séparément, les combinaisons; ainsi généralement une combinaison donnant alternatives, une
-combinaison donnant alternatives, et une combi.
-4 naison donnant alternatives donneront un nombre
+jouent séparément, les combinaisons; ainsi généralement une combinaison C donnant n alternatives, une
+combinaison C donnant n' alternatives, et une combinaison C" donnant n" alternatives donneront un nombre
 de combinaisons élémentaires ou de cas particuliers
 
 N=nn n': si nous avions envisagé en outre la
 
 distinction du singulier et du pluriel, nous eussions eu
-ù déjà seize combinaisons élémentaires ou cas particuliers; si la distinction de l'individuel et du collectif,
-: trente-deux; si la distinction du propre et du commun,,
+déjà seize combinaisons élémentaires ou cas particuliers; si la distinction de l'individuel et du collectif,
+trente-deux : trente-deux; si la distinction du propre et du commun,,
 soixante-quatre; et ainsi de suite.
 
 Avant d'utiliser en bref pour ma réponse la reconnaissance que nous venons de faire de toutes ces
@@ -2132,30 +2071,29 @@ quelqu'une de leurs savantes typographies:
 
 [p. 87] On voit mieux ainsi comment les discriminations se;
 font par paires; dans ce cas où toutes les combinaisons
-; primitives elles-mêmes vont par paires; si nous n'avions;
+primitives elles-mêmes vont par paires; si nous n'avions;
 considéré que deux paires, nous pouvions établir un
 tableau beaucoup plus simple, sans répétitions ni
-accolades, parce que nous eussions procéder par
+accolades, parce que nous eussions pu procéder par
 bandes perpendiculaires, horizontales et verticales;
-notre tableau eût ressemblé à une table de Pythagore; SFR
+notre tableau eût ressemblé à une table de Pythagore;
 et en effet il eût représenté et entraîné une simple multiplication; aussitôt qu'on attaque la troisième paire, on
-peut plus procéder que par accolades et répétitions;
+ne peut plus procéder que par accolades et répétitions;
 notons seulement que les trois paires jouant séparément, selon que l'on commence et que l'on continue par
 telle ou telle paire, et selon qu'on place les hypothèses
 dans les accolades, on peut établir à volonté, par application d'une autre formule, en tout (1X2X3)
-tableaux de procédure différente qui reviennent exacte-:
-ment au même.— Si l'on fait entrer en ligne de compte
+tableaux de procédure différente qui reviennent exactement au même.— Si l'on fait entrer en ligne de compte
 les officieuses au même titre que les deux autres du
 même ordre, on arrive à une formule beaucoup plus
-DE compliquée que la plupart de nos abonnés établiront
+compliquée que la plupart de nos abonnés établiront
 sans peine; j'avoue que je n'ai pas pu y parvenir; j'ai
-même quelque inquiétude pour ma précédente formule SAS
+même quelque inquiétude pour ma précédente formule
 et je serais heureux que quelqu'un de compétent me
-rassurât; il est vrai que je ne me suis pas chargé pendant un interim d'enseigner la logique mathématique
+rassurât; il est vrai que je ne me suis pas chargé pendant un intérim d'enseigner la logique mathématique
 aux auditeurs du Collège de France.
 Ces définitions étant faites, ou plutôt ces distinctions
 étant acquises, ou plus simplement ces distinctions
-: étant simplement constatées, qui, je l'espère, nous ser_ viront souvent, je m'en sers tout de suite et je réponds
+étant simplement constatées, qui, je l'espère, nous serviront souvent, je m'en sers tout de suite et je réponds
 
 [p. 88] dans la forme à M. Gabriel Monod. D'abord, et pour
 nous débarrasser de cette incidente, il me reproche,
@@ -2164,32 +2102,31 @@ publié cette lettre que je publiais. C'est un grief qui fait
 toujours beaucoup d'effet. Ma réponse n'en fera pas
 autant. Il dit vrai. Je n'ai pas entièrement publié cette;
 lettre. Je pourrais me le reprocher. Mais ce n'est pas à
-lui à me le reprocher. Car la seule phrase de la lettre À
+lui à me le reprocher. Car la seule phrase de la lettre
 que je n'ai pas publiée, une toute petite phrase, était
 une phrase qui lui eût paru beaucoup moins publiable
 encore que le reste de la lettre, puisqu'il y s'agissait
-d'une candidature que l'on posait de M. C. Bouglé à ne
+d'une candidature que l'on posait de M. C. Bouglé à
 une chaire de Sorbonne, je crois, une chaire existante,
 ou une chaire qui était à créer, je ne me rappelle plus.
-Or : nous sommes dans une situation d'esprit malheureusement à laquelle je me conforme par faiblesse, mais
+Or nous sommes dans une situation d'esprit malheureusement à laquelle je me conforme par faiblesse, mais
 à laquelle je ne souscris pas dans le fond de ma
 conscience, par laquelle nous sommes de plus en plus
 tentés de considérer l'attribution des charges publiques
-comme une distribution d'affaires privée. à
-Sur tout le reste de la lettre, que j'ai publié, je “4
-réponds à M. Gabriel Monod dans la forme qu'en effet ne
+comme une distribution d'affaires privée.
+Sur tout le reste de la lettre, que j'ai publié, je
+réponds à M. Gabriel Monod dans la forme qu'en effet
 cette lettre était sa lettre, qu'en effet cette lettre était À
 personnelle; cette lettre était personnelle, comme tout
 ce que fait M. Gabriel Monod, parce que son auteur a
-de la personnalité, est une personnalité. à
+de la personnalité, est une personnalité.
 Mais ce que je nie absolument, c'est que cette lettre,
 personnelle, fût une lettre privée, c'est qu'elle fit une
-opération privée; sur une matière publique essentielle- #4
-ment, comme était alors ce danger politique, civique et
+opération privée; sur une matière publique essentiellement, comme était alors ce danger politique, civique et
 moral de la délation gouvernementale organisée, ce que
 je nie absolument, c'est que d'un citoyen à un citoyen,
 
-[p. 89] - d'un simple citoyen même à même un simple citoyen, il
+[p. 89] d'un simple citoyen même à même un simple citoyen, il
 puisse y avoir une seule communication, une seule opération qui ne soit pas une opération publique, de quelque
 manière qui soit une opération privée. Nous l'avons dit
 assez souvent pendant l'affaire, et si je me permets ici
@@ -2197,9 +2134,7 @@ de me référer à cet illustre précédent, c'est que sur ce
 point particulier nous avions cent fois raison: dans ces
 grands débats de salubrité publique, nul citoyen, nul
 simple citoyen même ne peut, à moins d'avoir lui-même
-renoncé à toute qualité civique, à moins de perdre lui-
-
-- même tout droit de cité, à moins de se décapiter
+renoncé à toute qualité civique, à moins de perdre lui-même tout droit de cité, à moins de se décapiter
 lui-même de sa tête de citoyen, nul citoyen, nul simple
 citoyen ne peut se dérober, ne peut se soustraire à la
 responsabilité civique de prendre publiquement une
@@ -2214,9 +2149,9 @@ fût pas intervenu plus tôt dans ce débat de la délation
 lui-même par une publication de lettre officieuse et
 même officielle.
 
-? Officieuse, car M. Gabriel Monod s'est fait dans le
+Officieuse, car M. Gabriel Monod s'est fait dans le
 public depuis un assez grand nombre d'années, — par
-ses interventions nombreu$es dans les questions
+ses interventions nombreuses dans les questions
 publiques, par ses articles, discours, lettres, interviews,
 
 enfin interventions de toutes sortes, comme était tout
@@ -2225,19 +2160,18 @@ candidature Scheil au Collège de France, — une situation morale singulière, 
 
 [p. 90] magistère officieux qui apporte avec lui beaucoup
 d'honneur, mais qui entraîne avec lui une lourde responsabilité. Quand un homme a une fois commencé à
-: exercer ce magistère, il ne peut plus s'arrêter, jamais,
+exercer ce magistère, il ne peut plus s'arrêter, jamais,
 il ne peut plus, sous aucune forme, donner sa démission.
 Nul n'est tenu, — pratiquement, — d'être prophète
 en son pays; mais une fois que l'on s'est plus ou moins
 consciemment conféré ou fait conférer cette sorte
 de magistère oflicieux, on ne peut plus, jamais, sous
-. aucune forme, démissionner. Le président de la République peut démissionner. M. Gabriel Monod ne démissionnera jamais d'avoir été, d'être Gabriel Monod.:
+aucune forme, démissionner. Le président de la République peut démissionner. M. Gabriel Monod ne démissionnera jamais d'avoir été, d'être Gabriel Monod.:
 ; On peut entrer ou n'entrer pas dans la vie publique,
-attirer sur soi l'attention du public, s'imposer à l'atten- …
-tion du public; — je dis qu'on peut entrer ou n'entrer
+attirer sur soi l'attention du public, s'imposer à l'attention du public; — je dis qu'on peut entrer ou n'entrer
 pas pour simplifier, parce que là aussi il y aurait à voir,
 mais mettons pour aujourd'hui qu'on peut entrer où Se
-n'entrer pas; — mais une fois que l'on s'est, aussihonorablement, imposé à l'attention du public, on n'est plus
+n'entrer pas; — mais une fois que l'on s'est, aussi honorablement, imposé à l'attention du public, on n'est plus
 libre; on n'est pas libre de s'en aller; de continuer ou
 de ne pas continuer; un officiel peut encore démissionner, — justement parce qu'étant officiel il peut
 donner une démission officielle: — un officieux ne le
@@ -2246,17 +2180,16 @@ La haute autorité morale qui s'est attachée au nom
 de M. Gabriel Monod lui a ainsi conféré une magistrature, d'autant plus indélébile qu'elle est officieuse; une;
 magistrature dont il demeure éternellement prisonnier;
 et quand il n'est pas là, son absence est publique, et
-quand il ne parle pas, son silence publiquement parle …
+quand il ne parle pas, son silence publiquement parle
 pour lui. Combien de fois ne nous avait-on pas dit,
 
-[p. 91] combien de gens ne nous avaient-ils pas dit: La preuve A
+[p. 91] combien de gens ne nous avaient-ils pas dit: La preuve
 qu'il n'y a rien de répréhensible dans la délation gouvernementale organisée, c'est que Gabriel Monod n'a
 rien dit. Ainsi quand ces grands témoins ne veulent pas
 témoigner, quand il refusent ou quand ils récusent leur
-propre témoignage, leur silence même est interprété et Ta
+propre témoignage, leur silence même est interprété et
 travaille contre eux et témoigne pour eux. Parce qu'il y
-a une sorte d'hypothèque perpétuelle sur eux, et indé-:
-lébile, de tout ce public dont ils ont une fois acquis,
+a une sorte d'hypothèque perpétuelle sur eux, et indélébile, de tout ce public dont ils ont une fois acquis,
 dont ils possèdent l'attention.
 Nous étions donc fondés à espérer recevoir de notre
 maître, dans ce pénible débat de la délation gouvernementale organisée, un enseignement officieux, un témoignage officieux, un témoignage moral, ou, comme on
@@ -2265,9 +2198,9 @@ procès, — plus précisément un témoignage de moralité;
 nous avions le droit d'attendre cet enseignement, nous
 avions hypothèque constituée sur ce témoignage; et
 donc c'est nous qui ne l'ayant pas reçu, quand nous
-Vattendions, avons été maltraités.
+l'attendions, avons été maltraités.
 
-Je vais plus loin; nous étions en droit d'attendre de ne
+Je vais plus loin; nous étions en droit d'attendre de
 notre maître, nous étions en droit d'escompter une
 manifestation officielle. Ce que nous faisions n'avait
 rien de sournois, rien d'occulte, rien d'inavoué. C'était
@@ -2278,17 +2211,16 @@ partout ailleurs, une haute situation morale, mais une
 
 haute situation personnelle, une haute situation pour,
 ainsi dire corporative et historique; il ne me démentira
-. pas si je dis que cette situation dépassait de beaucoup
+pas si je dis que cette situation dépassait de beaucoup
 sa situation locale dans la section de Versailles. Comk
 
 2 [p. 92] bien de fois ne nous at-on pas dit: La preuve que la:
 Ligue n'est point sortie de ses lignes et ne manque pas
 à sa mission, la preuve que le Comité central a raison,
-Le c'est que Monod n'a pas démissionné.
-Lez. Sur le fond même je ne vois pas ce qui rendait incommunicable, au public, impubliable, cette lettre person
-pelle publique non-officielle. Je ne fais point à M. Monod à
-l'injure de lui attribuer cette grossière distinction vulgaire, pratique, mais populacière, que les lettres confusé- à
-ment personnelles, privées, non-oflicielles, — car ces
+c'est que Monod n'a pas démissionné.
+Sur le fond même je ne vois pas ce qui rendait incommunicable, au public, impubliable, cette lettre person
+pelle publique non-officielle. Je ne fais point à M. Monod
+l'injure de lui attribuer cette grossière distinction vulgaire, pratique, mais populacière, que les lettres confusément personnelles, privées, non-oflicielles, — car ces
 trois caractères ne se distingueraient pas, — seraient
 des lettres où on dirait sa pensée et que les lettres
 confusémentimpersonnelles, publiques, officielles, — car
@@ -2296,9 +2228,9 @@ ces trois caractères ne se distingueraient pas, — seraient
 des lettres où on ne dirait pas sa pensée, soit qu'on la
 masquât, soit qu'on l'altérât; ou simplement que les
 lettres indistinctement personnelles, privées,
-cielles seraient des lettres où on dirait le fond desa
+non-officielles seraient des lettres où on dirait le fond desa
 ; pensée tandis que les lettres indistinctement imperson-
-; nelles, publiques, officielles seraient des lettres où on A
+; nelles, publiques, officielles seraient des lettres où on
 ne dirait que le dessus de sa pensée; dans ce que j'ai
 publié de la lettre de M. Gabriel Monod je ne vois,
 autant que je me rappelle, que deux parties.
@@ -2306,8 +2238,7 @@ Dans l'une de ces parties l'auteur indique, en termes
 fort modérés, ce qu'il pense de la Ligue et du Comité
 central; je ne pensais pas que nulle difficulté dût venir
 de cette partie; M. Gabriel Monod comptait des amis,
-peut-être beaucoup d'amis, dans la Ligue et particuliè-:
-rement dans le Comité central; qu'est-ce à dire, et ne
+peut-être beaucoup d'amis, dans la Ligue et particulièrement dans le Comité central; qu'est-ce à dire, et ne
 sait-on plus enfin ce que c'est que l'amitié.
 
 [p. 93] Pour moi je ne sais point ce que c'est qu'une amitié
@@ -2332,52 +2263,50 @@ derrière nous; on nous fait voir, on nous fait savoir
 aujourd'hui qu'il n'en avait pas été de même pour les
 grands seigneurs de nos armées; c'est toujours la même
 histoire, l'histoire de toutes les guerres; les simples
-meurent.
+troupes se battent, s'éreintent, se tuent, se blessent, meurent.
 Je ne pouvais imaginer et j'ai, comme on dit, été
 
-5 [p. 94] péniblement impressionné d'apprendre que pendant ce
-si temps nos grands chefs, comme tous les grands chefs
+[p. 94] péniblement impressionné d'apprendre que pendant ce
+temps nos grands chefs, comme tous les grands chefs
 de tous les temps, songeaient encore à ménager des
-a relations académiques et mondaines; on a bien tortde
-se dire que les États-Majors ne pensent pas aux communi-
-à cations. Ils ne font que cela, d'assurer leurs communications.
+relations académiques et mondaines; on a bien tort de
+dire que les États-Majors ne pensent pas aux communications. Ils ne font que cela, d'assurer leurs communications.
 Silencieusement je pense à cette affaire où nous avons
-laissé les cadavres défigurés de quelques-unes des ami-.
-tiés qui nous étaient les plus chères; dans le désastre de
+laissé les cadavres défigurés de quelques-unes des amitiés qui nous étaient les plus chères; dans le désastre de
 
 nos espérances et dans le silence de cette retraite je me
 
-à rappelle cette affaire qui pour nous pauvres gens brisait
+rappelle cette affaire qui pour nous pauvres gens brisait
 les familles comme paille, brisait comme un fétu nos
-- chères amitiés de petites gens; rien ne comptait plus;
+chères amitiés de petites gens; rien ne comptait plus;
 
-Ê moi-même j'avais des amis de ma toute première
+moi-même j'avais des amis de ma toute première
 enfance, des amis éprouvés, de ces amis que rien ne
 peut remplacer, que nul ne peut imiter, car nul ami
 
-5 nouveau n'apportera plus la commune joie et la mémoire
+nouveau n'apportera plus la commune joie et la mémoire
 commune des mêmes regards d'enfance, la même vue et. À
 : le même regard des mêmes paysages de Loire; nul ami
-nouveau n'apportera les anciens yeux; les yeux qui ont à
+nouveau n'apportera les anciens yeux; les yeux qui ont
 vu, en un temps que nul ne refera, les mêmes paysages
-. ensemble; j'avais, comme tout le monde j'avais de ces
-è amis éternels; quelques-uns s'engagèrent dans la voie
-; qui était selon nous la voie de la tentation; et par là
+ensemble; j'avais, comme tout le monde j'avais de ces
+amis éternels; quelques-uns s'engagèrent dans la voie
+qui était selon nous la voie de la tentation; et par là
 4 voie de la tentation la voie de la perdition éternelle; je
-2 fis pour les arracher de cette voie de la tentation, qui
+fis pour les arracher de cette voie de la tentation, qui
 ; était pour nous la voie de l'erreur et du crime, des
-efforts désespérés. Quand nos efforts demeuraïent vains,
+efforts désespérés. Quand nos efforts demeuraient vains,
 quand nos passions amicales demeuraient frappées de;
-É stérilité, nous brisions. Nous rompions un parentage,
+stérilité, nous brisions. Nous rompions un parentage,
 
 [p. 95] une amitié de vingt ans, nous qui n'avions guère passé
-XIE vingt-cinq ans, nous brisions avec une sorte d'ivresse
+vingt-cinq ans, nous brisions avec une sorte d'ivresse
 farouche, d'amertume âpre, comme nous nous fussions
 rompu le bras droit: Si ta main te scandalise, coupe- 208 je
 A la. Nous nous fussions arraché un frère.
-De Cependant nos bons collègues des différentes Académies trouvaient le moyen de ne point couper ou plus
+Cependant nos bons collègues des différentes Académies trouvaient le moyen de ne point couper ou plus
 tard de rétablir le lien académique et mondain
-unissait entre elles leurs précieuses personnes.
+qui unissait entre elles leurs précieuses personnes.
 Le père n'était plus rien pour le fils; le fils n'était
 plus pour le père; le frère ne connaissait plus le frère,
 mais nos collègues de l'Académie des Inscriptions et MA

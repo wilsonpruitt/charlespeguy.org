@@ -7,6 +7,8 @@ author: charles-peguy
 isAvertissement: false
 wordCount: 13729
 ---
+ANNONCE AU PROVINCIAL
+Mon ami,
 Nous commençons à donner aujourd'hui le second
 roman de nos amis Jérôme et Jean Tharaud. Ce roman
 ne sera pas le seul que nous publierons. IL ne sera pas
@@ -29,14 +31,14 @@ demeuraient furent accueillis par et dans la Société
 nouvelle de librairie et d'édition.
 Ce Coltineur débile ne réussit pas beaucoup auprès
 de certains scientifiques et de plusieurs hommes sérieux. Pourquoi, nous en causerons plus tard, quand tu
-auras lumière. Nous essaierons alors de savoir si
+auras lu la lumière. Nous essaierons alors de savoir si
 
 ces hommes sérieux, scientifiques et difficiles avaient
 raison ou tort. Je crois qu'ils n'avaient pas raison. Mais
 au moins savaient-ils ce qu'ils pensaient, au moins
 étaient-ils sincères. Je ne le fus pas. Comme en ce
 temps je fréquentais fidèlement avec eux, et comme
-j'étais lache par amitié, par méthode, par camaraderie,
+j'étais lâche par amitié, par méthode, par camaraderie,
 par commodité, par accoutumance et par complaisance
 fidèle, non seulement je laissais dire devant moi des
 sévérités où je ne consentais pas intérieurement, de
@@ -56,7 +58,7 @@ Avant de nous partager, docteur, les morceaux
 incomplets ou complémentaires de cette histoire, si vous
 osez le faire encore, permettez-moi. « — Je vous permets.
 
-— À mesure que vous avez avancé dans lanarration que
+— À mesure que vous avez avancé dans la narration que
 nous devons à la piété fraternelle et sévère de madame
 Perier, j'ai connu en moi un double sentiment, deux
 sentiments voisins non conciliables d'abord. Je m'apercevais que ces faits m'étaient nouveaux. Je reconnaissais que ces faits m'étaient connus.
@@ -69,7 +71,7 @@ narration n'était pas entrée dans ma mémoire profonde.
 — Cela n'est pas étonnant, mon ami.
 
 — Cela n'est pas étonnant. Les concours et les examens que nous devons subir et où nous contribuons
-envenimer l'antique émulation, toutes les rivalités [p. 4] d'enfance, toutes les compétitions scolaires où nous nous
+à envenimer l'antique émulation, toutes les rivalités [p. 4] d'enfance, toutes les compétitions scolaires où nous nous
 faisons les complices de la vieille concurrence donnent
 malgré nous à tout le travail que nous faisons pour les
 préparer non seulement un caractère superficiel, mais
@@ -95,20 +97,19 @@ bien lire, et lire mal?
 
 bien mes auteurs, que je me les réservais, et qu'à présent, quand j'ai le temps, je les lis mieux. Mais ce
 
-n'était pas cela, docteur, qui me frappait le plus pendant que je vous écoutais. En ces faïts, qui n'étaient
+n'était pas cela, docteur, qui me frappait le plus pendant que je vous écoutais. En ces faits, qui n'étaient
 
 nouveaux, je reconnaissais profondément les événements anciens qui avaient obscurément frappé mon enfance contemporaine. L'histoire du grand Blaise et l'histoire de la pauvre dame innocente et vieillie en dévotion, que je me suis permis de vous conter, c'est à bien
 
 [p. 5] peu près la même histoire. Admettez que pour un instant je réserve les éléments de cette histoire que je
 crois afférents à vos interrogations. Admettez que je
-! laisse les détails. Dans l'ensemble cette histoire est la
-même. La pauvre dame à la fluxion de poitrine, émerveillement des femmes qui allaient laver la lessive, édification des vieilles dévotes aigres, illustration des cam-
-‘pagnes et du faubourg, scandale des esprits faciles,
+laisse les détails. Dans l'ensemble cette histoire est la
+même. La pauvre dame à la fluxion de poitrine, émerveillement des femmes qui allaient laver la lessive, édification des vieilles dévotes aigres, illustration des campagnes et du faubourg, scandale des esprits faciles,
 tout ignorante qu'elle était, bourgeoise, vieille, pauvre
 d'esprit, laide sans doute, insignifiante, insane si vous
 le voulez, provinciale ignorée au fond d'un faubourg de
 province, la pauvre dame « entortillée par les curés
-comme on disait, n'en avait pas moins toutes les passions, tous les sentiments et presque toutes les pensées
+», comme on disait, n'en avait pas moins toutes les passions, tous les sentiments et presque toutes les pensées
 d'un Pascal. Vraiment ils étaient les mêmes fidèles.
 Docteur je me demande si là n'est pas toute la force de
 la communion chrétienne, et en particulier de la communion catholique. La malheureuse fidèle avait la
@@ -139,19 +140,18 @@ ma quelquefois dénommé obscurantiste, ou ignoranliste.
 que le socialisme soit aussi malin qu'on nous le fait
 souvent. Laissons pour aujourd'hui ces débats. Vous
 avez pu distinguer dans la narration dont je vous ai
-vraiment donné connaissance deux tendances chré-
-tiennes, et deux méthodes qui se composent. Première
+vraiment donné connaissance deux tendances chrétiennes, et deux méthodes qui se composent. Première
 méthode: le malade soigne son corps, travaille à la
 guérison de son corps de son mieux, pour des raisons
 que nous allons donner. Mais comme cette première
 méthode est la seule qui nous importe aujourd'hui, nous
 
-- allons d'abord éliminer la seconde. Seconde méthode
+allons d'abord éliminer la seconde. Seconde méthode
 le malade s'aperçoit que les soins donnés à son corps
 ou que l'atténuation de la souffrance naturelle constitue
 un plaisir des sens, ou simplement, si vous le voulez
 
-à bien, le malade, au lieu de considérer les soins et les
+bien, le malade, au lieu de considérer les soins et les
 remèdes comme étant nécessaires à la guérison, les considère comme étant un plaisir des sens; alors, par
 esprit de pénitence, ou bien il se prive de certains soins,
 ou bien, ce qui pour nous revient au même, il se donne
@@ -206,7 +206,7 @@ sauvage et le barbare; il connaît les Peaux-Rouges
 d'après l'historien américain Adairs; il connaît le Figien; les femmes slaves de Dalmatie; le proverbe
 afghan; le Dieu sémite; les Moabites; les Hamonites;
 
-l'Hébreu comme le Scandinave; les Érinnies de la Mythologie grecque; le chœur de la grandiosetrilogie d'Eschyle, criant à Oreste; Achille, Patrocle, Agamemnon,
+l'Hébreu comme le Scandinave; les Érinnies de la Mythologie grecque; le chœur de la grandiose trilogie d'Eschyle, criant à Oreste; Achille, Patrocle, Agamemnon,
 les Achéens, Hector et Troie; Clytemnestre; encore les
 Érinnies et le ténébreux Érèbe; encore les Érinnies
 d'Eschyle, et Oreste; et l'Attique; et le Dieu sémite et
@@ -221,7 +221,7 @@ si long, tenait en deux pages. Ne croyez pas, mon
 
 ami, que jamais M. Alfred Picard, le commissaire
 
-général, fera tenir l'univers en aussi peu de place. te
+général, fera tenir l'univers en aussi peu de place.
 Et ne croyez pas non plus que jamais M. Pierre
 Larousse, d'heureuse mémoire, distribuant la science
 
@@ -262,7 +262,7 @@ Arabes; et nous serions revenus aux Germains et aux
 Scandinaves. Et nous serions retournés à Jéhovah, qui
 [p. 10] ne craint pas de se contredire, et au Deutéronome
 16). Alors nous serions derechef revenus
-Pyrrhus, le fils d'Achille, naguère délaissé. Mais
+à Pyrrhus, le fils d'Achille, naguère délaissé. Mais
 Caiïllaud nous eût hardiment conduits chez certaines
 tribus du désert africain. Et Fraser en Perse. Et
 Lafargue en Norvège. Quant à Athènes, le pouvoir.
@@ -284,7 +284,7 @@ que je me rappelle, consiste à faire semblant de passer
 sous silence tout ce que l'on veut quand même infliger
 à l'auditeur, j'ai fait la grève de l'auditeur.
 
-. — C'est dommage, monsieur. Nous aurions continué.
+— C'est dommage, monsieur. Nous aurions continué.
 Nous aurions dévoré tout cru toute cette érudition.
 Nous nous serions instruits. Et puis nous nous serions
 écriés: Comme c'est beau, la science! Et nous aurions fini par la Déclaration des droits de l'homme
@@ -294,9 +294,7 @@ pas m'écouter. Serait-il vrai que vous fussiez un ignorantiste?
 
 [p. 11] — Le citoyen Lafargue n'est pas un ignorantiste. Il
 n'est pas un ignorant. Et dans tout ce que vous m'avez
-cité, docteur, il n'y a presque pas de fautes d'ortho-
-
-- graphe. Je préfère à vos citations ironiques ou sérieuses
+cité, docteur, il n'y a presque pas de fautes d'orthographe. Je préfère à vos citations ironiques ou sérieuses
 le grec modeste que vous avez spontanément, et sans
 doute sans le faire exprès, introduit dans le tissu de
 vos discours.
@@ -340,12 +338,12 @@ péché, d'avoir hâtivement désiré la cité céleste.
 pour se donner la marge de tomber au péché mortel.
 Aussi Pascal croyait-il étre obligé de faire tout ce qui lui
 serait possible pour remettre sa santé. Je m'en tiens
-cette expression. Il était soumis à Dieu. Il avait une
+à cette expression. Il était soumis à Dieu. Il avait une
 admirable patience. Mais il mettait précisément sa soumission, et il exerçait précisément sa patience admirable à bien recevoir et à bien se donner et se faire
 donner les traitements, les remèdes et les soins que les
 médecins qui le venaient visiter lui avaient prescrits.
 
-. En quoi faisant il se conduisait comme un parfait géomètre et comme un parfait chrétien. Il ne voyait pas
+En quoi faisant il se conduisait comme un parfait géomètre et comme un parfait chrétien. Il ne voyait pas
 moins clair alors dans l'ordonnance de sa piété qu'il ne
 voyait clair, malgré les assurances des médecins, dans
 
@@ -424,8 +422,7 @@ Non seulement on a essayé ce crime: la perpétration
 n'en est pas mal avancée. Iront-ils jusqu'à la consommation? Faut-il que nous soyons, ma foi, tartufiés? Cela
 aussi est une maladie collective.
 — Des plus graves, et de celles qui nous conduisent
-le plus laidement à la mort collective. Le plus laide-.
-ment et le plus sûrement.
+le plus laidement à la mort collective. Le plus laidement et le plus sûrement.
 — J'ai un ami qui est resté catholique.
 — Vous avez un ami qui est resté catholique?
 — J'ai un ami qui est resté catholique, ou, ce qui revient au même, un catholique est resté mon ami. Je le
@@ -487,7 +484,7 @@ régime. Le malade n'exerçait pas seulement sa patience
 et sa soumission dans les moments de crise à bien
 accepter les remèdes pénibles et douloureux comme il
 acceptait les souffrances mêmes: il exerçait la patience
-etla même soumission dans les périodes ordinaires; il
+et la même soumission dans les périodes ordinaires; il
 réglait alors sa nourriture selon des lois contestables,
 mais qui lui paraissaient bonnes, sages, qui sans doute
 répondaient à peu près en son esprit à ce que nous
@@ -495,7 +492,7 @@ nommons les lois de l'hygiène. Il ne mangeait pas au
 delà d'une certaine quantité, même quand il avait encore
 faim, et il mangeait toujours une certaine quantité,
 même quand il n'avait pas appétit.
-— J'admets, docteur, que ces lois lui paraïssaient
+— J'admets, docteur, que ces lois lui paraissaient à
 peu près intervenir ainsi que nous paraissent intervenir
 ce que nous nommons les lois de l'hygiène et les lois
 d'un régime. Je remarque seulement que ces lois nous
@@ -505,12 +502,12 @@ paraissent désormais grossières dans leur brutalité.
 ni brutales. Mais elles sont comme on devait et comme
 on pouvait les faire au temps de Pascal. N'oubliez pas
 qu'alors les sciences que nous nommons naturelles
-r'étaient pour ainsi dire pas nées; l'histoire naturelle
+n'étaient pour ainsi dire pas nées; l'histoire naturelle
 n'était pas née encore et l'histoire humaine était mal
 poursuivie; et la chimie aussi n'avait pas été instituée.
 Au contraire la mathématique, les mathématiques, la
 physique mathématique, la mécanique mathématique
-avaient donné brusquement des résultats extraordipaires. La mécanique céleste avait donné des justifications admirables. Vous ne pouvez nier que l'admirable
+avaient donné brusquement des résultats extraordinaires. La mécanique céleste avait donné des justifications admirables. Vous ne pouvez nier que l'admirable
 coïncidence des phénomènes célestes aux calculs humains, que la fidélité des planètes, vagabondes, aux
 rendez-vous astronomiques n'ait donné à la plupart de
 ces philosophes et de ces savants une satisfaction
@@ -518,9 +515,9 @@ encore inouïe et parfois comme un orgueil nouveau. Ils
 étaient sans doute orgueilleusement géomètres, et la
 résonance de cet orgueil, également inadmissible à des
 chrétiens, à des moralistes et à des naturalistes, retentit
-la physiologie cartésiennes à la philosophie leibnitzienne
+de la physique, de la métaphysique, de Tanatomie et de la physiologie cartésiennes à la philosophie leibnitzienne
 et jusque sur la critique de Kant. Pascal s'en évada
-- comme un chrétien, par la contemplation de la sainteté
+comme un chrétien, par la contemplation de la sainteté
 « La distance infinie des corps aux esprits figure la
 distance infiniment plus infinie des esprits à la charité,
 car elle est surnaturelle. » Tout l'éclat des grandeurs n'a point de lustre
@@ -544,7 +541,7 @@ et des anges, et non des corps, ni des esprits curieux
 Dieu leur suffit. » Archimède, sans éclat, serait en même vénération.
 Il n'a pas donné des batailles pour les yeux, mais il a
 fourni à tous les esprits ses inventions. Oh! qu'il a
-éclaté aux esprits! Jésus-Carisr, sans bien, et sans
+éclaté aux esprits! Jésus-Christ, sans bien, et sans
 aucune production au dehors de science, est dans son
 ordre de sainteté. Il n'a point donné d'invention, il n'a
 point régné; mais il a été humble, patient, saint, saint,!
@@ -602,14 +599,14 @@ saints qui sont des docteurs, il y a eu des saints parmi
 les Pères de l'Église grecque et de l'Église latine et du
 Moyen-Age. Les deux se composent
 « Et c'est pourquoi ceux à qui Dieu a donné la religion
-par sentiment du cœur sont bien heureux et bien légitimement persuadés. Mais ceux qui ne l'ont pas, nous +4
+par sentiment du cœur sont bien heureux et bien légitimement persuadés. Mais ceux qui ne l'ont pas, nous
 ne pouvons la donner que par raisonnement, en attendant que Dieu la leur donne par sentiment de cœur,
 sans quoi la foi n'est qu'humaine, et inutile pour le
 salut. » —
 Je vous entends comme il convient.,
 — Je continue : «
 Il eût été inutile à Archimède de faire le prince dans
-ses livres de géométrie, quoiqu'il le fat. Il eût été inutile )
+ses livres de géométrie, quoiqu'il le fût. Il eût été inutile )
 à notre Seigneur JÉsus-Curisr, pour éclater dans son
 règne de sainteté, de venir en roi: mais qu'il est bien
 venu avec l'éclat de son ordre! » Il est bien ridicule de se scandaliser de la bassesse
@@ -627,7 +624,7 @@ que les grandeurs charnelles, comme s'il n'y en avait
 pas de spirituelles; et d'autres qui n'admirent que les
 
 spirituelles, comme s'il n'y en avait pas d'infiniment
-plus hautes dans la Sagesse. 5 » Tous les corps, le firmament, les étoiles, la terre
+plus hautes dans la Sagesse. » Tous les corps, le firmament, les étoiles, la terre
 et ses royaumes, ne valent pas le moindre des esprits;
 car il connaît tout cela, et soi; et les corps, rien. »
 
@@ -638,17 +635,17 @@ une goutte d'eau, suflit pour le tuer. Mais quand lunivers l'écraserait, l'homm
 ce qui le tue, parce qu'il sait qu'il meurt, et l'avantage
 que l'univers a sur lui univers n'en sait rien.
 
-Ù » Toute notre dignité consiste donc en la pensée. C'est
+» Toute notre dignité consiste donc en la pensée. C'est
 
 de là qu'il faut nous relever, non de l'espace et de la durée, que nous ne saurions remplir. Travaillons donc
-bien penser: voilà le principe de la morale. »
+à bien penser: voilà le principe de la morale. »
 « Ce n'est point de l'espace que je dois chercher ma
 dignité, mais c'est du règlement de ma pensée. Je n'aurai pas davantage en possédant des terres. Par l'espace,
 l'univers me comprend et m'engloutit comme un point;
 
 par la pensée, je le comprends. »
 
-3 — Le passage que vous me citez, mon ami, est le
+— Le passage que vous me citez, mon ami, est le
 plus connu.
 
 — Je le citerai quand même, citoyen. Je suis parfaitement décidé à citer même les stances de Polyeucte, si
@@ -656,7 +653,7 @@ plus connu.
 [p. 23] elles résident sur le chemin de nos conversations. Nous
 ne courons pas après l'inédit; nous ne courons pas après
 l'inconnu; nous ne courons pas après l'extraordinaire:
-nous cherchons le juste etle convenable, et beaucoup
+nous cherchons le juste et le convenable, et beaucoup
 de juste et beaucoup de convenable fut dit avant nous
 mieux que nous ne le saurions dire.
 — Ce n'est pas moi, mon ami, qui vous en ferai un
@@ -676,7 +673,7 @@ redire en six pages de mauvais français tout ce que
 le grand Blaise avait si bien dit en douze lignes.
 Cet exercice conférait l'entrée à l'apprentissage des
 arts libéraux, Du baccalauréat il remontait à la licence, dispensait ainsi du service militaire pour deux
-années, conférait l'entrée universitaire et le droit ofliciel d'enseigner. Je ne suis pas assuré qu'il ne soit
+années, conférait l'entrée universitaire et le droit officiel d'enseigner. Je ne suis pas assuré qu'il ne soit
 remonté plus haut encore, jusqu'à l'auguste agrégation, où les bons se distinguent décidément des mauvais. Provisoirement écartés de ces grandeurs, mon
 ami, nous n'avons pas à développer cette pensée de
 Pascal. Nous remarquerons seulement qu'elle ne porte
@@ -706,22 +703,21 @@ est vrai que la solidarité socialiste soit en laïcité comme
 la charité chrétienne est en chrétienté, non moins profonde, non moins intérieure, s'il est permis de parler
 ainsi, non moins entière, non moins première, non mbins
 
-[p. 25] à différente en genre, et non moins située en un ordre
+[p. 25] différente en genre, et non moins située en un ordre
 propre. Ainsi la science, l'histoire des hommes et des
 sociétés peut conduire et conduit souvent au sentiment
 de la solidarité, mais elle n'est pas le sentiment de la
 solidarité même et ne peut remplacer le sentiment de la
 solidarité. —
-Nous en causerons, mon ami, quand nous cause- je
-rons de l'enseignement: car la fréquente et heureuse
+Nous en causerons, mon ami, quand nous causerons de l'enseignement: car la fréquente et heureuse
 introduction de la science à la solidarité, mais parfois
 l'incommunication de la connaissance à l'action, cette
 contrariété réside au cœur de lenseignement et se
 manifeste surtout au cœur de l'enseignement. Pascal
 avait vivement et profondément senti quel saut il faut
-faire, au moins en théorie, à qui veut passer du deuxième an
+faire, au moins en théorie, à qui veut passer du deuxième
 ordre au troisième, aller de la connaissance à l'action,
-qui est la sainteté humaine, Il avait ressenti d'autant )
+de la science à la religion, de la géométrie à la charité, qui est la sainteté humaine, Il avait ressenti d'autant )
 plus proprement quel était l'écart intermédiaire qu'il
 avait été lui-même, et qu'il était demeuré quand même
 un géomètre, ayant abandonné bien plutôt la matière
@@ -732,8 +728,7 @@ sans doute involontairement il demeurait un arithméticien dans l'administration
 la même quantité de nourriture, que l'estomac en voulût
 plus ou moins, qu'il en voulût ou qu'il n'en voulût pas.
 Évidemment il considérait son estomac comme une
-simple machine, et non pas comme un organe, c'est-à-
-dire qu'il ne le considérait pas comme une machine
+simple machine, et non pas comme un organe, c'est-à-dire qu'il ne le considérait pas comme une machine
 vivante, pièce d'un vivant, d'une plus grande machine
 
 [p. 26] vivante. À conférer avec l'anatomie et la physiologie
@@ -764,7 +759,7 @@ que nous n'aurions pas l'idée à présent de nous
 traiter l'estomac comme on traite, ou plutôt comme
 
 on n'oserait pas traiter une chaudière de machine
-vapeur.
+à vapeur.
 — Concluons, docteur. —
 
 Non, mon ami, ne concluons pas. Que serait-ce,
@@ -798,7 +793,7 @@ maladie et à la mort, mais l'application du christianisme serait compromise au 
 souvent une incontestable complicité avec la maladie
 et avec la mort.
 — Mes conclusions, docteur, si vous me permettez
-d'employer ce mot, seraient, si vous le voulez bien, beaucoup moins favorables au christianisme. II me semble
+d'employer ce mot, seraient, si vous le voulez bien, beaucoup moins favorables au christianisme. Il me semble
 que nous avons négligé une importante considération.
 Laissons les attraits plus ou moins involontaires qui
 peuvent séduire le chrétien de la terre et l'effet plus ou
@@ -807,24 +802,22 @@ la mort des chrétiens. Il me semble que nous avons
 
 [p. 28] encore à faire une importante considération. Il me
 
-se semble qu'outre cela le christianisme encore démunit le
+semble qu'outre cela le christianisme encore démunit le
 
 chrétien devant la maladie et devant la mort. Permettezce moi, docteur, de vous rappeler ce que nos bons professeurs de philosophie nommaient l'influence du moral
 
-à sur le physique.
-à — Je me rappelle parfaitement, citoyen: il y avait
+sur le physique.
+— Je me rappelle parfaitement, citoyen: il y avait
 
 aussi l'influence du physique sur le moral. Cela nous
 
 fournissait de belles antithèses.
 
-a — Pour cette fois, docteur, l'antithèse correspondait
+— Pour cette fois, docteur, l'antithèse correspondait
 
 à une réelle contrariété. Il ne me semble pas que je
 
-m'avance inconsidérément, si je prétends que les dispo-
-
-! sitions morales d'un malade influent considérablement
+m'avance inconsidérément, si je prétends que les dispositions morales d'un malade influent considérablement
 
 sur sa maladie et sur son retour à la bonne santé. La
 
@@ -837,29 +830,29 @@ temps que j'étais en danger. Il me semble que je le sens
 très bien à présent que je suis en convalescence. Et il
 me semble que c'est ici que les chrétiens sont désarmés, profondément faibles. Ceux qui ont parmi eux
 
-l'imagination un peu eflicace doivent se représenter la
+l'imagination un peu efficace doivent se représenter la
 
-- béatitude avec un élancement tel que, même avertis,
+béatitude avec un élancement tel que, même avertis,
 
 même le voulant, même y tâchant, ils doivent n'avoir
 
-de pas ce goût profond de la vie et de la santé qui est
+pas ce goût profond de la vie et de la santé qui est
 
 sans doute un élément capital de la longévité.
 
 — Oui, vous avez raison. Un bon chrétien doit manquer d'un certain attachement profond à la vie, animal,
 et je dirais presque d'un enracinement végétal. D'où
 
-è sans doute une certaine hésitation dans la défense la
+sans doute une certaine hésitation dans la défense la
 mieux intentionnée, une certaine incertitude, inexactitude et maladresse à la vie. D'ailleurs il ne me serait
 
 [p. 29] pas difficile de trouver dans le christianisme un remède
-à cela. Il est dit qu'il y aura peu d'élus, et si les chrétiens n'étaient pas présomptueux la peur de comparoir ne.
-les inciterait à reculer au plus loin qu'ils pourraient la
+à cela. Il est dit qu'il y aura peu d'élus, et si les chrétiens n'étaient pas présomptueux la peur de comparoir
+les inciterait à reculer au plus loin qu'ils pourraient
 l'heure de la mort. Mais beaucoup de chrétiens sont
 présomptueux. D'ailleurs une certaine épouvante, en
 même temps qu'elle veut échapper à la mort, peut affaiblir le malade jusqu'à le livrer inerte, au lieu qu'une
-certaine sécurité, en même temps qu'elle désire la mort, DO:
+certaine sécurité, en même temps qu'elle désire la mort,
 peut réconforter le malade et contribuer à son rétablissement. Vous voyez comme tout cela est toujours compliqué.Ily a toujours des croisements et des bifurcations.
 — Il y a toujours des croisements et des bifurcations
 dans nos passions et dans nos sentiments. Mais il me:
@@ -868,14 +861,12 @@ intérieures ou introduites qu'il peut de soi donner réponse à tout. Il embras
 ainsi les excès qui donnent réponse aux excès contraires, et il enveloppe aussi les tempéraments, qui
 donnent réponse à tous les excès, et il embrassait les
 excès, qui donnent réponse même à l'excès du tempérament. Il paraît à première vue aussi compliqué, aussi
-riche que la vie. Et c'est pour cela qu'il paraît souvent \4
+riche que la vie. Et c'est pour cela qu'il paraît souvent
 se suflire à lui-même. Il ne paraît se suffire à lui-même,
-citoyen, que par l'insuflisance de son exigence. Beau- )
-coup d'hommes se sont imaginé qu'il était toute une «
+citoyen, que par l'insuflisance de son exigence. Beaucoup d'hommes se sont imaginé qu'il était toute une «
 vie. Mais à peine est-il tout un monde. Et il n'est qu'un ‘#4
 semblant de la vie, une image grossière, une étrange
-combinaison d'infini déraisonnable et de vie assez ma- à
-lade. J'irai jusqu'à dire qu'il est une contrefaçon, une
+combinaison d'infini déraisonnable et de vie assez malade. J'irai jusqu'à dire qu'il est une contrefaçon, une
 malfaçon de la vie. Sous prétexte que ce qui n'est pas
 
 [p. 30] vivant est en général beaucoup moins complexe que ce
@@ -890,7 +881,7 @@ la maladie humaine et la mort, n'aimaient le martyre
 — souffrance, maladie et mort pour le témoignage —
 que pour s'introduire à la vie éternelle et ainsi à l'éternelle santé.
 — N'ayez pas peur, citoyen: citez le Polyeucte.
-Saintes douceurs du Ciel, adorables idées,
+— Je le citerai: Saintes douceurs du Ciel, adorables idées,
 Vous remplissez un cœur qui vous peut recevoir.
 De vos sacrés attraits les âmes possédées
 Ne conçoivent plus rien qui les puisse émouvoir.
@@ -900,7 +891,7 @@ Et l'heureux trépas que j'attends
 Ne nous sert que d'un doux passag'e
 Pour nous introduire au partage
 Qui nous rend à jamais contents.
-— Remarquez, docteur, car il esttemps de le dire, que
+— Remarquez, docteur, car il est temps de le dire, que
 ces chrétiens à qui je reproche d'avoir aimé ou bien
 reçu la maladie et la mort humaine admettaient
 aussi, admettaient surtout qu'il y eût une souffrance
@@ -931,28 +922,27 @@ Debout! les forçats de la faim.
 
 tout à fait ainsi, et sans nous laisser conduire aux seuls
 mots, mais en nous modelant sur la réalité, nous sommes solidaires des damnés éternels. Nous n'admettons
-pas qu'il y ait des hommes qui soient traités inhumainement. Nous n'admettons pas qu'il y ait des citoyens 5 ee:
+pas qu'il y ait des hommes qui soient traités inhumainement. Nous n'admettons pas qu'il y ait des citoyens
 qui soient traités inciviquement. Nous n'admettons pas
 qu'il y ait des hommes qui soient repoussés du seuil
 d'aucune cité. Là est le profond mouvement dont nous
 sommes animés, ce grand mouvement d'universalité qui
 anime la morale kantienne et qui nous anime en nos
 revendications. Nous n'admettons pas qu'il y ait une
-seule exception, que l'on ferme la porte au nez à per-
+seule exception, que l'on ferme la porte au nez [p. 32] à per-
 
-54% [p. 32] sonne. Ciel ou terre, nous n'admettons pas qu'il y ait
-Een des morceaux de la cité qui ne résident pas au dedans
-je rêves, ceux de nous qui rêvent, nous sommes aussi parPa faitement collectivistes en nos rêves et en nos désirs.
-48) que nous le sommes et dans nos actions et dans nos
+sonne. Ciel ou terre, nous n'admettons pas qu'il y ait
+des morceaux de la cité qui ne résident pas au dedans
+je rêves, ceux de nous qui rêvent, nous sommes aussi parfaitement collectivistes en nos rêves et en nos désirs.
+que nous le sommes et dans nos actions et dans nos
 enseignements. Jamais nous ne consentirons à un exil
-à prolongé de quelque misérable. A plus forte raison
+prolongé de quelque misérable. A plus forte raison
 ne consentirons-nous pas à un exil éternel en bloc.
 Ce ne sont pas seulement les événements individuels,
 particuliers, nationaux, internationaux, politiques et
 sociaux qui ont opposé la révolution socialiste à la
-réaction d'Église. Mais ces événements sont l'expres-
-sion et presque je dirais que cette opposition est le
-) à symbole d'une contrariété foncière invincible. L'imaa gination d'un exil est celle qui répugne le plus à tout
+réaction d'Église. Mais ces événements sont l'expression et presque je dirais que cette opposition est le
+symbole d'une contrariété foncière invincible. L'imagination d'un exil est celle qui répugne le plus à tout
 socialisme. Jamais nous ne dirons oui à la supposition,
 à la proposition de cette mort vivante. Une éternité
 de mort vivante est une imagination perverse, inverse.
@@ -963,7 +953,7 @@ humaine. «
 mais ceux que vous leur préférez. Pour que la cité de
 Thèbes résistât aux ravages de l'anarchie — déjà — le
 roi Créon avait jugé indispensable que la fraternelle et
-coupable Antigone füt enfermée vivante dans un cachot
+coupable Antigone fût enfermée vivante dans un cachot
 naturel,
 Avec des aliments en juste quantité
 Pour que sa mort ne puisse entacher la cité.
@@ -976,13 +966,14 @@ croyais avoir. Il n'y en avait pas.
 présomptueux. Je croyais bien avoir un Sophocle. Je
 me rappelle celui que j'avais au collège, un vieux bouquin mince cartonné en papier marbré, une vieille et
 mauvaise édition que je lus passionnément. Depuis j'ai
-un souvenir si présent du texte grec, une représentation ‘+4
+un souvenir si présent du texte grec, une représentation
 si nette que je croyais avoir le texte même sur quelque
-planche de ma bibliothèque. 5°
-— Vos souvenirs si présents ne vous permettraient ‘RES
+planche de ma bibliothèque.
+— Vos souvenirs si présents ne vous permettraient
 seulement pas de me faire de mémoire une citation
-correcte. —
-Un bon souvenir ne vaut pas un bon texte. Quand 0 à
+correcte. — Il est vrai.
+—
+Un bon souvenir ne vaut pas un bon texte. Quand
 vous irez à Paris vous achèterez pour quelques sous une 110 nt,
 petite édition classique nouvelle. —
 Je n'y manquerai pas. Ne confondons pas, docteur:
@@ -992,8 +983,7 @@ opérations distinctes. Les identifier supposerait que la
 représentation d'une statue est une petite statue et que
 la représentation d'un texte est un petit texte. Beaucoup
 d'anciens se le sont représenté communément. Mais
-nous avons renoncé à ces psychologies un peu enfantines. Souvent je préfère la représentation que j'ai à ÿ. te
-lobjet lui-même, ce qui revient à dire que je préfère la 2120
+nous avons renoncé à ces psychologies un peu enfantines. Souvent je préfère la représentation que j'ai à l'objet lui-même, ce qui revient à dire que je préfère la 2120
 représentation que j'ai dans ma mémoire, l'image où;.
 tous mes souvenirs ont travaillé, à la nouvelle pré-! 1800
 sentation que j'aurais. Mais si vous préférez les textes, 1794
@@ -1006,7 +996,7 @@ librairie et d'édition, 17, rue Cujas.
 — Pour beaucoup de raisons que je vous donnerai
 plus tard, docteur, mais surtout parce que cette maison
 est, à ma connaissance, la première et la seule coopérative de production et de consommation qui travaille
-l'industrie et au commerce du livre. En attendant que
+à l'industrie et au commerce du livre. En attendant que
 nous ayons le texte original, conientons-nous, docteur,
 de ce que nous avons: Antigone mise à la scène française par Paul Meurice et Auguste Vacquerie, et nous
 
@@ -1055,40 +1045,41 @@ Allons! exécutez mon ordre souverain:
 Qu'on la porte sur l'heure au caveau souterrain
 Et, là, laissez-la seule et fermez-en l'entrée.
 Puis, qu'elle y meure! ou bien qu'elle y vive enterrée!
-Nous r'aurons pas sur nous son sang. Mais que ses yeux
+Nous n'aurons pas sur nous son sang. Mais que ses yeux
 N'aient plus désormais rien à voir avec les cieux!
 Antigone se lamente, et l'expression de sa lamentation même est à la fois païenne avec des indications
 Tombeau! mon lit de noce! O couche souterraine
-Où la mort pour la nuit éternelle mentraîine!
+Où la mort pour la nuit éternelle m! entraîne!
 Et le chœur lui rappelle fort opportunément que ce
 genre de supplice, que vous ne m'empêcherez pas de
 considérer comme une esquisse de l'enfer, avait souvent été infligé à de grands personnages
 Tu n'es pas la première
 Qui perdit la lumière
 
-[p. 37] Nouvelle réflexion salutaire et nouvel et derniere
+Et la vie à la fois. 35
+
+[p. 37] Nouvelle réflexion salutaire et nouvel et dernier
 exemple :
 Sur la rive traîtresse
 à En proie à tous les vents
-‘à La marâtre effrénée
-Des deux fils de Phinée Hu:
+La marâtre effrénée
+Des deux fils de Phinée
 Les enterra vivants.
 Et leur mère, 6 ma fille,: EVER
 D'Érechthée! et ses jeux,
-Borée étant son père, hoc
-fix Affrontaient le tonnerre ‘ke
-A Sur les monts orageux!
-pas Sur la glace, intrépide
+Borée étant son père.
+Affrontaient le tonnerre
+Sur les monts orageux!
+Sur la glace, intrépide
 Et fière et plus rapide 71160
-Qu'un cheval furieux 1780
-é Elle allait sans rien craindre. va
+Qu'un cheval furieux
+Elle allait sans rien craindre.
 La Parque sut atteindre
 Cette fille des Dieux! nu:
 Antigone sort.
-Eat Mon ami ces vers lyriques de messieurs Paul Meurice “4
+Mon ami ces vers lyriques de messieurs Paul Meurice
 et Auguste Vacquerie ne valent pas les stances de Pierre
-Corneille. Vous connaissez les causes de cette impa- (2
-rité. Messieurs Paul Meurice et Auguste Vacquerie ne
+Corneille. Vous connaissez les causes de cette imparité. Messieurs Paul Meurice et Auguste Vacquerie ne
 sont ou n'étaient pas des poètes comparables à l'ancien
 
 [p. 38] Pierre Corneille. D'ailleurs il est plus difficile de traduire en poète que de donner, de produire, soi-même,
@@ -1097,27 +1088,25 @@ redoutables quand elles étaient chantées à la scène, et
 qu'elles étaient accompagnées.
 — Je les entendis, docteur, au temps que j'étais
 jeune. Les lamentations harmonieuses d'Antigone et
-les läches consolations harmonieuses du chœur me
+les lâches consolations harmonieuses du chœur me
 paraissaient redoutables, mais nullement épouvantables
 comme les imaginations de l'enfer chrétien. Jamais les
 païens, qui aimaient la vie et la beauté, n'ont pu ni
-voulu réussir à de telles épouvantes. II faut qu'il y ait
+voulu réussir à de telles épouvantes. Il faut qu'il y ait
 au fond du sentiment chrétien une épouvantable complicité, une hideuse complaisance à la maladie et à la
 mort. Vous ne m'en ferez pas dédire.
 
 — Les lamentations antiques et les consolations du
-chœur vous paraïissaient harmonieuses représentées sur
+chœur vous paraissaient harmonieuses représentées sur
 la scène aux Français. Nul doute qu'elles ne fussent
 harmonieuses représentées devant les Athéniens. Mais
 j'ai peur que dès ce temps-là, mon ami, la maladie et
-la souffrance, la mort et l'exil ne fussent pas harmo-
-
-- nieux aux misérables qui les enduraïent dans la réalité.
+la souffrance, la mort et l'exil ne fussent pas harmonieux aux misérables qui les enduraïent dans la réalité.
 Il y a loin de la douleur tragique aux laideurs de la
 réalité. Vous n'avez pas oublié toutes les horreurs de
 l'histoire ancienne, les horreurs barbares, que les Hellènes ont connues, et, aussi, les horreurs helléniques,
-les haïnes et les guerres civiles parmi les cités et dans
-les cités, les massacres les ravages, puis la haïne
+les haines et les guerres civiles parmi les cités et dans
+les cités, les massacres et les ravages, puis la haine
 et la guerre des pauvres et des riches, les tyrannies, les
 oligarchies et les démagogies, et, déjà, la triste résignation dure d'Hésiode. Non, mon ami, je ne suis pas
 
@@ -1131,11 +1120,10 @@ n'allez pas non plus m''instituer une cité antique identique au moyen âge de l
 espèce de métaphysique, je suis bien forcé d'accepter
 qu'il y a eu un génie antique et un génie chrétien et que
 le génie chrétien est à beaucoup d'égards différent du
-génie antique. Cela étant admis, je prétends, et je main-
-ù tiens, et je maintiendrai toujours que le génie chrétien
+génie antique. Cela étant admis, je prétends, et je maintiens, et je maintiendrai toujours que le génie chrétien
 est beaucoup plus favorable à toute maladie. Quand
 nous disons que l'Église catholique est opposée au
-cialisme — et c'est cela qui rend si délicate la situation
+socialisme — et c'est cela qui rend si délicate la situation
 des socialistes chrétiens sincères, très peu nombreux en+
 France — nous n'entendons pas seulement par là qu'elle
 veut tenir des militants exilés des biens de ce monde
@@ -1162,20 +1150,20 @@ que nous avons de ce que nous voulons à l'égard de la
 [p. 40] maladie et de la mort à l'idée que les chrétiens ont de
 ce qu'ils croient aux mêmes égards. Leur épouvante me
 tient à l'âme. Il n'y a pas seulement, des catholiques
-nous, la distance d'une imagination vaine à une sincère
+à nous, la distance d'une imagination vaine à une sincère
 critique universelle; cela ne serait rien en comparaison.
 Een, d'une imagination perverse à une raison modeste amie
-de la santé. J'ai pensé beaucoup à cela pendant plu418 sieurs années que mes amis Marcel et Pierre Baudouin
+de la santé. J'ai pensé beaucoup à cela pendant plusieurs années que mes amis Marcel et Pierre Baudouin
 travaillaient à un drame en trois pièces qu'ils finirent
 d'écrire en juin 1897 et que les imprimeurs finirent primer en décembre de la même année.
-F. — Au revoir, mon ami, me dit le docteur, et portezST vous bien. Je reviendrai vous voir encore une fois, car je
+— Au revoir, mon ami, me dit le docteur, et portezST vous bien. Je reviendrai vous voir encore une fois, car je
 sais les honneurs que les gens bien portants doivent aux
 convalescents. Puis c'est vous qui reviendrez chez moi.
-À — Car je sais les honneurs que les simples citoyens
-doivent aux morälistes. Revenez vite, monsieur l'hoELA norable, revenez bientôt.
+— Car je sais les honneurs que les simples citoyens
+doivent aux moralistes. Revenez vite, monsieur l'honorable, revenez bientôt.
 — Je ne saurais, car j'ai beaucoup de commissions
 ) faire à Paris.
-4 3 — Hâtez-vous, monsieur le commissionnaire, hâtezvous, car j'attends mon cousin.
+— Hâtez-vous, monsieur le commissionnaire, hâtezvous, car j'attends mon cousin.
 — Qui donc ce cousin?
 . — Et quand mon cousin est là, docteur, on ne peut
 plus causer tranquille. Mon cousin n'aimera pas beaucoup les lenteurs et les longueurs de nos dialectiques
@@ -1195,7 +1183,7 @@ plus commodément qu'il est grand et fort, haut en?
 métier ouvrier fumiste.
 — Ouvrier fumiste ? —
 Ouvrier fumiste. Comme le nom l'indique, il travaille à tous les appareils qui produisent de la fumée,
-aux cheminées, poêles, fourneaux et calorifères. ne
+aux cheminées, poêles, fourneaux et calorifères. Il ne
 vient nullement à Paris, comme un lecteur astucieux
 pourrait l'en soupçonner faussement, pour introduire
 quelque variété en nos débats. Car nous n'avons que
@@ -1246,13 +1234,12 @@ serrurier, tôlier, et non pas seulement pur fumiste. [p. 43] Au-
 dacieux, et téméraire même: ainsi le veut le métier.
 Les fumistes sont encore plus téméraires que les couvreurs, puisque les cheminées sont plus hautes que les
 toits. D'ailleurs ce qui nous semble témérité chez eux
-est une espèce particulière de sérénité, une accoutumanceé à demeurer dans les hauteurs. IL aime à causer.
+est une espèce particulière de sérénité, une accoutumance à demeurer dans les hauteurs. IL aime à causer.
 Vous parlez à lui, vous allez, vous allez, vous parlez devant lui. Enfin à un mot, à un geste, vous vous apercevez qu'il vous faisait poser, qu'il vous faisait marcher,
 qu'il faisait la bête, qu'il savait parfaitement ce
 qu'il vous a fait dire. C'est une espèce d'humeur qui m'a
 semblé très fréquente parmi les ouvriers, au moins en
-cette province, en particulier parmi les ouvriers du bä-
-timent. Les ouvriers du bâtiment sontnaturellement des
+cette province, en particulier parmi les ouvriers du bâtiment. Les ouvriers du bâtiment sont naturellement des
 faiseurs de palabres, des organisateurs de conférences.
 La place publique et la rue leur est naturelle. Beaucoup
 de blague, souvent de bonne blague, surtout de blague
@@ -1264,7 +1251,7 @@ en livraisons identiques, parce que l'éditeur est le même,
 c'est encore du Rouff. Mon cousin lit tout cela en mangeant, à déjeuner, lit la Petite République et croit assez
 que c'est arrivé, lit ses livraisons et sait parfaitement
 que ce n'est pas arrivé, lit son Histoire et croit tout
-fait que cela est arrivé. Mon cousin est un socialiste
+à fait que cela est arrivé. Mon cousin est un socialiste
 classé. Il vient me demander compte.
 — Vous demander compte?
 
@@ -1278,7 +1265,7 @@ ce groupe au futur ancien Congrès général des Organisations Socialistes Fran�
 Conseil national veillait. Survint le bon guesdiste, le
 fidèle dûment recommandé. Le groupe eut une seconde
 réunion, beaucoup plus régulière que la première, procéda ensuite à un second vote, beaucoup plus régulier
-que le premier. La minorité me demeura fidèle. Mais la -
+que le premier. La minorité me demeura fidèle. Mais la
 majorité me renia. Mon cousin, ayant été de la minorité,
 prétend que je fus moralement son délégué au Congrès.
 — Je ne sais pas bien ce que c'est qu'un délégué moral.
@@ -1310,8 +1297,7 @@ ennemis déclarés, et l'on n'eut égard ni à ses récusations
 ni à ses défenses; on lui refusa même de venir en personne dire ses raisons. Quoique par les statuts les moines
 ne doivent pas se trouver dans les assemblées au
 nombre de plus de huit, il s'y en trouva toujours plus de
-quarante, et pour empêcher ceux de M. Arnauld [c'est-à-
-dire les amis, les partisans d'Arnauld] de dire tout ce pee
+quarante, et pour empêcher ceux de M. Arnauld [c'est-à-dire les amis, les partisans d'Arnauld] de dire tout ce
 qu'ils avaient préparé pour sa défense, le temps que
 chaque docteur devait dire son avis fut limité à une
 demi-heure. On mit pour cela sur la table une clepsydre,
@@ -1321,18 +1307,16 @@ occasions que honteuse dans son origine, et qui, au rapport du cardinal Palavici
 concile. Enfin, dans le dessein d'ôter entièrement la
 liberté des suffrages, le chancelier Séguier, malgré son
 grand âge et ses incommodités, eut ordre d'assister
-toutes ces assemblées.
+à toutes ces assemblées.
 Près de quatre-vingts des plus célèbres docteurs,
 voyant une procédure si irrégulière, résolurent de s'abEE MES Mens Au
 [p. 46] senter, et aimèrent mieux sortir de la Faculté que de
 
-4; souscrire à la censure. M. de Launoy même, si fameux
+souscrire à la censure. M. de Launoy même, si fameux
 
 par sa grande érudition, quoiqu'il fit profession publique
 
-d'être sur la grâce d'un autre sentiment que saint Au-
-
-gustin, sortit aussi comme les autres, et écrivit contre.
+d'être sur la grâce d'un autre sentiment que saint Augustin, sortit aussi comme les autres, et écrivit contre.
 la censure une lettre où il se plaignait avec beaucoup
 
 de force du renversement de tous les privilèges de la
@@ -1347,21 +1331,20 @@ une Histoire de Port-Royal qu'il a laissée en manuscrit,
 
 et qu'on a placée depuis dans ses œuvres. M. Havet
 
-y. nous a donné cet exposé au commencement des remarnas ques sur la première provinciale. Quand le gouvernement et le pape étaient d'accord, on ne tenait pas
+nous a donné cet exposé au commencement des remarques sur la première provinciale. Quand le gouvernement et le pape étaient d'accord, on ne tenait pas
 
 compte de la règle faite contre les moines.
 [p. 47] LA DERNIÈRE PRÉPARATION
 La Petite République du dimanche 15 octobre publiait
-du Comité d'entente la circulaire préparatoire au "0
-Congrès général des Organisations Socialistes Fran-;
-çaises. Cette circulaire de convocation est reproduite à
+du Comité d'entente la circulaire préparatoire au
+Congrès général des Organisations Socialistes Françaises. Cette circulaire de convocation est reproduite à
 la page du Compte rendu sténographique officiel.
 La Petite République du dimanche 22 octobre publiait
 la note suivante: (TER
-Congrès général socialiste à,
+Congrès général socialiste
 Demande a été faite par les délégués du P. O. S. R. de
 l'inscription au procès-verbal presse du vote contraire à
-l'article 4 du titre de la circulaire d'invitation au Congrès, ris
+l'article 4 du titre de la circulaire d'invitation au Congrès,
 émis par eux à la séance du comité d'entente du 12 octobre.
 Néanmoins les délégués du P. O. S. R. ont avec l'unanimité
 des délégués des autres organisations voté l'ensemble de la À LIRE
@@ -1370,13 +1353,13 @@ Congrès.
 La Petite République du vendredi 17; novembre publiait
 la note et la communication suivantes: Ah
 Nous recevons de l'Agglomération bordelaise du Parti
-ouvrier français le document suivant que nous nous [p. 48] empressons d'insérer. Sur la question de l'unité socialiste il
+ouvrier français le document suivant que nous nous [p. 48] pressons d'insérer. Sur la question de l'unité socialiste il
 nous semble qu'on peut sans péril aller dès maintenant un
 peu plus loin que ne le disent nos amis. Mais ce n'est qu'une
 nuance: et il nous paraît que l'ensemble du problème est
 très nettement posé. Les socialistes de Bordeaux donnent
 un excellent exemple en étudiant avec soin, dès aujourd'hui,
-les questions qui seront débattues au Congrès. Si les grouj pements socialistes délibèrent partout avec le même zèle
+les questions qui seront débattues au Congrès. Si les groupements socialistes délibèrent partout avec le même zèle
 sur les problèmes à résoudre, le Congrès exprimera la pensée vraie et profonde de tout le prolétariat organisé.
 JEAN JAURÈS
 Le Congrès général des Organisations Socialistes Françaises
@@ -1387,17 +1370,17 @@ pris les décisions suivantes relativement au mandat à donner à ses
 délégués au Congrès général du 3 décembre.
 
 1— La lutte des classes et la conquête des pouvoirs publics.
-Dans quelle mesure, et conformément au principe de la
+a) Dans quelle mesure, et conformément au principe de la
 latte de classe, base même de l'organisation du Parti, celuici peut-il participer au pouvoir dans la commune, le département et l'État?
 
 Voies et moyens pour la conquête du pouvoir. Action
 politique {électorale ou révolutionnaire). Action économique
 
-RésoLUTION. — La lutte des classes, étant le facteur
+RésoLUTION. — a) La lutte des classes, étant le facteur
 essentiel de toute l'évolution historique de l'humanité, est
 nécessairement la base indiscutable de l'organisation du
 
-Si l'adhésion formelle à ce principe fondamental [p. 49] détermine positivement l'objectif que les socialistes ont le devoir
+Parti socialiste. Si l'adhésion formelle à ce principe fondamental [p. 49] détermine positivement l'objectif que les socialistes ont le devoir
 primordial de ne jamais perdre ni laisser perdre de vue en
 aucun cas, il ne s'ensuit pas nécessairement que la lutte
 des classes, elle-même, dans ses phases multiples et successives, soit réduite à une forme unique et à une méthode
@@ -1409,8 +1392,7 @@ l'introduction constante et incessante des militants socialistes dans tous les p
 communaux, départementaux, législatifs ou gouvernementaux, — puisse toujours être avantageuse pour la meilleure
 utilisation de ces pouvoirs au profit de la lutte des classes
 et du mouvement socialiste, soit en atténuant la résistance
-qu'ils opposent à l'extension de ce mouvement, soit en réa- à
-lisant toutes réformes susceptibles de mieux armer et
+qu'ils opposent à l'extension de ce mouvement, soit en réalisant toutes réformes susceptibles de mieux armer et
 encourager le prolétariat dans sa lutte contre la société
 capitaliste.
 Ce qui importe dans tous les cas, c'est que cette introduction des socialistes dans les pouvoirs publics soit entourée
@@ -1432,11 +1414,10 @@ circonstance politique où économique, pouvant la faciliter
 ou l'accélérer.
 
 S'il faut souhaiter par-dessus tout, dans l'intérêt même de
-la classe prolétaire comme de l'humanité, que les événements ne conduisent pas le peuple à l'emploi d'autres pro-.
-cédés que ceux pacifiques, — tels l'action électorale et le
+la classe prolétaire comme de l'humanité, que les événements ne conduisent pas le peuple à l'emploi d'autres procédés que ceux pacifiques, — tels l'action électorale et le
 libre développement des associations ouvrières politiques et
 économiques, — nul ne peut avoir le droit de priver
-l'avance le prolétariat du bénéfice des procédés révolutionnaires que les circonstances historiques pourraient lui offrir
+à l'avance le prolétariat du bénéfice des procédés révolutionnaires que les circonstances historiques pourraient lui offrir
 pour son affranchissement.
 
 Le parti socialiste, après avoir affirmé et justifié le but
@@ -1458,13 +1439,13 @@ RÉSOLUTION. — Au milieu de la grande lutte des classes
 qui domine tout le problème social, — et qui fait une nécessité inéluctable au prolétariat d'être constitué en un parti
 de classe distinct de tous les partis bourgeois quels qu'ils
 soient et quelles que soient les divergences politiques, philosophiques ou autres qui les caractérisent entre eux, — il
-peut arriver des cas où les conséquences de certains conflils
+peut arriver des cas où les conséquences de certains conflits
 particuliers entre des fractions bourgeoises ne soient pas
-indifférentes au prolétariat etau parti socialiste au point de
+indifférentes au prolétariat et au parti socialiste au point de
 vue de l'existence et du maintien de certaines conditions
 
 [p. 51] politiques ou sociales utiles à leur développement, telles que
-à la forme républicaine du gouvernement, la laïcité de l'enseignement et des fonctions publiques, la subordination du
+la forme républicaine du gouvernement, la laïcité de l'enseignement et des fonctions publiques, la subordination du
 pouvoir militaire au pouvoir civil, l'égalité légale descitoyens
 sans distinction de races, le droit d'association et de réunion,
 la liberté de la presse, etc.
@@ -1476,7 +1457,7 @@ pressant.
 
 L'affaire Dreyfus avait déterminé une de ces circonstances
 tragiques où le soulèvement de toutes les forces de réaction
-coalisées pouvait mettre en péril les libertés acquises par 1]
+coalisées pouvait mettre en péril les libertés acquises par
 la société démocratique et laïque issue de la Révolution
 française et des révolutions successives, et la République
 elle-même.
@@ -1495,7 +1476,7 @@ Direction et contrôle par le Parti des divers éléments
 d'action, de propagande et d'organisation.
 
 RésoLUTION. — Le rassemblement des diverses fractions
-socialistes en un seul Parti socialiste compact discipliné,
+socialistes en un seul Parti socialiste compact et discipliné,
 dont l'unité d'organisation et d'action rendrait la puissance
 invincible, est dans les vœux de tous les socialistes sans
 distinction d'école. Et tout doit être franchement fait pour y
@@ -1532,7 +1513,7 @@ catégoriquement adhéré au minimum théorique ayant servi
 
 de base au Congrès général des organisations socialistes
 
-- françaises, à savoir
+françaises, à savoir
 
 Entente internationale des travailleurs organisés en
 parti de classe pour la conquête du pouvoir et la socialisation des moyens de production et d'échange, c'est-
@@ -1544,8 +1525,7 @@ Nul journal ne devrait pouvoir être considéré comme organe du parti socialist
 
 [p. 53] le contrôle du Comité Directeur, quant à la marche théorique et politique.
 Le Comité Directeur devrait avoir pour fonction principale et permanente de préparer méthodiquement la propagande et l'organisation socialiste dans toutes les circonscriptions de France sans aucune exception, avec le concours
-de tous les conférenciers et élus socialistes mis à sa dispo- )
-sition dans leur ensemble.
+de tous les conférenciers et élus socialistes mis à sa disposition dans leur ensemble.
 Pour copie conforme
 Le Président de séance, Le Secrétaire,
 Les documents et les renseignements afférents à la
@@ -1564,7 +1544,7 @@ si l'on veut bien saisir la continuation du débat, inter-
 — Un fort volume de 502 pages, broché, 4 francs.
 
 [p. 54] caler quelques documents, qui ne pouvaient figurer au
-La Petite République datée du jeudi 7 décembre,
+Compte rendu officiel: La Petite République datée du jeudi 7 décembre,
 paraissant la veille mercredi 6, publiait les notes suivantes, rédigées sans doute au dernier moment
 Après l'article de Jaurès:
 
@@ -1576,7 +1556,9 @@ par surprise à une heure du matin un vote décisif sans
 que la commission spéciale se fût même réunie. (1)
 
 La manœuvre a échoué: elle ne fera pas de bien
-ses auteurs dans le pays socialiste.
+à ses auteurs dans le pays socialiste.
+
+J. J.
 
 UNE PROTESTATION
 
@@ -1599,8 +1581,7 @@ adjoint de Lille, et le citoyen Constans, maire de Montluçon,
 une expédition à l'assaut de la tribune.
 
 [p. 55] ont demandé que la commission soit saisie de tous les projets: et les nombreux élus du Parti ouvrier dont les noms
-suivent se sont associés à cette demande par la protesta- à
-tion ci-après.
+suivent se sont associés à cette demande par la protestation ci-après.
 Comme on le voit, ceux qui veulent ôter au Congrès le
 sang-froid nécessaire et le précipiter dans les pires aventures jouent un jeu aussi dangereux pour eux-mêmes que
 pour le socialisme.

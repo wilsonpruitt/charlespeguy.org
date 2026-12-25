@@ -77,7 +77,7 @@ sonore et chère langue de la Terre d'Oc.
 J'avais alors de huit à dix ans, je crois. Aniane, ce
 vieux bourg du Bas-Languedoc, fondé par saint Benoît
 au temps de l'antique empereur « à la barbe florie
-grandes affections, Aniane avait, à cet âge de ma libre
+», Aniane, ce bourg où je suis né et où j'ai encore tant de grandes affections, Aniane avait, à cet âge de ma libre
 et choyée enfance, M. Lassalle pour instituteur.
 
 « Lou mestré » (le maître) ou encore « nostré moussu »
@@ -88,7 +88,7 @@ avantageux, en ce riche pays de vignobles et d'oliviers,
 où commence la fertile plaine de l'Hérault.
 
 Certes, M. Lassalle n'était point un éducateur d'élite,
-le parangon des instituteurs. Peu préoccupé d'innovations pédagogiques, il savaitle train-train de son métier
+le parangon des instituteurs. Peu préoccupé d'innovations pédagogiques, il savait le train-train de son métier
 et employait les vieilles méthodes: un routinier, si
 l'on veut, et d'esprit très étroit, comme on le verra par
 la suite.
@@ -102,7 +102,7 @@ qu'à notre jugement, il avait cependant une certaine
 [p. 7] expérience, savait nous faire travailler dur et nous
 obligeait à apprendre par cœur nos leçons sans escamoter une seule syllabe. Bronchaït-on seulement trois
 fois, pas une de plus, au cours d'une récitation, il avait
-une facon de nous regarder en dessous qui nous donnait
+une façon de nous regarder en dessous qui nous donnait
 le frisson et nous faisait, tout penauds, regagner notre
 place, sans chercher aucune excuse ou échappatoire.
 La tête entre les mains, on plongeait aussitôt le nez
@@ -123,7 +123,7 @@ grise entouraient, comme d'un croissant, sa bouche
 mince et son menton carré; au fond de ses yeux caves,
 sous la broussaille épaisse des sourcils, brillait un
 regard acéré, dur et implacable, qui nous tenait, immobiles, durant la classe, et aux heures de colère, nous
-fascinait comme l'œïl du milan une couvée de tremblants oisillons.
+fascinait comme l'œil du milan une couvée de tremblants oisillons.
 
 M. Lassalle parlait peu et d'une voix grêle mais
 sévère, afin de ménager ses bronches fatiguées. Il est
@@ -158,7 +158,7 @@ sous la longue lévite noire lustrée aux coudes.
 — Le voilà bien, — sifflait-il, les dents serrées, de sa
 voix tranchante et sèche comme sa personne, — le
 voilà bien votre maudit, votre abhorré, votre satané
-patois! Je metue à vous apprendre notre belle langue
+patois! Je me tue à vous apprendre notre belle langue
 française. Et c'est là ce que j'obtiens: un charabia de
 bohémiens, de caraques, comme vous dites. Oui ou
 non, êtes-vous Français ou Iroquois?
@@ -169,7 +169,7 @@ il nous médusait à nos places.
 — Petits malheureux, — reprenait-il, tandis que des
 trémulations de pitié faisaient chevroter sa voix
 blanche, — petits malheureux que vous êtes! pourquoi
-vous obstiner à user de cet horrible, de cet infâme -
+vous obstiner à user de cet horrible, de cet infâme
 
 [p. 9] patois! Mais c'est ainsi que parlent les charretiers,
 
@@ -184,7 +184,7 @@ faire mieux comprendre, — M. Lassalle, lui, ne se servait que de tournures et 
 Il aurait cru déchoir que de s'adresser en languedocien,
 même aux bonnes vieilles femmes de chez nous,
 lesquelles aussi le comprenaient à grand peine et,
-souvent, dodelinaient de la tête au « moussu pour
+souvent, dodelinaient de la tête au « moussu », pour
 toute réponse.
 
 Quant à moi, les réflexions que je roulais dans ma
@@ -204,7 +204,7 @@ enfants des riches parlaient français — un français souvent douteux, certes!
 villageois, très désireux de voir leur progéniture leur
 faire honneur, professaient, devant leurs fils et leurs
 
-[p. 10] filles, l'étrange mépris, le dédaïin, comique parfois,
+[p. 10] filles, l'étrange mépris, le dédain, comique parfois,
 ridicule toujours, de cette langue déchue, dont pourtant
 ils usaient uniquement eux-mêmes! Si bien que, par
 vanité, quoique à contre-cœur, je m'évertuais tout le
@@ -231,7 +231,7 @@ sonorités musicales qui, de l'aube à la nuit, résonnaient dans tout le villag
 
 Cette impuissance, cet entêtement que M. Lassalle
 croyait volontaire, l'exaspérait. Il était furieux de voir
-que ses recommandations étaient perdues, qu'il prêchaït, comme il disait, dans le désert et que, par suite,
+que ses recommandations étaient perdues, qu'il prêchait, comme il disait, dans le désert et que, par suite,
 nos devoirs de rédaction ne s'amélioraient point.
 
 Coûte que coûte, il voulait expurger les conversations
@@ -320,8 +320,8 @@ congé, à n'importe quel moment enfin.
 Qui cherche, trouve, dit le proverbe. M. Lassalle, à
 force de chercher, finit par trouver.
 
-Un matin, en arrivant dans la cour de l'école, nous le
-vimes se promener dans une allée de son jardinet, l'air
+II Un matin, en arrivant dans la cour de l'école, nous le
+vîmes se promener dans une allée de son jardinet, l'air
 tout rayonnant. Il se frottait souvent et vigoureusement les mains de satisfaction, tout en surveillant d'un
 regard oblique mais joyeux nos ébats bruyants. Chose
 extraordinaire, il pénétra dans sa classe, le moment de
@@ -359,10 +359,10 @@ l'entendit marmonner:
 Nos cœurs avaient, toute la matinée, joui d'une parfaite et si douce quiétude, mais quel sombre réveil!
 
 Vers onze heures, au moment béni de prendre notre
-volée comme les moineaux de la cour, nous eùmes
+volée comme les moineaux de la cour, nous eûmes
 enfin le mot de l'énigme. Déjà, nous nous préparions à
-eniler le bras dans les courroies de nos « cartables
-lorsque M. Lassalle nous retient d'un geste sur nos
+enfiler le bras dans les courroies de nos « cartables
+», lorsque M. Lassalle nous retient d'un geste sur nos
 bancs et fixe sur nous son regard joyeux, mais d'une
 acuité de plus en plus gênante. Sans savoir pourquoi,
 une angoisse inexplicable contracte ma gorge comme à
@@ -373,7 +373,7 @@ encore un petit mot à vous dire... ce ne sera pas long.
 
 On fait silence, oh! un silence gros de l'appréhension
 d'un péril inconnu et d'autant plus redoutable. Tous
-nous devinons qu'il va se passer une chose extraordipaire, menaçante pour notre tranquillité.
+nous devinons qu'il va se passer une chose extraordinaire, menaçante pour notre tranquillité.
 
 [p. 15] Debout sur son estrade, M. Lassalle vient d'introduire ses doigts longs et osseux dans la poche de son
 gilet. Puis d'un geste sec et triomphant, il lève la main
@@ -389,7 +389,7 @@ aux creux, rend imprécis les traits élimés du souverain.
 Lentement, dans l'attitude hiératique de l'officiant
 montrant l'ostensoir aux fidèles agenouillés, M. Lassalle
 promène sa main de droite à gauche, de gauche à
-droite, et, en même temps, il aux commissures de
+droite, et, en même temps, il a, aux commissures de
 ses lèvres minces, un tel sourire goguenard que, sans
 comprendre encore, mon petit cœur se serre d'effroi.
 
@@ -487,7 +487,7 @@ l'école, on le devine. D'autant plus que M. Lassalle, ne
 nous laissant pas de répit, s'était empressé de nous dire:
 
 — J'ai remis, tout à l'heure, en secret, une autre
-médaille que celie-ci à l'un de vos camarades que j'estime. Allez donc, méfiez-vous et ne péchez plus. Je
+médaille que celle-ci à l'un de vos camarades que j'estime. Allez donc, méfiez-vous et ne péchez plus. Je
 serai sans pitié pour les coupables! Lundi prochain,
 je m'occuperai de cela.
 
@@ -512,7 +512,7 @@ le condisciple ennemi n'était pas là, on n'en éprouvait
 Anxieusement on regardait autour de soi, quitte à
 pousser un cri de bonheur, si rien ne sortait des
 poches environnantes. Si, au contraire, l'un de nous
-était pris ainsi, il nous demandaiït le secret, sur un ton
+était pris ainsi, il nous demandait le secret, sur un ton
 de prière, secret que nous lui gardions d'ailleurs, le
 plus souvent pour le malin plaisir d'en voir d'autres
 attrapés à leur tour. Alors il se hâtait de nous quitter
@@ -546,8 +546,8 @@ en dehors du bourg et longeant le ruisseau qui, après
 [p. 20] avoir côtoyé des prés et des jardins potagers, traverse
 Aniane et le divise en deux parties inégales, le bourg
 proprement dit et le quartier de Régagnas. La Brèche
-est une promenade fréquentée, le soir, par les amoureux, qui peuvent s'y aimer en toute tranquillité. Dans À
-la journée, elle est le rendez-vous de prédilection des à
+est une promenade fréquentée, le soir, par les amoureux, qui peuvent s'y aimer en toute tranquillité. Dans
+la journée, elle est le rendez-vous de prédilection des
 vieilles gens: encaissée entre le mur de ronde de la
 maison centrale et un monticule planté de pins et de
 grands arbres, appelé le Bosquet, elle est bien exposée,
@@ -562,15 +562,14 @@ ombreuses du Bosquet. Mais, malgré tant de précautions, une fois installés l�
 nous ne parlions qu'à voix basse, craignant de déceler
 notre présence et ayant toujours l'oreille tendue. Parmi
 les fourrés où s'enchevêtrent les arbustes, les ronces
-et les plantes grimpantes qui croissent entre les füts!
-sveltes des pins, mille bruits frémissaient: froissement à
+et les plantes grimpantes qui croissent entre les fûts!
+sveltes des pins, mille bruits frémissaient: froissement
 de feuilles sous l'envol d'un oiseau, éboulis de gravier
-sur les talus, ou bris sec de branchettes sous la fuite il
-d'un lapin qu'effarouche une ombre. Tous ces frémissements des buissons et des verdures nous alarmaient, il
-nous jetaient en des transes, car nous redoutions tou- À
-jours de voir brusquement émerger d'un massif le museau narquois d'un camarade à l'affût et d'entendre sa
+sur les talus, ou bris sec de branchettes sous la fuite
+d'un lapin qu'effarouche une ombre. Tous ces frémissements des buissons et des verdures nous alarmaient,
+nous jetaient en des transes, car nous redoutions toujours de voir brusquement émerger d'un massif le museau narquois d'un camarade à l'affût et d'entendre sa
 voix guignonnante nous crier
-— Voilà la médaille pour toi. à
+— Voilà la médaille pour toi.
 
 [p. 21] Ce n'était donc qu'après un moment d'anxieuse
 attente que nous revenions à nos jeux et que nous
@@ -643,7 +642,7 @@ nos petits cerveaux. Quelle grèle, quelle avalanche de
 pensums, sur le coup de dix heures! D'avance, on en
 avait la chair de poule. Et jusqu'à dix heures, les
 timides, pris la veille en train de patoiser, haletaient
-dans l'aitente de ce qui allait se passer.:
+dans l'attente de ce qui allait se passer.:
 
 Les mouches avaient beau, taquines, voleter sur nos
 pupitres, se percher sur notre nez, vrombir à nos
@@ -655,11 +654,11 @@ bleu et la lâcher ensuite, empanachée ainsi à rebours,
 dans le recueillement de la salle de classe, alors que le
 maître avait le dos tourné.
 
-Dix heures sonnaïent. M. Lassalle gravissait, solennel, les degrés de l'estrade. Une sueur froide perlait;
+Dix heures sonnaient. M. Lassalle gravissait, solennel, les degrés de l'estrade. Une sueur froide perlait;
 aussitôt à nos fronts, un silence religieux s'établissait.
 C'était l'heure de la colère, l'heure de la terreur.
 
-M. Lassalle sortait sa tabatière, humaïit une prise sur
+M. Lassalle sortait sa tabatière, humait une prise sur
 le revers de sa main blanche et sèche et, l'œil dilaté et
 dur, la voix impérieuse:
 
@@ -725,7 +724,7 @@ comme dire.
 — Quel baragouin, mon Dieu! — s'exclame M. Lassalle, furibond, — tuez-vous pour des ostrogoths pareils!
 Ane bâté, tu parles français comme une vache espagnole... Nigaud, triple ignorant! un bertas, c'est un
 buisson; frigoule, du thym; aïguage, de la rosée; le
-truc de « la Bade la colline de ce nom... Ces mots
+truc de « la Bade », la colline de ce nom... Ces mots
 usuels, tu dois les connaître. Cinq cents fois à copier
 chacun d'eux pour les graver dans ta dure caboche.
 
@@ -733,7 +732,7 @@ Parfois M. Lassalle déclare que le mot pouvait être
 ignoré et qu'il n'y a pas à sévir. Par exemple, un
 élève, allant chez un jardinier et interrogé insidieusement par le porteur de la médaille, lui a répondu:
 
-— baïs cercer de l'orte pour ma mère.
+— baïs cercer de forte pour ma mère.
 
 Le cas est douteux; il peut y avoir ignorance réelle
 du terme français correspondant. M. Lassalle croise les
@@ -741,12 +740,12 @@ bras, prend une attitude d'homme soucieux et, le menton dans sa main droite, ré
 grave que Salomon en présence des deux mères. Puis,
 tout pesé, il glapit au milieu du silence général:
 
-[p. 26] — baiïs cercer! tu parles, toi, comme un Marseillais. Hum! hum! de l'orte pour « de la poirée —
+[p. 26] — baiïs cercer! tu parles, toi, comme un Marseillais. Hum! hum! de l'orte pour « de la poirée », —
 poursuit-il en secouant la tête, et les sourcils presque
 dressés en l'air. — Hum! hum! oui, il se peut que ce
 mot te soit inconnu... Jules, tu n'es pas coupable; tu as
 péché par ignorance, je te pardonne... Mais à l'avenir
-sache que l'orte c'est « la poirée entends-tu 2... Et
+sache que l'orte c'est « la poirée entends-tu Et
 tâche surtout de corriger ton insupportable accent...
 Voyons, je-vais-cher-cher.. répète un peu.
 
@@ -768,9 +767,7 @@ C'était là notre espoir vengeur. Grandir, quitter l'école
 afin d'échapper à cette odieuse inquisition, à cet occulte
 danger qui nous menaçait partout, nous guettait sous
 la figure d'un camarade jadis aimé et qu'on se prenait,
-lui aussi, à détester, lorsque, méchamment, sournoise-
-
-à ment, il profitait d'un oubli, d'une distraction quelconque pour nous glisser la médaille.
+lui aussi, à détester, lorsque, méchamment, sournoisement, il profitait d'un oubli, d'une distraction quelconque pour nous glisser la médaille.
 
 D'aucuns, se voyant pris, avaient des colères violentes, se battaient, se haïssaient désormais, pour la
 vie peut-être. Sans s'en douter, M. Lassalle semait de la
@@ -778,7 +775,7 @@ haine à pleines poignées.
 
 Ce n'était pourtant pas un méchant homme; mais il
 
-[p. 27] aurait se dire que le mieux est l'ennemi du bien et
+[p. 27] aurait dû se dire que le mieux est l'ennemi du bien et
 comprendre que, par sa sévérité outrée, il compromettait le succès de son plan. En effet, dès que ses élèves
 cessaient de fréquenter l'école où ils avaient pris en
 horreur ce français maudit, cause de tant de punitions,
@@ -855,19 +852,19 @@ français, chez nous, lors des réunions du soir.
 Toutes les expansions de notre enfance étaient donc
 gênées par un tel souci. Pour moi, j'en étais énervé, car
 j'avais une peur bleue de M. Lassalle. Et cependant
-par l'attrait qu'exerce le fruit défendu, je l'en aïmais
+par l'attrait qu'exerce le fruit défendu, je l'en aimais
 davantage ce patois proscrit. Volontiers, je m'isolais
 pour le parler à voix basse, malgré la crainte d'être
 entendu, car les murs mêmes avaient des oreilles. Tous
 les soirs, surtout, en me couchant, dans la chambre
 reculée de la maison paternelle, lorsque je me sentais
 défendu par un triple rempart de portes verrouillées,
-quel délice que de patoiser avec les miens! Non sans -
+quel délice que de patoiser avec les miens! Non sans
 appréhension, il est vrai, ce qui était peut-être un
 charme de plus. Au craquement d'un meuble ou du
 plancher, au bruit d'une souris trottinant dans le grenier, au bondissement du chat se jetant sur elle, aux
-courses tapageuses des lapins dans « la lapinière je
-m'arrêtais court, presque blème, m'attendant à voir la
+courses tapageuses des lapins dans « la lapinière », je
+m'arrêtais court, presque blême, m'attendant à voir la
 porte de la chambre voler en éclats ou le mur s'entr'ouvrir comme le rocher d'Ali-Baba pour laisser apparaître
 un condisciple qui me présenterait l'horrifique sou, aux
 tons fauves, désencrassé de son vert-de-gris séculaire
@@ -888,7 +885,7 @@ Capiou avec ses hauts platanes. Alors, loin de Fécole,
 loin de M. Lassalle, loin de tout camarade trompeur,
 je parlais patois, rien que patois, aux arbres, aux
 nuages, aux oiseaux, aux rochers même, caressé d'air
-pur, baigné de lumière blonce, libre d'âme et de corps,
+pur, baigné de lumière blonde, libre d'âme et de corps,
 dans cette solitude charmante et sans danger. Et
 quelles délicieuses causeries en languedocien avec mon
 cousin, beaucoup plus âgé que moi, lorsque, après des
@@ -961,9 +958,7 @@ D'autres mois passèrent avec des alternatives de
 tranquillité passive et de brusques révoltes aussitôt
 comprimées par une main de fer.
 
-Nous avions grandi pendant ce temps-là; nous appar-
-
-- ienions maintenant à la première division: c'était à
+Nous avions grandi pendant ce temps-là; nous appartenions maintenant à la première division: c'était à
 notre tour de nous voir confier la médaille tant honnie,
 avec le devoir ou plutôt la charge de la remettre es
 mains des plus jeunes que nous surprenions à patoiser.
@@ -1009,7 +1004,7 @@ les boutiques de marchands de bric-à-brac. De rage, on
 s'obstina à jeter les médailles sur les toits, au fond des
 égouts, dans les gouffres de l'Hérault; et le lendemain,
 
-[p. 34] malgré les verbes: étre négligent, tromper la confiance
+[p. 34] malgré les verbes: être négligent, tromper la confiance
 de son maître, que nous récoltions, nous soutenions mordicus que nous les avions égarées en jouant. Mais vate-faire-fiche, il y avait souvent parmi les jeunes des
 rapporteurs, mis ensuite à l'index, qui, par traîtrise,
 naïveté ou malice, vendaient la mèche et s'écriaient au
@@ -1056,8 +1051,8 @@ dans nos rédactions. Et pourtant! Enfin, une heure
 vint, où devant toute la classe au complet et plongée
 dans un ravissement mêlé de la malice d'avoir si bien
 roulé un maître si retors, il décréta, le visage rayonnant,
-en phrases pompeuses de dithyrambe, que la médaiïlle
-était désormaisinutile, que l'habitude, « cetteseconde nature était prise, prévaudrait contre tout retour intempestif et que notre exemple agirait assez fortement sur
+en phrases pompeuses de dithyrambe, que la médaille
+était désormais inutile, que l'habitude, « cetteseconde nature », était prise, prévaudrait contre tout retour intempestif et que notre exemple agirait assez fortement sur
 les jeunes pour les inciter à ne parler que le français.
 Et dans la vision triomphante de l'avenir, il prophétisa,
 à bref délai, avec un tremblement dans la voix, la mort,
@@ -1068,11 +1063,11 @@ Pécaïré! le pauvre homme!
 
 A l'heure de la sortie, nous défilâmes, avec des mines
 hypocrites, devant le maître ravi, qui répondait à chacun
-de nos saluts par de bonnes paroles. On se rendit posément au Roc et de là, en bande tumultueuse, en poussant des cris de joie, on s'engagea dans le chemin dela
+de nos saluts par de bonnes paroles. On se rendit posément au Roc et de là, en bande tumultueuse, en poussant des cris de joie, on s'engagea dans le chemin de la
 Brèche. Comme à l'assaut, on grimpa la pente abrupte
 
 [p. 36] du Bosquet qu'on traversa de part en part et bientôt
-tous « les grands après avoir descendu une large
+tous « les grands », après avoir descendu une large
 allée, se trouvèrent réunis dans une prairie, en contrebas, qu'entourent des massifs d'arbres élevés. Là, au
 chant d'une ronde patoise, nous célébrâmes notre victoire et nos libertés reconquises, après plusieurs années
 ; de dure servitude. Il fut décidé cependant qu'on userait exclusivement du français à l'école et aux environs,
@@ -1180,7 +1175,7 @@ voletèrent autour de lui et d'aucunes se posèrent, presque caressantes et reco
 comme les femmes à toute louange:
 
 Après quoi, M. Bastoul remonta lentement vers la
-eour de l'école, où piaillaient des voix aiguës d'enfanis.
+cour de l'école, où piaillaient des voix aiguës d'enfants.
 Inconsciemment, il subissait le charme paisible de ces
 heures, passées en plein air. Heureux, il souriait à ses
 chères fleurs, redressait d'un geste tendre quelques
@@ -1245,7 +1240,7 @@ en croix. M. Bastoul jeta les yeux sur l'adresse et brusquement il murmura, en p
 — Fichtre! ça vient de l'inspection académique. Et
 très urgent!.… Mon Dieu! qu'est-ce que cela peut bien
 
-Il n'ose déchirer les bandes, pris de peur et tremblant
+être?... Il n'ose déchirer les bandes, pris de peur et tremblant
 comme, autour de lui, les feuilles à la brise.
 
 C'est la première fois que pareille chose lui advient.
@@ -1256,8 +1251,8 @@ Lodève, son chef immédiat. Pour qu'on lui écrive ainsi
 directement, il s'agit donc de quelque chose de bien
 grave ?
 
-beau mitan de son jardin si tranquille, si frais, si
-embaumé. Il tourne etretourne le malencontreux papier.
+Plein d'appréhension, M. Bastoul reste planté au beau mitan de son jardin si tranquille, si frais, si
+embaumé. Il tourne et retourne le malencontreux papier.
 Sur un coin de la bande grise, qu'il ne peut se décider
 à briser, flamboient ces mots: l'Inspecteur Académie,
 puis, au-dessous, une signature illisible.
@@ -1272,13 +1267,13 @@ onze heures, dans le cabinet de M. l'Inspecteur d'Académie, pour une communicat
 Et, au-dessous de la même signature illisible, flanquée d'un timbre à l'encre bleue, cette adresse:
 
 C'est tout. Pas d'erreur. C'est bien lui que l'on convoque pour le lendemain. Et cette interrogation se pose
-soudain: que lui veut-on? qu'a done à lui communiquer
+soudain: que lui veut-on? qu'a donc à lui communiquer
 l'inspecteur d'académie?
 
 Il relit ces lignes froides, énigmatiques. Que cachentelles? Immobile, le cœur serré, le regard trouble, il en
 oublie son déjeuner, il en oublie sa classe, où s'agitent
 bruyamment et criaillent ses élèves, il en oublie ses
-fleurs, ses arbustes, ses abeïlles, tout enfin. Ses yeux
+fleurs, ses arbustes, ses abeilles, tout enfin. Ses yeux
 hypnotisés ne voient que ce bout de papier dont le griffonnage cèle un secret, ce papier qui bruit sourdement
 à la brise frisante.
 
@@ -1297,7 +1292,7 @@ En vain les abeilles, ses abeilles tant aimées vont et
 filent en sifflant, telles de petites balles d'or, dans un
 rai de soleil; en vain les fleurs se balancent avec des
 mines coquettes sur leurs tiges, exhalent leurs plus doux
-aromes, le pauvre M. Bastoul n'entend rien, ne voit
+arômes, le pauvre M. Bastoul n'entend rien, ne voit
 rien, ne sent rien.
 
 L'inspecteur d'académie, — c'est-à-dire le chef puissant, redouté, qu'il n'a jamais vu, dont on ne parle
@@ -1312,7 +1307,7 @@ signés par le préfet, se préparent les changements
 d'instituteurs et où, n'ayant rien eu à demander de sa
 vie, il n'a jamais bouté les pieds! Et tristement il se
 rappelle des histoires de collègues appelés ainsi soudainement pour affaires graves dans ce cabinet où
-bientôt, avec Quelle angoisse, Seigneur! il va comparaître pour la première fois, lui, infime forctionnaire de
+bientôt, avec Quelle angoisse, Seigneur! il va comparaître pour la première fois, lui, infime fonctionnaire de
 campagne, timide, chétif, craignant ses supérieurs et
 n'aimant que sa tranquillité!
 
@@ -1363,14 +1358,14 @@ Mais il est à Lodève, ton inspecteur!.…
 d'académie ! —
 
 Ah! est-ce que je m'y connais, à tous ces gens!.…
-Et alors, qu'est-ce qu'il te veut, celui-là 2...
+Et alors, qu'est-ce qu'il te veut, celui-là
 
 — Ma foi! je l'ignore, et c'est ce qui me tracasse.
 
 [p. 48] — Est-il permis, Jésus! de déranger les gens sans
 leur dire pourquoi! Un joli merle que cet inspecteur!
 
-— Oh! oh!tu sais, c'est le grand chef, celui-là, etil
+— Oh! oh!tu sais, c'est le grand chef, celui-là, et il
 est rare qu'un inspecteur d'académie appelle ainsi un
 petit instituteur de village comme moi... Ce doit être
 quelque chose de bien grave... quelqu'un qui veut me
@@ -1381,7 +1376,7 @@ récria la petite madame Bastoul, levant les bras et s'effrayant, à son tour, d
 mari.
 
 Fébrilement, elle l'interroge sur cet inspecteur qui,
-d'un mot, peut les arracher au pays natal etles envoyer
+d'un mot, peut les arracher au pays natal et les envoyer
 promener à des lieues, au bout du département, si ça
 lui plaît. Tous deux sont tristes, maintenant. Ils rentrent
 enfin; et bientôt, dans le calme du village qui rougeoie au grand soleil, gronde la grosse voix de M. Bastoul, imposant silence aux perturbateurs et distribuant
@@ -1406,7 +1401,7 @@ déplacé et, par suite, acculé à demander sa retraite
 proportionnelle? — car sa femme ne consentirait jamais
 à quitter Sallèles! — mais encore il fallait une cause...
 
-L'inspecteur primaire, venu un mois auparavant, se
+Laquelle?... L'inspecteur primaire, venu un mois auparavant, se
 serait-il plaint de lui? C'était un jeune, un débutant,
 frais émoulu de l'examen. Beau parleur, la bouche
 pleine de phrases pillées en des manuels de pédagogie,
@@ -1455,14 +1450,14 @@ Au milieu de ses leçons, il s'interrompait, tirait de sa.
 poche la lettre de convocation pour voir si elle ne lui
 dévoilerait pas enfin le mot de l'énigme. De temps en
 temps, il montait dans la cuisine, échangeait des
-réflexions avec sa femme qui, à l'entendre, « se mangeait les sangs elle aussi.
+réflexions avec sa femme qui, à l'entendre, « se mangeait les sangs », elle aussi.
 
 — Pardi! — s'écria tout à coup M. Bastoul, — ne
 serait-ce pas ce becque-cornu de Froucandou qui me
 jouerait un tour et aurait écrit à Montpellier?.. Il est
 si sournois et si rancunier qu'il en est capable!.…
 
-[p. 51] « Froucandou ou « Froucand n'était autre que le
+[p. 51] « Froucandou », ou « Froucand », n'était autre que le
 maire, M. Fulcrand Servel, un jeune propriétaire,
 ancien élève de M. Bastoul. Celui-ci le traitait parfois
 encore en gamin, ce dont s'offusquait le maire qui ne
@@ -1520,7 +1515,7 @@ l'inspecteur primaire.
 Ainsi, de ce côté encore, buisson creux! M. Bastoul
 était au martyre. Lui, si débonnaire, il fut d'une humeur
 massacrante durant la classe du soir. Les claques, les
-punitions pleuvaient dru sur les récalcitranis et les bousilleurs, dès qu'ils profitaient des distractions du maître
+punitions pleuvaient dru sur les récalcitrants et les bousilleurs, dès qu'ils profitaient des distractions du maître
 qui, le front à la vitre, le regard vague, semblait se
 perdre en des songeries profondes, dans les abîmes
 bleus du ciel rayonnant. Par moments, devenu nerveux,
@@ -1531,7 +1526,7 @@ enfants s'interrogeaient du regard comme pour se dire:
 « Tiens, quelle mouche l'a donc piqué, notre maître?..
 On ne le reconnaît plus... »
 
-quelque lettre anonyme... Il y a des gens qui ont tant
+— Ah! j'y suis I — murmura soudain M. Bastoul; — quelque lettre anonyme... Il y a des gens qui ont tant
 de vilenie et de boue dans l'âme, qu'ils se plaisent à
 faire du mal en se cachant, pour leur plaisir... Oui, un
 sale oiseau de ce genre, un de ces êtres plus visqueux
@@ -1549,14 +1544,14 @@ pu l'accuser?
 
 Humblement, il fait son examen de conscience et se
 découvre tant de torts qu'il s'en effraye et tremble, plus
-il réfléchit, plus il descend au fond de lui-même.
+il y réfléchit, plus il descend au fond de lui-même.
 
 A-t-il toujours rempli son devoir d'une façon irréprochable? Certes, il fait son métier autant par goût que
-par habitude. II est assez à l'aise pour vivre du produit
+par habitude. Il est assez à l'aise pour vivre du produit
 de ses terres et, s'il reste instituteur, ce n'est nullement
 par lucre: son bien, qui est affermé, lui rapporterait,
 dirigé par lui, beaucoup plus qu'il ne gagne comme
-instituteur. Il aime donc sa profession et il lui en coùtera fort, quand sonnera l'heure de la retraite, — qu'il
+instituteur. Il aime donc sa profession et il lui en coûtera fort, quand sonnera l'heure de la retraite, — qu'il
 reculera d'ailleurs autant que possible, — d'abandonner
 à un successeur la maison d'école et le jardin où se
 seront écoulées plus de trente années si douces de sa
@@ -1564,13 +1559,13 @@ vie. Oui, mais quel homme, pour dévoué qu'il soit, n'a
 pas de faiblesses, n'encourt jamais de reproches?
 
 Ainsi ne lui arrive-t-il pas, à la belle saison surtout,
-d'avoir « la flemme de retarder et d'avancer les
+d'avoir « la flemme », de retarder et d'avancer les
 heures de la rentrée et de la sortie d'un bon quart
 d'heure, — une demi-heure au total, — et d'allonger
 les récréations de quelques minutes?.. C'est vrai que
 l'hiver, en revanche, alors qu'il se sent le cœur à la
 besogne, il ne regarde jamais la pendule et consacre à
-ses élèves, parfois, une heure de plus par jour... fait
+ses élèves, parfois, une heure de plus par jour... Ça fait
 
 [p. 54] la balance, au bout de l'an. Soit! mais il outrepasse ses
 droits, il est en faute.
@@ -1591,14 +1586,14 @@ mais des parents, eux, sans oser se plaindre haut,
 n'ont-ils pas, à diverses reprises, prétendu que leurs
 fils perdaient leur temps? L'un d'eux n'est-il pas allé,
 un jour, jusqu'à insinuer que madame Bastoul ellemême ne se gênait guère, lorsqu'elle envoyait les élèves
-de son mari chez l'épicier ou le boucher, à l'instar d'ane
+de son mari chez l'épicier ou le boucher, à l'instar d'une
 servante, et cela pendant la classe?
 
 — Non, ce n'est pas bien d'agir ainsi, — se répète
 M. Bastoul, suant à grosses gouttes. De même, quand
 les enfants sont trop turbulents et que la main lui
 démange, a-t-il raison de s'impatienter, de distribuer
-et une taloche, ce qui, il le sait bien, est défendu
+et là une taloche, ce qui, il le sait bien, est défendu
 aujourd'hui? Peut-être quelque nigaud de père, n'ayant
 pas pardonné les calottes reçues jadis par lui-même, se
 sera plaint, sans rien dire, histoire de se venger?
@@ -1615,7 +1610,7 @@ parcourt tous les matins — oh! un simple coup d'œil
 sur les nouvelles à sensation! — son journal en classe,
 travaille — rarement, dans les moments de presse —
 aux choses de la mairie dont il est secrétaire, néglige
-certaines parties du programme, entre autres la gymnastique, — parce que l'ennuie et que ses élèves
+certaines parties du programme, entre autres la gymnastique, — parce que ça l'ennuie et que ses élèves
 font assez d'exercice, témoin leurs grosses joues rouges
 et leurs membres vigoureux de montagnards, — et la
 musique, parce qu'il ne l'aime pas et qu'il n'a jamais
@@ -1647,7 +1642,7 @@ villageois, aujourd'hui pères de famille, quelques-uns
 grands-pères bientôt, comme au temps où ils usaient
 leurs fonds de culottes sur les bancs de l'école?.….
 Triple sot, qui s'imaginait que tout le monde l'estimait,
-l'honoraïit et l'aimait dans Sallèles! Est-ce qu'on ne
+l'honorait et l'aimait dans Sallèles! Est-ce qu'on ne
 doit pas toujours se méfier de ces paysans, avares de
 mots, mais enclins à ruminer un tas de mauvaisetés et
 à trigauder leur prochain? Aussi sûr qu'il y avait eu
@@ -1664,7 +1659,7 @@ goût et sans plaisir; l'âme était absente: elle roulait à
 travers les hypothèses les plus biscornues, chevauchait
 les imaginations les plus baroques, s'enlizait dans la
 vase mouvante des soupçons et ne revenait un instant
-de ces courses éperdues que pour chercher sous l'écriture quelconque de la léttre de convocation, une certitude qui se dérobaït sans fin.
+de ces courses éperdues que pour chercher sous l'écriture quelconque de la lettre de convocation, une certitude qui se dérobait sans fin.
 
 Il en fut de même tout le long de la nuit. L'idée que,
 dans quelques heures, il comparaïîtrait devant l'inspecteur d'académie, juge souverain et implacable, qu'à;
@@ -1681,7 +1676,7 @@ M. Bastoul se tournait et se retournait si bien dans
 son lit que sa femme agacée, car elle avait pris, elle,
 son parti de la chose, se mit à le rabrouer de belle
 
-— Ah! tu m'ennuies, — lui fit-elle. — Il ne te
+façon. — Ah! tu m'ennuies, — lui fit-elle. — Il ne te
 mangera pas tout cru, à la fin des fins, ton inspecteur.
 Si tu lui déplais, il n'a qu'à le dire: nous avons du bien
 assez pour vivre à l'aise... Ne bouge donc plus, car il
@@ -1692,8 +1687,8 @@ grossissante de l'insomnie, tous les villageois défilaient
 l'un après l'autre devant l'instituteur.. Est-ce Jeanet,
 — cette tête en l'air? — Est-ce Jaquounel, — cette tête
 basse? — Ou bien le curé? Mais non! l'abbé Carel
-était un brave homme, « aussi vieux que lui dans Sallèles et avec lequel il avait toujours bien vécu, même
-depuis que ça « avait tourné, dans le gouvernement »
+était un brave homme, « aussi vieux que lui dans Sallèles », et avec lequel il avait toujours bien vécu, même
+depuis que « ça « avait tourné, dans le gouvernement »
 et qu'instituteur et curé se regardent de travers...
 Serait-ce un collègue jaloux, ambitionnant son poste?
 Mais il ne les connaît guère, ses collègues: à peine s'il
@@ -1752,7 +1747,7 @@ Encore quelques secondes et, la rue montée, il sera
 devant l'hôtel de la préfecture. Il veut gagner du temps;;
 il feint de s'intéresser aux gravures, aux étoffes, aux
 bijoux qui décorent les vitrines. Il a beau faire, son
-esprit là-haut, ses yeux se dirigent vers ce monument dont un angle apparaît à l'extrémité de la rue,
+esprit va là-haut, ses yeux se dirigent vers ce monument dont un angle apparaît à l'extrémité de la rue,
 par delà la halle, grouillante d'acheteurs en ce moment;:
 bientôt, sévère et froid, l'inspecteur d'académie fixera
 sur lui des yeux durs, lui fera de vifs reproches et lui
@@ -1766,13 +1761,12 @@ Le voilà dans le couloir qui sert d'antichambre. Des
 [p. 60] instituteurs, des professeurs sont là, qui causent, discutent et rient. L'inspecteur d'académie n'est pas arrivé.
 Très gêné, M. Bastoul se faufile dans un coin; les yeux
 
-: troubles, le cœur battant à se rompre, il affecte de lire
+troubles, le cœur battant à se rompre, il affecte de lire
 les affiches dont les lettres dansent une sarabande
 éperdue. Que va-t-il advenir. Cette interrogation aiguë
 point son cerveau, sans trêve. Enfin il jette un coup
 d'œil discret, peureux, autour de lui. La plupart de
-ceux qui l'entourent sont jeunes; ils sont calmes, viennent solliciter un avancement, un poste désiré, s'entre-:
-tiennent, familiers, avec les commis d'académie qui
+ceux qui l'entourent sont jeunes; ils sont calmes, viennent solliciter un avancement, un poste désiré, s'entretiennent, familiers, avec les commis d'académie qui
 entrent ou sortent.
 
 Cependant il remarque que certains s'isolent, ont la
@@ -1781,9 +1775,9 @@ parlent d'ennuis, de déplacements... Toutes ces figures
 sont inconnues à M. Bastoul. Son cœur se serre davantage, ses craintes deviennent de l'angoisse.
 
 Enfin l'inspecteur d'académie paraît. C'est un homme
-jeune encore, de taille élevée, la figure douce, ies manières avenantes. Avec un bienveillant sourire, il passe
+jeune encore, de taille élevée, la figure douce, les manières avenantes. Avec un bienveillant sourire, il passe
 
-: dans les rangs, au milieu des saluts plus ou moins
+dans les rangs, au milieu des saluts plus ou moins
 obséquieux. Il dit:
 
 — Je vous demande quelques minutes, messieurs, et
@@ -1799,9 +1793,9 @@ Soudain un commis paraît et dit:
 
 — Monsieur Bastoul est-il? là
 
-Le pauvre homme tressaille; il se dresse et, bé-
+Le pauvre homme tressaille; il se dresse et, [p. 61] bé-
 
-; [p. 61] gayant, les jambes flageolantes, il avance, sous les
+gayant, les jambes flageolantes, il avance, sous les
 regards qui le dévisagent, aussi blème qu'un condamné
 marchant à l'échafaud.
 
@@ -1851,7 +1845,7 @@ que dans les collections reconstituées de la deuxième série. Nous avons pu re
 à dater du 31 août dernier, 10 collections complètes de cette série, et 71 collections incomplètes mais
 continues. Les collections complètes — les 16 cahiers
 de la deuxième série — se vendent cent francs l'une.
-Les collections incomplètes — douzième, treizième, quatorzième, quinzième et seizsième cahiers de la deuxième
+Les collections incomplètes — douzième, treizième, quatorzième, quinzième et seizième cahiers de la deuxième
 série — se vendent seize francs. Ces prix pourront
 augmenter à mesure que les collections deviendront
 plus rares. Ils ne peuvent en aucun cas diminuer.
@@ -1867,7 +1861,7 @@ lire le dernier numéro de Pages libres sur les décrets
 Combes.
 
 Pages libres est, on le sait, une publication hebdomadaire qui tire à 2.300 environ, et dont la plupart des rédacteurs sont d'anciens polytechniciens, d'anciens norma-:
-Maurice Kahn, André Bourgeois, L. Brunschwig, ete. Ces
+Maurice Kahn, André Bourgeois, L. Brunschwig, etc. Ces
 « intellectuels » prétendent penser et écrire, librement,
 pour les « manuels ». Ils mettent à cet apostolat une
 rigueur qui devient facilement de la raideur, je ne sais
@@ -1884,13 +1878,12 @@ Pages libres prennent parfois ce ton suffisant qui rapquatrième cahier de la qu
 [p. 68] pelle fâcheusement la bibliothèque de la rue d'Ulm ou les
 amphithéâtres de la rue Descartes.
 
-Peut-on approuver, par exemple, que M. Bouglé, normalien subventionné par l'État, laisse entendre dans un récent article: « Anticléricalisme oblige que tous les journalistes anticléricaux sont des imbéciles ou des häbleurs,
+Peut-on approuver, par exemple, que M. Bouglé, normalien subventionné par l'État, laisse entendre dans un récent article: « Anticléricalisme oblige », que tous les journalistes anticléricaux sont des imbéciles ou des hâbleurs,
 tandis que lui, Bouglé, et les autres universitaires anticléricaux, sont de petits saints et de grands cerveaux!
 Quand on est professeur à l'Université de Toulouse tout
 simplement, et qu'on se parallélise avec les Clemenceau,
 les Rance, les Aulard, les Huc, les Jaurès, les Pelletan, les
-Geffroy, les Lockroy, journalistes « ordinaires » de la Dé-
-pêche, il faut avoir (comme on dit dans le peuple) une
+Geffroy, les Lockroy, journalistes « ordinaires » de la Dépêche, il faut avoir (comme on dit dans le peuple) une
 « santé » qu'aucune modestie ne risque d'effleurer.
 
 Du moins, si Pages libres sont quelquefois agaçantes,
@@ -1954,9 +1947,9 @@ Ces messieurs de Pages libres, en face des Combes et des
 Waldeck, me font l'effet du jeune ingénieur et du jeune
 normalien. Ils le sont, en effet.
 
-Ils crient: « Vive la Liberté et tendent le col aux
+Ils crient: « Vive la Liberté », et tendent le col aux
 tyrans. Ils lèvent les bras vers les étoiles, et mettent leurs
-piéds dans le trou des puits. Ils résolvent la question reliquatrième cahier de la quatrième série
+pieds dans le trou des puits. Ils résolvent la question reliquatrième cahier de la quatrième série
 [p. 70] gieuse en un binôme et la question sociale en un syllogisme,
 mais leurs données sont incomplètes et leurs prémisses
 
@@ -1974,13 +1967,13 @@ Je m'en voudrais de commenter ce texte. Cet article
 amusera beaucoup ceux qui connaissent M. Bérenger.
 Les autres s'amuseront plus tard.
 
-, Il faut pourtant que je dise un mot.
+Il faut pourtant que je dise un mot.
 
 Ce qui est grave dans cet article, et ce qui est profond, pour qui sait lire, ce ne sont pas les sophismes et
 les violences des habituelles démagogies. Le seul passage de l'article qui soit sincère, qui ne soit pas écrit
 par habitude, par entraînement, par excitation, qui soit
 profondément et sincèrement senti est ce paragraphe
-de haïne envieuse contre Bouglé. Pourquoi?
+de haine envieuse contre Bouglé. Pourquoi?
 
 Cette haine envieuse a un tel ton, elle est si profondément forte et si accentuée qu'il faut qu'elle soit
 locale; on ne peut détester autant qu'un homme de son
@@ -2006,8 +1999,7 @@ paye un homme comme M. Bouglé pour occuper une
 chaire de professeur ou pour tenir une maîtrise de conférences, on peut être assuré qu'il ne le paye pas son;
 prix; si M. Bouglé avait dépensé dans l'industrie ou
 dans le commerce privé l'activité qu'on lui connaît,
-sil avait, dans l'État, tourné cette activité à des ambitions malsaines, il aurait depuis longtemps une situa-,
-- tion financière brillante, supérieure de beaucoup à la
+sil avait, dans l'État, tourné cette activité à des ambitions malsaines, il aurait depuis longtemps une situation financière brillante, supérieure de beaucoup à la
 modestie où il vit; il serait un gros bourgeois, comme
 M. Henry Bérenger; il serait un gros seigneur de politique, de journalisme et de littérature, comme M. Henry
 Bérenger.
@@ -2016,9 +2008,7 @@ répétiteur, quand un modeste professeur a trimé tout le
 mois et qu'il se présente au guichet du percepteur ou
 de l''économat ou du secrétariat, il vient toucher une
 subvention, comme une compagnie Transatlantique!
-Le traitement défectueux qu'il reçoit pour le travail à
-
-quatrième cahier de la quatrième série
+Le traitement défectueux qu'il reçoit pour le travail
 [p. 72] qu'il a fourni dans le mois, ce traitement serait une
 subvention !
 
@@ -2027,8 +2017,7 @@ parlementaire, jamais ils ne laisseraient passer de
 tels mots, jamais ils ne laisseraient insulter, asservir
 autour d'eux des travailleurs, jamais ils ne laisseraient
 avilir autour d'eux la notion du salaire, la notion de
-la rémunération, la notion de la paye. Tout le socia-:
-lisme est là. Quand nous disons que nous sommes
+la rémunération, la notion de la paye. Tout le socialisme est là. Quand nous disons que nous sommes
 socialistes, nous voulons dire que nous croyons que
 l'ouvrier, quand il reçoit sa paye le samedi, ne reçoit
 pas une faveur, un don, une charité, une subvention,
@@ -2068,7 +2057,7 @@ gros parasites grassement entretenus par l'État; en
 revanche l'État est le plus dur des patrons pour les
 petits fonctionnaires, quand il ne les redoute pas. Jean
 Coste, à qui toujours il faut en revenir, meurt de faim:
-c'est parce qu'il travaille beaucoup. Les gros fonctionpaires sont grassement payés: c'est parce que. sauf
+c'est parce qu'il travaille beaucoup. Les gros fonctionnaires sont grassement payés: c'est parce que. sauf
 de rares exceptions, ils ne font rien. Leur traitement
 n'est si considérable que parce qu'il n'est pas une
 rémunération, mais en effet une subvention affectée aux
@@ -2082,8 +2071,6 @@ un mot dans cet article qui ne soulèverait des pages
 de rectification. Je ne me laisserai pas détourner de
 mon travail par ces futilités. Quand nous étudierons
 les questions si difficiles de l'enseignement, nous essaierons de discuter avec des adversaires, avec des collaborateurs sérieux.
-
-quatrième cahier de la quatrième série
 
 [p. 74] Un détail de son information. Nos abonnés savent
 que M. André Bourgeois n'est ni un ancien polytechnicien, ni un ancien normalien; il n'en est pas un moins
@@ -2105,7 +2092,7 @@ celle-ci. Ainsi travaillent ces grands hommes.
 internationale, 10, rue Monsieur-le-Prince, Paris
 sixième, quatrième année, numéro 107, premier novembre 1902, cinquante centimes, en vente à la librairie
 des cahiers, M. André Morizet a eu l'heureuse idée
-d'ouvrir une enquéte sur l'anticléricalisme et le socialisme. Son avant-propos est à citer tout entier:
+d'ouvrir une enquête sur l'anticléricalisme et le socialisme. Son avant-propos est à citer tout entier:
 
 L'idée d'interroger les principaux représentants du Parti
 Socialiste international sur les rapports de l'Anticléricalisme et du Socialisme a naturellement son origine dans les
@@ -2127,7 +2114,6 @@ France à se jeter ainsi dans l'anticléricalisme vulgaire? »
 
 Et, peu à peu, en étudiant avec plus d'attention l'attitude
 
-guatrième cahier de la quatrième série
 [p. 76] qu'a toujours observée la social-démocratie allemande dans
 la lutte contre l'Église et contre l'esprit religieux, il me
 
@@ -2173,7 +2159,7 @@ publie les réponses de MM.
 Représentants de Belgique;
 Édouard Vaillant, député de Paris;
 Jules Destrée, membre de la Chambre des Représentants de Belgique;
-G. von Vollmar, membre du Reïichstag d'Allemagne;
+G. von Vollmar, membre du Reichstag d'Allemagne;
 Enrico Ferri, député au Parlement italien.
 La réponse de Vollmar est suivie des observations
 qu'il a présentées au Congrès de Munich, d'après le
@@ -2194,7 +2180,7 @@ meilleure ne vaut rien.
 [p. 78] UNE ( RECTIFICATION » ,
 
 Je voulais épargner à Lavergne le voisinage de ces
-polémiques ingrates; je voulais compléter ce cakïer en
+polémiques ingrates; je voulais compléter ce cahier en
 publiant le courrier supplémentaire d'Indo-Chine que
 je viens de recevoir de Challaye; mais M. Terquem
 exige que je publie dans le plus prochain cahier la
@@ -2217,12 +2203,12 @@ Ce que je vous reproche c'est d'avoir abandonné, dans un:
 
 [p. 79] débat qui vous touche de fort près par vos affections, cette
 méthode seientifique des exposés impartiaux et documentaires qui est la force et la raison d'être de votre œuvre,
-. pour recourir à la méthode des allusions et des gros mots,
+pour recourir à la méthode des allusions et des gros mots,
 en haine de laquelle vous condamnez le parlementarisme
-du journal et des assemblées. y
+du journal et des assemblées.
 
 Cela pour une cause qui, croyez-le bien, n'intéresserait
-que médioerement vos lecteurs et amis, alors même que
+que médiocrement vos lecteurs et amis, alors même que
 vous auriez fourni du procès toutes les pièces à l'appui.
 
 Je sais bien que chez vous, sans cesse, les sentiments
@@ -2231,7 +2217,7 @@ légitime de haïr ce que votre logique particulière condamne.
 
 C'est peut-être à l'éloge de votre droiture, mais je considère
 que c'est diminuer votre propre force et que c'est préduciable à l'action que d'attaquer sur le terrain de la
-conseience et de la morale la plus vulgaire, les hommes
+conscience et de la morale la plus vulgaire, les hommes
 d'action dont vous désapprouvez les méthodes intellectuelles et la tactique. C'est préjudiciable à votre force,
 parce que vous ne pouvez parvenir à faire vibrer à votre
 unisson vos amis et abonnés sur toutes les questions qui
@@ -2240,7 +2226,7 @@ le leur. Vous usez ainsi votre puissance de conviction en
 vibrant à faux, je veux dire en vibrant seul.
 
 Vous risquez de nuire à l'action en faisant craindre aux;
-très rares hommes qui veulent bien, en dehors de leur %.
+très rares hommes qui veulent bien, en dehors de leur
 existence normale, et d'une façon toute désintéressée, se
 mêler d'œuvres publiques, d'être attaqués non pas dans
 leurs idées, ce qui ne peut être blessant, mais bien dans
@@ -2256,11 +2242,10 @@ cas des administrateurs des Journaux pour tous.
 
 Votre virulente attaque contre ces derniers, venant à
 
-quatrième cahier de la quatrième série
 [p. 80] propos de la naissance de l'œuvre du Livre pour tous, je
 crois qu'il est nécessaire, pour éviter tout malentendu, que
 je vous demande la permission d'exprimer, par la voie des
-participant activement-à la genêse même de l'idée de
+Cahiers, à quels sentiments j'ai personnellement obéi en participant activement-à la genêse même de l'idée de
 l'œuvre nouvelle.
 
 Après la rupture définitive de Boivin et des Journaux,
@@ -2279,7 +2264,7 @@ En collaborant donc à une œuvre nouvelle dont Boivin
 doit être la cheville ouvrière, je n'entends pas du tout en
 faire une arme de combat destinée à écraser ou même à
 concurrencer, à proprement parler les Journaux pour tous.
-A priori, et toute autre raison réservée, ce serait très
+A priori, et toute autre raison réservée, ce serait un très
 grave contresens, et vous l'avez d'ailleurs fort bien montré,
 que de donner une personnalité active, militante surtout à
 une œuvre dont la caractéristique est l'automatisme et
@@ -2295,17 +2280,17 @@ caractères inconciliables.
 Si vous m'en croyez, mon cher Péguy, vous laisserez là
 cette histoire de griefs personnels qui n'a rien à faire non
 plus avec l'œuvre que vous menez et avec la vie intellectuelle que lui demandent vos abonnés et amis. Je vous en
-conjure, au nom de l'attachement que j'aitoujours témoigné
+conjure, au nom de l'attachement que j'ai toujours témoigné
 pour vous et pour les Cahiers, abandonnez le terrain des
 procès de personnes.
 
-; [p. 81] Entre gens épris d'œuvres positives, sachons nous tolérer;
+[p. 81] Entre gens épris d'œuvres positives, sachons nous tolérer;
 tels que nous sommes, c'est-à-dire comme des êtres si complexes que nous n'avons pas le droit de caresser la chimère
-; d'avoir jamais des amis qui réagiront comme nous, sous le
+d'avoir jamais des amis qui réagiront comme nous, sous le
 fait des événements même les plus essentiels de la vie
 intellectuelle et sociale.
 Je désire vivement que vous insériez cette lettre, que je
-erois nécessaire, dans votre prochain Cahier. Je vous
+crois nécessaire, dans votre prochain Cahier. Je vous
 connais assez pour être sûr que vous le ferez de grand
 Il de soi que je n'accepte pas une syllabe de cette
 rectification.
@@ -2321,13 +2306,12 @@ votes parlementaires.
 Je ne puis recommencer indéfiniment les cahiers pour
 un abonné qui ne suit pas. Je ne puis qu'engager
 (1) M. Maillard prétend que j'ai nommé M. Colomb « vulgaire
-escroc ». premièrement je n'ai pas nommé M. Colomb; je sais
+escroc ». Or premièrement je n'ai pas nommé M. Colomb; je sais
 pourquoi; c'est M. Maillard qui l'a nommé; deuxièmement je n'ai
 pas écrit vulgaire escroc, mais escroc vulgaire. M. Simiand, qui est
-un écrivain laborieux et un savant sociologue, devait faire la difrérence et me faire citer mon texte exactement.
+un écrivain laborieux et un savant sociologue, devait faire la différence et me faire citer mon texte exactement.
 
-quatrième cahier de la quatrième série
-M. [p. 82] Terquem à relire patiemment les cahiers précédemment publiés.
+[p. 82] Terquem à relire patiemment les cahiers précédemment publiés.
 M. Terquem exige que l'on ne fasse pas des personnalités. Je le prie de vouloir bien relire les démonstrations
 que j'ai précédemment publiées des personnalités.
 Quand il aura lu, et compris, ces démonstrations, ou
@@ -2335,17 +2319,16 @@ bien il sera du même avis que moi, — et sa lettre
 tombe, — ou bien il sera d'un avis qui dépassera le
 mien, — et nous serons heureux de publier ses démonstrations.
 Mais, s'il ne faut pas faire de personnalités, pourquoi M. Terquem, il n'y a pas plus de six mois, m'a-t-il
-apporté huit grandes pages de personnalités électo- )
-rales contre M. Paul Beauregard, candidat dans le
+apporté huit grandes pages de personnalités électorales contre M. Paul Beauregard, candidat dans le
 seizième arrondissement? Pourquoi m'a-t-il tant pressé
 de publier ces personnalités, qui étaient intéressantes,
 et qui ont passé dans le dix-huitième cahier de
-troisième série? Pourquoi m'a-t-il demandé alors de
+la troisième série? Pourquoi m'a-t-il demandé alors de
 mettre au point sa lettre, qui n'était pas même rédigée?
 comme j'eus la faiblesse de.le faire. M. Paul Beauregard ne m'a pas assommé de rectifications. C'est que,
 n'étant pas de mes amis, sans doute il n'éprouve pas le
-besoin de m'accabler. se
-Ou bien M. Terquem prétend-il que l'Œuvre des À
+besoin de m'accabler.
+Ou bien M. Terquem prétend-il que l'Œuvre des
 Journaux pour tous est moins publique, moins importante qu'une élection législative?
 M. Terquem veut rester bien avec M. Colomb: libre
 à lui; mais je n'accepte pas que cet accommodement
@@ -2356,7 +2339,7 @@ Quand je reçus la lettre de M. Terquem je lui promis, »
 [p. 83] sans la lire, que les cahiers la publieraient le plus tôt
 que nous pourrions; je croyais qu'il était mon ami; je;
 croyais que sa lettre intéressait le débat; je l''acceptais
-non comme une réponse, mais comme une cCollaboration.
+non comme une réponse, mais comme une collaboration.
 
 Si j'avais lu sa lettre et s'il avait invoqué le droit de
 réponse, le droit de réponse ne fonctionnait pas pour
@@ -2370,8 +2353,7 @@ droit, et, je pense, le devoir, j'ai, sous ma signature et
 sous ma responsabilité, ajouté à cette circulaire, qui
 me semblait insuffisante, un commentaire. Le nom de
 M. Terquem était dans la circulaire, puisque c'était lui
-qui l'y avait mis; mais il n'était pas dans le commentaire. Dans le commentaire je ne parlais que d'un hon-;
-nête homme. Je retire ce mot, si M. Terquem l'exige.
+qui l'y avait mis; mais il n'était pas dans le commentaire. Dans le commentaire je ne parlais que d'un honnête homme. Je retire ce mot, si M. Terquem l'exige.
 
 M. Terquem est le seul de nos abonnés qui n'ait pas
 su lire ce commentaire. M. Colomb ne s'y est pas
@@ -2385,7 +2367,7 @@ parce qu'il avait commis une forfaiture et des faux. Ce
 n'était pas une injure; c'était une qualification. Pourquatrième cahier de la quatrième série
 [p. 84] quoi je devais traiter sévèrement M. le général Mercier
 et pourquoi je dois traiter complaisamment M. le Président: c'est ce que je suis trop bête pour comprendre.
-général Mercier. Pourquoi veut-on que moi-même je
+Je me suis opposé tant que j'ai pu à l'amnistie de M. le général Mercier. Pourquoi veut-on que moi-même je
 fasse une amnistie à M. le Président du Comité?
 Je n'ai rien de personnel contre M. le Président. Que
 M. le Président répare, et nous le laisserons tranquille.
@@ -2393,14 +2375,13 @@ Cette lettre de M. Terquem est tout à fait étrangère
 au débat. Elle ne produit aucun fait, elle n'avance que
 les impressions personnelles de M. Terquem, qui m'importent peu. Au fond elle ne signifie rien que ceci: que
 M. Terquem ne veut pas se faire d'ennemis. C'est bon
-à savoir, mais cela n'intéresse pas beaucoup nos abonJe lui avais promis inconsidérément de publier sa
+à savoir, mais cela n'intéresse pas beaucoup nos abonnés. Je lui avais promis inconsidérément de publier sa
 lettre; j'étais si résolu à la publier le plus tôt que je
 pourrais que sans l'avoir lue je l'envoyai aussitôt à la
-: composition; je ne pouvais la publier dans le cahier de
+composition; je ne pouvais la publier dans le cahier de
 Crainquebille; je ne pouvais la publier dans l'Aube fraternelle; je comptais la publier dans le troisième cahier
 de la quatrième série: au dernier moment je reçus le:
-papier timbré de M. Colomb; comme je suis trop misé- -
-rable pour soutenir un procès devant les différents degrés
+papier timbré de M. Colomb; comme je suis trop misérable pour soutenir un procès devant les différents degrés
 de la justice bourgeoise, il me sembla préférable de
 publier, dans les trois pages qui me restaient, le papier
 de M. Colomb. Le papier de M. Colomb prit la place;
@@ -2420,7 +2401,7 @@ riches.
 M. Terquem, collaborateur des cahiers, a voulu
 rompre insolemment. C'est fait. M. Terquem témoin me
 reste. Je ne recommencerai la conversation, —publique,
-— avec M. Terquem témoin qu'après qu'ilaura répondu
+— avec M. Terquem témoin qu'après qu'il aura répondu
 publiquement aux questions suivantes. Je les classe,
 pour la bonne administration du débat, et je classe le
 questionnaire lui-même, afin de le distinguer parmi les
@@ -2428,7 +2409,7 @@ nombreux questionnaires qu'il faut que je dresse.
 
 QUESTIONNAIRE TERQUEM
 
-connaît pas toute, qu'est-ce qu'il en connaît?
+A. — M. Terquem connaît-il la question? S'il ne la connaît pas toute, qu'est-ce qu'il en connaît?
 
 B.— À quelle date, comment, de qui et pourquoi
 M. Terquem at-il connu les Journaux pour tous?
@@ -2448,7 +2429,7 @@ pourquoi ?
 
 G. — De qui tenait-il ses pouvoirs? Qui l'avait élu ou
 désigné? Faut-il nommé par l'initiateur, ou invité par
-Emile Boivin, ou élu par les envoyeurs de journaux, ou -
+Emile Boivin, ou élu par les envoyeurs de journaux, ou
 élu par les destinataires, ou élu par les envoyeurs et les
 destinataires, ou choisi par camaraderie, ou récompensé
 ainsi des services considérables qu'il rendit à l'œuvre:
@@ -2468,8 +2449,8 @@ sérieuses; y travaillait-on, sérieusement?
 — Ou au contraire le temps se passait-il en
 
 teries, jeux et plaisanteries; est-il ou n'est-il pas vrai:
-que les plaisanteries de M. Colomb consistaient presque À
-toutes aux obscénites les plus grossières?
+que les plaisanteries de M. Colomb consistaient presque
+toutes aux obscénités les plus grossières?
 
 L.— Combien de membres faisaient partie du comité;
 sur ce nombre combien assistaient régulièrement ou
@@ -2489,8 +2470,7 @@ conspiration ?
 P.— S'il ne fut pas convoqué, pourquoi?
 Q. — N'envoya-t-il pas alors au moins une lettre de
 protestation; en fut-il tenu compte; pourquoi ne protesta-t-il pas juridiquement, comme c'était son devoir?
-R. — À ce moment était-il ou n'était-il pas démission- à
-naire; s'il n'était pas démissionnaire, qui pouvait ainsi
+R. — À ce moment était-il ou n'était-il pas démissionnaire; s'il n'était pas démissionnaire, qui pouvait ainsi
 le supprimer du comité sans un mot; de qui tenaient
 leurs pouvoirs ceux qui lui supprimèrent ses pouvoirs; À
 son annulation fut-elle juridiquement plus régulière,
@@ -2505,13 +2485,11 @@ U. — M. Terquem a-t-il ou n'a-t-il pas dit, presque
 aussitôt après la rupture, 8, rue de la Sorbonne, à
 madame Émile Boivin, qui était venue au bureau de
 
-quatrième cahier de la quatrième série
 [p. 88] Jean Pierre, et parlant de M. Émile Boivin: Nous en
-ferons un patron, phrase qui n'avait aucun sens en elleméme, que nous avons interprétée ainsi: Nous en
+ferons un patron, phrase qui n'avait aucun sens en ellemême, et que nous avons interprétée ainsi: Nous en
 ferons un gérant libre; cette phrase était-elle une vague
 formule de politesse mondaine ou, au contraire, ainsi
-que nous l'avons pensé, une promesse ferme, un eng'a-
-gement moral ?
+que nous l'avons pensé, une promesse ferme, un eng'agement moral ?
 V.— Est-ce ou n'est-ce pas en conséquence de cette
 phrase, d'autres phrases, analogues, de toute son attitude, analogue, et de ses démarches même que M. Terquem fut appelé au contrôle administratif de Œuvré
 du Livre pour tous?
@@ -2519,13 +2497,13 @@ W.— De qui tient-il ses pouvoirs au Livre pour tous;
 est-ce ou n'est-ce pas de Boivin, qui l'a prié d'assurer le
 contrôle administratif, et de Bernard Lazare, qui avait
 assumé avant lui ce contrôle; est-ce ou n'est-ce pas sur
-ma recommandation formelle et instante que Bernard À
+ma recommandation formelle et instante que Bernard
 Lazare et Boivin se sont adressés à lui?
 X. — Depuis ce jour est-il ou n'est-il pas resté en
 communication constante avec M. Colomb; a-t-il, en
 conscience, défendu contre les calomnies de M. Colomb
 l'œuvre dont il avait accepté la charge et la responsabilité; ou au contraire a-t-il surtout pensé à protéger
-M. Colomb contre les accusations légitimes qui naiïssaient de partout: a-t-il rempli fidèlement son mandat;!
+M. Colomb contre les accusations légitimes qui naissaient de partout: a-t-il rempli fidèlement son mandat;!
 rR'a-t-il pas eu d'autres préoccupations?
 Y. — Pourtant Boivin et Bernard Lazare lui ont-ils
 ou ne lui ont-ils pas laissé la prérogative d'établir pour
@@ -2536,7 +2514,7 @@ n'a-t-il pas accepté la responsabilité d'établir le bulletin
 numéro 2, — bulletin qui fut contrefait presque aussitôt
 par M. Colomb?
 
-Z. — M. Terquem a-t-il ou n'a-t-il pas accepté que les à
+Z. — M. Terquem a-t-il ou n'a-t-il pas accepté que les
 fonds de premier établissement et de roulement fussent
 avancés à la nouvelle œuvre sur le budget pourtant si
 misérable des cahiers; cette avance était-elle ou n'étaitelle pas tout à fait indispensable au fonctionnement, à
@@ -2547,7 +2525,7 @@ ne me plains pas; mais qu'il m'est désagréable enfin
 d'être brutalisé de préférence par des gens qui doivent
 de l'argent aux cahiers?
 
-demandé d'encarter ou de publier dans les cahiers ses
+T. — M. Terquem enfin m'a-t-il ou ne m'a-t-il pas demandé d'encarter ou de publier dans les cahiers ses
 listes de volumes et tout le bulletin numéro 2 de l'Œuvre
 du Livre pour tous, — demande qui tombe aujourd'hui
 qu'il m'a signifié brutalement que toute relation était
@@ -2562,15 +2540,14 @@ intérêts de M. Colomb; ou au contraire considère-t-il
 cette œuvre comme une œuvre de travail où il travaille
 de bon cœur, où il est heureux de trouver les moyens
 
-quatrième cahier de la quatrième série:
 [p. 90] d'utiliser au maximum une activité indéniable, et que À
 
 - Je n'ai pas cessé de respecter.
 ©. — D'une manière générale puisqu'il parle des services vraiment très considérables qu'il a rendus aux
 cahiers, si l'on se place au point de vue bourgeois et si
 l'on parle de services, M. Terquem pense-t-il que ce
-; soient les hommes qui rendent service aux œuvres, ou
-au contraire les œuvres instituées qui rendent service à
+soient les hommes qui rendent service aux œuvres, ou
+au contraire les œuvres instituées qui rendent service
 aux hommes, en leur permettant d'utiliser au mieux
 leurs qualités ?
 
@@ -2599,8 +2576,6 @@ qui représente au moins le fanion d'un général commandant de corps d'armée. 
 côté, derrière, à cheval, barbiche blanche, il regarde la
 bataille, il a tout son état-major à cheval derrière lui.
 
-quatrième cahier de la quatrième série:
-
 [p. 92] Or dans aucune armée du monde, monsieur Lalauze,
 on n'a jamais vu un général envoyer son fanion en
 réconnaissance, — parce qu'il risquerait de le perdre,,
@@ -2618,14 +2593,14 @@ et ne pas être vu, — avec un appendice fabriqué pour
 être vu de partout.
 
 J'ouvre ce Soleil; il n'est pas moins intelligent que la
-plupart des journauxillustrés; mais il ne l'est pas plus
+plupart des journaux illustrés; mais il ne l'est pas plus
 des vers; des lignes; le dimanche d'un député d'avantgarde, caricatures hostiles par Mauryce Motet: ce
 journal-ci est donc un journal réactionnaire; un article,
 saint Hubert, par M. Ernest Laut, à la fois sainte;
 nitouche et qui ne veut pas avoir l'air d'y couper, mais
 sérieux tout de même et résolument édifiant; au milieu
 de cet article une grande image d'apparat, au Vatican,
-réception par Sa Sainteté Léon XIII d'un pèlerinage à
+réception par Sa Sainteté Léon XIII d'un pèlerinage
 des Filles de Marie, conduit par madame la comtesse
 Mazé de la Roche, d'après un croquis A. Bianchini
 cette image est si évidemment étalée en belle place que
@@ -2640,15 +2615,14 @@ Savoir son métier; encore une grande image militariste, mais navale, les nouvel
 flotte, trois types de bâtiments de guerre récemment
 lancés, dessin de M. G. Martin, le plus récent de nos
 contre-torpilleurs, le croiseur cuirassé « Jeanne d'Arc
-le croiseur cuirassé « République les crépes de
+», le croiseur cuirassé « République les crépes de
 Nockhe, de M. Simon Toullannes, une histoire niaise de
 superstition bête et fade, faussement bretonnante; un
 portrait à la pose de M. Alfred Capus; une histoire
 militaire de M. Edmond Théry, militariste, morale,
 immorale, et bête à pleurer; pour illustrer cette histoire
 deux images militaires, et militaristes, l'arrivée de la
-classe, l'instruction des nouvelles recrues dans la cham-;
-brée; l'instruction des « bleus une leçon d'astiquage
+classe, l'instruction des nouvelles recrues dans la chambrée; l'instruction des « bleus une leçon d'astiquage
 dans la chambrée; vous voyez dans ces deux images
 des soldats épatants et des sergents modèles; des vers
 de Bourget, de l'Académie française; des annonces,
@@ -2661,12 +2635,10 @@ un amas des vulgarités les plus communes, les plus
 de la littérature.
 Comment se fait-il que M. Georges Colomb, nouveau
 
-quatrième cahier de la quatrième série
 [p. 94] président du nouveau Comité des nouveaux Journaux
 pour tous, 17, rue Cujas, Paris, soit rédacteur habituel,
 régulier, attitré au Soleil du Dimanche; ou comment
-se fait-il au contraire que M. Georges Colomb, rédac
-teur au Soleil du Dimanche, dont je viens d'analyser
+se fait-il au contraire que M. Georges Colomb, rédacteur au Soleil du Dimanche, dont je viens d'analyser
 un numéro, soit devenu le tout-puissant président des
 nouveaux Journaux pour tous?
 
@@ -2678,7 +2650,7 @@ engage de sa responsabilité. Le teneur de rubrique
 engage toute sa responsabilité. IL est de la maison. Il y
 fréquente, et je sais par ailleurs que M. Colomb fréquente au Soleil du Dimanche.
 
-On me dit que M. Georges Colomb a collaboré, pour À
+On me dit que M. Georges Colomb a collaboré, pour
 cette année seulement, 1902, à neuf numéros du Soleil;
 sans compter le numéro que je viens d'analyser, le
 numéro 45; j'achèterai ces numéros, et nous les analyserons à leur tour; pour les années précédentes je n'ai
@@ -2691,7 +2663,7 @@ Je ne sais pas ce qu'est au juste le Soleil du Dimanche, illustré; je ne sais p
 le Soleil du Dimanche et le Soleil de tous les jours,
 
 journal réactionnaire, catholique et royaliste, clérical;
-nous le saurons à mesure que nous poursuivrons cette à
+nous le saurons à mesure que nous poursuivrons cette
 
 [p. 95] enquête; mais déjà Le numéro que nous avons analysé
 se suffit à lui-même; ce numéro est bêtement mais résolument réactionnaire, militariste, catholique et surtout
@@ -2709,22 +2681,18 @@ pas. En droit public je crois que M. Georges Colomb,
 sous-directeur du laboratoire de botanique en Sorbonne, a parfaitement le droit de publier sous son nom
 dans le Soleil du Dimanche, comme je croyais que
 
-de Sens, avait parfaitement le droit de publier, sous un
+M. Gustave Hervé, professeur agrégé d'histoire au lycée de Sens, avait parfaitement le droit de publier, sous un
 pseudonyme et même sous son nom, dans le Pioupiou
 de l'Yonne et dans Le Travailleur Socialiste.
 
-; En morale je crois que M. Georges Colomb, s'il est
-sincèrement réactionnaire, militarisie, catholique et
+En morale je crois que M. Georges Colomb, s'il est
+sincèrement réactionnaire, militariste, catholique et
 surtout clérical, a parfaitement le droit de tenir une
 rubrique dans le Soleil du Dimanche, comme je croyais
 que M. Gustave Hervé avait parfaitement le droit,
-parce qu'il était sincèrement républicain, antimilitariste, socialiste et révolutionnaire, d'apporter au Pioupiou de l'Yonne et au Travailleur Socialiste une abon-
-
-à dante collaboration.
+parce qu'il était sincèrement républicain, antimilitariste, socialiste et révolutionnaire, d'apporter au Pioupiou de l'Yonne et au Travailleur Socialiste une abondante collaboration.
 
 Mais si M. Georges Colomb est sincèrement réactionnaire, militariste, catholique et surtout clérical, s'il
-
-quatrième cahier de la quatrième série
 
 [p. 96] est un collaborateur sincère au Soleil du Dimanche,
 
@@ -2755,7 +2723,7 @@ simple qu'il dispensait de tout gouvernement. Il était;
 si large que d'aucuns se demandèrent parfois s'il n'était
 
 pas trop large. Mais un statut de publication, de publicité n'est jamais trop large. Nous devons croire qu'il
-; n'y a jamais trop de papier utilement répandu.
+n'y a jamais trop de papier utilement répandu.
 
 Par cette institution d'un statut si large tout le monde
 passait. Tout le monde républicain passait, mais
@@ -2767,15 +2735,13 @@ même y entrer comme dragon de deuxième classe. Car
 nous parvenons à l'étrange, à la singulière constatation;
 qui sera la conclusion de ce premier entretien.
 
-Par le statut si large de cetteinstitution, une quantité
+Par le statut si large de cette institution, une quantité
 innombrable de journalistes passaient, républicains
 modérés, même républicains conservateurs, tradi-
 
 ; [p. 97] radicaux, républicains de gouvernement, républicains
 radicaux socialistes, socialistes radicaux, socialistes
-révolutionnaires, communistes, collectivistes, anar-
-
-chistes, républicains hors classe et hors parti, tout le
+révolutionnaires, communistes, collectivistes, anarchistes, républicains hors classe et hors parti, tout le
 monde passait, tout le monde excepté M. Colomb. Par
 une singulière coïncidence, M. Colomb appartient justement à l'un des journaux que les Journaux s'interdisaient formellement d'envoyer; M. Colomb ne pouvait
 pas envoyer par les Journaux, qu'il usurpa, le journal;
@@ -2789,7 +2755,7 @@ Je demande s'il est juste, je demande s'il est sage et
 raisonnable, si même il est prudent que ce soit précisément un rédacteur au Soleil du Dimanche qui soit
 devenu le maître fantaisiste, despotique, et douteux, des
 
-J'ai cet homme, ce journaliste réactionnaire, en
+Journaux républicains. J'ai vu cet homme, ce journaliste réactionnaire, en
 trois mois désorganiser une institution républicaine qui
 avait demandé plus de trois ans à mettre sur pied: je
 demande si j'ai bien fait de pousser un cri d'alarme.
@@ -2801,7 +2767,6 @@ l'esprit scientifique, au progrès de la science, à la distribution de la scien
 dansées autour de la science. Aujourd'hui je ne puis
 entrer dans ce débat important. Nous y reviendrons
 
-quatrième cahier de la quatrième série
 [p. 98] aussitôt que nous le pourrons. Je ne veux pas comparer
 un seul instant le public abêti du Soleil au public si
 intéressant des Universités Populaires. Mais c'est un
@@ -2828,8 +2793,7 @@ pédagogie complaisante, qui est proprement la démagogie de la pédagogie. On �
 On faisait comme ces bons professeurs de philosophie,
 vertueux, qui s'épuisent à enseigner à leurs élèves que
 la vertu est toujours beaucoup plus amusante que le
-vice. Ce n'est pas parce qu'elle est amusante que la vertu;
-estrecommandée. Ce n'est pas parce que l'enseignement
+vice. Ce n'est pas parce qu'elle est amusante que la vertu est recommandée. Ce n'est pas parce que l'enseignement
 est amusant que nous devons nous cultiver. [p. 99] L'enseignement et l''amusement ne sont pas ennemis; mais ils
 ne sont pas du même ordre. Ils peuvent coïncider; ils
 peuvent se superposer; ils peuvent s'accorder; mais
@@ -2850,7 +2814,7 @@ M. Colomb a délibérément assumé la charge régulière
 et la responsabilité de représenter la science. Quelle
 figure a-t-elle par ses mains?
 
-Il y a un conflit de la science et de la foi; quoi que :
+Il y a un conflit de la science et de la foi; quoi que
 
 l'on pense de ce conflit, qu'il soit ou ne soit pas irréductible quand on descend au fond de la science et
 quand on descend au fond de la foi, il est évident que.
@@ -2861,8 +2825,7 @@ de la foi, je veux dire celles des manifestations de la
 foi qui sont bêtes. Nous respectons les expressions sincères de la foi religieuse; nous n'en respectons pas les
 manifestations bêtes. Or ce sont justement ces manifestations bêtes que nous avons trouvées dans le Soleil
 
-quatrième cahier de la quatrième série
-[p. 100] du Dimanche. M. Colomb a résolument assumé la À
+[p. 100] du Dimanche. M. Colomb a résolument assumé la
 charge et la responsabilité de représenter en face de
 ces manifestations bêtes la science; il tient la rubrique
 scientifique ou prétendue telle: à travers la science.
@@ -2871,13 +2834,13 @@ demande publiquement. Quand il prépare son article
 pour le Soleil du Dimanche, a-til ou n'a-t-il pas soin
 d'éviter que son article entre en conflit avec les manifestations niaises d'une foi superstitieuse. Apporte-t-il
 aux lecteurs du Soleil toute la grande science, la grande
-science des libérations et de la culture, la grande science il
+science des libérations et de la culture, la grande science
 dangereuse, mère des révoltes et des libertés, la science
 des méthodes, la science du libre examen, la science
 laborieuse, humaine, inlassablement patiente ?
 
 Non. M. Colomb a trouvé le joint, comme il dirait.
-Pour ne pas entrer en confit, pour se mettre bien avec
+Pour ne pas entrer en conflit, pour se mettre bien avec
 ses lecteurs, avec ses patrons, avec ses collaborateurs, avec les cuirassés dernier modèle, avec le souslieutenant qui a chipé le fanion du général, avec le bon
 sergent qui explique bien la théorie aux bons soldats,
 avec la bonne histoire bretonne bien bête, il apporte:
@@ -2894,7 +2857,7 @@ les collaborateurs de M. Colomb.;
 C'est exactement ici, dans cet avilissement de la;
 science aux pieds d'un public abêti, qu'est le crime.
 
-me [p. 101] Qui joue-t-il? Joue-t-il ses patrons, son public, ses
+[p. 101] Qui joue-t-il? Joue-t-il ses patrons, son public, ses
 collaborateurs, les plus récents de nos contre-torpilleurs
 et le pèlerinage des enfants de Marie pour faire parmi
 nous le jeu de la démagogie anticatholique; ou bien
@@ -2906,12 +2869,11 @@ Soleil, y tient-il sur les sœurs, sur les religieux, sur les
 catholiques, ces propos orduriers qui, dans les anciens
 Journaux pour tous, occupaient presque tout Le temps,
 qui écœuraient, aux séances du comité, les anticléricaux
-les plus épais. Sa conversationest-elle, dans les bureaux
-du Soleil, la même qu'elle était au comité des Jour-
-à naux? Un homme qui tient dans une assemblée des
+les plus épais. Sa conversation est-elle, dans les bureaux
+du Soleil, la même qu'elle était au comité des Journaux? Un homme qui tient dans une assemblée des
 propos qu'il ne peut pas tenir dans une autre où il
 fréquente n'est pas un honnête homme. Un homme est
-un malhonnête homme s'iltient quelque part des propos
+un malhonnête homme s'il tient quelque part des propos
 qu'il ne peut pas répéter n'importe où.
 
 Au moment où nous mettons sous presse, ON nous
@@ -2922,16 +2884,15 @@ envoyeurs de journaux, ayant appris avec stupeur qu'au
 moment de la rupture entre les patrons et les ouvriers
 de cette œuvre les patrons avaient gardé pour eux tout
 
-4 l'argent gagné patiemment par les ouvriers, qu'ils
+l'argent gagné patiemment par les ouvriers, qu'ils
 avaient laissé les ouvriers sans un outil et sans un sou,
 vont assigner M. Georges Colomb en répétition de
 fonds.
 
-quatrième cahier de la quatrième série
 [p. 102] Au moment où nous mettons sous presse, On nous
 annonce que M. Colomb, président du comité des nouveaux Journaux pour tous, ayant, dans le bulletin de
 la nouvelle œuvre, — d'ailleurs contrefait du bulletin
-trimestriel de l'Œuvre du Livre pour tous, — mis indüment en cause M. Émile Boivin et en sa personne
+trimestriel de l'Œuvre du Livre pour tous, — mis indûment en cause M. Émile Boivin et en sa personne
 l'' Œuvre du Livre pour tous, M. Bernard Lazare, contrôle
 administratif de l'Œuvre du Livre pour tous, vient de
 proposer, par lettre recommandée adressée à M. Georges
@@ -2942,35 +2903,33 @@ arbitres sur toutes les parties du débat.
 Au dernier moment, on m'apporte les neuf numéros
 du Soleil où M. Colomb a collaboré cette année. Je
 supplie qu'on les achète. On ne s'ennuiera pas. Il
-un pape en couleurs près de qui le sous-lieutenant
+y a un pape en couleurs près de qui le sous-lieutenant
 s'efface.
 
 [p. 103] Nous avons reçu trois désabonnements parce que
-4 … M. Simiand m'a flétri. Comme par hasard, deux de ces
+M. Simiand m'a flétri. Comme par hasard, deux de ces
 
-a à … désabonnements appartiennent à la Société Nouvelle de
+désabonnements appartiennent à la Société Nouvelle de
 
-… librairie et d'édition, 17, rue Cujas, Paris, où les nou-
-
-4 veaux Journaux pour tous ont trouvé momentanément:
+librairie et d'édition, 17, rue Cujas, Paris, où les nouveaux Journaux pour tous ont trouvé momentanément:
 un asyle. Le troisième est formellement motivé sur la
-. condamnation que j'ai subie de M. Simiand.
+condamnation que j'ai subie de M. Simiand.
 M. Abel Rey, professeur agrégé de philosophie au
 
-; lycée de Beauvais, nous écrit qu'il se désabonne parce
+lycée de Beauvais, nous écrit qu'il se désabonne parce
 
-Ke: qu'il trouve injustifiées et déplacées mes attaques à
+qu'il trouve injustifiées et déplacées mes attaques
 contre les Journaux. Ce professeur de philosophie me
-ne paraît peu ferré sur les méthodes. Pour savoir si mes
+paraît peu ferré sur les méthodes. Pour savoir si mes
 attaques étaient des attaques, ou si au contraire elles
 
-Ê étaient des défenses, pour savoir si elles étaient ou non
-43 justifiées, placées ou déplacées, il fallait au moins
-4 attendre que j'eusse commencé d'apporter le commencement de la première de mes preuves.
-“4 Ces gens de Beauvais savent tout sans avoir jamais
-…._ rien appris. Il faudra que j'aille me renseigner dans
+étaient des défenses, pour savoir si elles étaient ou non
+justifiées, placées ou déplacées, il fallait au moins
+attendre que j'eusse commencé d'apporter le commencement de la première de mes preuves.
+Ces gens de Beauvais savent tout sans avoir jamais
+rien appris. Il faudra que j'aille me renseigner dans
 
-É cette préfecture. À Paris nous ne sommes que deux qui
+cette préfecture. À Paris nous ne sommes que deux qui
 
 sachions la vérité de cette histoire, M. Colomb et moi.
 
@@ -2978,14 +2937,13 @@ Boivin même ne sait pas tout. Il n'y a donc que
 
 M. Colomb et moi qui puissions conter ce conte.
 
-à M. Colomb voudrait bien le conter, dans le Soleil du
+M. Colomb voudrait bien le conter, dans le Soleil du
 
-quatrième cahier de la quatrième série
 [p. 104] Dimanche. Maïs ses patrons ne veulent pas. C'est
 encore moi qui serai forcé de le conter, dans ces
 
-M. Rey croit que j'attaque les Journaux. J'essaie au
-contraire de les sauver. M. Rey confond {es Journaux
+cahiers. M. Rey croit que j'attaque les Journaux. J'essaie au
+contraire de les sauver. M. Rey confond les Journaux
 avec le gouvernement des Journaux, l'œuvre avec le
 patronat. C'est comme si l'on confondait la France avec
 le gouvernement de la France, le catholicisme avec le
@@ -2999,8 +2957,7 @@ Weulersse, aujourd'hui professeur agrégé d'histoire au
 lycée d'Orléans, m'écrit. Naturellement je ne publie
 que les passages publics::
 
-Je me désabonne aujourd'hui pour deux raisons. Ta cri- à
-tique impitoyable, ?
+Je me désabonne aujourd'hui pour deux raisons. Ta critique impitoyable,
 
 Impitoyable, mon cher camarade: je ne dis pas le
 sixième de ce qu'il faudrait dire pour sauver le socialisme en danger de corruption.:
@@ -3009,49 +2966,48 @@ Ta critique impitoyable et imprudente contre ceux qui
 d'une manière ou d'une autre travaillent pour une cause
 qui est la nôtre m'avait inquiété.
 
-D'une manière ou d'une autre: tout le débat est là, à
+D'une manière ou d'une autre: tout le débat est là,
 mon camarade. Ou ces mots n'ont aucun sens, ou ils.
 signifient: d'un moyen, par un moyen ou par un autre,
-quel que soit le moyen, par n'importe quel moyen. Ou a
+quel que soit le moyen, par n'importe quel moyen. Ou
 ces mots n'ont aucun sens, ou ils signifient que la fin;
 
 [p. 105] justifie les moyens, que la fin socialiste justifie les
-3 moyens politiques. Je me sépare absolument ici de mon
+moyens politiques. Je me sépare absolument ici de mon
 camarade. Credo. Je crois que jamais la fin ne justifie
 les moyens; je crois en particulier que jamais la fin
-ï socialiste ne justifie les moyens politiques; je crois
+socialiste ne justifie les moyens politiques; je crois
 que l'on n'avance pas vers la justice, dans la justice,
-; par la voie de l'injustice, que l'on n'avance pas vers la
+par la voie de l'injustice, que l'on n'avance pas vers la
 vérité, dans la vérité, par la voie du mensonge et de
 l'erreur. Je refuse de recommencer pour le socialisme
-le vieux jésuitisme et la vieille immoralité. à
+le vieux jésuitisme et la vieille immoralité.
 D'une manière ou d'une autre, mon camarade: tout
 notre effort ici tend justement à ne pas travailler d'une
-- manière ou d'une autre, à travailler de la bonne
+manière ou d'une autre, à travailler de la bonne
 manière, qui est la manière juste et la manière vraie.
 Si encore elle se fût attaquée seulement aux doctrines, à
 la tactique, mais elle s'en est prise sans nécessité aux
 personnes.
 Encore un qui n'a pas su lire les cahiers. J'ai assez
 traité des personnalités.
-; Si encore elle ne s'en était prise qu'aux personnalités en
+Si encore elle ne s'en était prise qu'aux personnalités en
 quelque sorte publiques comme celle de Téry. Mais je vois
 aujourd'hui qu'un grave conflit s'est élevé entre toi et
 F. Simiand. Ce conflit, tu en accentues toi-même la gravité
 en soulignant ce nom de Simiand. )
 grave conflit s'est élevé entre M. Simiand et moi. Un
-ù coup de couteau n'est pas un conflit. Quand dans le
-é vingt-et-unième cahier de la troisième série j'ai poussé
-; un cri d'alarme qui n'a pas été mal entendu, j'ignorais
+coup de couteau n'est pas un conflit. Quand dans le
+vingt-et-unième cahier de la troisième série j'ai poussé
+un cri d'alarme qui n'a pas été mal entendu, j'ignorais
 totalement qu'il y eût derrière M. Colomb toute une
-à machination de M. Simiand et de la Société Nouvelle,
+machination de M. Simiand et de la Société Nouvelle,
 
-quatrième cahier de la quatrième série
 [p. 106] Je ne m'en suis aperçu qu'en recevant par derrière
 cette flétrissure inattendue.
 
 Simiand est mieux que moi au courant des affaires du
-parti: jai confiance en lui; c'est un de mes amis.
+parti: j'ai confiance en lui; c'est un de mes amis.
 Moi aussi je croyais que j'étais un de ses amis; je le
 remercie de m'avoir détrompé.
 Depuis longtemps il désapprouve énergiquement la campagne que tu as entreprise: malgré ce que lui—et d'autres
@@ -3064,7 +3020,7 @@ d'émoi, je serais moi-même un malhonnête homme, je
 serais moi-même un larron, d'honorabilité.
 Ce paragraphe de Weulersse est doublement précieux. Weulersse est professeur d'histoire. Il a dû
 entendre parler des méthodes, quand il était élève.
-voitdans un cahier que M. Simiand me flétrit. C'est le;
+Il voit dans un cahier que M. Simiand me flétrit. C'est le;
 temps qu'eût pris un véritable historien, j'ose le dire,
 pour s'abonner, afin de lire dans les cahiers suivants
 ce que je répondrais, et se former ainsi une opinion
@@ -3073,45 +3029,39 @@ sans preuve. Il coupe aussitôt la communication, de
 peur d'écouter la défense que je présenterai.
 Ce paragraphe de Weulersse est triplement précieux.
 Quand je dis qu'il y a des hommes qui suivent aveuglément Simiand comme un chef militaire, j'ai des amis
-qui d'un air entendu me répondent: Mais non, cela a
-n'est pas possible; cela n'est pas de notre temps, nide
+qui d'un air entendu me répondent: Mais non, cela
+n'est pas possible; cela n'est pas de notre temps, ni de
 
 [p. 107] notre milieu. J'en avais depuis longtemps les preuves.
-à Pourquoi je ne les publiais pas, je le dirai dans un in-
+Pourquoi je ne les publiais pas, je le dirai dans un in-
 « Stant. Cette lettre de Weulersse m'apporte une preuve
-a nouvelle, et formelle. Simiand voit et juge à Paris pour
-LE Weulersse, qui, à Orléans, ne voit pas. Il a de Weulersse un blanc-seing, une totale et perpétuelle procu-
-: ration. Et cette procuration s'étend à l'opération la plus
+nouvelle, et formelle. Simiand voit et juge à Paris pour
+Weulersse, qui, à Orléans, ne voit pas. Il a de Weulersse un blanc-seing, une totale et perpétuelle procuration. Et cette procuration s'étend à l'opération la plus
 
-- redoutable, qui est la condamnation sans preuve d'un
+redoutable, qui est la condamnation sans preuve d'un
 ami commun.
 
 Ce paragraphe de Weulersse est quadruplement précieux. Quand je dis que nos cahiers sont l'objet d'un
 boycottage forcené, j'ai des amis qui d'un air entendu
 me répondent: vous feriez bien d'éviter la manie de la
-a persécution. — Naturellement les boycotteurs ne sont
+persécution. — Naturellement les boycotteurs ne sont
 
 pas si bêtes que de s'adresser à mes amis avérés. Ils
 
-s'adressent à Weulersse. Au commencement ils commi-
-: rent la gaffe de s'adresser à quelques-uns de mes véritables amis. Mais ils reçurent de tels avertissements
+s'adressent à Weulersse. Au commencement ils commirent la gaffe de s'adresser à quelques-uns de mes véritables amis. Mais ils reçurent de tels avertissements
 qu'ils n'ont pas recommencé. Depuis longtemps j'ai
 dans mes dossiers les preuves de cette guerre et de ce
 boycottage. Pourquoi je ne les ai pas publiées, je vais
-le dire tout de suite. Il y a deux ans, quand je com-
-… mençai de me défendre et de défendre les cahiers contre
-les premières hostilités de cette guerre, contre l'établissement de ce boycottage, des amis communs intervin-
+le dire tout de suite. Il y a deux ans, quand je commençai de me défendre et de défendre les cahiers contre
+les premières hostilités de cette guerre, contre l'établissement de ce boycottage, des amis communs intervinrent. Aujourd'hui je le demande publiquement à ces
 
-4 rent. Aujourd'hui je le demande publiquement à ces
-
-à amis communs, je le demande à Hubert Bourgin, aux
+amis communs, je le demande à Hubert Bourgin, aux
 seize ou dix-huit amis et camarades communs, je le
 demande à M. Raub, je le demande aux dix ou douze
-ne - maîtres, que je respecte, qui m'ont prié, demandé,
-8 recommandé ou voulu commander, il y a deux ans, de
-4 cesser la défense que j'avais commencé d'opposer aux
+maîtres, que je respecte, qui m'ont prié, demandé,
+recommandé ou voulu commander, il y a deux ans, de
+cesser la défense que j'avais commencé d'opposer aux
 
-quatrième cahier de la qualrième série
 [p. 108] hostilités de la Société Nouvelle, je le leur demande:
 qu'est-ce qu'un ami commun? Quand en arithmétique
 on parle de facteurs communs on entend un facteur qui
@@ -3129,7 +3079,7 @@ ont-ils demandé à la Société Nouvelle et à Simiand
 les engagements symétriques des engagements qu'ils
 demandaient aux cahiers, qu'ils me demandaient, que
 je n'ai pas pris, que j'ai tenus tout de même. Depuis
-deux ans je me tais. Et non seulement je me tais mais …
+deux ans je me tais. Et non seulement je me tais mais
 j'ai fait dans ces cahiers aux éditions de la Société
 Nouvelle une publicité que plusieurs de nos amistrouvaient exagérée; je n'ai pas cessé de vendre à la librairie »
 des cahiers le plus que je pouvais de leurs éditions; si
@@ -3144,38 +3094,34 @@ une importante négociation commerciale et statutaire,
 [p. 109] je fus envers la Société Nouvelle d'une bonne volonté
 vraiment amicale, dont les preuves restent. Le 12 août
 dernier si j'avais voulu causer à la Société Nouvelle,.
-à qui ne tenait pas envers moi ses engagements finan5 ciers, des embarras considérables, je le pouvais. Si
+à qui ne tenait pas envers moi ses engagements financiers, des embarras considérables, je le pouvais. Si
 j'avais voulu me donner le facile agrément de déranger,
 moi aussi, M. Maillard, ce n'est pas une insertion que
-È je lui eusse fait demander. M. Simiand fut chargé de
+je lui eusse fait demander. M. Simiand fut chargé de
 négocier avec moi. Il m'accabla de tant de sourires,
 que je devais me méfier. Naïvement, je ne me méfiais
 pas. J'avais autre chose à faire, que de me méfier. J'eus
-1 la faiblesse de montrer une extrême complaisance. On
+la faiblesse de montrer une extrême complaisance. On
 me récompense aujourd'hui.
-M. Simiand m'écrivait le 15 juillet la lettre suivante:
-here:
-SOCIÈTE NOUVELLE Paris, le 15 juillet 1902
+M. Simiand m'écrivait le 15 juillet la lettre suivante: SOCIÉTÉ NOUVELLE Paris, le 15 juillet 1902
 Mon cher Péguy,
 Je crois qu'un quart d'heure de conservation suflira à
 nous mettre d'accord sur la difficulté qui a frappé ton:
 attention. Peux-tu repasser à la librairie jeudi à la même
-À heure que jeudi dernier (cinq heures et demie): serai à
+heure que jeudi dernier (cinq heures et demie): serai à
 la même heure, à quelques minutes près. (1)
 François Simiand
 (1) Notre scrupuleux correcteur, M. Mahlmann, exige que je mette
 ici que, s'il y a des fautes grossières dans les lettres que nous.
 citons ou que nous publions, c'est qu'elles étaient dans la copie.
 
-quatrième cahier de la quatrième série
 Pourquoi M. Simiand n'envoyait des billets doux le À
 1 juillet 1902 et pourquoi il me flétrissait le 10 octobre
 suivant, c'est ce que je dirai quand je présenterai ma
 défense contre M. Simiand; aujourd'hui je commence à
 présenter la défense des Journaux pour tous contre
 M. Colomb; il ne faut pas croire qu'on me fera lâcher
-la défense des Journaux en m'attaquant personnelle-!
-ment. Quand nous aurons clos notre enquête sur l'affaire des Journaux, alors, mais seulement alors, je commencerai à présenter ma défense contre M. Simiand.
+la défense des Journaux en m'attaquant personnellement. Quand nous aurons clos notre enquête sur l'affaire des Journaux, alors, mais seulement alors, je commencerai à présenter ma défense contre M. Simiand.
 Je le demande seulement aux amis communs, qui
 intervinrent. Ont-ils fait il y a deux ans et incessamment depuis auprès de M. Simiand les démarches qu'ils
 ont faites auprès de moi; ont-ils demandé à M. Simiand
@@ -3188,14 +3134,12 @@ mêmes engagements qu'ils me demandaient, Simiand
 a-t-il pris ou n'a-t-il pas pris ces engagements; s'il ne
 les a pas pris, pourquoi ne me rendait-on pas ma
 liberté, pourquoi au moins ne m'avertissait-on pas; si
-enfin Simiand a pris les engagements que j'ai tenus, a-t-
-il ou n'a-t-il pas tenu ces engagements; le boycottage
+enfin Simiand a pris les engagements que j'ai tenus, a-t-il ou n'a-t-il pas tenu ces engagements; le boycottage
 n'a-t-il pas continué comme devant; un seul de ceux
 qui ne s'étaient pas abonnés, par entente, s'est-il abonné à
 depuis; un seul de ceux qui s'étaient désabonnés, par
 entente, s'est-il réabonné depuis; seul des calomniateurs s'est-il reposé de calomnier; la Société Nouvelle
-a-t-elle cessé un seul instant d'être l'asile des calomnia-
-à Ê teurs et le réduit d'hostiiités; la lettre de Weulersse
+a-t-elle cessé un seul instant d'être l'asile des calomniateurs et le réduit d'hostilités; la lettre de Weulersse
 : répond éloquemment à cette interrogation: malgré ce
 que Simiand, — et d'autres, — ont pu lui dire, il était
 resté abonné. Sans doute c'est que ce que Simiand, et
@@ -3205,46 +3149,39 @@ savoir. Je le savais par tout mon courrier. Pourtant je
 me suis tu, jusqu'au bout. J'ai tenu la promesse que je
 n'avais pas faite. J'ai voulu que l'expérience fût complète. En me condamnant sans m'avoir entendu en mes
 moyens, en me condamnant publiquement, en m'envoyant sur papier d'huissier notification de cette flétrissure, M. Simiand m'a rendu ma liberté. J'en userai.
-Je n'en abuserai pas. Je n'oublie pas que mor premier
+Je n'en abuserai pas. Je n'oublie pas que mon premier
 devoir est mon devoir de gérant. Le soin de ma défense,
-- qui est un devoir aussi, car on ne doit pas s'abandonner
+qui est un devoir aussi, car on ne doit pas s'abandonner
 plus qu'on n'abandonne les autres innocents, ne vient
 qu'après. Je n'oublie pas que mon premier devoir est
-à d'assurer le bon fonctionnement des cahiers; mon pre-
-: mier devoir est de publier des contributions, des documents, des renseignements et des œuvres. Je n'y manquerai pas. Ces polémiques ingrates ne viendront
+d'assurer le bon fonctionnement des cahiers; mon premier devoir est de publier des contributions, des documents, des renseignements et des œuvres. Je n'y manquerai pas. Ces polémiques ingrates ne viendront
 jamais qu'en supplément. C'est tout ce qu'elles valent.
 6734 Le gérant : CHARLES PÉGUY
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
 Un certain nombre de nos abonnés nous ont demandé
 
-:. à qui s'adresser pour faire passer le Jean Coste en feuil- AU ne
+à qui s'adresser pour faire passer le Jean Coste en feuilleton dans les journaux. Pour simplifier les démarches,
 
-leton dans les journaux. Pour simplifier les démarches,
+Lavergne s'est mis de la Société des Gens de Lettres.
 
-La vergne s'est mis de la Société des Gens de Lettres.
-
-Iisufit donc de s'adresser à cette Société, en la forme RS:
+Il suffît donc de s'adresser à cette Société, en la forme
 
 habituelle.
 
 De même pour la Médaille et la lettre de Convocation,
 qui réussiront en feuilleton bref ou en variétés à suivre.
 
-Je suis heureux de noter le Progrès du Loiret, d'Or
-
-léans, parmi les journaux qui ont reproduit le Jean de,
+Je suis heureux de noter le Progrès du Loiret, d'Orléans, parmi les journaux qui ont reproduit le Jean
 Coste en feuilleton.
-
-SEE ; Le
 
 Gollège de France. — Premiér semestre 1902-1903.
 — MM. les lecteurs et professeurs ouvriront leurs ours
 le premier décembre 1902. ECTS NES
 Philosophie grecque et latine. — M. Bergson étudie a
-le vendredi à quatre heures trois quarts, _.
-a l'Histoire de l'idée de temps; TER
-ES le samedi à trois heures trois quarts il expliquere:
+le vendredi à quatre heures trois quarts,
+l'Histoire de l'idée de temps; TER
+ES le samedi à trois heures trois quarts il expliquera le
 second livre de la Physique d'Aristote. a
 
 Cahiers de la quinzaine.

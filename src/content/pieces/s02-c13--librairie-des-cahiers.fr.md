@@ -75,7 +75,7 @@ dans les cahiers 5, 6, 8, ensemble 3 francs
 et dans le cahier II épuisé
 le socialisme et les intellectuels, — conférence faite
 par M. Paul Lafargue à l'Hôtel des Sociétés Savantes le
-non reou non mis dans le commerce
+non revu non mis dans le commerce
 socialisme et collectivisme, — conférence faite par
 M. Émile Vandervelde à l'Hôtel des Sociétés Savantes
 le mardi 6 mars 1900, compte rendu sténographique
@@ -88,16 +88,15 @@ Nos collections de la deuxième série sont presque
 entièrement épuisées. Nous prions instamment ceux de
 nos abonnés qui auraient des cahiers en double de vouloir
 bien nous les renvoyer. Réciproquement ceux de nos
-abonnés quin'auraient pas reçu quelques-uns des cahiers
+abonnés qui n'auraient pas reçu quelques-uns des cahiers
 déjà parus feront bien de nous les demander sans aucun
 retard.
 Beaucoup de nos amis dévoués se servent de leurs
 propres exemplaires pour chercher de nouveaux
 abonnés. Qu'ils n'oublient pas alors de nous demander
-les exemplaires de remplacement. Nous nous permetk tons de recommander à nos amis d'avoir des collections complètes. Les cahiers qui peuvent aujourd'hui
+les exemplaires de remplacement. Nous nous permettons de recommander à nos amis d'avoir des collections complètes. Les cahiers qui peuvent aujourd'hui
 leur sembler oiseux entrent en série tout de même et
-ceux de nos abonnés qui dans dix ans auront la collec
-tion complète pourront alors s'apercevoir que les séries
+ceux de nos abonnés qui dans dix ans auront la collection complète pourront alors s'apercevoir que les séries
 n'ont pas été composées au hasard.
 Nous devons renoncer à publier en cette fin d'année
 un index des deux premières séries. Non qu'un index
@@ -106,8 +105,7 @@ ne soit très utile. Mais nous n'avons pas le temps d'en
 fortement continuées que des index discontinus les
 représenteraient mal. Nous publierons donc des index
 à longues périodes, quinquennaux ou décennaux.
-- Jusque-là nous ne ferons que des catalogues. Provisoïi=
-rement nos abonnés pourront eux-mêmes se composer
+Jusque-là nous ne ferons que des catalogues. Provisoirement nos abonnés pourront eux-mêmes se composer
 des index appropriés à leurs besoins.
 Dans leur deuxième série les Cahiers de la Quinzaine
 ont publié
@@ -148,30 +146,30 @@ Parti socialiste français exactement toutes les paroles
 françaises officiellement prononcées au récent congrès
 socialiste international.
 Cette sténographie a une incontestable valeur historique
-parce que la plupart des orateurs ont parlé en
+a) parce que la plupart des orateurs ont parlé en
 français
 parce que les dévoués traducteurs officiels choisis
 parmi les délégués ont traduit valablement en français
 les discours prononcés dans les autres langages.
 Nous n'avons pas demandé pour ce compte rendu
 sténographique l'investiture officielle
-parce qu'elle était usurpée pour un compte rendu
+a) parce qu'elle était usurpée pour un compte rendu
 analytique établi sans la connaissance des textes
 parce que nous ne voulons soumettre à l'autorité
 de personne, individu ou comité, un texte historique
 établi scientifiquement.
-La sténographie établie par les soins des cahiersaété
+La sténographie établie par les soins des cahiers a été
 relue par celui des socialistes français qui connaît le
 mieux le mouvement socialiste international.
 
 [p. 7] Nous la publierons à la fin de cette série en un fort
-Mais on peut recevoir toutes les publications de
-la deuxième série en s'abonnant simplement à la a
+cahier d'au moins 180 pages. Mais on peut recevoir toutes les publications de
+la deuxième série en s'abonnant simplement à la
 deuxième série des cahiers.
 Nous servons des abonnements ordinaires
-vingt francs
+à vingt francs
 et des abonnements de propagande
-huit francs.
+à huit francs.
 Il voa sans dire qu'il n'y a pas une seule différence
 de service entre ces deux abonnements. Nous voulons
 seulement que nos cahiers soient accessibles à tout le
@@ -184,12 +182,11 @@ Nous envoyons éventuellement nos cahiers à qui nous
 les demande.
 Les cahiers épuisés de la deuxième série ne sont
 envoyés qu'aux nouveaux abonnés fermes à la
-Depuis le premier juin nous n'avons maintenu sur
+deuxième série. Depuis le premier juin nous n'avons maintenu sur
 nos listes que
-les abonnés qui ont payé une somme égale ou
+a) les abonnés qui ont payé une somme égale ou
 supérieure à huit francs pour leur abonnement à la
 les abonnés qui paient régulièrement leur abonnement par mensualités ou fractions.
-treizième cahier de la deuxième série
 
 [p. 8] Nous tenons gratuitement à la disposition de nos
 abonnés
@@ -209,7 +206,7 @@ d'établir pour la fin de ce mois le bilan que nous devons
 fin juillet ou commencement d'août. Dès à présent nous
 pouvons croire que ce bilan ne sera pas mauvais.
 
-- L'appel très sérieux que nous avons adressé naguère
+L'appel très sérieux que nous avons adressé naguère
 à nos amis et à nos abonnés a eu ce résultat singulier
 que nos amis et que nos abonnés ont redoublé de zèle
 efficace pour nous. Aucun ne s'est dit: Puisque ça devient difficile, je m'en vais. Maïs la plupart se sont dit
@@ -226,19 +223,18 @@ Cahiers se suffiront financièrement à eux-mêmes. Ils
 vivront par les moyens du bord. J'entends par là que le
 produit des souscriptions extraordinaires et des souscriptions mensuelles régulières, des abonnements de
 souscription, des abonnements ordinaires et des abonESS LIBRAIRIE DES CAHIERS
-[p. 9] - nements de propagande, renforcé des bénéfices que
+[p. 9] nements de propagande, renforcé des bénéfices que
 nous réalisons dans le commerce de la librairie, couvrira les dépenses. Le progrès de l'abonnement a été
 merveilleux. Nous avions 263 abonnés fermes à la fin de
 la première série. Nous en avons aujourd'hui environ
 1.200. Nous avons ainsi gagné au moins 1.000 abonnés,
 puisque nous avons eu au commencement de la
 
-Le taux des abonnements a fort honnêtement pro- à
-gressé. Nous avons cinq ou six abonnements de souscription, à peu près 600 abonnements ordinaires, à peu
+Le taux des abonnements a fort honnêtement progressé. Nous avons cinq ou six abonnements de souscription, à peu près 600 abonnements ordinaires, à peu
 près 600 abonnements de propagande.
 
 Les souscriptions mensuelles régulières s'accroissent
-régulièrement. Les anciennes souscriptions mensuelies
+régulièrement. Les anciennes souscriptions mensuelles
 se sont maintenues. De nouvelles sont venues. Une
 vingtaine au moins de nos abonnés se sont mis à nous
 envoyer régulièrement un, deux, trois, cinq francs par
@@ -254,34 +250,32 @@ Nous espérons que des achats de ce genre se produiront
 
 pour le Jean Coste et pour les prochains cahiers pairs.
 
-Onsait que le prochain cahier sera un dossier aussi
+On sait que le prochain cahier sera un dossier aussi
 
-è complet qu'il faudra du mouvement pour la liberté en
+complet qu'il faudra du mouvement pour la liberté en
 Russie depuis l'excommunication de Tolstoi.
 
 Mais surtout nous sommes heureux d'annoncer à nos
 
 treizième cahier de la deuxième série
-[p. 10] véritables amis que la librairie des cahiers sauverasans doute les cahiers, fournira l'appoint indispensable.
+[p. 10] véritables amis que la librairie des cahiers sauvera sans doute les cahiers, fournira l'appoint indispensable.
 André Bourgeois me communique les premiers résultats de la librairie. Ces résultats passent mon espérance. Et pourtant on m'accuse d'avoir l'espérance
-La première opération date du 15 février 1907.
+facile: OPÉRATIONS DE LA LIBRAIRIE La première opération date du 15 février 1907.
 En 3 mois et demi.. 464 volumes 1.334 francs
 Les nombres de la première colonne sont ceux des
 volumes que nous avons achetés chez les éditeurs pour
-- nos abonnés. Les nombres de la deuxième colonne
+nos abonnés. Les nombres de la deuxième colonne
 représentent les sommes que nous avons reçues de nos
 abonnés pour les volumes que nous leur avons vendus.
 Si l'on veut bien considérer que notre service de librairie
 commence à peine à fonctionner et qu'il commence
-fonctionner dans les mois les moins favorables, on
+à fonctionner dans les mois les moins favorables, on
 sera heureux de ce premier résultat. Un tel commencement nous permet d'espérer que dès la rentrée prochaine, aux bons mois d'octobre, novembre, décembre,
 janvier, nous ferons beaucoup d'affaires.
 On sait que les bénéfices de la librairie sont versés
 intégralement au budget des cahiers. Nous répétons
 que la librairie des cahiers ne coûte rien aux cahiers
-[p. 11] que du travail. Dans ces conditions nous pouvons éva-
-
-- Juer à ‘un cinquième environ du prix de vente le bénéfice
+[p. 11] que du travail. Dans ces conditions nous pouvons évaluer à ‘un cinquième environ du prix de vente le bénéfice
 introduit. C'est dire que depuis sa fondation la librairie des cahiers a rapporté aux cahiers, qui en avaient
 besoin, environ deux cent cinquante francs, soit à peu
 près la moitié de ce que nous coûte la fabrication d'un
@@ -293,7 +287,7 @@ Il y a pour nous tout avantage à cette opération.
 
 Nous avons pour nos cahiers un personnel et des frais
 généraux. Sans augmenter ni ce personnel ni ces frais
-généraux nous pouvons faire la commission detousles
+généraux nous pouvons faire la commission de tous les
 livres pour tous nos abonnés. Le personnel en fonctions
 est librement et entièrement dévoué aux cahiers.
 L'administrateur ponctuel qui a si parfaitement organisé l'administration de nos éditions a non moins
@@ -306,12 +300,10 @@ Nous envoyons franco à domicile à Paris aux mêmes
 conditions.
 
 Nous envoyons franco à domicile en province et
-l'étranger aux prix marqués pour toute commande
+à l'étranger aux prix marqués pour toute commande
 inférieure à onze francs.
 Nous envoyons franco à domicile en province avec
-treizième cahier de la deuxième série
-[p. 12] les plus fortes réductions usuelles, c'est-à-dire exac- ES
-tement aux prix de l''Odéon, pour toute commande
+[p. 12] les plus fortes réductions usuelles, c'est-à-dire exactement aux prix de l''Odéon, pour toute commande
 égale ou supérieure à onze francs.
 Notre service de librairie est rigoureusement réservé
 à nos abonnés.
@@ -329,7 +321,7 @@ de fortes commandes peuvent déposer à M. André
 Bourgeois des sommes qui sont ainsi en compte courant.
 Ils n'ont plus qu'à nous envoyer leurs commandes sur
 carte postale. Nos factures portent le décompte
-chaque envoi.
+à chaque envoi.
 Pour nous faciliter le travail, nous demandons à nos
 abonnés de nous envoyer des feuilles ou des fiches de
 commandes exactement énoncées.
@@ -366,7 +358,7 @@ au jeudi quinze août inclus.
 Nous sommes heureux surtout de fournir aux bibliothèques. Nous ne saurions trop engager nos amis
 perdus des campagnes et des petites villes à fonder
 sans formalités des bibliothèques. Autant les groupes
-parloirs parlementaires sont vains, autant les sociétés
+à parloirs parlementaires sont vains, autant les sociétés
 de lecture sont eflicaces, pourvu qu'on y lise.
 Nous fournissons toutes espèces de livres, non seuletreizième cahier de la deuxième série
 [p. 14] ment de littérature, mais de sciences, droit, médecine,
@@ -400,9 +392,10 @@ pour que les cahiers suivent.
 volume de la Bibliothèque Charpentier.
 ALFRED DREYFUS
 Pris dans nos bureaux ou franco
-Franco à domicile en province ou à l'étranger: AS
+à domicile à Paris 3 francs Franco à domicile en province ou à l'étranger: AS
 Seul ou dans une commande inférieure
 Dans une commande égale ou supérieure
+à onze francs 3 francs
 Les anciens dreyfusards voudront avoir ce livre.
 L'auteur le présente ainsi
 Je raconte uniquement dans ces pages ma vie pendant
@@ -418,23 +411,23 @@ vivront dès la troisième série et que l'amortissement
 de la dette initiale pourra commencer peu après. Il
 n'en reste pas moins cette dette. J'en donnerai une
 idée en disant que le déficit n'existerait pas
-si nous n'avions jamais servi d'abonnements
+a) si nous n'avions jamais servi d'abonnements
 gratuits ;
 si nous avions fondé la librairie des cahiers en
 même temps que les cahiers;
 si nous n'avions pas eu à faire le lancement de la
-Je dirai ailleurs ou j'ai dit?
+deuxième série. Je dirai ailleurs ou j'ai dit?
 pourquoi nous avons servi des abonnements
 gratuits;
 pourquoi nous n'avons pas fondé la librairie des
 cahiers en même temps que les cahiers;
 pourquoi nous avons fait le lancement de la
-Provisoirement il suffit que l'on sache
-que nous ne servons plus d'abonnements gratuits
+deuxième série. Provisoirement il suffit que l'on sache
+a) que nous ne servons plus d'abonnements gratuits
 que la librairie des cahiers marche bien
-que nous n'aurons plus jamais à faire un grand
+; c) que nous n'aurons plus jamais à faire un grand
 lancement.
-Il reste qu'il pour le présentun déficit, pourlequelje
+Il reste qu'il y a pour le présent un déficit, pour lequel je
 me suis engagé corps et biens. Je demande s'il est juste
 qu'on m'en laisse porter toute la responsabilité jusqu'à
 l'amortissement. Tel est le sens exact de l'appel que
@@ -447,7 +440,7 @@ demander si les cahiers vivraient ou si l'on réussirait
 me laisser pas, au commencement d'une entreprise
 pertinace, la responsabilité d'assez gros engagements.
 Comptons sur nous-mêmes, en attendant que les
-sur nous pauvres. Que nos amis pauvres nous envoient
+mœurs publiques soient restituées. Pauvres, comptons sur nous pauvres. Que nos amis pauvres nous envoient
 régulièrement un ou deux francs par mois. Plusieurs
 ont déjà commencé. Que nos amis plus pauvres se mettent plusieurs ensemble et souscrivent des abonnements
 collectifs ou des souscriptions mensuelles collectives.
@@ -456,17 +449,15 @@ simple probité demande que tous ceux qui nous lisent
 contribuent quelque peu à nous rémunérer. On ne peut
 demander que nos cahiers travaillent pour un salaire
 de famine. Toutes les fois que dans les campagnes et
-dans les villes de province nos cahiers sont lus en com-
-- mun, que nos lecteurs s'entendent pour s'abonner et
+dans les villes de province nos cahiers sont lus en commun, que nos lecteurs s'entendent pour s'abonner et
 pour souscrire en commun, sans aucunes formalités.
 Outre qu'elle produit beaucoup plus, la souscription
 mensuelle régulière a cet avantage moral incomparable
-qu'elle demande au souscripteur une attention constante, une activité maintenue, un effort soutenu. L'ouvrier, l'employé, le professeur, le répétiteur, l'institu__ teur qui pense à nous au commencement de chaque
+qu'elle demande au souscripteur une attention constante, une activité maintenue, un effort soutenu. L'ouvrier, l'employé, le professeur, le répétiteur, l'instituteur qui pense à nous au commencement de chaque
 mois nous console plus que tout des anciens lâchages
 vulgaires.
 Des amis nous demandent parfois pourquoi nous
 composons les cahiers de telle ou telle manière. Ils
-treizième cahier de la deuxième série
 [p. 18] pensent bien que nous avons nos raisons. Ils nous les
 demandent. Nous ne pouvons les donner dans les
 cahiers mêmes. Les cahiers doivent démontrer leur vie
@@ -476,7 +467,7 @@ donc un mémoire, qui ne sera pas publié dans les séries
 des cahiers, où je donnerai ces raisons.
 Nous prions ceux de nos abonnés qui vont en vacances de vouloir bien nous chercher des abonnements
 dans les régions qu'ils n'ont pas encore épuisées.
-notre connaissance et parmi les républicains il a été
+A notre connaissance et parmi les républicains il a été
 commis Cette année au moins quatre tentatives de
 boycottage
 la première contre les Cahiers de la Quinzaine;
@@ -496,7 +487,9 @@ Nous publions aujourd'hui un dossier du boycottage
 exercé contre les Temps nouveaux et un dossier de la
 Coopération des idées.
 
-[p. 19] Nous lisons dans le Socialiste, organe central du
+[p. 19] COMPTE RENDU DE MANDAT
+
+Nous lisons dans le Socialiste, organe central du
 Parti ouvrier français, numéro du 9-16 juin: Le
 Orléans. — Le citoyen Lucien Roland, membre du
 Conseil national, a fait, au groupe d'études sociales, une
@@ -548,10 +541,9 @@ d'opposer un démenti catégorique aux propos que vous
 me prêtez.
 Veuillez insérer cette lettre dans votre prochain cahier. De
 Je prépare un mémoire pour assurer définitivement
-ma défense personnelle et celle des cahiers. à
+ma défense personnelle et celle des cahiers.
 Ce mémoire ne sera pas publié dans les séries des
-Ceux de nos abonnés qui suivent nos indications se
+cahiers. Charles Péguy Ceux de nos abonnés qui suivent nos indications se
 sont abonnés à la Bibliothèque Socialiste commencée
-par la Société Nouvelle de librairie et d'édition, publi
-cation momentanément suspendue. Ils ont donc en mains
+par la Société Nouvelle de librairie et d'édition, publication momentanément suspendue. Ils ont donc en mains
 le Proudhon de M. Hubert Bourgin.

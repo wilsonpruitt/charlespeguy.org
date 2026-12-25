@@ -69,12 +69,10 @@ juillet 1903..................... deux francs — —
 Louis Ménard, une étude préliminaire à la réim- Lee
 pression de Louis Ménard, Prologue d'une Révolution #75
 
-Le: en vente à la librairie des cahiers ‘#à
-Danrez HaLévy. — Essai sur le mouvement ouvrier en France. — Société Nouvelle de Librairie et
-Danrec Harévy RoBerr DREYFUS. — une traduc- #4
-tion française (1893) de Frénéric Nrerzscne. — le Cas
+Le: en vente à la librairie des cahiers Daniel Halévy. — Essai sur le mouvement ouvrier en France. — Société Nouvelle de Librairie et
+Danrec Harévy RoBerr DREYFUS. — une traduction française (1893) de Frédéric Nietzsche. — le Cas
 Wagner, un problème musical........... deux francs » Au A
-aprés un travail inédit de madame Duclaux. Librairie à
+aprés un travail inédit de madame Duclaux. Librairie
 de Pages Libres. 1907............. cinquante centimes nt.
 
 Laissez-moi vous dédier ce conte où vous reconnaîtrez les traces d'expériences qui nous furent À
@@ -82,23 +80,23 @@ communes et le souvenir d'un travail qu'assurément nous ne renonçons pas.
 
 ‘Se isode il
 
-pars, c'est donc vrai... pensait Julien Guinou.
+JE pars, c'est donc vrai... pensait Julien Guinou.
 Il entrait sur un quai de la gare du Nord,
 longeant un train, toutes portières ouvertes, où
 s'installaient des voyageurs. A sa gauche marchait
-; son père, vieil ouvrier aux allures ballantes, qui
-È ù portait une valise assez lourde. Une jeune fille, À
+son père, vieil ouvrier aux allures ballantes, qui
+portait une valise assez lourde. Une jeune fille,
 Adeline, sa camarade, son amie, presque sa fiancée,
-à. l'accompagnait, appuyée à son bras droit.
-de — Monte là, fitelle soudain, désignant, du doigt
-4 un compartiment vide. FE.
+l'accompagnait, appuyée à son bras droit.
+— Monte là, fitelle soudain, désignant, du doigt
+un compartiment vide.
 Julien regarda, monta sans mot dire. Son père lui
 tendit la valise. Il la posa sur une banquette et se
 tint debout dans l'ouverture de la porte. C'était un
 jeune homme au corps maigre, au teint mauvais,
-b. d'une blancheur faubourienne. Il portait au cou des #1
-cicatrices de scrofules, et son visage n'avait de}
-"4 beauté que par l'expression volontaire, l'éclat dur
+d'une blancheur faubourienne. Il portait au cou des
+cicatrices de scrofules, et son visage n'avait de
+beauté que par l'expression volontaire, l'éclat dur
 des yeux clairs.:
 
 Daniel Haléoy ne
@@ -107,12 +105,11 @@ Julien détournait les yeux. Il n'aimait pas son père
 et le méprisait. Il aimait Adeline et l'estimait assez,
 mais se trouvait gêné par la différence de ses pensées. Il était heureux, uniquement heureux, au
 moment de rompre les liens de sa vie besogneuse et
-d'aller, comme font les riches, à la campagne con- À
-naître un long loisir. Adeline sentait le chagrin de
+d'aller, comme font les riches, à la campagne connaître un long loisir. Adeline sentait le chagrin de
 perdre son ami et le sentait d'autant plus vif que
 lui ne sentait rien, « Je vais être seul, pensait
 constamment Julien Guinou. seul, sans famille.
-sans camarades, sans trayail..…
+sans camarades, sans travail..…
 Le père Guinou, connaissant bien son fils, bourra
 paisiblement sa pipe en attendant que le train partit.;
 L'heure était proche: un employé survint qui ferma
@@ -131,8 +128,8 @@ adieu, regarde-moi, Julien, regarde-moi.
 
 Les wagons s'ébranlèrent, d'une allure insensible,
 glissante et douce. Adeline recula soudain et Julien,
-penché sur la portière, resta tourné vers elle comme de
-s'il eût voulu réparer un peu du mal qu'il avait "0
+penché sur la portière, resta tourné vers elle comme
+s'il eût voulu réparer un peu du mal qu'il avait
 fait. Mais ce mouvement de pitié fut rapide, Il regarda la gare décroissante et respira profondément,;
 dilaté par sa fuite et sa délivrance. À
 
@@ -144,24 +141,24 @@ Ma petite Adeline, dit-il, marchant à côté d'elle
 
 à lourdes enjambées, ce que je vais vous dire, je
 vous l'ai dit souvent: si vous épousez mon garçon,
-vous n'aurez pas la vie commode c'est mieux
-qu'on vous prévienne; la tête malade, le corps “4
+vous n'aurez pas la vie commode et c'est mieux
+qu'on vous prévienne; la tête malade, le corps
 malade, il n'y a que du malheur en lui,
 
 Adeline fut blessée par ces paroles.
 
-; — Monsieur Guinou, fit-elle sèchement, Julien ne
+— Monsieur Guinou, fit-elle sèchement, Julien ne
 ressemble à personne et vous ne le comprenez pas.
-à Je m'en vais, Au revoir,
+Je m'en vais, Au revoir,
 Elle tourna vers la gauche et partit vers son
-Quartier lointain, Ménilmontant. Elle avait oette
-1 rapide allure des ouvrières habituées aux longues
+Quartier lointain, Ménilmontant. Elle avait cette
+rapide allure des ouvrières habituées aux longues
 courses quotidiennes, le matin vers la ville, le soir
 
 [p. 16] vers le faubourg. Elle marchait vite, mais son
 visage jeune restait soucieux.
 Julien Guinou avait toujours été son camarade.
-Ils avaient habité la même rue, étudié dans des à
+Ils avaient habité la même rue, étudié dans des
 écoles voisines. Julien était un enfant songeur et
 solitaire; Adeline s'était pliée à ces goûts singuliers.
 Ils avaient grandi ensemble et seuls, dédaignant les
@@ -171,12 +168,11 @@ pour les idées et pour les livres qu'il se procurait à
 grand peine. Adeline avait l'intelligence prompte,
 elle put comprendre et suivre son ami. D'abord il
 fut anarchiste: elle écouta ses colères, ses espoirs,
-et se laissa plus d'une fois mener aux réunions pri-;
-vées ou publiques de la secte. Puis Guinou connut
+et se laissa plus d'une fois mener aux réunions privées ou publiques de la secte. Puis Guinou connut
 un autre groupe, et voulut s'occuper uniquement
 de poésie, de littérature audacieuse. Qu'il fût anarchiste ou qu'il fût décadent,' Adeline l''admirait,
 l'approuvait toujours, et son attention toujours
-prête, sa docilité féminine suflisaient à procurerun
+prête, sa docilité féminine suflisaient à procurer un
 peu d'apaisement et de joie à l'âme tendue de Julien.
 Elle lui‘avait voué ses premières tendresses: la vie
 ne les désunit pas. La boutique de bijouterie où elle
@@ -185,30 +181,28 @@ où il travaillait. Chaque jour tous deux cheminaient,
 déjeunaient ensemble, puis, le soir venu, se retrouvaient encore dans une petite université popu16;
 
 [p. 17] laire: ils y rencontraient quelques personnes, isolées
-comme eux-mêmes dans le grossier faubourg et les à
+comme eux-mêmes dans le grossier faubourg et les
 
 seules qu'ils consentissent à estimer.:
 Pourquoi Julien s'était-il brusquement lassé d'une;
 
 vie qu'il avait longtemps trouvée douce? Sans
 
-doute, ces nuits d'étude l'avaient épuisé. Il avaitlu
+doute, ces nuits d'étude l'avaient épuisé. Il avait lu
 Verlaine, Laforgue, la comtesse de Noailles. Il avait
 appris par cœur des centaines de vers, ravi d'abord,
 
-puis saisi d'un désespoir que la jeune fille compre-;
-
-nait mal. Elle voyait naître en lui une humeur singulière. Elle l'interrogeait, il ne répondait pas.?
+puis saisi d'un désespoir que la jeune fille comprenait mal. Elle voyait naître en lui une humeur singulière. Elle l'interrogeait, il ne répondait pas.?
 Parfois il l'évitait. Non sans peine il se résignait à
 rentrer chez ses parents. Il ne voulait plus travailler
 
 et semblait révolté contre toute sa vie. Adeline le
-- mena plus d'une fois, tel un enfant récalcitrant,
+mena plus d'une fois, tel un enfant récalcitrant,
 
-à la porte de son magasin. Elle avait, comme tant à
+à la porte de son magasin. Elle avait, comme tant
 
 de filles du peuple, un instinct pratique et sage qui
-manquait à Julien, « Il faut bien vivre disait-elle a
+manquait à Julien, « Il faut bien vivre », disait-elle
 désolée. Il répondait: « Je suis poitrinaire, je vais
 mourir. » C'était l'une des idées de son hypocondrie.
 
@@ -218,21 +212,19 @@ apaiser cet état de neurasthénie. Un jeune bourgeois,
 
 nommé Clément Dorsel, qui voyait souvent Julien à
 son université populaire, prit la peine d'intriguer
-et sut lui procurer un lit au sanatorium d'Angi- ne
+et sut lui procurer un lit au sanatorium d'Angine
 4 court: il partait à l'instant même et s'y rendait.
 
 [p. 18] Adeline se remémorait en marchant le pénible
-passé et tâchait, mais tâchaïit en vain, d'espérer un
+passé et tâchait, mais tâchait en vain, d'espérer un
 meilleur avenir. Le singulier adieu de son ami
 l'avait impressionnée. « Pauvre Julien! » pensait-elle
 
-; sans nul soupçon de reproche. Car elle ladmirait,
-
-leplaignait etla pitié l''empêchait de blâmer. « Pauvre
+sans nul soupçon de reproche. Car elle l'admirait, le plaignait et la pitié l''empêchait de blâmer. « Pauvre
 Julien! quelle nouvelle idée le tourmente? quand il
-me reviendra, que fera-t-il? Julien esttropintelligent
+me reviendra, que fera-t-il? Julien est trop intelligent
 pour être pauvre. Il faudrait qu'il fût riche, comme
-ceux qu'il connaît au Foyer, comme M. Dorsel, par À
+ceux qu'il connaît au Foyer, comme M. Dorsel, par
 exemple, qui a le temps de lire tous les livres... »
 
 Adeline suivait sans hâte la rue populeuse de
@@ -241,15 +233,14 @@ regret, car elle savait qu'aucun des siens ne compatirait à sa peine, ni son p�
 toujours grondante: et son besoin était extrême de
 n'être ni seule, ni rudoyée. Sa tristesse était plus
 poignante dans cet entour de maisons familières
-qu'animaient tous ses souvenirs. Elle tenait en marchant la tête un peu baïissée, comme pour arrêter
+qu'animaient tous ses souvenirs. Elle tenait en marchant la tête un peu baissée, comme pour arrêter
 dans son sein les sanglots prêts à monter. Soudain
 elle pensa au Foyer, la petite université populaire
 où elle avait tous ses amis:
 
 — C'est aujourd'hui dimanche, se dit-elle. Sans
 doute ils sont venus au comité, Rudoul et le vieux
-Marot, ou monsieur Dorsel ou mademoiselle Gail-
-lon... J'y passerai.
+Marot, ou monsieur Dorsel ou mademoiselle Gaillon... J'y passerai.
 
 [p. 19] La jeune fille, dans la tristesse même, restait si
 accessible aux impressions heureuses que ce rapide
@@ -261,24 +252,24 @@ pénétra dans une rue étroite que des jardins bordent
 d'une part et d'autre part des maisons basses, dont
 l'une est décorée d'une inscription rouge: Le Foyer,
 
-. Université populaire et Coopérative du XX° arrondissement.
+Université populaire et Coopérative du XX° arrondissement.
 Adeline entra dans cette maison. Elle traversa.:
 
 vite la boutique mal ordonnée, sans prendre garde
 aux ménagères qui faisaient leurs achats, sans?
 
 adresser un bonjour au commis, et se dirigea vers
-la petite salle où quelques personnes, assises dans A
+la petite salle où quelques personnes, assises dans
 la clarté douteuse émanée d'une cour, paraissaient
-délibérer ou travailler ensemble. Gi.
-— Bonjour, mademoiselle Adeline! fit un concert À
+délibérer ou travailler ensemble.
+— Bonjour, mademoiselle Adeline! fit un concert
 
 de voix souhaitant la bienvenue.
 — Guinou vient de partir, dit-elle sans répondre
 
 et s'assit. Ses yeux étaient rouges et elle froissait
 
-. un mouchoir humide de ses larmes.
+un mouchoir humide de ses larmes.
 — Parti ce matin? s'enquit l'un des hommes.
 
 — Je l'ai conduit jusqu'à la gare, j'en reviens.
@@ -300,8 +291,8 @@ fidèles, derniers soutiens de cette société qui dépécomptable, au vaste cor
 plissé, homme d'espoir invincible qui depuis vingt
 années suscitait et faisait durer des groupes d'action ouvrière. Ses cheveux grisonnaient, il sentait
 la fatigue de l'âge et la mélancolie du médiocre
-succès: mais un instinct de lutte le maiïntenait touet barbue, bourgeois de mise râpée. IL avait été 1]
-« pion » dans un collège, et répétiteur de mathématiques; puis, retiré, vivait d'une rente infime mais 3%
+succès: mais un instinct de lutte le maiïntenait touet barbue, bourgeois de mise râpée. IL avait été
+« pion » dans un collège, et répétiteur de mathématiques; puis, retiré, vivait d'une rente infime mais
 suffisante pour ses goûts. Il aimait la science, et
 savait toujours dénicher quelques livres à lire. IL
 aimait la musique, et un de ses parents lui envoyait:
@@ -311,31 +302,28 @@ pour lui assurer du bonheur. —Groslay, le serrurier,
 de mine campagnarde, âme ouverte, encline aux so-
 aimables, aux espoirs généreux, inaccessible
 
-[p. 21] à la vilenie parisienne. — Mégy, l'électricien, ado- (
-lescent au front ample, aux yeux bleus, le plus de
+[p. 21] à la vilenie parisienne. — Mégy, l'électricien, adolescent au front ample, aux yeux bleus, le plus
 jeune du groupe et le plus grave. — Dorsel, différent d'allures et de tenue, bourgeois, seul de sa
 race. Il était un peu fonctionnaire, un peu homme
 de lettres, selon l'usage de Paris. Il tenait un emploi
 à la bibliothèque de l'Arsenal et publiait dans quelques revues des essais de critique. La curiosité
 l'avait attiré parmi ces ouvriers, l'amitié l'y avait
-retenu: il leur donnait, de mois en mois, une cau- de
-serie, et venait aux séances de leur comité. —
-Mademoiselle Gaillon, la féministe, l'étrange créature, au corps un peu difforme, aux traits un peu à
+retenu: il leur donnait, de mois en mois, une causerie, et venait aux séances de leur comité. —
+Mademoiselle Gaillon, la féministe, l'étrange créature, au corps un peu difforme, aux traits un peu
 obliques, comme si un coup de vent, survenu par la;
 droite, eût légèrement repoussé vers la gauche les
 yeux, le nez, la bouche; mais un regard si doux,
 vaste et mouillé apparaissait à travers ce désordre,
 un sourire si tendre y passait, que mademoiselle
 Gaillon avait tout de même beaucoup de charme
-et, par éclairs, de la beauté. Elle vivait seule, couchaït sur un grabat, se nourrissait de fromage et de
+et, par éclairs, de la beauté. Elle vivait seule, couchait sur un grabat, se nourrissait de fromage et de
 pain, gagnait chaque matin, en quatre ou cinq
 heures de corvée, le peu de sous qu'elle dépensait
 puis donnait le meilleur de ses jours aux amis en
-peine ou malades qu'elle allait visiter. A
+peine ou malades qu'elle allait visiter.
 En d'autres temps ils se retrouvaient plus nombreux dans cette petite salle: quinze, vingt, zélés,,
 
-[p. 22] heureux et riches d'intentions. Aux soirs de confé-
-; rences on ouvrait la porte de la boutique et les
+[p. 22] heureux et riches d'intentions. Aux soirs de conférences on ouvrait la porte de la boutique et les
 auditeurs s'y pressaient. Parfois il fallut s'établir
 dans un préau d'école: les hommes sérieux du
 quartier venaient tous. Mais cette première ardeur
@@ -343,20 +331,20 @@ avait décru. Les uns s'étaient lassés; d'autres avaient
 été détournés par l'âge, par des soucis de famille,
 de santé: maint camarade disparut ainsi. Comme!
 une troupe réduite marche dans la bataille, décimés,
-non pas abattus, réduits à dix, réduits à huit, à
+non pas abattus, réduits à dix, réduits à huit,
 réduits à sept, les militants du « Foyer » continuaient la besogne. Le hasard les avait rapprochés
 dans la vague multitude d'un faubourg parisien, et
 ils restaient ensemble, ils s'efforçaient toujours,
 maintenus par les habitudes, par la peur d'être seul:
-ù comme aussi par un sentiment de ténacité instinctive, d'affection et d'honneur.
-Ils étaient tristes, ce matin-là, à cause de celui à
+comme aussi par un sentiment de ténacité instinctive, d'affection et d'honneur.
+Ils étaient tristes, ce matin-là, à cause de celui
 qu'ils perdaient, ce Guinou dont la jeune fille venait
 annoncer le départ.
 Dorsel se leva et s'assit près d'elle.
 — Il ne faut pas que vous soyez inquiète, lui
 dit-il. Nous avons obtenu qu'on reçoive Guinou
-4 dans un sanatorium. Mais son état n'est pas grave,
-nullement; il n'est pas tuberculeux; c'est de repos À
+dans un sanatorium. Mais son état n'est pas grave,
+nullement; il n'est pas tuberculeux; c'est de repos
 qu'il a besoin; c'est un temps de repos que nous lui
 avons procuré.
 
@@ -367,7 +355,7 @@ malade, dit-elle, et qu'on me dise le nom de sa
 maladie. J'aimerais mieux qu'il soit tuberculeux.
 Je le soignerais alors, je le guérirais peutêtre... —
 C'est le cerveau qui est touché.
-; La jeune fille semblait absorbée par son émotion.
+La jeune fille semblait absorbée par son émotion.
 Et tout à coup avec un long sanglot qui lui rompit
 la voix:
 — Il m'a quittée sans un adieu, s'écria-t-elie,
@@ -379,7 +367,7 @@ sollicitude et gêne. Mademoiselle Gaillon lui toucha
 doucement l'épaule.
 — Adeline, dit-elle, venez avec moi, sortons...
 Les deux femmes partirent ensemble, et Rudoul,
-autour de la chaise restée vide.
+Dorsel, Mégy, Marot. Groslay se trouvèrent debout autour de la chaise restée vide.
 — Notre pauvre Foyer! dit Groslay.
 — Il finit mal, murmura le vieux Marot, et nul
 de ses compagnons ne contredit cette prédiction de
@@ -400,10 +388,10 @@ De quoi vous parlait-il?
 — De ses lectures, de sa santé, de ses colères,
 surtout de ses lectures, je crois.
 Et le vieil homme ajouta
-— Ce pauvre Guinou, vous savez, c'est un peu la à
-victime de nos livres. À
+— Ce pauvre Guinou, vous savez, c'est un peu la
+victime de nos livres.
 De mes livres, traduisit aussitôt Dorsel, non sans
-quelque ennui: car il avait ouvert sa bibliothèque à LL:
+quelque ennui: car il avait ouvert sa bibliothèque à
 Guinou.
 Cependant Guinou descendait de son train et,
 laissant ses paquets à la station, dédaignant
@@ -436,10 +424,10 @@ un épisode. — a
 [p. 26] Guinou dut subir une visite médicale qui lui
 fit perdre un temps dont il maudit la fuite.
 Libre, il prit en hâte quelques livres et s'installa
-sur la chaise longue qui lui avait été montirée.
+sur la chaise longue qui lui avait été montrée.
 
 Un homme au visage émacié, au regard vaincu,
-son voisin, le regarda et lui souhaïta une bienvenue
+son voisin, le regarda et lui souhaita une bienvenue
 banale. Guinou eut un sursaut de colère, presque
 de haïne. Il voulait être seul et ne concevait pas
 qu'un intrus lui parlât. Il regarda l'homme sans
@@ -454,14 +442,12 @@ connaissait pas.
 quelques pages, hésitant à choisir,
 
 craignant de manquer l'instant délicieux, la première entrée dans cet univers inconnu qu'un tel jour
-lui ouvrait. Il leva les yeux, s'atiarda, fit durer son
+lui ouvrait. Il leva les yeux, s'attarda, fit durer son
 plaisir et son trouble.
 
 — Vivre ainsi, pensa-t-il doucement; dans un
-fauteuil, avec des livres et son temps à soi, tout de
-son temps bien à soi... vivre ainsi, comme M. Dor- Le
-sel. :
-
+fauteuil, avec des livres et son temps à soi, tout
+son temps bien à soi... vivre ainsi, comme M. Dorsel. :
 Il considéra les titres en haut des pages: Spleen
 et idéal; Tableaux parisiens; Le Vin: Révolte:
 
@@ -482,7 +468,7 @@ Julien Guinou tourna vivement la tête et, fixant
 l'intrus, asséna un regard si dédaigneux et si dur
 que le pauvre hère en resta stupide.
 ‘Un soleil pâle, lourd comme une larme, atténué
-par la brume et tristement visible, baïissait vers
+par la brume et tristement visible, baissait vers
 l'horizon des bois. Guinou rêva, réfléchit, médita:
 jusqu'à la fin du jour; et ses lèvres murmuraient
 l'alexandrin de Baudelaire:
@@ -499,10 +485,9 @@ de ce qui est simple et populaire.
 Cinq jours passèrent: Guinou reçut un mot d'Adeline avec gène et déplaisir. IL n'aima pas ce rappel
 d'un passé qui semblait aboli. Il rompit l'enveloppe,
 parcourut deux pages de tendresses, de souhaits,
-de nouvelles, et les froïssa dans le fond de sa poche.
+de nouvelles, et les froissa dans le fond de sa poche.
 
-Le lendemain il reçut une lettre de son père quilui
-reprochaït son silence. Julien lut à peine, tenant le
+Le lendemain il reçut une lettre de son père qui lui reprochait son silence. Julien lut à peine, tenant le
 papier du bout des doigts, comme une chose sale;
 puis le déchira en morceaux menus pour que le
 vent les dissémine et qu'il n'en reste rien. IL ne
@@ -512,16 +497,16 @@ répondit pas, il oublia.
 courrier une seconde lettre de son père, une seconde;
 lettre d'Adeline, une lettre de Mégy. Il écrivait des
 notes en marges d'un livre quand ce paquet lui fut
-remis: ses rapides pensées furent aussitôt distraïtes.
+remis: ses rapides pensées furent aussitôt distraites.
 
 Il lui parut que de mauvais amis lui déniaient son
-; droit au repos, à la solitude et ramenaïent sur lui
+droit au repos, à la solitude et ramenaient sur lui
 d'une façon cruelle les ombres qu'il avait chassées.
 Il prit les enveloppes closes, les déchira sans même
 
 [p. 29] Les ouvrir, les jeta d'un mouvement irrité: il retrouva soudain son calme et sa douceur de vie.
 Étendu sur sa chaise longue, il lisait. Quand il.
-se promenait, un livre à la main, il lisait encore. Il y
+se promenait, un livre à la main, il lisait encore. Il
 ne disait mot à personne, il vivait seul, fier de sa
 solitude. Personne ne l'aimait: et il n'ignorait pas
 cette malveillance qu'il avait provoquée. Il s'en
@@ -529,13 +514,12 @@ réjouissait, l'interprétant comme un hommage involontaire, un aveu de différe
 — Tous ces gens-là sont peuple, pensait-il, et moi
 pas. Ils le sentent!
 Julien réussissait ainsi à ne rien voir des choses!
-. qui l'entouraient et il n'était affecté ni par la médio- à
-. crité des repas pris en commun, ni par la mélancolie AIRE
+. qui l'entouraient et il n'était affecté ni par la médiocrité des repas pris en commun, ni par la mélancolie AIRE
 de l'édifice blanc aux deux ailes arquées qui semblait tourner obstinément vers le soleil ses hôtes
 souffreteux et gisants.
 Les camarades du Foyer avaient perdu courage
-et, comme honteux d'être vaincus, évitaient de DE
-. se rencontrer. Victimes de leurs goûts singuliers,
+et, comme honteux d'être vaincus, évitaient de
+se rencontrer. Victimes de leurs goûts singuliers,
 ces hommes sans familles vécurent solitaires dans
 leur vaste faubourg plein d'enfants, de rires et de
 cris, de rixes et d'appels, de sensualité, de colère;
@@ -545,7 +529,7 @@ et d'amour.
 faiblesse, et triste de l'abandon où Julien la laissait:
 elle ne vint plus. Un matin, elle rencontra Mégy qui
 
-ù aussitôt s'informa de Julien: il avait écrit deux fois
+aussitôt s'informa de Julien: il avait écrit deux fois
 sans obtenir un mot en réponse. Adeline dut avouer
 son ignorance.
 
@@ -582,21 +566,19 @@ Groslay, Rudoul et Marot, derniers fidèles du
 
 groupe expirant, l'attendirent. Cette fois encore ils
 
-furent déçus, le conférencier ne daigna se montrer. de
+furent déçus, le conférencier ne daigna se montrer.
 
 Le vieux Marot se mit à bavarder. Il raconta les
 
-; souvenirs de son beau temps. Il nomma les fameux
+souvenirs de son beau temps. Il nomma les fameux
 
-révolutionnaires, Barbès, Proudhon, Blanqui, Il a
+révolutionnaires, Barbès, Proudhon, Blanqui, Il
 
 parlait avec cet entrain des vieillards qui se
 
 consolent de l'ennui d'être vieux en étonnant par
 
-leur vieillesse des hommes jeunes. Groslay, l'inter- à
-
-pellant soudain, dit:
+leur vieillesse des hommes jeunes. Groslay, l'interpellant soudain, dit:
 
 — Monsieur Marot, faites la conférence, dites- à
 
@@ -606,7 +588,7 @@ pellant soudain, dit:
 
 Il se recueillit un instant, puis il parla. Il avait
 
-connu les chefs républicains, avant la guerre. Il à
+connu les chefs républicains, avant la guerre. Il
 
 rappela leurs mœurs et leurs allures, leurs facéties,;
 
@@ -614,7 +596,7 @@ leur courage un peu fou, leur amour du hasard et
 
 du risque. Il avait été ami de Raoul Rigault; il
 
-avait Flourens, un soir de réunion publique, à
+avait Flourens, un soir de réunion publique,
 
 arrêter au nom du peuple le commissaire de police
 
@@ -631,10 +613,10 @@ mais le papier, jamais. Que de journaux à lire! Tous
 les jours vote, émeute où bataille... »
 
 Absorbé par les souvenirs qui lui venaient si
-nombreux et si nets, il oubliait son petit public et à
+nombreux et si nets, il oubliait son petit public et
 jusqu'au plaisir d'amuser. Il se retrouvait dans sa
 
-ù vie ancienne, poussé par des heures sombres.
+vie ancienne, poussé par des heures sombres.
 Soudain il fut silencieux. Groslay s'enquit
 
 — Et la Commune ?
@@ -643,8 +625,7 @@ Marot avait été communard, mais sans illusions )
 
 ni joie. Il raconta la mort de Flourens, le crâne
 ouvert d'un coup de sabre; celle de Raoul Rigault
-fusillé dans la rue par les soldats de Versailles. Lui-:
-même s'était péniblement échappé: il n'aimait pas
+fusillé dans la rue par les soldats de Versailles. Lui-même s'était péniblement échappé: il n'aimait pas
 
 à parler de ces jours où il avait marché dans le!
 sang et couru sur des cadavres.
@@ -662,20 +643,20 @@ y avait vécu fort mal, bien heureux encore d'y pouvoir vivre, car les Français
 et difficile dans l'énorme ville pressée, la ville;
 
 [p. 33] humide et noire. Beaucoup étaient morts: l'un,
-bon et gai camarade, de faim sur un grabat; et à
+bon et gai camarade, de faim sur un grabat; et
 Marot en avait connu trois qui s'étaient suicidés.
 Après sept années il était revenu à Paris où
 il avait trouvé des groupes nouveaux, conduits
 par des meneurs nouveaux, et qui pensaient, agissaient, s'illusionnaient aussi d'une manière nouvelle.
 Marot se tut presque étonné de trouver tant:
 . d'amertume au fond de soi.
-6 — Père Marot, fit Groslay, votre causerie n'est
+— Père Marot, fit Groslay, votre causerie n'est
 pas gaie.:
 — Vous m'avez demandé mes souvenirs, répondit
 Marot déjà levé pour sortir: je vous les ai racontés.
 La vie des révolutionnaires n'est pas riante, vous
 devez le savoir.
-Rudoul approuva d'un hochement de tête. Groslay, chagrin et décontenancé comme un enfant, marchaït dans la salle. À
+Rudoul approuva d'un hochement de tête. Groslay, chagrin et décontenancé comme un enfant, marchait dans la salle.
 — C'est l'ignorance, répétaitil, c'est l'ignorance
 qui cause tout le mal. Mais voyez: nous avons ouvert notre université, personne n'y vient.
 — L'ignorance, fit Marot; croyez-vous? Les
@@ -691,35 +672,33 @@ savait...
 Marot et Groslay sortirent ensemble. Rudoul ne
 les suivit pas, ayant dessein de travailler ce soir-là
 et de vérifier les comptes de la coopérative. Il s'assit
-. au comptoir, il ouvrit les registres: son esprit était
+au comptoir, il ouvrit les registres: son esprit était
 disposé d'une manière un peu grave et lasse. Il était
 fatigué par le travail du jour. Les paroles de Marot, qu'il avait écoutées en silence, le préoccupaient.
 Il était trop jeune pour avoir traversé la Commune,
 les massacres; mais il connaissait la misère des
-grèves, les rudes propagandes. Il pensaït à ses propres souvenirs déjà si nombreux et si lourds; à la;
+grèves, les rudes propagandes. Il pensait à ses propres souvenirs déjà si nombreux et si lourds; à la;
 multitude tragique des camarades disparus, usés
 par la misère, humiliés par la prison, les uns morts,
-les autres brisés, déçus par la longueur de la peine À
+les autres brisés, déçus par la longueur de la peine
 inutile. « L'ignorance est la cause du mal, avait dit
 Groslay; ah, si on savait. » Rudoul se répétait: si
-on sapail…
+on savait…
 Ces simples mots ranimaient en lui un trouble qui
 venait de loin. Certain jour de son enfance, sa mère,!
 à quelque interrogation naïve, avait répondu:
 « Quand tu seras grand, tu sauras. » Tout à coup
-silencieux, retiré dans un coin, il avait réfiéchi à À
+silencieux, retiré dans un coin, il avait réfléchi à
 l'avenir annoncé par ces mots surprenants. Il saurait: pourquoi ce verre sur cette table avait cette
 
 [p. 35] forme, il le saurait; pourquoi ce vin qu'on y voyait
 avait un goût si bon, il le saurait; et pourquoi les
-enfants, avant d'être grands, étaient petits, et pourquoi les arbres grandissaient ainsi, par, dessus à
-les maisons mêmes, et pourquoi les étoiles scintil- "al
-laïient si nombreuses au ciel, les unes si écla- À
-tantes, les autres si pâles, un jour il saurait tout
+enfants, avant d'être grands, étaient petits, et pourquoi les arbres grandissaient ainsi, par, dessus
+les maisons mêmes, et pourquoi les étoiles scintillaient si nombreuses au ciel, les unes si éclatantes, les autres si pâles, un jour il saurait tout
 cela !
 
 Dès lors il travailla; il apprit seul à lire, fut le
-. premier à l'école; puis constamment poussé par cet
+premier à l'école; puis constamment poussé par cet
 
 instinct d'enfant qu'accroissait l'âge, malgré les crises
 de la vie, il avait continué ses études. Le jour était À
@@ -727,15 +706,14 @@ venu: que savait-il enfin? Rudoul évita d'y penser.
 
 Il se rappela la tâche qu'il s'était assignée: il prit
 une plume et vérifia longtemps, sans un flottement
-d'esprit, les colonnes chiffrées. Puis il sortit. Il regagna, marchant à pas lassés, la chambre où s'écoulaïient ses nuits solitaires, et il fut aussitôt repris
+d'esprit, les colonnes chiffrées. Puis il sortit. Il regagna, marchant à pas lassés, la chambre oh s'écoulaient ses nuits solitaires, et il fut aussitôt repris
 
 _par cette méditation qu'une longue habitude semblait perpétuer au fond de sa pensée.
 
 — Si on savait, ressassait-il, si on savait; mais
 personne ne sait, personne ne veut prendre la peine
 de savoir; si on savait, nettement et jusqu'au bout,
-toutes les causes et toutes les suites, alors on se dé- À
-brouillerait dans ce désordre, qui est le mal, et ce mal
+toutes les causes et toutes les suites, alors on se débrouillerait dans ce désordre, qui est le mal, et ce mal
 cesserait. Si on voulait bien attendre, avec un peu de
 patience, avant d'agir, et travailler comme n'importe
 
@@ -750,11 +728,11 @@ savoir.
 Mars touchait à sa fin et chaque jour augmentait
 le bonheur de Guinou. Son imagination était libre
 d'entraves, de gênes irritantes. IL oubliait le passé,
-il ne pensait jamais à l'avenir, insoucieux commeun
+il ne pensait jamais à l'avenir, insoucieux comme un
 enfant qu'il était encore et comme ces pauvres gens
 parmi lesquels il avait vécu.
 Or il arriva qu'un employé, interrompant sans
-respect sa lecture, lui remit une feuille. À
+respect sa lecture, lui remit une feuille.
 — Vous partez dans deux jours, dit-il.
 Guinou ne répondit pas mais il courba la tête et,
 sentant tout à coup l'imminent inconnu, frémit.
@@ -762,20 +740,20 @@ Il était quatre heures. Pendant deux heures
 encore, il resta étendu, tâchant à jouir des rapides
 instants, de l'air, de son livre, de la clarté. Il répéta
 
-[p. 37] souvent la strophe de Baudelaire qu'un hasard lui a
+[p. 37] souvent la strophe de Baudelaire qu'un hasard lui
 avait révélée au premier jour de sa retraite:
 O Mort, vieux capitaine, il est temps! levons l'ancre!
 Ce pays nous ennuie, 6 Mort! Appareillons! »
 Si le ciel et la mer sont noirs comme de l'encre,
 Nos cœurs que tu connais sont remplis de rayons!
 1 déposait, il reprenait son livre et réussissait à
-. sauver parfois quelque lambeau de son bonheur
-: menacé: puis il était ressaisi par les transes. à
+sauver parfois quelque lambeau de son bonheur
+: menacé: puis il était ressaisi par les transes.
 Il s'endormit avec peine, s'éveilla dans la nuit et
 fut pris de panique: il entendit battre son cœur,
-baïtre sa montre, il sentit le passage du temps qui
+battre sa montre, il sentit le passage du temps qui
 précipitait sur lui les souvenirs de son passé sordide
-Ni et les pressentiments de l'avenir épouvantable.
+et les pressentiments de l'avenir épouvantable.
 Redressé sur son lit, il attendit longtemps. Enfin le
 calme vint et le sommeil. «
 Le surlendemain il partit. Re;
@@ -809,27 +787,30 @@ fille et de renfermé. Julien Guinou ouvrit la fenêtre
 qui donnait sur une cour et respira un air à peine
 moins souillé. Il s'assit, triste comme un vaincu. Il
 avait été jusqu'alors plus atterré que désespéré:
-enfin le désespoir le prit. Ilse jeta sur le lit constamment ouvert pour des amours sordides, et fut
+enfin le désespoir le prit. Il se jeta sur le lit constamment ouvert pour des amours sordides, et fut
 assailli par tous les souvenirs de cette vie où son
 destin le rejetait: cris, rudesses, bêtise épaisse, À
 désordre et négligence, clartés douteuses, odeurs
 
-__infâmes. [p. 39] Quelques rythmes de Baudelaire lui arrivèrent tout à coup, traversant, blessant son esprit ee:
+[p. 39] infâmes. Quelques rythmes de Baudelaire lui arrivèrent tout à coup, traversant, blessant son esprit
 de leurs moqueuses et lyriques cadences:
-Des meubles luisants, STE
+Des meubles luisants,
 Polis par les ans,:.
-Décoreraient notre chambre; 4}
-4: Les plus rares fleurs Ta
+Décoreraient notre chambre;
+Les plus rares fleurs Ta
 Aux vagues senteurs de l'ambre,
+Les riches plafonds.
+Les miroirs profonds, La splendeur orientale.
+Tout y parlerait
 A l'âme en secret
 Sa douce langue natale.
-"4 « Ma vie, toute ma vie, interrogea Guinou; est- de
-ce bien elle qui est ainsi, à jamais sordide, à jamais He.
-… perdue? » Il répéta ces mots, ma vie, serrant les a
-mains comme pour retenir un bien précieux dont;#u
+« Ma vie, toute ma vie, interrogea Guinou; est-ce
+bien elle qui est ainsi, à jamais sordide, à jamais
+perdue? » Il répéta ces mots, ma vie, serrant les
+mains comme pour retenir un bien précieux dont
 on l'eût dérobé. Le rythme léger l'assaillit encore
 A l'âme en secret
-Sa douce langue natale. Ne
+Sa douce langue natale.
 Là, tout n'est qu'ordre et beauté, LE
 ( NA:. Luxe, calme et volupté. Ne
 Ampuissant et furieux comme un animal pris au
@@ -837,10 +818,10 @@ piège, Julien laissa tomber la nuit.
 
 [p. 40] Le lendemain, tardivement éveillé, il reconnut de
 ses yeux las la laide chambre et se rappela une à
-une les tristesses de son état. Un bruit de pas montait de la rue. Ils vont au travail pensa dédaigneusement Julien, moi je n'irai plus... » Il réfléchit un instant, puis murmura: QJe ne le peux
+une les tristesses de son état. Un bruit de pas montait de la rue. « Ils vont au travail », pensa dédaigneusement Julien, « moi je n'irai plus... » Il réfléchit un instant, puis murmura: « Je ne le peux
 pas. » Il lui semblait qu'il se fût déshonoré en
 concédant une si vulgaire démarche. « Je ne le dois
-pas prononça-t-il avec fierté. Puis il songea:
+pas », prononça-t-il avec fierté. Puis il songea:
 « Que faire alors? Me tuer peutêtre? » Il considéra
 cette nouvelle idée; il la considéra sans trouble,
 sans hâte, comme une chose ingénieuse et belle; il
@@ -864,28 +845,26 @@ Il alla vers les quartiers riches et se promena
 Élysées, les quais. Il se réjouissait d'être à Paris
 seul, ignoré; il pensait avec une joie mauvaise que
 ses amis, ses parents, devaient s'étonner de son
-absence et l'attendre. « Qu'ils s'étonnent! pensa- "0
-
-til. Ils s'étonneront bien davantage quand j'aurai
+absence et l'attendre. « Qu'ils s'étonnent! pensatil. Ils s'étonneront bien davantage quand j'aurai
 fait mon coup. » Son suicide lui paraissait une
-chose glorieuse. Il décida qu'il écrirait une lettre, ne
+chose glorieuse. Il décida qu'il écrirait une lettre,
 afin que les journaux parlent de lui, du jeune ouvrier qui s'est tué parce que sa vie ne pouvait être
 - belle, de:
 Il s'interrogea soudain: « Quand me tuerai-je? il
 Dans une semaine: je veux vivre huit jours encore.
 Mais l'argent pour vivre? » Julien ouvrit sa bourse,
 y trouva quatre francs et frissonna de peur. « Il (
-prime faut vingt francs, où les prendre? Adeline? À
-pensa-til. Elle m'aime, elle fera ce que je voudrai,
-À et si je lui commande le secret, elle se taira... »
-a Le jour tombait. Julien Guinou remonta vers Eee
+prime faut vingt francs, où les prendre? Adeline?
+pensa-t-il. Elle m'aime, elle fera ce que je voudrai,
+et si je lui commande le secret, elle se taira... »
+Le jour tombait. Julien Guinou remonta vers
 Ménilmontant et attendit Adeline sur le chemin de
-son retour. AS.
+son retour.
 Adeline allait un peu vite, préoccupée à cause de;
 
 Guinou et de son étonnant silence. La date de son
 retour devait être bien' proche: que devenait-il?
-Elle entendit:, Dee
+Elle entendit:,
 — Adeline!
 
 [p. 42] C'était Guinou qui l'appelait. Tournant un peu la
@@ -932,7 +911,7 @@ depuis deux longs mois rien. Je t'ai écrit, tu ne
 
 Julien Guinou fit un geste agacé, puis, à sa grand
 
-— Où loges-tu? réitéra Adeline.
+honte, se tut. — Où loges-tu? réitéra Adeline.
 
 Et Julien se taisant encore:
 
@@ -970,7 +949,7 @@ Julien Guinou, mécontent de soi-même, ne retint
 pas son amie. Elle disparut, légère et gaie.
 Ce même soir elle le revit et le quitta très avant
 dans la nuit. Elle l'avait interrogé sur cette œuvre
-, mystérieuse qu'il disait commencée: il n'avait pas
+mystérieuse qu'il disait commencée: il n'avait pas
 répondu. Elle l'avait interrogé sur les raisons de
 son silence et de son isolement: il avait mal répondu. Adeline ne parvenait pas à comprendre et
 appréhendait vaguement un malheur. Elle s'effrayait
@@ -980,37 +959,36 @@ si lourd. Le lendemain matin, elle se trouva plus
 anxieuse encore et décida qu'elle ne devait, qu'elle
 ne pouvait garder un tel secret. Elle s'habilla vite,
 déposa un court billet chez le père Guinou: elle lui
-livrait l'adresse de son fils. À
+livrait l'adresse de son fils.
 Elle se trouva soulagée, mais pour un temps
-court. (J'ai été bien maladroïte en prévenant son
-père, » se dit-elle avec reproche. II « ne comprend À
-pas Julien, Julien ne l'aime pas, de tous tempsils
+court. (J'ai été bien maladroite en prévenant son
+père, » se dit-elle avec reproche. II « Il ne comprend
+pas Julien, Julien ne l'aime pas, de tous temps ils
 se sont querellés... C'est Mégy que j'aurais dû
 prévenir, ou, mieux encore, monsieur Dorsel; il conde
 
 [p. 45] Ris Julien, il sait lui parler; monsieur Dorsel aurait
-compris; j'aurais dû lui écrire; je peux le faire en- 4%
-core; il est bon, il ne refusera pas... j'irai; et il
-réparera peut-être ma faute de ce matin... » +4
-Une fois déjà elle avait ainsi sollicité Dorsel, à la 1e
+compris; j'aurais dû lui écrire; je peux le faire encore; il est bon, il ne refusera pas... j'irai; et il
+réparera peut-être ma faute de ce matin... »
+Une fois déjà elle avait ainsi sollicité Dorsel, à la
 fin del'automne, quand Guinou avait paru si malade
 et si désespéré. Elle ne déjeuna pas et se hâta vers
 la bibliothèque de l'Arsenal où elle trouva le jeune
-homme installé derrière son bureau, paisible et PR:
+homme installé derrière son bureau, paisible et
 classant des livres.
 Elle lui dit tout, elle avoua son grand désir qu'il
 intervint.
 Dorsel écoutait en silence. Adeline fixa sur lui
-ï des yeux suppliants. Le
+des yeux suppliants.
 — Vous me trouvez indiscrète? fit-elle.
 — Non, répondit Dorsel, qui devinait le fond
-sérieux et peut-être même tragique de tout cela. à
-Guinou l'inquiétait et le touchait singulièrement. “2
-À — J'irai, dit-il. À
+sérieux et peut-être même tragique de tout cela.
+Guinou l'inquiétait et le touchait singulièrement.
+— J'irai, dit-il. À
 Adeline hésita un instant puis osa demander
 Dorsel eut pitié d'elle.
 — Je déjeune et je pars, dit-il. 208 » La visite d'Adeline avait bouleversé Julien. Elle
-la seule figure dans son passé qu'il n'eût
+était la seule figure dans son passé qu'il n'eût
 jamais détestée. Il avait eu l'imprudence de la cherAL 4 'FOl
 
 [p. 46] cher: l'ayant revue, et repris dans ses bras la faible
@@ -1020,7 +998,7 @@ grand peine. Il eût en pleurant tout avoué, tout promis comme un lâche enfant
 
 Il entendit un bruit de pas sur l'escalier, et ces
 pas s'arrêtèrent devant sa porte. Ce n'était point
-eux une pesanteur, un rythme familiers.
+ceux d'Adeline, si légers: Julien Guinou perçut en eux une pesanteur, un rythme familiers.
 — C'est là? fit une voix lourde; et il reconnut la
 voix de son père qui en même temps voulut ouvrir
 la porte: mais elle était fermée.
@@ -1028,7 +1006,7 @@ Adeline m'a trahi, pensait-il immobile dans son
 lit. Ce pas, cette voix lui avaient rappelé toute son
 enfance contrariée et il était à nouveau possédé par
 la haine. Le père frappa contre la porte.
-Julien, silencieux, retenait même son souffle. Au
+— Julien! es-tu là? Julien, silencieux, retenait même son souffle. Au
 dehors le père, penché sur la rampe de l'escalier,
 conversait avec le garçon d'hôtel. On ne répond
 pas, disait-il, la chambre est vide. Elle est occupée,
@@ -1041,7 +1019,7 @@ de ipidate UN ÉPISODE
 [p. 47] ne veux plus le voir. Il a gâté ma vie, qu'il me
 laisse mourir.
 Le vieil homme se lassa. Julien l'entendit qui
-disait au garçon: « Je reviendrai ce soir et le
+disait au garçon: « Je reviendrai ce soir », et le
 bruit des pas trop connus s'éloigna.
 Julien respira. Soudain curieux, presque avide,
 il courut à la fenêtre, tira les persiennes et se mit
@@ -1070,8 +1048,7 @@ la porte et l'appela:
 — Guinou, vous êtes là??
 Guinou tourna la clef et se rejeta dans son lit.
 — Entrez, dit-il..
-NAS Il s'était étendu sur le dos, la tête un peu pen-
-; chée du côté de la chambre, et il vit Dorsel entrer,
+Il s'était étendu sur le dos, la tête un peu penchée du côté de la chambre, et il vit Dorsel entrer,
 hésiter une seconde, puis aller vers le chevet
 du lit. —
 Vous êtes souffrant, Guinou? fit-il surpris de
@@ -1081,42 +1058,39 @@ et se composa un visage impassible.
 — Écoutez, continua Dorsel avec une voix sérieuse. J'ai
 vu Adeline: elle se tourmente à cause
 de vous, elle voudrait. À
-Guinou tenait toujours fixés sur Dorsel ses yeux À
+Guinou tenait toujours fixés sur Dorsel ses yeux
 gris et bientôt il reconnut non sans plaisir que son
 prêcheur était un peu déconcerté.!
 — Guinou, dit Dorsel, je suis venu pour vous
 servir, si je le puis. Le puis-je?
 Guinou regardait ailleurs et paraissait ne rien
 entendre. —
-Qu'avez-vous? interrogea Dorsel. À
+Qu'avez-vous? interrogea Dorsel.
 Et Guinou se taisant toujours, Dorsel insista
 longtemps. —
 Qu'est-ce que vous nous cachez? — Vous sen-,
 
-[p. 49] tez-vous encore malade? — Je ne peux pas com- LEA
-prendre! — Répondrez-vous? — Que voulez-vous?
+[p. 49] tez-vous encore malade? — Je ne peux pas comprendre! — Répondrez-vous? — Que voulez-vous?
 Que je m'en aille ? Je ne m'en irai pas, Guinou.
-sais que tout à l'heure vous avez renvoyé votre
+Je sais que tout à l'heure vous avez renvoyé votre
 père. Vous inquiétez Adeline, vous m'inquiétez
-aussi, tous vos amis sont inquiets, Guinou, répon-
+aussi, tous vos amis sont inquiets, Guinou, répondez-moi
 Julien Guinou maintenait son regard détourné et
 son air impassible: ce n'était qu'apparence. Cette
 voix de Dorsel humilié lui rappelait les réunions du
-Foyer, les soirées de causeries, de musique, pré- “4
-cieux souvenirs, orgueil et perte de sa vie. Il res- Ne
-sentait pour Dorsel de la reconnaissance mêlée à de
+Foyer, les soirées de causeries, de musique, précieux souvenirs, orgueil et perte de sa vie. Il ressentait pour Dorsel de la reconnaissance mêlée à de
 la cruauté.
-— Guinou, supplia Dorsel, suis-je un étranger "4
+— Guinou, supplia Dorsel, suis-je un étranger
 pour vous? Nous avons été camarades. Nous le
 serons encore. Tous vos amis sont mes amis. Pour.
 quoi, dites pourquoi vous ne répondez pas?
 à Dorsel, s'étant levé, s''approcha du lit. Guinou se
 retourna, présentant son dos.
-Y — Guinou! fit Dorsel d'une voix triste et repro-
+— Guinou! fit Dorsel d'une voix triste et repro-
 à chante.
 À Sa main toucha l'épaule de Guinou qui la chassa
 :d'un mouvement léger. Il resta quelques minutes,.
-hésitant auprès de ce lit; il aperçut les livres sur la 1 À
+hésitant auprès de ce lit; il aperçut les livres sur la
 table et lut les noms de Baudelaire et d'Huysmans.
 Il était gèné par l'angoisse.
 
@@ -1132,12 +1106,12 @@ amertume que la veille il n'avait pas éprouvée
 il n'y aurait eu que du noir dans son âme n'eût été
 ce plaisir vif qu'il éprouvait en se remémorant l'air )
 penaud de Dorsel.
-Pourtant il ne voulait pas glisser obscurément ni À
-mourir invengé. Il voulait manifester sa haïne, agir
+Pourtant il ne voulait pas glisser obscurément ni
+mourir invengé. Il voulait manifester sa haine, agir
 en se tuant; et parfois des souvenirs violents montaient vers lui du temps lointain de son adolescence
 anarchiste. Poutre, le libertaire, lui avait dit: « Si
 jamais tu as faim, rappelle-toi ceci: arme-toi, tue un
-bourgeois, la guillotine te guérira de la misère, » À
+bourgeois, la guillotine te guérira de la misère, »
 Guinou pensa, les dents serrées: « Ouï, je devrais
 tuer. qui? Dorsel? » Il n'imaginait pas sans
 
@@ -1150,7 +1124,7 @@ dont je ne suis plus, dont je ne veux plus être. Je
 dois agir à ma manière, je dois trouver... ma vie
 n'est pas assez belle: voilà pourquoi je me tue,
 
-. je dois le faire comprendre... »
+je dois le faire comprendre... »
 Et il continuait d'entendre le conseil et la voix
 de Poutre qui l'obsédaient.
 
@@ -1158,14 +1132,13 @@ Au soir de cette journée il sortit et, couvert par la
 
 nuit, il osa retourner vers ces anciens quartiers où
 
-le rappelait son passé. Il descendit la rue des Amandiers, couloir obscur où il avait véeu les vingt ans
+le rappelait son passé. Il descendit la rue des Amandiers, couloir obscur où il avait vécu les vingt ans
 
 de sa vie. Il passa, marchant vite, devant sa maison
 
 même sans éprouver rien qu'un mouvement de
 
-colère. Il monta dans une rue voisine et, reconnais-;
-sant soudain la devanture mal éclairée d'un mastroquet, il s'arrêta, il regarda, il fut ému: c'était là que
+colère. Il monta dans une rue voisine et, reconnaissant soudain la devanture mal éclairée d'un mastroquet, il s'arrêta, il regarda, il fut ému: c'était là que
 se réunissait le groupe anarchiste, c'était là qu'il était
 devenu anarchiste et heureux. Entre seize et dixhuit ans, il avait traversé ce rêve. Chaque soir,
 laissant gronder sa mère, silencieux comme pour
@@ -1198,45 +1171,42 @@ caché. Poutre et les autres se levèrent: Guinou très
 vite se retira dans l'ombre. Ils avancèrent vers la
 porte, ils sortirent: Guinou fuit devant eux.
 
-, Il avaït un peu de honte et regrettait, sans se
+, Il avait un peu de honte et regrettait, sans se
 l'avouer nettement, ces années où il avait eu une:
 colère, une conviction et un but.;
 
 À Il rentra, se coucha, fut longuement agité parmi:
-des pensées et des rêves, trouva enfin deux outrois
+des pensées et des rêves, trouva enfin deux ou trois
 
 [p. 53] heures d'un sommeil lourd. Un rayon de soleil
 matinal, s'insinuant sur son visage, l'éveilla: il se
 dressa sur son lit et tout aussitôt il compta
 — Ce jour qui vient... cette nuit... un jour encore, et puis.
 Il regarda la chambre vile.
-— Elle est laide, je la quitterai! Tout ce qui est à
+— Elle est laide, je la quitterai! Tout ce qui est
 laid, je le quitterai! Mon geste approche!
 Il répéta ces mots avec une singulière allégresse,
 comme s'il eût senti ranimées en lui ses exaltations
 de jeune libertaire. Les Fleurs du mal étaient à son
-chevet: il les ouvrit mais ne put lire, son esprit y
+chevet: il les ouvrit mais ne put lire, son esprit
 fébrile s'astreignant mal à la suite des mots. Il resta
-longtemps couché, parfois repris par le sommeil et “1
+longtemps couché, parfois repris par le sommeil et
 bercé d'un vague enthousiasme.
 
-Il sortit après midi puis s'imagina qu'on le dévi- ES
-sageait, qu'on le suivait, et rentra vite. Il craignait ‘ta
+Il sortit après midi puis s'imagina qu'on le dévisageait, qu'on le suivait, et rentra vite. Il craignait
 que ses amis ne cherchassent à le dépister. Adeline, a
 en effet, sitôt qu'elle eut découvert sa fuite, avait
 couru prévenir son père et Dorsel, qui demanda une
 enquête à la Préfecture de police: mais ce pouvait
 être une longue recherche.
-Quand tomba la nuit— sa dernière nuit — Guinou a
+Quand tomba la nuit— sa dernière nuit — Guinou
 
 reconnut que nulle part mieux qu'à l'hôtel on ne
 
-lee
-
 [p. 54] mettrait la main sur lui: il sortit de nouveau, erra
-dans les rues sombres, dormit sur un bane de bois
+dans les rues sombres, dormit sur un banc de bois
 dans la gare d'Orsay, s'éveilla transi par la fraîcheur,
-marcha, suivit les quais, but du café au laït au milieu du Pont-Neuf. Une clarté intense montait de
+marcha, suivit les quais, but du café au lait au milieu du Pont-Neuf. Une clarté intense montait de
 l'Orient sur le ciel pur: Guinou considéra cette dernière aurore en absorbant la boisson chaude, et sentit
 qu'il était disposé d'une manière calme et solennelle.
 Il but avec lenteur, savoura les bonnes gorgées.
@@ -1247,9 +1217,9 @@ ces ouvrières, causaient et riaient avec simplicité.
 Les misérables! pensa Guinou.
 Il voulut passer au Louvre sa dernière journée;
 l'heure étant matinale, il trouva porte close et dut
-attendre. Ce fut un passage assez dur. Guinou avait à
+attendre. Ce fut un passage assez dur. Guinou avait
 besoin d'agir pour entretenir son courage. Il rôda
-sur la place, sans réussir à distraire sa pensée de la À
+sur la place, sans réussir à distraire sa pensée de la
 mort imminente. Souvent il regardait l'heure au )
 cadran de Saint-Germain-l'Auxerrois et, quoiqu'il
 fût impatient d'entrer au musée, il ressentait de
@@ -1257,7 +1227,7 @@ longs frémissements parce que les minutes fuyaient.
 Il s'appuya au parapet du quai, contemplant avec
 un effort d'indolence l'eau mouvante du fleuve
 « Est-il possible, songeait-il, que cette eau, demain
-comme aujourd'hui, s'écoule, et que moi... » Nison
+comme aujourd'hui, s'écoule, et que moi... » Ni son
 
 [p. 55] instinct ni sa raison ne comprenaient qu'un abîme
 infini pût s'ouvrir pour lui seul. Il se réfugia dans
@@ -1287,7 +1257,6 @@ l'attirèrent. 11 lut des noms italiens, des noms
 d'artistes et quelquefois des noms de villes que
 M. Dorsel avait vues et décrites. Il s'en souvint et
 il fut triste.
-,
 
 [p. 56] Une heure avait sonné: Guinou sentit un peu la
 faim, sortit et déjeuna de trois gâteaux, debout.
@@ -1300,12 +1269,11 @@ où résident les dieux antiques, alla vers eux et connut son dernier bonheur. I
 crucifié, s'assit aux pieds de la Vénus; il erra longuement, se détournant parfois pour éviter les
 rares visiteurs. Il entendait leurs pas mais il ne
 voyait que les marbres et il lui semblait que ce!
-peuple de héros immobiles lui faisait signe et l'ap-;
-pelait. Les gardiens le chassèrent enfin. L'idée de À
+peuple de héros immobiles lui faisait signe et l'appelait. Les gardiens le chassèrent enfin. L'idée de
 revoir la rue le désola. Il marcha devant eux d'un
 pas très ralenti, s'attardant à dessein, leur cédant à
 regret, comme s'ils l'eussent contraint de sortir de
-sa tombe, bientôt définitive, pour rentrer un peu À
+sa tombe, bientôt définitive, pour rentrer un peu
 dans la vie.
 Cette dernière heure l'avait grisé. Il regagna son
 faubourg où il voulait mourir. La course fut longue!

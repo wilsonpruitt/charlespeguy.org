@@ -38,22 +38,21 @@ Abonnement sur whatman........... deux cents francs
 pour tous pays SERA
 Nous mettons le présent cahier dans le commerce;: À
 premier cahier de la onzième série; un cahier vert
-de 72 pages; grand jésus; nous le vendons à
+de j'2 pages; in-ï8 grand Jésus; nous le vendons deux francs. 72 pages; grand jésus; nous le vendons à
 
 ; périodique paraissant tous les deux dimanches
 : 8, rue de la Sorbonne, au rez-de-chaussée
 
-Nous avons publié dans nos éditions antérieures et à
+Nous avons publié dans nos éditions antérieures et
 dans nos cinq premières séries, 1900-1904, un Si
 ; grand nombre de documents, de textes formant dossi grand nombre de cahiers de lettres, — nouvelles,
 romans, drames, dialogues, poèmes et contes; — un
-si grand nombre de cahiers d'histoire et de philo-.
-sophie; et ces documents, renseignements, textes,
+si grand nombre de cahiers d'histoire et de philosophie; et ces documents, renseignements, textes,
 dossiers et commentaires, ces cahiers de lettres,
 d'histoire et de philosophie étaient si considérables
 que nous ne pouvons pas songer à en donner ici
 l'énoncé même le plus succinct; pour savoir ce qui a
-2 paru dans les cinq premières séries des cahiers, il
+paru dans les cinq premières séries des cahiers, il
 suffit d'envoyer un mandat de cinq francs à M. André
 Bourgeois, administrateur des cahiers, 8, rue de la
 Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement; on recevra en retour le catalogue analytique
@@ -82,13 +81,13 @@ aux Cahiers de la Quinzaine
 Le présent petit index donne automatiquement pour tout volume et pour tout
 cahier indiqué
 
-le numéro d'ordre de ce cahier dans
+a) le numéro d'ordre de ce cahier dans
 le classement général de nos collections
 complètes, le numéro d'ordre de la série
 
 étant naturellement composé en grandes
 
-4 capitales de romain et le numéro d'ordre
+capitales de romain et le numéro d'ordre
 
 y du cahier lui-même, dans la série ainsi
 déterminée, en chiffres arabes, de sorte
@@ -100,7 +99,7 @@ la date du bon à tirer, ou, à son
 faut, la date du fini d'imprimer, ou, à son
 défaut, la date du cahier même;
 
-le prix actuel;
+c) le prix actuel;
 
 quand il y a lieu, c'est-à-dire pour nos
 éditions antérieures et pour nos cinq premières séries, la page du catalogue analrtique sommaire où ce cahier se trouve
@@ -134,7 +133,7 @@ en toute amitié.
 ; suflit d'un seul cœur brûlant d'un feu mystique,
 Abrité, dit Platon, derrière un petit mur,
 
-. Pour sauver de l'opprobre un peuple déjà mür
+. Pour sauver de l'opprobre un peuple déjà mûr
 Pour l'ombre, où les Vendeurs criards tiennent boutique.
 Loin de la bacchanale où sombrait l'astre impur
 De Rome, dans l'effondrement du monde antique,
@@ -147,7 +146,7 @@ Où survit invaincu tout l'orgueil d'une race.
 Ce livre est le jardin à la blanche terrasse
 Où je devise avec les Vivants et les Morts.
 
-[p. 19] ILLAGE blanc, que baise l'aube printanière,
+[p. 19] Le Village VILLAGE blanc, que baise l'aube printanière,
 Sur qui les soirs pieux jettent un clair manteau
 D''étoiles, doux village assis sur le coteau
 Que parent la pivoine et la rose trémière;
@@ -159,21 +158,20 @@ Village dont le mail abrita mon enfance,
 Entre tous les hameaux bénis du sol de France
 Je l'aime: ton air pur, mes aïeux l'ont goûté.
 C'étaient de simples hobereaux, sans renommée,
-É Gens braves; sous les Rois, ils servaient aux armées,
+Gens braves; sous les Rois, ils servaient aux armées,
 Et plantèrent aussi l'arbre de Liberté.
 
-le portique
 [p. 20] A un Ancétre
 Contre l'invasion, la rapine et le dol,
 Contre la race brune, étrangère et retorse,
 Refusant d'incliner et le cœur et le torse
 Sous la haine du moine et le joug espagnol,
-Tu défendis tes mœurs, ta croyance et ton sol,
+Tu défendis tes mœurs, la croyance et ton sol,
 Tu défias le sort d'une invincible écorce,
-Et tu tombas, fauché dans la fleur de ta force, à
+Et tu tombas, fauché dans la fleur de ta force,
 Sans baisser ta paupière et sans fléchir ton col.
 Héros calme, debout parmi le crépuscule,
-Dont le sang par ma mère en mes veines cireule,
+Dont le sang par ma mère en mes veines circule,
 Toi de qui la devise était: « Je maintiendrai! »
 Apprends-moi la fierté, dans un siècle d'affaires,
 De souffrir sans espoir et d'agir sans salaire
@@ -185,8 +183,8 @@ Tu marchais, ignorant du mal, vers la lumière,
 Et tu fis, quarante ans, ta tâche coutumière,
 Sobre, tranquille et brave, heureux comme un Ancien.
 Lorsque vint l'ouragan hideux, je me souviens,
-Où la France eùt sombré sans quelques âmes fières,
-Tu fis ingénûment, avec elles, litière
+Où la France eût sombré sans quelques âmes fières,
+Tu lis ingénument, avec elles, litière
 De tout ton clair bonheur, pour tenir tête aux chiens!
 Donnant ton être sans compter, plus pâle à peine,
 Moins meurtri que surpris de connaître la haine,
@@ -205,7 +203,7 @@ Des chambres où des cœurs purs ont agonisé;
 Là, sous un corps défunt, tel fauteuil s'est usé;
 Ici, l'enfant joyeux entr'ouvrit sa paupière.
 Berceau, lit nuptial et tombeau d'une race,
-Tu gardes, dans tes murs mémorables, sa trace
+Tu gardes, dans les murs mémorables, sa trace
 Qui se fût dissipée on ne sait où sans eux,
 Logis dont la charpente est de chêne noueux,
 Propice tour à tour à nos deuils, à nos fêtes,
@@ -231,7 +229,7 @@ D'un martyr qu'isola sa farouche piété,
 Sur tes coteaux pierreux que fouille l'antiquaire,
 Où l'immortelle d'or jaillit du tuf calcaire,
 Où pend l'aile des moulins à vent vermoulus,
-. J'ai longuement rêvé, cher pays de Saintonge!
+J'ai longuement rêvé, cher pays de Saintonge!
 
 Je te dois mes plus purs trésors: le goût du songe,
 Le silence, et l'amour de ceux qui nefsont plus.
@@ -259,9 +257,9 @@ De frênes dont l'ombrage atteint la métairie.
 Ce peuple enfant, premier vaincu de la Patrie,
 Traqué par Rome ainsi qu'une horde aux abois,
 Avait ses dieux, ses mœurs, ses coutumes chéries,
-Avant que le Latin l'eùt plié sous ses lois.
-Près du guerrier défunt, on plaçail sous la terre
-à Tous ses trésors, afin que le Mort solitaire »
+Avant que le Latin l'eût plié sous ses lois.
+Près du guerrier défunt, on plaçait sous la terre
+Tous ses trésors, afin que le Mort solitaire »
 Püt les étreindre encore, après qu'on l'inhuma.
 Pour nous, l'amour de l'homme est plus loin de sa bouche.
 Nul aujourd'hui ne pourrait plus, quand il se couche,
@@ -296,11 +294,9 @@ Salut, vous dont la mort a fait ses familiers,
 Frères!.. Et nous aussi, nous sommes des pilotes,
 Nous, poètes, dont l'œuvre est de guider la flotte
 Des âmes, à travers les écueils du passé,
-Vers le plein ciel du large où souflle un vent glacé! y
-
-: le portique
+Vers le plein ciel du large où souflle un vent glacé!
 [p. 28] Les Grottes de Méchez
-: Le fleuve jaune coule au ras des grottes blanches
+Le fleuve jaune coule au ras des grottes blanches
 Où naguère, proscrits du Roi, les parpaillots
 Tinrent leur culte, paysans ou matelots
 Dont le soleil levant dorait les faces franches.
@@ -331,7 +327,7 @@ Car le gai cimetière inclinant ses verdures,
 Ses emblèmes, ses buis, jusque dans la mer pure,
 
 : le portique
-ï [p. 30] J'ai sortir du cloître gris les Nonnes blanches
+ï [p. 30] J'ai vu sortir du cloître gris les Nonnes blanches
 Quatre par quatre; elles chantaieut; l'antique chant
 Montait suave dans la pourpre du couchant;
 Elles croisaient leurs mains légères sous leurs manches.
@@ -351,15 +347,15 @@ Le chant se tut. Les monts pâlirent. La nuit vint...
 Vers quoi vins-tu? Pourquoi délaissas-tu le monde”?
 Ces mots sont inscrits là, sur le couloir de ronde
 De la Chartreuse vide où rien ne retentit.
-La devise latine, à Passant, V'avertit
+La devise latine, à Passant, t'avertit
 Que vécurent hier, en cette paix profonde,
 Des âmes où Dieu seul pouvait jeter la sonde,
 Fronts éblouis d'extase ou pécheurs repentis.
 Vers quoi vins-tu? Pourquoi délaissas-tu le monde”?
 Mon cœur n'est plus chrétien, et pourtant il sentit
 La grandeur de ces mots, sur quoi l'Ordre se fonde.
-È Je ne maudis pas ceux, Cloître, qui l'ont bâti,
-É Nous leur devons beaucoup: le fleuve aux eaux profondes
+Je ne maudis pas ceux, Cloître, qui l'ont bâti,
+Nous leur devons beaucoup: le fleuve aux eaux profondes
 Est loin du glacier vierge et morne: il en sortit!
 
 [p. 32] le portique
@@ -372,7 +368,7 @@ Rasa tes murs, dont l'ombre importunait sa cour,
 Un tenace parfum d'incorruptible amour
 S'exhale de la tombe où l'on mit Jacqueline.
 Tant qu'aux lèvres rira le clair parler de France,
-. Tu vivras, Port-Royal, et la désespérance
+Tu vivras, Port-Royal, et la désespérance
 Saura qu'il est sur terre un asile où guérir.
 Chacun de nous, Les fils, qu'enserrent mille entraves,
 Reprend force en ces lieux solitaires et graves
@@ -381,7 +377,7 @@ Où des cœurs de sa race ont su vivre et mourir.
 [p. 33] La Cité des Ombres
 O Versailles, cité des rois, cité des ombres,
 Le temps en deuil pleure sans bruit sur tes décombres,
-Ton parc désert, ton château vide et ta forêt,
+Ton parc désert, ton château vide et la forêt,
 O Versailles, cité des siècles! On dirait,
 Lorsque le soir éteint sa pourpre en tes lacs sombres,
 Et baise, sur leurs socles purs, tes dieux sans nombre,
@@ -392,7 +388,7 @@ Qu'il égrène, aux charmilles brunes, ses murmures,
 Et, sous le dôme vaporeux du ciel pli,
 Que tes seigneurs, que tes abbés, que tes marquises,
 en gestes lents leurs mains exquises,
-Ï Dansent en chœur quelque pavane de Lulli!
+Dansent en chœur quelque pavane de Lulli!
 
 le portique
 [p. 34] Au Luxembourg, qu'une princesse dessina,
@@ -419,24 +415,24 @@ Plein du ressouvenir des époques barbares.
 L'antique instinct nomade inassouvi s'effare
 En l'œil blasé de tel oisif occidental,
 Et, pour venger l'injure faite au sol natal,
-Ce fläneur partirait demain, malgré ses tares!
+Ce flâneur partirait demain, malgré ses tares!
 Et nous, allègrement, nous partirions aussi
 — Nous qui rèvons la paix — pour une haute guerre;
 Ce n'est pas sans remords que nos cœurs sont transis,
 ; Et que nous regardons, race où l'on ne naît guère,
-è L'Astre de notre Forcé, éblouissant naguère,
+L'Astre de notre Forcé, éblouissant naguère,
 Décliner lentement, dans la brume obseurci!
 
 [p. 39] n'irons plus au Bois, les roses sont coupées
 Sur la pelouse rase à l'ombre du couvent
 Dont naguère nous fleurissions dans les cepées
-Nos fronts suaves, où soufllait le léger vent!
+Nos fronts suaves, où souillait le léger vent!
 Nous n''irons plus au Bois, les roses sont coupées!
 Dans la ronde les morts se mêlent aux vivants;
 Les enfants blondes qui jouaient à la poupée
 Nous quittèrent, hélas! pour d'autres, en révant….
 Nous n'irons plus au Bois cueillir les aubépines,
-Ni la müre vineuse aux broussailles d'épines
+Ni la mûre vineuse aux broussailles d'épines
 Qui faisaient le sang rire en perles sur nos doigts.
 Seuls, nos chers souvenirs vont, sous la lune blonde,
 Renouer, elfes blancs, nos frémissantes rondes...
@@ -458,7 +454,9 @@ Le soir vient, le four meurt aux vitres taciturnes,
 Nous sommes sans couronne en la chambre nocturne...
 Dieu ait pitié de nous! Dieu ait pitié de nous!
 
-[p. 41] Jeunes Filles, à vous toutes les Marguerites,
+[p. 41] Jeunes Filles
+
+Jeunes Filles, à vous toutes les Marguerites,
 O vous les Cendrillons, à vous les Béatrix,
 Qui, dans vos frais réduits fleuris de clématites,
 Rêvez de beaux tournois dont vos cœurs sont le prix,
@@ -467,7 +465,7 @@ Malgré votre front calme et vos gestes contrits,
 Mais dont l'âme, enfantine encore, est trop petite
 Pour héberger l'amour, sa colère et ses cris,
 Ah! vous ne pouvez pas deviner, jeunes filles,
-É De quel enfer impur les yeux des hommes brillent, à
+De quel enfer impur les yeux des hommes brillent,
 Eux en qui le désir a sonné plus d'un glas,
 Lorsque, parmi les grelots d'or des soirs de fête,
 Ils vous prennent la taille et vous grisent la tête
@@ -476,15 +474,15 @@ D'un geste un peu plus tendre ou d'un mot dil trop bas.
 [p. 42] Calmes, d'un peu d'orgueil à peine compassées,- ENT
 Parmi la fête des regards, à pas très lents, RASE
 ES Sous le frisson de soie et d'or des voiles blancs,
-- S'en vont ces déités d'un jour, les Fiancées. SRI
-Vers l'Église où, suave, en houles cadencées, eee
+S'en vont ces déités d'un jour, les Fiancées.
+Vers l'Église où, suave, en houles cadencées,
 Se déroule un triomphe d'orgues et d'encens, ESA
-É Es Elles vont, l'œil mi-clos sous les cils frémissants, fre
+É Es Elles vont, l'œil mi-clos sous les cils frémissants,
 Fronts sonores aussi de chantantes pensées. Rue
 ke. PAS: 3 Elles s'en vont, les Vierges blondes, cœurs ravis;
 Leur pied indolemment foule sur le parvis RARE à
 Pix. Les myrtes nupliaux en neigeuses jonchées,
-Etces Enfants d'hier encor ne savent pas De À
+El ces Enfants d'hier encor ne savent pas De À
 a Que ces débris de fleurs qui craquent sous leurs pas
 Sont leurs illusions à tout jamais fauchées!
 
@@ -496,7 +494,7 @@ Là, des snobs en frac noir se mélaient à des rustres;
 Un orchestre égrenait des flons-flons surannés;
 Des filles au regard cynique, au teint fané,
 Passaient, louves à jeun, aux lumières des lustres
-Je songeais: il y quelque part, des verdures,
+Je songeais: il y a, quelque part, des verdures,
 
 L'eau courante, le vent sur les bois, l'herbe pure...
 
@@ -551,7 +549,7 @@ O Florence, j'ai fui ton beau fleuve et tes portes,
 : Et mon corps est errant comme les ombres mortes.
 
 le portique
-[p. 46] Odyssée : ;
+[p. 46] Odyssée
 Jadis, j'appareillai sur la mer en délire
 Vers l'île d'émeraude et l'azur argenté
 Où, triste, noble et nue en sa captivité,
@@ -581,20 +579,19 @@ Que l'Amour et la Mort se donnent sur la bouche,
 Ou nul n'est revenu pour le dire aux Vivants;
 C'est le secret des eaux, de la terre et du vent,
 : C'est le secret de l'arbre et de l'ombre inconnue.
-; Car la terrible Mort devant l'Amour est nue.
+Car la terrible Mort devant l'Amour est nue.
 
-le portique
 [p. 48] La Mort de l'Amour
-: Qui que tu sois, Passant, ou prospère ou puni
+Qui que tu sois, Passant, ou prospère ou puni
 Par le sort, vierge, éphèbe, ou femme libertine,
 Entre, jette une fleur sur la bière enfantine
 Que recouvre un drap blanc, d'eau lustrale béni.
 Ici, dans cette tombe étroite comme un nid,
 Dort à jamais l'Enfant dont la grâce mutine
-Rayonnaïit sur la terre où l'abeille butine,
+Rayonnait sur la terre où l'abeille butine,
 L'Amour, par qui deux cœurs ont connu l'Infini!
 Quand il est mort? Hier au soir, dans cette auberge.
-On a clos les volets pour que brülent les cierges,
+On a clos les volets pour que brûlent les cierges,
 Mais je sais que dehors, hélas! le soleil luit.
 Les dieux mêlent toujours la joie à l''épouvante.
 Qui j'aimais? Laisse-moi le taire. Elle est vivante,
@@ -611,11 +608,11 @@ Souffrir pour ce qu'on aime est doux: ce fut ma loi.
 Lorsque je vis mon charme et ma fraîcheur de femme
 S'éteindre, je mourus, suprême effort de l'âme.
 Devant mon lit de mort lui vint son plus beau chant. » Vers d'autres est allé son léger cœur d'artiste,
-À Non sans remords, peut-être — il n'était point méchant.
+Non sans remords, peut-être — il n'était point méchant.
 Va — lui dire, Passant, que je ne suis pas triste.
 
 le portique:
-[p. 50] Départ à
+[p. 50] Départ
 Encore un jour, un pauvre jour, et c'est fini!
 Le temps, pour l'astre bref, de terminer sa course,
 Nos lèvres, qui buvaient à la divine source,
@@ -631,12 +628,12 @@ Ah! faut-il que l'instinct le plus puissant nous leurre,
 Et qu'on quitte en pleurant la Volupté qui pleure,
 Sans lui baiser la bouche et lui prendre la main?
 
-[p. 51] Je me rappellerai toujours, femme au cœur tendre,
+[p. 51] Séparation Je me rappellerai toujours, femme au cœur tendre,
 Ce banc dans le chemin solitaire, à Neuilly. (S'ÉSnSe TEE
 È Le bois désert était par l'automne endeuilli,
-On voyait par instant une feuille descendre RE.
+On voyait par instant une feuille descendre
 D'un arbre vers le sol, et nous pouvions entendre
-._ L'aboi des chiens hurlant au loin dans les taillis. 'ÉL "EA
+L'aboi des chiens hurlant au loin dans les taillis. 'ÉL "EA
 D'incertitude, et comme il fut près de se rendre!
 Mais la vie entre nous creusait ses noirs abimes, à DE:
 Plus profonds que la mer, et des ombres sublimes
@@ -682,19 +679,19 @@ Un fragment d'astre mort, la carcasse d'un dieu!
 [p. 54] J'ai dit mon grand amour, comme on chante un cantique,
 Sur le désert des eaux, sous le désert des cieux,
 Voyageur prisonnier d'un songe, insoucieux
-5: Du sourire éternel qui ridait l'Atlantique. Et
-Dans les soirs fulgurants et les aubes mystiques, FRA
+Du sourire éternel qui ridait l'Atlantique.
+Dans les soirs fulgurants et les aubes mystiques,
 Sous des astres plus purs, dont s'étonnent les yeux,
-J'ai dit mon grand amour aux abimes antiques SA
-- Où l'Atlantide endort son front mystérieux.
+J'ai dit mon grand amour aux abîmes antiques
+Où l'Atlantide endort son front mystérieux.
 L'océan séchera comme un peu de rosée;
-END, Les étoiles, ainsi que des lampes au vent,
-Une à une mourront dans la nuit apaisée; ce
+Les étoiles, ainsi que des lampes au vent,
+Une à une mourront dans la nuit apaisée;
 Mais ce soupir léger vers ton ombre de femme, RRULE
 ai O mon sublime Amour, demeurera vivant
 Tant que Dieu gardera le souci de deux âmes...
 
-[p. 55] Puisque tu m'as aimé, je suis sûr de la gloire.
+[p. 55] Orgueil Puisque tu m'as aimé, je suis sûr de la gloire.
 Le monde est à celui qui s'empare d'un cœur.
 Parmi les malheureux c'est peu d'être un vainqueur;
 Avoir eu ton sourire est une autre victoire!
@@ -708,7 +705,7 @@ Je ne crains rien des jours, leur insulte ou leur deuil;
 Car je saurai sculpter le Songe qui m'oppresse,
 Puisque l'Amour fécond m'a béni sur le seuil...
 
-; Et même dans la Mort je rirai d'allégresse!
+Et même dans la Mort je rirai d'allégresse!
 
 [p. 56] le portique
 
@@ -720,7 +717,7 @@ Tes victimes, ce sont d'innombrables visages.
 Toute la vie offerte et ses folles images
 De qui la grâce enivre, hélas! comme le vin,
 Je les sacrifiai sur ton autel divin.
-Prêtre et bourreau, pour plaire à ta farouche idole,
+Prêtre et bourreau, pour plaire à la farouche idole,
 Je ne regarde pas celles que je timmole,
 Et me couche, leur sang à mes doigts, sans remords;
 Mais parfois, dans la Nuit expiatrice, en rêve,
@@ -744,7 +741,9 @@ Qui voit une âme vivre, il la trouve infinie.
 Je n'aurais pas goûté sans loi, ma sœur bénie,
 La douceur de vieillir sans crainte, au fil des jours.
 
-[p. 58] Les peintres primitifs encadraient les visages LAS
+[p. 58] Le Lis des Dunes
+
+Les peintres primitifs encadraient les visages
 
 Des sites où s'était déroulé leur destin, Des SA
 
@@ -753,13 +752,13 @@ Des sites où s'était déroulé leur destin, Des SA
 (oi. Argentés par le soir, dorés par le matin. TA
 ne Ils eussent modelé ton front chaste et hautain, ANS
 Ta bouche ferme, tes mains longues, tes yeux sages,
-Sur un océan lisse, immobile et lointain, à ENS
+Sur un océan lisse, immobile et lointain,
 Avec, peut-être, un vol de plumes en voyage... ÉTAT
 Car ton âme un peu triste a la sérénité
 De la mer, qu'à jamais enchante une clarté, DE à
-LE “En Azur tendre, ou mélancolique elair de lune, Est. Ne
-Elta vie est pareille aux purs sables dormants PARU:
-Oùse déplie, emblème exact des cœurs aimants FES
+LE “En Azur tendre, ou mélancolique elair de lune. Et ta
+vie est pareille aux purs sables dormants PARU:
+Oùse déplie, emblème exact des cœurs aimants
 Qui ne fleurissent qu'une fois, le lis des dunes, ne. LEE
 
 [p. 59] Tes aïeux ont quitté l'énergique Angleterre,
@@ -797,7 +796,7 @@ Dans cette courtisane aux paupières rougies!
 Que ton lit soit de sangle, et ta porte d'airain,
 Garde sobre ta vie et ton rêve serein,
 Redoute la tendresse et méprise le faste.
-La coupe du plaisir est pour l'âäme néfaste,
+La coupe du plaisir est pour l'àme néfaste,
 Et c'est l'âme, plus tard, qui dans l'œuvre s'empreint;
 Pour vaincre, s'il le faut, prends un masque chagrin:
 À ce signe on connaît les plus purs de ta caste.
@@ -819,9 +818,9 @@ Il leur faut affronter le cercle éblouissant.
 Le Théâtre est ce lieu magique où, se dressant,
 Ressuscite, tressaille et parle la Chimère!
 Quand incarnerez-vous la Vierge d'autrefois,
-; La sereine Prêtresse éprise des symboles
+La sereine Prêtresse éprise des symboles
 Dont le Galiléen vint briser les idoles,
-La douant, pour un soir, du geste et de la voix 2...
+La douant, pour un soir, du geste et de la voix
 Je vous offre, endormie en ces pages de livre,
 Madame, l'ombre en deuil qui sans vous ne peut vivre.
 
@@ -853,7 +852,7 @@ Vers l'azur inconnu qu'habita la Péri
 Lève un bras de lumière et l'entraîne du geste!
 Faces de songe en qui palpite le destin!
 La nuit impénétrable autour d'elles éteint
-; Le monde obscur, mais l'ombre est grosse d'une aurore.
+Le monde obscur, mais l'ombre est grosse d'une aurore.
 Et dans mon cœur aussi, plus d'un soir, je vous vois,
 Toi qui souris et Loi qui pleures et l'ignores,
 Faces de deuil et de clarté, Douleur et Foi!
@@ -861,7 +860,7 @@ Faces de deuil et de clarté, Douleur et Foi!
 [p. 68] le portique
 Jour après jour, pendant l'hiver, pendant l'été,
 Laissant fuir les saisons en ronde monotone,
-D'un geste d'amoureux qui délire et tâätonne
+D'un geste d'amoureux qui délire et tâtonne
 S'acharnant sur la glaise inerte, il a sculpté.
 Et la voici debout, vivante, en vérité,
 La chasseresse nue aux seins droits, dont s'étonne
@@ -870,7 +869,7 @@ Déesse, et femme aussi par l'impudicité!
 Elle vole parmi les halliers, l'Immortelle,
 Levant haut son épieu, que souille un sang vermeil,
 Et, sur le socle brut qu'effleure son orteil,
-n'a plus qu'à graver un nom, mais, auprès d'elle,
+Il n'a plus qu'à graver un nom, mais, auprès d'elle,
 Lui, morne, et le cœur lourd d'un obstiné sanglot,
 Pleure sur l'œuvre faite et sur son rêve éclos..
 
@@ -880,6 +879,7 @@ Le sanglot minéral qui vibre aux instruments
 S'appareille au frisson des ondes d'améthyste;
 Sur le chaos premier des Forces égoïstes
 Se lamente le désespoir d'un dieu dément;
+La Musique et la Mer exaltent le tourment
 Des cœurs trop grands pour l'Univers, des cœurs d'artistes.
 Musique, des joyaux scintillent sous tes vagues!
 Ma Fantaisie, enfant aux doigts chargés de bagues,
@@ -1001,25 +1001,25 @@ Marc Aurèle poursuit la page commencée.
 
 [p. 80] a Tolstoi
 
-Tu fus chasseur, tu fis l'amour, tu fis la guerre. CAES
+Tu fus chasseur, tu fis l'amour, tu fis la guerre.
 Tu fus maître des champs, des villes et des bois;
-Tusus forcer le cerf et la femme aux abois; {348
+Tu sus forcer le cerf et la femme aux abois; {348
 Que l'on souffrit, alors, tu ne t'en troublais guère!
 Un jour, tu prends ta plume, et, comme ont fait naguère
-Les chanteurs des vieux temps, tu dis ce que tu vois; FES
-à. è Un grand peuple muet sort de tombe à ta voix, 9 Et:
-Etla gloire te vient. Tu la trouves vulgaire.
+Les chanteurs des vieux temps, tu dis ce que tu vois;
+Un grand peuple muet sort de tombe à la voix. Et la
+gloire te vient. Tu la trouves vulgaire.
 Alors, ayant vidé le vin jusqu'à la lie, DRE +. »
 ; De. Tu fis appel à la merveilleuse folie: ME
 Des saints; et tu devins un prêtre, presque un dieu... Fes
 MONS Les :
 NE « Ton soir, à grand Moujick, est splendide d'étoiles.
-Mais, détail suggestif, la comtesse par jeu,
+Mais, détail suggestif, la comtesse a, par jeu,
 RES Mis des sachets d'iris dans tes blouses de toile...
 
 [p. 81] Tu vécus tes jours brefs en face des monts chastes
 Que le soir violent vêt de pourpre et de faste,
-Et ta pensée immense et tragique, à Passant, à
+Et ta pensée immense et tragique, à Passant,
 Imita leur contour, et leur ombre, et leur sang.
 Dans l'univers sans Dieu, sans étoile, implacable,
 Tu perçus, frémissant, cet invisible câble:
@@ -1055,7 +1055,7 @@ Le Comte de Vigny, pour finir la soirée,
 Lisait la Bible aux serviteurs de sa maison.
 Sous les feuilles des bois par l'automne cuivrées,
 Il aimait cheminer dans cet humble horizon,
-Dont l'énigme du Sort irritait la raison. -
+Vieux gentilhomme triste, âme désespérée Dont l'énigme du Sort irritait la raison.
 Le jour, tenant un livre, ou Pascal ou Montaigne,
 Il surveillait la cuve où la vendange saigne,
 S''occupait de sa ferme, allait voir son cheval;
@@ -1063,23 +1063,22 @@ Mais la nuit, dans sa tour, les choses éternelles
 Absorbaient sa pensée, archange aux vastes ailes,
 — Quand il ne pleurait pas sur ton ombre, à Dorval!
 
-[p. 84] En fut l'ancêtre olympien, le père Hugo! ITS
-Dès l'aube, il se versait un broec froid sur la tête, LE;
+[p. 84] En fut l'ancêtre olympien, le père Hugo!
+Dès l'aube, il se versait un broc froid sur la tête, LE;
 
-Et, dans sa chambre claire où soufllait la tempête,
+Et, dans sa chambre claire où souillait la tempête,
 
-Chevauchant sa chimère en bon preux hidalgo, "#4
-Pendant cinq heures, d'un élan que rien n'arrète,
-: Il écrivait debout, lançant son Quos Ego "4
-A l'Empire, exaltant la Bible ou Cérigo, - SON
+Chevauchant sa chimère en bon preux hidalgo,
+Pendant cinq heures, d'un élan que rien n'arrête,
+Il écrivait debout, lançant son Quos Ego
+A l'Empire, exaltant la Bible ou Cérigo,
 Le corps toujours d'aplomb, l'esprit toujours en fête... ere
-Œr. À table, même entrain. Il disait: « La tortue, Nes
-_L'aigle et moi, nous digérons tout; rien ne nous tue! » 8. À
+Œr. À table, même entrain. Il disait: « La tortue, L'aigle et moi, nous digérons tout; rien ne nous tue! »
 Bel orgueil, qu'il justifiait par son repas.
 Ensuite, il menuisait, charpentait avec rage,
 LA Ou s'allait promener dans l'île, sous l'orage,
 
-[p. 85] Pauvre géant, frappé des dieux par félonie,
+El, si Gnthon passait, ne la dédaignait pas. [p. 85] Pauvre géant, frappé des dieux par félonie,
 Qui peinas enchaîné trente ans dans un caveau,
 Sans trêve l'un sur l'autre entassant tes travaux,
 Cyclope dont la lampe éclairait l'insomnie,
@@ -1110,14 +1109,16 @@ Sage ironique, orgueil du Collège de France,
 Tu conduisis ton siècle à la désespérance
 En souriant, au son voilé des cloches d'Ys...
 
-[p. 87] Près des mers où le pin, le troëne et l'érable
+J.-M. [p. 87] Guyau
+
+Près des mers où le pin, le troëne et l'érable
 Jettent leur ombre, à Jeune Sage Occidental
 En qui, lente, rôdait la Mort inexorable,
 Et dont l'âme eut le son limpide du cristal,
 En regardant les flots déferler sur le sable
 Tu songeais au ressac du gouffre sidéral,
 . Et cherchais à saisir le rythme insaisissable
-À Qui se joue et se meut de l'Homme au minéral. .
+Qui se joue et se meut de l'Homme au minéral.
 Tel tu vécus, bercé par ta sublime fièvre;
 Un peu de miel attique avait doré ta lèvre,
 Ton doute fut le jumeau triste de la foi.
@@ -1138,7 +1139,7 @@ Comme Cassandre, hélas! inutile prophète,
 Dans la tourmente, dans l'émeute, dans les cris,
 Hanté d'un songe intérieur: sauver la France.
 Mais les politiciens n'avaient plus d'espérance...
-t'ont fusillé, soit! Ils ne l'ont pas compris!
+Ils t'ont fusillé, soit! Ils ne l'ont pas compris!
 
 [p. 89] Nous n'aimons pas ton œuvre, et nous l'avons porté
 Sur la haute colline et dans la basilique
@@ -1147,13 +1148,13 @@ Les grands héros du Verbe et de la Volonté,
 Afin qu'au triple mot qui rayonne, sculpté
 Au front des monuments, sur nos places publiques,
 S'ajoute, nécessaire et farouche réplique,
-. Le titre de ton dernier livre: Vérilé!
+Le titre de ton dernier livre: Vérité!
 Ton univers, Zola, fut un cauchemar triste;
 Nous ne te nommons pas prophète, à peine artiste,
 Mais d'un geste tu t'es auréolé d'azur,
 Lorsque, à demi vaincu par un gaz délétère,
 Moribond, tu tentas, au seuil du grand mystère,
-D'ébranler ta fenêtre et d'aspirer l'air pur...
+D'ébranler la fenêtre et d'aspirer l'air pur...
 
 [p. 90] le portique
 Toi qui fis émerger des ténèbres la Vie;
@@ -1162,7 +1163,7 @@ Ouvrant sa bouche triste et ses yeux clairs parmi
 L'ouragan de l'ombre cosmique inassouvie,
 Toi qui sus discerner le fantôme du Beau
 Dans les cendres de l'aube et les limbes de l'être
-D'une prunelle aiguë et patiente, Maître,
+D'une prunelle aiguë et patiente, à Maître,
 Tu connais à présent cette ombre: le tombeau.
 Les bras croisés, les yeux scellés par un doigt tendre,
 C'est ton heure, ouvrier robuste, de descendre
@@ -1194,7 +1195,7 @@ D'un chœur dolent monte vers la coupole grêle:
 Pourquoi souffrir? — C'est notre lot, dit Mare Aurèle,
 L'Univers est aveugle, et l'homme doit pâtir.
 — Pour allumer les cierges purs du repentir,
-Répond Pascal. Vois, Jésus saigne! nous appelle...
+Répond Pascal. Vois, Jésus saigne! Il nous appelle...
 Dans la cellule où je repose, les deux Voix
 Tour à tour flottent, liturgiques. Et je vois
 Par le vitrage un peu d'azur et quelques feuilles.
@@ -1215,38 +1216,39 @@ Et qu'un peu de soleil dore ton vieux Paris,
 Tu ris, à Promeneur du jardin des supplices!
 Et moi qui, dans la vie, ai choisi ses délices,
 Le miel et les parfums suaves, l'art sacré,
-- Sous mes pas qu'un insecte meure, je m'attriste!
+Sous mes pas qu'un insecte meure, je m'attriste!
 Je ne sais trop quelle est la folie, à mon gré,
 De ton flegme, à Savant, ou de mes pleurs d'artiste...
 
 RTE Are ou se ME SOIN TUE
 
-[p. 98] La Douleur, c'est comme une bête haletante
-; Dont un rude aïguillon pique les naseaux fous, De
+[p. 98] La Douleur
+
+La Douleur, c'est comme une bête haletante
+; Dont un rude aiguillon pique les naseaux fous, De
 TRES Et qui trébuche et qui se blesse dans les trous
 Que l'eau creusa dans une terre dégoûtante.
 La douleur, c'est une humble femme grelottante:
-Ses enfants morts, son mari hurle sous l'écrou; ASE
-PC: Le haut des toits s'éclaire un peu d'un soleil roux...
-Elle pleure de faim, d'insomnie et d'attente. AUS
-La douleur, c'est la vierge russe au clair œil bleu ”. %.
-Dont un Cosaque à coups de fouet fend la peau nue, ETS
-Pour avoir cru, Liberté sainte, à ta venue.
+Ses enfants morts, son mari hurle sous l'écrou;
+Le haut des toits s'éclaire un peu d'un soleil roux...
+Elle pleure de faim, d'insomnie et d'attente.
+La douleur, c'est la vierge russe au clair œil bleu
+Dont un Cosaque à coups de fouet fend la peau nue, Four avoir cru, Liberté sainte, à ta venue.
 Et la douleur, c'est un Prophète élu de Dieu,
 RACE Qui fut aimé par les deux Sœurs de Béthanie, cit
 Et dont un doute décolore l'agonie.
 
 [p. 99] Tristesses, sous l'azur, du marin solitaire, SES
 Sourire de l'infirme au printemps clair et vain, (SES Per
-Chanson, dans les vieux cœurs, de leur passé divin, 5 ete
-Franches gaîtés, sur les gazons, du prolétaire, TES ne
-Je vous connais, à pauvres bonheurs de la terre, ne ibn
-Où la douleur entre toujours comme un levain, +4
-Bonheurs saignants et lumineux comme le vin Ù LE
+Chanson, dans les vieux cœurs, de leur passé divin,
+Franches gaîtés, sur les gazons, du prolétaire,
+Je vous connais, à pauvres bonheurs de la terre,
+Où la douleur entre toujours comme un levain,
+Bonheurs saignants et lumineux comme le vin
 De vendanges qui sort du pressoir salutaire! Eur mA ne:
 A subir, sans en être dupe, l'amer jeu LE LUTTER
 DU: Du Destin, Janus au front double sous ses voiles, LE
-! a Par qui la pàle Automne est du Printemps suivie, Lie.
+! a Par qui la pâle Automne est du Printemps suivie,
 Par qui l'ombre des nuits fait l'éclat des étoiles, ET
 
 [p. 100] le portique
@@ -1291,13 +1293,13 @@ Hybride, moins heureux et moins vil, plus hagard,
 Chancelant sur ses pieds, sans loi, sans but, sans art,
 Ébauche du vainqueur futur qui devait naître.
 Roi morose, sentant le poids de ses entraves,
-11 mélait une fureur sombre à ses yeux graves,
+Il mêlait une fureur sombre à ses yeux graves,
 La colère à sa faim, la tristesse à son rut;
-Aveugle, il tätonnait, comme au sortir d'un somme;
+Aveugle, il tâtonnait, comme au sortir d'un somme;
 Ce n'était plus le singe, et ce n'était pas l'homme:
 Car la douleur avant la pensée apparut.
 
-[p. 103] La Greffe :
+[p. 103] La Greffe
 
 On a greffé sur une guenon l'avarie,
 
@@ -1314,7 +1316,7 @@ Où naguère rôda son enfance fleurie.
 
 À Mère infirme du genre humain, l'homme et la femme
 
-Torturent aujourd'hui ta chair, espèce infâme
+Torturent aujourd'hui la chair, espèce infâme
 
 Qui conçut le tourment pour goûter le plaisir,
 
@@ -1327,18 +1329,18 @@ Ta sœur, la libertine et blonde pécheresse,
 [p. 104] Tous A
 
 Dans la Nature, où les vieux Poètes, naguère,
-LA Chantaient la Cérès blonde au lait rajeunissant,
+Chantaient la Cérès blonde au lait rajeunissant,
 Le Savant voit la nécropole où l'innocent
 Succombe, la douleur partout, partout la guerre.
 La vie, en nous et hors de nous, ne dure guère! —
 La mort la guette en notre chair, en notre sang;
-A Notre esprit même, cet éclair éblouissant,
-“4 Dépend de quoi? du choc de microbes vulgaires. PES
-are Armé du microscope, au fond du crépuscule, ME se
+Notre esprit même, cet éclair éblouissant,
+Dépend de quoi? du choc de microbes vulgaires.
+Armé du microscope, au fond du crépuscule,
 Vous avez poursuivi ces luttes minuscules, ai
-ait Metchnikoff, où frémit l'antique jeu du sort; SRE
+ait Metchnikoff, où frémit l'antique jeu du sort;
 Et vous dites à l'Homme: « Éduque ces cohortes!
-: « Si tu sais vaincre l'une, et fais l'autre assez forte,
+« Si tu sais vaincre l'une, et fais l'autre assez forte,
 « Tu seras maître de la Vie et de la Mort, »
 
 [p. 105] Lorsque l'Homme aura fait, selon sa fantaisie,
@@ -1347,17 +1349,17 @@ Qu'il rira sur le globe antique tel qu'un dieu,
 Tu seras sa dernière idole, Euthanasie!
 La Mort sera pour lui la coupe d'ambroisie
 Que l'on épuise en souriant à l'éther bleu;
-. Pour la rive suprême, en un geste d'adieu,
+Pour la rive suprême, en un geste d'adieu,
 Il saura lever l'ancre à la date choisie.
 La Terre, alors, verra de nobles animaux
-. Dignes de se chauffer à la gloire solaire.
+Dignes de se chauffer à la gloire solaire.
 Vous n'insulterez plus le jour qui nous éclaire,
 Corps infirmes, tordus par les ans et les maux;
 Vous ne rongerez plus nos frémissants squelettes,
 Douleurs, chiennes de l'ombre aux lèvres violettes!
 
 [p. 106] le portique
-Si tu dois naître un jour, si tu n'es pas chimère, À
+Si tu dois naître un jour, si tu n'es pas chimère,
 Surhomme vers qui tend notre espèce, enfanté
 Par les pleurs et le sang de l'humble humanité
 Qui ne sait pas encor de quel songe elle est mère,
@@ -1379,18 +1381,18 @@ Je les ai vus sourire en groupes radieux,
 
 Mais ils ne m'ont pas dit le secret de leur joie.
 
-; Aux carrefours obscurs des cités, où la Haine
+Aux carrefours obscurs des cités, où la Haine
 Veille couchée aux pieds de l'antique Douleur,
 J'ai passé coudoyant des fantômes en pleurs,
 
 Mais ils ne m'ont pas dit le secret de leur peine.
 
-Done, la terre et le ciel sont muets, et l'on va
+Donc, la terre et le ciel sont muets, et l'on va
 
 De l'aurore sereine à l'ombre ensanglantée
 Sans comprendre ce qu'on vécut, ce qu'on rêva...
 
-à Et j'écoute, chanson dans la brise jetée
+Et j'écoute, chanson dans la brise jetée
 Sur les houles du soir qu'un sanglot souleva,
 Les Nymphes qui naguère ont bercé Prométhée.
 
@@ -1406,30 +1408,28 @@ Qu'as-tu fait de ta vie en ce jour, Vagabonde?.
 Un peu de rêve, un peu d'espoir, un peu d'amour,
 Pas un acte! et voici qu'est mort un nouveau jour,
 Et, dans l'immensité glaciale et pâlie,
-Voici qu'ayant vaineu l'univers frémissant
+Voici qu'ayant vaincu l'univers frémissant
 La Nuit farouche prend son essor, et délie
 Sa chevelure sombre où reluit le croissant...
 
-[p. 113] Le Crucifix me à
+[p. 113] Le Crucifix
 
-Le Crucifix de bois érige son symbole jun
-À Sur la colline heureuse où le pampre fleurit;,
-Près du front mutilé que l'épine meurtrit, à
+Le Crucifix de bois érige son symbole
+Sur la colline heureuse où le pampre fleurit;,
+Près du front mutilé que l'épine meurtrit,
 Un couple murmurant de colombes s'envole.
-Je ne reconnais pas dans cette maigre idole, sr?
+Je ne reconnais pas dans cette maigre idole,
 Dieu farouche tordu sous le ciel attendri, de
 Le Jeune Homme charmant, habité par l'esprit,
 « Dont une pécheresse adora la Parole. de
-È Ce gibet, dans ce printemps clair, semble vétuste! #74
+È Ce gibet, dans ce printemps clair, semble vétusté!
 Le supplice barbare où succombe ce Juste
-N'excite plus la crainte, à peine le courroux; ù #4
+N'excite plus la crainte, à peine le courroux;
 La Nature, qu'il veut opprimer, l'ensoleille; SA
-È Au creux de son épaule, une danse d'abeilles 2%
-Voltige dans l'air tiède, en quête du miel roux... ne
-
-le portique
+È Au creux de son épaule, une danse d'abeilles
+Voltige dans l'air tiède, en quête du miel roux...
 [p. 114] La Mort du Paysan
-: Le Paysan qui vient de mourir fut un sage.
+Le Paysan qui vient de mourir fut un sage.
 Dès longtemps, son vieux corps était bien décrépit;
 Quand il sentit la Mort l'inviter, sans dépit
 Il se coucha, tournant vers le mur son visage.
@@ -1444,7 +1444,7 @@ L'épi jaillit du sol, il est mûr, le voilà.
 Le poing d'un Mort tendant du blé vers la lumière,
 Qui sait si le secret du Monde n'est point? là
 
-[p. 115] Ce soir naquit un dieu, parmi les fils de Sem.
+[p. 115] Ce soir naquit un dieu, parmi les fils de Sera.
 Et mon âme t'appelle, à toi qui l'eus guidée
 Vers l'étable où dormit l'enfant de Myriem..
 Mais la nuit est sans astre et de brume inondée!
@@ -1457,7 +1457,7 @@ Où donc es-tu, divine Étoile, décédée?
 
 Sans doute — on ignorait alors l'astronomie —
 
-; Tu n'étais qu'un bolide errant, lueur amie,
+Tu n'étais qu'un bolide errant, lueur amie,
 
 Pareil à ceux qui, en Juin, zèbrent l'éther.
 
@@ -1467,8 +1467,7 @@ Porter la lampe d'or des étoiles filantes,
 
 Tu gis peut-être, caillou noir, dans un désert...
 
-le portique
-: J'ai [p. 116] l'Aviateur sur les Champs-Elysées.
+[p. 116] l'Aviateur sur les Champs-Elysées.
 Dans le ciel vif de Mars, où flambaient à l'ouest
 Sous l'Arc Impérial des lueurs embrasées,:
 Sur la ville surprise il naviguait sans lest.
@@ -1492,7 +1491,7 @@ Et sais-tu quel secret dort sous l'amer silence?
 Ou n'es-tu que la flore étrange de cerveaux
 Mortels? L'illusion qui pouvait ne pas naître?
 L'écume qui sourit sur l'océan de l'Être,
-à Dissoute, à peine éclose, en ses aveugles eaux?
+Dissoute, à peine éclose, en ses aveugles eaux?
 Je l'interroge, en proie au doute, à l'épouvante….
 Sais-tu qui suis-je, un monstre, un dieu, lueur vivante,
 Ce que je vaux, ce que je puis, ce que je dois?
@@ -1518,7 +1517,7 @@ L'homme, à ce carrefour où l'Énigme ricane,
 Tend les mains, sans savoir au juste ce qu'il voit.
 
 [p. 119] SE Ai-je donc tant de fois vécu, Métempsychoses?
-; Comme un gueux émigrant de taudis en taudis, 2 ESC Le
+Comme un gueux émigrant de taudis en taudis,
 Ai-je donc habité tant d'écorces, jadis? rai en
 :. 4 - Et mon cœur est-il presque aussi vieux que les choses? 1240
 Verrai-je refleurir des iilas et des roses
@@ -1526,15 +1525,15 @@ Plus beaux, en des jardins fraîchement reverdis? Le
 
 Ou bien, de monde en monde, enfers ou paradis,
 
-+8 M'en irai-je, phalène aux ailes jamais closes? à
+M'en irai-je, phalène aux ailes jamais closes? à
 , Évoque des aspects évanouis du monde:
 Mon œil d'enfant n'est pas le seul qui la peupla, te, se
-. Et, quand mon front est lourd d'extase inassouvie, RE. dre
-Je sens bien que la voûte étroite de la vie PER
+. Et, quand mon front est lourd d'extase inassouvie,
+Je sens bien que la voûte étroite de la vie
 Offusque le splendide Archange qui dort là... LEUR
 
 [p. 120] le portique
-J'ai naître et j'ai vu mourir: c'est aussi beau!
+J'ai vu naître et j'ai vu mourir: c'est aussi beau!
 C'est la même blessure affreuse et qui délivre.
 Le même chant sacré, la même terreur ivre
 S'exhalent de la crèche et montent du tombeau.
@@ -1550,7 +1549,7 @@ Nous sommes les héros obscurs d'un drame antique;
 Nos visages réels, nous ne les voyons pas...
 
 [p. 123] Il a été tiré de ce cahier douze exemplaires sur
-: whatman ainsi distribués:
+whatman ainsi distribués:
 premier exemplaire de souche, exemplaire du gérant;
 deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de limprimeur;
 et neuf exemplaires d'abonnement, numérotés de 1 à
@@ -1561,13 +1560,13 @@ exemplaires d'auteur.
 
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
-: tirages d'exemplaires sur whatman sont rigoureusement limités au nombre d'abonnements à chaque instant souscrits; nous ne vendons point d'exemplaires
+tirages d'exemplaires sur whatman sont rigoureusement limités au nombre d'abonnements à chaque instant souscrits; nous ne vendons point d'exemplaires
 sur whatman en dehors de l'abonnement; l'abonnement
-; sur whatman à cette onzième série est de deux cents
+sur whatman à cette onzième série est de deux cents
 francs pour tous pays.
 Les Cahiers de la Quinzaine sont composés à la main,
-en caractères fin dix-huitième siècle (Didot) de la fon-
-! derie Mayeur (Allainguillaume, J. Saling et compagnie
+en caractères fin dix-huitième siècle (Didot) de la fonderie Mayeur (Allainguillaume, J. Saling et compagnie successeurs), 21, rue du Montparnasse, à Paris, sixième arrondissement. fon-
+! [p. 125] derie Mayeur (Allainguillaume, J. Saling et compagnie
 à successeurs), 21,rue du Montparnasse, à Paris, sixième
 
 rez-de-chaussée, Paris, cinquième arrondissement.
@@ -1607,19 +1606,19 @@ a l'édition sur whatman est strictement limitée au:
 ; [p. 127] Pour tout changement d'adresse envoyer soixante
 centimes, six timbres de dix centimes. à
 Nous engageons nos abonnés de certains pays à nous
-À demander un abonnement recommandé; tous les cahiers
+demander un abonnement recommandé; tous les cahiers
 de l'abonnement recommandé sont empaquetés à part et
-à recommandés à la poste; la recommandation postale,
+recommandés à la poste; la recommandation postale,
 comportant une transmission de signature, garantit le
-2 destinataire contre certains abus; pour cette recommandation, pour tous pays, en sus, cinq francs.
-À Automatiquement et sans augmentation de prix les:
+destinataire contre certains abus; pour cette recommandation, pour tous pays, en sus, cinq francs.
+Automatiquement et sans augmentation de prix les:
 exemplaires sur whatman sont tous recommandés et
-4 envoyés aux souscripleurs dans des enveloppes-sacs.;
+envoyés aux souscripteurs dans des enveloppes-sacs.;
 , L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui suit
 l'achèvement de cette série.
 1907 on pouvait encore avoir pour vingt francs les seize
 cahiers de la huitième série complète.
-A partir du premier janvier qui suit l'achèvement à
-; d'une série, le prix de cette série est porté au moins
+A partir du premier janvier qui suit l'achèvement
+d'une série, le prix de cette série est porté au moins
 au total des prix marqués.

@@ -23,6 +23,7 @@ L'Étui de nacre.
 Le Jardin d'Épicure.
 Jocaste et le chat maigre.
 Le Livre de mon ami.
+Le Lys rouge.
 Les Opinions de M. Jérôme Coignard.
 Le Puits de Sainte Claire.
 La Rôtisserie de la Reine Pédauque.
@@ -30,7 +31,7 @@ La Vie littéraire, quatre volumes.
 
 de la Quinzaine
 
-8, rue de la Sorbonne, au rez-de-chaussée PAU à
+8, rue de la Sorbonne, au rez-de-chaussée PAU
 Dans le troisième cahier de la première série, daté du
 5 février 1900, aujourd'hui épuisé, nous avons publié,
 d'après les journaux du jeudi 23 novembre 1899, le
@@ -54,9 +55,7 @@ désir est plus noble et plus désintéressé. Et comme
 vous vous proposez de travailler à votre propre développement, vous rechercherez ce qui est vraiment
 utile et ce qui est vraiment beau.
 
-Les connaissances utiles à la vie ne sont pas seulement celles des métiers et des arts. S'il est néces-
-
-De saire que chacun sache son métier, ilest utile à
+Les connaissances utiles à la vie ne sont pas seulement celles des métiers et des arts. S'il est nécessaire que chacun sache son métier, il est utile à
 chacun d'interroger la nature qui nous a formés et
 
 [p. 10] la société dans laquelle nous vivons. Quel que soit
@@ -77,12 +76,11 @@ d'une multitude de mondes, pensez-vous que, si
 dans les siècles anciens un grand nombre d'hommes
 avaient eu cette juste idée de l'univers et y avaient
 suffisamment attaché leur pensée, il eût été possible de les effrayer en leur faisant croire qu'il
-sous terre un enfer et des diables? C'est la science
-dit tu
+y a sous terre un enfer et des diables? C'est la science
 
 [p. 11] qui nous affranchit de ces grossières imaginations et
 
-de ces vaiïnes terreurs, que certes vous avez rejetées
+de ces vaines terreurs, que certes vous avez rejetées
 
 loin de vous. Et ne voyez-vous pas que de l'étude de la nature vous tirerez une foule de conséquences
 morales qui rendront votre pensée plus assurée et
@@ -90,17 +88,17 @@ plus tranquille?
 
 La connaissance de l'être humain n'est pas moins
 
-: profitable. En suivant les transformations de
+profitable. En suivant les transformations de
 l'homme depuis l'époque où il vivait nu, armé de
 flèches de pierre, dans des cavernes, jusqu'à l'âge
-actuel des machines, au règne de la vapeuret de
+actuel des machines, au règne de la vapeur et de
 l'électricité, vous embrasserez les grandes phases
 de l'évolution de notre race.
 
 La connaissance des progrès accomplis vous permettra de pressentir, de solliciter les progrès futurs.
 Peut-être voudrez-vous vous tenir de préférence
 dans des temps voisins du nôtre et rechercher dans
-un passé récent l'origine de l'état actuel de la société. encore, surtout l'étude vous sera d'un
+un passé récent l'origine de l'état actuel de la société. Là encore, là surtout l'étude vous sera d'un
 grand profit. En recherchant comment s'est formée
 et accrue la force capitaliste, vous jugerez mieux des moyens qu'il faut employer pour la maîtriser, à
 
@@ -156,9 +154,7 @@ Nos instincts, nos organes, notre nature physique
 et morale, tout notre être nous conseille de chercher
 le bonheur sur la terre. Il est difficile de le rencontrer. Ne le fuyons point. Ne craignons pas la joie
 et lorsqu'une forme heureuse ou une pensée riante
-nous offre du plaisir, nele refusons pas. Votre asso-
-
-- ciation est de cet avis. Elle est prête à vous offrir,
+nous offre du plaisir, ne le refusons pas. Votre association est de cet avis. Elle est prête à vous offrir,
 avec des pensées utiles, des pensées agréables, qui
 sont utiles aussi. Elle vous fera connaître les grands
 
@@ -177,7 +173,7 @@ idéale et future, mais seulement la vieille justice
 boiteuse, survivanie des âges rudes. Celle-là,
 qui les protégeait dans leur folie, ils viennent de
 lui porter un coup mortel. Nous les avons vus
-triompher dans le mensonge, aspirer à la plus brutale des tyrannies, soufiler dans les rues la guerre
+triompher dans le mensonge, aspirer à la plus brutale des tyrannies, souffler dans les rues la guerre
 civile et la haine du genre humain,
 
 À vous, citoyens, à vous, travailleurs, de hausser
@@ -188,7 +184,7 @@ de la justice sociale et de la paix universelle.
 [p. 16] Dans le même cahier nous avons publié, d'après le
 Figaro du mercredi 3 janvier 1900, de l'Histoire contemporaine, le conte intitulé Clopinel; d'après le Figaro
 du mercredi 10 janvier, de la même histoire, l'article
-intitulé Après Clopinel; et d'après le Figaro du mer- credi 7 janvier, de la méme histoire, la conclusion de
+intitulé Après Clopinel; et d'après le Figaro du mercredi 7 janvier, de la méme histoire, la conclusion de
 l'article intitulé Spectacle consolant; cette conclusion
 est des Universités populaires. Ces différents articles
 et celui que nous avons reproduit portaient dans le
@@ -246,21 +242,21 @@ tous les métiers.
 — Ils sont respectables puisqu'ils sont riches, dit Jean Marteau. et la mendicité n'est interdite
 qu'aux pauvres. Si j'avais été trouvé sous mon
 arbre, j'aurais été mis en prison, et c'eût été justice.
-Ne possédant rien, j'étais un ennemi présumé dela
+Ne possédant rien, j'étais un ennemi présumé de la
 propriété, et il est juste de défendre la propriété
 contre ses ennemis. La tâche auguste du juge est
 d'assurer à chacun ce qui lui revient, au riche sa
 richesse et au pauvre sa pauvreté.
 
 [p. 23] — J'ai médité la philosophie du droit, dit M. Bergeret, et j'ai reconnu que toute la justice sociale
-reposait sur ces deux axiomes: Le volest condamnable. Le produit du volest sacré. Ce sont là les
+reposait sur ces deux axiomes: Le vol est condamnable. Le produit du vol est sacré. Ce sont là les
 principes qui assurent la sécurité des individus et
 maintiennent l'ordre dans l'État. Si l'un de ces
 principes tutélaires était méconnu, la société tout
 entière s'écroulerait. Ils furent établis au commencement des âges. Un chef vêtu de peaux d'ours,
 armé d'une hache de silex et d'une épée en bronze,
 rentra avec ses compagnons dans l'enceinte de
-pierres où lesenfanis de la tribu étaient renfermés
+pierres où les enfants de la tribu étaient renfermés
 avec les troupeaux des femmes et des rennes. Ils
 ramenaient les jeunes filles et les jeunes garçons de
 la tribu voisine et rapportaient des pierres tombées
@@ -269,7 +265,7 @@ des épées qui ne pliaient pas. Le chef monta sur un
 tertre, au milieu de l'enceinte, et dit: « Ces esclaves
 et ce fer, que j'ai pris à des hommes faibles et
 méprisables, sont à moi. Quiconque étendra la main
-dessus sera frappé de ma hache. » Telle est l'origine des loïs. Leur esprit est antique est barbare.
+dessus sera frappé de ma hache. » Telle est l'origine des lois. Leur esprit est antique est barbare.
 Et c'est parce que la justice est la consécration
 de toutes les injustices, qu'elle rassure tout le
 monde. » Un juge peut être bon, car les hommes ne sont
@@ -278,7 +274,7 @@ pas tous méchants; la loi ne peut pas être bonne,
 [p. 24] parce qu'elle est antérieure à toute idée de bonté.
 Les changements qu'on y a apportés dans la suite
 des âges n'ont pas altéré son caractère originel. Les
-juristes l'ont rendue subtile et l'ont laïssée barbare.
+juristes l'ont rendue subtile et l'ont laissée barbare.
 C'est à sa férocité même qu'elle doit d'être respectée et de paraître auguste. Les hommes sont enclins
 à adorer les dieux méchants, et ce qui n'est point
 cruel ne leur semble point vénérable. Les justiciables croient à la justice des lois. Ils n'ont point une
@@ -327,7 +323,7 @@ les mauvaises lois si elles étaient appliquées par
 de bons juges. La loi est inflexible, dit-on. Je ne le
 crois pas. Il n'y a point de texte qui ne se laisse
 solliciter. La loi est morte. Le magistrat est vivant;
-c'est un grand avantage qu'il a sur elle. Malheu- reusement il n'en use guère. D'ordinaire, il se fait
+c'est un grand avantage qu'il a sur elle. Malheureusement il n'en use guère. D'ordinaire, il se fait
 plus mort, plus froid, plus insensible que le texte
 qu'il applique. Il n'est point humain; il n'a point
 
@@ -367,7 +363,7 @@ rouge, le feuilleta et lut
 infiniment plus faciles à pratiquer quand on ne
 manque de rien, que lorsqu'on est dénué de tout. »
 
-« Ce qui ne peut étre épité ne saurait être
+« Ce qui ne peut être évité ne saurait être
 uni. » «
 
 Pour équitablement apprécier le délit de l'indigent, le juge doit, pour un instant, oublier le
@@ -380,9 +376,7 @@ la loi, ne doit pas être seulement limité au cas [p. 28] spécial qui lui est 
 conséquences bonnes ou mauvaises que peut produire sa sentence dans un intérêt plus général. »
 
 . « C'est l'ouvrier seul qui produit, et qui expose
-sa santé ou sa vie au profit exclusif du patron, lequel ne peut compromettre que son capital. » » Et j'ai cité presque au hasard, ajouta M. Bergeret en fermant le livre. Voilà des paroles nou-
-
-. velles et qui rendent le son d'une grande âme! »
+sa santé ou sa vie au profit exclusif du patron, lequel ne peut compromettre que son capital. » » Et j'ai cité presque au hasard, ajouta M. Bergeret en fermant le livre. Voilà des paroles nouvelles et qui rendent le son d'une grande âme! »
 
 [p. 31] Il y a environ dix ans, peut-être plus, peut-être
 moins, je visitai une prison de femmes. C'était un
@@ -397,12 +391,12 @@ faisait pas d'illusions sur la moralité de ses trois
 cents pensionnaires, mais il n'estimait pas qu'elle
 fût bien au-dessous de la moralité de trois cents
 femmes prises au hasard dans une ville.
-— Il y a de tout ici comme ailleurs, semblait-il -
+— Il y a de tout ici comme ailleurs, semblait-il
 me dire de son regard doux et las.
-Quand nous traversämes la cour, une longue
+Quand nous traversâmes la cour, une longue
 file de détenues achevait la promenade silencieuse
-et regagnait les ateliers. Il avait beaucoup de
-vieilles, l'air brut et sournoïs. Mon ami le docteur
+et regagnait les ateliers. Il y avait beaucoup de
+vieilles, l'air brut et sournois. Mon ami le docteur
 
 [p. 32] Cabane, qui nous accompagnait, me fit remarquer que presque toutes ces femmes avaient des tares
 caractéristiques, que le strabisme était fréquent
@@ -419,8 +413,8 @@ toujours très différents des innocents.
 Il nous mena dans les ateliers. Nous vîmes les
 boulangères, les blanchisseuses, les lingères à
 l'ouvrage. Le travail et la propreté mettaient
-presque un peu de joie. Le directeur traitait toutes
-ces femmes avec bonté. Les plus stupides etles plus
+là presque un peu de joie. Le directeur traitait toutes
+ces femmes avec bonté. Les plus stupides et les plus
 méchantes ne lui faisaient pas perdre sa patience
 ni sa bienveillance. Il estimait qu'on doit passer
 bien des choses aux personnes avec lesquelles on
@@ -456,7 +450,7 @@ est suivie.
 Je lui demandai si ses supérieurs hiérarchiques
 approuvaient cette interprétation du règlement.
 
-me répondit que les inspecteurs lui faisaient
+II me répondit que les inspecteurs lui faisaient
 
 [p. 34] souvent des reproches; qu'alors il les conduisait
 jusqu'à la porte extérieure et leur disait: « Vous
@@ -495,11 +489,13 @@ Et nous passâmes.
 — Ce n'est pas pour un délit, c'est pour un
 crime.
 
+— Ah!
+
 — Infanticide.
 
 Au bout d'un long corridor, nous entrâmes dans
 une petite pièce assez gaie, toute garnie d'armoires,
-et dont les fenêtres, qui n'étaient pas grillées, donnaïent sur la campagne. Là, une jeune femme, fort
+et dont les fenêtres, qui n'étaient pas grillées, donnaient sur la campagne. Là, une jeune femme, fort
 jolie, écrivait devant un bureau. Debout près d'elle,
 une autre, très bien faite, cherchait une clef dans
 un trousseau pendu à sa ceinture. J'aurais cru volontiers que ce fussent les filles du directeur. IL
@@ -510,7 +506,7 @@ la maison?
 
 Je ne l'avais pas remarqué, sans doute parce qu'elles ne le portaient pas comme les autres.
 
-ï — Leurs robes sont mieux faites et leurs bonnets,
+— Leurs robes sont mieux faites et leurs bonnets,
 plus petits, laissent voir leurs cheveux.
 
 [p. 36] — C'est, me répondit le vieux directeur, qu'il est
@@ -534,7 +530,7 @@ capables de droiture, de courage et de générosité.
 Je n'en dirais pas autant de mes voleuses. Leurs,
 délits, qui restent médiocres et vulgaires, forment le tissu de leur existence. Elles sont incorrigibles.
 
-cette bassesse, qui leur fit commettre des actes
+Et cette bassesse, qui leur fit commettre des actes
 répréhensibles, se retrouve à tout instant dans leur
 conduite. La peine qui les atteint est relativement
 légère et, comme elles ont peu de sensibilité physique et morale, elles la supportent le plus souvent avec facilité. » Ce n'est pas à dire, ajouta-t-il vivement, que ces
@@ -543,7 +539,7 @@ méritent point qu'on s'intéresse à elles. Plus je vis,
 plus je m'aperçois qu'il n'y a pas de coupables et
 qu'il n'y a que des malheureux. »
 
-[p. 37] nous fit entrer dans son cabinet et donna à un
+[p. 37] Il nous fit entrer dans son cabinet et donna à un
 surveillant l'ordre de lui amener la détenue
 
 — Je vais, nous dit-il, vous donner un spectacle
@@ -552,7 +548,7 @@ et qui vous inspirera sans doute des réflexions
 neuves sur les délits et les peines. Ce que vous allez
 voir et entendre, je l'ai vu et entendu cent fois
 
-. dans ma vie.
+dans ma vie.
 
 Une détenue, accompagnée d'une surveillante,
 entra dans le cabinet. C'était une jeune paysanne
@@ -581,8 +577,7 @@ Elle sortit en pleurant.
 Je demandai ce qu'elle avait fait, celle-là.
 11 feuilleta un registre:
 — 503. Elle était servante chez des cultivateurs…
-Elle a volé un tablier à ses maîtres... Vol domesti-
-. que. Vous savez, la loi punit sévèrement le vol
+Elle a volé un tablier à ses maîtres... Vol domestique. Vous savez, la loi punit sévèrement le vol
 domestique.
 RUN an Lis es AN —
 
@@ -607,7 +602,7 @@ fleuries. Le vieux maître a su leur donner un air de
 
 Anatole France [p. 42] gravité, de calme et de douceur. Leurs chevaux sont doux et calmes comme eux. Pourtant ils n'ont, ces juges, ni le même caractère ni la même doctrine.
 
-Cela se voit tout de suite. L'un tient à la maïn un
+Cela se voit tout de suite. L'un tient à la main un
 papier et montre du doigt le texte. L'autre, la main
 gauche sur le pommeau de la selle, lève la droite.
 avec plus de bienveillance que d'autorité. Il semble
@@ -618,12 +613,12 @@ la lettre, le second à l'esprit. Appuyé à la barre qui
 les sépare du public, je les écoutai parler. Le premier juge dit
 — Je m'en tiens à ce qui est écrit. La première
 loi fut écrite sur la pierre, en signe qu'elle durerait
-autant quele monde.
+autant que le monde.
 
 L'autre juge répondit:
 — Toute loi écrite est déjà périmée. Car la main
 du scribe est lente et l'esprit des hommes est agile
-et leur destinée mouvante. É du
+et leur destinée mouvante.
 
 Et ces deux bons vieillards poursuivirent leur
 entretien
@@ -644,7 +639,7 @@ ne change pas.
 
 SECOND JUGE. — Elle est la volonté des hommes, qui change sans cesse.
 
-PREMIER sUGE. — Elle fut avant l'homme et lui
+Premier juge. — Elle fut avant l'homme et lui
 est supérieure.
 
 SECOND JUGE. — Elle est de l'homme, infirme
@@ -657,7 +652,7 @@ Abraham et semini ejus sæcula.
 
 SECOND JUGE. — Ce qui est écrit par les morts
 sera biffé par les vivants, sans quoi la volonté de
-. ceux qui ne seront plus s'imposerait à ceux qui sont
+ceux qui ne seront plus s'imposerait à ceux qui sont
 
 [p. 44] encore, et ce sont les morts qui seraient les vivants,
 et ce sont les vivants qui seraient les morts.
@@ -686,9 +681,9 @@ arbre, et que la même sève nourrit.
 [p. 45] SECOND JUGE. — Le vieil arbre des lois distille
 un suc amer. Sans cesse on y porte la cognée.
 
-si les lois sont justes, puisqu'elles le sont nécessairement. Il n'a qu'à les appliquer justement.
+Premier juge. — Le juge n'a pas à rechercher si les lois sont justes, puisqu'elles le sont nécessairement. Il n'a qu'à les appliquer justement.
 
-loi que nous appliquons est juste ou injuste, parce
+Second juge. — Nous avons à rechercher si la loi que nous appliquons est juste ou injuste, parce
 que, si nous l'avons reconnue injuste, il nous est
 possible d'apporter quelque tempérament dans
 l'application que nous sommes obligés d'en faire.
@@ -705,32 +700,30 @@ non pas des législateurs et des philosophes.
 
 SECOND JUGE. — Nous sommes des hommes.
 
-PREMIER JIUGE. — Un homme ne saurait juger
-les hommes. Un juge, en siégeant, quitte son humanité. Il se divinise, et il ne sent plus ni joie ni à douleur.
+Premier juge. — Un homme ne saurait juger
+les hommes. Un juge, en siégeant, quitte son humanité. Il se divinise, et il ne sent plus ni joie ni douleur.
 
 [p. 46] SECOND JUGE. — La justice qui n'est pas rendue avec sympathie est la plus cruelle des injustices.
 
 PREMIER JUGE. — La justice est parfaite quand
 elle est littérale.
-SECOND JUGE. — Quand elle n'est pas spiri- à
-tuelle, la justice est absurde.
+SECOND JUGE. — Quand elle n'est pas spirituelle, la justice est absurde.
 
 PREMIER JUGE. — Le principe des lois est divin
-et les conséquences qui en découlent, même les ‘ti
+et les conséquences qui en découlent, même les
 moindres, sont divines. Mais si la loi n'était pas
-toute de Dieu, si elle était toute de l'homme, il faudrait l'appliquer à la lettre. Car la lettre est fixe, À
+toute de Dieu, si elle était toute de l'homme, il faudrait l'appliquer à la lettre. Car la lettre est fixe,
 et l'esprit flotte.
 SECOND JUGE. — La loi est tout entière de
 l'homme et elle naquit imbécile et cruelle dans les
 faibles commencements de la raison humaine. Mais
-fût-elle d'essence divine, il en faudrait suivre l'es- À
-prit et non la lettre, parce que la lettre est morte et!
+fût-elle d'essence divine, il en faudrait suivre l'esprit et non la lettre, parce que la lettre est morte et!
 que l'esprit est vivant.
 Ayant ainsi parlé, les deux juges intègres
 mirent pied à terre et se rendirent avec leur escorte
 au Tribunal où ils étaient attendus pour rendre à
 chacun son dû. Leurs chevaux, attachés à un pieu,
-sous un grand orme, conversèrent ensemble. Le à
+sous un grand orme, conversèrent ensemble. Le
 cheval du premier juge parla d'abord.
 
 [p. 47] — Quand la terre, dit-il, sera aux chevaux (et
@@ -759,7 +752,7 @@ chevaux fussent chevalines, je veux dire favorables aux chevaux, et pour le bien
 Blanchet. —
 
 Je l'entends comme il faut. Je demande que
-4 les lois assurent à chacun sa part de picotin et sa
+les lois assurent à chacun sa part de picotin et sa
 
 [p. 48] place à l'écurie; et qu'il soit permis à chacun d'aimer à son gré, durant la saison. Car il y a temps
 pour tout. Je veux enfin que les lois chevalines
@@ -797,7 +790,7 @@ LA MORALE
 
 [p. 52] Ayant pénétré plusieurs pensées de mon chien (.
 
-Riquet, je les ai mises en langage humain. Ilya à intérêt à connaître les idées morales des chiens et
+Riquet, je les ai mises en langage humain. Il y a intérêt à connaître les idées morales des chiens et
 à les rapprocher de celles des hommes.
 
 [p. 53] Les hommes, les animaux, les pierres grandissent
@@ -805,7 +798,7 @@ en s'approchant et deviennent énormes quand ils
 sont sur moi. Moi non. Je demeure toujours aussi
 grand partout où je suis.
 
-Quand le maître me tend sous la table sa nourriture, qu'il va mettre dans sa bouche, c'est pour me
+II Quand le maître me tend sous la table sa nourriture, qu'il va mettre dans sa bouche, c'est pour me
 tenter et me punir si je succombe à la tentation.
 Car je ne puis croire qu'il se prive pour moi.
 
@@ -820,7 +813,7 @@ une dalle chaude. Cette dalle est divine.
 il sort aussi des sons qui forment des sens. Mais
 ces sens sont bien moins distincts que ceux que
 j'exprime par les sons de ma voix. Dans ma bouche
-tout a un sens. Dans celle du maître il y a beaucoup de vains bruits. Il est difficile et nécessaire de À
+tout a un sens. Dans celle du maître il y a beaucoup de vains bruits. Il est difficile et nécessaire de
 deviner la pensée du maître.
 
 Manger est bon. Avoir mangé est meilleur. Car
@@ -832,7 +825,7 @@ les animaux et les choses sont rangés, hostiles ou
 favorables, autour de moi.
 
 On voit dans le sommeil des hommes, des chiens,
-ï des maisons, des arbres, des formes aimables et des?
+des maisons, des arbres, des formes aimables et des?
 
 [p. 55] formes terribles. Et quand on s'éveille, ces formes
 ont disparu.
@@ -853,14 +846,14 @@ je t'adore. Terrible sois loué! Sois loué favorable!
 Je rampe à tes pieds; je te lèche les mains. Tues
 très grand et très beau quand tu dévores, devant la
 table dressée, des viandes abondantes. Tu es très
-grand et très beau quand d'un mince éclat de boiïs
+grand et très beau quand d'un mince éclat de bois
 faisant jaillir la flamme tu changes la nuit en jour.
 Garde-moi dans ta maison à l'exclusion de tout
 autre chien. Et toi Angélique la cuisinière, divinité
 
 [p. 56] très bonne et très grande, je te crains et je te vénère afin que tu me donnes beaucoup à manger.
 Un chien qui n'a pas de piété envers les hommes
-et qui méprise les fétiches assemblés dans la maison à
+et qui méprise les fétiches assemblés dans la maison
 du maître mène une vie errante et misérable.!
 
 Un jour, un broc percé, rempli d'eau, qui traversait le salon, mouilla le parquet ciré. Je pense que
@@ -900,7 +893,7 @@ een ERA AU Un Aire
 [p. 60] Enfin nos abonnés seront heureux d'avoir en ce format
 de volume le discours prononcé par M. Anatole France,
 membre de l'Académie française, Président de la Section du quartier de la Porte-Dauphine (seizième arrondissement), à l'assemblée générale extraordinaire, du
-Ligue française pour la défense
+20 avril 1902, de la Ligue française pour la défense
 des Droits de l'Homme et du Citoyen.
 Comme le porte le procès-verbal de la méme assemblée, le discours que l'on va relire a été affiché par les
 soins de la Ligue.
@@ -927,9 +920,9 @@ Sous leur première figure, il vous en souvient,
 citoyens, c'étaient des Hippogriffes et des
 Tarasques; c'étaient des géants, des ogres affamés
 
-Anatole France [p. 62] de chair humaïne. Ils ne parlaient que de « décerveler » les citoyens paisibles. Ils allaient par les
+Anatole France [p. 62] de chair humaine. Ils ne parlaient que de « décerveler » les citoyens paisibles. Ils allaient par les
 rues assommant les républicains, sous le regard
-amical et le sourire attendri de M. Méline. (Applaudissements) M. Méline souriait ayec une grâce
+amical et le sourire attendri de M. Méline. (Applaudissements) M. Méline souriait avec une grâce
 inimitable au nationalisme naissant. Il vous en
 souvient, citoyens? Et, sous ce fécond sourire, le
 nationalisme grandit, haussa sa tête empanachée
@@ -938,9 +931,9 @@ dans la vieille ville de Douai. Les badauds, les
 marmitons, les petits garçons des jésuites lui
 faisaient cortège en poussant des cris aigus. (Vifs
 
-Aux obsèques du président Faure, ce fut un beau
+applaudissements) Aux obsèques du président Faure, ce fut un beau
 vacarme. Un cheval se mit de la bande, un cheval
-militaire. (Rires) Il y paraît-il, des chevaux
+militaire. (Rires) Il y a, paraît-il, des chevaux
 nationalistes. En ces jours étranges, le nationalisme, plein de jeunesse, soulevait des troubles,
 causait des bagarres, organisait des émeutes,
 méditait des révolutions. Il s'apprétait à tuer la
@@ -964,7 +957,7 @@ de décerveler les citoyens. On ne leur voit plus
 de matraques. Ils respectent les institutions parlementaires, ils respectent le Sénat, ils respectent
 les chapeaux. (Rires) Lisez leurs affiches. Vous
 serez bien surpris: il n'y est question ni de guerres,
-ne parle là-dedans que de liberté, de tolérance,
+ni de massacres, ni de décervellement aucun. On ne parle là-dedans que de liberté, de tolérance,
 d'économies et de réduction du service militaire.
 On se contente de souhaiter un changement de
 ministère. Et ce n'est pas là, sans doute, une profonde pensée. (Rires et applaudissements) On ne
@@ -973,7 +966,7 @@ la République, on y dit même qu'on la réformera.
 Du plébiscite, pas de nouvelles. Bien mieux! Tous
 les nationalistes sont devenus républicains. Il en
 est de radicaux pour les électeurs radicaux, de
-socialistes pour les électeurs socialistes, de libertaires pour les électeurs libertaires. (Applaudissements répétés) En cherchant bien, on découvrirait des candidats qui se disent impérialisies
+socialistes pour les électeurs socialistes, de libertaires pour les électeurs libertaires. (Applaudissements répétés) En cherchant bien, on découvrirait des candidats qui se disent impérialistes
 nationalistes républicains et des candidats qui se
 
 [p. 64] disent monarchistes nationalistes républicains.
@@ -985,10 +978,10 @@ leurs mines hypocrites, on est tenté de leur dire
 comme Sganarelle à son maître: (Messieurs, je
 vous aimais mieux comme vous, étiez ayant. »
 (Rires et applaudissements) Et de fait, ils étaient
-moins déplaisants quand ïils brandissaient leur
+moins déplaisants quand ils brandissaient leur
 vieille rapière rouillée, qu'ils ne sont aujourd'hui
 en soufflant dans la flûte de Guillot. (Rires et applaudissements prolongés) Mais qu'ils se montrent rodomonts ou papelards, qu'ils crient: « Vive le roi! »
-ou « Vive la République! ce sont les mêmes gens
+ou « Vive la République! », ce sont les mêmes gens
 et leur cœur n'est pas changé. (Applaudissements)
 
 Citoyens, c'est la procession de la Ligue qui
@@ -1014,7 +1007,7 @@ répétés)
 Ils sont les candidats des moines de toute robe,
 noirs, blancs,
 etraisins secs. Leur liberté a un nom. C'est la
-liberté Falloux. Ils sontles candidats de ces moines
+liberté Falloux. Ils sont les candidats de ces moines
 qui ont dévoré l'Italie, dévoré l'Espagne, et que la
 République française, plus longanime que la vieille
 Monarchie, laissait pulluler sur elle. Ils sont les
@@ -1025,25 +1018,25 @@ Assomptionnistes, de ces frocards féroces des
 Croix qu'on vit, il y a trois ans, allumer la guerre
 civile dans la nation qui les avait accueillis.
 
-Ils sont les candidats des moines qui, pour payer
+(Applaudissements) Ils sont les candidats des moines qui, pour payer
 
 [p. 66] les frais des pieuses candidatures, mendient à leur
 manière antique, amplement, universellement,
-catholiquement. Ils sont les candidats de la Pairie
+catholiquement. Ils sont les candidats de la Patrie
 Romaine. (Applaudissements répétés et rires) Ils
 sont les candidats de ce cléricalisme violent et
 sournois qui, lorsqu'il s'est emparé d'un peuple,
 le gouverne dans l'esprit du passé avec tous les
 instruments du passé, toutes les forces de
-: réaction, forces de violence, forces de mensonge,
+réaction, forces de violence, forces de mensonge,
 forces d'ignorance et d'abêtissement.
 Citoyens, prenons garde! Quand le cléricalisme a
 mis la main sur un peuple, il le tient ferme. Voyez
 la Belgique. Il l'a surprise un jour; il l'a gardée
 vingt ans. Et qui sait, hélas! ce qu'il faudra de sanglants efforts pour lui faire lâcher prise. (Vifs
-Citoyens, vous voterez, contre les nationalistes,
+applaudissements) Citoyens, vous voterez, contre les nationalistes,
 pour les candidats vraiment et intérieurement républicains; non pour ces tristes et pâles candidats,
-qui floitent mollement entre le nationalisme et la
+qui flottent mollement entre le nationalisme et la
 République. Vous n'irez pas noyer vos suffrages
 dans les nimbes d'un libéralisme qui respecte toutes
 les oppressions et toutes les iniquités. Vous les
@@ -1055,7 +1048,7 @@ vous dira que ceux-là sont des utopistes. Mais les économistes dont ils s'auto
 mieux corrigé leurs erreurs. Et s'ils étaient des utopistes, en vaudraient-ils moins? Sans les utopistes
 d'autrefois, les hommes vivraient encore misérables
 et nus dans les cavernes. (Applaudissements)
-sont des utopistes qui ont tracé les lignes de la
+Ce sont des utopistes qui ont tracé les lignes de la
 première cité. Il faut plaindre le parti politique
 qui n'a pas ses utopistes. Des rêves généreux.
 sortent les réalités bienfaisantes. L'utopie est le
@@ -1083,7 +1076,7 @@ et Jean Lépine, secrétaire adjoint de la section de
 
 « Acclame les principes de justice et de droit
 proclamés par la Révolution
-« Réprouve les entreprises contre-révolutionnaires des partis coalisés sous l'inspirationet®
+« Réprouve les entreprises contre-révolutionnaires des partis coalisés sous l'inspiration et
 la direction de l'esprit jésuitique
 « Proteste contre le danger que feraient courir
 à la République des projets de concentration

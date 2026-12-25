@@ -19,7 +19,7 @@ toujours pleins et que je serais toujours dispensé de
 présenter une apologie. Mais un ami me communique
 ce morceau de journal: — cri de Paris — numéro
 
-On s'est demandé de qui étaient les beaux articles de La
+198 — dimanche Il novembre. INDISCRÉTION On s'est demandé de qui étaient les beaux articles de La
 Petite République, signés « Un Universitaire ». On les a
 légèrement attribués — Le Temps lui-même — à un M. H.….
 qui soutenait dernièrement, en Sorbonne, une thèse sur
@@ -32,14 +32,14 @@ moment une admirable école de philosophes socialistes,
 qui, abandonnant les abstractions et les disputes vaines,
 apportent au peuple leur intelligence et leur volonté
 
-Le nom du jeune philosophe commence par un et finit
+Le nom du jeune philosophe commence par un il/ et finit
 par une. Cherchez...
 
 Je ne puis savoir et je n'ai pas demandé si cette note
 a été fabriquée par un ami maladroit de M. Herr ou par
 premier cahier de la deuxième série
-un trop adroit ennemi. Les mœurs de la presse contemFat poraine sont si bizarres que je n'y entends rien.
-. J'ai travaillé longtemps avec M. Lucien Herr et j'aimerai toujours la mémoire que j'ai de l'action que nous
+un trop adroit ennemi. Les mœurs de la presse contemporaine sont si bizarres que je n'y entends rien.
+J'ai travaillé longtemps avec M. Lucien Herr et j'aimerai toujours la mémoire que j'ai de l'action que nous
 avons faite ensemble. Une simple compagnie de simples
 citoyens, d'honnêtes gens, s'était librement formée, non
 pas autour de M. Lucien Herr, mais sans aucun chef.
@@ -58,7 +58,7 @@ libres de leur œuvre d'art, étant donné que par définition la philosophie es
 socialisme est au contraire ce qui veut donner au peuple
 un libre accès à la philosophie, à la science et à l'art.
 
-est vrai que déjà nous avions abandonné (les
+Il est vrai que déjà nous avions abandonné (les
 abstractions vaines et les disputes vaines. Jamais nous
 n'avons entendu abandonner par là rien de ce qui fut la
 passion ou le travail de l'ancienne humanité. Personnellement je déplore que plusieurs de nos anciens camarades n'aient fait que substituer des vanités nouvelles
@@ -85,18 +85,17 @@ il s'agit, puisque nos apprentissages, nos origines et
 nos commencements sont indirectement livrés, dénaturés, aux bavardages des journalistes, — et quels
 
 journalistes! (1) — il redevient inévitable qu'aussitôt
-(1) Encore plus mal renseignés qu'ils ne sont indiserets. Les
+(1) Encore plus mal renseignés qu'ils ne sont indiscrets. Les
 articles signés dans la Petite République un Universitaire ne sont
 nullement en effet d'un M. H... qui aurait dernièrement soutenu, en
 Sorbonne, une thèse sur la philosophie allemande. Mais ils ne sont
 pas non plus d'un jeune professeur de philosophie du Midi, dont le
-nom commencerait par un Met finirait par une. Ils sont dunde.
+nom commencerait par un Met finirait par une. Ils sont d'un de
 mes anciens camarades, ancien élève de l'École Normale, agrégé de
-à philosophie, dont je ne donnerai pas les initiales, en congé à Paris,
+philosophie, dont je ne donnerai pas les initiales, en congé à Paris,
 Bien qu'il ait deux promotions de plus que moi et qu'il soit monté
 d'un degré plus haut en grade, il ne m'a jamais méprisé, il ne me
 
-premier cahier de la deuxtème série
 que je le pourrai je donne en bref l'histoire de ma
 maison.
 
@@ -108,7 +107,7 @@ cent vingt pages.
 
 Nous supprimons pour la deuxième série les nombreux
 services de presse que nous avions consentis. Nous ne
-Jerons plus que quelques services d'échange. Autant
+ferons plus que quelques services d'échange. Autant
 nous sommes décidés à épuiser nos finances pour que
 nos cahiers parviennent gratuitement à nos amis les
 instituteurs et les militants obscurs, autant il serait vain
@@ -130,4 +129,4 @@ griser quand nous polémiquons avec le Temps, qui est un grand
 journal bourgeois. Ces polémiques deviennent aussi facilement de
 résonance fausse que la plupart des soutenances de thèse. Evite
 aussi de t'habituer au journalisme. — Je lui parlerais ainsi parce
-que je le connais et que je sais qu'il est un bon citoyen, non auloritaire, sincère, entendant la critique.
+que je le connais et que je sais qu'il est un bon citoyen, non autoritaire, sincère, entendant la critique.

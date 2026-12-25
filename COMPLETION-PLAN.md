@@ -75,7 +75,10 @@ No translation has run since v2. `translate-batch.ts` is not built.
    - The ~$95 estimate for the full run predates these words: re-run `plan` before asking.
    - **Do NOT swap in archive.org's text wholesale** (proposed, then disproved the same day): its letters are worse than ours (un/im, ll/U, C/G); it
      only has fewer stray marks. Instead `scripts/collate.py` corrects ours where the other reading and a word list agree, and flags the rest.
-     Samples: `scripts/collate_review.py` -> `raw/review/french-samples.html`. Dry count for the site: ~86k changes, ~65k spots left flagged. Not applied; awaiting Wilson.
+     Samples: `scripts/collate_review.py` -> `raw/review/french-samples.html`. **Applied 2026-12-25** (`scripts/apply_collation.py --apply`):
+     161 pieces, 40,757 stray marks/running heads out, 24,984 mends, 8,486 restorations; 110 pieces left alone (Wikisource, already clean, or archive.org text).
+     Known error rate ~1% of mends (300 read; examples dites>dîtes). Still unsettled there: 41,137 spots, 17,812 where our own word looks wrong.
+     One-off: do NOT re-run on corrected text (it overwrites raw/ia/collation-log.json, the undo log). Next: page_map, page_marks after any French edit.
      It cannot help text restored from archive.org (one reading only).
 
 **Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →

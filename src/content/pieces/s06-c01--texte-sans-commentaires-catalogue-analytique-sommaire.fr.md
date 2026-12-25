@@ -10,13 +10,15 @@ wordCount: 124391
 ; ne de paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée …
 
+QUELQUES MOTS
+
 Nous envoyons ce catalogue analytique sommaire à
 nos abonnés, nous le présentons au public en toute
 confiance, en toute simplicité.
 
-Parcourant cet énorme catalogue analytique sommaire, nos anciens abonnés reconnaîtront je ne dispas
+Parcourant cet énorme catalogue analytique sommaire, nos anciens abonnés reconnaîtront je ne dis pas
 le plan de nos cinq premières séries, mais, ce qui vaut
-mieux qu'un plan, arrêté, ce quiest d'un autre ordre, ils
+mieux qu'un plan, arrêté, ce qui est d'un autre ordre, ils
 ressaisiront d'un bref regard le mouvement de nos
 cahiers, ils en ressaisiront le rythme même, le mouvement intérieur, libre, spontané, plein; ils en ressaisiront
 l'harmonie du dedans et vraiment la vie intérieure.
@@ -29,11 +31,11 @@ remonter tous les courants de toutes les démagogies.
 Par les soins de nos amis, par les soins de nos
 abonnés, par nos soins, ce catalogue analytique sommaire viendra aux mains de personnes qui ne connaissent pas nos cahiers, et de personnes qui les connais-
 
-- Aux personnes quinous connaissent malnous demandons instamment de se mettre dans la situation des
+- Aux personnes qui nous connaissent mal nous demandons instamment de se mettre dans la situation des
 personnes qui ne nous connaissent pas; nous leur
 demandons en particulier, au moment où elles ouvrent
 
-; ce catalogue, d'oublier pour un temps le bien que l'on a
+ce catalogue, d'oublier pour un temps le bien que l'on a
 pu leur dire de nous; rien n'est souvent aussi dangereux
 pour les intéressés, dans l'esprit des tierces personnes,
 que les trop pressantes recommandations d'amis communs.
@@ -55,7 +57,7 @@ rien ne remplacera une honnête et simple lecture d'un
 
 texte honnête et simple; nul commentaire, nulle explication, disons le mot, nul boniment ne vaut près d'un
 
-Non pas que ce catalogue analytique sommaire suflise
+texte. Non pas que ce catalogue analytique sommaire suflise
 à donner de nos cinq premières séries une idée totale;
 : il en est une image, en raccourci, et il n'en est évidemment pas la reproduction; nos cinq premières séries
 peuvent seules donner une idée totale de nos cinq premières séries; j'ai moi-même établi de tous textes ce
@@ -87,36 +89,31 @@ plusieurs courriers, nous avons donné autant de commencements.
 
 J'ai fait de mon mieux; on me pardonnera les inévitables imperfections.
 
-VII
-
-les Que tout honnête homme aux mains de qui viendra
+Que tout honnête homme aux mains de qui viendra
 ce catalogue le lise donc, sans arrière-pensée, sans
-5 pensée antérieure, comme entrée en connaissance.
+pensée antérieure, comme entrée en connaissance.
 Qu'ensuite on s'abonne aux cahiers pour deux ans; il
-ù ne faut pas moins pour savoir ce qu'ils sont; après ces
-4 deux ans on pourra les aimer ou ne les aimer pas; on
-1 les estimera toujours.
-, On saura ce qu'ils sont; il faut les avoir bonnement
-À reçus pendant deux ans pour savoir ce qu'ils sont; nos
-à cahiers sont si nouveaux, de toute manière, que l'on es-
-à saierait vainement de s'en faire une idée en les compa-
-À il rant, en cherchant des rapprochements, des éléments
-à de connaissance et de comparaison dans les publications antérieures; on n'arriverait jamais ainsi, par une
+ne faut pas moins pour savoir ce qu'ils sont; après ces
+deux ans on pourra les aimer ou ne les aimer pas; on
+les estimera toujours.
+On saura ce qu'ils sont; il faut les avoir bonnement
+reçus pendant deux ans pour savoir ce qu'ils sont; nos
+cahiers sont si nouveaux, de toute manière, que l'on essaierait vainement de s'en faire une idée en les comparant, en cherchant des rapprochements, des éléments
+de connaissance et de comparaison dans les publications antérieures; on n'arriverait jamais ainsi, par une
 synthèse artificielle et factice, qu'à se représenter du
-à nouveau vieux, et faux; nos cahiers sont du nouveau
-ni, neuf, et vrai; ils ont cette singulière nouveauté, qu'ils
+nouveau vieux, et faux; nos cahiers sont du nouveau
+neuf, et vrai; ils ont cette singulière nouveauté, qu'ils
 sont vrais; il ne faut pas dire: ils sont comme ceci et
-4 comme cela; ils sont mieux que Paul et plus mal que
+comme cela; ils sont mieux que Paul et plus mal que
 Pierre, ils ressemblent à Jacques; non, ils sont comme
 ils sont; il faut se faire, pour les lire, ou se refaire une
 âme simple et neuve; il faut les lire eux-mêmes, pour
-à 4 eux-mêmes, comme des textes, qu'ils sont, sans penser
-4 à mal; pour lire les cahiers, il faut avoir su oublier
-beaucoup; il faut avoir oublié beaucoup de l'école, ap-
-pris un peu de la vie.
-à Deux années sont nécessaires pour que l'on ait une
-5 idée de nos cahiers, une idée juste; nous travaillons à
-10 longue échéance;, il n'y a de travail sérieux, et qui
+eux-mêmes, comme des textes, qu'ils sont, sans penser
+à mal; pour lire les cahiers, il faut avoir su oublier
+beaucoup; il faut avoir oublié beaucoup de l'école, appris un peu de la vie.
+Deux années sont nécessaires pour que l'on ait une
+idée de nos cahiers, une idée juste; nous travaillons à
+longue échéance;, il n'y a de travail sérieux, et qui
 rende, que le travail qui se fait à longue échéance; il
 
 est plus que jamais vrai que le temps ne respecte rien
@@ -124,7 +121,7 @@ est plus que jamais vrai que le temps ne respecte rien
 de ce que l'on fait sans lui; qu'on lise donc nos cahiers
 
 sans inquiétude et sans étonnement; la contexture n'apparaît, le rythme ne se dessine qu'après un assez long
-temps; les agités, les aflolés donc, les quotidiens, les "10
+temps; les agités, les aflolés donc, les quotidiens, les
 éphémères, les gens qui veulent recevoir des opinions
 toutes faites, pour n'avoir pas à travailler, les malins
 et les avantageux, les gens qui veulent parler de tout
@@ -149,7 +146,7 @@ antérieures à la fondation des cahiers
 
 MARCEL ET PIERRE BAUDOUIN. — Jeanne d'Arc,
 
-drame en trois pièces; Domrems; les batailles; Tiouen;
+drame en trois pièces; Domremy; les batailles; Rouen;
 — fini d'écrire à Paris en juin 1897, fini d'imprimer en
 décembre 1897, un volume grand octavo de 752 pages;
 
@@ -160,18 +157,19 @@ PIERRE BAuDouIN.—Marcel,premier dialogue de la cité
 harmonieuse, — un volume grand octavo, 228 pages,
 fini d'écrire à Paris en avril 1898, fini d'imprimer en
 juin 1898, éditions de Georges Bellais; deux francs
+Jérôme et Jean Tharaud. — Le Goltineur débile,
 — un beau volume in-12, carré, de 116 pages, avec une
 lithographie de HENRY DE Groux, dédié à Lucile de
 Châteaubriand qui mourut d'avoir aimé son frère, épi-
 
 cahiers antérieurs
 
-4 sodes l'Échafaudage, la Merveille, sur les routes, la lu
+4 sodes l'Échafaudage, la Merveille, sur les routes, la
 Détresse; éditions de Georges Bellais, Paris, hiver 1898,
 
 4 cahier de 96 pages; épigraphe: Qui perd les yeux perd
 
-4 la beauté de l'Univers et reste semblable à un homme qui
+la beauté de l'Univers et reste semblable à un homme qui
 ‘fi serait enfermé vivant dans un sépulcre où il y aurait
 mouvement et vie, Léonard de Vinci; dédié à notre
 Maître Villiers de l'Isle-Adam; le navire, le magicien,
@@ -193,7 +191,7 @@ marqué trois francs, ce volume est en voie d'épuisement; chacun des derniers e
 
 MEL drame en trois actes, — représenté pour la première fois
 à Paris, sur le théâtre de l'Œuvre, le 21 juin 1899; épits graphe: Instituons une fête plus touchante, la fête du
-Fee malheur. Les esclaves adorent la fortune et le pouvoir.
+malheur. Les esclaves adorent la fortune et le pouvoir.
 Nous, honorons le malheur. Robespierre, 7 mai 1994:
 
 la scène à Paris et en province, en juillet-août 1593;
@@ -222,37 +220,37 @@ jeunes gens m'ont dit que publier un volume de propaande, comme on publierait un
 
 c'était encore agir, et je me suis rendu de bon cœur à leur
 Ce sont eux qui ont fait tout le travail, le choix et le
-À classement. Je ne sais même pas, en écrivant cet avanta propos, quels sont les morceaux contenus dans ce volume.
+classement. Je ne sais même pas, en écrivant cet avanta propos, quels sont les morceaux contenus dans ce volume.
 Mais ce que je sais bien, c'est que, quelle qu'en soit la date,
-de on y retrouvera la même inspiration socialiste. Dès que
-! j'ai cofnmencé à éerire dans les journaux et à parler à la
+on y retrouvera la même inspiration socialiste. Dès que
+j'ai commencé à écrire dans les journaux et à parler à la
 Chambre, dès 1886, le socialisme me possédait tout entier,
-et j'en faisais profession. Je ne dis point cela pour com-
-; - battre la légende qui fait de moi un centre-gauche converti,
+et j'en faisais profession. Je ne dis point cela pour combattre la légende qui fait de moi un centre-gauche converti,
 mais simplement parce que c'est la vérité.
 
-à Mais il est vrai aussi que j'ai adhéré à l'idée socialiste et
-4 collectiviste avant d'adhérer au parti socialiste. Je m'imaL ginais que tous les républicains, en poussant à bout l'idée
+Mais il est vrai aussi que j'ai adhéré à l'idée socialiste et
+collectiviste avant d'adhérer au parti socialiste. Je m'imaginais que tous les républicains, en poussant à bout l'idée
 de République, devaient venir au socialisme. Et il me
-0 paraissait plus sage de ne pas créer un groupement sociaLEE liste distinct. C'était une illusion enfantine, et, ce que la
-1 vie m'a révélé, ce n'est point l'idée socialiste, c'est la néces-
-À sité du combat. Si les pages qui suivent pouvaient aider
+paraissait plus sage de ne pas créer un groupement socialiste distinct. C'était une illusion enfantine, et, ce que la
+vie m'a révélé, ce n'est point l'idée socialiste, c'est la nécessité du combat. Si les pages qui suivent pouvaient aider
 les hommes de pensée à devenir des hommes de combat,
-“3 et à comprendre que la vérité, pour être toute la vérité,
-y doit s'armer en bataille, les jeunes gens désintéressés et
-14 dévoués qui ont pris l'initiative de cette publication
+et à comprendre que la vérité, pour être toute la vérité,
+doit s'armer en bataille, les jeunes gens désintéressés et
+dévoués qui ont pris l'initiative de cette publication
 seraient bien payés de leur peine.
+
+Jean JAURÈS
 
 Le Socialisme et l'Enseignement
 
-Mr : Écoles municipales populaires ;
+Écoles municipales populaires ;
 
 Aux instituteurs et institutrices;
 
-à L'Organisation de l'Enseignement primaire;
+L'Organisation de l'Enseignement primaire;
 
-o à Le Capitalisme, la Classe moyenne et l'Enseignement;
-ee.: Dans l'Ouest;
+Le Capitalisme, la Classe moyenne et l'Enseignement;
+Dans l'Ouest;
 
 La Jeunesse pensante et le Peuple;
 
@@ -261,6 +259,8 @@ L'Idéal de Justice;
 L'esprit des paysans;
 
 La réforme du baccalauréat;
+
+Jaurès action socialiste
 
 L'action cléricale et l'Enseignement;
 Au clair de lune;
@@ -278,7 +278,7 @@ La crise de l'Université;
 
 Le Socialisme et les Peuples
 La
-Les Alliances européennes;
+Paix; Les Alliances européennes;
 Les Écoles militaires ;
 Loi militaire égale pour tous;
 En revenant du régiment;
@@ -303,29 +303,27 @@ L'action internationale.
 
 [p. 6] Premier cahier, du 5 janvier 1900, un cahier jaune
 
-Lettre du Provincial; de la Province, jeudi 21 dé-
-A. cembre 1899 :
+Lettre du Provincial; de la Province, jeudi 21 décembre 1899 ; Le « Triomphe de la République »; L'affaire Liebknecht :
 
 AU L'affaire Liebknecht: un incident au premier congrès
-TE Liebknecht; compte rendu ofliciel de cet incident; docu-
-158 ments: une lettre adressée par Liebknecht au directeur de
+TE Liebknecht; compte rendu officiel de cet incident; documents: une lettre adressée par Liebknecht au directeur de
 « 5 la revue die Fackel, supplément à « Affaire » datée de
 Ex. 1899, 26 octobre 1899; traduction de ces trois articles; la
-À #4 traduction de ces articles dans l'Action française, numéro
+traduction de ces articles dans l'Action française, numéro
 du premier décembre 1899: W. Liebknecht et l'affaire
-À Dreyfus; un article de la Libre Parole, mardi 5 décembre
+Dreyfus; un article de la Libre Parole, mardi 5 décembre
 À 2 ‘na Petite République, lundi 11 décembre, l'article de Liebknecht;
 
 [p. 7] un incident au punch de Saint-Mandé, d'après la Petite:
-République du mardi 12 décembre; explications, deux lettres “4
+République du mardi 12 décembre; explications, deux lettres
 de Liebknecht, présentées par Gérault-Richard dans la
-Petite République du mercredi 20 décembre; chez Liebknecht, Ne
+Petite République du mercredi 20 décembre; chez Liebknecht,
 interview de Liebknecht par M. Marcel Hutin, publiée dans
 l'Écho de Paris du vendredi 22 décembre, l'affaire Dreyfus
 et l'opinion allemande, — si Liebknecht avait été à la place
-de M. Méline, — l'A ffaire est terminée, — seul contre tous; — « chez Liebknecht, deuxième interview du même au même,
-publiée dans l'Écho de Paris du samedi 23 décembre, le Es
-parti socialiste français et l'Affaire, le cas de M. Millerand, À
+de M. Méline, — l'Affaire est terminée, — seul contre tous; — « chez Liebknecht, deuxième interview du même au même,
+publiée dans l'Écho de Paris du samedi 23 décembre, le
+parti socialiste français et l'Affaire, le cas de M. Millerand,
 — Liebknecht et Jules Guesde; — une lettre de M. Henri
 Vaugeois, directeur de l'Action française, à l'Echo de Paris;
 une réponse de Gérault-Richard à M. Henri Vaugeois, dans
@@ -345,55 +343,53 @@ de Philippe, duc d'Orléans, au duc de Luynes, Dampierre,
 de Kis-Jenoë, 6 décembre, 9 heures matin; contre les barbares, union populaire contre les courses de taureaux;
 marqué un franc cinquante, ce cahier est en voie;
 d'épuisement; chacun des derniers exemplaires
+dix francs
 Deuxième cahier, du 20 janvier 1900, un cahier
 jaune de 144 pages:
 Du second Provincial; Nyons, 13 janvier 1900:
 
-[p. 8] À Réponse provisoire ; -
+[p. 8] Réponse provisoire ;
 
-La préparation du congrès socialiste national: un artielg
+La préparation du congrès socialiste national: un article
 de Jaurès dans La Petite République du samedi premier
 juillet 1899, Action complète, la conclusion; les Fédérations
 socialistes du Doubs, du Haut-Rhin, du Jura, de l'Ain et de
-la Côte-d'Or établissent des propositions; texte de ces pro-
-(4 positions, reproduites et commentées par Jaurès, dans La
+la Côte-d'Or établissent des propositions; texte de ces propositions, reproduites et commentées par Jaurès, dans La
 Petite République du mercredi juillet; une déclaration de
 Jaurès dans la Petite République du lendemain jeudi
 la vraie question; le manifeste à la France ouvrière et
 socialiste communiqué à la presse le même jeudi par le
-ne Parti Ouvrier Français, le Parti Socialiste Révolutionnaire
+Parti Ouvrier Français, le Parti Socialiste Révolutionnaire
 et l'Alliance Communiste Révolutionnaire texte emprunté
-à la Petite République du samedi 15; un article de Jaurès à
-; en réponse, la lutte de classe, dans la même Petite RépuKe À blique; une lettre du citoyen Carnaud, député, datée de
-Paris le 14 juillet 1899, adressée mon cher Jaurès, reproLe: duite dans la Petite République du dimanche 16; à la suite
-si une lettre du même à Guesde, même date, au citoyen secrétaire, pour l'intérieur, du Parti ouvrier français, mon cher
+à la Petite République du samedi 15; un article de Jaurès
+en réponse, la lutte de classe, dans la même Petite République; une lettre du citoyen Carnaud, député, datée de
+Paris le 14 juillet 1899, adressée mon cher Jaurès, reproduite dans la Petite République du dimanche 16; à la suite
+une lettre du même à Guesde, même date, au citoyen secrétaire, pour l'intérieur, du Parti ouvrier français, mon cher
 Guesde, reproduite à la suite dans la même Petite République; le même jour Jaurès continue sa réponse: Qui
 trompe-t-on? dans la même Petite République; un article
 de Fournière, premières impressions, dans la Petite République du lundi 17; le même jour Jaurès continue sa réponse:
-Organisons-nous dans la même Petite République; le lende-
-! main Jaurès continue sa réponse: Oui, expliquons-nous,
+Organisons-nous dans la même Petite République; le lendemain Jaurès continue sa réponse: Oui, expliquons-nous,
 dans la Petite République du mardi 18; cet article contient
 une lettre du citoyen Paul Lafargue, datée de Draveil
 juillet 1899, adressée au cher citoyen Jaurès ; en note
 une rectification de M. Gabriel Bertrand; et une rectification de M. Gabriel Monod dans La Petite République du
-;. Travail des enfants, discussion à la Chambre de la pro-
-; position de loi, adoptée par le Sénat, portant modification
+;. Travail des enfants, discussion à la Chambre de la proposition de loi, adoptée par le Sénat, portant modification
 de la loi du 2 novembre 1892 sur le travail des enfants, des
 filles mineures et des femmes dans les établissements
-. industriels; séances du mercredi 20 et du jeudi 21 décembre
+industriels; séances du mercredi 20 et du jeudi 21 décembre
 
-1899; [p. 9] compte rendu emprunté au Journal ofjiciel; plu- de
-sieurs discours de M. Vaillant et de M. Millerand, détail à
+1899; [p. 9] compte rendu emprunté au Journal officiel; plusieurs discours de M. Vaillant et de M. Millerand, détail
 des scrutins pour les députés socialistes;
 Quinzaine, pour mémoire, un discours de M. Léon Bourgeois, prononcé au Comité d'action pour les réformes républicaines, le mercredi 10 janvier 1900, sous la présidence de
 M. Mesureur, texte emprunté au Temps du lendemain: le
-Péril, — la défense de la République, — les élections sénatoriales, — le « Parti sans nom — l'Armée et la République, — l'élection de Tournon, — le cléricalisme, — contre
+Péril, — la défense de la République, — les élections sénatoriales, — le « Parti sans nom », — l'Armée et la République, — l'élection de Tournon, — le cléricalisme, — contre
 les congrégations, — la loi sur les Associations, — impôt
 progressif, retraites ouvrières, revision constitutionnelle,
 fidèles à notre drapeau; — un article de Jaurès dans la Petite
 République du samedi 13, le discours de M. Bourgeois;
 marqué un franc cinquante, ce cahier est en voie
 d'épuisement; chacun des derniers exemplaires
+douze francs
 Troisième cahier, du 5 février 1900, un cahier jaune
 Pour et contre le socialisme: la liberté par l'étude,
 discours prononcé par Anatole France à l'inauguration
@@ -403,39 +399,39 @@ arrondissement, texte emprunté aux journaux du jeudi
 1900; du même, histoire contemporaine, après Clopinel,
 texte emprunté au Figaro du mercredi 10 janvier 1900;
 en réponse, de M. Jules Roche, contre le Socialisme.
-I. — Le danger, commencement de l'article, texte emprunté au Figaro du vendredi 12 janvier 1900; d'Anatole France, histoire contemporaine, spectacle conso-
+I. — Le danger, commencement de l'article, texte emprunté au Figaro du vendredi 12 janvier 1900; d'Anatole France, histoire contemporaine, spectacle [p. 10] conso-
 
-ù [p. 10] lant, conclusion de l'article, texte emprunté au Figaro
-ne. du mercredi 17 janvier 1900;
+tant, conclusion de l'article, texte emprunté au Figaro
+du mercredi 17 janvier 1900;
 1164 La préparation du congrès socialiste national, suite: une
 (4: étude sur Jaurès; documents et renseignements: une lettre
-1 du citoyen Calixte Camelle, datée mairie de Bordeaux,
+du citoyen Calixte Camelle, datée mairie de Bordeaux,
 cabinet de l'adjoint, adressée mon cher citoyen Jaurès,
 108 dans la Petite République du mardi 18 juillet 1899; une
-19 lettre du citoyen Delesalle, adjoint au maire de Lille,
+lettre du citoyen Delesalle, adjoint au maire de Lille,
 datée de Lille, le 15 juillet 1899, hôtel de ville, cabinet
-14 des adjoints, adressée mon cher Jaurès, dans la même
+des adjoints, adressée mon cher Jaurès, dans la même
 75884 Petite République; démission de Henri Turot de membre
 du Parti Socialiste Révolutionnaire, par dépêche datée
-EUR de Saint-Briac, 16 juillet, 2 heures 10 du soir, dans
+de Saint-Briac, 16 juillet, 2 heures 10 du soir, dans
 la même Petite République; dans la Petite République
-du mercredi 19, Jaurès continue sa réponse, Les responsadi bilités; dans la même Petite République, une lettre du
+du mercredi 19, Jaurès continue sa réponse, les responsabilités; dans la même Petite République, une lettre du
 citoyen docteur Ferroul, datée de Narbonne, 16 juillet
 1899, adressée mon cher Gérault-Richard; ensuite une
-:Ne lettre du même, député de l'Aude, même date, au citoyen
+lettre du même, député de l'Aude, même date, au citoyen
 Guesde, adressée mon cher Guesde; dans la même Petite
 République, les démissions: une lettre de E. Degay,
-pate datée Paris, 17 juillet 1899, adressée mon cher Landrin,
-si portant démission de membre du Parti socialiste révolutionnaire, à transmettre au Comité révolutionnaire
-(43 central; une lettre de Louis Parassols, conseiller muniN cipal de Sainte-Florine, adressée mon cher Landrin, porEM tant démission de membre de la commission administraal tive du Parti socialiste révolutionnaire, à transmettre au
-4 comité révolutionnaire central; une lettre de A. Chabo1 seau, adressée cher citoyen Jaurès, portant note de son
-expulsion de la commission administrative du Parti socia14 liste révolutionnaire, expulsion remontant au 27 juin 1899,
-Ê provoquée par une lettre de lui; dans la même Petite
+datée Paris, 17 juillet 1899, adressée mon cher Landrin,
+portant démission de membre du Parti socialiste révolutionnaire, à transmettre au Comité révolutionnaire
+(43 central; une lettre de Louis Parassols, conseiller municipal de Sainte-Florine, adressée mon cher Landrin, portant démission de membre de la commission administrative du Parti socialiste révolutionnaire, à transmettre au
+comité révolutionnaire central; une lettre de A. Chabo1 seau, adressée cher citoyen Jaurès, portant note de son
+expulsion de la commission administrative du Parti socialiste révolutionnaire, expulsion remontant au 27 juin 1899,
+provoquée par une lettre de lui; dans la même Petite
 République, une lettre du citoyen Coutant, et la réponse
-te de Gérault-Richard à Coutant, émancipons-nous; dans la
+de Gérault-Richard à Coutant, émancipons-nous; dans la
 Petite République du jeudi 20, de Gustave Rouanet, une
-à lettre ouverte au citoyen Bénézech, député de l'Hérault;
-Le dans la même Petite République, une protestation de BerFA
+lettre ouverte au citoyen Bénézech, député de l'Hérault;
+dans la même Petite République, une protestation de BerFA
 
 [p. 11] nard Cadenat, député, contre le manifeste; une déclaration
 du citoyen Pastre, député du Gard, et de son comité, datée
@@ -443,7 +439,7 @@ du Vigan, 18 juillet, 5 heures 35, soir; une déclaration de
 Maxence Roldes, Montceau-les-Mines, 18 juillet, 3 heures
 soir, adressée au citoyen Jean Jaurès; dans la Petite République du vendredi 21 juillet, un article de Maxence
 Roldes, parlons net; une lettre du citoyen Carnaud, en
-réponse à l'article du citoyen Rouanet, courtloise réponse,
+réponse à l'article du citoyen Rouanet, courtoise réponse,
 adressée mon cher Rouanet; une lettre du citoyen Légitimus, membre du Conseil national du Parti ouvrier français, député, président du conseil général de la Guadeloupe,
 datée de Paris, ce 18 juillet 1899, adressée mon cher
 Gérault; une lettre du citoyen E. Brunellière, datée de
@@ -453,7 +449,7 @@ lettre du citoyen Raymond Lavigne, datée de Bordeaux,
 République du dimanche 23, une lettre du citoyen Prosper
 Ferrero, député de Toulon, datée de Toulon, 20 juillet
 1899, adressée mon cher Gérault-Richard; ensuite une
-lettre du mêre au citoyen Guesde, même date, adressée
+lettre du même au citoyen Guesde, même date, adressée
 cher citoyen Guesde; enfin dans La Petite République du
 lundi 24 une lettre du citoyen Dufour, conseiller général,
 député de l'Indre, datée d'Issoudun, le 21 juillet 1899,
@@ -470,37 +466,37 @@ marqué un franc cinquante, ce cahier est en voie
 
 catalogue analytique sommaire
 [p. 12] Quatrième cahier, du 20 février 1900, un cahier
-: jaune de 72 pages:
+jaune de 72 pages:
 De la grippe;
 y La préparation du congrès socialiste national, suite:
-é Fédération des Travailleurs socialistes de France, déclara2 tion aux membres des diverses organisations socialistes,
+Fédération des Travailleurs socialistes de France, déclaration aux membres des diverses organisations socialistes,
 dans La Petite République du lundi 17 juillet 1899; dans la
-Ne Petite République du mercredi 19 un article de Fournière,
+Petite République du mercredi 19 un article de Fournière,
 attitude double; dans la Petite République du jeudi
 PNR Fédération des Travailleurs Socialistes de France, Parti
-. ouvrier socialiste révolutionnaire, Paris, le 18 juillet 1899,
+ouvrier socialiste révolutionnaire, Paris, le 18 juillet 1899,
 si, Union fédérative du centre, une délibération, décision,
 déclaration; un appel; dans La même Petite République,
 une lettre du citoyen Bernard Cadenat, adressée mon
-ni cher Gérault-Richard; Secrétariat général du Parti ouvrier
-4 socialiste révolutionnaire, une déclaration aux travailleurs;
+cher Gérault-Richard; Secrétariat général du Parti ouvrier
+socialiste révolutionnaire, une déclaration aux travailleurs;
 Millerand et les syndicats, adresse de félicitations pour une
 satisfaction accordée, datée de Paris, 17 juillet 1899,
 4 adressée à monsieur le Ministre du commerce; dans La
 Petite République du mardi 18 juillet, premières communications de la province; dans la Petite République du
 vendredi 21 juillet, les États-Généraux du Parti Socialiste;
 un article de Gérault-Richard, les États-Généraux du
-: Parti Socialiste de France; déclaration, communiquée
-ce à la presse, au Comité national de la Fédération des
+Parti Socialiste de France; déclaration, communiquée
+à la presse, au Comité national de la Fédération des
 travailleurs socialistes de France, pour le Conseil national du Parti ouvrier français, pour la Commission administrative du Parti socialiste révolutionnaire, et pour le
 secrétariat de l'Alliance communiste révolutionnaire; l'article de Gérault-Richard contient cette déclaration; dans
-même Petite République, un article de Jaurès, vers l'unité;
+la même Petite République, un article de Jaurès, vers l'unité;
 une résolution du Parti Ouvrier Socialiste Révolutionnaire,
-! Union fédérative du Centre, aux travailleurs; dans La
+Union fédérative du Centre, aux travailleurs; dans La
 Petite République du jeudi 3 août, une lettre de Baudin,
-; datée de Saint-Briac, 31 juillet, adressée mon cher Jaurès;
+datée de Saint-Briac, 31 juillet, adressée mon cher Jaurès;
 
-[p. 13] dans cette lettre une lettre du même Eugène Baudin au “4
+[p. 13] dans cette lettre une lettre du même Eugène Baudin au
 citoyen Breton, député de Vierzon, datée Saint-Briac,
 le 16 juillet 1899, adressée mon cher Breton; dans
 la Petite République du dimanche 6 août un article
@@ -508,8 +504,7 @@ de Jaurès, pour la discussion! dans la même Petite
 République une communication du Comité d'entente socialiste, portant lecture des propositions faites par les diverses
 organisations au sujet du Congrès général extraordinaire
 du Parti socialiste, Parti Socialiste Révolutionnaire et Parti
-Ouvrier Français, Confédération des Socialistes indépen-;
-dants, convocation des groupes, ordre du jour du congrès,
+Ouvrier Français, Confédération des Socialistes indépendants, convocation des groupes, ordre du jour du congrès,
 Fédération des Travailleurs Socialistes de France, Parti
 Ouvrier Socialiste Révolutionnaire; dans la Petite République du jeudi 10 août, une communication du Comité
 d'entente socialiste: dans la Petite République du samedi
@@ -522,43 +517,42 @@ Socialiste Révolutionnaire, Secrétariat Général, un manifeste aux travailleu
 Travail des enfants, suite de la discussion, à la Chambre,
 de la proposition de loi, adoptée par le Sénat, portant
 modification de la loi du 2 novembre 1892 sur le travail des
-- enfants, des filles mineures et des femmes dans les établissements industriels; fin de la séance du jeudi 21 décembre;
+enfants, des filles mineures et des femmes dans les établissements industriels; fin de la séance du jeudi 21 décembre;
 Lemire; le texte; amendement des Rotours; amendement
 Walter;
 amendement Colliard; amendement Dron; amendement
-sur l'article premier; sur l'article deux; sur
+Colliard; amendement Dron; amendement Walter; sur l'article premier; sur l'article deux; sur
 l'ensemble; détail des scrutins pour les députés socialistes;
 marqué o franc 80, ce cahier est en voie d'épuisement; chacun des derniers exemplaires huit francs
 
-le [p. 14] Cinquième cahier, du 5 mars 1900, un cahier jaune
-È La Consultation internationale ouverte à la Petite RépuA blique sur l'affaire Dreyfus et le cas Millerand: une lettre
-(sl du citoyen Anseele, député à la Chambre belge, datée de
-"4 Gand, 14 juillet 99, chambre des représentants, adressée
+[p. 14] Cinquième cahier, du 5 mars 1900, un cahier jaune
+È La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand: une lettre
+du citoyen Anseele, député à la Chambre belge, datée de
+Gand, 14 juillet 99, chambre des représentants, adressée
 mon cher Millerand, dans la Petite République du jeudi
 20 juillet; dans La même Petite République une citation du
-dre Vorwaerts et une citation de l'Avanti; dans la Petite RépuGS blique du mercredi 19, une lettre de Hyndman, secrétaire
+Vorwaerts et une citation de l'Avanti; dans la Petite République du mercredi 19, une lettre de Hyndman, secrétaire
 général de la Social-Democratic-Federation, datée de Lonpe don, 17 juillet 1899, adressée mon cher Gérault-Richard
 l'+308 une lettre d'un démocrate italien, Napoléon Colajanni,
-2% député au Parlement italien, datée de Rome, le 27 juin 1899,
+député au Parlement italien, datée de Rome, le 27 juin 1899,
 SE adressée citoyen Millerand; dans la Petite République du
 samedi 22 juillet une lettre collective des députés socialistes
-4 belges à Jaurès, adressée cher ami; dans la Petite RépuRe. blique du jeudi 17 août, une note, consultation internatioLR nale des militants socialistes sur l'affaire Dreyfus et la
-15 participation des socialistes au pouvoir en régime bourhe geois: formule de la consultation, liste des consultés; une
-{4 lettre de Bebel, adressée chers camarades; dans la Petite
+belges à Jaurès, adressée cher ami; dans la Petite République du jeudi 17 août, une note, consultation internationale des militants socialistes sur l'affaire Dreyfus et la
+participation des socialistes au pouvoir en régime bourgeois: formule de la consultation, liste des consultés; une
+lettre de Bebel, adressée chers camarades; dans la Petite
 République du lundi 8 août une adresse des députés
 socialistes italiens à Jaurès, datée de Carpi, 25 août,
-A signée le secrétaire du groupe parlementaire socialiste
+signée le secrétaire du groupe parlementaire socialiste
 Alfredo Bertesi; dans la Petite République du jeudi
-1 14 septembre la réponse de Henri van Kol {Rienzi), datée
+14 septembre la réponse de Henri van Kol {Rienzi), datée
 de Princenhage, 25 août 1899, précédée d'une notice
-1 sur l'auteur; dans la Petite République du samedi 16 tembre, notice, réponse de Auguste Bebel, datée de Berlin,
+sur l'auteur; dans la Petite République du samedi 16 septembre, notice, réponse de Auguste Bebel, datée de Berlin,
 septembre 1899, adressée chers camarades; dans la Petite
 République du jeudi 21 septembre, notice, réponse de
 Émile Vandervelde, datée de Bruxelles, septembre 1899,
 14 adressée chers camarades; dans la Petite République du
-vendredi 22 septembre, notice, réponse de George Plekha-
-à nov, datée de Genève, septembre 1899, adressée chers
-; citoyens; notice, réponse de Pablo Iglesias, datée de
+vendredi 22 septembre, notice, réponse de George Plekhanov, datée de Genève, septembre 1899, adressée chers
+citoyens ; citoyens; notice, réponse de Pablo Iglesias, datée de
 
 Gérault-Richard et Jaurès; notice, réponse de Andrea Costa,
 datée de Prison de Imola {Italie}, septembre 99, adressée Ne”
@@ -595,36 +589,35 @@ Sixième cahier, du 20 mars 1900, un cahier jaune
 De la grippe; inclus Prolétariat et science, allocution
 
 2 [p. 16] d'Anatole France, prononcée le dimanche 4 mars pour
-(4 la fête inaugurale de l'Université populaire Le Réveil des
+la fête inaugurale de l'Université populaire Le Réveil des
 premier et deuxième arrondissements, texte emprunté
-13 5 à la Petite République datée du mardi 6 mars; et:
-44 dans la même Petite République un article de Jaurès,
-La Consultation internationale ouverte à la Petite Répuie blique sur l'A ffaire Dreyfus et le cas Millerand, suite: dans
+à la Petite République datée du mardi 6 mars; et:
+dans la même Petite République un article de Jaurès,
+Universités populaires; La Consultation internationale ouverte à la Petite République sur l'Affaire Dreyfus et le cas Millerand, suite: dans
 la Petite République du dimanche 22 octobre, notice, réponse
-ni de Tom Mann, datée de Londres, septembre 1899, adressée
-à chers camarades; notice, réponse de Keir Hardie, datée de
+de Tom Mann, datée de Londres, septembre 1899, adressée
+chers camarades; notice, réponse de Keir Hardie, datée de
 Glasgow (Écosse), septembre 1899, adressée camarades ;
 de dans la Petite République du samedi 28 octobre, notice,
-se réponse de Hermann Greulich, datée de Zurich, septembre
+réponse de Hermann Greulich, datée de Zurich, septembre
 son 1899, adressée chers camarades; notice, réponse de Robert
-Blatchford, datée de Cowes, Hitston Newford Road {ile de
-Wight), adressée citoyens; dans la Petite République du di-
-‘AN manche29octobre, notice, réponse de Vollmar, adresséechers
-10 camarades, datée de Solensass Walchensee, août 1899;
+Blatchford, datée de Cowes, Hitston Newford Road file de
+Wight), adressée citoyens; dans la Petite République du dimanche29octobre, notice, réponse de Vollmar, adressée chers
+camarades, datée de Solensass Walchensee, août 1899;
 1594 dans la Petite République du mercredi 15 novembre, notice,
 réponse de Bruno Schoenlank, adressée chers citoyens,
-datée de Leipzig, le 21 août 1899; dans La Petite Répune. blique du dimanche 19 et dans celle du dimanche 26 nodt vembre, notice, réponse de P.-J. Troelstra; dans la Petite
+datée de Leipzig, le 21 août 1899; dans La Petite République du dimanche 19 et dans celle du dimanche 26 novembre, notice, réponse de P.-J. Troelstra; dans la Petite
 République du samedi 9 décembre, notice, réponse de Paul
-Le Singer, adressée chers camarades; dans la Petite Répuen blique du dimanche 31 décembre, notice, réponse de Belif) fort Bax, adressée chers camarades; notice, réponse de
-marqué 0 franc 80, ce cahier est en voie d'épuisement;
+Singer, adressée chers camarades; dans la Petite République du dimanche 31 décembre, notice, réponse de Belif) fort Bax, adressée chers camarades; notice, réponse de
+Ludwig Meyer, adressée chers citoyens; marqué 0 franc 80, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires huit francs
 Septième cahier, du 5 avril 1900, un cahier jaune
 
-[p. 17] Toûjours de la grippe
+de 72 pages: Annonce au Provincial; [p. 17] Toûjours de la grippe
 La dernière préparation et la tenue du congrès socialiste
 national; dernière préparation: La Petite République du
-dimanche 15 octobre publiait du Comité d'entente la cireulaire préparatoire au Congrès général des Organisations a
-Socialistes Françaises; dans La Petite République du “10
+dimanche 15 octobre publiait du Comité d'entente la circulaire préparatoire au Congrès général des Organisations
+Socialistes Françaises; dans La Petite République du
 dimanche 22 octobre, une note du Comité d'entente socialiste, congrès général socialiste; dans la Petite République
 du vendredi 17 novembre, une note de Jaurès, avant le
 congrès, introduisant une communication de l''Agglomération bordelaise du Parti ouvrier français sur le Congrès
@@ -643,7 +636,7 @@ Huitième cahier, du 20 avril 1900, un cahier jaune
 de 72 pages, bon à tirer du mardi 24 avril et du samedi
 mai:
 Première annonce, groupe des Étudiants collectivistes de
-Paris; plusieurs textes et commentaires; programme du a
+Paris; plusieurs textes et commentaires; programme du
 groupe pour l'année scolaire 1899-1900; tableau de l'emploi
 du temps; conférences du groupe; un incident JaurèsSembat; le groupe des Etudiants Collectivistes de Paris et
 le groupe d'Étudiants Collectivistes de Paris; distinctions;
@@ -652,29 +645,29 @@ ni. catalogue analytique sommaire
 [p. 18] Deuxième annonce, conférence de Jean Jaurès sur
 es l'Art; l'Unité de l'Art, allocution prononcée par
 Anatole France à la représentation du Théâtre-Civique
-: donnée à la Porte-Saint-Martin le vendredi 13 avril 1900,
-É. texte emprunté à la Petite République datée du
-ï. dimanche 15; textes et commentaires;
-a La Consultation internationale ouverte à la Petite RépuEs blique sur l'affaire Dreyfus et le cas Millerand, suite: dans
-18; le Socialiste daté dimanche 20-27 août 1899, une lettre de
+donnée à la Porte-Saint-Martin le vendredi 13 avril 1900,
+texte emprunté à la Petite République datée du
+dimanche 15; textes et commentaires;
+a La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand, suite: dans
+le Socialiste daté dimanche 20-27 août 1899, une lettre de
 Liebknecht adressée mes chers amis; notice inédite, réponse
-:44 inédite du docteur Charles Schidlowski, adressée chers
-110 camarades; notice inédite, réponse inédite du docteur
+inédite du docteur Charles Schidlowski, adressée chers
+camarades; notice inédite, réponse inédite du docteur
 Boris Kritchewski, adressée chers citoyens ;
 Jérôme et Jean Tharaud, la lumière, deuxième partie,
 le magicien ;
 marqué un franc, ce cahier est en voie d'épuisement;
-É te chacun des derniers exemplaires huit francs
+chacun des derniers exemplaires huit francs
 Le: Neuvième cahier, du 5 mai 1900, un cahier jaune de
-De 120 pages, bon à tirer du mardi 8 et du jeudi 10 mai:
+120 pages, bon à tirer du mardi 8 et du jeudi 10 mai:
 Entre deux trains;
 ï Le Socialisme et les intellectuels, conférence donnée
 par le citoyen Paul Lafargue à l'Hôtel des Sociétés
 Savantes, 8, rue Danton, le vendredi 23 mars 1900,
 sous la présidence du citoyen Vaillant, député de la
-ù Seine, et sous les auspices du Groupe d'Etudiants
+Seine, et sous les auspices du Groupe d'Etudiants
 collectivistes, adhérents au Parti ouvrier français;
-DE discours du citoyen Vaillant; conférence du citoyen
+discours du citoyen Vaillant; conférence du citoyen
 Lafargue; discussion de la conférence; incidents; compte
 rendu sténographique ; quelques notes;
 
@@ -704,7 +697,7 @@ que l'œuvre des petits teigneux un article de Henri Turot
 dans la Petite République, vendredi 13 avril 1900, Républicains; une rectification de Jules Guesde à Henri Turot,
 annoncée, commentée, insérée par Henri Turot dans la
 Petite République du samedi 14 avril 1900, datée de Paris,
-le 12 avril 1900, adfessée citoyen Turot, contenant et
+le 12 avril 1900, adressée citoyen Turot, contenant et
 reproduisant une précédente rectification de Guesde au
 Temps, elle-même datée de Paris, le 11 avril, adressée
 M. le directeur du journal le Temps; un article du Temps,
@@ -714,39 +707,37 @@ reproduisant et commentant la rectification de Guesde;
 Annonce ;
 
 [p. 20] Socialisme et collectivisme, conférence donnée par le
-Rte citoyen Émile Vandervelde, député de Charleroi, professeur à l'Université Nouvelle de Bruxelles, sous la
+citoyen Émile Vandervelde, député de Charleroi, professeur à l'Université Nouvelle de Bruxelles, sous la
 présidence du citoyen Albert Poulain, député des
 Ardennes, le mardi 6 mars, à l'Hôtel des Sociétés
 à Savantes; texte revu par l'auteur;
 à marqué un franc, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires huit francs
 Onzième cahier de la première série, un cahier jaune
-su de 90 pages, bon à tirer du mardi 3 et du mercredi
+de 90 pages, bon à tirer du mardi 3 et du mercredi
 juillet 1900 :
 Réponse brève à Jaurès; .
 Le Socialisme et les Intellectuels, documents: dans Le
 Socialiste du 10 juin 1900, une note de Paul Lafargue, Les
 Intellectuels; dans la Petite République du vendredi 15 une
-À rectification de Hubert Lagardelle, directeur du Mouvement
+rectification de Hubert Lagardelle, directeur du Mouvement
 Socialiste, datée de Paris, le 13 juin 1900, adressée à monsieur le secrétaire de rédaction du Socialiste, 5, rue Rodier,
 Paris, cher citoyen, annoncée dans La Petite République
 par une lettre d'envoi adressée mon cher Gérault; dans la
-; Petite République du dimanche 17 une rectification, lettre
-du citoyen Léon Rémy, 71, rue de Buffon, adressée cama-
-; rade, annoncée dans La Petite République par une lettre
-ù d'envoi adressée mon cher Gérault-Richard; dans La Petite
+Petite République du dimanche 17 une rectification, lettre
+du citoyen Léon Rémy, 71, rue de Buffon, adressée camarade, annoncée dans La Petite République par une lettre
+d'envoi adressée mon cher Gérault-Richard; dans La Petite
 République du lundi 18 une rectification, réponse au
-6 citoyen Lafargue, de Charles Péguy, datée Paris, 19, rue
+citoyen Lafargue, de Charles Péguy, datée Paris, 19, rue
 des Fossés-Saint-Jacques, samedi 16 juin 1900, adressée
-; monsieur l'administrateur délégué, annoncée dans la Petite
-République par une lettre d'envoi adressée citoyen rédac-
-: teur; un article du Socialiste, numéro du 2/ juin, un crime
+monsieur l'administrateur délégué, annoncée dans la Petite
+République par une lettre d'envoi adressée citoyen rédacteur; un article du Socialiste, numéro du 2/ juin, un crime
 à la Chambre;
 Comparaison: un article du Parti ouvrier, signé Jean
 Allemane, numéro du 3 juin 1900, nouvel effort; et un
-. article du Socialiste, numéro du 3 juin, l'affaire Dreyfus,
+article du Socialiste, numéro du 3 juin, l'affaire Dreyfus,
 
-[p. 21] le nouveau spectre rouge, signé Paul Lafargue; dans la À
+[p. 21] le nouveau spectre rouge, signé Paul Lafargue; dans la
 Petite République du dimanche 10 un article Basile;
 
 La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand, fin: notice
@@ -777,34 +768,36 @@ part, une piqûre de 1 6 pages, aujourd'hui complètement
 épuisée, et qui n'est pas même en vente dans les collections, complètes, de la première série.
 
 [p. 22] Premier cahier de la deuxième série, un cahier jaune
-à de 76 pages, bon à tirer du jeudi 29 novembre 1900:
+de 76 pages, bon à tirer du jeudi 29 novembre 1900:
 Dit Ajournement;
-A Nouvelles communications;
-SEEN Nos annonces; nos comptes rendus;
-DE École des Hautes Etudes Sociales, école de morale,
+Nouvelles communications;
+Nos annonces; nos comptes rendus;
+École des Hautes Etudes Sociales, école de morale,
 école sociale, école de journalisme, 1900-1901, 16, rue
-“10 de la Sorbonne, à Paris; programme pour l'année 1900F0. 1901; extraits des statuts, diplôme de l'école des Hautes
-à études sociales; discours lu par M. Boutroux, président
+de la Sorbonne, à Paris; programme pour l'année 1900F0. 1901; extraits des statuts, diplôme de l'école des Hautes
+études sociales; discours lu par M. Boutroux, président
 du Conseil de direction, épreuves relues sur le texte
-écrit de M. Boutroux; allocution prononcée par M. DuKi claux, directeur de l'École, compte rendu sténograH phique, M. Duclaux n'a pas revu la sténographie; — le
+écrit de M. Boutroux; allocution prononcée par M. Duclaux, directeur de l'École, compte rendu sténographique, M. Duclaux n'a pas revu la sténographie; — le
 lundi 12 novembre 1900, pour l'inauguration des locaux
-et pour l'oyverture des cours;
+et pour l'ouverture des cours;
 marqué un franc, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires douze francs
 
-[p. 23] Deuxième cahier de la deuxième série, un cahier
+[p. 23] Salomé vers l'action
+
+Deuxième cahier de la deuxième série, un cahier
 blanc de 120 pages, fini d'imprimer le 17 décembre 1900:
 
 RENÉ SaLoMé. — Vers l'action; — mars 1897janvier 1898, Saint-Germain-en-Laye; épigraphe: un
 idéal n'est qu'un pion, Max Stirner;
 
 Rencontrée à Versailles, chez M. Amédée Violet, vieillard
-. sceptique et bienveillant, érudit sans gourme, lettré sans
+sceptique et bienveillant, érudit sans gourme, lettré sans
 cuistrerie et passionné collectionneur d'estampes, — mademoiselle Aurélia Collins m'apparut comme un être d'exception. Belle d'une beauté hautaine et décisive, d'allures
 viriles, affirmative en ses propos, tout cela non sans grâce.
 ni finesse, elle s'imposa brusquement à ma curiosité. Mais
 sa conversation détachée du moi, ne m'apprit rien de son
-histoire. Quant à M. Violet, je n'osais l'interroger, sufisamment heureux qu'il me laissät, moi chétif, ouvrir ses
+histoire. Quant à M. Violet, je n'osais l'interroger, suffisamment heureux qu'il me laissât, moi chétif, ouvrir ses
 cartons et feuilleter ses albums, pour compléter la documentation d'un article sur Jacques Callot, — un ramassis
 de formules que je destinais à une jeune et déjà mourante
 Revue.
@@ -822,20 +815,20 @@ manuscrits qu'il avait recueillis chez elle. 11 y avait là des
 
 notes, des fragments de journal intime et des lettres.
 
-Bientôt après, j'étais autorisé à lire et à classer ces manuserits. Si j'en publie un certain nombre, à présent que
+Bientôt après, j'étais autorisé à lire et à classer ces manuscrits. Si j'en publie un certain nombre, à présent que
 M. Violet n'est plus, c'est que lui-même en a souhaité
 la publication. Il ne souffrait pas l'idée qu'Aurélia se perdit
 totalement dans la mort. Aussi joignit-il aux manuscrits
 une sorte de mémoire, fait de souvenirs personnels, pour
 
-5% [p. 24] combler une lacune du journal. Ce mémoire, mademoiselle
+[p. 24] combler une lacune du journal. Ce mémoire, mademoiselle
 Violet et le graveur Delbove l'ont relu sans y rien changer.
 Les noms propres de personnes sont des noms fictifs que
 j'ai dû substituer aux noms véritables.
 
-à marqué deux francs, ce cahier est en voie d'épuisement; chacun des derniers exemplaires douze francs
-ne Troisième cahier de la deuxième série, un cahier
-4;. jaune de 76 pages, bon à tirer du vendredi 21 décembre
+marqué deux francs, ce cahier est en voie d'épuisement; chacun des derniers exemplaires douze francs
+Troisième cahier de la deuxième série, un cahier
+jaune de 76 pages, bon à tirer du vendredi 21 décembre
 
 a Pour ma maison; À
 Administration ;
@@ -844,9 +837,9 @@ Rectifications :
 
 Matinée-conférence, Parti Socialiste, Comité général,
 
-3 dimanche 22 juillet 1900, à deux heures, au Théâtre de
-a É la République, — organisée avec le concours de la Presse
-7% socialiste au profit du Congrès international de 1900;
+dimanche 22 juillet 1900, à deux heures, au Théâtre de
+la République, — organisée avec le concours de la Presse
+socialiste au profit du Congrès international de 1900;
 programme; conférence donnée ce jour par Jean Jaurès,
 le théâtre social;
 Couverture : (
@@ -854,17 +847,19 @@ Couverture : (
 A nos anciens et à nos nouveaux abonnés
 nous ne donnons
 
-réveille-matin
+ni un réveille-matin
 ni le cours de la Bourse
 
-1 ni un roman de Sienkiewicz
-Ne ni une cave à liqueurs
+ni un roman de Sienkiewicz
+ni une cave à liqueurs
 ni un merveilleux écrin
 ni la vérité toute faite
 ni des vers de Jean Rameau
-) à ni un guide remboursable
+ni un guide remboursable
 
-[p. 25] ni des vers d'Edmond Rostand
+[p. 25] Lagardelle intellectuels devant socialisme
+
+ni des vers d'Edmond Rostand
 ni nos pronostics
 ni le résultat complet des courses
 ni un pardessus pour dix francs
@@ -875,7 +870,7 @@ chacun des derniers exemplaires huit francs
 Quatrième cahier de la deuxième série, un cahier
 jaune de 52 pages, bon à tirer du vendredi 18 janvier 1901:
 
-Hubert Lagardelle. — Zes Intellectuels devant le
+Hubert Lagardelle. — Les Intellectuels devant le
 socialisme, causerie faite au Groupe des Etudiants Collectivistes de Paris le 14 décembre 1900; du même,
 l'amnistie et les socialistes, article publié dans le Mouvement socialiste du premier janvier 1901;
 
@@ -884,7 +879,7 @@ Camarades,
 La question du rôle des intellectuels dans le socialisme
 n'est qu'une partie du problème général de la situation de
 
-. la classe intellectuelle dans la société capitaliste. Si je
+la classe intellectuelle dans la société capitaliste. Si je
 limite aujourd'hui mes recherches à cette partie, c'est
 d'abord parce qu'il faudrait, avant de toucher le problème
 général de la condition des intellectuels, envisager le problème encore plus large de l'évolution des classes moyennes
@@ -899,25 +894,23 @@ Je n'ai pas besoin d'attirer spécialement votre attention
 sur ce dernier point. Vous savez que la crise profonde qui
 a bouleversé les relations de notre vie nationale a fait
 
-[p. 26] affluer vers le socialisme, pour des raisons que nous tàche-
-; rons de déterminer tout à l'heure, un nombre croissant
+[p. 26] affluer vers le socialisme, pour des raisons que nous tâcherons de déterminer tout à l'heure, un nombre croissant
 d'intellectuels. Et vous savez aussi avec quelle àpreté les
 « anciens » intellectuels de notre parti ont dénoncé la
-venue de ces hommes nouveaux comme une source de cor-
-à ruption pour le socialisme.
+venue de ces hommes nouveaux comme une source de corruption pour le socialisme.
 « Si ce n'était là qu'une querelle intérieure d''intellectuels,
 ! nous pourrions les laisser entre eux. Mais, quelque inexacts
-4 que soient les termes où il a été formulé, le problème
+que soient les termes où il a été formulé, le problème
 s'impose à nous comme ayant un intérêt général et une
 importance extérieure.
 Les partis socialistes constitués dans les autres pays
-l'ont trouvé eux aussi, chacun à son heure, sur leur chek: min. Et si la plupart d'entre eux, il est vrai, l'ont résolu
+l'ont trouvé eux aussi, chacun à son heure, sur leur chemin. Et si la plupart d'entre eux, il est vrai, l'ont résolu
 empiriquement, selon les circonstances du moment, sans
-“4 s'attarder à l'envisager méthodiquement, il ne s'en est pas
-te moins imposé à eux. C'est ainsi, pour ne choisir qu'un
+s'attarder à l'envisager méthodiquement, il ne s'en est pas
+moins imposé à eux. C'est ainsi, pour ne choisir qu'un
 exemple, que la question des appointements attribués aux
 « travailleurs intellectuels » qui sont au service du parti,
-sat tels que directeurs de journaux et de revues, journalistes, députés, employés de toute sorte, a préoccupé beaude coup nos camarades allemands. Si le problème aujour4 d'hui se pose avec tant d'acuité chez nous, sous une
+tels que directeurs de journaux et de revues, journalistes, députés, employés de toute sorte, a préoccupé beaucoup nos camarades allemands. Si le problème aujourd'hui se pose avec tant d'acuité chez nous, et sous une
 forme générale qu'il n'a revêtue ainsi nulle part ailleurs,
 c'est précisément parce qu'il tient à ce problème encore
 plus vaste, auquel j'ai fait allusion, de l'évolution des
@@ -925,11 +918,10 @@ classes moyennes, et que ce plus vaste problème intéresse,
 Mit surtout la France, pays type de la petite bourgeoisie, Vous
 ) sentez bien, et nous reviendrons longuement sur ce point,
 que partout où existe un prolétariat nombreux et organisé,
-! cette question n'a pas pu apparaître avec une telle netteté,
-parce que partout le mouvement socialiste a été assez puis-
-ï sant pour conserver sa pureté, à mesure que la classe lettrée lui a envoyé des recrues nouvelles. Il n'y a eu que
-ï des espèces particulières à régler, comme la fixation des
-traitements attribués aux intellectuels dans le parti alleKa mand, et le problème n'a pas prendre ainsi le caractère
+cette question n'a pas pu apparaître avec une telle netteté,
+parce que partout le mouvement socialiste a été assez puissant pour conserver sa pureté, à mesure que la classe lettrée lui a envoyé des recrues nouvelles. Il n'y a eu que
+des espèces particulières à régler, comme la fixation des
+traitements attribués aux intellectuels dans le parti allemand, et le problème n'a pas dû prendre ainsi le caractère
 d'un problème général. Au contraire, en France, la lenteur
 
 [p. 27] de l'évolution industrielle, le faible degré de concentration
@@ -978,16 +970,15 @@ du mardi premier janvier 1901, un article de Jaurès,
 29 décembre une lettre du capitaine Alfred Dreyfus au
 à résident du conseil, datée du mercredi 26 décembre
 1900, adressée à monsieur le président du conseil,
-; signée Alfred Dreyfus; Pierre Félix, Paris 10 janx vier I901I, une contribution aux Preuves;
+signée Alfred Dreyfus; Pierre Félix, Paris 10 janx vier I901I, une contribution aux Preuves;
 Lionel Landry, courrier de Chine, un courrier daté
-; de Tien-Tsin, 13 novembre 1900; un courrier daté de -
+de Tien-Tsin, 13 novembre 1900; un courrier daté de -
 Quand notre ami Lionel Landry partit volontaire pour
-; tenir dans le corps expéditionnaire un emploi de non bel-
-Ê ligérant, il vint rapidement nous dire adieu. On pouvait
+tenir dans le corps expéditionnaire un emploi de non belligérant, il vint rapidement nous dire adieu. On pouvait
 croire alors que l'expédition ne serait pas ce qu'elle est
 devenue.
-Au — Je vous nomme, lui dis-je, inspecteur général des
-à hommes et des événements pour les cahiers.
+— Je vous nomme, lui dis-je, inspecteur général des
+hommes et des événements pour les cahiers.
 — J'accepte, Loti fera la littérature et je ferai ce que je
 pourrai d'histoire.
 Nous publions aujourd'hui les deux premiers courriers:
@@ -995,12 +986,11 @@ Mon cher Péguy
 Voici des notes, faites-en ce que vous voudrez. Elles sont
 exactes autant que je l'ai pu. J'ai supprimé les accusations
 personnelles que nous ne pouvons peut-être pas nous permettre. On comprendra, et d'autres diront.
-à Renouvelez mon abonnement pour mon frère. Faites-moi
-crédit, car je ne me suis pas encore enrichi. Annoncez par-
-- tout que, pour éviter toute confusion, et vu l'absence de
-Se boutique où l'on puisse acheter à peu près honnêtement,
+Renouvelez mon abonnement pour mon frère. Faites-moi
+crédit, car je ne me suis pas encore enrichi. Annoncez partout que, pour éviter toute confusion, et vu l'absence de
+boutique où l'on puisse acheter à peu près honnêtement,
 je ne rapporterai rien de Chine.
-se Je tâcherai de vous écrire à chaque courrier.,
+Je tâcherai de vous écrire à chaque courrier.,
 
 [p. 29] Couverture: s'abonner aux Pages libres pour les recevoir
 le samedi et les lire le dimanche; un dessin de Christophe;
@@ -1020,9 +1010,9 @@ les éditions de la revue d'Art dramatique; aux cahiers
 fini d'imprimer le samedi 9 février 1901;
 
 marqué trois francs, ce cahier sera bientôt en voie
-dépuisement; chacun des derniers exemplaires sera
+d'épuisement; chacun des derniers exemplaires sera
 
-Septième cahier de la deuxième série, un cahier jaune
+vendu - douze francs Septième cahier de la deuxième série, un cahier jaune
 
 de 72 pages, bon à tirer du samedi 2 mars 1901:
 
@@ -1032,7 +1022,7 @@ Casse-cou ;
 
 Librairie des cahiers; annonces de librairie:
 
-Pour et contre Diderot, confrontation: dans Petite
+Pour et contre Diderot, confrontation: dans la Petite
 République datée du mardi juillet 1900, discours
 prononcé par Anatole France le dimanche 29 à la salle
 Wagram pour la célébration de Diderot, Diderot, ami
@@ -1040,27 +1030,29 @@ du peuple; un article du Socialiste, numéro du 5 août;
 citations de d'Alembert;
 
 [p. 30] Couverture: Librairie des Cahiers;
-3 marqué un franc, ce cahier est complètement épuisé;
+marqué un franc, ce cahier est complètement épuisé;
 en dehors des collections complètes, il n'en reste aucun
-à exemplaire; il n'est donc mis en vente que dans les colh. lections, complètes, de la deuxième série;
+à exemplaire; il n'est donc mis en vente que dans les collections, complètes, de la deuxième série;
 Huitième cahier de la deuxième série, un cahier blanc
-de 108 pages, bon à tirer du jeudi 28 février, fini d'imvon primer du samedi 2 mars 1901:
+de 108 pages, bon à tirer du jeudi 28 février, fini d'imprimer du samedi 2 mars 1901:
 LANDRY. — Bacchus, drame en trois actes ;
-4100 Jacques de Boisjoslin et à M. Lucien Lévy-Brulhl;
-119 marqué deux francs, ce cahier est en voie d'épuime 14 sement; chacun des derniers exemplaires huit francs
-moi. Neuvième cahier de la deuxième série, un cahier
-pur jaune de 72 pages, bon à tirer du mardi 19 mars 1901:
+4100 Jacques de Boisjoslin et à M. Lucien Lévy-Bruhl;
+marqué deux francs, ce cahier est en voie d'épuisement; chacun des derniers exemplaires huit francs
+Neuvième cahier de la deuxième série, un cahier
+jaune de 72 pages, bon à tirer du mardi 19 mars 1901:
 Procès-verbaux ; commentaires ;
 Intellectuels et socialisme: une contribution de
 M. Paul Mantoux, datée de Paris, ce premier février
 19017; une contribution de M. Charles Guieysse;
 Librairie des cahiers;
 André Bourgeois, quatre jours à Montceau ;
-[04 Couverture: Éditions des Cahiers;
+Couverture: Éditions des Cahiers;
 marqué un franc, ce cahier est en voie d'épuisement;
 ne chacun des derniers exemplaires huit francs
 
-DE du même quelques exemplaires sans couverture, l'un
+du même quelques exemplaires sans couverture, l'un
+
+trois francs
 
 [p. 31] Dixième cahier de la deuxième série, un cahier jaune
 de 72 pages, bon à tirer du jeudi 4 avril 1901:
@@ -1095,35 +1087,35 @@ Société nouvelle de librairie et d'édition;
 Couverture: Annonces des Cahiers;
 
 marqué un franc, ce cahier est en voie d'épuisement;
-chacun des derniers exemplaires douse francs
+chacun des derniers exemplaires douze francs
 
-[p. 32] Onsième cahier de la deuxième série, un cahier jaune
+[p. 32] Onzième cahier de la deuxième série, un cahier jaune
 de 72 pages, bon à tirer du jeudi 25 avril 1901:
 Compte rendu de mandat;
 Librairie des cahiers;
 ‘ce Collège libre des Sciences sociales, fondé en 1895,
-Kat sixième année: 1900-1901, rue Danton, à Paris (entrée:
+sixième année: 1900-1901, rue Danton, à Paris (entrée:
 28, rue Serpente); programme des cours; certificat
 d'études sociales ; statuts;
 Couverture: la révolution sociale sera morale owelle,
 1108 ne sera pas;
-Hi: marqué un franc, ce cahier est en voie d'épuisement;
-ARR chacun des derniers exemplaires douze francs
-ï Douzième cahier de la deuxième série, un cahier
-1: 18 jaune de 208 pages, bon à tirer du mardi 11 juin,
-|. 82 fini d'imprimer du jeudi 13 juin 1901:
+marqué un franc, ce cahier est en voie d'épuisement;
+chacun des derniers exemplaires douze francs
+Douzième cahier de la deuxième série, un cahier
+jaune de 208 pages, bon à tirer du mardi 11 juin,
+fini d'imprimer du jeudi 13 juin 1901:
 (1 ANTONIN LAVERGNE. — Jean Coste ou l'instituteur
 de village; — octobre 189/4-juin 1895, Évreux;
 une préface de l'éditeur;
-0 Si nos abonnés veulent bien lire d'un esprit non prévenu,
+Si nos abonnés veulent bien lire d'un esprit non prévenu,
 ils verront que l'auteur a très honnêtement mis son
-! attention à n'exagérer pas. Son œuvre est sobre autant
+attention à n'exagérer pas. Son œuvre est sobre autant
 qu'elle est probe.
 Ceux qui veulent qu'une œuvre d'art soit socialiste, ceux
-qui, avant de jeter les yeux sur le roman qu'on leurenvoie,
-FRE se demandent s'il entre ou n'entre pas dans les formules
+qui, avant de jeter les yeux sur le roman qu'on leur envoie,
+se demandent s'il entre ou n'entre pas dans les formules
 des docteurs et dans les motions des congrès seront ici
-16 déçus. Nous les avertissons qu'ils seront toujours déçus par
+déçus. Nous les avertissons qu'ils seront toujours déçus par
 
 [p. 33] l'institution de nos cahiers. Justement parce que nous
 respectons nos convictions, nous éviterons scrupuleusement
@@ -1143,6 +1135,7 @@ grosse question de l'enseignement primaire.Mais déjà tous
 les honnêtes gens sont assurés qu'un solide rétablissement
 des instituteurs ferait plus pour les fins qui nous sont
 communément chères que le vain foisonnement des formules, des programmes et des phrases.
+Charles Péguy
 marqué trois francs cinquante, ce cahier est complètement épuisé; en dehors des collections complètes, il
 n'en reste aucun exemplaire; il n'est donc mis en vente
 que dans les collections, complètes, de la deuxième
@@ -1155,71 +1148,64 @@ reliée toile de H. Goussé, trois francs cinquante
 
 [p. 34] Treizième cahier de la deuxième série, un cahier
 
-À jaune de 72 pages, bon à tirer du samedi 22 juin 1901;
+jaune de 72 pages, bon à tirer du samedi 22 juin 1901;
 
 un franc
 
-À Librairie des cahiers;
+Librairie des cahiers;
 
 Compte rendu de mandat;
 
-A Georges Sorel, quelques mots sur Proudhon; réfé-
-
-à rences :
+A Georges Sorel, quelques mots sur Proudhon; références :
 
 Proudhon, La Fédération et l'Unité en Italie, écrit en 1862;
 
-Proudhon, du principe fédératif et de la nécessité de reconne È stituer le parti de la Révolution, écrit en 1863; Proudhon,
+Proudhon, du principe fédératif et de la nécessité de reconstituer le parti de la Révolution, écrit en 1863; Proudhon,
 de la justice dans la Révolution et dans l'Église, écrit en
 
 ï À Ludovic Marchand, Jean Grave et Urbain Gohier, dossier,
 ( daté de Paris, avril 1901; nous avons reçu de Jean Grave
-A une réponse amicale à cet article, réponse que jusqu'ici
+une réponse amicale à cet article, réponse que jusqu'ici
 
-AU nous n'avons pas eu lieu d'insérer;
+nous n'avons pas eu lieu d'insérer;
 
-je Le Palais du Peuple, dossier: un article de M. Gabriel
+Le Palais du Peuple, dossier: un article de M. Gabriel
 
-à Séailles dans La Coopération des idées du samedi 7 juillet
+Séailles dans La Coopération des idées du samedi 7 juillet
 
-“4 1900, le Palais du Peuple; une affiche de La Coopération
+1900, le Palais du Peuple; une affiche de La Coopération
 
-È des idées, université populaire, apposée au commencement
+des idées, université populaire, apposée au commencement
 
 de l'année scolaire 1900-1901; une affiche de la même, même
 
-5 date, pour le Palais du Peuple; une déclaration publiée
+date, pour le Palais du Peuple; une déclaration publiée
 
 dans la Coopération des idées, même numéro du samedi
 
-à 7 juillet 1900: Le Palais du Peuple, société anonyme à
+7 juillet 1900: Le Palais du Peuple, société anonyme à
 
-il capital variable, constituée légalement à Paris le 14 juin 1900,
+capital variable, constituée légalement à Paris le 14 juin 1900,
 
 préambule, comité de patronage, conseil d'administration,
 
 extraits des statuts; La Coopération des idées du samedi
 
-à 25 mai 1901 publiait le compte rendu de l'assemblée générale
+25 mai 1901 publiait le compte rendu de l'assemblée générale
 
 ordinaire des actionnaires du Palais du Peuple, tenue le
 
-1 samedi 18 mai, à la Coopération des idées: rapport du Con-
-
-Ra: seil d'administration, extrait, signé pour le Conseil d'admi-
-
-: nistration, le dirécteur, Georges Deherme; une déclaration
+samedi 18 mai, à la Coopération des idées: rapport du Conseil d'administration, extrait, signé pour le Conseil d'administration, le directeur, Georges Deherme; une déclaration
 
 [p. 35] publiée dans la Coopération des idées du samedi 15 juin 1901,
 transformation de la Coopération des idées, signée Georges
 Deherme; nous avons reçu de M. Georges Deherme, en;
 réponse, et en augment, à ce dossier, une lettre amicale,
 que nous n'avons pas encore eu l'occasion de publier;
-Couverture : Immense Victoire Socialiste ;
-Quatorsième cahier de la densième série, un cahier
+Couverture : Immense Victoire Socialiste : Quatorzième cahier de la deuxième série, un cahier
 jaune de 72 pages, bon à tirer du samedi 6 juillet 1901;
 ! un franc
-Expuision de Nicolas Paouli, dossier: avertissement; une
+Expulsion de Nicolas Paouli, dossier: avertissement; une
 lettre de policiers russes, datée de Paris, 15 juin 1901,
 adressée monsieur, signée ÆE. Boisselier, Guillaume, un
 post-scriptum; une traduction de la lettre décalquée mentionnée dans cette missive; du même auteur, dans Le Petit
@@ -1243,14 +1229,14 @@ assemblées générales, démission et radiation, dissolution;
 
 de Tien-Tsin, 25 février 1901; et un courrier daté de
 
-Couverture : Émouvant débat socialiste;
+Tien-Tsin, 1 3 avril igoi; Couverture : Émouvant débat socialiste;
 
 Quinzième cahier de la deuxième série, un cahier
 
 jaune de 72 pages, bon à tirer du mardi 23 juillet:
 Mémoires et dossiers pour les libertés du personnel
 
-enseignant en France : ,
+enseignant en France :
 
 Préface du gérant
 
@@ -1258,39 +1244,37 @@ Préface du gérant
 
 de la Haute-Vienne: MM. Lavertujon, Leygues, ministre
 
-Li. de l'instruction publique et des beaux-arts; Waldeck-
+de l'instruction publique et des beaux-arts; Waldeck-
 
 Rousseau, président du conseil, ministre de l'intérieur
 
 et des cultes. — Retrait, par M. Lavertujon, de l'ordre du
 
-0 jour sur son interpellation; compte rendu dans le Journal
+jour sur son interpellation; compte rendu dans le Journal
 
-don officiel du mercredi 3 juillet;
+officiel du mercredi 3 juillet;
 
 Jean Jaurès, Vérité, un article dans la Petite République
 
-À du jeudi 11 courant;
+du jeudi 11 courant;
 
 2! Attentats dans l'Yonne; qu'il ne faut jamais se brouiller
 
 avec son curé; en avril 1900, la Fédération socialiste de
 
-y l'Yonne fit paraître à Sens un organe hebdomadaire: Le
+l'Yonne fit paraître à Sens un organe hebdomadaire: Le
 
 Travailleur Socialiste; l'archiprètre et les conscrits, article
 
 du Sans-Patrie dans le Travailleur, novembre 1900; l'archiprêtre et les conscrits, deuxième article; l'archiprètre et les
 
-! conscrits, troisième article; christianisme et catholicisme;
+conscrits, troisième article; christianisme et catholicisme;
 
-à Varchiprêtre et les conscrits, la troisième de M. l'Archi-
-
-Ê prêtre; christianisme et catholicisme, suite; l'archiprêtre et
+à Varchiprêtre et les conscrits, la troisième de M. l'Archiprêtre; christianisme et catholicisme, suite; l'archiprêtre et
 
 les conscrits, la quatrième et dernière de M. l'Archiprêtre;
 
-lettre ouverte de Sans-Patrie à M. l'Archiprêètre; [p. 37] christianisme et catholicisme, suite; christianisme catholicisme,
+lettre ouverte de Sans-Patrie à M. l'Archiprêètre; [p. 37] christianisme et catholicisme, suite; christianisme et catholicisme,
 suite et fin; une épigraphe à un article de Sans-Patrie,
 notre glorieuse armée en Chine;
 
@@ -1300,7 +1284,7 @@ signés un libéré; le gérant du Pioupiou avait reproduit un
 article du Sans-Patrie récemment paru dans Le Travailleur:
 cet article, aux conscrits
 En outre une rectification au dossier Jean Grave et Urbain
-Gohier, lettre d'Urbain Gobhier datée de Paris, le 4 juillet
+Gohier, lettre d'Urbain Gohier datée de Paris, le 4 juillet
 1901, adressée monsieur; depuis que cette rectification
 nous fut parvenue, nous avons reçu, et nous n'avons pas
 encore publié, une lettre de Jean Grave à Ludovic Marchand, où il éclaire plusieurs points du débat;
@@ -1308,62 +1292,54 @@ Couverture: Sanglante bataille socialiste, La corrida
 de Roubaix, dans le Réveil du Nord, numéro daté du
 marqué un franc, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires huit francs
-Seisième cahier de la deuxième série, un cahier jaune
+Seizième cahier de la deuxième série, un cahier jaune
 de 212 pages, bon à tirer du mardi 13 août 1901;
 Compte rendu sténographique non officiel de la version française du cinquième congrès socialiste
 international tenu à Paris du 23 au 27 septembre
 
 On a ici le texte même du cinquième congrès socialiste
-frères, Ssténographes habituels du Parti socialiste français,
+international, tenu à Paris en septembre 1900. MM. Corcos frères, sténographes habituels du Parti socialiste français,
 en avaient établi par nos soins la sténographie.
 
 Nous avons publié cette sténographie comme les sténographes nous l'ont fournie. M. Hubert Lagardelle a revu le
 
-une
-
-É [p. 38] texte. M. Sorel a bien voulu revoir les épreuves et annoter.
-Mais ils ne se sont proposé que de rester fidèles à la sténoTics graphie, que nous avons voulu éditer en véritables histo11e 4 riens. Pour la même raison nous avons évité de communiER quer aux orateurs la sténographie de leurs discours.
-Ni Hubert Lagardelle préparait une introduction au compte
-ou rendu dont il avait relu le texte. Puis cette introduction dut
-sa faire un cahier de la troisième série. Finalement elle ne
-a nous est pas parvenue.
-RSS M. Sorel avait aussi réservé pour la troisième série les
+[p. 38] texte. M. Sorel a bien voulu revoir les épreuves et annoter.
+Mais ils ne se sont proposé que de rester fidèles à la sténographie, que nous avons voulu éditer en véritables histo11e 4 riens. Pour la même raison nous avons évité de communiquer aux orateurs la sténographie de leurs discours.
+Hubert Lagardelle préparait une introduction au compte
+rendu dont il avait relu le texte. Puis cette introduction dut
+faire un cahier de la troisième série. Finalement elle ne
+nous est pas parvenue.
+M. Sorel avait aussi réservé pour la troisième série les
 quelques réflexions que son travail lui avait suggérées;
-44 nous espérons que ces commentaires trouveront place dans
-+5 ses travaux ultérieurs;
-: Décision du congrès de Londres, 1896; invitation au pro-
-150 chain Congrès; à qui faire appel; exclusivement aux.
-représentanis des groupements qui poursuivent la substite Ne tution de la propriété et de la production socialistes à la
-Le propriété et à la production capitalistes et qui considèrent
-Me l'action législative et parlementaire comme un des moyens
+nous espérons que ces commentaires trouveront place dans
+ses travaux ultérieurs;
+: Décision du congrès de Londres, 1896; invitation au prochain Congrès; à qui faire appel; exclusivement aux représentants des groupements qui poursuivent la substite Ne tution de la propriété et de la production socialistes à la
+propriété et à la production capitalistes et qui considèrent
+l'action législative et parlementaire comme un des moyens
 nécessaires pour arriver à ce but; aux organisations
-a purement corporatives qui, bien que ne faisant pas de
-1 te politique militante, déclarent reconnaître la nécessité de
+purement corporatives qui, bien que ne faisant pas de
+politique militante, déclarent reconnaître la nécessité de
 l'action législative et parlementaire; en conséquence les
-5 anarchistes sont exclus; vérification des mandats; congrès
+anarchistes sont exclus; vérification des mandats; congrès
 en Allemagne; congrès de Paris; texte proposé par la
-Social-democratic Federation d'Angleterre; texte signé par
-ne Liebknecht, Singer, et beaucoup de délégués allemands,
+Social-democratic Fédération d'Angleterre; texte signé par
+Liebknecht, Singer, et beaucoup de délégués allemands,
 autrichiens, danois, polonais, hollandais; les anarchistes
-1% et leurs alliés, même s'ils s'appellent communistes antifl parlementaires; d'après Eugène Guérard, les anarchistes
-et leurs alliés, même s'ils s'appellent communistes anti-.
-parlementaires ou toute autre dénomination; À
+et leurs alliés, même s'ils s'appellent communistes antiparlementaires; d'après Eugène Guérard, les anarchistes
+et leurs alliés, même s'ils s'appellent communistes antiparlementaires ou toute autre dénomination; À
 : 3488 Préparation du congrès; le Comité général du Parti
-socialiste français adresse en mai 1900 un appel aux orgaEn:. nisations ouvrières et socialistes des deux mondes en vue
-ne.; du Congrès international de 1900; texte de cet appel;
+socialiste français adresse en mai 1900 un appel aux organisations ouvrières et socialistes des deux mondes en vue
+du Congrès international de 1900; texte de cet appel;
 adressé Citoyens et camarades; comité d'entente socialiste,
 1899, cinq organisations nationales, Parti socialiste [p. 39] fran-
 
-circulaire antérieure, conférence préparatoire ; confé-
-
-rence de Bruxelles, 27 et 28 mai 1899; dont décisions ciaprès; remis pouvoirs au Comité général issu du Congrès
+circulaire antérieure, conférence préparatoire ; conférence de Bruxelles, 27 et 28 mai 1899; dont décisions ciaprès; remis pouvoirs au Comité général issu du Congrès
 des organisations socialistes de décembre 1899; fixation du
 Congrès; le cinquième en date; rappel des congrès précédents; bureau permanent; fin 1898 substituer aux camarades allemands; un Congrès politique socialiste; première
 circulaire; conférence de Bruxelles; une difficulté entre le:
 bureau permanent de Londres et le Comité d'entente socialiste; aplanie par la conférence de Bruxelles; transmission
 des pouvoirs; transaction intervenue; résolution de
-Londres; résolution de Bruxelles, transactionnelle; adoption unanime des onze nations représentées; moins adop-:
-tion réservée des cinq organisations françaises; adoption
+Londres; résolution de Bruxelles, transactionnelle; adoption unanime des onze nations représentées; moins adoption réservée des cinq organisations françaises; adoption
 unanime des cinq organisations françaises; ordre du jour
 provisoire du Congrès, onze articles; amendement additionnel du Parti Ouvrier Socialiste Révolutionnaire, dont
 inscription à l'ordre du jour acceptée par six nations sur
@@ -1375,52 +1351,51 @@ matin; réunion de la section française; non sténographiées;
 . texte établi par Lagardelle sur compte rendu de la Petite
 tique officiel et propres notes; formules abrégées pour les
 différents partis français; délégués français dix heures un
-- quart pour élire bureau; Dubreuilh, secrétaire du Comité
-À général; Briand; Allemane; en ce temps on nommait
-À gauche du parti socialiste français l'alliance guesdo-blanquiste, sommairement anti-dreyfusiste; on nommaïit droite
+quart pour élire bureau; Dubreuilh, secrétaire du Comité
+général; Briand; Allemane; en ce temps on nommait
+gauche du parti socialiste français l'alliance guesdo-blanquiste, sommairement anti-dreyfusiste; on nommait droite
 l'alliance dreyfusiste, indépendants, allemanistes et broussistes; quand les orateurs de la gauche parlaient, la
 droite faisait un tumulte épouvantable; et quand les orateurs de la droite parlaient, la gauche faisait un épouvantable tumulte; souvent la gauche et la droite ensemble
 faisaient le même épouvantable tumulte; Jaurès président;
 Allemane assesseur; Vaillant assesseur, mais refuse de
 
-0 [p. 40] prendre place au bureau; Heppenheimer assesseur; Briand
+[p. 40] prendre place au bureau; Heppenheimer assesseur; Briand
 11222 secrétaire; Fribourg; Journoud; Tanger; parlementa-
 Briand; habile; Allemane; Jaurès,
-1 émouvant; la section française se rend dans la salle du
+émouvant; la section française se rend dans la salle du
 Congrès.
 Congrès international; onze heures un quart; le bureau
 ) 0 de la section française, Jaurès, Allemane, Heppenheimer,
-“4 Briand, prend place sur l'estrade, congressistes étrangers
+Briand, prend place sur l'estrade, congressistes étrangers
 applaudissent longuement; président Jaurès, au nom des
-! a socialistes de France, salue délégués du prolétariat socia-
-à liste de l'univers, ici réunis pour leur cinquième congrès
-4 international;
+socialistes de France, salue délégués du prolétariat socialiste de l'univers, ici réunis pour leur cinquième congrès
+international;
 déléguer ses représentants au bureau du Congrès.
 bureau du Congrès international constitué
-pr. pour première séance; dix-sept nationalités; Clara Zetkin
-7 traductrice pour l'allemand, Smith traducteur pour l'anglais;
-En è Furnémont, belge, secrétaire; Jaurès président de la press mière séance allocution; citoyens et camarades de tous les
-14 pays; joie, émotion profondes; travailleurs organisés de
-si France; prolétaires de tous les pays; contre le capitalisme,
-la bestialité chauvine et le délire nationaliste; antago1e nismes de race, universelle paix; sur controverses récemment élevées, discuterons ici, mais saurons aisément
-: trouver formules d'accord; nous sommes le parti socialiste,
-À c'est-à-dire le parti qui, sans dédaigner l'amélioration
-1? immédiate et constante de ceux qui travaillent, n'oublie
-De pas le but final, l'abolition complète du capitalisme et l'éta1 blissement de la propriété collective; donnerons au monde
+pour première séance; dix-sept nationalités; Clara Zetkin
+traductrice pour l'allemand, Smith traducteur pour l'anglais;
+Furnémont, belge, secrétaire; Jaurès président de la press mière séance allocution; citoyens et camarades de tous les
+pays; joie, émotion profondes; travailleurs organisés de
+France; prolétaires de tous les pays; contre le capitalisme,
+la bestialité chauvine et le délire nationaliste; antagonismes de race, universelle paix; sur controverses récemment élevées, discuterons ici, mais saurons aisément
+trouver formules d'accord; nous sommes le parti socialiste,
+c'est-à-dire le parti qui, sans dédaigner l'amélioration
+immédiate et constante de ceux qui travaillent, n'oublie
+pas le but final, l'abolition complète du capitalisme et l'établissement de la propriété collective; donnerons au monde
 exemple de la paix socialiste; ah! citoyens; laissez-moi;
 : 2588 au nom de nos camarades de France qui n'ont pas réalisé
-! de encore chez eux l'unité complète, l'unité organique dont
-a tous les autres pays nous ont donné l'exemple, laissez-moi
-4 exprimer le vœu que l'exemple de la force que donne aux
+encore chez eux l'unité complète, l'unité organique dont
+tous les autres pays nous ont donné l'exemple, laissez-moi
+exprimer le vœu que l'exemple de la force que donne aux
 partis socialistes des autres pays l'unité organique saura,
-En par une amicale propagande, nous conseiller l'unité plète, l'unité entre socialistes, pour préparer l'unité entre
+par une amicale propagande, nous conseiller l'unité complète, l'unité entre socialistes, pour préparer l'unité entre
 les hommes par la révolution sociale; vifs applaudissements
 et acclamations unanimes; Singer; allemand; chargé par
-A congrès de Mayence venir ici vous souhaiter la bienvenue;
-4 apporter salut cordial de vos frères militants de toutes les
+congrès de Mayence venir ici vous souhaiter la bienvenue;
+apporter salut cordial de vos frères militants de toutes les
 
 [p. 41] races, de toutes les nations; la démocratie allemande est
-unanimement convaincue de la nécessité de marcherla main
+unanimement convaincue de la nécessité de marcher la main
 dans la main avec les socialistes prolétaires de tous les
 pays, pour briser le joug du capitalisme et arriver à
 l''expropriation économique de la bourgeoisie; précédent
@@ -1445,26 +1420,26 @@ unies; Hyndman; anglais; aux délégués allemands un mot
 de sympathie et de condoléance pour la perte qu'ils ont
 éprouvée et que le prolétariat international a éprouvée en
 la personne de notre regretté Liebknecht; tous les congressistes se lèvent et approuvent par d'unanimes applaudissements les paroles de notre camarade... Liebknecht vit en ce
-moment dans celte assemblée; applaudissements; socialistes français, anglais, belges, italiens, ete., envoyons tous
+moment dans celte assemblée; applaudissements; socialistes français, anglais, belges, italiens, etc., envoyons tous
 notre salut à la veuve de Liebknecht et aux camarades
 allemands; longue émotion. Tous les délégués sont debout
 acclamant la mémoire de Liebknecht; Jaurès; tout le Congrès international socialiste s'associe aux sentiments
 exprimés par Hyndman; Liebknecht une sorte de sympathie
 particulière pour la France; tribunal de Leipzig; socialistes
 
-[p. 42] français; le Congrès témoigne également toute sa symE pathie aux camarades russes pour cet autre grand militant
+[p. 42] français; le Congrès témoigne également toute sa sympathie aux camarades russes pour cet autre grand militant
 de la Révolution qui s'appelait Pierre Lasroff; l'assemblée
 à debout applaudit; et s'associe enfin au deuil qui a frappé
-: nos camarades par la perte de la citoyenne Éléonore Marx,
+nos camarades par la perte de la citoyenne Éléonore Marx,
 ! fille de Marx; applaudissements; tout ce qui atteint la
-LA famille d'un des grands fondateurs de l'Internationale
+famille d'un des grands fondateurs de l'Internationale
 socialiste, frappe toute la famille socialiste; applaudisseii ments enthousiastes sur tous les bancs; Andrea Costa;
 Es: italien; avons vaincu réaction sanglante 1898; bien mérité
-De” de la liberté; monarchie italienne heurtée à obstruction
-inlassable; appelé au pays; pays accroissant voix et dats; attentat de Monza; nous autres, socialistes italiens,
+de la liberté; monarchie italienne heurtée à obstruction
+inlassable; appelé au pays; pays accroissant voix et mandats; attentat de Monza; nous autres, socialistes italiens,
 comme l'a montré notre récent Congrès, nous sommes
 unis; chez nous il peut y avoir des discussions entre nous,
-. mais grâce à l'unité du parti, il ne peut y avoir de diviWe: sions; Adler; autrichien; en Autriche une petite Internationale;
+mais grâce à l'unité du parti, il ne peut y avoir de divisions; Adler; autrichien; en Autriche une petite Internationale;
 difficultés à surmonter. Nous venons ici, comme nous y
 en 1889 et que nous dîmes au prolétariat inter national que tous les prolétaires d'Autriche, de toutes
 les langues, seraient unis dans le socialisme, dans la
@@ -1479,33 +1454,33 @@ d'opinion, de doctrine et de théorie (Applaudissements - SE
 partout où il y a des socialistes résolus
 cialisme leurs caprices, leurs vanités, leurs préventions.
 je parle par expérience; ces enseignements, nous
-Fe) les avons payés de notre sang; le meilleur de notre œuvre
-AN est dans cette unification du prolétariat; j'espère que ce
-: 4 Congrès, qui exprimera l'unité de la social-démocratie de
-“HS tous les pays, sera aussi le point de départ d'un grand et
+les avons payés de notre sang; le meilleur de notre œuvre
+est dans cette unification du prolétariat; j'espère que ce
+Congrès, qui exprimera l'unité de la social-démocratie de
+tous les pays, sera aussi le point de départ d'un grand et
 irrésistible mouvement pour l'unité intérieure du socia-
 : 43 lisme français, qui assurera le triomphe du socialisme;
-1 longue ovation; Vandervelde; belge; nous avons pratiqué
-4 fraternellement l'union socialiste; union des premiers chréme tiens; « comme ils s'aiment! union, force; notre exemple
+longue ovation; Vandervelde; belge; nous avons pratiqué
+fraternellement l'union socialiste; union des premiers chrétiens; « comme ils s'aiment! union, force; notre exemple
 doit vous servir, camarades français; en 1889, dans la
-1 même ville, deux Congrès semblaient ennemis; unité réant lisée l'année suivante;
+même ville, deux Congrès semblaient ennemis; unité réalisée l'année suivante;
 rades, nous sommes unis et cette union est notre seule
 qu'il me soit permis d'espérer que!
 Es Vunité du parti socialiste français soit réalisée prochainement; socialistes français, unissez-vous; en dépit des
-é apparences, l'union socialiste est en marche chez vous; les
-à militants obscurs qui ne se mêlent pas aux polémiques
+apparences, l'union socialiste est en marche chez vous; les
+militants obscurs qui ne se mêlent pas aux polémiques
 entre les écoles la veulent;
 la Révolution ont été adversaires, mais quand le canon
 gronda, ils firent bloc contre l'ennemi. Socialistes de
-les bourgeois de 1793; exhor1 tations; longs applaudissements;
+les bourgeois de 1793; exhortations; longs applaudissements;
 contre l'ennemi commun. Socialistes français, unissez- à
 cris de vive l'Unité;
 Jaurès; donne lecture d'une lettre du camarade Katayama,
-à éditeur au Japon du Monde socialiste; enthousiasme; Jaurès;
+éditeur au Japon du Monde socialiste; enthousiasme; Jaurès;
 à commente; à l'heure même où l'Extrême-Orient est le
 
 [p. 43] théâtre de la guerre, il est consolant de voir que même là,
-l'esprit internationaliste s'éveille; Troelstra; hollandais; À
+l'esprit internationaliste s'éveille; Troelstra; hollandais;
 
 au Congrès de Londres une scission parmi les socialistes
 hollandais; à l'heure actuelle guéris de la maladie des;
@@ -1526,7 +1501,7 @@ l'un, des révolutionnaires polonais, juifs et russes, déportés
 comme militants socialistes par le gouvernement du tsar,
 dans un des endroits les plus reculés de la Sibérie, ainsi
 
-a que d'habitants de cette localité qui sympathisent avec
+que d'habitants de cette localité qui sympathisent avec
 
 eux, réunis le premier mai 1900, en réunion amicale, au
 
@@ -1553,39 +1528,39 @@ notre pays; Menander; suédois; nous espérons aboutir, en
 Suède, à des résultats importants par le groupement [p. 44] compact de toutes les forces ouvrières et socialistes de notre
 pays; à mesure que progresse l'industrie suédoise, le
 socialisme croît aussi, parallèlement, et prend place dans
-! le grand mouvement socialiste international! Iglesias;
+le grand mouvement socialiste international! Iglesias;
 espagnol; nous devons opposer notre unité à l'unité du
 Capital; le capitalisme international cherche à opposer
-à prolétaires à prolétaires et à les jeter dans des conflits
-4 aussi criminels qu'odieux. Vous n'avez pas oublié, rades, les actes du capitalisme espagnol aux Philippines et
+prolétaires à prolétaires et à les jeter dans des conflits
+aussi criminels qu'odieux. Vous n'avez pas oublié, camarades, les actes du capitalisme espagnol aux Philippines et
 vous voyez ceux du capitalisme anglais en Afrique. Que la
 classe ouvrière internationalement organisée réponde à ces
 Amérique; socialistes américains rôle modeste dans mouvement socialiste international; mais appelés aujourd'hui
 jouer un des rôles les plus importants; la concentration
 capitaliste américaine, qui va chercher à lutter contre le
 capitalisme européen et va mettre aux prises les prolétaires
-“4 d'un pays contre les prolétaires d'un autre pays, nécessite
+d'un pays contre les prolétaires d'un autre pays, nécessite
 l'organisation internationale socialiste qui rappellera aux
-à 3 ouvriers quels sont leurs devoirs et évitera des luttes
+ouvriers quels sont leurs devoirs et évitera des luttes
 meurtrières dont les capitalistes seuls bénéficieraient; idée
 socialiste progrès en Amérique; élections de 1876, 46.000 voix
 socialistes; élections de 1878, 85.000; chiffres montrent
-4 qu'avant longtemps plusieurs centaines de mille ouvriers
+qu'avant longtemps plusieurs centaines de mille ouvriers
 seront rangés sous les drapeaux du socialisme international;
 pendant que Sanial traduit son discours aux délégués
-È anglais et américains, Lafargue s'élance à la tribune;
-À aussitôt envahie; colloque violent avec président; Lafargue
+anglais et américains, Lafargue s'élance à la tribune;
+aussitôt envahie; colloque violent avec président; Lafargue
 réclame la parole; accordée; tumulte indescriptible sur la
 tribune; calme se rétablit peu à peu; Lafargue peut parler ;
 y lit une protestation de la gauche française; texte; séance
-6 levée; deux heures et demie; chant de l'Internationale;
+levée; deux heures et demie; chant de l'Internationale;
 Deuxième journée; séance du lundi 24 septembre 1900;
 matin; présidence de Singer; ici commence la sténographie; Singer; bureau définitif; délégués français; délégués
 aux commissions; Furnémont; proposition adoptée; Singer; deux dépêches; une de Nimes, Maison du Peuple;
 deuxième, télégramme de Carmaux, militants socialistes;
 
 [p. 45] Fribourg; proteste contre méthode de travail proposée par
-le bureau; Singer; propose de rejetet la proposition Fribourg; proposition du bureau adoptée à l'unanimité;
+le bureau; Singer; propose de rejeter la proposition Fribourg; proposition du bureau adoptée à l'unanimité;
 qu'à cette heure-là, les camarades français seront arrivés à
 s'entendre; Furnémont; grève générale inscrite à l'ordre
 du jour; Singer; entendu; pouvons lever séance; Furnémont; local fermé, clef refusée, incident Dubreuilh; Dubreuilh; se récuse sur Boutié; Boutié; s'explique;
@@ -1612,10 +1587,10 @@ levées; désignations et votes; deux présidents; vingt-quatre
 noms, appariés, pour les douze commissions;
 
 Séance de l'après-midi; Singer président; Singer; satisprésidents par jour, de nationalités différentes; aujourd'hui
-Vaillant et lui; Vaillant; vive la ‘Commune! phrases lon-
+Vaillant et lui; Vaillant; vive la ‘Commune! phrases [p. 46] lon-
 
-10 [p. 46] gues; oraisons funèbres; notre doyen, celui qui a toujours
-du. été pour nous tous un modèle et un exemple, notre ami
+gues; oraisons funèbres; notre doyen, celui qui a toujours
+été pour nous tous un modèle et un exemple, notre ami
 : Liebknecht;
 reportant nos souvenirs vers l'homme qui a tant lutté
 pour la cause commune, ce n'est pas seulement un
@@ -1627,40 +1602,38 @@ nous voyons le grand but qui.est devant nous, l'œuvre
 nous voulons que les bataillons français luttent
 
 à côté des autres, dans l'armée socialiste internationale;
-‘#2 aujourd'hui circonstances tout à fait caractéristiques;
+aujourd'hui circonstances tout à fait caractéristiques;
 jamais nous n'avons vu la bourgeoisie si bas; jamais le
-nn: parti socialiste international n'a été aussi puissant, aussi
-14 plein de courage qu'à l'heure actuelle; nous devons donc
+parti socialiste international n'a été aussi puissant, aussi
+plein de courage qu'à l'heure actuelle; nous devons donc
 être certains, en acclamant le socialisme international, que
-Du dans les luttes qui s'engagent, le socialisme triomphera;
+dans les luttes qui s'engagent, le socialisme triomphera;
 
 1 à vive la Commune! à gauche; vive l'unité! à droite; Singer;
-10 vérification des mandats; par les nationalités respectives;
+vérification des mandats; par les nationalités respectives;
 
-É seuls discutés en séance plénière les mandats contestés;
+seuls discutés en séance plénière les mandats contestés;
 
 Delory; rapporteur de la commission de vérification des
 
 mandats pour la France; Delory; une réunion de la gauche
-française; une proposition; s'en rapporter à la commission -
-4 de vérification pour le Congrès national; total des mandats
+française; une proposition; s'en rapporter à la commission
+de vérification pour le Congrès national; total des mandats
 144 ainsi comptés pour la gauche française; pour la droite fran-
 . 84 çaise; deux procédures; Briand; ne se présente pas au nom
-À de la section française tout entière; ne s'attendaient pas à
-‘SR ce que Delory fit un rapport d'ensemble, ni à certaines
+de la section française tout entière; ne s'attendaient pas à
+ce que Delory fit un rapport d'ensemble, ni à certaines
 réserves; il a été décidé dans le sein du Comité général
-Rat que chaque organisation validerait ses mandats d'une ma-
+que chaque organisation validerait ses mandats d'une manière globale; nulles réserves; tous nos mandats sans
 
-1108 nière globale; nulles réserves; tous nos mandats sans
+exception sont portés au Congrès international; ils ont été
 
-1 exception sont poriés au Congrès international; ils ont été
-
-08 acceptés par anticipation, par une décision du Comité général; Singer; après délibération avec ses camarades du
+acceptés par anticipation, par une décision du Comité général; Singer; après délibération avec ses camarades du
 
 bureau, déclare que tous les mandats français ont été
 
-ne - reconnus valables par le Congrès; Singer; en somme, la
-10 délégation allemande comprend cinquante-sept délégués,
+reconnus valables par le Congrès; Singer; en somme, la
+délégation allemande comprend cinquante-sept délégués,
 
 108 dont les mandats ont été reconnus valables, vérification
 
@@ -1668,24 +1641,21 @@ faite ; Lee ; anglais délégué quatre-vingt-quinze camarades
 
 au Congrès international; mandats valables et acceptés par
 
-; tous; Pete Curran; la délégation anglaise aurait été beaucoup
+tous ; tous; Pete Curran; la délégation anglaise aurait été beaucoup
 
-plus nombreuse si le gouvernement n'avait pas dernière-
+plus nombreuse si le gouvernement n'avait pas dernièrement dissous la Chambre des Communes, et si nous
 
-‘Yi ment dissous la Chambre des Communes, et si nous
-
-; n'étions, en ce moment, en période d'élections générales;
+n'étions, en ce moment, en période d'élections générales;
 
 ceux qui auraient pu être délégués à ce Congrès sont des
 
-4 candidats qui font la guerre contre guerre; Karpeles;
+candidats qui font la guerre contre la guerre; Karpeles;
 
 [p. 47] pour l'Autriche, c'est la même chose que pour l'Angleterre:
 
 on vient de dissoudre le Parlement; le Parti socialiste doit
 
-se préparer à la campagne électorale qui va bientôt s'ou-
-: vrir, et il a été dans la nécessité de retenir une certaine
+se préparer à la campagne électorale qui va bientôt s'ouvrir, et il a été dans la nécessité de retenir une certaine
 partie de ses forces dans le pays; dix délégués; nulle contestation; Enrico Ferri; en ce qui concerne l'Italie, le Parti
 socialiste se trouve dans la nécessité de se réorganiser dans
 tout le pays, après deux ans de réaction sanglante, réactionnaire et jésuitique ensuite; c'est pour cette raison que le
@@ -1718,107 +1688,98 @@ la conquête du pouvoir socialiste et la République sociale,
 qui seule pourra délivrer le prolétariat du monde entier;
 
 [p. 48] dans toutes nos rencontres sur le champ des principes et
-? des théories, ce sont toujours eux, les socialistes nationaf: listes, qui sont obligés de capituler; ce sont eux-mêmes
-: qui se mettent en fuite; battus, ils n'osent plus nous rencontrer en plein jour et il ne leur reste comme moyen de
-É lutte contre nous que l'intrigue et la calomnie; fidèles au
-A principe de la politique jésuitique, que le but consacre et
+des théories, ce sont toujours eux, les socialistes nationalistes, qui sont obligés de capituler; ce sont eux-mêmes
+qui se mettent en fuite; battus, ils n'osent plus nous rencontrer en plein jour et il ne leur reste comme moyen de
+lutte contre nous que l'intrigue et la calomnie; fidèles au
+principe de la politique jésuitique, que le but consacre et
 légitime les moyens, ils cherchent à nous frapper
 dans le dos; ils cherchent à nous calomnier, disant
 que nous sommes au service de la police, les porteparole de la politique germanisatrice du gouvernement; ils
-grand pour former la majorité et mettre à la porte, de la
+cherchent à venir aux Congres socialistes en nombre assez grand pour former la majorité et mettre à la porte, de la
 façon la plus simple et la plus commode, leurs adversaires
-A politiques; ne s'agit point elle et ses deux amis pos-
-à sibilité assister aux délibérations du Congrès; elle appartient aussi à la délégation allemande; mais prolétaires
+politiques; ne s'agit point elle et ses deux amis possibilité assister aux délibérations du Congrès; elle appartient aussi à la délégation allemande; mais prolétaires
 polonais dépossédés de délégués Haute-Silésie et Varsovie;
 frères du monde entier; principes justice honneur socialistes;
-11 gorge pleine de larmes obligée dénoncer procédés honteux
+gorge pleine de larmes obligée dénoncer procédés honteux
 À gnations; style oratoire; mauvaise foi; colère de citoyenne;
 péroraison; Singer; donne la parole à Adler; la donnera à
-É Daszynski; Adler; au bureau à trancher la question; sera
-; dans le plus large esprit de conciliation; mais au sujet
-14 d'une vérification de mandat, la citoyenne Rosa Luxemburg a prononcé des paroles que je considère comme
-À absolument calomnieuses à l'égard de Daszynski et des
+Daszynski; Adler; au bureau à trancher la question; sera
+dans le plus large esprit de conciliation; mais au sujet
+d'une vérification de mandat, la citoyenne Rosa Luxemburg a prononcé des paroles que je considère comme
+absolument calomnieuses à l'égard de Daszynski et des
 autres camarades polonais; au nom de la délégation autrichienne, je déclare que c'est toujours de cœur et d'âme que
 j'ai combattu sur le terrain de l'internationalisme avec les
 prétendus nationalistes dont on a parlé, qui sont de fidèles
 compagnons; les différends qui existent entre nos camarades polonais sont des différends de nature essentiellement métaphysique, auxquels, en tant que théoricien,
 j'attache une réelle importance, mais auxquels, en tant
-; qu'hommes d'action, nous ne devons attacher qu'une
+qu'hommes d'action, nous ne devons attacher qu'une
 importance très secondaire; sans me livrer à aucune
 attaque contre la citoyenne Rosa Luxemburg, je prends de
-
-2,
 
 [p. 49] À toute mon énergie la défense des camarades polonais, auxquels on vient d'adresser l'épithète de nationalistes, ce qui,
 dans une assemblée de socialistes français, est l'accusation
 la plus flétrissante que l'on puisse imaginer; conclusion;
-au bureau question d'ordre réglementaire ; malgré diffé-
-rends, tous Polonais socialistes internationalistes profondément dévoués cause commune; Daszynski; veut parler;
+au bureau question d'ordre réglementaire ; malgré différends, tous Polonais socialistes internationalistes profondément dévoués cause commune; Daszynski; veut parler;
 Hyndman et les autres délégués anglais protestent contre
-cette discussion; Dassynski; ni attaqué ni injurié fraction
+cette discussion; Daszynski; ni attaqué ni injurié fraction
 adverse; objectivement; nulles phrases; bons internationalistes calomniés; travail de quinze années, incessant,
 pacifique, avec socialistes de tous les pays; membre du
 groupe parlementaire socialiste autrichien ; élu président
 de cette fraction par socialistes plusieurs nationalités; délégués anglais reprotestent énergiquement; Hyndman; qu'on
-renvoie au bureau; Vandervelde; proposition inutile; Con-
-
-grès de Londres décidé renvoyät toujours au bureau;
+renvoie au bureau; Vandervelde; proposition inutile; Congrès de Londres décidé renvoyät toujours au bureau;
 Rosa Luxemburg; accepte; Singer; entendu; délégué de la
 
 tions; délégué de la Suisse; dix délégués; mandats en règle;
 
-neuf au Congrès de Londres; malgré récent lock-out; Van
+nulle contestation; Knudsen; danois, dix-neuf délégués; neuf au Congrès de Londres; malgré récent lock-out; Van
 
 Kol; hollandais neuf délégués; validés; n'ont pas d'histoire;
-délégués; validés; Sanial ; États-Unis six délégués; viennent
+Iglesias; espagnols quatre délégués; Menander; Suède trois délégués; validés; Sanial ; États-Unis six délégués; viennent
 
 de reconstituer, de fond en comble, le mouvement économique et syndical sur de véritables bases socialistes; afin
 d'être à même de lutter contre la puissance capitaliste qui
 s'élève en Amérique; mais il paraît qu'il y a une autre
 organisation qui a pris le nom honoré de la Social-démocratie et qui veut se faire représenter ici par des hommes
 
-À qui ont été expulsés du Parti Ouvrier Socialiste; l'importance de l'unité, en Amérique, est aujourd'hui très grande;
+qui ont été expulsés du Parti Ouvrier Socialiste; l'importance de l'unité, en Amérique, est aujourd'hui très grande;
 les Anglais donnent des marques d'impatience; le Parti
 Socialiste Américain est un fort parti discipliné, mais où
 la discipline part d'en bas et s'impose d'elle-même; avant
-d'admeitre quelqu'un dans le Parti Socialiste, nous nous
+d'admettre quelqu'un dans le Parti Socialiste, nous nous
 assurons qu'il a des intentions honnêtes et qu'il est vraiment socialiste; puis, s'il commet un délit quelconque
 
 [p. 50] contre le socialisme, par un vote général du Parti, et non
-AUS par l'action de certains hommes, par le référendum, par
-1 un vote qui s'opère de l'Atlantique au Pacifique et des
+par l'action de certains hommes, par le référendum, par
+un vote qui s'opère de l'Atlantique au Pacifique et des
 grands lacs du Nord au golfe du Mexique, il peut être définitivement exclu; il n'y a pas un homme imbu d'idées
-4 - socialistes sincères qui ait le moindre prétexte pour tâcher
-ù de former un parti en dehors de ce grand parti; marques
+socialistes sincères qui ait le moindre prétexte pour tâcher
+de former un parti en dehors de ce grand parti; marques
 de vive impatience des délégués anglais; mais, ainsi que je
-1 l'indiquais, nous avons été dans l'obligation de répudier
+l'indiquais, nous avons été dans l'obligation de répudier
 certaines personnes qui avaient des principes opposés au
 socialisme; Hyndman; au bureau; Singer; discussion close;
 délégué République Argentine ; première fois représentée ;
-20 un seul délégué; étroitement unis; une voix du P. O.F.;
+un seul délégué; étroitement unis; une voix du P. O.F.;
 ‘mn même révolutionnaires; délégué Bulgarie; cette année
 ES à gais; délégué de l'Irlande; trois délégués; indication d'un
-13 grand progrès; pays malheureux, retardataire, agriculture,
-Des sans ressources; délégué de la Norvège; récentes élections
-De générales nombre élevé de voix; espérons acquérir quelque
-LEUR chose esprit pratique et organisation que trouve en Angle-
-È de terre, quelque chose esprit vif et brillant que trouve en
+grand progrès; pays malheureux, retardataire, agriculture,
+sans ressources; délégué de la Norvège; récentes élections
+générales nombre élevé de voix; espérons acquérir quelque
+LEUR chose esprit pratique et organisation que trouve en Angleterre, quelque chose esprit vif et brillant que trouve en
 4 1 (XX France; Singer; un télégramme regrets socialistes roumains;
 autres télégrammes; Écosse ; travailleurs espagnols ; avis ;
-À 1 Jeunes Gardes belges; quête pour grévistes Giromagny;
+Jeunes Gardes belges; quête pour grévistes Giromagny;
 Troisième journée; séance du mardi 25 septembre 1900;
-LE 1 matin; Andrea Costa président; Hyndman assiste; Furné-
-44 mont; dépêche socialistes hollandais, espagnols; Costa; tous
-: mandats américains et polonais admis; mise à exécution
-Ke: décisions Congrès antérieurs; recherche et application des
-10 moyens pratiques pour l'entente, l'organisation et l'action
-1 internationale des travailleurs et des socialistes; rapporteur
-Se; Van Kol; Van Kol; unanimité dans la commission sur prinh cipe utilité inévitable un organe permanent international;
-ù traduire en actes les résolutions des Congrès; comme la lutte
-devient de plus en plus acharnée de la part de l'Interte nationale des capitalistes, il est urgent d'organiser l'Interr nationale du prolétariat; agiter les masses profondes; propa-
-4 gande gigantesque; faire dominer la volonté du prolétariat;
+matin; Andrea Costa président; Hyndman assiste; Furnémont; dépêche socialistes hollandais, espagnols; Costa; tous
+mandats américains et polonais admis; mise à exécution
+décisions Congrès antérieurs; recherche et application des
+moyens pratiques pour l'entente, l'organisation et l'action
+internationale des travailleurs et des socialistes; rapporteur
+Van Kol; Van Kol; unanimité dans la commission sur principe utilité inévitable un organe permanent international;
+traduire en actes les résolutions des Congrès; comme la lutte
+devient de plus en plus acharnée de la part de l'Internationale des capitalistes, il est urgent d'organiser l'Internationale du prolétariat; agiter les masses profondes; propagande gigantesque; faire dominer la volonté du prolétariat;
 
-[p. 51] organe permanent; première obligation, comité meilleure ;
+[p. 51] organe permanent; première obligation, comité meilleure
 
 organisation des Congrès; bon travail; facilités aux délégués; exécuter les résolutions; formulera ordre du jour
 des Congrès; demandera rapports, sur chaque question, à
@@ -1834,13 +1795,13 @@ très différents; était le rêve de quelques penseurs et non
 point une réalité vivante; comparaison bizarre; embryon
 organisation plus puissante que tâcherons créer; résolution
 
-2 formulée à l'unanimité des membres de la première commission; texte; autre comparaison; littérature; la question
+formulée à l'unanimité des membres de la première commission; texte; autre comparaison; littérature; la question
 d'argent; longues discussions; dix mille francs; dix pays;
 dix pays à huit cents francs; dix pays à deux cents francs;
 Smith; absolument insuflisant; il faudrait cent mille ou
 même cinq cent mille; on peut facilement arriver à réunir
 cette somme; toutes les personnes qui sont socialistes se
-disent internationalistes; eh bien, il sufhirait de demander
+disent internationalistes; eh bien, il suffirait de demander
 à chaque personne voulant adhérer à une organisation
 socialiste quelconque de verser avant toute cotisation celle
 de dix centimes pour le comité international; comme les
@@ -1848,54 +1809,51 @@ organisations comprennent déjà en France plusieurs centaines de mille adhéren
 socialistes en Europe, avec dix centimes par année et par
 personne, on arriverait à réunir des sommes considérables; Anseele; ne pas perdre trop de temps; proposition
 de classement; principe, somme, pays; Wagner; scinder
-le travail; principe; dix mille francs, trop minime; cent À
+le travail; principe; dix mille francs, trop minime; cent
 mille ou cinq cent mille, exagérée; cinquante mille; que
 chaque organisation vote une somme de tant; Van Xol;
 on ne peut guère demander un supplément de cotisation à
 
 [p. 52] tous les membres adhérents aux organisations économiques
 et politiques; je crois qu'en demandant trop on n'obtiendra
-6 rien;
+rien;
 nable qui peut suffire pour la rémunération du secré- à
 taire, pour les frais de locaux qui seront très petits, de
 traduction et de correspondance, ainsi que pour les
 imprimés, qui pourront être payés aussi par les organi-
 dix ou douze mille francs seront suflisants; Quelch;
 principe d'abord; Andrea Costa; met aux voix principe;
-à adopté à l'unanimité; Andrea Costa; proposition Smith;
-À dix mille francs pour arriver le plus tôt possible à cent
-mA mille en organisant des cotisations régulières dans les
-5 organisations syndicales et politiques socialistes de chaque
-‘Ya pays; Hyndman; chiffre de la commission; toujours loisible
-augmenter les dépenses si les ressources dépassent les préviF sions; Bonnevial; on arriverait à réunir les sommes de la
-ne proposition Smith; plus facilement cinquante-deux fois
-du deux sous que trois francs d'un coup; quêtes; ce serait une
+adopté à l'unanimité; Andrea Costa; proposition Smith;
+dix mille francs pour arriver le plus tôt possible à cent
+mille en organisant des cotisations régulières dans les
+organisations syndicales et politiques socialistes de chaque
+pays; Hyndman; chiffre de la commission; toujours loisible
+augmenter les dépenses si les ressources dépassent les prévisions; Bonnevial; on arriverait à réunir les sommes de la
+proposition Smith; plus facilement cinquante-deux fois
+deux sous que trois francs d'un coup; quêtes; ce serait une
 honte de constater que dans le monde entier, socialiste, on
-À 5 ne peut pas trouver cent mille francs; ce serait un aveu
-3 pénible à faire; un délégué; — la clôture;. Enrico Ferri;
-À président de la première commission; il faut distinguer entre les envolées platoniques et les réalisations
+ne peut pas trouver cent mille francs; ce serait un aveu
+pénible à faire; un délégué; — la clôture;. Enrico Ferri;
+président de la première commission; il faut distinguer entre les envolées platoniques et les réalisations
 pratiques; par caisses nationales; et les dix mille francs
-7 demandés deviendront ainsi cinq cent mille francs;
+demandés deviendront ainsi cinq cent mille francs;
 ne Wurm; on ne peut pas obliger les différentes nationalités
 à s'engager à fournir une cotisation prévue d'une certaine
 manière; on ne peut pas s'engager notamment pour le
-À compte des syndicats, surtout pour l'Allemagne où les
-44 syndicats ne peuvent pas faire action commune avec le
-à parti politique; il faut voter le principe d'une certaine
+compte des syndicats, surtout pour l'Allemagne où les
+syndicats ne peuvent pas faire action commune avec le
+parti politique; il faut voter le principe d'une certaine
 somme à fournir par les diverses nationalités; qu'ensuite
 celles-ci soient libres de réclamer de leurs adhérents la
-, cotisation nécessaire comme elles l'entendront, et de la
-1 façon qui conviendra au pays; Van Kol; entendu; chaque
-te. nation sera libre de trouver les moyens les plus propres à
+cotisation nécessaire comme elles l'entendront, et de la
+façon qui conviendra au pays; Van Kol; entendu; chaque
+nation sera libre de trouver les moyens les plus propres à
 procurer l'obole à laquelle elle se sera engagée; dix mille
-à francs n'engage que les organisations politiques; Andrea
+francs n'engage que les organisations politiques; Andrea
 A Costa; aux voix proposition commission, à l'unanimité dix
-À mille francs; adopté à unanimité; Andrea Costa; où siégera le Comité international; yndman; honneur de pro-
-À poser Maison du Peuple de Bruxelles; Belgique pays neutre
-2 facilement accessible à tous; Maison du Peuple excellente
-organisation, imprimerie, éviter certains frais; heureux ,
-
-,
+mille francs; adopté à unanimité; Andrea Costa; où siégera le Comité international; Hyndman; honneur de proposer Maison du Peuple de Bruxelles; Belgique pays neutre
+facilement accessible à tous; Maison du Peuple excellente
+organisation, imprimerie, éviter certains frais; heureux
 
 [p. 53] témoignage de sympathie vaillants camarades belges;
 Andrea Costa; par acclamation; adopté par acclamation;
@@ -1930,39 +1888,35 @@ plus effrénés sous le masque de l'humanité; au Reichstag
 
 [p. 54] les socialistes et les crédits maritimes; on leur dit: vous
 êtes des sans-patrie; vous refusez les millions nécessaires
-à la grandeur de l'Allemagne; les députés socialistes franRU: çais les voteraient!... eh bien! il faut que, dans tous les
-à pays, il y ait une entente interparlementaire, afin que, tou-
-à jours et partout, la conduite des députés socialistes soit la
+à la grandeur de l'Allemagne; les députés socialistes français les voteraient!... eh bien! il faut que, dans tous les
+pays, il y ait une entente interparlementaire, afin que, toujours et partout, la conduite des députés socialistes soit la
 même et qu'ils répondent: pas un sou, pas un soldat!
-hr, même accord durée du travail; économique et politique;
-“#4 proposition; adoptée; Vandervelde; une proposition; réso-
-à lution dont Vinck avait pris initiative au Congrès intercl national étudiants socialistes; une bibliothèque du sociaDr lisme; archives internationales; d'accord avec Ferri, Costa,
-; Hyndman, Singer, et, j'en suis convaincu, de nombreux
+même accord durée du travail; économique et politique;
+proposition; adoptée; Vandervelde; une proposition; résolution dont Vinck avait pris initiative au Congrès international étudiants socialistes; une bibliothèque du socialisme; archives internationales; d'accord avec Ferri, Costa,
+Hyndman, Singer, et, j'en suis convaincu, de nombreux
 FAGTER amis parmi les camarades français, cette résolution;
 texte; adopté;
 Séance de l'après-midi; même bureau; Tessart; seul
 délégué hongrois; ouvriers socialistes aussi pauvres et
 Du) persécutés que dans aucun pays; déposé un rapport.
 imprimé sur mouvement socialiste hongrois; centaines de
-ect militants fusillés ou encore en prison; fortes amendes;
+militants fusillés ou encore en prison; fortes amendes;
 situation très difficile; nulle part pauvreté plus écrasante;
-40 4 ne pouvons nous engager pour le moment à contribuer aux
-: frais; conflits au sein du prolétariat lui-même; agents de
-2 division gouvernementaux; discréditent même le mouveNe ment à l'étranger; appel plus particulier aux socialistes
+ne pouvons nous engager pour le moment à contribuer aux
+frais; conflits au sein du prolétariat lui-même; agents de
+division gouvernementaux; discréditent même le mouvement à l'étranger; appel plus particulier aux socialistes
 A permanent; Furnémont; une lettre au citoyen Gérault-
 ) Richard, adressée du club ‘internationaliste de Sydney;
-20 texte de cette lettre; Andrea Costa; un nouveau délégué
+texte de cette lettre; Andrea Costa; un nouveau délégué
 italien; section italienne portée à quinze; Furnémont; il
 ne faut pas, en entrant sur ce terrain pratique, qui doit
 nous conduire à de nouvelles réalisations, que nous
 oubliions notre idéal révolutionnaire et que nous oubliions
-1 les commémorations qui nous sont sacrées; vendredi pro-
-{ee chain au Père-Lachaise, devant le mur des Fédérés;
-couronnes d'immortelles rouges; par souscription intern nationale: vive la Commune; Andrea Costa; accepté par
-13 acclamations; Wurm; rapport sur première question ordre
+les commémorations qui nous sont sacrées; vendredi prochain au Père-Lachaise, devant le mur des Fédérés;
+couronnes d'immortelles rouges; par souscription internationale; vive la Commune; Andrea Costa; accepté par
+acclamations; Wurm; rapport sur première question ordre
 
-; [p. 55] du jour examinée par deuxième commission législation internationale du travait pañ la limitation de la journée de tra- Le
-vail; Wurm; la commission s'associe à la résolution prise
+[p. 55] du jour examinée par deuxième commission législation internationale du travait pañ la limitation de la journée de travail; Wurm; la commission s'associe à la résolution prise
 par Congrès précédents; journée légale de huit heures;:
 mais provisoirement peut légiférer sur journée plus longue;
 par les luttes politiques et syndicales réunies; texte de la
@@ -1977,11 +1931,11 @@ les libertés politiques et économiques suivraient; principe
 égalité sociale des sexes; protection plus large, plus
 efficace pour la femme que pour l'homme; parce que la
 femme se trouve vis-à-vis de l'homme dans une situation
-à inférieure, quant à sa position légale, elle est plus que
+inférieure, quant à sa position légale, elle est plus que
 l'homme sujette à l'exploitation capitaliste. Par le travail
-- industriel, en conquérant sa liberté économique, elle a seulement changé de maître: au lieu de la férule du mari, elle
+industriel, en conquérant sa liberté économique, elle a seulement changé de maître: au lieu de la férule du mari, elle
 est tombée sous le joug honteux du capitalisme, qui l'exploite plus durement encore, dans sa modestie et son
-amour maternel; par une protection législative eflicace, on
+amour maternel; par une protection législative efficace, on
 rendrait la femme consciente de soi-même, de ses devoirs
 et de ses droits humains; plus la protection sera grande,
 plus la conscience de la femme et la force de remplir tous
@@ -1992,43 +1946,41 @@ entière, parce qu'on empêche la femme d'entrer en concurrence déloyale avec l
 besoin d'une autre génération pour que le prolétariat
 recueille les fruits du mouvement qu'il a commencé contre
 l'exploitation capitaliste; pour qu'il puisse remplir le grand
-4 rôle historique de l'émancipation de la classe ouvrière et
+rôle historique de l'émancipation de la classe ouvrière et
 de toute l'humanité, il faut prolétariat sain de corps et
-d'esprit et beau de caractère; or. la femme courbée sousle
+d'esprit et beau de caractère; or. la femme courbée sous le
 joug économique et capitaliste ne peut donner naissance à
 des enfants qui soient forts et prêts pour cette noble lutte;
 c'est pour cela que nous ne demandons pas seulement la
 
 [p. 56] protection législative au point de vue des heures de travail,
-mais une protection eflicace au point de vue de la liberté
+mais une protection efficace au point de vue de la liberté
 syndicale; nous demandons que la loi ne reste pas lettre
-: morte à cet égard; ces desiderata ont été déjà énoncés et
+morte à cet égard; ces desiderata ont été déjà énoncés et
 votés par plusieurs Congrès nationaux et internationaux;
-A nous demandons leur mise en vigueur, car ils contribue1 ront à la victoire définitive du prolétariat tout entier, en
-Le assurant la protection de la femme travailleuse; Champy;
+nous demandons leur mise en vigueur, car ils contribueront à la victoire définitive du prolétariat tout entier, en
+assurant la protection de la femme travailleuse; Champy;
 par machinisme et science on peut arriver à produire
-: autant en huit heures qu'en dix heures; de dix à huit,
-comme de douze à dix; grands exemples donnés en sieurs pays; si même produit moins, tant mieux; dimi-
-14 urgentes; encore treize, quatorze et quinze heures; syn-
-: dicat; bavardage; en 1870; impatience du public; un
-sai récent congrès bourgeois; pour la réglementation interF nationale du travail; limitation et syndicats; plusieurs délégués demandent la limitation de la durée des discours;
-minutes; mise aux voix; adoptée à l'unanimité; Andrea
+autant en huit heures qu'en dix heures; de dix à huit,
+comme de douze à dix; grands exemples donnés en plusieurs pays; si même produit moins, tant mieux; dimi-
+14 urgentes; encore treize, quatorze et quinze heures; syndicat; bavardage; en 1870; impatience du public; un
+récent congrès bourgeois; pour la réglementation internationale du travail; limitation et syndicats; plusieurs délégués demandent la limitation de la durée des discours;
+Andréa Costa; inutile; pourtant motion limitant à dix minutes; mise aux voix; adoptée à l'unanimité; Andrea
 Le Costa; met aux voix résolution de la commission; adoptée
 à l'unanimité; Andrea Costa; Gheude; rapporteur de la
-À deuxième commission; minimum de salaire; dans les divers
-1" pays; discussion commission assez animée; un peu
+deuxième commission; minimum de salaire; dans les divers
+pays; discussion commission assez animée; un peu
 108 embrouillée; deux courants; courant anglais pour fixation
 légale; courant allemand contre fixation légale; ni socialiste; ni pratiquement possible; d'accord sur formule spéciale; syndicats fortement organisés; autre divergence
-; entre majorité et délégués allemands; nécessités de l'exis-
-; tence envisagées de la façon la plus large; moyens doivent
+entre majorité et délégués allemands; nécessités de l'existence envisagées de la façon la plus large; moyens doivent
 logiquement différer suivant les nations; même régions
-: diverses d'un même pays; pression sur tous pouvoirs
+diverses d'un même pays; pression sur tous pouvoirs
 publics; payé directement; inséré aux cahiers des charges;
 texte de la résolution; Molkenbuhr; l'Etat ne peut pas
 régler cette question; ni par la voie internationale; le
-: maximum à Paris pendant la Révolution française; non
+maximum à Paris pendant la Révolution française; non
 réussi; encore moins en situation de réussir, parce que nous
-il n'aurions même pas de puissance pour fixer des prix quelconques; nous ne pouvons pas arriver à fixer partout à la
+n'aurions même pas de puissance pour fixer des prix quelconques; nous ne pouvons pas arriver à fixer partout à la
 
 [p. 57] fois un salaire minimum, puisque nous ne pouvons pas
 exercer de pression sur le prix des choses nécessaires; la
@@ -2062,37 +2014,32 @@ porte; parole au rapporteur dixième commission, Premier
 Mai; Boemelburg; maintenir décisions Congrès internationaux antérieurs; texte de la résolution; unanimité;
 outre, deux nationalités ont demandé Fête obligatoire;
 majorité d'avis impossible; faudrait des organisations [p. 58] syndicales ouvrières fortes et bien constituées; une bonne
-194 conception de cette manifestation; en attendant, démonset tration plus énergique, plus efficace et plus générale dans
-4 tous pays; propagande très active pour la réduction des,
-1 heures de travail; Journoud\; la section française était une
-15 des deux qui demandaient un engagement ferme pour
+194 conception de cette manifestation; en attendant, démonstration plus énergique, plus efficace et plus générale dans
+tous pays; propagande très active pour la réduction des,
+heures de travail; Journoud\; la section française était une
+des deux qui demandaient un engagement ferme pour
 lobligation; réclamation des cahiers de revendications
-5) d'un peuple à son gouvernement; fête du travail, des travailleurs; chaque nation ses revendications les plus légi-
-“48 times et les plus urgentes, au besoin suffrage universel;
-4 sur obligation, récusés, car dans certaines nations le chô-
-DIE mage général, le premier mai, est interdit et comporte à taines pénalités; appel vibrant; Andrea Costa; met aux
-84 voix; adoptée à l'unanimité; Ellenbogen; troisième com-,
-mission; question résolue à tous les Congrès antérieurs;
-un autrefois, du temps des anarchistes et des anciens trade-
-ER. unionistes; points acquis; quelques principes fondamentaux; tâche principale rendre le prolétariat conscient de
-? ses revendications de classe par un travail lent, patient et
-We" pénible; nul sentimentalisme; ce travail ferait cesser relles personnelles; montrerait nécessité unité de pensée
-:\08te chez les prolétaires; moyens adaptés aux nationalités;
+d'un peuple à son gouvernement; fête du travail, des travailleurs; chaque nation ses revendications les plus légitimes et les plus urgentes, au besoin suffrage universel;
+sur obligation, récusés, car dans certaines nations le chômage général, le premier mai, est interdit et comporte certaines pénalités; appel vibrant; Andrea Costa; met aux
+voix; adoptée à l'unanimité; Ellenbogen; troisième commission; question résolue à tous les Congrès antérieurs;
+autrefois, du temps des anarchistes et des anciens tradeunionistes; points acquis; quelques principes fondamentaux; tâche principale rendre le prolétariat conscient de
+ses revendications de classe par un travail lent, patient et
+pénible; nul sentimentalisme; ce travail ferait cesser querelles personnelles; montrerait nécessité unité de pensée
+chez les prolétaires; moyens adaptés aux nationalités;
 accentuera encore le rôle déjà important des coopératives;
-20. processus de développement; résolution de la commission;
+processus de développement; résolution de la commission;
 texte; unanimité; autre texte; majorité; droit de coalition
 pour ouvriers étrangers; Harriman; deux courants améri-
 22000 cains; hors du mouvement syndical américain; dans le
-A mouvement syndical américain; quelle qu'en soit la corne ruption; Jean Bertrand; une motion d'ordre; résolutions
-DEN: trop anodines; Andrea Costa; rappel; Jean Bertrand;
-1 1 imprimées et distribuées; une voix; Furnémont; alors la
-Den caisse du Congrès; une voix; Andrea Costa; raisonnable,
-‘he mais on n'a pas le sou; une poix; une quête à la porte;
+mouvement syndical américain; quelle qu'en soit la corruption; Jean Bertrand; une motion d'ordre; résolutions
+trop anodines; Andrea Costa; rappel; Jean Bertrand;
+imprimées et distribuées; une voix; Furnémont; alors la
+caisse du Congrès; une voix; Andrea Costa; raisonnable,
+mais on n'a pas le sou; une voix; une quête à la porte;
 1108 protestations; Delory;; Andrea Costa; Delory; la presse;
-ESS Andrea Costa; n'accepte pas cette proposition; si un Con-!
-1/30 grès socialiste international n'a pas les moyens de faire
+ESS Andrea Costa; n'accepte pas cette proposition; si un Con-! grès socialiste international n'a pas les moyens de faire
 publier ses résolutions, je vous demande qui est-ce qui le
-ne. fera; Vandervelde; un de nos camarades français, dévoue-
+fera; Vandervelde; un de nos camarades français, dévoue-
 à 5 ment infatigable connu de tous, à la disposition du Congrès;:
 
 [p. 59] mais je crois interpréter les sentiments du bureau tout
@@ -2105,7 +2052,7 @@ et exclamations diverses)
 
 une voix; protestation;
 Andrea Costa; une proposition qui conciliera tout; de
-Delory; prêt à remettre entre les mains du bureau, au nom À
+Delory; prêt à remettre entre les mains du bureau, au nom
 de la Fédération du Nord, la somme nécessaire pour
 imprimer les résolutions; Andrea Costa; la parole à Ebers;
 Ebers; protestations contre sévérité de Vandervelde; la
@@ -2117,8 +2064,7 @@ Vandervelde; ordre du jour ainsi fixé; terminer discussion
 commencée hier; puis discussion rapport neuvième commission alliances politiques et participation éventuelle
 d'un socialiste à un ministère bourgeois; sur mode de
 votation, bureau unanime; à chacune des nationalités
-deux suffrages; malheureusement, aux nationalités irré-
-ductiblement divisées en deux fractions, chacune de ces
+deux suffrages; malheureusement, aux nationalités irréductiblement divisées en deux fractions, chacune de ces
 fractions un suffrage; la sanction de ces divisions sera
 donc de neutraliser dans le vote l'opinion de pareils pays;
 groupes; les guesdistes étaient alors les alliés de Jaurès contre les
@@ -2137,46 +2083,45 @@ manque de fraternité, mais bien un manque d'organisation, qui trouve son excuse
 presque simultanément deux Congrès importants: arrêté
 hier que manifestation au mur des Fédérés vendredi huit
 
-1 [p. 60] heures et demie; communion de nos sentiments révolutionnaires;
+[p. 60] heures et demie; communion de nos sentiments révolutionnaires;
 aurait lieu vendredi prochain, à huit heures et demie;
 ce rendez-vous groupera certainement militants
-ï de toutes les fractions et de toutes les nationalités; Furné-
-a mont; le secrétaire de la Fédération des travailleurs
-À socialistes belges se tient à la disposition des délégués des
-À autres nationalités pour leur fournir des renseignements
-(4 sur l'industrie textile, les cuirs et peaux, pour l'industrie
-34 verrière, etc., afin d'établir des relations internationales à
-Est cet égard; il s'excuse d'avertir que les renseignements
-8 qu'il pourra fournir seront moins intéressants et moins
+de toutes les fractions et de toutes les nationalités; Furnémont; le secrétaire de la Fédération des travailleurs
+socialistes belges se tient à la disposition des délégués des
+autres nationalités pour leur fournir des renseignements
+sur l'industrie textile, les cuirs et peaux, pour l'industrie
+verrière, etc., afin d'établir des relations internationales à
+cet égard; il s'excuse d'avertir que les renseignements
+qu'il pourra fournir seront moins intéressants et moins
 BAUr: complets que ceux qu'il pourra obtenir en échange; les
-o ouvriers verriers belges soutiennent en ce moment une
+ouvriers verriers belges soutiennent en ce moment une
 grève formidable en faveur du droit de se syndiquer libre-
 à 4 ment; ils ont épuisé une grande partie de leurs ressources
-L. et ils demandent que le prolétariat universel leur vienne
-+00 en aide dans cette lutte; un télégramme des socialistes
+et ils demandent que le prolétariat universel leur vienne
+en aide dans cette lutte; un télégramme des socialistes
 arméniens résidant à Genève;
 leur salut cordial au Congrès de la classe ouvrière des
 deux mondes, laquelle seule, en détruisant le système capi-
 dans le monde l'égalité, la liberté et la fraternité.
 
 un autre, des groupements
-(8 socialistes et des syndicats de Saint-Quentin; Vandervelde;
-Ê donne la parole au rapporteur de la troisième commission;
+socialistes et des syndicats de Saint-Quentin; Vandervelde;
+donne la parole au rapporteur de la troisième commission;
 Ellenbogen; objections délégués français provoquées par
 un malentendu; mauvaise traduction du texte allemand;
-Me À il faut combiner les différents moyens; action politique, le
-É suffrage universel et l'organisation de la classe ouvrière en
-Le groupes politiques, syndicats, coopératives, caisses de
-bre secours, cercles d'art et d'éducation, etc.; résolution votée
+il faut combiner les différents moyens; action politique, le
+suffrage universel et l'organisation de la classe ouvrière en
+groupes politiques, syndicats, coopératives, caisses de
+secours, cercles d'art et d'éducation, etc.; résolution votée
 par commission à l'unanimité, citoyens français compris,
 et c'est Lafargue qui a fait ressortir qu'il fallait prendre
-3 une résolution où il n'y eüt pas de différence d'opinion
+une résolution où il n'y eût pas de différence d'opinion
 quant aux moyens; remis à la neuvième question;
 Lafargue; plusieurs sorties; à vous décider sur le texte
 seul; commission unanime; non un congrès de principes,
 comme la première Internationale; aujourd'hui partis organisés toute Europe et monde entier; en commun points
 acquis pour une doctrine générale internationale; d'où
-En écarté questions qui divisent; pour vote unanime; écarté
+écarté questions qui divisent; pour vote unanime; écarté
 question Bernstein; coopération; un membre a dit qu'elle
 était un moyen d'expropriation capitaliste; eh bien, le
 délégué belge lui a répondu: nous, qui pratiquons la
@@ -2220,28 +2165,26 @@ vice de forme; inadmissible; amendement rejeté; Vandervelde; résolution adopt�
 
 [p. 62] Adler préside; Vandervelde rapporteur pour la majorité
 neuvième commission; Enrico Ferri minorité;
-TR) velde; le plus objectivement possible résumé du débat et
+Vandervelde; le plus objectivement possible résumé du débat et
 résolutions; projets et résolutions, notamment Jules Guesde,
 Enrico Ferri, Karl Kautsky; projet de résolution Kautsky
 a servi de base au débat; deux questions distinctes;
-4 alliances et coalitions; participation éventuelle d'un socia-
-: liste à un gouvernement bourgeois; alliances, débat extrémement bref; continuation et confirmation discussions
+alliances et coalitions; participation éventuelle d'un socialiste à un gouvernement bourgeois; alliances, débat extrémement bref; continuation et confirmation discussions
 Congrès internationaux antérieurs; commission unanime ;
 pour texte Parti Ouvrier Français récent congrès d'Ivry;
 lecture du texte; la lutte de classe interdit toute espèce
-“4 d'alliance; mais elle n'interdit pas les coalitions; mais
-80 minima et sanctionnées régulièrement; sans confusion de
+d'alliance; mais elle n'interdit pas les coalitions; mais
+minima et sanctionnées régulièrement; sans confusion de
 programme et de tactique; explication de ce texte; une
-ANS comparaison de Enrico Ferri; exemples de coalitions jus-
-: tifiées; en Italie défense de la liberté; en France défense
-4 des droits de la personnalité humaine; en Belgique le
-suffrage universel; aussi en Autriche; done circonstances
+comparaison de Enrico Ferri; exemples de coalitions justifiées; en Italie défense de la liberté; en France défense
+des droits de la personnalité humaine; en Belgique le
+suffrage universel; aussi en Autriche; donc circonstances
 nécessairement exceptionnelles et temporaires; deuxième
-AU question, quant à moi, d'intérêt local et secondaire; si un
-Le socialiste isolé peut, dans certaines circonstances, entrer
+question, quant à moi, d'intérêt local et secondaire; si un
+socialiste isolé peut, dans certaines circonstances, entrer
 dans un gouvernement bourgeois; non même unanimité;
-7 résolution Kautsky;résolution Ferriet Guesde; deuxième, inNN terdiction formelle et absolue; texte de la première; savante
-consultation théorique d'un des hommes que la socialFt] démocratie s'honore le plus de compter dans ses rangs;
+résolution Kautsky; résolution Ferri et Guesde; deuxième, interdiction formelle et absolue; texte de la première; savante
+consultation théorique d'un des hommes que la socialdémocratie s'honore le plus de compter dans ses rangs;
 
 pouvoir politique par le prolétariat ne peut être le résultat
 d'un coup de main, mais bien d'un long et pénible travail
@@ -2254,21 +2197,21 @@ il ne peut être conquis
 normal de la conquête du pouvoir politique, mais seule- à
 ment comme un expédient forcé, transitoire et exceptionnel.
 Si dans un cas particulier, la situation politique nécessite :
-question de tactique et non de principe; le Congrès interFRS national n'a point à se prononcer sur ce point; violentes
-de. protestations à gauche; Vandervelde; défend sa fonction;
-A suite et fin du texte; que le ministre socialiste reste dataire de son Parti; tout le Parti; amendement Plekhanoff
+question de tactique et non de principe; le Congrès international n'a point à se prononcer sur ce point; violentes
+protestations à gauche; Vandervelde; défend sa fonction;
+suite et fin du texte; que le ministre socialiste reste mandataire de son Parti; tout le Parti; amendement Plekhanoff
 1138. et Jaurès; résolution Kautsky, ainsi amendée, dans la comPINS mission votée par vingt-quatre voix contre quatre; grandes
-1 nuances d'opinion; sentiment personnel; majorité de la
+nuances d'opinion; sentiment personnel; majorité de la
 majorité; alliances et coalitions; elles sont toujours un
 mal; mais elles sont parfois un mal nécessaire; ni 4 damnation, ni approbation tacites de la tactique suivie par
-a. certains de nos camarades français; ce que nous dirions
+certains de nos camarades français; ce que nous dirions
 
 [p. 63] dans un Congrès national français; contre Millerand; pour a
-Millerand; le Congrès international n'est pas une Cour de à
+Millerand; le Congrès international n'est pas une Cour de
 justice et d'arbitrage, destinée à prononcer des condamnations, des flétrissures et à lancer des décrets d'excommunication; au contraire un rôle de pacification, de conciliation
 et de tolérance; fermeté inébranlable, questions de principe;
 liberté complète d'action chacune des nationalités, questions
-tactiques; question accessoire et secondaire; question de
+tactiques; or question accessoire et secondaire; question de
 tactique et non de principe; sans passion, sans inutile
 colère; sauf en France, intérêt académique et platonique;;
 thèse guesdiste ; participation aux fonctions électives ; nulle
@@ -2277,7 +2220,7 @@ des différences, mais situations non fondamentalement et essentiellement distin
 parlementaire; ministre aussi bien délégué; mais mandataire, contrôlé, soumis à la juridiction du Parti, organisé; un
 mot de Auer; mandat toujours révocable; expédient; grande
 majorité du parti; gage d'apaisement; par esprit de conciliation résolution Kautsky; question des alliances fondamentale; question de la participation, d'après Jaurès luimême, épisodique; non importante; le portefeuille socialiste ne pèsera jamais bien lourd dans la balance entre la
-- classe ouvrière et la classe capitaliste; le jour où pareille
+classe ouvrière et la classe capitaliste; le jour où pareille
 question disparaîtra de l'ordre du jour des Congrès socialistes français, un soulagement pour le prolétariat universel; la lutte de classe bien autre chose que des batailles
 de couloirs ou des conquêtes de portefeuilles; c'est une
 lutte de tous les instants, par tous les moyens pacifiques
@@ -2289,35 +2232,33 @@ Séance de l'après-midi; même bureau; Vandervelde préside; Ferri; officiellem
 facéties; compte rendu commission; participation tout à
 fait défendue en principe, mais tout à fait permise en
 tactique; voté en commission; majorité; puis unanimité défense presque absolue des alliances; résolution
-63,
 
-[p. 64] Italie, battu au Congrès national de Rome; battu aujourj d'hui; mais tous des socialistes et des frères; des majorités et des minorités; ni des vainqueurs, ni des vaincus;
-si rapporteur de l'unanimité; balancement de la proposi4 tion Kautsky; état d'âme socialiste; traversons une phase
-11 décisive du développement et de l'évolution du grand
+[p. 64] Italie, battu au Congrès national de Rome; battu aujourd'hui; mais tous des socialistes et des frères; des majorités et des minorités; ni des vainqueurs, ni des vaincus;
+rapporteur de l'unanimité; balancement de la proposition Kautsky; état d'âme socialiste; traversons une phase
+décisive du développement et de l'évolution du grand
 parti socialiste international; en France, cas Millerand ;
-à en Italie, tactique autonome; en Allemagne, résolution
+en Italie, tactique autonome; en Allemagne, résolution
 Bebel, participation aux résolutions du Landtag; serait
-5 inutile d'avoir fait des milliers de kilomètres pour
-En, venir à Paris aux assises internationales du socialisme
-4; et pour y prendre une résolution à l'instar de Poncene Pilate qui va se laver les mains...; cas individuel, person138 nel Millerand n'intéresse pas le socialisme international;
+inutile d'avoir fait des milliers de kilomètres pour
+venir à Paris aux assises internationales du socialisme
+et pour y prendre une résolution à l'instar de Poncene Pilate qui va se laver les mains...; cas individuel, personnel Millerand n'intéresse pas le socialisme international;
 mais un cas général dont n'est que le symptôme et l'effet;
-à comparaison poétique; comment refuser au prolétariat
+comparaison poétique; comment refuser au prolétariat
 100 une règle, une boussole pour orienter sa conscience de
 classe; les cas personnels écartés, la même situation
-FRE existe partout, Italie moins retentissant; Turati et moi,
+existe partout, Italie moins retentissant; Turati et moi,
 comme Jaurès et Guesde, sauf qu'en Italie avons dépassé la
 phase personnaliste; éloge du Parti Ouvrier Français; mais
-YPa un peu immobiles certaine formule schématique non
+un peu immobiles certaine formule schématique non
 ‘marxisme théorique mais surtout une interprétation dogmatique des disciples de Karl Marx; en France un autre
 courant, tout aussi socialiste; organisation économique du
-‘#3 prolétariat par organisation politique et électorale; droit;
+prolétariat par organisation politique et électorale; droit;
 a affaire Dreyfus; Parti Ouvrier Français contre esprit de
-de. malonisme; contre-partie; Jaurès; consultation internatioLAN nale de La Petite République; mérites et fautes des deux
-;. 8 côtés; sommes des hommes faillibles; union, entente, unité;
-Dee comparaisons; métaphores; la bourgeoisie se défend
-ne: d'abord par raillerïe et la calomnie; puis par la persé-
-4 cution; enfin par la tentation et l'apprivoisement; compaHa raison; un mot de Guesde; c'est une crise de croissance du
-D. parti socialiste international... l'année dernière, Bernstein
+de. malonisme; contre-partie; Jaurès; consultation internationale de La Petite République; mérites et fautes des deux
+côtés; sommes des hommes faillibles; union, entente, unité;
+comparaisons; métaphores; la bourgeoisie se défend
+d'abord par la raillerie et la calomnie; puis par la persécution; enfin par la tentation et l'apprivoisement; compaHa raison; un mot de Guesde; c'est une crise de croissance du
+parti socialiste international... l'année dernière, Bernstein
 Le 3 a dit: tout est dans le mouvement, rien n'est dans le but
 à final; une autre camarade allemande, Rosa Luxemburg, a
 dit: rien n'est dans le mouvement, tout est dans le but
@@ -2325,7 +2266,7 @@ final; Liebknecht a dit enfin: l'essentiel, c'est le but final;
 
 [p. 65] mais il faut le mouvement pour s'approcher; participation
 aux élections du Landtag; il y a deux ou trois ans défendues; il y a une quinzaine de jours, à Mayence, Bebel, le;
-frère d'armes de Liebknecht, a proposé une résolution qui pau"
+frère d'armes de Liebknecht, a proposé une résolution qui
 a été approuvée par la majorité, qui non seulement permet, mais rend obligatoire la participation au Landtag;
 ce n'est pas la faute de Jaurès s'il personnifie ce courant du
 mouvement pour atteindre le but final; ce n'est pas la
@@ -2356,38 +2297,36 @@ ne et non de principe, dit la motion Xautsky, alors que je
 la tactique et les
 
 [p. 66] principes ne sont que le droit et le revers de la même
-44 médaille; on ne peut pas avoir une tactique bourgeoise
-ble avec des principes socialistes; la minorité de la commis-
-É À sion admet donc la règle de la motion Kautsky; mais
+médaille; on ne peut pas avoir une tactique bourgeoise
+avec des principes socialistes; la minorité de la commission admet donc la règle de la motion Kautsky; mais
 n'admet pas ses exceptions en caoutchouc, qui ne seront
-1560 jamais un obstacle pour que la tactique soit en contradic1 tion avec les principes; la majorité de la commission, se
-set trouvant dans cet état d'âme qui se reflète dans le monde
+1560 jamais un obstacle pour que la tactique soit en contradiction avec les principes; la majorité de la commission, se
+trouvant dans cet état d'âme qui se reflète dans le monde
 international, a voté la motion Kautsky; mais, comme si
-1 pie elle avait voté l'usage d'un poison pour l'organisme socia16 liste, elle a tout de suite voté le contrepoison avec la réso-
-; lution Guesde, qui interdit les alliances; pourtant, est-ce
-È que la participation d'un ministre à un gouvernement
+elle avait voté l'usage d'un poison pour l'organisme socialiste, elle a tout de suite voté le contrepoison avec la résolution Guesde, qui interdit les alliances; pourtant, est-ce
+que la participation d'un ministre à un gouvernement
 bourgeois est possible sans qu'il y ait une coalition avec
-Re: une fraction bourgeoise? évidemment non; un socialiste -
-4% peut devenir maire d'une commune, lorsqu'il y a une
-sal majorité socialiste dans le conseil communal; il peut
-EN arriver qu'il soit maire d'une commune et porte-drapeau
+une fraction bourgeoise? évidemment non; un socialiste
+peut devenir maire d'une commune, lorsqu'il y a une
+majorité socialiste dans le conseil communal; il peut
+arriver qu'il soit maire d'une commune et porte-drapeau
 2 ae) du parti socialiste sans qu'il y ait aucune alliance; mais
-en. pour le ministre, est-ce que cela peut arriver? je crois
-FAN qu'une fois qu'on admet la possibilité, soit-elle transitoire
+pour le ministre, est-ce que cela peut arriver? je crois
+qu'une fois qu'on admet la possibilité, soit-elle transitoire
 et exceptionnelle, de l'entrée d'un ministre socialiste dans
 ARMES un gouvernement ou d'un maire socialiste dans une
 2008 municipalité où la majorité ne soit pas socialiste, on
 vient à contredire le principe de l'interdiction des alliances
 avec une fraction de la bourgeoisie; c'est pour cela
-3 que j'avais proposé, moi, une motion devant le Congrès
-STAR national de Rome, interdisant d'une façon absolue la parLE ticipation au pouvoir politique ou au pouvoir municipal
+que j'avais proposé, moi, une motion devant le Congrès
+national de Rome, interdisant d'une façon absolue la parLE ticipation au pouvoir politique ou au pouvoir municipal
 sans qu'il y ait majorité des socialistes. comme le disait
-notre ami Vandervelde, ce serait le prolétariat qui s'empa4t rerait de la maison et qui dirait à la bourgeoisie: allezsi 104 vous-en! je crois que la parole a trahi la pensée de notre
-15: ami, qui connaït si bien l'esprit de notre parti socialiste:.
-HER lorsque le prolétariat se sera emparé de la société humaine,
-a a. il va chassera pas la bourgeoisie et il ne mettra personne à
+notre ami Vandervelde, ce serait le prolétariat qui s'emparerait de la maison et qui dirait à la bourgeoisie: allezsi 104 vous-en! je crois que la parole a trahi la pensée de notre
+ami, qui connaît si bien l'esprit de notre parti socialiste:
+lorsque le prolétariat se sera emparé de la société humaine,
+il va chassera pas la bourgeoisie et il ne mettra personne à
 la porte; le socialisme poursuit la lutte de classe au nom des
-QE: travailleurs mais pour la rédemption de l'humanité entière!
+travailleurs mais pour la rédemption de l'humanité entière!
 4 4 Vandervelde; parlé exclusion non société, mais gouvernefunérailles officielles du roi Humbert; flétri le régicide;
 non associé aux obsèques officielles; crédits pour l'expédition de Chine au Parlement français; Sembat; Ferri;
 entreprise de pillage international; résolution Guesde non
@@ -2435,40 +2374,40 @@ international a proclamé que, dans l'affaire Dreyfus, le
 prolétariat aurait suivi des conseils funestes si, sous prétexte de ne pas confondre son action avec celle de la bourgeoisie, il avait laissé précisément à une action bourgeoise
 
 ù [p. 68] le monopole et l'honneur exclusif de la bataille contre le
-28 mensonge; de même pour la loi Heinse, en Allemagne, les
-4 socialistes n'ont pas refusé de défendre la liberté de l'art,
+mensonge; de même pour la loi Heinse, en Allemagne, les
+socialistes n'ont pas refusé de défendre la liberté de l'art,
 de la science, de la pensée, d'accord avec les savants et les
 intellectuels de l'Allemagne; et c'est un honneur pour le
-72 prolétariat allemand que, grâce à lui, la patrie allemande
-te ne devienne pas la patrie d'Attila, mais qu'elle reste la
-1 patrie de Goethe! élections au Landtag; participation recte et obligatoire; coalition électorale italienne; coalition
-4 de résistance belge; nous nous épuisons en discussions
-6 vaines quand cherchons des formules ingénieuses pour
+prolétariat allemand que, grâce à lui, la patrie allemande
+ne devienne pas la patrie d'Attila, mais qu'elle reste la
+patrie de Goethe! élections au Landtag; participation directe et obligatoire; coalition électorale italienne; coalition
+de résistance belge; nous nous épuisons en discussions
+vaines quand cherchons des formules ingénieuses pour
 dissimuler à demi une pratique universelle du prolétariat;
 une des causes qui contribuent à l'heure présente dans le
-4 monde entier au trouble apparent des esprits, c'est quele,
+monde entier au trouble apparent des esprits, c'est que le
 socialisme, au lieu d'avouer hautement, — puisqu'il n'a que
 les motifs les plus désintéressés et les plus nobles, — la
 tactique qu'il a adoptée, semble embarrassé de son action;
-4 nous vous demandons de dire hautement ce que vous faites;
-4 et maintenant qu'on l'appelle alliance ou qu'on l'appelle
-Que coalition, — ces subtilités de vocabulaire où se réfugie
-18 l'esprit d'intransigeance ne me choquent pas outre me-
+nous vous demandons de dire hautement ce que vous faites;
+et maintenant qu'on l'appelle alliance ou qu'on l'appelle
+coalition, — ces subtilités de vocabulaire où se réfugie
+l'esprit d'intransigeance ne me choquent pas outre me-
 ‘Ré sure. quand les hommes ne peuvent plus changer les
-10 choses, ils changent les mots: et en vérité, l'humanité a
-à È si peu de joies innocentes que je me ferais scrupule de lui
+choses, ils changent les mots: et en vérité, l'humanité a
+si peu de joies innocentes que je me ferais scrupule de lui
 retirer celle-là; sur la participation, la motion Kautsky
-, réalise ou exprime un équilibre d'opinion, un peu instable
+réalise ou exprime un équilibre d'opinion, un peu instable
 peut-être, mais qui est le seul possible à l'heure présente;
-ù au camarade Vandervelde une remarque; question Millerand purement locale, purement française; oui, elle ne se
-4 pose et même ne peut se poser qu'en France; mais, de
+au camarade Vandervelde une remarque; question Millerand purement locale, purement française; oui, elle ne se
+pose et même ne peut se poser qu'en France; mais, de
 quelque façon que vous la résolviez, laissez-moi, camarades de tous les pays, regretter qu'elle ne se pose pas chez
-À les socialistes de tous les pays; oui, elle est locale; oui,
+les socialistes de tous les pays; oui, elle est locale; oui,
 elle est française, en ce sens que le surcroît de liberté et
-o de démocratie que l'institution républicaine apporte au
-ni peuple a mùri la question chez nous avant qu'elle ne soit
-14 mûrie chez les autres; je prie nos camarades du dehors,
-Hs, lorsqu'ils porteront un jugement sur les choses françaises, —
+de démocratie que l'institution républicaine apporte au
+peuple a mûri la question chez nous avant qu'elle ne soit
+mûrie chez les autres; je prie nos camarades du dehors,
+lorsqu'ils porteront un jugement sur les choses françaises, —
 lorsqu'on leur dira, par exemple, que les socialistes ne
 
 [p. 69] doivent pas en France accepter des postes ministériels qui
@@ -2506,13 +2445,12 @@ libérale elle-même reconnaîtra son impuissance à se sauver
 sans le concours des prolétaires organisés, ou lorsque la
 force du prolétariat sera telle que son abstention gouvercatalogue analytique sommaire:
 [3 [p. 70] nementale créerait un si grand vide que dans ce vide,
-comme dans un abîme, la vie politique du pays dispa-
-TAN raîtrait; Sembat; rectification à Enrico Ferri sur les députés
-104 français pour l'expédition de Chine; à la tribune du Parlement français toutes manifestations nécessaires pour opi152 nions internationalistes; délégué par unanimité du groupe
-UE) socialiste pour protestation contre toute expédition colof niale et celle-là en particulier; crédits pour la flotte; jamais
-désunis contre chauvinisme et pour principes internatio4 Pa: nalistes; proposition au comité international, commission
-700 interparlementaire; pas un sou, pas un homme pour les
-pau folies guerrières;
+comme dans un abîme, la vie politique du pays disparaîtrait; Sembat; rectification à Enrico Ferri sur les députés
+104 français pour l'expédition de Chine; à la tribune du Parlement français toutes manifestations nécessaires pour opinions internationalistes; délégué par unanimité du groupe
+socialiste pour protestation contre toute expédition coloniale et celle-là en particulier; crédits pour la flotte; jamais
+désunis contre chauvinisme et pour principes internationalistes; proposition au comité international, commission
+interparlementaire; pas un sou, pas un homme pour les
+folies guerrières;
 
 pas toujours montré cette intransigeance : « Sur la demande du
 président du Conseil de ne pas discuter un crédit de cinq millions
@@ -2522,30 +2460,27 @@ ses scrupules et le crédit fut voté sans discussion. » (Socialisme d'oppositi
 
 allez voter. Je me borne à vous dire une chose qu'ilest
 aux étrangers qui se lamentent sur le
-4 spectacle douloureux de nos profondes divisions; chaque
+spectacle douloureux de nos profondes divisions; chaque
 fois que le socialisme international aura prononcé, nous,
 ; nous inclinerons;
 grès socialiste international, quand vous aurez parlé
 vous ne trouverez en France que des
-pee socialistes respectueux de vos décisions; cette docilité vous
-._ impose un autre devoir; mais rendez au moins des sen-
-à tences claires et non pas d'obscurs oracles; commenter le
-HER texte ou commenter les considérants; prenez la responsa-
-à Men bilité que vous ne pouvez pas éviter; réduire à des 34 DU tions de tactique, c'est aller contre la réalité des faits;
-1 répercussions d'un pays dans les autres; que sera-ce d'un
+socialistes respectueux de vos décisions; cette docilité vous
+impose un autre devoir; mais rendez au moins des sentences claires et non pas d'obscurs oracles; commenter le
+texte ou commenter les considérants; prenez la responsabilité que vous ne pouvez pas éviter; réduire à des 34 DU tions de tactique, c'est aller contre la réalité des faits;
+répercussions d'un pays dans les autres; que sera-ce d'un
 ministre soutenu par le Parti national et autorisé par le
-LE Congrès international; conclusion; Joindy; Vandervelde;.
-tolérance mutuelle; Joindy; sentiments internationalistes.
-FEAR absolus; ancien débat; mouvement du prolétariat franER çais pour le ministère Waldeck-Rousseau; le mot de Auer;
-! 0 une opinion individuelle d'un homme qui se rend à un
-- poste de combat;
+Congrès international; conclusion; Joindy; Vandervelde;.
+tolérance mutuelle; Joindy; sentiments internationalistes. absolus; ancien débat; mouvement du prolétariat français pour le ministère Waldeck-Rousseau; le mot de Auer;
+une opinion individuelle d'un homme qui se rend à un
+poste de combat;
 comme cela qu'il faut envisager la question. (Applaudissements à droite)
 
 Vous disiez aux révolutionnaires : Ce ministre est
 honteux, ce ministère est monstrueux (et pour la plus
 allez voir les fabriques se vider, vous allez voir le
 peuple se précipiter dans la rue demandant qu'on chasse
-le peuple sentait que l'action était telle1 ment révolutionnaire dans cette intervention qu'il desHN cendait dans la rue pour défendre le ministère et pour
+le peuple sentait que l'action était tellement révolutionnaire dans cette intervention qu'il descendait dans la rue pour défendre le ministère et pour
 défendre la République;
 droite. Tumulte prolongé à gauche)
 
@@ -2556,11 +2491,10 @@ nous nous rallions à la résolution Xautsky. J'aflirme
 le prolétariat était avec nous;
 4 ni:! difficulté grande à question purement doctrinale; situations
 2:19 caoutchouc; chaque fois que le sentiment humain est
-l'ENS attaqué, chaque fois que, comme dans l'affaire Dreyfus,
-(QE à laquelle il a été fait allusion, toute une nation se pré-
-470 cipite contre un individu pour une question de race, le
+attaqué, chaque fois que, comme dans l'affaire Dreyfus,
+à laquelle il a été fait allusion, toute une nation se précipite contre un individu pour une question de race, le
 
-[p. 71] propose clôture; une voix; Vandervelde; Guesde parlera Len
+prolétariat doit être debout! Hyndman; section anglaise [p. 71] propose clôture; une voix; Vandervelde; Guesde parlera
 demain matin ;
 Cinquième journée; séance du Jeudi 27 septembre 1900;
 Van Kol; décidé par bureau que travaux Congrès terminés
@@ -2570,23 +2504,22 @@ faite dans le silence le plus absolu; date du prochain Congrès; Allemands 1905;
 ensuite de savoir si le prochain Congrès sera tenu
 Amsterdam ou Vienne;
 au nom du président des syndicats fédérés de l'Allemagne,
-il a été fait un rapport sur le mouvement social en Alle- JE
-magne; à la disposition de tousles secrétaires d'organisations an
+il a été fait un rapport sur le mouvement social en Allemagne; à la disposition de tous les secrétaires d'organisations
 qui en feront la demande; orateurs dix minutes, rapporteurs
 tendu assez de discours sur la neuvième question; formé
-une opinion; ne participera plus à la discussion; ne plus ni,
+une opinion; ne participera plus à la discussion; ne plus
 lui traduire discours sur cette question; une voix; Quelch;
 dans trois ans; manquons d'habitude; Vandervelde; depuis:
 1889, tous les deux ans; depuis Londres, malgré nous, trois
 ans; aujourd'hui cinq ans; si progression continue; resserrer les liens entre militants de tous les pays; un véritable
 désastre pour démocratie socialiste que remettre à cinq ans
 ces assises fraternelles; Singer; je ne pense pas que les
-racines de la solidarité du prolétariat mondial soient seulement dans les Congrès internationaux; ces racines sont NE
+racines de la solidarité du prolétariat mondial soient seulement dans les Congrès internationaux; ces racines sont
 beaucoup plus fortes, elles sont dans la solidarité de classe,
 dans la conscience de classe du prolétariat tout entier; d'un
 autre côté, la situation quant aux travaux d'un Congrès
 international a beaucoup changé par la résolution même
-qu'on a votée à ce Congrès : la constitution d'un secrétariat A
+qu'on a votée à ce Congrès : la constitution d'un secrétariat
 international et la création d'une commission interparlementaire; ces deux organes de l'internationalisme prolétarien vont se charger de beaucoup de travaux qui, jusqu'ici,
 étaient l'objet des sessions périodiques du prolétariat
 international; étant donnée cette situation, il se produit un
@@ -2594,31 +2527,30 @@ amoindrissement du travail et il n'est plus nécessaire que
 les Congrès internationaux siègent aussi souvent qu'autrefois; puis, j'estime qu'il ne peut pas entrer dans la tâche
 
 [p. 72] d'un Congrès international de s'immiscer dans les petits
-à ‘#4 détails du mouvement socialiste des différentes nationalités:
+détails du mouvement socialiste des différentes nationalités:
 un Congrès international socialiste peut seulement établir
-He. les grandes lignes de la marche du prolétariat universel;
-nes pour ces grandes lignes qu'il s'agit de tracer, il ne parait
-pas nécessaire de se réunir bien fréquemment. Je fais reste marquer que jusqu'à présent la plupart des Congrès interpou. nationaux ont seulement renouvelé les résolutions qu'on
+les grandes lignes de la marche du prolétariat universel;
+pour ces grandes lignes qu'il s'agit de tracer, il ne parait
+pas nécessaire de se réunir bien fréquemment. Je fais reste marquer que jusqu'à présent la plupart des Congrès internationaux ont seulement renouvelé les résolutions qu'on
 {120 avait déjà votées dans les Congrès précédents; et cette
-Hoi répétition même diminue la valeur de ces résolutions. Il
-4 vaut beaucoup mieux élargir l'espace de temps existant
+répétition même diminue la valeur de ces résolutions. Il
+vaut beaucoup mieux élargir l'espace de temps existant
 entre les Congrès et prendre des résolutions durables, qui
 seront fructueuses pour les travaux du prolétariat;.
 12700 sentiments internationalistes du parti allemand; solidarité
 140 de travaux sérieux; Andrea Costa; appuie proposition
 ni anglaise; comité international en deux ans tout le temps
-À d'organiser le Congrès; n'y a jamais eu préparation; inter11e nationalisme allemand; Congrès internationaux doivent
-intervenir dans questions nationales; Van Kol; clè-
-(3 ture; Autrichiens et Hollandais; trois ans; deux ans
-Hal 4 repoussée par vingt-et-une voix contre dix-neuf; trois ans
-DU adoptée par trente-deux contre huit; Polak; très heureux
-; honneur Amsterdam; bien organiser; bon accueil; PernersTes 74 torfer; Vienne; ce sera plus joyeux; écarterons tracasseries
+d'organiser le Congrès; n'y a jamais eu préparation; internationalisme allemand; Congrès internationaux doivent
+intervenir dans questions nationales; Van Kol; clôture; Autrichiens et Hollandais; trois ans; deux ans
+repoussée par vingt-et-une voix contre dix-neuf; trois ans
+adoptée par trente-deux contre huit; Polak; très heureux
+; honneur Amsterdam; bien organiser; bon accueil; Pernerstorfer; Vienne; ce sera plus joyeux; écarterons tracasseries
 Qu« Vienne inabordable aux délégués russes, police russe en
 1 contre police; et en France; Van Kol; aux voix; Hollande
-1 adoptée; Polak; remerciements; engagements; Van Kol;
-48 ordre du jour; neuvième question; la parole à Guesde;
+adoptée; Polak; remerciements; engagements; Van Kol;
+ordre du jour; neuvième question; la parole à Guesde;
 1400 Guesde; la résolution des alliances interdit, au nom de la
-1 lutte de classe, toute alliance avec une fraction quelconque
+lutte de classe, toute alliance avec une fraction quelconque
 de la classe capitaliste;
 
 produisit ici :le citoyen Adler avait parlé en allemand et ses
@@ -2627,25 +2559,23 @@ paroles avaient été traduites par la citoyenne Zetkin, mais ce citoyen
 le rapprochement établi entre la France et l'Autriche et la portée
 des observations relatives à Millerand. Il protesta vivement.
 coalitions, sans confusion de programme ou de tactique, réduites au minimum; jusqu'à
-élimination complète; examen et approbation des organiNC sations régionales ou nationales auxquelles appartient le
-groupe engagé; avec Kautsky, avec majorité neuvième comfi mission, entrée d'un socialiste isolé dans un gouvernement
+élimination complète; examen et approbation des organisations régionales ou nationales auxquelles appartient le
+groupe engagé; avec Kautsky, avec majorité neuvième commission, entrée d'un socialiste isolé dans un gouvernement
 (re bourgeois ne peut être considérée comme le commcenement
 
 [p. 73] de la conquête des pouvoirs publics par le prolétariat orga”
 nisé;
 déclaration est considérée par nous comme étant d'une
-extrême importance, parce qu'au point de vue inter-: SYES
-national, elle va séparer ce qui doit être séparé: la prise
+extrême importance, parce qu'au point de vue inter-: national, elle va séparer ce qui doit être séparé: la prise
 du pouvoircentral par le prolétariat,agissantcommeennemi, au
 et l'aumône d'un portefeuille, acceptée par un socialiste; la
-prise du pouvoir ne pourra être confondue avec la mendi- Le
-cité ministérielle...; avec Kautsky
+prise du pouvoir ne pourra être confondue avec la mendicité ministérielle...; avec Kautsky
 la commission, lorsqu'il rappelle — car tout cela appartient au passé socialiste révolutionnaire international,
 tout cela ce ne sont pas des nouveautés, c'est le principe
 même de la lutte engagée depuis plus de trente ans par
 le prolétariat conscient contre le vieux monde qui
 s'écroule, — lorsqu'il rappelle que ce qu'il faut au pro-
-non pas le pouvoir ‘+1
+non pas le pouvoir
 gouvernemental conquis fragmentairement, mais la totalité
 du pouvoir central; sinon réformes impuissantes;
 incapables de modifier profondément la condition des
@@ -2654,11 +2584,10 @@ question d'expropriation, à une question de transformation de la propriété ca
 plus loin : rien ne dit que le pouvoir légal total suffira
 une œuvre aussi gigantesque ; rien ne dit qu'ilne faudra
 jusqu'à
-la dictature de classe, devant laquelle n'ont pas reculé les à
+la dictature de classe, devant laquelle n'ont pas reculé les
 grands bourgeois révolutionnaires de 1793; avec Kautsky
-contre désorganisation, confusion introduite dans le prolé- à
-tariat militant par la collaboration socialiste donnée à un 1 1118
-gouvernement de classe ennemie; loin de nous rapprocher -
+contre désorganisation, confusion introduite dans le prolétariat militant par la collaboration socialiste donnée à un 1 1118
+gouvernement de classe ennemie; loin de nous rapprocher
 du but, cette collaboration nous en éloigne; plus nous avons
 l'apparence du pouvoir entre des mains socialistes, moins
 nous avons la réalité de ce pouvoir; au lieu d'être une cause
@@ -2667,13 +2596,12 @@ d'affaiblissement; déclarations, rappels, mise au point
 extrêmement importants; défaillances non pas seulement
 nationales; partout un fléchissement; le mouvement a perdu
 en profondeur et en conscience ce qu'il a gagné en étendue;
-première rectification indispensable pour la tactique inter- à
-nationale du prolétariat; mais non plus avec Kautsky, à
+première rectification indispensable pour la tactique internationale du prolétariat; mais non plus avec Kautsky,
 ayant condamné théoriquement et expérimentalement le
 fait nouveau, quelques lignes plus loin en admet la résurrection, conditions quelque peu différentes, comme un
-accident; la lutie de classe ne saurait aboutir à la collaboration des classes; ou alors cet accident risquerait d'être
+accident; la lutte de classe ne saurait aboutir à la collaboration des classes; ou alors cet accident risquerait d'être
 mortel pour la classe ouvrière, pour le Parti socialiste,
-dupe d'une pareïlle réconciliation, même momentanée; un
+dupe d'une pareille réconciliation, même momentanée; un
 socialiste, — c'est Liebknecht qui parle, — qui entre dans
 un gouvernement bourgeois, cesse, par ce fait même,
 d'être socialiste; il peut se croire encore socialiste, ajoutait
@@ -2681,43 +2609,41 @@ Liebknecht; il ne l'est plus, parce que, si on ne peut pas
 servir deux maîtres, on peut encore moins servir deux
 classes aux intérêts aussi antagoniques que le prolétariat
 d'un côté, la bourgeoisie capitaliste de l'autre; et on ne
-peut pas, en un mot, être à la fois l'agent de la conserva-
+peut pas, en un mot, être à la fois l'agent de la [p. 74] conserva-
 
--
-
-[p. 74] tion sociale et l'agent de la transformation ou de la lution sociale; il y a là une incompatibilité, une contraM, diction que ne fera pas disparaître l'autorisation donnée
-1 par un Parti socialiste à un de ses membres d'entrer dans
-1 un ministère; la même contradiction, la même incompatiME bilité subsistera; seulement il y aura quelque chose, je ne
-sit dis pas de plus, mais de pis: il y aura la responsabilité
-po: d'un gouvernement bourgeois qui, avec socialiste ou sans
-a à de socialiste, est condamné à faire les affaires de sa classe, ne
-Fos peut pas gérer autrement les sociétés modernes qu'elles ne
-; veulent être gérées, étant donnés la texture, le terrain,
-ai les bases économiques de ces sociétés; et alors, il y aura la
-24 responsabilité de tous les actes de classe, de tous les crimes
-Le de classe de ce gouvernement bourgeois, endossés now
+tion sociale et l'agent de la transformation ou de la Révolution sociale; il y a là une incompatibilité, une contradiction que ne fera pas disparaître l'autorisation donnée
+par un Parti socialiste à un de ses membres d'entrer dans
+un ministère; la même contradiction, la même incompatibilité subsistera; seulement il y aura quelque chose, je ne
+dis pas de plus, mais de pis: il y aura la responsabilité
+d'un gouvernement bourgeois qui, avec socialiste ou sans
+socialiste, est condamné à faire les affaires de sa classe, ne
+peut pas gérer autrement les sociétés modernes qu'elles ne
+veulent être gérées, étant donnés la texture, le terrain,
+les bases économiques de ces sociétés; et alors, il y aura la
+responsabilité de tous les actes de classe, de tous les crimes
+de classe de ce gouvernement bourgeois, endossés now
 140 plus seulement individuellement par un socialiste égaré
-; sur les bancs ministériels; il y aura la responsabilité
+sur les bancs ministériels; il y aura la responsabilité
 endossée par le Parti socialiste lui-même, c'est-à-dire la
 faillite, la banqueroute, décrétée par lui-même, du Parti
-5 4 socialiste vis-à-vis du prolétariat, qui a eu confiance en lui,
-; qui a marché derrière lui et qui, encore une fois, les yeux
+socialiste vis-à-vis du prolétariat, qui a eu confiance en lui,
+qui a marché derrière lui et qui, encore une fois, les yeux
 ouverts par les éclairs des fusils, comme par des éclairs
-74 d'orage, voyant que la chair ouvrière est également meur124 trie, que le prolétariat est également ensanglanté, qu'il y
-F. ait collaboration socialiste ou qu'il y ait un gouvernement
-Due de classe exclusivement bourgeois, serait épouvanté,
-a écœuré; et qui dit que demain il nous croirait encore!.….
-(74 voilà les raisons qui, au point de vue national, excluent,
+d'orage, voyant que la chair ouvrière est également meurtrie, que le prolétariat est également ensanglanté, qu'il y
+ait collaboration socialiste ou qu'il y ait un gouvernement
+de classe exclusivement bourgeois, serait épouvanté,
+écœuré; et qui dit que demain il nous croirait encore!.….
+voilà les raisons qui, au point de vue national, excluent,
 selon nous, absolument toute participation socialiste à un
-4 gouvernement bourgeois; mais il y a un autre côté, c'est le
+gouvernement bourgeois; mais il y a un autre côté, c'est le
 côté international; et puisque nous sommes ici des frères
-46 internationaux réunis en Congrès, laissez-moi apporter cet
-pb. argument absolument décisif; vous représentez-vous cette
-110 participation socialiste, ce socialiste entré dans un gouverii, nement bourgeois et qui a la responsabilité non seulement
-EN de la politique bourgeoise intérieure, mais de la politique
+internationaux réunis en Congrès, laissez-moi apporter cet
+argument absolument décisif; vous représentez-vous cette
+110 participation socialiste, ce socialiste entré dans un gouvernement bourgeois et qui a la responsabilité non seulement
+de la politique bourgeoise intérieure, mais de la politique
 capitaliste à l'extérieur, obligé de déposer des demandes
-4 1 de crédits militaires, maritimes, coloniaux, obligé de les
-De défendre, alors que dans les pays où cette promiscuité ne
+de crédits militaires, maritimes, coloniaux, obligé de les
+défendre, alors que dans les pays où cette promiscuité ne
 114 s'est pas encore produite, lorsque la bourgeoisie impériale
 
 [p. 75] allemande, la bourgeoisie royale italienne, la monarchie
@@ -2743,7 +2669,7 @@ disent: c'est le Parti qui nous impose cette nouvelle tactique; alors qu'on éta
 mur, jusqu'aux exécutions sommaires, aujourd'hui il faut
 être dévoué à son Parti jusqu'à l'acceptation d'un portefeuille; il faut avoir l'héroïsme de retremper le socialisme
 moderne dans des espérances de portefeuilles! notre résolution toute espèce de praticabilité; élections politiques
-différentes des nôtres; Suisse; fonctions électives; c'est -
+différentes des nôtres; Suisse; fonctions électives; c'est
 l'expropriation du gouvernement bourgeois qui commence;
 quand vous déléguez un ministre directement, vous commencez la véritable œuvre qui aura à se terminer par la
 Révolution; au contraire, le jour où vous acceptez ce que
@@ -2752,42 +2678,42 @@ lui créez des responsabilités devant lesquelles elle a le
 droit de reculer; notre motion mise aux voix la première;
 vieille méthode; en dehors de la lutte de classe, il n'y a
 
-(Vl [p. 76] place que pour la duperie, que pour la conservation
-RL. sociale; Anseele; félicité Millerand par télégramme; non
+[p. 76] place que pour la duperie, que pour la conservation
+sociale; Anseele; félicité Millerand par télégramme; non
 127 point pour questions particulières, mais généralement
-profits et intérêts nouveaux; motion Kauisky; vague;
-(0 mais traite situation vague; tactique, nulle règle fixe;
-184 4 heureux que le socialisme international ait osé dire devant
-.# le monde que le triomphe de la classe ouvrière sera une
+profits et intérêts nouveaux; motion Kautsky; vague;
+mais traite situation vague; tactique, nulle règle fixe;
+heureux que le socialisme international ait osé dire devant
+le monde que le triomphe de la classe ouvrière sera une
 13170 œuvre lente, longue et pénible; on pouvait croire que nous
-be:; étions comme l'Église, qui dit: croyez en Dieu, et le reste
+étions comme l'Église, qui dit: croyez en Dieu, et le reste
 vous sera donné dans le ciel; — on pouvait croire que nous
 118 2168 étions comme la bourgeoisie qui dit: croyez en la liberté
-:3 et le reste vous sera donné par surcroît; — et que nous
+et le reste vous sera donné par surcroît; — et que nous
 disions: croyez à la Révolution, et le reste vous sera,
-4 donné par la suite... eh bien, dès aujourd'hui, le socialisme
-tot Lt: Le international dit: préparez-vous à la grande journée
-11 finale; mais entrez dans l'action chaque jour et chaque
+donné par la suite... eh bien, dès aujourd'hui, le socialisme
+international dit: préparez-vous à la grande journée
+finale; mais entrez dans l'action chaque jour et chaque
 minute; et ne laissez aucun moyen de propagande sans
 MPEEe à l'employer; et d'où vient, je ne dis pas cette nouvelle tacLIST SE tique, mais ce courage et cette franchise? c'est que nous
-4 de sommes assez forts par le nombre, par la foule qui vient à
-15 nous, c'est que cette crise de croissance de laquelle nous
+sommes assez forts par le nombre, par la foule qui vient à
+nous, c'est que cette crise de croissance de laquelle nous
 souffrons, — au lieu de défaillances, dont parlait Guesde
-1 tout à l'heure, — nous donne de nouveaux devoirs devant
-4 le prolétariat, qui a confiance en nous; JE suis certain que
-LA la lecture de cette phrase de Kautsky aura été une terrible
+tout à l'heure, — nous donne de nouveaux devoirs devant
+le prolétariat, qui a confiance en nous; JE suis certain que
+la lecture de cette phrase de Kautsky aura été une terrible
 désillusion pour certains de nos amis, qui, prêts à mourir
-{5 pour la cause, se seront demandé: devrai-je done, moi qui
+pour la cause, se seront demandé: devrai-je donc, moi qui
 suis prêt aux sacrifices et à l'abnégation, me résigner à
-LE à devenir membre d'une coopérative ou d'une mutualité sone cialistes?.… oui, mes amis! car si la lutte sur les barfs que ricades est héroïque, la lutie de tous les jours, celle
+devenir membre d'une coopérative ou d'une mutualité socialistes?... oui, mes amis! car si la lutte sur les barfs que ricades est héroïque, la lutte de tous les jours, celle
 pour maintenir la foi et la confiance dans le cœur du
-A prolétariat, est aussi belle! Delesalle; Anseele; pour que
+prolétariat, est aussi belle! Delesalle; Anseele; pour que
 ces arrivistes se corrompent et corrompent la foule avec
 eux; honneur à ces révolutionnaires du passé; Cipriani;
-152 le coup de fusil devra se faire encore; plus nombreux
-(XF. seront nos syndicats et nos coopératives, plus nombreux
-74 seront nos électeurs et plus approchera la bataille suprême
-; qui sera meurtrière, parce que le monde exploiteur sentira
+le coup de fusil devra se faire encore; plus nombreux
+seront nos syndicats et nos coopératives, plus nombreux
+seront nos électeurs et plus approchera la bataille suprême
+qui sera meurtrière, parce que le monde exploiteur sentira
 
 [p. 77] que c'est la dernière; force politique et force économique;
 un ministère économique; proteste contre le mot défaillance; le mouvement socialiste grandit; si défaillances en
@@ -2806,12 +2732,12 @@ la Martinique et Chalon; dit en somme la même chose que
 Guesde, mais beaucoup moins bien; Kautsky vient aujourd'hui pour ainsi dire capituler devant Bernstein; nulles
 circonstances particulières; que le Congrès international
 parle franchement; la discorde continuera par le vote de la
-proposition Xautsky, bien que dans la pensée de Kautsky
+proposition Kautsky, bien que dans la pensée de Kautsky
 sa résolution soit nette et favorable à notre thèse; voter
 tout d'abord sur la proposition de la minorité; incident de
 non traduction en anglais et en allemand; Van Kol; Auer;
 compliments et remerciements sel et poivre aux camarades
-nouveau ; en Allemagne antérieurement questions réglées ..
+nouveau ; feinte innocence; naïveté acquise; nul argument nouveau; en Allemagne antérieurement questions réglées ..
 
 par la force même des choses; nul cas Millerand en Allemagne; on sait bien pourquoi; le journalier de Reuter; si
 même crise en Allemagne, même action qu'en France, mêmes
@@ -2831,49 +2757,44 @@ Costa; autonomie électorale ; résolution d'autonomie; texte ;
 
 tions; Costa; Rome autonomie des organisations régionales; aujourd'hui autonomie des organisations nationales
 
-74 catalogue analytique sommaire
-NL: [p. 78] À en matière de tactique; funérailles de Humbert; bruit; Van
+[p. 78] À en matière de tactique; funérailles de Humbert; bruit; Van
 Kol; on votera pour majorité ou minorité; Vandervelde;
 accepte au nom de la commission; Van Kol; par vingt-neuf
-à voix contre neuf, motion Kautsky adoptée; détail du scru-
-à tin; sur alliances, unanimité; Furnémont; communications
-11 et télégrammes; Vinck; vœux électoraux les plus chaleureux aux anglais et autrichiens; Vandervelde; appuie;
-40 adopté; Van Kol; cinquième commission; politique coloniale; lui-même rapporteur; question primordiale; contre
-1:11 la politique coloniale capitaliste; vœu que dans tous les
-Die congrès nationaux; qu'on organise le prolétariat colonial;
-1 impérialisme et socialisme; flotte et militarisme; conflits
-internationaux; capitalisme; quatre cents millions de Chi-
-: Ke: nois; autre race et autre couleur; crimes coloniaux belges,
+voix contre neuf, motion Kautsky adoptée; détail du scrutin; sur alliances, unanimité; Furnémont; communications
+et télégrammes; Vinck; vœux électoraux les plus chaleureux aux anglais et autrichiens; Vandervelde; appuie;
+adopté; Van Kol; cinquième commission; politique coloniale; lui-même rapporteur; question primordiale; contre
+la politique coloniale capitaliste; vœu que dans tous les
+congrès nationaux; qu'on organise le prolétariat colonial;
+impérialisme et socialisme; flotte et militarisme; conflits
+internationaux; capitalisme; quatre cents millions de Chinois; autre race et autre couleur; crimes coloniaux belges,
 anglais, français, allemands, hollandais; protestation; texte
-4 de la résolution; Hyndman; protestation contre guerre
-Le africaine; haïssons; honte; sympathie à nos camarades
-: hollandais pour ce qui se passe dans l'Afrique du Sud;
+de la résolution; Hyndman; protestation contre guerre
+africaine; haïssons; honte; sympathie à nos camarades
+hollandais pour ce qui se passe dans l'Afrique du Sud;
 a ments) LES
 le
 plus grand pouvoir colonial du monde; trois cent cinquante
-D. millions d'êtres humains; répudie cette politique; triomphe
-nee de la force; quelques chiffres; l'Inde; la population la plus
-4 misérable du monde; d'où nous tirons chaque année trente
-: millions de livres sterling; avoir de nouveaux marchés et
-QUE. saigner à blanc la colonie; pendant vingt ans fait mon
+millions d'êtres humains; répudie cette politique; triomphe
+de la force; quelques chiffres; l'Inde; la population la plus
+misérable du monde; d'où nous tirons chaque année trente
+millions de livres sterling; avoir de nouveaux marchés et
+saigner à blanc la colonie; pendant vingt ans fait mon
 possible pour écraser cette politique; malheureusement
 nous ne sommes, en Angleterre, qu'un petit groupe; aux
-IFR Indes, une dégénérescence plus horrible que la mort; en
+Indes, une dégénérescence plus horrible que la mort; en
 soixante ans détruit la prospérité des indigènes; en Chine;
 En ruiné une civilisation peut-être supérieure à la nôtre;'avec
-PE:. Van Kol une résolution ne pas permettre aux nations
-À 4 européennes de détruire la richesse et la prospérité
+Van Kol une résolution ne pas permettre aux nations
+européennes de détruire la richesse et la prospérité
 EURE d'une population coloniale; Quelch; c'est la Hollande qui a
-44 le plus colonisé, suivie par l'Angleterre; nulle querelle
-1 entre les ouvriers anglais et les ouvriers hollandais; guerre
+le plus colonisé, suivie par l'Angleterre; nulle querelle
+entre les ouvriers anglais et les ouvriers hollandais; guerre
 africaine en opposition à l'opinion et au désir de la grande
-véiR majorité de la classe ouvrière anglaise; appel à ce congrès
+majorité de la classe ouvrière anglaise; appel à ce congrès
 pour nous soutenir dans notre protestation contre la
 guerre; on dit qu'à l'étranger on n'aime pas l'Angleterre;
 
-[p. 79] eh bien, je suis convaincu que la classe ouvrière du conti- à
-
-nent n'a pas de querelle avec la classe ouvrière anglaise; à
+[p. 79] eh bien, je suis convaincu que la classe ouvrière du continent n'a pas de querelle avec la classe ouvrière anglaise;
 
 qu'elle se souvient que dans les temps de trouble et de
 
@@ -2906,62 +2827,59 @@ socialistes; ils sont cependant tous opposés à la guerre
 dans l'Afrique du Sud, ainsi qu'on l'a déjà dit; nos adversaires, impérialistes, nous ont dit: mais vous gagnerez de
 meilleurs salaires, puisqu'il y aura plus de travail, en
 raison des nouveaux marchés ouverts. nous, qui avons
-des enfants allant à l'école sans avoir les vêtements quileur
+des enfants allant à l'école sans avoir les vêtements qui leur
 sont nécessaires, qui voyons des vieillards mourir faute de
 Soins, nous avons répondu: eh bien, si vous voulez faire
 
-408 catalogue analytique sommaire
-te SA [p. 80] travailler la classe ouvrière, qu'on la fasse travailler chez
+[p. 80] travailler la classe ouvrière, qu'on la fasse travailler chez
 ‘Me nous! expansion coloniale, cela veut dire: l'ouvrier tué sur
-10 les champs de bataille, ou taxé et grevé d'impôts formidables, afin que les capitalistes qui ont des actions dans les
+les champs de bataille, ou taxé et grevé d'impôts formidables, afin que les capitalistes qui ont des actions dans les
 mines d'or aient les plus gros dividendes; vous avez fait
-4 en France la triste expérience de cette expansion; vous
-DE avez eu un empereur, un Napoléon, qui s'imaginait qu'il
-4; allait conquérir le monde... il a été tellement loin qu'il a dû
-19 reculer; eh bien, en Angleterre, nous passons par la même
-8 phase: nous allons trop loin et nous devrons reculer;
-1} 4 si vous assistiez aux réunions électorales en Angleterre,
+en France la triste expérience de cette expansion; vous
+avez eu un empereur, un Napoléon, qui s'imaginait qu'il
+allait conquérir le monde... il a été tellement loin qu'il a dû
+reculer; eh bien, en Angleterre, nous passons par la même
+phase: nous allons trop loin et nous devrons reculer;
+si vous assistiez aux réunions électorales en Angleterre,
 258 vous entendriez presque tous les orateurs chauvins répéter
-1150 ce cliché célèbre: le soleil ne se couche jamais sur les posji 1 sessions de la Grande-Bretagne! eh bien, moi, je dis:ily
-l'E a beaucoup d'endroits, sous le drapeau de la Grande-
+1150 ce cliché célèbre: le soleil ne se couche jamais sur les possessions de la Grande-Bretagne! eh bien, moi, je dis:ily
+a beaucoup d'endroits, sous le drapeau de la Grande-
 {1100 Bretagne, où le soleil ne luit jamais! Louis Maurice; dire
-14 à aux camarades anglais que dans les Antilles la pensée socia-
+aux camarades anglais que dans les Antilles la pensée socia-
 a 1 liste se développe; prolétariat antillais; unanimité de réprobation; anglais et français; tendance à s'entendre de plus
 1218 en plus; organisation méthodique de classe du prolétariat
 pee tique bourgeoise coloniale stigmatisée; par acclamations;
-À a adopté à l'unanimité par acclamations; Furnémont; deux
-ni a nouveaux télégrammes; Popovitch, délégué de la Serbie,
+adopté à l'unanimité par acclamations; Furnémont; deux
+nouveaux télégrammes; Popovitch, délégué de la Serbie,
 L)T 4108 retenu en Suisse;
 par des circonstances indépendantes de sa volonté,
 s'excuse de ne pas assister au Congrès; un second du
 secrétaire de la Fédération de la Gironde, qui signale
-ouvriers du port de Bordeaux; une testation; Union socialiste révolutionnaire russe; NarodNE: naja Volia; Rosa Luxemburg; quatrième et cinquième
-.; commissions fusionnées en une seule; militarisme et impé-
-‘rialisme colonialiste; contre le militarisme; une action per-
-15; manente internationale; au début du mouvement socialiste,
-{4 on supposait généralement que ce serait une vaste crise
-Ni: économique qui marquerait le commencement de la fin, la
-Et grande débâcle capitaliste; maintenant cette supposition a
-2% beaucoup perdu de probabilité; mais il devient de plus en
-he: plus probable
+ouvriers du port de Bordeaux; une protestation; Union socialiste révolutionnaire russe; NarodNE: naja Volia; Rosa Luxemburg; quatrième et cinquième
+commissions fusionnées en une seule; militarisme et impé-
+‘rialisme colonialiste; contre le militarisme; une action permanente internationale; au début du mouvement socialiste,
+on supposait généralement que ce serait une vaste crise
+économique qui marquerait le commencement de la fin, la
+grande débâcle capitaliste; maintenant cette supposition a
+beaucoup perdu de probabilité; mais il devient de plus en
+plus probable
 
 Bernstein.
 que ce sera au contraire une vaste crise
-ME 1: politique mondiale qui va sonner l'heure de mort du capitalisme; peut-être que notre esclavage sera encore plus long
+politique mondiale qui va sonner l'heure de mort du capitalisme; peut-être que notre esclavage sera encore plus long
 et plus pénible que nous ne le pensons; Marie Bonnevial;
 
 [p. 81] offre une gerbe de fleurs à Clara Zetkin; petit compliment;
-au citoyen Smith; féminisme socialiste ; à
+au citoyen Smith; féminisme socialiste ;
 Zetkin; remerciements; femmes socialistes allemandes; un
 ban au camarade Smith; Rosa Luxemburg; résolution de
-la quatrième commission; texte; trois moyens d'action; la à
+la quatrième commission; texte; trois moyens d'action; la
 conférence de la Haye; Volkaert; organisation de la jeunesse en vue d'une propagande antimilitariste; organisation
 des Jeunes-Gardes belges; Van Kol; seconde partie ajoutée
 à la résolution; tsarisme; peuples polonais et finlandais;.
 les Boers; les Arméniens; adopté par acclamation; Van
 Kol; sixième question; parole à Stoermer, rapporteur de la
-commission; organisation des travailleurs maritimes; ma- Dr:
-rins naviguant; industrie des transports; importance;
+commission; organisation des travailleurs maritimes; marins naviguant; industrie des transports; importance;
 mauvaises conditions du travail; action législative; syndicats et groupes politiques; ou seuls, ou joints aux transports; Octors; marins; dockers et camionneurs; une fédération régionale, afin que le parti ouvrier dispose de régiments bien disciplinés;
 Quant: aux revendications, au programme lui-même,
 on en à fait la distribution, et je crois qu'il est inutile
@@ -2971,7 +2889,7 @@ de l'indiquer. (Applaudissements)
 résolutions de la commission; texte;
 dix revendications immédiates des marins; cinq ajoutées
 pour les travailleurs des transports; Van Kol; aux voix;
-adopté à l'unanimité; septième question, suffrage universel; parole au citoyen Pernerstorfer, rapporteur; Pernerstorfer; résolution de la commission; texte; six paragraphes; Van Kol; aux voix; adopté; parole Vinck,
+adopté à l'unanimité; septième question, suffrage universel; parole au citoyen Pernerstorfer, rapporteur; Pernerstorfer; résolution de la commission; texte; six paragraphes; Van Kol; aux voix; adopté; parole à Vinck,
 rapporteur sur la question du socialisme municipal; peu
 de mots; beaucoup de choses; Vinck; application des principes généraux du socialisme à un domaine déterminé de
 l'activité politique; non pas réalisation complète de la
@@ -2987,51 +2905,50 @@ douzième commission, aura la parole pendant
 
 [p. 82] dix minutes; Briand, membre de la minorité, dix minutes;
 LE: Legien; discussion n'a pas été longue; parce que la
-3 plupart des commissaires étaient des représentants de
+plupart des commissaires étaient des représentants de
 pu syndicats; opinion faite; échanger respectivement des
-0 vues; autrichiens et allemands résolution de Londres;
-4 majorité de la commission; combattue par français, italiens,
-1. et quelques délégués qui ne représentent pas des syndicats;
+vues; autrichiens et allemands résolution de Londres;
+majorité de la commission; combattue par français, italiens,
+et quelques délégués qui ne représentent pas des syndicats;
 non discutable en ce moment; lorsqu'on veut la bataille, il
 ! rire faut d'abord commencer par former les bataillons qui
-5 pourront y aller; aussi longtemps que le prolétariat ne dissa posera pas de syndicats fortement organisés et nombreux,
-à il ne sera souhaitable que dans l'intérêt de la bourgeoisie
-IE: qu'on déclare la grève générale, parce que cette grève
+pourront y aller; aussi longtemps que le prolétariat ne disposera pas de syndicats fortement organisés et nombreux,
+il ne sera souhaitable que dans l'intérêt de la bourgeoisie
+qu'on déclare la grève générale, parce que cette grève
 générale n'aurait qu'une conséquence, ce serait de livrer le
-! 70 prolétariat à la bourgeoisie, qui le fusillerait ou l'affamerait;
+prolétariat à la bourgeoisie, qui le fusillerait ou l'affamerait;
 d'un autre côté, la résolution du Congrès de Londres me
-‘#4 donne satisfaction, ainsi qu'à la majorité de la commission,
-16 parce qu'elle n'exclut point l'idée d'une grève générale;
-jun seulement, elle insiste sur les conditions nécessaires et
-4 inévitables de cette grève générale, c'est-à-dire sur l'orgaMe nisation syndicale; en somme, vous, Français et Italiens,
-14 qui voulez la grève générale, vous n'avez qu'à commencer
-1 par former vos bataillons, et les autres nationalités seront
+donne satisfaction, ainsi qu'à la majorité de la commission,
+parce qu'elle n'exclut point l'idée d'une grève générale;
+seulement, elle insiste sur les conditions nécessaires et
+inévitables de cette grève générale, c'est-à-dire sur l'organisation syndicale; en somme, vous, Français et Italiens,
+qui voulez la grève générale, vous n'avez qu'à commencer
+par former vos bataillons, et les autres nationalités seront
 avec vous; résolution adoptée par la majorité de la mission; texte; Briand; minorité infime; sur le fond de la
 7 question pour ainsi dire seul; même la section française
 non unanime; Zévaès fortes réserves; la première place
 dans les préoccupations du prolétariat; discussion plus
 ample; ce qu'au nom de la minorité je suis chargé de
-à reprocher à la motion dela majorité de la commission, c'est
+reprocher à la motion de la majorité de la commission, c'est
 son caractère imprécis et nébuleux: il n'est pas admissible
-44] que sur une question de cette gravité, le Congrès internaju tional, par l'organe de ses représentants, ne prenne pas la
-à responsabilité d'un conseil net et précis; la motion de la
+que sur une question de cette gravité, le Congrès international, par l'organe de ses représentants, ne prenne pas la
+responsabilité d'un conseil net et précis; la motion de la
 majorité ne repousse pas l'idée de la grève générale, mais
 elle présente son avis de telle sorte qu'on peut dire qu'elle
-nil soutient, qu'elle défend le principe de la grève générale de
-JE la manière dont la corde soutient le pendu... nous voulons
+soutient, qu'elle défend le principe de la grève générale de
+la manière dont la corde soutient le pendu... nous voulons
 1128 savoir si les représentants du prolétariat sont pour ou
 
 [p. 83] contre l'organisation de la grève générale! moralement le
 droit de considérer que je représentais le prolétariat syndiqué de ce pays tout entier; dans tous ses Congrès, nationaux et internationaux, organisation de la grève générale
 votée à la quasi unanimité; en 1892, au Congrès national
-des corporations ouvrières françaises, la plupart des guesdistes votèrent la grève générale; depuis, ils ont eu politi-:
-quement l'occasion de changer de tactique; mais en tant « que syndiqués, ils avaient formulé sur cette question leur
+des corporations ouvrières françaises, la plupart des guesdistes votèrent la grève générale; depuis, ils ont eu politiquement l'occasion de changer de tactique; mais en tant « que syndiqués, ils avaient formulé sur cette question leur
 sentiment d'une manière aflirmative; camarades, comment
 pourriez-vous rejeter le principe de la grève générale, sans
 rejeter en même temps l'organisation syndicale tout entière!
 eh quoi! vous admettez la grève partielle à la base de
 l'édifice syndical, et au sommet, vous rejetteriez la grève
-générale! comment! vous admettez qu'un syndicat s'organise pour engager, par la grève partielle, la lutte contreun
+générale! comment! vous admettez qu'un syndicat s'organise pour engager, par la grève partielle, la lutte contre un
 patron ou plusieurs; et lorsque la classe ouvrière tout
 entière aura formé ses revendications d'ensemble, vous
 n'admettez pas qu'elle recoure à la grève générale contre la
@@ -3053,44 +2970,44 @@ pas à quelques hommes le soin de tirer parti de la victoire;
 une révolution qui permet au prolétariat, organisé pour
 cela, de mettre lui-même la main sur les instruments de
 production et de les garder; ce n'est plus une révolution
-dans les mots, c'est une révolution dansles choses; ce n'est
+dans les mots, c'est une révolution dans les choses; ce n'est
 
-: [p. 84] plus une révolution dans les formules, c'est une révolution
-LES dans les faits; camarades, nous sommes d'accord avec vous
-ni pour croire qu'à un moment donné, il y aura bataille, — la
+[p. 84] plus une révolution dans les formules, c'est une révolution
+dans les faits; camarades, nous sommes d'accord avec vous
+pour croire qu'à un moment donné, il y aura bataille, — la
 bataille finale, disait le camarade Guesde, — et qu'ensuite
-Rte il y aura la dictature impersonnelle de la classe ouvrière;
-10 nous le croyons aussi, à la condition que cette dictature
+il y aura la dictature impersonnelle de la classe ouvrière;
+nous le croyons aussi, à la condition que cette dictature
 reste impersonnelle! aujourd'hui, camarades, dans l'état
-nur de concentration des organisations, de centralisation, la
-AE: É dictature ne serait peut-être pas aussi impersonnelle que
+de concentration des organisations, de centralisation, la
+dictature ne serait peut-être pas aussi impersonnelle que
 Hit l'on veut bien le dire; nous avons fait une expérience d'une
 année qui nous permet d'affirmer que si par exemple le
-RNE Comité général du parti socialiste français avait été investi
-1 de l'action dictatoriale, ce n'est pas dans les rangs de la
-! 1 bourgeoisie que, peut-être, il aurait choisi ses premières
+Comité général du parti socialiste français avait été investi
+de l'action dictatoriale, ce n'est pas dans les rangs de la
+bourgeoisie que, peut-être, il aurait choisi ses premières
 RARE victimes; Van Kol; proteste contre cette attaque, peut avoir
-[ii un caractère personnel; Briand; notre résolution; ne répuh dions aucun moyen d'action; acceptons tous; Van XKol;
-‘Ft qu'il achève; Briand; oui; simple regret; résolution
-(a NES Allemane, Jaurès, Heppenheimer, Brunellière, trente-quatre
-bin "EE fédérations autonomes; un grand nombre de syndicats et
-ES coopératives; texte; mise aux voix; majorité adoptée par
-1) vingt-sept voix contre cinq; détail de la minorité; Van Kol;
-1 conclusion du Congrès; notre ordre du jour est épuisé; le
-Lai FES cinquième Congrès de la démocratie socialiste internajt tionale finir; nous avons passé de nombreuses heures
-4 ensemble; de vives discussions ont eu lieu parminous, qui
-) À pouvaient faire craindre des divisions, mais qui n'ont
-1 prouvé que la force et l'ardeur de nos convictions; nous
-41 4 avons lutté à visage découvert, parce que nous sommes
+un caractère personnel; Briand; notre résolution; ne répuh dions aucun moyen d'action; acceptons tous; Van Kol;
+qu'il achève; Briand; oui; simple regret; résolution
+Allemane, Jaurès, Heppenheimer, Brunellière, trente-quatre
+fédérations autonomes; un grand nombre de syndicats et
+coopératives; texte; mise aux voix; majorité adoptée par
+vingt-sept voix contre cinq; détail de la minorité; Van Kol;
+conclusion du Congrès; notre ordre du jour est épuisé; le
+cinquième Congrès de la démocratie socialiste internationale va finir; nous avons passé de nombreuses heures
+ensemble; de vives discussions ont eu lieu parmi nous, qui
+pouvaient faire craindre des divisions, mais qui n'ont
+prouvé que la force et l'ardeur de nos convictions; nous
+avons lutté à visage découvert, parce que nous sommes
 habitués à la lutte loyale; nous nous sommes exprimés
 (fi avec force, parce qu'il le faut quand on a de fortes et nobles
 A convictions; quant aux petites divergences d'opinions qui
-AH 6 nous séparent, oublions-les; du reste, elles disparaîtront,
+nous séparent, oublions-les; du reste, elles disparaîtront,
 car plus l'évolution économique se fera, plus l'apaisement
-Je viendra de lui-même, et plus nousserons forts pour marcher
-Fil 2 à la victoire! dans trois ans, nous serons heureux de vous
-Le souhaiter la bienvenue dans notre ville d'Amsterdam; d'ici
-0 là, chacun de nous aura continué son œuvre de propaji a gande dans son pays respectif: vous, dans la belle France,
+viendra de lui-même, et plus nous serons forts pour marcher
+à la victoire! dans trois ans, nous serons heureux de vous
+souhaiter la bienvenue dans notre ville d'Amsterdam; d'ici
+là, chacun de nous aura continué son œuvre de propagande dans son pays respectif: vous, dans la belle France,
 
 [p. 85] camarades français; nous autres, dans la triste et brumeuse
 Hollande, nous traverserons les prairies, les arides
@@ -3102,8 +3019,7 @@ lutte contre les forces ennemies de la société bourgeoise;
 malgré nos petites dissidences, qui sont déjà oubliées,
 j'en suis convaincu, — qu'un seul cri s'élève, en quittant ce
 Congrès, au berceau de l'Internationale qu'il a créée: vive;
-l'Internationale! acclamations, cris répétés de: vive l'Inter- à
-nationale! le citoyen Beausoleil, délégué français, monte à
+l'Internationale! acclamations, cris répétés de: vive l'Internationale! le citoyen Beausoleil, délégué français, monte à
 la tribune et chante les couplets de l'Internationale; les
 congressistes entonnent en chœur le refrain; la séance est
 levée ;
@@ -3111,7 +3027,7 @@ levée ;
 Couverture; annonce; Bibliothèque socialiste de la
 
 Société nouvelle de librairie et d'édition, 17, rue Cujas,
-Paris; Karl Marx et Frédéric Engels, le Manifeste à
+Paris; Karl Marx et Frédéric Engels, le Manifeste
 Communiste, traduction nouvelle par Charles Andler,
 avec les articles de Frédéric Engels dans la Réforme,
 
@@ -3125,33 +3041,32 @@ De la deuxième série nous avons formé des collections incomplètes mais conti
 Collections continues, complètes depuis le douzième,
 cahier, inclus, de la deuxième série, c'est-à-dire [p. 86] comprenant les douzième, treizième, quatorzième, quinzième,
 et seizième cahiers de la deuxième série;
-collections en nombre restreint, chacune de ces collecse tions vingt-cinq francs
-Le Collections continues, complètes depuis le treizième
-140 cahier, inclus, de la deuxième série, c'est-à-dire compreFES nant les treizième, quatorzième, quinzième, et seizième
+collections en nombre restreint, chacune de ces collections vingt-cinq francs
+Collections continues, complètes depuis le treizième
+140 cahier, inclus, de la deuxième série, c'est-à-dire comprenant les treizième, quatorzième, quinzième, et seizième
 4000 cahiers de la deuxième série,
-1 collections en nombre restreint, chacune de ces collecLe tions six francs
+collections en nombre restreint, chacune de ces collections six francs
 La deuxième série, au Provincial, publiée dans le
-110 douzième et dernier cahier de la première série, annonHR. çant la deuxième, fut republiée en un tirage à part, une
-14 piqûre de 8 pages, aujourd'hui complètement épuisée,
-20 et qui n'est pas même en vente dans les collections, comqi plètes, de la première série.
+110 douzième et dernier cahier de la première série, annonçant la deuxième, fut republiée en un tirage à part, une
+piqûre de 8 pages, aujourd'hui complètement épuisée,
+et qui n'est pas même en vente dans les collections, complètes, de la première série.
 
 [p. 87] Premier cahier de la troisième série, un cahier jaune
 de 72 pages, bon à tirer du mardi premier octobre “34
 Compte rendu de congrès;
 Bilan ;
-Attentats dans Yonne, suite: "2%
+Attentats dans l'Yonne, suite:
 l'affaire du Pioupiou de l'Yonne,
 suite; ME
 une mauvaise affaire pour les A
 3 où l'administration universitaire,
-ayant cru lever un lièvre, leva un sanglier; inclus un es
-article de Sans-Patrie dans Le Travailleur socialiste, les TEE
-droits politiques des fonctionnaires: “4
+ayant cru lever un lièvre, leva un sanglier; inclus un
+article de Sans-Patrie dans Le Travailleur socialiste, les
+droits politiques des fonctionnaires:
 Cahiers nivernais; ne”.
-Couverture; Librairie des Cahiers; ère
+Couverture; Librairie des Cahiers;
 marqué o franc 60, ce cahier se vend aujourd'hui
-un franc En.
-Een‘?
+un franc
 
 [p. 88] Charles Guieysse TARA
 
@@ -3162,24 +3077,23 @@ laires et le mouvement ouvrier:
 L'Université populaire institution ouvrière; la lutte
 de classe pour la liberté; l'Église et les U. P.; JU.
 Fi force ouvrière;
-Les intellectuels dans les U. P.; Yenseignement;:
-FRE l'éducation artistique;
+Les intellectuels dans les U. P.; l'enseignement;
+l'éducation artistique;
 rieure; le cercle et
 nuit L'avenir des U. P.; -
 He. Il est fort délicat de parler de l'avenir des
 ) 08 Que vont devenir les U. P. qui existent aujourd'hui tant
-}4 CES à Paris que dans les départements? Un bon nombre mour-
-ES ront, c'est certain, soit parce que les ressources financières
+à Paris que dans les départements? Un bon nombre mourront, c'est certain, soit parce que les ressources financières
 ï 148 leur manquent et qu'elles ne peuvent payer le loyer du
 Cercle jugé nécessaire, soit parce que l'influence raisonju LES _nable des intellectuels ne se fait pas sentir. Cela n'a qu'une
-il importance médiocre ici pour nous; examinant la formaht K. tion d'une institution nouvelle dont on commence seuleEL: ment à entrevoir le but et les destinées, nous ne pouvons
-1.11 nous étonner qu'il y ait eu des erreurs commises dans les
-ï organisations locales, et nous arrêter à les déplorer.
-14: Car nous sommes en droit d'aflirmer que l'institution
-: à Le même durera, parce qu'elle ne vient point du simple
+importance médiocre ici pour nous; examinant la formation d'une institution nouvelle dont on commence seulement à entrevoir le but et les destinées, nous ne pouvons
+nous étonner qu'il y ait eu des erreurs commises dans les
+organisations locales, et nous arrêter à les déplorer.
+Car nous sommes en droit d'aflirmer que l'institution
+même durera, parce qu'elle ne vient point du simple
 caprice de quelques hommes, parce qu'elle répond à un
-DE mouvement historique réel, celui de la classe ouvrière
-É 52 montant vers la direction de la société, vers la liberté.
+mouvement historique réel, celui de la classe ouvrière
+montant vers la direction de la société, vers la liberté.
 
 L'U. P. évoluera; elle achèvera de perdre les caractères \\10)
 que lui a donnés la bourgeoisie; elle s'adaptera mieux à
@@ -3216,56 +3130,54 @@ Dans les départements, il semble bien qu'elles commencent à jouer ce rôle; à
 
 l'emploi du blanc de céruse, mouvement de sympathie vers
 
-4 les étudiants russes...).
+les étudiants russes...).
 
-D. Pour agir ainsi extérieurement, elles ont à envisager
+Pour agir ainsi extérieurement, elles ont à envisager
 quels liens les uniront entre elles, quels liens les uniront
 aux autres institutions ouvrières.
 
-ne. Entre elles, une vaste fédération est impossible, car
+Entre elles, une vaste fédération est impossible, car
 
 124 fédérer un aussi grand nombre d'organisations éparses
-es aboutirait, soit à une centralisation mauvaise dont Paris
-1% seul profiterait, soit à une union tellement läche qu'elle
+aboutirait, soit à une centralisation mauvaise dont Paris
+seul profiterait, soit à une union tellement lâche qu'elle
 
-A serait sans utilité. Ce qui semble devoir se faire, ce sont
-5 des fédérations régionales (dont une pour le département
+serait sans utilité. Ce qui semble devoir se faire, ce sont
+des fédérations régionales (dont une pour le département
 
-En: de la Seine); on conçoit les U. P. de villes voisines s'unissant utilement, travaillant ensemble à des fondations
+de la Seine); on conçoit les U. P. de villes voisines s'unissant utilement, travaillant ensemble à des fondations
 Ke. Œd'U. P. dans les centres intermédiaires, organisant des
-À tournées dans les campagnes, se prêtant leurs conférenciers,
+tournées dans les campagnes, se prêtant leurs conférenciers,
 se rendant visite.
 
 À Paris, la fédération pourra se faire assez rapidement,
-(ER dès que chaque U. P. aura résolu pour elle-même la quesDe tion budgétaire. Dans certaine région provinciale, elle se
+dès que chaque U. P. aura résolu pour elle-même la question budgétaire. Dans certaine région provinciale, elle se
 prépare.
 
-1% Pour l'œuvre de consolidation des U. P., par la fédération,
-es, et par tout autre moyen, il y a une Société qui peut rendre
+Pour l'œuvre de consolidation des U. P., par la fédération,
+et par tout autre moyen, il y a une Société qui peut rendre
 des services, c'est la Société des Universités Populaires.
 
-d. Elle s'est fondée au moment où la bourgeoisie s'était rapLà prochée de la classe ouvrière, et elle n'a réuni que des
+Elle s'est fondée au moment où la bourgeoisie s'était rapprochée de la classe ouvrière, et elle n'a réuni que des
 
-1 4 individualités bourgeoises; elle ne doit donc point intervenir directement dans la conduite des U. P., lesquelles
+individualités bourgeoises; elle ne doit donc point intervenir directement dans la conduite des U. P., lesquelles
 
-4 sont ouvrières. Mais précisément parce qu'elle réunit des
+sont ouvrières. Mais précisément parce qu'elle réunit des
 
-14 gens qui aiment la liberté pour elle-même, et veulent que
+gens qui aiment la liberté pour elle-même, et veulent que
 
 la classe ouvrière conquière son émancipation, elle peut
 
-jouer, vis-à-vis de l'ensemble des U. P., le rôle que j'aiattri-
-
-1 bué aux intellectuels isolés vis-à-vis de chaque U. P.: un
+jouer, vis-à-vis de l'ensemble des U. P., le rôle que j'aiattribué aux intellectuels isolés vis-à-vis de chaque U. P.: un
 
 rôle consultatif.
 
-Que la Société des U. P., sans prétendre à aucune direcpre tion précise et immédiate, aide les U. P. de toutes les
+Que la Société des U. P., sans prétendre à aucune direction précise et immédiate, aide les U. P. de toutes les
 
 manières utiles: qu'elle réunisse les forces intellectuelles
 pour les faire pénétrer dans la classe ouvrière, tout en
 
-Si laissant celle-ci maîtresse de ses destinées et de ses [p. 91] institutions. Voilà ce qu'elle peut et doit faire, sans réunir
+laissant celle-ci maîtresse de ses destinées et de ses [p. 91] institutions. Voilà ce qu'elle peut et doit faire, sans réunir
 autour d'elle, étroitement, organiquement, les U. P. institutions ouvrières.
 
 Quant aux liens qui pourront et devront exister entre
@@ -3292,8 +3204,7 @@ pas.
 au commencement du même cahier, Charles Péguy,
 vraiment vrai ;
 
-‘Ily a deux enseignements, et il n'y a que deux ensei- à
-gnements. Si nous conservons les dénominations usuelles,
+‘Ily a deux enseignements, et il n'y a que deux enseignements. Si nous conservons les dénominations usuelles,
 et nous pouvons provisoirement les conserver, il y a et il
 n'y a de fondés en raison et de distincts que l'enseignement
 supérieur et l'enseignement primaire. L'enseignement secondaire, qui est socialement si considérable, n'existe, en
@@ -3303,36 +3214,35 @@ l'enseignement primaire.
 L'enseignement supérieur, entendu à peu près au sens
 
 [p. 92] usuel, commande l'enseignement primaire, et à plus forte
-4 raison l'enseignement secondaire, qui fait le trait d'union.
+raison l'enseignement secondaire, qui fait le trait d'union.
 Et de l'enseignement primaire à l'enseignement supérieur,
-“1 en passant par l'enseignement secondaire, il n'y a pas
+en passant par l'enseignement secondaire, il n'y a pas
 continuité, progrès continu, mais conversion et révolution,
 altération, crise, formation.
 Étant donné que tout enseignement tend à communiquer
-de la connaissance à des élèves, on peut nommer enseignement supérieur celui qui fait passer avant tout la consine, dération de la connaissance, et enseignement primaire
-a celui qui fait passer avant tout la considération des
-‘TS élèves. L'enseignement secondaire est le trait d'union
-È parce que, tout en formant des élèves, il commence
-D”: à leur enseigner à faire avancer la connaissance humaine.
-L'enseignement supérieur ne reçoit aucun commande714 ment; il se commande lui-même; ou plutôt il n'est comRe mandé que par le réel dont il cherche la connaissance
+de la connaissance à des élèves, on peut nommer enseignement supérieur celui qui fait passer avant tout la considération de la connaissance, et enseignement primaire
+celui qui fait passer avant tout la considération des
+élèves. L'enseignement secondaire est le trait d'union
+parce que, tout en formant des élèves, il commence
+à leur enseigner à faire avancer la connaissance humaine.
+L'enseignement supérieur ne reçoit aucun commandement; il se commande lui-même; ou plutôt il n'est commandé que par le réel dont il cherche la connaissance
 vraie; il ne tend qu'à la recherche de la vérité dans la
-LE philosophie et dans les sciences; à la limite, et rigoureu-
-‘Tu Ù sement, il n'a pas à se préoccuper des élèves. Il ne tend qu'à
-14 faire avancer la connaissance que l'humanité peut avoir du
+philosophie et dans les sciences; à la limite, et rigoureusement, il n'a pas à se préoccuper des élèves. Il ne tend qu'à
+faire avancer la connaissance que l'humanité peut avoir du
 mure; réel proposé à son enquête. Le professeur à l'École des
 Hautes-Études ou au Collège de France poursuit pour sa
-DRE. part la perpétuelle et l'universelle investigation de l'humaa LA nité sur le réel proposé à cette investigation. Il ne court
+part la perpétuelle et l'universelle investigation de l'humaa LA nité sur le réel proposé à cette investigation. Il ne court
 1100 pas après les élèves. Ils viennent à lui, comme au Dieu
-{15:52 d'Aristote, suivent son cours, l'entendent de leur mieux,
-LEE travaillent, au besoin se préparent à l'écouter. Normale-
+d'Aristote, suivent son cours, l'entendent de leur mieux,
+travaillent, au besoin se préparent à l'écouter. Normale-
 : 11228 ment il n'a pas à se préoccuper de leur insuffisance. Mais
-: c'est à eux d'y pourvoir. Parlant rigoureusement on peut
-que dire qu'ils sont faits pour le cours, et que le cours n'est pas
-ARE fait pour eux, puisqu'il est fait pour l'objet du cours.
-Ainsi quand M. Vidal de la Blache fait un cours d'enseiHet. gnement supérieur sur le système orographique de l'Europe,
-13 il ne s'agit pas que des élèves donnés trouvent le cours
+c'est à eux d'y pourvoir. Parlant rigoureusement on peut
+dire qu'ils sont faits pour le cours, et que le cours n'est pas
+fait pour eux, puisqu'il est fait pour l'objet du cours.
+Ainsi quand M. Vidal de la Blache fait un cours d'enseignement supérieur sur le système orographique de l'Europe,
+il ne s'agit pas que des élèves donnés trouvent le cours
 1370 agréable, commode, utile, facile; mais il s'agit, absolument,
-RRQ" que le professeur prononce la connaissance la plus exacte
+que le professeur prononce la connaissance la plus exacte
 11100 qu'il pourra, scientifiquement, géographiquement, des hauji
 
 [p. 93] teurs européennes réelles. Quand un philologue fait une
@@ -3345,7 +3255,7 @@ exactement que l'on pourra, la philosophie réelle d'Épicure. à
 C'est aux élèves à s'être mis d'eux-mêmes et d'avance en
 mesure d'écouter ces cours. Il faut qu'ils aient d'avance
 appris la technique, le vocabulaire, la géologie, la cosmographie, la physique et la chimie générale, assez d'histoire
-naturelle, assez d'histoire. Il faut qu'ils aient appris la ta
+naturelle, assez d'histoire. Il faut qu'ils aient appris la
 grammaire, le vocabulaire, la métrique. Il faut qu'ils sachent le grec, et au moins un peu l'histoire de la philosophie
 grecque avant Épicure.
 Entendons-nous, et ne laissons pas prétexte à la parodie. L'enseignement supérieur n'est pas celui qui ferait
@@ -3356,11 +3266,10 @@ humaine. Il travaille sous l'aspect de l'humanité. Que le
 professeur, en sauvegardant l'entièreté de la philosophie et
 l'entièreté de la science, les rende intelligibles à l'auditoire
 qui lui est donné, c'est affaire à lui comme artiste, mais
-nous réservons, dans ce raisonnement et dans ce classe-;
-ment schématique, la considération de l'art et des moyens.
+nous réservons, dans ce raisonnement et dans ce classement schématique, la considération de l'art et des moyens.
 Nous n'examinons que les intentions et les volontés.
 L'intention de l'enseignement supérieur est philosophique
-et scientifique. Le meilleur enseignement supérieur est SA
+et scientifique. Le meilleur enseignement supérieur est
 celui qui fait la meilleure philosophie et la meilleure
 science.
 Le meilleur enseignement primaire est celui qui fait les
@@ -3370,46 +3279,44 @@ sous l'aspect des hommes. Il veut former des hommes et
 des citoyens.
 Nous savons que la distinction que nous voulons établir
 
-; [p. 94] est schématique. Mais nous ne croyons pas qu'elle en soit
-moins profonde. Nous savons que de l'enseignement priRE maire à l'enseignement supérieur, en passant par l'enseignement secondaire, de l'alphabet au laboratoire, et de
-à l'instituteur au professeur, s'étagent les innombrables
-D. nuances de l'art et de la vie. Mais nous croyons aussi que
-2 lapparente continuité, que la continuité organique réelle
+[p. 94] est schématique. Mais nous ne croyons pas qu'elle en soit
+moins profonde. Nous savons que de l'enseignement primaire à l'enseignement supérieur, en passant par l'enseignement secondaire, de l'alphabet au laboratoire, et de
+l'instituteur au professeur, s'étagent les innombrables
+nuances de l'art et de la vie. Mais nous croyons aussi que
+l'apparente continuité, que la continuité organique réelle
 de ces nuances recouvre une réelle rupture logique, morale,
-KL: et peut-être métaphysique. Dans la vie de tout homme
-4 intéressant, et à s'en tenir aux fonctions de la connaissance,
+et peut-être métaphysique. Dans la vie de tout homme
+intéressant, et à s'en tenir aux fonctions de la connaissance,
 il y a un moment où l'on cesse d'être un bon élève.
 1} l'histoire de la pédagogie nous connaissons qu'il s'en faut
-VMS de beaucoup que les meilleurs élèves soient devenus les
-4 meilleurs philosophes et les meilleurs savants. Par l'histoire
+de beaucoup que les meilleurs élèves soient devenus les
+meilleurs philosophes et les meilleurs savants. Par l'histoire
 de la philosophie et des sciences nous connaissons que
-beaucoup de bons philosophes et beaucoup de bons sayants
+beaucoup de bons philosophes et beaucoup de bons savants
 n'avaient pas été de bons élèves. Et ceux qui furent de
 bons élèves et puis qui devinrent de bons philosophes et
-A de bons savants, ce fut par des qualités fort différentes,
+de bons savants, ce fut par des qualités fort différentes,
 sinon contraires. Il y a l'enfance et l'adolescence, où l'on
-LÉ: est élève; et il y a l'âge adulte, où l'on est homme, savant
-. 13 ou philosophe. Il y pour passer du premier âge au
-si deuxième, une révolution mentale aussi, crise intellectuelle
+est élève; et il y a l'âge adulte, où l'on est homme, savant
+ou philosophe. Il y a, pour passer du premier âge au
+deuxième, une révolution mentale aussi, crise intellectuelle
 et morale, conversion, changement de regard. Un élève est
-“si normalement un enfant puis un adolescent que l'on cultive
-4 et qui lui-même se cultive de plus en plus, de mieux en
-6 mieux. Un adulte, un homme cultive la philosophie ou la
-seience. égard aux fonctions de la connaissance, il ne
-4 se cultive plus que pour l'objet de son investigation.
+normalement un enfant puis un adolescent que l'on cultive
+et qui lui-même se cultive de plus en plus, de mieux en
+mieux. Un adulte, un homme cultive la philosophie ou la
+science. Eu égard aux fonctions de la connaissance, il ne
+se cultive plus que pour l'objet de son investigation.
 Je crois que l'on avancerait beaucoup vers la solution de
 problèmes importants si l'on introduisait dans la recherche
-4 la nouvelle considération de l'enseignement supérieur et de
-; l'enseignement primaire ainsi distingués, si on se demandait à chaque instant ce qui dans l'enseignement est fait
+la nouvelle considération de l'enseignement supérieur et de
+l'enseignement primaire ainsi distingués, si on se demandait à chaque instant ce qui dans l'enseignement est fait
 pour l'élève, et ce qui est fait pour l'objet de la science et
-pour l'objet de la philosophie. Les deux intentions se comfe battent souvent. L'Université de l'État, dont quelques radiKe caux veulent nous faire un monopole infaillible, et qui
+pour l'objet de la philosophie. Les deux intentions se combattent souvent. L'Université de l'État, dont quelques radicaux veulent nous faire un monopole infaillible, et qui
 102 ressemble tant à l'Église d'État, a beaucoup retardé, mir
 
-[p. 95] coup faussé le passage de l'enseignement primaire à l'ensei-:
-gnement supérieur en instituant des examens et concours
-tardifs, comme l'agrégation. Si les Facultés et l'Ecole normale réussissent assez souvent à donner de bons résultats, dE
-à former des esprits libres, c'est que la plupart des profes- dre
-seurs et maîtres de conférences réagissent tant qu'ils
+[p. 95] coup faussé le passage de l'enseignement primaire à l'enseignement supérieur en instituant des examens et concours
+tardifs, comme l'agrégation. Si les Facultés et l'Ecole normale réussissent assez souvent à donner de bons résultats,
+à former des esprits libres, c'est que la plupart des professeurs et maîtres de conférences réagissent tant qu'ils
 peuvent contre l'institution, réduisent tant qu'ils peuvent le
 bachotage, introduisent tant qu'ils peuvent le véritable travail de lettres, de science, de philosophie.
 Beaucoup de problèmes seraient éclairés si l'on commençait par se demander expressément ce que l'on veut faire
@@ -3433,40 +3340,38 @@ Ailleurs les hommes reçoivent l'enseignement primaire
 pendant l'enfance et l'adolescence, puis ils passent normalement à l'enseignement supérieur, s'ils y passent. Mais
 dans les Universités populaires les auditeurs qui reçoivent
 
-0 [p. 96] un enseignement primaire ne sont plus pour la plupart des
+[p. 96] un enseignement primaire ne sont plus pour la plupart des
 enfants ni des adolescents; ils sont des adultes, souvent
-30 des vieillards. Ils ont tous recu le maître enseignement de
-ù la vie. Et ils ont presque tous reçu le maître enseignement
-A de la pauvreté. Ils en savent, en un sens, autant que leurs
-4:18 instituteurs et professeurs, ils connaissent comme eux le
-à 10 monde et le réel s'ils ont connu eux-mêmes l'amour et
+des vieillards. Ils ont tous reçu le maître enseignement de
+la vie. Et ils ont presque tous reçu le maître enseignement
+de la pauvreté. Ils en savent, en un sens, autant que leurs
+instituteurs et professeurs, ils connaissent comme eux le
+monde et le réel s'ils ont connu eux-mêmes l'amour et
 la mort.
-0 à Dans les écoles primaires l'instituteur a sur l'élève cet
+Dans les écoles primaires l'instituteur a sur l'élève cet
 (17 2 avantage que son avance de savoir est doublée, autorisée
-A par une avance de vie. Dans l'université populaire l'instipas À tuteur, le professeur a l'avance de savoir, mais il n'a plus
+par une avance de vie. Dans l'université populaire l'instituteur, le professeur a l'avance de savoir, mais il n'a plus
 (Si Pavance de vie. Même il peut avoir un certain retard de
-ki] Eur vie. L'ouvrier et le paysan, s'ils ont été plus malheureux,
+vie. L'ouvrier et le paysan, s'ils ont été plus malheureux,
 plus pauvres, peuvent avoir une connaissance plus âpre,
-à 1 plus profonde, plus valable de la vie. Ainsi l'université
-à populaire cumule avec les difficultés pédagogiques de l'en-
-01 seignement primaire, avec les difficultés de l'enseignement
-non supérieur, des difficultés propres.
-4 1 Beaucoup de questions seraient éclairées, en dehors des
-! A questions étroitement universitaires, si l'on introduisait
+plus profonde, plus valable de la vie. Ainsi l'université
+populaire cumule avec les difficultés pédagogiques de l'enseignement primaire, avec les difficultés de l'enseignement
+supérieur, des difficultés propres.
+Beaucoup de questions seraient éclairées, en dehors des
+questions étroitement universitaires, si l'on introduisait
 dans la recherche la distinction de l'enseignement primaire
-14 a et de l'enseignement supérieur, car on doit considérer
-{4 beaucoup de questions, au moins en partie, sous l'aspect
-81 de l'enseignement: la presse, les journaux, cahiers et
-; 1 152 revues; les romans feuilletons; les annonces; les polé-
-À DE miques; le théâtre; les campagnes électorales; les livres;
+et de l'enseignement supérieur, car on doit considérer
+beaucoup de questions, au moins en partie, sous l'aspect
+de l'enseignement: la presse, les journaux, cahiers et
+; 1 152 revues; les romans feuilletons; les annonces; les polémiques; le théâtre; les campagnes électorales; les livres;
 ici 54) la politique; les affiches.
-te Nous examinerons modestement ces questions dans les
-de Un: cahiers à mesure que nous le pourrons. Nous n'introduite rons aujourd'hui la distinction de l'enseignement primaire
+Nous examinerons modestement ces questions dans les
+cahiers à mesure que nous le pourrons. Nous n'introduite rons aujourd'hui la distinction de l'enseignement primaire
 et de l'enseignement supérieur que pour demander non
-ne No: pas l'indulgence mais la patience de nos nouveaux abonnés
+pas l'indulgence mais la patience de nos nouveaux abonnés
 (Me. Je n'ai jamais dit, mais je puis dire, à présent que nous
-avons défini les mots, que nos cahiers font de l'enseigneOR ment supérieur. Que nous y réussissions plus ou moins, il
-ne appartient à l'événement de le dire. Mais telles sont nos
+avons défini les mots, que nos cahiers font de l'enseignement supérieur. Que nous y réussissions plus ou moins, il
+appartient à l'événement de le dire. Mais telles sont nos
 
 [p. 97] intentions. Nous tâchons de faire pour la préparation de
 la révolution sociale, au sens où nous l'entendons, exactement ce que l'enseignement supérieur fait pour l'orographie
@@ -3474,12 +3379,10 @@ de l'Europe, le texte ancien, ou la philosophie d'Épicure.
 Nous publions vraiment ce que nous croyons la vérité,
 sans faveur et sans défaveur, sans accommodation, facilité,
 ni agrément.
-Nous croyons qu'il est indispensable que cet enseignement supérieur soit produit quelque part. Dans la crois-,
-sante mêlée des mensonges démagogiques, il est indispen-!
+Nous croyons qu'il est indispensable que cet enseignement supérieur soit produit quelque part. Dans la croissante mêlée des mensonges démagogiques, il est indispen-!
 sable qu'un périodique publie librement tout ce qu'il peut
 de vérité libre, sans aucun souci de partialité, sans aucun
-souci de basse utilisation, — sans aucun souci d'enseigne- à
-ment primaire, de mise à la portée.
+souci de basse utilisation, — sans aucun souci d'enseignement primaire, de mise à la portée.
 La génération pour qui nous travaillons ne vaut pas la
 génération précédente. Sachons le dire. Sachons le lui
 dire. Les républicains de la veille, qui nous préparèrent
@@ -3491,49 +3394,45 @@ patrons. Ces hommes lisaient beaucoup, attentivement,
 avec zèle, avec persévérance. Ils travaillaient. Leurs
 auteurs, un peu inégaux, ne les valaient pas toujours, et
 ne méritaient pas toujours ce zèle. C'étaient Michelet,
-Thiers, Louis Blanc. Ces républicains se passionnaient pour!
+Quinet, Hugo, Raspail, Eugène Sue, Gambetta, Paul Bert, Thiers, Louis Blanc. Ces républicains se passionnaient pour!
 l'histoire de la Révolution et de l'Empire. Ils s'efforçaient.
-travaillaient. Si la présente République n'est pas plus
+Ils travaillaient. Si la présente République n'est pas plus
 habitable, ce n'est nullement de leur faute, mais cela tient
 au bourgeoisement, ou à l''embourgeoisement de leurs chefs.
-Nous auteurs, éditeurs et gérants, nous sommes aujour-
-d'hui moins favorisés. On ne lit plus. Non seulement le
+Nous auteurs, éditeurs et gérants, nous sommes aujourd'hui moins favorisés. On ne lit plus. Non seulement le
 public est mauvais, mais il n'y a plus de public, Pour des;
 causes que nous examinerons plus tard, en particulier par
 l'invasion de la pédagogie d'agrément, ou pédagogie complaisante, l'ancien public s'est désagrégé. Le nouveau
 public est à faire. Nous nous y employons autant que nous
 le pouvons, sans aucune servilité ni complaisance. Que
 
-! PES [p. 98] nos abonnés nous y aident. Au moment où nous publions
-ce deuxième cahier, nous ne pouvons encore savoir COmia bien la troisième série sera lue. Nous recevons le témoi4? 4 gnage et la preuve d'amitiés profondes. Si ce mouvement
-4 continue constant, nous aurons avancé d'un pas dans cette
-é œuvre indispensable préliminaire: obtenir qu'un public
-14 libre soutienne et lise un périodique libre.
+[p. 98] nos abonnés nous y aident. Au moment où nous publions
+ce deuxième cahier, nous ne pouvons encore savoir combien la troisième série sera lue. Nous recevons le témoi4? 4 gnage et la preuve d'amitiés profondes. Si ce mouvement
+continue constant, nous aurons avancé d'un pas dans cette
+œuvre indispensable préliminaire: obtenir qu'un public
+libre soutienne et lise un périodique libre.
 Couverture; Pages libres; Jaurès;
 du même cahier, neuf exemplaires sans couverture;
 À après l'épuisement prochain des autres exemplaires,
 408 seront vendus l'un cinq francs
-1 20 Troisième cahier de la troisième série, un cahier
-: AS jaune de 72 pages, bon à tirer du samedi 26 octobre
-fragments ;
-Beaucoup d'obscurités sont jetées sur la question du do-
-: maine ecclésiastique par suite de l'habitude que l'on a
+Troisième cahier de la troisième série, un cahier
+jaune de 72 pages, bon à tirer du samedi 26 octobre
+1901; un franc Georges Sorel. — De l'Église et de l'État, — fragments ;
+Beaucoup d'obscurités sont jetées sur la question du domaine ecclésiastique par suite de l'habitude que l'on a
 prise de le confondre avec le domaine des particuliers; et
 cette confusion tient à l'emploi de la fiction de la personne
-LE civile. Cette fiction est née des convenances de la procé-
-4 dure romaine et elle ne correspond à aucune notion philocl sophique adéquate. Il est à remarquer que depuis assez
-à longtemps les ordres religieux ne sollicitent plus guère
-cette faveur, qui n'est pas nécessaire pour leur fonctionneg ment. « Que vous importe, disent les moines, notre système
+civile. Cette fiction est née des convenances de la procédure romaine et elle ne correspond à aucune notion philosophique adéquate. Il est à remarquer que depuis assez
+longtemps les ordres religieux ne sollicitent plus guère
+cette faveur, qui n'est pas nécessaire pour leur fonctionnement. « Que vous importe, disent les moines, notre système
 d'administration intérieure? La loi aurait raison de nous
 imposer l'obligation d'avoir une personnalité civile si nous
-à à n'avions pas de représentants solvables, qui prennent
-1 toutes les responsabilités qui peuvent se présenter. Si nous
-4 causons des dommages, il faut que nous puissions être
-4 poursuivis et qu'on puisse faire exécuter les jugements. La
-.
+n'avions pas de représentants solvables, qui prennent
+toutes les responsabilités qui peuvent se présenter. Si nous
+causons des dommages, il faut que nous puissions être
+poursuivis et qu'on puisse faire exécuter les jugements. La
 
 [p. 99] question est de savoir si, en fait, nos représentants donnent
-toute garantie aux gens qui peuvent avoir à plaider contre À
+toute garantie aux gens qui peuvent avoir à plaider contre
 nous. Nous sommes exposés à être quelquefois trompés
 par nos hommes de confiance; mais nous nous contentons:
 de cette situation. »
@@ -3543,7 +3442,7 @@ Avant la Révolution le problème de la mainmorte se
 posait surtout au point de vue agronomique; on observait
 sur la couverture, quatrième page, une rectification
 de notre collaborateur mademoiselle Louise Lévi;
-du même cahier, vingt et un exemplaires sans couverture; après l'épuisement prochain desautresexemplaires,
+du même cahier, vingt et un exemplaires sans couverture; après l'épuisement prochain des autres exemplaires,
 seront vendus l'un cinq francs
 Quatrième cahier de la troisième série, un cahier
 jaune de 276 pages, fini d'imprimer du jeudi
@@ -3557,38 +3456,35 @@ mois dans la Petite République; vous vous proposez d'adresser un exemplaire de 
 Je me réjouis d'entrer ainsi en communication directe avec
 des esprits libres, habitués à la critique indépendante et
 probe. Bien que ces articles n'eussent point été destinés,
-d'abord, à paraître en volume, je n'ai point serupule à les
+d'abord, à paraître en volume, je n'ai point scrupule à les
 reproduire sous cette forme: car je n'ai jamais considéré
 
-[p. 100] l'article de journal comme une œuvre hâtive et superf-
-- cielle; et j'y mets, par respect pour le prolétariat qui lit
-(SE les journaux socialistes, toute ma conscience d'écrivain.
-Je n'ai pas besoin d'avertir qu'ils ne prétendent pas épui-
-{2 Ne ser les sujets qu'ils traitent. Ils ne sont, évidemment, qu'un
-PIDR fragment, ou plutôt une préparation d'une œuvre plus
-FER 4 vaste, plus dogmatique et plus documentée, où je voudrais
-Le définir exactement ce qu'est, au début du vingtième siècle,
-ï 1 le socialisme, sa conception, sa méthode et son prografînme.
+[p. 100] Jean Jaurès
+
+l'article de journal comme une œuvre hâtive et superficielle; et j'y mets, par respect pour le prolétariat qui lit
+les journaux socialistes, toute ma conscience d'écrivain.
+Je n'ai pas besoin d'avertir qu'ils ne prétendent pas épuiser les sujets qu'ils traitent. Ils ne sont, évidemment, qu'un
+fragment, ou plutôt une préparation d'une œuvre plus
+vaste, plus dogmatique et plus documentée, où je voudrais
+définir exactement ce qu'est, au début du vingtième siècle,
+le socialisme, sa conception, sa méthode et son programme.
 Mais, déjà, les études ici rassemblées touchent, avec une
 . 4 suflisante précision et une suflisante étendue, à des proAE Le Le blèmes de la plus haute importance et qui pressent notre
 parti. Il est très divisé à l'heure présente, et vous m'accu1% 4 seriez, sans doute, d'avoir la folie « de l'unité mystique
-si je disais que ces divisions sont superficielles. Je ne les
-crois pas irréductibles, mais elles tiennent à de graves dis-
-780 sentiments, ou au moins à de graves malentendus sur les
-Fe: méthodes. C'est la croissance même de notre parti, c'est la
+», si je disais que ces divisions sont superficielles. Je ne les
+crois pas irréductibles, mais elles tiennent à de graves dissentiments, ou au moins à de graves malentendus sur les
+méthodes. C'est la croissance même de notre parti, c'est la
 puissance grandissante de notre idée, — pardonnez-moi
 cette rechute d'optimisme, — qui ont créé le dissentiment,
-en nous posant à tous la question de méthode. Commentse
+en nous posant à tous la question de méthode. Comment se
 réalisera le socialisme? Voilà un problème que nous ne
-He: pouvons pas éluder: et c'est l'éluder que d'y faire des ré-
-ù de. ponses incertaines et vagues. Ou encore, c'est se tromper
-TE soi-même, que de répéter, en 1901, les réponses que firent,
-4 il y a un demi-siècle, nos aînés et nos maîtres.
+pouvons pas éluder: et c'est l'éluder que d'y faire des réponses incertaines et vagues. Ou encore, c'est se tromper
+soi-même, que de répéter, en 1901, les réponses que firent,
+il y a un demi-siècle, nos aînés et nos maîtres.
 Il y à un fait incontestable, et qui domine tout. C'est que
 science. Les ouvriers, les salariés, plus nombreux, plus
-groupés, ont maintenant un idéal. Ils ne veulent pas seu-
-ANT EUR Je m'arrête, mon cher Péguy, en me félicitant une fois
-APS de plus, quelles que soïent nos divergences en bien des
+groupés, ont maintenant un idéal. Ils ne veulent pas seulement Je m'arrête, mon cher Péguy, en me félicitant une fois
+de plus, quelles que soient nos divergences en bien des
 RUES questions ou à raison de ces divergences mêmes, d'être en
 communication directe de pensée avec les libres esprits que
 votre initiative et votre critique toujours en éveil ont
@@ -3597,18 +3493,17 @@ groupés autour des Cahiers de la Quinzaine.
 ÉTUDES SOCIALISTES
 
 [p. 101] Préface, république et socialisme, datée du 13 octobre 1901;
-Il y a onze ans, au moment où la démocratie socialiste A
-allemande élaborait son programme, le projet de programme qui devait être bientôt adopté à Erfurt fut soumis He.
+Il y a onze ans, au moment où la démocratie socialiste
+allemande élaborait son programme, le projet de programme qui devait être bientôt adopté à Erfurt fut soumis
 à Engels, l'ami survivant de Marx. Engels fit de graves
 objections à la partie politique de ce programme.
-trouvait timide, inconsistante et inefficace. On parle, disait- 2174
-il, de suffrage universel direct, de referendum et d'initia- dr.
-tive populaire. Mais à quoi cela peut-il servir tant que la "#18
+Il la trouvait timide, inconsistante et inefficace. On parle, disait- 2174
+il, de suffrage universel direct, de référendum et d'initiative populaire. Mais à quoi cela peut-il servir tant que la
 Constitution même de l'Allemagne est absolutiste, et tant
 que l'Allemagne, morcelée en petits Etats où domine
-la volonté des princes, n'offre pas à la volonté de la nation., nl:
+la volonté des princes, n'offre pas à la volonté de la nation.,
 un champ libre et uni? Comment peut-on, avec une
-pareille Constitution politique, espérer un passage régulier À
+pareille Constitution politique, espérer un passage régulier
 et tranquille du capitalisme au socialisme?
 Ici je cite textuellement, d'après la lettre de Engels qui
 vient d'être trouvée dans les papiers de Liebknecht et que
@@ -3619,44 +3514,45 @@ rités révolutionnaires; paroles de Liebknecht; Liebknecht et la tactique; « �
 socialisme et les privilégiés; les raisons de majorité
 grève générale et révolution;
 Le but;
-De la propriété individuelle; les radicaux et la propriété individuelle; propriété individuelle et code bour- a
-geois; la propriété individuelle et l'impôt; la propriété
-individuelle et le droit successoral; la Révolution fran-
+Le socialisme et la vie;
+De la propriété individuelle; les radicaux et la propriété individuelle; propriété individuelle et code bourgeois; la propriété individuelle et l'impôt; la propriété
+individuelle et le droit successoral; la Révolution [p. 102] fran-
 
-! [p. 102] çaise et le droit successoral; la propriété individuelle
-1 et les lois bourgeoises d'expropriation; la propriété
+çaise et le droit successoral; la propriété individuelle
+et les lois bourgeoises d'expropriation; la propriété
 individuelle et les sociétés de commerce; propriété individuelle et sociétés anonymes;
-à au commencement de ce cahier, Charles Péguy, averRU tissement, de la raison;
+à au commencement de ce cahier, Charles Péguy, avertissement, de la raison;
 Avant qu'on étudie à leur tour ces études,-avant qu'on
-à y soit même introduit par l'auteur, il est indispensable
-que l'on soit averti que l'auteur n'y fait appel qu'à la rai-
-! son. Cela est indispensable en un temps où la raison a
-1008 presque autant que jamais des ennemis, qui sont dangeME. reux, où elle a plus que jamais des faux amis, qui sont
-à plus dangereux. On doit nommer ennemis de la raison
+y soit même introduit par l'auteur, il est indispensable
+que l'on soit averti que l'auteur n'y fait appel qu'à la raison. Cela est indispensable en un temps où la raison a
+1008 presque autant que jamais des ennemis, qui sont dangereux, où elle a plus que jamais des faux amis, qui sont
+plus dangereux. On doit nommer ennemis de la raison
 « 1 les déments qui exercent leur démence contre la raison.
-4 à Et on doit nommer les faux amis de la raison les déments
-LA: qui veulent que la raison procède par les voies de la
-À déraison.
-dE La raison ne procède pas par la voie de l'autorité.
-a « Comme elle n'admet de celui qui enseigne aucune intimi04.!:
+Et on doit nommer les faux amis de la raison les déments
+qui veulent que la raison procède par les voies de la
+déraison.
+La raison ne procède pas par la voie de l'autorité.
+Comme elle n'admet de celui qui enseigne aucune intimi04.!:
 à dation, chantage ni menace, comme elle ne reçoit aucun
-! exercice de force, aucun excès de pouvoir, aucun pouvoir,
-à commandement, abus ni coup d'État, elle ne suppose de
-celui qui est enseigné aucune làcheté. C'est donc trahir la
-LE raison, c'est faire déraisonner la raison que de vouloir
-a assurer le triomphe de la raison par les moyens de
-à l'autorité.
+exercice de force, aucun excès de pouvoir, aucun pouvoir,
+commandement, abus ni coup d'État, elle ne suppose de
+celui qui est enseigné aucune lâcheté. C'est donc trahir la
+raison, c'est faire déraisonner la raison que de vouloir
+assurer le triomphe de la raison par les moyens de
+l'autorité.
 La raison ne procède pas de l'autorité gouvernementale.
 C'est donc trahir la raison que de vouloir assurer le
-à triomphe de la raison par des moyens gouvernementaux.
+triomphe de la raison par des moyens gouvernementaux.
 C'est manquer à la raison que de vouloir établir un gouvernement de la raison. Il ne peut y avoir, il ne doit y
-à avoir ni ministère, ni préfecture, ni sous-préfecture de la
+avoir ni ministère, ni préfecture, ni sous-préfecture de la
 raison, ni consulat ni proconsulat de la raison. La raison
 ne peut pas, la raison ne doit pas commander au nom
 d'un gouvernement. Faire ou laisser opérer par un préfet
 des perquisitions dans la chambre d'une institutrice, quand
 
-[p. 103] même le préfet serait un préfet républicain, quand même;
+[p. 103] DE LA RAISON
+
+même le préfet serait un préfet républicain, quand même;
 l'institutrice ne serait pas une institutrice républicaine, ce
 n'est pas attenter à la liberté seulement, c'est attenter à la
 raison. La raison ne demande pas, la raison ne veut pas,
@@ -3664,15 +3560,14 @@ la raison n'accepte pas qu'on la défende ou qu'on la soutienne ou qu'on agisse 
 l'autorité gouvernementale. En aucun sens la raison n'est
 la raison d'État. Toute raison d'État est une usurpation
 déloyale de l'autorité sur la raison, une contrefaçon, une
-En particulier la raison ne proeède pas de l'autorité mili- -
-taire. Elle ignore totalement l'obéissance passive. C'est
+En particulier la raison ne procède pas de l'autorité militaire. Elle ignore totalement l'obéissance passive. C'est
 trahir la raison que de vouloir assurer la victoire de la;
 raison par la discipline qui fait la force principale des
 armées. C'est faire déraisonner la raison que de l'enseigner
 par les moyens militaires. La raison ne demande pas,
 n'accepte pas l'obéissance. On ne commande pas au nom
 de la raison comme on commande à la manœuvre.
-aucune armée de la raison, aucuns soldats de la raison, et
+Il n'y a aucune armée de la raison, aucuns soldats de la raison, et
 surtout il n'y a aucuns chefs de la raison. Il n'y a même, à
 parler proprement, aucune guerre de la raison, aucune
 campagne, aucune expédition. La raison ne fait pas la
@@ -3683,11 +3578,10 @@ elle n'enlève pas des positions; elle ne force pas des passages;
 elle ne fait pas des entrées solennelles; ni elle ne couche
 comme le vainqueur militaire sur le champ de bataille.
 La raison ne procède pas de l'autorité religieuse. Il fallait
-une insanité inouie pour oser instituer le culte de la
+une insanité inouïe pour oser instituer le culte de la
 déesse Raison. Et si l'on peut excuser une insanité dans
 un temps d'affolement, déclarons-le haut: la froide répétition politique de cette insanité, la commémoration concertée de cette insanité constitue l'indice
-non marqué, ce cahier n'est pas mis dans le com-
-, merce; il n'est donc mis en vente que dans les collec103.
+non marqué, ce cahier n'est pas mis dans le commerce; il n'est donc mis en vente que dans les collec103.
 
 [p. 104] tions complètes de la troisième série; nous mettons en
 vente à la librairie des cahiers:
@@ -3695,16 +3589,16 @@ vente à la librairie des cahiers:
 L'avertissement que l'on a pu lire dans le quatrième
 cahier de la troisième série n'a pas été réimprimé dans
 l'édition Ollendorff;
-marqué trois francs cinquante ;
-Cinquième cahier de la troisième série, un cahier -
+volume marqué trois francs cinquante ;
+Cinquième cahier de la troisième série, un cahier
 jaune de 72 pages, bon à tirer du jeudi 19 décembre
 ; GEORGES DELAHACHE. — Juifs; — introduction du
-gérant ; :
-Le mémoire que l'on va lire a été publié pour la pres à mière fois chez Ollendorff, en 1901. L'auteur l'avait écrit en
-5 1900, quand l'affaire battait son plein, quand elle finissait
-? en effet. L'auteur est un Juif. Il a même un beau nom juif.
-È Mais il a garder ici un pseudonyme habituel.
-A Cette seconde édition est complètement refondue. Mais
+gérant ;
+Le mémoire que l'on va lire a été publié pour la première fois chez Ollendorff, en 1901. L'auteur l'avait écrit en
+1900, quand l'affaire battait son plein, quand elle finissait
+en effet. L'auteur est un Juif. Il a même un beau nom juif.
+Mais il a dû garder ici un pseudonyme habituel.
+Cette seconde édition est complètement refondue. Mais
 nous n'avons pas pu lui enlever cette marque particulière
 d'une affaire qui reste ineffaçable, et qui dans la mémoire
 de l'humanité sera grande longtemps après que les Etats-
@@ -3712,17 +3606,15 @@ Majors constitués pour elle et par elle auront fini de se
 décomposer. Les dreyfusards modestes, qui forment le:
 ; fond de nos abonnés, seront heureux de retrouver pour une
 heure un certain ton que nous avons pensé qui serait
-éternel, et qui date aujourd'hui déjà. À
-Le mémoire de M. Delahache est préalable, en ce sens À
+éternel, et qui date aujourd'hui déjà.
+Le mémoire de M. Delahache est préalable, en ce sens
 qu'il déblaie le terrain. Au cœur de l'affaire, sous la
-poussée des haines antisémitiques, nous répondions victo- à
-rieusement, par défi ou sincèrement, qu'il n'y a pas de
+poussée des haines antisémitiques, nous répondions victorieusement, par défi ou sincèrement, qu'il n'y a pas de
 
-[p. 105] question juive. On risque toujours de dire une bêtise
+[p. 105] JUIFS question juive. On risque toujours de dire une bêtise
 quand on prétend qu'il n'y a pas une question. C'est la
 question qui manque le moins. Nous nous en sommes
-aperçus depuis. Des déchirements douloureux, des défec- a
-tions lâches, des injures graves, — et, au contraire, des set
+aperçus depuis. Des déchirements douloureux, des défections lâches, des injures graves, — et, au contraire, des
 dévouements tenaces, des amitiés fidèles nous ont avertis
 qu'il y a une question juive, et sans doute plusieurs questions juives.
 Le mémoire de M. Delahache déblaie cette question. IL 1300
@@ -3742,74 +3634,73 @@ conseil général de l'Yonne; à quoi servent les armées
 permanentes; deux cas de refus de service militaire en
 Hollande ;
 Cahiers de la Quinzaine, 8, rue de la Sorbonne
+Samedi 12 octobre 1901 Mon cher Guieysse
 Nous avons des abonnés communs. L'un d'eux hésite
 à s'abonner à la troisième série des cahiers, qu'il aime
 beaucoup, parce que les cahiers, dit-il, ne lui profitent
 qu'à lui seul.
-Vous le connaissez; nous le nommerons pour la commodité du réeit le docteur Durand: médecin dans un petit
+Vous le connaissez; nous le nommerons pour la commodité du récit le docteur Durand: médecin dans un petit
 village de la Brie, abonné à Pages libres”, il est venu
 
 [p. 106] vous voir au 16 de la rue de la Sorbonne, où nous
 demeurions. Dans le petit village où il exerce, parmi les
 paysans, les cahiers n'intéressent rigoureusement que lui.
-Est-ce raison pour qu'il interrompe un abonnement
+Est-ce une raison pour qu'il interrompe un abonnement
 commencé au cours de la deuxième série? J'ai peur qu'il ne
 
-; s'abuse, comme la plupart de nos amis communs, sur l'ex-
-à tension possible de la véritable propagande.
+s'abuse, comme la plupart de nos amis communs, sur l'extension possible de la véritable propagande.
 
-s. Que dans un petit village il y ait un homme à qui les
+Que dans un petit village il y ait un homme à qui les
 cahiers profitent, c'est un résultat que ma modestie trouve
 déjà considérable. Et s'il y avait beaucoup de villages où
-; les cahiers profiteraient même à un seul homme, un tel
-4 résultat passerait nos espérances d'aujourd'hui. Enfin si
-Fe: nos cahiers étaient brusquement lus dans tous les villages
+les cahiers profiteraient même à un seul homme, un tel
+résultat passerait nos espérances d'aujourd'hui. Enfin si
+nos cahiers étaient brusquement lus dans tous les villages
 de France, nous commencerions à nous méfier, nous,
 serions les premiers à nous méfier, parce que ce serait sans
 
 doute que nous aurions dit des bêtises. Et non seulement
-4 nous aurions de la méfiance, mais nous aurions peur, que
-mn? cette soudaine réussite universelle ne devint dangereuse
+nous aurions de la méfiance, mais nous aurions peur, que
+cette soudaine réussite universelle ne devint dangereuse
 pour la liberté, pour la variété de l'esprit français.
 
-; à Laissons désormais ces rêves de despotisme déguisés.
+Laissons désormais ces rêves de despotisme déguisés.
 
 Renonçons à tenter le coup de la grâce. Reconnaissons que
 
-4 la conversion soudaine en masse est dans le temps présent
+la conversion soudaine en masse est dans le temps présent
 
-É toujours grossière et causée par des malentendus. Sachons
-é que la propagande est soumise aux lois ordinaires du
-È travail, que l'on n'a rien sans peine, — etsans peine lente.
+toujours grossière et causée par des malentendus. Sachons
+que la propagande est soumise aux lois ordinaires du
+travail, que l'on n'a rien sans peine, — et sans peine lente.
 
-Sachons que la formation d'un esprit n'est pas l'applif cation d'une étiquette. Habituons-nous à cette idée que
-à d'avoir contribué à former un seul esprit dans le monde
+Sachons que la formation d'un esprit n'est pas l'application d'une étiquette. Habituons-nous à cette idée que
+d'avoir contribué à former un seul esprit dans le monde
 
 est un résultat déjà considérable. Nous ne sommes pas des
 grands capitalistes d'esprits et de consciences. Nous ne
 sommes pas des grands propriétaires d'hommes. Sachons
-. procéder par élaboration laborieusement lente. Sachons
+procéder par élaboration laborieusement lente. Sachons
 nous adresser aux esprits individuels, aux consciences per-
 
 Notre abonné commun ne peut donner ses cahiers à lire
-aux paysans. D'abordil peut, il doit leur donner à lire le
-: Jean Coste. Il a pu leur donner à lire les Courriers de
+aux paysans. D'abord il peut, il doit leur donner à lire le
+Jean Coste. Il a pu leur donner à lire les Courriers de
 
 Chine, l'histoire d'Hervé, le Danton même, en les y aidant
 beaucoup. Il peut leur donner à Kre nos Mémoires et
 
 [p. 107] Dossiers. Je m'en tiens à ces quelques exemples, ne voulant
-pas refaire ici mon catalogue. à.
-Mais je veux pénétrer avec lui au cœur du débat. Je sais Gel
+pas refaire ici mon catalogue.
+Mais je veux pénétrer avec lui au cœur du débat. Je sais
 qu'en effet la plupart de nos cahiers ne lui servent qu'à lui,
 en ce sens que seul dans son village il peut les lire. Et je
 maintiens que ces cahiers à extension limitée ne sont pas
-moins indispensables. -
+moins indispensables.
 Quand un instituteur a mis son brevet supérieur par
-dessus son brevet simple, quand un professeur a mis son à
+dessus son brevet simple, quand un professeur a mis son
 agrégation par dessus sa licence, la première fois qu'il se
-trouve devant un auditoire non figuré d'élèves, il com- à
-mence un nouvel apprentissage, l'apprentissage de la
+trouve devant un auditoire non figuré d'élèves, il commence un nouvel apprentissage, l'apprentissage de la
 réalité. Quand ensuite il continue son métier, tout le:
 monde sait qu'il faut qu'il se rafraîchisse perpétuellement
 lesprit. On aura beau avoir été reçu premier au brevet
@@ -3833,48 +3724,47 @@ d'action ne se renouvelle pas régulièrement, cela est inadmissible.
 Je vais plus loin: n'y aurait-il pas quelque orgueil, —
 
 [p. 108] venu du catholicisme? — à nous imaginer que nous
-. pouvons enseigner le prochain sans commencer par nous
-enseigner nous-mêmes, cultiver le voisin sans avoir comx mencé par nous cultiver nous-mêmes, apprendre au concitoyen sans avoir commencé par nous avoir appris à nousmêmes. C'est une illusion dangereuse que de croire que
+pouvons enseigner le prochain sans commencer par nous
+enseigner nous-mêmes, cultiver le voisin sans avoir commencé par nous cultiver nous-mêmes, apprendre au concitoyen sans avoir commencé par nous avoir appris à nousmêmes. C'est une illusion dangereuse que de croire que
 l'on peut publier sans recevoir, écrire sans lire, parler
 sans écouter, produire sans se nourrir, donner de soi sans
-à se refaire.
+se refaire.
 Tout ce que nous savons, au contraire, de biologie et en
 particulier de psychologie tend à nous démontrer, à nous
 confirmer ce que le simple raisonnement faisait prévoir,
 que la perpétuelle déperdition de la vie et du travail exige
-: une réparation perpétuelle. On ne peut pas faire une leçon:
+une réparation perpétuelle. On ne peut pas faire une leçon:
 même honnête si on n'y pense pas d'avance, à chaque fois.
 Nous savons tous que les professeurs honnêtes préparent,
-à au moins en ce sens, toutes leurs leçons. Mieux vaut une
+au moins en ce sens, toutes leurs leçons. Mieux vaut une
 leçon moyenne, exprès préparée, qu'une ancienne leçon
 meilleure, que l'on sert sans la penser. Mais la préparation
-; est rigoureusement indispensable quand on veut parler au
-À peuple, parce que cet auditoire est nouveau pour nous.Les:
+est rigoureusement indispensable quand on veut parler au
+peuple, parce que cet auditoire est nouveau pour nous.Les:
 plus compétents, parce qu'ils sont les plus honnêtes,
 éprouvent le besoin de se repréparer ainsi. Ni M. Gustave;
 Lanson ne parlerait de Corneille, ni M. Gabriel Monod des
 croisades, ni M. Duclaux de la rage, dans n'importe quelle?
 Université populaire, sans y avoir pensé. Nous savons tous
-é comme est désagréable, dans une leçon qu'on écoute, la
+comme est désagréable, dans une leçon qu'on écoute, la
 lecture de vieilles notes, et comme elles y font l'effet d'un
 poids mort.
 La réparation organique, la reconstitution mentale est
 surtout nécessaire pour ceux de nous qui vivent isolés. (
 Dans les compagnies la conversation communique déjà les:
 éléments d'une réparation automatique inaperçue. Mais
-c'est justement parce que le docteur Durand n'a personne à à
+c'est justement parce que le docteur Durand n'a personne à
 qui, autour de lui, communiquer les cahiers, que je connais
 qu'il n'a personne aussi, autour de lui, de qui recevoir ce
 qui pourrait provisoirement lui tenir lieu des cahiers. Je le
 lui demande en toute sincérité: a-t-il reçu dans les années
 de son apprentissage un enseignement assez vaste, assez
 
-[p. 109] surabondant, assez éternel, et pour tout dire assez sur-:
-humain, ou a-t-il en soi-même une source originelle assez
-redondante, assez surhumaine aussi, pour parler utilement Se
+[p. 109] surabondant, assez éternel, et pour tout dire assez surhumain, ou a-t-il en soi-même une source originelle assez
+redondante, assez surhumaine aussi, pour parler utilement
 aux paysans, aux ouvriers sans garder par l'intermédiaire
 de nos cahiers communication et causerie avec vous et
-. avec M. Sorel, avec Antonin Lavergne ou Romain Rolland,
+avec M. Sorel, avec Antonin Lavergne ou Romain Rolland,
 avec Lagardelle ou Bernard Lazare, avec Deshairs ou:
 Lionel Landry, avec Jean Deck ou Pierre Quillard, avec
 Jaurès ou les adversaires de Jaurès.
@@ -3883,7 +3773,7 @@ ce qu'ily a d'urgent. Ce qu'il y a d'urgent, c'est de savoir
 ce que l'on dit. Ne recommençons pas le bourgeois pressé
 qui crie à son cocher: Allons, roulez, cocher, ventre à
 terre. — Mais monsieur, où allons-nous? — Roulez, roulez
-toujours, nous verrons tout à l'heure, je vous le dirai enroute.
+toujours, nous verrons tout à l'heure, je vous le dirai en route.
 Ce qu'il y a d'urgent, c'est de prendre son temps, c'est de ne
 pas bafouiller, de réfléchir, de penser, de voir, de prévoir.
 Ce qu'il y a d'urgent, c'est de faire une heure de métaphysique et deux heures de morale par semaine. C'est de faire
@@ -3900,8 +3790,7 @@ le livre de fond pour gagner de l'argent à la brochure de
 propagande, c'est mal administrer son temps, c'est mal
 administrer sa finance. Au fond c'est faire un mauvais
 calcul. N'éliminons pas le trois cinquante. N'oublions pas
-qu'un sou de journal par jour fait dix-huit francs vingt-:
-cinq au bout de l'année. Surtout ne laissons pas dire que
+qu'un sou de journal par jour fait dix-huit francs vingtcinq au bout de l'année. Surtout ne laissons pas dire que
 les livres sérieux ne sont bons que pour les bourgeois, car
 alors, mon cher docteur, il faudrait être bourgeois, vu
 que l'humanité n'est pas faite afin de réaliser le socialisme,
@@ -3913,29 +3802,28 @@ VII
 [p. 110] Je ne crois plus, mon cher docteur, aux hommes pressés.
 Tous les affairés, tous les affolés, tous les rapides que j'ai
 connus n'ont jamais rien produit à ma connaissance; mais
-; il m'a été donné d'approcher quelques-uns des hommes qui
+il m'a été donné d'approcher quelques-uns des hommes qui
 produisent le plus de travail ouvrable. Soyez assuré,
 docteur, qu'ils ne courent pas au pas gymnastique. Pour
 m'en tenir aux mêmes exemples, M. Lanson parle avec
 douceur et lenteur, M. Gabriel Monod avec lenteur et gravité, M. Duclaux, s'il parle un peu vite, c'est son débit
 naturel, et non pour se dispenser de penser à ce qu'il dit
 Surtout évitons de laisser croire que l'art, la philosophie
-et la science est faite pour les bourgeoïs, et que la seule
+et la science est faite pour les bourgeois, et que la seule
 propagande est faite pour les socialistes. Avant de propagander, il faut savoir un peu ce que l'on propagandera. Si
 nous laissons aux bourgeois tout le travail supérieur de
 l'humanité, ce travail sera fait bourgeoisement, c'est-à-dire
-mal, nous n'aurons gardé pour nous qu'un travail décaF pité. L'intérêt commun de l'humanité laborieuse et de
-É l'opérariat humain exige au contraire que ce soient les
+mal, et nous n'aurons gardé pour nous qu'un travail décapité. L'intérêt commun de l'humanité laborieuse et de
+l'opérariat humain exige au contraire que ce soient les
 socialistes qui fassent, tant qu'ils peuvent, le travail supérieur de l'humanité.
-: Il faut donc justement que ce soit nous qui lisions les
+Il faut donc justement que ce soit nous qui lisions les
 documents, les études et contributions, les œuvres qui
-à ennuieraient les paysans et les ouvriers. Si les seuls
+ennuieraient les paysans et les ouvriers. Si les seuls
 bourgeois les lisent, outre qu'ils n'en seront pas bons
 lecteurs, comme ils garderont pour eux ce qu'ils auront lu,
 rien de ce qu'il y a de mieux dans l'humanité ne passe aux
 paysans, aux ouvriers. Si nous lisons, nous, il en passera
-toujours quelque bien. Ne croyons pas que la seule trans-
-; cription, le seul décalque des connaissances ait des
+toujours quelque bien. Ne croyons pas que la seule transcription, le seul décalque des connaissances ait des
 résultats. Ayons l'esprit plus libre. Il n'est pas indispensable que la connaissance reçue ait son application immédiate. La nourriture de l'esprit est à plus longue échéance.
 Elle est aussi à élaboration plus souple. Il ne s'agit pas
 qu'on reçoive en son esprit des connaissances d'art, de philosophie ou de science, et qu'on les transvase, toutes crues,
@@ -3948,6 +3836,7 @@ photographie de Tolstoi et Gorki se promenant ensemble à Tasnaia Poliana; cette
 par une des filles de Tolstoi; elle a été communiquée à
 Deshairs par le docteur Schlepianoff; nous l'avons fait
 reproduire à trois cents exemplaires; nous la vendons
+deux francs
 Sixième cahier de la troisième série, un cahier jaune
 de 72 pages, bon à tirer du samedi 28 décembre 1901;
 un franc
@@ -3957,7 +3846,7 @@ quinzième arrondissement, datée de Paris, août 1900;
 les rôles ont tous été tenus par des ouvriers; dédiée
 à l'ouvrier Jean Allemane;
 dans le même cahier, introduction du gérant;
-La pièce que l'on va lire pouvait agréablement se -
+La pièce que l'on va lire pouvait agréablement se
 nommer La Grève des Forgerons. On eût ainsi réhabilité
 un titre que M. François Coppée a fortement compromis.
 L'auteur, qui est un homme sérieux, s'est refusé cette fantaisie. Il a gardé le titre simple et général. Il a gardé le
@@ -3969,51 +3858,48 @@ en effet noter que cette pièce particulièrement contemporaine est exactement c
 [p. 112] n'a rien fait pour épater le bourgeois. Les personnages
 viennent quand ils ont à venir, et non quand ils ont à faire
 un effet de venue; ils parlent pour dire, agissent pour
-4 faire, paraissent comme ils sont, ils ne paradent ni ne
-ni: déclament ni ne posent; ils ne quêtent pas l'applaudisLes sement; tout se passe, en un sens, comme si le spectateur
+faire, paraissent comme ils sont, ils ne paradent ni ne
+déclament ni ne posent; ils ne quêtent pas l'applaudissement; tout se passe, en un sens, comme si le spectateur
 n'était pas là.
-: Je ne veux pas entrer incidemment dans le grand débat
-50e du classique et du romantique, du classique humain et du
-“5, romantique bourgeois. Mais dans les limites où l'on va
+Je ne veux pas entrer incidemment dans le grand débat
+du classique et du romantique, du classique humain et du
+romantique bourgeois. Mais dans les limites où l'on va
 nous poser le problème, si l'on veut accabler pour les
-3 à besoins de la politique Racine sous Hugo, Andromaque
-É sous Hernani, et Phèdre sous Ruy Blas, nous en tenant
-Le donc aux tragédies classiques françaises et aux drames
-4 romantiques en français, nous devons constater que le
+besoins de la politique Racine sous Hugo, Andromaque
+sous Hernani, et Phèdre sous Ruy Blas, nous en tenant
+donc aux tragédies classiques françaises et aux drames
+romantiques en français, nous devons constater que le
 classique se connaît à sa sincérité, le romantique à son
 insincérité laborieuse. Au moins en ce sens, la Grève est
 proprement classique. Ce qui fait le classique n'est pas la
 matière traitée, ce n'est pas le génie ou le talent, c'est la
-Eee forme d'art. Jean Hugues a traité un sujet que Racine ou
-'.: Molière n'avaient pas accoutumé de traiter. Mais sa forme
-Et dramatique est la forme de Racine et la forme de Molière.
+forme d'art. Jean Hugues a traité un sujet que Racine ou
+Molière n'avaient pas accoutumé de traiter. Mais sa forme
+dramatique est la forme de Racine et la forme de Molière.
 Comme eux il est simple, comme eux il est général, comme
 eux il est sincère, comme eux il évite les confusions,
-4; comme eux il s'en tient à quelques personnages, parce
-Re. qu'aussitôt après on ne sait plus ce que l'on dit.
-À La preuve que la Grève est bien faite, classique, sincère,
-- c'est que tous les problèmes aujourd'hui posés de la grève
-À à réelle se posent aussi bien de la grève ainsi représentée.
+comme eux il s'en tient à quelques personnages, parce
+qu'aussitôt après on ne sait plus ce que l'on dit.
+La preuve que la Grève est bien faite, classique, sincère,
+c'est que tous les problèmes aujourd'hui posés de la grève
+réelle se posent aussi bien de la grève ainsi représentée.
 Les trois actes que l'on va lire ne composent pas une pièce
 à thèse. Ils ne présentent que le perpétuel thème de la
 réalité.
-à Le texte était difficile à établir. Il est évident que pour
-: la représentation les personnages doivent parler ouvrier
-à et paysan. Nous n'avons altéré le français de la typogra
-: phie que dans la mesure où cela était indispensable.
+Le texte était difficile à établir. Il est évident que pour
+la représentation les personnages doivent parler ouvrier
+et paysan. Nous n'avons altéré le français de la typographie que dans la mesure où cela était indispensable.
 : aurait une espèce d'affectation à traduire en typographie
 toutes les nuances du parler populaire quand il ne s'agit
 
-[p. 113] pas de patois proprement dits. Les altérations typogra- a
-phiques sont beaucoup plus désagréables au regard que
-les altérations ou les aliénations parlées ne sont désa- je
-gréables à l'ouie. Les acteurs feront le nécessaire. Ils:
+[p. 113] pas de patois proprement dits. Les altérations typographiques sont beaucoup plus désagréables au regard que
+les altérations ou les aliénations parlées ne sont désagréables à l'ouïe. Les acteurs feront le nécessaire. Ils:
 obtiendront un parler populaire non pas en vulgarisant
 le parler littéraire, mais en imitant le parler populaire
 lui-même.
 Une lettre de Maurice Bouchor;
 L'affaire Téry; une lettre à M. Gustave Téry, datée
-Cahiers de la Quinsaine, 16, rue de la Sorbonne, au
+Cahiers de la Quinzaine, 16, rue de la Sorbonne, au
 second, dimanche 24 mars 1901, adressée mon cher
 camarade ;
 Septième cahier de la troisième série, un cahier jaune
@@ -4022,7 +3908,7 @@ M. Gustave Téry, — polémiques et dossiers; une
 réponse de Gustave Téry; réponses particulières à
 M. Gustave Téry; une lettre de M. Gallouédec, datée
 mercredi soir, 8 janvier 1902, adressée mon cher
-Pégur ;
+Péguy ;
 Gustave Hervé, l'Anniversaire de Wagram, article incriminé, publié dans le Travailleur Socialiste de l'Yonne,
 numéro du samedi 20 juillet 1901; à nos amis de l'Yonne,
 article publié dans le même journal, numéro du samedi
@@ -4035,13 +3921,13 @@ novembre 1901;
 
 marqué un franc, ce cahier est complètement épuisé;
 : en dehors des collections complètes, il n'en reste aucun
-: exemplaire; il n'est donc mis en vente que dans les
+exemplaire; il n'est donc mis en vente que dans les
 
 collections, complètes, de la troisième série;
 Huitième cahier de la troisième série, un cahier
 jaune de 116 pages, bon à tirer du jeudi 13 février 1902;
 
-BERNARD-LAZARE. — ZL'oppression des Juifs dans
+BERNARD-LAZARE. — L'oppression des Juifs dans
 
 l'Europe orientale, — les Juifs en Roumanie, — daté
 
@@ -4068,7 +3954,9 @@ se constituait sur le principe des nationalités, on le considérera comme un é
 vue du théologien ait disparu, bien au contraire, mais il
 n'est plus exposé ouvertement. Si la pensée de la réaction.
 
-[p. 115] cléricale est la reconstitution de l'État chrétien, elle la
+[p. 115] LES JUIFS EN ROUMANIE
+
+cléricale est la reconstitution de l'État chrétien, elle la
 dissimule sous un traditionalisme national qui, moins
 brutalement choquant, est susceptible de rallier un plus
 grand nombre d'adhérents. Le fait n'en subsiste pas moins,
@@ -4097,7 +3985,7 @@ seizième siècle, depuis Reuchlin combattant contre les
 dominicains, les Juifs avaient trouvé des défenseurs, des
 apologistes même, et le mouvement qui devait aboutir, à
 la veille de la Révolution, aux écrits de Mirabeau et de
-Grégoire en faveur de l'émancipation des Juifs, avait de
+Grégoire en faveur de l'émancipation des Juifs, avait eu de
 Pendant la première moitié du dix-neuvième siècle, [p. 116] l'antisémitisme doctrinaire se réveilla. Le Juif libéré devint
 pour l'Église le symbole de sa défaite, elle affecta de l'en
 tenir pour responsable, alors que son rôle dans la bataille
@@ -4105,22 +3993,22 @@ avait été nul, et c'est par lui, qu'à plusieurs reprises, elle
 entama la lutte contre l'État laïque. À dater de ce moment,
 l'antisémitisme a un but: faire revivre, en l'adaptant aux
 nécessités présentes, l'ancienne législation restrictive contre
-1 les Juifs. Si ceux qui le professent nient être poussés par
+les Juifs. Si ceux qui le professent nient être poussés par
 un sentiment d'hostilité envers la foi juive, et s'il est vrai
 que désormais les causes religieuses sont subordonnées
 aux causes économiques, alors qu'elles les dominaient jadis,
-à seules ces causes religieuses, en ravivant la force encore
+seules ces causes religieuses, en ravivant la force encore
 
-à vivace des préjugés vieux de deux mille ans, peuvent
+vivace des préjugés vieux de deux mille ans, peuvent
 
 exaspérer les raisons tirées de la concurrence ou du protectionnisme chauvin. Seules, elles seraient capables de
-. faire aboutir l'antisémitisme théorique en le traduisant en
+faire aboutir l'antisémitisme théorique en le traduisant en
 
 loi. L'Europe occidentale verra-t-elle un tel recul? Il est
-bavaroise adopter par 77 voix contre 51 la proposition
+incontestable qu'elle y tend et, en 1901, on a vu la Diète bavaroise adopter par 77 voix contre 51 la proposition
 
-3 d'un député du centre catholique, limitant le nombre des
-? juges israélites en Bavière. C'est là un fait isolé, ce n'en
+d'un député du centre catholique, limitant le nombre des
+juges israélites en Bavière. C'est là un fait isolé, ce n'en
 
 est pas moins un symptôme, et nous avons sous les yeux
 
@@ -4132,23 +4020,19 @@ orientale, le droit en est encore à ce stade de son développement où on ne le
 
 dans deux pays, le Juif est placé encore sous le régime des
 
-; lois d'exception: ce sont la Russie et la Roumanie. Dans
+lois d'exception: ce sont la Russie et la Roumanie. Dans
 
 le premier, il est vrai, la liberté n'est pas, et le droit est
 
 nié tous les jours; dans le second, la liberté est inscrite
 
-dans la Constitution avec le droit pour tous, sans di- à
+dans la Constitution avec le droit pour tous, sans distinction de croyances, et c'est à l'aide d'un artifice que le
 
-stinction de croyances, et c'est à l'aide d'un artifice que le
-
-Juif est frappé. C'est dans ces deux pays que je veux mon- à
-
-trer la condition des Israélites, leur état économique, tel
+Juif est frappé. C'est dans ces deux pays que je veux montrer la condition des Israélites, leur état économique, tel
 
 que l'ont amené leurs coutumes religieuses, leur vie sociale
 
-et la situation juridique où ils ont été et sont toujours À
+et la situation juridique où ils ont été et sont toujours
 
 placés. J'examinerai ensuite les solutions à apporter et s'il
 
@@ -4185,27 +4069,27 @@ trouve qu'il est homme.
 Je trouve admirable la scène qui suit la conférence pédagogique: d'abcrd des plaintes banales et abstraites; mais
 après que Jean a révélé à ses collègues la profondeur de
 leur misère, tous deviennent songeurs; « aucune lueur de
-Lire les revues anarchico-littéraires qui paraissaient il y a
+(1) Lire les revues anarchico-littéraires qui paraissaient il y a
 sept ans.
 
 [p. 118] révolte ne brillait plus dans les yeux et les dos courbés
-1 semblaient ployer sous le poids ».
+semblaient ployer sous le poids ».
 Je crois que les camarades apprécieront la vérité d'une
 situation de ce genre, que des lettrés corrompus par la vie
 mondaine comprendront mal. La civilisation organise tout
-1 un système de ruses pour nous empêcher de regarder en
+un système de ruses pour nous empêcher de regarder en
 nous-mêmes; mais à l'épreuve de la pauvreté, tout cet
 échafaudage tombe en miettes; le premier contact de la
 misère nous ouvre la mystérieuse cachette de l'âme; si
 Rousseau a été si pénétrant et a découvert ce qu'il appelait la nature, c'est que son génie avait été aiguisé par une
-à vie toujours voisine de la misère. Que d'hommes de talent
+vie toujours voisine de la misère. Que d'hommes de talent
 se sont éteints quand ils ont participé aux mensonges
 conventionnels de la société bourgeoise?
-La force intérieure de l'homme se mesure dans les crises -
-. où il se trouve seul en présence de lui-même, au moment
+La force intérieure de l'homme se mesure dans les crises
+où il se trouve seul en présence de lui-même, au moment
 où il connaît tout ce qu'a d'horrible et d'inexorable l'existence. Un faible cherche à se cacher la vue du calice: il
-4 ferme les yeux ou s'étourdit de paroles vengeresses; le fort
-: descend jusqu'au fond de lui-même et se demande: « Quel
+ferme les yeux ou s'étourdit de paroles vengeresses; le fort
+descend jusqu'au fond de lui-même et se demande: « Quel
 est mon droit? » Acculé aux dernières détresses, Jean
 Coste dit: « Ai-je le droit de disposer de la vie des miens? »
 Question terrible qui a fait trembler d'effroi plus d'un
@@ -4216,7 +4100,7 @@ de notre pauvre instituteur; car il faut un courage, qui
 dépasse celui des héros cornéliens, pour subir les impurs
 contacts de certaines misères, quand aucune illusion ne,
 vous dissimule plus la fatalité de la vie.
-Mais « l'affreuse pensée comme dit M. Lavergne,
+Mais « l'affreuse pensée », comme dit M. Lavergne,
 reviendra et alors? L'habitude des humiliations produit
 une déchéance progressive de la volonté même chez les
 plus fortement trempés, et l'expérience nous apprend que
@@ -4225,13 +4109,13 @@ aisé de les remonter. Peu de gens croient à la possibilité de
 relever la femme tombée; chez elle l'humiliation a fini par
 éteindre toute volonté, elle est comme un automate. Peutêtre Jean rencontrera-t-il un aide avant que la force lui
 
-[p. 119] manque: le hasard est grand maître en ce monde: il y a à
+[p. 119] manque: le hasard est grand maître en ce monde: il y a
 des braves gens, malheureusement leur puissance est le
-plus souvent irop faible, et l'auteur nous l'apprend luimême dans l'épisode du curé.
+plus souvent trop faible, et l'auteur nous l'apprend luimême dans l'épisode du curé.
 
 Bien des fois l'instituteur et sa femme envient le sort du
 paysan et de l'ouvrier, qui ne sont pas des naufragés
-comme eux. Écrasé par ses maïtres, jalousé par des travailleurs qui sont plus heureux que lui, l'instituteur de village
+comme eux. Écrasé par ses maîtres, jalousé par des travailleurs qui sont plus heureux que lui, l'instituteur de village
 a reçu pour tout viatique une instruction qui le rend particulièrement sensible à la souffrance!
 
 Le paysan avec son lopin de terre, l'artisan avec son
@@ -4262,7 +4146,7 @@ en fassent ressortir les enseignements pratiques.
 
 [p. 120] À Tout dans Jean Coste est sincère et vrai. Il serait vain de
 disputer si les misères de grand seigneur annoncées dans
-. les récitations de Corneille, sincères et vraies, sont pires
+les récitations de Corneille, sincères et vraies, sont pires
 que les misères misérables d'un Jean Coste. Les misères
 humaines sont misérables toutes. Il est vrai que les pauvres
 et que les malheureux conduisent leur souffrance et ne se
@@ -4270,38 +4154,37 @@ révoltent pas. Ils n'ont pas la fierté stoïcienne; ils ne sont
 ; pas durs; les pauvres sont mous. Ils ne peuvent se payer
 la révolte, ce luxe n'est permis qu'aux riches. Les seuls
 guesdistes peuvent s'imaginer, inertes, que de l'excès de la
-4 misère, de l'excès de la dépression, peut sortir le sursaut
-- de révolte. Les seuls guesdistes peuvent s'imaginer, religieux, que de l'excès de l'inanition peut sortir, par miracle,
+misère, de l'excès de la dépression, peut sortir le sursaut
+de révolte. Les seuls guesdistes peuvent s'imaginer, religieux, que de l'excès de l'inanition peut sortir, par miracle,
 de la réparation.
 Je ne sais si on entre bien dans le sens des œuvres en
-Le opposant les héros obscurs aux héros cornéliens, en les
-4 eomparant aux héros cornéliens, en mesurant leur supériorite. Toutes les misères humaines exigent du courage,
-a. et je ne serais pas étonné que dans la pensée des grands
-poètes classiques les grands personnages fussent les repré-
-5 sentants éminents de toute l'humanité. Ainsi Polyeucte
+opposant les héros obscurs aux héros cornéliens, en les
+comparant aux héros cornéliens, en mesurant leur supériorité. Toutes les misères humaines exigent du courage,
+et je ne serais pas étonné que dans la pensée des grands
+poètes classiques les grands personnages fussent les représentants éminents de toute l'humanité. Ainsi Polyeucte
 représenterait éminemment tous les martyrs obscurs, les
 Horaces les soldats obscurs, le Cid les guerriers, et Chimène
 un très grand nombre de personnes. J'entends-par qu'au
 lieu de s'opposer aux modestes ou aux humbles, les
-à grands personnages cornéliens les représentent sur un plan
-4 éminent. C'est pour des raisons d'art, et non pour des
-a causes de matière sociale, qu'ils sont éminents. Ils ne sont:
+grands personnages cornéliens les représentent sur un plan
+éminent. C'est pour des raisons d'art, et non pour des
+causes de matière sociale, qu'ils sont éminents. Ils ne sont:
 pas d'une classe éminente, mais ils sont toute l'humanité
 considérée sur un plan éminent, comme le roi représentait
-De le royaume. À
+le royaume.
 En ce sens les grands stoïciens et les grands révoltés représenteraient éminemment, ou tragiquement, les modestes
 et les humbles. S'il y avait contrariété des personnages
-à cornéliens aux hommes ordinaires, il nous serait impos-?
+cornéliens aux hommes ordinaires, il nous serait impos-?
 sible de nous retrouver en eux. Mais parce qu'ils sont nos
-4 représentants éminents, nous nous reconnaissOnS en eux,
-À et ils se reconnaissent en nous.
+représentants éminents, nous nous reconnaissOnS en eux,
+et ils se reconnaissent en nous.
 Je n'opposerai donc pas la misère d'un Jean Coste aux
 
-[p. 121] misères cornéliennes, la misère misérable d'un Jean Coste de
+[p. 121] misères cornéliennes, la misère misérable d'un Jean Coste
 aux misères de grand seigneur, mais, en art, la grande
 misère misérable d'un Jean Coste et la grande misère misérable des cornéliens seront deux coupes, selon deux
 plans différents parallèles, de la grande misère misérable
-humaine, l'une sur le plan de la grandeur classique, dutragique, la deuxième sur le plan du roman contemporain,
+humaine, l'une sur le plan de la grandeur classique, du tragique, la deuxième sur le plan du roman contemporain,
 du sérieux. Les revues anarchico-littéraires sont ici hors de
 cause, parce qu'elles ne sont d'aucun art ni d'aucune réalité.
 Les cornéliens ne sont pas des riches. Ils sont des grands.
@@ -4311,39 +4194,39 @@ Il n'y a vraiment rien de commun entre les cornéliens et
 les anarchico-littéraires.
 Les cornéliens partent sans rien casser. Polyeucte.
 Polyeucte a brisé les images des faux dieux par manifestation de vie nouvelle, non pour tragiquer sa mort. Quand
-il meurt, quel admirable détachement. Comme ilse détache
+il meurt, quel admirable détachement. Comme il se détache
 de la grandeur tragique même. Les vers de comédie arrivent au seuil de la mort, au testament.
 Il est vrai que pour l'analyse du monde matériel, mental,
 moral, pour l'analyse de la société, la pauvreté vaut au
 moins le génie. À la plupart des grands théoriciens socialistes, il a manqué d'être pauvres.
 L'usure des talents par la société bourgeoise est peut-être
-l'usure la plus grave qu'il y ait eu depuisle commencement
+l'usure la plus grave qu'il y ait eu depuis le commencement
 de l'humanité.
 Je ne crois pas que l'on puisse reprocher à Louise d'être
 comme elle est. Elle est exactement en femme ce que Jean
 est en homme. Elle conduit en femme sa misère de femme.
 Ses maladies, sa faiblesse, ne sont pas accidentelles, mais
 socialement, physiquement, moralement déterminées. Il
-fallait, ayant les parents qu'elle dans la ville où elle est,
+fallait, ayant les parents qu'elle a, dans la ville où elle est,
 qu'elle fût petite ouvrière; il fallait que son métier lui
-ruinât la santé; il fallait que le mariage l'achevat. C'est la
+ruinât la santé; il fallait que le mariage l'achevât. C'est la
 grande beauté, c'est la grande réalité de ce livre que les
 misères n'y sont pas artificieuses, mais qu'elles se commandent mutuellement, qu'elles se tiennent comme les
-. pièces d'un enfer bien fait.
+pièces d'un enfer bien fait.
 
-[p. 122] J'ai le livre attentivement une fois en copie et trois
+[p. 122] J'ai lu le livre attentivement une fois en copie et trois
 
 fois en épreuves: je n'ai pas pu trouver le joint par où
 passer. Le cercle est serré de coins et de nœuds. Notre ami
 Pierre-Félix, ému profondément à la simple lecture, m'a
 dit: Je me suis défendu; j'ai voulu savoir si on pouvait
-s'en tirer; jai relu exprès pour trouver le défaut. Un seul
-détail m'a paru douteux; j'entends par là qu'il donx nait jeu à deux effets au lieu d'un, que l'un des deux
+s'en tirer; j'ai relu exprès pour trouver le défaut. Un seul
+détail m'a paru douteux; j'entends par là qu'il donnait jeu à deux effets au lieu d'un, que l'un des deux
 était contraire à Coste, que le second pouvait ne lui être
 pas contraire.
 On a dit: C'est trop noir; ce n'est pas l'instiluteur de
 village. Il est vrai que ce n'est pas l'instituteur moyen de
-village. Mais l'auteur n'a jamais dit que ce füt l'instituteur
+village. Mais l'auteur n'a jamais dit que ce fût l'instituteur
 moyen. Avec une rare probité il nous a rappelé, aussi,
 souvent qu'il était nécessaire, quelle est dans le personnel
 primaire exactement la proportion de Jean Coste. Il n'a
@@ -4352,9 +4235,9 @@ et par un singulier retour il rejoint ici le grand Corneille,
 qui nous a si souvent proposé des vérités d'exception.
 Lavergne ici nous propose une histoire vraie d'exception.
 Et non seulement cela, mais il nous avertit honnêtement
-: qu'elle est une histoire d'exception. Cette exception est
+qu'elle est une histoire d'exception. Cette exception est
 nombreuse. L'auteur nous dit de quel nombre, et en quelle
-3 proportion. Tout au long du roman il compare son Coste
+proportion. Tout au long du roman il compare son Coste
 aux camarades, aux collègues.
 
 Dans la conférence académique en particulier, nous
@@ -4365,11 +4248,9 @@ heureux.
 
 Pour ces raisons et sous ces conditions, je maintiens que
 ce livre est profondément réaliste. On m'a dit: Parmi tant
-de misères humaines, ouvrières, paysannes, agraires, popu-
-
-è laires, votre Coste ne m'intéresse pas. IL y a d'autres
+de misères humaines, ouvrières, paysannes, agraires, populaires, votre Coste ne m'intéresse pas. IL y a d'autres
 malheureux. Il croit qu'il n'y a que lui. — Je n'ai jamais dit
-que Coste füt aimable. J'ai dit qu'il était malheureux. Et
+que Coste fût aimable. J'ai dit qu'il était malheureux. Et
 je maintiens que le roman est profondément réaliste.
 Cet accaparement de sollicitude pour soi est peut-être
 la marque la plus profondément empreinte de la misère la
@@ -4379,7 +4260,7 @@ plus basse.
 de 36 pages, papier fort, bon à tirer du samedi
 fini d'imprimer du mardi 25 février 1902;. un franc
 
-Tozrsror. — Une lettre inédite, adressée à Romain
+Tolstoï. — Une lettre inédite, adressée à Romain
 Rolland, datée du 7 octobre 188 7, adressée à monsieur
 Romain Rolland, Cher frère! écrite en français, signée
 
@@ -4415,36 +4296,33 @@ que j'étais habitué à respecter et à croire, ces violentes
 pourtant que rien n'était plus pur que l'impression qui
 vient de l'œuvre d'un grand artiste. Dans une symphonie
 de Beethoven, ou un tableau de Rembrandt, on puise non
-: seulement l'oubli de l'égoïsme, mais la force d'intelligence
-; et de bonté, qui ruisselle de ces grands cœurs. Tolstoy
+seulement l'oubli de l'égoïsme, mais la force d'intelligence
+et de bonté, qui ruisselle de ces grands cœurs. Tolstoy
 parlait de la corruption de l'art, qui déprave et qui isole
 les hommes. Où m'étais-je mieux retrempé, où avais-je
-. mieux fraternisé avec les hommes, que dans les émotions
-: communes d'un (Œdipe-Roi, ou de la Symphonie avec
+mieux fraternisé avec les hommes, que dans les émotions
+communes d'un (Œdipe-Roi, ou de la Symphonie avec
 chœurs? Mais je me défiais de moi-même, et j'avais une
-à angoisse profonde à l'idée que je perdais peut-être
-13 ma vie, qui commençait, au service d'une cause mau-
-ï vaise, quand mon désir était de la rendre utile aux
+angoisse profonde à l'idée que je perdais peut-être
+ma vie, qui commençait, au service d'une cause mauvaise, quand mon désir était de la rendre utile aux
 autres.
 J'écrivis à Tolstoy. II me répondit le 4 octobre 1887. —
 Sa lettre n'a pas besoin de commentaires. Elle reflète la
-3 tranquille et limpide lumière de son àme, — cette âme où
-à tout est raison et charité. Elle est écrite avec la bonhomie
+tranquille et limpide lumière de son àme, — cette âme où
+tout est raison et charité. Elle est écrite avec la bonhomie
 évangélique de cet artiste, insoucieux du style, uniquement
 occupé de se faire bien comprendre, ne craignant point
 de répéter sa pensée jusqu'à ce qu'elle soit enfoncée dans
-l'esprit. On entend sa parole familière: il n'écrit point, À
+l'esprit. On entend sa parole familière: il n'écrit point,
 il cause.
-Je tiens seulement à dire combien je me sens aujour-
-: d'hui, — bien plus encore qu'au moment où je reçus
+Je tiens seulement à dire combien je me sens aujourd'hui, — bien plus encore qu'au moment où je reçus
 cette lettre, — pleinement d'accord avec sa pensée. Si je
 regrette que Tolstoy se soit trompé souvent dans l'appréciation de tel ou tel grand homme, comme Beethoven
-6 ou Wagner, qu'il a eu le tort de juger sans les connaître,
-ou du moins sans les connaître suffisamment, — si je re-:
-”. grette aussi qu'il ait jugé de l'art français d'après une
-poignée de décadents ridicules de très rares exceptions
+ou Wagner, qu'il a eu le tort de juger sans les connaître,
+ou du moins sans les connaître suffisamment, — si je regrette aussi qu'il ait jugé de l'art français d'après une
+poignée de décadents ridicules (à de très rares exceptions
 près), — ce qui s'explique d'ailleurs par le fait qu'il était
-assassiné de leurs poèmes prétentieux et de leurs revues à
+assassiné de leurs poèmes prétentieux et de leurs revues
 malsaines, — en revanche, je trouve son jugement général
 sur l'art d'une vérité absolue.
 Oui, « Les produits de la vraie science et du vrai art sont
@@ -4452,14 +4330,13 @@ les produits du sacrifice et non des avantages matériels ».
 
 [p. 125] — Et ce n'est pas seulement la morale, c'est l'art même qui:
 a intérêt à ce que l'art ne soit plus la propriété d'une
-caste sociale privilégiée. Artiste, je suis le premier à appe-:
-ler de mes vœux le moment où l'art rentrera dans la masse
+caste sociale privilégiée. Artiste, je suis le premier à appeler de mes vœux le moment où l'art rentrera dans la masse
 commune de la nation, dépouillé de ses privilèges, de ses
-pensions, de ses décorations, de sa gloire officielle. Je lappelle, au node la dignité de l'art, que souillent les milliers:
+pensions, de ses décorations, de sa gloire officielle. Je lappelle, au nom de la dignité de l'art, que souillent les milliers:
 de parasites qui vivent honteusement à ses dépens. L'art
 ne doit pas être une carrière, il doit être une vocation. «
-vocation ne peut être connue et prouvée que par le sacrifice
-que fait le savant et l'artiste de son repos et de son bienêtre pour suivre sa vocation. Or » — dans la civilisation
+La vocation ne peut être connue et prouvée que par le sacrifice
+que fait le savant et l'artiste de son repos et de son bienêtre pour suivre sa vocation. Or » — Or dans la civilisation
 actuelle, il n'y a que les artistes vraiment grands, qui
 fassent de réels sacrifices; ils sont les seuls qui se heurtent
 à de rudes obstacles, parce qu'ils sont les seuls qui se
@@ -4469,10 +4346,10 @@ de débauches intellectuelles. En supprimant les privilèges
 de l'art, en augmentant les difficultés de son accès, il n'est
 donc pas à craindre qu'on fasse souffrir davantage les vrais
 artistes; on n'écartera que la multitude des fainéants qui se
-- font intellectuels pour s'éloigner du peuple, et pour éviter
+font intellectuels pour s'éloigner du peuple, et pour éviter
 des travaux plus pénibles.
 Le monde n'a pas besoin, bon an mal an, des dix mille
-œuyres d'art (ou prétendues telles) des Salons de Paris, de
+œuvres d'art (ou prétendues telles) des Salons de Paris, de
 ses centaines de pièces de théâtre, de ses milliers de romans.
 Il a besoin de trois ou quatre génies par siècle, et d'un
 peuple où soit répandue la raison, la bonté, et le sens des
@@ -4487,39 +4364,37 @@ leur art par surcroît; mais elle suflirait à enlever aux faux
 [p. 126] artistes tout désir de prendre sur leurs heures de loisir
 pour se livrer à une occupation intellectuelle, — Et combien l'art y gagnerait en santé!
 Goethe a dit quelque part: « À force d'écrire ou de lire
-; des livres, on devient soi-même un livre. » — Le caractère
+des livres, on devient soi-même un livre. » — Le caractère
 factice, morbide, étiolé de notre art d'aujourd'hui, vient de
 ce qu'il n'a plus de racines dans la vie de la terre; il n'est
-: plus l'œuvre d'hommes vivants, mais de fantômes d'hommes,
-- d'ombres d'êtres, de larves, nourries de mots, de couleurs
+plus l'œuvre d'hommes vivants, mais de fantômes d'hommes,
+d'ombres d'êtres, de larves, nourries de mots, de couleurs
 de tableaux, de sons d'instruments de musique, d'extraits
-de sensations. — Combien de vrais artistes ont déjà,
+de sensations. — Combien de vrais artistes ont dû déjà,
 doivent encore, pour ne pas vendre leur art, vivre d'un
 autre métier intellectuel à côté de leur art! Et combien ce
 métier intellectuel est plus gênant pour l'imagination créatrice, qu'un travail manuel, qui fatigue le corps, mais laisse
-4 l'esprit plus libre!
+l'esprit plus libre!
 Mais la beauté du travail artistique n'y perdra-t-elle point?
 L'art n'est-il pas exclusif? Accepte-t-il de se partager avec
-: quoi que ce soit? Et n''a-t-il pas besoin de l'entière propriété de ses journées, de toute la vie? — Mais, je le
-demande à tout artiste de bonne foi: « Produit-on beau-
-É coup plus lorsqu'on a toute la journée libre, que lorsqu'on
-À n'a que deux heures par jour? » J'ai souvent fait pour moi
-l'expérience du contraire. La gêne n'est pas inutile à l'es-
-ï prit. Une liberté trop grande est mauvaise inspiratrice; elle
-: porte la pensée à l'apathie et à l'indifférence. L'homme a
-besoin d'aiguillons. Si sa vie n'était pas si courte, il ne se à
+quoi que ce soit? Et n''a-t-il pas besoin de l'entière propriété de ses journées, de toute la vie? — Mais, je le
+demande à tout artiste de bonne foi: « Produit-on beaucoup plus lorsqu'on a toute la journée libre, que lorsqu'on
+n'a que deux heures par jour? » J'ai souvent fait pour moi
+l'expérience du contraire. La gêne n'est pas inutile à l'esprit. Une liberté trop grande est mauvaise inspiratrice; elle
+porte la pensée à l'apathie et à l'indifférence. L'homme a
+besoin d'aiguillons. Si sa vie n'était pas si courte, il ne se
 hâterait pas tant de vivre. S'il se sent enfermé dans la
 limite étroite des heures, il en agira avec plus de passion.
 Le génie veut l'obstacle, et l'obstacle fait le génie. — Quant
 aux talents, nous n'en avons que trop. Notre civilisation
-: pue de talents, d'ailleurs parfaitement inutiles, voire parfaitement nuisibles. Quand la plus grande partie d'entre
+pue de talents, d'ailleurs parfaitement inutiles, voire parfaitement nuisibles. Quand la plus grande partie d'entre
 eux disparaîtrait, quand il y aurait moins de peintres,
 moins de musiciens, moins d'écrivains, moins de critiques,
 moins de pianistes, moins de cabotins, et moins de journalistes, — ce ne serait pas un grand mal, mais un très grand »
 bonheur. Et même quand l'art y perdrait en correction, en
 style, en perfection technique, je ne m'en soucierais guère
 
-[p. 127] s'il gagnaït en énergie morale et en santé. — Il y a des
+[p. 127] s'il gagnait en énergie morale et en santé. — Il y a des
 jours où je songe sans aucune indignation à l'incendie de
 la bibliothèque d'Alexandrie. Que nous fait ce passé mort
 qui nous écrase, et cet échafaudage de sciences, d'arts,
@@ -4537,7 +4412,7 @@ l'ensemble de son œuvre, l'ensemble de son action. Mais
 nous ne pouvons laisser passer sans protester l'incroyable
 détournement que l'on a fait, en France, du retentissement
 de cette action.
-Non seulement les snobs, qui sont en un sensles parasites
+Non seulement les snobs, qui sont en un sens les parasites
 politiques de l'art, comme les politiciens et comme les politiques sont au même sens les parasites snobs de l'action,
 non seulement les snobs ont trouvé ingénieux, fabriquant
 des contrefaçons et des malfaçons d'art, d'opposer aux véritables œuvres, qui elles-mêmes sont les critiques les plus
@@ -4547,7 +4422,7 @@ Tolstoi, discutable quand elle veut tomber sur les œuvres
 véritables, ne retombait pas toute toujours de tout son
 poids sur les contrefaçons; mais les politiques ont trouvé
 ingénieux d'utiliser Tolstoi aux fins de leur fausse propagande.
-Si Tolstoi était né parmi nous, il n'eùt pas eu de plus
+Si Tolstoi était né parmi nous, il n'eût pas eu de plus
 grands ennemis que le troupeau des snobs tolstoïsants.
 Mais si ce grand chrétien était né parmi nous, il n'aurait
 
@@ -4560,8 +4435,8 @@ malentendu, criminel s'il est volontaire, et singulièrement
 plat s'il est inconscient, c'est par un contresens inouï, redoutable en tout cas, voulu ou non voulu, et bête surtout, que
 nos antimilitaristes militaristes, nos anticléricaux cléricalistes, nos démocrates autoritaires vont chercher dans
 Tolstoi des excitations qui n'y sont pas, vont voler dans
-Tolstoi des encouragements qui ne sont pas faits pour eux, En
-des exhortations chrétiennes, et qui ne sont pas faites pour à
+Tolstoi des encouragements qui ne sont pas faits pour eux,
+des exhortations chrétiennes, et qui ne sont pas faites pour
 eux.
 Si ce grand chrétien était né parmi nous, si nous avions
 sur nous l'inépuisable poussée de son génie, si dans nos
@@ -4573,20 +4448,18 @@ de sa charité, par dessus tout si nous avions parmi nos
 luttes et parmi les haines et parmi les envies et la;
 jalousie envieuse la présence encombrante, la présence
 réelle de sa paix réelle, de sa paix morale, de sa paix avertie,
-de sa paix première, antérieure, savante et naïve, désa- RS.
-busée mais pleine et grosse d'espoir, si Tolstoi vivait à
+de sa paix première, antérieure, savante et naïve, désabusée mais pleine et grosse d'espoir, si Tolstoi vivait à
 Paris, allait se promener au Luxembourg, avait affaire à la
-- Chambre et au Sénat, comme il aurait affaire à Antoine et
+Chambre et au Sénat, comme il aurait affaire à Antoine et
 à Mounet-Sully, d'abord nous saurions ce qu'est un chrétien véritable, et nous saurions que c'est beaucoup plus fort
 que monseigneur l'archevêque de Paris, et nous saurions
-que ne se mange pas aussi facilement dans les banquets à
+que ne se mange pas aussi facilement dans les banquets
 gras des vendredis redevenus saints, mais il n'aurait pas
 d'ennemis plus ennemis que ceux de nos Français qui se
 réclament le plus de lui, pour la critique sociale et pour la
 décomposition.
-Les Russes ne s'y sont pas trompés. Quand l'année der- à
-nière l'excommunication de Tolstoi eut donné le signal d'un
-mouvement pour la liberté en Russie et que je tâchai de a
+Les Russes ne s'y sont pas trompés. Quand l'année dernière l'excommunication de Tolstoi eut donné le signal d'un
+mouvement pour la liberté en Russie et que je tâchai de
 
 [p. 129] faire avec certains Russes réfugiés à Paris ce cahier que la
 mauvaise foi des auteurs éventuels rendit impossible, je
@@ -4605,7 +4478,7 @@ c'est mentir à la science, mentir à l'histoire. C'est un amusement faux, c'est
 
 Quand un grand chrétien nous oppose toute la grande
 
-- blancheur de la charité chrétienne, ce n'est pas en lui
+blancheur de la charité chrétienne, ce n'est pas en lui
 coupant des pans de robe que nous lui donnerons la
 réponse attendue. C'est nous-même en dressant, face à la
 charité blanche, toute la saine santé de la solidarité que
@@ -4621,7 +4494,9 @@ de la charité chrétienne ou de la solidarité moderne, celle
 donc qui vaudra le mieux, sera celle aussi qui vaudra le
 plus.
 
-Nous avons conservé serupulèusement l'orthographe de
+Charles Péguy
+
+Nous avons conservé scrupuleusement l'orthographe de
 la lettre, écrite en français par Tolstoÿ. J'espère qu'on ne
 songera pas à sourire de quelques fautes de style, mais qu'on
 trouvera dans ces gaucheries mêmes quelque chose de
@@ -4629,7 +4504,9 @@ trouvera dans ces gaucheries mêmes quelque chose de
 touchant, à la pensée de ce vieux grand homme, qui s'applique laborieusement pour répondre, dans une langue
 étrangère, à un petit Français dans la détresse. Pour moi,
 
-[p. 130] voici bien longtemps que j'ai reçu cette lettre; mais j'en
+[p. 130] catalogue analytique sommaire
+
+voici bien longtemps que j'ai reçu cette lettre; mais j'en
 garde à celui qui l'écrivit, aussi vive qu'au premier jour,
 ma reconnaissance de tout cœur pour sa bonté paternelle.
 Dixième cahier de la troisième série, un cahier jaune
@@ -4637,20 +4514,19 @@ de 48 pages, bon à tirer du jeudi 27 février 1902; il
 un franc
 les Universités Populaires, 1900-1901, I. — Paris
 et banlieue;
-Les notices que nous publions dans ce Bulletin ont été À
+Les notices que nous publions dans ce Bulletin ont été
 rédigées par les secrétaires des U. P. qu'elles concernent
 elles constituent par leur seule réunion un document précieux sur le développement général des U. P. et sur la vie
 propre de chacune d'elles.
 Après l'inauguration brillante de la Coopération des
 Idées, quand on vit surgir spontanément dans les divers
-quartiers de Paris des groupements où se mêlaient les noms #4
+quartiers de Paris des groupements où se mêlaient les noms
 de travailleurs manuels et de travailleurs intellectuels, on
 put craindre qu'il n'y eût là qu'un engouement, une mode
-passagère. Les jours d'orage amènent des éclosions sou- à
-daines de mouches bourdonnantes qui disparaissent avec:
+passagère. Les jours d'orage amènent des éclosions soudaines de mouches bourdonnantes qui disparaissent avec:
 les derniers roulements du tonnerre. Il n'en fut rien. Les
 gens à qui la peur pour un instant donna l'illusion d'être
-généreux se retirent, ferment leur bourse, remettent leur +4
+généreux se retirent, ferment leur bourse, remettent leur
 espoir dans la platitude qui décourage l'insolence: on
 se passe d'eux. Les U. P. ont continué de se multiplier à
 Paris, en province; elles ont duré et elles vivent. A l'inverse des patronages, que créent et dirigent des bourgeois
@@ -4698,29 +4574,27 @@ quelque forme qu'elle revête, un même esprit la crée et;
 l'anime. Si elle vit, si elle résiste aux causes de dissolution.
 qui la menacent, — manque de ressources, sectarisme,
 exploitation par les politiciens, — c'est, comme je l'ai dit;
-déjà, qu'elle n'est pas seulement « l'extension universitaire une concurrence aux cours d'adultes, des pro
+déjà, qu'elle n'est pas seulement « l'extension universitaire », une concurrence aux cours d'adultes, des pro
 grammes, des cours, des discours et des examens; c'est?
 qu'elle marque un moment de l'évolution normale de notre
 démocratie, c'est que, dans la pensée de l'ouvrier, elle doit
 aider à la fin qui seule vraiment l'intéresse et le passionne,
-À je veux dire à son émancipation économique.
+je veux dire à son émancipation économique.
 Il semble que le peuple se décide à sortir de la période
 de l'attente et du rêve pour entrer dans celle de la pensée
 claire et de l'action positive. Les travailleurs appellent à
-; eux ceux qui savent, parce qu'ils pressentent dans la
-science une force dont ils ne peuvent se passer. Les intel.
-lectuels répondent à cet appel. Ils vont au peuple sincèrement, sans arrière-pensée, parce que, eux aussi, Ont
+eux ceux qui savent, parce qu'ils pressentent dans la
+science une force dont ils ne peuvent se passer. Les intellectuels répondent à cet appel. Ils vont au peuple sincèrement, sans arrière-pensée, parce que, eux aussi, Ont
 besoin de lui, parce qu'ils veulent lui confier ce qu'ils ont
 de plus précieux, les biens sans lesquels il ne vaudrait
 - de monstrueux à entretenir de parti-pris, au sein d'une
 société, une armée de barbares qui peut l'emporter d'assaut dans un jour de fureur et d'ivresse. Pour sauver de la
 civilisation ce qui pour eux vraiment la constitue, tout ce
-que l'homme a ajouté d'humaäin à la nature, l'art, la
+que l'homme a ajouté d'humain à la nature, l'art, la
 science, la moralité, la grande œuvre collective de tous
 ceux qui depuis des siècles travaillent et pensent, ils la
 mettent sous la sauvegarde du peuple, en s'efforçant de lui
-en donner l'intelligence et l'amour. Ainsi se scelle la
-liance du travail qui réussira sans doute un jour à suborF donner les forces qui l'exploitent et l'oppriment.
+en donner l'intelligence et l'amour. Ainsi se scelle l'alliance du travail qui réussira sans doute un jour à subordonner les forces qui l'exploitent et l'oppriment.
 L'esprit des U. P. répond à ce qu'attendent d'elles ceux
 
 [p. 133] qui les fréquentent, c'est un esprit positif et laïque. La
@@ -4766,12 +4640,12 @@ points multiples, sérier les questions et les efforts; ils calculent leurs forc
 s'instruisent au contact des faits, ils apprennent que ces
 faits ont des lois qu'on ne viole pas impunément, et ils
 veulent la science qui permet l'action efficace. D'ailleurs
-ils ne renient ni ne trahissent leur foi ancienne, ils ne à
+ils ne renient ni ne trahissent leur foi ancienne, ils ne
 renoncent à aucune de leurs espérances, ils passent seulement du rêve à la science et à l'action, de l'utopie à
 l'idéal, s'il est vrai que l'idéal soit l'idée conçue dans son
 rapport au possible, c'est-à-dire aux conditions qui permettent de la réaliser.
 Le peuple ne demande pas aux intellectuels un idéal
-nouveau, il a un idéal, il y tient et il s'y tient; il leur ;
+nouveau, il a un idéal, il y tient et il s'y tient; il leur
 demande une méthode et des moyens d'action. Grande
 serait l'illusion de ceux qui iraient lui parler du besoin de
 croire et d'espérer: il croit et il espère. Mais il refuse de
@@ -4779,17 +4653,17 @@ transporter désormais ses croyances et ses espérances
 dans l'au-delà des paradis inaccessibles, dont la vaine promesse a bercé sa misère, alors qu'il désespérait d'y apporter d'autres remèdes. Sa foi le laisse sur la terre; c'est sur
 la terre qu'il veut agir, c'est la vie présente qu'il veut
 meilleure et il met sa confiance dans les progrès de la
-; science et de la puissance humaines. Il se refuse à une prétendue unité des esprits, achetée aux dépens du libre
+science et de la puissance humaines. Il se refuse à une prétendue unité des esprits, achetée aux dépens du libre
 examen et de la raison critique, fondée sur des dogmes qui
 échappant au contrôle de tous nos moyens de connaître ne
 peuvent être que décrétés par une autorité infaillible. IL
 sait qu'on sacrifie toutes les libertés dans la liberté de
 penser, et il n'est pas tourmenté par la soif des béatitudes
-éternelles qu'on lui offre généreusement. Habitué à ne À
+éternelles qu'on lui offre généreusement. Habitué à ne
 devoir qu'à lui-même son pain quotidien, il prend pour
 sa part la tâche qu'aucun Dieu ne s'est encore soucié d'accomplir, la justice dans les rapports des hommes. Pour
 accomplir cette tâche, il n'a que faire de théologie, de
-: métaphysique, de foi aveugle, il a besoin d'une intelligence
+métaphysique, de foi aveugle, il a besoin d'une intelligence
 lucide et d'une volonté ferme, des méthodes et des [p. 135] sanees qui permettent à l'homme de faire concourir à ses lins les fatalités naturelles dont il ne se libère qu'après les avoir rattachées à leurs causes. Le peuple est défendu contre les prêcheurs de morales et de religions mortes par sa foi vivante.
 
 Les jeunes gens très sincères qui voient le salut de notre société dans le retour aux vieux dogmes sont des archéologues, des lettrés, ou mieux des artistes émus qui s'enchantent de tout ce que ces dogmes ont créé de beauté dans 1 passé, des prières, des hymnes, des cathédrales, et plus encore des vies héroïques ou charmantes, dont le souvenir se mêla dès leur enfance à leurs pensées les plus hautes, à leurs sentiments les plus purs. Us ressemblent à ces derniers païens qui ne voyaient dans le crucifié qu'un dieu barbare, jaloux de toute joie, ennemi de toute beauté, et qui suivaient anxieux l'évanouissement des formes lumineuses qui si longtemps avaient rayonné dans les vers des poètes et les marbres des sculpteurs, Apollon, Zeus, Pallas et la divine Aphrodite, dont le sourire reste mêlé aux ondes légères qui baisèrent ses pieds i\us à l'heure de sa naissance. Mais rien de ce qui mérite de vivre ne meurt entièrement. Le nom d'Apollon est demeuré sur les lèvres du poète et le sculpteur cherche encore la forme d'Aphrodite. Il y a place pour le dieu de la souffrance volontaire comme pour les dieux de la joie bienfaisante dans le panthéon de la mémoire humaine.
@@ -5232,7 +5106,7 @@ Brioux-sur-Boutonne, Société d'instruction et d'éducation populaire, appel du
 
 Ghef-Boutonne, Société d'instruction populaire , au mois de mai 1896 trois conférences, au mois de novembre 1899 idée de fonder une Université Populaire, non encore définitivement organisée, mais a donné sept conférences ;
 
-Chey, Coopération démocratique des idées et des bonnes volontés, seconde année d'existence, Edouard Soulier; statuts; la Mutualité scolaire de Chey la première année; l'Université poitevine la seconde année; fondé à Chey le i3 [p. 167] octobre 1899, le secrétaire C. Coynault, le président Edouard Soulier;
+Chey, Coopération démocratique des idées et des bonnes volontés, seconde année d'existence, Edouard Soulier; statuts; la Mutualité scolaire de Chey la première année; l'Université poitevine la seconde année; fondé à Chey le [p. 167] octobre 1899, le secrétaire C. Coynault, le président Edouard Soulier;
 
 Circulaire, Chey, Ç octobre 1900, monsieur, Edouard Soulier, préparatoire à la fondation d'une Université générale poitevine ; projet de statuts définitifs, dans l'arrondissement de Melle Université poitevine; statuts provisoires; cercle poitevin d'études et d'éducation sociales, dit Université poitevine, ses raisons d'être, son organisation el son programme, statuts votés dans les séances des premier, i5 et 22 novembre 1900 ;
 
@@ -5334,7 +5208,7 @@ Charles Péguy
 
 De la majesté des lois;
 
-La majesté de la justice réside tout entière dans chaque sentence rendue par le juge au nom du peuple souverain. Jérôme Crainquebille, marchand ambulant, connut combien la loi est auguste, quand il fut traduit en police cor- [p. 175] CRAINQUEBILLE
+La majesté de la justice réside tout entière dans chaque sentence rendue par le juge au nom du peuple souverain. Jérôme Crainquebille, marchand ambulant, connut combien la loi est auguste, quand il fut traduit en police cor [p. 175] CRAINQUEBILLE
 
 rectionnelle pour outrage à un agent de la force publique. Ayant pris place, dans la salle magnifique et sombre, sur le banc des accusés, il vit les juges, les greffiers, les avocats en robe, l'huissier portant la chaîne, les gendarmes et, derrière une cloison, les têtes nues des spectateurs silencieux. Et il se vit lui-même assis sur un siège élevé, comme si de paraître devant des magistrats l'accusé lui-même en recevait un funeste honneur. Au fond de la salle, entre les deux assesseurs, M. le président Bourriche siégeait. Les palmes d'officier d'académie étaient attachées sur sa poitrine. Un buste de la République et un Christ en croix surmontaient le prétoire, en sorte que toutes les lois divines et humaines étaient suspendues sur la tête de Crainquebille. Il en conçut une juste terreur. N'ayant point l'esprit philosophique, il ne se demanda pas ce que voulaient dire ce buste et ce crucifix et il ne chercha pas si Jésus et Marianne, au Palais, s'accordaient ensemble. C'était pourtant matière à réflexion, car enfin la doctrine pontificale et le droit canon sont opposés, sur bien des points, à la Constitution de la République et au Code civil. Les Décrétales n'ont point été abolies, qu'on sache. L'Eglise du Christ enseigne comme autrefois que seuls sont légitimes les pouvoirs auxquels elle a donné l'investiture. Or la République française prétend encore ne pas relever de la puissance pontificale. Crainquebille pouvait dire avec quelque raison :
 
@@ -5496,7 +5370,7 @@ Au total, et malgré ces réserves, une puissance indéniable. L'auteur de Germi
 
 Et nous arrivons à son Acte. Rien de plus logique, en un sens, que cette éclosion finale. Les études quotidiennes de [p. 188] Zola le prédisposaient à se passionner pour tous les conflits de son temps. Ayant revécu son passé, achevé les «Rougon- Macquart ». il était forcément amené à se soucier du présent. La Politique l'attirait. Sa haine même pour elle en est une preuve. Paul Alexis a finement noté que Son Excellence Eugèîie Rougon est le portrait de Zola ministre bien plus que celui du pâle Eugène Rouher. Dans le manifeste intitulé : République et Littérature, dans les diatribes enragées d'Uîie Campagne, au Figaro, il avait maintes fois manifesté sa passion pour la chose publique. Un drame judiciaire, mieux que tout autre, devait captiver le romancier épris d'intrigues compliquées — se rappeler le goût de Balzac pour les aventures de police. — Ce drame, de plus, était humain, s'incarnait en une victime, une ombre d'homme torturé, et par là dépassait la politique pour atteindre, émouvoir toute pensée vivante. Enfin Zola touchait à l'âge où l'artiste le plus obstiné entend sonner un glas intime qui lui conseille une action plus humble, un dévouement plus immédiat : Byron a eu Missolonghi, Lamartine a eu 48, Victor Hugo a eu Jersey, Tolstoi a croisé Soutaieff... On dirait qu'une fatalité les pousse, pour être bien sûrs d'épuiser leur force, à tàter toutes les issues. Emile Zola écrivit J'accuse!... Ici, pour la première fois, son idéal fut réalisé. Il eut la divination géniale, la précision scientifique, et l'expérience, pour le coup, vint contrôler son hypothèse.
 
-Je ne reviens pas sur l'histoire. Elle est trop près de nous, vit encore. Je note un point laissé dans l'ombre. Zola n'avait pas toutprévu. Il avait escompté le triomphe. Ce fut l'écrasement qui survint. Je ne dis pas qu'il n'eût point risqué même une défaite assurée. Mais ce victorieux, d'abord, ne pouvait pas croire au martyre. Il ne croyait qu'à la lutte atroce suivie de la revanche totale. Il vécut assez pour voir son erreur. Ah ! c'est ici qu'il est très grand. Je lui sais moins de gré, quant à moi, d'avoir poussé son fameux cri de guerre que d'avoir persévéré vaincu, quand l'espoir n'était plus possible, toujours plus lucide et plus affermi. A suivre la Vérité en Marche, on peut comparer les divers articles qu'il jeta au vent des tempêtes. On [p. 189] y constate un progrès constant, on y discerne un son qui monte et qui chante toujours plus haut. Je me rappelle, au lendemain de Rennes, l'admirable impression vécue à lire ses paroles venues d'exil. Et plus tard, après l'amnistie, quand il la vit acceptée par tous — même par Jaurès, « le grand Jaurès! » — quelle âpre douleur d'homme libre détaché de tous les partis! Sa dernière parole en public, dans un banquet où régnait, au dessert, la fameuse « chaleur communicative », fut : « Ne nous félicitons pas... » Voilà l'attitude de l'Artiste en face du perpétuel, du nécessaire avortement qu'est toute action politique : il maintient les droits du solitaire, la sauvagerie de l'absolu. Qu'il se soit levé de la sorte, nous en sommes tous restés debout.
+Je ne reviens pas sur l'histoire. Elle est trop près de nous, vit encore. Je note un point laissé dans l'ombre. Zola n'avait pas toutprévu. Il avait escompté le triomphe. Ce fut l'écrasement qui survint. Je ne dis pas qu'il n'eût point risqué même une défaite assurée. Mais ce victorieux, d'abord, ne pouvait pas croire au martyre. Il ne croyait qu'à la lutte atroce suivie de la revanche totale. Il vécut assez pour voir son erreur. Ah ! c'est ici qu'il est très grand. Je lui sais moins de gré, quant à moi, d'avoir poussé son fameux cri de guerre que d'avoir persévéré vaincu, quand l'espoir n'était plus possible, toujours plus lucide et plus affermi. A suivre la Vérité en Marche, on peut comparer les divers articles qu'il jeta au vent des tempêtes. On [p. 189] constate un progrès constant, on y discerne un son qui monte et qui chante toujours plus haut. Je me rappelle, au lendemain de Rennes, l'admirable impression vécue à lire ses paroles venues d'exil. Et plus tard, après l'amnistie, quand il la vit acceptée par tous — même par Jaurès, « le grand Jaurès! » — quelle âpre douleur d'homme libre détaché de tous les partis! Sa dernière parole en public, dans un banquet où régnait, au dessert, la fameuse « chaleur communicative », fut : « Ne nous félicitons pas... » Voilà l'attitude de l'Artiste en face du perpétuel, du nécessaire avortement qu'est toute action politique : il maintient les droits du solitaire, la sauvagerie de l'absolu. Qu'il se soit levé de la sorte, nous en sommes tous restés debout.
 
 Et il en reste, lui, plus grand. C'est beaucoup, c'est trop peu de dire que son œuvre impliquait un tel acte, qu'il n'a fait qu'appliquer sa méthode. Oui, certainement, c'est un signe qu'un homme uniquement épris de science et de vérité ait été, par surcroît, « un voyant », que le rôle d'apôtre ait été tenu par un écrivain libéré de tout dogme, de toute attache chrétienne, et que nul écho, à sa voix, n'ait vibré dans les sanctuaires. C'est le signe que l'idéal est une chose naturelle, qu'on y marche invinciblement dès qu'on veut essayer d'être probe, et qu'au bout de tout acte ordinaire se trouve l'immense héroïsme. Mais ne disons pas que cet homme ne s'est pas dépassé lui-même, qu'il est demeuré, après cet acte, 'celui qu'il était auparavant, qu'il n'est pas entré, à dater de ce jour, dans un grave royaume inconnu qu'il avait ignoré jusque-là. Chacun l'a senti, et le vide que cela faisait autour de lui. Qu'il n'ait pas trouvé de formule pour baptiser sa découverte, il n'importe : nous l'avons déjà...
 
@@ -5576,7 +5450,7 @@ Trois lettres de Tolstoi ;
 
 Ces lettres ont été publiées dans YAthenaeum du 4 octobre 1902, avec la permission de M. Aylmer Maude.
 
-La première, écrite en anglais, est adressée à John Bellows, président du Comité des Amis des Doukhobors, qui avait refusé, au nom de ce comité, l'argent offert par M. Aylmer Maude et provenant de sa traduction de Résurrection. Il avait écrit à Tolstoi pour lui reprocher l'immo- [p. 195] TROIS LETTRES DE TOLSTOÏ
+La première, écrite en anglais, est adressée à John Bellows, président du Comité des Amis des Doukhobors, qui avait refusé, au nom de ce comité, l'argent offert par M. Aylmer Maude et provenant de sa traduction de Résurrection. Il avait écrit à Tolstoi pour lui reprocher l'immo [p. 195] TROIS LETTRES DE TOLSTOÏ
 
 ralité de son livre, se plaignant surtout du chapitre xvii du livre I. Les deux autres lettres sont en russe.
 
@@ -5982,7 +5856,7 @@ M. Ostrogorski. — La Démocratie et l'organisation des partis politiques, — 
 
 Il m'a été donné de lire de très près ce livre et j'en fus vraiment le premier lecteur ; c'est une œuvre capitale, et qui dépasse de beaucoup son intention première.
 
-L'auteur, historien, nous a voulu donner l'histoire des partis politiques, nous énoncer, nous exposer le jeu des partis dans les deux pays du monde où l'exercice de la politique parlementaire et démocratique a pris la plus longue et la principale importance ; il pouvait nous faire ainsi, et M. [p. 220] Ostrogorski
+L'auteur, historien, nous a voulu donner l'histoire des partis politiques, nous énoncer, nous exposer le jeu des partis dans les deux pays du monde où l'exercice de la politique parlementaire et démocratique a pris la plus longue et la principale importance ; il pouvait nous faire ainsi, et [p. 220] Ostrogorski
 
 il nous a fait une œuvre capitale d'histoire moderne et contemporaine ; il a fait beaucoup plus.
 
@@ -6004,9 +5878,9 @@ TOCQUEVILLE
 
 (De la Démocratie en Amérique, Introduction)
 
-J'étudie dans ce livre le fonctionnement du gouvernement démocratique. Mais ce ne sont pas les institutions qui sont 'objet [p. 221] de cet ouvrage : ce n'est pas aux formes politiques, ï'est aux forces politiques que je m'attache. Jusqu'ici on j'était trop exclusivement appliqué à l'étude des formes politiques. La méthode d'observation elle-même, introduite lans la science politique avec l'Esprit des lois, s'est exercée le préférence sur les institutions, sur les lois, en négligeant presque totalement, pendant longtemps, les hommes con- 3rets qui les créent et les mettent en œuvre. L'idée même les forces politiques distinctes des formes politiques n'était pas assez manifeste aux esprits. Masquée d'abord par la simplicité relative de la vie politique, où les formes et les forces paraissaient se confondre, elle eut de la peine à se dégager même après le grand essor de la pensée politique ît l'avènement de la liberté au dix-huitième siècle : ce siècle était trop dominé par la notion métaphysique de l'homme en soi considéré comme base universelle et immuable de L'ordre politique, et par la conception mécanique de l'ordre moral. D'autre part, il fallut l'expérience et la pratique de la liberté, pour que le rôle des volontés agissantes et de leurs combinaisons variées dans la vie politique pût s'afûrmer et ressortir en pleine lumière. A mesure que le gouvernement démocratique se développait, et rendait la vie politique plus complexe, se développait aussi et se compliquait le libre jeu des forces politiques, et il devint de plus en plus nécessaire, pour la réalisation la meilleure des fins de la cité, d'acquérir une connaissance exacte du jeu de ces forces.
+J'étudie dans ce livre le fonctionnement du gouvernement démocratique. Mais ce ne sont pas les institutions qui sont [p. 221] objet de cet ouvrage : ce n'est pas aux formes politiques, ï'est aux forces politiques que je m'attache. Jusqu'ici on j'était trop exclusivement appliqué à l'étude des formes politiques. La méthode d'observation elle-même, introduite lans la science politique avec l'Esprit des lois, s'est exercée le préférence sur les institutions, sur les lois, en négligeant presque totalement, pendant longtemps, les hommes con- 3rets qui les créent et les mettent en œuvre. L'idée même les forces politiques distinctes des formes politiques n'était pas assez manifeste aux esprits. Masquée d'abord par la simplicité relative de la vie politique, où les formes et les forces paraissaient se confondre, elle eut de la peine à se dégager même après le grand essor de la pensée politique ît l'avènement de la liberté au dix-huitième siècle : ce siècle était trop dominé par la notion métaphysique de l'homme en soi considéré comme base universelle et immuable de L'ordre politique, et par la conception mécanique de l'ordre moral. D'autre part, il fallut l'expérience et la pratique de la liberté, pour que le rôle des volontés agissantes et de leurs combinaisons variées dans la vie politique pût s'afûrmer et ressortir en pleine lumière. A mesure que le gouvernement démocratique se développait, et rendait la vie politique plus complexe, se développait aussi et se compliquait le libre jeu des forces politiques, et il devint de plus en plus nécessaire, pour la réalisation la meilleure des fins de la cité, d'acquérir une connaissance exacte du jeu de ces forces.
 
-Comment acquérir cette connaissance des forces politiques ? De la même manière dont on connaît les forces de la nature ; les unes aussi bien que les autres ne se perçoivent que dans le mouvement, qu'il faut observer. Il faut appliquer la méthode d'observation à l'action politique, il faut observer les manifestations de cette action, et elles nous révéleront les dispositions, les tendances d'esprit, les opérations des volontés qui font fonctionner la société politique. Ces observations auront d'autant plus de valeur qu'elles porteront sur des actes qui se produisent sous des aspects plus ou moins réguliers, d'une façon plus ou moins méthodique. En d'autres termes, le moyen le plus propre [p. 222] à étudier les forces politiques est d'étudier les méthodes politiques. Il est bien entendu que cette étude ne pourrait se borner à l'analyse purement formelle des procédés politiques. Elle aurait dans ce cas à peine un intérêt d'érudition, et, au point de vue pratique, ne servirait tout au plus qu'aux manipulateurs politiques en quête de recettes. Pour comprendre réellement le caractère de l'action sociale, il faut en étudier les modes à la lumière du caractère de ceux qui les mettent en œuvre, et des conditions sociales et politiques où leurs volontés se forment et se manifestent. C'est seulement ainsi comprise que l'étude des méthodes politiques aura, en même temps qu'une portée philosophique, une véritable portée pratique. C'est une étude des méthodes du gouvernement démocratique conçue dans cet, esprit, étude de psychologie sociale et politique, fondée sur l'observation, que j'ai voulu entreprendre, et c'est elle qui fait l'objet de ce livre.
+Comment acquérir cette connaissance des forces politiques ? De la même manière dont on connaît les forces de la nature ; les unes aussi bien que les autres ne se perçoivent que dans le mouvement, qu'il faut observer. Il faut appliquer la méthode d'observation à l'action politique, il faut observer les manifestations de cette action, et elles nous révéleront les dispositions, les tendances d'esprit, les opérations des volontés qui font fonctionner la société politique. Ces observations auront d'autant plus de valeur qu'elles porteront sur des actes qui se produisent sous des aspects plus ou moins réguliers, d'une façon plus ou moins méthodique. En d'autres termes, le moyen le plus propre [p. 222] étudier les forces politiques est d'étudier les méthodes politiques. Il est bien entendu que cette étude ne pourrait se borner à l'analyse purement formelle des procédés politiques. Elle aurait dans ce cas à peine un intérêt d'érudition, et, au point de vue pratique, ne servirait tout au plus qu'aux manipulateurs politiques en quête de recettes. Pour comprendre réellement le caractère de l'action sociale, il faut en étudier les modes à la lumière du caractère de ceux qui les mettent en œuvre, et des conditions sociales et politiques où leurs volontés se forment et se manifestent. C'est seulement ainsi comprise que l'étude des méthodes politiques aura, en même temps qu'une portée philosophique, une véritable portée pratique. C'est une étude des méthodes du gouvernement démocratique conçue dans cet, esprit, étude de psychologie sociale et politique, fondée sur l'observation, que j'ai voulu entreprendre, et c'est elle qui fait l'objet de ce livre.
 
 avant-propos signé de Paris, mars igo2 ; à défaut des deux tables des matières, titres des chapitres, tome premier, Angleterre, tome second, États-Unis d'Amérique ; bilan de l'Angleterre, bilan des Américains, conclusion, qui est pour ainsi dire un bilan général ; table des matières de ces trois chapitres ;
 
@@ -6022,7 +5896,7 @@ Pour la première fois depuis que nos pères ont institué, depuis que nous subi
 
 Non pas que les députés d'arrondissement n'aient souvent sacrifié les intérêts généraux aux intérêts individuels et particuliers, les intérêts du pays aux intérêts de leur circonscription, les intérêts de la France et du monde aux intérêts de leurs électeurs ; non qu'ils n'aient presque toujours sacrifié les intérêts vrais et durables aux intérêts faux et transitoires; non qu'ils n'aient presque toujours sacrifié les intérêts bien entendus aux intérêts mal entendus ; non qu'ils n'aient presque toujours sacrifié les intérêts féconds aux intérêts stériles ; non qu'ils n'aient pour ainsi dire toujours sacrifié le droit aux intérêts, la justice aux faveurs, la raison, la sagesse aux fureurs et aux insanités.
 
-Mais dans cette mémorable séance du 10 février et dans les séances des jours suivants, pour la première fois les députés d'arrondissement ont parlé, agi, voté formellement au nom de l'arrondissement qu'ils représentaient ; pour la première fois les députés d'arrondissement ont ouvertement, formellement, publiquement, officiellement sacrifié les intérêts généraux aux intérêts individuels et particuliers, les intérêts du pays aux intérêts de leur circonscription, les intérêts de la France et du monde aux intérêts de leurs électeurs ; pour la première fois ils ont expressément, à séance ouverte, sacrifié les intérêts vrais et durables aux intérêts faux et transitoires ; pour la première fois ils ont à séance ouverte sacrifié les intérêts bien entendus aux intérêts mal entendus ; pour la première fois ils ont à séance ouverte sacrifié les intérêts féconds aux intérêts stériles ; pour la première fois ils ont avec une sorte d'appa- [p. 224] Charles Péguy
+Mais dans cette mémorable séance du 10 février et dans les séances des jours suivants, pour la première fois les députés d'arrondissement ont parlé, agi, voté formellement au nom de l'arrondissement qu'ils représentaient ; pour la première fois les députés d'arrondissement ont ouvertement, formellement, publiquement, officiellement sacrifié les intérêts généraux aux intérêts individuels et particuliers, les intérêts du pays aux intérêts de leur circonscription, les intérêts de la France et du monde aux intérêts de leurs électeurs ; pour la première fois ils ont expressément, à séance ouverte, sacrifié les intérêts vrais et durables aux intérêts faux et transitoires ; pour la première fois ils ont à séance ouverte sacrifié les intérêts bien entendus aux intérêts mal entendus ; pour la première fois ils ont à séance ouverte sacrifié les intérêts féconds aux intérêts stériles ; pour la première fois ils ont avec une sorte d'appa [p. 224] Charles Péguy
 
 rat, une solennelle unanimité, sacrifié le droit aux intérêts, la justice aux faveurs, la raison, la sagesse aux fureurs et aux insanités.
 
@@ -6310,7 +6184,7 @@ Vers la fin de juillet le traité fut connu en France. Il causa une émotion vio
 
 Ce que l'on ressentit d'abord ce fut l'affront fait à la France. La traiter ainsi, au moment même où sa suprématie politique semblait établie! La guerre seule pouvait effacer un tel outrage. « Le traité est une insolence que la France ne supportera pas, imprimait le Journal des Débats, son honneur le lui défend. »
 
-La Revue des Deux Mondes ; Baour-Lormian ; question européenne; i8i5 et le désir de la revanche; le maréchal Soult ; Edgar Quinet ; les revendications se précisent ; Edgar Quinet; la guerre serait révolutionnaire; le National d'Armand Carrel; le Temps; le Journal des Débats; Louis- [p. 241] Philippe ; Thiers ; plans de campagne ; armements ; dans le public; Heine; le 28 juillet 1840 la colonne de juillet; M. Guizot ;
+La Revue des Deux Mondes ; Baour-Lormian ; question européenne; i8i5 et le désir de la revanche; le maréchal Soult ; Edgar Quinet ; les revendications se précisent ; Edgar Quinet; la guerre serait révolutionnaire; le National d'Armand Carrel; le Temps; le Journal des Débats; Louis [p. 241] Philippe ; Thiers ; plans de campagne ; armements ; dans le public; Heine; le 28 juillet 1840 la colonne de juillet; M. Guizot ;
 
 Les Allemands ; stupéfaits ; effrayés ; menaces ; comme en i8i3 ; dans le fond ils désiraient la paix ; le roi de Prusse Frédéric-Guillaume IV; la convention du i5 juillet 1840; inquiets ; le parti libéral ; le Rhin ; l'unité allemande ;
 
@@ -6758,7 +6632,7 @@ IV. — Article de la Gazette des Écoles, du 5 décembre
 
 i83o, dans lequel se trouve insérée la lettre de Galois, qui motiva son renvoi de l'Ecole normale ;
 
-V. — Lettres de M. Guigniault au Ministre sur l'expulsion de Galois; Inclus, dans la deuxième, lettre de Bach ; W. [p. 272] — Extrait d'une lettre d'un camarade de Galois relative à son expulsion ; Y1I. — Arrêté d'expulsion de Galois, relevé sur les registres du Conseil royal de l'Instruction publique, 4 janvier i83i; VIII. — Dernier écrou de Galois à Sainte-Pélagie ; IX. — Acte de décès de Galois; X. — Procès-verbal de l'autopsie de Galois;
+V. — Lettres de M. Guigniault au Ministre sur l'expulsion de Galois; Inclus, dans la deuxième, lettre de Bach ; [p. 272] — Extrait d'une lettre d'un camarade de Galois relative à son expulsion ; Y1I. — Arrêté d'expulsion de Galois, relevé sur les registres du Conseil royal de l'Instruction publique, 4 janvier i83i; VIII. — Dernier écrou de Galois à Sainte-Pélagie ; IX. — Acte de décès de Galois; X. — Procès-verbal de l'autopsie de Galois;
 
 Le portrait de Galois, héliogravure Dujardin, a été tiré en outre à trente exemplaires sur grand papier;, chacun de ces exemplaires deux francs
 
@@ -6770,7 +6644,7 @@ au commencement de la cérémonie , mademoiselle Moreno, de la Comédie Françai
 
 Ernest Renan. — Prière que je fis sur V Acropole quand je fus arrivé à en comprendre la parfaite beauté; le texte;
 
-M. Paul Guieysse, député du Morbihan, — remise du monument au maire de Tréguier; monsieur le président du conseil, monsieur le ministre; M. [p. 273] Guillerm, maire de Tréguier, répond; monsieur le ministre, mesdames, messieurs;
+M. Paul Guieysse, député du Morbihan, — remise du monument au maire de Tréguier; monsieur le président du conseil, monsieur le ministre; [p. 273] Guillerm, maire de Tréguier, répond; monsieur le ministre, mesdames, messieurs;
 
 discours de M. Chaumié, ministre de l'instruction publique; messieurs;
 
@@ -7112,7 +6986,7 @@ Je ne dirai pas, par principe républicain, qu'il y a eu de bons rois, — cela 
 
 M. Victor Leydet. — L'exception confirme la règle.
 
-M. Clemenceau. — H y a eu des papes religieux; (Nouveaux rires) il se peut qu'il y en ait eu qui se soient essayés à la tolérance. L'Etat e,st de sa nature implacable, il [p. 295] n'a pas d'âme, il n'a pas d'entrailles, il est sourd au cri de la pitié ; on n'émeut pas l'Etat, on ne peut pas l'apitoyer.
+M. Clemenceau. — H y a eu des papes religieux; (Nouveaux rires) il se peut qu'il y en ait eu qui se soient essayés à la tolérance. L'Etat e,st de sa nature implacable, il [p. 295] pas d'âme, il n'a pas d'entrailles, il est sourd au cri de la pitié ; on n'émeut pas l'Etat, on ne peut pas l'apitoyer.
 
 Parce que je suis l'ennemi du roi, de l'empereur et du pape, je suis l'ennemi de l'Etat omnipotent, souverain maître de l'humanité.
 
@@ -7406,7 +7280,7 @@ reprendre l'exercice de sa profession ; mais en proie à une mélancolie persist
 
 (1) Sur cette harangue adressée au jeune roi Louis XVI, voir E. Hamel, Histoire de Robespierre, tome I. Robespierre, « dont les compositions respiraient toujours une sorte de morale stoïcienne et d'enthousiasme sacré de la liberté », fut choisi comme le meilleur élève, dans cette circonstance solennelle. « Son discours, plein d'allusions mordantes, était plus rempli de remontrances que de louanges, et signalait au monarque les abus nombreux de son gouvernement. Soumis au principal, il fut, comme on pense, profondément modifié, et le roj'al visiteur en parut, dit-on, satisfait. »
 
-Une autre question intéressante est soulevée par une phrase d'un discours de Robespierre aux Jacobins, le premier frimaire- [p. 319] Nous ne pouvons naturellement établir un sommaire d'un livre qui est une narration biographique poussée et même, au delà, un livre, une narration d'histoire générale ; nous renvoyons au cahier même ; deuxième partie, à V Assemblée nationale, 1 789-1 791 ; troisième partie, pendant V Assemblée législative, 1791-1792;
+Une autre question intéressante est soulevée par une phrase d'un discours de Robespierre aux Jacobins, le premier frimaire [p. 319] Nous ne pouvons naturellement établir un sommaire d'un livre qui est une narration biographique poussée et même, au delà, un livre, une narration d'histoire générale ; nous renvoyons au cahier même ; deuxième partie, à V Assemblée nationale, 1 789-1 791 ; troisième partie, pendant V Assemblée législative, 1791-1792;
 
 Neuvième cahier de la cinquième série, un cahier blanc de 180 pages, bon à tirer du mardi 2, fini d'imprimer du jeudi 4 février 1904 ; deux francs
 
@@ -7578,7 +7452,7 @@ Ce livre est un modeste effort dans cette direction.
 
 table ;
 
-Chapitre premier. — Raison et Révélation; Chapitre II. — La Révélation chrétienne; M, M. [p. 334] Mangasarian
+Chapitre premier. — Raison et Révélation; Chapitre II. — La Révélation chrétienne; M, M. M, M. [p. 334] Mangasarian
 
 Chapitre III. — Le canon de la Bible ;
 
@@ -7878,7 +7752,7 @@ Gaston Paris ; — Jaufré Rudel ;
 
 Jaufré Rudel est moins connu par les six poésies qu'il nous a laissées que par la touchante et romanesque histoire que raconte en tête de ces poésies son antique biographe provençal. Voici dans sa concise élégance le texte de cette histoire :
 
-Jaufres Rudels de Blaia si fo moût gentils hom, princes de Blaia, et enamoret se de la comtessa de Tripol ses vezer, per lo gran bon qu'el n'auzi dir als pelegrins que vei.[p. 356] - d'Antiochia, e fetz de lieis mains vers, ab bons sons, ab paubres motz. E per voluntat de lieis vezer el se crozet, e mes se en mar ; e près lo malautia en la nau, e fo condutz a Tripol en un alberc per mort. E fo fait a saber a la comtessa, et ella venc ad el al sien lieit, e près lo entre sos braz. Et el saup qu'ella era la comtessa, si recobret lo vezer e l'auzir el flairar ; e lauzet Dieu que l'avia la vida sostenguda tro qu'el l'agues vista. Et enaissi el mori entre sos braz ; et ella lo fetz a gran honor sepellir en la maison del Temple. E pois en aquel dia ella si rendet monga per la dolor que ella ac de la mort de lui. (i)
+Jaufres Rudels de Blaia si fo moût gentils hom, princes de Blaia, et enamoret se de la comtessa de Tripol ses vezer, per lo gran bon qu'el n'auzi dir als pelegrins que vei. [p. 356] d'Antiochia, e fetz de lieis mains vers, ab bons sons, ab paubres motz. E per voluntat de lieis vezer el se crozet, e mes se en mar ; e près lo malautia en la nau, e fo condutz a Tripol en un alberc per mort. E fo fait a saber a la comtessa, et ella venc ad el al sien lieit, e près lo entre sos braz. Et el saup qu'ella era la comtessa, si recobret lo vezer e l'auzir el flairar ; e lauzet Dieu que l'avia la vida sostenguda tro qu'el l'agues vista. Et enaissi el mori entre sos braz ; et ella lo fetz a gran honor sepellir en la maison del Temple. E pois en aquel dia ella si rendet monga per la dolor que ella ac de la mort de lui. (i)
 
 L'aventure de Jaufré Rudel devait inspirer la poésie, et depuis le temps du premier romantisme jusqu'à nos jours elle n'a pas cessé de le faire. Pour ne citer que les maîtres, elle a fourni les thèmes d'interprétations diverses à Uhland, à Henri Heine, à Swinburne, et tout récemment à Giosué Carducci et à Mary Robinson. Mais est-elle ellemême dès l'origine une fiction poétique ou contient-elle au moins une part de réalité ? C'est une question qui a été souvent discutée dans ces derniers temps, et à laquelle je voudrais essayer de répondre. Fixons d'abord l'époque et le milieu dans lesquels l'aventure devrait se placer.
 
@@ -8408,10 +8282,10 @@ des clubs. — Initiation du Peuple à la vie démocratique.
 CHAPITRE
 Établissement de la République dans les départements. —
 Les Commissaires de Ledru-Rollin.
-À La circulaire de Lamartine. — Mouvement général des
+La circulaire de Lamartine. — Mouvement général des
 Peuples de l'Europe après la Révolution de Février. —
 Départ des bandes républicaines vers la frontière. —
-; Massacre des colonnes belges.
+Massacre des colonnes belges.
 Indécision du Gouvernement. — Fausses mesures financières. — Dons patriotiques offerts par le Peuple.
 à Impôt des 45 centimes.
 
@@ -8432,7 +8306,7 @@ Intrigues de la réaction dans les provinces. — Torpeur des
 ouvriers au moment des élections. — Centralisation des
 clubs.
 
-CHAPITRE VIIL.
+CHAPITRE VIII.
 
 Complot réactionnaire du 16 avril. — Le rappel battu dans
 tout Paris. — Cris de mort contre les communistes. —
@@ -8482,7 +8356,7 @@ Blanc pour faire sortir le Peuple. — Huber prononce la
 dissolution de l'Assemblée nationale.
 
 . Les Représentants quittent la salle des séances. — On propose un gouvernement provisoire. — Barbès et Albert
-3 sont entraînés à l'Hôtel-de-Ville par le Peuple. — La.
+sont entraînés à l'Hôtel-de-Ville par le Peuple. — La.
 garde nationale ne leur oppose aucun obstacle.
 
 Louis Ménard
@@ -8491,8 +8365,8 @@ Louis Ménard
 L'EGTR Barbès et Albert sont trainés en prison.
 Les Représentants rentrent à l'Assemblée, — Tentatives
 d'assassinat contre Courtais et Louis Blanc. — Louis
-: Blanc à la tribune. — Clameurs des Représentants. —
-; L'Assemblée essaie en vain de délibérer.
+Blanc à la tribune. — Clameurs des Représentants. —
+L'Assemblée essaie en vain de délibérer.
 CHAPITRE
 Arrestation de Sobrier. — Pillage de sa maison et de celle
 de Cabet. — Quatre cents arrestations. — Les chefs de la
@@ -8509,7 +8383,7 @@ Efforts des Républicains pour empêcher une insurrection.
 Mauvaise organisation des ateliers nationaux. — Attaques
 continuelles de lAssemblée contre les ouvriers. — La
 Commission exécutive, par une mesure violente, donne
-à le signal de l'insurrection.
+le signal de l'insurrection.
 CHAPITRE
 Conférence entre Marie et les délégués des ateliers nationaux. — Préparatifs de la Commission exécutive. —
 Résistance de Cavaignac. — Ressources du pouvoir.
@@ -8557,39 +8431,37 @@ CHAPITRE
 
 Suites de l'insurrection. — Récompenses données aux vainqueurs. — Dénonciations, perquisitions et arrestations.
 
-8. [p. 394] — Prisonniers fusillés dans les maisons, les rues et les
+[p. 394] — Prisonniers fusillés dans les maisons, les rues et les
 casernes.
-Le fédéralisme. — Invasion des gardes nationaux de proFe. vince. — Les prisonniers des caveaux des Tuileries, —
+Le fédéralisme. — Invasion des gardes nationaux de province. — Les prisonniers des caveaux des Tuileries, —
 Massacre du Carrousel. — Translation des prisonniers
-É. dans les forts. — Leurs souffrances. — Derniers masPA.. sacres.
-é É Punition des vaincus. — Anéantissement de la Montagne.
-à — Pierre Leroux et Caussidière parlent de clémence. —
+dans les forts. — Leurs souffrances. — Derniers massacres. CHAPITRE XX. Punition des vaincus. — Anéantissement de la Montagne.
+— Pierre Leroux et Caussidière parlent de clémence. —
 Article de Lamennais contre la terreur. — Article de
-à Proudhon en faveur des insurgés. 5)
-! Toute-puissance des royalistes. — Commission d'enquête.
-1 — Commissions militaires. — Conseils de guerre. —
-Transportation sans jugement. — Les familles des transd portés.
+Proudhon en faveur des insurgés.
+Toute-puissance des royalistes. — Commission d'enquête.
+— Commissions militaires. — Conseils de guerre. —
+Transportation sans jugement. — Les familles des transportés.
 Dictature militaire. — Vote de la Constitution sous l'état
 de siège. — Contre-coup des journées de juin en Europe.
 — Élection du Président. — Promesses d'amnistie. — État
 de la France.
-DANIEL HALÉVY. — Annexes; ;
+DANIEL HALÉVY. — Annexes;
 I. — Adrastée; poème de Louis Ménard, écrit après l'insurrection de Juin 1848; II. — Le procès; en feuilleton dans
-: le Peuple, de Proudhon; samedi 3 mars 1849, Ménard et le
+le Peuple, de Proudhon; samedi 3 mars 1849, Ménard et le
 gérant Duchêne cités à comparaître; trois délits; dans le
-Peuple du 4 mars 1849, une lettre de Louis Ménard au cih toyen secrétaire de la rédaction du Peuple; dans Le Peuple
-À du 25 mars une lettre de Louis Ménard au secrétaire de la
+Peuple du 4 mars 1849, une lettre de Louis Ménard au citoyen secrétaire de la rédaction du Peuple; dans Le Peuple
+du 25 mars une lettre de Louis Ménard au secrétaire de la
 rédaction, mon cher ami; dans le supplément au Peuple du
-lundi 2 avril 1849 un long article de Louis Ménard, Prologue d'une Révolution, pièces justificatives; dans l'exem- À
-à plaire du Prologue d'une Révolution qui appartient à la
-; Bibliothèque de l'Institut, une lettre, manuscrite, du père
+lundi 2 avril 1849 un long article de Louis Ménard, Prologue d'une Révolution, pièces justificatives; dans l'exemplaire du Prologue d'une Révolution qui appartient à la
+Bibliothèque de l'Institut, une lettre, manuscrite, du père
 de Louis Ménard; procès appelé devant la Cour d'assises
-de la Seine à l'audience du 7 avril 1849; prévenus [p. 395] demannard de Franc fait opposition; conclusions de la défense;
+de la Seine à l'audience du 7 avril 1849; prévenus demandent audition certain nombre témoins; avocat-général Mey- [p. 395] demannard de Franc fait opposition; conclusions de la défense;
 répondu par la Cour; plaidoirie Madier de Montjau; protestation de Louis Ménard; réponse du jury; arrêt;
 
 dans le même cahier;
 
-L'an mil neuf cent quatre, le vingt-cinq juin: assignation de M. l'abbé Dissard, chanoiïne de la Cathédrale
+L'an mil neuf cent quatre, le vingt-cinq juin: assignation de M. l'abbé Dissard, chanoine de la Cathédrale
 demeurant à Laval, à monsieur Charles Péguy, à comparaître
 
 Couverture; vacances; distributions de prix;
@@ -8597,7 +8469,7 @@ Couverture; vacances; distributions de prix;
 Dix-neuvième cahier de la cinquième série, un cahier
 blanc de 84 pages, bon à tirer du mardi 12, fini d'imprimer du samedi 16 juillet 1904; un franc
 
-JÉROME ET JEAN THARAUD; — les hobereaux, — histoire vraie;
+Jérôme et Jean Tharaud; — les hobereaux, — histoire vraie;
 
 dédié à notre ami Pierre Baudouin;
 
@@ -8608,7 +8480,7 @@ les hobereaux;
 
 La table du curé de Villefaignes était célèbre dans le
 pays: quatre fois par an, aux grandes foires, il rendait aux
-hobereaux, qui venaient vendre leurs bœufs, les diners
+hobereaux, qui venaient vendre leurs bœufs, les dîners
 qu'il en avait reçus.:
 
 La servante posa devant lui trois chapons qu'il distribua,
@@ -8622,18 +8494,18 @@ les assiettes les truffes qui tendaient à crever leurs peaux
 
 dorées.
 
-Ê [p. 396] Les hobereaux étaient partis le matin, de bonne heure,
+[p. 396] Les hobereaux étaient partis le matin, de bonne heure,
 à cheval; ils avaient bataillé dans les auberges avec les
 bouchers; il était plus de deux heures: les chapons étaient
 à point, ils mangèrent.
 — Dieu merci, dit l'ecclésiastique, toute crainte de guerre
 est écartée.
 — Ma foi, je le regrette, répondit Jean de Vivans. Les
-Prussiens méritaient une leçon... Vous avez lu le Conser3 vateur?.…
+Prussiens méritaient une leçon... Vous avez lu le Conservateur?...
 Du Landier s'étonna d'entendre parler de guerre. Il
 vivait à trente kilomètres du bourg, comme un loup, dans
-; une bicoque où n'arrivait jamais ni un journal, ni une
-à lettre. —
+une bicoque où n'arrivait jamais ni un journal, ni une
+lettre. —
 Vraiment... l'Empereur?
 Il agitait sa tête couverte de cheveux grisonnants, bien
 qu'il fût jeune, d'un mouvement nerveux pour chasser les
@@ -8654,10 +8526,10 @@ mord au bras. mon fusil était armé.
 regrettait son loup.
 — Savez-vous, s'écria Montcharmin, que la Sicotière a
 une fille?
-— Allons donc! fit le curé, j'aurais bien juré que j'en à
-aurais une avant lui. à
+— Allons donc! fit le curé, j'aurais bien juré que j'en
+aurais une avant lui.
 — Le Sourd m'avait prêté des terriers.. Je passe chez la
-Sicotière. Nous lächons les terriers dans sa garenne... Un
+Sicotière. Nous lâchons les terriers dans sa garenne... Un
 
 [p. 397] coup de fusil... La Sicotière lève son chapeau... « Nom d'un
 chien, c'est une fille!.. » Le diable m'emporte si je savais
@@ -8672,7 +8544,7 @@ ni pied ni patte... Notre pauvre tante se réjouissait. Il ne
 pouvait plus faire de fredaines. Mais l'oncle gardait sa
 dernière carte. Un soir de la semaine passée la goutte le
 quitte. Il monte à cheval, court à Bergerac, joue toute la
-nuit, perd tout ce qu'il remonte à cheval. La pluie tombaïit. La goutte le prend. La douleur le tord. Il enfonce,
+nuit, perd tout ce qu'il a, remonte à cheval. La pluie tombait. La goutte le prend. La douleur le tord. Il enfonce,
 long comme ça, ses éperons dans Péchard... la bête s'effare, le jette la tête la première dans un bourbier. On l'a
 retrouvé le lendemain, planté dans la tourbe comme un
 pieu. —
@@ -8698,7 +8570,7 @@ des Universités populaires de Paris et banlieue; il est le
 vinglième cahier de la cinquième série
 [p. 398] compte rendu officiel du congrès tenu à Paris les dimanche
 22 et lundi 23 mai, — Pentecôte, — 1904, par les Universités
-ï populaires de tout le pays.
+populaires de tout le pays.
 La copie a été refondue par M. Maurice Kahn, les épreuves
 lues, entre autres, par M. Maurice Kahn, et par M. Paul
 Kastor, secrétaire de la Fédération des U. P.; M. Gaston
@@ -8706,67 +8578,62 @@ Rabaud, notamment, a relu sur épreuves son important
 troisième rapport. ;
 Réunion mensuelle de la Fédération des Universités
 populaires de Paris le 13 décembre 1903, proposition d'un
-( délégué; adoptée à l'unanimité; décision; commission d'or
-; ganisation; circulaire du 10 janvier 1904; où inclus circulaire numéro 1 sur un congrès national des Universités
+( délégué; adoptée à l'unanimité; décision; commission d'organisation; circulaire du 10 janvier 1904; où inclus circulaire numéro 1 sur un congrès national des Universités
 populaires; organisation générale; enseignement et éducation; institutions annexes; fédérations départementales et
 régionales; signée pour les Membres de la Commission
 provisoire d'organisation, H. Ablonet, Charles Guieysse; le
-Secrétaire de la Fédération des U. P., Paul Kastor; réunion du 13 mars; adhésions provisoires; deuxième cir-
-; eulaire; comité; but du congrès; plan des travaux; organisation générale; institutions annexes; enseignement et
+Secrétaire de la Fédération des U. P., Paul Kastor; réunion du 13 mars; adhésions provisoires; deuxième circulaire; comité; but du congrès; plan des travaux; organisation générale; institutions annexes; enseignement et
 éducation; fêtes et distractions; fédérations départementales et régionales; programme du congrès; adhésions;
-signée pour le Comité, Le Secrétaire, H. Ablonet; liste des à
+signée pour le Comité, Le Secrétaire, H. Ablonet; liste des
 Universités populaires qui ont envoyé leur adhésion;
 départements; villes; titres des Universités populaires;
 délégués; fédérations régionales; Universités populaires;
-Séance du Dimanche 22 Mai, matin;
+PROCÈSVERBAL DES SÉANCES Séance du Dimanche 22 Mai, matin;
 Ouverture de la séance; souhaits de bienvenue;
 appel nominal; nomination du bureau; allocution de
-; M. Gabriel Séailles, nommé président; quelques renseignements sur l'organisation du Congrès; le déjeuner;
+M. Gabriel Séailles, nommé président; quelques renseignements sur l'organisation du Congrès; le déjeuner;
 
 [p. 399] un bureau par commission; nomination de ces bureaux;
 cinq commissions; réunion de ces commissions; cinq
-À rapports généraux;
+rapports généraux;
 Séance du Dimanche 22 Mai, après-midi:
-; Rapport de la deuxième commission, institutions
+Rapport de la deuxième commission, institutions
 annexes; lecture par le camarade Clair, rapporteur;
 syndicats; coopératives; groupes politiques;
-nages; mutualités; conclusions; avant discussion du;
-1 rapport, discussion sur mode de votation; non vote;
-k. surtout congrès d'études; utile de se compter; ne
+patronages: mutualités: conclusions: avant discussion du;
+rapport, discussion sur mode de votation; non vote;
+surtout congrès d'études; utile de se compter; ne
 pourront voter que les délégués d'Universités populaires et de Fédérations; discussion; rapports des
-; Universités populaires avec les syndicats; avec les
+Universités populaires avec les syndicats; avec les
 Coopératives: avec les Groupes politiques; avec les
-Patronages: ,
+Patronages:
 Rapport de la première commission, organisation
 générale; lecture par madame Wathier, rapporteur;
-À annexes; statuts; questions financières; où inclus rapL port du camarade Casevitz, trésorier de la Fédération
+À annexes; statuts; questions financières; où inclus rapport du camarade Casevitz, trésorier de la Fédération
 de Paris et de la banlieue, président de la commission;
-É ce rapport est sur le budget de cette Fédération; une
-Gi; recommandation de la première Commission,aux Univer3 sités populaires, d'insérer dans leurs statuts une clause
-Le. analogue à la suivante, fermeté dans le recouvrement
-des cotisations; projet de constitution d'une caisse trale de subventions; dans chaque région; organisation
-4 financière et administrative; tableaux synoptiques;
-4 désignation des Universités populaires; moyens finanKa ciers; cotisations; membres actifs; membres adhérents
-K. ou participants; membres honoraires; dons, subventions, allocations; organisation; fédération parisienne
-4 des Universités populaires, nombre d'Universités populaires adhérentes et recouvrements; compte des disponi-
-: bilités de la fédération parisienne des Universités populaires; 1902, 1903, 1904; disponible, monument Zola,
-fêtes, matinées, Saint-Louis, totaux; .
-
-vingtième cahier de la cinquième série
+ce rapport est sur le budget de cette Fédération; une
+recommandation de la première Commission, aux Universités populaires, d'insérer dans leurs statuts une clause
+analogue à la suivante, fermeté dans le recouvrement
+des cotisations; projet de constitution d'une caisse centrale de subventions; dans chaque région; organisation
+financière et administrative; tableaux synoptiques;
+désignation des Universités populaires; moyens financiers; cotisations: membres actifs; membres adhérents
+ou participants; membres honoraires; dons, subventions, allocations; organisation; fédération parisienne
+des Universités populaires, nombre d'Universités populaires adhérentes et recouvrements; compte des disponibilités de la fédération parisienne des Universités populaires; 1902, 1903, 1904; disponible, monument Zola,
+fêtes, matinées, Saint-Louis, totaux;
 
 Séance du Lundi 23 Mai, matin;
 
 ME Plusieurs lettres et télégrammes d'excuses; rapport
 
-4: de la troisième commission, enseignement et éducation;
+de la troisième commission, enseignement et éducation;
 
 lecture par le camarade Rabaud, rapporteur; conférences isolées; cours; séries; causeries; lectures; dis-
 
 3 eussions; la Politique; enseignement professionnel;
 
-bibliothèque ; publications; matériel d'enseignement ;
+bibliothèque ; publications; matériel d'enseignement
 
-0 l'Art et les Universités populaires, l'Art pour tous, les
+l'Art et les Universités populaires, l'Art pour tous, les
 
 Musées cantonaux; personnel enseignant; conclusion;
 
@@ -8774,15 +8641,9 @@ discussion; Marseille, Montpellier, Brioude, Bourges,
 
 Rouen, Montpellier ;
 
-TA Rapport de la quatrième commission, fêtes et distrac-
+TA Rapport de la quatrième commission, fêtes et distractions; lecture par le camarade Georges Baër, rapporteur; consultations; consultations médicales ; trois
 
-L. tions; lecture par le camarade Georges Baër, rappor-,
-
-teur; consultations; consultations médicales ; trois
-
-2. vœux; demandes et offres de renseignements; consul-
-
-12 tations juridiques, U. P., adhérents; fêtes et distractions;
+vœux; demandes et offres de renseignements; consultations juridiques, U. P., adhérents; fêtes et distractions;
 
 tous les rapports très affirmatifs; une seule exception:
 
@@ -8790,9 +8651,7 @@ tous les rapports très affirmatifs; une seule exception:
 
 opposée; discussion de cette opinion; droits d'auteur;
 
-sociétés des auteurs dramatiques et des auteurs, compo-
-
-4 siteurs et éditeurs de musique; programmes; interprétation; fêtes laïques; conclusions; chorales; cours
+sociétés des auteurs dramatiques et des auteurs, compositeurs et éditeurs de musique; programmes; interprétation; fêtes laïques; conclusions; chorales; cours
 
 de musique, de chant et de déclamation; promenades,
 
@@ -8800,11 +8659,11 @@ excursions, visites; caisse de voyages; cercles de lecacquisition de livres; éc
 
 discussion; le Mans, Lyon; la Fraternelle; banquet,
 
-: simple et substantiel; amicale présidence de Gabriel
+simple et substantiel; amicale présidence de Gabriel
 
-Séance du Lundi 23 Mai, après-midi;
+Séailles; 65 convives; Maurice Bouchor; Séance du Lundi 23 Mai, après-midi;
 
-À Même discussion, suite; Rouen; Maurice Bouchor;
+Même discussion, suite; Rouen; Maurice Bouchor;
 
 Rapport de la cinquième commission, fédérations;
 
@@ -8813,7 +8672,7 @@ Rapport de la cinquième commission, fédérations;
 Kastor; toutes les Universités populaires recherchent
 les moyens d'entretenir entre elles des rapports aussi
 
-; fréquents que possible; elles reconnaissent la puissance
+fréquents que possible; elles reconnaissent la puissance
 d'action des groupements et loin de repousser la formation de Fédérations, quelques-unes concluent logiquement à créer, après la Fédération Nationale, une
 Fédération Internationale des Universités populaires
 ou organisations similaires; Auvers-sur-Oise; Fontenay-en-Vendée; Fédération post-scolaire des DeuxSèvres; le Mans; Montreuil; la Fraternelle rejette
@@ -8849,29 +8708,28 @@ Duclaux ;
 clôture du Congrès;
 
 vingtième cahier de la cinquième série
-‘à FÊTE DE CLOTURE
+‘ FÊTE DE CLOTURE
 Fête de clôture;
-À Le lundi soir 23 mai, à huit heures et demie, au
+Le lundi soir 23 mai, à huit heures et demie, au
 Nouveau-Théâtre, une représentation de Liberté, drame
-; en 3 parties avec prologue et intermèdes de Maurice
-; Pottecher, musique de Lucien Marcelot; la distribution;
+en 3 parties avec prologue et intermèdes de Maurice
+Pottecher, musique de Lucien Marcelot; la distribution;
 
 après une allocution de Paul Kastor, secrétaire de
-4 la Fédération des Universités populaires de Paris et de
-Ê la Banlieue, qui avait organisé la représentation, une
+la Fédération des Universités populaires de Paris et de
+la Banlieue, qui avait organisé la représentation, une
 
 causerie d'introduction de Maurice Kahn:
 Maurice KAHN, — causerie sur Liberté
 
-De la cinquième série, nous avons, à la date d'au-
-É. Jjourd'hui, un nombre de collections complètes restreint;
+De la cinquième série, nous avons, à la date d'aujourd'hui, un nombre de collections complètes restreint;
 3 l'abonnement ordinaire ne cessant de fonctionner pour
-4 chaque série que le 31 décembre qui suit l'achèvement
+chaque série que le 31 décembre qui suit l'achèvement
 de cette série, on peut encore, du 2 octobre au 31 décembre 1904, avoir les vingt cahiers de la cinquième
 série complète pour le prix d'un abonnement ordinaire
 à la cinquième série, soit vingt francs
 à partir du premier janvier qui suit l'achèvement d'une
-série, le prix de ceite série est porté au moins au total
+série, le prix de cette série est porté au moins au total
 des prix marqués: ainsi à dater du premier janvier
 1905 la cinquième série sera vendue un prix sensiblement égal au total des prix marqués, soit
 : Aussitôt que ces collections complètes de la
@@ -8950,9 +8808,9 @@ sans autre signification ni contrat.
 Pour savoir ce que sont les Cahiers de la Quinzaine,
 il suffit d'envoyer un mandat de trois francs cinquante
 à M. André Bourgeois, administrateur des cahiers,
-SA 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
-50 arrondissement. On recevra en spécimens six cahiers
-“à de la deuxième, de la troisième et de la quatrième À
+8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
+arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième et de la quatrième
 série.
-Nous mettons ce cahier dans le commerce; premier …
-cahier de la sixième série; nous le vendons cinq
+Nous mettons ce cahier dans le commerce; premier
+cahier de la sixième série; nous le vendons cinq francs.

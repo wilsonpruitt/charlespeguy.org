@@ -24,20 +24,20 @@ Sur le terroir restreint qu'encercle le rempart,
 C'est la sécurité dont chacun a sa part,
 La vie attend la mort dans la maison transmise;
 Et l'âme attend le soir où le matin l'a mise..
-Je verrai le toit lourd du bâtiment carré, va
+Je verrai le toit lourd du bâtiment carré,
 Le si vétuste toit qui de mousse est paré, sa
 
 l'ami désabusé
 
-[p. 12] Il jioge sur son front le cadran et la cloche
+[p. 12] Il loge sur son front le cadran et la cloche
 
-Qui donnent leurs conseils d'une voix grêle et proche À
+Qui donnent leurs conseils d'une voix grêle et proche
 
 Et parlent de la mort aux vagabonds âgés
 
 Qui bêchent lentement des coins de potagers.
 
-Au-dessus du seuil noir qu'une ogive dessine, }.
+Au-dessus du seuil noir qu'une ogive dessine,
 
 Tremble une délicate écharpe de glycine,
 
@@ -85,7 +85,7 @@ Prenaient toutes les fleurs des jardins saccagés,
 
 Et renversaient les vins dans les celliers âgés.,
 
-Je tairai mes départs d'autrefois, mes Afriques, -
+Je tairai mes départs d'autrefois, mes Afriques,
 
 Mes jours désespérés et mes nuits nostalgiques,
 
@@ -110,7 +110,7 @@ Protégé par la croix et pleuré par les lys.
 Non! Je n'attendrai pas que ton laquais m'évince,
 Je gagnerai bientôt l'hôpital de province.
 
-[p. 17] soir d'été languit sous la garde des roses,
+N [p. 17] soir d'été languit sous la garde des roses,
 Tandis que lentement s'assombrissent les choses.
 Des soirs nombreux, des soirs indéfinis, des soirs
 Futurs, mystérieux coureurs dans des miroirs,
@@ -126,26 +126,26 @@ Dans son kiosque à minuit, je rejoindrai la lune
 Avec un cœur perdu d'amour et d'infortune;
 
 l'ami désabusé LATTES
-[p. 18] Elle lentement sous ses voiles flottants, si
+[p. 18] Elle lentement sous ses voiles flottants,
 S'attarde à contempler les lacs et les étangs,
-Et demande de loin au pâtre qu'elle abuse RG:
-Un irès lent et très doux appel de cornemuse! a
+Et demande de loin au pâtre qu'elle abuse
+Un très lent et très doux appel de cornemuse! a
 Elle est partout, voit tout, sur la terre et les eaux,
 Pénètre jusqu'aux lits à travers les rideaux, -
-Promenant sur le front vaste des Capitales à
+Promenant sur le front vaste des Capitales
 Son esquif encombré de rêves et de râles,
 Tandis que pris de vin lunaire, Homunculus: à
 Danse d'un pied falot sur d'étroits tumulus!
 Elle a trop entendu nos plaintes dans le vide,
 Les fades lamentos du larmoyant Ovide,;
 Les romances en fleurs, les longs roucoulements
-Des troupes de chanteurs et des troupeaux d'amants; “#4
-Elle entendit aussi les hurlements d'Hécube, À
+Des troupes de chanteurs et des troupeaux d'amants;
+Elle entendit aussi les hurlements d'Hécube,
 Marc Aurèle rêvant tout haut sur le Danube,
 Napoléon criant comme un aigle, la nuit, à
 Sur le rocher d'exil où l'Anglais l'a conduit! À
 Elle a vu, ne vit plus — l'Histoire s'en étonne — À
-; Les formidables camps qui préparaient Babel, Be.
+; Les formidables camps qui préparaient Babel,
 Et la tour d'où Nemrod embarquait pour le ciel! Fe.
 Très loin infiniment, la lune paraît proche,
 Le rêve monte au mât et pense qu'il l'accroche.
@@ -158,7 +158,7 @@ Et sans même la Mort pour nous rendre à la Terre!
 J'irai porter mes fleurs aux fêtes d'une nuit
 Humaine, d'une nuit qui languit ou qui danse
 Sur les sables secrets des berges du Silence;
-Le gond qui me connaït sait quand je suis passé
+Le gond qui me connaît sait quand je suis passé
 Et se ferme, aussitôt le doux seuil dépassé;
 La lune est l'œil ami qui veille la rotonde,
 Cherchant sur les divans la gorge la plus ronde,:
@@ -168,12 +168,12 @@ C'est le rire énervé d'un plaisir qui se sauve,
 ‘Deux coupes de cristal qu'on brise dans l'alcôve.
 Tais-toi, la lune rêve et le jet d'eau l'appelle!
 
-[p. 23] jour ferme les yeux sur ses fourneaux éteints,
+[p. 23] LE jour ferme les yeux sur ses fourneaux éteints,
 Et le soleil s'endort dans ses drapeaux déteints.
 Sur les plus hauts lointains des steppes du silence,
 Le cortège des nuits très lentement avance.
 Nul n'a compté les yeux des astres, ces témoins
-Qui surveïllent nos pas, nos ardeurs et nos soins,
+Qui surveillent nos pas, nos ardeurs et nos soins,
 Et dont le regard dur fixé sur la naissance,
 Nous suit jusqu'à la mort, dont il a connaissance!
 Ah! vois, toutes et tous, planètes et soleils!
@@ -182,7 +182,7 @@ Silencieusement planer sur nos sommeils!
 Où le cœur alangui rêvé un saint Jean qui prêche,
 
 l'ami désabusé “es
-[p. 24] - Les attendrissements que Jésus lui narrait,
+[p. 24] Les attendrissements que Jésus lui narrait,
 
 La colombe roucoule au bord du minaret
 
@@ -264,8 +264,6 @@ Ce sont des fils du Temps qui vont de compagnie,
 Sous le calme regard de l'auguste Uranie.
 L'homme a construit des sens en montant l'appareil
 Miraculeux, à qui nul Titan n'est pareil.
-
-l'ami désabusé Le
 
 [p. 26] Son pacifique assaut jaillit du télescope,
 
@@ -351,7 +349,7 @@ Le jour c'est le levain — et la nuit c'est la messe!
 L'homme est le dur miroir scientifique et précis
 Qui reflète les faits exacts, mais rétrécis,
 
-! L'homme est un appareil et l'homme est une lyre,
+L'homme est un appareil et l'homme est une lyre,
 
 Et de la connaissance il fera du délire; :
 
@@ -362,7 +360,7 @@ Pour ne point défaillir la nuit à sa fenêtre,
 Il lui faudra chérir ce qu'il vient de connaître,
 Donner des noms d'amour, de triomphe et d'espoir,
 A ces amas de gaz qui flottent dans le noir!
-Sous le dôme muet que la nuit illumine, À
+Sous le dôme muet que la nuit illumine,
 11 chante l'univers que son esprit domine,
 Et sous l'énormité de ses mornes arceaux,
 Il chante son cantique et suspend ses berceaux!:
@@ -391,7 +389,7 @@ Tandis que le soupir lointain d'une cascade,
 Recueilli dans nos cœurs, y meurt en sérénade!: À
 -
 
-[p. 33] neige abondamment aux remparts d''Elseneur,
+[p. 33] IL neige abondamment aux remparts d''Elseneur,
 Le vent froid fait sonner la trompe de la peur;
 D'un ciel hostile et noir que n''éclaire aucun astre,
 Minuit descend avec des clameurs de désastre!
@@ -407,7 +405,6 @@ En souvenir du Revenant}
 Qui te valut ce privilège
 De contempler, à toi, venant
 
-l'ami désabusé
 [p. 34] Sous le fil de ta pertuisane,
 Un mort qui conte son secret?
 Mob est pour toi la paysanne
@@ -423,14 +420,14 @@ Ou d'une douce remembrance
 Pour passer le gué sans regret.
 
 Délaissant les sphères astrales,
-Les feux lointains où Jessica 4 y
+Les feux lointains où Jessica
 Met son amour en cathédrale
-Dans les étoiles en mica, TES
+Dans les étoiles en mica,
 Voici les morts qui vont répondre
 A l'appel d'un passé vécu,
-Le trafiquant revient à Londres, à
-Sur son lit veille le cocu. à
-Tu diras que le mort s'occupe “4
+Le trafiquant revient à Londres,
+Sur son lit veille le cocu.
+Tu diras que le mort s'occupe
 A faire peur, en trémolos, à
 Au larron, à la folle jupe;
 Qu'il rapporte l'anneau des flots
@@ -443,7 +440,7 @@ Vomir ses écus trop comptés.
 
 Dans la coupe de l'ennemi,
 
-Ou voier des poulets en paires
+Ou voler des poulets en paires
 
 Pour la bombance chez l'ami.
 
@@ -467,7 +464,7 @@ D'Ariel passant contre la vitre;
 
 — On casse les fils du sommeil
 
-Et tu ne vis rien de pareil! —
+— Toi, veilleur, tu n'es qu'un bélître Et tu ne vis rien de pareil! —
 
 La Mort, sous terre ouvre une trappe
 
@@ -497,11 +494,11 @@ A chaque branche des buissons.
 ù Fais-y des siestes et des poses:
 Ne gratte pas le sol du deuil!
 Le Ta grandeur est l'incertitude
-De l'avenir et du destin, ;
+De l'avenir et du destin,
 C'est la recherche et c'est l'étude
-Dans l'inconnu jamais atteint. “3
+Dans l'inconnu jamais atteint.
 Dans la mer, tes sondes trop frêles
-ù Flottent. — Ton miroir se ternit. —
+Flottent. — Ton miroir se ternit. —
 Tu mets de trop courtes échelles
 Contre le mur de l'infini.
 Ne maudis point les ambiguës:
@@ -511,10 +508,10 @@ Sans demander s'il est un port,
 Dans l'inconnu, mets à la voile:
 Sur l'ample nuit et l'océan,
 Tu vas flotter entre l'étoile
-Et la mâchoire du néant! “4
+Et la mâchoire du néant!
 Sur tes nacelles indécises,
-; L'espoir, le doute, au gouvernail =.
-Luttent; ce sont des cris, des crises, 4%
+L'espoir, le doute, au gouvernail =.
+Luttent; ce sont des cris, des crises,
 Des chants au milieu du travail, a
 Puis un incoercible effroi
 Revient, c'est le doute qui vague!
@@ -523,7 +520,7 @@ Le vent de mort souflle très froid! ue:
 [p. 37] — Le grêle carillon chevrote sur la place
 Un cantique d'espoir quotidien, qui me glace.
 L'inconnaissable, c'est l'aimant
-De ton progrès, c'est l'élément, « Comme de ton char, c'est la roue!
+Qui te soulève hors de la boue, De ton progrès, c'est l'élément, « Comme de ton char, c'est la roue!
 L'inconnaissable donne un prix
 A tes efforts vers un peut-être,
 Tu travailles dans l'incompris
@@ -535,7 +532,7 @@ De son passage dans nes plaines,
 Que l'existence de demain
 Dépend de celle de la veille,
 Et que la tombe est un chemin
-Nouveau, que le Destin surveille, "1
+Nouveau, que le Destin surveille,
 Si tu savais qu'on vit encore,
 Et que, dans la forêt des astres,
 Le Maître au redoutable cor
@@ -545,37 +542,36 @@ De cette terre où nous vécümes,
 Mais sont les troupeaux harassés
 Perdus dans d'éternelles brumes,
 
-FRS 2 [p. 38] Tes vertus et tes durs efforts FEAR
+[p. 38] Tes vertus et les durs efforts FEAR
 ; Ne seraient plus que des semailles,
-MERE Une moisson des meilleurs sorts [TES
-RUES Au lendemain des funérailles; APCE
-LA Tu ne serais plus le guerrier
-DE Le Qui combattrait dans la défaite,
-La Mais tu deviendrais l'usurier
+Une moisson des meilleurs sorts [TES
+RUES Au lendemain des funérailles;
+Tu ne serais plus le guerrier
+Qui combattrait dans la défaite,
+Mais tu deviendrais l'usurier
 Qui sans danger à son dieu prête.
-CAES Sûre de l''immortalité, 5%
-à 2 L'âme n'aura plus sa couronne; 2400
+CAES Sûre de l'immortalité, L'àme n'aura plus sa couronne; 2400
 SA Sur le forum, dans la cité,
 C'est la beauté qu'on abandonne;
-TRE C'est le temple par intérêt;
+C'est le temple par intérêt;
 Le Pour un talent, pour une mine,
 LES à C'est le citoyen toujours prêt
-ES Pour Marathon ou Salamine!
-NTUUN La bonté, placement certain, +20
-5 à Donne pour cent, bien plus de mille;
+Pour Marathon ou Salamine!
+NTUUN La bonté, placement certain,
+Donne pour cent, bien plus de mille;
 Le beau, sur l'oreiller s'éteint,
-“ASS Le dévoment tend sa sébile, Le
+Le dévoment tend sa sébile, Le
 Sur des voluptés anticipe,
 Qui dureront l'éternité,
-42; A moins cependant qu'on te pipe!
+A moins cependant qu'on te pipe!
 Mais si l'on est sûr du néant,
 Oh! la lamentable aventure! ‘55000
 Le vrai, c'est le poing du géant Er:
 mix Sur la plus dolente figure;
 
 . [p. 39] Dans la cave, c'est le combat
-Des ruts et des pires ivresses, me
-C'est le crime, c'est le sabbat, LE
+Des ruts et des pires ivresses,
+C'est le crime, c'est le sabbat,
 Femme qu'on tue avec ses tresses!
 Sous les attendrissantes nuits, à
 Les brèves nuits élyséennes,
@@ -585,9 +581,9 @@ Où l'instinct, attendant la mort,
 Entre ses barreaux d'os s'agite,
 S'endort, se réveille, puis mord
 Celui qui partage son gîte.
-Le couple refuse l'enfant, à
+Le couple refuse l'enfant,
 Encore une chair trop mortelle!,
-La force, seule, se défend, à
+La force, seule, se défend,
 Néron prend le juste et l'attèle.
 Dans un tragique cauchemar,
 Des fleuves de sang, des Pactoles
@@ -596,7 +592,7 @@ Et submergent les Capitoles!
 Notre vertu, notre bonheur,;
 Sont dans l'espoir et dans la crainte,
 Notre âme redit sa splendeur
-- Dans le cantique et dans la plainte.
+Dans le cantique et dans la plainte.
 Bénis donc le sort incertain
 Qui dit « peut-être sur les tombes,: À
 Sur son front où le jour s'éteint
@@ -609,13 +605,13 @@ L'homme se bâtit sa maison,
 L'esclave se proclame libre,
 L'intérêt veut s'unir au beau,
 L'âme aux yeux clos, cherche sa source,
-Et nul ne làche le flambeau
+Et nul ne lâche le flambeau
 Avant le terme de la course!
 L'incertitude, c'est l'élan )
 Qui pour le bond donne la force, à
 Au tableau noir, c'est le point blanc,
 L'esprit allumé dans le torse!
-"4 L'incertitude, c'est Pascal,
+L'incertitude, c'est Pascal,
 C'est la servante dans l'église,:
 C'est la béquille du bancal,
 C'est la fourmi qui réalise!
@@ -637,7 +633,7 @@ Surtout, n'allez pas écouter
 A la cloison des sarcophages!
 Ne rèdez plus sur les remparts,
 Et délaissez les cimetières,
-Avec des volontés plus fières
+Songez aux ultimes départs Avec des volontés plus fières
 Et l'audace des triomphants.
 Les jours sont brefs, la vie est rude,
 Mais nous ferons de beaux enfants
@@ -651,15 +647,15 @@ De la campagne; tout, a fait un rêve blanc.
 Un oiseau, seul, est là, sur un roseau qui plie,
 Et sur l'étang gelé vient rêver Ophélie!
 
-de l'Académie Française à
+[p. 45] de l'Académie Française à
 -
 
-[p. 47] de l'Académie Française Le
-Es cygnes dans la nuit sous le dais sidéral ne
+[p. 47] à Paul Hervieu, de l'Académie Française Le
+Es cygnes dans la nuit sous le dais sidéral
 Longtemps ont attendu le cadavre royal,
 Et leur troupe, en blancheur ornementait la berge:
 Où, pour l'ultime fois, passerait le roi vierge.
-Il n'est plus, car un fourbe et souple esprit des eaux se
+Il n'est plus, car un fourbe et souple esprit des eaux
 Qui darde un regard vert sous des cils de roseaux, SLEASE
 d'un souffle glacé, dans la gorge héroïque,
 Fait pénétrer la mort, profond comme une pique.
@@ -673,11 +669,11 @@ Et, de leur glaive d'or qui salue et protège,; vai
 Se firent les hérauts du tragique cortège,
 
 ; l'ami désabusé
-[p. 48] Ils vinrent, les obscurs, ceux aussi des pavois, me
+[p. 48] Ils vinrent, les obscurs, ceux aussi des pavois,
 Sous des robes de moine et des manteaux de rois;;
 Ils vinrent les croisés péris en Palestine,:
 Un lin blanc consacré décore leur poitrine
-Où flamberont toujours les fièvres d'Orient À
+Où flamberont toujours les fièvres d'Orient
 Sous la face d'un Christ subtil et souriant, À
 Et l'exil des soirs lourds aux côtes barbaresques,:
 Pose un bijou de deuil aux fronts chevaleresques!
@@ -687,10 +683,10 @@ Les zélateurs du lys et les porteurs de palmes
 Dont les yeux sont des lacs pour des nacelles calmes,
 Ceux dont les chastes mains tremblant sous l'ostensoir
 Ne laissaient leur fardeau que pour prier, le soir,
-o Qui pour garder la foi que Jésus leur réclame,
+Qui pour garder la foi que Jésus leur réclame,
 Habitaient les couvents, ou les châteaux de l'âme.
 De pudiques Avrils, des Mais en puberté, à
-Marchaient graves et beaux près des Virginités à
+Marchaient graves et beaux près des Virginités
 Portant toutes.les fleurs de toute la nature,
 Sous des armures d'or ou des robes de bure!
 Cependant des effrois se montraient par moments,
@@ -719,7 +715,7 @@ Le pur enseignement que l'austérité fit
 Par l'abnégation du corps devant l'esprit.
 Quel ange à ton berceau, sur sa lyre d'ivoire
 Murmura les secrets d'une plus neuve gloire,
-La chaste injonètion d'une autre royauté
+La chaste injonction d'une autre royauté
 Brülante en sacrifice et lourde en majesté?
 Car La voix qui t'apprit la destinée amère
 N'était point de ton roi, non plus que de ta mère.
@@ -734,7 +730,7 @@ L'amour pour les douleurs et les choses fanées,
 Cependant que la nuit pleurant sur la forêt,
 
 l'ami désabuséi 7 CSN
-[p. 50] Laissait sur chaque tige une larme en arrêt, 1%
+[p. 50] Laissait sur chaque tige une larme en arrêt,
 Et que plus loin, là-bas, sous l'œil las de Lucine,
 On entendait hurler une femme en gésine!
 Ta chasteté naquit de cet enfantement
@@ -742,17 +738,17 @@ Qu'il fallait racheter de ton renoncement,
 Et voici qu'on entend de tendres voix de femmes
 Te chanter dans le temps de longs épithalames:
 « Gloire au doux chevalier, au prince blanc, merci!
-Merci, beau roi subtil, roi comme en vit Vinci! #4
-Me Ce n'est point par mépris, mais bien mieux par tendresse à
-à Que tu dus éloigner de l'humaine caresse. a.
+Merci, beau roi subtil, roi comme en vit Vinci!
+Ce n'est point par mépris, mais bien mieux par tendresse
+Que tu dus éloigner de l'humaine caresse.
 Tu compris nos douloirs et nos vœux de repos, à
 SE La crainte de nos flancs pour de nouveaux dépôts,
 La dure obsession de Vénus, de ses tâches,
-à Et nos confusions sous nos ceintures làches.
+à Et nos confusions sous nos ceintures lâches.
 Nous n'avons point le temps de ramasser des fleurs,
 Il faut subir le rapt des hommes, durs voleurs
 De nos rêves, de nos destins, de notre joie,
-Et même du salut où notre âme s'emploie. +3
+Et même du salut où notre âme s'emploie.
 Nous ne dormons jamais sous un toit fraternel,
 Et quand nous implorons la tendresse et le sel,
 Les tranquilles fuseaux dans la chaste cabane,
@@ -762,9 +758,9 @@ Dans l'énorme forêt où Kanva lui parla.
 Les doux moments, les doux parfums, les douces choses!
 Entretiens attendris de l'être avec ses causes!
 Sous la voûte en rameaux, on peut dès son réveil
-Tendre son tablier aux rayons du soleil, ‘Fe
+Tendre son tablier aux rayons du soleil,
 
-[p. 51] Suivre son pas brülant qui fait craquer la branche,
+[p. 51] Suivre son pas brûlant qui fait craquer la branche,
 Ou, sur l'herbe, cueillir la perle qui la penche.
 Des plantes et des fleurs on sait les simples maux,
 Et notre doux vouloir guérit les animaux.:
@@ -781,7 +777,7 @@ Il nous faudra subir des étreintes jalouses,
 Demeurer face à face avec l'instinct méchant
 Et les caprices durs du mâle et du marchand.
 
-- Notre esprit reste enclos dans d'étroites enceintes,
+Notre esprit reste enclos dans d'étroites enceintes,
 Ce n'est que paï les flancs que nous sommes enceintes
 On construira sans nous les systèmes, les lois,
 Les écoles n'auront que l'écho de nos voix,
@@ -800,10 +796,10 @@ Les peuples douloureux rèvaient d'Immaculée!
 
 l'ami désabusé
 [p. 52] Parmi les premiers fils des premiers continents,
-Il en fut d'avertis, de doux, de continents; #4
+Il en fut d'avertis, de doux, de continents;
 Ils causaient avec nous, à l'ombre de leur tente
 En reposant leurs fronts sur nos flancs en attente
-Ils rêvaient comme nous d'une maternité “4
+Ils rêvaient comme nous d'une maternité
 Éclose sans le poids d'un mal immérité;
 Nos fronts extasiés penchaient vers le mystère,
 Et nos lèvres, tout bas, disaient: la Vierge-Mère!..
@@ -811,14 +807,14 @@ Dès lors, sous chaque ciel et sous chaque climat,
 Le marchand au foyer, le marin à son mât,
 Suspendent des rameaux pour celle qui libère
 Du péché douloureux chaque femme pubère
-À Et pose avec mystère en ses bras un enfant,
+Et pose avec mystère en ses bras un enfant,
 Un frère de Jésus qui l'aime et le défend!
-Les porteurs de gris-gris, ceux qui brülent des cierges, à
+Les porteurs de gris-gris, ceux qui brûlent des cierges, à
 Se prosternent aux pieds de la reine des vierges,
 Et partout les plus purs, les héros couronnés,
 Par de chastes hymens, d'une vierge sont nés: ES
 C'est le rêve touchant des Nords et des Égyptes!
-On descend dans nos cœurs ainsi que dans des cryptes; “4
+On descend dans nos cœurs ainsi que dans des cryptes;
 De nombreux escaliers se perdent dans du noir
 Où l'humidité pleure en un sombre entonnoir;:
 C'est un lieu de la nuit où rêvent des fantômes
@@ -828,7 +824,7 @@ Et le gradin descend et ne remonte pas.
 Cependant dans le fond de l'horreur souterraine,
 L'Espoir est à genoux devant la souveraine,;
 Et nos fronts relevés par ses longs doigts subtils,
-S'éclairent des reflets de la Mère et du Fils. À
+S'éclairent des reflets de la Mère et du Fils.
 
 [p. 53] Une aile se prépare et naît à ce qui rampe,
 
@@ -886,27 +882,27 @@ Nef qui n'aborde pas, car elle est sans agrès,
 Et porte de l'espoir bien moins que des regrets.
 
 nana anne nnannts ON
-[p. 54] Cependant les plus purs pleuraient dans le cortège, ne “5
-Et leur foi se crispait comme un pied sur la neige, - #8
-; Et leurs cœurs oppressés soupiraient tout autant
+[p. 54] Cependant les plus purs pleuraient dans le cortège,
+Et leur foi se crispait comme un pied sur la neige,
+Et leurs cœurs oppressés soupiraient tout autant
 Que si l'on eût perçu le verbe de Satan.
-; « Maudits les flamboiements d'orgueil et de révoltes, À
-STE Les torches du démon aux célestes récoltes!
+« Maudits les flamboiements d'orgueil et de révoltes,
+Les torches du démon aux célestes récoltes!
 Vos molles oraisons sont des jeux d'osselets,
 Il vaut mieux endormir les doux enfantelets!
-Le salut, c'est la loi qu'on aime et qu'on accepte, +4
+Le salut, c'est la loi qu'on aime et qu'on accepte,
 C'est l'adoration qui nul destin n'excepte,?
 Les voiles blancs qu'on met aux jours de relevailles,
 Comme les voiles noirs qu'on tend aux funérailles.;
 Le salut, c'est le deuil de la chair et du cœur,
-C'est l'orgueil révolté qui trouve son vainqueur, à
-C'est le péché qu'on mue en vivanie prière; LLa résignation qui fait de la lumière;
-C'est la vie et la mort, ce sont les accidents “3
+C'est l'orgueil révolté qui trouve son vainqueur,
+C'est le péché qu'on mue en vivante prière; La résignation qui fait de la lumière;
+C'est la vie et la mort, ce sont les accidents
 Qui nous laissent frappés, mais jamais dissidents
 Le salut, c'est Adam, c'est Ëve maternelle
-Qui portent sans gémir la faute originelle, #3
-Traînant avec amour dans leurs sorts en lambeaux ne
-La merveilleuse croix qui sauve leurs tombeaux! » a
+Qui portent sans gémir la faute originelle,
+Traînant avec amour dans leurs sorts en lambeaux
+La merveilleuse croix qui sauve leurs tombeaux! »
 La nuit qui flamboyait tragique et constellée,
 Couvrit le désarroi de la troupe zélée,
 Des hiboux voletaient sur son front pâlissant,
@@ -915,20 +911,20 @@ Et le vent du matin détacha son croissant;
 [p. 55] On le vit, lentement, ainsi qu'une nacelle
 Descendre sur le lac étonné qui recèle
 Sous les rigides plis d'un manteau clair et froid
-Le cadavre isolé de celui qui fut roi... de
+Le cadavre isolé de celui qui fut roi...
 Et le jour ne vit point l'indicible mystère
 Qui du plus pur époux, rendit veuve la Terre
 
 Or, Midi délaissant ses tentes d'outremer,:
-Marchait éblouissant sur la terre et la mer. LE
+Marchait éblouissant sur la terre et la mer.
 Des rayons de soleil paraient ses tempes brunes,
 Et son talon broyait les heures importunes.
 
-. Tout au loin, les cités, les champs,.les archipels,
-Retentissaient du cri des bêtes, des appels a
+Tout au loin, les cités, les champs,.les archipels,
+Retentissaient du cri des bêtes, des appels
 Ardents, rauques ou doux, de l'Homme vers la vie:
 
-Et les félicités où l'instinct le convie. a
+Et les félicités où l'instinct le convie.
 Le flot en soupirant apportait ses poissons,
 Les chars avaient des fleurs couronnant les moissons,;
 
@@ -937,9 +933,7 @@ Et les jeunes amants captaient des tourterelles.::
 Des cortèges lascifs, au bruit des tympanons,
 Faisaient danser comme eux des boucs et des ànons,
 Et Bacchus, couronné de grappes et d'absinthes,
-S'endormait soutenu par des femmes enceintes. ù »
-
-l'ami désabusé "71
+S'endormait soutenu par des femmes enceintes.
 [p. 56] L'œgipan découvrait en criant: « évohé! »
 Daphnis, sous les rameaux, faisant gémir Chloé!
 L'épanouissement gagnait la bien-aimée,
@@ -958,10 +952,10 @@ Par d'antiques couleurs mon sort est nuancé,
 C'est toujours en troupeaux qu'à la vie on nous livre!:
 .
 Notre cerveau contient les êtres d'autrefois,
-Ils sont en nous, avec leurs actes et leurs fois, à
+Ils sont en nous, avec leurs actes et leurs fois,
 Et leur destin défunt au nôtre s'enchevêtre!
 Or, pour nous consoler, dans les magiques nuits,
-Sur des espoirs divins nous couchons nos ennuis, =.
+Sur des espoirs divins nous couchons nos ennuis,
 Nous rêvons vaguement d'avoir Dieu pour Ancêtre!
 
 Un coup de vent!
@@ -970,7 +964,7 @@ Sinistre; le ciel bas
 Regarde son front gris dans l'étang de la lande,
 Le vent prend ses ébats,
 Il rampe sur le sol, il se tord, il s'irrite
-Rien à déraciner, sur la terre, il la quitte,
+Et s'écorche au genêt. Rien à déraciner, sur la terre, il la quitte,
 Mais sa fureur renaît.
 Il s'élance en hurlant sur un nuage énorme
 Et fond sur son flanc lourd;;
@@ -980,28 +974,28 @@ Sous son bec de vautour!
 l'ami désabusé
 [p. 64] L'écroulement muet des épaisses murailles
 Et des hauts châteaux forts,
-Disperse des blocs noirs qui vont comme des pailles 54 à
+Disperse des blocs noirs qui vont comme des pailles
 Se perdre à d'autres bords.
-C'est un silencieux désastre, une déroute Re:
+C'est un silencieux désastre, une déroute
 Des escadres de l'air, a.
-Et le vent bataïilleur qui descend sur la route,
-Chante fort, sifile clair.
-Mais les arbres, les joncs mêmes ont des racines à à
+Et le vent batailleur qui descend sur la route,
+Chante fort, siffle clair.
+Mais les arbres, les joncs mêmes ont des racines
 Profondes dans le sol,
-Leurs pieds sont à l'abri dans de lourdes bottines, "4
-Et le vent serait fol Et
-D'attaquer la maison qui s'incruste à la roche 1 À
-Et qui fait le gros dos, à
+Leurs pieds sont à l'abri dans de lourdes bottines,
+Et le vent serait fol
+D'attaquer la maison qui s'incruste à la roche
+Et qui fait le gros dos,
 C'est comme un jeune chien dont la patte s'approche
 Et tâte un escargot.
-Il ne peut que filtrer sa rage en la serrure, “1
-Tempêter sur le seuil À
+Il ne peut que filtrer sa rage en la serrure,
+Tempêter sur le seuil
 Et clamer dans la cour la mauvaise aventure,
 Bohémien sans accueil!
 Ah! voici les fouets très minces de la pluie
 Qui fustigent le vent!
 Regarde du grenier où le bon grain s'ennuie
-Comme fille au couvent, à
+Comme fille au couvent,
 
 [p. 65] Regarde le combat; le vent a pris la fuite,
 
@@ -1012,9 +1006,9 @@ D'un chant, sur le roseau.
 Or, le voici qui meurt au milieu des grenouilles,
 
 Comme un reître rageur,
-Et l'étang couvrira de verdeurs et de rouilles
+Et l'étang couvrira de verdeurs et de rouilles Le maladroit nageur!
 
-[p. 69] Sébastien, martyr, par Pietro Vannuci,
+[p. 69] SAINT Sébastien, martyr, par Pietro Vannuci,
 
 Qu'on dit le Pérugin, jadis fut peint ainsi:;
 Le tableau vertical tout en hauteur s'élance;
@@ -1035,12 +1029,12 @@ Sous le lisse tissu, deux flèches ont plongé,
 
 [p. 70] L'une dans le bras droit, l'autre dans la poitrine,
 Mais la sérénité dans l'apôtre domine;
-On ne voit de ses yeux nulle larme rouler, 1 ne:
+On ne voit de ses yeux nulle larme rouler,
 Et son sein garde un sang trop chaste pour couler.
 Rien n'est souillé ni rouge en ce divin martyre,
 C'est un corps glorieux qui vers Dieu se retire.
 Saint Sébastien se meurt ainsi que l'outremer
-- Pâlit sur les hauteurs. Soir triste, non amer! ee:
+Pâlit sur les hauteurs. Soir triste, non amer! ee:
 On ne voit nulle part sa douleur ou sa peine; .
 Ne serait-ce qu'un lys que le vent tord à peine?
 Tout au fond, des lointains font un cirque bleuté ce
@@ -1048,9 +1042,9 @@ Tout au fond, des lointains font un cirque bleuté ce
 La campagne n'a plus ses splendeurs ordinaires,
 Les derniers horizons s'inscrivent linéaires,
 Les arbres minces font un gracile bouquet,:
-Tout semble comme si la matière manquait! ï::
+Tout semble comme si la matière manquait!
 On n'est plus sur la terre, et c'est pourtant l'Ombrie,!
-La rose est en päleur, mais n'est point assombriel
+La rose est en pâleur, mais n'est point assombrie
 Devant les saints tourments ainsi peints et conçus,;
 On rêve de Platon autant que de Jésus.
 Mais où sont les archers, les trognes dans la foule,
@@ -1063,7 +1057,7 @@ Les sursauts de la peur, l'angoisse dans la lice?
 Où les parents en pleurs et la femme qui geint?
 Saint Sébastien est seul — ainsi vit Pérugin.
 Les terrestres soucis, l'amour comme la haine,
-Ont soufflé leurs tlambeaux et déserté la scène.
+Ont soufflé leurs flambeaux et déserté la scène.
 Il est déjà bien loin, celui qui doit partir;
 Nul ne contemplera la langueur du martyr,
 Pas même la dévote et charitable veuve
@@ -1079,30 +1073,30 @@ Où la sérénité dans le Seigneur repose.
 Un noble soir d'été rêve en cette œuvre d'art,;
 Et le sacrifié nous donne un étendard;
 Il s'élève au-dessus des foules despotiques,
-À Ses couleurs sont d'azur et de blancheur mystiques,;
+Ses couleurs sont d'azur et de blancheur mystiques,;
 Et les sérénités ont brodé dans ses plis
-Comme saint Sébastien, nous sommes une cible pe:
+Des entrelacements de palmes et de lys.
+Comme saint Sébastien, nous sommes une cible
 Pour le destin sournois qui de flèches nous crible;
 
-l'ami désabusé
-[p. 72] Nous sommes exposés ainsi qu'au pilori Ke:
+[p. 72] Nous sommes exposés ainsi qu'au pilori
 Devant un dieu muet et la foule qui rit,
-, ù Et l'Inconnu, d'un trait, qui du firmament tombe
+Et l'Inconnu, d'un trait, qui du firmament tombe
 Désigne notre chair aux gueules de la tombe.
 Mais nous appellerons, Seigneur, notre bourreau,
-à Nous voulons adorer son glaive hors du fourreau,
-Nous nous prosternerons afin qu'il semble grand, “1 -
+Nous voulons adorer son glaive hors du fourreau,
+Nous nous prosternerons afin qu'il semble grand,
 Et c'est notre vertu qui lui donne son rang!? À
 Nous serons à la fois et chrétiens et stoïques,
-Sous l'implacable fer des flèches et des piques, À
+Sous l'implacable fer des flèches et des piques,
 Et nous inventerons une sérénité
 Afin de pardonner à la Divinité.
 Le mal sera pour nous le serpent sur les limes.
 Nous appelons nos cœurs à des fêtes sublimes,
 Ce sont des clairons d'or sous des voûtes d'airain,
-C'est l'Homme qui voudrait sacrer un souverain, ee.
+C'est l'Homme qui voudrait sacrer un souverain,
 Et ce sont nos vertus, haussant nos destinées,
-à Avec leurs Golgothas et leurs Panathénées!
+Avec leurs Golgothas et leurs Panathénées!
 
 'ADMIRE [p. 75] la subtile et pratique sagesse;
 Qui mit dans le beffroi la suave allégresse
@@ -1117,7 +1111,6 @@ C'est un hôte divin dont la cité s'honore,
 Le débardeur l'entend sur la brume des quais,
 Et dans l'échope obscure où fument les quinquets,
 
-l'ami désabusé
 [p. 76] L'artisan voit entrer des heures familières (
 Qui portent du soleil dans des sacs en lumières,
 Tandis qu'un sansonnet dans sa maison de bois,
@@ -1166,7 +1159,7 @@ Ta chambre aux murs étroits devient une chapelle,
 Tandis que ton Patron, accédant au saint lieu,
 Te fait mettre à genoux et te présente à Dieu!
 
-[p. 81] marbre mutilé qui tomba d'un fronton,
+[p. 81] LE marbre mutilé qui tomba d'un fronton,
 Resplendit transporté dans l'ombre du musée;
 La gloire des soleils dès longtemps refusée,
 Est encore en son sein, comme au temps de Platon.
@@ -1181,12 +1174,11 @@ Le bloc garde le rythme et l'élan du matin
 Où la Beauté parut et l'Homme la retint. —
 La jeunesse du vent palpite dans la frise!
 
-[p. 87] de l'Académie Française
+[p. 87] à Jean Richepin, de l'Académie Française
 
 Vers la porte d'ébène
 . Ê de l'Académie Française
-quels mots as-tu dits de l'aube du bapièmé
-O Jusqu'à ce soir d'hiver si froid, de quel problème
+quels mots as-tu dits de l'aube du baptême Jusqu'à ce soir d'hiver si froid, de quel problème
 Aurais-tu seulement entrevu l'énoncé,
 Ou quel dieu dans ton cœur se serait annoncé?
 Ce que j'ai fait ou vu, je ne saurais le dire,
@@ -1198,20 +1190,19 @@ Des passés, des passants, des brutes, des apôtres;
 Comme un fleuve étranger, leur sang mystérieux
 Apporte dans mes flancs les barques des aïeux,
 
-l'ami désabusé:
 [p. 88] Les radeaux pleins d'efforts que les peines assaillent,:
 Et les bateaux fleuris où des plaisirs défaillent:
-Or je suis plein de tout ce qu'on croyait perdu, À
+Or je suis plein de tout ce qu'on croyait perdu,
 Et je connais ainsi ce que je n'ai point vu.
 L'humus de mon jardin est fait de feuilles mortes,
-Je vois venir mes jours par d'innombrables portes, À
+Je vois venir mes jours par d'innombrables portes,
 Déjà mes jeunes ans ont visages d'anciens
 Où la vie à la mort y désigne les siens.
 Je loge dans mon sein des antiques démences
 Qui, farouches avec leurs torches et leurs lances,
-Sur des rochers mouvanis vont à l'assaut d'un dieu
+Sur des rochers mouvants vont à l'assaut d'un dieu
 Inconnu, dérobé, qui n'est en aucun lieu!
-Et lorsque la nuit vient, je compte leurs cadavres à
+Et lorsque la nuit vient, je compte leurs cadavres
 Sur les sables perdus des déserts et des hàâvres! “1
 Je sens passer en moi les lamentables sorts
 Que la foudre frappa dans leurs nobles essors;
@@ -1226,11 +1217,11 @@ Tant d'hospitalité, de chaleur et d'émoi,
 Et de rêver encor, sous ma tente mortelle,
 Au recommencement de la vie éternelle!!
 Il en est quelques-uns parmi ces doux damnés
-Qui sont les familiers de mon cœur; obstinés À
+Qui sont les familiers de mon cœur; obstinés
 
 [p. 89] Guetteurs de mon passage au seuil de mes minutes,
 Ils viennent m'obséder du récit de leurs luttes,
-De leurs amours, de leurs haiïines, de leurs labeurs;
+De leurs amours, de leurs haines, de leurs labeurs;
 Ils réclament mon sang, — leur sang, — pour des ardeurs
 Nouvelles, des combats qui sont un sacrifice,
 Et des marches sans fin à l'étoile justice.
@@ -1238,7 +1229,7 @@ Je taime et je comprends ton long chant guttural,
 Humble et triste fellah, ami de l'animal,
 De l'âne, du chameau, doux fellah sans ancêtre,
 Ami de ce qui vit et souffre sous un maître!
-L'air chaud, le sable chaud, ont brülé dans tes yeux
+L'air chaud, le sable chaud, ont brûlé dans tes yeux
 Abîmés, le reflet des ans jamais joyeux;:;
 Le sphinx que tu bâtis n'aura jamais de rides,
 Et l'horizon des temps verra tes pyramides.
@@ -1251,23 +1242,23 @@ Et veillent tendrement sur l'esclave qui dort.
 Le doux fellah sourit à sa peine comprise
 Et je baise son front couvert de laine grise.
 
-l'ami désabusé [p. 90] A
+[p. 90] A
 Dans la sordidité du ghetto sans exploit,
 C'est un juif inquiet qui récite la loi.
-Il est religieux, il travaille, il est sobre de
+Il est religieux, il travaille, il est sobre
 Et cependant ses fils grandiront dans l'opprobre;
 Il pressera le pas sous l'injure qui naît
-Frappant son grave front sous l'infäme bonnet;
+Frappant son grave front sous l'infâme bonnet;
 Il évite la Place, il a peur des carrures,
 Qui vont dans la splendeur massive des armures;
-Il tremble pour les siens, sa bible et ses écus. À
+Il tremble pour les siens, sa bible et ses écus.
 Ses gestes sont prudents comme ceux des vaincus,;
 Mais sous le toit obscur où grouillent les besognes,
 Il songe avec espoir au retour des cigognes
 Puis, vers le temple neuf d'une neuve Sion,
-Viendront tous les docteurs, c'est la procession à
+Viendront tous les docteurs, c'est la procession
 Heureuse, plus de cris méprisants, d'insolences
-À Ni de refoulements sous la pointe des lances!
+Ni de refoulements sous la pointe des lances!
 Viens attendre le jour que l'ancêtre rêva,
 Viens dans mon cœur ouvert rêver de Jehovah!
 : Parmi les revenants sous qui mes portes cèdent,
@@ -1275,12 +1266,12 @@ Ces deux sacrifiés le plus souvent m'obsèdent,
 Mais bien d'autres encor, anonymes toujours,
 Se postent dans mon sein pour détourner mes jours;
 Ce sont des artisans et parfois des esclaves
-: Dont le cœur retentit comme des cloches graves,
+Dont le cœur retentit comme des cloches graves,
 Leur dur labeur était le ciment des cités,
 Et leurs vertus la nef pour les postérités
 
-[p. 91] A D'autres plus douloureux et couchés sur la elaie,
-À Me montrent leur destin comme on montre une,plaie,
+[p. 91] D'autres plus douloureux et couchés sur la claie,
+Me montrent leur destin comme on montre une,plaie,
 Et, réprouvés du droit qui traînent leur boulet,
 Demandent en pleurant ce que Dieu leur voulait!
 Dans les champs désolés où ma mémoire rôde,
@@ -1337,11 +1328,11 @@ Quand nous déposerons, sans clameur et sans haine,
 Nos lauriers et nos fleurs à sa porte d'ébène!
 
 Un peu de cendre...
-[p. 97] ous une nuit d'été, sans lune et chaude et lourde,
+[p. 97] Sous une nuit d'été, sans lune et chaude et lourde,
 Mille violons chantaient pour une oreille sourde,
 
 Leur souffle exaspéré passait sur les jardins,
-Et consolait les fleurs des nocturnes dédains. -
+Et consolait les fleurs des nocturnes dédains.
 Une mer non lointaine, — ainsi que quelque fauve, —
 Grondait mélancolique au fond de son alcôve,
 Et la lente rumeur venant de l'océan,
@@ -1353,32 +1344,30 @@ Ou la perte d'un cœur qu'on n'a jamais compris!
 « Nos rêves possédaient des temples, des portiques,
 Nous avions des balcons sur les Adriatiques,
 
-l'ami désabusé
 Des villas sur le flanc des coteaux italiens
-Le Et des félicités encloses dans nos biens!
+Et des félicités encloses dans nos biens!
 ( La lune s'étendait sur nos longues terrasses,
-“le Où valsent la fatigue et le luxe des races
+Où valsent la fatigue et le luxe des races
 Et préférant le marbre à la tiédeur des seins,
 S'endormait dans le fond des murmurants bassins.
 Sur le fleuve du temps, nos ans étaient des barques,
 Dont la rame indolente ignorerait les Parques,
 Emportant des danseurs et non des matelots
 Sur la scène mobile et la lenteur des flots.
-Cependant un soir vint, — nous le vimes descendre,
-? En deuil du soleil mort, les mains pleines de cendre,
+Cependant un soir vint, — nous le vîmes descendre,
+En deuil du soleil mort, les mains pleines de cendre,
 — Il touchait chaque fleur qui devenait pavot, —
 — Il posait sur le sol la roue hors du pivot, —
 Et la Cité surprise en s'enfuyant aux portes,.
 S'endormit pour toujours dans le calme des mortes! »
 
-un jour aujourd'hui perdu de ma jeunesse
-Po: ne reviendra plus, du moins que je connaisse,
+PAR un jour aujourd'hui perdu de ma jeunesse
+Qui: ne reviendra plus, du moins que je connaisse,
 Par un jour dont le feu consuma tout regret,
 Cette jeunesse à moi vaguait dans la forêt.
 Mes forces s'exerçaient, et leurs splendeurs natives
 Buvaient l'eau des matins au creux des sources vives,
-Mon cœur multiplié, dédaigneux des jamais,
-Entraïnait les sapins à l'assaut des sommets,
+Mon cœur multiplié, dédaigneux des jamais. Entraînait les sapins à l'assaut des sommets,
 Et fou de sa vigueur charmante et volontaire,
 Mélangeait à son gré le ciel avec la terre!
 Toute la fantaisie et la réalité
@@ -1399,7 +1388,7 @@ S'envola par trois fois, comme un grand oiseau lourd,.:
 Et le dernier écho de la roche sonore
 
 S'infiltra dans mon sein qui le conserve encore.
-+40 La lumière marchait; j'entendis sans le voir
+La lumière marchait; j'entendis sans le voir
 
 Un Esprit qui venait me parler de devoir,
 
@@ -1432,7 +1421,7 @@ Et tu te nourriras au sol essentiel],
 Les reins sur ta nourrice et les yeux dans le ciel!
 
 Les antres des grands monts aux gueules prophétiques,
-Te diront l'univers en paroles pythiques, y
+Te diront l'univers en paroles pythiques,
 
 Tu verras le parcours du fleuve où nous glissons,
 
@@ -1444,19 +1433,19 @@ L'amour s'éloignera de toi, tu seras las,
 
 Sans pouvoir l'arrêter aux maisons des lilas,
 
-! Ni dans les jardins où la félicité stagne,
-é Sous le calme regard d'une même compagne,
-Et tu ne pourras point sous trop de traits confus, -
-à Distinguer au moment des destins révolus,
-: Dans le lac vespéral de ta mélancolie
+Ni dans les jardins où la félicité stagne,
+Sous le calme regard d'une même compagne,
+Et tu ne pourras point sous trop de traits confus,
+Distinguer au moment des destins révolus,
+Dans le lac vespéral de ta mélancolie
 Les reflets d'une image adorante et pâlie.
 ‘Ton esprit est le vent, et ton cœur est épars,
 Chacun de tes printemps doit pleurer des départs.
 La langueur des vallons endort les âmes veuves,
-Et le soir pastoral descend le long des fleuves, -
-: Le jour qui doit mourir pâlit sur les coteaux
+Et le soir pastoral descend le long des fleuves,
+Le jour qui doit mourir pâlit sur les coteaux
 Et regarde la nuit qui pousse les troupeaux,
-: Le vent se fait léger pour caresser la feuille
+Le vent se fait léger pour caresser la feuille
 Et pour parler d'amour à l'arbre qui l'accueille,
 Sous la lune qui monte et rêve dans le ciel,
 L'adolescent soupire, et son âme de miel,
@@ -1471,7 +1460,6 @@ Un solitaire oiseau qui pleure dans les bois;
 Son chant désespéré plein de peine nocturne,
 S'envole attendrissant au dôme taciturne,
 
-l'ami désabusé
 Telle l'angoisse sainte et lourde de ton cœur
 Qui se croira perdu quand il sera vainqueur,
 Tu répandras partout en qualité de prêtre
@@ -1498,11 +1486,10 @@ Le globe est un démon qui suit son destin même,
 Sans savoir si l'humain sur son dos meurt ou sème,
 Tantôt en paradis et tantôt en prison;
 Son visage divers change à chaque horizon,
-,
 
 La glaise, c'est sa chair, et les monts ses vertèbres,
 Son front connaît des nuits, mais non point des ténèbres,
-Un froid diadème ceint ies témpes du géant,
+Un froid diadème ceint les tempes du géant,
 Son ventre est ceinturé de feux, et l'océan
 Est l'œil toujours ouvert qui voit venir les astres,
 Le guidant à l'écart des chocs et des désastres;
@@ -1523,21 +1510,21 @@ Qu'un ange fraternel protège de sa main.
 Aimer, c'est vivre plus, et c'est aussi mieux vivre,
 C'est l'amour qui d'un sort trop étroit nous délivre;
 Le cœur miraculeux dans d'innombrables seins,
-S'accroîit de leurs amours et vit de leurs desseins.
+S'accroît de leurs amours et vit de leurs desseins.
 L'amour c'est la rencontre autour de nos fontaines
 De l'âme du foyer et des âmes lointaines,
 C'est l'aventure étrange et douce de chacun
 Qui vit dans le voisin et ne se croyait qu'un,
 
-je - C'est le repas commun sous les tentes heureuses, à "4
+- C'est le repas commun sous les tentes heureuses,
 C'est le maître du champ appelant les glaneuses,
 Et c'est le fils d'un dieu qui saigne dans vos bras.
-Tu l'apprendras à l'Homme et tu lui montreras SNA
+Tu l'apprendras à l'Homme et tu lui montreras
 Les fastes du divin fixés en des images
-Les pâtres à Noël reçus par les rois mages, à
-Le juge remettant au prêtre un criminel, À
+Les pâtres à Noël reçus par les rois mages,
+Le juge remettant au prêtre un criminel,
 Deux frères travaillant sur le champ paternel,
-. Un village au repos autour de son église,
+Un village au repos autour de son église,
 Un oiseau sur le front de saint François d'Assise! » À
 
 C'est ainsi qu'en un jour mon bonheur me fut pris,
@@ -1555,8 +1542,7 @@ Musée du Louvre et du Musée de Versailles vient
 rend déjà aux artistes, aux amateurs et aux critiques à
 les plus grands services, tant par la précision, la documentation scientifique de son texte, que par le nombre
 et la qualité des œuvres reproduites. Chaque volume,
-bien qu'il ne soit qu'un fragment de l'ensemble impor- À
-tant qui, dans quelques années, sera entièrement publié,
+bien qu'il ne soit qu'un fragment de l'ensemble important qui, dans quelques années, sera entièrement publié,
 constitue en lui-même un tout, avec son introduction,
 ses tables, où tous les noms propres d'auteurs, d'artistes,
 de villes, où tous les sujets de dessins et de tableaux
@@ -1568,13 +1554,13 @@ on trouvera la description des dessins d'Anguier,
 d'Étienne Aubry, Augustin, de Baudoin, de Berain,
 de Borelly, de Boissieu, d'Abraham Bosse et de Bouchardon, des gouaches de Bagetti exécutées pendant la
 campagne d'Italie, par ordre de Napoléon. Ce volume
-est illustré de 427 reproductions. À
+est illustré de 427 reproductions.
 L'introduction du second volume est consacrée aux
 amateurs de dessins du dix-septième siècle, et les artistes
 dont on trouve les œuvres décrites sont, parmi les plus
 célèbres: François Boucher, A.-Ch. Boule, les frères;
 Boullogne, Séb. Bourdon, Jacob Bunel, Jacques Callot, etc. Le nombre des illustrations de ce volume est
-Le troisième volume débute par l'étude de l'enseignement du dessin à la fin du dix-septième siècle. Puis,
+de 585. Le troisième volume débute par l'étude de l'enseignement du dessin à la fin du dix-septième siècle. Puis,
 sont cataloguées les œuvres d'Antoine Caron, J.-B. Carpeaux, Jules-Charles Cazin, Chardin, Charlet, François
 … Clouet, CR.-N. Cochin et enfin la série des Corneille si
 importante pour l'étude de la deuxième moitié du dixseptième siècle français. Ce volume contient 705 reproductions de dessins.
@@ -1596,9 +1582,9 @@ muséographie et sera, entre les mains des travailleurs,
 un instrument précieux.
 La régularité avec laquelle la publication est menée
 
-- permet dès maintenant d'en prévoir la fin. Dans très
+permet dès maintenant d'en prévoir la fin. Dans très
 peu d'années l'Inventaire de tous les dessins des
-Musées nationaux de France sera mis au jour et pourra À
+Musées nationaux de France sera mis au jour et pourra
 servir de modèle aux autres départements de nos collections nationales.
 Plusieurs grandes galeries étrangères ont déjà adopté
 la méthode de publication proposée par MM. Jean
@@ -1613,4 +1599,4 @@ Française!
 dixième cahier de la treizième série
 Inventaire général illustré des dessins du Musée
 du Louvre et du Musée de. Versailles, école
-française, par Jean Guiffrey, conservateuradjoint au Musée du Louvre, Pierre Marcel,
+française, par Jean Guiffrey, conservateuradjoint au Musée du Louvre, et Pierre Marcel, docteur es lettres 109 Table de ce cahier ii5 Louvre, Pierre Marcel,

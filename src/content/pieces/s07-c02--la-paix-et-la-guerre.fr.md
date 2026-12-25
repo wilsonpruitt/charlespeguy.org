@@ -65,17 +65,17 @@ analytique très sommaire que nous avons publiée en fin
 de ce cahier index.
 
 L'étude que l'on va lire a été publiée pour la première
-à fois dans la Revue philosophique, trentième année,
-Revue philosophique de la France et de l'étranger,
+fois dans la Revue philosophique, trentième année,
+numéro 2, février igo5; Revue philosophique de la France et de l'étranger,
 paraissant tous les mois, dirigée par M. Th. Ribot;
 chaque numéro contient :
 1° Plusieurs articles de fond:
-2° Des analyses et comptes rendus des nouveaux de
+2° Des analyses et comptes rendus des nouveaux
 ouvrages philosophiques français et étrangers
 3° Un compte rendu aussi complet que possible des
 publications périodiques de l'étranger pour tout ce qui
 concerne la philosophie
-Des notes, documents, observations pouvant servir de #7
+Des notes, documents, observations pouvant servir de
 matériaux ou donner lieu à des vues nouvelles
 Prix de l'abonnement: un an: 30 francs; départements et étranger, 33 francs; la livraison: 3 francs.
 S'adresser pour la rédaction et l'administration: au
@@ -87,10 +87,9 @@ On peut s'abonner à la librairie des cahiers.;
 La paix et la guerre
 
 Nous devons remercier M. Th. Ribot, directeur de la
-Revue philosophique; je tiens à remercier personnelle- …
-ment M. Félix Alcan, éditeur de cette Revue, pour la
+Revue philosophique; je tiens à remercier personnellement M. Félix Alcan, éditeur de cette Revue, pour la
 
-; parfaite bonne grâce avec laquelle il nous a autorisés à
+parfaite bonne grâce avec laquelle il nous a autorisés à
 
 prendre cet article pour en faire un cahier.
 
@@ -100,7 +99,7 @@ article de philosophie et d'histoire antérieur à des polémiques récentes, no
 a bien voulu relire cet article sur nos épreuves, de
 manière à faire de ce cahier une édition définitive.
 
-Le gérant, Charles Péguy À
+Le gérant, Charles Péguy
 
 Les faits progressent si vite dans le domaine social
 que souvent ils devancent les préoccupations des philosophes. Ainsi le mouvement pacifique, qui depuis
@@ -126,17 +125,15 @@ bases scientifiques sur lesquelles se peut établir une
 opinion.
 
 On ne s'attendra pas ici à ce que nous traitions la
-question sans partialité. Depuis longtemps notre con- Le,
-viction est faite. À maintes reprises et un peu partout,
-nous avons défendu la cause de la paix. Cependant ici À
-nous n'invoquerons pour la soutenir ni raisons senti- #4
-mentales, ni motifs d'ordre social ou politique. Il s'agira
+question sans partialité. Depuis longtemps notre conviction est faite. À maintes reprises et un peu partout,
+nous avons défendu la cause de la paix. Cependant ici
+nous n'invoquerons pour la soutenir ni raisons sentimentales, ni motifs d'ordre social ou politique. Il s'agira
 simplement de savoir si la paix perpétuelle est possible, si elle est désirable, d'après la constitution psychologique de l'homme et des sociétés humaines.
-Quelle que soit la théorie de morale qu'on adopte, il
+II Quelle que soit la théorie de morale qu'on adopte, il
 est certain qu'on ne peut concevoir un système qui ne
 tienne pas compte du bonheur du plus grand nombre.
 Une morale d'après laquelle les hommes seraient, en
-majorité, malheureux, constitue une absurdité si évidente À
+majorité, malheureux, constitue une absurdité si évidente
 que toute démonstration de la proposition inverse ER:
 semble vraiment inutile.
 Quant au progrès, plus ou moins parallèle à la morale, on peut le définir: l'amélioration des conditions
@@ -145,7 +142,7 @@ misères, moins de maladies, moins de larmes. Or, (
 comme les vices, — ce que nous appelons communément
 les vices, le jeu, la débauche, l'ivresse, le vol, le mensonge, la paresse, — entraînent misères, maladies et
 larmes, il s'ensuit que l'amélioration des conditions
-matérielles est corrélative du progrès moral individuel. À à
+matérielles est corrélative du progrès moral individuel.
 
 [p. 5] Donc une société est en progrès, quand le sort de
 chacun de ses membres est moins cruel aujourd'hui
@@ -164,13 +161,13 @@ sont de jour en jour plus misérables, souffrant davantage de la faim et du froi
 incapables de pénétrer dans une connaissance plus
 profonde de l'univers. Cette société sera en décadence.,
 
-La conciusion nécessaire, c'est qu'il faut tendre à la
+La conclusion nécessaire, c'est qu'il faut tendre à la
 formation de cette société heureuse. Tel doit être le
 programme de tout citoyen, l'espérance de tout gouvernement.
 
 III
 
-avoir, puisque ces vérités sont par elles-mêmes évidentes. Il n'est pas de théoricien qui prétende à cet
+Jusqu'ici il n'y a pas de désaccord, et il ne peut y en avoir, puisque ces vérités sont par elles-mêmes évidentes. Il n'est pas de théoricien qui prétende à cet
 étrange idéal du malheur du plus grand nombre. Où
 l'incertitude commence, c'est quand il s'agit de préciser ce qui est heureux ou malheureux pour les
 hommes.
@@ -186,18 +183,18 @@ atroces des mourants, amputations, désarticulations,
 mutilations. Deuils dans les familles, irréparables: les
 pères pleurant leurs fils; les femmes, leurs époux.
 Épidémies féroces accompagnant les armées: typhus,
-peste, choléra, dysenterie, qui font plus de victimes que Le
+peste, choléra, dysenterie, qui font plus de victimes que
 les mitraïlles et les bombardements. Villes prises
 d''ässaut, ou subissant de longs sièges, prisonniers
 traînés sur les routes, ou languissant dans des case-;
 
 ponts détruits; gaspillage en quelques heures de forces
 à grands frais accumulées, pillage, maraude, vols et
-viols; souffrances indicibles par la faim, le froid, la Es
+viols; souffrances indicibles par la faim, le froid, la
 chaleur, la fatigue. Angoisses des combattants, râles
 des agonisants, gémissements des blessés, anxiétés de
 
-; deux nations dont tous les fils sont à chaque minute
+deux nations dont tous les fils sont à chaque minute
 exposés à une mort affreuse; en un mot, un immense
 cri de désespoir, montant vers le ciel. Voilà le bilan des
 douleurs de la guerre pendant la guerre.
@@ -210,7 +207,7 @@ plus coûteuse, partant plus misérable; la banqueroute
 menaçante; des populations entières, comme l'Alsace-
 Lorraine, comme la Finlande, comme la Pologne, comme
 l'Arménie, subissant la loi d'un vainqueur détesté; le
-service militaire obligatoire, la plus cruelle peut-être de Es
+service militaire obligatoire, la plus cruelle peut-être de
 toutes les douleurs de la guerre, enlevant à la charrue,
 à l'atelier, les jeunes gens valides et laborieux, pour les
 condamner à deux ou trois ans de servitude; toutes les
@@ -247,23 +244,22 @@ envoie d'autres à une mort certaine.
 Que sera-ce donc si, au lieu d'une bataille, comme
 Austerlitz, où la victoire, éclatante, fut presque facile,
 
-; [p. 8] nous prenions d'autres batailles, incertaines, où les
-pertes furent égales de part et d'autre, comme Eylauet
+[p. 8] nous prenions d'autres batailles, incertaines, où les
+pertes furent égales de part et d'autre, comme Eylau et
 Leipzig; et d'autres encore, où, malgré la certitude de
-la victoire, le vainqueur a subi des pertes épouvan-
-à tables, comme Waterloo et Sedan? ou encore ces petits
-! combats meurtriers, sans gloire, incessants, prolongés L.:
+la victoire, le vainqueur a subi des pertes épouvantables, comme Waterloo et Sedan? ou encore ces petits
+combats meurtriers, sans gloire, incessants, prolongés
 pendant des semaines, des années (guerre d'Espagne,,
 À guerre de Trente Ans par exemple); ou ces longues
 guerres, comme la guerre de Crimée, où la maladie a
-ù fait vingt fois plus de victimes que le feu de l'ennemi.
+fait vingt fois plus de victimes que le feu de l'ennemi.
 Alors décidément la joie des vainqueurs et des survivants apparaîtra comme un très misérable profit, au
 point de vue du bonheur général, en face de l'immense
 désespoir.
 Et quant aux compensations matérielles que la victoire:
 apporte, elles sont bienfaits de faible prix, à côté des?
 souffrances que subissent les vaincus. La France a dû
-5 payer en 1871 cinq milliards à l'Allemagne. La joie que
+payer en 1871 cinq milliards à l'Allemagne. La joie que
 les Allemands ont eue à la récolte de ce butin compense-t-elle la somme de travail, de misères, de souffrances que la France a dû s'imposer, — pour de longues
 générations, — afin de payer cette dette de guerre?
 serait pas difficile de prouver que la charge des contribuables allemands n'a pas été diminuée d'un demipfennig à la suite de cette trompeuse pluie d'or. Et nous
@@ -277,13 +273,13 @@ peste sévisse dans une ville, et fasse d'innombrables
 
 [p. 9] victimes, il se trouvera peut-être des gens d'esprit pour
 soutenir que, somme toute, ç'a été favorable. Il y a
-des héritages importants; des places sont devenues À
-vacantes, ce qui a comblé de joie les nouveaux titulaires. À
+eu des héritages importants; des places sont devenues
+vacantes, ce qui a comblé de joie les nouveaux titulaires.
 Certaines industries ont prospéré (marbriers et marchands de fleurs). Des médecins qui se sont signalés
 par leur dévouement ont reçu de flatteuses récompenses;
 quelques mauvais drôles ont péri, j'ignore ce qu'on
 pourrait trouver encore; mais il ne semble pas que ce
-soient des arguments sérieux, et les bienfaits d'une
+soient là des arguments sérieux, et les bienfaits d'une
 épidémie, comme les joies de la guerre, ne sont que
 passe-temps d'humoriste.
 
@@ -294,9 +290,7 @@ La guerre, dit-on parfois, comporte assurément un
 mal immédiat; mais ce mal immédiat, si grand qu'il
 
 soit, entraîne des avantages considérables.
-1° Elle développe au plus haut point la dignité indivi-:
-
-é duelle, le courage, l'esprit de sacrifice, et le dévouement
+1° Elle développe au plus haut point la dignité individuelle, le courage, l'esprit de sacrifice, et le dévouement
 de l'individu à ses concitoyens. Partout elle inspire les;
 
 plus nobles vertus.
@@ -306,30 +300,27 @@ plus nobles vertus.
 corruption et l'avilissement de tous les citoyens d'une
 nation.
 
-[p. 10] Qu'il existe des vertus militaires, personne ne songe À
-À à le nier. Le sacrifice de sa vie pour le salut de tous est
+[p. 10] Qu'il existe des vertus militaires, personne ne songe
+à le nier. Le sacrifice de sa vie pour le salut de tous est
 le plus noble peut-être des sentiments humains; et une
 éducation vraiment militaire tend à développer quelque
 chose d'analogue; au moins le courage, le mépris du:
 danger et des fatigues. Oui, cela est évident.
-Remarquons pourtant que l'héroïsme militaire s'exerce eS
+Remarquons pourtant que l'héroïsme militaire s'exerce
 dans la guerre, mais non dans la paix. En temps de
 paix la vie au régiment, pour le soldat comme pour
 l'officier, ne comporte aucune immolation héroïque de
 soi-même. Ou plutôt cette immolation s'exerce tout
 autrement que par des assauts, des marches sous la
 mitraille,; ou des charges de cavalerie. Rien de tel. Il
-faut faire obscurément métier d'instructeur, de comp-.
-table, d'administrateur; obéir à des chefs, commander
-: à des inférieurs, pour des besognes fastidieuses dans
-lesquelles le souci de la tenue, le respect de la hiérar-
-: chie, l'observance des règlements (même les plus ridi- "4
-; cules), tiennent toute la place, au grand détriment de
+faut faire obscurément métier d'instructeur, de comptable, d'administrateur; obéir à des chefs, commander
+à des inférieurs, pour des besognes fastidieuses dans
+lesquelles le souci de la tenue, le respect de la hiérarchie, l'observance des règlements (même les plus ridicules), tiennent toute la place, au grand détriment de
 l'énergie et de l'initiative individuelles.
-Je ne prétends pas que dans ces mesquines occupations il n'y ait matière à de très hautes et solides vertus. À
-Un officier qui en temps de paix fait bien son devoir de -
-professeur est assurément un type assez élevé de l'intelligence et de la moralité humaines. À
-S'il prend au sérieux son rôle d'éducateur, s'il s'efforce “4
+Je ne prétends pas que dans ces mesquines occupations il n'y ait matière à de très hautes et solides vertus.
+Un officier qui en temps de paix fait bien son devoir de
+professeur est assurément un type assez élevé de l'intelligence et de la moralité humaines.
+S'il prend au sérieux son rôle d'éducateur, s'il s'efforce
 de faire de son régiment une vraie et saine famille, de
 tempérer la sévérité des règlements par des conseils
 
@@ -353,7 +344,7 @@ Réunir les jeunes gens de vingt ans, pour les contraindre à une certaine solid
 et la justice, sous une certaine discipline à la fois paternelle et rigoureuse, cela a quelques avantages, je n'en
 disconviens pas. Mais une telle institution, plus ou
 
-5 moins analogue au régime des milices helvétiques, n'a
+moins analogue au régime des milices helvétiques, n'a
 rien à faire avec le régime militaire actuel.
 
 Car il ne faut pas se faire d'illusions. Ce régiment
@@ -368,24 +359,23 @@ sobriété, de vérité et de désintéressement. J'en appelle
 au témoignage de tous ceux qui ont passé par là.”
 
 On ne peut donc pas défendre le principe du [p. 12] militarisme, en alléguant la nécessité d'une grande école de
-moralité et de discipline; car dans la pratique le régiment est tout autre chose: et en fait, qu'il s'agisse de À
+moralité et de discipline; car dans la pratique le régiment est tout autre chose: et en fait, qu'il s'agisse de
 la France ou de l'Allemagne, de l'Angleterre ou de
 l'Italie, du vingtième siècle ou des siècles précédents,
 
-. l'armée est plus près d'être une école de dégradation
+l'armée est plus près d'être une école de dégradation
 que de perfectionnement moral.
 Nous en concluons qu'en temps de paix l'armée est
 une institution qui déforme la moralité d'un pays; et
-que, pour la rendre autre, il faudrait la modifier si profondément que cette institution nouvelle serait absolu-:
-ment différente de l'armée actuelle.
+que, pour la rendre autre, il faudrait la modifier si profondément que cette institution nouvelle serait absolument différente de l'armée actuelle.
 Et puis ne serait-il pas passablement absurde de soutenir le principe d'une armée exclusivement pacifique? à
 Une armée est une machine organisée pour la guerre.
 Autrement, c'est un non-sens, et personne ne songe
-défendre la cause d'une armée qui n'aurait jamais à se
+à défendre la cause d'une armée qui n'aurait jamais à se
 battre.
 Reste alors la période de guerre. Est-il vrai que la
 guerre exalte les plus hautes vertus de l'homme?
-Très résolument je ne le crois pas. En ce moment Gil
+Très résolument je ne le crois pas. En ce moment
 même, nous assistons au douloureux et terrifiant spectacle de deux armées qui se ruent l'une sur l'autre, avec
 une égale bravoure. Russes et Japonais se précipitent
 avec furie au-devant de la mort, donnant des exemples
@@ -403,7 +393,7 @@ représenteraient un idéal bien supérieur; car ils se
 tuaient tout simplement, sans essayer de tuer auparavant d'autres hommes. J'admire, comme il convient, le
 courage du loup qui se jette sur une proie vivante
 capable de se défendre et de lui rendre mauvais coup
-pour mauvais coup; mais ce courage ne me semble pas À
+pour mauvais coup; mais ce courage ne me semble pas
 de nature à être proposé en exemple. Qu'un officier
 montre à ses hommes une redoute abrupte garantie par
 des fils de fer barbelés, hérissée de canons et de fusils,
@@ -414,18 +404,18 @@ modérée; car, derrière ce grand courage, j'aperçois
 toute une immense forêt de sottises et de haiïnes.
 
 Pourquoi prêcher d'ailleurs cette idée surannée que le
-mépris de la mort est le smmum de la vertu? Autant
+mépris de la mort est le summum de la vertu? Autant
 il est misérable de craindre la mort, autant il est légitime
 de tenir à la vie. Le mépris du danger n'a d'intérêt que
 parce qu'il est le triomphe de la volonté ou de la passion, sur l'instinct de la conservation. En soi-même il n'a
 pas de mérite. Il n'en acquiert que pour la cause qui
 l'évoque. Les brigands de grande route, les criminels,
 les escarpes, les assassins, risquent leur vie à chaque
-instant; mais ce courage, qui est réel, ne me sufit pas
+instant; mais ce courage, qui est réel, ne me suffit pas
 pour que je les déclare des héros. L'héroïsme suppose
 un courage employé à une noble cause. Quand Xerxès
 
-[p. 14] ou Alexandre, ou César, ou Napoléon, mènent à la mort À
+[p. 14] ou Alexandre, ou César, ou Napoléon, mènent à la mort
 des milliers d'hommes, ces braves gens, qui font au )
 maître le sacrifice de leur existence, m'inspirent plus de
 pitié que d'admiration. Je trouve leur vaillance fort
@@ -440,14 +430,14 @@ des pêcheurs, des médecins, des infirmiers, des pompiers, des agents de police
 félicitations et en applaudissements pour le médecin
 qui, en temps d'épidémie, n'aura pas déserté son poste,
 ou pour le pompier qui n'aura pas eu peur d'aller au feu,
-au risque de se brüler la figure. Il s'agit là cependant
+au risque de se brûler la figure. Il s'agit là cependant
 non d'un héroïsme servant une méchante cause, mais
 d'un héroïsme utile, sauvant des existences humaines.
 La guerre développe le courage. C'est entendu. Mais,
 à côté de cette vertu qu'elle engendre, que d'instincts
-mauvais ne déchaïîne-t-elle pas! Joseph de Maistre, un
+mauvais ne déchaîne-t-elle pas! Joseph de Maistre, un
 des apologistes de la guerre, a dit que le jeune héros
-reste humain au milieu du carnage de la bataille. Belle à
+reste humain au milieu du carnage de la bataille. Belle
 phrase, qui n'est qu'une phrase. De fait, quand il expose
 sa vie sans compter, le jeune héros ne compte guère
 avec la vie de son ennemi. Si l'on voulait faire le
@@ -456,7 +446,7 @@ a recueillies depuis les temps anciens jusqu'à aujourd'hui, [p. 15] on amassera
 nom.
 
 Au début de la guerre contre la Chine, tout récemment, l'empereur d'Allemagne n'a-t-il pas dit à ses soldats: Pas de quartier! Cet ordre barbare n'a-t-il pas
-été exécuté? Combien a-t-on fait de prisonniers chinoïs?
+été exécuté? Combien a-t-on fait de prisonniers chinois?
 Jamais le compte de ces prisonniers n'a été établi, par
 cette simple raison qu'on ne faisait pas de prisonniers.
 Les soldats russes s'amusaient à attacher ensemble des
@@ -464,9 +454,9 @@ Chinois par leurs longues tresses, et à les jeter ainsi
 deux par deux dans le fleuve Amour, pour assister au
 spectacle d'une pittoresque noyade. Ce sont là faits
 notoires, et qu'on n'a pas cherché à démentir, parce
-qu'on n'y voyait pas matière à bläme.
+qu'on n'y voyait pas matière à blâme.
 
-L'état d'esprit d'un brave paÿsan inoffensif, lorsqu'il
+L'état d'esprit d'un brave paysan inoffensif, lorsqu'il
 est parti en guerre, et qu'on lui a mis en main un bon
 
 fusil, est devenu celui d'un barbare, qui ne croit qu'à la
@@ -483,40 +473,38 @@ La mentalité du soldat en campagne est à ce point de
 vue toute spéciale. Il est courageux, et il expose sa vie:
 c'est son devoir de soldat. Mais, quant à être humain,
 
-à ou respectueux des biens d'autrui, c'est autre chose.
+ou respectueux des biens d'autrui, c'est autre chose.
 Qu'il s'agisse des armées de César ou de Napoléon, de
-. Gustave-Adolphe ou de Cortez, les exemples de sauvagerie cruelle sont si abondants qu'on nous dispensera
+Gustave-Adolphe ou de Cortez, les exemples de sauvagerie cruelle sont si abondants qu'on nous dispensera
 d'en citer. L'homme armé devient une vraie bête féroce.
 
 [p. 16] Malheur aux vaincus! disait déjà le vieux Brennus,
 
 notre ancêtre, aux sénateurs romains terrifiés. Malheur
-à aux vaincus! C'est la véritable loi de la guerre, et ce (
+aux vaincus! C'est la véritable loi de la guerre, et ce (
 sentiment inhumain passe en frémissant dans les rangs
-de toute l'armée, avec l'orgueil de la victoire. ce,
+de toute l'armée, avec l'orgueil de la victoire.
 Il y a des exceptions. On en pourrait citer qui sont
 sublimes. Mais ces exceptions confirment, au lieu de
 contredire, ce fait évident, que le soldat en campagne
 est devenu insensible à la douleur et au malheur des
-hommes. À!
-À On cite souvent aussi l'esprit de solidarité qui réunit
+hommes.
+On cite souvent aussi l'esprit de solidarité qui réunit
 les combattants; et je n'ignore pas qu'on pourrait citer
-des anecdotes touchantes, maints beaux et nobles exem- à
-ples. Mais que de faits de monstrueux égoïsme pourrait-on apporter! Que d'indifférence, d'insouciance,
+des anecdotes touchantes, maints beaux et nobles exemples. Mais que de faits de monstrueux égoïsme pourrait-on apporter! Que d'indifférence, d'insouciance,
 devant la douleur et la mort auxquelles on assiste sans
 émotion, sans compassion, ne pensant qu'à soi. On aurait trop à faire s'il fallait plaindre tous ceux qui tombent. Tout compte fait, la somme de l'égoïsme implacable l'emporte terriblement sur l'abnégation et le dévouement. On en sera bien vite persuadé quand on aura
 vu comment vivent et pensent les hommes en temps de
 
 grandes manœuvres, en pleine paix cependant. Chacun
 
-pour soi: voilà la première règle; et si, et là, quelques faits de solidarité apparaissent, ils sont noyés à
+pour soi: voilà la première règle; et si, et là, quelques faits de solidarité apparaissent, ils sont noyés
 
-dans l'immense courant d'impitoyable égoïsme qui sub-:,
-merge tout.
+dans l'immense courant d'impitoyable égoïsme qui submerge tout.
 
 En temps de guerre toute discipline a disparu. C'est
 
-là un fait indéniable. On devine ce que font des hommes ‘Al
+là un fait indéniable. On devine ce que font des hommes
 
 armés, victorieux ou vaincus, que la discipline ne contient plus qu'à peine: tous les instincts sanguinaires de
 
@@ -564,22 +552,21 @@ perdu son indépendance, les plus hautes vertus militaires.
 Et on pourrait multiplier les exemples de peuples qui
 sont tout ensemble très pacifiques et très braves.
 Le courage n'est pas toujours militaire. Est-ce que les
-civils n'ont pas, eux aussi, montrer qu'ils sont capables d'héroïsme”? Croit-on que, pour n'avoir ni sabre,
+civils n'ont pas, eux aussi, dû montrer qu'ils sont capables d'héroïsme”? Croit-on que, pour n'avoir ni sabre,
 ni uniforme, ni fusil, on n'ait pas à exercer son courage? Dans une société toute civile, la source de
 l'énergie individuelle ne sera pas tarie, Le marin sur
 son navire de commerce, le mineur dans son puits, l'aéronaute dans sa nacelle, le médecin et l'infirmier dans
 leur hôpital, le savant dans son laboratoire, le pompier!
-au milieu de l'incendie, auront toute occasion de prou- À
-ver leur vaillance.
+au milieu de l'incendie, auront toute occasion de prouver leur vaillance.
 Si la seule raison d'être de la guerre était de développer le courage individuel, je ne vois vraiment pas
-pourquoi on ne s'amuserait pas à déchaîner des épidémies ou des incendies, afin de donner aux médecins ou y
+pourquoi on ne s'amuserait pas à déchaîner des épidémies ou des incendies, afin de donner aux médecins ou
 aux pompiers l'occasion d'un beau geste. Ce serait une
-école de courage assurément qu'une ville où chaque A
+école de courage assurément qu'une ville où chaque
 jour on allumerait un grand feu, en exposant aux
 flammes des femmes et des enfants, pour exercer les
 pompiers à la vaillance. La proposition fera peut-être À
 sourire. Mais qu'on y réfléchisse: elle est absolument
-la même que celle des amis de la guerré quand ils
+la même que celle des amis de la guerre quand ils
 donnent pour défendre la guerre ce motif étonnant, que
 c'est une école de courage.
 
@@ -599,7 +586,7 @@ que d'attribuer leur corruption à leur tresse natée et à
 
 leurs yeux bridés. De fait les Chinois, si pacifiques qu'ils
 soient, témoignent un mépris de la mort qui stupéfie
-1 les Européens guerriers; et c'est une preuve de plus, à
+les Européens guerriers; et c'est une preuve de plus, à
 ajouter à beaucoup d'autres, pour établir qu'il n'est pas
 besoin d'être guerrier et militaire pour mépriser la
 mort.
@@ -609,13 +596,11 @@ pour le génie romain. Ensuite d'autres vertus que les
 vertus militaires, (administration, justice), ont contribué
 à la suprématie romaine. Il semble qu'il y ait un anachronisme moral à vouloir nous faire revenir aux temps
 
-d''Horatius [p. 20] Coclès, ou même du vieux Caton. Depuis
+[p. 20] Horatius Coclès, ou même du vieux Caton. Depuis
 cette époque les sociétés humaines ont évolué, et nous
 avons mieux à faire qu'à ressusciter le sanguinaire, dur
 et avide esprit du citoyen de la vieille Rome. La conquête du monde, l'asservissement de l'univers à nos
-institutions et à notre langue, après des guerres san-
-
-; glantes menées à toutes nos frontières, ce ne peut être
+institutions et à notre langue, après des guerres sanglantes menées à toutes nos frontières, ce ne peut être
 l'idéal français que pour les alcooliques ou les déments.:
 C'était le rêve des Romains, et, en versant des flots de
 sang, ils ont fini au bout de quatre siècles par le réaliser,
@@ -629,8 +614,8 @@ donnés aux enfants comme modèles de composition
 littéraire pour l'enseignement de la belle langue latine,
 soit; mais à condition qu'on ne les leur proposera pas
 comme règles de conduite. Nos sociétés modernes sont
-plus compliquées, plus tolérantes, plus humaines. Les -
-nations qui nous entourent ne sont pas des nations À
+plus compliquées, plus tolérantes, plus humaines. Les
+nations qui nous entourent ne sont pas des nations
 barbares, comme les Daces, les Germains, les Parthes;
 mais des nations sœurs, nos égales, concourant, ainsi
 que nous, à la civilisation commune de l'humanité. Qui
@@ -643,10 +628,10 @@ Si l'on voulait chercher une comparaison entre des
 peuples pacifiques et des peuples guerriers, il faudrait
 mettre en parallèle des nations de civilisation comparable. Voici la Suisse, par exemple, dont les habitants
 
-[p. 21] mont l'esprit ni guerrier, ni agressif. Ils n'ont pas, ou
+[p. 21] n'ont l'esprit ni guerrier, ni agressif. Ils n'ont pas, ou
 presque pas, d'armée permanente; et la menace perpétuelle d'une guerre épouvantable ne pèse pas sur leur
 destinée. Cependant leur corruption n'est pas plus
-: grande que celle de leurs deux voisins, Français et
+grande que celle de leurs deux voisins, Français et
 Allemands, lesquels ont, les uns et les autres, le service
 militaire obligatoire, très lourd, des impôts écrasants
 pour entretenir une armée puissante, et la perspective
@@ -656,11 +641,11 @@ pas, malgré tout cet appareil, que la moralité soit plus
 Suisse. Quoiqu'il soit presque impossible de juger de la
 moralité d'une nation, et de donner des prix de vertu à
 tel ou tel peuple, il paraît bien qu'entre les citoyens
-: suisses d'une part, et les citoyens français et allemands
+suisses d'une part, et les citoyens français et allemands
 d'autre part, l'avantage ne serait pas aux nations les
 plus guerrières.
 M. Brunetière, qui ne redoute pas le paradoxe, a écrit
-; quelque part que, si nous n'avions ni guerre à craindre,
+quelque part que, si nous n'avions ni guerre à craindre,
 ni esprit militaire à développer, le mercantilisme et la
 cupidité régneraient sans partage, et que l'idéal du
 citoyen serait alors de débiter, dans les conditions les
@@ -669,12 +654,12 @@ Ce n'est pas là, je le reconnais, un idéal très haut; et
 il est regrettable que notre condition terrestre ne
 permette pas à tout être humain la recherche de la
 vérité, le culte de l'art, l'adoration du beau, et la pratique de l'abnégation morale. Hélas non! il faut vivre,
-à et travailler pour vivre. Depuis qu'Adam a été expulsé
+et travailler pour vivre. Depuis qu'Adam a été expulsé
 du Paradis terrestre, les fils d'Adam ont dû subir la
 dure nécessité de gagner leur pain à la sueur de leur
 front. Or, entre les peuples guerriers et les peuples
 
-[p. 22] pacifiques, il y a cette différence, qu'un peuple guerrier, À
+[p. 22] pacifiques, il y a cette différence, qu'un peuple guerrier,
 
 au lieu de travailler, se bat pour piller le travail des
 
@@ -684,14 +669,14 @@ exploitent des mines; les autres s'organisent en
 puissantes armées pour piller les denrées coloniales,
 les champs, les métiers, les mines de ceux qui ont
 travaillé. Le villageois, qui a ensemencé son labour et
-espère faire une récolte, laquelle le nourrira, lui et ses à
+espère faire une récolte, laquelle le nourrira, lui et ses
 enfants, ne représente évidemment pas un être supérieur, de moralité presque divine, C'est un simple
 paysan, âpre au gain et borné dans ses vues; mais
 laborieux et honnête à sa façon. Son esprit est étroit,
-5 et son horizon limité. Mais, à tout prendre, il est de
+et son horizon limité. Mais, à tout prendre, il est de
 moralité plus haute que le brigand de grande route.
 Celui-là dédaigne le travail, métier servile, et préfère
-faire le coup de feu contre les voyageurs etles gendarmes.
+faire le coup de feu contre les voyageurs et les gendarmes.
 
 C'est un progrès social que de supprimer ce genre de:
 
@@ -707,7 +692,7 @@ d'un lopin de terre. Mais en tout cas cette préoccupation
 
 du gain par le travail est moins immorale que celle du
 
-gain par le pillage ou la guerre. “4
+gain par le pillage ou la guerre.
 
 Je dois même dire, n'en déplaise à M. Brunetière, que
 
@@ -721,29 +706,29 @@ et lui représenter qu'il serait plus noble de courir, armé
 « d'une brillante cuirasse et d'un grand sabre, à la suite
 
 [p. 23] d'un fougueux général. Mais pour moi je n'oserais lui
-1 donner cet enseignement, et morale pour morale,
-; courage pour courage, je préfère le travail acharné et
+donner cet enseignement, et morale pour morale,
+courage pour courage, je préfère le travail acharné et
 utile du paysan qui sème la moisson à toutes les chevauchées du militaire qui la détruit.
 Toute une jeune école littéraire, ayant cru comprendre
-: Nietzsche, s'est jetée avidement à la poursuite d'un idéal
-; presque nouveau, le renforcement du moi, l'expansion de
-sa propre force. On a cru trouver un principe direcl teur, initiateur d'une plus ardente activité. Maurice
+Nietzsche, s'est jetée avidement à la poursuite d'un idéal
+presque nouveau, le renforcement du moi, l'expansion de
+sa propre force. On a cru trouver "là un principe directeur, initiateur d'une plus ardente activité. Maurice
 Barrès, Paul Bourget, et d'autres encore, pâles disciples
 de Stendhal et de Nietzsche, nous ont proposé comme
 3 loi morale le culte de la force, et la violence dominatrice
-; Il me paraît que ce sont là jeux d'esprit, encore que
-: non inoffensifs. La force n'est ni contraire, ni conforme
-é au droit; elle est sans relations avec lui. Elle n'est ni
+Il me paraît que ce sont là jeux d'esprit, encore que
+non inoffensifs. La force n'est ni contraire, ni conforme
+au droit; elle est sans relations avec lui. Elle n'est ni
 morale, ni immorale, mais amorale, suivant un barbarisme consacré. Un couteau n'est ni innocent ni coupable. Il peut être instrument de salut ou instrument de
 meurtre, suivant l'acte de celui qui le manie. De même
 la force peut être excellente ou détestable. Être fort et
-ni faire triompher son moi, c'est bien, si c'est pour la
-ï justice et la vérité. Mais, si c'est aux dépens de l'honneur,
+faire triompher son moi, c'est bien, si c'est pour la
+justice et la vérité. Mais, si c'est aux dépens de l'honneur,
 de la vie et du bonheur d'autrui, ce triomphe du moi
 ; n'est que le développement du crime, et nécessite
 l'arrivée du gendarme.
 
-Heureusement ces avocats ou romanciers, novateurs À
+Heureusement ces avocats ou romanciers, novateurs
 en morale, s'en tiennent aux prédications et aux conseils,
 et, dans leur conduite privée, restent en règle avec les
 
@@ -751,11 +736,11 @@ et, dans leur conduite privée, restent en règle avec les
 
 démesuré boursouflement du moi, qu'ils préconisent, a
 
-, comme conséquence forcée le mépris des droits d'autrui;
+comme conséquence forcée le mépris des droits d'autrui;
 
-[p. 24] mépris contre lequel les tribunaux ont mission de protéger autrui. Il est facile de voir que ces énergiques À
+[p. 24] mépris contre lequel les tribunaux ont mission de protéger autrui. Il est facile de voir que ces énergiques
 sont tout simplement des anarchistes; car reconnaître
-sa volonté comme seule loi, c'est en d'autres termes À
+sa volonté comme seule loi, c'est en d'autres termes
 l'anarchie. Napoléon a été le plus grand des anarchistes,
 puisqu'il n'admettait d'autre guide que sa seule volonté,
 son seul caprice. Les déracinés de M. Barrès, lorsqu'ils
@@ -765,9 +750,9 @@ bas-fonds des grandes villes grouille toute une population rebelle qui met en pr
 morale; cambrioleurs, Apaches, repris de justice,
 déserteurs, et autres bandits de même farine.
 La force remplaçant le droit: c'est le principe de la
-; guerre. C'est aussi l'essence même de l'anarchie. Car
+guerre. C'est aussi l'essence même de l'anarchie. Car
 l'anarchie peut se définir le caprice individuel, non
-contenu par les lois; et alors il importe peu que cette à
+contenu par les lois; et alors il importe peu que cette
 volonté de l'individu soit isolée, comme celle de ces;
 pauvres imbéciles qui lancent des bombes dans les lieux
 publics, ou appuyée par toute une nation asservie,
@@ -783,36 +768,36 @@ sont efféminés ni l'un ni l'autre; tous deux sont également apôtres d'énerg
 
 [p. 25] à la satisfaction de l'égoïsme et de la vanité, chez
 l'autre elle se propose pour fin le bonheur des autres
-à hommes.
+hommes.
 A entretenir dans une nation cette vieille idée, que le
 métier militaire est seul honorable, et que les autres
-À professions sont plus ou moins dégradantes, on revient
+professions sont plus ou moins dégradantes, on revient
 en arrière, par delà le christianisme, aux temps de
 Coriolan et de Fabius. Plus encore, on fait retourner les
-6 sociétés modernes à l'état de sauvagerie des Peaux-
-: Rouges, ou des nègres de l'Afrique. Les Peaux-Rouges
-É sont guerriers et chasseurs: toute autre profession est
-à inconnue. Quant à l'Afrique, elle est partagée entre
-ï des tribus qui cultivent, et d'autres tribus qui font les
+sociétés modernes à l'état de sauvagerie des Peaux-
+Rouges, ou des nègres de l'Afrique. Les Peaux-Rouges
+sont guerriers et chasseurs: toute autre profession est
+inconnue. Quant à l'Afrique, elle est partagée entre
+des tribus qui cultivent, et d'autres tribus qui font les
 razzias de ces cultures. Ces dernières sont les tribus
 nobles, car elles réduisent les autres, les pauvres tribus
-. laborieuses, à l'esclavage et à la misère.
+laborieuses, à l'esclavage et à la misère.
 Au fond le métier militaire, malgré la très savante
-ù organisation contemporaine, malgré un armement sciendi tifique merveilleux, entretient les citoyens dans le même
+organisation contemporaine, malgré un armement scientifique merveilleux, entretient les citoyens dans le même
 état d'esprit que l'habitude des razzias pour les tribus
 pillardes de l'Afrique.
 Certes le développement d'une démocratie fondée
-À uniquement sur la richesse, comme aux États-Unis
+uniquement sur la richesse, comme aux États-Unis
 d'Amérique, n'a rien de bien esthétique, je l'avoue; et,
 si telle était la fin dernière de l'humanité, je ne serais
-pas trop fierd'être homme. Mais ce n'est là qu'une étape,
+pas trop fier d'être homme. Mais ce n'est là qu'une étape,
 une phase transitoire; et, en tout cas, cette civilisation, » qui est toute business, vaut mieux que le régime de fer
 et de feu, où l'institution de grandes armées permanentes
 - échauffe les esprits vers le vol et le crime, évoquant les
-idées de pillage, de haïne, de sang, qui vivent chez tout
+idées de pillage, de haine, de sang, qui vivent chez tout
 être humain.
 
-[p. 26] Cet esprit de pillage, de haïne et de sang, développé:
+[p. 26] Cet esprit de pillage, de haine et de sang, développé:
 par notre organisation militaire, ne s'applique point aux
 pauvres gars qu'on envoie au régiment. La mentalité de
 ces braves garçons est tout autre. Ils sont là comme à
@@ -824,49 +809,48 @@ occupation est de compter les jours, depuis le moment:
 d'entrée au service jusqu'au jour de la libération. Arriver
 au terme espéré, être libéré quelques mois plus tôt,
 rentrer vite au pays, tel est le souci de chaque soldat,;
-6 français, allemand, italien. C'est le sujet de toutes les
+français, allemand, italien. C'est le sujet de toutes les
 conversations; c'est le pôle vers lequel s'orientent toutes
 les pensées des douze cent mille soldats européens qui
 sont en ce moment sous les armes. Mais les vieilles:
-filles sans enfants, les femmes désœuvrées, les journa- )
-listes, les avocats, les boutiquiers enrichis, les aubergistes repus, les rentiers paisibles, tous ceux qui ont
+filles sans enfants, les femmes désœuvrées, les journalistes, les avocats, les boutiquiers enrichis, les aubergistes repus, les rentiers paisibles, tous ceux qui ont
 fini leur service ou qui ont trouvé moyen de ne pas le
-faire, sont entretenus dans leurs passions belliqueuses À
+faire, sont entretenus dans leurs passions belliqueuses
 par la contemplation, qui est pour eux sans aucun
 danger, de cette armée même, dont l'âme est si peu
 belliqueuse.
-Assurément les plus entêtés soutiens du régime militaire' n'osent pas ouvertement prôner l'esprit de conquête; à
+Assurément les plus entêtés soutiens du régime militaire' n'osent pas ouvertement prôner l'esprit de conquête;
 ils prétendent que toute notre organisation guerrière ne
 doit avoir qu'un seul but; la défense du territoire.
 Mais il y a là, je m'imagine, une singulière faute de
 logique.
-En effet, de toute nécessité, quand il y a une guerre, à
+En effet, de toute nécessité, quand il y a une guerre,
 il y a un agresseur. Si chacun était toujours réduit à la
 
 [p. 27] défensive, il n'y aurait jamais de bataille. La guerre de
 défense n'existe que s'il y a eu auparavant invasion,
 attaque, violence. Donc supprimer les agressions et les
 conquêtes, c'est par cela même supprimer les guerres
-; de défense.
+de défense.
 Nous verrons plus loin si la chose est possible. En
-à tout cas, ce que nous pouvons déjà affirmer, c'est qu'un
-è peuple pacifique, et essentiellement pacifique, s'il vient
-ï à être violenté dans son indépendance, n'est pas moins
-; redoutable que s'il était guerrier. Quoique les États-
+tout cas, ce que nous pouvons déjà affirmer, c'est qu'un
+peuple pacifique, et essentiellement pacifique, s'il vient
+à être violenté dans son indépendance, n'est pas moins
+redoutable que s'il était guerrier. Quoique les États-
 Unis soient essentiellement pacifiques, — même maintenant, car ils n'ont encore que quelques volontaires pour
 constituer leur armée, — il ne serait pas facile à une
-Le nation, si militaire et si puissante qu'elle soit, de les
+nation, si militaire et si puissante qu'elle soit, de les
 vaincre sur terre ou sur mer. La Suisse, en dépit de son
 organisation toute pacifique, résisterait fièrement à un
-1 envahisseur. On a vu comment deux cent mille paysans
+envahisseur. On a vu comment deux cent mille paysans
 boers ont pu, pendant plus de deux ans, tenir en échec
 toute la puissance anglaise. La très pacifique Hollande
 Plus un peuple est attaché à la paix, plus il montre
-: d'énergie à défendre ses libertés. Il regarde la guerre
+d'énergie à défendre ses libertés. Il regarde la guerre
 comme un mal; mais il n'en est que plus résolu à combattre, quand il est attaqué. On n'a donc pas droit de
 dire qu'en supprimant l'esprit de conquête, on énerve
 les courages, car l'histoire prouve absolument le:
-contraire. .
+contraire.
 Donc un peuple pacifique, et résolument pacifique,
 non seulement n'est pas par cela même corrompu, mais
 encore il peut, s'il est injustement violenté, donner
@@ -892,9 +876,9 @@ Il y a là deux affirmations qu'il faut distinguer.
 Si les événements avaient une fatalité historique,
 toute discussion serait inutile, et notre impuissance,
 proclamée d'avance, rendrait ridicule toute argumentation. Mais ce débat nous mènerait trop loin, et il vaut:
-mieux supposer, comme cela est vraisemblable, que À
+mieux supposer, comme cela est vraisemblable, que
 chaque individu peut quelque chose dans l'État, que:
-l'opinion publique n'est pas livrée aveuglément à la À
+l'opinion publique n'est pas livrée aveuglément à la
 fatalité d'événements qui se succèdent, qu'elle peut être
 dirigée, modifiée, éclairée, que l'éducation d'une nation
 
@@ -905,9 +889,7 @@ exerce sa petite influence sur la direction des destinées
 
 nationales.
 
-Nous nous en tiendrons là, car l'hypothèse d'une fata-
-
-… lité historique inéluctable nous enlèverait toute responsabilité et nous réduirait au silence. Il nous semble au
+Nous nous en tiendrons là, car l'hypothèse d'une fatalité historique inéluctable nous enlèverait toute responsabilité et nous réduirait au silence. Il nous semble au
 contraire que nous ne sommes pas seulement spectateurs des événements qui se passent, mais encore
 
 acteurs: par conséquent capables de diriger, — chacun
@@ -946,10 +928,10 @@ Que d'imprévues circonstances pour déranger les plans
 les mieux concertés!
 Admettons même que le hasard ne compte pas.
 
-à Voici deux armées en présence, inégales, parce qu'elles
+Voici deux armées en présence, inégales, parce qu'elles
 représentent une nation militaire et une nation pacifique. Ces deux armées en présence sont de puissance
 militaire très différente; mais je ne vois pas pourquoi
-la nation la moins militaire devra être déclarée inférieure à l'autre. Imaginons un instant que, pour une raïson ou une autre, la France ait tellement développé sa
+la nation la moins militaire devra être déclarée inférieure à l'autre. Imaginons un instant que, pour une raison ou une autre, la France ait tellement développé sa
 puissance militaire que tout le reste a été par elle
 effacé, négligé, oublié, tandis qu'en retour l'Allemagne,
 confiante dans l'accroissement de sa population, aura
@@ -959,38 +941,37 @@ tourné toute son énergie vers le commerce, l'industrie,
 la science et les arts de la paix: en quoi la victoire des
 armées françaises aflirmerait-elle l'infériorité morale des
 Allemands ? «
-Conclure de la supériorité militaire, sur un ou plusieurs champs de bataille, à la supériorité d'une nation +4
+Conclure de la supériorité militaire, sur un ou plusieurs champs de bataille, à la supériorité d'une nation
 sur une autre, ce serait tout aussi absurde que de
-me regarder comme inférieur à un duelliste qui m'aurait blessé; parce que je m'entends mal au maniement À
+me regarder comme inférieur à un duelliste qui m'aurait blessé; parce que je m'entends mal au maniement
 des armes.
 Le soi-disant triomphe du meilleur est une excuse que
 le vainqueur donne à sa brutalité.
 Et puis ce mot de meilleur et de plus moral, appliqué
 à l'état général d'une nation, me paraît vide de sens.
-: On peut dire que partout la civilisation et la moralité
+On peut dire que partout la civilisation et la moralité
 sont aujourd'hui à peu près les mêmes: Angleterre,
 
 [p. 31] France, Allemagne, Autriche-Hongrie, Italie, ÉtatsUnis, ces six grandes nations sont, à quelques nuances
 près, égales. (Je ne parle pas de la Russie, puissance » presque asiatique, dont la civilisation, dans la grande
 masse de la population, est encore rudimentaire.) Si
 donc un conflit survenait entre deux de ces nations, ce
-à serait uniquement la plus savante organisation militaire
+serait uniquement la plus savante organisation militaire
 qui assurerait la victoire. Mais je n'en conclurai pas à
 la supériorité morale de celle-ci sur celle-là. La France
 a été vaincue par l'Allemagne en 1870-71. Cela ne
 prouve que la défectuosité de son armée, comme la victoire des Français eût prouvé l'infériorité de l'armée
-; allemande. Quelle absurdité que de vouloir déduire
+allemande. Quelle absurdité que de vouloir déduire
 d'une victoire ou d'une série de victoires l'infériorité de:
 l'une ou l'autre de ces deux nations!
 S'il en était ainsi, on classerait les peuples uniquement par leur puissance militaire, et on mettrait au
 dernier rang les Danois et les Norvégiens, parce que
-… leurs armées sont peu nombreuses!
+leurs armées sont peu nombreuses!
 La question est un peu autre quand il s'agit de
-guerres entre pays de civilisations absolument diffé-
-A rentes. Dans ce cas, il est clair que le pays le plus civilisé finit par triompher; car il a des ressources que
+guerres entre pays de civilisations absolument différentes. Dans ce cas, il est clair que le pays le plus civilisé finit par triompher; car il a des ressources que
 lautre ne peut employer. Les armes sont devenues si
 perfectionnées que, devant des canons et des fusils de
-… portée supérieure, il n'y a pas de courage individuel qui » tienne. Ce qui décidera la victoire, ce ne sera donc ni
+portée supérieure, il n'y a pas de courage individuel qui » tienne. Ce qui décidera la victoire, ce ne sera donc ni
 le courage, ni le nombre, mais le meilleur armement.
 Une forte organisation militaire est compatible avec
 une civilisation très récente. L'exemple de la guerre
@@ -1007,7 +988,7 @@ le principe de Hegel ne signifie rien qu'un truisme vide
 de sens. La guerre consacre le triomphe du plus fort;
 ce qui est évident par soi; mais le plus fort à la
 guerre, ce n'est pas le meilleur; c'est le plus nombreux,;
-le mieux armé, le mieux préparé, le mieux favorisé par À
+le mieux armé, le mieux préparé, le mieux favorisé par
 le hasard.
 A un autre point de vue la discussion de la théorie
 de Darwin, la survivance du plus apte, est intéressante.
@@ -1021,17 +1002,17 @@ D'abord les malades et les débiles sont exemptés de
 service. Ceux qui ont une infirmité, les sourds-muets,
 les borgnes, les aveugles, les manchots, les culs-de- « jatte, les becs-de-lièvres, les rachitiques, les scrofuleux,
 
-. [p. 33] les déments, les aliénés, les idiots; tout ce peuple
+[p. 33] les déments, les aliénés, les idiots; tout ce peuple
 maladif et impotent est bien protégé par les lois militaires; et nul de ces infortunés ne risque de périr sur
 le champ de bataille. Ceux qu'on a choisis pour disparaître, ce sont les plus dispos, les mieux portants.
-Les jeunes gens robustes, qui sont l'espoir des générations futrves, voilà ceux qu'on déclare bons pour le
+Les jeunes gens robustes, qui sont l'espoir des générations futures, voilà ceux qu'on déclare bons pour le
 
 service.
 
 Sur le champ de bataille, ce sont toujours les mêmes
 qui se font tuer, suivant une parole célèbre. De fait, les
 poltrons se dissimulent au moment du danger; et, pour
-. une expédition périlleuse, ce sont les meilleurs qui se
+une expédition périlleuse, ce sont les meilleurs qui se
 proposent. Aussi peut-on dire, sans crainte de se
 tromper, que la proportion des braves est, le soir de la
 bataille, plus grande parmi les morts et les blessés,
@@ -1055,10 +1036,10 @@ la race.
 C'est là un des plus graves maux de la guerre parmi
 les maux innombrables qu'elle entraîne.
 
-[p. 34] Dirai-je enfin qu'en temps de paix, dans cette sinistre a
+[p. 34] Dirai-je enfin qu'en temps de paix, dans cette sinistre
 paix qui est la préparation à la guerre, la syphilis,
 l'alcoolisme et la tuberculose, conséquences inévitables
-Dre de toute agglomération humaine et de toute institution (4
+de toute agglomération humaine et de toute institution
 militaire, n'ont pas de précieux avantages au point de
 vue des générations à venir. AU
 Examinons maintenant si toutes les grandes choses
@@ -1067,8 +1048,8 @@ a été nécessaire au progrès de l'humanité.
 Jusqu'à présent les guerres ont été incessantes,
 civiles ou autres, de sorte qu'on est réduit à des conjectures, pour savoir comment eût évolué une humanité
 non belliqueuse. Car l'humanité a toujours été belliqueuse.
-Pourtant il paraît absolument évident que, si l'humanité a progressé, n'est pas par la guerre, mais malgré
-Les progrès humains sont ceux que les sciences, les sa
+Pourtant il paraît absolument évident que, si l'humanité a progressé, ce n'est pas par la guerre, mais malgré
+la guerre. Les progrès humains sont ceux que les sciences, les
 industries, les lettres et les arts ont apportés. Les
 principales conquêtes intellectuelles du monde moderne,
 la découverte de l'Amérique, l'invention de Imprimerie,
@@ -1079,31 +1060,30 @@ Pasteur ont fécondé le monde par des œuvres de paix
 et non par des œuvres de guerre.
 
 [p. 35] Les conquêtes sociales mêmes ne sont pas des faits
-11 de guerre. La guerre a eu comme conséquences directes
-le partage de la Pologne, l'asservissement de la lande et de l'Alsace-Lorraine, et d'autres infamies. PenUN dant cent ans les Anglais ont ravagé le sol de France
+de guerre. La guerre a eu comme conséquences directes
+le partage de la Pologne, l'asservissement de la lande et de l'Alsace-Lorraine, et d'autres infamies. Pendant cent ans les Anglais ont ravagé le sol de France
 ils en ont été finalement chassés; mais la civilisation en
-A a été retardée pour cent ans. Les longues guerres entre
-la maison d'Autricheet la maison de Bourbon ont accuL 4 mulé quantité de misères, mais sans aucun profit pour
-les vainqueurs ni pour les vaincus. Les folles camM pagnes de Napoléon ont paralysé l'admirable élan de
-à la Révolution française, et nul ne peut prévoir ce qu'eût
-14 pu accomplir l'immense énergie de nos pères, si elle
-(3 n'avait été détournée au profit d'une insatiable person-
-(1 nalité. On croit pouvoir citer la guerre civile d'Amérique qui a eu pour conséquence l'abolition de l'esclavage; mais cette guerre civile n'a été en réalité qu'un
-l. accident. Elle n'était rien moins que nécessaire, et, si
-1 les Etats du Sud avaient cédé tout de suite, il n'y aurait
-pas ces inutiles massacres. Sila guerre d'Italie (1859)
+a été retardée pour cent ans. Les longues guerres entre
+la maison d'Autriche et la maison de Bourbon ont accumulé quantité de misères, mais sans aucun profit pour
+les vainqueurs ni pour les vaincus. Les folles campagnes de Napoléon ont paralysé l'admirable élan de
+la Révolution française, et nul ne peut prévoir ce qu'eût
+pu accomplir l'immense énergie de nos pères, si elle
+n'avait été détournée au profit d'une insatiable personnalité. On croit pouvoir citer la guerre civile d'Amérique qui a eu pour conséquence l'abolition de l'esclavage; mais cette guerre civile n'a été en réalité qu'un
+accident. Elle n'était rien moins que nécessaire, et, si
+les Etats du Sud avaient cédé tout de suite, il n'y aurait
+pas eu ces inutiles massacres. Si la guerre d'Italie (1859)
 f. » à eu pour conséquence la liberté de l'Italie, il ne faut
 pas oublier que l'asservissement de la Lombardie et de
 la Vénétie à l'Autriche résultait des guerres antérieures,
-8 et que, somme toute, ç'a été la réparation par la guerre
+et que, somme toute, ç'a été la réparation par la guerre
 d'un état de choses que la guerre avait créé.
 C'est une tentative assez vaine que de se demander
-il ce qui serait arrivé si tels ou tels faits n'avaient pas eu
-1 lieu. Mais, comme nous ne voyons vraiment dans aucun?
+ce qui serait arrivé si tels ou tels faits n'avaient pas eu
+lieu. Mais, comme nous ne voyons vraiment dans aucun?
 A grand progrès intellectuel l'influence de la guerre,
 “comme les grands bienfaiteurs de l'homme l'ont été par
 des œuvres essentiellement pacifiques, comme les
-6e guerres emploient l'activité humaine à la destruction et
+guerres emploient l'activité humaine à la destruction et
 
 [p. 36] non à la création, il paraît bien évident que la marche
 en avant du monde a été retardée par les guerres.
@@ -1118,18 +1098,18 @@ Marathon et à Salamine. Ces deux nobles batailles, —
 les plus belles de l'histoire, — ont sauvé le monde. Mais,
 au lieu de me faire aimer la guerre, elles me la font détester davantage encore, puisque le monde grec et la
 
-! civilisation naissante ont failli périr sous le poids d'une
+civilisation naissante ont failli périr sous le poids d'une
 guerre maudite. Valmy et Jemmapes ont sauvé la
 France et la Révolution; mais le danger que la France
 a couru me fait plus encore maudire la guerre, et notamment cette guerre infâme que la coalition monarchique a en 1792 déchaînée contre la France.
 
 On a dit que les conquérants, Alexandre, César et
 Napoléon ont apporté la civilisation avec la guerre.
-Voyons un peu ce qu'il faut en penser. à
+Voyons un peu ce qu'il faut en penser.
 
 Alexandre conduit son armée jusqu'à l'Indus, ravageant tout, détruisant tout sur son passage. Pareil aux;
 Rhamsès et aux Sésostris, il parcourt l'Asie en semant
-la dévastation, et en se faisant adorer comme un dieu. À
+la dévastation, et en se faisant adorer comme un dieu.
 Il meurt, et toute cette grande machine se disloque, et
 ses lieutenants, devenus rois, finissent dans les pires
 abjections, sans que rien ne subsiste de toute cette folle
@@ -1141,17 +1121,17 @@ flots de sang, ses froids Commentaires nous le disent.
 [p. 37] Il a civilisé la Gaule, comme les conquêtes des Espagnols ont civilisé l'Amérique, par des trahisons et des
 massacres. La civilisation romaine a pénétré dans toute
 la Gaule; mais il en eût été de même sans cette orgie
-de sang, et le bienfait été inégal au crime.
+de sang, et le bienfait 'a été inégal au crime.
 Quant à Napoléon, ce qui caractérise son œuvre,
 c'est qu'elle a été stérile pour le bien, féconde pour le
 mal. Avant lui, la France était maîtresse de toute la
 rive gauche du Rhin. Des Républiques amies et alliées
 gravitaient autour de la République française. Les
-à Français dans toute l'Allemagne et dans toute l'Italie
-ï étaient accueillis comme des libérateurs. Après lui ils ont
+Français dans toute l'Allemagne et dans toute l'Italie
+étaient accueillis comme des libérateurs. Après lui ils ont
 été regardés comme des tyrans. Le nom français a été
-À maudit. De ridicules monarchies ont été établies à côté
-… de nous, et contre nous. Napoléon a fait perdre les provinces conquises par la Révolution et acquises à la
+maudit. De ridicules monarchies ont été établies à côté
+de nous, et contre nous. Napoléon a fait perdre les provinces conquises par la Révolution et acquises à la
 liberté. Il a retardé de plus de soixante ans la marche
 du progrès dans le monde.
 On peut à l'extrême rigueur soutenir le principe de la
@@ -1160,15 +1140,14 @@ sont des êtres exécrables; César était d'une cruauté et
 d'une fourberie sans égales; les Anglais dans l'Inde,
 les Français en Algérie, ont commis de très odieuses
 exactions, et toute cette histoire coloniale est rouge de
-… sang. Maïs, somme toute, sur ces ruines un régime
+sang. Maïs, somme toute, sur ces ruines un régime
 moins barbare a été établi, (je ne parle pas de la domination espagnole, qui a été atroce), de sorte que la civilisation générale a pu gagner à de pareilles guerres. Je
 crois bien que c'est une apparence; mais la discussion
 nous conduirait trop loin s'il fallait étudier à fond cette
 grave question de savoir si le fait d'appartenir à une
 
 [p. 38] civilisation supérieure crée des droits à l'iniquité. Sous
-À prétexte qu'une nation n'a ni le téléphone, ni la géomé-,
-trie analytique, ni la vaccination obligatoire, est-il légitime de lui inculquer ces bienfaits à coups de canon?
+prétexte qu'une nation n'a ni le téléphone, ni la géométrie analytique, ni la vaccination obligatoire, est-il légitime de lui inculquer ces bienfaits à coups de canon?
 Cela vaudrait la peine d'être approfondi. En tout cas,
 on ne peut appliquer ce raisonnement aux guerres entre
 Européens, quand la civilisation est la même, et que le
@@ -1179,13 +1158,13 @@ contre lui, et qu'il a dû se défendre.
 Personne n'a jamais pensé à dire que les progrès
 n'ont pas eu de lutte armée à soutenir. Maïs dans ce
 cas la guerre est défensive, car on dirige contre un progrès des armées chargées de soutenir les errements
-anciens, et d'arrêter les vérités naïssantes, de sorte que,
+anciens, et d'arrêter les vérités naissantes, de sorte que,
 sous peine d'être écrasée, l'idée nouvelle doit, elle aussi,
 s'armer et se défendre. Mais est-ce là la justification de
 la guerre? N'est-ce pas plutôt sa condamnation? Le
 progrès ne résulte pas de la guerre; maïs il lui a fallu En
 guerre elle-même.
-Du reste le plus souvent il ne s'est pas agi, dans ces y
+Du reste le plus souvent il ne s'est pas agi, dans ces
 guerres, de savoir qui triompherait, la vérité ou l'erreur,
 le progrès ou la réaction. Toujours, ou presque toujours,
 les causes des massacres guerriers ont été ridiculement
@@ -1205,21 +1184,18 @@ que les armées des dévastateurs et des conquérants né
 Au point de vue économique, le bilan de la guerre
 n'est pas long à établir. Elle coûte annuellement 10 liards. Pour seul avantage économique elle entretient
 Ne d'explosifs, constructions de cuirassés, confection d'équiFA pements et d'uniformes. Tout cela vit de la guerre,
-11 comme vivent de l'armée et de la guerre les petites
-4 villes qui ont l'unique avantage de posséder une impor-
-(4 tante garnison. Mais cette richesse n'est qu'une appa-
-ù rence; car c'est l'État, — la communauté des citoyens,
-0 — qui paye ces dépenses.
+comme vivent de l'armée et de la guerre les petites
+villes qui ont l'unique avantage de posséder une importante garnison. Mais cette richesse n'est qu'une apparence; car c'est l'État, — la communauté des citoyens,
+— qui paye ces dépenses.
 D'ailleurs il est des industries dont la nature même
-ï est de profiter des malheurs publics. En temps d'épiKA démie les pharmaciens, les médecins, les infirmiers, les
+est de profiter des malheurs publics. En temps d'épidémie les pharmaciens, les médecins, les infirmiers, les
 fossoyeurs font de belles recettes. Ne serait-il pas
-mieux que ces professions fussent réduites à la menun dicité?!
-ne En réalité, dans tout pays où sévit une armée permad nente, l'armée (avec la marine) absorbe plus de la
+mieux que ces professions fussent réduites à la mendicité?
+En réalité, dans tout pays où sévit une armée permanente, l'armée (avec la marine) absorbe plus de la
 
 [p. 40] moitié des ressources financières du pays. On peut
-schématiser notre budget actuel en le chiffrant à 3 mil-;
-liards, dont la dette représente 1.200 millions; l'entretien de l'armée et de la marine 1.200 millions;
-600 millions restent pour les autres dépenses. les
+schématiser notre budget actuel en le chiffrant à 3 milliards, dont la dette représente 1.200 millions; l'entretien de l'armée et de la marine 1.200 millions;
+600 millions restent pour les autres dépenses. Or les
 
 1.200 millions de la dette ne signifient pas autre chose
 que les dépenses militaires précédentes; c'est l'héritage
@@ -1231,7 +1207,7 @@ venir. Dans les autres pays, quoique la disproportion.
 entre les dépenses civiles et les dépenses militaires soit
 un peu moindre, les chiffres sont à peu près les mêmes.
 Admettons que les citoyens européens payent en impôt
-chiffres ronds 5 milliards pour le paiement de la dette;
+à l'État la somme annuelle de 20 milliards; il y a en chiffres ronds 5 milliards pour le paiement de la dette;
 
 10 milliards pour les dépenses militaires; et 5 milliards, c'est-à-dire un quart seulement, pour les dépenses
 civiles.
@@ -1247,18 +1223,16 @@ Les défenseurs de ce stupéfiant état de choses nous
 disent, pour nous consoler, que, si nous payons de tels
 impôts pour la guerre, c'est comme si nous payions
 
-[p. 41] à une assurance contre un désastre militaire. Ils prétendent que, si l'on arme, c'est pour se préserver de la
-Peut-être cette opinion serait-elle défendable si une
-grande nation, entourée d'autres grandes nations mili-
-taires et hostiles, était seule à ne pas vouloir du régime
+[p. 41] une assurance contre un désastre militaire. Ils prétendent que, si l'on arme, c'est pour se préserver de la
+guerre. Peut-être cette opinion serait-elle défendable si une
+grande nation, entourée d'autres grandes nations militaires et hostiles, était seule à ne pas vouloir du régime
 militaire. La chose vaudrait alors la peine d'être discutée. Mais qu'on prenne toutes les nations européennes
-1 globo, le système apparaîtra alors comme éminem-
-ï ment absurde; tout aussi absurde que si, pour conserver
+1 globo, le système apparaîtra alors comme éminemment absurde; tout aussi absurde que si, pour conserver
 à leur indépendance, les divers départements de la France
-1 se mettaient en tête d'entretenir des milices les uns
+se mettaient en tête d'entretenir des milices les uns
 contre les autres, à grands frais, et d'employer l'activité des laboureurs, des vignerons, des pêcheurs,
 des ouvriers, des bûcherons et des artisans, à monter
-la garde le long de leurs factices frontières départe- mentales. N'est-il pas plus simple de vivre en bonne
+la garde le long de leurs factices frontières départementales. N'est-il pas plus simple de vivre en bonne
 harmonie ?
 Nous verrons tout à l'heure si ce régime de bonne
 harmonie est possible. Constatons ici qu'il est désirable.
@@ -1267,8 +1241,7 @@ venait à être établi, cette dépense de 15 milliards pourrait être supprimé
 à l'atelier toute cette jeunesse heureuse de gagner
 librement sa vie au lieu de s'abêtir sous le harnais
 militaire.
-Les progrès matériels que l'Europe unie pourrait réa-
-… liser par l'emploi de ces 15 milliards, il est inutile d'en
+Les progrès matériels que l'Europe unie pourrait réaliser par l'emploi de ces 15 milliards, il est inutile d'en
 faire ici l''énumération; la fantaisie de chacun pourra
 se donner libre carrière. Pour les progrès de la science
 seulement, de la science qui est le grand instrument de
@@ -1279,56 +1252,56 @@ stérile, puisque les nations, en effaçant de leur programme toute pensée de c
 conduit les unes et les autres à la ruine et à la banqueroute.
 Pour nous rendre compte de la colossale erreur dans
 laquelle continuent à vivre les sociétés humaines,
-oublions un moment tous les mots de haïnes, de vengeances, de conquêtes nationales dont on nous a bercés
+oublions un moment tous les mots de haines, de vengeances, de conquêtes nationales dont on nous a bercés
 dès notre enfance. Supposons que nous assistions à
 ceci, qui est la réalité même: des hommes, de mêmes
 races, de mêmes conditions, séparés seulement par des
-rivières ou des montagnes, et qui emploient tout leur À
-argent, toute leur énergie, tout leur talent, à s'associer a
-en grandes agglomérations pour s'entre-détruire. Et, à
+rivières ou des montagnes, et qui emploient tout leur
+argent, toute leur énergie, tout leur talent, à s'associer
+en grandes agglomérations pour s'entre-détruire. Et,
 comme la destruction irait trop vite, si les hommes
-livraient perpétuellement, alors ils laissent, entre les
-époques de destruction, des intervalles de temps, généralement assez courts, qu'ils nomment la paix, pendant #4
+s'y livraient perpétuellement, alors ils laissent, entre les
+époques de destruction, des intervalles de temps, généralement assez courts, qu'ils nomment la paix, pendant
 lesquels ils ne songent qu'à se bien préparer à la
-période de destruction. Le témoin de ce spectacle À
+période de destruction. Le témoin de ce spectacle
 étrange n'aurait-il pas le droit d'appeler absurde une
 société ainsi constituée?
-- Cette absurdité ne nous choque pas trop, parce que À
+- Cette absurdité ne nous choque pas trop, parce que
 nous avons vécu dedans depuis notre âge le plus tendre; À
 mais le philosophe a le droit de juger cette tradition.
-C'est la suite des barbaries d'autrefois. Les anthropophages, les sauvages ont vécu ainsi, et nous n'avons A
+C'est la suite des barbaries d'autrefois. Les anthropophages, les sauvages ont vécu ainsi, et nous n'avons
 pas su nous dégager de ce sinistre passé, tant nous
 
-[p. 43] sommes enveloppés dans l'illusion. De même les malF} heureux dont un énorme et sanglant ulcère dévore le
+[p. 43] sommes enveloppés dans l'illusion. De même les malheureux dont un énorme et sanglant ulcère dévore le
 visage, vont dans les rues, promenant cette fétidité et
 cette hideur, sans avoir conscience de leur misère;
-(2 l'habitude de la douleur les à vaincus; et ils finissent
-4 par oublier qu'ils sont ravagés par une affreuse plaie.
+l'habitude de la douleur les à vaincus; et ils finissent
+par oublier qu'ils sont ravagés par une affreuse plaie.
 
-À Il me semble qu'on doit être maintenant bien perD suadé que la guerre est un mal. Elle est un instrument
+À Il me semble qu'on doit être maintenant bien persuadé que la guerre est un mal. Elle est un instrument
 de malheur. Elle abaisse la moralité nationale, comme
 la moralité individuelle, Elle est inféconde pour le
 progrès. Elle ruine et corrompt les sociétés humaines.
-Mais ce grand mal, ce fléau, plus meurtrier et plus destructeur que le choléra, la peste, le typhus et la tuber13 culose tout ensemble, peut-il être combattu? N'est-ce
+Mais ce grand mal, ce fléau, plus meurtrier et plus destructeur que le choléra, la peste, le typhus et la tuberculose tout ensemble, peut-il être combattu? N'est-ce
 pas une fatalité organique pesant sur notre pauvre
 humanité? Et tentons-nous une œuvre vaine et chimérique à vouloir que la paix règne parmi les nations?
 
-ï En général les défenseurs de la guerre, — car il s'en
+En général les défenseurs de la guerre, — car il s'en
 trouve encore, — procèdent par deux étapes successives.
-: Ils commencent par déclarer que la guerre a de sérieux
+Ils commencent par déclarer que la guerre a de sérieux
 avantages, et, quand on leur a prouvé le contraire,
 comme nous avons essayé de le faire, ils se rabattent
-1 sur l'impossibilité de l'empêcher.
+sur l'impossibilité de l'empêcher.
 
 La guerre, mal nécessaire, voilà le dernier refuge de
-leur argumentation. Mais c'est déjà beaucoup que à
-À d'avoir établi que c'est un mal, au même titre que la
+leur argumentation. Mais c'est déjà beaucoup que
+d'avoir établi que c'est un mal, au même titre que la
 tuberculose, l'alcoolisme, la prostitution, la syphilis, le
-à choléra. La tâche se trouve ainsi simplifiée. En [p. 44] prouvant qu'il vaudrait mieux rayer la guerre et le militarisme de l'avenir humain, on reconnaît que tous: nos
-efforts doivent converger vers ce noble but. est-il
+choléra. La tâche se trouve ainsi simplifiée. En [p. 44] prouvant qu'il vaudrait mieux rayer la guerre et le militarisme de l'avenir humain, on reconnaît que tous: nos
+efforts doivent converger vers ce noble but. Or est-il
 possible à l'humanité de réaliser la suppression de la
-La seule raison qu'on puisse donner pour soutenir la À
-négative, c'est que jusqu'ici il y a toujours des
+guerre? La seule raison qu'on puisse donner pour soutenir la
+négative, c'est que jusqu'ici il y a toujours eu des
 Raisonnement très ingénu, qui est à la portée des
 plus simples esprits. On a toujours fait la guerre;
 donc on la fera toujours.
@@ -1344,48 +1317,48 @@ hommes. La théorie de la guerre nécessaire est une
 théorie scientifique; car la guerre est la loi même de
 la vie. »
 Il n'est pas difficile de montrer qu'il s'agit là d'un
-sophisme, car la constitution des sociétés humaïnes
-précisément pour objet de modifier les iniquités de À
+sophisme, car la constitution des sociétés humaines a
+précisément pour objet de modifier les iniquités de
 l'état de nature.,
 Dans les forêts, les mers et les plaines, les infirmes
 sont écrasés et anéantis par les forts. La société
 s'efforce de les protéger.!
 
 [p. 45] Pour les animaux, l'inceste est la règle. La société
-à proscrit l'inceste.
-A Quand un crime est commis par un animal contre
+proscrit l'inceste.
+Quand un crime est commis par un animal contre
 14 un animal de son espèce, ou contre une proie, il en
 profite, et ne s'en porte que mieux. La société proscrit
 l'assassinat.
-La civilisation consiste essentiellement dans la supl pression de ces violences, attentats, crimes commis par
-ï l'individu. Contre un assassin la société tout entière
+La civilisation consiste essentiellement dans la suppression de ces violences, attentats, crimes commis par
+l'individu. Contre un assassin la société tout entière
 s'arme pour le punir. Il y a un droit, des lois, une
 police, une justice. Même l'organisation de cette justice
 est devenue la base de tout état social.
 Les hommes sont ainsi arrivés à ceci, qui doit être
-le regardé par les amis du régime de nature comme un
-à résultat presque surnaturel et touchant au miracle, que,
-1 dans un grand pays, quarante millions d'hommes,
+regardé par les amis du régime de nature comme un
+résultat presque surnaturel et touchant au miracle, que,
+dans un grand pays, quarante millions d'hommes,
 ayant des intérêts puissants qui sont opposés, des passions violentes qui sont contraires, peuvent vivre
 ensemble sans qu'il y ait un cadavre au détour de
 (oh chaque sentier, un incendie dans chaque maison, un
-Et attentat sur chaque parcelle du territoire à chaque
-La minute de la journée. Si ce problème de faire vivre sans
-1 trop de meurtres quarante millions d'individus a été
+attentat sur chaque parcelle du territoire à chaque
+minute de la journée. Si ce problème de faire vivre sans
+trop de meurtres quarante millions d'individus a été
 résolu, en dépit de la loi de nature qui veut que l'homme
 soit un loup pour l'homme, combien ne sera-t-il pas
 plus facile de concilier entre elles trois ou quatre grandes
 nations ?
-È Si la loi de nature devait être la règle, il n'y aurait
-; pas de société. L'espèce humaine serait livrée à la pure
+Si la loi de nature devait être la règle, il n'y aurait
+pas de société. L'espèce humaine serait livrée à la pure
 anarchie. Chaque individu n'obéirait qu'à son caprice;
 écrasant les autres, s'il est le plus fort; écrasé par les
-autres, s'il est le plus faible. cet état d'anarchie,
+autres, s'il est le plus faible. Or cet état d'anarchie,
 
 [p. 46] que la civilisation a fait disparaître entre les individus
 par l'institution d'une police et de tribunaux, persiste
 encore entre les nations.
-C'est la force brutale qui décide, et non le droit; etle À
+C'est la force brutale qui décide, et non le droit; et le
 fait est d'une si éclatante évidence qu'on s'étonne de le
 voir contesté. Autant nous avons fait de progrès quant;
 aux relations individuelles entre citoyens d'un même
@@ -1399,17 +1372,15 @@ faibles, châtiment des coupables, punition de l'inceste,
 du vol et de l'assassinat. Les bêtes ne possèdent rien
 d'analogue à notre droit civil ou à notre droit criminel,;
 Et on veut que nous retournions à cette bestialité! Nous
-n'avons pas le droit international: voilà tout le mal. A
-Pourtant cette lacune terrible, dont souffrent les sociétés LA
+n'avons pas le droit international: voilà tout le mal.
+Pourtant cette lacune terrible, dont souffrent les sociétés
 humaines, pourrait être facilement comblée, car la
 constitution d'un droit international est mille fois plus
 facile à établir que ne l'a été l'organisation d'une
-société hiérarchique et policée, où la famille, la pro-:
-priété et la personne humaine ont été protégées par tant 1]
-de garanties. à
+société hiérarchique et policée, où la famille, la propriété et la personne humaine ont été protégées par tant
+de garanties.
 Si même, — ce que je tiens pour inepte, — nous
-devions imiter les sociétés animales dans l'orga- à
-nisation des sociétés humaines, nous ne verrions nulle
+devions imiter les sociétés animales dans l'organisation des sociétés humaines, nous ne verrions nulle
 part ces luttes collectives qu'on s'amuse à nous présenter comme conformes au véritable état de nature. La
 Bruyère, dans un passage célèbre, parle des milliers
 de chats qui se réunissent en une grande plaine pour
@@ -1417,28 +1388,28 @@ de chats qui se réunissent en une grande plaine pour
 [p. 47] se déchirer à coups de griffe et à coups de dent.
 Mais c'est une fiction (admirable d'ailleurs, et dont
 l'énergie ne peut être dépassée). En tout cas ce n'est
-14 qu'une fiction, car les animaux ne sont pas assez
+qu'une fiction, car les animaux ne sont pas assez
 sots pour se livrer à cet inutile massacre. Les
-il hommes seuls sont susceptibles d'une pareille folie.
+hommes seuls sont susceptibles d'une pareille folie.
 Proudhon, dans un ouvrage sur la guerre, digne d'un
-13 aliéné, à raison de dire que ce qui distingue l'homme
+aliéné, à raison de dire que ce qui distingue l'homme
 des animaux, c'est que l'homme se livre à des guerres
-13 collectives. Triste caractéristique, qui, pour ce pauvre
-LA Proudhon, est une marque de supériorité intellectuelle,
-j') de même que, pour Joseph de Maistre, la prodigieuse
-11 absurdité de la guerre était une preuve de sa divine
+collectives. Triste caractéristique, qui, pour ce pauvre
+Proudhon, est une marque de supériorité intellectuelle,
+de même que, pour Joseph de Maistre, la prodigieuse
+absurdité de la guerre était une preuve de sa divine
 origine.
 là En réalité l'opinion que la nature humaine rend inéluctable la guerre entre les hommes n'a rien de scientifique; car la guerre entre nations est une invention
-é sociale, et: non un phénomène naturel. Ce qui est
-‘hi conforme à l'état de nature, c'est la guerre entre les
+sociale, et: non un phénomène naturel. Ce qui est
+conforme à l'état de nature, c'est la guerre entre les
 individus, d'homme à homme, de famille à famille
 peut-être. Mais les sociétés humaines, en se constituant,
-de ont eu pour premier et principal effet de faire cesser
-LE cet état de guerre. On n'a donc le droit d'invoquer ni
+ont eu pour premier et principal effet de faire cesser
+cet état de guerre. On n'a donc le droit d'invoquer ni
 l'état de nature ni notre constitution psychologique,
 puisque la police établie par toute société humaine
 entre les individus a pu triompher de ces instincts
-ï belliqueux, et consacrer, par la paix entre les personnes,
+belliqueux, et consacrer, par la paix entre les personnes,
 la souveraineté du droit.
 La constitution d'une immense agglomération
 d'hommes, comme la France, l'Angleterre, l'Allemagne,
@@ -1464,8 +1435,7 @@ est la loi des sociétés.
 Nous vivons en évolution perpétuelle, et il n'est aucun
 motif de supposer que les luttes internationales persisteront, alors que tout aura changé autour de nous.
 
-Admettre que la guerre, qu'on reconnaît être barbare, ne pourra pas prendre fin, c'est nier toute possibilité du progrès, c'est se condamner à assister, specta-,
-teur désintéressé, au déchaînement d'un fléau.
+Admettre que la guerre, qu'on reconnaît être barbare, ne pourra pas prendre fin, c'est nier toute possibilité du progrès, c'est se condamner à assister, spectateur désintéressé, au déchaînement d'un fléau.
 
 D'ailleurs nous savons bien ce qu'il faut faire en présence d'un fléau, tuberculose, prostitution, syphilis,
 alcoolisme. Il faut le combattre. Nous avons en effet
@@ -1473,20 +1443,20 @@ le légitime espoir que nous allons pouvoir diminuer ou!
 arrêter ses ravages. Eh bien! nous devons penser de
 
 [p. 49] même pour la guerre, fléau que l'homme crée, fléau qui
-1 est absolument volontaire, fléau qui n'est pas dû à la
+est absolument volontaire, fléau qui n'est pas dû à la
 fatalité des éléments, comme un orage, un raz de
-(4 marée, un cyclone, un tremblement de terre. C'est un
+marée, un cyclone, un tremblement de terre. C'est un
 mal que nous inventons de toutes pièces, qui relève
-; entièrement d'une organisation sociale défectueuse, et
+entièrement d'une organisation sociale défectueuse, et
 que nous avons par conséquent devoir et pouvoir de
 changer.
 Malheureusement, à toute époque, la grande majorité
-1 des humains a été incapable de comprendre que toute
-ï vie sociale est une évolution. Les hommes vivent tellel ment empêtrés dans le présent qu'ils considèrent tout
-1 changement comme impossible. Ils s'imaginent que les
+des humains a été incapable de comprendre que toute
+vie sociale est une évolution. Les hommes vivent tellement empêtrés dans le présent qu'ils considèrent tout
+changement comme impossible. Ils s'imaginent que les
 hommes de 1950 auront les mêmes idées générales que
-4 nous, et que les sociétés seront constituées sur les
-À mêmes bases. Ils ne peuvent pas se figurer qu'en 1950
+nous, et que les sociétés seront constituées sur les
+mêmes bases. Ils ne peuvent pas se figurer qu'en 1950
 et en 2000 tout sera absolument différent.
 La plupart des hommes sont d'ailleurs tout aussi
 incapables de s'imaginer le passé que l'avenir. Ils ne se
@@ -1505,58 +1475,54 @@ France et l'Italie étaient jadis formées de nations bien
 distinctes, qui se déchiraient et se perdaient par la
 
 [p. 50] guerre. Il est certain que ce mouvement de concentra
-tion continuer, et que des nations actuellement dis--
-jointes se réuniront pour former une fédération pacifique. De même que, depuis trois cents ans, les pro-
-ù vinces françaises, qui avaient leur autonomie, leur indé-;
-pendance, leurs guerres propres, ont fini par se réunir
+tion continuer, et que des nations actuellement disjointes se réuniront pour former une fédération pacifique. De même que, depuis trois cents ans, les provinces françaises, qui avaient leur autonomie, leur indépendance, leurs guerres propres, ont fini par se réunir
 en l'agglomération française, dans laquelle il n'y a plus
 de lutte entre province et province.
 Mais l'impuissance à se figurer soit le passé, soit
-l'avenir, est telle, chez le commun des hommes, qu'ils si
+l'avenir, est telle, chez le commun des hommes, qu'ils
 subissent la domination tyrannique de l'état présent, et
-ne conçoivent pas autre chose que ce qui est, persuadés À
-dans leur naïveté que les choses ont été et seront tou- …
-; jours telles qu'ils les voient, à l'heure actuelle.
+ne conçoivent pas autre chose que ce qui est, persuadés
+dans leur naïveté que les choses ont été et seront toujours telles qu'ils les voient, à l'heure actuelle.
 D'ailleurs même les plus timorés et les plus routiniers
 sont prêts à reconnaître qu'un jour viendra où la folie
 de la guerre aura disparu de terre. Mais ils rejettent ce
-jour de délivrance à une époque très lointaine; dans ne
-cinq cents ans, dans mille ans, peut-être! En tout cas, à
+jour de délivrance à une époque très lointaine; dans
+cinq cents ans, dans mille ans, peut-être! En tout cas,
 nous ne le verrons pas, ajoutent-ils.
 Pour ma part, je suis convaincu au contraire que ce
-moment est assez prochain. Que les hommes de mon 3%
-vieil âge n'assistent pas à cette pacification européenne, “4
+moment est assez prochain. Que les hommes de mon
+vieil âge n'assistent pas à cette pacification européenne,
 c'est probable; mais elle sera entrevue sans doute par
 les très jeunes gens d'aujourd'hui; c'est-à-dire que, dans
 une cinquantaine d'années, et peut-être même plus tôt,
 il n'y aura plus, pesant sur tous les citoyens d'un pays,
 
-14 [p. 51] la menace d'une grande guerre internationale, abpe surde. (1)
+[p. 51] la menace d'une grande guerre internationale, abpe surde. (1)
 La raison qui me fait croire au rapide avènement
-; d'une ère de paix, c'est qu'en dix ans l'idée pacifique a
+d'une ère de paix, c'est qu'en dix ans l'idée pacifique a
 fait des progrès plus considérables qu'en dix siècles. Elle
-1 a pénétré dans la conscience des peuples européens. La
-é notion d'un tribunal d'arbitrage international est devenue universelle. Des traités d'arbitrage ont été conclus
-5 entre beaucoup de grandes puissances.
+a pénétré dans la conscience des peuples européens. La
+notion d'un tribunal d'arbitrage international est devenue universelle. Des traités d'arbitrage ont été conclus
+entre beaucoup de grandes puissances.
 Il est évident que ces conventions franco-anglaises,
 franco-italiennes, franco-américaines, ne répondent pas
-À à toutes nos aspirations pacifiques; et que ces traités
+à toutes nos aspirations pacifiques; et que ces traités
 d'arbitrage non obligatoire ne constituent pas un
-4 obstacle absolu à la possibilité d'une guerre. Mais
-à il faut les envisager comme des prémisses, des préludes.
+obstacle absolu à la possibilité d'une guerre. Mais
+il faut les envisager comme des prémisses, des préludes.
 Ce n'est qu'un début; mais c'est le début d'une grande;
 et générale institution amphictyonique qui établira le
-1 régime du droit entre les nations, comme il existe déjà
-4 entre les individus.
+régime du droit entre les nations, comme il existe déjà
+entre les individus.
 Je ne peux faire ici l'histoire diplomatique de ce grand
-; mouvement pacifique dont la conférence de la paix, à la
+mouvement pacifique dont la conférence de la paix, à la
 Haye, a été le point de départ. Il me suflira d'indiquer
 ici qu'il a été tellement rapide, tellement inespéré, que
 nous avons le droit de concevoir pour un avenir très
-; approché de plus grands progrès encore.
-La première objection théorique, — car il ne s'agit
-ici que de la théorie, et non de la pratique de l'arbitrage à
-g. international obligatoire, — c'est que les décisions d'un
+approché de plus grands progrès encore.
+a) La première objection théorique, — car il ne s'agit
+ici que de la théorie, et non de la pratique de l'arbitrage
+international obligatoire, — c'est que les décisions d'un
 (1) Aux amis des grandes armées qui nous disent: l'armée nous
 permet de vivre en sécurité, je répondrais, avec Novikoff, que
 cest la sécurité de Damoclès.
@@ -1564,7 +1530,7 @@ cest la sécurité de Damoclès.
 [p. 52] tribunal arbitral ne comportent pas de sanction. La
 sanction fait aussi défaut pour les cas où une nation se
 refuserait à recourir aux décisions du tribunal; et de
-fait, ce tribunal, s'il n'a pas une force armée à sa disposition, sera dépourvu de toute autorité, comme le serait À
+fait, ce tribunal, s'il n'a pas une force armée à sa disposition, sera dépourvu de toute autorité, comme le serait
 dans la justice civile une cour dépourvue d'agents de
 police et de gendarmes.
 Résumons très brièvement les raisons pour lesquelles
@@ -1572,14 +1538,14 @@ cette objection du défaut de sanction est peu admissible.
 1° Si réellement une institution pacifique générale
 venait à être établie, avec traités d'arbitrage permanents
 et obligatoires, avec une cour suprême d'arbitrage, les
-nations ne seraient plus organisées militairement, et À
+nations ne seraient plus organisées militairement, et
 alors la guerre deviendrait impossible, puisque aucun
 pays ne serait alors organisé pour la guerre.
 2° L'histoire nous apprend que jusqu'à présent aucune
 rébellion contre une décision arbitrale n'a jamais osé se
 produire. Et cependant il y a eu déjà grand nombre
 d'arbitrages, plus de quatre cents. Si la plupart d'entre
-eux portent sur des points de peu d'importance, à
+eux portent sur des points de peu d'importance,
 quelques-uns au contraire étaient vraiment d'un intérêt
 considérable, et avaient de part et d'autre excité la
 violence des passions populaires. Cependant la décision du tribunal a toujours été respectée; car refuser
@@ -1588,16 +1554,16 @@ limpartialité est certaine, c'est avouer d'une manière
 éclatante qu'on fait bon marché de la justice; c'est
 reconnaître qu'on est dans son tort. L'opinion, aussi;
 bien celle des peuples que celle des gouvernements, est,
-par ce refus d'adhésion à la justice, directement offen- à
-sée. On ne peut plus prétendre qu'on soutient une cause À
+par ce refus d'adhésion à la justice, directement offensée.
+On ne peut plus prétendre qu'on soutient une cause
 
 [p. 53] juste, et il faut être sûr de sa force pour affronter ainsi
 les hasards de la guerre en violant ouvertement tous les
 ( principes de droit public, sans excuses possibles. Aussi
-1 peut-on regarder comme très vraisemblable que, par sa
+peut-on regarder comme très vraisemblable que, par sa
 seule force morale, le tribunal imposera son opinion.
 3° Comme sanction de la décision arbitrale on peut
-à imaginer un moyen simple et eflicace, par exemple,
+imaginer un moyen simple et efficace, par exemple,
 pour garantir la bonne foi des parties contractantes, le
 dépôt préalable d'une somme d'argent importante.
 On doit supposer la constitution, qui est d'une
@@ -1609,7 +1575,7 @@ conséquent rien n'est moins chimérique. Donc cette
 suprême cour de justice internationale pourra, pour
 sanction de ses arrêts, disposer d'une force imposante,
 ( constituée par une armée internationale, qui remplacera
-ù les armées actuelles.
+les armées actuelles.
 La seconde objection est plus grave. C'est que,
 si les différends internationaux étaient soumis à l'arbitrage, bien des litiges internationaux, qui sommeillent
 plus ou moins, viendraient à être réveillés, et que ces
@@ -1617,41 +1583,40 @@ disputes provoqueraient de nouvelles guerres, de sorte
 que cette grande machine de paix aurait pour effet de
 provoquer de terribles conflits. Quel serait le sort
 de l'Alsace-Lorraine, et du Schleswig, et de la Pologne,
-de la Finlande? Faudrait-il maintenir les États dans
+et de Trieste, et de la Finlande? Faudrait-il maintenir les États dans
 leurs possessions actuelles (Beati possidentes, comme
 
-[p. 54] disaït Bismark), même quand ces possessions consacrent à
-de flagrantes violations du droit? ou bien faudrait-il “24
-remanier la carte de l'Europe en se conformant aux a
-vœux, bien légitimes d'ailleurs, des populations injuste-;
-ment annexées ?
+[p. 54] disait Bismark), même quand ces possessions consacrent
+de flagrantes violations du droit? ou bien faudrait-il
+remanier la carte de l'Europe en se conformant aux
+vœux, bien légitimes d'ailleurs, des populations injustement annexées ?
 Assurément c'est là un problème de difficile solution,
 et je comprends qu'on hésite entre l'une et l'autre alternative. Mais pourquoi ne pas s'en rapporter au tribunal
-lui-même, et ne pas admettre qu'il aura toute autorité À
+lui-même, et ne pas admettre qu'il aura toute autorité
 pour décider?
 Et puis nous ne prétendons pas qu'il ne surgira pas
-de difficultés. Les choses des sociétés humaïnes, avec
-tant d'intérêts puissants, rivaux; tant de passions À
-violentes, contraires, ne sont jamais simples, et nous ne Re:
+de difficultés. Les choses des sociétés humaines, avec
+tant d'intérêts puissants, rivaux; tant de passions
+violentes, contraires, ne sont jamais simples, et nous ne
 serons pas assez naïfs ‘pour prétendre que le tribunal
-international résoudre tout de suite tous les litiges,
+international va résoudre tout de suite tous les litiges,
 sans dissentiments, sans périls, sans longues et laborieuses négociations. Mais, une fois le principe du droit
 admis, les moyens d'adaptation et d'exécution sont accessoires. Fata viam invenient. L'essentiel est que ce."
-4 procédé barbare, sanguinaire, ruineux, absurde, qui est
-la guerre, soit décidément aboli et condamné; car il est À
+procédé barbare, sanguinaire, ruineux, absurde, qui est
+la guerre, soit décidément aboli et condamné; car il est
 la honte de notre civilisation. à
-Je n'ai fait ici qu'indiquer à grands traits les principes à
+Je n'ai fait ici qu'indiquer à grands traits les principes
 
 fondamentaux, n'ayant pas voulu me laisser entraîner
-plus loin que la brève étude philosophique du grand à
+plus loin que la brève étude philosophique du grand
 problème historique et social de la guerre. Maïs je crois
 
-avoir établir que la paix est bonne, qu'elle est méces- À
+avoir pu établir que la paix est bonne, qu'elle est méces- À
 
 [p. 55] saire, que son institution est possible, et relativement
 facile, que par conséquent le devoir de tout bon citoyen
 est d'en hâter l'avènement.
-À Par quelles voies agir? À mon sens, il n'en est qu'une
+Par quelles voies agir? À mon sens, il n'en est qu'une
 seule qui soit vraiment efficace, c'est l'éducation pacifique.
 Admettons que tous les citoyens des divers pays
 soient profondément convaincus que, parmi les maux
@@ -1663,18 +1628,16 @@ cette longue période guerrière, dont les sociétés humaines
 ont été si longtemps les victimes.
 Donc il faut élever les enfants et les jeunes gens dans
 cette idée simple et féconde que les hommes doivent
-—_O Ss'entr'aider et non s'entre-égorger.
+s'entr'aider et non s'entre-égorger.
 C'est pourtant, hélas! le contraire qui leur a été et
 leur est encore enseigné. Tous les livres classiques, —
 ceux de l'enseignement primaire surtout, — répètent des
-… lieux communs, très nobles et très usés, sur l'amour de
+lieux communs, très nobles et très usés, sur l'amour de
 la patrie, en identifiant l'amour de la patrie avec le
-… sentiment belliqueux, de sorte que peu à peu cette idée
-…._ s'introduit dans l'esprit des jeunes gens que l'onne peut:
-aimer sa patrie sinon les armes à la main; que le guer-
-È rier, le soldat, le conquérant, le porte-drapeau incarnent » l'amour du pays, et qu'en dehors du régiment la patrie
-n'est qu'un vain mot. Lamentable erreur! qui se com-
-… plique d'une autre, plus grave encore, à savoir que, pour:
+sentiment belliqueux, de sorte que peu à peu cette idée
+s'introduit dans l'esprit des jeunes gens que l'on ne peut
+aimer sa patrie sinon les armes à la main; que le guerrier, le soldat, le conquérant, le porte-drapeau incarnent » l'amour du pays, et qu'en dehors du régiment la patrie
+n'est qu'un vain mot. Lamentable erreur! qui se complique d'une autre, plus grave encore, à savoir que, pour:
 : aimer sa patrie, il faut haïr les autres patries.
 Aussi, dans ces livres soi-disant patriotiques, est-il à
 peine fait mention des misères de la guerre et du [p. 56] militarisme. On célèbre les hauts faits des rois guerriers,
@@ -1701,13 +1664,12 @@ se puisse trouver, c'est celle des gens qui sont fiers
 d'appartenir à telle ou telle nationalité. Il n'y a ni
 gloire, ni mérite à être Français, ou Anglais, ou Italien,
 ou Allemand; pas plus que, dans une armée, il n'est de
-gloire ou de mérite à être hussard, ou artilleur, ou vok
-tigeur, ou zouave. Napoléon, quand il voulait obtenir
+gloire ou de mérite à être hussard, ou artilleur, ou voltigeur, ou zouave. Napoléon, quand il voulait obtenir
 de ses soldats quelque redoutable sacrifice d'euxmêmes, leur disait: « Souvenez-vous que vous êtes du
-4° régiment de ligne ou du 5°, ou du 6°, selon les cas.
+4° régiment de ligne », ou du 5°, ou du 6°, selon les cas.
 De même, lorsqu'on veut pousser les peuples à se ruer
 les uns contre les autres, on leur dit, de l'un et de:
-l'autre côté du Rhin, tantôt: « Souvenez-vous que vous à
+l'autre côté du Rhin, tantôt: « Souvenez-vous que vous
 
 [p. 57] êtes Allemands! » tantôt: « Souvenez-vous que vous
 êtes Français ! »
@@ -1717,33 +1679,31 @@ prééminence entre elles; et l'humanité civilisée forme
 une grande masse compacte qu'on ne pourrait diviser
 que pour son plus grand malheur. Supprimez les bienfaits que les Anglais ont répandus dans le monde, avec
 Shakespeare, et Newton, et Stephenson, et l'humanité
-6 serait amoindrie, comme elle le serait si elle n'avait pas
-À eu Leibniz, Kant, Beethoven et Gœthe; ou encore
+serait amoindrie, comme elle le serait si elle n'avait pas
+eu Leibniz, Kant, Beethoven et Gœthe; ou encore
 Dante, Galilée, Volta; ou encore Pascal, Descartes,
 Lavoisier, Pasteur. Ces grands hommes, quoiqu'ils
 appartiennent à telle ou telle nation bien délimitée, en
 réalité ont été les bienfaiteurs de l'humanité entière, les
 fauteurs de civilisation et de progrès. Le méconnaître,
-1. ce serait à la fois sottise et ingratitude.
+ce serait à la fois sottise et ingratitude.
 Une des premières leçons qu'on doive donner aux
 enfants, c'est donc de leur dire: « L'étranger n'est pas
-ï un ennemi proposition évidente par elle-même, et
+un ennemi proposition évidente par elle-même, et
 ( qui cependant a le privilège d'exciter les indignations.
-… Est-il absurdité plus grande que d'enseigner aux
+Est-il absurdité plus grande que d'enseigner aux
 paysans français la haine des paysans allemands,
-… comme si ces braves gens, des deux côtés du fleuve,
+comme si ces braves gens, des deux côtés du fleuve,
 avaient pour premier devoir de se détester? Vraiment
 
 non. Leur intérêt est le même, c'est de pouvoir librement et pacifiquement cultiver leur champ, sans le service militaire qui enlève les jeunes hommes à leur
 
 famille, sans la menace permanente d'une guerre
-… effroyable qui dévastera vies et fortunes. Voilà l'idéal
+effroyable qui dévastera vies et fortunes. Voilà l'idéal
 
 des paysans allemands, aussi bien que des paysans
 
 français, des mineurs anglais et des matelots italiens.
-
-à TUE LME
 
 [p. 58] Tous les travailleurs ont intérêt à la paix, et, de vrai,
 tous aspirent à la paix. C'est le premier besoin des uns
@@ -1751,7 +1711,7 @@ et des autres; car toute guerre est désastreuse, même
 pour le vainqueur; toute préparation à la guerre est un
 instrument de ruine.
 
-On enseigne l'histoire en attisant les haïnes, en
+On enseigne l'histoire en attisant les haines, en
 surexcitant les imaginations enfantines. En Allemagne,;
 on raconte encore la dévastation du Palatinat par
 
@@ -1764,54 +1724,52 @@ revanche.
 
 Tout semble converger dans notre éducation et nos
 mœurs à ce sinistre résultat: la haine internationale. IL
-y a à Paris des avenues d'Iéna, de Wagram, de Solfé-:
-rino, de Sébastopol; comme des Trafalgar square à À
+y a à Paris des avenues d'Iéna, de Wagram, de Solférino, de Sébastopol; comme des Trafalgar square à À
 Londres; des rues de Sedan et de Metz à Berlin: des « anniversaires de Sedan en Allemagne, des fêtes du « 2 mai en Espagne. Dans les théâtres, dans les chansons
 de café-concert, dans les romans, dans les journaux de
-haut et bas étage, dans les conférences, les discours, À
+haut et bas étage, dans les conférences, les discours,
 
 partout est entretenu soigneusement le souvenir des
 guerres passées et des crimes commis par l'étranger.
 Hélas oui! il y a eu des crimes, et tous les peuples en
 ont commis, qui devraient peser sur leur conscience.
-Mais ils ont tous une singulière facilité pour oublier les …
-maux qu'ils ont déchaïînés et s'indigner seulement de
+Mais ils ont tous une singulière facilité pour oublier les
+maux qu'ils ont déchaînés et s'indigner seulement de
 ceux qu'ils ont subis. En réalité, l'histoire militaire des
 nations, — la seule qui soit cultivée dans les livres pri
 . maires, — n'est qu'un tissu de fourberies, de”cruautés,
 
 nu [p. 59] de caprices: et, quand on néglige celles dont on est
-À coupable, pour s'appesantir sur celles dont on est victime, on a toujours, en Allemagne, en France, en Angleterre, ou en Italie, l'occasion d'écrire de longues et » véridiques pages, propres à réveiller les haïnes.
+coupable, pour s'appesantir sur celles dont on est victime, on a toujours, en Allemagne, en France, en Angleterre, ou en Italie, l'occasion d'écrire de longues et » véridiques pages, propres à réveiller les haines.
 Toute cette néfaste éducation procède d'une. idée
-È radicalement fausse, c'est que la prospérité d'un peuple
-À est liée au malheur des peuples voisins. L'Allemagne
+radicalement fausse, c'est que la prospérité d'un peuple
+est liée au malheur des peuples voisins. L'Allemagne
 s'enrichit; donc la France est plus misérable. Un Français découvre la photographie; donc les nations voisines
 vont en pâtir. Un Italien imagine la télégraphie sans
 fil; c'est un malheur pour les autres pays. Que Pasteur
-… découvre la vaccination contre la rage, et ce sera tant
-… pis pour nos ennemis. Que Rôntgen fasse la découverte
+découvre la vaccination contre la rage, et ce sera tant
+pis pour nos ennemis. Que Rôntgen fasse la découverte
 des rayons il y a de quoi indigner les bons Français.
 … Ilest inutile d'insister pour démontrer la pauvreté de
-Li: ce raisonnement. Tout progrès scientifique et industriel
-… s'étend du pays d'origine aux autres pays; et fatalement
+ce raisonnement. Tout progrès scientifique et industriel
+s'étend du pays d'origine aux autres pays; et fatalement
 “un pays qui s'enrichit, par cela même, enrichit les
-1 autres pays. Un commerçant va-t-il s'établir dans un
-pays ruiné ou dans un pays prospère?
-O Toutce qui augmente le luxe, le bien-être, la moralité,
-4 le bonheur des autres nations, est destiné à retentir sur
-“1° nous; et nous sommes forcément amenés à en profiter,
+autres pays. Un commerçant va-t-il s'établir dans un
+pays ruiné ou dans un pays prospère? Tout ce qui augmente le luxe, le bien-être, la moralité,
+le bonheur des autres nations, est destiné à retentir sur
+nous; et nous sommes forcément amenés à en profiter,
 Les hommes d'aujourd'hui sont, bien plus encore que
 du temps de Sénèque, membra corporis magni; et ce
 nest pas seulement au point de vue d'une haute moralité, mais encore dans notre intérêt bien entendu, qu'il
 \4 faut désirer, non la misère, mais la prospérité de nos
 voisins.
-LA On comprendrait peut-être que le spectacle de la ruine
+On comprendrait peut-être que le spectacle de la ruine
 d'autrui fût réjouissant, si les biens à partager étaient
 
-[p. 60] limités. S'il n'y avait, par exemple, que cent rations À
-alimentaires pour cent individus, alors que cinquante à
+[p. 60] limités. S'il n'y avait, par exemple, que cent rations
+alimentaires pour cent individus, alors que cinquante
 hommes jouiraient d'une ration surabondante, ce serait
-au détriment des cinquante autres, réduits à la portion À
+au détriment des cinquante autres, réduits à la portion
 congrue, et le patriotisme serait excusable de vouloir;
 les réserver à ses nationaux. Mais en réalité le cas est
 tout autre. Il n'y à nulle part déficit dans le froment, le
@@ -1820,16 +1778,15 @@ tissus. Il y a bien plutôt superproduction générale, de
 sorte que le plus grand bien-être de certains ne portera
 aucune atteinte au plus grand bien-être des autres. Que
 les Allemands et les Anglais vivent dans le luxe, et les
-Français en profiteront. Nul calcul intéressé n'est néces- À
-1 saire; car l'altruisme et l'égoïsme se confondent.!
+Français en profiteront. Nul calcul intéressé n'est nécessaire; car l'altruisme et l'égoïsme se confondent.!
 Il en est des patries comme des familles. L'aisance
-des familles voisines, loin de nuire à la mienne, lui 4)
+des familles voisines, loin de nuire à la mienne, lui
 sert, et j'ai tout profit à voir prospérer ceux qui
-m'entourent; car, si je suis commerçant et s'ils sont À
+m'entourent; car, si je suis commerçant et s'ils sont
 riches, ils feront commerce avec moi, et augmenteront
 ma richesse. De même pour les nations. Plus l'Angleterre
 sera riche, plus elle sera tentée d'acheter sur le continent, et par conséquent d'enrichir les peuples du con-
-C'est un raisonnement tellement simple qu'on
+C'est là un raisonnement tellement simple qu'on
 s'étonne de le voir constamment méconnu. Au fond,
 c'est l'envie, mauvaise conseillère, qui excite le dépit des?
 peuples au spectacle des prospérités d'autres peuples.
@@ -1838,9 +1795,9 @@ il n'existera plus de conflit d'intérêts entre les groupements humains, entre 
 les races humaines. Hélas non! les luttes sociales et
 ethniques ne seront pas bénignes et inoffensives. Mais
 
-[p. 61] À qu'au moins elles ne se décident pas par la guerre; car
+[p. 61] qu'au moins elles ne se décident pas par la guerre; car
 
-A de toutes les solutions la guerre est la plus absurde, la
+de toutes les solutions la guerre est la plus absurde, la
 
 plus coûteuse et la plus sanglante.
 
@@ -1850,17 +1807,17 @@ guerres civiles, elles auraient cette excuse de n'être pas
 
 aussi absurdes que les guerres internationales. Quand
 
-à devant Sébastopol des soldats français et des soldats
+devant Sébastopol des soldats français et des soldats
 
 russes se lancent des bombes meurtrières, ni les uns ni
 
-1 les autres ne savent pourquoi ils se battent. Mais,
+les autres ne savent pourquoi ils se battent. Mais,
 
 quand les protestants et les catholiques se font la
 
 guerre, le moindre soldat de l'un et l'autre camp sait
 
-ï parfaitement pourquoi il se bat: c'est pour empêcher
+parfaitement pourquoi il se bat: c'est pour empêcher
 
 celui-là d'aller au prêche, celui-ci d'aller à la messe. Il
 
@@ -1868,22 +1825,22 @@ est presque impossible de supposer que l'avenir ne
 
 verra jamais deux groupements sociaux, à intérêts
 
-À rivaux, — ouvriers d'un côté, et patrons de l'autre, —
+rivaux, — ouvriers d'un côté, et patrons de l'autre, —
 
 en appelant à la force pour décider entre eux. Au moins
 
-je cette bataille aura-t-elle sur les batailles actuelles la
+cette bataille aura-t-elle sur les batailles actuelles la
 
-; supériorité de n'être pas préméditée à l'avance par de
+supériorité de n'être pas préméditée à l'avance par de
 
-À longues et douloureuses préparations: elle mettra aux
+longues et douloureuses préparations: elle mettra aux
 
 prises des hommes qui se battent volontairement et pour
 
-a une cause qu'ils estiment juste, au lieu de combattants
+une cause qu'ils estiment juste, au lieu de combattants
 qu'un despote force à se battre, et qui ignorent pourquoi.
 
-\. Mais le moment n'est pas venu de chercher à éviter
+Mais le moment n'est pas venu de chercher à éviter
 ces grandes conflagrations sociales, que l'on peut prévoir pour l'avenir. Il faut aller au mal actuel, qui pèse
 sur nous, et qu'il est urgent de combattre. Je le répète,
 il ne peut être combattu que par une éducation résolument et franchement pacifique. Enseigner aux enfants
@@ -1894,7 +1851,7 @@ travail est source de richesse et de moralité, ce n'est pas
 droit d'espérer que dans l'enseignement primaire,
 comme dans l'enseignement secondaire, il se trouvera
 des maîtres capables d'inculquer ces notions élémentaires à nos enfants. Qu'ils leur parlent de patrie, car
-- l'idée de patrie est sainte, comme l'idée de famille; ‘+4
+l'idée de patrie est sainte, comme l'idée de famille;
 mais que ce soit d'une patrie pacifique, comme d'une A « famille pacifique. De l'humanité à la patrie, de la patrie;
 à la famille, la solidarité va en grandissant, devenant
 de plus en plus étroite. Mais toujours qu'on enseigne le
@@ -1905,13 +1862,12 @@ En définitive, la guerre et l'organisation militaire de
 nos sociétés représentent une ancienne et peu respectable tradition. Elles font partie de ces résidus de bar-
 (à) Le grand Tolstoi, dans divers écrits, prétend que le
 seul moyen d'arrêter le crime de la guerre, cest que les conscrits
-des divers pays se refusent au service militaire. « L'Evangile et à
-VPhumanité défendent à Fhomme de chercher la mort de son frère.
+des divers pays se refusent au service militaire. « L'Evangile et l'humanité défendent à Fhomme de chercher la mort de son frère.
 Donc le jeune conscrit doit repousser l'arme qu'on lui met en
 main. Si, dans chaque nation, toutes les recrues prenaient ce
-parti, c'en serait fait de la guerre. » À
+parti, c'en serait fait de la guerre. »
 Assurément. Mais, même en supposant possible cette universelle
-résistance au service militaire, on peut se demander si elle est à
+résistance au service militaire, on peut se demander si elle est
 légitime. Quelle que soit mon opinion sur la guerre, je ne sais si
 mon devoir est de me révolter contre une loi, loi formelle que la
 majorité de mes concitoyens édicte, en m'imposant un devoir. ‘al
@@ -1923,30 +1879,27 @@ service par scrupule de conscience, est assez faible.:
 Peut-être quelque jour aurons-nous l'occasion de traiter ce redoutable problème de morale sociale. 1402
 
 barie que nous portons tous en nous; car une courte
-… distance de temps nous sépare des âges où l'homme
+distance de temps nous sépare des âges où l'homme
 était un animal féroce. Notre civilisation, qui a la
-…. guerre pour base, est donc encore très franchement
+guerre pour base, est donc encore très franchement
 barbare; et les efforts de tous les hommes qui pensent
 doivent tendre à la modifier.
-ù Certes le résultat final sera toujours le même; car il
-d…_ n'est pas douteux un seul instant que la guerre ne va
-pas continuer, pendant des siècles et des siècles, à entraver le progrès et le bonheur des hommes. Il est cer-
-. tain, et absolument certain, qu'un jour viendra où cette
+Certes le résultat final sera toujours le même; car il
+n'est pas douteux un seul instant que la guerre ne va
+pas continuer, pendant des siècles et des siècles, à entraver le progrès et le bonheur des hommes. Il est certain, et absolument certain, qu'un jour viendra où cette
 colossale absurdité deviendra impossible. Mais, si le
-résultat final doit être le même, le moment où ce résuitat sera atteint va être, suivant nos efforts, retardé ou
-‘#4 accéléré. Nous pouvons, en luttant pour la paix, pré-
-. server de la guerre une ou deux générations d'hommes.
+résultat final doit être le même, le moment où ce résultat sera atteint va être, suivant nos efforts, retardé ou
+accéléré. Nous pouvons, en luttant pour la paix, préserver de la guerre une ou deux générations d'hommes.
 C'est une très noble tâche, et il me semble que le
-moraliste et le philosophe ne puissent guère s'en propoDh ser de plus belle.
+moraliste et le philosophe ne puissent guère s'en proposer de plus belle.
 
 Notre catalogue analytique sommaire, notre pelil
-DE. index alphabétique provisoire du catalogue anaby1 tique sommaire; notre petite table analytique provi-
-: soire três sommaire de notre sixième série......... il
+DE. index alphabétique provisoire du catalogue analytique sommaire; notre petite table analytique provisoire très sommaire de notre sixième série......... il
 L'étude que l'on lire; la Revue philosophique.......
 Nous degons remercier... 4220600.
 
 Nous avons donné le bon à tirer après corrections
-\'A pour trois mille exemplaires de ce deuxième cahier le
+pour trois mille exemplaires de ce deuxième cahier le mardi 3 octobre igoo. Le gérant: Charles Péguy Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Suresnes. — Imprimei-ie Ernest Payen, i3, rue Piecre-Dupont. — 417
 
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 

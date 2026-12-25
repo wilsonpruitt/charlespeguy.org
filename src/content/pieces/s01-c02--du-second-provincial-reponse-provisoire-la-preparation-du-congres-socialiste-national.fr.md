@@ -78,13 +78,13 @@ idées, je le veux bien. Mais il n'est pas bon qu'elle
 déclare tout de suite et brutalement qu'elle (donne
 tort au Congrès, qui « a piétiné sur un de nos plus
 chers espoirs
-Il est plus mauvais encore que toutes ces attaques
+». Il est plus mauvais encore que toutes ces attaques
 contre le Congrès et que le Triomphe de la République et que l'affaire Liebknecht se résolvent en
 insinuations contre le parti guesdiste, et en assauts
 furieux ou en coups d'épingle irritants contre
 Guesde, Zévaès. Je ne les défends pas, ne veux
 pas les défendre, et n'ai pas à les défendre. Mais
-quoi riment ces attaques? Exposez vos idées personnelles sur la méthode, l'action, la doctrine ete.,
+à quoi riment ces attaques? Exposez vos idées personnelles sur la méthode, l'action, la doctrine etc.,
 et tâchez d'y gagner la masse des guesdistes. Si le
 Conseil national commet une faute de tactique,
 ayez une meilleure tactique. S'ils sont conduits par
@@ -99,7 +99,7 @@ personnelle amène aux antipathies irréconciliables,
 et aux divisions perpétuées. Vous arriveriez à une
 scission dans le Parti et à des luttes acharnées, ou
 bien, pis encore, vous formeriez un groupe aussi
-ixréductible qu'isolé. Que chacun combatte pour le
+irréductible qu'isolé. Que chacun combatte pour le
 socialisme, et toujours et exclusivement contre le
 capitalisme. N'est-ce pas la conduite de Jaurès, de
 Gérault et autres militants, qui ont nos convictions, notre désintéressement, et l'expérience de
@@ -109,10 +109,10 @@ longs.
 Pour terminer, une idée qui me passe par la tête
 il faudrait des brochures de propagande très
 courtes, il en faudrait des distributions gratuites
-des millions de citoyens. Pour cela une caisse de
+à des millions de citoyens. Pour cela une caisse de
 propagande alimentée par des souscriptions régulières et irrégulières. N'y aurait-il pas moyen de
 creuser cette idée? IL importe beaucoup de conquérir les bourgeois au socialisme, cela se fait de
-plus en plus; il importe surtout dele faire connaître
+plus en plus; il importe surtout de le faire connaître
 à des millions d'ouvriers et de paysans.
 
 [p. 4] Mon cher ami,
@@ -133,11 +133,11 @@ au Mouvement Socialiste; je n'ai donc jamais entendu
 instituer une concurrence économique ou intellectuelle
 entre Le Mouvement et les cahiers; je demande qu'on
 s'abonne au Mouvement et ensuite aux cahiers; si l'on
-ne peuts'abonner aux deux, je demande qu'on s'abonne
+ne peut s'abonner aux deux, je demande qu'on s'abonne
 au Mouvement et j'envoie quand même les cahiers.
 
 Le Mouvement est bon, et doit être continué, et j'espère, et je suis assuré qu'il progresse. Mais pourquoi
-vimaginer que je veux le remplacer, ou le doubler: il
+imaginer que je veux le remplacer, ou le doubler: il
 suffit de feuilleter le premier cahier pour s'apercevoir
 que non. C'est une idée ancienne et individualiste, il me
 semble, que de faire des revues séparément complètes
@@ -168,17 +168,16 @@ affaire on admet communément que l'on ne doit pas
 condamner un accusé avant de l'avoir entendu en sa
 défense.
 
-Ilne s'agit nullement de savoir ce que pense un camarade, parce qu'il a le loisir de penser beaucoup; il ne
+Il ne s'agit nullement de savoir ce que pense un camarade, parce qu'il a le loisir de penser beaucoup; il ne
 s'agit nullement de faculté: il s'agit d'écouter ce que
 dit un camarade qui, pour un an, s'est fait le loisir de
 faire imprimer la vérité. Une publication périodique
 
-[p. 6] peut présenter la vérité complémentaire. — Jereviendrai d'ailleurs sur cette question de la vérité.
+[p. 6] peut présenter la vérité complémentaire. — Je reviendrai d'ailleurs sur cette question de la vérité.
 Je reviendrai aussi sur les obligations des minorités.
 — Mais je ne parle au nom d'aucune minorité, au nom
 d'aucune majorité, au nom d'aucune unanimité, au nom
-d'aucun groupe, au nom d'aucune société, au nom d'au-
-cun parti. Pour un an je parle en mon nom: ai-je le
+d'aucun groupe, au nom d'aucune société, au nom d'aucun parti. Pour un an je parle en mon nom: ai-je le
 droit de le faire? c'est une question, à laquelle toi-même
 tu ne pourras donner de réponse qu'après que tu auras
 entendu mes raisons. Or, je ne pouvais te donner mes
@@ -189,18 +188,18 @@ organisations nationalement constituées. La résolution
 du Congrès n'a pas prononcé sur des raisons données
 un jugement, contestable ou incontestable: non, elle
 a défendu, interdit que l'on présentât même certaines
-raisons. Ayant à les présenter, je suis forcé de les présenter dans un cahier libre: car tu penses bien que jene
+raisons. Ayant à les présenter, je suis forcé de les présenter dans un cahier libre: car tu penses bien que je ne
 veux pas les présenter chez des bourgeois, même républicains.
 
 Je reviendrai, dans les mêmes conditions, sur les
 obligations du délégué envers les résolutions du Congrès.;
-Je ne te permets pas de supposer que toutes ces atlaques contre le Congrès et que le Triomphe de la République et que l'affaire Liebknecht soient présentés
-seule fin d'insinuer contre les guesdistes, insinuations
+Je ne te permets pas de supposer que toutes ces attaques contre le Congrès et que le Triomphe de la République et que l'affaire Liebknecht soient présentés
+à seule fin d'insinuer contre les guesdistes, insinuations
 contre le parti guesdiste et assauts furieux ou coups
 d'épingles irritants contre Zévaès et Guesde, J'admets
 seulement que tu constates, comme tu l'as fait très [p. 7] historiquement, que les premiers se résolvent dans les
 seconds. Je parle souvent des guesdistes, en particulier
-de Zévaëès et de Guesde, pour deux raisons: la première
+de Zévaès et de Guesde, pour deux raisons: la première
 est de mon institution même: je parle souvent d'eux
 parce que les périodiques autorisés n'en parlent pas
 selon toute la vérité; je fais donc l'appoint, le complément; je fais alors cette fonction complémentaire dont
@@ -216,14 +215,14 @@ libre, y compris les cahiers, dans l'ensemble des périodiques socialistes, soit
 occupent dans la réalité. Ce que je dis de la place est
 valable pour la nature et pour la qualité, ainsi de suite.
 
-est presque injurieux que tu aies supposer que
+Il est presque injurieux que tu aies pu supposer que
 j'aie choisi ou incliné les réalités pour y trouver le
 guesdisme. J'ai trouvé le guesdisme dans le socialisme
 comme j'ai trouvé le jésuitisme dans le catholicisme.
 On peut nier qu'il y soit ainsi. Je serai heureux de discuter les négations. Ce n'est pas de ma faute si j'ai vu
 les guesdistes au Congrès. Ce n'est pas de ma faute si
 Liebknecht a écrit dans une revue publique, — les revues étrangères sont tout de même publiques, et publiées, — qu'il était, — tu sais pourquoi, et comment,
-— contre les dreyfusards; ce n'estpas de ma faute si
+— contre les dreyfusards; ce n'est pas de ma faute si
 ensuite M. Marcel Hutin rapporte et publie, dans l'Écho
 
 [p. 8] de Paris, que Liebknecht lui a nommé « Guesde et.
@@ -243,7 +242,7 @@ directeur l'accepta, non sans quelque hésitation. Puis il
 
 eut de la peine, hésita encore, et très amicalement me
 
-dit: Ça va « bien, mais tout de même on ne peut pas
+dit: « Ça va « bien, mais tout de même on ne peut pas
 
 laisser le mot de guesdistes. Ils ne veulent pas qu'on les
 
@@ -272,11 +271,10 @@ non point parce qu'elle aurait été inexacte, comme on
 le doit, mais par une considération de parti. Mon compte
 
 [p. 9] rendu n'aurait donc pas été sincère, mais favorable
-quelques-uns. Et alors de quel droit, par quel privilège
+à quelques-uns. Et alors de quel droit, par quel privilège
 aurais-je été sincèrement sévère pour ce prêtre qui gesticulait, pour ce sous-oflicier qui posait? — Je pouvais,
 diras-tu, ne parler pas de cette affiche. — Mon compte
-rendu aurait donc été favorablement incomplet, c'est-à-
-dire inexact, c'est-à-dire faux. Et de quel droit, par quel
+rendu aurait donc été favorablement incomplet, c'est-à-dire inexact, c'est-à-dire faux. Et de quel droit, par quel
 privilège aurais-je vu pour la critiquer l'affiche des nationalistes, et n'aurais-je pas vu, pour la critiquer, l'affiche des guesdistes? Nous devons même aux nationalistes l'égalité de la justice et de la critique.
 
 Je n'insinue pas contre les guesdistes, que je ne confonds nullement avec le Parti ouvrier français. Quand
@@ -315,7 +313,7 @@ seront naturellement moins longs. — J'ai calculé mes
 devis de longueur à peu près pour le temps du provincial que je supposais: qui a moins de temps n'aura
 qu'à moins lire. — Je reviendrai sur la composition des
 
-Ton idée est bonne, et je travaille à la réaliser: car
+cahiers. Ton idée est bonne, et je travaille à la réaliser: car
 toutes les brochures de propagande qui ne seraient pas
 conformes à la vérité seraient des brochures de mauvaise propagande. Il ne suffit pas de prêcher: il faut
 d'abord savoir ce que l'on prêche; il ne suffit pas de
@@ -343,14 +341,12 @@ Que saurons-nous répondre à ces bonnes gens? Ironsnous enseigner plus savant q
 
 Il ne suflit pas de propager, propager. Nous devons
 faire attention à ce que nous propageons. Toute propagande qui n'est pas de vérité entière est mauvaise.
-L'étiquette ne suffit pas. Pendant les massacres d'Arménie un député socialiste allemand disait à un étuw
-
-diant français: (Nous ne nous sommes pas emballés
+L'étiquette ne suffit pas. Pendant les massacres d'Arménie un député socialiste allemand disait à un étudiant français: « Nous ne nous sommes pas emballés
 dans toute cette affaire comme les députés français;
 nous étions mieux informés: nous savions, nous, que.
 c'étaient les Arméniens qui étaient les capitalistes.
 
-[p. 13] DU CONGRES SOCIALISTE NATIONAL »
+» [p. 13] DU CONGRES SOCIALISTE NATIONAL »
 
 Jaurès et beaucoup de bons socialistes recommandaient depuis longtemps l'unité socialiste comme étant
 la condition nécessaire de l'action complète. Ainsi dans
@@ -387,7 +383,7 @@ erreurs les plus redoutables s'ils ne peuvent être en contact permanent avec to
 
 Or cela sera impossible tant que celui-ci ne sera pas organisé et unifié.
 
-Les Fédérations socialistes du Doubs, du Haut-Rhin, -
+Les Fédérations socialistes du Doubs, du Haut-Rhin,
 du Jura, de l'Ain et de la Côte-d'Or, qui devaient
 exercer au Congrès même une si importante et si heureuse influence, envoyèrent ou traitèrent la question
 d'envoyer au citoyen Dubreuilh, secrétaire du Comité
@@ -434,7 +430,7 @@ singulières alliances, parce que nous les croyons contraires
 aux principes essentiels de notre parti.
 
 Les élections sénatoriales sont aussi Le sujet des interprétations les plus contraires. Et la part que le socialisme
-prend dans les pouvoirs publics de la République bourgeoise n'est pas décidée d'une facon uniforme dans lesprit
+prend dans les pouvoirs publics de la République bourgeoise n'est pas décidée d'une façon uniforme dans lesprit
 de chaque socialiste.
 
 Elle varie selon les latitudes et selon les nécessités de
@@ -493,8 +489,7 @@ la France ouvrière et socialiste
 Citoyens,
 
 En sortant du groupe dit d'Union socialiste de la
-Chambre, qui venait de fournir un gouvernant à la Ré-
-publique bourgeoise, les représentants de la France
+Chambre, qui venait de fournir un gouvernant à la République bourgeoise, les représentants de la France
 ouvrière et socialiste organisée n'ont pas obéi à un
 simple mouvement de colère, pas plus qu'ils n'ont entendu
 limiter à la protestation d'un moment leur action commune.
@@ -513,7 +508,7 @@ accord entre ceux qui avaient compromis l'honneur et
 les intérêts du socialisme et ceux qui ont charge de les
 défendre.
 
-La Petite République datant du lendemain et non du jour où
+(1) La Petite République datant du lendemain et non du jour où
 elle paraît.
 
 [p. 18] Le parti socialiste, parti de classe, ne saurait être ou
@@ -526,7 +521,7 @@ nous devons rester, n'envoyant des nôtres dans le Parlement et autres assemblé
 représentations politiques.
 
 C'est dans cet esprit que, depuis un siècle, c'est sur
-ce terrain que, depuis la Commune notamment, s'organisent et agisseni les classes ouvrières des Deux Mondes
+ce terrain que, depuis la Commune notamment, s'organisent et agissent les classes ouvrières des Deux Mondes
 en un grand parti international, dont nous eussions été
 indignes et qui eût pu justement nous accuser de désertion, si, sur le champ de bataille national dont nous
 sommes responsables, nous n'avions maintenu la tactique en dehors de laquelle il n'y a pas de victoire possible,
@@ -552,7 +547,7 @@ La Commission administrative :
 
 Allard, député du Var ; Argyriadès ; Eugène Baudex; J.-L. Breton, député du Cher; Cal- MELs; Chauvière, député de la Seine; Coûtant, député de la Seine ; Louis Durïieuilh ; Ebers ; Pierre Forest; AllDert Goullé ; Gu yot ; E. Landrix, conseiller municipal de Paris; H. Le Page; St. Létang, député de l'AUier; Léon Martin; Paquier; Louis Parassols; Henri Place; Eugène Bestiaux; Maxence RoLDES ; Marcel Sembat, député de la Seine ;
 
-[p. 20] Eugène Tomas, conseiller général de la Seine;
+[p. 20] Eugène Thomas, conseiller général de la Seine;
 Edouard VAILLANT, député de la Seine; WazTER, député de la Seine.
 Pour L'ALLIANCE COMMUNISTE RÉVOLUTIONNAIRE
 Les secrétaires et les élus
@@ -569,10 +564,10 @@ amère, brutale, offensante, de la lutte que nous soutenons ici depuis quinze mo
 
 Ce n'est pas seulement sur la constitution du ministère que porte leur arrêt. L'incident Galliffet n'est qu'une
 occasion et un prétexte. Sur ce point, nous démontrerons sans peine que la crise récente, qui pourra pour le
-socialismé avoir les résultats les plus féconds, aurait eu
+socialisme avoir les résultats les plus féconds, aurait eu
 une marche bien meilleure si ceux qui nous accusent ne
 s'étaient pas opposés sourdement depuis une année
-l'unité socialiste, à l'organisation d'ensemble de notre
+à l'unité socialiste, à l'organisation d'ensemble de notre
 parti. Mais la condamnation qu'ils portent contre nous
 va bien au delà de la crise ministérielle et remonte bien
 plus haut.
@@ -632,9 +627,9 @@ Dès lors, il serait puéril d'attendre de la classe en
 possession qu'elle se dépouille elle-même de son privilège, qu'elle renonce spontanément à ce qu'elle considère
 comme son droit. Elle pourra, ou par philanthropie, ou
 
-- sous la pression des événements, consentir telle ou telle
+sous la pression des événements, consentir telle ou telle
 réforme, tel ou tel sacrifice, mais quand il faudra « faire
-le saut franchir le pas décisif, passer du système
+le saut », franchir le pas décisif, passer du système
 capitaliste au système communiste, elle résistera de
 toutes ses forces. C'est donc de lui-même que le prolétariat doit attendre le salut: il ne doit être une annexe,
 une dépendance d'aucun parti bourgeois; il doit se
@@ -647,7 +642,7 @@ et les jours qui suivront bien d'autres questions encore
 
 [p. 24] révolutionnairement en parti de classe, va
 se désintéresser de toutes les agitations du milieu capitaliste et
-bourgeois? Est-ce qu'il va dire: &IÏl y a des questions
+bourgeois? Est-ce qu'il va dire: « Il y a des questions
 qui ne me regardent pas. La question Dreyfus est hors
 de ma sphère. Que l'État-Major ait condamné et torturé
 un innocent, qu'il ait accumulé, pour le perdre, les faux,
@@ -676,7 +671,7 @@ autour d'un homme accablé par la puissance des bourreaux conjurés une bataille
 regarde pas les autres se battre: il se bat lui-même.
 Nous qui voulons détruire tous les parasitismes, nous
 [p. 25] ne voulons pas être les parasites des vérités trouvées
-par d'autres. Il nous plait, pour l'honneur du prolétariat
+par d'autres. Il nous plaît, pour l'honneur du prolétariat
 et pour sa force de Révolution, qu'il ait par ses militants
 découvert et dénoncé lui-même les faux de l'État-Major,
 les crimes de la Haute Armée; il nous plaît qu'il ait
@@ -699,7 +694,7 @@ possible la libération d'un innocent écrasé par toutes
 les forces de mensonge: nul ne peut ravir ce titre au
 Parti de la Révolution.
 
-! le beau système d'équilibre et d'abstention qu'on
+Ah ! le beau système d'équilibre et d'abstention qu'on
 nous prêchait entre les diverses fractions bourgeoises!
 Je prouverai sans peine à Vaillant et à Guesde, qui se
 réclament de Marx, qu'ils sont en opposition violente
@@ -712,18 +707,18 @@ manifeste, Guesde et Vaillant, sans qu'ils l'aient voulu,
 mais par la force même des choses, travaillent contre
 la libération de Dreyfus.
 On voit, par les discours de Déroulède, par les articles
-de Barrès, par les manœuvres de Quesnay, de Thiébaud,
+de Barrés, parles manœuvres de Quesnay, de Thiébaud,
 du Père Dulac, que l'abominable réaction militariste
 et jésuitique n'a pas perdu tout espoir d'obtenir des
 juges de Rennes la condamnation de l'innocent. On
 leur dit: « Ou Dreyfus ou les grands chefs. Aurez-vous
 l'audace, pour sauver ce juif, de perdre Mercier, Billot,
-Boisdeftre, Pellieux, Gonse, du Paty, Chanoiïne, Cavaignac, Zurlinden? » Et on leur murmurera demain
+Boisdeftre, Pellieux, Gonse, du Paty, Chanoine, Cavaignac, Zurlinden? » Et on leur murmurera demain
 l'oreille: « Que craignez-vous? Le soulèvement des
 consciences? Le cri d'horreur du peuple? Mais vous
 voyez bien que les socialistes se désintéressent de
 Dreyfus et du procès. Ils disent bien haut qu'en les
-mêlant à cette affaire on leur a fait jouer un rôle de -
+mêlant à cette affaire on leur a fait jouer un rôle de
 dupes. Donc, rien à craindre, les bons amis, et votre
 coup passera en douceur. »
 Mais nous prévenons les faussaires, les traîtres, les
@@ -735,7 +730,7 @@ plus forte que tous les manifestes, aujourd'hui comme
 il y a dix mois.
 Quant à nous, il est cruel assurément que les mêmes
 hommes qui nous ont livrés depuis un an sans défense
-la bande des loups nationalistes et qui nous ont laissé
+à la bande des loups nationalistes et qui nous ont laissé
 porter le poids du combat, des injures et des haines,
 [p. 27] essaient maintenant d'exploiter l'incident Galliffet pour
 nous accabler. Mais si cet excès d'injustice nous révolte,
@@ -748,7 +743,7 @@ crier aux généraux et aux juges qu'ils sont des bourreaux et des infâmes. Et 
 fiers de leur belle inaction révolutionnaire, auraient
 encore tout le loisir de nous reprocher « nos compromissions bourgeoises ».
 
-demain, pour la suite du débat, jusqu'à ce que nous
+A demain, pour la suite du débat, jusqu'à ce que nous
 puissions nous expliquer avec nos accusateurs devant
 notre juge suprême, devant le parti socialiste tout enLier, réuni en un Congrès national pour dégager sa méthode, préciser sa tactique, organiser son unité et
 apaiser de sa volonté souveraine les discordes des
@@ -766,8 +761,8 @@ que je trouve injuste envers vous et vos amis.
 
 Recevez l'expression de mes sentiments affectueux.
 
-[p. 28] Au ciloyen secrétaire, pour l'intérieur, du Parti
-Mon cher Guesde,
+[p. 28] Au citoyen secrétaire, pour l'intérieur, du Parti
+ouvrier français Mon cher Guesde,
 
 Retenu chez moi par la maladie, je n'ai pu, à mon grand
 regret, me trouver mardi soir au Conseil national, où, si
@@ -791,7 +786,7 @@ cas de conspiration et de tentative de coup d'État de la part
 du massacreur de Mai, il fût encore possible au Parti ouvrier
 de rallier tous les socialistes autour du drapeau.
 
-Ce devoir une fois accompli, il fallait éviter tout reproche ettoute attaque à des hommes qui ont accepté notre
+Ce devoir une fois accompli, il fallait éviter tout reproche et toute attaque à des hommes qui ont accepté notre
 doctrine, et dont la tactique seule ne peut plus être approuvée par nous. Si l'avenir nous donne raison, je veux
 pouvoir tendre une main fraternelle à ceux qui auront pu
 se tromper sur les moyens à employer pour atteindre le but
@@ -863,7 +858,7 @@ faux-fuyants; et sa parole généreuse et forte, toute
 nourrie de doctrine socialiste et animée de passion
 révolutionnaire, a un moment ébranlé la circonscription.
 C'est avec la même puissance de pensée et de combat
-résurrection de la classe ouvrière couchée depuis vingt
+qu'au Creusot, à Montceau-les-Mines, il a aidé à la résurrection de la classe ouvrière couchée depuis vingt
 
 ans dans sa servitude comme en un tombeau. Nous
 vivions, nous vivons encore en communauté absolue de
@@ -884,12 +879,12 @@ Le citoyen Thomas, conseiller général, a pris la
 parole: il a constaté la force croissante du socialisme
 qui obligeait la République bourgeoise elle-même, aux
 heures de péril, à faire appel à l'énergie socialiste.
-m'a dit, avec une haute sagesse, qu'au lendemain de la
+Il m'a dit, avec une haute sagesse, qu'au lendemain de la
 constitution du ministère, il avait convoqué les militants pour qu'on se gardât de céder à des idées irréfléchies, et il était troublé par la complexité du problème.
 
 [p. 32] Coutant, qui présidait, s'est écrié en terminant:
 « Maintenant, j'ai une déclaration à faire. Je tiens à
-rappeler à Jaurès un souvenir. y a un an, je l'ai rencontré sur le boulevard Saint-Germain. Il parlé de
+rappeler à Jaurès un souvenir. Il y a un an, je l'ai rencontré sur le boulevard Saint-Germain. Il m'a parlé de
 l'affaire Dreyfus: il m'a dit que Dreyfus était innocent,
 et que les crimes de l'État-Major, quand on les aurait
 expliqués à la France, hâteraient le discrédit du militarisme. Je ne le croyais pas alors. Aujourd'hui, je le
@@ -932,12 +927,12 @@ politique leur apparaissait comme une force socialiste
 et révolutionnaire nouvelle, que Pédron et Zévaès nous
 appelaient. J'y suis allé avec Gérault-Richard, et maintenant nous publions le nom de Pédron et celui de
 Zévaès au bas du manifeste qui nous outrage, en nous
-accusant d'avoir « depuis longtemps par une politique « prétendue socialiste « dupé » le prolétariat.
+accusant d'avoir « depuis longtemps », par une politique « prétendue socialiste », « dupé » le prolétariat.
 
-Encore une fois, quel est ce mystère et quand done la
+Encore une fois, quel est ce mystère et quand donc la
 conscience de notre parti, évidemment troublée par des
 manœuvres de groupes, retrouvera-t-elle, au plein jour
-de l'anité socialiste, sa droiture et sa loyauté?
+de l'unité socialiste, sa droiture et sa loyauté?
 
 Je fais appel aux 86 groupes des Bouches-du-Rhône,
 
@@ -988,7 +983,7 @@ scrupule en se persuadant que ce qu'on leur demande
 est peu de chose. Ils s'acquittent d'un manifeste comme
 d'une corvée; et ils n'ont pas l'air de prendre au sérieux
 les coups empoisonnés que, sous leur nom, on porte
-d'autres militants.
+à d'autres militants.
 
 Mais ce double jeu ne peut durer sans flétrir la dignité
 des uns et des autres. Ou vous nous estimez et il ne
@@ -1019,7 +1014,7 @@ ouvriers formaient la plus grande partie du public. L'assemblée me donnait la p
 
 qu'on puisse donner à un militant en me donnant la
 présidence d'honneur de moitié avec Zola. La réunion
-enthousiaste acclamait de Pressensé, et « le culte dreyfusiste comme disent nos adversaires, se célébrait
+enthousiaste acclamait de Pressensé, et « le culte dreyfusiste », comme disent nos adversaires, se célébrait
 avec un éclat extraordinaire dans l'Église même de
 Guesde, à la minute exacte où Guesde lui-même nous
 jetait le plus violent anathème et le plus intolérable
@@ -1033,7 +1028,7 @@ organisations elles-mêmes prouvent que les organisations particulières sont de
 avec autorité la méthode du parti, son intérêt et son
 
 [p. 37] devoir. C'est donc le parti tout entier qui doit être consulté; là nous nous heurterons, nous lutterons face
-face; nous ne nous frapperons pas, sournoisement, de
+à face; nous ne nous frapperons pas, sournoisement, de
 condamnations aiguisées dans un coin obscur. Et, après
 des discussions, même violentes, même brutales, nous
 serons tous apaisés et disciplinés par la volonté générale
@@ -1052,7 +1047,7 @@ a voté la moitié du groupe de Guesde, contre lequel n'a
 osé voter aucun élu du groupe Vaillant.
 
 Mais si on nous traite en indignes, que ce soit tout
-fait. Nous ne voulons pas être la pêche tarée qu'on
+à fait. Nous ne voulons pas être la pêche tarée qu'on
 laisse à l'étalage en cachant la tare. Quand des groupes
 appartenant aux organisations qui nous flétrissent nous
 appelleront, nous les prévenons loyalement que nous
@@ -1093,25 +1088,23 @@ trouver des socialistes révolutionnaires qui veulent sincèrement, comme nous, 
 
 Mais, en tout cas, il ne dépendra pas des grands accusateurs, qui nous flétrissent à l'improviste, d'arrêter la
 
-ent
-
 [p. 39] propagande socialiste des excommuniés. Ils l'organiseront sur d'autres bases, et voilà tout.
 
 Quels que soient leurs immenses services, quelle que
 soit leur autorité, Guesde et Vaillant ne peuvent plus
-eux seuls chasser du socialisme et de l'action qui il leur
+à eux seuls chasser du socialisme et de l'action qui il leur
 plaît. Eux-mêmes, par leurs longs efforts, ont fait du
 socialisme un domaine trop vaste pour qu'ils puissent
 l'occuper souverainement et le gouverner en maîtres. De
 même que la propriété individuelle et la propriété corporative doivent se transformer en propriété sociale, le
-socialisme cesser d'être la propriété individuelle des
+socialisme va cesser d'être la propriété individuelle des
 chefs de groupes ou même la propriété corporative des
 
-Il devenir la propriété commune de tout le parti,
+groupes eux-mêmes. Il va devenir la propriété commune de tout le parti,
 de tout le prolétariat militant. Avant de socialiser tout
 le reste, le socialisme doit, lui-même, être socialisé.
 
-Mais j'ai encore beaucoup beaucoup à dire surla
+Mais j'ai encore beaucoup et beaucoup à dire sur la
 crise. À demain.
 
 La Petite République du lundi 17 publiait l'article
@@ -1154,14 +1147,14 @@ délégation aux assises de son parti.
 — Eh bien, adieu notre beau parti ouvrier lillois,
 répondit-il. Ce sera sa mort.
 
-— Vous le demandez. Vous savez bien pourtant
+— Sa mort? Pourquoi? — Vous le demandez. Vous savez bien pourtant
 qu'ici, comme en nombre d'endroits, nous n'avons conquis le pouvoir municipal que grâce à l'entente, non
-avec d'autres fractions socialistes, mais avec une fraction simplement républicaine. Si l'on nous force à -
+avec d'autres fractions socialistes, mais avec une fraction simplement républicaine. Si l'on nous force à
 
 [p. 41] rompre avec des socialistes, parce qu'ils partagent le
 pouvoir avec des non-socialistes, c'est pour nous un
 devoir de conscience de rompre ici avec les radicaux.
-Eh bien, voilà tout, nous rendrons la maïrie lilloise aux
+Eh bien, voilà tout, nous rendrons la mairie lilloise aux
 réactionnaires, qui sont ici une forte minorité.
 
 Je fus cruel jusqu'à la férocité
@@ -1177,7 +1170,7 @@ camarade. Et vous le savez bien. Les pierres, à Lille, se
 soulèveraient d'elles-mêmes. Écoutez plutôt ce que crie
 la foule.
 
-ce moment passaient des citoyens qui se rendaient
+A ce moment passaient des citoyens qui se rendaient
 au meeting de l'Hippodrome, au cri de: A bas la
 calotte !
 
@@ -1199,7 +1192,7 @@ harmonie formidable. C'est l'Internationale qu'on chante
 dans l'immense salle, le chant de ralliement du Parti
 ouvrier. Le manifeste en main, les socialistes vont nous
 imposer silence, nous rappeler à la « politique de
-classe nous chasser comme indignes.
+classe », nous chasser comme indignes.
 
 Nous entrons. Une immense acclamation part de six
 mille poitrines et se prolonge pendant cinq minutes au
@@ -1215,9 +1208,9 @@ Bien, me dis-je, Pressensé est un nouveau, on lui fait
 grâce. Quillard est un révolutionnaire non encadré; en
 l'applaudissant, on remplit un devoir de courtoisie envers un invité. Mais moi, qui suis un chevronné de la
 Sociale, et qui ai travaillé activement et publiquement
-aux « compromissions » et aux « déviations mon
+aux « compromissions » et aux « déviations », mon
 compte va être bon.
-Et, ma foi, sans modestie, c'estmon compte de bravos
+Et, ma foi, sans modestie, c'est mon compte de bravos
 qui a été bon. J'en ai même eu plus que mon mérite.
 Pourquoi? Parce que je ne pouvais prononcer le nom
 de Jaurès sans être interrompu par les applaudissements, et que quand j'ai prononcé celui de Millerand,
@@ -1258,8 +1251,7 @@ et pour une œuvre déterminée, répondre à l'appel des
 partis bourgeois et s'associer à eux pour un acte gouvernemental, ou bien le parti doit-il toujours refuser une
 
 [p. 44] participation directe à l'action gouvernementale? »
-le socialisme allemand et le socialisme belge résou- à
-draient le problème avec maturité et avec ensemble. Il
+le socialisme allemand et le socialisme belge résoudraient le problème avec maturité et avec ensemble. Il
 serait mis à l'ordre du jour de la presse, discuté en tout
 sens et avec une liberté entière par les journaux du
 parti; il serait discuté contradictoirement dans les
@@ -1271,7 +1263,7 @@ dans l'action, et se conformerait à la règle adoptée par
 le Congrès; mais elle garderait toujours le droit d'en
 demander la modification au Congrès suivant. Voilà la
 pratique des partis organisés.
-à Ici, nous n'avons aucune discussion théorique sérieuse;
+Ici, nous n'avons aucune discussion théorique sérieuse;
 il n'est procédé à aucun examen d'ensemble des problèmes; les groupes hostiles les tranchent en quelques
 phrases sommaires, au hasard de leurs rivalités.
 La question n'est pas aussi simple que paraissent le
@@ -1281,7 +1273,7 @@ cartels électoraux: plusieurs élus de leur groupe n'ont
 précise, avec les partis radicaux. Si Guesde et Vaillant
 le contestaient, je multiplierais les exemples.
 
-admettent aussi ce que j'appellerai les cartels parlementaires. Quand on a pu croire que la démission
+Ils admettent aussi ce que j'appellerai les cartels parlementaires. Quand on a pu croire que la démission
 inconstitutionnelle du général Chanoïne, trahissant le
 ministère Brisson à la Chambre même en plein combat,
 se rattachait à un plan d'insurrection militaire et de
@@ -1308,7 +1300,7 @@ de défense républicaine, ‘où les républicains socialistes
 siégeaient à côté des républicains bourgeois, devint le
 gouvernement effectif.
 
-la fois de puissance et d'imprévu: il s'est formé un véritable cartel révolutionnaire des socialistes, des libéraux
+En Belgique, il y a eu un phénomène extraordinaire à la fois de puissance et d'imprévu: il s'est formé un véritable cartel révolutionnaire des socialistes, des libéraux
 bourgeois, et des démocrates chrétiens des Flandres,
 conduits par l'abbé Daëns. Je dis révolutionnaire: car
 si le ministère clérical Vandenpeereboom commettait le
@@ -1383,7 +1375,7 @@ Tant de forces réactionnaires et révolutionnaires
 
 [p. 48] étaient accumulées dans ces journées de crise qu'un
 incident de hasard aurait déchaîné des mouvements
-fanatique ou un soudoyé avait frappé mortellement, ce
+incalculables. Si un nationaliste ou un royaliste, si un fanatique ou un soudoyé avait frappé mortellement, ce
 jour-là, M. Loubet, ce n'est pas le fourbe Dupuy qu'on
 eût laissé rentrer en maître à Paris. La réaction nationaliste et la Révolution se seraient disputé l'Élysée et
 Paris. Quel est celui des signataires du manifeste qui
@@ -1391,7 +1383,7 @@ peut dire avec assurance que ce jour-là il n'aurait pas
 accepté, pour sauver la République et maintenir ouverte
 la route au socialisme, la collaboration gouvernementale
 des socialistes révolutionnaires et de la bourgeoisie
-- républicaine ?
+républicaine ?
 Je me garderai bien de forcer ou de fausser par des
 citations partielles la pensée de nos camarades du
 dehors, et j'ai hâte de dire que le journal socialiste et
@@ -1437,7 +1429,7 @@ Nous le devons d'autant plus que cette question de
 méthode commence à se poser devant le socialisme
 international. Et je ne serais point surpris qu'à propos
 des moyens d''émancipation de la classe ouvrière, elle
-fat soulevée devant le Congrès international de Paris
+fût soulevée devant le Congrès international de Paris
 de 1900. La France ouvrière et socialiste se résignerat-elle à n'avoir là-dessus que des opinions improvisées
 ou contradictoires? Il faut que nous organisions [p. 50] nationalement le parti socialiste pour pouvoir prendre part
 
@@ -1454,13 +1446,13 @@ Le même jour, Gérault-Richard signalait l'excellent
 accueil fait au manifeste par toute la presse antisémite
 et le journal en donnait des citations intéressantes.
 
-Dans Petite République du mardi 18, Jaurès continuait sa réponse
+Dans la Petite République du mardi 18, Jaurès continuait sa réponse
 
 J'ai reçu du citoyen Paul Lafargue l'intéressante lettre
 suivante
 juillet 1899,
 
-Comme signataire et un des trois rédacteurs du manifeste,
+Cher citoyen Jaurès, Comme signataire et un des trois rédacteurs du manifeste,
 je tiens à vous déclarer que vous vous méprenez entièrement sur son sens: vous n'y voyez qu'une question personnelle, tandis que nous n'avons été préoccupés que de la
 nouvelle voie ministérielle, dans laquelle on veut engager
 le Parti; cette tactique est pour nous une compromission et
@@ -1478,7 +1470,7 @@ trop personnelle pour Dreyfus, dont vous avez été l'avocat
 le plus habile et le plus entraînant; mais nous avons été
 heureux de voir les bourgeois dreyfusards et antidreyfusards étaler devant Je public les infamies du militarisme et
 de la magistrature, et, selon nous, le rôle de socialiste était
-deretourner ces scandaleuses révélations contre la classe
+de retourner ces scandaleuses révélations contre la classe
 capitaliste, qui tolère et étaye sa dictature sur ces deux
 organismes.
 
@@ -1537,14 +1529,14 @@ justice partielle afin d'en dégager avec toute leur puissance les conséquences
 modeste action dans l'agitation bourgeoise.
 
 L'épisode conté à Paul Lafargue est certainement véridique.
-doit s'agir simplement d'un autre camarade du Parti ouvrier francais.
+Il doit s'agir simplement d'un autre camarade du Parti ouvrier français.
 
 Gabriel BERTRAND
 
 La Petite République du jeudi 20 publia cette rectification
 de M. Gabriel Monod:
 
-.. Or, non seulement je n'ai jamais présidé de réunion publique ni -
+.. Or, non seulement je n'ai jamais présidé de réunion publique ni
 privée, et je n'ai même pris part à aucune réunion publique, mais
 l'opinion qu'on m'accuse de n'avoir pas laissé mettre au voix est
 précisément la mienne.
@@ -1553,7 +1545,7 @@ précisément la mienne.
 M. Trarieux et M. Yves Guyot? Ce n'est pas d'eux
 assurément que le manifeste parle, quand il dénonce
 « les prétendus socialistes » qui « depuis trop longtemps » essaient de substituer une politique nouvelle
-la politique de classe.
+à la politique de classe.
 
 Quand on connaît la sourde campagne menée contre
 nous depuis un an, à propos de l'affaire Dreyfus, par
@@ -1569,7 +1561,7 @@ n'est possible que par un Congrès général du Parti où
 chacun exprimera sa pensée tout entière et se soumettra ensuite, fièrement, aux décisions réfléchies du
 socialisme unifié.
 
-Carnaud, un des « signataires a bien compris
+Carnaud, un des « signataires », a bien compris
 comme nous, puisque, dans la lettre qu'il m'adresse, il
 déplore les passages du manifeste offensants pour nous.
 Ainsi l'ont compris aussi nos amis du Parti ouvrier du
@@ -1580,7 +1572,7 @@ unanime à blâmer énergiquement le manifeste.
 
 Et si je voulais, hélas! compléter ce tableau, je dirais
 que plusieurs des signataires ont écrit directement
-Millerand lui-même pour désavouer le document et le
+à Millerand lui-même pour désavouer le document et le
 féliciter d'avoir accepté l'œuvre de combat républicain
 dans l'intérêt du socialisme.
 
@@ -1599,7 +1591,7 @@ mouvement des esprits et des choses.
 Lafargue en revient à cette chimérique tactique d'immobilité contemplative; il fallait laisser les deux fractions bourgeoises se battre, et ramasser les vérités
 qu'elles laissaient tomber au cours de la lutte, comme
 les malins ramassent dans la rue les pièces blanches
-tombées de la poche de gens quise battent. Nous, cela
+tombées de la poche de gens qui se battent. Nous, cela
 ne nous suffit pas, et nous voulons « fouiller les poches ».
 Lafargue est-il bien sûr d'ailleurs que les diverses fractions bourgeoises auraient ainsi laissé tomber sans que
 nous nous en mêlions toutes les vérités utiles?
@@ -1611,11 +1603,11 @@ toute l'enquête de la chambre criminelle, qui a mis à nu
 [p. 55] tant de plaies, aurait été impossible ou anéantie si le.
 parti socialiste, agissant en révolutionnaire, n'avait fait
 équilibre à la démagogie antisémite et césarienne? Des
-! deux fractions bourgeoises la républicaine était de beaucoup la plus faible. Dès le premier jour, elle eût été as_ sommée par la coalition des curés, des soudards, des
+deux fractions bourgeoises la républicaine était de beaucoup la plus faible. Dès le premier jour, elle eût été as_ sommée par la coalition des curés, des soudards, des
 modérés mélinistes, des antisémites, des radicaux militaristes, si le parti socialiste n'avait donné de plein
 cœur dans la bataille. Et Lafargue ne pourrait élever un
 trophée socialiste avec les armes brisées des deux clans.
-Le clan républicain bourgeois eût été écrasé dès la premièreminute, et la République elle-même eûtété en péril.
+Le clan républicain bourgeois eût été écrasé dès la première minute, et la République elle-même eûtété en péril.
 Sur la question ministérielle, Lafargue me dit que
 ses amis et lui sont prêts à discuter avec nous. À la
 bonne heure, et nous acceptons de grand cœur, Mais
@@ -1690,7 +1682,7 @@ se composerait ce cahier. Première partie: attaque soudaine et précautionneuse
 
 [p. 58] chefs aux principaux hommes libres; riposte ferme,
 
-défense et contre-attaque mesurée des hommes librès
+défense et contre-attaque mesurée des hommes libres
 aux manifestants; intervention générale des amis et
 des camarades; conversation générale et de plus en
 plus broussailleuse. Deuxième partie: le peuple silencieux longtemps et indéfiniment patient des simples
@@ -1733,7 +1725,7 @@ la fin de la première partie, la deuxième et la troisième: ces personnalités
 beaucoup plus urgentes que ne le sera jamais la publication de vos cahiers.
 
 — Je ne savais pas, citoyen, que mon cahier manqué
-füt une image ainsi fidèle de la réalité. Vous croyez
+fût une image ainsi fidèle de la réalité. Vous croyez
 qu'en me laissant envahir par les personnalités je me
 suis, sans le faire exprès, conformé au seul modèle que
 je me sois jamais proposé. Maïs la question que je vous
@@ -1792,7 +1784,7 @@ faire de personnalités et conformaient bonnement leur
 conduite à leur parole: on avait beau les attaquer personnellement, sans doute ils se défendaient personnellement, mais ils ne contre-attaquaient jamais personnellement. Quand je me comparais à ces derniers, — comment en effet se donner les références morales nécessaires à la conduite si l'on ne se compare pas? — il
 m'apparaissait que j'étais laid en comparaison d'eux
 ils étaient évidemment, franchement bons. Mais cette
-constatation ne me suflisait pas, car je savais par une
+constatation ne me suffisait pas, car je savais par une
 expérience douloureuse qu'il ne suffit pas qu'une action
 ait une apparence ou même une évidence première belle
 pour qu'elle soit morale; souvent une action belle emporte avec soi des corollaires ou des conséquences inaperçues, mais inséparables, et immorales; inversement
@@ -1846,7 +1838,7 @@ vous m'avez posée.
 — Pourtant, citoyen docteur, au moment où je vous
 lai posée il me semblait bien qu'elle avait un sens. Dans
 toutes les discussions publiques, aussitôt qu'on réplique
-à un orateur: « vous faites des personnalités ou
+à un orateur: « vous faites des personnalités », ou
 bien: « ne faites pas de personnalités l'orateur se
 tait et s'excuse; il recommencera l'instant d'après, mais,
 sur le moment, il croit devoir faire cette concession,
@@ -1857,7 +1849,7 @@ les discussions les moins nombreuses, toujours l'interlocuteur s'arrête à ce r
 Depuis que j'assiste aux discussions publiques, privées,
 et mi-parties, je n'ai jamais entendu un seul citoyen
 répondre à l'interrupteur: « Parfaitement, monsieur, je
-fais des personnalités, parce que je dois faire ici des personnalités. » Non, toujours des excuses, des balbutiements, des reconnaïissantes, des promesses de ne pas
+fais des personnalités, parce que je dois faire ici des personnalités. » Non, toujours des excuses, des balbutiements, des reconnaissances, des promesses de ne pas
 recommencer, tenues ou non tenues, selon les caractères et selon les occasions. Si donc nous concluons que
 nous avons le droit, et que nous avons le devoir de
 faire des personnalités, dans l'ordre de la connaissance,
@@ -1869,18 +1861,18 @@ qui font des personnalités, qui mangent des personnalités, qui nourrissent des
 l'avoueront jamais. Souvent ils n'osent pas se l'avouer
 à eux-mêmes.
 
-—Jepréfère n'avoirpas ces derniers avec moi, répondit
+— Je préfère n'avoirpas ces derniers avec moi, répondit
 le docteur. Mais vous ne m'effrayez pas en me déclarant
 que nous n'aurons jamais personne avec nous. Moi non
 plus je n'ai pas l'orgueil du troupeau: je ressemble ici
 au vénéré doyen. Je ne suis pas même épouvanté à l'idée que l'on pourrait me mettre en interdit, car il
-bien longtemps que je suis un hérétique: j'étais élève
+y a bien longtemps que je suis un hérétique: j'étais élève
 au lycée, en seconde, quand je fus hérétique, et encore
 je ne sais pas si c'était mon commencement: les taupins
 et les cornichons, — c'est ainsi que l'on nommait ceux
 de nos camarades, plus glorieux et plus courageux
 que nous, qui préparaient les concours d'entrée
-l'École Polytechnique et à l'École spéciale militaire de
+à l'École Polytechnique et à l'École spéciale militaire de
 Saint-Cyr, — voulurent me mettre en quarantaine: je
 m'étais vivement insurgé contre la prétention qu'ils
 avaient de régenter la cour des grands, où je venais
@@ -1899,10 +1891,10 @@ interdit, mais assurément ce ne fut pas la dernière; et si
 jamais un Comité général me met en interdit parce que
 j'aurai fait des personnalités, dans l'ordre de la connaissance, croyez bien que cette fois là ne sera pas encore la dernière; je me suis insurgé contre toutes les
 brimades et tous les canulars et toutes ces vieilles institutions par lesquelles un certain contingent d'autoritaires en nom collectif imposent ou veulent imposer
-quelques libres individus la marque de la supériorité
+à quelques libres individus la marque de la supériorité
 commune; il ne faut pas n'en conter sur l'utilité de ces
 institutions pour assouplir les caractères et pour adoucir les mœurs; c'est au régiment que j'ai le moins eu
-m'insurger contre ces brimades; je ne sais si j'ai eu le
+à m'insurger contre ces brimades; je ne sais si j'ai eu le
 bonheur de tomber sur une compagnie ou sur un bataillon ou dans un régiment mieux recruté; sinon je proposerais cette simple explication, que les régiments sont
 surtout fournis par le peuple, que l'immense majorité de
 mes anciens étaient des hommes du peuple, que le véritable esprit de camaraderie est plus florissant dans le
@@ -1938,7 +1930,7 @@ de la justice, à l'égard de la vérité, la vieille attitude
 autoritaire des cités antiques, des Églises, des États
 modernes et bourgeois; depuis ce temps-là je suis
 détraqué; je me promène en sabots, par ce grand froid,
-dans mon jardin, etje me dis comme une bête: « Ils ont
+dans mon jardin, et je me dis comme une bête: « Ils ont
 supprimé la liberté de la presse!Ils ont supprimé la
 liberté de la tribune! » — car la presse est la tribune la
 plus ouverte, la tribune de ceux qui ne sont pas
@@ -1947,7 +1939,7 @@ plus ouverte, la tribune de ceux qui ne sont pas
 ne sont pas délégués, la presse est la tribune de tous
 ceux qui ne peuvent pas monter à la tribune. Je n'en
 reviens pas, j'en suis navré de déception, malade, et
-e'est pour cela que j'emploie l'ironie, qui est malsaine.
+c'est pour cela que j'emploie l'ironie, qui est malsaine.
 Il m'est douloureux d'assimiler l'attitude socialiste aux
 attitudes bourgeoises précédentes; je n'attendais pas
 ces recommencements; vraiment j'espérais que nous
@@ -1973,7 +1965,7 @@ soient pour un temps les plus forts, et je n'ignore pas
 qu'à force d'avoir été mis en interdit par tout le monde
 on finit par se trouver tout seul, et que les amitiés
 se font rares, et qu'en face d'un parti commode
-ses partisans celui qui est seul et malheureux finit toujours par avoir tort.
+à ses partisans celui qui est seul et malheureux finit toujours par avoir tort.
 
 [p. 68] Le docteur continuait lentement et bassement; il
 regardait en soi et parlait tristement; je le laissais
@@ -1989,7 +1981,7 @@ mon jugement et mes sentiments en suspens jusqu'à la
 fin de mon enquête; je le laissais aller parce que son
 discours donnait réponse à plusieurs questions de mon
 enquête, parce que je compatissais involontairement
-sa tristesse, parce que la révélation de sa tristesse
+à sa tristesse, parce que la révélation de sa tristesse
 lui faisait du bien.
 Quand nous prêchions, continuait l'homme, la nécessité, la beauté, la convenance et la bonté de la révolution
 sociale, et que les bourgeois se moquaient de nous, qui
@@ -2006,14 +1998,14 @@ l'écrasement économique bourgeois; nous ne supposions
 pas qu'aux premiers linéaments de la révolution sociale,
 on ajouterait l''écrasement économique du parti à l'écra-?
 
-[p. 69] sement économique des adversaires du parti. Vraiment
+[p. 69] sèment économique des adversaires du parti. Vraiment
 ils ont supprimé la liberté de la conscience!
 
 Et quand nous prêchions l'importune vérité, la vérité
 dreyfusarde, et que les réactionnaires se moquaient de
 nous, qui nous eût dit que le jour était si proche où le
 parti que nous aimons couperait en deux la vérité, admettrait pour l'extérieur la vérité défavorable aux bourgeois, repousserait de l'intérieur la vérité défavorable
-quelques personnalités.
+à quelques personnalités.
 
 Prononçant ce dernier mot au cours de sa confidence,
 
@@ -2026,10 +2018,10 @@ déception pour avoir ainsi négligé mon métier.
 — Je vous avais demandé si vous n'aviez pas l'orgueil
 de celui qui n'est pas du troupeau.
 
-— Et je vous répondaïs que je n'ai pas cet orgueil; je
+— Et je vous répondais que je n'ai pas cet orgueil; je
 ne crois pas que la minorité ait plus forcément raison
 que la majorité: cela dépend des espèces; il n'y a que
-la raison qui aït forcément raison; tantôt c'est la majorité qui a tort, et tantôt c'est la minorité, quelquefois
+la raison qui ait forcément raison; tantôt c'est la majorité qui a tort, et tantôt c'est la minorité, quelquefois
 c'est l'unanimité; la théorie démocratique de l'unanimité
 n'est pas plus fondée en raison que la théorie aristocratique de la minorité, de l'élite; mais elle ne l'est pas
 moins: elles ne le sont nullement toutes deux; la raison
@@ -2051,7 +2043,7 @@ avec vous que cette proposition est triviale: convenez
 avec moi que nous l'oublions et que nous la méconnaissons dans la plupart de nos raisonnements, si bien que
 ce nous sera vraiment une grande nouveauté que
 d'avoir toujours en considération cette proposition
-triviale. Sans douteil est humain, sinon juste rigoureusement, d'accorder audience aux propositions un peu
+triviale. Sans doute il est humain, sinon juste rigoureusement, d'accorder audience aux propositions un peu
 d'après les introducteurs; mais l'audience accordée, la
 séance commencée, il convient d'oublier tout à fait les
 introducteurs.
@@ -2063,19 +2055,17 @@ donc à la question des personnalités, dans l'ordre de la
 connaissance.
 
 Au moment où vous m'avez opposé le consentement
-universel, je croyais que l'on doit faire des personna-.
-lités dans cet ordre. Il me semblait que l'on doit faire
+universel, je croyais que l'on doit faire des personnalités dans cet ordre. Il me semblait que l'on doit faire
 des personnalités comme l'on fait du reste; il en est des
 personnalités comme du reste: quand leur influence est
-réelle, on doit la constater; quand leurinfluence est nulle,
+réelle, on doit la constater; quand leur influence est nulle,
 on doit constater qu'elle est nulle; quand elle est faible, on
 doit constater qu'elle est faible; et quand elle est forte
-[p. 71] on doit constater qu'elle est forte. Et quand c'est toujours la même chose, on doit constater que c'est toujours la même chose. On ne doit pas faire des person- Rat
-nalités en ce sens qu'on inventerait, qu'on imaginerait
+[p. 71] on doit constater qu'elle est forte. Et quand c'est toujours la même chose, on doit constater que c'est toujours la même chose. On ne doit pas faire des personnalités en ce sens qu'on inventerait, qu'on imaginerait
 
 des personnalités qui ne seraient pas réelles; mais on
 
-doit faire les personnalités qu'il y on doit faire, s'il
+doit faire les personnalités qu'il y a; on doit faire, s'il
 est permis de parler ainsi, les personnalités que l'on
 
 doit faire. Sinon, comment pourvoir à cette vacance
@@ -2097,7 +2087,7 @@ circonstances particulières; ainsi nous devons expliquer
 par des considérations individuelles tous les événements,
 mème publics ou généraux, qui ont eu des causes et des
 circonstances individuelles. Nous ne devons attribuer
-l'histoire aucune valeur nouvelle, aucune dignité artificielle, aucune étrangère noblesse. L'histoire est l'image
+à l'histoire aucune valeur nouvelle, aucune dignité artificielle, aucune étrangère noblesse. L'histoire est l'image
 des événements. L'histoire des personnalités est personnelle, comme l'histoire des généralités est générale,
 comme l'histoire des beautés est belle, comme l'histoire
 des laideurs est laide; l'histoire des indignités est indigne, l'histoire des infamies est infâme, l'histoire des
@@ -2121,7 +2111,7 @@ assez commune et je n'eus pas le courage de me refuser
 
 — Mon pauvre ami, continua le docteur en me reconduisant, le réel est le grand maître; et quand on fait
 de l'histoire il est le seul maître; et quand on conte un
-événement, füt-il récent de cinq minutes, on fait de
+événement, fût-il récent de cinq minutes, on fait de
 l'histoire. La vérité ne vieillit pas avec les générations
 qui passent; mais elle ne rajeunit pas non plus avec et
 pour les minutes récentes; elle ne doit avoir aucun âge.
@@ -2141,7 +2131,7 @@ foule.
 
 Comme j'arrivais sur le seuil de pierre, le docteur
 ajouta: N'ayons pas de la matière à généraliser comme
-les bourgeoïs ont de la chair à canon. Vous n'imaginez
+les bourgeois ont de la chair à canon. Vous n'imaginez
 pas à quelle injustice, à quel malheur cela pourrait nous
 conduire.
 
@@ -2153,20 +2143,20 @@ Nous pouvons et nous devons, dans l'ordre de la connaissance, constater toutes l
 [p. 74] Discussion à la Chambre de la proposition de loi,
 adoptée par le Sénat, portant modification de la loi du
 novembre 1892 (1) sur le travail des enfants, des
-Jilles mineures et des femmes dans les établissements
+files mineures et des femmes dans les établissements
 industriels.
 
-Séance du mercredi 20 décembre
+(2) Séance du mercredi 20 décembre
 
-M. CnarLes Ferry, président de la commission du travail. — Nous avons, d'accord avec le Gouvernement, allégé
+M. Charles Ferry, président de la commission du travail. — Nous avons, d'accord avec le Gouvernement, allégé
 considérablement notre projet; nous n'en conservons plus
-que le premier article, et le dernier, qui est relatif au travaïl des hommes, c'est-à-dire relatif à la modification du
+que le premier article, et le dernier, qui est relatif au travail des hommes, c'est-à-dire relatif à la modification du
 décret de 1848. (3) Nous demandons seulement — c'est mon
 devoir, messieurs, de vous en prévenir, parce que c'est le
 résultat des délibérations de la commission et du Gouvernement — nous ne vous demandons que deux choses:
 d'abord de réaliser l'unification à onze heures, et ensuite de
 
-(1) Eoi du 2 novembre 1892. — Section première. — Article 3: Les
+(1) Loi du 2 novembre 1892. — Section première. — Article 3: Les
 enfants de l'un et de l'autre sexe âgés de moins de seize ans ne peuvent être employés à un travail effectif de plus de dix heures par
 jour. Les jeunes ouvriers ou ouvrières de seize à dix-huit ans ne
 peuvent être employés à un travail effectif de plus de 60 heures par
@@ -2205,7 +2195,7 @@ Si la Chambre, n'ayant pas étudié la question, se laissait
 aller à voter les propositions de la commission et du Gouvernement, elle commettrait l'acte le plus réactionnaire qui
 ait été fait depuis vingt ans dans ce pays! /Applaudissements sur divers bancs à l'extrême gauche et à droite. —
 
-Je vous demande, messieurs, de ne pas augmenter la
+Mouvements divers) Je vous demande, messieurs, de ne pas augmenter la
 journée de travail des enfants, de ne pas la porter de dix
 heures à onze heures, contrairement à ce qui est fait dans
 le monde entier. Vous voudrez y réfléchir.
@@ -2258,11 +2248,11 @@ CHARLES BERNARD. — Huit heures.
 M. [p. 77] Massaguau. — Nous ne faisons pas faillite à nos principes, nous. /Exclamations à gauche) Nous sommes pour la
 journée de huit heures; je l'ai toujours déclaré.
 
-LE MINISTRE. — Je constate en ce moment un fait, c'est
+M. LE MINISTRE. — Je constate en ce moment un fait, c'est
 
 qu'en 1891 la Chambre a voté la journée de dix heures; que,
 cette proposition ayant été repoussée par le Sénat, voici
-septans que les rapporteurs successifs de la Chambre demandent l'inscription du principe de la journée de dix heures
+sept ans que les rapporteurs successifs de la Chambre demandent l'inscription du principe de la journée de dix heures
 sans pouvoir y parvenir.
 
 On demande aujourd'hui à la Chambre de se prononcer sur
@@ -2277,9 +2267,9 @@ M. LE MINISTRE... qu'industriels et ouvriers demandent
 que la question soit réglée. Il n'est pas possible que la
 Chambre prenne la responsabilité d'un nouvel ajournement.
 
-SUR LA CLOTURE
+(Applaudissements à gauche) SUR LA CLOTURE
 
-clôture.
+M. Edouard Vaillant. — Je demande la psirole contre la clôture.
 
 M. ÉnouarD VarzLanr. — Messieurs, il n'est pas possible
 que vous prononciez la clôture. M. Lemire s'est trompé en
@@ -2300,7 +2290,7 @@ enfants est réduite à dix heures, comme elle l'est ici par la
 loi de 1892, qu'on veut abolir dans sa meilleure, quoique insuffisante protection du travail de l'enfance. /Très bien!
 très bien! à l'extrême gauche et sur divers bancs à droite)
 
-Vous ne voudrez pas, messièurs, prendre une décision
+Vous ne voudrez pas, messieurs, prendre une décision
 aussi grave sans discuter l'ensémble de la loi.
 
 Je vous dirai en terminant, pour montrer la nécessité de
@@ -2317,7 +2307,7 @@ déclaré avec le Gouvernement que les lois ouvrières sont
 faites seulement pour la parade et non pour l'application.
 {Très bien! très bien! sur les mêmes bancs)
 
-Je vous demande done de ne pas discuter cette loï par
+Je vous demande donc de ne pas discuter cette loi par
 parcelles, choisies à l'incitation patronale pour augmenter
 l'exploitation de l'enfance, en disjoignant tel ou tel article,
 dont la portée serait très grave, mais de l'examiner dans son
@@ -2334,14 +2324,14 @@ le faudra pour montrer au pays que Gouvernement et Parlement seraient véritable
 lui faisait faire un tel pas en arrière. /Applaudissements sur
 divers bancs à l'extrême gauche)
 
-M. [p. 79] Le PrésipenT. — La Chambre est saisie de deux motions: l'une de M. Vaillant, tendant au renvoi de la discussion après le budget, l'autre de M. Lemire, tendant au renvoi
+M. [p. 79] LE Président. — La Chambre est saisie de deux motions: l'une de M. Vaillant, tendant au renvoi de la discussion après le budget, l'autre de M. Lemire, tendant au renvoi
 à demain.
 
-M. Lemmme. — Je retire ma proposition, monsieur le président.
+M. Lemire. — Je retire ma proposition, monsieur le président.
 
 M. LE PRÉSIDENT. — Je mets aux voix la motion de
 M. Vaillant, tendant à renvoyer la discussion après le budget. M. Lemire a retiré sa motion tendant au renvoi
-demain.
+à demain.
 
 Il y a une demande de scrutin signée de MM. GuyotDessaigne, Maret, Bérard, Babaud-Lacroze, Gabriel-Denis,
 
@@ -2350,7 +2340,7 @@ Le scrutin est ouvert.
 (Les votes sont recueillis. — MM. les secrétaires en font
 le dépouillement.)
 
-Nombre des votants... 04). 00 RME MIRE
+M. LE Président. — Voici le résultat du dépouillement du scrutin: Nombre des votants... 04). 00 RME MIRE
 
 La Chambre des députés n'a pas adopté.
 
@@ -2373,12 +2363,13 @@ Côte-d'Or; Viviani, Seine; Walter, Seine; Zévaës, Isère.
 
 Ont voté contre les citoyens Chassaing, Seine; Colliard, Rhône;
 Jourde, Gironde; Krauss, Rhône ; Narbonne, Aude; Palix, Rhône.
+SUR L'URGENCE
 M. Épouarp VAILLANT. — Messieurs, je n'ai pas obtenu
 que votre hâte de voter le budget se traduisit par un vote
 de renvoi après sa discussion, et je viens vous demanderde
 ne pas passer à la discussion des articles. J'espère, en effet,
 que vous comprendrez toute l'importance du vote qu'on
-vous demande et que vous reculerez devant les responsabilités qu'il entraïnerait.
+vous demande et que vous reculerez devant les responsabilités qu'il entraînerait.
 Il faut bien se persuader que la question qui vous est
 soumise est celle-ci: la loi du 2 novembre 1892 a apporté
 de nouvelles garanties pour le travail des enfants, une
@@ -2413,7 +2404,7 @@ de 1893, faites par la commission supérieure du travail. Je
 ne veux pas dire que cette commission ait toujours été
 très favorable à la loi de 1892; il est évident, en effet, que
 la commission supérieure du travail, qui devrait veiller
-l'observation des lois protectrices du travail, a une façon
+à l'observation des lois protectrices du travail, a une façon
 très étrange parfois de comprendre sa mission. Elle l'indique elle-même dans un passage que je vais vous lire tout
 à l'heure.
 
@@ -2428,7 +2419,7 @@ dans leurs usines.
 La commission supérieure du travail a cependant reconnu
 que la loi de 1892 pouvait être appliquée maintenant, et
 puisque ses opinions théoriques sont en général en contradiction avec les nôtres, j'ai d'autant mieux le droit de me
-servir de son témoignage, qui [p. 82] en a ainsi d'autant plus de
+servir de son témoignage, qui du travail, au sujet de l'application, [p. 82] en a ainsi d'autant plus de
 valeur.
 
 Voici un extrait de son rapport sur l'application de la
@@ -2460,18 +2451,18 @@ l'enfant travaillant dans les manufactures et les usines.
 Je vous ferai remarquer que, par les propositions que
 font le Gouvernement et la commission, il s'agit d'unifier,
 nous dit-on, dans la loi, les heures de travail.
-Il est certain qu'il serait désirable que les heures de travail pussent être réduites de telle façon que l'on püt combiner le travail de l'enfant, de la femme et de l'ouvrier
+Il est certain qu'il serait désirable que les heures de travail pussent être réduites de telle façon que l'on pût combiner le travail de l'enfant, de la femme et de l'ouvrier
 pour la meilleure utilisation possible. Mais la solution
 pourrait être obtenue dans le sens du progrès et non pas
 dans le sens de la réaction. C'est par la diminution de la
 journée de travail de l'adulte que l'on pourrait arriver
-ce résultat, et non par l'allongement, l'augmentation meur82: »
+à ce résultat, et non par l'allongement, l'augmentation meur82: »
 [p. 83] trière de la journée de l'enfant. Ainsi, par exemple, dans
 la loi anglaise une distinction est établie entre la loi s'appliquant à l'industrie textile et la loi s'appliquant à l'industrie non textile.
 
 Dans l'industrie textile on considère, — c'est le contraire
 de ce qu'on fait en France, puisqu'on prétend que c'est
-la demande de cette industrie qu'on doit unifier le temps
+à la demande de cette industrie qu'on doit unifier le temps
 de travail par l'augmentation de la journée de l'enfant, —
 en Angleterre on considère que le travail de l'enfant dans
 cette industrie est particulièrement pénible et qu'il faut le
@@ -2527,7 +2518,7 @@ réduction de la journée de travail de l'adulte. Et cette inégalité de temps 
 
 été la cause de ce progrès. La machine desservie par l'enfant devant s'arrêter à la fin de sa journée, l'ouvrier adulte
 
-a demandé, exigé qu'elle s'arrêtät aussi pour lui et il a lutté
+a demandé, exigé qu'elle s'arrêtât aussi pour lui et il a lutté
 
 pour conquérir cette réduction de sa journée de travail,
 
@@ -2606,7 +2597,7 @@ l'enfant. On sait bien que la journée de onze heures aura
 la vie longue et que la promesse de nous donner la journée
 de dix heures dans six ans ne sera pas tenue.
 M. CauviN. — On a réduit la journée de douze heures
-onze, et les patrons ont payé douze heures pour onze.
+à onze, et les patrons ont payé douze heures pour onze.
 M. Épouarp VAILLANT. — Si, au contraire, vous faites
 comme ont fait toutes les législations, si vous raccourcissez
 la journée de travail de l'enfant et l'abaissez à dix heures,
@@ -2622,8 +2613,7 @@ les adultes par leurs propres efforts? N'avez-vous pas vu
 les efforts magnifiques et efficaces qui ont été faits à Brünn
 et à Zwickau et qui ont abouti à l'établissement de la
 journée de dix heures pour les tisseurs? Est-ce que vous
-n'avez pas vu la classe ouvrière combattre avec une admirable énergie pour arriver au but principal qu'elle pour-,
-suivait: la réduction à dix heures de la journée de travail?
+n'avez pas vu la classe ouvrière combattre avec une admirable énergie pour arriver au but principal qu'elle poursuivait: la réduction à dix heures de la journée de travail?
 [p. 87] Croyez-vous qu'elle aurait pu faire cet effort aussi eflicacement, s'il n'y avait pas eu des lois protectrices de l'enfance? et l'appui économique qui en résulte?
 
 Par conséquent, messieurs, vous le voyez, le progrès
@@ -2657,20 +2647,20 @@ M. LAURENT BOUGÈRE. — On devrait dresser des procèsverbaux.
 M. Épouarp VAILLANT. — Monsieur Ricard, nous serons
 avec vous le jour où vous proposerez directement d'interdire ces relais.
 
-M. [p. 88] LE PRÉSIDENT DE LA COMMISSION. — Nous vous le proposons dans la loi actuelle; c'est l'objet du troisième paragraphe.?
+[p. 88] LE PRÉSIDENT DE LA COMMISSION. — Nous vous le proposons dans la loi actuelle; c'est l'objet du troisième paragraphe.?
 
 M. Louis RicArD (Seine-Inférieure). — C'est ce que j'ai
 demandé il y a déjà cinq ans.
 
-, M. ÉvouarD VaAizLanT. — Nous serons avec vous le jour
+M. ÉvouarD VaAizLanT. — Nous serons avec vous le jour
 où vous nous proposerez d'interdire ces relais, ces équipes
 chevauchant les unes sur les autres, mais sans nous proposer en même temps de relever de dix à onze heures la
 journée de travail de l'enfant. Apportez-nous une réforme
 dans ce sens, et alors nous l'accepterons; mais ne nous
 proposez pas de rétrograder et d'accabler l'enfant d'un surmenage nouveau et homicide, alors qu'au contraire il faudrait réduire sa journée de travail de moitié.
 
-M. FERNAND DUuBIEF, rapporteur. — Il est plus accablé
-l'heure actuelle qu'il ne le sera si la loi est votée.
+M. Fernand Dubief, rapporteur. — Il est plus accablé
+à l'heure actuelle qu'il ne le sera si la loi est votée.
 
 M. ÉnouarD VAILLANT. — C'est une combinaison détestable que vous nous proposez dans cette loi; et c'est à cause
 de cette combinaison que nous n'avons pas accepté de discuter isolément cette partie de la loi de 1892. Nous pensons
@@ -2696,7 +2686,7 @@ n'ont pas voulu qu'elle soit appliquée et que comme aujourd'hui le Gouvernement
 
 Ils ont eu toujours influence dans les conseils du Gouvernement, et ils ont empêché non seulement le Gouvernement
 de l'appliquer, mais lui ont fait trouver tous les moyens
-pour éviter qu'elle füt appliquée. Nierez-vous qu'il y ait eu
+pour éviter qu'elle fût appliquée. Nierez-vous qu'il y ait eu
 
 mauvaise volonté de la part du Gouvernement, alors que,
 faisant des règlements d'administration publique, au lieu
@@ -2727,7 +2717,7 @@ faire appliquer à partir du 1° janvier 1900 la loi de 1892.
 
 M. LeMIRE. — Voilà le danger. Je demande la parole.
 
-M. [p. 90] Énouarp VarzLanT. — C'est ce qu'avec le patronat il
+[p. 90] Énouarp VarzLanT. — C'est ce qu'avec le patronat il
 espère et veut; mais nous, nous demandons le contraire.
 Nous demandons que la protection édictée par la loi de 1892
 pour les enfants et les filles employés dans l'industrie soit
@@ -2752,9 +2742,9 @@ Dans ces conditions, messieurs, nous ne pouvons pas
 comprendre que vous vouliez rétrograder en deçà de la loi
 de 892, alors que vous voyez que partout ailleurs on marche
 en avant.
-la loi de 1892, c'est bien moins du côté des patrons que du
+M. Henri Laniel. — Lorsque M. Terrier a voulu appliquer la loi de 1892, c'est bien moins du côté des patrons que du
 côté des ouvriers que sont venues d'innombrables réclamations.
-droite. — Pour la loi sur les accidents, il en a été de
+A droite. — Pour la loi sur les accidents, il en a été de
 même.
 M. DEJEANTE. — Les ouvriers étaient excités par les patrons.
 M. ÉpouarD VAILLANT. — Permettez-moi de vous faire
@@ -2788,8 +2778,8 @@ ouvrières, célébrées par tout le monde ouvrier au 1” mai.
 
 Dans ces conditions, qu'avons-nous à demander? C'est
 que l'évolution naturelle, le développement historique des
-revendications manifestées partout au point de vue dela réduction des heures de travail ne soient pas enrayés en
-France. Tis le ‘seraient par la proposition qui vons-est présentée par le Gouvernement et par commission du travail: historiquement c'est un fait exact qui ne soulève
+revendications manifestées partout au point de vue de la réduction des heures de travail ne soient pas enrayés en
+France. Ils le ‘seraient par la proposition qui vons-est présentée par le Gouvernement et par la commission du travail: historiquement c'est un fait exact qui ne soulève
 aucune contradiction. Si malheureusement, par je ne sais
 quel sentiment hostile à la classe ouvrière, vous votiez cette
 proposition, ce serait contre la classe ouvrière et contre le
@@ -2882,8 +2872,7 @@ Chambre de faire encore un très léger effort. Je voudrais
 
 de loi. En votant cet article, la Chambre ne s'engagera pas
 dans la discussion du fond; elle dira simplement qu'elle
-accepte la déclaration qui était faite au début de la discussion par le président de la commission du travail, c'est-à-
-dire que la loi se trouve limitée à la modification de l'article 3 de la loi de 1892 et de l'article 2 du décret-loi des 9-14
+accepte la déclaration qui était faite au début de la discussion par le président de la commission du travail, c'est-à-dire que la loi se trouve limitée à la modification de l'article 3 de la loi de 1892 et de l'article 2 du décret-loi des 9-14
 septembre 1848.
 
 Sur divers bancs. — À demain!
@@ -2891,18 +2880,20 @@ Sur divers bancs. — À demain!
 M. LE PRÉSIDENT. — J'entends demander le renvoi à demain.
 {Oui! — Non!) Je vais consulter la Chambre. Mais je crois
 devoir la prévenir que M. Vaillant a présenté un amendement qui constitue un véritable contre-projet et qui tend
-modifier l'article 1” de la loi du 2 novembre 1892 sur le travail des femmes et des enfants dans les établissements industriels.
+à modifier l'article 1” de la loi du 2 novembre 1892 sur le travail des femmes et des enfants dans les établissements industriels.
 
 Par conséquent, l'amendement de M. Vaillant devrait être
 discuté et mis aux voix avant l'article 1° du projet de la
 commission. A demain
 
-Je consulte la Chambre sur le renvoi à demain de la suite
+!j Je consulte la Chambre sur le renvoi à demain de la suite
 de la discussion.
 
 (La Chambre, consultée, se prononce pour le renvoi.)
 
 Séance du jeudi 21 décembre
+
+SUR LA DISJONCTION
 
 M. ÉnouarD VAILLANT. — Messieurs, la demande de disjonction précisée aujourd'hui par la commission (1) me permet
 de préciser à mon tour mes critiques et de vous montrer
@@ -2915,10 +2906,10 @@ sauf l'article
 
 [p. 96] sion. Si elle nous demandait d'examiner dans sa totalité la
 
-loi du 2 novembre 1892, comme on fait au cours de la
+loi du 2 novembre 1892, comme on l'a fait au cours de la
 précédente législature, nous serions d'accord. En effet, cette
 
-loi contient des contradictions et des imperfections, etnous
+loi contient des contradictions et des imperfections, et nous
 
 ne tenons pas moins que vous pouvez y tenir vous-même,
 monsieur le rapporteur, à les effacer, et nous tenons plus
@@ -2980,7 +2971,7 @@ très bien, en ce sens qu'on ne peut pas avoir, en agissant
 ainsi, d'autre but que de dégager la parole du ministre du
 commerce et de lui permettre de ne pas appliquer la loi
 
-Je vous l'ai dit hier: il résulte du témoignage de la commission supérieure du travail, qui est hostile à la loi de 1892,
+de 1892. Je vous l'ai dit hier: il résulte du témoignage de la commission supérieure du travail, qui est hostile à la loi de 1892,
 qu'elle ne rencontre plus de résistance. On est en train de
 l'appliquer, on peut donc l'appliquer; il suffit pour y arriver
 que le gouvernement ordonne une inspection sérieuse,
@@ -2993,12 +2984,12 @@ que les résistances diminuaient de jour en jour. Aujourd'hui
 elles ont presque disparu. Pourquoi se confie-t-on au Gouvernement et lui demande-t-on d'intervenir pour empêcher
 d'appliquer la loi?
 
-[p. 98] Si vous repoussez la disjonetion et si vous obligez le
+[p. 98] Si vous repoussez la disjonction et si vous obligez le
 Gouvernement à appliquer la loi de 1892, la journée de l'enfant étant établie à dix heures, elle entraînera forcément
 l'unification de la journée à dix heures pour l'adulte.
 
 Les industriels, dans tous les pays, ont toujours résisté à la
-réduetion des heures de travail, et c'est à ce moment que le
+réduction des heures de travail, et c'est à ce moment que le
 Gouvernement intervient pour sauver le patronat d'une
 éventualité qu'il paraît redouter, et il le sauve en réclamant
 de la Chambre le vote d'un texte que celle-ci peut bien
@@ -3012,7 +3003,7 @@ grande dans fous les pays. Nous aurons d'ailleurs à discuter cette question à 
 
 La Chambre a dû comprendre aux explications de
 monsieur le rapporteur qu'il s'agit simplement d'empêcher
-l'application de la loi du 2 novembre 1892 après le 1° janvier 1900, application qu'on nous avait promiseet à laquelle
+l'application de la loi du 2 novembre 1892 après le 1° janvier 1900, application qu'on nous avait promise et à laquelle
 nous tenions, faute de mieux, surtout en ce qui concerne la
 journée de dix heures de l'enfant.
 
@@ -3020,14 +3011,14 @@ Eh bien, nous demandons, nous, que la loi de 1892 soit
 appliquée; nous avons démontré qu'elle pouvait l'être et
 que, si elle ne l'était pas, c'est que patrons et gouvernants
 ne le veulent point. Bien au contraire, on veut l'abroger, et
-ilfaut que les enfants payent la rançon de ce compromis
+il faut que les enfants payent la rançon de ce compromis
 entre le Gouvernement et le patronat. Vous ne commettrez
 pas un acte semblable. Vous pouvez d'autant moins le commettre, messieurs, qu'il est facile de répondre aux critiques
 qu'on peut adresser à la loi de 1892, qui est difficile à appliquer uniquement par suite des restrictions qu'y a apportées
 le Sénat lors de sa discussion, restrictions que la Chambre.
 avait repoussées.
 
-semble même que le Gouvernement n'ait pas trouvé
+Il semble même que le Gouvernement n'ait pas trouvé
 l'application de cette loi assez difficile. IL est, en effet,!
 intervenu par des règlements d'administration publique. Il
 a accumulé les contradictions, les difficultés et les [p. 99] exceptions, de telle sorte que la loi est devenue encore plus difficile à appliquer que le jour où elle est sortie des délibérations du Parlement. /Très bien! très bien! à l'extrême
@@ -3038,7 +3029,7 @@ ne se bornerait-on pas à demander qu'on l'améliore, qu'on
 l'amende? Viendrait-on, comme on le fait aujourd'hui,nous
 proposer d'augmenter la durée de la journée de travail
 de l'enfant? Est-ce que, au lieu d'unifier les heures de travail en augmentant la journée de l'enfant, on ne nous proposerait pas de le faire en réduisant la durée de la journée
-des femmes et des adultes? serait la solution dans le
+des femmes et des adultes? Là serait la solution dans le
 sens du progrès, tandis que la solution proposée par la
 commission et le Gouvernement est conçue dans le sens du
 recul.
@@ -3086,7 +3077,7 @@ texte.
 Le seul moyen d'arriver à une solution conforme aux
 engagements de nos devanciers, le seul moyen de ne pas
 mentir à nos promesses, c'est de maintenir et de faire appliquer la loi du 2 novembre 1892, et c'est de mettre
-l'ordre du jour de la prochaine session la discussion de
+à l'ordre du jour de la prochaine session la discussion de
 l'ensemble de cette loi, afin que nous puissions en faire
 disparaître tout ce qui en rend l'application difficile et de
 repousser, dès maintenant, la disjonction, car cette disjonction montre exactement, et d'une façon très précise, le
@@ -3104,7 +3095,7 @@ discuter avec ampleur, pour y introduire les améliorations
 désirables. Chacun de nous, à quelque doctrine qu'il appartienne, se trouverait dans les meilleures conditions pour en
 éliminer tous les éléments malfaisanis. C'est dans ces conditions seules que nous pouvons accepter la discussion.
 Remarquez aussi que si vous acceptiez l'inscription
-l'ordre du jour de la prochaine session de l'étude générale
+à l'ordre du jour de la prochaine session de l'étude générale
 de la loi du 2 novembre, la promesse ministérielle serait
 tenue: à partir du 1* janvier, on appliquerait la loi de
 
@@ -3146,24 +3137,24 @@ postes et des télégraphes. — Messieurs, personne n'est plus
 que cette commission ne présentait plus que deux textes: 1° celui
 qui modifie l'article 3 de la loi de 1892; 2° celui qui modifie l'arM ticle 1°" du décret-loi des 9-14 septembre 1848.
 
-[p. 102] convaineu que moi de la sincérité des bonnes intentions que
+[p. 102] convaincu que moi de la sincérité des bonnes intentions que
 M. Dron a manifestées à la tribune. (1) Je suis obligé pourtant
 de les décliner, et je demande à la Chambre la permission,
 en quelques mots que je m'efforcerai de rendre aussi rapides
 et aussi clairs que possible, d'expliquer pourquoi je dois
-l'inviter à maintenir le vote qu'à la majorité de 400 voix -
+l'inviter à maintenir le vote qu'à la majorité de 400 voix
 contre 107 elle a émis hier, à refuser, aujourd'hui comme
 hier, d'ajourner après le vote du budget la discussion du
 projet de loi qui lui est soumis, et pourquoi, en même temps,
 je la prie de voter la motion de disjonction qui lui est présentée par la commission. Pour la convaincre, il me semble
 que le seul moyen est de lui montrer qu'elle ne peut faire
-une œuvre utile et eflicace qu'à la condition d'accepter cette
+une œuvre utile et efficace qu'à la condition d'accepter cette
 procédure.
 
 Je comprends très bien le regret qu'éprouve un homme
 comme M. Dron, qui a étudié de près la loi de 1892, qui en
 connaît toutes les imperfections, qui les a signalées dans
-un rapportremarquable, je comprends le regret qu'il éprouve
+un rapport remarquable, je comprends le regret qu'il éprouve
 à être obligé de laisser subsister dans cette loi tant d'imperfections et à devoir limiter l'effort réformateur de la
 Chambre à un point unique. Ce regret, je le partage. Mais,
 en vérité, comment pourrais-je, comment la Chambre pourrait-elle se rallier à la motion de M. Dron, qui, sous prétexte
@@ -3173,8 +3164,8 @@ Messieurs, je comprends autrement notre devoir. Je vous
 demande de réaliser tout de suite quelque chose, et ma.
 seule démonstration, celle qui, je l'espère, emportera l'ad-
 
-Il y avait défendu sa proposition de résolution, ainsi conçue
-Chambre, japprouvant le Gouvernement d'avoir formellement
+(1) Il y avait défendu sa proposition de résolution, ainsi conçue
+: La Chambre, approuvant le Gouvernement d'avoir formellement
 exprimé son intention de faire appliquer intégralement la loi du
 novembre 1892 mais, consciente de la nécessité qui s'impose de
 modifier un certain nombre de prescriptions de cette loi, invite M. le
@@ -3199,7 +3190,7 @@ la thèse,
 M. Wazrer. — C'est ce qui est écrit.
 
 M. LE MINISTRE DU COMMERCE. — Eh bien, nous allons voir
-ce qu'il y a sous ce quiest écrit. /Interruptions sur plusieurs
+ce qu'il y a sous ce qui est écrit. /Interruptions sur plusieurs
 bancs à l'extrême gauche)
 
 Que se passe-t-il dans la réalité? Est-il vrai de dire qu'aujourd'hui les enfants ne font que dix heures?
@@ -3207,19 +3198,19 @@ Que se passe-t-il dans la réalité? Est-il vrai de dire qu'aujourd'hui les enfa
 M. ÉpouarD VAILLANT. — Parce que vous ne faites pas
 appliquer la loi.
 
-LE MINISTRE. — Je vais vous répondre. Je ne vous ai
+M. LE MINISTRE. — Je vais vous répondre. Je ne vous ai
 
 pas interrompu, monsieur Vaillant; je vous demande la
 réciprocité.
 
-M. LE MINISTRE. — Est-il vrai que les enfants ne travaillent
+M. Edouard Vaillant. — Je demande la parole. M. LE MINISTRE. — Est-il vrai que les enfants ne travaillent
 que dix heures? Ce n'est pas exact, et la loi qui vous est
 proposée par la commission ne fait qu'inscrire ce qui est
-l'heure actuelle la réalité des faits, lorsqu'elle dit que les
+à l'heure actuelle la réalité des faits, lorsqu'elle dit que les
 enfants mineurs et les femmes feront onze heures. /Très bien!
 très bien
 
-Mais j'entends bien, messieurs, que si la loi se contentait
+l) Mais j'entends bien, messieurs, que si la loi se contentait
 d'enregistrer cette réalité de fait, jamais le Gouvernement
 ne l'aurait acceptée.
 
@@ -3240,7 +3231,7 @@ hilarité: la Chambre est en train d'examiner un texte, nous
 en discuterons les diverses parties l'une après l'autre, et
 lorsque nous arriverons à la question du délai, j'aurai
 l'honneur d'expliquer à la Chambre, comme je l'ai dit, dès
-travail, pour quelles raisons je trouve que le délai de la
+la première heure, à M. le rapporteur de la commission du travail, pour quelles raisons je trouve que le délai de la
 commission est trop étendu et pourquoi je me rallie, quant
 à moi, — et je l'ai fait dès le début, — à l'amendement de
 M. Colliard. /Très bien! très bien! à gauche)
@@ -3282,9 +3273,9 @@ enfants, mais pour 603,185 femmes, et pouf 1,111,335 hommes.
 C'est-à-dire qu'en vertu de ce projet, dans un délai que vous
 serez appelés à fixer par une loi que vous allez voter,
 2,148,157 travailleurs, soit environ 82 p. 100 des travailleurs
-de France, auront la journée de dix heures. Est-ce un
+de France, auront la journée de dix heures. Est-ce là un
 
-Mais j'entends bien, messieurs, l'objection qu'on me fait:
+progrès négligeable? (Applaudissements à gauche/ Mais j'entends bien, messieurs, l'objection qu'on me fait:
 Ce n'est pas tout de suite que vous réaliserez ce progrès;
 cette journée de dix heures, ce n'est pas demain que vous
 allez l'instituer.
@@ -3306,8 +3297,9 @@ gauche et à droite)
 
 LAURENT BOUGÈRE. — C'est de l'opportunisme !
 
-[p. 106] réalité. Quel est son devoir? C'est d'user de ses droits, d'é-
-mettre des votes.
+M. le ministre. — J'ai placé la Chambre en face de la
+
+[p. 106] réalité. Quel est son devoir? C'est d'user de ses droits, d'émettre des votes.
 
 Mais, me disait-on, — c'est M. l'abbé Lemire qui m'a posé
 cette question, — lorsque ces votes auront été émis, il
@@ -3317,7 +3309,7 @@ C'est vrai.
 
 M. Lemme. — C'est là le danger!
 
-M. LE miisrRe.. et, ajoutait-on: Que ferez-vous alors?
+M. LE MINISTRE.. et, ajoutait-on: Que ferez-vous alors?
 
 Je vais vous le dire; je l'ai déjà dit à la commission du
 travail et je n'ai aucun embarras à le répéter ici.
@@ -3351,7 +3343,7 @@ faire disparaître ces difficultés, le concours du Parlement et
 
 [p. 107] du Gouvernement est nécessaire, et je vous demande votre
 collaboration. La commission a bien voulu me la donner et
-je l'en remercie. /Très bien! très bien! sur un grandnombre
+je l'en remercie. /Très bien! très bien! sur un grand nombre
 de bancs)
 
 Il appartient maintenant à la Chambre de couronner
@@ -3370,7 +3362,7 @@ sur divers bancs à l'extrême gauche)
 
 Je répète que je dirai au Sénat: Si le Sénat ne croit pas
 devoir, dans un délai analogue à celui adopté par la
-Chambre, modifier la loi de 1892, le ministre reprendrason
+Chambre, modifier la loi de 1892, le ministre reprendra son
 droit et devra appliquer la loi actuelle. /Très bien! très
 bien! à gauche)
 
@@ -3379,7 +3371,7 @@ vous connaissez. La vérité est que vous vous trouvez en
 présence de deux thèses: l'une qui vous interdit de toucher
 à la loi de 1892: cette loi est mauvaise, c'est vrai, vous dit-on
 mais on ajoute: ne prenez pas la responsabilité de substituer un mot à un autre, d'écrire « travail de onze heures
-à la place de « travail de dix heures même si dans la
+», à la place de « travail de dix heures », même si dans la
 réalité le travail est de onze heures, et si votre loi n'est faite
 que pour arriver à la journée de dix heures. /Interruptions
 sur quelques bancs à l'extrême gauche)
@@ -3388,7 +3380,7 @@ Il est beaucoup plus commode de faire des discours que
 de prendre des responsabilités. /Applaudissements
 gauche)
 
-cette politique de formules et de mots, j'oppose la politique de choses et de réalités. /Nouveaux applaudissements
+A cette politique de formules et de mots, j'oppose la politique de choses et de réalités. /Nouveaux applaudissements
 à gauche et sur plusieurs bancs à l'extrême gauche et au
 centre) Il se peut que, dans certains milieux, on essaie de
 profiter de l''équivoque pour agiter certaines masses. J'ai
@@ -3405,10 +3397,10 @@ sa parole et d'appliquer la loi du 2 novembre 1892, c'est précisément pour qu'
 de la loi soit une réalité, c'est-à-dire que la journée de l'enfant soit, non plus seulement dans une partie des ateliers,
 mais dans la totalité des ateliers, une journée de dix heures.
 
-. Or, qu'est-ce qui a empêché jusqu'à ce jour que cela ne
+Or, qu'est-ce qui a empêché jusqu'à ce jour que cela ne
 devienne une réalité? C'est la complicité du Gouvernement
 avec le patronat. /Applaudissements sur divers bancs
-l'extrême gauche)
+à l'extrême gauche)
 
 Est-ce que nous n'avons pas déjà entendu des ministres
 déclarer à cette tribune qu'ils n'avaient pas poursuivi l'application de l'article 3 de cette loi?
@@ -3430,13 +3422,9 @@ par l'exemple des législations des-autres pays que cette
 disposition est parfaitement applicable, puisqu'elle a été
 appliquée dans plusieurs pays étrangers. Si c'est possible
 dans ces pays, pourquoi serait-ce impossible en France?
-ANR EEE APR ARE a
+[p. 109] LAURENT BOUGÈRE. — Il n'y a pas de ministres socialistes dans ces pays-là!
 
-M. [p. 109] LAURENT BOUGÈRE. — Il n'y a pas de ministres socialistes dans ces pays-là!
-
-M. ÉpouarD VAILLANT. — Vers 1848, — le fait a été rap-
-
-à pelé à cette tribune par un orateur socialiste, le citoyen
+M. ÉpouarD VAILLANT. — Vers 1848, — le fait a été rappelé à cette tribune par un orateur socialiste, le citoyen
 Guesde, je crois; — vers 1848, un ministre anglais avait
 accordé à quelques industriels la faveur de ne pas voir la
 loi appliquée à leur égard, il avait donné des instructions
@@ -3480,12 +3468,12 @@ point et je vous prie d'y apporter toute votre attention
 la loi en ce qui concerne le point essentiel, la journée de
 dix heures pour les enfants, cette disposition sera appliquée au 1° janvier 1900; si vous disjoignez, la loi de 1892
 n'existera plus, le travail de l'enfant sera, par suite, livré
-l'arbitraire patronal, attendu que le ministre ne demande
+à l'arbitraire patronal, attendu que le ministre ne demande
 pas l'application de l'article 3 de la loi actuelle.
 Qu'arrivera-t-il? C'est une chose toute simple et de bon
 sens et vous l'avez déjà vue: il n'y aura plus de loi du
 novembre 1892, il n'y aura plus, par ce fait même, de restriction à la durée du travail de l'enfant, et vous aurez
-ainsi créé une aggravation terrible pour les enfants; en -
+ainsi créé une aggravation terrible pour les enfants; en
 même temps, il est vrai, vous aurez créé une amélioration
 pour les adultes. Mais alors votre loi ira avec cette double
 face devant le Sénat? IL ne considérera que la face qui
@@ -3497,7 +3485,7 @@ sur plusieurs bancs à l'extrême gauche)
 BREUIL, COMTE DE PONTBRIAND. — Nous ne pouvons pas sacrifier l'enfance!
 M. ÉpouarD VarcLanT. — Cela ne fait pas l'ombre d'un
 doute; mais permettez-moi d'ajouter une autre [p. 111] considération très brève que je développerai davantage à propos
-des amendements: c'est que, dans le monde entier, la diminution du travail pour les enfants entraine, pour les
+des amendements: c'est que, dans le monde entier, la diminution du travail pour les enfants entraîne, pour les
 adultes, la diminution du temps de travail, par suite du
 changement d'organisation.
 
@@ -3562,12 +3550,10 @@ n'aurons pas aggravé la situation pour l'enfance; nous n'aurons pas porté de d
 pour l'enfant.
 C'est dans ces conditions que je tiens à ce que vous compreniez toute la responsabilité de votre vote, et que je vous
 demande de repousser par voie de scrutin la disjonction
-qui est, je le répète, de la part de la commission, une pro- à
-position tellement grave, tellement fâcheuse et détestable,
-queje ne puis pas croire que vous puissiez la vôter./Applaudissements sur divers bancs à l'extrême gauche. — Mouve- À
-ments divers)
+qui est, je le répète, de la part de la commission, une proposition tellement grave, tellement fâcheuse et détestable,
+que je ne puis pas croire que vous puissiez la vôter./Applaudissements sur divers bancs à l'extrême gauche. — Mouvements divers)
 [p. 113] s'opposent à l'adoption de la proposition de résolution de
-Dron.
+M. Dron.
 
 M. DeyEANTE et divers membres à l'extrême gauche. —
 Nous demandons la division jusqu'à la date.
@@ -3593,17 +3579,15 @@ de résolution dont je donne de nouveau lecture.
 
 « … mais consciente de la nécessité qui s'impose de
 
-t'en "HAE
-
 [p. 114] modifier un certain nombre des prescriptions de cette loi,
 invite. »
 
-l'extrême gauche. — Nous demandons immédiatement
+A l'extrême gauche. — Nous demandons immédiatement
 la division. /Exclamations au centre)
 
 M. Lemime. — Nous maintenons la demande de division
 jusqu'au mot « invite
-Sur cette partie, nous sommes tous d'accord. La Chambre
+», Sur cette partie, nous sommes tous d'accord. La Chambre
 peut voter à main levée sur ce paragraphe.
 
 M. LE PRÉSIDENT. — Je mets aux voix le second paragraphe de la proposition de résolution
@@ -3616,7 +3600,7 @@ M. LE PRÉSIDENT. — Je consulte la Chambre sur le paragraphe suivant, sur lequ
 
 « … invite M. le ministre du commerce à différer l'application stricte de l'article 3 jusqu'au 31 mars prochain... »
 
-repousser ce paragraphe.
+M. LE MINISTRE DU COMMERCE. — Le Gouvcrnemeiit, d'accord avec la commission, demande à la Chambre de repousser ce paragraphe.
 
 de MM. Villejean, Merlou, Tourgnol, Lafferre, Bachimont,
 Delarue, etc.
@@ -3684,7 +3668,7 @@ de la commission qui est ainsi conçu
 [p. 117] travail, avec les amendements qui s'y réfèrent, tous les
 articles de la loi du 2 novembre 1892, sauf l'article 3. »
 
-M. ÉpouarD VaicLanr. — J'ai demandé que toute disjonction füt repoussée et qu'on inscrivit à l'ordre du jour la
+M. ÉpouarD VaicLanr. — J'ai demandé que toute disjonction fût repoussée et qu'on inscrivit à l'ordre du jour la
 
 - vembre 1892.
 
@@ -3696,6 +3680,16 @@ Derrien, d'Aulan, de La Ferronnays, etc.
 
 La Chambre des députés a adopté.
 
+SCRUTIN RECTIFIÉ
+
+Nombre des volants 508
+
+Majorité absolue 255
+
+Pour l'adoption 404
+
+Contre 104
+
 La Chambre des députés a adopté.
 
 Ont voté pour les citoyens Colliard, Ferrero, Ferroul, Jourde,
@@ -3703,12 +3697,12 @@ Ont voté pour les citoyens Colliard, Ferrero, Ferroul, Jourde,
 Ont voté contre les citoyens Albert-Poulain, Allard, Bénézech,
 Antide Boyer, Jules-Louis Breton, Cadenat, Calvinhac, Carnaud,
 
-M. [p. 118] LE PRÉSIDENT. — Je donne lecture du texte actuellement
+M. [p. 118] SUR L'ARTICLE PREMIER M. LE PRÉSIDENT. — Je donne lecture du texte actuellement
 proposé par la commission
 Article premier. — L'article 3 de la loi du 2 novembre
 sur le travail des enfants, des filles mineures et des
-Jemmes dans les établissements industriels, est modifié ainsi
-« Article 3. » — Les jeunes ouvriers et ouvrières jusqu'à l'âge de dix-huit ans et les femmes ne peuvent étre
+femmes dans les établissements industriels, est modifié ainsi
+qu'il suit: « Article 3. » — Les jeunes ouvriers et ouvrières jusqu'à l'âge de dix-huit ans et les femmes ne peuvent étre
 employés à un travail effectif de plus de onze heures par
 Jour, coupées par un ou plusieurs repos, dont la durée
 totale ne pourra étre inférieure à une heure et pendant
@@ -3743,10 +3737,13 @@ la loi /Mouvements divers), puisque, depuis sept ans que
 cette loi est votée, aucun ministre jusqu'ici n'a voulu ou
 n'a pu prendre l'initiative de cette application? /Trés bien!
 très bien! à l'extrême gauche et sur divers autres bancs) IL
-a fallu qu'un ministre socialiste arrivàt au pouvoir pour
+a fallu qu'un ministre socialiste arrivât au pouvoir pour
 dire aux industriels qu'au 1° janvier 1900 la loi serait appliquée dans toute sa teneur.
 
+A continuer
+
 [p. 120] POUR MÉMOIRE
+LE DISCOURS DE M. LÉON BOURGEOIS (i)
 Messieurs,
 
 Notre président et ami M. Mesureur vient de vous
@@ -3803,11 +3800,11 @@ ou de presque tous les républicains se sont ouverts, et
 on a paru tomber d'accord sur cette formule très claire
 qu'il fallait défendre la République. C'est de cette idée
 simple et nécessaire que le cabinet actuel est né.
-(Assentiment) À
+(Assentiment)
 Je ne dirai pas grand'chose de la situation parlementaire et ministérielle. J'estime que nous nous sommes
 réunis pour une tâche plus haute et plus générale. Je
 puis dire cependant, je tiens à dire et je sais qu'en parlant ainsi je parle comme l'aurait fait Brisson, si nous
-avions eu le bônheur de l'avoir parmi nous ce soir — et
+avions eu le bonheur de l'avoir parmi nous ce soir — et
 je saisis l'occasion de lui envoyer, moi aussi, l'assurance de notre confiance cordiale et inébranlable, de
 notre gratitude pour tous les services qu'il nous a rendus, (Vifs applaudissements) — je suis sûr de parler
 comme lui en disant: Si nous nous sommes immédiatement résolus à soutenir le gouvernement, c'est parce
@@ -3827,7 +3824,9 @@ lutté pour la défense de la République. Peu importent
 les divisions ou les critiques particulières, il faut reconnaître que le gouvernement a rendu service à la République et nous serions ingrats de ne pas lui témoigner
 ici notre reconnaissance. (Applaudissements)
 
-Mais n'est pas l'objet de notre réunion, pour deux
+Les élections sénatoriales
+
+Mais là n'est pas l'objet de notre réunion, pour deux
 raisons. D'abord, nous ne sommes pas un parti de portefeuilles; nous estimons que le pouvoir n'est intéressant, qu'on n'est digne de l'occuper, que si l'on peut
 véritablement y appliquer son programme. Il ne s'agit
 donc pas de traiter une question de portefeuilles et de
@@ -3843,7 +3842,7 @@ de notre programme et sur la couleur de notre drapeau, afin d'afficher ce progra
 
 drapeau devant le pays. (Assentiment unanime et
 
-C'est donc du programme qu'à notre sens nos amis
+applaudissements) C'est donc du programme qu'à notre sens nos amis
 doivent soutenir devant les électeurs sénatoriaux qu'en
 quelques mots je souhaitais vous entretenir.
 
@@ -3887,7 +3886,7 @@ se servir de ce mot pour en faire un mot de parti. (Applaudissements)
 
 L'Armée et la République
 
-Je le saïs, ils ont une manière à eux de prétendre
+Je le sais, ils ont une manière à eux de prétendre
 qu'ils défendent la patrie. Ils la défendent, disent-ils,
 en défendant l'armée. J'ai bien envie de leur répondre
 pour l'armée comme pour la patrie: qui donc a le droit
@@ -3910,7 +3909,7 @@ où M. Sarrien démontrait à la tribune qu'il avait voulu
 poursuivre certains outrages à l'armée. Vous savez qui
 l'a empêché de le faire. Ghanoïine! Chanoiïne! » Vifs
 
-Est-ce à ceux qui s'indignent de voir certains journalistes, certaines individualités, attaquer l'armée en
+applaudissements) Est-ce à ceux qui s'indignent de voir certains journalistes, certaines individualités, attaquer l'armée en
 généralisant les fautes ou les crimes de certains individus qui en ont fait partie, est-ce à eux d'agir exactement de la même façon en attribuant à tout le parti
 républicain et à la République elle-même les attaques
 ou les injures qui ont pu être proférées par certains?
@@ -3920,7 +3919,7 @@ savent comme nous. Tout cela n'est que tactique pour
 leurrer le suffrage universel. J'y insiste et je veux y
 insister.
 
-Je dirai, en parlant de cette campagne, qu'on veutse
+Je dirai, en parlant de cette campagne, qu'on veut se
 servir de l'armée et non pas la servir. (Applaudissements) Il n'y a qu'une manière de servir l'armée: c'est
 de la mettre en dehors des discussions politiques, en
 dehors de tous les partis. Là-dessus nous sommes d'accord avec son chef actuel, dont vous avez entendu à la
@@ -3941,7 +3940,7 @@ venaient les appels à l'indiscipline. De ceux-là même
 qui se font aujourd'hui les défenseurs de l'armée vous
 vous rappelez quelle a été l'indignation sur nos bancs
 en entendant ces paroles vraiment factieuses qu' « il
-des cas où l'indiscipline est le devoir de l'armée ». Est-ce
+y a des cas où l'indiscipline est le devoir de l'armée ». Est-ce
 des bancs républicains que sont parties ces paroles?
 
 Nous voulons, tenant l'armée en dehors des partis et
@@ -3978,12 +3977,12 @@ Nous sommes un pays de bon sens et cela commence
 à ne plus tromper grand monde. J'ai lu, et vous avez
 pu lire un article d'un grand journal modéré pourtant,
 le Temps, intitulé: « De la coupe aux lèvres » où,
-ces hommes de lettres qui se sont livrés à la politique
+s'adressant à M. Coppée, ou à M. Lemaître, à l'mi de ces hommes de lettres qui se sont livrés à la politique
 dans ces dernières années, qu'en vérité il fallait connaître bien peu le suffrage universel ou même le
 suffrage restreint, pour s'imaginer qu'il suffirait d'une
 pareille tactique pour franchir le petit défilé du scrutin.
 
-ce propos, je voudrais dissiper dans l'esprit de certains d'entre nous l'idée que pourrait faire naître le
+A ce propos, je voudrais dissiper dans l'esprit de certains d'entre nous l'idée que pourrait faire naître le
 résultat de: lélection toute récente de Tournon. Ce
 résultat serait je ne sais quelle victoire des nationalistes due à une lettre envoyée de Paris par la Patrie
 française. Le hasard ma fait me rencontrer avec des
@@ -4004,7 +4003,7 @@ l'absolution et l'opinion d'un électeur. (Rires et applaudissements)
 
 Je vous demande pardon de cette digression, mais il
 est intéressant de savoir qu'un adversaire n'a pas
-triompher d'un événement auquel il est tout à fait
+à triompher d'un événement auquel il est tout à fait
 étranger.
 
 J'en reviens à ce que je disais. Lors des élections, il
@@ -4017,7 +4016,7 @@ que nous avons toujours devant nous: le cléricalisme.
 
 Oui! c'est lui qui est l'ennemi, il faut bien le répéter,
 le mot de Gambetta est toujours vrai. On a beau plaisanter; on aime beaucoup à plaisanter sur ce sujet dans
-les journaux hostiles. Ah! la vieille rengaine, dit-on; à
+les journaux hostiles. Ah! la vieille rengaine, dit-on;
 nous voilà revenus à ces calembredaines auxquelles on
 ne croit plus de notre temps; le pays est trop éclairé.
 Vous connaissez tous les articles fort bien faits qu'on a
@@ -4031,8 +4030,7 @@ Car on l'a prononcé de tout temps, depuis que la
 pensée française s'est libérée, depuis que l'esprit de la
 Réforme, de la philosophie et de la Révolution, est
 entré dans les institutions de la France: le cléricalisme
-est toujours l'ennemi. Il l'est aujourd'hui plus que ja- -
-mais, parce que, plus que jamais, les congrégations,
+est toujours l'ennemi. Il l'est aujourd'hui plus que jamais, parce que, plus que jamais, les congrégations,
 qui sont véritablement son armée, sont puissantes,
 riches et redoutables.
 
@@ -4054,7 +4052,7 @@ la fondation de la République, de cette République
 
 [p. 131] Est-ce pour la prière ou pour la charité que ces
 grosses ressources sont accumulées? Allez le demander
-à cette caisse des Assomptionnisies— dont je ne dirais
+à cette caisse des Assomptionnistes— dont je ne dirais
 rien, parce qu'un procès est engagé — mais dont il paraît cependant certain que le commissaire de police a
 constaté la richesse relative. (Sourires)
 
@@ -4107,7 +4105,7 @@ c'est bien celui-là. (Assentiment unanime et applaudis-
 
 Nous avons le droit d'exiger de tous les candidats
 qui se réclament de nous des déclarations précises
-cet égard, et s'il est un vote que nous devons demander
+à cet égard, et s'il est un vote que nous devons demander
 à nos amis, c'est celui de la loi sur les associations, qui
 [p. 133] est destinée à prévenir et à punir les excès des congrégations. (Nouveaux applaudissements)"
 
@@ -4119,15 +4117,15 @@ une citation d'un livre intitulé La France noire, qui
 contient des renseignements très intéressants et très
 autorisés, paraît-il, sur l'organisation actuelle du parti
 clérical; j'y voyais cette petite énumération que je
-prends la liberté de mettre sous vos yeux, et quin'a
+prends la liberté de mettre sous vos yeux, et qui m'a
 beaucoup frappé: « Ces congrégations, où sont leurs
 chefs? A l'étranger. Que sont leurs chefs? Des étrangers. Ludovic Martin, général des jésuites, est Espagnol; le supérieur général des dominicains est Prussien; le ministre général des franciscains, étranger
 étrangers également celui des barnabites, le recteur,
 curateur et procurateur des rédemptoristes, des prémontrés, — je passe les noms — des capucins, des
 bénédictins, etc. Tous ces cosmopolites combinent
-Rome le plan d'asservissement de notre pays. (Longs
+à Rome le plan d'asservissement de notre pays. (Longs
 
-Ils ont d'ailleurs pour les seconder ceux qui s'intitulent en France si ironiquement les nationalistes. Puisqu'on parle de la patrie française et des nationalistes,
+applaudissements) Ils ont d'ailleurs pour les seconder ceux qui s'intitulent en France si ironiquement les nationalistes. Puisqu'on parle de la patrie française et des nationalistes,
 voici du vrai et du bon nationalisme. Faire en sorte que
 les affaires politiques de la France ne soient dirigées ni
 même influencées par une force dont le centre d'action
@@ -4149,7 +4147,7 @@ gouvernement est inspiré des idées qui me semblent
 justes et fondamentales en cette matière. Ce n'est pas
 sur des arguments d'opportunité politique, c'est sur les
 principes essentiels du droit public et privé français que
-doit reposer une loi sur les associations: si on la comprend ainsi, elle suffira à enrayer le mal. C'estun principe de droit civil que nul ne peut aliéner ce qui n'est
+doit reposer une loi sur les associations: si on la comprend ainsi, elle suffira à enrayer le mal. C'est un principe de droit civil que nul ne peut aliéner ce qui n'est
 pas aliénable, sa liberté et sa personnalité: c'est encore
 un principe de droit civil qu'on ne met pas dans le
 commerce. ce qui ne peut y être mis, qu'on ne peut pas
@@ -4168,7 +4166,7 @@ commune, à la surveillance des lois, et qui sont concentrés entre les mains de
 obscur et mystérieux. (Très bien! très bien! et applaudissements)
 
 Si une loi établie sur ces principes si clairs, si simples,
-si évidents qui sont, puis-je dire, en déhors et au-dessus
+si évidents qui sont, puis-je dire, en dehors et au-dessus
 de la politique, qui sont des principes conformes aux
 lois générales du développement de toutes les sociétés
 libres, si une loi de ce genre est votée — et j'espère
@@ -4176,7 +4174,7 @@ qu'elle le sera bientôt — la première bataille, la plus importante, sera gag
 
 toutes les autres. (Très bien! très bien
 
-Mais je m'aperçois qu'après vous avoir promis d'être
+!) Impôt progressif, retraites ouvrières, revision constitutionnelle Mais je m'aperçois qu'après vous avoir promis d'être
 bref, je me laisse entraîner à parler plus longtemps que
 je n'aurais voulu. Aussi bien quelques minutes me sufliront pour achever d'exposer ce que j'avais l'intention de
 dire.
@@ -4224,21 +4222,19 @@ citoyens, puissants et riches, petits et faibles, et vous
 envers tous, cette satisfaction que chacun éprouve
 quand, malheureux lui-même, il sait que son malheur
 ne provient pas de la volonté des autres, mais est le
-résultat d'une force de la nature contre laquélle la
+résultat d'une force de la nature contre laquelle la
 conscience et la volonté humaines sont impuissantes.
 (Très bien! très bien!)
 
 Ce programme, je n'ai pas besoin de le développer,
 nous y restons fidèles. Nous restons également fidèles
-la dernière partie de notre programme. Il y a un levier
+à la dernière partie de notre programme. Il y a un levier
 nécessaire pour arriver à la réalisation de ces réformes,
 ainsi qu'à une direction plus régulière des affaires de la
-République: c'est la revision de la Constitution (Ap-
-
-plaudissements) que nous n'avons pas le droit d'oublier. Il ne faut pas croire que nous en avons parlé
-certaines époques uniquement par des nécessités de
+République: c'est la revision de la Constitution (Applaudissements) que nous n'avons pas le droit d'oublier. Il ne faut pas croire que nous en avons parlé
+à certaines époques uniquement par des nécessités de
 tactique parlementaire, ou parce que nous avions
-nous plaindre du Sénat. (Rires) Ce ne sont pas de pareilles raisons qui déterminent les hommes politiques
+à nous plaindre du Sénat. (Rires) Ce ne sont pas de pareilles raisons qui déterminent les hommes politiques
 véritables; ils ne se laissent guider que par des raisons
 de principe. Notre Constitution, débile dès sa naissance — tous ceux qui l'ont mise au monde vous le
 diraient — a été depuis lors passablement secouée par.
@@ -4260,13 +4256,13 @@ Voilà pour notre compte sans y changer un mot, en
 restant fidèles aux mêmes idées et aux mêmes principes, quel est encore aujourd'hui notre programme
 voilà ce que nous devons défendre encore demain
 devant les collèges électoraux du Sénat qui vont se
-réunir, et ce quenous devons demander aux candidats
+réunir, et ce que nous devons demander aux candidats
 de défendre avec nous.
 
 N'ayons aucune crainte. On nous parlait hier, à la
-notre pays, beaucoup de fils de Rabelais et de La
+Chambre, de Rabelais et de La Fontaine. Il y a, dans notre pays, beaucoup de fils de Rabelais et de La
 Fontaine, qui n'ont pas perdu le vieux bon sens français et qui sont parfaitement capables de montrer
-ceux qui espèrent les leurrer par de grands mots que,
+à ceux qui espèrent les leurrer par de grands mots que,
 sous les grands mots, il y a de petites choses, et
 derrière les grands sentiments de mauvaises intentions.
 
@@ -4310,11 +4306,11 @@ la guerre au nationalisme. Il avait paru se réserver un
 [p. 140] peu, et même beaucoup pendant l'affaire Dreyfus.
 laissait entendre discrètement que le champ de bataille
 lui paraissait mal choisi pour résister à l'insolence militariste et à l'intrigue cléricale, comme si les partis
-choïisissaient le champ de combat, comme si la force
+choisissaient le champ de combat, comme si la force
 
 des événements ne marquait pas à tous l'heure et le
 lieu de la rencontre. Mais cette fois M. Léon Bourgeois
-est très net et presque violent. Il dénonce la cohue nationaliste comme « le parti sans nom comme le rassemblement de toutes les forces de reaction qui, n'osant
+est très net et presque violent. Il dénonce la cohue nationaliste comme « le parti sans nom », comme le rassemblement de toutes les forces de reaction qui, n'osant
 arborer leur drapeau traditionnel, leur emblème monarchique ou leur bannière cléricale, haussent au-dessus
 de leurs passions rétrogrades et de leurs convoitises
 contradictoires l'image profanée de la patrie.
@@ -4357,7 +4353,7 @@ qui importe, se borne-t-il à « remercier » le ministère
 pour ses actes passés, et il a bien l'air en effet de « le
 remercier
 
-De plus, M. Léon Bourgeois, qui a longuement insisté
+». De plus, M. Léon Bourgeois, qui a longuement insisté
 sur le projet de loi contre les congrégations, n'a pas dit
 un mot du projet de loi ministériel sur l'enseignement.
 Il le laisse doucement glisser à l'eau, et il n'est pas
@@ -4435,6 +4431,7 @@ avons tiré ce deuxième cahier à 1,300 exemplaires:
 outre 225 exemplaires d'abonnements annuels gra « tuits et exemplaire d'abonnement annuel gratuit
 payé d'ailleurs,
 nous l'envoyons à 75 abonnés ferme,
+— à 18 y abonnés éventuels,
 et nous faisons 4 services d'échange.
 
 Nous continuerons Sans doute à publier, dans le

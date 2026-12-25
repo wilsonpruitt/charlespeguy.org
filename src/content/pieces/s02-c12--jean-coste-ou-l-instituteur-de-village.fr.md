@@ -15,74 +15,66 @@ dE PRÉFACE DE L'ÉDITEUR
 
 J'étais délégué aux éditions dans une société anonyme.
 Re: à capital et personnel variables quand me parvint la
-%re copie du roman que l'on va lire. Je ne connaissais pas
+copie du roman que l'on va lire. Je ne connaissais pas
 l'auteur. Un camarade commun lui avait donné le
 nom de la librairie Georges Bellais. Maltraité par les
 éditeurs bourgeois, il s'adressait à nous de confiance. Il
 nous envoyait son livre et ne s'était pourvu d'aucune
 J'emportai la copie chez moi. Je la lus attentivement.
-4: Je n'ai jamais été de ces grands abatteurs qui expédient
+Je n'ai jamais été de ces grands abatteurs qui expédient
 cinq in-octavo dans leur matinée. Il me fallut ma jour_… néeentière du dimanche pour lire les deux cent soixante
 et quelques pages manuscrites.:
-Employé fidèle je rendis compte au conseil d'adminis-
-“AE tration que ce livre me paraissait bien. Le conseil délégua l'un de ses membres à prendre connaissance de la
+Employé fidèle je rendis compte au conseil d'administration que ce livre me paraissait bien. Le conseil délégua l'un de ses membres à prendre connaissance de la
 copie.
 L'administrateur délégué n'hésita pas: J'ai vu, dit-il,
-é ce roman, c'est bien long, c'est ennuyeux, et puis c'est » bien noir, il n'y a pas des gens aussi malheureux
-Je dus m'incliner devant cet arrét. La critique littéraire d'un employé ne vaut pas contre la critique littéraire d'un patron.
+ce roman, c'est bien long, c'est ennuyeux, et puis c'est » bien noir, il n'y a pas des gens aussi malheureux
+que ça. Je dus m'incliner devant cet arrét. La critique littéraire d'un employé ne vaut pas contre la critique littéraire d'un patron.
 
 Mais dès lors j'espérai qu'un éditeur pauvre accueillerait librement un jour la copie d'un auteur pauvre.?
 
 Je gardai le manuscrit chez moi. Je suis heureux que
 
-de les cahiers le publient enfin. ne
-RER Il n'y a pas des gens aussi malheureux. — Je n'enveux
-pas au riche administrateur qui de cette simple propoz
-sition étranglait doucement une œuvre et un homme, Je
-à le plains. À moins d'avoir du génie, un homme riche ne
+les cahiers le publient enfin. ne
+RER Il n'y a pas des gens aussi malheureux. — Je n'en veux
+pas au riche administrateur qui de cette simple proposition étranglait doucement une œuvre et un homme, Je
+le plains. À moins d'avoir du génie, un homme riche ne
 peut pas imaginer ce qu'est la pauvreté. De ce défaut
 
-vient cette faiblesse d'esprit que nous remarquons chez. +0
+vient cette faiblesse d'esprit que nous remarquons chez.
 
 la plupart des riches. Avec cette faiblesse d'état ils méconnaissent l'amertume des événements et l'âpreté des
 hommes. Ils sont ainsi et demeurent pour la plupart des
 
-niais, des puérils, des fades. On ne saurait leur en vou- Diet
-
-loir. Mais il est regrettable que de plus en plus ce soient
+niais, des puérils, des fades. On ne saurait leur en vouloir. Mais il est regrettable que de plus en plus ce soient
 
 de ces riches qui, sous le nom devenu officiel de socialistes, fassent profession de représenter l'immense mul.
 titude pauvre. L'homme le plus talentueux du monde,
 
-s'il n'a pas manqué de pain, ignore des cercles quenous
+s'il n'a pas manqué de pain, ignore des cercles que nous
 connaissons.
 
 Et puis c'esttrop noir. — Si nos abonnés veulent bien
-lire d'un esprit non prévenu, ils verront que l'auteur a “AE
+lire d'un esprit non prévenu, ils verront que l'auteur a
 
-très honnétement mis son attention à n'exagérer pas. …
+très honnétement mis son attention à n'exagérer pas.
 
 Son œuvre est sobre autant qu'elle est probe.
 Ceux qui veulent qu'une œuvre d'art soit socialiste,
 
 ceux qui, avant de jeter les yeux sur le roman qu'on
 leur envoie, se demandent s'il entre ou n'entre pas dans
-ï les formules des docteurs et dans les motions des con- on.
-grès seront ici déçus. Nous les avertissons qu'ils seront TVR À
+les formules des docteurs et dans les motions des congrès seront ici déçus. Nous les avertissons qu'ils seront
 toujours déçus par l'institution de nos cahiers. Justement
-parce que nous respectons nos convictions nous éviterons À Le
+parce que nous respectons nos convictions nous éviterons
 
 scrupuleusement de demander aux auteurs qui nous
 me __font l'amitié d'accepter l'hospitalité de nos cahiers rien
 qui ressemble à des négociations.
 Je dirais que l'auteur est un réaliste si ce nom de réa-
-… Liste n'avait été usurpé par certains faux lyriques d'ima- Le:
-gination. Nous dirons plutôt que l'auteur est histo-
-‘rien, historien de son temps, de sa région, de son pays,
+… Liste n'avait été usurpé par certains faux lyriques d'imagination. Nous dirons plutôt que l'auteur est un historien, historien de son temps, de sa région, de son pays,
 de son entourage, de son métier. Primaire, ancien
 instituteur, de culture primaire, aujourd'hui professeur
-d'école normale primaire, il connaît la vie de l'ensei- À
-gnement primaire par cette expérience personnelle que
+d'école normale primaire, il connaît la vie de l'enseignement primaire par cette expérience personnelle que
 rien ne peut remplacer.
 
 Les hommes et les institutions dont il nous présente
@@ -93,9 +85,10 @@ qu'un solide rétablissement des instituteurs ferait plus
 pour les fins qui nous sont communément chères que le
 vain foisonnement des formules, des programmes et des
 phrases.
+Charles Péguy
 Comme gérant des cahiers, je prie qu'on nous pardonne si ce cahier paraît avec assez de retard, On m'excusera sur ce il est très considérable. Nous avons eu
-aussi un très gros travail d'administration ‘et de librai- à
-rie. En cette fin d'année scolaire nous sommes assez
+aussi un très gros travail d'administration ‘et de librairie.
+En cette fin d'année scolaire nous sommes assez
 fatigués. Enfin l'auteur, tout occupé à son travail universitaire, m'a laissé le soin de corriger les épreuves. Il
 m'a même laissé plein pouvoir d'apporter ces légères
 corrections d'écriture qui sont définitives et que l'on ne
@@ -110,14 +103,14 @@ de ce qu'il a insisté pour que nous fissions, après la fin de
 son roman, une annonce détaillée de notre institution.
 Nous avons ainsi assemblé à la fin de ce cahier beaucoup
 de renseignements.
-(1 La pendule de la première classe marque dix heures.
+La pendule de la première classe marque dix heures.
 Le directeur de l'école, M. Largue, fait un signe.
 Aussitôt, un élève quitte son pupitre, sort, et va mettre
 en branle la cloche félée, appendue tout près d'un couloir, sorte de boyau étroit et sans jour, par lequel
 l'école des garçons, sise derrière la mairie de Peyras,
 communique avec le dehors.
 
-la voix cassée de la cloche répond un brouhaha
+A la voix cassée de la cloche répond un brouhaha
 
 joyeux. Le bourdonnement d'une ruche en éveil court
 au bas de la vétuste et branlante bâtisse dont le rez-dechaussée, en contre-bas du sol de la hauteur d'une
@@ -138,10 +131,10 @@ passage étroit et bordé de müûriers qui s'étend au
 devant de l'école et que barre, de l'autre côté, le haut
 mur entourant les dépendances de la mairie. Là, les
 
-rangs se reforment, compacts, s'ébranlent de nouveau Le
+rangs se reforment, compacts, s'ébranlent de nouveau
 au signal et, toujours en chantant, les pieds martelant
 le cailloutis du sol, longent le jardin du directeur,
-emontent vers la cour, en contre-haut, ombragée de
+remontent vers la cour, en contre-haut, ombragée de
 quelques pins élevés, et à laquelle on accède par un
 escalier de plusieurs marches. Un dernier signal: la
 troupe enfantine se disloque, se disperse dans une clameur de joie et bientôt la récréation bat son plein.
@@ -152,18 +145,18 @@ barbiche poivre et sel et de sa taille haute et raide,
 bien prise dans une redingote de coupe désuète — mais
 au regard hésitant et sournois sous le binocle, redescendit dans son jardin. Un sécateur à la main, il se mit
 arracher les mauvaises herbes qui pointaient et
-et à tailler les brindilles sèches etles gourmands de ses
+là et à tailler les brindilles sèches et les gourmands de ses
 arbustes négligés pendant un mois et demi de vacances.
 
 Les trois adjoints étaient demeurés ensemble dans la
-eour de récréation. Quoique un seul d'entre eux fût de
+cour de récréation. Quoique un seul d'entre eux fût de
 service, ils continuèrent à causer, en marchant de long
 en large et en surveillant du coin de l'œil les jeux
 bruyants de leurs élèves.
 Bientôt, un gamin, envoyé au dehors, reparut et, tout
 rouge d'avoir couru, leur tendit un journal de la région.
 s'arrêtèrent et, la feuille fraîchement imprimée
-euverte à la troisième page, ils parcoururent d'un regard
+ouverte à la troisième page, ils parcoururent d'un regard
 les colonnes de la chronique locale.
 
 — Rien encore, — fit le plus âgé, Jean Coste, un grand
@@ -175,7 +168,7 @@ eraignent un changement.
 
 — Le fait est que nous voici rentrés des vacances
 
-Pan [p. 3] depuis plusieurs jours et qu'on ne se presse guère.
+[p. 3] depuis plusieurs jours et qu'on ne se presse guère.
 est temps cependant qu'on sache à quoi s'en tenir.
 
 — Bah! — s'écria le troisième adjoint, d'un ton frondeur, — je sais, moi, de quoi il retourne. J'ai reçu, ce
@@ -240,34 +233,33 @@ sa vie: me voilà proche de la trentaine. Vous savez que
 l'inspecteur d'académie a son dada. Pour être nommé
 directeur d'une école importante, il faut, avec lui, avoir
 passé plusieurs années dans une école de village. Il n'a
-pas tort d'ailleurs, à mon humble avis. Aussi souhaitéje, pour mon avenir, qu'une nomipation m'arrive.
+pas tort d'ailleurs, à mon humble avis. Aussi souhaitéje, pour mon avenir, qu'une nomination m'arrive... A
 ce moment, la sonnette de la porte d'entrée tinta.
 — Le facteur! — fit Coste en regardant par dessus le
 parapet de la cour.
 
 [p. 5] Déjà, M. Largue, son sécateur à la main, rejoignait
-à le facteur. Gravement, il posa son binocle sur son grand
+le facteur. Gravement, il posa son binocle sur son grand
 nez recourbé et parcourut les suscriptions des lettres.
 Puis, avec un sourire faux et malicieux, il se dirigea
 vers la cour, tout en humant une prise avec un air de
-satisfaction. . —
+satisfaction. —
 Tenez, monsieur Coste — dit-il, après avoir fourré
 la tabatière dans la poche de son gilet, — tenez, un pli
 de l'inspection académique pour vous.
 L'adjoint s'en saisit et arracha les bandes, un peu
 fiévreusement.
-Ça — y est, fit-il. On m'envoïe à Maleval... Ma foi,
+Ça — y est, fit-il. On m'envoie à Maleval... Ma foi,
 tant mieux.
 — Oh! s'empressa d'ajouter M. Largue, — vous serez
 très bien pour votre début... Maleval n'est pas très loin
 d'ici et, en outre, il est à deux pas du chef-lieu du
 département... à peine trois ou quatre lieues... surtout
-qu'on va construire un chemin de fer d'intérèêt local qui
+qu'on va construire un chemin de fer d'intérêt local qui
 y passera et vous transportera à Montclapiers en une
 demi-heure. —
 Quelle population? interrogea le deuxième adjoint.
-— Trois cents habitants environ, répondit le direc-
-- teur, — peut-être plus, peut-être moins... Je connais
+— Trois cents habitants environ, répondit le directeur, — peut-être plus, peut-être moins... Je connais
 mal ce poste et ne suis guère renseigné sur les avantages
 qu'on y a... Mais sûrement M. Coste aura le secrétariat
 de la mairie.
@@ -280,7 +272,7 @@ et complaisant qui jurait avec le regard faux de son
 œil pétillant de joie satisfaite.
 
 [p. 6] Il avait craint d'abord que l'adjoint ne se montrât
-mécontent de son déplacement etla tranquillité de Coste
+mécontent de son déplacement et la tranquillité de Coste
 le rendait plein d'égards, contrairement à son habitude.
 M. Largue était enchanté de se débarrasser de lui, sans
 récriminations et sans fâcheries.
@@ -299,8 +291,8 @@ ce soit dès aujourd'hui ou demain, peu importe... Vous.
 pourrez donc dire à môssieu l'Inspecteur que le service
 est assuré et que je ne vois aucun inconvénient à ce
 que vous vous occupiez de votre départ sans avoir
-revenir en classe.
-- Coste remercia. —
+à revenir en classe.
+Coste remercia. —
 Est:il aimable aujourd'hui, le singe! — dit-il à voix
 basse à ses collègues, en leur serrant la main, pendant
 que le directeur s'éloignait. — On voit bien que je fiche
@@ -309,7 +301,7 @@ ses airs et ses prévenances gouailleuses 2... Ah! l'animal! s'il a hâte de me 
 père Largue.…. Je vous souhaite ses bonnes grâces.
 Les adjoints —
 Oui, à condition de faire son piquet, le soir, dit
-l'un. Merci, ce qu'on s'en fiche du bonhomme et deses
+l'un. Merci, ce qu'on s'en fiche du bonhomme et de ses
 paroles melliflues et pédantes.… Il peut nous attendre.
 Coste se retira.
 [p. 7] Plusieurs de ses élèves l'arrêtèrent, l'un demanda:
@@ -325,11 +317,11 @@ avait eus, à peu près tous, dans sa classe, et n'avait
 épargné ni ses soins, ni ses peines pour les instruire.
 — Sont-ils ingrats tout de même! pas un adieu ni
 un merci, de la curiosité seulement, — murmura ladjoint, non sans un léger serrement de cœur.
-Coste prit dans sa classe quelques livres et menus
+II Coste prit dans sa classe quelques livres et menus
 objets, en bourra sa serviette et enfila le couloir. D'ur
 pas rapide, il traversa la cour de la mairie. Mais
 une fois dans la rue, son empressement tomba. Certes,
-- pour sa part, il était heureux de s'en aller. N'échappaitil pas aïnsi à la quasi-servitude où l'avait tenu l'autorité
+pour sa part, il était heureux de s'en aller. N'échappaitil pas ainsi à la quasi-servitude où l'avait tenu l'autorité
 tâtillonne de M. Largue, avec lequel il n'avait jamais
 bien vécu? Oui, mais sa femme, quel accueil allait-elle
 faire à l'annonce d'un départ immédiat? En même
@@ -353,7 +345,7 @@ choses lorsqu'on est sur le point de les quitter, les
 années paisibles, quoique un peu difficiles, qu'il avait
 vécu à Peyras, avant et depuis son mariage.
 
-Sept ans auparavant, il débarquaïit, par un tiède et
+Sept ans auparavant, il débarquait, par un tiède et
 pareil jour d'automne, dans cette cité déchue et calme,
 mais qui garde un certain grand air de son passé historique et du temps où les états de la province y siégeaient, où un prince du sang y résidait.
 Puis un petit café devant lequel il passait lui rappela
@@ -367,8 +359,7 @@ Louise, sa femme aujourd'hui. Il était à Peyras depuis
 une quinzaine de jours. L'après-midi d'un dimanche, il
 accompagnait son nouveau camarade, dans une promenade sur les bords du fleuve. Là, rencontre prévue et
 peut-être arrangée par Marcel, ils avaient trouvé deux
-jeunes filles, l'une Rosette, déjà la bonne amie de Mar-.
-cel, l'autre Louise. Presque aussitôt, Rosette et Marcel
+jeunes filles, l'une Rosette, déjà la bonne amie de Marcel, l'autre Louise. Presque aussitôt, Rosette et Marcel
 s'enlaçaient et se perdaient entre les roseaux chanteurs
 
 [p. 9] et les saules dorés du rivage, les laissant, Louise et lui,
@@ -381,14 +372,13 @@ assis sur l'herbe roussie d'un talus, à l'ombre d'un
 frêne, vêtu d'or clair, ils causaient comme de bons,
 amis. Lui remarquait que Louise était bien jolie, malgré
 sa taille menue. Son pâle visage d'anémique, sa peau
-fine, réticulée de veines bleues autour des tempes etsur
+fine, réticulée de veines bleues autour des tempes et sur
 le front, son nez droit, aux narines roses et frémissantes, ses dents superbes et surtout ses yeux bruns,
-mi-clos et sisouriants, en faisaient une créaturette charmante. Elle, de son côté, ne le trouvait pas trop désagréable, — car elle le regardait du coin de ses yeux
+mi-clos et si souriants, en faisaient une créaturette charmante. Elle, de son côté, ne le trouvait pas trop désagréable, — car elle le regardait du coin de ses yeux
 rieurs et avec une gaucherie adorable. Louise avait
 alors dix-sept ans et on ne lui connaissait pas encore
-d'amoureux. Aussi se montrait-elle flattée des atten-,
-tions et des prévenances polies de ce grand garçon, un
-monsieur aux mains blanches, un « professeur tant
+d'amoureux. Aussi se montrait-elle flattée des attentions et des prévenances polies de ce grand garçon, un
+monsieur aux mains blanches, un « professeur », tant
 désiré comme bon ami par toutes lesgrisettes de Peyras,
 alléchées depuis son arrivée, car, quelques années
 
@@ -397,16 +387,15 @@ une dame, en se faisant épouser par un instituteur.
 
 Elle très fière de plaire et de se croire déjà distinguée, lui très galant auprès de cette belle enfant, ils
 avaient gentiment babillé et avaient fini par se regarder
-tendrement. Tant il y qu'au retour des deux amoureux, Marcel et Rosette, égarés sous les saules, ils se
+tendrement. Tant il y a, qu'au retour des deux amoureux, Marcel et Rosette, égarés sous les saules, ils se
 sentaient d'accord et commençaient même à fleureter
 
-- ensemble. A le voir si vite épris de sa joliesse, Louise
+ensemble. A le voir si vite épris de sa joliesse, Louise
 en oubliait qu'il était un peu bigle. Quand ils se séparèrent, à l'entrée de la ville, ils se serrèrent fortement
 la main, échangèrent un long regard d'intelligence et se
 promirent de se retrouver encore le dimanche d'après,
 
-[p. 10] aux berges du fleuve, rendez-vous habituel des amou- LES
-reux de Peyras.…..
+[p. 10] aux berges du fleuve, rendez-vous habituel des amoureux de Peyras.…..
 
 Ces lointains souvenirs, rapidement évoqués, étaient
 très doux au cœur de Coste et l'attendrissaient encore.
@@ -426,9 +415,8 @@ et de Louise. Bras dessus bras dessous, riches de vie
 et d'amour, ils prenaient, pour reconduire leurs amoureuses chez elles, le chemin des écoliers, malgré le froid
 qui piquait ou l'obscurité de certaines ruelles; de gaieté
 de cœur, les jeunes filles risquaient les gronderies maternelles, afin de passer ensemble une demi-heure, une
-heure de plus. Et dans les recoïins obscurs, dans les
-venelles solitaires, c'étaient des rires fous, des confi- )
-dences puériles, des baisers pris à la dérobée ou follement rendus, lèvre contre lèvre, puis des étreintes
+heure de plus. Et dans les recoins obscurs, dans les
+venelles solitaires, c'étaient des rires fous, des confidences puériles, des baisers pris à la dérobée ou follement rendus, lèvre contre lèvre, puis des étreintes
 longues et passionnées avant de se séparer.
 
 Enfin, après quelques mois de ces gentils manèges,
@@ -449,7 +437,7 @@ par ce monsieur, fonctionnaire de l'État, d'une condition
 
 si supérieure à la sienne; le dimanche, il le suivait
 
-café où l'instituteur et ses amis fréquentaient. Même,
+au café où l'instituteur et ses amis fréquentaient. Même,
 
 après des libations prolongées, toujours payées par
 
@@ -476,7 +464,7 @@ résistance et en connaissait les raisons. Aux vacances
 précédentes n'avait-il pas osé, peu calculateur et insouciant, dédaigner la femme qu'ils lui avaient dénichée?
 Un superbe parti, certes, c'est-à-dire une grosse paysanne, mi-demoiselle après deux années de couvent, et
 dont l'apport consistait en six mille francs de beaux
-écus, presque autant en terres, et des espérances quÊ
+écus, presque autant en terres, et des espérances qui
 
 [p. 12] plus est! Ils ne pardonnaient guère à leur fils de ne
 pas les avoir docilement écoutés. Un mariage qu'ils
@@ -484,17 +472,17 @@ avaient si bien manigancé, pateliné, mijoté, depuis
 belle lurette, et tant caressé dans leurs rêves! Car ils
 espéraient que leur enfant, pour lequel ils avaient peiné
 dur, dépensé, disaient-ils, des sommes folles et même
-grevé leurs vignes, déjà menacées du phylloxera, leur
+grevé leurs vignes, déjà menacées du phylloxéra, leur
 en tiendrait compte, une fois bien marié. Aussi, désillusionnés, s'opposèrent-ils tout de à pareille sottise.
 Coste, pourtant, laissa passer les jours et continua
-fréquenter chez Louise, sa fiancée, puisqu'il avait donné.
+à fréquenter chez Louise, sa fiancée, puisqu'il avait donné.
 sa parole, jusqu'au moment où il réussit à arracher
-ses parents leur consentement, en les menaçant de
+à ses parents leur consentement, en les menaçant de
 partir pour les colonies, s'ils s'obstinaient plus longtemps à empêcher la réalisation de ses chers désirs.
 Les vieux cédèrent alors, mais ils ne voulurent point
 assister à ce mariage qu'ils déploraient et qui ruinait
 leurs espérances. Ils signifièrent même à leur fils qu'ils
-ne recevraient jamais sa femme dans leur maisonet
+ne recevraient jamais sa femme dans leur maison et
 tinrent rigueur plus de deux ans. La naissance de Paul
 — âgé aujourd'hui de cinq ans — les ébranla: leur
 cœur de grands-parents s'attendrit à la longue et tout
@@ -502,7 +490,7 @@ parut oublié.
 Cependant Jean et Louise étaient heureux et sans ambition: lui gagnant près de 1.500 francs, — y compris les
 indemnités et suppléments payés par la ville, — elle
 continuant à aller à son magasin, ils possédaient une
-certaine aisance. Quelles fêtes, quandils se retrouvaient,
+certaine aisance. Quelles fêtes, quand ils se retrouvaient,
 le soir, la journée finie, dans le petit appartement qu'ils
 avaient loué à l'extrémité du faubourg et dont les fenétres donnaient sur la campagne où ils s'étaient connus
 et aimés! Jean adorait de plus en plus cette exquise et
@@ -521,7 +509,7 @@ joyeuses promenades pour aller embrasser le cher petitou. Puis Rose vint au mond
 resta longtemps souffrante. Coste alors l'avait obligée
 à abandonner sa place de demoiselle de magasin. Depuis
 longtemps, il rêvait d'avoir sa femme chez lui et toute
-lui. Aussi prit-il gaiement cette détermination dictée par
+à lui. Aussi prit-il gaiement cette détermination dictée par
 la nécessité de laisser Louise se rétablir en paix mais
 un peu aussi par son amour jaloux. Il savait, en effet,
 combien les grisettes, à la sortie des magasins, sont,
@@ -543,7 +531,7 @@ tourmentât. Tout cela valait bien les quelques centaines
 d'écus que Louise gagnait si péniblement, par an, dans
 sa mercerie, à rester debout, du matin au soir, derrière
 
-[p. 14] un comptoir, Cet argent, en outre, aurait à peine suffi à En
+[p. 14] un comptoir, Cet argent, en outre, aurait à peine suffi à
 payer les gages et les inévitables gaspillages d'une
 bonne prodigue et revêche qu'auraient nécessitée désormais les menus soins à donner aux enfants. Doué
 d'un caractère insouciant, préférant sa tranquillité complète à tout supplément de gain, Coste ne pensait guère
@@ -559,19 +547,19 @@ et triomphante, au bras de son mari en redingote et
 haut de forme, devant ses anciennes compagnes, appariées, elles, à des artisans, et qui la jalousaient beaucoup.
 III
 Tout en cheminant, Coste, de plus en plus attendri,
-se remémorait ainsi ouplutôt, grâce aux prestiges de
+se remémorait ainsi ou plutôt, grâce aux prestiges de
 son imagination, voyait, par scènes incohérentes mais
 lumineuses, se dérouler en lui tout ce passé si cher.
-s'attristait, souffrait presque maintenant à l'idée de
+Il s'attristait, souffrait presque maintenant à l'idée de
 laisser derrière lui une partie — la meilleure peut-être—
 de son existence, en quittant, si brusquement et pour
 l'inconnu, cette ville paisible et aimée. A chaque pas,
 à chaque tournant de rue, ne lui rappelait-elle pas tant
-à de doux souvenirs qu'y avait semés son amour et dont
+de doux souvenirs qu'y avait semés son amour et dont
 elle semblait s'embellir, se parfumer, plus souriante,
 plus familière, plus parlante, ce matin-là, comme pour
 se mieux faire regretter?
-[p. 15] EtJean se sentit très triste tout d'un coup. Il est vrai:
+[p. 15] Et Jean se sentit très triste tout d'un coup. Il est vrai:
 que sa tristesse s'évapora, tandis qu'il causait avec
 l'inspecteur primaire chez qui il venait de monter et qui
 ne fit aucune difficulté pour lui octroyer une liberté entière.
@@ -608,12 +596,12 @@ lèvres décolorées, elle lui paraissait toujours la chère
 et adorable créature d'antan.
 
 Sous ce chaud regard d'amour qui l'enveloppait toute,
-la figure souffrante de Louise s'épanouït: elle sourit et
+la figure souffrante de Louise s'épanouit: elle sourit et
 
 [p. 16] ses gencives apparurent presque aussi blanches que ses
 dents. —
 Mais, — remarqua-t-elle, — il est donc déjà midi
-que tu sois là... Je ne croyais pas qu'il füt si tard.
+que tu sois là... Je ne croyais pas qu'il fût si tard.
 — A peine onze heures, chérie... C'est une surprise.
 je viens de chez l'inspecteur et, en passant, j'ai voulu
 t'embrasser. —
@@ -637,10 +625,10 @@ nommé.
 Il sortit de sa poche sa nomination, la déplia et la lui
 tendit.
 Louise la parcourut. Ses yeux se remplirent de larmes
-et un profond soupir s'exhala de sa poitrine oppresSec.
+et un profond soupir s'exhala de sa poitrine oppressée.
 — Ah! mon Dieu! mon Dieu!.. quitter Peyras et mes
-parents! mais nôn, non... je ne veux pas, je ne veux
-à pas... tu vas refuser tout de suite...
+parents! mais non, non... je ne veux pas, je ne veux
+pas... tu vas refuser tout de suite...
 Elle sanglotait.
 [p. 17] Les enfants, voyant pleurer leur mère, s'étaient blottis contre elle, les yeux pleins de larmes aussi.
 Jean se fit câlin et tendre pour tous.
@@ -652,7 +640,7 @@ autrement. impossible de refuser; on ne m'écouterait
 pas... Puis, n'est-ce pas le sûr, le seul moyen de revenir plus tard... dans quelques années, comme directeur à Peyras?
 Louise pleurait silencieusement.
 Paul et Rose lui grimpèrent sur les genoux, la caressant de leurs menottes en lui disant:
-— Pleure pas, p'tite mère, pleure pas, mérette ché-
+— Pleure pas, p'tite mère, pleure pas, mérette chérie
 — Hou! hou! le vilain papa, — s'écria soudain Paul,
 tapant du pied et avec une grimace si drôle que Louise
 et Jean sourirent aussitôt.
@@ -668,15 +656,15 @@ notre refroidissement... Il devenait par trop embêtant,
 l'animal; je l'avais constamment sur le dos. Si tu
 l'avais vu tout à l'heure, et comme il était aimable et
 [p. 18] sucré, le bonhomme!.. Pas de regrets entre nous; aussi
-on se quitter le cœur content et, pour une fois,
+on va se quitter le cœur content et, pour une fois,
 comme les meilleurs amis du monde.
 Louise restait triste; cependant, puisque son mari
 qu'elle aimait était satisfait, elle s'efforça de sourire; dE
-mais, malgréelle, ses larmes crevèrent.
-Jean,un peuénervé, ne savait plus que faire ni que dire.
+mais, malgré elle, ses larmes crevèrent.
+Jean, un peu énervé, ne savait plus que faire ni que dire.
 Il devenait gauche; il eut un signe d'agacement sur le
 visage et se dandina fébrilement sur sa chaise.
-Louise s'en aperçut. -
+Louise s'en aperçut.
 —
 Oh! mon ami, je voudrais être contente: mais
 cela me brise le cœur de falloir quitter Peyras.
@@ -685,7 +673,7 @@ dédain qu'ont, pour le village et ses habitants, les
 artisans des petites villes, — que ferai-je au milieu de
 ces paysans méfiants et inconnus avec lesquels nous
 allons vivre. —
-Nete tourmente pas... Au contraire, tu y seras
+Ne te tourmente pas... Au contraire, tu y seras
 plus considérée qu'ici. Toi qui es coquette, — fit-il
 en la taquinant, — tu seras, là-bas, madame gros
 comme le bras. Et puis, c'est un poste de début.
@@ -697,9 +685,9 @@ Louise sembla un peu réconfortée par les assurances
 de son mari; elle fut sensible aux paroles de Jean, elle
 était femme et sa vanité, mise en jeu, y trouvait déjà
 à glaner. —
-Mais, — demanda-t-elle, inquiète encore, — vas-tu -
+Mais, — demanda-t-elle, inquiète encore, — vas-tu
 gagner là-bas comme ici?...
-— A peu près. oui, reviendra au même. J'aurai
+— A peu près. oui, ça reviendra au même. J'aurai
 mon traitement fixe de mille francs. J'espère, avec
 [p. 19] mes dix ans de services, que l'on me donnera bientôt
 ma quatrième classe, ce qui fera deux cents francs de
@@ -710,7 +698,7 @@ rapportera bien trois ou quatre cents francs. Avec ça,
 on peut vivre dans un village. Tout y est bon marché.
 Ensuite, tu sais, il y a le tour du bâton: les cadeaux
 affluent, avec ces gens-là, lorsqu'ils tuent leur cochon,
-entrent leurs récoltes, etc., etc. Va, Louison, nous y se
+entrent leurs récoltes, etc., etc. Va, Louison, nous y
 serons aussi bien si ce n'est mieux qu'ici où tout est
 horriblement cher.
 Louise parut rassérénée. Elle souriait maintenant
@@ -736,7 +724,7 @@ crédit supprimé justement cette année-là pour raisons
 d'économie, car c'est toujours sur l'argent des petits
 qu'on économise d'abord.
 
-[p. 20] Bien que le regret de partir persistât encore chez es
+[p. 20] Bien que le regret de partir persistât encore chez
 elle, Louise, rassurée, fit taire son chagrin.:
 - — Le mieux est de se préparer vite, fit Jean. Tu
 n'auras pas ainsi le temps de te manger les sangs,
@@ -744,7 +732,7 @@ comme tu dis. Une fois là-bas, tu t'acclimateras
 promptement et tu seras heureuse... Je cours prévenir
 tes parents et les prier de nous aider à emballer, ne
 serait-ce que ce soir, à la veillée. Notre mobilier est
-mince... ce sera fait en un tour de main. Lecheminde
+mince... ce sera fait en un tour de main... Le chemin de
 fer ne va pas jusqu'à Maleval... Ça nous coûterait les
 yeux de la tête d'expédier nos meubles à Montclapiers,
 puis de les faire charroyer de là à Maleval... Je vais
@@ -757,14 +745,13 @@ de ses impressions.
 Jean revint une heure après.
 — C'est entendu; ta mère va venir et ton père sera là
 aussi, la journée faite.
-9 — Qu'ont-ils dit?
+— Qu'ont-ils dit?
 — Mais rien: ils ont fort bien compris les choses.
 Ton père est content même; il se promet d'aller nous
-voir souvent, en se rendant au marché de Montcla-.
-piers. —
+voir souvent, en se rendant au marché de Montclapiers. —
 Oh! mon père, fit Louise, je le connais. Voilà au
 moins dix ans qu'il parle de fréquenter le marché de
-Montclapiers. mais l'argent, s'il saït bien le gagner, ne
+Montclapiers. mais l'argent, s'il sait bien le gagner, ne
 s'arrête pas longtemps dans sa poche et alors.
 Jean se mit à l'œuvre après le déjeuner. Quelques
 voisins et amis vinrent l'aider.
@@ -774,7 +761,7 @@ indiqua le bureau de la diligence qui va de Montclapiers
 Maleval. Pour quelques sous, un gamin dépenaillé
 s'offrit à les y conduire. Piteux et crottés, des paniers et
 des paquets sous le bras, lui remorquant Paul, elle tirant
-. Rose, ils suivirent les boulevards, cherchant à maintenir en équilibre le parapluie qui les protégeait mal.
+Rose, ils suivirent les boulevards, cherchant à maintenir en équilibre le parapluie qui les protégeait mal.
 Du ciel bas tombait une de ces pluies d'automne,
 fines et glaçantes, que les rafales du vent vous éparpillent à la face et qui s'insinuent dans le cou et dans
 les poignets. Le long des trottoirs poisseux ils allaient,
@@ -790,7 +777,7 @@ se plaignaient de leurs petites jambes ankylosées par
 une station de plusieurs heures dans la cage étroite
 d'un compartiment de troisième classe, bondé de
 voyageurs.
-Le regard mauvais, Louise bougonnaït sans cesse.
+Le regard mauvais, Louise bougonnait sans cesse.
 — Mon Dieu! est-il possible! Va, tu aurais dû
 m'écouter et rester là-bas, chez nous, — sifflait-elle, les.
 dents serrées. — Surtout dans le bel état où je suis.
@@ -801,7 +788,7 @@ Pauvres petits. ils sont éreintés…
 [p. 22] Mais, malgré ces paroles de pitié, elle ne put, tant
 étaient grands son énervement et son impatience, s'empêcher aussitôt de rudoyer Rose qui se faisait de plus
 en plus tirer, et qui se mit, sur le coup, à pleurer
-chaudes larmes et refusa d'avancer.
+à chaudes larmes et refusa d'avancer.
 — Ah! oui... en voilà du propre... Veux-tu te taire,.
 petite sotte!.. Et dire que nous pourrions être encore
 là-bas, et si tranquilles. oui, si tranquilles, seigneur
@@ -840,7 +827,7 @@ Il regarda sa montre.
 devrions être en route... Allons, vous autres, un peu de
 place, s'il vous plaît!?
 Dans la voiture déjà bondée, personne ne remue.
-Enfin, sur l'insistance du conducteur jurant et sacrant, À
+Enfin, sur l'insistance du conducteur jurant et sacrant,
 Jean et Louise arrivent à se glisser parmi toutes ces
 jambes récalcitrantes; mais, tout au plus assis sur le
 bord de la banquette, ils sont obligés de prendre les
@@ -867,11 +854,11 @@ interrogea. Jean répondit poliment. On admira les
 enfants, vraiment beaux sous leur chevelure bouclée.
 Louise sourit alors, flattée de ces louanges.
 Le crépuscule vint; on courait dans une plaine de
-vignes où trainait un reste de jour sale, qui se mourait.
+vignes où traînait un reste de jour sale, qui se mourait.
 
 [p. 24] La pluie redoubla. Elle crépitait aux vitres des
 vasistas, rayant la campagne rétrécie et déjà confuse.
-La nuit se fit tout à coup dans la voiture oùse dégageait
+La nuit se fit tout à coup dans la voiture où se dégageait
 peu à peu une odeur d'haleine viciée, d'étoffes et de
 cuir mouillé. Louise se sentit le cœur soulevé; on dut
 ouvrir un moment pour lui donner de l'air pur. Les
@@ -893,22 +880,22 @@ essieux de la voiture, la pluie s'écraser, en larges
 gouttes, contre les vitres, et sonner, par saccades, les
 grelots des chevaux, dans le roulement sourd de La
 diligence sur la route détrempée.
-était près de six heures, lorsqu'ils descendirent
-Maleval. Il faisait nuit close; heureusement, il y eut une
+Il était près de six heures, lorsqu'ils descendirent
+à Maleval. Il faisait nuit close; heureusement, il y eut une
 éclaircie au ciel; entre une percée de nuages, comme
 au fond d'un étang bleu, ourlé d'argent, rayonna la
 lune. Elle éclaira une grande rue de village, trouée de
 flaques d'eau miroitantes et flanquée de maisons basses
 et sombres.
 « Jean pria la patronne du café devant lequel la diligence s'arrête pour relayer, de lui indiquer un hôtel.
-Ace mot, la bonne femme ouvrit de grands yeux et
+A ce mot, la bonne femme ouvrit de grands yeux et
 
 garda le silence.
 [p. 25] — Je suis le nouvel instituteur, — dit Coste en réitérant sa demande.
 — Ah! mon brave monsieur, une auberge?.. Mais
 il vous faut aller à l'extrémité du village; tenez, là-bas.
 Elle tendit l'index vers le trou noir de la rue, car la
-lune venait de se cacher. -
+lune venait de se cacher.
 — Attendez, reprit-elle, le petiot va vous y mener...
 Elle appela :
 Un petit bonhomme de huit ans, les cheveux embroussaillés, apparut dans la lueur rouge des lanternes,
@@ -923,14 +910,13 @@ excédée, d'une voix lasse.
 Eniin, la lune reparut et la route s'éclaira.
 — Est-ce loin encore, mon ami? demanda Jean.
 Le gamin secoua la tête et, de plus belle, continua
-se sucer les doigts. Après quelques pas, il s'arrêta
+à se sucer les doigts. Après quelques pas, il s'arrêta
 devant la porte d'une remise; sur un écriteau, on lisait,
 On loge à pied et à cheval
 Pour chambre, ils eurent une espèce de galetas sordide, avec deux lits. Exténués, le ventre vide, ils s'assirent. Jean essaya de plaisanter. Louise boudait. On
 dévora en silence les victuailles apportées dans un
 
-[p. 26] panier. Rose et Paul furent ensuite couchés et s'endor- Se
-mirent aussitôt d'un sommeil lourd. DEN
+[p. 26] panier. Rose et Paul furent ensuite couchés et s'endormirent aussitôt d'un sommeil lourd. DEN
 peine au lit, Jean voulut embrasser Louise. Celle-ci
 le regarda d'un œil morne, plein de reproche, et ne lui
 rendit pas son baiser. La chandelle soufflée, elle lui
@@ -960,18 +946,18 @@ la chambre et la coupait de guingois.
 oublia les maussaderies de la veille. Il se sentit gai,
 réconforté et repris par son insouciance coutumière.
 
-— Quelle heure est-il? dit Louise en bäillant.
+— Quelle heure est-il? dit Louise en bâillant.
 
 — Bientôt sept heures.
 
 Il s'approcha du lit et donna à sa femme le baiser du
 réveil. Elle le lui rendit affectueusement et lui noua les
 
-- bras autour du cou, comme pour solliciter le pardon de
+bras autour du cou, comme pour solliciter le pardon de
 sa bouderie.
 — Tiens, il ne pleut plus?
 
-— Heureusemeni; regarde, il fait un temps superbe.
+— Heureusement; regarde, il fait un temps superbe.
 
 Il écarta les rideaux eflilochés et d'un blanc jaunâtre
 qui masquaient les vitres. En face de la fenêtre, un mur,
@@ -1013,7 +999,7 @@ tendresse, —
 
 Ils sont si gentils, si beaux! — reprit-elle avec un
 
-éclair d'orgueil dans les yeux. — Nous en a-tonfait
+éclair d'orgueil dans les yeux. — Nous en a-t-on fait
 des compliments, hier, dans la diligence. Petits chéris,
 sûr qu'ils dormiront jusqu'à midi.
 
@@ -1050,7 +1036,7 @@ sont à gauche, très rapprochés. Un chemin s'en va vers
 la montagne et passe au-dessus de la promenade, close
 de murs bas, où l'on se réunit le dimanche pour deviser
 ou prendre l'absinthe autour du bassin alimenté par une
-source fraiche, sous un dôme de robustes platanes.
+source fraîche, sous un dôme de robustes platanes.
 
 Un perron, orné d'une balustrade en fer, précède la
 mairie. Au coup de marteau, une vieille dame vint
@@ -1080,7 +1066,7 @@ comme secrétaire de mairie.
 Une grande table ronde, des chaises en paille, une
 bibliothèque contenant les archives et quelques livres,
 
-deux ou trois gravures encadrées et le buste dela République composaient tout l'ameublement de la salle.
+deux ou trois gravures encadrées et le buste de la République composaient tout l'ameublement de la salle.
 [p. 30] — Combien aurai-je pour ce travail? s'informa Coste.
 — Deux cent cinquante francs... Oh! ce n'est pas
 bien pénible.
@@ -1092,7 +1078,7 @@ sur trois cents francs.
 les bois ou les vignes, jusqu'à la nuit close. Le dimanche,
 ils songent plutôt à se reposer qu'à venir nous tracasser. Même, je trouve qu'ils se désintéressent trop
 de ce que leurs enfants font à l'école.
-— Certes, dit Coste, il est préférable qu'ils ne nous +2
+— Certes, dit Coste, il est préférable qu'ils ne nous
 ennuient pas trop de plaintes ou récriminations
 absurdes; mais il serait bon, d'un autre côté, de pouvoir compter sur eux et, dans certains cas, de voir leur
 autorité et leur surveillance appuyer nos efforts.
@@ -1133,7 +1119,7 @@ Pour logement, une cuisine, une salle à manger et
 une chambre; en bas, le bûcher, un jardinet oblong et,
 auprès de l'escalier, la salle de classe étroite et nue.
 
-— a-t-il beaucoup d'élèves?
+— Y a-t-il beaucoup d'élèves?
 
 — Vingt-cinq environ, aux bonnes époques; mais la
 plupart s'absentent lors des récoltes ou suivent leurs
@@ -1146,7 +1132,7 @@ La demie de sept heures sonna. L'institutrice, mademoiselle Bonniol, s'excusa, c
 disparut, après leur avoir prêté un balai et quelques
 ustensiles. Coste et Louise commencèrent le nettoyage.
 
-. En somme, ils étaient presque satisfaits et gaiement
+En somme, ils étaient presque satisfaits et gaiement
 
 arrangeaient leur nouvelle vie.
 
@@ -1170,7 +1156,7 @@ descendit.
 
 Sur les marches du perron se tenaient à la queue leu
 leu une dizaine d'enfants. Les parents, ayant appris, la?
-veille, arrivée du nouveau maitre, s'étaient empressés,
+veille, arrivée du nouveau maître, s'étaient empressés,
 pour s'en débarrasser, de les envoyer en classe.
 Le plus osé, un garçon de douze ans, demanda
 — Est-ce qu'on fait l'école aujourd'hui, n'sieu?
@@ -1182,29 +1168,28 @@ Mais non, renvoie-les.
 
 Il n'osa, tant l'idée du devoir coûte que coûte était.
 profonde en son cœur.
-— Attendez quelques minutes. je reviens, — dit-.
-il, et il remonta. Les enfants s'éparpillèrent comme un
+— Attendez quelques minutes. je reviens, — ditil, et il remonta. Les enfants s'éparpillèrent comme un
 vol de chardonnerets gazouillants.
 — Tu les as renvoyés, n'est-ce pas? fit Louise.
 
-— Le puis-je vraiment? Si je les renvoie, ils traineront toute la journée dans la rue ou iront marauder.
+— Le puis-je vraiment? Si je les renvoie, ils traîneront toute la journée dans la rue ou iront marauder.
 
 Louise devint maussade et, s'énervant brusquement
 — C'est ça, grogna-t-elle, je vais être propre. Estce que je puis emménager toute seule, moi? Je me sens
-si peu de courage... Je suis brisée déjà... Non, tuestrop
+si peu de courage... Je suis brisée déjà... Non, tu es trop
 
 [p. 33] bête de les garder, ces enfants; s'ils vont marauder que
-Des pleurs inondèrent ses joues. Jean se fit très doux
+t'importe! Des pleurs inondèrent ses joues. Jean se fit très doux
 et, la câlinant, il murmura
-— Non, ma bonne Louise, je ne le puis... Cela produirait un mauvais effet et il fauttächer que la première
-impression des parents nous soit favorable. Ces gaminslà sont déjà sans maitre depuis quelques jours. Je comprends que les parents, occupés du matin au soir, soient
+— Non, ma bonne Louise, je ne le puis... Cela produirait un mauvais effet et il faut tâcher que la première
+impression des parents nous soit favorable. Ces gaminslà sont déjà sans maître depuis quelques jours. Je comprends que les parents, occupés du matin au soir, soient
 impatients de les savoir à l'école et non à vagabonder
-dans le village ou par les champs. Sois raisonnable, -
+dans le village ou par les champs. Sois raisonnable,
 chère enfant gâtée.
 — Oui, répondit-elle égoïstement, pour ne pas gêner
 les autres, génons-nous... nous ne serons jamais installés. et il me tarde tant de me reposer.
 — Mais si. ils sont une dizaine. Je leur donnerai des
-devoirs à faire sous la surveillance du plus grandet je,
+devoirs à faire sous la surveillance du plus grand et je
 remonterai tout de suite, quitte à descendre de temps
 en temps pour m'assurer s'ils travaillent.
 Louise s'apaisa. Jean sécha ses larmes sous un baiser; il dégringola l'escalier, resta absent un quart
@@ -1216,9 +1201,9 @@ place son mobilier. Il renvoya ensuite ses élèves et courut à l'auberge cherc
 Il les trouva qui s'amusaient dans la cour à poursuivre les coqs et les poules et qui riaient aux éclats
 des coincoins apeurés des canards en émoi.
 L'agacement qu'il éprouvait, par suite des fatigues
-- de la matinée, tomba soudain. Les caresses reposantes
+de la matinée, tomba soudain. Les caresses reposantes
 des petits lui rendirent le calme et son cœur se dilata
-leurs interrogations naïves. —
+à leurs interrogations naïves. —
 
 [p. 34] Dis, papa, c'est des poules à gros bec, les canards,
 affirma Paul. —
@@ -1237,24 +1222,24 @@ octobre.
 Louise se désola. Comment feraient-ils jusqu'à la fin
 du mois?
 — Pardi! repartit Jean, plein d'insouciance, on nous
-fera crédit ce mois-ci. Dès demain je vais demander “4
+fera crédit ce mois-ci. Dès demain je vais demander
 
-une indemnité de dépiacement et nous payerons alors
+une indemnité de déplacement et nous payerons alors
 notre arriéré.
 
 Jean, mal aidé par Louise incapable d'un effort quel- ne”.
 conque, dressa péniblement les lits dans l'après-midi.
 Le soir, ses élèves partis, il fit un brin de toilette,
-enfila des gants etse rendit chez le maire qui, lui avaiton dit, ne rentrait de son mas qu'à la nuit tombante.
+enfila des gants et se rendit chez le maire qui, lui avaiton dit, ne rentrait de son mas qu'à la nuit tombante.
 M. Rastel, commis principal des contributions indirectes, ayant pris sa retraite cinq ans auparavant,
 vivait depuis lors dans son village natal et en était devenu le maire. Il passait son temps à la chasse.
 C'était un homme tout grisonnant, lourd et courtaud.
 Il portait binocle; mais comme il avait un nez camard
 et minuscule, le satané lorgnon glissait à tout moment
-sur le menton rubicond et luisant de son propriétaire. “4
+sur le menton rubicond et luisant de son propriétaire.
 C'est pourquoi le geste familier de M. Rastel consistait
 à repousser de ses deux doigts écartés l'indocile pincenez, entêté à ne pas vouloir rester une minute en place.
-[p. 35] - Le maire reçut l'instituteur dans sa cuisine. Il l'accueillit avec des protestations d'amitié et une exubérance
+[p. 35] Le maire reçut l'instituteur dans sa cuisine. Il l'accueillit avec des protestations d'amitié et une exubérance
 _de gestes qui rendirent plus fréquentes et désordonnées
 les descentes du glissant et capricieux binocle.
 — Excusez-moi, dit M. Rastel, si je ne vous invite
@@ -1265,15 +1250,15 @@ par conséquent. Comptez donc entièrement sur moi.
 
 Et comme l'instituteur remerciait
 — Ah! ajouta le maire, nous avons regretté votre
-prédécesseur... Un bon maitre et tout dévoué à nos
+prédécesseur... Un bon maître et tout dévoué à nos
 institutions. Il mérite bien l'avancement que nous lui
-avons fait avoir. Car parmi nos instituteurs, il yen a
+avons fait avoir. Car parmi nos instituteurs, il y en a
 encore, savez-vous, qui au fond sont hésitants, sinon
 cléricaux.. C'est absurde, c'est de la folie, certes, mais
 c'est ainsi... Nous comptons sur vous, mon cher monsieur Coste. Le pays est très divisé: les réactionnaires
 veulent à tout prix nous débusquer de la mairie. Ils
 sont enragés ces gaillards-là, et il nous donnent du fil
-retordre, je vous assure. Voici les élections dans quelques mois et nous avons besoin de tous les concours,
+à retordre, je vous assure. Voici les élections dans quelques mois et nous avons besoin de tous les concours,
 du vôtre surtout.
 Coste protesta de son entier dévouement; mais, à
 part soi, il se promit de ne pas se fourrer dans ce
@@ -1285,12 +1270,11 @@ Il allait se retirer, lorsque M. Rastel lui donna familièrement une tape sur l'
 — Non, monsieur le maire.
 
 — Tant pis... c'est dommage, je vous aurais invité
-mon mas; il y a en ce moment un superbe passage de
+à mon mas; il y a en ce moment un superbe passage de
 tourdes; ils viennent se régaler des grappillons de ma
 vigne et de mes olives hâtivement mûres, et je vous les
 
-[p. 36] canarde!.… J'en ai fait une douzaine et demie aujour-
-d'hui.. et gras, des boules de graisse! Vous n'aurez
+[p. 36] canarde!.… J'en ai fait une douzaine et demie aujourd'hui... et gras, des boules de graisse! Vous n'aurez
 guère de distractions ici, alors. Tenez, un bon conseil, prenez votre permis et nous chasserons ensemble:
 les perdrix rouges, les lièvres et les lapins foisonnent
 “ans nos bois. Allons, vous vous déciderez...
@@ -1318,8 +1302,8 @@ envient trop le fonctionnaire pour ne pas saisir toute
 occasion de l'humilier. Le boutiquier de village et Le
 [p. 37] paysan en blouse n'ont guère de considération pour
 l'homme en veston, pour le monsieur gêné qui va acheter les aliments de première nécessité sans la pièce de
-cent sous au bout des doigts. C'est pourquoiils ne se
-font pas faute d'en gloser le cas échéant. Car ce quise
+cent sous au bout des doigts. C'est pourquoi ils ne se
+font pas faute d'en gloser le cas échéant. Car ce qui se
 pratique couramment à la ville est pour ces ruraux
 cupides et méfiants un signe de déchéance. Le paysan,
 s'il a du bien au soleil et quelques écus dans son bas de
@@ -1335,12 +1319,12 @@ petits commerçants, des regrattiers plutôt, qui, sans concurrents, allaient ch
 char-à-bancs, acheter eux-mêmes, à Montclapiers, au
 comptant et au fur et à mesure de leurs besoins, les denrées qu'ils détaillaient ensuite aux paysans de Maleval
 
-« Bien sûr, se disait Coste, ils ne s'attendaientpas
+« Bien sûr, se disait Coste, ils ne s'attendaient pas à
 entendre le seul fonctionnaire de Maleval parler ainsi
 de crédit, dès sa première visite. »
 
 Cette pensée le faisait paraître gauche, emprunté...
-« Je vous paierai à la fin du mois ces mots lui semblaient durs à prononcer et râclaient son gosier comme
+« Je vous paierai à la fin du mois », ces mots lui semblaient durs à prononcer et râclaient son gosier comme
 les crins d'une brosse.
 Dès en entrant, il s'empressait de décliner sa qualité
 d'instituteur; sur le champ, le boutiquier devenait obséquieux et prévenant pour « monsieur le maître ». Mais
@@ -1372,22 +1356,21 @@ cordonnier. Louise n'était pas dépensière et gouvernait
 bien son maigre budget. Sa coquetterie se contentait de
 peu: un bout de ruban, une fleur, un rien la parait; À
 elle taillait elle-même de ses doigts de fée ses robes peu
-coûteuses et chiffonnait ses chapeaux avec l'art etle
+coûteuses et chiffonnait ses chapeaux avec l'art et le
 goût d'une modiste experte.
 Certes, comme le menu fretin des fonctionnaires,
-connaissaient ces terribles fins de mois où dans le porte
+ils connaissaient ces terribles fins de mois où dans le porte
 
 [p. 39] monnaie, flasque ou gonflé de vent comme un soufflet,
-à tintent quelques piécettes blanches qu'on dépense parcimonieusement à l'achat de pommes de terre, de légu- -
-mes à bon marché, quitte, le temps des sept vaches
+à tintent quelques piécettes blanches qu'on dépense parcimonieusement à l'achat de pommes de terre, de légumes à bon marché, quitte, le temps des sept vaches
 maigres écoulé, à prendre sa revanche et à faire chère
 lie au retour de chez le percepteur. Mais c'était la première fois qu'ils se trouvaient dans un tel dénuement.
-Des réflexions grises assaillirent Coste: ilse surprit
+Des réflexions grises assaillirent Coste: il se surprit
 à regretter son départ de Peyras et l'argent dépensé
 pour le déménagement. Il fut obsédé par la pensée des
 cinquante francs prêtés par son collègue et d'une note,
 montant à cent vingt-cinq francs, laissée en souffrance
-chez son tailleur à Peyras, et qu'avant de partirilavait
+chez son tailleur à Peyras, et qu'avant de partir il avait
 promis d'acquitter par mensualités.
 Cependant cet accès de découragement se dissipa vite.
 Au seuil de sa maison, la vue du paysage montagneux,
@@ -1544,40 +1527,38 @@ l'oppressaient; elle avait des battements de cœur et des
 
 [p. 42] étourdissements causés par l'anémie de son corps
 épuisé. Et telle était bientôt sa grande lassitude quelle
-se rejetait incontinent sur son lit, à demi vêtue. Alors, SES
+se rejetait incontinent sur son lit, à demi vêtue. Alors,
 les yeux au plafond, elle rèvassait des heures entières.
 Son imagination lui évoquait le doux pays natal, les
 amis et connaissances qu'elle y avait laissés, parmi des
 souvenirs d'heures paisibles et heureuses. Elle regret
 tait ces promenades dominicales où elle passait, dans
 les groupes, au bras de son mari, sous le frais ombrage
-des platanes, suivie d'un regard d'envie par ses ancien
-nes compagnes de magasin. Et, tout à coup, dans une
+des platanes, suivie d'un regard d'envie par ses anciennes compagnes de magasin. Et, tout à coup, dans une
 détresse affreuse d'âme, accrue par la solitude et le
 silence de la chambre, elle enfouissait sa tête au creux
 de l'oreiller et, secouée de gros sanglots, pleurait amèrement le passé.
 Jean la surprenait souvent au milieu de ces crises de
 larmes, alors qu'il venait, entre temps, s'assurer de son
-état. Il la grondaïit avec des câlineries, mais, maladroit,
+état. Il la grondait avec des câlineries, mais, maladroit,
 ne réussissait pas toujours à l'apaiser, à la consoler.
 Tendrement, il lui conseillait de sortir, de promener
 les enfants autour de Maleval, de profiter pour se
 distraire de ce beau temps d'automne.
 Elle y consentit. Une après-midi, se sentant mieux,.
-elle emmena Rose et Paul, joyeux de cette sortie ines- Ne
-pérée. Mais lorsqu'en traversant le village, elle se vit
-le point de mire de tous les regards, ne put accrocher "Si
+elle emmena Rose et Paul, joyeux de cette sortie inespérée. Mais lorsqu'en traversant le village, elle se vit
+le point de mire de tous les regards, ne put accrocher
 le sien à des aspects coutumiers, l'arrêter, le reposer
 sur une figure connue ou amie, elle n'y résista point.
 Les yeux pleins de larmes, entraînant vers la maison
 ses enfants étonnés de ce brusque retour, elle revint.
 précipitamment chez elle, rêver au pays natal, énervée
-aux paroles consolantes de son mari. se “4
+aux paroles consolantes de son mari.
 Cependant Jean s'entêta, inquiet. A tout prix, il
 voulut l'arracher à ces songeries déprimantes, coupées
 [p. 43] de plaintes puériles. Le dimanche et le jeudi, jours de
-congé, il réussit à l'entrainer hors de la maison où elle -
-- se consumait en nostalgiques regrets. D'abord, ils
+congé, il réussit à l'entraîner hors de la maison où elle
+se consumait en nostalgiques regrets. D'abord, ils
 s'écartèrent du village, loin des regards curieux, qui
 étaient une souffrance pour Louise. La paix automnale
 des champs qui, sous les splendeurs roses des crépuscules, semblaient déjà plongés au grand rêve si proche
@@ -1599,13 +1580,13 @@ s'ébattre autour d'elle avec Rose et Paul. Même leurs
 éclats de rire la gagnaient, lorsque Jean feignait de
 poursuivre Rose fuyant devant lui comme un oiselet,
 aux allures hésitantes, les bras étendus et battant l'air,
-- comme de faibles ailes, poussant de légers cris, ou lorsqu'il se dissimulait prestement derrière un arbre, un
+comme de faibles ailes, poussant de légers cris, ou lorsqu'il se dissimulait prestement derrière un arbre, un
 buisson, un rocher pour s'en élancer brusquement, en
 criant: « Coucou! Coucou! » à la joie délirante des petits.
 Jean, s'apercevant que Louise était plus gaie, moins
 
 [p. 44] réveuse, après ces sorties, prétexta que ses occupations
-professionnelles l'absorbaïent et insista, maintenant
+professionnelles l'absorbaient et insista, maintenant
 qu'elle connaissait un peu le pays et les gens, pour
 qu'elle fréquentât elle-même chez les fournisseurs.
 Louise y rencontra quelques femmes avec lesquelles
@@ -1616,7 +1597,7 @@ une si gentille « damette » et de cancaner sur les
 affaires d'autrui, lui furent autant de distractions qui
 lui rendirent le séjour de Malewsl moins antipathique.
 Ses abattements journaliers, sans disparaître tout
-fait, devinrent plus rares, moins profonds. Elle se plut
+à fait, devinrent plus rares, moins profonds. Elle se plut
 à rapporter à Jean, par le menu, les causeries qu'elle
 avait soit avec l'une soit avec l'autre. Des relations
 même se nouèrent; elle alla chez des voisines qui, à leur
@@ -1679,7 +1660,7 @@ ceignant les reins, essanger du linge ou laver la vaisselle. Après quoi, il se 
 
 sa maigreur, il avait reçu de ses ancêtres paysans une
 robuste constitution et dormait les poings fermés jusqu'à
-[p. 46] l'aube, à moins que Louise ne réclamât quelques menus pie
+[p. 46] l'aube, à moins que Louise ne réclamât quelques menus
 soins pendant la nuit. Le matin, il se réveillait dispos,
 plein de courage, et s'attelait aussitôt à sa rude besogne,
 sans se plaindre, gardant, pourvu que sa Louise lui
@@ -1687,36 +1668,36 @@ sourit et ses enfants aussi, sa gaieté inaltérable et sa
 précieuse insouciance.
 Pourtant, la situation ne s'améliorait guère. La
 vie était aussi chère à Maleval qu'à Peyras. Les cinq
-cents franes qu'il avait en moins lui eussent été
+cents francs qu'il avait en moins lui eussent été
 bien nécessaires. Pouvait-on nourrir Louise si débile
 avec des pommes de terre ou des légumes secs? Déjà,
 aux premiers jours de-novembre, il avait payé le
 retard; mais, comme par le passé, il s'était trouvé sans
-- avance pour le mois à courir, car, fidèle à ses engagements, il avait envoyé vingt francs — presque tout ce -
+avance pour le mois à courir, car, fidèle à ses engagements, il avait envoyé vingt francs — presque tout ce
 qui lui restait les fournisseurs payés — à son tailleur de
 Peyras. —
-Est-ce que tu recevras bientôt de l'argent? — Es.
+Est-ce que tu recevras bientôt de l'argent? —
 demandait Louise, inquiète.
-Et Jean répondait, plein d'assurance, ne füt-ce que
-pour la tranquilliser: "4
+Et Jean répondait, plein d'assurance, ne fût-ce que
+pour la tranquilliser:
 — Oh! tu sais, ils ne se pressent guère d'habitude…
 . Ces bureaux, il leur faut des mois et des mois... mais
-ils se décideront à la fin; tiens, quelque chose me dit “4
-qu'avant quinze jours nous palperons quelques beaux “4
+ils se décideront à la fin; tiens, quelque chose me dit
+qu'avant quinze jours nous palperons quelques beaux
 louis jaunes.
 Rien ne vint pourtant. Si, un pli timbré de l'inspection
 académique, lequel fit battre le cœur de Coste. Pris de
 peur à l'idée d'un simple refus de secours, il se cacha
 dans sa classe, avant d'en déchirer les bandes. Un
-voile — peut-être une larme — passa devant ses yeux: “3
+voile — peut-être une larme — passa devant ses yeux:
 le papier ne contenait que ces mots: DE.
 Aucun crédit m'étant depuis deux ans inscrit au
 budget départemental pour frais de déplacement, on ne
 
 [p. 47] pouvait ni accueillir ni méme s'expliquer la demande
-de secours faite par M. l'instituteur de Maleoal.
-, Jean pâlit, songeant à l'avenir.
-- — Que va dire Louise?
+de secours faite par M. l'instituteur de Maleval.
+Jean pâlit, songeant à l'avenir.
+— Que va dire Louise?
 Dans l'état où se trouvait sa femme, il décida de lui
 cacher sa déconvenue; il éluderait toute question ou
 Néanmoins, il se refusait à croire l'avenir compromis;
@@ -1729,13 +1710,13 @@ dépenses, de dénicher des travaux rémunérateurs mais
 chimériques, de passer ses veillées, ses nuits, s'il le
 fallait, à faire des écritures, des copies productives,
 tout cela sans se rendre compte du peu de ressources
-qu'offre Maleval et des refus qui accucilleraient ses
+qu'offre Maleval et des refus qui accueilleraient ses
 tentatives chez les huissiers, avoués ou notaires du
 chef-lieu ou des environs.
 Coste ne pensait, en effet, qu'à une chose: c'est qu'il
-Jui faudrait plus d'argent maintenant; ses charges
+lui faudrait plus d'argent maintenant; ses charges
 allaient augmenter; Louise serait incapable
-l'enfant qui naïîtrait; alors, c'était son devoir à lui de
+l'enfant qui naîtrait; alors, c'était son devoir à lui de
 se débrouiller, de travailler double; et il s'illusionnaiït,
 espérant encore qu'avec du courage et de la persévérance il finirait bien par sortir de ce mauvais pas.
 Pour comble de malechance et au prix de quelles
@@ -1759,11 +1740,11 @@ alléguèrent divers prétextes pour refuser de lui venir
 en aide. Nouvelles désillusions! Mais son dévouement
 et ses espoirs tenaces lui donnèrent le courage d'insister
 auprès de l'un d'eux qui, depuis l'enfance, lui était cher
-et qu'il savait dans l'aisance. Celui-ci se fächa presque
+et qu'il savait dans l'aisance. Celui-ci se fâcha presque
 et répondit, non sans humeur, par un second refus,
 sèchement motivé. De la rancune s'amassait au cœur
 de Coste.
-En ces circonstances, il n'eut cependant qu'à se louer a
+En ces circonstances, il n'eut cependant qu'à se louer
 de ses voisins et des parents de ses élèves. On lui rendit
 maints services et on envoya des douceurs à Louise.
 Mademoiselle Bonniol surtout se montra très serviable.
@@ -1775,18 +1756,18 @@ d'une poupée. Volontiers, le chat très familier se laissait, en ronronnant, ca
 de l'enfant et fermait ses beaux yeux pers, aux
 paroles zézayantes de la mignonne qui le berçait et (
 l'embrassait sans cesse.
-É Toutefois, par des indiscrétions et des plaintes échappées à Louise devant les voisines et aussitôt colportées.
+Toutefois, par des indiscrétions et des plaintes échappées à Louise devant les voisines et aussitôt colportées.
 par elles, on devina la gène croissante de l'instituteur
 [p. 49] et on en glosa, ce qui produisit un détestable effet
 chez la plupart des paysans, peu enclins là-dessus
-la pitié. Moins préoccupé, Coste eût pu remarquer certaips sourires moins que charitables, quand il croisait
+à la pitié. Moins préoccupé, Coste eût pu remarquer certains sourires moins que charitables, quand il croisait
 certaines gens, dans les rues du village.
 
 Le premier jour de l'an, il eut une bonne surprise,
 Une tante de sa femme envoya pour les enfants un louis
 de vingt francs qui fut fêté.
 
-— Tiens, dit-il joyeusement. Ce sera pour le baptème.
+— Tiens, dit-il joyeusement. Ce sera pour le baptême. VII
 Ce baptème, fixé pour le second dimanche de janvier,
 rendait Coste fort soucieux. Il redoutait, depuis l'accouchement de Louise, que ses beaux-parents ne vinssent
 s'installer, plusieurs jours, dans sa maison. Louise
@@ -1799,7 +1780,7 @@ réponse. Passe encore sa belle-mère. Elle pourrait
 lui être une aide précieuse. Mais il connaissait son
 
 beau-père et appréhendait son arrivée. Une fois
-Maleval, il n'en partirait que difficilement. C'était presque avec effroi que Jean, qui à cause de sa chère Louise
+à Maleval, il n'en partirait que difficilement. C'était presque avec effroi que Jean, qui à cause de sa chère Louise
 aimait pourtant ses beaux-parents, supputait les nouvelles dépenses que nécessiterait la visite du menuisier.
 Celui-ci, fier de son gendre l'instituteur, serait heureux
 
@@ -1807,15 +1788,15 @@ de jouer au monsieur et de dépouiller son bourgeron
 parmi des paysans ébaubis de ses allures et de son
 bagou. Il s'acoquinerait volontiers à Maleval, mangeant
 et buvant sans compter, payant des bocks à l'un et
-l'autre en bon prince et faisant ainsi au café des dettes
+à l'autre en bon prince et faisant ainsi au café des dettes
 
-[p. 50] au nom de son gendre, à qui il laisserait sûrement le Se
+[p. 50] au nom de son gendre, à qui il laisserait sûrement le
 soin de régler ses fantaisies et ses beuveries coûteuses.
 Oui, un réel toprment pour Coste qui, néanmoins, n'en
 soufflait mot à sa femme, trop aveugle pour ses parents
-qui l'avaient gâtée et qu'elle adoraïit. S'ils venaient, il
+qui l'avaient gâtée et qu'elle adorait. S'ils venaient, il
 leur ferait, quelque dépit qu'il en eût, bon accueil et
-- bon visage comme un fils. Jamais Jean n'aurait avoué,
+bon visage comme un fils. Jamais Jean n'aurait avoué,
 d'ailleurs, sa gêne à son beau-père et à sa belle-mère.
 Ils lui en auraient voulu et lui auraient amèrement
 reproché sa misère, inexplicable pour eux, comme une
@@ -1837,10 +1818,10 @@ excellent, mais joueur enragé.
 pour le voyage, murmura-t-il. Sans doute, la dame de
 pique a nettoyé le gousset du beau-père.
 Louise pleura en apprenant la résolution de ses
-rents. Elle aussi, sans en rien dire, en comprit la
+parents. Elle aussi, sans en rien dire, en comprit la
 table cause et elle regretta fort de ne point pouvoir leur
 envoyer l'argent nécessaire. Mais elle n'insista pas
-Jean endormit son chagrin par la promesse de les [p. 51] envoyer, elle et les pétits, passer quinze jours à Peyras,
+Jean endormit son chagrin par la promesse de les [p. 51] envoyer, elle et les petits, passer quinze jours à Peyras,
 au printemps prochain. —
 Vois-tu, — lui ditil pour répondre à l'éternelle
 objection du manque d'argent, — ce sera un moyen
@@ -1852,14 +1833,14 @@ bessonne. L'autre dut se contenter d'un voisin obligeant
 et de mademoiselle Bonniol.
 Une bouteille de vin blanc et quelques gâteaux secs
 parèrent à la dépense. Le maire et sa femme offrirent
-leur filleule un hochet d'ivoire aux grelots d'argent —
+à leur filleule un hochet d'ivoire aux grelots d'argent —
 une inutilité. Mademoiselle Bonniol donna, elle, une
 brassièré en laine qu'elle avait confectionnée elle-même;
 le voisin, un paysan, trouva que c'était bien assez d'avoir
 payé le cierge du baptème pour se dispenser de tout
 cadeau et ne donna rien.
 Dans le village on déclara, après la cérémonie, que
-l'instituteur, pour être un monsieur, ne faisait guère
+l'instituteur, pour être un monsieur, a ne faisait guère
 bien les choses ni fête, ni diner, une simple collation,
 et encore! c'était maigre! Et on se moqua, entre soi,
 de la gène de ce fonctionnaire en redingote, de cet
@@ -1872,9 +1853,9 @@ tout d'un coup, elle n'avait désormais qu'à compter sur
 le fils, pour lequel, elle et son mari, avaient « mangé
 tout leur saint-frusquin ». Depuis la mort de son homme,
 tué par le chagrin de voir ses quatre coins de vigne
-ruinés par le phylloxera, puis vendus pour payer leurs
+ruinés par le phylloxéra, puis vendus pour payer leurs
 
-[p. 52] dettes, elle avait besogné tant qu'elle avait puet, vaille
+[p. 52] dettes, elle avait besogné tant qu'elle avait pu et, vaille
 que vaille, gagné sa pauvre vie; maintenant, si son fils
 ne l'hébergeait pas, elle n'avait pour recours que la charité publique, à moins « d'aller crever comme une mendiante dans un hôpital ».
 Jean fut atterré par cette nouvelle — un coup de massue fait pour l'achever. Trop bon fils, il n'hésita pas
@@ -1884,10 +1865,9 @@ sort qui l'accablait. Louise, à qui il communiqua aussitôt la lettre, fondit e
 ta mère avait de l'argent..
 Ces mots donnèrent quelque espoir à Coste; sa mère,
 qui sait? l'aiderait peut-être.
-— Je le crois aussi, répondit-il; mais ce n'est pas cer- À
-tain. Elle s'en est toujours défendu depuis leur saisie.
+— Je le crois aussi, répondit-il; mais ce n'est pas certain. Elle s'en est toujours défendu depuis leur saisie.
 mais elle est si économe...
-— N'avait-elle pas, prétendais-tu, gardé une terre 2...
+— N'avait-elle pas, prétendais-tu, gardé une terre
 Eh bien! on lui dira de la vendre, si elle n'a pas d'argent.
 — La vendre! elle n'y consentira jamais. C'est tout
 ce qui lui reste et ce qu'elle a eu pour dot... Je connais
@@ -1898,7 +1878,7 @@ cœur que de la décider à se défaire du champ qu'elle
 tient de sa famille. Enfin qui sait? elle aura peut-être
 une centaine de francs de côté et nous les cédera, quand
 elle s'apercevra de notre dénuement.….
-Le jeudi suivant, Jean partit. Il ramena sa mère que -
+Le jeudi suivant, Jean partit. Il ramena sa mère que
 l'on appelait Caussette, diminutif de Causse, son nom
 de famille. Les frais du voyage allégèrent encore la
 pauvre bourse de l'instituteur. Pour grande que fût son
@@ -1906,9 +1886,9 @@ envie, il n'osa, dès la revoir, questionner sa mère sur
 les ressources qu'elle pouvait avoir.
 [p. 53] Il serait temps plus tard, dans quelques jours, alors
 que la vieille femme, transplantée hors de son village,
-aurait fait connaissance avec son nouveau foyer etse
+aurait fait connaissance avec son nouveau foyer et se
 serait réchauffée à l'affection des siens du froid de sa
-solitude de deux ans. Oui, il lui parleraïit le mois prochain et il se raccrochait éperdument à cet espoir, soulagé, par peur d'être déçu, à la pensée d'avoir encore
+solitude de deux ans. Oui, il lui parlerait le mois prochain et il se raccrochait éperdument à cet espoir, soulagé, par peur d'être déçu, à la pensée d'avoir encore
 quelques semaines de trêve avant d'interroger sa mère.
 Il prévoyait, en effet, qu'elle résisterait, ne lâcherait pas
 facilement ses quelques sous, mais il espérait bien l'attendrir. Et, confiant, il attendit, travaillant du matin au
@@ -1928,12 +1908,12 @@ avait été très active et très remuante. Les douleurs aux
 jambes et un labeur de près d'un demi-siècle, au vent,
 au soleil, aux gels et à la pluie, l'avaient ratatinée et
 
-- courbée comme un de ces noueux ceps de vigne qu'elle
+courbée comme un de ces noueux ceps de vigne qu'elle
 avait tant travaillés de ses mains. Tout le long du jour,
 elle traînaillait de chaise en chaise, ne pouvant aller, à
 cause du froid, s'acagnarder au soleil, ou bien tournait
 
-- et retournait sans relâche dans la cuisine et dans sa
+et retournait sans relâche dans la cuisine et dans sa
 chambre. Parfois elle s'asseyait au coin du feu et là,
 s'apitoyant sur elle-même, marmottait des prières à la
 Vierge, à tous les saints, des paroles où pleurait le
@@ -1941,21 +1921,20 @@ regret du clair soleil, de la douce lumière. Peu à peu, sa
 
 [p. 54] voix s'élevait et, distincte, se répandait en plaintes.
 infinies. LE TRES —
-Mon Dieu! vierge Marie! geignait-elle, c'estilpossible que je sois ainsi... Mon pauvre homme,tuesheureux, toi, de fumer les mauves..… Oh! cette nuit! et ça
+Mon Dieu! vierge Marie! geignait-elle, c'est-il possible que je sois ainsi... Mon pauvre homme, tu es heureux, toi, de fumer les mauves..… Oh! cette nuit! et ça
 sera toujours comme ça, brave Jésus! Dire que je ne
-vous verrai plus jamais, jamais, mes mignons. De
+vous verrai plus jamais, jamais, mes mignons.
 Et elle promenait ses mains sèches, dont le hâle ter
-reux s'écaillait de blanc à la longue, sur les cheveux -
-bouclés de Paul et de Rose qui la regardaient étonnés ge:
-et un peu effrayés par ces yeux blanchâtres et fixes qui, ES.
+reux s'écaillait de blanc à la longue, sur les cheveux
+bouclés de Paul et de Rose qui la regardaient étonnés
+et un peu effrayés par ces yeux blanchâtres et fixes qui,
 grands ouverts, ne voyaient pas.
 Les lamentations continuelles et monotones de
 laveugle agaçaient Louise, très nerveuse et irritable
 depuis ses couches. La jeune femme commençait à se
 lever, après avoir gardé un mois le lit. Mais, pâle convalescente, elle souffrait atrocement d'étouffements et
 de fortes palpitations de cœur, au moindre effort. La
-présence de sa belle-mèré ne lui plaisait que médiocre- “4
-ment. Jamais elle n'avait aimé les parents de son mari, À
+présence de sa belle-mèré ne lui plaisait que médiocrement. Jamais elle n'avait aimé les parents de son mari,
 la vieille surtout. Toujours ils l'avaient regardée
 comme une intruse, ne lui pardonnant pas tout à fait
 d'avoir usurpé, au foyer de leur fils, la place d'une
@@ -1963,16 +1942,16 @@ autre plus riche et dont les écus les auraient sauvés de
 la ruine. Jadis, durant les quelques jours de vacances
 qu'elle et son mari, après le raccommodement,passaient
 auprès d'eux, ils affectaient de la traiter cordialement
-pour tromper Jean, mais, le cas échéant, une sourde Re.
+pour tromper Jean, mais, le cas échéant, une sourde
 rancune apparaissait, montait à leurs visages durs,
 presque haineux, et, peu sincères, ils ne lui ménageaient
-guère les allusions blessantes. Et Louise se les rappelait encore, avec amértume, ces heures écoulées auprès Te
-de ces deux vieux sans affection pour elle. a
-C'est pourquoi ce tête à tête journalier, au coin dufeu,
+guère les allusions blessantes. Et Louise se les rappelait encore, avec amértume, ces heures écoulées auprès
+de ces deux vieux sans affection pour elle.
+C'est pourquoi ce tête à tête journalier, au coin du feu.
 
 [p. 55] avec Caussette, à quoi l'hiver l'obligeait, l'importunait
 et l'aigrissait même. Car, à part soi, elle reprochait
-laveugle de ne pas leur avoir spontanément offert ses
+à l'aveugle de ne pas leur avoir spontanément offert ses
 économies. Puisqu'on la nourrissait, qu'avait-elle à garder ainsi son argent, cet argent qui eût tant fait plaisir
 à Jean et aurait chassé de son front les soucis qui l'assombrissaient? Par manque d'affection et de confiance
 commune, de longs silences régnaient entre les deux
@@ -1985,28 +1964,26 @@ Jean retardait de jour en jour.
 — Qui nous dit qu'elle a quelque chose? murmuraitil parfois pour excuser ses hésitations grandissantes.
 Mais Louise se refusait à croire que Caussette n'eût
 pas d'argent et ne le conservât jalousement, par avarice de vieux. Elle avait remarqué que, chaque fois
-qu'elle pénétrait dans la chambre des enfants, où couchaiït aussi l'aveugle, célle-ci la suivait, méfiante, prétant l'oreille et ne la quittant pas d'une semelle.
+qu'elle pénétrait dans la chambre des enfants, où couchait aussi l'aveugle, célle-ci la suivait, méfiante, prétant l'oreille et ne la quittant pas d'une semelle.
 — Sûrement, elle a son magot dans la malle, pensait
 Louise. Elle a peur que je fouille dans ses frusques et
 que je déniche ses écus. La preuve, c'est qu'elle ne
 l'ouvre jamais devant nous, cette malle. Et dire que
 nous pâtissons, que nous avons juste du pain à manger.. Oh! la vieille avare!
 En des heures troubles où grouillent tous les mauvais
-- instincts tapis dans les replis de l'âme, Louise en vint
+instincts tapis dans les replis de l'âme, Louise en vint
 parfois à souhaiter la mort de Caussette. Au moins, si
 on ne trouvait pas d'argent, on pourrait vendre la terre
-et se délivrer de cet arriéré si lourd à trainer et qui
+et se délivrer de cet arriéré si lourd à traîner et qui
 pesait sur l'existence de Jean.
 
 [p. 56] Louise poussait journellement son mari à faire appel
-à la bourse de Caussette. Mais Jean hésitait, peu ras-.
-suré, se demandant comment sa mère répondrait à sa
+à la bourse de Caussette. Mais Jean hésitait, peu rassuré, se demandant comment sa mère répondrait à sa
 démarche. Puisqu'elle se taisait chaque fois qu'on faisait allusion au chapitre des dépenses, c'est ou qu'elle
 ne possédait rien ou qu'elle voulait garder son argent. FEt il tergiversait, bien que Louise le pressât ardemment
-Pourtant il était, lui, le plus malheureux de tous, car
+de se décider. Pourtant il était, lui, le plus malheureux de tous, car
 il assumait tous les soucis et toutes les fatigues. Après
-sa tâche déjà pénible de la journée, il continuait à s'occuper du ménage, Louise étant tout juste capable d'al- à
-laiter au biberon les deux bessonnes et de veiller sur
+sa tâche déjà pénible de la journée, il continuait à s'occuper du ménage, Louise étant tout juste capable d'allaiter au biberon les deux bessonnes et de veiller sur
 elles. Aussi les épaules voûtées, les mains gercées de
 Jean disaient ses travaux si rudes et ses yeux se cernaient de ses veilles et de ses nuits sans sommeil.
 Chaque matin, avant la rentrée des élèves, il se rendait chez les fournisseurs qui, irrégulièrement ou mal
@@ -2014,7 +1991,7 @@ payés, n'avaient plus guère de considération pour un si
 pauvre hère et ne lui épargnaient ni les airs grognons
 ni les rebuffades. Que de fois il rentrait abattu, ayant
 perdu sa belle insouciance de naguère, à ruminer sans
-cesse les mêmes pensées sombres d'angoisse. Et, à “4
+cesse les mêmes pensées sombres d'angoisse. Et, à
 peine dans sa maison, au lieu de calme, au lieu du pai- à
 à sible intérieur qu'il rêvait, il retrouvait les giries de sa
 mère aveugle et les grands veux si tristes de sa femme
@@ -2022,13 +1999,13 @@ maladive et si pâle. Il ne recouvrait un peu de tranquillité que dans sa class
 se retirait parfois, pour y pleurer en paix.
 Louise devinait les tortures de son mari et, oubliant
 par moment ses propres souffrances physiques, se
-montrait touchée du dévouement silencieux de Jean. LAlors, elle se faisait à son tour aimante et câline, le
+montrait touchée du dévouement silencieux de Jean. Alors, elle se faisait à son tour aimante et câline, le
 plaignait de sa vie si remplie de luttes et de peines et
 » [p. 57] « s'accusait d'être une malade, « une propre à rien ». Leurs
 baisers et leurs caresses n'en étaient que meilleurs et
 
-versaient dans leurs cœurs quelques minutes d'oubli. -
-Puis, unis dans leur tendresse douloureuse, ils regardaiïent ensemble l'avenir si noir et tâchaient à trouver
+versaient dans leurs cœurs quelques minutes d'oubli.
+Puis, unis dans leur tendresse douloureuse, ils regardaient ensemble l'avenir si noir et tâchaient à trouver
 un moyen de sortir de l'impasse. Car, chaque mois,
 c'était la même chose: le traitement de Coste s'évanouissait comme une fumée, sans laisser de trace dans
 leurs doigts et les dettes, éteintes d'un côté, s'accroissaient d'autant de l'autre.
@@ -2041,7 +2018,7 @@ quelques avances et, une fois le retard payé, la mauvaise chance conjurée, on 
 s'arrangerait pour joindre les deux bouts.
 
 — Non, je n'ose pas... ce sera peine perdue. car
-plus réfléchis, plus je crois que nous espérons inutilement... Je connais ma mère... Me croira-telle même et ne me fera-t-elle pas d'amers reproches?.…
+plus j'y réfléchis, plus je crois que nous espérons inutilement... Je connais ma mère... Me croira-telle même et ne me fera-t-elle pas d'amers reproches?.…
 Elle est si malheureuse, la pauvre femme, d'avoir encore
 perdu la vue, qu'elle en est tout aigrie. Et alors?.…
 
@@ -2062,26 +2039,26 @@ triste de son mari.
 faut-il donc que tu souffres, toi aussi. Oh! c'est
 
 [p. 58] affreux, la misère! Oui — et sa voix sanglotait, —
-nous sommes bien malheureux, mais elle estma mère
+nous sommes bien malheureux, mais elle est ma mère
 et je me souviens combien elle m'a aimé, lorsque j'étais
 enfant...
 — Pardon, mon Jean, pardon... Vois-tu, ma tête
 s'égare... je me sens mauvaise. Je suis si faible et puis
-- si triste de te savoir si malheureux.
+si triste de te savoir si malheureux.
 Elle se précipita, toute pleurante. Il la consola.
 — Cependant, reprit-elle, il faut en finir; nos tracas
-augmentent. Rien ne t'empèche d'essayer. Elle t'aime
+augmentent. Rien ne t'empêche d'essayer... Elle t'aime
 et qui sait? quand elle apprendra ce que tu souffres, toi
 et nos enfants, son cœur de mère s'attendrira et lui donnera la force de faire un sacrifice.
 — Puisses-tu dire vrai, ma Louise! — et il promit
 d'agir dès le lendemain.
-Plusieurs jours s'écoulèrent et Jean hésitait encore. 4)
-. — J'attends un moment propice, disait-il à sa femme.
-Mais, en présence de l'aveugle, son indécision le
+Plusieurs jours s'écoulèrent et Jean hésitait encore.
+— J'attends un moment propice, disait-il à sa femme.
+Va, j'agirai... Mais, en présence de l'aveugle, son indécision le
 paralysait et il se sentait faible comme un enfant.
 Un soir, pourtant, comme il rentrait d'une course où
-ilavait eu à subir, de la part du boucher, le rappel brutal d'une note laissée en souffrance, et la
-menace de suspendre tout crédit, se dit, presque en
+il avait eu à subir, de la part du boucher, le rappel brutal d'une note laissée en souffrance, et la
+menace de suspendre tout crédit, il se dit, presque en
 pleurant, qu'il ne pouvait supporter plus longtemps
 pareilles avanies, si dures pour son amour-propre, et qui
 compromettaient son métier.
@@ -2096,8 +2073,8 @@ Caussette tressaillit à la voix brève de son fils et
 Elle et Jean restèrent seuls en présence, dans la cuisine. Le feu du fourneau, alimenté au bois, s'éteignait.
 Une chandelle de suif jaune achevait de se consumer
 en charbonnant. Au dehors le vent grondait entre les
-rocs des montagnes, sifflait sur les toits qui palpitaient, et, se glissant sous la porte d'entrée, remplis- ES
-sait le vestibule de la maison de bruits aigus et déchi-?
+rocs des montagnes, sifflait sur les toits qui palpitaient, et, se glissant sous la porte d'entrée, remplissait
+le vestibule de la maison de bruits aigus et déchi-?
 rants, pareils aux cris d'âmes en peine, errantes dans
 les ténèbres.
 
@@ -2106,25 +2083,24 @@ il se leva, tisonna le feu, y jeta une bûche et rapprocha
 sa chaise, le dos gelé, de cœur battant à grands
 coups.
 Un silence pénible plana, tandis que les clameurs des
-rafales hurlaient dans la vallée et dans les combes voisines, telle l'approche d'une foule de géants en marche. Fee
+rafales hurlaient dans la vallée et dans les combes voisines, telle l'approche d'une foule de géants en marche.
 Tout tremblait. —
 Eh bien! — exclama Caussette, — quoi veux-tu
 me dire?.… On serait mieux dans son lit qu'à se geler
 
 le dos dans ta cuisine.
 — Mère, fit Jean avec effort, nous sommes sept
-manger maintenant... Je gagne à peine cent francs par
+à manger maintenant... Je gagne à peine cent francs par
 mois... Louise est malade et ses couches...
 Sans réfléchir à l'énorme disproportion de situation et
 d'habitudes, à la grande différence de la vie paysanne
-et de celle de son fils, égoïstement la vieille l'interrompitets'écria, émerveillée par ce nombre qui représen-
-- tait pour elle une grosse somme:
+et de celle de son fils, égoïstement la vieille l'interrompit et s'écria, émerveillée par ce nombre qui représentait pour elle une grosse somme:
 — Té! pourquoi te plains-tu? Je vous entends, toi et
 
 ta femme, vous plaindre sans cesse, depuis que je suis
 [p. 60] ici... Cent francs, nous n'en avions pas tant avec ton
-pauvre père, à peine la moitié. Et pas moins, nous aurions vécu à l'aise, situ ne nous avais pas tant coûté
-pour faire de toi un monsieur... Cent francs! — ajoutat-elle en employant une expression locale imagée qui,
+pauvre père, à peine la moitié. Et pas moins, nous aurions vécu à l'aise, si tu ne nous avais pas tant coûté
+pour faire de toi un monsieur... Cent francs! — ajoutât-elle en employant une expression locale imagée qui,
 chez les paysans, sert à peindre le comble de la richesse,
 — avec cent francs, nous aurions eu des chevilles d'or!
 
@@ -2144,7 +2120,7 @@ Caussette sursauta et ouvrit la bouche pour l'interrompre. —
 Ne protestez pas, — s'écria Jean d'une voix ferme,
 en voyant combien peu ses paroles attendrissaient sa
 mère.— Je sais ce que vous allez me dire... Je devais
-demeurer là-bas, à Peyras?.. Mais ce qui est faitest
+demeurer là-bas, à Peyras?.. Mais ce qui est fait est
 fait et l'instituteur est obligé d'aller où ses chefs l'envoient... on ne consulte pas ses goûts. En tout cas, ce
 n'est ni le café, ni la mauvaise conduite qui ont été la
 cause de mes dettes... D'ailleurs, tout peut s'arranger….
@@ -2159,7 +2135,7 @@ quelque argent et.
 éclatant; — tout ça, c'est pour m'escroquer mes sous...
 C'est pas vrai que tu as des dettes... non, non!
 
-Et, mauvaise, avec de la haïne sur son visage tout
+Et, mauvaise, avec de la haine sur son visage tout
 — C'est encore ta femme qui te pousse, pour avoir de
 
 quoi se fignoler et se mettre de beaux afliquets sur ses:
@@ -2198,7 +2174,7 @@ soucie peu de ta pauvre mère qui est assez malheureuse
 de ne plus y voir sans être ainsi tourmentée…
 , Ce haineux parti-pris contre sa femme faillit faire
 [p. 62] perdre à Jean patience et respect; il se contint et, très
-— Mère, vous êtes injuste. Louise est maladeetne
+— Mère, vous êtes injuste. Louise est malade et ne
 dépense rien pour sa toilette... Jai quatre enfants; le
 malheur nous en veut et si nous sommes gènés.…
 — Si tu es gêné, est-ce ma faute? — interrompit durement l'aveugle. — Tu as quatre enfants? puisque tu les
@@ -2209,7 +2185,7 @@ voulu... Tu aurais dû nous écouter, ton pauvre père et
 moi... Au lieu de ta sans-le-sou, tu aurais épousé
 Léocadie, une fille bellasse et qui t'apportait du bien
 liquide et des écus... Ça t'aurait permis de nous soulager et d'empêcher qu'on vende nos vignes, comme
-des flibustiers.. Oui, tant pis pour toi... je te répète
+à des flibustiers.. Oui, tant pis pour toi... je te répète
 que je n'ai pas d'argent.
 Jean écoutait sans colère, comme hébété. Une lassitude immense l'accablait. Cette rancune persistante
 qu'il croyait disparue depuis des années, ces reproches
@@ -2234,12 +2210,12 @@ ce moment, un coup de vent secoue la porte et la
 chandelle s'éteint brusquement. L'obscurité envahit la
 pièce; une bande de clarté rouge sort du fourneau et
 frappe en plein la figure de la paysanne dont un rictus
-semble contracter les lèvres. Jean s'est levé pour allu- “ré
-mer une autre chandelle; son regard tombe sur le visage
+semble contracter les lèvres. Jean s'est levé pour allumer
+une autre chandelle; son regard tombe sur le visage
 de sa mère et, à le voir si dur, si fermé à toute pitié,
 presque hideux dans cette lueur rouge, il se détourne,
-ilse sent de nouveau vaincu et un sanglot déchire sa
-poitrine. A tätons, il cherche une allumette sur le rebord
+il se sent de nouveau vaincu et un sanglot déchire sa
+poitrine. A tâtons, il cherche une allumette sur le rebord
 de la cheminée pleine d'ombre.
 — Tu ne dis plus rien! — s'écrie Caussette qui ne se
 rend pas compte de l'obscurité qui règne dans la
@@ -2262,7 +2238,7 @@ ses traits, éclairés de nouveau, paraît s'accroître. Une
 [p. 64] souffrance vive fouille, comme une pointe acérée, le
 cœur de Coste. Et, dans la déroute de ses espoirs, le
 cerveau vide, il se prend la tête entre les mains et fond
-en larmes. Alors, des mots entrecoupés, des paroles de -
+en larmes. Alors, des mots entrecoupés, des paroles de
 supplication ardente, jaillissent de son être vaincu,
 comme une prière, comme une plainte éperdue d'enfant
 — Mère, mère... je vous en prie. soyez bonne... secourez-moi.. tirez-moi de là... si vous saviez tout ce que
@@ -2281,7 +2257,7 @@ Caussette l'interrompt. Comme une furie, elle se lève;
 les mains sur la tête, elle invoque tous les saints et,
 d'une voix sifflante, comme pour maudire, elle crie
 — Vendre ma terre! tout ce qui me reste des
-Causse, des miens! Ce n'est donc pas assez queles
+Causse, des miens! Ce n'est donc pas assez que les
 vignes de ton père soient à Pierre et à Paul... tu voudrais que j'en fasse autant pour ma terre! O fils ingrat! elle t'a donc bien changé ta méchante femme.
 Vendre ma terre! me dépouiller tout à fait! Attends
 au moins que je sois crevée. Après, tu boufferastout
@@ -2289,13 +2265,13 @@ avec ta sans-le-sou, si tu veux... Ah! tes pauvres enfants!
 vous ne leur laisserez pas seulement une chemise pour
 se couvrir. oui, vous leur mangerez le vert et le sec,
 dépensiers, sans-soucis.. Je n'ai rien et je ne vendrai
-rien. Non, non, non! -
+rien. Non, non, non!
 Précipitamment, au risque de se cogner aux meubles,
 
 [p. 65] elle regagne sa chambre et, la porte fermée, on l'entend
 qui crie encore:
 — Mon Dieu! sainte Vierge! ils me feront mourir
-petit feu... Vendre ma terre! oui, pour m'envoyer
+à petit feu... Vendre ma terre! oui, pour m'envoyer
 l'hôpital ensuite. Cette vilaine femme, comme elle me
 l'a changé, mon enfant! Jean lui qui était si doux et si
 bon autrefois. Ah! il l'a connue pour notre malheur
@@ -2310,11 +2286,11 @@ donc dit?
 — Ah! Louise, elle ne me croit pas, — répondit-il
 avec un grand découragement.
 — Pourtant, elle en a de l'argent; elle rôde assez
-- autour de moi, quand je rentre dans sa chambre... Si
+autour de moi, quand je rentre dans sa chambre... Si
 je puis y mettre la main dessus, elle criera, mais tant
 pis. —
 Non, Louise, tu ne feras pas cela... Ne parle pas
-- ainsi, j'en souffre trop... D'ailleurs, elle ne peut pas
+ainsi, j'en souffre trop... D'ailleurs, elle ne peut pas
 avoir une grosse somme... Seule, la vente de la terre
 nous tirerait d'affaire et elle ne veut pas, elle ne voudra
 jamais.
@@ -2331,8 +2307,7 @@ et craquaient, concert d'épouvante, bruits lugubres,
 sonorités étranges, hurlements de bêtes invisibles et
 Du temps passa. Toujours mêmes ennuis, toujours
 mêmes soucis.
-Chaque premier jeudi du mois, Coste, pour écono-.
-miser les trente sous que coûtait la diligence, se rendait
+Chaque premier jeudi du mois, Coste, pour économiser les trente sous que coûtait la diligence, se rendait
 maintenant à pied chez le percepteur du canton, faisant
 ainsi douze kilomètres à l'aller et autant au retour. Il
 partait de bon matin et, évitant la grand route, prenait
@@ -2348,10 +2323,10 @@ son arrivée au chef-lieu de canton. Comme c'était le
 jour du marché, il redoutait toujours de se trouver face
 à face avec un paysan de Maleval, lequel aurait témoigné un certain étonnement de voir M. l'instituteur
 si poussiéreux, et venu au marché « avec la voiture de
-M. Soulier comme on dit là-bas. Aussi suivait-il les
+M. Soulier », comme on dit là-bas. Aussi suivait-il les
 ruelles désertes jusqu'à l'habitation du percepteur, sise
 dans un faubourg de la petite ville.
-peine avait-il touché son traitement mensuel qu'il
+A peine avait-il touché son traitement mensuel qu'il
 courait chez le pharmacien acheter les médicaments de
 Louise et écorner l'unique « fafiot bleu » qu'il serrait
 [p. 67] dans sa main. Il repartait alors à la hâte, fuyant les
@@ -2359,35 +2334,34 @@ abords des cafés et du marché; heureux de s'éloigner
 avant l'arrivée de la diligence et des paysans de
 ._ Maleval, de s'enfoncer sous bois, à l'abri des regards,
 en des sentes pierreuses et rarement fréquentées, si ce
-- n'est par les chèvres, les pâtres et les « bosquetiers ».
-Car il avait de sa misère comme une pudeur maladive, à
+n'est par les chèvres, les pâtres et les « bosquetiers ».
+Car il avait de sa misère comme une pudeur maladive,
 très susceptible, qui lui faisait prendre mille précautions,
 mettre du mystère dans les actes les plus naturels
 pourtant, dissimulant tout par crainte d'attirer l'attention, d'être remarqué et critiqué, d'avoir honte enfin.
 Puis, à Maleval, c'étaient des calculs infinis pour parvenir à satisfaire les créanciers. Il s'ingéniait à cela,
-consultait ses carnets, additionnaït, soustrayait, noircissant des bouts de papier pour en arriver toujours
-celte constatation désespérante, que les ressources dont
+consultait ses carnets, additionnait, soustrayait, noircissant des bouts de papier pour en arriver toujours
+à celte constatation désespérante, que les ressources dont
 il disposait ne lui sufliraient pas. Alors il se décidait
-payer là une note trop en retard, à donner ici un
+à payer là une note trop en retard, à donner ici un
 acompte, après quoi il restait comme auparavant les
 mains vides et était obligé de se rendetter, de rouvrir les
 « trous » qu'il venait de combler..
 Car, faute d'avances, il se remettait à acheter tout
-crédit, payait plus cher, n'osait marchander ni refuser ur.
+à crédit, payait plus cher, n'osait marchander ni refuser ur.
 - telle marchandise trop coûteuse ou surfaite ou même:
 de qualité douteuse, à la merci de certains boutiquiers,
 peu scrupuleux, qui profitaient de son dénuement pour
-lhumilier et l'exploiter. Et tandis que le mois s'écoulait, il passait son temps à rêver des économies impos- à
-sibles, se reprochant les quelques cigarettes qu'il fumait
-- encore, cherchant en vain un moyen d'augmenter ses
+lhumilier et l'exploiter. Et tandis que le mois s'écoulait, il passait son temps à rêver des économies impossibles, se reprochant les quelques cigarettes qu'il fumait
+encore, cherchant en vain un moyen d'augmenter ses
 insuffisantes ressources. Mais quelle que fût sa bonne
 volonté, en dépit de son travail acharné dans la maison,
 ses charges étaient trop nombreuses, trop lourdes, et
 ses dépenses, hélas! ne diminuaient point.
 
-[p. 68] cause de Louise éternellement souflrante, de sa Les
-mère aveugle et encombrante, des deux bessonnes surtout, il était forcé de recourir, au moins deux ou trois “4
-fois par semaine, aux services d'une femme de ménage, &.
+[p. 68] A cause de Louise éternellement souflrante, de sa
+mère aveugle et encombrante, des deux bessonnes surtout, il était forcé de recourir, au moins deux ou trois
+fois par semaine, aux services d'une femme de ménage,
 qui, ces jours-là, lui prenait la moitié des trois francs
 qu'il gagnait lui-même.
 Rose et Paul portaient des vêtements déchirés, des
@@ -2399,20 +2373,19 @@ cuisine. Là, sous la lueur fumeuse d'une chandelle de
 suif, après avoir tracassé longtemps, tout lavé, tout
 balayé, machinalement il enfilait une aiguille, reprisant
 et rapetassant toutes les loques entassées sur une
-chaise, rafistolant maladroitement les chaussures ava- À
-chies. Souvent les douze coups de minuit vibraient -
+chaise, rafistolant maladroitement les chaussures avachies. Souvent les douze coups de minuit vibraient
 dans le nocturne silence qu'il était encore là, embesogné
 à ces ravaudages, le regard papillotant, ne pensant
 plus, sans qu'une larme vint humecter sa paupière
 rouge. Et les jours coulaient semblables.
-ne sortait plus que rarement, toujours à la nuit
+Il ne sortait plus que rarement, toujours à la nuit
 close, rasant les murs, à cause de ses vêtements minables et aussi pour fuir la rencontre de certains fournisseurs, chez lesquels il envoyait maintenant la femme de
 ménage, qui, on le devine, ne se faisait pas faute de
 commérer aux dépens de l'instituteur.
 Pour comble, Louise, ébranlée dans son frèle organisme par ses maternités successives, ne se rétablissait
 pas, avec les jours sans fin coulant. Toujours faible
 et anémiée, elle ne semblait vivre que par l'éclat anormal de son regard, si brillant de fièvre, dans la matité
-spectrale de son visage maigre, pas plus gros que le >.
+spectrale de son visage maigre, pas plus gros que le
 
 [p. 69] poing, sous la masse de la chevelure en désordre. A la
 suite de plusieurs malaises et syncopes, Coste dut faire
@@ -2423,7 +2396,7 @@ une nourriture choisie, tant les forces de la jeune
 femme étaient épuisées par son accouchement. Même,
 au cours d'une visite, comme Louise se plaignait
 de fréquents étouffements, il conseilla d'amener la
-- malade à un docteur célèbre de Montclapiers, pour le
+malade à un docteur célèbre de Montclapiers, pour le
 consulter sur ces palpitations de cœur très douloureuses.
 
 Jean se désespérait; trop soucieux de celer à sa femme
@@ -2431,7 +2404,7 @@ ses préoccupations constantes, il affectait de ne lui en
 parler jamais; il n'avait personne à qui s'épancher et
 vivait seul à seul avec ses mortels soucis d'argent.
 D'ailleurs Louise, malade et partant égoïste, ne l'interrogeait plus guère et se reprenait dans son isolement
-regretter et Peyras et ses parents.
+à regretter et Peyras et ses parents.
 
 D'un autre côté, Caussette, tout en continuant à se
 lamenter sur la perte de ses yeux, boudait son fils et
@@ -2443,14 +2416,14 @@ sa ruine passée et de ses craintes présentes.
 
 — Ah! la feignante! — grognait-elle, toujours haineuse.— Avoir le courage de laisser son homme lui
 
-- laver sa vaisselle! C'est douillet, ça. oui, pour
+laver sa vaisselle! C'est douillet, ça. oui, pour
 fainéanter dans son lit, se faire servir de bonnes tranches, des côtelettes, du filet, des cervelles, pendant
 que nous mangeons, nous, des haricots ou des pois
 chiches... Ça n'a pas eu un sou vaillant et ça veut jouer
 
-[p. 70] la dame. Pauvre Jean, s'est-il assez fichu dans
+[p. 70] à la dame. Pauvre Jean, s'est-il assez fichu dans
 le sac Voilà, les enfants, ça ne respecte plus les
-parents, ne les écoute plus... Tant pis pour lui si, au
+parents, ça ne les écoute plus... Tant pis pour lui si, au
 lieu d'avoir une femme robuste, travailleuse, de l'argent dans son armoire et des vignes au soleil, il n'a que
 eette poupée-là et ses puces... Le bon Dieu le punit!.…
 Son aversion pour Louise, l'idée qu'elle seule avait
@@ -2459,28 +2432,25 @@ rendaient de jour en jour plus méfiante. Elle redoutait
 d'être volée, surtout par sa bru « capable, pensait-elle,
 de toutes les coquineries ». Louise faisait-elle quelques
 pas dans la cuisine, Caussette se levait aussitôt,
-oreille aux écoutes, tressaillant au moindre craque-
-ment du parquet ou des meubles. Elle portait tou
+oreille aux écoutes, tressaillant au moindre craquement du parquet ou des meubles. Elle portait tou
 jours les clefs de sa malle dans une poche dissimulée sous sa jupe, tâtant souvent d'un geste machinal
 si elles étaient là, avec la peur tenace de les égarer.
-La nuit, elle les plaçait, enveloppées dans des mou- À
-choirs, sous son traversin, les enfouissait dans un coin
+La nuit, elle les plaçait, enveloppées dans des mouchoirs, sous son traversin, les enfouissait dans un coin
 de la paillasse, toujours la tête en travail pour imaginer
 des cachettes introuvables.
-arrivait que Louise eût de bons jours et, pour ne
+Il arrivait que Louise eût de bons jours et, pour
 soulager Jean, vaquât aux soins du ménage. Caussette
 s'effrayait alors des allées et venues de sa belle-fille
 dans la maison. Malgré le froid, elle se cantonnait dans
 sa chambre et obstinément refusait de la quitter. Dès
-que Louise s'asseyait, l'aveugle s'approchait du four- à
-neau, présentait ses mains sèches et racornies à la
+que Louise s'asseyait, l'aveugle s'approchait du fourneau, présentait ses mains sèches et racornies à la
 flamme, dans un silence gros de haine réciproque, où
-lon entendait en bas la voix monotone de Jean faisant
+Ton entendait en bas la voix monotone de Jean faisant
 sa classe ou celles des enfants ânonnant une lecture.
 Mais, avant que Louise se fût levée, Caussette s'empressait de regagner la chambre à tâtons, afin de veiller
 [p. 71] sur ses misérables écus. Et tandis que la jeune femme,
 agacée par de pareilles allures et par l'attitude haineuse
-de sa belle-mère, murmurait avec colère: « Oh! la sale a
+de sa belle-mère, murmurait avec colère: « Oh! la sale
 avare, la mauvaise! » Caussette, assise sur sa malle,
 la porte fermée, marmonnait de son côté, tout aheurtée
 à son idée fixe: « Elle veut me voler, elle me volera,
@@ -2488,8 +2458,7 @@ cette péronnelle! »
 Aussi, le soleil avait beau resplendir dans un ciel
 bleu, faire succéder, à des jours pluvieux ou glacials,
 des jours attiédis, lumineux, charriant des promesses
-printanières, comme en ont souvent les hivers méri-;
-dionaux, Caussette se gardait bien de descendre
+printanières, comme en ont souvent les hivers méridionaux, Caussette se gardait bien de descendre
 l'escalier, d'aller s'asseoir en un de ces cagnards,
 abrités du vent, où les vieilles gens du Midi se plaisent
 à lézarder, les yeux clos, les mains jointes, humant
@@ -2509,10 +2478,10 @@ en profite pour me voler. »
 Rose et Paul, par contre-coup, supportaient la mauvaise humeur de Caussette. Elle les caressait moins
 qu'autrefois, se méfiant même d'eux, se figurant que sa
 bru la faisait espionner par ses petits-enfants. Si bien
-que lorsqu'elle se trouvait dans sa chambre, [p. 72] manigançant on ne sait quoi, elle criait après eux, les repoussait ….
+que lorsqu'elle se trouvait dans sa chambre, [p. 72] manigançant on ne sait quoi, elle criait après eux, les repoussait
 durement dès que, curieux, ils entrebäillaient la porte.
 Les pauvres mignons, éperdus, semblaient ahuris de
-la brusquerie de leur grand mère. a
+la brusquerie de leur grand mère.
 — Mamette est méçante, — philosophait Rose, —
 depuis qu'elle a les yeux blancs, n'est-ce pas, papa.
 — Oh! oui! — assurait Paul, — elle crie toujours.
@@ -2551,7 +2520,7 @@ voulu les couvrir, traîneraient encore les vieux souliers, péniblement raccomm
 Vers cette époque, deux lettres parvinrent à Coste.
 L'une, de son tailleur de Peyras, auquel une soixantaine
 de francs restaient dus et qui, n'ayant reçu aucun
-mandat le mois dernier, priaitJean « de ne pas l'oublier,
+mandat le mois dernier, priait Jean « de ne pas l'oublier,
 fin courant, à cause d'une grosse échéance ». La seconde
 lettre venait également de Peyras, et était écrite par
 l'adjoint qui avait prêté cinquante francs à Coste, lors
@@ -2567,26 +2536,25 @@ simples et douloureuses, il demanda du temps, s'excusant de son manque de parole
 maladie de sa femme et la venue des deux jumelles
 avaient occasionné des dépenses imprévues. Mais
 au fond, tout ce qu'il endurait commençait à l'irriter,
-il ne voyait aucun moyen de sortir de son dénuement. a
+il ne voyait aucun moyen de sortir de son dénuement.
 Des rancunes lui vinrent, en son être fermentèrent des
 révoltes, et des pensées mauvaises, bêtes immondes,
 grouillèrent dans les vases de son âme. Ah! si sa
-mère avait voulu, voulait encore! et se surprit à détester cet égoïsme d'avare. Comme un éclair
+mère avait voulu, voulait encore! et il se surprit à détester cet égoïsme d'avare. Comme un éclair
 l'idée d'une mort possible, prochaine, désirable presque,
 
 [p. 74] traversa son esprit; mais il en fut aussitôt épouvanté
 et, dans un accablement immense, il en pleura de honte.
-Et tandis qu'assis dans sa classe solitaire, il pantelait °4
-d'angoisse à envisager cette situation sans issue et sen- “4
-tait des chocs de folie marteler ses tempes, là-haut, sur
+Et tandis qu'assis dans sa classe solitaire, il pantelait
+d'angoisse à envisager cette situation sans issue et sentait des chocs de folie marteler ses tempes, là-haut, sur
 sa tête, dans la cuisine, Caussette, méfiante, rôdait, le
 pas lourd, poussant ses éternelles plaintes; Louise,
 elle, souffrait de son cœur qui bondissait parfois dans
 sa poitrine comme s'il allait éclater, et s'énervait d'entendre geindre ainsi sa belle-mère. Jean s'empressait
-alors de remonter auprès d'elles; il craignaït qu'en son
+alors de remonter auprès d'elles; il craignait qu'en son
 absence Louise n'eût une de ces syncopes qui, depuis
 quelque temps, la laissaient froide et comme morte,
-è après des crises d'étouffement, et qui, pour laveugle
+après des crises d'étouffement, et qui, pour laveugle
 grognant dans son coin, n'étaient que « les attaques de
 nerfs d'une femmelette qui veut se faire plaindre ».
 Ainsi sa vie coulait, sans repos, sans bonheur, entre
@@ -2603,11 +2571,11 @@ traitement mensuel, avant de payer les fournisseurs,
 Le médecin déclara que Louise avait une maladie de
 cœur. Il prescrivit, lui aussi, beaucoup de [p. 75] ménagements, un repos complet, une alimentation choisie, bref,
 tout un traitement dispendieux.
-. Coste laissa dix francs pour la consultation et autant
+Coste laissa dix francs pour la consultation et autant
 chez un pharmacien pour le prix des médicaments
 . Pendant que Louise l'attendait au bureau de la dilience, Jean s'en alla faire quelques petits achats en
 ille. Comme il revenait soucieux, supputant l'argent
-épensé ce jour-là et se livrant à ses éternels calculs,
+dépensé ce jour-là et se livrant à ses éternels calculs,
 fut abordé par un jeune homme qui descendait le
 — Pardon, je ne me trompe pas... monsieur Coste?
 — Tiens, c'est vous, Darbel!
@@ -2625,7 +2593,7 @@ oyais encore à Peyras.
 — Non, j'ai eu de l'avancement; je suis ici commis
 télégraphe, depuis quelques mois. —
 Mes félicitations. Et êtes-vous bien payé?
-Quand ils se séparèrent, Coste songea mélancoliqueent à cet ancien élève, non certes des plusintelligents,
+Quand ils se séparèrent, Coste songea mélancoliqueent à cet ancien élève, non certes des plus intelligents,
 [p. 76] qui, à l'âge de vingt-cinq ans, gagnerait dix-huit cents
 francs, pendant que lui, instituteur depuis dix ans, avait
 mille francs comme traitement fixe. Pour la première
@@ -2637,12 +2605,12 @@ printemps, se pavanaient dans leurs voitures et frôlaient sa misère, de ces ri
 ces favorisés, dont une seule prodigalité aurait sufli
 pour lui assurer la tranquillité, qu'il avait perdue.
 la suite de ce voyage à Montclapiers, Coste eut
-subir de plus belle les allusions de certains fournisseurs
+à subir de plus belle les allusions de certains fournisseurs
 peu satisfaits de la petite somme qu'il leur avait envoyée par la femme de ménage, aux premiers jours du
 mois.
 Bien souvent, la pensée d'un emprunt quelconque
 de quoi faire taire ces gens-là — le hantait. Prompt
-s'illusionner, malgré ses déboires, il s'imaginait que;
+à s'illusionner, malgré ses déboires, il s'imaginait que;
 s'il pouvait jamais se débarrasser de l'arriéré — son
 boulet, comme il disait, — il lui serait possible, en dépit
 de ses charges accablantes, de vivre humblement maïs
@@ -2651,7 +2619,7 @@ un bon traitement, des soins empressés la remettraienk
 vite; du jour où plus ingambe elle s'occuperait de la”
 direction du ménage, lui, Coste, se remuerait, trouve
 rait, pour employer ses heures de loisir, d'autres
-sognes, des copies, par exemple, pour notaires et huissiers. Gagnant ainsi quelque argent de plus, lui et les"
+besognes, des copies, par exemple, pour notaires et huissiers. Gagnant ainsi quelque argent de plus, lui et les"
 
 [p. 77] siens vivoteraient tranquillement en attendant un poste
 plus rémunérateur ou une promotion.
@@ -2662,24 +2630,24 @@ s'arrangera.
 
 De nouveau, il passa en revue la liste des amis et
 connaissances à qui il pourrait s'adresser. Il écrivit
-l'un de ses camarades d'école, marié depuis peu avec
+à l'un de ses camarades d'école, marié depuis peu avec
 une femme à jolie dot. Ce fut encore un refus à essuyer.
 Alors, il ouvrit les yeux, comprit l'inutilité de ses tentatives; ne possédant rien qui pût répondre de sa dette,
 
 l'éconduisait poliment et avec des excuses et des
-egrets mensongers. Et Coste s'aigrissait d'heure en
+regrets mensongers. Et Coste s'aigrissait d'heure en
 eure, à réfléchir ainsi: l'avarice de sa mère, la
 
-ureté de ses amis, l'hostilité sourde ou le dédain qu'il
+dureté de ses amis, l'hostilité sourde ou le dédain qu'il
 
-evinait autour de lui à Maleval, tout cela tuait
+devinait autour de lui à Maleval, tout cela tuait
 
 eu à peu ses bons sentiments. Chacun ici-bas ne
-songe qu'à soi, pensait-il; et son amertume se chanait en révolte contre la destinée et contre les hommes.
+songe qu'à soi, pensait-il; et son amertume se changeait en révolte contre la destinée et contre les hommes.
 
 Or, un jour, en jetant distraitement les yeux sur les
 
-nnonces d'un journal, il tressaillit, hypnotisé par ces
+annonces d'un journal, il tressaillit, hypnotisé par ces
 
 en petites capitales
 
@@ -2696,7 +2664,7 @@ ollègues besoigneux, que les banquiers et hommes
 
 [p. 78] d'affaires consentent volontiers à avancer des fonds
 aux fonctionnaires, dont le traitement est pour
-une sûre garantie. C'est pourquoi il s'imagina qu'il
+eux une sûre garantie. C'est pourquoi il s'imagina qu'il
 n'avait qu'à écrire pour recevoir sur-le-champ la somme
 d'argent dont il avait besoin. Ce projet fut communiqué à Louise qui l'approuva.
 Le soir même, une lettre partait pour Paris. Coste
@@ -2704,34 +2672,33 @@ demandait un prêt de cinq cents francs pour deux ans
 et se recommandait de sa qualité d'instituteur. +124
 Les leçons de la vie n'avaient pas encore flétri en
 son cœur cette fleur de l'espérance quand même. Aussi,
-tout en allant jeter sa. lettre à la poste, il respiraïit plus
+tout en allant jeter sa. lettre à la poste, il respirait plus
 à l'aise, plein d'alacrité, croyant voir enfin l'avenir
-aplani. Il était sauvé. ne.
+aplani. Il était sauvé.
 Deux jours passent. Le cœur dilaté d'espoir, il attend
 patiemment une réponse. Assis auprès de Louise, que
 son assurance gagne, ils se concertent, font des plans;
 règlent d'avance l'emploi de la somme. Quatre cents
 francs sufliront largement pour éteindre toutes les dettes
-et renouveler vêtements et chaussures. Le reliqua
+et renouveler vêtements et chaussures. Le reliquat
 constituera une réserve précieuse de cent francs pour
 l'achat du vin de quinquina, des ferrugineux, et
-tas de douceurs et de nourritures choisies quiremettront
-Louise sur pied. Après quoi, on aviserait, et, le redou:
-table cap franchi, vogue enfin la galère, sans mul
+d'un tas de douceurs et de nourritures choisies qui remettront
+Louise sur pied. Après quoi, on aviserait, et, le redoutable cap franchi, vogue enfin la galère, sans nul
 doute vers des mers bleues et éternellement calmes!
 Ces. colloques, tenus à voix basse dans un coin de
-cuisine, n'étaient pas sans inquiéter la vieille Caussette:
+la cuisine, n'étaient pas sans inquiéter la vieille Caussette:
 Que complotaient-ils donc, en se cachant d'elle ainsi?
-Elle se promettait de veiller, la nuit surtout. Sa ain
+Elle se promettait de veiller, la nuit surtout. Sa main
 sèche et crispée serrait plus fortement les clefs
-enfouies dans sa poche, et derrière ses prunel es
+enfouies dans sa poche, et derrière ses prunelles
 blanches, tournées vers son fils et opiniâtrement fixes
-on sentait comme la tension d'un regard aigu, inq niet
+on sentait comme la tension d'un regard aigu, inquiet.
 
-[p. 79] intérieur, qui voulait voir et en vain faisait eflort pour
+[p. 79] intérieur, qui voulait voir et en vain faisait effort pour
 percer le voile opaque s'étendant sur les yeux. Jean ne
 
-à s'en apercevait point; tout en chantonnant maintenant,
+s'en apercevait point; tout en chantonnant maintenant,
 il souriait à Louise qui lui souriait.
 
 La réponse arriva au bout de trois jours. Afin de ne
@@ -2753,7 +2720,7 @@ mandat-poste. Cette somme, c'était à peu près tout ce
 qu'il possédait en ce moment.
 
 — Vois-tu, — dit-il à Louise, — rien d'étonnant
-cela. IL faut bien que ce banquier s'assure de mon
+à cela. IL faut bien que ce banquier s'assure de mon
 identité. Je trouve excellentes ces précautions. Sans
 cela, les escrocs, sous un nom d'emprunt, auraient beau
 jeu avec ces maisons-là.
@@ -2761,7 +2728,7 @@ Jean, sûr de l'avenir, changea d'attitude. Il sortit plus
 souvent, la tête haute, des fiertés dans les yeux. Les
 regards de ses créanciers ne le gênaient plus.
 
-.__ — Attendez, mes bonshommes, quelques jours, —
+— Attendez, mes bonshommes, quelques jours, —
 murmurait-il joyeusement, — et on vous paiera recta
 désormais. et on saura vous mettre à votre place.
 
@@ -2795,8 +2762,8 @@ n'avait jamais été aussi heureux que ces jours-là.
 Une autre semaine encore. Une crainte vague ne tarde
 pas à naître, Jean attend fiévreusement le passage du
 piéton. Va-t-il lui apporter la bienheureuse lettre aux
-cinq cachets rouges, le message porteur de tranquillité? Et, à chaque déconvenue, la crainte augmente, se précise et c'est dans le cœur de l'insttuteur un à-coup douloureux, après la constriction de
-l'attente. ne.
+cinq cachets rouges, le message porteur de tranquillité? Et, à chaque déconvenue, la crainte augmente, se précise et c'est dans le cœur de l'instituteur un à-coup douloureux, après la constriction de
+l'attente.
 Enfin, il s'impatiente. Il écrit. Pas de réponse. L'idée
 qu'il a été dupé lui vient; il la chasse; elle l'obsède;
 
@@ -2824,7 +2791,7 @@ des avances, offrir de l'argent à de pauvres hères comme
 lui! Vraiment, la misère rend stupide et son insouciance lui paraissait coupable. Avec ces dix francs,
 les bonnes chaussures qu'il pouvait acheter à Rose et
 à Paul! Et cette pensée lui fut si cruelle, qu'il se mit
-verser de silencieuses grosses larmes.
+à verser de silencieuses grosses larmes.
 
 Coste aurait voulu entretenir Louise dans ses illusions; mais le pourrait-il longtemps encore? Aussi il
 préféra lui tout raconter. Ce fut une nouvelle scène déchirante; mais son cœur repentant, plein d'amour et de
@@ -2840,14 +2807,12 @@ Ces simples mots firent du bien à Coste. De nouveau
 il courba la tête sous le joug pesant, heureux dans son“
 malheur d'aimer ardemment et d'être aimé. Et néanmoins plus que jamais l'argent manquait dans la maison où errait l'aveugle, toujours méfiante, car elle”
 cherchait en vain à s'expliquer les silences de son fils et
-de sa bru, après leurs éclats de gaieté et leurs expan-"
-sions des semaines précédentes.
-Pour arriver à la fin du mois sans avoir à les renou-.
-veler, Louise ménagea ses médicaments qui coûtaient
+de sa bru, après leurs éclats de gaieté et leurs expansions des semaines précédentes.
+Pour arriver à la fin du mois sans avoir à les renouveler, Louise ménagea ses médicaments qui coûtaient
 si cher et qui représentaient pour elle la santé. Jean sew
 consumait de regret.
-— C'est ma faute, pensait-il. Je n'aurais pas être
-Oui, pas ça dans la maison et cependant il allait lui
+— C'est ma faute, pensait-il. Je n'aurais pas dû être
+si bête. Oui, pas ça dans la maison et cependant il allait lui
 falloir de l'argent. N'était-il pas convoqué pour une
 conférence pédagogique qui devait réunir au cheflieu.
 tous les instituteurs du canton, le 28 mars, c'est-à-dire
@@ -2855,15 +2820,15 @@ le lundi suivant? Certes, il se promettait de s'y rendre »
 à pied et d'y dépenser le moins possible. Mais, décemment, il ne pouvait partir sans un sou dans ses poches.
 Sait-on jamais ce qui peut advenir?
 Il fallait de l'argent. Pour s'en procurer, Jean prit
-diligence et alla engager au mont-de-piété sa montre et
+la diligence et alla engager au mont-de-piété sa montre et
 quelques bijoux de sa femme. Il en coûta, certes, beaucoup à Louise de se séparer de ses bagues et de son
-- bracelet d'argent, humbles cadeaux de Jean au ces,
+bracelet d'argent, humbles cadeaux de Jean au ces,
 [p. 83] des fiançailles, riens précieux et seuls restes visibles
 d'un cher passé d'amour.
 Dès son arrivée à Montclapiers, Coste fila vers un
-- quartier éloigné du faubourg où s'arrête la diligence, et
+quartier éloigné du faubourg où s'arrête la diligence, et
 là discrètement se renseigna. Une fois l'adresse connue,
-il se dirigea furtivement vers le mont-de-piété, choisissant les rues peu fréquentées de peur dese trouver soudain en face de quelque connaissance. Il lui semblait que
+il se dirigea furtivement vers le mont-de-piété, choisissant les rues peu fréquentées de peur de se trouver soudain en face de quelque connaissance. Il lui semblait que
 tous ces gens qu'il rencontrait devinaient son projet, le
 regardaient avec dédain, et le rouge de la honte empourprait alors son visage. Plusieurs fois, il passa et
 repassa devant la porte du mont-de-piété, n'osant
@@ -2898,7 +2863,7 @@ père Largue, son ancien directeur de Peyras. Horriblement gêné, il craint d'�
 — Mais, d'où venez-vous donc? Vous paraissez
 malade.
 
-Jean eut la force de mentir. -
+Jean eut la force de mentir.
 
 — Je me suis buté contre un caillou, dit-il, et le pied
 me fait très mal... oui, très mal.
@@ -2929,14 +2894,14 @@ quelle honte !.… quelle honte
 
 Avéc ses idées étroites, son amour-propre de petit
 
-- fonctionnaire, il croyait sa dignité perdue à jamais,
+fonctionnaire, il croyait sa dignité perdue à jamais,
 s'exagérait les conséquences, au cas où M. Largue —
-qui d'ailleurs ignorait que le mont-de-piété fat dans
+qui d'ailleurs ignorait que le mont-de-piété fût dans
 cette rue — parlerait du dénuement de son ancien adjoint. Ses chefs avertis, Coste s'imaginait sa situation
 compromise, l'avenir barré, les mauvaises notes pleuvant dru comme grêle sur son pauvre dos.
 
 Les yeux lui piquaient; il s'arrêta, prêt à pleurer. Une
-haiïne farouche lui vint contre cet homme apparu sur
+haine farouche lui vint contre cet homme apparu sur
 son chemin, pour son malheur. Il se dit que sans
 M. Largue, il n'aurait pas été déplacé, qu'il serait
 encore là-bas, à Peyras, tranquille comme jadis, pauvre
@@ -2944,7 +2909,7 @@ mais ne devant rien à personne et ignorant l'âpreté de
 toutes les hontes bues.
 
 Mais au souvenir des siens, sa rage tomba. Un grand
-heures dans les ruelles solitaires d'un faubourg s'ouvrant sur la rase campagne, toute verdoyante au soleil,
+abattement succéda. Mélancolique, Jean erra plusieurs heures dans les ruelles solitaires d'un faubourg s'ouvrant sur la rase campagne, toute verdoyante au soleil,
 
 où il était parvenu sans savoir comment.
 Le cadran d'une horloge marquant deux heures lui
@@ -2961,7 +2926,7 @@ verdures des marronniers, des acacias et des platanes.,
 Les voitures sillonnaient le boulevard. La même envie
 
 [p. 86] qu'il avait éprouvée lors de son dernier voyage, étreignit tout d'un coup le cœur de Coste, encore plus âprement. Le triomphe insolent des parvenus qui défilaient
-? sous ses yeux, jouissant de la vie et de la lumière,
+sous ses yeux, jouissant de la vie et de la lumière,
 souffletait sa misère.
 Par discrétion et par goût, l'institutrice, mademoiselle
 Bonniol, continuait de vivre à l'écart et fréquentait peu
@@ -2986,16 +2951,16 @@ grandes joies, mais aussi sans heurts et sans cha-
 Parfois, en bonne collègue et par amabilité, si elle
 ‘rencontrait Rose et Paul jouant dans le vestibule, elle
 
-[p. 87] les emmenait chez elle et alors les caressaïit et les bourrait de confitures, de gâteaux et de bonbons, dont elle
-et ses bêtes étaient très friandes. C'étaient de beaux a
+[p. 87] les emmenait chez elle et alors les caressait et les bourrait de confitures, de gâteaux et de bonbons, dont elle
+et ses bêtes étaient très friandes. C'étaient de beaux
 jours pour Rose et Paul peu habitués à ces douceurs.
 Pourtant, la turbulence des deux enfants ne lui plaisait
 qu'à demi, non que leur présence lui fût jamais importune ou insupportable, mais parce qu'elle adorait avant,
 tout sa tranquillité égoïste. Après qu'elle avait passé sa
 journée entière au milieu de ses élèves, fillettes bavardes
-et remuantes, l'insütutrice avait soif de calme et elle
+et remuantes, l'institutrice avait soif de calme et elle
 éprouvait un charme puéril, toujours renouvelé, à regagner son étroit logis.
-C'est pourquoi, tout en s'attachanrt de part et d'autre
+C'est pourquoi, tout en s'attachant de part et d'autre
 à vivre en bons termes, ni Coste ni mademoiselle Bonniol ne faisaient rien pour resserrer leurs rapports et
 encore moins pour les multiplier et les rendre intimes.
 L'instituteur et l'institutrice se croisaient-ils dans le
@@ -3014,7 +2979,7 @@ plaindre.
 Mademoiselle Bonniol ne se doutait pas de la misère
 profonde où se débattait Coste. Elle le croyait seulement
 gêné, ce qui, d'ailleurs, ne la surprenait guère, car si
-son traitement lui suflisait largement, à elle seule, elle
+son traitement lui suffisait largement, à elle seule, elle
 
 [p. 88] comprenait quels miracles d'économie il fallait réaliser
 quand on avait les charges de Coste.
@@ -3024,7 +2989,7 @@ même hôtel du canton.
 — C'est au Cheval Blanc que nous allions avec votre
 prédécesseur, — se hâta-t-elle d'ajouter en remarquant
 qu'une légère contrariété plissait le front de Coste.
-quoi celui-ci lui fit observer, en balbutiant:
+A quoi celui-ci lui fit observer, en balbutiant:
 — C'est que j'avais projeté de faire la route à pied.
 Nous sommes si sédentaires.… J'aime tant marcher...
 Mais il se reprit vite, car il crut apercevoir un certain
@@ -3041,7 +3006,7 @@ faisiez avec mon prédécesseur.
 Seul, il en souffrit. Ses projets d'économie s'en allaient
 à vau-leau. Coûte que coûte, par un sot respect
 humain, il lui faudrait dépenser ce qui restait de l'argent prêté"par le mont-de-piété. Et dire que sa Louise
-avait répandu tant de larmes, en luiremettant ses humbles et chers bijoux! que pour l'avoir cet argent, il
+avait répandu tant de larmes, en lui remettant ses humbles et chers bijoux! que pour l'avoir cet argent, il
 avait enduré tant d'humiliantes tortures dans les rues
 de Montclapiers! La veille encore, il se flattait d'éviter
 tout frais d'hôtel, car il se proposait d'emporter dans
@@ -3058,9 +3023,9 @@ que les siens manquaient de tout.
 — Au diable leurs conférences! bougonnait-il. Nous
 sommes si riches, les instituteurs de village, pour qu'on
 nous impose de pareils frais. Est-ce qu'on ne devrait
-pas nous indemniser, alors. Il ne me manqueraïit plus
+pas nous indemniser, alors. Il ne me manquerait plus
 maintenant que d'être chargé de faire la leçon... Il
-faudra que j'y jette un coup d'æil, pourtant. Maudites
+faudra que j'y jette un coup d'œil, pourtant... Maudites
 conférences. pour ce que cela sert.
 
 La conférence pédagogique varie, dans les détails de
@@ -3074,14 +3039,12 @@ discussions au moins intéressantes, à des échanges
 d'idées toujours fructueux.
 
 L'autre séance est remplie par une leçon pratique
-que fait devant ses collègues l'instituteur ou l'insti-
-
-_tutrice désigné par le sort, leçon dont le sujet, connu
+que fait devant ses collègues l'instituteur ou l'institutrice désigné par le sort, leçon dont le sujet, connu
 aussi à l'avance, est préparé par tous. Il y a là aussi
 matière à des observations réciproques, à des comparaisons précieuses pour tous, à des critiques courtoises
 
-[p. 90] dont profitent surtout les débutants. En outre l'inspecteur primaire, qui dirige etrésumeles débats, donne, au
-cours de la réunion, des conseils généraux à ses subordonnés, leur fournit des indications sur la marcheetle
+[p. 90] dont profitent surtout les débutants. En outre l'inspecteur primaire, qui dirige et résume les débats, donne, au
+cours de la réunion, des conseils généraux à ses subordonnés, leur fournit des indications sur la marche et le
 résultat des études, leur fait part des rapprochements
 qu'il a pu faire, des remarques qu'il a pu recueillir
 durant ses inspections dans les diverses écoles de sa
@@ -3093,19 +3056,18 @@ Se connaissant mieux, ils s'estiment, ils s'apprécient
 mieux et se sentent solidaires. Enfin, on comprend
 combien ces conférences, bien dirigées, peuvent éveiller
 et agiter d'idées; elles excitent les instituteurs au tra
-vail, empêchent certains maîtres de se laisser alleràla
+vail, empêchent certains maîtres de se laisser aller à la
 routine et à l'indifférence où ils finiraient par sombrer
 irrémédiablement, s'ils n'étaient tenus en haleine et
 arrachés, de temps à autre, à l'isolement pernicieux et
 déprimant du village où ils n'ont pour toute société que
-des paysans ignorants et rudes. C'est pourquoi ces conférences, désormais entrées dans les mœurs des insti-
-à tuteurs, ne soulèveraient aucune contestation s'ils pouvaient s'y rendre sans arrière-pensée, ni souci d'argent.
-Le dimanche soir, Jean brossa lui-même ses pauvres Si
+des paysans ignorants et rudes. C'est pourquoi ces conférences, désormais entrées dans les mœurs des instituteurs, ne soulèveraient aucune contestation s'ils pouvaient s'y rendre sans arrière-pensée, ni souci d'argent.
+Le dimanche soir, Jean brossa lui-même ses pauvres
 habits, passa de l'encre aux rebords blanchis. de son
 chapeau et aux coudes de sa redingote. Un malencontreux coup de brosse fit craquer la couture du pantalon
 dont le fond, usé à force de se frotter aux chaises et aux
 bancs de la classe, avait à la lumière de la chandelle « l'épaisseur d'une toile d'araignée. Louise, qui avait
-une mauvaise journée, était endormie. Jean n'osa la “4
+eu une mauvaise journée, était endormie. Jean n'osa la
 réveiller. Maladroïtement, il raccommoda la déchirure,
 
 [p. 91] travail difficile et délicat. Cela lui prit un temps infini
@@ -3118,9 +3080,9 @@ Onze heures sonnèrent au clocher de l'église.
 si tard... Pourtant, il faut bien que je revoie un peu la
 leçon de demain.
 Brisé de fatigue, les yeux gros de sommeil, il parcourut rapidement un manuel, sans réfléchir, sans prendre
-de notes. Nul doute que le sort ne lui füt favorable; il
+de notes. Nul doute que le sort ne lui fût favorable; il
 comptait bien que ce serait un autre que lui qui ferait
-la lecon pratique devant ses collègues et l'inspecteur.
+la leçon pratique devant ses collègues et l'inspecteur.
 
 Le lendemain, à neuf heures, la diligence s'arrêtait au
 chef-lieu de canton, aux claquements de fouet du postillon qui, les joues enflées, sonne éperdument d'un
@@ -3138,12 +3100,11 @@ sûrement remarquer ses vêtements minables. Les pieds
 talon, qui s'efliloche aux chevilles. Puis, il s'aperçoit que
 les détails de leur mise n'indiquent pas l'aisance chez
 quelques-uns de ses collègues. Certes, même ceux-là lui
-paraissent moins misérables d'aspect qu'il ne l'est lui- À
-même. Il se complaît, une fois l'attention détournée de
+paraissent moins misérables d'aspect qu'il ne l'est lui-même. Il se complaît, une fois l'attention détournée de
 lui, à rechercher les marques visibles de leur pauvreté,
 à relever les traces d'usure, les tares des vêtements
 désuets, des chaussures longtemps portées et, à les
-- examiner ainsi, il éprouve une vague joie, il retrouve
+examiner ainsi, il éprouve une vague joie, il retrouve
 un peu d'assurance. Il voudrait les savoir tous aussi
 dénués que lui. Au cours de ses investigations, ses
 yeux s'arrêtent sur les bottines éculées d'un stagiaire.
@@ -3157,7 +3118,7 @@ dans le sac. Il faut une éternité pour avoir une promotion de deux cents franc
 la retraite ou rarement, et les jeunes piétinent sur place.
 Je vais avoir douze ans de services et je gagne mille
 francs. Pendant un certain temps, on a jeté l'argent
-pleines poignées, ilest vrai, pour de belles constructions
+à pleines poignées, il est vrai, pour de belles constructions
 scolaires. Certes, nos aînés en ont profité un peu. J'en
 connais qui ont eu leur traitement garanti en 1881, en y.
 comprenant tous les suppléments et indemnités qu'ils
@@ -3173,7 +3134,7 @@ nous corne aux oreilles quand nous réclamons... Oui
 
 trop d'inégalité.. L'administration n'a plus le sou et
 parcimonieusement nous mesure l'avancement. Se
-plaindre? Va-t-en voir s'ils viennent, Jean! Des paroles -
+plaindre? Va-t-en voir s'ils viennent, Jean! Des paroles
 en l'air, ça ne manque pas... Douze ans de services et
 
 me voilà encore à la cinquième classe. Heureusement
@@ -3210,13 +3171,13 @@ nous qui enrichiront les cafetiers! L'année prochaine,
 
 [p. 94] je suis soldat, oui, sac au dos, et je vous assure que
 n'étaient les frais d'école normale qu'on m'obligerait
-rembourser, je repiquerdis sans hésiter, d'enthousiasme, et j'enverrais le métier et mes gamins morveux
+à rembourser, je repiquerdis sans hésiter, d'enthousiasme, et j'enverrais le métier et mes gamins morveux
 à tous les cinq cents diables!
 On rit. Bertrand était un faubourien de Montclapiers,
 et, en bon enfant d'une assez grande ville, il avait la
 langue bien pendue.
 — Le secrétariat de la mairie, disait d'ailleurs un
-ütulaire, pas toujours; il y a aujourd'hui dans les
+titulaire, pas toujours; il y a aujourd'hui dans les
 villages des bonshommes, fils, frères, cousins du maire,
 qui nous l'enlèvent et prennent pour eux les deux ou
 trois cents francs qui serviraient à mieux faire bouillir
@@ -3226,7 +3187,7 @@ car si vous déplaisez au maire, il vous casse aux gages.
 Et les cadeaux, autre misère! Oui, comptez là-dessus
 et vous verrez plus tard, les jeunes... De belles promesses, oui; puis, entre temps, quelque morceau de
 lard rance, des couennes, une douzaine d'œufs parfois
-is, couvés, dont on se débarrasse, ou bien une panerée
+couvés, dont on se débarrasse, ou bien une panerée
 d'amandes ou de raisins... Et la circulaire ministérielle! —
 Oh! les circulaires, — riposta Bertrand avec un
 geste de gavroche, — si jamais j'échoue dans un village,
@@ -3239,21 +3200,20 @@ plus rien à désirer. on a tant et tant fait pour nous
 — Ah!zut, — s'écria Bertrand, — la jolie position
 que la nôtre... Oui, je sais qu'il y a encore quelques
 
-|. [p. 95] bons postes, avec des suppléments communaux. Mais
+[p. 95] bons postes, avec des suppléments communaux. Mais
 ça c'est pour ceux qui ont du piston et l'échine souple.
 Mes parents, des ouvriers, se sont saignés aux quatre
 veines pour me tenir à l'école supérieure de Montclapiers, jusqu'à seize ans, puis pour payer mon trousseau,
 mes livres et mes menues dépenses à l'école normale.
 J'en suis sorti avec le brevet supérieur et de belles
 phrases sur le rôle admirable de l'instituteur!.. J'aimerais mieux un peu plus de galette... On m'a envoyé ici,
-où je gagne neuf cents francs. Notez que j'ai quatre -
+où je gagne neuf cents francs. Notez que j'ai quatre
 frères ou sœurs plus jeunes que moi. Avec cette nichée,
 plus moyen de compter sur les vieux; c'est à peine s'ils
 ont assez pour eux... Que voulez-vous que je fasse?
-trente ans, j'aurai mille francs comme titulaire de
+A trente ans, j'aurai mille francs comme titulaire de
 cinquième classe. Et pour arriver à cette mirifique
-situation, j'ai devant moi cinq ou six ans comme sta-
-- giaire à quarante-neuf sous par jour, oui, 2 francs
+situation, j'ai devant moi cinq ou six ans comme stagiaire à quarante-neuf sous par jour, oui, 2 francs
 pas plus! Ah! malheur! ils mériteraient que nous
 fissions la classe en savates et en veston troué aux
 coudes .
@@ -3264,8 +3224,7 @@ au fond, dans le caquet faubourien de Bertrand et dans
 les paroles découragées des autres, il reconnaissait la
 plupart de ses préoccupations constantes, il approuvait
 dela tête, et, songeant à son dénuement, il se disait que
-de tous ceux qui se plaignaient là, il était, lui le silen-
-- cieux, le plus misérable.
+de tous ceux qui se plaignaient là, il était, lui le silencieux, le plus misérable.
 Bertrand recommençait de plus belle à gouailler. Sa
 voix aigrelette semblait pétiller; il se grisait de paroles et de gestes, sa verve fouettée par les rires
 que ses réflexions faciles et comiques amorçaient et qui
@@ -3274,14 +3233,14 @@ fusaient de groupe en groupe.
 [p. 96] « — Bah! — s'écria-til, avec le cynisme de la jeunesse,
 ne s'attachant nullement à le déguiser, l'affichant,
 l'exagérant au contraire, — bah! je m'en fiche au fond...
-changera peut-être. En attendant, je fais gaiement
+Ça changera peut-être. En attendant, je fais gaiement
 des dettes.
 
 rie — Oui, mais il faudra les payer, ces dettes, ou gare
 
 la saisie-arrèêt. Et puis, les mauvaises notes, les observations moroses des chefs.
 
-4 — Peuh!les mauvaises notes — un emplâtre sur une
+— Peuh!les mauvaises notes — un emplâtre sur une
 
 jambe de bois. Quant aux dettes, flûte! on les paiera,
 à la longue. Que diable! on saura bien se mettre en
@@ -3302,7 +3261,7 @@ bossue, vieille à n'avoir plus de dents, même le
 chef branlant, peu m'en chaut. Le magot, c'est l'essentiel.
 
 Les rires redoublèrent. Bertrand triomphait, redressant sa jolie tête à l'évent. Cependant, les institutrices
-à commençaient à trouver le cynisme du jeune homme
+commençaient à trouver le cynisme du jeune homme
 odieux en pareille et si sérieuse matière: quelques-unes
 s'éloignèrent, mécontentes de ce verbiage continu.
 
@@ -3328,18 +3287,18 @@ leurs espoirs, le but à atteindre. Par ailleurs, ils constataient que des camar
 administrations, jouissaient vers vingt-cinq ans, après
 un stage moins long que le leur, d'un traitement qu'ils
 
-- n'atteindraient, eux, qu'à l'âge de quarante ans et plus.
+n'atteindraient, eux, qu'à l'âge de quarante ans et plus.
 Que faire alors. Ce qui leur apportait une compensation,
 c'était de savoir, de se dire que l'insiituteur, estimé et
 envié des paysans, fait souvent un bon mariage.
 Légende vraie jadis, mais qui s'en va, car les riches
 campagnards ne veulent plus guère de linstituteur, ce sans-le-sou, pour gendre. Mais ils y croyaient
-encore pour eux tout tendait à cela: trouver la femme
+encore et pour eux tout tendait à cela: trouver la femme
 dont la dot leur donnerait la sécurité matérielle.
 Avec cette hantise, ils devenaient très utilitaires et se
 gardaient de leur âge, de la divine et désintéressée
 passion d'aimer pour aimer.
-[p. 98] Quelques-uns épousaient des institutrices et leu
+[p. 98] Quelques-uns épousaient des institutrices et leur
 double traitement suffisait alors largement. Mais c'était
 l'exception, beaucoup hésitaient devant les risques
 maladies, venue des enfants nécessitant parfois la
@@ -3381,27 +3340,27 @@ dans une redingote aux revers de soie, la boutonnière
 décorée d'un discret ruban violet. Tout à l'importance
 de ses fonctions, le masque sévère, il se gourmait dans
 une attitude quasi-officielle, dominatrice, pontifiant et
-très poseur même, de l'avis de ses subordonnés. Distraitement, sa main fine et ornée d'une bague promenait
+très poseur même, de l'avis de ses subordonnés. Distraitement, sa main une et ornée d'une bague promenait
 dans la moustache et dans la barbe un peigne en écaille
 blonde.
 Enfin il laissa, d'un air satisfait, tomber de sa bouche
-- très rouge, bien meublée de dents blanches, ces simples
+très rouge, bien meublée de dents blanches, ces simples
 mots —
 Messieurs, je déclare la séance ouverte.
-- On élut, à mains levées, un vice-président et un secrétaire. Après les préliminaires habituels, l'inspecteur,
+On élut, à mains levées, un vice-président et un secrétaire. Après les préliminaires habituels, l'inspecteur,
 ayant consulté sa montre, ajouta
 — À cause de leur éloignement et des communications difficiles, plusieurs d'entre vous n'ont pu se rendre assez tôt pour que la conférence eût lieu de meilleure heure. La matinée est déjà avancée. Nous remettrons donc à la séance de ce soir la lecture et la
 discussion des mémoires traitant le sujet proposé. Pour
 employer le temps qui nous reste jusqu'à midi, nous
 allons commencer par la leçon pratique.
 Sur-le-champ, on procède au tirage au sort. Une
-courte émotion fait légèrement pälir les institutrices,
+courte émotion fait légèrement pâlir les institutrices,
 qui, pour la plupart, appréhendent d'avoir à parler
 
 [p. 100] devant leurs collègues barbus et d'être exposées à leurs
 critiques et à celles de leur chef.
 Là-bas, dans son coin, Coste n'est pas le moins ému.
-Comme pour conjurer le sort, il baisse la tête davantage. Tout d'un coup, il frissonne des pieds à lanuque,
+Comme pour conjurer le sort, il baisse la tête davantage. Tout d'un coup, il frissonne des pieds à la nuque,
 puis blémit affreusement, sentant un coup sourd au
 cœur et son sang s'arrêter. Son nom vient d'être appelé.
 Autour de lui, les plus craintifs poussent comme un
@@ -3414,8 +3373,7 @@ Coste de s'avancer.
 
 Tous les regards sont tournés vers l'instituteur de
 Maleval. Celui-ci tremble de tous ses membres; ses
-oreilles bourdonnent, son cœur tressaute dans la pois
-trine; il n'entend plus et, l'air égaré, demeure à sa place
+oreilles bourdonnent, son cœur tressaute dans la poitrine; il n'entend plus et, l'air égaré, demeure à sa place
 immobile, ne comprenant pas. Les collègues prennent
 cela pour de l'émotion; on lui parle, on l'encourage. Lui
 ne pense qu'à une chose; c'est qu'il n'a vraiment pas
@@ -3423,13 +3381,13 @@ de chance, c'est qu'il est pris au dépourvu et qu'il va
 ètre pitoyable et ridicule. Non, c'était trop jouer de
 malheur! lui, qui tâchait à passer inaperçu, il est obligé
 
-d'affronter les feux croisés de ces regards qui Jui font
+d'affronter les feux croisés de ces regards qui lui font
 mal, de ces regards qui vont l'examiner des pieds à la
 tête, contempler et détailler à loisir sa mine piteuse et
 sa tenue de misérable, de pauvre hère. Pendant une
 mortelle demi-heure, il lui faut parler, dans cet espace
 découvert, devant ce tableau noir qui l''épouvante, sous
-les yeux de son chef qui mal juger!
+les yeux de son chef qui va le mal juger!
 — Allons, monsieur Coste, veuillez avancer, dit
 l'inspecteur qui sourit mais se sent flatté et ému du
 trouble violent de son subordonné.
@@ -3438,7 +3396,7 @@ cette invite nouvelle, Coste se dresse; sa tête se.
 [p. 101] vide, ses jambes flageolent, se dérobent sous lui; il se
 sent prêt à défaillir. Enfin, il avance, en titubant. Son
 visage amaigri par les privations et les fatigues est
-d'une päleur terreuse.
+d'une pâleur terreuse.
 D'un regard sévère, l'inspecteur, devant qui il se
 
 trouve maintenant, l'enveloppe, l''examine. Le front du
@@ -3448,17 +3406,16 @@ s'en faut qu'il ne s'enfuie, apeuré, trop malheureux.
 
 — Allons, monsieur Coste, veuillez commencer... Vous
 avez à faire une leçon de morale au cours moyen sur
-nos devoirs de justice et de charité... Nous vous écou- à
-tons.
+nos devoirs de justice et de charité... Nous vous écoutons.
 
 Dérision! parler de justice et de charité, quand on
 est soi-même si misérable! sa gorge se serre, sa bouche
 manque de salive. Comme dans un éclair, il pense aux
 siens et alors, dans un effort prodigieux, il essaie d'assembler les quelques idées qui tourbillonnent, insaisissables, dans son cerveau, telles des feuilles dans un
 vent d'ouragan.
-parle enfin, il bafouille plutôt, ce pendant que
+Il parle enfin, il bafouille plutôt, ce pendant que
 l'inspecteur, impatienté à la longue, et ignorant la vie »
-de cebrave garçon, se penche sur son carnet, et rapidement y crayonne quelque chose, une appréciation sévère
+de ce brave garçon, se penche sur son carnet, et rapidement y crayonne quelque chose, une appréciation sévère
 sans doute.
 Coste s'en est aperçu et son désarroi augmente. Il
 parle à tort et à travers, la voix chevrotante, s'arrètant, se répétant, sans suite, sans plan, en proie à une
@@ -3472,8 +3429,8 @@ Cette crainte l'obsède et ce sont des phrases de manuel
 instituteur, il sait se tirer d'affaire dans sa classe et
 intéresser les élèves à ses leçons, Mais là, sous tous ces
 regards qui convergent vers lui, quelques-uns moqueurs
-peut-être ou plutôt gais d'avoir esquivé une corvée toujours désagréable, il sue sang et eau, bégaye, impuissant parfois à trouver le mot propre; ses yeux navyrés
-ne se détachent pas du tableau noir, car il n'ose se tourner vers ses collègues ni vers l'inspecteur, dans l'apprébension angoissante de lire sa confusion en leurs
+peut-être ou plutôt gais d'avoir esquivé une corvée toujours désagréable, il sue sang et eau, bégaye, impuissant parfois à trouver le mot propre; ses yeux navrés
+ne se détachent pas du tableau noir, car il n'ose se tourner vers ses collègues ni vers l'inspecteur, dans l'appréhension angoissante de lire sa confusion en leurs
 regards. Moins faible, il aurait pu puiser, dans l'âpreté
 de ses souffrances passées et présentes, de quoi parler
 éloquemment et de justice et de charité, mettre son
@@ -3487,8 +3444,8 @@ pour mettre en commun nos observations, notre expérience et les résultats de n
 davantage.et continuez sans crainte.
 Ces bonnes paroles pourraient faire du bien à tout
 autre. Mais Coste n'entend rien et continue, par sac-
-.cades, à réciter des mots et des mots qu'ilne comprend
-pius lui-même; c'est que, seule, l'obsède la pensée de
+.cades, à réciter des mots et des mots qu'il ne comprend
+plus lui-même; c'est que, seule, l'obsède la pensée de
 son pantalon déchiré, qu'un geste trop vif, écartant
 les pans de sa redingote, peut découvrir aux yeux
 de tous; c'est que les pieds toujours joints, il s'applique
@@ -3520,7 +3477,7 @@ Chacun respira librement, comme soulagé, quand le
 pauvre hère, ayant achevé sa leçon vaille que vaille en?
 un quart d'heure, regagna sa place, où il s'écroula,
 cachant sa tête dans ses mains, écrasé par son insuflisance et par la honte publique qui rejaillissait sur lui
-. €tobscurcissait davantage son avenir déjà si sombre.
+et obscurcissait davantage son avenir déjà si sombre.
 Son doigt essuya une larme rebelle; dans un découragement affreux, il n''éprouvait plus que le besoin d'être
 loin, très loin, le besoin de pleurer, de pleurer sans
 cesse pour décharger son cœur appesanti de douleur,
@@ -3535,24 +3492,22 @@ de vous dire que j'instituteur doit s'efforcer de surmonter ces faiblesses bien 
 parfois, mais qui peuvent, en se renouvelant, lui porter
 préjudice.
 Aucun instituteur n'eut le courage de faire la critique
-trop facile d'une pareille lecon. A voir Coste si humble,
+trop facile d'une pareille leçon. A voir Coste si humble,
 si effacé et si abattu, tous étaient encore émus et ils
 comprirent peut-être. Sur l'invitation de l'inspecteur,
 quelques-uns se bornèrent à présenter des observations
 générales sur la manière dont une leçon de morale doit
 être faite aux enfants. Ils dirent que c'était l'enseignement qui demande le plus de soin, de préparation et de
 conviction de la part de chaque maître. L'inspecteur
-renchérit, mais avec beaucoup de tact. a
+renchérit, mais avec beaucoup de tact.
 — Vous avez grandement raison, dit-il; il faut vous
-mettre tout entiers dans ces sortes de leçons. Qu'elles “2
+mettre tout entiers dans ces sortes de leçons. Qu'elles
 soient animées, vivantes, basées sur des exemples pris
 dans la vie ordinaire ou dans la vie de vos élèves, afin
 qu'ils sentent plutôt qu'ils ne comprennent. Certes, il ne ne
-faut pas choisir ces exemples au hasard et yous devez
+faut pas choisir ces exemples au hasard et vous devez
 éviter de froisser, d'humilier l'enfant dont la faute peut
-servir de point de départ à une leçon de morale pra-
-- tique. Mais ne l'oubliez pas, ici ce n'est point la mé- “3
-moire qui doit retenir quelques préceptes plus ou moins
+servir de point de départ à une leçon de morale pratique. Mais ne l'oubliez pas, ici ce n'est point la mémoire qui doit retenir quelques préceptes plus ou moins
 significatifs, mais c'est au cœur qu'il faut frapper et
 arriver. Vous n'aurez rien fait, si le cœur de l'enfant n'a
 pas tressailli, s'il ne s'est pas senti ému... +20
@@ -3576,7 +3531,7 @@ excuses. —
 Vous täâcherez de faire mieux, une autre fois.
 Allons, du courage... Avant peu, j'irai vous voir dans
 votre classe, — conclut l'inspecteur.
-- Cependant, Coste parti, il crut de son devoir de
+Cependant, Coste parti, il crut de son devoir de
 consigner ainsi sur son carnet l'impression produite
 Paraît être un instituteur des plus médiocres. A voir
 prochainement. Tenue négligée.
@@ -3587,20 +3542,19 @@ que je vois M. Coste. Il est à Maleval depuis six mois
 et jamais il ne s'est présenté ici.
 Au dehors, l'inspecteur n'osa appeler mademoiselle
 Bonniol qui causait avec Coste et semblait le consoler.
-Il craïignit d'éveiller les susceptibilités de l'instituteur
+Il craignit d'éveiller les susceptibilités de l'instituteur
 de Maleval, lequel aurait sûrement deviné de quoi il
 s'agissait et n'en aurait que plus souffert.
 
-[p. 106] Coste et mademoiselle Bonniol rejoignirent les inst
-tuteurs et les institutrices, qui, par groupes, se dirigeaient vers l'hôtel. Tous à l'envi essayèrent alors fraternellement d'encourager leur collègue dont l'attitude
+[p. 106] Coste et mademoiselle Bonniol rejoignirent les instituteurs et les institutrices, qui, par groupes, se dirigeaient vers l'hôtel. Tous à l'envi essayèrent alors fraternellement d'encourager leur collègue dont l'attitude
 humiliée les touchait.
 
 — Voyons, vous n'allez pas vous désoler pour ça?
 dirent-ils. Quoique poseur, l'inspecteur est au fond un
-excellent garçon, comme veus avez pu vous en assurer.
+excellent garçon, comme vous avez pu vous en assurer.
 
 Votre cas n'est pas désespéré... D'ailleurs ça arrive
-tout le monde et plus fréquemment qu'on ne le croit.
+à tout le monde et plus fréquemment qu'on ne le croit.
 
 Complaisamment, ils lui citèrent les noms d'autres
 collègues timides qui, dans un cas analogue au sien,
@@ -3615,7 +3569,7 @@ choses sortirait-il encore de cette matinée néfaste?
 Toute espérance lui ferait-elle faillite dans l'avenir? Et
 il se voyait mal noté, confiné sa vie entière dans de
 petits postes, sans avancement et, à cause de ses dettes
-criardes et de son traitement insuflisant, toujours en sa
+criardes et de son traitement insuflisant, toujours en
 proie à cette éternelle misère dont pâtissaient les siens.
 Pauvre loque humaine, il ruminait ces décourageantes
 pensées et suivait machinalement ses collègues, sans
@@ -3632,10 +3586,10 @@ Aussi, M. l'inspecteur d'académie, qui déplore cet état
 de choses, et qui craint qu'il ne nuise dans un avenir
 prochain au bon renom et aux intérêts du. corps enseignant, m'a chargé de faire un pressant appel à votre
 incontestable dévouement. Vous pouvez dans vos écoles
-- et autour de vous rechercher des vocations, les susciter
+et autour de vous rechercher des vocations, les susciter
 même, et, en tout cas, faire une active propagande. Vous
 y êtes intéressés, d'ailleurs; car ceux &'entre vous qui
-dirigent ou sont appelés à diriger des écoles à plusieurs eg:
+dirigent ou sont appelés à diriger des écoles à plusieurs
 classes seront bien aises, le cas échéant, de trouver en
 leurs adjoints des collaborateurs intelligents et à la
 hauteur de leur mission. Or, cela n'est possible que si
@@ -3645,16 +3599,15 @@ l'on tient à avoir plus tard de bons instituteurs... Nous
 comptons donc sur vous, messieurs.
 La conférence prit fin sur ces mots, accueillis d'ail
 leurs sans enthousiasme, plutôt même très froidement.
-était tout au plus trois heures de relevée. Dans les
-ruës rayonnait un tiède soleil printanier. Le ciel était
-d'une sérénité exquise, aussi doux qu'un regard d'enfant. -
+Il était tout au plus trois heures de relevée. Dans les
+rues rayonnait un tiède soleil printanier. Le ciel était
+d'une sérénité exquise, aussi doux qu'un regard d'enfant.
 La plupart des institutrices se répandirent sur les promenades et aux environs de la petite ville. Les arbres
-parés de la soie tendre des jeunes feuillées commen- -
-çaient à donner une ombre légère que brodaient de perles et de lamelles d'or les rayons filtrant au travers des
+parés de la soie tendre des jeunes feuillées commençaient à donner une ombre légère que brodaient de perles et de lamelles d'or les rayons filtrant au travers des
 branches comme à travers les jours de dentelles vertes.
 
 [p. 108] Et dans ce fouillis délicat de verdures naissantes,
-fleurant bon le printemps, s'abritaientet disparaissaient,
+fleurant bon le printemps, s'abritaient et disparaissaient,
 vues de loin, les vieilles maisons du bourg tout réjoui
 et ceint d'une couronne de platanes dont les cimes se.
 balançaient au-dessus des toits noirs.
@@ -3666,10 +3619,9 @@ Sur le seuil du café, Bertrand, escorté d'autres stagiaires, s'arrêta et serr
 — Au revoir, dit-il, on se va ballader et humer le
 soleil comme des vieux.
 Et comme on l'invitait à entrer::
-— Ah ben oui! il y a belle lurette que le bonia
-fichu le camp. On est à fin du mois, n'est-ce pas!
-ma vieille? Aussi, on ne se paie plus qu'une consom
-mation d'air pur... C'est meilleur pour la santé. Bonjour à tous, nous allons tricoter des guibolles, vers
+— Ah ben oui! il y a belle lurette que le boni a
+fichu le camp. On est à la fin du mois, n'est-ce pas!
+ma vieille? Aussi, on ne se paie plus qu'une consommation d'air pur... C'est meilleur pour la santé. Bonjour à tous, nous allons tricoter des guibolles, vers
 là-bas.
 Il s'éloigna, tandis qu'on riait. -
 Aucafé, comme tout à l'heure pendant le déjeuner, les.
@@ -3687,11 +3639,11 @@ dédain que l'on montre pour la profession d'instituteur.
 traitements. Autrefois, il y avait pléthore: alléchés par
 les promesses et les coups de tamtam, les jeunes gens
 désiraient tous entrer dans l'enseignement... Il y a dix
-ans, quand je me suis présenté au concours de l'école si
+ans, quand je me suis présenté au concours de l'école
 normale, nous étions cent quarante candidats pour treize
 bourses. Mais on s'est aperçu depuis que notre métier
 est un métier de crève-faim. Aussi bonsoir! plus personne. À part dans quelques départements pauvres, les
-écolesnormales se recrutent à grand peine. L'inspecteur
+écoles normales se recrutent à grand peine. L'inspecteur
 a beau prêcher; qu'il cherche lui-même des candidats,
 
 s'il en veut. Pour moi, je m'en lave les mains.
@@ -3705,7 +3657,7 @@ père de famille, un paysan toujours pas riche, à faire
 
 de son fils un instituteur. Trois ans à l'école normale,
 
-six ans pour le moins comme stagiaire à neuf cents +1
+six ans pour le moins comme stagiaire à neuf cents
 francs, quinze à vingt ans au moins avant de gagner
 quinze cents francs, que voulez-vous que fasse celui dont
 
@@ -3713,9 +3665,7 @@ la famille est besoigneuse? S'il n'y a pas de candidats,
 
 c'est qu'il ne peut pas y en avoir! ne
 
-— Oui, le courant est bel et bien tari ou s'est dé- can
-
-tourné! Je me suis laissé dire par un de mes anciens
+— Oui, le courant est bel et bien tari ou s'est détourné! Je me suis laissé dire par un de mes anciens
 
 professeurs que les écoles normales, à part quelques
 
@@ -3727,7 +3677,7 @@ secs, en mal d'emploi, sont sûrs aujourd'hui de réussir
 ‘là. Aussi ça fait pitié. Dans certaines écoles normales,
 
 les candidats sont moins nombreux que les bourses
-donner. Mais comment voulez-vous qu'un garçon intelligent consente à accepter une situation de mille francs
+à donner. Mais comment voulez-vous qu'un garçon intelligent consente à accepter une situation de mille francs
 
 vers trente ans seulement, alors qu'il en aura le double
 
@@ -3769,14 +3719,12 @@ tâche. — Et alors ce sont des surveillances à n'en plus
 finir, des besognes écrasantes avec juste le temps pour
 prendre vos repas. Dans telle sous-préfecture, on ira
 jusqu'à demander aux instituteurs de faire trois,
-quatre heures de plus par jour, sans compter les matinées du jeudi et du dimanche consacrées à une sur
-
-5 “veillance. Alors, pas un jour complet de repos. Etles
+quatre heures de plus par jour, sans compter les matinées du jeudi et du dimanche consacrées à une sur “veillance. Alors, pas un jour complet de repos. Et les
 devoirs à corriger, et les leçons à préparer après la [p. 111] classe!... une vie de forçat, cfuoi!... Rien d'étonnant si ceux qui ont la poitrine faible s'en vont téter les racines de cyprès bien avant l'àg-e de la retraite...
 
 Tous se rangèrent à cette opinion et bientôt chacun dit son mot. On se complut à étaler, à exagérer, avec im découragement profond, avec une amertume croissante, les plaies secrètes, la misère morale et matérielle de l'instituteur. Oui, c'était à se demander si on ne les bernait pas sciemment, si tous les atermoiements dont on use pour les faire patienter n'étaient pas pure comédie. Et le mécontentement de ces humbles augmentait avec le récit des souffrances endurées en silence par chacun d'eux, se traduisait par des plaintes communes où l'on sentait passer comme ime rumeur sourde de révolte. Tout ce qu'ils osaient à peine se murmurer à eux-mêmes, dans l'isolement de la vie villageoise, s'exaspérait, grondait dans cette salle de café où ils se trouvaient réunis.
 
-Cette lièvre de révolte commune réyeilla Coste de son atonie et son âme se troubla sous la montée des angoisses et des rancunes accumulées durant son séjour à Maleval. A son tour, il parla, et les réflexions qui à son insu lui étaient venues maintes fois firent bouillonner son cerveau. L'œil en feu, maintenant, le geste haut, le timbre clair, il se plaignait à son tour, laissait crever l'orage de ses détresses et de ses hontes, longtemps couvées. Et soit qu'une grande amertume donnât à ses paroles im profond accent de sincérité, soit que ses collègues qui l'avaient vu, le matin, à la conférence, si gauche et si peu disert, fussent étonnés de l'entendre s'exprimer avec tant de chaleur et d'aisance, il vint un moment où dans le frais silence accueillant de la salle ouverte sur un jardinet plein du gazouillement d'un jet d'eau et des [p. 112] bruissements d'acacias aux odeurs naïissantes, la voix
+Cette lièvre de révolte commune réyeilla Coste de son atonie et son âme se troubla sous la montée des angoisses et des rancunes accumulées durant son séjour à Maleval. A son tour, il parla, et les réflexions qui à son insu lui étaient venues maintes fois firent bouillonner son cerveau. L'œil en feu, maintenant, le geste haut, le timbre clair, il se plaignait à son tour, laissait crever l'orage de ses détresses et de ses hontes, longtemps couvées. Et soit qu'une grande amertume donnât à ses paroles im profond accent de sincérité, soit que ses collègues qui l'avaient vu, le matin, à la conférence, si gauche et si peu disert, fussent étonnés de l'entendre s'exprimer avec tant de chaleur et d'aisance, il vint un moment où dans le frais silence accueillant de la salle ouverte sur un jardinet plein du gazouillement d'un jet d'eau et des [p. 112] bruissements d'acacias aux odeurs naissantes, la voix
 de Coste résonna seule, vibrante et passionnée: -
 — Oui, s'écria-t-il, l'instituteur a raison de se plaindre
 devant la banqueroute des espoirs dont on l'a bercé.
@@ -3788,11 +3736,11 @@ nécessités budgétaires, on recule, d'année en année, les
 améliorations auxquelles il a droit. Faute de donner.
 satisfaction à des désirs et à des espérances légitimes”
 un sourd malaise gagne de jour en jour les rangs
-ï compacts des instituteurs. Car ce n'est pas la soif des
+compacts des instituteurs. Car ce n'est pas la soif des
 jouissances, l'amour de l'argent pour l'argent qui les
 pousse: non, ils ne demandent que de quoi pouvoir
 subvenir à leurs besoins et sauvegarder leur dignité
-compromise par l'insécurité de leur situation moraleet
+compromise par l'insécurité de leur situation morale et
 surtout matérielle. Les temps sont durs et on ne peut
 exiger du maître d'école un désintéressement qui a
 pour lui les pires conséquences auprès des paysans si
@@ -3807,7 +3755,7 @@ l'instituteur avait plusieurs cordes à son arc et était
 autant sinon plus heureux que nous. Moins surveillé,
 moins embêté qu'aujourd'hui, plus libre dans sa vie
 et dans sa classe, il vivait presque en paysan. Sonneur de cloches, chantre à l'église, fossoyeur même,.
-quêtant de porte en porte des cadeaux, sorte de dime
+quêtant de porte en porte des cadeaux, sorte de dîme
 
 [p. 113] volontaire, quelle dignité pouvait-il avoir, nous objectet-on? Soit: mais du moins tout cela augmentait son
 mince traitement, faisait bouillir son pot et il était sans
@@ -3823,7 +3771,7 @@ francs — sans compter un tas d'embêtements en plus
 ses trois cents francs, ses menus profits et les cadeaux
 qui le nourrissaient une bonne partie de l'année.
 On nous dit encore: Comparez le budget actuel de
-l'instruction publique avec celui d'autrefois. — après?
+l'instruction publique avec celui d'autrefois. — Et après?
 On n'avait pas cent mille instituteurs alors. Vous avez
 augmenté le nombre des écoles, diffusé l'instruction,
 bâti des monuments, mais, franchement, payez-vous les
@@ -3841,7 +3789,7 @@ mille francs, car, ofliciellement, il ne peut accepter
 aucun cadeau. S'il est sans ressources du côté de ses
 parents, si sa femme n'a point eu de dot, si des charges
 [p. 114] de famille l'écrasent, que fera-t-il? Et pourtant,
-vingt ans, il a aimé une jeune fille, pauvre comme
+il a eu vingt ans, il a aimé une jeune fille, pauvre comme
 lui, et, insouciant de l'avenir, il s'est dit simplement
 Pourquoi n'épouserais-je pas celle que j'aime? Pourquoi
 n'aurais-je pas de beaux enfants? Est-il juste qu'il
@@ -3858,17 +3806,17 @@ collègues se taisaient toujours, de plus en plus gagnés
 
 par cette plainte sincère; un élan de sympathie fraternelle les portait vers ce maigre et grand garçon dont
 quelques paroles de mademoiselle Bonniol leur avaient
-révélé la vie dure, diflicile et si méritoire. Ce n'était
+révélé la vie dure, difficile et si méritoire. Ce n'était
 plus le timide dont l'embarras les avait si péniblement
-affectés dans la matinée, mais un homme criantsa soufL france, exprimant son amertume et trouvant les mots
+affectés dans la matinée, mais un homme criant sa souffrance, exprimant son amertume et trouvant les mots
 où se répandait le trop plein de son cœur misérable.
 
 Sans geste, à voix lente et basse, Coste recommença
 — L'instituteur est un demi bourgeois, mais s'il est
 encore envié de ce chef par le paysan, il lui est aussi
 indifférent, pour ne pas dire davantage. Sous prétexte
-de dignité à garder, d'effet moral à produire, il vitpresque à l'écart, solitaire et étranger, ne se mêle à la vie
-du paysan que de moins en moins ou lorsquè — par
+de dignité à garder, d'effet moral à produire, il vit presque à l'écart, solitaire et étranger, ne se mêle à la vie
+du paysan que de moins en moins ou lorsque — par
 exemple en temps d'élection — il n'a que des antipathies à glaner au contact des passions hostiles. De là
 des méfiances, des inimitiés qui ne désarment guère, et,
 si l'instituteur est gêné, des moqueries. des mépris dont
@@ -3885,7 +3833,7 @@ mois, il va récolter chez le percepteur, et, avec ça, des
 vacances pour se promener aux frais du gouvernement.
 
 — Bien heureux — conclut un collègue de Coste —
-quand ïls ne nous traitent pas de fainéants aux
+quand ils ne nous traitent pas de fainéants aux
 mains blanches.
 Un découragement immense se lisait dans l'attitude
 de Costé, assourdissait sa voix tout à l'heure vibrante
@@ -3894,41 +3842,39 @@ pénible s'abattit. Tous étaient songeurs maintenant;
 aucune lueur de révolte ne brillait dans les yeux, et
 les dos courbés semblaient ployer sous le poids.
 
-L'heure du départ approchaiït pour la plupart d'entre
+L'heure du départ approchait pour la plupart d'entre
 eux. Ils se levèrent tristes et dans les rues qu'empourprait le soleil couchant ils se séparèrent avec des au
 revoir mélancoliques. La poignée de main qu'ils donnèrent tour à tour à Coste lui prouva que ses plaintes
 avaient éveillé un écho, qu'il avait parmi eux des amis.?
 Le printemps, qui avait si bien commencé et, en dépit
 de quelques journées de vent soufflant du nord-ouest,
 avait égayé de glorieux matins et d'après-midi ensoleillées et tièdes le mois de mars häté l'essor des [p. 116] confiantes verdures, se prit tout à coup à bouder. De
-gros nuages noirs fuyaient dans le ciel et crevaient “3
+gros nuages noirs fuyaient dans le ciel et crevaient
 sur le village et les champs en giboulées froides. Le
 temps se rafraîchit tout d'un coup; on aurait dit
 d'un retour vers l'hiver. Les dos, vêtus déjà d'étoffes
-plus légères, se courbèrent frileux sous les averses cin- à
-glantes et les jeunes feuillées frissonnèrent sous les
+plus légères, se courbèrent frileux sous les averses cinglantes et les jeunes feuillées frissonnèrent sous les
 rafales du tarral. Ne
 Caussette se mit à tousser dans les premiers jours
 d'avril. Elle frissonnait même au coin du feu, lorsqu'elle se décidait à quitter sa chambre glaciale. Ses
 plaintes s'éternisèrent; plus acariâtre de jour en jour,
-elle bougonnaït sans cesse contre le temps et contreles
-enfants. Louise, très irritable de son côté, se fäacha à la.
+elle bougonnait sans cesse contre le temps et contre les
+enfants. Louise, très irritable de son côté, se fâcha à la.
 longue; la mésintelligence des deux femmes s'accrut,
 S'aflirma. Coup sur coup, des scènes violentes éclatèrent
 entre elles. Réciproquement, elles se jetaient à la tête
 les plus grossières insultes, se menaçant presque de la
 voix et du geste. A leurs cris Jean, abandonnant ses
-élèves, accourait, éperdu, se placer entre elles, s'effor- à
-çant en vain de les apaiser, accusé de partialité outrageante par l'une et par l'autre dont les reproches tombaient ensemble sur lui.
+élèves, accourait, éperdu, se placer entre elles, s'efforçant en vain de les apaiser, accusé de partialité outrageante par l'une et par l'autre dont les reproches tombaient ensemble sur lui.
 Les tristes journées et les heures encore plus tristes
 qu'il passait après sa classe entre ces créatures qui lui
 étaient chères toutes les deux, mais dont les visages
 froids et haineux ne se déridaient jamais! Il n'avait
 même plus la consolation de pouvoir se livrer seul
-ses sombres pensées, dans sa classe, après la sortie de
+à ses sombres pensées, dans sa classe, après la sortie de
 ses élèves. Non, il devait être toujours: là quand il
 était au milieu d'elles, du moins elles se taisaient.
-. Mais son travail le retenait en bas six heures par.
+Mais son travail le retenait en bas six heures par.
 jour. Le matin, il était moins inquiet, car Louise demeurait au lit jusqu'à onze heures, autre prétexte pour
 
 [p. 117] Caussette de grommeler, à part soi, dans sa chambre,
@@ -3939,7 +3885,7 @@ qui se passait au-dessus de lui, dans la cuisine où les
 deux femmes étaient en présence. À part les trottine- -
 ments et les éclats de rire de Rose et de Paul, souvent
 un grand silence régnait, car Louise et Caussette, sauf
-pour se chamailler, ne s'adressaient presque plus la -
+pour se chamailler, ne s'adressaient presque plus la
 parole. Puis c'était parfois, brusquement, un murmure
 de voix âpres qui s'enflaient et il se hâtait de tout abandonner pour aller calmer les deux femmes querellantes.
 
@@ -3986,9 +3932,9 @@ de Louise. Elle regrette de ne pas être sortie avec Jean
 il doit faire si bon au dehors. Elle se sent mieux. Le
 silence lui pèse. Sans colère, miséricordieuse même
 sous l'influence de ce temps rayonnant, elle regarde
-Paveugle. Celle-ci, toujours immobile, les paupières
-baïssées, paraît dormir. Mais à un mouvement de
-- Louise, ses prunelles blanches luisent au fond des orbites caves; cependant ses traits sont détendus, moins « durs que d'habitude.
+l'aveugle. Celle-ci, toujours immobile, les paupières
+baissées, paraît dormir. Mais à un mouvement de
+Louise, ses prunelles blanches luisent au fond des orbites caves; cependant ses traits sont détendus, moins « durs que d'habitude.
 — La belle journée! — murmura Lôuise comme pour
 entrer en conversation.
 
@@ -3997,14 +3943,14 @@ calme, conciliante, s'adressant à sa belle-mère:
 N'aviez-vous pas dit à Jean que vous descendriez
 sur le perron? Il doit y faire si bon.
 
-[p. 119] Mëmemutisme chez l'aveugle qui clôt ses paupières,
+[p. 119] Même mutisme chez l'aveugle qui clôt ses paupières,
 _dédaigneuse à ces avances.
 Louise insiste. Brusquement, avec son air hargneux,
 — Non, je n'ai pas envie de descendre.
-plaît pas.. -
+Ça ne me plaît pas.. -
 — Comme vous le voudrez; ça m'est fort égal,
 répond Louise, dépitée de voir ses prévenances ainsi
-accueillies. sa
+accueillies.
 Dans son coin, l'aveugle grommelle. Louise comprend
 pourquoi sa belle-mère s'obstine à demeurer; là elle
 s'impatiente et, l'air mauvais à son tour, elle grogne."
@@ -4015,11 +3961,10 @@ Une quinte de toux secoue soudain le corps de Caus-
 — Comme il vous plaira.
 Caussette tousse encore, puis se plaint et frissonne
 — Ah! geint-elle, quel malheur d'être vieille et de ne
-- plus y voir. Jésus, mon Dieu! Ma pauvre gorge!
+plus y voir. Jésus, mon Dieu! Ma pauvre gorge!
 ajoute-t-elle d'une voix saccadée, et reprise par une toux
 sèche. —
-Si c'est possible de pleurnicher ainsi pour un sim- à
-ple rhume, murmure Louise, agacée et s'agitant sur sa
+Si c'est possible de pleurnicher ainsi pour un simple rhume, murmure Louise, agacée et s'agitant sur sa
 chaise qui craquite.
 - — Pardi! — riposte l'aveugle qui a entendu, — un
 rhume ce n'est rien. En tout cas, j'en connais de plus
@@ -4029,14 +3974,14 @@ comme de belles madames.
 et toute à ses rancunes. — Vous n'avez jamais su dire
 et faire que des méchancetés.
 
-[p. 120] — Si je les dis, d'autresles pensent. Ah! jen'aiquun
+[p. 120] — Si je les dis, d'autres les pensent. Ah! jen'aiquun
 simple rhume! Pardi, vous préféreriez me clouer entre
 quatre planches, je le sais bien... Mais je ne suis pas
-prête à partir encore. Il y en a quiseraient trop heureux
-— C'est trop, c'est trop, — s'écrie Louise, hors d'elle
+prête à partir encore. Il y en a qui seraient trop heureux
+de me voir crever là. — C'est trop, c'est trop, — s'écrie Louise, hors d'elle
 même. — Vous n'êtes qu'une vilaine femme et puis...
 et puis. tant pis, si vous mourez, on ne mettra pas,
-bien sùr, le crépe à l'âne. Une fameuse avare de moins.
+bien sûr, le crépe à l'âne. Une fameuse avare de moins.
 Caussette s'est levée et, le bras tendu comme pour
 une malédiction, elle clame, haletante:
 — Avare, moi! Ah! je le sais bien que tu veux me
@@ -4048,19 +3993,19 @@ pas vrai que j'aie de l'argent.
 méfier ainsi, d'être si avare et de laisser son fils dans la
 misère plutôt que de toucher à son magot... Mauvaise
 mère! mauvaise mère!
-— Non, non... Oh! la vilaine femme quim''a gâté mon
+— Non, non... Oh! la vilaine femme qui m'a gâté mon
 fils.
 — Menteuse, ce n'est pas vrai...
 — Si, si, tu veux me voler... tu veux qu'il m'envoie
 à l'hôpital... Mangeuse, sans-le-sou! Non, je ne la.
 vendrai pas ma terre... Ah! il te faut de l'argent pour
 soigner ton joli museau... On travaille alors, feignante
-on ne fait pas la malade pour se payer de bonnes tranches de gigot. Tu nous as ruinés, tu nous mines, pares-
+on ne fait pas la malade pour se payer de bonnes tranches de gigot. Tu nous as ruinés, tu nous mines, paresseuse
 paresseuse ! propre à rien -
 —
 Oh! mon Dieu! — s'exclame Louise vibrante de
 colère. — Être traitée ainsi! ma mère! ma mère! je
-veux m'en aller, je veux m'en aller. ta
+veux m'en aller, je veux m'en aller.
 
 [p. 121] — C'est ce que tu pourrais faire de mieux... Quel
 débarras pour mon pauvre enfant qui se tue pour toi!
@@ -4069,7 +4014,7 @@ Ces mots exaspèrent Louise; elle s'avance vers
 l''aveugle qui semble la défier. Pâle comme une morte,
 la voix sifllante, elle lui crie, à mots entrecoupés
 
-— Non, je ne m'eniraipas... je suis ici chez moi...
+— Non, je ne m'en irai pas... je suis ici chez moi...
 Ah! vous m'accusez de vouloir vous voler. Eh bien!
 oui, je le ferai. je briserai votre malle. je prendrai
 tout, tout... et je le jetterai dans la rue, mauvaise
@@ -4077,8 +4022,8 @@ mère.
 
 Caussette a peur; elle recule les bras en avant dans
 un geste de défense; puis tout à coup, à tâtons, renversant sa chaise, elle s'enfuit dans sa chambre, s'y enferme
-d'un tour de clef, terrifiée par la voix furieuse etégarée
-de sa belle-fille quila menace encore:
+d'un tour de clef, terrifiée par la voix furieuse et égarée
+de sa belle-fille qui la menace encore:
 — Oui, vieille sorcière, méchante avare.. je te volerai, je te volerai…
 
 Louise n'en peut plus; sa surexcitation tombe et elle
@@ -4089,45 +4034,45 @@ froid, elle redoute que sa belle-fille ne mette sa menace
 Seigneur Jésus! soupire-t-elle; elle en est capable,
 elle me volera, elle me volera!
 Elle écoute; elle entend pleurer Louise. Sa crainte
-- disparaît aussitôt et, le visage haineux, elle ajoute
+disparaît aussitôt et, le visage haineux, elle ajoute
 — Qu'elle essaie, d'ailleurs, et nous verrons bien.
 Mais voici qu'au milieu du silence où vient de retomber la maison, des voix d'enfants résonnent
-— Petite mère! petite mère! desfleurs jolies pour
+— Petite mère! petite mère! des fleurs jolies pour
 toi.
 
-Jean rentre, joyeux de la bonne promenade qu'on [p. 122] a
-faite, joyeux de la gaieté des enfants et de retrouver le
+Jean rentre, joyeux de la bonne promenade qu'on
+[p. 122] faite, joyeux de la gaieté des enfants et de retrouver le
 logis calme comme il l'avait laissé.
 Mais en entrant dans la cuisine, il voit la chaise renversée, Louise seule toute en pleurs, les traits tirés et
 si pâle, si pâle. —
 Ah! mon Dieu! gémit-il.
 Son cœur se serre. Lui qui arrivait avec de la joie!
-Il s'approche de sa femme. Louise le repousse d'abord, #3
+Il s'approche de sa femme. Louise le repousse d'abord,
 puis, très malheureuse, éclate en sanglots et enfin lui
-raconte la scène qui vient d'avoir lieu. 4]
+raconte la scène qui vient d'avoir lieu.
 Jean sent une atroce souffrance le poindre au cœur.
 — C'est trop, c'est trop! — fait-il dans un sanglot.
-Rose et Paul, leur bouquet de fraiches fleurs des
+Rose et Paul, leur bouquet de fraîches fleurs des
 champs à la main, étonnés par ce changement brusque,
 regardent effarés, avec une envie de pleurer eux aussi.
 Dans leur berceau, où Jean les a déposées, les bessonnes gazouillent, agitant drôlement leurs petits bras.
 La chambre de Caussette demeure silencieuse.
 L'heure du diner approche.
-— Paul, dit Jean, prier grand mère de venir
-table.
+— Paul, dit Jean, va prier grand mère de venir
+à table.
 La porte est fermée. Le garçonnet frappe de son
 petit poing. —
 Grand mère, viens diner, je te prie!
-— Jene veux pas diner... j'ai pas faim... va-ten!—
+— Je ne veux pas diner... j'ai pas faim... va-ten!—
 s'écrie Caussette en entr'ouvrant sa porte.
 Jean se décide à aller chercher lui-même sa mère.Il
 la trouve assise de nouveau sur sa malle, dans une attitude hostile. En vain il la supplie; elle refuse, s'entétant, par ces mots:
 — Non, non, je n'ai pas faim.
-- Et comme Jean insiste doucement, elle lui dit, les
-dents serrées : ; —
-Laisse-moitranquille à la fin des fins... jene veux
+Et comme Jean insiste doucement, elle lui dit, les
+dents serrées : —
+Laisse-moi tranquille à la fin des fins... je ne veux
 
-[p. 123] pas... Ta femme, tu devrais la fouetter, car elle respecte pas ta mère... va-t-en, va-t-en, ingrat... tu t'entends avec elle.
+[p. 123] pas... Ta femme, tu devrais la fouetter, car elle ne respecte pas ta mère... va-t-en, va-t-en, ingrat... tu t'entends avec elle.
 Puis, c'est le tour de Louise
 — Bah! dit-elle, si elle ne veut pas venir, tant pis!
 elle n'en mourra pas.
@@ -4138,8 +4083,8 @@ pas! — répond celle-ci dans une crise de larmes. — Oh!
 ma mère, ma mère
 Et, après le diner silencieux, quand tous enfin sont
 couchés, Jean reste seul dans la cuisine. En vain,
-voudrait se livrer à ses occupations habituelles. Effondré sur une chaise, la tête entre les mains, il songe
-sa vie de misère et de douleur. Et tandis que les heures
+il voudrait se livrer à ses occupations habituelles. Effondré sur une chaise, la tête entre les mains, il songe
+à sa vie de misère et de douleur. Et tandis que les heures
 tintent une à une au clocher de l'église enveloppée de
 nuit, tandis que des averses soudaines crépitent de
 quart d'heure en quart d'heure, sur les tuiles du toit et
@@ -4156,7 +4101,7 @@ Jean qui l'observait l'interrogea doucement. Elle se
 dans tous les membres.
 — Si vous souffrez beaucoup, dit Jean, nous ferons
 venir le médecin.
-— Mais non, passera... les médecins, il vaut mieux
+— Mais non, ça passera... les médecins, il vaut mieux
 les laisser chez eux... ils ne guérissent personne et ne
 sont bons qu'à manger l'argent du pauvre monde.
 Dans l'après-midi, elle recommença de geindre et,
@@ -4190,7 +4135,7 @@ de précurseur, d'annonciateur de la mort.
 
 Le jour suivant, la fièvre persista; déjà Caussette
 commençait de ressentir un point de côté et de la
-dyspnée. Jean, lorsqu'il vit sa mère respirer si dificilement, imposa sa volonté à la malade et courut chercher
+dyspnée. Jean, lorsqu'il vit sa mère respirer si difficilement, imposa sa volonté à la malade et courut chercher
 le médecin. Celui-ci diagnostiqua une fluxion de poitrine. La température du corps s'élevait à quarante
 degrés et une toux sèche secouait, par intervalles, la
 poitrine de la vieille femme. Aux questions de Coste, le
@@ -4198,7 +4143,7 @@ médecin hocha gravement la tête
 — C'est très sérieux, dit-il, surtout à cet âge; mais
 qui sait? malgré sa maigreur, votre mère est très
 robuste encore et elle peut se tirer d'affaire.
-Dans son lit, Caussette semblait derecheftrès inquiète.
+Dans son lit, Caussette semblait derechef très inquiète.
 
 Toutes ces allées et venues autour d'elle lui étaient
 importunes. Dès que la femme de ménage, son fils ou
@@ -4211,7 +4156,7 @@ et dans sa poitrine oppressée on-entendait crépiter un
 râle de mauvais augure.
 Tant de méfiance et tant de rudesse attristaient Jean
 _et blessaient son cœur au vif. Il se sentait impuissant
-rassurer sa mère que hantait la pensée affreuse d'un
+à rassurer sa mère que hantait la pensée affreuse d'un
 vol, dont il était, certes, incapable, mais qu'elle s'obstinerait toujours à croire possible. Quelquefois l'idée
 sombre, depuis longtemps venue à Louise, que la
 mort de Caussette aurait pour conséquence immédiate
@@ -4371,7 +4316,7 @@ morte. Mais tu me tueras plutôt que de l'avoir.
 soyez maudits, maudits, maudits…
 
 Rose et Paul, couchés dans la chambre voisine,
-s'éveillent aux cris de la grand mère et, à leur tour, “4
+s'éveillent aux cris de la grand mère et, à leur tour,
 poussent des cris perçants. Louise, pâle, accourt, à
 peine vêtue. Elle demande d'une voix angoissée
 — Ah! elle aussi! rugit l'aveugle qui délire et se
@@ -4398,12 +4343,12 @@ connaissance. Jusqu'à son dernier souflle, toujours
 délirante, elle vomit des blasphèmes et des malédictions sur tous les siens, poursuivie même dans son
 agonie par la torturante vision de son fils lui arrachant son argent. Enfin le mouvement de ses lèvres
 convulsées et frangées d'écume sanguinolente s'arrêta
-mort étreignit ce corps tordu de souffrance.
+et le silence de la mort enveloppa et la rigidité de la mort étreignit ce corps tordu de souffrance.
 
 Jean qui, à cause du délire affreux de sa mère, avait
 refusé tout secours des voisins, se hâta de clore les paupières rebelles de la morte et de jeter un coin de drap
 sur ce masque terreux, encore si grimaçant d''épouvante
-et de haïne qu'il ne put le regarder une dernière fois
+et de haine qu'il ne put le regarder une dernière fois
 sans éclater en sanglots…
 
 La nuit suivante, Louise et Jean, après le départ des
@@ -4412,11 +4357,11 @@ voisines, restèrent seuls dans la chambre mortuaire.
 La fin terrible de Caussette les avait laissés éperdus
 de honteet d'effroi. Ils n'osaient rien dire, ni tourner les
 yeux vers le cadavre, rigide sous la blancheur du suaire
-qui le recouvrait entièrement. Deux bougies brülaient
+qui le recouvrait entièrement. Deux bougies brûlaient
 sur la commode, auprès d'une assiette pleine d'eau
 bénite où trempait un rameau d'olivier.
 Cependant à la fin Jean tressaillit, et s'arracha
-son rêve douloureux; il regarda sa femme et murmura
+à son rêve douloureux; il regarda sa femme et murmura
 — À quoi bon rester là, Louise?.. tu te fatigues en
 vain. Va te coucher, je veillerai seul et je dormirai
 sur cette chaise.
@@ -4426,7 +4371,7 @@ Louise obéit; mais avant de se retirer elle embrassa
 [p. 130] nerveusement son mari; puis, après une hésitation, lui
 dit d'une voix blanche:
 — Dis, pourquoi ne regarderais-tu pas dans la malle
-Jean sursauta et se dressa d'un bond. Il devint tout
+maintenant?... Jean sursauta et se dressa d'un bond. Il devint tout
 blême : —
 Non, non, pas encore, dit-il... Attends qu'on lait
 emportée... Demain, demain...
@@ -4446,16 +4391,16 @@ grèles du cadavre. Il se reporta au temps lointain de
 son enfance et se recorda les soins de sa mère alors que,
 non aigrie par le malheur, elle était la femme douce
 et bonne qui souriante se penche sur le berceau.
-. Accablé de désespoir et de regret, il eut une révolte
+Accablé de désespoir et de regret, il eut une révolte
 contre cet argent qui, seul, aux derniers jours les
 avait séparés. Tout à sa douleur, il passa La nuit
-sangloter et à rêver du passé dans l'isolement et le
+à sangloter et à rêver du passé dans l'isolement et le
 silence de cette veillée funèbre, le cœur plein de reconnaissance et de pardon.
 
 Le jour de l'enterrement, Jean pleura sincèrement sa
 
 vieille mère. Au cimetière comme à l'église, il ne voulut
-[p. 131] rappeler que la vie misérable de la brave femme
+[p. 131] se rappeler que la vie misérable de la brave femme
 d'autrefois. Au moment où le cercueil disparaissait
 dans la fosse, il envoya du fond du cœur un dernier
 adieu à sa mère. Ce fut avec une grande tristesse
@@ -4476,7 +4421,7 @@ essaya de corriger un devoir. Mais, malgré ses efforts,
 il lisait sans comprendre, ne tenant plus en place. En
 pensée, il supputait la somme qu'il allait trouver dans
 la malle et qui suffirait sans nul doute pour le tirer de
-- sa misère honteuse. Soudain, il se surprit à calculer sur
+sa misère honteuse. Soudain, il se surprit à calculer sur
 un bout de papier le montant de ses dettes.
 — Pourquoi hésiter? — fit-il alors à haute voix, —
 n'est-ce pas la vie! Cette préoccupation qui m'obsède
@@ -4487,7 +4432,7 @@ non sans émotion, dans la chambre où se trouvait tout
 à l'heure le cercueil de Caussette.
 Louise y était déjà. Malgré sa fatigue, elle avait
 
-[p. 132] fureté partout et son visage semblait soucieux d'impa- FT"
+[p. 132] fureté partout et son visage semblait soucieux d'impatience.
 
 — Jean, — dit-elle en voyant entrer son mari, — la
 malle est fermée... j'ai beau chercher partout et je ne
@@ -4497,11 +4442,11 @@ Les mains fébriles, il se joignit aux recherches de sa
 femme. Il tourna et retourna tous les objets, regarda
 tous les meubles, les déplaça même, sondant les murs
 
-etle pavé. A la longue, une impatience lui vint, ainsi
+et le pavé. A la longue, une impatience lui vint, ainsi
 qu'à Louise : —
 Où diable les at-elle donc fichues? — fit-il d'un
 ton brusque en fouillant de nouveau les poches de la
-<lernière robe portée par la morte.: à
+dernière robe portée par la morte.: à
 
 — Fais sauter la serrure, — s'écria Louise, nerveusement; — on n'a pas besoin de clefs, après tout.
 
@@ -4510,27 +4455,26 @@ Il lui répugnait de suivre le conseil de Louise. Forcer
 la serrure, faire sauter le couvercle de la malle, cela lui
 produisait à l'avance l'effet d'une profanation; ne seraitce pas le simulacre ou plutôt la réalisation posthume
 
-ï du vol dont sa mère lui prêtait la pensée et qu'elle avait
+du vol dont sa mère lui prêtait la pensée et qu'elle avait
 tant redouté sa vie durant?
 
 Jean secoua la tête.
-— Non, pas cela, — murmura-t-il avec un petit fris- à
-son; — ce serait une mauvaise action... je ne pourrais
+— Non, pas cela, — murmura-t-il avec un petit frisson; — ce serait une mauvaise action... je ne pourrais
 pas, je le sens.
 — Que tu es bête! je vais le faire moi-même alors.
-Va me chercher un marteau au lieu de rester là, les bras y
+Va me chercher un marteau au lieu de rester là, les bras
 pendants et l'air idiot.
 
-trop de peine. Nous avons bien le temps... Fouillons
+— Non, Louise, je t'en prie; sois patiente. J'en aurais trop de peine. Nous avons bien le temps... Fouillons
 encore...
 
-À Ils s'acharnèrent en recherches vaines.
+Ils s'acharnèrent en recherches vaines.
 [p. 133] — C'est si simple pourtant... Es-tu nigaud pourtant!
 — répétait sans cesse Louise.:
 Jean était entré maintenant dans la cuisine et mettait sens dessus dessous les objets enfermés dans les
 placards de la cheminée.
 — Mais non, — lui cria Louise, agacée; — qu'as-tu
-farfouiller, là-bas? Tu sais bien qu'elle ne sortait
+à farfouiller, là-bas? Tu sais bien qu'elle ne sortait
 presque jamais de sa chambre... elles ne peuvent être
 qu'ici, dans quelque trou.
 Jean revint. Ses yeux se portèrent aussitôt sur le lit
@@ -4538,8 +4482,8 @@ qui; creusé au milieu, gardait encore l'empreinte du
 cadavre. Il n'y songea mème pas.
 — Sommes-nous bites! — s'exclama-til presque
 joyeusement.— Je parie qu'elles sont dans la paillasse.
-- Il courut vers le lit; d'un geste prompt, il rejeta les
-draps, bouscula le matelas et découvrit la païllasse qui
+Il courut vers le lit; d'un geste prompt, il rejeta les
+draps, bouscula le matelas et découvrit la paillasse qui
 s'était tout affaissée et aplatie pendant la maladie de
 Caussette. Avidement il y plongea les mains, les promena en tous sens dans la paille de maïs qui bruissait
 et qu'il retirait à pleines poignées aussitôt éparpillées
@@ -4547,10 +4491,10 @@ sur le sol.
 Rose et Paul, qui venaient d'entrer, regardaient fort
 intéressés mais ne comprenant pas.
 Paul dit
-— Papa, pourquoi que tu fais le lit de mamette, puisqu'on l'a emportée dans la grande boite?
+— Papa, pourquoi que tu fais le lit de mamette, puisqu'on l'a emportée dans la grande boîte?
 Et la petite Rose ajouta, comme en écho
 — Dodo, mamette... partie dans la grosse boîte.
-- — Pardi, — fit Jean tout à coup avec un sourire
+— Pardi, — fit Jean tout à coup avec un sourire
 d'aise, — j'en étais sûr. les voilà.
 Sa main élevait un petit paquet qu'il secoua en riant,
 ce qui produisit un très léger cliquetis de fer. Le paquet
@@ -4561,12 +4505,12 @@ ongle. —
 Sapristi! — s'écria-t-il en suçant son doigt douloureux, — en voilà des précautions!
 Enfin, Louise plus adroite y réussit et défit le dernier
 
-à nœud. Enveloppées dans des morceaux de chiffon, deux
+nœud. Enveloppées dans des morceaux de chiffon, deux
 petites clés, luisant comme les objets en fer d'un usage
 journalier, tombèrent sur le pavé.
 Sous les doigts enfiévrés de Coste, la serrure vieille
-rouillée résista un moment.
-— Nom de Dieu! — cria durement Jean impatienté — à
+et rouillée résista un moment.
+— Nom de Dieu! — cria durement Jean impatienté —
 nous n'y arriverons donc jamais... Ils n'étaient pas
 faciles à voler, ses écus
 
@@ -4580,18 +4524,16 @@ de ceux où l'on met le plomb de chasse — noué d'une
 ficelle. Son tintement clair résonna à leurs oreilles tel
 qu'une musique délicieuse.
 Jean et Louise le soupesaient et le secouaient tour
-tour, jouissant naïvement de ce carillon argentin. Maintenant, ils n'osaient s'assurer de la somme qu'il conte-
-
-à nait, se plaisant à en évaluer à peu près le nombre.
+à tour, jouissant naïvement de ce carillon argentin. Maintenant, ils n'osaient s'assurer de la somme qu'il contenait, se plaisant à en évaluer à peu près le nombre.
 — Il y a pour le moins cinq cents francs, — dit Jean
 
-Ses yeux brillaient de convoitise et il riait doucement,
+tout à sa joie. Ses yeux brillaient de convoitise et il riait doucement,
 Louise aussi, ravis. Ils respiraient avec délices comme
 si du bonheur coulait dans leurs veines.
-Brusquement, Coste délia la ficelle, se baïssa et ren-
+Brusquement, Coste délia la ficelle, se baissa et [p. 135] ren-
 
-[p. 135] - versa le contenu du sac sur un mouchoir étalé. Des
-pièces d'or de cinq, de dix et de vingtfrancs, mêlées à des
+versa le contenu du sac sur un mouchoir étalé. Des
+pièces d'or de cinq, de dix et de vingt francs, mêlées à des
 écus, à de menues pièces d'argent et à pas mal de gros
 et de petits sous — les économies des paysans — ruisselèrent, roulèrent, rayonnèrent dans la chambre.
 Rose et Paul s'étaient accroupis autour du tas de
@@ -4605,14 +4547,13 @@ yeux, Jean se mit à compter le tout, par piles.?
 de déconvenue, — j'aurais cru qu'il y avait davantage.
 Rien que deux cent cinquante-deux francs et quelques
 misérables sous.
-— Voyons...
+— Ne t'es-tu pas trompé? — Voyons...
 Non, c'était bien le compte exact. Ils eurent une moue
 de désappointement.
 Mais aussitôt Jean eut honte de sa cupidité. Il pensa
 à toutes les privations que représentait cet argent, à
 toutes les économies que sa mère avait dû faire, sou
-par sou, après la mort du père Coste, sur le mince sa-.
-laire de ses pénibles travaux champêtres.
+par sou, après la mort du père Coste, sur le mince salaire de ses pénibles travaux champêtres.
 — La pauvre chère vieille! — murmura-t-il tout triste
 attendri; — a-t-elle dû s'en donner du mal pour amasser tout cela, avec le peu qu'elle gagnait.. Ce n'est pas
 étonnant qu'elle y tint tant. C'était là le fruit de bien
@@ -4621,8 +4562,7 @@ morceau de pain bis et quelques figues ou amandes
 sèches. Pauvre mère, combien peu de joie elle a eu
 dans sa vie misérable... Et elle est morte, en croyant
 [p. 136] que nous voulions la dépouiller, et que nous lui men- Es.
-Deux grosses larmes roulèrent de ses yeux. Sa pro- Le
-fonde émotion gagna Louise. Ils s'embrassèrent en pleurant. “3
+Deux grosses larmes roulèrent de ses yeux. Sa profonde émotion gagna Louise. Ils s'embrassèrent en pleurant.
 Ils remirent l'argent dans le sac.
 — Deux cent cinquante-deux francs! dit Jean, c'est
 une fort jolie somme pour nous. Avec ce que je retirerai de la vente de la terre, nous voilà bien remis
@@ -4630,16 +4570,15 @@ flot. Si nous ne sommes pas riches, au moins nous ne
 devrons plus rien et nous aurons désormais la tranquil-
 Qui vit content de peu possède toute chose!
 De nouveau, à manier cet argent qu'il avait hier
-encore tant maudit, il oubliait, malgré lui, son attendrissement de tout à l'heure. La joie aux yeux, la pois
-trine dilatée, il respirait à l'aise et même il dut faire
+encore tant maudit, il oubliait, malgré lui, son attendrissement de tout à l'heure. La joie aux yeux, la poitrine dilatée, il respirait à l'aise et même il dut faire
 effort pour ne pas fredonner ainsi qu'il en avait l'habitude quand il était heureux.
-Pendant que Louise reficelait le sac, Coste pritson
+Pendant que Louise reficelait le sac, Coste prit son
 carnet et, compulsant les factures étalées surlacommode, fit le relevé de toutes ses dettes. Tant au tailleur
 de Peyras, tant au boucher, tant à celui-ci, tant
-ceux-là, il n'en finissait plus d'aligner des chiffres. Tout
+à ceux-là, il n'en finissait plus d'aligner des chiffres. Tout
 en additionnant, il trouvait que ces sommes parfois si
 petites faisaient peu à peu un bien gros total.
-— ….et3, dit-il enfin, font.42. Soit plus de quatre « cents francs à payer, bien entendu avec les frais du
+— ... et 3, dit-il enfin, font.42. Soit plus de quatre « cents francs à payer, bien entendu avec les frais du
 médecin et de l'enterrement, que j'ai évalués approximativement... C'est énorme!
 Son front se rembrunit. Crainte d'erreur, il recommença l'addition.
 Ma foi! ajouta+t-il, je croyais que nous devions
@@ -4660,7 +4599,7 @@ malle grande ouverte et sans secret désormais.
 
 Le jeudi d'après, Coste partit pour son village natal.
 La veille, avec une partie des économies de sa mère,
-avait payé rubis sur l'ongle ses fournisseurs de Maleval. Aussi, ce jour-là, il alla sur la route attendre la
+il avait payé rubis sur l'ongle ses fournisseurs de Maleval. Aussi, ce jour-là, il alla sur la route attendre la
 diligence, glorieux et fier pour la première fois, marchant au grand soleil et, la tête haute, regardant en
 face et sans honte les gens qu'il rencontrait et à qui il
 rendait gaiement et d'une voix claire leur salut. Il ne se
@@ -4672,7 +4611,7 @@ mauvais et la propriété foncière à bas prix; aussi,
 quoique le champ en question valût certes les six cents
 francs auxquels Jean l'estimait et qu'il demandait,
 c'était le tout si l'on en tirait de trois cent cinquante
-quatre cents francs, à le vendre tout de suite et inculte
+à quatre cents francs, à le vendre tout de suite et inculte
 depuis un an comme il était.
 
 [p. 138] — À moins que vous vouliez attendre? En ce cas,on
@@ -4690,16 +4629,15 @@ chêne malgré ses cheveux blancs, il avait une figure « sévère, que tempéra
 sourire et l'indulgente et naïve bonté de ses yeux bleus,
 purs comme des yeux d'enfant. Desservant de Maleval
 depuis plus de vingt années, il était très aimé de ses
-paroissiens à cause de sa fine bonhomie et desacharité discrète, qui allait jusqu'au complet oubli de soimême. On le voyait volontiers causer et rire avec le
+paroissiens à cause de sa fine bonhomie et de sa charité discrète, qui allait jusqu'au complet oubli de soimême. On le voyait volontiers causer et rire avec le
 paysan. À l'occasion, dans le temps des récoltes par
 exemple, il savait donner en passant un coup de main
 aux gens dans l'embarras, ici poussant à la roue,
-aidant à décharger les bottes de foin ou les compos-,
-tes de raisins. De là sa popularité de bon aloïi parmi
+là aidant à décharger les bottes de foin ou les compostes de raisins. De là sa popularité de bon aloi parmi
 les villageois, à quelque parti qu'ils appartinssent.
 Jusqu'alors l'abbé Clozel n'avait eu presque aucun
 rapport avec l'instituteur, malgré le voisinage du presbytère et de l'école. Non que Coste se tint systématiquement à l'écart et obéit à ces préoccupations politiques qui, la plupart du temps, dans chaque village,
-font, de nos jours, de l'instituteur et du curé, représentant des idées hostiles, deux adversaires quise boudent
+font, de nos jours, de l'instituteur et du curé, représentant des idées hostiles, deux adversaires qui se boudent
 
 [p. 139] sinon deux ennemis irréconciliables,— bien que la partie
 ne soit pas égale du côté de l'instituteur plus faible..
@@ -4708,12 +4646,12 @@ mais s'il était en matière de croyance d'une indifférence très grande, il n'
 Par ailleurs, le prêtre, homme de paix et de bonne
 volonté, n'épousait guère les querelles qui divisaient
 ses paroissiens et ne s'occupait que de son église, ce
-qui expliquait le respect et l'affection dont on l'entourait, Ce n'était donc pas en cela que résidait la cause -
+qui expliquait le respect et l'affection dont on l'entourait, Ce n'était donc pas en cela que résidait la cause
 de l'abstention que l'instituteur avait gardée vis-à-vis du
 curé, mais en ce que, trop surchargé de travail et trop
 misérable, il quittait peu son chez soi et ne désirait,
 par amour-propre, nouer aucune relation suivie avec
-qui que ce fût. Il se bornait, comme toutle monde d'ailleurs sans exception, à saluer poliment l'abbé Clozel,
+qui que ce fût. Il se bornait, comme tout le monde d'ailleurs sans exception, à saluer poliment l'abbé Clozel,
 lorsque le hasard le plaçait sur sa route. De son côté,
 le vieux prêtre respectait le quant-à-soi et l'isolement
 volontaire de Coste, dont il connaissait, par mademoiselle Bonniol, familière de la cure, le dévouement silencieux et la vie humble et diflicile, tous mérites qui
@@ -4760,7 +4698,7 @@ Bonniol, — dit l'abbé Clozel quand sa sœur se fut
 éloignée. —
 En effet, c'est ce que m'a souvent dit mademoiselle
 
-Le [p. 141] Bonniol,.. une excellente personne et une bonne
+[p. 141] Bonniol,.. une excellente personne et une bonne
 collègue, ne Au
 — Bien sûr. une sainte fille. elle a bien ses petites
 manies et aime à vivre seule avec ses bêtes... mais,
@@ -4780,15 +4718,15 @@ misère et leur humilité communes dans une cordiale
 poignée de main.
 En le reconduisant, l'abbé Clozel lui dit avec un mali-
 — Quoique très proches voisins, je ne vous demande
-- pas de venir souvent me voir au presbytère... Ce qui ne
+pas de venir souvent me voir au presbytère... Ce qui ne
 tire pas à conséquence pour mademoiselle Bonniol, une
 femme, qui, de plus, est depuis longtemps à Maleval,
 pourrait vous desservir vous, nouveau venu et électeur
 influent. Nous avons, ici, quelques esprits intransigeants et pointilleux... Ils sont rares, mais enfin le
 mieux est de vous abstenir... Comme on l'a dit, le
 prêtre à l'église, l'instituteur à l'école. Mais on est des
-hommes malgré tout et ça n'empêche pas de s'estimer…
-._ Enfin quand on se rencontrera, je crois que personne
+hommes malgré tout et ça n'empêche pas de s'estimer...
+Enfin quand on se rencontrera, je crois que personne
 ne verra du mal à ce que nous causions en bons amis...
 — Mais certainement, monsieur le curé, — répondit
 
@@ -4805,33 +4743,31 @@ Coste que son champ avait trouvé acquéreur au prix de
 trois cent quatre-vingt-quinze francs. Il ne s'arrêta pas
 à calculer la perte qu'il subissait par le fait de cette
 vente précipitée. Jamais pareilles sommes n'avaient été
-à sa disposition et, dans la joie de sa dignité recon- ce
-quise, il n'était pas loin de s'imaginer qu'il serait maintenant presque riche et que tous les tracas d'avenir
-étaient bel et bien conjurés. De nouveau, il sereprenait
+à sa disposition et, dans la joie de sa dignité reconquise, il n'était pas loin de s'imaginer qu'il serait maintenant presque riche et que tous les tracas d'avenir
+étaient bel et bien conjurés. De nouveau, il se reprenait
 à espérer un sort tranquille.
 Pourtant, lorsque toutes les dépenses et les dettes
 anciennes furent payées, les bijoux retirés du mont-depiété, les vêtements et chaussures renouvelés, c'est
-peine s'il lui resta un peu plus d'une centaine de francs:
-est vrai que Jean avait profité d'une occasion avanz
-tageuse pour acheter une chèvre, facile à nourrir puis- à
-que Paul était assez grand pour la conduire chaque jour
+à peine s'il lui resta un peu plus d'une centaine de francs:
+est vrai que Jean avait profité d'une occasion avant
+tageuse pour acheter une chèvre, facile à nourrir puisque Paul était assez grand pour la conduire chaque jour
 paître les fossés herbeux de la route, à proximité de
-l'école. Le jeudi, ils iraient tous emmi les bois où la Le.
+l'école. Le jeudi, ils iraient tous emmi les bois où la
 chèvre trouverait pâture abondante et parfumée. Les
 bessonnes se délecteraient à boire son lait chaud «
-crémeux. En un mot, commedisait Jean, l'argent qu'elle
-avait coûté ne serait qu'une précieuse avance. À
+crémeux. En un mot, conmie disait Jean, l'argent qu'elle
+avait coûté ne serait qu'une précieuse avance.
 Mais voici que, dans sa préoccupation, Coste avait
 oublié de rembourser les cinquante francs dus depuis le
 [p. 143] déménagement à son collègue de Peyras. Il advint que
 celui-ci le rappela dans une lettre quasi insolente où
 entre autres aménités il lui disait ceci: « qu'il aurait
-eru trouver dans un collègue plus de respect de la
+cru trouver dans un collègue plus de respect de la
 parole donnée, etc., etc. »
 Le matin où pareille lettre lui fut remise, Jean en
 parut très vexé. Son front s'assombrit; il eut envie, en
 envoyant l'argent, de répondre très sèchement; mais il
-n'en fitrien, craintif que son collègue, piqué au vif, ne
+n'en fît rien, craintif que son collègue, piqué au vif, ne
 parlât de sa dette, à Peyras. Par amour-propre, il se
 contenta d'envoyer un mandat-poste avec même un mot
 d'excuse.
@@ -4844,8 +4780,7 @@ les fournisseurs?
 maintenant plus rien, à eux ni à personne. Je ne tiens
 pas à demeurer désormais sans argent dans la maison.
 C'est prudent. Sait-on jamais ce qui peut arriver! Cette
-réserve sera pour toi, pour te mieux soigner... D'ail-: #0
-leurs qu'est-ce que ça peut leur faire aux boutiquiers…
+réserve sera pour toi, pour te mieux soigner... D'ailleurs qu'est-ce que ça peut leur faire aux boutiquiers…
 tous les fonctionnaires n'agissent-ils pas ainsi? et
 puis, maintenant que nous n'avons plus d'arriéré, mais
 bien des avances dans l'armoire, les factures seront
@@ -4871,18 +4806,17 @@ qu'il avait remarquée le de la conférence
 
 [p. 144] sont si aimables, si prévenants; ils m'offrent leur boutique entière et ils m'ont prié même de ne pas me gêner,
 d'envoyer chaque jour les enfants ou la femme de
-ménage et de passer à la fin du mois pourrégler. Nous
+ménage et de passer à la fin du mois pour régler. Nous
 garderons donc cette réserve. Toi, tu vas te soigner,
 tu guériras et nous pourrons ainsi congédier la femme
 de ménage. Alors mon traitement suflira, sois sans
 crainte.
-à Que répondre à cela? Louise d'ailleurs s'étaitpeuà
+Que répondre à cela? Louise d'ailleurs s'était peu à
 peu désintéressée du ménage: elle laissait, par suite
 de sa santé chancelante, Jean s'occuper de tout et
-diriger tout. Elle ne fit plus aucune objection. nes.
-Vers ce temps, Coste eut la visite de son inspeæ
-teur. Ayant plus d'assurance et s'adressant à desélèves
-qu'il connaissait bien, il produisit une meilleure impression sur son chef, qui s'en retourna en exprimant sa +4
+diriger tout. Elle ne fit plus aucune objection.
+Vers ce temps, Coste eut la visite de son inspecteur. Ayant plus d'assurance et s'adressant à des élèves
+qu'il connaissait bien, il produisit une meilleure impression sur son chef, qui s'en retourna en exprimant sa
 satisfaction et non sans avoir fait allusion à l'échec de
 l'instituteur, lors de la conférence pédagogique.
 Jean, sans dire toute la vérité, lui répondit alors
@@ -4890,15 +4824,15 @@ Jean, sans dire toute la vérité, lui répondit alors
 timide en présence de mes collègues. Outre que j'étais
 fort ému, j'avais ma pauvre mère et ma femme malades
 et j'étais trop occupé et trop soucieux pour songer la
-veille à préparer ma lecon. Aussi, fus-je pris tout à fait
+veille à préparer ma leçon. Aussi, fus-je pris tout à fait
 au dépourvu. —
 Je comprends, je comprends, — fit l'inspecteur en..
 souriant; — mais débarrassez-vous de cette timidité qui
 aurait pu vous être préjudiciable. Allons, bon courage
-et aurevoir.: a
+et au revoir.
 Il serra la main de Coste. D'ailleurs, il s'était informé
 et, sachant maintenant quelles étaient les charges de…
-ce garçon courageux, il ne l'en estimait que pluset
+ce garçon courageux, il ne l'en estimait que plus et
 comprenait fort bien la cause de la mauvaise tenue Les
 qu'il avait remarquée le jour de la conférence.
 
@@ -4910,7 +4844,7 @@ Louise, tout s'arrangera, tout s'arrangera au gré de nos
 désirs.
 Et dans l'exubérance de sa joie, il prit les deux jumelles qui gazouillaient dans leur berceau, les baisota tour
 à tour, puis, une sur chaque genou, il s'amusa à les
-faire sauier en leur disant d'une voix puérile
+faire sauter en leur disant d'une voix puérile
 — Allons, les mignonnettes, risette à votre papanou.
 
 Mais tout à coup il s'arrêta, devenu grave. Le souvenir de sa mère, disparue à jamais, venait de s'éveiller
@@ -4923,7 +4857,7 @@ appela à ses lèvres comme une prière. En même temps
 une mélancolie douce, un regret rapide lui humecta les
 yeux dans un attendrissement de tout son être.
 — À quoi rêves-tu donc? demanda Louise.
-- Jean n'eut pas le temps de répondre.
+Jean n'eut pas le temps de répondre.
 
 Rose et Paul, qui depuis un moment discutaient sur
 le palier, venaient d'entrer. La fillette, que son frère se
@@ -4932,7 +4866,7 @@ de candeur vers son père
 — Paulou qui me dit que si mangeais de [p. 146] l'herbette, alors z'aurais du bon téton comme la cèvre?
 Est-ce vrai, dis, pérotte?
 Coste etsa femme sourirent de la naïveté adorable de
-la mignonne. y
+la mignonne.
 Décidément, avec un inspecteur satisfait, quelques
 sous dans l'armoire, plus de dettes, un intérieur où
 babillent de beaux enfants, avec la tranquillité du corps
@@ -4943,20 +4877,19 @@ qui, du seuil de la porte, surveillait la sortie de ses
 mairie-école. A 'quelle cause attribuer cette survenue
 insolite? Depuis la belle saison, M. Rastel vivait toute
 la journée dans son maset et ne « descendait » plus
-Maleval, car l'instituteur avait soin de lui envoyer par
+à Maleval, car l'instituteur avait soin de lui envoyer par
 un élève les rares pièces exigeant une signature.
-— Tiens! quel bor vent vous amène ici, monsieur le
+— Tiens! quel bon vent vous amène ici, monsieur le
 maire ? »
 M. Rastel, tout en soufllant comme un phoque, s'informa de la santé de sa filleule, bonhomme comme
-l''accoutumée, mais pourtant avec une autre préoccu
-pation sur sa large face d'où ruisselait la sueur.
+l''accoutumée, mais pourtant avec une autre préoccupation sur sa large face d'où ruisselait la sueur.
 Dans la salle de la mairie, le gros homme, à bout de
-soufle d'avoir monté l'escalier, s'écroula lourdement
+souffle d'avoir monté l'escalier, s'écroula lourdement
 sur une chaise dont il fit craquer les barreaux. Puis, avec
 un ample mouchoir à carreaux rouges, il s'épongea les
 tempes et le front.
-— Vous savez, dit-il enfin, mal.
-3 — Eh! quoi donc? — demanda Coste surpris.
+— Vous savez, dit-il enfin, ça va mal.
+— Eh! quoi donc? — demanda Coste surpris.
 [p. 147] — Pardi! les élections. Nos adversaires se remuent
 dans l'ombre...“coûte que coûte, ils veulent revenir à la
 mairie... nous balayer, quoi!
@@ -4968,7 +4901,7 @@ intéressé autant que nous... Un mois encore et l'on
 vote. donc, pas de temps à perdre.
 Et comme Jean le contemplait, ébaubi:
 — Vous savez, — poursuivit le maire en continuant
-s'éponger le front, — ils ne vous aiment guère, les culsblancs... prétendent que quoique vous vous agitiez
+à s'éponger le front, — ils ne vous aiment guère, les culsblancs... Ils prétendent que quoique vous vous agitiez
 moins que votre communard de prédécesseur, vous ne
 valez pas plus que lui... certains d'entre eux assurent
 même que vous avez peur.
@@ -4979,7 +4912,7 @@ Coste ouvrait déjà la bouche pour protester. M. Rastel reprit aussitôt:
 . — Oh! je n'attache aucune importance à cela, moi...
 Je sais fort bien que vous êtes des nôtres. Je ne suis
 pas un mangeur de prêtres, moi, quoique bon républicain... Et puis après tout, l'abbé Clozel est un digne
-homme que j'estime fort et qui saitse tenir à sa place.
+homme que j'estime fort et qui sait se tenir à sa place.
 A Dieu plaise que tous les curés fussent comme lui!.…
 Mais je ne vous dis ça que dans votre intérêt. Vous
 n'êtes pas riche, n'est-ce pas? eh bien!.…
@@ -4998,18 +4931,18 @@ un bélitre presque. mais il a appris chez les frères
 ignorantins de la ville à faire de beaux paraphes et des
 lettres moulées.…. 11 prétend mieux écrire que vous en
 ronde et en bâtarde!.. Encore qu'il ait du bien, il a les!
-dents longues, comme un bonréac, etiltrouve que deux
+dents longues, comme un bonréac, et il trouve que deux
 cent cinquante francs par an, surtout pour si peu de
-besogne, c'est bon à prendre... Etvoilà ce qui vouspend
+besogne, c'est bon à prendre... Et voilà ce qui vous pend
 à l'oreille, hein!..
 
 Coste resta bouche bée. C'était grave, cela. Vingt
 francs de moins par mois, plus moyen d'équilibrer son
-maigre budgét; derechef, ce serait la misère, sans espoir
+maigre budget; derechef, ce serait la misère, sans espoir
 cette fois. En dépit de sa belle confiance, il se rappela
 subitement que l'avance gardée dans l'armoire s'écornait
 chaque jour, se fondait en de menues dépenses imprévues et en achats de coûteux médicaments pour Louise.
-Espérant toutefois que M. Rastel se jouait de lui, À
+Espérant toutefois que M. Rastel se jouait de lui,
 voulait lui faire peur pour échauffer son zèle, il objecta
 — Mais, je croyais que nous avions près de vingt
 voix de majorité.
@@ -5025,9 +4958,7 @@ des siens, il ne marchanderait pas son dévouement.
 
 [p. 149] Aussi promit-il, sans hésiter, son concours pour une
 
-Le active propagande auprès de ceux qui, parmi les pa-
-
-LE. rents de ses élèves, passaient pour tièdes.ou indifié-
+active propagande auprès de ceux qui, parmi les parents de ses élèves, passaient pour tièdes.ou indifié-
 
 rents.
 
@@ -5052,7 +4983,7 @@ les pères de ses élèves et s'efforçait d'amener la conversation sur le terra
 
 non sans maladresse et sans gaucheries, car il ne connaissait guère ni les gens, ni l'état d'esprit du pays. Il
 agrippait surtout ceux que le maire lui avait désignés
-- comme indécis, s'évertuait à les convaincre, n'ayant
+comme indécis, s'évertuait à les convaincre, n'ayant
 
 pas de cesse qu'il ne crût les avoir gagnés à ses idées.
 
@@ -5092,22 +5023,22 @@ des postillons, pour annoncer leur triomphale arrivée.
 
 Puis, au tournant de la route, une diligence peinte de
 jaune, réchampie de rouge criard, le tout atténué par le
-gris sale de la boue ou le gris blanc de la poussière, a
+gris sale de la boue ou le gris blanc de la poussière,
 apparaissait tout à coup dans le poudroiement du soleil; puis une autre, une autre encore; jusqu'à cinq ou
 six parfois, à peu d'intervalle. Traînées par des chevaux éreintés et si maigres que, pareilles aux cercles
 d'un tonneau, leurs côtes transparaissaient, saillantes,
 sous la peau tendue, elles roulaient lourdement sur la
-route très belle, soulevant des tourbillons de poussière, à
+route très belle, soulevant des tourbillons de poussière,
 dans un bruit saccadé de ferrailles et de bois creux,
 avec les allures dégingandées de canards apeurés. Le
 
-ï village qui somnolait entre ses montagnes semblait se
+village qui somnolait entre ses montagnes semblait se
 réveiller à tout ce tintamarre que répercutaient les
 
-[p. 151] échos. En un clin d'œil, la rue déserte s'animait. Pen_ dant que chaque voiturier allait quérir dans l'écuriedes
+[p. 151] échos. En un clin d'œil, la rue déserte s'animait. Pen_ dant que chaque voiturier allait quérir dans l'écurie des
 chevaux frais pour remplacer ceux qui, dételés, y entraient, la tête pendante et en boitillant, les voyageurs
 à l''étroit dans l'intérieur de la diligence sautaient
-terre. Ils s'ébrouaient aussitôt, s'étiraient en bâäillant,
+à terre. Ils s'ébrouaient aussitôt, s'étiraient en bâillant,
 marchaient ou tapaient du pied pour se dégourdir les
 jambes qui leur fourmillaient ou bien de leur mouchoir
 essuyaient la fine cendre qui couvrait leurs vètements
@@ -5120,8 +5051,8 @@ C'étaient alors des allées et des venues du café à la
 
 diligence et inversement. On parlait haut, on gesticulait beaucoup et avec impatience, car tous à la fois
 demandaient à boire. Le cafetier et sa femme se multipliaient, très complaisants, car ce passage des voitures
-- qui, quatre fois par jour, faisaientla navette entreMontclapiers et les riches cantons de la plaine, donnait
-ces limonadiers d'un si petit village le plus clair de
+qui, quatre fois par jour, faisaientla navette entreMontclapiers et les riches cantons de la plaine, donnait
+à ces limonadiers d'un si petit village le plus clair de
 
 leurs bénéfices.
 
@@ -5140,8 +5071,7 @@ formaient là, chaque soir, puis, leur curiosité satisfaite
 
 leurs causcries leurs discussions au grand air tout
 
-[p. 152] ‘parfumé des senteurs de la montagne ou bien s'as Pre
-seyaient autour des tables du café. A cette époque
+[p. 152] parfumé des senteurs de la montagne ou bien s'asseyaient autour des tables du café. A cette époque
 d'élection, ils s'y réunissaient plus nombreux.
 Coste ne manquait jamais plus de se trouver à cet
 endroit. Il allait de groupe en groupe et se dépensait
@@ -5172,7 +5102,7 @@ Oui, oui, je comprends. et je vous plains. Mais
 croyez-en mon expérience, soyez moins ardent, plus
 rassis, En somme, il n'y a pas de question de principe
 engagée à Maleval, mais plutôt une question de personnes, comme d'ailleurs en beaucoup d'endroits.
-Chacun se sert de mots différents, s'affuble d'un nomde
+Chacun se sert de mots différents, s'affuble d'un nom de
 
 [p. 153] républicain ou de conservateur, voilà tout. C'est pourquoi aussi il y a plus d'aigreur, plus de passion dans
 
@@ -5197,7 +5127,7 @@ faire détester et, par contre-coup, qu'à envenimer la
 querelle, augmenter et éterniser les malentendus, pousser à la haine de notre sainte religion... Pour moi, je
 me dis que royauté ou république importe peu, que
 toujours il y aura des âmes à consoler, à apaiser et
-soutenir et que personne ne m'empêchera de remplir
+à soutenir et que personne ne m'empêchera de remplir
 
 mon saint ministère de douceur et de pardon.
 Ce calme scepticisme politique fait d'amour et de
@@ -5205,18 +5135,18 @@ l'oubli total des petitesses humaines frappa l'instituteur. Aussi, plein de resp
 — Oh! vous, vous êtes un saint homme et tous ici
 vous vénèrent.
 
-— Pas de flatierie, mon ami... Jene suis qu'un pauvre
+— Pas de flatterie, mon ami... Je ne suis qu'un pauvre
 homme comme vous. Allons, soyez prudent et au
 
-- revoir.
+revoir.
 
 Ils se quittèrent, le curé avec son bon sourire et la
 douceur inaltérable de ses yeux bleus, Coste saluant
 avec une respectueuse sympathie cet homme de bien,
 mais se disant
-[p. 154] « Non, je ne peux pas faire autrement. Le pain demes
+[p. 154] « Non, je ne peux pas faire autrement. Le pain de mes
 enfants est en jeu et je dois n'avoir rien à me reprocher. »
-Plus le jour de l'élection approchaït, plus M. Rastel
+Plus le jour de l'élection approchait, plus M. Rastel
 se démenait de son côté. Nonobstant le détachement
 dédaigneux qu'il affectait parfois pour des fonctions
 qui, professait-il, l''empêchaient de goûter entièrement
@@ -5233,11 +5163,9 @@ bonté réelle, il ne savait pas rendre lourde aux autres,:
 heureux des quelques satisfactions de vanité qu'il en
 retirait.
 M. Rastel avait déserté son mas. A tous moments, il
-accourait à la mairie et prodiguait conseils et encoura
-gements à Coste. Bientôt il y eut entre le maire, l'instis tuteur, et les gros bonnets du parti, des conciliabules
+accourait à la mairie et prodiguait conseils et encouragements à Coste. Bientôt il y eut entre le maire, l'instituteur, et les gros bonnets du parti, des conciliabules
 qui se prolongeaient fort avant dans la nuit et qui se
-tenaient dans la salle de la mairie, aux fenêtres herméti- )
-quement closes, malgré la douceur des bleues soirées
+tenaient dans la salle de la mairie, aux fenêtres hermétiquement closes, malgré la douceur des bleues soirées
 de mai. Ces réunions. fréquentes intriguaient fort les
 conservateurs: Le gros Rastel nous manigance quelque
 sale tour de sa façon, — se disaient-ils. Eux-mêmes
@@ -5267,9 +5195,9 @@ disait, ne proposait rien lorsque certaines allusions
 étaient faites par l'un ou l'autre des assistants.
 Toutefois l'ingénuité de Coste n'était qu'apparente,
 mais il était nettement décidé à ne prêter les mains
-aucun moyen détourné, à aucune fraude. Sa profonde
+à aucun moyen détourné, à aucune fraude. Sa profonde
 honnêteté répugnait à tout tripotage, à tout acte
-blämable quel qu'il fût et quelles que dussent en être les
+blâmable quel qu'il fût et quelles que dussent en être les
 avantages pour lui. IL avait, ancré en lui, le respect
 du suffrage universel, dont il vantait les beautés à ses
 élèves, avec beaucoup de conviction, dans ses leçons
@@ -5277,20 +5205,20 @@ d'instruction civique. Il ne pouvait admettre qu'on
 altérât sciemment la vérité du vote. Convaincre, oui,
 tant qu'on voudrait; recourir à des manœuvres illégales,
 
-[p. 156] jamais. D'ailleurs, Coste avait foi dans le succès. Ilse
+[p. 156] jamais. D'ailleurs, Coste avait foi dans le succès. Il se
 fiait aux promesses que lui faisaient les paysans qu'il
 catéchisait et qui promettaient volontiers à l'instituteur
 ce qu'ils promettaient tout aussi bien à d'autres, se
 réservant de faire à leur tête et de voter comme il leur
 plairait le moment venu. Coste était même étonné de
 voir avec quelle promptitude se rangeaient à son avis
-ceux qu'on lui avait donnés comme douteux ou comme +2
+ceux qu'on lui avait donnés comme douteux ou comme
 tièdes et, ingénument, s'attribuait le mérite de leur
 conversion. Ne s'étant jamais mêlé à tous ces manèges
 d'élection, il croyait fermement au respect de la parole
-- donnée et ce qu'on appelle « les surprises du scrutin »
+donnée et ce qu'on appelle « les surprises du scrutin »
 n'avait aucun sens pour lui.
-la longue, M. Rastel s'impatienta de la réserve ou
+A la longue, M. Rastel s'impatienta de la réserve ou
 plutôt, comme il disait, de la bêtise de l'instituteur. Un
 soir, il parla à dessein de certains villages voisins dont
 les municipalités réactionnaires se maintenaient adroitement à la mairie malgré les progrès incontestables des
@@ -5298,15 +5226,15 @@ républicains qui, jadis, formaient la minorité, mais
 possédaient à cette heure une majorité de plusieurs
 voix comme l'avaient démontré un pointage impartial
 et les élections législatives qui avaient suivi.
-.. D'un ton sans réplique, le maire dit à Coste
+D'un ton sans réplique, le maire dit à Coste
 — Vous voyez donc comment s'y prennent nos adversaires. —
 Ils ont tort, — répondit l'instituteur directement
 interpellé. —
 Mais, vous savez, c'est de bonne guerre, cela. On
-serait bien bête de ménager les culs-blancs… D'ailleurs, #3
+serait bien bête de ménager les culs-blancs… D'ailleurs,
 rappelez-vous l'empire et le seize mai; est-ce qu'ils se
 gênaient eux, alors? Puisque vous apprenez l'histoire
-nos mioches, vous ne direz pas que c'est de la légende,
+à nos mioches, vous ne direz pas que c'est de la légende,
 hein ? —
 D'accord, mais la république est assez forte pour
 
@@ -5314,7 +5242,7 @@ D'accord, mais la république est assez forte pour
 moi, d'ailleurs, notre succès est certain.
 
 — Possible, mais c'est à savoir... À ce que je vois,
-vous tenez à vos illusions, cristi... Ça s'est toujours fait Se
+vous tenez à vos illusions, cristi... Ça s'est toujours fait
 et nous n'en ferons jamais autant que nous en ont fait
 les réacs, qu'ils en font encore et qu'ils en feront, là où
 ils sont les maîtres. Ah! ils en ont des tours dans leur
@@ -5324,7 +5252,7 @@ et ils vous raccnteront comment nos adversaires
 agissaient ici, quand ils détenaient le pouvoir.
 
 — Bien sûr que c'est vrai! — repartit un bonhomme,
-aux cheveux presque blancs. — Avjourd'hui qu'ils
+aux cheveux presque blancs. — Aujourd'hui qu'ils
 veulent nous remplacer, ils ont la bouche pleine de
 grands mois. Autrefois, ils tripotaient à qui mieux
 mieux. À cause de la presque égalité des voix, et des
@@ -5344,7 +5272,7 @@ Je dis, je dis, — répondit Coste, hésitant, — que
 vous avez sûrement raison; mais la république doit
 être un gouvernement d'honnêteté, de liberté et de
 
-- franchise. —
+franchise. —
 
 Des phrases! — répliqua le maire mécontent de la
 résistance de l'instituteur et haussant les épaules. —
@@ -5355,10 +5283,10 @@ de ceux qu'on tond.….
 [p. 158] — Que voulez-vous; pourvu que ma conscience.
 — Oui, oui, on voit bien que vous êtes tout neuf en
 ces matières. Vous agissez et parlez comme un enfant.
-Sûr que si l'on vous pressait le nez, ilen sortirait encore
+Sûr que si l'on vous pressait le nez, il en sortirait encore
 du lait. Enfin tant pis pour vous; en cas d'échec, vous
 en pâtirez plus que moi...
-cette mercuriale, Coste ne répondit pas, car
+A cette mercuriale, Coste ne répondit pas, car
 M. Rastel l'avait faite avec tant de bonhomie qu'on ne
 pouvait s'en formaliser. Après tout, on n'avait nul
 besoin de l'instituteur, on parla donc d'autre chose et
@@ -5370,13 +5298,12 @@ gravité qu'avait pour lui cette élection dont l'issue pouvait de nouveau le je
 maire ne tint pas rigueur longtemps, cependant, sa
 froideur tombée, il ne souffla jamais mot de ce qui
 s'était passé et encore moins de ce qui se mijotait
-cette heure. Aussi, les élections approchant, Coste, qui
+à cette heure. Aussi, les élections approchant, Coste, qui
 n'était plus tenu au courant des événements et des décisions prises en petit comité, commença-t-il à concevoir
 des craintes devant les allures mystérieuses du maire
 et les réponses évasives qu'il en obtenait pour tous
 renseignements. A tel point que sans rien regretter de
-sa première résolution, il en arriva à se dire égoistement que, pourvu qu'on ne le mêiàt à aucun tripa- #4
-touillage, M. Rastel aurait raison après tout de parerà
+sa première résolution, il en arriva à se dire égoïstement que, pourvu qu'on ne le mêiàt à aucun tripatouillage, M. Rastel aurait raison après tout de parer à
 toutes les éventualités possibles, et que l'animosité
 menaçante et tapageuse des réactionnaires excluait
 toute courtoisie et excusait bien des choses. Cette.
@@ -5404,7 +5331,7 @@ soleil tremblotaient à peine en larges palets d'or. Les
 furies amoureuses des oiseaux, voletant autour des
 nids éclos, éclataient en chants éperdus, parmi les
 
-- branches. Sous les herbes et les mousses, on sentait
+branches. Sous les herbes et les mousses, on sentait
 
 tressaillir et s'aimer une foule de vies minuscules, dont
 
@@ -5420,7 +5347,7 @@ vignes verdoyantes enchevêtraient déjà leurs pampres
 
 vigoureux, dont les grappes fleuries exhalaient un
 
-arome indéfinissable. Les montagnes, sous les coulées
+arôme indéfinissable. Les montagnes, sous les coulées
 
 de rayons, semblaient s'animer aussi d'une vie intense
 
@@ -5437,7 +5364,7 @@ surveille, afin de prévenir toute surprise.
 
 Voici le grand jour.
 
-L'aube nacrée et frissonnante blanchit à peine les a
+L'aube nacrée et frissonnante blanchit à peine les
 cimes que déjà des jeunes gens résolus font queue sur
 le perron de la mairie. Le scrutin ne doit s'ouvrir qu'à
 huit heures. Mais les conservateurs tiennent à être là
@@ -5446,7 +5373,7 @@ moins fassent partie du bureau et surveillent l'urne.
 
 Le désappointement est grand, lorsqu'à huit heures
 sonnant les portes s'ouvrent et qu'en entrant dans la
-salle, ils trouvent le bureau qui vient d'être formé, à
+salle, ils trouvent le bureau qui vient d'être formé,
 composé seulement de leurs adversaires narquois.
 
 M. Rastel'a eu la précaution, en effet, de faire coucher
@@ -5456,11 +5383,11 @@ partisans. Des matelas sont encore dans un coin près
 de l'entrée, à peine roulés. Un murmure de colère court
 dans les rangs des conservateurs déçus et on sent déjà
 les poings se serrer.
-Dans l'après-midi, le mécontentement s'accroiît, car
+Dans l'après-midi, le mécontentement s'accroît, car
 deux gendarmes, qu'en prévision de troubles le maire a
 fait venir du chef-lieu de canton paraissent sur la place
 vers trois heures de relevée.
-— On veut nous voler, — hurle-t-on dans lesgroupes;
+— On veut nous voler, — hurle-t-on dans les groupes;
 — mais nous ne nous laisserons pas faire.
 
 On continue à voter, chaque parti mobilise les siens,
@@ -5477,13 +5404,13 @@ les gestes se précipitent, les paroles se croisent, menaçantes parfois. De gro
 chamaille; des altercations se produisent; déjà plusieurs
 jeunes gens en sont venus aux mains. D'autres scènes
 de pugilat se préparent; les poings se ferment, se lèvent
-etlà, prêts à frapper. Des bruits courent que le
+çà et là, prêts à frapper. Des bruits courent que le
 maire et ses amis ont subtilisé des bulletins, en ont
 substitué d'autres. D'aucuns citent le fait, assurent sans
 raison qu'ils en ont été témoins; un électeur réactionnaire jure que le maire a pris son bulletin avec des
 doigts tachés d'encre exprès pour le faire annuler au
 dépouillement; à vouloir persuader leurs amis, ils finissent par le croire eux-mêmes et, au moindre signe de
-doute, deviennent plus aflirmatifs, précisent les circon_ stances, vont jusqu'à de solennels serments, coupés de
+doute, deviennent plus aflirmatifs, précisent les circonstances, vont jusqu'à de solennels serments, coupés de
 menaces et d'injures grossières. Leurs adversaires les
 contredisent, les provoquent. Les esprits fermentent.
 Des protestations s'élèvent, gagnent les groupes qui
@@ -5504,7 +5431,7 @@ Les autres se massent, au fond, sur le palier, où l'on
 vient de les refouler non sans peine et non sans protestations indignées. Les vantaux de la porte sont restés
 grands ouverts; de chaque côté un gendarme, le sabre
 au poing. On entend les dents grincer de colère. La chaleur est suffocante; par intervalles, un roulement sourd
-de tonnerre se mêle au brouheha du dehors, où l'on
+de tonnerre se mêle au brouhaha du dehors, où l'on
 Dans la salle, on discute âprement chaque bulletin
 taché, mal rayé ou douteux.
 La voix de Gustou clame tout à coup:
@@ -5555,13 +5482,13 @@ soleil rouge que couvrent déjà les nuées orageuses qui
 
 montent et envahissent le ciel, l'urne vole de main en
 main, tombe et rebondit sur le sol, mise en pièces
-coups de talon. Les bulletins s'éparpillent et là, piétinés, déchirés en un rien de temps. Les femmes sont les
+à coups de talon. Les bulletins s'éparpillent et là, piétinés, déchirés en un rien de temps. Les femmes sont les
 plus enragées. On se bouscule, on échange des coups de
 poing.
 
 Dans la salle de la mairie, M. Rastel, les bras en l'air,
 se lamente —
-Oh! les brigands! les canaïlles! une élection qui
+Oh! les brigands! les canailles! une élection qui
 s'annonçait si bien.
 
 Mais on l'abandonne pour courir au dehors au secours
@@ -5575,7 +5502,7 @@ Partagés en deux camps exaspérés et à peu près
 d'égale force, hommes, femmes, enfants même se provoquent sur la place, semblent à tout moment près de.
 se déchirer dans une mêlée générale. Les gendarmes
 ont fort à faire pour maintenir l'ordre. A part quelques
-pugilats isolés, on s'invective surtout, mais gare bientôt à la bataïlle générale, car les femmes poussent les
+pugilats isolés, on s'invective surtout, mais gare bientôt à la bataille générale, car les femmes poussent les
 hommes, les encouragent de la voix.
 Mais voici qu'un éclair brille et semble fendre le ciel
 bas. Puis un violent coup de tonnerre ébranle la vallée
@@ -5594,15 +5521,13 @@ noir la pluie tombe encore. Mais vers dix heures, les
 nuages s'écartent; des parcelles d'azur brillent au fond
 des.trouées blanches; peu à peu le ciel se dépouille, se
 rassérène et une nuit calme et lumineuse commmence.
-Là-haut dans la splendeur profonde des abimes bleus,
+Là-haut dans la splendeur profonde des abîmes bleus,
 la lune silencieuse monte, au dessus du village endormi
 
 [p. 165] dont les toits et les feuillages resplendissent, glacés
 d'argent — et se balance au milieu d'un cortège d'étoiles
 
-vives qui pâlissent une à une à son approche. Et des montagnes, argentées aussi, que les chênes tachent de gri-
-
-- sailles, de la vallée caressée par des soufiles frais qui
+vives qui pâlissent une à une à son approche. Et des montagnes, argentées aussi, que les chênes tachent de grisailles, de la vallée caressée par des souffles frais qui
 font chantonner les feuilles des vignes et des arbres, de
 partout enfin, arrivent par milliers des cris stridents
 et prolongés d'insectes, tandis que, là-bas, à l'ouverture
@@ -5611,7 +5536,7 @@ de chouette se répondent.
 
 XXIII
 
-La nuit souflia sur toutes ces colères d'électeurs,
+La nuit souffla sur toutes ces colères d'électeurs,
 colères fugaces comme les flammes du marais. Lorsque
 le jour radieux fit étinceler la vallée lavée par la pluie,.
 et scintiller les gouttelettes des buissons et des arbres
@@ -5627,7 +5552,7 @@ Gustou, que les gendarmes avaient relâché après lui
 avoir dressé procès-verbal, Gustou faisait de tristes
 réflexions. Non, il n'y échapperait pas, lui! Et le nez
 
-- allongé d'une aune, il craignaïit à tout moment d'être
+allongé d'une aune, il craignait à tout moment d'être
 arrêté et conduit en prison, menottes au poignet, comme
 un chenapan.
 
@@ -5650,7 +5575,7 @@ de vanité que lui donnait son écharpe. Il prévoyait
 d'ailleurs que le coup de force de ses adversaires leur
 aurait rallié les voix des timides et des hésitants et il
 ne se souciait guère de recommencer la lutte. C'est
-pourquoi il vint voter dès l'ouverture du scrutin et s'empressa de se retirer et de se cloîtrer dans son mas, à
+pourquoi il vint voter dès l'ouverture du scrutin et s'empressa de se retirer et de se cloîtrer dans son mas,
 croyant la partie perdue.et se promettant de goûter
 désormais les charmes de la retraite et la fraîcheur des
 cois ombrages. Cela n'était-il pas, après tout, d'un prix
@@ -5658,23 +5583,21 @@ inestimable ?
 Cette désertion imprévue enchanta les conservateurs;
 ils exultaient. Pour eux, il n'y eut plus aucun doute que,
 
-! sans le coup de tête de Gustou, ils auraient été volés
-la premièreélection. Aussis'attendaient-ils à un triomphe
+sans le coup de tête de Gustou, ils auraient été volés
+à la première élection. Aussi s'attendaient-ils à un triomphe
 éclatant. Cependant ils furent obligés de déchanter
 quelque peu. Le résultat ne leur fut pas si brillant qu'ils
 l'espéraient et prouva que M. Rastel s'était trop tôt
 retiré sous sa tente et qu'il aurait pu lutter avec des
-chances de succès, s'il avait soutenu les efforts de ses Le
+chances de succès, s'il avait soutenu les efforts de ses
 partisans qui, eux, disputèrent le terrain pied à pied,
-jusqu'au bout. En effet, les réactionnaires élus en majo-.
-rité ne le furent que de cinq à six voix. Même M. Rastel
+jusqu'au bout. En effet, les réactionnaires élus en majorité ne le furent que de cinq à six voix. Même M. Rastel
 
 et deux autres candidats de la liste républicaine étaient
 
 [p. 167] au nombre des dix conseillers municipaux élus, au
-dernier rang, il est vrai, et allaieñt représenter l'opposition dans le nouveau conseil.
-Aussi lorsqu'on vint lui apprendre le résultat de l'é-
-lection, le maire en éprouva-t-il un regret immense et
+dernier rang, il est vrai, et allaient représenter l'opposition dans le nouveau conseil.
+Aussi lorsqu'on vint lui apprendre le résultat de l'élection, le maire en éprouva-t-il un regret immense et
 quelque peu tragique. —
 Oui, c'est ma faute, c'est ma très grande faute!
 — s'écria-t-il, répondant aux reproches amers de ses
@@ -5708,11 +5631,11 @@ M. Rastel, il s'était raccroché à l'espoir tenace que l'on
 garde même dans l'imminence d'un danger terrible.: à
 
 Le résultat connu, il en fut atterré. Le malheureux,
-garçon n'en revenait point; il croyait rêver etnecachait
+garçon n'en revenait point; il croyait rêver et ne cachait
 pas son ahurissement. Dans la salle où il se trouvait,
 déjà menaces et allusions brutales pleuvaient dru
-lui. Sans pitié, les vainqueurs riaient de sa mine déconfite. Un quidam vint se placer sous son nez, le dévisagea d'un air narquois et lui dit, grossièrement et
-brûle-pourpoint : —
+sur lui. Sans pitié, les vainqueurs riaient de sa mine déconfite. Un quidam vint se placer sous son nez, le dévisagea d'un air narquois et lui dit, grossièrement et
+à brûle-pourpoint : —
 
 Toi, tu peux prendre ton sac et tes quilles. Tes
 deux cent cinquante francs du secrétariat ont fait le.
@@ -5721,7 +5644,7 @@ plongeon. Comme ça, tu mangeras moins de côtelettes!
 Coste était trop malheureux et trop fonctionnaire; il
 n'osa relever d'un coup de poing bien appliqué cette
 goguenarderie méchante. Il s'enfuit dans son logement
-pour y cacherses transes.
+pour y cacher ses transes.
 Durant ces derniers temps, il avait été relativement
 si heureux et si tranquille. Certes, malgré toutes ses
 prévisions, l'argent mis de côté dans l'armoire s'en
@@ -5731,15 +5654,15 @@ petit fonctionnaire. Néanmoins tout juste si on arrivait
 à nouer les deux bouts, quelques écus restaient encore
 en réserve et du moins on était sans tracas. Coste
 
-é n'ayant plus aucune dette respirait librement et avait
+n'ayant plus aucune dette respirait librement et avait
 repris toute son assurance et son insouciance anciennes.
 
 Louise mieux soignée, mieux nourrie, avait peu
-[p. 169] peu retrouvé plus de santé. Elle pouvait faire de.
+[p. 169] à peu retrouvé plus de santé. Elle pouvait faire de.
 longues promenades et à cet exercice salutaire ses
 pâles couleurs s'avivaient des frêles rougeurs d'un
 sang moins appauvri. Il en était de même de ses palpitations de cœur, de plus en plus rares depuis que
-l'état général de sa santé s'améliorait. Ses nuits étaient -
+l'état général de sa santé s'améliorait. Ses nuits étaient
 calmes, ses insomnies moins fréquentes; elle aussi
 renaissait à l'espoir, se sentait pleine de courage et
 commençait, quoique aidée encore par Jean, à
@@ -5747,14 +5670,14 @@ s'occuper des travaux de la maison.
 La femme de ménage ne venait plus que pour laver
 le gros linge et faire les besognes les plus pénibles.
 Même on parlait de la congédier avant peu. Depuis
-venue des beaux mois, les dépenses de bois et de
+la venue des beaux mois, les dépenses de bois et de
 lumière étaient presque nulles. Aussi vivait-on assez
 bien, quoique au jour le jour.
 Les bessonnes, alimentées par le lait de la chèvre qui
 ne coûtait rien à nourrir, prospéraient. Jean avait
 recouvré sa gaieté insouciante. Rêves et projets s'envolaient des lèvres caqueteuses et l'appartement, ouvert
-la joie du dehors, s'emplissait de chants et de baisers:!
-Enfin, on avait encore quelques sous dans l'armoire et Le
+à la joie du dehors, s'emplissait de chants et de baisers:!
+Enfin, on avait encore quelques sous dans l'armoire et
 Jean qui était fumeur se permettait comme extra, deux
 ou trois fois par semaine, un cigare de dix centimes. Il )
 en aspirait voluptueusement la fumée, soit pendant ses
@@ -5767,18 +5690,18 @@ de tout son monde, alors que la grosse chaleur était
 tombée. Paul flanqué de Rose conduisait fièrement
 Mémé, ainsi qu'ils appelaient la chèvre. Jean poussait
 la voiture où tête-bêche étaient allongées les deux
-[p. 170] - bessonnes. Louise cheminaït à côté, de nouveau jolie
-et coquette; elle bavardaïit avec son mari ou riait avec: nue
+[p. 170] bessonnes. Louise cheminait à côté, de nouveau jolie
+et coquette; elle bavardait avec son mari ou riait avec: nue
 lui des efforts combinés de Paul et de Rose, tirant sur
 la corde pour maîtriser les écarts indociles de la chèvre
 et la ramener dans le droit chemin. On s'en allait, vers
-les combes qu'embaument la lavande et la férigoule, à
+les combes qu'embaument la lavande et la férigoule,
 paître Mémé parmi les herbes odorantes et savoureuses
 qui pointent aux fentes ou dans les éboulés de rocs ou
 qui surgissent vigoureusement des creux emplis par
 l'humus noirâtre des feuilles décomposées. C'étaient des
 parties joyeuses et de la santé pour les enfançons et
-pour Louise. Afin d'éviter une trop grande fatigue, on 4%
+pour Louise. Afin d'éviter une trop grande fatigue, on
 faisait halte en maints endroits. Jean s'asseyait pour
 lire à l'ombre d'un chêne ou bien cueillait à travers
 rocs des plantes pour son herbier. Louise tricotait, tout
@@ -5786,8 +5709,7 @@ en surveillant les jumelles. Quant à Rose et à Paul,
 ils ne quittaient pas une minute la chèvre et se plaisaient
 à gambader autour d'elle ou après elle. Mémé s'était
 vite familiarisée avec eux. Capricieuse et fantasque, elle
-s'émancipait parfois et échappait aux menottes impuis- à
-santes à la retenir. Elle grimpait, en bondissant, de roc
+s'émancipait parfois et échappait aux menottes impuissantes à la retenir. Elle grimpait, en bondissant, de roc
 en roc, s'arrêtant pour brouter une touffe d'herbe ou les
 pousses tendres des chèvrefeuilles, et, parvenue à la
 cime d'un rocher élevé, s'y piétait un moment. Là,
@@ -5798,17 +5720,17 @@ pour elle.
 Et sur sa petite figure effrayée, se lisait l'émotion
 qu'elle ressentait à contempler les ébats dangereux de
 la chèvre. Enfin, avec des bonds gracieux, donnant un.
-coup de dent à chaque plante saxatile qu'elle rencontrait, Mémé dégringolait le versant au grand plaisirdes
+coup de dent à chaque plante saxatile qu'elle rencontrait, Mémé dégringolait le versant au grand plaisir des
 enfants rassurés. Alors, ils l'appelaient tendrement,
 
 [p. 171] remuant leurs petits doigts d'un geste qui dit Viens! »
-Lachèvres'avançait vers eux, puisles regardait accourir,
+La chèvre s'avançait vers eux, puis les regardait accourir,
 immobile. Déjà, leurs petites mains se tendaient pour
 saisir la longe ou les cornes; mais elle, qui avait paru
-les attendre, se dérobaiït par un saut de côté, fuyait
+les attendre, se dérobait par un saut de côté, fuyait
 prestement pour s'arrêter quelques pas plus loin et
 bélait de nouveau. Le jeu recommençait car Rose et
-Paul s'obstinaient à qui mieux mieux. Autantde courses
+Paul s'obstinaient à qui mieux mieux. Autant de courses
 folles, pleines d'imprévu et d'éclats de rire, autant de
 pourchas capricieux qui donnaient aux deux enfants
 saine fatigue, bon appétit et grand sommeil, chaque
@@ -5818,7 +5740,7 @@ cri, Mémé accourait aussitôt vers lui et d'une langue
 gourmande léchait dans la main de Coste les quelques
 grains de sel qu'il ne manquait jamais d'apporter. On
 revenait tranquillement à Maleval, en respirant la
-fraicheur balsamique qui imprégnait l'air du soir. Tous
+fraîcheur balsamique qui imprégnait l'air du soir. Tous
 mangeaient ensuite avec un appétit qui faisait dire
 à Jean volontiers —
 Mieux vaut payer le boulanger que le médecin et
@@ -5841,20 +5763,20 @@ en souriant, heureuse d'agir, mais ayant elle aussi
 grande envie de dormir. Bientôt au milieu de ces bavardages toujours les mêmes et toujours délicieux, les
 
 yeux des petiots se fermaient et ils s'endormaient tout
-à fait sur la table. Jean les couchaït alors lui-même,
-sans les réveiller presque, tantses doigts même s'étaient
-habitués, maternellement, à cette chère,besogne. Et “44
+à fait sur la table. Jean les couchait alors lui-même,
+sans les réveiller presque, tant ses doigts même s'étaient
+habitués, maternellement, à cette chère,besogne. Et
 cette vie tranquille, cette tâche de tous les soirs étaient
 on ne peut plus douces à son cœur affectueux, d'où
 toute inquiétude était absente. Comment son insouciance
-ne serait-elle pas revenue? Il nese forgeait pas d'autres
+ne serait-elle pas revenue? Il ne se forgeait pas d'autres
 félicités et ne songeait guère plus à l'avenir, satisfait à
 jouir du présent...
 Et Jean Coste se demandait anxieusement, l'angoisse
 au cœur, si ce bonheur calme, fait de normales et sûres
 joies, allait crouler tout d'un coup et l'affreuse, la terrible gêne dont il avait tant souffert jadis se glisser,
 s'installer dans son ménage. Hélas! il ne pouvait
-tromper. Les nouveaux élus, dès le lendemain, prirent
+s'y tromper. Les nouveaux élus, dès le lendemain, prirent
 bruyamment possession de la mairie, abandonnée par
 M. Rastel, qui avait juré de se confiner désormais dans
 son mas, et ils s'y établirent tout de comme en pays
@@ -5862,8 +5784,7 @@ conquis. Leur attitude blessante, leurs mines renfrognées, les ordres brefs qu'
 l'animosité qu'ils avaient contre l'instituteur-secrétaire.
 Celui-ci se multipliait, aurait voulu les attendrir par
 son humilité et s'évertuait en vain à faire preuve de
-soumission et presque de servilité. Et eux, triomphants, à sfr
-de-ricaner sans pitié et de se dire:
+soumission et presque de servilité. Et eux, triomphants, de ricaner sans pitié et de se dire:
 — Il crève de peur; mais il a beau faire, trop tard...
 
 [p. 173] Ah! mon bonhomme, tes deux cent cinquante francs
@@ -5893,7 +5814,7 @@ révoqué de mes fonctions de secrétaire.
 — De vaines menaces pour vous faire peur... Je n'y
 crois pas... Allons donc, est-ce possible? qui mettraientils à votre place?
 — Mais Gustou, le cousin de M. Pioch, le futur maire.
-— De quoi irait-il se mêler celui-là? n'a-til pas assez
+— De quoi irait-il se mêler celui-là? n'a-t-il pas assez
 de besogne avec ses terres?
 — C'est cependant ce qu'on va faire, j'en suis certain.
 et c'est pour moi un coup terrible... la misère.
@@ -5904,7 +5825,7 @@ souffert jadis lui remonta au cœur; humblement,: à
 sans honte, il raconta sa vie passée au prêtre ému;
 depuis la mort de sa mère, grâce à son héritage, il avait
 enfin retrouvé le calme, presque le bonheur, dans la
-paisible médiocritésde son existence. Faudrait-il le perdre une fois encore?
+paisible médiocrité de son existence. Faudrait-il le perdre une fois encore?
 
 — Car, ajouta-t-il, si l'on m'enlève ces deux cent cinquante francs, c'est à recommencer. Déjà, je joignais
 tout juste les deux bouts. j'ai tant de charges, vous le
@@ -5912,7 +5833,7 @@ savez, et pas d'autres ressources que mon modique traitement... Vingt francs de 
 suite la gêne... Car, avec soixante-dix-neuf francs,
 cinquante-deux sous par jour, que ferai-je?.. Je vais
 être obligé de m'endetter, car la santé de ma femme?
-exige encore de grands soins. et les dettes, croît
+exige encore de grands soins. et les dettes, ça croît
 comme les champignons... D'ailleurs, je n'ai plus
 un sou à espérer de personne... Comment m'acquitterai-je, si je me mets en retard? J'ai compté sur,
 vous, intercédez pour moi; dites que, si je me suis
@@ -5924,7 +5845,7 @@ les miens.
 
 Coste suppliait, les mains jointes, pleurant à grosses
 larmes. Le curé contenait à grand peine son émotion.
-regardait le pauvre homme et compatissait à ses
+Il regardait le pauvre homme et compatissait à ses
 angoisses et à sa détresse.
 
 — Mon ami, dit-il, comptez sur moi. le peu d'influence
@@ -5937,7 +5858,7 @@ digne de pitié. Il faudrait avoir un cœur de roc pour
 
 ne pas être attendri...
 
-Et comme Coste, abîimé dans sa douleur son humilité, faisait un nouveau geste de prière, l'abbé Clozel
+Et comme Coste, abîmé dans sa douleur et son humilité, faisait un nouveau geste de prière, l'abbé Clozel
 — Dès demain, j'irai trouver M. Pioch... Ce serait
 une iniquité!.. On m'écoutera... Allons, courage, mon
 ami
@@ -5949,7 +5870,7 @@ les conservateurs que de revenir sur une décision prise
 en réunion intime. L'abbé Clozel eut beau faire appel
 aux sentiments d'humanité qui plaidaient en faveur de
 son protégé et prêcher l'oubli des injures, ce premier
-devoir d'un ehrétien sincère. Piochou, avec son entêtement de paysan retors, s'aheurta dans son idée. Il
+devoir d'un chrétien sincère. Piochou, avec son entêtement de paysan retors, s'aheurta dans son idée. Il
 regrettait, certes, mais c'était impossible; on en avait
 décidé ainsi et il ne pouvait rien changer.
 
@@ -5959,9 +5880,7 @@ pitié et ce parti-pris de haine
 diable... songez donc qu'il a quatre enfants en bas âge
 et une femme malade... Non, vous ne serez pas si méchants !
 
-Le paysan fut piqué par ces derniers mots qui n'é-
-
-taient pourtant que le cri d'un cœur compatissant aux
+Le paysan fut piqué par ces derniers mots qui n'étaient pourtant que le cri d'un cœur compatissant aux
 misères d'autrui. D'ailleurs, lui et ses amis étaient enchantés de pouvoir enfin se venger sur un de ceux qui
 avaient contribué à faire condamner son cousin. Gustou
 tenait à être secrétaire et ce dédommagement lui était
@@ -5971,11 +5890,10 @@ bien dû. C'est pourquoi, redressant sa petite taille et
 voix aigrelette : —
 Je le regrette, mais c'est impossible. N'insistez
 pas.
-ù Puis, voulant donner une leçon à ce curé auquel on
-ne pardonnait pas son abstention totale, lors des élec- À
-tions dernières, il ajouta un peu railleur: Ne
+Puis, voulant donner une leçon à ce curé auquel on
+ne pardonnait pas son abstention totale, lors des élections dernières, il ajouta un peu railleur: Ne
 — Permettez-moi même, monsieur le curé, une petite
-remarque respectueuse. Je suis étonné que vous plaidiez la cause d'un enragé comme Coste, lequel a toutfait
+remarque respectueuse. Je suis étonné que vous plaidiez la cause d'un enragé comme Coste, lequel a tout fait
 pour porter préjudice à ceux qui sont les plus dévoués de
 vos paroissiens.. Vraiment, vous ne faites pas assez de
 différence entre républicains et conservateurs, entre les
@@ -5983,7 +5901,7 @@ différence entre républicains et conservateurs, entre les
 ennemis et les amis de la religion... A vouloir être trop
 bon, on est souvent dupe... Beaucoup de prêtres ne font
 pas comme vous et...
-L'abbé Clozel interrompit le paysan finaud et simplement repartit : .. —
+L'abbé Clozel interrompit le paysan finaud et simplement repartit : —
 Monsieur Pioch, j'agis d'après ma conscience et
 mon devoir. Je suis, moi, un homme de paix... Les querelles qui vous divisent m''importent peu et je les comprends mal... Les uns et les autres, vous êtes mes chères
 ouailles et je dois, en bon pasteur, mes soins aux brebis
@@ -5991,7 +5909,7 @@ fidèles comme à celles qui s'écartent du troupeau et
 risquent de s'égarer tout à fait. Votre cousin peut fort
 bien se passer du secrétariat de la mairie. Ce serait
 au contraire une mauvaise action que d'enlever le pain
-de cet homine chargé de famille. Allons, un bon mouvement et des petits enfants vous béniront... Nos meilleures actions sont toujours celles qui nous coûtent le
+de cet homme chargé de famille. Allons, un bon mouvement et des petits enfants vous béniront... Nos meilleures actions sont toujours celles qui nous coûtent le
 plus... Ayez pitié...
 
 — Je vous le répète, monsieur le curé; à mon vif
@@ -6022,18 +5940,18 @@ aviser à un moyen. Il crut enfin avoir trouvé. Voici
 comment :
 Par jour, il faisait les six heures de classe [p. 178] réglementaires, le matin de huit heures à onze heures, l'après-midi
 de une à quatre. A l'exemple d'un grand nombre de ses
-collègues, il résolut d'établir des études surveillées, « l'une de onze heures à midi, l'autre de quatre àsixet
+collègues, il résolut d'établir des études surveillées, « l'une de onze heures à midi, l'autre de quatre à six et
 de demander aux parents une légère rétribution.
-s'étonna de ne pas y avoir songé plus tôt. Le salut
+Il s'étonna de ne pas y avoir songé plus tôt. Le salut
 était sûrement dans cette petite innovation. En outre,
-ce ne serait même pas pour lui un surcroît de travail, à
+ce ne serait même pas pour lui un surcroît de travail,
 car tout en surveillant ses élèves dans la classe ou dans
 la cour, il corrigerait les devoirs, préparerait les leçons
 du lendemain, toutes choses qu'il faisait d'habitude
 avant de se coucher. Les jours étant très longs, on
 pourrait quand même continuer les promenades, quitte
 à dîner un peu plus tard: Bonne idée, — se disait Jean.
-Et, prompt à espérer, il se flattait que chaque père de ne
+Et, prompt à espérer, il se flattait que chaque père de
 famille, plutôt que de laisser vagabonder son fils dans
 les rues ou aux entours de Maleval, consentirait volontiers un petit sacrifice. Afin de ne rebuter personne, il
 décida qu'il n'exigerait que cinq centimes par jour et
@@ -6048,7 +5966,7 @@ nombre des « surveillés » resta stationnaire, puis
 diminua vite. Il advint, en effet, que certains pères de
 famille furent ennuyés de verser un sou par jour, ce
 qui représentait au bout de l'année près de quinze
-francs. Sous divers prétextes, ils retinrent leurs enfants ne
+francs. Sous divers prétextes, ils retinrent leurs enfants
 chez eux. D'ailleurs, à cette époque de l'année, l'école
 est peu fréquentée, chôme presque, à cause des travaux. a
 champêtres. Parmi ceux même qui furent les plus
@@ -6060,7 +5978,7 @@ faire travailler les enfants, — ce qui n'avait nullement
 récréation et s'occupait alors de ses propres affaires.
 Tant il y a que Coste, en fin de compte, eut moins de
 loisirs, de nouveaux soucis en plus, et peu de profits.
-Ilse désespéra de son impuissance. En outre, cette
+Il se désespéra de son impuissance. En outre, cette
 vie de peines et de privations avait son contre-coup sur
 la santé délicate de Louise qui recommença à s'affaiblir
 et à se plaindre. Derechef, elle dut s'aliter à certains
@@ -6092,8 +6010,7 @@ de la vigne. La première quinzaine d'août fut très
 chaude aussi. Bientôt, sous les feuilles épaisses des ceps,
 les raisins en contact avec le sol ardent prirent une
 teinte rose; puis, toutes les grappes noircirent en
-mürissant et dans le village commencèrent les prépa …
-ratifs des proches vendanges. Des orages fréquents
+mürissant et dans le village commencèrent les préparatifs des proches vendanges. Des orages fréquents
 grondèrent dans les combes, et la terre avide but avec
 délices l'eau bienfaisante du ciel. La grêle tant redoutée
 et qui, en quelques minutes, saccage les récoltes et
@@ -6106,7 +6023,7 @@ très abondante.
 — Ce sont des louis d'or qui tombent du ciel, disaient.
 ils.
 Et s'épanouissant d'aise ils se frottaient vigoureusement les mains et songeaient aux beaux écus qui, après
-la vente du vin nouveau, allaient choïr dans leurs bas
+la vente du vin nouveau, allaient choir dans leurs bas
 de laine.
 
 Au milieu de la satisfaction générale, Coste était le
@@ -6114,23 +6031,22 @@ seul à ne jamais plus rien espérer. Les vacances commencées depuis le 12 aoû
 Aujourd'hui, il fallait abandonner ce riant projet;
 l'argent manquait. Or, les parents de sa femme vivant.
 eux-mêmes fort petitement, Coste ne pouvait décemment et n'osait aller s'établir chez eux, avec sa [p. 181] nombreuse famille, pendant un mois, seul moyen de rentrer:
-dans ses frais de voyage et d'économiser même. Forcé-
-4. ment, ils restèrent donc à Maleval. Toutefois, ils purent
+dans ses frais de voyage et d'économiser même. Forcément, ils restèrent donc à Maleval. Toutefois, ils purent
 renvoyer la femme de ménage, ce qui était autant de «
 gagné. Jean, libre du matin au soir, la remplaça et!
 s'occupa à tenir la maison propre et à soigner les
 bébés.
 Avec la faiblesse de Louise, faiblesse que compliquait le chagrin de la vie précaire où ils étaient retombés, ses palpitations de cœur si douloureuses étaient
 revenues la tourmenter fréquemment. La moindre?
-marche la fatiguait, la laissait essoufilée et sans çcourage. Par ces nuits orageuses, elle dormait mal, en proie
-Elle avait ensuite des étouffements et, pleine d'anxiété, %.
+marche la fatiguait, la laissait essoufflée et sans courage. Par ces nuits orageuses, elle dormait mal, en proie
+Elle avait ensuite des étouffements et, pleine d'anxiété,
 les yeux égarés, presque révulsés, elle demandait
 Yaïr qui semblait lui manquer. En vain, Jean ouvrait
 largement les fenêtres; l'oppression persistait, et, assise sur son séant, Louise haletait, une boule à la gorge
 l'empêchant de respirer. Tout tournoyait, se déformait
 autour d'elle, dans la chambre; ses oreilles tintaient
 -atrocement; elle entendait des clameurs de vagues
-- énormes déferlant à grand fracas. Les veines du cou et
+énormes déferlant à grand fracas. Les veines du cou et
 des tempes battaient fiévreusement à coups sourds, et
 le bruit très perceptible de ces battements violents et
 irréguliers impressionnait péniblement la malade qui
@@ -6149,29 +6065,28 @@ Certes, brève était la durée de ces accès toujours suivis de pâmoison, mais
 telle fréquence que Jean dut encore avoir recours aûù
 médecin. —
 Tout cela, dit celui-ci, n'est qu'une conséquence de
-l'anémie. Madame Coste n'a au cœur aucune lésion organique. Il faut donc combaïtre ses crises nerveuses
+l'anémie. Madame Coste n'a au cœur aucune lésion organique. Il faut donc combattre ses crises nerveuses
 par des antispasmodiques. Mais pour les faire cesser
 tout à fait, mieux vaut attaquer l'anémie. Donc, de
 l'exercice, un régime réconfortant et des ferrugineux.
 Oui, mais pour cela il fallait de l'argent, beaucoup
 d'argent. Terrible refrain d'une situation terrible! Louise
 se désolait tout le long du jour. La pensée que. de longtemps encore, peut-être jamais, elle ne pourrait revoir
-ses parents et ses amis de Peyras, l'accablait tristesse et son état morbide s'en aggravait encore. Au
+ses parents et ses amis de Peyras, l'accablait de tristesse et son état morbide s'en aggravait encore. Au
 milieu de ses souffrances, le regret tenace du pays la
 reprenait et, la figure douloureuse, elle languissait son
 cher Peyras quitté depuis un an et où elle avait été
 jadis si heureuse.
-Ses plaintes et ses pleurs incessants, où il yavait parfois tant de muets reproches, meurtrirent le cœur de
+Ses plaintes et ses pleurs incessants, où il y avait parfois tant de muets reproches, meurtrirent le cœur de
 Jean. A la longue, il perdit son calme, de voir Louise
-sans courage, injuste à son égard, et qui repoussait par- le,
-fois durement et ses consolations et ses baïsers. Il eut
+sans courage, injuste à son égard, et qui repoussait parfois durement et ses consolations et ses baisers. Il eut
 des mouvements d'impatience qu'il n'arrivait pas toujours à réprimer aussitôt. De jour en jour, tous deux
 s'aigrirent. Ils eurent de ces paroles irréparables sous
-le choc desquelles le cœur crie d'angoisse. À
+le choc desquelles le cœur crie d'angoisse.
 — Mais dis-moi donc ce que je pouvais faire?
 
-1 [p. 183] — Beaucoup... Au moment des élections, tu as voulu
-être honnête. La meilleure honnëteté, c'était de ne pas
+[p. 183] — Beaucoup... Au moment des élections, tu as voulu
+être honnête. La meilleure honnêteté, c'était de ne pas
 exposer notre tranquillité, notre pain. Va, tu ne seras
 jamais qu'un nigaud!..
 — Ma faute, toujours ma faute, n'est-ce pas? Est-ce
@@ -6179,7 +6094,7 @@ jamais qu'un nigaud!..
 que je m'imaginais moi que tu serais toujours malade,
 incapable de faire œuvre de tes dix doigts?
 
-— C'est ça, reproche-moimes souffrances, maintenant,
+— C'est ça, reproche-moi mes souffrances, maintenant,
 comme si je n'étais pas assez malheureuse... Il ne te
 reste plus qu'à m'insulter comme le faisait ta mère...
 
@@ -6187,15 +6102,15 @@ Mon Dieu! mon Dieu! est-ce devenu possible? Et puis,
 si je suis malade, c'est encore de ta faute... Quand on.
 ne peut pas nourrir ses enfants, on ne les fait pas. on
 ne ruine pas la santé de sa femme...
-D'autres fois ils se reprochaïent leur pauvreté, leurs
+D'autres fois ils se reprochaient leur pauvreté, leurs
 familles, leur mariage:
 
-— Ah! murmurait Louise, j'aurais épouser un ouvrier.. Je ne serais pas la belle madame que je suis,
+— Ah! murmurait Louise, j'aurais dû épouser un ouvrier.. Je ne serais pas la belle madame que je suis,
 mais j'aurais le nécessaire... ma mère et mon père ne
 sont pas riches, pourtant ils ne savent pas ce que c'est
 
 que la misère.
-- — Pardi! répliquait Jean, parlons-en de tes parents.
+— Pardi! répliquait Jean, parlons-en de tes parents.
 
 Des égoïstes qui ne s'occupent même pas de ce que
 nous devenons; pourvu qu'ils aient le ventre plein,
@@ -6231,20 +6146,20 @@ Ainsi s'enfuyaient la confiance et la paix du cœur.
 De ses sorties dans le village, Coste rentrait souvent
 le cœur ulcéré. Il devinait aux regards des gens qu'on
 glosait, comme autrefois, de sa gêne et de ses ennuis.
-sentait, autour de lui, comme un réseau, une hostilité
+Il sentait, autour de lui, comme un réseau, une hostilité
 croissante, surtout de la part des conservateurs, qui le
 traitaient comme leur victime, sans pitié, en ennemi.
 Son amour-propre saignait du peu de considération
-qu'on lui montrait, des allusions qui souflettent, des
+qu'on lui montrait, des allusions qui soufflettent, des
 mots qui se chuchotent, des sourires qui insultent. Les
 féroces, depuis qu'ils ne croyaient plus à l'héritage des
 trois mille francs. De dépit, ils laissaient de côté toute
 [p. 185] prévenance de marchand, mettaient à découvert leur
 brutalité contre ce monsieur, qui n'était décidément
 qu'un misérable gueux à qui ils faisaient presque l'aumône. — Jean, malgré ses révoltes, endurait tout; mais
-il s'affolait parfois devant la situation sans issue. Se
+il s'affolait parfois devant la situation sans issue.
 Les promenades avec Rose et Paul pour paître Mémé
-ne l'arrachaïent point à ses préoccupations; au contraire, elles ne lui rappelaient que plus amèrement les
+ne l'arrachaient point à ses préoccupations; au contraire, elles ne lui rappelaient que plus amèrement les
 quelques mois où il avait été heureux, confiant en l'avenir si sombre désormais.,
 Souvent, assis sous un chêne, dans le silence de la
 combe, il révassait vaguement, s'attendrissant et s'apitoyant sur lui et sur les siens. Comme à plaisir, il évoquait d'autres douloureuses pensées. S'il mourait, pensait-il, que deviendraient en ce dénuementLouisemalade,
@@ -6267,19 +6182,18 @@ glèbe, en se louant comme vendangeur pour un salaire
 
 [p. 186] de trois à quatre francs par jour! Non, c'était défendu;
 il fallait se contenter des cinquante-deux sous qu'on lui
-payait pour ne rien faire durant ces cinq ou six semai- es
-nes. Ces paysans, qu'il enviait, auraient eux-mêmes
+payait pour ne rien faire durant ces cinq ou six semaines.
+Ces paysans, qu'il enviait, auraient eux-mêmes
 trouvé étrange, ridicule, qu'il travaillât comme eux de
 ses mains.
 
-Amèrement, il songeait à cela sous les ciels admira54 bles de septembre, par ces splendides journées qui, de
+Amèrement, il songeait à cela sous les ciels admirables de septembre, par ces splendides journées qui, de
 l'aube au crépuscule, invitent aux travaux des champs,
-bourdonnent de l'animation joyeuse des vendanges. “4
-Chaque matin, il mettait en ordre le ménage etencore
+bourdonnent de l'animation joyeuse des vendanges.
+Chaque matin, il mettait en ordre le ménage et encore
 ce travail ne lui était permis que parce qu'il le faisait à
 l'abri des regards, entre quatre murs; puis, dans
-l'après-midi, il se consumait dans l'oisiveté etse prome-!
-nait, lui gueux et misérable, dans les champs, à travers
+l'après-midi, il se consumait dans l'oisiveté etse promenait, lui gueux et misérable, dans les champs, à travers
 bois, comme un riche, tenant à la main un livre quil
 lisait sans comprendre.
 Et parfois sur sa route il rencontrait soit un vieux.
@@ -6298,7 +6212,7 @@ Le premier jour de la rentrée, le père d'un de ses
 
 [p. 187] intention est d'entrer à l'école normale de Montclapiers,
 s'il réussit au concours. Je suis venu vous voir pour
-— Ma foi, répondit Coste, voulez-vous un bon conseil ? —
+cela... — Ma foi, répondit Coste, voulez-vous un bon conseil ? —
 Ce n'est pas de refus.
 — Eh bien! ne donnez pas suite à votre idée.
 — Pourquoi donc? s'écria le paysan abasourdi.
@@ -6310,11 +6224,10 @@ mais pas un instituteur, si vous désirez qu'il soit heureux.
 Il eut beau dire; le paysan était fermement décidé; il
 ne vit que de mauvaises raisons et des exagérations
 dans les paroles de Coste. Son fils serait institu-
-Leur, ‘émargerait comme fonctionnaire, c'était son
-Coste comprit qu'il perdait son temps; d'un air indifférent il ajouta
-— Enfin, ce sera comme vous le voudrez. Je prépa- À
-rerai votre fils aux examens de l'école normale.
-é Puis comme il connaissait le peu de ressources du
+Leur, ‘émargerait comme fonctionnaire, c'était là son
+rêve. Coste comprit qu'il perdait son temps; d'un air indifférent il ajouta
+— Enfin, ce sera comme vous le voudrez. Je préparerai votre fils aux examens de l'école normale.
+Puis comme il connaissait le peu de ressources du
 paysan, un simple journalier, possesseur d'un ou deux
 lopins de terre, il murmura lorsque l'homme se fut
 éloigné —
@@ -6322,29 +6235,29 @@ Oh! la sotte et aveugle vanité des parents! Hélas!
 mon père fit ainsi jadis. Mon père et ma mère aussi un
 jour sont allés trouver un instituteur pour moi.
 Et, consciencieusement, par devoir, le jour même, il
-consacra des soins particuliers à la préparation du candidat, dont le succès, pensa:t-il, pourrait lui faire hon_ neur dans le village et auprès de ses chefs.
+consacra des soins particuliers à la préparation du candidat, dont le succès, pensa:t-il, pourrait lui faire honneur dans le village et auprès de ses chefs.
 
 [p. 188] Des semaines passèrent et ce fut l'hiver, très dur
 cette année-là. La gêne s'accrut. La femme de ménage,
 dont les gages n'étaient pas toujours ponctuellement
 payés, se plaignit, et d'amère devenant insolente, elle
-menaça d'ébruiter tout ce qui se passait dansle pauvre
-logis de l'instituteur. Coste fittout pour la calmer. Dès
+menaça d'ébruiter tout ce qui se passait dans le pauvre
+logis de l'instituteur. Coste fit tout pour la calmer. Dès
 lors, elle refusa souvent ses services à moins d'être
-payée d'avance. Pour quelques autres dettes criardes, à
+payée d'avance. Pour quelques autres dettes criardes,
 Coste reprit le chemin du mont-de-piété. Mais, gardant
 toujours le souci de son amour-propre, il ne pouvait
 s'habituer à y aller au grand jour. Chaque fois il craignait des rencontres humiliantes, et c'était pour lui une
 heure de honte et de tremblement.
-! Les villageois glosaient de plus belle. Quelques-uns
+Les villageois glosaient de plus belle. Quelques-uns
 pourtant commençaient à le plaindre au fond, et
-l'époque où on tue le cochon Coste eut le plaisir de
+à l'époque où on tue le cochon Coste eut le plaisir de
 recevoir en cadeau deux ou trois livres de lard et des
 ronds de saucisse.
 M. Rastel, que le froid avait chassé de son mas, évitait l'instituteur: s'il est malheureux, songeait-il, tant
 pis pour lui! Le regret de son écharpe perdue à jamais
 s'était accru à un tel point, dans l'isolement où il avait
-vécu jusqu'en novembre, qu'il ne pardonnaït pas à.
+vécu jusqu'en novembre, qu'il ne pardonnait pas à.
 Coste, « ce maladroit et s'obstinait, bien à tort, à le
 considérer comme la seule cause de son échec.
 « Si j'avais pu mieux compter sur lui, pensait-il,
@@ -6364,7 +6277,7 @@ bon vouloir, Coste n'arrivait point à les contenter tous.
 Les soixante-dix-neuf francs coulaient entre ses doigts,
 surtout lorsqu'il avait mis de côté une petite somme
 pour les dépenses imprévues, le salaire de la femme de
-ménage et les médicaments de Louise. Ilse débattait
+ménage et les médicaments de Louise. Il se débattait
 dans une situation inextricable, avec cette obsession
 qu'elle ne prendrait jamais fin.
 
@@ -6373,8 +6286,8 @@ aucun respect pour ce maître dont ils entendaient parler
 
 chez eux comme d'un gueux criblé de dettes.
 Jean n'avait pu renouveler ses vieux habits de l'hiver
-- dernier. Vêtu d'été, malgré le froid, il ne tarda pas
-- voir son complet à bon marché craquer d'usure detoutes
+dernier. Vêtu d'été, malgré le froid, il ne tarda pas
+- voir son complet à bon marché craquer d'usure de toutes
 parts. Il endossa sa défroque minable mais plus chaude
 de l'année précédente. Ainsi accoutré, il ne sortit plus
 que la nuit, et encore. Mais dans sa classe il était
@@ -6382,56 +6295,54 @@ exposé aux clins-d'œil de ses élèves; une après-midi,
 ils lui jouèrent le mauvais tour de mettre des boulettes
 de poix sur sa chaise et rirent sous main quand l'instituteur se levant laissa le fond usé de son pantalon, collé
 
-la paille. Autrefois, Coste était très doux avec ses
+à la paille. Autrefois, Coste était très doux avec ses
 élèves. Mais, aigri, très irritable, il les punissait depuis
 quelque temps à tort et à travers. Ce-soir là, il ne tint
 plus. Dans sa colère, il gifla un des rieurs si malheureusement qu'il le blessa un peu à l'œil. Grand scandale
 
-[p. 190] dans le village. De nos jours, les parents, mêmeetsurtout ceux qui brutalisent leurs enfants, n'admettent pas
+[p. 190] dans le village. De nos jours, les parents, même et surtout ceux qui brutalisent leurs enfants, n'admettent pas
 que l'instituteur puisse avoir un moment d'impatience
 ou d'oubli et donne une tape à un gamin insupportable.
 Le père de l'enfant calotté s'en vint à l'école, furieux,
-menaçant de tout briser et, par représailles, de souflletee
+menaçant de tout briser et, par représailles, de souffleter
 lui-même le maître brutal. Quant à monsieur le maire
-Piochou, il profita de l'aubaiïne; il alla trouver Coste et +.
+Piochou, il profita de l'aubaine; il alla trouver Coste et
 lui déclara que s'il récidivait on le traduirait en police
 correctionnelle.
 Et là-haut, dans son logis, Jean retrouvait, à midi et.
 le soir, la figure éternellement pâle et amaigrie de sa
 femme.
-Paul et Rose eux-mêmes étaient brusqués à tout pro
-pos et sans raison. Leurs grands yeux pensifs sefixaient
-sur le visage dur, ravagé de soucis, de ce père sibon
+Paul et Rose eux-mêmes étaient brusqués à tout propos et sans raison. Leurs grands yeux pensifs se fixaient
+sur le visage dur, ravagé de soucis, de ce père si bon
 jadis dont ils ne s'expliquaient pas le changement
 d'humeur. Tristes, ils se rencognaient dans leur silence
 et assistaient, pleurant doucement, aux querelles.Quoique ayant toujours du pain à manger, ils souffraient
 vaguement de cette vie mauvaise. Dans leurs petits cerveaux, ils se rappelaient les beaux jours où leur papa,
 son beau sourire aux lèvres, les menait aux champs
 en compagnie de Mémé. Car la chèvre elle-même n'était
-plus là pour les distraire. Avec l'hiver, il auraït fallude
+plus là pour les distraire. Avec l'hiver, il aurait fallu de
 l'herbe, du fourrage à la maison; pour cette raison, et
 surtout pour avoir de quoi solder une note, la chèvre
 avait été vendue et les bessonnes sevrées.
-Aussi le garçonnet et la fillette erraient-ils dans la a
+Aussi le garçonnet et la fillette erraient-ils dans la
 maison froide, l'âme en peine, les mains et les pieds
 gondolés d'engelures. Timidement, ils se-réchauffaient
--au maigre feu dela cuisine, rudoyés pour un rien, n'osant « plus rire, s'amuser ou bavarder comme jadis, surpris
+-au maigre feu de la cuisine, rudoyés pour un rien, n'osant « plus rire, s'amuser ou bavarder comme jadis, surpris
 quand leur mère ou leur père à les voir si tristes.
-È [p. 191] oubliaient leurs rancunes et, pleins de regret, les unissaient dans leur affection, les couvraient soudain de 21%
+[p. 191] oubliaient leurs rancunes et, pleins de regret, les unissaient dans leur affection, les couvraient soudain de
 caresses, ainsi qu'au temps passé.
 Jean fit plusieurs fois à pied le voyage de Montclapiers sous la brise piquante et malgré la neige tombée.
-Heureusement la route esttrès passante, en tous temps
-charrettes, voitures et piétons y avaientfrayé un chemin.
+Heureusement la route est très passante, en tous temps
+charrettes, voitures et piétons y avaient frayé un chemin.
 Il mit ainsi au mont-de-piété tout ce qui pouvait avoir de
 la valeur et s'emporter facilement. Plus rien ne restait.
 à engager, si ce n'est les meubles que, décemment, il
 ne fallait pas songer à faire charrier et vendre à Mont-
 Aussi abattu, aussi veule qu'un cheval fourbu, Jean
-ne cherchait plus à réagir, dans une inertie et une pas- à
-ï sivité douloureuse de l'âme et du corps. Qu'aurait-il
-fait? souhaitait même de n'avoir plus de pensée, de
+ne cherchait plus à réagir, dans une inertie et une passivité douloureuse de l'âme et du corps. Qu'aurait-il
+fait? II souhaitait même de n'avoir plus de pensée, de
 réflexion, d'être aussi puéril et aussi indifférent que ses
-- enfançons qui, malgré leurs doigts crevassés par le froid,
+enfançons qui, malgré leurs doigts crevassés par le froid,
 s'éjouissaient d'une paille, d'un caillou blanc, d'un rai.
 de soleil.
 La veille de la Noël, il se coucha, morose, sans s'apercevoir que Rose et Paul avaient mystérieusement
@@ -6454,19 +6365,19 @@ des jouets déborder de leurs chaussures.
 — C'est peut-être caché au fond, avait dit Paul.
 Suivi de Rose, il avait glissé en bas de son lit et leur
 déconvenue avait été telle que les deux petits, fondant
-en pleurs, étaient restés là, assis à croupetons, ne détachant pas leurs regards de leurs souliers vides. +4
+en pleurs, étaient restés là, assis à croupetons, ne détachant pas leurs regards de leurs souliers vides.
 Ce tableau pitoyable fendit le cœur de Jean.
 — Ah! mes pauvres chéris, sanglota-t-il en les embrassant.
 Vite, il les recoucha. Le silence, le regard interrogateur des enfants lui firent mal. Il s''empressa de dire,
 feignant l'étonnement
 — Pas possible que petit Noël ait oublié des bébés si
 sages. Ah! suis. Pardi! c'est parce qu'il a fait très
-froid et qu'il a tombé de la neïge cette nuit qu'il n'est
-pas venu... Restez dans votre lit et je m'en vais voir si de
-je lerencontre.
+froid et qu'il a tombé de la neige cette nuit qu'il n'est
+pas venu... Restez dans votre lit et je m'en vais voir si
+je le rencontre.
 Les traits de Rose et de Paul se détendirent aussitôt
 dans un sourire.
-— Oui, oui, vite, petit père, s'écria le garçonnet
+— Oui, oui, va vite, petit père, s'écria le garçonnet
 impatient, — vite car il pourrait partir, petit Noël.
 — Dis-lui qu'il me donne une poupée! ajouta la fillette,
 en tapant ses menottes.
@@ -6478,7 +6389,7 @@ surtout après le désappointement du réveil.
 
 [p. 193] — Oui, là-bas sur la route, et il ma donné ceci pour
 vous.
-! Rose, radieuse, pressait éperdument sur son sein une
+Rose, radieuse, pressait éperdument sur son sein une
 minuscule poupée de carton colorié. Paul, tenant dans
 ses doigts un cheval grossièrement découpé dans un
 morceau de bois, peint en rouge éclatant, criait, claquant de la langue et faisant le geste de lancer un coup
@@ -6488,15 +6399,14 @@ de fouet imaginaire:
 
 Et devant la joie énorme de ces chères créaturettes,
 
-Jean s'enfuit, retenant un sangiot.
+Jean s'enfuit, retenant un sanglot. XXX
 
 La santé de Louise exigeait toujours des soins coûteux
-et une alimentation choisie. Avec ses ressources déri- À
-soires et ses dépenses nombreuses, Coste voyait, )
+et une alimentation choisie. Avec ses ressources dérisoires et ses dépenses nombreuses, Coste voyait, )
 
 - chaque mois, s'enfler particulièrement le chiffre de sa
-- dette chez le boucher.
-a Or, afin que ses enfants n'allassent pas pieds nus et
+dette chez le boucher.
+Or, afin que ses enfants n'allassent pas pieds nus et
 les vêtements en lambeaux, afin de renouveler ses
 propres habits qui tombaient en floches et prenaient un
 aspect de guenilles, il advint que Jean pendant plusieurs
@@ -6505,14 +6415,14 @@ fournisseurs. Ceux-ci se fâchèrent. Le boucher montra
 les dents et menaça d'une saisie-arrêt. La femme de
 ménage, à qui cette menace fut faite, sempressa d'en
 prévenir Coste, puis d'aller colporter la nouvelle dans le
-L'instituteur se rendit aussitôt chez le boucher pour
+village. L'instituteur se rendit aussitôt chez le boucher pour
 le prier de patienter. Il fut éloquent, parla du tort
 immense que lui ferait pareille mesure. Bref, le boucher,
 [p. 194] un gros homme sanguin, pas mauvais au fond, mais de
 
-caractère faible et changeant, paruts'attendriret promit
+caractère faible et changeant, parut s'attendrir et promit
 
-tout le crédit et tout le temps nécessaire. Mais commeil
+tout le crédit et tout le temps nécessaire. Mais comme il
 était du parti du maire actuel, il n'eut rien de plus
 
 pressé que de raconter, le soir, au café conservateur, la
@@ -6524,23 +6434,23 @@ libre cours à leur haine:: à
 ses trousses. D'ailleurs, c'est un bon moyen de nous
 débarrasser enfin de ce triste personnage.
 Ainsi conseillé durant toute la soirée, le boucher
-oublia sa promesse du matin et, les jours suivants, À
+oublia sa promesse du matin et, les jours suivants,
 
 exécuta sa menace.
-Coste fut frappé de stupeur d'abord, puis ayecune
+Coste fut frappé de stupeur d'abord, puis avec une
 résignation d'oriental, courbant la tête sous des forces
 
 mauvaises et inconnues, il soupira mélancoliquement:
 
-— Ma foi, ça devait arrivertôtoutard.
-Mais, à la fin du mois, quand il entra chez le percepteur et que celui-ci lui retint 20 o/o sur son traitement,
+— Ma foi, ça devait arriver tôt ou tard.
+Mais, à la fin du mois, quand il entra chez le percepteur et que celui-ci lui retint 20 0/0 sur son traitement,
 le rouge de la honte lui monta au visage. Il sortit
 comme un homme ivre, emportant les misérables
 francs 33 qu'il toucherait désormais. Des larmes roulaient sur ses joues creuses, des cris d'angoisse et de
 révolte s'échappaient de sa gorge. Assis sur le talus de
 la route qui conduit à Maleval et que chauffait le clair
 soleil d'un beau jour d'hiver, il songeait quasi hébété
-la destinée amère. Soixante-trois francs! c'est avec ça
+à la destinée amère. Soixante-trois francs! c'est avec ça
 qu'il faudrait vivre pendant trente longs jours, payer
 une femme de ménage, entretenir les bébés, soigner sa
 pauvre Louise!
@@ -6551,14 +6461,14 @@ basse, le dos voûté, pareil à un de ces chemineaux qui
 traînent leur misère de village en village. Il ne sortait
 
 [p. 195] de son accablement que pour se laisser aller à des
-.rèves insensés où morbides. S'il trouvait là, sur son
+rêves insensés où morbides. S'il trouvait là, sur son
 chemin, un porte-monnaie, un portefeuille bourré de
 billets de banque, eh bien! il le garderait, il ne serait
 pas si bête que de le rendre. Puis il murmurait avec
 âpreté : —
 Ah! si ces arbres, si cette terre m'appartenait!
-Et il évaluait le prix de toutes les choses qu'il rencontrait. Peu à peu il sentait l'envie croître en Jui
-comme de l'ivraie, étouffer ses anciens bons sentiments Si
+Et il évaluait le prix de toutes les choses qu'il rencontrait. Peu à peu il sentait l'envie croître en lui
+comme de l'ivraie, étouffer ses anciens bons sentiments
 et toutes sortes de désirs emplir son cœur si honnête!
 Dans une hallucination grandissante, il enveloppait
 d'un regard de haine ces champs et ces vignes qui
@@ -6585,60 +6495,58 @@ de jeter ses bouts de cigarette derrière l'écran d'une
 cheminée dans laquelle on n'allumait jamais de feu. Il
 
 [p. 196] les recueillit soigneusement, et ces détritus de tabac lui (ie
-parurent exquis, malgré leur goût âcre et poussiéreux. a
-Même, un soir, en un endroit désert, près de la prome- de
-nade, il aperçut à terre un mégot de cigare fumé aux
+parurent exquis, malgré leur goût âcre et poussiéreux.
+Même, un soir, en un endroit désert, près de la promenade,
+il aperçut à terre un mégot de cigare fumé aux
 trois quarts et jeté par un passant. L'envie fut si forte
 qu'il se baissa furtivement, s'en empara et, en cachette,
-une fois dans sa maison, il l''alluma et se délecta d'abord a
+une fois dans sa maison, il l''alluma et se délecta d'abord
 des premières bouffées; puis, plein de honte et de
 dégoût, il le rejeta brusquement et se prit à pleurer.
-Il devenait mauvais. ne
-L'une des jumelles étant tombée malade, lui qui ado- De
-rait ses enfants fit à haute voix cette réflexion: si
-— Sielle meurt, tant pis. Pour la chienne de vie He.
+Il devenait mauvais.
+L'une des jumelles étant tombée malade, lui qui adorait ses enfants fit à haute voix cette réflexion: si
+— Si elle meurt, tant pis. Pour la chienne de vie
 qui l'attend.
 Il s'arrêta. Puis, en proie au remords, dans un besoin
-de tendresse, il cajola l'enfant, la dorlota comme pour 12°
+de tendresse, il cajola l'enfant, la dorlota comme pour
 lui demander pardon.
 Sa classe, il la faisait maintenant sans goût, machinalement. Tout à ses sombres préoccupations, il laissait rire et bavarder ses élèves. Il répétait ses leçons
 comme dans un rêve, les lisant dans un livre quelconque. L'âme noyée d'amertume, il haussait les épaules
 aux passages où, à propos des serfs, on vantait les
 bienfaits de la Révolution. Étaient-ils plus malheureux
 que moi, songeait-il. C'était toujours la même chose: va
-aux uns, tout; aux autres, plus nombreux, rien; et cela 4 a
+aux uns, tout; aux autres, plus nombreux, rien; et cela
 sans cause, sans raison; car il était, lui, un vaillant,
 pas paresseux, d'une conduite irréprochable, et il se
 débattait dans une affreuse gêne, il pâtissait dans sa
 chair et dans la chair des siens. Chacun a le droit
-vivre en travaillant, modestement, répétait-il. Et dansle
-désarroi de ses idées de fonctionnaire élevé dans le res
-pect de l'autorité, pétri de ce respect même, il en [p. 197] arrivait à espérer comme tant d'autres en ces temps nouveaux où se lèverait sur les humbles et les déshérités le
-“#. soleil de l'universelle justice.
+de vivre en travaillant, modestement, répétait-il. Et dans le
+désarroi de ses idées de fonctionnaire élevé dans le respect de l'autorité, pétri de ce respect même, il en [p. 197] arrivait à espérer comme tant d'autres en ces temps nouveaux où se lèverait sur les humbles et les déshérités le
+soleil de l'universelle justice.
 XXXII
 Et autour de lui, il sentait toujours aussi peu de pitiés; rien que des regards dédaigneux ou hostiles. Les
 fournisseurs, le traitant de haut, lui refusaient parfois,
-pleins de mépris, leurs marchandises: Payeznous, disaient-ils arrogants, nous vous avons trop longtemps
+pleins de mépris, leurs marchandises: Payez-nous, disaient-ils arrogants, nous vous avons trop longtemps
 fait crédit. — Il subissait ces avanies, s'en retournait
 tête basse, loque humaine que n'agitaient plus que de
 courtes révoltes.
-On ne lui pardonnaïit rien.
+On ne lui pardonnait rien.
 Par ces rudes jours de l'hiver, afin d'économiser sur
 le bois et le charbon, Coste, après la sortie des élèves,
 faisait descendre les siens dans la classe chauffée. Trop
-probe pour détourner une seule pelletée de houiïlle, pour
+probe pour détourner une seule pelletée de houille, pour
 prendre au tas communal une seule bûche, il croyait
 avoir le droit, en l'absence des élèves, de faire jouir les
 siens de la douce tiédeur d'une salle où il y avait eu du
 feu pendant les trois quarts de la journée.
 On le sut. D'où cancans dans le village et accusation
 formelle de se chauffer aux frais de la commune.
-le maire Piochou en fit aussitôt l'observation
-Coste et, peu habitué aux euphémismes, il le qualifia
+M. le maire Piochou en fit aussitôt l'observation
+à Coste et, peu habitué aux euphémismes, il le qualifia
 presque brutalement de voleur.
-Une flamme de colère alluma le regard de linstituF2 teur. Il faillit se jeter, les poings fermés, sur le maire.
+Une flamme de colère alluma le regard de l'instituteur. Il faillit se jeter, les poings fermés, sur le maire.
 Mais ses bras retombèrent. Il eut peur: Peut-être, en
-a effet, en cas de plainte, on le considérerait comme couPAUSE
+effet, en cas de plainte, on le considérerait comme couPAUSE
 [p. 198] pable. Pauvre, on est pestiféré; les âmes compatissantes
 se font rares autour de vous. Et puis, à quoi bon? “TR
 Jean eut un dernier espoir.
@@ -6648,27 +6556,26 @@ appelait l'attention de l'administration supérieure.
 Jean crut peut-être que son triste sort attendrirait
 tout le monde et soulèverait un cri de réprobation;
 peut-être aussi obéit-il à un sentiment amer de révolte
-et voulut-il clamer sa détresse. Il écrivit une lettre simple et nayrante dans laquelle il exposait tout ce que sa
-situation avait de lamentable et d'effrayant, s'il n'obtenait aucun secours du ministère. La lettre fut insérée Le
+et voulut-il clamer sa détresse. Il écrivit une lettre simple et navrante dans laquelle il exposait tout ce que sa
+situation avait de lamentable et d'effrayant, s'il n'obtenait aucun secours du ministère. La lettre fut insérée
 et même commentée en quelques lignes vibrantes de
-Jean espéra. Qui sait? dans ce ministère où l'onbrassait tant d'argent, il y avait certainement un fonds
+pitié. Jean espéra. Qui sait? dans ce ministère où l'onbrassait tant d'argent, il y avait certainement un fonds
 spécial pour les secours. On le plaindrait, on lui enverrait quelque somme. Puis il se dit: à quoi bon, d'ailleurs. Que l'on n'envoie cinquante, cent, deux cents:
 francs même, ne sera-ce pas à recommencer aussitôt? À
 Il songea encore que s'il avait fait connaître son nom
 et son adresse, beaucoup de ses collègues, moins mal.
 heureux que lui, lui eussent sûrement envoyé l'obole,
 le denier du pauvre. Et Jean se murmura encore: à quoi
-bon? Non, non, jene veux pas manger du pain de
+bon? Non, non, je ne veux pas manger du pain de
 l'aumône.
-[p. 199] Un autre jour, il se proposa de se rendre à Montcla-
-“4 piers, de se jeter aux pieds de ses chefs et de leur
-à demander, comme une grâce, un poste rémunérateur.
+[p. 199] Un autre jour, il se proposa de se rendre à Montclapiers, de se jeter aux pieds de ses chefs et de leur
+demander, comme une grâce, un poste rémunérateur.
 Puis il comprit combien pareille démarche était étrange,
 absurde même, et dure pour son amour-propre de
 subordonné. Etait-il le seul instituteur besoigneux et
 chargé de famille? Non, on n'agissait pas ainsi. D'ailleurs l'écouterait-on?
-3 « Supposons même que cette démarche insolite eût
-une chance desuccès, se dit-il, d'où tirerais-je la somme
+« Supposons même que cette démarche insolite eût
+une chance de succès, se dit-il, d'où tirerais-je la somme
 nécessaire pour payer mes dettes, les frais de voyage
 de ma famille, le transport de mes meubles? »
 Donner sa démission, faire autre chose? Impossible
@@ -6678,7 +6585,7 @@ Il retomba dans sa passiveté douloureuse. Et les
 jours coulaient sans espoir et sans bonheur en son froid
 et triste logis. Rien ne le soutenait. Sa femme malade
 continuait à se désoler, toujours geignante ou pleurant.
-. Ses enfants, il les fuyait, car tout en eux lui rappelait
+Ses enfants, il les fuyait, car tout en eux lui rappelait
 son affreuse misère. L'avenir? il n'osait le regarder sans
 terreur. Sa situation si mauvaise à Maleval, la saisiearrêt sur son traitement avaient peut-être indisposé ses
 chefs contre lui. Au lieu d'un poste plus avantageux,
@@ -6687,26 +6594,26 @@ que faire?
 XXXIV
 Que faire alors? se répétait-il souvent à bout de
 forces désormais.
-TA Et comme, cette année-là, les suicides des pauvres
+Et comme, cette année-là, les suicides des pauvres
 gens se multipliaient à Paris, causés par le froid et la
 
 faim, il lut, un jour, sur un morceau de journal ramassé
 dans la rue, un fait divers contant l'asphyxie par le"
 charbon d'une famille entière, composée du père, de la
-mère de cinq enfants. 1 Nate a
+mère et de cinq enfants. 1 Nate a
 
 Cette lecture le laissa rêveur.
-Il se secoua. Las de tout, avide de repos et de néant, l'A
+Il se secoua. Las de tout, avide de repos et de néant,
 il murmura tout bas, avec une lointaine voix de rêve: à
 — Toujours misérer!.. Je n'ai même plus à lutter!
 La vie est mauvaise, la vie est marâtre aux petits. Ceux;
-qui achètent du charbon avec leurs derniérs sous nous
-donnent l'exemple pour tôt ou tard. 1 à
+qui achètent du charbon avec leurs derniers sous nous
+donnent l'exemple pour tôt ou tard.
 Mais tout de suite, avec le sentiment intense de sa: à
 responsabilité, le suprême amour-propre du fonctionnaire reculant devant tout bruit, tout scandale, il se
 raidit, incapable d'une franche et dernière révolte. Il:#e
 — Aï-je le droit de disposer ainsi de la vie des miens?
-Et de moi-même? Que feraient-ils sans moi? ‘Na
+Et de moi-même? Que feraient-ils sans moi?
 Il chassa l'affreuse pensée. Ne reviendrait-elle pas?
 Évreux ;
 

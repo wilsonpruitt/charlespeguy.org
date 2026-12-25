@@ -9,7 +9,7 @@ wordCount: 38728
 ocrSource: "Archive.org s3cahiersdelaquinz11pg leaves 11-253 (printed p.3-243), vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
 ---
 
-*L’auteur a cherché ici la vérité morale plus que la vérité anecdotique. Il a cru devoir user, dans cette action qu’enveloppe une poésie légendaire, de plus de libertés avec l’histoire qu’il ne se l’était permis en écrivant Danton. Dans cette dernière œuvre, il s’était astreint à serrer d’aussi près que possible la psychologie de quelques personnages : car le drame tout entier était concentré sur l’âme de trois ou quatre grands hommes. — Ici, rien de pareil : les individus disparaissent dans l’océan populaire. Pour représenter une tempête, il ne s’agit pas de peindre chaque vague, il faut peindre la mer soulevée. L’exactitude minutieuse des détails importe moins que la vérité passionnée de l’ensemble. Il y a quelque chose de faux et de blessant pour l’intelligence dans la place disproportionnée qu’ont prise aujourd’hui l’anecdote, le fait divers, la menue poussière de l’histoire, aux dépens de l’âme vivante. — Ressusciter les forces du passé, ranimer ses puissances d’action, — et non offrir à la curiosité de quelques amateurs une froide miniature, plus soucieuse su
+*L’auteur a cherché ici la vérité morale plus que la vérité anecdotique. Il a cru devoir user, dans cette action qu’enveloppe une poésie légendaire, de plus de libertés avec l’histoire qu’il ne se l’était permis en écrivant Danton. Dans cette dernière œuvre, il s’était astreint à serrer d’aussi près que possible la psychologie de quelques personnages : car le drame tout entier était concentré sur l’âme de trois ou quatre grands hommes. — Ici, rien de pareil : les individus disparaissent dans l’océan populaire. Pour représenter une tempête, il ne s’agit pas de peindre chaque vague, il faut peindre la mer soulevée. L’exactitude minutieuse des détails importe moins que la vérité passionnée de l’ensemble. Il y a quelque chose de faux et de blessant pour l’intelligence dans la place disproportionnée qu’ont prise aujourd’hui l’anecdote, le fait divers, la menue poussière de l’histoire, aux dépens de l’âme vivante. — Ressusciter les forces du passé, ranimer ses puissances d’action, — et non offrir à la curiosité de quelques amateurs une froide miniature, plus soucieuse
 de la mode et du costume que de l’être des héros ; — rallumer l’héroïsme et la foi de la nation aux flammes de l’épopée républicaine, afin que l’œuvre interrompue en 1794 soit reprise et achevée par un peuple plus mûr et plus conscient de ses destinées : tel est notre idéal. Si nous ne sommes pas assez forts pour le réaliser, nous le sommes toujours assez pour y travailler de notre mieux. — La fin de l’art n’est pas le rêve, mais la vie. L’action doit surgir du spectacle de l’action.*
 
 MERE rue à Le à
@@ -60,7 +60,7 @@ Cette pièce a été représentée pour la première fois au théâtre de la Ren
 
 ## le 14 Juillet
 
-> Pour qu’une nation soit libre, il suffit qu’elle le veuille.
+Pour qu’une nation soit libre, il suffit qu’elle le veuille.
 >
 > LA FAYETTE
 >
@@ -132,7 +132,7 @@ SUISSES ;
 
 Badauds, Promeneurs, Élégants ;
 
-Ouvriers, Gueux, Femmes du peuple, enfants :
+Ouvriers, Gueux, Femmes du peuple, enfants
 
 toutes les classes ; tous les âges.
 
@@ -148,7 +148,7 @@ Le troisième acte. — A la Bastille, et Place de l’Hôtel-de-Ville, mardi, 1
 
 LAZARE HOCHE, 21 ans. — Grand (« cinq pieds, sept pouces », dit Rousselin), maigre ; les cheveux, les sourcils et les yeux noirs ; une légère cicatrice, bonne du milieu du nez à l’extrémité du front, à droite ; la bouche point grande, et de belles dents. Un peu le type, déjà, des éphèbes néo-grecs de la peinture du Consulat et de l’Empire. Le désir d’être aimable et aimé ; mais la gravité est le fond de sa physionomie réfléchie, bonne, un peu mélancolique, qui porte, comme tout son être, l’empreinte de la volonté. Une tristesse cachée, lointaine. *(L’homme qui mourra jeune, usé par les fatigues, les chagrins, les insuccès, les soupçons, le mal qui mine sourdement sa poitrine athlétique.)* Mais une jovialité héroïque prend le dessus, et, dans les moments de crise, rit d’un rire juvénile qui étonne.
 
-PIERRE-AUGUSTIN HULIN, 31 ans. Suisse, de Genève. — Très grand, très large, blond, flegmatique, parlant peu, sans violence, riant silencieusement, indifférent aux raisons et aux railleries, tranquillement obstiné, avec de subits accès de fureur qui brisent tout. Un héros qui n’agirait pas, sans l’exemple de son ami Hoche, sans son instinct de brave homme, et sans le besoin de dépenser une force herculéenne. *(L’homme qui, sans initiative personnelle, ne recule devant rien, ose tout, et, sorti de rien, montera à tout, sans s’étonner, — plus tard comte de l’Empire, général de division, commandant de la Légion d’honneur, gouverneur de Milan, de Vienne, de Berlin conquis, commandant de Paris, président de la commission militaire qui fera fusiller le duc d’Enghien.)*
+PIERRE-AUGUSTIN HULIN, 31 ans. Suisse, de Genève. — Très grand, très large, blond, flegmatique, parlant peu, sans violence, riant silencieusement, indifférent aux raisons et aux railleries, tranquillement obstiné, avec de subits accès de fureur qui brisent tout. Un héros qui n’agirait pas, sans l’exemple de son ami Hoche, sans son instinct de brave homme, et sans le besoin de dépenser une force herculéenne. *(L’homme qui, sans initiative personnelle, ne recule devant rien, ose tout, et, sorti de rien, montera à tout, sans s’étonner, — plus tard comte de l’Empire, général de division, commandant de la Légion d’honneur, gouverneur de Milan, de Vienne, de Berlin conquis, commandant de Paris, président de la commission militaire qui fera fusiller le duc d'Enghien.J
 
 [p. 12] JEAN-PAUL MARA[T], 46 ans. D’origine espagnole, né en Suisse. — Très petit (moins de cinq pieds). Robuste, non corpulent. — Fabre d’Églantine a tracé de lui un admirable portrait : « Le cou fort, le visage large et osseux, le nez aquilin, épaté et même écrasé, avec le dessous proéminent et avancé ; la bouche moyenne, souvent crispée dans l’un des coins par une contraction fréquente ; les lèvres minces ; le front grand, les yeux gris-jaune, vifs, perçants, naturellement doux, et d’un regard assuré ; le sourcil rare ; le teint plombé et flétri ; le poil noir, les cheveux bruns et négligés. — Il marchait la tête haute, droite et en arrière, avec une rapidité cadencée, qui s’ondulait en un balancement de hanches. Son maintien le plus ordinaire était de croiser fortement ses deux bras sur sa poitrine. Il s’agitait avec véhémence en parlant, et terminait presque toujours son expression par un mouvement de pied qu’il tournait en avant, et dont il frappait la terre, en se relevant subitement sur la pointe, comme pour élever sa petite taille à la hauteur de son opinion. Le son de sa voix était mâle, sonore, un peu gras, et d’un timbre éclatant ; un défaut de langage lui rendait difficile à prononcer nettement le *c* et l’*s*, dont il mêlait la prononciation à la consonnance du *g*, sans autre désagrément sensible que d’avoir le débit un peu lourd, une pesanteur maxillaire, qu’effaçait l’énergie de sa conviction. — Vêtu d’une façon négligée, complètement ignorante des convenances de la mode et du goût, et même avec l’air de la malpropreté ». — Au moral, sous l’exaltation d’une sensibilité frémissante et irritable, qui le jette parfois dans des accès convulsifs, un grand bon sens, une bonhomie qui ne veut pas s’avouer, et surtout un profond sens moral, un amour ardent de la vérité et de la pureté, — qui lui fait reconnaître avec candeur ses propres erreurs, quand la raison les lui a démontrées.
 
@@ -228,7 +228,7 @@ Oui, tant que monsieur Necker restera ministre, il ne faut pas désespérer tout
 
 LE GUEUX
 
-Qui vous dit qu’il l’est encore ?… Ils se sont débarrassés de lui.
+S Qui vous dit qu’il l’est encore ?… Ils se sont débarrassés de lui.
 
 TOUS, *protestant*
 
@@ -1691,7 +1691,7 @@ Ils s’affolent. Si on ne les fait pas agir sur le champ, ils sont perdus.
 
 Que va-t-il lire ? — Laissez donc vos écritures ! — Comme si le moindre mot généreux n’avait pas mille fois plus de pouvoir que toutes vos paperasses !
 
-*ROBESPIERRE, indifférent à ce que dit Hulin, déplie les papiers, et lit de sa voix froide, faible, et tranchante :*
+*ROBESPIERRE, indifférent à ce que dit Hulin, déplie les papiers, et lit de sa voix froide, faible, et tranchante:
 
 « Déclaration des Droits ».
 
@@ -1837,7 +1837,7 @@ Du recueillement, camarades! point de désordre!
 — Holà, gamin! à l’école! On n’est pas ici pour rire!
 — Il faut que ce soit solennel, lugubre! Il faut apprendre aux tyrans la terreur sacrée de la nation.
 
-> Le buste de Necker sort de la boutique, porté triomphalement par le crocheteur athlétique, qui le serre avec ses deux bras contre sa poitrine. La foule se presse autour de lui.
+Le buste de Necker sort de la boutique, porté triomphalement par le crocheteur athlétique, qui le serre avec ses deux bras contre sa poitrine. La foule se presse autour de lui.
 
 LE PEUPLE
 
@@ -1868,7 +1868,7 @@ Tu ne le connais donc pas?
 
 HOCHE
 
-Un Orléans? Qui en connaît un, les connaît tous. Un gamin vicieux, qui s’accroche aux jupes de la Liberté, et tâche de fourrer sa main dessous. Il veut se faire gifler. Il le sera. Laisse-le faire.
+Un Orléans? Qui en connaît un, les connaît tous. Un gamin vicieux, qui s’accroche aux jupes de la Liberté, et tâche de fourrer sa main dessous. Il veut j se faire gifler. Il le sera. Laisse-le faire.
 
 HULIN
 
@@ -1924,9 +1924,8 @@ L’Aveugle.
 
 ## [p. 85] ACTE II
 
-> La nuit du lundi 13 au mardi 14 juillet. — Deux à trois heures du matin.
->
-> Une rue de Paris, au faubourg Saint-Antoine. — Au fond se dresse, au-dessus des maisons, la masse énorme et noire de la Bastille, dont les tours, que la nuit enveloppe, surgissent peu à peu sur le ciel, à mesure que l’aube approche. — A gauche, au premier plan, on voit l’intérieur d’une salle basse de plafond, et mal éclairée, sorte de café pauvre, où se rassemblent les patriotes. (1) — Au fond, et à un tournant de la rue, la maison de Lucile. Un volubilis s’enroule à l’appui du balcon, et grimpe le long du mur. — Point de réverbères. La rue est éclairée par des chandelles, placées au rebord des fenêtres. — On entend au loin sonner l’enclume des forges et les marteaux, parfois le tocsin des cloches d’églises, ou des coups de feu très éloignés. — Des gens du peuple et des bourgeois travaillent à une barricade de tonneaux, de bois et de pierres, au détour de la rue, sous la fenêtre de Lucile.
+La nuit du lundi 13 au mardi 14 juillet. — Deux à trois heures du matin.
+Une rue de Paris, au faubourg Saint-Antoine. — Au fond se dresse, au-dessus des maisons, la masse énorme et noire de la Bastille, dont les tours, que la nuit enveloppe, surgissent peu à peu sur le ciel, à mesure que l’aube approche. — A gauche, au premier plan, on voit l’intérieur d’une salle basse de plafond, et mal éclairée, sorte de café pauvre, où se rassemblent les patriotes. (1) — Au fond, et à un tournant de la rue, la maison de Lucile. Un volubilis s’enroule à l’appui du balcon, et grimpe le long du mur. — Point de réverbères. La rue est éclairée par des chandelles, placées au rebord des fenêtres. — On entend au loin sonner l’enclume des forges et les marteaux, parfois le tocsin des cloches d’églises, ou des coups de feu très éloignés. — Des gens du peuple et des bourgeois travaillent à une barricade de tonneaux, de bois et de pierres, au détour de la rue, sous la fenêtre de Lucile.
 
 UN MAÇON
 
@@ -1936,7 +1935,7 @@ UN OUVRIER, chargé de son lit
 
 Tiens, mets cela. C’est mon lit.
 
-> (1) Cette disposition est supprimée à la représentation, où la scène des députés et des bourgeois (Robespierre, Desmoulins, Cloots, Fauchet, Hulin) est remplacée par la scène de l’homme du peuple en faction. — *Voir les Variantes, à la fin de la pièce.*
+(1) Cette disposition est supprimée à la représentation, où la scène des députés et des bourgeois (Robespierre, Desmoulins, Cloots, Fauchet, Hulin) est remplacée par la scène de l’homme du peuple en faction. — *Voir les Variantes, à la fin de la pièce.*
 
 [p. 86] LE MAÇON
 
@@ -2046,7 +2045,7 @@ LE PREMIER OUVRIER, se relevant
 
 Je vas toujours voir dans la cave. Viens-tu avec moi, Camuset?
 
-> Ils entrent tous deux dans une maison.
+Ils entrent tous deux dans une maison.
 
 LE MENUISIER, riant
 
@@ -2192,7 +2191,7 @@ UN AUTRE GUEUX, un peu aviné
 
 De l’argent, j’en ai, moi, tant que tu veux.
 
-> Il sort une poignée d’argent.
+Il sort une poignée d’argent.
 
 PREMIER GUEUX
 
@@ -2240,7 +2239,7 @@ CAMILLE DESMOULINS, entrant comme toujours, le nez au vent, flânant et distrait
 
 Tu en seras quitte pour un coup de brosse.
 
-> Ils rient et se remettent au travail.
+Ils rient et se remettent au travail.
 
 LE PEUPLE
 
@@ -2258,7 +2257,7 @@ DESMOULINS, gaiement, prenant une pioche
 
 Je sais aussi travailler.
 
-> Du sommet de la barricade, où il monte, il peut toucher la fenêtre de la chambre. A l’intérieur de la chambre, on voit passer une lumière. Desmoulins regarde.
+Du sommet de la barricade, où il monte, il peut toucher la fenêtre de la chambre. A l’intérieur de la chambre, on voit passer une lumière. Desmoulins regarde.
 
 Elle est là.
 
@@ -2274,7 +2273,7 @@ LE MENUISIER
 
 Tout ceci nous apprend, mes amis, qu’il ne faut compter que sur nous. Il y a longtemps que je sais cela.
 
-> Pendant ce temps, Camille frappe doucement du doigt la vitre, en murmurant : « Lucile ». — La lumière s’éteint. La fenêtre s’ouvre. Le minois de Lucile paraît, avec ses dents qui sourient. — Ils mettent tous deux un doigt sur leur bouche, pour s’avertir de se taire et de prendre bien garde. Ils se parlent par signes amoureux et amusés. Chaque fois que les travailleurs de la barricade relèvent la tête de leur côté, Lucile referme vite la fenêtre entr’ouverte. Deux ouvriers l’aperçoivent pourtant.
+Pendant ce temps, Camille frappe doucement du doigt la vitre, en murmurant : « Lucile ». — La lumière s’éteint. La fenêtre s’ouvre. Le minois de Lucile paraît, avec ses dents qui sourient. — Ils mettent tous deux un doigt sur leur bouche, pour s’avertir de se taire et de prendre bien garde. Ils se parlent par signes amoureux et amusés. Chaque fois que les travailleurs de la barricade relèvent la tête de leur côté, Lucile referme vite la fenêtre entr’ouverte. Deux ouvriers l’aperçoivent pourtant.
 
 UN OUVRIER, montrant Desmoulins
 
@@ -2288,7 +2287,7 @@ PREMIER OUVRIER
 
 Il ne s’en battra que mieux. Le coq défend sa poule.
 
-> Ils continuent de travailler, tout en jetant de temps en temps un regard curieux et bon enfant au petit manège des deux amants ; mais c’est avec des précautions touchantes, pour ne pas les gêner.
+Ils continuent de travailler, tout en jetant de temps en temps un regard curieux et bon enfant au petit manège des deux amants ; mais c’est avec des précautions touchantes, pour ne pas les gêner.
 
 LUCILE, à voix basse
 
@@ -2298,7 +2297,7 @@ DESMOULINS
 
 [p. 97] Un fort pour vous défendre.
 
-> Ils se regardent avec des yeux riants et amoureux, sans parler.
+Ils se regardent avec des yeux riants et amoureux, sans parler.
 
 LUCILE
 
@@ -2310,14 +2309,14 @@ Encore un peu.
 
 LUCILE
 
-Plus tard. Quand tout le monde sera couché, et 2e
+Plus tard. Quand tout le monde sera couché, et
 qu’ils seront partis. Même jeu.
 
 LUCILE, prêtant l’oreille aux bruits de la maison
 
 On m’appelle. Attendez-moi.
 
-> Elle lui envoie un baiser et disparaît. — Dans ce petit dialogue, les mots n’ont de prix que celui que leur donnent les regards et les sourires des amants.
+Elle lui envoie un baiser et disparaît. — Dans ce petit dialogue, les mots n’ont de prix que celui que leur donnent les regards et les sourires des amants.
 
 LE MAÇON, regardant la barricade
 
@@ -2400,7 +2399,7 @@ GONCHON, avec aplomb
 
 J’ai dit qu’on n’y toucherait pas ; et personne n’y touchera. Pas de réplique!
 
-> Les travailleurs de la barricade se dispersent, Desmoulins s’attarde.
+Les travailleurs de la barricade se dispersent, Desmoulins s’attarde.
 
 GONCHON
 
@@ -2484,9 +2483,8 @@ DESMOULINS, fat
 
 [p. 103] Admire, mon ami, le pouvoir de l’éloquence.
 
-> Robespierre le regarde, sourit amèrement, soupire, et le suit sans parler.
->
-> Ils entrent dans la maison. (1) On aperçoit Hulin, l’abbé Fauchet, Cloots, et quelques autres, bourgeois et petits bourgeois, attablés ou debout, buvant, fumant et discutant.
+Robespierre le regarde, sourit amèrement, soupire, et le suit sans parler.
+Ils entrent dans la maison. (1) On aperçoit Hulin, l’abbé Fauchet, Cloots, et quelques autres, bourgeois et petits bourgeois, attablés ou debout, buvant, fumant et discutant.
 
 L’ABBÉ FAUCHET, allant au devant de Robespierre
 
@@ -2860,7 +2858,8 @@ Tu ne m’as pas offensé. Personne ne sait mieux que moi ce qu’est un chef mi
 
 LE PEUPLE ET LES SOLDATS, *en proie à une ivresse d’amour et d’enthousiasme fraternel, pleure, s’embrasse, et rit, en criant*
 
-Oui ! pour vous ! pour vous ! pour nos frères du peuple ! pour nos frères soldats ! pour tous ceux qui [p. 120] souffrent ! pour tous les opprimés ! pour tous les hommes !
+Oui ! pour vous ! pour vous ! pour nos frères du peuple ! pour nos frères soldats ! pour tous ceux qui (1) Paroles de Hoche.
+[p. 120] souffrent ! pour tous les opprimés ! pour tous les hommes !
 
 *Ces exclamations se croisent en désordre, de tous les côtés à la fois, du peuple, des soldats, de la rue, des fenêtres, des balcons, chargés de femmes et d’enfants, de la maison de gauche, à la fenêtre de laquelle se pressent Desmoulins, Hulin, Fauchet, Cloots, Robespierre.*
 
@@ -2989,9 +2988,7 @@ Met en péril ta vie, et non pas ton honneur ;
 Regarde le malheur de Brute et de Cassie :
 La splendeur de leur nom en est-elle obscurcie ?
 Sont-ils morts tout entiers avec leurs grands desseins ?
-Ne les compte-t-on plus pour les derniers Romains ?
-
-* * *
+Ne les compte-t-on plus pour les derniers Romains?
 
 Va marcher sur leurs pas où l’honneur te convie !
 
@@ -3222,7 +3219,7 @@ Hourrah ! Voyez le jour, le jour nouveau, l’aurore de la Liberté !
 [p. 135] JULIE, *qui s’est tenue jusque-là sur l’épaule de Hoche, toute riante, excitée, et muette, un doigt dans sa bouche, se met à chanter d’une voix fluette une ronde nationale du temps.*
 
 > Liberté, dans ce beau jour
-> Viens remplir notre âme...
+Viens remplir notre âme...
 
 HOCHE, *riant*
 
@@ -3900,7 +3897,7 @@ Raconte.
 
 JULIE
 
-Maman habite rue Saint-Antoine, près d’ici. Les voitures qui vont à la prison passent, la nuit, devant notre maison. Je me lève souvent pour voir. Oh ! je les vois presque tous. Quelquefois pourtant, je n’ai pas pu, parce que je dormais, et quand je me réveillais, la voiture était passée.
+Maman habite rue Saint-Antoine, près d’ici. Les voitures qui vont à la prison passent, la nuit, devant notre maison. Je me lève souvent pour voir. Oh ! je les vois presque tous. Quelquefois pourtant, je n’ai pas pu, parce que je dormais, et quand je me réveillai, la voiture était passée.
 
 BÉQUART
 
@@ -4568,9 +4565,11 @@ Peut-être bien.
 
 *Il s’assied sur un tambour et allume sa pipe.*
 
-[p. 185] Damnée chaleur ! Est-ce qu’on ne pourrait pas boire ?
+[p. 185] LES SUISSES, s'épongeant le front
 
-> Un Suisse va chercher à la cantine une cruche qu’ils se passent. — Les Suisses sont groupés à gauche, près de leur officier, indifférents, ennuyés. — Les Invalides à droite, autour du canon où s’appuie Vintimille, suivant des yeux avec respect tous ses mouvements. Béquart tient l’encrier. Vintimille lui lit à voix basse ce qu’il vient d’écrire. Béquart approuve de la tête. Ses camarades, à côté de lui, se redisent les mots, et hochent aussi de la tête.
+Damnée chaleur ! Est-ce qu’on ne pourrait pas boire ?
+
+Un Suisse va chercher à la cantine une cruche qu’ils se passent. — Les Suisses sont groupés à gauche, près de leur officier, indifférents, ennuyés. — Les Invalides à droite, autour du canon où s’appuie Vintimille, suivant des yeux avec respect tous ses mouvements. Béquart tient l’encrier. Vintimille lui lit à voix basse ce qu’il vient d’écrire. Béquart approuve de la tête. Ses camarades, à côté de lui, se redisent les mots, et hochent aussi de la tête.
 
 LES INVALIDES, entre eux, avec un mélange d’ironie et de contentement
 
@@ -4596,7 +4595,7 @@ VINTIMILLE
 
 Le difficile n’est pas d’écrire, c’est de se faire lire par eux.
 
-> Les Invalides qui s’approchent de la porte sont accueillis par des coups de fusil.
+Les Invalides qui s’approchent de la porte sont accueillis par des coups de fusil.
 
 LES INVALIDES
 
@@ -4622,7 +4621,7 @@ INVALIDES, montrant le peuple
 
 Pour les sauver, parbleu ! — Entre eux, avec mépris. Ils ne comprennent rien.
 
-> Béquart va vers la porte.
+Béquart va vers la porte.
 
 INVALIDES, à Béquart
 
@@ -4640,7 +4639,7 @@ Hissez le drapeau blanc !
 
 Eh ! là haut ! le drapeau !
 
-> La porte s’ouvre. Béquart monte vers l’échancrure du mur, à droite du pont-levis.
+La porte s’ouvre. Béquart monte vers l’échancrure du mur, à droite du pont-levis.
 
 BÉQUART, agite les bras, et crie
 
@@ -4680,13 +4679,13 @@ BÉQUART, se redressant
 
 C’est fait… — Regardant le peuple. Salauds ! — Il lève les bras et crie : Vive la nation !
 
-> Il tombe en arrière.
+Il tombe en arrière.
 
 LES INVALIDES
 
 Ah ! les bougres ! ils l’ont tué !
 
-> Deux d’entre eux vont chercher le corps et le rapportent au milieu du théâtre ; ils le déposent aux pieds de Vintimille, assis et impassible.
+Deux d’entre eux vont chercher le corps et le rapportent au milieu du théâtre ; ils le déposent aux pieds de Vintimille, assis et impassible.
 
 VINTIMILLE, regardant Béquart mort, avec un mélange d’ironie et de sympathie
 
@@ -4696,7 +4695,7 @@ LES INVALIDES, prêtant l’oreille
 
 Écoutez !
 
-> On entend crier du dehors, et les Invalides répètent
+On entend crier du dehors, et les Invalides répètent
 
 La capitulation est acceptée !
 
@@ -4712,13 +4711,13 @@ VINTIMILLE, haussant les épaules
 
 Allons. Je prendrai donc sa place jusqu’au bout. — A lui-même, ironique, un peu amer. Je ne me doutais pas que j’aurais un jour l’honneur de faire tomber, avec les quatre siècles de ces murailles, la royauté de France aux mains des avocats. Voilà une belle tâche. Faquin de sort ! Peuh ! — Rien n’est rien, tout est indifférent, tout passe, tout finit. Il ne s’agit que de n’être point dupe, et de mépriser les choses et soi-même. La mort arrange tout. Adieu vat ! — Nous allons leur servir un peu de comédie, un grand air pour finir. — Haut. A vos rangs ! Formez la haie !
 
-> La garnison se range dans la cour, les Invalides à droite, les Suisses à gauche. Le plus grand ordre. De Flue, debout. Vintimille se lève, appuyé sur sa canne.
+La garnison se range dans la cour, les Invalides à droite, les Suisses à gauche. Le plus grand ordre. De Flue, debout. Vintimille se lève, appuyé sur sa canne.
 
-La crosse en l’air ! — Messieurs, je dois vous avertir que, malgré mes précautions, il y aura peut-être des surprises, quand l’ennemi sera entré. Vous savez que ce n’est pas une armée disciplinée. Mais s’ils manquent aux convenances, ce n’est qu’une raison de plus pour que nous y restions fidèles. — Messieurs les Suisses, au nom du Roi, je vous remercie de votre obéissance. Vous y avez plus de va
+La crosse en l’air ! — Messieurs, je dois vous avertir que, malgré mes précautions, il y aura peut-être des surprises, quand l’ennemi sera entré. Vous savez que ce n’est pas une armée disciplinée. Mais s’ils manquent aux convenances, ce n’est qu’une raison de plus pour que nous y restions fidèles. — Messieurs les Suisses, au nom du Roi, je vous remercie de votre obéissance. Vous y avez plus de
 
 [p. 190] mérite que les autres. Tournant la tête vers les Invalides, souriant légèrement. Quant à vous, nous nous comprenons.
 
-> Murmure approbatif des Invalides.
+Murmure approbatif des Invalides.
 
 DE FLUE, flegmatique
 
@@ -4742,7 +4741,7 @@ L’INVALIDE, avec chaleur
 
 Nous ne sommes pas battus ! — Jamais ils n’auraient pris la Bastille, si nous n’avions voulu qu’ils la prissent.
 
-> Ses compagnons l’approuvent.
+Ses compagnons l’approuvent.
 
 VINTIMILLE, même jeu
 
@@ -4762,7 +4761,7 @@ VINTIMILLE, méprisant
 
 Voici donc le nouveau Roi !
 
-> Le pont-levis est baissé. — Une clameur formidable éclate. Une marée humaine se rue à l’ouverture de la porte, têtes fourmillantes et hurlantes, hommes et femmes avec des fusils, des piques et des haches. Au premier rang, Gonchon, poussé, agite un sabre et crie. — Hoche et Hulin se débattent en vain pour les calmer. — Des cris de mort et de victoire.
+Le pont-levis est baissé. — Une clameur formidable éclate. Une marée humaine se rue à l’ouverture de la porte, têtes fourmillantes et hurlantes, hommes et femmes avec des fusils, des piques et des haches. Au premier rang, Gonchon, poussé, agite un sabre et crie. — Hoche et Hulin se débattent en vain pour les calmer. — Des cris de mort et de victoire.
 
 VINTIMILLE, se découvre
 
@@ -4784,7 +4783,7 @@ Vive la Liberté ! — Ils se débarrassent de leurs fusils, et se jettent dans 
 
 Eh ! pauvre raison humaine, comme tu es peu solide ! — Adieu, monsieur de Vintimille. — Il brise son épée.
 
-> Gonchon, égaré, hors de lui, poussé par le peuple, — la vieille fruitière, — et une tourbe de furieux se jettent sur Vintimille, de Flue, et leurs soldats, les enveloppent, les entraînent, les repoussent hors de la scène, avec des cris sauvages.
+Gonchon, égaré, hors de lui, poussé par le peuple, — la vieille fruitière, — et une tourbe de furieux se jettent sur Vintimille, de Flue, et leurs soldats, les enveloppent, les entraînent, les repoussent hors de la scène, avec des cris sauvages.
 
 GONCHON
 
@@ -4798,7 +4797,7 @@ LE PEUPLE
 
 Ces canailles de Suisses ! — Et ceux-ci, je les reconnais ! Le régiment des éclopés ! — Ha ! l’ennemi ! Tue-les ! — Ils ont tiré sur nous !
 
-> Hoche et Hulin, qui veulent arrêter la foule, sont balayés par elle, et violemment jetés contre un mur. (1)
+Hoche et Hulin, qui veulent arrêter la foule, sont balayés par elle, et violemment jetés contre un mur. (1)
 
 HOCHE
 
@@ -4983,7 +4982,7 @@ LE PEUPLE
 
 Tu es notre petite Liberté !
 
-> Ils tendent les bras vers elle. Les femmes lui envoient des baisers. Elle ferme les yeux, sourit, et tremble.
+Ils tendent les bras vers elle. Les femmes lui envoient des baisers. Elle ferme les yeux, sourit, et tremble.
 
 HOCHE, frappant sur l’épaule de Hulin, qui partage l’émotion de la foule
 
@@ -5015,7 +5014,7 @@ LE PEUPLE, éclatant de joie et d’orgueil, agitant des rameaux verts, paré de
 
 Libres ! Le ciel est libre !
 
-> Le soleil couchant pénètre par l’ouverture du pont-levis, et baigne de ses rayons pourpres la cour de la Bastille, la foule avec les rameaux verts, et la petite Liberté.
+Le soleil couchant pénètre par l’ouverture du pont-levis, et baigne de ses rayons pourpres la cour de la Bastille, la foule avec les rameaux verts, et la petite Liberté.
 
 HOCHE
 
@@ -5059,9 +5058,9 @@ Nous paierons.
 
 LE PEUPLE, enthousiaste
 
-Nous paierons !
+« Nous paierons !
 
-> Des rondes s’organisent autour de la Liberté. Musique.
+Des rondes s’organisent autour de la Liberté. Musique.
 
 LA CONTAT, au public
 
@@ -5083,7 +5082,7 @@ HOCHE, le sabre à la main, monte sur un gradin, au pied de la niche où se tien
 
 Sois tranquille, Liberté, à l’abri de nos bras ! Nous te tenons. Malheur à qui te touche ! Tu es à nous, nous sommes à toi. Tout ce qui est à nous est à toi. A toi, ces dépouilles, ces trophées !
 
-> Les femmes jettent des fleurs à la Liberté. Les hommes inclinent devant elle leurs piques, leurs bannières, leurs rameaux verts, les trophées de la Bastille.
+Les femmes jettent des fleurs à la Liberté. Les hommes inclinent devant elle leurs piques, leurs bannières, leurs rameaux verts, les trophées de la Bastille.
 
 Mais ce n’est pas assez : nous te ferons un immortel [p. 202] triomphe. Fille du peuple de Paris, tes yeux clairs rayonneront pour les peuples asservis. Nous allons promener à travers l’univers le niveau redoutable de l’Égalité. Nous conduirons ton char, au milieu des batailles, par le sabre, par le canon, vers l’Amour, vers la Fraternité du genre humain. — Frères ! tous frères ! tous libres ! — Allons délivrer le monde !
 
@@ -5115,7 +5114,7 @@ HULIN
 
 Avec eux, naturellement.
 
-> Ils rient et vont se mettre à la tête du peuple. — Tout à coup, la vieille marchande arrive en battant du tambour.
+Ils rient et vont se mettre à la tête du peuple. — Tout à coup, la vieille marchande arrive en battant du tambour.
 
 LE PEUPLE
 
@@ -5135,13 +5134,13 @@ UN HOMME DU PEUPLE
 
 Chapeaux bas !
 
-> Il se découvre. Tous l’imitent. La foule chuchote, — et se tait.
+Il se découvre. Tous l’imitent. La foule chuchote, — et se tait.
 
 L’HOMME DU PEUPLE, à mi-voix
 
 En avant.
 
-> Roulement lugubre de tambour. Le peuple se met en marche. — Silence.
+Roulement lugubre de tambour. Le peuple se met en marche. — Silence.
 
 ## [p. 207] ACTE II
 
@@ -5163,13 +5162,13 @@ ROBESPIERRE
 
 Viens avec moi, Camille. Nos amis se réunissent cette nuit, dans cette maison.
 
-> Il montre la maison de gauche, au premier plan.
+Il montre la maison de gauche, au premier plan.
 
 DESMOULINS, à part
 
 D’ici, je verrai la fenêtre de Lucile.
 
-> Ils s’approchent de la maison, à la porte de laquelle, dans un renfoncement obscur, un homme en chemise, jambes nues, un fusil sur l’épaule, fumant sa pipe, monte la garde.
+Ils s’approchent de la maison, à la porte de laquelle, dans un renfoncement obscur, un homme en chemise, jambes nues, un fusil sur l’épaule, fumant sa pipe, monte la garde.
 
 L’HOMME EN FACTION
 
@@ -5211,7 +5210,7 @@ DESMOULINS, fat
 
 Admire, mon ami, le pouvoir de l’éloquence.
 
-> Robespierre le regarde, sourit amèrement, soupire, et le suit sans parler.
+Robespierre le regarde, sourit amèrement, soupire, et le suit sans parler.
 
 GONCHON, s’approchant de l’homme en faction
 
@@ -5251,7 +5250,7 @@ GONCHON
 
 C’est bon. Pas de querelles. — Je ne perdrai pas mon temps à me colleter avec un ivrogne. Cuve ton vin, soûlard. — Et nous, continuons notre ronde. — Ah ! les gueux ! on n’en viendra jamais à bout ! On a beau avoir l’œil ouvert ; les barricades sortent de terre, comme des champignons ; et toutes les rues sont pleines de ces fainéants, qui ne pensent qu’à se battre. Si on les laissait faire, morbleu ! il n’y aurait plus de roi demain.
 
-> Il sort avec ses hommes.
+Il sort avec ses hommes.
 
 L’HOMME EN FACTION
 
@@ -6018,7 +6017,8 @@ La fleur de liberté est éclose dans la prison du monde. Ton rameau vert, ô pe
 
 #### LA CONTAT, *au public*
 
-Frères, chantez avec nous ! Notre fête est votre fête. Ce n’est pas le souvenir d’une heure fugitive, ce n’est pas l’image vaine d’une action passée : c’est notre commune victoire, c’est votre délivrance ! Nous avons brisé [p. 239] les murailles des êtres. Les âmes ne sont plus qu’une âme. Les siècles ne sont qu’un siècle, la vaste plaine du Temps, où s’épand largement le flot libre et joyeux de l’Ame universelle. Rire, rire, amour ! Amis, aimons-nous et rions ! La Joie est avec nous. Joie d’être un avec tous, joie d’aimer avec tous, joie de souffrir avec tous ! Donnons-nous la main ! Formons des danses fraternelles ! Chante, car c’est ta fête, ô peuple de Paris !
+Frères, chantez avec nous ! Notre fête est votre fête. Ce n’est pas le souvenir d’une heure fugitive, ce n’est pas l’image vaine d’une action passée : c’est notre commune victoire, c’est votre délivrance ! Nous avons brisé (1) Voir la note de la fin,
+[p. 239] les murailles des êtres. Les âmes ne sont plus qu’une âme. Les siècles ne sont qu’un siècle, la vaste plaine du Temps, où s’épand largement le flot libre et joyeux de l’Ame universelle. Rire, rire, amour ! Amis, aimons-nous et rions ! La Joie est avec nous. Joie d’être un avec tous, joie d’aimer avec tous, joie de souffrir avec tous ! Donnons-nous la main ! Formons des danses fraternelles ! Chante, car c’est ta fête, ô peuple de Paris !
 
 > *Air chanté dans la salle.*
 
@@ -6049,7 +6049,7 @@ Mais ce n’est pas assez : nous te ferons un immortel triomphe. Fille du peuple
 
 C’est ici, comme le titre l’indique, une fête populaire, la fête du Peuple d’hier et d’aujourd’hui, du Peuple éternel. Pour qu’elle prît tout son sens, il faudrait que le public lui-même y participât, qu’il se donnât à lui-même le spectacle de son triomphe, qu’il se mêlât aux chants et aux danses de la fin.
 
-L’objet de ce tableau est justement de réaliser l’union du public et de l’œuvre, de jeter un pont entre la salle et la scène, de faire d’une action dramatique réellement une action. Le drame s’adresse soudain directement au peuple. Desmoulins, la Contat, Marat, Hoche l’appellent. Mais ce n’est pas assez, la parole ne suffit plus. Il faut, pour donner à l’œuvre, son couronnement logique, et au fait historique sa portée universelle, l’entrée en scène d’une puissance nouvelle : la Musique, la force tyrannique des sons, qui remue les lourdes foules passives ; cette illusion magique, qui supprime le Temps, et donne à ce qu’elle touche un caractère absolu.
+L’objet de ce tableau est justement de réaliser l’union du public et de l’œuvre, de jeter un pont entre la salle et la scène, de faire d’une action dramatique réellement une action. Le drame s’adresse soudain directement au peuple. Desmoulins, la Contat, Marat, Hoche l’appellent. Mais ce n’est pas assez, et la parole ne suffit plus. Il faut, pour donner à l’œuvre, son couronnement logique, et au fait historique sa portée universelle, l’entrée en scène d’une puissance nouvelle : la Musique, la force tyrannique des sons, qui remue les lourdes foules passives ; cette illusion magique, qui supprime le Temps, et donne à ce qu’elle touche un caractère absolu.
 
 La musique doit être ici le fond de la fresque, la trame des paroles. Pas un instant elle ne doit se taire, — tantôt forte et distincte, tantôt douce et voilée. Son office est de préciser le sens héroïque de la fête, et de combler les silences qu’une foule de théâtre ne peut jamais réussir à remplir complètement, qui s’ouvrent malgré tout au milieu de ses cris, et qui détruisent l’illusion de la vie continue. Il n’est pas nécessaire que le public saisisse tous les mots de la foule, pas plus que toutes les notes de l’orchestre et des chœurs ; il faut qu’il ait seulement l’impression d’une kermesse exubérante et triomphante.
 
@@ -6065,7 +6065,7 @@ Voici la disposition nouvelle de l’orchestre et des chœurs, telle que je l’
 
 3° La reprise, ou la seconde partie, de cet air serait chantée, après l’hymne de la Contat, par une ou plusieurs voix *dans la salle* (aux étages supérieurs du théâtre) ;
 
-4° La troisième partie de l’air, après le discours de Hoche, serait reprise par les chœurs sur la scène et par des voix disséminées *à tous les étages de la salle, par des groupes de voix, de petits chœurs, encadrant le public, et le forçant moralement, physiquement, à chanter l’hymne avec eux.* — Si ce public est composé, seulement pour une partie, d’hommes du peuple et de jeunes gens qui sentent pour leur compte les passions de la Révolution, je réponds qu’il chantera ;
+4° La troisième partie de l’air, après le discours de Hoche, serait reprise par les chœurs sur la scène et par des voix (1) Ces thèmes musicaux peuvent être ramenés à trois types principaux: 1° Au lever du rideau. — un chœur à plusieurs parties avec orchestre, dans le style de Vllymne du li Juillet de Gossec. Le caractère de l'époque historique y est encore gardé. C'est le style classique, mesuré, l'héroïsme cornélien; 2° A l'arrivée de la petite Julie, — rondes et danses dans le style de la fin du dix-huitième siècle (Hajdn et Moznrt), — mais qui s'animent, s'exaltent et s'achèvent (comme déjà le premier thème) dans un style d'une vie plus libre et plus moderne; 3° Avec les hymnes à la Liberté, — soutenant et rythmant la parole, — une sorte de marche frémissante, héroïque, haletante, lançant des mondes à la charge, dans le style de la marche en si bémol de la dernière partie de la Symphonie avec Chœurs. disséminées *à tous les étages de la salle, par des groupes de voix, de petits chœurs, encadrant le public, et le forçant moralement, physiquement, à chanter l’hymne avec eux.* — Si ce public est composé, seulement pour une partie, d’hommes du peuple et de jeunes gens qui sentent pour leur compte les passions de la Révolution, je réponds qu’il chantera ;
 
 5° Enfin, se joignant aux chœurs, — annoncées dès les premières paroles de Hoche à la petite Liberté, — éclatant de tous les points de la scène et du théâtre, au baisser du rideau, — des sonneries de trompettes ; — et aussi des danses, des rondes, le tumulte d’un peuple et d’une armée.
 

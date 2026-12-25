@@ -112,27 +112,26 @@ peut consulter, — provisoirement, — la petite table
 analytique très sommaire que nous avons publiée en fin
 de ce cahier index.
 
-Arnold Scherer naquit le 17 août 1853; il mourut à ne
+Arnold Scherer naquit le 17 août 1853; il mourut à
 Menton le 8 janvier 1873. Les extraits de journal qu'on
 va lire furent donc écrits par un garçon de dix-sept:
-ans. Pour tout autre, ces dates seraient une excuse. #8
-Elles ne font, ici, que souligner une maturité précoce ‘AR
+ans. Pour tout autre, ces dates seraient une excuse.
+Elles ne font, ici, que souligner une maturité précoce
 et, en quelque sorte, inquiétante. Il paraît certain, en à SE
 ; effet, que les émotions de l'année terrible, dont vibra ne.
 ; cet enfant exalté, déterminèrent la maladie qui, deux
 ans plus tard, l''emporta. Il était fait pour les ressentir
 dans toute leur force et leur étendue. Élevé dans un
 milieu austère, où les seules passions régnantes étaient
-la pensée et l'étude, il s'était préparé par l'histoire au 5 Je
+la pensée et l'étude, il s'était préparé par l'histoire au
 sens de la chose publique. IL y avait en lui un orateur,
 un poète et un écrivain. Il révéla ces facultés pendant. »
-l'invasion elle-même, devant les enfants de l'école ASUS
-primaire de Versailles, qu'il entretint de Jeanne d'Arc, VIS
-et dans une modeste feuille locale où il fit ses débuts de nn.
-journaliste. Le reste de son temps se passait aux ambu- ‘ris
-à lances et dans la rue. Il écrivait, en rentrant chez lui,
+l'invasion elle-même, devant les enfants de l'école
+primaire de Versailles, qu'il entretint de Jeanne d'Arc,
+et dans une modeste feuille locale où il fit ses débuts de
+journaliste. Le reste de son temps se passait aux ambulances et dans la rue. Il écrivait, en rentrant chez lui,
 ses impressions dans ces notes. Minutes de fièvre qui
-1 mürissent, qui vieillissent plus que des années! La com- 118 à
+mûrissent, qui vieillissent plus que des années! La com- 118 à
 . motion qu'Arnold en garda, j'en trouve la trace en des
 
 papiers trop intimes pour être imprimés, dont je détache
@@ -142,7 +141,7 @@ Je suis très ambitieux, écrit-il en février 1872. Ma pensée
 entière, la voici (et je n'ose songer au cas où elle ne serait
 pas réalisée). Je compte être un jour, vers ma quarantième
 
-: année, un ministre influent dans mon pays. Je serai au
+année, un ministre influent dans mon pays. Je serai au
 pouvoir le représentant d'un système large et grandement
 conçu, dont je poursuivrai la réalisation avec vigueur et
 persévérance. Mon idée, c'est l'extirpation, la ruine graduelle
@@ -180,35 +179,35 @@ _mutilation, on sent animés d'un beau rythme. Elle
 évoque ces vers de Sully-Prudhomme, ces vers poignants
 de l'homme d'étude aux conscrits tombés sur le champ VAS
 : de bataille:
-Nous lutterons aussi, nous qui sommes restés, à
+Nous lutterons aussi, nous qui sommes restés,
 O fils des paysans vainement économes!.…
 Et peut-être aurons-nous nos blessés et nos morts.
-- De ces morts fut Arnold Scherer. Il mérite qu'une: METRE
-main pieuse grave son nom sur un petit livre, comme DEA
+De ces morts fut Arnold Scherer. Il mérite qu'une: METRE
+main pieuse grave son nom sur un petit livre, comme
 sur une urne funéraire. Puisse-t-elle arrêter le pas- 14 )
 
 Discours de M. Ernest Bersot
-RER. prononcé sur la tombe d'Arnold Scherer à
+RER. prononcé sur la tombe d'Arnold Scherer
 le 17 janvier 1873, à Versailles
 Arnold Scherer a désiré qu'un ami de la famille
-quelques mots sur sa tombe; il nommé; je viens.…
-- selon son désir. Quelque pénible que soit ce devoir, je A ne
-le remercie d'avoir pensé que je l'accepterais, et que à
+dit quelques mots sur sa tombe; il m'a nommé; je viens.…
+- selon son désir. Quelque pénible que soit ce devoir, je
+le remercie d'avoir pensé que je l'accepterais, et que
 douze années où nous avons vécu si familièrement
-ensemble ont créé entre nous une affection sur laquelle, +40
-vivant ou mort, il pouvait compter. De:
+ensemble ont créé entre nous une affection sur laquelle,
+vivant ou mort, il pouvait compter.
 Il était né le 17 août 1853; il n'avait pas encore
-à vingt ans. Qui ne connaissait, dans la ville et à l'École
-je de Droit, ce grand jeune homme à la figure charmante, À
+vingt ans. Qui ne connaissait, dans la ville et à l'École
+je de Droit, ce grand jeune homme à la figure charmante,
 à la physionomie franche et fière, avec des yeux où. ‘en
-éclataient l'intelligence et l'esprit? Ce que nous savons, @>.
+éclataient l'intelligence et l'esprit? Ce que nous savons,
 nous qui l'avons connu de plus près, c'est que dans ce
 Jeune homme il y avait un homme, capable de bien:
 porter un beau nom. Il était fait pour la vie politique
-il en avait l'instinct et les facultés; il préparait par
+il en avait l'instinct et les facultés; il s'y préparait par
 de fortes lectures, car il n'entendait pas la prendre
 médiocrement. Il fit son modeste début d'orateur pendant l'invasion, devant les enfants de l'école primaire
-de Sèvres, interrompu de temps en temps par le bruit 4 A
+de Sèvres, interrompu de temps en temps par le bruit
 des batteries voisines; il leur parla et très bien de ‘ji
 
 discours de M. Ernest Bersot
@@ -226,9 +225,7 @@ place dans ce jeune homme bien né pour tous les goûts
 élevés qui vont si bien à cet âge: il était amoureux de
 la littérature et surtout de la poésie, dont l'éclat
 l'éblouissait; il nous lisait ses poètes favoris, et les
-accents de cette lecture nous donnaient comme la vibra-
-
-; tion de cette âme naïve.
+accents de cette lecture nous donnaient comme la vibration de cette âme naïve.
 
 Elle s'épanouissait sans contrainte; personne n'a été
 élevé plus librement qu'Arnold: il avait près de lui le
@@ -245,9 +242,9 @@ d'une liberté qui lui était familière, et il avait, pour
 se maintenir, les bonnes passions, qui préservent des
 mauvaises.
 
-Il aurait fallu à cette âme ardente, au moment où LA
-- s'opérait le travail dangereux de la croissance physique,
-un régime de calme, d'apaisement, que les événements:#4
+Il aurait fallu à cette âme ardente, au moment où
+s'opérait le travail dangereux de la croissance physique,
+un régime de calme, d'apaisement, que les événements
 ne lui donnèrent pas. En quelques mois ce furent les
 luttes électorales de 1869, les promesses du 2 janvier,
 le plébiscite, la guerre, la dispersion des familles.
@@ -258,33 +255,30 @@ le canon du 19 septembre, et qui, courant au bruit, ont Le
 ou pour la première fois l'affreux ouvrage de la
 guerre; ils étaient pris, de ce moment, d'une pitié
 insatiable pour les maux que les hommes se font dans
-leurs jeux cruels. Arnold pressait pour qu'on le laissât De
+leurs jeux cruels. Arnold pressait pour qu'on le laissât
 aller dans les ambulances, au plus loin: les bonnes
 volontés qui se proposaient de toutes parts rendaient la
 sienne inutile; je lui offris, et il l'accepta avec joie, un
-moyen de servir. La Société internationale était sur (EU
-pied; M. Horace Delaroche, son président, me chargea à
+moyen de servir. La Société internationale était sur
+pied; M. Horace Delaroche, son président, me chargea
 de la correspondance avec les familles des blessés et
 des prisonniers; j'invitai Arnold à m'aider; il me
 remercia avec effusion et se mit à l'œuvre. Il était touchant de le voir, avec son frais visage, au lit des pâles
-blessés, se penchant sur leur bouche pour entendre leur #0
+blessés, se penchant sur leur bouche pour entendre leur
 nom, le nom de la ville ou du village où ils étaient nés,
 s'ils avaient encore un père ou une mère à qui ils vou-? miel
 laient écrire, et ce qu'il fallait leur écrire pour ne pas
 les inquiéter.
 Encore étaient-ce les meilleures heures, celles où on
 
-HAL agissait, où on était bon à quelqu'un. Au sortir des À
-
-; ambulances, on retrouvait l'invasion dans les rues, dans
+agissait, où on était bon à quelqu'un. Au sortir des
+ambulances, on retrouvait l'invasion dans les rues, dans
 
 sa maison, les nouvelles contradictoires du reste de la
 
-France, les craintes, les espérances, les déceptions, jusqu'à la déception finale, dont nous touchons l'anniver-
+France, les craintes, les espérances, les déceptions, jusqu'à la déception finale, dont nous touchons l'anniversaire; on se reposa de la guerre étrangère par la
 
-(es saire; on se reposa de la guerre étrangère par la
-
-il guerre civile. A
+guerre civile.
 
 C'est souvent, hélas! un dur métier d'être Français
 
@@ -292,29 +286,27 @@ et d'aimer son pays. Arnold à pas résisté: la vie
 
 morale, trop intense, troublait le développement physique; il perdait l'appétit, le sommeil et les forces; il
 
-À languissait. Nous convinmes avec ses parents de le
+languissait. Nous convinmes avec ses parents de le
 
-4 ménager, de faire semblant de prendre légèrement ce
+ménager, de faire semblant de prendre légèrement ce
 
-2 qui se passait, pour le mettre à notre ton. Cependant
+qui se passait, pour le mettre à notre ton. Cependant
 
 on consultait les médecins, on essayait à deux reprises
 
-2 de l'air de la mer, qui une première fois lui rendit de
+de l'air de la mer, qui une première fois lui rendit de
 
-à la force, l'autre fois ne réussit point, et on essaya,
+la force, l'autre fois ne réussit point, et on essaya,
 
 comme dernier remède, du climat du Midi; mais cet air
 
-va même ne pouvait plus rien pour le sauver; il le ranima
+même ne pouvait plus rien pour le sauver; il le ranima
 
 un moment, et après l'endormit comme le voilà.
 
-a Je ne dirai pas ce que cette perte est pour quelques-
+Je ne dirai pas ce que cette perte est pour quelquesuns: je dirai certainement ce que pensent en ce moment
 
-uns: je dirai certainement ce que pensent en ce moment
-
-14 ceux qui ont connu Arnold. Quand on réfléchit aux
+ceux qui ont connu Arnold. Quand on réfléchit aux
 
 dons qu'il tenait de la nature, à la puissance du travail
 et d'une direction comme celle qu'il recevait, on se
@@ -325,60 +317,60 @@ de dix-neuf ans, ce que le pays aussi a peut-être perdu.
 
 Dieu seul le sait, car il sait seul quels fruits auraient
 
-ni donnés les fleurs de ce riche printemps.;
+donnés les fleurs de ce riche printemps.;
 
 Ayons confiance: tout n'a pas péri de ce noble enfant. - Le)
-Osons passer par delà les apparences. Non, la pure et à
-vive flamme qui a été assez forte pour dévorer ce corps #00
-nest pas éteinte; l'indestructible société de la famille et; va
-de l'amitié subsiste; la mort a beau nous envelopper de LA
+Osons passer par delà les apparences. Non, la pure et
+vive flamme qui a été assez forte pour dévorer ce corps
+n'est pas éteinte; l'indestructible société de la famille et; va
+de l'amitié subsiste; la mort a beau nous envelopper de
 sa nuit, ceux qui s'aiment et se cherchent sauront bien
 se retrouver.
-Adieu, Arnold. Blessés français, qui reposez dans ce À
+Adieu, Arnold. Blessés français, qui reposez dans ce
 cimetière, vous connaissez cet enfant; recevez-le, c'est
-un des vôtres, un blessé comme vous. Pour. vous, mes Li.
-bien chers amis, qui étiez réservés à une si cruelle a A
-épreuve, il n'y a pas de consolation à vous offrir, et RAS
-nous ne sommes tous venus que pour vous dire combien a ne
+un des vôtres, un blessé comme vous. Pour. vous, mes
+bien chers amis, qui étiez réservés à une si cruelle
+épreuve, il n'y a pas de consolation à vous offrir, et
+nous ne sommes tous venus que pour vous dire combien
 nous sommes touchés du coup qui vous frappe; pourtant
-écoutez notre prière. Lorsque vous serez tentés de vous a
-décourager, songez qu'Arnold est là qui vous supplie Dre
-de ne pas vous laisser abattre; songez qu'il y a encore ni
+écoutez notre prière. Lorsque vous serez tentés de vous
+décourager, songez qu'Arnold est là qui vous supplie
+de ne pas vous laisser abattre; songez qu'il y a encore
 autour de vous de fidèles amis, des parents qui partagent votre chagrin, qu'il vous reste des enfants et des
-petits-enfants, à qui vous devez donner le bonheur que 4: a
+petits-enfants, à qui vous devez donner le bonheur que
 vous n'avez plus; que vous vous restez l'un à l'autre;; nn.
-que vous, mon ami, vous appartenez aux affaires K.:
-publiques, que vous leur devez, avec votre part, la part pre.
-d'Arnold, et qu'il y a encore beaucoup à faire pour la ne
-vérité et la liberté. Vous avez tous les deux la douleur HA:
-généreuse qui se modère par peur de la douleur que À
-l'on sent près de soi; puissiez-vous étre récompensés de Ne
-votre bonté, et puisse la paix rentrer un jour dans vos ne
+que vous, mon ami, vous appartenez aux affaires
+publiques, que vous leur devez, avec votre part, la part
+d'Arnold, et qu'il y a encore beaucoup à faire pour la
+vérité et la liberté. Vous avez tous les deux la douleur
+généreuse qui se modère par peur de la douleur que
+l'on sent près de soi; puissiez-vous étre récompensés de
+votre bonté, et puisse la paix rentrer un jour dans vos cœurs! ne
 
 des cahiers d'Arnold Scherer
 
 Journal de l'invasion à Versailles. (1870) Ga":
 
-1870 Jeudi 15 septembre. Je commence aujourd'hui A
-mon journal de siège — J'y inscrirai jour par jour ce NE.
+1870 Jeudi 15 septembre. Je commence aujourd'hui
+mon journal de siège — J'y inscrirai jour par jour ce
 que je verrai entendrai à Versailles pendant la durée
 
 du siège de Paris par l'armée Prussienne
-Ce matin, j'ai reçu une longue lettre de Feray, de Es
+Ce matin, j'ai reçu une longue lettre de Feray, de
 Granville; je lui ai répondu sur le champ. M. Nefïtzer a
 déjeuné avec nous. Après déjeûner, j'ai été chez les
 Feray, faire une commission que Paul me demandait de
-faire; jai aussi été à la Mairie avec M. Barbu, conseiller Hi:
-municipal. Puis j'ai été lire l'Oficiel aux bureaux de à
+faire; jai aussi été à la Mairie avec M. Barbu, conseiller
+municipal. Puis j'ai été lire l'Officiel aux bureaux de à
 l'Union libérale, (qui suspend sa publication.) Rien de
 nouveau ce matin: on dit que les communications avec 4 se)
 Lyon sont coupées. Je ne recevrai donc plus de lettres
 
-d'Ordinaire — Les Prussiens sont à Mormant, Clos- ne
+d'Ordinaire — Les Prussiens sont à Mormant, Clos-
 Fontaine, dans le dépt. de Seine Marne.
-Travaillé un peu. (histoire de la Prusse.) Sorti pour FEI
-aller à la Poste. Rentré: fait ma toilette. Sorti à ‘ei
-6 avec mon père pour aller diner chez M. Charton. A
+Travaillé un peu. (histoire de la Prusse.) Sorti pour
+aller à la Poste. Rentré: fait ma toilette. Sorti à
+6 avec mon père pour aller diner chez M. Charton.
 Il y avait M. Charton, leur fils, le frère de a.
 
 je les cahiers Arnold Scherer
@@ -435,48 +427,45 @@ heures — (Les communications sont coupées entre
 
 [p. 19] la préfecture de Versailles la sous-préfecture de "4
 
-Samedi 17 sept. Levé à 8 1/4. un article Bis
-de Xavier Raymond la Revue des 2. Mondes sur SA
-les fortifications de Paris, qui m'a tout remonté — (4
+Samedi 17 sept. Levé à 8 1/4. Lu un article
+de Xavier Raymond la Revue des 2. Mondes sur
+les fortifications de Paris, qui m'a tout remonté —
 Déjeûné. Travaillé au jardin. Arrivée des journaux.
 L'ennemi est à Dammartin. (Seine Marne.)
 Seine Oise, à Pierrelaye, plus près de Paris que
 Pontoise, à Juvisy, sur notre rive de la Seine; ils ont
 passé la rivière à gué. On se bat à Athis, près de
 Juvisy. Lu la réponse de Renan à Strauss, dans le
-Journal des Débats — Je l'aime mieux encore que son À
+Journal des Débats — Je l'aime mieux encore que son
 article de la Revue des 2. Mondes — Écrit à Jeanne
 Travaillé: toujours cette maudite Prusse: j'en suis à
-Fr. Guillaume IV. Sorti après avoir commencé ME
+Fr. Guillaume IV. Sorti après avoir commencé
 un article de M. du Camp sur Bicêtre la Salpétrière.
-La ville est en émoi — Les Prussiens approchent — +4
+La ville est en émoi — Les Prussiens approchent —
 Je rencontre le maire, M. Rameau, qui m'annonce leur; si
 arrivée dans deux heures d'ici. A leur arrivée, les portes
 de la ville doivent être fermées: s'ils sont en petit
 nombre, on n'ouvre pas; s'ils sont en nombre, on leur
-demande d'envoyer un parlementaire à la mairie. Pour À
-. le moment ils sont à Clamart. Ils seront sans doute À
-ici avant la nuit — Un avis que le maire fait tambou- il
-riner dans la ville, prescrit d'éloigner les chevaux dont
+demande d'envoyer un parlementaire à la mairie. Pour
+le moment ils sont à Clamart. Ils seront sans doute
+ici avant la nuit — Un avis que le maire fait tambouriner dans la ville, prescrit d'éloigner les chevaux dont
 les Prussiens peuvent se servir pour le transport de leur
 matériel. Fini l'article de Maxime du Camp avant
 diner. Après dîner, M. Bersot est venu: il nous apporte
-lOfficiel, qui fixe les élections municipales au 25 au à
+Y Officiel, qui fixe les élections municipales au 25 au
 28, sept. l'élection des maires au 29, les élections pour
-la Constituante au 2 octobre — On va donc voter sous ï à
-
-4 les cahiers d'Arnold Scherer
+la Constituante au 2 octobre — On va donc voter sous
 [p. 20] À le canon Prussien — Ce sera très beau très digne de
-: répondre ainsi aux insolences du Roi Guillaume, qui À
-; refuse de reconnaître la République commeun gouverne
+répondre ainsi aux insolences du Roi Guillaume, qui
+refuse de reconnaître la République commeun gouverne
 ment établi.
-Nous allons avec M. Bersot à la préfecture. Nous y à
-; trouvons M. Lefèvre-Pontalis un autre Monsieur,
+Nous allons avec M. Bersot à la préfecture. Nous y
+trouvons M. Lefèvre-Pontalis un autre Monsieur,
 maire d'une commune de $. Oise — M. L. Pontalis
-ù est en train d'exposer à M. Charton la marche de
-lennemi son arrondissement, le mauvais effet
+est en train d'exposer à M. Charton la marche de
+l'ennemi ds son arrondissement, le mauvais effet
 produit par certaines mesures prises par Kératry pour
-1 la défense; il lui demande aussi des instructions pour
+la défense; il lui demande aussi des instructions pour
 le sous préfet de Pontoise. Il parle avec une volubilité
 extraordinaire, une perfection prodigieuse, mais
 fatigante. Nous rentrons à 10 h. Je me couche vers:
@@ -485,34 +474,34 @@ Leroy-Beaulieu sur les ressources respectives de la;
 France de la Prusse
 Dimanche 18 septembre. Nous sommes réveillés à
 7 h. 1/4, mon père moi, par la générale, que le tambour de la garde nationale bat dans les rues, pour À
--annoncer l'approche de l'ennemi — Ce n'est que le À
-À tambour qui appelle les gardes nationaux à l'exercice
-;. — Sorti un moment avant déjeûner: pas de nouvelles
+-annoncer l'approche de l'ennemi — Ce n'est que le
+tambour qui appelle les gardes nationaux à l'exercice
+— Sorti un moment avant déjeûner: pas de nouvelles
 — Après déjeûner, je me promène avec mon père le
 bois de Satory. Les dernières nouvelles les signalent à
-Villeneuve Georges, Choisy le Roi, Clamart. Cela À
-; se rapproche de nous — A 1 h. je vais voir M. Bersot;
+Villeneuve S' Georges, Choisy le Roi, Clamart. Cela
+se rapproche de nous — A 1 h. je vais voir M. Bersot;
 chez lui, je vois M.M. Deroisin Lebourdais. Je vais
 sans doute être attaché, à partir de demain, à la rédaction de l'Union libérale démocratique de Seine À
-Oise. Je vais à la Préfecture avec M. Bersot à 3 belle à
+Oise. Je vais à la Préfecture avec M. Bersot à 3 belle
 
 [p. 21] circulaire de Favre à l'Officiel. A 4 h. le commissaire
 central de police vient annoncer l'arrivée de 3 cavaliers.
 (hussards de la mort.) Je sors avec M. Saglio. Foule
 immense devant la Mairie: concursatio trepidatio: RU:
-Les grilles sont fermées: des Gardes nationaux empêchent ne
-d'approcher — Au bout d'un instant; M. Délerot sort A.
+Les grilles sont fermées: des Gardes nationaux empêchent
+d'approcher — Au bout d'un instant; M. Délerot sort
 de la mairie, nous raconte que ces 3 Prussiens, (1 adjudt. 2 soldats.) sont arrivés par la porte du Cerf;
 Volant, sans opposition, le pistolet au poing, sont
 venus jusqu'à la mairie: (ce sont les avant-coureurs
 d'environ 6 régiments qui sont la vallée de la
-Bièvre.) Arrivés à la mairie, on fait entrer l'adjudant de
-pour parlementer avec le Conseil municipal, les deux de,
+Bièvre.) Arrivés à la mairie, on fait entrer l'adjudant
+pour parlementer avec le Conseil municipal, les deux
 hommes restent à la porte, le pistolet au poing et le
 sourire aux lèvres — Un homme donne une poignée de
 
-main à un de ces Prussiens: L'adjudant demande s'il y SUN
-a des troupes dans la ville, si l'on a l'intention de ne
+main à un de ces Prussiens: L'adjudant demande s'il y
+a des troupes dans la ville, si l'on a l'intention de
 résister. On lui répond qu'il n'y a qu'une garde nationale,:
 disposée pacifiquement: mais on refuse de traiter avec
 
@@ -521,20 +510,17 @@ Ce sera pour ce soir. M. Délerot, M. Saglio moi nous
 allons à la Préfecture raconter les faits au préfet. Je
 fais mes adieux à Jules Charton qui part pour Tours,
 comme chef de cabinet de Laurier — Je rentre chez 1126
-moi, annoncer cela à mon père, manger un morceau Ne
+moi, annoncer cela à mon père, manger un morceau
 — J'écris ces lignes à 5 h. Je vais ressortir, sans
 doute pour être témoin de leur arrivée — Pauvre
 France !
 10 h. 1/2 Je rentre avec mon père de chez M"° de
-Charnacé — Les Prussiens ne sont pas venus; il paraît à
+Charnacé — Les Prussiens ne sont pas venus; il paraît
 que les choses se sont mieux passées qu'on ne l'avait
-dit. Douze d'entre eux sont restés à la grille: mais on a ne
-
-les cahiers d'Arnold Scherer "4
-[p. 22] eu tort de laisser entrer même trois d'entre eux, surtout le pistolet au poing. La foule attend toujours de-
-: vant la mairie. M. Charton a quitté la préfecture de
+dit. Douze d'entre eux sont restés à la grille: mais on [p. 22] a
+eu tort de laisser entrer même trois d'entre eux, surtout le pistolet au poing. La foule attend toujours devant la mairie. M. Charton a quitté la préfecture de
 bonne heure se promène devant la mairie; mais sa
-: tâche n'est pas encore finie, quoiqu'il ne corresponde
+tâche n'est pas encore finie, quoiqu'il ne corresponde
 plus qu'avec Mantes Rambouillet. Le directeur du
 télégraphe a fui, emportant les bobines avec Jui: son
 état de panique est tel qu'il n'a pas achevé de transcrire
@@ -552,56 +538,50 @@ sont venus dans la matinée pour parlementer. Le maire
 s'est transporté aux grilles, confère avec des officiers
 prussiens. C'est le général von Kirchbach, le g*! von
 Stollberg qui demandent le passage — Les conditions
-proposées sont excellentes. Respect des personnes, à
+proposées sont excellentes. Respect des personnes,
 propriétés, monuments objets d'art — Logement des
 troupes dans les casernes—Pas de contribution de guerre.
-) Réquisitions en nature pour 30000 hommes. Maintien À
+) Réquisitions en nature pour 30000 hommes. Maintien
 de la garde nationale armée, sans cartouches. — Occupation par les Prussiens des postes extérieurs. Ambulance
 prussienne à Versailles pour les blessés de la bataille.:
-Je vois arriver encore un officier Prussien un soldat. À
+Je vois arriver encore un officier Prussien un soldat.
 
 [p. 23] On parlemente — M. Delaroche, (Horace) est envoyé au A
 général: il revient. Les Prussiens se retirent. Je rentre
 déjeûner — Après déjeûner, je sors avec mon père: nous
 voyons des cavaliers Prussiens à la grille de Satory. Je
 vais à l'Internationale, rue des Réservoirs porter de
-Le bruit court que le Ducrot a battu les Prus- ‘Fi
-siens — La fusillade la cannonade, après avoir duré 17 À
+la charpie. Je vois Mme de Charnacé — Le bruit court que le Ducrot a battu les Prussiens — La fusillade la cannonade, après avoir duré
 jusqu'à 10 h. environ, ont cessé.
 Je vais à la mairie. Le commandant du Génie du
-5° corps part pour aller porter la capitulation au prince “4
+5° corps part pour aller porter la capitulation au prince
 Royal. Mêmes conditions que plus haut. C'est la 3° fois
 que les parlementaires viennent aujourd'hui — Je vais
 au Journal avec Tassin — Je vois M.M — Jeannin
-Lebourdais — Quelques diflicultés au sujet de la rédac- 1600
-tion: h.je commence à rédiger un bulletin politique. A
+Lebourdais — Quelques difficultés au sujet de la rédac- 1600
+tion: h.je commence à rédiger un bulletin politique.
 On m'annonce le commencement du défilé Prussien — (
 Je cours à la place d'armes. De 2 h. jusqu'à 5 h. 1/2, ils
 n'ont cessé de défiler sur la place d'Armes, traversant
-la ville pour aller à Germain — A 5 h. l'arrièregarde bivouaque sur la place d'Armes les avenues — A
+la ville pour aller à Germain — A 5 h. l'arrièregarde bivouaque sur la place d'Armes les avenues —
 Ce défilé a été douloureux — Il a passé environ 40, ou +20
-50 000 h. Les bruits sont contradictoires sur le résultat “4
-de la bataille du matin. Des voitures de blessés arri- À
-vent. Dans le défilé, on acclame les prisonniers français. Les Prussiens jouent notre Marseillaise. C'est
-triste! Après avoir fait mon article au bureau du Jour- "1
-nal, je vais à la mairie, puis à l'Internationale — Je dine
+50 000 h. Les bruits sont contradictoires sur le résultat
+de la bataille du matin. Des voitures de blessés arrivent. Dans le défilé, on acclame les prisonniers français. Les Prussiens jouent notre Marseillaise. C'est
+triste! Après avoir fait mon article au bureau du Journal, je vais à la mairie, puis à l'Internationale — Je dîne
 avec mon père M. Délerot chez M. Bersot, qui a passé
 sa journée aux ambulances. Il est très ému. Après diner, AIT
-nous visitons le bivouac Prussien, place d'Armes. Les (4
+nous visitons le bivouac Prussien, place d'Armes. Les
 réquisitions continuent, Environ 2000 h. bivouaquent
-23 1,724
-
-les cahiers d'Arnold Scherer
 [p. 24] ici: Pas de désordre: mais les subsistances vont bientôt
-1 devenir pénibles — Nous allons à la mairie, puis chez
+devenir pénibles — Nous allons à la mairie, puis chez
 M. Charton, qui reste encore en fonctions — Je rentre
 à 10 h. j'écris ces quelques lignes à la hâte avant
 de me coucher. Je finis, dans mon lit, l'article de Leroy- -
-Mardi 20 sept. Je me lève à 1/2. J'entends les à
+Mardi 20 sept. Je me lève à 1/2. J'entends les
 tambours. C'est un nouveau corps Prussien qui défile
 dans la Rue Satory. Cela dure terriblement longtemps.
 Les Prussiens veulent, paraît-il, prendre Paris par la
-; famine. Ce matin l'investissement doit être complet. —
+famine. Ce matin l'investissement doit être complet. —
 Les Prussiens ont bivouaqué cette nuit sur la place
 mal d'Armes: ils sont en général polis, paient tout ce
 qu'ils prennent, sauf le pain, le vin la viande, pour
@@ -620,15 +600,14 @@ mon père: nous allons à la Mairie: les Prussiens sont
 partout. Nous entrons avec M. Délerot à la Préfecture.
 La capitulation d'hier n'a pas été ratifiée par le Prince
 
-[p. 25] Royal, qui a déclaré ne pas pouvoirtraiter avec une
+[p. 25] Royal, qui a déclaré ne pas pouvoir traiter avec une
 ville ouverte. La garde nationale sera désarmée, no. À
-nous serons à la discrétion du vainqueur — À
-Un capitaine de gendarmerie entre, le cigare à la 4 A
+nous serons à la discrétion du vainqueur —
+Un capitaine de gendarmerie entre, le cigare à la
 bouche, dans le cabinet de M. Charton pour s'occuper; “EN
-des logements. La préfecture devient la résidence du nan
-prince royal. Un déjeûner de 25 couverts est com-:
-mandé pour l'État Major. M. Charton quitte la préfec- NUL!
-ture. Un gendarme barbu est déjà posté à la porte du
+des logements. La préfecture devient la résidence du
+prince royal. Un déjeûner de 25 couverts est commandé pour l'État Major. M. Charton quitte la préfecture.
+Un gendarme barbu est déjà posté à la porte du
 vestibule — Je rentre chez M. Délerot avec lui, nous
 passons devant le bivouac Prussien, en face le Lycée.
 Je reporte à la mairie le fusil de M. Délerot: De toutes
@@ -639,17 +618,15 @@ L'insolence des Prussiens croît de minute en minute.
 Des arrestations s'opèrent. Ils sont brutaux bêtes.
 La terreur règne. On crie « Vive la France » sur le
 passage des prisonniers: Les Prussiens s'y opposent.
-Le maire envoie au Journal, pour en arrêter le tirage. je
-Toute vie locale disparaître. Un commandant de
-place, installé à la mairie, préside le Conseil municipal: \ik à
-abattement, consternation partout — Comment vont se ne.
+Le maire envoie au Journal, pour en arrêter le tirage.
+Toute vie locale va disparaître. Un commandant de
+place, installé à la mairie, préside le Conseil municipal:
+abattement, consternation partout — Comment vont se
 faire les élections?
 Je rentre dîner, je me couché avant dix heures, La 164)
-discipline Prussienne, leur ordre, leur régularité pédan- ï En
-tesque machinale produisent des effets merveilleux
-comme précision: mais les hommes sont lourds, gros- Nr.
-siers, sans finesse ni élégance, laids, petits; — une vilaine
-race! Oh! que les Français leur sont supérieurs, malgré LAN
+discipline Prussienne, leur ordre, leur régularité pédantesque & machinale produisent des effets merveilleux
+comme précision: mais les hommes sont lourds, grossiers, sans finesse ni élégance, laids, petits; — une vilaine
+race! Oh! que les Français leur sont supérieurs, malgré
 leur civilisation tant vantée!; à
 
 les cahiers Arnold Scherer
@@ -671,53 +648,50 @@ chez nous —
 Nous n'avons pas de garnisaires encore — mais notre
 tour viendra.
 
-Jeudi 22 septembre 1870. Levé h. du matin, pour
+Jeudi 22 septembre 1870. Levé à 7 h. du matin, pour
 aller m'inscrire à l'Internationale pour le service des
-ambulances. Vu M. Léon de Bussière. Après déjeùner,
+ambulances. Vu M. Léon de Bussière. Après déjeûner,
 travaillé au Journal. Été ensuite chez M. Bersot, pour
 
-! organiser le service de la correspondance avec les
+organiser le service de la correspondance avec les
 familles des blessés. M. Bersot a été chargé en chef de!
 ce service par M. Horace Delaroche, je lui ai été
 adjoint sur sa demande. Nous avons écrit une vingtaine
 de lettres; et de 3 h. à 5 h. nous avons parcouru les
-salles de blessés de l'hopital militaire de Versailles: on
+salles de blessés de l'hôpital militaire de Versailles: on
 nous a très bien reçus: les blessés ont été très contents
 de nos offres de service, pour écrire à leurs familles —
 Puis nous avons été à l'Internationale, rue des Réservoirs — Après diner, je suis allé chez Albert Joly, pour
 parler avec lui des élections municipales.
 
 [p. 27] Les Prussiens ont posé un télégraphe le long de la
-Rue des Réservoirs, de la Place d'armes, etc — Ils ont Ds:
+Rue des Réservoirs, de la Place d'armes, etc — Ils ont
 
 établi un bureau de poste, avenue de Paris, 26. Ils
 reçoivent les lettres ouvertes, ne contenant pas de poli- À
-Léopold de Hohenzollern est ici: je l'ai hier
-C'est un grandbel homme, en rouge et noir, comme tous j. )
+Léopold de Hohenzollern est ici: je l'ai vu hier
+C'est un grand bel homme, en rouge et noir, comme tous
 les officiers supérieurs et généraux.
 Pas encore de soldats chez nous. Il y en a une multitude chez M. de Buisseret — rue d'Anjou
-Un certain nombre de caissons sont partis ce matin à
+Un certain nombre de caissons sont partis ce matin
 par la rue des Réservoirs. Par contre, des Prussiens
-sont encore arrivés dans la journée — P:,
-Pas de nouvelles de Paris, ni même des environs — CE
-Pas de départ d'ambulances. On dit que les Prussiens “44
-ne veulent pas laisser partir d'ambulances, pour qu'on nn,
+sont encore arrivés dans la journée —
+Pas de nouvelles de Paris, ni même des environs —
+Pas de départ d'ambulances. On dit que les Prussiens
+ne veulent pas laisser partir d'ambulances, pour qu'on
 ne sache pas les pertes qu'ils ont faites.
 
-Journal, puis chez M. Bersot, au service de la corres-!
-pondance. Eté à l'Internationale, et au bureau de poste “#4
+Vendredi 23 septembre. Levé tard. Travaillé au Journal, puis chez M. Bersot, au service de la corres-!
+pondance. Eté à l'Internationale, et au bureau de poste
 de l'avenue de Paris. Après diner, nous avons été chez *NISN
-M. Charton. Nous y avons vu M.M Délerot Bersot. de.
+M. Charton. Nous y avons vu M.M Délerot Bersot.
 Le canon a grondé dans la direction de... toute la
-journée. Il est impossible de préciser: peut-être Ger- #2
-main, peut-être Saint-Denis.
-Deux ballons nacelle) ont passé aujourd'hui audessus de Versailles, dans la direction de Dreux, à peu
+journée. Il est impossible de préciser: peut-être Germain, peut-être Saint-Denis.
+Deux ballons (à nacelle) ont passé aujourd'hui audessus de Versailles, dans la direction de Dreux, à peu
 près.
-M. Boullin-Saint-Amand, est parti pour Tours, chargé je
+M. Boullin-Saint-Amand, est parti pour Tours, chargé
 de recueillir de l'argent pour l'Internationale. Je l'ai
-chargé d'une carte pour ma famille. De.
-
-à les cahiers d'Arnold Scherer
+chargé d'une carte pour ma famille.
 [p. 28] Pas de départ d'ambulance: pas de nouvelles de
 
 Paris ni des environs: sauf quelques cancans absurdes.
@@ -725,11 +699,11 @@ Paris ni des environs: sauf quelques cancans absurdes.
 Les réquisitions deviennent exorbitantes. La ville doit
 nourrir 60 000 h., tout le corps d'armée: on demande
 
-À 180 000 chemises de flanelle, etc. Le maire ne sait plus
+180 000 chemises de flanelle, etc. Le maire ne sait plus
 
-1 que faire. Il est à bout — Les Prussiens, logés chez les
+que faire. Il est à bout — Les Prussiens, logés chez les
 
-; habitants sont, en général, assez polis agréables, sauf
+habitants sont, en général, assez polis agréables, sauf
 
 un certain nombre: quelques-uns s'installent sans façon,
 
@@ -742,16 +716,14 @@ garnisaires. Il y en a abondamment chez M. de Boutray,
 
 rue d'Anjou.
 
-je Demain, sans doute, partira une ambulance —
+Demain, sans doute, partira une ambulance —
 
 Samedi 24 septembre. Départ de 3 ambulances.
 (Sèvres, Fresnes et Villeneuve Georges.) Le canon
 toute la journée —
 
 Travaillé avec M. Bersot. Visité l'ambulance de Montreuil (M. de Romanet.) Été à l''Internationale — Le soir,
-réunion politique à l'Union, pour arrêter une liste de candidats pour la Constituante. MM. Bersot, Joly, Char-
-
-4 ton, Mainguet, de Montfleury, Laurent Hänin, Lebourdais, Délerot, G. Fontaine et Barbu en étaient, ainsi
+réunion politique à l'Union, pour arrêter une liste de candidats pour la Constituante. MM. Bersot, Joly, Charton, Mainguet, de Montfleury, Laurent Hänin, Lebourdais, Délerot, G. Fontaine et Barbu en étaient, ainsi
 que mon père. Rentrés à 10 h. Pas encore de
 Prussiens chez nous. Rien de bien nouveau: sauf des
 
@@ -759,23 +731,22 @@ intrigues cléricales ignobles pour les élections municipales de demain.!
 
 Dimanche 25. Élections municipales: on vote beaucoup, plus qu'on n'avait osé l'espérer. C'est bien
 
-M. [p. 29] Rameau me donne des nouvelles de Paris — On résiste A A
+M. [p. 29] Rameau me donne des nouvelles de Paris — On résiste
 
-bien, paraît-il: nous apprenons qu'un engagement a eu a
+bien, paraît-il: nous apprenons qu'un engagement a eu
 
 lieu, près de la redoute de la faisanderie — Henri aura
 
-donc les Prussiens. Toul est rendu depuis deux
+donc vu les Prussiens. Toul est rendu depuis deux
 jours, ainsi que Phalsbourg.
 
 Réquisitions absurdes — Une selle n'ayant pas été
 
 remise à temps, (parce qu'on n'avait pu en trouver,) la
-ville est condamnée à 2000 fr. d'amende pour le lendemain matin. Monstruosités Prussiennes: vols; pil-
-- lages: viols. (d'une vieille femme de 80 ans à Bièvres)
+ville est condamnée à 2000 fr. d'amende pour le lendemain matin. Monstruosités Prussiennes: vols; pillages: viols. (d'une vieille femme de 80 ans à Bièvres)
 Ordre de livrer les fusils de chasse —
 
-Je vais chez M. Bersot après déjeuner: je vais ensuite a
+Je vais chez M. Bersot après déjeuner: je vais ensuite
 à l'Internationale, puis au vote — Après diner, nous
 allons chez M. Charton, qui est seul avec M. Saglio,
 
@@ -790,63 +761,60 @@ Ce matin, avant déjeûner, j'ai continué la Prusse:
 
 (Affaire Danoise) — Canon tout le jour, plus ou moins.
 Lundi. 26 sept. Dépôt des armes à feu à la Mairie.
-Travaillé au journal, où j'ai trouvé une réponse du (2
+Travaillé au journal, où j'ai trouvé une réponse du
 Bulletin Religieux à mon article de l'autre jour
 Travaillé avec M. Bersot. Été à la poste — à l'Inter-
 
-Le résultat des élections municipales est très bon — 14]
+Le résultat des élections municipales est très bon —
 
-Toute la liste démocratique passe à une immense majorité. Les élections législatives sont permises par les 1e
-autorités Prussiennes — à
+Toute la liste démocratique passe à une immense majorité. Les élections législatives sont permises par les
+autorités Prussiennes —
 
-Dîner chez M. Bersot avec M. Délerot. Après dîner, en À
+Dîner chez M. Bersot avec M. Délerot. Après dîner, en
 
 allant chez M. Charton, nous rencontrons Albert Joly,
 
 les cahiers d'Arnold Scherer
 [p. 30] qui nous annonce de graves nouvelles. Les négociations
 pour la paix sont rompues — La Prusse demande l'Alsace
-! et la Lorraine avec Metz, Toul, Strasbourg: en outre
-Le l'occupation du Mont-Valérien; mais non pas comme
+et la Lorraine avec Metz, Toul, Strasbourg: en outre
+l'occupation du Mont-Valérien; mais non pas comme
 bases de paix; comme bases d'un simple armistice —
 Devant ces prétentions, le gouvernement de Tours fait
 un appel à la France, déclare une guerre à mort, retarde
 indéfiniment les Élections générales, annule d'avance
-: les Élections municipales, (par un décret daté du 24 sep-
-: tembre.) C'est bien grave bien triste — Nous restons
+les Élections municipales, (par un décret daté du 24 septembre.) C'est bien grave bien triste — Nous restons
 jusqu'à 10 h. chez M. Charton, puis nous allons boire
 une tasse de thé chez M. Bersot, et nous rentrons à
-; 10 1/2 ou 11 Avant de m'endormir, je relis le fameux
-, Discours de Thiers sur l'Allemagne, à la veille de
+10 1/2 ou 11 Avant de m'endormir, je relis le fameux
+Discours de Thiers sur l'Allemagne, à la veille de
 Mardi 27 sept. Le conseil municipal élu dimanche,
 et annulé par le décret annoncé hier, a été néanmoins
 installé aujourd'hui, comme municipalité provisoire,
 par M. Loriot de Rouvray, présidt. du conseil de préfecture, préfet par délégation de M. Charton. Mon
 père a été au conseil de 1 heure à 5 —
-À J'ai été au Journal avant déjeûner; après, à la Mairie
+J'ai été au Journal avant déjeûner; après, à la Mairie
 — J'ai travaillé chez M. Bersot jusqu'à 5 heures. Été à
 l'Internationale — Diné. Resté à la maison la soirée.
 Il paraît, d'après les nouvelles d'aujourd'hui, que
 l'armée de la Loire marche vers Paris. Le bruit court
 d'un combat heureux au Mont Valérien au bois-de;
-: boulogne — 20 000 bavaroiïis auraient été massacrés par
+: boulogne — 20 000 bavarois auraient été massacrés par
 Strasbourg a fait une sortie très heureuse et a repoussé
 victorieusement un assaut formidable — Paris tient
-
-à HAN
 
 [p. 31] bien: mais le siège en règle ne paraît. pas encore commencé jusqu'ici — On prête de divers côtés aux Prussiens le plan de prendre Paris par la faim
 Mais il faut se défier de tout ce qui se dit: Les Prussiens font circuler de leur côté les canards les plus absurdes, et les Français imaginent ce qui leur plaît —
 On a entendu distinctement le canon ce matin —
 On a enterré ce matin M. Génie, ancien secrétaire de
-Guizot.
+M. Guizot.
 On a fusillé hier ou ce matin un franc tireur; qui avait
 tiré sur les Prussiens sans uniforme — Les Prussiens
 sont allés à la mairie requérir des fossoyeurs; c'est
 ainsi qu'on l'a su.
 L'histoire de la Selle idéale, rêve d'un officier Prussien, dont on n'avait pu trouver la vivante réalisation
 dans tout Versailles, s'est dénouée très doucement.
-. M. Rameau a donné avis à l'aide de camp du Prince
+M. Rameau a donné avis à l'aide de camp du Prince
 Royal qu'il donnerait sa démission si pareille chose se
 l'amende: on n'a rien dit, l'affaire s'est ainsi terminée
 — Le Commdt. de place lui-même, M. de Gottberg, a
@@ -860,7 +828,6 @@ le reste est gaspillé —
 Hier a eu lieu une revue, une distribution de croix,
 la cour du Château.
 
-les cahiers d'Arnold Scherer
 [p. 32] Mon père a fait aujourd'hui la connaissance du
 Sheridan, qui est avec l'armée Prussienne — 11 demeure
 aux Réservoirs. Hier, il a vu Gustave d'Alaux, correspondant militaire des Débats, qui revient de Sedan.
@@ -870,14 +837,14 @@ environ 5 ou 6 000 soldats fixes. Maïs il est difficile de
 calculer tout ce qui a passé par la ville depuis le
 Probablement entre 100 et 200 000 hommes — Le défilé du
 Les appréciations varient beaucoup sur le décret
-d'ajournement des élections: peut-être le blâme dominet-il, mais il y a une donnée qui nous échappe forcément: Nous ne savons pas tout. On parle d'une cireulaire de Favre tombée du ballon — Un troisième ballon
+d'ajournement des élections: peut-être le blâme dominet-il, mais il y a une donnée qui nous échappe forcément: Nous ne savons pas tout. On parle d'une circulaire de Favre tombée du ballon — Un troisième ballon
 a passé le 24. l'un des trois est tombé à Triel, et a failli
 être Pris par les Prussiens, (son contenu.) Mais les
 français ont emporté en bateau dépêches journaux
 les ont sauvés. D'ici à quelques jours, les choses
 seront probablement plus nettes.
-Jourdier partir pour Tours
-Mercredi 28 sept. J'ai passé presque toute ma À
+Jourdier va partir pour Tours
+Mercredi 28 sept. J'ai passé presque toute ma
 journée au Journal, à l'Internationale, chez M. Bersot
 Les nouvelles sont: la prise de Strasbourg, (27)
 annoncée par l'autorité Prussienne: l'approche de l'armée française, celle de la Loire, qui est dit-on à
@@ -890,14 +857,13 @@ destiné à la remonter. Versailles va peut-être devenir le
 
 Prussiens, pris à revers par une sortie de Paris.
 Le soir, après dîner, nous avons été chez M. Charton
-où nous avons vu M.M. Bersot Délerot — Paul Reclus, a
+où nous avons vu M.M. Bersot Délerot — Paul Reclus,
 un jeune homme d'une 30% d'années, frère de Élie
-d'Élisée Reclus, est arrivé pendant notre visite, en cos- de
-tume d'ambulancier; il fait partie de la fameuse ambulance de la Presse Parisienne, faite prisonnière par les
+d'Élisée Reclus, est arrivé pendant notre visite, en costume d'ambulancier; il fait partie de la fameuse ambulance de la Presse Parisienne, faite prisonnière par les
 Prussiens, promenée par eux à travers plusieurs villes
 Allemandes, Mayence, Cologne, Coblenz, etc — Il
 venait d'arriver à Versailles, demandait un gîte à
-. M. Charton. Il est reparti au bout de qques moments
+M. Charton. Il est reparti au bout de qques moments
 pour aller chercher Adolphe d'Espine, qui faisait partie:
 de la même ambulance, qui venait également loger:
 chez M. Charton. En nous en allant nous les avons rencontrés qui revenaient. Ils nous ont abordé, sans nous
@@ -909,7 +875,7 @@ tard nous avons rencontré d'autres ambulanciers à
 
 cheval, qui cherchaient un hôtel
 
-qui nous raconte plusieurs choses intéressantes sur son de:
+— Jeudi 2Q. Après déjeûner, visite d'Adolphe d'Espine, qui nous raconte plusieurs choses intéressantes sur son
 voyage. IL nous donne quelques nouvelles du dehors,
 
 sur l'organisation des francs-tireurs, sur les combats
@@ -918,29 +884,25 @@ autour de Paris, sur l'état moral politique de la
 
 France — Enthousiasme dans le midi, qui envoie d'admirables corps de francs-tireurs. Les Prussiens redoutent
 
-énormément la guerre de guérilla: ils ne craignent à
+énormément la guerre de guérilla: ils ne craignent
 
-guère que cela. pee
+guère que cela.
 
-Ils ont été fortement battus le 23 septembre, à Mon- À
-
-tretout, je crois. il
-
-les cahiers d'Arnold Scherer
-4 5 [p. 34] Deux ballons ont encore passé aujourd'hui;
+Ils ont été fortement battus le 23 septembre, à Montretout, je crois.
+[p. 34] Deux ballons ont encore passé aujourd'hui;
 M. Jeandel, directeur rédacteur unique du Journal.
 de Versailles a été arrêté, comme il entrait au conseil
-pi:; municipal, par un officier Prussien. Ses articles avaient:
+municipal, par un officier Prussien. Ses articles avaient:
 déplu à l'autorité Prussienne, il a été menacé de
 15 ans de forteresse. Mais une démarche du maire:
 auprès du Royal, le sauvera probablement. La ville
 est très émue de tout cela—
-é J'ai passé ma journée comme à l'ordinaire au Journal, à
+J'ai passé ma journée comme à l'ordinaire au Journal,
 chez M. Bersot à l'Internationale — M.M. Délerot
-Bersot ont diné chez nous.
+Bersot ont dîné chez nous.
 
-! Vendredi 30 septembre. Encore deux ballons.
-- Bataille au sud de Paris à
+Vendredi 30 septembre. Encore deux ballons.
+Bataille au sud de Paris
 Dans la matinée, j'ai été au Journal, chez M. Charton, voir Ad. d'Espine. Après déjeûner, nous avons
 enterré dans la cave une caisse d'argenterie.
 Les Prussiens ont frappé tous les départements de
@@ -956,21 +918,20 @@ J'ai été au Journal, puis chez M. Bersot puis à l'Inter-
 j'ai dit adieu à d'Espine, qui allait partir avec son
 ambulance.
 Après diner, nous avons été chez M"° de Charnacé, À
-le rapport de Jules Favre à ses collègues, un mani-.
-feste à l'Allemagne, tombé du ballon de ce matin.
+le rapport de Jules Favre à ses collègues, un manifeste à l'Allemagne, tombé du ballon de ce matin.
 
 [p. 35] Le gouvernement Prussien a manifesté aujourd'hui
 l'intention de nommer un préfet Prussien; la question
-est maintenant de savoir si notre municipalité républi- EXT
-caine, consentira à devenir municipalité Prussienne, ou: 1108
+est maintenant de savoir si notre municipalité républicaine,
+consentira à devenir municipalité Prussienne, ou: 1108
 si elle donnera sa démission
-déjeûné ce matin avec nous. J'ai passé ma journée ne
+déjeûné ce matin avec nous. J'ai passé ma journée
 comme à l'ordinaire entre l'Internationale le Journal.
 La situation de la municipalité devient de plus en plus
-grave. Devant les exigences des Prussiens, devant la y
+grave. Devant les exigences des Prussiens, devant la
 nomination d'un Préfet Prussien, elle va sans doute être
-3 séances du Conseil municipal: Se
-M. Rameau est très souffrant, de la vessie. Il y a en +4
+forcée de donner sa démission. Il y a eu aujourd'hui 3 séances du Conseil municipal: Se
+M. Rameau est très souffrant, de la vessie. Il y a en
 France un vif mouvement de colère contre Versailles,
 qui nourrit l'ennemi au détriment de la défense nationale.
 Le bruit court d'un grand succès des Français à
@@ -978,35 +939,34 @@ S' Denis.
 Dimanche 2 octobre. Ma journée se passe comme
 à l'ordinaire, Les nouvelles de Paris sont consolantes. (00
 On a vu le dôme des Invalides illuminé hier soir. C'est
-peut-être pour ce succès de Denis, où l'on parle d'en- ne
+peut-être pour ce succès de Denis, où l'on parle d'enne
 On raconte ainsi l'affaire de Vendredi matin. Deux
 Bicêtre— La sortie de Meudon, une fois la Seine passée, “Ca
 aurait eu son pont de bateaux détruit, une chaloupe
-; cannonière engravée par le feu des Prussiens établis à
-: Sèvres. Voyant cela, les Français auraient donné la
+cannonière engravée par le feu des Prussiens établis à
+Sèvres. Voyant cela, les Français auraient donné la
 
-À les cahiers d'Arnold Scherer
-4 [p. 36] main à ceux de Bicêtre, auraient enlevé tous les
-1 avant-postes Prussiens placés au sud de la ligne des;
+[p. 36] main à ceux de Bicêtre, auraient enlevé tous les
+avant-postes Prussiens placés au sud de la ligne des;
 forts. De l'Hay Chevilly, les avant postes Prussiens
-É ont reculé jusqu'à la Croix de Berny à la Belle-Épine,
+ont reculé jusqu'à la Croix de Berny à la Belle-Épine,
 aux deux intersections de la route de Chatenay,
-La Fresnes, avec les routes qui convergent du Sud sur
-À Paris.
+Fresnes, avec les routes qui convergent du Sud sur
+Paris.
 Le soir, nous allons chez M. Charton, qui nous fait ses
-3 “rE adieux. Il part demain pour Tours.
+adieux. Il part demain pour Tours.
 Il nous a prêté des journaux de Tours, l'Union,
 44 le Moniteur, devenu bulletin officiel du Gouvernt. de
 Tours. Ce Moniteur contient dans un supplément, le
-ne rapport admirable mais navrant de J. Favre — Je
-à n'aurais jamais cru que l'Union, put me faire tant de
+rapport admirable mais navrant de J. Favre — Je
+n'aurais jamais cru que l'Union, put me faire tant de
 ; Lundi 3 oct. Rien de nouveau. Journée ordinaire.
 Installation du nouveau préfet. Entrevue avec le
-: Conseïl Municipal — Diné chez M. Bersot, avec M. Déle-
+Conseil Municipal — Diné chez M. Bersot, avec M. Délerot
 Mardi 4 octobre. Le matin, avant déjeûner, conférence
-4 à l'Union, au sujet des exigences du Préfet, M. de
+à l'Union, au sujet des exigences du Préfet, M. de
 Brauchitsch, qui demande l'engagement de reproduire
-à tous les actes toutes les communications administra4 tives. On répond que devant ces exigences, on cesse de
+tous les actes toutes les communications administratives. On répond que devant ces exigences, on cesse de
 paraître.
 
 J'ai été, comme à l'ordinaire, chez M. Bersot, à
@@ -1016,64 +976,61 @@ Mercredi 5 octobre. Nouvelle conférence à l'Union.
 M. de Brauchitsch désire entamer des négociations. Il
 
 [p. 37] est blessé de la réponse qu'on lui a faite, vexé de la
-suppression volontaire du Journal. Mon père M. Bersot a
-sont délégués auprès de lui pour causer négocier — Le
+suppression volontaire du Journal. Mon père M. Bersot
+sont délégués auprès de lui pour causer négocier —
 Il finit par céder. Le Journal paraîtra donc, et sans
-prendre aucun engagement au sujet des actes ofliciels.
-. Conseil municipal. — M. Lefèvre Pontalis, arrivant de #4
+prendre aucun engagement au sujet des actes officiels.
+Conseil municipal. — M. Lefèvre Pontalis, arrivant de
 Tours, est admis à conférer avec les Messieurs du
-Conseil: il annonce que les élections se font le 16 octobre, de
+Conseil: il annonce que les élections se font le 16 octobre,
 définitivement. Les Prussiens renoncent aux 400 000 fr.;
 exigés de Versailles. (Canon ce matin) Arrivée du roi de
 Prusse.
 Jeudi 6 octobre. Rien de nouveau — Voici les bruits
 qui courent. La redoute de Montretout aurait été reprise
 hier par les Français: le château de Saint-Cloud (aile
-de Valois) brûlerait. — La dépêche suivante de Gam- à
-betta aurait paru à l'Officiel, serait affichée dans les
-départements non envahis : « Français, depuis quinze à
-jours, il n'y a plus lieu de désespérer. Les Prussiens ont je
-été battus dans toutes les rencontres. Les armées de Le
-l'Ouest du Rhône marchent à grands pas: l'armée à
+de Valois) brûlerait. — La dépêche suivante de Gambetta aurait paru à l'Officiel, serait affichée dans les
+départements non envahis : « Français, depuis quinze
+jours, il n'y a plus lieu de désespérer. Les Prussiens ont
+été battus dans toutes les rencontres. Les armées de
+l'Ouest du Rhône marchent à grands pas: l'armée
 de la Loire sera prête dans dix jours. Elle est formidable. » «
 On dit aussi avoir vu 200 000 h. au Mans.
 Vendredi 7 octobre. Rien d'extraordinaire — Entrevue entre M.M. Rameau de Bismarck. M. de Bismarck
 annonce à M. Rameau que les élections n'auront pas
-lieu: il lui montre un décret du Gouv: de Paris, les renvoyant. M.M. Bersot Délerot ont diné chez nous.
+lieu: il lui montre un décret du Gouv: de Paris, les renvoyant. M.M. Bersot Délerot ont dîné chez nous.
 Samedi 8 octobre. Rien encore de bien saillant, La
 ville de Versailles est exemptée de 400 000 fr. par le roi
 
 310 les cahiers d'Arnold Scherer
-[p. 38] de Prusse — Je recois, au Journal, un Prussien, très
+[p. 38] de Prusse — Je reçois, au Journal, un Prussien, très
 
 poli, secrétaire du Préfet, qui demande l'insertion de la
-A réponse de Bismarck à la circulaire Jules Favre — Je
+réponse de Bismarck à la circulaire Jules Favre — Je
 
 cours chercher M. Bersot, qui après quelques mots
 
-d'explication, chez le préfet.;
+d'explication, va chez le préfet.;
 4 4304 Dimanche 9 octobre. Le résultat de l'entrevue a été
-LE bon — Nous n'insérerons rien. — Passage de troupes
+bon — Nous n'insérerons rien. — Passage de troupes
 
-15 pendant 1 heure ce matin. Rien de nouveau. Engage-
-
-ments à Rambouillet.
+pendant 1 heure ce matin. Rien de nouveau. Engagements à Rambouillet.
 
 Lundi 10. Nouvelles difficultés au sujet du Journal. Je
 
-Bi: les raconterai dans un mémoire avec les pièces à l'appui
+les raconterai dans un mémoire avec les pièces à l'appui
 
-; ges — Diné avec M. Lebourdais chez M. Bersot. Délerot est
+— Diné avec M. Lebourdais chez M. Bersot. Délerot est
 
 malade. On parle d'une affaire près de Saint Cloud Ville
 
-il a d'Avray — Je vais avec d'Alaux chez le père Gagarin, jésuite. Il est très aimable me prête des journaux.
+d'Avray — Je vais avec d'Alaux chez le père Gagarin, jésuite. Il est très aimable me prête des journaux.
 
 Mardi 11. Arrivée de neuf Prussiens chez nous.
 
 Un major, (von der Mülbe) un adjudant (graf Kospoth.)
 
-à un sergent avec 2 hommes, formant un bureau, plus
+un sergent avec 2 hommes, formant un bureau, plus
 
 es Le major l'adjudant dînent avec nous. Ils sont assez-
 
@@ -1083,60 +1040,58 @@ le mari le fils sont prisonniers depuis Sedan) l'autre
 chez M. Delaunay, directeur des Postes — Le Journal
 paraît aujourd'hui pour la dernière fois: J'ai été à
 l'Internationale, où j'ai vu M.Boullin Saint Amand, qui
-Mercredi 12. On se bat entre le Mont-Valérien et
+revient de Tours où il a vu ma mère & ma sœur — Mercredi 12. On se bat entre le Mont-Valérien et
 Saint Cloud. M. Tavernier est arrivé de Marly, nous
 l'annonçant.
 
-4 [p. 39] à Une ambulance Anglo-Américaine, est arrivée à Ver-
-- sailles, avec 2 nègres un singe. Us:
+[p. 39] à Une ambulance Anglo-Américaine, est arrivée à Versailles, avec 2 nègres un singe.
 Le major l'adjudant ne dineront plus avec nous —
-ils diîneront au petit Vatel ou aux Réservoirs, avec le à
-corps d'officiers — Ils sont polis. Wa.
+ils diîneront au petit Vatel ou aux Réservoirs, avec le
+corps d'officiers — Ils sont polis.
 J'ai été à l'Internationale à l'hôpital militaire. a
-aussi à la Bibliothèque, au bureau de l'État civil. EE.
+aussi à la Bibliothèque, au bureau de l'État civil.
 Passé la soirée chez M. Bersot, avec M. Délerot.
-Jeudi 13. Bonnes nouvelles. Une circulaire de À
+Jeudi 13. Bonnes nouvelles. Une circulaire de
 Gambetta, datée de Tours, sur la situation de Paris.
 Gambetta est ministre de la guerre à Tours. Sa circulaire est très belle — Expulsion des habitants de
-Garches. On dit, d'une façon à peu près certaine, A
-que les Prussiens, maîtres d'Orléans en ont été chassés AUS
-par les français. 5 000 bavaroïs auraient péri.
-Gustave d'Alaux dine avec nous. SNS
-ï Été chez le P. Gagarin. Un brave homme, très-
+Garches. On dit, d'une façon à peu près certaine,
+que les Prussiens, maîtres d'Orléans en ont été chassés
+par les français. 5 ooo bavarois auraient péri.
+Gustave d'Alaux dîne avec nous.
+Été chez le P. Gagarin. Un brave homme, très-
 agréable
 Vendredi 14. Pas de nouvelles. L'affaire d'Orléans ‘tes
 4 semble mise en doute. Été chez le Père Gagarin à
 Un général français, (d'Etat-Major) est arrivé aujour- NE
-d'hui au Quartier-Général. On ne sait pourquoi — Le
-Le conseil municipal a voté une réponse à la proclamation ne
-de Gambetta. M.M. Bersot Délerot dinent chez
+d'hui au Quartier-Général. On ne sait pourquoi —
+Le conseil municipal a voté une réponse à la proclamation
+de Gambetta. M.M. Bersot Délerot dînent chez
 nous.
-Samedi 15. Rien de nouveau. On continue à commenter l'arrivée du g‘! français. C'est, dit-on, le général A Le
+Samedi 15. Rien de nouveau. On continue à commenter l'arrivée du g‘! français. C'est, dit-on, le général
 Boyer, venant de la part de Bazaine — Il demeure dans En
 la maison d'Agnan, rue Satory. Il est gardé étroiteles cahiers Arnold Scherer à
 au [p. 40] Dimanche. 16. Rien de nouveau — Mac-Lean dîne
 avec nous. —
-la Centralisation. Déjeûné à h. Été voir Mac-Lean: il
+Lundi ij. Levé à 7 h. Travaillé. Lu Odilon-Barrot. la Centralisation. Déjeûné à h. Été voir Mac-Lean: il
 m'a annoncé la prise de Soissons.
-le Royal, partant pour S‘-Germain, Promené
-avec Délerot. Passé à la mairie. Barbu, qui m'annonce que la conduite du Conseil municipal de Versailles
+Vu le Royal, partant pour S‘-Germain, Promené
+avec Délerot. Passé à la mairie. Vu Barbu, qui m'annonce que la conduite du Conseil municipal de Versailles
 est pleinement approuvée à Tours.
 Le nonce du Pape est à Versailles, (Chigi) Travaillé:
 jusqu'à 3 heures. Eté chez Mac Lean; à l'Internationale.
-Proclamation de Gambetta: très-encourageante. Diîné
+Proclamation de Gambetta: très-encourageante. Dîné
 chez M. Bersot avec M. Délerot.
-Le g°! Boyer est reparti hier soir à 9 h. en voiture ne
+Le g°! Boyer est reparti hier soir à 9 h. en voiture
 fermée.
-Mardi 18.‘Pas de nouvelles du dehors. Mais à Ver-;
-sailles, arrestation de M. Lesourd, hier soir à
+Mardi 18.‘Pas de nouvelles du dehors. Mais à Versailles, arrestation de M. Lesourd, hier soir à
 Il a passé la nuit dans une cellule infecte, à la maison
 d'arrêt, Rue Saint-Pierre: ce matin on l'a expédié sur
-Corbeil. Son sort n'est pas encore réglé. À
-Aujourd'hui jour de naissance du Prince-Royal — Les à
-È eaux ont joué. J'ai vu le roi, gros homme à la figure
+Corbeil. Son sort n'est pas encore réglé.
+Aujourd'hui jour de naissance du Prince-Royal — Les
+eaux ont joué. J'ai vu le roi, gros homme à la figure
 enluminée, le Royal, Bismarck le major de
 Moltke.
-M. Bersot est venu le soir. À
+M. Bersot est venu le soir.
 Mercredi 19 oct. 70. 11 y a aujourd'hui un mois que
 les Prussiens sont à Versailles, que l'investissement
 est complet autour de Paris.
@@ -1147,14 +1102,13 @@ craint quelque chose. Déjà, depuis plusieurs jours, les
 matin: les officiers bouclent leurs valises; on est
 même venu les réveiller la nuit, dans plusieurs maisons.
 M. Lesourd est parti pour Mayence, où il sera prisonnier sur parole.
-Un officier Prussien, arrivé à la mairie, dit à l''Em-;
-ployé, chargé du service des logements, de réserver
+Un officier Prussien, arrivé à la mairie, dit à l''Employé, chargé du service des logements, de réserver
 les plus beaux logements, parce qu'il va y avoir un
 congrès.
 M. Journault de Sèvres, est venu à Versailles —
 Jeudi 20 oct. La nouvelle d'un congrès se confirme:
 mais ce n'est pas en vue de la paix; c'est un congrès de
-princes allemands, sans doute pour achever l'unité de à
+princes allemands, sans doute pour achever l'unité de
 l'Allemagne.
 On se bat à Dreux, dit-on. Il y a trois jours, on aurait
 battu les Prussiens à Villejuif.
@@ -1168,18 +1122,15 @@ Celle Saint-Cloud, jusqu'à 9 h. On suppose que c'est une
 simple attaque sur le Mont-Valérien. Je sors un instant
 avant déjeûner. Après déjeûner, visite de M. Hottinguer,
 en uniforme de chevalier de Saint-Jean. Lettre de ma
-mère. )
-
-les cahiers d'Arnold Scherer
+mère.
 [p. 42] A je vais chez le Père Gagarin, où je reste jusqu'à
 2 h. passées. En sortant de chez lui, j'entends une
-ï canonnade diabolique, toujours de ce côté. On m'apEu prend qu'elle a repris depuis une heure environ. Je cours
+canonnade diabolique, toujours de ce côté. On m'apprend qu'elle a repris depuis une heure environ. Je cours
 à la mairie. Partout dans les rues, les Prussiens sont
-à en proie à la plus vive agitation. Fantassins, cavaliers,
-à artilleurs courent chevauchent de tous côtés. C'est
+en proie à la plus vive agitation. Fantassins, cavaliers,
+artilleurs courent chevauchent de tous côtés. C'est
 une alerte: à la mairie, où l'intendant fait une distribution d'ustensiles aux soldats, une sonnerie retentit,
-les voilà tous partis. De tous côtés arrivent des batte-
-à ries d'artillerie, des pelotons d'infanterie, des corps de
+les voilà tous partis. De tous côtés arrivent des batteries d'artillerie, des pelotons d'infanterie, des corps de
 cavaliers qui partent précipitamment. Des officiers
 d'ordonnance partent aussi à bride abattue par la rue
 des Chantiers pour aller prévenir le Prince-Royal; le
@@ -1188,14 +1139,14 @@ A la préfecture, de Moltke arrive en voiture repart
 bientôt de même. Le roi le prince royal partent aussi.
 Les versaillais sont émus, comme on peut bien le
 penser: partout se forment des groupes, sur les avenues
-sur les boulevards principalement à
-Il ne reste plus que quelques bataillons massés sur la À
+sur les boulevards principalement
+Il ne reste plus que quelques bataillons massés sur la
 place d'Armes, comme réserve, deux canons braqués (
 sur l'avenue de Paris.
 A l'Internationale, on prépare des ambulances. On
-: m'indique une maison d'où on peut voir par une lucarne, …
+m'indique une maison d'où on peut voir par une lucarne,
 une partie de l'affaire. (n° 81 Rue de la Paroisse.) Je
-grimpe en toute hâte, je vois devant moi, une lignede
+grimpe en toute hâte, je vois devant moi, une ligne de
 bois; (les bois des Hubies, tous ceux qui sont au sud
 de Jardy,) en deça des bois, une grande plaine. La
 bataille est à deux lieues de Versailles à peine; c'est
@@ -1203,20 +1154,19 @@ une sortie considérable, appuyée par les canons du
 Valérien. Audessus du bois, on voit paraître à chaque
 
 [p. 43] instant les obus qui éclatent en fumée blanche. Ce
-; matin, nous dit-on, la fumée blanche paraissait à NE
+matin, nous dit-on, la fumée blanche paraissait à
 l'extrême droite du spectateur; maintenant elle est en:1510
 
-face de nous, juste au nord de Jardy. La ligne de NES
+face de nous, juste au nord de Jardy. La ligne de
 bataille s'étend probablement jusqu'à Beauregard la
 
 Celle Saint-Cloud.
 
-Dans la plaine située en deça des bois, nous voyons Le
+Dans la plaine située en deça des bois, nous voyons
 
 des cuirassiers blancs en déroute. Ce matin on a
 
-des cavaliers des fantassins débandés, assez nom- ai
-breux. Le canon tonne plus rarement plus faiblement, de temps en temps pourtant il se rapproche; à À
+vu des cavaliers des fantassins débandés, assez nombreux. Le canon tonne plus rarement plus faiblement, de temps en temps pourtant il se rapproche; à
 
 5 b. 1/2, tout est fini; alors les nouvelles commencent à
 arriver; les cancans de pleuvoir. A demain les détails
@@ -1240,16 +1190,15 @@ pas à une affaire aussi importante; ils n'avaient que
 30 cartouches. Il paraît que les Français ont occupé
 Bougival, s'y sont établis: ce qui explique pourquoi
 
-les Prussiens ont fait là un certain nombre de prisonniers en enlevant la position. Les français ont surtout y
+les Prussiens ont fait là un certain nombre de prisonniers en enlevant la position. Les français ont surtout
 perdu du monde dans la retraite.
 
-J'ai arriver les prisonniers français; il yen avait
+J'ai vu arriver les prisonniers français; il y en avait
 
 52 ou 53, pas plus. Un capitaine de ligne, un lieutenant
 
 de mobiles, deux francs tireurs, un ou deux soldats de
 
-les cahiers d'Arnold Scherer
 [p. 44] mobile, une demi-douzaine de zouaves, le reste,
 troupes de ligne. Coups de plat de sabre aux spectateurs. On nous a aussi pris deux canons —
 Les Prussiens avouent 500 blessés tués de part
@@ -1269,15 +1218,14 @@ signal d'alarme est donné, les hommes doivent rester
 ou rentrer chez eux. — Sans quoi, après sommation, on
 tire sur les passants.
 Sorti avec mon père: été à la mairie. Nouvelle visite
-.. de M. Hottinger avant diner —
-Gustave d'Alaux a diné chez nous —
+de M. Hottinger avant diner —
+Gustave d'Alaux a dîné chez nous —
 Lundi 24 oct. Départ du major Prussien, de la
 plus grande partie de nos garnisaires. Il reste l'adjudant
 - 2 hommes: l'adjudant est souffrant d'une fluxion.
 J'ai travaillé assez longtemps aujourd'hui.
 Sorti à 4 h. Assisté à un immense enterrement [p. 45] militaire Prussien; au cimetière N. Dame: 3 colonels, des
-officiers bavarois; en tout onze cercueils: musique mili-: à
-taire splendide: un premier cortège de trois cercueils,
+officiers bavarois; en tout onze cercueils: musique militaire splendide: un premier cortège de trois cercueils,
 col. Prussien 2 off. Bavarois) escorté de dragons
 bleus, a descendu la rue Satory en jouant une marche
 funèbre admirable: je n'ai jamais entendu de plus belle
@@ -1294,7 +1242,7 @@ d'un simple drap blanc —
 En partant de la place d'armes, la musique du 2“ cortège a joué la marche funèbre de Chopin, d'une façon
 incomparable.
 Un autre cortège a encore rejoint les 2 autres au cimetière.
-. Les troupes ont tiré à deux reprises, trois salves de
+Les troupes ont tiré à deux reprises, trois salves de
 Deux services ont été faits sur la tombe: l'un protestant, l'autre catholique, tous les deux en allemand.
 Deux pasteurs un prêtre ont parlé sur cette fosse
 ouverte, où onze officiers allemands dormaient.
@@ -1302,21 +1250,21 @@ L'un des pasteurs a fini son discours par cette belle
 prière: « que le Seigneur vous maintienne en paix
 
 les cahiers d'Arnold Scherer
-[p. 46] en prospérité; » le dernier mot de sa prière se trouvait être Frieden, à ce moment la musique a joué une À
+[p. 46] en prospérité; » le dernier mot de sa prière se trouvait être Frieden, à ce moment la musique a joué une
 mélodie si douce si voilée, que tout le monde était
 ému.
-res Retour de notre ambulance de Dreux —
-Diner chez M. Bersot avec M. Délerot. À
+Retour de notre ambulance de Dreux —
+Diner chez M. Bersot avec M. Délerot.
 Après diner, nous sortons pour admirer une splendide
-à aurore boréale — Je n'en avais jamais vu avant.
-LE Nous avons lu aujourd'hui des Zndépendances Belges. à
-) Nous voyons en somme beaucoup de journaux, anglais,
+aurore boréale — Je n'en avais jamais vu avant.
+Nous avons lu aujourd'hui des Zndépendances Belges.
+Nous voyons en somme beaucoup de journaux, anglais,
 Désagrément à la mairie entre un lieutnt de police
 Prussien des conseillers, à propos d'une réquisition. de
 è. Le Prussien, fou de colère, dégaîne — Puis il va cher-!
 1 cher des soldats du poste, fait emmener MM. Laurent À
-Hänin, de Montfleury Albert Joly — Ils sont relächés
-à aussitôt.
+Hänin, de Montfleury Albert Joly — Ils sont relâchés
+aussitôt.
 Mardi 25. Départ de notre lieutenant Prussien, assez
 souffrant, avec son brosseur
 - Rien de nouveau du tout. Travaillé &lu des journaux — à
@@ -1326,7 +1274,7 @@ Bonnes nouvelles de Dreux de Châteaudun.
 M.M. Bersot, Délerot Gustave d'Alaux viennent le
 soir après diner.
 Jeudi 27. Nouvelle de la prise de Metz — Sérénade
-Réquisition de 6 000 couvertures pour les soldats; les
+à la Préfecture le soir. Réquisition de 6 000 couvertures pour les soldats; les
 
 [p. 47] conseillers municipaux vont en quêter chez les habi-
 
@@ -1346,11 +1294,13 @@ Visites de M.M. Ephrussi, de Paris, Hoff, de la
 
 gazette d'Augsbourg.
 
-Dimanche 30. Thiers a passé quelques heures ici me
-ce matin. Il a déjeûné aux Réservoirs avec Horace Wet
+Dimanche 30. Thiers a passé quelques heures ici
+ce matin. Il a déjeûné aux Réservoirs avec Horace
 Delaroche. Il est reparti dans la journée doit revenir
 
 demain.
+
+Gustave d'Alaux à dîner.
 
 Lundi 31 octobre 1870. Travaillé — Visite de
 
@@ -1358,11 +1308,11 @@ M. Epbrussi. Visites de M.M. B. S‘-Hilaire, Welten —
 
 Thiers est arrivé à Versailles, de retour de Paris, on
 
-ne sait rien de nouveau — EN
+ne sait rien de nouveau —
 
 Le soir, canon, énergiquement. Nous dinons chez
 
-M. Bersot, avec M. Délerot. Barbu vient le soir. à
+M. Bersot, avec M. Délerot. Barbu vient le soir.
 
 Mardi 1°" novembre. Le temps est de nouveau au
 
@@ -1376,7 +1326,7 @@ ici
 Mon père a vu M. Thiers Paul de Rémusat
 Cochery.
 Mercredi 2 novembre. Rien de nouveau — sauf l'arrestation de M. de Raynal, substitut, ce matin: on
-- ignore les motifs. Mon père a été passer la soirée chez
+ignore les motifs. Mon père a été passer la soirée chez
 Thiers: moi à l'Internationale. — Depuis vendredi soir,!
 le canon tonne jour nuit, avec des intermittences: on
 l'entend plus la nuit que le jour.
@@ -1384,11 +1334,11 @@ Jeudi 3 novembre 1870. Le canon continue. Rien de
 nouveau. Dîner chez M. Lebourdais avec MM. Délerot
 Bersot.
 Vendredi {. Rien de nouveau. M.M. Délerot Bersot
-dinent chez nous — G. d'Alaux dans la soirée.
+dînent chez nous — G. d'Alaux dans la soirée.
 Samedi 5. Encore rien — Mon père voit Thiers, qui
 partira probablement lundi. Il a été ce matin à Sèvres,
-il a eu, de l'autre côté de la Seine, une entrevue avec à
-qqun de Paris — Il a sauté en bateau, trompant la surveillance des Prussiens, puis il est tranquillement |.
+il a eu, de l'autre côté de la Seine, une entrevue avec
+qqun de Paris — Il a sauté en bateau, trompant la surveillance des Prussiens, puis il est tranquillement
 revenu — (Tous nos Prussiens reviennent pour 4 jours)
 Arrestations de M.M. Albert Harel, substitut, Thiroux,
 dir. des Postes.
@@ -1399,8 +1349,8 @@ Le Préfet a défendu à la magistrature de rendre la
 justice autrement qu'au nom de Napoléon III
 Dimanche 6. Sortis après déjeûner, après une visite
 
-[p. 49] — Travaillé — G. d'Alaux à diner. Après dîner, mon
-père chez Thiers, revient à 11 h. avec de mauvaises nouvelles. Les négociations sont à peu près rom- NE:
+de Mc Lean. Été à la mairie. Vu de Moltke — Rentrés [p. 49] — Travaillé — G. d'Alaux à diner. Après dîner, mon
+père va chez Thiers, revient à 11 h. avec de mauvaises nouvelles. Les négociations sont à peu près rom- NE:
 Lundi 7. Les négociations sont rompues. Thiers;
 est parti. On a refusé à Cochery un sauf-conduit pour
 aller faire une dernière tentative à Paris. (un factionpaire Prussien blessé la nuit.) Visites de Rosseuw
@@ -1416,7 +1366,7 @@ Le soir M.M. Hoff, G. d'Alaux, Délerot, Bersot.
 Jeudi 10. Forte tombée de neige — Rien de nouveau.
 Arrivée des principicules allemands. Sortis assez tard —
 (amende de 2000 fr. indemnité 2000 fr. récompense
-. pour la sentinelle blessée.
+pour la sentinelle blessée.
 Vendredi 11 nov. 1870. A 4 h. du matin canonnade
 épouvantable, mais courte. Réquisition de 6000 chemises,
 Le congrès des plénipotentiaires allemands continue:
@@ -1424,41 +1374,39 @@ d'autre part, les ducs d'Oldenbourg, de Bade, de
 Mecklembourg, arrivent un à un, on parle d'une
 séance solennelle du Reichstag, qui se tiendrait au
 
-les cahiers d'Arnold Scherer
-[p. 50] château de Versailles, qui proclameraït Guillaume de
+[p. 50] château de Versailles, qui proclamerait Guillaume de
 Prusse, empereur d'Allemagne. Mais c'est loin d'être "7
 On sait que la ville de Versailles a été requise de
 payer 2000 fr. d'indemnité au soldat blessé l'autre nuit,
-À rue des chantiers, 2000 fr. à titre de récompense à
+rue des chantiers, 2000 fr. à titre de récompense à
 celui qui dénoncera le meurtrier. Vive discussion dans le
 Conseil municipal. M. Rameau refuse de signer l'affiche
 promettant ces 2000 fr. Elle est signée par M. Lasne,
 Il paraît que la ré-arrestation de M. Thiroux, son
 envoi en Allemagne (ainsi que M.M. de Raynal Harel,
-“EM viendrait d'un désaccord entre le Préfet Prussien de
-Voïigts-Rhetz, le command! la place — Le préfetavait
+viendrait d'un désaccord entre le Préfet Prussien de
+Voigts-Rhetz, le command! la place — Le préfet avait
 ordonné la mise en liberté provisoire de M. Thiroux
-von Voigts-Rhetz l'a fait de nouveau arrêter — Le motif A
+von Voigts-Rhetz l'a fait de nouveau arrêter — Le motif
 de l'arrestation c'est que M. Thiroux avait adressé à
-; ses employés une circulaire pour leur rappelér l'art
-du code pénal. Le préfet Prussien qui avait, posté- “0
-rieurement à cette circulaire, demandé à M. Thiroux son
+ses employés une circulaire pour leur rappeler l'art
+du code pénal. Le préfet Prussien qui avait, postérieurement à cette circulaire, demandé à M. Thiroux son
 concours, se l'était vu refuser, l'avait révoqué: mais
-qu'après la révocation de celui-ci, quoique la circulaire À
+il n'avait eu connaissance de la circulaire de M. Thiroux qu'après la révocation de celui-ci, quoique la circulaire
 eut été écrite avant. Il l'a alors fait arrêter. On a tiré
 M. Thiroux le lendemain, de sa cellule infecte, on l'a
 fait comparaître devant le préfet, pour procéder à
-l'instruction; le préfet lui a reproché d'avoir adressé À
+l'instruction; le préfet lui a reproché d'avoir adressé
 une circulaire à ses employés, en qualité de directeur
 des postes, alors qu'il était révoqué. M. Thiroux a
-répondu qu'il avait adressé la circulaire avant. Le préfet a alors répondu: Monsieur, vs. savez bien que les À
+répondu qu'il avait adressé la circulaire avant. Le préfet a alors répondu: Monsieur, vs. savez bien que les
 employés Français sont révoqués par le seul fait de
 
 [p. 51] occupation allemande. Thiroux a allégué comme preuve
 
-. du contraire: 1° La demande de concours à lui adressée. et
-2° La révocation en forme dont il avait été l'objet. Le #4
-préfet s'est fâché, lui a dit qu'il ne comptait pas discuter Me
+du contraire: 1° La demande de concours à lui adressée.
+2° La révocation en forme dont il avait été l'objet. Le
+préfet s'est fâché, lui a dit qu'il ne comptait pas discuter
 avec lui, l'a renvoyé en prison. Puis le lendemain, il
 l'a mandé lui a fait savoir qu'il était libre, à condition 1 “es
 matin, Thiroux a promis le lendemain matin, il a été
@@ -1467,34 +1415,31 @@ arrêté. Le surlendemain à 7 h. il partait pour Minden.
 Aujourd'hui, longue visite de Gustave d'Alaux; je
 
 travaille avec lui.
-MM. Délerot Bersot dinent chez nous — Canon AU
+MM. Délerot Bersot dînent chez nous — Canon
 avant dîner
-Samedi 12 novembre. Visite de Lean — Bonnes ‘#4
+Samedi 12 novembre. Visite de Lean — Bonnes
 nouvelles d'Orléans, qui est repris par les Français.
-Les Bavarois ont perdu 2 canons à Artenay. Les "ESS
+Les Bavarois ont perdu 2 canons à Artenay. Les
 Prussiens sont furieux contre von der Tann —
 Deux divisions sont parties Lundi pour Chartres.
 Je travaille jusqu'à 2 heures. Je sors à avecmon
 père. Je vais à la mairie. M. Délerot m'apprend que
-Hoff s'est suicidé, que M. Passa l'a enterré ce matin — TA
-Plus tard je vais à son hôtel avec mon père nous A
-apprenons quelques détails. Ce pauvre garçon avait À.
-écrit dans la gazette d'Augsbourg, dont il était corres- ni.
-pondant, que les journalistes anglais étaient mieux à
+Hoff s'est suicidé, que M. Passa l'a enterré ce matin —
+Plus tard je vais à son hôtel avec mon père nous
+apprenons quelques détails. Ce pauvre garçon avait
+écrit dans la gazette d'Augsbourg, dont il était correspondant, que les journalistes anglais étaient mieux
 traités à Versailles que les journalistes allemands.
 M. de Bismarck se fâcha, lui signifia l'ordre de
-. retourner en Allemagne. Le malheureux fut pris d'un
-accès de désespoir, s'empoisonna. Le mercredi, il A
-prenait le ‘thé chez nous, empruntait même un livre à
-
-les cahiers d'Arnold Scherer
+retourner en Allemagne. Le malheureux fut pris d'un
+accès de désespoir, s'empoisonna. Le mercredi, il
+prenait le ‘thé chez nous, empruntait même un livre
 [p. 52] à mon père — Le Jeudi à 4 il faisait demander une;
 voiture, qu'on n'a pas pu lui trouver; il parut ne pas
-5 s'en inquiéter, à 5 h. 1/2 il rentra chez lui. A
+s'en inquiéter, à 5 h. 1/2 il rentra chez lui. A
 7 heures, un de ses amis venait le chercher, on frappait à
-sa porte, il ne répondait pas. Onle crut sorti. A 4 heures
-1 du matin, la fille de l'hôtel voyait sa chandelle qui
-brûlait encore dans sa chambre. A 7 h. du matin, il ne à
+sa porte, il ne répondait pas. On le crut sorti. A 4 heures
+du matin, la fille de l'hôtel voyait sa chandelle qui
+brûlait encore dans sa chambre. A 7 h. du matin, il ne
 sonnait point, comme d'habitude, pour son café; on
 entra dans sa chambre. Il était étendu mort sur son lit,
 tout habillé, sa fiole de poison à côté de lui.
@@ -1503,26 +1448,26 @@ Paris sont arrivées aujourd'hui à Versailles. Les
 bonnes nouvelles d'Orléans se confirment.
 Dimanche 13 nov. Rien de bien nouveau — Capture
 d'un 3° ballon, avec 3 aéronautes — Lors de la capture;
-des 2 ballons précédents, on a tenu un conseil de À
+des 2 ballons précédents, on a tenu un conseil de
 guerre, pour savoir ce qu'on ferait des aéronautes —
 Bismarck a demandé énergiquement qu'on les fusillât.
-Mais le conseil a décidé simplement qu'on les enverrait à
+Mais le conseil a décidé simplement qu'on les enverrait
 en Allemagne.
 Hoff s'est empoisonné avec de l'arsenic. Le pauvre.
 garçon était, dit-on, d'une bonne famille de Mannheim
-Lewyssohn, son ami, est parti l'Allemagne — Il a dû Là
-beaucoup souffrir. Son corps était, paraît-il convulsionné — Ses yeux ouverts, une jambe, pendant hors À
+Lewyssohn, son ami, est parti l'Allemagne — Il a dû
+beaucoup souffrir. Son corps était, paraît-il convulsionné — Ses yeux ouverts, une jambe, pendant hors
 du lit — un couteau ouvert, à côté du verre
 Gustave d'Alaux à diner. Été chez de Charn'acé
-Lundi 14 nov 70. Il y a une quinzaine de jours, À
+Lundi 14 nov 70. Il y a une quinzaine de jours,
 les Prussiens ont renoncé, (ec à d. le Royal) à
 
 650 000 [p. 53] fr. qu'ils réclamaient pour réquisitions non
-fournies, pour le corps d'armée du prince héréditaire. te
+fournies, pour le corps d'armée du prince héréditaire.
 
 Les Prussiens qui sont la maison Deffaudis ont
 mis hier le feu à la cheminée la 2° fois, se sont
-saoulés avec 5 ou 6 officiers de leurs camarades, ont À
+saoulés avec 5 ou 6 officiers de leurs camarades, ont
 fini par mettre à la porte le concierge et sa femme —
 
 Visite de Gustave d'Alaux — Dîner chez M. Bersot
@@ -1547,41 +1492,37 @@ Le préfet de Brauchitsch a écrit au conseil municipal
 
 pour lui communiquer un rapport d'un sieur Baron, qui,
 prévoyant le jour, où par la capitulation de Paris, la
-ville de Versailles se trouverait affamée, conseille au À
+ville de Versailles se trouverait affamée, conseille au
 
 Préfet, chargé des intérêts de la ville, de forcer celle-ci
-à faire un grand magasin, que lui, Baron, se chargerait y
+à faire un grand magasin, que lui, Baron, se chargerait
 de fournir des denrées nécessaires. — ces marchandises qu'il dit être nécessaires, qui ne sont pas
-celles on a réellement besoin) il faudra les acheter à
-
-les cahiers d'Arnold Scherer
+celles on a réellement besoin) il faudra les acheter
 [p. 54] au prix indiqué par lui — En outre, il ne pourra pas les
 livrer à Versailles — Elles seront remises à Nogent
 J'Artaud, près de Château-Thierry, d'où la ville devra
-JATUES les faire venir ses risques périls) D'après l'état
+JATUES les faire venir (à ses risques périls) D'après l'état
 fourni par Baron, on peut juger que ces marchandises
 se montent environ à 5 ou 600 000 fr. Un quart du prix
 devra être payé immédiatement le reste lorsque les
-Es marchandises arriveront à Nogent l'Artaud, —(Or, elles
+marchandises arriveront à Nogent l'Artaud, —(Or, elles
 y sont, on les [a] vues: donc, il touchera le tout immédiatement.)
 Ainsi 1° La ville sera contrainte à s'approvisionner
 de marchandises dont elle n'a pas besoin. 2° Elle
 courra le risque de les voir pillées de Nogent l'Artaud
 à Versailles. 3° Elle paiera les marchandises au prix
-Des indiqué par Baron. 4° L'autorité Prussienne obtiendra
-mi: gratis, sous forme de réquisitions, les marchandises
+indiqué par Baron. 4° L'autorité Prussienne obtiendra
+gratis, sous forme de réquisitions, les marchandises
 livrées à Versailles. 5° En cas de départ des Prussiens,
 le magasin sera pillé —
-; Enfin, si la ville objecte sa pauvreté, Brauchitsch fera
+Enfin, si la ville objecte sa pauvreté, Brauchitsch fera
 reparaître son banquier Juif de Francfort, Betzold, dont
 les propositions d'emprunt ont déjà été repoussées une
-rère fois. (IL est évident que Brauchitsch est associé à à
-; Baron à Betzold) Le mot forcer (la ville) revient
-plusieurs fois le rapport de Baron. à
-Cependant aujourd'hui Jeudi (17 nov. 1870) un concurrent, s'est présenté, offrant de livrer des marchan-
-È dises à meilleur prix que Baron, de les amener luimême à Versailles, de Nogent l'Artaud. Il est probable
-"que c'est encore un tour de Brauchitsch.— Rien de nou-
-LE veau, sinon la confirmation des nouvelles d'Orléans.
+rère fois. (IL est évident que Brauchitsch est associé à
+Baron à Betzold) Le mot forcer (la ville) revient
+plusieurs fois le rapport de Baron.
+Cependant aujourd'hui Jeudi (17 nov. 1870) un concurrent, s'est présenté, offrant de livrer des marchandises à meilleur prix que Baron, de les amener luimême à Versailles, de Nogent l'Artaud. Il est probable
+"que c'est encore un tour de Brauchitsch.— Rien de nouveau, sinon la confirmation des nouvelles d'Orléans.
 Promené les bois avec mon père, M.M. Housay,:
 Mainguet Barbu; D'alaux le soir — À
 set)
@@ -1590,23 +1531,22 @@ MoN tu SEA de MAS y".
 [p. 55] (eme cahier)
 
 Journal de l'invasion à Versailles — (1870-1871)
+Du 18 novembre 1870 au
 Jour du départ des troupes Prussiennes.:
-Vendredi 18 novembre 1870. Rien de nouveau, à
+Vendredi 18 novembre 1870. Rien de nouveau,
 sauf la reprise de Dreux par les Prussiens, sur 6 ou
-8 000 mobiles, M.M. Délerot Bersot dinent chez nous.
+8 000 mobiles, M.M. Délerot Bersot dînent chez nous.
 Commencé un travail sur la décentralisation.
 de nouveau. L'affaire de Dreux semble se réduire. On
 s'est battu à Châteauneuf — Dimanche, retour de
 Lean. Promené avec Joly. On dit que Houdan est A a
 Lundi 21 novembre. Nous apprenons ce matin
-que notre adjudant a été blessé à la tête, à Vaucres-. me.
-son —Le mont-Valérien, fait, paraît-il, un feu d'enfer — Le
-major a renvoyé son cheval à Versailles pour le mettre mn:
-en sûreté — On dit que avons été battus à Chàteauneuf. — A 7 h. du soir, inauguration des cours ps:
+que notre adjudant a été blessé à la tête, à Vaucresson —Le mont-Valérien, fait, paraît-il, un feu d'enfer — Le
+major a renvoyé son cheval à Versailles pour le mettre
+en sûreté — On dit que avons été battus à Chàteauneuf. — A 7 h. du soir, inauguration des cours
 d'adultes, à l'école de la rue Saint Simon — Discours
-: de M.M. Rameau Bersot.
+de M.M. Rameau Bersot.
 
-les cahiers d'Arnold Scherer
 [p. 56] La Russie a dénoncé, il y a déjà qques jours, le
 traité de Paris de 1856.
 Mardi 22 nov. Rien de bien nouveau. Je vais voir
@@ -1616,7 +1556,7 @@ paraît qu'une coalition se formerait contre la Prusse
 l'Italie, la Turquie la Pologne.
 Le soir, nous allons avec mon père, au cours d'adultes,
 où mon père fait une lecture, avec commentaires, d'un
-3 chapitre de de Saussure sur Chamonix.
+chapitre de de Saussure sur Chamonix.
 Mercredi 23 nov. On parle d'une affaire à Rueil,
 d'une autre à Dreux, d'une autre à Châtillon sur
 Seine, où nous aurions été heureux. Mais rien de positif.
@@ -1629,31 +1569,30 @@ affaire à Artenay. un journal allemand la note
 de Thiers sur ses entrevues avec Bismarck. Suite de
 l'affaire Baron-Brauchitsch — Tripotages de M. Dietz
 dans l'affaire — —
-Vendredi 25 novembre 1870. Le Moniteur Prus
-sien constate la présence d'Odo Russel à Versailles —
+Vendredi 25 novembre 1870. Le Moniteur Prussien constate la présence d'Odo Russel à Versailles —
 paraît que les journaux anglais ont embrassé chaudement la cause de la France — Changement de front complet. On dit que les français jettent des ponts à Bezons
 à Chatou — On dit aussi que Vernon, (Eure) aurait
 résisté aux Prussiens: on aurait massacré pris beaucoup d'hommes 3 canons — (les francs-tireurs.)
 
-[p. 57] Après dîner, j'ai été à l'école S'-Simon, où Anquetil a à
+[p. 57] Après dîner, j'ai été à l'école S'-Simon, où Anquetil a
 lu des lettres Persanes, où Colomb a fait une bonne
-leçon sur les Gaulois: (c'est le commencement de son Ni
+leçon sur les Gaulois: (c'est le commencement de son
 cours d'histoire de france) — d'Alaux le soir —
 
 Samedi 26 novembre. On parle de l'arrivée de
 Thiers. Le Moniteur Prussien annonce la conclusion
 définitive du traité qui unit Bade, la Bavière Hesse
-Darmstadt, à la Confédération du Nord. Le
+Darmstadt, à la Confédération du Nord.
 
 On annonce une grande bataille pour aujourd'hui ou
 demain entre Tours Orléans —
 
-On s'est battu, dit-on, à Sèvres à Cloud —
+On s'est battu, dit-on, à Sèvres à S' Cloud —
 
 M.M. Bersot Délerot ont dîné chez nous — Après
 diner, j'ai été avec: M. Délerot à une leçon de Dietz fils,
 
-(rue Simon) sur les écoles dans l'antiquité.
+(rue S' Simon) sur les écoles dans l'antiquité.
 
 Entre onze heures minuit, canonnade assez forte —
 
@@ -1681,19 +1620,19 @@ est Sèvres, Meudon, Bellevue —
 
 LE [p. 58] Je devais aller à Sèvres, avec Délerot Albert Joly,
 
-; pour y faire une leçon sur la liberté, à l'école de
+pour y faire une leçon sur la liberté, à l'école de
 
-à Sèvres. — arrivés au coude de l'avenue de Paris,
+Sèvres. — arrivés au coude de l'avenue de Paris,
 
 ES avons rencontré des femmes qui nous ont dit qu'il
 
-4 était inutile de continuer. L'alarme avait été donnée
+était inutile de continuer. L'alarme avait été donnée
 
 3 fois ce matin sur la route de Viroflay à Châville
 
 les français, qui occupaient la Manufacture de
 
-Sèvres, étaient, disaient-elles, dans les boiïs de
+Sèvres, étaient, disaient-elles, dans les bois de
 
 Châville. Elles avaient entendu leurs clairons sonner la
 
@@ -1703,21 +1642,17 @@ Fur tend à ce qu'ils sonnent l'alarme d'un moment à l'autre.
 
 A l'Internationale, toutes les voitures sont convoquées
 
-a pour être dirigées, d'après les instructions Prussiennes
+pour être dirigées, d'après les instructions Prussiennes
 
-4 sur Villeneuve le Roi ou sur Saint Germain. {au crayon]
+sur Villeneuve le Roi ou sur Saint Germain. {au crayon]
 
-; (Ceci est expliqué plus tard, par la canonnade de Gen-
+(Ceci est expliqué plus tard, par la canonnade de Gennevilliers la sortie de Choisy le Roi):
 
-144 nevilliers la sortie de Choisy le Roi):
+Le canon qui avait cessé ce matin reprend, mais faiblement: les Prussiens rentrent dans le calme: les
 
-Le canon qui avait cessé ce matin reprend, mais fai-
+voitures rentrent chez elles après avoir attendu 3 heures
 
-A blement: les Prussiens rentrent dans le calme: les
-
-7e voitures rentrent chez elles après avoir attendu 3 heures
-
-à l'ordre de départ. La journée est tranquille.
+l'ordre de départ. La journée est tranquille.
 
 Le soir, mon père continue ses lectures sur les Alpes
 
@@ -1725,56 +1660,48 @@ le Mont Blanc, à l'école des adultes — Nous recon- à
 
 1 duisons d'Alaux Délerot chacun chez lui
 
-Le Moniteur Prussien constate des engagements vic-;
-
-torieux pour les Prussiens de divers côtés, mais aucun
+Le Moniteur Prussien constate des engagements victorieux pour les Prussiens de divers côtés, mais aucun
 succès extraordinaire — il y a une dépêche de Fréd-;
 Charles, ce qui prouve qu'il n'est pas pris, comme on
 
-? l'avait dit,
+l'avait dit,
 
-à En rentrant chez nous vers 11 heures, nous enten-
-
-y dons 5 ou 6 coups de canons espacés
+En rentrant chez nous vers 11 heures, nous entendons 5 ou 6 coups de canons espacés
 
 [p. 59] Mercredi 30. Le canon a tonné violemment toute la
 nuit. Ce matin, j'ai été, après déjeûner, à la grille de 1118
 l'avenue de Paris; j'ai entendu le roulement inces- \NÈNSE
 sant des mitrailleuses, entremêlé de canon
-Vers 1 h. le canon s'est à peu près tu, les mitrailleuses seules grondaient — à 2 h. le canon a repris AS
+Vers 1 h. le canon s'est à peu près tu, les mitrailleuses seules grondaient — à 2 h. le canon a repris
 avec force jusqu'à 3 h. 1/2, où j'écris ces lignes.
 Entre quatre cinq heures, tout s'est apaisé —
 Nous avons dîné chez M. Bersot avec M. Délerot au
 On annonce une défaite de l'armée de la Loire, une.: AS
 défaite de l'armée du Nord. Celle-ci est certaine, mais ‘ei
-- celle de la Loire mérite confirmation. ‘oi
-Leçon de M. Pigeonneau aux cours d'adultes. A pis
-Jeudi 1°" décembre. Rien de nouveau, sauf les nou- on
-velles de source Prussienne sur l'affaire de Beaune la
+- celle de la Loire mérite confirmation.
+Leçon de M. Pigeonneau aux cours d'adultes.
+Jeudi 1°" décembre. Rien de nouveau, sauf les nouvelles de source Prussienne sur l'affaire de Beaune la
 Rolande, qui paraissent très exagérées. — Qques pour
 coups de canon isolés. d'Alaux le soir
-Paris, vers L'Hay le 30, vers Champigny.
-Vendredi 2 décembre — Jour anniversaire du coup AS
-d'État. Pas de nouvelles: je me trompe, un congrès à Ni:
+— Il paraît que le 28 & le 29, on s'est battu au Sud de Paris, vers L'Hay le 30, vers Champigny.
+Vendredi 2 décembre — Jour anniversaire du coup
+d'État. Pas de nouvelles: je me trompe, un congrès à
 Londres, pour régler le conflit anglo-russe. L'affaire de
 Beaune la Rolande n'a pas été une défaite pour nous.
-L'affaire du 30 n'ont pas non plus été mau- ‘os
-vaises.
+L'affaire du 30 n'ont pas non plus été mauvaises.
 On continue à affirmer que le Fréd Charles est si
 On parle d'une victoire des Français près de Longjumeau, d'une autre à Méréville —. 1)
-M.M. Délerot Bersot dinent chez nous.
+M.M. Délerot Bersot dînent chez nous.
 
-À les cahiers Arnold Scherer:
 [p. 60] Le canon a un peu tonné aujourd'hui beaucoup
-daps la nuit (du 2 au
+dans la nuit (du 2 au
 . Samedi 3 décembre. Ce matin à 11 h. nous nous
-moi pour Sèvres, où Délerot nous a rejoints. Nous
-4 ï avons déjeùné chez M. Journault, maire de Sèvres,
+sommes mis en route. MM. Bersot, Albert Joly & moi pour Sèvres, où Délerot nous a rejoints. Nous
+avons déjeuné chez M. Journault, maire de Sèvres,
 avec 2 ou 3 conseillers municipaux. Après quoi, j'ai
-4 été faire, assisté de tous ces dignitaires, une conférence
-; aux élèves de l'école de Sèvres (garçons filles). Je
-16 leur ai parlé pendant près d'une heure demie de l'in-:
-dépendance nationale, je leur ai raconté les histoires de
+été faire, assisté de tous ces dignitaires, une conférence
+aux élèves de l'école de Sèvres (garçons filles). Je
+leur ai parlé pendant près d'une heure demie de l'indépendance nationale, je leur ai raconté les histoires de
 ) Washington, de Guillaume Tell, de Jeanne d'Arc.
 — Nous sommes revenus à 5 h. à Versailles — Nous
 avons entendu les canons français Prussiens dialok guer tout le long de la route, allant revenant —
@@ -1784,7 +1711,6 @@ Enfin, on les signale aussi à Malesherbes. — On dit aussi
 que Garibaldi est près de Fontainebleau — La situation
 paraît assez bonne — On reprend courage —
 Hier matin un ballon a passé ici —
-.
 Dimanche 4 décembre. On annonce une victoire de
 Ducrot sur la Marne — Les français seraient à Brie
 Comte Robert à Villeneuve Georges. — L'armée du
@@ -1802,7 +1728,7 @@ Lundi 5. Qques coups de canons isolés hier soir
 ce matin — Grandes nouvelles — Orléans est repris
 par les Prussiens, mais Ducrot occuperait la vallée de
 la Marne, ravitaillerait Paris, donnerait la main
-l'armée de la Loire —
+à l'armée de la Loire —
 Nous dinons chez M. Bersot avec Délerot. Après diner,
 nous allons entendre une leçon de Dietz, sur le Misan-
 Mardi 6. Triste journée, la plus triste que nous
@@ -1811,11 +1737,11 @@ mais après une défaite d'Aurelles de Paladines. Ducrot
 est rentré à Paris.
 J'ai vu arriver une batterie française, prise, dit-on près
 de Chartres.
-Mon père a vu Odo Russell W. H. Russell, correspdt, du Times — J'ai faitlune visite à Lean, chez qui
-j'ai un g*! américain, Duff, qui m'a prêté des!
+Mon père a vu Odo Russell W. H. Russell, correspdt, du Times — J'ai l'ait une visite à Lean, chez qui
+j'ai vu un g*! américain, Duff, qui m'a prêté des!
 journaux anglais.
 Mon père est très triste découragé — Il a fait une
-troisième leçon à la rue Simon, ce soir — à
+troisième leçon à la rue Simon, ce soir —
 La situation paraît grave, Paris ne pouvant plus se
 ravitailler, l'armée de la Loire étant battue, ainsi que
 celle du Nord — Comment tout cela finira-t-il? Il y a
@@ -1825,31 +1751,26 @@ On a envoyé un parlementaire à Trochu, pour lui
 [p. 62] annoncer la bataille d'Orléans, pour l'inviter à ne
 Dee envoyer un commissaire sur les lieux pour se convaincre
 
-a de la situation, pour conférer avec le gouvt. de Tours.
+de la situation, pour conférer avec le gouvt. de Tours.
 On parle aussi d'armistice — Mais le canon, qui continue
 
 3500 à tonner de loin en loin semble démentir ces bruits.
 
-34 4 Mercredi 7. On reçoit des nouvelles un peu meil-;
-leures — Orléans serait repris — Paladine n'aurait pas
+Mercredi 7. On reçoit des nouvelles un peu meilleures — Orléans serait repris — Paladine n'aurait pas
 
 assisté à la bataille avec le gros de l'armée. Gambetta
-a été blessé, dit-on. Le soir, après la leçon de Pigeon-
-
-108 neau, M.M. Bersot Délerot prennent le thé chez
+a été blessé, dit-on. Le soir, après la leçon de Pigeonneau, M.M. Bersot Délerot prennent le thé chez
 
 nous.
 
-ï ‘és Jeudi 8. La situation paraît de nouveau moins bonne.:
+Jeudi 8. La situation paraît de nouveau moins bonne.:
 
 Fox Les Prussiens deviennent monstrueux. Hier, ils ont
 4 150 demandé la liste de tous les hommes de 20 à 45 ans,
-susceptibles de faire partie de la levée en masse, mena-
+susceptibles de faire partie de la levée en masse, menaçant d'une amende les familles de ceux qui se déroberaient clandestinement. Aujourd'hui, 4 omnibus, par
+eux demandés, n'ayant pas été fournis à temps, ils ont
 
-4 (ie çant d'une amende les familles de ceux qui se dérobete; raient clandestinement. Aujourd'hui, 4 omnibus, par
-MAT. eux demandés, n'ayant pas été fournis à temps, ils ont
-
-12 mis en prison l'employé, chargé du service des voitures,
+mis en prison l'employé, chargé du service des voitures,
 
 ont envoyé dix garnisaires chez Rameau, Rémont,
 
@@ -1861,53 +1782,47 @@ J'ai été 2 fois chez Lean. Hier, j'ai fait la con-
 
 É 2 naissance du g*! américain Duff. — Les nouvelles sont
 
-“0 vagues — d'Alaux dîne avec nous —
+vagues — d'Alaux dîne avec nous —
 
-ne Vendredi 9. On prétend que Ducrot serait dans le
+Vendredi 9. On prétend que Ducrot serait dans le
 
-ff. br: Nord. — Sauf cela pas de nouvelles — M.M. Bersot
+Nord. — Sauf cela pas de nouvelles — M.M. Bersot
 
-Délerot dinent chez nous — Leçon de Colomb, le soir,
+Délerot dînent chez nous — Leçon de Colomb, le soir,
 
-[p. 63] Samedi 10 déc. Albert Joly est père d'une SET
+[p. 63] Samedi 10 déc. Albert Joly est père d'une
 petite fille — Pas de nouvelles — Je lis l'Indépendance
 5 du 7 déc. Leçon de M. Girardin sur La fontaine.
-Dimanche 11 déc. On dit que la situation de l'ar- sal
-mée de la Loire devient meilleure. Nous lisons l'Zndé- +3
-pendance belge du 8. Pas de nouvelles importantes — qe:
-Les Allemands sont à Beaugency à Vierzon — M. Déle
-rot dine chez nous
+Dimanche 11 déc. On dit que la situation de l'armée de la Loire devient meilleure. Nous lisons Y Indépendance belge du 8. Pas de nouvelles importantes —
+Les Allemands sont à Beaugency à Vierzon — M. Délerot dîne chez nous
 Lundi 12 déc. 1870. Pas de nouvelles — Nous ce y
 dinons chez M. Bersot. Leçon de M. Girardin —
 Mardi 13. Deroisin Laurent Hänin sont arrêtés, puis
 relâchés sur parole, pour avoir signé des passeports —
 Nous apprenons la mort des 2 fils de M. de Bussierre,
 d'Olivier Godard. Leçon de mon père aux adultes.
-Mercredi If. Nous avons régulièrement l'/ndé- 1%
-pendance belge, par M. Délerot qui la reçoit. J'aivules
-des 7, 8, 9, 10, 11, — belle circulaire de Chaudordy — À à
-Il paraît que le Chanzy a vigoureusement résisté à Beaugency. J'ai fait ce soir, (mercredi) une confé- ê 1 à
-rence aux cours d'adultes sur le Vésuve Pompéi — es
-MM. Délerot Bersot ont pris le thé chez nous — fil Ne
-Jeudi 15. Indépendance du 12 — Chanzy, paraît-il,; pre
+Mercredi If. Nous avons régulièrement Y Indépendance belge, par M. Délerot qui la reçoit. J'ai vu les nos
+des 7, 8, 9, 10, 11, — belle circulaire de Chaudordy —
+Il paraît que le Chanzy a vigoureusement résisté à Beaugency. J'ai fait ce soir, (mercredi) une conférence aux cours d'adultes sur le Vésuve Pompéi —
+MM. Délerot Bersot ont pris le thé chez nous —
+Jeudi 15. Indépendance du 12 — Chanzy, paraît-il,;
 fait sa jonction avec l'armée du Nord
-On a recu des nouvelles de MM. de Raynal, Thiroux, AU
-Harel, il y a déjà 8 ou 15 jours — Thiroux était souffrant — LA
-Ils étaient, non pas internés à Minden, mais en prison. a
-Depuis, on a obtenu des améliorations, par l'aide de a
+On a reçu des nouvelles de MM. de Raynal, Thiroux, AU
+Harel, il y a déjà 8 ou 15 jours — Thiroux était souffrant —
+Ils étaient, non pas internés à Minden, mais en prison.
+Depuis, on a obtenu des améliorations, par l'aide de
 camp du duc de Saxe Weimar, (M. de Beust.) bisles cahiers d'Arnold Scherer
 1 [p. 64] billes entre Bismarck de Moltke — Hier 4 lettres de
-ma mère — :
+ma mère —
 Vendredi 16. Brouille entre Deroisin le conseil —
-de à — Hier, mort du — Brecoster, d'une apoplexie fouk droyante
+— Hier, mort du — Brecoster, d'une apoplexie foudroyante
 Histoire du nommé concierge de M. de Roon,
-4 min de la guerre — Celui-ci écrit au maire pr. lui faire
-é part de la situation intéressante du dit concierge,
+min de la guerre — Celui-ci écrit au maire pr. lui faire
+part de la situation intéressante du dit concierge,
 ancien militaire, le somme de lui faire donner des
-secours. M. Rameau fait venir qui nie énergiF quement avoir demandé l'intervention du ministre de la
+secours. M. Rameau fait venir qui nie énergiquement avoir demandé l'intervention du ministre de la
 guerre, refuse tout secours — Nouvelle lettre de de
-ï Roon: nouvelles dénégations, nouveaux refus du con-
-à cierge — 3° lettre plus impérative, 3° refus du concierge,
+Roon: nouvelles dénégations, nouveaux refus du concierge — 3° lettre plus impérative, 3° refus du concierge,
 qui finit par avouer au maire que sa femme, cuisinière
 du ministre, mais ne touchant pas de gages, aura probablement inventé ce moyen de se faire payer ses
 gages, moyen économique que de Roon aura été charmé
@@ -1918,10 +1833,9 @@ mort à la suite des blessures reçues au combat de
 Champigny. Il avait 27 ans était déjà lieutenant.
 Il était engagé volontaire. Une foule immense assistait
 à son enterrement. 18 conseillers municipaux — Le
-maire tenait un des cordons du poële: les autres étaient
-tenus par — le docteur Fropo, de Nansouty le co-
-: lonel Michel. M. Rameau a parlé sur la tombe ainsi
-À que le Dr. Fropo. Plusieurs officiers Prussiens assistaient
+maire tenait un des cordons du poêle: les autres étaient
+tenus par MM — le docteur Fropo, de Nansouty le colonel Michel. M. Rameau a parlé sur la tombe ainsi
+que le Dr. Fropo. Plusieurs officiers Prussiens assistaient
 
 un peloton Prussien une musique Prussienne précédaient le convoi, ainsi qu'un peloton d'infirmiers fran- tes
 çais — Le cercueil était couvert d'un drapeau tricolore
@@ -1951,138 +1865,132 @@ Il est bon de noter, en passant, que la Préfecture de rar
 
 les cahiers d'Arnold Scherer
 
-[p. 66] Versailles est divisée en 4 bureaux. Bureau des contri1h 5 butions — id. de la voirie — de la police — du MoniCR teur officiel.
+[p. 66] Versailles est divisée en 4 bureaux. Bureau des contributions — id. de la voirie — de la police — du Moniteur officiel.
 
 Avant-hier, réquisition de la part du quartier général
-se: du prince Royal, de douze grands arbres de Noël —
+du prince Royal, de douze grands arbres de Noël —
 si ‘Vu des numéros intéressants du Pall Mall, contenant
-1 un bon article sur les chances de la guerre, que j'ai traFe duit, et des lettres très bien faites sur la guerre au point
-: de vue politique moral —
+un bon article sur les chances de la guerre, que j'ai traduit, et des lettres très bien faites sur la guerre au point
+de vue politique moral —
 Une batterie française est à Meudon, capable de tirer
-sur Versailles — Nous allons donc être bombardés inces-
-à samment
+sur Versailles — Nous allons donc être bombardés incessamment
 
 La Prusse persiste l'affaire du Luxembourg —
 
 Les Anglais qui sont ici sont très émus de l'arrestation
-14 du capitr Hozier de ses collègues à Étampes, où ils
+du capitr Hozier de ses collègues à Étampes, où ils
 ont été pour ainsi dire, mis au secret —
 ; Chanzy au Nord dela Loire, mais onnesait où, au juste
 à Lille —
 Le canon a tonné un peu cette nuit, toute la journée
-d'aujourd'hui par intervalles. Demain lundi, il aura
-: trois mois que nous sommes envahis; les Prussiens sont
+d'aujourd'hui par intervalles. Demain lundi, il y aura
+trois mois que nous sommes envahis; les Prussiens sont
 entrés à Versailles le lundi, 19 septembre —
 Lundi 19. Trois mois! — Pas de nouvelles — Visite de
 G.D — 2 lettres, une de Jeanne de ma mère, l'autre de
-À ma tante Catherine — Dîner chez M. Bersot, avec Délerot.
+ma tante Catherine — Dîner chez M. Bersot, avec Délerot.
 Barbu le soir. Leçon de Girardin sur Lafontaine.
-Mardi 20. Rien de nouveau. Duff Lean —
+Mardi 20. Rien de nouveau. Vu Duff & M° Lean —
 Bruits vagues — Arrivée de 150 marins Prussiens — Assez
-1 forte canonnade la journée surtout le matin —
+forte canonnade la journée surtout le matin —
 
 30) [p. 67] Mercredi 27. On a vu, lundi soir, une vive lumière, Hal
 “SO tantôt blanche, tantôt rouge, audessus de la Préfecture
-— Les uns ont cru que c'était une lumière électrique, les 14 à
-autres un feu. Ceux-ci avaient raison — Il paraîtqueles
-: députés du Reichstag ont été lundi à Saint-Cloud qu'on “AV
+— Les uns ont cru que c'était une lumière électrique, les
+autres un feu. Ceux-ci avaient raison — Il paraît que les
+députés du Reichstag ont été lundi à Saint-Cloud qu'on
 leur a donné le spectacle de l'incendie de 120 villas —On
 a entendu le canon aujourd'hui mercredi surtout dans
-la nuit dernière une assez forte canonnade — ce
+la nuit dernière une assez forte canonnade —
 On a fait des perquisitions dans presque toutes les (24
-maisons du quartier Saint-Louis dans beaucoup de maisons des autres quartiers de la ville. On est venu chez va
+maisons du quartier Saint-Louis dans beaucoup de maisons des autres quartiers de la ville. On est venu chez
 nous entre autres: 1 oflicier, 1 gendarme plusieurs
 soldats: on a placé des soldats à la porte sur le palier, à
 j'ai fait le tour des chambres avec l'officier le gendarme — L'officier était poli même assez aimable, il
 - fait sa tournée d'une manière pr. ainsi dire dérisoire: A
-il n'est pas entré dans la cave, ni au rez de chaussée, ne
+il n'est pas entré dans la cave, ni au rez de chaussée,
 ni au jardin les soldats ont sommairement regardé
-toutcela— cela n'a pas duré dix minutes. Il a vu un sabre je
+tout cela — cela n'a pas duré dix minutes. Il a vu un sabre
 de cavalerie ayant appartenu au frère de ma mère,
-après avoir constaté qu'il n'était pas aiguisé, il l'a remis on
+après avoir constaté qu'il n'était pas aiguisé, il l'a remis
 à sa place — J'ai aussi accompagné des soldats Prussiens
 dans une perquisition chez ma tante, 18, avenue de
-Sceaux: on à dû faire sauter la gâche: c'était un ser- PO.
-gent, qui a été poli; les soldats ont regardé le portrait #2
-de Garibaldi, qui les a beaucoup attirés — Dans la même AS
-maison, ils ont fouillé la cave, ont même sondéles
+Sceaux: on à dû faire sauter la gâche: c'était un sergent, qui a été poli; les soldats ont regardé le portrait
+de Garibaldi, qui les a beaucoup attirés — Dans la même
+maison, ils ont fouillé la cave, ont même sondé les
 murs de la cave— Ils ont trouvé dans l'appartement de
 
-d'État major, actuellement prison-
-
-nier en Allemagne, des épées, qu'ils ont emportées;
+d'État major, actuellement prisonnier en Allemagne, des épées, qu'ils ont emportées;
 
 Cela a motivé l'arrestation du beau père du propriétaire,
 
-un monsieur assez âgé — Le quartier Louis était bloles cahiers Arnold Scherer
-[p. 68] qué par toutes les issues — Il fallait, pour passer, une
+un monsieur assez âgé — Le quartier S' Louis était bloles cahiers Arnold Scherer
+[p. 68] que par toutes les issues — Il fallait, pour passer, une
 permission des officiers qui dirigeaient les perquisitions—
 de De gros groupes de soldats en petite tenue, mais armés
-; de leurs fusils se tenaient de loin en loin, détachaïent
+de leurs fusils se tenaient de loin en loin, & détachaient
 de temps en temps qques hommes pour fouiller les
-4 maisons. Des patrouilles de dragons, assez fortes parcouraient les rues pdt tout le temps —
+maisons. Des patrouilles de dragons, assez fortes parcouraient les rues pdt tout le temps —
 A l'Internationale, le chef de la Police du Roi, Czerniski, le même qui avait dégainé contre les conseillers
 municipaux, a dirigé les perquisitions, fait odieux,
-; inouï, vu la neutralité de l'Internationale. On a du reste,
+inouï, vu la neutralité de l'Internationale. On a du reste,
 été aussi grossier que possible — Au lieu d'attendre qu'on
 vint ouvrir la porte de la cave, ils ont forcé la serrure,
 4 emporté 8 bouteilles de vin destinées aux blessés— Ils
-. ont aussi perquisitionné le magasin à linge, tenu les
+ont aussi perquisitionné le magasin à linge, tenu les
 membres de l'Internationale prisonniers les bureaux
-4 pdt. 1 1/2. M. Delaroche a protesté auprès du
+pdt. 1 1/2. M. Delaroche a protesté auprès du
 Putbus, ce qui équivalait à rien du tout — On a
-18 ‘aussi été chez Duff Lean —
+18 ‘aussi été chez Duff & M- Lean —
 Résultat des perquisitions ds. la ville — Environ
 ou 200 arrestations, dont une dizaine seulement maintevolvers — La ville a été frappée de terreur par tout cet
-appareil. Les Prussiens craignaient, dit-on, une conspi-
-ï ration contre le roi Bismarck, ils cherchaient autant
+appareil. Les Prussiens craignaient, dit-on, une conspiration contre le roi Bismarck, ils cherchaient autant
 des hommes, des francs-tireurs cachés, que des armes.
-; Leurs perquisitions ont été bêtement faites — La plupart
+Leurs perquisitions ont été bêtement faites — La plupart
 des officiers paraissaient ne pas savoir ce qu'ils venaient
 chercher, ont fait des recherches dérisoires. D'ailleurs,
 beaucoup d'armes pouvaient être cachées en dehors des
 maisons; beaucoup de francs tireurs, si francs tireurs
-; il y pouvaient être à se promener dans la ville —
+il y a, pouvaient être à se promener dans la ville —
 
-[p. 69] Chez nous, un des soldats a oublié la baguette de son +51
+[p. 69] Chez nous, un des soldats a oublié la baguette de son
 fusil.
 Pas de nouvelles — M.M. Bersot Délerot le soir.
-Delaroche, Lean, &. à de
+Vu Delaroche, Lean, &.
 Jeudi 22 Déc. 1830. Les Prussiens avaient annoncé
 avant-hier soir un succès vers Nuits — Ce sont eux au
 contraire qui ont été battus; ils ont dû évacuer Nuits
 reculer jusqu'à Dijon
 Dans la nuit dernière — (de mercredi à Jeudi) une
-Sèvres, mais sans grand dommage pour les Prussiens,
+batterie française, établie à Billancourt, a bombardé Sèvres, mais sans grand dommage pour les Prussiens,
 qui n'ont eu que 8 blessés — une vieille femme a été tuée
 — 500 bombes environ sont tombées la ville — Les:
 Prussiens ont eu très peur — Journault son adjoint se
-sont promenés toute la nuit au milieu des bombes — "ke
-J. qui est venu aujourd'hui à Versailles, a essayé de PAG
+sont promenés toute la nuit au milieu des bombes —
+J. qui est venu aujourd'hui à Versailles, a essayé de
 faire passer à Trochu un avis, portant, qu'à moins de
 plans particuliers, qu'il ne peut pénétrer, le bombardement de Sèvres ne fait aucun mal aux Prussiens, peut
 causer de graves dommages à la ville, qui a déjà subi
 environ 2.009.000 de pertes: Des objets d'une valeur
 d'environ 2 000 000 sont accumulés à la mairie, "47
-devraient être abandonnés — à
+devraient être abandonnés —
 La ville de Versailles a été taxée aujourd'hui d'une
 amende de 50 000 fr. par herr von Brauchitsch, préfet
 de Seine Oise, député au Reichstag, gendre de M. de
 Roon, pour n'avoir pas encore rempli le fameux magasin, (voy. plus haut.) Or les marchandises sont en route, [ESS
-sont arrêtées par la Commission des lignes Prus- ta
-siennes. Si, au 5 Janvier, le magasin n'est pas fourni, la #2
+sont arrêtées par la Commission des lignes Prussiennes. Si, au 5 Janvier, le magasin n'est pas fourni, la #2
 
 les cahiers d'Arnold Scherer
 
 [p. 70] Czerniski est venu aujourd'hui voir Delaroche à l'Internationale lui a annoncé que dans 3 jours, la
 
 Société devait être dissoute, par ordre supérieur: le
-prétexte est, que l'Znternationale ne rend plus de services — C'est le comble! Il ne reste plus qu'à fusiller le
-cu, conseil municipal à déporter les membres de l'Internationale —
+prétexte est, que Y Internationale ne rend plus de services — C'est le comble! Il ne reste plus qu'à fusiller le
+conseil municipal à déporter les membres de l'Internationale —
 
-! Demain, j'aurai des détails sur l'entrevue. Je sais seulement, que les membres de l'Internationale domiciliés
-1 à Versailles, pourront, si bon leur semble, être conduits
-; aux avant-postes, pour regagner la Société centrale
+Demain, j'aurai des détails sur l'entrevue. Je sais seulement, que les membres de l'Internationale domiciliés
+à Versailles, pourront, si bon leur semble, être conduits
+aux avant-postes, pour regagner la Société centrale
 française: les membres non domiciliés ici, devront
 
 quitter Versailles
@@ -2091,7 +1999,7 @@ Ce soir, par moments, une très-vive canonnade, qui
 
 ne dure qu'un instant, avec une très grande intensité,
 
-ï puis qui reprend cinq ou dix minutes après — C'est peut
+puis qui reprend cinq ou dix minutes après — C'est peut
 
 être le bombardement de Sèvres qui recommence — Mais
 
@@ -2110,42 +2018,38 @@ protester auprès du Putbus — Celui-ci a paru très
 désolé, a dit à Delaroche qu'il devait y avoir un
 malentendu — Il l'a prié de venir causer avec lui le lendemain matin — Ce matin Putbus a tenu le même langage, a dit qu'il conférerait avec les autorités [p. 71] supérieures, a remis la réponse à l'après midi — Il est en
 effet venu à 6 h. Delaroche venait de quitter: VAR
-l'hôtel des Réservoirs — On a dû aller le chercher —Je ne À
+l'hôtel des Réservoirs — On a dû aller le chercher —Je ne
 sais pas la suite — toujours est-il que ce matin, TA
 Voigts-Rhetz a écrit un billet très poli à M. Delaroche,
-lui disant qu'il avait appris que la Société Internatio- À
-nale avait l'intention de se transporter sur la Loire,
+lui disant qu'il avait appris que la Société Internationale avait l'intention de se transporter sur la Loire,
 pour y soigner les nombreux blessés français, il priait
 M. Delaroche de lui remettre les cartes contresignées
-Putbus, qui étaient portées par les membres du comité Qi.
+Putbus, qui étaient portées par les membres du comité
 — Delaroche à répondu que son intention n'était nul- Put.
 lement de se transporter sur la Loire, ayant été nommé
-à Versailies par le ministre de la guerre — que chacun LA
-des membres du comité ferait ce que bon lui semblerait, que pour lui, il comptait garder sa carte, qui lui 3 Et
+à Versailles par le ministre de la guerre — que chacun
+des membres du comité ferait ce que bon lui semblerait, que pour lui, il comptait garder sa carte, qui lui
 appartenait, qu'il permettait seulement que la signa- AS
-D'autre part, les ambulances particulières sont accourues se mettre sous la protection de Putbus, qui a été "VUS
+D'autre part, les ambulances particulières sont accourues se mettre sous la protection de Putbus, qui a été
 vexé d'avoir tout cela sur les bras, désolé de toute
 l'affaire; l'un des chefs d'ambulance, M. de Romaneét,
-chef d'ambulance de Montreuil, dames de la Retraite, “10
-a été de Putbus à Voigts-Rhetz, de Voigts-Rhetz à si
+chef d'ambulance de Montreuil, dames de la Retraite,
+a été de Putbus à Voigts-Rhetz, de Voigts-Rhetz à
 Forster (sous-préfet) qui tous se sont montrés désolés,
 ont déclaré qu'il devait y avoir malentendu. — A
 demain des détails nouveaux
-La folie de Gambetta n'est pas confirmée. Canonnade de.
+La folie de Gambetta n'est pas confirmée. Canonnade
 assez forte avant dîner — Et entre 10 11 heures
 Il y aurait une sortie au nord
-M°Lean, Delaroche — Visite de M®° Labouchère SNS
+M°Lean, Delaroche — Visite de M®° Labouchère
 de Jouy — M.M. Bersot Délerot à diner. D'alaux le
-soir — On annonce une conférence à Londres pour le à Le
-a ais
-
-les cahiers d'Arnold Scherer
-[p. 72] Janvier — Pas d'autres nouvelles — Rien d'impor-
+soir — On annonce une conférence à Londres pour le
+[p. 72] Janvier — Pas d'autres nouvelles — Rien d'important
 Samedi 24 déc. Nouvelles d'une sortie au nord de
-è Paris — Canon assez fort la nuit dernière aujourd'hui
+Paris — Canon assez fort la nuit dernière aujourd'hui
 — De quel côté?
 Ce matin, visite de Putbus à Delaroche, le priant de
-À reprendre ses fonctions — Delaroche demande une invitation écrite. Stieber, chef de la police, la lui apporte,
+reprendre ses fonctions — Delaroche demande une invitation écrite. Stieber, chef de la police, la lui apporte,
 se confond en excuses — De même Voigts-Rhetz, qui.
 vient voir Delaroche qque temps après — Qui trompe-t-on
 ; ici? L'ordre de dissolution émanet-il de Stieber? ou de
@@ -2157,7 +2061,7 @@ D'Alaux à diner — Rien de nouveau — Lean,
 Dimanche 25. Jour de Noël. Nouvelle d'une bataille
 indécise près d'Amiens — Canon toute la nuit la
 journée — On parle de sorties — Lean, Delaroche
-À — Été avec mon père chez Émile Deschamps. froid très
+— Été avec mon père chez Émile Deschamps. froid très
 vif — Dîner chez M. Bersot avec Délerot —
 Lundi 26. Canon toute la nuit, tte la journée —
 Pas de nouvelles — La situation du conseil municipal
@@ -2165,7 +2069,7 @@ devient grave — On s'attend pour demain à une démis:
 sion collective, le préfet exigeant l'amende de 50 000 fr.
 5 jours, celle de 75 000, si les marchandises
 
-[p. 73] du magesin n'arrivent pas; Peut être après demain, les ne:
+[p. 73] du magasin n'arrivent pas; Peut être après demain, les
 conseillers seront-ils en route pour l'Allemagne..... “ie
 — Interrompu par l'arrestation de d'Alaux — Mardi
 
@@ -2176,12 +2080,12 @@ Janvier. On entend le canon plus ou moins tous
 ces jours.
 Janvier. Perquisition faite chez nous par Czer-
 Du 27 novembre au 4 Janvier, mon journal a été
-déposé chez le Père Gagarin; du 4 Janvier au 15 février, on.
+déposé chez le Père Gagarin; du 4 Janvier au 15 février,
 chez M. de Cappot.
 Mercredi 15 février 1871. L'interruption de mon., ne
-journal et sa mise en sûreté ont été motivées 1° Par la +.
-situation dans laquelle se trouvaient placés les conseillers municipaux, sous le coup d'une arrestation ou d'un 2 À
-envoi de garnisaires — 2° Par l'arrestation le procès (2
+journal et sa mise en sûreté ont été motivées 1° Par la
+situation dans laquelle se trouvaient placés les conseillers municipaux, sous le coup d'une arrestation ou d'un
+envoi de garnisaires — 2° Par l'arrestation le procès
 (devant le conseil de guerre du 5° corps,) du G. d'Alaux, « (12
 qui avait entre les mains des extraits de ce journal —
 D'Alaux a été jugé comme prévenu d'espionnage {1
@@ -2192,48 +2096,48 @@ d'excitation à la guerre de broussailles. Il a été défendu
 étant passé, je reprends ce journal.
 Que de choses se sont passées depuis le 4 Janvier! Le
 bombardement de Paris, la capitulation, l'armistice,
-Ne précédés de ces visites de Jules Favre à Versailles, du
-! À 23 au 28 Janvier, cette semaine de la Passion de Paris;
-À une que de tristesses, que de deuil! Le désastre de baki, ceux de Faidherbe de Chanzy auparavant!
+précédés de ces visites de Jules Favre à Versailles, du
+23 au 28 Janvier, cette semaine de la Passion de Paris;
+À une que de tristesses, que de deuil! Le désastre de Bourbaki, & ceux de Faidherbe de Chanzy auparavant!
 Il faut d'abord que je dise comment l'affaire du
-à magasin s'est terminée. M. Rameau avait été arrêté le
+magasin s'est terminée. M. Rameau avait été arrêté le
 31 déc, ainsi que ses collègues — Au bout de six jours,
-4 ils furent relâchés, voici comment. Le préfet fit venir
-: chez lui les syndics, les voyant plus faibles que la
+ils furent relâchés, voici comment. Le préfet fit venir
+chez lui les syndics, les voyant plus faibles que la
 municipalité, il les menaça de l'envoi de 10 garnisaires
-1 (it chez chacun d'eux si la somme n'était pas payée. AusDA sitôt, ces vertueux commerçants payèrent l'amende,
+1 (it chez chacun d'eux si la somme n'était pas payée. Aussitôt, ces vertueux commerçants payèrent l'amende,
 le préfet, qui se sentait engagé dans une mauvaise
-ral affaire, tenant d'ailleurs ses 50 000 fr. s'inquiétant peu d'où ils venaient, des syndics ou de la ville,
-relâcha les 4 conseillers municipaux. À
+affaire, tenant d'ailleurs ses 50 000 fr. s'inquiétant peu d'où ils venaient, des syndics ou de la ville,
+relâcha les 4 conseillers municipaux.
 Il est bon de dire que le lieutnt. de police Heppi,
 venant qques jours après, à la mairie, dit, sans se
 gêner, à ceux qui étaient là, que le préfet avait été
-pur vivement blämé en haut lieu pour cette déplorable
+vivement blâmé en haut lieu pour cette déplorable
 affaire, que si ce n'eût pas été devant l'ennemi, on
-1 l'eût cassé.
+l'eût cassé.
 Autre trait: On sait quelle est l'inimitié qui existe
-31 entre le préfet le général commdt. la place. Elle se
+entre le préfet le général commdt. la place. Elle se
 manifesta d'une façon curieuse, par une longue visite
 faite par le général Voigts-Rhetz, le 1% Janvier, au.
 maire prisonnier.
 Depuis, les marchandises sont arrivées
 
-[p. 75] Jeudi 16 février. Je continue mon résumé très rapide À "5
-des principaux événements depuis le 1° Janvier — Et
+[p. 75] Jeudi 16 février. Je continue mon résumé très rapide
+des principaux événements depuis le 1° Janvier —
 A Versailles, il n'y a rien eu d'important, sauf les
 élections la campagne électorale, menée rondement
 en 8 jours, pour laquelle nous avons ressuscité
-VUnion Libérale. La liste démocratique a passé tout
+l'Union Libérale. La liste démocratique a passé tout
 entière, sauf 3 noms — Voici les noms de nos députés
-Léon Gambetta.
-Graduellement, nous recevons, un à un, les résultats 4 À
-du vote à Paris dans les départements. es.
+i° Barthélémy S' Hilaire. 2° Rameau. 3 Lefèvre-Pontalis — 4° Ernest Feray 5° Léon Say 6° Ernest Picard. 3° Carnot. 8° Thiers 90 Léon Journault io° Jules Favre. il0 Léon Gambetta.
+Graduellement, nous recevons, un à un, les résultats
+du vote à Paris dans les départements.
 La capitulation de Paris a été comme un immense
-— On a pu s'écrire : on a vu arriver une foule de de
-gens qui avaient passé à Paris la durée du siège, des: Fes
-. gardes nationaux de Versailles &. Puis ont commencé les défilés d'émigrants, réfugiés à Paris, rentrant chez eux, pour y trouver le plus souvent la ruine
-la destruction. Au commencement, avant l'occupa- TA
-tion de Versailles, par les Prussiens, avant l'investissement de Paris, on voyait aussi le défilé des émigrants, ) né.
+— On a pu s'écrire : on a vu arriver une foule de
+gens qui avaient passé à Paris la durée du siège, des:
+gardes nationaux de Versailles &. Puis ont commencé les défilés d'émigrants, réfugiés à Paris, rentrant chez eux, pour y trouver le plus souvent la ruine
+la destruction. Au commencement, avant l'occupation
+de Versailles, par les Prussiens, avant l'investissement de Paris, on voyait aussi le défilé des émigrants, ) né.
 mais d'un caractère bien différent. Alors, c'étaient des
 familles entières, entassées dans une charrette, qlque- à ne
 fois perchées au sommet d'une voiture chargée de: hi?
@@ -2243,15 +2147,13 @@ famille; il y avait des files interminables de familles
 moutons, de Brie, de Lorraine &. &.
 Aujourd'hui, ce sont des bandes de
 voyageurs à pied, hommes femmes, (qquefois une
-ou deux voitures dans le cortège, le sac sur le dos, pal.
-
-È les cahiers d''Arnold Scherer
+ou deux voitures dans le cortège, le sac sur le dos,
 [p. 76] des bottes aux pieds, le bâton à la main, qui traversent la ville, escortés de soldats Prussiens, pour
-4 s'assurer qu'ils ne séjournent pas dans la ville —
+s'assurer qu'ils ne séjournent pas dans la ville —
 Il faut que je note ici un fait caractéristique qui s'est
 passé ici vers le commencement de janvier — un vol avait
 été commis par un soldat prussien logé dans la maison
-DU du beau-père de M. [X...] Mainguet conseiller municipal.
+du beau-père de M. [X...] Mainguet conseiller municipal.
 M. de Hatzfeld, secrétaire de Bismarck, qui avait
 occupé la maison en question, prit intérêt à la chose et
 répondit à M. X... qui était venu se plaindre auprès de
@@ -2269,66 +2171,63 @@ se jette en pleurant aux pieds de la bonne, en la suppliant de ne pas le dénonc
 mais il est probable que M. X... n'avait pas promis
 assez au sieur Stieber, ou que le soldat lui avait promis davantage, car un beau matin Zernicki se rend
 chez M. X.., lui demande comment il a osé faire
-arrêter ce soldat, comment il pouvait certifier que ces …
+arrêter ce soldat, comment il pouvait certifier que ces
 objets lui appartenaient &. [ajouté Erreur! Le domestique, (George Stremer.) resta en prison, Stieber
 M. de Hatzfeld partagèrent les bijoux — [du premier
 texte:] Enfin le soldat fut relâché les objets volés
 ne furent jamais rendus.
 
 [p. 77] Demain, je vais à Paris. Je continuerai régulièrt. mon
-journal à partir de ce moment à
-Vendredi 17 février. Samedi 18 février. 2 jour- À
-nées passées à Paris, surtout avec Henri; rien de bien
+journal à partir de ce moment
+Vendredi 17 février. Samedi 18 février. 2 journées passées à Paris, surtout avec Henri; rien de bien
 remarquable. Vu, en passant, les maisons de Saint
-Cloud incendiées, tout le pays abimé L'aspect de
+Cloud incendiées, tout le pays abîmé L'aspect de
 Paris actuellement ne diffère de son aspect habituel que
-par le grand nombre de troupes qu'on y voit, par ne:
+par le grand nombre de troupes qu'on y voit, par
 une certaine absence de voitures.: 2208
 Je note qques traits oubliés dans les pages qui
-précèdent. Il faut rappeler qques exemples de réquisi- 6 À
-tions extraordinaires: réquisition faite par un officier de:
+précèdent. Il faut rappeler qques exemples de réquisitions extraordinaires: réquisition faite par un officier
 d'un collier d'une chaîne pour son chien: id, de la
-part de Bismarck, de 6 verres à Champagne, de plusieurs nappes serviettes — d'une chaise longue d'une 3,60
+part de Bismarck, de 6 verres à Champagne, de plusieurs nappes serviettes — d'une chaise longue d'une
 chaise percée pour le même: de plumes, porte-plumes,
 encriers, fournitures de bureau pour le congrès des
 ministres allemands.
 Aujourd'hui, dimanche 19 février, il y a eu à la mairie
 une réunion de maires du département, au sujet d'une
-contribution de 10 000 000 imposée au département, ne à
-de Seine-&-Oise par le Gouv' G:! du Nord de la France se
-M. de Fabrice. Tous ont déclaré qu'il leur était impos- #0
-sible de payer. A la veille de la paix!
-— Autre trait Prussien. Il y a environ 15 jours, la LA)
+contribution de 10 000 000 imposée au département,
+de Seine-&-Oise par le Gouv' G:! du Nord de la France
+M. de Fabrice. Tous ont déclaré qu'il leur était impossible de payer. A la veille de la paix!
+— Autre trait Prussien. Il y a environ 15 jours, la
 ville de Versailles fut requise par le commissaire civil
-de payer les contributions indirectes, soit 150 000 fr. par LA
-mois. — (Elle paie déjà 150 000 environ de contributions De
+de payer les contributions indirectes, soit 150 000 fr. par
+mois. — (Elle paie déjà 150 000 environ de contributions
 directes.) On est allé réclamer; mais il a répondu que
-les journaux le gouvernement de la défense natioles cahiers. d'Arnold Scherer [p. 78] À
-nale ayant maintes fois répété que les richesses de la Don
+les journaux «y. le gouvernement de la défense natioles cahiers. d'Arnold Scherer
+[p. 78] nale ayant maintes fois répété que les richesses de la
 France étaient inépuisables, on n'avait qu'à s'exécuter.
-à Les nouvelles de Bordeaux nous font voir la paix
-pis comme certaine — Thiers estnommé président du pouvoir
+Les nouvelles de Bordeaux nous font voir la paix
+comme certaine — Thiers est nommé président du pouvoir
 exécutif.
 Samedi 25 février 1871. La situation redevient
 de nouveau tendue. Les négociations pour la paix n'ont
 pas encore abouti. La municipalité est de nouveau sous
-le coup de mesures de rigueur. Par coupable ineptie
-eus des adjoints, qui ont révélé à Nostiz-Wallwitz, commissaire civil, qu'il y avait 100 000 fr. en caisse, 100 000 fr.
+le coup de mesures de rigueur. Par la coupable ineptie
+des adjoints, qui ont révélé à Nostiz-Wallwitz, commissaire civil, qu'il y avait 100 000 fr. en caisse, 100 000 fr.
 ont été payés, (mardi) avec promesse de payer samedi
 À 230 000 fr. Le conseil municipal a pris à l'unanimité
-à (moins les 3 adjoints M.M. Denis Angé, qui se sont
-1 abstenus) une délibération par laquelle il refuse les
+(moins les 3 adjoints M.M. Denis Angé, qui se sont
+abstenus) une délibération par laquelle il refuse les
 230 000 francs. Que va-t-il s'en suivre?
 Hier, Vendredi, visite du P. Hyacinthe, retour d'An-
 Samedi — (25 fév.) hier soir, les négociations n'avaient
 pas abouti. Thiers est revenu aujourd'hui —
-cipalité — de nouveau le père Hyacinthe, causé
-! assez longuement avec lui sur l'avenue de Paris. Il
-; est beaucoup plus bourgeois que je n'aurais pensé en
-4 politique. Il n'a rien de mystique, rien d'exalté. Il cause
-4 froidement, avec une certaine réserve, émettant des
-y opinions très modérées terre-à terre.
-jusqu'à Sèvres, où j'ai vu passer en voiture Thiers
+cipalité — Vu de nouveau le père Hyacinthe, causé
+assez longuement avec lui sur l'avenue de Paris. Il
+est beaucoup plus bourgeois que je n'aurais pensé en
+politique. Il n'a rien de mystique, rien d'exalté. Il cause
+froidement, avec une certaine réserve, émettant des
+opinions très modérées terre-à terre.
+Dimanche 26 février 18 ji. J'ai été en omnibus jusqu'à Sèvres, où j'ai vu passer en voiture Thiers
 
 jusqu'au fameux pont de Sèvres, dont une arche est
 
@@ -2399,24 +2298,23 @@ menacent ruine. Déja qques habitants sont revenus
 : travaillent à déblayer — On entend partout des cris
 
 [p. 81] d'imprécation contre les Prussiens, qui ont brûlé Saint
-Cloud le lendemain de la convention de Versailles — Dre
+Cloud le lendemain de la convention de Versailles —
 Je suis revenu à Versailles par la route de Ville
 d''Avray
 On dit la paix à peu près faite, avec l'abandon de
-Vendredi 10 mars. Le départ des Prussiens, annoncé pour demain, est contremandé, par suite de l'en- LA
-combrement des trains. Le Roi, le P‘, le Bismarck, de
-Moitke, Brauchitsch le général, sont partis — À
+Metz, /& 5 milliards d'indemnité. Vendredi 10 mars. Le départ des Prussiens, annoncé pour demain, est contremandé, par suite de l'encombrement des trains. Le Roi, le P‘, le Bismarck, de
+Moitke, Brauchitsch le général, sont partis —
 Dimanche 12 mars. hier soir, retour de ma mère
-de Jeanne. Henri est souffrant à Paris. +10
-A départ des derniers Prussiens (sauf qques à
-ambulanciers) À 4 heures, arrivée réception par le Ne:
-maire (de retour de Bordeaux) de l'avant garde des de
+de Jeanne. Henri est souffrant à Paris.
+A départ des derniers Prussiens (sauf qques
+ambulanciers) À 4 heures, arrivée réception par le
+maire (de retour de Bordeaux) de l'avant garde des
 troupes françaises. A 6 h. arrivée du 119° de ligne. Elles
 vont camper à Satory— Temps radieux: tout Versailles
 est sur l'avenue de Paris: allégresse universelle, mêlée DE
 de-tristesse. Drapeaux tricolores —
 La garde nationale et les pompiers occupent tous les
-postes. Des pompiers arrêtent désarment, puis relâchent bientôt, un Prussien retardataire. A
+postes. Des pompiers arrêtent désarment, puis relâchent bientôt, un Prussien retardataire.
 Lundi 13 mars. Retour du bataillon d'honneur de!
 la garde nationale de Versailles.
 Mardi 14. Arrivée de M. Thiers, à pied, de la « gare des Chantiers à la Préfecture, suivi du seul Barthélemy Saint Hilaire. Le drapeau tricolore hissé sur
@@ -2436,52 +2334,49 @@ France, où vas-tu? que vas-tu devenir?
 Je me souviendrai toujours du tambour qui a retenti
 mercredi dans les rues à 9 h. du matin, convoquant les
 ( pompiers pour aller éteindre Paris brûlant. Jamais je
-n'ai douleur pareille, pareille consternation: car;
+n'ai eu douleur pareille, pareille consternation: car;
 qui sait si la France ne meurt pas quand Paris meurt!..
-; Il vaut mieux n'y pas penser, cela est trop douloureux —
+Il vaut mieux n'y pas penser, cela est trop douloureux —
 Dans la salle des Pas-perdus du palais-de justice, la;
 pierre des escaliers est brisée, fendue, écornée; elle
 n'a plus l'air d'une pierre taillée, mais d'un roc brut.
 Le plafond est tout noir de fumée. Du côté de la cour
 de Cassation un monceau de décombres —
 Jeudi 8 Juin. Séance de l'Assemblée Nationale.
-Jeudi 15 Juin 1871. Dans le train de Paris à Ver-
-É sailles, (rive gauche) de 3 heures 5 minutes, dans un
+Jeudi 15 Juin 1871. Dans le train de Paris à Versailles, (rive gauche) de 3 heures 5 minutes, dans un
 compartiment de r"° classe, je vois entrer un monsieur
-; de 45 à 50 ans, mis avec simplicité, mais non sans une
-hi, certaine élégance soigneuse. Sa figure est insignifiante,
+de 45 à 50 ans, mis avec simplicité, mais non sans une
+certaine élégance soigneuse. Sa figure est insignifiante,
 son nez long pointu, ses lèvres un peu pincées. IL à
 ; porte de gros favoris roux entremélés de quelques fils » Ai
 
-[p. 83] blancs: son œil est froid terne. C'est un banquierin but
-telligent, ou peut être un avocat de 3° ordre, en tout
+[p. 83] blancs: son œil est froid terne. C'est un banquier intelligent, ou peut être un avocat de 3° ordre, en tout
 cas un mari ennuyeux ennuyé. (Hs
 mar s'étend mollement, s'enfonce dans un coin, en je
 ! allongeant ses jambes sur la banquette opposée. Il tire
-de sa poche un tout petit livre relié en maroquin brun, A
-doré sur tranche, papier satiné. Il l'ouvre se met +100
-1 à lire. C'est un livre d'heures... Voilà la France!
+de sa poche un tout petit livre relié en maroquin brun,
+doré sur tranche, papier satiné. Il l'ouvre se met
+à lire. C'est un livre d'heures... Voilà la France!
 Ce monsieur a entendu dire par des niais ou des
-fanatiques que ce qui a perdu la France, c'est l'absence à
-de foil. —. Moi, du moins, se dit-il avec un légitime
+fanatiques que ce qui a perdu la France, c'est l'absence
+de foi!. —. Moi, du moins, se dit-il avec un légitime
 orgueil; moi, du moins, je suis innocent des malheurs
-. de ma patrie. Je suis marguillier de ma paroisse, tous ot,
+de ma patrie. Je suis marguillier de ma paroisse, tous
 les dimanches je suis assis au banc d'œuvre; aux proconfesse communie' régulièrement. La foi fût elle
 morte en France, elle vivrait encore dans mon cœur.
-Pendant dix minutes, il lit son livre d'heures, se NL.
+Pendant dix minutes, il lit son livre d'heures, se
 disant toujours: C'est par la foi qu'il faut sauver la: À
-France! Travaillons à cette œuvre dans la mesure de je À
+France! Travaillons à cette œuvre dans la mesure de
 nos forces.
-Au bout de 10 minutes, un large baïllement contracte BAL A
+Au bout de 10 minutes, un large bâillement contracte
 sa figure; il remet son livre dans sa poche, tire un
-; cigare un figaro — Beaucoup de gens comme ce
+cigare un figaro — Beaucoup de gens comme ce
 monsieur, la France sera sauvée
 tique ! — — — — — —
 Instrument de crime de perdition, artisan de
 révolution, ennemi du progrès, ennemi du juste, du
-beau, du vraï, ennemi de la nature, ennemi du corps
+beau, du vrai, ennemi de la nature, ennemi du corps
 
-les cahiers d''Arnold Scherer
 [p. 84] humain et de la pensée humaine: O prêtre, c'est toi qui
 as fait de nous ce que nous sommes! C'est toi qui as
 distillé dans nos veines ce poison du fanatisme dogmatique. qui a rendu possible un Robespierre! C'est toi
@@ -2490,7 +2385,7 @@ chair humaine! C'est toi qui as préludé aux massacres
 de septembre aux massacres de 1871 par la SaintBarthélemy, à la guillotine par le bûcher, à Louis XVI
 par Jeanne d'Arc, au tribunal Révolutionnaire par l'Inquisition. C'est toi qui as bu le plus pur de notre sang,
 qui veux encore aujourd'hui saigner notre pauvre
-Malheur à toi! sois maudit devant les hommes que tu
+France anémique & souffrante. Malheur à toi! sois maudit devant les hommes que tu
 étouffes devant l'être inconnu dont tu profanes le
 mystère! sois maudit par l'intelligence que tu éteins,
 par la volonté que tu brises, par l'âme que tu
@@ -2500,138 +2395,131 @@ nous a cité le mot suivant de Taine: « Si le Rhin d'un
 côté, la Vistule de l'autre, débordaient submergeaient l'espace compris entre eux, j'en serais enchanté. »
 Il faut reconnaître que la guerre a servi à quelque
 chose, puisqu'elle a réveillé chez un homme comme
-Taine la fibre patriotique française, jusqu'alors profondément endormie.
+Taine la libre patriotique française, jusqu'alors profondément endormie.
 
-[p. 85] Dimanche 17 décembre 1871 — J'ai vu aujourd'hui 4%
+[p. 85] Dimanche 17 décembre 1871 — J'ai vu aujourd'hui
 Albert Joly, j'ai causé avec lui de Rossel. Tout ce qui
 
-concerne cet homme extraordinaire a trop d'intérêt De
+concerne cet homme extraordinaire a trop d'intérêt
 pour que je ne recueille pas ici ces impressions du
 défenseur de Rossel, impressions assez fraîches, puisque
-trois semaines ne se sont pas encore écoulées depuis la a
-mort de Rossel. (28 novembre, mardi.) À
-Nous nous mîmes à causer de la récente publication “4
+trois semaines ne se sont pas encore écoulées depuis la
+mort de Rossel. (28 novembre, mardi.)
+Nous nous mîmes à causer de la récente publication
 faite par Amigues des papiers posthumes de Rossel
 — « Oui, me dit Joly, j'ai vu cette publication. —
 regrette beaucoup. Elle est fâcheuse pour sa mémoire
 Savez-vous, ajouta-t-il, ce qui m'est arrivé au sujet des
-papiers de Rossel? — Non — « Eh bien! dit-il, supposez la À
+papiers de Rossel? — Non — « Eh bien! dit-il, supposez la
 chose du monde la plus abominable la plus odieuse, À
-vous ne devinerez pas encore ce qui m'arrive. La fa- #4
-mille de Rossel, pour me récompenser sans doute de mon
+vous ne devinerez pas encore ce qui m'arrive. La famille de Rossel, pour me récompenser sans doute de mon
 dévouement pour lui, m'accuse d'avoir volé ses papiers,;
 d'avoir contribué, avec Barthélemy Hilaire, à le
-faire fusiller. » J'avoue que je tombai à la renverse. à
+faire fusiller. » J'avoue que je tombai à la renverse.
 Joly continua m'expliqua ce qui suit: Dimanche dernier, la famille Rossel vint quatre fois chez Joly sans le
 trouver. Enfin Mr: Joly, pensant qu'on avait peut-être
 besoin de son mari, courut chez eux. Ayant demandé à
-Mr° Rossel ce qu'elle désirait: « Ce n'est pas à vous à
+Mr° Rossel ce qu'elle désirait: « Ce n'est pas à vous
 que j'ai à parler, répondit M®* Rossel, la mère: Cependant je puis vous dire ce que j'aurais dit à votre mari —
 Votre mari est un voleur! Il a gardé, pour spéculer
 ensuite sur leur valeur, des papiers de notre fils. Notre
 fils avait beaucoup écrit, nous ne retrouvons pas tout.
 Votre mari les a gardés — Il a d'ailleurs, contribué à le
-faire fusiller, ainsi que M. Barthélemy Hilaire,
+faire fusiller, ainsi que M. Barthélémy S' Hilaire
 qu'il voyait souvent, à qui il a dû livrer ces papiers. Je.
 
 les cahiers d'Arnold Scherer pipe
 [p. 86] Joly, après avoir exprimé son étonnement d'une
 pareille scène, qu'elle attribuait, dit-elle, à la douleur
-1 extrême de cette famille, expliqua comme quoi son mari à
+extrême de cette famille, expliqua comme quoi son mari
 n'avait entre les mains que des notes de plaidoirie, des;
 notes intimes, destinées à la défense de Rossel devant
-sit le Conseil de guerre — La famille persista dans ses
+le Conseil de guerre — La famille persista dans ses
 accusations — Le lendemain, Joly écrivit au père de
 Rossel une lettre dont voici la substance: « Je vous
-10 pardonne, en songeant à votre douleur, une ingratitude
+pardonne, en songeant à votre douleur, une ingratitude
 sans nom, qui déshonorerait le nom de votre fils si elle
 
 devenait publique: mais ce que je désire avant tout,
 c'est qu'il n'y ait sur sa tombe aucun scandale —
-« Il en a été de même du reste, me dit Joly, avec le pas-
-À teur Passa— Le gouvernement avait permis à M. Passa de À
+» « Il en a été de même du reste, me dit Joly, avec le pasteur Passa— Le gouvernement avait permis à M. Passa de
 conduire le corps à Nimes, sans passer par Paris. Ce!
 à qui aurait donné au transfert, opéré d'ailleurs par les
 soins d'un homme en qui l'on pouvait avoir confiance,
 un certain caractère religieux non politique. La;
 : famille ne voulut pas y consentir déclara qu'elle ne
-; quitterait Versailles que quand elle pourrait emmener
+quitterait Versailles que quand elle pourrait emmener
 
-Br: le corps, en traversant Paris. » À
+le corps, en traversant Paris. »
 Le père de Rossel, me dit Joly, est un brave homme,
 franc, loyal bon: Mais il est faible, très-faible — Sa
-femme le domine. Elle est énergique, ambitieuse; elle À
+femme le domine. Elle est énergique, ambitieuse; elle
 veut faire du bruit autour du nom de son fils; elle ne
-ne veut pas que sa mémoire dorme en paix. À
-"0 — « J'ai déjà entendu dire, lui dis-je, qu'elle avait à
-exercé sur lui une mauvaise influence, l'excitant l'ai- À
-grissant, lui inoculant sa propre ambition
+veut pas que sa mémoire dorme en paix.
+— « J'ai déjà entendu dire, lui dis-je, qu'elle avait
+exercé sur lui une mauvaise influence, l'excitant l'aigrissant, lui inoculant sa propre ambition
 — « Cela. est possible, me dit-il. Voilà d'ailleurs quatre
 mois que je suis en dissentiment avec elle: tandis que
 je n'efforçais de tout assoupir, de tout atténuer. Elle, au
 
 [p. 87] contraire, allait partout, disant les grandes choses que
 
-! son fils ferait quand il serait gracié, comment il réorga- Me
-niserait l'armée, C'est ainsi qu'elle parla à M. Thiers,!VÈQESS
+son fils ferait quand il serait gracié, comment il réorganiserait l'armée, C'est ainsi qu'elle parla à M. Thiers,!VÈQESS
 qui dit à Joly: « Faites que M"° Rossel ne parle plus
-ï ainsi: si elle entretenait sur ce ton les membres de la
+ainsi: si elle entretenait sur ce ton les membres de la
 commission des grâces, ceux-ci, qui veulent le tuer
 
 justement en prévision du rôle qu'il pourrait jouer un
-jour, persisteront à vouloir sa mort. » — « Elle a contri-: 1102
+jour, persisteront à vouloir sa mort. » — « Elle a contribué involontairement, dit Joly, à faire fusiller son fils. »
 
-bué involontairement, dit Joly, à faire fusiller son fils. »
-
-— « Quant au père, continua-t-il, il dit regretter ce “1
+— « Quant au père, continua-t-il, il dit regretter ce
 qui est survenu entre nous. Le jour de la mort de; ta
 Rossel, j'allai avec lui chercher le corps au cimetière
 
 Louis, le conduire à l'hôpital, le faire embaumer. IL
-m'embrassait avec effusion. Mais il est dominé par sa #4
+m'embrassait avec effusion. Mais il est dominé par sa
 femme. La sœur de Rossel est de la même nature que 2 TE
 
 — « Et que disent-ils de M. Thiers? » dis je. — « Ils
 l'assassineraient, me dit Joly. Leur colère, leur haine
 contre lui irait jusque là » — « Quant à Amigues, me
-dit-il, en réponse à une question de moi, qui croyais NC.
+dit-il, en réponse à une question de moi, qui croyais
 Amigues, ami intime de Rossel, Amigues ne l'a jamais
 
-vu qu'une fois; il a fait la connaissance de la famille, 3e
+vu qu'une fois; il a fait la connaissance de la famille,
 
 s'est fait livrer les manuscrits, en exploitant le désir de
-bruit de M"° Rossel, les a publiés. Quelques jours FEI
+bruit de M"° Rossel, les a publiés. Quelques jours
 avant l'exécution, Amigues a été conduit auprès de
 Rossel par la famille — C'est la seule fois qu'il l'ait ne
 
 vu — et maintenant Amigues se fera nommer député,
-sous le patronage du nom de Rossel, comme gardien en
-de sa mémoire! — APT
+sous le patronage du nom de Rossel, comme gardien
+de sa mémoire! —
 « Rossel m'avait donné une histoire de la Commune,
 
-écrite par lui, en me recommandant formellément de ne à je
+écrite par lui, en me recommandant formellément de ne
 pas la publier. Il y a là des choses fâcheuses pour lui,
 
-les cahiers d'Arnold Scherer
-[p. 88] que ceux-là seuls qui ont causé avec lui, qui connaissaient l'État de son esprit, peuvent comprendre À
-dans leur vrai sens. Quinze jours avant sa mort, sa À
+[p. 88] que ceux-là seuls qui ont causé avec lui, qui connaissaient l'État de son esprit, peuvent comprendre
+dans leur vrai sens. Quinze jours avant sa mort, sa
 famille me demanda ce manuscrit, pour le lire. Je le;
 prêtai, il ne m'a point été rendu, il a été, à ce que
 je crois, publié dans ce volume. Le manuscrit portait
-4 une dédicace. « A mon dévoué défenseur, » de la
+une dédicace. « A mon dévoué défenseur, » de la
 main de Rossel. »
 Je quittai Joly, le retrouvai plus tard dans la journée. « J'ai appris, me dit-il, que la famille Rossel avait
 quitté Versailles ce matin avec le corps. Le gouvernement n'a pas voulu permettre que le corps passât par!
 Paris. On ira rejoindre la gare d'Orléans. » Nous en;
 È vinmes à causer de nouveau du caractère de Rossel
 des mobiles de son action — « J'attribue deux tiers, me
-dit Joly, à sa haïne contre l'armée, un tiers à son zèle
+dit Joly, à sa haine contre l'armée, un tiers à son zèle
 patriotique. » Je lui demandai de s'expliquer sur cette
 haine pour l'armée. « Oui, me dit-il, depuis Metz, il exécrait l'armée; il ne voulait plus continuer à servir dans
-un corps régulier; pendant la guerre même, il ne voulut À
+un corps régulier; pendant la guerre même, il ne voulut
 pas commander un corps régulier. Son désir était de
 lutter, de commander une lutte contre cette armée
-détestée. Il ne se gênait pas pour traiter ses juges d'assassins, ete. — « Maïs, lui dis-je, comment concilier ceci
+détestée. Il ne se gênait pas pour traiter ses juges d'assassins, etc. — « Maïs, lui dis-je, comment concilier ceci
 avec cette dernière parole, transmise au colonel Merlin, à
 que les journaux ont rapportée? Comment at-il pu lui
 dire qu'il n'avait fait que son devoir en le condamnant,
@@ -2640,128 +2528,119 @@ ses derniers moments. C'était un homme qui venait de
 communier, de se préparer à la mort, qui voulait être:
 évangélique. Ce n'est pas Rossel.,
 
-[p. 89] Je le questionnai ensuite sur la sincérité du patrio
-
-tisme de Rossel. Il dit qu'il y croyait, sans nier ce qu'il ne.
+[p. 89] Je le questionnai ensuite sur la sincérité du patriotisme de Rossel. Il dit qu'il y croyait, sans nier ce qu'il
 y avait en lui de personnel d'ambitieux: « peut être,
 ajoutait-il, l'esprit de contradiction contre une armée
-des chefs qu'il haïssait, l'a--il enfoncé plus avant dans TE
-ses opinions peut-être chimériques, sur la possibilité de #10
-la résistance. Son plan, d'ailleurs, n'était pas de se ser- ‘is
-vir de Paris pour combattre les Prussiens, mais seulement pour rompre le traité. Cela fait, il espérait provo- a.
-quer un grand mouvement national, prolonger la lutte.
+des chefs qu'il haïssait, l'a--il enfoncé plus avant dans
+ses opinions peut-être chimériques, sur la possibilité de
+la résistance. Son plan, d'ailleurs, n'était pas de se servir
+de Paris pour combattre les Prussiens, mais seulement pour rompre le traité. Cela fait, il espérait provoquer un grand mouvement national, prolonger la lutte.
 dans les Cévennes. Il fut, d'ailleurs, désillusionné, dès le
 second jour sur les vraies tendances de la Commune. Il
-était trop tard pour revenir. Il resta, dans l'espoir de Ori
-conquérir une grande autorité même de se substituer nie
-à la Commune. Le
-Je lui citai des traits de l'enfance de Rossel, racontés a
+était trop tard pour revenir. Il resta, dans l'espoir de
+conquérir une grande autorité même de se substituer
+à la Commune.
+Je lui citai des traits de l'enfance de Rossel, racontés
 
 à un de mes amis par un camarade de Rossel à la à
 
 Flèche; Des traits d'obstination, de froide volonté. Je
-lui citai ce mot surtout: « Jamais personne, disait le hi:
+lui citai ce mot surtout: « Jamais personne, disait le
 camarade de Rossel, ne m'a fait mieux comprendre, À à
 comme volonté, comme intelligence, ce que devait. ‘al
 être Napoléon I. » Joly fut vivement frappé de cette
 comparaison, de sa justesse. « Je suis convaincu, ditil, que si Rossel eut vécu, si les événements n'avaient
 pas brisé sa carrière, il fut arrivé à dominer: il avait
 d'ailleurs, de Napoléon la froide dureté; il présida si
-sévèrement la Cour Martiale, que la Commune fut forcée un
-de le révoquer. cela lui était indifférent: il agissait Ai
+sévèrement la Cour Martiale, que la Commune fut forcée
+de le révoquer. cela lui était indifférent: il agissait
 ainsi avec un plein calme, un complet repos d'esprit. IL {17.00
 était froid réservé dans la conversation, quoique
 avec moi dans des relations amicales, je lui ai toujours
 trouvé une certaine dureté. Ce n'est que le matin de sa
 
-les cahiers d'Arnold Scherer
-4 [p. 90] mort que je l'ai trouvé réellement expansif affectueux À
-[Jamais je ne l'ai vu emporté: froid même quand ses à
-4 paroles étaient empreintes de violence II était entier
-absolu; de plus d'une ambition froide. Ainsi, après sa À
+[p. 90] mort que je l'ai trouvé réellement expansif affectueux
+[Jamais je ne l'ai vu emporté: froid même quand ses
+paroles étaient empreintes de violence II était entier
+absolu; de plus d'une ambition froide. Ainsi, après sa
 première condamnation, le colonel Merlin me prévint
 que s'il voulait prendre l'engagement écrit de ne pas
 rentrer en France de dix ans, tous les juges du conseil
 de guerre étaient prêts à signer un recours en grâce, ce.
 qui équivalait à lui sauver la vie. Sa peine eût été la
-déportation dans une enceinte fortifiée, son engage- à
-ment ne lui eut pas même imposé l'obligation de ne pas À
+déportation dans une enceinte fortifiée, son engagement ne lui eut pas même imposé l'obligation de ne pas
 chercher à s'échapper. Je courus le trouver lui
-; annonçai qu'il était sauvé— Comment cela? — me dit il.
+annonçai qu'il était sauvé— Comment cela? — me dit il.
 — Je lui expliquai quel était l'engagement qu'on demandait de lui — Il fit aussi[tôt] un calcul intérieur. Vingt.;
-sept dix font trente sept, dit-il: nor, je n'accepte
+sept dix font trente sept, dit-il: non, je n'accepte
 pas. Trente sept ans, ce serait trop tard pour rien commencer. J'aime mieux qu'on me fusille. »
 Je demandai à Joly, s'il le croyait protestant fervent
 il me dit qu'il n'avait jamais vu chez lui de traces de
-4 ferveur: il avait le sentiment religieux, mais il n'a pas
+ferveur: il avait le sentiment religieux, mais il n'a pas
 vu chez lui de ferveur. Cependant, cela pouvait exister.
 Je lui citai plusieurs traits de Rossel, à l'époque de sa
-À garnison à Bourges, qui le montraient comme un gai;
-5 compagnon, sur qui la jeunesse prenait des droits,
+garnison à Bourges, qui le montraient comme un gai;
+compagnon, sur qui la jeunesse prenait des droits,
 non comme un être immaculé, sans vices. Joly parut
-étonné, dit qu'il se le figurait ainsi, immaculé sans À
+étonné, dit qu'il se le figurait ainsi, immaculé sans
 vices.
 Je l'interrogeai aussi sur les opinions politiques de
-A Rossel. En particulier, je voulus savoir si, selon lui,
+Rossel. En particulier, je voulus savoir si, selon lui,
 Rossel était républicain avant le dix-huit mars, ou du
-a moins, s'il avait conscience de son républicanisme, si ce
+moins, s'il avait conscience de son républicanisme, si ce
 
-[p. 91] républicanisme, au lieu d'être une cause,n'avait pas été à
-chez lui un résultat. Joly confirma pleinement mes sup- "St à
-À positions. Je lui citai cette phrase tirée des Derniers
+[p. 91] républicanisme, au lieu d'être une cause,n'avait pas été
+chez lui un résultat. Joly confirma pleinement mes suppositions. Je lui citai cette phrase tirée des Derniers
 Jours, publiés par Amigues, où Rossel prédit aux républicains qu'ils se repentiront un jour de ne pas avoir
 fait comme lui au 18 mars; où il déclare qu'en politique,;
 il faut toujours se mettre avec le parti le plus extrême, À
 que, dans une guerre civile, tout citoyen doit prendre
-parti — « Jelui ai souvent entendu développer ces idées, 1100
+parti — « Je lui ai souvent entendu développer ces idées, 1100
 dit Joly, mais je crois qu'elles étaient plutôt le résultat
 des réflexions qu'il faisait sur sa conduite, que les mo- «
 ; tifs de sa conduite. Ce sont des principes formulés:
 après coup, mais dont il n'avait pas conscience au moment d'agir, qui ne l'ont pas poussé vers sa résolu- ‘Frs
-tion — Au fond, il n'était pas républicain; il était ennemi ni
+tion — Au fond, il n'était pas républicain; il était ennemi
 du socialisme, qu'il n'avait guère étudié, qu'il n'aimait pas. Il était démocrate, ou plutôt égalitaire, en
 toutes choses aussi bien que pour le service militaire
 ou pour l'instruction publique. L'égalité dans tous les
 ordres de faits. —
-Joly l'avait vu après sa mort, à l'hopital militaire, où
-on l'avait embaumé. Il n'avait pas eu la force d'assister À ‘HN
+Joly l'avait vu après sa mort, à l'hôpital militaire, où
+on l'avait embaumé. Il n'avait pas eu la force d'assister
 à l'exécution, l'avait quitté au moment où il montait
 dans la voiture. Il le retrouva nullement défiguré. La
-- balle qui avait atteint le menton n'avait laissé qu'un 1114
-petit trou noir. « Sa mort a été belle me dit Joly
-à en terminant. — « Il n'a eu ni pose, ni faiblesse : il a été
+balle qui avait atteint le menton n'avait laissé qu'un 1114
+petit trou noir. « Sa mort a été belle », me dit Joly
+en terminant. — « Il n'a eu ni pose, ni faiblesse : il a été
 humain, vrai, courageux, sans se soucier de l'effet DEN
 1 qu'il allait produire — C'est ainsi que je voudrais
 mourir. »
 
-les cahiers d'Arnold Scherer
-
 [p. 92] Académie Française. Élection du décembre
 : 1871. Dans la séance où les titres de M. Littré ont
-ï été discutés, M. Guizot, qui l'avait combattu jadis vivement, l'a défendu, avec assez d'ardeur contre Mgr. Dupanloup. M. Mignet s'est échauffé, a malmené M. de
-à Falloux. Enfin M. Thiers raconte à mon père que l'évêque!
-ï d'Orléans l'ayant pris à partie, a fini par lui dire: « S'il;
+été discutés, M. Guizot, qui l'avait combattu jadis vivement, l'a défendu, avec assez d'ardeur contre Mgr. Dupanloup. M. Mignet s'est échauffé, a malmené M. de
+Falloux. Enfin M. Thiers raconte à mon père que l'évêque!
+d'Orléans l'ayant pris à partie, a fini par lui dire: « S'il;
 était de la droite, vous ne le soutiendriez pas! »
-« Monseigneur, a répondu M. Thiers, je ne souffre pas à
-À qu'on me parle de cette manière. D'ailleurs, si je ne suis
+« Monseigneur, a répondu M. Thiers, je ne souffre pas
+qu'on me parle de cette manière. D'ailleurs, si je ne suis
 pas catholique, j'ai servi la religion. »
 Mot admirable de naïveté! Napoléon l'aurait dit, après
 avoir signé le Concordat.
 Mercredi, 3 Janvier 1872. J'ai dîné hier soir chez
-. M. Cochin, préfet de Seine et Oise. M. Grévy est venu À
-À le soir. C'est un vrai homme de gouvernement. Il a les
+M. Cochin, préfet de Seine et Oise. M. Grévy est venu
+le soir. C'est un vrai homme de gouvernement. Il a les
 goûts purs corrects de Napoléon de M. Thiers. Il
 aime Racine le 17° siècle, il ne peut pas souffrir Victor
 Hugo, à qui il reproche « le travail sur le mot dans
 le 18° siècle, il ne tolère que Voltaire, dont il récite un
-madrigal. Tous les autres, Diderot, sont des cor- À
-rupteurs de la langue, à ses yeux.
-Il émet cette opinion monstrueuse que la poësien'ade
-; raison d'être, qu'à condition d'être une musique. Il n'est
+madrigal. Tous les autres, Diderot, sont des corrupteurs de la langue, à ses yeux.
+Il émet cette opinion monstrueuse que la poésie n'a de
+raison d'être, qu'à condition d'être une musique. Il n'est
 pas assez exempt de banalité pour s'empêcher de die
 en parlant de la poésie, « qu'elle doit être le vétement
 d'une belle pensée. »
-Il parle beaucoup de Victor Hugo, auquel il paraît À
+Il parle beaucoup de Victor Hugo, auquel il paraît
 antipathique par nature. Il cite un mot que Victor Hugo
 lui adressa, vers 1850, dans une réunion de la gauche de
 l'assemblée; quelques membres s'étant retirés pour
@@ -2774,13 +2653,12 @@ l'idée n'est rien: le mot est tout!
 
 Il cause longtemps bien, d'abord debout, le chapeau 1130
 à la main, derrière un fauteuil auquel il s'appuie des
-mains, puis assis dans le même fauteuil, penché en À
-arrière, les bras étendus, la tête renversée; mais tou- à
-jours d'une voix très-faible, comme pour mieux se faire à
+mains, puis assis dans le même fauteuil, penché en
+arrière, les bras étendus, la tête renversée; mais toujours d'une voix très-faible, comme pour mieux se faire
 écouter, ou pour donner du poids à ses paroles. Toujours
 une nuance de banalité, sinon de vulgarité. Il paraît au
 courant de la littérature française. Il est au total,
-agréable, causeur intéressant; l'air d'un homme qui sait il
+agréable, causeur intéressant; l'air d'un homme qui sait
 ce qu'il veut, qui se ménage pour l'avenir
 
 M. Thiers sur Henri IV. (1871.) Après avoir fait de
@@ -2789,8 +2667,8 @@ homme admirable! s'écrie-t-il: il a su rester protestant:
 en devenant catholique! » (Raconté par M. de Pressensé, qui l'a entendu lui-même.)
 — Rien ne me répugne plus que d'être obligé de me
 confesser à quelqu'un qui ne partage pas mes manières
-de voir, que je sais devoir être choqué ou peiné des à
-choses que je lui dirai. Cela n'est arrivé l'autre jour À
+de voir, que je sais devoir être choqué ou peiné des
+choses que je lui dirai. Cela n'est arrivé l'autre jour
 avec Denys Cochin, qui m'a amené malgré moi à lui
 faire une profession de foi très-peu orthodoxe — février
 Lundi 4 février 1872. Passé la soirée d'hier, dimanche,
@@ -2801,45 +2679,45 @@ TE [p. 94] Février 1872. Course à Auteuil à Cloud avec
 ‘As Mars. 1872. Jeudi 14 mars. Vu la 31° représenta
 SAR froide mais belle intéressante. Geffroy (Salluste) «
 à Sarah-Bernhardt, (la Reine) très-bons — Mélingue,
-_gaire médiocre dans Don César. Lafontaine, détestable dans Ruy Blas
+vulgaire & médiocre dans Don César. Lafontaine, détestable dans Ruy Blas
 Mardi 19 mars. Vu les Noces de Figaro à l'Opéra
 Comique, avec Miolhan dans le rôle du Page, À
 Der. Cico, (Suzanne) Marie Battu, (la Comtesse) Les
-4 hommes très-mauvais.
-Ne Mercredi 20 mars. Vu l'exposition des œuvres de
+hommes très-mauvais.
+Mercredi 20 mars. Vu l'exposition des œuvres de
 pu Hénri Regnault. Revu le Portrait de Prim, Salomé, le
-a portrait d'une Espagnole en rose — Fait connaissance À
-Ron avec l'Exécution sans jugement, le reste — me
+portrait d'une Espagnole en rose — Fait connaissance
+avec l'Exécution sans jugement, le reste —
 Vendredi 22 mars. Vu, au Palais-Royal, Tricoche à
 Cacolet, de Meilhac Halévy, joué par Brasseur,
-Pit Mardi 26 mars. aux Français, Christiane de à
+Pit Mardi 26 mars. Vu aux Français, Christiane de
 Gondinet, jouée par Delaunay, Coquelin, Febvre,
 interpellations de M. Rouher sur les marchés passés.
 pendant la guerre — Entendu Rouher, (2 fois) le duc
 : d'Audiffret-Pasquier, Gambetta, le duc de Broglie
-2 mai 72. Gambetta Challemel chez Ordi
+2 mai 72. Gambetta Challemel chez Ordinaire
 
 [p. 95] Trouville. Sept. 1872. M'y voici encore, toujours
 
-pourmasanté. J'ai passé le mois de Juillet à me soigner
+pour rua santé. J'ai passé le mois de Juillet à me soigner
 d'une irritation d'entrailles qui m'a considérablement:104
 4 affaibli et amaigri — Mais je reprends ici des forces, lentement graduellement. Mon père, ma mère Jeanne
-à sont ici, ainsi que ce pauvre Henri, qui vient encore
+sont ici, ainsi que ce pauvre Henri, qui vient encore
 d'échouer à l'agrégation. Je prépare mon mon 11108
-3° examen de droit. ‘Hi
+3° examen de droit.
 Commodités du travail. 1° Livre pour les fragments
-à de journaux.
+de journaux.
 Not 2 Répertoire alphab. pour les lectures
 Liste des livres lus. RARE A
 4° Recueil des sources à consulter sur chaque sujet
-5° Petit livre pour notions pratiques usuelles — ‘ii
+5° Petit livre pour notions pratiques usuelles —
 6° Livre-recueil de faits observés, détails de mœurs
-É renseignements curieux. (avec table.)
+renseignements curieux. (avec table.)
 7° Recueil de conversations remarquables, avec ou fil (1
 sur des hommes intéressants. Mots curieux Seti
 authentiques. !
-8 Chemises logiquement classées, contenant des “0
-: notes ou documents divers. (avec répertoire) à
+8 Chemises logiquement classées, contenant des
+notes ou documents divers. (avec répertoire)
 9° Cahiers de notes de rédactions pour cours 7)
 publics. 1410
 10° Pensées intimes détachées. ‘VAR
@@ -2914,43 +2792,41 @@ mon enfant! Le matin done, cette canonade, qui a duré
 les blessés. Bersot s'y est joint. On s'est battu depuis
 Vélizy jusque vers Meudon et Clamart. Ça n'a pas été
 une bataille proprement dite, une suite d'engage- RES
-. ments. On ne dit pas qui a eu l'avantage. Il y avait à à
+. ments. On ne dit pas qui a eu l'avantage. Il y avait
 deux ou trois cents blessés à ramener. ce n'est pas
-- de cela que je voulais parler. De bonne heure un parlementaire s'était présenté pour traiter du passage d'un corps
+de cela que je voulais parler. De bonne heure un parlementaire s'était présenté pour traiter du passage d'un corps
 d'armée; on s'entendit assez vite et à de bonnes conditions: la garde nationale garderait ses armes, mais sans
-._ munitions; point de contribution de guerre; les soldats et 1104
+munitions; point de contribution de guerre; les soldats et 1104
 même les officiers devaient être logés dans les casernes, si
 possible; si nécessaire, les officiers et même les soldats
-chez les habitants. Vivres de marche et fourrages, expres- LCR
-sions peu vagues, il me semble, et par lesquelles je ne EE,
+chez les habitants. Vivres de marche et fourrages, expressions peu vagues, il me semble, et par lesquelles je ne
 sais s'il faut entendre la nourriture d'un corps pendant une
 occupation. Quoi qu'il en soit, l''arrangement signé (il est
 honorable pour la ville, d'autant plus qu'on ne pouvait
-résister, elle était obligée de tout accepter) les troupes sont PE:
+résister, elle était obligée de tout accepter) les troupes sont
 entrées vers 1 h. Ce n'étaient pas celles qui devaient occuper
-Versailles, d'autres qui allaient prendre position à Bougival et Germain, donner la main à celles qui venaient
+Versailles, d'autres qui allaient prendre position à Bougival et S' Germain, donner la main à celles qui venaient
 de Pontoise, et compléter ainsi dès hier l'investissement de
 Paris. Je conclus de là que le projet des Prussiens est d'affamer la ville. je reviens: le défilé de l'ennemi a duré au
-moins quatre heures. J'ai assisté à la plus grande partie, sa
+moins quatre heures. J'ai assisté à la plus grande partie,
 sur la route de Paris, entre la rue des Chantiers, par laquelle
-ils arrivaient, et la rue Pierre dans laquelle ils s'engageaient. De l'infanterie, de la cavalerie et de l'artillerie: 5 à
+ils arrivaient, et la rue S' Pierre dans laquelle ils s'engageaient. De l'infanterie, de la cavalerie et de l'artillerie: 5 à
 des musiques affreuses, fifres et petits tambours. Un régi- 4 À
 ment a eu le mauvais goût de jouer la Marseillaise. Mon
 amie, je ne pourrai jamais te dire ce que j'ai éprouvé pen- 12448
 dant ces cruelles heures. Les larmes me sont venues bien Ni) » des fois aux yeux. Je pleure encore en t'écrivant. C'était le 102)
 deuil de la patrie. Quelques prisonniers français dans ces
 rangs: les avons salués, acclamés. Toute la ville était
-là . naturellement pour regarder, et naturellement aussi bien
+là naturellement pour regarder, et naturellement aussi bien
 des légèretés, des rires, un ignoble empressement: cependant
 _en général une certaine dignité, et et des cœurs gros
 
 AS [p. 102] comme le mien. Il semblait que cela ne finirait jamais; À
 
-pisse il a bien passé mille hommes; on sentait que c'était …
+pisse il a bien passé mille hommes; on sentait que c'était
 tout un peuple qui s'était déversé sur ns, — non pas une
-armée, des hordes. Tous jeunes, sales, fatigués, — vi-
-EN laine race du reste, traits pesants, une nation de cordonait ï niers. Quelle différence avec les nôtres! Je parle des soldais
-; seulement, car les officiers, au contraire, avaient bonne
+armée, des hordes. Tous jeunes, sales, fatigués, — vilaine race du reste, traits pesants, une nation de cordonniers. Quelle différence avec les nôtres! Je parle des soldats
+seulement, car les officiers, au contraire, avaient bonne
 façon, un tout autre type; c'était même l'un des traits
 curieux de ce spectacle que la différence des deux classes.
 Cinq mille hommes environ sont restés à V.[ersailles] et ont
@@ -2959,62 +2835,53 @@ puis se sont étendus leurs manteaux la nuit.
 à avons traversé ce bivouac le soir, avec Bersot et Délerot;
 A avons dîné chez Bersot, bien ému de sa campagne de la
 1648 journée.
-Dre Les deux gares sont fermées, la poste ne va plus, on n'aeu
+Les deux gares sont fermées, la poste ne va plus, on n'a eu
 hier ni lettres, ni journaux, sommes coupés du monde,
 en On me dit pourtant qu'on tâchera de faire un départ par
-1 jour, et c'est pourquoi j'ajoute cette page à ma lettre et je ni
+jour, et c'est pourquoi j'ajoute cette page à ma lettre et je ni
 “04 risque le tout. Adieu tous, je vous embrasse. Aujourd'hui
-1) nous aurons le corps qui doit rester ici. Oh! ce 19 septembre, quelle date cela va faire dans mes souvenirs! "170
-À P. S. Au moment où j'écris, le défilé commence, ils ar-
-À rivent par Satory.
+nous aurons le corps qui doit rester ici. Oh! ce 19 septembre, quelle date cela va faire dans mes souvenirs! "170
+À P. S. Au moment où j'écris, le défilé commence, ils arrivent par Satory.
 it} Ma bien aimée femme,
-il Voici enfin et pour la 1° fois une occasion sûre, et j'en pro
-1 fite avec joie. Comme plusieurs de mes lettres ont évidemment été retenues, et comme je ne sais l'arrivée d'aucune, For
+Voici enfin et pour la 1° fois une occasion sûre, et j'en profite avec joie. Comme plusieurs de mes lettres ont évidemment été retenues, et comme je ne sais l'arrivée d'aucune, For
 y faudra bien que je répète les choses que je l'ai déjà dites.
 Voici d'abord l'histoire de ma correspondance. Tu as reçu
 une lettre du 20 sept. Je t'ai écrit, depuis lors, le 22 une lettre
-hi} fermée et encore confiée à la poste française, puis le 28, le
+fermée et encore confiée à la poste française, puis le 28, le
 4 et le 28 des billets envoyés par la poste prussienne. Le
 tobre, je reçus, par voie inconnue, une lettre d'Eugène, qu,
 me prévenait de ton départ pour Genève; alors le 7, j'écri
 :4 comprendre que je savais ce départ. Ne comprenant que
-ete À
-
-NE [p. 103] trop bien que la poste prussienne était une sorte de souri- A
-cière, je m'en tins là jusqu'au jour où ils annoncèrent que STE
+[p. 103] trop bien que la poste prussienne était une sorte de souricière, je m'en tins là jusqu'au jour où ils annoncèrent que STE
 . Je service était réorganisé, et qu'on pouvait même recevoir des réponses. Je t'écrivis alors le 14 du courant, le
-1 et enfin hier, le 21. Voilà le compte exact; tu verras parlà
-4 combien il ten manque. Quant à Louise, je lui ai écrit
+1 et enfin hier, le 21. Voilà le compte exact; tu verras par là
+combien il ten manque. Quant à Louise, je lui ai écrit
 le 23 sept. et les 1” et 7 octobre. J'ajoute que j'ai pu, par
 une voie obligeante, envoyer deux fois quelques lignes à LA
 5] Estelle. Je passe aux lettres que j'ai reçues; le compte en est (it A
-bientôt fait. D'abord celle d'Eugène du 3 oct., reçue le 6, é Et
+bientôt fait. D'abord celle d'Eugène du 3 oct., reçue le 6,
 m'annonçant ton départ, et indiquant assez par ses termes
 que n'aviez rien reçu de moi; je lui ai répondu le
-dès que la confiance m'est un peu revenue sur la poste alle- ‘ne
-ï. mande. Avant hier, le 20, j'en ai reçu une 2“, (du 8 octobre) toujours par voie mystérieuse, me disant qu'il avait à
+dès que la confiance m'est un peu revenue sur la poste allemande. Avant hier, le 20, j'en ai reçu une 2“, (du 8 octobre) toujours par voie mystérieuse, me disant qu'il avait
 des nouvelles d'Eugène Mallet, lequel était à Épinal le 4, 1008
-allait comme Le Pont-Neuf, et n'avait d'autres souffrances ‘ts
-que ses inquiétudes pour ses parents. Il avait vu Charton \4 ni
-qui lui avait donné de nos nouvelles. J'en ai eu de lui, de 1 mul
-mon côté, outre ces deux lettres par un ou deux voyageurs, #1
-dont lun avait aussi Jeanne, mais c'étaient des nou-
-; velles sans détail. Enfin, j'ai eu avant hier une lettre de Katie, 3 ‘NI
+allait comme Le Pont-Neuf, et n'avait d'autres souffrances
+que ses inquiétudes pour ses parents. Il avait vu Charton
+qui lui avait donné de nos nouvelles. J'en ai eu de lui, de
+mon côté, outre ces deux lettres par un ou deux voyageurs,
+dont lun avait aussi vu Jeanne, mais c'étaient des nouvelles sans détail. Enfin, j'ai eu avant hier une lettre de Katie, 3 ‘NI
 ( de Trutt., la seule que m''ait transmise jusqu'ici la poste alle- (1
 ; mande. Cette administration prend les lettres, les fait payer
-, et ne les envoie pas; et Dieu sait cependant si les miennes AUre.
-étaient innocentes et insignifiantes. Enfin, hier, j'ai reçu {10
-4 la 1” et seule lettre de toi que j'aie eue depuis le 18 sep- ARTE,
-tembre (datée du 16)! Tu peux penser quelle joie! Elle était
+et ne les envoie pas; et Dieu sait cependant si les miennes
+étaient innocentes et insignifiantes. Enfin, hier, j'ai reçu
+la 1” et seule lettre de toi que j'aie eue depuis le 18 septembre (datée du 16)! Tu peux penser quelle joie! Elle était
 accompagnée d'un billet de M°* Favre, qui n'explique pas la
-voie dont elle s'est servie, parle seulement d'un M. d'Iver- TUE
-nois; bref, tout en m'exhortant à répondre, ne m'indique pas
-. les moyens de le faire. C'est un inconnu qui a laissé les deux IRAN
+voie dont elle s'est servie, parle seulement d'un M. d'Ivernois; bref, tout en m'exhortant à répondre, ne m'indique pas
+les moyens de le faire. C'est un inconnu qui a laissé les deux IRAN
 ï lettres (ouvertes) à la cuisinière. Je ai répondu tout de
 suite, hier, je fais comme si je ne t'avais rien dit,
-? puisque je ne sais si mes lettres l'arrivent mieux à Genève AN,
-qu'à Tours. En effet, ta lettre reçue le 21 est du 4! et à cette A
-À date, je ne savais même pas que tu fusses en Suisse. Avee
+puisque je ne sais si mes lettres l'arrivent mieux à Genève
+qu'à Tours. En effet, ta lettre reçue le 21 est du 4! et à cette
+date, je ne savais même pas que tu fusses en Suisse. Avec
 quelle émotion j'ai revu ton écriture! Je t'assure qu'il y a NES
 45 des moments où le cœur se gonfle joliment dans cette sépaplaudir de te savoir au loin, et quand je t'ai sue partie
 pour Genève, cela a été une immense satisfaction. Le fait
@@ -3051,39 +2918,35 @@ Les avait des difficultés, des dangers, on n'est pas libre de refu-
 Le Tu ne peux te faire une idée de la Mairie, envahie
 toute la journée par des militaires qui viennent demander me
 des logements, des vivres, toute espèce de choses. Un jour, De
-er, c'est 180 mille chemises de flanelle, un autre jour 150 [p. 105] tonpeaux de vin, un 3 une contribution de guerre de a
-4 400.000 fr. Le conseil a été très digne et ferme, au total, Et
-faisant le nécessaire pour empêcher qu'on ne pillàt les ma-
-b. gasins ou les habitants, refusant net les demandes
-- ADS extravagantes. Ah! quelle vie et quel apprentissage! Bersot! 4%
+er, c'est 180 mille chemises de flanelle, un autre jour 150 [p. 105] tonpeaux de vin, un 3 une contribution de guerre de
+400.000 fr. Le conseil a été très digne et ferme, au total,
+faisant le nécessaire pour empêcher qu'on ne pillàt les magasins ou les habitants, refusant net les demandes
+extravagantes. Ah! quelle vie et quel apprentissage! Bersot!
 et Délerot sont aussi du Conseil et naturellement ne.
 sommes assis près les uns des autres. Rameau est maire et » à
 le s'en acquitte très bien. IL s'est trouvé plus tard que les élections ont été invalidées, la difficulté a été tournée. NI
-étions aussi préparés pour les élections à la Consti- “4
-tuante; j'étais aussi porté, avons à temps
+étions aussi préparés pour les élections à la Constituante; j'étais aussi porté, avons su à temps
 qu'elles étaient contremandées. Je n'en serai pas moins
-nommé probablement la prochaine fois. L'Union occu- 3 (11
-4 pait aussi beaucoup; Arnold en était devenu la cheville
+nommé probablement la prochaine fois. L'Union ns occupait aussi beaucoup; Arnold en était devenu la cheville
 ouvrière, il y mettait même des articles. J'en ai fait un, très
 
 fort, contre les tentatives de restauration impériale. “(0
-n'avons pas tardé à être inquiétés et ennuyés par Le.
+n'avons pas tardé à être inquiétés et ennuyés par
 l'autorité allemande (il y a un préfet prussien) qui voulait imposer des documents, des articles. Une rère a
 fois, j'ai été avec Bersot, à la préfecture, pour déclarer
-que n'en ferions rien; une 2° fois, avons préféré (1: “4
-- cesser de paraître. Arnold depuis lors s'occupe avec
+que n'en ferions rien; une 2° fois, avons préféré
+cesser de paraître. Arnold depuis lors s'occupe avec
 Bersot de la correspondance des blessés, puis, comme il a
 beaucoup de temps de reste et flänerait trop, j'ai insisté
 pour qu'il reprit ses études; je lui ai indiqué des lectures à
 faire, des travaux, et cela va. Il est très gentil et m'est d'un ( ni)
-immense secours et consolation. Le 27 sept. j'ai eu la mA
+immense secours et consolation. Le 27 sept. j'ai eu la
 visite d'un M. Mac Lean, un américain, qui était ici avec le
-. général Sheridan et me connaissait de nom; j'ai fait alors la
-connaissance de Sheridan, il est parti; Mac Lean est #51
+général Sheridan et me connaissait de nom; j'ai fait alors la
+connaissance de Sheridan, il est parti; Mac Lean est
 encore ici et a dîné une fois avec ns; il est instruit et très bien.
-: Il m'a prêté des journaux, ce qui est un grand point. Le 28 à
-avons Adolphe D'Espine, arrivé avec son ambu- à
-lance; il allait bien, venait de Rouen, et est reparti deux
+Il m'a prêté des journaux, ce qui est un grand point. Le 28 à
+avons vu Adolphe D'Espine, arrivé avec son ambulance; il allait bien, venait de Rouen, et est reparti deux
 jours après. Une autre connaissance que avons faite
 est celle de Gustave d'Alaux, qui avait été à Sedan comme
 correspondant des Débats, et que je connaissais par des
@@ -3093,62 +2956,59 @@ pas poseur; il a déjeuné et dîné avec nous. Le 2 Oct.
 [p. 106] Charton et Saglio sont partis, ce qui a réduit notre cercle;
 Délerot voulait s'en aller aussi, lui avons fait com
 HA: prendre facilement que son devoir était de rester au poste.
-Le pauvre garçon est sans nouvelles des siens, qui sonten
+Le pauvre garçon est sans nouvelles des siens, qui sont en
 Bretagne. Je vois quelquefois M°° de Charnacé. Pendant les
-5 3 premières semaines, bonheur relatif; je ne sais par
-‘ti … quelle chance, n'avions pas de prussiens dans la maison;
+3 premières semaines, bonheur relatif; je ne sais par
+quelle chance, n'avions pas de prussiens dans la maison;
 mais le 11 oct. il y a eu une nouvelle invasion dans la
-ne ville, et notre sort a bien changé; avons du 1*
-coup 2 officiers et 7 soldats! Trois de ces soldats tien
-à nent un bureau de bataillon, que j'ai installé dans la chambre
-ta de Lucien, en bas; la porte de la maison reste ouverte tout
+ville, et notre sort a bien changé; avons eu du 1*
+coup 2 officiers et 7 soldats! Trois de ces soldats tiennent un bureau de bataillon, que j'ai installé dans la chambre
+de Lucien, en bas; la porte de la maison reste ouverte tout
 le jour; on entre et on sort comme dans un corps de garde.
 J'ai donné aux deux oflic. ta chambre et celle de Jeanne, RH.
 de six soldats couchent pêle mêle dans les deux chambres
-d'amis sur des matelas, le 7* dans le bureau en bas. À
+d'amis sur des matelas, le 7* dans le bureau en bas.
 Les offic. déjeunent avec nous, dînent dehors la
-plupart du temps; ils sont polis, quelle joie: quand üils
-s'absentent! Quel soulagement quand ils quittent la cham-
-8 bre! Le salon est resté intact, ils n'y entrent pas. Nous ne
-a ù nourrissons pas les soldats, ils cuisent leurs victuailles
+plupart du temps; ils sont polis, quelle joie: quand ils
+s'absentent! Quel soulagement quand ils quittent la chambre! Le salon est resté intact, ils n'y entrent pas. Nous ne
+nourrissons pas les soldats, ils cuisent leurs victuailles
 dans la cuisine; Ernestine les gronde, les chasse, et s'en tire
-7-4 encore assez bien, mais elle gémit sur leur désordre et leur es.
+encore assez bien, mais elle gémit sur leur désordre et leur es.
 hi: saleté. Au total, cela va bien; c'est une misère, à
 laquelle on se fait comme à tout. D'autres ont bien plus à
-RO: souffrir, les maisons abandonnées surtout sont très mal
-NE traitées. Ah! tu peux dire à M°° Favre que je ne suis pas
-UN converti! Juste ciel, quelle race! Depuis qu'ils sont arrivés,
-3 leur présence est notre grande occupation et préoccupation; À
+souffrir, les maisons abandonnées surtout sont très mal
+traitées. Ah! tu peux dire à M°° Favre que je ne suis pas
+converti! Juste ciel, quelle race! Depuis qu'ils sont arrivés,
+leur présence est notre grande occupation et préoccupation; À
 5 41 comptons les jours; on dit qu'ils partiront lundi.
-(4. avons arranger tout, vos chambres en particulier,
+(4. avons dû arranger tout, vos chambres en particulier,
 tout enfermer dans les armoires. J'ai mis toutes tes
 affaires dans ton cabinet de toilette, dont j'ai pris la
 leave! je me hâte de finir. Hier matin grand étonne
 à ment, Hottinguer entre en uniforme, avec la croix de
-Jean, une belle barbe blanche; il veut m'embrasser, je
-RES l'arrête, je parle de méprise, enfin il est obligé de décliner #4
-
-4 [p. 107] son nom! Il arrive de devant Metz (comme hospitalier), et il
-yretourne demain. C'est lui qui se charge de cette lettre. Il a
-m'indique la voie suivante pour ta réponse: envoie-la à sa À
-femme, Hottinguer, à Belair, en y joignant un motpar
-lequel tu lui expliqueras que j'ai vu son mari, et que, d'après 211160
-ù ses instructions, elle doitenvoyer ta lettre à Versailles, à son Du
-beau-frère, lequel est dans l'armée prussienne, en le priant Ni
+S' Jean, une belle barbe blanche; il veut m'embrasser, je
+l'arrête, je parle de méprise, enfin il est obligé de décliner
+[p. 107] son nom! Il arrive de devant Metz (comme hospitalier), et il
+y retourne demain. C'est lui qui se charge de cette lettre. Il
+m'indique la voie suivante pour ta réponse: envoie-la à sa
+femme, M™ Hottinguer, à Belair, en y joignant un mot par
+lequel tu lui expliqueras que j'ai vu son mari, et que, d'après
+ses instructions, elle doitenvoyer ta lettre à Versailles, à son
+beau-frère, lequel est dans l'armée prussienne, en le priant
 de me la faire tenir. Comme M. de Rauch (je crois que c'est
 le nom), est au quartier général, cela pourra durer aussi
-longtemps que le restera ici. J'avais pensé à M. de nu
+longtemps que le restera ici. J'avais pensé à M. de
 Roeder et à l'intervention de M°*° Favre; cela n'est peutêtre pas à dédaigner, parle-lui en. Fais-lui aussi mes
 amitiés, remercie-la affectueusement de sa lettre, et excuse- mous
-moi de ne pas y répondre pour le moment; tu lui raconteras pee.
+moi de ne pas y répondre pour le moment; tu lui raconteras
 moi-même mon histoire. Comme elle doit être heureuse des
 triomphes de la civilisation, de la justice et du. bonheur
 européen! Il y a eu des militaires chez ta sœur Louise, ana
 le concierge les a envoyés à l'hôtel. Pas de prussiens
-chez Katie, mais depuis hier deux français, des réfugiés des sa 1}
+chez Katie, mais depuis hier deux français, des réfugiés des
 environs de Paris; je les ai mis dans des chambres de do-!
 mestiques, qu'il a fallu faire ouvrir, n'en ayant pas la clef. Je
-suis très content d'Ernestine, impossible d'être plus honnête, SEE
+suis très content d'Ernestine, impossible d'être plus honnête,
 plus laborieuse, plus dévouée; l'ouvrière est à demeure pour
 l'aider, depuis que les Prussiens sont ici. Georges est revenu
 à V.[ersailles] et a eu limpudence de se présenter chez moi;
@@ -3159,14 +3019,14 @@ ma chérie; quel bonheur d'avoir pu t'écrire. Je voudrais
 mettre ici, dans un mot, toute la tendresse de mon cœur
 pour toi, nos filles, Lucien, avec des amitiés pour tout le
 monde à Presinge. Your own he: Y
-Ma chère femme, je veux te donner une idée de nos jour- “AN
-nées; c'est la meilleure manière de te mettre au fait au as
+Ma chère femme, je veux te donner une idée de nos journées;
+c'est la meilleure manière de te mettre au fait et au
 
 [p. 108] courant de notre genre de vie. J'ai insisté pour qu'A* se
 He, levàät un peu de bonne heure; il se lève donc vers 7 h. et
-1 commence tantôt par sa toilette, tantôt par ses lectures.
-Moi, qui veille assez souvent et assez longtemps pour fiter de la chaleur du feu et de la clarté de la lampe, je ne
-; suis guère sur pieds avant 8 h. surtout maintenant qu'il
+commence tantôt par sa toilette, tantôt par ses lectures.
+Moi, qui veille assez souvent et assez longtemps pour profiter de la chaleur du feu et de la clarté de la lampe, je ne
+suis guère sur pieds avant 8 h. surtout maintenant qu'il
 fait froid pour tout de bon. J'allume tout de suite mon
 feu, le seul de la maison avec celui de la cuisine; vient
 alors s'y chauffer; en général il se tient le matin, le soir,
@@ -3178,10 +3038,10 @@ Prussiens, laisse la liberté de nos mouvements, nous
 vaquons au soin de la maison et du jardin; nous nous
 occupons des bûches, scions du bois, montons des fagots
 de la cave; nous ratissons et enlevons les feuilles mortes;
-ce matin nous avons rattaché le lierre à la muraille. Ii y a
-des jours où nous mettons en ordre, tantôt le grenier, lantôt!
+ce matin nous avons rattaché le lierre à la muraille. Il y a
+des jours où nous mettons en ordre, tantôt le grenier, tantôt!
 le cabinet des lampes, etc. Nous essayons d'alléger la tâche
-d'Ernestine, qui même ainsi n'a pas mal à faire, au moins 3]
+d'Ernestine, qui même ainsi n'a pas mal à faire, au moins
 dans la matinée. C'est une fameuse bonne fortune que d'avoir
 trouvé cette femme, juste au moment où tu partais et où
 avions besoin d'une personne de bonne volonté. Elle
@@ -3200,8 +3060,8 @@ travail; A‘, sur mon conseil, s'occupe avec beaucoup de
 suite et de zèle d'un travail sur la décentralisation: il a
 déjà fait beaucoup de lectures, et il va se mettre un de ces
 
-[p. 109] jours à la rédaction. Il prendra ensuite un autre sujet. Er.
-Je suis très content de lui, après avoir eu un moment à
+[p. 109] jours à la rédaction. Il prendra ensuite un autre sujet.
+Je suis très content de lui, après avoir eu un moment
 de grande sollicitude: je craignais qu'il ne perdit tout à
 fait le goût et l'habitude du travail, qu'il ne sût plus rien
 faire que courir les rues et aller aux nouvelles, d'autant (
@@ -3210,8 +3070,8 @@ ai donc parlé de nouveau, avec beaucoup de force, il y a
 15 jours ou 3 semaines, et depuis lors il a tout à fait changé
 de conduite; il me semble qu'il est depuis lors bien plus
 satisfait de lui-même, et par suite de moi; il me montre:
-une grande tendresse, me couvre souvent de baisers: c'est Se
-une irmense consolation qu'un fils comme celui-là dans les
+une grande tendresse, me couvre souvent de baisers: c'est
+une immense consolation qu'un fils comme celui-là dans les
 circonstances où sommes, et en général dans la vie. Je
 me dis souvent en gémissant de nos maux qu'ils auront au.
 moins ce bon côté, de le tremper, de purifier cette atmosphère
@@ -3225,23 +3085,21 @@ américaine, j'y donne le meilleur de mon temps; je m'y
 applique beaucoup, je ne lis plus que de l'anglais pour me
 remettre en haleine, enfin je crois que cela va et que cela
 ira. Mac Lean m'a fait compliment dès la première lettre: de
-« how prettily you write english m'a-t-il dit. Il est très:
+« how prettily you write english », m'a-t-il dit. Il est très:
 bien ce jeune homme, et nous le voyons assez. Il y a Conseil
 municipal trois fois par semaine, et les séances sont à
 2 h. elles durent bien jusqu'à 5. Les autres jours, allons
-; tout de même à la Mairie et moi, on s'y réunit un peu
-comme dans un club, on nous dit les nouvelles; est par-;
-tout admis comme moi-même. Le soir, quand sommes
+tout de même à la Mairie et moi, on s'y réunit un peu
+comme dans un club, on nous dit les nouvelles; A" est partout admis comme moi-même. Le soir, quand sommes
 seuls ensemble, lisons, causons, parcourons des journaux; car en avons quelquefois, des journaux, des anglais,
 des allemands, l'Indépendance belge. Mais ne sommes pas
 très souvent seuls. Le dimanche, par exemple, avons ce
-pauvre D'Alaux, qui est ici sans ressources, dans une misé- À
-rable chambre d'auberge, ne pouvant rentrer à Paris, et à
+pauvre D'Alaux, qui est ici sans ressources, dans une misérable chambre d'auberge, ne pouvant rentrer à Paris, et à
 qui un bon dîner et un bon feu font grand plaisir. Le lundi,
 
 [p. 110] dînons de fondation chez Bersot avec Délerot, et le vendredi -
-De ces deux diînent chez nous. Puis il y a des extras; ainsi
-3 mercredi dernier Bersot, Délerot et d'Alaux se rencontrèrent
+De ces deux dînent chez nous. Puis il y a des extras; ainsi
+mercredi dernier Bersot, Délerot et d'Alaux se rencontrèrent
 ici je leur donnai une tasse de thé. Il s'y trouva aussi un
 jeune allemand, dont je tai parlé peut-être, nommé Hoff,
 correspondant de la Gazette d'Augsbourg, et que j'avais vu
@@ -3252,44 +3110,41 @@ avec nous et cherchait à prouver que la guerre actuelle
 ne prit la peine de lui répondre), il était étendu sur son lit,
 dans son auberge, mort de l'arsenic qu'il avait pris! Il
 paraît qu'il s'était plaint dans la Gaz. d'Augsb. du peu
-d'égard que l'autorité allemande avait pour les correspondants de journaux allemands; là dessus ordre à lui donné de -
+d'égard que l'autorité allemande avait pour les correspondants de journaux allemands; là dessus ordre à lui donné de
 quitter Versailles, ordre qui lui fut si sensible qu'il s'empoisonna. C'est Passa qui l'a enterré hier matin. Je lui avais prêté
-des livres, je ne sais si je pourrai les ravoir. — M. d'Iver-;
-nois qui m'avait une fois transmis une lettre de toi et une:
+des livres, je ne sais si je pourrai les ravoir. — M. d'Ivernois qui m'avait une fois transmis une lettre de toi et une:
 de M°*° Favre, est venu ici l'autre jour; l'a reçu; il s'est
-; excusé de n'être pas venu plus tôt, et s'est déclaré prêt à À
-transmettre ma réponse, ouverte, bien entendu, « son devoir -
+excusé de n'être pas venu plus tôt, et s'est déclaré prêt à
+transmettre ma réponse, ouverte, bien entendu, « son devoir
 étant d'en prendre connaissance ». Tu peux prévoir si l'offre
 m'a tenté; je l'ai trouvée passablement impertinente, car,
-enfin, dès qu'il s'agit d'une lettre ouverte j'ai la poste. Jai À
+enfin, dès qu'il s'agit d'une lettre ouverte j'ai la poste. J'ai
 été voir hier les Léon de Bussierre, c'est à dire M. M°* et
 leur fille, M** de Bammeville. Ces dames ont été très accueillantes, exprimant le désir que je revinsse. Il paraît que
 M:* de Mimont, qui est à Dinar, est gravement malade.
 — On va rouvrir les cours du soir pour jeunes adultes; A
-nous en occupons, Bersot, Délerot moi; je ferai à
+nous en occupons, Bersot, Délerot et moi; je ferai
 quelques lectures. Nous avons de grands projets de toutes
 sortes pour la régénération de Versailles. Je fais enrager
 Arnold en lui disant que je compte devenir un Cinceinnatus, que la blouse et les sabots sont le véritable costume
-È démocratique, qu'il faut se rapprocher du peuple, ete.
+démocratique, qu'il faut se rapprocher du peuple, ete.
 me taquine souvent, ce garçon; je lui dis alors que je
 técrirai tout. Je lui ai trouvé un nom: je l'appelle mon
 
 Ê [p. 111] Jeudi, 17. — Je continue, quoique je ne doive pas avoir
 d'occasion de quelque temps. Mac Lean qui me les fournit
 ou me les indique, est parti pour Orléans où il veut voir
-5 de près les événements militaires. On n'a pas idée de ces à.
-1 journaux américains et des dépenses qu'ils font pour
+de près les événements militaires. On n'a pas idée de ces
+journaux américains et des dépenses qu'ils font pour
 être renseignés. La N. Y. Tribune a déjà payé plus de
 300 000 francs depuis le commencement de la guerre, pour (ne
-dépêches télégraphiques seulement. Aussi Mae Lean a-t-il Le
+dépêches télégraphiques seulement. Aussi Mac Lean a-t-il Le
 Lai son cheval, et se met-il à chaque instant en campagne. Il y
-si a avec lui à l'hôtel un correspondant du Daily Telegraph,
+a avec lui à l'hôtel un correspondant du Daily Telegraph,
 lord Adam. Puis nous possédons Russell, du Times, qui a et
-à avec lui tout un équipage et un train de maison, six che-:
-vaux, 75 000 francs par mois de traitement, dil-on. Sais-tu de
+à avec lui tout un équipage et un train de maison, six chevaux, 75 000 francs par mois de traitement, dit-on. Sais-tu
 qui nous avons aussi aux Réservoirs? Home, le spirite!
-3 américain. Je ne sais quel métier il fait ici. J'ai été le voir;
-Jautre jour pour lui remettre un de mes articles à faire
+américain. Je ne sais quel métier il fait ici. J'ai été le voir l'autre jour pour lui remettre un de mes articles à faire
 passer en Amérique; c'est Mac Lean qui me l'avait indiqué;
 , « can't say, (Home) looks much a gentleman. » Cette
 correspondance américaine m'occupe toujours beaucoup, ce
@@ -3298,11 +3153,10 @@ peut faire prendre en patience les tristes événements où
 nous nous trouvons. Je ne sais pas encore ce que j'en tire- de
 : rai pécuniairement, mais je compte me bien faire payer; Es
 a l'air de tenir beaucoup à ma collaboration et m'a
-ù dit de fixer moi-même les conditions. J'en suis à ma cinquième lettre; j'écris maintenant aussi facilement et aussi ®.
-- vite en anglais qu'en français; toutefois je recopie. Hier
-soir Bersot nous a apporté un numéro du Journal des Dé-
-bats, du 10 novembre. Je ne sais qui le lui avait prêté. Ça a
-été une vraie surprise, nous le relournions comme une
+dit de fixer moi-même les conditions. J'en suis à ma cinquième lettre; j'écris maintenant aussi facilement et aussi
+vite en anglais qu'en français; toutefois je recopie. Hier
+soir Bersot nous a apporté un numéro du Journal des Débats, du 10 novembre. Je ne sais qui le lui avait prêté. Ça a
+été une vraie surprise, nous le retournions comme une
 curiosité, comme un débris antédiluvien. C'était le premier
 que nous voyions depuis le siège; rien n'est changé dans.
 l'apparence extérieure. Il y avait un article de Renan en «
@@ -3310,34 +3164,33 @@ tête; le ton général était peu favorable au gouvernement, et
 le tout semblait pencher à la paix. Il est évident que la
 viande commence à manquer, les munitions même, s'il faut
 en croire un avis d'après lequel on recueille le salpêtre sur:
-les murs des caves. J'ai été appelé l'autre jour chez le commissaire de police prussien par suite d'une plainte de à
+les murs des caves. J'ai été appelé l'autre jour chez le commissaire de police prussien par suite d'une plainte de
 
-[p. 112] À Georges qui, furieux d'avoir été mis à la porte, avait voulu -
+[p. 112] À Georges qui, furieux d'avoir été mis à la porte, avait voulu
 se venger, prétendant que je l'avais appelé chien de Prussien,
-cb) et réclamant huit jours de gages, sous prétexte que je l'avais Br.
+et réclamant huit jours de gages, sous prétexte que je l'avais
 renvoyé sans délai. J'ai expliqué quel était ledit Georges, et
-DE, je ne pense pas que l'affaire ait de suite..........
+je ne pense pas que l'affaire ait de suite..........
 There have them both on table, the poor girls, the “HE
 weather very variable late, but milder and to-day De.
 fine.
 3 ï Dimanche 20, 11 heures du soir. — J'aurai, je crois, une
-De occasion demain, je ferme done ma lettre; j'en attendsune
-les de toi avec bien de l'impatience. L'avenir est plus obscur et
-À incertain que jamais. Nous ouvrons demain des cours
+occasion demain, je ferme donc ma lettre; j'en attends une
+de toi avec bien de l'impatience. L'avenir est plus obscur et
+incertain que jamais. Nous ouvrons demain des cours
 d'adultes, le soir, j'y ferai des lectures. J'ai reçu une lettre
-"4 de Katie relative à ses affaires. Adieu, je t'embrasse ten-
-à drement, ainsi que mes chères filles, Lucien, la petite.
+de Katie relative à ses affaires. Adieu, je t'embrasse tendrement, ainsi que mes chères filles, Lucien, la petite.
 Comme dit Catherine, il semble qu'on ne s'est jamais tant
 ES … J'ai oublié de te dire que le Vendredi, ar, la ville a été
-À dans un fameux émoi à l'occasion de cette sortie quia
-É poussé jusqu'à Bougival; tout le monde était dans les rues, “4
-4 -on s'enivrait du son du canon. On a enterré ici hier deux
+dans un fameux émoi à l'occasion de cette sortie quia
+poussé jusqu'à Bougival; tout le monde était dans les rues,
+-on s'enivrait du son du canon. On a enterré ici hier deux
 colonels allemands, Arnold y était, la musique militaire
 jouait la marche funèbre de Chopin; il prétend qu'il n'a jamais rien entendu de plus beau. Du reste, il est dé:
 fendu à l'avenir de sortir de chez soi en cas d'alarme,
 autrement on nous tirera dessus; c'est affiché. Hier, lundi,
-è le major est parti avec la plupart des soldats, etce matin
-À l'adjudant qui était resté un jour de plus à cause d'une à
+le major est parti avec la plupart des soldats, et ce matin
+l'adjudant qui était resté un jour de plus à cause d'une
 
 fluxion. Nous nous sommes séparés poliment; ils ont été
 civils, nous sommes restés froids, faisant notre devoir, parlant de la pluie et du beau temps, nous renfermant dans un
@@ -3347,18 +3200,18 @@ Nous avons toujours parlé allemand. Quel débarras que de
 ne plus les voir! Il y avait jusqu'à 10 soldats faisant leur
 cuisine au feu d'Ernestine! Deux ou trois couchaient à côté,
 chez M. Jousselin! Les chambres des soldats sont dans un
-état de saleté dont tu ne peux te faire une idée. Heureusement que les officiers étaient propres et ne fumaient pas; Le
+état de saleté dont tu ne peux te faire une idée. Heureusement que les officiers étaient propres et ne fumaient pas;
 aussi vos chambres ont été épargnées.…..
 
-Luciennes je crois, été assez épargné. Jouy abiîmé, pillé,
+Luciennes a, je crois, été assez épargné. Jouy abîmé, pillé,
 dit-on. Il n'y a pas eu beaucoup d'excès ici, mais au dehors
 c'est tout autre chose. Nous avons eu une scène tragicocomique hier, au Conseil Municipal; nous sortions de séance
 quand nous avons assisté à l'emportement d'un lieutenant
 de police, qui demandait quelques kilos de bougie et ne les
-obtenait pas assez vite; il y eut un moment où il nous menaça tous, tira même son épée; il finit par en faire emmener 3 en prison, mais ils furent relächés aussitôt. Je suis
+obtenait pas assez vite; il y eut un moment où il nous menaça tous, tira même son épée; il finit par en faire emmener 3 en prison, mais ils furent relâchés aussitôt. Je suis
 resté tout le temps parfaitement de sang-froid, souriant
-de cette folle violence qui ne pouvait mener à rien. Nous à
-donnons ce que nous pouvons, nous avons déjà dépensé à
+de cette folle violence qui ne pouvait mener à rien. Nous
+donnons ce que nous pouvons, nous avons déjà dépensé
 plus de huit cent mille francs, mais quand il n'y aura plus
 rien leur colère ne leur fera pas trouver ce qui n'existe
 pas. Le pain et la viande ne sont pas très cher, parce qu'on
@@ -3366,73 +3219,67 @@ va en chercher au loin; les légumes sont très bon marché,:
 parce que les jardiniers ne peuvent plus vendre à Paris;
 mais il n'y a plus de sel, de café, de sucre, d'huile, de charbon. Heureusement que j'avais fait des provisions. On est
 ruiné, on vit à crédit, et l'on s'en tire encore assez bien.
-Nous sommes pleins de courage, sinon d'éspoir. Pourquoi,
-.…. écrit-elle « que je dois bien souffrir de voir la France
+Nous sommes pleins de courage, sinon d'espoir. Pourquoi....
+écrit-elle « que je dois bien souffrir de voir la France
 s'abandonner ainsi elle-même Je ne vois pas qu'elle
-s'abandonne du tout; elle a été trahie, elle est sans direction, sans ressources, ruinée, rayagée, mais l'esprit de résistance est encore très vif. Je lis beaucoup, plus que je
+s'abandonne du tout; elle a été trahie, elle est sans direction, sans ressources, ruinée, ravagée, mais l'esprit de résistance est encore très vif. Je lis beaucoup, plus que je
 n'avais fait depuis longtemps, et de grands ouvrages: beau-
 
-“a : PUS
+PUS
 
 l'Histoire de ma Vie de G. Sand, que m'a prêté Délerot.
-a des choses très intéressantes. Montaigne, encore, et un ou
-: vrage allemand de philosophie. Il y a du courage à moi, à
-ne lire de l'allemand, car le germanisme n'est pas en faveur
+Il y a des choses très intéressantes. Montaigne, encore, et un ouvrage allemand de philosophie. Il y a du courage à moi, à
+lire de l'allemand, car le germanisme n'est pas en faveur
 FRE parmi nous; si tu savais comme les plus tolérants, les plus
-à séduits jadis (Délerot, par exemple) sont en réaction à cet
+séduits jadis (Délerot, par exemple) sont en réaction à cet
 égard! comme nous sommes redevenus français, et, dans
-la ruine même, dans la comparaison forcée avec nos vain
-queurs, pénétrés de notre supériorité de race! Jamais je
+la ruine même, dans la comparaison forcée avec nos vainqueurs, pénétrés de notre supériorité de race! Jamais je
 n'avais autant senti la différence. On les voit en beau à distance, mais de près!.. Oh! que le cœur est gros quelquefois,
-mais bast, il faut du courage, regarder en avant, recommencer la vie sur de nouveaux frais, et suis tout prêt.
-Je compte être de la Constituante quand on fera des élec- ne
-tions, et, ma foi, tâcher d'être utile au pays.;
+mais bast, il faut du courage, regarder en avant, recommencer la vie sur de nouveaux frais, et j'y suis tout prêt.
+Je compte être de la Constituante quand on fera des élections, et, ma foi, tâcher d'être utile au pays.;
 Vendredi, 28... Hier quelle journée! Je comptais rester
 tranquille; on avait résolu de ne plus avoir Conseil que
-2 fois par semaine. Ah! bien oui! Après le déjeùner,
+2 fois par semaine. Ah! bien oui! Après le déjeuner,
 j'étais avec Arnold au jardin à râtisser les feuilles mortes
 et recueillir du bois, quand on vient me prévenir qu'ily
 aura Conseil à midi et pour chose très importante. J'y vais,
 avec Arnold, me préparant à tout, comme toujours, prenant
-. mes petites précautions, donnant mes instructions à ce
+mes petites précautions, donnant mes instructions à ce
 pauvre garçon pour le cas où un malheur m''arriverait.
-È Enfin nous arrivons et j'apprends qu'il s'agissait de 6000
+Enfin nous arrivons et j'apprends qu'il s'agissait de 6000
 ? couvertures à fournir aux Prussiens dans les 24 heures, si
 4 sinon chaque conseiller recevrait 40 hommes dans sa
-4 maison! Or les magasins de la ville ne pouvaient en
-À fournir 600. Il fallut donc aller faire la collecte des cou
-vertures chez les habitants; je pris un des côtés de la rue
+maison! Or les magasins de la ville ne pouvaient en
+fournir 600. Il fallut donc aller faire la collecte des couvertures chez les habitants; je pris un des côtés de la rue
 royale, et là, pendant 3 heures, accompagné d'un collègue,
-j'ai été de maison en maison, d'appartement en apparte-
-: ment, racontant la même lamentable histoire, dépouillant
-; ces pauvres gens, — suivis d'une charrette où nous entassions
+j'ai été de maison en maison, d'appartement en appartement, racontant la même lamentable histoire, dépouillant
+ces pauvres gens, — suivis d'une charrette où nous entassions
 les objets recueillis! J'avais honte de moi-même, je me fais 114 Lex
 
-4 sais l'effet d'un malfaiteur. Pourtant en rentrant j'ai passé ESS
-4: près d'un groupe de femmes où l'on disait: « Oh! ils sont
+4 sais l'effet d'un malfaiteur. Pourtant en rentrant j'ai passé
+près d'un groupe de femmes où l'on disait: « Oh! ils sont
 très bien, ces messieurs, ils sont très bien! » J'ai été chez
 M°° D..., dans notre ancienne maison, etc. Le soir, nous Le
 4 sommes retournés à la mairie où la grande galerie avait
 È air d'un bazar; des couvertures de toutes sortes entassées;
-des ouvrières et des tapissiers y passaient la nuit. Ce matin À
-onessaie d'un autre système, et l'on invite au son du tam- À
-3 bour les habitants à porter eux-mêmes leurs couvertures
-la Mairie. Pour ma part, j'en donne deux, une de coton et;
+des ouvrières et des tapissiers y passaient la nuit. Ce matin
+on essaie d'un autre système, et l'on invite au son du tambour les habitants à porter eux-mêmes leurs couvertures
+à la Mairie. Pour ma part, j'en donne deux, une de coton et;
 une grise de laine, Au reste, nos hôtes, les Prussiens, nous
 en ont volé une de laine, et coupé une de coton en lanières
-pour s'en faire des vêtements chauds par-dessous. Tu te si
+pour s'en faire des vêtements chauds par-dessous. Tu te
 récrirais, mais nous sommes endurcis; rien ne nous fait
-plus. Hélas! les tristesses n'étaient pas finies; ce même à
-5 soir, hier, nous avons appris la reddition de Metz, etentendu
+plus. Hélas! les tristesses n'étaient pas finies; ce même
+soir, hier, nous avons appris la reddition de Metz, et entendu
 la musique et les hurrahs de ces tristes vainqueurs. J'imagine que ce nouveau malheur va avoir une influence considérable et hâter la fin de la guerre... Thiers est ici depuis
 trois jours, en pourparlers avec Bismarck pour un armistice, lequel serait destiné à faire les élections. Tu peux te
-figurer l'intérêt qui s'attache à ces négociations. Il vient de #3
+figurer l'intérêt qui s'attache à ces négociations. Il vient de
 faire trois mille lieues, ce qui l'a un peu fatigué, moins
 cependant que ces discussions si difficiles et délicates avec
-un adversaire exigeant. J'ai été le voir avant-hier dans la Ne
-journée, j'ai passé hier la soirée chez lui, avec lui et ses
+un adversaire exigeant. J'ai été le voir avant-hier dans la
+journée, et j'ai passé hier la soirée chez lui, avec lui et ses
 compagnons...
-Oct... Sais-tu ce que je lis avec rageet délices.? L'histoire de ma vie, de G. Sand. Je n'en avais jamais lu une
+Oct... Sais-tu ce que je lis avec rage et délices.? L'histoire de ma vie, de G. Sand. Je n'en avais jamais lu une
 ligne, et je n'en avais jamais entendu parler; j'ignore comment et pourquoi, car c'est un pur chef d'œuvre, du plus vif, à
 intérêt, rempli de choses charmantes — et touchantes —
 c'est écrit avec le plus grand tact, aucune confidence
@@ -3447,20 +3294,19 @@ réussi dans sa mission. Donc point d'armistice, point d'élec-
 PAuEe tions, point de gouvernement régulier, point de paix. C'est
 la continuation d'une guerre sans espoir et qui conduira à à
 ne des désastres; c'est surtout la dissolution de la France qui
-AS va s'en aller en morceaux. Je m'aitends à voir une grande
+va s'en aller en morceaux. Je m'attends à voir une grande
 révolte contre un gouvernement incapable et violent; chaque
 242 province, chaque département tirera à soi. Et en attendant
-“CRE le siège de Paris va durer, notre position s'aggraver, notre
-D”: séparation se prolonger indéfiniment. Mais les douleurs …
-personnelles n'ont pas le droit de compter en ce moment. …
+le siège de Paris va durer, notre position s'aggraver, notre
+séparation se prolonger indéfiniment. Mais les douleurs
+personnelles n'ont pas le droit de compter en ce moment.
 La patrie, la patrie, ah! voilà ce qui mérite toutes nos
-1 larmes! J'ai beaucoup vu Thiers tous ces jours-ci, presque
+larmes! J'ai beaucoup vu Thiers tous ces jours-ci, presque
 tous les jours pendant la semaine qu'il a passée ici.
-2 m'écrit: « dans tous les cas, ceci trempe les carac-.
-tères. » C'est vrai, et j'espère qu'Arnold en profitera. Il.
+m'écrit: « dans tous les cas, ceci trempe les caractères. » C'est vrai, et j'espère qu'Arnold en profitera. Il.
 8) des moments où nous nous embrassons nous deux avec
-“#3 une tendresse que double l'émotion secrète de nos cœurs...
-Nous avons donné le bon à tirer après corrections
+une tendresse que double l'émotion secrète de nos cœurs...
+Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce quinzième cahier et pour treize exemplaires sur whatman le mardi 3 avril igo6. Le gérant: Charles Péguy Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Suresnes. — Imprimerie Ernest Païen, i3, rue Pierre-Dupont. — -95 le bon à tirer après corrections
 pour deux mille exemplaires de ce quinsième cahier
 mots et pour treize exemplaires sur whatman le mardi « É #4
 nee Le gérant : CHARLES PÉGUY :

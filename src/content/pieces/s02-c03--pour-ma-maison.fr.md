@@ -49,7 +49,7 @@ Voilà done en France, en Angleterre, aux États-Unis,
 trois journaux en pleine prospérité, ne vivant que de la
 publicité. IL n'y à pas là, comme on le croit, un mal résultant du bas prix des journaux:
 
-Nous sommes forcés de constater qu'ici levraisonnement de M. Lucien Marc n'est pas juste: car si
+Nous sommes forcés de constater qu'ici le.raisonnement de M. Lucien Marc n'est pas juste: car si
 un journal donné perd sur son papier, S'il vend son
 papier à perte, c'est évidemment qu'il vend ce
 pier à un prix trop bas; peu importe que ce prix
@@ -60,7 +60,7 @@ mal vient donc bien pour une grande part, comme
 les socialistes l'ont signalé, de ce que la presse, elle
 aussi, est soumise au régime de la concurrence
 bourgeoise: « La façon mercantile d'envisager les
-choses, arépondu M. Georges Renard, devait triompher, là comme ailleurs, dans une société où tout se
+choses, a répondu M. Georges Renard, devait triompher, là comme ailleurs, dans une société où tout se
 vend et s'achète, où tout, depuis le bras jusqu'au
 cerveau de l'homme, est devenu marchandise. »
 
@@ -77,11 +77,10 @@ bon augure. Récemment, les membres ouvriers de
 la commission consultative de la Bourse du Travail
 ont fait fermer la salle de lecture des journaux quo-
 
-Relire dans la Revue Socialiste du 15 juillet 1897 l'excellent article
+(1) Relire dans la Revue Socialiste du 15 juillet 1897 l'excellent article
 de Charles Henry sur l'Union pour l'Action morale et le Socialisme. —
 Note de Pierre Deloire.
 
-troisième cahier de la deuxième série
 tidiens, parce qu'il en résultait, pour les lecteurs,
 plus de trouble que de profit. En Angleterre, c'est
 le sérieux de la population ouvrière qui a le plus
@@ -104,11 +103,11 @@ M. Georges Renard propose, entre autres, le
 « 1° Fonder des journaux qui ne seraient plus
 aux mains d'un financier ou d'actionnaires anonymes, mais qui, soutenus par les cotisations régu-
 
-Il y a un intérêt à relire ce que tout le monde écrivait de
+(1) Il y a un intérêt à relire ce que tout le monde écrivait de
 l'Angleterre il y a trois ans.
 
 lières d'un parti ou d'un groupe d'hommes se connaissant et professant les mêmes opinions, seraient
-groupe. En bannir soigneusement toute affaire,
+la propriété et l'expression de ce parti ou de ce groupe. En bannir soigneusement toute affaire,
 toute réclame, tout article payé (x). Il ne serait pas
 impossible que ces journaux honnêtes, s'ils étaient
 bien rédigés, réussissent, conquissent de l'autorité
@@ -125,7 +124,7 @@ bourgeoise. Il agirait envers les socialistes et les
 bourgeois convertissables selon les enseignements
 de la morale socialiste (2). Par exemple on le vendrait aux bourgeois inconvertissables exactement
 comme un journal bourgeois; et on le donnerait
-aux socialistes et aux bouïgeois convertissables,
+aux socialistes et aux bourgeois convertissables,
 car un journal est un moyen d'enseignement, et on
 doit donner l'enseignement.
 
@@ -136,9 +135,7 @@ article rémunéré.
 
 (2) On pardonnera cette expression à l'inadvertance de notre ami.
 
-troisième cahier de la deuxième série
-
-prendraient sur leur salaire, socialiste ou bourgeois, pour assurer le salaire socialiste des socialistes qui travailleraient au journal.
+ci prendraient sur leur salaire, socialiste ou bourgeois, pour assurer le salaire socialiste des socialistes qui travailleraient au journal.
 
 Tous les ouvriers qui travailleraient au journal,
 ouvriers intellectuels et ouvriers manuels, ouvriers
@@ -206,18 +203,18 @@ l'histoire de cette révolution. Ou plutôt je donnerai les
 longues histoires de toutes ces révolutions, car chaque
 homme libre a sa révolution sociale et ces tout jeunes
 gens étaient déjà libres. Puis quand j'en aurai le temps
-je donnerai la longuehistoire de tous les apprentissages
+je donnerai la longue histoire de tous les apprentissages
 qui suivirent toutes les révolutions, car je sais que les
 longues histoires sont les seules qui soient vraies à peu
 près. Et aujourd'hui je ne donnerais pas la brève histoire de l'apprentissage commun. Mais je suis forcé de
 parler pour ma maison.
 
-l'heure où commence mon histoire, ces jeunes gens
+A l'heure où commence mon histoire, ces jeunes gens
 étaient donc venus sincèrement au socialisme et profondément. Ils ne savaient pas bien ce que c'était que le
 
 socialisme. Ils ne pensaient pas que ce fût un domaine
 à partager entre plusieurs gros propriétaires. Ils s'imaginaient que le socialisme était l'ensemble de ce qui
-prépare la révolution sociale et pensaient que cette révolution sociale tendaït à faire le bonheur de l'humanité. Le même historien Pierre Deloire, négligeant un
+prépare la révolution sociale et pensaient que cette révolution sociale tendait à faire le bonheur de l'humanité. Le même historien Pierre Deloire, négligeant un
 peu ses travaux professionnels, avait rédigé non pas un
 catéchisme ou un manuel — car personne alors n'eût
 osé parler de catéchisme ou de manuel socialiste, —

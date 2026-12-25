@@ -19,10 +19,10 @@ le travail d'abord, les conférences après. Je suis bien
 aise que tu nous l'aies donnée dans les Cahiers. Rien
 n'est utile comme l'expression vigoureuse d'une pensée
 
-- saine et solide. Elle nous force à pensér, nous aussi, de
+saine et solide. Elle nous force à penser, nous aussi, de
 notre mieux, et à répondre pour notre compte à certaines questions. Il en est une sur laquelle il faudrait
 nous expliquer une bonne fois: c'est celle des rapports
-du socialisme avec la science. termes plus précis,
+du socialisme avec la science. Eu termes plus précis,
 on pourrait la poser ainsi: Doit-on devenir socialiste
 pour des raisons d'ordre scientifique?
 
@@ -61,9 +61,9 @@ l'avenir est une hypothèse raisonnable, appuyée sur des
 grâce, ne ressuscitons point l'économie politique orthodoxe.
 Il y a des gens en habit noir et en cravate blanche —
 on les appelle MM. Anatole Leroy-Beaulieu, Paul LeroyBeaulieu, Paul Beauregard — gros comme le bras —
-qui répètent du haut de chaires plus ou moïns officielles
+qui répètent du haut de chaires plus ou moins officielles
 que la science proclame l'éternité des concurrences illimitées, que La science condamne l'intervention de l'État
-dans le contrat de travail, que La science démontre Vimpossibilité du régime collectiviste. A vrai dire, ils parlent comme le mort hypnotisé d'Edgar Poë, dans le cas
+dans le contrat de travail, que La science démontre l'impossibilité du régime collectiviste. A vrai dire, ils parlent comme le mort hypnotisé d'Edgar Poë, dans le cas
 de M. Waldemar. Ils ont cessé d'exister depuis de longues années, sans s'en apercevoir. Et c'est la critique
 socialiste qui les a tués. Elle a prouvé que leurs prétendus axiomes ne sont que le résultat de raisonnements plus ou moins plausibles, souvent spécieux ou
 purement sophistiques. La science n'a rien à voir dans
@@ -91,13 +91,13 @@ mais nous révolter d'avance contre ses lois, loin d'en
 préparer le règne. — Le biologiste qui connaît les méthodes pasteuriennes est-il en rien obligé, de par la certitude de ces méthodes, de guérir les malades? Encore
 faut-il qu'il veuille les appliquer à leur guérison, qu'il y
 soit par quelque désir. Désir de savoir davantage,
-désir de gagner de l'argent, désir d'action philanthro_ pique, peu importe. Dans tous les cas, désir: c'est
+désir de gagner de l'argent, désir d'action philanthropique, peu importe. Dans tous les cas, désir: c'est
 chose autre qu'une énonciation théorique, et sans quoi
 l'on n'agirait point. Être socialiste, c'est désirer que
 l'idéal socialiste se réalise le plus tôt possible et le
 mieux possible. Pourquoi le désirerons-nous?
 Je sais ce qu'on va me répondre. Soyez socialiste ou
-non, medira-t-on, qu'est-ce queça peutbiennous faire?.
+non, me dira-t-on, qu'est-ce que ça peut bien nous faire?
 Si c'est votre intérêt de l'être, vous le serez. La classe
 ouvrière l'est, ou le sera, parce que c'est son intérêt. Et
 sa poussée irrésistible déterminera l'avenir du socialisme, sans votre concours très nul et très vain.— Dans
@@ -109,7 +109,7 @@ ennemis du socialisme qui donnent ce sens étroit et faux
 à l'idée de la lutte de classe. Ce sont eux qui nous
 
 [p. 18] représentent le parti comme un syndicat de convoitises
-et de haïnes, qui grouperait les ouvriers des villes dans
+et de haines, qui grouperait les ouvriers des villes dans
 leur unique intérêt, envers et contre tous. Lagardelle
 admet que les intellectuels peuvent et doivent collaborer
 à l'œuvre socialiste. Il insiste d'ailleurs pour que cette
@@ -118,7 +118,7 @@ pas un appel imprudent « aux prétendus intérêts de
 classe des étudiants pauvres ». En vérité, s'il ne s'agissait que de proclamer une fois de plus que l'homme est
 un loup pour l'homme, et de voter des lois ouvrières
 comme les raffineurs font voter des lois sucrières pour
-vendre leur sutre à plus haut prix, au nom de quelle
+vendre leur sucre à plus haut prix, au nom de quelle
 science pourrait-on nous demander d'être socialistes?
 Pourquoi ne pas dire: nous sommes socialistes parce
 
@@ -126,15 +126,15 @@ que cela est juste? Tout simplement. Et cela suffit. Cela
 est un motif d'action, plus que toutes les propositions
 scientifiques ou soi-disant telles. Le prolétaire ne doit
 point être socialiste parce que sa condition est mauvaise, mais parce qu'elle est mauvaise contrairement
-la justice. Nous critiquons et nous attaquons les formes
+à la justice. Nous critiquons et nous attaquons les formes
 sociales actuelles, parce qu'elles sont injustes. Parce
 
-qu'ilest injuste que le travail humain puisse être vendu
+qu'il est injuste que le travail humain puisse être vendu
 et exploité comme une marchandise. Parce qu'il est
 injuste qu'un homme puisse s'enrichir par ce genre
 d'exploitation, et réduire les travailleurs au strict nécessaire de la vie. Parce qu'il est juste que tous les hommes
 aient accès à la pensée, et ne soient point réduits
-l'état de machines fournissant au loisir et aux jouissances d'un maître. Parce qu'il est juste de substituer,
+à l'état de machines fournissant au loisir et aux jouissances d'un maître. Parce qu'il est juste de substituer,
 à l'âpreté animale de la concurrence naturelle, l'émulation fraternelle du travail social commun. Du jour où
 j'ai vu clairement tout cela, j'ai été socialiste. Je ne le
 
@@ -157,14 +157,12 @@ socialistes s'imposent d'elles-mêmes aux intelligences
 qui veulent s'appliquer à l'étude des rapports sociaux. »
 Ce ne sont pas seulement les intelligences, ce sont les
 consciences qu'il faut conquérir. Les consciences au
-sens moral du mot. Pour la conscience scientifique,jene
+sens moral du mot. Pour la conscience scientifique, je ne
 sais pas ce que c'est, sinon un pur état d'esprit, tout
 abstrait et spéculatif, et qui ne peut que fournir des éléments à la conviction active. Les forces économiques
 feront la Révolution sociale, soit: mais la conscience
-morale des hommes la dirigera dans sa voie et en pro-.
-clame par avance la légitimité.
-! Encore une fois, que resterait-il du mouvement socia-
-- liste, de ce mouvement immense et profond que nous
+morale des hommes la dirigera dans sa voie et en proclame par avance la légitimité.
+Encore une fois, que resterait-il du mouvement socialiste, de ce mouvement immense et profond que nous
 croyons appelé à renouveler en quelque sorte l'humanité,
 si l'idée du juste et de l'injuste en était retirée? J'avoue
 
@@ -186,8 +184,8 @@ un tocsin dans les oreilles de tous ceux qu'il s'agit de
 convertir au socialisme. S'ils restent sourds, et qu'ils
 soient écrasés par l'écroulement de la cité d'injustice,
 ils auront mérité leur sort.
-Je n'ai pas voulu contredire Lagardelle, que jeregrette
-de ne pas connaître. II me semble que je pense à peu
+Je n'ai pas voulu contredire Lagardelle, que je regrette
+de ne pas connaître. Il me semble que je pense à peu
 près comme lui. Ses préoccupations sont, je crois, très
 voisines des miennes. La manière dont il définit le rôle
 des intellectuels, et s'élève contre ceux qui trafiquent du
@@ -209,7 +207,7 @@ Et puis il y a une autre question qui me semble devoir
 être posée, et qui domine toutes les autres à mon avis.
 
 Lagardelle dit que le socialisme est un mouvement ouvrier, au premier degré, et un mouvement
-humain, au second degré; l'Aumanité du socialisme
+humain, au second degré; l'humanité du socialisme
 étant le simple développement naturel de son caractère prolétarien. D'accord, maïs cette distinction
 doit-elle être purement théorique? ne doit-elle pas
 apparaître dans l'organisation même du socialisme?
@@ -217,12 +215,11 @@ ne faut-il point en déduire des conclusions pratiques? Il me semble que si.
 
 Pendant longtemps les intellectuels ont dit aux
 prolétaires: « Fiez-vous à nous pour changer votre
-condition et presque rien n'a été changé. Puis de
+condition », et presque rien n'a été changé. Puis de
 nouveaux intellectuels ont dit: « Chassez les politiciens bourgeois, proclamez la lutte des classes » et
 
 [p. 22] ils se sont mis à la tête de la classe prolétarienne
-pour mener la lutte de classes. Et presque rien ez-
-core n'a été changé.
+pour mener la lutte de classes. Et presque rien encore n'a été changé.
 
 J'ai peur que pendant longtemps rien ne soit toujours changé, si ce sont des intellectuels, socialistes
 ou non, qui veulent gérer les intérêts de la classe
@@ -242,7 +239,7 @@ socialiste.
 Remarquez bien qu'ainsi je dis que le mouvement
 socialiste n'est pas un mouvement nouveau, qu'il est
 simplement une forme nouvelle du mouvement républicain, et que c'est l'histoire, l'étude des événements politiques qui légitiment cette forme nouvelle.
-C'estl'abandon de la conception autoritaire des idéalistes jacobins qui — par la force de la loi ou par la
+C'est l'abandon de la conception autoritaire des idéalistes jacobins qui — par la force de la loi ou par la
 
 [p. 23] force brutale, peu importe ici — veulent brusquement passer de la société mauvaise à la société parfaite, et qui jusqu'à présent se sont usés, se sont brisés contre les forces conservatrices. Aujourd'hui,
 nous, socialistes non-prolétaires ou idéalistes libéraux, qui rêvons d'une société meilleure, nous finissons par reconnaître notre impuissance créatrice,
@@ -282,11 +279,10 @@ fabrication, tel directeur d'entreprise, au lieu de
 rendre compte de ses actes à un groupe d'actionnaires, se trouvera responsable devant la collectivité, et en particulier devant ses employés et ouvriers; ayant la responsabilité, ayant des devoirs
 
 [p. 25] considérables, quels seront ses droits? quels seront
-Les droits et les devoirs des employés et ouvriers?
-è Comment seront désignés les chefs techniques, les
+Les droits et les devoirs des employés et ouvriers? Gomment seront désignés les chefs techniques, les
 directeurs capables? quelles sanctions, morales ou
 légales, existeront pour réaliser les droits et les
-Il a un ensemble de problèmes qui doit préoccuper les socialistes autant que la socialisation des
+Il y a là un ensemble de problèmes qui doit préoccuper les socialistes autant que la socialisation des
 moyens de production; il faut arriver à une transformation des lois morales du travail, et elle est
 plus difficile peut-être à obtenir que le changement
 de propriété des instruments de travail.
@@ -294,11 +290,11 @@ Et voyez que si les intellectuels, simplement soutenus par les masses ouvrières
 un jour la socialisation des moyens de production,
 ils sont incapables d'opérer eux-mêmes la transformation des lois morales du travail, de déterminer
 la discipline dans le travail libre.
-la classe ouvrière appartient donc une tâche
+A la classe ouvrière appartient donc une tâche
 formidable, et c'est seule qu'elle doit et peut la mener à bien; c'est aux ouvriers seuls qu'il appartient
 de se délivrer, de créer leur liberté et leur discipline.
 Actuellement, les éléments de l'organisation ouvrière sont les suivants: 1° les groupes politiques
-etles groupes d'études sociales; 2° les syndicats prob fessionnels et les coopératives de production; 3° les
+et les groupes d'études sociales; 2° les syndicats professionnels et les coopératives de production; 3° les
 
 [p. 26] coopératives de consommation; 4° les universités
 populaires. Et l'on conçoit que ces éléments se fédèrent de deux manières principales: les éléments de
@@ -327,11 +323,11 @@ Il serait même habile et prudent de placer l'élément
 politique (au sens étroit du mot) au-dessous des
 
 [p. 27] autres éléments de la force ouvrière. Devant les
-difficultés que rencontre le prolétariat pour s'orgaF niser et s'émanciper, constamment il sera tenté de
+difficultés que rencontre le prolétariat pour s'organiser et s'émanciper, constamment il sera tenté de
 se griser de belles paroles et de faire appel aux lois
-révolutionnaires, pour changer des rêves incon_ scients en réalités maladroites; et ainsi il peut se
+révolutionnaires, pour changer des rêves inconscients en réalités maladroites; et ainsi il peut se
 tromper lui-même.
-Jesaisune agglomération de la banlieue parisienne
+Je sais une agglomération de la banlieue parisienne
 où est une grande usine; on l'appelle le bagne, et
 elle occupe 1.200 ouvriers. Tous ces ouvriers sont
 socialistes révolutionnaires, et cela est bien égal au
@@ -360,8 +356,8 @@ l'expérience de la vie prolétarienne et de l'observation des phénomènes éco
 Et cette conception de mouvement ouvrier est
 indépendante des doctrines socialistes; c'est une
 simple conception de politique démocratique avec
-un suffrage universel qui ne consiste plus à se choïsir librement des maîtres, mais qui nomme des
-légués avec un mandat précis et déterminé: législation des syndicats, retraites ouvrières, service de
+un suffrage universel qui ne consiste plus à se choisir librement des maîtres, mais qui nomme des
+délégués avec un mandat précis et déterminé: législation des syndicats, retraites ouvrières, service de
 deux ans ou milice, etc., etc., — et même plus tard
 quand les électeurs prolétariens sauront ce que c'est
 que le collectivisme, auront adopté la doctrine et
@@ -372,7 +368,7 @@ Or, les intellectuels, quels qu'ils soient, ne connaissent pas la pie ouvrière,
 pas de la vie ouvrière; ils ne sauraient donc trouver
 normalement leur place dans les organisations ouvrières, ou tout au moins ils ne peuvent [p. 29] normalement prétendre à diriger effectivement le mouvement ouvrier.
 
-Comme le dit fortbien Lagardelle, les intellectuels
+Comme le dit fort bien Lagardelle, les intellectuels
 ne forment pas une classe. De leur ensemble se dégage une force, la force des idées, mais ils ne peuvent réaliser quelque chose qu'en eux-mêmes, ils ne
 peuvent rien réaliser pour les autres. Ils peuvent
 individuellement se perfectionner et perfectionner
@@ -390,23 +386,23 @@ Toute tentative du prolétariat pour prendre la
 direction effective du mouvement intellectuel, serait
 aussi déplorable que les tentatives des intellectuels
 ont été déplorables pour prendre la direction du
-- mouvement ouvrier.
+mouvement ouvrier.
 
 [p. 30] Et c'est pourquoi on peut fort bien ne pas adhérer
 au Parti socialiste, tout en adhérant au principe de
 la lutte de classes et de l'organisation internationale
 du prolétariat, et en adoptant les doctrines collectivistes: le Parti socialiste français manifeste trop
 de tendances aujourd'hui à prendre la direction
-la fois du mouvement intellectuel et du mouvement
+à la fois du mouvement intellectuel et du mouvement
 ouvrier, et ainsi faisant il nuit, selon moi, à la
 fois au mouvement intellectuel et au mouvement
 ouvrier.
 
 Le socialisme veut, avec raison, substituer l'administration des choses au gouvernement des hommes, assurer l'indépendance économique pour assurer la liberté de penser. Le Parti socialiste français,
 tel qu'il est aujourd'hui, me paraît s'éloigner de cet
-il s'occupe des questions de personnes plus que des
+idéal; toujours il veut gouverner et non administrer, il s'occupe des questions de personnes plus que des
 problèmes économiques, ou bien il discute des idées
-abstraites et n'organise point des réalités. Quandles
+abstraites et n'organise point des réalités. Quand les
 syndicats ont obtenu quelque chose, c'est presque
 toujours en dehors de lui; et quand dernièrement
 il a prôné les coopératives, c'est principalement
@@ -415,7 +411,7 @@ contre les petits commerçants parisiens, lesquels
 sont nationalistes.
 
 J'ai reçu il y a quelques jours un petit papier
-portant en tête: Comité d'action socialiste contre -
+portant en tête: Comité d'action socialiste contre
 
 [p. 31] la guerre de Chine. Que diable le socialisme a-t-il
 à faire directement et exclusivement là-dedans?
@@ -447,8 +443,7 @@ suivant le mouvement ouvrier, et il nuira au mouvement intellectuel.
 
 Je ne veux point dire cependant que le mouvement ouvrier et le mouvement intellectuel doivent
 
-[p. 32] être isolés l'un de l'autre, que l'ensemble des intel- -
-lectuels doit se tenir à l'écart de la classe ouvrière.
+[p. 32] être isolés l'un de l'autre, que l'ensemble des intellectuels doit se tenir à l'écart de la classe ouvrière.
 Ce serait absurde, profondément absurde. Le mouvement ouvrier, force réelle, peut seul aujourd'hui
 créer la liberté intellectuelle, assurer le libre développement de la pensée humaine; un intellectuel
 qui ne demande pas à une organisation sociale
@@ -460,7 +455,7 @@ de tout le travail humain des générations mortes,
 pour ajouter à leur expérience l'expérience des
 siècles vécus, et aussi pour rédiger ce que Lagardelle appelle des « systèmes juridiques et moraux
 nouveaux
-L'alliance amicale, affectueuse entre Intellectuels
+». L'alliance amicale, affectueuse entre Intellectuels
 et Ouvriers, est indispensable; mais alliance ne
 veut pas dire soumission des uns aux autres, des
 alliés sont des égaux volontaires; alliance ne veut
@@ -492,11 +487,11 @@ non seulement elle ne demande pas de lois, mais
 même elle craint les lois; elle doit être libre. Et elle
 
 devra être libre plus tard aussi, quand le Socialisme
-sera véritablement organisé, seraunifié pour l'étude
+sera véritablement organisé, sera unifié pour l'étude
 des lois morales et économiques du Travail. C'est
 pourquoi je critique un peu l'expression d'employés
 
-[p. 34] de Lagardelle, et que je préfère dire que lesintellectuels ont le devoir de se mettre au service de
+[p. 34] de Lagardelle, et que je préfère dire que les intellectuels ont le devoir de se mettre au service de
 la classe ouvrière; il me semble qu'ainsi je dis que,
 non seulement ils ne sont plus des aristocrates,
 mais encore que c'est librement, par conscience de
@@ -504,10 +499,10 @@ leur vraie dignité, qu'ils rendent des services aux
 ouvriers, qu'ils les instruisent, qu'ils les aident
 s''éduquer.
 Et c'est parce que cette pénétration sera libre,
-c'est parce que les liens d'amitié s'établiront librement et pourront se rompre sans haïines, c'est parce
+c'est parce que les liens d'amitié s'établiront librement et pourront se rompre sans haines, c'est parce
 que, dans le domaine intellectuel, les hommes inégaux de valeur ne se hiérarchisent pourtant pas,
 c'est pour cela que, sans danger ni pour le mouvement ouvrier ni pour le mouvement intellectuel,
-certains intellectuels pourront être choisis par les ne
+certains intellectuels pourront être choisis par les
 ouvriers et entrer temporairement parfois dans le
 mouvement ouvrier — et que, d'autre part, certains ouvriers pourront, sans rompre avec leur
 classe, devenir des intellectuels.
@@ -561,7 +556,7 @@ y aura doute nous serons forcés d'interrompre l'envoi.
 Dans les nombres que nous donnons ci-dessus comptent plusieurs abonnés éventuels. Nous recensons en
 effet dans l'Aurore les citoyens qui ont naguère encouragé Vaughan et nous leur envoyons éventuellementnos
 Bacchus.
-[p. 37] cahiers. Sans doute iis souhaitent que la véritable propagande ne meure pas d'inanition. Nous prions ces der_ niers abonnés éventuels de vouloir bien nous manifester
+[p. 37] cahiers. Sans doute iis souhaitent que la véritable propagande ne meure pas d'inanition. Nous prions ces derniers abonnés éventuels de vouloir bien nous manifester
 sans retard leurs intentions.
 
 Nous avons supprimé rigoureusement l'envoi des cahiers à tous ceux de nos anciens abonnés qui, n'ayant
@@ -589,11 +584,10 @@ pressant que nous avons adressé à nos amis. Un de
 mes amis anciens, intime, ayant lu que je demandais
 de l'argent, m'a envoyé des conseils. J'éprouve toujours
 une singulière souffrance quand un ami, au lieu de
-neuvième cahier de la deuxième série
 [p. 38] souscriptions, m'envoié des conseils mensuels réguliers
 antidreyfusards. Mais cette souffrance devient amère
 inquiétude quand, par exception, cet ami est juif. Si
-donc j'en croyais cet ancien ami, nos cahiers ne diraïent
+donc j'en croyais cet ancien ami, nos cahiers ne diraient
 pas la vérité, mais ils diraient ce qui, selon le choix.
 des journaux réactionnaires, serait favorable au parti
 socialiste nationalement constitué.
@@ -614,7 +608,7 @@ ni Labori, ni Havet ne sont abonnés à la seule publication qui représente exa
 — leur méthode et leur esprit. Faut-il que nous nous
 fassions quémandeurs? Les Journaux pour tous enverraient le Danton très utilement à des adresses qu'ils
 ont prêtes. Mais pour cet envoi personne encore n'a
-voulu acheter unlot de Danton.
+voulu acheter un lot de Danton.
 
 Les groupes amis ou camarades ne nous ont pas
 gâtés. Depuis deux mois que nous avons publié le
@@ -637,13 +631,13 @@ finisse par s'apercevoir que ce qui tient au livre est
 d'une action plus efficace profondément que ce qui tient
 au parloir.
 
-Nos aïnés ne nous ont pas gâtés. Sans doute GéraultRichard a'eu la bonne idée d'annoncer le Danton. Mais
+Nos aînés ne nous ont pas gâtés. Sans doute GéraultRichard a'eu la bonne idée d'annoncer le Danton. Mais
 si Clemenceau avait produit dans le Bloc une contribution aux Preuves aussi sérieuse que celle que Pierre
 Félix a publiée dans nos cahiers, il est évident que
 Jaurès eût au moins discuté cette contribution.
 
 Comptons donc sur nous-mêmes, en attendant que les
-sur nous pauvres. Que nos amis pauvres nous envoient
+mœurs publiques soient restituées. Pauvres, comptons sur nous pauvres. Que nos amis pauvres nous envoient
 régulièrement un ou deux francs par mois. Plusieurs ont
 déjà commencé. Que nos amis plus pauvres se mettent
 plusieurs ensemble et souscrivent des abonnements
@@ -658,11 +652,9 @@ demander que nos cahiers travaillent pour un salaire
 de famine. Toutes les fois que dans les campagnes et
 dans les villes de province nos cahiers sont lus en
 
-à commun, que nos lecteurs s'entendent pour s'abonner et
+commun, que nos lecteurs s'entendent pour s'abonner et
 
-1% pour souscrire en commun, sans aucunes formalités.
-
-neuvième cahier de la deuxième série
+pour souscrire en commun, sans aucunes formalités.
 
 [p. 40] Outre qu'elle produit beaucoup plus, la souscription
 mensuelle régulière a cet avantage moral incomparable
@@ -696,17 +688,17 @@ moins ponctuellement l'administration de la librairie.
 Nous recevons sans frais les abonnements à toutes
 les repues. Et cette opération nous est fort avantageuse.
 
-Nous faisons dans nos bureaux les plus fortes réductions usuelles, c'est-à-dire que nous y vendonsles livres
+Nous faisons dans nos bureaux les plus fortes réductions usuelles, c'est-à-dire que nous y vendons les livres
 exactement aux prix de lOdéon.
 
 [p. 41] Nous envoyons franco à domicile à Paris aux mêmes
 conditions.
 
 Nous envoyons franco à domicile en province et
-l'étranger aux prix marqués pour toute commande
+à l'étranger aux prix marqués pour toute commande
 inférieure à onze francs.
 Nous envoyons franco à domicile en province et
-l'étranger avec les plus fortes réductions usuelles, c'est-
+à l'étranger avec les plus fortes réductions usuelles, c'est-
 à-dire exactement aux prix de l'Odéon, pour toute commande égale ou supérieure à onze francs.
 
 Notre service de librairie est rigoureusemeñt réservé
@@ -737,7 +729,6 @@ commandes exactement énoncées.
 Pour leur faciliter certain choix, nous annoncerons
 les nouveautés. Nous ne pouvons pas penser à faire
 
-neuvième cahier de la deuxième série
 [p. 42] lannonce des nouveautés spéciales. Mais sur les milliers de livres qui paraissent dans l'année il y en a une
 cinquantaine au plus que tout honnête homme et toute
 honnête société doit avoir dans sa bibliothèque. Nous
@@ -778,9 +769,9 @@ perdus des campagnes et des petites villes à fonder sans
 
 d'études et de lecture sont efficaces, pourvu qu'on y lise.
 
-“. Nous fournissons toutes espèces de livres, non seulement de littérature, mais de sciences, droit, médecine,
+Nous fournissons toutes espèces de livres, non seulement de littérature, mais de sciences, droit, médecine,
 
-à et ainsi de suite.
+et ainsi de suite.
 
 Les bénéfices de la librairie seront versés intégralement aux cahiers. Nous publierons dans les cahiers les
 
@@ -796,7 +787,7 @@ partager exactement leur clientèle. Nous ne voulons
 tuer personne aux environs. Nous voulons seulement
 que l'on ne nous tue pas. Et surtout nous ne voulons
 pas contribuer nos finances, nos peines et nos soins
-seule fin que l'on nous tue.
+à seule fin que l'on nous tue.
 
 Il est indispensable qu'un de nos amis, qui parle et
 écrit le français, le russe, le polonais et l'allemand,
@@ -807,6 +798,6 @@ libre jusqu'à cinq heures du soir, trouve un emploi littéraire ou commercial p
 
 M. André Bourgeois, envoyé à Montceau par l'administration de Pages libres, a rapportées de son voyage.
 
-Bourgeois prit en outre vingt-quatre photographies,
+M. Bourgeois prit en outre vingt-quatre photographies,
 
 dont quatre ont passé dans Pages libres.

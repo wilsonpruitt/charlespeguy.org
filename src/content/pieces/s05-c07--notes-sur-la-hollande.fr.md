@@ -27,7 +27,7 @@ CRE Nous avons fait tirer à dix mille exemplaires sur
 , Sur les courriers des cahiers, courriers de Chine,
 courriers d'Indo-Chine, courriers du Japon, courriers
 de Finlande, courrier de Russie, cahier d'Arménie,
-EME cahier de Roumanie, courriers de France, publiés dans
+cahier de Roumanie, courriers de France, publiés dans
 Les trois premières séries des cahiers, se référer au
 : (La Sixième cahier de la quatrième série, cahier de courTaie. « A...
 
@@ -35,17 +35,17 @@ A AREA rier, courrier de Paris, inventaire des cahiers, en
 forme de catalogue, un cahier de 72 pages, un franc
 Nous publierons dans un cahier de la cinquième série
 le relevé sommaire des courriers publiés dans la
-mon quatrième série de nos cahiers.
+quatrième série de nos cahiers.
 
-notes sur la Holland
-et sur l'intimité +10
+notes sur la Hollande
+et sur l'intimité
 
-Nos abonnés ne confondront pas avec notre collabo_ rateur M. Henry Michel, qui fait en Sorbonne le cours
-4 d'histoire des doctrines politiques, et dont nous avons
-TER reproduit une leçon d'ouverture, Edgar Quinet, en téte
-Dre de notre cahier Edgar Quinet, vingt-et-unième cahier,
+Nos abonnés ne confondront pas avec notre collaborateur M. Henry Michel, qui fait en Sorbonne le cours
+d'histoire des doctrines politiques, et dont nous avons
+reproduit une leçon d'ouverture, Edgar Quinet, en tête
+de notre cahier Edgar Quinet, vingt-et-unième cahier,
 premier cahier supplémentaire de la quatrième série,
-2 de — notre nouveau collaborateur M. Henri Michel,
+— notre nouveau collaborateur M. Henri Michel,
 conservateur de la bibliothèque d'Amiens:
 
 Le goût de l'aventure et celui de l'intimité sont peutêtre les deux sentiments primitifs dont les alternances
@@ -67,18 +67,17 @@ toute préoccupation d'affaires ou d'étude, je m'y suis
 
 je Henri Michel
 6 [p. 6] simplement mêlé dans les villes à la vie des rues,
-autant qu'on le peut en des courses hâtives; ai parcouru, comme il convient, les musées admirables de
+autant qu'on le peut en des courses hâtives; j'y ai parcouru, comme il convient, les musées admirables de
 la Haye et d'Amsterdam. Mais je m'étais promis à
-À l'avance de ne pas tenter de tout voir. La curiosité du
+l'avance de ne pas tenter de tout voir. La curiosité du
 détail, ne rien laisser derrière soi qu'on n'y ait un
 moment arrêté ses yeux, est un souci un peu puéril en
-même temps qu'une entreprise bien fatigante. La mul-
-ù tiplicité des impressions ne fit jamais les longs souveLe nirs, et tout voir est peut-être le meilleur moyen de tout
+même temps qu'une entreprise bien fatigante. La multiplicité des impressions ne fit jamais les longs souvenirs, et tout voir est peut-être le meilleur moyen de tout
 oublier. Il est à la fois bien plus sage et bien plus aisé
 de laisser les impressions venir d'elles-mêmes sans les
 trop chercher, et de se résigner à ne connaître des
-1 choses que ce qu'on en retient quand on ne les regarde
-; pas tout exprès. Après tout, cela n'est-il pas l'essentiel,
+choses que ce qu'on en retient quand on ne les regarde
+pas tout exprès. Après tout, cela n'est-il pas l'essentiel,
 ce qui se répète, ce qui s'impose de soi-même à nos
 yeux et à notre pensée, l'âme partout présente du pays
 visité? Or l'essentiel, en Hollande, c'est précisément
@@ -87,22 +86,22 @@ peuple ne l'eut plus naturellement, d'une façon plus
 profonde, plus délicate. Le pays lui-même y convie.
 Conquis sur la mer, il faut sans relâche le défendre
 contre elle, et cette patrie que l'homme dut en quelque
-À sorte créer de proche en proche par ses efforts et par
+sorte créer de proche en proche par ses efforts et par
 son industrie, dont la conservation lui coûte tant de
-3 soucis et tant de labeurs, en est d'autant plus jalousement sienne. Avec son ciel voilé de nuages, ses eaux
-À tranquilles, ses basses prairies semées de troupeaux,
-ÿ. ses moulins qui tournent, ses barques qui glissent, ses
+soucis et tant de labeurs, en est d'autant plus jalousement sienne. Avec son ciel voilé de nuages, ses eaux
+tranquilles, ses basses prairies semées de troupeaux,
+ses moulins qui tournent, ses barques qui glissent, ses
 horizons fermés au loin par la blonde ondulation des
 dunes ou la ligne sérieuse d'une digue, la Hollande
 tout entière est comme une vaste demeure close, pleine
 
-[p. 7] d'air, d'ombres et de lumière, de silence et de mouvement. Bien que l'espace y soit très libre etle payspartout découvert, l'homme ici a toujours l'impression
+[p. 7] d'air, d'ombres et de lumière, de silence et de mouvement. Bien que l'espace y soit très libre et le pays partout découvert, l'homme ici a toujours l'impression
 d'être étroitement et doucement chez lui. Tous les
 tableaux des maîtres hollandais, — si l'on en excepte
 Rembrandt et Ruysdaël dont il faut parler à part, —
 même les paysages, même les marines ont l'air de
 tableaux d'intérieur. Mais c'est un intérieur spacieux,
-élargi jusqu'à l'horizon, meubléd'arbres et de navires,
+élargi jusqu'à l'horizon, meublé d'arbres et de navires,
 de clochers et de nuages, où le peintre à su faire entrer
 le ciel et la mer et la campagne illimitée. Tout y est
 sérieux, recueilli, profond, et cependant heureux et
@@ -113,8 +112,7 @@ yeux et réfléchie par une pensée. C'est un pays fidèle
 fait pour y méditer ou pour y aimer longuenient.
 
 « Si, passant de Belgique en Hollande, dit Michelet
-dans ses notes de voyage, vous voulez avoir du premier regard une impression vraie des Pays-Bas, prenez-:
-les par leur côté le plus aquatique, par Bréda, Rotterdam. » Le conseil est judicieux; c'est celui d'un
+dans ses notes de voyage, vous voulez avoir du premier regard une impression vraie des Pays-Bas, prenez-les par leur côté le plus aquatique, par Bréda, Rotterdam. » Le conseil est judicieux; c'est celui d'un
 grand devin qui ne se trompa guère en ces choses. Je
 fis mieux que de le suivre; je pris par un côté encore
 plus aquatique, par cette curieuse province de Zélande
@@ -131,7 +129,7 @@ pâture de nuages.
 
 La traversée d'Anvers à Rotterdam dure une douzaine
 
-È d'heures. C'est une journée presque entière de navigation où l'on n'a guère autre chose à faire qu'à regarder
+d'heures. C'est une journée presque entière de navigation où l'on n'a guère autre chose à faire qu'à regarder
 passer le paysage, un paysage monotone et cependant
 
 toujours changeant; mais les changements n'y sont que
@@ -151,7 +149,7 @@ pris garde. Mais en voici une autre, Tholen ou Zierikzee, qui s'élève de la li
 sur le même ciel blanc, dans la même lumière, toute
 pareille à celle qui vient de fuir et déjà fuyante à son
 
-: tour. Cette continuité du paysage fait songer invinciblement à celle d'une existence humaine où les jours se
+tour. Cette continuité du paysage fait songer invinciblement à celle d'une existence humaine où les jours se
 lient aux jours, apportant de semblables pensées et
 prolongeant les mêmes soucis; d'une existence non pas
 inerte et vainement immobile, mais que remplit toute
@@ -198,12 +196,12 @@ Deux ou trois fois, au cours de sa brève navigation,
 le bateau quitte les larges eaux de l'Escaut ou de la
 Meuse pour s'engager dans quelqu'un des canaux
 étroits qui les joignent. Il suffit alors de monter sur la
-É passerelle pour avoir, par-dessus la digue toujours
-? assez basse, une vue prochaine du pays. A l'écluse du
-canal de Zuid-Beveland c'est toute une scène mouvementée, un de ces (paysages à figures » comme en peignirent van Ostade, Wynants, Wouwerman. Dans la -
+passerelle pour avoir, par-dessus la digue toujours
+assez basse, une vue prochaine du pays. A l'écluse du
+canal de Zuid-Beveland c'est toute une scène mouvementée, un de ces (paysages à figures » comme en peignirent van Ostade, Wynants, Wouwerman. Dans la
 chambre d'écluse, autour de notre vapeur, se pressent
 bord à bord une dizaine de barquettes aux voiles
-è brunes ou bises et une grande péniche peinte de luisantes couleurs rouge et vert clair, dont une robuste
+brunes ou bises et une grande péniche peinte de luisantes couleurs rouge et vert clair, dont une robuste
 jeune femme tient la barre. A droite, au bord de la
 route, sous de grands platanes feuillus, une gaie maisonnette, qui est sans doute une auberge ou un cabaret,
 forme l'arrière-plan du tableau dont la grande prairie
@@ -212,9 +210,9 @@ devant la porte. Les chevaux ont la bride sur le cou et
 le sac d'avoine aux naseaux. Par la fenêtre ouverte, on
 aperçoit un coin de table avec une cruche et des
 verres. Tout un petit peuple s'est avancé jusqu'à la
-rampe de l'écluse; quelques joyeux compères inter_ pellent de là-haut les bateliers et les gabariers. Un
+rampe de l'écluse; quelques joyeux compères interpellent de là-haut les bateliers et les gabariers. Un
 peu à l'écart, sur un escabeau, est assis un bonhomme,
-: le buste serré dans un gilet de tricot brun, et coifté d'un
+le buste serré dans un gilet de tricot brun, et coiffé d'un
 bonnet de laine, les joues rudes et mal rasées, les yeux
 clairs, la bouche édentée sous le nez pointu. Il suit la
 manœuvre des éclusiers de son regard fixe de vieux
@@ -241,7 +239,7 @@ petit bras très étroit de la Meuse, est tout encombré d'embarcations. Comme l
 contraint à louvoyer, elles se croisent en tous sens,
 changent à tout instant d'aspect, leur image doublée
 
-; dans l'eau, en une sorte de confusion harmonieuse et
+dans l'eau, en une sorte de confusion harmonieuse et
 réglée. Le long des berges, les maisons, les moulins,
 les hameaux se multiplient. Sur les routes briquetées,
 d'une belle couleur brune, fraîche et profonde,
@@ -257,7 +255,7 @@ encore là une impression qui demeure.:
 Ce que j'ai pu voir de la campagne hollandaise dans
 cette navigation de quelques heures, puis, un peu
 après, dans une excursion rapide aux environs d'Amsterdam et dans la journée trop brève où je parcourus
-l'île de Walcheren, ne m'autoriserait guère à généraliser des impressions où les hasards de l'heure et dela
+l'île de Walcheren, ne m'autoriserait guère à généraliser des impressions où les hasards de l'heure et de la
 rencontre eurent sans doute le plus de part, s'il n'était
 vrai des visages de la terre, comme il est vrai des
 visages humains, que la première vue en est souvent
@@ -269,7 +267,7 @@ avait déjà dans l'esprit, avec la seule surprise d'y
 découvrir une finesse de détails, et tout un charme
 délicat qu'on n'avait imaginés qu'à demi.
 
-Sans doute, la vie moderne a passé par là; on ne -
+Sans doute, la vie moderne a passé par là; on ne
 manque pas d'entendre sur les routes le cornet importun des cyclistes. Mais, par je ne sais quelle prenante
 influence du milieu, les gestes de notre civilisation
 machiniste et industrielle dépouillent là plus tôt qu'ailleurs ce qu'ils ont d'hostile et de barbare dans leur
@@ -309,9 +307,9 @@ plutôt une jeune ville. À quoi tient donc son originalité, par où nous touch
 est-elle bien un de ces lieux d'élection où l'on peut
 goûter dans l'air même qu'on respire quelque chose
 
-[p. 14] À d'invisible et d'unique, une âme singulière qu'on ne
+[p. 14] d'invisible et d'unique, une âme singulière qu'on ne
 
-É trouverait pas ailleurs? Ce qu'on y goûte, me semble-
+trouverait pas ailleurs? Ce qu'on y goûte, me semble-
 
 t-il, c'est encore l'intimité, mais l'intimité dans sa
 
@@ -326,12 +324,12 @@ une fois, pour en enrichir notre mémoire, à ce qu'ils
 
 peuvent contenir d'émotion ou de rêve. On y passe;
 à notre fantaisie y revêt, quelques journées, une forme
-“4 nouvelle parmi les formes innombrables de la vie; ils
+nouvelle parmi les formes innombrables de la vie; ils
 nous murmurent un secret que nous emportons avec
 nous. Mais ici cela ne peut suffire, et ces trophées du
 
 souvenir ne nous satisfont pas. La Haye n'a rien de
-à plus important à nous dire que de nous y arrêter et d'y
+plus important à nous dire que de nous y arrêter et d'y
 vivre, son prestige n'étant pas dans un certain rêve de
 
 la vie, mais dans la vie elle-même. « Quant à moi, dit
@@ -340,7 +338,7 @@ Fromentin, si j'avais à choisir un lieu de travail, un
 
 lieu de plaisance où je voulusse être bien, respirer une
 
-; atmosphère délicate, voir de jolies choses, en rêver de
+atmosphère délicate, voir de jolies choses, en rêver de
 
 plus belles, surtout s'il me survenait des soucis, des
 tracas, des difficultés avec moi-même et qu'il me fallût
@@ -355,7 +353,7 @@ J'arrivai à la Haye à la nuit close et, me trouvant
 
 quelque peu fatigué par une journée de voyage, je
 
-à me contentai, après mon repas et avant de gagner
+me contentai, après mon repas et avant de gagner
 ma chambre, d'aller passer une petite heure au café de
 
 l'hôtel, le temps de somnoler un moment dans la fumée
@@ -407,9 +405,9 @@ Il faudrait de longues pages et les souvenirs d'un
 
 long séjour pour parler dignement de la Haye. Depuis
 les quartiers déserts où se dresse près d'un canal mort,
-au milieu d'une petite place, l'image méditative de Spinosa, jusqu'aux avenues aristocratiques dontles beaux
+au milieu d'une petite place, l'image méditative de Spinosa, jusqu'aux avenues aristocratiques dont les beaux
 arbres prolongent vers le cœur de la ville la fraîcheur
-et l'ombre de ses deux boïs, il faudrait, avec les loisirs
+et l'ombre de ses deux bois, il faudrait, avec les loisirs
 d'une lente assiduité, se mêler à la vie du peuple, s'arrêter aux bancs des promenades, suivre, le soir, dans
 les calmes eaux, les images fuyantes du ciel, les jeux
 de l'ombre et de la lumière. Il ne suflirait pas surtout,
@@ -435,7 +433,7 @@ nous entourent. Il est bon que ces choses soient belles,
 mais la beauté n'y suffit pas; une maison n'est pas un
 musée, et les collections les plus rares deviennent aisément fastidieuses à qui n'en est que le gardien. Il est
 bon qu'elles soient utiles et commodes, mais la commodité n'y suffit pas non plus; les ascenseurs et les installations électriques ne font pas l'existence meilleure et
-r'enrichissent pas le bonheur. Ce qu'ilfaut, c'est qu'étant,
+n'enrichissent pas le bonheur. Ce qu'ilfaut, c'est qu'étant,
 s'il se peut, belles et utiles, elles soient avant tout
 vivantes et aimées; qu'elles nous attachent aux êtres et
 aux lieux, nous y retiennent par les liens secrets d'une
@@ -465,7 +463,7 @@ le profil ferme et délicat d'une jeune femme, un visage
 qui semblait fait de la même pâleur lumineuse que les
 eaux et le ciel du pays. Elle ne sortit qu'un instant de
 la pénombre intérieure pour y rentrer aussitôt. Ce ne
-É fut rien et ce fut charmant. La complicité de l'ombre et
+fut rien et ce fut charmant. La complicité de l'ombre et
 de la lumière, celle d'un canal mort et d'un mur fleuri,
 avaient peint, fugitivement, un tableau achevé dont le
 pinceau d'un Metzu ou d'un Mieris eût fait, sans y rien
@@ -486,7 +484,7 @@ gens de bourse et les gens de mer, nez crochus et longues redingotes juives, vis
 laine. C'est ici le Hollandais de négoce et d'aventure
 qui conquit Bornéo et Java et qui marchait sur le Christ
 au Japon. Par les canaux qui le prolongent, le port
-pour ainsi dire, pénétré la ville. Partout, les mâts à
+a, pour ainsi dire, pénétré la ville. Partout, les mâts à
 peine oscillants des navires se profilent vaguement
 dans la brume sur les façades des maisons à pignons,
 hautes, étroites, pointues, toutes quadrillées d'innombrables petites fenêtres.
@@ -512,7 +510,7 @@ centre; et ce centre lui-même, le cœur de toute la
 figure, c'est la place du Dam, entre la Bourse et le
 Palais, où la vie de la cité bat son plein.
 
-Cette forme extérieure de la ville n'est pas indifférente. Elle symbolise à souhaït l'ordre intérieur de la
+Cette forme extérieure de la ville n'est pas indifférente. Elle symbolise à souhait l'ordre intérieur de la
 cité, la vocation et le caractère moral de son peuple.
 La comparaison qu'elle suggère est mieux qu'un jeu de
 l'imagination; elle donne un sens à des impressions
@@ -527,7 +525,7 @@ celui d'un peuple dont la vie se dépense au dehors;
 cette activité ne semble pas chercher sa récompense ni
 trouver sa fin dans son exercice même. La raison en
 demeure intérieure et secrète. On voit bien la circulation de la vie et l'on en sent le battement; le point
-sensible, le point vital se dérobe. Chacun des individus qui concourent à cette agitation quelque part,
+sensible, le point vital se dérobe. Chacun des individus qui concourent à cette agitation a, quelque part,
 le centre caché de ses démarches; et tant d'allées et de
 venues ne sont que les manœuvres d'une activité
 industrieuse et prudente qui guette et qui veille.
@@ -554,7 +552,7 @@ faire fleurir sur un sol nouveau l'âme rajeunie de la
 métropole. Ce sont, avant tout, des colonies d'exploitation; les richesses qu'on en tire sont amenées à la
 mère-patrie pour entretenir à son foyer la bonne chaleur de la vie. Les anciennes mœurs populaires, le
 ‘respectable décor des vieilles demeures bourgeoises,
-rendre familier. Mais si, de la possession à l'usage,
+s'en compliquent d'un exotisme charmant qu'on a su rendre familier. Mais si, de la possession à l'usage,
 l'assimilation est parfaite à la Haye, elle ne l'est point
 encore à Amsterdam. Les richesses qui s'y accumulent font une impression de dépouilles. On y a le
 goût des trésors entassés, des collections précieuses.
@@ -567,14 +565,14 @@ soleiLet de la vie, prend un pouvoir intense de fascination sous ce ciel pluvieu
 cachettes et de recoins. Il faut voir au Jardin des
 plantes la flore exotique amenée du Japon et de la
 Guyane, des îles de la Sonde. C'est la vision d'un
-4 étrange Orient, plus lointaine et plus pénétrante sous
+étrange Orient, plus lointaine et plus pénétrante sous
 les fins brouillards du Zuiderzée qui l'enveloppent. Au
 Jardin zoologique, une merveille, l'aquarium, tout un
 raccourci des féeries monstrueuses de la mer. Aïlleurs,
 ce sont d'autres richesses dont l'aménagement témoigne
 des mêmes goûts. Le rez-de-chaussée du musée royal
 est un admirable bric-à-brac où sont entassées dans la
-; plus saisissante confusion les reliques de l'ancienne
+plus saisissante confusion les reliques de l'ancienne
 Hollande. Les bois sculptés, les ivoires et les métaux,
 les verreries, les armes orientales, les vieilles étoffes
 de peluche ou de soie font, dans le demi-jour des petites
@@ -593,19 +591,16 @@ un peu du repaire, elle tient, par ailleurs, du refuge.
 Que la liberté de penser et d'agir à sa guise y trouvât
 
 toujours un asile sûr, on le savait avant d'y venir, on
-le comprend après l'avoir vue. Chaque maison est elle-
-à même un retrait. Le soir surtout, quand les lampes
+le comprend après l'avoir vue. Chaque maison est elle-même un retrait. Le soir surtout, quand les lampes
 s'allument derrière les petits carreaux des fenêtres, on
 
 [p. 23] imagine qu'il doit y avoir là plus qu'ailleurs de ces
-solitaires vies humaines, penchées sur quelque minu- À
-tieuse besogne, toutes retirées en elles-mêmes et
+solitaires vies humaines, penchées sur quelque minutieuse besogne, toutes retirées en elles-mêmes et
 jalouses de leur huis clos. Le long des quais, dans les
 rues populaires et surtout dans le quartier juif, s'ouvrent
-de minuscules boutiques dont beaucoup sont de véri-:
-tables caveaux où l'on descend par un soupirail. Une
+de minuscules boutiques dont beaucoup sont de véritables caveaux où l'on descend par un soupirail. Une
 tête de femme ou d'enfant se montre, puis disparaît; le
-boutiquier s'avance un moment sur sa porte, jette un à
+boutiquier s'avance un moment sur sa porte, jette un
 regard dans la rue et retourne à son infime commerce.
 Ce sont des allures d'insectes, prudentes et affairées.
 Et dans la charpente vermoulue des maisons, dans le
@@ -614,7 +609,7 @@ tunnels, d'autres vies encore plus chétives ont creusé
 leurs réduits, disposé leurs chambres et leurs magasins, et ramènent à leurs fins étroites ce qu'elles
 peuvent saisir de l'univers.
 Tels sont, autant que j'ai pu les discerner, les caractères distinctifs de la physionomie d'Amsterdam. Mais
-Yâme collective d'un peuple demeure confuse et inconnue à elle-même, tant qu'une œuvre de génie n'en a
+l'âme collective d'un peuple demeure confuse et inconnue à elle-même, tant qu'une œuvre de génie n'en a
 point dégagé le sens éternel et doublé l'histoire réelle
 d'une histoire idéale qui l'explique et qui l'accomplit.
 Deux hommes ici achèvent de nous faire comprendre
@@ -626,12 +621,10 @@ humaines. Il ne voulut peindre des êtres que le reflet
 de leur vie intérieure. Il ne chercha dans les formes et
 dans les couleurs que leur essence lumineuse et [p. 24] l'enveloppa dans l'ombre pour la concentrer et la posséder
 mieux, comme un avare qui cache un trésor. — L'autre,
-; du seuil de l'existence la plus humble et la plus fer-
-: mée, eut la vision de l'univers infini. Mais, par une con-
-( tradiction bien instructive, tandis qu'il ne voulait
+du seuil de l'existence la plus humble et la plus fermée, eut la vision de l'univers infini. Mais, par une contradiction bien instructive, tandis qu'il ne voulait
 reconnaître dans la pensée qu'un des attributs innombrables de la Substance, il faisait à son insu de cette
 même pensée le point central et comme le foyer de
-l'univers. La méthode géométrique qu'il tenta d'applij quer à sa spéculation, en imposant au monde les lois
+l'univers. La méthode géométrique qu'il tenta d'appliquer à sa spéculation, en imposant au monde les lois
 les plus subjectives de l'esprit, ramène tout à l'homme
 et ordonne tout par rapport à lui; et le but dernier qu'il
 assigne à la science, c'est l'homme encore dans ce qu'il
@@ -644,22 +637,22 @@ même convergence pour ainsi dire avare et jalouse
 dont la ville nous avait fourni l'ébauche imparfaite.
 N'est-ce pas là de l'intimité encore, non pas souriante
 
-et charmante, comme nous la vimes à la Haye, mais
-réduite, avec une sorte d'âpreté, à qu'elle a de plus
+et charmante, comme nous la vîmes à la Haye, mais
+réduite, avec une sorte d'âpreté, à ce qu'elle a de plus
 essentiel, à ce point extrême où la pensée humaine est
 près de s'échapper à elle-même à force de n'être plus
 qu'elle?
 
 Tandis que je parcourais Amsterdam et la Haye,
-l'image demeuraïit en moi de la campagne hollandaise
+l'image demeurait en moi de la campagne hollandaise
 si rapidement traversée, des ciels, des eaux et des
 grands herbages dont je retrouvais partout dans les
 musées la vision calme et profonde, aux tableaux des
 
-[p. 25] vieux maîtres. Un attrait me ramenaïit vers cette nature
+[p. 25] vieux maîtres. Un attrait me ramenait vers cette nature
 sobre et claire que j'avais à peine entrevue. Je résolus
 de consacrer les dernières journées de mon voyage à
-quelque région bien paysanne, sans trop de passé historique ni de richesses d'art, où le silence et l'uniformité des choses fit le silence aussi dans l'esprit, laissät
+quelque région bien paysanne, sans trop de passé historique ni de richesses d'art, où le silence et l'uniformité des choses fit le silence aussi dans l'esprit, laissât
 les souvenirs s'ordonner d'eux-mêmes et remît au point
 des impressions trop hâtivement recueillies. Ainsi,
 après une lecture et le livre encore ouvert devant nous
@@ -691,7 +684,7 @@ dunes. La mer est plus redoutable, et l'on a dû, de ce
 séparent des autres terres. Une haute clôture barre
 partout l'horizon comme les bords d'une large coupe.
 L'intérieur, avec sa petite ville centrale de Middelbourg, ses villages tranquilles, ses routes étroites, ses
-à grands moulins qui tournent sans bruit, forme bien le
+grands moulins qui tournent sans bruit, forme bien le
 petit monde le plus clos et le plus abrité qu'on puisse
 voir sous le libre ciel. Les nuages qui s'en vont avec
 il l''Escaut vers la mer, comme un autre fleuve, ne cessent
@@ -702,20 +695,18 @@ sécurité. Si l'on ne voit pas l'agitation de la mer ni
 l'infini de son horizon, on en sent passer le souffle dans
 l'air. On la devine présente ou toute prochaine. L'herbe
 des pâturages est humide de ses embruns autant que
-; des brouillards du fleuve, et les bœufs, en dressant la
-tête, semblent en humer l'odeur ou en écouter le gron:-
-dement.
+des brouillards du fleuve, et les bœufs, en dressant la
+tête, semblent en humer l'odeur ou en écouter le grondement.
 
 Malgré les fines ondées qui alternaient avec les sourires hésitants du soleil, j'avais pris à Middelbourg une
-: voiture ouverte pour aller voir la grande digue de
+voiture ouverte pour aller voir la grande digue de
 
 Westcapelle et le village marin de Dombourg. Le pays
-s'étendait vert et plat, veiné de grandes lignes loin-
-ù taines, avec des touffes d'arbres et de buissons, la fine
+s'étendait vert et plat, veiné de grandes lignes lointaines, avec des touffes d'arbres et de buissons, la fine
 silhouette d'un moulin ou d'un clocher sur le ciel. Des
 
 rais de lumière blanche perçaient à travers la pluie.
-: Une clarté d'argent brillait à l'horizon sur les dunes,
+Une clarté d'argent brillait à l'horizon sur les dunes,
 puis, furtivement, se glissait dans les labours et dans
 les pâtures, parmi les ombres des nuages. Il y avait
 alors comme un rapide scintillement aux menus [p. 27] détails du paysage, et ces frissons de la lumière, qui
@@ -748,7 +739,7 @@ De cette intimité que je tentais de me définir, le premier caractère, semble-
 des êtres et des choses qui nous sont le plus chers et
 qui nous touchent du plus près. Nous les séparons de
 tout le reste pour en composer un petit monde privé
-qui se suffise à lui-même etn'emprunte rien du dehors.
+qui se suffise à lui-même et n'emprunte rien du dehors.
 
 [p. 28] La plus furtive clarté, la plus timide chaleur de ce
 foyer secret a plus de prix pour nous que toutes les
@@ -757,21 +748,20 @@ EN sûre, aucun rideau assez épais pour soustraire au
 regards étrangers ce domaine étroit qui est le nôtre
 Pour désigner ceux qui le peuplent, il ne suffit pas de
 dire nous, mais, par une fine nuance du langage usuel
-on dira plutôt nous autres, c'est-à-dire nous qui avon:
-LÀ des liens, des habitudes, des secrets de vie qui nou:
+on dira plutôt nous autres, c'est-à-dire nous qui avons
+des liens, des habitudes, des secrets de vie qui nous:
 sont propres, nous qui ne sommes pas les autres. Seu
 vrai bonheur, nous paraît-il, que celui où rien n'es!
 ; transmis du dehors, mais où tout croît de l'intérieur
-à lentement et spontanément.
+lentement et spontanément.
 
 Mais séparer ne suflit pas, et si l'on sépare, c'es
 d'abord afin de posséder mieux. Cet instinct de l'ap
 propriation est, assurément, l'un des plus irréductibles
 qui soient dans le cœur de l'homme. N'est-il pas une
 
-À forme de la loi plus générale qui fait de chaque parcelle
-de l'être un foyer de force attractive? Quand les pau
-ï vres enfants s'écrient: « Ce chien est à moi gardonsnous bien de dire que c'est le commencement de
+forme de la loi plus générale qui fait de chaque parcelle
+de l'être un foyer de force attractive? Quand les pauvres enfants s'écrient: « Ce chien est à moi », gardonsnous bien de dire que c'est le commencement de
 l'usurpation; ils collaborent sans le savoir à la consistance universelle, et c'est au contraire le commence.
 ment de l'amour. (1) Car si l'amour est un don, il est
 aussi une prise. Toute affection est jalouse et veut tout
@@ -780,7 +770,7 @@ d'inconnu, quelque chose qui nous résiste ou nous
 échappe, on pense n'avoir rien fait encore. Ce que l'on
 poursuit, c'est l'assimilation parfaite; ce que l'on veut,
 
-(1) Dans la cité idéale l'amour justifie l'appropriation individuelle, et la limite. -
+(1) Dans la cité idéale l'amour justifie l'appropriation individuelle, et la limite.
 
 [p. 29] c'est d'avoir si bien ramené cet autre à soi qu'on se:
 reconnaisse en lui tout entier et qu'il n'ait plus rien de
@@ -788,7 +778,7 @@ secret pour nous. Dans les paroles de notre amie, nous
 voulons retrouver notre propre pensée qui nous revient
 plus précieuse, avec une fraîcheur nouvelle etune grâce
 d'abandon. Cette identité sentimentale et cette confiance réciproque, harmonisant les visages selon l'harmonie des cœurs, créent à la longue des ressemblances
-lointaines quinerésident pas dans les traits eux-mêmes,
+lointaines qui ne résident pas dans les traits eux-mêmes,
 mais dans leur expression insaisissable, dans les mouvements qui s'y propagent du dedans comme des
 passages d'ombres ou des souffles de lumière. C'est
 alors que le moindre geste de la vie familière peut
@@ -796,9 +786,9 @@ prendre un sens incomparable et toute parole une
 ‘résonance plus pleine et plus douce. Ce miracle de la
 vie intime, l'élan du cœur ne suffit pas à le produire.
 11 y faut surtout, avec l'épreuve du temps, la continuité
-des actes et des pensées. C'est un fruit lentement müûri
+des actes et des pensées. C'est un fruit lentement mûri
 que ne cueillent pas les agités et les inconstants; ou
-c'est mieux encore, un arome profond de la vie pareil à
+c'est mieux encore, un arôme profond de la vie pareil à
 celui que les vins les plus généreux ne prennent qu'en
 
 Les choses elles-mêmes ne résistent pas à cette
@@ -812,16 +802,16 @@ de tous ces petits tableaux des maîtres hollandais, des
 intérieurs de Peter Hooch, des joyeusetés de Jean
 Steen, des scènes bourgeoises de Metzu, de Terbug, de
 
-[p. 30] À Gaspard Netscher. Le sujet, ici, n'est rien, et peu
-É importe qu'il soit le plus souvent d'une familiarité qui
+[p. 30] Gaspard Netscher. Le sujet, ici, n'est rien, et peu
+importe qu'il soit le plus souvent d'une familiarité qui
 touche à l'insignifiance et quelquefois à la grossièreté.
 Ce qu'il y faut admirer, c'est l'amour et le sens de la
-1 vie, cette pénétration de la réalité qui atteint à travers
+vie, cette pénétration de la réalité qui atteint à travers
 les formes l'âme intérieure qu'elles rendent visible. La
 poésie et la pensée, l'impression morale, pour tout dire,
-à est retrouvée, là où on l'attendait le moins, dans le
+est retrouvée, là où on l'attendait le moins, dans le
 ) réalisme le plus attentif et le plus minutieux qui fut
-d'a jamais. C'est que ce réalisme ne s'attache au détail
+jamais. C'est que ce réalisme ne s'attache au détail
 extérieur des choses avec une telle piété d'observation:
 que pour en saisir mieux le mystère intime et la délicate
 valeur expressive. S'il trouve le pittoresque, c'est sans
@@ -829,29 +819,27 @@ l'avoir cherché, et jamais il n'insiste et ne s'y attarde.
 Le dessin d'un col de dentelle sur un mantelet de soie
 intéresserait peu par lui-même; mais un mouvement
 léger de l'épaule y imprime un pli familier qui s'accorde
-é à la grâce du visage; et le pli de l'étoffe est charmant,
+à la grâce du visage; et le pli de l'étoffe est charmant,
 parce qu'il est selon le geste et que le geste est selon
-4 la vie elle-même.
+la vie elle-même.
 Dans un salon, près d'une fenêtre, une femme est
-3 assise, un livre à la main. Elle regarde un enfant qui,
+assise, un livre à la main. Elle regarde un enfant qui,
 debout devant elle, tient un cerceau. A gauche, une
-table carrée, une chaise; contre le mur, une vieille pein-
-: ture mythologique un peu effacée par le temps et à
+table carrée, une chaise; contre le mur, une vieille peinture mythologique un peu effacée par le temps et à
 demi noyée dans l'ombre. La porte ouverte laisse apercevoir un arbuste dans une cour, et plus loin, sous un
-‘he porche, un coin de rue et un cavalier qui s'éloigne. Cela
+porche, un coin de rue et un cavalier qui s'éloigne. Cela
 est peu de chose à dire; mais ce qu'on ne peut dire, c'est
-à l'ndéfinissable quiétude répandue partout dans le petit
+l'indéfinissable quiétude répandue partout dans le petit
 tableau lumineux; c'est la transparence et la circulation
 de l'air, le recueillement du jardin et le mystère de sa
 
 [p. 31] perspective; le sentiment de calme et de paix qui enveloppe tout d'une discrète magie. Comme on sent que
 rien, dans la maison silencieuse, n'est indifférent à ceux
 qui l'habitent! Cette peinture contre le mur, cette délivrance d'Andromède, quel thème merveilleux elle a
-fournir aux étonnements de l'enfant! Les losanges
+dû fournir aux étonnements de l'enfant! Les losanges
 blancs et noirs du carrelage, si fidèlement dessinés
 qu'on en peut compter le nombre, la jeune femme, assurément, les a plus d'une fois comptés, dans le désœuvrement des dimanches, au moment où la nuit tombante
-interromptsa lecture et qu'elle a posé son livre sur l'ap-;
-pui de la fenêtre. Les personnages tiennent peu de place
+interrompt sa lecture et qu'elle a posé son livre sur l'appui de la fenêtre. Les personnages tiennent peu de place
 dans l'étroit tableau; ils pourraient en tenir moins
 encore, ils en pourraient être absents tout à fait sans
 cesser d'en demeurer le centre. La demeure est imprégnée de leur présence. Ils y ont si longtemps recueilli
@@ -866,42 +854,42 @@ se faire le centre de ce qui l'environne et à rapporter à
 lui seul tout ce qui tombe sous sa prise. L'univers étant
 un champ trop vaste pour ce dessein, il cantonne sa vie
 dans un système clos où rien ne se perdra de sa chaleur et de son expansion. Il se crée un empire dans un
-empire avec le secret espoir d'y trouver le terme deses
+empire avec le secret espoir d'y trouver le terme de ses
 
-1 [p. 32] désirs et le refuge où il pourra tenir enfin le repos et la
+[p. 32] désirs et le refuge où il pourra tenir enfin le repos et la
 sécurité.
 Que cette espérance soit vaine, la Hollande le nie,
-ne. non par des mots qu'on peut toujours soupçonner de
-4 mensonge, mais pour avoir vécu de son succès, pour
-en avoir trouvé la fine réussite dans la séduction deson
-a art, dans la souriance de ses mœurs, dans la douceur
+non par des mots qu'on peut toujours soupçonner de
+mensonge, mais pour avoir vécu de son succès, pour
+en avoir trouvé la fine réussite dans la séduction de son
+art, dans la souriance de ses mœurs, dans la douceur
 apaisée de sa nature elle-même. Ce qu'il y a de particulier dans ces images d'intimité qu'elle nous met sous
-1._ les yeux, c'est le sentiment de plénitude et de satisfaction qui s'y mêle presque toujours. Rien d'inquiet, rien
+les yeux, c'est le sentiment de plénitude et de satisfaction qui s'y mêle presque toujours. Rien d'inquiet, rien
 d'anxieux. Il semble qu'avec les joies familiales, les
 délicates jouissances des yeux et de l'esprit, ou d'autres
 plaisirs plus tangibles comme ceux des joyeux buveurs
 de Jean Steen et de van Ostade, on ait touché le fond
-À du bonheur et qu'il ne reste plus qu'à tenir les portes
+du bonheur et qu'il ne reste plus qu'à tenir les portes
 bien closes pour que rien du dehors ne vienne troubler
-: la paix intérieure qu'on s'est ménagée.
-: C'est vraiment une chose bien singulière que cette
+la paix intérieure qu'on s'est ménagée.
+C'est vraiment une chose bien singulière que cette
 absence si complète d'angoisse et de fièvre, cette exclusion du rêve et de la passion, cette ignorance ou cet
 oubli de tout ce qui fait l'inquiétude ardente de la vie,
 son mystère et son prix douloureux. « On est toujours
 tenté, dit Fromentin, de questionner ces peintres insouciants et flegmatiques et de leur dire: Il n'y a donc
 rien de nouveau?.. Il a fait grand vent, le vent n'a donc
 rien détruit? La foudre a grondé, la foudre n'a donc
-rien frappé, ni vos champs, ni vos bêtes, ni vos tures, ni vos travailleurs? Les enfants meurent, il
-a donc pas de deuils? On ne pleure donc jamais chez
+rien frappé, ni vos champs, ni vos bêtes, ni vos toitures, ni vos travailleurs? Les enfants meurent, il
+n'y a donc pas de deuils? On ne pleure donc jamais chez
 vous? Vous avez tous été amoureux, comment le saïiton? » C'est que l'écueil, c'est que le mensonge de [p. 33] l'intimité est précisément sa réussite même. Croire toucher
 le terme, c'est ne pas comprendre qu'il n'y a pas de;
 terme; penser tenir le bonheur, c'est en méconnaître
 l'énigme. Le rythme de nos désirs est plus compliqué,
 et le mouvement s'en produit en deux sens contraires.
 Ramener à soi, posséder, connaître, avoir soif de repos,
-de tendresse fidèle, de certitude et de conclusion, c'est À
+de tendresse fidèle, de certitude et de conclusion, c'est
 le mouvement qui va du dehors vers le dedans. Mais la:
-vie est aussi une émigration et une exode. Le sentiment né
+vie est aussi une émigration et une exode. Le sentiment
 de l'aventure n'ÿ-.est pas moins essentiel que celui de
 l'intimité. L'aventure, c'est-à-dire le besoin de progrès
 et de changement, l'incapacité d'être satisfait de ce
@@ -910,10 +898,10 @@ du mystère, du risque, l'aspiration vers ce qu'on n'atteint pas et qu'on ne sau
 toute réalité possédée. Si l'intimité fait la douceur des
 affections humaines, l'aventure en est le sel qui les
 empêche de s'affadir et de se corrompre.
-L'attachement de la volonté à ses objets les plus prochaïins peut devenir aisément, par le temps et par l'habitude, une sorte de fétichisme puéril. Dans ces
+L'attachement de la volonté à ses objets les plus prochains peut devenir aisément, par le temps et par l'habitude, une sorte de fétichisme puéril. Dans ces
 demeures si closes, et tout imprégnées qu'elles soient
 du parfum profond de la vie, ne se joue le plus souvent
-que le drame banal des petites existences. C'est un À
+que le drame banal des petites existences. C'est un
 beau spectacle qu'une batterie de cuisine étincelante
 ou que des livres dans un bahut de chêne quand un
 rayon du couchant s'attarde au parchemin des reliures.
@@ -921,41 +909,36 @@ Cela pourtant ne suflit pas. Dans la maison de la Marthe
 hollandaise, toutes les fleurs coutumières, les jacinthes
 et les tulipes qu'elle cultive avec tant de soin, nous lasseront vite après nous avoir charmés quelque temps, si
 
-! [p. 34] Magdeleine, occupée d'un plus haut souci, n'a su y
+[p. 34] Magdeleine, occupée d'un plus haut souci, n'a su y
 garder, fraîche et vivante, la fleur passionnée de son
 rêve.
 Est-ce à dire qu'à cette pénétrante vie intime il faille
 préférer je ne sais quel vagabondage du cœur et de la
 pensée? Sous prétexte que nulle satisfaction n'est
-assez pleine pour égaler l'élan d'une volonté clair-
-) voyante et que le contentement de nos désirs n'est que
-il l'aveu de leur médiocrité, faudra-t-il, par une incon-
-: stance non moins puérile et médiocre, promener son
+assez pleine pour égaler l'élan d'une volonté clairvoyante et que le contentement de nos désirs n'est que
+l'aveu de leur médiocrité, faudra-t-il, par une inconstance non moins puérile et médiocre, promener son
 inquiétude sur tous les chemins et ne lui apprêter que:
 des lits d'auberge? Plutôt la fidélité hollandaise et la
-4 naïveté du simple bonheur que cet idéalisme bohémien, sans tendresse ni profondeur, qui se lasse de
+naïveté du simple bonheur que cet idéalisme bohémien, sans tendresse ni profondeur, qui se lasse de
 tout avant d'avoir rien possédé.
 Mais la synthèse n'est pas impossible entre les contradictoires apparents de l'aventure et de l'intimité. IL
 est, au contraire, aisé de comprendre que l'impuissance
-où nous sommes de rien posséder jusqu'au fond entre-
-à tient et réserve, dans le champ clos de l'existence la
+où nous sommes de rien posséder jusqu'au fond entretient et réserve, dans le champ clos de l'existence la
 plus fermée ou de l'amour le plus jaloux, une possibilité
 indéfinie de surprise et de découverte. Cette fraîcheur
 de nouveauté, cette inquiétude et cet attrait d'un
 mystérieux impénétrable, est-il besoin d'aller les
-: chercher au dehors s'ils sont en nous et près de nous,
+chercher au dehors s'ils sont en nous et près de nous,
 dans l'obscure réalité que l'on voudrait vainement
-enfermer et tenir? Comme le bruit de la mer se re-
-É trouve tout entier dans le coquillage qu'on approche
+enfermer et tenir? Comme le bruit de la mer se retrouve tout entier dans le coquillage qu'on approche
 de l'oreille, il n'est pas de maison si étroite où l'on ne
 puisse, sans en franchir le seuil, si l'on a le cœur
-; attentif, écouter un murmure infini. Rien n'est si connu
+attentif, écouter un murmure infini. Rien n'est si connu
 qui ne soit encore à connaître; rien n'est si sûr qui ne
 
-[p. 35] soit fragile et précaire; rien n'est si proche qui ne soit À
-lointain; rien n'est dit qui ne demeure à dire; rien Le
-n'est si familier qui ne puisse étonner par son mys- à
-tère.
+[p. 35] soit fragile et précaire; rien n'est si proche qui ne soit
+lointain; rien n'est dit qui ne demeure à dire; rien
+n'est si familier qui ne puisse étonner par son mystère.
 Voilà ce que n'imaginaient guère tous ces vieux
 maîtres hollandais, artistes scrupuleux et délicats,
 âmes exquises dans la joie ou dans le silence, mais
@@ -969,9 +952,8 @@ intérieurement. Ces limites dernières de l'émotion et
 de la pensée que d'autres atteignirent, comme MichelAnge, par lhéroïque emportement d'un idéalisme hautain, ou, comme Shakespeare, par une clairvoyance
 qui pénètre tous les secrets, Rembrandt y parvint par
 la voie intérieure et souterraine. Il s'enferme à son
-tour dans la douce maison hollandaise, mais la
-transfigure et la désagrège par les clartés qu'il y en- à
-ferme avec lui. La conciliation de l'inquiète aventure
+tour dans la douce maison hollandaise, mais il la
+transfigure et la désagrège par les clartés qu'il y enferme avec lui. La conciliation de l'inquiète aventure
 et de la discrète intimité n'est-elle pas tout entière
 dans l'admirable petit tableau du Louvre où les
 pèlerins d'Emmaüs reconnaissent le Maître au geste de
@@ -985,11 +967,10 @@ qu'ils ont rencontré sur la route! Qui pourrait le leur
 [p. 36] enlever dans l'abri secret où ils l'ont conduit, sous la
 protection des épaisses murailles et de la porte massive? N'est-il pas d'ailleurs l'un d'entre eux, un homme
 comme ils sont? Il rompt le pain qu'ils vont manger
-; ensemble; il parle, on voit trembler ses lèvres; et ses
+ensemble; il parle, on voit trembler ses lèvres; et ses
 pieds de voyageur qu'on distingue dans l'ombre sont
 plus rassurants encore dans leur pose familière.
-Et pourtant qu'il demeure lointain! Une clarté surnaturelle baigne son front et ruisselle avec ses che-
-À veux; un soufile de miracle est entré avec lui dans la
+Et pourtant qu'il demeure lointain! Une clarté surnaturelle baigne son front et ruisselle avec ses cheveux; un souffle de miracle est entré avec lui dans la
 salle étroite, et la joie des disciples, s'étonnant d'ellemême, s'exprime en des gestes craintifs. Le mystère
 dont ils ont senti la présence leur est plus cher et plus
 poignant de toute la frêle sécurité qui l'enclôt. A ces
@@ -1000,8 +981,7 @@ compagnon de route qu'ils ont pu séparer de tous et
 garder, ce soir, pour eux seuls, ils adorent l'incommunicable vie dont il est la forme et le vêtement.
 Quand j'arrivai à Dombourg, l'averse qui menaçait
 depuis le matin survint brusquement. La plage était
-solitaire. Dans une cabine de planches, quelques enfants s'étaient réfugiés, heureux et riant de leur aven-
-; ture. J'allai m'y abriter avec eux jusqu'au moment où
+solitaire. Dans une cabine de planches, quelques enfants s'étaient réfugiés, heureux et riant de leur aventure. J'allai m'y abriter avec eux jusqu'au moment où
 une accalmie me permit de gravir la dune prochaine
 pour saisir tout le paysage d'un regard.
 
@@ -1018,7 +998,7 @@ de la dune était douce aux pieds comme du velours,
 douce et drue, avec des fleurettes bleues, si humbles
 dans l'épais gazon, que le vaste vent de la mer les agitait à peine. J'entendais de là-haut les rires des enfants
 toujours blottis dans leur refuge comme de petits robinsons; puis, comme l'heure s'avançait et qu'il me fallait
-quitter l'île le soir même, je regagnai, pour leretour,
+quitter l'île le soir même, je regagnai, pour le retour,
 la voiture qui m'attendait.
 
 A Sur les œuvres et les travaux de Jérôme et Jean:
@@ -1036,10 +1016,9 @@ le relevé sommaire des romans et des contes pu |.
 d'après le Bulletin de l'Office du travail de novembre
 1902, et sous le faux-titre: courrier de France, un
 compte rendu de la, grève générale des mineurs; ce
-compte rendu nous avait été envoyé par notre collabo-
-; rateur Jean le Clerc; ainsi que nous le lui avons alors
+compte rendu nous avait été envoyé par notre collaborateur Jean le Clerc; ainsi que nous le lui avons alors
 demandé, notre collaborateur a continué depuis
-dépouiller pour nous le Bulletin de l'Office du travail;
+à dépouiller pour nous le Bulletin de l'Office du travail;
 il nous a indiqué récemment ce nouveau compte rendu.
 Le rédacteur en chef du bulletin, gérant, est M. Charles
 Le Bulletin de l'Office du travail de novembre 1903
@@ -1052,12 +1031,12 @@ suite d'une grève. Ce tarif, plus élevé que celui des établissements similai
 Nord, avait subi de nombreuses variations. Sur certains
 articles, les prix de façon avaient été réduits et la rétribution d'articles nouveaux, non prévus par ce tarif,
 ne suffisait pas à compenser les réductions opérées
-deux de ces conflits aboutirent à la consolidation du
+d'autre part. En septembre, se produisirent à Armentières trois grèves partielles, intéressant 820 ouvriers; deux de ces conflits aboutirent à la consolidation du
 tarif de 1889 avec maintien des prix consentis pour les
 articles nouveaux; la troisième grève, commencée le
 21 septembre, durait encore au moment où le conflit se
 
-Le 30 septembre, dans un établissement, les ouvriers à
+Le 30 septembre, dans un établissement, les ouvriers
 de la « préparation » (dont les salaires, ainsi que ceux
 des ouvriers de filature, n'avaient pas été fixés par le
 tarif de 1889, qui ne concernait que le tissage) demandèrent une augmentation de salaire et, ayant essuyé
@@ -1066,13 +1045,12 @@ un refus, cessèrent le travail. Le lendemain, le mouvement s'étendit à deux a
 grève également; 5 établissements d'Armentières et
 2 d'Houplines étaient en chômage, avec un total de
 
-Bulletin de l'Office du travail
-1.100 [p. 100] grévistes. Le 4 octobre, la grève était générale
+[p. 100] grévistes. Le 4 octobre, la grève était générale
 dans les 37 tissages d'Armentières (11.000 grévistes) et
 les 10 tissages d'Houplines (4.000 grévistes). Du 5 au
 8 octobre, les grévistes se répandirent dans les centres
 textiles de la région et le travail fut suspendu successivement à Lille, Bailleul, Halluin (où les tisseurs de l'établissement Dufretin étaient en grève depuis le 13 août,
-; et où les ouvriers de toutes les industries se solidarisèrent avec les tisseurs), à la Gorgue-Estaires, à Bailleul, à Comines, à Werwicq, à Roncq, à Bousbecque, à
+et où les ouvriers de toutes les industries se solidarisèrent avec les tisseurs), à la Gorgue-Estaires, à Bailleul, à Comines, à Werwicq, à Roncq, à Bousbecque, à
 Linselles, à Hazebrouck, à Roubaix et, dans le Pas-de-:
 Calais, à Richebourg-l'Avoué et Sailly-sur-la-Lys. Le
 8 octobre, la grêve atteignait son maximum d'intensité;
@@ -1083,14 +1061,14 @@ solidarité de toute l'industrie textile du Nord, le comité
 de la grève exposait les revendications des tisseurs de
 toile. Il ne s'agissait plus seulement de faire appliquer
 intégralement le tarif de 1889, mais de poursuivre l'unification des salaires dans l'industrie textile par l'élaboration de tarifs nouveaux visant « l'application d'une
-base unique de salaires dans les filatures et les préparations pour chaque catégorie d'ouvriers et, pour les
+base unique de salaires dans les filatures et les préparations pour chaque catégorie d'ouvriers », et, pour les
 tissages, Qun tarif-type ayant pour base la journée de
 10 heures voulue par la loi Millerand-Colliard ».
 
 Cette demande d'établissement d'un tarif en vue de
 la dernière échéance de la loi du 30 mars 1900, réduisant à 10 heures au 31 mars 1904 la durée du travail,
 
-. dans les établissements industriels occupant, dans les
+dans les établissements industriels occupant, dans les
 mêmes locaux, hommes, femmes et enfants, était
 motivée par les craintes qu'avaient fait concevoir aux
 
@@ -1127,7 +1105,7 @@ immédiate de la durée du travail à 10 heures, une
 augmentation de tarif compensatoire. À la Gorgue-
 
 Bulletin de l'Office du travail
-[p. 102] à Estaires, à Comines, à Werwicq, à Richebourg-l'Avoué,
+[p. 102] Estaires, à Comines, à Werwicq, à Richebourg-l'Avoué,
 le travail fut repris le même jour. Les usines de Roncq
 rouvrirent leurs portes le 15; le 26, la grève était terminée à Roubaix. A Bailleul le conflit se prolongea
 jusqu'au 4 novembre, à Sailly-sur-la-Lys, jusqu'au
@@ -1155,7 +1133,7 @@ durée du travail. Les patrons mirent comme condition
 à leur acceptation la reprise du travail par les grévistes, avant tous pourparlers, « aux conditions du tarif
 de 1889, intégralement et loyalement appliqué dans
 
-[p. 103] toutes les usines ». Le préfet organisa un referendum
+[p. 103] toutes les usines ». Le préfet organisa un référendum
 qui eut lieu, le 18 octobre. Par 7.264 voix contre
 1.300, ces propositions furent repoussées, comme inacceptables, le tarif de 1889 ne réglant pas le salaire des
 ouvriers des filatures et des préparations. Cependant,
@@ -1187,7 +1165,6 @@ cas d'insuccès, après un délai à déterminer, le tarif de
 1889 serait rétabli, afin que les industriels d'Armentières
 ne se trouvassent pas, du fait de l'augmentation des
 
-Bulletin de l'Office du travail
 [p. 104] frais de main-d'œuvre, en état d'infériorité vis-à-vis de
 leurs concurrents. Par lettre du 26 octobre, les patrons
 repoussèrent cette proposition. Le même jour, une filature d'Armentières rallumaïit ses feux et 192 ouvriers,
@@ -1195,11 +1172,11 @@ sur 485 que comptait l'établissement, regagnaient l'atelier. Le Comité de la g
 ouvrière. Les patrons, saisis de cette demande par le
 préfet, se réunirent à Lille le 29 octobre et refusèrent
 
-à tout d'abord d'entrer en pourparlers. Cependant le -
+tout d'abord d'entrer en pourparlers. Cependant le
 
 préfet les amena à revenir sur cette décision. Une commission mixte tint séance à la préfecture le 30 octobre.
 
-; L'accord s'établit sur tous les points; seule, demeurait
+L'accord s'établit sur tous les points; seule, demeurait
 en suspens la question de savoir à quelle époque serait
 applicable l'augmentation du tarif de 1889, promise par
 les patrons pour le premier avril 1904, réclamée immédiatement par les ouvriers.
@@ -1226,7 +1203,7 @@ vous propose de mettre fin au conflit par un arbitrage.
 [p. 105] La mission donnée à l'arbitrage unique ou aux arbitres
 désignés par les deux parties pourrait être ainsi définie:
 
-1. — a-t-il lieu d'accorder aux ouvriers à façon, dans
+1. — Y a-t-il lieu d'accorder aux ouvriers à façon, dans
 les tissages, une augmentation immédiate?
 
 2, — Si le principe d'une augmentation immédiate est
@@ -1247,16 +1224,14 @@ le Gouvernement, fut adopté à l'unanimité de 5o2votants:
 
 La Chambre compte sur le Gouvernement pour renouveler, auprès des parties en lutte dans la grève de la vallée
 de la Lys, la proposition d'arbitrage; — Elle décide d'instituer, dans les formes déjà adoptées pour les mines, une
-enquête parlementaire sur l'état de l'industrie textile et la Le
+enquête parlementaire sur l'état de l'industrie textile et la
 condition des ouvriers tisseurs.
 
 Le préfet du Nord, à qui cet ordre du jour fut communiqué par dépêche, adressa aussitôt aux patrons une
 lettre les invitant à déférer au vœu exprimé par la
 Chambre. Après avoir fait observer que, « au fond, le
 bénéfice réclamé par les ouvriers représentait à peine,
-d'ici au premier avril, la valeur d'une semaine de travail il concluait en ces termes: « J'ai confiance que
-
-Bulletin de l'Office du travail
+d'ici au premier avril, la valeur d'une semaine de travail », il concluait en ces termes: « J'ai confiance que
 
 [p. 106] vous ne resterez pas sourds à l'appel solennel que vous
 
@@ -1270,15 +1245,15 @@ Tandis que les ouvriers se déclaraient prêts à reprendre
 
 le travail le lendemain du jour où l'arbitrage serait
 
-Ù accepté par les patrons, ceux-ci, réunis, le 10 novembre,
+accepté par les patrons, ceux-ci, réunis, le 10 novembre,
 
 à Lille, repoussaient une fois de plus l'offre du préfet,
 
 mais proposaient de verser à leurs ouvriers, le samedi
 
-Ù qui suivrait la reprise du travail, un supplément de
+qui suivrait la reprise du travail, un supplément de
 
-: salaire égal à une semaine de travail. Le 11 novembre,
+salaire égal à une semaine de travail. Le 11 novembre,
 
 le Comité de la grève écrivit au préfet pour demander
 
@@ -1296,7 +1271,7 @@ des avantages promis au cours de l'entrevue du
 
 30 octobre. Le lendemain, 12 novembre, les patrons
 
-3 adressèrent au préfet une lettre donnant, sur ce second
+adressèrent au préfet une lettre donnant, sur ce second
 
 point, satisfaction aux ouvriers.
 
@@ -1350,15 +1325,19 @@ le lendemain samedi, à 9 heures. A cette date la grève
 continuait pour les ouvriers et les ouvrières de la
 filature et des tissages de la banlieue.
 
-é [p. 108] année. — 11 Prix du numéro: 20 centimes. Novembre 1993
+[p. 108] année. — 11 Prix du numéro: 20 centimes. Novembre 1993
 1 (Ministère du Commerce, de l'Industrie, des Postes et des Télégraphes)
 Mouvement social en France
+Pages
+Revue du travail en octobre 876
+Situation générale 876
+Grèves en octobre 883
 Conciliation et arbitrage en octobre........
 Bordereaux de salaire et de durée du travail en 1902
 ; La grève des tisseurs d'Armentières et de la région.
 Application, en 1902, de la loi du 2 novembre 1892, sur
 le travail des femmes et des enfants. (Deuxième
-Louage de service à durée déterminée; défaut de renouvellement. — Louage de service à durée indéterL minée; preuve de la légitimité de la résiliation..
+Louage de service à durée déterminée; défaut de renouvellement. — Louage de service à durée indéterminée; preuve de la légitimité de la résiliation..
 Mouvement social à l'étranger
 Allemagne: Revue du travail. — Placement. — Grèves.
 — Les unions locales de syndicats en 1902. — Les
@@ -1370,14 +1349,14 @@ Belgique: Revue du travail. — Placement. — Grèves.
 Chine: Salaire et conditions du travail des ouvriers
 indigènes à Shanghaï et Hong-Kong........
 Grande-Bretagne: Revue du travail. — Grèves. — La
+participation aux bénéfices en 1902 923
 Actes et documents officiels
 Circulaire du 23 octobre 1903 relative aux déclarations
 Chronique législative: Bureaux de placement. — Le
 budget du commerce. — L'interpellation sur la grève
 Analyse, par département, des renseignements fournis: 1° par les associations patronales, etc.; 2° par
 Analyse, par département, des renseignements fourmis par les associations ouvrières.:..... 1.5.0
-Adjudications ; prix courants divers, commerce exté-
-rieur; transports; faillites; autorisations de bâtir.
+Adjudications ; prix courants divers, commerce extérieur; transports; faillites; autorisations de bâtir.
 Placement gratuit (troisième trimestre 1903).
 des A DEN ST
 5, rue des Beaux-Arts (6° arr‘) 5, rue de Mézières (6° arr')
@@ -1436,33 +1415,29 @@ recevons de nos amis tant d'autres preuves de dévouement efficace et d'amitié 
 croire que si les souscriptions mensuelles régulières que
 nous recevons sont aussi peu nombreuses encore au
 commencement de cette cinquième série, c'est [p. 115] uniquement parce que l'attention de nos amis ne s'est pas
-4 portée assez fermement sur ce moyen et sur son eflica-
-… cité. Nous ne saurions donc trop demander à nos amis
-à d'y penser, efficacement. Et l'on me permettra d'insister
+portée assez fermement sur ce moyen et sur son efficacité. Nous ne saurions donc trop demander à nos amis
+d'y penser, efficacement. Et l'on me permettra d'insister
 sur la valeur morale de cette contribution, permanente,
-à. régulière, constante; connaissons la vanité des manifestations et des emballements politiques parlementaires; connaissons la vanité des enthousiasmes laires mêmes; connaissons la fermeté, l'efficacité, la
-solidité du travail constant; nos cahiers, si considérables qu'ils soient, paraissent régulièrement par quin-
-…._ zaine; à cette production régulière il est juste, il est
+régulière, constante; connaissons la vanité des manifestations et des emballements politiques parlementaires; connaissons la vanité des enthousiasmes populaires mêmes; connaissons la fermeté, l'efficacité, la
+solidité du travail constant; nos cahiers, si considérables qu'ils soient, paraissent régulièrement par quinzaine; à cette production régulière il est juste, il est
 harmonieux, il est normal qu'une alimentation réponde
 régulière.
-Souscriptions extraordinaires. Nous avons été puis-
-…._ samment aidés par des souscriptions extraordinaires,
-—._ quelques-unes antérieures à la fondation des cahiers, la
+Souscriptions extraordinaires. Nous avons été puissamment aidés par des souscriptions extraordinaires,
+quelques-unes antérieures à la fondation des cahiers, la
 
 plupart attribuées aux quatre premières séries, et au
 commencement de la cinquième; un très grand nombre,
-1 et des plus fortes, obtenues par notre ami et notre
+et des plus fortes, obtenues par notre ami et notre
 collaborateur Bernard-Lazare, dont l'amitié, dont la
-4 constance et dont le dévouement ne sera pas remplacé;
+constance et dont le dévouement ne sera pas remplacé;
 de toutes ces souscriptions extraordinaires, la plupart
-: sont particulièrement affectées par leurs auteurs, ou à
+sont particulièrement affectées par leurs auteurs, ou à
 tel ou tel service des cahiers, ou à tel cahier même, soit
 que le souscripteur contribue à la fabrication même
 du cahier, soit qu'il nous en achète un certain nombre
 d'exemplaires.
-à. Emprunt des cahiers. Nous avons nous-mêmes organisé, au cours de notre troisième série, une opération
+Emprunt des cahiers. Nous avons nous-mêmes organisé, au cours de notre troisième série, une opération
 
-septième cahier de la cinquième série
 [p. 116] financière qui n'était pas une souscription extraordinaire collective, mais que nous avons nommée emprunt
 des cahiers; partant de la notion de l'emprunt comme
 il a cours dans les opérations financières bourgeoises,
@@ -1486,17 +1461,17 @@ qui ne rapporte aucun intérêt, qui n'est pas remboursable, n'en représente pa
 francs engagé dans les cahiers par l'auteur de la
 souscription et maintenu par nous; nos souscriptions
 
-À mensuelles régulières et nos souscriptions extraordinaires peuvent disparaître aussitôt données; elles
+mensuelles régulières et nos souscriptions extraordinaires peuvent disparaître aussitôt données; elles
 peuvent ne pas se représenter en valeurs espèces
 ni en valeurs marchandises dans nos inventaires; par
-exemple une souscription extraordinaire affectée par-
+exemple une souscription extraordinaire affectée [p. 117] par-
 
-[p. 117] à ticulièrement à la fabrication d'un cahier ou à l'achat
+ticulièrement à la fabrication d'un cahier ou à l'achat
 d'un certain nombre d'exemplaires peut s'épuiser
 dans cet achat même et dans cette fabrication; au
 contraire les souscripteurs de parts sont des abonnés
 à qui nous avons littéralement emprunté les capitaux
-6 représentés par ces parts; ces capitaux demeurent
+représentés par ces parts; ces capitaux demeurent
 dans notre entreprise et ne disparaissent pas; ils
 y sont toujours présents sous quelque forme; tout
 l'effort de ma gérance tend à maintenir l'avoir des
@@ -1513,7 +1488,7 @@ n'était pas destiné à fonder nos cahiers ni à combler
 un déficit; mais il était uniquement destiné à nous procurer le fonds de roulement qui nous était indispensable; qu'un fonds de roulement roule, c'est bien; et
 même il faut qu'il en soit ainsi; mais nous ferons le
 nécessaire pour que ce fonds de roulement, à force de
-; rouler, ne se désintègre pas.
+rouler, ne se désintègre pas.
 
 Cette persistance de la propriété maintient une certaine faculté de remboursement; nos souscripteurs ne
 peuvent exiger le remboursement des parts qu'ils ont
@@ -1521,10 +1496,9 @@ souscrites: c'est là une clause de texte, uniquement
 destinée à nous garantir contre tous accidents; mais
 nos abonnés peuvent nous demander le remboursement
 
-septième cahier de la cinquième série
 [p. 118] de leurs parts; et allant au-devant de leur demande
 nous nous réservons le droit de proposer nous-mêmes
-remboursement; et, à la rigueur, nous nous réservons
+le remboursement; et, à la rigueur, nous nous réservons
 de l'effectuer d'office; dans la première partie de l'opération même, et avant d'avoir obtenu sur son accomplissement des indications suffisantes, nous avons de
 nous-mêmes remboursé quatre parts imprudemment
 souscrites.
@@ -1537,8 +1511,8 @@ marche régulière de nos travaux, mais je puis dire
 qu'elle était de beaucoup inférieure au fonds de roulement
 qu'eût demandé, pour un mouvement de fonds égal à celui
 des cahiers, n'importe quelle entreprise bourgeoise bien
-administrée; je puis dire qu'il n'y a pes à Paris une
-seule revue bourgeoïse, une seule maison d'éditions
+administrée; je puis dire qu'il n'y a pas à Paris une
+seule revue bourgeoise, une seule maison d'éditions
 bourgeoise, un seul périodique bourgeois, bien administré, mais ayant un mouvement de fonds aussi considérable que celui des cahiers, jetant dans la circulation
 une quantité aussi considérable de bon papier, qui se
 fût contenté d'un fonds de roulement initial et définitif
@@ -1552,7 +1526,7 @@ de travailler; mais c'est malheureusement un fait
 
 [p. 119] d'expérience aujourd'hui acquis que non seulement les
 sociétés de librairie et d'édition, que dans tous les
-; ordres du travail et de la production la plupart des entreprises prétendues socialistes fondées ces dernières
+ordres du travail et de la production la plupart des entreprises prétendues socialistes fondées ces dernières
 années à grand renfort d'inaugurations et de statuts se
 reconnaissent à ce qu'elles surajoutent aux vices des
 mauvaises administrations bourgeoises les vices du
@@ -1561,15 +1535,15 @@ aussi que cette somme était au plus égale et qu'elle ne
 serait nullement supérieure à la capacité financière de
 nos abonnés; je pensais qu'elle resterait inférieure à
 leur bonne volonté; j'espérais, je comptais que cet
-; emprunt serait facilement, immédiatement couvert. Je
+emprunt serait facilement, immédiatement couvert. Je
 me trompais.
 Un cinquième de l'emprunt fut couvert par les soins
-ê de Bernard-Lazare; deux cinquièmes furent couverts,
-ou avaient été couverts directement; puis le mouvei ment s'arrêta net; non seulement je m'étais trompé
+de Bernard-Lazare; deux cinquièmes furent couverts,
+ou avaient été couverts directement; puis le mouvement s'arrêta net; non seulement je m'étais trompé
 dans mes évaluations financières; mais je ne m'étais
 pas moins trompé dans mes évaluations personnelles;
 non seulement il restait deux cinquièmes au moins à
-souscrire, mais, sauf de rares et d'honorables excep4 tions, les souscripteurs n'avaient pas été ceux de nos
+souscrire, mais, sauf de rares et d'honorables exceptions, les souscripteurs n'avaient pas été ceux de nos
 abonnés sur qui je m'étais permis de compter.
 Non que je veuille récriminer; nous recevons de tous
 nos abonnés un tel appui, une telle collaboration, une
@@ -1588,16 +1562,15 @@ dans cette opération même, et à ne considérer qu'elle,
 nous n'avons pas à récriminer; je ne m'étais pas
 trompé dans le mauvais sens uniquement, dans le sens
 des surévaluations, suivies des déceptions et des désillusions; d'ailleurs je ne m'étais pas trompé dans les
-. deux sens également; mais je m'étais trompé dans l'un
+deux sens également; mais je m'étais trompé dans l'un
 et l'autre sens; et nous eûmes des surprises dans le
 
 bon sens, ainsi que nous en eûmes dans le mauvais
 : nous en eûmes autant et même plus dans le bon sens
-6 que dans le mauvais; je veux dire qu'autant et même
+que dans le mauvais; je veux dire qu'autant et même
 plus d'abonnés sur qui je ne m'étais pas permis de
 compter souscrivirent en effet qu'il n'y eut d'abonnés
-sur qui j'avais cru pouvoir compter qui nesouscrivirent
-pas; mais comme ces souscripteurs inattendus se mouvaient pour des sommes moins importantes que les souscripteurs escomptés, le résultat final de cette première
+sur qui j'avais cru pouvoir compter qui ne souscrivirent pas; mais comme ces souscripteurs inattendus se mouvaient pour des sommes moins importantes que les souscripteurs escomptés, le résultat final de cette première
 partie de l'opération, qui devait en être la seule partie,
 fut que le déficit budgétaire dépassa de beaucoup l'excédent personnel; après que le mouvement de souscription fut arrêté, il s'en fallait d'au moins deux
 cinquièmes que cet emprunt indispensable fût entièrement couvert.
@@ -1628,7 +1601,7 @@ nous y avons réussi.
 
 Ce n'est donc pas que je sois embarrassé de demander
 de l'argent pour ces cahiers; l'extrême embarras que
-j'éprouve toujours à parler de cet emprunt ne tient nià
+j'éprouve toujours à parler de cet emprunt ne tient nia
 la demande, ni à l'argent, ni à moi, ni aux cahiers;
 d'ailleurs l'embarras que j'aurais personnellement ne
 regarderait personnellement que moi; il faut savoir
@@ -1642,7 +1615,7 @@ ces demi-bourgeois demi-capitalistes qui au lendemain
 d'une affaire inquiétante, aujourd'hui totalement oubliée, dépensèrent assez d'argent dans les entreprises
 de rénovation, de moralisation, quelquefois de révoluseptième cahier de la cinquième série
 [p. 122] tion; je m'étais trompé presque totalement; sauf de
-- rares et d'honorables exceptions, les demi-bourgeois
+rares et d'honorables exceptions, les demi-bourgeois
 demi-capitalistes sur qui j'avais compté ne rendirent
 pas; les mêmes hommes qui ont à peu près laissé mourir d'inanition les Universités Populaires se préparaient
 dès lors à nous laisser mourir d'inanition; mais les
@@ -1655,9 +1628,9 @@ pour nous par ce Bernard-Lazare dont le nom résonnera
 dans ces cahiers aussi longtemps qu'ils se continueront
 eux-mêmes; et ce n'était pas la première fois que je
 notais premièrement que les véritables capitalistes sont
-plus intelligents que les demi-bourgeoïs demi-capitalistes, deuxièmement que les capitalistes entrepreneurs
+plus intelligents que les demi-bourgeois demi-capitalistes, deuxièmement que les capitalistes entrepreneurs
 sont moins étrangers au peuple, à la mentalité populaire, à une certaine insouciance et témérité populaire
-que les demi-bourgeoïs demi-capitalistes; il y a des
+que les demi-bourgeois demi-capitalistes; il y a des
 
 ressemblances, des analogies, des imitations entre les
 anciens et les nouveaux grands bourgeois, les capitalistes non rentiers, les entrepreneurs industriels et
@@ -1666,18 +1639,18 @@ le peuple; il n'y a presque rien de commun entre les
 demi-bourgeois demi-capitalistes d'une part, et, d'autre
 part, le peuple; c'est une des nombreuses raisons pour
 quoi le gouvernement des parlementaires politiques
-à radicaux et radicaux-socialistes, qui est éminemment
-un gouvernement de demi-bourgeoïis demi-capitalistes,
+radicaux et radicaux-socialistes, qui est éminemment
+un gouvernement de demi-bourgeois demi-capitalistes,
 
-[p. 123] À est aussi, de tous les gouvernements, le gouvernement
+[p. 123] est aussi, de tous les gouvernements, le gouvernement
 le plus éloigné d'un gouvernement populaire.
 Quand vous allez trouver un capitaliste entrepreneur
 et que vous lui parlez d'entreprise, de fonds de roulement, de mouvement de fonds, de lancement, de mise en
 train, de période de lancement, de publicité, de public,
-de clientèle, d'habitude, de frais généraux, de rendes ment, de travail, de capital, de risque, de mise, de
-? placement, de rapport, il vous entend, car il a les
+de clientèle, d'habitude, de frais généraux, de rendement, de travail, de capital, de risque, de mise, de
+placement, de rapport, il vous entend, car il a les
 mêmes préoccupations; sur une autre échelle sans
-doute, mais disposées de même; car il des conditions sociales du travail, générales, universelles, qui
+doute, mais disposées de même; car il y a des conditions sociales du travail, générales, universelles, qui
 sont les mêmes pour les plus grosses compagnies de
 chemins de fer que pour les plus petits restaurants
 
@@ -1693,7 +1666,6 @@ qui vaut rigoureusement pour toutes nos souscriptions, pour nos souscriptions ex
 elle vaut rigoureusement pour nos souscriptions mensuelles régulières, peut n'éloigner pas un grand capitaliste, qui sait donner; elle peut n'éloigner pas un
 pauvre ou un misérable, qui sait donner; elle éloignera presque infailliblement un de ces politiques
 
-septième cahier de la cinquième série
 [p. 124] parlementaires, qui veulent tout tourner en intérêts
 électoraux; elle éloignera presque infailliblement un
 de ces radicaux, et surtout un de ces radicauxsocialistes qui en toute matière, en matière politique
@@ -1714,7 +1686,7 @@ pourvu que l'emprunteur leur fasse un boniment, et
 qu'ils sentent confusément que ce boniment est hasardeux, chancelant; transportant des affaires dans
 l'action ce mauvais esprit, cette mauvaise méthode, ils
 délaissent les exercices, les travaux propres, les efforts
-probes, les patiences, les pratiques sobres de la solidarité pour les abus mous de la charité ils veuient bien
+probes, les patiences, les pratiques sobres de la solidarité pour les abus mous de la charité ils veulent bien
 donner quelque argent, pourvu que cet argent soit
 perdu, gâché, gâté, mal employé, pourvu que le demandeur leur fasse un boniment, pourvu qu'ils reçoivent
 une impression de détresse et d'angoisse; ne leur
@@ -1732,11 +1704,11 @@ ils interviendront alors, ils auront enfin le plaisir de lui
 
 apporter, avec une cruauté savante, les secours
 
-, attendus de leur charité officielle; nous connaissons
+attendus de leur charité officielle; nous connaissons
 
-; tous un nombre incalculable de familles pauvres qui ont
+tous un nombre incalculable de familles pauvres qui ont
 
-à été artificiellement précipitées dans la misère, dans la
+été artificiellement précipitées dans la misère, dans la
 
 maladie et dans la mort pour procurer de la matière
 vivante où pût s'exercer le vice de la charité demibourgeoise demi-capitaliste.
@@ -1761,11 +1733,7 @@ Cette classe enfin commençait à se rassurer des
 inquiétudes qu'elle avait éprouvées pendant la crise
 de l'affaire Dreyfus; et commençant à se rassurer, elle
 
-,
-
-septième cahier de la cinquième série
-
-. [p. 126] commençait à redevenir elle-même; je veux dire qu'elle
+[p. 126] commençait à redevenir elle-même; je veux dire qu'elle
 commençait à redevenir paresseuse, avaricieuse; elle
 se désintéressait rapidement des entreprises qu'elle
 avait encouragées, fomentées, des entreprises qu'ellemême elle avait formées; par inertie elle condamnait à
@@ -1774,9 +1742,7 @@ responsabilité de lancer elle-même dans la circulation
 pragmatique, dans la vie, dans la dure vie économique
 et financière; oubliant que les grands mouvements de
 la barbarie démagogique ont des sources et des ressources profondes, où seule peut agir une action d'enseignement et de renseignement, de culture et d'éducation, de sagesse continue et profonde, ils ont compté
-que les agissements pauvrement superficiels d'un gouvernement essentiellement démagogique lui-même suf-
-
-: firaient à les sauver des rechutes inévitables; oubliant
+que les agissements pauvrement superficiels d'un gouvernement essentiellement démagogique lui-même suffiraient à les sauver des rechutes inévitables; oubliant
 les jours de terreur et les leçons de l'histoire, ils ont
 compté que le gouvernement des sous-préfets suffirait
 à renouveler un peuple; laissons-les à leur misère; à
@@ -1796,12 +1762,11 @@ sur ma demande, ou ma recommandation, sur mon
 
 [p. 127] instance, ou enfin sur ma réquisition, il y a des hommes
 qui altèrent leur budget de famille; j'ai toujours professé que les devoirs de famille et que les devoirs d'état,
-que les devoirs simples, pauvres etnus, que les devoirs
+que les devoirs simples, pauvres et nus, que les devoirs
 silencieux, obscurs et seuls et familiers, que les devoirs
-ordinaires, usuels, sont les premiers des devoirs; man-
-! quant, naturellement, à cette profession, j'ai moi-même,
+ordinaires, usuels, sont les premiers des devoirs; manquant, naturellement, à cette profession, j'ai moi-même,
 pendant les longues années d'un apprentissage qu'aujourd'hui je vois bien qui ne finira jamais, commis un
-très grand nombre d'imprudences dont la plupartétaient
+très grand nombre d'imprudences dont la plupart étaient
 assurément des délits moraux, et dont quelques-unes,
 peut-être, étaient des crimes; pour aucun événement
 de ce monde, pour aucune réussite, pour aucune joie,
@@ -1812,8 +1777,8 @@ que, sauf d'extrêmement rares exceptions, ils ne les
 commettaient pas eux-mêmes; et même les commettant,
 nous n'avons pas le droit de les faire ou de les laisser
 commettre; depuis que j'ai fait cette découverte et que
-j'ai avancé mon apprentissage un peu, ce que jeredoute
-par dessus tout, c'est de devenir moi-même un entraineur; de toutes les atteintes que l'on peut porter à la
+j'ai avancé mon apprentissage un peu, ce que je redoute
+par dessus tout, c'est de devenir moi-même un entraîneur; de toutes les atteintes que l'on peut porter à la
 liberté, de tous les gouvernements que l'on peut exercer,
 l'entraînement est le plus grave, parce qu'il s'exerce
 dans les profondeurs du sentiment, de la jeune confiance, et de la bonté; si je savais qu'il y eût un seul
@@ -1821,7 +1786,6 @@ jeune homme, un seul homme de vingt et quelques
 années qui eût de moi l'idée qu'à vingt et quelques
 années j'avais de mes maîtres, et de mes entraîneurs,
 
-septième cahier de la cinquième série
 [p. 128] idée d'ailleurs qui ne n'était pas venue toute seule,,
 mais que l'on avait, qu'ils avaient eux-mêmes fortement contribué à me donner, par des moyens communément honnêtes, si je savais qu'il y eût un seul homme
 de vingt et quelques années qui eût de moi l'idée qu'à
@@ -1829,12 +1793,12 @@ vingt et quelques années j'avais de Herr ou de Andler,
 et presque aussitôt l'idée que j'eus du grand Jaurès,
 d'un pas j'irais le détromper; car non seulement nous
 ne devons rien faire pour donner de nous une idée d'entraînement, mais nous devons tout faire pour ne pas!
-donner de nous une idée d'entrainement; et si par
+donner de nous une idée d'entraînement; et si par
 malheur cette idée naît sans nous, malgré nous, même
 alors nous devons croire que nous en sommes en un
 certain sens responsables; nous en sommes comme coupables; et nous devons tout faire pour l'effacer; l'autorité d'entraînement est l'autorité de commandement la
 plus redoutable; l'exercice d'un entraînement est l'exercice du gouvernement le plus dangereux; si je pensais
-que ces cahiers dussent devenir jamais un moyen d'entraîinement, je commencerais par les supprimer moimême; et ce serait le plus beau combat que je pourrais
+que ces cahiers dussent devenir jamais un moyen d'entraînement, je commencerais par les supprimer moimême; et ce serait le plus beau combat que je pourrais
 jamais donner pour la liberté.
 
 [Je sais parfaitement pourquoi j'ai mis ci-dessus les
@@ -1881,19 +1845,18 @@ universitaire la plupart des amitiés constantes qui
 aujourd'hui nous soutiennent. Les universitaires ont
 fait le premier abonnement de ces cahiers. Ils font
 
-septième cahier de la cinquième série
 encore la partie la plus grosse de notre abonnement,
 et l'une des plus solides.
 
 Si par socialiste de l'espèce dite universitaire on
 
 entend les personnes, je dois déclarer qu'ayant longtemps et beaucoup vécu dans le monde universitaire,
-ai connu, connais, parmi les universitaires
+j'y ai connu, j'y connais, parmi les universitaires
 pauvres, de tels exemples de dévouement à l'idéal
 socialiste, si nombreux, d'un dévouement si intense,
 que je suis en mesure d'affirmer que si la même proportion, de nombre, d'intensité, se maintenait parmi
-les autres pauvres, surtout parmi les ouyriers, qui ne
-: sont pas tous pauvres, étant les uns pauvres, et les
+les autres pauvres, surtout parmi les ouvriers, qui ne
+sont pas tous pauvres, étant les uns pauvres, et les
 autres misérables, mais quelques-uns relativement
 aisés, même riches, — il y a longtemps que la révolution sociale serait faite.
 
@@ -1903,7 +1866,7 @@ dois dire qu'en effet cette singulière et dangereuse imagination d'un monopole 
 venue à quelques-uns, universitaires et non universitaires, mais je suis heureux de pouvoir affirmer que
 cette sauvage et barbare invention a pu venir aux
 
-- grands seigneurs du collectivisme, universitaires ou
+grands seigneurs du collectivisme, universitaires ou
 non; elle n'est pas venue aux maîtres de l'enseignement
 qui enseignent, aux universitaires pauvres, pratiquement, péniblement socialistes; et quand même le
 respect de la justice ne garderait pas les universitaires
@@ -1938,13 +1901,13 @@ rudesse à en être; je cessai d'en être aussitôt que je
 m'aperçus que ça commençait à réussir; ayant mauvais
 caractère, je n'aime pas réussir.
 
-- Par collectivisme normalien si l'on entend les personnes, je n'en suis absolument pas; et non seulement
+Par collectivisme normalien si l'on entend les personnes, je n'en suis absolument pas; et non seulement
 je n'en suis pas, mais le collectivisme normalien n'a
 pas cessé de poursuivre ces cahiers d'une haine implaseptième cahier de la cinquième série
 cable, d'un boycottage économique total, de machinations économiques attentives. Du moins il en était
 encore ainsi, à ma connaissance, au premier janvier 1904, après la rentrée effectuée de la cinquième
 
-Par collectivisme normalien si l'on entend quelques
+série. Par collectivisme normalien si l'on entend quelques
 imaginations scolaires, si l'on veut imaginer un État
 qui englobant tout serait gouverné comme une immense
 École, comme la première École de France, hélas, et
@@ -1981,7 +1944,7 @@ l'amour de la patrie; il y avait dans l'ancienne École
 normale, celle à qui désormais nous serons contraints
 de nous vanter d'avoir appartenu, trois institutions distinctes et qui fonctionnaient assez librement côte à
 côte: premièrement, et normalement, un séminaire,
-une pépinière de jeunes gèns qui se destinaient sincèrement à l'enseignement secondaire des jeunes gens,
+une pépinière de jeunes gens qui se destinaient sincèrement à l'enseignement secondaire des jeunes gens,
 qui ayant à leur entrée à l'École ou n'ayant pas leur
 licence, ne préparaient pas ou préparaient cette licence
 et qui ensuite régulièrement préparaient tous leur
@@ -1993,7 +1956,7 @@ bourgeois de la petite bourgeoisie provinciale; deuxièmement dans cette École 
 et des plus sérieux laboratoires d'enseignement supérieur que nous connussions en France; troisièmement
 un petit contingent d'arrivistes, fermement résolus à se
 pousser dans le monde, quelques-uns par la voie de
-l'enseignement secondaire, devenant de la haute administration, ou, pour parler justement, du haut gouvernement universitaire; quelques-uns par la voie de l'enseignement supérieur, postulant les chaiïres brillantes
+l'enseignement secondaire, devenant de la haute administration, ou, pour parler justement, du haut gouvernement universitaire; quelques-uns par la voie de l'enseignement supérieur, postulant les chaires brillantes
 et les situations retentissantes; mais la plupart de ces
 
 septième cahier de la cinquième série
@@ -2020,13 +1983,12 @@ des librairies, des éditions, des brochures, des livres,
 des cahiers, occupations misérables et viles, vaines
 occupations de petits boutiquiers, soudainement on vit
 nos jeunes gens se précipiter dans la politique parlementaire; ils avaient vu, huit ans avant nous, que la
-politique allait rendre; quelques-uns, niais, se glis- .
-sèrent sournoisement, habilement, les maladroiïts, dans
+politique allait rendre; quelques-uns, niais, se glissèrent sournoisement, habilement, les maladroits, dans
 la politique réactionnaire, — je veux dire la politique
 des réactionnaires professionnels, des réactionnaires de
 droite, catholiques de gouvernement; — ceux-là se sont
 évanouis; mais les autres, on vit les autres, la masse du
-prolétariat soudain devenu conscient, sous le nomde
+prolétariat soudain devenu conscient, sous le nom de
 
 socialistes, ministériels, gouvernementaux, se ruer
 
@@ -2034,7 +1996,7 @@ comme des furieux à la défense de la République, un
 peu de temps toutefois après qu'ils se furent assurés
 qu'elle ne courait plus aucun danger; on ne pouvait pas
 
-les arrêter; on n'a pas pu les arrêter depuis, puisqu'aujourd'hui encore, et demain, etaprès-demain, et jusqu'à ce
+les arrêter; on n'a pas pu les arrêter depuis, puisqu'aujourd'hui encore, et demain, et après-demain, et jusqu'à ce
 que le vent tourne, ils défendent la République à tour de
 bras non seulement contre les républicains, ce qui est,
 l'enfance de l'art politique, mais contre ce principe sans
@@ -2045,7 +2007,7 @@ République, contre ce principe vivant éminemment
 républicain sans qui la République nominale ne serait
 plus qu'une loque informe de gouvernement et d'arbitraire.]
 
-Le monde est plein d'hommes qui pratiquent l'entrainement; il est encore plus plein d'hommes qui le
+Le monde est plein d'hommes qui pratiquent l'entraînement; il est encore plus plein d'hommes qui le
 subissent; dans la mentalité, dans la sentimentalité de
 
 ceux qui le subissent il y a des vertus et des vices, des
@@ -2062,8 +2024,7 @@ cœur léger exercent les ravages des entraînements
 politiques, parlementaires, démagogiques, démocratiques, populaires; quand je vois des orateurs, des tribuns, des conférenciers, des députés, des sénateurs, le
 grand tribun, des congressistes, des conseillers, municipaux, généraux, des commissaires, des ofliciers de
 
-septième cahier de la cinquième série
-gouvernement ou de révolutign, révolutionnaires ou
+gouvernement ou de révolution, révolutionnaires ou
 non d'étiquette, presque tous bourgeois de vie, quand
 je les vois prendre le train, arriver sur un champ de
 grève, parler, faire appel au dévouement de la classe
@@ -2097,7 +2058,7 @@ orateur, le grand tribun, le grand entraîneur est aussi,
 toutes les responsabilités mentales, morales, sociales
 qu'il encourt, en outre c'est un homme qui ne sent pas
 la nature, qui ne se représente pas la réalité, réellement,
-; qui vit de discours, de phrases, de textes, qui vit sur
+qui vit de discours, de phrases, de textes, qui vit sur
 des livres et des souvenirs livresques, un homme qui
 ne sent pas, physiquement, l'horreur de la juxtaposition, de la comparaison fatale, la profonde incompatibilité, la physique, la naturelle contrariété de son
 discours et de son auditoire, de son discours palais et
@@ -2105,10 +2066,10 @@ de son auditoire usine; je sais qu'il y a tout un endurcissement professionnel, 
 faire son discours aussi indifféremment qu'un mauvais
 prêtre célèbre le saint sacrifice de la messe; mais justement cet endurcissement professionnel n'est que l'endurcissement de l'inconscience et de la dureté; comme
 l'accueil enthousiaste fait aux entraînements par les
-entraînés ne justifie pas les entraînements des entraineurs, non plus l'endurcissement des entraîneurs ne les
+entraînés ne justifie pas les entraînements des entraîneurs, non plus l'endurcissement des entraîneurs ne les
 justifie pas; car si un acte est délictueux ou criminel
 en lui-même, par ses caractères intrinsèques, le bon
-, accueil qu'il reçoit des innombrables dupes et des
+accueil qu'il reçoit des innombrables dupes et des
 innombrables victimes ne fait pas qu'il est juste; et
 quand un acte est délictueux ou criminel chaque fois,
 l'innombrable répétition de ce même acte ne fait pas
@@ -2124,7 +2085,7 @@ de métier, quand même on devient ridicule de ne le
 pas commettre, si l'acte est intrinsèquement, intérieurement, unitairement injuste, aucune répétition, sociale,
 aucun usage ne fait qu'il est juste; voilà ce que
 devraient méditer nos entraîneurs professionnels; si
-oubliant un jour l''émoussement de l'habitude, les entrainements du métier, les sophismes de l'intérêt, les
+oubliant un jour l''émoussement de l'habitude, les entraînements du métier, les sophismes de l'intérêt, les
 commodités de l'usage, ils contemplaient d'un regard
 simple la réalité de leur action, la voix leur manquerait; d'un seul regard ils sauraient ce qu'ils font; et
 cessant d'être éloquents, ils redeviendraient justes.
@@ -2133,10 +2094,10 @@ ne connaît pas toujours la fin de sa phrase, et qui
 n'est pas le maître impeccable de sa péroraison.
 CuarLes PÉGUY
 
-Cahier de courriers.
-Henr: Micuer. — Notes sur la Hollande et sur l'intiRÉEL 0 ESANSRAMET ANEREPREN
+TABLE Pages Cahier de courriers.
+Henri Michel. — Notes sur la Hollande et sur l'intiRÉEL 0 ESANSRAMET ANEREPREN
 Bulletin de l'Office du travail. — La grève des tisseurs
-Bulletin de l'Ofjice du travail. — Couverture et sommaire d'un numéro, novembre 1903........
+d'Armentières et de la région 97 Bulletin de l'Office du travail. — Couverture et sommaire d'un numéro, novembre 1903........
 Gers tdela Quinzaine Ne 42 eee Ce CPE
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce septième cahier

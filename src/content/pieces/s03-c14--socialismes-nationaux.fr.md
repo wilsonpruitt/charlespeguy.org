@@ -13,7 +13,7 @@ de la Quinzaine
 
 Le jour même où nos abonnés recevaient le douzième
 
-Juillet étaient suspendues au Théâtre de la Renaissance. Les recettes avaient baissé au commencement de la semaine. Gémier fit afficher aussitôt des
+cahier de la troisième série, les représentations du /z/ Juillet étaient suspendues au Théâtre de la Renaissance. Les recettes avaient baissé au commencement de la semaine. Gémier fit afficher aussitôt des
 représentations populaires à prix excessivement
 réduits. C'était vouloir créer la panique. Pourtant elle
 ne se produisit pas. Jusqu'à la soirée du dimanche
@@ -45,22 +45,22 @@ de lecteurs. Il y faut plus de constance. Il ne faut pas
 Une représentation populaire n'est pas du tout une
 représentation ordinaire dont on a baissé les prix. Une
 représentation populaire est une représentation où l'on
-s'est arrangé pour qu'il y eût du peuple. Une représentation populaire se prépare de longue maïn. Il y faut de
-la patience. y faut la collaboration des quelques
-institutions populaires que nous avons déjà, coopératives, syndicats, universilés populaires.
+s'est arrangé pour qu'il y eût du peuple. Une représentation populaire se prépare de longue main. Il y faut de
+la patience. Il y faut la collaboration des quelques
+institutions populaires que nous avons déjà, coopératives, syndicats, universités populaires.
 
 Nous devons nous préparer aux élections. Nous prions
-. nos abonnés de vouloir bien nous envoyer les proÿ grammes, affiches, circulaires intéressantes qui leur
-à viendraient en mains. Nous en constituerons des dosÀ siers. Nos abonnés sauront choisir, nous renseigner
+nos abonnés de vouloir bien nous envoyer les programmes, affiches, circulaires intéressantes qui leur
+viendraient en mains. Nous en constituerons des dossiers. Nos abonnés sauront choisir, nous renseigner
 sans nous encombrer.
 11 faut se promener, ces semaines-ci, par les rues et
 parles routes. Il faut lire les affiches. Il faut lire attentivement les journaux. Il faut lire les circulaires. Il faut
 collectionner les programmes. Il faut même, autant
-qu'on le peut, assister aux réunions, écouter les boniments. Ce commerce est d'un enseignement formi_ dable.
-:. Quoi que l'on pense et quoi que l'on puisse penser du
-… devoir électoral, en fait il est impossible de nier que
+qu'on le peut, assister aux réunions, écouter les boniments. Ce commerce est d'un enseignement formidable.
+Quoi que l'on pense et quoi que l'on puisse penser du
+devoir électoral, en fait il est impossible de nier que
 l'exercice du suffrage universel en France est devenu,
-… sauf de rares et d'honorables exceptions, un débordement non encore éprouvé, un débordement de vice à inoui. Exactement comme le nationalisme barbare,
+sauf de rares et d'honorables exceptions, un débordement non encore éprouvé, un débordement de vice inouï. Exactement comme le nationalisme barbare,
 exactement comme l'alcoolisme, exactement comme
 l'antisémitisme barbare, exactement comme un certain
 militarisme, comme un certain colonialisme, comme
@@ -68,33 +68,31 @@ l'africanisme, comme le surmenage industriel, comme
 la prostitution, comme la syphilis, comme les courses,
 comme et autant que tous les parlementarismes, le parlementarisme électoral est une maladie.
 
-Toutes spéculations théoriques sur le suffrage universel étant réservées, en effet il est devenu incontestable que l'exercice du suffrage universel en France est à
+Toutes spéculations théoriques sur le suffrage universel étant réservées, en effet il est devenu incontestable que l'exercice du suffrage universel en France est
 devenu, sauf de rares et d'honorables exceptions, un
 jeu de mensonge, un abus de force, un enseignement de
-vice, une maladie sociale, un enseignement d'injus-.
-tice.
+vice, une maladie sociale, un enseignement d'injustice.
 
 Nous étudierons cette maladie aussitôt que nous le
 pourrons; et quand nous l'étudierons nous nous apercevrons sans doute qu'elle présente une singulière analogie avec la prostitution. Car s'il est vrai que la prostitution est l'avilissement, la vulgarisation du corps et
-de l'âme, l'élection au suffrage universel, en particulier À
+de l'âme, l'élection au suffrage universel, en particulier
 
-l'élection législative est devenue l'avilissement, la vul- «
-
-b. [p. 3] garisation de l'esprit et de l'âme, et du corps même, au
+l'élection législative est devenue l'avilissement, la [p. 3] vul-
+garisation de l'esprit et de l'âme, et du corps même, au
 sens où le regard, la voix, le sourire, la poignée de
 main, l'attitude, les habits, le système nerveux, et le
 reste, sont du corps.
 Nous étudierons cette maladie aussitôt que nous le
-pourrons; nous chercherons, nous étudierons les re_ mêdes, s'il y en a. Elle est grave. La prostitution est
+pourrons; nous chercherons, nous étudierons les remèdes, s'il y en a. Elle est grave. La prostitution est
 grave parce qu'elle est l'avilissement de l'amour. La
-… prostitution électorale est grave parce qu'elle est l'avi- » lissement d'une institution qui fut aimée: par des
+prostitution électorale est grave parce qu'elle est l'avi- » lissement d'une institution qui fut aimée: par des
 hommes généreux; d'une institution pour qui ont pensé
 deux siècles de penseurs, Pour qui ont travaillé deux
-. siècles d'ouvriers, pour qui ont souffert, pour qui beauÀ coup d'hommes des générations précédentes sont morts.
+. siècles d'ouvriers, pour qui ont souffert, pour qui beaucoup d'hommes des générations précédentes sont morts.
 La prostitution électorale est au fond l'avilissement
 ) d'un grand amour humain.
 
-… La prostitution électorale est vraiment l'avilissement
+La prostitution électorale est vraiment l'avilissement
 
 d'un ancien grand amour. Quand nous lisons dans les
 journaux les rares nouvelles que nous recevons de la
@@ -109,35 +107,35 @@ de Parlement, de régime constitutionnel, nous mesurons
 d'un regard l'immense effort accompli par nos pères,
 nous mesurons ce que vaut deux siècles d'un grand
 peuple, et nous mesurons d'autant l'ignominie où nous
-sommes tombés. …
+sommes tombés.
 
 Nous mesurons ce que c'est que deux siècles de la vie
 d'un grand peuple dans l'histoire de l'humanité; du
 premier peuple vraiment, de celui qui a marché le premier et le plus avant dans l'institution de la démocratie.
 Nous mesurons d'autant la faillite, la banqueroute
 immense que nous avons faite. Et que le monde a faite
-avec nous, Car l'usage de la démocratie n'a pas donné À
+avec nous, Car l'usage de la démocratie n'a pas donné
 en Amérique, en Angleterre, des résultats moins lamentables que ceux qu'il a donnés en France. Et quand nous
 
 [p. 5] voyons dans les journaux que tant de Russes, que tant
 de Belges combattent, meurent, nous nous demandons
 avec anxiété s'ils vivent et meurent pour qu'un jour
 dans leur pays un nouveau genre de vice déborde.
-À Faut-il croire que Par une loi de fatalité, religieuse ou
-. métaphysique, tout effort humain est damné?. Faut-il
+Faut-il croire que Par une loi de fatalité, religieuse ou
+métaphysique, tout effort humain est damné?. Faut-il
 croire que tous les biens de ce monde; bons à prendre,
-Sont mauvais à garder. Faut-il croire que toute acquisition est bonne et Œue toute conservation est mauvaise?
-é Tout cela n'est-il qu'un immense divertissement?
+Sont mauvais à garder. Faut-il croire que toute acquisition est bonne et que toute conservation est mauvaise?
+Tout cela n'est-il qu'un immense divertissement?
 Quand je m'y suis mis quelquefois, à considérer. les
 diverses agitations des hommes, et les périls et Les
 peines où ils S'exposent, dans la cour, dans la guerre,
 doù naissent tant de querelles, de passions, d'éntreÀ Prises hardies et souvent mauvaises, etc., j'ai découvert
-À que tout le malheur des hommes vient d'une seule chose,
+que tout le malheur des hommes vient d'une seule chose,
 À qui est de ne savoir Pas demeurer en repos, dans une
-chambre. homme qui a assez de bien pour vivre, s'il
+chambre. Un homme qui a assez de bien pour vivre, s'il
 À Savait demeurer chez soi avec Plaisir, n'en sortirait pas
 pour aller sur la mer ou au siège d'une place. On
-. w'achètera une charge à l'armée si cher, que parce
+n achètera une charge à l'armée si cher, que parce
 Rire trouverait insupportable de ne bouger de la ville
 
 [p. 6] et on ne recherche les conversations et les divertissements des jeux que parce qu'on ne peut demeurer chez
@@ -157,30 +155,30 @@ imagine, accompagné de toutes les satisfactions qui
 peuvent le toucher, s'il est sans divertissement, et qu'on
 le laisse considérer et faire réflexion sur ce qu'il est,
 cette félicité languissante ne le soutiendra point, il
-tombera par nécessité dans les oues qui le menacent,
+tombera par nécessité dans les vues qui le menacent,
 des révoltes qui peuvent arriver, et enfin de la mort et
 des maladies qui sont inévitables; de sorte que, s'il est
-sans ce qu'on appelle divertissement, le voilà malheureux, et plus malheureux que le moindre de ses sujets, À
+sans ce qu'on appelle divertissement, le voilà malheureux, et plus malheureux que le moindre de ses sujets,
 qui joue et se divertit.
 [p. 7] De là vient que le jeu et la conversation des femmes,
 
-… la guerre, les grands emplois sont si recherchés. Ce
+la guerre, les grands emplois sont si recherchés. Ce
 nest pas qu'il y ait en effet du bonheur, ni qu'on s'imagine que la vraie béatitude soit d'avoir l'argent qu'on peut gagner au jeu, ou dans le lièvre qu'on court
-onnen voudrait pas s'il était offert. Ce n'est pas cet
+: on n'en voudrait pas s'il était offert. Ce n'est pas cet
 usage mol et paisible, et qui nous laisse penser à notre
-… malheureuse condition, qu'on recherche, ni les dangers
+malheureuse condition, qu'on recherche, ni les dangers
 de la guerre, ni la peine des emplois, mais c'est le tracas
-quinous détourne d'y penser et nous divertit.
+qui nous détourne d'y penser et nous divertit.
 Raisons Pourquoi on aime mieux la chasse que la
-De vient que les hommes aiment tant le bruit et le
+prise. De là vient que les hommes aiment tant le bruit et le
 remuement, de là vient que la prison est un supplice si
 . horrible; de là vient que le plaisir de la solitude est une
 chose incompréhensible. Et c'est enfin le plus grand
-1 sujet de félicité de la condition des rois, de [ce] qu'on
-… essaie sans cesse à les divertir et à leur procurer toutes
-4 sortes de plaisirs.
-À. Ces vieilles paroles reçoivent une extension prodiM gieuse, aujourd'hui que tant de penseurs ont annoncé,
-4 que tant d'ouvriers ont préparé, que tant de soldats [p. 8] ont installé, que tant de poètes ont chanté, que tant
+sujet de félicité de la condition des rois, de [ce] qu'on
+essaie sans cesse à les divertir et à leur procurer toutes
+sortes de plaisirs.
+Ces vieilles paroles reçoivent une extension prodigieuse, aujourd'hui que tant de penseurs ont annoncé,
+que tant d'ouvriers ont préparé, que tant de soldats [p. 8] ont installé, que tant de poètes ont chanté, que tant
 d'historiens ont conté la démocratie, le peuple souverain, le peuple roi.
 
 Le peuple est environné de gens —
@@ -193,7 +191,7 @@ Voilà tout ce que les hommes ont pu inventer pour se
 rendre heureux. Et ceux qui font sur cela les philosophes, et qui croient que le monde est bien peu
 raisonnable de passer tout le jour à courir après un
 lièvre qu'ils ne voudraient pas avoir acheté, ne
-connaïssent guère notre nature. Ce lièvre ne nous garantirait pas de la vue de la mort et des misères,
+connaissent guère notre nature. Ce lièvre ne nous garantirait pas de la vue de la mort et des misères,
 mais la chasse qui nous en détourne nous en garantit.
 Le conseil qu'on donnait à Pyrrhus, de prendre le
 repos qu'il allait chercher par tant de fatigues, recevait
@@ -203,28 +201,26 @@ bien des difficultés.
 qu'il vive heureux; c'est lui conseiller d'avoir une
 condition tout heureuse et laquelle il puisse considérer
 
-… [p. 9] à loisir, sans Y trouver sujet d'affliction. Ce n'est donc
+[p. 9] à loisir, sans Y trouver sujet d'affliction. Ce n'est donc
 pas entendre la nature.
 
 Aussi les hommes qui sentent naturellement leur
 
-condition n'évitent rien tant que le repos, il n'y arien
+condition n'évitent rien tant que le repos, il n'y a rien
 qu'ils ne fassent pour chercher le trouble. Ce nest pas
 qu'ils n'aient un instinct qui leur fait connaître La vraie
 béatitude…
 
-Ainsi on se prend mal pour les blämer; leur faute
+Ainsi on se prend mal pour les blâmer; leur faute
 n'est pas en ce qu'ils cherchent le tumulte, s'ils ne le
-; cherchaient que comme un divertissement: mais le mal
+cherchaient que comme un divertissement: mais le mal
 est qu'ils le recherchent comme si la possession des
 choses qu'ils recherchent les devait rendre véritablement
 heureux, et c'est en quoi on a raison d'accuser leur recherche de vanité; de Sorte qu'en tout cela et ceux qui
-bläment et ceux qui sont blämés n'entendent la véritable
+blâment et ceux qui sont blâmés n'entendent la véritable
 nature de l'homme.]
-Et ainsi quand on leur reproche que ce qu'ils recher- chent avec tant d'ardeur ne saurait les satisfaire, s'ils
-répondaient, comme ils devraient le Jaire s'ils y pen-
-… saient bien, qu'ils ne recherchent en cela qu'une occu-
-. pation violente et impétueuse qui les détourne de penser à soi, et que c'est pour cela qu'ils se proposent un objet
+Et ainsi quand on leur reproche que ce qu'ils recherchent avec tant d'ardeur ne saurait les satisfaire, s'ils
+répondaient, comme ils devraient le faire s'ils y pensaient bien, qu'ils ne recherchent en cela qu'une occupation violente et impétueuse qui les détourne de penser à soi, et que c'est pour cela qu'ils se proposent un objet
 
 [p. 10] attirant qui les charme et les attire avec ardeur, ils
 laisseraient leurs adversaires sans repartie. Mais ils ne
@@ -239,10 +235,10 @@ Ils s'imaginent que, s'ils avaient obtenu cette charge,
 ils se reposeraient ensuite avec plaisir, et ne sentent
 pas la nature insatiable de leur cupidité. Ils croient
 chercher sincèrement le repos, et ne cherchent en effet
-que l'ag'itation. A
+que l'agitation.
 Ils ont un instinct secret qui les porte à chercher le
 divertissement et l'occupation au dehors, qui vient du,
-ressentiment de leurs misères continuelles; et ils ont À
+ressentiment de leurs misères continuelles; et ils ont
 un autre instinct secret, qui reste de la grandeur de
 notre première nature, qui leur fait connaître que le
 bonheur n'est en effet que dans le repos et non pas dans
@@ -250,13 +246,13 @@ le tumulte; et de ces deux instincts contraires, il se
 forme en eux un projet confus, qui se cache à leur vue
 
 [p. 11] dans le fond de leur âme, qui les porte à tendre au repos
-par l'agitation, et à se figurer toujours que la satisfaction qu'ils n'ont point ieur arrivera, si, en surmontant
-quelques difjicultés qu'ils envisagent, ils peuvent
+par l'agitation, et à se figurer toujours que la satisfaction qu'ils n'ont point leur arrivera, si, en surmontant
+quelques difficultés qu'ils envisagent, ils peuvent
 s'ouvrir par là la porte au repos.
 Ainsi s'écoule toute la vie. On cherche le repos en
 combattant quelques obstacles: et si on les a surmontés,
 le repos devient insupportable. Car, ou l'on pense aux
-misères qu'on ou à celles qui nous menacent. Et
+misères qu'on a, ou à celles qui nous menacent. Et
 quand on se verrait méme assez à l'abri de toutes parts,
 l'ennui, de son autorité privée, ne laisserait pas de sortir au fond du cœur, où il a des racines naturelles, et
 de remplir l'esprit de son venin.
@@ -291,18 +287,18 @@ qu'il se pipe lui-même, en s'imag'inant qu'il serait heureux de gagner ce qu'il
 colère, sa crainte, pour l'objet qu'il s'est formé, comme les enfants qui s'effrayent du visage qu'ils ont barbouillé.
 
 D'où vient que cet homme, qui a perdu depuis peu de
-mois son fils unique, et qui, accablé de procès et de querelies, était ce matin si troublé, n'y pense plus maintenant? Ne vous en étonnez pas. Il est tout occupé à voir » par où passera ce sanglier que les chiens poursuivent |.
+mois son fils unique, et qui, accablé de procès et de querelles, était ce matin si troublé, n'y pense plus maintenant? Ne vous en étonnez pas. Il est tout occupé à voir » par où passera ce sanglier que les chiens poursuivent
 avec tant d'ardeur depuis six heures. Il n'en faut pas
 davantage. L'homme, quelque plein de tristesse qu'il
 soit, si on peut gagner sur lui de le faire entrer en
 quelque divertissement, le voilà heureux pendant ce
 temps-là; et l'homme, quelque heureux qu'il soit, s'il
-à nest diverti et occupé par quelque passion ou quelque
+n'est diverti et occupé par quelque passion ou quelque
 amusement qui empêche l'ennui de se répandre, sera
 bientôt chagrin et malheureux. Sans divertissement il
 ( n'y a point de joie, avec le divertissement il n'y a point
 de tristesse. Et c'est aussi ce qui forme le bonheur des
-il personnes de grande condition, qu'ils ont un nombre de
+personnes de grande condition, qu'ils ont un nombre de
 personnes qui les divertissent, et qu'ils ont le pouvoir de
 se maintenir en cet état.
 
@@ -310,14 +306,14 @@ se maintenir en cet état.
 une condition où l'on a dès le matin un grand nombre
 de gens qui viennent de tous côtés pour ne leur laisser
 pas une heure en la journée où ils puissent penser à euxmêmes? Et quand ils sont dans la disgrâce et qu'on les
-renvoie à leurs maisons des champs, où ils manquent
+renvoie à leurs maisons des champs, où ils ne manquent
 ni de biens, ni de domestiques pour les assister dans
 leurs besoins, ils ne laissent pas d'être misérables et
 abandonnés, parce que personne ne les empêche de songer à eux.
 
-son fils unique, qui a cette grande querelle qui le
+[Cet homme si affligé de la mort de sa femme et de son fils unique, qui a cette grande querelle qui le
 tourmente, d'où vient qu'à ce moment il n'est pas triste,
-et qu'on le voit si exempt de toutes ces pensées pénibles À
+et qu'on le voit si exempt de toutes ces pensées pénibles
 et inquiétantes? Il ne faut pas s'en étonner; on vient de
 lui servir une balle, et il faut qu'il la rejette à son
 compagnon, il est occupé à la prendre à la chute du toit,
@@ -383,10 +379,10 @@ pointe du jour. — Voilà, direz-vous, une étrange
 manière de les rendre heureux! Que pourrait-on faire
 de mieux pour les rendre malheureux? — Comment!
 ce qu'on pourrait faire? Il ne faudrait que leur ôter
-» tous ces soins; car alors ils se verraient, ils penseraient [p. 18] à ce qu'ils sont, d'où ils viennent, où ils vont; ainsi
+» tous ces soins; car alors ils se verraient, ils penseraient [p. 18] à ce qu'ils sont, d'où ils viennent, où ils vont; et ainsi
 on ne peut trop les occuper et les détourner. Et c'est
 pourquoi, après leur avoir tant préparé d'affaires, s'ils
-ont quelque temps de reläche, on leur conseille de
+ont quelque temps de relâche, on leur conseille de
 l'employer à se divertir, à jouer, et à s'occuper toujours
 tout entiers.
 
@@ -451,16 +447,16 @@ doit se saigner de deux côtés. Elle a une armée et une flotte.
 L'armée et la flotte de la métropole coûtent par an environ
 millions de florins, soit 80 millions de francs. Le ministère « chrétien » a immédiatement augmenté le budget de
 la guerre d'un million de florins, et un des plus jeunes et
-plus « démocratiques membres de la majorité, le docteur
-Talma, pour la première fois dans le parlement néerlandais, fait l'apologie du militarisme comme une chose
+plus « démocratiques », membres de la majorité, le docteur
+Talma, a, pour la première fois dans le parlement néerlandais, fait l'apologie du militarisme comme une chose
 bienfaitrice et chrétienne.
 Entre autres, il a cité Jaurès, qui, dans son livre l'Action
 Socialiste a dit qu'il n'était pas vrai que l'Europe soit
-ï écrasée sous les charges du militarisme; que par contre
-« l'Europe a eu, sous la cuirasse, des années de prospérité merveilleuse et que « les Etats modernes pourront, à
+écrasée sous les charges du militarisme; que par contre
+« l'Europe a eu, sous la cuirasse, des années de prospérité merveilleuse », et que « les Etats modernes pourront,
 sans péril, porter d'énormes budgets de défense nationale ».
 L'Action Socialiste n'est pas un livre de Jaurès.
-Quand j'eus fondé la librairie Georges Bellais, je deémandai à Jaurès la permission de réunir en un volume de:
+Quand j'eus fondé la librairie Georges Bellais, je demandai à Jaurès la permission de réunir en un volume
 de propagande le plus que je pourrais de ses articles
 antérieurs. Avec sa très grande libéralité, non seulement il nous permit de faire ce que nous voulions;
 mais pour le faire il nous laissa toute latitude. Il nous
@@ -478,30 +474,30 @@ regrette au contraire que la Société Nouvelle de librairie et d'édition n'ait
 séries suivantes. Les articles de journaux et de revues
 que Jaurès avait publiés sur l'action politique, sur la
 politique intérieure, sur le jeu des partis, sur les grèves
-et l'action syndicale, sur le socialisme en théorie et en à
+et l'action syndicale, sur le socialisme en théorie et en
 idée, sur l'action coopérative, méritaient qu'on les
 réunit en plusieurs volumes.
 
 Je ne pus réunir que la première série. Ce premier
 
-volume contient les articles sur le Socialisme et l'Enseignement, sur le Socialisme et les Peuples. Je Yai
+volume contient les articles sur le Socialisme et l'Enseignement, sur le Socialisme et les Peuples. Je l'ai
 remis en vente à la Librairie des cahiers, pour trois
 francs cinquante. C'est dans la seconde partie que
 
-allé chercher quelques citations
+M. Vliegen est allé chercher quelques citations
 
 Si c'est le docteur Talma qui a interprété les citations de l'Action Socialiste en ce sens que Jaurès aurait
 fait l'apologie du militarisme, le docteur Talma lui premier a commis un faux. Si M. Vliegen a endossé l'interprétation de M. Talma,; comme il semble résulter
 du texte que nous avons reproduit, M. Vliegen a
 
-. endossé un faux. Enfin il est regrettable que Le Mouvement Socialiste n'ait pas averti son correspondant. J'ai
+endossé un faux. Enfin il est regrettable que Le Mouvement Socialiste n'ait pas averti son correspondant. J'ai
 lu dans le Mouvement des notes de la rédaction qui
 étaient moins indiquées.
 
-[p. 24] Qui donc a mis dans le Mouvement la référence à la è page du volume; est-ce M. Talma, M. Vliegen, ou Le
+[p. 24] Qui donc a mis dans le Mouvement la référence à la page du volume; est-ce M. Talma, M. Vliegen, ou Le
 Mouvement ?
 Je me reporte à l'Action Socialiste, page 333, Paix et
-revanche. L'article reproduit vient de Dépéche,
+revanche. L'article reproduit vient de la Dépêche,
 de Toulouse, numéro du samedi 31 décembre 1887. Sans
 être hollandais, je crois me rappeler que c'était au
 temps du premier boulangisme. Un assez grand nombre
@@ -511,14 +507,14 @@ Il a toujours été républicain.
 
 Non seulement Jaurès ne faisait pas l'apologie du
 militarisme en cet article, mais il y défendait fortement
-la paix, et c'était pour y défendre le maïntien de la paix
+la paix, et c'était pour y défendre le maintien de la paix
 contre les boulangistes qu'il constatait que la paix
 armée ne conduisait pas inévitablement et rapidement
 à la guerre. — Déclarons la guerre, disaient les boulangistes, parce qu'il faudra la faire un jour ou
 l'autre. Mieux vaut la faire tout de suite, puisque
 la paix armée nous étouffe. — Non, répondait Jaurès,
 la paix armée nous étouffe beaucoup. Mais la guerre
-peui nous étrangler tout à fait. Attendons. Restons en
+peut nous étrangler tout à fait. Attendons. Restons en
 paix. L'oppression de la paix armée, parce que c'est
 encore la paix, est préférable aux suprêmes atrocités de
 la guerre. Je cite textuellement les deux premiers paragraphes de l'article. On y saluera en passant les citations tronquées
@@ -553,7 +549,7 @@ l'accroissement de la population, par la multiplication des capitaux, par l'inte
 des colosses de vigueur. Longtemps encore ils pourront porter, non sans fatigue, mais sans péril,
 d'énormes budgets de défense nationale. D'ailleurs,
 est-il certain qu'une guerre nouvelle nous permettrait de désarmer? Serions-nous sûrs, même victorieux, d'écraser à ce point notre adversaire, que
-nous n'ayons plus de précautions à prendre? Done
+nous n'ayons plus de précautions à prendre? Donc
 nous devons nous tenir avec fermeté, avec suite,
 sans aucune crise de nervosité, à la politique de
 paix.
@@ -600,10 +596,10 @@ Petite République il injuriait les antiministériels. Et je
 ne puis oublier qu'il n'y a pas douze mois que
 M. Rappoport me disait à l'imprimerie commune, où
 
-. l'appelait sa collaboration abondante à la Revue
-Socialiste. me disait textuellement: Quand un
-. homme comme Jaurès distribue à tout le monde les
-à travaux de son génie, ses livres, son action, n'est-ce [p. 28] pas le plus grand exemple de socialisation jusqu'ici
+l'appelait sa collaboration abondante à la Revue
+Socialiste. Il me disait textuellement: Quand un
+homme comme Jaurès distribue à tout le monde les
+travaux de son génie, ses livres, son action, n'est-ce [p. 28] pas le plus grand exemple de socialisation jusqu'ici
 réalisée? Ainsi parlait M. Charles Rappoport.
 
 On peut haïr Jaurès. Mais il fallait s'en apercevoir
@@ -667,7 +663,7 @@ la vérité.
 
 Mais il est vrai aussi que j'ai adhéré à l'idée
 
-[p. 30] socialiste et collectiviste avant d'adhérer au parti
+29 n. [p. 30] socialiste et collectiviste avant d'adhérer au parti
 socialiste. Je m'imaginais que tous les républicains,
 en poussant à bout l'idée de République, devaient
 venir au socialisme. Et il me paraissait plus sage de
@@ -686,7 +682,7 @@ En copiant cet avant-propos dans mon exemplaire, je
 retrouve l'encartage que je fis mettre dans l'Action
 pour le Mouvement Socialiste. Cet encartage fut par
 mes soins tiré à dix mille et mis dans les dix mille
-exemplaires. Ainsil'annonce du Mouvement était portée
+exemplaires. Ainsi l'ami once du Mouvement était portée
 aux flancs de l'Action. Ces temps sont loin. Les souvenirs me remontant, je me rappelle aussi qu'il y eut dans
 le premier numéro du Mouvement Socialiste un article
 de Jaurès, l'Unité socialiste, que l'on avait demandé.
@@ -700,7 +696,7 @@ vendais la brochure pour un sou.
 [p. 31] Le Jaurès à qui on demandait tant de travail gratuit,
 dont on monnayait la gloire, — pour le bien du Mouvement, je le sais, mais dont on monnayait la gloire, —
 était pourtant le Jaurès de la Dépéche et le Jaurès de
-aujourd'hui inculpé.
+l'article aujourd'hui inculpé.
 Comme cet âge est mort, et comme les amis de
 Lagardelle, que je ne confonds pas avec son entourage,
 ont raison d'être inquiets. Du premier Mouvement
@@ -718,28 +714,28 @@ politique, dans un autre mensonge et dans une autre
 servitude. Lagardelle au contraire essaya d'instituer
 une politique bissectrice, diagonale, toute livresque,
 artificielle, dogmatique, irréelle, intenable, savante. La
-difficulté, l'impossibilité où ilse heurtait devait l'avertir
+difficulté, l'impossibilité où il se heurtait devait l'avertir
 qu'il faisait fausse route. Alors il était temps encore
 d'entrer définitivement dans l'impolitique, dans la
 saine et dans la morale impolitique. Brusquement le
 Mouvement hebdomadaire est tombé à la politique des
-! guesdo-blanquistes. Et dans cette politique même, en
+guesdo-blanquistes. Et dans cette politique même, en
 huit jours il est passé de la politique parallèle à la
 politique connexe. Nous y avons lu avec étonnement
 que tandis que le groupe socialiste parlementaire était [p. 32] un ramassis de lâches, au contraire le groupe socialiste
 révolutionnaire est un monceau de courages. Hélas les
 deux groupes se ressemblent beaucoup plus que
 Lagardelle ne le croit. Nous y avons lu tous les huit
-jours avec stupeur que M. Zévaëès tous les jours sauvait
+jours avec stupeur que M. Zévaès tous les jours sauvait
 l'honneur du socialisme français. Je ne parle que pour
 mémoire de la collaboration régulière de M. Lumet ou
-Le Mouvement Socialiste a une tâche rare, unique;
+de M. Garnier, et de l'envahissement de la camaraderie. Le Mouvement Socialiste a une tâche rare, unique;
 lui seul peut la faire: c'est tout bêtement de nous tenir
 au courant du mouvement socialiste international.
 Seulement je me méfie. Quand j'étais petit je ne me
 méfiais pas. Depuis j'ai vu au cinquième congrès
 socialiste international des Allemands, des Polonais,
-.. des Américains, des Espagnols, des Italiens, des Russes,
+des Américains, des Espagnols, des Italiens, des Russes,
 qui mentaient, sans compter ceux que je ne reconnaissais pas, qui mentaient comme des Français. Je devais
 m'en douter, étant internationaliste. Mais on n'est jamais
 internationaliste exact. Si aujourd'hui le Mouvement
@@ -758,7 +754,7 @@ même esprit, poursuivant un but identique pour tous.
 Lorsque l'on veut faire ressortir les ressemblances qui
 existent entre les divers socialismes, on est obligé de
 
-- se contenter de formules dénuées de portée pratique
+se contenter de formules dénuées de portée pratique
 
 ou d'en revenir aux déclarations purement démocratiques.
 
@@ -771,7 +767,7 @@ comprendre les rapports sociaux, c'est-à-dire les sentiments juridiques du peup
 autant de socialismes que de races, et M. G.Le Bon (1)
 
 - s'est efforcé de mettre en lumière les grandes différences
-… qui existent, à ce point de vue, entre les Latins et les
+qui existent, à ce point de vue, entre les Latins et les
 Anglo-Saxons; son étude est insuflisante, parce qu'elle
 
 Le Bon. — Psychologie du socialisme.
@@ -794,8 +790,7 @@ sorte, une technique vivante, qui fait de l'homme un
 élément du mécanisme de la production.
 
 L'homme n'est pas un instrument passif, dont le
-mouvement soit donné par une définition géométrique;
-ilfaut savoir de quelle manière il s'adapte à son travail; on est ainsi amené à se poser des questions qui se
+mouvement soit donné par une définition géométrique; il faut savoir de quelle manière il s'adapte à son travail; on est ainsi amené à se poser des questions qui se
 rattachent à la psychologie de l'attention et qui ne
 doivent pas être examinées d'une manière générale,
 mais à propos de chaque genre d'occupation. Marx (1)
@@ -820,14 +815,14 @@ rapports qui se sont réalisés dans l'atelier: c'est ainsi
 que la conscience juridique du peuple se remplit de
 notions qui sont en rapport étroit avec la constitution
 des classes et qui persistent fréquemment durant des
-. siècles, longtemps après que les conditions primitives
+siècles, longtemps après que les conditions primitives
 ont disparu. Tous les voyageurs nous apprennent que
 les émigrants transatlantiques portent souvent, loin de
 leur pays, des manières tout à fait particulières de comprendre la société: les observateurs ont noté, par
-. exemple, la conduite des Irlandais en Amérique; dans
+exemple, la conduite des Irlandais en Amérique; dans
 les professions où ils sont nombreux, (2) l'organisation
-. ouvrière prend des caractères exceptionnels; — si en
-. Nouvelle-Zélande les Ecossais ont exercé une grande
+ouvrière prend des caractères exceptionnels; — si en
+Nouvelle-Zélande les Ecossais ont exercé une grande
 influence sur la législation sociale, cela tient moins, je
 crois, à leur tendance aux solutions théoriques, (3)
 qu'aux idées féodales transmises par une longue tra- » dition.
@@ -860,9 +855,9 @@ anglaise que nous la trouvons appliquée aux ÉtatsUnis dans les relations des g
 compagnies de chemins de fer. Il y a une trentaine
 d'années, la Cour suprême décidait (2) que, d'après la
 common law, les pouvoirs publics peuvent fixer des
-limites aux rémunérations réclamées par les transporteurs publics, les portefaix, boulangers, meuniers, maïtres de quai et aubergistes, et, en général, réglementer …
+limites aux rémunérations réclamées par les transporteurs publics, les portefaix, boulangers, meuniers, maîtres de quai et aubergistes, et, en général, réglementer
 l'usage d'une propriété privée dès que cet usage peut
-affecter l'intérêt public. Il est résulté de cela que, siles
+affecter l'intérêt public. Il est résulté de cela que, si les
 charters des compagnies de chemins de fer semblent
 leur donner une liberté illimitée, presque partout les
 (1) A la fin de l'Ancien Régime on trouve en France, parmi les
@@ -877,28 +872,27 @@ constitutionnelle.
 Ce qui caractérise surtout l'Angleterre, c'est le vieux
 trade-unionisme classique, qui n'a pu se développer
 complètement que là. Dans la préface qu'il a écrite pour
-le livre de M. Vigouroux, sur Concentration des Jorces ouvrières dans l'Amérique du Nord, M. de Rousiers
+le livre de M. Vigouroux, sur la Concentration des forces ouvrières dans l'Amérique du Nord, M. de Rousiers
 montre qu'il faut se garder de transporter d'un pays
 dans un autre de prétendues lois qu'on aurait tirées de
 l'observation; « les organismes ne sont pas interchangeables comme les pièces de machines semblables: ils
 conviennent chacun à l'usage auquel ils sont destinés ».
-Il me semble que ce grand économiste n'a pas suflisam-
-|. ment signalé les causes spécifiques qui ont assuré le
+Il me semble que ce grand économiste n'a pas suffisamment signalé les causes spécifiques qui ont assuré le
 Succès du trade-unionisme anglais.
-BX.| En Angleterre, l'organisation du travail a été, jusqu'à
+En Angleterre, l'organisation du travail a été, jusqu'à
 une époque récente, soumise à des principes du Moyen_ Age. Il n'y a pas si longtemps que la loi désignait
 l'entrepreneur et l'ouvrier par les termes master and
 servant, qui comportaient un sens quasi-féodal: l'ouvrier
 anglais était vraiment asservi; il faut toujours penser à
 cela quand on lit le Capital. Ce n'est point par un abus
-. métaphorique des mots que Marx compare le capitaliste
-À à un législateur privé, rédigeant un code qui (2) « n'est
+métaphorique des mots que Marx compare le capitaliste
+à un législateur privé, rédigeant un code qui (2) « n'est
 RG) Dubois. Les. Chemins! de fer aux États-Unis, pages
 4 (2) Capital, tome page 183, colonne 2. — Cette législation privée
 fprivatgesetzlich, und eigenherrlich) manque de rationalité; elle est
-. donc bien une caricature de l'ordre qui correspond à l'organisation
+donc bien une caricature de l'ordre qui correspond à l'organisation
 … delatelier, tandis que la législation publique est une élévation de
-… la vie économique à la rationalité.
+la vie économique à la rationalité.
 
 [p. 38] qu'une caricature de la régulation sociale (Æapitalistische Karikatur der gesellschaftlichen Regulirung
 des Arbeitsprocesses) telle que l'exigent la coopération
@@ -906,57 +900,54 @@ en grand et l'emploi des moyens de travail communs ».
 
 Dans son exposition, Marx s'est efforcé de se pénétrer, aussi complètement que possible, des idées
 anglaises, de les faire passer de l'état confus qu'elles
-oni dans la conscience populaire, à un état supérieur et
+ont dans la conscience populaire, à un état supérieur et
 de leur donner ainsi un aspect juridique. Cela crée de
 très grandes difficultés pour les lecteurs superficiels du
 Capital qui, souvent, ne réfléchissent pas aux conditions si particulières de la société sur laquelle raisonnait l'auteur.
 La masse ouvrière est un champ de travail sur lequel
 les capitalistes moissonnent; (1) ce champ n'est pas à
 eux; ils abusent souvent de leur droit et ils épuisent
-le domaine; il faut empêcher cet abus qui compromet-.
-trait l'avenir du pays: la limitation de la journée de
+le domaine; il faut empêcher cet abus qui compromettrait l'avenir du pays: la limitation de la journée de
 travail est aussi nécessaire que l'introduction du guano,
 dans l'agriculture anglaise. (2)
 
 La vieille législation avait fixé la durée du travail et
-le salaire; depuis que le commerce est devenu libre, les À
+le salaire; depuis que le commerce est devenu libre, les
 capitalistes s'efforcent d'accroître leurs profits, et ce,
-changement est interprété en partant de l'ancienne doc- À
-trine juridique du travail: quand le patron parvient à
+changement est interprété en partant de l'ancienne doctrine juridique du travail: quand le patron parvient à
 allonger la journée sans augmenter le salaire, il semblerait naturel de dire qu'il diminue le prix de l'heure;
 (1) Marx se demande (page 113, colonne 1) si le fabricant d'acier,
-Sanderson, croit posséder, en vertu de son outillage, un droit de à
+Sanderson, croit posséder, en vertu de son outillage, un droit de
 vingt-quatre heures sur ses ouvriers {Anweisung auf die Arbeitpage 116, colonne 1 et colonne
 
 [p. 39] à Marx, (1) à limitation des ouvriers anglais, dit que le
 patron profite du travail non payé (unbezahlte Arbeit,
 unpaid labour). Les ruses que les entrepreneurs emploient pour allonger la journée normale sont assimilées
-A « » constamment (2) à des usurpations et à des vols. La
-1 grande charte du travailleur moderne est la loi qui
-À sépare (3) « le temps propre de l'ouvrier et celui de son
+constamment (2) à des usurpations et à des vols. La
+grande charte du travailleur moderne est la loi qui
+sépare (3) « le temps propre de l'ouvrier et celui de son
 Les idées que les ouvriers anglais se font de leurs
-4 droits sont, en grande partie, basées sur la pratique du
-À long apprentissage qui a habitué les ouvriers qualifiés
+droits sont, en grande partie, basées sur la pratique du
+long apprentissage qui a habitué les ouvriers qualifiés
 à se considérer comme séparés du reste des travail_ leurs:les hommes qui ne sont pas en règle — comme ils
-… disent — n'ont pas qualité pour leur faire concurrence
+disent — n'ont pas qualité pour leur faire concurrence
 . louvrier qui ne paie pas ses cotisations régulièrement
-. à son Union, est un irrégulier contre lequel la persécu_ tion est permise; le blackleg, celui qui vient prendre la
+à son Union, est un irrégulier contre lequel la persécution est permise; le blackleg, celui qui vient prendre la
 place d'un gréviste, est un véritable malfaiteur.
 
 La notion du domicile légal constitue un deuxième
 élément essentiel dans la formation de l'esprit anglais
 . les ouvriers attachent une certaine valeur juridique au
-. lieu où ils ont le droit de travailler; il a quelques
+lieu où ils ont le droit de travailler; il y a quelques
 L'années, au Congrès de Cardiff, les trade-unionistes
-A demandaient qu'une loi interdit de faire venir des traL vailleurs de districts étrangers. Cette influence tradi-
-_tionnelle du domicile légal a été renforcée par un fait
+demandaient qu'une loi interdit de faire venir des traL vailleurs de districts étrangers. Cette influence traditionnelle du domicile légal a été renforcée par un fait
 
 (1) Capital, page 108, colonne 1. — J'ai fait observer déjà {Revue de
 Sociologie, avril 1900, pages 268-269) que toute la théorie de la valeur
 de Marx est dominée par les idées anglaises qui font de l'homme
 « un temps de travail personnifié » {Capital, page 104, colonne 2).
 
-[p. 40] très important; les grandes industries sont généralement concentrées sur une faible étendue de pays; ilest
+[p. 40] très important; les grandes industries sont généralement concentrées sur une faible étendue de pays; il est
 facile de voir combien chez les cotonniers et les constructeurs de navires cette concentration a développé
 l'esprit de corps.
 
@@ -974,7 +965,7 @@ la surproduction.
 Habitués à se considérer comme étant les seuls qui
 fussent appelés à se servir de l'outillage perfectionné,
 existant dans le lieu de leur résidence, les ouvriers
-anglais se sont considérés comme ayant sur les machines une sorte de jus aliena et entre eux s'est
+anglais se sont considérés comme ayant sur les machines une sorte de jus in re aliéna et entre eux s'est
 développé un esprit de corps que l'on ne retrouve que
 très exceptionnellement ailleurs. Sans cette notion juridique je ne crois pas qu'il y ait de trade-unionisme
 possible; et c'est à la faiblesse qu'elle a chez nous,
@@ -1002,12 +993,12 @@ ouvriers. Cette intervention de l'Etat est naturellement subordonnée à cette c
 qu'elle soit favorable au progrès de l'économie; (2)
 et Marx s'est attaché à démontrer, avec minutie, que
 
-- cette condition avait été remplie en Angleterre.
+cette condition avait été remplie en Angleterre.
 
 Je n'ai pas la prétention de donner ici un tableau
 complet de toutes les formes que peut revêtir l'organisation ouvrière et de rechercher toutes les conceptions
 
-Dans le Lancashire il est de règle que 40 0/0 de l'avantage
+(1) Dans le Lancashire il est de règle que 40 0/0 de l'avantage
 soit attribué aux tisseurs (De Rousiers. — Le trade-unionisme en
 
 (2) C'est une considération fondamentale au point de vue marxiste,
@@ -1027,14 +1018,13 @@ type qui est vraiment essentiel, qui permet de définir
 les conditions juridico-économiques du peuple au temps
 considéré. Pour l'Amérique, cette recherche n'est pas
 très difficile; il est clair que c'est dans l'étude de la
-: Fédération américaine du Travail que l'on trouve les éléments les plus spécifiquement américains.
+Fédération américaine du Travail que l'on trouve les éléments les plus spécifiquement américains.
 
 Si le vieux droit anglais est aussi vénéré d'un côté
 
 _que de l'autre de l'Atlantique, il s'en faut de beaucoup
 que le contenu de la conscience populaire soit le même
-en Amérique et en Angleterre; tandis que dans ce dernier pays, sous l'influence de fortes survivances féo-,
-dales, du domicile légal et du long apprentissage,
+en Amérique et en Angleterre; tandis que dans ce dernier pays, sous l'influence de fortes survivances féodales, du domicile légal et du long apprentissage,
 chaque ouvrier qualifié se considère comme attaché à
 son métier et à son lieu, — l'Américain est un nomade,
 aussi bien pour sa profession que pour sa résidence.
@@ -1042,9 +1032,9 @@ Habitué à passer d'un travail à un autre, ne pouvant
 pas acquérir, par une longue pratique et par tradition,
 les ficelles de métier, ne possédant jamais ce genre de
 
-: virtuosité spécifique si longtemps considéré comme
+virtuosité spécifique si longtemps considéré comme
 
-, essentiel, l'ouvrier américain se trouve être mieux
+essentiel, l'ouvrier américain se trouve être mieux
 approprié au travail des machines modernes que l'Européen. (1) Non seulement la production est plus forte,
 
 Il y a quelques années des fabricants de boutons de nacre
@@ -1056,7 +1046,7 @@ dans des pays où cette industrie était traditionnelle.
 Amérique qu'en Angleterre: l'esprit de routine domine
 dans le plus grand nombre des ateliers de ce dernier
 pays; on le retrouve naturellement à tous les degrés de
-. l'échelle, puisque la majorité des chefs a passé par la
+l'échelle, puisque la majorité des chefs a passé par la
 vie ouvrière; il est vraiment étonnant que M. Barnes, (1)
 le secrétaire de l'Union des mécaniciens, ne s'aperçoive
 pas que l'état ‘arriéré qu'il signale dans les usines
@@ -1067,10 +1057,9 @@ ouvriers a été vaineue grâce à la formation spéciale des.:
 ingénieurs sortis des écoles scientifiques et à l'exacte
 discipline militaire imposée à tout le monde.
 Pour l'Angleterre, nous devons continuellement nous
-référer à des idées réglementaires provenant de la tra-
-. dition médiévale; en Amérique, tout est pénétré d'idées
+référer à des idées réglementaires provenant de la tradition médiévale; en Amérique, tout est pénétré d'idées
 commerciales. M. Barnes se trompe donc gravement
-quandil croit (2) que l'Angleterre a dépassé le moment
+quand il croit (2) que l'Angleterre a dépassé le moment
 historique où se trouve l'Amérique à l'heure actuelle
 il ne comprend pas les liens qui rattachent les idées
 anglaises actuelles à un passé lointain, qui ne peut
@@ -1078,8 +1067,7 @@ guère revenir.
 Toute notion de hiérarchie, ayant ses racines dans la
 féodalité, est inintelligible pour l'Américain; il ne
 semble pas bien se rendre compte de ce qu'on nomme
-._ en Europe lutte de classe, parce que cette notion ren-
-- ferme beaucoup d'éléments historiques. La vie ouvrière
+en Europe lutte de classe, parce que cette notion renferme beaucoup d'éléments historiques. La vie ouvrière
 (1) D'après un article de M. Biard sur l'Industrie américaine et
 l'industrie anglaise (Bulletin de la Société d'encouragement, avril 1900,
 
@@ -1106,7 +1094,7 @@ travail offrent deux avantages: procurer de l'occupation
 loisir qu'ils emploieront à s'instruire. Les philanthropes
 qui rêvent sur le progrès humanitaire, n'examinent que
 très légèrement cette question de l'instruction; il est!
-assez douteux que les ouvriers anglais tirent grand À
+assez douteux que les ouvriers anglais tirent grand
 
 (1) M. de Rousiers raconte que des Américains riches, après revers
 de fortune, n'hésitent pas à gagner leur vie par le travail manuel
@@ -1138,11 +1126,11 @@ peu capable de gagner sa vie, qui ne sait vivre que
 d'emplois et qui a besoin de chefs; — en Amérique
 s'est formée, au contraire, une race d'une énergie exceptionnelle. M. de Rousiers y signale ce caractère
 
-particulier que généralement les hommes arrivés s'effor- cent de forcer à s'élever tous ceux qui peuvent le faire.
+particulier que généralement les hommes arrivés s'efforcent de forcer à s'élever tous ceux qui peuvent le faire.
 
 (45 à ï. Il n'est pas rare de rencontrer des étudiants d'Université qui
 
-… sont domestiques, allumeurs de réverbères; M. Moissan a été fort
+sont domestiques, allumeurs de réverbères; M. Moissan a été fort
 
 surpris d'en rencontrer à Chicago.
 
@@ -1153,7 +1141,7 @@ Les organisations ouvrières se préoccupent d'amener
 les producteurs à suivre une pratique conforme à leurs
 vues en obtenant l'appui de leur clientèle; c'est ici que
 
-, se manifeste, d'une manière éclatante, ce caractère
+se manifeste, d'une manière éclatante, ce caractère
 mercantile que j'ai indiqué plus haut. On s'eflorce de
 faire les consommateurs juges des différends qui s'élèvent entre patrons et ouvriers: si les consommateurs
 estiment que le progrès moral des travailleurs, que lon
@@ -1165,31 +1153,31 @@ On a cherché à transporter en Europe ces procédés
 commerciaux mais ils n'ont eu qu'un succès très partiel;
 c'est la preuve matérielle que l'état d'esprit diffère
 
-: totalement d'un côté à l'autre de l'Atlantique.
+totalement d'un côté à l'autre de l'Atlantique.
 
 Le socialisme américain paraît être jusqu'ici quelque
 chose de bien vague; les grandes organisations à
 grandes visées, comme les Chevaliers du Travail, n'ont
-pas donné beaucoup de résultats pratiques. Il ne semble À
-pas que les importateurs de théories européennes aïent à
+pas donné beaucoup de résultats pratiques. Il ne semble
+pas que les importateurs de théories européennes aient
 encore pu s'acclimater à la vie américaine; ils ont
-surtout dépensé leur énergie à entrer en conflit avec la …
+surtout dépensé leur énergie à entrer en conflit avec la
 Fédération du Travail.
 
 Pour étudier ce qui est particulièrement français dans
 l'organisation ouvrière nous prendrons comme type les
-groupes dont le fonctionnement a motivé depuis long-
+groupes dont le fonctionnement a motivé depuis [p. 47] long-
 
-[p. 47] à temps la politique de nos gouvernements. Si les syndiçats étaient de simples agences des affaires d'un
+temps la politique de nos gouvernements. Si les syndiçats étaient de simples agences des affaires d'un
 métier, on ne comprendrait pas qu'ils aient été traités
 avec tant de méfiance sous les régimes les plus divers.
 Placer des ouvriers, procurer aux patrons des équipes
-à prix débattu (comme cela se passe pour la composi_ tion des journaux à Paris) ou conclure, au nom de leurs
+à prix débattu (comme cela se passe pour la composition des journaux à Paris) ou conclure, au nom de leurs
 adhérents, des contrats collectifs, qui s'appliqueront à
 tout l'atelier, voilà des besognes qui rentrent dans ce
 qu'on peut appeler l'organisation du travail. Les syndicats, aux yeux des bureaux de l'Office du travail français, sont bien autre chose que des agences d'affaires
 réglant des questions d'intérêt; ce sont des agences
-daliruisme, qui débitent du sentiment (1): « par la
+d'altruisme, qui débitent du sentiment (1): « par la
 générosité et la généralité de ses vues, le syndicat
 professionnel est en train de devenir la meilleure école
 de dévouement social ».
@@ -1202,9 +1190,9 @@ deux grandes grèves qui ont compris, la première, huit
 mille ouvriers et la seconde, quinze mille. Ce n'est pas
 sans raison que de pareils phénomènes sont rapprochés
 (par l'Oflice du travail lui-même) de ceux qu'on observe
-: en matière électorale; les masses suivent des groupes
-à peu nombreux unis autour de comités. D'après la docps trine officielle, Le syndicat est une coalition permanente,
-à (1) Office du travail. — Les associations professionnèlles; tome
+en matière électorale; les masses suivent des groupes
+peu nombreux unis autour de comités. D'après la doctrine officielle, Le syndicat est une coalition permanente,
+(1) Office du travail. — Les associations professionnèlles; tome
 
 [p. 48] ce qui veut dire qu'il est une agence d'agitation, suscitant des difficultés incessantes au patron et épiant le
 moment favorable pour provoquer un conflit (quand le
@@ -1242,7 +1230,7 @@ grande réunion, qu'il en fallait réclamer cinquante. Dans
 presque tous les conflits les syndicats sentent leur
 impuissance et ils s'en remettent aux décisions de leurs
 adhérents; quelquefois même ils laissent la première
-place à des tomités improvisés et servent seulement de
+place à des comités improvisés et servent seulement de
 commissionnaires. Il est impossible de traiter des
 affaires sérieusement par des procédés aussi extraordinaires. (1)
 
@@ -1265,12 +1253,12 @@ hommes; elle a été continuée par une très grande partie des républicains. L
 rappellent beaucoup les anciens amis de l'empereur; ils
 
 ont, comme eux, un mépris superbe pour le droit; la
-ile (1) Cf. Musée social, février 1900, page 42. Le type accompli du genre tumultuaire se trouve dans la grève des dockers de Marseille
+(1) Cf. Musée social, février 1900, page 42. Le type accompli du genre tumultuaire se trouve dans la grève des dockers de Marseille
 (Musée social, juillet 1901).
 
 (2) J'ai été à même d'observer de près cette politique dans les
 
-1 dernières années de l'Empire; les amis personnels de l'empereur
+dernières années de l'Empire; les amis personnels de l'empereur
 
 n'en faisaient pas mystère.
 
@@ -1278,12 +1266,12 @@ n'en faisaient pas mystère.
 plus radicaux ne leur font pas peur; comme leurs prédécesseurs, ils croient qu'il faut s'occuper d'affaires et
 ne pas trop se préoccuper de l'avenir. La démagogie
 autoritaire contemporaine comprend le rôle des syndicats comme l'avait compris l'Empire.
-La loi de 1884 n'accorda aux syndicats que des avantages illuscires: la grande faveur de la personnalité
+La loi de 1884 n'accorda aux syndicats que des avantages illusoires: la grande faveur de la personnalité
 civile ne sert pas à grand chose et on sait que beaucoup d'associations prospères s'en passent fort bien;
 on ne fit rien pour amener les syndicats à devenir des
 agences d'affaires corporatives. Les ouvriers croient
 que cette loi a eu pour objet de forcer les patrons à
-reconnaître les syndicats, c'est-à-dire à accepter leur À
+reconnaître les syndicats, c'est-à-dire à accepter leur
 médiation pour les contestations: la décision arbitrale
 de M. Waldeck-Rousseau sur la grève du Creusot
 (7 octobre 1899) montre qu'il n'en est rien; (1) — le
@@ -1292,11 +1280,10 @@ respecter le contrat collectif; chaque intéressé devrait
 plaider individuellement; (2) — réciproquement il ne
 peut donner aucune garantie à l'industriel. En réalité,
 ce contrat collectif n'est pas un contrat; il n'est qu'une
-promesse dont l'exécution n'est assurée par aucun Y
+promesse dont l'exécution n'est assurée par aucun
 moyen de droit; et la force du syndicat est souvent si
 faible que c'est même à peine une promesse dans cer-
-« L'intermédiaire du syndicat auquel appartient l'une des par- À
-ties peut être utilement employé si toutes deux y consentent;/il ne
+« L'intermédiaire du syndicat auquel appartient l'une des parties peut être utilement employé si toutes deux y consentent;/il ne
 peut être imposé. » (Office du travail. — Statistique des grèves et des
 recours à la conciliation et l'arbitrage survenus pendant l'année 1899, à
 (2) Le Mouvement socialiste, 15 mars 1900, page
@@ -1315,23 +1302,22 @@ impossible dans les associations. Il y avait donc à
 modifier la formule, à distinguer au moins trois espèces
 d'actes: ceux qui sont nécessaires pour assurer l'ordre
 intérieur du syndicat, ceux qui ont pour objet de
-. donner une sanction au contrat collectif par la mise à.
+donner une sanction au contrat collectif par la mise à.
 l'index de certaines maisons, et ceux qui sont motivés
 par de pures vengeances. Les tribunaux civils ont été
-À amenés à faire ces distinctions, qu'il aurait été très
+amenés à faire ces distinctions, qu'il aurait été très
 essentiel de faire passer dans la loi pénale; mais on
 voulait, en 1884, faire de la popularité; on se souciait
 fort peu de travailler à l'éducation juridique des
 masses.
 \ÿ] (1) Il ne faut jamais oublier qu'à cette époque les conservateurs
-1 n'avaient pas désarmé; les élections de 1885 montrèrent qu'un rej tour offensif contre la République était encore à craindre. La loi de
-0 1884 fut donc une loi de défense républicaine plutôt qu'une vraie
-4 loi sociale, inspirée d'une étude sérieuse des besoins des trade Ÿ. vailleurs.
-ù (2) est à peine besoin de rappeler combien la loi pénale est plus
-‘#4 efficace que la loi civile pour cette éducation. Les syndicats ne
-A cessent maintenant de demander des peines contre les patrons qui
-: een ‘persécutent leurs organisateurs /le Mouvement socialiste, 15 mars 1900,
-13 pages 344-345); ils prétendent que les dommages-intérêts ne [p. 52] suf-
+n'avaient pas désarmé; les élections de 1885 montrèrent qu'un retour offensif contre la République était encore à craindre. La loi de
+1884 fut donc une loi de défense républicaine plutôt qu'une vraie
+loi sociale, inspirée d'une étude sérieuse des besoins des travailleurs, (2) Il est à peine besoin de rappeler combien la loi pénale est plus
+efficace que la loi civile pour cette éducation. Les syndicats ne
+cessent maintenant de demander des peines contre les patrons qui
+‘persécutent leurs organisateurs /le Mouvement socialiste, 15 mars 1900,
+pages 344-345); ils prétendent que les dommages-intérêts ne [p. 52] suf-
 
 Le gouvernement a fait de grands efforts pour prendre
 contact avec les syndicats; le bureau créé, au ministère
@@ -1356,8 +1342,8 @@ encore (1) devenir inapplicable aux syndicats? Il
 fisent point pour protéger les syndiqués contre les vengeances
 patronales: c'est une manifestation non équivoque du besoin que
 le peuple éprouve de penser à la peine pour arriver à comprendre
-“9 Cest, en effet, un privilège que réclame l'Union des syndicats de À
-la Seine /{e Mouvement socialiste, 15 mars 1900, page 342); et l'auteur,
+“9 Cest, en effet, un privilège que réclame l'Union des syndicats de
+la Seine /le Mouvement socialiste, 15 mars 1900, page 342); et l'auteur,
 auquel j'emprunte cette information, paraît trouver cela très
 légitime. — Certaines affiches qu'on peut lire sur les murs de Paris
 au moment des élections pour les Conseils de prud'hommes, montrent que beaucoup de candidats à ces fonctions comprennent le
@@ -1370,8 +1356,8 @@ augmentations de salaires] sont en jeu; je veux dire la
 réalisation du droit dans le corps social, manifestée par
 l'observation des formes légales et le progrès des mœurs
 qui ne permet pas que la violence, eût-elle cent fois
-raison;lemporte sur la loi, celle-ci ne servit-elle que de
-palliatif à la fraude. Que les ouvriérs le sachent, non
+raison, l'emporte sur la loi, celle-ci ne servit-elle que de
+palliatif à la fraude. Que les ouvriers le sachent, non
 pour leur confusion mais pour leur plus prompt
 avancement: c'est cette ignorance, ce manque d'habitude, je dirai même cette incapacité des formes légales
 qui a fait jusqu'à présent leur infériorité. » (1)
@@ -1388,21 +1374,21 @@ rôle des juges d'une manière tout à fait étrange. L'institution des
 comités chargés de surveiller les prud'hommes n'est pas le signe d'un
 fort sentiment du droit chez les électeurs. — M. Charles Guieysse,
 
-... secrétaire de la Société des Universités populaires, observe que les
+secrétaire de la Société des Universités populaires, observe que les
 auditeurs des conférences ne prennent qu'un intérêt médiocre à ce
 que disent « les avocats parlant des lois, surtout des lois ouvrières ».
 
 (Deuxième Cahier de la quinzaine, troisième série, page 46).
 
-Proudhon. — De la capacité politique des classes ouvrières,
+(1) Proudhon. — De la capacité politique des classes ouvrières,
 
-[p. 54] créer des difficultés au ministère; — on a de bonnes
+page 326. [p. 54] créer des difficultés au ministère; — on a de bonnes
 raisons de supposer que les tullistes de Calais ont refusé
 d'accepter le règlement du travail en deux postes sur
 l'incitation d'agents du ministre du Commerce; il est,
 en tout cas, remarquable que les tullistes de Caudry,
 qui, appartenant au parti guesdiste, étaient à l'abri de
-telles suggestions, trouvent très convenable le système À
+telles suggestions, trouvent très convenable le système
 de travail, contre lequel s'étaient insurgés les ouvriers
 de Calais (le Socialiste, 21 avril 1901); — au moment
 de l'arrivée du tsar il y a eu, à Dunkerque, une petite
@@ -1411,7 +1397,7 @@ terminée si bien à point que des gens du pays ont cru
 y reconnaître la main du gouvernement; — enfin les
 menaces de grève générale que font les mineurs,
 rendent les plus grands services à M. WaldeckRousseau que les modérés n'osent renverser.
-Cette déviation de l'action ouvrière conduit les À
+Cette déviation de l'action ouvrière conduit les
 travailleurs à penser qu'au lieu de discuter avec leurs
 patrons sur leurs intérêts économiques, il serait beaucoup plus avantageux pour eux de s'adresser aux
 pouvoirs publics, en les invitant — sous menaces de
@@ -1424,7 +1410,7 @@ socialisme en France donne beaucoup à réfléchir:
 Devons-nous penser que le monde des travailleurs se
 mettra désormais à la remorque de démagogues qui lui À
 promeéttront de faire passer une partie de la richesse
-des gras aux maigres? Le socialisme est-il destiné à À
+des gras aux maigres? Le socialisme est-il destiné à
 
 [p. 55] devenir (suivant une expression du vieil Engels) un
 antisémitisme à grandes phrases ?
@@ -1438,16 +1424,16 @@ qu'elle a gouvernés; elle commence généralement à
 triompher quand les premiers signes de décadence se
 manifestent dans une nation et elle accélère la décadence
 économique. Notre pays est d'autant plus menacé que
-son énergie est quelque peu épuisée; lesprit de
+son énergie est quelque peu épuisée; l'esprit de
 confiance dans le progrès s'éteint de plus en plus: la
-. faiblesse du mouvement de la population résulte surtout
+faiblesse du mouvement de la population résulte surtout
 de cette cause. Nous sommes dans une époque critique
 si, appuyée sur la philanthropie et la sottise bourgeoises, la démagogie l'emporte, la France est perdue
 . un fort courant vraiment socialiste pourrait seul, à
 l'heure actuelle, sauver la France de cette marche vers
 la ruine.
 L'Italie est, encore plus que la France, un grand pays
-agricole; eton oublie trop souvent que l'agriculture
+agricole; et on oublie trop souvent que l'agriculture
 est de quelque poids dans l'économie des nations; il
 me semble vraisemblable que l'évolution du socialisme
 devra subir très fortement l'influence d'institutions
@@ -1455,7 +1441,7 @@ rurales qui étaient à peu près inconnues il y a
 trente ans.
 Les associations agricoles ont pris chez nous un
 énorme développement: on a eu la sagesse de les
-À laisser fonctionner à leur guise et de se contenter des
+laisser fonctionner à leur guise et de se contenter des
 formalités qu'elles remplissent en se constituant sous
 
 Georges Sorei [p. 56] forme syndicale. Les auteurs de la loi de 1884 ne se
@@ -1470,9 +1456,8 @@ de protéger les associations c'est de les laisser
 tranquilles.
 
 Les socialistes ne semblent pas être encore bien fixés
-sur l'avenir et sur la portée de ces sociétés; il y a quel- -
-ques années beaucoup les considéraient comme un
-moyen de réaliser le socialisme (2): « Nous ne croyons pas, en effet, que pour s'élever à la propriété collective les paysans propriétaires soient fatalement, inélucta- blement, condamnés à descendre la pente qui conduit
+sur l'avenir et sur la portée de ces sociétés; il y a quelques années beaucoup les considéraient comme un
+moyen de réaliser le socialisme (2): « Nous ne croyons pas, en effet, que pour s'élever à la propriété collective les paysans propriétaires soient fatalement, inéluctablement, condamnés à descendre la pente qui conduit
 au prolétariat et à gravir ensuite le calvaire douloureux de l'exploitation capitaliste. Il leur appartient, au
 contraire, d'y arriver par d'autres chemins et d'éviter
 la phase de la prolétarisation, en associant leurs
@@ -1486,7 +1471,7 @@ septembre 1899.)
 
 [p. 57] chain, des transformations intellectuelles et morales
 éminemment favorables au développement de l'idée
-beaucoup moins optimiste; (1) ce changement d'attitude s'explique facilement quand on voit à quels maigres résultats sont parvenus les socialistes belges; les
+socialiste. » Aujourd'hui M. Vandervelde paraît être beaucoup moins optimiste; (1) ce changement d'attitude s'explique facilement quand on voit à quels maigres résultats sont parvenus les socialistes belges; les
 succès des coopératives rurales catholiques les inquiètent avec raison. (2)
 
 Les socialistes belges ne sont peut-être pas très bien
@@ -1521,7 +1506,7 @@ compris cette vérité bien simple que les théoriciens
 de la coopération tombent si souvent dans le bavardage philanthropique. L'union entre des hommes est
 toujours précaire; elle ne se maintient (après les
 premiers jours d'enthousiasme) que par routine, indifférence, soumission, ou par intérêt: et nulle part
-, les intérêts ne sont combinés d'une manière aussi
+les intérêts ne sont combinés d'une manière aussi
 forte, aussi stable et aussi claire que dans les sociétés
 qui ont pour objet l'amélioration des exploitations
 rurales.
@@ -1534,12 +1519,12 @@ la vente de produits semblables; — ils sont d'un même
 lieu et on ne saurait trop insister sur l'importance de
 cette considération, car l'unité de résidence crée non
 seulement un usage commun et continuel de: choses,
-collectives, mais à la campagne force prèsque tout le
+collectives, mais à la campagne force presque tout le
 monde à s'intéresser à la gestion de ces choses collectives; — enfin des héritages voisins gagnent tous
 beaucoup à la multiplicité des services fonciers réciEh SOCIALISMES NATIONAUX
 [p. 59] proques; c'est ce que l'on voit se manifester à un degré
 éminent dans les pays d'arrosage.
-est étonnant que M. Vandervelde, qui a attaché
+Il est étonnant que M. Vandervelde, qui a attaché
 tant d'importance à la conservation des communaux,
 n'ait pas reconnu que la coopération rurale est fortement apparentée à l'antique association de la marche.
 C'est dans la vie des sociétés agricoles qu'il faut aller
@@ -1592,6 +1577,8 @@ dans le sens du socialisme. Elles ont d'autant plus de
 valeur pour nous qu'il est souvent difficile de savoir si
 certaines pratiques assurent le progrès économique
 
+(1) Capital, page 157, colonne 1.
+
 [p. 61] dans l'industrie, tandis qu'ici il ne peut y avoir de doute
 dans les appréciations.
 
@@ -1605,11 +1592,11 @@ depuis quelques années des sociétés de toute nature se
 sont constituées pour permettre à l'agriculture de suivre
 la voie progressive; MM. Mabilleau, Rayneri et de
 Rocquigny en ont décrit plusieurs types remarquables
-dans leur livre sur la Prévoyance sociale en litalie.
+dans leur livre sur la Prévoyance sociale en Italie.
 
 M. Gatti a la bonne fortune de vivre dans une région où les institutions coopératives et les nouvelles méthodes de culture ont pris le plus grand développement
 c'est dans l'Émilie que le député Guerci et le professeur
-Bizzozzero ont accompli une des œuvres qui prouventle plus l'énergie de nos voisins; c'est également là que le
+Bizzozzero ont accompli une des œuvres qui prouvent le plus l'énergie de nos voisins; c'est également là que le
 célèbre agronome S. Solari à inauguré son système
 d'assolement qui semble destiné à exercer une influence si considérable sur l'avenir de l'Italie. (1)
 
@@ -1705,15 +1692,15 @@ pas encore rendu ses papiers?
 
 Cependant on me fait dire de me rendre dans la chambre
 
-. du commandant. Le capitaine du port s'y trouve avec le
+du commandant. Le capitaine du port s'y trouve avec le
 commandant du Tsintau: il prie celui-ci de se retirer,
 
-. ferme soigneusement la porte, m'entraiîne dans un coin de
+ferme soigneusement la porte, m'entraîne dans un coin de
 
 la salle, me dit en anglais à voix basse qu'il a l'ordre de
 prévenir de mon arrivée le gouverneur de Vladivostock
 tant que celui-ci ne sera pas informé, je ne pourrai descendre à terre. Il ajoute qu'il reviendra bientôt lui-même
-nexpliquer ce dont il s'agit.
+m'expliquer ce dont il s'agit.
 
 Fort intrigué de ce mystère, j'attends deux heures en me
 promenant sur le pont. Je regarde les deux collines sur
@@ -1730,18 +1717,18 @@ A dix heures, le capitaine du port revient. De nouveau,
 il me parle à voix basse et sans témoins, — en allemand,
 cette fois-ci: « Le gouverneur, dit-il, a reçu il y a un mois
 un télégramme du ministre de la police ordonnant de vous interdire l'entrée du territoire russe. Il n'est pas douteux qu'il s'agisse de vous; l'ordre indique vos nom et prénoms,
-À votre titre même de docteur en philosophie ».. Stupéfait,
+votre titre même de docteur en philosophie ».. Stupéfait,
 je demande la raison de la décision prise contre moi; mon
-interlocuteur sourit: « Ce n'est pas l'usage en Russie, ditM, de donner aucune explication en pareil cas. » Cependant
+interlocuteur sourit: « Ce n'est pas l'usage en Russie, ditil, de donner aucune explication en pareil cas. » Cependant
 j'allègue ma qualité de professeur envoyé en mission par
 
 Université de Paris, je montre les lettres données par
 
-, [p. 66] l'ambassadeur de Russie au Japon, pour le gouverneur de
+[p. 66] l'ambassadeur de Russie au Japon, pour le gouverneur de
 Vladivostock et d'autres gouverneurs, qui signalent cette
 qualité. Le capitaine du port me demande de lui remettre
 ces lettres: peut-être le gouverneur, après en avoir pris
-connaissance, pourra-til obtenir de Pétersbourg qu'on
+connaissance, pourra-t-il obtenir de Pétersbourg qu'on
 retire l'ordre d'expulsion.
 Un moment après, le commandant du Tsintau vient me
 prévenir qu'il y aurait danger à tenter de quitter le navire,
@@ -1763,7 +1750,7 @@ empêché l'Europe de secourir les Arméniens, sûre de
 pouvoir plus aisément après tant de massacres russifier.
 un jour l'Arménie, je n'ai dit à personne si je trouvais
 cette politique habile ou bien monstrueuse. Quand les
-4 généraux russes ont à Blagovetschensk fait noyer trois
+généraux russes ont à Blagovetschensk fait noyer trois
 mille inoffensifs Chinois, je n'ai dit à personne si j'approuvais ou désapprouvais ce geste. Alors pourquoi me frappet-on?!
 A force de chercher, je me rappelle avoir écrit, ily a »
 quelques mois, à un ami étudiant russe pour lui annoncer
@@ -1771,16 +1758,16 @@ mon arrivée prochaine. Depuis, il y a eu de nouveaux
 troubles universitaires à Pétersbourg et à Moscou: on à
 arrêter, perquisitionner. Mon ami est une noble et
 généreuse nature: il a dû être arrêté, condamné peut-être;
-on a saisir chez lui ma lettre, et, dans cette lettre purement amicale, sans contenu politique, découvrir des sous-\
+on a dû saisir chez lui ma lettre, et, dans cette lettre purement amicale, sans contenu politique, découvrir des sous-\
 entendus mystérieux et compromettants: Cest la seule,
 
 [p. 67] explication que je puisse conceyoir de la mesure prise
 contre moi.
 Vers dix heures du soir, je quitte un moment ma cabine
 pour regarder briller dans la nuit les lumières de Vladixostock. Accoudé sur le bastingage, tout près de ma porte,
-mon policier surveilie toujours...
+mon policier surveille toujours...
 Il fait très froid; une fine pluie glaciale, que le vent jette
-par paqueis, rend le pont intenable. Les grands Coréens,
+par paquets, rend le pont intenable. Les grands Coréens,
 qui déchargént des sacs de farine, grelottent dans leurs
 vêtements blancs sales.
 Chassé du pont par le mauvais temps, je passe la journée
@@ -1800,7 +1787,7 @@ pages socialistes de Monsieur Bergeret à Paris mériteraient
 l'honneur d'être jugées dangereuses par les douaniers du
 tsar. Les romans de Zola sont révolutionnaires aussi: que
 de pages les douaniers auraient à arracher, ou à noircir, à
-« passer au caviar comme on dit, dans l'Assommoir ou
+« passer au caviar », comme on dit, dans l'Assommoir ou
 dans Pot-Bouille, pour rendre ces livres inoffensifs! — Je
 me pose cette question plus générale: comment la douane
 russe pourrait-elle raisonnablement laisser pénétrer en
@@ -1823,8 +1810,8 @@ l'Allemand est essentiellement doux, simple et libéral, que
 le Prussien seul est cruel, tyrannique, militariste, parce
 qu'il est par ses origines plus Russe qu'Allemand; il voyait
 dans le futur triomphe de la Social-Demokratie sur
-l'Empire le triomphe de l'esprit allemand sur l'esprit russoprussien. Un jour, après m'avoir moniré sur une carte
-VElbe, qu'il considérait comme la limite de l'esprit allemand et de l'esprit russo-prussien, il ajouta: « C'est votre
+l'Empire le triomphe de l'esprit allemand sur l'esprit russoprussien. Un jour, après m'avoir montré sur une carte
+l'Elbe, qu'il considérait comme la limite de l'esprit allemand et de l'esprit russo-prussien, il ajouta: « C'est votre
 bonheur, à vous Français, d'avoir les Grecs parmi vos
 ancêtres; c'est notre malheur à nous d'avoir les Russes
 vous devez aux Grecs quelques-unes de vos qualités charmantes; nous devons aux Russes ce qu'il y a de plus
@@ -1846,12 +1833,12 @@ marins allemands parlent simplement, calmement, de ces
 choses atroces. Moi, je ne suis pas encore blasé, l''indignation me serre la gorge.
 
 [p. 69] Toute la matinée, attente, singulièrement énervante,
-d'une décision définitive. À trois heures, le premier capitaine du port vientme rendre visite, en uniforme, l'épée au
+d'une décision définitive. À trois heures, le premier capitaine du port vient me rendre visite, en uniforme, l'épée au
 côté, les décorations sur la poitrine. C'est un homme
 charmant, plein de politesse, et même de cordialité. Il
-regrette d'avoir à m'annoncer qu'on de Pétersbourg,
+regrette d'avoir à m'annoncer qu'on a, de Pétersbourg,
 confirmé l'ordre d'expulsion. On a même interdit de me
-- laisser passer à terre, en un hôtel, les quelques jours qui
+laisser passer à terre, en un hôtel, les quelques jours qui
 doivent s'écouler avant le départ du prochain bateau.
 Plein d'une aimable indulgence, il me demande à quoi je
 dois cette aventure. « Nous avons souvent, dit-il, à refuser
@@ -1868,7 +1855,7 @@ autorisé les étudiants à se réunir quand ils veulent... » —
 Les fonctionnaires russes ont une étrange faculté d'optimisme: ils ne voient dans la situation politique de leur
 pays que ce qu'ils veulent y voir; quand un gros crime
 s'accomplit, ils savent fermer les yeux; quand s'impose un
-. acte d'indulgence inévitable, ils célèbrent la bonté du tsar.
+acte d'indulgence inévitable, ils célèbrent la bonté du tsar.
 Demain, on m'embarquera sur un bateau russe partant
 pour le Japon, le Mercure. Le capitaine du port m'emmène visiter ce bâtiment. Comme je n'ai pas sur moi assez
 d'argent pour payer mon passage, il me conduira demain
@@ -1892,7 +1879,7 @@ aux yeux clairs, des Chinois, des Japonais, des Japonaises,
 des Coréens. C'est un étrange grouillement cosmopolite, un
 prodigieux confluent de toutes les nations d'Asie. — La
 ville semble sortir de terre, tant on y bâtit de tous côtés,
-tant le sol est bouleversé, défoncé, bosselé, coupé de tranchées, semé de pavés, de pièces de boïs, de tas de sable ou
+tant le sol est bouleversé, défoncé, bosselé, coupé de tranchées, semé de pavés, de pièces de bois, de tas de sable ou
 de briques, de monceaux de rails. On a le sentiment qu'on
 voit sous ses yeux construire une future très grande ville:
 c'est une capitale naissante.
@@ -1901,38 +1888,38 @@ du port. Celui-ci m'emmène dans sa voiture, me fait visiter
 la ville, me donne toutes sortes de renseignements: très
 aimable toujours, informé et intelligent, parlant tour à tour
 français, allemand et anglais, comme aiment à faire les
-Russes cultivés. Son optimisme ofliciel s'afirme en toutce qu'il dit. Ainsi nulle part, selon lui, la situation des
-À ouvriers des docks ne serait meilleure qu'à Vladivostock
+Russes cultivés. Son optimisme ofliciel s'afirme en tout ce qu'il dit. Ainsi nulle part, selon lui, la situation des
+ouvriers des docks ne serait meilleure qu'à Vladivostock
 l''ouvrier blessé en travaillant, la famille de l'ouvrier mort
 dans un accident de travail, reçoivent des sommes considérables; tant l'État russe est paternel. Je me méfie
-peu, sachant bien par ailleurs que si ces ouvriers se mettaient en grève, on les ramènerait au travail à coups de
-fouet; sachant bien que, si ces travailleurs chinois devenaient gêénants, on n'hésiterait pas à les noyer en masse,
+un peu, sachant bien par ailleurs que si ces ouvriers se mettaient en grève, on les ramènerait au travail à coups de
+fouet; sachant bien que, si ces travailleurs chinois devenaient gênants, on n'hésiterait pas à les noyer en masse,
 — attachés deux à deux par leurs nattes, — comme on fit
 à Blagovetschensk. — L'abondance extraordinaire des uniformes militaires et policiers symbolise bien quelle tyrannie
 écrase ce malheureux pays; nulle part le joug que l'Etat
 
-impose à l'individu n'est aussi visible et sensible; ce sen_ timent finit par être insupportable et comme physiquement
+impose à l'individu n'est aussi visible et sensible; ce sentiment finit par être insupportable et comme physiquement
 douloureux: on se sent la tête lourde et le cœur serré.
 Ensemble nous allons à la Banque russo-chinoise. Bien
 que ma lettre de crédit soit en règle, on me demande
 d'abord mon passeport. Comme la police ne m'a pas rendu
 le mien, le capitaine du port doit venir expliquer l'affaire.
-Avec un bon sourire, il remarque: on ne peutaller loin, en
+Avec un bon sourire, il remarque: on ne peut aller loin, en
 Russie, sans passeport. En effet, on le demande partout: à
 l'hôtel pour vous loger, à la gare pour vous donner un
-billet. Le passeport en Russie est une admirable insti_ tution.
+billet. Le passeport en Russie est une admirable institution.
 Je prends congé de l'aimable fonctionnaire, et le remercie
 sincèrement: (Ne gardez pas un trop mauvais souvenir de
 cette aventure, dit-il; personnellement j'ai fait tout ce que
 j'ai pu... » La chaloupe me conduit au Mercure, qui doit
 partir cet après-midi. Jusqu'au départ, le policier attaché
 à ma personne reste en faction sur le quai, au pied de
-Véchelle qui conduit à bord. — Au moment où on relève
+l'échelle qui conduit à bord. — Au moment où on relève
 l'échelle, on me rend mon passeport. Mélancoliquement je
 le relis: « Au nom du peuple français, nous, consul de
 France à Yokohama, prions les officiers civils et militaires
 des pays amis ou alliés de la République française de laisser
-Enfin le bateau s'ébranle. Dans quelques jours nous
+passer librement M » Enfin le bateau s'ébranle. Dans quelques jours nous
 serons à Simonosaki. Ce Japon, que j'avais quitté à regret,
 je vais le retrouver avec délices. Quelle joie de revoir ces
 Japonais si séduisants, propres, gais, polis, d'une civilisation si achevée, d'un art si merveilleusement étrange,
@@ -1947,8 +1934,6 @@ On cause de mon expulsion dans la salle à manger du
 Mercure, en buvant du thé au citron, autour d'un vaste
 Samoyar, pendant que suivant les mouvements du navire
 
-à: AUS
-
 oscille la petite lampe qui brûle devant l'icône sainte. Les
 officiers du bord s'amusent de mon aventure sans s'en
 étonner. Un Américain célèbre la libre Amérique.—Le soir,
@@ -1956,9 +1941,9 @@ une dame s'approche de moi sur le pont et me demande si,
 après ce qui m'est arrivé, je ne suis pas dégoûté des êtres
 et des choses russes. La croyant Russe elle-même, j'essaie
 poliment d'établir une distinction entre l'État russe, qui
-est ignoble, etles individus russes, qui sont souvent d'un
+est ignoble, et les individus russes, qui sont souvent d'un
 très grand charme. Mais elle part d'un éclat de rire: « Ces
-Français! tous les mêmes: Loujours polis et pas sincères.
+Français! tous les mêmes: toujours polis et pas sincères.
 Vous pouvez bien me dire ce que vous pensez des Russes,
 à moi; je suis une Polonaise! »
 Mais le mot de la fin m'a été dit, plusieurs jours après,
@@ -1968,7 +1953,7 @@ ne pourrait pas tâcher de savoir, par notre Ministre à
 Pétersbourg, la raison du procédé discourtois dont on
 avait usé à l'égard d'un envoyé de l'Université de Paris
 muni d'une introduction officielle du Ministère des Affaires
-Étrangères de la République Francaise; il m'avait répondu
+Étrangères de la République Française; il m'avait répondu
 que je devais m'adresser à ce Ministère; (1) que lui-même
 ne pouvait rien. Puis, en me reconduisant, il ajouta sur le
 seuil de la porte: Vous savez, depuis les attentats contre
@@ -1976,16 +1961,16 @@ les tsars, on a grand peur des anarchistes en Russie. —
 Monsieur le Ministre, dis-je avec un grand salut d'adieu,
 je vous assure qu'à mon arrivée à Vladivostock je n'avais
 de bombes ni dans ma poche ni dans ma valise. —"Oh!
-j'en suis persuadé répondit Monsieur le Ministre, cherchant à corriger sa gafïe.
+j'en suis persuadé », répondit Monsieur le Ministre, cherchant à corriger sa gafïe.
 Suivant ce conseil, en rentrant en France vers le milieu
 d'août, je déposai une plainte au Ministère des Affaires étrangères.
-On me fit dire qu'on en prenait « bonne note On vient de
+On me fit dire qu'on en prenait « bonne note ». On vient de
 m'aviser qu'une enquête a été faite à Pétersbourg, et que les résultats en ont été adressés au Ministère de l'Instruction publique, où
 on me les communiquera verbalement.
 Le Gérant : CHARLES PÉGUY
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
-Félicien Challaye nous prépare un courrier du Japon.
+Imprimerie de Suresnes (E. Païen, administrateur), 9, rue au Pont. — 5841 Félicien Challaye nous prépare un courrier du Japon.
 
 René Salomé nous prépare un courrier de Belgique-
 

@@ -8,7 +8,7 @@ isAvertissement: false
 wordCount: 2524
 ---
 Le 16 juin dernier, le courrier du soir apporta
-nombre de réfugiés politiques russes la même lettre
+à nombre de réfugiés politiques russes la même lettre
 suivante, que je transcris textuellement en respectant
 l'orthographe de l'original
 Paris, le 15 juin 1901
@@ -72,11 +72,11 @@ Hier je me suis adressé. à vous par une lettre anonyme, aujourd'hui je vous é
 Certes, je cherche quelque profit, mais je pense que les
 avantages que je suis en mesure d'offrir en échange,
 
-quatorzième cahier de la deuxième série
 [p. 4] seront très considérables. C'est pourquoi j'espère que
 vous daignerez répondre à la présente lettre. Mon
 adresse: 15, rue Gassendi., Le
 Votre serviteur,
+N. Paouli 4/iv
 La « dénonciation » était trop grotesque. Paouli est
 dans le mouvement révolutionnaire depuis plus de vingt
 ans. Il fut membre du glorieux partit Narodnaïa Volia »
@@ -84,9 +84,9 @@ dont la lutte titanique avec le tsarisme attirait l'attention et l'admiration du
 militants de ce parti, Paouli ne fut pas un faible. Envoyé
 la première fois en Sibérie, il s''évada, non pas pour
 aller chercher du repos à l'étranger, mais pour continuer
-la lutte à laquelle il consacré sa vie. De nouveau
+la lutte à laquelle il a consacré sa vie. De nouveau
 arrêté, il fut de nouveau envoyé, après deux années de.
-détention préventive, en Sibérie. ILréussit encore une
+détention préventive, en Sibérie. Il réussit encore une
 fois à échapper à la surveillance de-ses geôliers, et ce
 fut encore pour combattre les bourreaux du peuple
 russe. Arrêté pour la troisième fois et envoyé denou
@@ -99,7 +99,7 @@ Très honoré citoyen Jaurès,
 Je m'adresse à vous par la voie de la presse parce qu'il
 faut que vous expliquiez publiquement devant les [p. 5] socialistes du monde entier, votre conduite et celle de votre
 Parti à l'égard du Parti socialiste russe.
-gouvernement dont fait partie M. Millerand, membre
+Le gouvernement dont fait partie M. Millerand, membre
 « en congé » de votre parti, vient de commettre une nouvelle infamie: sur l'instigation de la police russe, on vient
 d'arrêter et d'expulser notre excellent ami, Nicolas Paouli.
 Paouli est un révolutionnaire. Agé aujourd'hui de quarante-deux ans, il a consacré déjà plus de vingt ans — dont
@@ -122,14 +122,13 @@ Paris, le nommé Ratchkovsky, que M. Millerand reçoit si
 souvent à table, — triste nécessité de l'application de la
 théorie de la collaboration des classes.
 Bien plus, on a opéré une perquisition chez Paouli et on
-a saisi tous ses papiers et toutes ses lettres qui, certaine- à
-ment, seront livrés à la police russe. Il y aura donc des
+a saisi tous ses papiers et toutes ses lettres qui, certainement, seront livrés à la police russe. Il y aura donc des
 victimes en Russie qui seront emprisonnées, jetées dans
 les forteresses de Pierre et Paul, de Schliesselburg, envoyées
 en Sibérie.
 Ce n'est là qu'un premier essai. S'il réussit, on continuera.
 Mais vous pouvez prévenir votre ami, le socialiste « en
-congé que ses agents ne trouveront rien chez nous: nous
+congé », que ses agents ne trouveront rien chez nous: nous
 ce avons tous passé la soirée d'hier à brûler nos papiers et les
 lettres de nos amis et de nos parents, ne voulant pas que
 des sales mains policières puissent souiller ce qui nous est
@@ -137,7 +136,7 @@ des sales mains policières puissent souiller ce qui nous est
 
 quatorzième cahier de la deuxième série
 [p. 6] Ce n'est pas la première infamie que M. Millerand commet à l'égard de notre parti. Lorsque le tsar est venu
-Paris, Pierre Lavroff envoya un article à La Petite République, où il disait en termes modérés au prolétariat français
+à Paris, Pierre Lavroff envoya un article à La Petite République, où il disait en termes modérés au prolétariat français
 si aveuglé par le chauvinisme, ce que sont les tsars pour
 le peuple russe. M. Millerand, alors rédacteur en chef de la
 Petite République, refusa d'insérer l'article et alla, avec
@@ -156,13 +155,13 @@ lui en courtisan consommé. Puis, au moment des récents
 massacres de Pétersbourg, de Moscou et de Kharkoff, lorsque tous en Europe, je ne dis pas socialistes et révolutionnaires, mais tout simplement honnêtes et progressistes,
 frémissaient d'indignation contre les procédés barbares du
 gouvernement barbare, lorsque des milliers et des milliers
-de nos eamärades gisaient en prison, lorsqu'on supprimait
+de nos camarades gisaient en prison, lorsqu'on supprimait
 nos revues et nos journaux, lorsque nous concentrions tous
 nos efforts dans la lutte suprême, c'est à ce moment que
 M. Millerand acceptait de nos bourreaux une décoration,
 quelque Sainte-Anne ou Saint-Stanislas. Et le coup était
 d'autant plus terrible que les journaux réactionnaires soulignaïent ce fait. Ah! citoyen Jaurès, quel dégoût inspira
-cetté lächeté de votre ami et camarade, membre de votre
+cette lâcheté de votre ami et camarade, membre de votre
 parti, non seulement à nous autres révolutionnaires, mais
 même à nos libéraux les plus timides!
 Mais jusqu'ici M. Millerand ne se solidarisait que [p. 7] moralement avec le tsarisme. Or, en arrétant Paouli, en lexpulsant, en saisissant ses papiers pour les livrer à la police
@@ -179,7 +178,7 @@ Petite République ne souflle jamais mot sur les décorations
 que le « citoyen ministre » accepte des mains de tous les
 tyrans. M. Millerand remplit une haute mission historique,
 
-. « a fait faire un grand pas en avant au socialisme — y
+« fait faire un grand pas en avant au socialisme », — y
 a-t-il lieu de s'arrêter à ces faits, tristes il est vrai, pénibles
 même, mais, somme toute, si anodins?
 
@@ -198,7 +197,7 @@ entier sont- avec eux dans leur lutte contre le tsarisme,
 
 qu'en luttant contre lui ils luttent non seulement pour la
 
-liberté du peuple russe, mais pour le socialisme international, qu'ils remplissent done une mission, pour ainsi dire,
+liberté du peuple russe, mais pour le socialisme international, qu'ils remplissent donc une mission, pour ainsi dire,
 
 internationale. D'autre part on leur disait qu'en France le
 
@@ -211,8 +210,7 @@ livre à la police russe des papiers trouvés à leur domicile.
 Que devons-nous leur dire? Que les socialistes français,
 pour obtenir quelques réformes, oh! combien problématiques! doivent participer dans un gouvernement qui devient
 
-quatorzième cahier de la deuxième série
-[p. 8] un agent du tsarisme dans sa lutte contre notre parti? Que a
+[p. 8] un agent du tsarisme dans sa lutte contre notre parti? Que
 l'internationalisme est un vain mot?
 Nous sommes donc obligés de repousser toute solidarité
 avec le ministre socialiste et, puisque son parti ne veut pas
@@ -224,8 +222,7 @@ telles infamies à l'égard de notre parti, ne peuvent pas être
 nos amis.
 Vous rappelez-vous, citoyen Jaurès, le discours que prononça Guesde au congrès de Paris, contre la nouvelle
 méthode? « Vous représentez-vous, disait-il, un Millerand
-anglais, un Millerand italien, un Millerand allemand s'ajou- à
-tant au Millerand français et engageant les prolétaires, les
+anglais, un Millerand italien, un Millerand allemand s'ajoutant au Millerand français et engageant les prolétaires, les
 uns contre les autres? Que resterait-il, je vous le
 demande, camarades, de la solidarité internationale
 ouvrière? Le jour où le cas Millerand serait devenu un fait
@@ -239,13 +236,12 @@ nous, mais aussi à l'égard d'autres partis étrangers.
 Il y a cinq ans, on ne connaissait à l'étranger que le Parti
 ouvrier français et le Parti socialiste révolutionnaire. Puis
 votre attitude brillante et révolutionnaire dans l'affaire
-Dreyfus, et la tactique erronée des vieilles organisationsa
-produit un changement d'opinion. On vous admirait et esti- ".
-mait profondément. Mais votre persistance à soutenir Millerand, malgré toutes ses fautes et toutes ses trahisons,
+Dreyfus, et la tactique erronée des vieilles organisations a
+produit un changement d'opinion. On vous admirait et estimait profondément. Mais votre persistance à soutenir Millerand, malgré toutes ses fautes et toutes ses trahisons,
 ouvre peu à peu les yeux des socialistes du monde entier
 sur le véritable sens de votre méthode nouvelle. Bientôt il
 
-- n'y aura plus un seul socialiste pour soutenir votre politique.
+n'y aura plus un seul socialiste pour soutenir votre politique.
 Un membre du Parti Ouvrier Démocrate-Socialiste.
 
 de Russie
@@ -266,7 +262,7 @@ odieux commis contre leur camarade
 Déclarent qu'ils connaissent Paouli de longue date
 comme un homme d'une honorabilité au-dessus de tout
 soupçon et comme un socialiste révolutionnaire toujours
-- dévoué à ses idées, pour lesquelles il a souffert vingt
+dévoué à ses idées, pour lesquelles il a souffert vingt
 années de prison et de déportation en Sibérie;
 
 Espèrent que tous les socialistes, ainsi que les honnêtes gens de tous les partis, se joindront à leur protestation indignée et demanderont avec eux justice complète pour Paouli.
@@ -280,7 +276,7 @@ série les premiers éléments d'un dossier du récent mouvement pour la libert�
 
 Nous renvoyons au treizième cahier de cette série
 pour tous renseignements sur la librairie des cahiers.
-Abonnements gratuits. — C'est trente et non cinquante francs par mois que les Journaux pour tousnous
+Abonnements gratuits. — C'est trente et non cinquante francs par mois que les Journaux pour tous nous
 donnaient pour nos abonnements gratuits.
 Vacances. — Définitivement c'est à peu près du.
 samedi 3 août au lundi 16 septembre que nous demandons qu'on nous laisse des vacances devenues indispensables.

@@ -9,7 +9,11 @@ wordCount: 4999
 ---
 Citoyennes et citoyens,
 
-[p. 55] En annonçant une conférence sur le Théâtre
+[p. 55] LE THÉÂTRE SOCIAL
+
+Citoyennes et citoyens,
+
+En annonçant une conférence sur le Théâtre
 Social, je me suis servi d'une expression un peu
 trop générale et un peu vague, car le théâtre est
 toujours nécessairement social en ce sens qu'il est
@@ -34,12 +38,12 @@ mais de véritables drames humains, dans lesquels
 les principes et les forces de la société nouvelle seront le ressort même du drame, ce jour-là, citoyens,
 la Révolution sociale sera bien près de s'accomplir;
 car le théâtre n'est pas et par sa constitution ne
-peut pas être une force d'avant-garde, ilne proclame
+peut pas être une force d'avant-garde, il ne proclame
 les idées que bien longtemps après qu'elles ont été
 proclamées ailleurs, dans le livre; et il ne proclame
 les idées que lorsqu'elles sont arrivées déjà par le
 livre, par la parole, par le roman, par la science
-un degré de maturité sociale où ces idées s'imposent
+à un degré de maturité sociale où ces idées s'imposent
 au vaste public.
 Et pourquoi en est-il ainsi? Pourquoi le théâtre
 est-il destiné beaucoup moins à inaugurer des idées
@@ -47,8 +51,7 @@ nouvelles qu'à constater la croissance et annoncer
 pour ainsi dire le triomphe prochain d'idées dont
 le succès a déjà été préparé ailleurs? — Pourquoi?
 Mais d'abord parce que les pouvoirs dirigeants, les
-sociétés s'effraient beaucoup plus des idées nou- À
-velles portées à la scène que des idées nouvelles
+sociétés s'effraient beaucoup plus des idées nouvelles portées à la scène que des idées nouvelles
 propagées par le livre. Les idées nouvelles portées
 à la scène, les revendications des classes souffrantes
 et montantes portées sur le théâtre, ce n'est plus
@@ -56,12 +59,12 @@ seulement l'idée nouvelle allant trouver l'individu
 
 [p. 57] dans le recueillement de la lecture solitaire; c'est le
 prolétaire, c'est l'exploité, c'est l'écrasé se dressant
-tous son affranchissement. (Applaudissements)
+en quelque sorte en chair et en os et réclamant de tous son affranchissement. (Applaudissements)
 
 C'est cela qui de tout temps a effrayé les dirigeants, et voilà pourquoi les idées nouvelles, les
 idées révolutionnaires ne montent sur la scène que
 lorsqu'elles ont déjà gravi pour ainsi dire, degré
-degré, la domination des esprits; voilà pourquoi si,
+à degré, la domination des esprits; voilà pourquoi si,
 comme il est à présumer par bien des symptômes,
 le théâtre social est destiné à s'affirmer bientôt, ce
 sera là un symptôme excellent du progrès de nos
@@ -84,7 +87,7 @@ obligée de s'appliquer à elle-même. C'est là ce que
 nous constatons partiellement, incomplètement,
 avec Dumas fils; d'une façon plus hardie et plus
 étendue, avec Ibsen; — et enfin, nous entrons avec
-les œuvres dramaliques de Hauptmann, Avant
+les œuvres dramatiques de Hauptmann, Avant
 l'Aurore, les Tisserands, avec des œuvres dans le
 sens de celle de Marsolleau, avec le Germinal interdit de Zola... (Applaudissements. — Cris de
 Vive Zola!) nous entrons dans la période où ce
@@ -92,7 +95,7 @@ n'est plus la société bourgeoise qui se critique timidement elle-même, où c'
 masse ouvrière qui commence à monter sur la,
 scène.
 
-Je disais que dans deuxième moitié du siècle
+Je disais que dans la deuxième moitié du siècle
 dernier, le théâtre avait contribué à l'avènement, à
 la préparation de la société bourgeoise, mais, il
 faut bien le dire, avec une étrange timidité; dans la
@@ -108,7 +111,7 @@ travail. Il y avait aussi une sourde poussée de colère et de révolte chez ces
 des siècles, mais qui commençaient à entrevoir la
 possibilité de secouer le joug féodal. Eh bien, de
 tout cela, il y a un écho dans le théâtre du temps
-dans Diderot, dans Beaumarchaiïis, dans Schiller,
+dans Diderot, dans Beaumarchais, dans Schiller,
 mais un écho assourdi et affaibli, puisque, encore
 une fois, le pouvoir étouffait les vibrations de la
 pensée révolutionnaire quand elle voulait se produire au théâtre.
@@ -132,7 +135,7 @@ J'ai, dit-il, le goût des choses utiles, et, si je le fais
 passer en eux, des façades, des places publiques les
 toucheront moins qu'un amas de fumier sur lequel ils
 verront jouer des enfants tout nus, tandis qu'une paysanne assise sur le seuil de sa chaumière en tiendra un
-plüs jeune attaché à sa mamelle et que des hommes
+plus jeune attaché à sa mamelle et que des hommes
 basanés s'occuperont en cent manières diverses de la
 subsistance commune.
 
@@ -170,13 +173,12 @@ lequel les enfants nus sont couchés... Mais non, il
 vient simplement paraître une minute, et pourquoi?
 — Pour offrir au bourgeois qui est là de payer le
 fermage d'une terre plus cher que le paysan qui
-l'occupe déja. Et le paysan ne reparaît plus, et
+l'occupe déjà. Et le paysan ne reparaît plus, et
 Diderot ne lui donne plus la parole parce que ce cri
 et cette parole, tombant du haut de la scène, auraient
 communiqué à la société un ébranlement révolutionnaire que les puissances dirigeantes ne permettent pas.
 
-Et voyez dans l'œuvre de Beaumarchaïs, si éblouis-.
-sante, si étincelante qu'elle soit: quelle disproportion avec l'énorme mouvement révolutionnaire qui
+Et voyez dans l'œuvre de Beaumarchaïs, si éblouissante, si étincelante qu'elle soit: quelle disproportion avec l'énorme mouvement révolutionnaire qui
 se préparait. Eh oui, Figaro critique les choix des
 
 [p. 62] dirigeants, les choix qu'ils font de leurs fonctionnaires: Il fallait un calculateur, ce fut un danseur
@@ -189,7 +191,7 @@ se produisait !
 J'ai donc le droit de dire que le théâtre ne peut
 que traduire imparfaitement, insuffisamment, le
 vaste mouvement social des sociétés en transformation; et c'est une raison de plus, lorsque commencent à apparaître les signes d'un drame nouveau
-tendance socialiste, pour que nous disions: il faut
+à tendance socialiste, pour que nous disions: il faut
 qu'il y ait une bien forte maturité de l'idée nouvelle,
 pour qu'elle commence à prendre la forme théâtrale.
 
@@ -202,7 +204,7 @@ manifestation de ce qu'on peut appeler la pensée
 anarchiste bourgeoise.
 
 Vous savez, citoyens, ce qu'est le drame de Schiller: le fils d'un bourgeois, faisant ses études
-Leipzig, a fait des dettes; mais ila le cœur généreux
+à Leipzig, a fait des dettes; mais il a le cœur généreux
 
 [p. 63] et noble; son père lui aurait pardonné s'il n'y avait
 pas, à côté du père, un autre fils qui envenime ses
@@ -217,12 +219,12 @@ association de brigands qui réalisent la justice,
 qui ne frappent que les coupables, le seigneur qui
 exploite ses vassaux, l'avocat qui, par des subterfuges, a fait perdre la cause de celui qui avait raison.
 Bref, c'est une société de brigands bourgeois qui
-pratiquent des exécutions conire le vieux monde
+pratiquent des exécutions contre le vieux monde
 princier et féodal, au nom des principes d'une justice nouvelle. Ah! certainement, Schiller se garde
 bien d'approuver jusqu'au bout cette tentative, et,
 à la fin, de désastre en désastre et de déception en
 déception, le jeune révolté va se livrer lui-même
-la justice; mais c'est tout de même un signe bien
+à la justice; mais c'est tout de même un signe bien
 saisissant du mystérieux travail qui se faisait alors
 dans les esprits, de la fermentation révolutionnaire
 de la jeune bourgeoisie allemande, qu'elle ait pu
@@ -273,7 +275,7 @@ foncièrement un conservateur de la société bourgeoise. (Vif mouvement d'appro
 Eh bien, Dumas n'attaque jamais la famille ainsi
 constituée, parce qu'il n'attaque jamais la propriété
 individuelle et capitaliste qui en est la base; mais il
-ne peut pas méconpaître que cette constitution de
+ne peut pas méconnaître que cette constitution de
 la famille réglée par le Code civil, que cette propriété individuelle se heurte bien souvent aux affections, aux sentiments les plus naturels et les plus
 profonds de l'humanité; il ne peut pas méconnaître
 
@@ -281,12 +283,10 @@ profonds de l'humanité; il ne peut pas méconnaître
 une noblesse d'âme qui devrait lui permettre de
 reprendre sa place dans les cadres de la société régulière, si les rigueurs de la propriété ne le lui
 interdisaient; et il ne peut pas méconnaître, non
-plus, de quelle souffrance est accablé l'enfant natu-
-
-_rel; ilne peut pas méconnaître, non plus, combien de fois la perpétuité, l'ancienne perpétuité
+plus, de quelle souffrance est accablé l'enfant naturel; il ne peut pas méconnaître, non plus, combien de fois la perpétuité, l'ancienne perpétuité
 du mariage avant le divorce, faisait obstacle à la
 loyauté, à la sincérité des sentiments naturels. Et
-de ses œuvres, pas en toutes, a plaidé pour la femme
+voilà pourquoi Dumas a plaidé, en quelques-unes de ses œuvres, pas en toutes, a plaidé pour la femme
 tombée; voilà pourquoi il a plaidé en faveur du
 divorce; voilà pourquoi il a plaidé pour l'enfant
 naturel; mais ce n'était pas une œuvre foncièrement
@@ -374,7 +374,7 @@ pourtant, dans la démocratie socialiste allemande,
 et aussi dans notre conscience socialiste à nous, les
 deux tendances se concilient et nous sommes prêts
 à critiquer, à dénoncer les abus de la vieille société
-capitaliste — avec la force que nous donne la elasse
+capitaliste — avec la force que nous donne la classe
 prolétarienne organisée, d'un côté, — avec la force
 que nous donne la puissance de la vérité, protestant contre une société qui fausse tout, qui distribue
 partout le mensonge et l'erreur... qui glisse sous
@@ -410,12 +410,12 @@ faire une besogne de tromperie, de lancer à la mer
 un navire dont on sait que le fond de cale est pourri
 et ne peut être réparé à temps et ce contremaître
 dit à son patron: Ne me chasse pas; de quoi veuxtu, si tu me chasses, que vivent les miens? Et ils
-me diront: c'estta faute... — Et il n'y a pas une
+me diront: c'est ta faute... — Et il n'y a pas une
 minute chez cet homme la pensée qu'il pourra trouver secours dans la détresse ou le combat à côté
 d'autres ouvriers, comme lui exploités. Ibsen ignore
 
 [p. 71] la marche, la constitution d'un prolétariat qui s'organise et qui sera le véritable outil, non seulement,
-je l'ai dit, de révolution, mais de vérité, eten somme
+je l'ai dit, de révolution, mais de vérité, et en somme
 dans Ibsen, si hardie que paraisse une partie de son
 œuvre, c'est encore la société bourgeoise qui se critique elle-même.
 
@@ -443,7 +443,7 @@ tisserands d'il y a un demi-siècle; il a peint les
 grandes grèves de Silésie de 1840 et 1855, grèves
 dans lesquelles les tisseurs n'ont pas une seule idée
 socialiste, pas une seule idée d'organisation. C'est
-seulement la bête humaïne surmenée qui se redresse
+seulement la bête humaine surmenée qui se redresse
 pour ainsi dire par le ressort instinctif de ses reins,
 parce qu'elle sent que le fardeau va les briser; c'est
 la révolte élémentaire, instinctive, de la bête accablée qui se relève en un dernier sursaut, — ce n'est
@@ -481,7 +481,7 @@ organisé, essaient de créer une petite colonie
 d'hommes libres et solidaires; je trouve cela très
 intéressant; je trouve que c'est un des symptômes
 de l'effervescence sociale qui commence à se manifester au théâtre; mais je ne puis pas dire que ce
-soit une aflirmation scénique du prolétariat organisé comme classe révolutionnaire.
+soit une affirmation scénique du prolétariat organisé comme classe révolutionnaire.
 
 Mais, remarquez, citoyens et camarades, qu'en
 ce sens l'œuvre de Descaves, l'œuvre de Mirbeau
@@ -495,9 +495,9 @@ des conclusions révolutionnaires.
 Ce qui me frappe, c'est qu'aujourd'hui les créateurs du théâtre, dans la critique qu'ils appliquent
 à la société bourgeoise, vont plus hardiment, plus
 profondément, plus cruellement jusqu'au fond même
-du mensonge. C'est ainsi par exemple que la criti- À
-que faite des lois de l'Église et de la famille est
-beaucoup plus âpre, plus profonde, plus dissolvanie,
+du mensonge. C'est ainsi par exemple que la critique
+faite des lois de l'Église et de la famille est
+beaucoup plus âpre, plus profonde, plus dissolvante,
 plus révolutionnaire dans l'œuvre de Paul Hervieu
 que dans celle d'Alexandre Dumas, et c'est ainsi
 que la simple étude des faits en apparence impartiale et objective que Brieux dans la Robe Rouge
@@ -516,7 +516,7 @@ renouvellement socialiste du théâtre, et c'est ainsi
 que par une poussée simultanée de toutes les forces,
 par le progrès de la classe ouvrière organisée, par
 l'orientation nouvelle de l'art, c'est ainsi que peu
-peu tout converge vers la société nouvelle et c'est là
+à peu tout converge vers la société nouvelle et c'est là
 notre force, camarades et amis, que malgré la division de la société en classes, notre idéal aujourd'hui
 soit si puissant, si vrai, si beau, qu'il réponde si
 pleinement à l'évolution économique et aux besoins
@@ -551,7 +551,7 @@ n'aura plus besoin de traduire sur la scène, sur les
 planches, les conflits ou les rêves de sa propre vie;
 jusqu'au jour où tous les hommes seront assez
 libres, assez éduqués, assez conscients pour être
-la fois les spectateurs et les acteurs du grand drame
+à la fois les spectateurs et les acteurs du grand drame
 social et humain, où tous les hommes vivront une
 vie assez libérale et assez noble pour que parfois ils
 puissent s'arrêter à regarder la marche de l'humanité en travail et se réjouir de cette marche harmonieuse, comme de la plus belle des œuvres d'art, —

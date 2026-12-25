@@ -230,7 +230,7 @@ Ce visiteur, c'est un gardien de la paix.
 
 Un gardien de la paix — de la paix! Longue capote grise à la jupe relevée à l'avant, képi à bande blanche, revolver d'ordonnance dans une gaine de cuir jaune au côté... Le revolver, il a le droit de le sortir de sa gaine, de le braquer sur le passant suspect, sur l'insurgé que l'on dénonce, sur la pétroleuse — l'horrible légende fait chaque jour ses victimes — et de leur trouer le crâne sans plus de façon.
 
-Le gardien de la paix s'assied. Il a été sergent de ville sous l'Empire. Camarade de régiment du parent [p. 300] à qiii je viens demander asile. Il boit à petits coups la tasse de café qui lui a été offerte.
+Le gardien de la paix s'assied. Il a été sergent de ville sous l'Empire. Camarade de régiment du parent [p. 300] qiii je viens demander asile. Il boit à petits coups la tasse de café qui lui a été offerte.
 
 — Bien content que tout cela finisse, raconte-t-il. On n'a plus une minute à soi... Je suis à la mairie, rue Drouot. A tout instant, ce sont des gens qu'on amène... Il faut surveiller tout ce monde avant qu'on ne les joigne à un convoi de prisonniers pour Versailles.,.
 

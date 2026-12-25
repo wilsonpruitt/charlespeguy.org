@@ -30,14 +30,13 @@ Les connaissances utiles à la vie ne sont pas seulement celles des métiers et 
 chacun d'interroger la nature qui nous a formés et
 la société dans laquelle nous vivons. Quel que soit
 notre état parmi nos semblables, nous sommes
-avant tout des hommes nous avons grand intérêt
+avant tout des hommes et nous avons grand intérêt
 à connaître les conditions nécessaires à la vie humaine. Nous dépendons de la terre et de la société,
 et c'est en recherchant les causes de cette dépendance que nous pourrons imaginer les moyens de
 la rendre plus facile et plus douce. C'est parce que
 les découvertes des grandes lois physiques qui régissent les mondes ont été lentes, tardives, longtemps renfermées dans un petit nombre d''intelligences, qu'une morale barbare, fondée sur une
 fausse interprétation des phénomènes de la nature,
-a pu s'imposer à la masse des hommes et les sou-.
-mettre à des pratiques imbéciles et cruelles.
+a pu s'imposer à la masse des hommes et les soumettre à des pratiques imbéciles et cruelles.
 Croyez-vous, par exemple, citoyens, que, si les
 savants avaient connu plus tôt la vraie situation du
 globe terrestre tournant en compagnie de quelques
@@ -50,7 +49,6 @@ avaient eu cette juste idée de l'univers et y avaient
 suffisamment attaché leur pensée, il eût été possible
 de les effrayer en leur faisant croire qu'il y a sous
 terre un enfer et des diables? C'est la science
-dit tu
 
 qui
 nous affranchit de ces grossières imaginations et de
@@ -71,7 +69,7 @@ de l'évolution de notre race.
 La connaissance des progrès accomplis vous permettra de pressentir, de solliciter les progrès futurs.
 Peut-être voudrez-vous vous tenir de préférence
 dans des temps voisins du nôtre et rechercher dans
-un passé récent l'origine de l'état actuel de la société. encore, surtout l'étude vous sera d'un
+un passé récent l'origine de l'état actuel de la société. Là encore, là surtout l'étude vous sera d'un
 
 grand profit. En recherchant comment s'est formée
 et accrue la force capitaliste, vous jugerez mieux
@@ -88,15 +86,15 @@ soumet à aucune puissance étrangère. Est-ce à dire
 que vous poursuivrez vos recherches sans direction
 ni but déterminé? Non. Vous entreprenez une
 œuvre vaste mais définie, immense mais précise.
-Vous vous proposez travailler mutuellement
-développer votre être intellectuel et moral, à vous
+Vous vous proposez de travailler mutuellement
+à développer votre être intellectuel et moral, à vous
 rendre plus sûrs de vous-mêmes et plus conscients
 de vos forces par une connaissance plus exacte des
 nécessités de la vie sur la planète et des conditions
 particulières où chacun se trouve dans la société
 actuelle. Votre association est constituée pour vous
 solliciter les uns les autres à penser et à réfléchir
-la place des privilégiés qui ne s'en donnent plus la
+à la place des privilégiés qui ne s'en donnent plus la
 peine et pour vous assurer ainsi une part dans l'élaboration d'un ordre de choses nouveau et meilleur,
 puisque, malgré les coups de force, c'est la pensée qui
 conduit le monde, comme la boussole dans la tempête montre encore la route aux navires.
@@ -121,7 +119,7 @@ et qu'il y a des mérites spéciaux attachés à la privation volontaire. Quelle
 aux peuples qu'il faut souffrir en ce monde pour
 être heureux dans l'autre qu'on a obtenu d'eux une
 pitoyable résignation à toutes les oppressions et
-toutes les iniquités. N'écoutons pas les prêtres qui
+à toutes les iniquités. N'écoutons pas les prêtres qui
 enseignent que la souffrance est excellente. C'est la
 joie qui est bonne!
 
@@ -147,7 +145,7 @@ qui les protégeait dans leur folie, ils viennent de
 lui porter un coup mortel. Nous les avons vus
 triompher dans le mensonge, aspirer à la plus brutale des tyrannies, souffler dans les rues la guerre
 civile et la haine du genre humain.
-vous, citoyens, à vous, travailleurs, de hausser
+A vous, citoyens, à vous, travailleurs, de hausser
 vos esprits et vos cœurs, et de vous rendre capables,
 par l'étude et la réflexion, de préparer l'avènement
 de la justice sociale et de la paix universelle.
@@ -157,7 +155,7 @@ suivant
 
 C'était le premier jour de l'an. Par les rues blondes d'une boue fraîche, entre deux averses, M. Bergeret et sa fille Pauline allaient porter leurs souhaits
 à une tante maternelle qui vivait encore, mais pour
-elle seule et peu, et qui habitait dansla rue Rousselet un petit logis de béguine, sur un potager, dans
+elle seule et peu, et qui habitait dans la rue Rousselet un petit logis de béguine, sur un potager, dans
 le son des cloches conventuelles. Pauline était
 joyeuse sans raison et seulement parce que ces
 jours de fête, qui marquent le cours du temps, lui
@@ -173,7 +171,7 @@ reposoirs, faisaient l'ornement de cette fête sociale.
 Ils étaient tous venus parer les quartiers bourgeois,
 nos pauvres, truands, cagoux, piètres et malingreux,
 callots et sabouleux, francs-mitoux, drilles, courtauts
-de boutanche. Mais, subissant l'effacementuniversel
+de boutanche. Mais, subissant l'effacement universel
 
 [p. 8] des caractères, et se conformant à la médiocrité
 générale des mœurs, ils n'étalaient pas, comme aux
@@ -201,7 +199,7 @@ la fait. J'ai mal agi.
 — Tu ne le crois pas, répondit M. Bergeret, parce
 [p. 9] que tu n'as pas de philosophie et que tu ne sais pas
 tirer d'une action innocente et méprisable en apparence les conséquences infinies qu'elle porte en elle.
-plaint son maigre cou sans linge, ses genoux que
+Ce Clopinel m'a induit en aumône. Je n'ai pu résister à l'importunité de sa voix de complainte. J'ai plaint son maigre cou sans linge, ses genoux que
 le pantalon, tendu par un trop long usage, rend
 tristement pareils aux genoux d'un chameau, ses
 pieds au bout desquels les souliers vont le bec ouvert comme un couple de canards. Séducteur!
@@ -254,7 +252,7 @@ charité humaine, c'est le concours de tous dans la
 production et le partage des fruits. » Elle est justice; elle est amour, et les pauvres y
 sont plus habiles que les riches. Quels riches exercèrent jamais aussi pleinement qu'Épictète ou que
 Benoît Malon la charité du genre humain? La charité véritable, c'est le don des œuvres de chacun
-tous, c'est la belle bonté, c'est le geste harmonieux
+à tous, c'est la belle bonté, c'est le geste harmonieux
 de l'âme qui se penche comme un vase plein de
 nard précieux et qui se répand en bienfaits, c'est
 Michel-Ange peignant la chapelle Sixtine ou les
@@ -268,7 +266,7 @@ le donateur autant que la communauté.
 — Mais, objecta Pauline, tu ne pouvais pas
 donner de l'amour et de la beauté à Clopinel. Tu
 lui as donné ce qui lui était le plus convenable.
-[p. 12] — Ilest vrai que Clopinel est devenu une brute.
+— Il [p. 12] est vrai que Clopinel est devenu une brute.
 
 De tous les biens qui peuvent flatter un homme, il
 
@@ -322,12 +320,11 @@ nouvelle, où chacun recevrait le prix de son travail.
 — Est-ce que cela ne sera pas fait bientôt? demanda Pauline avec candeur.
 
 [p. 14] Et M. Bergeret répondit, non sans douceur ni
-— Ne me demande pas de prophétiser, mon enfant. Ce n'est pas sans raison que les anciens ont
+tristesse: — Ne me demande pas de prophétiser, mon enfant. Ce n'est pas sans raison que les anciens ont
 considéré le pouvoir de percer l'avenir comme
 le don le plus funeste que puisse recevoir un
 homme. S'il nous était possible de voir ce qui
-viendra, nous n'aurions plus qu'à mourir, et peutêtre tomberions-nous foudroyés de douleur ou d'é-
-pouvante. L'avenir, il y faut travailler comme les
+viendra, nous n'aurions plus qu'à mourir, et peutêtre tomberions-nous foudroyés de douleur ou d'épouvante. L'avenir, il y faut travailler comme les
 tisseurs de haute lice travaillent à leurs tapisseries,
 sans le voir.
 
@@ -364,7 +361,7 @@ Il est vrai qu'il a des joies. Il lui est délicieux
 sans doute d'avaler le vitriol de l'assommoir. Il
 disparaîtra avec le dernier mastroquet. Il n'y aura
 plus de marchands de vin dans ma république. Il
-n'y aura plus d'acheteurs ni de vendeurs. Iln'y aura
+n'y aura plus d'acheteurs ni de vendeurs. Il n'y aura
 plus de riches ni de pauvres. Et chacun jouira des
 fruits de son travail.
 
@@ -387,12 +384,11 @@ inévitables, à ces maux à la fois vulgaires et augustes
 qui résultent de la condition humaine ne s'ajouteront plus les maux artificiels qui résultent de notre
 condition sociale. Les hommes ne seront plus déformés par un travail inique dont ils meurent plutôt
 qu'ils ne vivent. L'esclave sortira de l'ergastule et
-l'usine ne dévorera plus les corps par millions. » Cette délivrance, je l'attends dela machine ellemême. La machine qui a broyé tant d'hommes
+l'usine ne dévorera plus les corps par millions. » Cette délivrance, je l'attends de la machine ellemême. La machine qui a broyé tant d'hommes
 viendra en aide doucement, généreusement à la
 tendre chair humaine. La machine, d'abord cruelle
 et dure, deviendra bonne, favorable, amie. Comment changera-t-elle d'âme? Écoute. L'étincelle qui
-jaillit de la bouteille de Leyde, la petite étoile sub-.
-tile qui se révéla, dans le siècle dernier, au physicien émerveillé, accomplira ce prodige. L'Inconnue
+jaillit de la bouteille de Leyde, la petite étoile subtile qui se révéla, dans le siècle dernier, au physicien émerveillé, accomplira ce prodige. L'Inconnue
 qui s'est laissé vaincre sans se laisser connaître, la
 
 [p. 17] force mystérieuse et captive, l'insaisissable saisie
@@ -400,14 +396,14 @@ par nos mains, la foudre docile, mise en bouteille et
 dévidée sur les innombrables fils qui couvrent la
 terre de leur réseau, l'électricité portera sa force, son
 aide, partout où il faudra, dans les maisons, dans
-les chambres, au foyer où le père et la mère etles enfants ne seront plus séparés. Ce n'est point un rêve.
+les chambres, au foyer où le père et la mère et les enfants ne seront plus séparés. Ce n'est point un rêve.
 Il y a déjà des moteurs à domicile, il y a déjà des
-maisons, à Paris, où eette force bienfaisante est
+maisons, à Paris, où cette force bienfaisante est
 distribuée. Ce n'est plus la machine farouche qui
-broiïe dans l'usine les chairs et les âmes. Elle est
+broie dans l'usine les chairs et les âmes. Elle est
 devenue domestique, intime et familière. Mais ce
 n'est rien, non ce n'est rien que les poulies, les engrenages, les bielles, les manivelles, les glissières,
-les volants s'humanisent, siles hommes gardent une
+les volants s'humanisent, si les hommes gardent une
 àme de fer. » Nous attendons, nous appelons un changement
 plus merveilleux encore. Un jour viendra où le patron, s'élevant en beauté morale, deviendra un ouvrier parmi les ouvriers affranchis, où il n'y aura
 plus de salaire, mais échange de biens. La haute
@@ -455,10 +451,8 @@ individuel, n'a pu naître et subsister que par le concours de la communauté to
 propriété privée est de source sociale, ce n'est point
 en méconnaître l'origine ni en corrompre l'essence
 que de l'étendre à la communauté et la commettre
-l'État dont elle dépend nécessairement. Et qu'est-ce
-que l'État?..
-
-Mlle Bergeret s'empressa de répondre à cette
+à l'État dont elle dépend nécessairement. Et qu'est-ce
+que l'État?... MUe Bergeret s'empressa de répondre à cette
 question —
 L'État, mon père, c'est un monsieur piteux et
 
@@ -466,7 +460,7 @@ L'État, mon père, c'est un monsieur piteux et
 qu'on n'a pas envie de se dépouiller pour lui.
 
 — Je comprends, répondit M. Bergeret en souriant. Je me suis toujours incliné à comprendre, et
-ai perdu des vertus précieuses. Je découvre sur
+j'y ai perdu des vertus précieuses. Je découvre sur
 le tard que c'est une grande force de ne pas comprendre. Cela permet parfois de conquérir le
 monde. Si Napoléon avait été aussi intelligent que
 Spinoza, il aurait écrit quatre volumes dans une
@@ -480,7 +474,7 @@ cessera de paraître tracassier. On n'est plus méchant, ma fille, quand on n'es
 qu'il a de déplaisant à l'heure qu'il est, c'est qu'il
 rogne sur la propriété individuelle, qu'il va grattant
 et limant, mordant peu sur les gros et beaucoup sur
-les maigres. Cela Le rend insupportable. ILest avide.
+les maigres. Cela Le rend insupportable. Il est avide.
 Il a des besoins. Dans ma république, il sera sans
 désirs, comme les dieux. Il aura tout et il n'aura!
 rien. Nous ne le sentirons pas, puisqu'il sera con
@@ -490,13 +484,13 @@ forme à nous, indistinct de nous. Il sera comme s'il
 particuliers à l'État, la vie à une abstraction, c'est
 au contraire l'abstraction que je subordonne à la
 réalité, l'État que je supprime en l'identifiant
-toute l'activité sociale. » Si même cette république ne devait jamais
+à toute l'activité sociale. » Si même cette république ne devait jamais
 exister, je me féliciterais d'en avoir eu l'idée. Il est
 permis de bâtir en Utopie. Et Auguste Comte luimême, qui se flattait de ne construire que sur les
 données de la science positive, a placé Campanella
 dans le calendrier des grands hommes. » Les rêves des philosophes ont de tout temps
 suscité des hommes d'action qui se sont mis
-l'œuvre pour les réaliser. Notre pensée crée l'avenir. Les hommes d'État travaillent sur les plans
+à l'œuvre pour les réaliser. Notre pensée crée l'avenir. Les hommes d'État travaillent sur les plans
 que nous laissons après notre mort. Ce sont
 nos maçons et nos goujats. Non, ma fille, je ne
 bâtis pas en Utopie. Mon songe, qui ne m'appartient nullement et qui est, en ce moment même,
@@ -542,11 +536,11 @@ futur, un changement commencé avant sa naissance, qui s'opère sous ses yeux, s
 et qui ne deviendra sensible que dans un siècle.
 ANATOLE FRANCE »
 
-Le Figaro du vendredi 12 janvier publiaït un article
+Le Figaro du vendredi 12 janvier publiait un article
 de M. Jules Roche, intitulé: Contre le Socialisme.
 — Le danger, dont nous donnons le commencement
-la fin de son admirable Histoire d'Angleterre
-depuis l'avènement de Jacques IT, Macaulay, écrivant après les événements de 1848, disait
+: A la fin de son admirable Histoire d'Angleterre
+depuis l'avènement de Jacques II, Macaulay, écrivant après les événements de 1848, disait
 « Les plus orgueilleuses capitales de l'Europe
 occidentale ont ruisselé du sang de la guerre civile.. Des doctrines hostiles aux sciences, aux
 arts, à l'industrie, aux vertus domestiques; des
@@ -562,7 +556,7 @@ avec un profond chagrin que des intérêts plus précieux que tous les privilèg
 péril, et qu'il serait nécessaire de sacrifier même la
 liberté afin de sauver la civilisation. »
 
-Les doctrines dont parlaït ainsi Macaulay, après
+Les doctrines dont parlait ainsi Macaulay, après
 avoir reculé pendant un temps, ont reparu, grandi
 peu à peu; elles retentissent avec éclat; elles ont
 donné naissance à des partis organisés, s'efforçant
@@ -588,7 +582,7 @@ parvenir, et nullement disposés à mettre en pratique leurs programmes de destr
 lors, à quoi bon s'inquiéter de leurs projets menaçants, de leurs propagandes furieuses? Ce ne sont
 que des mots vides; des attrape-nigauds; des « histoires qui n'arrivent jamais Ainsi parlent aujourd'hui d'élégants et sages incrédules.
 
-Le socialisme est-il ou n'est-il pas un danger, le
+A tort? Ou à raison? Le socialisme est-il ou n'est-il pas un danger, le
 plus profond, le plus immédiat danger?
 
 La réponse ne me paraît pas douteuse. Macaulay
@@ -606,7 +600,7 @@ un article d'Anatole France dont nous donnons la conclusion
 .… En écoutant notre ami Paulin Ligier, je
 croyais lire un article de Maxime Du Camp sur le
 mécanisme de la bienfaisance à Paris. » C'était beau, c'était distingué, mais c'étaitvieux
-genre. C'était Napoléon IIL. La charité en crinoline.
+genre. C'était Napoléon III. La charité en crinoline.
 Votre « assistance par l''émulation » n'atteindra pas
 le but que vous vous proposez. Car nous sommes
 tous d'accord sur le but; il n'y a que les moyens sur
@@ -630,7 +624,7 @@ d'autres universités pour instruire le peuple dans
 monde. Allons! semons aux quatre vents la bonne
 
 semence! Proclamons-nous socialistes pour que le
-peuple aït foi en nous, et allons défendre le capital
+peuple ait foi en nous, et allons défendre le capital
 contre ses ennemis. Aux universités populaires
 opposons des universités. J'ai trouvé un bon nom
 pour les nôtres.
@@ -671,7 +665,7 @@ et les amis qui pâtissent cause parfois une irrémédiable
 désespérance. —
 Docteur, commençons par le commencement.
 Puisque nous pouvons et devons faire des personnalités,
-dans l'ordre de la connaïssance, voulez-vous que nous
+dans l'ordre de la connaissance, voulez-vous que nous
 reconnaissions l'action personnelle de Jaurès dans les
 récents événements. J'avais préparé pour une revue
 allemande une histoire et un portrait de Jaurès. Voulezvous que je vous en donne connaissance?
@@ -683,7 +677,7 @@ moment où il avait commencé, je lui fis remarquer,
 pour ma défense, que cet article était du mois d'octobre,
 et fait pour un public supposé peu au courant du socialisme français
 Le docteur ne dit mot et continua sa lecture
-Jeän Jaurès, né à Castres (Tarn), le 3 septembre 1859,
+: Jean Jaurès, né à Castres (Tarn), le 3 septembre 1859,
 fit ses études au collège de Castres. A dix-sept ans il
 vint à Paris, au Collège Sainte-Barbe, d'où il suivait les
 cours du Lycée Louis-le-Grand. Il fut reçu en 1878 à
@@ -698,7 +692,7 @@ alors chargé d'un cours complémentaire de philosophie
 à la Faculté des Lettres de Toulouse. Il devint bientôt
 conseiller municipal de Toulouse, et fut pendant trois
 ans adjoint au maire pour l'instruction publique.
-continua son enseignement de la philosophie jusqu'au
+Il continua son enseignement de la philosophie jusqu'au
 jour où il rentra comme député socialiste à la Chambre,
 élu par la deuxième circonscription d'Albi aux élections
 générales d'août 1893. IL y siégea toute la législature,
@@ -717,12 +711,12 @@ qu'il a écrit pour son livre intitulé: Action Socialiste.
 « Dès que j'ai commencé à écrire dans les journaux
 et à parler à la Chambre, dès 1886, le socialisme me
 possédait tout entier, et j'en faisais profession. Je ne dis
-point cela pour combattre la légende qui fait moi un
+point cela pour combattre la légende qui fait de moi un
 centre-gauche converti, mais simplement parce que
 c'est la vérité. » Mais il est vrai aussi que j'ai adhéré à l'idée socialiste et collectiviste avant d'adhérer au parti socialiste.
 
 [p. 31] Je m'imaginais que tous les républicains, en poussant
-bout l'idée de République, devaient venir au socialisme.
+à bout l'idée de République, devaient venir au socialisme.
 Et il me paraissait plus sage de ne pas créer un groupement socialiste distinct. C'était une illusion enfantine,
 et, ce que la vie m'a révélé, ce n'est point l'idée socialiste, c'est la nécessité du combat. Si les pages qui
 suivent pouvaient aider les hommes de pensée à devenir
@@ -747,11 +741,11 @@ Et quand la pensée est devenue socialiste, la rudesse
 
 [p. 32] des événements, l'âpreté des résistances, l'insolence de
 l'injustice, l'incessante insinuation du mensonge, la
-pourriture des jalousies et la barbarie des haïnes se
+pourriture des jalousies et la barbarie des haines se
 chargent bien de donner à celui qui a la pensée socialiste la vigueur d'agir en socialiste.
 
 Dès le 21 octobre 1886, dans un discours prononcé
-la Chambre, Jaurès défendait un amendement qu'il avait
+à la Chambre, Jaurès défendait un amendement qu'il avait
 proposé à la loi sur l'organisation de l'enseignement
 primaire; il demandait par cet amendement que l'on
 permît aux municipalités de fonder à leurs frais des
@@ -771,7 +765,7 @@ Et dans la séance du 1°" décembre 1888 il insistait fortement sur cette idée
 fermé, arrêté, immobilisé dans les utilités immédiates
 « Je ne sais pas en vertu de quel préjugé nous refuserions aux enfants du peuple une culture équivalente » (1)
 
-[p. 33] à celle que reçoivent les enfants de la bourgeoisie.
+Action Socialiste, première série, page 24. 32 [p. 33] à celle que reçoivent les enfants de la bourgeoisie.
 « Lorsqu'on voit que l'éducation des enfants de la bourgeoisie est conduite dès les premiers pas en vue d'une
 culture très haute et très générale. on a le droit de
 dire qu'on n'a pas encore fait pour les enfants du peuple
@@ -783,7 +777,7 @@ aussi complet à sa manière que celui qui est donné aux
 enfants de la bourgeoisie. » (1) — « IL faut encore apprendre à cette jeune démocratie le goût de la liberté.
 Elle a la passion de légalité; elle n'a pas, au même degré, la notion de la liberté, qui est beaucoup plus diffcile et beaucoup plus longue à acquérir. Et voilà pourquoi il faut donner aux enfants du peuple, par un exercice suffisamment élevé de la faculté de penser, le sentiment de la valeur de l'homme et, par conséquent, du
 prix de la liberté, sans laquelle l'homme n'est pas. » (2)
-cette fin, il voulait « faire concourir toutes les forces
+A cette fin, il voulait « faire concourir toutes les forces
 de l'enseignement secondaire et de l'enseignement supérieur à ce qu'on peut appeler l'éducation de l'enseignement primaire. » (3) Il voulait que les professeurs
 de l'enseignement secondaire se fissent les instituteurs
 des instituteurs primaires. « Lorsque vous aurez établi
@@ -792,13 +786,15 @@ tous les ordres d'enseignement pour élever peu à peu
 l'enseignement primaire, alors vous aurez assuré à la
 démocratie française un enseignement digne d'elle, vous
 
+(1) Action Socialiste, première série, page 25.
+
 (2) Action Socialiste, première série, pages 26 et
 
 [p. 34] aurez préparé par la coordination et la coopération de
 tous les enseignements, d'un bout à l'autre de l'échelle,
 l'unité et la continuité de toutes les classes sociales. »
 
-Ce désir, et cette espérance de Jaurès, que la coordination et la coopération de tous les enseignements, d'un
+(1) Ce désir, et cette espérance de Jaurès, que la coordination et la coopération de tous les enseignements, d'un
 bout à l'autre de l'échelle sociale, pourraient préparer
 l'unité et la continuité de toutes les classes, ne devait
 pas se réaliser de sitôt. Dès sa rentrée au Parlement, il
@@ -817,6 +813,8 @@ bourgeoise, et la lutte des classes est bourgeoise comme
 les autres luttes. Elle est une concession du socialisme
 à la bourgeoisie, comme les armements d'un peuple pacifique sont, en un sens, une concession faite à ses voisins belliqueux. De même qu'il n'est pas du tout certain
 
+(1) Action Socialiste, première série, page 32.
+
 [p. 35] que la paix militaire internationale soit jamais établie
 par l'écrasement militaire des peuples belliqueux sous
 les peuples pacifiques, de même il n'est pas du tout certain que la paix sociale soit jamais établie par l'écrasement bourgeois de la classe bourgeoise sous la classe
@@ -824,7 +822,7 @@ prolétarienne. Si la cité socialiste un jour était fondée
 par le moyen de cette lutte, il resterait éternellement
 vrai que l'établissement de la cité socialiste aurait été
 bourgeois; la perdurable cité socialiste serait de fondation bourgeoise. En ce sens la lutte des classes est
-pour tout socialiste un pis aller bourgeoïs. Il est donc
+pour tout socialiste un pis aller bourgeois. Il est donc
 permis de désirer, d'espérer que la révolution sociale ne
 sera pas faite ainsi, qu'elle sera constituée par l'universalisation d'une culture socialiste, c'est-à-dire harmonieusement humaine. C'est pour cela que, tandis que
 nous pouvons travailler dans la joie à faire la conversion des consciences, nous devons participer sans
@@ -836,13 +834,13 @@ jamais essayer d'échapper quand nous participons à la
 lutte des classes est assurément le caractère principal
 de Jaurès. Non pas que j'oublie l'importance et la puissance de ses autres caractères. Tous les socialistes français et tous les militants socialistes internationaux connaissent la souveraine puissance de celui qu'on nommait
 malgré soi le grand orateur. Ceux qui l'avaient une fois
-entendu ne pouvaient l'oublier. montait à la tribune,
+entendu ne pouvaient l'oublier. Il montait à la tribune,
 Il était si plein de sa pensée que les premières phrases
 paraissaient venir mal, comme trop bourrées. Puis la
 lourde et robuste puissance de sa pensée commençait
 se mouvoir dans la force d'abord un peu grinçante et
 
-[p. 36] dans la puissance un peu sourde de sa parole, qui prenaitaux entrailles. Alors il dominait, d'autant plus maître
+[p. 36] dans la puissance un peu sourde de sa parole, qui prenait aux entrailles. Alors il dominait, d'autant plus maître
 que la foule avait été plus houleuse, d'autant plus large
 qu'elle se déroulait comme la mer. Et son discours s'imposait, toujours admirablement composé comme une
 œuvre classique, servi par une voix soudain devenue
@@ -883,17 +881,17 @@ mot il n'était nullement scolastique, mais il avait un
 sentiment, une connaissance exacte et réaliste de la
 réalité vivante. C'est pour cela qu'il voulait qu'en attendant que la révolution sociale fût parfaite, et justement
 pour bien faire cette révolution sociale, toute l'humanité
-devint et demeurät belle et saine, et digne de sa prochaine fortune.
+devint et demeurât belle et saine, et digne de sa prochaine fortune.
 
 Il était lui-même un vivant exemple de ce que peut et
 de ce que vaut un socialisme ainsi vivifié, ainsi humanisé
 par la considération respectueuse de l'humanité passée,
 
 [p. 38] de toute l'humanité présente et future. Son éloquence,
-infatigablement alimentée de faits, était népuisablement
+infatigablement alimentée de faits, était inépuisablement
 aérée de large et de libre philosophie. Traitées par lui,
 les affaires du socialisme ne cessaient jamais d'être les
-affaires de l'humanité, d'être des affaires humaïnes.
+affaires de l'humanité, d'être des affaires humaines.
 Comme tous les vrais réalistes, il était profondément
 philosophe et profondément poète et ces deux grandes
 qualités se confondaient en lui. Loin que cette largeur
@@ -932,7 +930,7 @@ Jaurès brusquement s'arrêta —
 les barbares! »
 Ce mot barbares, ainsi improvisé, ainsi jeté, à la fois
 exact au sens ancien, puisqu'ils avaient fait du bruit
-Homère, et au sens moderne, puisqu'ils avaient fait du,
+à Homère, et au sens moderne, puisqu'ils avaient fait du,
 bruit au socialisme, ce mot qui rattachait la Révolution
 sociale aux premiers essais d'humanité harmonieuse
 eut un retentissement extraordinaire, et les barbares se
@@ -956,7 +954,7 @@ savait plus du tout. Or ces personnes étaient des
 citoyens qui avaient suivi attentivement l'action parlementaire pendant toutes ces dernières années.
 
 — Cela prouve que vos cahiers ne sont pas tout à fait
-inutiles. Mais pourquoin'avez-vous pas demandé à Jaurès lui-même?
+inutiles. Mais pourquoi n'avez-vous pas demandé à Jaurès lui-même?
 
 — Je n'ai pas voulu le déranger de son travail et de
 son action pour si peu. Et puis sans doute lui-même il
@@ -982,7 +980,7 @@ qualité de ses interventions. Il donnait aux débats où il
 intervenait une ampleur extraordinaire, ou plutôt il
 savait trouver dans les différents sujets débattus l'intérêt profond qui vraiment y résidait.
 
-Ilintervint dans tous les grands conflits du capital et
+Il intervint dans tous les grands conflits du capital et
 du travail, dans les grèves. Lui-même représentait à la
 Chambre les mineurs et les verriers de Carmaux. On
 connaît l'admirable lutte qu'il soutint avec les verriers
@@ -1029,8 +1027,12 @@ toujours vaines, mais à l'efficacité des principes et à la
 réalité des conséquences, logiquement, profondément,
 le parti socialiste est dans le monde aujourd'hui le seul
 parti de la paix. » (2) Il posait et résolvait la question
-d'Alsace-Lorraine sans aucune faiblesse: « Nous n'oublions pas la blessure profonde reçue par la pairie, parce
+d'Alsace-Lorraine sans aucune faiblesse: « Nous n'oublions pas la blessure profonde reçue par la patrie, parce
 qu'elle est en même temps une blessure profonde reçue
+
+(1) Action Socialiste, première série, page 401.
+
+(2) Action Socialiste, première série, page 403.
 
 [p. 43] par le droit universel des peuples. Mais si nous ne nous
 reconnaissons pas le droit d'oublier, nous ne nous
@@ -1040,7 +1042,7 @@ qu'il soit, a eu lui aussi, et c'est notre honneur de pouvoir le dire, il a eu l
 « même du peuple que vous savez, de longues heures de
 brutalité et d'arbitraire domination. Et dans les fautes
 des autres peuples nous reconnaissons trop les fautes
-du nôtre pour que notre patriotisme même nous permette de nourrir de meurtrières inimitiés. Ni haïne, ni
+du nôtre pour que notre patriotisme même nous permette de nourrir de meurtrières inimitiés. Ni haine, ni
 renoncement! Voilà notre devise. » (1) Il montrait
 comment le développement des libertés politiques avait
 déjà commencé à réparer les iniquités commises de
@@ -1087,7 +1089,7 @@ Mais, pour les raisons que nous avons données, une
 et la liberté d'enseigner, qui sont aussi, en un sens
 large, des libertés professionnelles pour le personnel
 enseignant. Il demandait que les instituteurs et que les
-professeurs eussent la liberté de traiter la question sociale. « Vous avez obligé disait-il au ministre dans le
+professeurs eussent la liberté de traiter la question sociale. « Vous avez obligé », disait-il au ministre dans le
 grand discours qu'il prononça lors de l'interpellation
 Thierry Cazes sur les libertés du personnel enseignant,
 « vous avez obligé l'Université elle-même à entrer dans
@@ -1139,7 +1141,7 @@ vers une minorité oisive, les sources du blé et du vin,
 de richesse, de force et de joie qui jaillissent de la terre
 sous leur outil, sous leur effort. » À eux la peine des labours et le souci des semailles,
 à eux le travail inquiet de la pioche au pied de chaque
-cep, à eux l'acharnement de la cognée sur la forêt résistante, à eux les courts sommeïls dans l'étable et le
+cep, à eux l'acharnement de la cognée sur la forêt résistante, à eux les courts sommeils dans l'étable et le
 soin du bétail avant le lever du jour. Mais toujours
 c'est vers le noble Gaulois, tout fier d'un récent voyage
 à Rome, c'est vers le suzerain féodal qui se harnache
@@ -1155,12 +1157,12 @@ bon, je ne crains pas de le dire à cette tribune, il est
 bon que pendant des années, sur leurs champs étroits, les
 paysans aient pâti par l'effet de phénomènes écono-
 
-Discours prononcé à la Chambre des Députés sur la crise agricole, ses causes et ses remèdes; première partie, prononcée le
+(1) Discours prononcé à la Chambre des Députés sur la crise agricole, ses causes et ses remèdes; première partie, prononcée le
 juin 1897 : Détresse paysanne.
 
-[p. 48] miques lointains et vastes; trop longtemps le paysan
+[p. 48] iniques lointains et vastes; trop longtemps le paysan
 s'était enfermé dans un individualisme étroit et aveugle;
-il connaissait son petit domaine, il l'aimaïit d'un amour
+il connaissait son petit domaine, il l'aimait d'un amour
 farouche, mais plus rien au delà. Et que lui importait
 lunivers? C'est en vain qu'au dessus de sa propriété
 bornée et jalouse, les forces naturelles se mouvaient
@@ -1168,7 +1170,7 @@ dans la grande communauté de l'espace; Cest à sa
 terre à lui, rien qu'à sa terre, que le paysan rapportait
 la marche du soleil, du vent et des nuées, tout l'ordre et
 tout le désordre des choses. Il n'interrogeait jamais
-l'horizon que la brèche par où venaient vers lui les
+à l'horizon que la brèche par où venaient vers lui les
 souffles bienfaisants ou meurtriers. Même les étoiles
 hautaines se levant et se couchant derrière la ligne prochaine des coteaux s'inscrivaient dans le cadre exigu
 de sa vie, Et bien loin que la vaste nature élargit son
@@ -1184,9 +1186,9 @@ sème, il moissonne et porte sa moisson au marché
 voisin. Mais de récolte en récolte, son labeur restant le
 même, le prix de son blé fléchit presque constamment
 et aussi le prix de son bétail, de son vin, de son chanvre,
-de ses olives et de son laït. Et le paysan ne s'incline plus
+de ses olives et de son lait. Et le paysan ne s'incline plus
 ici comme devant la fatalité de la grêle ou de l'orage,
-de la sécheresse ou de la gelée. Il ale sentiment obscur
+de la sécheresse ou de la gelée. Il aie sentiment obscur
 que cette variation des prix est un fait social, un fait
 
 [p. 49] humain, modifiable peut-être, et il demande pourquoi,
@@ -1224,7 +1226,7 @@ crises qu'il est entré en vivante communion avec la race
 humaine. Non! toutes ses souffrances n'ont pas été
 perdues ! »
 
-Jaurès atteignait ainsi à la suprême éloquence; et
+(1) Jaurès atteignait ainsi à la suprême éloquence; et
 l'admiration de ses adversaires mêmes lui faisait cortège
 avec l'assentiment de tous ses camarades et l'amitié de
 tous ses amis, quand l'affaire Dreyfus vint lui proposer
@@ -1242,7 +1244,7 @@ aujourd'hui se reflétèrent d'abord sur les ouvriers de
 cette œuvre. Il est certain que depuis le commencement
 de l'affaire Dreyfus, ou-plutôt depuis qu'ils ont com-
 
-Même discours; deuxième partie, prononcée le 26 juin 1897
+(1) Même discours; deuxième partie, prononcée le 26 juin 1897
 Faillite bourgeoise. La troisième partie: la Solution socialiste fut prononcée le 3 juillet.
 
 [p. 51] mencé l'affaire Dreyfus, le colonel Picquart, Zola, Clemenceau, Francis de Pressensé, tant d'autres, sont
@@ -1268,14 +1270,14 @@ Ce n'était pas la première fois qu'il faisait ainsi
 ‘passer le souci constant qu'il avait de la vérité
 comme elle est avant le souci que les théoriciens ont
 assez souvent de la vérité comme ils voudraient qu'elle
-fat. Les théoriciens avaient fait quelques réserves et
+fût. Les théoriciens avaient fait quelques réserves et
 certains même avaient fait quelques critiques au grand
 discours qu'il avait prononcé sur la crise agricole. Plus
 tôt même on avait fait des critiques assez vives à la
 solution qui fut adoptée par les verriers de Carmaux
 après l'échec de la grève. On sait que, pour donner un
-asile et du pain aux militants qui avaient si opiniàtrément, si admirablement combattu pour sauvegarder
-leurs libertés politiques et syndicales et ainsi les libertés -
+asile et du pain aux militants qui avaient si opiniâtrement, si admirablement combattu pour sauvegarder
+leurs libertés politiques et syndicales et ainsi les libertés
 
 [p. 52] politiques et syndicales de tout le prolétariat français,
 on avait institué une verrerie ouvrière, propriété commune de tous les syndicats et groupes corporatifs de
@@ -1309,12 +1311,12 @@ jeu de la Russie, de l'autocratie russe? N'allait-on pas
 contribuer à ce que l'Europe devint cosaque? Ces
 
 [p. 53] considérations et ces combinaisons n'arrêtèrent pas les
-socialistes français, n'arrêtèrentnullement Jaurès. Quand
+socialistes français, n'arrêtèrent nullement Jaurès. Quand
 tout un peuple de trois cent mille personnes est non pas
 seulement assassiné mais tourmenté des tourments les
 plus effroyables par l'ordre d'un tyran, il est oiseux, et
 même il est criminel de passer son temps à chercher
-savoir de qui on pourrait bien faire le jeu en venant au
+à savoir de qui on pourrait bien faire le jeu en venant au
 secours de ce peuple. Outre que ces combinaisons et ces
 prévisions plus ou moins diplomatiques sont toujours
 incertaines, tandis que le massacre est certain, il est
@@ -1332,14 +1334,14 @@ un sursaut d'immense solidarité humaine quand ces
 de l'Europe occidentale. Toujours est-il qu'il intervint
 de toute sa force, d'une force passionnément douloureuse, dans les débats qui ne manquèrent pas de se
 produire: « Ce qui importe, ce qui est grave, ce n'est
-pas que la brute humaine se soit déchaïînée là-bas; ce
+pas que la brute humaine se soit déchaînée là-bas; ce
 n'est pas qu'elle se soit éveillée. Ce qui est grave, c'est
 qu'elle ne s'est pas éveillée spontanément; c'est qu'elle
 a été excitée, encouragée et nourrie dans ses appétits
 les plus féroces par un gouvernement régulier avec
 lequel l'Europe avait échangé plus d'une fois, gravement,
 
-[p. 54] sa signature. » (1) Et il concluait hardiment à cequele.
+[p. 54] sa signature. » (1) Et il concluait hardiment à ce que le
 socialisme européen prit dès à présent la succession de
 la bourgeoisie indigne: «.. Il y a quelque chose de plus
 grave et de plus significatif, c'est que ce soit justement
@@ -1381,12 +1383,11 @@ Jaurès ne fut pas de ceux qui, rigoureusement parlant,
 commencèrent l'affaire Dreyfus. Mais, aussitôt qu'elle
 fut commencée, son attention perspicace naturellement
 se porta sur elle. Avec cette sûreté de regard qui est
-indispensable au véritable homme d'action, il en pressentit toute la prochaine importance. Habitué qu'ilétait
+indispensable au véritable homme d'action, il en pressentit toute la prochaine importance. Habitué qu'il était
 par sa culture même à critiquer les monuments et les
 témoignages, il n'eut aucune peine à discerner où était
 la vérité. Il fit simplement part au public de cette découverte: ainsi naquirent ces immortelles Preuves,
-régulièrement produites aux lecteurs de La Petite Ré-
-publique et publiées ensuite en un volume. Celui qu'on
+régulièrement produites aux lecteurs de La Petite République et publiées ensuite en un volume. Celui qu'on
 avait jusqu'alors presque involontairement surnommé
 ‘le grand orateur y apparaissait sous un jour nouveau.
 Non pas qu'il eût cessé d'être un poète et un philosophe.
@@ -1394,6 +1395,8 @@ Mais, en outre, il apparaissait comme un dialecticien
 merveilleux, comme un impeccable logicien, d'une méthode incomparablement sûre. Ces articles resteront
 comme un des plus beaux monuments scientifiques, un
 triomphe de la méthode, un monument de la raison, un
+
+(1) Action Socialiste, première série, page 497. 55
 
 [p. 56] modèle de méthode appliquée, un modèle de preuve.
 Les conclusions auxquelles Jaurès était parvenu, ne
@@ -1461,10 +1464,10 @@ intriguait ou équivoquait, pendant que les partis parlementaires, prisonniers d
 leur fierté, dans leur liberté, dans leur indépendance,
 pour protester contre la violation du droit et c'est le
 plus grand service qu'ils aient pu rendre à notre pays. » Ah! je sais bien que M. Zola est en train d'expier
-par des haïnes et des attaques passionnées ce noble
+par des haines et des attaques passionnées ce noble
 service rendu au pays, et je sais aussi pourquoi certains hommes le haïssent et le poursuivent! » Ils poursuivent en lui l'homme qui a maintenu l'interprétation rationnelle et scientifique du miracle; ils
 
-poursuivent en lui l'homme qui a annoncé, dans Germinal, Yéclosion d'une humanité nouvelle, la poussée du
+poursuivent en lui l'homme qui a annoncé, dans Germinal, l'éclosion d'une humanité nouvelle, la poussée du
 prolétariat misérable germant des profondeurs de la
 souffrance et montant vers le soleil; ils poursuivent en
 lui l'homme qui vient d'arracher l'État-Major à cette
@@ -1483,7 +1486,7 @@ Jaurès est devenu dreyfusiste, mais bien celle de savoir
 pourquoi et comment il aurait pu ne pas le devenir.
 Quand le feu prend à la maison, la question ne se pose
 pas de savoir pourquoi on accourt, mais ceux qui accourent ont justement le droit de poser des questions
-ceux qui n'accourent pas. Quand toute une bande de
+à ceux qui n'accourent pas. Quand toute une bande de
 tartuffes, de faussaires et d'assassins se rue ainsi sur
 lhomme dont elle a fait sa victime, le premier mouvement, le mouvement profondément humain de tout
 homme vraiment homme est de se porter au secours.
@@ -1543,8 +1546,8 @@ Parmi les socialistes qui s'opposèrent à cette campagne ou du moins la contrar
 plus redoutables pour Jaurès que ses adversaires bourgeois, justement parce qu'ils siégeaient à ses côtés, les
 uns se tenaient volontairement à l'écart de l'affaire,
 gardaient prudemment une excessive réserve: ainsi
-Müillerand. La plupart allaient plus loin, dénonçaient
-Paction de Jaurès, engagé avec des bourgeois contre
+Millerand. La plupart allaient plus loin, dénonçaient
+l'action de Jaurès, engagé avec des bourgeois contre
 des bourgeois. Parmi ces derniers les guesdistes se
 signalaient en général par leur animosité, par leur mauvaise foi.
 
@@ -1556,11 +1559,11 @@ pas seulement ici les compromissions formelles comme
 
 [p. 62] était l'alliance louche conclue à Bordeaux entre les
 guesdistes et les représentants des anciens partis
-célèbre sous le nom de pacte de Bordeaux, et récemment dénoncée par les intéressés eux-mêmes. Ce scandale fut à peu près unique en son genre, tandis que les
+monarchistes réactionnaires, si fâcheusement devenue célèbre sous le nom de pacte de Bordeaux, et récemment dénoncée par les intéressés eux-mêmes. Ce scandale fut à peu près unique en son genre, tandis que les
 compromissions dont nous voulons parler furent générales. On s'était imaginé que l'on pouvait impunément
 vulgariser, pour ainsi dire, le socialisme, le faciliter; on
 
-- s'était imaginé que l'on travaillerait efficacement pour
+s'était imaginé que l'on travaillerait efficacement pour
 la Révolution sociale si l'on groupait sur les noms des
 candidats socialistes un nombre considérable de voix.
 On avait voulu socialiser les suffrages avant d'avoir
@@ -1572,10 +1575,10 @@ avait aggloméré artificiellement des hommes de deux
 
 sortes. Les premiers, à qui les théoriciens socialistes
 ont un peu trop exclusivement réservé leurs critiques,
-étaient en réalité des petits bourgeoïs, mais de bons
+étaient en réalité des petits bourgeois, mais de bons
 bourgeois, honnêtes, sincères, intelligents, foncièrement
 républicains, depuis longtemps libres penseurs, partisans du progrès, comme ils disent commodément; en un
-mot ils correspondaïent assez exactement au sens conventionnel de l'expression radicaux-socialistes, expression parfaitement inintelligible en soi. Les seconds au
+mot ils correspondaient assez exactement au sens conventionnel de l'expression radicaux-socialistes, expression parfaitement inintelligible en soi. Les seconds au
 contraire étaient de mauvais bourgeois, faussement
 révolutionnaires et faussement socialistes; ils se
 croyaient révolutionnaires parce qu'ils étaient brutes,
@@ -1600,9 +1603,9 @@ les imbécillités, toutes les barbaries de l'antisémitisme
 et du nationalisme.
 
 On conçoit que la considération qu'ils avaient pour de
-tels électeurs aït bien mal inspiré la plupart des députés socialistes. Les élections approchaient. Les élections
+tels électeurs ait bien mal inspiré la plupart des députés socialistes. Les élections approchaient. Les élections
 vinrent. On sait quelle Chambre Introuvable fut élue.
-part quelques circonscriptions vraiment socialistes,
+A part quelques circonscriptions vraiment socialistes,
 ou bien les candidats évitèrent de se prononcer sur laffaire Dreyfus, ou bien ils échouèrent. Je ne suis pas
 bien certain que quelques-uns ne se soient pas prononcés contre Dreyfus.— Jaurès lui-même, qui avait cependant une des circonscriptions les mieux cultivées, les
 mieux socialistes de France, n'y put trouver une majorité. Il ne fut pas élu.
@@ -1639,7 +1642,7 @@ qu'on nous ferme la bouche et qu'on nous brutalise! » Honte et défi à ceux qu
 peur! » L'énormité du crime fait des indignations à sa mesure, et j'espère bien que nous trouverons dans notre
 conscience une force inépuisable de vérité, de droiture
 et de courage, comme les criminels qui font la loi à la
-France ont trouvé dans la lächeté publique une force
+France ont trouvé dans la lâcheté publique une force
 inépuisable de mensonge et de trahison. » Mais merci à ceux qui nous avertissent de contenir
 notre colère et de laisser parler, de laisser agir la seule
 force du vrai, mesurée et invincible! » Et quelle parole d'invective, quel cri de révolte peut
@@ -1663,14 +1666,13 @@ les conseils de guerre, la haute armée, la magistrature
 
 [p. 66] civile, les ministères modérés, les ministères radicaux,
 
-la presse, l'opinion, le sufirage universel et Bourrat luimême. » Mais, malgré tous ces appuis, le monstrueux système de trahison et de mensonge croulera bien un jour
+la presse, l'opinion, le suffrage universel et Bourrat luimême. » Mais, malgré tous ces appuis, le monstrueux système de trahison et de mensonge croulera bien un jour
 et la France réveillée demandera sans doute des comptes
 aux adorateurs d'Esterhazy qui veulent aujourd'hui
 exterminer à son profit tous les hommes libres. » En attendant, acte est donné à Bourrat de sa requête
-aux pouvoirs publics pour nous faire interner ou dé-
-porter. »
+aux pouvoirs publics pour nous faire interner ou déporter. »
 
-Ce fut le caractère définitif de la bataille qui recommença dès le lendemain, et sans aucune hésitation, pour
+(1) Ce fut le caractère définitif de la bataille qui recommença dès le lendemain, et sans aucune hésitation, pour
 la justice et pour la vérité: une révolte, un soulèvement,
 une protestation de consciences individuelles qui
 n'avaient reçu aucun mandat politique, mais qui
@@ -1686,7 +1688,7 @@ vivent loin des affaires publiques, de professeurs, de
 mes camarades d'école, d''hommes qui ont été toute leur
 vie absorbés par des recherches désintéressées, ce qui
 
-Article déjà cité de la Petite République; deuxième partie: une
+(1) Article déjà cité de la Petite République; deuxième partie: une
 lettre fausse; publié dans les Preuves, pages 230 et
 
 [p. 67] les a décidés en grand nombre à sortir de leur service
@@ -1730,7 +1732,7 @@ loi même de la pratique, ce socialisme ainsi complété,
 ce socialisme universel avait inlassablement tendu à la
 réparation de toutes les injustices particulières qui se
 succédaient. On peut dire en ce sens que Jaurès est devenu dreyfusiste parce qu'il était socialiste. Les universitaires et les savants dont nous parlons, tout entiers
-leur travail désintéressé, à leur enseignement, à leur
+à leur travail désintéressé, à leur enseignement, à leur
 science, à leur travail scientifique, n'étaient pas éveillés,
 pour ainsi dire, avant le commencement de l'affaire
 Dreyfus, à la considération de l'injustice. L'affaire Dreyfus eut le privilège de les éveiller. D'où tenait-elle ce
@@ -1784,7 +1786,7 @@ l'injustice. On doit donc solliciter les hommes au nom
 de la vérité, sans que cette sollicitation soit de nature
 à l'avilir. Jaurès prit une part active à ce travail de
 
-propagande. Les articles qu'il publiait dans Petite
+propagande. Les articles qu'il publiait dans la Petite
 République, tirés à un grand nombre d'exemplaires
 et lus avidement, précipitaient les conversions individuelles.
 
@@ -1827,7 +1829,7 @@ hommes. Cela n'est plus en question. Ce qui est en
 question, — mais c'est à présent la question capitale, —
 c'est de savoir ce que l'on socialisera, quel sera pour
 ainsi dire le matériel de la socialisation; c'est de savoir
-si on socialisera de l'humanité ou des bruntalités, si on
+si on socialisera de l'humanité ou des brutalités, si on
 socialisera de l'humanité harmonieuse et libre ou des
 perversions d'humanité, de l'alcoolisme, et de la course
 de taureaux, et du jésuitisme.
@@ -1919,8 +1921,7 @@ par la démocratie le problème du monde et de l'histoire
 qui domine le problème de l'éducation. » Mais ce qu'il faut sauvegarder avant tout, ce qui est
 le bien inestimable conquis par l'homme à travers tous
 les préjugés, toutes les souffrances et tous les combats,
-c'est cette idée qu'il n'y a pas de vérité sacrée, c'est-à-
-dire interdite à la pleine investigation de l'homme;
+c'est cette idée qu'il n'y a pas de vérité sacrée, c'est-à-dire interdite à la pleine investigation de l'homme;
 c'est cette idée que ce qu'il y a de plus grand dans le
 monde, c'est la liberté souveraine de l'esprit, c'est cette
 idée qu'aucune puissance ou intérieure ou extérieure,
@@ -1935,7 +1936,7 @@ dans les journaux du temps.
 [p. 76] tion gouvernementale, aucune intrigue céleste ou terrestre ne doit jamais restreindre ou fausser les opérations; cette idée que toute vérité qui ne vient pas de
 nous est un mensonge; que, jusque dans les adhésions
 que nous donnons, notre sens critique doit rester toujours en éveil et qu'une révolte secrète doit se mêler
-toutes nos affirmations et à toutes nos pensées; que si
+à toutes nos affirmations et à toutes nos pensées; que si
 l'idée même de Dieu prenait une forme palpable, si Dieu
 lui-même se dressait, visible, sur les multitudes, le
 premier devoir de l'homme serait de refuser l'obéissance
@@ -1949,24 +1950,23 @@ sous prétexte que notre démarche est incertaine et trébuchante, veulent nous 
 pleine nuit, par désespoir de n'avoir pas la pleine clarté. » Mais ce qui condamne surtout les néo-croyants, c'est
 qu'ils ne sont pas des croyants. Ce qui condamne la
 combinaison par laquelle une partie de la bourgeoisie
-effrayée voudrait ramener le pays à l'antique foi, c'est-à-
-dire à l'antique docilité, c'est que cette foi elle-même fait
+effrayée voudrait ramener le pays à l'antique foi, c'est-à-dire à l'antique docilité, c'est que cette foi elle-même fait
 défaut à ceux qui la voudraient rétablir chez les autres.
 Ils sentent très bien qu'ils ne peuvent rendre ni à euxmêmes ni aux classes dirigeantes la sincérité de la
 croyance; ils se bornent à dire: « Nous avons trop parlé, » taisons-nous. Si nous ne pouvons plus croire, pour les » foules au moins faisons semblant. »
 
-PRÉPARATION DU CONGRÈS » [p. 77] Il est trop tard, et on ne trompera plus personne. Si
+PRÉPARATION DU CONGRÈS » » [p. 77] Il est trop tard, et on ne trompera plus personne. Si
 une partie de la bourgeoisie, pour sauver ses privilèges,
 se ralliait autour du Vatican, essayait de s'abriter sous
 le voile hypocrite d'une religion contrefaite, elle ne retarderait pas d'une minute sa disparition: elle aurait seulement déshonoré son agonie. » Seulement, nous pouvons juger d'avance, nous pouvons pressentir assurément ce que serait demain notre
 enseignement public sous la discipline cléricale restaurée et sous cette douce médication papale dont
-d'Hulst nous donnait tout à l'heure une application
+M. d'Hulst nous donnait tout à l'heure une application
 particulièrement atténuée. Oui, on n'essaierait pas d'obtenir du peuple, ni de ses maîtres, ni de ses enfants,
 une foi intime, profonde, mais on surveillerait toutes les
 libertés et tous les mouvements de l'esprit; on exigerait
 des maîtres des apparences trompeuses, on fausserait
 toutes les paroles, toutes les attitudes, et on essaierait
-ce crime: inoculer au peuple naïssant l'hypocrisie religieuse de la bourgeoisie finissante. » (1)
+ce crime: inoculer au peuple naissant l'hypocrisie religieuse de la bourgeoisie finissante. » (1)
 
 « Dans la forme de société qui a précédé la nôtre, il
 y avait au moins concordance entre les idées et les faits,
@@ -1979,7 +1979,7 @@ prêtre et le roi; et il n'y avait ni tromperie ni [p. 78] équivoque: le serf s
 noble; mais il savait aussi que, de par l'ordre du même
 
 Dieu, tant qu'il serait sur la terre, il serait un serf.
-n'y avait aucune hypocrisie sociale, et le dédain qu'on
+Il n'y avait aucune hypocrisie sociale, et le dédain qu'on
 éprouvait pour les petits, on commençait par le leur
 inspirer à eux-mêmes. » Ce qui, au contraire, caractérise la société présente, ce qui fait qu'elle est incapable à jamais de s'enseigner elle-même et de se formuler elle-même en une
 règle morale, c'est qu'il y a partout en elle une contradiction essentielle entre les faits et les paroles. Aujourd'hui, il n'y a pas une seule grande parole qui ait son
@@ -1999,7 +1999,7 @@ un principe universel d'éducation. Méphistophélès ne
 
 [p. 79] peut pas recommencer pour tous les écoliers de France
 la haute leçon ironique qu'il donnait au jeune étudiant
-naïf de l'œuvre de Gœæthe. » (1)
+naïf de l'œuvre de Gœthe. » (1)
 
 « Si vous persévériez dans cette voie (mesures de
 rigueur et de disgrâce contre certains instituteurs suspects de sympathies socialistes), vous rendriez impossible tout enseignement ardent et vivant dans les écoles
@@ -2025,6 +2025,10 @@ sont intervenus dans les vieillesses, et non pas dans les
 maturités, de ce présent soucieux. Vous m'avez rappelé,
 mon ami, sans l'avoir fait exprès, cet âge d'espoir et de
 bercement où, quand nous voulions nous faire sincèrement pessimistes, nous poussions la sincérité de la tristesse et de la libéralité jusqu'à nous accorder un espace
+
+(1) Action Socialiste, première série, pages 282 à 284.
+
+(2) Action Socialiste, première série, page 285.
 
 [p. 80] de trente ans pour avoir parfait la révolution sociale.
 Qui nous eût dit alors qu'un jour viendrait où les conquêtes préalables de la simple Révolution française
@@ -2061,7 +2065,7 @@ Directoire. —
 
 Docteur, il y aurait beaucoup à dire, sans doute,
 sur cet âge heureux. Fut-il vraiment un âge d'or, ou
-bien cachaïit-il des laïdeurs que notre jeunesse ignorait
+bien cachait-il des laideurs que notre jeunesse ignorait
 nous en causerons pendant le bonheur du printemps.
 Mais situés dans le présent pénible, ne nous laissons
 pas conduire encore aux souvenirs du passé.
@@ -2131,9 +2135,9 @@ Encyclopédie. —
 
 Votre ami a bien fait. Je ne crois nullement escalader le mur non mitoyen de la vie privée en me demandant à quel métier travaillaient les citoyens qui
 ensuite ou cependant ont travaillé publiquement
-la préparation de la révolution sociale. J'aime à savoir
+à la préparation de la révolution sociale. J'aime à savoir
 que Jaurès était un professeur de philosophie. J'aime
-savoir, comme je crois le savoir, que Carnaud était un
+à savoir, comme je crois le savoir, que Carnaud était un
 instituteur, qu'Allemane est un typographe, que Chauvin
 est un coiffeur, que le père Faberot est un chapelier,
 qu'un tel a fait des machines à coudre, et qu'un second
@@ -2174,10 +2178,10 @@ Congrès. Ce n'est pas là ce que je vous reproche. Vous
 savez aussi bien que moi ce que je vous reproche.
 
 — Quand j'ai commencé à lire l'œuvre de Jaurès,
-articles de a Dépéche et premiers discours à la Chambre,
-ai trouvé une expression admirable de plusieurs
+articles de la Dépêche et premiers discours à la Chambre,
+j'y ai trouvé une expression admirable de plusieurs
 idées qui nous sont demeurées chères; je les ai naturellement et injustement distinguées; je les ai mises naturellement et injustement au premier plan; je n'ai pas
-faussé brutalement la pensée de Jaurès, mais je Pai
+faussé brutalement la pensée de Jaurès, mais je l'ai
 
 [p. 85] inclinée en choisissant parmi les manifestations d'une
 aussi riche éloquence. Le Jaurès de la réalité pouvait
@@ -2186,8 +2190,8 @@ j'ai représenté, mais l'événement ne fut pas comme je
 lattendais, le réel est plus fort que nous tous, et pendant
 que je dessinais, le modèle évoluait rapidement. Jaurès
 ne restait pas le moraliste qu'il fut sans aucun doute
-un moment de son histoire: il s'élargissait en puissance
-pour l'action prochaine, il gagnaït en pouvoir immédiat
+à un moment de son histoire: il s'élargissait en puissance
+pour l'action prochaine, il gagnait en pouvoir immédiat
 et en retentissement; j'espère qu'il a gagné aussi en
 pouvoir à longue échéance et en retentissement profond.
 
@@ -2201,7 +2205,7 @@ lutte de classe peuvent être républicains, démocrates,
 radicaux ou même radicaux-socialistes: ils ne sont pas
 socialistes. » —
 
-Je ne sais pas, citoyen docteur, si nous devons entendre aussi rigoureusement quelques lignes éerites sans
+Je ne sais pas, citoyen docteur, si nous devons entendre aussi rigoureusement quelques lignes écrites sans
 doute à la hâte et dans la stupeur douloureuse du manifeste. L'auteur continue ainsi: « Reconnaître la lutte
 de classe, c'est dire que dans la société d'aujourd'hui il
 y a deux classes, la bourgeoisie capitaliste et le prolétariat, qui sont dans de tels rapports que l'entier développement de l'une suppose la disparition de l'autre. »
@@ -2244,8 +2248,8 @@ Quand nous voulons en faire des synthèses [p. 87] nousmêmes, elles sont en gé
 que la synthèse réelle initiale préalable, parce qu'il y a
 quelqu'un qui a beaucoup plus d'esprit que M. Tout le
 Monde, qui lui-même a beaucoup plus d'esprit que
-de Voltaire: c'est le réel. Et ce qui est préférable
-tout, c'est de négliger les mots en isme ainsi que les
+M. de Voltaire: c'est le réel. Et ce qui est préférable
+à tout, c'est de négliger les mots en isme ainsi que les
 mots en iste. Nous laisserons donc aux petits lycéens
 qui font leur première philosophie les discussions incessamment renaissantes sur l'idéalisme et sur le matérialisme historique et métaphysique, et nous écarterons
 de nos conversations, autant que nous le pourrons, tous
@@ -2276,8 +2280,7 @@ réparation. L'amélioration par la souffrance est une
 supposition chrétienne et je ne suis pas chrétien. J'ai
 connu autour de moi beaucoup de souffrances qui
 n'étaient pas littéraires ou figurées: elles endommageaient leurs hommes ainsi que la morve endommage
-un cheval. Je suis, moi, pour l'amélioration par lobsti-
-- nation de la santé. Je suis ainsi fidèle au commencement
+un cheval. Je suis, moi, pour l'amélioration par lobstination de la santé. Je suis ainsi fidèle au commencement
 de Jaurès. Vous vous êtes laissé emporter à l'éloquence
 du modèle. Parce que ce discours est sans aucun doute
 le plus beau que Jaurès ait prononcé, VOuS nous l'avez!
@@ -2289,7 +2292,7 @@ grand orateur penchera de ce côté.
 — Citoyen, vous traitez vous-même la question de la
 lutte des classes.
 Elle est au fond de tout ce que nous disons, de tout
-ce que nous pensons, de tout ce que nous faisons. IIme
+ce que nous pensons, de tout ce que nous faisons. Il me
 tarde, citoyen, d'en causer avec vous. En attendant je
 ne suis pas plus étonné que vous que Jaurès nous ait
 laissé là-dessus des ouvertures de liberté, car je
@@ -2304,7 +2307,7 @@ que le mot de liberté revienne aussi souvent dans ce
 livre. —
 
 J'espère, docteur, que nous ne serons pas longtemps seuls parmi les socialistes révolutionnaires
-défendre officiellement la liberté, toutes les saines
+à défendre officiellement la liberté, toutes les saines
 libertés. J'espère que le mot de discipline retentira
 bientôt moins souvent parmi nous, et qu'il ne sera
 bientôt plus question que de la discipline rationnelle.
@@ -2333,7 +2336,7 @@ agissons, nous attaquerons injustement les misérables
 personnalités de la foule anonyme si nous n'attaquons
 pas les personnalités évidentes que nous devons attaquer, et nous attaquerons en outre les pauvres personnalités que ces personnalités évidentes poursuivent: car
 le neutre est complice, ne l'oublions pas. Si nous refusons de constater que les grands chefs et les petits
-jettent la peur et le trouble dans l'âme et dansle cœur
+jettent la peur et le trouble dans l'âme et dans le cœur
 des hommes ignorés, nous supposerons faussement, et
 nous dirons faussement, comme on l'a dit, que le peuple,
 est naturellement peureux et trouble, que le peuple est
@@ -2385,7 +2388,7 @@ faire des personnalités. Maître Labori ne faisait pas
 trop de personnalités; Zola n'avait pas fait trop de personnalités; vous-même, s'il est permis de vous introduire ici, vous ne faisiez pas trop de personnalités.
 
 — Vous avez un bon souvenir: au moment où les machinations des scholarques poignardaient dans le dos
-les hommes libres engagés au premier rang de la bataille, j'intervins modestement et je dénonçai la trahison; pendant plusieurs quinzaines je fis des personnalités; je publiai dans la reoue blanche une série d'articles
+les hommes libres engagés au premier rang de la bataille, j'intervins modestement et je dénonçai la trahison; pendant plusieurs quinzaines je fis des personnalités; je publiai dans la revue blanche une série d'articles
 sur l'affaire Dreyfus et la crise du Parti socialiste; je
 disais ce que je pensais, ce que nous pensions tous alors
 de plusieurs personnalités; j'allai jusqu'à faire des personnalités contre une personnalité amie qui, à mon
@@ -2399,7 +2402,7 @@ Cela ne prouve pas que vous eussiez raison en effet.
 d'avoir continué. Tout le monde en ce temps-là trouvait
 que j'avais raison. Je n'étais pas devenu alors un pur
 [p. 93] anarchiste, ni un métaphysicien, ni un esthète.
-seulement on m'approuvait hautement et vivement,
+Non seulement on m'approuvait hautement et vivement,
 mais on m'eût encouragé si j'avais eu besoin d'un
 encouragement. Je n'en demandai aucun. J'avais raison
 d'attaquer ainsi Guesde et Vaillant, j'avais raison de
@@ -2407,11 +2410,11 @@ leur dire leurs vérités; ce que je leur disais était bien
 leurs vérités. Je ne peux pas m''imaginer comment ce
 qui était alors des vérités est devenu depuis des erreurs.
 
-— Cettealtération ne seraitadmissible que siM. Guesde
+— Cette altération ne serait admissible que si M. Guesde
 et M. Vaillant avaient apporté depuis des rectifications.
 Mais je ne crois pas qu'ils en aient produit aucune. Ce
 sont eux au contraire qui ont bien voulu pardonner
-leurs accusateurs, et à leurs accusés: ce sont eux qui
+à leurs accusateurs, et à leurs accusés: ce sont eux qui
 ont pardonné à tout le monde. Ils ont amnistié. Ils sont
 cléments. —
 
@@ -2518,7 +2521,7 @@ personnel: Jaurès parlait pour les socialistes indépendants et pour les hommes
 de ses phrases, par la masse des signatures, par son
 apparente soudaineté, par sa brutalité attentive et
 accommodée. Mais de jour en jour la lutte se généralisa; de jour en jour les indépendants intervenaient, de
-jour en jour les auteurs du manifeste se déclaraïent, le
+jour en jour les auteurs du manifeste se déclaraient, le
 commentaient, l'avouaient ou le désavouaient, les
 signatures se désagrégeaient. De jour en jour surtout la province, après la stupeur initiale, répondait
 par une immense protestation. De cette lutte générale,
@@ -2556,6 +2559,8 @@ Lettre du citoyen Delesalle
 Lille, le 15 juillet 1899,
 Cabinet des adjoints
 
+Mon cher Jaurès,
+
 Dans le passage de votre article de ce matin relatif à la
 conférence de Pressensé à Lille, vous signalez la présence
 de Debierre à la présidence et celle de Siauve au bureau de
@@ -2566,7 +2571,7 @@ attendait de Pressensé à la gare.
 Croyez-vous donc que j'aie honte ou regret d'avoir avec
 vous — après vous plutôt — et dans la mesure de mes
 
-[p. 98] bles moyens, mené la lutte contre le militarisme envahisseur et faussaire?
+[p. 98] blés moyens, mené la lutte contre le militarisme envahisseur et faussaire?
 
 Ne me faites pas cette injure.
 
@@ -2604,7 +2609,7 @@ pouvant pas m'associer à une flétrissure adressée à des
 amis que j'aime, que j'estime, et dont je partage les opinions, je crois de mon devoir de donner ma démission de
 membre du Parti socialiste révolutionnaire, » HENRI TUROT »
 
-[p. 99] Dans Petite République du mercredi 19, Jaurès continuait sa réponse
+[p. 99] Dans la Petite République du mercredi 19, Jaurès continuait sa réponse
 
 C'était prévu. Rochefort tire parti du manifeste déplorable qui a soudainement éclaté. Comme nous l'avons
 dit le jour même, Guesde et Vaillant, sans le vouloir,
@@ -2619,8 +2624,8 @@ les invitent à se compromettre et à se déshonorer au profit
 de qui? D'un ministère qui ne tient plus debout, qui, condamné d'ici à quelques semaines à une culbute honteuse,
 laissera les stigmates de son passage aux affaires sur tous
 ceux qui, par complaisance ou par faiblesse, auront obéi
-ses ordres. Jaurès comptait bien terroriser les juges militaires en leur répétant tous les matins: « Ce n'est pas seulement le gouvernement, c'est le peuple qui est avec nous.
-Or » le gouvernement n'existe plus et le peuple vient de se
+à ses ordres. Jaurès comptait bien terroriser les juges militaires en leur répétant tous les matins: « Ce n'est pas seulement le gouvernement, c'est le peuple qui est avec nous.
+» Or » le gouvernement n'existe plus et le peuple vient de se
 déclarer ouvertement contre eux.
 
 Voilà qui est clair et vraiment Vaillant et Guesde auraient dû le prévoir. Toutes les puissances du mensonge
@@ -2680,7 +2685,7 @@ du Parti ouvrier et ceux du Parti socialiste révolutionnaire avaient, soit par 
 vote, aidé le ministère à vivre. Pourquoi, à la veille du
 procès Dreyfus, lui lancer une déclaration de guerre
 qui ajoute à la force des nationalistes et des généraux?
-Que s'est-il passé denouveau? Reprochent-ils au ministère d'avoir imposé silence aux généraux et aux colonels? Reprochent-ils à Millerand d'avoir compris que
+Que s'est-il passé de nouveau? Reprochent-ils au ministère d'avoir imposé silence aux généraux et aux colonels? Reprochent-ils à Millerand d'avoir compris que
 le plus urgent pour le salut de la République était de
 rendre au monde ouvrier, au monde syndical confiance
 en la vertu réformatrice de la République? Par sa fidélité au peuple, et par son esprit de décision, par les
@@ -2712,9 +2717,9 @@ ami Guesde.
 
 Les explications qu'elle contient sont, je crois, nécessaires.
 
-vous,
+A vous,
 
-Mon cher Guesde,
+D' Ferroul Narbonne, i6 juillet 1899. Narbonne, 16 juillet 1899, Mon cher Guesde,
 
 Éloigné de Paris, je n'ai pu assister à la rédaction du manifeste au bas duquel figure mon nom en ma qualité de
 membre du Conseil national du parti ouvrier.
@@ -2745,7 +2750,7 @@ Cela suffit-il pour les écarter?
 
 Quelle que soit notre foi, elle ne nous donne pas l'infaillibilité.
 
-Les tempéraments sontdivers. Qu'importe! sileurs diverses
+Les tempéraments sont divers. Qu'importe! si leurs diverses
 manifestations concourent au triomphe de l'œuvre commune.
 
 Je dois à ma conscience socialiste de vous dire cela.
@@ -2757,7 +2762,7 @@ Recevez, mon cher Guesde, l'assurance de mon dévouement,
 
 Député de l'Aude
 
-Je vous prie de transmettre au Comité révolutionnaire
+Les démissions Paris, 17 juillet 1899, Mon cher Landrin, Je vous prie de transmettre au Comité révolutionnaire
 central ma démission de membre du Parti socialiste révolutionnaire.
 
 J'estime, en effet, qu'il vaut mieux travailler à l'unification
@@ -2766,13 +2771,15 @@ de notre parti qu'à sa division.
 Croyez, mon cher ami, que ce n'est pas sans un très vif
 regret que je me sépare d'amis auxquels me liaient plus de
 
-! dix années de communs combats pour le socialisme.
+dix années de communs combats pour le socialisme.
 
 Recevez, mon cher Landrin, l'assurance de ma meilleure
 
 amitié,
 
-[p. 104] Le manifeste qui a mis la division dans le Parti socialiste
+[p. 104] Mon cher Landrin,
+
+Le manifeste qui a mis la division dans le Parti socialiste
 porte ma signature comme membre de la commission administrative du Parti socialiste révolutionnaire.
 
 Si j'en avais eu une communication préalable et si j'en
@@ -2780,7 +2787,7 @@ avais fait une lecture plus approfondie, je ne l'aurais pas
 signé, demeurant partisan d'une union étroite de toutes les
 fractions socialistes en face de la réaction militariste et
 cléricale, et ne pouvant accepter la flétrissure adressée
-des camarades de lutte au concours desquels mes électeurs
+à des camarades de lutte au concours desquels mes électeurs
 et moi avons maintes fois fait appel.
 
 .… au comité révolutionnaire central ma démission de
@@ -2804,7 +2811,7 @@ la scission qui s'est produite au groupe des députés socialistes et l'emploi a
 manifeste où la commission administrative était censée
 approuver cette scission.
 
-vous de tout cœur, A. CHABOSEAU
+A vous de tout cœur, A. CHABOSEAU
 
 Le même jour la Petite République publiait cette
 lettre du citoyen Coutant
@@ -2883,13 +2890,13 @@ cabinet Waldeck-Rousseau. Il s'y déclare opposé et reproche
 
 Cependant il ne va point jusqu'à excommunier notre ami.
 
-le déclare formellement; il s'étonne même que celui-ci se
+Il le déclare formellement; il s'étonne même que celui-ci se
 sente visé par le manifeste.
 
 [p. 107] Coutant prouve ainsi qu'il connaît mal le sens et la
 lettre du document qui porte son nom. Qu'il le relise et il
 verra qu'en le signant il a voulu « en finir avec une politique prétendue socialiste, faite de compromissions et de
-substituer à la politique de classe et par suite révolutionnaire du parti socialiste... »
+déviations que depuis trop longtemps on s'efforçait de substituer à la politique de classe et par suite révolutionnaire du parti socialiste... »
 
 Cette politique de compromissions et de déviations remonte à plusieurs années. L'arrivée d'un socialiste au pouvoir n'a fait qu'en révéler la contradiction avec celle de
 Coutant, du moins avec celle des auteurs, sinon des signataires du manifeste.
@@ -2898,7 +2905,7 @@ Le cas de Millerand ne peut donc être considéré comme
 la cause, mais simplement comme le prétexte de la scission.
 D'ailleurs le document conçu et rédigé par les citoyens
 
-. Guesde, Vaillant, Lafargue, et au bas duquel figure la
+Guesde, Vaillant, Lafargue, et au bas duquel figure la
 
 signature de Coutant, « compte sur les travailleurs de
 France pour signifier à ceux qui tenteraient encore de les
@@ -2917,10 +2924,10 @@ Dreyfus et ses conséquences, lés camarades à qui je m'ouvris de mon projet y 
 Breton, c'était Poulain, c'était Hamelin, beaucoup d'autres
 encore.
 
-Le citoyen Vaiilant prévenu nous fit dire par Turot que,
-si nous donnions cette conférence qui eùt pris les allures
+Le citoyen Vaillant prévenu nous fit dire par Turot que,
+si nous donnions cette conférence qui eût pris les allures
 d'une sorte de Congrès de l'ensemble du Parti, il lancerait
-contre nous un manifeste. Il fallut nous ineliner. Le manifeste est venu tout de même. Il devait venir, quoi que nous
+contre nous un manifeste. Il fallut nous incliner. Le manifeste est venu tout de même. Il devait venir, quoi que nous
 fissions.
 
 Ce qu'il vise, en réalité, ce n'est pas Millerand, mais bien
@@ -2932,12 +2939,12 @@ Vaillant fut des premiers qui encouragèrent Jaurès dans sa
 campagne en faveur de Dreyfus. Guesde, de son côté, prodiguait à notre ami les félicitations, et je me rappelle
 avoir eu avec lui des entretiens à la Chambre à la suite desquels je me reprochais mes hésitations.
 
-Ce n'est qu'après le meeting où nous fimes acclamer par
+Ce n'est qu'après le meeting où nous fîmes acclamer par
 six mille socialistes présents l'œuvre d'unification du Parti
 que Guesde et Vaillant découvrirent subitement les périls
 encourus par le socialisme dans la campagne Dreyfus.
 
-partir de ce moment notre compte fut ouvert. Le manifeste d'excommunication dont on nous frappe n'en est que
+A partir de ce moment notre compte fut ouvert. Le manifeste d'excommunication dont on nous frappe n'en est que
 le règlement.
 
 Coutant n'a pas vu ou n'a pas pressenti toute la portée
@@ -2946,8 +2953,8 @@ ni Pastre, ni les autres. Car je ne peux croire une seule
 minute qu'ils aient le moindre motif de nous condamner, de
 suspecter notre socialisme.
 
-Quand done et comment aurions-nous méconnu les devoirs et la tactique de classe du prolétariat? C'est surtout
-devant le corps électoral que les militants d'un parti doiveni se montrer. Eh bien, je propose, en ce qui me concerne,
+Quand donc et comment aurions-nous méconnu les devoirs et la tactique de classe du prolétariat? C'est surtout
+devant le corps électoral que les militants d'un parti doivent se montrer. Eh bien, je propose, en ce qui me concerne,
 à nos exécuteurs de comparer nos professions de foi. La
 mienne ne péchait pas par l'abondance. Elle tenait en quelques lignes. Elle plaçait ma candidature, conjointement avec
 celle de mon ami Givort, porté dans la circonscription voisine, sous le vocable révolutionnaire. Elle réclamait la
@@ -2964,7 +2971,7 @@ Il est vrai que j'ai été battu. Ça m'apprendra à ne pas [p. 109] afficher le
 candidature! Ça m''apprendra à ne consentir dans un intérêt
 électoral aucune compromission avec les partis bourgeois
 ni aucune diminution de la doctrine socialiste. Mon échec
-aurait me valoir au moins les circonstances atténuantes.
+aurait dû me valoir au moins les circonstances atténuantes.
 
 Ce qui me console, c'est la certitude que, à part les trois
 rédacteurs du bref d'excommunication dont je suis frappé
@@ -2979,7 +2986,7 @@ Que la participation d'un socialiste au gouvernement
 bourgeois soulève parmi nous des controverses, rien de
 plus naturel. Le cas s'est présenté avec une brusquerie qui
 
-n'a pas permis au parti de l'étudier. Puisque Millerand déclarait n'engager que sa responsabilité personnelle, il fallait prendre acte de sa déelaration, et l'attendre à ses actes
+n'a pas permis au parti de l'étudier. Puisque Millerand déclarait n'engager que sa responsabilité personnelle, il fallait prendre acte de sa déclaration, et l'attendre à ses actes
 pour le juger. Il fallait surtout ne point exploiter l'incident
 contre les autres socialistes et en prendre prétexte pour
 briser l'unité naissante du parti.
@@ -3014,12 +3021,12 @@ Citoyen,
 Je n'ai pas été peu surpris de trouver votre nom au bas
 du bref d'excommunication lancé par Guesde et Vaillant
 contre les membres du groupe socialiste restés fidèles
-l'esprit d'union et de concorde qui présida, en 1898, à l'élection de tous les membres de notre parti.
+à l'esprit d'union et de concorde qui présida, en 1898, à l'élection de tous les membres de notre parti.
 
 Vous, citoyen Bénézech, qui, jusqu'à ces derniers temps,
 vous réclamiez du socialisme seul, sans acception de chapelle ou d'église, vous, militant de la première heure, qui
 connaissez la somme de dévouement infatigable apportée
-la propagande socialiste par ceux que votre manifeste appelle les « dupeurs » du prolétariat, — comment avez-vous
+à la propagande socialiste par ceux que votre manifeste appelle les « dupeurs » du prolétariat, — comment avez-vous
 pu flétrir ces camarades de lutte de vingt ans et, sans respect pour le souvenir des batailles livrées ensemble, les
 dénoncer au mépris du peuple?
 
@@ -3057,7 +3064,7 @@ c'est tout.
 Les socialistes vous ont envoyé au groupe d'Union pour
 continuer et étendre l'œuvre commencée en 1893, poursuivie cinq ans durant avec tant de vaillance, de maîtrise
 et d'éclat par Jaurès, Millerand, Viviani, que vous accusez
-aujourd'hui d'avoir « dupé » le peuple. Comment justifierezvous, devant vos commettantis, la rupture violente avec
+aujourd'hui d'avoir « dupé » le peuple. Comment justifierezvous, devant vos commettants, la rupture violente avec
 eux ?
 
 Je laisse de côté le grief tiré contre nous de notre attitude
@@ -3117,8 +3124,7 @@ dans les rangs de ceux que Drumont loue et que Rochefort
 applaudit. Cela doit suffire à vous montrer que, selon l'expression de Bebel, vous êtes du mauvais côté de la frontière
 socialiste, puisque vous êtes du côté de ses ennemis.
 
-La Petite République publiait le même jour les protestations suivantes:
-jai formellement déclaré à Zévaès, en présence de témoins, que je me refuserais à signer tout manifeste dont
+La Petite République publiait le même jour les protestations suivantes: j'ai formellement déclaré à Zévaès, en présence de témoins, que je me refuserais à signer tout manifeste dont
 on ne m'aurait pas donné lecture au préalable, déclaration
 que j'avais déjà faite avec Carnaud, au sein du conseil
 national, en présence de Guesde et de Lafargue.
@@ -3130,6 +3136,8 @@ abandonnée depuis bien longtemps déjà par tous les signataires de ce manifest
 protesté.
 
 Cordiale poignée de mains,
+
+Bernard Cadenat, Député
 
 Déclaration du citoyen Pastre et de son comité
 
@@ -3144,13 +3152,13 @@ Déclaration de Maxence Roldes
 Montceau-les-Mines, 18 juillet, 3 h. 55, soir,
 Au citoyen Jean Jaurès,
 
-Oui, merci pour l'avoir aflirmé: Je suis, comme aux premiers jours de la glorieuse « déviation avec vous en communauté absolue de conscience et de pensée.
+Oui, merci pour l'avoir aflirmé: Je suis, comme aux premiers jours de la glorieuse « déviation », avec vous en communauté absolue de conscience et de pensée.
 
 Puisque le débat est ouvert, je sors de l'impasse, je demande la parole, et j'adresse au journal une déclaration
 qui me libère de la torture morale qui m'était infligée par
 un sentiment de discipline.
 
-vous, respectueusement et bien affectueusement dévoué.
+A vous, respectueusement et bien affectueusement dévoué.
 
 La Petite République du vendredi 21 publiait les
 
@@ -3159,7 +3167,7 @@ protestations et communications suivantes
 Par les batailles du Creusot et de Montceau-les-Mines éloigné de
 Paris, où je n'ai fait, en juin et juillet, que de très courtes apparitions, je n'ai pu assister à aucune des réunions au cours desquelles
 fut rédigé, discuté et adopté le « Manifeste à la France ouvrière
-manifeste dont je n'ai eu connaissance, avant sa publication dans la
+», manifeste dont je n'ai eu connaissance, avant sa publication dans la
 presse, que par une lecture rapide.
 
 Cette lecture m'a cependant suffi à le juger.
@@ -3218,7 +3226,7 @@ d'olivier.
 
 Je ne me suis pas arrogé le droit de penser — ainsi que vous l'affirmez — que vous avez dû accepter ma doctrine pour venir au
 
-C'est moi, au contraire, qui suis un disciple obscur mais fidèle de
+socialisme. C'est moi, au contraire, qui suis un disciple obscur mais fidèle de
 la doctrine que Guesde a répandue sans compter, autour de lui,
 avec son ardeur infatigable et sa foi d'apôtre. Je n'ai eu à me trouver
 rigide, ni sévère, ni même indulgent envers aucun membre du
@@ -3240,7 +3248,7 @@ une campagne de presse ou de réunions publiques qui ne pourrait
 qu'aggraver la situation actuelle. C'est une trêve générale qui doit
 être spontanément acceptée et observée de tous, jusqu'aux Congrès
 des différentes organisations qui vont être tenus incessamment. Cette
-trêve sera suivie de l'union générale du Parti. Dès lors, je ne croïs
+trêve sera suivie de l'union générale du Parti. Dès lors, je ne crois
 pas qu'il soit prudent ni sage de continuer à prendre prétexte d'un
 manifeste que la majorité de ses signataires désavoue pour continuer une querelle qui ne peut profiter qu'à nos adversaires.
 
@@ -3248,14 +3256,14 @@ J'écris en même temps une lettre au conseil national de mon
 organisation, afin de lui demander d'observer la trêve nécessaire
 que je propose à tous.
 
-Recevez, mon cher Rouanet, les amiliés d'un jeune homme, un
+Recevez, mon cher Rouanet, les amitiés d'un jeune homme, un
 peu âgé déjà, qui a toujours eu la plus grande estime pour votre
 caractère et pour votre talent.
 
 Lettre du citoyen Légitimus
 Paris, ce 18 juillet 1899,
 
-Je n'ai pas besoin de vous dire que, uni de cœur et de
+Mon cher Gérault, Je n'ai pas besoin de vous dire que, uni de cœur et de
 pensée avec tous les vrais et sincères militants du Parti
 socialiste français, sans distinction d'école, de groupe ou de
 chapelle, je conserve entières pour vous, pour Jaurès et
@@ -3285,7 +3293,7 @@ Il m'a fallu, du reste, quitter Paris mardi soir, car j'étais
 rappelé par la Fédération socialiste nantaise, qui était justement préoccupée de la situation à Nantes.
 
 Si j'avais assisté à la séance du Conseil national où le
-manifeste a été discuté, j'aurais refusé de nr'associer aux
+manifeste a été discuté, j'aurais refusé de m'associer aux
 reproches et aux attaques dont vous avez été l'objet avec
 plusieurs de nos amis.
 D'ailleurs, étant secrétaire général de la Fédération socialiste nantaise, mon adhésion à un acte politique de l'importance du manifeste l'engageait aussi bien que moi, et je
@@ -3321,7 +3329,7 @@ parisiens que dans ceux de la région nantaise m'en donnent
 la conviction profonde.
 
 De plus, il me semble que nous touchons au moment où
-Vunité d'action des organisations socialistes va passer dans
+l'unité d'action des organisations socialistes va passer dans
 les faits. Est-ce que le courant irrésistible de la prochaine
 révolution prolétarienne et socialiste laissera le temps aux
 discussions intestines de se propager?
@@ -3334,6 +3342,8 @@ Je vous serre, cher citoyen Jaurès, confraternellement la
 main,
 
 Lettre du citoyen Raymond Lavigne
+
+Bordeaux, 18 juillet 1899, Mon cher Jaurès,
 
 Dés que, hier soir, je lus dans la Petite République la lettre de mon
 ami Calixte Camelle à vous adressée, je télégraphiai au journal pour
@@ -3390,12 +3400,12 @@ sans dissimulation.
 
 Non, je n'approuve pas la forme agressive du manifeste à l'égard
 de militants socialistes dont il est permis d'apprécier diversement
-certains actes accomplis en dehors de tout concert, en coups de têle,
+certains actes accomplis en dehors de tout concert, en coups de tête,
 mais dont les intentions ne peuvent être suspectées. Je n'approuve
 pas non plus l'absolutisme avec lequel est formulé l''empêchement
 à toute pénétration de la classe bourgeoise par l'élément socialiste,
 l'Etat bourgeois pouvant se comprendre depuis les conseils municipaux jusqu'au gouvernement, en passant par la Chambre et le
-Sénat, partout en un mot où il y a place à conquériretoù ily a
+Sénat, partout en un mot où il y a place à conquérir et où il y a
 avantage à « avoir des amis dans la place ».
 
 Je ne crois pas, enfin, qu'il faille condamner les militants du
@@ -3419,7 +3429,7 @@ socialiste » tant caressée.
 Il y a longtemps, depuis le meeting du Tivoli Vaux Hall même,
 que je pressentais votre projet de « briser les organisations existantes » — dont la prudence gêne un peu vos magnifiques élans —
 pour renfermer la totalité du socialisme dans « un grand et beau
-navire comme vous disiez l'autre jour, qui, galère unique, laisserait un total désastre si elle venait à chavirer!
+navire », comme vous disiez l'autre jour, qui, galère unique, laisserait un total désastre si elle venait à chavirer!
 « Les organisations particulières sont devenues incapables de fixer
 avec autorité la méthode du parti. son intérêt et son devoir. C'est
 donc le parti tout entier qui doit être consulté. » Voilà ce que vous
@@ -3441,18 +3451,18 @@ Cela ne m'empêche pas et ne m'empêchera jamais d'avoir pour
 votre personne, ainsi que pour Millerand, la sympathie affectueuse
 et la confiance que vous méritez, aussi bien que l'admiration que
 commande votre beau talent.
-Le prochain congrès d'Epernay — où je souhaiterais voir arriver
+Le prochain congrès d'Épernay — où je souhaiterais voir arriver
 en masse précisément les protestataires contre le manifeste —
-permettre de vider à fond les graves questions soulevées par ce
+va permettre de vider à fond les graves questions soulevées par ce
 document dont les auteurs, j'en suis persuadé, contrairement
-toutes les mauvaises intentions que les passionnés leur imputent,
+à toutes les mauvaises intentions que les passionnés leur imputent,
 ont eu surtout pour but de frapper un grand coup en en exagérant
 la brutalité, pour forcer le monde socialiste à réfléchir et à examiner
 s'il n'y a pas lieu de s'arrêter dans la voie où on voudrait le lancer.
 [p. 121] Je fais des vœux pour que de cette agitation des esprits, à mon
 avis salutaire, sorte pour le socialisme une nouvelle force d'expansion en même temps qu'une sécurité plus grande, et je vous prie
 
-- d'agréer, mon cher Jaurès, mes affectueuses salutations.
+d'agréer, mon cher Jaurès, mes affectueuses salutations.
 Raymond LAVIGNE
 
 La Petite République du dimanche 23 publiait la
@@ -3486,10 +3496,9 @@ Rouanet.
 Dans nos agglomérations ouvrières, les questions de
 tactique, de doctrine, d'école, passent au second plan; on
 
-[p. 122] aime les socialistes qui luttent pour la bonne cause; Gé-
-rault-Richard et Jaurès sont de ceux-là.
+[p. 122] aime les socialistes qui luttent pour la bonne cause; Gérault-Richard et Jaurès sont de ceux-là.
 Le peuple, qui veut sincèrement l'unité socialiste, la veut
-complète et ne peutcomprendre nos divisions: par son bon
+complète et ne peut comprendre nos divisions: par son bon
 sens, il nous contraindra à une fraternelle étreinte... et
 ainsi sera terminée cette querelle que je n'aurais jamais
 voulu voir surgir.
@@ -3503,7 +3512,7 @@ La Petite République du lundi 24 publiait la communication suivante
 Lettre du citoyen Dufour, député
 Issoudun, le 21 juillet 1899,
 
-Signataire du manifeste publié par le Parti ouvrier français et le Parti socialiste révolutionnaire, permettez-moi de
+Citoyen Jaurès, Signataire du manifeste publié par le Parti ouvrier français et le Parti socialiste révolutionnaire, permettez-moi de
 vous dire qu'il n'a jamais été dans mon intention de vous
 viser particulièrement ni les camarades formant la fraction
 indépendante du Parti.
@@ -3531,11 +3540,13 @@ de loi, adoptée par le Sénat, portant modification de la
 loi du 2 novembre 1892 sur le travail des enfants, des
 filles mineures et des femmes dans les établissements
 
-- industriels.
+industriels.
 
 Suite de la séance du jeudi 21 décembre
 
-M. MEsurREUR. — Monsieur Cadenat, voulez-vous me permettre un mot?.. Lorsque j'ai eu l'honneur d'être ministre
+SUITE SUR L'ARTICLE PREMIER
+
+M. Mesureur. — Monsieur Cadenat, voulez-vous me permettre un mot?.. Lorsque j'ai eu l'honneur d'être ministre
 du commerce, j'ai fait appliquer la loi. /Très bien! très
 bien! à gauche)
 
@@ -3558,7 +3569,7 @@ Plusieurs membres. — Quel est-il? Faites-le connaître!
 M. [p. 124] CADENAT. — Je ne suis pas à la tribune pour dénoncer
 le collègue qui a bien voulu me dire cela; s'il veut se nommer, il le fera lui-même.
 M. Louis Ricarp (Seine-Inférieure). — Le ministre dont
-ù parle M. Cadenat n'est pas un ancien ministre du commerce,
+parle M. Cadenat n'est pas un ancien ministre du commerce,
 c'est un ancien ministre de la justice.
 M. CADENAT. — Qu'importe? Le résultat est le même. /On
 M. Louis Ricarp (Seine-Inférieure). — Hier, en effet, dans
@@ -3580,9 +3591,9 @@ M. CaneNAT. — Messieurs, il se peut que j'aie mal entendu,
 mais il me semble bien, mon cher collègue, que vous avez
 prononcé le mot de « préfet ». Admettons que je me sois
 trompé.
-je n'ai pas l'habitude contredire en public ce que j'ai dit
+M. Louis Ricard (Seine-Inférieure). — Monsieur Cadenat, je n'ai pas l'habitude de contredire en public ce que j'ai dit
 dans une conversation, bien qu'elle ne fût pas destinée
-être rapportée à la tribune /Très bien! très bien!)
+à être rapportée à la tribune /Très bien! très bien!)
 [p. 125] Mais enfin, puisque vous introduisez ce nouvel usage, il
 est très heureux que, dans l'habitude journalière de chacun
 de nous, et dans la mienne notamment — puisque vous
@@ -3603,12 +3614,12 @@ je ne prendrai pas plus cette précaution dans l'avenir que
 je ne l'ai prise dans le passé. J'ai dit hier et je le répète que
 j'avais prescrit de poursuivre et qu'un fonctionnaire administratif, un préfet, est intervenu pour contredire les ordres
 que j'avais donnés. Ce préfet a obtenu qu'un industriel ne
-füt pas poursuivi, comme je l'avais voulu, et ne füt condamné que beaucoup plus tard. Je ne veux pas dire autre
+fût pas poursuivi, comme je l'avais voulu, et ne fût condamné que beaucoup plus tard. Je ne veux pas dire autre
 chose.
 
-le ministre du commerce, je le sais, est au courant des
+M. le ministre du commerce, je le sais, est au courant des
 faits auxquels vous venez de faire allusion; je n'ai pas
-voulu ies dévoiler à la tribune. Je ne croyais pas qu'une
+voulu les dévoiler à la tribune. Je ne croyais pas qu'une
 indiscrétion les y apporterait; mais il n'y a aucun inconvénient à ce qu'on le sache. {Très bien! très bien!)
 
 M. CapenaT. — Messieurs, j'aurais commis, paraît-il, une
@@ -3629,7 +3640,7 @@ les ont entendues. Dans tous les cas, je ne vous avais pas
 nommé, vous pouviez ne pas vous nommer vous-même,
 M. CADENAT. — Ou plutôt, si vous voulez, vous n'étiez
 pas visé, puisque je parlais d'un ancien ministre du commerce et que vous étiez ministre de la justice. /On rit)
-M. Louis RicArpD (Seine-Inférieure). — Jamais je ne contredis en public ce que j'ai pu dire en particulier.
+M. Louis Ricard (Seine-Inférieure). — Jamais je ne contredis en public ce que j'ai pu dire en particulier.
 M. LE PRÉSIDENT. — Chacun tirera de l'incident la moralité
 qu'il comporte. /Très bien! très bien!)
 M. CADENAT. — Je crois qu'il n'y a rien d'immoral dans
@@ -3650,7 +3661,7 @@ heures seulement. /Applaudissements à l'extrême gauche)
 J'estime que le délai que je donne aux industriels est suffisant pour qu'ils puissent se préparer à l'application de la
 nouvelle loi. Il ne s'agit pas d'agir comme vous l'avez fait
 jusqu'à présent. Toutes les fois qu'une loi faite dans l'intérêt des ouvriers vient en application, pourquoi faut-il que
-toujours il y ait empêchement de la partdes industriels et
+toujours il y ait empêchement de la part des industriels et
 des patrons”? /Dénégations au centre)
 
 [p. 127] Nous l'avons bien vu pour la loi sur les accidents! Si nous
@@ -3669,11 +3680,9 @@ arracher à leurs ouvriers des signatures qui sont contraires
 Je n'ai pas à m'arrêter à toutes les pétitions que vous
 pourriez faire, et qui porteraient des signatures d'ouvriers
 demandant qu'on n'applique pas une loi qui est conforme
-leurs intérêts.
+à leurs intérêts.
 
-Je dis, messieurs, que lorsqu'il s'agit d'une loi inté-
-
-é ressant les ouvriers, il y a toujours de l'obstruction de la
+Je dis, messieurs, que lorsqu'il s'agit d'une loi intéressant les ouvriers, il y a toujours de l'obstruction de la
 part des patrons; mais lorsqu'il s'agit d'une loi qui frappe
 les ouvriers, lorsqu'il s'est agi, par exemple, comme on le
 rappelait tout à l'heure, des lois qualifiées à juste titre de
@@ -3690,7 +3699,7 @@ bien! très bien! à l'extrême gauche)
 Un père de famille a deux enfants: l'un d'eux est
 condamné dans le procès des anarchistes espagnols à Montjuich, pendant que l'autre, le cadet, fait son service militaire. Ce père de famille, âgé de soixante ans, après quarante ans de résidence à Marseille, est expulsé par suite de
 
-( Vapplication de vos lois scélérates. /Applaudissements
+l'application de vos lois scélérates. /Applaudissements
 l'extrême gauche)
 
 Croiriez-vous que j'aie obtenu justice lorsque j'ai demandé aux ministres qui se sont succédé sur les bancs du
@@ -3719,9 +3728,9 @@ très bien! à l'extrême gauche et sur divers bancs à gauche)
 
 M.
 
-AMENDEMENT VAILLANT
+LE PRÉSIDENT. — L'amcndcment de M. Cadenat s'applique au § 2 de l'article. AMENDEMENT VAILLANT
 
-Vaillant a déposé un amendement qui vise le 1°.
+M. Vaillant a déposé un amendement qui vise le 1°.
 
 « 1°. — Les enfants ne peuvent être employés par les
 patrons ni être admis dans les établissements énumérés
@@ -3750,7 +3759,7 @@ heures pour les enfants; mais, dans le cas où vous la voteriez, vous réduiriez
 effets nuisibles de la loi; celle-ci pourrait alors être admise,
 puisque les enfants ne seraient plus frappés.
 
-L'amendement que je propose en ce moment, je le proposerais, en tout état de cause, quelle que füt la durée de la
+L'amendement que je propose en ce moment, je le proposerais, en tout état de cause, quelle que fût la durée de la
 journée de travail, parce qu'ily a là une raison majeure. En
 effet, il ne s'agit pas seulement ici de l'intérêt de l'individu,
 mais de l'intérêt de la race, compromis par un travail, un
@@ -3760,7 +3769,7 @@ l'admission des enfants dans l'industrie soit retardée. Vous
 savez que cette admission est plus hâtive en France qu'elle
 ne l'est dans les pays voisins.
 
-M. Cuarzes FERRY, président de la commission du travail.
+M. Charles Ferry, président de la commission du travail.
 — Je vous demande pardon, mais votre amendement s'applique en réalité à l'article 2 et la Chambre a décidé qu'on
 n'examinerait que les amendements se rapportant à l'article 3. Si vous proposiez dix-neuf ans au lieu de seize
 ans, ce serait régulier, mais, je le répète, votre amendement
@@ -3776,11 +3785,9 @@ LE PRÉSIDENT DE LA COMMISSION. — Elle a trait à l'article
 devais évidemment chercher, par un amendement, à réduire
 au minimum les effets nuisibles de cette disjonction.
 
-[p. 130] LE PRÉSIDENT DE LA COMMISSION. — J'en appelle à vous-
-
-même, monsieur Vaillant. Il faut respecter la décision de la
+M. [p. 130] LE PRÉSIDENT DE LA COMMISSION. — J'en appelle à vous-même, monsieur Vaillant. Il faut respecter la décision de la
 Chambre.
-M. Wazrer. — Respectez aussi le droit de l'orateur,
+M. Walter. — Respectez aussi le droit de l'orateur,
 monsieur Ferry.
 ÉpouarD VAILLANT. — Je respecte la décision de la
 Chambre.
@@ -3804,10 +3811,9 @@ Eh bien! je demande que l'enfant n'entre dans les ateliers
 qu'à partir de seize ans, si vous changez la durée de la
 journée de travail.
 Les observations qui ont été faites montrent que si vous
-admettez l'entrée de l'enfant dans les ateliers avant éet âge,
+admettez l'entrée de l'enfant dans les ateliers avant cet âge,
 vous lui faites subir un travail qui est extrêmement nuisible,
-non seulement à sa santé momentanée, mais à sa crois-.
-sance, au développement et à la force de son organisme.
+non seulement à sa santé momentanée, mais à sa croissance, au développement et à la force de son organisme.
 En effet, à partir de treize ans le développement d'un enfant exige, non moins que pour l'enfant plus jeune, des
 ménagements considérables. Si vous examiniez la santé de
 vos propres enfants qui sont dans les collèges, je vous demande si vous accepteriez qu'ils entrassent à l'âge de treize
@@ -3838,7 +3844,7 @@ voté cette disjonction, d'en atténuer les effets nuisibles en
 décidant que le vote ultérieur que vous émettrez ne s'appliquera pas aux enfants de douze et treize ans, comme le voulait jusqu'ici la loi du 2 novembre 1892, mais seulement aux
 enfants qui seraient arrivés à un âge suflisant pour pouvoir
 résister aux effets du surmenage industriel.
-. En outre de cela, à propos de l'examen physique qu'exige
+En outre de cela, à propos de l'examen physique qu'exige
 la loi de 1892, je vous demanderai d'accroître les garanties
 dans les articles ultérieurs. Il faut faire en sorte que l'enfant
 de seize ans ne soit admis dans les ateliers qu'à la condition
@@ -3849,12 +3855,12 @@ Dans ces conditions, j'espère que vous ne voudrez pas
 compléter les effets menaçants de la proposition faite par
 
 [p. 132] la commission du travail, et que vous les éviterez en décidant que l'âge d'admission ne pourra pas être inférieur
-seize ans.
+à seize ans.
 
 Je dépose entre les mains de M. le président une demande
 de scrutin. /Très bien! très bien! à l'extrême gauche)
 
-LE RAPPORTEUR. — La commission, d'accord avec le de
+M. LE RAPPORTEUR. — La commission, d'accord avec le
 
 Gouvernement, repousse l'amendement.
 
@@ -3863,9 +3869,12 @@ M. LE PRÉSIDENT. — Je mets aux voix le premier paragraphe de l'amendement de 
 Il y a une demande de scrutin, signée de MM. Villejean,
 Blanc, Chamerlat, etc.
 
-Nombre des votants.1/7 71.1. 4 CRC
+M. LE PRÉSIDENT. — Voici le résultat du dépouillement du scrutin: Nombre des votants.1/7 71.1. 4 CRC
 La Chambre des députés n'a pas adopté.
-Pour ladophon rer
+SCRUTIN RECTIFIÉ
+Nombre des votants 482
+Majorité absolue 242
+Pour l'adoption Contre
 La Chambre des députés n'a pas adopté.
 Ont voté contre les citoyens Colliard, Jourde, Labussière et Pierre
 Vaux.
@@ -3873,7 +3882,7 @@ Vaux.
 N'ont pas pris part au vote les citoyens Chassaing et Narbonne.
 
 Tous les autres citoyens ont voté pour.
-M. LE PRÉSIDENT. — Je donne lecture du deuxième [p. 133] parajeune ouvrière de seize à vingt ans ne pourra jamais
+M. LE PRÉSIDENT. — Je donne lecture du deuxième paragraphe: « § 2. — La durée du travail du jeune ouvrier et de la [p. 133] parajeune ouvrière de seize à vingt ans ne pourra jamais
 excéder la moitié de la durée de la journée de travail fixée
 par la loi pour l'ouvrier et l'ouvrière adultes. »
 
@@ -3881,7 +3890,7 @@ La parole est à M. Vaillant.
 
 M. Épouarp VAILLANT. — Messieurs, la commission du
 travail a déclaré qu'une de ses principales préoccupations
-était de détruire les effets fàächeux résultant du rapport
+était de détruire les effets fâcheux résultant du rapport
 inexact qu'il y avait entre la durée du travail de l'enfant et
 la durée du travail de la femme et de l'adulte. Eh bien, mon
 amendement apporte la solution de ce problème, non pas
@@ -3924,9 +3933,8 @@ l'une sur l'autre, déterminer une durée de travail régulière.
 
 Vous ne pouvez le nier, la solution qui consiste à protéger à la fois l'enfant et l'ouvrier adulte répond complètement au problème que la commission nous invite à résoudre: elle le résout à l'avantage de l'ouvrier et de l'enfant.
 
-Je vous demande done d'adopter cet amendement et de
-décider que, quelle que soit la durée de la journée de tra
-vail que vous fixerez, l'enfant ne pourra jamais travailler
+Je vous demande donc d'adopter cet amendement et de
+décider que, quelle que soit la durée de la journée de travail que vous fixerez, l'enfant ne pourra jamais travailler
 plus longtemps que la moitié du temps fixé pour l'ouvrier
 adulte. /Très bien! très bien! à l'extrême gauche)
 
@@ -3996,7 +4004,7 @@ fédéraux, mais encore dans nombre d'États, par exemple
 dans l'État de New-York, que nous voyons les travaux publics exécutés sous la loi de la journée de huit heures.
 Les effets en ont été excellents, et chaque rapport fait
 par les gouvernements des États, aussi bien que par le gouvernement des États-Unis, montre qu'on n'a qu'à se louer
-tous les points de vue, soit à celui du travail national, soit
+à tous les points de vue, soit à celui du travail national, soit
 à celui de l'ouvrier, de cet établissement de la journée de!
 huit heures. D'ailleurs, les États-Unis n'ont pas été les premiers à l'établir chez eux. La colonie de Victoria en Australie l'a établie et a démontré, par les faits, l'excellence de
 cette réforme. Elle l'a fait même dans des conditions peutêtre difficiles. La colonie de Victoria avait été, en effet, un
@@ -4024,7 +4032,7 @@ vue de la satisfaction grandissante des ouvriers, en voyant
 que sans abaissement des salaires la journée de travail
 était réduite à huit heures.
 
-le ministre du commerce disait, il y a quelques instants, qu'il jugeait impossible d'établir immédiatement la
+M. le ministre du commerce disait, il y a quelques instants, qu'il jugeait impossible d'établir immédiatement la
 journée de huit heures.
 
 Le gouvernement anglais, lui, n'a pas hésité à décréter
@@ -4049,7 +4057,7 @@ de la journée de huit heures, sans réduction de salaires,
 tant pour lui-même, patron, que pour ses ouvriers. À ce
 propos, je dirai que l'introduction de cette journée de huit
 heures dans l'industrie est non seulement d'intérêt privé
-[p. 138] mais aussi réellement d'intérêt national, que c'estune vraie
+[p. 138] mais aussi réellement d'intérêt national, que c'est une vraie
 réforme d'intérêt public sans dommage pour personne.
 
 Telle qu'elle est établie maintenant dans les cas particuliers dont j'ai cité les exemples, la journée de huit heures
@@ -4091,7 +4099,7 @@ montre que la journée de huit heures est avantageuse à la
 production, elle montre aussi qu'elle est pour les ouvriers
 plus avantageuse encore.
 [p. 139] Le fait est indéniable, et du moment qu'il est reconnu
-par les États voisins monarchiques, ilme semble qu'il serait
+par les États voisins monarchiques, il me semble qu'il serait
 
 temps que l'État français le reconnût aussi.
 
@@ -4145,14 +4153,14 @@ sera l'affermissement définitif de la République, et an
 moment où l'on parle de mesures de défense républicaine,
 on ne peut en prendre de plus efficace. En associant ainsi
 vos efforts à ceux de la classe ouvrière, vous travaillerez
-la fois et pour elleet pour la République /Très bien! très
-bien! sur divers bancs à l'extrême gauche) à
+à la fois et pour elle et pour la République /Très bien! très
+bien! sur divers bancs à l'extrême gauche)
 M. LE PRÉSIDENT. — Je mets aux voix les deux derniers
 paragraphes de l'amendement de M. Vaillant et ses
 collègues.
 M. LE RAPPORTEUR, — La commission etle Gouvernement
 les repoussent.
-M. LE PRÉSIDENT. — Il y a une demandede scrutin, signée
+M. LE PRÉSIDENT. — Il y a une demande de scrutin, signée
 de MM. Walter, Vaillant, Bourrat, Poulain, Lamendin,
 Nombre! des votants 41. 04 cute EONENTS
 Majorité absolue. le. CREUSER
@@ -4212,8 +4220,8 @@ astreints à un travail de plus de dix heures, laissant les
 trois autres catégories, c'est-à-dire les jeunes gens de seize
 à dix-huit ans, les femmes et les adultes travailler onze
 heures, cette durée de onze heures devant être réduite
-dix heures dans un délai à fixer.
-C'est un texte transactionnel entre le désir de la commission et du Gouvernement qui entendent laisser un délai
+à dix heures dans un délai à fixer.
+C'est là un texte transactionnel entre le désir de la commission et du Gouvernement qui entendent laisser un délai
 pour arriver à la journée de dix heures, et, d'autre part, le
 désir d'un très grand nombre de nos collègues qui veulent
 que la modification de la loi de 1892 ne puisse pas être une
@@ -4225,7 +4233,7 @@ demandons à la Chambre de voter est tout entier dans
 des nine LE
 [p. 143] Vunification du travail à un nombre d'heures déterminé
 pour tous les ouvriers d'un même établissement industriel.
-La proposition de notre collègue M. Groussier va à l'encontre de cetintérêt puisqu'elle crée deux catégories d'ouvriers avec une durée légale différente de travail et qu'elle
+La proposition de notre collègue M. Groussier va à l'encontre de cet intérêt puisqu'elle crée deux catégories d'ouvriers avec une durée légale différente de travail et qu'elle
 rend impossible l'unification que nous cherchons à réaliser.
 Dans ces conditions la commission ne peut que repousser
 l'amendement. /Très bien! très bien!)
@@ -4239,8 +4247,8 @@ loi de 1892 au point de vue du travail des enfants, et qu'on
 détermine le temps de onze heures seulement pour les
 adultes.
 
-Il est certain qu'ici on se préoccupe purement simplement des patrons qui ont résisté à la loi de 1892, jusqu'à ce
-jour, mais onnese préoccupe pas des patrons qui ont appliqué
+Il est certain qu'ici on se préoccupe purement et simplement des patrons qui ont résisté à la loi de 1892, jusqu'à ce
+jour, mais on ne se préoccupe pas des patrons qui ont appliqué
 cette loi dans leur industrie. Quelle sera la situation de ces
 patrons si demain vous reconnaissez qu'ils auront le droit
 de faire travailler pendant onze heures?
@@ -4248,7 +4256,7 @@ de faire travailler pendant onze heures?
 Quant à moi j'estime que, du moment qu'il y a un bénéfice acquis pour l'enfant, nous devons le conserver.
 
 Pour les adultes, nous pouvons parfaitement limiter
-dix heures la durée de la journée de travail et déterminer
+à dix heures la durée de la journée de travail et déterminer
 l'époque de l'application.
 
 Mais, je vous en prie, ne nous préoccupons pas des critiques qui ont pu être soulevées par les patrons contre la
@@ -4266,9 +4274,8 @@ l'adoption de l'amendement de mon collègue et ami
 M. Groussier. /Applaudissements à l'extrême gauche)
 M. LE PRÉSIDENT. — Je mets aux voix l'amendement de
 M. Groussier et ses collègues.
-M. CuaRLes Ferry, président de la commission. — La com- À
-mission, d'accord avec le Gouvernement, repousse l'amendement.
-LE PRÉSIDENT. — Il y a une demande de scrutin, signée
+M. CuaRLes Ferry, président de la commission. — La commission, d'accord avec le Gouvernement, repousse l'amendement.
+M. LE PRÉSIDENT. — Il y a une demande de scrutin, signée
 de MM. Groussier, Walter, Vaillant, Renou, Poulain, Paschal Grousset, Lamendin, Laloge, Fournière, Florent,
 La Chambre des députés n'a pas adopté.
 Nombre des votants," CENTRE ASS
@@ -4301,7 +4308,7 @@ payés d'ailleurs,
 
 nous l'envoyons à 86 abonnés ferme.
 
-nous faisons 8 services d'échange
+— à 235 abonnés éventuels: nous faisons 8 services d'échange
 et 5 services aux imprimeurs.
 
 Nous continuerons sans doute et nous finirons de
@@ -4309,23 +4316,21 @@ publier. dans le prochain cahier, les principaux do:uments commentés de la pré
 proposition de loi sur le travail des enfants, des filles
 mineures et des femmes dans les établissements indus
 Nous publions le 5 de chaque mois l'état de notre
-situation Jinancière à la fin du mois précédent.
-Au 31 janvier les souscriptions mensuelles régu=
-_lières, les souscriptions extraordinaires, les abonnements fermes et les abonnements gratuits payés
+situation financière à la fin du mois précédent.
+Au 31 janvier les souscriptions mensuelles régulières, les souscriptions extraordinaires, les abonnements fermes et les abonnements gratuits payés
 d'ailleurs nous avaient donné..... 1,580 fr.
-la même date le premier établissement et l'établissement des deux pré- Emiers cahiers nous avaient coûté... 2,140 fr.
+la même date le premier établissement et l'établissement des deux premiers cahiers nous avaient coûté... 2,140 fr.
 Nos recettes montaient donc à
 de nos dépenses.
-. Nous avions donc à cette date un
+Nous avions donc à cette date un
 égal environ à 27 de nos -dépenses.
 Pour établir l'équilibre, il ne dépend plus de nous de
 faire baisser les dépenses, car nous les avons réduites
 au moins possible: mais il dépend de nos correspondants
 de faire monter les recettes.
-Je dois à plusieurs correspondants des réponses prie
-vées. Je prie ces correspondants de vouloir bien me
+Je dois à plusieurs correspondants des réponses privées. Je prie ces correspondants de vouloir bien me
 pardonner si je fais passer devant la rédaction,
-fabrication et l'administration de ces cahiers. “4
+la fabrication et l'administration de ces cahiers.
 
 Nous prions nos correspondants de vouloir bien nous « pardonner si le quatrième cahier paraît en retard Ou
 ne paraît pas: la première moitié de ce troisième cahier

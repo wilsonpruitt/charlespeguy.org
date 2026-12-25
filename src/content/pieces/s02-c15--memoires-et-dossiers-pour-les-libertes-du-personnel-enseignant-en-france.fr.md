@@ -15,18 +15,17 @@ raison profondément triste et profondément grave ce
 quinzième cahier n'est pas plus que le quatorzième un
 mémoire ni un dossier du récent mouvement pour la
 liberté en Russie. Nous avons dû au dernier moment en
-faire un cahier — mémoires et dossiers — pour les -
+faire un cahier — mémoires et dossiers — pour les
 libertés du personnel enseignant en France.
 Des atteintes plus graves de jour en jour et plus
 générales sont portées aux libertés privées, — publiques, — civiques, — politiques, — du personnel
-Préparées par des circulaires, ces atteintes ont porté
+enseignant en France. Préparées par des circulaires, ces atteintes ont porté
 sur des personnes. A la rentrée nous publierons un
 dossier de ces circulaires. Mais nous n'avons pas voulu.
 tarder jusque-là pour présenter les mémoires et les
 dossiers que nous avons prêts des persécutions injustes
 récemment exercées contre les personnes.
-Les exemples abondaïent. Nous en avons choisi quel- “10
-ques-uns, ceux que nous connaissions le mieux ou qui
+Les exemples abondaient. Nous en avons choisi quelques-uns, ceux que nous connaissions le mieux ou qui
 nous paraissaient les plus caractéristiques.
 « Une atteinte particulièrement grave aux libertés élémentaires, à La liberté privée a été commise par l'autorité gouvernementale de la Haute-Vienne, où un inspecteur primaire, commandé de service par son préfet,
 
@@ -57,7 +56,7 @@ du Cénacle, qui motive principalement cette interpéllation.
 Il y a depuis quelques années, à Limoges, des cours, des
 conférences littéraires et scientifiques pour les jeunes filles
 et les femmes du monde, Cette œuvre — je m'empresse de
-le reconnaître — est une œuvre cléricale, et la place denos
+le reconnaître — est une œuvre cléricale, et la place de nos
 institutrices n'était nullement là, bien que, cependant,
 tous les cours ne fussent pas des cours religieux et que
 tous les conférenciers ne fussent pas des ecclésiastiques.
@@ -76,20 +75,19 @@ l'inspecteur d'académie et du préfet, on admonesta sévèrement ces institutri
 en les invitant à ne plus revenir au Cénacle. Elles n'y
 revinrent pas. Cette affaire avait fait si peu de bruit que
 personne n'y avait pris garde; elle était restée entre l'in-
-É (1) La séance était présidée par M. Barbey, vice-président.
+(1) La séance était présidée par M. Barbey, vice-président.
 
-quinzième cahier de la deuxième série
 [p. 4] specteur d'académie et le préfet, qui n'avait pas jugé utile
 de sévir trop sévèrement à ce sujet. Arrive M. Edgar Monteil. Comme, depuis son arrivée dans la Haute-Vienne, les
 femmes des fonctionnaires, terrorisées, n'osent plus aller
-la messe, il lui fallait faire revivre cette vieille affaire afin
+à la messe, il lui fallait faire revivre cette vieille affaire afin
 de faire montre de son zèle anticlérical et frapper ces malheureuses institutrices. Mais elles étaient nombreuses et
 quelques-unes avaient des défenseurs éloquents et résolus.
 
 L'une d'elles fut très énergiquement défendue par un conseiller général radical, et M. Edgar Monteil n'insista pas.
 Une autre se défendait d'elle-même, et c'est précisément
 celle qui avait commis l'imprudence de se faire présenter
-un conférencier: elle était fille du vénérable de la loge; on
+à un conférencier: elle était fille du vénérable de la loge; on
 n'y toucha pas. /Mouvements divers) Et alors on tomba sur
 deux directrices qui, depuis dix ou douze ans déjà, étaient
 à Limoges; elles avaient conquis, à force de travail et de
@@ -118,17 +116,16 @@ C'est alors que j'ai annoncé mon intention d'interpeller.
 M. Monteil, un peu inquiet, sentit — car il n'est point sot,
 loin de là — que la punition qu'il avait infligée à ces institutrices était un peu disproportionnée avec la faute qu'elles
 
-[p. 5] avaient commise etqu'elles pouvaient si bien croire oubliée
+[p. 5] avaient commise et qu'elles pouvaient si bien croire oubliée
 depuis longtemps.
 
 Il chercha à corser son acte d'accusation, et c'est alors
 qu'il commit un acte particulièrement grave pour un préfet.
 Il fit appeler dans son cabinet M. Gourdon, inspecteur
 primaire; il commença par lui dire qu'il n'était pas content
-de lui, lui reprochant de ne pas insufller suflisamment l'es-,
-prit laïque à ses instituteurs; il l'invita à demander son
+de lui, lui reprochant de ne pas insufller suflisamment l'esprit laïque à ses instituteurs; il l'invita à demander son
 changement. M. Gourdon, qui depuis longtemps est
-Limoges où il est estimé de tout le monde, fut un peu abasourdi de la sortie que lui faisait le préfet. Il se réclama
+à Limoges où il est estimé de tout le monde, fut un peu abasourdi de la sortie que lui faisait le préfet. Il se réclama
 des appréciations infiniment flatteuses des prédécesseurs de
 
 M. Monteil et de tous les inspecteurs d'académie quis'étaient
@@ -142,7 +139,7 @@ vrai, monsieur le préfet, ma femme va à la messe, mais cela
 
 ne m'empêche pas de remplir sérieusement mon devoir
 d'inspecteur primaire. » «
-Et en outre, vous avez un frère qui est curé. » /Exclamations à droile) — « C'est encore vrai, mais le jour où
+Et en outre, vous avez un frère qui est curé. » /Exclamations à droite) — « C'est encore vrai, mais le jour où
 mon frère a pris cette profession, il ne m'a pas consulté. »
 Quand il vit M. Gourdon ainsi impressionné par ces
 paroles sévères, le préfet ajouta: « Monsieur, ma police
@@ -162,42 +159,41 @@ primaire, eut le tort, le grand tort, d'obéir. Il alla chez
 mademoiselle Marsat, il lui expliqua ce qu'on attendait
 
 d'elle. Mademoiselle Marsat dit qu'elle ignorait même les
-titres de ces ouvrages, qu'elle n'avait jamäis eus chez elle.
+titres de ces ouvrages, qu'elle n'avait jamais eus chez elle.
 
-quinsième cahier de la deuxième série
 [p. 6] « Je vous crois, mais je suis obligé de fouiller partout. »
-M. Gourdon se livra, en effet, dans l'école, à une perqusition qui ne donna aucun résultat; c'est alors qu'il se
+M. Gourdon se livra, en effet, dans l'école, à une perquisition qui ne donna aucun résultat; c'est alors qu'il se
 déclara — toujours pour obéir aux ordres qu'il avait reçus —
 dans l'obligation de continuer ses recherches dans les
 appartements particuliers de mademoiselle Marsat. /Exclamations au centre et à droite) Il pénétra dans les appartements particuliers de l'institutrice…
 M. GotTERoONX. — Dans sa chambre à coucher! Appelez
 les choses par leur nom.
-M. LAVERTUION. —.… sans y trouver d'ailleurs le livre
+M. Lavertujon. —... sans y trouver d'ailleurs le livre
 qu'il y cherchait.
 Quand M. Gourdon revint à la préfecture, le préfet lui dit
-- qu'il avait été joué, et que mademoiselle Marsat avait été
+qu'il avait été joué, et que mademoiselle Marsat avait été
 plus fine que lui.
 Le lendemain, mademoiselle Marsat, inquiète de son
 sort, se rend elle-même à la préfecture. Le préfet la reçoit
 très bien; et comme elle parlait de ses livres, le préfet,
 dans un sourire, lui dit: « Mais, mademoiselle, vous avez
-le droit d'avoir chez vous tous les livres que vous voulez. » ee.
+le droit d'avoir chez vous tous les livres que vous voulez. »
 « Mais alors, répond mademoiselle Marsat, pourquoi Le.
 a-t-on fait chez moi, hier, cette perquisition? » — « Cette
 perquisition, c'est moi qui l'ai ordonnée, c'est moi quien
-ai donné l'ordre à l'inspecteur primaire a répondu M. le
+ai donné l'ordre à l'inspecteur primaire », a répondu M. le
 préfet.
 Dans cette affaire dite du Cénacle, approuvez-vous le
 préfet d'avoir si durement frappé deux directrices d'école,
 alors que d'autres, ni plus ni moins coupables, n'ont pas Ne
-Approuvez-vous la perquisition ordonnée par le préfet “3
+Approuvez-vous la perquisition ordonnée par le préfet
 chez une institutrice pour y rechercher des livres religieux?
 Approuvez-vous M. Edgar Monteil d'avoir rabaissé un
 honorable inspecteur primaire à ce misérable rôle de policier, d'inquisiteur? Le
-M. Ministre. — Messieurs, je passe aux incidents qui
+M. LE Ministre. — Messieurs, je passe aux incidents qui
 ont été la cause véritable de l'interpellation que M. Lavertujon vient de développer devant vous.
 
-[p. 7] la date du 13 mars dernier, paraissait un mouvement
+[p. 7] A la date du 13 mars dernier, paraissait un mouvement
 dans le personnel de l'enseignement primaire de la HauteVienne. Aussitôt des protestations s'élevaient dans certains
 milieux; une certaine émotion se produisait à Limoges, des
 polémiques très vives s'engageaient dans la presse locale et
@@ -208,35 +204,30 @@ politique et d'avoir frappé, pour obéir à des motifs peu
 honorables, deux institutrices qui, par leur passé et les
 services qu'elles avaient rendus à l'enseignement, se recommandaient à la bienveillance de leurs chefs.
 
-L'honorable M. Lavertujon m'annonça qu'il allait m''inter-,
-peller; je crus tout d'abord qu'il s'agissait d'une sorte de
+L'honorable M. Lavertujon m'annonça qu'il allait m''interpeller; je crus tout d'abord qu'il s'agissait d'une sorte de
 bouleversement dans le personnel primaire, de mutations
 ou de déplacements nombreux. Je me renseignai et j'appris
 que le mouvement portait sur onze noms et que parmi les
-onze déplacements, neuf avaient été prononcés avec avan-,
-cement ou pour des raisons de convenances personnelles
-? invoquées par les intéressés.
-Deux institutrices, directrices d'école à Limoges, made-
-moiselle Marsat et mademoiselle Carlus seules avaient été +2
+onze déplacements, neuf avaient été prononcés avec avancement ou pour des raisons de convenances personnelles
+invoquées par les intéressés.
+Deux institutrices, directrices d'école à Limoges, mademoiselle Marsat et mademoiselle Carlus seules avaient été
 déplacées par mesure disciplinaire.
 Cependant, la situation du département de la Haute-
 - Vienne ne laissait pas que de me préoccuper. Les polémiques augmentaient de violence et dans l'exagération, à
-laquelle, de toutes parts, on était entrainé, il était malaisé or
+laquelle, de toutes parts, on était entraîné, il était malaisé
 de démêler la vérité.
 Je chargeai un inspecteur général, M. Coutant, d'aller
 procéder sur place à une enquête.
 
 Cette décision n'impliquait un blâme ni pour le préfet ni
 pour l'inspecteur d'académie. Les inspecteurs généraux ont
-été créés précisément pour éclaircir les questions em- à
-brouillées et renseigner exactement le Gouvernement sur
+été créés précisément pour éclaircir les questions embrouillées et renseigner exactement le Gouvernement sur
 les affaires qui, comme celle qui nous occupe, agitent
 l'opinion.
 Étrangers aux départements et aux questions locales, les
 inspecteurs généraux ne peuvent être soupçonnés de subir
 les influences des coteries ou des partis. C'est pour cela
 
-quinzième cahier de la deuxième série
 [p. 8] que leurs avis nous sont précieux. M. Coutant partit donc
 pour Limoges. Il interrogea, il observa et, Le 3 avril, il me
 remit un rapport qui établit clairement ce qui suit
@@ -258,24 +249,23 @@ L'inspirateur et le directeur de l'œuvre du Cénacle est le
 P. Dublanchy, supérieur du collège Saint-Martial. Or, le
 collège Saint-Martial est l'établissement d'enseignement
 secondaire qui fait concurrence à notre lycée. C'est assez
-dire quel est l'esprit qui anime le Cénacle et ses profes- "1
-seurs. C'est assez dire aussi qu'à défaut d'autres considérations un pareil patronage aurait inspirer à tout le
+dire quel est l'esprit qui anime le Cénacle et ses professeurs. C'est assez dire aussi qu'à défaut d'autres considérations un pareil patronage aurait dû inspirer à tout le
 corps enseignant primaire une prudente réserve.
 On poursuivait évidemment au Cénacle un but politique
 il fallait être bien peu avisé pour ne pas s'en apercevoir.
-Des tentatives nombreuses furent faites auprès des “2
+Des tentatives nombreuses furent faites auprès des
 institutrices et des instituteurs pour les entraîner au
 Cénacle.
 Elles ne réussirent pas: presque partout elles furent
-à repoussées.
+repoussées.
 J'ai le regret de constater cependant que quelques
 maîtresses, les unes peut-être par curiosité, comme le
 disait l'honorable M. Lavertujon, les autres par un autre
-sentiment, répondirent aux invitations qui leur étaient “4
+sentiment, répondirent aux invitations qui leur étaient
 adressées: elles allèrent au Cénacle..
 
 [p. 9] Je le dis nettement, leur place n'était pas là. En assistant
-ces réunions, ces maîtresses ont manqué gravement à leur
+à ces réunions, ces maîtresses ont manqué gravement à leur
 devoir. /Très bien! très bien!) Si elles avaient à chercher
 des conseils ou à puiser des inspirations sur les hautes
 questions d'éducation, de pédagogie, de philosophie ou'
@@ -292,7 +282,7 @@ Une trentaine d'institutrices fréquentèrent inégalement
 
 le Cénacle. On ne les a pas toutes frappées: On n'en a
 frappé que deux. Ce qui montre que la mesure fut plutôt
-paternelle etn'eut pas le caractère de persécution qu'on
+paternelle et n'eut pas le caractère de persécution qu'on
 lui a attribué.
 
 M. GorTrERoX. — Pas pour elles, assurément!
@@ -309,10 +299,10 @@ de M. Coutant, j'estime qu'il était nécessaire de donner un
 sérieux avertissement aux institutrices qui peu à peu,
 glissaient sur la pente du Cénacle et que le mouvement
 signé par M. l'inspecteur d'académie et M. le préfet de la
-Haute-Vienne ne mérite aucune critique. -
+Haute-Vienne ne mérite aucune critique.
 
 M. Gorrerox. — Il fallait frapper tout le monde!
-M.ze Ministre. — On a déplacé les institutrices qui
+M. le Ministre. — On a déplacé les institutrices qui
 s'étaient le plus compromises, je veux dire qui avaient
 paru le plus souvent dans les réunions organisées par le
 P. Dublanchy. Ces institutrices, je le sais, ont protesté de
@@ -323,11 +313,10 @@ organisateurs du Cénacle. Elles s'étaient montrées dans
 des réunions dont le caractère clérical n'était pas douteux;
 c'était trop. Cela ne pouvait être toléré.
 
-quinzième cahier - de la deuxième série
-M. [p. 10] LAvVERTUION. — Elles avaient fréquenté le Cénacle ily
+M. [p. 10] Lavertujon. — Elles avaient fréquenté le Cénacle ily
 a longtemps, avant l'arrivée de M. Monteil, mais depuis
 un certain temps elles avaient cessé d'y aller.
-On aurait attendre une occasion nouvelle pour les
+On aurait dû attendre une occasion nouvelle pour les
 frapper et ne pas faire revivre une vieille affaire qui était
 oubliée de tout le monde!
 , M. LE Ministre. — Monsieur Lavertujon, nous ne discutons
@@ -336,8 +325,7 @@ plus tôt ou plus tard; nous discutons la question de fait.
 Mesdemoiselles Marsat et Carlus étaient-elles allées au
 Cénacle? Oui. Cette imprudence méritait-elle une mesure
 disciplinaire? Oui encore. Car ici, remarquez-le, la liberté
-de conscience de ces institutrices n'était nullement enga- à
-gée. Mesdemoiselles Marsat et Carlus n'ont pas été l'objet
+de conscience de ces institutrices n'était nullement engagée. Mesdemoiselles Marsat et Carlus n'ont pas été l'objet
 de mesures disciplinaires pour avoir manifesté leur croyance
 religieuse ou pour avoir suivi tel ou tel exercice religieux.
 Elles ont été déplacées pour avoir assisté à des conférences
@@ -347,7 +335,7 @@ M. Lavertujon vous a dit qu'à un moment donné M. le
 préfet dela Haute-Vienne avait donné l'ordre à M. l'inspecteur Gourdon de procéder à une perquisition au domicile
 particulier de mademoiselle Marsat.
 La presse s'est emparée de l'incident qui n'a pas tardé
-être défiguré par la passion des polémiques.
+à être défiguré par la passion des polémiques.
 Voici, d'après l'enquête à laquelle je me suis livré, ce
 qui s'est passé
 Le préfet a demandé à M. Gourdon de chercher dans la
@@ -355,7 +343,7 @@ bibliothèque de mademoiselle Marsat les deux livres dont
 M. Lavertujon vous a parlé. M. Gourdon, après avoir présenté ses objections, se rendit chez mademoiselle Marsat.
 Il l'appela dans la salle de la bibliothèque scolaire et
 examina les ouvrages qui s'y trouvaient.
-Gourdon demanda à mademoiselle Marsat
+M. Gourdon demanda à mademoiselle Marsat
 tion de voir sa bibliothèque personnelle. Mademoiselle
 Marsat affirma ne pas avoir les deux volumes désignés par
 le préfet et proposa à l'inspecteur de le conduire dans ses. À se
@@ -386,9 +374,9 @@ de près, quand on les réduit à leur proportion véritable, ce
 qu'il en reste.
 
 Mais ces incidents ont provoqué de l'émotion et donné
-lieu à de violentes campagnes de presse, Les esprits sesont
+lieu à de violentes campagnes de presse, Les esprits se sont
 échauffés. Afin de ramener chacun à une idée précise de
-- son devoir et pour éviter des malentendus dans l'avenir,
+son devoir et pour éviter des malentendus dans l'avenir,
 j'ai adressé à M. l'inspecteur d'académie une lettre que je
 vous demande la permission de vous lire. La voici
 la suite des incidents qui se sont produits récemment
@@ -404,7 +392,6 @@ prises contre ceux ou celles qui enfreindraient cette règle
 qui ne peut souffrir aucune exception.
 « Vous ne devez pas non plus tolérer que, dans les enquêtes
 
-quinzième cahier de la deuxième série
 [p. 12] administratives dont ils sont chargés par leurs chefs hiérarchiques, les inspecteurs de l'enseignement primaire empiètent sur les attributions de la police ordinaire. Ils ne doivent non plus tenir aucun compte ni de rapports secrets,
 ni d'indications dont ils ne pourraient contrôler personnellement l'exactitude. Leurs enquêtes doivent être conduites de,
 telle façon que les intéressés puissent toujours avoir connaissance des griefs ou accusations formulés contre eux et
@@ -422,13 +409,13 @@ communion, a répondu très fortement dans la Petite
 République du jeudi 11 courant. Nous publions cette
 réponse. Elle est très loin de satisfaire celui qui examinerait ce conflit au nom de la conscience privée
 — et au regard.de cette conscience. Mais elle est bonne
-au sens — et däns la mesure — où elle défend contre;.
+au sens — et dans la mesure — où elle défend contre;.
 les autorités sociales et politiques les libertés de la vie
 privée. Nous souhaitons que les nombreux collaborateurs de Jaurès à la Petite République lisent la défense se.
-à de Jaurès et constants avec lui-même cessent de dénoncer les petits fonctionnaires, les petites gens quise sont
+à de Jaurès et constants avec lui-même cessent de dénoncer les petits fonctionnaires, les petites gens qui se sont
 mis dans la même situation que lui.
 
-[p. 13] ‘“VÉRITÉ”
+[p. 13] VÉRITÉ”
 
 Sous ce titre, j'ai dit, il y a trois ans, aux lecteurs de
 la Petite République, qui j'étais, ce qu'étaient les miens.
@@ -450,11 +437,10 @@ manqué.
 C'est au lycée Molière que ma fille est élevée. Elle n'a
 pas eu, elle n'aura jamais d'autres maîtres que des
 maîtres laïques. Et j'espère bien que je saurai l'aider
-s'élever sans souffrance et sans crise à ce qui est à mes
+à s'élever sans souffrance et sans crise à ce qui est à mes
 yeux la vérité.
 Quant à ceux qui essayent d'abuser contre moi de
-l'inévitable et douloureux conflit de devoirs que la dis-_
-cordance présente du monde moral introduit jusque
+l'inévitable et douloureux conflit de devoirs que la discordance présente du monde moral introduit jusque
 dans la vie intime et familiale, je les plains plus encore
 
 [p. 14] que je ne les méprise. L'Église, et c'est son droit,
@@ -473,6 +459,8 @@ toutes mes forces et toutes mes faiblesses. Et sûr de ma
 loyauté entière, je ne renierai jamais rien de ma vie. Je
 ne désavouerai jamais rien de moi-même.
 
+Jean Jaurès
+
 La liberté professionnelle confine à la liberté privée.
 Ainsi un maître de conférences à l'École normale peut.
 publier ce qu'il veut dans un livre qui concerne son
@@ -481,21 +469,20 @@ nos camarades ont fait appel aux autorités gouverne
 mentales contre M. Ferdinand Brunetière pour ce que.
 
 cet universitaire avait librement émis son opinion dans « - son Manuel de l'Histoire de la Littérature française.
-. J'avais demandé à notre ami Daniel Delafarge de
+J'avais demandé à notre ami Daniel Delafarge de
 vouloir bien nous éclairer sur ce débat. Nous publions
 
-[p. 15] Mon cher Péguy, À ?
+aujourd'hui sa contribution: Mon cher Péguy, À ?
 
-Je ne me trompais pas quand je te disais que l'Universitaire de la Petite République avait écrit sur
+[p. 15] Je ne me trompais pas quand je te disais que l'Universitaire de la Petite République avait écrit sur
 M. Brunetière des articles inexacts. Je viens de relire
 ces articles, j'ai vérifié toutes les citations que j'ai pu,
-etmon impression première est devenue certitude. C'est
+et mon impression première est devenue certitude. C'est
 bien là une certaine propagande échafaudée sur des
-inexactitudes accumulées. Si la déformation dela vérité
+inexactitudes accumulées. Si la déformation de la vérité
 est indispensable à cette espèce de propagande, il vaut
 mieux travailler ailleurs.
-Je n'examinerai pas ici toutes les citations du journa- À
-liste, bien que je me sois imposé cette règle pour mon
+Je n'examinerai pas ici toutes les citations du journaliste, bien que je me sois imposé cette règle pour mon
 compte personnel. Ma lettre en serait démesurément
 allongée. Je mettrai seulement sous les yeux les confrontations les plus typiques: on verra très clairement
 quelle est la méthode du polémiste.
@@ -515,12 +502,12 @@ se trouve être la négation de tout ce que l'Église enseignait
 depuis plus de mille ans.
 Voilà une citation insinuante. Elle laisse entendre
 plus qu'elle ne dit. Mais est-elle rigoureusement exacte?
-Il préche la morale facile de l'abbaye de Thélème et
+]SI. Brunetière écrit textuellement: Manuel, pages 55-56: Il préche la morale facile de l'abbaye de Thélème et
 « en sa règle n'est que cette clause: Fais ce que voudras. » Seulement, cette morale, quand on l'examine,
 va plus loin qu'on ne croirait d'abord; elle a plus de
 portée, sinon plus de profondeur; et la règle des Thélémites se trouve étre finalement la contradiction ou la
 négation même de tout ce qu'enseignaient depuis plus
-à de mille ans alors et les mœurs et l'École et l'Église.
+de mille ans alors et les mœurs et l'École et l'Église.
 L'Universitaire a déplacé, resserré, supprimé, sans
 nous en prévenir; le texte qu'il cite n'est plus de M. Brunetière, mais du journaliste. Or, si innocente que soit
 à mes yeux la phrase incriminée, elle l'est bien moins
@@ -540,16 +527,16 @@ Nous voici à Descartes. Et ici je relève une suppression qui est tout à fait 
 pensée véritable de l'auteur cité
 Non, en vérité, le Discours Non! en vérité, le Disde la Méthode n'a point fait cours de la Méthode
 époque dans l'histoire de point fait époque dans
-nee pare! Here l'histoire de notre litiéralittérature à fini par devenir tare: ‘Pleine d'obiotes
-purement française, elle le A Le
+nee pare! Here l'histoire de notre littérature! Et si la littérature a fini par devenir tare: ‘Pleine d'obiotes
+purement française, elle le
 doit au réveil de l'idée chré- Pour le géomètre, les contienne. temporains du « philosophe/ » l'ont presque ignoré
 comme tel. Et si la littérature a fini par secouer le
 joug de toutes ces influences, qui semblaient conjurées contre elle pour pécher de devenir purement
-à française, elle le doit à de
+française, elle le doit à de
 tout autres causes, dont la
-première et la plus imporLe tante a été le réveil de
+première et la plus importante a été le réveil de
 l'idée chrétienne sous la
-À Jorme de l'idée janséniste.
+forme de l'idée janséniste.
 
 [p. 18] Négligeons toutes les différences de texte: la disparition des derniers mots de la phrase est assez inquiétante. Comment l'expliquer? Serait-ce qu'il faut à tout
 prix que M. Brunetière passe pour un jésuite?
@@ -573,25 +560,28 @@ Voici les exemples les plus probants de cette inexactitude qui est comme perpét
 cette fois-ci: À
 
 Cette première idée le con- Cette première idée le
-dait à une autre qui est de Conduit à une autre quiest
+dait à une autre qui est de Conduit à une autre qui est
 poursuivre à outrance tout de poursuivre à outrance
 ce qu'il trouve d'irrationnel et malheureusement par
 
 ou de déraisonnable dans tous les moyens — tout ce
 l'organisation de la société. quil trouve d'irrationnel
-ou seulement de déraison-
-. nable dans l'organisation « 8 de la société.
+ou seulement de déraisonnable dans l'organisation « 8 de la société.
 (1) Je les ai toutes retrouvées, sauf deux. Voici, par ordre, les
 pages d'où elles sont tirées, 225, 221, 229, 235, 255 (première “hong
 
-[p. 19] De ses attaques à la De là ses attaques contre
-religion qu'il considère à la religion qu'il considère
+[p. 19] deuxième colonne, dix-septième ligne
+
+De là ses attaques à la religion qu'il considère à la fois comme inhumaine et irrationnel te. page 349 petit texte De là ses attaques contre
+la religion qu'il considère à la religion qu'il considère
 Jois comme inhumaine et à la fois comme inhumaine,
 De uhonnelle. irrationnelle et « bonne
 pour la canaille ».
+PETITE RÉPUBLIQUE
+deuxième colonne, ligne 20
 Qu'au surplus dans sa po- Qu'au surplus, dans sa
 lémique injurieuse et gros- polémique injurieuse et
-sière contre le christianisme grossière contre le chris-
+grossière contre le christianisme grossière contre le chris-
 — il a manqué non seule- inisme — il a manqué
 ment de justice, mais de É derionce
 supériorité du christianisme 74 de For ane
@@ -616,8 +606,7 @@ de très frappant, et on ne les trouverait assurément
 pas cléricales, si on ne savait pas qu'elles sont de
 M. Brunetière. D'un bout à l'autre de l'article, j'ai
 éprouvé cette impression. — M. Brunetière n'est pas
-voltairien: mais sommes-nous tous voltairiens? M. Bru-.
-netière ne dissimule pas l'extrême prudence de Rabelais.
+voltairien: mais sommes-nous tous voltairiens? M. Brunetière ne dissimule pas l'extrême prudence de Rabelais.
 Mais est-il seul à Favoir notée?
 
 Allons-nous instituer de nouveaux saints, les saints
@@ -629,7 +618,7 @@ vivant, substituerons-nous une ridicule image d'Épinal
 ou une fade gravure de première communion?
 
 Voilà pourtant où peuvent mener les entraînements
-il faut que l'on reconnaisse à M. Brunetière le droit de
+de la polémique et l'obsession de la propagande. Ou il faut que l'on reconnaisse à M. Brunetière le droit de
 dire sa pensée sur Rabelais et sur Voltaire; ou bien il
 faut que l'on déclare Voltaire et Rabelais intangibles.
 Je ne vois pas de moyen terme.
@@ -637,8 +626,7 @@ Je ne vois pas de moyen terme.
 Et puis, à quoi bon ces réquisitoires? Ils ne sont pas
 
 plus vrais que des plaidoiries. Avec des citations bien
-choisies et sans même y opérer des suppressions avantageuses, je pourrais prouver tout aussi bien que M. Bru
-netière est libre-penseur.
+choisies et sans même y opérer des suppressions avantageuses, je pourrais prouver tout aussi bien que M. Brunetière est libre-penseur.
 Je lis, pages 404-405, petit texte: à
 
 Violence insultante de J. de Maistre dans la polémique; — et sa tendance au paradoxe. — L'apologie
@@ -666,31 +654,30 @@ Il est difficile, j'imagine, d'être plus net dans le blâme,
 
 [p. 22] et pourtant, c'est bien M. Brunetière qui a écrit ces
 lignes sévères.
-Plaisanterie, sans doute, que cette méthode de citation: mais ne pourrait-on pas dire aussi que les articles de Universitaire sont une plaisanterie prolongée.
+Plaisanterie, sans doute, que cette méthode de citation: mais ne pourrait-on pas dire aussi que les articles de Y Universitaire sont une plaisanterie prolongée.
 Entre les deux sans doute se trouve la vérité, toute
 simple et même naïve. Quand M. Brunetière publie un
 Manuel d'histoire littéraire, nous pouvons penser qu'il
 s'efforce d'être historien: c'est donc en historien ou du
 moins en lettré que l'on doit critiquer son ouvrage.
 Quand il publie des discours de combat, il se donne
-lui-même pour un orateur ou pour un polémiste catho- Llique, et par suite c'est en citoyen que nous devons les
+lui-même pour un orateur ou pour un polémiste catholique, et par suite c'est en citoyen que nous devons les
 discuter et les combattre. Mais pourquoi polémiquer
 hors de, propos, pourquoi tout confondre? La vieille
 distinction des genres avait du bon.
 Pourtant, ce n'est pas encore là ce qui choque le
-plus. Ce qui choque surtout, c'est que des amis intel- à
-lectuels prennent en main sans hésitation des armes
+plus. Ce qui choque surtout, c'est que des amis intellectuels prennent en main sans hésitation des armes
 dont ils ont souvent reproché à nos adversaires de se
 servir. Il y a des habiletés qu'on doit rejeter loin de soi,
 quand même elles pourraient contribuer à ce quon
 nomme la victoire. La vérité suffit.
-Sur les aitentats commis à Sens et à Auxerre par
+Sur les attentats commis à Sens et à Auxerre par
 l'autorité gouvernementale contre les libertés privées et
-Le civiques du personnel enseignant, nous avons demandé
+civiques du personnel enseignant, nous avons demandé
 nos renseignements à quelqu'un de singulièrement bien
 informé. On verra au ton du mémoire que l'auteur
 éprouvait une joie saine à le rédiger. Mieux vaut, quand
-on peut, l'action joyeuse que l'action maussade. ce
+on peut, l'action joyeuse que l'action maussade.
 
 [p. 23] Qu'il ne faut jamais se brouiller avec son curé
 En avril 1900, la Fédération socialiste de l'Yonne fit
@@ -705,11 +692,11 @@ discutée et même condamnée avec cynisme, comme
 s'il ne devait pas y avoir certains dogmes intangibles
 devant lesquels la Raison n'avait qu'à s'incliner humblement. Le Sans-Patrie s'oubliait au point de traiter
 le patriotisme de religion imbécile et sanglante.
-disait que les patries actuelles sont des agglomérations
+Il disait que les patries actuelles sont des agglomérations
 de gens réunis sous les mêmes lois, par le hasard ou
-- par la conquête, eux ou leurs ancêtres, sans qu'on leur
+par la conquête, eux ou leurs ancêtres, sans qu'on leur
 ait demandé leur consentement; que dans toutes les
-patries il y quel que soit le nom du gouvernement, -
+patries il y a, quel que soit le nom du gouvernement,
 une classe de gras, qui jouit, parfois sans travailler, de
 tous les avantages d'une civilisation raffinée, et une
 classe de maigres, très nombreuse, qui vit dans la gêne
@@ -719,23 +706,23 @@ quinzième cahier de la deuxième série
 [p. 24] “ennuyeuses, répugnantes, pénibles ou dangereuses de
 la société; que dans chaque patrie, à la suite de guerres
 anciennes faites pour les beaux yeux des anciens souverains au temps où ils étaient absolus, il s'est développé, à l'égard des voisins, un sentiment de jalousie
-- et de haïne qui s'appelle le patriotisme; que ce sentiment patriotique n'est nullement fait d'amour et de
+et de haine qui s'appelle le patriotisme; que ce sentiment patriotique n'est nullement fait d'amour et de
 solidarité pour les compatriotes, car au sein d'une
 même patrie les gras exploitent les maigres sans pitié
-et les haïines sont vives entre cléricaux et anticléricaux,
+et les haines sont vives entre cléricaux et anticléricaux,
 patrons et ouvriers, conservateurs et socialistes; il
 écrivait que le patriotisme haineux et jaloux est entretenu dans chaque pays par les classes dirigeantes,
 parce que le patriotisme sert à justifier l'existence des
 armées permanentes, sans lesquelles les déshérités se
 révolteraient contre les privilégiés; il disait enfin que
-les déshérités de toutes les patries devaient se donner -
+les déshérités de toutes les patries devaient se donner
 la main par dessus les frontières, qu'ils ont le devoir de
 s'opposer désormais, au besoin par la force, à toute
 guerre internationale et que s'ils doivent risquer leur
 vie, ils doivent le faire, non pour les intérêts des riches
 et des gouvernants de tous pays, mais pour améliorer
 leur propre sort.
-Il commentait la devise de l'Internationale: Proléaires de tous pays, unissez-vous! et il ajoutait mille
+Il commentait la devise de l'Internationale: Prolétaires de tous pays, unissez-vous! et il ajoutait mille
 autres propos qui donnaient l'impression fort nette qu'il
 avait dû jadis, au temps d'une certaine affaire Dreyfus,
 être vendu au syndicat des Juifs et qu'il était vendu
@@ -743,8 +730,7 @@ maintenant au roi d'Angleterre ou à l'empereur
 d'Allemagne.
 Or, il y avait à Sens un professeur qui, en dehors de
 ses classes, tenait des propos non moins abomix
-[p. 25] mables; il se disait socialiste, internationaliste, révolu- -
-tionnaire; il avait assez peu de respect humain et assez
+[p. 25] mables; il se disait socialiste, internationaliste, révolutionnaire; il avait assez peu de respect humain et assez
 peu de respect de lui-même pour faire sa société habi_tuelle d'ouvriers manuels, dont plusieurs étaient mal
 vêtus. C'était précisément M. Hervé.
 La rumeur publique eut vite fait de lui attribuer les
@@ -758,23 +744,22 @@ Sens est une ville d'archevèché: la cathédrale,
 massive, colossale, aux énormes clochers rectangulaires inachevés, sans flèche, se dresse géante au milieu
 de la plaine, si haute et si imposante que de loin toutes
 les autres maisons de la ville ne semblent que de
-misérables bicoques accrochées aux flancs de la maison es
+misérables bicoques accrochées aux flancs de la maison
 de Dieu: c'est là qu'officie M. Olivier, curé archiprêtre.
 Les dévotes de l'endroit le considèrent comme un
 foudre d'éloquence et un savant théologien: à ses
 heures, il versifie, non sans facilité ni élégance. Le
-. Saint Esprit l'a comblé de tous ses dons.
+Saint Esprit l'a comblé de tous ses dons.
 Ce qui ne gâte rien, en ces temps troublés où les
 grands principes s'obscurcissent, où l'Esprit du mal,
 non content de s'attaquer à la religion du Christ, ose
 s'en prendre à la religion de la Patrie, sous, cette robe
 de prêtre bat un cœur de patriote et de soldat.
-É Par quelle aberration, quel aveuglement le Sans-
+Par quelle aberration, quel aveuglement le Sans-
 Patrie en vint-il à affronter cette lumière de l'Église?
 Dieu aveugle ceux qu'il veut perdre!
 En novembre 1900, au départ de la classe, M. l'abbé
 
-quinzième cahier de la deuxième série
 [p. 26] Olivier convoqua les conscrits sénonais à une messe
 solennelle où il devait prononcer un sermon patriotique.
 ne la veille même de cette imposante manifestation,
@@ -794,11 +779,11 @@ votre Famille, à assister à cette religieuse et patriotique
 cérémonie, où une place spéciale vous sera réservée.
 Pour la Conférence
 Le Président :
-Je me suis rendu immédiatement chez M. l'Archi- « prêtre, avec qui je suis dans les meiïlleurs termes, »
-De comme avec tout le clergé sénonais, du reste, etila
+Je me suis rendu immédiatement chez M. l'Archi- « prêtre, avec qui je suis dans les meilleurs termes, »
+De comme avec tout le clergé sénonais, du reste, et il a
 bien voulu, par sympathie pour le Travailleur socialiste, me donner copie de l'allocution qu'il compte prononcer
 à cette religieuse et patriotique cérémonie.
-: Je m'empresse d'en donner la primeur à nos lecteurs:
+Je m'empresse d'en donner la primeur à nos lecteurs:
 Mes très chers frères,
 Au moment où les autorités civiles vous appellent à la
 caserne, il est de mon devoir de prêtre chrétien de vous
@@ -811,15 +796,15 @@ pas de réplique: dans son immortel sermon sur la montagne, que nous a transmis 
 maître s'exprime en ces termes
 « Vous avez appris qu'il a été dit: œil pour œil et dent
 pour dent.
-« Et moi je vous dis: ne résistez point au mal, mais siquelqu'un te frappe à la joue droite, présente-lui aussi
+« Et moi je vous dis: ne résistez point au mal, mais si quelqu'un te frappe à la joue droite, présente-lui aussi
 l'autre.
-« Et si quelqu'un veui plaider contre toi et t'ôter ta robe, DE
+« Et si quelqu'un veui plaider contre toi et t'ôter ta robe,
 laisse-lui encore le manteau.
 « Et si quelqu'un veut te contraindre d'aller avec lui une:
 lieue, vas-en deux. «
 Vous avez appris qu'il a été dit
 « Tu aimeras ton prochain et tu haïras ton ennemi.
-- « Maïs moi je vous dis: aimez vos ennemis et bénissez
+« Maïs moi je vous dis: aimez vos ennemis et bénissez
 ceux qui vous maudissent; faites du bien à ceux qui vous
 haïssent et priez pour ceux qui vous frappent-et vous per- are
 Voilà, mes très chers frères, l'essence de la doctrine chrétienne.
@@ -831,20 +816,19 @@ premier commandement d'un chef; si des grévistes affamés
 s'agitent pour réclamer une augmentation de salaires, il
 faut, si on vous l'ordonne, que vous tiriez à bout portant
 sur des hommes et des femmes désarmés, vos frères en
-- _Jésus-Christ; si quelque puissant a besoin, pour les intérêts
+Jésus-Christ; si quelque puissant a besoin, pour les intérêts
 de son commerce, d'un morceau de la Chine ou de l'Afrique,
 il faut, si on vous l'ordonne, que vous alliez, à coups de
 fusil, mettre à la raison ces pauvres gens, vos frères; pour
-ane lubie d'un chef d'État, il faudra, sans répliquer, vous
+une lubie d'un chef d'État, il faudra, sans répliquer, vous
 
-gainzième cahier de la deuxième série
 [p. 28] ruer sur de pauvres gens nés en Allemagne, en Italie ou
 
 en Angleterre qui ne demandent qu'à vivre en paix avec
 
 vous et qui eux aussi sont vos frères.
 En vérité je vous le dis: le métier de soldat, le métier de
-tueur d'hommes est incompatible avec la qualité de chrévous faut renier l'Évangile et votre dieu, ou refuser le
+tueur d'hommes est incompatible avec la qualité de chrétien. Il vous faut renier l'Évangile et votre dieu, ou refuser le
 service militaire.
 
 Les puissants, sans doute, vous traîneront dans leurs
@@ -856,14 +840,14 @@ cynique les préceptes du Christ.
 On n'est pas chrétien, mes très chers frères, sachez-le
 bien, parce qu'on marmotte à heure fixe des prières et des
 litanies: celui-là seul est vraiment chrétien qui se pénètre
-pratique aux dépens de sa liberté.
+de la doctrine du sermon de la montagne et au besoin la pratique aux dépens de sa liberté.
 J'ai libéré ma conscience de prêtre chrétien et fait mon
 devoir en ce qui me concerne.
 
 Le reste est entre les mains de Dieu.
 Ainsi soit-il.
 Si monsieur l'archiprêtre ne s'est pas moqué de moi
-è et des lecteurs du Travailleur socialiste, s'il prononce
+et des lecteurs du Travailleur socialiste, s'il prononce
 véritablement la simple et courageuse allocution que
 j'ai reproduite plus haut, ses confrères du clergé vont
 sentir, pour la première fois, ce qu'ils n'ont sans doute
@@ -896,18 +880,17 @@ En répondant avec empressement à mon appel, vous
 témoignez que vous avez compris le sentiment profond,
 patriotique, émotionnant qui nous réunit dans le temple
 avec vous et que vous préférez ce rendez-vous pieux
-tous les punchs d'honneur, je vous en félicite. Avouez
+à tous les punchs d'honneur, je vous en félicite. Avouez
 qu'elle est belle, touchante, admirable, la religion qui s'empare ainsi des émotions les plus légitimes du cœur humain
 pour les transfigurer et y ajouter, en les élevant jusqu'à
-ï elle, des douceurs, des espérances, des consolations infinies.
+elle, des douceurs, des espérances, des consolations infinies.
 Voici donc qu'à la veille de votre départ pour la caserne,
 elle vous convie avec tous ceux qui vous aiment, au pied
 
-quinzième cahier de la deuxième série
 [p. 30] des autels, en vous disant: c'est ici qu'il faut se faire des
 adieux quand on veut se revoir; en nous disant: priez
 pour ceux qui vont partir, car les jours d'absence auront
-leurs fatigues, leurs tristesses, leurs périls peut-être. Deman54 dez au Dieu des armées que ces fils de France triomphent
+leurs fatigues, leurs tristesses, leurs périls peut-être. Demandez au Dieu des armées que ces fils de France triomphent
 sur tous les champs de bataille où ils seront appelés à combattre demain.
 La première victoire qu'il faut demander pour eux, c'est
 celle de la santé, car la vie c'est déjà une milice, militia
@@ -927,15 +910,15 @@ en main, c'est la religion qui fait les soldats complets, qui
 inspire et soutient la fidélité chevaleresque, qui est comme
 un rayon de soleil sur le drapeau national, qui jette sur
 l'armée entière je ne sais quelle pourpre magnifique, quelle «
-pompe solennelle que rien n'égale, que rien ne remplace, à
+pompe solennelle que rien n'égale, que rien ne remplace,
 que rien n'éclipse. C'est la foi, en effet, qui enseigne que le
-patriotisme est une vertu, que le Dieu qui a pleuré sur sa Le
+patriotisme est une vertu, que le Dieu qui a pleuré sur sa
 cité, qui est mort pour le monde les bras en croix, le cœur
 ouvert, nous commande d'aimer comme lui notre patrie
 jusqu'au sang, que quiconque depuis, vit et combat au serre ATTENTATS DANS L'YONNE
 [p. 31] vice de son pays est un être sacré; il ne fait pas seulement métier de soldat, il fait métier de christ, de sauveur,
 et s'il vient à mourir, ce n'est pas une victime simplement,
-cest un martyr, car il a combattu pour les foyers et les
+est un martyr, car il a combattu pour les foyers et les
 autels, pro aris et focis. Vous donc, chers jeunes gens, qui,
 lorsque l'ange de la France feuilletant les registres où sont
 inscrites les réserves saintes de la nation, a fait l'appel,
@@ -946,25 +929,24 @@ restez fidèles à votre double drapeau. Sur l'un, vous lisez
 Honneur et vaillance! sur l'autre: Religion et vertu! Servez
 votre pays, servez votre Dieu, c'est tout un, sans faiblesse,
 sans lâcheté, à la façon des Bayard, des Duguesclin, des de
-Lamoricière, des Mac-Mahon, des de Sonis, des Courbet. “a.
+Lamoricière, des Mac-Mahon, des de Sonis, des Courbet.
 Soyez comme eux, partout et toujours, des Français sans
 peur et des chrétiens sans reproche.
 Ainsi soit-il!
 - La lettre de M. l'abbé Olivier nous est arrivée trop
 tard pour que nous ayons pu la communiquer à notre
-- camarade Sans-Patrie; l'abbé Olivier n'y perdra rien
+camarade Sans-Patrie; l'abbé Olivier n'y perdra rien
 pour attendre: notre ami commentera dans notre prochain numéro la parole du saint homme.
 
 E. Nous avons reçu de M. l'archiprêtre Olivier une nouvelle missive de laquelle il réclame l'insertion ainsi que
 de celle contenant les commentaires qui encadraient
 son sermon aux conscrits. Cette publication ne peut en
 rien nous gêner malgré qu'elle contienne une charitable
-- et bien chrétienne dénonciation qui ne portera pas —
+et bien chrétienne dénonciation qui ne portera pas —
 n'en déplaise à M. l'archiprètre; — si nous n'avons pas
 inséré extenso, c'est que l'exiguïté du format du
 
-quinzième cahier de la deuxième série
-[p. 32] Travailleur socialiste nous oblige à nous montrer parci- monieux de ses colonnes même pour les correspondants
+[p. 32] Travailleur socialiste nous oblige à nous montrer parcimonieux de ses colonnes même pour les correspondants
 qui, comme M. l'archiprêtre Olivier, veulent bien se
 mettre gratuitement à notre disposition. Cependant,
 comme nous tenons à être agréable jusqu'au bout
@@ -976,7 +958,7 @@ Voici ces deux lettres
 Monsieur l'Administrateur-Gérant
 du Travailleur socialiste
 Merci pour votre nouveau et gracieux envoi. Il me fait
-a pourtant constater à regret que vous avez cru devoir et pouvoir sous-entendre la lettre explicative qui accompagnait
+pourtant constater à regret que vous avez cru devoir et pouvoir sous-entendre la lettre explicative qui accompagnait
 et encadrait mon allocution aux conscrits. Je reviens
 demander à votre justice, à votre impartialité, encore et
 toujours au nom de mon droit une première fois reconnu,
@@ -990,7 +972,7 @@ d'atticisme, que le saint homme qui signe toujours, lui, est
 un peu moins naïf et beaucoup moins menaçant que vous
 l'avez dépeint. Si j'ai la naïveté, en effet, de croire à la sincérité de toutes les opinions, — aurai-je donc tort? — j'estime en revanche que les menaces ne sont pas de mise
 entre gens bien élevés qui connaissent et observent toujours les égards mutuels qu'ils se doivent. En cela j'ai
-sùrement raison; aussi veuillez agréer l'assurance que de
+sûrement raison; aussi veuillez agréer l'assurance que de
 mon côté, à moins d'y'être contraint, je ne me départirai
 
 [p. 33] pas de l'esprit de charité et de mansuétude évangélique qui
@@ -1023,12 +1005,11 @@ sa traduction trop libre et très fantaisiste du texte évangélique n'ait, à p
 obligé, parce qu'elle pourrait donner le change à vos lecteurs, d'en désavouer la paternité.
 Si votre correspondant m'avait interviewé comme il le
 dit, voici le texte exact, authentique, qu'il leur aurait transmis, que je vous prie et vous requiers au besoin de leur
-transmettre avec ces explications vertu et dans la
+transmettre avec ces explications en vertu et dans la
 
-quinzième cahier de la deuxième série
 [p. 34] mesure du droit de réponse, dont votre courtoisie n'aura
 pas de peine, j'en veux être sûr, à me reconnaître le bénéfice.
-D'ailleurs, les reporters que j'ai vus dans mon auditoire, -
+D'ailleurs, les reporters que j'ai vus dans mon auditoire,
 facilement reconnaissables à l'églantine qui fleurissait leur
 boutonnière, pourront confronter avec leurs notes prises
 sur un bénitier fort surpris de leur servir de pupitre. Sous
@@ -1041,17 +1022,17 @@ numéro)
 Voilà, sinon complet, du moins fidèle dans son résumé,
 le texte d'une allocution qui n'a rien de commun, vous le
 voyez, avec celle que me prêtait votre correspondant. Son
-amitié, puisque amitié il y me pardonnera ce démenti
+amitié, puisque amitié il y a, me pardonnera ce démenti
 qui était nécessaire: Amicus Plato, magis amica Veritas.
 à Archiprêtre de la cathédrale de Sens
-l'abbé Olivier ne se plaindra pas, cette fois, que
+M. l'abbé Olivier ne se plaindra pas, cette fois, que
 nous ne lui ayons pas fait bonne mesure. Nous lui en
 donnons plus qu'il n'avait le droit d'en exiger. Notre
 camarade Sans-Patrie nous a d'ailleurs demandé avec
 instance d'imprimer toute cette prose, nous lui laissons
 maintenant la parole:
 à Qui je suis?
-Sans doute un salarié, salarié de l'État, d'une pagnie ou d'un particulier, à qui son patron défend,
+Sans doute un salarié, salarié de l'État, d'une Compagnie ou d'un particulier, à qui son patron défend,
 sous peine de mise à pied, d'écrire sous sa signature
 ce qu'il pense de l'état social actuel et des puissants du
 jour. Ah! si je voulais, moi aussi, prêcher aux pauvres
@@ -1063,12 +1044,12 @@ tout dire, de tout écrire impunément. Il n'est jamais
 dangereux de hurler avec les loups. Oui, je le sais, il
 serait plus brave, plus chevaleresque, de braver tous
 les dangers, de se laisser jeter sur le pavé et de signer
-._ quand même; il ne manque pas, parmi nos adversaires,
+quand même; il ne manque pas, parmi nos adversaires,
 de bons apôtres pour nous donner ces conseils désintéressés. Ces conseils, je les trouve excellents à ne pas
 suivre; ma poltronnerie — puisque poltronnerie il y a
 — a d'ailleurs des limites: si mes articles contenaïient
 jamais une diffamation à l'égard d'un particulier, ou
-des propos subversifs et immoraux suséeptibles detomber sous le coup des justes lois, qu'on me poursuive;
+des propos subversifs et immoraux suséeptibles de tomber sous le coup des justes lois, qu'on me poursuive;
 on verra que je ne me terrerai pas, que je ne me déroberai pas derrière notre camarade gérant. Je connais
 un anarchiste que j'estime et que je respecte autant que
 je le plains, qui, depuis 189%, est au bagne pour n'en
@@ -1076,15 +1057,14 @@ avoir pas dit plus long que je n'en dis chaque semaine
 dans ce journal. J'ai donc conscience de risquer encore
 quelque chose, même abrité sous un pseudonyme; et je
 ne suis point naïf, ni M. l'abbé Olivier non plus, au
-point de ne pas savoir que je suis à la merci d'une réaction violente nullement impossible, à la merci d'une per- -
-quisition aux bureaux du journal où à mon domicile,
+point de ne pas savoir que je suis à la merci d'une réaction violente nullement impossible, à la merci d'une perquisition aux bureaux du journal où à mon domicile,
 d'une dénonciation ouverte et franchement canaille d'un
 adversaire politique, ou mieux d'une dénonciation voilée, discrète, jésuitique, d'une bonne âme de prêtre.
-- Pour en finir avec cette question, étrangère, en somme,
+Pour en finir avec cette question, étrangère, en somme,
 au sujet que je dois traiter aujourd'hui, je souhaite
 quinzième cahier de la deuxième série
 
-[p. 36] l'archiprêtre de montrer au service de ses idées, s'il
+M. [p. 36] l'archiprêtre de montrer au service de ses idées, s'il
 y a pour lui un jour quelque danger à le faire, le courage et l'audace que je mets dès aujourd'hui, malgré
 
 mon pseudonyme, au service des miennes.
@@ -1097,9 +1077,9 @@ attribuais, avec une ironie évidente, dans notre numéro
 d'il y a quinze jours, mon intention manifeste était, non
 point de chercher une querelle personnelle à M. l'abbé
 Olivier, que je ne connaissais alors ni de vue ni de
-à nom, mais de montrer d'une façon frappante et saisissante à nos lectedts combien le catholicisme actuel diffère profondément du christianisme évangélique.
+nom, mais de montrer d'une façon frappante et saisissante à nos lectedts combien le catholicisme actuel diffère profondément du christianisme évangélique.
 
-à A l'appui de ma thèse, j'ai cité des passages significatifs du fameux sermon sur la montagne: « Vous avez
+A l'appui de ma thèse, j'ai cité des passages significatifs du fameux sermon sur la montagne: « Vous avez
 appris qu'il a été dit: œil pour œil, et dent pour dent.
 
 « Et moi je vous dis: ne résistez pas au mal, mais
@@ -1113,44 +1093,43 @@ robe, laisse-lui encore le manteau.
 une lieue, vas-en deux.
 
 « Vous avez appris qu'il a été dit
-« Tu aimeras ton prochain ettu haïras ton ennemi
+« Tu aimeras ton prochain et tu haïras ton ennemi
 mais moi je vous dis: aimez vos ennemis et bénissez
 ceux qui vous maudissent: faites du bien à ceux qui
 vous haïssent et priez pour ceux qui vous frappent et
 
-é vous persécutent. »
+vous persécutent. »
 
 Je pourrais ajouter que lors de l'arrestation de Jésus,
 
 l'un de ses disciples, portant la main sur son épée, en
 [p. 37] frappa un des policiers et lui emporta l'oreille, ce que
-é voyant, Jésus lui dit, au témoignage de Mathieu: « Re-
-mets ton épée en son lieu, car tous ceux qui auront
+voyant, Jésus lui dit, au témoignage de Mathieu: « Remets ton épée en son lieu, car tous ceux qui auront
 pris l'épée périront par l'épée. »
 Ou l'Évangile ne signifie rien, ou ces passages signifient clairement que Jésus a formellement interdit de
-riposter à la violence par la violence. es
+riposter à la violence par la violence.
 Mais peut-être, comme un simple faussaire du
 deuxième bureau de l'état-major, ai-je altéré sciemment le texte sacré pour lui faire dire le contraire de
-ce qu'il dit? Peut-être aï-je cité saint Mathieu d'après
+ce qu'il dit? Peut-être ai-je cité saint Mathieu d'après
 une Bible protestante qui aura déformé le texte authentique? Ce songe creux de Sans-Patrie, « totalement
-étranger aux leçons de l'histoire nationale ne connaît
+étranger aux leçons de l'histoire nationale », ne connaît
 peut-être rien non plus aux choses de l'Écriture sainte!
 l'archiprêtre n'est pas loin de le croire et de le dire. De
 - Il trouve que ma traduction « trop libre et très fantaisiste
-Vraiment! j'ai beau être depuis longtemps convaincu ne
+du texte évangélique » n'a « à première vue, aucim air véridique ». Vraiment! j'ai beau être depuis longtemps convaincu
 que le catholicisme et le christianisme n'ont plus rien
-de commun, je ne m'attendais pas à ce qu'un prêtre se
+de commun, je ne m'attendais pas à ce qu'un prêtre
 catholique, non des moindres, fût assez peu familier
 avec l'Évangile pour ne pas reconnaître à première vue
 le texte authentique du sermon sur la montagne. Ma
-traduction « trop libre et très fantaisiste qui n'a, « à
-première vue, aucun air véridique est la traduction
+traduction « trop libre et très fantaisiste », qui n'a, « à
+première vue, aucun air véridique », est la traduction
 exacte, fidèle, littérale, d'un texte latin que M. l'abbé
 Olivier ne saurait récuser sans danger pour son salut
 dans l'autre monde. Au fait, M. l'abbé Olivier ne le
 “connait peut-être pas. Peut-être n'a-t-il jamais entendu
 parler d'un certain texte, communément appelé la Vulquinzième cahier de la deuxième série
-x. [p. 38] géte, qui est Le seul texte des livres saints que l'Église
+x. [p. 38] gâte, qui est Le seul texte des livres saints que l'Église
 catholique reconnaisse comme authentique et garantisse
 tel; peut-être ignore-t-il qu'un certain concile de Trente,
 réuni au seizième siècle pour enrayer les progrès du
@@ -1160,8 +1139,8 @@ préparer cette édition qui parut sous un de ses successeurs, le pape Clément 
 catholique que j'ai sous les yeux, l'édition de 1859,
 approuvée par D. Auguste, archevêque de Paris.
 Sacra,
-maximi, jussu recognila et Clementis VIII auctoritate
-edita) C'est le texte de cette édition que j'ai traduit
+maximi, jussu recognila et démentis VIII auctoritate
+édita) C'est le texte de cette édition que j'ai traduit
 littéralement, scrupuleusement. Que M. larchiprêtre
 prenne surtout garde, maintenant qu'il sait avoir affaire
 au vrai texte évangélique, de le méconnaître: en tête de
@@ -1177,7 +1156,7 @@ tout autre lecteur connaissant un peu le latin. Si ma
 traduction n'est pas, comme je l'affirme, exacte, fidèle,
 littérale, je consens à mettre vingt sous dans le tronc
 de saint Pierre ou de saint Antoine de Padoue et à en
-a donner autant pour l'œuvre des messes en faveur des
+donner autant pour l'œuvre des messes en faveur des
 âmes du Purgatoire.
 (A suivre)
 
@@ -1224,7 +1203,7 @@ authentique et garanti tel un certain texte des Livres.
 
 concile de Trente, réuni au seizième siècle pour enrayer les
 
-Me progrès du protestantisme, en a décidé la publication, qu'un
+progrès du protestantisme, en a décidé la publication, qu'un
 pape s'est appelé Sixte-Quint et un autre Clément VII. »
 
 Un savant de cette taille ne devrait-il pas occuper la
@@ -1232,9 +1211,7 @@ chaire d'histoire en Sorbonne? :
 
 Je me demande, stupéfié, comment, à quel prix, par combien d'investigations il a pu se procurer un volume aussi
 
-rare, aussi introuvable que la Biblia sacra, Vulgatae editionis, Sixti Pontificis maximi jussu recognita et Cle-
-
-à mentis VIII auctoritate edita; surtout dans l'édition
+rare, aussi introuvable que la Biblia sacra, Vulgatae editionis, Sixti Pontificis maximi jussu recognita et démentis VIII auctoritate edita; surtout dans l'édition
 princeps de 1859, approuvée par un certain D. Auguste,
 
 archevêque de Paris, qui a daigné, lui, du moins, nous
@@ -1252,22 +1229,22 @@ votre bienveillance me reste fidèle,une suite à ses premières
 et si précieuses révélations. Mais, j'y pense, puisque vous
 avez la bonne fortune de posséder ces pages « qui me sont
 
-trop peu familières où le docte commentateur a lu, dans
+trop peu familières », où le docte commentateur a lu, dans
 un texte translucide, traduit par ses soins, « sans faux-
 
-à sens, sans contre-sens que l'Évangile du Christ convie
-« les conscrits à refuser le service militaire qu'il enseigne
+à sens, sans contre-sens », que l'Évangile du Christ convie
+« les conscrits à refuser le service militaire », qu'il enseigne
 
 « l'incompatibilité du métier des armes avec la qualité de
 chrétien priez-le donc de traduire pour la galerie, avec la
 
-clarté qui le distingue, un texte qu'iltrouvera apparemment
+clarté qui le distingue, un texte qu'il trouvera apparemment
 
 dans le même volume, s'il est complet, en saint Mathieu,
 
 du [p. 41] quae sunt Caesaris, Caesari; et un autre, qu'il trouvera
-sets 2 et 4: qui resistit potestati, Dei ordinationi resistit…
-est, vindex iram qui malum agit. Priez-le de relire Se.
+sets 2 et 4: qui résista potestati, Dei ordinationi resistit…
+est, vindex iram qui malum agit. Priez-le de relire
 en saint Mathieu, chapitre vi, l'histoire du centurion
 qui se flatte, si je comprends le latin, d'avoir des soldats
 sous ses ordres: Habens sub me milites; de leur commander et d'en être obéi: et s'il trouve, dans ses textes,
@@ -1277,7 +1254,7 @@ qui autorise, qui engage à ne pas tirer au sort, à
 refuser de porter les armes et d'en user au besoin, à condamner le recrutement des milices régulières; s'il n'y trouve
 pas tout le contraire, dix fois plus généreux que lui, je
 m'engage d'honneur, à mon tour, à aller verser en personne
-vingt francs dans le tronc de la veuve à la prochaine tenue “es
+vingt francs dans le tronc de la veuve à la prochaine tenue
 solennelle de la loge maçonnique. Belle et unique occasion; )
 dont il voudra profiter, en faveur des frères et amis, pour
 faire pleuvoir sur le temple une manne inattendue et pour
@@ -1285,7 +1262,7 @@ prélever sur un profane, en faveur des chers afliliés, un
 tribut extraordinaire.
 EMILE OLIVIER ES à
 Archiprètre de Sens
-Nous constatous d'abord que M. l'archiprètre ne conteste plus l'authenticité des textes évangéliques, cités
+Nous constatons d'abord que M. l'archiprètre ne conteste plus l'authenticité des textes évangéliques, cités
 par notre camarade Sans-Patrie, ni l'exactitude de sa
 traduction. Nous en prenons acte.
 l'archiprêtre se replie sur sa seconde ligne de
@@ -1293,29 +1270,27 @@ retranchements: il oppose à notre ami de nouveaux
 textes. Sans-Patrie, à qui nous communiquons la nouvelle lettre de M. l'archiprètre, nous dit qu'il a prévu
 l'objection et qu'il y répond plus bas. Que M. Olivier
 veuille donc attendre la fin de la démonstration de notre
-camarade. .
-
-quinzième cahier de la deuxième série
+camarade.
 [p. 42] l'archiprêtre « qui est plus généreux » que notre
-se ami, dit-il, et qui sans doute aussi est plus riche
+ami, dit-il, et qui sans doute aussi est plus riche
 (M. l'abbé ne suit-il pas en toutes choses les préceptes
 de Jésus, ses préceptes sur la pauvreté comme ses préceptes sur la non résistance au mal par la violence
-l'archiprètre offre, le cas échéant, sion luiprouvequ'il.
+l'archiprètre offre, le cas échéant, si on lui prouve qu'il
 a tort, de verser vingt francs pour le Tronc de la Veuve
 à la prochaine tenue solennelle de la Loge maçonnique
 notre ami Sans-Patrie, qui n'a pas l'honneur d'appartenir
-à la franc-maconnerie, malgré ses sympathies pourelle,
+à la franc-maçonnerie, malgré ses sympathies pour elle,
 préférerait que M. l'abbé Olivier fit son versement à la
 caisse du Travailleur socialiste. Sans-Patrie, qui est un
-garçon très intéressé, prêche pour son saint. Nous transmettons respectueusement sa requête à M. l'aréhiprètre.
-Poe La parole est maintenant à notre camarade: À
+garçon très intéressé, prêche pour son saint. Nous transmettons respectueusement sa requête à M. l'archiprètre.
+La parole est maintenant à notre camarade: À
 Dans une nouvelle lettre, dont je ne m'amuserai pas
-souligner et à relever les insinuations (l'insinuation est
-décidément un genre où les ecclésiastiques réussissent -
+à souligner et à relever les insinuations (l'insinuation est
+décidément un genre où les ecclésiastiques réussissent
 assez bien), ni les grosses malices, M. l'abbé Olivier
 renonce à contester l'authenticité de mon texte évangélique et l'exactitude de ma traduction. Celle-ci, « trop
-libre et très fantaisiste qui n'avait « à première vue
-Le aucun air véridique à une seconde lecture plus minutieuse de M. l'abbé Olivier, lui aura semblé, comme je
+libre et très fantaisiste », qui n'avait « à première vue
+aucun air véridique », à une seconde lecture plus minutieuse de M. l'abbé Olivier, lui aura semblé, comme je
 l'affirmais, exacte, fidèle et littérale. M. l'abbé n'en
 souffle plus mot. J'aurais voulu que franchement, carré
 ment, il avouât que sur le premier point c'est moi qui
@@ -1323,9 +1298,8 @@ ai raison.
 [p. 43] Peu importe, d'ailleurs, puisque M. l'abbé Olivier bat
 en retraite. Il bat en retraite, maïs il revient à la charge
 avec de nouveaux textes dont je ne songe pas à nier
-l'existence. Il s'agit de savoir s'ils infirment véritable- -
-ment le texte du sermon sur la montagne.
-l'archiprètre m'oppose ou plutôt oppose à Jésus
+l'existence. Il s'agit de savoir s'ils infirment véritablement le texte du sermon sur la montagne.
+M. l'archiprètre m'oppose ou plutôt oppose à Jésus
 Jésus lui-même, et non seulement Jésus, mais Fapôtre
 Paul. Que M. l'archiprêtre prenne garde que si le maître
 et le disciple sont en contradiction absolue sur un point,
@@ -1342,15 +1316,14 @@ contradiction manifeste, absolue, avec l'ordre formel,
 impératif, émanant de Jésus-Christ lui-même, et exprimé
 de la façon la plus nette dans le sermon sur la montagne. Si au contraire il veut dire par là qu'il faut être
 soumis et résigné aux puissances, en sous-entendant
-condition qu'elles ne commandent rien de contraire à la
+à condition qu'elles ne commandent rien de contraire à la
 loi de Dieu, alors ce texte ne prouve rien non plus contre
 le texte évangélique.
 Mais dans les Évangiles eux-mêmes, M. l'abbé Olivier
 croit trouver quatre textes qui détruisent ou atténuent
 les rudes et formelles paroles du sermon sur la montagne.
-à J'ai le regret de déclarer à M. l'abbé Olivier que ces
+J'ai le regret de déclarer à M. l'abbé Olivier que ces
 
-quinzième cahier de la deuxième série
 [p. 44] quatre textes prouvent encore moins que les textes de
 Paul.
 Celui où il est question du centurion (Matthieu, vm) -
@@ -1358,7 +1331,7 @@ ne prouve absolument rien; que nos lecteurs en jugent.
 je 11 s'agit d'un officier qui vient supplier Jésus de guérir
 un de ses serviteurs atteint de paralysie dans sa maison.
 Jésus lui dit: « J'irai et le guérirai. » Mais l'officier impatient lui répond en substance: « Quand je dis à un
-de mes soldats de nr'obéir, il obéit sur un signe; un
+de mes soldats de m'obéir, il obéit sur un signe; un
 signe de toi, et sans que tu te déplaces, sans me faire
 attendre, mon serviteur sera guéri. »
 Voilà en substance ce que contient le passage en
@@ -1374,26 +1347,26 @@ Restent les trois textes de Mathieu (xx, 21), de Marc
 (&u, 17), de Luc (xx, 25), qui tous trois rapportent la
 même scène et les mêmes propos de Jésus. Voici cette
 scène exactement résumée: Des dévots, juifs, ennemis;
-des doctrines nouvelles de Jésus, essayèrent dele perdre
-en_lui arrachant par surprise une parole imprudente,
+des doctrines nouvelles de Jésus, essayèrent de le perdre
+en, lui arrachant par surprise une parole imprudente,
 quelque propos subversif contre l'autorité. Ils vinrent
-« Maître, nous savons que tu es véritable, que tu [p. 45] enseignes la voie de Dieu en vérité et que tu ne te soucies
+à lui en disant: « Maître, nous savons que tu es véritable, que tu [p. 45] enseignes la voie de Dieu en vérité et que tu ne te soucies
 de personne: car tu ne regardes point à l'apparence des
 hommes. «
-Dis-nous donc ce qu'il te semble de ceci: Est-ilpermis de payer le tribut à César ou non? Et Jésus, connaissant leur malice, leur répondit: Hypocrites, pourquoi me tentez-vous? Montrez-moi la monnaie du tribut;,
+Dis-nous donc ce qu'il te semble de ceci: Est-il permis de payer le tribut à César ou non? Et Jésus, connaissant leur malice, leur répondit: Hypocrites, pourquoi me tentez-vous? Montrez-moi la monnaie du tribut;,
 et ils lui présentèrent un denier.
-« Et leur dit: De qui sont cette image et cette
+« Et il leur dit: De qui sont cette image et cette
 inscription ? «
 Ils lui répondirent: De César.
 « Alors, il leur dit: Rendez donc à César les choses
 qui sont à César et à Dieu celles qui sont à Dieu.
 « Et ayant entendu ceci, ils en furent étonnés et le
 laissant, ils s'en allèrent. »
-l'abbé croit m'embarrasser par le fameux « Rends
-Es: à César ce qui appartient à César ». Cela ne peut vouloir dire, selon mon savant contradicteur, qu'une chose
+M. l'abbé croit m'embarrasser par le fameux « Rends
+à César ce qui appartient à César ». Cela ne peut vouloir dire, selon mon savant contradicteur, qu'une chose
 c'est qu'il faut obéir au gouvernement, même quand il
 demande le service militaire.
-Il faut vraiment n'avoir rien compris à toute cetie
+Il faut vraiment n'avoir rien compris à toute cette
 scène si dramatique du novateur religieux aux prises
 avec de bons apôtres qui veulent le perdre, pour oser
 tirer de ce passage de pareilles conclusions. Les enne-!
@@ -1405,7 +1378,6 @@ les Juifs contre César ni contre Hérode; sans répondre
 directement, franchement à la question qu'on lui pose,
 au sujet de l'impôt, il répond finement — par un propos
 
-quinzième cahier de la deuxième série
 [p. 46] très vague et fort peu compromettant: « Rendez à César
 ce qui est à César, et à Dieu ce qui est à Dieu ».
 Mais ce qui est à Dieu, Jésus a précisément pris le
@@ -1418,12 +1390,12 @@ est inexact, tant qu'il n'aura pas trouvé des paroles du
 Christ approuvant la violence et le massacre, dans certains cas déterminés, j'ai le droit de dire que le christianisme primitif est bien une religion douce, ennemie
 de toute violence, les condamnant toutes sans exception, la religion de la fraternité universelle.
 La beauté et l'honneur du christianisme évangélique,
-sa supériorité sur les religions étroites, locales, nationales du paganisme consistent-elles pas justement
+sa supériorité sur les religions étroites, locales, nationales du paganisme ne consistent-elles pas justement
 en cette affirmation que tous les hommes, sans distinction de pays, sont fils d'un même dieu, qu'ils doivent se
 traiter en frères, refréner par l'amour et la fraternité »
 leurs passions égoïstes et violentes? Otez du christianisme cet admirable sermon sur la montagne qui, même
 aux yeux des athées épris d'idéal, est une des pages les
-é plus belles de l'histoire de l'humanité, parce qu'elle
+plus belles de l'histoire de l'humanité, parce qu'elle
 marque une étape capitale dans son évolution vers la
 fraternité universelle, et dites-moi ce qui reste de
 grand dans le christianisme?
@@ -1434,7 +1406,7 @@ Nous recevons de M. l'abbé Olivier la lettre suivante:
 Monsieur l'Administrateur-Gérant
 Confiant de nouveau mon droit à votre loyauté, sûr
 d'avance de n'avoir pas besoin de recourir à d'autres
-moyens, je vous prie et vous requiers de publier extenso,
+moyens, je vous prie et vous requiers de publier m extenso,
 dans votre plus prochain numéro, la lettre qui suit, ma
 dernière réponse, directe cette fois, à votre camarade.
 Monsieur Sans-Patrie
@@ -1451,8 +1423,7 @@ par vous en faveur de votre thèse et mis faussement dans
 ma bouche, ne vous autorisent pas à dire, à me faire dire
 surtout que le Christ, mon Maître, devenu soudain le
 vôtre, à sa grande surprise et à celle du public, convie
-« les conscrits à refuser le service militaire ni qu'il proclame « l'incompatibilité du métier des armes avec la qua-
-à lité de chrétien ». Car voilà {extuellement votre traduction
+« les conscrits à refuser le service militaire », ni qu'il proclame « l'incompatibilité du métier des armes avec la qualité de chrétien ». Car voilà {extuellement votre traduction
 ou votre commentaire, comme vous voudrez, que je persiste à trouver, à déclarer franchement, carrément trop
 libre et très fantaisiste. C'est fait et tous vos faux-fuyants
 n'ont pas dépisté nos lecteurs, soyez-en sûr.
@@ -1464,7 +1435,7 @@ chinoises et vos discussions byzantines ne donnent le
 change à personne, ayez-en l'assurance.
 En somme, provoqué, j'ai répondu. — C'était mon droit.
 — Vous le dirai-je, provoqué à nouveau, je ne répondrais
-plus, car ce serait mon déshonneur. Il ne peut me convenir, en effet; de verser ma prose plus longtemps (même en ue.
+plus, car ce serait mon déshonneur. Il ne peut me convenir, en effet; de verser ma prose plus longtemps (même en
 face d'un adversaire courtois), dans une feuille où je vous
 plains sincèrement d'écrire, quand vous êtes exposé, comme
 dans le dernier numéro, à trouver, faisant suite à votre
@@ -1472,43 +1443,41 @@ article, sous le couvert apparent de votre pseudonyme, un
 « ntrefilet sans signature, le seul qui n'en ait point, comme
 pour vous en laisser la responsabilité, où l'on annonce
 sérieusement et pour la seconde fois — c'est une récidive
-— « le départ subit d'un vicaire de la cathédrale de Sens -
+— « le départ subit d'un vicaire de la cathédrale de Sens
 avec mademoiselle B... ». Jugez du crédit que donne à vos:.
 démonstrations diffuses et embarrassées le voisinage d'une
-vérité comme celle-là.; “4
+vérité comme celle-là.;
 Vous m'accusiez d'insinuations, quand, combattant
-visière levée, j'essayais, pour connaître mon adversaire, de
+à visière levée, j'essayais, pour connaître mon adversaire, de
 percer à jour le masque sous lequel il s'est dérobé jusqu'au
-bout. Comment qualifierez-vous ce genre d'accusations ano- À
-nymes? Peut-être vous les appellerez « un procédé de discussion loyale tout au plus « une grosse malice » comme
+bout. Comment qualifierez-vous ce genre d'accusations anonymes? Peut-être vous les appellerez « un procédé de discussion loyale », tout au plus « une grosse malice » comme
 vous dites si finement. Eh bien! moi, j'appelle cela, en bon
-français, et en toute vérité évangélique: un mensonge, DE
+français, et en toute vérité évangélique: un mensonge,
 une lâcheté, une infamie. Aussi, c'est le tribunal, si j'en 55)
 crois les intéressés, qui prendra soin de nous départager,
 qui se chargera de commenter lui-même ce texte vraiment
 trop libre et très fantaisiste, et d'appliquer la loi qui protège jusqu'à présent, grâces à Dieu, l'honneur des citoyens:
 En déposant la plume, je lui laisse donc la parole, et, en
 vous adressant ma carte p. p. c. je vous donne un rendez
-vous prochain dans l'enceinte de la justice, où nous assis- a
-teront l'un et l'autre nos amis respectifs, assis sur des
-bancs divers, les miens à celui des calomniés, les vôtres à …
+vous prochain dans l'enceinte de la justice, où nous assisteront l'un et l'autre nos amis respectifs, assis sur des
+bancs divers, les miens à celui des calomniés, les vôtres à
 celui des calomniateurs.:
 Archiprêtre de Sens
 [p. 49] Cette fois, ce n'est plus une retraite, c'est une
 déroute: M. l'Archiprêtre, qui déjà esquissait un prudent mouvement en arrière et ne soufllait plus un mot
 du texte évarigélique que Sans-Patrie lui mettait sous le
 nez, aujourd'hui se sauve à toutes jambes, en lançant
-la tête de notre ami des épithètes malsonnantes que
-l'abbé Olivier prend peut-être pour des arguments,
+à la tête de notre ami des épithètes malsonnantes que
+M. l'abbé Olivier prend peut-être pour des arguments,
 mais que notre ami, avec sa bonhomie et son indulgence coutumières, prendra tout simplement pour de
 grosses malices.
-à Mais admirez le jésuitisme du saint homme! Durant
+Mais admirez le jésuitisme du saint homme! Durant
 toute sa polémique avec notre camarade, vous avez vu
 ses lourdes insinuations et ses pénibles efforts pour
 faire dégénérer une discussion purement théorique en
 une question de personnes. Aujourd'hui, pour couvrir
 sa piteuse défaite, n'imagine-t-il pas de greffer sur sa
-polémique avec Sans-Patrie une discussion sur un entrefilet auquel celui-ci est entièrement étranger et qui, ect
+polémique avec Sans-Patrie une discussion sur un entrefilet auquel celui-ci est entièrement étranger et qui,
 d'ailleurs, n'a absolument rien à voir avec le débat
 institué sur le christianisme primitif et le catholicisme
 actuel.
@@ -1523,14 +1492,13 @@ bien réels, mais il est inexact qu'un vicaire de la Cathédrale ait disparu ave
 confondu avec un autre prêtre d'une autre ville du
 diocèse, actuellement curé de V... Nous rectifions notre
 
-quinzième cahier de la deuxième série
 [p. 50] erreur plus loin et nous exprimons à MM. les Vicaires
 de la cathédrale tous nos regrets de les avoir mêlés
 une histoire à laquelle ils sont restés étrangers.
 Mais nous espérons que, malgré notre rectification,
-les Vicaires ne renonceront pas à leur.intention de
+MM. les Vicaires ne renonceront pas à leur.intention de
 nous poursuivre pour diffamation ou, à leur défaut,
-le Curé de V... Ce jour-là, nous n'aurons pas de
+M. le Curé de V... Ce jour-là, nous n'aurons pas de
 peine à prouver au tribunal qu'il n'y a vraiment diffamation que
 là où il y a intention diffamatoire et que,
 dans notre pensée, il n'entrait aucune intention de diffamer les deux amoureux en cause.
@@ -1544,12 +1512,11 @@ tillantes, si le procès dont on nous menace vient au
 jour.
 Hélas! nous tremblons que les intéressés, les calomniés, ne soient comme M. Olivier que des matamores
 qui menacent tout d'abord d'aller jusqu'au bout et qui,
-au bon moment, se dérobent prudemment. Allons, ne.
+au bon moment, se dérobent prudemment. Allons,
 messieurs les Vicaires, allons, monsieur le Curé de V...-
-traînez-nous devant les tribunaux, sans peur des écla- #4
-boussures et surtout sans crainte de faire de la:
+traînez-nous devant les tribunaux, sans peur des éclaboussures et surtout sans crainte de faire de la:
 réclame au Travailleur Socialiste.
-l'Archiprètre — envers qui nous voulons être juste
+M. l'Archiprètre — envers qui nous voulons être juste
 — n'a pas craint de nous en faire un peu en écrivant.
 dans nos colonnes: sitôt que le public sénonais a
 appris qu'il pouvait lire dans notre journal un sermon
@@ -1586,8 +1553,6 @@ En terminant, permettez-moi, monsieur l'Archiprêtre, de
 mettre au bas de ma lettre la simple formule de politesse
 que vous avez omise au bas de la vôtre et dont la cour-
 
-- quinzième cahier de la deuxième série
-
 [p. 52] - toisie la plus élémentaire fait un devoir à tous les gens
 bien élevés; permettez-moi, dis-je, de vous saluer avec tout
 
@@ -1601,18 +1566,18 @@ Dans sa lettre d'aujourd'hui — sa dernière lettre,
 hélas! — M. l'abbé Olivier, au lieu d'essayer de réfute
 les objections graves que je faisais, il y a huit jours,
 aux textes qu'il invoquait, se borne pour toute réponse
-à qualifier mon dernier article de « discussions byzannes » et de « subtilités chinoises ». M. l'abbé Olivier
-- me permettra de ne pas prendre ces qualificatifs amers
+à qualifier mon dernier article de « discussions byzantines » et de « subtilités chinoises ». M. l'abbé Olivier
+me permettra de ne pas prendre ces qualificatifs amers
 pour des arguments sérieux: le moindre essai de
 réfutation eût mieux fait l'affaire de nos lecteurs et leur
 eût paru plus digne de mon distingué contradicteur. —
 
 Je ne sais si ces mêmes lecteurs, peu au courant des
-ù finasseries et des distinguo des écrivains ecclésiass
+finasseries et des distinguo des écrivains ecclésiass
 tiques, ont savouré, comme elle le méritait, la phrase
 où M. l'abbé Olivier me déclare qu'il persiste à trouver
 
-4 commentaire Cette phrase est un pur chef-d'œuvre
+4 commentaire ». Cette phrase est un pur chef-d'œuvre
 de casuistique. En bon français, cette phrase alam-…
 biquée et entortillée signifie simplement que ma tra=
 
@@ -1622,7 +1587,7 @@ violence, mais si quelqu'un te frappe à la joue droite,
 présente-lui aussi l'autre l'Évangile dit bien encore
 « Aimez vos ennemis et bénissez ceux qui vous maudissent; faites du bien à ceux qui vous haïssent et
 priez pour ceux qui vous frappent et vous persécutent
-l'Évangile dit bien tout cela, mais je n'ai pas le droit,
+», l'Évangile dit bien tout cela, mais je n'ai pas le droit,
 selon M. l'abbé Olivier, d'en conclure, d'en tirer ce
 commentaire, cette interprétation que toute violence, à
 plus forte raison la guerre, la pire de toutes les violences,
@@ -1638,18 +1603,17 @@ question de la non résistance par la violence, je montrerai prochainement leurs
 points aussi fondamentaux.
 Mais revenons à mon commentaire « trop libre et très
 fantaisiste » du sermon sur la montagne.
-deux commentaires admissibles du texte que j'invoque;
+Que M. l'archiprètre le veuille ou non, il n'y a que deux commentaires admissibles du texte que j'invoque;
 je le mets au défi d'en trouver un troisième soutenable
 et plausible.
 Il y a d'abord l'interprétation étroite, littérale, rigoureuse: « Le Christ a formellement interdit derépondre
 
 quinzième cahier de la deuxième série
-[p. 54] à à la violence par la violence et a ordonné d'aimerses
-me ennemis; donc un chrétien ne peut se prêter à aucun
-acte de violence à main armée: il ne peut tuer; ilne
-peut être soldat, car la fin du métier militaire c'estla
-guerre. » Cetie interprétation est la seule qui me
-é paraisse vraiment lozique pour un chrétien sincère.
+[p. 54] à la violence par la violence et a ordonné d'aimer ses ennemis; donc un chrétien ne peut se prêter à aucun
+acte de violence à main armée: il ne peut tuer; il ne
+peut être soldat, car la fin du métier militaire c'est la
+guerre. » Cette interprétation est la seule qui me
+paraisse vraiment lozique pour un chrétien sincère.
 C'est celle que j'attribuais ironiquement à M. l'abbé
 Olivier dans le sermon fantaisiste que je lui ai prêté
 avec une si vilaine indélicatesse. Ah! certes, cette
@@ -1658,13 +1622,13 @@ ni des gens de petite foi, comme dirait Jésus. Il est
 plus facile de débiter tout un chapelet ou de lire du
 bout des lèvres, pendant deux heures consécutives par
 jour, des litanies et des prières, que de faire violence
-sacrifier tout entier au triomphe d'un idéal pareil.
-n'en resle pas moins vrai que cette soif d'idéal, des
+à ses instincts de jouissance et de combativité et de se sacrifier tout entier au triomphe d'un idéal pareil.
+Il n'en reste pas moins vrai que cette soif d'idéal, des
 hommes l'ont eue au‘point de pratiquer à la lettre
-principe de la non résistance au mal par la violence.
-Pendant les trois premiers siècles du christianisme; “4
+le principe de la non résistance au mal par la violence.
+Pendant les trois premiers siècles du christianisme;
 des chrétiens, vrais disciples du Christ, ceux-là, se sont
-laissé persécuter, torturer, au milieu des moqueries de °14
+laissé persécuter, torturer, au milieu des moqueries de
 la populace d'alors, sans essayer la moindre résistance: 4 se
 Au seizième siècle, lorsque la Réforme protestante à
 mis une partie de la société européenne face à face
@@ -1673,7 +1637,7 @@ fidèles pendant douze siècles par l'Église romaine, il
 s'est trouvé en Allemagne une secte, celle des Mén0Le nites, assez idéaliste et assez chrétienne pour refuser, ue.
 a”: sans violence, passivement, de contribuer à la défense
 armée du pays; au dix-septième siècle, les Quakers,
-: autre secte protestante encore nombreuse en Amérique,
+autre secte protestante encore nombreuse en Amérique,
 
 [p. 55] s'est obstinément refusée et se refuse encore au service
 militaire; enfin, en notre siècle, en Russie, des villages
@@ -1681,11 +1645,11 @@ entiers ont refusé au nom de l'Évangile de servir dans
 larmée du tsar. Ces doux réfractaires, les Doukhobors, ont répondu aux policiers et aux soldats du tsar:
 « Faites de nous ce que vous voudrez; nous rendrons
 au tsar ce qui est dû au tsar et à Dieu ce qui est dû
-Dieu; frappez-nous; tuez-nous; mais nous ne serons
+à Dieu; frappez-nous; tuez-nous; mais nous ne serons
 point soldats, nous n'apprendrons pas à tuer des
-hommes, car tous les hommes sont nos frères. » On les Re.
+hommes, car tous les hommes sont nos frères. » On les
 a persécutés; on a envoyé les meneurs en Sibérie, on a
-fait mourir sous le knoui, devant leurs femmes et leurs
+fait mourir sous le knout, devant leurs femmes et leurs
 enfants, ces doux pacifiques; rien n'y a fait; ne pouvant
 exterminer tout ce monde, dont l'attitude héroïque
 trouvait des admirateurs dans toutes les classes de la
@@ -1737,7 +1701,7 @@ guerre, de toute violence; que la défense du territoire de
 l'Évangile; mais que toute guerre offensive, toute guerre
 qui tend à détruire par la violence les foyers et les
 autels d'un autre peuple est une abomination à laquelle
-- un chrétien, si dégénéré qu'il soit, ne doit point se
+un chrétien, si dégénéré qu'il soit, ne doit point se
 soumettre, même sous la menace de la prison ou de la
 mort. Avec la crédulité des ouailles catholiques, si
 confiantes dans la parole de leurs prêtres, en cinquante
@@ -1749,32 +1713,30 @@ force brutale et l'idolâtrie du sabre, elle eût étoufté se
 dans leur germe les conflits internationaux et elle eût
 réparé, dans une certaine mesure, par ce grand service
 rendu à l'humanité, toutes ses violences et tous ses
-crimes passés. -
+crimes passés.
 Cette interprétation opportuniste, terre à terre, s'est
 encore trouvée trop élevée pour l'esprit et le cœur du
-curé-archiprêtre de Sens. Même à ce devoir restreint -
+curé-archiprêtre de Sens. Même à ce devoir restreint
 et élémentaire, M. l'abbé Olivier a manqué gravement:
 que nos lecteurs plutôt relisent son sermon. Sans se
 laisser éblouir par la beauté de la forme, par ces
 images grandioses qui révèlent en M. l'abbé Olivier un
-nouveau Bossuet (je leur recommañhde tout particulière--
-ment « l'ange de la France feuilletant les registres où
+nouveau Bossuet (je leur recommañhde tout particulièrement « l'ange de la France feuilletant les registres où
 sont inscrites les réserves saintes de la nation que
-nos lecteurs aïllent droit au fond. Qu'ils jugent la misérable pensée du prêtre catholique en la comparant à la
+nos lecteurs aillent droit au fond. Qu'ils jugent la misérable pensée du prêtre catholique en la comparant à la
 parole sublime de Jésus.
-- Pour M. l'abbé Olivier « quiconque, depuis (depuis
+Pour M. l'abbé Olivier « quiconque, depuis (depuis
 
-é quinzième cahier. de la deuxième série
-[p. 58] Jésus), vit et combat au service de sa patrieestun être
+[p. 58] Jésus), vit et combat au service de sa patrie est un être
 sacré; il ne fait pas seulement métier de soldat, il fait
 métier de christ, de sauveur et s'il vient à mourir, ce.
 n'est pas une victime simplement, c'est un martyr,
-il a combattu pour les foyers et les autels. » Et tout le
+car il a combattu pour les foyers et les autels. » Et tout le
 reste du sermon est une glorification enthousiaste du
 métier de tueur d'hommes. « Servez votre pays, s'écrie
 le savant et éloquent prédicateur (c'est M. l'abbé Olivier
 que je veux dire), servez votre Dieu, c'est tout un, sans
-faiblesse, sans lâcheté, à la facon des Bayard, des Duguesclin, des de Lamoricière, des Mac-Mahon, des de me:
+faiblesse, sans lâcheté, à la façon des Bayard, des Duguesclin, des de Lamoricière, des Mac-Mahon, des de
 Sonis, des Courbet. Soyez, comme eux, partout ettou
 jours, des Français sans peur et des chrétiens sans
 reproche. »
@@ -1785,21 +1747,21 @@ du Christ, ou tout au moins, s'il a le droit de s'affubler?
 de n'importe quel nom, il donne à tous ceux chez qui le
 sens critique n'a pas été atrophié par les pratiques ma:
 chinales et l'enseignement de mots du séminaire, la
-preuve manifeste qu'ilest resté complètement fermé a
+preuve manifeste qu'il est resté complètement fermé a
 l'esprit du christianisme primitif.
 Si je n'étais pas, selon l'heureuse trouvaille de
-l'abbé Olivier, « totalement étranger aux leçons de.
-l'histoire nationale j'ajouterais que le sermon de
-l'archiprêtre donne l'impression qu'au séminaire 2 à
+M. l'abbé Olivier, « totalement étranger aux leçons de.
+l'histoire nationale », j'ajouterais que le sermon de
+]M. l'archiprêtre donne l'impression qu'au séminaire 2 à
 n'a appris l'histoire que dans le manuel du P. Loriquet.
 Mon distingué contradicteur ne semble-til pas croire,
 en effet, que les héros qu'il propose à l'admiration des
-à conscrits n'ont jamais combattu que pour la défense de
+conscrits n'ont jamais combattu que pour la défense de
 la patrie, des foyers et des autels? Ne croit-il pas [p. 59] bonnement que les armées n'ont servi et ne servent qu'à ce:
 rôle défensif? Voyons? est-ce qu'ils défendaient leurs
 foyers et leurs autels les soudards napoléoniens qui
-ont envahi et saccagé la Prusse en 1806, qui ont voléet
-massacré les Espagnols, de 1809 à 1813, qui ont déchaïîné contre eux, par la marche sur Moscou, l'insurrection nationale et religieuse du peuple russe? Et les
+ont envahi et saccagé la Prusse en 1806, qui ont volé et
+massacré les Espagnols, de 1809 à 1813, qui ont déchaîné contre eux, par la marche sur Moscou, l'insurrection nationale et religieuse du peuple russe? Et les
 Lamoricière, les Mac-Mahon, les Sonis qui ont conquis
 tant de galons et de croix en enfumant les Arabes dans
 les grottes du Dahra, en coupant leurs arbres fruitiers,.
@@ -1816,8 +1778,7 @@ je lui soumets depuis le début de cette polémique, je le
 prie de rassurer sa conscience. Il a contre lui l'Évangile
 sans doute, mais il a pour lui l'Église catholique tout
 entière qui, depuis des siècles, méconnaît et viole cyniquement le précepte évangélique de la non résistance au
-mal par la violence. Au huitième siècle déjà, les mis-
-- sionnaires qui évangélisaient les Germains appelaient
+mal par la violence. Au huitième siècle déjà, les missionnaires qui évangélisaient les Germains appelaient
 les guerriers catholiques de la France d'alors contre les
 païens récalcitrants et l'un de leurs chefs, Charlemagne,
 faisait décapiter, en un seul jour, 4.500 prisonniers
@@ -1825,8 +1786,7 @@ saxons. Du onzième au treizième siècle, l'Église lançait
 des millions de catholiques contre les musulmans qui
 occupaient Jérusalem: ce furent les cmæisades. Lors de
 
-quinzième cahier de la deuxième série
-É [p. 60] “la première, il y eut un tel carnage d'infidèles que dans
+[p. 60] la première, il y eut un tel carnage d'infidèles que dans
 l'un de leurs temples, le sang s'élevait jusqu'à la bride
 des chevaux, à quelques pas de l'endroit où avait été
 “304 crucifié celui qui avait apporté au monde l'Évangile de
@@ -1839,15 +1799,15 @@ catholique est rouge de sang? M. le curé archiprètre,
 en exaltant le métier de tueur d'hommes, est donc resté
 dans la bonne et pure tradition catholique.
 O Jésus, puisque tu fis jadis le tour de force de ressusciter trois jours après ta mort — du moins M. l'abbé
-À Olivier l'enseigne à ses ouailles — il ne te coûterait pas
+Olivier l'enseigne à ses ouailles — il ne te coûterait pas
 beaucoup plus de ressusciter une deuxième fois après
 dix-neuf siècles. Reviens au milieu de nous, doux Galiléen; maïs viens, je t'en supplie, sans le fouet avec
 lequel tu chassas un jour les pharisiens et les marchands du temple, M. l'abbé Olivier croirait que par
-geste méprisant tu as justifié l'emploi de la violence
+ce geste méprisant tu as justifié l'emploi de la violence
 contre les mécréants. Cette fois, pour qu'il n'y ait pas
 d'erreur possible au sujet de ton sentiment sur toutes
 les violences, quand tu renouvelleras ton beau gesté« contre les pharisiens et les marchands du temple, je
-Le mettrai à ta disposition un solide balai.
+mettrai à ta disposition un solide balai.
 ._ Au service d'une thèse vraiment insoutenable, le)
 Sans-Patrie avait déployé de telles ressources de
 sophiste qu'il avait donné, aux ouailles mêmes de,

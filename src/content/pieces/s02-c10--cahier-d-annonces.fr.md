@@ -7,24 +7,24 @@ author: charles-peguy
 isAvertissement: false
 wordCount: 14769
 ---
-Nous n'eussions jamais pensé à nous assembler pour
+PROCÈS-VERBAUX Mon cher Péguy Nous n'eussions jamais pensé à nous assembler pour
 condamner la Société nouvelle de librairie et d'édition.
 Réciproquement nous n'acceptons pas la condamnation
 prononcée contre les cahiers par la majorité d'une
 assemblée générale de la même Société.
-. Georges Bellais, co-fondateur démissionnaire de
+Georges Bellais, co-fondateur démissionnaire de
 la Société nouvelle
 Daniel Delafarge, ancien élève de l'École Normale Supérieure; À
 de la Société nouvelle;
 René Lavaud, ancien élève de l'École Normale
-André Poisson, licencié es lettres ;
+Supérieure; Edmond Marix, étudiant endroit; André Poisson, licencié es lettres ;
 Ernest Tharaud, ancien élève de l'École Normale
 Supérieure.
 Je suis profondément heureux que des amis éprouvés
 garantissent ma défense. Ils me laissent ainsi le loisir
 de travailler. Nos abonnés trouveront annoncés dans ce
 cahier plusieurs moyens de travailler eflicacement. Nos
-- abonnés universitaires trouveront en particulier, page
+abonnés universitaires trouveront en particulier, page
 et suivantes, les éléments d'une action urgente.
 
 Depuis plus de deux semaines le duel atroce engagé
@@ -37,8 +37,7 @@ y à lieu, quand il aura momentanément épuisé ses effets.
 Présentement nos sentiments sont les sentiments des militants véritables.
 
 Hubert Lagardelle, qui revient d'une longue et réconfortante tournée dans les vallées de la Saône et du
-Rhône, à son retour nous disait qu'il avait ou des militants avoir les larmes aux yeux en lisant que l'adminis-.
-tration de la Petite République envoyait au syndicat du
+Rhône, à son retour nous disait qu'il avait ou des militants avoir les larmes aux yeux en lisant que l'administration de la Petite République envoyait au syndicat du
 Creusot la somme de 2.292 francs 45. Un ami de Paris
 nous dit qu'il a vu dans son arrondissement des militants pleurer. Nos sentiments sont les mêmes.
 
@@ -89,11 +88,13 @@ abandonne la réalité des mœurs pour la vanité des
 phrases, quand il renie son idéal pour des manies politiques, il est inévitable que des empestements pourrissent les organes.
 La révolution sociale sera morale, ou elle ne sera pas.
 
+POUR LES ÉTUDIANTS RUSSES
+
 Nous attirons instamment l'attention de nos amis
 universitaires sur la campagne universitaire commencée
 à Paris pour les étudiants russes. Nos amis ont lu.et
 lisent dans les quotidiens les détails de l'atroce, persécution exercée contre nos camarades russes. Nous ne
-pouvors donner ici que des renseignements généraux.
+pouvons donner ici que des renseignements généraux.
 Un comité d'étudiants jeunes s'est formé spontanément
 au quartier. M. Louis Lapicque, maître de conférences
 à la Faculté des Sciences de l'Université de Paris, s'est
@@ -109,7 +110,7 @@ groupe collectiviste a sans doute refusé par méfiance
 des catholiques. Ainsi de suite. Au contraire les noms
 
 d'hommes les plus éloignés figurent individuellement et
-è personnellement sur l'affiche. On remarquera aussi que
+personnellement sur l'affiche. On remarquera aussi que
 les signatures sont purement universitaires.
 
 Pour les Étudiants Russes
@@ -117,7 +118,7 @@ Pour les Étudiants Russes
 Nous vous convions à venir témoigner à la fois votre
 sympathie pour les Étudiants Russes et votre attachement aux libertés universitaires.
 
-la suite de désordres scolaires, plusieurs centaines
+A la suite de désordres scolaires, plusieurs centaines
 d'Étudiants de Kiev ont été, monstruosité juridique,
 condamnés au service militaire par une commission
 spéciale où siégeaient côte à côte gendarmes et professeurs et envoyés dans des régiments. Les Étudiants
@@ -147,7 +148,7 @@ aux Etudiants Russes notre unanime sentiment de
 fraternité.
 MEETINCSALLE D'ARRAS, 3, rue d'Arras, le mercredi 27 mars
 à huit heures et demie du soir
-Il sera perçu 0 franc 25 pour les frais
+VOTE D'UNE ADRESSE AUX CAMARADES RUSSES LA CARTE d'Étudiant sera rigoureusement exigée Il sera perçu 0 franc 25 pour les frais
 Hesse (Lettres), Dantez Le Hire (Docteur en droit),
 philosophie), CHarLes PÉGuy (Lettres), DE LA PORTE
 (Agrégé de philosophie), Wersxopr (Lettres).
@@ -161,26 +162,26 @@ excepté, de deux heures à six heures, dans nos bureaux
 
 On n'a préparé aucun texte pour les maîtres. Les
 professeurs, maîtres de conférences, répétiteurs, chargés
-de cours, instituteurs qui veulent manifester leur soldarité aux étudiants russes écrivent des lettres personnelles à
-aux soins de M. André Bourgeois,
+de cours, instituteurs qui veulent manifester leur solidarité aux étudiants russes écrivent des lettres personnelles à
+Monsieur Louis Lapicque aux soins de M. André Bourgeois,
 administrateur des cahiers,
 rue de la Sorbonne, au second
 
-doivent spécifier s'ils autorisent ou non M. La- À
-picque à faire un usage public de leur lettre.
+Paris cinquième Ils doivent spécifier s'ils autorisent ou non M. Lapicque à faire un usage public de leur lettre.
 
 Ceux de nos abonnés qui ont à écrire à M. André
 Bourgeois n'ont qu'à introduire dans leur lettre une
 
-Le comité d'initiative a préparé un texte pour les
+feuille adressée à M. Lapicque. Le comité d'initiative a préparé un texte pour les
 élèves, étudiants de toutes écoles et facultés. Des feuilles
 imprimées circulent pendant les cours et conférences et
 recueillent les signatures. Ces feuilles sont ainsi
+COMITÉ DE SOLIDARITÉ UNIVERSITAIRE
 En faveur des Étudiants russes (1)
 Camarades des Universités Russes,
 ) C'est avec indignation que nous apprenons les mesures
 oppressives dont vous êtes victimes; la constitution monstrueuse de ces commissions spéciales où siègent côte
-côte gendarmes et professeurs; l'incorporation pénale de
+à côte gendarmes et professeurs; l'incorporation pénale de
 plusieurs centaines d'entre vous dans les régiments de
 Sibérie. — C'est avec un douloureux serrement de cœur
 que nous songeons à tous ceux qui, expulsés de l'Université
@@ -201,11 +202,12 @@ NOMS FACULTÉS NOMS FACULTÉS
 
 heures à six heures, tous les jours, excepté le dimanche.
 
-dixième cahier de la deuxième série Es
 Les étudiants qui veulent envoyer leur nom écrivent
-aux soins de M. André Bourgeois,
+à Monsieur Jacques Maritain aux soins de M. André Bourgeois,
 administrateur des cahiers,
 rue de la Sorbonne, au second
+
+Paris cinquième
 
 Adresser les souscriptions pour cette propagande
 
@@ -230,16 +232,16 @@ cahiers un double feuillet que l'on avait fait circuler,
 imprimé, au premier moment. Voici la nouvelle version, plus complète, arrêtée au 24 mars
 
 Les journaux nous ont apporté, il y a quelques semaines, des nouvelles vraiment étranges de l'Université de
-Kiev. A la suite de désordres universitaires, des centaines d'étudiants étaient condamnés au service miülitaire par une commission spéciale où siégeaient côte
-côte gendarmes et professeurs.
+Kiev. A la suite de désordres universitaires, des centaines d'étudiants étaient condamnés au service militaire par une commission spéciale où siégeaient côte
+à côte gendarmes et professeurs.
 
 Qu'est-ce que c'est que cette pénalité? Qu'est-ce
 que c'est que cette juridiction? Cela semble un cauchemar.
 
-. Les renseignements étaient très incomplets, passablement incohérents; les journaux nous informent très mal
+Les renseignements étaient très incomplets, passablement incohérents; les journaux nous informent très mal
 sur la Russie.
 
-pour camarade un Français qui est né en Russie et y a
+Au laboratoire de la Sorbonne où je travaille, j'ai pour camarade un Français qui est né en Russie et y a
 passé toute sa jeunesse. D'en causer avec lui, j'ai ressenti de ces événements une impression plus forte et
 plus vivante qu'à la simple lecture d'un fait divers. J'ai
 voulu savoir ce qui se passait.
@@ -261,24 +263,21 @@ encore prévoir l'issue.
 
 Les étudiants de l'Université de Kiev ayant manifesté.
 contre un professeur qu'ils accusaient d'ignorance,
-général gouverneur de la ville intervint pour révoquer
+le général gouverneur de la ville intervint pour révoquer
 ce professeur. Les étudiants, estimant qu'une question
 universitaire devait être réglée par l'autorité universi-
 täire, ne trouvèrent pas qu'une telle mesure füt de nature
 à leur donner satisfaction.: 3 À
 Sur ces entrefaites, un incident d'un autre ordre vint
-augmenter le mécontentement; un étudiant, en compa- =.
-gnie d'une fille, et plus ou moins ivre, avait échangé des
-coups de poing avec un cocher de fiacre; divers jour- +.
-naux de la ville racontèrent inexactement l'incident, et- ET
-y ajoutèrent des appréciations fort désobligeantes sur …
+augmenter le mécontentement; un étudiant, en compagnie d'une fille, et plus ou moins ivre, avait échangé des
+coups de poing avec un cocher de fiacre; divers journaux de la ville racontèrent inexactement l'incident, et- ET
+y ajoutèrent des appréciations fort désobligeantes sur
 l'honorabilité des étudiants en général.
-Les étudiants se réunirent, chose interdite; ils wou- ES
-laient « opposer aux outrages un démenti collectif ».
-Un inspecteur de police pénétra dans la réunion, quise
+Les étudiants se réunirent, chose interdite; ils voulaient « opposer aux outrages un démenti collectif ».
+Un inspecteur de police pénétra dans la réunion, qui se
 dispersa à la première sommation.
 
-La répression du délit fut cette fois extrémement -
+La répression du délit fut cette fois extrêmement
 douce: seuls, le président de la réunion et les deux
 assesseurs se virent infliger quelques jours de prison
 universitaire, punition tout à fait anodine. Maïs comme:
@@ -306,12 +305,12 @@ continuèrent à attendre leur recteur. Ils avaient déjeuné
 d'un peu de pain et de charcuterie; comme ils étouffaient dans la salle trop petite, aux doubles fenêtres
 clouées et calfeutrées, ils brisèrent quelques vitres et
 
-- continuèrent à attendre.
+continuèrent à attendre.
 
 Ce fut le chef de la gendarmerie, le général Novitzky,
 qui perdit le premier patience.
 
-buit heures du soir, il pénètre dans la salle avec
+A huit heures du soir, il pénètre dans la salle avec
 une dizaine de gendarmes, sabre au clair. Les étudiants
 persistant à demander le recteur, le général l'envoie
 chercher; le recteur vient: « Monsieur le recteur, dit le
@@ -331,8 +330,7 @@ Voici, textuellement traduits, les articles 1 et 2 de cet
 oukase, intitulé: Règlement provisoire concernant le
 service militaire des élèves des écoles supérieures exclus
 pour désordres collectifs.
-Article 1. — Les élèves des écoles supérieures, pour l'or- à
-ganisation collective des désordres à l'intérieur des écoles
+Article 1. — Les élèves des écoles supérieures, pour l'organisation collective des désordres à l'intérieur des écoles
 ou au dehors, ou pour l'excitation à ces désordres; pour
 l'abstention organisée des exercices scolaires, ou pour
 l'excitation à cette abstention, seront exclus des écoles et
@@ -345,8 +343,8 @@ Article 2. — Pour connaître des délits énumérés dans
 l'article 1, il est institué auprès de chaque école supérieure
 un conseil composé du curateur du district scolaire, président; des membres du conseil universitaire qui disposent
 du pouvoir disciplinaire; des représentants des ministères
-(1) On m'a assuré que les professeurs de Kiev avaient demandé
-se réunir pour examiner l'affaire et que la permission leur avait été
+de la guerre, de l'intérieur et de la justice. (1) On m'a assuré que les professeurs de Kiev avaient demandé
+à se réunir pour examiner l'affaire et que la permission leur avait été
 refusée,
 
 [p. 15] Dès sa promulgation, les ministres de la guerre et de
@@ -355,11 +353,11 @@ réserves les plus expresses sur la légalité de ce règlement.
 Quant à la nécessité de cette juridiction d'exception,
 voici sur quoi elle était établie.
 
-Auprintemps de 1899, des troubles graves s'étaient
+Au printemps de 1899, des troubles graves s'étaient
 produits à l'Université de Pétersbourg; nous avons
 eu à ce moment en Europe de vagues échos des scènes
 de la rue, des charges de cosaques frappant la foule
-coups de fouets; les autres Universités russes, par solidarité, organisèrent la grève, avec obstruction, tout ce
+à coups de fouets; les autres Universités russes, par solidarité, organisèrent la grève, avec obstruction, tout ce
 que l'oukase nomme l'abstention. Il y eut des arrestations en masse; un professeur, qui est un savant
 illustre, avait suspendu son cours, n'ayant plus d'étu-!
 diants; il reçut l'ordre formel de le reprendre: « Trèsbien, répondit-il, mais où dois-je le faire? A l'Université, ou à la prison? »
@@ -383,7 +381,7 @@ considérait généralement en Russie comme devant rester à l'état d'épouvant
 publique trouva nécessaire d'y recourir contre les étudiants de Kiev.
 
 Par télégramme, le curateur du district reçut l'ordre
-de réunir d'oftice le conseil prévu par l'article 2. Les
+de réunir d'office le conseil prévu par l'article 2. Les
 membres de l'Université désignés pour en faire partie
 étaient le recteur et les quatre doyens de Kief; les”
 autres membres, outre le curateur, étaient le général de
@@ -406,7 +404,7 @@ partagées: pour l'incorporation, le curateur du district scolaire, le
 recteur, deux doyens, et le général Novitzky; contre, deux doyens,
 le procureur militaire et le procureur civil.
 
-1.4 [p. 17] Le ministre confirma le jugement pour les 2 étudiants de la première catégorie et les 5 étudiants de la
+[p. 17] Le ministre confirma le jugement pour les 2 étudiants de la première catégorie et les 5 étudiants de la
 deuxième; de plus, pour 176 étudiants de la troisième;
 les 209 autres eurent leur peine commuée.
 
@@ -414,11 +412,11 @@ On dit que huit d'entre eux, à l'arrivée au régiment,
 
 Suivant le système de la résistance passive, ont refusé
 de prêter le serment de fidélité, ont été condamnés
-mort, puis leur peine aurait été commuée en celle des
+à mort, puis leur peine aurait été commuée en celle des
 travaux forcés à perpétuité.
 LES RÉPERCUSSIONS
 
-Ces condamnations eurent tout de suite un retentissement énorme. Non pas tant pour leur sévérité (en
+(1) Ces condamnations eurent tout de suite un retentissement énorme. Non pas tant pour leur sévérité (en
 Russie, on a là-dessus un autre standard que nous) qu'à
 ‘cause de la juridiction monstrueuse dont elles émanaient.
 
@@ -431,7 +429,7 @@ est appliqué une deuxième fois; avec plus de modération, avec quelque honte, 
 
 Ensuite, plus rien de légal: dans toutes les Universités, l'enseignement cesse. Ou bien les Universités sont
 
-4 (1) À partir d'ici, ma documentation n'est pas aussi rigoureuse
+(1) À partir d'ici, ma documentation n'est pas aussi rigoureuse
 nous n'avons plus de rapport officiel comme guide; nous trouvons
 
 une série de nouvelles fragmentaires, dans les journaux, déjà suffi- » santes pour nous révéler la gravité de la situation; et puis j'ai eu
@@ -474,7 +472,7 @@ L'Université française, du moins, a prouvé qu'elle a
 une conscience.
 
 J'ai été trouver les professeurs et les étudiants, je leur
-aiexposé ce qui se passe, et je leur ai demandé:
+ai exposé ce qui se passe, et je leur ai demandé:
 Qu'est-ce que vous pensez de cette juridiction pour un
 enseignement supérieur ?
 
@@ -493,13 +491,13 @@ assurer à la fois l'ordre et la dignité nécessaires aux
 
 Les étudiants n'ont pas été moins unanimes: le
 cercle catholique est indigné comme la Ligue démocratique des écoles. Les groupes n'ont pas pu se décider
-signer un appel collectif en tant que groupes. Chose
+à signer un appel collectif en tant que groupes. Chose
 étrange, il y a des pudibonderies, des craintes de compromission, plus fortes pour une étiquette de groupe
 que pour une signature d'homme. Mais les individus
 
 ont subi loyalement la poussée de leur conscience.
 Marc Sangnier, du Sillon, à signé l'affiche commune
-côté de Ludovic Marchand, des Socialistes Révolutionnaires internationalistes. L'officielle et timorée
+à côté de Ludovic Marchand, des Socialistes Révolutionnaires internationalistes. L'officielle et timorée
 
 [p. 20] ciation générale des étudiants avait, elle, courageusement, pour une fois, décidé en Comité de prendre part
 au meeting; ce n'est que devant le refus des groupes
@@ -509,7 +507,7 @@ Mercredi, donc, tous les étudiants enverront leur
 encouragement aux camarades russes.
 
 L'ex-professeur Milukov, un historien qui compte
-Paris beaucoup d'amis, avait rédigé une supplique
+à Paris beaucoup d'amis, avait rédigé une supplique
 adressée au tsar dans les termes du plus pur loyalisme,
 aussi bien que du patriotisme le plus élevé; on la
 arrêté, et on a saisi sa supplique avant qu'il ait pu la
@@ -529,14 +527,14 @@ Russie.
 
 Si violents que soient les mouvements là-bas, ce sont
 en effet des mouvements universitaires. Le gouverne-!
-ment russe, une partie du gouvernement russe, ne veul
+ment russe, une partie du gouvernement russe, ne veut
 pas le reconnaître; il nie la pensée libre, parce qu'il la
 redoute. Pierre Karpovitch a tué d'un coup de revolver
 le ministre de l'instruction publique, ce Bogoliepov qui
-avait fait prendre en 1899 l'oukase qu'il a faitappliqueren
+avait fait prendre en 1899 l'oukase qu'il a fait appliquer en
 [p. 21] janvier 1901. Le gouvernement russe fait dire que ce n'est
 pas un crime politique. Karpovitch, qui est un « petit
-bourgeois » etnullement un étudiant, sera déféré à la justice de droit commun pour meurtre. Affaire sans relation,
+bourgeois » et nullement un étudiant, sera déféré à la justice de droit commun pour meurtre. Affaire sans relation,
 comme vous voyez, avec la crise universitaire. En réalité
 Karpovitch était étudiant il y a deux ans; s'il ne l'est
 plus, c'est qu'il a été exclu de l'Université, et pour
@@ -554,7 +552,7 @@ dimanche 24 mars le texte annoncé par Lapicque de la
 grande protestation russe. Nous reproduisons ce texte
 dixième cahier de la deuxième série
 [p. 22] Nous soussignés, hommes de lettres russes, privés
-de la possibilité d'exprimer librement nos idéessur
+de la possibilité d'exprimer librement nos idées sur
 les besoins de notre pauvre patrie, empêchés par la
 censure de parler de ce qui se passe sous nos yeux,
 d'indiquer une issue à l'épouvantable situation dans
@@ -610,10 +608,10 @@ l'Université de Pétersbourg; Gorky (ALExXIS
 directeur de la revue la Vie;
 à l'Université de Pétersbourg; VLaprmim
 Lessevrrcn, professeur de philosophie
-l'Université de Pétersbourg; MARIE LETKOv,
+à l'Université de Pétersbourg; MARIE LETKOv,
 femme de lettres; D. Manixe-Sipirrak,
 MixnaiLovsky, directeur de la revue
-Richesse de la Russie ;
+la Richesse de la Russie ;
 Pétersbourg; P. LesHAFT, professeur d'anatomie à l'Université de Pétersbourg.
 
 Nous publierons dans un prochain cahier la supplique
@@ -625,7 +623,7 @@ rendu des réunions tenues au quartier.
 [p. 25] Vient de paraître à la librairie Armand Colin
 Origines et Développement
 
-Professeur à la Faculté des lettres de l'Université de Paris
+de la Démocratie et de la République 1789 — 1804 A. AULARD Professeur à la Faculté des lettres de l'Université de Paris
 Ce livre est le premier en date qui mérite le nom
 d'histoire de la Révolution française. Extrait de l'avertissement
 [p. 26] Dans cette histoire politique de la Révolution française, je me propose de montrer comment les principes
@@ -667,7 +665,7 @@ pendant la Révolution se divise donc naturellement en
 la république, c'est-à-dire la formation des partis démocratique et républicain sous le régime censitaire, sous
 la monarchie constitutionnelle
 
-Ces transformations de la cité politique française se
+; 2° De 1792 à 1795, la république démocratique; 3° De 1795 à 1799, la république bourgeoise; 4° De 1799 a 1804, la république plébiscitaire. Ces transformations de la cité politique française se
 manifestèrent par un très grand nombre de faits et dans
 des circonstances très complexes. — —
 
@@ -679,9 +677,8 @@ révolutionnaire, constitution de l'an III, constitution de
 
 l'an VII, le mouvement d'idées qui prépara, établit,
 modifia ces institutions; les partis, leurs tendances et
-leurs querelles, les grands courants d'opinion, les révo-
-- lutions de l'esprit public, les élections, les plébiscites,
-- la lutte de l'esprit nouveau contre l'esprit du passé, des
+leurs querelles, les grands courants d'opinion, les révolutions de l'esprit public, les élections, les plébiscites,
+la lutte de l'esprit nouveau contre l'esprit du passé, des
 —. forces nouvelles contre les forces de l'ancien régime, de
 
 [p. 28] l'esprit laïque contre l'esprit clérical, du principe rationnel de libre examen contre le principe catholique
@@ -694,7 +691,7 @@ de ne pas les ignorer, mais il suffit de les connaître en
 gros et dans les résultats. — —
 
 — — J'ai donc laissé de côté l'histoire militaire, diplomatique, financière. Je ne me dissimule pas que c'est là
-une abstraction qui peut paraître dangereuse, etque je
+une abstraction qui peut paraître dangereuse, et que je
 m'expose au reproche d'avoir faussé l'histoire en la
 tronquant. Mais toute tentative historique est forcément
 une abstraction: l'effort rétrospectif d'un esprit ne peut
@@ -724,7 +721,7 @@ l'opinion publique. Ç'aurait été mettre dans le récit la
 confusion qui a existé dans la réalité, surtout pour la
 période de la république démocratique. J'ai cru devoir
 exposer tour à tour chacune de ces manifestations de la
-même vie politique, comme en plusieurs séries chronologiques parallèles. Je sais bien qué les vicissitudes de
+même vie politique, comme en plusieurs séries chronologiques parallèles. Je sais bien que les vicissitudes de
 l'opinion publique et celles des institutions sont connexes, se trouvent dans un rapport continuel d'influence
 réciproque. Aussi ai-je montré cette connexité, toutes
 les fois que c'était nécessaire. J'ai tâché de faire voir
@@ -757,7 +754,7 @@ eu le temps matériel d'explorer les sources de mon sujet.
 Si la forme de ce livre sent l'improvisation, mes
 recherches ont été lentes et je les crois complètes dans
 l'ensemble. Je ne pense pas avoir omis une source
-importante, ni avoir émis une seule assertion quinesoit
+importante, ni avoir émis une seule assertion qui ne soit
 directement tirée des sources. — — —
 — — Quant à l'état d'esprit où je me suis trouvé en
 écrivant ce livre, je dirai seulement que j'ai voulu, dans
@@ -768,12 +765,13 @@ de la méthode historique à l'étude d'une époque défigurée par la passion e
 Pris dans nos bureaux ou franco
 Franco à domicile en province ou à l'étranger
 Seul ou dans une commande inférieure
-par exception, au lieu de 12 francs 10 francs
+à onze francs par exception, au lieu de 12 francs 10 francs
 Dans une commande égale ou supérieure
 [p. 31] Vient de paraître dans les éditions de la revue
 Pris dans nos bureaux ou franco
-Franco à domicile en province ou à l'étranger
+à domicile à Paris 6 francs Franco à domicile en province ou à l'étranger
 Seul ou dans une commande inférieure
+à onze francs 7 francs
 Dans une commande égale ou supérieure
 Livre indispensable. Des gens bien informés assurent
 que les deux principaux intéressés ont eux-mêmes établi
@@ -783,7 +781,7 @@ le bordereau. le huis clos.
 l'arrestation. le procès.
 à l'enquête.. la dégradation.
 la Libre Parole. la chute de Mercier.
-be. la capitulation de Mercier.
+la capitulation de Mercier.
 
 dixième cahier de la deuxième série de
 [p. 32] Une bibliothèque monumentaire de l'affaire Dreyfus
@@ -796,7 +794,7 @@ de cassation (27, 28 et 29 octobre 1898). Compte rendu
 sténographique extenso. Un volume 2 francs;
 l'Affaire Dreyfus. — La revision du procès. Enquéte
 de la Cour de cassation. Instruction de la Chambre criminelle. Instruction des Chambres réunies. Pièces annexes.
-l'Affaire Dreyfus. — La revision du procès. Débats
+Deux gros volumes 7 francs; l'Affaire Dreyfus. — La revision du procès. Débats
 de la Cour de cassation. Rapport de M. Ballot-Beaupré,
 conclusions de M. le procureur général Manau, mémoire
 et plaidoirie de maître Mornard, arrêt de la cour (29,30
@@ -804,7 +802,7 @@ et 31 mai, premier juin 1899). Compte rendu sténographique extenso. Un gros vol
 l''Affaire Dreyfus. — Le procès de Rennes (7 aoûtles Preuves, de l'ancien Jaurès 1 franc
 Histoire des Variations de l'État-Major, par quatre
 Joseph Reinach. Histoire de l'affaire Dreyfus
-Les douze volumes, dans nos bureaux ou franco
+Les douze volumes, dans nos bureaux ou franco à domicile, 40 francs. bureaux ou franco
 
 Vient de paraître à la Société nouvelle de librairie
 et d'édition, 17, rue Cujas, Paris
@@ -847,11 +845,10 @@ Autant que possible nous reproduisons les affiches
 
 mêmes et les prospectus officiels des institutions.
 Il me sera permis de recommander personnellement
-- l'œuvre des Journaux pour tous, que j'accueillis avec
+l'œuvre des Journaux pour tous, que j'accueillis avec
 empressement à la librairie Georges Bellais au temps
 où j'en avais l'administration.
 
-dixième cahier de la deuxième série
 [p. 36] L'action des Journaux pour tous est moléculaire, en
 
 ce sens qu'elle attaque un par un les citoyens qu'on lui,
@@ -862,7 +859,7 @@ L'action des Journaux pour tous est d'éducation, en
 ce sens qu'elle fait lire aux personnes signalées des
 journaux et des publications qu'elles n'auraient pas
 lues d'elles-mêmes.;
-L'action des Journaux pour tous est nouvelle ence
+L'action des Journaux pour tous est nouvelle en ce
 sens qu'au lieu de propagander en vase clos elle atteint
 sans cesse de nouveaux citoyens soigneusement choisis
 parmi les non convertis convertissables.
@@ -871,8 +868,7 @@ des citoyens libres.
 
 Le seul défaut de l'œuvre n'est pas de sa faute. Les
 journaux qu'elle envoie ne sont pas parfaits. Mais ils
-valent beaucoup mieux que les journaux qu'ils sup-
-plantent.
+valent beaucoup mieux que les journaux qu'ils supplantent.
 
 L'œuvre des Journaux pour tous présente l'occasion
 d'un exercice exact aux républicains sincères qui
@@ -883,7 +879,7 @@ un traitement que l'on peut recommander contre la frivolité habituelle, contre 
 
 Nous reproduisons d'abord l'affiche récemment composée pour cette institution
 
-[p. 37] VOUS SAVEZ TOUS que la Croix estdistribuée gratuitement tous les dimanches dans tous les villages
+[p. 37] CITOYENS, VOUS SAVEZ TOUS que la Croix est distribuée gratuitement tous les dimanches dans tous les villages
 Que Le Petit Journal est le seul journal de Paris qui
 soit mis en vente régulièrement dans toutes les communes de France
 Que ces deux feuilles se valent et que la lecture en
@@ -918,8 +914,7 @@ L'œuvre des Journaux pour tous est une œuvre dreyfu- »
 siste: elle a été entreprise au mois de mai 1809, alors.
 que M. Ballot-Beaupré préparait son rapport à la Cour.
 de Cassation, que le lieutenant-colonel Picquart était
-au Cherche-Midi, et que Déroulède passait en cour d'as- À
-sises. Elle est dreyfusiste, car elle a pour programme
+au Cherche-Midi, et que Déroulède passait en cour d'assises. Elle est dreyfusiste, car elle a pour programme
 l'éducation politique des citoyens par la communication de la vérité, par la libre discussion. Elle ne se
 recommande d'aucun parti politique, mais de ce qu'il
 y a de sincère, de juste et de vrai en chacun d'eux.
@@ -930,8 +925,7 @@ des Journaux pour tous répand à la campagne le plus
 grand nombre possible de publications de toutes sortes,
 tous les journaux, toutes les revues, toutes les brochures,
 pourvu que ces publications soient propres et honnêtes.
-L'œuvre ne sert que de trait d'union entre des per- à
-sonnes; elle donne la communication entre ceux qui
+L'œuvre ne sert que de trait d'union entre des personnes; elle donne la communication entre ceux qui
 veulent envoyer leurs journaux après lecture et ceux
 qui veulent ou peuvent lire autre chose que le Petit
 Journal et la Croix. Elle a donc deux clientèles qu'elle
@@ -940,7 +934,7 @@ A Paris et dans quelques villes de province, elle a
 recruté jusqu'ici 2.300 adhérents. Ces adhérents n'ont
 pas donné leur collaboration par complaisance ou par
 
-[p. 39] enthousiasme momentané: ce sont des adhérents con__ vaincus et, sauf quelques rares exceptions, opiniâtres
+[p. 39] enthousiasme momentané: ce sont des adhérents convaincus et, sauf quelques rares exceptions, opiniâtres
 chaque jour ils font œuvre efficace de collaboration en
 écrivant une ou plusieurs bandes pour leur journal, en
 allant, au besoin, au bureau de poste; quelques-uns,
@@ -959,32 +953,32 @@ sont des instituteurs qui ont créé des associations amicales d'anciens élève
 rien à faire lire aux adhérents ainsi groupés. Il advient
 souvent que les journaux et les brochures envoyés à ces
 adresses passent dans tout le village. Que s'il y a
+(1) Avant-projet rédigé en avril 1899!
 (2) Une lettre entre mille
-« J'ai que vous envoyez des journaux gratuits pour tous. Si je
+« J'ai vu que vous envoyez des journaux gratuits pour tous. Si je
 vous écris, c'est que je ne suis pas riche et cependant je voudrais
 en lire pour savoir ce qui se es dans notre pays et ailleurs,
 
-surtout pes notre République. Voilà donc: je vous prie vous
+surtout pes notre République. Voilà donc: je vous prie que vous
 ayez la bonté de m'envoyer un de vos Fes Four De Je vous dirai sioge
 je suis un ouvrier journalier, et cependant j'aimerais à lire, — Pas
-autre chose à vous le moment,
+autre chose à vous dire pour le moment,
 … « Agréez donc mes salutations.
 
 Émile Boivin »
 
 [p. 40] parmi ces demandeurs des avares qui ne sollicitent
-l'envoi que parce qu'il sera gratuit, l'œuvre ne peutni
+l'envoi que parce qu'il sera gratuit, l'œuvre ne peut ni
 ne veut le savoir: mieux vaut donner en vain que de
 refuser à tort. Nous sommes assurés d'ailleurs que les
 abus sont peu nombreux.
-Une autre partie intéressante de la clientèle de cam- ne
-pagne est celle que l'œuvre va trouver d'elle-même,
+Une autre partie intéressante de la clientèle de campagne est celle que l'œuvre va trouver d'elle-même,
 sans qu'ils aient rien demandé. Nous avons, un peu
 partout, des agents de bonne volonté, simplement et
 spontanément choisis parmi nos correspondants fidèles; À
 ces précieux collaborateurs se chargent de nous envoyer
 des listes de noms: pour que la liste soit bien faite et
-complète, il faut que chaque nom soit suivi de renseignements utiles, exacts: lectures habituelles du (4
+complète, il faut que chaque nom soit suivi de renseignements utiles, exacts: lectures habituelles du
 futur destinataire — le plus souvent Le Petit Journal ou
 un journal local, — état d'esprit, journal qu'il conviendrait d'envoyer à titre d'essai. On échoue quelquefois; à
 souvent on ignore le résultat de la démarche; mais
@@ -993,8 +987,7 @@ il n'y a qu'un pas; quelquefois on réussit tout à fait
 nous avons reçu des lettres d'où il apparaissait que la
 lecture des journaux républicains avait été une révélation.
 Autant que possible, l'œuvre engage ses collaborateurs à entrer en relations avec leurs correspondants
-c'est le meilleur moyen de rendre agréable et significa- à
-tive la tâche quotidienne. Elle y réussit très souvent
+c'est le meilleur moyen de rendre agréable et significative la tâche quotidienne. Elle y réussit très souvent
 elle peut se vanter d'avoir fait naître des amitiés
 véritables entre des hommes qui sans elle ne se seraient
 jamais connus.
@@ -1010,7 +1003,7 @@ de journaux, on a tellement pris l'habitude qu'on
 réclame purement et simplement, sans fausse honte
 Monsieur,
 
-m'étonne beaucoup de ne plus recevoir vos journaux
+Ça m'étonne beaucoup de ne plus recevoir vos journaux
 voilà le dixième jour que j'en ai point reçu. Je ne comprends pas s'ils passent ailleurs ou si vous ne m'envoyez
 plus. Je vous remercie beaucoup de ceux que vous m'avez
 envoyés. Auparavant, j'avais beaucoup de visites de mes
@@ -1033,12 +1026,11 @@ Environ 20.000 brochures de Bouglé, Duclaux, Reinach,
 Havet, André Léo, Yves Guyot, Le Pic, Baggio, Fournière,
 
 [p. 42] Elle a pris des abonnements de propagande au
-Radical, à l'Aurore, à la Petite République, au Petit
+Rappel, à la Paix, à la Fronde, à la Lanterne, au Radical, à l'Aurore, à la Petite République, au Petit
 Bleu, au Paysan de France, au Réveil des Vosges,
 grâce à des collaborateurs qui préféraient la dépense
 en bloc à l'effort quotidien. Des administrations de
-journaux ou de revues mettent d'elles-mêmes des abon
-nements à sa disposition: le Paysan de France, le
+journaux ou de revues mettent d'elles-mêmes des abonnements à sa disposition: le Paysan de France, le
 Volume, les Cahiers de la Quinzaine. Enfin, par imitation et avec l'appui — au moins moral — du comité de;
 Paris, il s'est créé des sections des Journaux pour
 tous à Belfort pour le territoire de Belfort, à Saint.
@@ -1052,30 +1044,30 @@ La création du comité la Propagande socialiste est
 une application partielle du principe des Journaux pour
 tous. Le comité sera collaborateur des Journaux pour
 tous exactement au même titre que le lecteur de
-Petite République ou de Aurore envoyant son journal
+la Petite République ou de Aurore envoyant son journal
 à une adresse indiquée: c'est dire à la fois la liberté
 d'action de chacune des deux œuvres à l'égard de
-l'autre, et leur complète solidarité. À
+l'autre, et leur complète solidarité.
 Nous reproduisons d'après les journaux le programme
 de la Propagande socialiste.
 [p. 43] ENVOI DE BROCHURES
 Il importe de faire connaître les principes et la doctrine
 du socialisme, au moment où la lutte économique devient de
-plus en plus äâpre, et où le socialisme grandissant, s'il ne
+plus en plus âpre, et où le socialisme grandissant, s'il ne
 peut plus être nié, est calomnié. Il importe, avant tout, de
-les propager là où le Parti n'a pas d'adhérents, et on doiït
+les propager là où le Parti n'a pas d'adhérents, et on doit
 dire qu'il n'y a pas moins de vingt départements qui, aux
-dernières élections législatives, n'ont pas rallié mille voïx
+dernières élections législatives, n'ont pas rallié mille voix
 socialistes.
 
 Voilà pourquoi un certain nombre de socialistes, ouvriers,
-étudiants, employés, se sont réunis, sans distinction d'organisation, et ont créé le comité « la Propagande socialiste qui enverra des brochures de propagande dans toute
+étudiants, employés, se sont réunis, sans distinction d'organisation, et ont créé le comité « la Propagande socialiste », qui enverra des brochures de propagande dans toute
 la France, et en premier lieu dans les régions qui ont été,
-jasqu'à présent, les plus rebelles à nos idées. Ce sera, nous
+jusqu'à présent, les plus rebelles à nos idées. Ce sera, nous
 l'espérons, en même temps anéantir l'action de nos adversaires et frayer la route à notre parti.
 
 Assurée de l'appui de l'œuvre « les Journaux pour tous
-qui lui fournira des adresses et lui procurera des correspondants, « la Propagande socialiste » est certaine du succès, si les camarades viennent à elle assez nombreux pour
+», qui lui fournira des adresses et lui procurera des correspondants, « la Propagande socialiste » est certaine du succès, si les camarades viennent à elle assez nombreux pour
 rendre son action eflicace. « La Propagande socialiste » fait
 appel à toutes les bonnes volontés socialistes, sans exception, sans distinction d'école.
 
@@ -1098,26 +1090,25 @@ dans toutes les villes de province.
 
 [p. 44] Au dernier moment l'ami qui nous a communiqué les
 renseignements suivants nous fait parvenir cette notice.
-pense avec raison que l'on ne connaît bien une œuvre "4
+Il pense avec raison que l'on ne connaît bien une œuvre
 que si l'on connaît l'histoire des initiateurs.
 Notre ami René Bazin avait été embrigadé tout jeune
 dans des œuvres dont le but avoué est de faire « du bien
 à leurs membres en les exerçant aux œuvres de charité ».
-s'en évada et courut à ceux qui croyaient possible une vie
+Il s'en évada et courut à ceux qui croyaient possible une vie
 morale sans fondement religieux, à Paul Desjardins, à
 Jules Lagneau. Il aima longtemps les longues causeries.
 Mais l'homme d'œuvres qui était en luis'éveilla. La morale
 sociale doit être active, nous dit-il, et il fonda, dans l'esprit
-de l'Union pour l'Action morale, la. Société des Visiteurs. Di.
+de l'Union pour l'Action morale, la. Société des Visiteurs.
 Ses amis du même âge n'ont pas oublié la conférence
 de propagande qu'il fit à l'École des Sciences politiques.
-M. Anatole Leroy-Beaulieu en combattit âprement les con- “#8
-clusions. René Bazin n'y gagna qu'un seul collaborateur,
+M. Anatole Leroy-Beaulieu en combattit âprement les conclusions. René Bazin n'y gagna qu'un seul collaborateur,
 un gentilhomme russe.
 Depuis, sa vie fut d'une extraordinaire intensité. Les
 hommes sont exigeants et n'admettent pas qu'on se donne
 à moitié. Les miséreux lui prirent tout son temps, lui montrèrent toute leur misère. Bazin fut épouvanté. Il connut
-alors pourquoi l'instinct, qui ne trompe guère, avait empéché fes camarades d'École, riches et heureux, de collaborer
+alors pourquoi l'instinct, qui ne trompe guère, avait empêché les camarades d'École, riches et heureux, de collaborer
 avec lui. C'est que l'ignorance des misères humaines est le
 plus solide rempart du bonheur, de l'optimisme, et du libéralisme économique. Vanterait-on la concurrence si l'on en
 avait vu de près les victimes?
@@ -1126,9 +1117,8 @@ mais dans les mansardes. Mais comme il était venu au
 socialisme par un sentiment profond de solidarité, il ne fut
 jamais un sectaire.
 Ses opinions et ses sentiments conduisirent sa vie même.
-Il ne voulut point passer riche parmi les pauvres, et appli- "4
-quant ses principes jusqu'en leurs extrêmes conséquences, He:
-il vécut à peu près comme un ouvrier. Sa famille indignée a
+Il ne voulut point passer riche parmi les pauvres, et appliquant ses principes jusqu'en leurs extrêmes conséquences,
+il vécut à peu près comme un ouvrier. Sa famille indignée
 le combattit, ses chefs le méconnurent, ses amis le raiïllèrent. Il ne se laissa pas entamer. Mais c'était un de ces cœurs
 de fabrique trop fine qui ont besoin de l'amitié de ce quiles
 entoure. Il mourut de chagrin le »5 octobre 1900, âgé de
@@ -1165,13 +1155,13 @@ Les Visiteurs voient à domicile les familles qui sont
 adoptées après enquête, ils apportent à chacune d'elles
 l'appui moral ou matériel reconnu le plus efficace, sans
 se cantonner dans un mode unique d'assistance: pladixième cahier de la deuxième série
-[p. 46] cement, avances d'argent, dons de vêtements, recommandations aux œuvres spéciales et aux diverses administrations, etc. Taie
+[p. 46] cement, avances d'argent, dons de vêtements, recommandations aux œuvres spéciales et aux diverses administrations, etc.
 
 Le secours pécuniaire est donné en principe sous la
 forme d'un prêt gratuit, aussi élevé que possible,
-accordé en vue d'un besoïn déterminé, et remboursable
+accordé en vue d'un besoin déterminé, et remboursable
 par acomptes.
-Les Visiteurs se réunissent en groupes de quartiers; “4
+Les Visiteurs se réunissent en groupes de quartiers;
 un bureau central relie les groupes et gère les services
 généraux.
 Situation et résultats. — 1896-1900: La Société
@@ -1213,29 +1203,26 @@ locaux et autonomes, dont le champ d'action tend à se
 limiter au territoire d'un quartier.
 Chaque Groupe tient des séances périodiques pour S'entretenir des besoins des familles admises, prendre les décidixième cahier de la deuxième série 74 te
 [p. 48] sions et voter les dépenses nécessaires. Il élit son bureau
-et arrête son règlement.:
-Anrice 6. — Chaque groupe désigne des membres char:
-gés spécialement des enquêtes. Ces enquêteurs, conjoin
+et arrête son règlement. Article 6. — Chaque groupe désigne des membres chargés spécialement des enquêtes. Ces enquêteurs, conjoin
 tement ou non avec ceux des autres groupes, se réunissent
-en une ou plusieurs commissions, qui statuent sur l'admission des familles. AS
+en une ou plusieurs commissions, qui statuent sur l'admission des familles.
 Ne sont enquêtées, en vue de l'admission, que les familles
-présentées par un membre de la Société ou par les œuvres 1%
+présentées par un membre de la Société ou par les œuvres
 
 et associations avec lesquelles elle échange des services,
 
-ARTICLE 7. — Les intérêts communs aux Groupes et la à
+ARTICLE 7. — Les intérêts communs aux Groupes et la
 direction générale de la Société sont confiés à un comité
 central composé des Présidents des Groupes et du Bureau le)
 
 de la Société.
 
-sident, qui représente la Société, un Vice-Président, un Se
-crétaire et un Trésorier. ne:
+sident, qui représente la Société, un Vice-Président, un Secrétaire et un Trésorier.
 
-Il est élu par les Présidents de Groupes pour quatre ans ne
+Il est élu par les Présidents de Groupes pour quatre ans
 et renouvelable tous les ans par quart. Les membres sortants sont rééligibles. On ne peut être à la fois Président
 d'un Groupe et membre du Bureau de la Société.
-Nul ne peut faire partie de ce Bureau s'il n'est Français, “2
+Nul ne peut faire partie de ce Bureau s'il n'est Français,
 
 majeur, et s'il ne jouit de ses droits civiques, civils et de
 famille.
@@ -1243,13 +1230,13 @@ ARTICLE 9. — Le Bureau de la Société, avec l'aide d'adjoints choisis par lui
 de services généraux mis à la disposition de tous les Visiteurs en faveur des familles admises et qui sont notamment :
 
 Un service de relations avec les institutions d'assistance
-Un service de renseignements pratiques.
+; Un service de j)lacement; Un service médical; Un service de renseignements pratiques.
 TITRE
 
-Ressources de la Société
-1° Les cotisations annuelles ou mensuelles des Visiteurs
+II Ressources de la Société
+Article 10. — Les ressources de la Société sont: 1° Les cotisations annuelles ou mensuelles des Visiteurs
 
-3° [p. 49] Les subventions, dons et affectations spéciales
+3° 2° [p. 49] Les souscriptions des Bienfaiteurs; 3° Les subventions, dons et affectations spéciales
 4° Le produit des ressources créées à titre exceptionnel
 (loteries, quêtes, etc.)
 
@@ -1286,23 +1273,21 @@ ARTICLE 17. — Le Président fera connaître à l'autorité compétente tous le
 du bureau et chaque année il lui adressera un compte rendu
 sur la situation morale et financière de la Société.
 
-dixième cahier de la deuxième série [p. 50] -
+[p. 50] -
 Anricie 18. — Nul ne peut assister aux réunions s'il n'a
 été reçu membre actif dans la forme prévue par les statuts.
 ARTICLE 19. — La Société devra se pourvoir d'une autorisation spéciale pour chaque fête organisée par ses soins, à
-laquelle seraient admises d'autres personnes que les socié-\
-ARTICLE 20. — En cas de modifications aux statuts,
-Société devra demander de nouveau à la préfecture de police l'autorisation prescrite par l'article 201 du Code pénal..
-ARTICLE 21. — En cas de dissolution, la liquidation s'effec- +14
-tuera selon les règles du droit commun. à
+laquelle seraient admises d'autres personnes que les sociétaires. Article 20. — En cas de modifications aux statuts,
+la Société devra demander de nouveau à la préfecture de police l'autorisation prescrite par l'article 201 du Code pénal..
+ARTICLE 21. — En cas de dissolution, la liquidation s'effectuera selon les règles du droit commun.
 M. Noyelet, secrétaire, adressera des imprimés de la
 Société à quiconque voudra bien lui en faire la demande.
 Il se tient au siège social tous les jours, de dix heures
-midi et de deux heures à sept heures, à la disposition des
+à midi et de deux heures à sept heures, à la disposition des
 personnes qui seraient désireuses d'obtenir des renseigne
-ments oraux sur le fonctionnement de la Société. ne
+ments oraux sur le fonctionnement de la Société.
 Un visiteur a bien voulu rédiger pour nous la notice
-que l'on va lire. Il nous a promis pour plus tard de Si
+que l'on va lire. Il nous a promis pour plus tard de
 nouveaux renseignements et un bref historique.
 
 [p. 51] Sous la présidence de M. Louis Havet, professeur au
@@ -1316,10 +1301,9 @@ susceptibles d'échapper, grâce à un appui temporaire, à
 la misère définitive. » (Article premier des statuts) Elle
 laisse donc de côté toutes les misères chroniques, l'indigence permanente causée par la vieillesse, les maladies incurables, un gain insuffisant, etc.; elle ne s'occupe
 que des misères aiguës, des souffrances causées par des
-crises passagères, suite de chômage, grève, maladies guérissables, etc. Elle n'ignore pas qu'il est presque impos- “LV
-sible aux ouvriers d'économiser dans les moments de
+crises passagères, suite de chômage, grève, maladies guérissables, etc. Elle n'ignore pas qu'il est presque impossible aux ouvriers d'économiser dans les moments de
 prospérité assez d'argent pour pourvoir aux mauvais
-jours; qu'une fois la misère entrée dans un logis elle s'y as
+jours; qu'une fois la misère entrée dans un logis elle s'y
 accroche et qu'il est souvent impossible de l'en chasser
 sans des concours extérieurs; que l'ouvrier convalescent, obligé de travailler, ne guérit jamais tout à fait;
 que le chômeur lassé de chercher de l'ouvrage se
@@ -1329,7 +1313,7 @@ d'efforts, se résignent aux salaires de famine, aux
 aumônes des œuvres cléricales, à la déchéance définitive. Elle veut conserver à l'homme sa: dignité d'homme
 
 [p. 52] et avant qu'il ne soit tombé elle l'aide comme un ami
-aide son ami. Ne.
+aide son ami.
 Mais, dira-t-on: pourquoi ajouter une œuvre nouvelle
 à tant d'œuvres de charité, impuissantes à résoudre la
 question sociale? Vous avouez que vous ne pouvez
@@ -1343,19 +1327,19 @@ efforts à étudier attentivement la vie ouvrière; créez
 des syndicats, des coopératives, demandez l'abolition
 de la propriété individuelle, vos travaux, pour ne pas
 vous donner, comme la charité, des satisfactions immédiates, au moins ne seront pas de nul effet.
-cela je répondrai que les visiteurs ne sont pas des
+A cela je répondrai que les visiteurs ne sont pas des
 impassibles. Mais il ne leur est pas possible, en attendant la révolution sociale, de déjeuner gaiement,
-passer au théâtre une bonne soirée, de causer même
+de passer au théâtre une bonne soirée, de causer même
 joyeusement avec des amis, sans être hantés par les
 misères qui à toute minute se sont dressées devant eux,
 sans avoir le désir d'essayer de sauver au moins celui.
 que le hasard vient de leur jeter à la face, souffrant
 dans sa chair ou dans les siens.
 Ils ont individuellement essayé. L'expérience leur
-démontra que de par le monde il existe encore quelques \00
+démontra que de par le monde il existe encore quelques
 petits fromages de Hollande; ils y gitèrent leurs amis
 malheureux. Mais ils s'y donnèrent beaucoup de peine,
-car ils avaient rarement dans leurs relations la relation y
+car ils avaient rarement dans leurs relations la relation
 utile. Alors ils se syndiquèrent, et quand ils eurent mis
 leurs relations en commun ils réussirent quelquefois
 [p. 53] et quand au lieu de dix ils furent cent, ils furent deux
@@ -1364,14 +1348,14 @@ donc analogue à celle des syndicats et des coopératives. Ils s'efforcent de ti
 meilleur parti possible de la société actuelle.
 Mais comment s'y prennent-ils? Le visiteur se tient
 en relation amicale et suivie avec la famille dont il a
-pris la charge; il va la voir chez elle, lui donne des conseïls, des recommandations, l'aide dans ses démarches
+pris la charge; il va la voir chez elle, lui donne des conseils, des recommandations, l'aide dans ses démarches
 il lui prête sur l'honneur des sommes assez élevées, qui
 lui sont remises par le groupe ou section de quartier
 auquel il est aflilié. Quant aux renseignements dont le
 visiteur a besoin pour découvrir des emplois ou donner
 des conseils, il les trouve au bureau central où sont
 organisés divers services: 1° de relations avec les
-institutions d'assistance; 2° de placements; 3° de renseignements pratiques; 4° un oflice de consultations et de
+institutions d'assistance; 2° de placements; 3° de renseignements pratiques; 4° un office de consultations et de
 renseignements médicaux et d'hygiène.
 Vainement on chercherait dans les autres œuvres un
 fonctionnement aussi simple et aussi heureux. Ce n'est
@@ -1385,7 +1369,7 @@ hélas! vont beaucoup de généreux qui, dès l'enfance,
 ont besoin de partager leur pain ou leur cœur avec les
 misérables. Combien de jeunes gens, presque incroyants,
 navons-nous pas vu entrer dans des œuvres confessionnelles parce que les républicains n'avaient pas [p. 54] organiser des foyers d'amour, et qui, resserrés peu à peu”
-ï dans de discrets réseaux, rentraient doucement dans #4
+dans de discrets réseaux, rentraient doucement dans
 le giron des Églises; certes, la Société des Visiteurs
 peut se vanter d'avoir conservé à la République bien
 des jeunes gens qui jadis s'en fussent détournés faute
@@ -1398,7 +1382,7 @@ loisirs. Mais quand ils ont fréquenté dans les tristes
 logis des ouvriers, quand ils ont comparé ces douloureuses existences avec leur vie trop facile, et sans
 insécurité; quand ils ont assisté aux séances de nos
 commissions d'enquête où nous sommes obligés de
-refuser les familles nombreuses parce que seul l'Étatou
+refuser les familles nombreuses parce que seul l'État ou
 des établissements publics pourraient soulager de telles
 infortunes, ils s'inquiètent, s'irritent, etc.; de grands
 problèmes sociaux, ignorés jusqu'alors, se dressent
@@ -1406,24 +1390,26 @@ impérieux et menaçants devant eux. Ils sont conquis.
 Selon leur tempérament ils deviennent socialistes aigus
 ou modérés, mais aucun ne reste bourgeois.
 C'est pourquoi nous disons aux socialistes: Entrez
-la Société des. Visiteurs; vous y trouverez le moyen
+à la Société des. Visiteurs; vous y trouverez le moyen
 d'aider vos amis malheureux; envoyez-nous surtout
-ceux de vos amis que vous n'aurez convaincre par fe:
+ceux de vos amis que vous n'aurez pu convaincre par
 vos plus habiles arguments: Nous en ferons des …
 
-[p. 55] Paraissant le premier et le 15 de chaque mois
+[p. 55] REVUE BI-MENSUELLE INTERNATIONALE
+
+Paraissant le premier et le 15 de chaque mois
 BELGIQUE: Bruxelles, 14, rue du Béguinage
 Le Mouvement Socialiste paraît deux fois par mois,
 en une forte livraison de 64 pages. Il est avant tout une
 revue concrète et d'actualité, indispensable à tous les
-militants socialistes, qui peuvent y trouver les renseirue d'ordre théorique et pratique nécessaires
+militants socialistes, qui peuvent y trouver les renseignements d'ordre théorique et pratique nécessaires
 a lutte quotidienne.
 Le Mouvement Socialiste publie: 1° des articles
 d'exposition et de discussion théoriques, et des études
 sur l'évolution et la constitution du socialisme dans les
 divers pays; 2° des articles d'actualité générale et
 socialiste; 3° des articles sur la tactique et l'organisation socialistes; 4° des études de législation ouvrière;
-5° des correspondances sur la situation potins et
+5° des correspondances sur la situation politique et
 socialiste dans les divers pays; 6° des articles de
 critique littéraire, artistique et musicale; 7° des études
 d'économie sociale; 8 des monographies de Syndicats,
@@ -1434,10 +1420,10 @@ d'économie, d'histoire, de philosophie, etc., qui paraissent; 10° un index bib
 compte rendu, succinct mais suflisamment complet, des
 livres et des revues de France et de l'étranger.
 Le prix minime du Mouvement le rend accessible
-toutes les bourses, et il se recommande aussi par son
+à toutes les bourses, et il se recommande aussi par son
 format commode.
 Pour faciliter la propagande, l'Administration fait de
-notables réductions aux groupes ouvriers qui s'enpre à prendre régulièrement un nombre déterminé
+notables réductions aux groupes ouvriers qui s'engagent à prendre régulièrement un nombre déterminé
 ‘exemplaires.
 Envoyer un mandat postal à la Société Nouvelle de Librairie et d'Édition,
 rue Cujas, Paris.
@@ -1452,15 +1438,15 @@ depuis sa Fondation
 
 René Arot (la Martinique). — Docteur V. Augagneur
 (Lyon). — Henry Bauer (Paris). — Edouard Berth (Lille).
-(Paris). — Paul Brousse (Paris). — Charles Brunellière
+— Th. Bock (Suresnes). — Marie Bonnevial (Paris). — Joseph Boucher (Paris). — Hubert Bourgin (Paris). — E. Briat (Paris). — Paul Brousse (Paris). — Charles Brunellière
 (Nantes). — Emile Buré (Dreux).
 (Roubaix).— Victor Charbonnel (Paris).— Maurice
 (Paris). — Paul Fauconnet (Paris). — Docteur Georges
 H. Hanriot (Le Havre). — Jean Jaurès (Paris). — Hubert
 Lévy (Paris). — Jean Longuet (Paris). — A.
-Marcel Mauss (Paris). — Octave Mirbeau (Paris). — Bernard
+Marpaux (Dijon). — Is. Marx (Paris). — Maurice Magre (Paris). — Marcel Mauss (Paris). — Octave Mirbeau (Paris). — Bernard
 Monod (Paris). — Anatole de Monzie (Paris). — A. Morizet
-— Fernand Pelloutier (Bruyères-de-Sèvres). — Eugène Petit
+(Paris). — Marins Moutet (Lyon). — Charles Péguy (Paris). — Fernand Pelloutier (Bruyères-de-Sèvres). — Eugène Petit
 (Paris). — Francis de Pressensé (Paris). — Ponard (SaintClaude). — P. Poux (Paris). — Docteur Rappoport (Paris).
 — Louis Révelin (Paris). — Albert Richard (Paris). — Jules
 
@@ -1476,14 +1462,14 @@ Max Quark (Francfort-sur-le-Mein). — Paul Singer (Berlin).
 ITALIE. — L. Bissolati (Rome). — Ettore Ciccotti (Milan).
 (Rome).
 SERBIE. — Popovitch.
-[p. 59] - PRINCIPAUX ARTICLES
+[p. 59] PRINCIPAUX ARTICLES
 à PUBLIÉS PAR
 Articles de théorie ou de tactique
 ADLER: Théorie et tactique d'après Bernstein. — BELFORT
 À Bax: Bernstein et la théorie socialiste de l'histoire. —
 
 Berxsren: Des forces de la Démocratie industrielle. —
-Démocratie industrielle et démocratie politique. — Démocratie et socialisme. — ÉnouarD BERTH: À propos de la
+Démocratie industrielle et démocratie politique. — Démocratie et socialisme. — Edouard Berth: A propos de la
 lutte de classe. — Pauz DramaAs: Le cas Millerand, —
 Excecs: Lettres inédites sur la politique socialiste. —
 A. GRAZrADEI: La théorie du profit (réponsê à Jaurès). —
@@ -1493,26 +1479,22 @@ J. Gozpsreix: La question de la dépopulation en France.
 socialiste. — La leçon des fêtes de Bruxelles. — Karr
 Kaursky: Démocratie et lutte de classe. — Jaurès et Millerand. — Le cas Millerand et le socialisme français.
 ANTonIo LABRIOLA : À propos du livre de Bernstein. —
-Huserr LAGARDELLE: Le socialisme et l'affaire Dreyfus. —
-propos des Universités populaires. — Le parti socialiste
+Hubert Lagardelle: Le socialisme et l'affaire Dreyfus. —
+A propos des Universités populaires. — Le parti socialiste
 et la crise. — Rosa LuxemBurG: Le cas Millerand, — Karz
 Marx: La Commune. —Marcez Mauss: L'action socialiste.
-— Louis Réveunx: La liberté de l'enseignement. — ÉMILE
-VAXDERVELDE: La décadence de la propriété personnelle.
+— Louis Réveunx: La liberté de l'enseignement. — Emile Vandervelde: La décadence de la propriété personnelle.
 Histoire et organisation des partis socialistes
 Enquête sur l'organisation intérieure des partis socialistes
 Braux. — Le parti socialiste allemand.
-BissozATI. — Le parti socialiste italien,
-IGzesras. — Le parti socialiste espagnol.
+BissozATI. — Le parti socialiste italien. Iglesias. — Le parti socialiste espagnol.
 à VANDERVELDE. — Le parti socialiste belge.
-TrogLsrrA. — Le parti socialiste hollandais.
+Troelstra. — Le parti socialiste hollandais.
 ApLEr. — La Démocratie socialiste en Autriche.
-ELrLcexpoGex.— Le parti socialiste autrichien.
+Ellenbogen.— Le parti socialiste autrichien.
 BorGB3ERG. — Le parti socialiste danois.
 
-dixième cahier de la deuxième série
-
-A. [p. 60] BrAux: Le prétendu « Caporalisme » des socialistes
+A. [p. 60] Braun: Le prétendu « Caporalisme » des socialistes
 allemands. — PAuz FAucoxxer: Les débats sur la tactique
 au congrès de Hanovre. pe:
 
@@ -1533,15 +1515,15 @@ KNECHT: Soyons unis. — HUBERT LAGARDELLE: Pour l'unité
 socialiste. — Le congrès national du socialisme français. —
 L'œuvre du congrès. — Le congrès socialiste international.
 
-— Vers l'unité. — La lecon de la conférence Guesde-Jaurès.
+— Vers l'unité. — La leçon de la conférence Guesde-Jaurès.
 congrès de l'unité socialiste. — Le second congrès du parti
-socialiste français. — MarcEez Mauss: L'union et la question
+socialiste français. — Marcel Mauss: L'union et la question
 ministérielle. — Ponarp: Réflexions d'un militant ouvrier
-avant le congrès national de 1900. — RÉVELN: Le congrès
+avant le congrès national de 1900. — Révelin: Le congrès
 général du parti socialiste. — L'œuvre du congrès national.
 La Politique à l'Étranger
 Louis BERTRAND: La Banque nationale en Belgique. —
-P. La CnEsnais: Remarques arithmétiques sur les élections -
+P. La CnEsnais: Remarques arithmétiques sur les élections
 belges. — AuGusTE DEWINNE: Le nouveau régime électoral
 belge. — Les alliances électorales et le parti ouvrier belge.
 — Le résultat des élections en Belgique. — ELLENBOGEN
@@ -1549,7 +1531,7 @@ L'antisémitisme à Vienne. — Orro Pour: L'antisémitisme
 et les élections municipales à Vienne. — Errore CIcco®rt
 L'unité italienne. — G. PixARD1: Les élections italiennes: —
 Jean Deck: La situation en Finlande. — Issayey « Les
-finances russes. — PABLo IGzesras: Les élections législatives
+finances russes. — Pablo Iglesias: Les élections législatives
 en Espagne. — Marcez Mauss: La guerre du Transvaal.
 
 [p. 61] — FRANCIS DE PRESSENSÉ : L'Angleterre et le Transvaal. -
@@ -1577,23 +1559,23 @@ Mouvement syndical. — Grèves, etc.
 
 Danemark. — La fin du lockout danois. — Brrar: La
 bourse du travail de Paris. — Le syndicat des ouvriers en
-instruments de précision. — Apozr BRAUN: Les syndicats
+instruments de précision. — Adolf Braun: Les syndicats
 allemands. — Coupar: L'union des ouvriers mécaniciens
 
-de la Seine. — Vicror Dazce: Les employées et leur congrès. — Dewinxe: La question syndicale en Belgique. —
+de la Seine. — Victor Dalle: Les employées et leur congrès. — Dewinxe: La question syndicale en Belgique. —
 Euro: Grève générale des mineurs belges. — Pau
 Fauconxer: Les secrétariats ouvriers en Allemagne. —
-fédération des Bourses de Travail. — GuérARD: La Confédération du Travail. — À. Hameznx: La fédération française
-des travailleurs du livre. — H. Haxrior: Les employés de
+Georges Fauquet: L'interpellation sur le chômage et la fédération des Bourses de Travail. — GuérARD: La Confédération du Travail. — À. Hameznx: La fédération française
+des travailleurs du livre. — H. Hanriot: Les employés de
 magasin au Havre. — Le mouvement ouvrier au Havre. —
 HixrerpiNG: La grève générale des mineurs autrichiens.
 dixième cahier de la deuxième série
 [p. 62] Laporte: Les travailleurs de la voie ferrée. — Deux
-congrès des travailleurs de chemin de fer. — JEAN LoNGuer
+congrès des travailleurs de chemin de fer. — Jean Longuet:
 Le congrès international des mineurs. — Norrt: Organisation des ouvriers et employés de chemins de fer en Italie.
 — A. Ocrors: Les Dockers belges. — Le premier congrès
 fédéral des Bourses du Travail. — La fédération des Bourses
-du Travail et ses congrès. — Réven: La grève de Calais.
+du Travail et ses congrès. — Révelin: La grève de Calais.
 — Rivière: La crise de l'industrie textile. — MAXENCE
 Rozpess: Les grèves du Creusot et de Montceau-les-Mines:
 HAERT: La fédération des ouvriers gantiers et ses congrès.
@@ -1603,14 +1585,14 @@ Mouvement coopératif
 Émize Aumerr: La verrerie ouvrière d'Albi. — ANSRELE
 La coopération et le socialisme. — Bocx: La coopérative
 « l''Abeïlle suresnoiïise ». — DEewinne: La coopération en
-Belgique. — XAVIER GuILLEMN: L'Avenir de Plaisance.
+Belgique. — Xavier Guillemin: L'Avenir de Plaisance.
 Une association coopérative en —
 rique. — Marcez Mauss: Le congrès des coopératives socialistes. — Samson: La coopérative « l'Union de Lille ».
 Socialisme et militarisme
-Russie. — Pauz Fauconwer: La réforme militaire. — GaAsTON VANDERMEEREN: La propagande antimilitariste en Belgique.
+Bedel: Le militarisme et le socialisme. — Paul Brousse: Le désarmement. — Engels: La puissance militaire de la Russie. — Paul Fauconnet: La réforme militaire. — GaAsTON VANDERMEEREN: La propagande antimilitariste en Belgique.
 BRuNELLIÈRE: L'agriculture dans l'ouest de la France.
 Critique du programme agraire du —
-Huserr LAGARDELLE: Le programme agraire du P.O:F:
+Hubert Lagardelle: Le programme agraire du P.O:F:
 jugé par le P. O.F. lui-même. — VANDERVELDE: Influence
 des villes sur les campagnes: le Limbourg et Anvers, la
 province de Liège. — Les villes tentaculaires. — Le recensement agricole en Belgique. — VLmGEn: La question
@@ -1627,64 +1609,61 @@ VINcr: Le socialisme municipal en Belgique.
 Hygiène sociale
 Docteur V. AuGAGneuR: Les vraies causes et les vrais
 remèdes de l'alcoolisme. — L. GraAux: Les habitations
-ouvrières. — Maurice LAUZzEL: L'alcoolisme. — ANDRÉ
-SPrRE: Le budget d'un alcoolique. — Docteur VERHAEGHE
+ouvrières. — Maurice LAUZzEL: L'alcoolisme. — André Spire: Le budget d'un alcoolique. — Docteur VERHAEGHE
 Le parti socialiste et la lutte contre l'alcool. — La lutte
 contre l'alcool.
 Revue critique
-E. Berru: Le socialisme et M. Faguet. — MARCEL LANDRIEU: La concentration des forces ouvrières dans l'Amérique du Nord.— A. Lévy: Réponse de Kautsky à Bernstein.
+E. Berth: Le socialisme et M. Faguet. — MARCEL LANDRIEU: La concentration des forces ouvrières dans l'Amérique du Nord.— A. Lévy: Réponse de Kautsky à Bernstein.
 Les industries monopolisées aux États-Unis. — La Prévoyance sociale en Italie. — La participation aux bénéfices.
 Arts et littérature
-Henry BAUER: Critique littéraire. — Bouran: L'Anneau
-d'améthyste, d'Anatole France. — DE BrouckèrE: Le socialisme et les intellectuels. — Emize Buré: Chroniques dramatiques: En Paix. — Le Ressort. — La Robe rouge. — La
+Henry BAUER: Critique littéraire. — Bourgin: L'Anneau
+d'améthyste, d'Anatole France. — DE BrouckèrE: Le socialisme et les intellectuels. — Emile Buré: Chroniques dramatiques: En Paix. — Le Ressort. — La Robe rouge. — La
 Poigne. — Desnars: Art et socialisme. — Les Façades, —
-Corot et les impressionnistes. — J. Dazou: L'art à l'Exposition. — ANATOLE FRANCE: Science et prolétariat. — A.
-Feromwanp HéroLp: Henry Becque. — Le fruit d'immortalité (nouvelle). — JEAN Jaurès: L'art et le socialisme. —
+Corot et les impressionnistes. — J. Dazou: L'art à l'Exposition. — ANATOLE FRANCE: Science et prolétariat. — A.- Ferdinand Hérold: Henry Becque. — Le fruit d'immortalité (nouvelle). — JEAN Jaurès: L'art et le socialisme. —
 
-dixième cahier de la deuxième série
 [p. 64] Manrivs-Ary LeBLoxp: Résurrection, de Tolstoi. — La charpente, de J.-H. Rosny. — Maurice MAGRE: L'adieu du wer- À
-rier (vers). — Le mineur (vers). — Octave MIRBEA&: Scrupule (nouvelle). — Wiczram Morris: Une lecon de roi
-(nouvelle). — CHaRLes PÉGux: Les récentes œuvres de Zola.
+rier (vers). — Le mineur (vers). — Octave MIRBEA&: Scrupule (nouvelle). — William Morris: Une leçon de roi
+(nouvelle). — Charles Péguy: Les récentes œuvres de Zola.
 GxAUD: De la constitution d'un théâtre populaire. — Hymne
 au jour (vers).
 Informations — Variétés, etc.
 
-Mar BoxnevraL: Le congrès de la condition des droïts
+Mar BoxnevraL: Le congrès de la condition des droits
 de la femme. — Cu. Boorx: Les clubs ouvriers à Londres.
-— Joserx Boucer: Le congrès des étudiants et anciens
+— Joseph Boucher: Le congrès des étudiants et anciens
 étudiants socialistes. — Vicror CHARBONNEL: Les jeunes
 catholiques et l'action sociale. — HuBERT LAGARDELLE: A
-la mémoire de Liebknecht. — BerNarp Moxop: Les réfugiés
+la mémoire de Liebknecht. — Bernard Monod: Les réfugiés
 politiques en Angleterre. — SoreL: L'économie politique
 à l'Exposition. — SORGUE: Aline Valette. — EmIxE VaxDERVELDE: La nouvelle maison du peuple de Bruxelles.
 
 « Nous répétons pour nos nouveaux abonnés ce que
 nous avons déclaré dès le commencement: que nous.
 n'avons pas institué nos cahiers pour donner sur le.
-mouvement socialiste les nouvelles simultanées complètes et les renseignements rigoureusement contemporains. Pour se tenir au courant du mouvement sotialiste à mesure qu'il se meut, on doit s'abonner au
+mouvement socialiste les nouvelles simultanées complètes et les renseignements rigoureusement contemporains. Pour se tenir au courant du mouvement socialiste à mesure qu'il se meut, on doit s'abonner au
 
-[p. 65] Paraît le 10 de chaque mois
+Mouvement Socialiste. [p. 65] Paraît le 10 de chaque mois
+La Revue
 d'Art dramatique
 Directeur : Eugène Morel.
 Éditeur: Société d'éditions artistiques et littéraires,
 Extrait des collections
 turc.
 1890 MARIE LAURENT. — L'Art du Comédien. —
-Henri HENE. — Les Femmes de Shakespeare.
+Henri Heine. — Les Femmes de Shakespeare.
 1891 HENRY BECQUE. — Hamlet et les chroniques de
-— Taéopore REINAcCH. — L'Hymne d'Apollon.
+— Le Gant. — Théodore Reinach. — L'Hymne d'Apollon.
 1896 JEAN JULLIEN. — Brieux.
 1897 Maurice PoTtEcHER. — Le Drame populaire.
 1898 ROBERT DE FLERS. — Alphonse Daudet.
 — GABRIEL TRARIEUX. — Sanctuaires d'Orient.
 — Jean ViGnauD.
-1899 Tozsror. — Le premier Bouilleur.
+1899 Tolstoï. — Le premier Bouilleur.
 — SuARÈS. — Wagner. —
 RoBErT BRUSSEL. — Emmanuel Chabrier et le Rire
 musical. —
 GÉRARD HAUPTMANN. — Avant le Lever du Soleil.
 
-dixième cahier de la deuxième série
 — Eucène Morer. — Projet de Théâtres populaires.
 Récemment réorganisée, la Revue d'Art dramatique
 a publié :
@@ -1720,23 +1699,23 @@ tout entiers consacrés au perfectionnement et au développement de l'entreprise
 de valeur scientifique irréprochable, et de doctrine sociale à la fois rationnelle et généreuse. La Société peut
 donc sans scrupule faire appel à la bienveillance de
 tous les hommes préoccupés de justice et de vérité, de
-tous ceux qui doivent professer une sympathie eflicace
+tous ceux qui doivent professer une sympathie efficace
 pour une œuvre de coopération désintéressée.
 
-- La Société peut mettre aujourd'hui à la disposition
+La Société peut mettre aujourd'hui à la disposition
 
 du public des services de librairie bien organisés, et
 
 qui fonctionnent avec toute la précision, la rapidité et
 le bon marché désirables.
-- Elle est mesure d'exécuter aux meilleures condidixième cahier de la deuxième série
+Elle est en mesure d'exécuter aux meilleures condidixième cahier de la deuxième série
 [p. 68] tions tous les ordres relatifs aux publications françaises,.
-aussi bien littéraires et courantes que scientifiques et “4
-techniques. Elle fournit les livres français avecles remises usuelles sur le marché parisien, sans frais supplémentaires de commission, le port seul étant à la
+aussi bien littéraires et courantes que scientifiques et
+techniques. Elle fournit les livres français avec les remises usuelles sur le marché parisien, sans frais supplémentaires de commission, le port seul étant à la
 charge du destinataire, sauf pour les commandes supérieures à 30 francs, qui sont expédiées franco à Paris
 et en province. Elle exécute sans frais les abonnements
 aux périodiques.
-Les agents que la Société possède aujourd'hui à
+Les agents que la Société possède aujourd'hui à Londres, à Leipzig, à Saint-Pétersbourg, à Rome, à
 Madrid, à Bruxelles, à Amsterdam et à New-York, la
 mettent en mesure d'exécuter promptement et au meilleur compte toutes les commandes de livres étrangers.
 Sauf pour les livres américains, russes et espagnols,
@@ -1746,7 +1725,7 @@ francs, qui sont expédiées franco à Paris et en province. Abonnements aux pé
 frais.
 La Société met à la disposition du public, pour tous
 les ordres de recherches, pour la constitution de bibliothèques, pour tous travaux bibliographiques, un
-service gratuit de renseignements. “ES
+service gratuit de renseignements.
 La Société s'offre à exécuter pour les particuliers,
 pour les bibliothèques, les cercles, sociétés, groupes, le
 service délicat de la fourniture d'office des nouveautés.
@@ -1780,11 +1759,11 @@ Encarp MicnAu agrégé de l'Université; EUGÈNE
 Penir, docteur en droit; ABEL REY, agrégé de niversité; FRANÇOIS Smmranp, agrégé de l'Université.
 Les cours de l'École socialiste s'adressent à tous ce
 qui veulent entreprendre ou poursuivre leur éducation
-Ils ne sont pas faits pour satisfaire des curios tés
+Ils ne sont pas faits pour satisfaire des curiosités )
 vaines ou pour entretenir de vagues sympathies; is)
 veulent préparer à une action socialiste effective et
-réfléchie.
-L'enseignement aura un caractère scientifique. #4
+j réfléchie.
+'j L'enseignement aura un caractère scientifique. #4
 Le programme de la première année comporte natre
 séries de leçons ayant pour objet: “URSS
 1° L'Histoire des doctrines socialistes;
@@ -1798,10 +1777,10 @@ complété.
 
 [p. 71] Le Lundi à 9 heures du soir
 COOPÉRATIVES » 111 février Histoire du mouvement coopératif.
-. » 925 février I. Nature des diverses institutions coopératives. -
+. » 925 février II. Nature des diverses institutions coopératives. -
 3 4 mars II. Le fonctionnement des coopératives de
 consommation.
-mars IV. L'organisation fédérale. — Coopérative
+4° II mars IV. L'organisation fédérale. — Coopérative
 et socialisme.
 
 SYNDICATS
@@ -1821,10 +1800,10 @@ sociale.
 
 PARTI ALLEMAND
 
-février I. La formation historique du Parti.
+février 2° 21 février 3' 28 février 4' 7 mars I. La formation historique du Parti.
 2 21 février IL. Les éléments d'organisation et les diverses formes d'action et de propagande.
 4 7 mars IV. Le mouvement politique dans ses rapports
-à avec le mouvement syndical et coopédixième cahier de la deuxième série
+avec le mouvement syndical et coopédixième cahier de la deuxième série
 5° 21 mars I. Histoire et programme du Parti.
 6° 26 mars Il. Les diverses formes d'organisation et de
 propagande.
@@ -1843,7 +1822,7 @@ mars PROUDHON.
 mai DOCTRINES ANGLAISES CONTEMPORAINES.
 mai DocTRINES FRANÇAISES CONTEMPORAINES.
 Les Samedi 25 et Jeudi 30 mai à 5 heures 1/2.
-Les cartes d'entrée sont délivrées à la Société NouVELLE DE LIBRAIRIE ET D'ÉDITION, 17, RUE Cuyas. Elles
+Les cartes d'entrée sont délivrées à la Société NouVELLE DE LIBRAIRIE ET D'ÉDITION, 17, rue Cujas. Elles
 peuvent étre demandées par correspondance. Elles sont
 délivrées moyennant une cotisation fixée, pour les quatre
 mois, à 2 francs, payables facultativement par quarts.
@@ -1902,8 +1881,8 @@ des Cahi
 Nos anciens abonnés savent et nos nouveaux abonnés
 noteront qu'avec le tirage où nous avons atteint nous
 pourrions vendre un assez bon prix la publicité de nos
-Mais nous sommes résolus à ne nous vendre sous aucune forme.
-Aussi annonçons-nous les publications, les institutions “4
+cahiers. Mais nous sommes résolus à ne nous vendre sous aucune forme.
+Aussi annonçons-nous les publications, les institutions
 et Les œuvres qui nous paraissent bonnes, sans demander
 aux éditeurs, aux initiateurs, aux gérants ni leur avis
 ni leur finance.

@@ -40,7 +40,7 @@ beaucoup d'annonces à publier. Nous annonçons aujourd'hui l'école des hautes 
 deuxième série. Beaucoup d'institutions sont nées ou
 croissent, beaucoup de publications se préparent, beaucoup d'œuvres ont été commencées parmi nous et autour
 de nous. La poussée de ces jeunes essais donnerait un
-grand bonheur à l'homme d'action si le spectateur impartial n'y distinguait des traces nombreuses de naïissante rivalité bourgeoise.
+grand bonheur à l'homme d'action si le spectateur impartial n'y distinguait des traces nombreuses de naissante rivalité bourgeoise.
 
 Une assez grosse difficulté se présentait: nous voulons
 donner à nos abonnés une image fidèle des annonces
@@ -56,16 +56,16 @@ difficulté.
 
 rue de la Sorbonne, à Paris
 Président: Émize Bourroux, de l'Institut
-des lettres de l'Université de Paris. — G. Bezor, membre
+MM. FÉLIX Alcan, éditeur. — Aulard, professeur à la Faculté des lettres de l'Université de Paris. — G. Bezor, membre
 du Conseil supérieur de l'instruction publique, professeur
-au lycée Louis-le-Grand. — Marcez BERNÈS, professeur
+au lycée Louis-le-Grand. — Marcel Bernés, professeur
 au lycée Louis-le-Grand. — BerrTRéLEMY, professeur à la
 Faculté de droit de l'Université de Paris. — BERTHELOT,
 sénateur, ancien ministre de l'instruction publique. —
 BourGrois, maître de conférences à l'Ecole normale supérieure. — Léon BourGEoïs, député, ancien
 ministre de l'instruction publique, — Aporpne BrissoN,
 rédacteur au Temps. — FERDINAND Buisson, professeur
-la Faculté des lettres de l'Université de Paris. — Jures
+à la Faculté des lettres de l'Université de Paris. — Jures
 CLARETIE, de l'Académie française. — Madame CorGner.
 l'Institut, doyen de la Faculté des lettres de l'Université
 Les administrateurs sont délégués par le Conseil de direction. Le
@@ -74,26 +74,26 @@ Conseil de direction se recrute par cooptation,.
 
 premier cahier de la deuxième série
 [p. 32] de Paris. — DARLU, maître de conférences à l'École normale de Sèvres. — DAurrAG, professeur honoraire à la
-, Faculté des lettres de l'Université de Montpellier. —
-DERERME, directeur de la Coopération des Idées. — Éme
+Faculté des lettres de l'Université de Montpellier. —
+Deherme, directeur de la Coopération des Idées. — Éme
 Ducraux, directeur de l'Institut Pasteur. — Dumay, administrateur de la Bourse du Travail. — Espinas, professeur à la Faculté des lettres de l'Université de Paris. —
 FouxLée, de l'Institut. — Henry Fouquier, journaliste.
-— EUGÈNE FoURNIÈRE, député. — CHARLES GIE, professeur à l'Université de Montpellier, chargé de cours à la
+— EUGÈNE FoURNIÈRE, député. — Charles Gide, professeur à l'Université de Montpellier, chargé de cours à la
 Faculté de droit de Paris. — Enmonp Goupcraux, membre
 du Conseil de surveillance de l'Assistance publique
-Paris. — CHARLES GuIEYSsE, ancien officier d'artillerie,
+à Paris. — CHARLES GuIEYSsE, ancien officier d'artillerie,
 secrétaire général de la Société des Universités populaires. — PAUL GuIEYSSE, député. — ÉTIENNE JACQUIN,
 conseiller d'État, président de la Ligue de l'Enseignement.
-— Gusrave LANsoN, maître de conférences à l'École normale supérieure. — GusrAve LArRoUMET, de l'Institut. —
-Ernesr Lavisse, de l'Académie française, professeur à la
+— Gustave Lanson, maître de conférences à l'École normale supérieure. — Gustave Larroumet, de l'Institut. —
+Ernest Lavisse, de l'Académie française, professeur à la
 Faculté des lettres de l'Université de Paris. — H. LemonNIER, professeur à la Faculté des lettres de l'Université
-l'Institut. — MaLArErT, professeur au lycée Louis-leGrand. — ManriLrrer, maître de conférences à l'École des
+de Paris. — Xavier Léon, directeur de la Revue de Métaphysique et de Morale. — Anatole Leroy-Beaulieu, de l'Institut. — MaLArErT, professeur au lycée Louis-leGrand. — ManriLrrer, maître de conférences à l'École des
 Hautes-Études. — Le R. P. Maumus, dominicain. — GABRIEL
-Moxop, de l'Institut, maître de conférences à l'École normale supérieure, Gasron Mocu, ancien capitaine
-d'artillerie. — GrorGEs RENARD, professeur au Conservatoire des Arts-et-Métiers. — CHaArRLes Ricner, professeur
+Moxop, de l'Institut, maître de conférences à l'École normale supérieure. —, Gaston Moch, ancien capitaine
+d'artillerie. — Georges Renard, professeur au Conservatoire des Arts-et-Métiers. — CHaArRLes Ricner, professeur
 à la Faculté de médecine de lUniversité de Paris.
 Rose, ancien directeur commercial des cristalleries de
-Baccarat. — PAuLz DE Rousiers, publiciste. — Mademoiselle SALOMON, directrice du collège Sévigné. — MM. ArMAND SCHILLER, secrétaire de la rédaction du Temps. —
+Baccarat. — Paul de Rousiers, publiciste. — Mademoiselle SALOMON, directrice du collège Sévigné. — MM. ArMAND SCHILLER, secrétaire de la rédaction du Temps. —
 GABRIEL SÉAILLES, professeur à la Faculté des lettres de
 l'Université de Paris. — CHARLES SEIGNOBOS, maître de
 conférences à la Faculté des lettres de l'Université de
@@ -134,12 +134,16 @@ maître de conférences à l'École normale de Sèvres.
 3. Les agents de l'éducation morale: M. BERNÈS, professeur de lycée.
 
 4. L'éducation morale par les classes: Classes élémentaires et primaires. Rôle de la femme dans les classes
-M. Korrz, proviseur du lycée Montaigne. — En grammaire: M. CLarrIN, professeur de lycée. — En lettres
+M. Korrz, proviseur du lycée Montaigne. — En grammaire: M. CLarrIN, professeur de lycée. — c) En lettres
 sciences: M. Brocue, professeur de lycée. —f) En philosophie: M. MArAPERT, professeur de lycée.
 
-5. a-t-il lieu de faire des conférences spéciales de
+5. Y a-t-il lieu de faire des conférences spéciales de
 morale en dehors de la classe?: M. BeLor, professeur de
 lycée.
+
+LA MORALE ET L'ARMÉE, ROLE DE L'OFFICIER
+
+M. Charles Guieysse, ancien ofïicier d'artillerie
 
 Du commandement militaire; autorité répressive et autorité morale; le Règlement. Le sentiment religieux et la guerre. L'esprit
 civique et l'esprit militaire. — L'officier, le sous-officier, le dispensé
@@ -147,7 +151,7 @@ de l'article 23, l'employé, l'ouvrier, l'agriculteur. L'instruction
 technique, les instructions dans les chambrées, les manœuvres. —
 
 La vie militaire du soldat, la caserne, la garnison; réformes. Cercles
-- de compagnie, conférences à la troupe, etc. — Patronage dans
+de compagnie, conférences à la troupe, etc. — Patronage dans
 l'armée, par l'armée. — La lutte antialcoolique dans l'armée et par
 l'armée.
 LA VIE DE FICHTE
@@ -156,59 +160,61 @@ et de morale
 
 l'éducation de famille. — A Meissen: l'instruction primaire chez
 le pasteur Krebel. — À Schulpforta: la vie et les années de
-collège. — A Iéna: l'étudiant en théologie.
+collège. — d) A Iéna: l'étudiant en théologie.
 
 (4) M. Thamin ayant été nommé recteur de l'Académie de Rennes
 pendant les vacances, un suppléant lui a été désigné à la rentrée et
 présenté au public, à la première leçon du jeudi 15 novembre, par
-le président Croiset. — Ce suppléant était M. Lévy-Brubl.
+M. le président Croiset. — Ce suppléant était M. Lévy-Bruhl.
 
-[p. 35] II. Le premier séjour en Suisse, 1788-1790. — Le préceptorat
+[p. 35] II. Le premier séjour en Suisse, 1788-1790. — a) Le préceptorat
 dans la famille Ott. — La vie et les amis de Fichte à Zurich. —
-Le roman d'amour de Fichte avec Jeanne Rahn.
+c) Le roman d'amour de Fichte avec Jeanne Rahn.
 
-II. recherche d'une carrière, 1790-1791. — Le départ de
+II. recherche d'une carrière, 1790-1791. — a) Le départ de
 Zurich; le séjour à Leipzig. — La révélation de la philosophie de
-Kant: conversion de Fichte au Kantisme. — Les projets de retour
+Kant: conversion de Fichte au Kantisme. — c) Les projets de retour
 et de mariage; une cruelle déception.
 
-Pologne. — Le séjour à Kænigsberg; les premières relations avec
-Kant; le premier écrit philosophique: la critique de toute révélation. — Le préceptorat chez le comte de Cracow, à Dantzig.
+IV. La vocation philosophique, 1191-1193. — a) Le voyage en Pologne. — Le séjour à Kænigsberg; les premières relations avec
+Kant; le premier écrit philosophique: la critique de toute révélation. — c) Le préceptorat chez le comte de Cracow, à Dantzig.
 
-V. Le retour en Suisse, 1793. — Mariage de Fichte et voyage de
+V. Le retour en Suisse, 1793. — a) Mariage de Fichte et voyage de
 noces. — Les écrits sur la liberté de penser et sur la Révolution
 française.
 
-VI. La chaire d''Iéna, 1794-1795. — Appel de Fichte à la succession de Reïnhold,à Iéna; les relations de Fichte; ses premiers
+VI. La chaire d''Iéna, 1794-1795. — a) Appel de Fichte à la succession de Reïnhold,à Iéna; les relations de Fichte; ses premiers
 succès. — Le cours sur la théorie de la science et les conférences
-morales. — L'opposition du parti clérical aux conférences du
-dimanche. — La dissolution des associations, des « ordres »
+morales. — c) L'opposition du parti clérical aux conférences du
+dimanche. — d) La dissolution des associations, des « ordres »
 d'étudiants et la retraite de Fichte à Osmanstadt.
 
-VII. chaire d'Iéna (suite), 1795-1798. — Le retour à Iéna; la
+VII. chaire d'Iéna (suite), 1795-1798. — a) Le retour à Iéna; la
 période de la grande production philosophique (les théories de la
-Fichte et l'accusation d'athéisme.
+science, du droit, de la morale). — b Les principes de la religion de Fichte et l'accusation d'athéisme.
 
 VIII. Le premier séjour à Berlin, 1799-1807. — L'exil: départ
 d'Iéna; visite à Berlin; le cercle des amis de Fichte; la brouille
 avec Kant. — Le voyage à Iéna et l'installation définitive
 - Berlin; les travaux de Fichte; ses projets; sa brouille avec Reinhold
-et Schelling. — Nomination de Fichte à l'Université d'Erlangen.
+et Schelling. — c) Nomination de Fichte à l'Université d'Erlangen.
+
+— a) La guerre de 1807. Départ de Fichte.
 
 IX. Les discours à la nation allemande, 1807-1808.
 
-X. deuxième séjour à Berlin, 1808-1814. — Le plan de l'Université idéale; le rectorat de Fichte à l'Université nouvelle de Berlin;
+X. Le deuxième séjour à Berlin, 1808-1814. — Le plan de l'Université idéale; le rectorat de Fichte à l'Université nouvelle de Berlin;
 professorat. — La guerre de 1812. Les derniers actes du penseur.
 Sa maladie et sa mort.
 
 LES DOCTRINES DE HAINE
 
-M. Axaroze Leroy-BEAULIEU, de l'Institut
+M. Anatole Leroy-Beaulieu, de l'Institut
 Introduction. — L'antisémitisme. — L'antiprotestantisme. — L'anticléricalisme, — Conclusion.
+L'OBLIGATION MORALE ET LA COUTUME
 M. L. MariLiier, maître de conférences à l'École des
-I. L'habitude et la tradition. — II. La loi et Ta contrainte sociale.
-— II. La suggestion et l'imitation sociales. — IV. La morale obligas
-toire et la morale idéale.
+I. L'habitude et la tradition. — II. La loi et la contrainte sociale.
+— II. La suggestion et l'imitation sociales. — IV. La morale obligatoire et la morale idéale.
 
 premier cahier de [p. 36] la deuxième série
 le pasteur WAGNER
@@ -216,12 +222,22 @@ La douleur. Ses sources. Ses formes. Ses manifestations dans la
 religion, la morale, l'art et la poésie. La lutte contre la douleur.
 L'exploitation de la douleur. Les fruits de la douleur.
 Cours et conférences du soir sous la direction
-Série de leçons, suivies de discussions ouvertes, par des maîtres,
+de M. Ferdinand Buisson L'ÉDUCATION MORALE A L'ÉCOLE Série de leçons, suivies de discussions ouvertes, par des maîtres,
 et des administrateurs de l'enseignement primaire.
+Conférences
+MORALE ET CIVILISATION
 M. Émixe Bourroux, président du Conseil de direction de
 l'Ecole des Hautes Etudes sociales
 Exposilion et critique
-M. DarLu, maître de conférences à l'École normale de
+Deux Conférences M. DarLu, maître de conférences à l'École normale de
+Sèvres
+MORALE ET SOCIALISME M. Eugène Fournière, député
+FRÉDÉRIC NIETZSCHE, SA MORALE, SES DISCIPLES
+Trois conférences M. E. de Roberty, publiciste
+LA VALEUR MORALE DE L'ART
+M. Georges Sorel
+LA MORALE CAFRE
+Trois conférences
 M. Louis Vicouroux, député, professeur d'économie politique à l'École spéciale d'architecture, chargé de plusieurs
 missions en Afrique, en Amérique, en Australie.
 
@@ -263,7 +279,7 @@ de Médecine de l'Université de Paris.
 la Faculté des Lettres de l'Université de Paris.
 
 [p. 38] premier cahier de la deuxième série
-M. Pauz Bureau, professeur à la Faculté libre de droit
+M. Paul Bureau, professeur à la Faculté libre de droit
 de Paris
 I. La fonction de l'ouvrier dans la production industrielle: en
 quoi l'ouvrier est l'associé du patron et en quoi ses intérêts sont
@@ -277,24 +293,28 @@ collectif du travail. — VI. A quelles conditions l'action des syndicats est ef
 avec les non-syndiqués et avec les consommateurs.
 N. B. — Ces études seront strictement conduites d'après la méthode
 d'observation.
-La maladie eonsidérée au point de vue social. — Affaiblissement
+HYGIÈNE SOCIALE
+M. Emile Duclaux
+La maladie considérée au point de vue social. — Affaiblissement
 de la race et de l'individu. — Lutte sociale contre les maladies
 évitables. — Histoire des associations animales au point de vue de
 la résistance aux maladies.
-M. GrorGes Dumas, professeur de philosophie au collège
+LES ORIGINES DU POSITIVISME
+M. Georges Dumas, professeur de philosophie au collège
 Rollin, chef du laboratoire de psychologie de la Faculté
 de médecine de Paris.
 A. Plan général du positivisme. — Partie scientifique et partie
 sociale. — Rapport de ces deux parties. — B. Origines scientifiques
 du positivisme: Descartes, Turgot, Condorcet, Saint-Simon, Burdin. — C. Origines politiques: Saint-Simon, de Maistre. Le catholicisme. — D. La science et l'esprit catholique associés dans le positivisme.
+L'ORGANISATION OUVRIÈRE
 Série de leçons par des administrateurs des sociétés ouvrières
-directeur du Travail
+Directeur d'études: M. Arthur Fontaine directeur du Travail
 1. Discours d'ouverture par M. ARTHUR FONTAINE.
 Coalitions: conciliation, arbitrage, grève et lock-out. — M. Keü- [p. 39] à
 secrétaire de la Fédération française des Travailleurs du
 livre.
 
-2. Rôle des syndicats: placement, chômage, conflits, contrat collectif, contréle de l'application des lois, enseignement technique, etc.
+2. Rôle des syndicats: placement, chômage, conflits, contrat collectif, contrôle de l'application des lois, enseignement technique, etc.
 — M. Coupar, secrétaire de l'Union corporative des mécaniciens.
 
 3. Rôle des Fédérations professionnelles. — Confédération générale du travail. — M. Riom, secrétaire de la Fédération nationale
@@ -325,7 +345,7 @@ production.
 populaires. — M. JACQuIOT, secrétaire de la Solidarité, université
 populaire du treizième arrondissement.
 
-12. Rôle des Associations politiques. — M. Nrcoras, ouvrier typographe, membre de la Commission administrative de la Bourse du
+12. Rôle des Associations politiques. — M. Nicolas, ouvrier typographe, membre de la Commission administrative de la Bourse du
 travail.
 
 13. Conférences sur l'organisation des employés. — Difficultés
@@ -348,8 +368,6 @@ Pierre Leroux. — Deuxième dissidence saint-simonienne. Sa
 doctrine de l'humanité. Essais d'application à Boussac. Son influence
 sur les littérateurs contemporains.
 
-premier cahier. de la deuxième série
-
 [p. 40] Fourier. — Le travail attrayant. La réhabilitation des passions.
 Le garantisme social. La part de Considérant dans l'œuvre fouriériste. Sa contribution aux doctrines sociales de ce temps-ci.
 
@@ -366,9 +384,9 @@ Louis BLanc. — Son Organisation du travail.
 
 Les BABOUVISTES. — Buonarroti, Blanqui. Leur doctrine communiste. Leur action révolutionnaire.
 
-ProupHON. — Sa critique sociale économique. — Le mutuellisme.
+Proudhon. — Sa critique sociale économique. — Le mutuellisme.
 
-chargé d'un cours à la Faculté des lettres de l'Université
+L'ASSOCIATION COOPÉRATIVE M. Charles Gide, professeur à l'Université de Montpellier, chargé d'un cours à la Faculté des lettres de l'Université
 de Paris.
 
 Les diverses formes de l'association coopérative. Les caractères qui
@@ -378,13 +396,18 @@ capitalisme, du collectivisme, de l'anarchisme.
 
 LA MUTUALITÉ
 
+M. Paul Guieysse, député
+
 Définition des risques divers courus par les individus; leur réparation par les groupements. — Règles générales qui doivent présider aux groupements sociaux. — Etude des questions: maladies,
-de secours mutuels, générales, professionnelles. — Unions de
+accidents, invalidité, vieillesse, chômage, incendie, etc. — Sociétés de secours mutuels, générales, professionnelles. — Unions de
 sociétés.
 
-Conférences par M. Henri HaAuUser, professeur à l'Université
+LES ORIGINES DU CAPITALISME MODERNE EN FRANCE
+
+Conférences par M. Henri Hauser, professeur à l'Université
 de Clermont
-M. Pauz LAcomsr, inspecteur général des Archives
+LA RÉFORME DES LOIS SUCCESSORALES
+M. Paul Lacombe, inspecteur général des Archives
 et Bibliothèques
 
 La succession intestat et les testamentaires. — Vues et sentiments qui, dans l'ancienne France, décrétèrent les dispositions les
@@ -402,7 +425,7 @@ guerre européenne. Incapacité de la guerre à résoudre aucune
 question. Les besoins internationaux: organes déjà existants. Organisation du mouvement pacifique. — 4. Le désarmement: illusions
 et possibilités. L'esprit de désarmement. Les principes du droit des
 nations. Orientation nouvelle de l'évolution pacifique: la paix
-l'intérieur comme à l'extérieur) par la justice. — 5. Étapes à parcourir: arbitrages spéciaux, traités d'arbitrage permanent, cour
+(à l'intérieur comme à l'extérieur) par la justice. — 5. Étapes à parcourir: arbitrages spéciaux, traités d'arbitrage permanent, cour
 internationale permanente. Aboutissant: la fédération européenne
 (état juridique international). — 6. La Conférence de la Haye. —
 7. But final: L'ère sans violence. L'éducation pacifique. Le temps
@@ -471,7 +494,7 @@ presse religieuse. — La presse socialiste.
 4. — Histoire de la Presse sous le Second Empire (sept
 
 Situation de la presse, lors de l'élection du prince Louis-Napoléon
-— Coup d'Etat du 2 décembre 1851: ses conséquences. — Journaux
+à la présidence de la République. — Lois restrictives de 1849 et 1850. — Coup d'Etat du 2 décembre 1851: ses conséquences. — Journaux
 impérialistes et journaux de l'opposition, — Formation du groupe
 des cinq, 1858. — 1860, première évolution, tendance plus libérale. —
 La guerre d'Italie, ardentes polémiques de presse. — Influence croissante des journaux de l'opposition: le Courrier du Dimanche, l'Opinion libérale, le Temps. — 1863, fondation du groupe Thiers, les cinq
@@ -480,7 +503,7 @@ libertés. — Mécontentement des journaux ultramontains. — Sadowa.
 évolution; l'Empire libéral. — Ministère Émile Ollivier. — La déclaration de guerre. — Progrès de la presse socialiste durant les dernières années de l'Empire.
 
 5. — Histoire contemporaine traitée au point de vue du
-de conférences à la Faculté des Lettres de l'Université de
+journalisme politique. — M. Charles Seignobos, maître de conférences à la Faculté des Lettres de l'Université de
 Paris.
 Il. — LES PRESSES ÉTRANGÈRES
 
@@ -490,12 +513,11 @@ Havas.
 1. Caractères généraux et législation de la presse russe. — 2 et
 Ses principaux journaux.
 
-2. — La Pres$e américaine. — M. Louis Vraouroux, député.
+2. — La Presse américaine. — M. Louis Vigouroux, député.
 Leçon d'ouverture: Interview du professeur John French
 
 Johnson.
 
-premier cahier de la deuxième série
 [p. 44] Comment se rédige un journal américain. — L'information à outrance. — Reportage et coup de télégraphe. — Une conséquence de
 la guerre hispano-américaine.
 
@@ -505,7 +527,7 @@ Paris, président honoraire du Syndicat de la presse judiciaire parisienne.
 
 1. Le droit du journaliste. — 2. Le droit des tiers, etc., etc.
 
-1. — Crilique dramatique. — Séries de leçons organisées et
+1. — Critique dramatique. — Séries de leçons organisées et
 dirigées par M. Henry FOUQUIER, journaliste.
 
 2, — La Critique musicale. — M. L. DAurrAC, professeur
@@ -547,7 +569,7 @@ Paris.
 ARTICLE PREMIER. — Un établissement libre d'enseignement supérieur est organisé à Paris sous ce titre
 École des Hautes Études sociales.
 
-AnRricze 2. — L'École des Hautes Études sociales comprend trois sections, dont voici les noms: École de morale, École sociale, École de journalisme. D'autres sections pourront être ouvertes au fur et à mesure des
+Article 2. — L'École des Hautes Études sociales comprend trois sections, dont voici les noms: École de morale, École sociale, École de journalisme. D'autres sections pourront être ouvertes au fur et à mesure des
 besoins.
 
 ARTICLE 3. — L'enseignement comprend des cours et
@@ -574,11 +596,9 @@ francs au moins. Les membres fondateurs ont droit
 (1) Cette inscription donne droit à l'usage gratuit de la bibliothèque
 et de la salle de lecture (journaux, revues, etc.).
 
-premier cahier de la deuxième série
 [p. 46] d'assister en tout temps aux cours, conférences, visites, et reçoivent toutes les publications de l'École.
 
-Recevront le titre de membres donateurs les personnes ayant versé une somme de 100 francs au moins;
-_elles pourront assister en tout temps aux cours, conférences et visites.
+Recevront le titre de membres donateurs les personnes ayant versé une somme de 100 francs au moins; elles pourront assister en tout temps aux cours, conférences et visites.
 
 ArricLe PREMIER. — L'École des Hautes Études sociales délivre deux sortes de diplômes: un diplôme de
 section et un diplôme d'École.
@@ -593,7 +613,7 @@ professeur nommé par le Conseil d'enseignement de la
 section. Après rapport de ce professeur et après avoir, s'il
 le juge nécessaire, fait comparaître devant lui le candidat, le Conseil accorde ou refuse le diplôme.
 
-ArrTicLe 3. — Le diplôme de l'École est conféré, sans
+Article 3. — Le diplôme de l'École est conféré, sans
 examen nouveau, à tous les élèves de l'École des
 Hautes Études sociales qui présenteront deux diplômes
 de section, à la condition que l'un de ces diplômes soit
@@ -602,7 +622,9 @@ toujours celui de l'École sociale.
 ARTICLE 4. — Une réduction de la durée des études
 pourra être accordée aux étudiants étrangers, sur demande appuyée par les présidents de section.
 
-[p. 47] Nos anciens abonnés savent comment nous rendons
+[p. 47] NOS COMPTES RENDUS
+
+Nos anciens abonnés savent comment nous rendons
 compte. Nous allons voir pour eux, quand nous le pouvons, les cérémonies, séances et manifestations qu'ils
 iraient voir s'ils en avaient le loisir ou les moyens. Nous
 
@@ -631,7 +653,7 @@ des Hautes Études sociales. Nous reproduisons le discours de M. Boutroux, prés
 nourri. Je n'avais pas entendu M. Boutroux depuis le
 cours public fait en Sorbonne sur Pascal. Dès les leçons
 et la conclusion de ce cours M. Boutroux continuait
-sauver où à sauvegarder la famille, la patrie, l''humanité, la dignité de la personne, la liberté, l'art, la science,
+à sauver où à sauvegarder la famille, la patrie, l''humanité, la dignité de la personne, la liberté, l'art, la science,
 la philosophie, la morale. Toute la passion intérieure
 épuisée qu'il apportait à tant de travail nous semblaïtun
 peu douloureusement vaine et fatigante. — Aujourd'hui
@@ -643,10 +665,10 @@ immédiate, parce que la seule présence de M. Boutroux
 était indivisément un enseignement et un acte. L'ancienne austérité, la noblesse maigre et sobre devenait
 qualité sociale et restait qualité de vie intérieure.
 
-gauche M. Alfred Croiset. A l'extrême gauche
+A gauche M. Alfred Croiset. A l'extrême gauche
 M. Cornély, que j'ignorais, que l'on ne peut nullement
 imaginer. Un gros rouge, ne ressemble aucunement
-ses articles de français sobre et net.
+à ses articles de français sobre et net.
 
 M. Duclaux a parlé familièrement, de son front entêté,
 de son regard frontal, froidement sourcilleux. Nous
@@ -681,7 +703,6 @@ collective.
 
 Nous avons relu nos épreuves sur le texte écrit de M. Boutroux.
 
-école des hautes études sociales
 [p. 50] ci, la rencontre de nombreuses personnes, venues
 de points divers et peut-être éloignées, présente un
 intérêt double. Car, non seulement ces personnes
@@ -746,7 +767,7 @@ Pour satisfaire à ce triple besoin, l'École des
 distinctes: École de Morale, École sociale proprement dite, École de Journalisme.
 
 L'École de Morale étudie, par rapport au temps
-et aux conditions présentes, ces questions fondamentales du juste et de l'injuste, de l'honnèête et du
+et aux conditions présentes, ces questions fondamentales du juste et de l'injuste, de l'honnête et du
 déshonnête, du droit et du devoir, de la tâche des
 individus et des sociétés, des fins et des moyens de
 l'éducation, qui, tant de fois traitées, et par les plus
@@ -780,16 +801,15 @@ dévoués au bien.
 Tel est l'objet de nos trois écoles. On s'efforce,
 pour chacune d'elles, de constituer un enseignement
 
-école des hautes études sociales
 [p. 54] complet, c'est-à-dire où le cadre des études soit
 exactement représenté dans son entier. Car, outre
 la nécessité d'étudier, sans omission, toutes les
 questions impliquées dans la vie pratique, rien n'est
-plus propice au jugement sain et droit que desituer
+plus propice au jugement sain et droit que de situer
 exactement chaque chose dans l'ensemble dont elle
 fait partie.
 
-travers la différence des matières, ces trois
+A travers la différence des matières, ces trois
 écoles ont un caractère commun. Elles sont toutes
 essentiellement pratiques. Non qu'on y fasse fi de la
 théorie. C'est la théorie, certes, la théorie faite, en
@@ -831,16 +851,14 @@ d'une telle école jouissent, dans leur enseignement,
 d'une entière liberté intellectuelle, Ils ne sont assujettis à aucune doctrine, à aucune autorité. Cette
 condition est impliquée dans l'idée même d'une
 
-école des hautes études sociales
 [p. 56] recherche scientifique, puisque le savant, par définition, est un homme qui ne sait pas d'avance à quel
 résultat il aboutira, mais qui suit, avec une docilité
 et une abnégation parfaites, le fil conducteur de l'expérience et du raisonnement.
 Et liberté, ici, n'est pas anarchie ou conflit. Il n'est
 
-pas question, parmi nous, de propagande et de pro- À
-sélytisme. Il ne s'agit pas de communiquerauxauditeurs, par le prestige du talent oratoire, les sentiments même les plus généreux, la foi même la plus
+pas question, parmi nous, de propagande et de prosélytisme. Il ne s'agit pas de communiquer aux auditeurs, par le prestige du talent oratoire, les sentiments même les plus généreux, la foi même la plus
 sincère et la plus noble dont, personnellement, on
-peut être animé. [ei, on ne veut qu'instruire, éclairer, faire connaître, dans leur complexité et dans
+peut être animé. [Ici, on ne veut qu'instruire, éclairer, faire connaître, dans leur complexité et dans
 leur précision, les conditions, des problèmes, les
 expériences faites, les résultats obtenus dans telles
 et telles circonstances. Or les connaissances expérimentales les plus diverses peuvent se coudoyer sans
@@ -877,7 +895,6 @@ sociales le sont, en outre, par la croyance à la nécessité et à l'eflicacit�
 
 Quelle est aujourd'hui l'autorité qui peut s'imposer
 
-école des hautes études sociales “100
 [p. 58] au nom du fait, de la tradition ou du sentiment?
 problèmes qui nous pressent seront insolubles si l'on
 ne consent à en demander la solution qu'à la force
@@ -885,7 +902,7 @@ ou à l'autorité. Pourtant on ne peut se désintéresser
 de ces questions. Il est incontestable que, par suite
 de l'ensemble des conditions matérielles et morales
 des sociétés modernes, l'égalité de droit et même
-de pouvoir de tous les individus tend de plusen
+de pouvoir de tous les individus tend de plus en
 plus à se réaliser. Or qui pourrait affirmer que
 Hobbes s'est trompé du tout au tout, quand il a posé
 en principe que légalité, c'est la guerre? Si l'égalité laisse subsister dans les âmes légoïsme,
@@ -893,7 +910,7 @@ jouissance, si elle n'a pas pour complément, et en
 quelque sorte pour fondement intérieur et moral,
 le respect du droit d'autrui, la sympathie
 mutuelle, l'idée de collaboration à une œuvre commune, c'est-à-dire des notions et des sentiments
-sociaux, ilest clair que Hobbes a raison. L'égalité
+sociaux, il est clair que Hobbes a raison. L'égalité
 du loup et de l'agneau, fût-elle établie entre eux
 par un contrat en forme, est précaire et illusoire.
 Et il est vain d'objecter que la condition qui rend
@@ -904,12 +921,12 @@ plus il consent, plus il aspire à régler ses actions
 [p. 59] et ses sentiments sur ce que sa raison lui réprésente
 comme vrai.
 
-ce double caractère, enseignement surtout pratique, recherche absolument libre mais serupuleusement scientifique, l'École, si le vœu de ses
+A ce double caractère, enseignement surtout pratique, recherche absolument libre mais scrupuleusement scientifique, l'École, si le vœu de ses
 professeurs est entendu, en joindra un troisième
 la participation sérieuse et suivie de l'auditoire
 l'étude des questions traitées. Cette école ne s'appelle pas École des sciences sociales, mais bien
 École des études sociales, parce qu'en ces matières
-peu de principes sont assez Ciablis pour pouvoir
+peu de principes sont assez établis pour pouvoir
 être enseignés professo. Il est nécessaire que
 chacun apporte ici ses observations, ses réflexions.
 Ce doit donc être la règle et la pratique constante,
@@ -924,7 +941,6 @@ la vérité?
 Telle est, dans son objet et dans ses principes,
 l'École des Hautes Études sociales. Elle fait appel
 
-école des hautes études sociales
 [p. 60] à tous ceux qui sont désireux d'appliquer aux problèmes sociaux le pur esprit scientifique. Elle ne
 prétend pas que la science, sans les vertus actives,
 suffise à résoudre ces problèmes dans la réalité concrète et vivante, mais elle part de ce principe, assurément incontestable, que, dans le domaine social
@@ -936,8 +952,7 @@ seulement rend possible une œuvre scientifique que
 les individus, livrés à eux-mêmes, seraient incapables d'accomplir, mais encore prépare et commence, par son influence sur les âmes et les volontés, la réalisation des harmonies morales. Apprendre
 ensemble, et les uns des autres, c'est déjà s'aimer.
 (Vifs applaudissements)
-Au moment où nous mettons sous presse, nous ne pou- À
-vons qu'annoncer en bref à nos abonnés que M. Duclaux
+Au moment où nous mettons sous presse, nous ne pouvons qu'annoncer en bref à nos abonnés que M. Duclaux
 a fait mardi soir à l'école des hautes études sociales une
 leçon très rare et très forte pour l'inauguration du.,
 cours préparatoire à l'enseignement des universités
@@ -972,27 +987,26 @@ le sujet s'invitent et s'indiquent l'un l'autre. Quand je vous
 aurai dit que M. Anatole Leroy-Beaulieu vous parlera de
 ce qu'il appelle les doctrines de haine, parmi lesquelles
 nous avons vu fleurir dans ces derniers temps une doctrine
-particulière, l'antisémitisme, il est évident que vous pouvez -
+particulière, l'antisémitisme, il est évident que vous pouvez
 tous vous attendre à ce qu'un pareil sujet, traité par un
 pareil homme, devienne, très intéressant. Quand je vous
-aurai dit que M. le pasteur Wagner abordera la dificile et
+aurai dit que M. le pasteur Wagner abordera la difficile et
 toujours présente question de la douleur, vous trouverez
 tout naturel qu'un homme qui est habitué depuis si longtemps à vibrer au contact de toutes les douleurs humaines
-école des hautes études sociales
 [p. 62] — douleurs de famille, douleurs de conscience, douleur
 patriotique — continue ici son œuvre de consolateur.
 Le cours de M. Mariilier sur l'obligation morale et la
 coutume; le cours de M. Charles Guieysse sur la morale et
-lParmée sont aussi des cours qui s'expliquent par euxmêmes, ou du moins dans lesquels le nom du conférencier
+l'armée sont aussi des cours qui s'expliquent par euxmêmes, ou du moins dans lesquels le nom du conférencier
 indique tout de suite quel sera le caractère du cours. Il
-s'agit de cette question toujours présente: la luite de la loi
+s'agit de cette question toujours présente: la lutte de la loi
 morale contre les conditions extérieures, qui quelquefois
 la sollicitent, quelquefois, au contraire, l'entravent dans
 son développement, — contre la coutume dans les cours de
 M. Marillier, — contre la tradition dans ceux de M. Guieysse;
 — et cette même lutte contre les devoirs professionnels du
 militaire, de l'officier, ce qui l'empêche quelquefois d'exercer
-sur ses hommes l'influence morale qu'il pourrait exercer, À
+sur ses hommes l'influence morale qu'il pourrait exercer,
 ce qui empêche ces hommes de la recevoir, ce qui même
 empêche l'oflicier dans certaines circonstances d'être maître
 de sa conscience morale et de distinguer chez lui où commence l'obéissance et où finit la soumission: question évi-!
@@ -1004,7 +1018,7 @@ Vous trouvez aussi dans ce même programme un cours
 de M. Xavier Léon sur la vie de Fichte; pourquoi ce philosophe plutôt qu'un autre? Parce qu'ici nous ne nous préoccupons pas seulement d'éclairer les esprits, mais encore de
 former des volontés. Et il nous a semblé que la vie d'un
 philosophe qui a été à la fois un homme et un citoyen, qui,
-patrie était une vie dont l'exemple méritait d'être porté
+à un moment donné, a contribué à la régénération de sa patrie était une vie dont l'exemple méritait d'être porté
 devant vous.
 J'aurai à entrer dans un peu plus de détails à propos du
 sujet que vous voyez inscrit sous le titre l'éducation morale
@@ -1020,7 +1034,7 @@ esprit et de notre cœur: il nous a dévoilé à un moment
 donné ce que c'était qu'une vie utile, une vie probe,
 il nous à dévoilé le sens profond de la vie, et si nous
 faisons cet examen de conscience, chacun de nous pourrait voir qu'à côté des influences familiales, à côté des
-influences ancestrales, il y imprimé dans le cœur de
+influences ancestrales, il y a, imprimé dans le cœur de
 l'homme, le souvenir d'un professeur qui a été vraiment un
 maître et un initiateur tout en prêchant par l'exemple.
 L'Université ne s'était malheureusement pas préoccupée de
@@ -1041,7 +1055,7 @@ son examen, à peu près aussi importantes que le théorème
 du carré de l'hypoténuse ou la règle de trois. Ce qu'il devrait
 avoir en entrant dans la vie comme élément fondamental,
 ce qui est destiné à faire l'homme que sera cet élève, est
-peu près négligé.
+à peu près négligé.
 
 Vous comprendrez, dans ces conditions, qu'un certain
 nombre de professeurs de l'enseignement secondaire, émus
@@ -1063,7 +1077,7 @@ international, si je ne me trompe, cette question a été
 posée; on s'est demandé s'il faut que la morale conserve
 sa place dans le programme dont je viens de vous entretenir et de vous montrer tout à l'heure l'importance, si elle
 devait faire l'objet d'un enseignement formel, être placée
-son heure et à sa place dans le système total de l'enseignement, ou bien, au contraire, si elle devait pénétrer l'enseignement tout entier.
+à son heure et à sa place dans le système total de l'enseignement, ou bien, au contraire, si elle devait pénétrer l'enseignement tout entier.
 
 Dès lors, une enquête s'imposait; c'est cette enquête que
 nous allons essayer de continuer ici. M. Croiset, qui, étant
@@ -1077,7 +1091,7 @@ portés au programme, essaieront de montrer comment cette
 grammaire jusque dans l'enseignement des sciences, Après
 chaque exposé, une discussion interviendra, discussion
 qui, s'il est nécessaire, sera remise à la leçon suivante ou
-la conférence suivante, de façon à ce que les esprits puisent
+à la conférence suivante, de façon à ce que les esprits puisent
 des notions à ce sujet et que ces conférences soient fructueuses. Quand elles seront terminées, une publication
 spéciale répandra les résultats qu'elles auront produits,
 dans la masse du public.
@@ -1143,7 +1157,7 @@ ne voulons pas de ces ostracismes, nous essayons d'établir
 précisément entre ces deux doctrines le pont qui doit les
 réunir, et dans cet ordre d'idées, nous disons: l'homme a
 toujours été à peu près le même à toutes les époques; il
-déjà agi, il s'est organisé, il a travaillé; cherchons un peu
+a déjà agi, il s'est organisé, il a travaillé; cherchons un peu
 ce qu'il a fait dans le passé pour savoir ce dont il est capable dans l'avenir. De là, tout naturellement, l'abondance des
 documents historiques dans l'école sociale: ceux qui envisagent l'homme dans ses diverses organisations, dans les
 tentatives qu'il a faites, soit pour affermir son pouvoir,
@@ -1191,8 +1205,6 @@ tout à fait probant: il vous montrera les hommes se disputant d'abord la posses
 s'étendant à ce petit territoire; puis, les habitants de ce
 petit territoire, de cette province se disputant des territoires
 
-école des hautes études sociales
-
 [p. 68] intermédiaires et arrivant ainsi peu à peu à faire régner la
 
 paix sur ce territoire; de telle sorte que peu à peu, ce qu'il
@@ -1205,12 +1217,12 @@ qu'à un moment quelconque les nations qui sont en ce
 moment rivales consentiront à entrer les unes vis-à-vis
 
 des autres dans une paix tout à fait comparable
-celle qui existe entre les habitants d'une même nation.
+à celle qui existe entre les habitants d'une même nation.
 
 Les études sur le contrat de salaire de M. Paul Bureau
 essaieront aussi de définir le régime qui sert le mieux à la
-fois les intérêts qu'il reconnaît différents et même dansune
-certaine mesure contradictoires entre le patron etl'ouvrier,
+fois les intérêts qu'il reconnaît différents et même dans une
+certaine mesure contradictoires entre le patron et l'ouvrier,
 entre celui qui achète du travail et celui qui le vend.
 La même préoccupation de réformes prudentes, car nous
 ne sommes pas des révolutionnaires, mais des évolutionnistes, inspirera le cours sur la réforme des lois successorales de M. Paul Lacombe, qui fera valoir des arguments
@@ -1257,22 +1269,20 @@ bien caractérisés, bien nets, et qui, avant de s'inscrire
 dans le code, constituent des devoirs sociaux nouveaux.
 
 Je suis d'autant plus aise de professer ces doctrines ici
-que, dans ma conviction, ce n'est pas l'État qui estle mieux
+que, dans ma conviction, ce n'est pas l'État qui est le mieux
 organisé pour répandre ces méthodes de préservation sociale
 contre la maladie, et que par exemple, ce sont les associations ouvrières, ce sont les coopératives qui, mues par un
 intérêt plus immédiat et plus direct, peuvent faire précisément ce que l'État ne peut pas faire, et déjà ont fait en Belgique ce que dans aucune autre nation du monde, même
 les plus centralisées, l'État n'a réussi à faire.
 
-J'ai hâte d'arriver à deux points essentiels de lécole
-sociale: d'abord, à l'organisation ouvrière; ce que vous
+J'ai hâte d'arriver à deux points essentiels de l'école sociale: d'abord, à l'organisation ouvrière; ce que vous
 voyez sous le titre l'Organisation ouvrière, c'est une série
 de leçons qui seront faites par les administrateurs des
 sociétés ouvrières, qui seront présentés ici par Arthur
-Fontaine. Ceei correspond à un certain nombre de faits
+Fontaine. Ceci correspond à un certain nombre de faits
 sur lesquels je veux appeler votre attention.
 
-école des hautes études sociales
-[p. 70] importe de connaître ce que les associations ouvrières
+[p. 70] Il importe de connaître ce que les associations ouvrières
 ont fait avec leurs propres ressources financières, intellectuelles et morales: il y a là un immense effort qui est trop
 ignoré du grand public. Pendant que les théoriciens dissertaient sur ce sujet, et sans dédaigner, du reste, les enseignements qui leur venaient de ce côté, les ouvriers, aux prises
 avec les nécessités de la vie, se sont organisés en vue de la
@@ -1331,7 +1341,7 @@ J'ajoute autre chose: j'ai dit tout à l'heure que nous
 voulions, non seulement éclairer lès esprits, mais que nous
 voulions aussi donner des leçons de volonté. — Eh bien, je
 remplis un devoir de conscience en disant ceci: vous aurez
-devant vous des hommes de volonté, et nous qu'ilstraitent
+devant vous des hommes de volonté, et nous qu'ils traitent
 de bourgeois, nous ferons bien de les imiter à ce point de
 vue. (Rires et applaudissements)
 Dans l'école sociale, vous trouvez encore, en tête du programme, les mots suivants: préparation à l'enseignement
@@ -1349,7 +1359,7 @@ s'agit simplement de leur éviter les difficultés du début,
 devant un auditoire qui est différent des auditoires auxquels
 ils sont habitués, un auditoire qui, déjà aux prises avec les
 nécessités de la vie, n'a plus tout à fait les qualités de l'enfance, avec laquelle ils sont d'ordinaire en contact; cet auditoire voit les choses autrement, avec un esprit déjà
-müûr et aiguisé, il est parfois préoccupé de problèmes
+mûr et aiguisé, il est parfois préoccupé de problèmes
 autres que ceux qui tourmentent les élèves ordinaires ou le
 professeur; les esprits sont en même temps des esprits plus
 simplistes, plus intuitifs, moins habitués à la dialectique,
@@ -1366,7 +1376,7 @@ intensité de vie qui apparaît dans tous les yeux, un désir
 profond d'entrer en communauté d'idées avec le professeur,
 de boire sa parole, et surtout cet auditoire a cette qualité
 particulière que bien qu'il soit avide d'apprendre, il réfléchit beaucoup, il s'interroge sur la justesse de ce qu'on lui!
-dit, et lorsque ses auditeurs, à fin de la leçon, consentent parfois à prendre la parole, ils font quelquefois des
+dit, et lorsque ses auditeurs, à la fin de la leçon, consentent parfois à prendre la parole, ils font quelquefois des
 objections assez embarrassantes, toujours curieuses, originales, parce qu'ils voient les choses d'un côté différent de
 celui du professeur.
 
@@ -1374,14 +1384,14 @@ Eh bien! il y a là un auditoire peu connu à la plupart
 
 de ceux qui débutent, avec lequel ils entrent en contact
 péniblement. Quand on a à faire une leçon devant lui,
-faut arriver avec la volonté de se transformer un peu, de
+il faut arriver avec la volonté de se transformer un peu, de
 changer soi-même son point de vue, il faut faire un petit
 travail pour approprier la leçon à son nouvel auditoire.
 
 Nous sommes d'autant plus désireux de faire bénéficier
 
 [p. 73] ces professeurs de nos observations, des observations de
-ceux qui ont été les premiers sur la brèche, qw'il arrive
+ceux qui ont été les premiers sur la brèche, qu'il arrive
 ceci, c'est qu'à ce travail du professeur sur lui-même, ce
 n'est pas seulement l'auditoire qui y gagne, c'est le professeur lui-même: il gagne à changer son point de vue, et
 dans cette collaboration, je ne sais vraiment pas quel est
@@ -1419,7 +1429,6 @@ qui a joué son rôle d'éducateur dans ces-derniers temps.
 Si le journal est devenu l'éducateur des temps modernes,
 la préparation des journalistes est quelque chose de bien
 
-école des hautes études sociales
 [p. 74] plus important que la préparation des professeurs aux
 Universités populaires. Il s'agit là de diffuser largement des
 notions précises venues d'ailleurs. Nous avons affaire à une
@@ -1433,12 +1442,12 @@ chose pour la préparation professionnelle, et c'est précisément en vue de cet
 divers cours de l'école de journalisme.
 
 M. Fouquier, qui a à la fois le don et le métier, avait fait,
-l'année dernière, une série de leçons sur la critique dramatique, dans lesquelles il avait donné à ses élèves unetrès
+l'année dernière, une série de leçons sur la critique dramatique, dans lesquelles il avait donné à ses élèves une très
 
-ê haute idée de leur mission, où il avait porté à un très haut
+haute idée de leur mission, où il avait porté à un très haut
 degré le niveau moral de l'école. M. Fouquier nous reste
 encore cette année et son cours aura toujours l'intérêt qu'il
-a su lui donner l'an passé. ‘1:48
+a su lui donner l'an passé.
 
 Les grandes divisions de l'école correspondent précisément aux notions que je viens d'indiquer: l'instruction
 professionnelle du journaliste comprend, dans notre programme, une histoire de la presse depuis la Restauration
@@ -1453,14 +1462,14 @@ Sage a donné dans le Diable boiteux à Asmodée, c'est certainement
 L'histoire des presses étrangères sera partagée entre
 M. Pierre Mille, qui a fait ses preuves sur ce point, et qui
 nous fera l'histoire de la presse anglaise, M. Tridon, de
-l'Agence Havas, qui étudiera la presse russe, M. Vigouroux, De
+l'Agence Havas, qui étudiera la presse russe, M. Vigouroux,
 qui nous parlera de la presse américaine, et enfin, dans ce
 dernier ordre d'idées, M. Friedel, qui a bien voulu nous
 promettre son concours pour une série de conférences qui
 ne sont pas portées au programme, jouera à propos de la
 presse étrangère à peu près le même rôle que M. Seignobos
 
-jouera à propos de la presse française. II nous dira quel est
+jouera à propos de la presse française. Il nous dira quel est
 le classement des partis, quelle est la langue politique spéciale dans les journaux de l'étranger.
 
 La législation sur la presse fera l'objet d'un cours de
@@ -1497,10 +1506,10 @@ social, qui a l'objet suivant: harmoniser les efforts sociaux
 dans les divers pays, mettre en relations ces divers pays
 par des échanges de professeurs: envoyer, par exemple,
 des professeurs français en Angleterre, en Allemagne ou en
-À Russie, recevoir à leur place des professeurs de ces divers
+Russie, recevoir à leur place des professeurs de ces divers
 pays, introduire, par conséquent, une connaissance généécole des hautes études sociales
 rale plus approfondie des hommes et des choses. Voilà un
-buttrès noble, très louable, auquel nous nous associons.
+but très noble, très louable, auquel nous nous associons.
 Nous avons aussi l'appui de la Bibliothèque des sciences
 sociales; de sorte que notre action à l'extérieur est déjà un
 peu commencée.
@@ -1518,14 +1527,14 @@ vous prie de les remercier avec moi.
 Quant au bon terrain de culture, mesdames et messieurs,
 nous sommes convaincus que nous aurons toute satisfaction. C'est par vous que les bonnes doctrines peuvent se
 répandre, c'est par vous que la liberté d'appréciation peut
-se répandre, car, comme vous le disait tout à l'heure notre £.
+se répandre, car, comme vous le disait tout à l'heure notre
 président, nous ne voulons pas faire de prosélytisme:nous
 ne sommes pas des ravisseurs d'âmes, nous voulons vous,
 demander votre plein consentement dans toutes les opinions
 que vous entendrez émettre devant vous. Nous vous demanderons même d'interpeller sans pudeur le conférencier à la
 fin de sa conférence, d'entrer en communion d'idée intime
 avec lui; je suis convaincu que cette communion d'idées
-s'élablira sans aucune difliculté et pour l'intérêt de tous.
+s'établira sans aucune difliculté et pour l'intérêt de tous.
 Voilà, messieurs, ce que nous attendons de vous. Mais
 comme le premier devoir du semeur dans un bouillon de
 culture consiste à ne pas fatiguer son milieu, je m'arrête,

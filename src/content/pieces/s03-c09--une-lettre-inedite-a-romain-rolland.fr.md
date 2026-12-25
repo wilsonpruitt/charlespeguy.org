@@ -11,20 +11,22 @@ paraissant vingt fois par an
 
 8, rue de la Sorbonne, au rez-de-chaussée
 
+Paris, samedi 22 février igo2
+
 Les dépêches, pour la seconde fois, nous rassurent
 
-7 tour à tour et nous inquiètent sur la santé de Tolstoi.
+tour à tour et nous inquiètent sur la santé de Tolstoi.
 
 Nous ne pouvons aujourd'hui considérer l'ensemble de
 
 sa vie et l'ensemble de son œuvre, l'ensemble de son
-4 action. Mais nous ne pouvons laisser passer sans pro_ tester l'incroyable détournement que l'on a fait, en
+action. Mais nous ne pouvons laisser passer sans protester l'incroyable détournement que l'on a fait, en
 France, du retentissement de cette action.
 Non seulement les snobs, qui sont en un sens les
 parasites politiques de l'art, comme les politiciens et
 comme les politiques sont au même sens les parasites
-É snobs de l'action, non seulement les snobs ont trouvé
-1 ingénieux, fabriquant des contrefaçons et des malfaçons
+snobs de l'action, non seulement les snobs ont trouvé
+ingénieux, fabriquant des contrefaçons et des malfaçons
 d'art, d'opposer aux véritables œuvres, qui elles-mêmes
 sont les critiques les plus fortes et les ennemies les plus
 redoutées de ces contrefaçons, la critique ennemie de sa
@@ -32,7 +34,7 @@ redoutées de ces contrefaçons, la critique ennemie de sa
 . Tolstoi, comme si la critique de Tolstoi, discutable
 quand elle veut tomber sur les œuvres véritables,
 
-. ne retombait pas toute toujours de tout son poids sur les
+ne retombait pas toute toujours de tout son poids sur les
 contrefaçons; mais les politiques ont trouvé ingénieux
 d'utiliser Tolstoi aux fins de leur fausse propagande.
 
@@ -40,13 +42,13 @@ Si Tolstoi était né parmi nous, il n'eût pas eu de plus
 
 grands ennemis que le troupeau des snobs tolstoïsants.
 
-Mais si ce grand chrétien était né parmi nous, il n'aurait À
+Mais si ce grand chrétien était né parmi nous, il n'aurait
 pas de plus grands ennemis, de détracteurs plus acharnés, d'envieux plus mangeurs que la foule de nos
 démagogues anticléricaux.
 Il est permis d'être antichrétien, et je crois bien qu'en
-: un sens nous sommes inchréliens. Mais c'est par un
+un sens nous sommes inchréliens. Mais c'est par un
 singulier malentendu, criminel s'il est volontaire, et
-ù singulièrement plat s'il est inconscient, c'est par un
+singulièrement plat s'il est inconscient, c'est par un
 contresens inouï, redoutable en tout cas, voulu ou non. …
 voulu, et béte surtout, que nos antimilitaristes militaristes, nos anticléricaux cléricalistes, nos démocrates
 autoritaires vont chercher dans Tolstoi des excitations
@@ -55,7 +57,7 @@ chrétiennes, et qui ne sont pas faites pour eux.
 Si ce grand chrétien était né parmi nous, si nous
 avions sur nous l'inépuisable poussée de son génie, si
 dans nos affaires mêmes, au cœur de nos passions, dans
-ù nos peines et dans nos misères nous avions non pas son.
+nos peines et dans nos misères nous avions non pas son.
 intervention lointaine et traduite, mais son intervention
 immédiate, mais sa présence même, la présence de son
 amour et la présence de sa charité, par dessus tout si
@@ -63,9 +65,8 @@ nous avions parmi nos luttes et parmi les haines et
 parmi les envies et la jalousie envieuse la présence
 encombrante, la présence réelle de sa paix réelle, de sa À
 paix morale, de sa paix avertie, de sa paix première,
-: antérieure, savante et naïve, désabusée mais pleine et
-grosse d'espoir, si Tolstoi vivait à Paris, allait se pro-
-mener au Luxembourg, avait affaire à la Chambre et
+antérieure, savante et naïve, désabusée mais pleine et
+grosse d'espoir, si Tolstoi vivait à Paris, allait se promener au Luxembourg, avait affaire à la Chambre et
 au Sénat, comme il aurait affaire à Antoine et à
 Mounet-Sully, d'abord nous saurions ce qu'est un
 chrétien véritable, et nous saurions que c'est beaucoup
@@ -73,27 +74,26 @@ chrétien véritable, et nous saurions que c'est beaucoup
 nous saurions que ça ne se mange pas aussi facilement
 
 [p. 3] dans les banquets gras des vendredis redevenus saints,
-mais n'aurait pas d'ennemis plus ennemis que ceux
+mais il n'aurait pas d'ennemis plus ennemis que ceux
 de nos Français qui se réclament le plus de lui, pour
-‘œù la critique sociale et pour la décomposition.
-b-- Les Russes ne s'y sont pas trompés. Quand l'année
+la critique sociale et pour la décomposition.
+Les Russes ne s'y sont pas trompés. Quand l'année
 dernière l'excommunication de Tolstoi eut donné le
 signal d'un mouvement pour la liberté en Russie et que
-ù je tâchai de faire avec certains Russes réfugiés à Paris
+je tâchai de faire avec certains Russes réfugiés à Paris
 ce cahier que la mauvaise foi des auteurs éventuels
-: rendit impossible, je croyais que les Russes révolution-
-; naires avaient pour Tolstoi au moins du respect. Je fus
+rendit impossible, je croyais que les Russes révolutionnaires avaient pour Tolstoi au moins du respect. Je fus
 étonné quand j'entendis comme ils en parlaient, et »
 surlout comme ils s'en taisaient.
 Des Français qui se classent révolutionnaires ne
 sont pas trompés. On n'a pas oublié comme les enseignements de Tolstoi furent d'abord accueillis par
 M. Gohier. L'acuité surexcitée, la haine surtendue de
 ce virulent pamphlétaire avait deviné en Tolstoi un
-: ennemi. C'est alors que M. Gohier avait raison. Il est
+ennemi. C'est alors que M. Gohier avait raison. Il est
 vrai que M. Gohier serait le plus grand ennemi d'un
-é Tolstoi français. L'homme qui apporte aux guerres
-civiles un entrainement de férocité que les guerres
-, militaires n'ont pas toujours connu n'a rien de commun
+Tolstoi français. L'homme qui apporte aux guerres
+civiles un entraînement de férocité que les guerres
+militaires n'ont pas toujours connu n'a rien de commun
 avec l'antimilitarisme d'un Tolstoi.
 Anxieux de se trouver des alliés, même inconciliables,
 et des armes, contradictoires, M. Gohier, dans sa précipitation fiévreuse, a depuis adopté envers Tolstoi une
@@ -110,47 +110,46 @@ C'en est la charpente et la moelle. Écarteler cet homme,
 ) tronquer sa pensée, distribuer ses actes, pour usurper
 ceux qui nous plaisent ou que l'on croit qui nous
 Jlattent, c'est mentir à la morale, c'est mentir à la
-science, mentir à l'histoire. C'est un amusement faux,
-ï. c'est un jeu déloyal. à
-: Quand un grand chrétien nous oppose toute la grande
-blancheur de la charité chrétienne, ce n'est pas en lui à
+science, mentir à l'histoire. C'est un amusement faux y
+c'est un jeu déloyal.
+Quand un grand chrétien nous oppose toute la grande
+blancheur de la charité chrétienne, ce n'est pas en lui
 coupant des pans de robe que nous lui donnerons la
-; réponse attendue. C'est nous-même en dressant, face à
+réponse attendue. C'est nous-même en dressant, face à
 la charité blanche, toute la saine santé de la solidarité
 que nous aimons. Cela est difficile. Mais cela vaut. Et
-ce qui ne vaut pas, c'est de se déguiser cordicole pour
+ce qui ne vaut pas, c'est de se déguiser en cordicole pour
 espionner les misérables cordicoles.
-ne sont ni les cabotinages, ni les grouillements de
+Ce ne sont ni les cabotinages, ni les grouillements de
 , bas-fonds qui décideront de l'humanité. Les débats ne
-È se poursuivent efficaces que dans les hauteurs. Celle des
-deux qui en définitive sera capable de réaliser le monde “4
-le melleur, de la charité chrétienne où de la solidarité -
-À moderne, celle donc qui vaudra le mieux, sera celle
+se poursuivent efficaces que dans les hauteurs. Celle des
+deux qui en définitive sera capable de réaliser le monde
+le meilleur, de la charité chrétienne où de la solidarité
+moderne, celle donc qui vaudra le mieux, sera celle
 « aussi qui vaudra le plus.
 
 . [p. 7] La lettre que nous publions ici pour la première fois
-: date d'un temps déjà ancien, où Tolstoy n'avait encore
-4 écrit aucun de ses grands ouvrages sur l'art, ou
+date d'un temps déjà ancien, où Tolstoy n'avait encore
+écrit aucun de ses grands ouvrages sur l'art, ou
 plutôt contre l'art, qu'il considère dans son ensemble
 comme un vaste système de corruption, un culte du
 plaisir, une superstition intéressée de l'élite européenne
 dans la jouissance égoïste.
-Mais si, en 1887, ni a Sonate à Kreutzer, ni Qu'est-
-ce que l'Art? n'avaient paru, la violente antipathie de
-È Tolstoy pour l'art moderne n'en perçait pas moins au
-É travers de tous ses écrits.
+Mais si, en 1887, ni a Sonate à Kreutzer, ni Qu'est-ce que l'Art? n'avaient paru, la violente antipathie de
+Tolstoy pour l'art moderne n'en perçait pas moins au
+travers de tous ses écrits.
 J'aimais profondément — comme je n'ai jamais cessé
 d'aimer — Tolstoy. Depuis deux ou trois ans, je vivais
 « enveloppé de l'atmosphère de sa pensée; j'étais certainement plus familier avec ses créations, avec la Guerre
-et la Paix, Anna Karénine, et la Mort d'Ivan Iliitch, SHC
+et la Paix, Anna Karénine, et la Mort d'Ivan Iliitch,
 qu'avec aucune des grandes œuvres françaises. La:
 . bonté, l'intelligence, l'absolue vérité de ce grand
-1 homme, en faisaient pour moi le guide le plus sûr dans
-. l'anarchie morale de notre temps. À no:
+homme, en faisaient pour moi le guide le plus sûr dans
+l'anarchie morale de notre temps.
 Mais, d'autre part, j'aimais l'art avec passion; depuis
 l'enfance, je me nourrissais d'art, surtout de musique;
 je n'aurais pu m'en passer; je puis dire que la musique
-. me semblait un aliment aussi indispensable à ma vie.
+me semblait un aliment aussi indispensable à ma vie.
 
 [p. 8] que le pain. — Aussi, combien fus-je troublé, en lisant
 chez celui que j'étais habitué à respecter et à croire,
@@ -164,13 +163,12 @@ de Rembrandt, on puise non seulement l'oubli de
 l'égoïsme, mais la force d'intelligence et de bonté, qui
 ruisselle de ces grands cœurs. Tolstoy parlait de la
 corruption de l'art, qui déprave et qui isole les hommes.
-Où m'étais-je mieux retrempé, où avais-je mieux fraternisé avec les hommes, que dans les émotions com- é munes d'un (Ædipe-Roi, ou de la Symphonie avec
+Où m'étais-je mieux retrempé, où avais-je mieux fraternisé avec les hommes, que dans les émotions communes d'un (Œdipe-Roi, ou de la Symphonie avec
 
-4 chœurs? MaïiS je me défiais de moi-même, et j'avais
+chœurs? Mais je me défiais de moi-même, et j'avais
 une angoisse profonde à l'idée que je perdais peut-être
 
-LEA ma vie, qui commençait, au service d'une cause mau-
-7 vaise, quand mon désir était de la rendre utile aux autres.,
+ma vie, qui commençait, au service d'une cause mauvaise, quand mon désir était de la rendre utile aux autres.,
 
 J'écrivis à Tolstoy. Il me répondit le 4 octobre 1883.
 — Sa lettre n'a pas besoin de commentaires. Elle reflète se la tranquille et limpide lumière de son âme, — cette
@@ -178,22 +176,18 @@ Ame où tout est raison et charité. Elle est écrite avec
 la bonhomie évangélique de cet artiste, insoucieux du «.
 style, uniquement occupé de se faire bien comprendre,
 
-2 ne craignant point de répéter sa pensée jusqu'à ce
+ne craignant point de répéter sa pensée jusqu'à ce
 qu'elle soit enfoncée dans l'esprit, On entend sa parole
 familière: il n'écrit point, il cause.
-« Je tiens seulement à dire combien je me sens aujour-
-d'hui, — bien plus encore qu'au moment où je reçus je
-cetie lettre, — pleinement d'accord avec sa pensée. Si je
+« Je tiens seulement à dire combien je me sens aujourd'hui, — bien plus encore qu'au moment où je reçus cette lettre, — pleinement d'accord avec sa pensée. Si je
 regrette que Tolstoy se soit trompé souvent dans l'appréciation de tel ou tel grand homme, comme Beethoven
 
-Es [p. 9] ou Wagner, qu'il a eu le tort de juger sans les connaitre, ou du moins sans les connaître suffisamment, — si
+[p. 9] ou Wagner, qu'il a eu le tort de juger sans les connaître, ou du moins sans les connaître suffisamment, — si
 
-3 je regrette aussi qu'il ait jugé de l'art français d'après a une poignée de décadents ridicules de très rares
+je regrette aussi qu'il ait jugé de l'art français d'après une poignée de décadents ridicules (à de très rares
 exceptions près), — ce qui s'explique d'ailleurs par
 
-le fait qu'il était assassiné de leurs poèmes préten-
-
-; tieux et de leurs revues malsaines, — en revanche, je
+le fait qu'il était assassiné de leurs poèmes prétentieux et de leurs revues malsaines, — en revanche, je
 trouve son jugement général sur l'art d'une vérité
 
 absolue.
@@ -209,18 +203,18 @@ la nation, dépouillé de ses privilèges, de ses pensions,
 de ses décorations, de sa gloire officielle. Je l'appelle,
 au nom de la dignité de l'art, que souillent les milliers.
 
-3 de parasites qui vivent honteusement à ses dépens.
+de parasites qui vivent honteusement à ses dépens.
 
 L'art ne doit pas être une carrière, il doit être une
 vocation. « La vocation ne peut étre connue et prouvée
 que par le sacrifice que fait le savant et l'artiste de son
 
 repos et de son bien-être pour suivre sa vocation.
-Or » — dans la civilisation actuelle, il n'y a que les artistes
+» — Or dans la civilisation actuelle, il n'y a que les artistes
 vraiment grands, qui fassent de réels sacrifices; ils
 sont les seuls qui se heurtent à de rudes obstacles,
 
-É parce qu'ils sont les seuls qui se refusent à vendre
+parce qu'ils sont les seuls qui se refusent à vendre
 leur pensée, et à se prostituer pour le plaisir de la
 clientèle corrompue qui paye ses pourvoyeurs de
 débauches intellectuelles, En supprimant les privilèges
@@ -235,13 +229,13 @@ Paris, de ses centaines de pièces de théâtre, de ses
 milliers de romans. Il a besoin de trois ou quatre génies
 par siècle, et d'un peuple où soit répandue la raison,
 la bonté, et le sens des belles choses, — un peuple qui
-ait un cœur sain, une intelligence saine, un regard sain, À
+ait un cœur sain, une intelligence saine, un regard sain,
 qui sache voir, sentir, comprendre tout ce qu'il y a de
 beau et de bon dans le monde, et qui travaille à en
 orner la vie.
 Il ne me déplairait pas, je l'avoue, qu'on pût obliger
 les artistes à rentrer dans la condition commune, qu'on
-parvint à répartir entre tous les hommes sans exception la somme de travail manuel, nécessaire à soutenir à
+parvint à répartir entre tous les hommes sans exception la somme de travail manuel, nécessaire à soutenir
 et à entretenir l'édifice social. Partagée entre tous, elle
 ne serait pas assez écrasante pour empêcher les vrais
 artistes de faire leur art par surcroît; mais elle suffirait!
@@ -259,7 +253,7 @@ larves, nourries de mots, de couleurs de tableaux, de
 
 [p. 11] sons d'instruments de musique, d'extraits de sensations.— Combien de vrais artistes ont dû déjà, doivent
 encore, pour ne pas vendre leur art, vivre d'un autre
-à métier intellectuel à côté de leur art! Et combien ce
+métier intellectuel à côté de leur art! Et combien ce
 métier intellectuel est plus gênant pour l'imagination
 créatrice, qu'un travail manuel, qui fatigue le corps,
 mais laisse l'esprit plus libre!
@@ -281,7 +275,7 @@ pue de talents, d'ailleurs parfaitement inutiles, voire
 parfaitement nuisibles. Quand la plus grande partie
 d'entre eux disparaîtrait, quand il y aurait moins de
 peintres, moins de musiciens, moins d'écrivains, moins
-4 de critiques, moins de pianistes, moins de cabotins, et
+de critiques, moins de pianistes, moins de cabotins, et
 moins de journalistes, — ce ne serait pas un grand mal,
 mais un très grand bonheur. Et même quand l'art y
 perdrait en correction, en style, en perfection technique, je ne m'en soucierais guère s'il gagnait en énergie
@@ -289,7 +283,7 @@ perdrait en correction, en style, en perfection technique, je ne m'en soucierais
 [p. 12] morale et en santé. — Il y a des jours où je songe sans
 aucune indignation à l'incendie de la bibliothèque
 d'Alexandrie. Que nous fait ce passé mort qui nous
-é écrase, et cet échafaudage de sciences, d'arts, de
+écrase, et cet échafaudage de sciences, d'arts, de
 civilisations, entassés sur la vie? Qui nous en débar4 rassera?
 « La première science du monde est la science de
 vivre de manière à faire le moins de mal possible et Le
@@ -301,7 +295,7 @@ de la lettre, écrite en français par Tolstoy. J'espère
 qu'on ne songera pas à sourire de quelques fautes de
 style, mais qu'on trouvera dans ces gaucheries mêmes
 quelque chose de touchant, à la pensée de ce vieux
-grand homme, qui s'applique laborieusement pour À
+grand homme, qui s'applique laborieusement pour
 répondre, dans une langue étrangère, à un petit Français dans la détresse. Pour moi, voici bien longtemps
 que j'ai reçu cette lettre; mais j'en garde à celui qui
 l'écrivit, aussi vive qu'au premier jour, ma reconnaissance de tout cœur pour sa bonté paternelle.
@@ -310,7 +304,7 @@ l'écrivit, aussi vive qu'au premier jour, ma reconnaissance de tout cœur pour 
 Cher frère!
 J'ai reçu votre première lettre. Elle m'a touchée
 le cœur. Je l'ai lue les larmes aux yeux. J'avais
-temps, et d'autant plus, qu'outre la difliculté que
+l'intention d'y répondre, mais je n'en ai pas eu le temps, et d'autant plus, qu'outre la difficulté que
 j'éprouve à écrire en français, il m'aurait fallu
 écrire très longuement pour répondre à vos
 questions, dont la plupart sont basées sur un malentendu.
@@ -334,7 +328,7 @@ Le travail manuel dans notre société dépravée —
 la société des gens dits civilisés — s'impose à nous
 uniquement par la raison que le défaut principal
 de cette société a été, et est jusqu'à présent celui de
-se libérer de ce travailet de profiter, sans lui rendre
+se libérer de ce travail et de profiter, sans lui rendre
 la pareille, du travail des classes pauvres, ignorantes et malheureuses, qui sont esclaves, comme
 les esclaves du vieux monde.
 
@@ -359,7 +353,7 @@ donner le plus possible.
 Cette formule qui donne à notre existence un sens
 raisonnable, et le bonheur qui s'en suit, résout en
 même temps toutes les difficultés, de même que celle
-4 qui se pose devant vous: la part qui doit être faite
+qui se pose devant vous: la part qui doit être faite
 à l'activité intellectuelle — la science — l'art.
 Suivant ce principe, je ne suis heureux et content,
 que quand, en agissant, j'ai la ferme conviction
@@ -373,7 +367,7 @@ Et c'est cela qui pousse involontairement (1) un
 homme moral et sincère à préférer aux travaux
 scientifiques et artistiques le travail manuel: l'ouvrage que j'écris, pour lequel j'ai besoin du travail
 des imprimeurs; la symphonie que je compose, « pour laquelle j'ai besoin des musiciens; les expériences que je fais, pour lesquel j'ai besoin du
-travail de ceux qui fontles instruments de nos labo-
+travail de ceux qui font les instruments de nos labo-
 Raturé: « Et voilà l'avantage qu'a sûrement un homme
 moral... »
 
@@ -386,15 +380,15 @@ inutiles et même nuisibles. Et voilà que pendant
 que je fais toutes ces choses dont l'utilité est fort
 douteuse, et pour produire lesquelles je dois encore
 faire travailler les autres, j'ai devant et autour de
-moi des choses à faire sans fin, et qui toutes sont il
+moi des choses à faire sans fin, et qui toutes sont
 indubitablement utiles aux autres, et pour produire
 lesquelles je n'ai besoin de personne: — un fardeau
 à porter, pour celui qui est fatigué, un champ à
 labourer pour un propriétaire qui est malade; une
 blessure à panser; mais sans parler de ces milliers
-de choses à faire, qui nous entourent, qui n'ont A
-besoin de l'aide de personne, qui produisent un il
-contentement immédiat dans ceux pour le bien A
+de choses à faire, qui nous entourent, qui n'ont
+besoin de l'aide de personne, qui produisent un
+contentement immédiat dans ceux pour le bien
 desquels vous le faites: — planter un arbre, élever
 un veau, nettoyer un puits — sont des actions indubitablement utiles aux autres et qui ne peuvent ne
 pas être préférées par un homme sincère aux occupations douteuses qui, dans notre monde, sont
@@ -408,7 +402,7 @@ c'est leur avantage, et qu'ils ont la possibilité de se
 faire passer pour tels.
 Un prophète n'est pas celui qui reçoit l'éducation
 d'un prophète, mais celui qui a la conviction intime de ce qu'il est et doit, et ne peut ne pas être.
-Cette conviction est rare et ne peut être éprouvée Le
+Cette conviction est rare et ne peut être éprouvée
 que par les sacrifices qu'un homme fait à sa vocation.
 De même pour la vraie science et l'art véritable.
 Un Lulli, qui, à ses risques et périls, quitte le service de la cuisine pour jouer du violon, par les
@@ -420,7 +414,7 @@ ils profitent simplement d'une position qui leur
 paraît avantageuse.
 Le travail manuel est un devoir et un bonheur
 pour tous; l'activité intellectuelle est une activité
-exceptionnelle, qui ne devient un devoiret un bonheur que pour ceux qui ont cette vocation. La vocation ne peut être connue et prouvée que par le
+exceptionnelle, qui ne devient un devoir et un bonheur que pour ceux qui ont cette vocation. La vocation ne peut être connue et prouvée que par le
 sacrifice que fait le savant ou l'artiste de son repos
 et de son bien-être pour suivre sa vocation. Un
 homme qui continue à remplir son devoir: celui
@@ -432,7 +426,7 @@ dans la sphère intellectuelle, fait preuve de sa vocation. Celui qui se libère
 homme, et, sous le prétexte de son goût pour les
 sciences et les arts, s'arrange (1) une vie de parasite,
 ne produira jamais que de la fausse science et du
-Les produits de la vraie science et du vrai art
+faux art. Les produits de la vraie science et du vrai art
 sont les produits du sacrifice, mais pas de certains
 avantages matériels.
 
@@ -441,18 +435,18 @@ Que de fois j'ai entendu cette question, faite par
 des gens qui ne se souciaient ni des sciences, ni des
 
 arts, et n'avaient même pas une idée un peu claire
-de ce que c'était que les sciences et les aris! On
+de ce que c'était que les sciences et les arts! On
 dirait que ces gens n'ont rien tant à cœur que le
 bien de l'humanité qui, d'après leur croyance, ne peut être produit que par le développement de ce « qu'ils appellent des sciences et des arts.
 
 Mais comment se trouve-t-il qu'il y ait des gens
-assez fous, pour contester l'utilité des scienceset
+assez fous, pour contester l'utilité des sciences et
 des arts? (2) Il y a des ouvriers manuels, des ouvriers agriculteurs. Personne ne s'est jamais avisé
 de contester leur utilité, — et jamais ouvrier ne se
 
 (2) Raturé: « Et des gens encore plus drôles, qui croient de leur
 devoir de les défendre. »
-UNE LETTRE [p. 23] à mettra en tête de prouver l'utilité de son travail. Il
+UNE LETTRE [p. 23] mettra en tête de prouver l'utilité de son travail. Il
 produit; son produit est nécessaire, et un bien pour
 les autres. On en profite et personne ne doute de
 son utilité. Et encore moins, personne ne la prouve:
@@ -472,7 +466,7 @@ fort bien que ce qu'ils produisent ne vaut pas ce
 qu'ils consomment; et ce n'est qu'à cause de cela
 qu'ils se donnent tant de peines (1), comme les prétres de tous les temps, pour prouver que leur activité est indispensable au bien de l'humanité.
 
-La science véritable et l'art véritable onttoujours
+La science véritable et l'art véritable ont toujours
 existé et existeront toujours comme tous les autres
 modes de l'activité humaine, et il est impossible et
 inutile de les contester ou de les prouver.
@@ -481,7 +475,7 @@ Le faux rôle que jouent dans notre société les
 sciences et les arts provient de ce que les gens soi-
 (1) Raturé: « Et ils se donnent toutes les peines du monde. »
 
-[p. 24] disant civilisés, ayant à leur tête les savants etles
+[p. 24] disant civilisés, ayant à leur tête les savants et les
 artistes, sont une caste privilégiée comme les
 prêtres. Et cette caste a tous les défauts de toutes
 les castes. Elle a le défaut de dégrader et de
@@ -491,17 +485,17 @@ d'une vraie science, une fausse. De même pour
 l'art. — Elle a le défaut de peser sur les masses, et
 par dessus cela, de les priver de ce qu'on (1)prétend
 propager. Et le plus grand défaut — celui de la
-à contradiction consolante du principe qu'ils professent avec leur manière d'agir.
+contradiction consolante du principe qu'ils professent avec leur manière d'agir.
 En exceptant ceux qui soutiennent le principe
 inepte de la science pour la science et de l'art pour
 l'art, les partisans de la civilisation sont obligés
-d'affirmer que la science et l'art sont un grand À
+d'affirmer que la science et l'art sont un grand
 bien (2) pour l'humanité. En quoi consiste ce bien?
-Quels sont les signes par lesquels on puisse À
+Quels sont les signes par lesquels on puisse
 distinguer (3) le bien du mal? Les partisans de la
 science ‘et de l'art [n'] ont garde de répondre à ces « questions. Ils prétendent même que la définition du
 bien et du beau est impossible. (4) « Le bien en
-È général, disent-ils, le bien, le beau ne peut être
+général, disent-ils, le bien, le beau ne peut être
 (1) Raturé: « de ce que ces prêtres prétendent ».
 (2) Raturé: « sont indispensables parce qu'ils produisent le plus
 grand bien ».
@@ -522,15 +516,15 @@ beau, — tout ce qui les sépare est le mal et le laid.
 Tout le monde connaît cette formule. Elle est
 écrite dans notre cœur.
 Le bien et le beau pour l'humanité est ce qui unit
-- les hommes. Eh bien, si les partisans des sciences
+les hommes. Eh bien, si les partisans des sciences
 et des arts avaient en effet pour motif le bien de
 l'humanité, ils n'auraient pas ignoré le bien de
 l'homme, et ne l'ignorant pas, ils n'auraient cultivé
-que les sciences et les arts qui mènent à ce but. Il à
+que les sciences et les arts qui mènent à ce but. Il
 n'y aurait pas de sciences juridiques, de science
 militaire, de science d'économie politique, ni de
 finance, qui n'ont d'autre but que le bien-être de
-certaines nations au détrimentdes autres. Si le bien
+certaines nations au détriment des autres. Si le bien
 avait été en effet le critérium de la science et des
 arts, jamais les recherches des sciences positives,
 
@@ -549,7 +543,7 @@ Or, de toutes les sciences que l'homme peut et
 doit savoir, la principale, c'est la science de vivre
 de manière à faire le moins de mal et le plus de,
 bien possible; et de tous les arts, celui de savoir
-éviter le mal et produire le bien_avec le moins
+éviter le mal et produire le bien avec le moins
 d'efforts possible. Et voilà qu'il se trouve que parmi
 tous les arts et les sciences qui prétendent servir au
 bien de l'humanité, la première des sciences et le
@@ -576,7 +570,7 @@ comme pour un prêtre brahmane ou catholique,
 beaucoup de sincérité et un grand amour du vrai et
 du bien pour mettre en doute les principes qui vous
 donnent cette position avantageuse. Mais pour un
-homme sérieux qui, comme vous, se pose la question de la vie, — iln'y a pas de choix. Pour commencer à voir clair, il faut qu'il s'affranchisse de la
+homme sérieux qui, comme vous, se pose la question de la vie, — il n'y a pas de choix. Pour commencer à voir clair, il faut qu'il s'affranchisse de la
 superstition dans laquelle il se trouve, quoiqu'elle
 lui soit avantageuse. C'est une condition sine qua
 non. Il est inutile de discuter avec un homme qui
@@ -588,39 +582,36 @@ raisonner, il n'approchera pas d'un pas de la vérité.
 [p. 28] Son point fixe arrêtera tous les raisonnements et
 les faussera tous. Il y a la foi religieuse, il y a la foi
 de notre civilisation. Elles sont tout à fait analogues. Un catholique se dit: « Je puis raisonner,
-: mais pas au delà de ce que m'enseigne notre Écri- à
-ture et notre tradition, qui possèdent la vérité
+mais pas au delà de ce que m'enseigne notre Écriture et notre tradition, qui possèdent la vérité
 entière et immuable. » Un croyant de la civilisation
-à dit: « Mon raisonnement s'arrête devant les données, de la civilisation: la science et l'art. Notre
+dit: « Mon raisonnement s'arrête devant les données, de la civilisation: la science et l'art. Notre
 science c'est la totalité du vrai savoir de l'homme.
 Si elle ne possède pas encore toute la vérité, elle la
 possédera. Notre art avec ses traditions classiques
 est le seul art véritable. » — Les catholiques disent:
-. Clexiste hors de l'homme une chose en soi, comme
+« Il existe hors de l'homme une chose en soi, comme
 disent les Allemands: c'est l'Église. » Les gens de
-ù notre monde disent: « Ilexiste hors de l'homme
+notre monde disent:« II existe hors de l'homme
 une chose en soi:la civilisation. » — Il nous est
-à facile de voir les fautes de raisonnement des superÀ stitions religieuses, parce que nous ne les partageons
+facile de voir les fautes de raisonnement des superstitions religieuses, parce que nous ne les partageons
 pas. Mais un croyant religieux, un catholique
 même, est pleinement convaincu qu'il n'y a qu'une
 seule vraie religion (1) — la sienne; et il lui paraît
-12 même que la vérité de sa religion se prouve par le +10
+même que la vérité de sa religion se prouve par le
 raisonnement. De même pour nous, les croyants de
 : la civilisation: nous sommes pleinement convain-
 Raturé: « qu'une seule vérité ».
 
-[p. 29] cus qu'il n'existe qu'une seule vraie civilisation, —
+[p. 29] eus qu'il n'existe qu'une seule vraie civilisation, —
 la nôtre (1); et il nous est presque impossible de
 
 voir le manque de logique de tous nos raisonnements, qui ne tendent qu'à prouver que de tous les
-âges et de tous les peuples, iln'y a que notre âge et
+âges et de tous les peuples, il n'y a que notre âge et
 les quelques millions d'hommes, habitant la péninsule qu'on appelle l'Europe, qui se trouvent en
 possession de la vraie civilisation, qui se compose
-de vraies sciences et de vrais arts. À
+de vraies sciences et de vrais arts.
 
-Pour connaître la vérité de la vie qui est telle-
-
-. ment simple, il ne faut pas quelque chose de positif
+Pour connaître la vérité de la vie qui est tellement simple, il ne faut pas quelque chose de positif
 — une philosophie, une science profonde; — il ne
 faut qu'une qualité négative: — ne pas avoir de
 superstition.
@@ -641,7 +632,7 @@ comme moi à la recherche de leur bonheur indivi-
 Raturé: « Mais quand c'est nous-mêmes qui sommes enveloppés
 
 dans notre croyance superstitieuse à notre civilisation, etc. »
-à III, duel vont m'écraser: — c'est clair. Je ne peux pas
+duel vont m'écraser: — c'est clair. Je ne peux pas
 posséder le bonheur que je désire; mais la recherche
 du bonheur, c'est ma vie. Ne pouvant posséder le
 bonheur, ne pas y tendre, ce n'est pas vivre.
@@ -649,22 +640,22 @@ Le raisonnement me dit que dans l'ordre du
 monde où tous les êtres ne désirent que leur bien à
 eux, moi, un être désirant la mème chose, ne peux
 avoir de bien: je ne peux vivre. — Mais malgré ce
-raisonnement si clair, nous vivons et nous cher- chons le bonheur. Nous nous disons: Je n'aurais? pu
+raisonnement si clair, nous vivons et nous cherchons le bonheur. Nous nous disons: Je n'aurais? pu
 avoir le bien, être heureux, que dans-le cas où tous
 les autres êtres m'aimeraient plus qu'ils ne s'aiment
 eux-mêmes. C'est une chose impossible. Mais malgré cela, nous vivons tous; et toute notre activité,
-notre recherche de la fortune, de la gloire, du À
+notre recherche de la fortune, de la gloire, du
 pouvoir, ne sont que des tentatives de se faire
 aimer par les autres plus qu'ils ne s'aiment eux-!
 mêmes. La fortune, la gloire, le pouvoir, nous
 donnent les semblants de cet état de choses; et nous
-somimnes presque contents, nous oublions par moments que ce n'est qu'un semblant, mais non la
-à réalité. Tous les êtres s'aiment eux-mêmes plus
+sommes presque contents, nous oublions par moments que ce n'est qu'un semblant, mais non la
+réalité. Tous les êtres s'aiment eux-mêmes plus
 qu'ils ne nous aiment, et le bonheur est impossible.
 Il y a des gens, — et leur nombre augmente de jour
 en jour, — qui, ne pouvant résoudre cette difficulté, À
 
-: se brûlent la cervelle, en se disant que la vie n'est À
+: se brûlent la cervelle, en se disant que la vie n'est
 qu'une tromperie.
 
 Et cependant, la solution du problème est plus
@@ -676,7 +667,7 @@ heureux, si les êtres ne s'aimaient pas eux-mêmes,
 mais aimaient les autres.
 
 Je suis un être humain, et la raison me donne la
-loi du bonheur de tous les êtres. faut que je
+loi du bonheur de tous les êtres. Il faut que je
 Suive la loi de ma raison, — que j'aime les autres
 plus que je ne m'aime moi-même.
 
@@ -687,34 +678,31 @@ et s'entr'aident. La vie n'est pas soutenue par la
 destruction, mais par la réciprocité (1) des êtres,
 qui se traduit dans mon cœur par le sentiment de
 
-— l'amour. Depuis que j'ai pu entrevoir la marche du monde, je vois que ce n'est que le principe de la à
-
-, réciprocité qui produit le progrès de l'humanité.
+— l'amour. Depuis que j'ai pu entrevoir la marche du monde, je vois que ce n'est que le principe de la
+réciprocité qui produit le progrès de l'humanité.
 Toute l'histoire n'est autre chose que la conception
 de plus en plus claire et l'application de cet unique
 principe de la solidarité de tous les êtres. Le
 raisonnement se trouve corroboré par l'expérience (1) Raturé: « la réciprocité de l'amour des êtres »
 
 se de l'histoire et par l'expérience personelle. Mais
-à outre le raisonnement, l'homme trouve la preuve
-46 la plus convaincante de la vérité de ce rai
-sonnement dans son sentiment intime. Le plus
-4 grand bonheur que l'homme connaisse, l'état le
+outre le raisonnement, l'homme trouve la preuve
+la plus convaincante de la vérité de ce raisonnement dans son sentiment intime. Le plus
+grand bonheur que l'homme connaisse, l'état le
 plus libre, le plus heureux, est celui de l'abnégation
-val et de l'amour. La raison découvre à l'homme la
+et de l'amour. La raison découvre à l'homme la
 seule voie du bonheur possible, etle sentiment l'y
 pousse.
 Si les idées que je tâche de vous communiquer
 ne vous paraissent pas claires, ne les jugez pas trop
 sévèrement. J'espère que vous les lirez un jour
 exposées d'une manière plus claire et précise. J'ai
-: voulu vous donner seulement une idée de ma maje nière de voir,
+voulu vous donner seulement une idée de ma manière de voir. Léon Tolstoy maje nière de voir,
 
 Nous mettons ce cahier dans le commerce; nous le
 
-TRS vendons un franc.:
-}'Nous avons eu par les soins de Léon Deshairs une
-13 photographie de Tolstoi et Gorki se promenant ensemble.
+vendons un franc. ] 'Nous avons eu par les soins de Léon Deshairs une
+photographie de Tolstoi et Gorki se promenant ensemble.
 à lasnaia Poliana. Cette photographie a été prise par
 une des filles de Tolstoi. Elle a été communiquée à
 Deshairs par le docteur Schlepianoff. Nous l'avons fait

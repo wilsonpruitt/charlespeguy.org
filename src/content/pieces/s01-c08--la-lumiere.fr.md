@@ -20,9 +20,9 @@ lointaines, lointaines comme les mages de l'Orient.
 — Et l'horizon, devant nous?
 — Une forêt. —
 À notre droite, c'est la mer?
-— La mer — à l'endroit où elie se confond avec
+— La mer — à l'endroit où elle se confond avec
 le ciel, une trace lumineuse.
-ù — Assez, maître, assez: je ne puis pas vous comprendre. Vos paroles irritent ma douleur. Je suis
+— Assez, maître, assez: je ne puis pas vous comprendre. Vos paroles irritent ma douleur. Je suis
 aveugle — aveugle — aveugle. — Puis-je trouver
 ma joie dans la contemplation de la nature?
 — J'aurai des mots éclatants comme des plumes
@@ -58,9 +58,8 @@ son visage retrouva la beauté de sa jeunesse.
 — C'est l'abbé qui t'a conté ces histoires. — Mon
 héros vaut mieux que le tien — la vie intérieure tue
 
-la lumière
 [p. 48] le simple bonheur de vivre. — Clément — Clément
-à — l'amitié se rompt entre les êtres qui n'ont ni les
+— l'amitié se rompt entre les êtres qui n'ont ni les
 mêmes sentiments ni les mêmes pensées. Je redoute
 — Vous ne pourriez pas ne plus m'aimer.
 Ils marchèrent muets si longtemps qu'ils
@@ -75,7 +74,7 @@ vent, regarda le ciel et déclara qu'il était imprudent
 de mettre à la voile, qu'un gros temps se préparait,
 et que, si « Monsieur » voulait, on remettrait la
 promenade à une autre nuit.
-dit rien, sauta dans le bateau, planta le mât et ils
+— Braine, tu es fou — ou tu as peur. Braine ne dit rien, sauta dans le bateau, planta le mât et ils
 partirent. La barque taillée en course attaqua les
 vagues de front. Sa vitesse était celle d'un cheval
 au galop. Enlevée par les grandes lames elle glissait
@@ -84,11 +83,10 @@ main le gouvernail, de l'autre le bout de l'écoute
 plusieurs fois enroulée autour d'une amarre d'acier.
 Clément était à l'avant. L'embrun ruisselait sur
 
-[p. 49] sa casaque goudronnée. Abrité par le mâtet penché; À
+[p. 49] sa casaque goudronnée. Abrité par le mât et penché
 sur le nez du bateau, il tendait la tête au vent. Sa
 respiration était coupée et ses yeux pleuraient. Ses
-lèvres étaient brûlées par le sel. Son oreille appli- +2
-quée contre le bordage percevait les voix rageuses de
+lèvres étaient brûlées par le sel. Son oreille appliquée contre le bordage percevait les voix rageuses de
 l'eau contre la quille. Il avait le sentiment de la vie
 risquée inutilement pour la joie d'un bel effort —
 de l'immensité confuse de la mer — de la résistance
@@ -108,22 +106,21 @@ glaciers — aux troupeaux des avalanches accourus
 Mais le souvenir de ces paroles — l'amitié se
 rompt entre des êtres qui n'ont pas les mêmes pensées — abolit la joie de Clément.
 
-. la lumière
 [p. 50] L'étonnement triste qu'il avait eu dans son enfance à sentir Reims et Majorel ennemis s'expliquait.
 1 se demanda avec tristesse
 — Si ces deux êtres sont devenus ennemis pour
 des idées, de qui suis-je l'ennemi?
-Ils furent dérivés par le mauvais temps et les courants très loin de la côte. Quandune accalmie arriva
+Ils furent dérivés par le mauvais temps et les courants très loin de la côte. Quand une accalmie arriva
 Braine et Majorel se mirent à la rame. Vers le matin
 ils aperçurent des falaises.
 Reims attendait au —
 Vous tentez Dieu.
 Debout dans le bateau Majorel lui tendit Clément
 à bout de bras.
-à Ils revinrent ensemble. Avant de frapper à la
+Ils revinrent ensemble. Avant de frapper à la
 porte de Majorel, le prêtre embrassa l'aveugle —
 Clément devina au frémissement de ses lèvres qu'il
-- était triste à pleurer.
+était triste à pleurer.
 
 [p. 51] — Vous ne m'aimez donc plus que vous me cachez
 une inquiétude.
@@ -133,12 +130,13 @@ voulues éternelles. —
 Je ne sais ce qui meurt en moi, mais je vous
 garde tout mon cœur.
 
+— Ah! je ne doute pas de ton cœur.
+
 L'abbé Reims se tut. Il aurait voulu parler de sa
 foi. Mais il hésitait; car il redoutait de n'être pas
 compris. Il se décida enfin
 .. — Pourquoi n'aimes-tu plus que la beauté? Pourquoi t'es-tu éloigné de Dieu? Ma foi te semblerait
-désirable si elle était morte depuis mille ans. Aime- À
-rais-tu les dieux païens si tu les savais vivants
+désirable si elle était morte depuis mille ans. Aimerais-tu les dieux païens si tu les savais vivants
 quelque part? Tu crois aimer la vie et tu n'aimes
 que la mort. Majorel n'a vu dans le monde que des
 musiques, des tableaux, des statues, des paysages: à
@@ -154,11 +152,11 @@ chrétienne.
 [p. 53] Un jour, Majorel dit à Clément:
 — Quittons cette ville. Je veux t''emmener dans
 un pays où il reste des vestiges merveilleux de
-beauté passée.
+la beauté passée.
 L'abbé s'opposa à ce voyage.
 — Cet enfant n'est pas le vôtre — sa mère me l'a
 confié comme à vous.
-— Clément est aveugle, mais il a des oreilles pour +4
+— Clément est aveugle, mais il a des oreilles pour
 entendre, des jambes pour marcher — une poitrine
 solide pour respirer l'air des grandes étendues —
 une intelligence pour penser. La vie et le rève
@@ -176,19 +174,16 @@ miennes. —
 Vous êtes impitoyable et jaloux. Comment
 choisirais-je entre vos deux amitiés? Puis-je partager mon cœur? Comment choisirais-je entre vos
 
-la lumière
 [p. 54] pensées? Elles forment en moi une confuse harmonie. Quand je les isole, les vôtres me tentent et
 m'effraient — celles de l'abbé me rassurent — elles
 sont d'accord avec mes plus lointains souvenirs.
 Majorel s'imagina que Clément cherchait des
 détours —
-Va, ne crois pas me tromper — je vois maintenant à qui ton esprit et ton cœur sont liés. De-
-
-meure avec l'abbé — qu'il déforme ton cerveau à sa
+Va, ne crois pas me tromper — je vois maintenant à qui ton esprit et ton cœur sont liés. Demeure avec l'abbé — qu'il déforme ton cerveau à sa
 guise. Je ne le gênerai plus. J'aurais souhaité seulement que tu refusasses plus franchement de me
 suivre.
 
-sortit.
+Il sortit.
 
 Clément entendit ses pas sur le trottoir.
 
@@ -212,7 +207,6 @@ très loin de moi.
 
 — Alors, pourquoi l'as-tu laissé partir?
 
-la lumière
 [p. 56] Clément garda tout le jour sa tête à la portière du
 wagon. Les gouttelettes fines d'une pluie tenace
 brûlaient son visage. Il reconnaissait les rivières
@@ -235,7 +229,7 @@ les unes contre les autres.
 — Arrêtées sans doute? On n'entend pas le bruit
 des machines?
 
-_. — En plein travail. L'industrie moderne des
+— En plein travail. L'industrie moderne des
 hommes ne trouble pas le silence des monts.
 
 Le froid devint très vif. Ils ne perçurent plus de
@@ -273,16 +267,15 @@ Clément n'écoutait plus Majorel — il murmura
 
 — Nous irons vers ces collines qui sont au nord.
 Les pluies qui les ravinent leur ont sculpté des
-la lumière
 [p. 58] crêtes singulières: il y en a qui ont la forme de
 doigts — d'autres ressemblent à des couronnes —
 à des mamelles — à des tours — à des croissants.
-ù La plus lointaine est pareille à un casque avec un
+La plus lointaine est pareille à un casque avec un
 cimier de chênes.
 Ils descendirent sur la plage.
 Ces philosophes d'Ionie eurent une confiance
 sublime dans la Raison. — Ils ne crurent pas au
-miracle, mais aux forces naturelles, et leurs conceptions du monde furentintelligemmentenfantines.
+miracle, mais aux forces naturelles, et leurs conceptions du monde furent intelligemment enfantines.
 Nous ne connaissons presque rien de l'histoire de
 ces vieux Sages: nous savons seulement qu'ils
 allèrent à la découverte de la mystérieuse nature.
@@ -297,23 +290,22 @@ par des lois immuables.
 vérité: ne croyait-il pas que le Nombre était la
 réalité suprème de l'Univers — 4 fut juste — 7 fut
 sacré — l'octave fut l'accord parfait.
-É — Les astres, en tournant, donnaient une note.
+— Les astres, en tournant, donnaient une note.
 
-[p. 59] Mais si personne n'entend l'harmonie des Sphères, "OP
+[p. 59] Mais si personne n'entend l'harmonie des Sphères,
 c'est que leur musique est continue.
 — Ce fut lui qui créa, sous une discipline austère,
 ce collège de savants qu'une brutalité ignorant.
 dispersa. —
 Socrate vint détourner les philosophes de
 l'étude des phénomènes naturels pour les intéresser
-à de misérables cas de conscience. — IL fut l'ini__ tiateur imbécile au scrupule.…..
-‘DH Ils s'entretinrent souvent ainsi d'hommes
+à de misérables cas de conscience. — IL fut l'initiateur imbécile au scrupule.…..
+Ils s'entretinrent souvent ainsi d'hommes
 oubliés: émus d'entendre encore résonner à leurs
-oreilles l'écho de paroles prononcées il y avaitsi
+oreilles l'écho de paroles prononcées il y avait si
 longtemps.
 
-la lumière
-[p. 60] Après avoir monté tout un jour, ils arriverent, le
+[p. 60] Après avoir monté tout un jour, ils arrivèrent, le
 soir, au faite de l'Apennin, à ce point de la route
 d'où l'on voit la Toscane. Les prés de l'Arno étaient
 divisés par le signet du fleuve. Florence était posée,
@@ -338,22 +330,22 @@ Cela est impossible.
 
 Ils suivirent la crête des monts et ne traversérent
 pas la ville des musées. Majorel voulait éviter
-l'aveugle des regrets.
+à l'aveugle des regrets.
 
 Clément bénissait la délicatesse de son guide. Il
 jouissait de la souplesse de son corps, des marches
 matinales, des siestes les après-midi, des arrivées
-l'étape quand la nuit tombe, du bon vin qu'ils
+à l'étape quand la nuit tombe, du bon vin qu'ils
 
-[p. 61] buvaient dans les auberges, des mots sonores dits vue
+[p. 61] buvaient dans les auberges, des mots sonores dits
 par les gens qu'ils croisaient sur les routes. Souvent
-s'arrêtait pour entendre, dans les bourgs, des
+il s'arrêtait pour entendre, dans les bourgs, des
 paysans musiciens.
 
 Dans la solitude des cloîtres il suivit avec ses
-doigts, sur des pierres tombales, mainte efligie-en
+doigts, sur des pierres tombales, mainte effigie en
 relief de défunts abbés ou bien il enveloppa de ses
-mains, surtel mur d'une église ignorée, le visage
+mains, sur tel mur d'une église ignorée, le visage
 d'une vierge ou d'un saint; ou bien il découvrit
 dans les herbes d'un théâtre antique, un tronc
 de colonne, un cippe abattu, la tête d'une déesse
@@ -369,7 +361,7 @@ toute leur cour, arrivaient à cheval sur une place
 où des échevins faisaient pendre un homme. Le roi
 et la reine intercédérent pour le misérable.
 Les Échevins répondirent brutalement
-. — Cet homme a mérité d'être pendu: ilsera pendu
+. — Cet homme a mérité d'être pendu; il sera pendu
 à moins que vous ne rachetiez sa vie pour cent
 ducats.
 
@@ -377,7 +369,7 @@ la lumière
 [p. 62] Le roi et la reine fouillèrent dans leurs escarcelles, ils n'avaient que soixante-treize ducats. La
 cour donna l'argent qu'elle avait: il manqua trois:
 ducats à la somme réclamée par les juges. Ils
-sa dirent
+dirent
 — Cet homme sera pendu.
 Et l'on était en train de le hisser par les aisselles
 quand un page s'écria
@@ -409,7 +401,7 @@ grèves tragiques leurs flots de plus en plus
 assourdis: insensiblement la marée d'amertume se
 retirait; des rayons, par les nuages déchirés, faisaient luire des sables. Une immense baie, où
 scintillaient des écailles, des coquillages, des
-varechs, apparaissait glacée d'argent et miroïtante
+varechs, apparaissait glacée d'argent et miroitante
 sous le soleil.
 Clément écoutait l'âme abandonnée à la musique, sa tristesse muée en sérénité, sa sérénité en
 joie.
@@ -421,10 +413,9 @@ Beethoven était devenu complètement sourd,
 sourd à ne pas entendre un camion qui passe sur
 des pavés, un grondement de tonnerre, un cri de
 cochon qu'on égorge, sourd comme tu es aveugle.
-eut un soir le désir de conduire lui-même
+Il eut un soir le désir de conduire lui-même
 l'orchestre de Fidelio. Dès les premières mesures
 
-la lumière
 [p. 64] l'orchestre ne fut en ‘accord ni avec les paroles, ni
 avec les gestes des acteurs. Le public trépignait.
 Beethoven lui ne voyait, n'entendait rien. Et per-!
@@ -436,7 +427,7 @@ manteau. Il revint chez lui, se jeta sur son lit mordant ses draps, et hurlant.
 Quand la violence de sa passion fut tombée, il
 commença le début redoutable que tu as entendu,
 et que lui n'entendait pas, qu'il n'a jamais entendu.
-mesure qu'il créait la paix lui était revenue et la
+A mesure qu'il créait la paix lui était revenue et la
 joie. —
 Tu as entendu, à la fin, ce triomphe de bonheur.
 — Vous avez raison, maître, il est vain de se
@@ -444,22 +435,22 @@ plaindre. Mais Beethoven imaginait les sons: il se
 souvenait! Moi je n'ai la mémoire de nulle couleur.
 Et puis, il avait du génie...
 
-[p. 65] Reims hésitait: Zachée l'accusait de lächeté: Ne
+[p. 65] Reims hésitait: Zachée l'accusait de lâcheté: Ne
 préviendrez-vous pas sa mère?
-4 — J'ai peur de perdre son amitié. Clément lui
+— J'ai peur de perdre son amitié. Clément lui
 écrivait: Réjouissez-vous, si vous m'aimez. Je suis
 pareil à un homme qui sortirait d'un sépulcre où on
 l'aurait enfermé vivant. Je n'avais jamais entendu
 un son, senti une fleur, tâté une forme heureuse.
-Tous mes sens s'ouvrent à la vie: ilme sembleque
+Tous mes sens s'ouvrent à la vie: il me semble que
 je vois.
 Zachée: Vous voyez bien. La nature l'enveloppe:
-de ses maléfices. Reims écrivit à madame Saint-Adjutory: « Revenez vite. La foi de Clément chancelle à
+de ses maléfices. Reims écrivit à madame Saint-Adjutory: « Revenez vite. La foi de Clément chancelle
 comme une église où l'on ne dit plus la messe depuis
 des siècles. »
 Majorel et Clément durent revenir.
-— Clément, ta mère arrive ce soir par le paques
-bot des Indes,:
+— Clément, ta mère arrive ce soir par le paquebot
+des Indes,:
 
 Ent Va CET
 
@@ -467,13 +458,13 @@ la lumière
 [p. 66] Majorel et Clément rencontrèrent l'abbé sur le
 quai. —
 Pourquoi m'avez-vous trahi?
-, — Je n'ai pas voulu que tu t'endurcisses dans le.
+— Je n'ai pas voulu que tu t'endurcisses dans le.
 péché. —
 Vous savez si j'aime cette terre? Par votre
-à faute il faudra que je parte loin d'elle. Une lumière
+faute il faudra que je parte loin d'elle. Une lumière
 éclatante blessera mes yeux, une nature violente
 écrasera ma faiblesse, des spectacles que je sentirai
-|. prodigieux m'inspireront de continuels regrets de
+prodigieux m'inspireront de continuels regrets de
 n'avoir pas d'yeux pour les voir. Vous savez si au
 fond de moi je vous aime et vous me chassez loin de
 vous. Majorel m'aidait à comprendre le monde des
@@ -488,21 +479,19 @@ sur eux.
 — Clément, ta mère te regarde.
 À Dans la mémoire de l'aveugle surgit le lointain
 souvenir du départ de sa famille et son désespoir
-[ne quand il avait envoyé son baiser d'adieu aux
+quand il avait envoyé son baiser d'adieu aux
 
 [p. 67] grants. Aurait-il pu penser alors que le retour de sa
 mère lui serait si indifférent, si hostile? Il essaya de
-RTE « s'entraîner à la tendresse, en rappelant des his- nu.
-toires de son enfance. — Une chute dans une cour “10
-pleine de lapins et de poules, la soirée sinistre où Ne Le
+s'entraîner à la tendresse, en rappelant des histoires de son enfance. — Une chute dans une cour
+pleine de lapins et de poules, la soirée sinistre où
 son père et sa mère avaient décidé l'exil. Il répéta
 plusieurs fois en lui-même
-— Ta mère, ta mère arrive. — Tu vas entendre ta me
+— Ta mère, ta mère arrive. — Tu vas entendre ta
 mère — ta mère que tu n'as pas entendue depuis
 quinze ans. Dans quelques minutes tu embrasseras
 ta mère. Songes-y bien — ta mère — ta mère.
-Ses yeux demeurèrent secs. Il ne sentit pas s'ac- Ni
-célérer les battements de son cœur. Et
+Ses yeux demeurèrent secs. Il ne sentit pas s'accélérer les battements de son cœur.
 La barque du pilote avait abordé le navire qui
 avançait très lentement. Clément entendit arrimer
 une passerelle et dans la foule des voyageurs qui «
@@ -510,14 +499,13 @@ descendaient, il sentit autour de son cou la forte
 étreinte de deux bras. Des larmes jaillies d'une +138
 source profonde sortirent de ses yeux. Il rendit à sa
 mère tous ses baisers.
-— Montre tes yeux. Ils sont toujours beaux. Si tu À
+— Montre tes yeux. Ils sont toujours beaux. Si tu
 savais comme j'ai désiré les revoir, souvent ils me
 sont apparus dans leur sérénité vraie, mais parfois 24008
 ils m'ont regardée avec mélancolie, et il y a des jours
-où ils m'ont regardée avec haine. M'as-tu souvent Ne.
-reproché, en toi-même, det'avoir abandonné?
+où ils m'ont regardée avec haine. M'as-tu souvent
+reproché, en toi-même, de t'avoir abandonné?
 
-la lumière
 [p. 68] — Mère, n'évoquez pas les anciens souvenirs.
 — Évoquons-les, au contraire, pour relier par eux (
 le bateau, tu aurais pleuré si tu avais connu ma détresse. J'avais peur de-ne retrouver en toi qu'un
@@ -545,11 +533,11 @@ Des cloches sonnèrent au loin.
 — Les cloches qui m'ont bercé ne sonnent plus
 pour moi.
 — Elles sonneront de nouveau pour toi quelque
-jour. Tu feras avec ton père, avec tes frères, avec bi:
+jour. Tu feras avec ton père, avec tes frères, avec
 moi les prières du matin et du soir. Laissez-nous
 tous les deux, vous, qui n'avez pas su défendre
-l'âme que je vous avais confiée, et vous, qui me “al
-l'avez volée. Vous m'avez trompée tous les deux. Ma
+l'âme que je vous avais confiée, et vous, qui me
+l'avez volée. Vous m'avez trompée tous les deux.
 — Mère, ne soyez pas injuste pour ces deux hommes. Ils m'aiment de tout leur cœur. Ils m'ont peutêtre trop aimé.
 Reims et Majorel s'éloignèrent ensemble, et pour
 la première fois depuis le temps lointain où ils
@@ -565,12 +553,12 @@ charbon. Il n'entendait plus les coups de pelle, ni
 le grincement de la chaîne sur la poulie de la grue.
 Il distinguait encore l''éboulement de la benne déclanchée et le ruissellement des masses sur la pyramide. Et voici que cela même devint imperceptible
 alors, dans le silence, montèrent les sons aigres
-à d'une clarinette, la clarinette de Zachée, qui envoyait du môle le définitif adieu. La clarinette
+d'une clarinette, la clarinette de Zachée, qui envoyait du môle le définitif adieu. La clarinette
 creusée dans une branche de buis avait la sonorité
 de l'airain.
 — Mère, crie à Zachée de se taire, il éveille dans
-. mon cœur trop de souvenirs et trop d'oublis.
-é — Zachée est déjà trop loin de nous, ma voix
+mon cœur trop de souvenirs et trop d'oublis.
+— Zachée est déjà trop loin de nous, ma voix
 -n'irait pas jusqu'à lui. Et il ne peut pas voir le geste
 de mon bras.
 Les trilles de la clarinette se perdirent peu à peu
@@ -578,7 +566,7 @@ dans les sillements des goélands et des mouettes
 tourbillonnantes autour du bateau..
 — Voit-on encore la terre?
 — On la voit toujours.
-À Le soleil se coucha que la terre n'était pas encare
+Le soleil se coucha que la terre n'était pas encore
 disparue. —
 
 Je n'aurais jamais cru que la terre fût si longue

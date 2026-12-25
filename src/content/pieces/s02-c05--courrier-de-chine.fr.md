@@ -63,7 +63,7 @@ Les autres concessions ont été épargnées.
 [p. 69] Les ruines s'entassent dans les faubourgs de
 Tien-Tsin, où le colonel de Pélacot livra les engagements sévères des 11 et 12 juillet.
 
-Yang-Tsoun, qui avait entre et 60.000 habitanis, est peuplée maintenant de 3 ou 4.000 Chinois
+Yang-Tsoun, qui avait entre et 60.000 habitants, est peuplée maintenant de 3 ou 4.000 Chinois
 faméliques et pillards. Les maisons n'ont plus ni
 portes ni fenêtres.
 
@@ -73,10 +73,10 @@ pillés et abandonnés — excepté quelques vieillards
 qui n'ont pu fuir et meurent sur place.
 
 Toung-Tchéou, ville considérable, centre de l'industrie des porcelaines, à qui l'on donnait 2 ou
-10.000. C'est, au dire de tous, la vue la plus tragique
+Soo.ooo habitants, en abrite peut-être maintenant 10.000. C'est, au dire de tous, la vue la plus tragique
 qu'on puisse rencontrer en Chine et, au dire de
 quelques officiers revenus du Soudan ou du Tonkin,
-cela dépasse les horreurs ordinaires des guerres Ni
+cela dépasse les horreurs ordinaires des guerres
 coloniales.
 
 Cette ville malheureuse a accueilli amicalement
@@ -89,7 +89,7 @@ femmes et des enfants — autre part aussi probablement. Les Russes ont brûlé 
 
 [p. 70] magasins de thé et de porcelaine. La ville est
 déserte, mais les chiens sont revenus aux foyers
-qu'ils gardaïent, et maintenant y meurent de faim,
+qu'ils gardaient, et maintenant y meurent de faim,
 résignés.
 Pékin est à demi-désert: on n'y fait plus commerce que d'objets pillés ou volés.
 
@@ -203,13 +203,13 @@ pas besoin de manger. »
 D'une façon générale les officiers sont indignés et
 navrés par l'excès même et l'inutilité de ces dévastations. J'ai vu, je le répète, de vieux coloniaux,
 revenus du Soudan et de Madagascar. C'est la mission Voulet-Chanoine sur dix mille kilomètres
-carrés, avec un million de victimes. Des oftciers énergiques essaient de rétablir l'ordre; il y a
+carrés, avec un million de victimes. Des officiers énergiques essaient de rétablir l'ordre; il y a
 des éléments déplorables; la moitié de l'infanterie
 de marine, tous les réservistes, venus pour piller
 des palais d'été. Les brigands du 16° d'infanterie
 de marine descendent de Pékin chargés de butin
 qu'ils vont offrir de porte en porte. On en vient
-rêver de conseils de guerre.
+à rêver de conseils de guerre.
 
 L'indignation générale de tout ce qui réfléchit, la
 direction honnête du général Voyron ont maintenant à peu près arrêté le pillage. Mais le mal est
@@ -236,6 +236,12 @@ rectifient d'eux-mêmes les exploits anglais accomplis par les journaux.
 
 Amitiés à nos camarades et à vous.
 
+Lionel Landry
+
+Tien-Tsin, 27 novembre 1900
+
+Mon cher Péguy
+
 Je reviens un peu sur le sujet dont je vous ai
 parlé la dernière fois.
 
@@ -253,7 +259,7 @@ ne sont plus sous l'œil de leurs chefs.
 
 Pour les uns, c'est un pli qui est pris. Pour les
 autres, c'est un effet des histoires de brigands avec
-lesquelles on leur a monté la tête, et des récits merveilleux qui circulent sur les richesses du pays. -
+lesquelles on leur a monté la tête, et des récits merveilleux qui circulent sur les richesses du pays.
 
 Nos troupes sont celles qui pillent le moins et
 qui sont moins féroces.
@@ -263,7 +269,7 @@ certain, le chiffre n'est connu que par on dit.
 
 Les Russes ont pillé et massacré sauvagement.
 
-J'ai déjà dit le dégoût général qu'ils inspiraïent.
+J'ai déjà dit le dégoût général qu'ils inspiraient.
 
 J'ai interviewé un officier qui m'a donné des impressions. Je les donne d'une façon générale, en
 reliant ensemble des aperçus, des phrases, qu'il
@@ -306,15 +312,14 @@ qui ne leur ont pas coûté cher. En fait, tel lieutenant allemand a six mille f
 n'en avons pas encore. »
 « Le général Baïlloud s'est honoré et nous a hono-
 « Militairement parlant, les seules forces sérieuses
-ici sont les forces françaises, allemandes et japonaises. Les Américains sont une jolie bande d'aven-
-è turiers, fort beaux hommes et bien équipés. Les
+ici sont les forces françaises, allemandes et japonaises. Les Américains sont une jolie bande d'aventuriers, fort beaux hommes et bien équipés. Les
 Indous sont de beaux brigands d'opéra. Les Russes
 sont ignobles. Ils n'ont rien fait pour nous, ont
 opposé des difficultés à tout ce que nous leur demandions, et ont cédé aux Allemands tout ce qui avait
 de la valeur. Ils ont l'avantage d'être un peu dans
 leur pays et d'avoir l'équipement et l'organisation
 qu'il faut, etc., etc. »
-J'interrompsici mon interlocuteur. Je ne reviendrai plus, je pense, sur le chapitre du pillage. Vous
+J'interromps ici mon interlocuteur. Je ne reviendrai plus, je pense, sur le chapitre du pillage. Vous
 avez eu l'impression première, qui était navrée et
 indignée; j'ai vu depuis qu'il y avait amélioration,
 
@@ -327,7 +332,7 @@ y aura des gens pour attacher des grelots. Vous avez
 ici des impressions sincères, aussi exactes que possible, et dépouillées d'esprit de parti.
 
 Il y a beaucoup à dire sur la question des missionnaires. J'ai recueilli sur leur compte énormément d'impressions défavorables, mais je me dois
-moi-même de les discuter et de les contrôler.
+à moi-même de les discuter et de les contrôler.
 
 Ces notes ont été écrites en hâte et je n'ai pas le
 temps de les relire. Corrigez-les s'il y a lieu, vous
@@ -337,7 +342,7 @@ Votre dévoué,
 
 Irrévocablement le huitième cahier sera le Bacchus,
 drame en trois actes, dont notre ami Landry nous
-remis la copie avant de partir en Chine.,
+a remis la copie avant de partir en Chine.,
 
 Je me suis abonné avec empressement et je me permets!
 de recommander que l'on s'abonne avec empressement

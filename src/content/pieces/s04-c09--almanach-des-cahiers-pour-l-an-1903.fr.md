@@ -126,16 +126,16 @@ PAPERS A
 
 Le jour le plus long de l'année: le lundi 22 juin,
 le soleil se lève à 3 heures 58 minutes, et se couche
-à 8 heures 5; le crépuscule dure 44% minutes; le
+à 8 heures 5; le crépuscule dure minutes; le
 Jour solaire dure 16 heures 7, et la nuit solaire
 7 heures 53; le jour civil dure 17 heures 35, et la
 nuit civile 6 heures
 
 [p. 18] Dimanche 29 mars. — Invisible à Paris, partielle ou
 milieu à 2 heures 15, finit à 2 heures 45 du matin.
-à 2 heures 37, milieu à 5 heures 20, finit à 7 heures 1 du
+Lundi 21 septembre. — Invisible à Paris; commence à 2 heures 37, milieu à 5 heures 20, finit à 7 heures 1 du
 matin.
-commence le samedi 11 avril à 10 heures 44 du soir,
+Lune Dimanche 12 avril. — Visible à Paris, partielle; commence le samedi 11 avril à 10 heures 44 du soir,
 milieu le dimanche 12 avril à o heure 22 minutes du
 matin, finit à 2 heures 1 du matin.
 Mardi 6 octobre. — A peine visible à Paris au commencement de la nuit.
@@ -144,14 +144,14 @@ courrier de Montfaucon
 
 [p. 20] L'an mil neuf cent deux, le dix-neuf décembre, à la
 requête de monsieur Colomb, président du Comité de
-l'Œuvre « les Journaux pour Tous dont le siège est
+l'Œuvre « les Journaux pour Tous », dont le siège est
 
 Élisant domicile en mon étude,
 
 J'ai, Louis Maillard, huissier près le Tribunal civil
 de la Seine, séant à Paris, y demeurant, 9, boulevard
 
-Fait sommation à monsieur Charles Péguy, pris en
+Saint-Michel, soussigné Fait sommation à monsieur Charles Péguy, pris en
 qualité de directeur-g'érant du journal Les Cahiers de
 la Quinzaine, dont les bureaux sont sis à Paris, rue de
 la Sorbonne, numéro 8, où étant et parlant à un employé à son service ainsi déclaré
@@ -171,7 +171,7 @@ Que mon dit requérant entend user de son droit de
 De, dans trois jours pour tout délai ou dans la première édition du journal Les Cahiers de la Quinzaine
 avoir — en réponse à un article paru dans le quatrième
 cahier de la quatrième série des dits Cahiers de la
-Georges Colomb commençant par ces mots « Je
+Georges Colomb », commençant par ces mots « Je
 n'établis pas seulement des questionnaires » et finissant
 par ceux-ci: « On ne s'ennuiera pas. Il y a un pape en
 couleurs près de qui le sous-lieutenant s'efface » — à
@@ -180,10 +180,10 @@ l'article incriminé, la réponse suivante en conformité
 de l'article 13 de la loi du 29 juillet 1887, sur la
 Presse.
 
-[p. 21] Dans l'article que vous avez bien voulu me consacrer (Cahiers de la Quinzaine, quatrième numéro de la
+[p. 21] Monsieur, Dans l'article que vous avez bien voulu me consacrer (Cahiers de la Quinzaine, quatrième numéro de la
 quatrième série), comme dans l'article que vous consacrez à M. Émile Terquem, plusieurs erreurs relatives à
 l'œuvre des « Journaux pour Tous » se sont glissées.
-Vous prenez par exemple à täche d'opposer les
+Vous prenez par exemple à tâche d'opposer les
 « anciens Journaux pour Tous » aux « nouveaux
 comme si l'œuvre en question, en changeant de local et
 de secrétaire, avait modifié son orientation-politique.
@@ -198,7 +198,7 @@ prévisions, elle continuera, dans l'avenir comme par le
 passé, à opérer, dans les campagnes, la diffusion des
 journaux et brochures qui défendent ce que l'on est
 convenu d'appeler la politique du bloc à condition toutefois que de prétendus républicains n'essayent pas de
-jeter la suspicion sur elle et ne tentent pas de la [p. 22] discréditer aux yeux de tous ceux dont elle a besoïn pour
+jeter la suspicion sur elle et ne tentent pas de la [p. 22] discréditer aux yeux de tous ceux dont elle a besoin pour
 vivre.
 
 Vous m'attaquez dans un article de treize pages. La
@@ -262,13 +262,13 @@ loyer de cent cinquante francs par an.
 Comment et par suite de quel miracle ce loyer de
 cent cinquante francs s'est-il transformé en un loyer de
 
-; deux cent cinquante francs? Voilà ce que je ne puis
+deux cent cinquante francs? Voilà ce que je ne puis
 dire. Toujours est-il que je n'ai appris cet [p. 24] accroissement subit du prix de la location que quand il n'y avait
 plus moyen de reculer. Dispensez-moi, je vous prie,
 d'insister sur ce point: il est toujours pénible d'avouer
 qu'on s'est laissé berner par trop de confiance.
 
-: Je ne vous rappellerai pas quelle fut la stupéfaction
+Je ne vous rappellerai pas quelle fut la stupéfaction
 du Comité lorsque s'étant transporté au nouveau siège
 de l'œuvre, 8, rue de la Sorbonne, le jour même de
 l'emménagement, il put constater qu'on nous offrait,
@@ -363,14 +363,14 @@ et même de blessant pour moi le début de cette lettre,
 je reconnais que M. Boivin avait raison, au fond, sinon
 dans la forme.
 
-. Je lui envoyai donc un modèle de convocation avec,
+Je lui envoyai donc un modèle de convocation avec,
 comme ordre du jour, la question du déménagement et
 je le priai de copier textuellement, au cyclostyle, cet
 ordre du jour pour l'expédier aux membres du Comité
 et leur demander de venir bien exactement à la réunion
 
 Je reçus cette réponse:
-Mon cher ami, ;
+Mon cher ami,
 Je vous serais reconnaissant de me signer un chèque
 de trois cents francs (ci-joint le carnet) et, au paragraphe deux, je vous prie de recevoir l'annonce oflicielle
 de mon mariage, qui aura lieu samedi prochain. Je
@@ -385,7 +385,7 @@ aucune allusion, je supposai qu'elle avait été faite et, le
 vendredi suivant, 16 mai, je me rendis à l'École des
 
 Hautes Études Sociales. où je me promenai solitairement une heure durant, attendant mon Comité qui ne
-vintpas, n'ayant pas été avisé le moins du monde.
+vint pas, n'ayant pas été avisé le moins du monde.
 
 Sorbonne, où, à ma grande stupéfaction, j'appris que
 
@@ -424,7 +424,7 @@ quand il devint évident que M. Péguy ne plaisantait pas
 et qu'il était sous le coup d'une apoplexie imminente,
 je cessai de rire: « Mais enfin, dis-je, faites-moi au
 
-Le service.
+(1) Le service.
 
 [p. 29] moins savoir pourquoi vous ne voulez pas que nous
 déménagions. Avez-vous des réclamations à formuler,
@@ -432,7 +432,7 @@ des objections à élever? Voyons! Parlez! Nous ne
 demandons pas mieux que de satisfaire tout le monde. »
 
 — « Marchez! répétait M. Péguy, toujours déambulant
-et au paroxysme dela fureur. Marchez! je vous attends.
+et au paroxysme de la fureur. Marchez! je vous attends.
 Mes moyens de défense sont là, dans MA poche. »
 
 — « Mais on ne vous attaque pas! »
@@ -441,7 +441,7 @@ Mes moyens de défense sont là, dans MA poche. »
 
 Puis il sortit en saluant les deux personnes présentes.
 
-— « Au revoir lui criai-je.
+— « Au revoir », lui criai-je.
 
 — « Adieu! » répondit-il d'un air sec.
 
@@ -460,13 +460,13 @@ aménagée au 8 de la rue de la Sorbonne, avait dès l'origine,
 décidé de transporter ailleurs le siège de l'œuvre dès que
 nous aurions trouvé un autre gîte plus présentable.
 
-Nous avons trouvé ce gite au second étage de l'École des
+Nous avons trouvé ce gîte au second étage de l'École des
 Hautes Études Sociales, 16, rue de la Sorbonne, et, vous
 considérant comme le propriétaire du local que nous occupons actuellement, je vous informe que nous comptons
 opérer très prochainement notre déménagement, — cette
 semaine, m'a dit Boivin.
 
-ILest clair que ce changement de domicile n'implique en
+Il est clair que ce changement de domicile n'implique en
 aucune façon un divorce des Journaux pour Tous avec des
 œuvres sœurs comme Pages Libres et les Cahiers de la
 
@@ -492,7 +492,7 @@ peut être question et les relations administratives que
 Vous pouvez avoir avec les Cahiers ne se traitent pas
 avec moi; je ne suis pas locataire de la boutique située
 
-M. Charles Péguy persistait à être furieux sans raison.
+au 8 de la rue de la Sorbonne. Charles Péguy M. Charles Péguy persistait à être furieux sans raison.
 
 M. Boivin était rentré après un mois de vacances et
 avait été mis aussitôt au courant de la situation. IL
@@ -511,7 +511,9 @@ Je dis à M. Boivin de déménager le plus vite possible,
 après avoir naturellement payé le terme jusqu'en
 octobre, entre les mains de M. Bourgeois, administrateur des Cahiers.
 
-Boivin me répondit :
+M. Boivin me répondit :
+
+Jeudi 12 juin, 3 heures Mon cher président,
 
 Je viens de recevoir votre lettre et me suis mis immédiatement en devoir de transporter fiches et meubles.
 Mais aussitôt Bourgeois m'a déclaré qu'il s'opposait à
@@ -521,7 +523,7 @@ donné et qu'il ne l'ait accepté.
 Je vous renouvelle le désir exprimé l'autre jour de
 me tenir en dehors de ces négociations.
 
-Bien à vous.
+Bien ù vous. Emile Boivin J'écrivis aussitôt à vous.
 
 Une lettre de M. Boivin m'apprend que vous vous opposez à notre départ avant que vous n'ayez reçu un congé
 
@@ -532,14 +534,13 @@ Tous ont l'intention de quitter le local qu'ils occupent au
 8 de la rue de la Sorbonne et que le Comité a décidé que le
 déménagement se ferait immédiatement.
 
-[p. 32] Nous tenons done à votre disposition le prix de la
+[p. 32] Nous tenons donc à votre disposition le prix de la
 location jusqu'en octobre. M. Boivin est chargé de vous le
 remettre.
 
 Si vous avez quelque communication à me faire, je serai
 à partir de quatre heures à l'École des Hautes Études
-Sociales, 16, rue de la Sorbonne, où nous comptons emmé-
-nager.
+Sociales, 16, rue de la Sorbonne, où nous comptons emménager.
 
 Recevez, monsieur, l'assurance de ma considération très
 distinguée.
@@ -583,7 +584,7 @@ la lettre précédente prouve que le 18 juin les rapports n'étaient pas précis
 ouvriers, c'est-à-dire M. Boivin, et ses patrons, comme
 dit élégamment M. Péguy.
 
-Elle prouve aussi que pour un « escroc vulgaire je
+Elle prouve aussi que pour un « escroc vulgaire », je
 lâchais assez facilement l'argent « premièrement dérobé ». Après tout, c'est peut-être précisément en cela
 que consiste la vulgarité de mon escroquerie.
 
@@ -630,7 +631,7 @@ savoir quelle est, selon vous, votre situation juridique
 envers nous.
 
 Je vous prie, messieurs, de remarquer l'absence totale
-de formule de politesse à la fin de cette lettre, la première que monsieur Bourgeois ait daigné nr'écrire.
+de formule de politesse à la fin de cette lettre, la première que monsieur Bourgeois ait daigné m'écrire.
 
 Et il y avait un grand mois que les négociations
 
@@ -651,16 +652,16 @@ retard.
 
 Maintenant, que signifient ces paroles: « Vous vous
 prions de bien vouloir nous faire savoir quelle est, selon
-vous, votre siluation juridique envers nous. » Vous avez,
+vous, votre situation juridique envers nous. » Vous avez,
 aux Cahiers de la Quinzaine, des pluriels bien singuliers;
 mais passons.
 
 Excusez mon ignorance des termes de la chicane: je ne
 comprends pas ce que cela veut dire « situation juridique ».
 J'invoque les circonstances atténuantes, n'ayant jamais eu
-de démélés « juridiques » avec âme qui vive.
+de démêlés «juridiques» avec âme qui vive.
 
-faut donc que vous preniez en pitié ma faible intelligence et que vous vous expliquiez plus clairement.
+Il faut donc que vous preniez en pitié ma faible intelligence et que vous vous expliquiez plus clairement.
 
 En tout cas, je vous prie d'abord de m''accuser réception
 du congé que je vous adresse, pour le mois d'octobre. C'est
@@ -680,7 +681,7 @@ Remarquez je vous prie, messieurs, que nous sommes
 au 25 juin et que les premières démarches datent du
 9 mai et vous m'accorderez que je faisais preuve d'une
 jolie patience, écrasé que j'étais entre un comité qui
-voulait aller trop vite et les Cahiers de la Quinsaine, ou
+voulait aller trop vite et les Cahiers de la Quinzaine, ou
 plutôt nos propriétaires, qui ne marchaient pas du tout.
 
 [p. 36] Enfin le 30 juin, n'ayant toujours pas de nouvelle de nos
@@ -722,7 +723,7 @@ Enfin monsieur Bourgeois daignait utiliser les quinze
 centimes que je lui envoyais et m'écrire:
 
 Nous ne demandons qu'à entrer en pourparlers avec
-vous. Voici quelle est, selonnous, votresituation juridique
+vous. Voici quelle est, selonnous, votre situation juridique
 
 [p. 37] En août dernier vous avez envoyé à M. Émile Boivin
 la lettre suivante:
@@ -743,7 +744,7 @@ nous a donné l'hospitalité ! Elle
 nous la retire, que son saint nom soit béni! Il me
 semble que nous n'avons pas à juger les motifs qui font
 prendre cette décision à la Société. Elle a besoin de
-notre local. local lui appartient. Nous devons le lui
+notre local. Ce local lui appartient. Nous devons le lui
 restituer de bonne grâce en la remerciant de nous l'avoir
 abandonné gratis pendant deux ans. Voilà mon opinion.
 Cela ne nous empéchera pas de rester bons amis.
@@ -758,7 +759,7 @@ des gens qu'on estime et (1) qu'on aime. (Je ne dis pas
 cela pour la Société Nouvelle de Librairie et d'Éditions
 avec laquelle nous ne pouvons avoir que de bons rapports). De plus Jean Pierre s'installant aussi avec nous,
 
-Même.
+(1) Même.
 
 [p. 38] vous avez vos deux bureaux sous la patte, si j'ose m'exprimer ainsi. Enfin Pages Libres et Guieysse suivant
 
@@ -785,7 +786,7 @@ pénible d'écrire!
 Entendez-vous avec Péguy, sur les bases que je vous
 indique plus haut et sitôt que le local sera arrété,
 déménagez dare-dare. Il ne faut jamais moisir dans les
-endroits où l'on sait étre une g'éne.
+endroits où l'on sait étre une gêne.
 
 J'ajoute que je suis personnellement ravi d'être conjoint à de bons b....f.... comme Péguy et Guieysse.
 
@@ -802,8 +803,8 @@ nous, nous avons fait un bail de un, trois, six, neuf ans,
 résiliable à la volonté du preneur. Nous ne pouvons
 faire cesser le bail qu'en le dénonçant au moins six
 mois avant chacun de ces termes. Nous pensons que
-cette clause vous lie au même titre que nous. Il failait
-donc dénoncer le baïl avant le premier avril dernier
+cette clause vous lie au même titre que nous. Il fallait
+donc dénoncer le bail avant le premier avril dernier
 pour le faire cesser au premier octobre prochain. De
 même il faudra le dénoncer avant le premier avril 1904
 pour le faire cesser le premier octobre de la même
@@ -824,7 +825,7 @@ oraux que je jugeai prudent de ne pas pousser plus
 loin l'entretien; seulement, le soir mème, je lui écrivais:
 
 Puisque vous boudez, je me vois dans la nécessité de
-vous écrire ce que je vous aurais dit très volontiers aujourd'hui si vous maviez pas immédiatement pris à mon
+vous écrire ce que je vous aurais dit très volontiers aujourd'hui si vous n'aviez pas immédiatement pris à mon
 aspect une attitude, passez-moi le mot, hérissonne.
 
 Je suis bien heureux de connaitre enfin, la raison de
@@ -834,7 +835,7 @@ Je suis bien heureux de connaitre enfin, la raison de
 à notre déménagement c'est que vous étiez müû par la
 « soif de l'or
 
-Mais alors pourquoi ne point être venu tout bonnement
+». Mais alors pourquoi ne point être venu tout bonnement
 à moi, sans phrasés, sans gestes de défi qui n'effrayaient
 personne, sans cris, sans sourcils froncés, ainsi que l'a
 fait M. Péguy. Il vous était bien facile de vous dire: « Ce
@@ -866,7 +867,7 @@ Boivin lui-même vient d'apprendre tout dernièrement les
 conditions qui vous lient au propriétaire. Ces cachotteries
 sont-elles bien loyales? De sorte que s'il avait plu à
 M. Bourgeois de faire sans nous en prévenir un bail de
-vingt-cinq ans, ma leitre nous liait à vous pour ce laps
+vingt-cinq ans, ma lettre nous liait à vous pour ce laps
 de temps? L'absurdité de cette conséquence détruit la
 prémisse de votre raisonnement.
 
@@ -930,7 +931,7 @@ Nous apprenons que les patrons des Journaux pour Tous
 méditent un coup de force contre leurs ouvriers. Nous
 tiendrons le public au fait de cet incident.
 
-Le « coup de force c'était le déménagement. Les
+Le « coup de force », c'était le déménagement. Les
 « patrons » c'était nous et nos ouvriers (au pluriel),
 Émile Boivin.
 
@@ -958,7 +959,7 @@ Cependant, pour épuiser tous les moyens doux, je fis
 faire par M. Boivin une dernière démarche. M. Boïvin
 dont M. Péguy prenait si chaudement la défense qu'il
 nous accusait de vouloir opérer à son détriment un
-« coup de force M. Boivin m'écrivait le 16 juillet,
+« coup de force », M. Boivin m'écrivait le 16 juillet,
 c'est-à-dire plus de deux mois après le moment où
 M. Charles Péguy affirmait qu'il avait commencé contre
 nous une « lutte pied à pied
@@ -1005,6 +1006,8 @@ de la semaine prochaine. Il nous est impossible de le
 remplacer dans l'affaire pour laquelle il est appelé
 devant vous; nous vous prions de vouloir bien prononcer la remise de cette affaire.
 
+Charles Péguy
+
 Vous m'en auriez voulu, Messieurs, si je ne vous
 avais pas mis sous les yeux cette lettre écrite par [p. 45] monsieur Charles Péguy à un juge de paix: elle se passe de
 commemtaires qui, d'ailleurs, seraient plutôt attristants.
@@ -1024,7 +1027,7 @@ ont été de notre côté comme y était le bon droit, puisque pour ménager d'a
 de deux mois et demi, du mai au 25 juillet, pour
 obtenir une autorisation que moralement et légalement
 on ne pouvait nous refuser puisque nous consentions
-en effet, payer les termes échus et le terme courant.
+à, en effet, payer les termes échus et le terme courant.
 
 Nous offrions même, par esprit de conciliation une
 indemnité de 300 francs dont nous ne devions pas le
@@ -1037,9 +1040,9 @@ sans que rien eût fait prévoir cette volte-face soudaine,
 en faisant claquer les portes, ainsi qu'en témoigne la
 lettre suivante...
 
-[p. 46] Nous arrêterons ici la citation du rapport, car la suite
+[p. 46] Monsieur, Nous arrêterons ici la citation du rapport, car la suite
 n'a plus trait à la question du déménagement. Nous
-reprendrons la publicationde ce rapport si nous jugeons
+reprendrons la publication de ce rapport si nous jugeons
 
 que l'intérêt des Journaux pour Tous, que je représente
 encore, l'exige.
@@ -1078,25 +1081,27 @@ Et je lui ai étant et parlant comme dessus, laissé cette
 copie sous enveloppe fermée ne portant d'autre indication, d'un côté, que les nom et demeure de la partie et
 de l'autre, que le cachet de mon Étude apposé sur la
 
-à fermeture du pli le tout conformément à la loi.
+fermeture du pli le tout conformément à la loi.
 Coût : Soixante-treize francs soixante-cinq centimes.
 Copie: huit feuilles de papier spécial à 1 franc 20 et
-; une à 60 centimes: Total dix francs 20 centimes.
+une à 60 centimes: Total dix francs 20 centimes.
 
 Rayé cinq mots nuls.
 
 Maître Louis Maillard, huissier, successeur de
 
-Je rappelle, pour mémoire, que M. Bernard-Lasare,
+maître Chapet, Q, boulevard Saint-Michel, Paris. Je rappelle, pour mémoire, que M. Bernard-Lazare,
 contrôle administratif de Œuvre du Livre pour tous,
-par lettre recommandée adressée à M. Georges
+a, par lettre recommandée adressée à M. Georges
 Colomb, président des nouveaux Journaux pour tous,
 à la Société nouvelle de librairie et d'édition, 17, rue
 Cujas, Paris, proposé de constituer des arbitres; — et
 que j'ai demandé à être entendu en témoignage par
 ces arbitres sur toutes les parties du débat.
 
-[p. 50] Le Bulletin de l'Office du travail de novembre 1902 contient un compte rendu de la grève générale des mineurs. Je
+4 [p. 50] décembre 1902 Mon cher Péguy
+
+Le Bulletin de l'Office du travail de novembre 1902 contient un compte rendu de la grève générale des mineurs. Je
 vous l'envoie par ce courrier. C'est du fait tout nu et moins
 amusant qu'un feuilleton de Zévaco. Peut-être jugerez-vous
 cependant que ce fait intéresserait vos lecteurs puisque —
@@ -1111,7 +1116,7 @@ Jean le Clerc
 au congrès de Lens (avril 1901), ajournée par le Comité
 national de la fédération des mineurs de France à l'annonce du dépôt à la Chambre de propositions intéressant deux importantes revendications des ouvriers de
 la mine (modification du régime des retraites, limitation de la durée de travail), avait encore été votée, au
-mois de mars 1902, par le congrès d'Alais, puis ajournée à la suite d'un referendum.
+mois de mars 1902, par le congrès d'Alais, puis ajournée à la suite d'un référendum.
 
 La convention signée à Arras, (1) le 31 octobre 1900,
 par les délégations ouvrières et patronales du Nord et
@@ -1128,7 +1133,7 @@ inscrite à l'ordre du jour du congrès national de Commentry, dont la réunion,
 l'arbitrage survenus pendant l'année 1900, page 590 et suivantes.
 
 Bulletin de l'Office du trapail
-[p. 52] d'août par le congrès d'Alaiïs, avait été reculée au 24 septembre, les syndicats du Nord et du Pas-de-Calais résolurent d'attendre ce terme.
+[p. 52] d'août par le congrès d'Alais, avait été reculée au 24 septembre, les syndicats du Nord et du Pas-de-Calais résolurent d'attendre ce terme.
 
 Le juillet 1902, la Compagnie des mines de la Loire,
 bientôt suivie par toutes les compagnies minières du
@@ -1180,8 +1185,6 @@ le Nord et le Pas-de-Calais.
 Le comité national, conformément aux décisions du
 congrès, adressa le 36 septembre, une lettre au président du Conseil et une à M. Gruner, secrétaire du
 
-Bulletin de l'Office du travail
-
 [p. 54] Comité des houillères de France. Dans sa lettre au président du Conseil, il demandait au gouvernement de
 s'employer à faire aboutir les propositions ou projets
 de lois répondant aux revendications de la corporation
@@ -1194,7 +1197,7 @@ prud'hommes mineurs).
 
 Au Comité des houillères le comité national des mineurs
 
-: proposait qu'une délégation patronale fût chargée de
+proposait qu'une délégation patronale fût chargée de
 discuter avec la délégation ouvrière, déjà désignée, les
 questions relatives aux salaires, à l'organisation et à la
 réglementation du travail. Il annonçait l'envoi d'un
@@ -1202,7 +1205,7 @@ tableau des minimums de salaires établis par régions
 minières et faisait savoir son intention de se réunir à
 la Bourse du travail de Paris, le 7 octobre.
 
-: Le président du Conseil, par sa lettre du 3 octobre,
+Le président du Conseil, par sa lettre du 3 octobre,
 rappela au comité national que les questions des
 retraites et de la limitation du travail étaient à l'ordre
 du jour de la Chambre et du Sénat. Quant au minimum
@@ -1237,7 +1240,7 @@ la fédération régionale pour négocier avec les Compagnies de la région. Le 
 du Pas-de-Calais, adressa aux préfets du Nord et du
 Pas-de-Calais une lettre sollicitant leur intervention en
 vue d'amener les Compagnies à entamer des négociations avec les représentants des grévistes sur les questions suivantes: 1° relèvement des salaires; 2° établissement d'un minimum de salaires; 3° suppression du
-surmenage; 4° engagement de n'exercer aucun renvoi
+surmenage; engagement de n'exercer aucun renvoi
 pour fait de grève; 5° contrôle des salaires. Les deux
 préfets acceptèrent la mission et écrivirent le 13 et le
 
@@ -1259,17 +1262,17 @@ répondre aux invitations des préfets du Nord et du
 Pas-de-Calais, les députés des centres miniers interpellèrent le président du Conseil, le 21 octobre. La Chambre, dans sa séance du 23, vota un ordre du jour invitant le Gouvernement à user de toute son influence pour
 faire accepter l'arbitrage par les parties en présence.
 
-La grève avait eu des conire-coups assez graves. Les
+La grève avait eu des contre-coups assez graves. Les
 ouvriers déchargeurs de charbon des ports, qui, dès le
 11 octobre, avaient proposé aux mineurs de déclarer la
 grève par solidarité, avaient cessé le travail, le 21 octobre, à Dunkerque et à Calais; le 23, à Marseille. Ils
 étaient au nombre d'environ 5.000, dont près de 4.000 à
 Dunkerque. Dans cette dernière ville éclatèrent, le
 22 et le 23 octobre, des désordres si violents que le Syndicat des ouvriers du port et la Fédération des syndicats ouvriers de Dunkerque protestèrent vivement,
-déclinèrent toute responsabilité etinvitèrent les ouvriers
+déclinèrent toute responsabilité et invitèrent les ouvriers
 à observer le plus grand calme et à reprendre le travail. Ces conseils furent suivis: la reprise du travail,
 
-[p. 57] votée par voie de referendum le 24, eut lieu le 25. A
+[p. 57] votée par voie de référendum le 24, eut lieu le 25. A
 Calais, le 24, et à Marseille, le 25, la grève s'était terminée sans incidents.
 
 Sur l'invitation qui leur fut adressée télégraphiquement par le président du Conseil, les préfets des départements atteints par la grève convièrent les Compagnies à accepter l'arbitrage. Dans le Nord et dans le
@@ -1292,10 +1295,9 @@ la sentence serait souveraine. Les arbitres choisis se
 réunirent au Ministère des Travaux publics, le 3 novembre, pour le Pas-de-Calais; le 7, pour le Nord. Les
 ouvriers des deux départements avaient choisi le même
 arbitre, M. Delafond, inspecteur général des mines: les
-Compagnies du Pas-de-Calais avaient désigné M. Bros-
+Compagnies du Pas-de-Calais avaient désigné M. [p. 58] Bros-
 
-Bulletin de l'Office du travail
-[p. 58] selin, inspecteur général des ponts et chaussées; celles
+selin, inspecteur général des ponts et chaussées; celles
 du Nord, M. Heurteau, ingénieur des mines, directeur
 de la Compagnie des chemins de fer d'Orléans. Les
 deux sentences conclurent qu'il n'y avait pas lieu, aux
@@ -1322,7 +1324,7 @@ revendications.
 Dans le Cantal, la grève a pris fin, sans conditions, le
 21 octobre. Dans le Puy-de-Dôme, des entrevues, provoquées par le sous-préfet d'Issoire, ont eu lieu le 6 novembre. L'accord s'est établi sur les revendications
 secondaires; la question des salaires a été réservée. Le
-15 novembre, les Compagnies r'avaient pas encore
+15 novembre, les Compagnies n'avaient pas encore
 accepté l'arbitrage. Dans la Haute-Loire, les négociations sont sur le point d'aboutir à une entrevue.
 
 [p. 59] Dans la Loire, on décida de recourir à un arbitrage
@@ -1339,7 +1341,7 @@ d'arbitrage, le directeur a réservé sa décision, afin de
 consulter le conseil d'administration. A Carmaux, la
 
 Compagnie a refusé d'admettre aux pourparlers le
-- député et le maire, MM. Jaurès et Calvinhac.
+député et le maire, MM. Jaurès et Calvinhac.
 
 Le Bulletin de l'Office du travail de décembre 1902
 
@@ -1348,7 +1350,7 @@ publiait la suite et fin de cet article:
 [p. 60] année. — 12 Prix du numéro: 20 centimes Décembre 1902
 (Ministère du Commerce, de l'Industrie, des Postes et des Télégraphes)
 Mouvement social en France
-Revue du travail en novembre.. 41853
+Pages Revue du travail en novembre.. 41853
 Situation générale :.
 Conciliation et arbitrage en novembre......
 La grève générale des mineurs. (Suite et fin.)....
@@ -1356,8 +1358,7 @@ Expériences comparatives de peintures au blanc de
 céruse et au blanc de zinc.
 Le congrès à Cologne de l'Association internationale
 pour la protection légale des travailleurs.....
-Cinquième congrès de l'Alliance coopérative internationale EURE ENTREE
-Syndicats; droit d'ester en justice. — Loi du 2 novembre:892; cumul des contraventions identiques en
+Cinquième congrès de l'Alliance coopérative internationale Jurisprudence Syndicats; droit d'ester en justice. — Loi du 2 novembre:892; cumul des contraventions identiques en
 matière d'inspection du travail. — Loi du 9 avril 1898;
 accidents du travail, COINS
 Mouvement social à l'étranger à
@@ -1365,6 +1366,7 @@ Allemagne: Revue du travail. — Placement. — Grèves.
 — Durée du travail dans les maisons de commerce
 sans magasins de vente publics, — La Bourse du
 travail de Berlin. — L'ivresse et les accidents du
+travail 883
 Autriche : Placement. — Grèves.
 Canada : Revue du travail. — Grèves.
 États-Unis: Grève générale des mineurs de Pensylvanie. — L'assurance-accidents dans le Maryland..
@@ -1406,7 +1408,7 @@ M. Ballot-Beaupré, premier président de la cour de
 cassation. La convention fixant les conditions de la
 reprise du travail, soumise par le préfet aux délégués
 des Compagnies et des ouvriers, fut signée le 21 novembre. Les Compagnies reconnaissaient le comité fédéral
-des mineurs, s'engageaient à assurer l'équitable répartition du travail, à tenter l'expérience dela double fiche
+des mineurs, s'engageaient à assurer l'équitable répartition du travail, à tenter l'expérience de la double fiche
 de paye, à verser les amendes aux caisses de secours
 et à accorder la plus large amnistie. On laissait aux
 arbitres, M. Cholat, administrateur délégué des Aciéries
@@ -1414,17 +1416,17 @@ de Saint-Étienne, pour les Compagnies, et M. Briand,
 député, pour les grévistes, « la mission exclusive de
 trancher le différend qui s'est élevé sur le point de
 savoir s'il y a lieu de supprimer, réduire, maintenir
-ou augmenter la prime des salaires pour une période
+ou augmenter la prime des salaires », pour une période
 ne devant pas s'étendre au delà du 30 juin 1904.
 
 Le 22 novembre les arbitres commencèrent leurs
 travaux. Le 24, n'ayant pu aboutir à une entente, ils
 firent appel au tiers-arbitre. Celui-ci, après avoir procédé, conformément à la sentence arbitrale du 6 janvier 1900, à une étude attentive des « conditions de
-l'industrie minière rendit, le 28 novembre, une sentence
+l'industrie minière », rendit, le 28 novembre, une sentence
 comportant les trois clauses suivantes:
 
 1° La prime des salaires, réduite de 9 à 3 depuis le
-salaire de chaque ouvrier, sans pouvoir être, ni inférieure
+16 août 1902, sera, jusqu'au 3o juin 1908, portée à 5 % du salaire de chaque ouvrier, sans pouvoir être, ni inférieure
 
 à 20 [p. 63] centimes, ni supérieure à 35 centimes par journée de
 travail ; :
@@ -1462,11 +1464,10 @@ cas les salaires actuels seraient maintenus et que dans
 le premier cas des arbitres détermineraient la hausse à
 faire subir au salaire.
 
-: L'expert désigné, M. Arthur Fontaine, directeur du
+L'expert désigné, M. Arthur Fontaine, directeur du
 Travail au Ministère du Commerce, se rendit à Messeix
 le 26 novembre et ne put que constater la baisse des
 
-Bulletin de l'Office du travail
 [p. 64] cours. Les ouvriers obtinrent cependant des mesures
 leur permettant de contrôler l'exécution de l'engagement
 de la Compagnie relatif au maintien des salaires actuels,
@@ -1476,10 +1477,10 @@ salaire à la tâche. Les grévistes formulèrent, le 29 novembre, de nouvelles 
 obtinrent une satisfaction partielle. La reprise du travail
 fut votée le 5 décembre.
 
-Dans le Tarn, à Albi, l'entente s'établit, le 17novembre,
+Dans le Tarn, à Albi, l'entente s'établit, le 17 novembre,
 entre la Compagnie de Cagnac et le représentant des
 
-1° Le contrat du 6 juin 1902, qui devait tomber en cas
+mineurs, M. Viviani, aux conditions suivantes: 1° Le contrat du 6 juin 1902, qui devait tomber en cas
 de nouvelle grève, est maintenu dans son intégralité;
 
 2° La prime de 5 qui devait tomber le 31 mars 1903,
@@ -1497,7 +1498,7 @@ et accélérer la descente et la remonte des ouvriers;
 , 5° Comme conséquence, les ouvriers reprendront le
 travail.
 
-A Carmaux, la Compagnie des Houïillères de Carmaux
+A Carmaux, la Compagnie des Houillères de Carmaux
 accepta l'arbitrage et choisit maître Ménard, avocat à la
 Cour d'appel de Paris; M. Viviani fut désigné par les
 ouvriers. La sentence fut rendue le 3 décembre, elle
@@ -1573,7 +1574,7 @@ du spectacle.
 Quel châtiment croyez-vous que l'on va infliger aux
 brutes annamites du boulevard Henri d'Orléans? Aucun,
 soyez-en persuadé; mais alors puisque les autorités reconnaissent l'effet bienfaisant des peines corporelles sur l'indigène, pourquoi ne pas nous permettre d'en user au même
-titre que messieurs les Annamites eux-mêmes? -
+titre que messieurs les Annamites eux-mêmes?
 
 La conclusion de l'article en explique le titre:
 « Mieux vaut tard que jamais ». — C'est-à-dire: Mieux
@@ -1583,7 +1584,7 @@ peines corporelles infligées à l'indigène.
 Ceux qui ne connaissent l'Indo-Chine que par les
 renseignements officiels et mensongers de notre presse
 et de nos grandes revues s'étonneront qu'un civilisé,
-qu'un Français, puisse regretter de ne pouvoir légalement battre l'Annamite à la « cadouille — « faire
+qu'un Français, puisse regretter de ne pouvoir légalement battre l'Annamite à la « cadouille », — « faire
 voltiger en l'air à coups de rotin les lambeaux de la
 chair » de l'indigène. Mais ceux qui ont visité l'IndoChine, et qui y ont vu le Français maltraiter systématiquement l'Annamite, retrouveront dans l'article cité
 l'expression brutale et naïve du sentiment presque
@@ -1597,7 +1598,7 @@ Autre correspondance, se rapportant, celle-là, à la
 
 Mission. (Je l'emprunte à un journal tonkinois plutôt
 
-? favorable au catholicisme et qui d'ordinaire défend
+favorable au catholicisme et qui d'ordinaire défend
 énergiquement la Mission.)
 
 Indépendance Tonkinoise du 29 juin 1902: Correspondance de Nam Dinh:
@@ -1605,9 +1606,7 @@ Indépendance Tonkinoise du 29 juin 1902: Correspondance de Nam Dinh:
 On dirait franchement que l'on tient en haut lieu à
 rendre plus vifs les incidents survenant à chaque instant
 entre bouddhistes et catholiques. Il semble que l'on soit
-heureux du sans-gêne, de l'indiscipline des chrétiens indi-
-
-é gènes, et on fait tout pour les amener à commettre de
+heureux du sans-gêne, de l'indiscipline des chrétiens indigènes, et on fait tout pour les amener à commettre de
 nouveaux crimes!
 
 Je vous avais signalé, il y a quelque temps, les actes de
@@ -1626,7 +1625,7 @@ Un jugement peu sévère les condamnant à quelques mois
 de prison et au remboursement des objets volés, avait été
 rendu contre les délinquants.
 
-La leçon eùt porté et ces incidents ne se seraient pas
+La leçon eût porté et ces incidents ne se seraient pas
 reproduits, au moins pendant quelque temps.
 
 Or, voilà qu'on les met en liberté, et qu'il n'y a plus de
@@ -1641,7 +1640,7 @@ Ils vont s'en payer les catholiques puisqu'ils peuvent
 
 voler, frapper, insulter, sans être punis!
 A peine relâchés et revenus dans leur village, ils se sont
-. mis à insulter ceux qui avaient porté plainte contre eux,
+mis à insulter ceux qui avaient porté plainte contre eux,
 leur promettant une vengeance plus éclatante encore, et se
 vantant d'avoir de puissants protecteurs à Hanoï!
 Ont-ils tort”? Non, puisque les faits prouvent le contraire,
@@ -1652,7 +1651,7 @@ qui les frappent, les volent et semblent soutenus par
 l'autorité.
 
 Je vous tiendrai au courant de ce qui va se passer à
-Ban, car les incidents ne vont pas tarder à se produire
+Vu Ban, car les incidents ne vont pas tarder à se produire
 plus graves que la première fois.
 
 Des faits analogues à ceux que signale cette correspondance de Nam Dinh se passent fréquemment dans

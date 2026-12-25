@@ -29,7 +29,7 @@ Nos anciens abonnés savent, et nos nouveaux:
 abonnés verront que nos cahiers sont en premier des
 cahiers de renseignement, de dossiers et documents, de
 textes et commentaires; notre premier office est de
-- publier en ce format durable de travail autant que nous -
+publier en ce format durable de travail autant que nous
 le pouvons tous les textes qui sont par leur valeur, par
 leur qualité, par leur importance, des instruments.de
 travail.
@@ -66,16 +66,16 @@ le projet de loi sur l'enseignement secondaire libre:
 M. le président. — Article 2, texte nouveau, à titre
 d'amendement proposé par M. Louis Legrand:
 ministre de l'instruction publique et des beaux-arts.
-— Retrait de l'amendement par sonauteur.— Article
-de la commission: MM. de Lamarselle, Clemenf ceau. — Renvoi de la suite de la discussion à la prochaine séance.
-M. Clemenceau. — Messieurs, cette longue et grave
+— Retrait de l'amendement par son auteur. — Article
+de la commission: MM. de Lamarzelle, Clemenceau. — Renvoi de la suite de la discussion à la prochaine séance.
+M. le président. — La parole est à M. Clemenceau. M. Clemenceau. — Messieurs, cette longue et grave
 discussion aboutira-t-elle enfin à des résolutions de
 clarté? Je voudrais, pour ma part, y contribuer de mon
 modeste effort, d'autant plus obstinément que la confusion des idées, des partis, paraît plus grande. Un
-bulletin de liberté géntrale va se rencontrer avec le
+bulletin de liberté générale va se rencontrer avec le
 
 bulletin d'hommes qui ne réclament la liberté que pour
-; eux-mêmes. (Très bien! très bien! à gauche. — Rumeurs
+eux-mêmes. (Très bien! très bien! à gauche. — Rumeurs
 à droite)
 
 Je repousse l'omnipotence de l'État laïque parce que
@@ -107,9 +107,9 @@ bien! à gauche):
 Si la contrainte avait pu prévaloir, l'Église serait
 maîtresse du monde. Je profite de la leçon.
 
-Ma préoccupation ici, celle qui me guidera au cours …
+Ma préoccupation ici, celle qui me guidera au cours
 de mes observations est unique; je veux préserver de
-toute atteinte dans la République l'idéal républicain de …
+toute atteinte dans la République l'idéal républicain de
 
 libération humaine; je veux montrer que la défense
 républicaine ne peut marcher de pair qu'avec le maintien intégral, le développement du droit républicain.
@@ -139,7 +139,7 @@ quelque peu la position de chacun.
 
 Les républicains ont renversé la monarchie au nom
 
-. de la liberté. Puis, maîtres de l'autorité, ils ont éprouvé
+de la liberté. Puis, maîtres de l'autorité, ils ont éprouvé
 quelque peine à se dessaisir d'une puissance qui n'a pu
 sauver la monarchie.
 
@@ -150,7 +150,7 @@ que de la réclamer dans l'opposition. De là une interversion des rôles, et c'
 mon bulletin va se trouver confondu, pour un très court
 instant, avec ceux de la droite.
 
-, [p. 8] Malgré la grande tentation de ne pas se dessaisir
+[p. 8] Malgré la grande tentation de ne pas se dessaisir
 ou de se dessaisir dans la moindre mesure possible de
 cette autorité que notre parti détenait, nous avons:
 cependant accordé des libertés que, jusqu'ici, ce pays
@@ -158,7 +158,7 @@ n'avait jamais connues. (Légères rumeurs à droite)
 
 Ne protestez pas!
 
-Nous avons donné la liberté dela presse telle qu'aucun
+Nous avons donné la liberté de la presse telle qu'aucun
 régime en France ne l'a connue; nous avons donné la
 liberté de réunion telle qu'aucune forme de gouvernement en France n'aurait jamais pu vivre sous un pareil
 régime; et nous sommes en train d'établir, malgré vous,
@@ -184,14 +184,14 @@ adversaires, mais je prétends que la République doit
 
 donner le même droit à tous, sans distinction d'idées
 ni de partis. Il n'y a pas de grâce, il n'y a pas de faveur,
-de privilège dans la République: il le droit,et nous
+de privilège dans la République: il y a le droit,et nous
 devons concéder le même droit à tous! (Très bien! sur
 
-Messieurs, l'erreur fondamentale de ce débat, à mon
+divers bancs) Messieurs, l'erreur fondamentale de ce débat, à mon
 
 [p. 9] sens, c'est que les républicains sont convaincus que la
 loi Falloux a été une loi de liberté, et ils se disent: la
-; liberté n'a pas été favorable aux républicains; elle a
+liberté n'a pas été favorable aux républicains; elle a
 été favorable aux ennemis de la République.
 
 Mes chers collègues, la loi Falloux a été une loi de
@@ -223,7 +223,7 @@ la liberté d'être les maîtres. »
 
 Et Montalembert: « J'ai fait vingt ans la guerre à
 l'Université. » Il se vante d'avoir « voté la loi contre
-les instituteurs primaires il cite M. de Broglie disant:
+les instituteurs primaires », il cite M. de Broglie disant:
 « C'est le baccalauréat qui produit les révolutionnaires. »
 
 [p. 10] Et Montalembert: « Qui défend l'ordre? C'est le
@@ -291,7 +291,7 @@ phrase, une seule, d'un homme singulièrement qualifié
 pour prononcer en la matière, l'honorable M. Lucien
 Brun, qui occupait une position éminente dans la principale université catholique de France.
 
-Dans son /ntroduction au droit, il posait admirablement la question qui revient éternellement devant nous:
+Dans son Introduction au droit, il posait admirablement la question qui revient éternellement devant nous:
 « Introduction à l'étude du droit. — La puissance
 spirituelle est supérieure à la puissance temporelle; en
 cas de conflit entre les deux, le jugement appartient au
@@ -360,10 +360,10 @@ Messieurs, vous avez bien remarqué cette phrase:
 
 On avait commencé par nous dire: « Les enfants
 sont la propriété de l'État. » La pente est dangereuse.
-Il trois ordres d'enseignement. Les libéraux du
+Il y a trois ordres d'enseignement. Les libéraux du
 monopole ne demandaient le monopole que pour l'enseignement primaire; et puis, quand il s'est agi de savoir
 
-, où commencerait la liberté de l'homme et où finirait
+où commencerait la liberté de l'homme et où finirait
 Jannibhilation de l'enfant, les hommes de logique ont
 demandé qu'on leur concédât encore l'enseignement
 
@@ -413,7 +413,7 @@ sang.
 Je ne dirai pas, par principe républicain, qu'il y a eu
 de bons rois, — cela ferait trop plaisir à ces messieurs
 de la droite, (Rires) — mais cependant je dirai qu'il y a
-eu : des rois bons.
+eu des rois bons.
 M. Victor Leydet.— L'exception confirme la règle.
 M. Clemenceau. — Il y a eu des papes religieux;
 (Nouveaux rires) il se peut qu'il y en ait eu qui se
@@ -515,18 +515,18 @@ pour vous!
 [p. 16] Vous êtes-vous jamais demandé pourquoi et comment
 les chrétiens, qui furent une liberté dans le cirque, en,
 étaient arrivés à traduire le précepte: « Aimez-vous
-les uns les autres » par des supplices, par des massacres, par des büchers?
+les uns les autres » par des supplices, par des massacres, par des bûchers?
 
 La question est intéressante, messieurs, parce qu'elle
 est pleine d'enseignements pour vous à cette heure.
 
-Eh bien, je vais vous le dire. C'est qu'ils ont été victimes de la mêmeillusion que vous: ils ont voulu être
+Eh bien, je vais vous le dire. C'est qu'ils ont été victimes de la même illusion que vous: ils ont voulu être
 l'État. (Très bien! très bien!) Le christianisme était une
 chose admirable, un des plus beaux élans qu'on ait vus
 dans le monde, jusqu'au jour où les chrétiens ont cru
 trouver dans l'État une force pour leur propagande. Ce
 jour-là le christianisme a sombré, il n'a plus été qu'une
-corporation de demination par le fer et le feu: il a été
+corporation de domination par le fer et le feu: il a été
 la pire tyrannie que le ronde ait connue, et aujourd'hui,
 bien que murmurant encore les paroles qui leur viennent de la tradition, les catholiques n'aspirent à rien
 qu'à reconquérir le pouvoir politique pour refuser les
@@ -544,18 +544,18 @@ Pourquoi accabler l'État idéal démocratique de
 demain avec les crimes de l'État d'hier dont j'ai horreur autant que vous? Cest une solidarité que je
 repousse et que je n'ai jamais établie.
 
-M. [p. 17] Clemenceau.—On peut toujours repousser toute
+[p. 17] Clemenceau.—On peut toujours repousser toute
 solidarité avec le passé, mais je vous assure, mon cher
-; collègue, qu'il ne dépend nullement de vous, de moi ni
+collègue, qu'il ne dépend nullement de vous, de moi ni
 de personne ici, de dire ce que sera l'État de demain.
 (Très bien!)
 M. Lintilhac. — Ce sera notre vertu de le faire bon.
 
-M. Clemenceau. — Mais cela ne dépendra pas toujours de vous. Vous n'en aurez pas le pouvoir, et que
+(Bruit) M. Clemenceau. — Mais cela ne dépendra pas toujours de vous. Vous n'en aurez pas le pouvoir, et que
 pèsent les intentions? Ceci n'est d'ailleurs pas un dialogue, et je vous prie de me laisser continuer. Vous
 connaissez mes sentiments pour votre personne, mais
 je ne puis admettre votre thèse et j'ai bien le droit, je
-pense, de la contredire; vous n'avez pas encore le monopoie de la leçon... (Vifs applaudissements)
+pense, de la contredire; vous n'avez pas encore le monopole de la leçon... (Vifs applaudissements)
 
 M. Lintilhac. — Cependant, je ne peux pas me
 laisser prêter comme opinion ce que je n'ai pas dit.
@@ -563,7 +563,7 @@ laisser prêter comme opinion ce que je n'ai pas dit.
 M. Clemenceau. — Je n'ai cité aucune parole de
 vous. Je montre l'aboutissant de votre thèse.
 
-: Dans tous les cas, laissez-moi parler; vous me répondrez, si vous voulez, quand j'aurai fini.
+Dans tous les cas, laissez-moi parler; vous me répondrez, si vous voulez, quand j'aurai fini.
 
 J'ai dit que la charité de l'évangile s'était traduite en
 violences sanglantes et j'ajoute qu'il en fut ainsi d'abord de notre belle devise révolutionnaire. Notre œuvre
@@ -572,14 +572,14 @@ qu'a toujours produites cette omnipotence. C'est ce
 que M. Lintilhac n'a pas compris, à mon très grand
 regret.
 
-[p. 18] Messieurs, il y dans une vieille chanson de mon
+[p. 18] Messieurs, il y a, dans une vieille chanson de mon
 pays, un paysan qui revient de Paris et qui raconte ses
 impressions. Il n'a pas pu voir la ville, les maisons l'en
 ont empêché. (Rires)
 
 Eh bien, il est arrivé à mon honorable collègue le
 
-. phénomène inverse. (Nouveaux rires) L'État l'a empéché de voir les citoyens, la forêt l'a empêché de voir les
+phénomène inverse. (Nouveaux rires) L'État l'a empéché de voir les citoyens, la forêt l'a empêché de voir les
 arbres et, de fait, l'homme fut ignoré de toute l'antiquité,
 qui l'absorba dans la cité. Il fallut la Révolution française pour le découvrir et lui donner ses droits. C'est
 même ce qui nous oblige aujourd'hui à savoir que dans
@@ -640,12 +640,12 @@ d'avoir un dogme; et ce dogme, je vous défie de le formuler,
 Vous ne le formulerez pas; c'est impossible. Et pour
 
 ne pas me borner à une assertion, je prends un ou deux
-. grands phénomènes historiques, et je vous montre l'im19
+grands phénomènes historiques, et je vous montre l'im19
 
 . [p. 20] possibilité où vous êtes de prendre parti dans cet
 enseignement dont vous réclamez le monopole.
 
-Que direz-vous, je vousle demande, du catholicisme?
+Que direz-vous, je vous le demande, du catholicisme?
 Comment le jugerez-vous? Quelle sera la formule qu'il
 faudra admettre pour être, un bon élève, et être reçu aux
 examens avec des boules blanches dans un de ces collèges dont vous aurez le monopole?
@@ -674,7 +674,7 @@ l'imposer? Ah! avant la Révolution française, la partie
 puissance qu'il y eût dans le monde; mais cette
 puissance, nos pères l'ont prise, l'ont broyée, l'ont
 réduite en poussière et l'ont jetée en liberté sur l'humanité tout entière! Et c'est maintenant que vous cherchez à en rassembler quelques fragments épars pour
-en faire un minuscule bloc d'autorité contre lequel …
+en faire un minuscule bloc d'autorité contre lequel
 
 [p. 21] donneront d'ensemble toutes les libertés que vous avez
 réalisées.
@@ -691,11 +691,11 @@ que vous voulez enseigner et que vous ne permettez pas
 d'en enseigner d'autres? Vos intentions sont bonnes: je
 vous montre où vos actes conduiraient. L'entreprise de
 
-; contrainte est un terrible engrenage. Vous ne sauriez
+contrainte est un terrible engrenage. Vous ne sauriez
 
 dire vous-mêmes où vous pourrez vous arrêter, et vous
 
-.. vous lancez dans cette aventure sans issue quand vous
+vous lancez dans cette aventure sans issue quand vous
 
 n'avez même pas pu appliquer votre très modeste loi
 
@@ -721,7 +721,7 @@ La loi de 1808, c'est la loi de Napoléon; c'est la loi
 
 du temps où Napoléon prononçait la parole qu'a si;
 
-[p. 22] opportunément rappelée M. Béraud: « Il n'y arienque
+[p. 22] opportunément rappelée M. Béraud: « Il n'y a rien que
 je ne puisse faire avec mes gendarmes et mes prêtres! »
 
 Remplacez le mot « prêtres » par le mot « instituteurs »
@@ -782,7 +782,7 @@ premières victimes. (Très bien! très bien
 Non; nous avons fait confiance à la liberté, et nous
 devons continuer à lui faire confiance.
 
-; J'entends bien que ma parole n'a pas ici toute l'autorité qu'il faudrait pour faire réfléchir quelques-uns de
+J'entends bien que ma parole n'a pas ici toute l'autorité qu'il faudrait pour faire réfléchir quelques-uns de
 mes meilleurs amis. Cependant, dans la discussion
 même de cette loi Falloux, la bonne parole a été dite
 particulièrement par un homme que vous honorez tous,
@@ -796,7 +796,7 @@ mettre une loi particulière en contradiction avec les
 [p. 24] autres; ce serait arracher la pierre de fondation de la
 société pour s'en faire une arme d'occasion.
 
-Voilà la meilleure définition que l'on puisse donner
+» Voilà la meilleure définition que l'on puisse donner
 du monopole et de la loi Thézard; c'est une pierre que
 vous arrachez de la fondation républicaine pour vous en
 faire une arme d'occasion, sans calculer le dommage
@@ -810,7 +810,7 @@ deviez, à l'unanimité, renier votre principe ce soir, vous
 jour déterminer la justice par le développement de l'individu, sous la garantie de l'État; sinon vous n'êtes rien
 que des esclaves révoltés qui voulez déplacer la tyrannie au lieu de l'éliminer. (Très bien! très bien! sur
 
-Le progrès ne peut pas résider dans une abstraction.
+divers bancs) Le progrès ne peut pas résider dans une abstraction.
 Vous ne le trouverez tangible que dans l'individu: c'est
 
 l'homme qui est la mesure des progrès accomplis.
@@ -830,7 +830,7 @@ délivrer tout le monde.
 
 [p. 25] C'est ainsi que l'avaient compris nos pères. J'ai cherché, moi aussi, quels pouvaient être les ancêtres de
 
-M. Dominique Delahaye. — C'est Aristote!
+M. Lintilhac. (Hilarité) M. Dominique Delahaye. — C'est Aristote!
 
 M. Clemenceau. — Je n'en ai pas trouvé en dehors
 d'Aristote, ce qui n'est pas un titre suffisant pour des
@@ -847,16 +847,16 @@ vous verrez tout à l'heure ce que j'entends faire des
 congrégations.
 
 Elle a dit: l'enseignement est libre. Et lorsque mon
-ami Leydet, tout à l'heure, objectait: « Il y avait lecertificat de civisme la réponse est, en vérité, trop
+ami Leydet, tout à l'heure, objectait: « Il y avait le certificat de civisme », la réponse est, en vérité, trop
 facile.
 
-À La Révolution avait dit aussi, avait écrit sur les
-murailles: « Liberté, égalité, fraternité et elle lui
+La Révolution avait dit aussi, avait écrit sur les
+murailles: « Liberté, égalité, fraternité », et elle lui
 avait donné, par un reste d'éducation autoritaire catholique, le commentaire de la guillotine.
 
 Il n'en est pas moins vrai que la Révolution française
-È est le plus grand mouvement d'émancipation qui se soit
-! produit dans le monde.
+est le plus grand mouvement d'émancipation qui se soit
+produit dans le monde.
 
 Ne regardez pas aux actes; c'est une mêlée, c'est une
 bataille; regardez aux idées qui ont universellement
@@ -866,11 +866,10 @@ d'enseignement comme sur le reste, la doctrine de
 
 [p. 26] liberté a été formulée d'une façon éclatante: « L'enseignement est libre.
 
-Je ne parle pas de la Constitution de 1830 et de la »
+» Je ne parle pas de la Constitution de 1830 et de la »
 
 Constitution de 1848 qui l'a suivie. Toutes deux ont fait
-appel à la liberté d'enseignement, mais lorsque M. Bé-
-raud vous a cité les noms des hommes qui avaient combattu la loi Falloux, qui étaient tous de nos amis, les
+appel à la liberté d'enseignement, mais lorsque M. Béraud vous a cité les noms des hommes qui avaient combattu la loi Falloux, qui étaient tous de nos amis, les
 républicains Pascal Duprat, Crémieux, quand il nous a
 dit: Ces hommes se sont prononcés contre la loi
 Falloux, il a oublié de nous dire que tous, sans une
@@ -878,7 +877,7 @@ seule exception, se sont prononcés pour la liberté d'enseignement, — je ne v
 de citations; je les ai là, il est inutile d'apporter la
 preuve puisque le fait ne peut pas être contesté, — tous
 ont été unanimes; on n'a pas trouvé un seul républicain partisan du monopole, tous ont parlé en faveur de
-la liberté, jusqu'à ce « bon Ledru-Rollin comme on
+la liberté, jusqu'à ce « bon Ledru-Rollin », comme on
 dit, dont l'opinion ne me paraît point négligeable.
 
 Je sais que la question a pris un aspect différent,
@@ -900,7 +899,7 @@ mais que je dois écarter, pour le moment, de cette
 discussion.
 
 Messieurs, le parti socialiste est aussi un parti étatiste; il ne dit pas « l'État il dit « la collectivité
-mais c'est toujours la même religion.
+», mais c'est toujours la même religion.
 
 Le parti socialiste invoque le secours de l'État pour
 déterminer une plus grande somme de justice. En cela,
@@ -963,7 +962,7 @@ religieuse, ou à une mainmise funeste de l'Église sur la
 nation. J'estime également impraticable en fait, avec
 le point d'appui insuffisant dont dispose aujourd'hui à
 l'idée laïque, avec la contradiction qui existe entre
-l'idée de l'État enseignant et l'idée de la famille possédant, d'établir le monopole de l'enseignement; parce à
+l'idée de l'État enseignant et l'idée de la famille possédant, d'établir le monopole de l'enseignement; parce
 que l'État ne peut se charger de l'éducation de tous;
 
 [p. 29] qu'à la condition de se charger, dans une certaine
@@ -982,19 +981,19 @@ Une terrible question vous est posée là. Quelle
 réponse allez-vous faire? La conception de M. Jaurès
 est parfaitement logique. Que répondrez-vous lorsqu'il
 
-- vous dira: « Vous avez livré l'esprit, comment refuseriez-vous le corps? »
+vous dira: « Vous avez livré l'esprit, comment refuseriez-vous le corps? »
 
 Pour ma part, je ne veux pas livrer l'esprit. Ce serait
 le recommencement de l'Église, ce serait un apprentissage de liberté à refaire contre un pape à mille têtes,
 insaisissable, indétrônable; ce serait le plus grand
-danger que la République pât courir.
+danger que la République pût courir.
 
 Messieurs, il y a une objection à laquelle on n'a
 
-3 jamais répondu et qui a cependant bien sa valeur: elle
+jamais répondu et qui a cependant bien sa valeur: elle
 vient de cette majorité changeante que vous appelez
 l'État. L'État avait un sens déterminé au temps d'Aristote; cela voulait dire le roi, qui ne change pas, qui se
-continue dans sa dynaslie, qui reste quelque chose à
+continue dans sa dynastie, qui reste quelque chose
 d'immuable.
 
 Qu'est-ce que l'État avec le peuple, avec la volonté
@@ -1010,14 +1009,12 @@ fonctionner.
 Ce monopole a une histoire qui n'est pas sans
 intérêt.
 
-En 1848, emporté par le grand mouvement de réac-
-
-À tion générale, l'empereur d'Autriche conclut avec le
+En 1848, emporté par le grand mouvement de réaction générale, l'empereur d'Autriche conclut avec le
 pape un concordat qui lui livra le monopole de l'enseignement primaire. Ce que fut ce monopole, je n'ai pas
 besoin de le décrire; vous pouvez le deviner.
 
 En 1850, la période libérale s'accentuant, l'empereur
-François-Joseph dénonce le concordatiet fait le monopole de l'État. Il le fait sur la base où vous pourriez le
+François-Joseph dénonce le concordat et fait le monopole de l'État. Il le fait sur la base où vous pourriez le
 faire vous-mêmes. Il s'agit de « donner à la jeunesse
 une éducation religieuse et morale ». C'est à peu près
 la formule de notre spiritualisme universitaire; et si
@@ -1039,9 +1036,9 @@ Voilà le monopole des trois ordres de l'enseignement;
 établi. Les cléricaux l'ont combattu; ils sont la minorité. Et qu'arrive-t-il?
 
 Il arrive que les cléricaux deviennent la majorité et
-qu'ils se servent du monopole d'État contre les libé-
+qu'ils se servent du monopole d'État contre les [p. 31] libé-
 
-_raux. [p. 31] Il arrive qu'ils chassent les instituteurs libéraux.
+raux. Il arrive qu'ils chassent les instituteurs libéraux.
 Il arrive qu'ils persécutent toute l'Université libérale.
 Et finalement le chef des antisémites cléricaux, le docteur Lueger, s'écrie: « Mais nous nous arrangeons très
 bien de cette loi. » (Rires)
@@ -1099,13 +1096,13 @@ tous les autres; votre école neutre, elle sera nécessairement empêtrée dans 
 n'empêchera pas, elle ne pourra pas empêcher les
 questions de se poser dans la tête des enfants: Qui
 sommes-nous? Qu'est-ce que la terre, ce ciel, ces
-nuages, ces étoiles? D'où cela vient-il? D'où cela procède-t-il? Où céla nous emmène-t-il?
+nuages, ces étoiles? D'où cela vient-il? D'où cela procède-t-il? Où cela nous emmène-t-il?
 
 Il y a un vieux livre qui a résolu toutes ces questions c'est la Bible.
 
 Un sénateur à gauche. — Ce n'est pas très scientifique!
 
-M. Clemenceau. — Je le crois bien. Il ne les a pas …
+M. Clemenceau. — Je le crois bien. Il ne les a pas
 résolues dans le même sens que la science moderne.
 
 [p. 33] Que ferez-vous? Ou vous prendrez parti contre ces
@@ -1158,8 +1155,8 @@ individuelles. (Très bien! très bien! sur divers bancs)
 Est-ce une théorie que je fais? N'avons-nous pas vu, de
 nos jours, en France, ce mouvement si intéressant, si
 passionnant, des universités populaires? Et voilà ce
-que le monopele, comme première conquête de la
-liberté, détruire! Il y je crois, une université
+que le monopole, comme première conquête de la
+liberté, va détruire! Il y a, je crois, une université
 socialiste en Belgique: vous la fermeriez si, demain, la
 Belgique faisait partie de la France! IL y a des écoles
 sans Dieu, en Hollande: elles seraient fermées de vos
@@ -1168,7 +1165,7 @@ but que vous vous proposez d'atteindre.
 
 Et pourquoi? quelle raison nous en a-t-on donnée
 
-On repousse la liberté de l'enseignement, avec l'inspection si chère à notre collègue Fernand Crémieux,
+ici? On repousse la liberté de l'enseignement, avec l'inspection si chère à notre collègue Fernand Crémieux,
 on ne veut pas de la liberté réglementée, contrôlée par
 l'inspection, parce que l'inspection est un leurre. Quand
 l'inspecteur se présente, un sourire du professeur
@@ -1176,7 +1173,7 @@ indique à l'enfant qu'il ne faut pas tenir compte de ce
 qu'il dit. C'est pour éviter ce sourire que vous vous
 mettez en révolte contre tous vos principes, contre
 toutes vos idées, que vous démolissez de vos mains
-l'édifice de la liberté que vos pères avaient construit …
+l'édifice de la liberté que vos pères avaient construit
 au prix de tant de sacrifices!
 
 Et maintenant, il faut, après avoir fait la critique;
@@ -1209,14 +1206,14 @@ doute.
 M. Dominique Delahaye. — Vous la dites très
 bien.
 
-M. Clemenceau. — Mais veuillez reconnaitre que
+M. Clemenceau. — Mais veuillez reconnaître que
 je fais un très grand effort, puisque j'ai le courage de
 me séparer d'un certain nombre de mes amis pour
 chercher, comme doit le faire un vrai républicain, la
 justice et la liberté en dehors de tout esprit de
 parti.
 
-M. [p. 36] Dominique Delahaye. — C'est admirable!
+[p. 36] Dominique Delahaye. — C'est admirable!
 
 M. Clemenceau. — Pour moi, c'est une opinion très
 ancienne, à laquelle j'ai beaucoup réfléchi: je discerne
@@ -1231,7 +1228,7 @@ rêve de la domination universelle.
 
 Messieurs, nous sommes des hommes d'esprit latin.
 
-: La poursuite de l'unité par le dieu, par le roi, par
+La poursuite de l'unité par le dieu, par le roi, par
 l'État nous hante: nous n'acceptons pas la diversité
 dans la liberté.
 
@@ -1270,7 +1267,7 @@ de duel entre l'Église et l'Université.
 
 Nous n'échappons à l'Église que pour tomber dans
 
-- les bras de l'État, de l'Université. Si nous ne sommes
+les bras de l'État, de l'Université. Si nous ne sommes
 pas écrasés par l'un, il faut que nous soyons écrasés
 par l'autre; c'est la Révolution, la liberté qui l'exige.
 
@@ -1282,7 +1279,7 @@ Messieurs, en pareille matière, je suis pour la routine
 classique; je crois que le père et la mère y sont bien
 encore pour quelque chose. (Nouveaux rires)
 
-J'entends dire tous les jours: « L'enfant est une cire -
+J'entends dire tous les jours: « L'enfant est une cire
 molle, on le forme comme on veut. »
 
 Non. L'hérédité et le milieu ont déterminé ces petits
@@ -1296,16 +1293,16 @@ nécessaire, déterminée par son professeur, avec l'homme
 qu'il sera plus tard? Cela serait bien inexact, en tous
 cas, pour tous ceux que j'ai connus. (Nouvelles marques
 
-Charles Riou. — Parfaitement.
+d'approbation) M. Charles Riou. — Parfaitement.
 
 M. Clemenceau. — Mon honorable collègue M. Riou
 
 [p. 38] me dit « parfaitement ». Nous sortons tous les deux du
 lycée de Nantes. (Rires)
 
-séminaire.
+M. Le Prévost de Launay. — Et M. Combes du séminaire.
 
-je l'en honore, parce qu'il a mis en valeur sa personnalité en se montrant supérieur aux professeurs qui, selon
+M. Clemenceau. — Et M. Combes du séminaire, et je l'en honore, parce qu'il a mis en valeur sa personnalité en se montrant supérieur aux professeurs qui, selon
 la doctrine de M. Lintilhac, auraient dû le déterminer à
 jamais. (Très bien! très bien! à gauche)
 
@@ -1336,7 +1333,7 @@ au contraire, — je la tiens pour infiniment précieuse, et
 personne n'est plus que moi prêt à lui rendre hommage,
 — mais les jeunes gens qui vous arrivent viennent avec
 des idées déterminées qu'ils acquièrent tous les jours
-dansleurs familles; contre cela votre confrérie de professeurs est impuissante. J'ai dit que vous ne pouviez
+dans leurs familles; contre cela votre confrérie de professeurs est impuissante. J'ai dit que vous ne pouviez
 pas fermer la grande école de l'Église; vous ne fermez
 pas davantage la grande école de la famille. (Très bien!
 très bien!) Vous n'empêchez pas l'enseignement du
@@ -1348,8 +1345,8 @@ l'enseignement que vous aurez péniblement édifié dans
 votre journée. (Nouvelles marques d'approbation)
 Messieurs, je le disais tout à l'heure, tout se tient.
 Vous avez fait la liberté de la presse, vous avez fait la
-; liberté de réunion, vous ferez, j'en ai confiance, la
-. liberté de conscience. Vous aurez le courage de faire la
+liberté de réunion, vous ferez, j'en ai confiance, la
+liberté de conscience. Vous aurez le courage de faire la
 liberté de l'enseignement.
 Quand on a commencé à faire la liberté, on n'est pas
 maître de s'arrêter en chemin. Faire la liberté, ce n'est
@@ -1371,7 +1368,7 @@ Dans cette Assemblée, nous avons un homme que
 
 nous pouvons regarder comme l'un de leurs dignes
 
-successeurs, j'ainommé Berthelot. Berthelot s'est prononcé sur cette question, il y a quelques jours, dans une
+successeurs, j'ai nommé Berthelot. Berthelot s'est prononcé sur cette question, il y a quelques jours, dans une
 
 réunion publique; il a parlé; il a parlé comme eussent
 
@@ -1416,7 +1413,7 @@ démontré la puissance de ce régime de liberté et sa
 supériorité sur le régime de coercition, le père sera
 conquis au libre examen. Quand il aura été conquis à
 
-3 la libre critique, il sera mien; ce sera un nouveau soldat
+la libre critique, il sera mien; ce sera un nouveau soldat
 de la liberté et un nouveau soldat de la République, et
 j'aurai fait la paix là où vous organisez la guerre.
 
@@ -1426,7 +1423,7 @@ regardez l'étonnante floraison des écoles aux ÉtatsUnis d'Amérique.
 Ah! oui, je le sais, vous ferez un peuple d'automates
 avec des gestes machinés de démocratie. Mais pendant
 ce temps, les peuples chez qui l'initiative est en honneur, s'empareront du monde. (Vive approbation sur un
-grand nombre de bancs) se répandront dans lunivers et ils y porteront les grandes idées de justice et
+grand nombre de bancs) Ils se répandront dans lunivers et ils y porteront les grandes idées de justice et
 
 [p. 42] de civilisation générale que nos aïeux avaient si glorieusement inaugurées. (Nouvelles marques d'approbation sur les mêmes bancs)
 
@@ -1461,10 +1458,10 @@ M. l'amiral de Guverville. — C'est un souverain
 
 temporel et dépossédé.
 
-M. [p. 43] Clemenceau. — Il a beau être dépossédé, il est
+[p. 43] Clemenceau. — Il a beau être dépossédé, il est
 souverain. C'est lui qui le dit, et il doit le savoir mieux
 
-- que vous. (Rires sur quelques bancs)
+que vous. (Rires sur quelques bancs)
 
 Je dis que nous trouvons devant nous les membres
 d'une corporation internationale soumis à un souverain étranger, véritable enclave de servitude romaine
@@ -1482,7 +1479,7 @@ corporation elle-même, en vue d'une domination corporative.. (Mouvement)
 
 Ils réclament un privilège; lequel?
 
-É Le privilège de fonder dans la société française une
+Le privilège de fonder dans la société française une
 société qui a pour principe la négation des principes de
 la société française. (Très bien! très bien! à gauche)
 
@@ -1513,15 +1510,15 @@ dans les esprits, ces gens s'attribuent, — faussement,
 les titres de père et de mère: ce sont de faux pères, ce
 sont de fausses mères. (Vifs applaudissements à gauche)
 
-: Ils ne connaissent pas la force du lien de sang qui
+Ils ne connaissent pas la force du lien de sang qui
 lie la chair à une autre chair; ils n'ont pas vu l'enfant
 naître, ils ne l'ont pas vu souffrir, ils ne l'ont pas suivi
 dans sa lutte misérable pour l'existence, ils n'ont rien
 de commun avec lui qu'une prétendue paternité spirituelle qui ne peut être indépendante de l'autre et qui
-se traduittrop souvent par des martyres, par des supplices comme au refuge de Tours. (Vifs applaudissements sur les mêmes bancs à gauche)
+se traduit trop souvent par des martyres, par des supplices comme au refuge de Tours. (Vifs applaudissements sur les mêmes bancs à gauche)
 
 Ils répudient la famille, les charges de la famille, les
-devoirs de la famille, et quand ïls se sont créé une
+devoirs de la famille, et quand ils se sont créé une
 existence sans devoirs humains, il en profitent pour
 faire une concurrence mortelle aux ouvriers qui ont des
 
@@ -1566,7 +1563,7 @@ pouvoir absolu des monarques disparus, mais pour lui
 en respectant, en garantissant les droits intangibles de
 l'individu.
 
-C'est là, messieurs, le but vers lequelnous marchons:
+C'est là, messieurs, le but vers lequel nous marchons:
 nous n'y sommes pas encore. Pour le moment, par le
 budget de l'État, par la fonctionnarisation du clergé, —
 je vous demande pardon du barbarisme, — nous faisons
@@ -1591,7 +1588,7 @@ aussi longtemps; (Parlez! parlez!) j'ai, de bonne foi,
 essayé de suivre le chemin de la raison et de l'idée républicaine à travers les incertitudes et la confusion de
 la discussion dans laquelle nous sommes engagés. Je
 ne sais pas si j'ai réussi; mon ambition est simplement
-de vous faire comprendre à quel point de vue jeme
+de vous faire comprendre à quel point de vue je me
 suis placé. J'entends beaucoup de mes amis me dire:
 Vous êtes un esprit absolu. On est toujours l'esprit
 
@@ -1600,7 +1597,7 @@ effort. Le discours que je viens de prononcer, comme
 celui que j'ai prononcé il y a quelques mois, je ne les
 aurais certainement pas faits au début de ma carrière
 dans le Parlement. J'ai regardé, j'ai appris, j'ai tâché
-de profiter des lecons qui me sont venues de toutes
+de profiter des leçons qui me sont venues de toutes
 parts. Je ne dirai pas que je suis resté aussi ferme républicain que par le passé; à cet égard, je n'ai pas
 changé; il est impossible de concevoir un homme qui
 soit plus détaché de Rome que je ne le suis. (Sourires)
@@ -1634,13 +1631,13 @@ personne, que je vous explique en toute simplicité et
 dans les Assemblées pendant longtemps et qui, à l'heure
 où il approche du terme de sa carrière, cherche à concentrer son action sur un point vital de Fadversaire
 qu'il a trouvé devant lui, avec le désir de réussir, sans
-blesser les consciences, sans porter atteinte à ce quiest
+blesser les consciences, sans porter atteinte à ce qui est
 intangible chez moi, et ce que je reconnais intangible
 chez vous. Faisant ainsi, je cherche l'ordre; je cherche
 l'ordre par la liberté; je cherche en même temps la justice; je cherche l'ordre dans la paix de justice et de
 
-Et lorsque notre honorable collègue M. Thézard, dans
-cette discussion diflicile, nous apporte le projet sur
+liberté. Et lorsque notre honorable collègue M. Thézard, dans
+cette discussion difficile, nous apporte le projet sur
 lequel nous délibérons en ce moment, je lui demande
 pardon de le dire, j'ai écouté son discours avec la plus
 grande attention, et j'ai le plus profond respect pour
@@ -1697,7 +1694,7 @@ Je voudrais renforcer dans la mesure du possible les
 garanties proposées par l'honorable M. Chaumié. J'y
 tiens d'autant plus que je me trouve, à mon grand
 
-[p. 50] - regret, dans l'obligation de me séparer de mes amis.Je
+[p. 50] regret, dans l'obligation de me séparer de mes amis.Je
 le regrette profondément. Moi, à qui on reproche d'avoir
 renversé tant de ministères, c'est justement quand je
 soutiens un ministère que je vois quelques-uns de mes
@@ -1729,7 +1726,7 @@ séparation de l'Église et de l'État.
 
 Messieurs, ce programme, c'est celui du gouvernement que nous avons devant nous. Je n'ai pas l'habitude de flatter les gouvernements, cependant il me sera
 permis de dire que, dans cet ordre d'idées, aucun gouvernement, depuis la fondation de la République, n'a
-fait davantage et n'a même fait autant. Jesais bienque
+fait davantage et n'a même fait autant. Je sais bien que
 
 [p. 51] vous criez à la persécution, messieurs de la droite, mais
 aussi longtemps que votre persécution n'est pas une
@@ -1739,7 +1736,7 @@ non autorisées et nous avons tiré de la loi de notre honorable collègue M. Wa
 contenait, et même, si j'en crois M. Waldeck-Rousseau,
 un peu plus que ce qu'il s'était proposé de lui faire contenir. (Sourires) Ce n'est pas moi qui en ferai un
 
-Une loi sur l'enseignement est en ce moment soumise?
+reproche à M. Combes. Une loi sur l'enseignement est en ce moment soumise?
 aux délibérations du Sénat qui, je l'espère, en fera sortir la laïcisation générale de l'enseignement. A nous
 d'accomplir notre œuvre.
 
@@ -1752,8 +1749,7 @@ comme elles sont. Ce programme est celui du gouvernement actuel, et c'est pour c
 Or, je demande à mes amis de la gauche s'ils croient
 que c'est le moment, lorsque le gouvernement fait face
 résolument à nos adversaires, de l'abandonner en se
-livrant au plaisir, non pas inoffensif, de faire une mani-;
-festation d'autorité réactionnaire ?
+livrant au plaisir, non pas inoffensif, de faire une manifestation d'autorité réactionnaire ?
 
 Je ne le crois pas. Ah! je sais bien que l'honorable
 M. Lintilhac, le prenant d'un peu haut avec les républicains qui se permettent de rester attachés à la liberté,
@@ -1789,8 +1785,7 @@ monterez à cette tribune, je vous écouterai sans interruption, comme j'ai éco
 
 Lorsque j'ai demandé la liberté de la presse, ces messieurs aussi (l'orateur désigne la droite) m'ont applaudi;
 est-ce que c'était une raison pour refuser la liberté de
-la presse? Quand je demande la liberté de l'enseigne-.
-ment, ces messieurs aussi veulent bien m'applaudir
+la presse? Quand je demande la liberté de l'enseignement, ces messieurs aussi veulent bien m'applaudir
 est-ce une raison pour refuser la liberté de l'enseignement?
 
 Laissez-moi donc le dire, je ne m''isole pas de vous;
@@ -1910,8 +1905,8 @@ qui en est la substance? C'est pourquoi le mot d'ordre
 de cette civilisation moderne que la Révolution a fondée
 et que le Syllabus maudit, ne peut être, à travers
 toutes les incertitudes d'une si longue bataille, que de
-libérer, de grandir, d'accroître l'homme towjours. (Très À
-bien! très bien! et applaudissements. — L'orateur, en …
+libérer, de grandir, d'accroître l'homme toujours. (Très
+bien! très bien! et applaudissements. — L'orateur, en
 retournant à sa place, reçoit les félicitations d'un grand
 nombre de ses collègues.)
 Avant tout commentaire nous devons publier ici un;
@@ -1937,13 +1932,10 @@ dont il sort lui fait une disposition personnelle à se
 différencier de parents dont la tendance invariable est
 de lui laisser une empreinte d'eux-mêmes. Après avoir
 tiré plus ou moins heureusement, chacun sur son bout
-de chaîne, une réciproque affection induit le plus sou-.
-vent les deux parties à composer. Les enfants doivent
+de chaîne, une réciproque affection induit le plus souvent les deux parties à composer. Les enfants doivent
 s'accommoder tant bien que mal d'un père façonné « aux
-idées d'autrefois les pères se résignent à subir des
-enfants « sans expérience qui s'aventurent dans le
-
-Georges Clemenceau, — le Bloc du 18 août 1907
+idées d'autrefois », les pères se résignent à subir des
+enfants « sans expérience », qui s'aventurent dans le
 
 [p. 58] monde au gré de leurs fantaisies. On vit, on meurt,
 chacun ayant tort ou raison tour à tour, très fier
@@ -1959,10 +1951,10 @@ lui est doux de la main qui s'empresse à le satisfaire.
 Il le sollicite énergiquement de toutes ses facultés
 d'expression, et manifeste à tout propos son parfait
 contentement d'une sujétion où il réalise la plénitude
-: actuelle de son être. Nulle discussion encore sur « le
+actuelle de son être. Nulle discussion encore sur « le
 droit » de chacun. L'apparence absolue de ce mot, sous
 lequel ne se cache rien que la brutalité d'un fait
-: qui s'impose, nous réserve bien des mécomptes, s'appliquant à une créature toujours en voie de changement.
+qui s'impose, nous réserve bien des mécomptes, s'appliquant à une créature toujours en voie de changement.
 L'enfant grandit, et, depuis le premier jour, toute son
 énergie de croissance tend à l'individualiser davantage,
 à le séparer de plus en plus de ses procréateurs en
@@ -1972,11 +1964,11 @@ jeune bête. Maïs voici les symptômes d'une vie morale
 qui vont se produire. Vivre, c'est s'approprier le nécessaire et même le superflu. L'acte instinctif de l'enfant
 est de s'approprier toutes choses, sans se poser la
 question des conséquences. Dès les premières lueurs de
-compréhension, le précepte intervient: « Ilne fautpas
+compréhension, le précepte intervient: « Il ne faut pas
 faire cela. » C'est l'apparition de la morale sous la
 
-[p. 59] forme d'un commiandement dont l'explication n'est pas à
-toujours convaincante. Une borne est posée provcquant À
+[p. 59] forme d'un commandement dont l'explication n'est pas
+toujours convaincante. Une borne est posée provoquant
 moins le respect que le désir de passer au delà. Lentement, lentement, l'esprit s'ouvre au commerce du
 monde. L'univers soulève ses premiers voiles. Mille
 questions jaillissent des lèvres, appelant, en réponse,
@@ -2001,17 +1993,15 @@ celle d'aujourd'hui? Tant de labeur ingrat pour s'assimiler des choses qui chang
 moment des aspects inconnus! Encore ne s'agit-il là que
 du « connaissable ».
 
-Georges Clemenceau, — le Bloc du 18 août 1901
 [p. 60] A l'imagination maintenant de construire les solutions
 les plus plaisantes, en même temps que les plus conformes à l'avantage utilitaire. Il en est peut-être comme
 a dit celui-ci, sinon il est possible que tout soit comme
-a dit celui-là. Depuis que l'homme pense, il a successivement émis toutes les hypothèses de science, de méta-:
-physique, de rêve. Dans le tas, que chacun pense à sa
+a dit celui-là. Depuis que l'homme pense, il a successivement émis toutes les hypothèses de science, de métaphysique, de rêve. Dans le tas, que chacun pense à sa
 convenance, se construise un paradis à sa mesure.
 Croyez ce qu'il vous plaira. Mais surtout que vos
 croyances ne soient pas pour choquer vos concitoyens.
 On vous pardonnerait de révoquer en doute ce qui est
-« démontrable la théorie de la gravitation universelle,
+« démontrable », la théorie de la gravitation universelle,
 par exemple. Mais si votre « indémontrable » ne peut
 pas faire bon ménage avec celui ou ceux de vos concitoyens, il en résultera pour vous de grands ennuis.
 L'enfant, bien entendu, ne peut se rendre compte de
@@ -2021,13 +2011,12 @@ omniscient n'a pas réponse à tout, — loin de là, — et
 cela lui est une souffrance. Ce qu'il voudrait c'est que,
 pour chaque problème qui se présente on luiofiritune
 solution claire, simple, définitive, qui fût le dernier mot
-: sur la matière. Le Magister dixit est né de ce besoin.
-Hélas! Le maître dit, et quandil a dit, il reste, ilrestera
-1 toujours à dire. Dès que l'enfant l'a découvert, —etle
+sur la matière. Le Magister dixit est né de ce besoin.
+Hélas! Le maître dit, et quand il a dit, il reste, il restera
+toujours à dire. Dès que l'enfant l'a découvert, — et le
 phénomène s'accomplit en lui bien plus tôt qu'on ne
 pense, — il en éprouve une déconvenue extrême, un.
-; découragement dont sa paresse Le console en le confi-.
-nant dans le labeur strictement utilitaire.
+; découragement dont sa paresse Le console en le confinant dans le labeur strictement utilitaire.
 C'est alors qu'à l'insuffisant pédagogue, — obligé de
 convenir que sa science est bornée, — succède le détenteur de la révélation suprême, tout doux, tout aimable,
 
@@ -2048,7 +2037,7 @@ diront les mêmes paroles, accompliront les mêmes rites,
 et, après avoir expliqué l'univers sans le secours d'aucune science, donneront sans difficultés la formule éternelle, absolue, de l'humanité sur la terre,
 Et le merveilleux, c'est qu'ici il n'est plus besoin de
 se casser la tête pour comprendre. Il suflit de répéter
-les mots qu'on vous présente. On vous demande simplement de croire, phénomène que la suggestion d'au_ trui suffit à produire chez les âmes faibles, tandis que
+les mots qu'on vous présente. On vous demande simplement de croire, phénomène que la suggestion d'autrui suffît à produire chez les âmes faibles, tandis que
 chez les autres, l'effort de savoir exige, avec l'initiative,
 une persévérance obstinée dans les voies ardues de la
 connaissance. La foi, non la raison, voilà l'instrument
@@ -2060,7 +2049,6 @@ Ce seul point admis, tout devient lumière, en effet,
 pour le croyant. Il a l'explication, la prévision de tout.
 Il n'a plus à rechercher sa voie, à se conduire. Il est
 
-Georges Clemenceau, — le Bloc du 18 août
 [p. 62] conduit. Pourvu qu'il prononce à l'heure marquée des
 paroles déterminées, pourvu qu'il accomplisse les rites
 prescrits, — car le Créateur souverain a cette étrange
@@ -2079,7 +2067,7 @@ ici-bas quand elle y trouve un avantage.
 
 Est-il besoin de rappeler que si l'ordre de la nature
 est impuissant à vous procurer l'objet de vos désirs,
-l'Église fait en maints lieux abondant commerce de
+l'Église fait en maints lieux un abondant commerce de
 miracles ?
 
 Devine si tu peux, et choisis si tu l'oses! -
@@ -2105,10 +2093,10 @@ par se développer en une immense floraison de savoir,
 produite dans l'investigation du monde, par l'élimination du procédé mental qui se résume en l'ancienne
 formule: croire. Et voici qu'en même temps les
 « croyances » n'apparaissent plus que comme les traditionnelles légendes d'un temps où l'homme était tenu
-d'interpréter, de résoudre provisoirement, d'inspirdtion,
+d'interpréter, de résoudre provisoirement, d'inspiration,
 les grands problèmes de sa destinée que les progrès
 d'une enquête séculaire devaient lui permettre plus
-tard d'aborder expérimentalement. :
+tard d'aborder expérimentalement.
 
 Le conflit est fatal: nul ne peut s'y soustraire. Conflit
 social qui se retrouvera à tous les carrefours de la vie
@@ -2118,11 +2106,11 @@ viendra pour chacun de transmettre à sa descendance
 l'héritage d'une mentalité ancestrale plus ou moins
 modifiée par un effort personnel de culture.
 
+Questions d'intérêts
+
 Et, chose inattendue, à y bien regarder, le conflit des
 
 croyances est le moindre. L'ordre établi ne change pas
-
-LAS Georges Clemenceau, — le Bloc du 18 août 1907
 
 [p. 64] par la seule raison que les croyances décroissent. Les
 gestes du culte, — devenus purement réflexes, — se
@@ -2145,29 +2133,28 @@ se prêtent un mutuel appui, subsistent en vertu de « l'équilibre ancien, et d
 doctrine, acceptable par tous, devienne un nouveau
 point de cristallisation sociale à son tour.
 
-C'est le problème de notre temps. Beaucoup avaient …
-pensé que la foi disparue entraïnait à bref délai une
+C'est le problème de notre temps. Beaucoup avaient
+pensé que la foi disparue entraînait à bref délai une
 reconstitution sociale nécessaire. Il apparaît aujourd'hui « que le phénomène du renouveau ne se produit point
 comme par un coup de théâtre. Les traditions, les.
 mœurs, les institutions, les lois, les intérêts, nés des”
 
 [p. 65] anciennes croyances et soutenus par elles, soutiennent
-maintenant le culte extérieur, en retardent pour un "3
+maintenant le culte extérieur, en retardent pour un
 temps la décomposition inévitable.
 Les oligarchies du passé, qui n'eurent de raison d'être
 que par les croyances disparues, s'accrochent désespérément aux étais vermoulus de la construction croulante. Croire, croire, c'est le mot d'ordre de leur présent, comme ce fut celui de leur passé. Des âmes simples
 se rencontrent encore dans les rangs de ceux qui se:
-dénomment chez nous « l'aristocratie comme ce com- (
-mandant de Bréon qui, après avoir demandé chaque
+dénomment chez nous « l'aristocratie comme ce commandant de Bréon qui, après avoir demandé chaque
 jour la lumière d'en haut, acquitta Dreyfus malgré la
-formidable pression de l'esprit de classe. Il n'en est pas 4]
+formidable pression de l'esprit de classe. Il n'en est pas
 moins vrai que nos classes supérieures actuelles, — fort,
 mêlées, — voient surtout dans la religion une puissante
 organisation de défense au profit des appétits satisfaits
 contre les appétits à satisfaire.
 La bourgeoisie gouvernante s'est emparée du gouvernement grâce à sa promesse réitérée d'ouvrir les,
 voies d'accès à l'ordre nouveau qui se prépare. Mais
-. aussitôt installée au pouvoir, toutes les forces du passé,
+aussitôt installée au pouvoir, toutes les forces du passé,
 — traditions, mœurs, lois, institutions, intérêts, — se
 présentent pour soutenir les maîtres du jour. Quel
 désintéressement prodigieux, quelle audace pour résister à la tentation de les appropriér à son usage? Les
@@ -2178,8 +2165,6 @@ choses qui sont.
 Je ne dis rien du peuple parce qu'il est en devenir.
 Les prolétaires des grands centres industriels cherchent
 péniblement leur voie et ne l'ont pas encore trouvée. Les
-
-Georges Clemenceau, — le Bloc du 18 août 1907
 
 [p. 66] paysans de nos campagnes s'éveillent aux premiers
 
@@ -2201,10 +2186,9 @@ sonder les cœurs, cherchent à transmettre à leurs
 enfants les doctrines sur lesquelles se fonde leur vie,
 
 qui donc pourrait s'en étonner? Qui s'en plaindra et
-leur refusera les moyens de tenter de modeler leur des-;
-cendance à leur image? Ici même j'ai réclamé pour eux
+leur refusera les moyens de tenter de modeler leur descendance à leur image? Ici même j'ai réclamé pour eux
 cette liberté que leur refuse l'empirisme intolérant de
-notre bourgeoisie « libre-penseuse et j'ai trouvé deyant
+notre bourgeoisie « libre-penseuse », et j'ai trouvé deyant
 moi la contradiction d'hommes de la plus haute culture,
 lyriques champions d'un ordre nouveau, mais attardés
 dans' les procédés du compelle intrare plus séduisants « par leur simplicité que les chances lointaines d'une
@@ -2218,8 +2202,7 @@ d'un certain habit plutôt que d'un autre. C'est ce pro
 
 [p. 67] dige d'absurdité qu'on ose nous présenter comme une
 victoire. Nombre de parlementaires vont plus loin
-encore dans cette voie, prétendant réserver les fonc-;
-tions publiques aux hommes qui, au lieu d'avoir reçu
+encore dans cette voie, prétendant réserver les fonctions publiques aux hommes qui, au lieu d'avoir reçu
 l'enseignement scientifique et l'enseignement religieux
 en bloc, les auront reçus séparément, l'un dans l'école
 et l'autre dans l'Église. Le simple fait qu'on discute
@@ -2228,7 +2211,7 @@ politique dite républicaine en est arrivée.
 
 Unité ou duplicité de l'enseignement
 Quoi qu'il en soit, je note que les « hautes classes
-conséquentes avec elles-mêmes, réclament l'unité d'enseignement, et quoique leur enseignement soit à l'opposé de celui que je rêve, il m'est impossible de ne pas
+», conséquentes avec elles-mêmes, réclament l'unité d'enseignement, et quoique leur enseignement soit à l'opposé de celui que je rêve, il m'est impossible de ne pas
 reconnaître que leur principe est juste, tout enseignement digne de ce nom devant être un, par définition
 nécessaire.
 Mais, de cela, précisément, notre bourgeoisie gouvernante ne peut s'accommoder. Réclamer pour ses enfants
@@ -2238,7 +2221,7 @@ oui ni non, — ou qui dit oui et non suivant le goût du
 maître, — sur les questions maîtresses qui dominent la
 vie, et laisse à chacun le soin d'aller se pourvoir ailleurs des réponses que tout esprit sincère ne peut faire
 autrement que de juger urgentes. La même République,
-d'ailleurs, dont Laïque est la grande conquête, entretient à grands frais le temple où un clergé, dûment
+d'ailleurs, dont la Laïque est la grande conquête, entretient à grands frais le temple où un clergé, dûment
 salarié à cet effet, se charge de résoudre en quelques « formules brèves tous les problèmes interdits au péda67
 
 Georges Clemenceau, — le Bloc du 18 août 1907
@@ -2264,10 +2247,10 @@ cultuelles, et sans s'inquiéter trop de ce que son fils
 pourra croire un jour, elle n'aurait pas de tranquillité
 d'esprit si l'enfant n'accomplissait pas certains rites
 comme les autres. Elle sait faire valoir à propos la
-: question d'intérêt. Le père cède pour avoir la paix, et
+question d'intérêt. Le père cède pour avoir la paix, et
 par crainte aussi de porter la responsabilité d'une
 « position manquée » dans l'avenir. Voilà l'enfant
-entre les deux maîtres qui vont se disputer son intelligence, — le prêtre ayant tout l'avantage, — et le laisseont, tiraillé, fourbu, désorienté, découragédeconnaître,
+entre les deux maîtres qui vont se disputer son intelligence, — le prêtre ayant tout l'avantage, — et le laisseont, tiraillé, fourbu, désorienté, découragé de connaître,
 
 [p. 69] se faire une philosophie pratique des seuls moyens de;
 parvenir. Vienne le pesant rhéteur qui lui prêchera la
@@ -2280,13 +2263,13 @@ s'applique pas à l'universalité de la bourgeoisie gouvernante, et que quelques
 donner à leurs enfants l'unité d'enseignement par la
 démonstration des connaissances positives. Ceux-là sont
 lexception rare, car il faut réunir, pour faire front aux
-préjugés bourgeois, la hauteur d'idéalisme et la force
+préjugés bourgeois, et la hauteur d'idéalisme et la force
 de caractère.,
 Aux prêcheurs d'idéal qui ont reculé dans cette entreprise où les attendaient leurs amis, je ne me sens point
 le droit de jeter l'anathème. Je préfère à Moïse, vouant
 à la mort les infidèles, la prêtresse Théano, qui refusa
 de maudire. Seulement je tiens à m'inscrire contre une
-- distinction jugée importante par quelques-uns de mes
+distinction jugée importante par quelques-uns de mes
 amis. On nous a donné à entendre que ce n'était pas du
 tout la même chose d'envoyer un enfant à l'école chez
 les moines, ou dans quelque collège de l'Université et
@@ -2298,7 +2281,6 @@ autre chose que le simple curé? Clergé régulier, ou
 séculier, l'enseignement est identique: voilà ce qu'on
 ne peut nier de bonne foi. Dès lors quel avantage
 
-Georges Clemenceau, — le Bloc du 18 août 1907
 [p. 70] d'avoir choisi le lycée pour son fils au lieu d'une maison
 de Jésuites, si, en fin de compte, ces élèves des deux
 maisons se doivent rejoindre au pied des mêmes autels?
@@ -2307,7 +2289,7 @@ ou plus probablement de s'illusionner soi-même?
 
 Cela, j'avais à cœur de le dire, parce que l'immense
 majorité de notre bourgeoisie républicaine, faisant
-parade « anticléricalisme trouve habile de se
+parade d' « anticléricalisme », trouve habile de se
 mettre en règle des deux parts en faisant succéder l'un
 
 à l'autre, dans l'esprit de sa progéniture, l'adoration de
@@ -2335,7 +2317,7 @@ rompre eux-mêmes avec des mœurs de mensonge.
 
 Le progrès humain, quoi que beaucoup puissent
 
-[p. 71] croire, ne saurait résider dans la puissance d'une formule économique et sociale à dégager pour Pappliquer indistinctement aux hommes de toute culture.
+[p. 71] croire, ne saurait résider dans la puissance d'une formule économique et sociale à dégager pour l'appliquer indistinctement aux hommes de toute culture.
 
 L'amélioration de l'humanité est tout entière contenue
 dans cette culture elle-même qui permettra de choisir
@@ -2361,26 +2343,25 @@ leur rêve. L'esprit de leur enseignement s'est envolé
 pour nous laisser un détritus de rites que les simples
 considèrent encore comme le christianisme lui-même.
 
-- L'amour des hommes, la charité, la solidarité sont
+L'amour des hommes, la charité, la solidarité sont
 des moyens. Le but, c'est un peu moins de mal sur la
 terre. Il faut trouver à ces leviers de l'esprit un point
 d'appui plus sûr que l'enfantine promesse des célestes
 séjours. Il faut découvrir de la vérité, sur l'univers et
 sur nous-mêmes, tout ce que nos facultés nous permeltent d'en comprendre. Qu'importent les limites de
 
-Georges Clemenceau, — le Bloc du 18 août 1907
 [p. 72] l'esprit? Savoir qu'on ne sait pas, c'est savoir encore,
 puisque c'est se connaître.
 Nous en sommes au point à cette heure qu'un
-; nombre suffisant d'idées.sont éclaircies pour que les
+nombre suffisant d'idées.sont éclaircies pour que les
 hommes de sincérité puissent régler sur une compréhension positive une conduite rationnelle de leur vie.
 Les premiers chrétiens, pour leur foi, se faisaient
 égorger dans le cirque. Les apôtres de la liberté de
 penser marchaient d'un pas ferme aux bûchers. On
-; n'en demande pas tant, aujourd'hui, de nos librespenseurs. Qu'ils agissent simplement comme ils pensent,
+n'en demande pas tant, aujourd'hui, de nos librespenseurs. Qu'ils agissent simplement comme ils pensent,
 qu'ils osent affronter le préjugé social jusque dans leur
 famille, à l'exemple des premiers qui répudièrent les
-dieux de l'Olympe pour la foi nouvelle. Iln'en faut pas
+dieux de l'Olympe pour la foi nouvelle. Il n'en faut pas
 davantage. Si cette foi n'avait changé que les discours,
 l'Église ne serait pas née, l'Église n'aurait pas pu
 vivre.
@@ -2389,7 +2370,7 @@ Le talent de penser et de dire n'est pas ce qui nous fait
 défaut. C'est d'actes que nous avons besoin pour la
 leçon de caractère. L'homme capable d'agir a la
 satisfaction suprême d'avoir donné tout son effort. Il
-est au-dessus des futiles récompenses humaïnes. Il est
+est au-dessus des futiles récompenses humaines. Il est
 supérieur à la victoire elle-même. L'autre s'arrête à
 moitié chemin et ne peut manquer d'en souffrir. Beaucoup, qui ne sont pas sans fautes, prennent plaisir
 à lui jeter la pierre. J'aime mieux lui crier courage!
@@ -2398,11 +2379,11 @@ A eue
 à FRA
 Lu ANA DATA MARS,
 
-[p. 74] À Dans ce débat poursuivi pour et contre la liberté de
+[p. 74] Dans ce débat poursuivi pour et contre la liberté de
 l'enseignement, les sénateurs n'avaient pas oublié, mais
 le public ne s'est pas assez rappelé que M. Lintilhac,
 
-: ancien professeur de l'Université, aujourd'hui sénateur, avait occupé une situation politique personnelle
+ancien professeur de l'Université, aujourd'hui sénateur, avait occupé une situation politique personnelle
 importante auprès de M. Leygues, c'est-à-dire auprès
 du ministre sous qui furent commis les attentats les
 plus graves aux libertés du personnel enseignant. Nos
@@ -2436,7 +2417,7 @@ n'en conservait pas moins son ancienne valeur
 propre, intrinsèque, juridique; Hervé pouvait diminuer ;
 son ancien cas ne pouvait pas diminuer; mais tout de
 méme c'est avec un grand contentement intérieur que
-nous avons lu, dans l'article que nous reproduiïsons
+nous avons lu, dans l'article que nous reproduisons
 ci-après, que Hervé revendiquait pour un adversaire
 exactement les libertés communes qu'il avait revendiquées pour lui; on n'attendait pas moins de son bon
 sens, de son sens droit, et d'une certaine rondeur et
@@ -2490,9 +2471,7 @@ intérêts qui m'afflige et m'inquiète tout à la fois.
 
 Cherchez bien, et au fond de toutes les explications
 
-: données pour justifier de pareilles mesures, vous trou-
-
-; verez ce principe réactionnaire et bourgeois: « C'est
+données pour justifier de pareilles mesures, vous trouverez ce principe réactionnaire et bourgeois: « C'est
 l'État qui le paie; l'État a le droit de le chasser s'il fait
 mine de n'être pas de son avis. »
 
@@ -2510,15 +2489,14 @@ Mais du moment qu'il s'agit de l'État-Patron, et qu'ils
 se figurent être pour toujours ou pour longtemps les
 maîtres de cet État-Patron, ils se taisent, ou plutôt ils
 
-Ô applaudissent à ses exécutions brutales.
+applaudissent à ses exécutions brutales.
 
 Sur ce point, comme sur beaucoup d'autres, l''éducation du parti républicain est à refaire de fond en comble; « c'est à nos amis socialistes qu'incombe la tâche de
 rechercher cette mentalité déplorable.
 
 Il faut qu'ils ne se lassent pas de répéter autour d'eux
 
-È qu'un fonctionnaire, neuf fois sur dix, est entré au ser= à
-vice de l'État parce qu'il lui fallait vivre, et qu'il n'est.
+qu'un fonctionnaire, neuf fois sur dix, est entré au service de l'État parce qu'il lui fallait vivre, et qu'il n'est.
 pas libre d'en sortir quand l'État lui déplaît, car le plus
 souvent il mourrait de faim sur les grandes routes: que.
 le fonctionnaire, s'il est payé, est payé pour faire un
@@ -2529,7 +2507,7 @@ aumône; qu'en acceptant d'entrer dans un servie
 n'a pas vendu sa conscience.:
 Le professeur Dimier était payé pour enseigner la
 philosophie à ses élèves. Si sous prétexte de philosophie
-il a enseigné de la théologie; si, dans sa chaire, ila
+il a enseigné de la théologie; si, dans sa chaire, il a
 déformé les doctrines philosophiques qui lui déplaisent,
 le matérialisme ou l'évolutionnisme, par exemple, qu'on
 le frappe; s'il a fait de la politique en classe, qu'on le
@@ -2556,7 +2534,7 @@ monde sera en quelque sorte fonctionnaire. Si nous ne
 voulons pas mériter l'accusation que nous adressent
 
 [p. 80] déjà nos adversaires de rêver un État-caserne, où il
-aura plus de liberté pour personne, c'est à nous, dès
+n'y aura plus de liberté pour personne, c'est à nous, dès
 maintenant, de prouver que nous savons concilier la
 
 qualité de fonctionnaire et la complète liberté individuelle, en dehors du service; c'est à nous de revendiquer pour les fonctionnaires, si ennemis qu'ils soient de
@@ -2614,7 +2592,7 @@ l'Aurore est revenue à cinq centimes le numéro pour
 Paris, la Seine, et le département de Seine-et-Oise; elle
 est restée à dix centimes pour les autres départements.
 
-: Depuis la même date elle paraît à six pages le dimanche”
+Depuis la même date elle paraît à six pages le dimanche”
 et toutes les fois qu'il est nécessaire.
 
 [p. 83] Une parole malheureuse de M. de Pressensé a déchaîné
@@ -2622,14 +2600,14 @@ un orage à la Chambre. Le député de Lyon ne veut point
 de revanche pour l'Alsace-Lorraine, et parce qu'il n'en
 veut point, il n'admet pas que personne puisse sentir
 autrement que lui-même à cet égard. Cet effort de
-penséé est vraiment un peu court, et nul ne doit s'étonner
+pensée est vraiment un peu court, et nul ne doit s'étonner
 des protestations qui sont venues de toutes parts.
 
 Je laisse de côté les nationalistes, dont le jeu ordinaire est de reconquérir les provinces perdues par des
 effets de facile éloquence, et les clérico-modérés qui, ne
 pouvant se hausser au pouvoir par la vertu de leurs
 idées, profitent de toute occasion pour s'offrir aux portefeuilles tant regrettés. Je ne considère que la masse
-des Français dans leurs dispositions à l'égard de l'AIsace-Lorraine. Si M. de Pressensé a cru exprimer leur
+des Français dans leurs dispositions à l'égard de l'Alsace-Lorraine. Si M. de Pressensé a cru exprimer leur
 opinion, il a vraiment commis l'erreur la moins pardon
 
 nable. En cette délicate matière, je m'en tiens, jusqu'à
@@ -2675,7 +2653,9 @@ présente ce qui est, et dire: Le démembrement de la
 France est non existant? Croit-il que le sentiment de la
 dignité personnelle soit moins nécessaire à la collectivité qu'à l'individu? Hommes ou peuples peuvent-ils
 
-[p. 85] vivre sans honneur? La France peut-elle feindre de ne:
+D [p. 85] ABORD, IL FAUT ETRE
+
+vivre sans honneur? La France peut-elle feindre de ne:
 pas entendre les cris d'appel des enfants arrachés de
 ses entrailles? Qui nous respectera, si nous ne nous
 respectons pas d'abord?
@@ -2718,25 +2698,27 @@ plus difficile de le réaliser entre des peuples que tant
 d'intérêts opposés, tant de malentendus séparent. Pourquoi ne pas commencer par chercher la solution des
 difficultés existantes, au lieu de poser de grands priscipes généraux pour ne les point appliquer, comme
 MM. Delcassé et d'Estournelles, qui instituent l'arbitrage, — dont nous disposions déjà avant eux, — pour de
-minuscules questions de justice de paix, etlaissentà
+minuscules questions de justice de paix, et laissent à
 la violence des armes la solution des dissentiments
 périlleux, comme devant. Ministre et député sont très
 fiers de cette belle œuvre et ne perdent aucune occasion
 de se célébrer eux-mêmes. Regardons-les faire la roue,
 pour lamusement de la galerie. Cependant, « tenons
-notre poudre sèche comme dit l'autre.
+notre poudre sèche », comme dit l'autre.
 
 L'Aurore du jeudi 26 novembre publiait La réponse
 de M. Francis de Pressensé:
 
 [p. 87] DOSSIER
 
+UNE RÉPONSE
+
 Nous avons reçu de M. Francis de Pressensé la lettre
 suivante, que nous insérons avec empressement:
 Paris, le 25 novembre 1903
 Mon cher Clemenceau,
 Je peux négliger les attaques plus ou moins violentes
-ou perfides des nationalistes et des crypto-nationalistes À
+ou perfides des nationalistes et des crypto-nationalistes
 à l'occasion de la parole que j'ai prononcée lundi à la;
 Chambre, qui n'était que le raccourci, — naturellement
 brutal, — d'un discours applaudi le vendredi par;
@@ -2751,8 +2733,6 @@ en indiquant d'un mot ce qu'à dix-sept ans, en 1870, j'ai
 fait pendant la guerre, écarté la monstrueuse calomnie:
 - à laquelle se livrent, contre le patriotisme de ceux
 qui ne pensent pas comme eux sur la politique internationale, des hommes dont beaucoup ne prêchent la
-
-Francis de Pressensé
 
 [p. 88] guerre que pour autrui et s'abstiennent avec soin de
 courir le moindre risque pour la patrie. C'est un grossier
@@ -2781,7 +2761,7 @@ perspective d'une revanche dont personne ne veut et;
 que personne n'a jamais voulue. Cette formule dit
 toute ma pensée. Oui, il y a eu en 1870, il y a encore
 une atteinte au droit des peuples: on a disposé, de par
-la force, du sort d'une population; malgré elle. Contre -
+la force, du sort d'une population; malgré elle. Contre
 cet attentat, la conscience proteste, et elle le fait
 d'autant plus efficacement qu'elle répudie toute idée de
 recours aux mêmes moyens et que ce n'est pas au Dieu
@@ -2790,16 +2770,15 @@ pure et simple du droit de l'Alsace-Lorraine sur [p. 89] ellemême, la solution 
 la revanche, ce n'est pas seulement l'idée impie et
 sacrilège que seule une guerre peut réparer ce qu'une
 guerre a fait (et cela seul suflirait à nous enfermer
-éternellement dans un cycle de guerres sans fin, en-:
-gendrées les unes des autres); c'est la notion brutale et
+éternellement dans un cycle de guerres sans fin, engendrées les unes des autres); c'est la notion brutale et
 stupide de la loi du talion appliquée aux relations des
-peuples: Œül pour œil, dent pour dent: tu as répondu
+peuples: Œil pour œil, dent pour dent: tu as répondu
 à Iéna par Sedan, je répondrai à Sedan par un nouvel
 Iéna, — et ainsi de suite. — Je ne crois pas qu'une
 grande démocratie doive attendre des jeux de la force
 et du hasard la réparation des attentats au droit.
 Permettez-moi d'ajouter que la France, dont, notoirement, la force matérielle ne s'accroît pas proportionnellement à celle de l'étranger, a moins encore que toute
-autre nation intérêt à remettre, au mépris de ses princines, la cause de son droit à l'arbitrage des armes. Et
+autre nation intérêt à remettre, au mépris de ses principes, la cause de son droit à l'arbitrage des armes. Et
 cela est si vrai que nul parmi ceux qui invoquent la
 revanche n'a jamais songé, je ne dis pas à en provoquer,
 mais même à en saisir les occasions; chaque fois que la
@@ -2807,25 +2786,23 @@ guerre a surgi à l'horizon, tout le monde a tout fait
 pour en exorciser le spectre. L'alliance russe ellemême, nul ne l'ignore, a été contractée en réalité, non
 pour préparer la revanche, mais pour consolider le
 statu quo et garantir l'uti possidetis.
-Donc, en fait, nul ne veut, nul n'a jamais voulu dela
+Donc, en fait, nul ne veut, nul n'a jamais voulu de la
 revanche, de l'appel aux armes. Mais tout le monde a
 feint de la vouloir. Et cette fiction a eu
-pour conséquence, d'abord de nous engager et de nous retenir -
+pour conséquence, d'abord de nous engager et de nous retenir
 dans la voie des armements à outrance, enfin et surtout
 d'organiser notre politique intérieure et extérieure
 autour d'un mensonge.
 
-: Francis de Pressensé
 [p. 90] C'est en représentant notre armée comme toujours à
 la veille d'entrer en campagne pour réparer les désastres
 de 1870 que l'on a créé l'état d'esprit nationaliste, la
-Ligue des Patriotes et celle de la Patrie française, dé-,
-chaïîné le militarisme, avec le culte de la caste militaire,
+Ligue des Patriotes et celle de la Patrie française, déchaîné le militarisme, avec le culte de la caste militaire,
 le maintien des conseils de guerre, tout le cortège de
 crimes et de folies dont l'Affaire nous a donné
 l'effrayant et écœurant spectacle. C'est ce mensonge qui
 a pesé sur nos affaires étrangères, en faisant accroire à
-: la foule naïve que la Sainte Russie nous apportait la
+la foule naïve que la Sainte Russie nous apportait la
 revanche dans le creux de la main du tsar et que nous
 n'avions donc rien à lui demander et tout à lui donner
 en échange.
@@ -2842,7 +2819,7 @@ est vraiment la forme nécessaire du patriotisme, je me
 couperais la main plutôt que de parler, même vaguement, de désarmement et de paix; je me garderais
 comme d'un crime de combattre le militarisme, sans
 lequel une grande guerre heureuse ne se conçoit même
-pas, et je me rangerais docilement derrière M. Paul …
+pas, et je me rangerais docilement derrière M. Paul
 Déroulède, seul champion logique de la vraie doctrine.
 Il n'est qu'une politique qui me semble inintelligible
 c'est celle de ceux qui, tout en répétant, — en bélant,
@@ -2866,7 +2843,7 @@ L'Aurore du vendredi 27 novembre publiait l'article
 
 suivant de M. Clemenceau:
 
-[p. 92] J'ai avec l'attention qu'elle mérite la réponse de
+[p. 92] J'ai lu avec l'attention qu'elle mérite la réponse de
 Pressensé, Si j'avais mis en doute l'amour du député
 de Lyon pour sa patrie, je lui en exprimerais bien
 volontiers mes regrets. Mais je n'ai rien dit ni insinué;
@@ -2883,13 +2860,12 @@ me demande si la belle protestation de Jaurès est venue
 à ma connaissance. Oui, certes, je reconnais que Jaurès et Pressensé ont protesté formellement. La différence
 entre eux et moi, c'est que, lorsqu'ils ont protesté, ils
 se croient en règle avec eux-mêmes et avec la France,
-et, passant à d'autres sujets de conversation, pré- à
-tendent nous interdire toute préoccupation de rentrer
+et, passant à d'autres sujets de conversation, prétendent nous interdire toute préoccupation de rentrer
 dans notre droit, de notre propre effort, si jamais la!
 chance nous en est offerte par la destinée. C'est à cela
 que, pour ma part, je ne souscrirai jamais.
 
-La protestation de l'impuissance aux abois a tout À
+La protestation de l'impuissance aux abois a tout
 
 [p. 93] justement la valeur d'une parole au vent. La protestation d'un homme ou d'un peuple qui veut survivre à sa
 défaite, — loin d'être l'ultime convulsion d'une défaillance suprême, — doit apparaître comme le premier
@@ -2906,7 +2882,7 @@ que de pacification, et force m'est bien d'accepter une
 
 situation qu'il ne dépend pas de moi de changer.
 Je ne consens pas à affaiblir mon pays. Je prétends,
-: au contraire, accroître sa force militaire, non pas par
+au contraire, accroître sa force militaire, non pas par
 le « militarisme auquel mon contradicteur prétend me
 condamner (car le militarisme des armées de parade
 nous a précisément fait Sedan), mais par un meilleur
@@ -2932,16 +2908,16 @@ prévoir.
 
 Je ne crois pas que Pressensé puisse trouver une
 phrase écrite ou parlée où j'aie prêché « la revanche
-car j'ai toujours pensé qu'il y avait mieux à faire. Cela
+», car j'ai toujours pensé qu'il y avait mieux à faire. Cela
 ne m'a pas empêché d'avoir toujours présente à l'esprit;
 la fatalité d'un retour du droit vaincu. Pressensé n'a
 envisagé que l'hypothèse d'un duel entre l'Allemagne et
-la France. Les questions de politique extérieure lui à
+la France. Les questions de politique extérieure lui
 sont trop familières pour qu'il ne sache pas qu'une solimettre quelque jour en présence des coalitions diversement formées. Ne croit-il donc pas qu'un tel jour,
 dont il ne dépend ni de lui ni de moi de provoquer ou —
 d'arrêter la venue, — doive nous trouver en disposition
 de revendiquer notre droit? Pour moi, je n'hésite pas
-répondre par l'affirmative. Est-il d'avis, au contraire,
+à répondre par l'affirmative. Est-il d'avis, au contraire,
 que notre devoir, alors, sera de nous croiser les bras et
 de laisser se former en Europe une puissance [p. 95] monstrueuse de domination militaire dont nous serons, sans
 avoir même eu l'honneur d'une résistance, les sujets
@@ -2951,8 +2927,7 @@ de son caractère. Et son effort ne fut pas perdu, puisque
 la révolte, dont elle a donné l'exemple jusque dans sa
 décadence, fait partie de ce noble patrimoine d'humanité où nous puisons encore des forces d'impulsion vers
 un avenir meilleur.
-Oui, j'ai eu à souffrir, comme vous dites, du chauvi-
-._. nisme imbécile, et je suis fier, autant que jamais,
+Oui, j'ai eu à souffrir, comme vous dites, du chauvinisme imbécile, et je suis fier, autant que jamais,
 d'avoir mérité ses outrages, et Pressensé, dès demain,
 me trouvera prêt à recommencer. Mais quel homme
 serais-je si des considérations de personnes pouvaient
@@ -2960,10 +2935,10 @@ m'influencer &ans un pareil débat? Il s'agit, non de
 moi, mais de la patrie que je cherche à servir à mon
 rang, dans la conviction que tout effort désintéressé
 lui sera finalement profitable. Ce sentiment est celui de
-. Pressensé, j'en suis sûr. Il croit servir la France mieux!
+Pressensé, j'en suis sûr. Il croit servir la France mieux!
 que moi en subissant avec résignation la violence faite
 au droit, après une protestation pro forma dont il n'entend tirer aucune conséquence. Moi, je dis que le droit
-vaincu n'est jamais vaincu tant qu'il y pour le représenter, des hommes qui ne se résignent pas. Je dis que
+vaincu n'est jamais vaincu tant qu'il y a, pour le représenter, des hommes qui ne se résignent pas. Je dis que
 la paix, voulue de Pressensé, comme de moi-même, ne
 se fonde, pas plus dans l'ordre social que dans l'ordre
 international, sur la violence de l'iniquité. J'ai sollicité
@@ -2976,7 +2951,7 @@ la Bourgogne, l'Ile de France. Il ne m'a pas répondu.
 La Pologne est écrasée, démembrée. Pressensé lui
 permet la protestation résignée, mais qu'elle n'essaye
 pas de revivre! Les Danois arrachés de leur patrie par
-la Prusse pourront se dépenser en protestations éloquentes, non essayer de sereconquérir. Les Arméniens,
+la Prusse pourront se dépenser en protestations éloquentes, non essayer de se reconquérir. Les Arméniens,
 les Macédoniens, — après quelles tueries! — se révoltent contre l'oppresseur, et Pressensé lui-même propose
 que la France vienne à leur secours par une procédure
 diplomatique qu'il dépend de la volonté du sultan de
@@ -2986,15 +2961,14 @@ nous n'aurions qu'à demeurer passivement inertes lorsqu'il s'agit de l'Alsace-L
 Washington combattant pour l'indépendance, nous
 tirerons le canon à Navarin pour la Grèce, la France
 versera son sang pour aider à la délivrance de l'Italie,
-mais s'il n'est question que de deux provinces fran-
-À. çaises, on ne nous permettra point de prévoir que cet
+mais s'il n'est question que de deux provinces françaises, on ne nous permettra point de prévoir que cet
 incident puisse avoir dans l'avenir une répercussion
 militaire. Car il faut que « quelqu'un commence » à se
-résigner, et si, en « commençant nous ne faisons que
+résigner, et si, en « commençant », nous ne faisons que
 nous offrir à de nouvelles violences, nous continuerons
-de donner cours à notre résignation, ornée d'une rhétorique de protestation. Si
+de donner cours à notre résignation, ornée d'une rhétorique de protestation.
 Eh bien, cette politique, je n'en suis pas, je n'en puis
-pas être, parce qu'elle ne me paraît pas pouvoir aboutir …
+pas être, parce qu'elle ne me paraît pas pouvoir aboutir
 à autre chose qu'à l'établissement d'une vaste hégémonie militaire du peuple ou des peuples qui ne se
 
 [p. 97] résigneront pas. Dans le monde où nous vivons, le
@@ -3010,11 +2984,13 @@ fierté.
 L'Aurore du samedi 28 novembre publiait l'article
 suivant de M. Clemenceau
 
-[p. 98] Après la visite du roi d'Angleterre à Paris, le voyage
+[p. 98] LA PAIX
+
+Après la visite du roi d'Angleterre à Paris, le voyage
 des parlementaires anglais achève de révéler un
 notable et très heureux changement dans la disposition des esprits des deux côtés de la Manche. Le banquet du Grand Hôtel, où se sont rencontrés de nombreux membres des deux parlements, — et non des
 moindres, — met le sceau à cette cordiale entente
-des personnes qui doit précéder celle des gouvernements. À
+des personnes qui doit précéder celle des gouvernements.
 Les Français ne voyagent pas et vivent dans le
 dédain de la géographie. C'est un de leurs grands
 défauts, car, dans l'impossibilité de toute comparaison, il leur est aussi difficile de se connaître eux-mêmes
@@ -3027,8 +3003,8 @@ Les Anglais, eux, parcourent toute la terre, visitent
 toutes les mers, tous les continents, et s'installent
 même partout où ils trouvent leur chance. Ils con-"
 naissent certainement la planète mieux qu'aucun autre.
-peuple du monde. Si j'avais besoin d'un renseignement …
-sur la partie la plus ignorée du globe, c'est à Londres …
+peuple du monde. Si j'avais besoin d'un renseignement
+sur la partie la plus ignorée du globe, c'est à Londres
 
 [p. 99] assurément que je l'irais chercher. La France est un
 chemin naturel au départ de tous ces voyageurs. Ils y
@@ -3040,7 +3016,7 @@ supérieur à celui du Français sur l'Angleterre. Et pourtant la différence de
 enclin à croire quelquefois que c'est précisément sur
 l'état d'esprit des Français que les habitants de la
 Grande-Bretagne ont le moins de notions précises. Ils
-viennent en France, soit pour traverser le pays, soit à
+viennent en France, soit pour traverser le pays, soit
 pour se reposer de leurs travaux dans un isolement
 salutaire, soit pour vivre entre eux dans le dessein
 d'échanger des pensées sur notre compte sans se
@@ -3077,19 +3053,18 @@ certainement pas été au-dessous de la réception des
 parlementaires français à Londres. Nous leur avons
 offert le dessus du panier. M. le président du conseil a
 prononcé d'excellentes paroles sur l'arbitrage. M. Berthelot, en un remarquable discours, a formulé la condamnation historique de l'impérialisme, ce qui, dans
-les circonstances actuelles, est fort loin d'être négli-.
-geable. Ce m'est un plaisir tout particulier de citer;
+les circonstances actuelles, est fort loin d'être négligeable. Ce m'est un plaisir tout particulier de citer;
 le passage où se trouve exposée, en un puissant raccourci, la situation européenne:
 
-Messieurs, ‘à
+Messieurs,
 
 L'état de l'Europe est, en vérité, déplorable. Depuis que
 les événements de 1865 à 1870 ont déchaîné de nouveau le
-: vieux droit de la force et de la conquête sur les capitaux
+vieux droit de la force et de la conquête sur les capitaux
 acquis par le travail et, ce qui est plus cruel, sur le sol et
 sur les habitants de différents États, chaque nation s'est
 sentie menacée et chacune s'est armée jusqu'aux dents, sur
-: terre et sur mer, grossissant ses efforts jusqu'à l'épuisement des finances et stérilisant l'énergie de ses jeunes [p. 101] concitoyens, dans la fleur de leur âge et de leur activité, pour
+terre et sur mer, grossissant ses efforts jusqu'à l'épuisement des finances et stérilisant l'énergie de ses jeunes [p. 101] concitoyens, dans la fleur de leur âge et de leur activité, pour
 la consacrer au service militaire. Nous nous sommes mis
 ainsi hors d'état de réaliser ces rapides progrès de richesse
 et de bien-être général que nos frères d'Amérique, exempts:
@@ -3109,7 +3084,7 @@ et elle a conservé en même temps la pratique de ses
 ententes traditionnelles avec l'Allemagne.
 
 Au milieu de cet entrelacement de liaisons diverses par
-leur nature et par leur enchaînement, il devient heureusement bien diflicile à tout gouvernement isolé de provoquer
+leur nature et par leur enchaînement, il devient heureusement bien difficile à tout gouvernement isolé de provoquer
 une grande conflagration. Elle tend à être arrêtée dès l'origine par la menace des contre-coups sur les alliés et amis,
 communs actuellement à l'agresseur et à l'attaqué. L'opinion publique, aujourd'hui si puissante chez les peuples
 civilisés, ne permettrait d'ailleurs que bien difficilement
@@ -3154,9 +3129,9 @@ pratiquer sous la direction de M. Waldeck-Rousseau.
 C'est la politique extérieure de Jules Ferry que Jaurès
 se reproche « de n'avoir pas défendue alors avec assez
 d'énergie. Depuis ce temps, il est devenu socialiste
-; révolutionnaire, et ce n'est pas moi qui m'étonnerai
+révolutionnaire, et ce n'est pas moi qui m'étonnerai
 jamais d'un développement de mentalité qui l'honore.
-Seulement, jecrois apercevoir que si son idéal a changé,
+Seulement, je crois apercevoir que si son idéal a changé,
 sa conception de pratique est demeurée la même. Je ne
 le lui reproche pas davantage, car je sais qu'on ne
 pourra trouver sous ses paroles aucune vue d'intérêt
@@ -3167,27 +3142,26 @@ Il pourra croire, à la vérité, que, consciemment ou
 
 [p. 104] non, j'éprouve quelque ennui à reconnaître mes fautes.
 11 commettra une assez grande méprise si telle est sa
-: pensée. Je vois que pour donner à sa politique une
+pensée. Je vois que pour donner à sa politique une
 unité qui est hors du débat il tient à mettre du socialisme jusque dans sa « modération » de jadis, — semblable par tant de points à sa « Révolution » d'aujourd'hui. Je ne contesterai point là-dessus. Pour moi, je
 serais désolé si quarante ans d'expérience ne m'avaient
-, rien appris. Je n'ai pas changé d'idéal, mais je me
+rien appris. Je n'ai pas changé d'idéal, mais je me
 glorifie d'avoir modifié mes conceptions politiques sur
 un grand nombre de points. Il n'aurait donc nul effort à
 me demander pour obtenir de moi la confession de mes
 erreurs. La seule condition nécessaire est dans l'assentiment de mon intelligence, et l'argumentation de Jaurès est bien loin d'avoir produit ce résultat.:
 Le rapprochement de la France
 et de l'Allemagne
-Le point de départ de l'affaire est discours de
+Le point de départ de l'affaire est un discours de
 M. Massabuau dans lequel ce député nationaliste a loué:
 M. Jules Ferry à la tribune, d'avoir voulu l'alliance
 nels que nous les avons connus, les nationalistes en
 sont venus là, et M. Déroulède lui-même, après avoir.
 mis l'honneur de son « patriotisme » à saccager les;
-brasseries où se débitait la bière allemande, a tranquil- À
-lement ajourné aux ultimes calendes le retour de AI
+brasseries où se débitait la bière allemande, a tranquillement ajourné aux ultimes calendes le retour de AI
 sace-Lorraine à la patrie française, — jadis point central
 et unique raison d'être de son programme d'action.
-: M. Charles Ferry a cru devoir protester contre l'assertion
+M. Charles Ferry a cru devoir protester contre l'assertion
 de M. Massabuau, et affirmer, — ce qui est la vérité, —
 
 [p. 105] que son frère était resté fidèle à l'Alsace-Lorraine française. Or, c'est cette déclaration précisément qui a suscité le curieux commentaire de Jaurès, où je me trouve
@@ -3206,11 +3180,11 @@ de la « revanche ». Comment Jaurès peut-il penser que
 ce soit « un titre d'honneur » pour Jules Ferry d'avoir
 imploré le secours de Bismarck contre la Chine, acte où
 
-. nous vimes une atteinte à la politique de fierté nationale préconisée parnous à l'égard del'empire allemand?
+nous vîmes une atteinte à la politique de fierté nationale préconisée par nous à l'égard del'empire allemand?
 Comment encore peut-il concilier l'allégation que Jules
 Ferry fut exempt d'« arrière-pensée » dans sa politique
 
-. de rapprochement de la France et de l'Allemagne avec
+de rapprochement de la France et de l'Allemagne avec
 cette constatation « qu'il ne s'élevait pas au-dessus de
 la politique de « revanche
 
@@ -3224,17 +3198,17 @@ d'en appeler, car le jugement me paraît, en vérité, trop
 [p. 106] Jaurès, qui reproche à M. Massabuau de n'avoir pas
 le sentiment des nuances, trouve commode, pour exécuter les radicaux de 1885, de ne pas distinguer entre le
 patriotisme pur et simple et« le patriotisme de théâtre
-« les allures fanfaronnes le « chauvinisme aveugle
+« les allures fanfaronnes », le « chauvinisme aveugle
 « les vantardises dangereuses etc., etc. Jules Ferry a
 dit à Jaurès: « Il ne faut pas faire avec l'Allemagne la
 politique du poing dans la poche. » « Et il avait bien raison, ajoute Jaurès, une attitude de mauvaise humeur
-sournoise et de bouderie impuissante était indigne dela
+sournoise et de bouderie impuissante était indigne de la
 France. » Qui donc a jamais demandé rien de pareil au
 gouvernement français? Il est trop facile, vraiment, de
 prêter à ses adversaires, pour les confondre, des sentiments qui ne furent jamais leurs. L'écrivain socialiste
 lui-même pourrait découvrir une notable différence
 entre une « attitude de mauvaise humeur sournoise » et
-le fait d'aller humblement demander l'appui du chancelier de fer pour tenirla Chine en échec afin de pouvoir
+le fait d'aller humblement demander l'appui du chancelier de fer pour tenir la Chine en échec afin de pouvoir
 faire subir aux Tonkinois, par le secours de l'Allemagne, le sort même que nous avions éprouvé des
 Allemands.
 Socialistes de gouvernement et radicaux
@@ -3263,7 +3237,7 @@ Ou bien encore se plaît-il à transposer l'argument de
 son ancienne doctrine modérée au socialisme constructeur qu'il professe actuellement. Quand il nous
 reproche de détruire sans remplacer, (on croirait
 entendre Thiers ou Dufaure), il expliquera sans doute
-: que son blâme vise notre impuissance à nous élever
+que son blâme vise notre impuissance à nous élever
 jusqu'à « l'affirmation socialiste ». Nous avions tort
 contre Jaurès quand il était bourgeois parce que nous
 n'étions pas alors, ce qu'il n'était pas plus que nous:
@@ -3304,34 +3278,34 @@ Millerand avait fait comme ministre que le plus modeste
 radical n'eût pu faire. On ne m'a jamais répondu, et
 pour cause.
 
-Quant à l'accusation produite contre la politique radicale par Jaurès, de conduire « à des mouvements césariens ou au néant je n'y puis voir qu'un retour inconscient à la phraséologie opportuniste qui lui fut chère.
-Comment ceux qui furent maintenus dans l'opposition à
+Quant à l'accusation produite contre la politique radicale par Jaurès, de conduire « à des mouvements césariens ou au néant », je n'y puis voir qu'un retour inconscient à la phraséologie opportuniste qui lui fut chère.
+Comment ceux qui furent maintenus dans l'opposition
 par une entente inconstitutionnelle de la présidence et
 des politiciens opportunistes pourraient-ils être [p. 109] responsables de la situation politique créée apparemment par
-<eux qui occupaient les postes d'action gouvernementale. Dans ce beau raisonnement ce seraient les hommes
+ceux qui occupaient les postes d'action gouvernementale. Dans ce beau raisonnement ce seraient les hommes
 dont on n'a pas voulu suivre les avis qui porteraient le
 poids des réalités politiques qu'ils condamnèrent et
 dont nous subissons les conséquences. L'anarchie des
 esprits qui a produit le réveil du césarisme viendrait,
 non de ce que les républicains au pouvoir se sont cantonnés dans les institutions de la monarchie au lieu de
-revenir à l'organisation dela Révolution française, mais
+revenir à l'organisation de la Révolution française, mais
 de ce que des républicains leur ont signalé le péril
 d'annoncer chaque jour la République et de ne pas la
-Est-ce le socialiste Jaurès sous la plume de qui une
+faire. Est-ce le socialiste Jaurès sous la plume de qui une
 telle argumentation se rencontre? Lui qui veut simplement révolutionner le monde, ne comprend-il pas que
-les « réformes sociales quelles qu'elles soient, ne
+les « réformes sociales », quelles qu'elles soient, ne
 pourront germer et fructifier que dans le bon milieu
 de culture produit par le fonctionnement régulier des
 institutions politiques de justice et de liberté? Ne voit-il
 pas que le désappointement des électeurs, qui attendaient une ère de réformes et ne l'ont pas vue venir, est
 imputable à ceux qui ont refusé lés réformes, non à ceux
 qui les ont demandées? Or, ce désappointement, il n'a
-- pas le droit de l'ignorer, est ce qui a produit le mouvement césarien. Et lorsqu'il essaye de laver ‘ses chers
+pas le droit de l'ignorer, est ce qui a produit le mouvement césarien. Et lorsqu'il essaye de laver ‘ses chers
 opportunistes de la faute qui les condamne, que fait-il
 lui-même sinon de s'employer à maintenir le mal dont
 nous souffrons en détournant le pays des hommes qui
 peuvent ouvrir la voie aux transformations sociales de
-É l'avenir. Que fait-il sinon de nous laisser en proie, d'une
+l'avenir. Que fait-il sinon de nous laisser en proie, d'une
 part, aux politiciens qui refusent de substituer les [p. 110] traditions républicaines aux traditions de la monarchie
 (voir le discours de M. Waldeck-Rousseau sur la nécessité de faire avancer 30 millions aux Chinois par les
 contribuables, — discours approuvé par Jaurès), et
@@ -3344,12 +3318,12 @@ de salut que dans la dictature?
 La politique coloniale et ses conséquences
 
 L'un des grands ressorts de l'opportunisme pour
-détourner le pays des réformes intérieures fut les expébonheur, (1) auxquelles on a voulu donner, par la dénomination de « politique coloniale une apparence de
+détourner le pays des réformes intérieures fut les expébonheur, (1) auxquelles on a voulu donner, par la dénomination de « politique coloniale », une apparence de
 conception d'ensemble. Comment ces entreprises ont
 
-Il n'y a jamais eu aucun plan de politique coloniale. En théo*
+(1) Il n'y a jamais eu aucun plan de politique coloniale. En théo*
 rie, après la guerre, tout le monde était pour « la politique de
-recueillement et ceux-là mêmes qui se laissèrent engager dans
+recueillement », et ceux-là mêmes qui se laissèrent engager dans
 l'aventure tonkinoise ne formulaient pas d'autre doctrine à la tribune.
 
 A propos d'un article de M. de Broglie, dans la Revue des Deux
@@ -3357,9 +3331,9 @@ Mondes, j'écrivais dans le Journal, à la date du 9 juillet 1896:
 
 « A l'heure même où M. Challemel-Lacour déclarait au nom du
 gouvernement que la « concentration de nos forces est la première
-« condition de notre sécurité et « qu'il ne nous est pas permis de
+« condition de notre sécurité », et « qu'il ne nous est pas permis de
 « songer à une conquête du Tonkin qui ne présenterait pas de grandes
-« difficultés, maïs qui serait absolument stérile nous nous lancions
+« difficultés, maïs qui serait absolument stérile », nous nous lancions
 — pour nous arrêter, nul ne peut prévoir où — dans les aventures
 coloniales qui aboutissaient à « disséminer sur des points épars du
 « monde les ressources de toute nature qu'un intérêt supérieurnous
@@ -3411,11 +3385,11 @@ le plus haut contre le droit de tous les Français à la
 patrie française! Jaurès proclamant que Jules Ferry « a
 
 eu le courage de rompre avec le chauvinisme tapageur
-et superficiel quand c'est Jules Ferry lui-même qui a
+et superficiel », quand c'est Jules Ferry lui-même qui a
 été le premier rénovateur du militarisme en donnant aux
 panachards des occasions faciles de se mettre en posture de héros vainqueurs. Jaurès accusant les radicaux
 d'avoir combattu la politique coloniale par des « appels
-chauvins quand il lui sufirait de lire à l'Officiel la discussion dont il parle pour découvrir que c'est contre
+chauvins », quand il lui suffirait de lire à l'Officiel la discussion dont il parle pour découvrir que c'est contre
 nous-mêmes que sévissaient désespérément toutes les
 passions chauvines qu'il met à notre compte!
 
@@ -3440,13 +3414,13 @@ de Waldeck-Rousseau.
 
 cembre 1885) que le peuple français se laissait trop
 
-souvent mener avec des mots et des déclamations de à
+souvent mener avec des mots et des déclamations de
 
-[p. 113] pour dire: « En France l'honneur n'a jamais été un
+[p. 113] PRO D03I0 chauvinisme, M. Spuller m'interrompait superbement pour dire: « En France l'honneur n'a jamais été un
 
 mot. » C'est alors, alors seulement, que réduit à prouver que ma conception de l'honneur national n'était pas
 
-: inférieure à celle de M. Spuller, je me vis obligé de faire
+inférieure à celle de M. Spuller, je me vis obligé de faire
 allusion à la dépêche du livre jaune où M. Jules Ferry
 implorait « le précieux concours » de M. le prince de
 Bismarck.
@@ -3478,12 +3452,12 @@ M. de Bismarck. « Il est un ennemi dangereux, disaisje. Il peut être un ami pl
 [p. 114] avoir rappelé qu'il nous avait montré Tunis au Congrès
 de Berlin pour nous brouiller avec l'Italie et faire sa
 Triplice contre nous, j'ajoutais:
-Peut-être nous a-t-il fait plus de mal dans la paix qué
+Peut-être nous a-t-il fait plus de mal dans la paix que
 dans la guerre. Dans la guerre, il y avait le sentiment de
 la communauté d'efforts pour résister à l'envahisseur;
 après la défaite, le sentiment commun du relèvement par
 le travail, le désintéressement, le sacrifice. La dignité du
-vaincu était intacte parce que le droit demeuraït intact,
+vaincu était intacte parce que le droit demeurait intact,
 grâce aux efforts du parti républicain!
 Dans la paix, l'incertitude de l'avenir, l'instabilité, le
 sentiment que tout l'édifice de la paix dépend d'un caprice
@@ -3500,16 +3474,16 @@ conséquence d'une première faute.
 Voilà le danger de l'abandon de la politique de recueillement. Ah! je reconnais que vous n'avez pas pu faire
 autrement du jour où vous êtes entré dans la politique
 d'action au dehors. Du jour où désertant l'Europe, vous
-vous êtes jeté sur l'Afrique, sur l'Asie, vousétiezcondamné
+vous êtes jeté sur l'Afrique, sur l'Asie, vous étiez condamné
 à subir, en Europe, le concours, la protection auxquels
 vous ne pouviez vous soustraire.
 
-: La « politique coloniale » l'emporta. Le sort en fut
+La « politique coloniale » l'emporta. Le sort en fut
 jeté. Ainsi les grandes réformes urgentes furent
 ajournées, si bien qu'à quinze ans de là elles attendent
 
-toujours. Re.
-La réforme militaire, qui eût changé l'esprit [p. 115] monarchiste et clérical des grands cheïs de l'armée en
+toujours.
+La réforme militaire, qui eût changé l'esprit [p. 115] monarchiste et clérical des grands chefs de l'armée en
 
 appropriant notre instrument de défense à l'organisation républicaine. Je n'ai pas besoin de rappeler que le
 maintien de l'État-Major de la Jésuitière, si remarquablement inférieur à sa tâche en 1870, nous a donné
@@ -3540,8 +3514,6 @@ du monde le plus chargé d'impôts, nous sommes le
 pays du monde où l'impôt est le plus mal réparti, et
 l'organisation financière de la monarchie est énergiquemént défendue par les « républicains de gouvernement ». Cependant, nul n'ignore que nous sommes au
 
-11,
-
 [p. 116] bout de notre capacité contributive et que la continuation du système actuel prépare une catastrophe dont
 on ne saurait mesurer les conséquences.
 
@@ -3566,11 +3538,9 @@ fait?
 
 Peut-être l'argument sentimental ne vous touche:t-il
 pas. Un jour, il émut la Chambre, lorsque ce même:
-Frédéric Passy, qui vient de recevoir le prix Nobel pour À
+Frédéric Passy, qui vient de recevoir le prix Nobel pour
 la propagande de la paix, prit noblement, à la tribune;
 française, la défense de ces Asiatiques sur qui nous;
-
-3,
 
 [p. 117] n'avons d'autre droit que le droit du plus fort. Il rappela aux représentants du peuple conquérant, inventeur
 des « droits de l'homme que ces Jaunes étaient des
@@ -3597,12 +3567,12 @@ Un placement de père de famille! disait Jules Ferry,
 
 (1) Je ne dis rien de l'Algérie qui ne nous a pas coûté jusqu'ici
 moins de cinq milliards. « Nous avons dépensé cinq milliards dans
-notre colonie algérienne disait le Temps, dans son numéro du
+notre colonie algérienne », disait le Temps, dans son numéro du
 30 septembre dernier, et le même journal constatait aussitôt que,
 dans cette colonie payée si cher, l'élément français allait être
 bientôt submergé par l'élément étranger. Le dernier recensement
 
-Dans ces dernières années, le chiffre du Budget colonial a été de
+(1896) donne au premier 258.000 âmes contre 2%. 000 au second. Dans ces dernières années, le chiffre du Budget colonial a été de
 80 millions environ, (81 au budget de 1899), auxquels il faut ajouter
 toujours une dizaine de millions de crédits supplémentaires.
 
@@ -3642,8 +3612,8 @@ Un soldat au Soudan coûte annuellement 1.500 francs, chiffre déjà
 considéré comme formidable. A Madagascar 1.725, chiffre donné
 par M. Le Myre de Vilers dans son dernier rapport.
 
-Notre « succès commercial » à Madagascar est uniquement
-jusqu'ici aux tarifs prohibitionnistes qui ferment purement et à
+(1) Notre « succès commercial » à Madagascar est uniquement
+dû jusqu'ici aux tarifs prohibitionnistes qui ferment purement et
 simplement la porte à la concurrence étrangère. Est-ce un signe
 de force ou de faiblesse de la France, selon Jaurès? de
 
@@ -3651,7 +3621,7 @@ de force ou de faiblesse de la France, selon Jaurès? de
 « revanche ».
 Surtout rien ne pourra abolir, rien ne pourra rayer de
 l'ordre du jour de la France cette question vitale: Voulonsnous être un peuple de guerre ou un peuple de paix? Et la
-: grandeur de notre pays exige-t-elle qu'il retrouve, même
+grandeur de notre pays exige-t-elle qu'il retrouve, même
 par la force, les frontières perdues en 1870? Ou exige-t-elle:
 au contraire qu'il répudie définitivement toute pensée
 d'agression militaire et qu'il propose à l'Europe le désar_mement simultané des nations? Est-ce à la politique de la
@@ -3662,9 +3632,9 @@ ne supprimera.
 C'est en vain que les timides et les prétendus hommes
 d'État croient échapper au problème en réservant l'avenir.
 Écoutez-les: « Non, ils ne veulent pas la guerre; non, ils
-: ne veulent pas de provocations; mais il faut que le pays de:
+ne veulent pas de provocations; mais il faut que le pays de:
 France maintienne ouvertes ses revendications, qu'il se
-tienne prêt à saisir les occasions favorables que lui apportera l'histoire. » Ainsi, ils rusent avec leur propre conseience et avec leur propre pensée. Ainsi, ils essayent de
+tienne prêt à saisir les occasions favorables que lui apportera l'histoire. » Ainsi, ils rusent avec leur propre conscience et avec leur propre pensée. Ainsi, ils essayent de
 se dérober aux responsabilités. Vaine tactique! car cette
 politique d'attente, c'est, au fond, la politique de revanche,
 mais timide et sournoise.
@@ -3672,7 +3642,7 @@ Dire qu'on réserve l'avenir, c'est dire qu'on déclarera la
 guerre à l'Allemagne le jour où les circonstances permettront d'espérer le succès. C'est donc prolonger l'état de paix
 armée et d'universelle défiance. C'est imposer à la France
 et à l'Europe le fardeau des armements continus; c'est
-fournir à Guillaume II et à ses hobereaux le prétexte, ou -
+fournir à Guillaume II et à ses hobereaux le prétexte, ou
 un des prétextes dont ils ont besoin, pour maintenir le
 militarisme prussien contre la démocratie allemande et le
 socialisme allemand. C'est donc assumer toutes les charges
@@ -3684,11 +3654,11 @@ force matérielle et de sa force morale.
 
 .…Ils /les treize membres du conseil supérieur de l'instruction publique qui ont voté contre le retrait d'emploi dans
 
-- laffaire Hervé) ne se sont pas laissé émouvoir en une
+l'affaire Hervé) ne se sont pas laissé émouvoir en une
 question où charlatans et dévots de patriotisme créent si
 aisément des malentendus par l'indignation factice des
 uns, par le préjugé fanatique des autres. En cette question
-de la patrie et de l'armée, doni on veut faire une idée
+de la patrie et de l'armée, dont on veut faire une idée
 réservée, un sanctuaire impénétrable, une enceinte de
 mystère et de terreur dont l'ombre barbare protégerait au
 loin la violence, le meurtre et la ruse, ils ont maintenu les
@@ -3713,16 +3683,14 @@ J'ai cru devoir faire cette longue citation pour ne
 pas m'exposer à trahir la pensée de Jaurès. Puisqu'il
 annonce son intention de donner bientôt à ces grands
 problèmes le plein des développements qu'ils lui
-paraissent comporter, je ne ferai, à son exemple, que -
+paraissent comporter, je ne ferai, à son exemple, que
 prendre position à mon tour, et j'attendrai pour une
-plus complète discussion qu'il nous ait exposé l'en-;
-
-semble de sa thèse.
+plus complète discussion qu'il nous ait exposé l'ensemble de sa thèse.
 
 [p. 121] Je découvre d'abord qu'il s'obstine à confondre les
-simples patriotes français, dont j'ai la prétention A
+simples patriotes français, dont j'ai la prétention
 d'être, avec les sectateurs de « la religion de la
-revanche » dont les « appels chauvins loin d'ajouter
+revanche » dont les « appels chauvins », loin d'ajouter
 à notre force, nous mettent devant l'Europe railleuse
 en attitude de fanfaronnade impuissante. Jaurès m'accordera, je pense, que mon langage n'a jamais prêté à
 cette interprétation. Les chefs du « nationalisme »
@@ -3732,9 +3700,7 @@ conscience, avec leur propre pensée ». Je suis sûr de
 chercher la vérité en parfait désintéressement d'esprit,
 
 mais aussi, je n'en fais point mystère, avec une spéciale appréhension de l'erreur, en une matière où le
-raisonnement fautif peut avoir de si graves consé-
-
-A quences.
+raisonnement fautif peut avoir de si graves conséquences.
 
 Je haïs la guerre d'une haine que je ne crois pas inférieure à celle de Jaurès, mais je crois qu'il ne dépend;
 pas de nous, comme il paraît le croire, de décréter la
@@ -3746,15 +3712,13 @@ Jaurès lui-même en est à féliciter Jules Ferry de l'écrasement des hommes j
 nombre incommensurable de siècles, se transformera
 du jour au lendemain, pour diriger son activité dans
 
-: [p. 122] un sens directement contraire, par la seule raison qu'on.
+[p. 122] un sens directement contraire, par la seule raison qu'on.
 
 lui aura monffé la supériorité de la paix sur la guerre?
 Hélas! le courant d'atavisme, jusqu'à ce jour irréductible, ne peut se remonter par la seule puissance de la
 raison pure. Combien moindre l'effort demandé aux
 anticatholiques pour se séparer de la religion romaine!
-La plupart cependant n'y peuvent réussir. « L'incon-
-
-- scient par sa redoutable inertie, résiste trop longtemps aux efforts de la volonté.
+La plupart cependant n'y peuvent réussir. « L'inconscient par sa redoutable inertie, résiste trop longtemps aux efforts de la volonté.
 
 Il ne peut dépendre de nous, quels que soient
 nos paroles et nos actes, de changer l'état de l'Europe, ni même, — sinon après un temps qui échappe
@@ -3768,16 +3732,16 @@ demande à me rendre compte de toutes les données
 du problème.
 
 Or, j'aperçois d'abord que tout le progrès humain
-s'est fait par un développement de « patries et bien
+s'est fait par un développement de « patries », et bien
 que je puisse concevoir un jour où toutes ces patries se
 fondront, bien que je puisse même souhaiter ardemment la venue de ce jour et vouloir y contribuer dans
 la mesure de mes moyens, il faut être simplement
 aveugle pour croire que les hommes d'aujourd'hui
 
-; s'orientent de ce côté. Jaurès m'épargnera sans doute
+s'orientent de ce côté. Jaurès m'épargnera sans doute
 une démonstration trop facile.
 
-La constatation faite, je considère ma patrie et …
+La constatation faite, je considère ma patrie et
 celles qui l'entourent, et je les juge, dans ce sentiment
 supérieur au nationalisme étroit, que la France est
 
@@ -3794,13 +3758,13 @@ pu conjurer ce malheur, à nos fils frémissant du désir
 de secourir leurs frères sous la botte de l'oppresseur?
 Que répondra Jaurès? Et s'il propose aux Français de
 
-. se résigner chrétiennement, que ne dit-il dès à présent
+se résigner chrétiennement, que ne dit-il dès à présent
 aux Boers de demander l'aman à l'Angleterre, aux
 Polonais de présenter leurs enfants aux fouetteurs de
 Guillaume II, aux Finlandais de s'aplatir sous le talon
 du Tsar, à la faiblesse partout de se rendre à la force
 
-Afin de lui donner tous ses avantages contre moi, je?
+en implorant merci? Afin de lui donner tous ses avantages contre moi, je?
 lui déclare franchement qu'en ce qui me concerne j'ai
 déjà fait la réponse, le jour où conduisant mon fils,
 encore enfant, en Suisse pour lui faire apprendre
@@ -3813,13 +3777,13 @@ J'entends bien que Jaurès alléguera: « En ce cas,
 ceux qui s'acharnent à démontrer que le droit est supérieur à la force brutale, et que nous devons nous mettre,
 pour cette raison, en mesure de le défendre. Si Jaurès
 n'est pas de cet avis, qu'est-ce donc qui l'empêche de
-se rendre à la prédication évangélique de Tolstoiï et de
+se rendre à la prédication évangélique de Tolstoï et de
 commencer par licencier son armée « provisoire » de
 défense? Il sait bien qu'il aboutit, par là aussi, à
 
-: perpétuer la violence, car il ne peut ignorer à quelles
+perpétuer la violence, car il ne peut ignorer à quelles
 larges interprétations se prête le droit de « défense ».
-; Pour moi, qui ne crois mériter aucune des épithètes
+Pour moi, qui ne crois mériter aucune des épithètes
 malsonnantes dont Jaurès accable les Français qui
 n'ont point oublié l'Alsace-Lorraine, j'estime que c'est
 à ceux qui ont fait le mal de le réparer, pour l'œuvre
@@ -3829,21 +3793,20 @@ bien que mon contradicteur. Que n'emploie-t-il son
 leur faire honte de leurs méfaits, au lieu de s'en
 prendre aux victimes pour leur prêcher le renoncement;
 à tout ce qui fait la dignité de l'âme humaine? Il est
-drop contraire à la vérité de nous représenter comme à
-“embusqués, au coin d'un bois, pour guetter « sournoisement » l'innocente Germanie. Depuis 1871,l Allemagne À
+trop contraire à la vérité de nous représenter comme à
+“embusqués, au coin d'un bois, pour guetter « sournoisement » l'innocente Germanie. Depuis 1871,l Allemagne
 a le pied sur nous: ce n'est pas la même chose. En
-dépit de Jaurès, je vis et je mourrai, Français et répu- #1
-blicain socialiste, dans l'espoir de la délivrance.
+dépit de Jaurès, je vis et je mourrai, Français et républicain socialiste, dans l'espoir de la délivrance.
 
 [p. 125] DOSSIERS à
 
 LE BLOC, gazette hebdomadaire rédigée par
 Georges Clemenceau, a paru du 27 janvier 1901, inclus,
-le Bloc à titre de rédacteur-gérant.
+au i5 mars 1902, inclus. M. Georges Clemenceau signait le Bloc à titre de rédacteur-gérant.
 
 Les numéros parusen 1901 portent, outre leur date,
 
-ï la mention: première année, et sont numérotés
+la mention: première année, et sont numérotés
 
 Les numéros parus en 1902 portent, outre leur date,
 
@@ -3861,7 +3824,6 @@ M. Louis Lamaud, qui travaillait au Bloc sous la
 direction de M. Clemenceau, et qui est aujourd'hui
 rédacteur à la nouvelle Aurore, a bien voulu établir
 
-cinquième cahier de la cinquième série
 [p. 126] pour nos cahiers le relevé numérique du Bloc. Il en reste
 à l'heure actuelle:
 
@@ -3869,7 +3831,7 @@ cinquième cahier de la cinquième série
 
 et un certain nombre de numéros pour le réassortiment, de la première année seulement, dont nous
 
-; publions le détail numérique avec le catalogue sommaire.
+publions le détail numérique avec le catalogue sommaire.
 
 Nous nous sommes rendus acquéreurs de ces collections et de ces numéros; nous sommes assurés que les
 unes et les autres ont une grande valeur, et que cette
@@ -3878,7 +3840,7 @@ valeur ne pourra que s'accroître à mesure que les
 collections et que les numéros s'épuiseront; nous les
 mettons en vente au bureau des cahiers aux conditions
 suivantes, qui sont des conditions économiquement
-justes : :
+justes :
 
 Les cinquante premières collections complètes seront
 vendues vingt francs l'une, ce qui, pour soixante
@@ -3894,7 +3856,7 @@ les dix dernières collections complètes, seront vendues
 quarante francs l'une;;:
 
 sous cette réserve qu'au moment où il ne nous
-restera plus de ces collections complètes qu'un nombre à
+restera plus de ces collections complètes qu'un nombre
 
 [p. 127] égal au nombre qui nous restera de collections complètes des cahiers à la même date, ces collections
 complètes du Bloc seront jointes respectivement aux
@@ -3915,7 +3877,7 @@ seront vendues dix francs l'une.
 Aucun numéro de la deuxième année n'est mis en
 vente en dehors des collections.
 
-Les numéros de la première année quiexistent encore
+Les numéros de la première année qui existent encore
 en dehors des collections seront vendus au prix que
 nous marquons au catalogue sommaire.
 
@@ -3925,6 +3887,7 @@ parus; ce catalogue n'avait jamais été établi:
 
 [p. 128] LE BLOC. — Catalogue analytique sommaire des
 articles de tête, et des principaux autres articles.
+PREMIÈRE ANNÉE
 Numéro 4. — Sans date, paru le 27 janvier 1901.
 Une gravure de Steinlen.
 Inventaire. — Évolution de la nation française, plus spécialement étudiée à l'occasion de la crise de l'affaire
@@ -3932,21 +3895,21 @@ Dreyfus. Opposition du droit des hommes à faire leur
 destinée, et de la conception théocratique de gouvernement. L'intérêt supérieur de la République, nouvelle
 raison d'État. Le ministère et la loi d'amnistie: « Je n'ai
 rien contre MM. Waldeck-Rousseau et Millerand que
-é d'avoir trahi leur parole ».
+d'avoir trahi leur parole ».
 Le Jésuite de l'État-Major. — Le rôle du Père Du Lac dans
 l'Affaire Dreyfus. La collusion Du Lac-Boisdeffre. Entrevue Du Lac-Reinach. La collusion Du Lac-WaldeckRousseau.
 en dehors des collections, 140 exemplaires, dont les
 cent premiers o franc 50, les vingt suivants o franc 80,:
 les vingt derniers un franc.
+Numéro 2. — dimanche 3 février 1901.
 Toute la liberté. — Critique de la loi, présentée par
 M. Waldeck-Rousseau, sur les associations. Autorisées ou
-non autorisées, les congrégations se valent: la loi répu-;
-blicaine ne peut les reconnaître. Défense de la liberté.
+non autorisées, les congrégations se valent: la loi républicaine ne peut les reconnaître. Défense de la liberté.
 d'enseignement.
 Encore le Jésuite de l'État-Major.:
 en dehors des collections, 96 exemplaires, dont les
 quatre-vingts premiers o franc 50, les dix suivants
-o franc 80, les six derniers un franc. de
+o franc 80, les six derniers un franc.
 
 [p. 129] es LIEN
 
@@ -3960,6 +3923,8 @@ en dehors des collections, 90 exemplaires, dont les
 soixante premiers o franc 50, les vingt suivants
 
 o franc 80, les dix derniers un franc.
+
+Numéro 4. — dimanche 17 février 1901.
 
 La thèse de Jaurès (Suite à l'article du numéro 2: Toute
 la liberté]. — L'opportunisme des socialistes de gouvernement. Opposition du droit républicain et de l'existence
@@ -3975,6 +3940,8 @@ en dehors des collections, 93 exemplaires, dont les
 soixante premiers O franc 50, les vingt suivants
 
 o franc 80, Les treize derniers un franc.
+
+Numéro 5. — dimanche 24 février 1901.
 
 En vue des élections.— Examen de la situation politique,
 en vue des élections législatives du printemps 1902. Le
@@ -4041,19 +4008,21 @@ en dehors des collections, 20 exemplaires, un franc
 La Révolution en Russie. — Opposition du Tsarisme et
 de la nation russe.
 Toujours la liberté. — A René Viviani. Le discours du
-« Bloc lors de l'interdiction de Thermidor, aux Français. Conciliation de la théorie du « Bloc » et de la liberté
+« Bloc », lors de l'interdiction de Thermidor, aux Français. Conciliation de la théorie du « Bloc » et de la liberté
 de l'enseignement.
 Le coup de la fin (le Jésuite de l'État-Major). — Confirmation de M. Joseph Reinach.
 en dehors des collections, 13 exemplaires, un franc
 
-[p. 132] Une proposition d'arbitrage. — La tentative de M. Thomas Barclay: un traité d'arbitrage franco-anglais. L'impérialisme universel. La paix, intérêt commun des
+l'un. [p. 132] Numéro 11. — dimanche 7 avril 1901.
+
+Une proposition d'arbitrage. — La tentative de M. Thomas Barclay: un traité d'arbitrage franco-anglais. L'impérialisme universel. La paix, intérêt commun des
 peuples.
 Le menteur confondu: la maison de tolérance des Jésuites
 de Shanghaï; confirmation par un témoin.
 en dehors des collections, 22 exemplaires, un franc
 Sous-marins. — Historique des bateaux sous-marins. Ce
 que coûtent les gros cuirassés, chers à M. de Lanessan.
-- Les gaspillages de la marine.
+Les gaspillages de la marine.
 en dehors des collections, 16 exemplaires, un franc'
 France et Russie. — Le voyage en Russie de M. Delcassé.
 Qu''y va-t-il faire? Le nationalisme russe. La question de
@@ -4061,12 +4030,16 @@ la Mandchourie.
 en dehors des collections, ce numéro est complètement
 épuisé.
 
+Numéro 14. — dimanche 28 avril 1901.
+
 Le Prix du Transvaal.— Le sang: 60.000 soldats tués.
 ; L'or: 275.000.000 d'impôts nouveaux. La diminution
-morale: importance réelle, quoique généralement méconnue, de ce facteur; le règne de la force ne sera pas éternel. :
+morale: importance réelle, quoique généralement méconnue, de ce facteur; le règne de la force ne sera pas éternel.
 en dehors des collections, 20 exemplaires, un franc
 
-[p. 133] L'Ère des difficultés en Chine. — La Chine prisonnière
+[p. 133] Numéro 15. — dimanche 5 mai 1901.
+
+L'Ère des difficultés en Chine. — La Chine prisonnière
 ne veut pas lâcher ses vainqueurs. Compétitions d'intérêts européens. Nos démonstrations militaires n'ont pas
 d'action sur l'ensemble du peuple asiatique. Nos diplomaties n'ont pas d'action sur le pouvoir impérial. La
 
@@ -4079,6 +4052,8 @@ du mari assassin.
 en dehors des collections, ce numéro est complètement
 
 épuisé.
+
+Numéro 16. — dimanche 12 mai 1901.
 
 Fin de grève. — La grève de Montceau-les-Mines. Qu'en
 fait, les ouvriers sont ramenés au régime de travail antérieur à la grève: les félicitations de Jaurès ne sont pas
@@ -4101,7 +4076,7 @@ beaucoup des mieux intentionnés restent au-dessous de
 [p. 134] leur tâche. Je crois même que c'est la règle, et je ne
 crains pas de'dire d'une façon générale que tout homme
 est supérieur à son œuvre.
-en dehors des collections, trois exemplaires, deux
+» en dehors des collections, trois exemplaires, deux
 francs l'un.
 La Révolution. — Étude critique sur l'ouvrage de M. Aulard: Histoire politique de la Révolution française (origine et développement de la démocratie et de la République). Par qui fut faite la Révolution: le rôle nul des
 héros; le rôle effectif des comités; le rôle prépondérant
@@ -4109,14 +4084,14 @@ de l'idée.
 Une lettre de Scheurer-Kestnér, adressée à André Lebon, en
 septembre 1897; les premiers doutes; la volonté de savoir
 et d'agir.
-Bjoernson et Larroumet. — Le pangermanisme. L'exelusivisme français.
+Bjoernson et Larroumet. — Le pangermanisme. L'exclusivisme français.
 en dehors des collections, 17 exemplaires, un franc
-l'alliance franco-russe. Emprunts russes. Coquetteries
+Vun. Numéro 19. — dimanche 2 juin 1901. Le voyage de M. Delcassé. — Les « frottements » de l'alliance franco-russe. Emprunts russes. Coquetteries
 russo-allemandes. Quels sont nos avantages
 La pension du Faux-Témoin: Billot et l'affaire Dreyfus;
 singulière attitude du ministère.!
 en dehors des collections, 25 exemplaires, un franc
-Branle-bas d'élections. — La France est-elle un paysqui
+Branle-bas d'élections. — La France est-elle un pays qui
 se gouverne lui-même? Un socialiste de gouvernement:
 
 CARTES) à. …
@@ -4125,13 +4100,13 @@ CARTES) à. …
 L'exclusivisme français: Larroumet, exemple vivant de
 l'erreur de sa thèse.
 en dehors des collections, 26 exemplaires, un franc
-Préparation de congrès. — Comment s'appellera le
+l'un. Numéro 21. — dimanche 16 juin 1901. Préparation de congrès. — Comment s'appellera le
 Congrès radical? A défaut de dénomination, le Congrès
 aura-t-il un programme? À défaut de programme, le:
 Congrès aura-t-il des candidats? La question des fonds
 électoraux. Ne rien faire et laisser dire.
 en dehors des collections, 11 exemplaires, un franc
-Le point de vue chinois. — Reproduction de quatre
+l'un. Numéro 22. — dimanche 23 juin 1901. Le point de vue chinois. — Reproduction de quatre
 lettres de Chinois à Chinois, sur les crimes commis en
 Chine par les armées européennes: ces documents, émanant de M. Alexandre Ular, avaient d'abord paru dans
 Ports la Revue blanche. — Lettre particulière de M. Alexandre
@@ -4142,7 +4117,7 @@ Encore l'exclusivisme français: la thèse de Larroumet.
 en dehors des collections, ce numéro est complètement
 épuisé.
 Magnificence de bourgeoisie. — « Propos de Félix
-Faure par Saint-Simonin, parus dans le Figaro. La
+Faure n, par Saint-Simonin, parus dans le Figaro. La
 
 [p. 136] mentalité d'un tanneur, président de la République.;
 « Moi, Félix Faure ».
@@ -4157,13 +4132,15 @@ noblesse n'a pas de patrie. L'argent non plus. La question du Maroc. Et l'Alsace
 
 Le « contrôle » du Parlement: l'expédition de Chine.
 
-« ouverture du Yun-nam l'emprunt Doumer.
+L' « ouverture du Yun-nam l'emprunt Doumer.
 
 Les deux voix: les dessous du conseil de guerre de Rennes;
 Jouaust et de Bréon.
 en dehors des collections, huit exemplaires, deux
 
 francs l'un.
+
+Numéro 25. — dimanche 14 juillet 1901.
 
 Ce que pensent nos Marocains. — Une question religieuse. « Pourquoi cachez-vous votre société civile, qui
 fait votre force, derrière la société religieuse du temps
@@ -4175,7 +4152,7 @@ réconcilient. Laissez là le dogme et arrivez, les « droits
 « de l'homme » à la main. »
 en dehors des collections, 20 exemplaires, un franc
 
-Voyage en Chine. — La christianisation de la Chine. À
+Voyage en Chine. — La christianisation de la Chine.
 L'intervention officielle des missionnaires dans l'administration de la justice. Protestation des Chinois et révoltes
 en perspective.
 
@@ -4188,7 +4165,7 @@ et à soustraire des pièces des dossiers.
 
 en dehors des collections, 20 exemplaires, un franc
 
-La fête civique des Universités populaires. — Révolution et contre-révolution. L'expérience d'un siècle nous
+l'un. Numéro 27. — dimanche 28 juillet 1901. La fête civique des Universités populaires. — Révolution et contre-révolution. L'expérience d'un siècle nous
 ramène au point de départ de l'Encyclopédie. La réforme
 mentale.
 
@@ -4198,7 +4175,7 @@ Au Louvre: Stupidité des règlements actuels; pour les
 ouvriers d'art.
 en dehors des collections, 22 exemplaires, un franc
 
-La colonisation de l'Église. — Comment les missionnaires s'entendent à manier le soldat français à leur usage,
+l'un. Numéro 28. — dimanche 4 août 1901. La colonisation de l'Église. — Comment les missionnaires s'entendent à manier le soldat français à leur usage,
 et quel but recouvre l'œuvre des prétendues conversions.
 L'expropriation à main armée des indigènes. La religion
 au secours du négoce. Le jésuite Labaste et le Fahavalo.
@@ -4207,6 +4184,8 @@ Le règne de Doumer, en Indo-Chine.
 en dehors des collections, ce numéro est complètement
 
 épuisé.
+
+Numéro 29. — dimanche ii août 1901.
 
 Encore la colonisation de l'Église. — Comment les
 missionnaires obtiennent des concessions de terrains à
@@ -4217,7 +4196,7 @@ manche. — Les sentiments chrétiens du Père Labaste;
 le sabre, instrument de paix religieuse.
 en dehors des collections, 20 exemplaires, un franc
 
-Croire ou savoir. — propos de la première communion
+Van. Numéro 30. — dimanche 18 août 190L. Croire ou savoir. — (A propos de la première communion
 de la fille de M. Jaurès.) Que les conflits d'opinions
 sont représentatifs des conflits d'intérêts. Conciliation
 bourgeoise du cléricalisme et de la laïcité, par la duplicité
@@ -4225,20 +4204,23 @@ de l'enseignement: l'enfant à l'école et à l'église. IL
 faut choisir.
 en dehors des collections 15 exemplaires, un franc
 
-La veillée des armes. — Le « bloc » réactionnaire contre
+l'un. Numéro 31. — dimanche 25 août 1901. La veillée des armes. — Le « bloc » réactionnaire contre
 les républicains divisés. Qu'un nationaliste n'est républicain que par raisons électorales. Il y a plébiscitaire et
 plébiscitaire, mais ça ne fait qu'un.
 en dehors des collections, huit exemplaires, deux
 
 francs l'un.
 
+Numéro 32. — dimanche premier septembre 1901.
+
 La « justice » du sexe fort. — L'affaire Marie Davaillant.
 Les deux morales sexuelles: la vertu de la femme. La
 
-; question de l'enfant. Les problèmes du mariage et l'égalité des sexes.
+question de l'enfant. Les problèmes du mariage et l'égalité des sexes.
 en dehors des collections, 19 exemplaires, un franc
 
-; [p. 139] La visite du Tsar. — Opposition du système tsariste, et
+; [p. 139] Numéro 33. — dimanche 8 septembre 1901.
+La visite du Tsar. — Opposition du système tsariste, et
 du gouvernement démocratique. Comment cette constatation permet aux réactionnaires de tirer de l'alliance
 franco-russe un argument contre l'institution républicaine.
 Des inconvénients pour la France de river sa politique
@@ -4258,8 +4240,7 @@ en dehors des collections, six exemplaires, deux
 
 francs l'un.
 
-Le divorce et l'annulation. — L'Église contre le divorce:
-ladultère lui suflit. Les consultations canoniques des
+Le divorce et l'annulation. — L'Église contre le divorce: l'adultère lui suflit. Les consultations canoniques des
 Pères Farelli-Pourcel; les moyens de faire rentrer les
 divorces laïques dans le cadre des annulations religieuses. Il ne s'agit que de passer à la caisse.
 en dehors des collections, dix exemplaires, deux
@@ -4269,7 +4250,7 @@ francs l'un.
 Bilan. — Après la visite des souverains russes à Compiègne.
 Le prix de l'alliance. Comment les nationalistes n'ont pu
 
-4 obtenir que leur tsar vint à Paris.
+obtenir que leur tsar vint à Paris.
 en dehors des collections, ce numéro est complètement
 
 épuisé.
@@ -4279,7 +4260,7 @@ en dehors des collections, ce numéro est complètement
 possède les droits que l'on est capable de prendre. Les
 inconvénients actuels du vote féminin. — Réponse à
 madame Schmahl. L'organisation moderne du ménage.
-. La femme au foyer.
+La femme au foyer.
 Sous la coupole: Le budget de l'académie; des comptes.
 en dehors des collections, ce numéro est complètement
 épuisé.
@@ -4293,6 +4274,7 @@ A la Comédie. — La victoire de M. Claretie sur ses comédiens. Un acte d'auto
 la suppression du comité de lecture. Mauvaise gestion
 artistique et financière de l'administrateur du Théâtreen dehors des collections, huit exemplaires, deux
 francs l'un.
+Numéro 40. — dimanche 27 octobre 1901.
 Le Peuple-Roi. — Étude critique sur La Vie Publique, de
 M. Émile Fabre, représentée au théâtre de la [p. 141] Renaissance. — L'institution du suffrage universel. Du droit de
 vote à la capacité de s'en servir.
@@ -4301,7 +4283,7 @@ La grève générale.
 
 en dehors des collections, dix exemplaires, deux francs
 
-La Confession de Labori. — Un article de M. Labori,
+l'un. Numéro 41. — dimanche 3 novembre 1901. La Confession de Labori. — Un article de M. Labori,
 dans la Grande Revue: le mal politique et les partis.
 M. Labori et l'affaire Dreyfus. La duplicité du gouvernement de défense républicaine lors du vote de l'amnistie.
 Inutilité d'un nouveau groupement politique: ce ne sont
@@ -4309,7 +4291,7 @@ pas les idées qui nous manquent, mais nous qui manquons
 aux idées. L'homme seul, contre les partis.
 en dehors des collections, 13 exemplaires, un franc
 
-L'incident franco-turc. — L'affaire des quais. L'affaire
+l'un. Numéro 42. — dimanche 10 novembre 1901. L'incident franco-turc. — L'affaire des quais. L'affaire
 Tubini-Lorando. L''occupation de Mitylène. S'il n'eût été
 question que des Arméniens. Pourquoi n'a-t-on pas
 songé à l'arbitrage?
@@ -4317,13 +4299,17 @@ en dehors des collections, huit exemplaires, deux
 
 francs l'un.
 
+Numéro 43. — dimanche 17 novembre 1901.
+
 La politique étrangère de la Grande-Bretagne. — Le
 ballon d'essai de la National Review: rivalité angloallemande; les conditions d'une entente anglo-russe.
 en dehors des collections, ce numéro est complètement
 
 épuisé.
 
-[p. 142] Pourquoi? — Affaires de Turquie: la question arménienne. — Inertie de notre diplomatie à faire respecter
+[p. 142] Numéro 44. — dimanche 24 novembre 1901.
+
+Pourquoi? — Affaires de Turquie: la question arménienne. — Inertie de notre diplomatie à faire respecter
 le traité de Berlin: ainsi le veut l'intérêt de la Russie.
 Le rapport du général Voyron. — Résumé analytique
 de ce document, tenu secret parce qu'il contient certaines vérités que la congrégation ne trouve pas bonnes
@@ -4335,17 +4321,18 @@ Moines et Révolutionnaires. — Comment la défense
 républicaine exporte le cléricalisme. Les responsabilités
 des socialistes de gouvernement. La colonisation de
 l'Église. Un discours de Georges Périn, député de la
-français; l'enseignement de la langue française négligé.
+Haute-Vienne, en 1882: catholiques romains avant d'être français; l'enseignement de la langue française négligé.
 en dehors des collections, dix exemplaires, deux
 francs l'un.
-La République jésuitise. — Les moines de Chineindemnisés par le gonyernement français des « pertes » subies
+Numéro 46. — dimanche 8 décembre 1901.
+La République jésuitise. — Les moines de Chineindemnisés par le gouvernement français des « pertes » subies
 par eux durant l'expédition! La résignation des radicaux: fléchissement général des consciences, à l'approche
 des élections législatives.
 
-. Le chemin de fer du Yun-nam: M. Doumer avait oublié que
-le Yun-nam est territoire chinois. À
+Le chemin de fer du Yun-nam: M. Doumer avait oublié que
+le Yun-nam est territoire chinois.
 en dehors des collections, dix exemplaires, deux
-francs l'un. ,
+francs l'un.
 
 [p. 143] Pro domo. — L'hypothèse d'un rapprochement francoallemand et la question de l'Alsace-Lorraine. Réponse à
 Jaurès. La politique d'expéditions coloniales de Jules
@@ -4356,7 +4343,7 @@ des « patries l'union des peuples: renoncement ou
 réparation ?
 en dehors des collections, 15 exemplaires, un franc
 
-L'art de conserver les abus. — La question Delpech, au
+l'un. Numéro 48. — dimanche 22 décembre 1901. L'art de conserver les abus. — La question Delpech, au
 Sénat, sur les pensions Billot et Saussier. L'armée de la
 
 nation n'est pas l'armée du Roi. Comment le général
@@ -4369,10 +4356,10 @@ en dehors des collections, dix exemplaires, deux
 
 francs l'un.
 
-À la veille des élections. — Professions de foi des candidats: le paradis régner sur la terre. La souveraineté du peuple en action: les élus s'occupent à « durer
+À la veille des élections. — Professions de foi des candidats: le paradis va régner sur la terre. La souveraineté du peuple en action: les élus s'occupent à « durer
 la « curée » opportuniste continue de plus belle, depuis
 que M. Waldeck-Rousseau y a convié les socialistes.
-en dehors des collections, treise exemplaires, deux
+en dehors des collections, treize exemplaires, deux
 
 francs l'un.
 
@@ -4394,17 +4381,20 @@ en dehors des collections, ce numéro est complètement
 
 épuisé.
 
+Numéro 3. — dimanche 19 janvier 1902.
+
 Discours pour la Couronne. — Discours de M. Waldeck-Rousseau. à Saint-Étienne. Que le contentement du
 président du Conseil ne doit pas nécessairement être
 partagé par tous les républicains. Bien parler et bien.
 agir sont deux. Comment les faiblesses et les incohérences de la politique ministérielle facilitent le recrute
-ment nationaliste. — Discours de M. Millerand. Du collec- Le
-tivisme au réformisme; lutte de classes, collaboration …
+ment nationaliste. — Discours de M. Millerand. Du collectivisme au réformisme; lutte de classes, collaboration
 de classes; la politique des « transactions » et l'appétit
 du pouvoir.
-en dehors des collections, ce numéro est complètement. « épuisé. à
+en dehors des collections, ce numéro est complètement. « épuisé.
 
-[p. 145] Jésuites et Jésuitisants. — L'interpellation Guieysse, à la
+[p. 145] Numéro 4. — dimanche 26 janvier 1902.
+
+Jésuites et Jésuitisants. — L'interpellation Guieysse, à la
 Chambre, sur la réintégration du général Geslin de
 Bourgogne. Explication embarrassée du général André.
 La mise au point faite par Pelletan, dans la Dépêche de
@@ -4415,11 +4405,13 @@ du général frappé. Tous les Jésuites n'appartiennent pas
 
 La loi Falloux. — Accord sur l'abrogation. Désaccord sur
 l'institution d'un nouveau régime. La défiance de la
-en dehors des collections, ce numéro est complètement
+liberté. en dehors des collections, ce numéro est complètement
 
 épuisé.
 
-La Crise du « Figaro ». — Un journal de « classe Opinions politiques et rentrées pécuniaires. Le départ de
+Numéro 5. — dimanche 2 février 1902.
+
+La Crise du « Figaro ». — Un journal de « classe ». Opinions politiques et rentrées pécuniaires. Le départ de
 M. Cornély. La défense des « droits des riches ».
 en dehors des collections, ce numéro est complètement
 
@@ -4440,22 +4432,23 @@ en dehors des collections, ce numéro est complètement
 
 [p. 146] Les Prétendants. — Un manifeste électoral du prince
 Victor-Napoléon Bonaparte. Le régime parlementaire »
-d'une part, et ses garanties de liberté; d'autre part, la …
+d'une part, et ses garanties de liberté; d'autre part, la
 concentration réactionnaire sous la direction de Rome.
 Le suffrage universel: difficulté de l'abdication populaire.
 Choses d''Indo-Chine: La brutalité européenne; les mis-W
 sionnaires « chrétiens citations du courrier de M. Félicien Challaye, paru aux Cahiers de la Quinzaine.;
 en dehors des collections, ce numéro est complètement
 épuisé.
+Numéro 8. — samedi 22 février 1902.
 Le traité anglo-japonais. — La diplomatie française
 prise au dépourvu. Hostilité de la Chine et du Japon.
 Les divers points de vue des diverses puissances. Un nouveau facteur de la politique internationale.
 en dehors des collections, ce numéro est complètement
 épuisé.
+Numéro 9. — samedi premier mars 1902.
 La plateforme électorale. — La coalition contre la
 République. « Le bon maître sera le plus fort. » L'Eglise
-unit les forces auparavant divisées. L'équivoque natio:
-liste. Alliances dans l'ombre: Méline et la Patrie Fran:
+unit les forces auparavant divisées. L'équivoque nationaliste. Alliances dans l'ombre: Méline et la Patrie Fran:
 çaise.
 Le service de deux ans. — Rapport de M. Berteaux, sur Île
 budget de la guerre.
@@ -4464,7 +4457,9 @@ extraits de ce document confidentiel.
 en dehors des collections, ce numéro est complète: mer
 épuisé.
 
-[p. 147] Le Socialisme embourgeoisé. — Jugement favorable
+[p. 147] Numéro 10. — samedi 8 mars 1902.
+
+Le Socialisme embourgeoisé. — Jugement favorable
 porté par Millerand sur lui-même. La doctrine opportuniste du socialisme de gouvernement. Changement de
 front devant les électeurs. Le parti socialiste révolutionnaire, et l'autre.
 en dehors des collections, ce numéro est complètement
@@ -4473,7 +4468,7 @@ en dehors des collections, ce numéro est complètement
 
 Le Poincarisme. — Un homme représentatif d'une génération: dissociation de l'intelligence et du caractère; la
 volonté d'être avec les plus forts. Une attitude électorale:
-la critique du ministère, en vue des sympathies nationalistes. Trop d'habileté peut nuire. :
+la critique du ministère, en vue des sympathies nationalistes. Trop d'habileté peut nuire.
 
 Question des sucres. — La conférence internationale de
 Bruxelles. L'abolition des primes.
@@ -4487,7 +4482,9 @@ décembre, l'article suivant de M. Clemenceau, —
 
 article complémentaire au dossier que nous avons commencé des libertés internationales:
 
-[p. 148] Je ne puis que prendre acte avec joie des bonnes
+[p. 148] A PROPOS DE L'ARBITRAGE
+
+Je ne puis que prendre acte avec joie des bonnes
 intentions des non moins bonnes gens qui font campagne en faveur de l'arbitrage. Il ne suffit pas, cependant, d'organiser un tribunal international, de banqueter, de prononcer des discours ou d'écrire des articles
 de journaux pour faire avancer la question d'un seul
 pas.
@@ -4506,7 +4503,9 @@ honneur de palabrer sur la vertu de l'arbitrage. Rien;
 n'est si malheureux que cette négligence, car, aussi
 longtemps que le tribunal international ne disposera
 
-[p. 149] d'aucun moyen de faire exécuter obligatoirement ses
+[p. 149] A PROPOS DE L ARBITRAGE
+
+d'aucun moyen de faire exécuter obligatoirement ses
 
 arrêts, — dans le cas, trop facile à prévoir, de la mauvaise volonté de l'une des parties, — il ne sera rien
 qu'un magnifique décor de tromperie.
@@ -4530,11 +4529,11 @@ l'arbitrage, au lieu de conclure solennellement des conventions qui ne signifien
 feraient bien de s'appliquer à résoudre les difficultés que
 je signale, d'où dépend l'avenir de l'institution de justice
 internationale qu'ils nous recommandent.
-: Dans la Grèce antique l'amphictyonie de Delphes était
+Dans la Grèce antique l'amphictyonie de Delphes était
 un véritable tribunal de La Haye, sans force d'éxécution.
 Il devait assurer la paix. Philippe de Macédoine en fit
 
-[p. 150] sortir « la guerre sacrée qui fut le premier acte de
+[p. 150] sortir « la guerre sacrée », qui fut le premier acte de
 sa domination par la force des armes. Nouveau danger
 à signaler: le cas où la force d'exécution abuserait de
 son pouvoir.
@@ -4545,7 +4544,7 @@ un jour « les États-Unis d'Europe ». Notre devoir, sans
 doute, est, dès à présent, de tout faire pour hâter ce
 progrès. Mais il est bien clair, n'est-ce pas, qu'on
 n'aboutira, en cas de succès, qu'à un simple déplacement de la force, non à la suppression de la violence
-armée. Encore ne serons-nous pas sûrs d'éviter ainsila
+armée. Encore ne serons-nous pas sûrs d'éviter ainsi la
 guerre, comme l'a démontré l'expérience des ÉtatsUnis d'Amérique par l'effroyable déchirement de la
 Sécession. Je n'insiste pas. Quelle distance de nos
 magnifiques espoirs à la plus modeste réalisation de
@@ -4582,8 +4581,7 @@ seul contre le pays entier, il a protesté contre l'œuvre
 odieuse, qu'il a usé ses forces dans une propagande
 obstinée et que c'est lui, plus que tout autre, qui réussit.
 à éveiller les consciences, à porter la lumière dans les
-esprits. Cela, du moins, nous, les siens, nous ne low
-blions pas. Et c'est le même amour de la justice qui,
+esprits. Cela, du moins, nous, les siens, nous ne l'oublions pas. Et c'est le même amour de la justice qui,
 durant toute sa vie, anima mon frère, qui nous fait
 nous révolter de voir oublié ainsi celui qui a donné son
 existence pour libérer les autres, et qui est parti sans
@@ -4626,7 +4624,6 @@ Je ne prévoyais pas que dans un cahier que nous
 voulions réserver presque tout entier au beau discours
 de Clemenceau pour la liberté de l'enseignement, au
 
-cinquième cahier de la cinquième série
 [p. 154] dossier des beaux articles de M. Clemenceau pour la
 liberté de l'enseignement et pour les libertés internationales, au catalogue analytique sommaire du Bloc,
 et à quelques commentaires, je n'attendais pas qu'au
@@ -4637,8 +4634,7 @@ devant qui nous devons incliner la courtoisie même et
 le respect dû aux vivants.
 
 Je me reporte à l'article de M. Clemenceau à qui
-répond M. Fernand Bernard; c'est le grand article inti-.
-tulé des Faux! des Faux! publié dans l'Aurore du
+répond M. Fernand Bernard; c'est le grand article intitulé des Faux! des Faux! publié dans l'Aurore du
 mardi premier décembre, c'est-à-dire dans le premier
 numéro de l'Aurore qui parut sur six pages et qui fut
 vendu un sou à Paris, en Seine, et en Seine-et-Oise;
@@ -4649,12 +4645,11 @@ grand article était aussi le premier article de M. Clemenceau sur la nouvelle d
 note de l'Havas annonçant que le garde des sceaux
 avait saisi la commission instituée au ministère de la
 justice avait été publiée dans les journaux, et en particulier dans l'Aurore, du dimanche 29 novembre;
-Varticle de M. Clemenceau du même dimanche 29 était
-sur l'appel à la conscience humaine du Bureau Socialiste International contre les lynchages des noïrs dans
+l'article de M. Clemenceau du même dimanche 29 était
+sur l'appel à la conscience humaine du Bureau Socialiste International contre les lynchages des noirs dans
 l'Amérique du Nord et portait ensuite le texte de ce
 manifeste: l'article de M. Clemenceau du lendemain
-lundi 30, l'Idée fait son chemin, portait sur la sépara- …
-tion de l'Église et de l'État; l'article du surlendemain »
+lundi 30, l'Idée fait son chemin, portait sur la séparation de l'Église et de l'État; l'article du surlendemain »
 
 [p. 155] mardi premier décembre fut le premier article de
 M. Clemenceau sur le dernier recommencement de
@@ -4685,7 +4680,7 @@ attribuée à Zola; totale. Mon Dieu nous savons tous
 que ce sont les musiques militaires qui gagnent les
 batailles, et que la grosse caisse, en particulier, fait
 
-; plus que l'artillerie pour effondrer les carrés; nous
+plus que l'artillerie pour effondrer les carrés; nous
 savons cela; c'est la croyance commune, universelle,
 et, pour prononcer le mot sacré, c'est la foi démocratique; on l'enseigne des heures innombrables dans les [p. 156] écoles innombrables; cela réussit auprès des élèves, auprès des foules, auprès des troupes, auprès des électeurs ; partout on enseigne à tout venant que le pas de charge, que les tambours et clairons battant et sonnant la charge faisaient la conquête, et le gain des batailles ; mais entre nous enfin, hors de la politique, hors des manifestations scolaires, hors des élections, n'allonsnous pas savoir que toute victoire et que toute bataille, que tout travail réside aux volontés constantes et fidèles des hommes, aux pertinacités des peuples et des races, aux intensités cérébrales, aux longévités volontaires intelligentes ; n'allons - nous pas savoir distinguer de l'éloquence et de ses foudres, de la repré- . sentation, de la manifestation, de la musique et du retentissement, des cymbales et des rangées de tambours la haute et froide maîtrise, l'intelligente et rare volonté, le génie même, car c'est lui; sommes-nous tombés si bas dans la défiguration politique parlementaire que nous ne sachions plus distinguer des Mirabeau et des Danton, des Jaurès et des paroliers, l'ardente et froide volonté géniale d'un Richelieu, d'un Robespierre, et d'un Saint-Just.
 

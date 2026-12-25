@@ -23,7 +23,7 @@ de le connaître par son œuvre.
 Or, au bas de la première page d'un article de
 William Ritter consacré à Boecklin et publié par la
 revue Art et Décoration au mois d'octobre 1897, je lis
-cette note de l'éditeur: « Nous aurions tenu à accompagner cette étude de notre collaborateur de reproduetions plus nombreuses pour donner une idée plus
+cette note de l'éditeur: « Nous aurions tenu à accompagner cette étude de notre collaborateur de reproductions plus nombreuses pour donner une idée plus
 
 complète des œuvres de Boecklin; nous nous sommes
 
@@ -36,7 +36,7 @@ francs pour nous accorder le droit de reproduction des
 
 quelques clichés que nous lui avions demandés. Nous
 
-wen sommes que plus reconnaissants à M. Sarrasin
+n'en sommes que plus reconnaissants à M. Sarrasin
 
 Thurneysen de l'exquise bonne grâce avec laquelle il a
 
@@ -57,16 +57,16 @@ connaître, il faudrait avoir fait plusieurs séjours dans
 la Suisse allemande et en Allemagne. Dire que nous
 les ignorons, c'est répéter sous une autre forme que
 les Français voyagent peu, — vérité de jour en jour
-La reproduction des peintures de Boecklin serait fort
+moins vraie. La reproduction des peintures de Boecklin serait fort
 onéreuse pour les revues d'art, qui s'adressant à un
 public restreint, font déjà péniblement leurs frais. Le
-voyage nécessaire pour voir les peintures même n'est a
+voyage nécessaire pour voir les peintures même n'est
 pas à la portée de toutes les bourses. C'est parmi les
 jeunes gens, curieux de nouveauté, sympathiques à tout
 effort original, assez désintéressés encore pour ne pas +4)
 mesurer leur enthousiasme, que Boecklin eût conquis
-chez nous le plus d'admirateurs. La culture des lettres à
-et des arts, en général, enrichit peu les jeunes gens. Du ee.
+chez nous le plus d'admirateurs. La culture des lettres
+et des arts, en général, enrichit peu les jeunes gens. Du
 moins, comme Burne Jones et tant d'autres, Boecklin
 eût pu venir à eux. Il pouvait envoyer des toiles à nos
 salons annuels, largement ouverts aux étrangers. Il ne
@@ -86,16 +86,16 @@ j'éprouvai personnellement une grande surprise, que
 j'exprimai dans le Mouvement Socialiste (premier
 octobre) de ne voir de toiles de Boecklin, qui appartenait
 par sa vie et parle caractère de son œuvre autant
-l'Allemagne qu'à la Suisse, ni à la section suisse ni
-la section allemande. A qui la faute? Aux organisateurs
+à l'Allemagne qu'à la Suisse, ni à la section suisse ni
+à la section allemande. A qui la faute? Aux organisateurs
 de ces sections ou à Boecklin lui-même? Pas à nous,
 assurément. J'ai grand peur que le peintre n'ait partagé
 à notre égard les sentiments de Bjoernson et, défiant de
-notre ouverture d'esprit, n'ait rien daïgné faire pour
+notre ouverture d'esprit, n'ait rien daigné faire pour
 l''éprouver.
 Telles seraient les circonstances atténuantes si nous
 ne connaissions Boecklin que de nom. Mais ne le connaissons-nous que de nom? Les citations que j'ai déjà
-à faites pourraient en faire douter. En voici d'autres
+faites pourraient en faire douter. En voici d'autres
 Dès le premier mai 1867, dans une Correspondance de
 l'Allemagne (Gazette des Beaux-Arts, première période,
 compte d'une visite à la galerie du comte Schack, citait
@@ -107,32 +107,30 @@ et résumait son impression en ces termes: « Parfois
 étaient loin de rendre justice au génie de leur compatriote. En 1893 (avril et juillet) la Gazette des Beaux-
 Arts publie une étude assez étendue sur sa vie et son
 œuvre. Elle est signée Fr.-H. Meissner et accompagnée
-de cinq reproductions ({'Ile de la Mort — Idylle Marine
+de cinq reproductions (l'Ile de la Mort — Idylle Marine
 — Sirènes et Tritons — Pécheurs de Sirènes — Jour
 de Printemps). Or, il n'est pas dans les habitudes de la
 Gazette des Beaux-Arts de publier des monographies
 d'artistes vivants. Elle laisse d'ordinaire ce soin à la
 Revue de l'Art ancien et moderne — qui, moins prudente,
 se fait chaque mois autant d'ennemis que d'amis, — et
-ne l'assume que par exception, pour consacrer une noto- à
-riété et faire une véritable manifestation sur un nom.
-Vers la fin de l'année 1895, les Bâlois eélébraient dans
+ne l'assume que par exception, pour consacrer une notoriété et faire une véritable manifestation sur un nom.
+Vers la fin de l'année 1895, les Bâlois célébraient dans
 leur ville le jubilé de Boecklin. Plus d'un Français fit
 alors le voyage de Bâle. Les autres purent lire, sur le
 maître dont on fêtait le soixante-dixième anniversaire
 dans les Débats (14 octobre 1897 — Variétés) une
 correspondance de Philippe Godet; dans le même
-journal (26 octobre}une correspondance et (2 novembre)
+journal (26 octobre) une correspondance et (2 novembre)
 une causerie artistique très pénétrante d'André Michel,
 — j'en ai cité quelques lignes dans le Temps
 (3 novembre) un article de Thiébault Sisson; dans la
 revue l'Art Décoratif (octobre) l'étude de Will-Ritter à
 laquelle j'ai déjà fait allusion, — les trois reproductions
-qui l'accompagnaiïent étaient: la Fuite en Égypte,
+qui l'accompagnaient étaient: la Fuite en Égypte,
 David, les Pèlerins d'Emmaüs dans la Nouvelle.
 Revue des pages aussi enthousiastes que prétentieuses
-de Robert de Montesquiou. Le marquis de la Maze-.
-lière, étudiant d'une façon rapide la Peinture allemande
+de Robert de Montesquiou. Le marquis de la Mazelière, étudiant d'une façon rapide la Peinture allemande
 
 [p. 15] contemporaine (Revue de Paris — 15 mars 1900) consacre
 cinq pages sur vingt-sept à Boecklin. Enfin, depuis un
@@ -155,36 +153,34 @@ Pour Boecklin, il y a quinze ans que j'en entends parler
 
 - et je n'ai même jamais eu l'impression de le découvrir
 comme cela a pu m'arriver pour d'autres peintres très
-connus: Lenbach, par exemple. Bæœcklin me semblait
+connus: Lenbach, par exemple. Bœcklin me semblait
 toujours un nom de 1840. J'admire son imagination.
-Reste à savoir si le plus grand peintre allemand est -
-
-- nécessairement le plus grand peintre de l'Europe... »
+Reste à savoir si le plus grand peintre allemand est
+nécessairement le plus grand peintre de l'Europe... »
 
 Je sais bien que la plupart des articles que j'ai cités
-paraissent donner raison à Bjoernson en qu'ils commencent à peu près par ces mots: « Vous ne connaissez
+paraissent donner raison à Bjoernson en ce qu'ils commencent à peu près par ces mots: « Vous ne connaissez
 pas Boecklin; je vais vous dire qui il est ». Mais il ne
-faut peut-être pas exagérer l'importance de cette déclaration d'auteur heureux d'apporter une révélation et -
+faut peut-être pas exagérer l'importance de cette déclaration d'auteur heureux d'apporter une révélation et
 d'entrer en pays neuf. De plus, la remarque qu'elle
 
 [p. 16] accuse, loin de se fortifier par la répétition, perd une
 chance de vérité à chaque fois nouvelle qu'on l'exprime.
 Je sais aussi que ces articles représentent quelques « gouttelettes dans les flots d'encre dépensés chaque
-jour; que les hommes qui les ontécrits, lus ou discutés,
+jour; que les hommes qui les ont écrits, lus ou discutés,
 sont une faible minorité; que le colonel Picquart, fortifiant de son témoignage l'affirmation de Bjoernson, écrit
 que dans le milieu où il a vécu Boecklin est absolument
 ignoré, même de nom, et conte spirituellement comment cette ignorance aurait pu le faire envoyer à l'île du
-Diable. Je ne voudrais pas encourir le reproche de généralisation téméraire que j'adresse moi-même à Bjoernson. 3 À
+Diable. Je ne voudrais pas encourir le reproche de généralisation téméraire que j'adresse moi-même à Bjoernson.
 Mais il me semble que, lorsqu'on veut juger des goûts,
-des connaissances et des ignorances d'un peuple en “2
+des connaissances et des ignorances d'un peuple en
 matière d'art, c'est l'avis des hommes qui s'intéressent
 à l'art qui importe, et qu'il est juste de prendre ses
 exemples parmi ces derniers plutôt que parmi des soldats.
 Boecklin n'est pas inconnu en France. Dirons-nous
 qu'il est méconnu? Serait-ce ne pas le connaître vraiment que mêler des réserves à l'éloge et ne point le
 proclamer, avec Bjoernson, « le plus grand peintre
-penseur » de l'Europe contemporaine? C'est affaire d'ap>
-préciation, de manière de voir. J'excuse un Allemand ou
+penseur » de l'Europe contemporaine? C'est affaire d'appréciation, de manière de voir. J'excuse un Allemand ou
 un Norvégien de préférer ses yeux aux miens. Mais s'il
 insiste, je serai tenté de lui retourner le jugement de
 Bjoernson contre la France. Je me défie de cerappro
@@ -195,7 +191,7 @@ pages des manuels que nos petits grimauds portent dans
 
 [p. 17] leurs cartables en allant à l'école que dans tous les tableaux du plus grand peintre du monde. L'école allemande eût sans doute gagné à compter moins de penseurs et plus de peintres. Puis cette façon de décerner
 le premier prix à Boecklin me paraît mal convenir
-l'appréciation des œuvres d'art. Boecklinest-il plus grand
+à l'appréciation des œuvres d'art. Boecklin est-il plus grand
 que Burne Jones, que Lenbach, que Segantini, que
 Puvis de Chavannes? — Je ne sais. Daumier aussi,
 dont on exposait récemment l'œuvre à l'école des BeauxArts, est très grand. L'est-il plus, l'est-il moins que tel
@@ -206,14 +202,14 @@ pas nommé ce peintre, avec le docteur Max Lehrs « le
 Botticelli du dix-neuvième siècle comme Botticelli est
 le Boecklin du quinzième ». Ils n'ont pas écrit comme
 
-telautre de ses dévots cité par André Michel qu' « ilrésume posthumement en plein dix-neuvième siècle toutes
+tel autre de ses dévots cité par André Michel qu' « il résume posthumement en plein dix-neuvième siècle toutes
 les tendances, les croyances, les rêves, les sciences, les
 lettres, les arts, l'esprit en un mot du Saint-Empire romain germanique ». Mais sans réaliser par la seule
 magie de la peinture un si prodigieux programme, on
 peut encore être un beau génie. Il y a chez Boecklin des
 redites, des fautes de goût: ses paysages idéaux rappellent au début ceux de notre école néo-classique, de
 Valenciennes et de Michallon. Ses allégories ne sont pas
-toujours parfaitement claires et intéressantes. Sa eouleur hurle parfois étrangement. Mais son imagination
+toujours parfaitement claires et intéressantes. Sa couleur hurle parfois étrangement. Mais son imagination
 et sa verve restent incontestées. Ce Germain charmé par
 FItalie a fait une alliance merveilleuse de la poésie allemande et du paganisme antique. Tantôt il s'abandonne
 à une robuste bouffonnerie: des satyres pêchent des
@@ -231,8 +227,8 @@ une joie dont la toile est comme illuminée. Son mérite
 fut bien moins de s'ètre montré un peintre penseur que
 d'avoir trouvé dans les robes des Centaures aux croupes
 luisantes, dans les écailles irisées, dans l'éclat des
-chaïrs roses et les profondeurs glauques de l'eau, dans
-l'agitation tumultueuse des vagues autour des récifs, À
+chairs roses et les profondeurs glauques de l'eau, dans
+l'agitation tumultueuse des vagues autour des récifs,
 des motifs où contenter son amour de la couleur, du
 mouvement, de la vie.
 Au moment où nous mettons sous presse, NOUS recevons de M. Urbain Gohier une rectification. Nous la

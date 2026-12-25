@@ -18,7 +18,7 @@ Son mari voulait partir pour des pays au delà de
 l'Océan, mais il refusait d'emmener Clément. Combien de jours caresserait-elle encore son fils?
 
 — Je n'embrasserai plus en le déshabillant,
-le soir, ses épâules nues, je l'abandonnerai à des
+le soir, ses épaules nues, je l'abandonnerai à des
 mains étrangères, je serai séparée de lui par des
 milliers de lieues. Je ne saurai à aucune minute de
 
@@ -32,7 +32,7 @@ Monte ici que je te voie.
 
 [p. 59] Clément courut vers la maison, les mains en
 avant, la tête rejetée en arrière, levée vers le ciel.
-Son pied heurta une bâche abandonnée dans la cour
+Son pied heurta une bûche abandonnée dans la cour
 — il tomba et sa tête porta sur un pavé. Du sang
 gicla de son front blessé. Nul cri. Il resta sur le
 coup le visage contre les pierres, les bras en couronne autour de sa tête.
@@ -85,7 +85,7 @@ Clément s'est blessé?
 — Clément s'est heurté à une bûche et est tombé.
 
 L'infirme répliqua violemment
-— Si j'y voyais clair la bâche ne m'aurait pas fait
+— Si j'y voyais clair la bûche ne m'aurait pas fait
 tomber.
 
 Ses frères se regardèrent mystérieusement émus.
@@ -127,7 +127,7 @@ Leur père entra. On servit la soupe.
 
 — J'ai vu Brix pour les Schiedam. Ils se méfient tous de moi, tous, tous. Il faudrait vivre pourtant.
 
-— Dieu ne voudra pas —
+Madame Saint Adjutory insinua: — Dieu ne voudra pas —
 
 — Tu me fais rire — avec ton bon Dieu!
 
@@ -139,8 +139,6 @@ Madame Saint Adjutory recommença l'histoire
 de la chute. Son mari avait peu de tendresse pour
 l'aveugle. Pourtant ces paroles brutales la surprirent.
 
-la lumière
-
 [p. 64] Les enfants couchés, madame Saint Adjutory revint près de son mari.
 
 Il était au coin du foyer assis sur une chaise basse,
@@ -150,7 +148,7 @@ le corps replié, la tête au-dessus des charbons morts
 derrière lui, elle essaya de le relever avec ses mains
 passées sur son front.
 
-— Ces braiïses te brûlent. Lève-toi.
+— Ces braises te brûlent. Lève-toi.
 
 Il secoua violemment la tête pour décourager
 l'importune bonté.
@@ -158,7 +156,7 @@ l'importune bonté.
 — Laisse-moi.
 
 Au dehors à des intervalles rythmés par les souffles venus du large, un vieux vapeur amarré au
-quai filait des sons aigre-doux en balançant sa màture où s'accrochaient des flocons de neige.
+quai filait des sons aigre-doux en balançant sa mâture où s'accrochaient des flocons de neige.
 
 — Ces braises te brûlent — lève-toi?
 
@@ -174,7 +172,7 @@ Elle soutint son regard.
 
 — Je ne puis pas abandonner cet enfant!
 
-— Il faut partir. Le vapeur lever l'ancre.
+— Il faut partir. Le vapeur va lever l'ancre.
 
 [p. 65] Entends ses appels vers la haute mer. Nous trouverons la nature plus indulgente ailleurs loin de
 l'Europe impitoyable aux vaincus.
@@ -198,10 +196,8 @@ ils ne mangent pas à leur faim.
 — Qu'importe la misère, et pourquoi te révoltes-tu contre elle? — Ne peux-tu nous aimer
 sans nous vouloir heureux?,
 Il répondit : —
-La misère abime les Êtres et je veux que mes
+La misère abîme les Êtres et je veux que mes
 enfants deviennent de beaux humains.
-
-la lumière bi:
 
 [p. 66] — Tu ferais le sacrifice d'un de tes fils, du plus
 faible, de Celui qui a le plus besoin de notre tendresse!
@@ -263,8 +259,8 @@ Voir des terres, des mers, des cieux nouveaux.
 — Redevenir de vrais humains!
 — La vie divine!
 
-la lumière [p. 68] -
-— Dépenser sa force en liberté, défricher des
+la lumière
+[p. 68] — Dépenser sa force en liberté, défricher des
 bois.
 Madame Saint Adjutory écarta avec ses mains
 ces images tentatrices.
@@ -279,7 +275,7 @@ avec de longues rames qu'ils manœuvraient à deux
 mains. Pour cadencer leur effort, du fond de leur
 gorge, il sortait des sons rauques. Passées les antennes des digues, la barque fut enlevée sur les
 grandes vagues, et quand ses voiles, son mât, sa
-- coque eurent disparu, madame Saint Adjutory vit
+coque eurent disparu, madame Saint Adjutory vit
 une minute encore étinceler la pipe de l'homme qui
 était à la barre. — Au loin la mer passait la navette de ses lames paisibles sous la lumière changeante des phares plantés à l'extrémité de la double
 jetée.
@@ -290,7 +286,7 @@ mer depuis des siècles! Nous sommes d'une race de
 pour nous. Les îles lointaines nous désirent — ne
 l'ivresse de la mer. Elle dit sans énergie:
 — Mais nous ne pouvons pas abandonne
-Clément ! —
+Clément ! — La vie nous y force. —
 Dieu ne nous pardonnerait jamais! — Un
 cri strident s'élança derrière eux. L'homme et la
 femme se retournèrent. L'enfant aveugle, en chemise
@@ -298,13 +294,13 @@ femme se retournèrent. L'enfant aveugle, en chemise
 crucifiées contre la porte.
 
 [p. 71] La ville était une ville de désolation, car elle
-était à l'embouchure d'un grand fleuve qui traversait un pays de houille. Antique résidence des Rois, he:
+était à l'embouchure d'un grand fleuve qui traversait un pays de houille. Antique résidence des Rois,
 elle avait des avenues distinguées par des rangées
 d'arbres en huit allées assez larges pour laisser passer dix cavaliers de front. Les perspectives des allées
 étaient fermées par les façades des palais — simples,
 maisons de briques noircies qui reflétaient l'unique
 étage de leurs immenses façades toutes droites,
-dans des viviers d'eau bourbeuse, que sillonnaïent
+dans des viviers d'eau bourbeuse, que sillonnaient
 des cygnes en tout semblables à ceux qui ramaient
 aux temps lointains où vivaient les premiers hôtes
 de ces royales demeures. Des parcs derrière des
@@ -319,7 +315,6 @@ France venaient en carrosse — les rois d'Angleterre frétaient des galères. P
 chiens et ses maîtresses, le duc Charles XIII de Saxe
 ruiné avait vendu sa couronne. Et tout le tapage
 
-la lumière
 [p. 72] d'amour était éteint — la poussière des carrosses
 tombée — le sillage des barques effacé — les joueurs
 et les sensuels pourris. Le noir mineur embrassait
@@ -339,7 +334,7 @@ Ils attendaient au bord du quai, enveloppés dans
 le ronflement des machines sous pression, devant
 les navires tout neufs, tout blancs, leurs quilles
 
-- peintes en rouge jusqu'à la ligne de flottaison. Leurs
+peintes en rouge jusqu'à la ligne de flottaison. Leurs
 visages n'exprimaient aucune émotion. Ils étaient
 venus de loin s'embarquer dans ce port étranger
 ils n'avaient plus le regret du départ, et comme ils
@@ -367,14 +362,13 @@ nommée parce que de temps immémorial sur les
 dalles de ses degrés ceux qui restent envoient à
 ceux qui partent l'adieu lamentable des mouchoirs.
 
-Le Timor passa à vingt mètres du môle. Ma-
-dame Saint Adjutory élargit vers son fils un immense baiser. Clément y répondit avec ses deux
+Le Timor passa à vingt mètres du môle. Madame Saint Adjutory élargit vers son fils un immense baiser. Clément y répondit avec ses deux
 mains. Il fut trompé par ses oreilles, son baiser s'en
 alla vers un point de l'Océan où le navire qui emportait sa mère n'était déjà plus.
 [p. 74] la lumière
 Reims et Majorel revinrent par le quai. Chacun
 d'eux tenait une main de Clément dans sa main.
-la naissance de la jetée, ils quittèrent le port et suivirent le long d'un canal une allée d'ormeaux noircis par les pluies récentes. Derrière eux, la houle
+A la naissance de la jetée, ils quittèrent le port et suivirent le long d'un canal une allée d'ormeaux noircis par les pluies récentes. Derrière eux, la houle
 
 d'automne mouvait ses grandes ondes distinguées
 par des silences. La ville était enveloppée par sa
@@ -398,7 +392,7 @@ Ses frères contaient leur voyage. Dans un port
 d'Espagne où le bateau s'était arrêté quelques
 heures, ils avaient vu des arbres qui portaient des
 oranges et sur la plage des matelots qui jouaient
-piquer des couteaux dans le sable entre les doigts -
+à piquer des couteaux dans le sable entre les doigts
 de leurs mains.
 — Sont-ils heureux de voir ces merveilles!
 
@@ -413,7 +407,7 @@ Personne au monde n'aimait la vie comme lui, il
 l'aimait avec sensualité. Il y mordait à pleines
 dents comme dans un fruit mûr et ses lèvres épaisses
 étaient vermeilles du jus de la grappe écrasée.
-passait des journées et des nuits avec des pêcheurs
+Il passait des journées et des nuits avec des pêcheurs
 qu'il accompagnait sur lamer pour la joie d'éprouver
 leur vigueur.
 
@@ -425,8 +419,8 @@ Il avait imposé ses goûts et sa conception aristocratique de la vie à ses ami
 résisté, celui qu'il avait serré longtemps de l'étreinte
 la plus forte: l'abbé Reims.
 
-A Greifswald autrefois ils avaient écouté ensemble un professeur qui enseignaïit à sa manière
-la pensée de Hegel: l'enchaïnement des causes et
+A Greifswald autrefois ils avaient écouté ensemble un professeur qui enseignait à sa manière
+la pensée de Hegel: l'enchaînement des causes et
 des effets dans l'Univers était la raison même. Et
 pourquoi le bonhomme n'aurait-il pas eu cet optimisme? Son gouvernement avait toujours eu pour
 lui les attentions les plus délicates? — Un même [p. 77] sentiment de dégoût pour l'enseignement de ce cuistre
@@ -456,49 +450,46 @@ rien n'est moins libre que ton adhésion à ces
 
 croyances auxquelles tu avais renoncé. Tu sais,
 comme moi, la vanité de ce que les hommes
-Re. appellent Ame et Dieu. Vive la joie de vivre.
-ne — Le temps seulement de régler avec moi.
+appellent Ame et Dieu. Vive la joie de vivre.
+— Le temps seulement de régler avec moi.
 De: quelques pensées. Ne me juge pas. Tu ne le pourrais
-De nouveau la vie les avait réunis au bord d'une
+pas et je ne le puis pas moi-même. De nouveau la vie les avait réunis au bord d'une
 Reims aimait profondément Majorel, Majorel ne
-Ets savait pas s'il aimait Reims ou s'il le haïssait. Il
-LR” entendit un saut sur le plancher.
-‘es 5 Clément au milieu de la chambre délirait. L'en513 trée de Majorel l'éveilla.
+savait pas s'il aimait Reims ou s'il le haïssait. Il
+entendit un saut sur le plancher.
+Clément au milieu de la chambre délirait. L'en513 trée de Majorel l'éveilla.
 Il recula terrifié avec la confuse pensée qu'un
-na. fantôme de son rêve avait pris forme, et le chassait
-ne devant lui, vivant, palpable, invincible.
+fantôme de son rêve avait pris forme, et le chassait
+devant lui, vivant, palpable, invincible.
 Il tomba à genoux demandant grâce.
-— Clément — c'est moi, ton ami — reconnais-
-moi. :
+— Clément — c'est moi, ton ami — reconnais-moi. :
 Clément s'élança vers lui.
-4 4 — Ah oui, maître, c'est vous, des gens horke ribles étaient là, défendez-moi si vous m'aimez.
-SE Majorel prit Clément dans ses bras et pendant
-longtemps, dans la nuit, il le promena en le berEN çant.
+— Ah oui, maître, c'est vous, des gens horribles étaient là, défendez-moi si vous m'aimez.
+Majorel prit Clément dans ses bras et pendant
+longtemps, dans la nuit, il le promena en le berçant.
 
-- Un soir d'hiver, un grand vent battait la ville, AS
+Un soir d'hiver, un grand vent battait la ville,
 la pluie tombait violemment mêlée de neige.
 Clément et l'abbé entendirent le bruit régulier (48
 d'une canne battant les murs.
-— C'est Zachée. Ouvrons-lui la porte qu'il 1188
-C'étaitun vieux mendiant, ami de l'abbé, qui 1:08
+— C'est Zachée. Ouvrons-lui la porte qu'il s'abrite. C'était un vieux mendiant, ami de l'abbé, qui
 vivait sous le porche de son église et qui jouait de
 la clarinette avec son nez. Il portait une tête énorme
-sur des épaules caprines, sa peau avait la blan-
-- cheur des coutures de cicatrices, ses lèvres relevées
+sur des épaules caprines, sa peau avait la blancheur des coutures de cicatrices, ses lèvres relevées
 au-dessus des gencives étaient trop courtes pour.
 s'unir et ses paupières coupées au ras des orbites
 n'essuyaient jamais ses yeux, deux boules de sang 15 »..
-coagulé blasonnées par des raïes noires.
+coagulé blasonnées par des raies noires.
 — Zachée dis-nous ton histoire?
 — Je suis aveugle depuis dix-huit cents ans,:
 pour avoir vu Notre Seigneur. C'est moi qui étais
-monté sur le figuier le jour de son entrée à Jérusalem. Mes yeux trop faibles ne purent supporter ne
+monté sur le figuier le jour de son entrée à Jérusalem. Mes yeux trop faibles ne purent supporter
 l'éclat du fils de Dieu. J'étais dans la lumière, je fus
-précipité dans la nuit. — Je criai vers Lui éperdûment. Il mit sa main sur mon visage et me Me
+précipité dans la nuit. — Je criai vers Lui éperdûment. Il mit sa main sur mon visage et me
 
 demanda : Zachée, quelle chose te blesse ?
 
-Seigneur, vous le savez: guérissez-moi. — Vis mn.
+Seigneur, vous le savez: guérissez-moi. — Vis
 plutôt éternellement et conserve dans la nuit la ne!
 Fes ne
 
@@ -527,14 +518,13 @@ le magicien. ms:
 Demander à la Société nouvelle de librairie et d'édi
 tion, 17.rue Cujas, Paris, le premier roman de Jérôme
 et de Jean Tharaud: le Coltineur débile. un beau volume
-jésus de 116 pages, pour un franc. ee:
+jésus de 116 pages, pour un franc.
 Aussitôt que nous aurons fini de publier la lumière.
 nous en ferons un tirage à part trés restreint, en un
-beau volume jésus à peu près de même épaisseur, à
+beau volume jésus à peu près de même épaisseur,
 pour un franc. Nous prions ceux de nos correspondants
-ni, voudraient nous l'acheter de vouloir bien nous en dE
-avertir. Ajouter o fr. 50 pour les frais d'envoi en pro-
-Le vince et à l'extérieur.
+ni, voudraient nous l'acheter de vouloir bien nous en
+avertir. Ajouter o fr. 50 pour les frais d'envoi en province et à l'extérieur.
 Vient de paraître à la Société nouvelle de librairie et
 d'édition, 17,rue Cujas, Paris. le Procès des Assomplionnistes, réquisiloire du Parquet, exposé et réquisi-
 à loire du Procureur de la République. compte rendu

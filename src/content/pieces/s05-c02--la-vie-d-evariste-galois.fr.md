@@ -82,10 +82,10 @@ ce cahier un vient de paraître constitué par l'intro-
 - duction et par la table détaillée des matières.;
 
 PSS Les cahiers publiaient régulièrement les œuvres et
-les travaux de Bernard-Lasare. Ils avaient publié parME ticulièrement
+les travaux de Bernard-Lazare. Ils avaient publié parME ticulièrement
 BERNARD-LAZARE. — L'Oppression des Juifs dans …
 l'Europe orientale. — Les Juifs en Roumanie, —
-È huitième cahier de la troisième série, un cahier de
+huitième cahier de la troisième série, un cahier de
 
 la vie d'Évariste Galois
 4 paraissant vingt fois par an
@@ -103,8 +103,8 @@ Sur les vies publiées dans les éditions des cahiers
 antérieures à la fondation des cahiers et dans les trois
 premières séries des cahiers, se référer ne
 Sixième cahier de la quatrième série, cahier de courrier, courrier de Paris, inventaire des cahiers, en
-forme de catalogue, un cahier de 52 pages, un franc #8
-. Nous publierons dans un cahier de la cinquième série
+forme de catalogue, un cahier de 52 pages, un franc
+Nous publierons dans un cahier de la cinquième série
 le relevé sommaire des vies, biographies et bibliographies publiées dans les cahiers de la quatrième série.
 
 Les œuvres mathématiques de Galois forment un
@@ -116,7 +116,7 @@ mathématique de France en a donné une édition définitive, précé-
 
 tué en duel. La veille de sa mort, il a écrit
 à son ami Auguste Chevalier une lettre où sont résumées ses principales découvertes, les résultats certains
-qui « étaient depuis un an dans sa tête et où sont
+qui « étaient depuis un an dans sa tête », et où sont
 indiquées, d'un trait, les idées qui fermentaient en lui;
 « … mais je n'ai pas le temps, et mes idées ne sont pas
 
@@ -146,7 +146,7 @@ saisir la portée.
 
 Elles se rapportent aux parties les plus élevées et les
 plus abstraites de l'Algèbre et de l'Analyse; mais la
-pensée y est si profonde qu'elle dépasse le plussouvent
+pensée y est si profonde qu'elle dépasse le plus souvent
 son objet, et les doctrines de Galois ont pénétré dans
 presque toutes les parties des mathématiques, qu'elles
 dominent aujourd'hui.
@@ -157,7 +157,7 @@ veulent regarder dans la science que ses applications
 immédiates: ces applications ne sont possibles que
 parce que nous connaissons mieux le monde au milieu
 duquel nous vivons; seules, les mathématiques peuvent
-mettre dans notre connaissance l'ordre et l'enchaînement; elles ont elles-mêmes un ordre etun enchaînement
+mettre dans notre connaissance l'ordre et l'enchaînement; elles ont elles-mêmes un ordre et un enchaînement
 logique qui leur sont propres, et qu'il faut découvrir en
 ne s'attachant qu'à elles. Ceux qui en sont capables
 
@@ -169,7 +169,7 @@ cet enfant de vingt ans at-il données à la science, qui
 lui doit tant?
 
 FREE La vie que l'on va lire a été publiée pour
-mière fois dans les Annales de l'École normale supérieure, troisième série, tome XIII, 1896; ce tome est
+mière fois dans les Annales de l'École normale supérieure, troisième série, tome XIII, 1896; ce tome est aujourd'hui épuisé en librairie.
 
 Les premiers éléments de cette étude ont été réunis
 au cours de recherches relatives à l'histoire de l'École
@@ -191,14 +191,13 @@ incomplètes aussi, publiées sur Galois dans différents
 recueils, et qui ont fourni jusqu'à présent les éléments
 des articles parus dans les dictionnaires biographiques
 
-[p. 10] à ou encyclopédiques. La plus ancienne et la principale
+[p. 10] ou encyclopédiques. La plus ancienne et la principale
 ‘est celle que son camarade d'école et ami, Auguste
 Chevalier, inséra en novembre 1832 dans la Revue
 encyclopédique d'Hippolyte Carnot et Pierre Leroux.;
 La note est précédée d'un avant-propos, où je crois
 bien reconnaître la main de Pierre Leroux. Quatorze
-ans plus tard, Liouville, en publiant les mémoires iné-:
-dits de Galois, rédigea aussi une notice qui n'ajouta
+ans plus tard, Liouville, en publiant les mémoires inédits de Galois, rédigea aussi une notice qui n'ajouta
 rien à celle de la Revue encyclopédique. En 1848, le
 Magasin pittoresque publia à son tour une courte biographie non signée, mais que M. Ludovic Lalanne (1)
 m'a dit être de Flaugergues, (2) et un portrait fait de
@@ -218,10 +217,9 @@ surtout entendu parler par son frère Léon, qui était en Mathématiques spéci
 (2) Flaugergues, camarade de Galois à Louis-le-Grand, le retrouva
 pendant les derniers mois de 1830 à l'École normale, dont il fut
 mis à la porte comme lui.
-10 -
 
 [p. 11] celles du Bourg-la-Reine, de la Préfecture de la
-Seine, de ïhôpital Cochin, des prisons de la Conciergerie et de Sainte-Pélagie. Malheureusement celles de
+Seine, de l'hôpital Cochin, des prisons de la Conciergerie et de Sainte-Pélagie. Malheureusement celles de
 la Préfecture de police, de la cour et du tribunal de
 Paris, où devaient se trouver des notes intéressantes et
 toute la procédure de ses affaires judiciaires, ont été
@@ -246,7 +244,7 @@ seront livrés au public, on y rencontrera sur Galois, et
 en particulier sur les circonstances dans lesquelles il a
 trouvé la mort, des renseignements nouveaux, propres
 
-faire. à
+à en éclaircir le mystère. Il m'a été impossible de le faire.
 
 [p. 12] Je me suis enfin adressé à la famille de Galois qu'une
 heureuse chance m'a fait retrouver très rapidement.
@@ -259,8 +257,7 @@ directs, tantôt des traditions conservées dans la
 famille depuis soixante-quatre ans que Galois a disparu. De ce côté mon acquisition principale a été celle
 du portrait de Galois fait d'après nature, lorsqu'il
 avait quinze ou seize ans. Je le dois à l'extrême obligeance de sa nièce, madame Guinard, fille de la sœur
-aînée de Galois, madame Chantelot. Qu'il me soit per-;
-mis de lui adresser ici tous mes remerciments, pour le
+aînée de Galois, madame Chantelot. Qu'il me soit permis de lui adresser ici tous mes remerciments, pour le
 zèle avec lequel elle m'a secondé. Je n'en dois pas
 moins à M. et à madame Bénard, au colonel Guinard,
 à M. Gabriel Demante, ancien professeur à la Faculté
@@ -280,7 +277,7 @@ aventures. Je l'ai toujours vu au milieu des choses, des
 gens, des événements, des institutions de son époque;
 un intérêt d'histoire s'ajoutait ainsi pour moi à un
 
-[p. 13] intérêt de biographie. Mon -souhaït essentiel est de
+[p. 13] intérêt de biographie. Mon souhait essentiel est de
 substituer un portrait exact de cet illustre mathématicien aux vagues croquis que l'on en possédait; mais
 j'avoue que ce serait aussi pour moi une vive satisfaction, si l'on jugeait qu'en racontant la vie de Galoïs j'ai
 pu éclairer d'un jour curieux quelques coins de la
@@ -293,8 +290,7 @@ vert et en Saumon et de s'appeler pour le Parisien Villa
 de Bourg-la-Reine, cette maison était naguère encore
 une institution de jeunes gens, dont l'origine remontait
 au delà de la Révolution. Elle avait eu alors pour propriétaire le grand-père d'Évariste, Loin de souffrir de
-la Révolution, le grand-père Galois lui avait dû au con-
-; traire la prospérité de son pensionnat: le Bourg-laReine, devenu le Bourg-l'Égalité, jouissait d'un calme
+la Révolution, le grand-père Galois lui avait dû au contraire la prospérité de son pensionnat: le Bourg-laReine, devenu le Bourg-l'Égalité, jouissait d'un calme
 relatif à petite distance de Paris; la plupart des collèges ou des autres pensionnats, tenus presque tous
 par des prêtres, avaient disparu ou étaient devenus
 suspects: c'étaient autant de circonstances favorables
@@ -306,7 +302,7 @@ issu, Pendant que son fils aîné, oflicier dans la garde
 
 [p. 14] impériale, se battait un peu partout en Europe,
 M. Galois avait cédé sa pension à son cadet, Nicolas-
-Gabriel, et celui-ci, lorsque naquit Evariste, était à
+Gabriel, et celui-ci, lorsque naquit Evariste, était
 devenu depuis un an un véritable fonctionnaire, le chef
 d'une institution de l'Université impériale.
 Nicolas-Gabriel Galois avait alors trente-six ans
@@ -322,12 +318,11 @@ son prédécesseur; mais celui-ci, dans l'intervalle, avait
 été disqualifié par de mauvaises affaires et venait de.
 quitter le pays: M. Galois profita de l'embarras du
 préfet pour lui demander d'être confirmé ou remplacé,
-et, faute d'autre candidat, il fallut le renommer officiellement à la fonction qu'iln'avait pas cessé d'exercer. (1)
+et, faute d'autre candidat, il fallut le renommer officiellement à la fonction qu'il n'avait pas cessé d'exercer. (1)
 Il devait la conserver jusqu'à sa mort, scrupuleux
 observateur, sans aucun doute, du serment de fidélité
 qu'il avait prêté au roi, mais assez fort de l'appui de
-ses administrés pour résister très fermement à l'omni- à
-potence du curé.
+ses administrés pour résister très fermement à l'omnipotence du curé.
 Il avait épousé sous l'empire une jeune fille, Adélaïde-;
 Marie Demante, dont la famille, bien connue à la
 Faculté de droit de Paris, habitait le Bourg-la-Reine,
@@ -352,12 +347,12 @@ sans cesse renouvelées du stoïcisme romain avaient
 pénétré jusqu'au fond l'âme de la jeune fille et lui
 avaient donné une trempe virile; non qu'elle eût cessé
 d'être chrétienne; elle fit au contraire toute sa vie profession de l'être, mais sans aucune nuance de dévotion
-; féminine, rapprochant des textes sacrés ceux de Cicéron et de Sénèque et réduisant presque la religion au
+féminine, rapprochant des textes sacrés ceux de Cicéron et de Sénèque et réduisant presque la religion au
 rôle d'enveloppe des principes de la morale. Avec cela
 une imagination ardente, qui exaltait encore chez elle la
-À force du caractère et donnait à ses vertus, que ce fût le
+force du caractère et donnait à ses vertus, que ce fût le
 sentiment de l'honneur ou le pardon des injures,
-ù quelque chose de passionné. (1)
+quelque chose de passionné. (1)
 (1) La plupart de ces renseignements sur le père et la mère de
 Galois m'ont été fournis par sa famille, notamment par M. Gabriel
 Demante.
@@ -368,7 +363,7 @@ naître pour le bien comprendre lui-même, et il faut
 savoir aussi que, jusqu'à l'âge de douze ans, il n'eut
 pas d'autre maître. Sur cette première partie de sa vie,
 ce qu'on sait de sa mère est à peu près tout ce qu'on
-sait de lui. Comme elle n'est morte qu'en 1872, âgée de à
+sait de lui. Comme elle n'est morte qu'en 1872, âgée de
 84 ans, il m'a été assez facile de rencontrer des personnes qui l'ont bien et longtemps connue: elles ont
 gardé très précis le souvenir de son intelligence restée
 vivace jusqu'au bout, de sa générosité poussée, paraît-il,
@@ -395,8 +390,7 @@ encore dans la mémoire de madame Bénard; je n'ai
 
 [p. 17] pas osé insister pour obtenir de sa complaisance ces
 vers, qui n'ont sans doute aucun autre intérêt que
-celui de souvenirs intimes. Mais ce que madame Bé-
-nard m'a dit très volontiers, c'est, en contraste avec
+celui de souvenirs intimes. Mais ce que madame Bénard m'a dit très volontiers, c'est, en contraste avec
 la gaîté juvénile des années passées au Bourg-laReine, le vide laissé par le départ de Galois, lorsqu'il entra à Louis-le-Grand, et, bientôt après, le
 changement de caractère qui coïncida avec la première éclosion de son génie mathématique et préluda
 aux dernières années de sa vie, si pleines, si agitées,
@@ -412,7 +406,7 @@ Sensible comme il l'était, l'enfant dut éprouver une
 impression singulière, en passant du village natal et de
 la maison paternelle, où la vie était grave et riante à la
 
-, fois, dans cette sombre demeure du vieux Louis-leGrand, toute hérissée de grilles et remuée de passions
+fois, dans cette sombre demeure du vieux Louis-leGrand, toute hérissée de grilles et remuée de passions
 sous son aspect de geôle: passion du travail et des
 triomphes académiques, passion des idées libérales,
 passion des souvenirs de la Révolution et de l'Empire,
@@ -468,7 +462,7 @@ que s'enracinèrent dans son cœur les sentiments qui
 firent la foi de sa vie: il est resté jusqu'à son dernier
 
 jour un Louis-le-Grand de 1824.
-Se Cette crise morale ne ralentit pas d'ailleurs son tras vail: il releva encore son rang dans sa classe, et obtint,
+Cette crise morale ne ralentit pas d'ailleurs son travail: il releva encore son rang dans sa classe, et obtint,
 à la fin de la Troisième, le premier prix de vers latins
 et trois accessits; un accessit de version grecque au
 Concours général le classa parmi les élèves sur lesquels
@@ -476,11 +470,11 @@ le collège devait compter pour l'avenir. C'est en
 Seconde seulement que parurent les premières marques
 de lassitude et de dégoût pour le travail scolaire; il
 n'eut que quatre accessits au lycée. Il avait probablement aussi été mal portant pendant l'année; pour
-4 ménager sa santé et raffermir ses succès, le proviseur
+ménager sa santé et raffermir ses succès, le proviseur
 proposa de lui faire redoubler la Seconde. D'après une
 lettre qu'il écrivit au père de Galois, il pensait surtout
 
-[p. 20] que l'enfant n'avait pas encore le jugement assez mûr, À
+[p. 20] que l'enfant n'avait pas encore le jugement assez mûr,
 et n'estimait pas à leur juste valeur les prix et le Concours général: une nouvelle Seconde lui ouvrirait les
 yeux sur ses véritables intérêts. (1) Je me permets de
 croire que le proviseur ne voyait pas le mal de Galois
@@ -507,7 +501,7 @@ pour profiter de la classe; il fallut, en janvier, céder
 
 (1) Archives du Lycée Louis-le-Grand. — Voir Pièces justificatives,
 
-[p. 21] aux instances du proviseur: Évariste retourna en
+page 83. [p. 21] aux instances du proviseur: Évariste retourna en
 Seconde, dans la division de M. Saint-Marc-Girardin,
 
 et il y retrouva le succès, mais sans se donner aucune
@@ -546,11 +540,9 @@ eut fini, toute la longue série de théorèmes demeura
 fixée dans son esprit, aussi complète et aussi claire
 qu'au bout de deux années d'étude appliquée pour
 
-[p. 22] n'importe quel autre élève. Dans cet ordre de spécula- À
-tions, son intelligence ignora toujours l'effort: d'un
+[p. 22] n'importe quel autre élève. Dans cet ordre de spéculations, son intelligence ignora toujours l'effort: d'un
 coup d'aile, du premier, elle quitta les plaines pour:
-s'élever tout de suite aux sommets. Une note du Maga-:
-sin pittoresque de 1848, qui est probablement de son
+s'élever tout de suite aux sommets. Une note du Magasin pittoresque de 1848, qui est probablement de son
 camarade Flaugergues, (1) nous apprend que les
 livres élémentaires d'algèbre ne satisfirent jamais
 Galois, parce qu'il n'y trouvait pas la marque des
@@ -578,7 +570,7 @@ Au collège ses manières devinrent de plus en plus
 D'après M. Ludovic Lalanne. Le frère de M. Ludovic Lalanne,
 Léon Lalanne, avait été en Mathématiques spéciales avec Galois.
 
-[p. 23] d'étude le trouvait encore « très doux, rempli d'innocence et de bonnes qualités mais ne pouvait s'empêcher de noter en lui quelque chose de singulier; à la
+[p. 23] d'étude le trouvait encore « très doux, rempli d'innocence et de bonnes qualités », mais ne pouvait s'empêcher de noter en lui quelque chose de singulier; à la
 fin du second trimestre, il le juge original et bizarre,
 pas méchant, mais frondeur, singulier, aimant à contrarier et à taquiner ses camarades; les dernières
 notes l'accusent enfin d'avoir quelque chose de caché
@@ -595,7 +587,7 @@ Ce fut bien autre chose l'année suivante. Il entra dans
 la division de Rhétorique de MM. Pierrot et Desforges,
 en même temps que dans la seconde année de Mathématiques préparatoires de M. Vernier. Les notes des
 
-: deux premiers ne sont qu'une suite de lamentations:
+deux premiers ne sont qu'une suite de lamentations:
 « Sa facilité ne parait plus qu'une légende à laquelle on
 cessera bientôt de croire; — il n'y a trace dans les
 devoirs, quand il daigne en faire, que de bizarrerie et
@@ -623,18 +615,18 @@ punitions. »
 
 C'est à cette année que se rapporte l'un des renseignements les plus intéressants donnés, en 1832, par
 Auguste Chevalier, dans la Revue encyclopédique. « A
-seize ans, dit-il, Galoïis commit la même erreur qu'Abel
+seize ans, dit-il, Galois commit la même erreur qu'Abel
 sur la résolution des équations générales du cinquième
 degré. » En présence d'un pareil élève, M. Vernier était
 tout désorienté; en vain il essayait de le retenir, l'autre
-lui échappait, et l'excellent homme lui reprochaït de
+lui échappait, et l'excellent homme lui reprochait de
 plus en plus de compromettre son succès en travaillant
 
 sans méthode; il ne lui donna à la fin de l'année que le
 
 septième accessit. Mais il s'agissait bien de cela pour
 
-Galois: simpleélève de préparatoires, tout seul, il s'était
+Galois: simple élève de préparatoires, tout seul, il s'était
 préparé aux examens de l'École polytechnique, qu'il
 n'aurait dû aborder qu'après une année d'élémentaires
 et une de spéciales, et il osa s'y présenter: il échoua.
@@ -660,14 +652,14 @@ pour elle.
 voulut donc se représenter et, sautant la classe de
 Mathématiques élémentaires, à la rentrée de 1828 il
 
-. entra tout droit dans celle de spéciales.
+entra tout droit dans celle de spéciales.
 
 Cette classe avait alors pour professeur à Louis-leGrand un homme dont le nom est resté en vénération à
 tous ceux qui l'ont approché: M. Richard était justement un esprit capable d'apprécier à sa valeur exacte
 le talent de Galois. Il savait, dit la Notice que
 M. O. Terquem publia sur lui, en 1849, dans les Nouvelles Annales de Mathématiques, il savait s'élever audessus des programmes ofliciels: toujours au courant
 
-. des progrès de la science, auditeur assidu de M. Chasles
+des progrès de la science, auditeur assidu de M. Chasles
 
 [p. 26] à la Faculté, les questions qu'il posait tendaient à
 élargir l'esprit, non à le rétrécir: il devina dans Galois
@@ -684,7 +676,7 @@ assuré, ne se distinguait de celle de Bravais, classée la
 première, que par une tendance à généraliser qui
 n'était déjà plus d'un élève. Aussi bien, les notes trimestrielles de M. Richard sur Galois sont conservées
 dans les archives de Louis-le-Grand: elles sont parfaitement simples: « Cet élève a une supériorité marquée
-.. sur tous ses condisciples; — il ne travaille qu'aux parties supérieures des mathématiques. »
+sur tous ses condisciples; — il ne travaille qu'aux parties supérieures des mathématiques. »
 Pendant cette année, en effet, Galois publia son premier Mémoire, Démonstration d'un théorème sur les
 fractions continues périodiques, dans le cahier du
 premier mars 1829 des Annales de Gergonne. Il fit aussi
@@ -694,7 +686,7 @@ importance sur la théorie des équations. Cauchy se
 chargea de présenter à l'Académie des Sciences un
 extrait de la théorie conçue par le jeune collégien; il
 
-[p. 27] loublia; l'extrait fut perdu pour son auteur qui le
+[p. 27] l'oublia; l'extrait fut perdu pour son auteur qui le
 réclama inutilement au secrétariat de l'Académie; il
 avait été égaré. Le peu d'attention donné par l'Institut
 au premier travail soumis à son jugement par Galois
@@ -707,7 +699,7 @@ classe de physique à suivre et c'était un autre sujet de
 discorde entre l'administration du collège et lui. Celleci ne pouvait prendre son parti de la note « travail
 nul » que le professeur, M. Thillaye, inscrivait régulièrement, à la fin de chaque trimestre, devant le nom
 de Galois elle persistait à juger que c'était là une
-bizarreric voulue, affectée; peut-être même ne se trompait-elle pas tout à fait, et en tout cas ce jugement
+bizarrerie voulue, affectée; peut-être même ne se trompait-elle pas tout à fait, et en tout cas ce jugement
 rendait de plus en plus tendus ses rapports avec lui.
 C'étaient de brusques et perpétuels soubresauts entre
 les périodes d'application où il s'absorbait à fond dans
@@ -718,10 +710,10 @@ son esprit frondeur, où la discipline retombait de tout
 son poids sur ses épaules prêtes à la révolte. Deux
 désastres achevèrent de tout gâter et de lui briser les
 
-- nerfs.
+nerfs.
 
 Sa seconde candidature à l'École polytechnique ne
-fat pas plus heureuse que la première. Il fut refusé à la
+fut pas plus heureuse que la première. Il fut refusé à la
 suite d'un examen demeuré légendaire. Vingt ans
 après, on retrouve un écho de la colère que cet échec
 excita chez tous ceux qui connaissaient Galois, dans
@@ -747,12 +739,12 @@ La lutte entre les libéraux et le clergé avait pris partout une intensité ext
 faussait les ressorts de la vie publique. Un jeune
 prêtre, récemment nommé à la cure du Bourg-laReine, y prit position contre le maire, qui depuis quinze
 ans avait su conserver son indépendance. Il lia partie
-5 avec un adjoint pour supplanter M. Galois: une cabale
+avec un adjoint pour supplanter M. Galois: une cabale
 fut montée, des couplets à la fois bêtes et licencieux
 coururent et furent attribués au maire, calomnie
 d'autant plus perfide qu'un membre même de sa
 famille y était tourné en ridicule. Tant de méchanceté
-, atteignit trop bien son but: la nature bienveillante de
+atteignit trop bien son but: la nature bienveillante de
 M. Galois ne put résister à cette attaque: il fut pris du
 délire de la persécution, et, le 2 juillet 1829, profitant
 d'une absence de sa femme, il s'asphyxia dans [p. 29] l'appartement qu'il avait à Paris, rue Jean-de-Beauvais, à
@@ -773,7 +765,7 @@ profonde. Il haïssait l'injustice d'autant plus énergiquement qu'il s'en croya
 l'enterrement de son père exaspérèrent encore cette
 haine pour tout ce qui était injuste et bas, et en même
 temps sa tendance à voir partout injustice et bassesse.
-. Ce fut en persécuté et en désespéré, comme son père,
+Ce fut en persécuté et en désespéré, comme son père,
 que, à défaut de l'École polytechnique, il se retourna
 vers l'École préparatoire. Il y fut nommé le 25 octobre
 1829, le second d'une liste de cinq élèves destinés à la
@@ -783,7 +775,7 @@ un polytechnicien en exil.
 Pour juger toute la différence qu'il y avait alors entre
 l'École polytechnique et l'École préparatoire, il faut se
 
-D'après les renseignements fournis par différents membres
+(1) D'après les renseignements fournis par différents membres
 de la famille.
 
 [p. 30] rappeler que celle-ci n'existait que depuis trois ans:
@@ -845,12 +837,11 @@ Il le quittait d'autant moins qu'il n'était pas encore
 bachelier, et que, jusqu'à ce qu'il le fût, le règlement
 de l'École l'obligeait à suivre le cours de Philosophie du
 
-[p. 32] collège; il ne pouvait d'ailleurs être admis définiti-;
-vement qu'après avoir pris les grades de bachelier es
+[p. 32] collège; il ne pouvait d'ailleurs être admis définitivement qu'après avoir pris les grades de bachelier es
 lettres et es sciences. Le premier lui donna quelque
 peine; refusé une première fois le 2 décembre, il fut
 reçu le 14, avec des épreuves littéraires mauvaises,
-mais deux érès bien en mathématiques et en physique.
+mais deux très bien en mathématiques et en physique.
 Quinze jours après, MM. Francœur, Hachette et
 Lefébure de Fourcy le reçurent bachelier es sciences,
 avec deux boules blanches et une rouge. (1)
@@ -859,7 +850,7 @@ Les baccalauréats n'étaient pas la seule condition de
 son admission définitive. La première liste de nominations était alors établie d'après le résultat de compositions écrites qui n'étaient pas les mêmes pour toutes
 les Académies; un examen oral de vérification, passé
 à l'École même, permettait aux maîtres de conférences
-d'écarter les jeunes gens qui ne leur paraiïissaient pas
+d'écarter les jeunes gens qui ne leur paraissaient pas
 suffisamment instruits. Cette dernière épreuve, que
 Galois subit au mois de décembre 1829, faillit encore
 mal tourner pour lui. M. Leroy, il est vrai, lui donna
@@ -871,7 +862,7 @@ appliquée. » Mais M. Péclet, qui l'examina sur la physique, se fâcha tout à
 rien. » Jusqu'ici rien d'étonnant, puisque Galois n'avait
 rien fait dans la classe de M. Thillaye; mais, où l'on
 
-Archives de la Faculté des Lettres et de la Faculté des
+(1) Archives de la Faculté des Lettres et de la Faculté des
 Sciences.
 
 [p. 33] ne peut s'empêcher de sourire, c'est quand on voit
@@ -911,7 +902,7 @@ cachait pas son dédain pour ses maîtres, suivait à peine
 leurs conférences, travaillait non pour eux, mais pour
 lui. Ses examens de licence le préoccupaient fort peu,
 et, dans le désordre qui suivit la révolution de Juillet,
-: il les passa sans difficulté, se donnant même le luxe de
+il les passa sans difficulté, se donnant même le luxe de
 
 mieux réussir à l'examen de physique qu'à celui de
 mathématiques. (2) Tout cela n'était rien; son activité
@@ -964,7 +955,7 @@ de républicains à l'École préparatoire; l'opposition
 [p. 36] doctrinaire était presque l'unique maîtresse de ces
 jeunes esprits, et elle n'avait pas prévu la violence.
 Depuis les élections le Globe s'évertuait à deviner les
-péripéties probables de la bataïlle parlementaire, sans
+péripéties probables de la bataille parlementaire, sans
 avoir risqué aucune hypothèse extra-constitutionnelle;
 une fois les Ordonnances rendues, ceux que pouvaient
 arrêter des scrupules de légalité devaient reconnaître
@@ -980,7 +971,7 @@ l'École normale avait rompu toute tradition; aucune
 n'avait eu le temps de s'établir depuis 1826; les élèves
 étaient trop peu nombreux pour se sentir bien hardis,
 et Galois apparaissait à la plupart d'entre eux comme
-un cerveau brülé; déjà fonctionnaire à demi par son
+un cerveau brûlé; déjà fonctionnaire à demi par son
 engagement décennal, chacun sentait son avenir à la
 merci de ses chefs et l'intérêt individuel s'opposait sans
 cesse à la naissance de l'esprit de corps; de temps à
@@ -1035,7 +1026,7 @@ roulait à grand fracas du haut en bas de la montagne
 Sainte-Geneviève et de la rue Saint-Jacques. Il sut que
 le 27 juillet plusieurs élèves avaient proposé à leurs
 camarades de sortir: le 28, il fut dans les études dès
-cinq heures et demie du matin. Son langage indigna Gelois: il voulait que chaque élève s'engageât sur l'honneur à ne pas quitter l'École; Galois refusa, et avec lui,
+cinq heures et demie du matin. Son langage indigna Galois: il voulait que chaque élève s'engageât sur l'honneur à ne pas quitter l'École; Galois refusa, et avec lui,
 son futur cousin Bénard. (1) Alors, au lieu de le leur
 interdire formellement, il exigea d'eux la promesse qu'ils
 ne mettraient pas leur projet à exécution avant le lendemain, et qu'ils ne partiraient pas sans l'avoir averti. Il
@@ -1065,9 +1056,9 @@ Glorieuses, et la liberté ne leur était rendue qu'au moment où ils n'en pouva
 ne sentit avec plus d'amertume que ses échecs à l'École
 polytechnique avaient gâté sa vie: il prit en horreur et
 l'École préparatoire et M. Guigniault. Son esprit rigoureux et passionné interpréta avec malveillance toutes
-les démarches officielles par lesquelles son directeur -
+les démarches officielles par lesquelles son directeur
 accepta les faits accomplis; après la prudence des
-. trois jours, l'ostentation avec laquelle tous les journaux du 30 annoncèrent que M. Guigniault mettait ses
+trois jours, l'ostentation avec laquelle tous les journaux du 30 annoncèrent que M. Guigniault mettait ses
 élèves à la disposition du Gouvernement provisoire le
 fit souffrir comme une odieuse réclame; il vit avec rage
 la mort de Farcy exploitée par des gens qui n'étaient
@@ -1166,8 +1157,7 @@ Méry que du jugement d'hommes parfaitement modérés,
 pareil spectacle. Ainsi Eugène Burnouf, alors maître
 de conférences à l'École normale, et dont l'écœurement
 remplit ses lettres intimes de cette époque: le 16 octobre 1830, il écrivait à Mohl: « Nous avons les doctrinaires au pouvoir, dissertant en long et en large sur
-l'ordre légal, sur les utopies dangereuses, sur les agita-;
-teurs, etc., puis se plaçant très lestement aux gros
+l'ordre légal, sur les utopies dangereuses, sur les agitateurs, etc., puis se plaçant très lestement aux gros
 emplois que les ultras ont laissés vacants, reconstruisant à petit bruit la boutique de Charles X... Le peuple
 est beaucoup plus furieux que lorsqu'il chassait les
 Suisses... Je voudrais bien vous dire que je suis heureux, ou satisfait au moins; je suis profondément
@@ -1182,7 +1172,7 @@ fait prendre mesure d'habits noirs pour solliciter encore.
 Mais, au milieu de tout cela, ne vous désolez pas sur
 le sort de notre ami Cousin. Il a empoigné le Conseil
 royal, qui eût dû sauter avec Charles X... Et Sphynx?
-OMégas! Sphynx est radieux eten même temps sombre,
+OMégas! Sphynx est radieux et en même temps sombre,
 comme un mythe qui se dégage des profondeurs de
 l'intuition pour se réaliser dans l'épopée active. Il faut
 le voir, sabrant les agitateurs, écrasant les folliculaires,
@@ -1194,7 +1184,7 @@ très hardi et très méchant, la Gazette des Écoles, dont
 le rédacteur en chef était M. Guillard, agrégé pour les
 mathématiques au collège de Louis-le-Grand. M. Guillard avait, avant Juillet, fait courageusement campagne
 contre l'ancien Conseil royal de l'Instruction publique,
-qui n'avait pu le faire taire en le frappant de suspension; depuis la révolution, il avait retourné son opposition contre le nouveau Conseil et la faction doctripaire: il n'y avait personne qu'il prît plus souvent et
+qui n'avait pu le faire taire en le frappant de suspension; depuis la révolution, il avait retourné son opposition contre le nouveau Conseil et la faction doctrinaire: il n'y avait personne qu'il prît plus souvent et
 plus fortement à partie que le directeur de l'École
 normale, et ses polémiques donnèrent précisément
 naissance aux incidents qui, au mois de décembre 1830,
@@ -1246,8 +1236,7 @@ jeune homme, conscient de son génie, et pénétré jus-
 
 (3) G. Pinet, Histoire de l'École polytechnique.
 
-[p. 46] qu'aux moelles de ce même esprit qui faisait la popu
-larité et la liberté des polytechniciens. Sa haine contre
+[p. 46] qu'aux moelles de ce même esprit qui faisait la popularité et la liberté des polytechniciens. Sa haine contre
 l'École normale et contre M. Guigniault éclata. Intervenant dans une polémique que son directeur soutenait
 alors contre la Gazette des Écoles, et où celle-ci n'avait
 pas le beau rôle, il adressa à ce journal la lettre que
@@ -1256,7 +1245,7 @@ voici :
 La lettre que M. Guigniault a insérée hier dans le Lycée,
 
 à l'occasion d'un des articles de votre journal, m'a paru fort
-inconvenante. J'ai pensé que vous accueilleriez avec empressement tout moyen de dévoilerscet homme.:
+inconvenante. J'ai pensé que vous accueilleriez avec empressement tout moyen de dévoiler cet homme.
 
 Voici des faits qui peuvent être attestés par 46 élèves.
 
@@ -1318,7 +1307,7 @@ tout le parti possible.
 Un élève de l'École normale (2)
 
 Quelques circonstances atténuantes que l'on puisse
-plaider en faveur de Galois, et bien qu'iln'y eût rien de
+plaider en faveur de Galois, et bien qu'il n'y eût rien de
 faux dans sa lettre, (3) elle n'en était pas moins inadmissible. Sa publication jeta le trouble le plus profond
 parmi les élèves, qu'elle mettait directement en cause
 
@@ -1358,7 +1347,7 @@ par le maître: ils le suivent déjà dans ses dédains pour
 tout ce qui n'est pas à la hauteur de la science. C'est à
 l'École qu'ils font provision de mépris; ils en ont pour
 les élèves des Sciences eux-mêmes; ils en ont pour
-. ceux de leurs camarades qui ne pourront jamais s'élever à une classe de Rhétorique ou de Philosophie..; ils
+ceux de leurs camarades qui ne pourront jamais s'élever à une classe de Rhétorique ou de Philosophie..; ils
 
 [p. 49] en ont pour leur directeur lui-même, dont tout le mérite,
 ‘disent-ils, se réduit à savoir le grec et à avoir fait des
@@ -1369,7 +1358,7 @@ la révolution et beaucoup moins dociles que leurs
 camarades. L'entente ne pouvait se faire aisément dans
 ce petit monde ainsi divisé. Un texte de lettre à la
 Gazette des Écoles fut proposé, mais ne réunit pas l'unanimité; beaucoup sans doute refusaient d'agir avant
-envoyer cette protestation au directeur du journal, qui
+M. Guigniault; quatre élèves seulement persistèrent à envoyer cette protestation au directeur du journal, qui
 refusa de l'insérer. « Il faut, disait-il, de deux choses
 l'une, ou que la lettre porte toutes les signatures, ou
 que les quatre signataires actuels se contentent de ne
@@ -1377,14 +1366,14 @@ parler qu'en leur propre et privé nom. » Ceci le 9 décembre; le même jour M.
 la porte. Ce fut seulement le lendemain qu'une nouvelle
 lettre fut écrite et envoyée à la Gazette des Écoles; et
 il résulte de son texte que l'accord n'avait pu s'établir
-À entièrement entre les élèves de deuxième année Lettres
+entièrement entre les élèves de deuxième année Lettres
 et ceux de deuxième année Sciences. Les premiers
 
 avaient signé ce qui suit:
 
 Paris, le 10 décembre 1830
 
-Ce n'est pas à nous, élèves résidant encore à l'École
+Monsieur, Ce n'est pas à nous, élèves résidant encore à l'École
 normale, qu'il appartient de repousser les attaques parties
 de dehors contre notre directeur. Nous ne voulons donc
 pas engager ici une longue polémique avec la Gazette des
@@ -1407,7 +1396,7 @@ jusqu'alors. Nous espérons, monsieur, qu'après avoir accueilli avec tant d'emp
 nous, vous recevrez de même la réclamation de tous les
 autres, et que vous insérerez notre lettre dans le plus prochain numéro de votre journal, sans nous forcer de recourir aux voies légales.
 Les élèves de seconde année résidant encore
-à l'École, témoins des faits à
+à l'École, témoins des faits
 
 Après ce long et chaleureux satisfecit donné à
 M. Guigniault par les littéraires, venait un post-scriptum
@@ -1416,11 +1405,10 @@ beaucoup plus sec signé par les scientifiques:
 Les élèves de seconde année, non témoins des faits,
 déclarent toutefois qu'ils refusent à l'auteur de la lettre
 
-. insérée dans le numéro de la Gasette des Écoles du 5 décembre le témoignage qu'il réclame d'eux.
+insérée dans le numéro de la Gazette des Écoles du 5 décembre le témoignage qu'il réclame d'eux.
 
 Ainsi, tandis que les littéraires couvraient de fleurs
-leur directeur et traitaient Galois de menteur, les scien-:
-tifiques, ses camarades immédiats, sous le prétexte
+leur directeur et traitaient Galois de menteur, les scientifiques, ses camarades immédiats, sous le prétexte
 inadmissible qu'ils n'avaient pas été témoins des faits,
 se bornaient, sans un mot pour M. Guigniault, à relever
 
@@ -1447,7 +1435,7 @@ dès le 9, M. Guigniault, dans un autre passage de son
 rapport, ait assuré au ministre que les élèves de l'École
 avaient dès le premier moment pris l'initiative d'un
 
-. désaveu unanime, quand on sait par les faits les mieux
+désaveu unanime, quand on sait par les faits les mieux
 établis, que l'unanimité n'avait pas été obtenue avant
 le 9 décembre, et que, pour le désaveu du 10, les
 Lettres et les Sciences n'avaient pu adopter une formule
@@ -1468,22 +1456,21 @@ nos démarches pour le justifier complètement aux yeux
 du public. » Comme la seule démarche valable était du
 10, M. Guigniault n'avait pu en remercier les élèves
 chaque fois qu'il les avait réunis, et, sous la formule
-rapide de la lettre, ilest facile de deviner toute une
+rapide de la lettre, il est facile de deviner toute une
 série de négociations qui auraient été inutiles si, dès le
 premier moment, tous les élèves de l'École s'étaient
 unanimement accordés pour désavouer Galois et dé-
 Il y a enfin, et nous ne pouvons la négliger, la version
 de Galois lui-même sur les conditions dans lesquelles
 il fut exclu de l'École. Elle ne s'accorde pas du tout
-avec celle de M. Guigniault, et elle concorde au con-:
-traire dans son ensemble avec les faits essentiels qui;
+avec celle de M. Guigniault, et elle concorde au contraire dans son ensemble avec les faits essentiels qui;
 résultent de l'examen des autres textes. D'après la;
 Gazette des Écoles du 12 décembre, M. Guigniault
 avait rassemblé tous les élèves, puis, s'adressant à
 chacun d'eux en particulier, leur avait dit: « Êtes-vous;
 l'auteur de la lettre écrite dans la Gazette des Écoles? »
 Les quatre premiers avaient répondu négativement; le
-Cette lettre m'a été communiquée par le fils de cet élève,;
+(1) Cette lettre m'a été communiquée par le fils de cet élève,;
 normalien lui-même.
 
 [p. 53] cinquième, interrogé de la même manière, dit: « Monsieur le directeur, je ne crois pas pouvoir répondre à
@@ -1510,8 +1497,7 @@ lettre suivante adressée à ses camarades par Galois:
 
 Mes camarades,
 
-Une lettre sans nom, signée simplement un élève de l'É-
-cole normale, a paru dans la Gazette des Écoles sur M.Guigniault, notre directeur. Vous avez cru devoir protester
+Une lettre sans nom, signée simplement un élève de l'École normale, a paru dans la Gazette des Écoles sur M.Guigniault, notre directeur. Vous avez cru devoir protester
 contre les interprétations données par l'auteur de cette
 lettre aux faits qu'elle rapporte.
 
@@ -1529,7 +1515,7 @@ amener mon expulsion.
 
 IL est bien vrai qu'avant mon départ, nécessité par un
 refus matériel de subsistance, on vous avait suppliés de
-consommer cet acte de justice, et quoique rien n'eüt troublé
+consommer cet acte de justice, et quoique rien n'eût troublé
 notre union, on vous conseillait par l'organe de M. Haiber,:
 maîitre-surveillant, de vous opposer à mon plus long séjour
 à l'École; mais vous avez repoussé ces honteuses insinuations. Faites plus; mes camarades; je ne vous demande rien
@@ -1537,7 +1523,7 @@ pour moi! mais parlez pour votre honneur et suivant votre
 conscience. Vous avez décliné la responsabilité que semblait vous imposer l'auteur de la lettre. Démentez maintenant une assertion d'autant plus fâcheuse que votre silence
 soutiendrait la raison du plus fort. Je suis jusqu'à la décision du ministre votre condisciple et, pour la vie, votre dévoué camarade,
 
-Bien entendu cette letire resta sans réponse; mais
+Bien entendu cette lettre resta sans réponse; mais
 elle est extrêmement précise et écrite sur un ton de vérité dont on ne peut pas ne pas être frappé. Elle est
 d'ailleurs confirmée, pour ce qui concerne les adieux,
 par la lettre du camarade dont j'ai parlé. C'était un littéraire et un philosophe; il ignorait totalement la valeur
@@ -1545,9 +1531,9 @@ de Galois et n'y faisait pas la plus petite allusion: il le
 présentait à son correspondant comme un mauvais sujet
 s'il en fut, du caractère le plus profondément pervers
 et sournois; il l''accusait de perfidie, d'invectives atroces,
-lui paraissait au contraire l'homme le plus franchement
+d'imputations bassement mensongères; M. Guigniault lui paraissait au contraire l'homme le plus franchement
 libéral qu'il eût jamais connu; mais, ajoutait-il, « que
-j'ai été afiligé, quand ce pauvre insensé, sortant ignominieusement de l'École, est venu nous dire adieu! »
+j'ai été affligé, quand ce pauvre insensé, sortant ignominieusement de l'École, est venu nous dire adieu! »
 Galois n'a donc pas quitté l'École comme il eût été
 
 [p. 55] obligé de le faire, si l'unanimité de ses camarades se
@@ -1561,7 +1547,7 @@ duquel il s'est produit. Il est nécessaire aussi, j'ose le
 dire, de ne pas oublier qui était Galois, et combien il
 avait déjà souffert dans son légitime orgueil. Certes
 M. Guigniault n'avait pas tort lorsque, dans son rapport
-au ministre, il assurait qu'il avait eu contre Galois, depuis son entrée à l'École, des sujets de plainte continuels. Il se rendait iustice à lui-même en ajoutant:
+au ministre, il assurait qu'il avait eu contre Galois, depuis son entrée à l'École, des sujets de plainte continuels. Il se rendait justice à lui-même en ajoutant:
 « Trop préoccupé de l'idée de son incontestable talent
 pour les sciences mathématiques, et me défiant de mes
 propres impressions, parce que j'avais déjà eu des sujets de mécontentement personnel contre lui, j'ai toléré
@@ -1582,11 +1568,11 @@ l'École normale de Galois doit être attribuée avant tout
 [p. 56] à des sentiments de droiture intransigeante, exaltés
 chez lui par la conscience d'un génie supérieur, auquel
 avait été refusée la seule récompense qu'il ambitionrât
-vraiment: l'admission à l'École polytechnique. À
+vraiment: l'admission à l'École polytechnique.
 
 Galois avait quitté l'École normale le 9 décembre;
 son expulsion ne fut prononcée définitivement par le
-Conseil royal que le 3 janvier 1831. D'après Auguste À
+Conseil royal que le 3 janvier 1831. D'après Auguste
 Chevalier, (1) le Conseil aurait aussi décidé que Galois
 ne perdrait ni le titre, ni les avantages des élèves de
 l'École. C'est une erreur. Il n'y a rien de pareil ni dans
@@ -1598,10 +1584,10 @@ encore que M. Poisson s'intéressa au talent de Galois,
 lui conseilla de récrire le manuscrit perdu chez Fourrier,
 et se chargea de le présenter à l'Académie des Sciences
 dès le 17 janvier; c'est enfin que le ministre, M. Barthe,
-mis au courant de tout, fit venir Galois l'assura qu'il
+mis au courant de tout, fit venir Galois et l'assura qu'il
 ne serait pas inquiété pour la rupture de son engagement décennal.
 
-Du reste Galois n'avait encore que dix-neuf ans etne
+Du reste Galois n'avait encore que dix-neuf ans et ne
 devait tirer au sort qu'en 1832; d'autre part il ne renonçait pas du tout à l'enseignement, puisque, dès le
 jeudi 13 janvier, il ouvrit chez Caillot, libraire, rue de
 Sorbonne numéro 5, un cours public d'algèbre supé- à
@@ -1611,14 +1597,14 @@ Sorbonne numéro 5, un cours public d'algèbre supé- à
 [p. 57] rieure. « Ce cours, annonçait la Gazette des Écoles, aura
 lieu tous les jeudis à une heure et quart; il est destiné
 aux jeunes gens qui, sentant combien est incomplète
-l'étude de l'algèbre dansles collèges, désirent approfondir
+l'étude de l'algèbre dans les collèges, désirent approfondir
 cette science. Le cours se composera de théories dont
 quelques-unes sont neuves, et dont aucune n'a jamais
 été exposée dans les cours publics. Nous nous contenterons de citer une théorie nouvelle des imaginaires, la
 théorie des équations qui sont solubles par radicaux,
 la théorie des nombres et les fonctions elliptiques traitées par l'algèbre pure. »
 
-Passé sans plus tarder aurang des maîtres, comment
+Passé sans plus tarder au rang des maîtres, comment
 Galois aurait-il regretté son expulsion de l'École? Avant
 même qu'elle fût définitive, il avait usé de sa liberté
 recouvrée pour se lancer en pleine mêlée politique. La
@@ -1654,7 +1640,7 @@ juin 1831, (2) de toutes les émeutes qui secouèrent quotidiennement Paris pend
 le procès des ministres.
 
 Je ne pense pas que, dans ces conditions, le cours
-d'algèbre supérieure, qu'ilavait ouvert devant une quarantaine d'auditeurs, ait été bien régulier ni bien long.
+d'algèbre supérieure, qu'il avait ouvert devant une quarantaine d'auditeurs, ait été bien régulier ni bien long.
 
 D'un autre côté, l'Académie des Sciences lui ménagea
 une déception nouvelle: M. Poisson rapporta au bout
@@ -1667,7 +1653,7 @@ fougue de sa jeunesse et l'intransigeance habituelle de,
 son caractère, il atteignit bien vite les extrêmes limites
 
 de l'exaltation. « S'il fallait un cadavre pour ameuter le
-peuple, disait-il, je donneraisle mien. » (4) Tel était son;
+peuple, disait-il, je donnerais le mien. » (4) Tel était son;
 
 (1) De la Hodde, Histoire des Sociétés secrètes.
 
@@ -1696,12 +1682,12 @@ montés, lorsque Galois, placé à l'une des extrémités de la
 table, se leva et, tenant de la même main son verre et
 un couteau ouvert, dit simplement: « A Louis-Philippe! »
 L'assemblée se méprit d'abord sur le sens du toast et y
-répondit par une bordée de sifilets; mais Galois s'expliqua, on vit le couteau et, tandis que l'un des convives, Gustave Drouineau, se retirait en protestant
+répondit par une bordée de sifflets; mais Galois s'expliqua, on vit le couteau et, tandis que l'un des convives, Gustave Drouineau, se retirait en protestant
 contre une pareille horreur, (1) qu'Alexandre Dumas et
 quelques autres passaient par la fenêtre dans le jardin
 (1) Gazette des Écoles.
 
-[p. 60] pour ne pas se compromettre, (1) la plupart des assistants acclamèrent Galoïs: on l'imita, en levant les bras
+[p. 60] pour ne pas se compromettre, (1) la plupart des assistants acclamèrent Galois: on l'imita, en levant les bras
 avec des gestes de menace et en répétant: « À LouisPhilippe! à Louis-Philippe! » Après quoi les plus
 jeunes, s'étant formés en bande, descendirent sur le
 boulevard, le parcoururent en poussant des cris et
@@ -1716,10 +1702,10 @@ chez un jeune homme de cet âge: il écrivit à son ami
 Auguste Chevalier: « Je suis sous les verrous! tu as
 entendu parler des Vendanges de Bourgogne. C'est
 moi qui ai fait le geste... Mais ne m'adresse pas de
-morale, car les fumées du vin m'avaient ôté la raiïson... » (3) Il cherchait encore à s'excuser; vers la fin
+morale, car les fumées du vin m'avaient ôté la raison... » (3) Il cherchait encore à s'excuser; vers la fin
 de l'instruction, il se laissa persuader par son avocat
 et par ses amis de dire qu'il avait ajouté à son toast:
-« s'il trahit que cette restriction s'était perdue dans
+« s'il trahit », que cette restriction s'était perdue dans
 le tumulte des sifllets, mais que ses voisins de table
 l'avaient bien entendue; ceux-ci témoignèrent dans le
 même sens. Mais ce mensonge pesait à Galois et, le
@@ -1751,7 +1737,7 @@ préparé depuis longtemps … » Il allait sans doute
 parler du serment de fidélité prêté par le duc d'Orléans
 à Charles dans la cérémonie du sacre, lorsque son
 avocat l'interrompit et pria ironiquement le président
-- de ne pas maintenir l'interrogatoire sur un terrain
+de ne pas maintenir l'interrogatoire sur un terrain
 dangereux pour le roi.
 L''audition des témoins n'aurait pas offert grand
 intérêt si Drouineau, celui-là même qui avait hautes ment protesté contre le toast, n'avait refusé de prêter
@@ -1762,7 +1748,7 @@ bien établi que Galois n'était pas, comme il l'avait
 [p. 62] vin; il n'y avait eu qu'une seule bouteille de vin devant
 chaque convive, et la plupart n'avaient pas été vidées;
 de liqueur Galois n'en avait pas bu, par la bonne raison
-qu'on n'en avait pas servi. Quant au « s'il trahit tous
+qu'on n'en avait pas servi. Quant au « s'il trahit », tous
 ses voisins de table déclarèrent qu'ils l'avaient entendu.
 
 Le réquisitoire de l'avocat général porta surtout sur
@@ -1799,7 +1785,7 @@ ses amis avaient insulté les témoins, les juges et les
 jurés, envahi le prétoire et accueilli par des sifilets et
 des huées les ordres du président. Le président, très
 paternel, dut l'interrompre avec douceur et lui faire
-observer qu'il nuisaïit lui-même à sa défense.
+observer qu'il nuisait lui-même à sa défense.
 
 Celle-ci fut présentée par un des défenseurs attitrés des
 accusés républicains, maître Dupont. Laissant de côté
@@ -1822,6 +1808,8 @@ ferma, le mit dans sa poche, et sortit sans mot dire. (1)
 : Il ne resta pas libre un mois. Pour le 14 juillet 1831
 le parti républicain avait préparé une manifestation:
 plusieurs arbres de la liberté devaient être plantés, un
+
+(1) Alexandre Dumas, Mémoires.
 
 [p. 64] entre autres sur la place de Grève. On comptait que le
 gouvernement n'oserait pas interdire cette commémoration; mais le préfet de police déclara la veille qu'il
@@ -1854,20 +1842,20 @@ allonger démesurément la détention. Tous deux avaient
 été conduits d'abord du poste de la place Dauphine au
 dépôt de la préfecture de police, et là, Duchâtelet avait
 
-[p. 65] la fâcheuse idée de crayonner sur les murs de sa
+[p. 65] eu la fâcheuse idée de crayonner sur les murs de sa
 chambre la tête du roi à côté d'une guillotine et, audessous, cette inscription: Philippe portera sa tête sur
 ton autel, 6 Liberté! On en profita pour le poursuivre
 de ce chef en correctionnelle avant d'engager l'autre
 affaire: mesure inique en ce qui concerne Galois
-puisque, au moment de son arrestation, iln'avait en réalité commis encore aucun délit et qu'il n'avait fait aucune résistance. Le 26 août, Duchâtelet fut acquitté
+puisque, au moment de son arrestation, il n'avait en réalité commis encore aucun délit et qu'il n'avait fait aucune résistance. Le 26 août, Duchâtelet fut acquitté
 pour ses dessins; le ministère public en appela et la cour
-. ne fut saisie de l'affaire qu'un mois plus tard; le 23 septembre, elle confirma la sentence des premiers juges.
+ne fut saisie de l'affaire qu'un mois plus tard; le 23 septembre, elle confirma la sentence des premiers juges.
 Plus de deux mois s'étaient écoulés depuis que Galois
 avait été transféré à Sainte-Pélagie: on consentit enfin
 à s'occuper de lui. Mais de quoi l'accuserait-on? On
 avait pensé d'abord à un complot contre la sûreté de
 l'État: on y renonça, moins à cause du ridicule d'une
-pareille accusation que parce qu'elle entraiînait un
+pareille accusation que parce qu'elle entraînait un
 procès en cour d'assises, où l'acquittement était probable; trois mois de prévention ne paraissaient pas
 suflisants pour réparer l'acquittement du 16 juin; il
 fallait une bonne condamnation, et l'on n'avait chance
@@ -1887,12 +1875,12 @@ Si l'on en croit un passage du journal de sa sœur,
 madame Chantelot, (2) cette condamnation surprit profondément Galois. Il ne pouvait se figurer que sa longue
 détention préventive ne serait pas jugée suffisante pour
 punir un aussi mince délit: il eut la naïveté d'en appeler
-et de faire ainsi le jeu de ses ennemis. En vain son défenseur prouva-t-il qu'il avait bien appartenu à Partillerie en décembre 1830; la cour ne voulut pas admettre
+et de faire ainsi le jeu de ses ennemis. En vain son défenseur prouva-t-il qu'il avait bien appartenu à l'artillerie en décembre 1830; la cour ne voulut pas admettre
 la bonne foi et décida que, du moment qu'il n'avait pas
 été compris dans la réorganisation, il avait bien commis
 le délit prévu par l'article 259 du code pénal, délit aggravé par le port de carabine et de pistolets chargés.
 Le poignard caché sous les vêtements de Galois, en réveillant le souvenir des Vendanges, justifiait pour lui
-uze peine double de celle qu'on infligeait à son ami.
+une peine double de celle qu'on infligeait à son ami.
 
 Ce jugement définitif fut rendu le 3 décembre. Galois
 retourna à Sainte-Pélagie et y fut écroué comme condamné le 17. Sa peine ne devait expirer que le
@@ -1967,7 +1955,7 @@ il sera le savant Évariste Galois! »
 
 Une autre fois, toujours d'après le même témoin,
 Zanetto-Galois travaillait en arpentant la cour, pensif
-etrèveur, sobre comme un homme qui ne tient à la
+et rêveur, sobre comme un homme qui ne tient à la
 terre que par le corps, et qui ne vit que par la pensée.
 
 [p. 69] Les bravaches d'estaminet lui crièrent de la fenêtre:
@@ -2003,13 +1991,13 @@ perpétuellement un cloaque, et, sans parler de son travail, il s'y passait tous
 à plaire à l'exaltation de son âme. Chaque soir, avant
 de remonter dans les chambrées pour y être bouclés,
 
-à tous les prisonniers politiques s'assemblaient autour
+tous les prisonniers politiques s'assemblaient autour
 d'un drapeau tricolore: ils chantaient en chœur des
 chansons patriotiques et terminaient par la Marseillaise. Au couplet « Amour sacré de la patrie! » tout
 le monde s'agenouillait; puis, du haut des fenêtres
 grillées, les jeunes détenus, ceux qu'on appelait les
 mômes, gamins abandonnés ou vagabonds qui partageaient le quartier des politiques, suspendus en
-grappes aux barreaux, entonnaïent à leur tour la
+grappes aux barreaux, entonnaient à leur tour la
 strophe des enfants: elle paraissait tomber du ciel.
 
 Nous entrerons dans la carrière
@@ -2024,7 +2012,7 @@ Nous aurons le sublime orgueil
 De les venger ou de les suivre!
 
 Quand les voix claires des enfants s'étaient tues, les
-hommes défilaient devant le drapeau et le baïisaient
+hommes défilaient devant le drapeau et le baisaient
 avant de remonter. Les geôliers pouvaient alors fermer
 les chambrées: chacun avait emporté dans son cœur
 une émotion qui l'élevait au-dessus de lui-même, et
@@ -2037,7 +2025,7 @@ au sacrifice de soi-même, qui n'est jamais plus fort que
 vers la vingtième année, et qui l'était chez lui à un si
 haut degré.
 Un soir, la scène grandiose eut une fin terrible pour
-. lui. Il était à peine arrivé depuis une semaine à SaintePélagie, lorsqu'on y célébra par une messe solennelle
+lui. Il était à peine arrivé depuis une semaine à SaintePélagie, lorsqu'on y célébra par une messe solennelle
 l'anniversaire des journées de Juillet. Les prisonniers,
 s'emparant du catafalque qui avait été dressé dans la
 chapelle, le transportèrent dans leur cour, et le 27, le
@@ -2072,7 +2060,7 @@ tout l'homme qui voulait tuer Louis-Philippe. On s'aperçut sans doute à la lon
 et de ce qu'il valait, car, au moment où le choléra
 de 1832 sévit avec le plus d'intensité, il fut l'objet d'une
 mesure de bienveillance motivée par le mauvais état
-on l'envoya dans une maison de santé de la rue de
+de sa santé. On le fit sortir de la prison le i6 mars et on l'envoya dans une maison de santé de la rue de
 Lourcine. Mais il était marqué par le sort et cette bienveillance même fut cause de sa perte. Chez M. Faultrier,
 il fut prisonnier sur parole et noua l'intrigue d'amour
 au bout de laquelle il rencontra la mort. Si j'en crois
@@ -2128,10 +2116,10 @@ aplanir les difficultés que m''offre le monde. Ceux qui
 m'aiment sont, comme tu le sais, bien rares. Cela veut
 dire, de ta part, que tu te crois, quant à toi, obligé à faire de
 ton mieux pour me convertir. Mais il est de mon devoir de
-te prévenir, comme je l'ai fait cent fois, de la vanité de tes
+te prévenir, comme je l'ai fait cent fois, de la vanité de les
 efforts.
 
-J'aime à douter de ta cruelle prophétie quand tu me dis
+J'aime à douter de la cruelle prophétie quand tu me dis
 que je ne travaillerai plus. Maïs j'avoue qu'elle n'est pas
 sans vraisemblance. IL me manque, pour être un savant,
 de n'être que cela. Le cœur chez moi s'est révolté contre la
@@ -2167,13 +2155,13 @@ puisqu'il se proposait d'aller à Ménilmontant le premier
 juin et de partir pour le Dauphiné le 15. Quel est l'incident qui détermina ce duel? On ne sait. Son cousin,.
 M. Gabriel Demante, m'a écrit qu'à un dernier rendezvous, Galoïs se serait trouvé en présence d'un prétendu
 oncle et d'un prétendu fiancé, et que chacun d'eux
-l'aurait provoqué en duel. Mais cette version n'estpas
+l'aurait provoqué en duel. Mais cette version n'est pas
 du tout conciliable avec celle que Raspail indique par
 quelques mots rapides: « Je n'aime pas les femmes, et
 il me semble que je ne pourrais aimer qu'une Tarpéia
 ou une Gracque, et, vous l'entendrez dire, je mourrai
 
-Sans doute le père Enfantin.
+(1) Sans doute le père Enfantin.
 
 [p. 75] en duel, à l'occasion de quelque coquette de bas étage;
 pourquoi pas? puisqu'elle m'invitera à venger son
@@ -2181,7 +2169,7 @@ honneur qu'un autre aura compromis. » Raspail devait,
 comme tous les patriotes, savoir exactement ce qui
 s'était passé, et il n'aurait pas mis cette prophétie dans
 la bouche de son Zanetto si l'histoire de l'oncle et du
-fiancé avait été vraie. La tradition de la famille je
+fiancé avait été vraie. La tradition de la famille a, je
 crois, été créée presque de toutes pièces par Alfred
 Galois, le frère d'Évariste, qui n'avait que dix-huit ans
 en 1832, (1) et qui, par amour et par admiration pour
@@ -2195,7 +2183,7 @@ balle de son premier adversaire. On sent aisément dans
 tout cela l'invention romanesque: les choses se sont
 passées bien plus simplement. Rien n'était plus fréquent alors que les duels chez les républicains, les
 patriotes: ils se piquaient de gentilhommerie en tout,
-aussi bien dans leur conduite privée que dans leur con_ duite politique, et l'une des conséquences de cet oubli
+aussi bien dans leur conduite privée que dans leur conduite politique, et l'une des conséquences de cet oubli
 complet de soi-même, qui fait leur noblesse devant
 l'histoire, était la facilité avec laquelle, souvent pour de
 très légers motifs, ils se rendaient sur le terrain. Or,
@@ -2207,7 +2195,7 @@ foi. Alexandre Dumas, dans ses Mémoires, dit expres-
 
 [p. 76] sément que l'un d'eux était Pécheux d'Herbinville, Pun
 des acquittés du procès des Dix-neuf, et que c'est lui
-qui blessa Galois. Pécheux n'était certainement pas
+qui blessa Galois. Or Pécheux n'était certainement pas
 un faux frère: tous les hommes de la police qui
 s'étaient glissés dans les sociétés secrètes sous le règne
 de Louis-Philippe furent démasqués en 1848, lorsque
@@ -2221,18 +2209,18 @@ n'est pas vraisemblable, s'il est exact, comme me l'a
 venu, le lendemain même du duel, faire une visite à la
 mère de Galois. Peut-être les témoins étaient-ils partis
 
-. à la recherche d'une voiture ou d'un médecin, lorsque
+à la recherche d'une voiture ou d'un médecin, lorsque
 Galoïs fut trouvé par un paysan, qui passait avec sa
-charrette auprès de l'étang de la Glacière, sur leterritoire de Gentilly, et amené par cet homme à l'hôpital
+charrette auprès de l'étang de la Glacière, sur le territoire de Gentilly, et amené par cet homme à l'hôpital
 Cochin.
 
 C'est d'ailleurs au témoignage de Galois lui-même
 
 qu'il convient de s'en rapporter pour juger la physionomie de l'affaire, Comment révoquer en doute ce témoignage donné dans la triste journée du 29 mai, la veille
 du duel, alors que, sûr de la mort inévitable dont la
-pensée le hantaït depuis longtemps, Galois mit fiévreusement par écrit les résultats de ses recherches auxquels
+pensée le hantait depuis longtemps, Galois mit fiévreusement par écrit les résultats de ses recherches auxquels
 il tenait le plus, griffonnant sans cesse en marge: « Je à
-n'ai pas le temps, je n'ai pas le temps et, aprèsavoir
+n'ai pas le temps, je n'ai pas le temps et, après avoir
 ainsi rédigé son testament scientifique, écrivit aux
 
 [p. 77] patriotes républicains et à deux de ses amis les belles
@@ -2242,7 +2230,7 @@ Lettre à tous les républicains
 Je prie les patriotes mes amis de ne pas me reprocher
 de mourir autrement que pour le pays.
 
-Je meurs victime d'une infäme coquette. C'est dans un
+Je meurs victime d'une infâme coquette. C'est dans un
 misérable cancan que s'éteint ma vie.
 
 Oh! pourquoi mourir pour si peu de chose, mourir pour
@@ -2275,7 +2263,7 @@ Votre tâche est bien simple: prouver que je me suis
 
 (1) Publiées par Chevalier, dans la Revue encyclopédique.
 
-[p. 78] battu malgré moi, c'est-à-dire après avoir épuisé toutmoyen
+[p. 78] battu malgré moi, c'est-à-dire après avoir épuisé tout moyen
 d'accommodement, et dire si je suis capable de mentir, de
 mentir même pour un si petit objet que celui dont il
 s'agissait.
@@ -2286,8 +2274,7 @@ Je meurs votre ami,
 Et au bas de cette dernière lettré, résumant sa propre
 destinée, telle qu'il la voyait alors clairement, ces mots:
 Le duel eut lieu le 30 au matin, de très bonne heure,
-près de l'étang de la Glacière, sur le territoire de Gentilly. La balle qui atteignit Galois avait, d'après l'au-:
-topsie, été tirée à vingt-cinq pas; elle entra dans le
+près de l'étang de la Glacière, sur le territoire de Gentilly. La balle qui atteignit Galois avait, d'après l'autopsie, été tirée à vingt-cinq pas; elle entra dans le
 ventre par le côté droit et traversa à plusieurs reprises
 l'intestin, pour venir se loger sous la fesse gauche. Le
 paysan qui releva le blessé l'amena à neuf heures et
@@ -2295,15 +2282,15 @@ demie du matin à l'hôpital Cochin. (2):
 Galois s'était trop peu fait d'illusions la veille pour en
 conserver après sa blessure. Il vit la mort en face. Son
 jeune frère, seul de la famille, avait été prévenu: il
-accourut auprès de lui tout en larmes. Évariste essaya à
+accourut auprès de lui tout en larmes. Évariste essaya
 de l'apaiser par son stoïcisme: « Ne pleure pas, lui
-dit-il, j'ai besoin de tout mon courage pour mourirà
+dit-il, j'ai besoin de tout mon courage pour mourir à
 (1) Note de Flaugergues, dans le Magasin pittoresque.
 (2) La Tribune. Registre d'entrées de l'hôpital Cochin. — La note
 de Flaugergues, dans le Magasin pittoresque, dit qu'il fut relevé par
 un ancien officier. La version que je reproduis est celle que m'a
 
-[p. 79] vingt ans. » (1) En pleine connaissance, il refusa l'assistance d'un prêtre. (2) Vers le soir la péritonite inévitable se déclara et l''emporta en douze heures: il rendit
+communiquée M. Gabriel Demante. [p. 79] vingt ans. » (1) En pleine connaissance, il refusa l'assistance d'un prêtre. (2) Vers le soir la péritonite inévitable se déclara et l''emporta en douze heures: il rendit
 le dernier soupir le 31 mai à dix heures du matin. (3)
 La Tribune annonça son enterrement en ces termes:
 « Les obsèques de M. Évariste Galois, artilleur de la
@@ -2329,11 +2316,11 @@ qu'avait rêvées Galois. Mais tout fut calme. Les
 patriotes se contentèrent d'enlever le cercueil, dès que
 le corbillard fut arrivé à la barrière; comme autrefois
 (1) Communiqué par M. Gabriel Demante.
-. (2) Communiqué par M. l'abbé Demante.
+(2) Communiqué par M. l'abbé Demante.
 (3) Registre de décès de l'hôpital Cochin.
 
 [p. 80] le corps de son père sur la route de Bagneux au Bourg- …
-la-Reïine, celui d'Évariste fut porté par les bras de ses …
+la-Reïine, celui d'Évariste fut porté par les bras de ses
 amis jusqu'au bord de la fosse. Plusieurs discours
 furent prononcés. Parmi les orateurs figurèrent deux
 des principaux chefs de la Société des Amis du peuple,
@@ -2343,14 +2330,14 @@ Comme il fut mis dans la fosse commune, (2) il ne
 reste plus trace aujourd'hui de la sépulture de Galois.
 Telle a été cette vie si courte et si extraordinaire. Il
 n'est pas rare d'entendre les mathématiciens en déplorer
-la brièveté: que n'eût pas donné un tel génie sila mort
+la brièveté: que n'eût pas donné un tel génie si la mort
 ne l'avait pris à vingt ans! Mais non, Galois, semblet-il, a rempli toute sa destinée. Si, comme il l'avait ardemment souhaité, il était entré à l'École polytechnique,
 il aurait été tué avec Vaneau sur une des barricades
 de Juillet. Et comme il avait raison, deux ans plus
 tard, en regrettant de mourir « pour quelque chose
 d'aussi méprisable car s'il n'avait pas péri dans son
 duel, c'eût été certainement aux journées de juin 1832,;
-et il aurait pu croire alors qu'il mourait pour son pays. À
+et il aurait pu croire alors qu'il mourait pour son pays.
 Mais la mort avait marqué sa jeunesse, et il le savait
 bien lui-même, lui qui écrivait au milieu de ses calculs:
 L'éternel cyprès m'environne: À
@@ -2414,19 +2401,18 @@ Archives du lycée Louis-le-Grand, registre de
 
 L'intelligence, l'esprit peuvent suppléer au travail, mais
 
-ne peuvent remplacer le jugement qui ne mürit qu'avec
+ne peuvent remplacer le jugement qui ne mûrit qu'avec
 
-la vie d'Épariste Galois
 [p. 84] l'âge. Telle est, n'en doutez pas, l'unique cause de la défaite
 qu'a éprouvée monsieur votre fils cette année. M.Roger,avee à
 lequel je me suis longtemps entretenu sur son compte, ma ta
-témoigné le désir de le voir redoubler. Quoique je vousen
+témoigné le désir de le voir redoubler. Quoique je vous en
 ai fait plusieurs fois en vain la proposition, je me détermine
 néanmoins avec plaisir à cette nouvelle démarche, car
-toute espèce d'amour-propre cesse chez moi du moment « qu'il s'agit du bien-être d'un élève. dussé-je éprouverun
+toute espèce d'amour-propre cesse chez moi du moment « qu'il s'agit du bien-être d'un élève. Or dussé-je éprouver un
 nouveau refus, je ne craindrai pas de dire que cette mesure
 est l'unique moyen de ramener le succès du jeune homme
-et de ménager sa santé: qu'il se garde du reste de croire -
+et de ménager sa santé: qu'il se garde du reste de croire
 que ses nouveaux rivaux lui laisseront une victoire facile.
 Il aura affaire à une des meilleures classes du collège, et je
 ne doute pas que son travail ne doive être soutenu, s'il veut
@@ -2434,8 +2420,19 @@ se maintenir au premier rang. J'espère que, privé de
 nominations au Concours général et au lycée, il ouvrira
 les yeux sur ses véritables intérêts.
 
+Laborie
+
+III
+
+Notes trimestrielles de Galois, au collège Louis-le-Grant), de 1826 A 1829
+
 (Archives du lycée Louis-le-Grand)
-Notes d'étude. — Devoirs religieux.. Bien.
+1826-1827. RHÉTORIQUE, puis SECOXDE ET MATHÉMATIQUES PRÉPARATOIRES premier trimestre Notes d'étude. — Devoirs religieux.. Bien.
+Conduite Bonne.
+Dispositions Heureuses.
+Travail Soutenu.
+Progrès Sensibles.
+Caractère Bon, mais singulier.
 Cet élève, quoiqu'un peu bizarre dans ses manières, est
 très doux, et paraît rempli d'innocence et de bonnes
 
@@ -2447,7 +2444,7 @@ Travail... Médiocre.
 Notes de M. Desforges. — Conduite.. Bien.
 Travail... A du zèle.
 C'est un esprit bien jeune pour profiter beaucoup en
-Notes d'étude. — Devoirs religieux.. Bien.
+Rhétorique. DEUXIÈME TRIMESTRE Notes d'étude. — Devoirs religieux.. Bien.
 Conduite...... Assez bien.
 Travail....... Satisfaisant.
 Progrès....... Assez sensibles.
@@ -2460,7 +2457,7 @@ tout ou il la sait bien. Quant à ses qualités personnelles,
 elles sont bien difliciles à définir. Il n'est pas méchant,
 mais frondeur, singulier, bavard, aime à contrarier et à
 taquiner ses camarades.
-Note de M. Saint-Marc-Girardin. — Son travail n'est pas
+Seconde Note de M. Saint-Marc-Girardin. — Son travail n'est pas
 assez régulier; sa conduite est passable.
 Note de M. Vernier. — Zèle et succès.
 
@@ -2468,18 +2465,19 @@ Note de M. Vernier. — Zèle et succès.
 Notes d'étude. — Devoirs religieux... Bien.
 Travail...
 Progrès........ Peu satisfaisants.
+Caractère Caché et original.
 Cet élève, sauf depuis quinze jours à peu près qu'il travaille un peu, n'a cultivé les facultés de sa classe que par
-la crainte de pensum, et par suite'à coups de punitions; à
+la crainte de pensum, et par suite'à coups de punitions;
 tantôt, et c'était le plus souvent, il ne faisait pas la dernière partie de ses devoirs, et tantôt il les brochaït, et pour
 quelques narrations latines, il ne faisait que transcrire
 la matière. Son ambition, son originalité souvent affectée,
 et la bizarrerie de son caractère le séparent de ses camarades.
 Pour le troisième trimestre, les autres notes manderies. Caractère dont je ne me flatte pas de saisir tous les
-traits; mais j'y vois dominer un grand amour-propre. Je É à
-ne lui crois pas d'inclination vicieuse. Ses moyens me paraissent tout à fait hors de ligne, et je ne lui en crois pas “4
-moins pour les lettres que pour les mathématiques; mais “18;
-jusqu'ici il a négligé beaucoup ses devoirs de elasse. Voilà à
-pourquoi il n'a pas été bien placé dans ses compositions. On
+traits; mais j'y vois dominer un grand amour-propre. Je
+ne lui crois pas d'inclination vicieuse. Ses moyens me paraissent tout à fait hors de ligne, et je ne lui en crois pas
+moins pour les lettres que pour les mathématiques; mais
+jusqu'ici il a négligé beaucoup ses devoirs de classe. Voilà
+pourquoi il n'a pas été bien placé dans ses compositions.
 Il paraît décidé à donner désormais plus de temps et plus
 de soins à la Rhétorique; nous avons fait ensemble làdessus une distribution de temps. Nous verrons s'il se tient
 à lui-même sa propre parole. Il ne paraît pas manquer de
@@ -2505,10 +2503,10 @@ s'occupe que de cette étude; il perd son temps ici et n'y
 fait que tourmenter ses maîtres et se faire accabler de
 punitions. Il ne se montre pas dépourvu de sentiments religieux, sa santé paraît faible.
 
-Note de M. Pierrot.—Travaille quelques devoirs. Dureste,
+Note de M. Pierrot.—Travaille quelques devoirs. Du reste,
 causeur comme à l'ordinaire,
 
-Note de M. Desforges. — Dissipé, causeur. je crois,
+Note de M. Desforges. — Dissipé, causeur. A, je crois,
 pris à tâche de me fatiguer, et serait d'un fort mauvais
 exemple s'il avait quelque influence sur ses camarades.
 
@@ -2535,12 +2533,12 @@ religieux. Depuis quelque temps il a mal aux oreilles.
 Note de M. Richard. — Cet élève a une supériorité marquée sur tous ses condisciples. È #7
 
 [p. 89] Note de M. Thillaye. — Distrait, travail faible.
-Physique ;
+Physique
 Note de M. Thillaye. — Distraction; travail: néant.
 Note d'étude. — Se conduit généralement bien; cependant parfois sa conduite est répréhensible; il travaille
 beaucoup et est doué de grands moyens et d'une facilité
 étonnante. Ses progrès répondent à son travail et à sa
-facilité. a de la bizarrerie dans le caractère, il est quelquefois très léger et souvent aussi paraît raisonnable. Il se
+facilité. Il a de la bizarrerie dans le caractère, il est quelquefois très léger et souvent aussi paraît raisonnable. Il se
 tient assez bien pendant les exercices religieux. Sa santé
 est bonne.
 Note de M. Richard. — Cet élève ne travaille qu'aux
@@ -2549,14 +2547,13 @@ Note de M. Thillaye. — Conduite passable, travail nul.
 Note de M. Thillaye. — Conduite passable, travail nul.
 Note d'étude. — Se conduit assez bien par intervalles, et
 de temps à autre se conduit aussi fort mal.Ses dispositions,
-pour les sciences sont connues. Lorsqu'il est à son travail, 1/4
+pour les sciences sont connues. Lorsqu'il est à son travail,
 il s'en occupe exclusivement, et il perd rarement son temps.
 Ses progrès sont proportionnés à l'étendue de ses moyens
 
-la vie d'Évariste Galois LE
-[p. 90] et à son goût pour les sciences. Son caractère est bizarre, A
+[p. 90] et à son goût pour les sciences. Son caractère est bizarre,
 et il affecte plus de bizarrerie qu'il n'en a réellement.
-tenue dans les exercices religieux n'est pas toujours aussi;
+Sa tenue dans les exercices religieux n'est pas toujours aussi;
 bonne qu'on pourrait le désirer. Sa santé est bonne.:
 Note de M. Richard. — Conduite bonne, travail satisfaisant.
 Note de M. Thillaye. — Fort distrait, travail nul.
@@ -2569,10 +2566,10 @@ humeur de M. Guigniault à notre égard.
 Décidément, M. Guigniault est piqué que nous l'ayons
 appelé: Directeur musqué de l'École normale. Monsieur
 veut avoir le langage, le ton, toutes les manières des doctrinaires, voire même le canapé, et que nous n'en disions
-mot; nous nous tenons pour avertis. Ainsi, nous ne nous “Vi
-permettrons plus à son égard cet accompagnement de personnalités grossières dont la pudeur publique a déjà fait +4
+mot; nous nous tenons pour avertis. Ainsi, nous ne nous
+permettrons plus à son égard cet accompagnement de personnalités grossières dont la pudeur publique a déjà fait
 maintes fois justice; nous comprenons parfaitement que
-les personnalités paraîtront toujours très grossières aux à
+les personnalités paraîtront toujours très grossières aux
 
 [p. 91] gens qui veulent faire tranquillement leur chemin et sans
 qu'on les observe; à l'avenir, si nous voyons quelques
@@ -2580,7 +2577,7 @@ personnes donner des coups de coude à droite et à gauche
 et renverser tout ce qui les gêne sur leur passage, nous
 ferons comme si nous n'avions rien vu et nous prendrons
 notre lorgnon pour prouver que nous avons la vue basse;
-habilement profiter de la maladie de M. Gibbon, directeur
+au lieu de dire grossièrement à M. Guigniault qu'il a su habilement profiter de la maladie de M. Gibbon, directeur
 des études à l'École préparatoire, pour se glisser à sa
 place, nous nous exprimerons d'une manière vague sur le
 compte des ambitieux, des intrigants; au lieu de dire que
@@ -2590,9 +2587,9 @@ puis celui d'inspecteur général des études; au lieu de dire,
 encore par conjecture, qu'il s'accommoderait volontiers du
 titre de conseiller-chef de l'École normale, s'il était assez
 
-; heureux pour obtenir qu'on rétablit la chose sur l'ancien
-pied, nous préférerons blàmer d'une manière générale les
-avancements trop rapides: cela n'afilige personne, et on ne
+heureux pour obtenir qu'on rétablit la chose sur l'ancien
+pied, nous préférerons blâmer d'une manière générale les
+avancements trop rapides: cela n'afflige personne, et on ne
 se cause pas de chagrin à soi-même; au lieu de dire que,
 non content de tout cela, il travaille à se procurer aux
 dépens des autres toutes les petites commodités de la vie,
@@ -2670,7 +2667,7 @@ Gazette des Écoles, qu'il appartient, Monsieur le Ministre,
 de provoquer des mesures qui mettent enfin terme au
 scandale périlleux donné chaque jour par cette feuille,
 dans le sein même de l'Université. Mais qu'il me soit
-perfnis, comme chef du premier établissement universitaire, de déplorer les menées ouvertes qui ne tendent à rien
+perdis, comme chef du premier établissement universitaire, de déplorer les menées ouvertes qui ne tendent à rien
 moins qu'à diviser les maîtres d'avec les élèves, les élèves
 d'avec eux-mêmes, et à semer partout la défiance et le
 désordre. Non pas que l'École normale ait rien à craindre
@@ -2680,15 +2677,14 @@ gens qui la composent; ils se sont conduits avec une fermeté pleine de modérat
 répondre d'eux comme ils répondent de moi. Mais le mal,
 aussitôt expulsé qu'introduit parmi nous, se propage dans
 
-la vie d'Évariste Galois
-[p. 94] d'autres établissements où ilne trouve point le contrepoids
-de l'âgeet des lumières. Déjà nous en avons vu les effets
+[p. 94] d'autres établissements où il ne trouve point le contrepoids
+de l'âge et des lumières. Déjà nous en avons vu les effets
 déplorables. Je m'arrête, Monsieur le Ministre; les excès
 dont je parle n'ont pu manquer de fixer votre attention.
 Bientôt, sans doute, des mesures, telles qu'on est en droit
 de les attendre du chef suprême de l'Université, donneront
 la discipline sans laquelle il ne saurait exister d'études, et
-quiest pour nous la condition du travail, au même titre
+qui est pour nous la condition du travail, au même titre
 que l'ordre est la condition de la liberté.
 
 (En marge de cette lettre se trouve le brouillon de l'arrêté;
@@ -2699,22 +2695,22 @@ de nos meilleurs élèves placés cette année.., jeune homme
 aussi distingué par le caractère que par le talent, et qui
 mérita d'être quelquefois le dépositaire de mes plus secrètes
 pensées, durant les temps difficiles que nous avons parcourus ensemble ».
-. Tous mes anciens camarades savent comme moi que à
+. Tous mes anciens camarades savent comme moi que
 l'inébranlable fermeté de M. Guigniault a seule soutenu
 l'École dans des temps bien difficiles; ils savent tous que;
-si, depuis le 8 août 1829, M. Guigniault n'a pas résigné ses À
+si, depuis le 8 août 1829, M. Guigniault n'a pas résigné ses
 fonctions de Directeur, c'est uniquement dans l'intérêt de
 l'École; ils savent que nous aurions tous regardé le départ
 de M. Guigniault comme le signal de notre dispersion, car
-avec lui la liberté aurait disparu de l'École... À
+avec lui la liberté aurait disparu de l'École...
 Aussitôt que M. Guigniault connut les ordonnances subversives de la Constitution, il me fit venir à différentes
 reprises avec quelques-uns de mes camarades choisis tantôt
 parmi les anciens, tantôt parmi les nouveaux; il nous dit:
 qu'une lutte longue et terrible allait s'engager entre le pays
-et le gouvernement; que, quel que fùt le sort de l'École,
+et le gouvernement; que, quel que fût le sort de l'École,
 
 [p. 95] notre place dans cette lutte était marquée, que nous devions
-nous dévouer au triomphe des opinions libérales, ete. Ilne
+nous dévouer au triomphe des opinions libérales, etc. Une
 pouvait point prévoir alors que dans trois jours le peuple
 aurait puni le parjure et conquis la liberté.
 
@@ -2756,22 +2752,21 @@ nous au convoi; nous avions tous pris les couleurs nationales; seul, il n'avait 
 la vie d''Épariste Galois RATER
 [p. 96] dit-il, vous m'avez devancé, mais il y a longtemps que nous
 la portions dans notre cœur; on peut la porter là aussi.
-Nous savions tous qu'il disait vrai...
+» Nous savions tous qu'il disait vrai...
 A SON EXPULSION
 (Communiquée par le fils de cet élève, M. L., normalien
 lui-même)
-Mon cher Prosper,
+École normale, Il décembre 1830 Mon cher Prosper,
 Des événements d'un caractère très grave se sont passés
-à l'École depuis que je ne t'ai vu; et je vais Ven parler,
+à l'École depuis que je ne t'ai vu; et je vais t'en parler,
 quoiqu'ils ne m'aient pas atteint; tu pourrais croire en
 lisant certains journaux que je suis impliqué dans l'affaire.
 Un de mes condisciples, mauvais sujet s'il en fut, du
-caractère le plus profondément pervers et sournoïis, avait
+caractère le plus profondément pervers et sournois, avait
 à se plaindre de notre directeur, qui l'avait consigné indéfiniment. Notre mauvais garnement nourrissait une haine
-secrète, et méditait un projet dontil avaitmême parlé à plu-.
-sieurs d'entre nous; mais nous n'avions jamais voulu y
+secrète, et méditait un projet dontil avait même parlé à plusieurs d'entre nous; mais nous n'avions jamais voulu y
 ajouter foi tant il nous paraissait absurde. Enfin, il y
-quinze jours environ, notre directeur écrivit dans le Lycée,
+a quinze jours environ, notre directeur écrivit dans le Lycée,
 journal de l'Université, une lettre contre le rédacteur de la.
 Gazette des Écoles, nommé Guyard. L'élève mécontent
 saisit cette occasion d'envoyer au sieur Guyard une lettre.
@@ -2781,9 +2776,8 @@ bassement mensongères. Tu penses quel effet a produit
 cette lettre et sur l'esprit du directeur, et sur les esprits des
 élèves. Il y eut grande rumeur, on lança des soupçons, on
 se réunit et l'on convint de le démentir publiquement par
-la voie du même journal qui avait l'impudeur d'accueillir ses pitoyables calomnies. Nous envoyämes donc à à
-
-M. [p. 97] Guyard une lettre justificative signée de tous les élèves
+la voie du même journal qui avait eu l'impudeur d'accueillir ses pitoyables calomnies. Nous envoyämes donc [p. 97] à
+Guyard une lettre justificative signée de tous les élèves
 alors présents à l'École. Le sieur Guyard ne voulut pas
 insérer la lettre sous prétexte que certains élèves avaient
 mis des restrictions à certains articles de notre lettre.
@@ -2793,7 +2787,7 @@ on aura recours à l'huissier. M. Guigniault nous rassembla
 plusieurs fois chez lui et nous témoigna toute sa douleur,
 et en même temps la satisfaction qu'il avait éprouvée en
 apprenant nos démarches pour le justifier complètement
-auprès du public. nous rassembla jeudi dernier, et nous
+auprès du public. Il nous rassembla jeudi dernier, et nous
 déclara l'intention de sévir contre le traître comme il le
 méritait; et en effet, le jeudi soir, il n'était plus à l'École.
 Sais-tu que ce misérable n'a que sa mère presque réduite
@@ -2806,7 +2800,7 @@ de l'École, est venu nous dire adieu...
 
 (Archives du Ministère de l'Instruction publique)
 
-le rapport de M. Guigniault, directeur de l'École normale, relatif au renvoi provisoire de Galois et les motifs à
+Sur le rapport de M. le conseiller Cousin, Vu le rapport de M. Guigniault, directeur de l'École normale, relatif au renvoi provisoire de Galois et les motifs à
 l'appui,
 
 Arrêté :
@@ -2829,7 +2823,7 @@ Signalement :
 LORIE EN
 L'an mil huit cent trente-deux, le 22 janvier, le dénommé
 en l'écrou ci-contre a été transféré à la Force, par ordre
-Réintégré le 31 janvier 1832.
+de M. le Préfet de police. Réintégré le 31 janvier 1832.
 Transféré à la maison de santé du sieur Faultrier, rue de
 l'Oursine numéro 86, le 16 mars 1832.
 Signé :
@@ -2851,7 +2845,7 @@ Le greffier en chef,
 (Archives de la Préfecture de la Seine. — Reconstitution
 des actes de l'Etat-civil)
 
-Expédition délivrée sur papier libre, en exécution de la loi du 12 février 1872, par maitre Bournet de Verron, notaire à Paris, soussigné,
+Expédition délivrée sur papier libre, en exécution de la loi du 12 février 1872, par maître Bournet de Verron, notaire à Paris, soussigné,
 
 le 30 décembre mil huit cent soixante-douze, d'une copie authentique
 
@@ -2865,9 +2859,8 @@ mairie du premier juin 1832, à midi. Acte de décès d'Évariste Galois, décé
 Bourg-la-Reine (Seine), célibataire, fils de feu NicolasGabriel Galois et d'Adélaïde-Marie Demante. Sur la déclaration de Paul Sylvestre, âgé de 38 ans, et de Charles
 Chapais, âgé de 26 ans, employés audit hôpital, y demeurant, lesquels ont signé par devant nous, maire du
 
-la vie d'Évariste Galois le
 [p. 100] douzième arrondissement de Paris, lecture faite dudit acte.:
-— Signé: Sylvestre, Chapais et Auguste Salleron, maire. +11
+— Signé: Sylvestre, Chapais et Auguste Salleron, maire.
 Pour copie conforme, Paris, le 29 mars 1848.
 Le Maire du douzième arrondissement,
 Signé :

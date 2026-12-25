@@ -162,7 +162,7 @@ en Russie; — traduction J.-W. Bienstock; le premier, introduit par P. Birukov;
 dans le même cahier:
 Cahiers de la Quinzaine, — les œuvres de Tolstoi.
 
-[p. XIII] Le courrier que l'on lire fait, comme tous les
+[p. XIII] Le courrier que l'on va lire fait, comme tous les
 courriers des cahiers, dont on a pu lire ci-dessus un
 énoncé beaucoup trop succinct, un témoignage direct.
 Comme son titre l'indique, il est et il forme un témoignage direct sur cette précédente reprise de la Révolution en Russie que furent les événements du 22 janvier
@@ -176,7 +176,7 @@ changés! Sitôt que de ce jour. Je ne trahirai aucun
 secret en rapportant que Jaurès alors venait de loin en
 loin me voir à l'imprimerie. De Passy à Suresnes, parle
 bois, la route est belle. Jaurès qui en ce temps-là travaillait beaucoup, beaucoup trop, à ses articles de
-Petite République, et surtout à son énorme Histoire socialiste de la Révolution française, Constituante, LégisXIU
+la Petite République, et surtout à son énorme Histoire socialiste de la Révolution française, Constituante, LégisXIU
 
 [p. XIV] Convention, quatre énormes volumes au moins,
 
@@ -186,21 +186,19 @@ pas toujours très bien tant de travail. Qui l'eût porté, à
 sa place? Il éprouvait le besoin, par excès de travail,
 lourdeur de tête, afflux sanguin, — il est sanguin, —
 
-: congestion, aux yeux, — toutes les misères de celui qui
+congestion, aux yeux, — toutes les misères de celui qui
 
 lit, qui écrit, et qui corrige des épreuves, il éprouvait le
 besoin de faire l'après-midi régulièrement une promenade, une marche, un peu solide, à pied. Le Bois est
 
 une des beautés monumentales de Paris. Et les routes
 
-un peu fermes sont belles sous le pied. De Passy à Su-
+un peu fermes sont belles sous le pied. De Passy à Suresnes il y a trente-cinq minutes, sans se presser. Jaurès venait de loin en loin me trouver à l'imprimerie. J'y
 
-resnes il y a trente-cinq minutes, sans se presser. Jaurès venait de loin en loin me trouver à l'imprimerie. J'y
-
-ù étais presque toujours. Ensemble nous partions par les
+étais presque toujours. Ensemble nous partions par les
 routes bien courbes et par les droites avenues, soit que
 
-je dusse revenir ensuite à l'imprimerie pour y finir ma Le
+je dusse revenir ensuite à l'imprimerie pour y finir ma
 journée, soit que cette reconduite me fût un chemin de
 
 retourner dans Paris.
@@ -209,20 +207,18 @@ Les personnes qui m'ont quelquefois reproché de
 
 garder pour Jaurès des ménagements excessifs n'ont
 
-; évidemment point connu le Jaurès que je connaissais
+évidemment point connu le Jaurès que je connaissais
 
-À pendant ces promenades retentissantes. Nous pouvions
+pendant ces promenades retentissantes. Nous pouvions
 nous voir et causer et marcher ensemble honnêtement.
 
 Sans aucune compromission d'aucune sorte. Sans
 
-: faiblesse de l'un ni de l'autre. Il avait été, dans les
+faiblesse de l'un ni de l'autre. Il avait été, dans les
 
 meilleures conditions du monde, l'un de nos collaborateurs. Et puis enfin, en ce temps-là, il était Jaurès. Et
 
-je n'étais point en reste avec lui. A titre de collabora-
-
-4 teur il nous avait fourni de la très bonne copie. A titre
+je n'étais point en reste avec lui. A titre de collaborateur il nous avait fourni de la très bonne copie. A titre
 de gérant je lui en avais fait des éditions comme il n'en
 
 avait jamais eu, comme il n'en a jamais eu depuis,
@@ -237,11 +233,11 @@ bons offices qui lient, un honnête homme. Éternellement.
 Mais j'avais toujours conduit nos relations de librairie,
 et toutes autres, j'avais toujours administré mes sentiments mêmes de telle sorte que mon compte créditeur
 débordât toujours mon compte débiteur d'une assez
-large marge. Il y dans la vie, de ces profonds pressentiments.
+large marge. Il y a, dans la vie, de ces profonds pressentiments.
 
 Comme alors les pressentiments me venaient, anticipant les tristesses ultérieures, ainsi aujourd'hui, et.
 réciproquement, par le ministère de cette collaboration
-Avenard, les souvenirs m''assaillent, rappelant les illusions publiques à jamais perdues. Qui alors ne sefûüt
+Avenard, les souvenirs m''assaillent, rappelant les illusions publiques à jamais perdues. Qui alors ne se fût
 attaché à lui? Et qui, d'avance attaché, ne se fût maintenu attaché? Son ancienne et son authentique gloire
 de l'ancienne affaire Dreyfus, renforçant, doublant sa
 plus ancienne et sa non moins authentique gloire socialiste, l'entourait encore d'un resplendissement de bonté.
@@ -250,7 +246,7 @@ bon. D'autres pouvaient lui contester d'autres valeurs,
 
 . maïs tout finissait ainsi toujours: Il est bon. Pour ça,
 il est bon. — Et ce fut la période aussi, les quatre ans où
-métant pas député, sorti du monde parlementaire, à
+n'étant pas député, sorti du monde parlementaire,
 presque de tout le monde politique, il eut vraiment dans
 ce pays une situation qu'il n'a jamais retrouvée.
 Un assez grand nombre de personnes me reprochent
@@ -263,34 +259,28 @@ Jaurès bon marcheur et bon causeur, non pas le Jaurès
 ruisselant et rouge des meetings enfumés, ni le Jaurès,
 hélas, rouge et devenu lourdement mondain des salons
 de défense républicaine; mais un Jaurès de plein air et
-; de bois d'automne, un Jaurès comme il eût été s'il ne lui
-fût jamais arrivé malheur, et dont le pied sonnaït sur le
-à sol dur des routes. Un Jaurès des brumes claires et,
-4 dorées' des commencements de l'automne.
-À Un Jaurès qui, bien que venu chez nous des versants
-à des Cévennes et remonté des rives de la Garonne, goû-
-5 tait parfaitement la parfaite beauté des paysages français. Un Jaurès qui admiraïit et qui savait regarder et
+de bois d'automne, un Jaurès comme il eût été s'il ne lui
+fût jamais arrivé malheur, et dont le pied sonnait sur le
+sol dur des routes. Un Jaurès des brumes claires et, dorées' des commencements de l'automne.
+Un Jaurès qui, bien que venu chez nous des versants
+des Cévennes et remonté des rives de la Garonne, goûtait parfaitement la parfaite beauté des paysages français. Un Jaurès qui admirait et qui savait regarder et
 
 cite voir ces merveilleux arbres de l'Ile-de-France, tout dorés
-: par les automnes de ce temps-là. Un Jaurès qui debout
+par les automnes de ce temps-là. Un Jaurès qui debout
 aux grêles parapets de fonte ou de quelque métal du
 pont de Suresnes, regardant vers Puteaux, admirait,
-5 savait admirer en spectateur moderne toute la beauté
-1 industrielle de cette partie de la Seine; ou regardant
+savait admirer en spectateur moderne toute la beauté
+industrielle de cette partie de la Seine; ou regardant
 de l'autre côté, planté debout face au fleuve, il regardait, il admirait, il enregistrait, il voyait, comme un
 Français, le fleuve courbe et noble descendant aux pieds
-: des admirables lignes des coteaux. Il m'expliquait tout
+des admirables lignes des coteaux. Il m'expliquait tout
 
-: cela. Il expliquait toujours tout. Il savait admirablement
+cela. Il expliquait toujours tout. Il savait admirablement
 
-ê expliquer, par des raisons discursives, éloquentes, con-
-
-4 cluantes. Démonstratives. C'est ce qui l'a perdu. Un
+expliquer, par des raisons discursives, éloquentes, concluantes. Démonstratives. C'est ce qui l'a perdu. Un
 
 homme qui est si bien doué pour expliquer tout est mûr
-pour toutes les capitulations. Une capitulation est essen-
-
-È à tiellement une opération par laquelle on se met à
+pour toutes les capitulations. Une capitulation est essentiellement une opération par laquelle on se met à
 
 [p. XVII] expliquer, au lieu d'agir. Et les lâches sont des gens
 qui regorgent d'explications.
@@ -300,7 +290,7 @@ classiques et pour les grands poètes. Il savait du latin.
 Il savait du grec. Il savait énormément par cœur. J'ai
 eu cette bonne fortune, — et cela n'a pas été donné à
 tout le monde, — j'ai eu cette bonne fortune de marcher
-aux côtés de Jaurès récitant, décläamant. Combien
+aux côtés de Jaurès récitant, déclamant. Combien
 d'hommes ont connu les poètes par la retentissante
 voix de Jaurès? Racine et Corneille, Hugo et Vigny,
 Lamartine et jusqu'à Villon, il savait tout ce que l'on
@@ -319,50 +309,47 @@ parfaitement, naturellement, à l'intelligence et au goût
 de ces poètes parfaits de la vallée de la Loire, et des
 environs, qui sont la moelle du génie français, du Bellay,
 
-. l'immortel Ronsard. Il savait les sonnets. Quand vous
+l'immortel Ronsard. Il savait les sonnets. Quand vous
 serez bien vieille, au soir à la chandelle. Dieu veuille
 que ces révélations compromettantes ne lui fassent
 point trop de tort dans sa circonscription.
 
 Il n'y avait d'accidents que quand se rappelant qu'il
 
-[p. XVIII] à avait commencé, normalien, par être un brillant agrégé
+[p. XVIII] avait commencé, normalien, par être un brillant agrégé
 à de philosophie, il entreprenait de faire le philosophe.
-à Alors ces entretiens devenaient désastreux. Un jour
-j'eus le malheur de lui dire que nous suivions très réguFA lièrement les cours de M. Bergson au Collège de France, à
+Alors ces entretiens devenaient désastreux. Un jour
+j'eus le malheur de lui dire que nous suivions très régulièrement les cours de M. Bergson au Collège de France,
 au moins le cours du vendredi. J'eus l'imprudence de lui
-À laisser entendre qu'il faut le suivre pour savoir un peu
-ï ce qui se passe. Immédiatement, en moins de treize nutes, il m'eut fait tout un discours de la philosophie de
+laisser entendre qu'il faut le suivre pour savoir un peu
+ce qui se passe. Immédiatement, en moins de treize minutes, il m'eut fait tout un discours de la philosophie de
 Bergson, dont il ne savait pas, et dont il n'eût pas
 compris, le premier mot. Rien n'y manquait. Mais il
-; avait été le camarade de promotion de M. Bergson
-à dans l'ancienne École Normale, celle qui était supé-
-à rieure. Cela lui suffisait. Ce fut une des fois qu'il commença de m'inquiéter.
+avait été le camarade de promotion de M. Bergson
+dans l'ancienne École Normale, celle qui était supérieure. Cela lui suffisait. Ce fut une des fois qu'il commença de m'inquiéter.
 
-à Il était si éloquent que souvent il s'arrêtait, malgré
-lui, machinalement, pour être éloquent encore davanVe tage; et qu'il marchât ou qu'il fût arrêté, les gens, dans
-À la rue, souvent, s'arrêtaient pour le regarder parler.
-Tous ne le connaissaient point, bien qu'il fût l'hommele
-Lex plus célèbre de France et alors dans tout l'éciat de sa
+Il était si éloquent que souvent il s'arrêtait, malgré
+lui, machinalement, pour être éloquent encore davantage; et qu'il marchât ou qu'il fût arrêté, les gens, dans
+la rue, souvent, s'arrêtaient pour le regarder parler.
+Tous ne le connaissaient point, bien qu'il fût l'homme le
+plus célèbre de France et alors dans tout l'éclat de sa
 gloire. Mais qu'on le connût, ou qu'on ne le connût pas,
-de — et puisque aussi bien nous en sommes au chapitre des
+— et puisque aussi bien nous en sommes au chapitre des
 confessions, — dans ma sotte vanité de jeune homme,
-5 de jeune socialiste, de jeune dreyfusiste, j'étais secrèteke ment flatté d'être publiquement le public, l'hommeWe public, d'un homme aussi célèbre et d'un aussi grand
+de jeune socialiste, de jeune dreyfusiste, j'étais secrètement flatté d'être publiquement le public, l'hommeWe public, d'un homme aussi célèbre et d'un aussi grand
 orateur.
 
-“4 Envoyé de l'Humanité, correspondant de ce journal à
+Envoyé de l'Humanité, correspondant de ce journal à
 Saint-Pétersbourg, Avenard tenait beaucoup à ce qu'il
-füt dit en tête de ce cahier quel bon souvenir il avait
+fût dit en tête de ce cahier quel bon souvenir il avait
 
 [p. XIX] gardé de ses relations professionnelles et généralement
-de toutes ses relations avec le journal dont était
+de toutes ses relations avec le journal dont il était
 devenu ainsi le collaborateur occasionnel, et dont
-j'ajouterai qu'il serait à souhaiter qu'il devint régulière- à
-ment le collaborateur. Que notre collaborateur se rassure. Je le dirai. Je ne le ferai point seulement comme
-un devoir de ma charge. Maïs je le ferai comme accom- \2
-plissant un voyage de retour vers un passé qui fut heureux. S'il faut dire du bien de Herr et de Jaurès, nul ne LS,
+j'ajouterai qu'il serait à souhaiter qu'il devint régulièrement le collaborateur. Que notre collaborateur se rassure. Je le dirai. Je ne le ferai point seulement comme
+un devoir de ma charge. Maïs je le ferai comme accomplissant un voyage de retour vers un passé qui fut heureux. S'il faut dire du bien de Herr et de Jaurès, nul ne
 le fera mieux que moi. Nul autant que moi n'en a l'habitude et n'en sait la manière. Ce fut mon premier, et:
-longtemps mon seul métier. Ce fut mon métier pendant À
+longtemps mon seul métier. Ce fut mon métier pendant
 plusieurs années, pendant toutes les années de mon
 apprentissage.
 
@@ -376,43 +363,42 @@ simple peuple, je vois, comme tout le monde, beaucoup
 de mouvements que les grands ne voient pas.
 
 La dernière fois, donc, la dernière fois que je vis
-Jaurès, dans ces conditions, etie ne l'ai jamais revu non
+Jaurès, dans ces conditions, et je ne l'ai jamais revu non
 
-, plus dans aucunes autres conditions, ce fut précisément
+plus dans aucunes autres conditions, ce fut précisément
 pendant les mois qu'il préparait ce journal qui est
 devenu l'Humanité. Les vieilles gens se rappellent
 encore tout ce que l'on attendait de ce journal en formation. Le journal de Jaurès! on en avait plein les années
 à venir. Depuis des années on savait bien, on avait
 bien dit que Jaurès finirait par faire son journal. Enfin
 
-We. [p. XX] on aurait, on verrait, on allait voir le journal de Jaurès.
+[p. XX] on aurait, on verrait, on allait voir le journal de Jaurès.
 On attendait. Il ne fallait rien dire. Ce serait un journal
 comme on n'en avait jamais vu. Le journal de Jaurès,
 enfin. Ce mot disait tout. Ce mot valait tout. On verrait
 ce que ce serait que le journal de Jaurès. Les titres
 Ce fut sur ces entrefaites qu'arrivant un jour à
-"RS l'imprimerie un peu de temps après le déjeuner les
+l'imprimerie un peu de temps après le déjeuner les
 imprimeurs me dirent: Vous savez, que Jaurès est venu
-vous demander. Ils n'étaient pas peu fiers, les imprire meurs, de me faire cette commission, parce que la vénéns) ration que les anciens sujets avaient pour le roi de
-+4 France n'était rien auprès des sentiments que nos
-4 modernes citoyens nourrissent pour les grands chefs de
-put leur démocratie.
+vous demander. Ils n'étaient pas peu fiers, les imprimeurs, de me faire cette commission, parce que la vénération que les anciens sujets avaient pour le roi de
+France n'était rien auprès des sentiments que nos
+modernes citoyens nourrissent pour les grands chefs de
+leur démocratie.
 Il y avait dès lors fort longtemps que je n'avais pas
-é revu Jaurès, depuis qu'il était redevenu député. Sa
-ke. capitulation devant la démagogie combiste et bientôt
+revu Jaurès, depuis qu'il était redevenu député. Sa
+capitulation devant la démagogie combiste et bientôt
 sa complicité dans la démagogie combiste avait achevé
-: 1 de consommer une séparation dont le point d'origine se
-a. perdait dans les établissements de nos plus anciennes
-1 relations. Pourtant quand les imprimeurs m'eurent ainsi
-A rapporté que Jaurès était venu me demander, je me dis
-De que somme toute j'étais le plus jeune, un tout jeune
-4 2 homme en comparaison de lui, que par conséquent je
+de consommer une séparation dont le point d'origine se
+perdait dans les établissements de nos plus anciennes
+relations. Pourtant quand les imprimeurs m'eurent ainsi
+rapporté que Jaurès était venu me demander, je me dis
+que somme toute j'étais le plus jeune, un tout jeune
+homme en comparaison de lui, que par conséquent je
 lui devais le respect, que je devais lui céder le pas, que
-D. nos anciennes relations n'avaient jamais rien que
+nos anciennes relations n'avaient jamais rien eu que
 d'honnête et de hautement honorable, que le souvenir.
 m'en serait toujours précieux, que je pouvais donc, que
-ne je devais faire la deuxième démarche. Je me pré-
-À "4 sentai chez lui peut-être le lendemain matin. Il n'est pas
+je devais faire la deuxième démarche. Je me présentai chez lui peut-être le lendemain matin. Il n'est pas
 une des maisons où je suis allé une fois où je ne puisse
 
 [p. XXI] honorablement retourner. Peu d'hommes publics pourraient en dire autant.
@@ -437,43 +423,41 @@ Au moment de lui serrer la main pour cette dernière
 fois, revenant sur ce qui était ma pensée depuis la
 veille, et depuis le commencement de ma visite, je lui
 dis: Je croyais que vous étiez venu me voir hier à l'imprimerie pour me parler de votre journal. — Un peu
-précipitamment : non. — Quelques instants auparavant :
+précipitamment : non. — Quelques instants auparavant
 il m'avait dit d'un ton épuisé: Je fais des courses, des
 démarches. — Il était et paraissait fatigué. — Les gens
 ne marchent pas. Les gens sont fatigués. Les gens ne
 valent pas cher. Il était lassé, voûté, ravagé. Je n'ai
 jamais vu rien ni personne d'aussi triste, d'aussi
 
-: [p. XXII] désolant, d'aussi désolé, que cet optimiste professionnel.
+[p. XXII] désolant, d'aussi désolé, que cet optimiste professionnel.
 Avait-il dès lors, et depuis quelque temps, par ces
-ni: démarches mêmes, un pressentiment de la vie atroce où
-:. il allait entrer. Ce jour, ce temps avait dans sa vie une
-ï importance capitale. Pour la dernière fois il quittait la
-51% vie libre, la vie honnête, la vie de plein air du simple
+démarches mêmes, un pressentiment de la vie atroce où
+il allait entrer. Ce jour, ce temps avait dans sa vie une
+importance capitale. Pour la dernière fois il quittait la
+vie libre, la vie honnête, la vie de plein air du simple
 citoyen; pour la dernière fois, et irrévocablement, il
 allait plonger, faire le plongeon dans la politique. Il
-14 était frappé d'une grande tristesse. Il assistait à sa prode; pre déchéance. Et comme il est naturellement éloquent,
-3. dans son cœur il se plaignaït fort éloquemment. Sa
-pue fe: main sur les chevaux laissait flotter les rênes. Je lui
+était frappé d'une grande tristesse. Il assistait à sa propre déchéance. Et comme il est naturellement éloquent,
+dans son cœur il se plaignait fort éloquemment. Sa
+main sur les chevaux laissait flotter les rênes. Je lui
 ni dis: Écoutez. Vous savez bien que je ne vous demande
-ES pas d'entrer dans votre journal. Ma vie appartient tout:
+pas d'entrer dans votre journal. Ma vie appartient tout:
 À entière aux cahiers. Mais j'ai autour de moi, ou enfin il
-4 y a aux cahiers un certain nombre de jeunes gens que
+y a aux cahiers un certain nombre de jeunes gens que
 vous pourriez faire entrer. Ils ne sont point célèbres. Ils
 ne courent point après la gloire. Mais ils sont sérieux.
 Et ils ont la vertu qui est devenue la plus rare dans les
-1 21 temps modernes: la fidélité. Ce n'est point par la fidé-
-Ê si lité que brillent ceux qui vous entourent. Et moi, vous
-4 savez par quelles crises, par quelles misères les cahiers
-É À SQSS ont passé depuis cinq ans: pas un de mes collabora-
-( teurs ne m'a lâché. Cela vaut encore mieux que tout ce
+temps modernes: la fidélité. Ce n'est point par la fidélité que brillent ceux qui vous entourent. Et moi, vous
+savez par quelles crises, par quelles misères les cahiers
+É À SQSS ont passé depuis cinq ans: pas un de mes collaborateurs ne m'a lâché. Cela vaut encore mieux que tout ce
 que j'ai publié. C'est sans doute la première fois que ce
-; fait se produit depuis le commencement de la troisième
+fait se produit depuis le commencement de la troisième
 République.
 a 11 était embarrassé. J'insistai: Croyez-vous, par
-: 4 exemple, que si vous débutiez par donner en feuilleton
-ê ï 1.20 à le Coste de Lavergne, cela n'aurait pas un sens? Alors
-4 ï À il commença d'élever un peu les bras au ciel d'un air
+exemple, que si vous débutiez par donner en feuilleton
+le Coste de Lavergne, cela n'aurait pas un sens? Alors
+il commença d'élever un peu les bras au ciel d'un air
 
 [p. XXIII] désolé: Vous savez bien ce que c'est. J'avais mon personnel plein avant de commencer. Il est plus facile
 d'avoir des collaborateurs que de trouver des commanditaires.
@@ -503,53 +487,45 @@ routes, égaré dans les fondrières. C'est dans cet esprit
 que je l'ai suivi de loin, moi-même reperdu dans la
 foule, refoulé dans le peuple. C'est dans cet esprit
 que j'ai assisté à cette longue déchéance, que jai
-suivi, de l'une à l'autre continäment, cette série ininterrompue de capitulations et de complicités; capitulation
+suivi, de l'une à l'autre continûment, cette série ininterrompue de capitulations et de complicités; capitulation
 par l'amnistie devant la démagogie réactionnaire natio-
 
-+4 [p. XXIV] aussitôt et comme en continuation du même geste capi-
++4 [p. XXIV] aussitôt et comme en continuation du même geste capitulation devant la démagogie combiste et complicité
+dans la démagogie combiste; religion, superstition du
 
-54 tulation devant la démagogie combiste et complicité
-5 dans la démagogie combiste; religion, superstition du
-
-4 bloc, poursuivie dans les excès mêmes où la justice
-1 ê demandait qu'elle ne s'exerçât point; et aujourd'hui
+bloc, poursuivie dans les excès mêmes où la justice
+demandait qu'elle ne s'exerçât point; et aujourd'hui
 tout au contraire, brusquement, rupture de la défense
-républicaine jusque dans les utilités où elle était légi-
-
-L.; time; c'est-à-dire ici capitulation devant la vieille démagogie guesdiste et devant la démagogie hervéiste,
+républicaine jusque dans les utilités où elle était légitime; c'est-à-dire ici capitulation devant la vieille démagogie guesdiste et devant la démagogie hervéiste,
 
 :3180 récente; toujours cette maladie et cette manie de quelque
 ©4163 unité, unité socialiste, unité républicaine, et derechef
 
 unité socialiste, qui dans sa tête fatiguée successivement
-4 se battent; pour ne point parler de cette louche et trouble
-5 et incompréhensible campagne contre madame Syveton
+se battent; pour ne point parler de cette louche et trouble
+et incompréhensible campagne contre madame Syveton
 
 accusée, campagne poussée à fond, on n'a jamais
 
-pourquoi, la seule campagne que Jaurès ait jamais
+su pourquoi, la seule campagne que Jaurès ait jamais
 poussée à fond, odieuse et insensée, ou odieuse et criminelle, ou bien d'avoir été faite, ou de n'avoir pas été
 
 continuée.
 
-‘ju De cette même distance et dans ce même esprit,
-hr: d'aussi loin j'ai regardé son journal. Je ne dis pas que
+De cette même distance et dans ce même esprit,
+d'aussi loin j'ai regardé son journal. Je ne dis pas que
 
-RAS je l'ai lu. Un journal plus gris que la Lanterne, aussi
+je l'ai lu. Un journal plus gris que la Lanterne, aussi
 
-a bas que son ancienne Petite République, suintant la
+bas que son ancienne Petite République, suintant la
 
 politique, et toujours quelque unité, suintant toujours,
 
 surtout, le commandement de croire, une inlassable et
 
-À inrebutable autorité de commandement, et cette four-
+inrebutable autorité de commandement, et cette fourberie particulière par laquelle tout est disposé, composé, ou omis dans un journal pour et de manière que
 
-NX: berie particulière par laquelle tout est disposé, com-
-
-Le. posé, ou omis dans un journal pour et de manière que
-
-PE: le lecteur soit incliné, conduit, séduit à voir comme le
+le lecteur soit incliné, conduit, séduit à voir comme le
 patron veut que l'on voie.
 
 Son personnel, ce personnel dont il était plein avant
@@ -586,17 +562,17 @@ Avenard.
 
 [p. XXVI] Il y a deux espèces de normaliens et d'agrégés: ceux
 24 à métier équivalent; c'est-à-dire ceux qui de quelque
-de - manière font leur classe; nous en sommes; et nous
+manière font leur classe; nous en sommes; et nous
 devons les respecter comme on doit respecter tout honnête homme qui cherche à gagner honnêtement sa vie.
 Mais nous devons mépriser toute cette tourbe, toute
-ta À cette horde, tous ces jeunes arrivistes, à peine dignes,
-DE indignes même du nom même d'ambitieux, qui ne
-à à. demandent à leurs titres universitaires que le privilège
-: ï d'entrer les premiers dans la politique, les mains basses.
-à Jaurès me reprochaït de disposer des autres et de la
-A vie des autres. Je n'ai jamais eu l'impression d'une vie
-Ne manquée, d'une destinée manquée, comme en voyant
-MAD ce pauvre minable fiacre s'éloigner en boitillant, désormais engagé dans la mauvaise voie, qui était, je pense,
+cette horde, tous ces jeunes arrivistes, à peine dignes,
+indignes même du nom même d'ambitieux, qui ne
+demandent à leurs titres universitaires que le privilège
+d'entrer les premiers dans la politique, les mains basses.
+Jaurès me reprochait de disposer des autres et de la
+vie des autres. Je n'ai jamais eu l'impression d'une vie
+manquée, d'une destinée manquée, comme en voyant
+ce pauvre minable fiacre s'éloigner en boitillant, désormais engagé dans la mauvaise voie, qui était, je pense,
 4) É la rue Boissière:;
 
 Ê Daigne, daigne, mon Dieu, sur Mathan et sur elle,
@@ -606,69 +582,66 @@ sa Répandre cet esprit d'imprudence et d'erreur,
 
 ne En tête des lettres, le seigneur Léon Blum, baron
 déclinatoire, prince des déclanchements. Et aujourd'hui
-se la récompense de Jaurès, la voici; aujourd'hui la situa100 tion est la suivante, que ce même Léon Blum, constatant
+la récompense de Jaurès, la voici; aujourd'hui la situation est la suivante, que ce même Léon Blum, constatant
 le désastre, voyant que le journal a dévoré toutes ses
-commandites, avec un appétit insatiable, et d'un mou-
-ù Le vement si régulier qu'il semblait un mouvement d'horA loge, et que nonobstant il ne peut trouver aucuns lecMia teurs, que sans doute il a baissé ou qu'il baisse, en
+commandites, avec un appétit insatiable, et d'un mouvement si régulier qu'il semblait un mouvement d'horA loge, et que nonobstant il ne peut trouver aucuns lecteurs, que sans doute il a baissé ou qu'il baisse, en
 admettant qu'il soit ou qu'il ait été jamais en situation
 
 OR ne en PAPE DAS: .
 
 [p. XXVII] de baisser, aujourd'hui la situation est la suivante: que
-- Léon Blum le bon apôtre donnerait volontiers onze ans
-._ de la vie du patron pour être ailleurs. Il a bien voulu
-- entrer dans l'Humanité pour se faire un nom. A présent Pour
-; que le nom est fait, il voudrait bien sortir, pour utiliser 5 à
+Léon Blum le bon apôtre donnerait volontiers onze ans
+de la vie du patron pour être ailleurs. Il a bien voulu
+entrer dans l'Humanité pour se faire un nom. A présent Pour
+; que le nom est fait, il voudrait bien sortir, pour utiliser
 ce nom. Et la situation est aujourd'hui la suivante, que
 tout le monde à Paris sait, et que tout le monde dit que
 Léon Blum a depuis de longs mois posé sa candidature
 à la critique, ou à la chronique littéraire du Temps,
-qui pourtant n'est point vacante, succession qui n'est à
+qui pourtant n'est point vacante, succession qui n'est
 pas même ouverte, et qu'il ne dépend heureusement pas; à
 de lui de faire ouvrir. De sorte que la situation de.#
-Jaurès en dernière analyse est devenue celle-ci: qu'il a {:6420 » mis et qu'il aujourd'hui, à la tête de ses services lit-
-- téraires, s'il y est encore, un homme qui manifeste avec à
-- enthousiasme, le seul enthousiasme qu'on lui ait jamais
-connu, le violent désir qu'il aurait d'être aïlleurs, un
-. homme qui fait jouer ses influences, qui fait marcher ses
+Jaurès en dernière analyse est devenue celle-ci: qu'il a {:6420 » mis et qu'il a, aujourd'hui, à la tête de ses services littéraires, s'il y est encore, un homme qui manifeste avec
+enthousiasme, le seul enthousiasme qu'on lui ait jamais
+connu, le violent désir qu'il aurait d'être ailleurs, un
+homme qui fait jouer ses influences, qui fait marcher ses
 amis, un homme enfin qui au vu et au su de tout Paris
-donnerait quinze ans et quart de la vie de son patron RTS
-- pour monter de l'Humanité au Temps. Belle situation ne
+donnerait quinze ans et quart de la vie de son patron
+pour monter de l'Humanité au Temps. Belle situation ne
 pour un journal, et point démoralisante.
-sont d'ailleurs d'immenses quantités, dans le parti
-._ socialiste que l'on nous a fait, qui n'ont jamais vu dans Le
-leurs situations socialistes que des marchepieds pour {VS
-4 atteindre à des situations bourgeoises, beaucoup plus
+Ils sont d'ailleurs d'immenses quantités, dans le parti
+socialiste que l'on nous a fait, qui n'ont jamais vu dans
+leurs situations socialistes que des marchepieds pour
+atteindre à des situations bourgeoises, beaucoup plus
 sérieuses, qui, pour passer dans l'autre camp, n'attendent qu'un moment favorable, qui vendraient toutes
 « les saintes huiles pour être appointés cinq cents francs:
 par mois, qui enfin donneraient cent cinquante-et-un
-. ans de la vie de la cité socialiste pour seulement passer à
+ans de la vie de la cité socialiste pour seulement passer à
 
 [p. XXVIII] Voilà des accidents que Jaurès n'eût pas craints s'il
-n'avait point été chercher ses hommes ailleurs, si luifi] même il n'était point parti se balader ailleurs, dans des
-- pays perdus; voilà des accidents qu'il n'eût point à
+n'avait point été chercher ses hommes ailleurs, si luimême il n'était point parti se balader ailleurs, dans des
+pays perdus; voilà des accidents qu'il n'eût point eu à
 redouter, des petits lâchages qu'il n'eût point risqué
 d'avoir à subir, s'il n'eût point pris des hommes comme
 Léon Blum, ayant à prendre des hommes comme raud. Comme les deux Tharaud, qui sont la constance
-à même. Quand on pense que Herr pouvait prendre les
-ii: deux Tharaud, -qu'il avait sous la main, puisqu'ils
-à s'étaient résolus à devenir en partie des journalistes.
+même. Quand on pense que Herr pouvait prendre les
+deux Tharaud, -qu'il avait sous la main, puisqu'ils
+s'étaient résolus à devenir en partie des journalistes.
 Et quand on pense que l'on s'est amusé à les laisser
-à filer ailleurs. C'était jouer la difficulté. C'était jouer la
-ê ruine. C'était jouer la misère et la trahison. Et c'est
-4 ainsi que l'on fait les maisons mauvaises.
+filer ailleurs. C'était jouer la difficulté. C'était jouer la
+ruine. C'était jouer la misère et la trahison. Et c'est
+ainsi que l'on fait les maisons mauvaises.
 Voilà un accident, enfin, que ni Herr ni Jaurès
 n'avaient à redouter avec un homme comme était notre
 collaborateur Avenard. Et je ne puis pas m'empêcher de
-noter que l'Humanité a eu deux fois des correspondances qui ont attiré l'attention. Et aux deux foisles auj teurs de ces correspondances étaient des hommes qui
+noter que l'Humanité a eu deux fois des correspondances qui ont attiré l'attention. Et aux deux fois les auteurs de ces correspondances étaient des hommes qui
 n'étaient point d'ailleurs, qui étaient de ce pays-ci, qui
 tenaient à nous de quelque façon. La première de
-à ces deux fois ‘fut, presque aussitôt après la fondation du journal, quelques semaines après, je crois,
+ces deux fois ‘fut, presque aussitôt après la fondation du journal, quelques semaines après, je crois,
 « peut-être moins, le reportage d'un voyage à Rome et en
 Italie qui était, si mes souvenirs sont exacts, le voyage
-À du président de la République en visite auprès des verains et du peuple italien. L'auteur de ce reportage
-très remarqué était déjà un homme sur qui je n'ai assu-
-à rément aucuns droits à faire valoir, un homme que je
+du président de la République en visite auprès des souverains et du peuple italien. L'auteur de ce reportage
+très remarqué était déjà un homme sur qui je n'ai assurément aucuns droits à faire valoir, un homme que je
 
 [p. XXIX] ne veux point tirer à nous, un homme qui a pour Jaurès
 une affection profonde, manifestée ici même dans son
@@ -679,7 +652,7 @@ relations dont sont sortis Pages libres et les cahiers,
 puisqu'il s'agit de notre collaborateur Daniel Halévy.
 De tels hommes font ce que ne savent point faire nos
 omniscients agrégés, d'incompétence universelle, omniscients sans avoir jamais rien appris, juges de science
-compétence étendue. La deuxième correspondance est AS
+à compétence étendue. La deuxième correspondance est
 aujourd'hui celle de notre collaborateur Avenard.
 Non seulement je suis heureux de rapporter ici, comme
 je le dois, dans quelles conditions ce courrier fut exercé,
@@ -704,76 +677,72 @@ XXIX Avenard.
 
 [p. XXX] le rendre de la façon la plus claire et la plus vivante
 
-run possible. » J'ai eu, continue notre collaborateur, j'ai
-TUE eu avec le journal d'excellents rapports. J'étais parti
+possible. » J'ai eu, continue notre collaborateur, j'ai
+eu avec le journal d'excellents rapports. J'étais parti
 412 pour un mois. La grève éclatant, on m'a envoyé des
 fonds pour pouvoir y rester le double...
 Moi aussi je présenterai donc ce cahier comme un
 exemple éminent de ce que nous eussions pu faire
-ai 1 ihe ensemble, ceux de Jaurès et de Herr, et ceux qui sont
+ensemble, ceux de Jaurès et de Herr, et ceux qui sont
 devenus ceux des cahiers, si nos voies étaient demeurées unies. Le courrier que l'on va lire ne se compose
 pas seulement des correspondances qu'Avenard put
-. envoyer à l'Humanité. Maïs les correspondances
-2 qu'Avenard put envoyer à l'Humanité en forment la
-NAT bâtisse et le premier texte. Le texte définitif et complet
-ee. du cahier a été arrêté fin mars et m'a été livré aussitôt.
-We” A peine ai-je besoin de dire ici que nous n'y avons pas,
+envoyer à l'Humanité. Maïs les correspondances
+qu'Avenard put envoyer à l'Humanité en forment la
+bâtisse et le premier texte. Le texte définitif et complet
+du cahier a été arrêté fin mars et m'a été livré aussitôt.
+A peine ai-je besoin de dire ici que nous n'y avons pas,
 depuis cette date, changé une virgule.
-2.: Ce texte appellerait des commentaires infinis. Nos
-7.0 abonnés les feront eux-mêmes, en eux-mêmes, dans le
-è secret de leur cœur. Ils seront eux-mêmes saisis par
-NE) cette opposition saisissante entre les lenteurs et les inade.: boutissements du mouvement libéral constitutionnel et
+Ce texte appellerait des commentaires infinis. Nos
+abonnés les feront eux-mêmes, en eux-mêmes, dans le
+secret de leur cœur. Ils seront eux-mêmes saisis par
+cette opposition saisissante entre les lenteurs et les inade.: boutissements du mouvement libéral constitutionnel et
 toute l'abrupte soudaineté du soulèvement populaire.
-1. Moi qui lis tant d'épreuves et qui devrais être blasé, la
-‘1% contrariété en forme de choc de ces deux premières
+Moi qui lis tant d'épreuves et qui devrais être blasé, la
+contrariété en forme de choc de ces deux premières
 parties du cahier, cette contrariété intérieure et réelle,
 nullement factice, nullement littéraire, cette opposition
-8 4 tragique sortie d'une opposition tragique intérieure de
-1 la réalité même m'a saisi comme je l'avais été rareeee ment. Ce mouvement libéral constitutionnel qui continue
+tragique sortie d'une opposition tragique intérieure de
+la réalité même m'a saisi comme je l'avais été rarement. Ce mouvement libéral constitutionnel qui continue
 son petit bonhomme de chemin de mouvement libéral
 
-[p. XXXI] constitutionnel, ignorant tout du volcan souterrain, Lee
-aussi tranquille, en un sens, et ignorant, que la bureau
-cratie, peut-être plus, et, en un sens, peut-être aussi ne
+[p. XXXI] constitutionnel, ignorant tout du volcan souterrain,
+aussi tranquille, en un sens, et ignorant, que la bureaucratie, peut-être plus, et, en un sens, peut-être aussi
 bureaucratique. Et tout à coup ce mouvement révolutionnaire, ce soulèvement populaire qui éclate, imprévu,
 inouï, tout au travers de tout, non attendu, non prévu,: A
-non préparé, non organisé, pas même et surtout pas ï EE,
-par les partis révolutionnaires professionnels, quel A.
+non préparé, non organisé, pas même et surtout pas
+par les partis révolutionnaires professionnels, quel
 enseignement, quel symbole, quelle réalité.
 Voilà, entre autres, ce que Avenard a marqué admirablement. Et l'enquête personnelle qu'il a faite sur place
-sur les événements du 22 janvier demeurera comme un à
-. modèle du genre, du genre historique, entendu saine-
+sur les événements du 22 janvier demeurera comme un
+modèle du genre, du genre historique, entendu saine-
 Mais qu'on aille au texte. Je ne veux point dire ici
 quelle impression donne, en présence d'aussi graves
-événements, cette haute et saine sobriété de la narration "#0
+événements, cette haute et saine sobriété de la narration
 française, parfaite, sans romantisme, sans littérature. Je
 ne commenterai pas non plus ces événements mêmes.
-- Quand on demeure à Paris, 8, rue de la Sorbonne, et que a
-l'on est protégé par toute l'épaisseur des vieilles libertés de
+Quand on demeure à Paris, 8, rue de la Sorbonne, et que
+l'on est protégé par toute l'épaisseur des vieilles libertés
 françaises, je plains celui qui, assistant de loin à d'aussi
 graves événements, à la lecture d'un récit aussi exact
 et probe se mettrait à jacasser. Quand toute une partie
-de l'humanité, une partie considérable, s'avance dou- À
-loureusement dans les voies de la mort et de la liberté,
-quand toute une énorme révolution tend aux plus dou- a
-loureux enfantements des libertés les plus indispensables par on ne sait combien de sanglants et d'atroces
+de l'humanité, une partie considérable, s'avance douloureusement dans les voies de la mort et de la liberté,
+quand toute une énorme révolution tend aux plus douloureux enfantements des libertés les plus indispensables par on ne sait combien de sanglants et d'atroces
 avortements, guerres de peuples, guerres de races,
 guerres de classes, guerres civiles et plus que civiles,
 
 [p. XXXII] guerres militaires, massacres et boucheries, incendies
 et tortures, démagogies sanglantes et crimes insensés,
-horreurs inimaginables, massacres des Polonais, masLYS sacres des Juifs, des massacres près de qui ceux de
-‘ETTIRR Kichinef n'auront été qu'un incident sans gravité, masSn sacres des Russes, massacres des intellectuels, mas__ sacres des paysans, massacres des ouvriers, massacres
+horreurs inimaginables, massacres des Polonais, massacres des Juifs, des massacres près de qui ceux de
+‘ETTIRR Kichinef n'auront été qu'un incident sans gravité, massacres des Russes, massacres des intellectuels, massacres des paysans, massacres des ouvriers, massacres
 ) des bourgeois, monstruosités de tout ordre et de toute
 barbarie, — et quand nous, peuples libres, peuples
-que libéraux, peuples de liberté, France, Angleterre, Italie,
+libéraux, peuples de liberté, France, Angleterre, Italie,
 Amérique même, tenus sous la brutalité de la menace
-militaire allemande, nous sommes contraints et maiïn-
-É je tenus dans l'impossibilité de rien faire, absolument
-CE rien, de ce qu'eussent fait nos pères antérieurs, il y a
-3 3 au moins une pudeur qui interdit le commentaire.
-‘LS L'honnête homme, lâche nationalement, libre chez lui,
-: 74 nationalement tenu en servitude par un empereur miji: à litaire étranger, comprend qu'il n'a provisoirement qu'à
+militaire allemande, nous sommes contraints et maintenus dans l'impossibilité de rien faire, absolument
+rien, de ce qu'eussent fait nos pères antérieurs, il y a
+au moins une pudeur qui interdit le commentaire.
+L'honnête homme, lâche nationalement, libre chez lui,
+nationalement tenu en servitude par un empereur militaire étranger, comprend qu'il n'a provisoirement qu'à
 lire,se taire et méditer.
 
 (le 22 janvier nouveau style

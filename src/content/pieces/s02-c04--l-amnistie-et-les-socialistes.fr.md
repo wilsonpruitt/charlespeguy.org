@@ -13,7 +13,7 @@ vient de prononcer: Il n'y a plus d'Affaire Dreyfus.
 
 Dos à dos, le général Mercier et le colonel Picquart,
 Esterhazy et Zola se trouvent ainsi renvoyés: les
-uns et les autres ont été « amnistiés les uns
+uns et les autres ont été « amnistiés », les uns
 d'avoir commis des crimes, les autres de les avoir
 dénoncés.
 
@@ -54,7 +54,7 @@ l'effet contraire sera produit: la conscience morale
 de la masse sera troublée, elle se trouvera désorientée, elle ne comprendra pas pourquoi on a mis au
 
 [p. 65] même niveau et les accusateurs et les accusés, alors
-que toute la périté et toute la justice lui avaient été
+que toute la vérité et toute la justice lui avaient été
 solennellement promises.
 
 L'histoire a d'étranges ironies. C'est le même
@@ -62,7 +62,7 @@ ministère, produit paradoxal d'une heure de trouble,
 dont l'unique mission devait être — comme le
 remarquait Bebel, dans sa réponse à la Consultation
 Internationale, — la « liquidation de l'Affaire dans
-le sens de la justice et de la loi qui réédite
+le sens de la justice et de la loi », qui réédite
 aujourd'hui l'antique politique de Ponce-Pilate, et
 se lave les mains. Et de cette contradiction inouïe,
 bien peu, parmi les socialistes engagés dans l'Affaire
@@ -82,19 +82,19 @@ veut la paix et le repos. Son état normal est l'inquiétude mais son aspiration
 [p. 66] L'incertitude de sa situation économique la tour-!
 mente. Craintive, elle s'affole à toute crise, et
 appelle à cor et à cri un « gouvernement fort
-capable de ramener la paix propice à ses affaires
+», capable de ramener la paix propice à ses affaires
 chancelantes. M. Waldeck-Rousseau a voulu lui
 donner ce « gouvernement fort ».
-ce désir de satisfaire des besoins incontestables
+A ce désir de satisfaire des besoins incontestables
 de tranquillité, s'est ajoutée la crainte de mécontenter davantage l'armée par la poursuite des grands
 chefs militaires coupables, et aussi de la trop discréditer. Dans ce pays d'hystérie patriotique, l'armée
 est, malgré tout, l'idole sainte, « l'espoir des revanches futures ». Tous les démocrates bourgeois
 élevés à l'école gambettiste: « Pensons-y toujours,
-mais n'en parlons jamais ont été effrayés des
+mais n'en parlons jamais », ont été effrayés des
 conséquences qu'allait engendrer l'évolution normale de l'Affaire Dreyfus. M. Waldeck-Rousseau
 était tout désigné pour arrêter le courant, — ainsi
 que Millerand, qui reprocha jadis éloquemment
-M. Méline de laisser en toute impunité attaquer
+à M. Méline de laisser en toute impunité attaquer
 l'armée!
 Le gouvernement a espéré aussi enlever tout
 aliment de vie au nationalisme, du moins au nationalisme tapageur de la rue et des démonstrations
@@ -110,13 +110,13 @@ Pour des raisons évidemment contraires. L'attitude du ministère a produit entr
 du groupe parlementaire socialiste un chassé-croisé
 qui ne manque pas de piquant, au bout duquel
 toutes deux se sont rencontrées en parfaite harmonie. La fraction antiministérielle était aussi
-« lantidreyfusiste tandis que la ministérielle
+« l'antidreyfusiste tandis que la ministérielle
 était la « dreyfusiste ». La première a fait passer
 son « antidreyfusisme » avant son antiministérialisme, et a soutenu le ministère qui mettait fin
-V'Affaire exécrée, en même temps qu'il amnistiait
+à l'Affaire exécrée, en même temps qu'il amnistiait
 les faits de grèves. La seconde a opéré une évolution inverse: elle a subordonné son « dreyfusisme »
-à son ministérialisme, etest restée fidèle au gouvernement. D'une facon générale, par suite des attaques
-Méline, les socialistes ont senti que la situation
+à son ministérialisme, etest restée fidèle au gouvernement. D'une façon générale, par suite des attaques
+de la droite et des nationalistes à la Lasies ou à la Méline, les socialistes ont senti que la situation
 
 [p. 68] politique était grave et que la réaction allait tout
 tenter pour mettre le ministère en mauvaise
@@ -137,8 +137,8 @@ d'ailleurs incertaine — rien n'effacera le déplorable
 effet moral produit par l'amnistie, ni le discrédit
 qui s'y rattache.
 Quoi qu'il en soit des raisons d'ordre politique
-qui expliquentila défaite des socialistes engagés dans
-V'Affaire Dreyfus, il n'y en a pas moins défaite.
+qui expliquent la défaite des socialistes engagés dans
+l'Affaire Dreyfus, il n'y en a pas moins eu défaite.
 C'est d'ailleurs naïf de croire que l'Affaire Dreyfus
 va finir, parce que M. Waldeck-Rousseau, faisant
 violence à une Chambre facile, l'a voulu ainsi: toutes
@@ -149,15 +149,15 @@ la fièvre chronique qui agite le monde de la petite
 bourgeoisie: son inquiétude a des causes moins momentanées et plus profondes.Enfin par cela seul que
 le nationalisme extravagant n'aura plus ni d'anciens
 scandales à exploiter, ni son barde Déroulède
-applaudir, il ne s'ensuit pas que le nationalisme
+à applaudir, il ne s'ensuit pas que le nationalisme
 autrement dangereux de Méline ni la démagogie
 patriotique des partis radicaux et radicaux-socialistes soient à jamais anéantis.
 
 On a donc été vaincu. Nous laissons de côté tous
 les résultats indirects de cette prodigieuse Affaire,
-qui a si fortement mis à nules conditions politiques
+qui a si fortement mis à nu les conditions politiques
 etsociales dela France actuelle. Ces résultats ne sont
-l'œuvre de personne: ils se sont naturellement produits. Mais pour ce qui relevaitdenotreaction spécifiquement propre, c'est un échec que nous avons subi.
+l'œuvre de personne: ils se sont naturellement produits. Mais pour ce qui relevait de notre action spécifiquement propre, c'est un échec que nous avons subi.
 Les éléments bourgeois libéraux ont seuls triomphé:
 ils ont conquis le pouvoir, et ils veulent le garder.
 Effrayés des conséquences révolutionnaires que
@@ -187,7 +187,7 @@ intrigues parlementaires et les exigences momentanées de la politique n'auraien
 grand élan donné au début de l'Affaire.
 
 De quelque côté que l'on se tourne, quelque point
-qu'on envisage, on retrouve toujours plus impérieuse la nécessité de l'unité prochaine. Pendantque
+qu'on envisage, on retrouve toujours plus impérieuse la nécessité de l'unité prochaine. Pendant que
 les uns exagèrent leur point de vue révolutionnaire, voilà que les autres se laissent fasciner par
 la question ministérielle. C'est de ce dernier côté!04
 que pourrait venir le danger: l'intransigeance
@@ -202,9 +202,9 @@ conviction solennelle que le monde entier, son histoire et son avenir, est gouve
 une majorité de votes dans le corps particulier qui
 a l'honneur de les compter parmi ses membres; et
 que tout ce qui se passe au dehors des murs de leur
-Chambre n'estrien, comparé aux événements incommensurables pivotant sur l'importante question,
+Chambre n'est rien, comparé aux événements incommensurables pivotant sur l'importante question,
 quelle qu'elle soit, qui, en un moment précis, occupe
-Vattention de la Haute Assemblée. » Il ne faudrait
+l'attention de la Haute Assemblée. » Il ne faudrait
 pourtant pas en arriver là, et réduire à de pauvres combinaisons politiques la large action socialiste.
 
 De la défaite que nous venons de subir se dégage

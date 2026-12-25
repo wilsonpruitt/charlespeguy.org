@@ -16,7 +16,7 @@ Au camarade Péguy,
 J'ai reçu la collection des Cahiers de la Quinzaine,
 que vous m'avez envoyée escortée d'une traite de huit
 francs. Celle-ci a été payée. Aujourd'hui je vous envoie
-à francs 5, parce que ça ne me gêne pas et je vous ferai
+francs 5, parce que ça ne me gêne pas et je vous ferai
 d'autres envois jusqu'à ce que j'aie parfait la somme
 de vingt francs. J'approuve votre œuvre, sinon toutes
 vos idées, car j'estime qu'il est bon que chacun puisse
@@ -27,9 +27,9 @@ d'apôtres, les autres leurs roublardises de politiciens
 vous vous acharnez sur les premiers, les seconds mériteraient bien aussi leur part. Puisque vous collectionnez
 des documents pour caractériser la bonne foi des uns
 et des autres, je vous recommande les deux titres suivants à épingler dans votre collection: Fédération du
-à Parti socialiste du Rhône (adhérente à la Fédération des
-EL: Socialistes révolutionnaires xNDÉPENDANTS de France)
-— et cet autre: Parti oUvRIER du cinquième arrondissepremier cahier de la deuxième série
+Parti socialiste du Rhône (adhérente à la Fédération des
+Socialistes révolutionnaires indépendants de France)
+— et cet autre: Parti oUvRIER du cinquième arrondissepremier cahier de Lyon (adhérent à la deuxième série
 d'un beau jésuitisme politicien, et peut vous montrer
 que la mauvaise foi et le sectarisme existent des deux
 côtés du Parti Socialiste: ces membres d'une fraction
@@ -37,7 +37,7 @@ prenant l'étiquette de tout le parti, c'est très beau;
 mais ce groupe prenant le nom d'une autre fraction
 pour jeter le trouble dans l'esprit des socialistes, c'est
 encore mieux. C'est la même tactique que celle du
-. Groupe d'EÉtudiants Collectivistes de Paris. -Mais le
+Groupe d'Étudiants Collectivistes de Paris. -Mais le
 plus beau à citer serait le manifeste de ce groupement,
 qui est l'expression de la plus belle hypocrisie qui se
 .. « puisse voir et où, entre autres, on donne comme programme: socialiser le fond des principes en radicalik sant les moyens. Lisez: se réclamer du programme
@@ -47,15 +47,15 @@ Mon cher Péguy, de ce petit pays où je suis en
 vacances, il faut que je l'envoie un mot. Qui lirait mes
 précédentes lettres s'imaginerait que je suis un mauvais coucheur qui trouve à redire à tout. Je redis à ce
 qui me paraît mal, et cela me paraît plus important que
-, (1) Plusieurs personnes, étant mal familiarisées avec l'alphabet,
-pourraient wapercevoir pas toute l'ironie de ce rapprochement.
+(1) Plusieurs personnes, étant mal familiarisées avec l'alphabet,
+pourraient n'apercevoir pas toute l'ironie de ce rapprochement.
 Nous rappelons à ces citoyens que F. D. S. R. I. ne signifie pas
 moins que Fédération des Socialistes Révolutionnaires Indépendants.
 Nous rappelons que l'expression Parti ouvrier, tout sec, appartient
 aux Guesdistes par usage et tradition. Nous saisissons avec empressement cette occasion de rappeler que ces cahiers ne sont pas moins
 libres des Indépendants qu'ils ne le sont des Guesdistes. — Nous
 avons l'intention de publier un jour un alphabet socialiste
-l'usage des commencants.
+à l'usage des commencants.
 d'applaudir bruyamment à ce qui me paraît bien. Sinon
 j'applaudirais à l'heureuse idée qu'a eue l'Aurore de
 nous donner Zadig, puis le Père Goriot. Je n'avais
@@ -74,10 +74,10 @@ méthode dreyfusiste
 Nous croyons volontiers les nationalistes capables de
 tout. Nous nous refusons, jusqu'à preuve de leur responsabilité, à les proclamer coupables de tout, et nous
 regrettons la hâte de certains de nos confrères à chercher parmi les membres de la Ligue de Coppée et
-à Lemaîitre les auteurs de la panique de l'Exposition.
+Lemaître les auteurs de la panique de l'Exposition.
 Nous attendrons des faits pour porter contre des
 adversaires — si stupides ou si canailles soient-ils —
-. À une accusation aussi grave. Il nous semble insuflisant
+une accusation aussi grave. Il nous semble insuflisant
 de dire: « Les nationalistes ont tout fait et tentent tout
 encore pour transformer en une défaite gouvernemenpremier cahier de la deuxième série
 tale le succès national de l'Exposition. C'est à leur parti
@@ -86,7 +86,7 @@ profiter, ils feront tout pour les provoquer ».
 
 C'est un raisonnement qui tient debout, mais ce n'est
 
-ï qu'un raisonnement. Il fut un temps où la moindre
+qu'un raisonnement. Il fut un temps où la moindre
 
 explosion avait pour suite des rafles de révolutionnaires.
 
@@ -105,10 +105,10 @@ L'enquête a-t-elle porté de ce côté? Pour nous, chaque
 fois que nous verrons un de ces donneurs d'alarme circuler dans la foule, nous croirons qu'il en veut plutôt
 au fond de nos poches qu'à la forme du gouvernement
 et lui mettre la main au collet nous paraîtra le premier
-des devoirs et la plus utile des précautions. On diseutera ensuite.
+des devoirs et la plus utile des précautions. On discutera ensuite.
 
 Si c'est un électeur de notre Conseil municipal, nous
-n'en serons ni surpris ni attristé. Mais, avant de qualifier le misérable de « nationaliste nous attendrons
+n'en serons ni surpris ni attristé. Mais, avant de qualifier le misérable de « nationaliste », nous attendrons
 qu'un commencement d'enquête ait prouvé qu'il méritait une telle épithète. TAARCELION
 
 J'ai eu vraiment un très grand bonheur quand j'ai vu
@@ -131,7 +131,7 @@ verts rameaux. Il est vrai que c'est là un vieux cliché
 de romance poétique; mais il ajoute que ce sont tout au
 plus des rameaux verts, ce qui est un peu chou vert et
 vert chou. Eh bien non ce ne sont pas tout au plus, ce
-nesont pas du tout des rameaux verts: ce sont des vieilles
+ne sont pas du tout des rameaux verts: ce sont des vieilles
 branches mortes et desséchées, ramassées à terre. Si la
 vieille avait des rameaux verts, c'est qu'elle aurait brisé
 de jeunes pousses sur les arbres, ce qui l'aurait exposée
@@ -156,7 +156,7 @@ sont pas libellées au hasard.
 
 Il faudrait que vos cahiers, — qui ne s'adressent qu'à
 quelques-uns, car nous enseignons à lire, mais, hélas,
-pas assez pour que la masse populaire puisse lire couramment dans vos cahiers, — ilfaudrait, dis-je, que vos
+pas assez pour que la masse populaire puisse lire couramment dans vos cahiers, — il faudrait, dis-je, que vos
 cahiers fussent repris sous une forme populaire pouvant
 
 les mettre à la portée de tous. Ah! cela est bien difficile.
@@ -174,7 +174,7 @@ Voici deux adresses
 Le premier de ces amis n'a parlé d'un sien voisin qui
 a eu l'idée suivante: il achète un bon livre et le prête
 à condition que l'emprunteur s'engage à prêter le livre
-son tour, et ainsi de suite. C'est là une excellente application de la simple idée bien connue de Franklin. Je
+à son tour, et ainsi de suite. C'est là une excellente application de la simple idée bien connue de Franklin. Je
 regrette de ne pas savoir le nom de ce bon citoyen;
 mais il vous connaîtra par l'ami dont je vous donne
 l'adresse, si vous pouvez envoyer les cahiers à ce dernier. COMBEROUGIER, instituteur
@@ -193,13 +193,13 @@ Votre sens de journaliste est toujours en défaut. Prenez
 donc un peu de la réserve de votre confrère Le Temps et!
 ne vous hâtez pas de chanter victoire.!
 
-Les Boers sont PERDUS, entendez-vous bien? Perpus!
+Les Boers sont PERDUS, entendez-vous bien? Perdus!
 
 Toute votre sentimentalité déplacée — puisqu'elle doit
 forcément rester sans effet et que vous vous occupez d'affaires
 qui n'ont pas d'intérêt immédiat pour votre pays — n'y
 
-Lu fera rien.
+fera rien.
 
 Si vous désirez tant la liberté des races opprimées, commencez done par donner l'exemple vous-même et évacuez
 Madagascar,
@@ -218,7 +218,7 @@ Cher monsieur Péguy,
 Nous trouvons dans vos cahiers des parties intéressantes, les lettres des abonnés de province — instituteurs et autres jeunes gens — désireux de nous débarrasser de l'ignorance et du cléricalisme. Maïs nous sommes déçus de trouver dans ces cahiers une deuxième
 et même une troisième édition du Mouvement Socialiste.
 Le parti et l'organisation du parti et l'opinion des
-Chefs du parti ne nous intéressent pas et mènent, selon nous, àune tyrannie autrement féroce que celle que
+Chefs du parti ne nous intéressent pas et mènent, selon nous, aune tyrannie autrement féroce que celle que
 nous voulons détruire. Le militarisme civil nous fait
 peur autant que l'autre.
 Bien cordialement Dumesniz RECLUS
@@ -230,8 +230,8 @@ Non, il n'y aura jamais de paix durable entre la
 France et l'Angleterre, car il y a entre les deux nations
 un cadavre le cadavre de Jeanne d'Arc.
 Les groupes d'ici m'ont chargé d'aller dimanche
-Paris demander ïinstamment à Jaurès une conférence (1); les militants d'ici l''aiment beaucoup pour
-M. Gustave Leblond paraît ignorer que Jaurès néglige habituellement de donner des conférences parmi les militants qui ne
+à Paris demander instamment à Jaurès une conférence (1); les militants d'ici l''aiment beaucoup pour
+(1) M. Gustave Leblond paraît ignorer que Jaurès néglige habituellement de donner des conférences parmi les militants qui ne
 le calomnient pas. Il réserve son temps et son éloquence pour les
 groupements et agglomérations guesdistes. — Note antérieure aux
 derniers congrès.
@@ -241,7 +241,7 @@ détestent la raideur et l'intolérance de Guesde: malgré
 tout, ils conservent à l'égard de Jaurès une certaine
 défiance, à cause de ses origines bourgeoises, et son
 évolution actuelle vers le socialisme opportuniste et
-ministériel réveiller chez eux le préjugé qui s'affaiblissait depuis quelque temps.
+ministériel va réveiller chez eux le préjugé qui s'affaiblissait depuis quelque temps.
 Ouzouer-le-Plateau, mardi 26 juin 1900
 
 Accours à mon aide à Péguy le Subtil. Je tai déjà
@@ -255,13 +255,13 @@ plus rapidement que par les moyens infaillibles officiellement recommandés. Le 
 deux ans de travail.
 
 Cela ne fut pas facile. Tout au long de l'affaire Dreyfus, dès que je voulais commencer à démontrer
-M. Bourdieu que le premier conseil de guerre avait
+à M. Bourdieu que le premier conseil de guerre avait
 condamné injustement et illégalement le capitaine juif,
 M. Lebourdieu commençait par sourire: écoutons,
 disait-il, écoutons patiemment les arguments de saint
 
 premier cahier de la deuxième série
-[p. 14] Anselme. Alors il m'écoutait. Cette plaisanterie hebdo_ madaire me valait une audience hebdomadaire. Les
+[p. 14] Anselme. Alors il m'écoutait. Cette plaisanterie hebdomadaire me valait une audience hebdomadaire. Les
 mathématiciens aiment les calembours et les autres
 jeux d'un esprit incontesté. Tous les mercredis matin,
 jour où nous avons classe tous les deux à huit heures,
@@ -269,8 +269,7 @@ sans faire semblant de rien il arrivait en avance. Et
 moi sans faire semblant de rien j'arrivais à sept heures
 et demie. Et hiver comme été il m'écoutait jusqu'au
 tambour: écoutons les arguments de saint Anselme.
-Aux trois coups de tambour préliminaires il n'inter-.
-rompait: Monsieur, me répondait-il, je ne puis croire
+Aux trois coups de tambour préliminaires il n'interrompait: Monsieur, me répondait-il, je ne puis croire
 que sept officiers français, légalement assemblés pour
 juger un de leurs pairs, aient commis une félonie. Les
 officiers sont honnêtes. Mon père, qui est mort commandant de recrutement, était un honnête homme. Il
@@ -279,7 +278,7 @@ qui est encore lieutenant aux dragons à Lunéville, est
 un honnête homme. Il vit plus pauvre et plus durement
 que tous vos journalistes. Mon beau-frère, qui est capitaine d'infanterie à Melun, est un honnête homme. Il
 s'est endetté l'année dernière pour éviter le conseil
-son sergent-major qui avait fait sauter dix-huit cents
+à son sergent-major qui avait fait sauter dix-huit cents
 francs. Non je ne peux pas croire que sept officiers
 français aient commis une infamie.
 
@@ -326,7 +325,7 @@ grâces de son esprit... et il en a, ce coquin de La Jeunesse!
 Mais une bonne pose plastique vaut plus qu'un beau chapitre, de même qu'un sonnet vaut un long poème.
 
 En résumé, la tentative des frères Ollenstadt est
-étudier. Aujourd'hui on ne lit plus guère. Le journal a tué
+à étudier. Aujourd'hui on ne lit plus guère. Le journal a tué
 
 le livre et le vélo est en train de tuer le journal. Redoutons
 aussi la photo, car si le soleil et les éditeurs s'en mêlent, il
@@ -352,7 +351,7 @@ qu'exerçait ce malheureux commandant et le métier
 qu'exercent non moins fructueusement cette collection
 Orchidée, ce M. Ernest La Jeunesse, les frères OHenstadt et même ce memento bibliographique.
 
-me quitta sur ces paroles menaçantes. Je cherche
+Il me quitta sur ces paroles menaçantes. Je cherche
 depuis lors, mais je n'ai pu trouver une seule différence.
 Faudra-t-il que je fasse mon discours moi-même”? Aidemoi de ta subtilité. Fais appel au besoïin à notre fameux ami don Ruy le Subtil. Moi je suis vidé. (1)
 
@@ -389,7 +388,6 @@ active, et c'est à vos cahiers de leur crier casse-cou.
 Montrez-leur que seule la sincérité est socialiste et que
 seule par suite elle peut être utile à la cause, car,
 
-premier cahier de la deuxième série
 [p. 18] comme le disait très bien Jaurès dans un de ses récents
 articles, en habituant le peuple au mensonge, à la
 calomnie gratuite, nous cultivons un terrain qui sera
@@ -408,7 +406,7 @@ Fournière dans la Petite République, de Rouanet dans
 la Revue Socialiste, articles que pouvait publier Le
 Temps ou tout au moins le Figaro, — qui nous font.
 regretter les bourgeois réels qui au moins avaient le
-mérite de la franchise et ne cachaïent pas la petitesse
+mérite de la franchise et ne cachaient pas la petitesse
 de leur esprit et la moyenneté de leur morale sous le
 beau nom de réformateurs sociaux, — entre les deux
 camps nous sommes ballottés, incapables de nous fixer
@@ -458,19 +456,17 @@ la Petite République publiant en entier les deux grands discours de
 
 Jaurès et de Guesde à Lille.
 
-premier cahier de la deuxième série
-[p. 20] dépasse toutes nos prévisions. Nos lecteurs pourront d'ail- à
-leurs se rendre compte de la portée sociale de ce courageux
+[p. 20] dépasse toutes nos prévisions. Nos lecteurs pourront d'ailleurs se rendre compte de la portée sociale de ce courageux
 livre dont nous donnons sous ce titre: « Au bureau de placement » un extrait à notre première page.
 Chez Fasquelle, 11, rue de Grenelle.
 Le succès du Journal d'une Femme de chambre ne
 dépasse nullement nos prévisions: les livres sales se
-sont toujours bien vendus. Ce Journai n'est ni un chefd'œuvre ni une œuvre. M. Octave Mirbeau a surtout.
+sont toujours bien vendus. Ce Journal n'est ni un chefd'œuvre ni une œuvre. M. Octave Mirbeau a surtout.
 collaboré à l'Aurore en lui fournissant un nombre assez
 considérable de points de suspension. Je ne sais si
 M. Octave Mirbeau est ami de l'Aurore.Je me demande
-en quoi ceroman, qui n'est pas un livre, est courageux:
-Mirbeau ne risque là ni sa fortune bourgeoise, ni si
+en quoi ce roman, qui n'est pas un livre, est courageux:
+Mirbeau ne risque là ni sa fortune bourgeoise, ni
 aucune situation, ni aucune estime, — car il y a longtemps que le Jardin des Supplices lui avait enlevé
 l'estime des honnêtes gens. 11 y gagne sans doute assez
 d'argent et beaucoup d'une certaine gloire bourgeoise
@@ -487,12 +483,12 @@ devenu un. Au moins par le silence.
 
 [p. 21] Beaune-la-Rolande, lundi 23 juillet 1900
 
-Je lis dans l'Aurore de ce matin, reoue des livres
+Je lis dans l'Aurore de ce matin, revue des livres
 Oh! sans doute, Tartufe et Basile sortiront encore tout
 empuantis de l'odeur violente des lupanars où ils fréquentent et de l'encens frelaté des sacristies pour crier au scandale et dénoncer Mirbeau à la vindicte de quelque plat
-procureur, jaloux des lauriers du Pinard impérial qui fit condamner l'immortel auteur de Madame Bovary pour « outrages aux bonnes mœurs Evidemment, le plus grand nombre achètera et lira goulüment les Mémoires d'une Femme
+procureur, jaloux des lauriers du Pinard impérial qui fit condamner l'immortel auteur de Madame Bovary pour « outrages aux bonnes mœurs Evidemment, le plus grand nombre achètera et lira goulûment les Mémoires d'une Femme
 de chambre non pour « la substantifique moelle » qu'ils contiennent, mais pour ce qui a fait et fera de tout temps « le
-charme de la canaille voire des grandes dames, comme
+charme de la canaille », voire des grandes dames, comme
 madame de Sévigné, qui savait agréablement rougir derrière
 son éventail en écoutant la lecture des propos incongrus
 de Panurge. C'est entendu. Laissons les pourceaux dévorer
@@ -513,8 +509,6 @@ qui empoisonnerait le plus grand nombre serait une
 action mauvaise, comme d'empoisonner un abreuvoir
 public pour faire une recherche de toxicologie.
 
-premier cahier de la deuxième série
-
 [p. 22] Je ne suis pas clérical, mais il est immonde un peu
 d'attribuer aux épandages de M. Mirbeau la belle parabole des semailles.
 
@@ -527,7 +521,7 @@ grand Rabelais.
 Le procureur impérial qui poursuivit madame Bovary
 rendit un fameux service aux journalistes futurs. Je
 dois remercier M. A. B., qui m'a donné l'occasion de
-relire nadame Bovary. Comme l'œuvre de Flaubert est
+relire madame Bovary. Comme l'œuvre de Flaubert est
 sévèrement saine. Il n'y a pas dans tout Maupassant
 ce que je nomme une cochonnerie. Et quand même il y
 aurait dans les bons auteurs des ordures authentiques,
@@ -549,7 +543,7 @@ Si j'étais candidat à la dictature, au lieu d'être un
 candidat malheureux à l'agrégation, je ferais des [p. 23] romans comme {le Journal d'une femme de chambre et je
 les ferais vendre sur les boulevards pour deux sous.
 
-Bien entendu on reparle de Flaubert, on va reparler
+Daniel de la Targe, 45, rue d'Ulm, Paris Bien entendu on reparle de Flaubert, on va reparler
 de Maupassant, on reparle de Rabelais. Je sais que les
 amis littéraires sont faits à seule fin de jeter des pavés.
 Mais M. Mirbeau ferait bien d'avoir des amis qui lui
@@ -579,24 +573,20 @@ nommait le Journal d'une Femme de chambre. Le jourpremier cahier de la deuxième
 grand, plus historique. M. Gaston Méry n'a:t-il pas, autant
 
 que je me rappelle, publié les Mémoires de Vacher?
-Bonne réclame en passant pour le roman de Pou-
-
-villon.
+Bonne réclame en passant pour le roman de Pouvillon.
 
 Mais on ne fut pas unanime à proclamer le superbe!
 talent de l'auteur. Qu'est-ce qu'un superbe talent?
-Qu'est-ce qu'un talent? Je pense qu'iln'y a aucun talent
+Qu'est-ce qu'un talent? Je pense qu'il n'y a aucun talent
 dans ce Journal et je le démontrerai aussitôt que j'aurai du temps de reste.
-En revanche on fut unanime à constater que la publi- à
-cation était immonde, et les bons journalistes, qui depuis
+En revanche on fut unanime à constater que la publication était immonde, et les bons journalistes, qui depuis
 ont tartiné avec enthousiasme, constataient que c'était
-immonde. Il n'était pas nécessaire d'avoir une extraor- Fe:
-dinaire perspicacité pour 's'en apercevoir.
+immonde. Il n'était pas nécessaire d'avoir une extraordinaire perspicacité pour 's'en apercevoir.
 Il est tartuffe et basile de nommer d'avance hypocrites et farceurs les bonnes gens qui auront trouvé que
 ce roman est ignoble et qui Le diront.
 Mirbeau devait s'attendre à cela. Pareille explosion de
 pudibonderie, même déchaînement de colères simulées
-avaient accueilli son Jardin des supplices, où notre collaborateur B. Guinaudeau conduisit et promena nos lecteurs, ta
+avaient accueilli son Jardin des supplices, où notre collaborateur B. Guinaudeau conduisit et promena nos lecteurs,
 éblouis de tant de lumière crue, mais toujours tenus sous
 le charme puissant de la haute pensée de l'écrivain.
 La colère que nous avons eue contre le Jardin des
@@ -630,29 +620,28 @@ des œuvres les plus fortes de ces dix dernières années, par
 les renseignements qui en jaillissent à chaque ligne.
 
 Il est faux, il est bête, il est maladroit de donner
-penser que les bonnes gens qui ne peuvent lire
+à penser que les bonnes gens qui ne peuvent lire
 M. Mirbeau sont les mêmes qui lisent Le Petit Journal
 et M. Georges Ohnet. C'est donner à penser que tous
 les honnêtes gens lisent M. Georges Ohnet dans Le Petit
 Journal, ce qui n'est pas rigoureusement vrai.
 
-est faux, il est adroit de vouloir donner à penser
+Il est faux, il est adroit de vouloir donner à penser
 que les désœuvrés et les imbéciles qui se délectent aux
 gaudrioles du Fin de Siècle ne peuvent pas lire les
 romans de M. Mirbeau. Si l'on dessinait la région de
 ces imbéciles et de ces désœuvrés, et d'ailleurs la
 
-) premier cahier de la deuxième série
 [p. 26] région des gens qui achètent le Mirbeau sachant ce
 que c'est, M. Mirbeau n'ignore pas que les deux régions
 coïncideraient presque. Cest même là-dessus qu'il
-compte pour avoir le fort tirage. Enfin le monsieur jourh naliste constate cette coïncidence dans son tout dernier paragraphe — parabole des semaïlles. Non, je vais
+compte pour avoir le fort tirage. Enfin le monsieur journaliste constate cette coïncidence dans son tout dernier paragraphe — parabole des semailles. Non, je vais
 plus loin, et je dirai toute ma pensée: non seulement
 le roman est fait pour que les salauds s'en arrachent
 les éditions, mais les comptes rendus des journalistes
 sont jésuitiquement faits pour que les salauds s'en arrachent les éditions. C'est facile à voir. Les journalistes
 présentent la défense des saletés avec insistance pour
-que l'aitention des clients qui savent lire soit fructueusement appesantie. Voir le milieu du paragraphe où nous
+que l'attention des clients qui savent lire soit fructueusement appesantie. Voir le milieu du paragraphe où nous
 en sommes.
 
 Qu'on nous laisse donc tranquille avec la pathologie
@@ -668,12 +657,12 @@ Quand on fait de la pathologie, on fait aussi de l'antisepsie.
 Je passe œuvres — fortes — enseignements — jaillissent — ligne — en toute sincérité: ce sont les inévitables politesses du pauvre journaliste au grand
 seigneur de lettres.
 Car, en ces Mémoires d'une femme de chambre, Mirbeau,
-Surmontant tous les dégoüts — tel le chirurgien de quelque
+Surmontant tous les dégoûts — tel le chirurgien de quelque
 sombre Saint-Lazare — a mis patiemment à nu la plus
 
 [p. 27] hideuse de nos plaies sociales: la domesticité avec toutes
 
-- ses misères physiques et morales, la domesticité, ce moderne esclavage dont les affranchies forment les gros contingents de la prostitution, libre ou cloîtrée, ne faisant en
+ses misères physiques et morales, la domesticité, ce moderne esclavage dont les affranchies forment les gros contingents de la prostitution, libre ou cloîtrée, ne faisant en
 somme que changer d'ergastule.
 
 Presque rien à dire ici: quelque sombre que soit une
@@ -681,20 +670,20 @@ Presque rien à dire ici: quelque sombre que soit une
 Saint-Lazare, le chirurgien se garde soigneusement de
 tremper la pointe acérée de son bistouri dans le sang
 
-- corrompu pourfaire des écritures. Et quand M. Mirbeau
+corrompu pour faire des écritures. Et quand M. Mirbeau
 
-- voudra faire la pathologie sociale de la domesticité,
+voudra faire la pathologie sociale de la domesticité,
 
-- son étude ne ressemblera plus au Journal d'une Femme
+son étude ne ressemblera plus au Journal d'une Femme
 de chambre.
 
 Je passe la suite, littérature provocante et mauvais
-- français. Je passe les citations fades ou nauséeuses.
+français. Je passe les citations fades ou nauséeuses.
 
-- Nous arrivons à la partie sérieuse de l'article, aux
+Nous arrivons à la partie sérieuse de l'article, aux
 grandes considérations
 La corruption n'est jamais totale; il y a partout des gens
-Tocqueville ou Pailleron, je ne sais plus lequel. Elle est totale dans les Mémoires d'une femme de chambre, et Mirbeau, admirablement documenté, nous a dépeint, d'après
+de bien, et, s'il en manque, « on en fait naître», a dit M. de Tocqueville ou Pailleron, je ne sais plus lequel. Elle est totale dans les Mémoires d'une femme de chambre, et Mirbeau, admirablement documenté, nous a dépeint, d'après
 
 nature,un sale monde, un monde sans mélange de gens de
 bien, et il a vu juste. Les Mémoires d'une femme de chambre,
@@ -703,20 +692,19 @@ l'histoire — mettons l'histoire naturelle pour ne froisser
 
 personne — d'une classe de la société française à la fin du
 
-- dix-neuvième siècle.
+dix-neuvième siècle.
 
 De ces attestations métahistoriques nous retombons
 
 aux citations nauséeuses. Vient la conclusion
 Je renonce à remuer toute cette fange. On ne peut faire
 
-.… avaler un tel poison à des lecteurs (r), si l'on ne sait en masquer l'horrible, l'amertume, comme un Mirbeau, par la
+avaler un tel poison à des lecteurs (r), si l'on ne sait en masquer l'horrible, l'amertume, comme un Mirbeau, par la
 
 magie d'un art prodigieux.
 
 (1) Je ne le lui ai pas fait dire, au monsieur journaliste.
 
-premier cahier de la deuxième série
 [p. 28] Mais qu'on ne s'y trompe pas: Les Mémoires d'une femme
 de chambre ne seront jamais fauteurs de corruption, et
 donneront au contraire l'horreur des vices que célèbrent
@@ -727,8 +715,8 @@ grande portée sociale. C'est le terrible constat de la faillite,
 de la banqueroute morale de la haute bourgeoisie contemporaine. Mirbeau inventorie tout un monde qui s'en va...
 l'égout; et nous fait penser aux temps nouveaux qui se préparent. Il a donc fait une œuvre hautement moralisatrice.
 Ce qui rendrait presque amusante la tartufferie de
-cette conclusion, c'est que revue blanche continue
-publier une grande annonce du Journal, — pas celui
+cette conclusion, c'est que la revue blanche continue
+à publier une grande annonce du Journal, — pas celui
 d'une femme de chambre, mais celui qui est un journal
 et que nos polémiqueurs, autant que je connaisse leurs
 manies, aiment à nommer la maison Letellier, — annonce
@@ -739,6 +727,6 @@ Bauer, Clovis Hugues, Lucien Descaves, et de madame
 Séverine, pour ne citer que ceux qui nous intéressent.
 J'oubliais: si j'étais candidat à la dictature, ou
 simple soldat de l'antisémitisme, je ferais aussi distribuer sur les boulevards des bouteilles d'absinthe
-deux sous. DANIEL DE LA
+à deux sous. DANIEL DE LA
 L'abondance des matières nous force à remettre à un
 prochain cahier les communications qui nous sont parvenues pendant et depuis les vacances.

@@ -115,7 +115,7 @@ entre hier et aujourd'hui, entre ce qui est publié d'hier,
 et ce que nous publions aujourd'hui seulement, entre
 ce qui est publié présentement et ce qui se publie présentement; cette règle s'est constamment justifiée en
 
-3 fait; dans les nombreux corpus que nous avons constitués, et à qui tout le monde aujourd'hui se réfère, qui
+fait; dans les nombreux corpus que nous avons constitués, et à qui tout le monde aujourd'hui se réfère, qui
 sait aujourd'hui ce qui était publié, qui sait au contraire ce qui était inédit; la séparation rationnelle, et
 aussi la séparation de fait n'est pas entre l'édité et
 
@@ -151,13 +151,11 @@ lindéplaçable commencement de toute publication de
 cette nature; nous les avons reproduits tels quels, avec
 l'introduction même qui les précédait dans le journal,
 avec le titre, avec les brèves notices, avec les commentaires, dans l'ordre même où les donnaient
-Figaro du mercredi 12 octobre et la Revue politique et
-parlementaire du lendemain; ensuite nous avons repro-:
-duit les brefs documents contre les délateurs publiés,
+le Figaro du mercredi 12 octobre et la Revue politique et
+parlementaire du lendemain; ensuite nous avons reproduit les brefs documents contre les délateurs publiés,
 
 par le Figaro dans son numéro du jeudi 3 novembre
-1904, avec l'introduction qui les précédait dans ce jour- À
-nal, avec les commentaires qui les accompagnaient;
+1904, avec l'introduction qui les précédait dans ce journal, avec les commentaires qui les accompagnaient;
 nous avions ainsi épuisé les publications du Figaro.
 
 Remontant alors aux sources officielles mêmes, nous
@@ -184,7 +182,7 @@ qui liront ce cahier ne se porte immédiatement sur cette
 partie entièrement inédite; je dirai dans un autre
 cahier le peu que je veux dire de ces notes à la fois
 
-: lointaines et présentes, actuelles et détachées, à la fois
+lointaines et présentes, actuelles et détachées, à la fois
 pleines d'activité, mais sourdes, hautes et tristes; aujourd'hui je n'en veux parler que comme étant leur
 
 gérant et comme étant leur éditeur.
@@ -209,7 +207,7 @@ scientifique; mais je dirai que nous en avons fait une
 remise en mains propres par M. René WaldeckRousseau; notre collaborateur M. Jacques Maritain l'a
 lue, déchiffrée, recopiée pour les imprimeurs beaucoup
 mieux que je ne l'aurais pu faire moi-même; nous avons
-a bien voulu me dire que la copie de M. Maritain était
+soiunis à M. René Waldeck-Rousseau quelques lectiu-es particulièrement difficiles; M. René Waldeck-Rousseau a bien voulu me dire que la copie de M. Maritain était
 ressemblante comme une photographie du texte; je
 suis en mesure d'affirmer que le cahier même.est aussi
 ressemblant que peut l'être une typographie.
@@ -230,7 +228,7 @@ l'ordre où elles étaient quand elles sont venues dans
 nos mains; nous n'avons point voulu nous livrer nousmêmes au travail, ou au jeu, de refaire indéfiniment le
 plan de ces pensées; mieux valait, pour cette édition
 première, garder rigoureusement l'ordre premier, le
-seul ordre que nous connaïssions directement, immédiatement, le seul en définitive dont, au fond, nous
+seul ordre que nous connaissions directement, immédiatement, le seul en définitive dont, au fond, nous
 soyons premièrement sûrs, l'ordre où ces pages étaient
 quand on nous les a remises; la plupart de ces notes
 
@@ -240,7 +238,7 @@ parlementaires; nos abonnés feront eux-mêmes leur classement, feront d'eux-mê
 Je me rends bien compte de tout ce qu'une reproduction typographique laisse d'incomplet dans la reproduction d'une telle copie; mieux que personne je sais
 combien la typographie, la raide, la nette et pauvre, la
 
-: propre typographie rend imparfaitement la vie et la
+propre typographie rend imparfaitement la vie et la
 mémoire d'un tel texte manuscrit; nous nous contenterons pourtant de cette image imparfaite, mais honnête;
 on ne peut photographier tout; cela ferait un cercle
 vicieux; car nous serions tous forcés de refaire le travail de lecture que Maritain a fait une fois pour toutes,
@@ -257,8 +255,8 @@ autant que nous l'avons pu, le courant de la plume.
 
 Ainsi constitué ce testament politique forme un corps
 
-- de documents complet; une édition définitive et ne
-warietur; nul texte ne sortira plus, venu de cette
+de documents complet; une édition définitive et ne
+varietur; nul texte ne sortira plus, venu de cette
 
 main; nuls papiers de cette période ne restent plus
 dans les cartons; ces grandes cotes de papier ministre, couvertes de cette grande écriture, que nous
@@ -270,6 +268,7 @@ de cette période qui restaient à publier; un seul
 manque, mais il est beaucoup trop grave, et met en
 cause de trop graves responsabilités, pour que sa
 publication soit de longtemps possible.
+Charles Péguy
 La plaquette de Vernon que nous reproduisons en
 tête de ce cahier a été faite pendant le ministère en à
 1900; elle est donc antérieure de deux ans aux textes
@@ -285,16 +284,16 @@ Le Figaro du mercredi 12 octobre 1904 publiait
 les textes suivants: LTÉE SESNRr
 
 La famille de M. Waldeck-Rousseau a réuni divers
-documents inédits et trouvés dans les papiers de l'an_ cien président du Conseil, qui jettent un jour saisissant
+documents inédits et trouvés dans les papiers de l'ancien président du Conseil, qui jettent un jour saisissant
 sur l'histoire de ces dernières années: ils déterminent
 très nettement la politique que l'homme d'État regretté
-. avait la ferme intention de suivre et qu'il a toujours
+avait la ferme intention de suivre et qu'il a toujours
 indiquée au gouvernement et aux Chambres depuis sa
 sortie du ministère, en les prévenant des dangers d'une
-autre attitude. :
+autre attitude.
 Ces documents, que nous reproduisons extenso
 et que la Revue politique et parlementaire, dont
-! M. Waldeck-Rousseau fut un des principaux fondateurs, publiera demain, n'ont besoin d'aucun commenlaire.
+M. Waldeck-Rousseau fut un des principaux fondateurs, publiera demain, n'ont besoin d'aucun commentaire.
 
 Nous nous sommes donc bornés à indiquer à quelle
 époque et dans quelle circonstance chacune de ces:
@@ -307,7 +306,7 @@ M.
 - PARDON.
 à TES NA
 
-Wakdeck-Rousseau, président du Conseil, avait écrit
+M. Waldeck-Rousseau, président du Conseil, avait écrit
 la lettre suivante au garde des sceaux pour fixer l'interprétation de la loi de sur les associations. Cette lettre,
 écrite tout entière de la main de l'auteur de la loi, offre un
 intérêt politique et juridique qui justifie sa publication:
@@ -327,67 +326,64 @@ convient d'arrêter sans retard les mesures qui devront
 En ce qui concerne les congrégations non dispersées,
 
 [p. 8] un jugement prononçant leur dissolution ne paraît pas
-nécessaire. L'article 18 dispose, en effet, que les congré-.
-gations existantes au moment de la promulgation de la
+nécessaire. L'article 18 dispose, en effet, que les congrégations existantes au moment de la promulgation de la
 loi qui ne justifieront pas de l'accomplissement, dans le
 délai de trois mois, des diligences nécessaires seront
 réputées dissoutes de plein droit. Mais il est nécessaire
 de déterminer les mesures que la loi met à la disposition de l'État pour empêcher un état de choses irrégulier de se perpétuer. L'article 16 est-il applicable en
 pareil cas? Sans doute, on peut dire qu'il dispose pour
-l'avenir et soutenir qu'il atteint seulement les congré-
-À gations qui, postérieurement à la promulgation de la:
+l'avenir et soutenir qu'il atteint seulement les congrégations qui, postérieurement à la promulgation de la:
 loi, se formeraient sans autorisation. Mais ce serait
 faire prévaloir une interprétation purement littérale
-É sur le sens évident de cet article, méconnaître la nature
+sur le sens évident de cet article, méconnaître la nature
 même du fait en présence duquel se trouveront les tribunaux. L'article 18 accorde aux intéressés un délai de
 trois mois pour régulariser leur situation. S'ils se conforment à ses dispositions, ils échappent à toute répression pour le passé. S'ils ne s'y conforment pas, ils forment, à partir du premier octobre, une congrégation
-non autorisée, puisque, malgré la dissolution de plano
+non autorisée, puisque, malgré la dissolution de piano
 résultant de l'article 18, ils continuent de vivre en
 commun. Il y aurait donc lieu non de dissoudre une
 telle congrégation, mais de la déclarer illicite dans
 les termes de l'article 16 et d'appliquer à ses membres
-les peines portées par son paragraphe 2. à
+les peines portées par son paragraphe 2.
 A l'égard des ordres qui se seront dispersés, une
 autre difficulté doit être prévue. Tel ordre religieux,
 les Jésuites, par exemple, quitte la France. Ou les biens
 par lui occupés ont été réalisés ou ils sont, en vertu
 d'un titre, la propriété réelle ou simulée d'un tiers.
 
-Ya-t-il [p. 9] lieu de s'arrêter, soit au fait de la réalisation
+[p. 9] -il lieu de s'arrêter, soit au fait de la réalisation
 opérée, soit à l'apparence résultant du titre, et par
-À conséquent de ne pas procéder à la liquidation? Cette
-; solution semble peu conforme à la volonté de la loi. La
-- Joine porte pas que les congrégations irrégulièrement
-0 formées pourront, dans les trois mois, demander l'autorisation ou se liquider à leur guise. L'article 18 déclare,
-4 au contraire, que le non accomplissement des formes
-prescrites dans le délai fixé entraïnera, de plano, la
-k. dissolution, celle qu'elle prévoit et réglemente et qui
+conséquent de ne pas procéder à la liquidation? Cette
+solution semble peu conforme à la volonté de la loi. La
+loi ne porte pas que les congrégations irrégulièrement
+formées pourront, dans les trois mois, demander l'autorisation ou se liquider à leur guise. L'article 18 déclare,
+au contraire, que le non accomplissement des formes
+prescrites dans le délai fixé entraînera, de piano, la
+dissolution, celle qu'elle prévoit et réglemente et qui
 prévoit elle-même la liquidation dans des conditions
-. déterminées par son texte. Or ce texte consacre, au
-: profit des tiers par lui désignés, des droits acquis sur
+déterminées par son texte. Or ce texte consacre, au
+profit des tiers par lui désignés, des droits acquis sur
 les biens de la congrégation, et on ne peut admettre
-4 qu'en réalisant son patrimoine avant l'expiration du
-7 délai, la congrégation puisse mettre à néant des droits
-1 qui trouvent leur principe dans la loi elle-même, et par
-É suite effacer la sanction édictée en cas de non obéis__ sance à la loi.
+qu'en réalisant son patrimoine avant l'expiration du
+délai, la congrégation puisse mettre à néant des droits
+qui trouvent leur principe dans la loi elle-même, et par
+suite effacer la sanction édictée en cas de non obéissance à la loi.
 
 D'un autre côté, si les biens sont au nom d'un tiers,
-la liquidation est la forme toute indiquée pour per-
-à mettre de vérifier la sincérité du titre de propriété. De
+la liquidation est la forme toute indiquée pour permettre de vérifier la sincérité du titre de propriété. De
 toute façon, par conséquent, il paraît qu'un jugement
 ordonnant la liquidation s'impose. Il conviendra,
 d'ailleurs, spécialement dans le cas où des tiers munis
 de titres se présenteraient comme propriétaires, de
 k. maccomplir aucun acte matériel qui, en faisant obstacle
 à l'exercice de leur droit apparent, pourrait déterminer
-à une responsabilité.
+une responsabilité.
 
 La loi du premier juillet 1901 a considéré la congrégation comme étant une personne morale unique, de
 laquelle dépendent ses différents établissements. S'il
 
 [p. 10] existe une maison mère, un siège principal de la congrégation, pas de difficulté. C'est le tribunal du lieu de
-ce siègé social qui intervient et sa décision s'étend à
-PAS tous les établissements sans qu'un autre jugement soit
+ce siège social qui intervient et sa décision s'étend à
+tous les établissements sans qu'un autre jugement soit
 nécessaire. Mais certaines congrégationss par exemple
 les Capucins, Bénédictins, Jésuites, etc., n'ont pas de
 principal établissement, mais des maisons distinctes.
@@ -413,45 +409,42 @@ sera plus ou moins facile à établir suivant les cas et
 les espèces, mais ce qu'il importe de déterminer, c'est
 
 [p. 11] une règle de conduite générale. Convient-il de décider
-3 d'appliquer, partout où s'opérera cette transformation,
-2 les dispositions de l'article 14 et de considérer les
+d'appliquer, partout où s'opérera cette transformation,
+les dispositions de l'article 14 et de considérer les
 …._ ex-religieux devenus séculiers comme des personnes
 
 Telles sont les questions qui se sont présentées à mon
-4 esprit et qu'il m'a paru nécessaire de soumettre à une
+esprit et qu'il m'a paru nécessaire de soumettre à une
 étude qu'il appartient à votre département d'approfondir. Je prends des dispositions pour qu'à la date du
 premier octobre vous soyez en possession de tous les
-3 renseignements concernant les congrégations auxquelles
-a il y aurait lieu d'appliquer quelqu'une des dispositions
+renseignements concernant les congrégations auxquelles
+il y aurait lieu d'appliquer quelqu'une des dispositions
 
 str gtx le
 
 ; [p. 13] Cette lettre a été écrite à M. Delcassé par M. Waldeck4 Rousseau au retour du premier voyage qu'il fit à sa sortie
-à du ministère en août 1902. En raison de son importance,
-M. Waldeck-Rousseau en avait, contrairement à ses habi-
-à tudes, gardé copie :
+du ministère en août 1902. En raison de son importance,
+M. Waldeck-Rousseau en avait, contrairement à ses habitudes, gardé copie :
 août.
 Mon cher ami,
 J'ai vivement regretté de ne pas vous voir hier, et si
-É tout n'eût pas été préparé pour mon départ, je vous
+tout n'eût pas été préparé pour mon départ, je vous
 aurais attendu. Lundi, après avoir été à Rambouillet,
 j'avais reçu la visite de Combes, dans la soirée, et sa
 sérénité, dans les conjonctures actuelles, m'avait quelque
-É peu effrayé. Je lui ai dit combien j'avais été surpris de
+peu effrayé. Je lui ai dit combien j'avais été surpris de
 voir le ministère se mettre sur les bras une affaire avec
-5 les quatre mille écoles ouvertes avant le 1° juillet 1907.
-- Je lui ai causé beaucoup d'étonmement en lui affirmant
-: que cette question avait été tranchée par le précédent
-4 cabinet, à l'unanimité, dans le sens de la non-rétroacti-
-… vité de la loi de 1901, et son étonnement m'a plus
-É étonné encore. Lorsque j'avais demandé au Président
-à s'il ne s'était trouvé personne au Conseil pour rappeler -
-cette décision, il avait répondu évasivement. Il assis-
-. tait, cependant, assurément à cette séance. L'avait-il
-e. oublié? Quant à vous, dont je connais la mémoire et
+les quatre mille écoles ouvertes avant le 1° juillet 1907.
+- Je lui ai causé beaucoup d'étonnement en lui affirmant
+que cette question avait été tranchée par le précédent
+cabinet, à l'unanimité, dans le sens de la non-rétroactivité de la loi de 1901, et son étonnement m'a plus
+étonné encore. Lorsque j'avais demandé au Président
+s'il ne s'était trouvé personne au Conseil pour rappeler
+cette décision, il avait répondu évasivement. Il assistait, cependant, assurément à cette séance. L'avait-il
+oublié? Quant à vous, dont je connais la mémoire et
 l'esprit politique, je pense que vous n'étiez pas ce
 
-, [p. 14] matin-là au Conseil, et pour bien des raisons, il importe
+[p. 14] matin-là au Conseil, et pour bien des raisons, il importe
 que vous sachiez avec précision ce qui s'y est fait. Je
 n'en ai pas la date précise, mais il fut tenu entre le
 23 janvier, date de l'avis du Conseil d'État, et le 6 février, date à laquelle j'ai envoyé les dépêches motivées
@@ -463,13 +456,12 @@ dans la première ceux ouverts avant le 1° juillet 1901,
 sous le régime de la loi de 1886, par des congrégations
 reconnues. Ils avaient été fondés conformément aux
 prescriptions de la loi de 1886. Je rappelai que cette loi
-avait en matière d'instruction reccnnu la liberté d'asso-
-: ciation. Les déclarations faites en vertu de cette loi
+avait en matière d'instruction reconnu la liberté d'association. Les déclarations faites en vertu de cette loi
 mentionnaient la congrégation dont dépendaient les
 professeurs de l'établissement, leur situation était donc
 régulière. Devait-on, à leur égard, donner à la de
 1901 un effet rétroactif? C'était, suivant moi, peu juridique, aucun texte de la loi de 1901 ne l'indiquait avec
-certitude, et, politiquement, on était très fortement soll licité de conclure dans le sens le plus libéral. Leygues
+certitude, et, politiquement, on était très fortement sollicité de conclure dans le sens le plus libéral. Leygues
 appuya ces observations, et, à l'unanimité, le Conseil
 se rangea à l'avis de ne point appliquer la loi de 1907
 aux établissements régulièrement ouverts avant le
@@ -479,15 +471,14 @@ local. Une seconde catégorie comprenait les établissements ouverts par des con
 le 1° juillet 1907. IL n'était pas douteux que la loi nouvelle leur fût applicable. A cette époque, cent soixantequinze s'étaient ouverts avec demande au Conseil
 
 [p. 15] à d'État du décret d'autorisation, deux cent huit avaient
-É omis cette formalité. Je proposai, et le Conseil accepta
+omis cette formalité. Je proposai, et le Conseil accepta
 cette proposition, de choisir les congrégations les
 moins importantes et les moins intéressantes qui se
 trouvaient dans le dernier cas ci-dessus, d'inviter la
-3 maison mère à rappeler les membres de l'établissement
+maison mère à rappeler les membres de l'établissement
 illégalement ouvert ou à se mettre immédiatement en
 
-instance devant le Conseil d'État, faute de quoi, la congrégation serait dissoute par décret, et, si elle persis-
-: tait à exister, elle serait renvoyée devant les tribunaux.
+instance devant le Conseil d'État, faute de quoi, la congrégation serait dissoute par décret, et, si elle persistait à exister, elle serait renvoyée devant les tribunaux.
 
 A la suite de cette délibération, j'ai télégraphié les
 
@@ -525,9 +516,7 @@ serait, à l'heure actuelle, encourager l'agitation que je
 déplore et placer entre deux feux le ministère que je
 souhaite voir triompher des difficultés où il est engagé.
 Comment en sortira-t-il? C'est ce que je ne vois pas
-bien clairement. Ce qui se passe en Bretagne m'in-
-
-; quiète beaucoup. Mes compatriotes se montent lentement, mais quand ils sortent de leur calme, ils
+bien clairement. Ce qui se passe en Bretagne m'inquiète beaucoup. Mes compatriotes se montent lentement, mais quand ils sortent de leur calme, ils
 
 sont capables d'aller jusqu'au bout. Il est clair, à
 considérer que tous les hommes se sont mis en
@@ -555,29 +544,28 @@ contestable. Ce qui pourrait advenir de plus heureux,
 serait qu'elles se décidassent à porter le différend
 devant le Conseil d'État. Celui-ci étant saisi, il serait
 sage, de la part du gouvernement, d'attendre alors
-2 qu'il eût statué, pour aller plus loin, et de quelque
-4 façon que le Conseil jugeât, tout finirait judiciairement,
-…. c'est-à-dire pacifiquement.
+qu'il eût statué, pour aller plus loin, et de quelque
+façon que le Conseil jugeât, tout finirait judiciairement,
+c'est-à-dire pacifiquement.
 
 Le nonce est venu me rendre visite, alors que j'étais
 sorti; voulait-il me parler de cette affaire? Je n'eusse
 pas hésité à lui dire qu'on n'a pas le droit de faire des
-À manifestations et de s'ameuter, comme à Saint-Méen,
+manifestations et de s'ameuter, comme à Saint-Méen,
 quand il y a des tribunaux. Mais j'ai évité, et j'éviterai,
 pour les raisons que je vous ai dites, toute visite et
-2 toute conversation qui m'amènerait à revenir sur le
-- passé. Pardonnez-moi, cher ami, ce long grimoire.
-à Vous pouvez, si vous le jugez de quelque utilité, vous
-É en inspirer, mais il vous est tout personnel, et je ne
-à veux point prêter au reproche de critiquer mon successeur avec la liberté d'un homme qui est rentré sous sa
+toute conversation qui m'amènerait à revenir sur le
+passé. Pardonnez-moi, cher ami, ce long grimoire.
+Vous pouvez, si vous le jugez de quelque utilité, vous
+en inspirer, mais il vous est tout personnel, et je ne
+veux point prêter au reproche de critiquer mon successeur avec la liberté d'un homme qui est rentré sous sa
 tente.
 
 Croyez-moi votre affectueusement dévoué.
 
 Dès qu'il eut reçu cette lettre, M. Delcassé fit savoir à
-; M. Waldeck-Rousseau que, sitôt au courant de la circu-
-ï laire de M. Combes, il avait rappelé au président du Con_ seil la décision du gouvernement précédent et la communication que, comme ministre des affaires étrangères, il en
-: avait faite alors au Vatican. Le Livre jaune porte, d'ail4 leurs, la trace de cet incident.
+M. Waldeck-Rousseau que, sitôt au courant de la circulaire de M. Combes, il avait rappelé au président du Conseil la décision du gouvernement précédent et la communication que, comme ministre des affaires étrangères, il en
+avait faite alors au Vatican. Le Livre jaune porte, d'ail4 leurs, la trace de cet incident.
 
 Mes ne de
 
@@ -632,12 +620,12 @@ du bénéfice de cette autorisation.
 
 Non seulement, l'application de la loi ne commande
 
-; pas, à l'égard d'aucune catégorie, un ostracisme sommaire, mais elle suppose la considération du temps, de
+pas, à l'égard d'aucune catégorie, un ostracisme sommaire, mais elle suppose la considération du temps, de
 l'opportunité, même « des circonstances de lieu
-comme le disait récemment M. le président du Conseil.
+», comme le disait récemment M. le président du Conseil.
 — Il faut que toutes les raisons d'accueillir ou de rejeter chaque demande soient données; l'exclusion, s'il y
 
-, a lieu de la prononcer, doit être justifiée en fait, et on
+a lieu de la prononcer, doit être justifiée en fait, et on
 ne se dispenserait pas, sans graves inconvénients,
 
 sous le prétexte d'une procédure plus expéditive, de
@@ -666,25 +654,21 @@ privée, qu'il aurait mauvaise grâce à décourager, dans
 [p. 21] autrui, des efforts dont il s'est montré jusqu'à présent
 
 incapable ». Il n'en est pas autrement en ce qui con- » cerne le maintien de notre influence à l'extérieur, soit
-: par les œuvres d'assistance, soit par la propagation de
-à notre langue. C'est assez dire dans quel esprit on doit
-4 ‘examiner les projets dont le Sénat est saisi et ceux
+par les œuvres d'assistance, soit par la propagation de
+notre langue. C'est assez dire dans quel esprit on doit
+‘examiner les projets dont le Sénat est saisi et ceux
 dont il le sera encore.
 
-… S'il s'agit d'une congrégation enseignante, on devra
-rechercher si le maintien de tels ou tels de ses établis-
-À sements est utile, si l'État ou la commune sont en situa-
-… tion de se substituer à elle. S'il s'agit de congrégations
+S'il s'agit d'une congrégation enseignante, on devra
+rechercher si le maintien de tels ou tels de ses établissements est utile, si l'État ou la commune sont en situation de se substituer à elle. S'il s'agit de congrégations
 — qui se proposent l'enseignement du dogme ou de la
-- morale religieuse, on devra rechercher si elle se ren-
-… ferme dans son apostolat naturel, si elle répond à un
-. idéal de haute culture catholique, si elle présente les
+morale religieuse, on devra rechercher si elle se renferme dans son apostolat naturel, si elle répond à un
+idéal de haute culture catholique, si elle présente les
 garanties essentielles d'indépendance individuelle et
-d'autonomie française, quelles limites doivent être gnées à son expansion. Tout ceci revient à dire qu'il
+d'autonomie française, quelles limites doivent être assignées à son expansion. Tout ceci revient à dire qu'il
 — s'agit d'appliquer la loi telle qu'elle a été votée, et non
-les solutions qui ont été écartées, et qu'il importe gran-
-; dement de ne pas essayer de lui faire produire des
-3 conséquences inconciliables avec les considérations qui
+les solutions qui ont été écartées, et qu'il importe grandement de ne pas essayer de lui faire produire des
+conséquences inconciliables avec les considérations qui
 É _ont déterminé le Parlement à l'adopter.
 
 [p. 23] Le récit, daté et écrit de la main de M. Waldeck-Rousseau,
@@ -717,7 +701,7 @@ parmi ceux qui l'ont pressé de la prendre, il en est
 peut-être qui espèrent la voir tourner contre lui. La
 seconde proposition de la Commission n'est pas meilleure que la première. Les catégories ne sont homogènes que d'apparence. Certains ordres enseignants,
 compris dans le premier projet de loi, sont en même
-. temps hospitaliers, le plus grand nombre a des établissements à l'étranger. Je cite le chiffre des élèves des
+temps hospitaliers, le plus grand nombre a des établissements à l'étranger. Je cite le chiffre des élèves des
 écoles d'Orient, 98.000, sans parler des autres. De
 même des prédicants. Leurs ordres ont, pour la plupart,
 des missions et, comme je l'ai dit lors de la discussion
@@ -732,7 +716,7 @@ résigne à une telle solution.
 Il me répond que l'adoption des conclusions Rabier
 n'oblige pas le gouvernement à supprimer ni les établissements hospitaliers, ni les écoles et missions à l'étranger. Je fais observer que c'est tabler sur l'illégalité,
 
-6 qu'on ne manquera pas de souligner ce qu'il y a d'arbitraire dans cette méthode. Combes me dit alors:
+qu'on ne manquera pas de souligner ce qu'il y a d'arbitraire dans cette méthode. Combes me dit alors:
 « Comme je l'ai déclaré dans l'exposé des motifs qui
 accompagnait les projets de loi, les mêmes congrégations pourront, le lendemain du vote, former des
 demandes nouvelles, portant seulement sur leurs établissements hospitaliers, et je suis prêt à déclarer, plus
@@ -760,8 +744,8 @@ voire égard. » C'est sur ces derniers mots que nous
 
 nous séparons.
 
-.. [p. 27] Mon cher ami, on raconte, paraît-il, à la Chambre,
-- que je me suis rallié aux conclusions de Rabier. Depuis
+[p. 27] Mon cher ami, on raconte, paraît-il, à la Chambre,
+que je me suis rallié aux conclusions de Rabier. Depuis
 le jour où je me suis expliqué au Sénat, sur la procédure à suivre, le texte de la loi de 1901 n'a pas changé
 — et mon opinion non plus.
 
@@ -785,19 +769,18 @@ secret. Elle se dégageait et des textes et de la discussion.
 - Elle était celle du cabinet actuel au moment où j'ai
 parlé, et quelques jours après, il la défendait encore
 devant la Commission de la Chambre.
-à Elle a succombé devant cette assemblée dans les
+Elle a succombé devant cette assemblée dans les
 circonstances -que l'on connaît, et les conséquences de
 
 [p. 30] ce vote se font maintenant sentir. Il a permis de conclure
-à une orientation politique nouvelle et tout à fait diffé-
-11 rente de celle qui avait inspiré la loi.
+à une orientation politique nouvelle et tout à fait différente de celle qui avait inspiré la loi.
 Les protestations qu'il a déterminées ont conduit à
 soulever d'autres questions, à susciter d'autres complications, de façon que le problème des congrégations ne
-fat plus qu'une des faces d'un problème, à la fois
+fût plus qu'une des faces d'un problème, à la fois
 beaucoup plus vaste et beaucoup plus irritant. Il ne faut
 pas chercher ailleurs la cause d'une agitation, inconnue
 jusqu'ici, disait avant-hier M. le président du Conseil,
-FES tout à fait hors de proportion avec ce qu'on pouvait
+tout à fait hors de proportion avec ce qu'on pouvait
 attendre d'une exécution rationnelle, espacée sur un laps
 de temps suflisant, de la loi de 1901, et qui ne saurait
 se prolonger sans les plus graves inconvénients.
@@ -823,9 +806,9 @@ au gouvernement, qu'elle sera comme toujours étrangère
 destinait évidemment à la publicité: « On a tiré d'un passage du discours prononcé au Sénat
 par M. W.-R. cette conclusion que le rejet par la
 Chambre seule, d'une demande d'autorisation formée
-par une congrégation, n'entrafnait pas sa dissolution
+par une congrégation, n'entraînait pas sa dissolution
 régulière. Interrogé par nous, M. W.-R. a bien voulu
-nous répondre: « Je n'ai rien dit de pareï. Un projet de
+nous répondre: « Je n'ai rien dit de pareil. Un projet de
 loi, repoussé par une des deux Chambres, ne peut être
 porté devant l'autre. Mais le décret du 16 août 1901
 avait décidé que le gouvernement déposerait des projets tendant « soit à accorder, soit à refuser l'autorisation ». Ce dont je me suis plaint, c'est de la méthode
@@ -835,7 +818,7 @@ proposer l'autorisation, tout en demandant qu'elle ne
 
 ; fat pas accordée, et, par suite, de soumettre à l'une des
 Chambres une véritable demande de rejet en une forme
-qui ne permettait pas à l'autre Chambre d'en connaître
+qui ne permettait pas à l'autre Chambre d'en connaître ».
 
 a PEN :
 ES de EN RER ».
@@ -901,17 +884,17 @@ matière où la rivalité est permanente et particulièrement grave par ses cons
 à fixer d'avance la sphère d'action de chaque partie et
 le champ laissé à sa libre initiative.
 
-Et C'est ce qui a été fait aussitôt que la société civile a
+C'est ce qui a été fait aussitôt que la société civile a
 
 conçu le sentiment de son autonomie — en 1516, — et
 plus tard, dans un esprit d'ailleurs différent, en 1802.
 
-; Ce dernier concordat a posé en principe: que les
+Ce dernier concordat a posé en principe: que les
 
-À évêques sont nommés par le gouvernement, que le
+évêques sont nommés par le gouvernement, que le
 Saint-Siège leur conférera l'institution canonique.
 
-: Il ne peut donc avoir d'évêque, au sens du Concordat, que par le concours de deux circonstances: la
+Il ne peut donc y avoir d'évêque, au sens du Concordat, que par le concours de deux circonstances: la
 nomination par l'État, — l'institution canonique par le
 Saint-Siège.
 
@@ -921,7 +904,7 @@ dans une Église affranchie de l'autcrité spirituelle de
 Rome, c'est-à-dire dans une Église schismatique; mais
 c'est là une supposition qui est exclue précisément par
 l'intervention d'un Concordat, dont cette exclusion
-en partie du moins, été la raison d'être.:
+a, en partie du moins, été la raison d'être.:
 
 Ceci posé, une double intervention étant nécessaire,
 il y a deux moyens de la réaliser.
@@ -951,7 +934,7 @@ d'opposition à l'institution canonique. Est-ce à dire
 qu'en pareil cas l'État s'arrêtera devant un non possumus abstrait et souverain? Aucun de mes prédécesseurs ne l'a pensé, et, s'il apparaît que l'objection tient
 à des raisons plutôt politiques que religieuses, le devoir
 de l'État est non pas de nommer un évêque qui ne
-serait pas un évêque, mais de ne pas nommer à l'évé-
+serait pas un évêque, mais de ne pas nommer à l'évêché
 vacant.
 
 Une autre difficulté a sollicité l'attention. Elle tient à
@@ -979,7 +962,7 @@ l'État étant constaté, affirmé, je persiste à penser qu'il
 peut rester assez indifférent aux quelques gouttes
 de miel par lesquelles s'adoucirait un aveu nécessaire.
 
-: Séparation des Églises de l'État.
+Séparation des Églises de l'État.
 
 Un répertoire complet des arguments, des réponses:
 le rapport Paul Bert de 1883.
@@ -1006,11 +989,9 @@ le catholicisme.
 
 à « Nous pensons, écrit Paul Bert, non seulement que
 
-è l'état social vers lequel aspirent nos collègues est préférable et désirable, mais qu'il convient de travailler à
+l'état social vers lequel aspirent nos collègues est préférable et désirable, mais qu'il convient de travailler
 
-à en préparer l'établissement, et nous sommes absolu-
-
-; ment d'accord avec eux pour appeler de nos vœux et
+à en préparer l'établissement, et nous sommes absolument d'accord avec eux pour appeler de nos vœux et
 
 pour hâter de nos efforts sa réalisation. Car autant
 
@@ -1034,7 +1015,7 @@ séparer, dans le temps présent, de collègues dont nous
 
 partageons les sentiments, et qui nous force à ajourner,
 
-À à une époque que nous ne saurions nettement préciser,
+à une époque que nous ne saurions nettement préciser,
 
 l'accord de leurs espérances et des nôtres sur le terrain
 
@@ -1051,7 +1032,7 @@ ont vu, après des ministères modérés, des ministères
 radicaux — des cabinets Floquet, Goblet, Brisson après
 des cabinets Ribot, Dupuy, Tirard, Méline.
 Chiffres instructifs: le nombre des suffrages moindre
-1 avec les ministères radicaux — pourquoi? sinon parce
+avec les ministères radicaux — pourquoi? sinon parce
 que la séparation ne recueille pas seulement les voix
 des partisans de la séparation, mais des suffrages d'opposition.
 Avee ce maximum, elle a sept voix de moins qu'en
@@ -1096,7 +1077,7 @@ Et si on abandonne toute cette force incommensurable
 à sa propre gravitation.…, par l'Église libre, une
 anarchie catholique dans un État impuissant.
 
-Est-ce à dire que la société civile doit rester indéfiniment rivée au régime des Concordaits? Je ne le pense
+Est-ce à dire que la société civile doit rester indéfiniment rivée au régime des Concordats? Je ne le pense
 pas. La séparation se fera; elle se fait par l'action
 lente et presque invisible du temps sur l'état des esprits,
 sur l'état des mœurs, par le progrès insaisissable, mais
@@ -1143,8 +1124,8 @@ des résolutions quand on est dans l'impuissance de
 faire une loi, que cet art détestable de menacer tout le
 monde et de ne satisfaire personne.
 
-S'il y dans l'état de l'opinion, quelque hésitation;
-dans l'épargne, de la timidité; dans l'esprit d'entreprise, un temps d'arrêt, c'est parce qu'on comme à
+S'il y a, dans l'état de l'opinion, quelque hésitation;
+dans l'épargne, de la timidité; dans l'esprit d'entreprise, un temps d'arrêt, c'est parce qu'on a, comme à
 plaisir, soulevé plus de difficultés qu'il n'est permis d'en
 surmonter dans un laps de temps mesuré.
 
@@ -1156,9 +1137,7 @@ jamais été la politique du Sénat. Je lui demande, en ne
 lui faisant pas de nouveau sacrifice, de rester fidèle à
 la haute conception qu'il a de son devoir d'initiative et
 de contrôle, et par laquelle il n'a pas cessé d'accroître
-son autorité dans le pays. À
-
-à EAN
+son autorité dans le pays.
 
 [p. 45] Dès la réunion de la nouvelle Chambre, en juin 1902, une
 demande d'interpellation sur ce sujet avait été déposée.
@@ -1191,7 +1170,7 @@ de police et de la chancellerie :
 
 Très irrité de voir que le cambriolage des Vives-
 
-- Eaux avait été possible, bien que l'affaire fût alors
+Eaux avait été possible, bien que l'affaire fût alors
 entièrement dans la direction du Parquet, j'ai rédigé le
 18 mai les notes ci-incluses, qui témoignent de ma mauvaise humeur.
 
@@ -1284,7 +1263,7 @@ du retard apporté au paiement, pas plus que personne à ce moment, il ne croyai
 
 IL me fut presque impossible, au début, de me faire
 une idée nette de la situation des Humbert, au point de
-vué de leurs droits d'héritiers; cela cependant me
+vue de leurs droits d'héritiers; cela cependant me
 paraissait indispensable, et, avant d'aller plus loin, je
 chargeai Nouel, mon secrétaire, de reconstituer, en
 réunissant tous les jugements et toutes les qualités des
@@ -1315,8 +1294,8 @@ Il existait deux frères Crawford qui attaquaient le
 testament: où demeuraient-ils?.. Ils avaient été assignés tour à tour chez les époux Humbert, 170, rue de
 Rivoli, dans un hôtel, — au Havre dans un hôtel. Pour
 
-è [p. 50] leurs actes de procédure, ils s'étaient domiciliés
-Londres, sans plus de précision. Cependant, leur avocat
+[p. 50] leurs actes de procédure, ils s'étaient domiciliés
+à Londres, sans plus de précision. Cependant, leur avocat
 affirmait que 100 millions pour eux n'étaient pas une
 affaire, — car ils étaient plus riches du double! — Ils
 n'avaient pas un établissement soit à la ville, soit aux
@@ -1347,7 +1326,7 @@ formé par les Crawford contre un dernier jugement du
 Tribunal de la Seine.
 
 Une décision antérieure, devenue définitive, avait
-jugé bonne la iransaction sur laquelle on plaidait
+jugé bonne la transaction sur laquelle on plaidait
 
 [p. 51] depuis tant d'années. Elle rendait aux Humbert la libre
 disposition de la fortune moyennant payement de trois
@@ -1360,9 +1339,7 @@ arrêt de défaut était intervenu. A partir de ce moment,
 les Humbert n'avaient fait aucune diligence.
 
 C'est en cet état que je conseillais à M. Duret d'intervenir en tant que créancier dans cette instance. Dans
-quel but? Pour obtenir, au profit des Humbert, la con-:
-
-firmation du jugement qui leur donnaït la disposition
+quel but? Pour obtenir, au profit des Humbert, la confirmation du jugement qui leur donnait la disposition
 des cent millions. Aux moyens élémentaires que le Tribunal avait retenus — (il n'était pas malaisé de justifier
 le droit des Humbert à prélever, en vertu de la transaction, les six millions sur les valeurs successorales) —
 nous en joignions un autre, péremptoire autant que
@@ -1380,7 +1357,7 @@ M. Guyon, l'affaire fut renvoyée de quinzaine en quinzaine. Elle ne vint à l'a
 l'audience ce fut la question de non-recevabilité de
 notre intervention et non l'affaire Humbert-Crawford
 elle-même. L'irrecevabilité fut plaidée, non seulement
-ï au nom des Crawford, mais au nom des Humbert, et
+au nom des Crawford, mais au nom des Humbert, et
 avec plus de ténacité encore.
 
 Ces incidents suscitèrent quelque curiosité au Palais.
@@ -1423,7 +1400,7 @@ des événements et des travaux qui m'ont absorbé, je
 n'ai pas une seule fois pensé à eux. C'est à la fin de la
 dernière session que deux circonstances m'ont rappelé
 cette affaire. D'abord. mon collègue et confrère Cruppi
-m'entretint un jour d'un procès qu'il plaidaïit contre les
+m'entretint un jour d'un procès qu'il plaidait contre les
 Humbert. Il avait lu ma plaidoirie à Elbeuf, et me
 demanda à quelles suppositions je m'étais arrêté. Je les
 lui fis connaître; je ne croyais pas à l'existence des
@@ -1450,7 +1427,7 @@ M. le ministre des finances de vouloir bien lui faire
 savoir si ses droits de succession avaient été acquittés
 en cette affaire. Celui-ci n'avait pu que jui répondre
 qu'il n'avait pas, à raison de la législation, la possibilité légale de lui donner satisfaction, mais que
-. cette même législation lui permettait de demander un
+cette même législation lui permettait de demander un
 compulsoire. J'entretins alors M. le garde des sceaux
 de cette affaire. Je lui fis partager mes doutes. Il l'examina, avant même que la campagne du Matin fût commencée. Mais il me semble bien qu'un commencement
 de campagne, qui n'eut pas de suite, avait eu lieu dans
@@ -1461,11 +1438,11 @@ ouvrir une instruction d'urgence. IL consulta les directeurs de son ministère e
 l'occasion de causer quelques jours plus tard avec
 M. Bulot, venu pour un tout autre sujet. Sa réponse
 fut: qu'une heure après la plainte déposée, l'instruction
-sera ouverte, et, me dit-il, ce sera bien simple: nous
+sera ouverte, « et, me dit-il, ce sera bien simple: nous
 perquisitionnerons, nous ferons ouvrir le coffre, et, si
 les valeurs existent, il faudra bien nous les montrer ».
 
-M. [p. 55] Vallé vint le lendemain ou le surlendemain me
+[p. 55] Vallé vint le lendemain ou le surlendemain me
 voir, c'était avant le premier tour de scrutin; après
 m'avoir entretenu de divers sujets et resté seul avec
 moi, il me parla de l'affaire Cattauï. Je lui fis connaître
@@ -1484,7 +1461,7 @@ comme tout le monde, j'ai été complètement mis en
 défaut. Sans être persuadé qu'on trouverait les 100 millions, il m'a paru certain qu'on allait voir surgir quelque
 incident nouveau. J'avais d'ailleurs peu de temps pour
 former des conjectures. Le lendemain, 7 mai, à huit
-heures du soir, M. Ulrich, mon chefde cabinet, vint me
+heures du soir, M. Ulrich, mon chef de cabinet, vint me
 dire qu'il avait reçu la visite de M. Vallé, que celui-ci
 avait entendu dire qu'on réunissait des valeurs dans
 diverses maisons pour figurer dans le coffre-fort, lors
@@ -1527,7 +1504,7 @@ Quant aux mesures prises de suite pour arriver à
 l'arrestation, l'instruction seule pourrait les préciser. Je
 me suis assuré que les signalements exacts, puis les
 photographies étaient envoyés dans tous les ports de
-départ, dans tous les ports d'arrivée. M. Bulot dit
+départ, dans tous les ports d'arrivée. M. Bulot m'a dit
 que l'on avait ainsi dépensé plus de 100.000 francs
 de dépêches.
 
@@ -1560,7 +1537,7 @@ fera sentir la nécessité.
 Plaider non sur le testament, mais sur une transaction portant sur ce testament, voilà qui est bien plus
 facile. Imaginer une convention de séquestre qui, en
 même temps qu'elle atteste la réalité de l'héritage, le
-frappe d'indisponibilité, voilà qui est bien plus ingénieux encore, puisque cette cenvention explique le fait
+frappe d'indisponibilité, voilà qui est bien plus ingénieux encore, puisque cette convention explique le fait
 inexplicable d'un héritier millionnaire réduit à emprunter. Cette double combinaison est même si géniale que
 
 [p. 58] je ne me résignerai qu'en face de l'évidence à croire
@@ -1626,14 +1603,14 @@ dans l'avenir, et il a laissé dans ses papiers le récit d'une
 visite que lui fit le général Percin, chef du cabinet militaire
 du général André. M. Percin, écœuré de l'importance
 donnée aux renseignements maçonniques et aux fiches du
-l'indignité des procédés policiers du ministre de la guerre.
+capitaine Mollin, venait confesser à M. Waldeck-Rousseau l'indignité des procédés policiers du ministre de la guerre.
 Voici le résumé de cet entretien: il est tout entier de la
 main de M. Waldeck-Rousseau:
 
 35, rue de l'Université,
 décembre 1902.
 Reçu la visite du général Percin. Au mois de
-. septembre, le capitaine Humbert, venu à Corbeil pour
+septembre, le capitaine Humbert, venu à Corbeil pour
 m'entretenir de la situation difficile qui lui était faite,
 me donnait incidemment sur certaines pratiques du
 
@@ -1641,7 +1618,7 @@ me donnait incidemment sur certaines pratiques du
 spontanés étaient trop écoutés lorsqu'il s'agissait de
 connaître les opinions politiques de certains officiers.
 Aujourd'hui, le général Percin a été plus explicite. IL
-m'a dit qu'un officier du cabinet, M. Moliin, recevait
+m'a dit qu'un officier du cabinet, M, Mollin, recevait
 des loges des notes sur les officiers, qu'elles servaient à
 établir des fiches. Personnellement, il n'a jamais tenu
 compte de certains renseignements, mais on est arrivé
@@ -1649,14 +1626,14 @@ compte de certains renseignements, mais on est arrivé
 demandait s'il devait donner sa démission. J'ai vu à
 cette solution des inconvénients que je lui ai fait apercevoir. On attribuerait son départ à de toutes autres
 raisons que celles qu'il pourrait indiquer, car il y
-paraît-il, auprès du ministre, un parti qui le représente
+a, paraît-il, auprès du ministre, un parti qui le représente
 comme desservant son chef pour le remplacer. Mais je
 lui ai dit que s'il devait, à mon sens, rester à son poste,
 il devait refuser catégoriquement de se prêter à des
 pratiques aussi « extraordinaires, aussi blämables et
 aussi inadmissibles » que celle qu'il me signalait, et
 de laisser figurer dans les renseignements personnels
-: ceux puisés aux sources les moins autorisées et qui
+ceux puisés aux sources les moins autorisées et qui
 pouvaient être les plus suspectes. J'admettais très bien
 que les préfets, représentants du pouvoir central, fussent
 consultés pour les avancements importants. Ils offrent
@@ -1668,7 +1645,7 @@ se conformerait à la ligne de conduite que je lui
 
 indiquais.
 
-30 [p. 65] décembre. — Combes. Je lui ai rapporté la
+[p. 65] décembre. — Vu Combes. Je lui ai rapporté la
 conversation précédente. Mon avis est que le procédé
 mis en vigueur à la guerre est inadmissible et déchaïînera
 de légitimes colères quand il sera connu. Combes en
@@ -1705,7 +1682,7 @@ M. [p. 70] Waldeck-Rousseau. — Messieurs, si ce débat
 
 était demeuré enfermé dans ses plus strictes limites, je
 
-3 ne serais pas intervenu. Il me paraît, d'ailleurs, pouvoir
+ne serais pas intervenu. Il me paraît, d'ailleurs, pouvoir
 
 se résoudre aisément, pacifiquement, par quelques concessions utiles de la part du Gouvernement, qui ne
 
@@ -1719,9 +1696,7 @@ de n'amoindrir ni les garanties municipales ni l'autorité
 
 des conseils généraux, (Très bien! très bien! au centre)
 
-et surtout de ne pas permettre la perception d'une con-
-
-À tribution quelle qu'elle soit, dont le maximum n'aurait
+et surtout de ne pas permettre la perception d'une contribution quelle qu'elle soit, dont le maximum n'aurait
 
 pas été fixé par nos lois de finances. (Très bien! très
 
@@ -1730,11 +1705,11 @@ bien! et applaudissements sur les mêmes bancs) Mais,
 messieurs, la discussion s'est élargie. Elle a fourni à
 
 l'honorable M. Sébline l'occasion d'apporter ici une
-affirmation qui pour moi n'est pas nouvelle. -
+affirmation qui pour moi n'est pas nouvelle.
 
 Je ne me plains pas d'avoir été amené à faire connaître mon sentiment. On m'a fait beaucoup parler, et,
 
-? à l'appui des opinions les plus diverses et parfois les
+à l'appui des opinions les plus diverses et parfois les
 
 plus contradictoires, chacun, sans me l'avoir demandée,
 
@@ -1748,7 +1723,7 @@ paraissent d'un caractère un peu exceptionnel sont la
 
 résultante de la loi de 1901. Donc, la loi de 1901 ne se
 
-suflisait pas à elle-même; donc, en la faisant voter telle
+suffisait pas à elle-même; donc, en la faisant voter telle
 
 qu'elle est sortie de la délibération des deux Chambres,
 
@@ -1841,7 +1816,7 @@ quand on envisage l'œuvre de ces quinze dernières
 années, on voit que, sur les 36.000 et quelques communes de France, il n'y en a plus que 2.500 qui n'aient
 pas exécuté les prescriptions de la loi.
 
-: [p. 74] A plus forte raison, et frappé du fardeau inévitable
+[p. 74] A plus forte raison, et frappé du fardeau inévitable
 qu'imposait la loi de 19071, ne pouvait-on songer à en
 augmenter le poids et à assumer des obligations qui,
 1 non seulement n'y étaient pas inscrites, mais paraissaient en être exclues.
@@ -1863,7 +1838,7 @@ dépendant de communautés autorisées fussent, sans
 distinction, reconnus de plein droit et par le fait de la
 
 loi. On pouvait encore alléguer, avec raison, que cet
-É amendement, combattu par le gouvernement, avait été
+amendement, combattu par le gouvernement, avait été
 repoussé par les deux Chambres.
 
 Mais ces considérations ne faisaient pas faire un pas
@@ -1879,7 +1854,7 @@ sont loin d'être semblables; il est toujours resté sans
 réplique.
 
 Jusqu'à la loi de 1907, quel était le régime légal des
-congrégalions? Toutes les congrégations, en général,
+congrégations? Toutes les congrégations, en général,
 les congrégations hospitalières, les congrégations de
 
 missionnaires, les congrégations contemplatives, qui
@@ -1910,13 +1885,13 @@ court, mais qui achevait de donner à ces dispositions
 leur signification exacte. C'est l'honorable M. Bérenger
 qui était à la tribune. IL combattait la disposition
 
-. [p. 76] exigeant l'autorisation par une loi; il soutenait que,
+[p. 76] exigeant l'autorisation par une loi; il soutenait que,
 pour parvenir à cette autorisation, la procédure serait
 laborieuse, longue, pénible, incertaine; puis se plaçant
 dans l'hypothèse où un refus serait opposé à une
 congrégation, il s'écriait: « Est-ce qu'une seule des
 Chambres, la Chambre des députés, pourra être saisie? »
-Je répondaïs par une dénégation; et, sur les bancs de
+Je répondais par une dénégation; et, sur les bancs de
 cette Assemblée, le Journal officiel en a conservé la
 trace, c'étaient nos collègues qui répondaient: « Non!
 non! puisqu'il faut une loi. » (Applaudissements au
@@ -1948,17 +1923,15 @@ méthode consistant à soumettre à une Chambre un
 
 [p. 77] projet de loi dont le dispositif est ainsi conçu: « IL y a
 
-- lieu d'autoriser après l'avoir nanti d'un exposé
+lieu d'autoriser », après l'avoir nanti d'un exposé
 
-- démontrant que l'autorisation doit être refusée. (Rires
+démontrant que l'autorisation doit être refusée. (Rires
 approbatifs à droite et au centre)
 
-Messieurs, ceite procédure avait au moins un incon-
-
-- _vénient grave, elle ne permettait pas au Sénat d'exprimer
+Messieurs, cette procédure avait au moins un inconvénient grave, elle ne permettait pas au Sénat d'exprimer
 son sentiment. Jai, pour ma part, et plus d'une fois,
 
-… expérimenté l'utilité de ses conseils, et je ne crois pas
+expérimenté l'utilité de ses conseils, et je ne crois pas
 
 que le Gouvernement en ait été privé sans subir quelque
 dommage. (Très bien! très bien! au centre)
@@ -1983,28 +1956,28 @@ de faire des séries et des groupes, ah! la réponse était
 trop facile, il était aisé de dire que la procédure législative serait cent fois plus expéditive que celle du conseil
 d'État. (Très bien! très bien! sur plusieurs bancs au
 
-Aussi, lorsqu'on vit la Chambre grouper les demandes
+centre) Aussi, lorsqu'on vit la Chambre grouper les demandes
 et prononcer le rejet en bloc et par catégories, au lieu
 de statuer sur le fond, dès ce moment l'application de
 la loi a paru devenir plus irritante, et l'on a pu dire et
 un homme d'État qui siégeait jadis sur ces bancs a pu
 écrire que, ce jour-là, la Chambre des députés avait
 
-Ï [p. 78] fait une loi nouvelle destructrice de l'ancienne, parce
+[p. 78] fait une loi nouvelle destructrice de l'ancienne, parce
 que, en effet, c'était un bouleversement profond apporté
 dans son économie.
 Sur ce point, me voici affranchi de l'embarras qui
 pesait sur mes premières paroles, car pour justifier
 l'aflirmation que je viens de formuler, je ne suis plus
-: exposé à me trouver en contradiction avec l'opinion
+exposé à me trouver en contradiction avec l'opinion
 qui, à la première heure du moins, fut exprimée par le
 ministère actuel.
 Une loi avait été jugée nécessaire: l'autorisation ne
-[et serait donnée qu'à bon escient; elle devrait être
+serait donnée qu'à bon escient; elle devrait être
 mesurée, elle ne serait donnée qu'après une étude du
 dossier permettant — car l'article 13 le disait expressément — non pas seulement d'accepter ou de rejeter en
 bloc les demandes d'autorisation, mais de leur faire
-5 subir toutes les modifications que l'intérêt public pourrait suggérer. Elles seraient donc examinées, vérifiées
+subir toutes les modifications que l'intérêt public pourrait suggérer. Elles seraient donc examinées, vérifiées
 par qui? Ah! non pas dans les bureaux d'un ministère,
 quelque éclairés qu'ils soient, non pas dans les bureaux
 d'une commission, si importante qu'elle pût être, mais
@@ -2015,7 +1988,7 @@ C'était la mise en œuvre la plus claire, la plus franche
 et la plus ferme du système que je n'ai cessé de
 défendre!
 Mais ce premier commentaire fut suivi d'un second.
-président du conseil fut interpellé tout à la fois par
+Au mois de janvier 1902, si je ne me trompe, M. le président du conseil fut interpellé tout à la fois par
 l'honorable M. Plichon et par l'honorable M. Meunier.
 Il eut l'occasion d'indiquer, avec les plus grands détails
 et avec une clarté et une précision absolues, comment
@@ -2028,18 +2001,16 @@ mot à ajouter.
 
 Que disait-il en effet?
 
-; Il disait que, même en matière d'enseignement — il
-l'a répété tout à l'heure — avant de fermer un établis-
-
-- sement, il faudrait s'assurer que les services publics
+Il disait que, même en matière d'enseignement — il
+l'a répété tout à l'heure — avant de fermer un établissement, il faudrait s'assurer que les services publics
 
 étaient prêts à se substituer à l'initiative individuelle.
 
 — Il ajoutait: « Il faudra rechercher quel est le but poursuivi, quelle est l'importance de l'œuvre, quels sont les
 
-… services rendus » et même, si ma mémoire ne me trahit
+services rendus » et même, si ma mémoire ne me trahit
 
-- pas, il ajoutait: « Il faut tenir compte de l'opportunité
+pas, il ajoutait: « Il faut tenir compte de l'opportunité
 
 des questions de temps et de lieux. »
 
@@ -2100,10 +2071,8 @@ des députés comme de véritables boîtes de Pandore, et
 elle conclut à ce qu'ils ne fussent pas ouverts.
 
 Elle déclara: « Ici se trouvent les prédicants, là se
-trouvent les enseignants, ici se trouvent les commer-
-
-7 çants. Or » il advint que, parmi les enseignants, il en
-: était de missionnaires; que parmi les prédicants, il en
+trouvent les enseignants, ici se trouvent les commerçants. Or » il advint que, parmi les enseignants, il en
+était de missionnaires; que parmi les prédicants, il en
 était d'hospitaliers. Et, pour vaincre la résistance
 légitime qui se manifestait dans les rangs de la majorité
 
@@ -2114,9 +2083,9 @@ juridique, (Mouvement) que les mêmes demandes qui
 auraient été rejetées par un vote général pourraient
 être ultérieurement reproduites. (Légères rumeurs au
 
-J'abrège. La Chambre des députés était appelée à
+centre) J'abrège. La Chambre des députés était appelée à
 
-: accomplir un acte de juridiction; elle était juge, et c'est
+accomplir un acte de juridiction; elle était juge, et c'est
 ce qui a été mis en lumière par l'honorable M. Trouillot
 et M. Chapsal, lorsqu'ils ont examiné quelles fonctions
 exerçait le Parlement en matière d'autorisation.
@@ -2129,7 +2098,7 @@ que si elle persistait à soutenir les propositions qu'il
 avait d'abord défendues, et non point celles de la commission qu'il avait combattues, il croirait n'avoir pas
 conservé sa confiance. (Rires et applaudissements au
 
-M. Aucoin. — Ce sont ceux qui n'ont pas voté la loi
+centre) M. Aucoin. — Ce sont ceux qui n'ont pas voté la loi
 qui vous applaudissent. (Très bien!)
 
 M. Waldeck-Rousseau. — Messieurs, je crois, et
@@ -2139,22 +2108,22 @@ président du conseil déclarait, il y a peu de temps, être
 sans précédent, et qui est, en tout cas, il me semble,
 tout à fait hors de propos avec ce qu'on devait attendre
 
-: [p. 82] d'une application non moins ferme, non moins tenace,
+[p. 82] d'une application non moins ferme, non moins tenace,
 mais plus patiente et plus mesurée.:
 
 Je viens d'indiquer comment on s'est écarté de l'esprit de la loi de 1907. Je ne pourrais pas, sans manquer
 
-5 de justice, manquer de dire comment ces événements
+de justice, manquer de dire comment ces événements
 s'expliquent et ne pas faire la part des responsabilités.
-; Oui, certaines congrégations ont tout fait pour provoquer une application plus rigoureuse, et par là elles
+Oui, certaines congrégations ont tout fait pour provoquer une application plus rigoureuse, et par là elles
 
-: sont restées fidèles à leur politique.
+sont restées fidèles à leur politique.
 
 On a vu et avant et pendant la discussion s'affirmer
 
 deux états d'esprit absolument différents dans le
 
-monde des ordres religieux très divers, et dont les tendances sont loin d'être tout à fait identiques: les us,
+monde des ordres religieux très divers, et dont les tendances sont loin d'être tout à fait identiques: les mis,
 
 plus absorbés dans leurs œuvres de mission, d'enseignement, d'assistance ou de hautes études catholiques;
 
@@ -2174,9 +2143,8 @@ s'étaient inclinés devant la loi, et, jusque dans le même
 ordre, par des violences sans péril, des discours poussés
 à la diatribe, ceux-là qui n'avaient pu entraîner avec
 
-3 [p. 83] eux les plus sages s'appliquèrent à rendre insoutenable
-une cause qui n'était déjà plus la leur; et, paradoxe sin-
-- gulier! ceux-là qu'il aurait fallu frapper triomphent, et
+[p. 83] eux les plus sages s'appliquèrent à rendre insoutenable
+une cause qui n'était déjà plus la leur; et, paradoxe singulier! ceux-là qu'il aurait fallu frapper triomphent, et
 ceux qui s'étaient soumis à la loi demeurent humiliés.
 Je pourrais remonter un peu plus loin, et de ces
 événements qui sont d'hier, passer à ces mois d'avril,
@@ -2184,9 +2152,9 @@ de mars, de mai 1901 durant lesquels j'ai pu suivre
 partout et sur tous les points du territoire les plus
 menus comme les plus graves incidents de la lutte électorale. J'atteste que jamais lutte contre les républicains
 de toute nuance ne fut plus violente, plus injurieuse,
-plus fertile en polémiques diffamatoires, plus démon_ strative des derniers excès de la passion religieuse! et
-, aujourd'hui les calculateurs profonds qui ont déchaïîné
-: l'orage peuvent contempler leur œuvre!
+plus fertile en polémiques diffamatoires, plus démonstrative des derniers excès de la passion religieuse! et
+aujourd'hui les calculateurs profonds qui ont déchaîné
+l'orage peuvent contempler leur œuvre!
 
 La vie politique, messieurs, est faite d'actions réflexes et de justes retours. (Très bien! très bien! sur
 un grand nombre de bancs) Demandera-t-on à des
@@ -2204,7 +2172,7 @@ on a fixé la limite. (Très bien!)
 
 Ce que nous avons voulu, et je me cite moi-même,
 c'était « restaurer dans leur plénitude les prérogatives
-nécessaires de l'État c'était « fonder une société civile assez forte pour qu'elle pût se montrer respectueuse de tous les droits de la conscience »,.et, à me- »
+nécessaires de l'État », c'était « fonder une société civile assez forte pour qu'elle pût se montrer respectueuse de tous les droits de la conscience »,.et, à me- »
 
 [p. 84] sure qu'on a déployé plus d'efforts pour unir et solidaiser dans une même résistance et la libre pratique des
 cultes, et la cause des ordres monastiques, nous nous
@@ -2224,7 +2192,7 @@ aisément par l'opinion d'un certain milieu, d'un cercle
 restreint, de certains cénacles, ou plus philosophiques
 ou moins éclairés, et ils sourient volontiers quand ils
 entendent considérer le problème religieux comme l'un
-des facteurs les plus importants de la politique çaise.
+des facteurs les plus importants de la politique française.
 
 Mais une enquête un peu plus large et mieux informée suggère d'autres aperçus sur les dispositions morales de la société contemporaine.
 
@@ -2238,7 +2206,7 @@ temps n'a pas manqué de vérifier.
 J'ai moi-même dit, messieurs, à la Chambre des
 députés, que la politique comptait avec les faits et
 
-; [p. 85] qu'entre tous les faits il n'en était pas de plus considérable que ce catholicisme, traversant les siècles, jusqu'à:
+[p. 85] qu'entre tous les faits il n'en était pas de plus considérable que ce catholicisme, traversant les siècles, jusqu'à:
 la Réforme, avec le monopole de l'enseignement, avec
 le monopole de l'idéal, avec le monopole de l'éducation,
 et survivant aux grands mouvements intellectuels ou
@@ -2268,7 +2236,7 @@ l'organisme tout entier. (Applaudissements)
 Nous portons le poids du long atavisme dont parlait
 Paul Bert et par lequel il expliquait ces mouvements
 
-; soudains et ces coalitions brusques qu'hier encore il
+soudains et ces coalitions brusques qu'hier encore il
 fallait dompter.
 
 Les défaillances du passé nous obligent d'exercer de
@@ -2284,7 +2252,7 @@ il n'y a qu'une conduite sûre. Elle consiste à s'attacher
 résolument au texte de la loi.
 
 Nous sommes un pays de légalité, nous sommes des
-latins, nous sommes de cette race à laquelle la loï écrite
+latins, nous sommes de cette race à laquelle la loi écrite
 
 a paru plus nécessaire, qui n'y voit pas seulement des
 synthèses abstraites, mais la mesure et la sauvegarde de
@@ -2300,10 +2268,10 @@ pour nous, a vaincu pour nous: le sens et le respect de
 la légalité.
 
 Gardons-nous de laisser passer dans d'autres mains
-l'arme qui nous tant de fois, assuré la victoire. Alors,
+l'arme qui nous a, tant de fois, assuré la victoire. Alors,
 messieurs, c'est l'existence même de la loi de 1907 qui
 
-sos serait compromise. N'allons pas au delà de ce que nous
+serait compromise. N'allons pas au delà de ce que nous
 avions voulu.
 
 Nous avons voulu soustraire la société moderne à
@@ -2313,31 +2281,27 @@ moderne irrévocablement affranchi, mais des luttes plus
 
 [p. 87] dommageables pour notre pays et des déchirements
 
-È plus graves peut-être que ceux dont le souvenir est pré-
-
-4 sent à toutes les mémoires.:
+plus graves peut-être que ceux dont le souvenir est présent à toutes les mémoires.:
 
 : Vous pouvez disperser ceux que j'ai appelés les moines
 
-; Jigueurs et les moines d'affaires, vous pouvez faire
+ligueurs et les moines d'affaires, vous pouvez faire
 
 tomber des œuvres parasites et quelques-unes même de
 
-- celles qui, de la charité, n'ont que le manteau. Vous
+celles qui, de la charité, n'ont que le manteau. Vous
 
-…. pouvez rejeter dans le grand courant de la circulation
+pouvez rejeter dans le grand courant de la circulation
 
 des biens ces énormes alluvions de la mainmorte qui
 
 en obstruaient le cours. Le pays vous suivra, il vous
 
-à applaudira, mais si vous voulez qu'il puisse souscrire à
+applaudira, mais si vous voulez qu'il puisse souscrire à
 
-des jugements nécessaires, il faut qu'ils soient contra-
+des jugements nécessaires, il faut qu'ils soient contradictoires et motivés, et, pour ma part, je n'ai pas protesté contre le huis clos des conseils de guerre pour admettre jamais le huis clos des commissions. (Applaudissements répétés. — L'orateur', en regagnant son banc,
 
-… dictoires et motivés, et, pour ma part, je n'ai pas protesté contre le huis clos des conseils de guerre pour admettre jamais le huis clos des commissions. (Applaudissements répétés. — L'orateur', en regagnant son banc,
-
-À reçoit les félicitations d'un grand nombre de ses collègues.)
+reçoit les félicitations d'un grand nombre de ses collègues.)
 
 Le Journal oficiel du samedi 27 notenbre
 
@@ -2357,36 +2321,36 @@ de la loi du 15 mars 1850 sur l'enseignement; 2° sur
 
 le projet de loi sur l'enseignement secondaire libre:;
 
-M. le président.— Paragraphe de l'article premier
+M. le président.— Paragraphe c de l'article premier
 
 du projet du gouvernement, devenu l'article 2 du
 
-4 projet de loi. — Amendement de M. Delpech:
+projet de loi. — Amendement de M. Delpech:
 
 Thézard, rapporteur; Dominique Delahaye,
 
 Maxime Lecomte, Combes, président du conseil, ministre de l'intérieur et des cultes; Waldeck-Rousseau,
-Clemenceau. — Adcption de la première partie du
+Clemenceau. — Adoption de la première partie du
 paragraphe c. — Scrutin sur le maintien des mots
 « non autorisée ». Rejet. — Adoption de l'ensemble
-du paragraphe moins les mots « non autorisée ».
+du paragraphe c, moins les mots « non autorisée ».
 — Renvoi de la suite de la discussion à la prochaine
 séance. :
 
 M. le président. — La parole est à M. Waldeck-
 
-à Rousseau. (Mouvement d'attention)
+Rousseau. (Mouvement d'attention)
 
-M. [p. 92] Waldeck-Rousseau. — Messieurs, des raisons
+[p. 92] Waldeck-Rousseau. — Messieurs, des raisons
 qui n'ont rien à voir avec la politique m'avaient conseillé de ne pas me mêler à ce débat et je me proposais
-; seulement, en motivant mon vote, d'indiquer comment
+seulement, en motivant mon vote, d'indiquer comment
 le légitime souci de rester conséquent avec moi-même
 m'avait conduit à voter ‘contre certaines dispositions.
 Mais l'intervention à cette tribune de notre honorable
 collègue M. Delpech, les conclusions qu'il a cru pouvoir
 tirer de certaines de mes paroles qu'il a reproduites,
 me font un devoir d'anticiper sur l'heure que j'avais
-“Y choisie.
+choisie.
 
 M. Delpech a dit au Sénat en quels termes en 1883,
 ici même, en 1901, à la Chambre des députés, j'ai parlé
@@ -2425,7 +2389,7 @@ ouvrir des écoles — oui, ils le peuvent, et vous le savez;
 il ne s'agit pas de savoir si les prêtres séculiers peuvent
 ouvrir des établissements d'instruction — ils le peuvent
 
-- et vous le savez. Il ne s'agit même pas de savoir si des
+et vous le savez. Il ne s'agit même pas de savoir si des
 congrégations autorisées qui se seront inclinées devant
 la Loi pourront donner l'enseignement — elles le peuvent
 et vous le savez. » (Applaudissements au centre et sur
@@ -2445,10 +2409,10 @@ Il me semble que la plus grande part des difficultés
 qui pèsent sur l'heure présente tient à une instabilité
 d'ordre particulier, non pas celle du pouvoir, mais celle
 des solutions proposées. Ceux qui aiment naturellement
-à vivre, ne füt-ce qu'un jour, sur les idées qu'ils se sont
+à vivre, ne fût-ce qu'un jour, sur les idées qu'ils se sont
 
 [p. 94] formées la veille, éprouvent quelque embarras devant
-le spectacle sans cesse changeant qui leur est offertet
+le spectacle sans cesse changeant qui leur est offert et
 les transformations qui ne portent pas sur les décors,
 mais sur le sujet lui-même. (Très bien! très bien! sur
 les mémes bancs)
@@ -2457,7 +2421,7 @@ trouvés en présence de deux solutions: la liberté et le
 monopole. Entre ces deux thèses, l'une empruntée à
 l'esprit moderne et au grand fait social de l'émancipation révolutionnaire, que M. Clemenceau rappelait en
 ( de si beaux termes, l'autre, renouvelée de la cité
-; antique, (Sourires) si belle, si admirable par ses lettres
+antique, (Sourires) si belle, si admirable par ses lettres
 et par ses arts, si détestable par sa souveraine indifférence, par son inconscience sereine du droit individuel,
 (Marques d'approbation sur divers bancs) chacun avait
 fait son choix, et il semblait qu'un débat, si heureusement engagé, dût promptement aboutir. Mais on n'a
@@ -2465,18 +2429,18 @@ pas tardé d'apercevoir qu'il s'embarrassait, si j'ose
 ainsi dire, dans de certaines contingences. La commission se montrait partagée entre un attachement très
 naturel pour son projet et un sentiment non moins
 légitime qui la portait à regretter de donner quelque
-souci au Gouvernement; et la joie que celui-ci sémblait
+souci au Gouvernement; et la joie que celui-ci semblait
 devoir éprouver, en considérant son succès comme
 assuré, semblait altérée par cette considération que
 quelques-uns de ses amis pourraient en éprouver et en
 manifester une certaine amertume.
 De sorte que, bientôt, il s'est agi, à vrai dire, plutôt
-: de porter remède à une situation politique générale que
+de porter remède à une situation politique générale que
 de résoudre en lui-même un problème scolaire. C'est
 dans ce but, je pense, que fut proposé l'amendement
 de notre honorable collègue M. Girard.
 
-M. [p. 95] Girard, laissant de côté la loi de oubliant
+[p. 95] Girard, laissant de côté la loi de oubliant
 que cette loi permet non pas seulement de retirer l'autorisation aux congrégations enseignantes qui l'ont
 obtenue, mais, à plus forte raison, de la retirer à chacun de leurs établissements, et que par là elle permet
 d'échelonner les solutions et de ne point entreprendre
@@ -2488,7 +2452,7 @@ l'enseignement aux congréganistes; les congréganistes
 font vœu de célibat, donc le célibat est un empêchement à l'enseignement; le prêtre est lui-même célibataire, donc le prêtre ne pourra pas enseigner.
 
 Le Gouvernement, messieurs, devant cette proposition si grave, comprit qu'il était de son devoir de
-à cette tribune une déclaration que, par un hommage
+réfléchir et, à la séance du 12 de ce mois, il apportait à cette tribune une déclaration que, par un hommage
 involontaire rendu à la solennité des circonstances,
 M. Thézard a appelée un message. (Sourires) Il contenait en tout cas de très importantes déclarations.
 
@@ -2503,20 +2467,19 @@ par exemple, et l'interdiction d'enseigner portée contre
 les prêtres séculiers; et même, si je suis les [p. 96] inspirations premières de ma raison, j'arrive à considérer que
 moins le prêtre séculier sera fonctionnaire, que moins
 il sera dans la dépendance de l'État, et plus il sera
-5 rejeté dans le droit commun, moins on sera fondé à lui
+rejeté dans le droit commun, moins on sera fondé à lui
 infliger un régime d'exception. (Très bien! très bien
 Mais je passe.
 En ce qui touchait l'autre question non moins grave,
-; l'interdiction d'enseigner à toutes les congrégations
-autorisées, le Gouvernement déclarait que cette dispo-
-: sition ne se trouvait pas à sa place dans le projet que
+l'interdiction d'enseigner à toutes les congrégations
+autorisées, le Gouvernement déclarait que cette disposition ne se trouvait pas à sa place dans le projet que
 nous discutons. Il annonçait la préparation d'une œuvre
 sd: plus importante qui aurait embrassé tous les ordres
 d'enseignement. Il aurait été logique alors de résoudre
 ce difficile problème.
 Je suppose que M. le ministre de l'instruction publique
 avait consulté ses statistiques, que M. le ministre des
-à finances avait consulté son budget et qu'il leur était
+finances avait consulté son budget et qu'il leur était
 apparu qu'on ne résout pas des problèmes de cette
 envergure avec une goutte d'encre, qu'il faut y réfléchir
 longuement, prévoir beaucoup de dépenses, la création
@@ -2562,16 +2525,16 @@ qui s'est passé depuis ce moment.
 Le propre d'une campagne bien conçue et bien conduite semble être que son plan se simplifie à mesure
 qu'il s'exécute, et qu'il restera d'autant moins de
 
-: [p. 98] combats à livrer que l'on aura remporté plus d'avantages,
+[p. 98] combats à livrer que l'on aura remporté plus d'avantages,
 à Or, quiconque analyse sans parti pris d'aucune sorte
-la situation présente, remarque que les difiicuités
+la situation présente, remarque que les difficultés
 semblent croître à mesure que l'on se flatte de les surmonter, que le but semble reculer, au moment où nous
 croyons l'atteindre, et que la nécessité incessante de
 forger des lois plus sévères semble le résultat le plus
 direct des succès que l'on croyait remporter. Les critiques que j'avais formulées n'ont pas convaincu le
 Gouvernement; il a prêté de préférence l'oreille aux
-À conseils d'amis, ou plus hardis, ou plus impatients. Et
-10 ce sont ces amis qui ont aujourd'hui la parole. Ils ne
+conseils d'amis, ou plus hardis, ou plus impatients. Et
+ce sont ces amis qui ont aujourd'hui la parole. Ils ne
 méconnaissent pas la bonne volonté du Gouvernement,
 ils ne lui refusent pas le bénéfice de ses excellentes
 intentions, mais ils pèsent le résultat dans des balances
@@ -2592,12 +2555,12 @@ cause. (Marques d'assentiment)
 
 Simples escarmouches! dit l'honorable M. Béraud.
 
-[p. 99] Ah! messieurs, je le trouve bien exigeant et bien difli__ cile, si à tant de traits si frappants: dix mille écoles
+[p. 99] Ah! messieurs, je le trouve bien exigeant et bien difficile, si à tant de traits si frappants: dix mille écoles
 fermées, la force publique mise partout en mouvement,
 è une grande agitation propagée dans tout le pays, toute
 l'activité législative et exécutive concentrée, en quelque
 sorte, et épuisée sur un même point, (Vive approbation
-… à droite et au centre) il ne reconnaît pas l'appareil
+à droite et au centre) il ne reconnaît pas l'appareil
 d'une grande bataille.
 Voulez-vous, messieurs, vous poser cette question:
 Quelle serait aujourd'hui l'impression de l'opinion
@@ -2620,25 +2583,24 @@ dépassé les espérances.
 
 Quoi qu'il en soit, c'est bien, je pense, de cet état de
 choses qu'est née la pensée d'un premier expédient; je
-- fais allusion au projet de l'honorable M. Massé.
+fais allusion au projet de l'honorable M. Massé.
 
 Oui, beaucoup d'écoles se sont rouvertes; ici, ce sont
 des laïques qui sont survenus; là, des congréganistes
-: sécularisés, et les débats qui se sont déroulés devant
+sécularisés, et les débats qui se sont déroulés devant
 
 [p. 100] les tribunaux autorisent à tenir pour certain que, de
-des sécularisations fictives.
+même qu'il y a eu des sécularisations sincères, il y a eu des sécularisations fictives.
 Au lieu de laisser aux tribunaux le soir d'étudier les
-4 circonstances de fait et d'en tirer les plus justes conclusions, voici ce que proposait M. Massé:
+circonstances de fait et d'en tirer les plus justes conclusions, voici ce que proposait M. Massé:
 : Comme il était difficile de trouver un critérium
 immuable de la sincérité des sécularisations, on en a
-É fait une question de lieu, de distance et de frontières.
+fait une question de lieu, de distance et de frontières.
 
 Si le sécularisé demeure dans son ancienne commune,
-“(EN il sera considéré comme jouant une comédie, mais, s'il
-à s'en éloigne, il sera considéré comme irréprochable.
-: (Sourires) Montesquieu a dit: « Deux degrés d'éléva-
-à tion du pôle renversent toute une jurisprudence. » Ici,
+il sera considéré comme jouant une comédie, mais, s'il
+s'en éloigne, il sera considéré comme irréprochable.
+(Sourires) Montesquieu a dit: « Deux degrés d'élévation du pôle renversent toute une jurisprudence. » Ici,
 
 c'est affaire de myriamètres: bonne foi en deçà, comédie au delà.
 
@@ -2652,11 +2614,11 @@ Donc, le monopole a disparu. Le projet de M. Massé
 est gardé à vue par une commission, (Sourires) comme
 certains enfants qui ne donnent pas d'orgueil aux
 
-Mais il faut faire quelque chose. A toutes les périodes
+familles. (Hilarité générale) Mais il faut faire quelque chose. A toutes les périodes
 de notre histoire politique, l'opinion ambiante finit
 par se cristalliser en une formule; celle qui se rencontre aujourd'hui dans les entretiens d'hommes politiques
 
-; qui n'appartiennent pas au même groupe que moi, mais
+qui n'appartiennent pas au même groupe que moi, mais
 qui ont la même foi républicaine, c'est: il faut [p. 101] cependant faire quelque chose. Alors est survenu l'amendement de l'honorable M. Girard, retiré bientôt par
 M. Girard, mais aujourd'hui représenté pour la plus
 grande partie tout au moins par l'amendement de
@@ -2676,35 +2638,34 @@ son poids, on nous propose de l'aggraver, de la décupler peut-être.
 Je n'exagère pas. Oh! je sais bien qu'on ne manque
 pas de dire: « Maïs de quoi s'agit-il donc aujourd'hui?
 Il s'agit purement et simplement de l'enseignement secondaire; après, nous verrons. » Eh bien, messieurs, je
-porte le respectueux défi à tous mes collègues d'affirmer que lorsqu'on aura dit: « L'enseignement secondaire est interdit aux congrégations autorisées on
+porte le respectueux défi à tous mes collègues d'affirmer que lorsqu'on aura dit: « L'enseignement secondaire est interdit aux congrégations autorisées », on
 pourra soutenir encore que le droit d'enseigner ne doit
 pas être nécessairement refusé aux congrégations qui
 donnent l'enseignement primaire. (Très bien! — C'est
 
-Je vais plus loin. Vous partez de cette conception,
+vrai! au centre) Je vais plus loin. Vous partez de cette conception,
 vraie ou fausse, que laisser donner l'enseignement par
 
-[p. 102] des congréganistes même autorisés, tend à blesser la raï-
-4 son, le droit public, et vous aboutissez à ce paradoxe
+[p. 102] des congréganistes même autorisés, tend à blesser la raison, le droit public, et vous aboutissez à ce paradoxe
 qui me confond: tous les principes seraient méconnus
-- si des congréganistes autorisés donnaient l'enseignement à de jeunes hommes dont l'esprit est dejà éveillé …
+si des congréganistes autorisés donnaient l'enseignement à de jeunes hommes dont l'esprit est déjà éveillé
 sur tant de spectacles, qui peuvent raisonner et qui
 peuvent se défendre, mais il n'y a aucun inconvénient
 à ce qu'ils enseignent ces enfants plus petits, qui seraient, bien plus que les autres, la cire molle dont on a
-; parlé. (Approbation sur divers bancs au centre et à
-de droite )
+parlé. (Approbation sur divers bancs au centre et à
+droite )
 Cela n'est ni possible, ni raisonnable, et le problème
-ù que vous allez trancher embrasse nécessairement les
+que vous allez trancher embrasse nécessairement les
 deux enseignements. (Nouvelle et vive approbation sur
-à les mêmes bancs)
-Quelles seront les difficultés du problème aïnsi rendu
+les mêmes bancs)
+Quelles seront les difficultés du problème ainsi rendu
 à ses termes vrais? C'est la question qu'il faut résoudre.
 Combien, monsieur le ministre de l'instruction publique, aurez-vous d'enfants à recueillir au lendemain
 du jour-où tous les établissements congréganistes sans
 exception auront été fermés? On a prononcé des chiffres
 formidables et s'ils sont vrais, si même ils sont approximativement vrais, tout le monde comprend que vous
 ne demandiez pas l'ouverture d'une succession dont les
-à charges sont si écrasantes que vous n''êles. pas en. mesure de les acquitter.
+charges sont si écrasantes que vous n'êtes. pas en. mesure de les acquitter.
 Combien faudra-t-il de maisons nouvelles? Combien
 faudra-t-il de maîtres nouveaux?
 Nous discutons une question scolaire, tous les orateurs qui ont passé à cette tribune l'ont élevée à de
@@ -2714,16 +2675,16 @@ grandes hauteurs, mais à l'heure où je parle, il n'est
 un sujet aussi grave. Il ne faut pas en être outre mesure surpris puisqu'on n'a même pas jugé nécessaire,
 dans la commission, de les demander à l'honorable ministre de l'instruction publique. (Très bien! très bien!
 
-Eh bien, toutes ces choses, le Sénat a le droit de les
+au centre) Eh bien, toutes ces choses, le Sénat a le droit de les
 savoir; je vais plus loin, il a le devoir de les savoir et
-je me demande comment un instant il a pu sembler possible qu'un débat de cette importance füt clos par
+je me demande comment un instant il a pu sembler possible qu'un débat de cette importance fût clos par
 
 ladoption d'une résolution qui semblerait, en vérité,
 avoir été délibérée partout ailleurs que dans cette
 enceinte. (Nouvelles marques d'approbation sur les
 mémes bancs)
 
-J'ai entendu tout à l'heure avec quelque surprise l'honorabie président du conseil vous dire: « Mais il n'y à
+J'ai entendu tout à l'heure avec quelque surprise l'honorable président du conseil vous dire: « Mais il n'y à
 pas d'autre solution qui donne satisfaction à la logique,
 à la raison, à l'esprit de prévoyance politique; et un
 gouvernement qui ne proposerait pas cette mesure ne
@@ -2737,22 +2698,22 @@ Je me trompe: il l'avait exclue.
 . M.le président du conseil. — C'est une erreur.
 
 M. Waldeck-Rousseau. — Je cite de mémoire,
-monsieur le président du conseït; la lecture du texte
+monsieur le président du conseil; la lecture du texte
 nous départagera. Vous dites: « Nul ne pourrait ouvrir
 
 un établissement privé d'enseignement secondaire s'il
 
 [p. 104] n'avait pas souscrit certaines déclarations et notamment cette déclaration qu'il n'appartenait pas à une
-À congrégation non autorisée. »
+congrégation non autorisée. »
 M. le président du conseil. — A quelle date?
 . M. Waldeck-Rousseau. — Et si cela ne veut pas
 dire que le congréganiste dépendant d'une congrégation
-: autorisée pouvait donner l'enseignement, je demande ce
-à que désormais les mots signifient. (Applaudissements
-M. le président du conseil. — Je demande, moi, à
-quelle date. ,
+autorisée pouvait donner l'enseignement, je demande ce
+que désormais les mots signifient. (Applaudissements
+au centre) M. le président du conseil. — Je demande, moi, à
+quelle date.
 M. Waldeck-Rousseau. — Messieurs, je comprendrais encore ce qu'on nous propose de faire s'il y avait
-: péril en la demeure, si d'heure à heure, on devait conjurer un danger présent. N'êtes-vous donc pas armés?
+péril en la demeure, si d'heure à heure, on devait conjurer un danger présent. N'êtes-vous donc pas armés?
 Vous ne jugez pas nécessaire de faire ce que la loi de
 1901 vous autorise à faire et vous demandez qu'on vous
 autorise à faire ce que vous ne pouvez pas faire. (Très
@@ -2760,16 +2721,15 @@ bien! très bien! sur les mêmes bancs)
 Est-ce que, dans la loi de 1901, nous n'avons pas, avec
 votre concours précieux, fait adopter une disposition
 qui permet à l'État de demeurer constamment et à
-chaque instant le souverain juge de la question de savoir si une congrégation doit être maintenue ou suppri-
-À mée? De sorte que si, dans l'un de ces établissements,
+chaque instant le souverain juge de la question de savoir si une congrégation doit être maintenue ou supprimée? De sorte que si, dans l'un de ces établissements,
 vous estimez que notre jeunesse soit en péril, un geste
 vous suffit pour qu'il soit fermé, que vous pouvez procéder tout à la fois avec sûreté et avec mesure; et vous
 voulez vous faire donner une injonction à laquelle vous
 
 [p. 105] serez dans l'impossibilité de répondre! (Très bien! au
 
-Oh! je sais, messieurs, que la loi de 1901 a beaucoup
-vieilli. (Sourires) On se plaît à raïller son insuffisance,
+centre) Oh! je sais, messieurs, que la loi de 1901 a beaucoup
+vieilli. (Sourires) On se plaît à railler son insuffisance,
 et c'est à son compte que l'on met les échecs subis.
 
 Non, elle n'est pas et n'a pas été impuissante. Elle a
@@ -2807,29 +2767,28 @@ La loi de 1901 n'est donc pas une loi impuissante;
 vous pouvez exiger.
 
 On nous en demande de nouvelles; on nous demande
-4 de voter l'amendement de M. Delpech; nous ne pourrons pas le voter. (Mouvements divers)
+de voter l'amendement de M. Delpech; nous ne pourrons pas le voter. (Mouvements divers)
 
-; Nous ne pourrons pas le voter parce qu'il ajoute à
+Nous ne pourrons pas le voter parce qu'il ajoute à
 tant d'autres des difficultés plus graves et qu'il ne les
 
 résout pas.
 sut) En demandant que la question qu'il soulève trouve sa
 place dans le projet général qui a été annoncé dans un
-1 autre débat, nous ne demandons rien que le GouverJPA nement n'ait proposé lui-même; si pour rester trop attadot ché à une solution qu'il avait préconisée, nous sommes,
-par un phénomène singulier, en état d'opposition impréet vue, aucune explication ne peut affaiblir la portée de
+autre débat, nous ne demandons rien que le Gouvernement n'ait proposé lui-même; si pour rester trop attadot ché à une solution qu'il avait préconisée, nous sommes,
+par un phénomène singulier, en état d'opposition imprévue, aucune explication ne peut affaiblir la portée de
 cette constatation que c'est cependant à la déclaration
 ministérielle lue, il y a huit jours, à cette tribune, que
 reste empruntée la solution que nous demandons au
-1 et sur divers bancs à gauche)
+1 et sur divers bancs à gauche) à gauche)
 
-: MCE [p. 110] Ci-après la note communiquée à la presse et résusa mant la déclaration faite par M. Waldeck-Rousseau le
-40e 29 janvier 1903 devant le premier bureau lors de
-Mon l'élection de la commission chargée de l'examen des
+: MCE [p. 110] Ci-après la note communiquée à la presse et résumant la déclaration faite par M. Waldeck-Rousseau le
+29 janvier 1903 devant le premier bureau lors de
+l'élection de la commission chargée de l'examen des
 démarches d'autorisation déposées sur le bureau du
 ne Sénat: on a lu plus haut, page 19, la première analyse
 de cette déclaration, qui parut trop longue, et ne fut
-1 2 pas communiquée à la presse.
-Ne STE
+pas communiquée à la presse.
 
 [p. 111] L'application de la loi de 1901 soulève, à l'égard de
 toutes les congrégations en instance d'autorisation, une
@@ -2849,43 +2808,43 @@ véritable caractère de la congrégation et si elle est en
 mesure de réaliser son objet.
 
 Au cours de la discussion, on a proposé des dispositions plus favorables en faveur de certaines catégories
-d'ordres religieux. Le gouvernement les a combaïitues,
+d'ordres religieux. Le gouvernement les a combattues,
 
-- estimant que la loi ne devait admettre aucun préjugé
-- favorable ou défavorable, suivant qu'il s'agissait de
-- telle ou telle catégorie d'ordres religieux.
+estimant que la loi ne devait admettre aucun préjugé
+favorable ou défavorable, suivant qu'il s'agissait de
+telle ou telle catégorie d'ordres religieux.
 
 [p. 112] Le Parlement, constitué juge de l'opportunité des autorisations, reste donc en présence de questions de fait,
-et, comme on dit au Palais, « espèces ».
+et, comme on dit au Palais, d' « espèces ».
 
-À Si on se place à ce point de vue, l'examen des
+Si on se place à ce point de vue, l'examen des
 demandes soumises au Sénat permet d'apprécier l'utilité des congrégations intéressées, et c'est parce qu'elles
 sont en état de réaliser le but éminemment utile qu'elles
 poursuivent, que le Sénat n'hésitera sans doute pas à
 
-; leur donner l'autorisation.
+leur donner l'autorisation.
 
-[p. 117] Il n'était pas besoin d'appeles de tous les
-1% points de l'horizon tant de (1) nuages flottants
-: chargés d'électricité et qu'on ne rassemble pas
-à sans déchaïiner l'orage.
+[p. 117] Il n'était pas besoin d'appel de tous les
+points de l'horizon tant de (1) nuages flottants
+chargés d'électricité et qu'on ne rassemble pas
+sans déchaîner l'orage.
 
-. Je sens l'opinion troublée. Tandis que la
+Je sens l'opinion troublée. Tandis que la
 crainte de paraître faire des concessions à
 l'esprit clérical réunit à la dernière heure une
 
 Louvt dont les uns trouvent le mouvement actuel trop
 
 lent, dont les autres le trouvent trop rapide —
-dans le pays deux tendances contraires centuent: les uns se portent plus à gauche;
-2 mais quelle que soit la place qu'ils choisissent
-5 dans le parti républicain, ils n'en augmentent
-4 pas le nombre — et les autres qui se portent
+dans le pays deux tendances contraires s'accentuent: les uns se portent plus à gauche;
+mais quelle que soit la place qu'ils choisissent
+dans le parti républicain, ils n'en augmentent
+pas le nombre — et les autres qui se portent
 
-ne plus à droite peuvent au contraire l'affaiblir.
+plus à droite peuvent au contraire l'affaiblir.
 tant de en surcharge. Rayé: ces.
 
-en surcharge.
+(2) parlementaire en surcharge.
 
 constat Ce sont là des éventualités et des constatations qui méritaient d'être signalées au Sénat,
 Gouv au Gouvernement, car c'est une fausse interinterpret®" prétation du parlement, celle qui semble réserexclusivt ver exclusivement à l'opposition systématique:
@@ -2919,15 +2878,15 @@ créé du jour au lendemain (1) une de ces situa-
 
 [p. 119] pes: - tions auxquelles ni les ressorts ordinaires du
 pouvernt gouvernement ni ses ressources ne suflisent —
-TRES Aussi n'ai-je jamais pensé. —
+Aussi n'ai-je jamais pensé. —
 LE Nous n'avons donc pas considéré que le
 poids d'une pareille entreprise fût trop léger
-3: et qu'il convint d'assumer des obligations qui
+et qu'il convint d'assumer des obligations qui
 n'étaient pas inscrites par la loi et qui en
 étaient plutôt exclues —
 eh — C'est ce qui résulte du Livre Jaune.
 — Mais à vrai dire toutes les difficultés de
-3 l'heure présente ont passé par une même
+l'heure présente ont passé par une même
 fissure — :
 art.. les articles 13 et
 Je n'ignore pas que certains ordres n'ont rien
@@ -2935,17 +2894,16 @@ rapplication négligé pour déterminer une application de la
 instant loi qui fût instantanée.
 Rien n'était plus conforme à leur politique.
 
-te [p. 120] Je n'ai pas cédé seult à une lassitude qui se conciliait
+te [p. 120] Je n'ai pas cédé seul' à une lassitude qui se conciliait
 mal avec la constante application et le labeur continu
 qu'impose la responsabilité du gouv'. Il m'a paru nécessaire dans l'intérêt supérieur du régime de montrer
 qu'il n'est point d'homme polit. qui ne puisse être remplacé — me serais-je trompé?.…. et s'il en était ainsi n'y
-; milité à me le faire sentir 2...
+; milité à me le faire sentir
 — « Si des modifications incessantes sont proposées
-; c'est que la loi ne se suffisait pas à elle-même. » La
+c'est que la loi ne se suffisait pas à elle-même. » La
 vérité c'est qu'elle n'était pas faite pour l'œuvre que
 M. le P. a entreprise. Elle n'a jamais eu pour but de
-LUF permettre par voie indirecte d'établir au profit de l'en-
-ù seign laïque un monopole. Je l'ai dit en répond à l'hon
+permettre par voie indirecte d'établir au profit de l'enseign laïque un monopole. Je l'ai dit en répond à l'hon
 M. Brisson; j'ai déclaré que l'enseignt libre devait être
 assujeti à de nouvelles garanties, mais que nous n'entrerions pas dans la voie du monopole —
 La loi de 1907 suflirait-elle à réduire le nombre excessif des congréganistes?
@@ -2954,17 +2912,17 @@ limiter le personnel —
 — de réduire la main-morte?
 oui puisqu'elle permet de
 limiter le patrimoine
-rayé en marge : Débat élargi. —
+(1) rayé en marge : Débat élargi. —
 
 [p. 121] d'exercer sur les manifestations excessives un
 
-Mais n'avons jamais eu la témérité de penser qu'elle
+contrôle? oui puisque dissolution. Mais n' n'avons jamais eu la témérité de penser qu'elle
 permit en 6 mois ou en une année de transformer l'âme
 elle intéressait 70.000 pers. l'organ® de l'ass. et de
 l''instr. dans toutes les communes elle comportait pour
 _l'enseignt seult un progr de
 
-mais si on ajoute à cela dépense
+iio m. m. Les chiffres donnés 5q m. m. et 9.600.000 mais si on ajoute à cela dépense
 
 Non seul‘n‘ne trouverons pas dans nos finances l'élasticité nécessaire, mais si on précipitait la réalisation
 d'une œuvre qui devait être Fan
@@ -2977,12 +2935,12 @@ possible de doter ce service
 si le budget doit être grevé du chef de l'enseignt d'une
 charge annuelle de 12 mill. et d'une dép. extraor. de
 
-entreprise, c'est lui reprocher de ne pas s'être retournée
+52 ou de iio... Que la loi de 1901 n'a pas suffi à l'œuvre qu'on a entreprise, c'est lui reprocher de ne pas s'être retournée
 contre la pensée qui l'avait inspirée.
 
 [p. 122] Et maint®rant, — si déclare prêt... cette loi n'est-elle
 
-; pas ma loi?.. il pourrait ajouter la situation n'est-elle
+pas ma loi?.. il pourrait ajouter la situation n'est-elle
 pas grave, l'agitation hier apaisée ne reparaît-elle pas
 
 aujourd'hui — est-ce qu'après deux années de tranquillité la rue n'est pas de nouveau troublée?..
@@ -3008,9 +2966,9 @@ qu'elle ne paraît, car s'il arrivait que je sois en contradittin avec le cabine
 qu'il paraîtrait être en contradiction avec lui-même.
 
 Ce qui pèse sur l'application de la loi ce qui la
-rendue plus irritante c'est qu'on pu] peut dire et on
+rendue plus irritante c'est qu'on [a pu] peut dire et on
 
-la [p. 123] dit (x) qu'elle ne tenait pas un cpte suflist des engagements qu'elle avait consacrés et d'autre part qu'on a à
+[p. 123] l'a dit (x) qu'elle ne tenait pas un cpte suflist des engagements qu'elle avait consacrés et d'autre part qu'on a
 voulu lui faire produire des effets différents de ceux qui
 avaient été prévus.
 
@@ -3020,11 +2978,11 @@ au moins dans son esprit.
 
 Une loi avait été jugée nécessaire et pour qu'une
 congrég®tir future se formât et p°" qu'une congrégation
-déjà fondée püût subsister — art. 13. art.
+déjà fondée pût subsister — art. 13. art.
 
 Le 19 juin Bérenger à la tribune —
 en cas de projet de refus? Sera-ce dev®rt la Ghambre
-seule't que la demande sera portée?.. -
+seule't que la demande sera portée?..
 
 Décret du 16 août. « Cond. a l'aut. on a rejet.
 
@@ -3039,19 +2997,19 @@ autre résolution plus hardie. Je ne sais s'il est un
 
 (1) d'une part en surcharge.
 
-(2) mais à rayé. à
+(2) mais à rayé.
 
 [p. 124] membre de cette assemblée qui ait compris que le
-Parlt étant substitué au d'Etat, la demande ne serait
-pas étudiée et jugée comme elle l'eût été par cette juridiction. à
+Pari' étant substitué au d'Etat, la demande ne serait
+pas étudiée et jugée comme elle l'eût été par cette juridiction.
 l'objection la plus forte: la lenteur — si l'examen
 individuel n'avait paru imposé par l'évidence on n'eût
 pas manqué de répondre que la nouv. procéd. serait
-. plus expéditive qu'aucune autre.
+plus expéditive qu'aucune autre.
 Aussi lorsque par une autre méthode on a refusé
-pis d'examiner le fonds même des demandes et créé une
+d'examiner le fonds même des demandes et créé une
 fin de non recevoir par catégorie, on a pu penser et
-Goblet a dit loi nouvelle destructrice de la première —
+M"" Goblet a dit loi nouvelle destructrice de la première —
 Aucune solution ne paraissait plus imprévue
 — en 1901 deux solutions en présence,
 l'une absolue et sommaire
@@ -3060,14 +3018,14 @@ public.
 Une autorisation nécessaire: elle ne serait
 donnée que...
 et de même...
-sur papier jaune, à l'encre, une petite page intercalaire] -
+sur papier jaune, à l'encre, une petite page intercalaire]
 Dans les conjonctures difficiles, il est une règle dont
 il ne faut pas s'écarter, c'est le respect de la loi.
 Nous avons plus d'une fois et p. dans l'accomplissement de l'œuvre dont Ferry avait tracé le plan,
 rencontré la coalition violente des préjugés et des intérêts, des passions et des habitudes
 Tous ses efforts ont été vains.
 
-[[p. 125] sur papier blanc, au crayon]
+[p. 125] sur papier blanc, au crayon]
 — Ici je n'ai rien à dire que le gouvt n'ait admis et
 soutenu tout d'abord —
 Dépôt du 2 XP... interpell®® Plichon 15 janvier.
@@ -3088,14 +3046,12 @@ l'esprit gouvern®! — ce que nous avons voulu...
 pas par pusillan — la politique compte avec les faits
 la Sté Française — ne pas poursuivre la Sté relig.
 au delà de ses frontières —
-. c'est pour cela que situation regrettable
+c'est pour cela que situation regrettable
 remède: la légalité.
 
-SNS [p. 126] Dans les pages qui suivent, les soulignements tÿpographiques doivent s'interpréter ainsi: TTC
+[p. 126] Dans les pages qui suivent, les soulignements typographiques doivent s'interpréter ainsi: TTC
 
-signifie que dans la copie le mot est souli-
-
-|. 47 gné au crayon rouge; are
+signifie que dans la copie le mot est souligné au crayon rouge; are
 
 Res eme ES au crayon bleu; STE
 
@@ -3117,8 +3073,6 @@ Les objections mêmes qu'on a fait valoir tirées de
 ce que cette procédure serait peu expéditive —
 demanderait beaucoup de temps.
 
-{sur feuillet jaune, à l'encre, à l'intérieur de la cote précedente]
-
 [p. 129] J'ai pensé ne devoir laisser à personne le soin de rappeler les déclarations que j'ai eu l'honneur d'apporter
 soit à la Chambre soit au Sénat lorsque fut discutée la
 loi de 1901.
@@ -3128,7 +3082,7 @@ personne ici ne saurait douter. Elles ont une portée
 d'un intérêt plus général.
 
 Le Sénat voudra bien oublier mon rôle personnel; il
-se rappellera qu'elles émanaïient du gouvernement; qu'à
+se rappellera qu'elles émanaient du gouvernement; qu'à
 ce titre elles n'ont pas sans doute été étrangères au
 vote d'un certain nombre de nos collègues. Elles ont
 par conséquent une place dans le nouveau débat qui
@@ -3141,13 +3095,12 @@ Propositions soumises au Sénat.
 Je lui demande de se conformer au texte à l'esprit de
 la loi de 1901 (x) à la pensée politique qui la (2) domine.
 
-de La loi de 1907 en surcharge.
+(1) de La loi de 1907 en surcharge.
 
-[p. 130] Une autorisation a été jugée nécessaire pour qu'une
-congrégation pût se former légalement. -
+(2) la en surcharge. [p. 130] Une autorisation a été jugée nécessaire pour qu'une
+congrégation pût se former légalement.
 Les ordres religieux qui n'avaient qu'une existence
-de fait ont été mis en demeure de régulariser leur situa-
-à Demandes formées. Le Sénat est saisi de quelquesunes.
+de fait ont été mis en demeure de régulariser leur situation — Demandes formées. Le Sénat est saisi de quelquesunes.
 
 Chacune d'elles doit être examinée en elle-même.
 Pour qu'elle soit accueillie il faut que l'œuvre à laquelle
@@ -3160,7 +3113,7 @@ sans franchise un système d'exclusion que le législateur
 
 a repoussé.
 
-l'encre, sur feuille de papier ministre formant cote:
+[à l'encre, sur feuille de papier ministre formant cote:
 
 [p. 131] Cette opinion parut d'abord unanimement
 2. 1902. Dépôt d'autant de projets de loi.
@@ -3169,8 +3122,6 @@ Rien de plus juste.
 Mais il tombe sous le sens qu'une
 telle appréciation
 emporte l'examen
-
-[sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 
 [p. 133] Cet examen individuel s'impose d'autant plus au
 Parlement que c'est précisément l'initiative parlementaire qui a réclamé pour lui le droit (1) d'exercer à
@@ -3186,21 +3137,21 @@ fait question pour personne.
 . Dépôt par le Gouvernt d'autant de projets de loi
 qu'il y avait de demandes.
 
-è C'est un élément d'interprétation
+C'est un élément d'interprétation
 d'autant plus précieux qu'il
 est fourni par un acte tout à
-8 fait spontané.
+fait spontané.
 [sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 Séance du 15 janvier. 1903
-Le 15 janvier répondant à M.M. Meunier et Plichon (4) s'expliquait avec la plus grande clarté et le
+Le 15 janvier répondant à M.M. (4) Meunier et Plichon (4) s'expliquait avec la plus grande clarté et le
 sens le plus net de son devoir.
 (1) droit en surcharge, au crayon. Rayé: le soin et le devoir.
 (2) qui avait été, rayé.
-que telle est bien sa Pratique naturelle, en surcharge.
+(3) que telle est bien sa Pratique naturelle, en surcharge.
 (4) M. en surcharge. et Plichon en surcharge.
 
 [p. 134] Il a justifié les mesures par lui prises à l'égard d'établissements qui s'étaient fondés sans autorisation, et
-dont les directeurs (1) au lieu de se pourvoir régulièrt
+dont les directeurs (1) au lieu de se pourvoir régulier
 s'ils estimaient que ces mesures fussent illégales
 avaient préféré recourir à la violence et tenter de
 fomenter des désordres.
@@ -3223,9 +3174,9 @@ En ce qui concerne les autres ordres.
 « pourvu à tous les besoins... en attendant ce
 « moment que tous les démocrates de cette
 (1) dont les directeurs en surcharge. qui, rayé.
-rayé : a tenu. «
+(2) rayé : a tenu. «
 
-[p. 135] assemblée pressent de leurs vœux, nous
+[p. 135] « assemblée pressent de leurs vœux, nous
 « tenons que l'esprit de bienveillance doit pré-
 « sider à l'examen de ces demandes d'autori-
 « sation.
@@ -3235,12 +3186,12 @@ de l'Etat du Départt de la Commune peuvent se substituer à l'action des commt�
 On devra apprécier la nature des demandes
 leur opportunité.
 le caractère de l'œuvre
-le but :
+le but
 même les circonstances de
 "lieu.
 Rien de plus juste, de plus équitable de plus conforme à la loi. — Je ne l'ai pas interpr. autrt.
 Mais il tombe sous le sens qu'une telle appréciation,
-un débat aussi approfondi aussi conscieux, (1)
+un débat aussi approfondi et aussi conscieux, (1)
 emporte de toute nécessité, l'examen de chaque demande,
 puisque les raisons d'opportunité et de lieu doivent
 conduire à supprimer ici et à maintenir là une congrég du même ordre et (2) un établissement de même
@@ -3260,11 +3211,9 @@ Pensée du Gouvernement.
 
 Une loi est nécessaire. à bon
 - escient.. autorisation mesurée.
-Mais par là même que le Parlement s'est
+Statuts re visés... Mais par là même que le Parlement s'est
 réservé ce droit de juridiction.
 il doit l'exercer.
-
-{sur papier blanc, à l'encre, à l'intérieur de la cote précédente]
 
 [p. 139] Si des religieux ou des religieuses sont émus par la
 vue de tant de souffrances ou d'infortunes, si la foi est
@@ -3282,10 +3231,10 @@ Ce qu'a dit l'hon. Dansette est de nature à montrer que lorsque les congrégati
 demande qu'elles porteront dev‘ la Chambre devra être
 examinée dans un sentiment de haute bienveillance.
 
-Ici comme dans l'autre chambre on a vanté les services rendus par les congrégations religieuses; on a
+Sénat. Ici comme dans l'autre chambre on a vanté les services rendus par les congrégations religieuses; on a
 montré quelle somme de bienfaisance elles représentent;
 
-[p. 140] on a rappelé celles qui assistent les malades recueïllent
+[p. 140] on a rappelé celles qui assistent les malades recueillent
 les orphelins les vieillards et les infirmes; et parlant
 des hommes qui vont dans l'Extrême Orient et dans
 les contrées les plus lointaines porter leur apostolat
@@ -3293,15 +3242,15 @@ religieux, on n'a pas manqué de faire valoir que du
 même coup ils servent la cause de notre expansion
 
 : Sur ce point, M.M, on peut aisément triompher, car
-on ne rencontrera d'objections ni de la part du gouverti nement, ni de la part de la majorité républicaine de
+on ne rencontrera d'objections ni de la part du gouvernement, ni de la part de la majorité républicaine de
 
-1 cette assemblée.
+cette assemblée.
 
-Enfin j'ai déclaré à plus d'une reprise devant la
+Sénat. Enfin j'ai déclaré à plus d'une reprise devant la
 
 Chambre et je tiens à le faire de nouveau devant le
 
-- Sénat — et peut-être un gouvern! en apparence plus modéré n'aurait-il pas, je ne dis pas ce courage, ni cette
+Sénat — et peut-être un gouvern! en apparence plus modéré n'aurait-il pas, je ne dis pas ce courage, ni cette
 audace, mais cette initiative — lorsque des congrégations se présenteront avec des statuts indiquant qu'elles
 se proposent de soulager les malades de recueillir les
 infirmes, de pénétrer dans les régions les plus lointaines, d'y porter notre [verso] Civilisation et notre
@@ -3319,7 +3268,7 @@ animées d'un parti pris absolu et diront: C'est une
 congrégation nous refusons l'autorisation.
 [sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 
-Cette doctrine simple et sûre n'a pas satisfait un certain nombre de républicains. -
+Cette doctrine simple et sûre n'a pas satisfait un certain nombre de républicains.
 
 Deux solutions avaient été proposées en 1901.
 
@@ -3347,14 +3296,14 @@ Un long débat, de multiples amendements permirent
 au gouvt de dire à mainte reprise quelle était sa
 pensée — à savoir que chaque demande serait [p. 142] examinée suivant le but poursuivi, l'importance (1) des services rendus.
 Enfin, un amend! tendant à créer un régime spécial
-pour les cong. char. ou les missions, amenaiït le gouv' à
+pour les cong. char. ou les missions, amenait le gouv' à
 déclarer que la loi, de même qu'elle n'impliquait aucune
 fin de non recevoir contre aucune demande, ne pouvait
-ï admettre l'autorisation sans examen pour aucune
+admettre l'autorisation sans examen pour aucune
 œuvre.
-[sur papier blanc, à l'encre, à l'intérieur la cote précédente]
+[sur papier blanc, à l'encre, à l'intérieur de la cote précédente]
 (2) Il est manifeste que l'État ne peut pas reconnaître
-à l'avance, les yeux fermés toutes les catégories de conie grégations qui voudraient se fonder...
+à l'avance, les yeux fermés toutes les catégories de congrégations qui voudraient se fonder...
 .… le gouvernt actuel revendique le droit qu'ont maintenu tous ses prédécesseurs de n'admettre une congrégation qu'après s'être assuré que les principes du droit
 individuel y seront respectés et qu'on y respectera aussi
 cette autre association supérieure qui s'appelle l'État.
@@ -3371,16 +3320,14 @@ la sincérité du but poursuivi contrôlée
 — l'autorisation mesurée
 — les statuts revisés —
 
-Mais par là-méme que le Parlement s'est réservé ce
+Mais par là-même que le Parlement s'est réservé ce
 contrôle minutieux et sévère, il doit l'exercer. IL est
 saisi comme l'eût été le conseil d'État par la requête
 même de l'intéressé. Il ne saur‘ refuser de la juger. (1)
 Si la loi qu'il a faite lui paraissait trop lourde il devrait
 la défaire. Aussi longtemps qu'elle subsiste il doit l'appliquer.
 
-Il ne saurt refuser de la juger. En surcharge.
-
-MER ne :
+(1) Il ne saurt refuser de la juger. En surcharge.
 
 [p. 144] à le RUE" A sur feuille de papier ministre formant cote A
 
@@ -3425,7 +3372,7 @@ laccomplisst de l'œuvre nécessaire entreprise en 1901,
 mais de l'exposer à des retours imprévus et aux surprises
 de l'avenir. Je connais trop le fardeau imposé à nos
 successeurs pour former aucun autre souhait que ne pas
-voir augmenter inutilement le poids. Mais je suis
+en voir augmenter inutilement le poids. Mais je suis
 persuadé qu'à vouloir faire produire aux lois des effets
 — qui n'ont pas été consentis on compromet d'abord
 leur autorité et ensuite leur existence. (1)
@@ -3495,8 +3442,10 @@ C'est contre cette procédure que je me
 
 [sur feuillet jaune, à l'encre, à l'intérieur de [p. 153] la cote précédente]
 La C°* a demandé une modification à cette procédure.
-Le d'État saisi à nouveau a modifié le règlemt
+Le C d'État saisi à nouveau a modifié le règlemt
 d'ad® publique du —
+
+Disposition nouvelle
 
 Alors on a suivi une méthode qui pour la première
 fois a permis de mettre au jour des projets de loi tendant à l'autorisation (2) et à les nantir d'un (2) exposé
@@ -3510,32 +3459,31 @@ admettre.
 
 [sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 
-En dépit de cette innovation la restait en présence de 54 projets tendant à autoriser des congrégations et motivés par la nécessité de les exclure.
+En dépit de cette innovation la C"" restait en présence de 54 projets tendant à autoriser des congrégations et motivés par la nécessité de les exclure.
 
 Alors on « a entendu les objections les plus fortes tirées
-de l'extrême difficulté pour le Parlt d'accomplir une
+de l'extrême difficulté pour le Pari' d'accomplir une
 
 à autoriser une œuvre déterminée, rayé.
-projet, rayé.
+(2) projet, rayé.
 (3) à refuser ces Projets de loi — de sorte, rayé.
 pour quelles puissent être admises, rayé. s'il s'agissait, en
 surcharge.
 
 [p. 154] pareille tâche. Il faudrait prendre une à une chacune
-des demandes, examiner chaque dossier... furent les
-1 mêmes critiques qui avaient été dirigées contre l'art.
+des demandes, examiner chaque dossier... Ce furent les
+mêmes critiques qui avaient été dirigées contre l'art.
 {4 lors de sa discussion, maïs elles étaient maintenant (1)
 formulées par ceux qui ne les avaient entendues autrefois (2) qu'avec impatience.
-4 1 La prit le parti de fondre les 54 projets en un
+La prit le parti de fondre les 54 projets en un
 seul. Rien n'était plus parlementaire, mais elle conclut
 à ce que ces 54 articles ne fussent pas discutés. rien
-14 n'était plus contraire à la volonté formelle de la loi.
+n'était plus contraire à la volonté formelle de la loi.
 [sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 C'est contre cette fin de non recevoir que je me suis
 élevé dans le bureau —
 pour m'y résoudre je n'ai eu qu'à me poser cette
-question: si en 1901 j'avais indiqué cette forme d'exé-
-: cution sommaire, cette loi si combattue, dont tous les
+question: si en 1901 j'avais indiqué cette forme d'exécution sommaire, cette loi si combattue, dont tous les
 articles ont été conquis pied à pied, et au prix, laissezmoi le dire, de quelle persévérance!.… cette loi auraitelle été votée? Personne ne pourrait avec q.q. raison
 le prétendre.:
 Eh bien, M.M, il ne faut pas ruser avec les lois, il
@@ -3557,12 +3505,9 @@ Il se trouva que les enseign“ hospitaliers —
 l'art. 13 prévoyait le cas.
 Mais comme on était sorti de la loi on est
 tombé dans l'arbitraire et la confusion.
-On aboutit à une situation parlemenEEE La
-taire si nouvelle.
+On aboutit à une situation parlementaire si nouvelle.
 Ce jour là on a fait une loi nouvelle.
 destructrice de la première. (Goblet)
-
-{sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 
 [p. 159] J'ai hâte de dire que cet expédient fut combattu par
 le gouvernt, et tout en déclarant qu'il n'irait pas pour
@@ -3591,29 +3536,32 @@ entendu que les mêmes établiss compris dans la
 
 (2) Rayé: J'ai vérifié toutes ces requêtes sur lesquelles.
 
-Rayé : en vérifier.
+(3) Rayé : en vérifier.
 
 [p. 160] demande dont le rejet était proposé, pourraient faire
 l'objet de demandes nouvelles.
 
-Ù Mais j'abrège, et il suflit de dire en résumé que peu
-à peu sous l'effort des partis, Papplication de la loi,
+Mais j'abrège, et il suflit de dire en résumé que peu
+à peu sous l'effort des partis, l'application de la loi,
 l'acte de juridiction dont les caractères ont été si bien
-définis par MM. T. et — ont fait place à une question
+définis par MM. T. et C — ont fait place à une question
 purement politique, et les choses se sont embrouillées
 de telle sorte que M. le Présidt du Conseil a dû
-déelarer à la majorité que si elle adoptaït ses premières
+déclarer à la majorité que si elle adoptait ses premières
 
 propositions il croirait avoir perdu sa confiance.
 
-l'encre, sur feuille de papier ministre formant cote
+[à l'encre, sur feuille de papier ministre formant cote
 
-[p. 161] Peu de justice à ne pas faire la part des responsabilités —
+J.J. [[p. 161] au crayon bleu]
+
+Peu de justice à ne pas faire la part des responsabilités —
 Pendant les débats et après le vote
 deux états d'esprit très-différents….
 tactique du tout au pire
 que s'est-il passé?
 au mois d'août, fermeture d'écoles
+[au crayon bleu]
 fondées sous le régime de la loi de
 et lesquelles aucune autor. demandée
 depuis le 1° juillet rgox.
@@ -3648,12 +3596,12 @@ restaient fidèles à la tactique dont le catholicisme militant et les politique
 Tactique du tout au pire, dont aucun conseil aucun
 ordre de si haut qu'il vint n'a pu les détourner. Notre
 
-congrégations, en surcharge. Rayé : religieux.
+(1) congrégations, en surcharge. Rayé : religieux.
 
-celles-ci, en surcharge. Rayé : ceux-ci.
+(2) celles-ci, en surcharge. Rayé : ceux-ci.
 
 [p. 164] pays est laborieux et par là-même avide de paix; c'est
-: cette paix qu'il faut rendre impossible; il faut partout
+cette paix qu'il faut rendre impossible; il faut partout
 organiser l'agitation, fomenter la discorde entretenir la
 division faire naître le désordre
 Que s'est-il passé? Au mois d'août le a fermé.
@@ -3662,25 +3610,24 @@ ouverts avant la loi du 1° juillet.
 On pouvait soutenir que régulièrt ouverts, antérieurem! à cette loi si une congrégation charitable voulait
 ouvrir. un décret. Si une école remplir les formalités
 
-Au lieu de recourir aux voies légales les intéressés
-! ont suivi d'autres inspirations fait des barricades, usé
+de 1886. Au lieu de recourir aux voies légales les intéressés
+ont suivi d'autres inspirations fait des barricades, usé
 des moyens de résistance plus propres à soulever le
 dégoût qu'à éveiller l'intérêt.….
 l'encre, sur feuille de papier ministre formant cote
 
 [p. 165] à mesure qu'approchait l'heure.
+[au crayon bleu]
 paradoxe singulier
 si de ces événements d'hier remonte plus haut.
 époque souvenir des élections
 Jamais pareil déchaînement
-. de polémiques.
+de polémiques.
 pareil abus pareille
 des passions religieuses
 Les esprits avisés les calculateurs profonds
 peuvent contempler leur œuvre...
 Demandera-t-on plus de raison...
-
-[sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 
 [p. 167] A mesure qu'approchait le moment où les demandes
 allaient être soumises au Parlt on a vu les représentants des ordres qui avaient prêché la rébellion compromettre à plaisir le sort de ceux qui s'étaient inclinés
@@ -3700,17 +3647,17 @@ fut marquée par un tel (1) déchaîne [sur feuillet jaune, à l'encre,
 à l'intérieur de la cote précédente] ment de polémiques aggressives, diffamatoires, par un pareil abus une (2) pareille
 surexcitation (3) des passions religieuses.
 
-tel en surcharge.
+(1) tel en surcharge.
 
 (2) une en surcharge. Rayé: un.
 
-surexcitation en surcharge. Rayé : excès.
+(3) surexcitation en surcharge. Rayé : excès.
 
 [p. 168] Les esprits avisés, les calculateurs profonds de la
 politique du tout au pire, peuvent admirer aujourd'hui
 les heureux effets de leur méthode
-É La politique est faite de phénomènes reflexes de
-justes retours (1) qui s'enchaïînent et succèdent.
+La politique est faite de phénomènes réflexes de
+justes retours (1) qui s'enchaînent et se succèdent.
 Demandera-t-on plus de raison, plus de possession
 d'eux-mêmes, à des hommes qui ont traversé de
 pareilles batailles, tout bouillants encore d'une lutte où À
@@ -3718,7 +3665,7 @@ ni la perfidie ni les insultes ne leur ont été épargnés?
 
 Eh bien oui, il faut le leur demander.
 (1) de justes retours en surcharge.
-l'encre, sur feuille de papier ministre formant cote
+[à l'encre, sur feuille de papier ministre formant cote
 
 [p. 169] Le propre de l'esprit gouvern‘!
 n'allons pas au delà de ce que apons
@@ -3733,8 +3680,6 @@ L'examen le contrôle des mouvements
 de l'opinion donnt d'autres renseign'
 sur la Société Française
 
-[sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
-
 [p. 171] Le propre de l'esprit gouvernemental est de déterminer avant la lutte le terrain où elle doit être engagée et
 où elle doit être maintenue — de ne point se laisser
 entraîner par le jeu de l'adversaire, au delà de l'offensive dont il (1) a fixé les limites; ce n'est pas dans
@@ -3746,8 +3691,8 @@ résolu, nous avons voulu et nous l'avons dit « restaurer
 dans leur plénitude les prérogatives essentielles de l'État
 — reconstituer une société civile assez forte pour qu'elle
 pût se montrer respectueuse de tous les droits de la
-conscience. » (3) — plus on s'est efforcé de rendre solidaires libre exercice du culte et l'œuvre (4) parasite
-desordres monastiques militants, plus nous nous sommes
+conscience. » (3) — plus on s'est efforcé de rendre solidaires le libre exercice du culte et l'œuvre (4) parasite
+des ordres monastiques militants, plus nous nous sommes
 efforcés de les séparer. Et pour mieux marquer à quel
 point nous considérions la question des congrégations
 comme étrangère aux véritables intérêts catholiques,
@@ -3759,35 +3704,35 @@ mais au Ministre de l'Intérieur.
 
 en surcharge.
 
-souligné rouge.
+(3) souligné rouge.
 
 l'œuvre en surcharge. Rayé: La cause.
 
-[[p. 172] sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
-Cette constante préoccupation (1) nous était inspirée, (2) non par une pusillanimité qui n'était pas la caFA ractéristique de nos actes, mais par un certain esprit
+[p. 172] sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
+Cette constante préoccupation (1) nous était inspirée, (2) non par une pusillanimité qui n'était pas la caractéristique de nos actes, mais par un certain esprit
 de justice et de prévoyance, par cette considération que
 j'emprunte encore aux discussions de 1901 que la
 « politique compte avec les faits, et qu'il n'en (3) est
-À « pas de plus considérable que ce fait (4) historique
+« pas de plus considérable que ce fait (4) historique
 « qui s'appelle le catholicisme: traversant tous les âges
-: « jusqu'à la réforme avec le monopole de l'enseigne-
+« jusqu'à la réforme avec le monopole de l'enseigne-
 « ment moral et demeuré aujourd'hui encore pour un
 « nomb (5) un statut social et religieux plus social
 « encore que religieux, si puissant et si fort que chez
 « beaucoup l'habitude a survécu à la foi. (6)
 Pâle reflet de la parole de (7)
-Je sais que beaücoup d'hommes politiques jugeant
+Je sais que beaucoup d'hommes politiques jugeant
 hardiment l'état de la société française, par l'état d'humeur ou d'esprit d'un groupe ou d'un comité d'un
-cénacle ou plus philosophique ou moins éclairé, soui rient lorsqu'on envisage [sur feuillet jaune, à l'encre, à l'intérieur
+cénacle ou plus philosophique ou moins éclairé, sourient lorsqu'on envisage [sur feuillet jaune, à l'encre, à l'intérieur
 de la cote précédente] comme l'un des facteurs les plus
 (1) constante préoccupation en surcharge. Rayé: ligne de conduite.
 (2) inspirée en surcharge. Rayé: dictée. Rayé une première fois:
 a été tracée.
-en en surcharge.
+(3) en en surcharge.
 plus considérable que ce fait en surcharge. Rayé: /pas de] fait
 [historique] plus considérable et d'une influence plus certaine sur
-Vétat actuel de l'opinion.
-pour un nomb en surcharge.
+l'état actuel de l'opinion.
+(5) pour un nomb en surcharge.
 (6) Toute la citation encadrée de rouge.
 (2) Pâle reflet de La parole de, en surcharge, au crayon.
 
@@ -3809,7 +3754,7 @@ l'erreur [ou le sectarisme.] (2) des représailles.
 
 [sur papier blanc, à l'encre, à l'intérieur de la cote précédente]
 
-Il ne s'appliquait pas à rechercher l'influence que le
+Bert. [au crayon] Il ne s'appliquait pas à rechercher l'influence que le
 catholicisme peut exercer sur les âmes, mais celle qu'il
 exerce sur les mœurs sur les habitudes sociales et par;
 suite sur tout ce qui à de certaines heures détermine les
@@ -3825,7 +3770,7 @@ o Le sectarisme en surcharge.
 [p. 174] les 97 centièmes des enfants de ce pays. …. qui depuis
 son triomphe sur l'Arianisme a dominé en souveraine
 dans ce pays. qui pendant 14 siècles a élevé les
-ù enfants de ce pays les a imprégnés de son esprit
+enfants de ce pays les a imprégnés de son esprit
 jusqu'aux moelles.. à qui les circonstances politiques
 ont donné la haute main sur les classes de la société
 qui possèdent l'influence et la richesse et avec laquelle
@@ -3838,8 +3783,7 @@ l'encre, sur feuille de papier ministre formant cote
 reconnaîtra
 que nous avons une longue histoire.
 nous avons dû exercer de nombreuses reprises
-ce n'est pas en pain que nous donne- À
-rions des raisons
+ce n'est pas en pain que nous donnerions des raisons
 C'est pourquoi la résolution de la Chambre
 les commentaires si impolitiques…
 pourquoi regrettable aussi que le
@@ -3880,9 +3824,9 @@ impolitiques
 
 J'aire rentrer en surcharge. Rayé : ramener.
 
-constituerait en surcharge. Rayé : doit être évité.
+(3) constituerait en surcharge. Rayé : doit être évité.
 
-rayé.
+(4) m' rayé.
 
 [p. 178] C'est pourquoi encore il est fâcheux que dans le,
 même temps le problème des congrégations ait semblé
@@ -3897,9 +3841,9 @@ qui leur (2) avait été laissé.
 
 (1) avec ses charges, rayé.
 (2) Rayé: nous. leur en surcharge, et appuyé.
-l'encre, sur feuille de papier ministre formant cote
+[à l'encre, sur feuille de papier ministre formant cote
 
-[p. 179] Dans les conjonctures difficiles il est une
+:J [p. 179] Dans les conjonctures difficiles il est une
 règle dont il ne faut pas s'écarter
 le respect de la loi —
 nous avons plus d'une fois rencontré
@@ -3910,17 +3854,13 @@ Celle de la légalité.
 Nous avons voulu soustraire la Société
 à l'envahissement.
 
-En ARR EU à
-
-[sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
-
 [p. 181] Une force toute puissante a combattu pour nous,
 celle (1) de la légalité.
 
 Nous sommes des latins, nous sommes d'une race à
 laquelle les lois écrites ont paru le plus nécessaires; la
 loi n'est point à nos yeux une règle abstraite ou idéale
-elle est l'expression matérielle (2) de notre droit et chaeun y voit sa sauvegarde.
+elle est l'expression matérielle (2) de notre droit et chacun y voit sa sauvegarde.
 
 Gardons-nous d'affaiblir ce pouvoir (3) incomparable
 et de laisser passer en d'autres mains l'arme qui nous
@@ -3939,9 +3879,9 @@ lenvahissement d'une milice qui, devenue trop nombreuse et trop hardie la pressa
 
 (1) celle en surcharge. Rayé: Le sens le respect.
 
-matérielle en surcharge.
+(3) matérielle en surcharge.
 
-ce pouvoir en surcharge. Rayé: cette puissance.
+(3) ce pouvoir en surcharge. Rayé: cette puissance.
 
 (4) parce qu'une force, rayé.
 
@@ -3957,22 +3897,22 @@ grandissantes de la (4) main morte, qui en menaçaient
 le cours, faire tomber les œuvres parasites, rétablir le
 contrôle de l'État. (5) Le pays vous comprendra et
 vous suivra, mais si nous voulons (6) qu'il souscrive à
-des condamnations nécessaires, à faut qu'elles soïent
+des condamnations nécessaires, à faut qu'elles soient
 motivées et non délibérées dans le huis-clos d'une
 comm. (7) Accomplissons notre devoir tout entier et
 donnons l'exemple du respect des lois. (8)
 (1) dont. mémoires en surcharge. Rayé: d'un passé récent. Rayé:
-et dont le souvenir est d'hier. FES
+et dont le souvenir est d'hier.
 (2) rejeter en surcharge. Rayé: faire rentrer.
 (3) Le grand courant en surcharge.
-ces alluvions grandissantes de la en surcharge. Rayé: l'apanage excessif d'une.
+(4) ces alluvions grandissantes de la en surcharge. Rayé: l'apanage excessif d'une.
 6) faire tomber... l'État en surcharge.
 (6) Rayé: vous voulez.
 (2) IL faut... comm°”" en surcharge.
 ,. ( il ne faut pas qu'on puisse dire Le
 Ray: éoites qu'il soit possible de dire Telles ont été pronon,
 cées sans défense et sans débats.
-l'encre, sur feuille de papier ministre formant cote
+(8) Accomplissons.... lois en surcharge. [à l'encre, sur feuille de papier ministre formant cote
 
 [p. 183] Aucun autre Peuple on ne les a discutées avec plus
 d'ardeur, chez aucun autre peuple elles n'ont paru faire
@@ -3984,14 +3924,14 @@ pas moins été obéies. Gardons-nous donc d'affaiblir
 cette force incomparable et cette Sauvegarde nécessaire.
 
 Appelé le 16 9° 1899 à définir la politique de l'État
-républicain dans ses Tapports avec la société religieuse
+républicain dans ses rapports avec la société religieuse
 je disais:
 
 Dans ces limites toutes les réformes que demande
 l'application logique des principes posés par la Révolution sont possibles, on n'en Sortirait pas sans s'exposer
 à de détestables surprises.
 
-(1) Notre caractéristique semble étre Le resp.., rayé.
+(1) Notre caractéristique semble être le resp.., rayé.
 (2) dont la discussion, en surcharge. Rayé: qui.
 
 MONTRE
@@ -4016,14 +3956,14 @@ en rien les rapports de l'État avec l'Église et la plus
 grosse faute qui pût être commise consistait à solidariser
 celle-ci avec ceux-là.
 
-l'encre, sur feuillet de papier blanc, à l'intérieur de la cote précédente]
+[à l'encre, sur feuillet de papier blanc, à l'intérieur de la cote précédente]
 
 Si je me suis élevé contre la méthode de la commission avant qu'on fût en présence du fait accompli c'est
 qu'elle conduisait fatalement à cette confusion détestable. (5) Dans le langage tenu par certains orateurs et
 qui eût mérité que des réserves fussent faites, rien n'a
 été négligé pour faciliter cette confusion. Il semble qu'on
 
-et, rayé.
+(i) S en surcharge, et s, rayé. (2) et, rayé.
 
 [p. 186] n'ait pas jugé assez grand le nombre des adversaires,
 la somme des difficultés. (1) Des circonstances qui
@@ -4041,7 +3981,7 @@ Il importe en rentrant dans la lettre et dans l'esprit
 de la loi de ne point laisser grossir des difficultés qui
 pourraient devenir des périls.
 
-l'encre sur feuillet de papier blanc, à l'intérieur de la cote précédente]
+[à l'encre sur feuillet de papier blanc, à l'intérieur de la cote précédente]
 
 d'esprit français — qu'une idée incomplète ou fausse
 mais je suis resté convaincu que le passé y a jeté de
@@ -4053,10 +3993,10 @@ s'étend rapidt à l'organisme tout entier. (3)
 
 (2) La cause en surcharge. Rayé: Les intérêts.
 
-Rayé: « que certains sentiments vagues cristallisent
+Rayé: « que certains sentiments vagues s'y cristallisent
 soudain sous » — « fibres (surajouté, puis rayé: « cordes inactives
 
-[p. 187] l'encre, sur demi-feuillet jaune, à l'intérieur de la cote précédente]
+[[p. 187] à l'encre, sur demi-feuillet jaune, à l'intérieur de la cote précédente]
 
 Nous n'avons pas le bonheur d'être un pays neuf
 comme cette grand. Rep. des Etats unis si jeune et
@@ -4088,12 +4028,12 @@ Et: « que sous un choc maladroit certaines fibres que l'on
 croyait muettes vibrent soudain avec une sonorité imprévue ».
 
 Et: « à faire tressaillir certaines fibres qui sembl: engourdies
-on risque » [au lieu de: « et qu'il est dangereux rayé] de révéler
+on risque » [au lieu de: « et qu'il est dangereux », rayé] de révéler
 aux hommes un atavisme qui s'ignore.
 
 (1) sur un sol vierge de tout passé, en surcharge.
 
-- (2) Rayé: La une absolue tolérance est rendue facile parce que.
+(2) Rayé: La une absolue tolérance est rendue facile parce que.
 
 [p. 188] qui ne relèvent pas seulement du libre examen un
 statut social et religieux, je dirais volontiers plus social
@@ -4116,8 +4056,8 @@ il l'a conservé presque dans sa plénitude sur les convenances, les mœurs, les
 P. Bert en parlait en ces termes dans le rapport si
 souvent cité où la profondeur des aperçus le dispute à
 la vigueur de la forme.
-l'encre, sur feuille blanche épinglée aux trois suivantes]
-Le débat s'est considérablt élargi. Rien de plus naturel puisque c'est pour la 1'° fois que le Sénat est saisi
+[à l'encre, sur feuille blanche épinglée aux trois suivantes]
+Le débat s'est considérable élargi. Rien de plus naturel puisque c'est pour la 1'° fois que le Sénat est saisi
 (1) chacun d'eux... — un autre, en surcharge.
 
 [p. 189] d'une proposition qui touche à l'appl. de la loi de 1901.
@@ -4137,7 +4077,7 @@ mémoire, ce n'est pas à moi de m'en souvenir.
 On m'a reproché d'avoir gardé le silence? Que n'eûton pas dit, avec plus de justice, si j'avais paru me proposer d'augmenter les [en marge une ligne verticale descendant]
 difficultés naturelles de la tâche léguée à mes successeurs.
 
-l'encre sur feuille blanche épinglée à la précédente et aux deux suivantes]
+[à l'encre sur feuille blanche épinglée à la précédente et aux deux suivantes]
 
 Je l'ai rompu le jour où une certaine (5) interprétation
 qui n'était d'ailleurs pas celle du gouvernt a fait
@@ -4158,13 +4098,13 @@ expédient passager suivant qu'elle gardera son carac-
 loi d'exclusion.
 Toutes les difficultés auxquelles on se heurte ont
 passé par une première brèche ouverte sinon dans le
-, texte, du moins dans l'esprit de la loi.
+texte, du moins dans l'esprit de la loi.
 On s'était demandé puisque le pouvoir législatif (x)
 était institué juge, si le Parlement ou la Chambre seulement devrait statuer.
 M. Bérenger avait posé la question. Il redoutait que
 l'intervention (2) d'une des assemblées suffit à clore un
 débat de cette nature.
-l'encre sur feuille blanche épinglée aux deux précédentes et à la suivante]
+[à l'encre sur feuille blanche épinglée aux deux précédentes et à la suivante]
 Cette éventualité lui paraissait peu probable s'il
 s'agissait d'autoriser, elle lui paraissait plus redoutable
 s'il s'agissait de refuser l'autorisation.-Le refus par la
@@ -4179,10 +4119,10 @@ ont manqué au gouvernt. j'ai éprouvé plus d'une fois
 combien ils étaient utiles, et je demeure persuadé que
 la tâche du gouvt eût été facilitée s'ils ne lui eussent
 pas fait défaut.
-pouvoir législatif en surcharge. Rayé : Parlement.
+(1) pouvoir législatif en surcharge. Rayé : Parlement.
 (2) l'intervention en surcharge. Le refus rayé.
 
-[p. 191] l'encre sur feuille blanche épinglée aux trois précédentes]
+[[p. 191] à l'encre sur feuille blanche épinglée aux trois précédentes]
 
 Ce qui pèse sur l'application de la loi, ce qui l'a rendue plus irritante, c'est qu'on puisse reprocher au
 législateur de n'avoir pas scrupuleust tenu sa parole …
@@ -4190,9 +4130,9 @@ législateur de n'avoir pas scrupuleust tenu sa parole …
 Je ne crois pas qu'il soit ici un membre de cette
 assemblée qui ait compris ou admis qu'une demande
 d'autorisation étant formée par une congrégation elle
-pourrait n'être point examinée individuellt comme elle
+pourrait n'être point examinée individuel!' comme elle
 l'eût été par le d'Etat si la juridiction administrative
-füt demeurée compétente.
+fût demeurée compétente.
 
 Une loi jugée nécessaire.
 congrégations de fait mises en demeure.
@@ -4209,20 +4149,19 @@ tirée de la qualité des demandes on a pu dire et c'est
 M. Goblet qui l'a dit: que la Chambre seule avait fait
 une nouv. loi destructrice de la première.
 
-l'encre, sur feuillet de papier blanc]
+[à l'encre, sur feuillet de papier blanc]
 
 L'application de la loi qui allait être votée intéresserait des milliers [70.000] (1) de personnes. elle impliil Waldeck-Rousseau
 [p. 192] quait dans tous les départ" et dans toutes les communes
 une transformation des services de l'enseignement, des
-œuvres d'assistance proprt dite, de celles qui concer-
-; nant l'enfance coexistaient avec l'école. — On ne pouF: vait, je le pensais du moins, compter qu'il fût possible
+œuvres d'assistance proprt dite, de celles qui concernant l'enfance coexistaient avec l'école. — On ne pouF: vait, je le pensais du moins, compter qu'il fût possible
 d'exécuter en quelques mois une loi dont le vote avait
 demandé trente années de tentatives d'échecs de retours
 patients vers un même dessein, ni de briser en q.qs.
-1 semaines une œuvre de 50 années (1)
+semaines une œuvre de 50 années (1)
 L'exécution de la loi demandait un effort financier
-! non moins considérable
-a Il fallait préparer l'ouverture de 1.500 écoles de
+non moins considérable
+Il fallait préparer l'ouverture de 1.500 écoles de
 garçons — de 3.600 écoles de filles — l'acquisition de
 plus de 5.000 mobiliers scolaires — instituer et doter
 — programme de 60.000. dépense
@@ -4270,7 +4209,7 @@ l'œuvre serait en réalité simple; qu'une jurisprudence
 se formerait bien vite et que les congrégations étant (r)
 amenées à adopter devant le Parlement comme devant
 le Conseil d'État des statuts types, le travail parlementaire serait ainsi facilité.
-l'encre, sur feuille de papier ministre]
+[à l'encre, sur feuille de papier ministre]
 Une loi étant nécessaire soit pour admettre soit pour
 rejeter la demande d'autorisation la procédure avait été
 réglée par le Décret du 16 août 1907, art. 21: « Le
@@ -4288,21 +4227,21 @@ Il n'a pas semblé seulement désirable de simplifier la
 tâche de la Chambre, on a jugé nécessaire de simplifier
 la procédure, et en proposant des dispositifs tendant à
 l'autorisation dont on demandait le rejet d'éviter que
-étant en surcharge.
+(1) étant en surcharge.
 (2) Le Ministre en surcharge. Rayé: après avoir.
-intéressés en surcharge. Rayé : compétents.
+(3) intéressés en surcharge. Rayé : compétents.
 
 [p. 195] le Sénat eût à se prononcer après la Chambre sur les
 mêmes demandes.
 
 Les actes de juridiction prévus par la loi de 1901 ont
 
-. fait place à un vote politique et la question de confiance
+fait place à un vote politique et la question de confiance
 a été substituée à l'examen « du degré d'intérêt ou
 d'utilité » que présentaient les demandes, « du caractère
 de l'œuvre du but poursuivi des circonstances de lieu ».
 
-l'encre, sur feuille de papier ministre]
+[à l'encre, sur feuille de papier ministre]
 
 Assurément la procédure proposée par la Commission
 de la Chambre a recueilli l'approbation de ceux
@@ -4323,7 +4262,7 @@ congrégations mixtes le droit de former de nouvelles
 demandes spéciales à leurs établissements charitables
 ou étrangers. M. le rapporteur avait exprimé la même
 
-formées en surcharge. Rayé : présentées.
+(1) formées en surcharge. Rayé : présentées.
 
 la même déclaration.
 
@@ -4359,11 +4298,11 @@ Les congrégations de femmes ont déposé..
 
 (3) ou en surcharge; et les plus, rayé.
 
-[p. 197] l'encre, sur feuille de papier ministre]
+[[p. 197] à l'encre, sur feuille de papier ministre]
 
 Nous croyons que cette situation appelle une solution plus sûre que les nouveaux expédients qui pourraient être opposés et s'il paraît qu'une tâche un peu
 imprévue déconcerte certaines prévisions de la loi de
-1901 il est non moins inadmissible de résoudre la dificulté par la pratique d'une tolérance qui ne constitue
+1901 il est non moins inadmissible de résoudre la difficulté par la pratique d'une tolérance qui ne constitue
 ni une solution législative ni un état de choses conforme aux intentions de la loi.
 
 Les dispositions de l'art 13 sont parfaitement en
@@ -4375,11 +4314,11 @@ d'elles ne peut se fonder sans l'autorisation l'examen
 de leurs demandes pourra se faire sans apporter le
 moindre trouble dans le travail législatif.
 
-. Si on considère les congrégations existantes, la situation est toute différente. Il ne s'agit pas de savoir si
-elles se formeront, mais si elles disparaïîtront. Il n'y a
+Si on considère les congrégations existantes, la situation est toute différente. Il ne s'agit pas de savoir si
+elles se formeront, mais si elles disparaîtront. Il n'y a
 pas moins d'inconvénient à laisser fonctionner celles
 qui ne répondraient à aucun besoin réel, qu'à laisser
-sous la menace l'encre, sur feuille de papier ministre] d'une
+sous la menace [a l'encre, sur feuille de papier ministre] d'une
 suppression prochaine celles qui répondent à un intérêt
 public tel que l'assistance, « à décourager, suivant
 l'expression de M. le Président du Conseil, des efforts
@@ -4410,7 +4349,7 @@ même temps une question politique.
 
 (1) Rayé: … intéressant. soulèvent ainsi une
 
-[p. 200] En dossier annexe, une lettre qui fut envoyée à
+d. [p. 200] En dossier annexe, une lettre qui fut envoyée à
 M. Waldeck-Rousseau et qui portait sur l'interprétation à donner, dans l'application, à la loi de 19017:
 
 Pré-Saini-Gervais, le 12 août 1902
@@ -4425,7 +4364,7 @@ dommage.
 
 L'école paroissiale, dirigée au Pré-Saint-Gervais par les
 
-- Filles du Saint-Esprit, vient d'être fermée par mesure
+Filles du Saint-Esprit, vient d'être fermée par mesure
 administrative, sous prétexte qu'elle n'était pas en règle
 avec la loi du 1° juillet 1907. En effet, nous en rapportant
 au texte de la loi, qui dans son article 13, ne paraît statuer
@@ -4435,7 +4374,7 @@ déclarations, nous n'avons pas sollicité l'autorisation.
 Nous avions pensé, malgré des insinuations contraires,
 que l'on pouvait avoir confiance dans la parole donnée du
 haut de la Tribune française par un Ministre, président du
-Conseil. Aujourd'hui Combes, votre successeur à la
+Conseil. Aujourd'hui M' Combes, votre successeur à la
 Présidence du Conseil, nous déclare par circulaire officielle
 et par décret, que nous nous sommes trompés, et que nous
 avons eu tort de nous fier à votre parole qui, d'ailleurs et
@@ -4489,18 +4428,17 @@ réponse suivante :
 
 W.R. me prie de vous accuser réception de votre
 lettre du 12‘. Il ne lui est pas possible d'accéder au
-désir que vous voulez bien lui exprimer. Si la Congré-
-; gation des Filles du Esprit l'eût consulté il l'eût dissuadée de recourir aux moyens violents; (r) si elle
+désir que vous voulez bien lui exprimer. Si la Congrégation des Filles du S' Esprit l'eût consulté il l'eût dissuadée de recourir aux moyens violents; (r) si elle
 s'adressait à lui il ne pourrait que décliner un patronage impliquant (2) l'approbation d'une attitude qu'il
 blâme. C'est donc seulement (3) aux conseils de cet
 Ordre si, mieux inspiré il rentre. dans les (4) voies
 légales, qu'il peut appartenir de faire valoir l'interprétation à laquelle s'était arrêté le précédent cabinet.
 [d'une autre encre]
-Veuillez agréer, Le C. l'expression de ma considération la plus distinguée.
-et rayé.
+Veuillez agréer, M"" Le C. l'expression de ma considération la plus distinguée.
+(1) et rayé.
 (2) [impliqu]ant en surcharge. qui [impliqu]erait, rayé.
-seulement en surcharge.
-(4) rentre dans en surcharge. revient à l'emploi rayé. y
+(3) seulement en surcharge.
+(4) rentre dans l en surcharge. revient à l'emploi rayé. y
 [d'une autre encre)
 
 [p. 205] Notre catalogue analytique sommaire.......
@@ -4534,7 +4472,7 @@ première analyse;
 Conversation avec M. Combes.........
 Récit, daté et écrit de la main de M. WaldeckRousseau, de sa conversation avec M. Combes;
 opinion très ferme sur la procédure que commandait la loi de 1901; 35, rue de l'Université,
-Télégramme à M. Georges Leygues; même
+8 mars; Autre lettre 27 Télégramme à M. Georges Leygues; même
 de Rabier;
 Résumé d'une allocution prononcée par
 M. Waldeck-Rousseau au groupe de l'Union
@@ -4544,11 +4482,11 @@ Note relative au discours du 27 juin;
 Il. — La politique générale et la séparation des
 Églises et de l'État... 412 100 OMIS
 
-[p. 207] Lettre à M. Millerand à la suite de l'interpellation que l'ancien ministre du commerce avait
+[p. 207] TABLE Une lettre à M. Millerand.... Lettre à M. Millerand à la suite de l'interpellation que l'ancien ministre du commerce avait
 adressée au gouvernement, le 27 mars 1904, sur
 les retraites ouvrières; [Cap-d'Ail, 19 mars 1904]
 Projet de discours contre la séparation des Églises
-Projet de discours au Sénat écrit par
+et de l'État 35 Projet de discours au Sénat écrit par
 M. Waldeck-Rousseau après son dernier minisF tère;
 Résumé de l'affaire et documents annotés; un
 télégramme circulaire de la Sûreté aux commissaires spéciaux, du 9 mai 1902, jour de la fuite
@@ -4565,7 +4503,7 @@ numéro du jeudi 3 novembre 1904;
 Introduction du Figaro; fragment de journal;
 35, rue de l'Université, 24 décembre 1902; reçu
 la visite du général Percin; 30 décembre;
-Combes; commentaires du Figaro;
+vu Combes; commentaires du Figaro;
 
 le testament politique de Waldeck-Rousseau Le:
 Documents du Journal officiel..........
@@ -4575,30 +4513,27 @@ rendu extenso; soixantième séance; suite de
 la discussion du projet de loi, adopté par la
 Chambre des députés, modifiant la procédure
 instituée par l'article 10 de la loi du 20 mars 1883
-et par les articles 41 à du décret du 7 avril ne
-1887 pour la construction d'office des maisons he:
+et par les articles 41 à du décret du 7 avril
+1887 pour la construction d'office des maisons
 d'école; présidence de M. Fallières;
 Journal officiel du samedi 21 novembre 1903; ‘#4
 Discours du vendredi 20 novembre 1903......
 Sénat. — Session extraordinaire de 1903
-de la première délibération: 1° sur la proposition de loi de M.Béraud et plusieurs de ses col- LA
-lègues, tendant à l'abrogation du chapitre pre-:
-mier du titre II de la loi du 15 mars 1850 sur
-l'enseignement; 2° sur le projet de loi sur l'en-;
-seignement secondaire libre; paragraphe de:
-l'article premier du projet du gouvernement, bi:
+de la première délibération: 1° sur la proposition de loi de M.Béraud et plusieurs de ses collègues, tendant à l'abrogation du chapitre premier du titre II de la loi du 15 mars 1850 sur
+l'enseignement; 2° sur le projet de loi sur l'enseignement secondaire libre; paragraphe de:
+l'article premier du projet du gouvernement,
 devenu l'article 2 du projet de loi; amendement
-Note communiquée à la presse. 1. METEO
-Note communiquée à la presse et résumant la ‘#4:
+de M. Delpech; présidence de M. Fallières; Autre document 109 Note communiquée à la presse. 1. METEO
+Note communiquée à la presse et résumant la
 déclaration faite par M. Waldeck-Rousseau le
 29 janvier 1903 devant le premier bureau lors de
 l'élection de la commission chargée de l'examen Li)
-des démarches d'autorisation déposées sur le À
+des démarches d'autorisation déposées sur le
 bureau du Sénat; ne
 
 Collège de France. — Premier semestre 190-190
 Man: — MM. les lecteurs et professeurs ouvriront leurs co: urs
-Philosophie moderne. — M. Bergson, membre de LE
+Philosophie moderne. — M. Bergson, membre de
 l'Institut, Académie des Sciences morales et politiques, -
 le traitera de l'Évolution du problème de la liberté, les
 vendredis, à quatre heures trois quarts. Il corRnenene 19)

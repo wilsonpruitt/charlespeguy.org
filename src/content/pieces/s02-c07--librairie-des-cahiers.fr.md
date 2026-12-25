@@ -19,7 +19,7 @@ La baisse brusque de la Belgique et autres pays pour
 le sixième cahier vient de ce que nos reçus ne nous
 sont revenus de ces pays qu'après l'envoi du cinquième
 
-Dans les nombres que nous donnons ci-dessus comptent quelques abonnés éventuels. Nous continuons en
+cahier. Dans les nombres que nous donnons ci-dessus comptent quelques abonnés éventuels. Nous continuons en
 effet à recenser les citoyens qui dans l'Aurore font
 publier leur protestation contre l'amnistie scélérate et
 nous leur envoyons éventuellement nos cahiers. Nous
@@ -28,31 +28,29 @@ nous manifester sans retard leurs intentions.
 
 (1) Les Intellectuels devant le socialisme.
 
-Danton.
+(2) Danton.
 
-septième cahier de la deuxième série
 [p. 50] Nous supprimons rigoureusement l'envoi des cahiers
 à tous ceux de nos anciens abonnés qui, n'ayant pas
-accepté nos reçus de réabonnement, ne nous ont pas au il
+accepté nos reçus de réabonnement, ne nous ont pas au
 moins écrit pour nous manifester leurs intentions.
 Nos finances restent lourdes. Je ne puis en donner
 l'état aujourd'hui. Le mouvement des fonds, entrées et
 sorties, est si considérable qu'un état de situation,
 arbitrairement daté, n'aurait aucun sens. Au moment
 où nous avons commencé la deuxième série, deux
-méthodes se présentaient: la méthode petite-bourgeoïse,
+méthodes se présentaient: la méthode petite-bourgeoise,
 et la méthode révolutionnaire. Sur les quatre cents
 abonnés fermes que nous avions alors, nous étions
 assurés que plus de la moitié nous resteraient fidèles.
-Nous pensions aussi que près de la moitié ne demandaient qu'à nous quitter. Je ne veux pas faire incidem- À
-ment l'histoire de nos cahiers. Il y faudra tout un cahier.
+Nous pensions aussi que près de la moitié ne demandaient qu'à nous quitter. Je ne veux pas faire incidemment l'histoire de nos cahiers. Il y faudra tout un cahier.
 Cette histoire sera une sérieuse contribution à l'histoire
 de l'action et de la pensée contemporaine. Je ne puis
 pourtant pas m'empêcher de dire que si nous n'avions
 pensé qu'à nos anciens abonnés, fidèles ou non, nous
 eussions fait beaucoup moins de dépense, mais nous
 fussions morts peu à peu d'inanition. Je conterai quelque
-jour comment nous fimes un effort vraiment révolutionnaire pour sortir de nos anciens abonnés, comment cet
+jour comment nous fîmes un effort vraiment révolutionnaire pour sortir de nos anciens abonnés, comment cet
 effort audacieux fut soutenu par une infatigable sûreté
 d'exécution, comment le public, ou plutôt comment les
 différents publics répondirent, comment ce lancement
@@ -96,7 +94,7 @@ pas devenir pour huit francs abonnés de propagande.
 Nous maintenons à deux francs l'abonnement gratuit.
 Nos anciens abonnés gratuits nous doivent ces deux
 francs depuis le commencement de janvier, pour la
-Nos abonnés de propagande n'ont pas tous payé leur
+deuxième série. Nos abonnés de propagande n'ont pas tous payé leur
 abonnement à la deuxième série. Nous prions ceux qui
 sont en retard de vouloir bien s'acquitter. Un tiers environ de nos abonnés de propagande pourraient souscrire un abonnement ordinaire. Nous nous permettons
 d'attirer leur attention sur cette situation. Nous les
@@ -111,9 +109,9 @@ le prix de l'abonnement de propagande est très sensiblement inférieur au prix 
 la mise en train demeurant les mêmes, l'introduction de
 tout nouvel abonnement fait baisser le prix de revient
 pour chaque exemplaire. Tout industriel et tout commerçant me comprendra. Nous avons donc intérêt financier à ce que nos anciens abonnés nous fassent des
-abonnements nouveaux, füt-ce des abonnements de propagande.
+abonnements nouveaux, fût-ce des abonnements de propagande.
 C'est dire que nous avons le même intérêt à ce que
-nos abonnés de propagandene se désabonnent pas, sous
+nos abonnés de propagande ne se désabonnent pas, sous
 prétexte que leur abonnement nous était onéreux. Un
 abonné de propagande qui se désabonne, en faisant
 monter le prix de revient, nous devient plus onéreux
@@ -128,14 +126,12 @@ meilleurs amis nous paient le plus cher. Abonnement
 de propagande veut dire abonnement pour la propagande, et nous croyons que la propagande s'exerce
 le plus utilement parmi ceux qui ne sont pas convertis.
 
-septième cahier de la deuxième série
 [p. 54] Nos abonnés ordinaires n'ont pas tous payé leur abonnement à la deuxième série. Nous prions ceux qui sont
 en retard de vouloir bien s'acquitter.
 Nous avons eu quelques abonnés de souscription à la
 première série. Nous espérons qu'ils nous continueront
 leur abonnement. Nous avons peu de ces grands abonnements. Depuis que nous sommes institués nous n'avons
-pas reçu un sou des républicains honnêtes qui subven-.
-tionnent les autres institutions de propagande républicaine. Je ne ferai pas de démarches. Mais je me permets d'attirer sur cette situation l'attention des intéressés, de ceux qui les approchent.
+pas reçu un sou des républicains honnêtes qui subventionnent les autres institutions de propagande républicaine. Je ne ferai pas de démarches. Mais je me permets d'attirer sur cette situation l'attention des intéressés, de ceux qui les approchent.
 
 Je répète que je n'admets pas que l'on ne soit pas
 abonné aux cahiers, quand on le peut. Non pas que j'en
@@ -180,14 +176,13 @@ dix — vingt — et vingt-cinq francs. Si l'on veut bien
 penser que ces sommes considérables sont prélevées
 sur des traitements de professeurs, de répétiteurs,
 d'étudiants, sur des bourses de licence ou d'agrégation,
-sur le produit deleçons particulières, on admettra qu'un
+sur le produit de leçons particulières, on admettra qu'un
 
-septième cahier de la deuxième série
 [p. 56] dévouement si parfaitement administré donne aux
 cahiers une force unique.
 Malheureusement ces dévouements ne sont pas assez
 nombreux. Nos amis immédiats finiraient par succomber
-sous la charge librement assumée. Je demande instamment qu'il se révèle des vocations amies. Dansun personnel aussi nombreux, parmi douze cents abonnés
+sous la charge librement assumée. Je demande instamment qu'il se révèle des vocations amies. Dans un personnel aussi nombreux, parmi douze cents abonnés
 fermes, il est impossible qu'il ne se lève pas une centaine.
 environ de syndicataires. Plusieurs de nos nouveaux
 abonnés ont eu d'eux-mêmes cette intention. D'autant
@@ -217,15 +212,15 @@ régulière à une publication soignée est d'une action
 plus efficace à beaucoup près qu'une accumulation de
 parlements.
 
-ceux de nos abonnés qui nous ont demandé comment se partager entre les institutions libres nous donnerons dans le neuvième cahier des indications utiles.
+A ceux de nos abonnés qui nous ont demandé comment se partager entre les institutions libres nous donnerons dans le neuvième cahier des indications utiles.
 
-On r'attend pas que je présente incidemment la justification des cahiers. Chacun des reproches que l'on
+On n'attend pas que je présente incidemment la justification des cahiers. Chacun des reproches que l'on
 nous à faits demanderait au moins un cahier. Nous respectons nos abonnés: jamais nous ne traiterons en
 cinq sec les questions importantes. L'introduction des
 romans, poèmes et drames, le choix des documents et
 contributions, les annonces, les communications, les
 conférences demanderaient des cahiers entiers. D'ailleurs nous ne voulons pas employer tous nos cahiers
-démontrer que nos cahiers ont raison. Nous aimons
+à démontrer que nos cahiers ont raison. Nous aimons
 mieux vivre, agir, produire. Je ne retiens qu'un point
 plusieurs de nos abonnés nous avaient demandé que
 nos cahiers devinssent un peu plus primaires. Nous les
@@ -239,16 +234,16 @@ croissant, qu'il aura bientôt passé les cahiers même, et
 que dès lors il sera la première des revues libres pour
 le nombre des abonnements.
 
-partir du 10 mars nous ferons présenter des reçus
+A partir du 10 mars nous ferons présenter des reçus
 par la poste à ceux de nos abonnés qui ne nous auront
 pas manifesté leurs intentions. Nos reçus sont en généseptième cahier de la deuxième série
-[p. 58] ral calculés de manière que nos abonnés de propagande
+[p. 58] rai calculés de manière que nos abonnés de propagande
 paient leur abonnement en trois ou quatre mensualités
 de deux ou trois francs, et que nos abonnés ordinaires
 paient le leur en quatre mensualités de huit, quatre,
 quatre et quatre francs. Nous ne faisons d'exceptions
 que pour ceux de nos abonnés que nous connaissons
-- personnellement.
+personnellement.
 Enfin nous fondons La librairie des cahiers, c'est-à-dire
 que nous faisons pour nos abonnés la commission de
 tous les livres. Nous réservons rigoureusement ce service à nos abonnés.
@@ -269,7 +264,7 @@ qu'il aime. Je ne puis tenir cette promesse. Il me pardonnera. Nous avons dû co
 De grosses difficultés d'orthographe se présentaient
 pour les noms propres. Il fallait passer des noms grecs
 aux noms français par des variations voulues. Nous
-avons fait pour le mieux. -
+avons fait pour le mieux.
 
 [p. 59] Un des beaux livres du monde est le roman de
 Tristan et Iseut comme l'a reconstitué M. Joseph
@@ -280,32 +275,34 @@ maître Gottfried, ont conté ce conte pour tous ceux
 qui aiment, non pour les autres. Ils vous mandent
 par moi leur salut. Ils saluent ceux qui sont pensifs
 et ceux qui sont heureux, les mécontents et les désireux, ceux qui sont joyeux et ceux qui sont troublés,
-tous les amants. Puissent-ils trouver ici consola-.
-tion contre l'inconstance, contre l'injustice, contre
+tous les amants. Puissent-ils trouver ici consolation contre l'inconstance, contre l'injustice, contre
 le dépit, contre la peine, contre tous les maux
 d'amour !
 
 Pris dans nos bureaux ou franco
-Franco à domicile en province ou à l'étranger
+à domicile à Paris 3 francs Franco à domicile en province ou à l'étranger
 Seul ou dans une commande inférieure
 Dans une commande égale ou supérieure
 
-[p. 60] Vient de paraitre chez Calmann Lévy, éditeur
+à onze francs 3 francs
 
-Pris dans nos bureaux ou franco
-Franco à domicile en province ou à l'étranger
+[p. 60] Vient de paraître chez Calmann Lévy, éditeur
+
+HISTOIRE CONTEMPORAINE MONSIEUR BERGERET A PARIS PAR ANATOLE FRANCE Pris dans nos bureaux ou franco
+à domicile à Paris 3 francs Franco à domicile en province ou à l'étranger
 Seul ou dans une commande inférieure
 Dans une commande égale ou supérieure
+à onze francs 3 francs
 La série de l'histoire contemporaine est ainsi
 portée à quatre volumes
 I. — L'Orme du Mail.
-— Le Mannequin d'Osier.
+IL — Le Mannequin d'Osier.
 III. — L'Anneau d'Améthyste.
 — Monsieur Bergeret à Paris.
 Les quatre volumes, dans nos bureaux ou franco
 
-[p. 61] Vient de paraître chez Fasquelle, éditeur, dans la
-La vérité est en marche
+à domicile, 12 francs. [p. 61] Vient de paraître chez Fasquelle, éditeur, dans la
+Bibliothèque Charpentier LA VERITE EN MARCHE EMILE ZOLA La vérité est en marche
 et rien ne l'arrêtera.
 PRÉFACE
 
@@ -340,7 +337,7 @@ bouleversée.
 
 Pour plus tard, mon intention est d'utiliser, en deux
 œuvres, les notes que j'ai prises. Je voudrais, sous le
-titre: « Impressions d'audiences conter mes procès,
+titre: « Impressions d'audiences », conter mes procès,
 dire toutes les monstrueuses choses et les étranges
 figures qui ont défilé devant moi, à Paris et à Versailles.
 Et je voudrais, sous le titre: « Pages d'exil conter mes
@@ -349,16 +346,15 @@ onze mois d'Angleterre, les échos tragiques qui retentissaient en moi, à chaqu
 France, tout ce qui s''évoquait loin de la patrie, les faits
 et les personnages, dans la complète solitude où je
 m'étais muré. Mais ce sont des désirs, des projets
-simplement, et il est bien possible que ni les circonsiances ni la vie ne me permettent de les réaliser.
+simplement, et il est bien possible que ni les circonstances ni la vie ne me permettent de les réaliser.
 
 D'ailleurs, ce ne serait pas là une histoire de l'affaire
 Dreyfus, car ma conviction est que cette histoire ne
 saurait être écrite aujourd'hui, parmi les passions
 actuelles, sans les documents qui nous manquent
-encore. Il y faudra du recul, il y faudra surtoùt l'étude
+encore. Il y faudra du recul, il y faudra surtout l'étude
 désintéressée des pièces dont l'immense dossier se
-prépare. Et je voudrais uniquement apporter ma con
-tribution à ce dossier, laisser mon témoignage, dire ce
+prépare. Et je voudrais uniquement apporter ma contribution à ce dossier, laisser mon témoignage, dire ce
 
 [p. 63] que j'ai su, ce que j'ai vu et entendu, dans le coin de
 
@@ -395,13 +391,12 @@ Procès-Verbal, dans le Figaro du 5 décembre 1897;
 
 Lettre à la jeunesse, brochure publiée le 14 décembre
 
-septième cahier de la deuxième série
 [p. 64] Lettre à la France, brochure publiée le 6 janvier 1898;
 Lettre à M. Félix Faure, président de la République,
 publiée dans l'Aurore du 13 janvier 1898;
 Déclaration au jury, lue le 21 février 1898 devant la
 cour d'assises de la Seine, et publiée dans l'Aurore du
-Lettre à M. Brisson, président du conseil des ministres,
+lendemain 22; Lettre à M. Brisson, président du conseil des ministres,
 publiée dans l'Aurore du 16 juillet 1808;
 Justice, article publié dans l'Aurore du 5 juin 1899;
 

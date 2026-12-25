@@ -40,30 +40,30 @@ bien fort sur l'analyse quand j'étais malade. Il y avait
 en moi des sentiments et des raisons pour lesquelles je
 voulais guérir. Mais le désir et la volonté que j'en avais
 me paraissaiert tellement naturels que je ne cherchais
-à pas à en discerner les causes.
+pas à en discerner les causes.
 — Le devoir et le savoir ne sont pas identiquement
-conformes à la nature. Je vous aïderai. Nous commencerons par les raisons, parce que c'est plus commode,
-à et nous finirons par les sentiments. Maïs avant nous
+conformes à la nature. Je vous aiderai. Nous commencerons par les raisons, parce que c'est plus commode,
+et nous finirons par les sentiments. Maïs avant nous
 remarquerons que les malades veulent guérir pour
-à échapper à la mort, ou pour échapper à la maladie, ou,
+échapper à la mort, ou pour échapper à la maladie, ou,
 naturellement, pour échapper aux deux. Nous aimons le
-ï remède, la convalescence et la guérison par amour de
+remède, la convalescence et la guérison par amour de
 la vie, ou par amour de la santé, ou, bien entendu, par
 amour de la vie saine.
 — Ce sont là, docteur, de grandes questions, et que
-sie ces simples consultations et conversations ne suffiront
+ces simples consultations et conversations ne suffiront
 - faudrait au moins des dialogues.
 — Ou un poème. Ou des poèmes. Ou un drame. On
-en a fait. Beaucoup. Nous dialoguerons si la vie et l'acy tion nous en laisse l'espace et la force, plus tard, quand
+en a fait. Beaucoup. Nous dialoguerons si la vie et l'action nous en laisse l'espace et la force, plus tard, quand
 nous serons mieux renseignés. Alors nous dirons des
 dialogues. Aujourd'hui nous causerons à l'abandon,
 comme il convient à un convalescent. Pour quelles raisons vouliez-vous échapper à la mort?
 — Autant que je me rappelle et que je puis déméler,
 
 [p. 3] je savais que ma mort causerait une épouvantable souffrance à quelques-uns, une grande souffrance à plusieurs, (34
-une souflrance à beaucoup.
+une souffrance à beaucoup.
 — Bien. Nous sommes ainsi reconduits de la consi-
-— J'aurais de la peine réciproquement si je m'étais
+— J'aurais eu de la peine réciproquement si je m'étais
 représenté que la mort consistait sans doute à quitter
 les survivants. Mais je n'arrivais pas à me donner cette
 représentation. —
@@ -116,7 +116,7 @@ non grossiers pour qualifier une influence grossière.
 
 — Quels romantiques ? —
 
-Les prosateurs et les poèles romantiques français,
+Les prosateurs et les poètes romantiques français,
 les seuls que j'ai lus. J'en ai fait mes ennemis personnels. Un jour je vous dirai pourquoi. Pour aujourd'hui
 
 je retiens seulement qu'ils ont puissamment contribué,
@@ -129,7 +129,7 @@ de beaux vers
 Ainsi lorsqu'un mortel sur qui son dieu s'étale
 
 — Quand ils voulaient faire des vers, je persiste
-croire qu'ils ne se faisaient pas attacher sur un fougueux
+à croire qu'ils ne se faisaient pas attacher sur un fougueux
 cheval nourri d'herbes marines: ils avaient encrier,
 
 [p. 5] plume et porte-plume, et papier, comme tout le monde.
@@ -141,12 +141,12 @@ moins je crois à l'efficacité des soudaines illuminations
 qui ne seraient pas accompagnées ou soutenues par un
 travail sérieux, moins je crois à l'efficacité des conversions extraordinaires soudaines et merveilleuses, à
 l'efficacité des passions soudaines, — et plus je crois
-l'efficacité du travail modeste, lent, moléculaire, définitif.
+à l'efficacité du travail modeste, lent, moléculaire, définitif.
 
 — Plus je vais, répondit gravement le docteur, moins
 je crois à l'efficacité d'une révolution sociale extraordinaire soudaine, improvisée merveilleuse, avec ou sans
 fusils et dictature impersonnelle, — et plus je crois
-l'efficacité d'un travail social modeste, lent, moléculaire,
+à l'efficacité d'un travail social modeste, lent, moléculaire,
 définitif. Mais je ne sais pas pourquoi vous abordez
 d'aussi grosses questions, que vous avez vous-même
 réservées, quand je vous demande seulement des renseignements sur les raisons et sur les sentiments que
@@ -183,7 +183,7 @@ diligemment les mains de nos corps à copier fidèlement
 le cours, — il ne s'agissait pas moins de savoir si nos
 âmes à nous étaient immortelles ou mortelles. Ce fut un
 grand débat. Le professeur équitable nous présenta les
-raisons par quoi nous pouvons penser que les âmes hu_ maines sont immortelles; puis il nous présenta les raisons par quoi nous pouvons à la rigueur penser que
+raisons par quoi nous pouvons penser que les âmes humaines sont immortelles; puis il nous présenta les raisons par quoi nous pouvons à la rigueur penser que
 nos âmes humaines sont mortelles: et dans ce cours de
 philosophie austère et doux les secondes raisons ne
 paraissaient pas prévaloir sur les premières. Le professeur équitable penchait évidemment pour la solution
@@ -248,7 +248,7 @@ lis presque au hasard .…
 
 Le nombre des corps célestes où la vie peut se développer à un moment donné est, sans doute, dans une
 proportion infiniment petite avec le nombre des corps
-existants. La terre est peut-être à l'heure qu'ilest, dans
+existants. La terre est peut-être à l'heure qu'il est, dans
 des espaces presque sans bornes, le seul globe habité.
 Parlons d'elle seule. Eh bien, un but comme celui dont
 vous venez de parler est au-dessus de ses forces. Ces
@@ -273,7 +273,7 @@ Je me résigne d'avance à ce que l'on m'attribue
 interlocuteurs, même quand elles sont contradictoires.
 Je n'écris que pour des lecteurs intelligents et éclairés.
 
-. Ceux-là admettront parfaitement que je n'aie nulle solidarité avec mes personnages et que je ne doive porter
+Ceux-là admettront parfaitement que je n'aie nulle solidarité avec mes personnages et que je ne doive porter
 la responsabilité d'aucune des opinions qu'ils expriment.
 Chacun de ces personnages représente, aux degrés
 divers de la certitude, de la probabilité, du rêve, les
@@ -303,7 +303,7 @@ doute parlait de Dieu.
 
 — C'est que ce Théophraste en réalité introduisait ses
 probabilités sur les certitudes que ce Philalèthe avait
-posées. L''objection de l'homme au sens droit w'atteint
+posées. L''objection de l'homme au sens droit n'atteint
 
 [p. 11] pas ce Théophraste: « Nous ne disons pas que l'absolu
 de la raison sera atteint par l'humanité; nous disons
@@ -313,7 +313,7 @@ bien dit, sont finies. » Et il recommence. Et encore: « Du
 reste, peu importe. Il est très possible que la Terre
 manque à son devoir ou sorte des conditions viables
 avant de l'avoir rempli, ainsi que cela est déjà arrivé
-des milliards de corps célestes; il suffit qu'un seul de
+à des milliards de corps célestes; il suffit qu'un seul de
 ces corps accomplisse sa destinée. Songeons que l'expérience de l'univers se fait sur l'infini des mondes. »
 — Ne poursuivez pas, docteur, vos citations insaisissables. Nous ne pouvons pas critiquer cela ainsi. C'est
 proprement un charme. Il faudrait le rompre. Il faudrait
@@ -336,7 +336,7 @@ vivons, des paroles aussi redoutables, d'une injustice
 élégante aussi profonde que ces deux idéalistes. IL ne
 suffit pas de sous-intituler un dialogue Probabilités ou
 
-. Réves: il convient que l'incertitude réside au cœur des
+Rêves: il convient que l'incertitude réside au cœur des
 probabilités, et que l'improbabilité réside au cœur des
 rêves. —
 N'oublions pas l'Avenir de la Science. Renan l'annonce lui-même en note: « Je publierai plus tard un
@@ -348,7 +348,7 @@ démocratique. La réaction de 1850-51 et le coup d'État
 m'inspirèrent un pessimisme dont je ne suis pas encore
 guéri. » —
 
-Je ne crains pas beaucoup que M. Jules Roche ait -
+Je ne crains pas beaucoup que M. Jules Roche ait
 fait campagne au Figaro contre le socialisme. Je crains
 un peu plus que Macaulay intervienne au débat. Mais
 
@@ -364,7 +364,7 @@ peuple avec son superficiel jugement d'école primaire
 et ses idées de magister de village. »
 
 — Il me paraît certain que ce Théophraste ingénieux n'avait pas imaginé l'affaire Dreyfus, ni connu
-Duclaux. —
+M. Duclaux. —
 
 Considérons seulement comme une probabilité
 qu'il n'avait pas imaginé cette malheureuse affaire. Je
@@ -386,8 +386,8 @@ improbables si nous réussissons à donner au peuple
 cette culture que nous lui devons, que nous n'avons
 pas toute, que nous recevrons et que nous nous donnerons en la lui donnant. Cela sera long. Cela sera difficile. Mais cela n'est pas impossible. Et même cela est
 plus facile à organiser que les communications interplanétaires. Et cela n'est pas, en un sens, moins intéressant. Et j'irai plus loin, monsieur — c'est toujours
-[p. 14] ce M. Théophraste que je m'adresse, et non pas
-M. Renan — je dirai plus: en attendant que nous ayons
+[p. 14] à ce M. Théophraste que je m'adresse, et non pas
+à M. Renan — je dirai plus: en attendant que nous ayons
 socialisé, universalisé la culture, si je m'arrête à la
 considération du présent soucieux et d'un avenir prochain, dans le village où nous demeurons, celui que
 vous nommez le magister, celui qu'on nommaitnaguère
@@ -398,8 +398,8 @@ communément homme d'action. L'instituteur au village
 ne représente pas moins la philosophie et la science, la
 raison et la santé, que le curé ne représente la religion
 catholique. Si ce village de Seine-et-Oise ne meurt pas
-è dans les fureurs et dans les laides imbécillités de la
-dégénérescence alcoolique, sil'imagination de ce village
+dans les fureurs et dans les laides imbécillités de la
+dégénérescence alcoolique, si l'imagination de ce village
 arrive à surmonter les saletés, les horreurs et les idioties des romans feuilletons, nous n'en serons pas moins
 redevables à ce jeune instituteur que nous n'en sommes
 redevables au Collège de France. Et encore nous n'en
@@ -408,7 +408,7 @@ n'ont pas accompagné Théophraste en ses probabilités
 
 et Théoctiste en ses rêves. Sinon...
 
-._. — Vous avez raison, mon ami, mais vous vous excitez. Puisque nous sommes revenus à parler des morts
+— Vous avez raison, mon ami, mais vous vous excitez. Puisque nous sommes revenus à parler des morts
 collectives, traitons posément, le voulez-vous, des
 morts collectives? Il vaut mieux faire ce que l'on fait.
 
@@ -437,7 +437,7 @@ universités populaires. Il avait encore dit: « Qu'importe
 que les millions d'êtres bornés qui couvrent la planète
 ignorent la vérité ou la nient, pourvu que les intelligents la voient et l'adorent? » Nous avons connu, depuis, combien il importe que quarante millions de simples citoyens n'ignorent pas et ne nient pas la vérité,
 non seulement la vérité scientifique, mais aussi la vérité historique — pour Théoctiste surtout la vérité historique est partie inséparable de la vérité scientifique —
-nous avons connu qu'il ne suflit pas que quelques intelligents la voient; nous avons renoncé à toute adoration, même à l'adoration de la vérité. Tout setient ici.
+nous avons connu qu'il ne suflit pas que quelques intelligents la voient; nous avons renoncé à toute adoration, même à l'adoration de la vérité. Tout se tient ici.
 Parce que Théophraste et parce que Théoctiste n'ont
 [p. 16] pas imaginé l'affaire Dreyfus, ils prononcent des paroles défavorables à ce grand mouvement salubre des
 universités populaires. Comme leurs propos sont éloignés de cette heureuse, de cette saine allocution
@@ -447,19 +447,18 @@ citoyen parlerait bientôt à la fête inaugurale de l''Université populaire du
 à cette inauguration. Nous aurons encore plus de courage à ne pas accompagner le deuxième, l'annonciateur,
 le Baptiste, en ses probabilités et le troisième, le fondateur, en ses rêves. Un charme de vérité nous protégera contre un charme d'erreur.
 
-Ayant ainsi parlé, le docteur me souhaïta une heureuse convalescence. Quand il revint, le mardi 6 courant, au matin, j'allais un peu mieux de la rechute que
+Ayant ainsi parlé, le docteur me souhaita une heureuse convalescence. Quand il revint, le mardi 6 courant, au matin, j'allais un peu mieux de la rechute que
 j'avais eue la veille. Le docteur ne me fit pas ses compliments.
 
 — Je vous reconnais bien là, me dit-il. Nous avons
-peine essayé d'éclaircir le tout premier commencement
-de votre chute, et vous me faites une rechute. On m''a-
-vait bien dit que vous allez toujours trop vite. Vous
+à peine essayé d'éclaircir le tout premier commencement
+de votre chute, et vous me faites une rechute. On m''avait bien dit que vous allez toujours trop vite. Vous
 n'attendez jamais les enregistrements ni les explications. —
 
 Pardonnez-moi, docteur, et supposons que je ne
 suis pas retombé. Ainsi nous continuerons Ce que nous
 avons commencé, comme si de rien n'était. La Petite
-mars, nous a donné l'allocution attendue. [p. 17] Devonsnous la relire ici-même ou devons-nous la garder pour
+République d'hier matin, datée d'aujourd'hui mardi G mars, nous a donné l'allocution attendue. [p. 17] Devonsnous la relire ici-même ou devons-nous la garder pour
 quand nous recueillerons les documents et les renseignements pour et contre les universités populaires.
 — Mieux vaut, mon ami, les relire aujourd'hui. Cette
 allocution de France accompagne aisément celle que
@@ -488,7 +487,7 @@ armes puissantes de la pensée.
 
 Partout, à Paris et dans les provinces, se fondent et
 se multiplient ces universités populaires, destinées
-répandre parmi les travailleurs ces richesses intellectuelles longtemps renfermées dans la classe bourgeoise.
+à répandre parmi les travailleurs ces richesses intellectuelles longtemps renfermées dans la classe bourgeoise.
 
 Votre association, le Réveil des premier et deuxième
 arrondissements, se jette dans cette grande entreprise
@@ -500,11 +499,10 @@ Mécanique, physique, physiologie, biologie, qu'est-ce.
 que tout cela, sinon la connaissance de la nature et de
 l'homme, ou plus précisément la connaissance des rapports de l'homme avec la nature et des conditions
 mêmes de la vie? Vous sentez qu'il nous importe grandement de connaître les conditions de la vie, afin de.
-nous soumettre à celles-là seules qui nous sont néces-,
-saires, et non point aux conditions arbitraires, souvent
+nous soumettre à celles-là seules qui nous sont nécessaires, et non point aux conditions arbitraires, souvent
 humiliantes ou pénibles, que l'ignorance et l'erreur nous
 ont imposées. Les dépendances naturelles qui résultent
-de la constitution de la planète et des fonctions nos
+de la constitution de la planète et des fonctions de nos
 organes sont assez étroites et pressantes pour que nous
 prenions garde de ne pas subir encore des dépendances
 arbitraires. Avertis par la science, nous nous soumettons à la nature des choses et cette soumission auguste
@@ -516,7 +514,7 @@ point qu'on voit, sous l'empire de l'ignorance, Les plus
 honnêtes gens devenir criminels par devoir. L'histoire
 des religions nous en fournit d'innombrables exemples
 sacrifices humains, guerres religieuses, persécutions,
-moins de la méchanceté des hommes que de leur insanité. Si l'on réfléchit sur les misères qui, depuis l'âge des
+bûchers, vœux monastiques, exécrables pratiques issues moins de la méchanceté des hommes que de leur insanité. Si l'on réfléchit sur les misères qui, depuis l'âge des
 cavernes jusqu'à nos jours encore barbares, ont accablé la malheureuse humanité, on en trouve presque
 toujours la cause dans une fausse interprétation des
 phénomènes de la nature et dans quelqu''une de ces
@@ -528,9 +526,9 @@ durant des siècles, des générations humaines naissent et
 meurent dans un abîme de souffrances et de désolation.
 
 En leur longue enfance, les peuples ont été asservis
-aux fantômes de la peur, qu'ils avaient eux-mêmes “af
+aux fantômes de la peur, qu'ils avaient eux-mêmes
 créés. Et nous, si nous touchons enfin le bord des ténèbres théologiques, nous n'en sommes pas encore tout
-fait sortis. Ou pour mieux dire, dans la marche inégale
+à fait sortis. Ou pour mieux dire, dans la marche inégale
 et lente de la famille humaine, quand déjà la tête de la
 caravane est entrée dans les régions lumineuses de la
 science, le reste se traîne encore sous les nuées épaisses
@@ -556,20 +554,20 @@ qu'il vous sera utile de faire.
 chasser les fantômes de la nuit et de vous tenir alertes
 et debout, prêts à défendre les droits de l'esprit contre.
 les ennemis de la pensée, et la République contre ces
-à étranges libéraux, qui ne réclament de liberté que
+étranges libéraux, qui ne réclament de liberté que
 contre la liberté.
 Il m'était réservé d'annoncer votre noble effort et de
-ï vous féliciter de votre entreprise.
+vous féliciter de votre entreprise.
 
 Je l'ai fait avec joie et en aussi peu de mots que possible. J'aurais considéré comme un grand tort envers
-vous de retarder, füt-ce d'un instant, l'heure où vous
+vous de retarder, fût-ce d'un instant, l'heure où vous
 entendrez la grande voix de Jaurès.
 
 — Nous n'avons pas entendu la grande voix de Jaurès, mais nous avons eu de lui, le même jour, un article
 bref et significatif
 Elles se multiplient à Paris, et les prolétaires assistent
 
-- nombreux, fidèles, aux leçons et séries de leçons que
+nombreux, fidèles, aux leçons et séries de leçons que
 leur donnent de bons maîtres.
 
 Le prolétariat aspire évidemment à sa part de science
@@ -591,9 +589,9 @@ aux causes économiques et historiques qui l'ont suscité
 et momentanément légitimé.
 
 Dans l'ordre social aussi, les fantômes de la peur
-troublent le cerveau des hommes. Ce ne sont pas seulement les possédants qui s'effraient à l'idée d'un changement complet dans le système de propriété: ilya
+troublent le cerveau des hommes. Ce ne sont pas seulement les possédants qui s'effraient à l'idée d'un changement complet dans le système de propriété: il y a
 encore une part du prolétariat qui a peur de tomber
-dans le vide si on lui retire soudain la servitude accoutumée où s'appuie sa pensée roulinière.
+dans le vide si on lui retire soudain la servitude accoutumée où s'appuie sa pensée routinière.
 
 Voilà pourquoi la science, en déroulant sous le regard
 des prolétaires les vicissitudes de l'univers et le changement incessant des formes sociales, est, par sa seule
@@ -610,7 +608,7 @@ comme ils voient un piège dans la coopérative, dans le
 syndicat. Oh! qu'ils ont peu de confiance en la force
 historique du prolétariat: à l'heure où nous sommes,
 
-[p. 22] il ne peut plus étre dupe: car les ruses mêmes qui
+[p. 22] il ne peut plus être dupe: car les ruses mêmes qui
 
 seraient imaginées contre lui ne serviraient qu'à
 accroître sa force.
@@ -649,7 +647,7 @@ merveilleux, réconcilient avec ces excès de définition
 [p. 23] que présentent certains dialogues platoniciens, moins
 souples et moins merveilleux. Ils réconcilieraient
 presque avec les manies scolastiques. Ils réconcilient
-à avec tous les échafaudages de Kant. Ils font aimer plus
+avec tous les échafaudages de Kant. Ils font aimer plus
 que jamais les bonnes habitudes scolaires des honnêtes professeurs de philosophie. Et même ils feraient
 aimer les gens qui ont eu souci de bGralipton. Et ils
 feraient pardonner aux jésuites leurs —
@@ -687,9 +685,7 @@ est un peu facilement englobé. En vérité, ce Renan me
 
 ferait aimer le pédantisme. Je ne suis pas très partisan
 
-des spéculations immenses, des contemplations éter-
-
-à nelles. Je n'ai pas le temps. Je travaille par quinzaines.
+des spéculations immenses, des contemplations éternelles. Je n'ai pas le temps. Je travaille par quinzaines.
 
 Je m'attache au présent. Il en vaut la peine. Je ne travaillais pas dans la première et dans la deuxième
 
@@ -714,7 +710,7 @@ nomme inhumains, et j'en ignore: Je suis homme, et
 rien de ce qui est inhumain ne m'est concitoyen.
 
 — Et quand on se fonde, citoyen, sur l'immensité des
-rêves éternels pour me distraire dela considération des
+rêves éternels pour me distraire de la considération des
 mortalités prochaines, je résiste invinciblement. Et
 quand on se fonde sur l'immensité de l'espérance éternelle pour me consoler de la prochaine épouvante, je
 refuse. Non pas que l'inquiétude et l'angoisse ne me soit
@@ -769,8 +765,7 @@ Ceux qui sont morts sont bien morts. Ceux qui ont
 souffert ont bien souffert. Nous n'y pouvons rien.
 C'est à peine si nous pouvons atténuer un peu le
 futur. Par quels remèdes? Nous essayerons de l'examiner plus tard. Mais quand je vois toutes ces morts
-collectives menaçantes, quand je vois l'empoison-
-- nement alcoolique et l'épuisement industriel, et quand
+collectives menaçantes, quand je vois l'empoisonnement alcoolique et l'épuisement industriel, et quand
 je pense à la grande mort collective qui clorait l'humanité, je refuse audience à l'enchanteur: « Qu'importe,
 m'a dit l'enchanteur, qu'importe que l'humanité meure
 avant d'avoir institué la raison? qu'importe que mille
@@ -791,7 +786,7 @@ Laissons, mon ami, puisque ainsi vous-même l'avez
 demandé, laissons l'espérance intersidérale et continuons
 à causer de ce monde malade. Connaissez-vous des
 gens qui n'aient pas pour la mort les sentiments que
-avez eus.
+vous avez eus.
 
 — J'en connais, docteur, et j'en ai connu beaucoup,
 parce que j'ai connu beaucoup d'hommes. Il me
@@ -802,14 +797,14 @@ barbu d'une barbe soyeuse et frisée assez, très doux,
 
 bonne mine, calme et fort, très bon, l'un des deux
 hommes les plus bons que j'aie connus jamais.
-mourait lentement en préparant ponctuellement des
+Il mourait lentement en préparant ponctuellement des
 examens onéreux. Il était très bon envers la vie et
 envers la mort, sans croyance religieuse et tout
 dévêtu d'espérance métaphysique ou religieuse. A peine
 
 sil disait qu'il retournerait dans la nature, qu'il
 
-à se disperserait en nature. Il est mort jeune embaumé
+se disperserait en nature. Il est mort jeune embaumé
 
 [p. 28] de sérénité comme un vieillard qui a parfait son
 âge. Aucun de ses camarades, aucun de ses amis,
@@ -829,7 +824,7 @@ pas l'histoire de l'invasion chrétienne au cœur du monde
 ancien. —
 Au cœur de la Ville et du Monde. Comparez seulement ces textes authentiques, la Prière au Manuel.
 Avez-vous pu analyser les sentiments, étrangers
-vous, que votre ami avait sur la vie et la mort. Je suis
+à vous, que votre ami avait sur la vie et la mort. Je suis
 assuré que ces sentiments étaient apparentés aux sentiments stoïciens.
 — Je pourrais les analyser, docteur, mais non pas
 sans faire des recherches longues et difficiles parmi les
@@ -954,13 +949,13 @@ crurent que pour se rétablir entièrement il fallait qu'il
 [p. 33] quittât toute sorte d'application d'esprit, et qu'il cherchât, autant qu'il pourrait, les occasions de se divertir.
 Mon frère eut de la peine à se rendre à ce conseil, parce
 qu'il y voyait du danger: mais, enfin, ille suivit, —
-écoutez bien: —croyantêtre obligé de faire tout ce qui
+écoutez bien: — croyant être obligé de faire tout ce qui
 lui serait possible pour remettre sa santé, et il s'imagina
 que les divertissement honnêtes ne pourraient pas lui
 nuire; et ainsi il se mit dans le monde. Mais, quoique
 par la miséricorde de Dieu il se soit toujours exempté
 des vices, néanmoins, comme Dieu l'appelait à une
-grande perfection, il ne voulut pas l'y laisser, etilse
+grande perfection, il ne voulut pas l'y laisser, et il se
 servit de ma sœur pour ce dessein, comme il s'était
 autrefois servi de mon frère lorsqu'il avait voulu retirer
 ma sœur des engagements où elle était dans le monde, »
@@ -978,7 +973,7 @@ avez dit
 engagé ne laissaient pas de lui donner quelque crainte
 qu'il ne s'y trouvât du péril; mais comme il ne pouvait
 pas aussi, en conscience, refuser le secours que des personnes lui demandaient, il avait trouvé un remède
-cela. Il prenait dans les occasions une ceinture de fer
+à cela. Il prenait dans les occasions une ceinture de fer
 
 [p. 34] pleine de pointes, il la mettait à nu sur sa chair, et
 lorsqu'il lui venait quelque pensée de vanité, ou qu'il
@@ -988,7 +983,7 @@ redoubler la violence des piqûres, et se faisait ainsi souvenir lui-même de so
 si utile qu'il la conserva jusqu'à la mort; et même,dans
 les derniers temps de sa vie, où il était dans des douleurs continuelles, parce qu'il ne pouvait écrire ni lire,
 il était contraint de demeurer sans rien faire et de
-s'aller promener; il était dansune continuelle crainte que
+s'aller promener; il était dans une continuelle crainte que
 ce manque d'occupation ne le détournât de ses vues.
 Nous n'avons su toutes ces choses qu'après sa mort, et
 par une personne de très grande vertu qui avait beaucoup de confiance en lui, à qui il avait été obligé de le
@@ -1000,8 +995,8 @@ Cela semblerait donner quelque apparence à vos
 généralités. Mais nous distinguerons.
 
 « Voilà comme il a passé cinq ans de sa vie, depuis
-rectifie que: il fallait dire seulement quatre ans de sa
-vie, depuis trente et un ans jusqu'à trente-cinq — travaillant sans cesse pour Dieu, pour le prochaïn, et
+trente ans jusqu'à trente-cinq, — ici M. Ernest Havet rectifie que: il fallait dire seulement quatre ans de sa
+vie, depuis trente et un ans jusqu'à trente-cinq — travaillant sans cesse pour Dieu, pour le prochain, et
 pour lui-même, en tâchant de se perfectionner de plus
 en plus, et on pourrait dire, en quelque façon, que c'est
 
@@ -1026,11 +1021,11 @@ voir quasi personne. Mais si elles l'empêchèrent de
 servir le public et les particuliers, elles ne furent point
 inutiles pour lui-même, et ils les a souffertes avec tant
 de paix et tant de patience, qu'il y a sujet de croire que
-Dieu a voulu achever parlà de le rendre tel qu'il le voulait pour paraître devant lui: car, durant cette longue
+Dieu a voulu achever parla de le rendre tel qu'il le voulait pour paraître devant lui: car, durant cette longue
 maladie, il s'est jamais détourné de ses vues, ayant
 
 toujours dans l'esprit ces deux grandes maximes, de
-renoncer à tout plaisir et à toute superfluité. les pratiquait dans le plus fort de son mal avec une vigilance
+renoncer à tout plaisir et à toute superfluité. Il les pratiquait dans le plus fort de son mal avec une vigilance
 continuelle sur ses sens, leur refusant absolument tout
 ce qui leur était agréable
 [p. 36] — Ne croyez pas, citoyen, que cela favorise beaucoup
@@ -1097,7 +1092,7 @@ chez lui à cause de mes enfants. Cela l'obligea à penser
 de se séparer de ce malade, mais comme il craignait
 qu'il ne fût en danger si on le transportait en cet état
 hors de sa maison, il aima mieux en sortir lui-même,
-quoiqu'il fat déjà fort mal, disant: Il y a moins de
+quoiqu'il fût déjà fort mal, disant: Il y a moins de
 danger pour moi dans ce changement de demeure: c'est
 pourquoi il faut que ce soit moi qui quitte. Ainsi il
 sortit de sa maison le 29 juin, pour venir chez nous, —
@@ -1105,7 +1100,7 @@ ici M. Havet nous renseigne: Rue Neuve-Saint-Étienne,
 — rue que nous nommons rue Rollin et rue de Navarre
 — maison qui porte aujourd'hui le numéro 22. Pascal
 demeurait hors et près la porte Saint-Michel — et il
-rentra jamais; car, trois jours après, il commença d'être
+n'y rentra jamais; car, trois jours après, il commença d'être
 attaqué d'une colique très violente qui lui ôtait absolument le sommeil. Mais comme il avait une grande
 force d'esprit et un grand courage, il endurait ses douleurs avec une patience admirable. Il ne laissait pas
 de se lever tous les jours et de prendre lui-même ses
@@ -1117,7 +1112,7 @@ se servant même de ces mots: Il n'y a pas la moindre
 ombre de danger. Nonobstant ce discours, voyant que
 la continuation de ses douleurs et de ses grandes veilles
 l'affaiblissait, dès le quatrième jour de sa colique, et
-avant même que d'être alité, ilenvoya quérir M. le curé,
+avant même que d'être alité, il envoya quérir M. le curé,
 et se confessa. Cela fit bruit parmi ses amis, et en
 obligea quelques-uns de le venir voir, tout épouvantés
 d'appréhension. Les médecins même en furent si surpris
@@ -1133,11 +1128,11 @@ rien, de peur d'effrayer le monde, parce que les médecins assuraient toujours q
 maladie; et, en effet, il eut quelque diminution en ses
 douleurs, en sorte qu'il se levait quelquefois dans sa
 chambre. Elles ne le quittèrent jamais néanmoins tout
-à fait, et même elles revenaient quelquefois, et il maigrissait aussi beaucoup, ce qui n'effrayaitpas beaucoup
-les médecins: mais, quoi qu'ils pussent dire, il dit toujours qu'il était en danger, et ne manqua pas dese confesser toutes les fois que M. le curé le venait voir. »
+à fait, et même elles revenaient quelquefois, et il maigrissait aussi beaucoup, ce qui n'effrayait pas beaucoup
+les médecins: mais, quoi qu'ils pussent dire, il dit toujours qu'il était en danger, et ne manqua pas de se confesser toutes les fois que M. le curé le venait voir. »
 
-[p. 40] La fin du paragraphe est de la pauvreté. -
-Il joignait à cette ardente charité pendant sa maladie une patience si admirable, qu'ilédifiait et surprenait
+[p. 40] La fin du paragraphe est de la pauvreté.
+Il joignait à cette ardente charité pendant sa maladie une patience si admirable, qu'il édifiait et surprenait
 toutes les personnes qui étaient autour de lui, et üil
 
 disait à ceux qui témoignaient avoir de la peine de
@@ -1146,7 +1141,7 @@ qu'il appréhendait même de guérir; et quand on lui demandait la raison, il di
 dangers de la santé et les avantages de la maladie.
 Il disait encore au plus fort de ses douleurs, quand on
 
-s'afiligeait de les lui voir souffrir: Ne me plaignez
+s'affligeait de les lui voir souffrir: Ne me plaignez
 point; la maladie est l'état naturel des chrétiens, parce
 qu'on est par là comme on devrait toujours être, dans
 la souffrance des maux, dans la privation de tous les
@@ -1158,13 +1153,13 @@ continuelle de la mort. N'est-ce pas ainsi que les
 chrétiens devraient passer la vie? Et n'est-ce pas un
 grand bonheur quand on se trouve par nécessité dans
 l'état où l'on est obligé d'être, et qu'on n'a autre chose
-à faire qu'à se soumettre humblementet paisiblement?
+à faire qu'à se soumettre humblement et paisiblement?
 
-. C'est pourquoi je ne demande autre chose que de
+C'est pourquoi je ne demande autre chose que de
 
 prier Dieu qu'il me fasse cette grâce. Voilà dans quel
 esprit il endurait tous ses maux. » Il souhaitait beaucoup de communier; mais les médecins s'y opposaient, disant qu'il ne le pouvait faire
-jeun, à moins que de le faire la nuit, ce qu'il ne trouvait
+à jeun, à moins que de le faire la nuit, ce qu'il ne trouvait
 pas à propos de faire sans nécessité, et que pour communier en viatique il fallait être en danger de mort; ce
 qui ne se trouvant pas en lui, ils ne pouvaient pas lui
 
@@ -1177,11 +1172,11 @@ tête; et quoique les médecins ne s'étonnassent pas de
 cela et qu'ils assurassent que ce n'était que la vapeur des
 eaux, — ici M. Havet ose remarquer qu'il ne sait si ces
 mots expriment une idée bien nette, de même que ceux
-qu'on trouve plus bas, ne luirestant plus qu'une vapeur
+qu'on trouve plus bas, ne lui restant plus qu'une vapeur
 d'eau — il ne laissa pas de se confesser, et il demanda
 avec des instances incroyables qu'on le fit communier,
 et qu'au nom de Dieu on trouvât moyen de remédier
-tous les inconvénients qu'on lui avait allégués jusqu'alors; et il pressa tant pour cela, qu'une personne qui se
+à tous les inconvénients qu'on lui avait allégués jusqu'alors; et il pressa tant pour cela, qu'une personne qui se
 trouva présente lui reprocha qu'il avait de l'inquiétude,
 et qu'il devait se rendre au sentiment de ses amis; qu'il
 se portait mieux, et qu'il n'avait presque plus de colique;
@@ -1201,7 +1196,7 @@ de la charité; je le passerais, comme j'ai passé le
 témoignage où madame Perier nous indiquait pourquoi
 Pascal n'est pas devenu socialiste, je le passerais si la
 pauvreté n'y était liée indissolublement à la maladie et
-à la souffrance: LME
+à la souffrance:
 et pour cela j'ai pensé d'avoir céans un pauvre malade à qui on rende les mêmes services comme à moi,
 qu'on prenne une garde exprès, et enfin qu'il n'y ait
 aucune différence de lui à moi, afin que j'aie cette
@@ -1221,14 +1216,13 @@ mais qu'il lui donnerait, aussitôt qu'il serait guéri, un
 
 moyen d'exercer la charité, en se chargeant d'un vieux
 homme dont il prendrait soin le reste de sa vie: car
-le curé ne doutait pas alors qu'il ne dût guérir. » Comme il vit qu'il ne pouvait pas avoir un pauvre
+M. le curé ne doutait pas alors qu'il ne dût guérir. » Comme il vit qu'il ne pouvait pas avoir un pauvre
 en sa maison avec lui, il me pria donc de lui faire cette
-grâce de le faire porter aux Incurables, parce qu'ilavait
+grâce de le faire porter aux Incurables, parce qu'il avait
 grand désir de mourir en la compagnie des pauvres. Je
 lui dis que les médecins ne trouvaient pas à propos de
 le transporter en l'état où il était, ce qui le fâcha [p. 43] beaucoup'; il me fit promettre que, s'il avait un peu de relâche, je lui donnerais cette satisfaction. » Cependant cette douleur de tête augmentant, il la
-souffrait toujours comme tous les autres maux, c'est-à-
-dire sans se plaindre; et une fois, dans le plus fort de
+souffrait toujours comme tous les autres maux, c'est-à-dire sans se plaindre; et une fois, dans le plus fort de
 sa douleur, le dix-septième d'août, il me pria de faire
 faire une consultation; mais il entra en même temps en
 scrupule, et me dit: Je crains qu'il n'y ait trop de recherche dans cette demande. Je ne laissai pourtant pas
@@ -1255,7 +1249,7 @@ comme M. le curé approcha pour lui donner la
 [p. 44] munion, il fit un effort, et il se leva seul à moitié,
 pour le recevoir avec plus de respect; et M. le curé
 
-l'ayant interrogé, suivant la coutume, surles principaux
+l'ayant interrogé, suivant la coutume, sur les principaux
 
 mystères de la foi, il répondit distinctement: Oui, monsieur, je crois tout cela de tout mon cœur. Ensuite il
 reçut le saint viatique et l'extrême-onction avec des sentiments si tendres, qu'il en versait des larmes. Il répondit à tout, remercia M. le curé; et lorsqu'il le bénit avec le saint ciboire, il dit: Que Dieu ne m'abandonne jamais! Ce qui fut comme ses dernières paroles;

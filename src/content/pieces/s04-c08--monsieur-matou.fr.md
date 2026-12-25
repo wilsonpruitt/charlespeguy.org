@@ -15,7 +15,7 @@ dans le comm
 De avec les bons souhaits des cahiers
 REPRe SE, pour cette nouvelle année de travail;
 
-}ÉEPNER Pour nos petits +.
+}ÉEPNER Pour nos petits
 Pour nos petites
 Pour Marianne Mayer
 
@@ -48,7 +48,7 @@ au cœur. —
 
 Ce raisonnement est admirable, murmurent
 les draps, les serviettes et les essuie-mains. Et la
-vieille armoirenormandeestflattée qu'on l'approuve.
+vieille armoire normande est flattée qu'on l'approuve.
 Car elle met sa gloire à faire de bons raisonnements.
 
 Mais monsieur Matou n'écoute jamais les raisonnements de l'armoire normande. Il continue à salir
@@ -91,7 +91,7 @@ monsieur Matou ne suit jamais les bons conseils.
 juste, murmurent les draps, les serviettes et les
 essuie-mains. Et, dans son coin, un vieux tablier de
 
-— C'estsûr qu'il ne suit jamais les bons conseils.
+cuisine ajoute en maugréant: — C'est sûr qu'il ne suit jamais les bons conseils.
 L'autre fois, madame l'armoire, la porte de votre
 Seigneurie bâillait un peu: que fait monsieur
 Matou? Monsieur Matou, qui est une manière
@@ -116,7 +116,7 @@ d'essuie-mains. Et pourquoi cet affreux sabbat?
 Mais pour se faire ouvrir la porte.
 
 — Ce tablier est un bavard incorrigible, pense
-l'armoire normande: ilprend toujours la parole sans
+l'armoire normande: il prend toujours la parole sans
 permission et la garde des demi-journées. Et puis
 toujours il raconte, et jamais il ne raisonne. Certes,
 sa place n'est pas chez moi, mais à la cuisine ou dans
@@ -168,8 +168,7 @@ y a là également des ciseaux qui ne sont pas contents non plus.
 — Que ne pouvons-nous lui piquer le ventre!
 murmurent les aiguilles.
 
-— Que n'est-ce possible de lui couper les mous- (
-taches! murmurent les ciseaux.
+— Que n'est-ce possible de lui couper les moustaches! murmurent les ciseaux.
 
 Et tout aussitôt:
 
@@ -195,7 +194,7 @@ couleur d'anémone vers la lucarne qui bâille audessus de l'escalier, et de ses
 
 [p. 20] le troupeau des nuages se mouvoir dans le ciel. La
 brise du dehors entre et joue parmi les poils de son
-beau gilet blanc et de ses beaux pantalons blanes à
+beau gilet blanc et de ses beaux pantalons blancs à
 la turque. Il attend qu'on vienne l'admirer.
 
 Mais il ne vient personne, sauf la brise du dehors.
@@ -211,7 +210,7 @@ patte griffue, il se gratte impatiemment la tête et,
 de temps en temps, il fait pchtt!!! pchtt!!! Car
 monsieur Matou a les oreilles fort sensibles.
 
-Cependant la table à ouvrage, qui est un peu boîiteuse, — c'est une vieille table à ouvrage: elle a
+Cependant la table à ouvrage, qui est un peu boiteuse, — c'est une vieille table à ouvrage: elle a
 souvent déménagé; avant d'habiter en province,
 elle a longtemps habité Paris, — la table, ébranlée
 par les secousses de monsieur Matou, bat une
@@ -232,7 +231,7 @@ Les aiguilles en ont, du caractère: elles ont même
 un caractère pointu,
 
 — Vous manquez tout à fait de dignité, ajoutent
-les ciseaux. Pourquoi ne pas faire choir votre couverele sur le dos de cet insolent?
+les ciseaux. Pourquoi ne pas faire choir votre couvercle sur le dos de cet insolent?
 
 Les paroles des ciseaux sont toujours tranchantes.
 
@@ -242,7 +241,7 @@ sont nouées. Ne croyez pas que j'aie toujours été
 aussi impotente: moi aussi j'ai eu ma jeunesse.
 
 — Bon, bon, interrompent les ciseaux. Vous
-n'allez pas nous raconter une fois de plus vos aventures. Que de fois déjà nous avons baillé en les
+n'allez pas nous raconter une fois de plus vos aventures. Que de fois déjà nous avons bâillé en les
 écoutant !
 
 Les ciseaux parlent pour eux, car les aiguilles ne
@@ -259,7 +258,7 @@ s'élargissent et se dressent royalement; ses pattes
 antérieures s'allongènt bien devant lui; son nez et
 son regard sont bien dans la ligne de son dos.
 
-Or, le regard de monsieur Maiou fixe quelque
+Or, le regard de monsieur Matou fixe quelque
 chose qu'on a laissé traîner sur la console empire.
 
 Et ce quelque chose est un gros peloton de laine
@@ -354,7 +353,7 @@ et qu'il m'observe. Eh, messieurs les crochets, de
 grâce, protégez-moi contre ce personnage poilu et
 moustachu.
 
-Or, les deux crochets en boïs sont deux lourdauds
+Or, les deux crochets en bois sont deux lourdauds
 qui n'ont point l'âme chevaleresque. Ils n'ont même
 d'autre vie que la vie des Doigts agiles et spirituels,
 quand les Doigts tricotent. Mais ils ne sont point
@@ -373,7 +372,7 @@ quelque chose? grincent les ciseaux. )
 — Les crochets en bois, donc! ajoutent les
 aiguilles, de leur voix menue et pointue.
 
-Car les aïguilles et les ciseaux, comme tous les
+Car les aiguilles et les ciseaux, comme tous les
 gens d'esprit militaire, ont des préjugés aristocratiques.
 
 Cependant monsieur Matou, assis entre ses deux
@@ -387,7 +386,7 @@ monsieur Matou met son petit nez couleur d'anémone dans les fourrures de son co
 
 Après deux minutes d'observation, il plie le genou
 
-: droit, en sorte qu'une des petites semelles arrondies
+droit, en sorte qu'une des petites semelles arrondies
 et griffues vient frôler son ventre, puis, avec lenteur
 et prudence, il ramène en avant la petite semelle
 arrondie et griffue jusqu'à ce qu'elle ait touché le
@@ -414,7 +413,7 @@ monsieur Matou, cela signifie que le peloton de:
 laine est un être malicieux qui veut prendre part
 aux jeux ordinaires de monsieur Matou. Et pourquoi veut-il prendre part aux jeux ordinaires de
 monsieur Matou, sinon pour gagner toutes les
-parties? C'est ce que monsieur Matou ne soufirira
+parties? C'est ce que monsieur Matou ne souffrira pas.
 
 Monsieur Matou est fort de cette erreur et, persuadé que mieux vaut ne pas se laisser surprendre
 par une manœuvre perfide du gros peloton de laine,
@@ -443,10 +442,10 @@ semelles antérieures au bord du marbre de la console empire, met entre elles de
 d'anémone, érige majestueusement ses reins en
 forme de montagne. Va-t-il sauter?
 
-Cuip, cuip, cuip.— C'est un jeune moïneau qui
-sautille sur le toit, près de la lucarne entrebäillée,
+Cuip, cuip, cuip.— C'est un jeune moineau qui
+sautille sur le toit, près de la lucarne entrebâillée,
 tout en fredonnant une petite chanson légère qu'on
-lui a sans doute apprise à l'école des Moiïneaux.
+lui a sans doute apprise à l'école des Moineaux.
 
 Monsieur Matou a repris brusquement une position horizontale. Ses pantalons blancs à la turque
 se tendent comme s'ils voulaient devenir des pantalons à l'anglaise; le panache de sa queue bat
@@ -491,7 +490,7 @@ de soutenir mes coudes lorsque je regarde venir la
 grosse branche d'acacia.
 
 Sans doute la gouttière reçoit volontiers les eaux,
-et la tablette recoit volontiers mes coudes. Mais
+et la tablette reçoit volontiers mes coudes. Mais
 
 [p. 31] chacune d'elles exerce une autre fonction, infiniment plus noble. Car la gouttière est la promenade
 favorite de monsieur Matou, quand monsieur
@@ -507,7 +506,7 @@ Ce matin, monsieur Matou s'est assis sur la tablette, a mis son museau dans les 
 gilet blanc pour mâchonner un coin de l'épiderme
 rose que protège le gilet, puis a constaté qu'au jardin ne se produisait aucun événement curieux.
 Alors il s'est retourné vers la chambre où règnent
-une bibliothèque, une table et des chaises. ILa vu,
+une bibliothèque, une table et des chaises. Il a vu,
 ouverte sur la table, la Grammaire comparée de
 l'anglais et de l'allemand, et il s'est rappelé que
 cette grammaire est une personne exigeante et
@@ -567,7 +566,7 @@ croches, les doubles croches et les triples croches.
 Et comme la voix de chacune diffère de la voix des
 autres par le son et par le ton — notez bien qu'elles
 crient toutes à la fois sur toute l'étendue des deux
-pages, — il est fortavantageux pour monsieur Matou
+pages, — il est fort avantageux pour monsieur Matou
 et pour les gens du logis que toutes ces voix soient
 infiniment discrètes et lointaines, car si elles se
 déchaïînaient dans des tuyaux de cuivre et sur des
@@ -595,7 +594,7 @@ aux lois éternelles de l'harmonie.
 — Ce monsieur Matou est un ignorant et grossier personnage, déclare la Grammaire comparée.
 Son esprit est obscur et plein de détestables erreurs.
 Voyez comme il méprise les Arts. Croyez qu'il ne
-méprise pas moins les sciences en général et la linguistique en particulier. Maiïntes fois j'ai dû subir
+méprise pas moins les sciences en général et la linguistique en particulier. Maintes fois j'ai dû subir
 le contact de sa robe de poils, le frottement de ses
 semelles arrondies et griffues et les attouchements
 de son nez pâle. Vainement je lui ai fait observer
@@ -603,11 +602,11 @@ de son nez pâle. Vainement je lui ai fait observer
 [p. 35] que j'étais une grammaire savante, bien renseignée,
 bien documentée, purgée des rêveries étymologiques qui sévissaient dans les anciennes grammaires, exacte en mes définitions et méthodique en
 mes divisions, informée enfin des découvertes grammaticales qui se firent tout dernièrement dans les
-écouté et j'ai dû souffrir qu'il éraillât les endroits
+Universités allemandes. Monsieur Matou n'a rien écouté et j'ai dû souffrir qu'il éraillât les endroits
 de mes feuillets où se montrent le mieux mon esprit
 critique et mon perpétuel souci d'exactitude.
 
-Ainsi done se plaint la Grammaire comparée de
+Ainsi donc se plaint la Grammaire comparée de
 l'anglais et de l'allemand et nous prendrons part
 à son chagrin, bien qu'elle soit une personne exigeante et bourrue, parce que nous devons défendre
 la cause de la science et de la civilisation contre
@@ -618,7 +617,7 @@ croches, les doubles croches et les triples croches
 de monsieur Richard Wagner, poète et musicien
 allemand? Il examine avec attention une grosse
 mouche bleuâtre qui tournoie en bourdonnant audessus des livres, des cahiers et des manuscrits.
-Aussi ne saurais-je peindre l'indignation des eroches, des doubles croches et des triples croches:
+Aussi ne saurais-je peindre l'indignation des croches, des doubles croches et des triples croches:
 leur clameur est de moins en moins conforme aux
 lois éternelles de l'harmonie. Et c'est en vain que
 
@@ -634,7 +633,7 @@ Cependant la mouche bleue est partie. Monsieur
 Matou a-t-il l'intention de se concilier les croches,
 les doubles croches et les triples croches? Veut-il
 pénétrer les secrets de l'Art wagnérien? Mystère.
-Ce qu'il y a de sûr c'est qu'il a baïssé vers les gentilles taches noires aux formes elliptiques son petit
+Ce qu'il y a de sûr c'est qu'il a baissé vers les gentilles taches noires aux formes elliptiques son petit
 nez couleur d'anémone, et qu'il s'occupe à ràper
 consciencieusement les deux pages avec sa petite
 langue rose qui gratte en léchant,.
@@ -642,7 +641,7 @@ langue rose qui gratte en léchant,.
 Après tout, comme dit Noémi avec beaucoup
 de sagesse, chacun a sa façon de Lire la musique.
 
-: [p. 37] Le Dictionnaire grec entretient la Grammaire
+[p. 37] Le Dictionnaire grec entretient la Grammaire
 comparée de l'anglais et de l'allemand. L'entretien roule sur la civilisation dite mycénienne. Le
 Dictionnaire grec, fort bien renseigné par certaines
 Revues de son entourage, parle des petites dames
@@ -656,10 +655,10 @@ de quatre mille ans, elles portent déjà des robes
 Mais ces frivolités sont d'intérêt médiocre au prix
 des tablettes en terre cuite dont vous m'entretintes
 hier, lesquelles sont couvertes d'inscriptions qu'on
-n'a pas encore déchiffrer.
+n'a pas encore su déchiffrer.
 
 Et la causerie, pleine de gentillesse et d'érudition,
-continuer entre le Dictionnaire grec et la Grammaire comparée de l'anglais et de l'allemand,
+va continuer entre le Dictionnaire grec et la Grammaire comparée de l'anglais et de l'allemand,
 lorsque apparaît soudain monsieur Matou, dont il
 est superflu d'aflirmer l'indifférence en matière de
 
@@ -684,14 +683,14 @@ la fenêtre. Il se nomme araucaria. Il est gracile et
 maladif. Ses zones de verdure grisonnante tendent
 à choir vers le sol; beaucoup de ses griffes d'émeraude se sont desséchées et ratatinées: car nos
 pays sont de glace pour cet exilé dont les frères
-baïgnent, drus et robustes, là-bas, parmi la pénombre moite et chaude des forêts équatoriales.
+baignent, drus et robustes, là-bas, parmi la pénombre moite et chaude des forêts équatoriales.
 
 Personne au logis n'aime l'araucaria sauf monsieur Matou. En quoi monsieur Matou montre qu'il
 n'est pas tout à fait impitoyable, car l'araucaria est
 
 [p. 39] un pauvre arbuste étiolé, souffreteux et débile.
 Monsieur Matou, de sa petite langue rose qui gratte
-en léchant, râpe souvent la tige rêche et grisätre de
+en léchant, râpe souvent la tige rêche et grisâtre de
 l'arbuste; il promène volontiers son petit nez couleur d'anémone sur les griffes desséchées et ratatinées. Et les griffes reconnaissantes picotent fort
 agréablement le petit nez couleur d'anémone.
 
@@ -737,7 +736,7 @@ l'allemand est une personne exigeante et bourrue.
 Elle veut qu'on explique tous les faits par des causes
 naturelles, et elle parle un langage rude, lourd et
 
-3 germanique à tous ceux qui placent l'action des
+germanique à tous ceux qui placent l'action des
 dieux, des fées et des génies dans les phénomènes
 de la nature. En l'occurrence elle ne saurait souffrir
 le langage du Dictionnaire grec.
@@ -769,13 +768,13 @@ d'observations précises et pliée aux bonnes méthodes expérimentales, s'appli
 fait curieux, qui est l'admirable accord du vilain
 petit arbre avec monsieur Matou. Et ce fait curieux
 
-. lui suggère une explication rationnelle.
+lui suggère une explication rationnelle.
 
-— L''attrait [p. 42] qu'exerce le vilain petit arbre sur
+[p. 42] attrait qu'exerce le vilain petit arbre sur
 monsieur Matou n'a rien de mystérieux. Les ancêtres lointains de monsieur Matou vivaient librement dans d'épaisses forêts; ils faisaient partie de
-ces épaisses forêts; ils se coulaïent et se vautraïent
+ces épaisses forêts; ils se coulaient et se vautraïent
 sous des végétaux enchevêtrés; ils se frottaient le
-dos et le nez aux lianes, aux rameaux griffus, poilus ou feuillus qui tombaïent d'aplomb ou s'inclinaient vers le sol; ils regardaient parfois vers la
+dos et le nez aux lianes, aux rameaux griffus, poilus ou feuillus qui tombaient d'aplomb ou s'inclinaient vers le sol; ils regardaient parfois vers la
 cime des arbres, parmi l'inextricable réseau des
 branches, voler ou bondir des êtres aériens. Et ces
 ancêtres eurent des enfants. Et ces enfants eurent
@@ -784,7 +783,7 @@ des végétaux qu'il est nécessaire et facile de manger
 ou de respirer. Et il y eut des générations de messieurs Matous qui sortirent des forêts. Mais, pas plus
 que de manger ou de respirer, ils n'oublièrent de
 se couler ou de se vautrer sous les buissons et les
-arbustes qu'ils rencontrèrent de de là. Car les
+arbustes qu'ils rencontrèrent de ci de là. Car les
 mouvements coutumiers des ancêtres se reproduisent d'eux-mêmes chez les descendants, sans que
 la cause ou la raison subsiste pour laquelle ces
 mouvements furent jadis exécutés. Et il y eut des
@@ -806,7 +805,7 @@ exigeante et bourrue.
 
 Quant au Dictionnaire grec, il pense qu'elle a
 peut-être raison. Mais il pense aussi qu'il est dommage que monsieur Matou ne soit pas pitoyable et
-que l'araucaria ne soit pas habité par une nympbhe.
+que l'araucaria ne soit pas habité par une nymphe.
 
 [p. 44] HISTOIRE DE MONSIEUR MOUTON
 
@@ -814,8 +813,8 @@ Devant la fenêtre de la salle à manger, sur une
 petite table vêtue d'un vieux tapis de laine aux
 teintes feuille morte, se tient en permanence une
 corbeille où s'entasse tout ce qu'il faut pour ravauder, repriser et coudre. À gauche de la corbeille
-gît un vieil étui à lunettes, à droite de la corbeiïlle
-sont empilés des Petit Parisien, des Matin et quelques numéros de la Reoue des Deux Mondes, périodique bi-mensuel.
+gît un vieil étui à lunettes, à droite de la corbeille
+sont empilés des Petit Parisien, des Matin et quelques numéros de la Revue des Deux Mondes, périodique bi-mensuel.
 
 De tous ces individus, le plus intéressant, quant
 aux mœurs et quant aux souvenirs, c'est incontestablement l'étui à lunettes. C'est un fort vieil étui,
@@ -872,8 +871,8 @@ Mouton! soupire l'étui à lunettes.
 
 — Bien l'ai-je connu, dit la corbeille: c'était un
 chat des plus respectables et qui faisait honneur
-la maison. Il n'était pas comme monsieur Maïou
-ridiculement orné d'üne grosse cravate en poils et
+à la maison. Il n'était pas comme monsieur Matou
+ridiculement orné d'Une grosse cravate en poils et
 d'un gros jabot également en poils, ce qui ne ressemble à rien et ce qui est impertinent dans nos
 pays. Monsieur Mouton portait un habit tout blanc,
 confortablement fourré, j'en conviens, mais sans
@@ -891,7 +890,7 @@ HISTOIRE DE MONSIEUR MOUTON
 jamais que le petit côté des choses, en sorte que vos
 discours n'évoquent d'ordinaire que des images
 
-- minuscules, insignifiantes et ratatinées. çà,
+minuscules, insignifiantes et ratatinées. Or çà,
 écoutez-moi, vous tous. On était alors à la campagne: la maison était grande et entourée d'un
 grand jardin. Parmi les êtres du logis, — tous gens
 respectueux de l'ordre public, pratiquant la plupart des vertus privées et gouvernés par des habitudes anciennes, — il y avait monsieur Fox et monsieur Mouton. Monsieur Fox aboyait beaucoup, ce
@@ -908,7 +907,7 @@ se content l'hiver à ma clarté, dans les chambres
 closes, quand dehors les arbres gémissent et que la
 pluie tapote les gouttières.
 
-— çà, fait observer la Repue des Deux
+— Or çà, fait observer la Repue des Deux
 Mondes, ne dites-vous pas que ce monsieur Mouton
 avait le génie du vol? Comment croire après cela
 qu'il ait été respectueux de l'ordre public et qu'il
@@ -919,7 +918,7 @@ lunettes, — car il n'aime pas les objections. Les vols
 commis par monsieur Mouton n'étaient point des
 vols ordinaires. D'abord, monsieur Mouton était
 
-merveilleusement adroiït pour ouvrir les portes des
+merveilleusement adroit pour ouvrir les portes des
 buffets, ayant exercé judicieusement ses pattes à en
 faire tourner la clef dans la serrure. Il usait aussi
 d'impayables ruses pour qu'on l'enfermât dans le
@@ -961,7 +960,7 @@ ronchonne la Repue des Deux Mondes.
 — Faut-il tout de même que le monde soit méchant pour dire des choses pareilles! gémit la corbeille. Monsieur Mouton un bandit! Lui si bien
 élevé, si complaisant et si respectable! Car vous
 
-- saurez, madame la pimbêche, — ceci, bien entendu,
+saurez, madame la pimbêche, — ceci, bien entendu,
 s'adresse à la Revue des Deux Mondes, — que monsieur Mouton, outre qu'il était fort soigneux de
 son habit blanc, avait pour un chacun les [p. 50] attentions les plus délicates. Ce n'est pas lui qui, par
 malice ou désœuvrement, eût jamais bousculé
@@ -1013,7 +1012,7 @@ s'est endormi d'un profond sommeil.
 [p. 52] J'ignore si la Grammaire comparée de l'anglais
 et de l'allemand, personne exigeante et bourrue
 
-. qui explique tout d'une façon rationnelle, saurait
+qui explique tout d'une façon rationnelle, saurait
 nous dire pourquoi monsieur Matou a l'instinct de
 la propriété; mais il est certain que monsieur
 Matou a l'instinct de la propriété. Cet instinct lui
@@ -1067,10 +1066,10 @@ qui n'admette, bon gré mal gré, messieurs les moineaux à jouir de ses domaine
 
 C'est ainsi qu'a dû penser notre ami le jeune
 moineau,— qui apprend des petites chansons légères
-à l'école des Moïineaux, — et beaucoup d'autres gens
+à l'école des Moineaux, — et beaucoup d'autres gens
 ont pensé comme lui. Tous les oiseaux ont pensé
 comme lui, et tous les insectes qui volent d'arbre
-en arbre ou qui promènent sur les feuilies leurs
+en arbre ou qui promènent sur les feuilles leurs
 jolies bonbonnières émaillées, et tous les germes et
 toutes les poussières végétales qu'apporte la brise
 pour mettre une vie embaumée, délicate et verte
@@ -1180,7 +1179,7 @@ ainsi à jouir des biens de monsieur Matou, monsieur
 Matou lent et solennel, grave comme la justice, impénétrable en ses desseins, apparaissait au seuil du
 vestibule. Et monsieur Matou, interminablement,
 contemplait le chat du dehors; et le chat du dehors,
-Mais c'était là, je vous assure, des contemplations
+interminablement, contemplait monsieur Matou. Mais c'était là, je vous assure, des contemplations
 terribles. Monsieur Matou avec des vivacités inattendues, détendait le panache de sa queue successivement vers les quatre points cardinaux. Le chat du
 dehors, avec sa mâchoire effilée, faisait le bruit
 d'une scie qui s'insinue dans une pierre de taille.
@@ -1223,7 +1222,7 @@ de la linguistique, de la biologie et de la méthodologie, s'ensuit-il qu'on est
 barbare ?
 
 Comment monsieur Matou n'aurait-il pas acquis
-des connaïissances utiles ou même superflues, lui
+des connaissances utiles ou même superflues, lui
 qui a le goût et la patience d'observer? Car vous
 saurez que monsieur Matou est très observateur.
 Et ses observations portent également sur les
@@ -1300,13 +1299,13 @@ Les murs ne songent qu'à garder et à être gardés.
 notre ami le jeune moineau, sur les deux ou trois
 fausses notes de sa voix qui crisse et qui grésille.
 
-Jeu très grave et très immobile, coupé d'étonnemenis et enveloppé de rêveries. Où finit le jeu d'une
+Jeu très grave et très immobile, coupé d'étonnements et enveloppé de rêveries. Où finit le jeu d'une
 âme qui s'amuse à sentir et où commence l'examen
 curieux des choses pour leur vérité ou pour leur
 beauté ? —
 
 Enfin, que fait monsieur Matou sur ce mur à
-l'âme égoïste et glacée? murmurenit les brins d'herbe
+l'âme égoïste et glacée? murmurent les brins d'herbe
 et les petites plantes du jardin.
 
 — Voilà, crisse notre ami le jeune moineau,
@@ -1349,7 +1348,7 @@ au bord de ce monde plein de mystère et d'effroi.
 
 [p. 65] Sous son petit nez couleur d'anémone, se meuvent
 des gens, des chiens, des véhicules. Vers lui montent
-les rumeurs de la rue, et desenvirons proches et des
+les rumeurs de la rue, et des environs proches et des
 environs lointains. Et tout cela le charme ou
 l'avertit.
 
@@ -1376,7 +1375,7 @@ robe de chambre de la dame chez qui monsieur
 Matou exerce les fonctions de chat. Il aime le sommeil et la rêverie. Il aime le commerce des plantes
 et des pots de fleurs. Il aime la propriété, les privilèges qu'elle confère, les luttes qu'il faut soutenir
 pour la garder intacte. Il aime l'observation par où
-s'acquièrent les connaissances utiles et même superfÎlues. Vous verrez qu'il aime d'autres choses encore,
+s'acquièrent les connaissances utiles et même superflues. Vous verrez qu'il aime d'autres choses encore,
 notamment le poisson et les bains de pieds.
 
 Mais il fut un temps où toutes ces sortes de nonchalance et d'activité ne suffisaient pas, celles-là à
@@ -1386,7 +1385,7 @@ murs.
 
 Monsieur Matou commença par de courtes expéditions. Ils'en fut chez le marchand de vins en gros,
 vers les écuries, les caves et le grenier à foin.
-vivaient des chats qui, je pense vous l'avoir déjà
+Là vivaient des chats qui, je pense vous l'avoir déjà
 dit, n'avaient ni l'élégance du costume, ni la politesse des mœurs. Parmi eux sévissait même un certain chat jaune de fort mauvaise mine, et selon
 moi, ce chat jaune était capable de tout, hors le
 bien.
@@ -1491,7 +1490,7 @@ introduirait dans cette honorable cour et dans cet
 [p. 71] honorable logis la mauvaise tenue, les mauvaises
 manières et le mauvais esprit des chats du dehors.
 
-Les orangers en tiennent pour le decorum, pour
+Les orangers en tiennent pour le décorum, pour
 les façons exquises et pour la morale des gens bien
 rentés, toutes choses qu'il ne faut pas demander
 aux chats du dehors.
@@ -1516,7 +1515,7 @@ Cependant, Louis allait de porte en porte interroger les voisins. N'avaient-ils 
 Matou? Et à ceux qui ne connaissaient pas monsieur
 Matou, Louis fournissait le signalement du voyageur. Mais ces démarches n'aboutirent à rien. Louis
 ne nous rapporta que les condoléances de trois voisines éminemment respectables: la femme du [p. 72] marchand de vins en gros, la blanchisseuse borgne et la
-sage-femme. Car ces trois dames aïmaient les animaux.
+sage-femme. Car ces trois dames aimaient les animaux.
 
 Et le deuil tomba sur nous, sur le logis, sur les
 choses familières qu'avait égayées la présence de
@@ -1550,7 +1549,7 @@ est pleine de héros obscurs.
 Or, ce héros obscur travaillait dans une maison
 voisine. Il oyait depuis des heures et des heures un
 chat miauler de façon lamentable sur le toit de
-cette maison. Il vint querir Louis. Louis parvint au
+cette maison. Il vint quérir Louis. Louis parvint au
 
 dit toit et nous en rapporta un chat effroyablement
 maigre et effroyablement noir qui, introduit dans
@@ -1578,7 +1577,6 @@ Ils parlèrent ainsi parce que leurs âmes végétales
 sont tellement faites à la vie contemplative et
 sédentaire qu'elles ne saisissent pas du tout la
 nécessité des déplacements.
--
 
 [p. 75] IL pleut ennuyeusement, d'une pluie dense et
 menue qui brouille les lointains. Voici que les maisons ne sont plus que des taches grises, les bonshommes des ombres grises, les arbres des silhouettes
@@ -1625,7 +1623,7 @@ singulière pour les bains de pieds et de museau,
 pour le poisson cru, pour les attouchements de
 l'atmosphère humide.
 
-La fontaine en grès, personne d'âge qui occupeun
+La fontaine en grès, personne d'âge qui occupe un
 coin de la cuisine, répand, à ce sujet, des propos
 intarissables. —
 
@@ -1637,13 +1635,13 @@ seaux approuvent cette opinion. Ces humbles
 agents de la salubrité domestique perdraient tout
 sentiment de leur importance, n'était les discrets
 hommages que leur rend monsieur Matou, soit que
-monsieur Matou effieure du bout griffu des pattes
+monsieur Matou effleure du bout griffu des pattes
 antérieures leur contenu liquide et incolore, soit
-qu'ilmire dans ce contenu ses yeux verts, ses oreilles
+qu'il mire dans ce contenu ses yeux verts, ses oreilles
 pointues et son petit nez couleur d'anémone. Les
 plus humbles agents de la salubrité publique mèneraient une vie charmante et noble si d'analogues
 hommages leur étaient ordinairement rendus.
-Autrefois c'était les seaux que préférait monsieur Matou. Tout deboutsur les pattes postérieures,
+Autrefois c'était les seaux que préférait monsieur Matou. Tout debout sur les pattes postérieures,
 appuyant celles de devant sur le bord du seau privilégié, il frôlait de son petit nez couleur d'anémone,
 caressait de sa petite langue rose qui gratte en
 léchant, la surface du contenu liquide et incolore.
@@ -1660,7 +1658,7 @@ d'âge, qui occupe un coin de la cuisine.
 
 Aux beaux jours, il la vient trouver, s'installe sur
 son couvercle: là il trône et préside aux agissements
-culinaires. Et cependant, la fraicheur du grès l'imprègne d'agréables sensations; le chant des eaux qui
+culinaires. Et cependant, la fraîcheur du grès l'imprègne d'agréables sensations; le chant des eaux qui
 coulent du robinet dans les carafes plaît à son âme
 musicale.
 
@@ -1679,7 +1677,7 @@ chassait à courre. Il bondissait sur une chaise, de
 cette chaise sur une petite table, et de cette petite
 table sur la tablette qui saillit en bas de ma fenêtre.
 
-monsieur Matou cherchait une position confortable et remarquable. IL ne la trouvait pas tout de
+Là monsieur Matou cherchait une position confortable et remarquable. IL ne la trouvait pas tout de
 suite. Pour se reposer de la fatigue que l'on gagne
 à chercher une position confortable et remarquable,
 il s'installait sur son derrière et me regardait me
@@ -1689,7 +1687,7 @@ Quand j'étais couché je lisais un peu et monsieur
 Matou me regardait lire. Il espérait de moi quelques
 bonnes paroles. Mais aussitôt que je levais le nez
 pour lui adresser ces quelques bonnes paroles, monsieur Matou se glissait derrière un des rideaux de
-mousseline, et jen'apercevais plus dans la pénombre,
+mousseline, et je n'apercevais plus dans la pénombre,
 à travers le réseau des fils ramagés, qu'une boule
 de poils ronde et immobile.
 
@@ -1717,11 +1715,11 @@ Subitement, monsieur Matou fit cette découverte
 admirable que rien n'était plus pittoresque, ni plus
 sûr, ni plus doux que de se vautrer sur le palier du
 premier étage, dans l'embrasure d'une porte close.
-Done monsieur Matou coucha durant quelques
+Donc monsieur Matou coucha durant quelques
 nuits sur le palier du premier étage dans l'embrasure de la porte close. En vain le marbre froid de
 
 [p. 81] la console lui offrait l'hospitalité. Monsieur Matou
-É attendit pour se coucher sur le marbre froid de la
+attendit pour se coucher sur le marbre froid de la
 console que les nuits fussent un peu moins chaudes.
 En agissant à contre-sens monsieur Matou dut se
 prouver à lui-même l'indépendance de son moi.
@@ -1731,7 +1729,7 @@ entrées au salon, c'est là qu'il établirait son gîte
 nocturne de façon presque définitive. Dans ce salon,
 à droite de la fenêtre, il y a une porte sur laquelle
 tombe une imposante portière en peluche rouge.
-coucher entre la porte et l'imposante portière en
+Or coucher entre la porte et l'imposante portière en
 peluche rouge, c'est un plaisir qui ne peut laisser
 dans une mémoire de chat que des souvenirs
 voluptueux et durables. Entre la porte et l'imposante
@@ -1743,7 +1741,7 @@ d'un rocher; il y fait silencieux comme au désert.
 Monsieur Matou ne connaît ni les forêts chaudes,
 ni les rochers, ni les déserts, et il n'a pas d'ennemis
 dangereux. Mais la sagesse des ancêtres parle
-toujours en lui. à
+toujours en lui.
 
 Monsieur Matou couche volontiers dans les
 armoires entrebäillées et dans les tables à ouvrage.
@@ -1767,7 +1765,7 @@ laine à tricoter, la cordelière qui pend à la robe de
 chambre de la dame chez laquelle il exerce les
 fonctions de chat. Quand je suis là, nous jouons
 
-. ensemble au pied de bœuf.
+ensemble au pied de bœuf.
 
 Monsieur Matou a beau jouer, jamais il ne rit.
 Est-ce qu'on joue pour rire? On joue pour attraper
@@ -1801,14 +1799,14 @@ Monsieur Matou aime qu'on s'intéresse à lui.
 Pour attirer l'attention il gémit hors de propos,
 galope dans l'escalier, se couche sur le dos les
 quatre pieds en l'air, ou bien encore, vautré sur le
-flane, l'épine dorsale bien cintrée, il intercale son
+flanc, l'épine dorsale bien cintrée, il intercale son
 museau couleur d'anémone entre ses deux pattes
 postérieures. Toutes positions pleines d'art et de
 
 recherche, méditées et exécutées pour l'amusement
 et l'ébahissement des spectateurs.
 
-On fait cercle autour de monsieur Matou. Onrit.
+On fait cercle autour de monsieur Matou.
 On dit: ce chat est un poseur, ou bien: il n'est
 vraiment pas ordinaire, ou bien: monsieur Matou,
 vous êtes tout bonnement grotesque.
@@ -1888,14 +1886,14 @@ jardin. Nous n'avons pas la jouissance de ce jardin
 qui dépend d'une lourde, spacieuse et sinistre
 masure aux formes de hangar. Les locataires de
 cette masure sont actuellement des Cubains, êtres
-apparemment d'espritsimple et de mœurs paisibles,
+apparemment d'esprit simple et de mœurs paisibles,
 qui jouent au croquet depuis neuf heures du matin
 jusqu'à la tombée de la nuit.
 
 Monsieur Matou n'aime pas le croquet. Le croquet
 amène dans le jardin que monsieur Matou considère comme sa propriété des dames en toilettes
 
-. [p. 87] claires, des messieurs bruns très moustachus, des
+[p. 87] claires, des messieurs bruns très moustachus, des
 enfants qui font des courses sans but et des gestes
 inutiles. Le croquet ne va pas sans boules de bois
 qui filent dans les allées ni sans le bruit sec des
@@ -1918,7 +1916,7 @@ mal.
 
 Parmi les choses bienfaisantes, le panier à provisions tient la place d'honneur. Ce panier à provisions joue dans la vie matinale de monsieur Matou
 un rôle fort important. Dès neuf heures, monsieur
-Maiou se poste auprès du panier vide. La présence
+Matou se poste auprès du panier vide. La présence
 de monsieur Matou rappelle au dit panier que l'heure
 s'approche d'aller aux provisions.
 
@@ -1955,7 +1953,7 @@ gouverne le panier.
 [p. 89] Bruxelles, premier novembre 1902
 
 Pourquoi ne vous écrirais-je pas? Vous m''envoyâtes bien jadis votre carte de visite au jour de
-lan. Sans doute ce n'était pas vous-même qui vous
+Tan. Sans doute ce n'était pas vous-même qui vous
 étiez fait faire des cartes de visite ni qui, ayant
 griffonné des phrases votives sur l'un de ces petits
 rectangles, me l'aviez fait tenir en temps voulu, pour
@@ -1981,7 +1979,7 @@ Or vous étiez un chat remarquable à plusieurs
 [p. 90] et fantasque, vous considériez d'un œil indulgent
 la conduite des actions humaines. Vous assistiez
 attentivement à la pratique de nos usages, au travail
-de nos habitudes. Votre curiosité courtoise et gentille nous flattait. Et bien que gentillesse et courtoisie soient d'ordinaire vertus acquises chezun chat
+de nos habitudes. Votre curiosité courtoise et gentille nous flattait. Et bien que gentillesse et courtoisie soient d'ordinaire vertus acquises chez un chat
 qu'on traite avec civilité, nous nous plaisions à
 vous reconnaître la volonté d'être aimable et la
 faculté de nous comprendre.
@@ -2014,9 +2012,9 @@ bien et de mal, de raison et de déraison, cette suite
 d'actions sans unité, ni lien ni fin, soient pour rebuter les lecteurs. Ils savent déjà ou sont en train
 d'apprendre combien la réalité est incohérente et que
 
-. c'est cette incohérence même qui lui vaut notre
+c'est cette incohérence même qui lui vaut notre
 curiosité. Si vous entendiez le langage humain, et
-pouviez déchiffrer noslivres, vous eussiez découvert
+pouviez déchiffrer nos livres, vous eussiez découvert
 dans les Mémoires de Jeanne Marguerite Delaunay,
 baronne de Staal(1684-1750) cette pensée admirable:
 Le vrai est comme il peut et n'a de mérite que d'être
@@ -2039,7 +2037,7 @@ la conscience leur était venue. Je l'ai fait sans préméditation, sans étude,
 longue date je connaissais leur langage.
 
 Que voulez-vous? Là où s'est dépensé l'effort de
-l'homme pour serviret pour plaire, onretrouve, pour
+l'homme pour servir et pour plaire, on retrouve, pour
 peu qu'on sache voir et réfléchir, de la pensée et de
 la vie. Les choses, comme les animaux, attendent les
 temps d'intelligence et de tolérance fraternelle.

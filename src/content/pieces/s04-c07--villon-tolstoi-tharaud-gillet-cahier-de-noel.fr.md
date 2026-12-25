@@ -13,14 +13,14 @@ paraissant vingt fois par an
 
 Cahier de Noël
 
-Dame des cieulx, regente terrienne,
+Dame des cieulx, régente terrienne,
 Emperiere des infernaux paluz,
 Que comprinse soye entre vos esleuz,
 Ce non obstant qu'oncques rien ne valuz.
 Les biens de vous, ma dame et ma maistresse,
-Sont trop plus grans que ne suis pecheresse,
+Sont trop plus grans que ne suis pécheresse,
 Sans lesquelz biens ame ne peut merir
-N'auoir les cieulx, n'en suis iungleresse.
+N'auoir les cieulx, le n'en suis iungleresse.
 En ceste foy vueil viure et mourir.
 A vostre Filz dictes que suis sienne;
 De luy soyent mes pechiez aboluz:
@@ -32,7 +32,7 @@ Combien qu'il eust au deable fait promesse.
 Ballade que Villon feit à la requeste de sa mère
 Preseruez moy, que ne face iamais ce,
 Vierge portant, sans rompure encourir,
-Le sacrement qu'on celebre à la messe.
+Le sacrement qu'on célèbre à la messe.
 En ceste foy vueil viure et mourir.
 
 Femme suis pourette et ancienne,
@@ -41,7 +41,7 @@ Paradis paint, où sont harpes et luz,
 Et ung enfer où dampnez sont boulluz:
 L'ung me fait paour, l'autre ioye et liesse.
 La ioye auoir me fay, haulte Deesse,
-À qui pecheurs doiuent tous recourir,
+À qui pécheurs doiuent tous recourir,
 Comblez de foy, sans fainte ne paresse.
 En ceste foy vueil viure et mourir.
 
@@ -51,7 +51,7 @@ Vous portastes, digne Vierge, princesse,
 Jesus regnant, qui n'a ne fin ne cesse.
 Le Tout-Puissant, prenant nostre foiblesse,
 Laissa les cieulx et nous vint secourir,
-Offrit à mort sa tres chiere ieunesse.
+Offrit à mort sa très chiere ieunesse.
 Nostre Seigneur tel est, tel le confesse,
 En ceste foy vueil viure et mourir.
 
@@ -73,11 +73,13 @@ Romain Rolland.
 
 PREMIÈRE LETTRE
 
+7 décembre 1901 A John Bellows
+
 Cher ami, j'ai reçu votre lettre et je voulais y
 répondre, mais j'ai été si faible depuis deux mois
 que je n'ai pu le faire. Ainsi, il faut excuser mon
 
-J'ai deux fois votre lettre et j'ai considéré la
+long silence. J'ai lu deux fois votre lettre et j'ai considéré la
 chose aussi bien que j'ai pu mais je n'ai pas réussi
 à résoudre la question d'une manière définitive. Il
 est possible que vous ayez raison, mais pas pour
@@ -130,6 +132,8 @@ TROISIÈME LETTRE
 
 (Tout récemment écrite à une proche parente)
 
+Chère S...
+
 J'ai été très heureux d'avoir une sérieuse conversation avec I... sur l'éducation des enfants. Lui et
 moi, nous sommes tombés tout à fait d'accord sur un
 point qui est seulement négatif, c'est que les enfants
@@ -146,12 +150,12 @@ apprendre quand il a de l'appétit pour ce qu'il
 
 étudie. Sans appétit, l'instruction est un mal, un
 
-mal terrible qui rend les gens mentalement infirmes. Pour l'amour du ciel, chère S..., si vous n'êtes À
+mal terrible qui rend les gens mentalement infirmes. Pour l'amour du ciel, chère S..., si vous n'êtes
 
 pas tout à fait de mon avis, soyez sûre que je ne
 vous écrirais pas à ce sujet, si ce n'était pas une:
 
-- affaire d'une aussi énorme importance. Surtout,
+affaire d'une aussi énorme importance. Surtout,
 croyez votre mari qui voit les choses tout à fait
 raisonnablement.
 
@@ -167,7 +171,7 @@ aucune part au travail? Je pense que la première
 condition d'une bonne éducation est que l'enfant
 sache que tout ce dont il se sert ne tombe pas du
 ciel tout fait, mais est produit par le labeur d'autres.
-gens. Comprendre que tout ce qui le faitvivre vient
+gens. Comprendre que tout ce qui le fait vivre vient
 du travail d'autres gens qui ne le connaissent ni ne
 l'aiment, c'est trop pour un enfant, — Dieu veuille
 qu'il puisse le comprendre quand il sera grand! —
@@ -192,7 +196,7 @@ nettoient leurs souliers et leurs habits, mettent le
 couvert, etc.
 Croyez-moi, ces choses, bien qu'elles puissent
 paraître sans importance, sont cent fois plus importantes pour le bonheur de vos enfants que la connaissance du français ou de l'histoire, etc. Il est vrai
-qu'ici la principale difliculté se présente: les
+qu'ici la principale difficulté se présente: les
 enfants ne font volontiers que ce que font leurs
 parents; je vous en prie donc, faites ces choses.
 Cela servira à deux fins: il sera possible d'apprendre moins, puisque la journée sera remplie de la
@@ -242,7 +246,7 @@ sion n'a pas été chercher de l'eau et si on n'a pas
 lavé la vaisselle, on n'aura rien à boire. Surtout
 dans cette affaire, ne craignez pas le ridicule. Les
 neuf dixièmes de toutes les choses mauvaises dans
-le monde sont faites parce que ne pasles faire serait
+le monde sont faites parce que ne pas les faire serait
 tenu pour ridicule.
 
 M. Joseph Bédier avait indiqué à Tharaud ces contes
@@ -255,9 +259,8 @@ historien, tâcher de restituer le plus exactement possible, de restaurer en sa 
 exacte, le conte. On peut comme artiste, comme historien, conter le conte à son tour, librement, sous sa responsabilité d'artiste.
 
 Il y aurait bien une troisième méthode, qui serait
-d'obtenir la coincidence parfaite de la méthode de
-science et de la méthode d'art; c'est cette troisième mé- à
-thode que M. Bédier a pu tenir dans sa restitution de
+d'obtenir la coïncidence parfaite de la méthode de
+science et de la méthode d'art; c'est cette troisième méthode que M. Bédier a pu tenir dans sa restitution de
 Tristan et Iseut. À défaut de cette troisième méthode,
 les Tharaud ont opté pour la deuxième. Ils n'ont pas
 altéré la légende ancienne. Mais ils se sont réservé le
@@ -295,7 +298,6 @@ la douce dame sur toutes choses précieuse, entre
 toutes femmes élue, entre toutes bénie, la gloire
 du monde, la joie du ciel, le trésor de toute merci,
 
-la légende de la Vierge
 [p. 24] l'espérance de tout salut, la gemme, la fleur de lys
 et d'églantier, Notre Dame Sainte Marie. Il aurait
 voulu la voir, ne fût-ce qu'une fois, des yeux de son
@@ -359,7 +361,7 @@ joie et d'espoir:
 Mais vivement le moine couvrit de sa main son
 autre œil, et d'un seul regarda. Ce fut une éblouisla légende de la Vierge
 
-[p. 26] sante vision d'or, d'azur et de blanc, de vermillon
+[p. 26] santé vision d'or, d'azur et de blanc, de vermillon
 
 et de safran, où il distingua, au milieu d'archanges
 flamboyants, d'anges et de vierges musiciennes,
@@ -370,12 +372,12 @@ de mai, semée de toutes les planètes et les étoiles
 
 du ciel. Si clair était son visage que près de sa
 
-splendeur paraïîtrait noir un jour d'été.
+splendeur paraîtrait noir un jour d'été.
 CANONS
 
 La Vierge et son cortège passèrent devant l'œil
 
-: du moine ébloui comme une silencieuse tempête,
+du moine ébloui comme une silencieuse tempête,
 laissant dans son âme un tel regret qu'il fondit en
 larmes et s'écria:
 
@@ -413,7 +415,7 @@ vous êtes plus belle encore dans votre tristesse que
 dans votre gloire et votre joie.
 
 Notre Dame allait disparaître dans le lointain de
-la route, elie se retourna pour dire au moine en
+la route, elle se retourna pour dire au moine en
 extase : —
 
 Continue, beau doux ami, de jouir de la
@@ -432,7 +434,6 @@ ses yeux.
 voulu me rendre aveugle. Vous m'avez pris un de
 mes yeux et puis me l'avez rendu. Merci. Mais
 
-la légende de la Vierge
 [p. 28] volontiers j'aurais consenti à ne plus rien voir de
 ma vie et garder dans la nuit le souvenir de votre
 passage béni.
@@ -478,7 +479,7 @@ il eut réchauffé son cœur:
 Est-ce indiscrétion, beau sire, de vous demander où vous allez? dit la nonne. Votre bâton, vos
 coquilles et votre gourde annoncent un pèlerin.
 
-— Et pèlerin suis en vérité, répondit bumblement
+— Et pèlerin suis en vérité, répondit humblement
 le clerc.
 
 Pèlerin de quel saint, de quel tombeau
@@ -524,7 +525,7 @@ le regret de son pays.
 
 Au bout d'une semaine il songeait déjà au retour.
 De la nonnain ni de l'image ne se souvint...
-reprit dans sa main le bâton de voyage et se remit
+Il reprit dans sa main le bâton de voyage et se remit
 en marche, heureux d'être venu, plus heureux
 encore de partir: il s'arrêta, sous un arbre, au
 point où la route tourne et d'où pour la dernière
@@ -535,8 +536,6 @@ clair souvenir et pouvoir dire, dans son pays, à
 
 ceux qui lui demanderaient:
 — Dis-nous comment est la cité de Jérusalem?
-
-la légende de la Vierge
 
 [p. 34] Elle est ainsi et ainsi. Là est la maison de
 Pilate, là le saint tombeau, Et
@@ -560,7 +559,7 @@ Le clerc, à genoux, écoule, le front sur les cailloux,
 cette voix d'un ange invisible; il se frappe mainte
 fois la poitrine, se signe, s''émerveille et pleure puis
 se relève, l'âme très triste, revient en la cité de
-Jérusalem, où étant eniré, droit à la rue aux
+Jérusalem, où étant entré, droit à la rue aux
 images il s'en va, une rue bordée d'échoppes
 étincelantes d'or, d'argent, de sinople et d'azur.
 
@@ -593,7 +592,7 @@ qui porte sa roue dans ses bras.
 tient en laisse une étrange bête mi-tigre mi-serpent.
 
 Mais le clerc ne se laisse enjôler ni par les saints
-couleur d'aurote ni par les saintes couleur de ciel.
+couleur d'aurore ni par les saintes couleur de ciel.
 Il n'a d'yeux que pour les portraits de Notre Dame.
 Il voudrait les acheter tous: mais il a peu d'écus
 dans sa poche et tant d'images seraient lourdes à
@@ -605,7 +604,7 @@ peu d'or aux fleurons de la couronne; la vierge
 ‘tenait dans ses bras son divin fils. L'imagette
 représentait sur un fond rouge de soleil qui se
 couche dans une gloire, la douce mère de Dieu, les
-yeux clos, au pied d'un gibet. Le elere contemplait
+yeux clos, au pied d'un gibet. Le clerc contemplait
 les deux images tour à tour: il finit par se décider
 pour l'imagette plus petite, et moins fragile.
 
@@ -619,12 +618,12 @@ l'image, la paie et s'en va. Les maîtres fermaient
 déjà leurs boutiques.
 
 La route est longue de Jérusalem à l'ermitage de
-la nonnaïin. Beaucoup d'aventures arrivèrent au
+la nonnain. Beaucoup d'aventures arrivèrent au
 pèlerin, dont il ne serait pas sorti vivant sans le
 secours de l'image qu'il portait sous sa bure. Un
 lion furieux s'élançait sur lui: le moine mit la
 main sur l'image. Le lion s'approcha en rampant,
-lui baïsa les pieds, si docile, si privé qu'il le suivit
+lui baisa les pieds, si docile, si privé qu'il le suivit
 pendant des lieues comme un agneau. Des brigands l'assaillirent dans une gorge: le pèlerin fit
 une oraison à l'image: des hommes d'armes soudain apparurent, vêtus de cuirasses éclatantes, qui
 le tirèrent des mains des bandits.
@@ -632,7 +631,7 @@ le tirèrent des mains des bandits.
 La reconnaissance et l'intérêt attachèrent le
 moine à une tant précieuse image.
 
-Quand il passa devant la porte, la nonnaïn était
+Quand il passa devant la porte, la nonnain était
 sur le seuil. Le pèlerin continua son chemin, les
 yeux baissés comme s'il n'avait pas vu.
 
@@ -646,7 +645,7 @@ savoir s'il abandonnerait l'image cachée sous sa
 robe de bure aux mains de la nonnain. La dame
 allait et venait autour de lui, jetant des bûches dans
 le feu, posant du pain blanc et du vin sur la
-table. Le clerc boit et mange à sa faim. La nonnaïin
+table. Le clerc boit et mange à sa faim. La nonnain
 lui fait conter son voyage; elle ne se lasse pas de
 l'entendre: comment est le Saint Tombeau, comment la maison de Pilate, comment le beau mont
 des Oliviers? Comment les clous, comment la couronne d'épines, enfoncée sur la tête du roi de
@@ -663,7 +662,7 @@ qu'une bonne étoile luirait sur ma vie si je pouvais
 m'agenouiller devant le portrait de la belle Reine
 des cieux.
 
-— Ah! bonne dame, fait le clere en se frappant la
+— Ah! bonne dame, fait le clerc en se frappant la
 poitrine, seulement à cette minute, je me souviens
 de la promesse que je vous fis. Hélas! que n'en
 
@@ -681,11 +680,11 @@ l'image est bien cachée sous sa robe. Il lui tarde
 d'être sur la route. Il descend l'escalier, sans bruit.
 Dans le couloir il voit la porte de l'oratoire entrebâillée. Doucement, du doigt il la pousse: Personne. Il avance jusqu'à l'autel, s'agenouille et
 prie et s'accuse d'avoir menti à la nonne. Il demande pardon de son péché, se frappe la poitrine
-à grands coups, se signe maïinte et mainte fois,
+à grands coups, se signe mainte et mainte fois,
 mais il n'a pas le courage de réparer sa faute par
 une bonne franchise. En lui-même une voix lui
 ! crie: Va, laisse sur cet autel l'image de la mère de
-Dieu. A son réveil la nonnaïin la trouvera. Elle en
+Dieu. A son réveil la nonnain la trouvera. Elle en
 
 sera très joyeuse et très ébahie.
 
@@ -703,7 +702,7 @@ enterré vivant! il saute en avant, en arrière, à
 droite, à gauche. Partout il se heurte à la pierre.
 Sa tête s'égare, il pousse un grand cri.
 Une grande lumière jaillit soudain de la porte
-ouverte; la nonnaïin paraît sur le seuil effrayée:
+ouverte; la nonnain paraît sur le seuil effrayée:
 — Beau sire, qu'avez-vous? Votre visage ruisselle de sueur et de sang?
 Avec effort, avec regret, de dessous sa robe, sans
 une parole, le clerc lui tend l'image de la mère de
@@ -738,9 +737,7 @@ teau.
 
 Beowulfe descendit de cheval, et la bride négligemment passée sous son bras, il suivit la nonnain.
 
-[p. 44] la légende de la Vierge
-
-La route était longue, jusqu'au château. Pourtant
+[p. 44] La route était longue, jusqu'au château. Pourtant
 elle parut brève au chevalier; il crut s'éveiller d'un
 rêve quand la nonnain lui dit:
 
@@ -748,7 +745,7 @@ rêve quand la nonnain lui dit:
 la cour d'honneur. Je dois aller aux cuisines.
 
 Ils avaient marché silencieusement trois heures
-dans la forêt enchantée de printemps; la nonnaïn
+dans la forêt enchantée de printemps; la nonnain
 marchait à côté du chevalier, le visage voilé par un
 pan de sa cornette. Beowulfe ne pouvait détacher
 ses yeux de la nuque blanche et délicate où jouait
@@ -756,8 +753,8 @@ l'ombre des cheveux fous rebelles à l'emprisonnement du béguin. D'un pas égal
 l'herbe; des gouttes de rosée perlaïent sur ses pieds
 nus chaussés de sandales de bois.
 
-Beowulfe aurait accompagné la nonnaïn à Jérusalem! Et déjà il fallait se séparer! Avant qu'il fût
-revenu de son trouble, la nonnaïn lui avait fait une
+Beowulfe aurait accompagné la nonnain à Jérusalem! Et déjà il fallait se séparer! Avant qu'il fût
+revenu de son trouble, la nonnain lui avait fait une
 grande révérence, et déjà elle s'en allait de son pas
 rapide et menu, sous les arbres, dans l'allée qui
 menait à la cuisine, où cheminaient quelques gueux,
@@ -803,11 +800,9 @@ en pente douce au bord d'un lac au fond duquel
 
 sommeillait l'ombre immense des hautes murailles
 
-la légende de la Vierge
-
 [p. 46] d'un couvent bâti sur la falaise d'une île de granit.
 Beowulfe s'arrêta à la limite des arbres sur la lisière
-du pré: il entendit la voix légère de la nonnaïn qui
+du pré: il entendit la voix légère de la nonnain qui
 appelait le passeur:
 
 Trois fois elle fit le même cri: personne dans
@@ -825,8 +820,7 @@ Elle fut surprise de le voir et parut mécontente
 qu'il l'eût suivie. Il était mal en vérité à un chevalier de courir la nuit après les nonnains. Quand
 elle disait cela, la lune entre deux nuages éclairait
 le léger sourire de ses lèvres. Elle était si sûre
-d'elle-même, qu'elle pouvait railler le gentil sei- À
-gneur! Beowulfe, embarrassé, cherchait des raisons
+d'elle-même, qu'elle pouvait railler le gentil seigneur! Beowulfe, embarrassé, cherchait des raisons
 de l'avoir ainsi escortée. La nonnain s'amusait de
 sa confusion et de la rougeur répandue sur son
 visage; elle dit:
@@ -849,14 +843,14 @@ d'or entre ses doigts?
 
 Lumineuse était devenue la nuit; un sentiment
 d'allégresse inconnue pénétrait l'âme du chevalier
-et de la nonnaïn. Ils frissonnèrent quand la barque
+et de la nonnain. Ils frissonnèrent quand la barque
 pénétra dans l'ombre du couvent.
 
 Ils se regardèrent avec une tristesse pensive quand:
 la barque atterrit l'étroite rive d'où montait vers la
 porte du monastère un escalier taillé dans le granit.
 
-Beowulfe aida la nonnaïin à remettre son bissac
+Beowulfe aida la nonnain à remettre son bissac
 sur son épaule. Hasard ou poussé par le désir? —
 ses doigts frôlèrent la nuque d'Apollonie: il sentit
 sous sa main la caresse des cheveux légers. La nonnain rougit et se hâta de sauter hors de la barque.
@@ -866,13 +860,12 @@ cloche tinta. Une porte rouillée grince là haut...
 Beowulfe repoussa la rive du pied: il ramenait
 distraitement la barque sur l'autre rive, les yeux
 
-la légende de la Vierge
 [p. 48] fixés sur le couvent. Une des nombreuses fenêtres
 qui trouaient la haute muraille s'éclaira: Beowulfe
 vit se mouvoir une forme dans la clarté; il ne douta
 point que la cellule éclairée ne fût celle d'Apollonie,
 et que la femme qu'on y voyait aller et venir ne fût
-la nonnaiïn. La lumière s'éteignit. Beowulfe, pensif,
+la nonnain. La lumière s'éteignit. Beowulfe, pensif,
 revint au château de son seigneur.
 La nuit suivante il traversa la forêt de sapins, la
 forêt de hêtres, la forêt de pins, de toute la vitesse
@@ -882,7 +875,7 @@ elles s'éteignirent. Seule une cellule, — la cinquième
 à compter de l'angle droit du monastère, —demeura
 éclairée la dernière.
 Beowulfe la reconnut: c'était celle d'Apollonie.
-La nonnaïin s'était appuyée au bord de l'étroite
+La nonnain s'était appuyée au bord de l'étroite
 fenêtre et elle s'attardait là, à regarder vers le pré,
 malgré la fraîcheur du soir. Cela était une faute
 contre la règle. Mais elle n'y songeait guère: elle
@@ -920,8 +913,6 @@ dans un terrible effort. Apollonie lui dit à miVoix:
 — Pour l'amour de Dieu, redescendez. Vous êtes
 perdu.
 
-la légende de la Vierge
-
 [p. 50] Mais lui secoua la tête et répondit:
 
 — J'aime mieux mourir que de vous perdre.
@@ -930,15 +921,15 @@ Sentant que la résolution du chevalier était invincible et qu'il ne pouvait se
 et s'y briser, dénouant la corde de chanvre qui
 ceignait sa robe à sa taille et l'attachant fortement
 par un bout après un gond, elle la jeta au chevalier
-qui la prit. La nonnaïin ne se défendit guère, car
+qui la prit. La nonnain ne se défendit guère, car
 elle était amoureuse.
 
 Ainsi pendant longtemps, chaque soir, le chevalier vint retrouver son amie. Quand la nuit était
 noire, Apollonie plaçait une chandelle allumée sur
-l'appui de sa fenêtre: le chevalier se guidaït sur la
+l'appui de sa fenêtre: le chevalier se guidait sur la
 lumière tremblante.
 
-Or, une nuit qu'il nageaït ainsi dans l'eau paisible, tout d'un coup un vent furieux s'éleva qui
+Or, une nuit qu'il nageait ainsi dans l'eau paisible, tout d'un coup un vent furieux s'éleva qui
 éteignit le cierge de la nonnain. La nuit devint si
 noire que le chevalier ne put même distinguer la
 falaise de l'île et les murailles du couvent. Les
@@ -980,8 +971,6 @@ sous sa cellule. Elle fut tentée de s'élancer hors de
 la fenêtre sur Le corps de son ami. Mais retenue par
 la crainte de la damnation, elle alla dire sa faute à
 l'abbesse.
-
-la légende de la Vierge
 
 [p. 52] Le passeur tira de l'eau le chevalier et l'amena
 dans sa barque sur l'autre rive.
@@ -1030,12 +1019,11 @@ des paysans déchargeaient dans une grange. La rue
 entre les roues. La chaleur était très lourde; il
 était couvert de poussière, il avait faim, il avait
 
-la légende de la Vierge
-[p. 56] soif. Les auberges nombreuses pendaïent au-dessus
+[p. 56] soif. Les auberges nombreuses pendaient au-dessus
 de sa tête leurs alléchantes enseignes: il y avait Le
 Cerf qui boit, le Cœur en peine, l'Écu d'argent, la
 Harpe d'or. Pierre de Syglar passe devant, les yeux
-. baïssés, pour éviter la tentation: Ilest venu faire
+baissés, pour éviter la tentation: Il est venu faire
 sa dévotion à Notre Dame, la vraie Hôtesse de la
 ville; malappris qui n'irait pas, d'abord, s'agenouiller devant Sa Seigneurie.
 
@@ -1044,7 +1032,7 @@ peine à se frayer un passage dans la multitude des
 pèlerins venus de lointains pays. Ils priaient les
 yeux levés vers la haute statue de la Vierge, qui,
 son divin fils entre les bras, dans sa robe brochée
-d'or, étincelle au fond de la nef, sur l'aute!, au
+d'or, étincelle au fond de la nef, sur l'autel!, au
 milieu d'une forêt lumineuse de cierges. Pierre de
 Syglar, humblement, comme les autres, se mit à
 genoux et fit oraison. Quand il eut fini sa prière,
@@ -1087,7 +1075,6 @@ manteau; des clercs, confondus dans la foule,
 admirèrent qu'un archet promené sur trois cordes et
 la plus simple des chansons, eussent plus de puissance sur les âmes que parole la plus éloquente
 
-la légende de la Vierge;
 [p. 58] d'homme d'église. Le ménestrel se grise lui-même
 de sa musique et de son chant: à peine s'il voit la
 foule des pèlerins qui tendent l'oreille et ferment
@@ -1100,7 +1087,7 @@ d'hermine et de soie, — c'est la vraie mère de
 Dieu qui tout créa, la dame de toute courtoisie, la
 dame sans pareille et sans égale, Notre Dame
 Sainte Marie en personne qui lui sourit de ses yeux
-! clairs, sous son diadème d'étoiles serties de rayons
+clairs, sous son diadème d'étoiles serties de rayons
 de soleil, en sa robe ouvrée dans la douce clarté des
 nuits, là haut, emmi la moisson tremblante des
 cierges.
@@ -1110,7 +1097,7 @@ l'enfant qui sur son épaule s'était endormi, s'acheva
 la chanson du jongleur. Les pèlerins ouvrirent les
 yeux, étonnés d'être dans cette crypte, tous ayant
 eu, quelques minutes, l'éblouissement du Paradis.
-Pierre de Syglar, s'étant mis debout, montait les À
+Pierre de Syglar, s'étant mis debout, montait les
 degrés de l'autel, et s'inclinant humblement trois
 fois devant Notre Dame, il dit à haute voix:
 
@@ -1151,10 +1138,9 @@ n'était qu'un traître de magicien?
 Des murmures hostiles circulent maintenant dans
 les rangs des pèlerins qui s'écartent de Pierre
 
-la légende de la Vierge
 [p. 60] de Syglar avec des mouvements d'hostilité craintive.
 Pierre de Syglar sourit d'un énigmatique sourire.
-Que lui font les paroles de ce naïn? Que lui importent les murmures? Il n'a souci de leur admiration ni de leur haine: une joie surhumaine emplit
+Que lui font les paroles de ce nain? Que lui importent les murmures? Il n'a souci de leur admiration ni de leur haine: une joie surhumaine emplit
 son cœur: Notre Dame l'a entendu, Notre Dame
 lui a souri, Notre Dame lui a donné le présent
 qu'il a demandé. Des pleurs de tendresse coulent lentement sur ses joues. En son âme il prie
@@ -1174,14 +1160,13 @@ tout éclatant comme une épée dont la pointe serait
 une flamme, le cierge s'élève au-dessus de la moisson
 des cierges et redescend se poser sur les cordes;
 encore frémissantes de la viole de Pierre de Syglar.
-.
 
 [p. 61] Le sacristain forcené bondit et saisit le cierge:
 
 — Non, jamais, s'écrie-t-il de sa voix aigre,
 on n'a vu tel sortilège. A mort! A mort, l'enchanteur!
 
-La foule s'indigne et gronde contre ce laïd petit
+La foule s'indigne et gronde contre ce laid petit
 homme qui est remonté sur son escabeau et qui
 ente solidement le cierge, avec ses deux mains, sur
 la pointe du chandelier; et pour le mieux assurer il
@@ -1208,7 +1193,6 @@ de printemps: et les pèlerins, dans l'église devenue
 toute noire, pensaient être dans la campagne, un
 matin d'avril, quand les hirondelles montent en
 
-la légende de la Vierge
 [p. 62] chantant vers le soleil. Le ménestrel disait de sa
 voix jeune et sonore:
 
@@ -1234,12 +1218,12 @@ Ce n'est plus une viole qu'ils entendent, c'est le
 cœur du jongleur qui chante et vielle si haut, si fort,
 que sa musique monte à Dieu. Et pour la troisième
 fois, flamboyant comme l'épée de l'ange Gabriel, le
-cierge descend et se pose sur la viole de Pierre de
+cierge descend et se pose sur la viole de Pierre de Syglar. — Alléluia! de Pierre de
 
 [p. 65] Il y avait à Rome un jeune clerc patricien, de à
 famille sénatoriale, nommé Césaire, dont l'âme fort
 pieuse était aux prises avec un tempérament très
-charnel: une dure lutte où le malin finissait toujours de
+charnel: une dure lutte où le malin finissait toujours
 par triompher.
 Il n'y avait guère de Romaine élégante ou belle
 qu'il n'eût aimée. Et maintenant il avait entrepris
@@ -1255,17 +1239,15 @@ de mettre entre sa maîtresse et lui des fleuves et
 des montagnes: jamais il n'eut la force de passer
 seulement la porte de la ville. Toutes les femmes
 
-la légende de la Vierge
-
 [p. 66] qu'il avait possédées, il les avait aimées un temps
-très court, et puis quittées gaiement pour d'auires.
+très court, et puis quittées gaiement pour d'autres.
 Or il se sentait lié à la femme de son frère par un
 sentiment nouveau, qui faisait que nulle autre
 femme n'attirait ses yeux et qu'il était triste à
 mourir quand il n'était pas auprès d'elle.
 
 Pourtant il était las de tant de luxure et de cette
-ardeur d'amour qui le brûlaïit.
+ardeur d'amour qui le brûlait.
 
 La nuit et le jour il priait la Vierge de lui envoyer
 aide et protection contre lui-même. La Vierge,
@@ -1287,7 +1269,7 @@ Un matin qu'il s'était endormi sur un banc de
 pierre, dans l'atrium, torturé par la jalousie, le
 remords, le désir et la haine, après une nuit de veille
 devant la chambre nuptiale de Domitilla et de son
-frère, il vit dans un nimbe couleur d'outre-mer, la À
+frère, il vit dans un nimbe couleur d'outre-mer, la
 forme céleste de Notre Dame qui lui dit:
 
 — Maintes fois tu m'as honorée et mainte fois tu
@@ -1333,7 +1315,7 @@ essuya vivement ses yeux. Quand son frère fut
 près de lui, Césaire se mit à ses genoux et lui baisa
 les pieds. Le mari de Domitilla étonné lui demanda :
 
-— Que fais-tu là ? —
+— Que fais-tu là ? Domitilla répondit haineusement: —
 
 Ne voyez-vous pas qu'il est fou.
 
@@ -1351,10 +1333,10 @@ Le prieur accueillit bienveillamment le pèlerin,
 qui lui fit confession de ses péchés. Césaire resta
 dans le couvent et devint moine.
 
-répandue au loin, plusieurs papes, dans des affaires;
+La renommée de sa science et de sa piété sétant répandue au loin, plusieurs papes, dans des affaires;
 difficiles, lui avaient envoyé des messagers pour
 lui demander conseil. Dans un temps où la discipline ecclésiastique se relâchait, il fut désigné par
-le pape Pie comme étant le plus digne d'être son
+le pape Pie II comme étant le plus digne d'être son
 successeur dans la chaire de saint Pierre.
 
 Césaire apprit avec tristesse la nouvelle que le?
@@ -1363,13 +1345,13 @@ conclave avait ratifié les vœux du pape défunt.
 [p. 69] Quand il dut quitter son couvent, le cœur lui
 défaillit; il avait été si heureux dans cette haute et
 solitaire maison. Maintenant il lui fallait rentrer
-.. dans Rome, dans cette cité qu'il avait scandalisée
+dans Rome, dans cette cité qu'il avait scandalisée
 par sa vie.
 
 Qu'était devenue Domitilla et son frère: il ne le
 savait pas. Jamais il ne s'était informé d'eux. Eux,
 ne s'étaient jamais informés de lui. A mesure qu'il
-approchaït de la ville éternelle, le souvenir de son
+approchait de la ville éternelle, le souvenir de son
 ancien péché revenait plus clair à sa mémoire.
 Que serait-il devenu sans le secours de la Vierge?
 Sans doute il se serait enfoncé toujours plus avant
@@ -1389,18 +1371,17 @@ celui qu'il avait suivi, il y avait vingt ans, quand il
 Que de changements depuis ce temps s'étaient
 faits dans son âme.
 
-Alors la passion encore mal éteinte brüûlait son
+Alors la passion encore mal éteinte brûlait son
 cœur. Il avait à la fois le dégoût et le regret de la
 luxure, l'amour et la terreur de la pénitence.
 
-la légende de la Vierge
 [p. 70] Maintenant la paix était en lui: sans regrets, sans
-désir, sans tristesse, sans joie. Il s'abandonnaït à
+désir, sans tristesse, sans joie. Il s'abandonnait à
 Dieu comme un bâton dans la main du voyageur.
 
 La plaine désolée qui entoure Rome, avec ses
 herbes desséchées et roussies par le soleil, étincelait
-comme un étang doré. L'air vibraït silencieusement
+comme un étang doré. L'air vibrait silencieusement
 autour de la caravane qui escortait Césaire. Au
 loin des bœufs, par un effet de mirage, semblaient
 des bêtes apocalyptiques qui menaçaient de leurs
@@ -1416,10 +1397,10 @@ qui par la femme a induit au péché Adam, David
 et Salomon, n'avait pas renoncé à damner son âme.
 
 Le saint jour de l''Assomption, notre Seigneur le
-pape Léon célébrait l'office divin; il donnaït la
-communion aux fidèles qui, penchés sür la Sainte
+pape Léon célébrait l'office divin; il donnait la
+communion aux fidèles qui, penchés sur la Sainte
 Table, ne relevaient la tête que pour recevoir l'hostie. Soudain le pape Léon se troubla: dans le visage qui se levait vers lui, il reconnut Domitille,
-dont les yeux brülaient d'une flamme pécheresse.
+dont les yeux brûlaient d'une flamme pécheresse.
 
 Au moment où le pape posait l'hostie dans sa bouche, elle baisa de ses lèvres, jadis tant aimées, le;
 bout de ses doigts. Ce baiser ralluma l'ardeur de;
@@ -1438,7 +1419,7 @@ profonds; ses lèvres plus ardentes; ses cheveux où
 il avait noyé sa tête roulaient sur sa nuque leurs
 ondes noires, où l'âge n'avait pas filtré un rayon
 blanc. Les yeux fermés, immobile devant l'autel,
-Césaire revoyait Domitille, telle qu'il l'avait quittée, telle qu'il la retrouvait: il n'avaït ni la force, ni
+Césaire revoyait Domitille, telle qu'il l'avait quittée, telle qu'il la retrouvait: il n'avait ni la force, ni
 le désir d'écarter l'obsession de sa beauté. Le parfum de son corps l'enveloppait comme une fumée
 d'encens; il sentait sur sa nuque, sur son front,
 dans ses cheveux, la caresse de ses doigts fins;
@@ -1463,7 +1444,7 @@ pleurer.
 
 Quand la Vierge vit qu'il pleurait, elle repassa
 lentement devant lui; arrêtant sur lui ses yeux
-clairs; son regard disait au pape: courage! aïe
+clairs; son regard disait au pape: courage! aie
 
 confiance en ma miséricorde.
 
@@ -1497,7 +1478,7 @@ suppliaient de se lever pour célébrer l'office divin.
 Mais le pape ne voulait rien entendre. Quand on
 sut dans Rome que le pape ne voulait plus chanter
 la messe, une rumeur menaçante courut la ville.
-Il fallait demander au pape Léon pourquoi il refusait de célébrer l'oflice divin'
+Il fallait demander au pape Léon pourquoi il refusait de célébrer l'office divin'.
 
 Depuis que notre Seigneur avait choisi Pierre
 pour être le chef de son Église, jamais scandale
@@ -1515,7 +1496,6 @@ vierge Marie. Au ciel, la reine de miséricorde entend sa prière; elle descend 
 rayon de soleil. Elle passe au-dessus des Romains
 assemblés.
 
-la légende de la Vierge
 [p. 74] Le Pape tremblant la voit qui vient à lui. Elle
 s'approche de son oreille et lui dit:
 — Parce que tu n'as cessé de me servir et de
@@ -1528,37 +1508,36 @@ Le pape alors sortit de son manteau son bras qu'il
 y tenait caché, vit qu'une main avait repoussé à
 son poignet mutilé, et il connut que cette main était
 incorruptible.
-se leva, étendit des deux doigts sur le Concile
+Il se leva, étendit des deux doigts sur le Concile
 un geste paisible de bénédiction; et sans un mot
 se rendit à l'église de Latran célébrer l'office divin.
 
 [p. 76] Le poème suivant n'est que la traduction d'une
-gwerz en breton de Cornouaïilles; ou plutôt, comme
+gwerz en breton de Cornouailles; ou plutôt, comme
 je ne sais pas le breton, c'en est une traduction en
-prose que j'ai tournée en vers. Je l'ai fait aussi exacte- À
-ment que j'ai: pu j'ai observé le rythme le nombre
+prose que j'ai tournée en vers. Je l'ai fait aussi exactement que j'ai: pu j'ai observé le rythme et le nombre
 des strophes de mon texte, jusque là que j'ai respecté
 les deux dernières, que j'eusse retranchées sans doute:
 si j'avais écrit d'invention; j'en ai rendu de mon mieux
 le mouvement rude et sauvage, et conservé, de ses
 idiotismes, tout ce que j'en ai pu distinguer dans la
-version française. Je ne me suis permis qu'un seul changement dars l'ordre des vers, au cinquième morceau,
-dont voici la première sirophe:
+version française. Je ne me suis permis qu'un seul changement dans l'ordre des vers, au cinquième morceau,
+dont voici la première strophe:
 « Qu'as-tu vu, marin, sur la mer?
 « — Une barque sans rames et sans voiles; et sur;
 l'arrière, pour pilote, un ange debout les ailes
 étendues. »
-J'ai cru mieux faire de réserver les vers 3 et 4 pour à
+J'ai cru mieux faire de réserver les vers 3 et 4 pour
 le dernier trait.
 Quand j'écrivis cette pièce, dans le premier mois
 d'un leng séjour en Bretagne, je crus avoir affaire à
 une œuvre populaire. Je l'ai trouvée à la suite de la
 -légende de saint Budoc, publiée par Albert Le Grand,
 de Morlaix, en 1640, dans la nouvelle édition que les
-chanoïnes de Quimper ont donnée de son grand ouvrage.
+chanoines de Quimper ont donnée de son grand ouvrage.
 (La vie des Saints de la Bretagne Armorique,
 
-[p. 77] quarlo, cinquième édition, 1901, page 645). l'y donnent pour « œuvre d'un poète anonyme et l'ont
+[p. 77] quarto, cinquième édition, 1901, page 645). l'y donnent pour « œuvre d'un poète anonyme », et l'ont
 extraite du Barzaz-Breiz, où elle se lit en effet (neuvième édition, page 490). J'ignorais alors tout le travail
 de critique qui s'est fait depuis trente ans sur le
 « macphersonnage » de Hersart de la Villemarqué: on
@@ -1577,7 +1556,7 @@ prises dans mes vers avec la prosodie: elles se réduisent à la négligence de 
 absurde, surannée, et dont l'énoncé même est faux,
 puisque matois rime fort bien avec toits qui est pluriel,
 et non avec foi qui est singulier, Brutus avec vertus
-mais non avec {étu, etc. Tout cela n'empêche pas que
+mais non avec têtu, etc. Tout cela n'empêche pas que
 je ne me reproche ces licences, et que sans trouver des
 vers moins bons pour manquer à cette règle, je ne travaille de tout mon cœur à y conformer les vers que
 
@@ -1587,18 +1566,16 @@ N'a-t-il vu, vers l'heure des ombres,
 Madame Azénor à genoux ? —
 Monsieur nous l'avons vue: où penche
 Ce mur noir fouetté par le grain.
-Front pale, et l'air pourtant serein.
-Un jour d'août arrive une troupe
+Front pâle, et l'air pourtant serein.
+Il Un jour d'août arrive une troupe
 D'envoyés du sang de Trégor.
 On voit des housses sur la croupe
 Des chevaux gris harnachés d'or.
 
-cahier de Noël
 [p. 80] Descend l'homme de l'échauguette: es
-— Sire ils sont là de manteaux bleus à
+— Sire ils sont là de manteaux bleus
 Une douzaine, dit la guette;
-Faut-il ouvrir? — Ouvre parbleu!
-Faïs dresser dans ma salle haute
+Faut-il ouvrir? — Ouvre parbleu! Fais dresser dans ma salle haute
 Une table pour eux et moi.
 C'est de Dieu que viennent les hôtes:
 Quiconque est roi reçoive en roi!:
@@ -1606,7 +1583,7 @@ Quiconque est roi reçoive en roi!:
 Vous demander un cher trésor:
 Pour son fils ravir votre joie,
 Votre fille dame Azénor.
-— Ab! Messieurs de tout mon cœur. Elle, à
+— Ab! Messieurs de tout mon cœur. Elle,
 Elle est le regard de mes yeux.;
 On le dit beau, ma fille est belle
 Un vrai couple de rois, messieurs!
@@ -1622,7 +1599,7 @@ Où vit mon roi, vivre m'est doux.
 Quand elle vit la belle fille,
 La belle-mère en étrangla.
 — C'est fini! Toute la famille
-choyer ce béjaune-là.
+Va choyer ce béjaune-là.
 Tout nouveau tout beau. Bah qu'y faire?
 Ces jeunesses... Malheur aux vieux!
 Les clefs neuves on les préfère.
@@ -1636,7 +1613,6 @@ Si tu n'as pas d'yeux? Casse-cou,
 Sot! Le renard pille tes treilles,
 Et ton nid loge le coucou.
 
-cahier de Noël
 [p. 82] — Merci madame. Ah! fini d'elle.
 La perfide! Gueuse en prison!
 Seules les mères sont fidèles.
@@ -1653,7 +1629,7 @@ Ou vit-elle encore, marins?
 — Elle n'est pas brûlée encore,
 Seigneur, on la brûle demain.
 Dans sa tour, captive sonore,
-Nous l'entendimes en chemin.
+Nous l'entendîmes en chemin.
 Elle chantait sur la presqu'île,
 Dans l'ombre, oiseau mélodieux.
 Elle chantait un air tranquille:
@@ -1680,7 +1656,6 @@ Soufllez, soufllez. Qu'a-t-il ce feu?
 C'est du bois sec, monsieur, du frêne,
 Qu'est-ce qu'il a ce bois, bon Dieu?
 
-cahier de Noël
 [p. 84] — C'est vrai, pas même une étincelle,
 Fait le juge de Goello;
 Ce bois, démon, tu l'ensorcelles:
@@ -1688,9 +1663,9 @@ Ah! tu ne brûles pas: à l'eau!
 — Un canot sur la mer, regarde
 Sans mât, sans rame, infortuné!:
 IL porte sur la mer hagarde
-, Une femme et son nouveau-né.
-Et la mère sur cette tombe à
-L'allaite, pauvre petit ver,: "0
+Une femme et son nouveau-né.
+Et la mère sur cette tombe
+L'allaite, pauvre petit ver,:
 Suspendu, comme une colombe
 Au bord d'une conque de mer.
 Écoutez! elle chante. Etrange
@@ -1699,8 +1674,8 @@ Sur la mer sa voix retentit
 Fais dodo, mon pauvre petit.
 Que ton père te vit si frêle!.…
 Mais ton père est perdu, chétif.
-Or son ange, droit derrière elle, de
-Pilotait des aïles l'esquif.
+Or son ange, droit derrière elle,
+Pilotait des ailes l'esquif.
 
 [p. 85] Sur Armor plane une épouvante.
 Au pied des murs pleins de rumeur
@@ -1723,7 +1698,6 @@ Rome, désir du pèlerin,
 Sousse, repaire du pirate,
 Parut le pilote chagrin.
 
-: cahier de Noël SRE
 [p. 86] Tant qu'il aborde à la grande île.
 Un enfant gréait, doux minois,.
 Au bord d'une grève d'idylle,
@@ -1735,16 +1709,16 @@ Germent dans l'âme du Breton.
 — Ta maman, mignon, que fait-elle?
 — C'est laveuse, monsieur, qu'elle est.
 
-Voilà son battoir qui martèle À
+Voilà son battoir qui martèle
 La lessive au bord du galet.
 — Et ton père, enfant? — Chut! mon père
 C'est Dieu. Voilà, c'est un secret: à
 L'autre est mort. Mais il faut se taire,
-Voyez-vous: maman pleurerait. À
+Voyez-vous: maman pleurerait.
 Et l'homme dont la gorge anhèle
 Courait: et l'enfant caressant
 Avait pris la main paternelle,
-Et dans leurs mains bouillaït leur sang.
+Et dans leurs mains bouillait leur sang.
 
 Maman! maman! c'est lui! regarde,
 Papa que nous avions perdu!

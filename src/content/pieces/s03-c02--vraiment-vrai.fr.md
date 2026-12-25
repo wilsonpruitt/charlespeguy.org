@@ -44,7 +44,7 @@ quelque chose d'analogue aux cahiers.
 
 Deux amis qui à l'école de section se trouvaient être file
 de base réfléchirent à l'idée, l'approuvèrent, et ce fut placés
-en grand garde que l'idée définitivement adoptée, nous passämes à l'exécution.
+en grand garde que l'idée définitivement adoptée, nous passâmes à l'exécution.
 
 Une collecte fournit les premiers fonds, — et voici ce qui
 fut décidé
@@ -64,11 +64,11 @@ En ce qui vous concerne, je vous demande, au nom de
 mes camarades, si vous nous autorisez à vous emprunter le
 nom des cahiers, et à publier des Cahiers Nivernais. Ce nom est parfait, mais, bien entendu, nous en choisirons un autre si cet emprunt vous ennuyait.
 
-Pour nous aider à retrouver les Nivernais de Paris qui peuvent nous aider — ne füt-ce que de leur sympathie —
+Pour nous aider à retrouver les Nivernais de Paris qui peuvent nous aider — ne fût-ce que de leur sympathie —
 nous vous prions de les adresser à M. Dunois-Catonné,
 rue de Paris, à Nevers, secrétaire de la rédaction.
 
-È M. Emmanuel Defert, 45, boulevard des Batignolles, va
+M. Emmanuel Defert, 45, boulevard des Batignolles, va
 se mettre en relations avec le Groupe des Nivernais de
 
 Paris.

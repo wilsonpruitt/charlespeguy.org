@@ -11,12 +11,12 @@ wordCount: 9029
 [p. 45] La Petite République du dimanche 22 octobre publiait
 ces deux réponses:
 Un des socialistes anglais les plus populaires dans les milieux
-signala par l'organisation de la grande grève des Docks en 1889,
+ouvriers d'Outre-Manche. Ouvrier mécanicien, Tom Mann se signala par l'organisation de la grande grève des Docks en 1889,
 qu'il fit triompher de concert avec John Burns.
 C'est à la suite de cette grande victoire prolétarienne que
 s'ébauche le nouvel unionisme qui tente d'amener au socialisme les
 grandes organisations syndicales anglaises.
-Vers la même époque se constitue l'Independent Eabour Party
+Vers la même époque se constitue l'Independent Labour Party
 (Parti ouvrier indépendant), qui groupe, dans le nord de l'Angleterre spécialement, des milliers de travailleurs. Tom Mann en est, avec
 Keir Hardie, le fondateur. Les militants qui ont assisté au Congrès
 de Londres ont pu apprécier le remarquable talent oratoire de
@@ -31,10 +31,10 @@ aucunement prendre sur moi de blâmer des camarades
 socialistes d'un autre pays, pour des actes qui peuvent ne
 pas nous sembler sages en Angleterre.
 Cependant, pour répondre directement et spécialement
-votre première question, je tiens à vous déclarer que si,
+à votre première question, je tiens à vous déclarer que si,
 dans les premiers temps de la propagande socialiste, il est
 absolument nécessaire, selon moi, de se tenir tout à fait
-l'écart de tout parti qui soutient le régime capitaliste et de
+à l'écart de tout parti qui soutient le régime capitaliste et de
 
 [p. 46] se contenter lorsqu'il s'agit de questions d'humanité de
 donner nettement son opinion, en revanche je pense que
@@ -58,7 +58,7 @@ dans les rangs du parti seront animés de méfiance à leur
 Cependant, quelque grands que soient ces dangers, ce
 serait, selon moi, manquer de courage que de ne pas être
 prêt à les affronter. Aussi les nôtres doivent être préparés
-de telles éventualités et les camarades être prêts à les soutenir, sans quoi ilme semble que nous retarderons beaucoup
+à de telles éventualités et les camarades être prêts à les soutenir, sans quoi il me semble que nous retarderons beaucoup
 la réalisation du socialisme.
 
 Supposant que le citoyen Millerand avait pleinement
@@ -104,7 +104,7 @@ faisant il semble se ranger du côté d'un des partis politiques
 bourgeois. L'affaire Dreyfus en France me semble être un
 de ces cas.
 Chez nous, en ce moment, nous sommes menacés de voir
-notre gouvernement déchaîner une guerre d'extermination si
+notre gouvernement déchaîner une guerre d'extermination
 contre un pacifique petit peuple du Sud de l'Afrique. Là
 aussi nous sommes obligés de prendre parti et de protéster
 [p. 48] de toutes nos forces contre un crime tel qu'une guerre de
@@ -113,7 +113,7 @@ Ces exemples nous indiquent les cas dans lesquels le Parti
 socialiste ne peut pas ne pas prendre parti dans une lutte
 politique, même si en agissant ainsi il semble se ranger avec
 un parti bourgeois contre un autre.
-Au sujet de la deuxième question je vous envoie plusieurs
+II Au sujet de la deuxième question je vous envoie plusieurs
 exemplaires du Labour Leader contenant mon opinion là-
 dessus.
 Autant que je puis juger de la situation politique en
@@ -133,7 +133,7 @@ absolument nécessaire pour les socialistes de commencer
 Nous ne pouvons pas raisonnablement espérer un passage soudain du gouvernement bourgeois au régime socialiste, pas plus au point de vue politique qu'au point de
 vue économique.
 Ici encore nous devons soigneusement distinguer suivant
-les cas. Là où le parti socialiste est faible et lutte diffcilement, son salut est dans une attitude de séparation absolue
+les cas. Là où le parti socialiste est faible et lutte difficilement, son salut est dans une attitude de séparation absolue
 de tous les partis et ce serait de la part d'un socialiste un
 acte de trahison dans de telles circonstances que de devenir un instrument docile entre les mains des partis [p. 49] bourgeois, en acceptant le pouvoir dans un gouvernement dans
 lequel l'élément bourgeois serait tout puissant.
@@ -194,13 +194,13 @@ mandats — l'élection populaire pour les municipalités, la
 désignation pour le ministère — ne saurait être décisive. Le
 parti n'y risque rien, du moment qu'il est assez fort pour
 surveiller son ministre, et autant que celui-ci se reconnaît
-responsable devant le parti de ses acteset de ses déclarations.
+responsable devant le parti de ses actes et de ses déclarations.
 
 Ces considérations s'imposent, surtout au moment actuel.
 Nous avons salué l'action vigoureuse de nos camarades du
 
 Parlement français en faveur de l'élection de M. Loubet
-la présidence de la République. La République traverse
+à la présidence de la République. La République traverse
 
 actuellement une crise dangereuse. Le parti prolétarien est
 
@@ -251,8 +251,7 @@ Cowes, Hilston Newford Road (Ile de Wight)
 Citoyens,
 
 Quoique ce soit vous qui me le demandiez, j'hésite
-m'immiscer dans vos affaires intérieures et à donner une
-que.
+à m'immiscer dans vos affaires intérieures et à donner une
 
 opinion sur des questions que nos frères de France sont
 
@@ -274,8 +273,7 @@ leur réponse.
 Certainement, tout ce qui touche à la justice et au mieuxêtre de tous intéresse les socialistes. Certainement parce
 que socialiste, l'on n'en est pas moins un citoyen et un
 homme. Faire obtenir justice au capitaine Dreyfus était
-autant le devoir des socialistes que celui des autres Fran-.
-çais; c'était même davantage leur devoir à eux, puisque les
+autant le devoir des socialistes que celui des autres Français; c'était même davantage leur devoir à eux, puisque les
 socialistes déclarent qu'ils ont pour la justice un culte bien
 plus grand que les militaristes et les politiciens bourgeois.
 Si le devoir ne commandait pas à un socialiste de réclamer
@@ -314,22 +312,19 @@ Votre camarade de lutte,
 [p. 53] La Petite République du dimanche 29 octobre publiait
 cette réponse:
 VOLLMAR
-Le chef le plus en vue du parti social-démocrate en Bavière. Dé-
-puté de Munich au Parlement allemand depuis une vingtaine d'années, il a été élu aussi député au Landtag bavaroïis aux élections de
+Le chef le plus en vue du parti social-démocrate en Bavière. Député de Munich au Parlement allemand depuis une vingtaine d'années, il a été élu aussi député au Landtag bavarois aux élections de
 1893. Son talent d'organisateur et de tacticien parlementaire est re- »
 connu par tous, même par ceux des socialistes allemands qui combattent ses tendances modérées. Il est, en effet, à la tête de ce qu'on
 peut nommer l'aile droite du parti socialiste de l'Allemagne.
 Si je peux juger d'après les socialistes allemands, il n'y
 aura des divergences d'opinion importantes qu'au sujet de
 votre deuxième question.
-Voici mon avis sur celle-ci. Comme pour beaucoup d'autres questions d'ordre pratique, il ne saurait y avoir de for- si
-mule fixe renfermant d'avance une solution pour tous les
+Voici mon avis sur celle-ci. Comme pour beaucoup d'autres questions d'ordre pratique, il ne saurait y avoir de formule fixe renfermant d'avance une solution pour tous les
 cas. La politique n'est pas la mathématique. Elle est un art,
 où certaines thèses et règles générales basées sur l'expérience peuvent bien prétendre à une portée limitée, mais
-où aussi l'action simultanée des forces vives crée des situa-:
-tions sans cesse changeantes dont quelques-unes seulement
-se ressemblent. C'est pourquoi votre question n'admet pas Wrz
-une réponse générale, mais seulement des réponses particulières selon les cas particuliers, quel que soit le désir de nov
+où aussi l'action simultanée des forces vives crée des situations sans cesse changeantes dont quelques-unes seulement
+se ressemblent. C'est pourquoi votre question n'admet pas
+une réponse générale, mais seulement des réponses particulières selon les cas particuliers, quel que soit le désir de
 l'approfondir au point de vue des principes.
 Il est certain qu'un socialiste regardera avec défiance tout
 gouvernement bourgeois. Et il ne pourra surtout jamais
@@ -377,7 +372,7 @@ le gouvernement est désirable ou non.
 Pour en décider dans le cas du citoyen Millerand, les
 socialistes français peuvent seuls porter à cet égard un jugement définitif, ayant une connaissance approfondie des
 
-[p. 55] choses et des personnes: et leur vif sens politique saura À
+[p. 55] choses et des personnes: et leur vif sens politique saura
 assurément voir juste. Quant à moi, observateur du dehors,
 qu'il me soit seulement permis de dire que je considérerais
 déjà comme une justification suffisante de la tactique
@@ -387,7 +382,7 @@ cabinet actuel contribuait à une solution favorable de la
 crise grave que traverse votre pays et qui inquiète tous les
 amis du peuple français et de la liberté des peuples en
 
-En ce qui concerne votre première question, il est très
+général. En ce qui concerne votre première question, il est très
 heureux que l'on connaisse l'occasion qui l'a provoquée.
 Sinon, je ne crois pas que je l'aurais comprise.
 Quoi! le socialisme veut affranchir et humaniser le monde
@@ -404,7 +399,7 @@ du fleuve de vie. Mais en réalité le socialisme est très!
 éloigné d'une telle absurdité.
 Rien d'humain ne doit être étranger à la politique de la
 classe ouvrière, elle doit vivre toute la vie de la nation et
-de l'humanité, la remplir de plus en plus de sa pensée et "à
+de l'humanité, la remplir de plus en plus de sa pensée et
 de son sentiment et s'efforcer de se mettre à la tête du
 mouvement dans toutes les questions qui agitent le pays.
 Une seule occasion, où elle réussit de la sorte à montrer
@@ -421,6 +416,10 @@ créer l'unité si longtemps désirée du socialisme français,
 je vous salue cordialement. Vote
 
 Bien à vous,
+
+VOLLMAR
+
+Solensass am Walchensee, août 1899
 
 La Petite République du mercredi 15 novembre publiait cette réponse
 
@@ -460,7 +459,7 @@ Voilà pourquoi je désire sincèrement que le prolétariat
 français réalise son unité au Congrès prochain comme les
 social-démocrates allemands l'ont fait au Congrès de Gotha
 
-Je passe à la deuxième question.
+en 1870. Je passe à la deuxième question.
 
 La classe ouvrière cherche à s'emparer du pouvoir pour
 détruire le système du salariat qui fait des ouvriers de véritables esclaves. Elle doit donc tendre à occuper toutes les
@@ -472,11 +471,10 @@ de la classe ouvrière. Tout essai d'abandon de cette tactique
 dans des conditions normales est nuisible au mouvement!
 prolétarien, le dégrade en l'abaissant au niveau d'un mouvement réformiste d'un caractère petit-bourgeois. (
 
-Il peut pourtant se présenter le caS suivant: Le prolé- FAR
-tariat n'est pas encore mûr pour la prise définitive du pouvoir. La liberté, la Constitution républicaine sont sérieusement menacées. Le gouvernement bourgeois ayant perdu
+Il peut pourtant se présenter le caS suivant: Le prolétariat n'est pas encore mûr pour la prise définitive du pouvoir. La liberté, la Constitution républicaine sont sérieusement menacées. Le gouvernement bourgeois ayant perdu
 tout crédit dans le pays est hors d'état de mener le peuple à
-la bataille sans les représentants de la classe ouvrière. tu
-Alors, dans ce cas spécial, la participation de la classe ouvrière au gouvernement serait peut-être désirable pour une De:
+la bataille sans les représentants de la classe ouvrière.
+Alors, dans ce cas spécial, la participation de la classe ouvrière au gouvernement serait peut-être désirable pour une
 tâche déterminée.
 
 En tous cas, cette décision ne pourrait être prise par les
@@ -504,7 +502,7 @@ faire pénétrer trois des siens dans le parlement.
 Troelstra est lui-même député d'Utrecht à la seconde Chambre.
 Avocat de talent, il mit son éloquence et sa science au service des
 camarades de son parti et en général de toutes les justes causes.
-ï C'est ainsi que dernièrement il comparaissait lui-même devant le
+C'est ainsi que dernièrement il comparaissait lui-même devant le
 tribunal de La Haye sous l'inculpation d'avoir accusé publiquement
 les magistrats de Leeuwarden de n'avoir pas conduit avec impartialité l'enquête concernant les frères Hogerhuis, victimes d'une
 erreur judiciaire.
@@ -526,7 +524,7 @@ Il n'est pas nécessaire de démontrer qu'en vue de cette
 une des premières nécessités. Conséquemment, nous voyons
 partout la classe prolétarienne devenir l'héritière du tiersétat, qui, après avoir conquis le pouvoir pour lui-même, a
 cessé toute lutte pour les droits politiques de la masse ouvrière (comme cela s'est vu en Hollande) ou bien comme en
-est redevenue l'esclave de l'absolutisme. Même en
+Allemagne, après quelques velléités révolutionnaires en 1848, est redevenue l'esclave de l'absolutisme. Même en
 Allemagne, le prolétariat n'a jamais hésité à soutenir dans
 le Reichstag les classes moyennes là où celles-ci défendaient
 la liberté politique contre les partis capitalistes réactionnaires. Les socialistes, dans leurs manifestations en faveur
@@ -545,14 +543,13 @@ faire participer au mouvement politique. » — Quelle est la
 signification de cette intervention du prolétariat dans la
 politique bourgeoise? «
 La bourgeoisie elle-même, dit Marx, fournit ainsi au
-prolétariat ses éléments de civilisation, c'est-à-dire les meil-.
-leures armes contre elle-même. Et tous ces conflits dans la
+prolétariat ses éléments de civilisation, c'est-à-dire les meilleures armes contre elle-même. Et tous ces conflits dans la
 société bourgeoise accélèrent de plus en plus la marche
 ascendante de la classe ouvrière. »
 En donnant un exposé de la position des communistes
-l'égard des différentes parties opposantes, le Kommunistische
+à l'égard des différentes parties opposantes, le Kommunistische
 Manifest conclut qu'elles renforcent continuellement chaque
-mouvement révolutionnaire contre les institutions sociales se
+mouvement révolutionnaire contre les institutions sociales
 
 [p. 60] et politiques existantes, ne prévoyant pas que peut-être
 dans l'avenir les partis ci-devant révolutionnaires pourraient bien se voir incomber la tâche de se réunir avec la
@@ -560,8 +557,7 @@ fraction révolutionnaire du prolétariat pour éteindre une
 contre-révolution instiguée par les éléments monarchistescléricaux et renforcée par les masses ignorantes du peuple.
 
 Dans de telles circonstances et du moment que la base
-même de l'évolution organique et intellectuelle serait me-.
-nacée, le prolétariat est obligé d'agir en connivence avec
+même de l'évolution organique et intellectuelle serait menacée, le prolétariat est obligé d'agir en connivence avec
 chaque parti et chaque gouvernement qui veut maintenir
 les progrès historiques obtenus jusque-là.
 
@@ -581,8 +577,7 @@ vers une période future, dans laquelle les idéals bourgeois
 de justice et d'humanité pourront se réaliser pour la première fois dans l'histoire, se ferait une bien pauvre idée de
 
 sa tâche, si elle s'abstenait de chaque lutte en faveur de
-ces idéals, du moment que cette lutte n'aurait pas un carac-
-! tère économique ou prolétaire bien défini.
+ces idéals, du moment que cette lutte n'aurait pas un caractère économique ou prolétaire bien défini.
 
 Admettons que cette possibilité de s'abstenir peut être
 maintenue là où le prolétariat n'a qu'une influence minime
@@ -593,30 +588,27 @@ pencher la balance en faveur de la justice, son refus de
 prendre part à une agitation en vue d'un but humanitaire
 
 [p. 61] ferait dénaturer sa lutte grandiose jusqu'à devenir un:
-simple acte d'égoiïsme de classe, pareil à l'égoïsme de classe
+simple acte d'égoïsme de classe, pareil à l'égoïsme de classe
 de la bourgeoisie.
 Ce qui a fait jusqu'ici la gloire de la classe prolétaire,
 c'est que, dans tous les pays où elle se mélait aux questions
 publiques, elle luttait non seulement pour elle-même, mais )
 aussi pour cet idéal humanitaire qui, négligé par les grands
-de la terre, n'a jamais pu compter que sur l'appui des +48
+de la terre, n'a jamais pu compter que sur l'appui des
 petits et des opprimés.
-Loin de moi de vouloir nier la haute valeur de la doctrine marxiste, qui nous expose les grandes lignes de marche de notre armée; mais nous ne sommes pas seulement Se.
+Loin de moi de vouloir nier la haute valeur de la doctrine marxiste, qui nous expose les grandes lignes de marche de notre armée; mais nous ne sommes pas seulement
 
 des social-démocrates, nous sommes avant tout des hommes.
-Le Nihil humani a me alienum puto doit être notre de- “.
-vise; et là où notre doctrine a le mérite de nous apprendre
+Le Nihil humani a me alienum puto doit être notre devise; et là où notre doctrine a le mérite de nous apprendre
 à garder une tête solide et un cerveau froid, malgré les
-entraînements du cœur, il peut y avoir des circonstances À À
+entraînements du cœur, il peut y avoir des circonstances
 où nos sentiments les plus nobles, les plus élevés s'opposent si ardemment aux froides conclusions d'une politique
-qui ne voit que l'intérêt de classe, qu'en somme nous pouvons suivre en toute sécurité la voix instinctive de la nature, à
+qui ne voit que l'intérêt de classe, qu'en somme nous pouvons suivre en toute sécurité la voix instinctive de la nature,
 qui dans un parti prolétarien a encore toute sa fraîcheur.
-La politique a pour base la science, mais n'est pas une “4
+La politique a pour base la science, mais n'est pas une
 science elle-même. Continuellement mêlée à des sentiments,
-des élans purement humains, elle ne peut être étroite- à
-ment renfermée dans le cadre de quelques formules dog- Pit
-matiques. Si on l'y force néanmoins, on sera bien souvent,
-devant les surprises du moment, obligé de méconnaître la #.
+des élans purement humains, elle ne peut être étroitement renfermée dans le cadre de quelques formules dogmatiques. Si on l'y force néanmoins, on sera bien souvent,
+devant les surprises du moment, obligé de méconnaître la
 nature de l'homme, au lieu de tenir compte de toutes ses
 complications, de ses replis profonds, de ses beaux élans
 humanitaires.
@@ -635,13 +627,11 @@ conquérir la sympathie publique. On ne peut gagner les
 
 têtes, sans d'abord gagner les cœurs. Les actions doivent
 inspirer aux masses le respect de nos principes.
-rad Voilà la clef qui ouvre à la social-démocratie l'accès aux
+Voilà la clef qui ouvre à la social-démocratie l'accès aux
 meilleurs sentiments de ceux qui, par des préjugés, des notions absurdes, par une complète ignorance de sa théorie,
 sont encore ses adversaires.
 
-- Surtout — pour en revenir à l'affaire Dreyfus — n'ou-
-
-à blions pas que chaque lutte pour la libération de tout innocent condamné injustement est en même temps une lutte
+Surtout — pour en revenir à l'affaire Dreyfus — n'oublions pas que chaque lutte pour la libération de tout innocent condamné injustement est en même temps une lutte
 contre ceux qui sont au pouvoir et qui craignent de perdre
 
 leur prestige en reconnaissant leurs torts.
@@ -649,8 +639,7 @@ Le Parti ouvrier, vu son antagonisme contre la classe dirigeante, vu sa critique
 de critiquer en même temps chaque cas spécial et de mener
 
 une opposition indépendante. C'est cette classe qui peut
-lutter avec le plus d'énergie pour redresser les erreurs com-
-à mises, pour: démasquer les crimes commis à l'effet de masquer l'injustice. En agissant de la sorte, elle démasque aussi
+lutter avec le plus d'énergie pour redresser les erreurs commises, pour: démasquer les crimes commis à l'effet de masquer l'injustice. En agissant de la sorte, elle démasque aussi
 
 le système qui rendit ces crimes possibles et la classe qui
 s'en rendait coupable. Si d'un autre côté elle se résignait, elle
@@ -660,7 +649,7 @@ Voilà les motifs qui m'obligent à donner à la première
 question, que vous avez bien voulu me poser, une réponse
 aflirmative.
 
-Dans quelle mesure le prolétariat socialiste peut-il participer au pouvoir bourgeois; et le principe de la lutte des
+II Dans quelle mesure le prolétariat socialiste peut-il participer au pouvoir bourgeois; et le principe de la lutte des
 classes s'oppose-t-il absolument, et dans tous les cas, à la
 prise de possession partielle de la puissance ministérielle
 
@@ -673,7 +662,7 @@ de la classe opprimée dans sa marche ascendante vers le
 [p. 63] pouvoir, Le prolétariat est-il appelé à triompher à un moment donné d'un seul coup, sans avoir participé jusque-là
 en aucune manière à la direction des affaires d'État? Va-t-il
 prendre d'un jour à l'autre la place de la classe détrônée,
-ou bien peut-on s'attendre à ce qu'une lente organisation, QE:
+ou bien peut-on s'attendre à ce qu'une lente organisation,
 gagnant de jour en jour en force et en puissance, jointe à la
 décadence intellectuelle, politique et morale de la bourgeoisie, oblige les éléments démocrates-socialistes à s'infiltrer
 pour ainsi dire continuellement dans les organes publics?
@@ -685,7 +674,7 @@ entrer dans les collèges administratifs. Même il arrive que
 là où les fonctionnaires bourgeois sont élus par le peuple,
 comme en Suisse, ils remplissent des fonctions judiciaires
 et policières. On peut conclure de là que le peuple, plus son
-pouvoir s'accroît, plus le suffrage universel acquiert de sigaification, plus la bourgeoisie sera obligée de céder en:
+pouvoir s'accroît, plus le suffrage universel acquiert de signification, plus la bourgeoisie sera obligée de céder en:
 partie son pouvoir au prolétariat. Le grand avantage d'un
 tel état de choses, vu la tâche du prolétariat dans la lutte
 des classes, est que non seulement les hommes, dont il aura
@@ -695,7 +684,7 @@ grâce à un contact direct avec l'armée des employés et des
 fonctionnaires, ils pourront compter de plus en plus sur la
 collaboration de ces éléments également nécessaires.
 Jusqu'à quel point cette participation du prolétariat
-cialiste au pouvoir devra s'étendre, ceci dépend selon moi
+socialiste au pouvoir devra s'étendre, ceci dépend selon moi
 entièrement du cours des circonstances. Un parti dont la
 lutte consiste à prendre part à tout ce qui touche aux intérêts politiques et économiques du peuple est par là même
 obligé de pénétrer partout où ses intérêts pourront être
@@ -718,8 +707,8 @@ sentiments d'une telle période une véritable force révolutionnaire, qui objec
 sphères du pouvoir bourgeois, afin de se vouer là à un travail quotidien dépourvu de gloire, à un travail ardu qui leur
 est imposé. Le socialisme qui, dans le période de son enfance, se caractérisait surtout par sa tactique d'opposition
 et de critique, qui se contentait de prêcher une nouvelle
-foi et tàchait de soulever les masses du peuple, a depuis lors
-prendre part, ainsi que les syndicats ouvriers, à tous les
+foi et tâchait de soulever les masses du peuple, a depuis lors
+dû prendre part, ainsi que les syndicats ouvriers, à tous les
 travaux réformateurs exigés par la marche des événements.
 C'est surtout pour arracher ces réformes au mauvais vouloir ou à la mollesse des partis bourgeois, que le peuple a
 élu des social-démocrates dans les corps représentants. La
@@ -755,7 +744,7 @@ de la volonté des ouvriers organisés. Seulement je suis
 convaincu, moi aussi, que dans le cas présent on peut
 attribuer la cause de ce qui est arrivé pour le moins autant
 au manque d'organisation, à la confusion générale des partis qu'à Millerand lui-même.
-la question si le principe de la lutte de classes s'oppose
+A la question si le principe de la lutte de classes s'oppose
 positivement à ce que le parti socialiste ait un représentant dans le ministère, je crois devoir répondre négativement. Suivant la conception matérialiste de l'histoire, l'évolution de la base économique de la société se répète et se
 consolide dans les sphères idéologiques; donc, nous ne
 pouvons échapper aux conséquences de notre théorie. La
@@ -770,32 +759,29 @@ du triomphe définitif, il est évident que le parti socialiste,
 plus son autorité s'accroît, plus il se trouvera placé dans
 
 [p. 66] l'alternative: de laisser gouverner les partis bourgeois
-leur guise, ou bien de prendre la place qui, en raison de la,
+à leur guise, ou bien de prendre la place qui, en raison de la,
 situation économique et politique, lui revient de droit.
 pr) L'occupation d'un siège ministériel par un socialiste
-y signifie néanmoins un compromis avec le parti ou les partis du gouvernement. Ce compromis diffère des compromis
+signifie néanmoins un compromis avec le parti ou les partis du gouvernement. Ce compromis diffère des compromis
 ordinaires, acceptés par chaque député qui vote une loi,
 lui accordant seulement en partie ce qu'il aurait voulu,;en -
-ce qu'il ne concerne pas seulement quelques points de tac-
-é tique législative, mais s'applique de fait aux tendances gouvernementales en général, au régime bourgeois tout entier.
+ce qu'il ne concerne pas seulement quelques points de tactique législative, mais s'applique de fait aux tendances gouvernementales en général, au régime bourgeois tout entier.
 Le parti socialiste participant au pouvoir sous un régime
 bourgeois se déclare par là homogène avec ce régime pour
 tout le temps que cette participation sera maintenue. Il n'a
-done plus toute sa liberté d'allures envers un système qu'il a
+donc plus toute sa liberté d'allures envers un système qu'il a
 pour mission de combattre et d'anéantir; à moins que la situation politique soit telle que le parti bourgeois doit se résigner à accepter toutes Les conditions posées parles socialistes.
 Ceci prouve que la social-démocratie, dans des circonstances ordinaires, et aussi longtemps qu'elle ne formera pas
 une minorité assez importante pour faire admettre par ses
 alliés son propre régime, se trouve dans l'impossibilité de
 faire partie du ministère.
 Dans des cas extraordinaires, pour sauvegarder les résultats déjà obtenus et empêcher une révolution réactionnaire,
-on peut faire une exception. S'il y a l'une ou l'autre ques-
-à tion d'une importance capitale pour la classe ouvrière, qui
-peut fortifier sa position dans la lutte et qu'on ne peut laisf. ser résoudre par un ministère tout à fait bourgeois, la
-à social-démocratie, laissant de côté toutes les objections possibles, pourra prendre place dans un gouvernement qui
+on peut faire une exception. S'il y a l'une ou l'autre question d'une importance capitale pour la classe ouvrière, qui
+peut fortifier sa position dans la lutte et qu'on ne peut laisser résoudre par un ministère tout à fait bourgeois, la
+social-démocratie, laissant de côté toutes les objections possibles, pourra prendre place dans un gouvernement qui
 tient à lui confier la direction d'une affaire spéciale. Par
 exemple, j'aurais trouvé tout naturel qu'en Belgique, après
-la chute du ministère Van den Peereboom, un gouvernement radical-socialiste-démocrate-chrétien fût venu au pou-
-à voir dans le but nettement défini d'instituer le suffrage
+la chute du ministère Van den Peereboom, un gouvernement radical-socialiste-démocrate-chrétien fût venu au pouvoir dans le but nettement défini d'instituer le suffrage
 universel pur et simple, surtout après les troubles populaires, amenés par les socialistes: un tel ministère aurait
 été la conséquence naturelle des événements.
 
@@ -805,7 +791,7 @@ parti peut être appelé à gouverner longtemps avant qu'il
 lui soit possible, vu la situation dans quelques pays de
 plus d'importance et les rapports internationaux en général, d'instituer un régime socialiste. Avant qu'on en soit là
 les socialistes doivent-ils donc laisser la machine gouvernementale aux mains des partis progressistes, qui probablement voudront bien leur procurer les éléments prêts
-devenir les mannequins des socialistes? Ou bien voudrontils se charger eux-mêmes de la responsabilité de la situation donnée, en occupant la place qui leur est indiquée par
+à devenir les mannequins des socialistes? Ou bien voudrontils se charger eux-mêmes de la responsabilité de la situation donnée, en occupant la place qui leur est indiquée par
 
 l'évolution historique?
 
@@ -831,7 +817,7 @@ Appartenant par sa situation à la classe des riches commerçants,
 il a épousé la cause ouvrière à laquelle il consacre une activité
 constante et extrêmement féconde.
 
-Vos questions du 29août m'offrent l'occasion voulue de vous
+Vos questions du 29 août m'offrent l'occasion voulue de vous
 exprimer ma profonde sympathie pour votre attitude énergique et courageuse dans l'affaire Dreyfus pour le triomphe
 de la vérité et de la justice, attitude couronnée de succès.
 
@@ -841,7 +827,7 @@ Je'crois que la classe ouvrière, organisée politiquement
 bourgeoise, doit intervenir dans tout mouvement qui tend
 à empêcher une oppression ou une injustice, et cela est en
 accord absolu avec le principe de la lutte de classes.
-A Aussi devons-nous encourager toute tentative ayant pour
+Aussi devons-nous encourager toute tentative ayant pour
 objet le bien de l'humanité et la liberté, sans nous demander
 d'où cette tentative vient.
 Il va sans dire que nous avons l'obligation de soutenir le.
@@ -851,12 +837,11 @@ sous la condition de rester pleinement fidèles à notre principe de la lutte de
 La participation du parti socialiste aux pouvoirs publics
 de la société bourgeoise ne doit avoir lieu, selon moi, que
 dans la mesure où le parti peut entrer dans le Parlement,
-! les municipalités ou autres corps politiques de notre État
+les municipalités ou autres corps politiques de notre État
 capitaliste, à l'aide de sa propre force et répudiant des compromissions et des alliances avec les partis bourgeois.
-Les représentants du prolétariat aux assemblées politiu ques, au service de la classe ouvrière opprimée dans ses
+Les représentants du prolétariat aux assemblées politiques, au service de la classe ouvrière opprimée dans ses
 droits politiques et exploitée dans ses intérêts économiques,
-ont la tâche d'intervenir dans la législation et l'adminis-
-à tration d'accord avec leurs principes pour défendre le prolétariat asservi et pour empêcher les pouvoirs publics de se
+ont la tâche d'intervenir dans la législation et l'administration d'accord avec leurs principes pour défendre le prolétariat asservi et pour empêcher les pouvoirs publics de se
 faire les instruments de la spoliation et de l'oppression de
 la masse populaire par la classe capitaliste.
 Pour cette tâche, il n'y a aucun parti bourgeois qui puisse
@@ -872,8 +857,7 @@ principe, il est évident que le ministre social-démocrate,
 condamné nécessairement à faire partie de la minorité du
 cabinet bourgeois paralyse, au sein même de ce cabinet, la
 
-[p. 69] force d'action de son propre parti quand il s'agit de réa- y
-liser ou même de favoriser dans une mesure plus ou moins
+[p. 69] force d'action de son propre parti quand il s'agit de réaliser ou même de favoriser dans une mesure plus ou moins
 notable ses idées en se déclarant solidaire avec ses collègues du ministère et étant obligé de couvrir de son nom
 leurs mesures de nature à favoriser les intérêts capitalistes
 et bourgeois.
@@ -886,7 +870,7 @@ sans qu'il y ait besoin pour cela de procurer un portefeuille
 ministériel à un socialiste.
 Mais pour le cas même où il s'agit de répondre à une difficulté surgie de la politique courante /Politik des Tages),
 la social-démocratie ne devrait pas, à mon avis, se laisser
-trainer à la remorque d'un ministère bourgeois.
+traîner à la remorque d'un ministère bourgeois.
 En cas de nécessité, notre parti peut soutenir, encourager
 ou prendre lui-même, à l'aide de réunions, de la presse et
 des institutions publiques qui lui sont accessibles, toutes
@@ -900,7 +884,7 @@ participation au pouvoir ministériel.
 Recevez, chers camarades, des saluts fraternels de votre
 La Petite République du dimanche 31 décembre publiait ces deux réponses
 Le citoyen Belfort Bax est un des représentants les plus célèbres
-de la Social Democratic Federation et un des théoriciens les plus en
+de la Social Démocratie Fédération et un des théoriciens les plus en
 vue du socialisme international.
 Ayant poursuivi de longues études sur la morale et la philosophie,
 
@@ -912,7 +896,7 @@ philosophiques de Belfort Bax. Nous nous bornerons donc à rappeler celles de se
 socialisme, notamment ses retentissantes polémiques avec Karl
 Kautsky sur le matérialisme historique, et tout récemment une
 série d'articles dans lesquels il réfutait les théories de Bernstein.
-J'ai l'honneur de recevoir votre invitation et je réponds
+J'ai eu l'honneur de recevoir votre invitation et je réponds
 volontiers à votre désir.
 
 I.— Pour ce qui est de la première question, je suis d'avis
@@ -958,9 +942,9 @@ classe non socialiste.
 Mais, quelque arrêtées que soient mes opinions à ce
 sujet, je ne voudrais pas être taxé de juger sévèrement un
 camarade qui, dans cette question, a agi contrairement
-mon opinion; surtout étant donné que la question s'est
+à mon opinion; surtout étant donné que la question s'est
 présentée à lui d'une façon tout à fait imprévue et
-une époque où le parti, n'ayant jamais songé à l'examiner,
+à une époque où le parti, n'ayant jamais songé à l'examiner,
 n'avait naturellement pu la trancher.
 
 Avec mes salutations fraternelles.
@@ -971,7 +955,7 @@ scandinaves a su acquérir une importance telle qu'il y est devenu
 un des facteurs les plus puissants de la vie sociale. Cela::e s'applique pas seulement au Danemark. En Norvège, d'où nous vient
 l'article qui suit, le parti socialiste, quoique moins fort qu'au
 Danemark, est une puissance avec laquelle tous les autr:s partis
-doivent compter. Tout le monde sait, notamment, que si les démocrales qui forment aujourd'hui la majorité au Storthing (Chambre
+doivent compter. Tout le monde sait, notamment, que si les démocrates qui forment aujourd'hui la majorité au Storthing (Chambre
 des députés) sont sortis victorieux, aux dernières élections, de la
 lutte contre les partis de la droite, ils le doivent, pour une trés
 large part, au parti socialiste, dont le citoyen Ludwig Meycr, en sa
@@ -995,7 +979,7 @@ elle se présente est à trancher chaque fois selon les circonstances.
 D'abord, naturellement, il faut savoir si, en entrant dans
 tel ministère, nos représentants pourront vraiment faire
 œuvre socialiste; car, sans cela, ils ne feraient que fournir
-à nos adversaires une enseigne trompeuse, et ils couvriraient ainsi des tendances qui ne sont pas les leurs et qu'ils
+à nos adversaires une enseigne trompeuse, et ils couvrir raient ainsi des tendances qui ne sont pas les leurs et qu'ils
 n'approuvent point. Ensuite, bien entendu, il faudrait que
 le ministère en question n'ait pas une couleur tellement
 marquée et que les circonstances ne soient pas telles
@@ -1003,7 +987,7 @@ que l'entrée d'un socialiste dans son sein puisse jeter de la
 confusion dans les rangs de ceux dont la confiance est la
 base même de l'avancement de notre œuvre.
 
-Quoi qu'il en soit, et pource qui concerne le cas spécial
+Quoi qu'il en soit, et pour ce qui concerne le cas spécial
 qui vous a fait poser la question, une chose est sûre: c'est
 que nous autres, socialistes du Haut-Nord, nous savons gré
 au citoyen Millerand de ce qu'il a déjà fait pour la cause
@@ -1018,7 +1002,7 @@ tant d'honneur et où il obtient tant de résultats pratiques.
 
 Tout autrement simple et facile à résoudre me paraît
 
-- l'autre question que vous posez, à l'occasion de la participation des socialistes au combat pour la revision du procès
+l'autre question que vous posez, à l'occasion de la participation des socialistes au combat pour la revision du procès
 Dreyfus. Ce qui aurait surpris dans un tel combat, ç'aurait
 été de ne pas y trouver les socialistes au premier rang. Car
 l'énergie vitale du mouvement socialiste repose dans cette

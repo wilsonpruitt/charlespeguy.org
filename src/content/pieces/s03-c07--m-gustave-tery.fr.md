@@ -47,26 +47,24 @@ cahier le samedi 28 décembre 1901. +4
 
 _Nous mettons ce cahier dans le commerce; nous le
 ù - vendons un franc.
-à Pour la représentation nous en vendons
+Pour la représentation nous en vendons
 six exemplaires pour cinq francs
-. douze exemplaires pour neuf francs
-Ve, vingt exemplaires pour treise francs.
+douze exemplaires pour neuf francs
+Ve, vingt exemplaires pour treize francs.
 Nous avons publié un dossier de l'affaire Hervé dans
-4 le quinzième cahier de la deuxième série. — Mémoires
+le quinzième cahier de la deuxième série. — Mémoires
 et dossiers pour les libertés du personnel enseignant
 
 et le mouvement ouvrier 1 franc
-34: Nos Cahiers sont édités par des souscriptions men- à
-suelles régulières et par des souscriptions extraordi- à
-naires; la souscription ne confère aucune autorité sur
-: la rédaction ni sur l'administration: ces fonctions
-demeurent libres. é Nous servons:.
-4 des abonnements de souscription à cent francs;
-1 des abonnements ordinaires à vingt francs:
+34: Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
+la rédaction ni sur l'administration: ces fonctions
+demeurent libres. Nous servons:.
+des abonnements de souscription à cent francs;
+des abonnements ordinaires à vingt francs:
 et des abonnements de propagande à huit francs.
 Il va sans dire qu'il n'y « a pas une seule différence
-: de service entre ces différents abonnements. Nous voufe lons seulement que nos cahiers soient accessibles à tout
-8 le monde également.
+de service entre ces différents abonnements. Nous voulons seulement que nos cahiers soient accessibles à tout
+le monde également.
 Le prix de nos abonnements ordinaires est à peu près
 égal au prix de revient: le prix de nos abonnements de
 propagande est donc très sensiblement inférieur auprix
@@ -79,46 +77,46 @@ d'abonnements gratuits.
 paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
 
-: Nous avons en vente à la brair es cahiers Len
-roman de Tristan et Iseut, deuxiè édition, un
+: Nous avons en vente à la librairie des cahiers Len
+roman de Tristan et Iseut, deuxième édition, un
 Re: volume à trois francs cinquante, où plutôt deuxième!
 tirage, puisque les éditeurs ont mauvaise habitude
 de compter les éditions par un certain nombre des
 exemplaires tirés et non par le recommencement, par
-3 le rang du tirage, par le nombre de tirages.
-Heureux ceux de nous qui ont pensé à temps à se curer la première édition. Les éditeurs en effet ont eu
-38 depuis la mauvaise idée de mettre à la première page
+le rang du tirage, par le nombre de tirages.
+Heureux ceux de nous qui ont pensé à temps à se procurer la première édition. Les éditeurs en effet ont eu
+depuis la mauvaise idée de mettre à la première page
 de la couverture, pour le deuxième tirage, un frontispice
 vert, censément artistique, représentant les facies de
 Tristan et Iseut. Les éditeurs ignoraient sans doute que
-; 4 Tristan et Iseut nous paraissent assez bien dessinés à
-3 dansle français de l'auteur.
+Tristan et Iseut nous paraissent assez bien dessinés
+dans le français de l'auteur.
 « 58 M. Bédier a patiemment, fidèlement restitué pour
 4 nous l'image fruste laissée par les vieux poètes. Je me
-SRE représente celte image d'après le texte. De quel droit
-+2 un dessinateur vient-il interposer, entre l'image origiT4 nale et la représentation que j'en ai, une image qu'il
+représente cette image d'après le texte. De quel droit
+un dessinateur vient-il interposer, entre l'image origiT4 nale et la représentation que j'en ai, une image qu'il
 “He plus ou moins. Il faut respecter cette liberté du lecteur. À
 Dre Naturellement l'auteur n'en savait rien et ne s'en «
 aperçut que quand le livre apparaissait aux galeries
-2 a de l'Odéon. Il faut pourtant respecter la liberté de
-l'auteur. ,
-54 Je conseille d'acheter en temps utile du second tirage.
-À On ne sait pas jusqu'où peut aller le zèle d'un éditeur, À
+de l'Odéon. Il faut pourtant respecter la liberté de
+l'auteur.
+Je conseille d'acheter en temps utile du second tirage.
+On ne sait pas jusqu'où peut aller le zèle d'un éditeur, À
 4 quand il est éditeur d'art.:
 à Je m'applaudis tous les jours, devant de tels
 exemples, d'avoir voulu faire des éditions, d'avoir
-“AS continué à en faire après un premier essai malheureux.
+continué à en faire après un premier essai malheureux.
 RS: Il est de plus en plus indispensable qu'il y ait des
 institutions exprès pour sauvegarder la pleine liberté
 . delauteuret du lecteur.
 
-RÉPONSE .
+RÉPONSE
 
 La réponse que l'on va lire nous a été envoyée par
 M. Gustave Téry après qu'il eut reçu le cinquième
 
-encore le sixième
-Tu dérailles, mon cher Péguy. L'autre jour tu m'as -
+cahier de la troisième série, et quand il n'avait pas encore le sixième
+Tu dérailles, mon cher Péguy. L'autre jour tu m'as
 félicité publiquement d'avoir acheté un second exemplaire du quinzième cahier de la deuxième série, où
 M. Daniel Delafarge prenait contre moi la défense de
 M. Brunetière. Tu en tirais cette conclusion superbe
@@ -126,12 +124,11 @@ que Les mœurs de la véritable liberté s'élargissaient
 parmi nous et que c'était un commencement de révolution beaucoup plus important que tous les parlementarismes (1).
 J'en suis encore « baba ». A vrai dire, quand je suis
 allé quérir cet autre exemplaire, j'avais totalement
-oublié qu'il y était question de moi. Je voulais simple-
-. ment me procurer un dguble des articles où Gustave
+oublié qu'il y était question de moi. Je voulais simplement me procurer un double des articles où Gustave
 Hervé donne si joliment la réplique à l'archiprêtre de
 Sens. Or, ces articles se trouvent dans le même cahier
 (1) Je cite exactement: « Depuis six mois l'expression je me désabonne a complètement disparu de notre vocabulaire. Ayant reçu le
-quinzième cahier, Gustave Téry a négligé dese désabonner. Il en a
+quinzième cahier, Gustave Téry a négligé de se désabonner. Il en a
 même acheté un second exemplaire. Si les mœurs de la véritable
 liberté intellectuelle peuvent s'introduire, se maintenir et s'élargir
 parmi nous, je le déclare à nouveau, c'est un commencement de.
@@ -149,7 +146,7 @@ oublié deux choses: la première, c'est qu'il s'agissait
 d'un manuel à l'usage des classes, et non d'une œuvre
 destinée au grand public. Puisque ton collaborateur me
 rappelait justement au respect de la « vieille distinction
-des genres je pense qu'il est inutile d'insister sur
+des genres », je pense qu'il est inutile d'insister sur
 celle-là. Ce que je reproche à M. Brunetière, c'est précisément de l'avoir méconnue, d'enseigner l'histoire en
 polémiste, d'oublier qu'il s'adresse à des rhétoriciens et
 de leur offrir, sous une étiquette scolaire, un discours
@@ -168,7 +165,7 @@ obéir aux exigences de la mise en pages et ne pas
 contrister inutilement le meilleur des camarades, j'avais
 été contraint de simplifier quelque peu les périodes
 polypattes de Ferdinand le Catholique, si j'avais
-resserrer ou supprimer, tes lecteurs attentifs ont pu se
+dû resserrer ou supprimer, tes lecteurs attentifs ont pu se
 convaincre que, du moins, en mes citations, je n'avais
 rien omis d'essentiel.
 
@@ -178,7 +175,7 @@ la main sur cet article, — qui n'a pas vu le jour. Pourquoi? Parce que Lejeune
 ça, tous nos chercheurs de tares vont demain s'écrier
 que nous défendons aux instituteurs de faire de la propagande socialiste ». Je suis tombé de mon haut. « Mais
 je n'ai jamais écrit pareille chose!.… » L'honnête
-Lejeune, qui a l'expérience de la perfidie professionnelle, s'est mis à rire. Ça « ne fait rien, vous verrez...
+Lejeune, qui a l'expérience de la perfidie professionnelle, s'est mis à rire. « Ça « ne fait rien, vous verrez...
 Ah! vous ne les connaissez pas. » C'est en vain que
 j'ai retapé ma copie, pour prévenir toute équivoque.
 L'article n'a pas été inséré: il était encore trop libéral.
@@ -191,9 +188,9 @@ Donc, mon cher Péguy, je n'avais pas mérité le bon
 point que tu m'as décerné l'autre mois. Je ne mérite pas
 davantage la punition que tu m'infliges aujourd'hui. Je
 
-Le soir de la séance où le Conseil supérieur de l'Instruction publique avait condamné Hervé, celui des juges qui
+lis dans le cinquième cahier de la troisième série: Le soir de la séance où le Conseil supérieur de l'Instruction publique avait condamné Hervé, celui des juges qui
 depuis le commencement de l'affaire et dans les débats
-mêmes avait défendu l'accusé avec le plus de patience A TRE
+mêmes avait défendu l'accusé avec le plus de patience
 exacte, avec le plus de sérieux, avec le plus de sûreté,
 quittant la séance, rencontra M. Gustave Téry.
 — Eh bien? demanda Téry.
@@ -212,7 +209,7 @@ des Cahiers pour achever de dire mon sentiment sur
 l'incident Denis-Deherme. Je t'expliquerai tout à l'heure
 pourquoi je ne l'ai pas fait. La semaine dernière encore,
 toujours à ce même propos, Charles Guieysse ayant
-mue écrit dans son excellente étude sur les Universités
+écrit dans son excellente étude sur les Universités
 populaires que j'avais fulminé contre Deherme, que
 j'étais tout simplement un autoritaire, un démagogue,
 et que j'avais hurlé, j'ai cru devoir envoyer quelques
@@ -222,9 +219,9 @@ démagogique l'article où je commentais en termes très
 mesurés, très académiques la belle lettre que M. Gabriel
 Séailles m'avait fait l'honneur de m'écrire, M. Guieysse
 m'a répondu fort courtoisement que « tout jugement
-pour lui.était toujours revisable ». De ton côté, moncher
+pour lui.était toujours revisable ». De ton côté, moucher
 Péguy, spontanément et avec une bonne grâce dont je
-, te remercie, tu m'as offert d'insérer une rectification
+te remercie, tu m'as offert d'insérer une rectification
 
 dans ton prochain cahier. Je ne te l'ai pas envoyée.
 J'avais alors de multiples soucis, — civils et militaires
@@ -239,7 +236,7 @@ la première façon de témoigner son libéralisme, mon
 cher Péguy, c'est d'admettre que nos voisins puissent entendre différemment la liberté.
 
 Si je te rappelle ces deux récents souvenirs, c'est
-pour te faire bien comprendre quelle a été ma... sur- prise en feuilletant ton dernier cahier. Je néglige nos
+pour te faire bien comprendre quelle a été ma... surprise en feuilletant ton dernier cahier. Je néglige nos
 rapports antérieurs, et je me borne à retenir que
 la veille encore tu me donnais une marque d'amitié.
 Tout à coup, pan! sans crier gare, tu me tombes dessus,
@@ -280,7 +277,7 @@ Avec quelques journalistes, j'attendais depuis une
 heure au ministère la sortie des juges. Dès qu'on
 ouvrit les portes de la salle où délibérait le conseil,
 nous entrâmes et j'allai tout droit vers Gustave Hervé.
-passage pour lui demander — tu devines avec quelle
+A mi-chemin, je rencontrai M. X. et je l'arrêtai au passage pour lui demander — tu devines avec quelle
 émotion
 — Eh bien?
 
@@ -293,7 +290,7 @@ M. X. m'avait bien dit déjà, à plusieurs reprises, que
 
 j'avais mal servi la cause d'Hervé et que j'avais commis
 des imprudences. Libre à lui de penser que notre
-tactique était maladroïte; mais d'autres — et l'intéressé
+tactique était maladroite; mais d'autres — et l'intéressé
 lui-même — en jugeaient autrement. Il ne me plaît pas
 de rechercher ici les mobiles secrets de certaines prudences. Ce qui est sûr, c'est que ce n'était pas l'instant
 de me dire cette chose injurieuse: Votre ami est
@@ -306,11 +303,11 @@ pensée, c'est bien là le sens des insinuations que tu
 
 Alors, avec un mouvement de dépit bien excusable à cette minute et devant ce reproche, j'ai dû répondre
 — Tant mieux! Maintenant nous savons à quoi nous
-en tenir. —
+en tenir. Ou: —
 
 La situation est nette; le problème est posé.
 
-— La guerre est déclarée.
+Ou: — La guerre est déclarée.
 
 Ou... quelque chose d'approchant.
 
@@ -329,14 +326,14 @@ Sache seulement que ce n'est pas uniquement contre
 nos adversaires qu'il n'a fallu défendre Gustave Hervé.
 Je m'en tiens à cette remarque, qui, je l'espère, suflira
 pour t'éclairer. Si j'avais dit: C'est ce que nous voulions. il faudrait traduire: C'est Hervé lui-même
-le voulait.
+qui le voulait.
 
 Et je ne sais si l'affaire Hervé fut close, comme tu le
 prétends, du jour où Gustave Hervé « mit les pieds
-dans les salles de rédaction de Petite République ».
+dans les salles de rédaction de la Petite République ».
 Ce que je sais bien, c'est que je n'ai rien fait pour l'y
 
-4 attirer, ni même pour l'y retenir. Il est venu nous voir,
+attirer, ni même pour l'y retenir. Il est venu nous voir,
 comme il est allé à l'Aurore, estimant sans doute qu'il
 trouverait, comme aux Cahiers de la Quinzaine, des
 amis et des défenseurs. Ce que je sais bien encore,
@@ -353,22 +350,22 @@ Et toi, par là-dessus, voici que tu m'appelles
 Dictateur! A ce mot, Lapicque s'est écrié
 — Téry, dictateur? C'est vrai: il écrit très bien
 
-; sous la dictée.
+sous la dictée.
 
 RÉPONSE
 
 De cette boutade, il t'est loisible de tirer une rosserie
 : j'aime encore mieux ça qu'une calomnie.
-à J'arrive à ton menaçant commentaire. Il paraît que
+J'arrive à ton menaçant commentaire. Il paraît que
 je te dois des comptes, et tu t'apprêtes à me les
-demander. Soit. Soufire que je prenne les devants,
+demander. Soit. Souffre que je prenne les devants,
 sans attendre les délais bizarres que tu m'assignes.
 Quand on accuse quelqu'un, on s'applique à formuler
 clairement ce dont on l'accuse. Si ta méthode est
 inconsidérée, je ne te fais pas l'injure de croire qu'elle a
 quelque rapport avec celle de Basile. Dis tout ce que
 tu sais, tout de suite. Quoi? Qu'est-ce qu'il y
-Autant qu'il m'est permis d'en juger par tes prétéritions ténébreuses et les quelques réflexions dont
+a? Autant qu'il m'est permis d'en juger par tes prétéritions ténébreuses et les quelques réflexions dont
 Hervé m'a fait part, tu te proposes apparemment de
 me citer à comparoir par-devant l'intègre Péguy sous
 l'inculpation d'arrivisme? Je guette le mot au bord de
@@ -395,7 +392,7 @@ Non, pas encore. J'entends des malins qui disent
 « y a d'autres formes de l'arrivisme. Téry veut se
 faire une brillante situation dans la presse. » Et c'est
 sans doute pour cela, dis-le donc! que j'ai traité l'affaire
-Hervé non pas en « universitaire mais en journaliste,
+Hervé non pas en « universitaire », mais en journaliste,
 assoiffé de réclame. — Voir plus haut.
 
 Voici donc quelle est ma « brillante situation ».
@@ -444,7 +441,7 @@ te cacher, sûr de ta discrétion. Je veux te voir.
 [p. 12] CnarLes PÉGUY
 Quand la réponse de Téry me parvint, j'avais
 commencé à rédiger le témoignage que je veux contribuer à l'éclaircissement du cas Hervé. Je continuerai
-cetterédaction. Mais je veux déblayer mon témoignage
+cette rédaction. Mais je veux déblayer mon témoignage
 en répondant point par point à la réponse de Téry.
 Toutefois je ne me laisserai pas conduire aujourd'hui à
 faire le procès de Téry.
@@ -467,7 +464,7 @@ l'espèce. Mais j'ai dit, espéré qu'il devenait ou redevenait libéral. S'il v
 [p. 13] que nous avons de son acte, j'y consens. Pourquoi jouer à l'humilité? C'est encore un orgueil.
 
 — Conclusion superbe. Conclusion qui me consolait
-un peu. Espérance qui naissait. Je ne la tiraispas du
+un peu. Espérance qui naissait. Je ne la tirais pas du
 seul cas Téry. Je considérais son acte comme un
 symptôme rassurant. J'avertis nos abonnés une fois
 pour toutes que je me trompe souvent sur les hommes.
@@ -513,12 +510,12 @@ dangers que de travailler dans le manuel de M. Brunetière. Je demande pour les 
 pour les philosophes, la liberté salubre que M. Téry
 veut bien accorder au grand public.
 
-En second lieu que la place de Téry lui soit strictement mesurée dans Petite République, c'est affaire
+En second lieu que la place de Téry lui soit strictement mesurée dans la Petite République, c'est affaire
 entre eux. Comme lecteur je dois dire à M. le citoyen
 Lejeune que les longs articles de Jaurès m'intéressent
 beaucoup plus dans le journal que la poussière des
 Échos. Sur la longueur des phrases que Téry devrait
-citer, plaisanterie un peu usuelle denormalien. Lecteur
+citer, plaisanterie un peu usuelle de normalien. Lecteur
 attentif, je crois que le raccourci a été mal fait, qu'il
 est tendancieux.
 
@@ -535,7 +532,7 @@ PARLEZ RAISON
 
 Un de nos camarades instituteurs me demande
 Auriez-vous l'obligeance de nous indiquer dans un de vos articles
-s'il existe quelque ouvrage de « morale socialiste d'histoire,
+s'il existe quelque ouvrage de « morale socialiste », d'histoire,
 d'instruction civique ou de lectures élémentaires socialistes, dont
 les instituteurs puissent s'inspirer et qui soient à la portée de nos
 modestes bourses?
@@ -553,10 +550,9 @@ Non, mon cher camarade, je ne connais pas de livres
 scolaires « socialistes je ne crois pas /qu'il y en ait, et,
 s'il en existait, je n'hésite pas à dire que je ne vous les
 « recommanderais pas car, au point de vue pédagogique,
-ils me paraïtraient détestables.] qu'il en existe. Faut-il
+ils me paraîtraient détestables.] qu'il en existe. Faut-il
 le déplorer? Au risque de voir interpréter dans un sens
-défavorable mon libéralisme intransigeant, —le socialisme -
-m'ést-il pas toujours et partout la liberté? — j'ose dire que
+défavorable mon libéralisme intransigeant, —le socialisme n'est-il pas toujours et partout la liberté? — j'ose dire que
 ce défaut de manuels, de catéchismes socialistes à l'usage
 des enfants honore notre parti.
 
@@ -565,10 +561,9 @@ Comme plusieurs de nos confrères, j'ai cru devoir signaler
 un certain nombre de manuels infectés de cléricalisme et
 de nationalisme. Et je n'ai pas fini de les éplucher. Mais
 nous perdrions le droit d'affirmer que leurs auteurs
-manquent de probité spirituelle, si, füt-ce avec les meilleures
+manquent de probité spirituelle, si, fut-ce avec les meilleures
 intentions du monde, nous suivions leur exemple et si
 
-septième cahier de la troisième série
 [p. 16] nous cherchions à exercer une pression quelconque sur
 l'esprit et la conscience de nos élèves.
 Me direz-vous que le socialisme et le nationalisme n'est
@@ -579,7 +574,7 @@ reprochons très justement à nos adversaires. Nous ne
 devons pas enseigner un catéchisme socialiste; notre devoir
 est d'enseigner la raison. Et cela suflit bien, si vous êtes
 convaincu comme moi, j'en suis sûr, que la raison doit
-nous conduire nécessairement au socialisme. comme je
+nous conduire nécessairement au socialisme. Et comme je
 l'écrivais l'autre jour, s'il en est autrement, ce n'est pas la
 raison qui aura tort, c'est le socialisme.
 Que de votre enseignement rationaliste, de votre exposé
@@ -598,25 +593,25 @@ les pédagogues en soutane, c'est que nous ne sommes pas,
 que nous ne devons pas être, que nous ne voulons pas être
 dogmatiques, c'est-à-dire que nous ne prétendons pas
 apporter à nos élèves des vérités toutes faites. Nous
-4 n'admettons pas le principe d'autorité, sous quelque forme
+n'admettons pas le principe d'autorité, sous quelque forme
 qu'il se présente. N'abusons donc pas de notre autorité
 d'éducateurs, quand bien même ce serait pour hâter le
 triomphe d'une cause que nous jugeons bonne. Il n'est
 qu'une autorité, celle de la raison. Qu'elle ait le dernier
 mot, c'est tout notre souci,
 Il n'y a pas de morale socialiste, il n'y a pas d'histoire
-? socialiste. Et Jaurès, qui laisse à tous ses collaborateurs
+socialiste. Et Jaurès, qui laisse à tous ses collaborateurs
 l'entière liberté, qui nous laisse à tous le droit de dire ici
 
 [p. 17] toute notre pensée, me permettra d'observer que, de la belle
 œuvre dont il est le collaborateur principal, une seule
 chose me paraît fâcheuse: le titre.
 
-à Il ne s'agit pas d'ailleurs d'une publication « à l'usage des
-écoliers ». Et à ce propos, je crois devoir répondre en passant À
+Il ne s'agit pas d'ailleurs d'une publication « à l'usage des
+écoliers ». Et à ce propos, je crois devoir répondre en passant
 à un autre de nos camarades, que si je me suis permis de
 souligner les tendances réactionnaires du « Manuel de
-l'Histoire de la littérature française publié par M. Brunetière, c'est précisément qu'il s'agit d'un « manuel ». Certes,
+l'Histoire de la littérature française », publié par M. Brunetière, c'est précisément qu'il s'agit d'un « manuel ». Certes,
 je ne conteste pas à M. Brunetière « le droit de dire sa
 pensée sur Rabelais et sur Voltaire ce que je lui conteste,
 c'est le droit de faire, sous couleur d'enseignement, une
@@ -627,12 +622,11 @@ et le maître. Et si je ne crois pas qu'il soit utile, ni même
 honnête de mettre entre les mains de nos écoliers des
 ouvrages inspirés par un esprit de parti, quel que soit le
 parti, en revanche, mon cher camarade, cette réserve faite,
-je retrouve toute ma liberté pour répondre à votre pre- -
-mière question et vous conseiller de lire attentivement
+je retrouve toute ma liberté pour répondre à votre première question et vous conseiller de lire attentivement
 
 Les catalogues de la « Bibliothèque socialiste »
 
-Société nouvelle de librairie et d'édition (17, rue Cujas), de
+et de la Société nouvelle de librairie et d'édition (17, rue Cujas), de
 la Librairie de propagande socialiste (31, rue Croix-desPetits-Champs), de la Bibliothèque ouvrière socialiste
 (12, rue du Commandeur), de la Librairie des Cahiers de la
 Quinzaine (16, rue de la Sorbonne), de la Librairie Cornély
@@ -649,9 +643,9 @@ deux excellents recueils de conférences populaires publiés par la
 librairie Cornély: Pour l'Ecole laïque, de Jacob; — Pour la démocratie française, de C. Bouglé.
 
 $. [p. 18] — Il est tout à fait regrettable que Téry n'ait pas
-apporté cet article aux cahiers quand Petite République l'eut refusé.
+apporté cet article aux cahiers quand la Petite République l'eut refusé.
 
-$. — me semble qu'il y a un écart notable entre cet
+$. — Il me semble qu'il y a un écart notable entre cet
 article de M. Téry et sa conduite habituelle.
 
 $. — Je ne décerne aucun bon point. Je n'inflige aucune punition. Téry ne me voit jamais dans les distributions de prix socialistes, où il va, où il parle.
@@ -677,7 +671,7 @@ Je ne me suis peut-être pas assez précipité.
 Téry a-t-il évité soigneusement la précipitation?
 
 Je n'ai aucune prévention contre Téry; lui-même en
-fournit plusieurs preuves aux paragraphes suivants. $. —
+fournit plusieurs preuves aux paragraphes suivants.
 
 [p. 19] Je n'ai jamais rien fait qui autorisât Téry à me
 croire son ami ni à se croire mon ami. Nous avons
@@ -685,7 +679,7 @@ toujours été bons camarades, ce qui n'a pour ainsi dire
 aucun sens. Nous avons été rue d'Ulm ensemble, pendant an, à deux promotions de distance. Nous nous
 tutoyons donc. Cela doit-il conférer une immunité réciproque dans les batailles civiques? Allons-nous sortir
 des lignes et nous envoyer ces paroles ailées
-— N'est-ce pas toi le vaillant Téry qui demeuraisau
+— N'est-ce pas toi le vaillant Téry qui demeurais au
 Palais pendant que ma promotion songeait à la
 licence ? —
 
@@ -706,7 +700,7 @@ l'ami, au sens où un homme jeune et de ma situation
 peut se dire l'ami d'un aussi grand orateur. Même je
 suis presque allé pour Jaurès au devant des critiques à lui faire. Je lui ai fait, je crois, des critiques préventives.
 
-$. [p. 20] — Pour moi aussi tout jugement est revisable.
+[p. 20] — Pour moi aussi tout jugement est revisable.
 
 $. — Oui, l'article que nous avons reproduit prouverait du libéralisme. Je ne crois pas que Téry se soit
 conduit et se conduise conformément à cet article.
@@ -754,9 +748,9 @@ aurait droit de taper sur tout le monde et nous n'aurions
 pas le droit de taper sur lui, parce qu'il sait bien donner
 la poignée de main, parce qu'il a le regard chaud?
 Lui-même il ne le croit pas, puisque dans le même
-temps qu'il me donnaitses meilleures poignées de main
-il étouffaittant qu'il pouvait les cahiers dans la Petite
-République. On est prié de calculer combien le eompte
+temps qu'il me donnait ses meilleures poignées de main
+il étouffait tant qu'il pouvait les cahiers dans la Petite
+République. On est prié de calculer combien le compte
 rendu de nos cahiers tient de place dans la Petite
 République. Le Jean Coste même, qui fut un si gros
 événement universitaire, qui était au cœur de la
@@ -769,12 +763,12 @@ cause n'ai pas exigé qu'on insérât ma réponse, qui ai
 attendu dix mois, qui eusse attendu toujours si on n'eût
 pas recommencé.
 
-$. [p. 22] — En sommes-nous à ce point que nous jugeons
+[p. 22] — En sommes-nous à ce point que nous jugeons
 nos camarades, nos amis, nos collaborateurs, les
 hommes sur leur affabilité? Il est fort aimable, dit-on
 de gens qui doivent avoir les plus gros soucis. Et avec
 ça ? madame: comme si les qualités qui font le bon
-vendeur à l'étalage étaient celles aussi que nous deman- dons à nos chefs.
+vendeur à l'étalage étaient celles aussi que nous demandons à nos chefs.
 
 $. — Sans crier gare. Je n'ai pas attendu pour avertir
 les intéressés. Je n'ai pas fait, je ne fais pas le prophète
@@ -791,7 +785,7 @@ serait dommage que nous fussions conduits par des
 
 Je ne l'ai pas accusé d'une malpropreté. Je n'ai
 pas dit, aucun n'a entendu qu'il était aux gages de
-M. Leygues pour nous faire perdre la bataille. Je l'accuse, et non pas en termes sibyllins, au fnoins de
+M. Leygues pour nous faire perdre la bataille. Je l'accuse, et non pas en termes sibyllins, au moins de
 légèreté.
 
 Heureusement pour nous, nous n'avons pas dans ces
@@ -802,7 +796,7 @@ Bazaine partout. Mais nous sommes forcés de constater
 qu'il y a un nombre incroyable de Mac-Mahon, ducs
 de Magenta, parmi nos chefs.
 
-$. [p. 23] — J'ai dit que nos chefs nous faisaient battre d'un
+[p. 23] — J'ai dit que nos chefs nous faisaient battre d'un
 cœur léger. Il y paraît au ton même de Téry. Ce n'était
 donc pas sibyllin. Cette affaire me passionnait tant que
 je fus triste de la défaite jusqu'à en tomber malade.
@@ -852,16 +846,15 @@ duel prompt de paroles, bref, deux méthodes se bravent,
 deux vaincus s'affrontent, la contrariété profonde éclate
 en deux formules frappées. Il appelle ça un dialogue
 indifférent. Il n'est pas homme de théâtre.
-$. — Grossièreté. Il est exigeant, le chef. Depuis six -
+$. — Grossièreté. Il est exigeant, le chef. Depuis six
 mois que nous soutenons une bataille universitaire
 pour la défense de nos rares libertés, nous nous sentons
 battus de jour en jour par l'ingérence des politiciens.
 [p. 25] Et le dernier soir, au dernier moment, quand ça y est,
-ï comme disent les soldats, nous n'avons pas le droit de
-; leur dire leurs vérités. Il faut encore que nous ayons
-À l'air contents?
-; $. — M. Gallouédec était bien bon de nommer imprudences des actes que je nomme usurpations, par impé-
-, ritie ou par incurie. Votre tactique n'était pas seulement
+comme disent les soldats, nous n'avons pas le droit de
+leur dire leurs vérités. Il faut encore que nous ayons
+l'air contents?
+; $. — M. Gallouédec était bien bon de nommer imprudences des actes que je nomme usurpations, par impéritie ou par incurie. Votre tactique n'était pas seulement
 maladroite. Elle était fausse.
 
 à $. — D'autres en jugeaient autrement. Les perpétuels
@@ -878,14 +871,12 @@ affirmation est capitale dans la réponse de Téry. Je
 n'ai pas le droit de la révoquer en doute. Hervé vint
 aux cahiers au commencement de son affaire. Il parlait
 de la Petite République un peu plus sévèrement que moi. Il parlait de Téry un peu plus provisoirement que
-; À moi. Il n'avait nullement la politique de Téry. Peu après
+moi. Il n'avait nullement la politique de Téry. Peu après
 quand je lui demandai pourquoi il se rangeait à la politique de Téry et de la Petite République, il me donna
 
-« l'impression qu'il suivait par faiblesse, et non par assen-
+« l'impression qu'il suivait par faiblesse, et non par assentiment. Si en même temps il donnait aux politiques, à
 
-… timent. Si en même temps il donnait aux politiques, à
-
-… Téry, l'impression qu'il était avec eux, la responsabilité
+Téry, l'impression qu'il était avec eux, la responsabilité
 de Téry décroît, mais la responsabilité de Hervé croît [p. 26] d'autant. Je retire donc provisoirement ce que j'ai dit
 qui pouvait faire croire que la responsabilité de Téry
 était totale, et je discuterai dans mon témoignage les
@@ -906,28 +897,28 @@ formelle, formulée depuis longtemps. $. —
 
 Je fais appel à ceux de nos abonnés, Téry
 compris, qui ont fait de la critique de textes, qui ont
-cherché à établir un texte. Si un manuscrit donnait
+cherché à établir un texte. Si un manuscrit n' donnait
 cette leçon
 Tant mieux! Maintenant nous savons à quoi nous en
 tenir
 Si un second manuscrit 4” nous donnait
 La situation est nette; le problème est posé;
 
-Si un troisième donnait
+Si un troisième a'" donnait
 La guerre est déclarée
 S'il y avait encore beaucoup de manuscrits @y, Gys.. à
 donnant quelque chose d'approchant, et si ces manuscrits étaient aussi incertains que la mémoire de Téry,
 tous les philologues supposcraient que ces leçons
 [p. 27] variables, flottantes, à forme littéraire, seraient les déformations littérarisées d'une leçon non littéraire
-primitive. Etla leçon non littéraire primitive que l'on
+primitive. Et la leçon non littéraire primitive que l'on
 supposerait dans le manuscrit père inconnu À serait
 
-: sans doute la phrase brève et bien sortie: c'est ce que
+sans doute la phrase brève et bien sortie: c'est ce que
 nous voulions.,
 
 : A. — Tant mieux, c'est ce que nous voulions
 
-— Tant a”. — Tant a”. — Tant Ai, A, A
+a'. — Tant a”. — Tant a”. — Tant Ai, A, A
 
 mieux! Main- mieux! La mieux! La Quelque chotenant nous situation est guerre est dé- se d'approsavons à quoi nette; le pro- clarée. chant.
 nous en te- blème est ponir. se.
@@ -941,14 +932,14 @@ tend à corroborer ce texte, et non à le discréditer.
 Philologiquement, je maintiens donc mon texte.
 
 ( A hypothèse égale, mon texte primaire embrasse les
-4 textes secondaires de Téry. Aucun de ses textes seconÀ daires n'embrasse les autres textes secondaires, ni le
-texte primaire. :
+textes secondaires de Téry. Aucun de ses textes secondaires n'embrasse les autres textes secondaires, ni le
+texte primaire.
 
 Téry se rappelle une brève réplique. Mon texte est
 
 bref, les siens ne le sont pas. A nombre égal de
 syllabes, le mien est bref, les siens ne le sont pas. Le
-: mien est du genre bref, les siens sont du genre long.
+mien est du genre bref, les siens sont du genre long.
 
 [p. 28] C'est affaire de genre et de vitesse, non seulement de
 quantité. $. —
@@ -997,16 +988,16 @@ $. — Il fallait défendre Hervé contre lui-même, contre
 ‘Son propre entraînement. $. —
 J'admets parfaitement la traduction: C'est Hervé
 lui-méme qui le voulait. Elle ne va pas contre mon
-; texte. Il est littéralement vrai qu'en un sens Hervé
-; aussi le voulait.
+texte. Il est littéralement vrai qu'en un sens Hervé
+aussi le voulait.
 $. — Si. Hervé a reçu à la Petite République des
-! louanges lourdes, dont il n'a pas semblé assez incommodé. Au fameux banquet, il a reçu un sonnet dans
-1 l'estomac. Comme un sous-préfet en tournée de revision.
+louanges lourdes, dont il n'a pas semblé assez incommodé. Au fameux banquet, il a reçu un sonnet dans
+l'estomac. Comme un sous-préfet en tournée de revision.
 Ce n'est pas l'auteur du sonnet que je blâme. C'est le
-destinataire. $. —
+destinataire.
 
 [p. 30] L'Aurore. Pressensé a beaucoup loué Hervé,
-sans l'écraser. Je ne suis pas suspect d'aimer Gobhier.
+sans l'écraser. Je ne suis pas suspect d'aimer Gohier.
 Mais Gohier a su dire à Hervé les quelques dures
 vérités qu'il fallait, quand il se laissa, lui antiministériel
 forcené, chambrer, traiter, montrer par un journal
@@ -1022,13 +1013,13 @@ $. — Ceci est presque à l'entière décharge de Téry.
 C'est à l'entière charge de Hervé. C'est très grave.
 
 $. — Le mot de Lapicque est très joli. Les scientifiques n'ont pas leurs pareils pour les mots, Si Lapicque
-a beaucoup dicté à Téry, Téry est déchargé d'antant.
+a beaucoup dicté à Téry, Téry est déchargé d'autant.
 Mais nous serons forcés d'examiner les responsabilités
 de Lapicque même. Aucun de nous n'est indiscutable.
 
 J'ai pour la tendresse vivace de Lapicque l'affection
 respectueuse que nous avons tous. Il doit se rappeler
-combien peu nous allämes ensemble à Versailles, un
+combien peu nous allâmes ensemble à Versailles, un
 jour que ce n'était pas pour voir les grandes eaux. Mais
 aucun de nous n'est indiscutable.
 
@@ -1044,7 +1035,7 @@ malin pour cela. Et puis c'est fatigant. La sévérité qu'on
 [p. 31] me reproche est justement un garant contre la calomnie.
 La calomnie vient souvent de sévérités rentrées. Si l'on
 avait été sévère pour Jaurès en temps utile, et si on
-É avait été un peu moins lâche au moment voulu, on
+avait été un peu moins lâche au moment voulu, on
 pouvait barrer la route à la calomnie.
 $. — Mon commentaire n'est pas menaçant. Il me
 fallait annoncer mon intervention, comme aujourd'hui
@@ -1067,7 +1058,7 @@ seraient plus sérieux.
 le crois. Qu'aurait dit Téry si j'avais demandé ces
 comptes plus tôt?
 ) $. — Mes formules étaient claires, pour qui entend le
-français. $. —
+français.
 
 [p. 32] Basile. Nous devons laisser aux quotidiens ce
 moyen de polémique.
@@ -1081,30 +1072,30 @@ plusieurs de ces réflexions. Je publierai le reste. Je suis
 opposé au huis clos.
 Hervé a-til aussi rapporté à Téry et à la Petite
 République tout ce qu'il m'a dit aux cahiers de la Petite
-fait sur le ton tragique ou plaisant, qui ne blessent pas,
+République et de Téry, et s'il a tout rapporté, l'a-l-il fait sur le ton tragique ou plaisant, qui ne blessent pas,
 comme la bouffonnerie de l'esclave antique, ou sur le
-; ton sérieux, qui touche.
+ton sérieux, qui touche.
 $. — Citer à comparoir devant l'intègre Pégur. Si
 cette expression vicieuse est de Hervé, ce garçon a
 commis une mauvaise action. Hervé sait à quoi nous
 employons aux cahiers le peu de temps qui nous reste
 quand nous avons fait la gérance et l'administration.
 Si elle est de Téry, Téry a tort de vouloir me rendre
-. ridicule. Je sais qu'il est facile de me rendre ridicule.
-- Je sais tous les reproches que l'on peut faire à ma
+ridicule. Je sais qu'il est facile de me rendre ridicule.
+Je sais tous les reproches que l'on peut faire à ma
 cravate. Mais c'est mentir que de me représenter comme
-, un par devant qui on comparaît. Il est vrai que les
+un par devant qui on comparaît. Il est vrai que les
 cahiers sont intègres. Aucun plaisantin ne fera que
 j'en aie honte. Mais je hais la pose comme un vice
 et la lèche comme une ordure. Téry le sait. Ce n'est
-4 pas aux cahiers que l'on dit: mon cher maître ou mon
-[p. 33] À cher et grand ami, ni que l'on donne la poignée de main
-È en se cassant le poignet renversé.
+pas aux cahiers que l'on dit: mon cher maître ou mon
+[p. 33] cher et grand ami, ni que l'on donne la poignée de main
+en se cassant le poignet renversé.
 $. — Je hais la peur du ridicule comme une grande
 lâcheté. $. —
 L''inculpation d'arrivisme. J'ai longtemps dit que
 je me demandais si Téry était un arriviste. J'affirme
-à présent qu'il en était un, et qu'il arrive, qu'il est à
+à présent qu'il en était un, et qu'il arrive, qu'il est
 arrivé. Comment! dans une affaire où se jouaient les
 plus grosses libertés, au lieu de faire son devoir à sa
 place, comme nous, parmi nous, il a tiré sa fantaisie à
@@ -1119,22 +1110,21 @@ Défiance. Que Téry se rassure. Ce n'est pas
 encore par la défiance de ses chefs que ce peuple
 pèche. Il pèche par la méfiance de la vérité désagréable.
 — Ostracisme. Que Téry se rassure.
-ostraciser un Jaurès. On ne peut pas ostraciser un jour-
-: naliste qui fait de la démagogie anticléricale. En France
+On a pu ostraciser un Jaurès. On ne peut pas ostraciser un journaliste qui fait de la démagogie anticléricale. En France
 le cléricalisme et l'anticléricalisme sont les seuls qui
-3 nourrissent leurs hommes. Le socialisme pur et l'anarchisme pur laissent crever leurs modestes ouvriers.
+nourrissent leurs hommes. Le socialisme pur et l'anarchisme pur laissent crever leurs modestes ouvriers.
 Et puis l'ostracisme suppose un certain état de gloire
 où Téry n'est pas encore arrivé. Téry est un jeune
 homme. — On n'ostracise que les grands.
 
-$. [p. 34] — Qui décourage les meilleurs vouloirs. Ne nous
+[p. 34] — Qui décourage les meilleurs vouloirs. Ne nous
 attendrissons pas.
 Des amis communs — on a toujours des amis
 communs — m'ont assuré que Téry était profondément
 affecté de mon attaque. Ils sont extraordinaires. Pendant dix-huit mois ils tapent sur tout le monde. Il a été
 d'une insolence féroce contre Deherme, que l'on peut
 aimer ou n'aimer pas, que l'on peut approuver ou
-blämer, mais qui au moins avait derrière lui une œuvre
+blâmer, mais qui au moins avait derrière lui une œuvre
 -et sur lui de gros soucis administratifs, de gros
 embarras financiers, qui enfin était seul contre presque
 tout le monde, qui n'avait pas un gros journal. Puis
@@ -1145,7 +1135,7 @@ Les chers camarades. Qui plus que Téry, autant
 que Téry, sinon Lumet, a usé du chercamarade. Quand
 Lumet fait un gros article de tête sur les Cordicoles,
 qu'est-ce que c'est?
-$. — Le premier. Voici pourquoi. Au restaurant C00pératif, en petite compagnie, en mangeant, en causant,
+$. — Le premier. Voici pourquoi. Au restaurant coopératif, en petite compagnie, en mangeant, en causant,
 à l'heure où l'on dit ce qu'on pense, tout le monde, les
 citoyens disent leur fait aux autorités absentes. Mais
 quand il faut écrire, on laisse le vieux Péguy marcher
@@ -1153,7 +1143,7 @@ tout seul. Je connais ça.
 J'ai vu avec beaucoup de peine sur la troisième page
 de la couverture du Mouvement Socialiste, premier
 numéro de la nouvelle formation, l'annonce des
-Cordicoles. Ce livre ne convient aucunement au public du Mouvement, au public plus large que nous souhai- tons qu'il atteigne.
+Cordicoles. Ce livre ne convient aucunement au public du Mouvement, au public plus large que nous souhaitons qu'il atteigne.
 
 [p. 35] — Imbécile. Merci. $.'—
 
@@ -1168,7 +1158,7 @@ M. Paul Guieysse, M. Vazeille. Et il y a des quantités
 innombrables de parlementaires qui ne sont pas
 députés.
 — Il ne méprise pas le parlementarisme.
-santé. Moi aussi. Je ne redoute que le mal parlementaire.
+Il a de la santé. Moi aussi. Je ne redoute que le mal parlementaire.
 $.— Il ne se sent pas encore de taille à tenir dignement
 son rôle à la Chambre. Pourquoi s'est-il senti de faille
 à tenir dignement un rôle plus considérable et plus difficile dans le pays, dans l'action publique. Il est plus
@@ -1176,17 +1166,17 @@ facile d'être, et il vaut mieux être un député modeste
 qui travaille dans les commissions qu'un journaliste
 capitaine. $. —
 Il a des ambitions plus hautes. J'attends impatiemment qu'il me l'explique. Je crois volontiers qu'elles
-À sont plus hautes. Mais si elles ne sont que plus grosses,
+sont plus hautes. Mais si elles ne sont que plus grosses,
 plus vastes, je suis inquiet. De hautes ambitions ne
 commencent pas leur vie comme la sienne.
 Ce qui m'inquiète c'est justement qu'il croit qu'il n'est
-À pas arrivé, ayant ce qu'il a.
+pas arrivé, ayant ce qu'il a.
 Je veux bien qu'on soit président de la République.
 [p. 36] Les présidents de la République nous embarrassent
 moins que nos propres chefs.
 $. — Je n'ai pas voulu faire de Téry une citation dérobée. Je sais qu'il y aurait déloyauté morale et même
 déloyauté intellectuelle à transporter en imprimé, en
-publié une boutade surprise, un fragment de conversa4 tion privée. Mais le mot de Téry n'est pas cela. C'est un
+publié une boutade surprise, un fragment de conversation privée. Mais le mot de Téry n'est pas cela. C'est un
 mot public prononcé dans une crise publique, et surtout
 ce mot exprime, ramasse admirablement, exactement,
 la politique de Téry. Je n'ai commis en le citant aucune
@@ -1198,37 +1188,36 @@ entendent bien.
 J'ai maintenu cette fin parce qu'elle aurait fait défaut
 à Téry même. Elle est selon moi très importante. Nous
 socialistes nous savons combien importe l'établissement d'un budget, budget public, social, national,
-budget d'une institution, budget privé. Nous ne méprifl sons pas l'économique. Nous savons au contraire,
-à parce que nous voulons soustraire le monde aux servitudes économiques, tout ce que vaut la considération
+budget d'une institution, budget privé. Nous ne méprisons pas l'économique. Nous savons au contraire,
+parce que nous voulons soustraire le monde aux servitudes économiques, tout ce que vaut la considération
 de l''économique.
 J'ai moi-même soulevé ces questions en leur temps. IL
 faut savoir parler argent quand il faut. Il y a une espèce
 de tartufferie à s'en taire,
 $. — Téry ne veut pas se faire une brillante situation.
-11% dans la presse. Ila voulu se faire et il s'est fait une
+dans la presse. Il a voulu se faire et il s'est fait une
 
 [p. 37] brillante situation dans la presse et dans la politique.
-Il y a des situations qui ne sont pas brillantes finan4 cièrement et qui sont brillantes socialement. Il y a des
+Il y a des situations qui ne sont pas brillantes financièrement et qui sont brillantes socialement. Il y a des
 situations qui ne sont pas brillantes financièrement, et
-qui sont le passage indispensable, l'introduction inévitable aux grandes, ou aux brillantes situations, finanE cières. Ce sont des stages. Dans les administrations, il
-; y a detrès grosses situations qui ont exigé des stages
+qui sont le passage indispensable, l'introduction inévitable aux grandes, ou aux brillantes situations, financières. Ce sont des stages. Dans les administrations, il
+y a de très grosses situations qui ont exigé des stages
 peu rémunérés, sinon gratuits. Dans la politique on est
 secrétaire d'un homme influent. Dans le journalisme
-4 aussi. Au commencement on donne sa prose pour
-presque rien, ou même rien. Entendons-nous. Rien gent. Mais beaucoup de publicité, de renommée, de
+aussi. Au commencement on donne sa prose pour
+presque rien, ou même rien. Entendons-nous. Rien d'argent. Mais beaucoup de publicité, de renommée, de
 puissance. Un jeune auteur, un jeune journaliste se
-. croit payé quand il reçoit la publication d'un journal.
-Combien d'auteurs ont payé chez leurs éditeurs l'imJ pression de leurs premiers volumes, de tous leurs volu-,
-mes, souvent majorée. Je ne serais pas étonné qu'il y
-; eût dans les journaux des auteurs payants. Cela doit
-sefaire. C'est un changement d'ordre. Le journal quitte
-1 l'ordre du travail qu'il paie et entre dans l'ordre de la
+croit payé quand il reçoit la publication d'un journal.
+Combien d'auteurs ont payé chez leurs éditeurs l'impression de leurs premiers volumes, de tous leurs volumes, souvent majorée. Je ne serais pas étonné qu'il y
+eût dans les journaux des auteurs payants. Cela doit
+se faire. C'est un changement d'ordre. Le journal quitte
+l'ordre du travail qu'il paie et entre dans l'ordre de la
 publicité qu'on lui paie. L'auteur quitte l'ordre du travail qu'on lui paie et entre dans l'ordre de l'édition, de
 la publicité qu'il paie.
 $. — Les formes de l'arrivisme sont innombrables.
-$. — Ilest vrai, je le dis, qu'il a traité l'affaire Hervé
+$. — Il est vrai, je le dis, qu'il a traité l'affaire Hervé
 non pas en universitaire, mais en journaliste.
-$. — Ilest vraiqu'il est, qu'ils sont assoïffés de réclame.
+$. — Il est vrai qu'il est, qu'ils sont assoïffés de réclame.
 $. — Cela prouve, comme il y a longtemps que je l'ai
 dit, que les collaborateurs de la Petite République, ou
 
@@ -1267,7 +1256,7 @@ sais pas si son chemin est retors. Mais je sais bien qu'il
 est tortu. Même parmi les politiques et les journalistes,
 Téry fait scandale par la tortuosité de ses voies.
 
-$. [p. 39] — Il ne s'agit pas de suivre sa chimère. Je ne
+[p. 39] — Il ne s'agit pas de suivre sa chimère. Je ne
 croyais pas que nous eussions des chimères.
 
 $. — Il ne faut pas mépriser la littérature alimentaire.
@@ -1277,7 +1266,7 @@ Cordicoles étaient de la littérature alimentaire. Si c'est de la littérature 
 Corriger les épreuves d'un éditeur, faire un bon
 article pour une encyclopédie, mettre en latin une thèse
 
-; de doctorat, comme on dit que cela se fait, n'a rien de
+de doctorat, comme on dit que cela se fait, n'a rien de
 déshonorant.
 
 ï $. — Réve orgueilleux de vie et de pensée libres.
@@ -1328,14 +1317,14 @@ de l'homme et du citoyen, était depuis dix ans amoureuse folle d'un bandit en u
 au maintien de son trône; elle était devenue pour lui
 un besoin impérieux, une vraie passion — une passion
 de joueur. Il avait su communiquer sa folie de meurtre
-à la France par l'appât de beaux plumets, d'uniformes À
+à la France par l'appât de beaux plumets, d'uniformes
 criards et tapageurs, par l'appât de décorations, de
 galons, de dotations, tout ce qu'il y avait de jeune et
 de vigoureux dans le pays se ruait sur un signal du
 maître tantôt sur l'Allemagne, tantôt sur l'Autriche, sur
 l'Espagne ou sur la Russie.
 
-; En 1809, sans lâcher l'Espagne agonisante, c'est après
+En 1809, sans lâcher l'Espagne agonisante, c'est après
 l'Autriche qu'on s'acharnait, après une Autriche déjà
 démembrée, dépecée, amputée de provinces plus grandes que l'Alsace. 240.000 hommes étaient en présence
 dans les plaines de Wagram, 120.000 Autrichiens,
@@ -1349,9 +1338,7 @@ lâchaient prise, revenaient au carnage, grisés d'eau-devie, de poudre et de sa
 général Marbot, un des héros de Wagram, il arrive
 souvent que les obus et les bourres de fusil mettent le
 feu aux blés déjà mûrs; mais Wagram fut, de toutes
-les batailles de l'Empire, celle où l'on vit le plus d'in-
-
-- cendies de ce genre. L'année était précoce; il faisait une
+les batailles de l'Empire, celle où l'on vit le plus d'incendies de ce genre. L'année était précoce; il faisait une
 chaleur affreuse, et le terrain sur lequel nous combattions était une immense plaine entièrement couverte de
 céréales. «
 
@@ -1373,7 +1360,7 @@ grande hauteur des moissons empêchait de les apercevoir. Ils vécurent pendant 
 Mais ceux sur lesquels l'incendie avait passé succombèrent presque tous, ce qui fit dire aux soldats que le
 feu de paille avait tué presque autant d'hommes que le
 feu du combat. » (Mémoires de Marbot)
-; Le soir plus de 20.000 hommes restaient couchés sur
+Le soir plus de 20.000 hommes restaient couchés sur
 
 [p. 43] le terrain, éventrés, décapités, rôtis ou blessés,
 20.000 hommes jeunes et pleins de vie, qui avaient des
@@ -1391,7 +1378,7 @@ ou ivres comme leurs hommes! Vous représentez-vous
 ces 100.000 soudards lâchés au milieu des populations
 paisibles et désarmées où il y a des femmes et des
 
-C'est tout cela qu'on a glorifié il y a une dizaine de
+filles? C'est tout cela qu'on a glorifié il y a une dizaine de
 jours à Auxerre !
 
 C'est cette victoire napoléonienne, cette victoire de
@@ -1403,7 +1390,7 @@ d'ouvriers pacifiques et de jeunes paysans laborieux,
 accoutrés pour trois ans d'une ridicule culotte rouge!
 
 C'est cette soulographie de toute une armée, vidant
-les caves des paysans autrich‘ens avant de violer leurs
+les caves des paysans autrichiens avant de violer leurs
 filles !
 
 A quand la glorification de Cartouche, de Pranzini et
@@ -1418,7 +1405,7 @@ Et le mal est plus grand qu'on ne pense.
 La nation est empoisonnée jusqu'à la moelle. Je n'en
 veux comme preuve que le compte rendu paru dans le
 Travailleur Socialiste mème, de la fète anniversaire de
-Le camarade qui a fait ce compte rendu est un bon
+Wagram à Auxerre. Le camarade qui a fait ce compte rendu est un bon
 socialiste, un militant qui a déjà donné des preuves de
 sa haine du militarisme et des patries actuelles, c'est
 d'autant plus douloureux de trouver sous sa plume un
@@ -1436,11 +1423,11 @@ la caserne de tous les cotillons et de tous les guignols
 Erreur, camarade, c'était eux-mêmes des guignols
 chamarrés; ils n'auraient rien balayé du tout, ils
 seraient venus se soûler avec leurs petits-fils et ils
-auraient trouvé que l'armée française depuisleur temps
+auraient trouvé que l'armée française depuis leur temps
 n'avait pas dégénéré.
 Je trouve même que des pitreries suivies d'une [p. 45] soûlerie ne sont pas suflisantes pour commémorer le
 souvenir d'ignominies comme celles de Wagram. Je ne
-- vois qu'une façon vraiment digne et symbolique de
+vois qu'une façon vraiment digne et symbolique de
 célébrer un pareil anniversaire.
 
 Tant qu'il y aura des casernes, pour l'édification et
@@ -1449,7 +1436,7 @@ déshonorer à leurs yeux le militarisme et les guerres
 de conquête, je voudrais qu'on rassemblât dans la
 principale cour du quartier toutes les ordures et tout le
 
-. fumier de la caserne et que, solennellement, en présence
+fumier de la caserne et que, solennellement, en présence
 de toutes les troupes en tenue numéro 1, au son de la
 musique militaire, le colonel, en grand plumet, vint y
 planter le drapeau du régiment.
@@ -1469,7 +1456,7 @@ témoignage que nous publierons.
 [p. 46] C'est une étrange et longue guerre
 que celle où la violence essaie d'opprimer la vérité. Tous les efforts de la
 violence ne peuvent affaiblir la vérité
-à et ne servent qu'à la relever davantage.
+et ne servent qu'à la relever davantage.
 Me voici condamné par les tribunaux universitaires,
 révoqué définitivement et, cette fois, sans le moindre
 traitement.
@@ -1519,7 +1506,7 @@ abonnements au Travailleur Socialiste. À l'appel des
 groupes socialistes, des syndicats ouvriers ou agricoles,
 des loges maçonniques ou des sociétés de libre-pensée
 de l'Yonne j'accourrai avec ma marchandise et, sans
-être un foudre d'éloquence, je me flatie de trouver
+être un foudre d'éloquence, je me flatte de trouver
 preneur. J'irai dans nos campagnes, si délaissées de
 tous nos propagandistes, étudier sur place la question niv Gustave Hervé
 [p. 48] agricole, interroger propriétaires gros et petits, fermiers
@@ -1535,7 +1522,7 @@ puis, par cette propagande, faire une besogne utile
 du mois prochain, après avoir établi un itinéraire
 rationnel. Je demande seulement en retour, aux amis
 qui m'appelleront pour des conférences, de trouver un
-É local, de s'arranger pour que l'entrée en soit gratuite —
+local, de s'arranger pour que l'entrée en soit gratuite —
 autant que possible — et de s'occuper de tous les
 détails matériels pour lesquels je ne me crois pas beaucoup d'aptitude.
 Je les avertis seulement que je ne veux faire la cuisine électorale de personne, ni celle de Pierre, ni celle
@@ -1547,10 +1534,10 @@ luttes électorales qui vont s'ouvrir,
 Qu'on se rassure! Je n'oublie pas l'importante question du viatique; je ne m'embarque pas sans biscuit,
 comme disent les marins bretons. Le ministre de
 l'instruction publique et des théâtres m'ayant fait
-supprimer mon traitement, des collègues ont l'idée,
+supprimer mon traitement, des collègues ont eu l'idée,
 Ne [p. 49] servir quand même. Sur l'initiative de mon ami
-Lapicque, maitre de conférences à la Sorbonne, l'un
-; des quatre universitaires qui vinrent si crâänement
+Lapicque, maître de conférences à la Sorbonne, l'un
+des quatre universitaires qui vinrent si crânement
 déposer pour moi en Cour d'assises, une Caisse de
 secours mutuels se constitue entre membres de l'enseignement pour garantir leur traitement aux professeurs
 ou instituteurs frappés, pour raisons politiques, par
@@ -1575,7 +1562,7 @@ parabole de Jésus le Galiléen, de ce Jésus que je veux
 citer une fois encore dans le Travailleur Socialiste
 — moi qui suis un athée — pour l'édification de notre
 ancien collaborateur, l''éminent et distingué curé-archiprêtre de Sens: « Ne vous inquiétez ni de la nourriture
-; nécessaire à la vie, ni des vêtements dont vous recouvrirez votre corps. Considérez les oiseaux du ciel: ils
+nécessaire à la vie, ni des vêtements dont vous recouvrirez votre corps. Considérez les oiseaux du ciel: ils
 
 [p. 50] ne sèment ni ne moissonnent; ils n'amassent rien dans
 des greniers: cependant votre père céleste les nourrit.
@@ -1590,7 +1577,7 @@ justice et tout cela vous sera donné par surcroît.
 HERVÉ »
 J'ai rédigé le commencement du témoignage que je
 veux contribuer à l'éclaircissement du cas Hervé.
-témoignage passera tout entier en un seul cahier. Je
+Ce témoignage passera tout entier en un seul cahier. Je
 tâcherai d'y approfondir un peu.
 Nous avons publié un dossier de l'affaire Hervé dans
 le quinzième cahier de la deuxième série. — Mémoires
@@ -1633,7 +1620,7 @@ cahiers spécimens que l'on veut, sauf le Jaurès, qui a
 une grosse valeur administrative, qui n'est pas dans le
 commerce, et que nous réservons à nos abonnés fermes.
 Il nous est très utile que l'on nous achète les cahiers
-, indépendants. Ainsi M. Charles Keller nous a commandé
+indépendants. Ainsi M. Charles Keller nous a commandé
 pour Nancy vingt exemplaires de la Grève.
 Si je le puis, je publierai avant Pâques un nouveau
 bilan, non seulement financier, mais de personnes. Je
@@ -1646,10 +1633,10 @@ de treize cents abonnés, lecteurs sérieux patiemment
 choisis, lus d'au moins trois mille personnes. Doit: la
 bonne presse fait un silence total sur cette publication.
 Nos anciens abonnés n'ont pas oublié les rares courriers que notre ami Lionel Landry nous a envoyés de:,
-Chine. Aujourd'hui nous publions de Félicien Challare
+Chine. Aujourd'hui nous publions de Félicien Challaye
 deux courriers d'Indo-Chine.
 
-[p. 53] Comme tu as demandé à un de nos amis de renseigner les abonnés des Cahiers sur la façon dont les
+[p. 53] Novembre 1901 Mon cher Péguy, Comme tu as demandé à un de nos amis de renseigner les abonnés des Cahiers sur la façon dont les
 troupes européennes ont traité les Chinois, tu me
 demandes aussi de dire ce que je sais de la façon dont
 les Français traitent les indigènes en Indo-Chine. Ce
@@ -1671,7 +1658,7 @@ ce fut un Cambodgien, avec qui je causai quelquefois
 
 [p. 54] sur un bateau français allant de Colombo en Égypte. Il
 était dans le ravissement. « Tout le monde, expliquait-il,
-. me traite si bien sur ce bateau: quelle différence avec
+me traite si bien sur ce bateau: quelle différence avec
 les Français de chez nous! Quand ils nous rencontrent
 dans la rue... » Comme ïil savait mal le français, il ne
 trouva pas le mot propre, compléta sa phrase en lançant dans l'air un formidable coup de pied.
@@ -1687,7 +1674,7 @@ coups de serviette, s'amusèrent à les poursuivre dans
 les couloirs. C'étaient le père, la femme, les enfants du
 haut fonctionnaire annamite, désireux de revoir plus tôt
 le parent longtemps absent. Tout le monde à bord
-: s'amusa beaucoup de cette aventure, qui parut très
+s'amusa beaucoup de cette aventure, qui parut très
 drôle.
 A Saïgon, dès mon arrivée, j'allai voir un juge pour
 qui j'avais une lettre d'introduction. Ce juge se trouvait
@@ -1695,7 +1682,7 @@ qui j'avais une lettre d'introduction. Ce juge se trouvait
 il me parla à cœur ouvert. J'exprimai devant lui, naïvement, les opinions courantes en France: le Français
 plus intelligent que l'Anglais, s'intéressant plus que lui
 à l'indigène, le protégeant, l'aimant; l'indigène heureux
-de vivre sous la loi française, ete. Le juge me regarda
+de vivre sous la loi française, etc. Le juge me regarda
 avec stupéfaction: il m'aflirma que les Français d'Indo54
 
 [p. 55] Chine traitent comme des sauvages ces Annamites qui
@@ -1735,9 +1722,9 @@ bien-être.
 
 Or, ce peuple d'une intelligence si fine, d'une sensibilité si délicate, d'une civilisation si avancée, nos
 Français d'Indo-Chine le traitent aussi mal qu'ils
-; traiteraient n'importe quelle peuplade nègre du centre
+traiteraient n'importe quelle peuplade nègre du centre
 de l'Afrique. Noirs ou jaunes, peu importe: pas de
-différences entre ces « sauvages n'est-ce pas? — J'ai.
+différences entre ces « sauvages », n'est-ce pas? — J'ai.
 vu constamment le Français vexer, injurier, brutaliser
 l'indigène. J'ai vu constamment le Français, — affolé
 souvent par la chaleur, l'absinthe, l'opium, — battre le
@@ -1758,35 +1745,34 @@ l'injuriera ou le rudoiera sans raison, pour s'amuser.
 Quelques exemples plus particuliers. Dans un village
 
 [p. 57] du Tonkin, je vois un colon faire venir le chef d'un
-; village, un vieillard, et, parce que le village a mis
+village, un vieillard, et, parce que le village a mis
 quelque lenteur à exécuter certains travaux, lui tirer
-. loreille et le souffleter. Qu'on juge de l'effet produit par
+l'oreille et le souffleter. Qu'on juge de l'effet produit par
 un tel geste dans un pays de gens instinctivement polis
-à qui ont le culte de la vieillesse! — A Hué, un jeune
+qui ont le culte de la vieillesse! — A Hué, un jeune
 Français habite dans un pavillon particulier de l'hôtel
-ï avec une femme indigène; celle-ci réunit un jour à un
-4 5 thé quelques amies; le patron de l'hôtel passe, demande
+avec une femme indigène; celle-ci réunit un jour à un
+thé quelques amies; le patron de l'hôtel passe, demande
 quelle est la maîtresse du Français, ne la touche pas,
 chasse les autres femmes à coups de poing et à coups de
-pied; « il y en lui, beaucoup méchant me dit le soir
+pied; « il y en a, lui, beaucoup méchant me dit le soir
 la maîtresse du jeune Français. — A Hon Gay, deux
 femmes annamites portent mon bagage du port à l'hôtel;
-! une d'elles, une toute jeune fille, par lassitude ou
+une d'elles, une toute jeune fille, par lassitude ou
 curiosité, reste un moment debout sur une marche de
-1 l'escalier devant la maison; le patron de l'hôtel se jette
+l'escalier devant la maison; le patron de l'hôtel se jette
 sur elle et à coups de poing et coups de pied la précipite
-; au bas de l'escalier; très douce, devant cette brutalité,
+au bas de l'escalier; très douce, devant cette brutalité,
 la petite Annamite se contente de sourire. Jamais je ne
 me suis senti, comme à ce moment, rougir de honte, —
 rougir de la honte d'être Européen. — Cependant deux
 jeunes Français, très chics, arrivant avec moi à l'hôtel,
-à s'étonnent de mon indignation: « ces femmes-là;ce ne
+s'étonnent de mon indignation: « ces femmes-là;ce ne
 sont pas des femmes, » disent-ils.
-; Naturellement les pires violences ne se passent pas
+Naturellement les pires violences ne se passent pas
 en public. J'ai de bonnes raisons de croire que
-beaucoup de gradés et de gardes de la milice se comF 4 portent en vrais tyrans dans les postes qu'ils com-
-. mandent, dans les villages placés sous leur protection.
-; Tyrans aussi, sans doute, bien des résidents dans leur
+beaucoup de gradés et de gardes de la milice se comportent en vrais tyrans dans les postes qu'ils commandent, dans les villages placés sous leur protection.
+Tyrans aussi, sans doute, bien des résidents dans leur
 province, bien des colons dans leur concession, bien
 
 [p. 58] des industriels dans ces usines où des femmes et des
@@ -1795,7 +1781,7 @@ pour moins de 50 centimes. — De ces tyrannies cachées,
 quelques échos seulement parviennent aux oreilles du
 voyageur. Il a été su de tous qu'un des plus hauts
 fonctionnaires de la colonie, le lieutenant-gouverneur
-de la Cochinchine, pour un vol minime, fait mettre à
+de la Cochinchine, a, pour un vol minime, fait mettre à
 la torture tout son personnel domestique. J'ai entendu,
 au cercle de Hué, un garde de la milice raconter
 comment il avait, par ordre, torturé des accusés, pour
@@ -1841,15 +1827,15 @@ annamites. Protester contre les cruautés qu'on voit
 commettre, c'est faire preuve d'humanitarisme niais,
 d'idiotie maladive; essayer de pénétrer dans l'intimité
 de certains indigènes, c'est s'aplatir, se déshonorer;
-c'est même trahir. Un fonctionnaire qui cherchait, par curiosité de psychologue, à connaître les indigènes à cultivés de sa ville, me disait qu'il avait dû inter- rompre ces relations, tant ses supérieurs l'avaient
+c'est même trahir. Un fonctionnaire qui cherchait, par curiosité de psychologue, à connaître les indigènes cultivés de sa ville, me disait qu'il avait dû interrompre ces relations, tant ses supérieurs l'avaient
 
-4 blâmé et mal noté. J'ai moi-même paru un grotesque,
+blâmé et mal noté. J'ai moi-même paru un grotesque,
 
-3 aux yeux des jolies Françaises d'Hanoï, pour avoir dit
+aux yeux des jolies Françaises d'Hanoï, pour avoir dit
 
 [p. 60] dans un salon l'émotion que j'avais ressentie à être
-; reçu avec une cordialité délicieuse à la table et dans la
-famille du Huyen (sous-préfet indigène) de Tam Ky.
+reçu avec une cordialité délicieuse à la table et dans la
+famille du Huyen (sous-préfet indigène) de Tarn Ky.
 L'aventure parut si ridicule qu'elle fit le tour de la
 ville.
 Au point de vue des rapports entre Européens et indigènes, les fonctionnaires me paraissent en général
@@ -1873,20 +1859,20 @@ pas, est un lâche, le juge lecteur des Cahiers a été
 traîné dans la boue par l'immonde presse indo-chinoise.
 — Cependant les insultes, les haines n'empêchent pas
 
-[p. 61] - ces braves gens de faire leur devoir. Ce sont des juges surtout qui ont travaillé à faire supprimer la « cadouille dont on fouettait constamment les indigènes
+[p. 61] ces braves gens de faire leur devoir. Ce sont des juges surtout qui ont travaillé à faire supprimer la « cadouille », dont on fouettait constamment les indigènes
 condamnés, accusés ou innocents. Un de ceux qui ont
 participé à cette campagne me disait que c'étaient des
 dreyfusards qui avaient engagé la bataille, encouragés
 par le grand combat livré en France; sans l'affaire
 Dreyfus, on cadouillerait encore les Annamites dans les
 concessions françaises. Ainsi, mon cher Péguy, quand
-nous travaillions tous ensemble à délivrer le capitaine -
+nous travaillions tous ensemble à délivrer le capitaine
 innocent, à délivrer le peuple de France, que la réaction
 
 nationaliste et cléricale s'apprêtait à écraser, nous travaillions aussi, sans le savoir, à sauver de châtiments
 inhumains les malheureux Annamites. Il y a une solidarité de toutes les causes justes et humaines: en
 
-; luttant pour l'une d'elles, c'est toutes les autres aussi
+luttant pour l'une d'elles, c'est toutes les autres aussi
 
 qu'on fait progresser.
 
@@ -1897,10 +1883,10 @@ France une opinion publique bien informée des choses
 coloniales. Une condamnation générale et, pour ainsi
 dire, verbale de la colonisation ne suflit pas: la colonisation est un fait, peut-être (c'est mon sentiment) un
 fait inévitable; il faut tenir compte de tous les faits.
-- Pour agir sur le réel, il faut tenir compte de tout le
+Pour agir sur le réel, il faut tenir compte de tout le
 réel. Ceux qui acceptent le système colonial avec toute
-… sa suite d'horreurs, sont coupables de brutalité nationaliste; mais ceux qui croient résoudre le problème
-- colonial par un vote de congrès condamnant en général
+sa suite d'horreurs, sont coupables de brutalité nationaliste; mais ceux qui croient résoudre le problème
+colonial par un vote de congrès condamnant en général
 toute entreprise coloniale, me paraissent coupables
 
 [p. 62] aussi, à leur manière, coupables de dangereuse impraticité. Les protestations verbales stériles dispensent
@@ -1921,7 +1907,7 @@ beaucoup de journaux républicains disent encore, que,
 si les associations religieuses sont dangereuses en
 France par leur opposition au pouvoir civil, elles
 servent du moins dans le monde la cause de la nation
-française. Je reviéns d'Extrème-Orient avec l'impression très forte que le mal fait par les associations
+française. Je reviens d'Extrême-Orient avec l'impression très forte que le mal fait par les associations
 religieuses en France est minime, comparé au mal fait
 par elles en Indo-Chine. Je veux, mon cher Péguy, te
 citer quelques faits, peu connus ou même ignorés en
@@ -1936,7 +1922,7 @@ s'opposent à elle ou révèlent ses agissements, sont vite
 brisés.
 
 C'est la Société des Missions Étrangères de la rue du
-Bac qui avec les missionnaires espagnols au Tonkin,,
+Bac qui a, avec les missionnaires espagnols au Tonkin,,
 le monopole de la propagande catholique en IndoChine. De l'aveu de tous, les missionnaires de cette
 Société se donnent, avant tout, pour tâche d'enrichir la
 communauté, par divers moyens, notamment par
@@ -1977,7 +1963,7 @@ matériels de leurs clients. » — J'ai eu entre les mains
 un faux commis par le père M., un des pères les plus
 connus en Indo-Chine: il s'agissait, par un faux acte
 de vente antidaté, d'arracher à un Annamite bouddhiste
-une rizière qui lui appartenait, pour la faire donner à -
+une rizière qui lui appartenait, pour la faire donner à
 un Annamite chrétien; un hasard fit découvrir le faux
 au juge, qui prévint le Père de « erreur » qu'il avait
 commise; le Père s'excusa, n'insista pas. Dans un
@@ -1991,16 +1977,16 @@ Je connais une école pour indigènes dans une grande
 ville, où, pour cette raison, on fait tout le possible pour
 ne pas avoir d'élèves chrétiens. Mèmes embarras dans
 
-[p. 65] à les hôpitaux, où les sœurs font un sort très privilégié
+[p. 65] les hôpitaux, où les sœurs font un sort très privilégié
 aux Annamites catholiques, au détriment des autres
 malades.
 
 Quand le résident, le juge ou le docteur est assez
 faible pour donner aveuglément raison au missionnaire,
-À l'Annamite non chrétien voit tous ses droits méconnus.
+l'Annamite non chrétien voit tous ses droits méconnus.
 Et il est courageux et méritoire de résister à la pression
 
-- du bon Père: les fonctionnaires qui s'opposent à la
+du bon Père: les fonctionnaires qui s'opposent à la
 Mission sont vite déplacés ou brisés; un hasard
 étrange disperse aux quatre coins de la colonie les
 rares francs-maçons qui, groupés, seraient dangereux.
@@ -2012,25 +1998,25 @@ peur, on y fasse tout ce qu'elle veut. N'est-ce pas elle
 qui, en déchaïînant en France une violente campagne
 de presse contre Laroche, l'a fait rappeler de Madagascar? En Indo-Chine, comme à Madagascar, il vaut
 
-: mieux avoir pour soi que contre soi la Mission.
+mieux avoir pour soi que contre soi la Mission.
 
 Dans un cas spécial, bien caractéristique, les Pères
 recrutent leur main-d'œuvre par la force. C'est une
-histoire extraordinaire, à peine croyable, vraie pourtant; j'ai recueilli là-dessus des témoignages décisifs, -
-indubitables. Les Pères de la Mission des Bahnars et à de celle du Bas Laos achètent aux sauvages Moïs les
+histoire extraordinaire, à peine croyable, vraie pourtant; j'ai recueilli là-dessus des témoignages décisifs,
+indubitables. Les Pères de la Mission des Bahnars et de celle du Bas Laos achètent aux sauvages Moïs les
 
 Annamites que ceux-ci vont voler dans la plaine; ils
 
 font travailler de force les Annamites ainsi achetés, les
 
-É gardant à la Mission soi-disant pour les convertir
+gardant à la Mission soi-disant pour les convertir
 ensuite ils les renvoient, vieux ou incapables de travail, dans leur famille, moyennant une forte rançon. Je ne
 
 sais s'il est exact, comme on l'aflirme, dans les régions
 
 de l'Annam limitrophes des territoires Moïs, que les
 
-[p. 66] Pères organisent eux-mêmes ces expéditions: il sufit
+[p. 66] Pères organisent eux-mêmes ces expéditions: il suffit
 qu'ils les encouragent indirectement, en récompensant
 à bon prix (un buflle et deux marmites, dit-on) les Moïs
 qui se livrent à ce commerce. Les Pères nomment cet
@@ -2041,7 +2027,7 @@ Quant à la façon dont les missionnaires étendent leurs terres, elle est édif
 vilains tours dont se plaignent certains colons européens: il paraîtrait que parfois le missionnaire, dont la
 rizière touche une concession, prête obligeamment au
 concessionnaire sa docile main-d'œuvre chrétienne,
-puis brusquement la retire, obligeant ainsi le colonà
+puis brusquement la retire, obligeant ainsi le colon à
 vendre la terre mise en valeur, et se trouvant là, comme
 par hasard, pour la racheter à un prix avantageux. —
 C'est surtout au détriment des indigènes et par l'usure
@@ -2060,7 +2046,7 @@ quand l'indigène sait qu'il mourra de faim sans les
 secours des bons Pères, il se fait chrétien.
 
 [p. 67] En Cochinchine, la Société des Missions Étrangères
-jouit de la personnalité civile; au Tonkin eten Annam,
+jouit de la personnalité civile; au Tonkin et en Annam,
 les Pères se lèguent par testament, d'individu à individu, les biens de la Mission. Il est même arrivé cette
 drôle d'histoire en Annam: le Père D. avait acquis des
 terres pour la Mission; un jour il se défroqua, refusa de
@@ -2073,11 +2059,11 @@ rendre. — On affirme que, soit directement, soit
 indirectement sous des noms de missionnaires européens ou de Pères indigènes, la Mission posséderait
 une grande partie de la colonié.
 
-En tout cas, les Pères « font de l'argent comme on
-dit en Indo-Chine. De temps en temps, un Père spécialement choisi verser la forte somme rue du Bac.
+En tout cas, les Pères « font de l'argent », comme on
+dit en Indo-Chine. De temps en temps, un Père spécialement choisi va verser la forte somme rue du Bac.
 Quelques mois avant les électiohs, par exemple. Les
 
-; rizières dela colonie que s'est conquise à prix d'or et de
+rizières de la colonie que s'est conquise à prix d'or et de
 sang la République française, paient une partie de la
 campagne menée en France contre la République.
 
@@ -2088,11 +2074,11 @@ la ville: à Pnom Penh, c'est par un pont-levis qu'on y
 pénètre. D'ailleurs les Pères possèdent souvent aussi, à
 Haïphong par exemple, une partie de la ville non chrétienne, — Dans le quartier catholique, les Pères, [p. 68] quelquefois, accumulent des armes, soi-disant contre les
 pirates. On dit qu'ils y lèvent de véritables impôts. Ils
-: ont leur sceau: « Indo-Chine Française: Mission de—
+ont leur sceau: « Indo-Chine Française: Mission de—
 et de ce sceau, ils usent pour donner une allure officielle
 à leurs proclamations aux indigènes. Ils ont aussi leur
 drapeau. En arrivant au Tonkin, la première chose que
-je vis, ce fut, sur un « sampan un drapeau tricolore
+je vis, ce fut, sur un « sampan », un drapeau tricolore
 avec la croix sur la partie blanche, le drapeau de la
 Mission. — Sous ce drapeau de la Mission, il doit se
 passer d'étranges choses, qu'on soupçonne plus qu'on
@@ -2110,7 +2096,7 @@ fait: il a fait pousser le rotin à côté de l'Annamite
 c'est pour s'en servir. »
 Ce qui est grave, c'est que les missionnaires introduisent parmi une population éminemment pacifique un
 dangereux esprit de guerre intestine. L'Annamite est
-naturellement d'une admirable tolérance religieuse. Les à
+naturellement d'une admirable tolérance religieuse. Les
 lettrés adhèrent à la morale purement philosophique de
 . Confucius; le peuple mêle un vague bouddhisme à des
 superstitions variées. Devant moi, un de mes amis
@@ -2119,7 +2105,7 @@ superstitions variées. Devant moi, un de mes amis
 Bouddha, croyant que son fidèle a brûlé pour lui de lor,
 lui rende, après sa mort, en or, ce qu'il aura brûlé en
 
-; papier: « toi connaître, dit le « boy toi ne pas
+; papier: « toi connaître, dit le « boy », toi ne pas
 croire; Bouddha, lui, beaucoup bête, lui ne pas
 connaître, lui croire. » — L'Annamite, naturellement si
 peu religieux, est parfaitement tolérant. Mais, à cause
@@ -2129,16 +2115,16 @@ l''Annamite chrétien, pour des raisons d'ordre économique: appuyé toujours pa
 par les autorités, l'Annamite chrétien lui fait tous les
 torts, lui vole son bien, sa rizière. Un des moins mauvais journaux du Tonkin publiait, en décembre 1900,
 un article exprimant la crainte qu'un mouvement de
-Boxeurs annamites n'éclatât bientôt au Tonkin, provoqué, comme le mouvement des Boxeurs chinois, par -
+Boxeurs annamites n'éclatât bientôt au Tonkin, provoqué, comme le mouvement des Boxeurs chinois, par
 les agissements de la Mission. Ce sont les représentants de la religion d'amour qui introduisent ce violent
 courant de haine dans une population païenne exceptionnellement douce et pacifique.
 
 Je ne pardonne pas, mon cher Péguy, aux missionnaires le mal qu'ils font à la France en provoquant
 ainsi un soulèvement des indigènes. Je ne leur pardonne
-. pas le mal qu'ils font aux Annamites. Nulle part on
+pas le mal qu'ils font aux Annamites. Nulle part on
 n'est aussi dur et méprisant pour l'indigène qu'à la
 Mission. A un résident de mes amis, actif et dévoué,
-à un missionnaire disait qu'il ne comprenait pas qu'on
+un missionnaire disait qu'il ne comprenait pas qu'on
 prit des mesures pour arracher les indigènes à la
 
 [p. 70] variole: « C'est, disait-il, un moyen providentiel destiné
@@ -2201,8 +2187,8 @@ de crayon bleu.
 Simplet, dans le texte. C'est le correcteur qui a mis
 simplem. Il a pensé qu'il ne s'agissait pas de simplet,
 mot vieux français, mais du mot d'argot simplem,
-abréviation de simplement. Il m'a dit que le ton général de la pièce indiquait, demandait cette correcà tion. Il pensait que Lantier ne connaît pas, ou n'emploie
-: pas simplet. Je me suis rendu à ses raisons.
+abréviation de simplement. Il m'a dit que le ton général de la pièce indiquait, demandait cette correction. Il pensait que Lantier ne connaît pas, ou n'emploie
+pas simplet. Je me suis rendu à ses raisons.
 
 Il faut savoir que si le metteur en pages ne touchait
 pas à la copie qu'on lui apporte, on obtiendrait les
@@ -2216,11 +2202,11 @@ fautes d'orthographe les plus grossières. Non pas que
 les auteurs ne sachent pas l'orthographe. Ils la savent
 presque toujours. Mais ils font des lapsus. Il y a des
 coquilles de manuscrit comme il y a des coquilles de
-typographie. Elles échappent souvent au lecteur. Combien de nos abonnés se sont avisés que Téry écrit à
+typographie. Elles échappent souvent au lecteur. Combien de nos abonnés se sont avisés que Téry écrit
 sibyllin sybillin. Je n'en conclus pas que Téry ne sait
 pas l'orthographe, ni que nos abonnés ne savent pas
 lire. J'en conclus qu'il faut être prudent.
-Maurice Kahn veut bien me signaler que dans la À
+Maurice Kahn veut bien me signaler que dans la
 lettre de Maurice Bouchor on doit lire ligne 5 de la
 lettre, au lieu de scène des Bavards, scène des
 ligne 13 de la lettre, au lieu de Grégoire, Gringoire.

@@ -26,24 +26,22 @@ série.
 Nous mettons ce cahier dans le commerce; nous le
 
 Sur les courriers des cahiers, courriers de Chine,
-courriers d''Indo-Chine, courriers du Japon, courriers FRS
+courriers d''Indo-Chine, courriers du Japon, courriers
 de Finlande, courrier de Russie, cahier d'Arménie,
-cahier de Roumanie, courriers de France, publiés dans TRS
+cahier de Roumanie, courriers de France, publiés dans
 les trois premières séries des cahiers, se référer au
-Sixième cahier de la quatrième série, cahier de cour- eue
-rier,courrier de Paris, inventaire des cahiers, en forme
+Sixième cahier de la quatrième série, cahier de courrier,courrier de Paris, inventaire des cahiers, en forme
 de catalogue, un cahier de 72 pages, un franc
 Nous publierons dans un cahier de la cinquième série
-À le relevé sommaire des courriers publiés dans les cahiers” MERS
+le relevé sommaire des courriers publiés dans les cahiers” MERS
 de la quatrième série.:LIFÉOURE
 
 l'oppression des juifs
 dans l'Europe orientale
 
 Pendant que les chrétiens orthodoxes célébraient
-leurs Pâques, au mois d'avril dernier, une émeute sanglante éclatait dans la ville de Kichinef, en Bessa-;
-rabie. Des scènes sauvages qui égalent en horreur les
-tueries du Moyen-Age et des temps barbares se déroulaïent, en plein jour, sous l'œil indifférent des autorités
+leurs Pâques, au mois d'avril dernier, une émeute sanglante éclatait dans la ville de Kichinef, en Bessarabie. Des scènes sauvages qui égalent en horreur les
+tueries du Moyen-Age et des temps barbares se déroulaient, en plein jour, sous l'œil indifférent des autorités
 russes.
 
 La gravité de ces faits, leur répercussion dans l'Europe entière, leur signification sociale nous ont déterminé à écrire ce cahier. Il renseigne sur les événements
@@ -57,7 +55,7 @@ Les persécutions et massacres antérieurs
 
 A l'avènement d'Alexandre III, le parti vieux-russe
 aggrava la politique de réaction qu'il avait entreprise
-sous Alexandre II, lequel inclinaïit à concéder quelques
+sous Alexandre II, lequel inclinait à concéder quelques
 réformes. Sans doute, il serait inexact de dire que ce
 parti fut l'auteur exclusif des persécutions qui marquèrent la fin de l'année 1881 et le commencement de
 1882. Mais on peut aflirmer qu'il les encourageait,
@@ -75,10 +73,10 @@ les calamités des lois d'exception.
 
 (1) Les Juifs russes, par Léo Errera, professeur à l'Université de
 
-[p. 12] Ce furent les célèbres Lois de mai 1882, dont le
+Bruxelles; Falk, éditeur, Bruxelles. [p. 12] Ce furent les célèbres Lois de mai 1882, dont le
 général Ignatief fut l'auteur. En voici le texte officiel:
 
-Le Conseil des ministres, vu le rapport du ministre de -
+Le Conseil des ministres, vu le rapport du ministre de
 l'intérieur sur l'exécution des règlements temporaires concernant les israélites,
 
 Arrête :
@@ -91,7 +89,7 @@ faveur des colonies israélites déjà existantes, où les israélites s'occupen
 
 2. — Jusqu'à nouvel ordre il ne sera pas donné suite aux
 contrats faits au nom d'un israélite et qui auraient pour objet
-l'achat, l''hypothèque oula location d'immeublesruraux situés
+l'achat, l'hypothèque ou la location d'immeubles ruraux situés
 en dehors des villes et des bourgades; est nul également
 le mandat donné à un israélite d'administrer des biens de
 la nature ci-dessus indiquée ou d'en disposer;
@@ -109,27 +107,26 @@ d'Alexandre II des milliers d'artisans juifs s'étaient
 avait même invités à se fixer. Et comme aucune loi
 
 [p. 13] russe n'a jamais défini ce qu'on devait entendre par
-0 une bourgade, le champ était ouvert à l'arbitraire et
-Be: nous en verrons les conséquences dans un autre chane pitre.
+une bourgade, le champ était ouvert à l'arbitraire et
+nous en verrons les conséquences dans un autre chapitre.
 Au mois de juin 1882 un changement plutôt favorable
 se produit en Russie; le fameux comte Ignatief, ministre
 de l'intérieur, et qui plus souvent que le tsar dirigeait
-À la politique, donnait sa démission et était remplacé
-par le comte Tolstoïi. Les persécutions cessèrent
-10 presque; deux ukases rendus par le Sénat enjoignaient
-4 à toutes les autorités de veiller à la sécurité des juifs -
-4 et une circulaire du 23 juin rendait ces autorités
-à responsables des désordres. Il est bon de noter qu'un
-ukase du 22 mai avait déjà démenti le bruit, fort accré-
-4 dité chez les; paysans de Russie, que l'empereur voulait
+la politique, donnait sa démission et était remplacé
+par le comte Tolstoï. Les persécutions cessèrent
+presque; deux ukases rendus par le Sénat enjoignaient
+à toutes les autorités de veiller à la sécurité des juifs
+et une circulaire du 23 juin rendait ces autorités
+responsables des désordres. Il est bon de noter qu'un
+ukase du 22 mai avait déjà démenti le bruit, fort accrédité chez les; paysans de Russie, que l'empereur voulait
 l'extermination des juifs.
 Néanmoins les émeutes ne furent pas enrayées tout de
-2 suite. Voici le tableau des persécutions qui eurent lieu
-no. - du mois de décembre 1881 au mois de juin 1882:
+suite. Voici le tableau des persécutions qui eurent lieu
+du mois de décembre 1881 au mois de juin 1882:
 décembre Varsovie.......... troubles, pillage;
-Le 10 janvier... Radomysl......... pillage;
+10 janvier... Radomysl......... pillage;
 Dur 18 —... Winnica.......... pillage d'un cabaret;
-É. 23 mars..... Saint-Pétersbourg. fermeture des pharmacies
+23 mars..... Saint-Pétersbourg. fermeture des pharmacies
 À juives ;
 expulsions:
 4 4 2 et 3 avril.. Mordarovka....... désordres;
@@ -216,7 +213,7 @@ Bréal, de l'Institut; Carnot, sénateur; Cyon, directeur du
 Gaulois; Émile Deschanel, sénateur; Ernest Desjardins,
 de l'Institut; Léon Gambetta, député; de Hérédia,
 député; Clovis Hugues, député; Henri de Lacretelle,
-député; de Lanessan, député; Ferdinand de Lesseps, …
+député; de Lanessan, député; Ferdinand de Lesseps,
 de l'Institut; de Molinari; Alfred Naquet; Gaston Paris;
 
 Renan; Albert Réville; Scheurer-Kestner; Jules Simon;
@@ -232,7 +229,7 @@ avec intensité dix ans plus tard, — et vingtans après.
 
 [p. 19] A la fin de l'année 1890 des projets de lois étaient en
 
-- préparation au ministère de l'intérieur russe, qui avaient
+préparation au ministère de l'intérieur russe, qui avaient
 pour objet d'étendre à toute la Russie et d'appliquer
 avec plus de sévérité les fameuses Lois de mai 1882.
 Vers le mois de février on apprit que ces nouveaux
@@ -248,21 +245,20 @@ distillateurs, brasseurs, tous patrons et tous ouvriers
 
 juifs, de s'établir soit dans la ville soit dans le gouvernement de Moscou.
 
-; Le ministre de l'intérieur a obtenu l'approbation impé-
-- riale à l'effet de prendre les mesures suivantes:
+Le ministre de l'intérieur a obtenu l'approbation impériale à l'effet de prendre les mesures suivantes:
 
 1. — À partir de ce jour et jusqu'au moment où les mesures prescrites par l'article 157 et l'observation 3 de la loi
-. sur les passeports (édit 1890) seront revisées, il sera défendu
+sur les passeports (édit 1890) seront revisées, il sera défendu
 
 aux mécaniciens, distillateurs, brasseurs, comme à tous
 
-- patrons et ouvriers juifs, de venir du territoire du domicile
-. légal des juifs ou des autres parties de la Russie pour
+patrons et ouvriers juifs, de venir du territoire du domicile
+légal des juifs ou des autres parties de la Russie pour
 
 s'établir dans la ville ou le gouvernement de Moscou.
 
 2. — Le ministre de l'intérieur, d'accord avec le gouverneur général de Moscou, pourra prendre telles mesures qu'il
-jugera convenables pour expulser de Moscou tous mécani-
+jugera convenables pour expulser de Moscou tous mécaniciens, distillateurs, brasseurs, comme tous patrons et mécani-
 
 ; ciens, distillateurs, brasseurs, comme tous patrons et
 
@@ -291,7 +287,7 @@ Sur le rapport présenté par le ministre de l'intérieur,
 S. M. Impériale a daigné approuver l'exécution de cet
 ordre.
 
-Cette mesure antipopulaire atteignait, d'après les -
+Cette mesure antipopulaire atteignait, d'après les
 
 estimations les plus modérées, quatorze mille artisans.
 Le désespoir et la misère qui s'ensuivirent ont été
@@ -328,7 +324,7 @@ Tous ceux qui avaient les moyens de partir quittèrent la
 ville; ceux qui n'avaient pas de ressources et ceux qui
 n'étaient pas partis dans les délais prescrits furent jetés en
 prison pour être renvoyés dans le Territoire par étapes,
-enchainés avec des voleurs et des assassins. Dans un grand
+enchaînés avec des voleurs et des assassins. Dans un grand
 nombre de cas, des enfants furent arrachés des bras de
 leurs parents, parce que leurs noms ne figuraient pas sur
 les passeports des parents. Je connais de nombreuses
@@ -346,18 +342,17 @@ vendre pour le prix qu'on leur offrait. Pour comble de
 malheur, les chrétiens qui étaient débiteurs des expulsés
 ne les payaient pas, et bien des ouvriers qui, hier, étaient
 aisés, sont absolument ruinés aujourd'hui et n'ont pas
-4 même de quoi payer un billet de chemin de fer pour retour-
-. ner dans le Territoire. Ils y seront reconduits par étapes.
-: J'ai vu conduire à la gare un convoi de ces derniers; on
-. dirait un troupeau de criminels quise sont rendus coupables
+même de quoi payer un billet de chemin de fer pour retourner dans le Territoire. Ils y seront reconduits par étapes.
+J'ai vu conduire à la gare un convoi de ces derniers; on
+dirait un troupeau de criminels qui se sont rendus coupables
 des pires forfaits. Les plus endurcis ne pouvaient voir sans
 commisération ces pauvres gens subir les traitements les
 plus humiliants et les plus cruels pour leur qualité de
 juifs.
 Les autorités de Moscou ne se laissèrent pas émouvoir par l'opinion: le mai le directeur de la police,
 
-M. [p. 22] Jurkovski, adressa à ses subordonnés la circulaire
-suivante : :
+[p. 22] Jurkovski, adressa à ses subordonnés la circulaire
+suivante :
 Me référant aux ordres supérieurs du 28 mars-9 avril
 concernant les mécaniciens et ouvriers juifs, j'ordonne que
 tous les juifs des catégories susnommées venant du Territoire légal des juifs ou d'une autre partie de l'empire devront être expulsés de Moscou le jour même de leur arrivée
@@ -379,12 +374,12 @@ suivantes : première catégorie, ouvriers juifs célibataires
 qui ne demeurent pas depuis plus de trois ans à Moscou
 ou dans le gouvernement de Moscou, ou mariés, mais sans
 enfants, et n'employant qu'un ouvrier; deuxième catégorie,
-. ouvriers juifs habitant le département de Moscou depuis -
+. ouvriers juifs habitant le département de Moscou depuis
 quatre années au moins, dont la famille se compose de;
 quatre membres et qui emploient quatre ouvriers; troisième
-catégorie, ouvriers juifs qui ont de grandes familles et +4
+catégorie, ouvriers juifs qui ont de grandes familles et
 emploient plus de quatre ouvriers et qui sont établis dans
-le gouvernement de Moscou depuis plusieurs années. Pour à
+le gouvernement de Moscou depuis plusieurs années. Pour
 le départ volontaire des juifs de la première catégorie, il
 est accordé un délai de trois à six mois, pour ceux de la
 deuxième catégorie, un délai de six à neuf mois, et pour
@@ -474,8 +469,8 @@ dit le correspondant du Times du 5 mai,
 
 il y a trois
 cents israélites qui y vivent depuis vingt et trente ans, et
-qui entretiennent des relations cordiales avec les chretiens;
-la plupart d'entre eux ont fait leur service mulitaire et ont
+qui entretiennent des relations cordiales avec les chrétiens;
+la plupart d'entre eux ont fait leur service militaire et ont
 été d'excellents soldats. Quoique le décret du 9 avril ne
 s'applique qu'aux ouvriers israélites de Moscou, j'avais
 appris que ce décret était néanmoins exécuté non seulement
@@ -503,45 +498,41 @@ cruelle besogne si, à la place d''israélites, il s'était agi de
 chasser des bandes de brigands.
 
 [p. 26] Arrachés, presque du jour au lendemain, à leur foyer, à
-: leurs affaires, obligés de vendre à vil prix ou d'abandon-
-à ner complètement leurs marchandises, leurs créances, tous
+leurs affaires, obligés de vendre à vil prix ou d'abandonner complètement leurs marchandises, leurs créances, tous
 ces milliers d'expulsés devaient rentrer dans les villes du
 Territoire. Y a-t-il au moins la place dans ces villes pour
 les recevoir? Quand on sait la misère terrible qui règne
 parmi les israélites du Territoire, leur entassement dans
 des logis malsains, trop étroits, l'avilissement du prix
 de la main-d'œuvre, la concurrence acharnée qu''ouvriers
-et marchands sont obligés de se faire pour gagner le mor-
-. ceau de pain qui empêche leur famille de mourir de faim,
+et marchands sont obligés de se faire pour gagner le morceau de pain qui empêche leur famille de mourir de faim,
 on ne s'étonne pas que les expulsés de Moscou, de Kief,
-; de Saint-Pétersbourg et des gouvernements de l'est et du
+de Saint-Pétersbourg et des gouvernements de l'est et du
 centre aient envisagé avec désespoir l'idée de rentrer dans
-cet immense et misérable ghetto qu'on appelle le Ferritoire. Devant la sombre et douloureuse perspective qui
-É s'ouvrait devant eux, beaucoup ont vu leur courage faiblir
-D. et leur cœur se briser. Ils cherchèrent à se soustraire aux
+cet immense et misérable ghetto qu'on appelle le Territoire. Devant la sombre et douloureuse perspective qui
+s'ouvrait devant eux, beaucoup ont vu leur courage faiblir
+et leur cœur se briser. Ils cherchèrent à se soustraire aux
 mesures d'expulsion en embrassant la religion chrétienne,
-TE mais le clergé chrétien avait reçu ordre de n'accepter que
+mais le clergé chrétien avait reçu ordre de n'accepter que
 les israélites qui satisferaient à certaines conditions spéciales, et quelques-uns seulement furent autorisés à entrer
 dans la religion grecque.:
-Leur seule ressource, leur seule issue était dans l'émi-
-- gration vers des pays plus cléments et plus hospitaliers.
+Leur seule ressource, leur seule issue était dans l'émigration vers des pays plus cléments et plus hospitaliers.
 Tous les moyens imaginables pour empêcher les
 israélites de vivre en dehors du Territoire furent
-: employés par les gouverneurs. C'est ainsi que ceux de
-Saint-Pétersbourg et de Moscou publièrent des circu-
-; laires ordonnant que dans toutes les enseignes des
+employés par les gouverneurs. C'est ainsi que ceux de
+Saint-Pétersbourg et de Moscou publièrent des circulaires ordonnant que dans toutes les enseignes des
 maisons de commerce, boutiques et ateliers appartenant à des israélites, le nom du propriétaire, le nom
 de son père et le nom de famille fussent écrits lisiblement, afin que les passants reconnussent immédiatement que la boutique était celle d'un israélite. Voici le
 
-[p. 27] texte dela circulaire du gouverneur deSaint-Pétersbourg,
+[p. 27] texte de la circulaire du gouverneur de Saint-Pétersbourg,
 elle est datée du 15 mars 1891:
 
 Dans l'ordre du jour du 7 novembre de l'année dernière,
 
 j'ai demandé que sur toutes les enseignes des magasins
 
-- ou des maisons de commerce appartenant à des juifs{ ainsi
-que sur les enseignes des ateliers d'ouvriersjuifs,le nom du
+ou des maisons de commerce appartenant à des juifs{ ainsi
+que sur les enseignes des ateliers d'ouvriers juifs, le nom du
 propriétaire, le nom de son père et le nom de famille soient
 écrits lisiblement, afin que les passants connaissent immédiatement que la boutique appartient à un juif et qu'ainsi
 tout malentendu soit évité. J'apprends que les juifs ont
@@ -551,9 +542,7 @@ leur origine juive; de cette manière, le but poursuivi n'a
 pas été atteint. Je recommande strictement à tous les commissaires de police de chaque quartier de veiller sévèrement à ce que le nom du propriétaire, le nom du père et le
 nom de famille des juifs soient écrits sur leurs enseignes
 lisiblement et de manière à frapper la vue des passants,
-conformément au modèle ci-joint. Toute infraction à la pré-
-
-- sente ordonnance devra m'être immédiatement signalée.
+conformément au modèle ci-joint. Toute infraction à la présente ordonnance devra m'être immédiatement signalée.
 
 Il était naturel que ce mouvement d'hostilité, parti
 d'en haut, eût un contre-coup chez les populations et
@@ -562,7 +551,7 @@ eurent lieu dans plusieurs localités de la Russie, qui
 
 avaient pour but le pillage.
 
-; A Elisabethgrad, où déjà, en 1882, des troubles s'étaient
+A Elisabethgrad, où déjà, en 1882, des troubles s'étaient
 produits, on vit, le 26 juillet au matin, plusieurs milliers
 
 de paysans se réunir et se concerter en vue du pillage
@@ -600,31 +589,27 @@ l'empereur et reproduit dans l'ukase du Sénat de l'Empire
 
 du 10 mai 1886, numéro 6.885 et relatif aux mesures à prendre
 
-contre les troubles anti-israélites. Pour cet objet, le maire -
+contre les troubles anti-israélites. Pour cet objet, le maire
 
 et les chefs des villages devront choisir parmi les habitants des gens paisibles et considérés, leur faire prendre
 l'engagement écrit de surveiller les tendances de la population et de contrôler la conduite des gens mal intentionnés
 envers les israélites, et de faire connaître à la population
 
 [p. 29] la fausseté des bruits ineptes qui circulent au sujet des
-. israélites et qui ont pour but d'attenter à la vie et aux biens
-. de ceux-ci: finalement, de propager parmi les habitants
+israélites et qui ont pour but d'attenter à la vie et aux biens
+de ceux-ci: finalement, de propager parmi les habitants
 la certitude que le gouvernement punira sévèrement toute
-portée aux biens et aux personnes habitant l'Em-
+portée aux biens et aux personnes habitant l'Empire, à quelque culte qu'elles appartiennent. Les gens qui
 
-. pire, à quelque culte qu'elles appartiennent. Les gens qui
+feraient courir des bruits faux avec l'intention de provoquer des troubles seront arrêtés immédiatement, et vous
 
-. feraient courir des bruits faux avec l'intention de provo-
-
-… quer des troubles seront arrêtés immédiatement, et vous
-
-4 aviserez le commissaire de l'arrondissement des arrestations -
+aviserez le commissaire de l'arrondissement des arrestations -
 
 Je laisse aux maires et aux chefs des villages toute la
 
-… responsabilité des troubles qui peuvent survenir dans leurs
+responsabilité des troubles qui peuvent survenir dans leurs
 
-… villages respectifs, et je tiens à leur rappeler que, d'après
+villages respectifs, et je tiens à leur rappeler que, d'après
 Varticle 341 du Code pénal, les autorités qui, par leur
 incurie, n'auront pas empêché des troubles populaires, sont
 passibles de la perte de leurs droits civils et de la relégation en Sibérie.
@@ -640,14 +625,14 @@ de bonne heure sur la place du marché. Sur les injonctions de la police elle se
 
 un peu plus loin. Lorsque les juifs ouvrirent leurs
 
-… magasins, les paysans se précipitèrent sur eux, la police
+magasins, les paysans se précipitèrent sur eux, la police
 
 fut vite débordée et bientôt la place du marché fut
 
-- occupée par une foule immense, brisant les vitres,
+occupée par une foule immense, brisant les vitres,
 enfonçant les portes et commençant à détruire et à
 
-. jeter par les fenêtres les meubles et les marchandises
+jeter par les fenêtres les meubles et les marchandises
 appartenant aux juifs. En peu de temps tout ce qui
 pouvait être détruit dans les maisons juives fut anéanti.
 C'est en vain que deux prêtres chrétiens s'interposèrent
@@ -656,7 +641,7 @@ pour calmer la fureur des émeutiers, ils ne purent se
 [p. 30] faire écouter. Vers sept heures du soir un incendie
 éclata à côté de la cathédrale. La foule ne se dérangea
 pas de son œuvre de destruction pour l'éteindre. « Ce
-sont des maisons de juifs qui brülent. » L'incendie
+sont des maisons de juifs qui brûlent. » L'incendie
 dévora une dizaine de maisons. Les émeutiers gorgés
 de vin et d'eau-de-vie continuèrent leur besogne jusqu'au matin, puis les paysans repartirent pour leurs
 villages, emportant des charrettes de nombreux objets
@@ -669,23 +654,23 @@ Vers la fin du mois de décembre, des troubles eurent.
 
 lieu particulièrement dans les districts ravagés par la
 famine. Le bruit s'était répandu que des juifs avaient
-réuni de grands approvisionnements de vivres. La foule à
+réuni de grands approvisionnements de vivres. La foule
 affamée et irritée se précipita sur les magasins juifs
 pour les piller. N'y trouvant pas les approvisionnements espérés, elle se mit à démolir les maisons des
 israélites.
 
 Des scènes de ce genre eurent lieu à Samozansk et
-Kerson.
+à Kerson.
 
 En même temps les vexations, les tracasseries, les
 injustices pleuvaient sur les israélites de toutes classes
 et de toutes conditions: exclusion des étudiants
 israélites des écoles supérieures, rigueurs ordonnées
-contre les rares journaux russes qui cherchaiïent à
+contre les rares journaux russes qui cherchaient à
 défendre les israélites; renvois prononcés contre des
 employés, chefs de gare, commis de banque, clercs de
 notaires ou d'avocats; mesures d'exception prises
-contre l'augmentation du nombre d'avocats israé-
+contre l'augmentation du nombre d'avocats Israélites, etc.
 
 Voici une preuve bien caractéristique de la rigueur
 
@@ -719,7 +704,7 @@ Dans cette courte notice, on peut prendre sur le fait
 l'antisémitisme tout entier et l'on voit toutes les faces de la
 fameuse « question juive
 
-Mais qui parmi nos lecteurs connaissait cet article 1171,
+». Mais qui parmi nos lecteurs connaissait cet article 1171,
 qui interdit à la femme d'un pauvre ouvrier juif de vendre
 du lait ou du pain? Voici le texte de cet article:
 
@@ -732,12 +717,12 @@ et à l'expulsion immédiate. »
 C'est en vertu de cet article que le tribunal de Kief a
 découvert le grave délit de ces dix juives, que le parquet
 et le juge d'instruction ont mis en mouvement l'action [p. 32] publique et que ces pauvres femmes ont été condamnées à
-l'expulsion. à
+l'expulsion.
 
 L'origine de cette loi est claire; c'est un de ces legs du
 passé, du temps où les juifs étaient confinés dans des quartiers séparés, de l'époque qui vit la Saint-Barthélemy et
-alluma les büchers de l'Inquisition. Si on la conserva dans
-nos codes, c'est parce qu'elle diminuaïit les droits des juifs,
+alluma les bûchers de l'Inquisition. Si on la conserva dans
+nos codes, c'est parce qu'elle diminuait les droits des juifs,
 c'est surtout parce qu'on l'y oublia; pas un homme de bon
 sens ne peut comprendre qu'on condamne à une peine grave,
 terrible, une pauvre femme qui vend le lait de ses vaches.
@@ -745,7 +730,7 @@ terrible, une pauvre femme qui vend le lait de ses vaches.
 Il est difficile de demander à un homme d'obéir à des lois;
 ou à des défenses qui sont en contradiction absolue avec
 tous les droits naturels et avec les devoirs mêmes d'un honnête homme. On défend à des individus de se livrer à
-Yagriculture, il ne leur est même pas permis de vendre du
+l'agriculture, il ne leur est même pas permis de vendre du
 lait, du pain. Que doivent-ils devenir? Doivent-ils voler?
 
 Il est bien entendu que de pareilles lois ne sont pas observées; la population et l'administration contribuent à cette
@@ -757,7 +742,7 @@ connaissait, dix femmes vont être expulsées de leur ville,
 de leur foyer, loin de leurs maris, de leurs enfants, de
 leurs intérêts et de leurs affections. L'hiver est rude, le
 ménage pauvre et dehors il vente et neige à faire pitié;
-n'importe, la loi est formelle: « seront expulsés immédiatement ». Ce qui est plus extraordinaire que le jugementluimême, c'est qu'il se soit trouvé des juges pour appliquer
+n'importe, la loi est formelle: « seront expulsés immédiatement ». Ce qui est plus extraordinaire que le jugement luimême, c'est qu'il se soit trouvé des juges pour appliquer
 une loi datant du Moyen-Age, et qu'ils n'aient pas reculé
 devant la pensée des malheurs et des misères que leur
 jugement entraîne avec lui.
@@ -770,15 +755,15 @@ Près de deux mille familles ont été réduites à la misère,
 quelques centaines de juifs gravement blessés et plus de
 
 [p. 33] quatre-vingt-dix maisons détruites en tout ou partie. Voici
-la quelques détails sur ces tristes événements:
+quelques détails sur ces tristes événements:
 - Le gouvernement de Saratof, qui souffre le plus de la
 disette, renferme aussi le plus grand nombre de malheureux.
 Des milliers de paysans affamés, sans travaux, parcourent
 — la contrée, et lorsqu'on ne leur donne pas de secours ils
-: prennent de force ce qu'ils rencontrent. A Samozansk le
-bruit se répandit que les juifs avaient réuni de grands ap_ provisionnements de vivres, mais qu'ils les tenaient cachés.
+prennent de force ce qu'ils rencontrent. A Samozansk le
+bruit se répandit que les juifs avaient réuni de grands approvisionnements de vivres, mais qu'ils les tenaient cachés.
 La foule se précipite sur les magasins des juifs pour les
-- piller. L'atelier du riche pelletier Maïtrof fut pillé en
+piller. L'atelier du riche pelletier Maïtrof fut pillé en
 quelques instants, il en fut de même des magasins voisins,
 toutes les marchandises furent jetées dans la rue. Ce qu'on
 ne pouvait pas enlever fut détruit. Les maisons particulières ne furent pas épargnées, toutes les chambres furent
@@ -795,8 +780,7 @@ démolir les maisons. Cinquante-neuf habitations juives
 furent détruites en l'espace d'une heure et demie. Les
 démolisseurs avaient ramassé une centaine de pains volés
 pour les manger, leur besogne achevée. Des femmes et des
-enfants juifs, plus affamés sans doute que leurs persécu-
-à teurs, se jetèrent sur ces pains et se mirent à les dévorer.
+enfants juifs, plus affamés sans doute que leurs persécuteurs, se jetèrent sur ces pains et se mirent à les dévorer.
 En apercevant cela, les pillards se précipitèrent sur ces
 malheureux. 11 se passa alors des scènes indescriptibles,
 femmes et enfants furent traités avec la plus cruelle sauvagerie.
@@ -806,7 +790,7 @@ de la foule ignorante et fanatique fut lentement excitée
 contre les juifs, et, au moment voulu, on lança sur eux des
 forcenés, que leur propre misère ne prédisposait que trop
 
-[p. 34] - à croire que les juifs avaient réuni et cachaient des vivres
+[p. 34] à croire que les juifs avaient réuni et cachaient des vivres
 
 en grande quantité, mais qu'ils ne voulaient pas les vendre
 aux chrétiens. Le 5 janvier, les maisons des juifs de Kerson
@@ -824,7 +808,7 @@ y eut, d'après les Annales gouvernementales d'Ekatérinoslaf, 192 magasins, 57 
 et incendiés. Les pertes et les dommages subis par les
 israélites se montaient à trois millions de roubles environ.
 
-L'Odesski Listok du 21 octobre-2 novembre publiaïit
+L'Odesski Listok du 21 octobre-2 novembre publiait
 à ce sujet les renseignements suivants
 
 Le gouverneur militaire de la Russie méridionale, comte
@@ -843,10 +827,10 @@ les émeutiers se jetèrent sur les boutiques et les maisons
 juives, et après avoir pillé meubles et marchandises
 
 [p. 35] ils y mirent le feu. Ils parcoururent ensuite la bourgade en brandissant des torches enflammées et en cherchant des israélites pour les mettre à mort. Les cris: à
-. mort les juifs! retentissaient de tous côtés. La population
+mort les juifs! retentissaient de tous côtés. La population
 affolée fut obligée de chercher le salut dans la fuite. Les
-à pertes causées par l'émeute sont énormes. Un grand
-nombre d'habitants ont.été maliraités et grièvement
+pertes causées par l'émeute sont énormes. Un grand
+nombre d'habitants ont été maltraités et grièvement
 blessés.
 
 Le second groupe se compose de 34 personnes, dont la
@@ -881,11 +865,10 @@ Afin d'appliquer graduellement cet ordre et d'éviter de
 trop grandes pertes d'argent aux juifs expulsés, vous
 recommanderez immédiatement aux autorités locales d'informer les juifs qui n'ont pas le droit de séjour, que leur
 
-[p. 36] renvoi dans les gouvernements du Territoire est définiti- à
-vement décidé et qu'ils auront un délai d'au moins quatre
+[p. 36] renvoi dans les gouvernements du Territoire est définitivement décidé et qu'ils auront un délai d'au moins quatre
 mois pour quitter leur résidence actuelle. Ce délai de
-quatre mois peut être prolongé dans les cas où on le jugerait utile, mais ilne devra pas dépasser le premier novembre
-1893 et il ne pourra être accordé qu'aux juifs possédantun
+quatre mois peut être prolongé dans les cas où on le jugerait utile, mais il ne devra pas dépasser le premier novembre
+1893 et il ne pourra être accordé qu'aux juifs possédant un
 commerce ou des biens immobiliers, ou bien à ceux qui
 auraient une profession bien définie ou encore qui auront
 une nombreuse famille, Mais la condition formelle est que
@@ -896,7 +879,7 @@ possédant le droit de séjour en dehors du Territoire.
 Cette ordonnance ne sera pas appliquée à ceux des juifs
 qui, avant l'expiration des délais qui leur seront accordés
 pour quitter leur domicile actuel, pourront prouver qu'ils
-possèdent le droit de continuer à résider hors du Terri-
+possèdent le droit de continuer à résider hors du Territoire juif.
 Je prie Votre Excellence de me tenir au courant de toutes
 les mesures que vous prendrez pour mettre à exécution la
 présente ordonnance concernant le renvoi des juifs, et de
@@ -905,13 +888,12 @@ doivent être renvoyés, ainsi que sur les sursis qui leur
 seront accordés.
 D'autre part l'Odesski Listok du 30 janvier-11 février
 1893, donnait les renseignements suivants
-Sur l'ordre du ministre de l'intérieur, le gouverneur dela
+Sur l'ordre du ministre de l'intérieur, le gouverneur de la
 province de Kherson a décidé, par décision spéciale du
 5 janvier 1893, que les bourgades de la province seront
-transformées en villages. Conformément à cette ordon-
-: nance, soixante-trois bourgades de la province de Kherson
+transformées en villages. Conformément à cette ordonnance, soixante-trois bourgades de la province de Kherson
 sont transformées en villages et les juifs n'y auront plus de
-droit de séjour. à
+droit de séjour.
 Par suite de cette mesure la province de Kherson ne
 compte plus une seule bourgade; il n'y a plus que des
 grandes villes et des villages et l'on sait que les juifs ne
@@ -926,7 +908,7 @@ nommé Samuel Astrakan, gérant des propriétés d'un chrétien nommé Jurekof. 
 confiance de son maître par son honnêteté et son activité,
 Jurekof lui abandonna toute l'administration de ses biens
 et le nomma mandataire général. Le chef du village voyait
-d'un œil jaloux qu'un israélite eùt le pouvoir de gérer
+d'un œil jaloux qu'un Israélite eût le pouvoir de gérer
 librement la fortune d'un chrétien et résolut de se débarrasser d'Astrakan. Pour arriver plus facilement à ses fins,
 il déclara aux autorités que le gérant juif s'était établi dans
 le village postérieurement au 3 mai 1882. Tous les témoignages, toutes les preuves qu'Astrakan fit valoir contre
@@ -938,9 +920,8 @@ date. L'ordre arriva au pauvre israélite de quitter immédiatement le village a
 soignait demanda pour elle un sursis, un voyage, dans
 l'état où elle se trouvait, pouvant lui être fatal. Tout
 fut inutile. Par un froid terrible, la malade dut se lever de
-son lit, on la plaça sur un traineau et le convoi se mit en à
-route pour la ville voisine. Les agents de police qui escor-:
-taient la malheureuse famille remplirent leur mission avec
+son lit, on la plaça sur un traîneau et le convoi se mit en
+route pour la ville voisine. Les agents de police qui escortaient la malheureuse famille remplirent leur mission avec
 zèle: la malade expira sur la grande route, ils ramenèrent » en ville un cadavre.
 
 Tels sont, résumés dans leurs traits essentiels, les
@@ -952,7 +933,7 @@ rien de plus, et nous abordons les événements récents.
 : Les massacres de Kichineîf, avril 4903
 [p. 39] Notons d'abord que pendant l'année 1902 le gouvernement du tsar a continué d'appliquer rigoureusement les
 mesures d'exception et d'arbitraire à l'égard des juifs
-russes. ;
+russes.
 Cette attitude n'était pas faite pour calmer les passions antisémites de la foule.
 On ne tarda pas à s'en apercevoir. Ce fut à Kichinef
 que la haine fit explosion avec une violence inouïe.
@@ -964,11 +945,10 @@ proprement dits, les uns et les autres chrétiens orthodoxes; enfin il y a deux 
 de luthériens. La ville est un centre d'affaires considérable où s'achètent les produits agricoles d'une région
 qui passe pour être la plus riche de la Russie: fruits,
 vins, légumes, tabacs, etc.
-; Le commerce des grains, des cuirs, des laines, des
-4 tissus, des eaux-de-vie, y est également important, la
-ville possédant des voies ferrées nombreuses, des com-
-; munications télégraphiques et téléphoniques qui la
-4 tiennent en relations constantes avec Pétersbourg,
+Le commerce des grains, des cuirs, des laines, des
+tissus, des eaux-de-vie, y est également important, la
+ville possédant des voies ferrées nombreuses, des communications télégraphiques et téléphoniques qui la
+tiennent en relations constantes avec Pétersbourg,
 Odessa, Moscou, etc.
 
 [p. 40] Les israélites sont mêlés à la vie économique du pays
@@ -991,7 +971,7 @@ aurait pu en souffrir. Il ne s'agit pas ici de plaire, mais
 d'instruire. Nous ne faisons pas œuvre de littérateur,
 mais d'historien impartial. Nous laisserons donc parler
 souvent les faits; nous apporterons les documents euxmêmes, articles de journaux russes, lettres privées de
-correspondants, rapports ofliciels, etc. C'est le seul
+correspondants, rapports officiels, etc. C'est le seul
 moyen de ne pas altérer la vérité et de faire un contrôle
 par la comparaison des sources.
 
@@ -1003,12 +983,12 @@ Aussitôt on accusa les juifs d'avoir commis ce crime
 pour des besoins rituels. Bessarabetz, journal antijuif très violent, fut le principal inspirateur de cette
 accusation.
 
-à. [p. 41] Une instruction fut ouverte. Elle établit qu'il n'en était
+[p. 41] Une instruction fut ouverte. Elle établit qu'il n'en était
 rien et que cet assassinat avait eu pour mobile des
-; querelles de famille à propos d'un héritage. Mais
-comme l'émotion publique ne se calmaït pas, une
-à commission fut appelée de Saint-Pétersbourg pour procéder à une seconde autopsie.Ses conclusions confirment
-; les précédentes. Ce qui n'empêche pas Bessarabetz de
+querelles de famille à propos d'un héritage. Mais
+comme l'émotion publique ne se calmait pas, une
+commission fut appelée de Saint-Pétersbourg pour procéder à une seconde autopsie.Ses conclusions confirment
+les précédentes. Ce qui n'empêche pas Bessarabetz de
 continuer sa campagne..
 Et lorsque le grand rabbin de Kichinef,
 s'adressa à l'archiéréi (évêque) pour lui demander d'apaiser les esprits, ce
@@ -1017,28 +997,28 @@ emploient le sang chrétien pour la fabrication de leurs
 pains
 C'est alors qu'une association se forma, en vue d'organiser
 et de régler le massacre. Elle tenait au café la Russie
-: des réunions quotidiennes où l'on centralisait le personnel
+des réunions quotidiennes où l'on centralisait le personnel
 et l'argent. On y enrôla des gens du bas peuple qui furent
 distribués en groupes ayant chacun leur chef et une besogne
 assignée d'avance. Le plan général était de commencer
 l'action au même moment dans les seize quartiers de la
 ville, en partant de la périphérie pour converger vers le
-a centre. La consigne était de ne pas prendre d'armes à feu
+centre. La consigne était de ne pas prendre d'armes à feu
 et de n'employer que des barres de fer.
 Les hommes ainsi enrôlés pour le meurtre n'étant pas
 très nombreux, comme on le verra, il s'agissait de leur
-À. créer un milieu sympathique de telle façon que la masse
+créer un milieu sympathique de telle façon que la masse
 ambiante, loin de s'opposer au massacre, fût disposée et
 même intéressée à l'encourager. Ce fut l'œuvre d'un prospectus qui fut rédigé et distribué à profusion par le comité
-; d'organisation. « Le tsar, disait ce manifeste, a donné la
+d'organisation. « Le tsar, disait ce manifeste, a donné la
 permission d'attaquer les juifs pendant les deux premiers
-la (1) Les massacres de Kichinef, publication du Siècle.
+(1) Les massacres de Kichinef, publication du Siècle.
 
 [p. 42] jours de la sainte fête de Pâques. » En conséquence, ajoutait
 le pamphlet, le premier jour de Pâques, il y aurait un
-massacre général des juifs: on invitait les chrétiens, pour a
+massacre général des juifs: on invitait les chrétiens, pour
 ne pas être confondus avec les israélites, à placer des
-icones devant les fenêtres et on terminait en disant que
+icônes devant les fenêtres et on terminait en disant que
 tout homme imbu de sentiments chrétiens avait le devoir
 de marcher dans cette lutte décisive contre les juifs.
 Lorsque la population fut ainsi surexcitée, il suffit
@@ -1060,13 +1040,13 @@ sur le pavé... Plusieurs synagogues ont été pillées, et les
 rouleaux de la Thora déchirés et profanés. Dans quelques
 synagogues, les serviteurs ont tenté de résister aux pillards,;
 ils ont été assommés. Toutes les rues sont couvertes d'une:
-couche épaisse de plumes et de duvet provenant des couvertures déchirées, et tout le mobilier des maisons pillées est À
+couche épaisse de plumes et de duvet provenant des couvertures déchirées, et tout le mobilier des maisons pillées est
 brisé en petits morceaux. Même les planchers, les poêles et
 les foyers n'ont pas trouvé grâce et ont été détruits. J'ai
 été témoin du pillage en 1882, à Kief; mais ce que j'ai vu
 là n'est rien à côté de ce que j'ai observé ici durant ces
 deux jours. Ce que les pillards ne pouvaient pas détruire
-et emporter, ils l'arrosaient de pétrole et le brülaient. Le
+et emporter, ils l'arrosaient de pétrole et le brûlaient. Le
 nombre des juifs blessés, en dehors des tués, atteint,
 trois cents personnes.
 
@@ -1088,7 +1068,7 @@ Déjà quinze jours avant Pâques, les bruits ont couru
 avec persistance qu'à Pâques on attaquerait les juifs. Ces
 bruits se sont confirmés dès le premier jour. Les pillards,
 partagés en groupes de huit à dix hommes, envahissaient
-tranquillement les maisons les boutiques juives, les
+tranquillement les maisons et les boutiques juives, les
 pillaient en frappant les maîtres ou en les tuant. Quand il
 s'agissait d'attaquer une maison où il n'y avait que des
 femmes, deux ou trois pillards seulement opéraient. La
@@ -1098,22 +1078,21 @@ besogne ignoble. Le 7-20 avril, je me rendis au centre des
 troubles et je m'efforçai d'amener les spectateurs à défendre
 les juifs qu'on attaquait. J'y réussis en partie, mais lorsque
 
-. je vis qu'on toréurait un juif âgé, je m''élançai pour le
+je vis qu'on torturait un juif âgé, je m''élançai pour le
 délivrer. A ce moment, un coup terrible à la figure faillit
 
 me faire tomber. Le coup me fut porté à la joue, de l'oreille
 
-4 à l'œil, et me blessa aux yeux. Je chancelai comme un
-à homme ivre et des coups commencèrent à pleuvoir sur moi
+à l'œil, et me blessa aux yeux. Je chancelai comme un
+homme ivre et des coups commencèrent à pleuvoir sur moi
 de tous côtés. On m'aurait sans doute tué si quelques
-: personnes, qui me connaissaient, ne s'étaient pas mis à
+personnes, qui me connaissaient, ne s'étaient pas mis à
 crier: « Mais vous assommez un orthodoxe. » C'est alors
-; que les coups cessèrent. Maintenant je soigne ma blessure.
+que les coups cessèrent. Maintenant je soigne ma blessure.
 J'ai exposé tout cela en détail au procureur de la cour de
 justice d'Odessa.
 
-[p. 44] Voici maintenant un récit emprunté au journal Viedo-;
-mosti, de Saïnt-Pétersbourg, numéro 100, 15-28 avril;
+[p. 44] Voici maintenant un récit emprunté au journal Viedomosti, de Saïnt-Pétersbourg, numéro 100, 15-28 avril;
 correspondance de Kichinef: (
 Depuis l'apparition dans Bessarabetz, dans le Novoie
 Vremia et dans le Sviet des articles qu'on connaît relatifs
@@ -1125,7 +1104,7 @@ mœurs plutôt douces de la population roumaine, qui forme
 la majorité, personne n'attachait une importance sérieuse
 à ces bruits. Toutefois, tout était tranquille jusqu'à Pâques.
 Vint le dimanche de Pâques. Tous les magasins étaient
-fermés, la ville avait un air de fête. La foule qui, pour des À
+fermés, la ville avait un air de fête. La foule qui, pour des
 motifs que nous ne connaissons point, se trouvait privée
 cette année des distractions organisées les années précédentes par le Comité contre l'alcoolisme, s'était massée sur
 l'une des places de la ville, la place de Choufline, où l'on
@@ -1138,7 +1117,7 @@ foule: on vit plusieurs juifs se détacher des groupes et
 s'enfuir vers leurs maisons. Ils étaient poursuivis par des
 petits groupes de chrétiens, composés principalement de
 tout petits jeunes gens qui leur jetaient des pierres au cri:
-tuez les juifs. Le cri se propagea avee la rapidité d'un
+tuez les juifs. Le cri se propagea avec la rapidité d'un
 courant électrique dans la foule, déjà mal disposée envers;
 les juifs. Immédiatement les groupes se dispersèrent dans )
 diverses directions. Le principal enfila la rue Alexandrovskaïa, se dirigeant vers le Nouveau Bazar. De formidables
@@ -1152,7 +1131,7 @@ et des enfants. C'était une cacophonie infernale dont l'écho:
 [p. 45] faisait trembler la population du centre de la ville. Dans
 l'espace d'une demi-heure au plus, la populace occupa tout
 
-- le quartier voisin de la gare et c'est alors que se passa
+le quartier voisin de la gare et c'est alors que se passa
 quelque chose de terrible, d'indescriptible. Tous les juifs
 que l'on trouvait étaient immédiatement frappés jusqu'à ce
 qu'ils eussent perdu connaissance. Un juif, qu'on avait
@@ -1179,11 +1158,11 @@ tranquillement. La police admonestait très sévèrement les
 assaillants. Les soldats en patrouille, le fusil sur l'épaule,
 rappelaient à l'ordre, non moins sévèrement, les brigands
 
-de. dont la passion s'était surexcitée. Mais ceux-ci n'écoutaient
+dont la passion s'était surexcitée. Mais ceux-ci n'écoutaient
 guère et continuaient avec acharnement leur œuvre. Vers
 midi, on sut que, dans les divers quartiers de la ville, un
 assez grand nombre de juifs avaient été massacrés. Les
-À malheureux, saisis de panique, abandonnaient tout ce
+malheureux, saisis de panique, abandonnaient tout ce
 qui leur appartenait et se cachaient avec femmes et
 enfants où ils pouvaient, dans les caves et sous les toits.
 
@@ -1206,7 +1185,7 @@ saisir les pillards, leur enlever le butin et arrêter les
 coupables. Mais entre temps, les troubles recommencèrent
 dans les parties hautes de la ville. On apprit que les faubourgs avaient été envahis par de nouvelles bandes venues
 des villages voisins, afin d'avoir leur part de butin. La
-panique fut alors plus vive encore et les brigands, encouragés par ces bruits, « travaillèrent » avec plus de bestialité. à
+panique fut alors plus vive encore et les brigands, encouragés par ces bruits, « travaillèrent » avec plus de bestialité.
 Ce n'est que vers le soir (du lundi) que la tranquillité
 commença à revenir. Les bandes poursuivies par des
 patrouilles (qui heureusement n'eurent même pas à faire
@@ -1226,7 +1205,7 @@ longues heures, les juifs, effrayés, n'y croyaient pas; ce
 n'est que peu à peu qu'ils se rassurèrent et commencèrent
 à se montrer dans les rues. Des quartiers de la ville basse.
 on vit alors des files de voitures portant les malades, les
-blessés, les morts s'acheminer vers le centre. Dans d'autres à
+blessés, les morts s'acheminer vers le centre. Dans d'autres
 voitures on avait empilé toutes sortes d'objets qu'on avait
 
 [p. 47] pu sauver des mains des assaillants. Les voitures étaient
@@ -1246,7 +1225,7 @@ secours pour les blessés. Tous les lits sont occupés; au
 Beaucoup d'entre elles sont couchées par terre. Il y a
 cadavres, dont plusieurs rendus méconnaissables par les
 blessures reçues. Les cris et pleurs des femmes font mal à
-æntendre. En ce moment il règne une misèré effroyable.
+-entendre. En ce moment il règne une misère effroyable.
 Aujourd'hui 9-22 avril, tous les magasins juifs qui, par
 miracle, n'ont pas été pillés, restent fermés. On manque de
 pain et, en général, de vivres. Des secours sont en voie
@@ -1262,7 +1241,7 @@ là. La police les avait d'abord dispersés, mais elle se retira
 bientôt et se tint près des bâtiments communaux. La foule
 continuait à piller, et gagnait, en criant, d'autres rues de
 
-: la ville. Les juifs se cachèrent en attendant que la troupe
+la ville. Les juifs se cachèrent en attendant que la troupe
 arrivât. Les régiments, les brigades et les bataillons qui
 ‘sont ici ou dans la banlieue comptent de huit à dix mille
 soldats. Mais ils n'ont été appelés que le troisième jour,
@@ -1271,22 +1250,19 @@ Sentant que ni la police ni la troupe n'interviendraient,
 les pillards sont devenus plus hardis. IL s'est formé des
 bandes comptant jusqu'à trois cents hommes. Elle a envahi
 
-[p. 48] les boutiques, les logements des troisièmes étages, les gre- …
-niers et partout a pillé et cassé. Dès qu'un juif se montrait EE.
-on le faisait taire à coups de canne et de lance portés àla
-tête et plusieurs (maintenant on sait qu'il y en a quarante)
-se sont itus pour toujours. Que Dieu ait leur âme dans
+[p. 48] les boutiques, les logements des troisièmes étages, les greniers et partout a pillé et cassé. Dès qu'un juif se montrait
+on le faisait taire à coups de canne et de lance portés à la tète er plusieurs (maintenant on sait qu'il y en a quarante)
+se sont tus pour toujours. Que Dieu ait leur âme dans
 l'autre monde... Un enfant de deux ans a été jeté de la
 hauteur d'un deuxième étage; deux juifs qui avaient
 empêché les pillards d'entrer dans une synagogue, y ont
 été tués. Dans les rues, vers la fin de la deuxième journée,;
 un silence de mort régnait. On n'osait s'y montrer. De
 temps en temps on entendait des plaintes et des gémissements. Aujourd'hui la patrouille parcourt les rues. Des
-plumes provenant des oreillers déchirés, couvrent les trot-:
-toirs ainsi que des petits morceaux de peluche, de velours,
-de soie, des fragments de meubles. Les maisons n'ont ni à
+plumes provenant des oreillers déchirés, couvrent les trottoirs ainsi que des petits morceaux de peluche, de velours,
+de soie, des fragments de meubles. Les maisons n'ont ni
 portes ni fenêtres, elles sont complètement vides. Les victimes sont principalement des pauvres gens, artisans,
-petits marchands, employés. Les cadavres ne seront transportés qu'aujourd'hui à l'hôpital et au cimetière. Dans la à
+petits marchands, employés. Les cadavres ne seront transportés qu'aujourd'hui à l'hôpital et au cimetière. Dans la
 hâte on les a oubliés. Le nombre des cadavres est déjà de;
 plus de trente et un. Voilà un journalier qu'on transporte et
 que je connais. Les enfants orphelins suivent etsanglotent.…
@@ -1296,20 +1272,20 @@ près de mourir, les médecins n'ont plus d'espoir.
 Sur les atrocités commises, voici des détails emprun-
 Les massacreurs à coups de hache, de barres de fer, etc.
 frappèrent les juifs et saccagèrent leurs maisons, leurs.
-magasins et leurs biens. Après la mise à sac d'un magasin À
+magasins et leurs biens. Après la mise à sac d'un magasin
 de fer appartenant à un israélite qui fut massacré, les juifs,
 en danger de mort, supplièrent les fonctionnaires de police
 et les patrouilles qui stationnaient dans la rue, de les.:
 défendre, mais ces derniers assistaient avec indifférence au
 spectacle du pillage et du massacre. On tuait les juifs dans.:
-les maisons, dans les caves et dans la rue. On les arrachaït
+les maisons, dans les caves et dans la rue. On les arrachait
 
 [p. 49] des tramways qui passaient, et sur le champ, en présence
 du public, on les piétinait et on les mettait à mort. D'autres juifs furent pendus et tués aux abattoirs. Le docteur
 Stern faillit être tué au moment où il prodiguait des soins
 à un israélite blessé. Le docteur N.-A. Dorochevski abrita
 dans sa maison quelques-uns de ses collègues avec leur
-: famille et d'autres israélites de la classe cultivée. M. Linko,
+famille et d'autres israélites de la classe cultivée. M. Linko,
 propriétaire de la pharmacie située rue Nicolaïevskaïa,
 fit preuve de la plus grande charité chrétienne: il sauva
 tous les locataires israélites de sa cour, y compris la famille
@@ -1334,7 +1310,7 @@ Dans la tête d'une juive on enfonça des clous.
 Il suflit d'entrer dans les cimetières et d'y examiner les
 cadavres mutilés pour en frémir d'épouvante.
 
-. Voici trois femmes: l'une a le ventre coupé en forme de
+Voici trois femmes: l'une a le ventre coupé en forme de
 croix; l'autre a dans les narines des clous qui traversent
 le crâne; la troisième a les seins coupés. Voilà un élève de
 septième du Gymnase qu'on a tué et à qui on a arraché la
@@ -1344,8 +1320,7 @@ y a beaucoup de personnes mortellement blessées. Les pillards ne se contentère
 
 Henri Dagan de.
 
-[p. 50] ville et de leur prendre leurs biens, ils gagnèrent les environs. Ils y détruisirent les vignobles et toutes les con-:
-structions et massacrèrent les juifs qui y vivaient. Beaucoup de victimes furent trouvées dans les greniers où elles
+[p. 50] ville et de leur prendre leurs biens, ils gagnèrent les environs. Ils y détruisirent les vignobles et toutes les constructions et massacrèrent les juifs qui y vivaient. Beaucoup de victimes furent trouvées dans les greniers où elles
 s'étaient cachées pour échapper aux assassins. Nombre;
 de cadavres furent découverts dans les cabinets d'aisance.;
 
@@ -1363,13 +1338,13 @@ Gastinaïa, avait les mains et les pieds désarticulés;
 3. — On a coupé les lèvres à Khariton et on lui a arraché
 La langue avec des tenailles;
 
-4. — Leltzer, qu'on a pris sur le Novy Bazar avait l'oreille
+— Leltzer, qu'on a pris sur le Novy Bazar avait l'oreille
 coupée et douze blessures à la tête. Ce malheureux est
 .devenu fou et il est en traitement à l'hôpital;
 
 5. — Au coin des rues Svietchnaïa et Gastinaia on a mis
 une femme enceinte sur une chaise et on l'a frappée au ventre
-à coups de büche.
+à coups de bûche.
 
 Rue Kirovskaïa, on a jeté de la hauteur du deuxième étage
 -des enfants sur le pavé. Des mineures ont été violées et sont
@@ -1394,12 +1369,12 @@ au cimetière juif.
 
 Les causes de ces décès sont aisées à établir, les victimes
 ayant été principalement atteintes à la tête de coups de
-fragments de meubles, de büches et de gourdins. Aucune
+fragments de meubles, de bûches et de gourdins. Aucune
 autopsie ne sera donc faite.
 
 À l'hôpital juif, il y a soixante-deux personnes grièvement blessées, surtout à la tête. Plusieurs ont subi des
 mutilations terribles et ont le nez cassé, les yeux pochés
-et les màchoires pendantes. L'état de la plupart est désespéré.:
+et les mâchoires pendantes. L'état de la plupart est désespéré.:
 
 L'hôpital juif présente l'aspect d'un lieu de pansement
 après une bataille. Il est rempli de blessés et les lits occupent non seulement les salles, mais aussi les couloirs, les
@@ -1422,7 +1397,7 @@ sont obligés de vivre à côté des juifs, de rester auprès d'une poudrière a
 fatal. » Enfin, dans un troisième numéro, on recommande un moyen
 sûr d'éviter les pogromes (nom donné aux massacres). Voici ce
 
-[p. 52] Dans son numéro du 24 avril-7 mai Voskhod donnait des détails précis sur le massacre, citantles noms,
+[p. 52] Dans son numéro du 24 avril-7 mai Voskhod donnait des détails précis sur le massacre, citant les noms,
 l'âge des victimes et les circonstances de leurs supplices. Ce numéro a été interdit par une ordonnance du
 ministre de l'intérieur en date du 18 avril 1903, dont
 voici la teneur:
@@ -1438,11 +1413,10 @@ Voskhod un premier avertissement en la personne de son
 
 Joso Tokar, quarante-quatre ans, père d'une famille
 nombreuse (formant huit enfants, presque tous en bas
-âge). Le lundi; avril, ayant appris qu'on pillait et massacrait, s'est hâté de se réfugier dans la cave, avec femme 3]
+âge). Le lundi; avril, ayant appris qu'on pillait et massacrait, s'est hâté de se réfugier dans la cave, avec femme
 et enfants, en emportant des oreillers et des couvertures
 de lit, ainsi qu'un petit nombre d'autres objets. Vers une
-heure de l'après-midi, une bande composée d'une quaran-:
-taine d'hommes armés de lourds marteaux, de barres de?
+heure de l'après-midi, une bande composée d'une quarantaine d'hommes armés de lourds marteaux, de barres de?
 fer et de matraques, enfonça la porte de la maison et
 détruisit tout ce qui s'y trouvait à l'intérieur. Le mobilier
 fut jeté dans la rue. Après quoi les assaillants pénétrèrent
@@ -1451,13 +1425,13 @@ de tout l'argent qu'il avait sur lui, soit 8 roubles et
 25 kopecks (environ 22 francs), le frappèrent jusqu'à ce
 moyen: les juifs doivent être conciliants envers le peuple au milieu
 duquel ils vivent; ils doivent s'accommoder des mœurs de ce;
-peuple, ne pas le fuir; ils doivent lui prouver qu'ils ne sont pas des #4
+peuple, ne pas le fuir; ils doivent lui prouver qu'ils ne sont pas des
 parasites, mais des citoyens aussi dévoués à la patrie que ses fils.
 
-véritables; qu'ils respectent les lois et qu'ils sont prêts à sacrifierà
+véritables; qu'ils respectent les lois et qu'ils sont prêts à sacrifier à
 cette patrie « jusqu'à la dernière goutte de leur sang ». (Le Drapeau,
 
-[p. 53] qu'il eùt perdu connaissance. Tokar ne se rappelle plus
+[p. 53] qu'il eût perdu connaissance. Tokar ne se rappelle plus
 rien de ce qui s'ensuivit. Il y avait dans la cour de sa
 maison un hangar où se trouvaient des meubles d'une
 valeur d'environ 500 roubles (1.300 francs). Tokar est de
@@ -1499,33 +1473,31 @@ foule ait traversé notre rue cinq fois. Quand la foule des-
 (1) Citées par Roubanovitch dans Pages Libres du 16 mai 1903.
 
 [p. 54] cendit jusqu'à nous, je me mis à crier et je me réfugiai
-dans la chambre de la cour, où s'est trouvée Sonia et les à
+dans la chambre de la cour, où s'est trouvée Sonia et les
 enfants dans une panique effroyable. Nos domestiques
-chrétiens persuadèrent la foule qu'ici habitaient des chrétiens, d'autant plus qu'à toutes nos fenêtres étaient expo- À
-sées des images saintes. Beaucoup de juifs firent de même
-et grâce à cela se sauvèrent. Trois jours nous restàmes sans?
-manger sans dormir. Mais enfin arriva le directeur du
-département de la Police et nous partimes pour Odessa,
+chrétiens persuadèrent la foule qu'ici habitaient des chrétiens, d'autant plus qu'à toutes nos fenêtres étaient exposées des images saintes. Beaucoup de juifs firent de même
+et grâce à cela se sauvèrent. Trois jours nous restâmes sans
+manger et sans dormir. Mais enfin arriva le directeur du
+département de la Police et nous partîmes pour Odessa,
 abandonnant tout notre bien à Kichinef. On ne pouvait
 pas quitter la ville plus tôt, car on jetait les juifs hors des
 voitures et on les frappait dans la rue.
 Un chrétien donna l'abri à une famille composée de
-quatre juifs et les tua ensuite lui-même. Tout a été proba-:
-blement organisé d'avance. Avant qu'on n'ait reçu la
+quatre juifs et les tua ensuite lui-même. Tout a été probablement organisé d'avance. Avant qu'on n'ait reçu la
 dépêche qu'on pouvait tirer sur la foule et avant que la
-ville fùt déclarée en état de siège, tout a été saccagé et les;
+ville fût déclarée en état de siège, tout a été saccagé et les;
 brigands n'avaient plus rien à faire.
 Autre lettre :
-Mon cher ami J..., tu vivras sürement dix ans de plus
+Mon cher ami J..., tu vivras sûrement dix ans de plus
 parce que tu n'as pas vu dans ta ville natale les scènes
 sanglantes qui se déroulent ici depuis des jours. On nous
 assassine et on démolit tout. Quelque chose d'aussi
 effroyable n'a jamais été vu. Toutes les maisons juives sont
 littéralement
 La police jusqu'aujourd'hui ne fait qu'encourager les
-émeutiers. Les soldats eux-mêmes prennent part au pillage à
+émeutiers. Les soldats eux-mêmes prennent part au pillage
 et aux massacres. Des tas de juifs assassinés jonchent le
-long des rues; les hôpitaux regorgent des blessés et des à
+long des rues; les hôpitaux regorgent des blessés et des
 mourants. Les cheveux se dressent à la vue de ces horreurs.
 Depuis trois jours nous ne nous sommes pas couchés... et
 d'une minute à l'autre nous nous attendons à être massacrés par la foule. La police ne fait que désigner les maisons
@@ -1554,14 +1526,14 @@ prêtres orthodoxes, des élèves du séminaire.
 Le gouverneur envoya dire aux juifs venus implorer son;
 intervention qu'il ne « pouvait pas se faire du mauvais
 sang pour si peu de chose ». Ce n'est qu'à la fin de la
-troisième journée qu'il envoya une dépêche à Pétershbourg
+troisième journée qu'il envoya une dépêche à Pétersbourg
 et ce n'est que douze heures plus tard qu'il reçut en
 réponse la permission de mettre fin « aux désordres
 Signé : ». —
 
 Cette lettre-ci, surtout, est fort instructive:
 
-Le pogrome de Kichinef portait les iraces d'une affaire
+Le pogrome de Kichinef portait les traces d'une affaire
 parfaitement organisée d'avance. On disait ouvertement
 qu'aux jours des Pâques les juifs seraient massacrés.
 Les événements se préparaient depuis plusieurs mois et la
@@ -1573,7 +1545,7 @@ protesta. Alors ce fonctionnaire dit: « C'est égal, les jours
 des Pâques vous serez massacrés. » Dans la maison de
 M. Roudy, la foule était en train de casser un coffre-fort;
 
-[p. 56] elle y mit deux heures: pendant ce temps le commissaire …
+[p. 56] elle y mit deux heures: pendant ce temps le commissaire
 de police assistait à ce travail, qu'il encourageait pour
 partager le butin avec les « travailleurs ».
 Dans un endroit, pendant le pillage, les juifs formèrent
@@ -1589,19 +1561,19 @@ prison... » On lisait dans le peuple des « manifestes » du
 tsar appelant au massacre des juifs. et le peuple disait
 que ces manifestes étaient authentiques, car autrement
 « la police n'aurait pas permis de tuer et piller les juifs
-Un soldat a déclaré: « J'exécute des ordres: hier onm'a …
+pendant deux jours ». Un soldat a déclaré: « J'exécute des ordres: hier onm'a …
 ordonné de piller, j'ai pillé; demain, si l'on m'ordonne de
 tirer, je tirerai. »
 La foule n'attaquait que des maisons juives; et bien que
-dans plusieurs maisons il y eùt des boutiques chrétiennes
+dans plusieurs maisons il y eût des boutiques chrétiennes
 à côté des boutiques juives, il n'y avait pas une seule erreur.
 Il y avait même des drapeaux avec cette inscription
 mort aux juifs!
 Quels furent les organisateurs de ce pogrome? La rumeur
 publique et les dépositions des témoins oculaires désignent
-des personnes occupant une hautesituation officielle. Ainsi,
+des personnes occupant une haute situation officielle. Ainsi,
 on appelle: M. Stcherban, grand propriétaire foncier;
-étudiant et fils du membre du tribunal, etc.
+M. Davidovitch, juge d'instruction; M. Popof, étudiant et fils du membre du tribunal, etc.
 Quelques-unes de ces personnes étaient à la tête des
 bandes et leur indiquaient les maisons à piller. Il y avait
 des vélocipédistes qui conduisaient la foule. On distribuait
@@ -1620,7 +1592,7 @@ rédacteurs du journal Bessarabetz, et l'un de ceux qui
 
 prirent une part active et ouverte au pogrome! Notons
 
-que le journal de M. Krouchevan a ouvert une souscription -
+que le journal de M. Krouchevan a ouvert une souscription
 
 en faveur. des chrétiens arrêtés! Le vice-gouverneur est
 
@@ -1629,7 +1601,7 @@ M. Oustrougof: ilest le censeur de Kichine et un antisémite impitoyable.
 Ne terminons pas le chapitre des massacres sans
 noter le corps médical, dont le dévouement, comme on
 
-[p. 59] La plupart des grands écrivains et publicistes russes
+voit, a été absolu. [p. 59] La plupart des grands écrivains et publicistes russes
 ont manifesté hautement leur réprobation devant les
 atrocités antisémites de Kichinef.
 
@@ -1641,7 +1613,7 @@ Kichinef un télégramme de protestation et d'indignation. Ce télégramme porte
 Tolstoï; le professeur de l'Université de Moscou,
 N. Storojenko; le prince Sombutof; E. Ozerof; le
 
-Voici un extrait d'une lettre adressée par Tolstoiï à
+Voici un extrait d'une lettre adressée par Tolstoï à
 un israélite:
 
 Je ne puis considérer les juifs autrement que comme des
@@ -1686,7 +1658,7 @@ l'horreur, la honte et l'indignation, c'est l'épouvantable
 massacre des juifs de Kichinef.
 
 Des hommes qui se considèrent comme chrétiens, des
-hommes qui prétendent croire en Dieu, le Dieu de pitié etde
+hommes qui prétendent croire en Dieu, le Dieu de pitié et de
 miséricorde, ces hommes, pendant les jours qu'ils consacraient à fêter la résurrection de leur Dieu, tuent des enfants et des vieillards, violent des femmes, dépouillent et
 torturent d'autres hommes appartenant au peuple qui leur
 a donné le Christ!
@@ -1698,12 +1670,12 @@ de la douloureuse histoire de notre pays barbare?
 
 [p. 61] Il serait injuste et il serait aussi trop simple d'en accuser
 la « populace » qui a massacré les juifs; la « populace
-c'est la main. Le vrai coupable, c'est l'opinion pervertie qui
+», c'est la main. Le vrai coupable, c'est l'opinion pervertie qui
 l'a poussée au vol et à l'assassinat..
 
 On sait qu'à Kichinef la « populace » était commandée
 
-. par des hommes appartenant à la société cultivée. Mais
+par des hommes appartenant à la société cultivée. Mais
 qu'est-ce que la société cultivée russe? C'est la même populace, une populace pire encore, car notre peuple est irrité
 par la dure vie qu'il mène, il est aveugle et enchaîné par
 les ténèbres qu'on crée artificiellement autour de lui.
@@ -1733,7 +1705,7 @@ ajouter encore les appellations bien méritées de « fauteurs
 d'assassinats et de pillages ».
 
 Les hypocrites qui invoquent Dieu et pervertissent la
-société russe en prêéchant la haine des juifs, des Arméniens
+société russe en prêchant la haine des juifs, des Arméniens
 et des Finlandais, déversent, à l'heure qu'il est, sur les cadavres des victimes de leurs excitations, des flots de calomnies lâches et ignobles: ils continuent d'une façon éhontée
 
 [p. 62] l'œuvre de dégradation des sentiments et de la pensée de la
@@ -1749,21 +1721,23 @@ qu'elle n'est pas encore complètement pervertie par ces
 prostitués de la pensée, qu'elle n'est pas solidaire de ces
 fauteurs d'assassinats et de vols, qu'il lui est resté une
 
-La société russe, afin d'alléger sa conscience au moins
+ombre de vrai sentiment humain. La société russe, afin d'alléger sa conscience au moins
 d'une partie de la honte et de l'opprobre dont l'a couverte
 l'affaire de Kichinef, doit venir en aide aux orphelins et
 aux juifs ruinés, nation qui a donné au monde tant
 d'hommes véritablement grands et qui, en dépit de sa
 situation horrible et de l'oppression qui pèse sur elle, continue à en produire, à nous donner des maîtres en Vérité
-et en Beauté. à
+et en Beauté.
 
 Ainsi donc, vous tous qui ne vous estimez point valets de
 valets, qui avez conservé une étincelle de dignité humaine,
 au secours des juifs!
 
 Pour quiconque se dit homme dans le véritable sens de
-ce mot, ilne doit y avoir ni hellène ni juif, mais seulement
+ce mot, il ne doit y avoir ni hellène ni juif, mais seulement
 des hommes.
+
+Signé: Maxime Gorki
 
 A côté de ces hauts témoignages qui marquent d'une
 flétrissure indélébile le gouvernement russe, il convient de dire que des meetings de protestation ont eu
@@ -1790,7 +1764,7 @@ réunis le 15 mai 1903, à l'hôtel des Sociétés Savantes, sous
 la présidence de M. Anatole Leroy-Beaulieu, après avoir
 entendu l'exposé des atrocités et des crimes abominables
 commis à Kichinef, adressent aux victimes l'expression
-de leur douloureuse sympathie; flétrissent tous les instigateurs tous les complices de ces actes de barbarie, et
+de leur douloureuse sympathie; flétrissent tous les instigateurs et tous les complices de ces actes de barbarie, et
 protestent avec indignation contre des massacres qui, en
 se renouvelant, déshonoreraient la Russie aux yeux du
 monde civilisé.
@@ -1798,7 +1772,7 @@ monde civilisé.
 A Bruxelles, la Ligue belge des Droits de l'Homme
 organisa un meeting, sous la présidence de M. Rousseau, professeur à l'Université libre. On remarquait
 dans l'assistance madame Hector Denis; MM. Jules
-professeurs à l'Université; Furnemont, Demblon,
+Lejeune, ministre d'État, Lucien Anspach, Léo Errera, professeurs à l'Université; Furnemont, Demblon,
 Vandervelde, députés.
 
 Signalons aussi l'appel lancé par le Bureau Socialiste international, que nous reproduisons intégralement:
@@ -1843,7 +1817,7 @@ Parlez, agissez par vous-mêmes! que votre voix s'élève
 [p. 65] pour flétrir ces crimes de lèse-humanité! Que votre souvenir aille aux martyrs du peuple!
 Le Bureau socialiste international:
 Angleterre : Henry Hyndman, Henry Quelch; Allemagne :
-Auer, Paul Singer, Karl Kautsky ; Australie :
+J. Auer, Paul Singer, Karl Kautsky ; Australie :
 France: Édouard Vaillant, Francis de Pressensé;
 Serbie :
 Le secrétaire : Victor
@@ -1910,7 +1884,7 @@ organiser des réunions dans lesquelles les israélites devaient
 
 [p. 67] être pris à partie. Le fait fut porté à ma connaissance. Je
 n'avais évidemment pas le droit d'interdire ces réunions;
-aussi, après avoir mürement réfléchi, fis-je choix d'un
+aussi, après avoir mûrement réfléchi, fis-je choix d'un
 brigadier de police juif et de quarante agents juifs pour
 protéger l''orateur; je voulais que ceux contre qui il
 voulait ameuter les passions fussent ceux mêmes chargés
@@ -1952,8 +1926,6 @@ serait la victime, de même me considérerais-je indigne de
 la situation que j'occupe si je ne ressentais pas la même
 douleur, la même indignation devant les violences dont les
 
-- her.
-
 [p. 68] juifs seraient victimes dans n'importe quelle partie du
 monde.
 Je suis certain que les manifestations de sympathie qui
@@ -1985,7 +1957,7 @@ pour sa religion, sa race ou son origine.
 L'optimisme du président Roosevelt au sujet des
 bonnes intentions du gouvernement russe a sa source
 dans l'esprit politique dont un chef d'État ne peut guère
-se départir. .
+se départir.
 Nous allons examiner l'attitude du gouvernement
 russe.
 
@@ -2033,7 +2005,7 @@ place, des juifs se sont de nouveau rassemblés et ont
 attaqué des chrétiens. Les juifs étaient cette fois encore en
 majorité. Les troubles ont recommencé sitôt après: les
 maisons juives ont été pillées et des juifs massacrés. La
-troupe qui, le soir, faisait des patrouilles, était insuffisante à
+troupe qui, le soir, faisait des patrouilles, était insuffisante
 et on a demandé des renforts. Le gouverneur a transmis
 ses pouvoirs à l'autorité militaire chargée de maintenir
 l'ordre. La première force armée qui a été appelée n'a pas
@@ -2049,7 +2021,7 @@ la population israélite de nombreuses localités de l'Em-'
 pire et dans les milieux chrétiens ont circulé aussi des
 bruits de nouveaux désordres antisémitiques. Dans
 
-[p. 71] taines villes les juifs forment des associations pour se
+[p. 71] laines villes les juifs forment des associations pour se
 défendre eux-mêmes.
 
 Après avoir pris connaissance des informations susmentionnées sur la marche des troubles et qui ont été
@@ -2061,7 +2033,7 @@ sous leur responsabilité personnelle, les mesures nécessaires pour prévenir l
 biens des habitants soit écartée.
 
 En communiquant à Votre Excellence cette volonté du
-isar, je crois devoir ajouter ce qui suit: 1. — Aucune association d'individus pour leur défense personnelle n'est tolérée;
+tsar, je crois devoir ajouter ce qui suit: 1. — Aucune association d'individus pour leur défense personnelle n'est tolérée;
 2.—L'autorité civile, en exécution exacte des dispositions des
 paragraphes 15 et 16, ajoutés à l'article 316 de la loi pénale,
 n'a pas le droit, lorsqu'on fait appel à la troupe, de transmettre ses pouvoirs pour le maintien de l'ordre à l'autorité
@@ -2075,7 +2047,7 @@ qu'après avoir invité les commandants de troupe à faire
 usage de leurs armes et seulement pendant la durée de cette
 action et dans les cas où l'on se voit forcé pour rétablir
 
-. l'ordre de recourir à cette extrémité.
+l'ordre de recourir à cette extrémité.
 
 Relevons les inexactitudes de cette circulaire oflicieile.
 
@@ -2113,7 +2085,7 @@ sur lesquels il convient de garder le silence.
 attaquaient les chrétiens. Or le 8, au matin, les juifs qui
 s'étaient réunis pour se défendre contre de nouvelles
 agressions annoncées, avaient été dispersés par la
-police et les soldats et obligés par force à rentrer:
+police et les soldats et obligés par la force à rentrer:
 chez eux où ils furent assaillis plus tard sans aucun
 moyen de défense.
 
@@ -2121,7 +2093,7 @@ moyen de défense.
 
 Les juifs n'ont donné aucun prétexte à l'effervescence de
 la populace. Quand ils entouraient un groupe d'émeutiers,
-ils se criaient ies uns aux autres: (Surtout, ne frappez pas,
+ils se criaient les uns aux autres: (Surtout, ne frappez pas,
 ne tirez pas! et ils ne touchèrent pas un seul homme; et,
 quand ils furent attaqués par la police et les patrouilles,,
 un seul coup de feu fut tiré.
@@ -2154,12 +2126,12 @@ Messager du Gouvernement.
 On va voir ce que vaut ce démenti.
 
 [p. 74] En mars 1903, les juifs de Doubossary, craignant des
-: troubles à la suite de l'absurde légende du meurtre
+troubles à la suite de l'absurde légende du meurtre
 rituel, avaient envoyé une délégation à Saint-Pétersbourg pour solliciter des mesures de protection. Le
 ministre de l'intérieur la reçut et lui promit qu'il assurerait la sécurité des juifs de Doubossary. Il adressa
 effectivement au gouverneur de la province de Kherson, — qui comprend la ville de Doubossary, — la circulaire confidentielle ci-dessus. En affirmant qu'il n'a pas
 adressé cette circulaire, M. de Plehwe a menti. La
-circulaire est authentique, il en est l'auteur; qu'elle aït
+circulaire est authentique, il en est l'auteur; qu'elle ait
 été adressée au gouverneur de Kherson ou à celui de
 la Bessarabie, elle montre que le ministre engage ses
 subordonnés à faire cesser les désordres par des exhortations et qu'il leur défend de recourir à la force
@@ -2171,7 +2143,7 @@ Pendant deux jours le téléphone de Kichinef n'a
 pas fonctionné pour les israélites. Ceux-ci, constatant
 linaction de la police, coururent au télégraphe, mais
 leurs dépêches ne furent reçues nulle part. C'est alors
-que M. J.-S. Moutchnik partit à la station Mireni et
+que M. J.-S. Moutchnik partit à la station Mirent et
 de là envoya à Saint-Pétersbourg des informations sur
 les massacres.
 
@@ -2181,13 +2153,13 @@ billet incorrectement écrit et ainsi libellé: « La police a
 commencé à piller. Maintenant, quand elle a reçu un
 pot-de-vin de la part des juifs, elle nous met en prison. »
 
-Cités par M. B.-A. Henry, même étude.
+(1) Cités par M. B.-A. Henry, même étude.
 
 [p. 75] Le paysan Solovief, qui avait participé aux massacres, est ailé au commissariat déclarer qu'il avait tué
 un juif. Le lendemain du jour de son arrestation, on l'a
 trouvé pendu dans sa cellule.
 
-- Chez le commissaire Dobrocelski on a découvert de
+Chez le commissaire Dobrocelski on a découvert de
 largent et des objets précieux cachés derrière les
 images saintes.
 
@@ -2203,7 +2175,7 @@ Enfin voici des extraits d'une lettre particulière envoyée de Kichinef et dat�
 La conduite des autorités dans laffaire de Kichinef a
 été des plus coupables. Le 6 et le 7, lorsque les troupes
 avaient été mises à la disposition de la police, celle-ci, loin
-de retenir la foule déchaïinée, l'invitait au contraire à poursuivre son œuvre. « Assez par ici, mes garçons; avançons
+de retenir la foule déchaînée, l'invitait au contraire à poursuivre son œuvre. « Assez par ici, mes garçons; avançons
 
 (1) M. B.-A. Henry émet les hypothèses suivantes sur l'incurie
 de l'administration supérieure.
@@ -2221,8 +2193,7 @@ faire hésiter par une démonstration de cette nature.
 
 Il est, d'autre part, incontestable que le monde moscovite est,
 dans son ensemble, animé de sentiments peu bienveillants pour
-les juifs, dont il y a six millions refoulés sur le Territoire, c'est-à-
-dire dans la partie de l'empire où la population des prolétaires
+les juifs, dont il y a six millions refoulés sur le Territoire, c'est-à-dire dans la partie de l'empire où la population des prolétaires
 offre la plus grande densité. Dans ces conditions, il n'est pas
 invraisemblable que le pouvoir ait songé à couper en deux la
 masse redoutée des prolétaires et à opposer deux forces révolutionnaires,
@@ -2251,7 +2222,7 @@ surveiller le pogrome, de faire des visites. Hier, il a été
 établi qu'un des commissaires de police du quartier avait
 loué à l'avance un local convenable pour y mettre le butin.
 Ce commissaire a été arrêté. Le 8 avril le pillage prit fin.
-Seulement, par par se produisirent encore des manifestations isolées et des tentatives de renouvellement de
+Seulement, par ci par là se produisirent encore des manifestations isolées et des tentatives de renouvellement de
 désordres, Mais ces tentatives furent aussitôt réprimées.
 Malheureusement la plupart des pillards ont été laissés en
 liberté; au delà de la barrière de la ville, ils s'assemblent
@@ -2262,7 +2233,7 @@ ville, il n'avait de pouvoir que dans l'enceinte de la ville
 et non en dehors. Par suite, la population continue à être
 sur le qui vive d'autant plus que dimanche prochain, le
 doit avoir lieu la « reconduite » et le 17, la sortie de
-« l'icone
+« l'icône
 
 Pour disculper le représentant de la police qui avait loué
 
@@ -2275,7 +2246,7 @@ cachés; les personnes qui rendront elles-mêmes ces objets,
 ajoute l'avis, ne seront pas poursuivies.
 
 L'une des députations est allée voir le gouverneur pour
-le prier de suspendre, ne füt-ce que provisoirement, le
+le prier de suspendre, ne fût-ce que provisoirement, le
 journal Bessarabetz. Elle l'informa que, après que le calme
 était un peu rétabli, un des organisateurs du pogrome,
 M. Stcherban, criait dans une de nos principales rues,
@@ -2306,23 +2277,21 @@ quelques chrétiens de la classe cultivée ont été le voir et
 
 [p. 78] lui ont rapporté des faits qui démontrent on ne peut plus
 clairement l'inaction coupable de toute l'administration,
-laquelle, au lieu d'agir, n'était préoccupée que de ses à
-affaires personnelles. Quelques officiers qui commandaient à
+laquelle, au lieu d'agir, n'était préoccupée que de ses
+affaires personnelles. Quelques officiers qui commandaient
 (le 6 et le 7) des pelotons ont rapporté à leurs commandants que des crimes et des violences se commettaient
 sous leurs yeux sans qu'ils pussent rien faire, car chaque
 fois qu'ils adressaient aux représentants de la police la
 question: que faire? on leur répondait: « rien ». Oustrougof, le maître de police, fait retomber toute la responsabilité sur le gouverneur: il oublie pourtant que pendant
-les longues années qu'il a passées en Bessarabie en qua-
-
-4 lité de chef de la régence du gouvernement il n'a jamais
+les longues années qu'il a passées en Bessarabie en qualité de chef de la régence du gouvernement il n'a jamais
 manqué une occasion de rendre, même au mépris de la loi,
 plus dure encore la situation déjà si intenable des juifs;
-que c'est grâce à lui que la population s'est aperçue que -
+que c'est grâce à lui que la population s'est aperçue que
 les juifs étaient dans le pays en dehors de la protection des
 lois. Il créa le volcan dont l'éruption fut provoquée par
 Krouchevan. Quant au gouverneur, sa faute a été de ne
 pas comprendre la situation et de perdre la tête lorqu'il
-comprise. D'ailleurs il est vrai aussi qu'il ne s'intéressait
+l'a comprise. D'ailleurs il est vrai aussi qu'il ne s'intéressait
 guère à ce qui se passait autour de lui.
 
 Ajoutons que si l'on cherche aujourd'hui les responsabilités, on a confié l'instruction au juge Davidovitch,
@@ -2376,7 +2345,7 @@ Lyon et de Vienne, il est question des mêmes accusations. (1)
 
 Dans l'Octavius de Minucius Félix, ce thème est débattu.
 
-Enfin, citons ce passage significatif de Tertullien
+(2) Enfin, citons ce passage significatif de Tertullien
 (Apologie, chapitre VIL): « On nous traite de scélérats
 en nous imputant la mystérieuse coutume d'assassiner
 des enfants et de les manger... On nous appelle ainsi,
@@ -2447,7 +2416,7 @@ l'existence du meurtre rituel. Aucun passage des livres
 juifs, aucun texte de la loi talmudique, ne le laisse
 soupçonner.
 
-Rappelons enfin le mémoire publié en 1759 par le cardinal Ganganelli pour la défense des juifs polonais [p. 83] accusés d'un meurtre rituel et qui setermine ainsi: « Nous
+Rappelons enfin le mémoire publié en 1759 par le cardinal Ganganelli pour la défense des juifs polonais [p. 83] accusés d'un meurtre rituel et qui se termine ainsi: «Nous
 chrétiens, nous ne devons pas oublier que dans les premiers siècles du catholicisme, ses adeptes furent accusés
 par les païens de meurtres d'enfants. » (1) Ajoutons
 
@@ -2455,7 +2424,7 @@ que les papes Innocent IV et Clément XII ont protesté
 
 contre ces accusations. (2)
 
-- (1) Il est bon de rappeler que de nos jours, en Chine, on accuse
+(1) Il est bon de rappeler que de nos jours, en Chine, on accuse
 les missionnaires catholiques de tuer des enfants chinois pour employer les yeux et d'autres parties du corps des victimes à la préparation de certains remèdes mystérieux.
 
 (2) Répondant à M. Rickert à la tribune du Landtag dans séance
@@ -2484,7 +2453,7 @@ du gouvernement et des avantages qu'il confère, il ne
 faut pas s'étonner qu'on surveille les progrès des autres
 religions et qu'on s'oppose, de toute manière, à leur
 
-À développement exagéré.
+développement exagéré.
 
 Ainsi au milieu du seizième siècle, le gouvernement
 russe refuse déjà au roi de Pologne l'autorisation qu'il
@@ -2499,7 +2468,7 @@ représentait que la présence des juifs dans la Petite
 « Des ennemis du Christ je ne désire aucun avantage;
 pécuniaire. »
 
-Ensuite Catherine refuse de rien changer, à son
+Ensuite Catherine II refuse de rien changer, à son
 avènement (1762), de peur d'agiter les esprits et de
 mécontenter Les petits commerçants. Comme on le
 voit, il s'agit toujours de concurrence et non de fanatisme.
@@ -2549,7 +2518,7 @@ en grande partie aux conditions extrêmement défavorables où ils sont placés 
 
 Il a été prouvé par les recensements que dans les
 
-: provinces du Territoire, quand on mesure la superficie
+provinces du Territoire, quand on mesure la superficie
 des logements habités par les chrétiens et les juifs, on
 trouve que 410 à 510 chrétiens occupent le même espace
 
@@ -2571,7 +2540,7 @@ d'existence fixe et vivent au jour le jour; plusieurs familles
 sont souvent entassées dans une ou deux chambres d'une
 hutte à moitié en ruines, de sorte que, la nuit, il ne reste
 absolument aucune place entre les dormeurs.… Dans la
-journée, les locataires iransforment ces chambres en boutiques; ils y épurent la cire, fabriquent des chandelles,
+journée, les locataires transforment ces chambres en boutiques; ils y épurent la cire, fabriquent des chandelles,
 tannent le cuir, etc.; des familles entières vivent, travaillent, dorment et mangent ensemble dans cette atmosphère fétide, avec leurs outils et leurs matériaux éparpillés
 de tous côtés autour d'eux. (1)
 
@@ -2584,7 +2553,7 @@ penchées semblent prêtes à tomber; des enfants sont étendus dans la rue, dev
 nudité presque complète, se roulent dans la boue, et au:
 milieu d'eux on voit des quantités de femmes sales, mères
 de ces enfants, également étendues en long et en large dans
-la rue et dormant sous les rayons brülants du soleil.
+la rue et dormant sous les rayons brûlants du soleil.
 
 Le statisticien M. Bobrovski, (2) parlant de la situation des juifs dans le gouvernement de Grodno, dit:
 
@@ -2603,7 +2572,7 @@ Des familles entières vivent quelquefois pendant tout un
 jour d'une livre de pain, d'un hareng salé et de quelques
 oignons. Dans le gouvernement de Kovno (et j'ajoute:
 dans tous les gouvernements habités par les juifs), il y a
-des familles qui ne rompent le jeùne que le soir, et cela
+des familles qui ne rompent le jeune que le soir, et cela
 seulement quand le père ou celui qui nourrit la famille a
 trouvé de l'ouvrage dans la journée et a touché son
 salaire.
@@ -2628,7 +2597,7 @@ diverses nous montrent suffisamment la situation géné-
 (1) Afanassief. — Description du gouvernement de Kovno, pages Voir la Question israélite en Russie, par le prince Demidot
 San Donato.
 
-[p. 90] rale des juifs de Russie. La conséquence toute naturelle c'est, en ce qui concerne le travail des ouvriers,
+[p. 90] raie des juifs de Russie. La conséquence toute naturelle c'est, en ce qui concerne le travail des ouvriers,
 une diminution des salaires par la surabondance des
 bras inoccupés; en ce qui concerne le commerce et
 l'industrie, une augmentation du nombre des petits
@@ -2664,7 +2633,7 @@ la culture du tabac.
 
 Le chiffre des indigents de Kichinef est considérable; il suffit,
 pour s'en rendre compte, de considérer le nombre de personnes
-ayant demander des secours aux établissements de bienfaisance
+ayant dû demander des secours aux établissements de bienfaisance
 au cours de ces dernières années. En 1895, 1.200 familles demandaient assistance pour les fêtes de Pâques; en 1899, le chiftre s'élève
 à 1.505 familles; en 1900, il était de 2.204 familles.
 
@@ -2689,15 +2658,14 @@ tout le Territoire juif, ces Lois de mai sont inscrites
 dans le Code. Les ouvriers juifs en ressentent particulièrement les effets lorsqu'ils veulent s'échapper du
 Territoire où ils sont parqués.
 
-Sans doute Alexandre avait accordé en 1865 aux
+Sans doute Alexandre II avait accordé en 1865 aux
 artisans juifs le droit de libre circulation. Mais le texte
-de la loï fournit aux fonctionnaires du tsar des moyens
+de la loi fournit aux fonctionnaires du tsar des moyens
 de la tourner. En effet quelles sont les catégories
 d'ouvriers comprises sous cette dénomination d'« artisans On ne sait. Ainsi l'administration de Smolensk
 a décidé que les boulangers, bouchers, vitriers et
 
-(1) Par exemple l'évacuation des villages environnants de Tcher-
-- nigof. En dix-huit mois à peu près, la population juive de cette
+(1) Par exemple l'évacuation des villages environnants de Tchernigof. En dix-huit mois à peu près, la population juive de cette
 ville qui était déjà encombrée s'est élevée de cinq mille à vingt
 mille habitants et à présent quatre personnes doivent gagner leur
 vie où une seule y parvenait autrefois avec difficulté. On comprend
@@ -2727,7 +2695,7 @@ pas des parents aux enfants, à moins que ceux-ci ne
 soient également artisans. À l'âge de vingt et un ans
 les enfants doivent rentrer dans le Territoire juif.
 
-Voici un autre exemple de l'élasticité du mot çartisan ». Il y a quelques années vingt-cinq ouvriers juifs,
+Voici un autre exemple de l'élasticité du mot artisan ». Il y a quelques années vingt-cinq ouvriers juifs,
 employés dans une imprimerie bien connue de Moscou,
 furent congédiés sans avertissement préalable et renvoyés dans le Territoire, bien que plusieurs d'entre
 
@@ -2767,7 +2735,7 @@ ne figuraient pas sur les registres communaux avant le
 mois de mai 1882. La vérité est qu'aucun bureau spécial d'enregistrement n'existait dans le village ni avant
 cette date, ni même à cette date. Il était donc impossible;
 aux juifs de fournir une preuve officielle et écrite, mais
-les voisins déclarèrent tous que ces juifs habitaient l'endroït depuis plus de dix ans; beaucoup d'expulsés
+les voisins déclarèrent tous que ces juifs habitaient l'endroit depuis plus de dix ans; beaucoup d'expulsés
 étaient des artisans dont les certificats prouvaient qu'ils
 travaillaient dans le village avant 1882, mais tout cela
 ne leur servit de rien. Ils firent alors valoir qu'en leur
@@ -2782,7 +2750,7 @@ part, on use de tous les subterfuges pour rejeter dans
 le Territoire les juifs, la plupart artisans, qui ont réussi
 à en sortir. (1) Les moyens mis en œuvre pour limiter
 le nombre des juifs qui, à l'avenir, pourront quitter le
-Il est rigoureusement interdit à l'artisan juif de vendre hors;
+(1) Il est rigoureusement interdit à l'artisan juif de vendre hors;
 du Territoire des objets qu'il n'a pas fabriqués lui-même: source
 inépuisable de chicanes. Des horlogers juifs ont été expulsés pour
 avoir vendu des clefs de montre; des tailleurs l'ont été parce que
@@ -2797,12 +2765,12 @@ circulation n'est accordée qu'à deux catégories: les
 personnes qui ont obtenu des grades universitaires,
 en particulier celles qui exercent des professions libérales, — et les négociants de la première guilde. (1)
 
-Nous avens dit que les corporations délivraient aux
+Nous avons dit que les corporations délivraient aux
 « artisans » les certificats professionnels. Un décret
 récent enlève à ces corporations tout contrôle sur les
 artisans juifs établis en dehors du Territoire et soumet
 ceux-ci à l'autorité de la police locale. L'arbitraire des
-fonctionnaires de la police créer de nouvelles dificultés aux artisans. suffit pour s'en convaincre de
+fonctionnaires de la police va créer de nouvelles difficultés aux artisans. Il suffit pour s'en convaincre de
 lire la circulaire suivante du préfet de police de Kief:
 
 Les artisans juifs munis d'un certificat professionnel
@@ -2831,10 +2799,9 @@ A Kief plusieurs juives avaient été admises comme
 s'élevant à 1.000 roubles par an; ces marchands forment naturellement une exception.
 
 [p. 96] infirmières à l'hôpital Kirilof: le gouverneur les fit
-congédier. -
+congédier.
 Quand vers le mois d'août 1890 la ligne du chemin de fer
-de Libau fut rachetée par l'État, tous les employés israélites
-dela Compagnie furent renvoyés successivement. L'un d'eux,
+de Libau fut rachetée par l'État, tous les employés Israélites de la Compagnie furent renvoyés successivement. L'un d'eux,
 M. Koiranski, ingénieur, dont le caractère et les mérites
 professionnels avaient gagné toutes les sympathies, y était
 employé depuis vingt-six ans: on lui fit savoir qu'il serait
@@ -2844,7 +2811,7 @@ Dans le courant de l'été 1893 les deux compagnies de navigation opérant sur l
 chasser leurs employés de religion juive: ces malheureux,
 au nombre de quatre-vingts environ, ont reçu leur congé
 en même temps que l'ordre de la police de partir immédiatement.
-Au moment où nous écrivons ces lignes, le ministre des à
+Au moment où nous écrivons ces lignes, le ministre des
 voies et communications vient d'étendre la mesure à toutes
 les sociétés de chemins de fer concédés, ce sont encore huit
 mille israélites qui vont, sans avoir mérité l'ombre d'un
@@ -2869,8 +2836,7 @@ expulsés et au paiement des frais du procès. Ce jugement a
 été annulé en appel.
 
 A Kief, enfin, malgré les récents arrêts du Sénat relatifs
-aux abus de pouvoir dont s'est rendu coupable le commis- À
-saire de police de cette ville, celui-ci continue à interpréter
+aux abus de pouvoir dont s'est rendu coupable le commissaire de police de cette ville, celui-ci continue à interpréter
 et appliquer les lois selon ses fantaisies.:
 
 Voici le texte de la dernière résolution prise par lui:
@@ -2893,7 +2859,7 @@ la petite bourgeoisie, et des lois d'exception à leur
 égard. En 1880, les autorités commencèrent à réduire
 le nombre des juifs admis dans les Écoles supérieures.
 En 1882, le nombre des étudiants juifs à l'École de
-médecine militaire fut limité à 5 o/o; aujourd'hui on
+médecine militaire fut limité à 5 0/0; aujourd'hui on
 n'y reçoit plus du tout de juifs. En 1883, le nombre des
 étudiants juifs à l'École des mines fut également réduit
 à 5 0/0; à peu près vers la même époque, on réduisit
@@ -2907,8 +2873,7 @@ admis à l'École des ingénieurs civils fut fixé à 3 oo.
 Enfin, d'après les propositions du Conseil des ministres
 qui reçurent la sanction impériale aux dates du 5 décembre 1886 et du 26 juin 1887, le ministère de
 l'instruction publique fut autorisé à restreindre le
-nombre des juifs dans tous les établissements d'instruc- À
-tion. Là-dessus, le ministère réduisit, dans toutes les
+nombre des juifs dans tous les établissements d'instruction. Là-dessus, le ministère réduisit, dans toutes les
 écoles et universités, le nombre des juifs à
 dans l'intérieur du Territoire, et à 5 en dehors.
 A Saint-Pétersbourg et à Moscou, on n'admit que
@@ -2947,7 +2912,7 @@ juifs qui n'obtiendraient pas une autorisation spéciale
 du ministre de la justice (on deviné quel système de
 corruption il en résulte; aussi la Russie est-elle, de l'avis
 de tous les voyageurs, le pays du pot-de-vin par excellence). D'après une décision du Conseil des ministres,
-l'exclusion complète des avocats juifs ne doit s'appliquer qu'aux tribunaux du ressort de la Cour d'äppel de
+l'exclusion complète des avocats juifs ne doit s'appliquer qu'aux tribunaux du ressort de la Cour d'appel de
 
 (1) Le gouvernement russe refusa d'accepter les 50.000.000 (cinquante millions) que le baron de Hirsch lui avait offerts pour
 être affectés à l'enseignement élémentaire et professionnel des juifs
@@ -2988,7 +2953,7 @@ des avocats juifs ne doit pas dépasser 10 0/0 de celui
 
 des avocats chrétiens. De plus, aucun juif ne pourra
 
-. plus désormais faire partie de l'ordre des avocats. (1)
+plus désormais faire partie de l'ordre des avocats. (1)
 
 Les israélites ne peuvent être élus membres des
 assemblées provinciales (zemstvos); bien mieux, quel
@@ -3047,7 +3012,7 @@ Ainsi, dans certaines villes du nord-ouest de la Russie,
 où il y a parfois 70 0/0 d'israélites, et plus, les affaires
 municipales seront tout entières aux mains d'une
 
-. minorité, souvent hostile et haineuse.
+minorité, souvent hostile et haineuse.
 
 Si les juifs,
 dit M. Léo Errera à qui nous empruntons ces renseignements,
@@ -3058,10 +3023,9 @@ mal acquittés des fonctions municipales là où ils en avaient
 
 [p. 102] été investis. Or, c'est précisément le contraire qui est vrai.
 Voici un témoignage récent et peu suspect, emprunté à une
-publication oflicielle, les Annales du gouvernement de.
-Kopno: « Nous ne sommes pas habitués à chanter les éloges …
-des juifs, cependant nous devons reconnaître que les con- Y
-seillers municipaux de confession israélite ont apporté
+publication officielle, les Annales du gouvernement de.
+Kopno: « Nous ne sommes pas habitués à chanter les éloges
+des juifs, cependant nous devons reconnaître que les conseillers municipaux de confession israélite ont apporté
 beaucoup de soin dans la gestion des affaires municipales
 et ont contribué efficacement au développement matériel
 de notre ville dans ces dernières années. » (1)
@@ -3086,7 +3050,7 @@ juifs ne prennent aucune part aux travaux de la terre.
 Or d'après les lois sur la propriété immobilière les
 juifs, à peu d'exceptions près, sont privés du droit
 (1) Annales du gouvernement de Kovno, reproduites dans Voskhod,
-février 1893. :
+31 janvier-12 février 1893.
 (2) Jewish Chronicle, 24 avril 1891. « (3) Les Juifs russes, Léo Errera.
 
 [p. 103] d'acquérir ou de posséder des maisons ou des terres
@@ -3104,7 +3068,7 @@ publiques des biens de la Couronne. (Volume IX, supplé-
 
 Les juifs ne sont pas admis aux adjudications
 
-6 publiques de lots de terres saisies chez les paysans qui
+publiques de lots de terres saisies chez les paysans qui
 n'ont pas payé l'impôt du rachat du servage ou l'impôt
 foncier, ou, en Bessarabie, la taxe sur les terres. (Règlements sur les paysans, supplément au volume IX, etc.)
 
@@ -3120,7 +3084,7 @@ locataire de terres situées hors des villes; il n'est pas
 permis non plus de donner procuration aux juifs en vue
 d'exploiter ce genre de propriétés et d'en disposer.
 
-Les juifs pourvus d'un diplôme de docteur en [p. 104] médeprofesseur, ou d'un diplôme ordinaire de première
+Les juifs pourvus d'un diplôme de docteur en médecine et en chirurgie, ou d'un diplôme de docteur ou de [p. 104] médeprofesseur, ou d'un diplôme ordinaire de première
 classe de l'une des Facultés de l'Université, ne peuvent
 transmettre à leur femme ou à leurs enfants le droit
 qu'ils ont d'acquérir des propriétés immobilières hors
@@ -3159,7 +3123,7 @@ expulsés le jour même de l'échéance du bail, c'est-à-dire le
 
 [p. 105] quitté. Le juif n'en aurait même pas toujours la force
 physique. L'énergie musculaire a été affaiblie chez lui;
-la vie urbaïne, la claustration du ghetto, la pauvreté
+la vie urbaine, la claustration du ghetto, la pauvreté
 héréditaire l'ont débilité depuis des générations. » (1)
 
 La répugnance des juifs pour l'agriculture serait donc
@@ -3184,7 +3148,7 @@ instruments aratoires. Généralement ils sont à la tête
 de toutes les améliorations à appliquer à la culture des
 terres. »
 
-Il n'y a donc pas d'aversion congénitale, — comme
+(2) Il n'y a donc pas d'aversion congénitale, — comme
 disent quelques publicistes superficiels, — de la part des
 juifs contre l'agriculture. Veut-on d'autres exemples?
 
@@ -3197,7 +3161,7 @@ de travailleurs agricoles, peut-être aussi s'est-on ému
 de la détresse affreuse qui règne parmi les israélites (1)
 et,malgré les lois de 1882, on s'est décidé à en embaucher
 quelques milliers. Le journal russe qui apporte cette
-nouvelle remarque que l'émigration s'est immédiatement ralentie et s'arrête dans cette région « tantilest vrai
+nouvelle remarque que l'émigration s'est immédiatement ralentie et s'arrête dans cette région « tant il est vrai
 qu'il suffit que le pauvre juif trouve à gagner son pain
 pour qu'il ne songe pas à quitter la Russie ». (2) Il en!
 est de même dans la province de Kief, où la baronne.
@@ -3214,7 +3178,7 @@ Nous avons indiqué la tentative d'Alexandre premier
 israélites sur les terres inoccupées de la Couronne.
 Mais, dit M. Errera, des ordres et des contre-ordres
 survinrent, les promesses qu'on avait faites ne furent
-pas tenues, l'argent destiné aux colonies naïissantes fut
+pas tenues, l'argent destiné aux colonies naissantes fut
 dilapidé par les fonctionnaires; à ces obstacles s'ajoutèrent encore des. désastres: mauvaises récoltes,
 épidémies, climat rigoureux, privations de toutes sortes.
 « Les colons juifs, disent les rapports officiels du temps,
@@ -3254,15 +3218,14 @@ Donato, traduction française, page 32 et suivantes.
 (2) Ce rapport a été fait par MM. Weber et Kempster, deux commissaires américains chargés en 1892 d'une mission en Europe pour
 étudier les causes de l'immigration croissante d'étrangers sans ressources aux Etats-Unis.
 
-[p. 108] gouvernement russe fait tout ce qu'il peut pour empêcher les juifs de s'occuper d'agriculture. ne
+[p. 108] gouvernement russe fait tout ce qu'il peut pour empêcher les juifs de s'occuper d'agriculture.
 Aussi ne doit-on pas s'étonner de les voir s'adonner au
 commerce et au brocantage. Mais, là encore, ils sont en
 butte à des restrictions nombreuses.
 Ils ne peuvent sortir des localités où ils sont inscrits
 sans être munis d'un passeport. Dans les passeports
 accordés aux marchands, il est mentionné la religion à
-laquelle ils appartiennent. La police examine le passe-,
-port à l'arrivée pour constater si le juif peut visiter les
+laquelle ils appartiennent. La police examine le passeport à l'arrivée pour constater si le juif peut visiter les
 capitales. Ils n'ont donc pas le droit d'aller et de venir
 accordé à tous les sujets russes, de n'importe quelle
 confession. La privation de ce droit n'est infligée aux
@@ -3270,11 +3233,11 @@ non-juifs dans la législation russe 30 et 32, 48, 49 et
 51 du Code pénal, 1885) que pour divers crimes.
 En Sibérie, les patentes commerciales ne sont accordées qu'aux juifs des catégories suivantes: 1° aux enfants des déportés juifs qui y sont venus avec leurs parents ou qui y sont nés; 2° aux déportés juifs qui ont été
 condamnés à la déportation sans perte de leurs droits
-Par conséquent les criminels juifs et leurs enfants
+civils. (Volume IX, supplément au § 974? note 3, 1887) Par conséquent les criminels juifs et leurs enfants
 sont les seuls juifs qui aient le droit de faire le commerce
-dans la Sibérie, dont certaines parties sont extrêmement prospères et renferment de grandes richesses naturelles. Dans les localités où les juifs possèdentle droit
+dans la Sibérie, dont certaines parties sont extrêmement prospères et renferment de grandes richesses naturelles. Dans les localités où les juifs possèdent le droit
 de séjour (le Territoire) il leur est interdit de faire des
-affaires le dimanche et aux printipales fêtes chrétiennes.
+affaires le dimanche et aux principales fêtes chrétiennes.
 (Volume IX, 959; volume XIV, Code de procédure pénale, 16, note) C'est une des fameuses Lois de mai
 1882. Elle crée de grandes difficultés dans les villes où
 les juifs forment la majorité de la population. Dans beau108 à
@@ -3287,8 +3250,7 @@ Nous arrêtons cette série de lois et de règlements restrictifs. On les retrou
 industrielles, dans le service civil, dans les fonctions
 électives, dans le service militaire, dans la procédure,
 
-En résumé, la tendance générale des lois russes à l'é-
-gard des juifs a été de leur enlever tous les moyens de
+En résumé, la tendance générale des lois russes à l'égard des juifs a été de leur enlever tous les moyens de
 se livrer à un travail productif quelconque et de les rejeter dans le commerce (où, cependant, ils trouvent encore des entraves). « Acheter, vendre, revendre et prêter
 de l'argent, ont été jusqu'ici les seules professions accessibles au plus grand nombre d'entre eux. De plus,
 dans le petit commerce de détail auquel ses maigres
@@ -3302,7 +3264,7 @@ il faut qu'il se rattrape sur les prix qu'il fait payer au
 (1) Outre les impôts ordinaires, les juifs ont à payer les impôts
 spéciaux qui suivent:
 
-L'impôt du tronc, qui se compose: 1° d'un droit fixe perçu sur
+L'impôt du tronc, qui se compose: d'un droit fixe perçu sur
 chaque bête tuée selon le rite juif (kacher) et sur chaque livre de
 viande vendue comme kacher; 2° d'un impôt particulier qui se compose d'un tant pour cent sur les loyers, les maisons, les boutiques,
 etc. des juifs; d'un tant pour cent sur les bénéfices des fabriques,
@@ -3314,8 +3276,7 @@ L'impôt des bougies (sur les lumières du Sabbath).
 L'impôt sur les imprimeries qui est de vingt roubles pour chaque
 presse à main, de cent vingt roubles pour chaque petite presse à
 
-[p. 110] client, il se trouve chargé, en quelque sorte, de la fonction peu enviable de percevoir sur les pauvres les con- …
-tributions indirectes. L'instinct de la conservation estsi
+[p. 110] client, il se trouve chargé, en quelque sorte, de la fonction peu enviable de percevoir sur les pauvres les contributions indirectes. L'instinct de la conservation est si
 fort chez l'homme, que le juif, plus pauvre que tous les
 pauvres, s'en tire avec quelque profit. Où son rival
 chrétien ne voit qu'un caillou, il s'arrange pour trouver
@@ -3329,7 +3290,7 @@ maîtresse, et une longue suite de privations a enseigné
 aux juifs à se passer presque de tout, plutôt que de
 mourir. »
 
-Nous n'avons pas la prétention d'avoir épuisé tout le
+(1) Nous n'avons pas la prétention d'avoir épuisé tout le
 sujet. Mais ce qui précède peut suflire pour éclairer les
 gens de bonne foi, dissiper des préventions et renseigner sur la cause des événements tragiques auxquels
 nous assistons et qui ne semblent pas devoir finir de
@@ -3383,13 +3344,13 @@ les juifs il a des griefs particuliers. Ils se convertissent plus difficilement 
 Pobedonostzef considère cela comme une « dépravation ».…..
 
 [p. 112] Ces haines sont considérablement aggravées par les
-lois restrictives et particulières appliquées à la population israëlite. D'abord, elles jettent un discrédit moral
-sur cette. population et, par làä-même, donnent une apparence de justice à l'animosité latente qui se manifeste contre elle et dont elle est victime. Ensuite, en
+lois restrictives et particulières appliquées à la population Israélite. D'abord, elles jettent un discrédit moral
+sur cette. population et, par là-même, donnent une apparence de justice à l'animosité latente qui se manifeste contre elle et dont elle est victime. Ensuite, en
 
 reléguant les juifs dans les villes, et dans certaines
 villes, ces lois augmentent les difficultés d'existence
 non seulement des juifs, mais des non-juifs. La pauvreté de ce peuple augmente, et comme sa prolificité
-est extrême, la concurrence des artisans et des boutiquiers s'accentue, et rend plus diflicile les affaires de
+est extrême, la concurrence des artisans et des boutiquiers s'accentue, et rend plus difficile les affaires de
 tous. D'où aggravation de l'animosité, persécutions,
 massacres, pogromes.
 
@@ -3398,7 +3359,7 @@ l'application aux juifs de la législation commune. Ce
 ne serait pas seulement une mesure d'équité, — ce langage n'est pas entendu des gouvernements, — mais une
 mesure de bonne politique.
 
-[p. 115] L'oppression des juifs dans l'Europe orientale.
+[p. 115] Pages L'oppression des juifs dans l'Europe orientale.
 Les massacres de Kichinef et la situation
 des prolétaires juifs en Russie......
 Lois de mai 1882, texte; tableau des persécutions qui eurent lieu du mois de décembre 1881
@@ -3406,10 +3367,10 @@ au mois de juin 1882; mouvement de protestation en Europe; grand meeting du prem
 1882 convoqué par le Lord Maire de Londres au
 Mansion-House; appel du comité parisien, Victor
 Hugo président.
-Ordonnance du 22 avril 1890; les effets, lettre
+Les persécutions de 1890, 1891, 1892 et 1898... 19 Ordonnance du 22 avril 1890; les effets, lettre
 publiée par le Times du 5 mai; circulaire de
 M. Jurkovski, directeur de la police; nouvelles
-É instructions du même; instructions exécutées;
+instructions du même; instructions exécutées;
 Kief, expulsions ; autres expulsions ; Kalouga,
 expulsions, d'après le correspondant du Times
 du 5 mai; circulaire du gouverneur de SaintPétersbourg, datée du 15 mars 1891, portant sur
@@ -3421,7 +3382,7 @@ dans les gouvernements de Saratof et de Pensa,
 Neuseit du 15 janvier 1892, à Samozansk et à
 
 [p. 116] Kichinef et les juifs de Russie
-du 21 octobre-2 novembre; ordonnance du
+Pages Kerson; désordres à Yousofka, Odesski Listok du 21 octobre-2 novembre; ordonnance du
 ministre de l'intérieur aux gouverneurs, 14-26 janvier 1893, Odesski Listok du 30 janvier-11 février.
 1893 ; exécutions.
 Les massacres de Kichinef, avril 1903.....
@@ -3437,6 +3398,7 @@ Drapeau; récit du journal Voskhod, numéro du
 ministre de l'intérieur en date du 18 avril, dont;
 la teneur; passages de l'article incriminé; interdiction du Pravo; extraits de lettres particulières, citées par Roubanovitch dans Pages
 Libres.
+L'opinion en Europe 59
 Ordre du jour de la plupart des grands écrivains et publicistes russes; télégrammes des
 chrétiens de Moscou au maire de Kichinef;
 extrait d'une lettre adressée par Tolstoï à un
@@ -3445,7 +3407,7 @@ réunion du 15 mai, ordre du jour; à Bruxelles,
 meeting; appel du Bureau socialiste international; discours de M. Roosevelt.
 Les explications du gouvernement russe....
 Circulaire officielle adressée par M. de Plehwe
-5 aux gouverneurs, maires et chefs de police; [p. 117] plusieurs inexactitudes de cette circulaire; sur la
+aux gouverneurs, maires et chefs de police; [p. 117] plusieurs inexactitudes de cette circulaire; sur la
 situation économique des juifs, le Peterbourgskia
 Viedomosti; sur les responsabilités, Voskhod;
 sur l'inaction de la police et des autorités,

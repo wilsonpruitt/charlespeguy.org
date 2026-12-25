@@ -40,57 +40,50 @@ chercher des abonnés nouveaux.
 
 Le cahier que l'on va lire a été établi par la Fédération
 des Universités populaires de Paris et banlieue; il est
-MN. le compte rendu officiel du congrès tenu à Paris les
+le compte rendu officiel du congrès tenu à Paris les
 178 dimanche 22 et lundi 23 mai, — Pentecôte, — 1904
 par les Universités populaires de tout le pays. “ARE
 
 EN La copie a été refondue par M. Maurice Kahn, les
-AGE épreuves lues, entre autres, par M. Maurice Kahn, et
+épreuves lues, entre autres, par M. Maurice Kahn, et
 par M. Paul Kastor, secrétaire de la Fédération dés
-te U. P.; M. Gaston Rabaud, notamment, a relu sur:
+U. P.; M. Gaston Rabaud, notamment, a relu sur:
 À épreuves son important troisième rapport. TAN
 
 D'où et comment est venue l'idée de réunir en un
 congrès toutes les Universités populaires de France?
 Il serait bien malaisé de l'établir exactement; en tous
 cas, vers la fin de l'année 1903, cette idée était « dans
-l'air car dans beaucoup de conversations entre camarades, on entendait parler du congrès comme d'une
-chose prochaine; et à la réunion mensuelle de la Fédération des Universités populaires de Paris, le 13 décembre 1903, un délégué proposait « qu'une commis-
-à sion soit nommée pour étudier la possibilité d'un conl grès de toutes les Universités populaires de France ».
+l'air », car dans beaucoup de conversations entre camarades, on entendait parler du congrès comme d'une
+chose prochaine; et à la réunion mensuelle de la Fédération des Universités populaires de Paris, le 13 décembre 1903, un délégué proposait « qu'une commission soit nommée pour étudier la possibilité d'un congrès de toutes les Universités populaires de France ».
 Cette motion était adoptée à l'unanimité, et les délégués décidaient de mettre une somme de 100 francs à
 la disposition de la commission d'organisation, pour
 lui permettre de faire face aux premiers frais.
 La commission se réunissait aussitôt et, le 10 janvier 1904, la circulaire suivante était envoyée à toutes
 
-4 [p. 10] les Universités populaires dont on avait pu se procurer
+[p. 10] les Universités populaires dont on avait pu se procurer
 
-14 les adresses
+les adresses
 
 Monsieur et cher camarade,
 
 J'ai le plaisir de vous communiquer la circulaire suivante, en vous priant d'en donner connaissance aux
 
-Le membres de votre Université populaire:;
+membres de votre Université populaire:;
 
 Circulaire 4 sur un congrès national
 
 « des Universités populaires
 
-Quelques délégués des Universités populaires à la Fédé- …
+Quelques délégués des Universités populaires à la Fédération des Universités populaires de Paris et banlieue ont
 
-ration des Universités populaires de Paris et banlieue ont
-
-émis l'avis qu'un Congrès national des Universités popu-
-
-à laires pourrait se tenir à Paris en 1904.
+émis l'avis qu'un Congrès national des Universités populaires pourrait se tenir à Paris en 1904.
 
 Le but de ce Congrès serait d'étudier, d'après l'expérience
 acquise, les meilleurs moyens de développer par les Universités populaires l'instruction populaire et de rechercher
 
 les procédés les plus efficaces d'éducation par les conférences, cours, leçons et fêtes. Il aurait à examiner aussi s'il
-y aurait intérêt pour les Universités populaires et les Fédé-
-
-; rations régionales à coordonner les efforts par la constitution d'une Fédération Nationale, sans cependant porter …
+y aurait intérêt pour les Universités populaires et les Fédérations régionales à coordonner les efforts par la constitution d'une Fédération Nationale, sans cependant porter
 atteinte d'aucune manière à l'autonomie des diverses organisations.
 
 La Fédération a nommé une Commission provisoire
@@ -101,7 +94,7 @@ diverses Universités populaires des départements et les
 Fédérations régionales pour leur demander leur avis à CC.
 
 sujet et leur soumettre un avant-projet qui servirait de
-base de discussion. Ni
+base de discussion.
 
 [p. 11] Cette Commission a dressé l'avant-projet suivant:
 
@@ -114,85 +107,80 @@ tous les rapports, de manière à en faciliter le dépouillement.;
 
 — De même chaque Fédération d'Universités populaires
 
-; enverrait un rapport.
+enverrait un rapport.
 
 — À l'aide de ces divers rapports particuliers, il serait
 établi un certain nombre de rapports généraux portant sur
-les diverses questions qui intéressent l'Université popu-
-
-. Jaïire et les Fédérations, et sur la manière dont elles ont
+les diverses questions qui intéressent l'Université populaire et les Fédérations, et sur la manière dont elles ont
 été résolues. Ces rapports généraux seraient imprimés; ils
 serviraient de bases aux discussions du Congrès; ils
 seraient ensuite réunis en volume, accompagnés d'un
 résumé des discussions.
 
-paierait une somme de cinq francs et aurait droit à deux
+— Chaque Université populaire adhérente au Congrès paierait une somme de cinq francs et aurait droit à deux
 délégués. Chaque Fédération paierait une somme de dix
 francs et aurait droit à quatre délégués. (Les dames peuvent être déléguées.)
 — Des membres d'Universités populaires pourraient
-; individuellement adhérer au Congrès, moyennant une
+individuellement adhérer au Congrès, moyennant une
 cotisation de trois francs.
 Voici quels pourraient être les divers chapitres des rapports particuliers. Il y aurait autant de rapports généraux
 présentés au Congrès qu'il y a de chapitres dans les rapports particuliers.
 Statuts, moyens financiers normaux et extraordinaires.
-— Rapports avecles organisations syndicales, coopératives,
+— Rapports avec les organisations syndicales, coopératives,
 politiques.
 2° Enseignement et éducation
-Conférences, lecons. — Enseignement professionnel.
-Fêtes, soirées artistiques et récréatives. — Personnei
-enseignant,
+Conférences, leçons. — Enseignement professionnel.
+Fêtes, soirées artistiques et récréatives. — Personnel enseignant.
 
 [p. 12] Chorales, cercles de lecture et de déclamation. — Excur-
 CNRS sions et sports. — Patronages. — Mutualités, etc.
-; 4° Fédérations départementales et régionales
+4° Fédérations départementales et régionales
 Rapports avec les Universités populaires voisines.
 - Organisation de la Fédération, s'il y a lieu. —
-La Nous vous prions done de vouloir bien écrire de suite à
+La Nous vous prions donc de vouloir bien écrire de suite à
 
 H. Ablonet, à l'Union Moufjetard, 76, rue Mouffetard,:
 Lee Paris (5°): 1° si votre Université populaire est disposée, en.
-à principe, à adhérer au Congrès; 2° si vous avez des obser-
-y vations à faire au programme provisoire ci-dessus exposé;
-“ven 3° lui donner une liste des adresses de toutes les Univeron sités populaires de votre région, pour que nous puissions
+à principe, à adhérer au Congrès; 2° si vous avez des observations à faire au programme provisoire ci-dessus exposé;
+3° lui donner une liste des adresses de toutes les Universités populaires de votre région, pour que nous puissions
 
-à faire parvenir cette circulaire à celles dont nous n'aurions
+faire parvenir cette circulaire à celles dont nous n'aurions
 $. ba) pas l'adresse.
-+HEat Le programme du Congrès sera arrêté définitivement
+Le programme du Congrès sera arrêté définitivement
 
-va vers le 15 février et envoyé de suite aux Universités popuGr … laires adhérentes.
+vers le 15 février et envoyé de suite aux Universités populaires adhérentes.
 Pour les Membres de la Commission provisoire
 d'organisation :
 Charles GUIEYSSE
 il En vous communiquant cette circulaire, j'ajoute que
-12 des démarches seront faites pour obtenir la réduction
-À de 50 o/o sur les chemins de fer, et pour obtenir les
+des démarches seront faites pour obtenir la réduction
+de 50 o/o sur les chemins de fer, et pour obtenir les
 120 meilleures conditions de logement. Ni
 
 : Persuadé que vous enverrez votre réponse le plus
 
 rapidement possible, je vous prie d'agréer, monsieur et
-HUE cher camarade, mes bien cordiales salutations.
+cher camarade, mes bien cordiales salutations.
 
 mission annonçait qu'il avait reçu les adhésions provi
 
-[p. 13] soires de Universités populaires (55 de province,
+[p. 13] soir es de Universités populaires (55 de province,
 25 de Paris et banlieue). Les délégués décidaient donc
 qu'il y avait lieu d'organiser le Congrès, et la Commission envoyait à toutes les Universités populaires la
 deuxième circulaire suivante::
 Monsieur et cher camarade,
 Sur l'initiative de la Fédération des Universités populaires de Paris et de la banlieue, un Congrès National des
 Universités populaires aura lieu à Paris les dimanche 22 et
-Ce Congrès se tiendra dans les locaux de l'Union Mouf-
-Comité d'organisation a été constitué sous la présidence de M. Gabriel SÉAILLESs, professeur à la Sorbonne,
-; résident de la Société des Amis des Universités popuP pop
-. laires; il comprend en outre:
+lundi 23 mai 1904 (Pentecôte). Ce Congrès se tiendra dans les locaux de l'Union Mouf-
+Comité d'organisation a été constitué sous la présidence de M. Gabriel Séailles, professeur à la Sorbonne,
+; résident de la Société des Amis des Universités populaires; il comprend en outre:
 Secrétaire: H. ABLoNET, ouvrier ciseleur (de l'Union Mouf-;
 Secrétaire-adjoint: HAULTECŒUR, employé (de l'Université
 populaire Emile Zola) ;
 Trésorier: G. Paire, employé (de l'Université populaire la Fraternelle); -
 Fédération des Universités populaires de Paris (de l'Université populaire Germinal, de Nanterre);
 CLarr, employé au Syndicat des Chemins de fer (de l'Université populaire La Fraternelle);
-: Ch. Guigysse, administrateur de Pages libres, ancien
+: Ch. Guieysse, administrateur de Pages libres, ancien
 secrétaire de la Société des Universités populaires;
 Paul Kasror, employé, secrétaire de la Fédération des
 Universités populaires de Paris (de l'Université populaire
@@ -202,31 +190,31 @@ le Foyer du Peuple);
 PSN [p. 14] Moreaux, employé (de l'Université populaire l'Égalité);
 Tavu, employé (de l'Université populaire la Semaille).
 Le but du Congrès est d'étudier, d'après l'expérience
-acquise, les meilleurs moyens de développer par les Uni-
-HAN versités populaires l'instruction populaire et de rechercher
+acquise, les meilleurs moyens de développer par les Universités populaires l'instruction populaire et de rechercher
 les procédés les plus efficaces d'éducation par les conférences, cours, leçons et fêtes. Il aura à examiner aussi s'il;
-1 y aurait intérêt pour les Universités populaires et les
-A Fédérations régionales à coordonner leurs efforts par la
-à constitution d'une Fédération Nationale, sans cependant
+y aurait intérêt pour les Universités populaires et les
+Fédérations régionales à coordonner leurs efforts par la
+constitution d'une Fédération Nationale, sans cependant
 porter atteinte d'aucune manière à l'autonomie des diverses
-AU organisations.
+organisations.
 Les travaux du congrès sont divisés en cinq sections
 Statuts, moyens financiers, normaux et extraordinaires.
 Rapports avec les organisations syndicales, coopératives,
 — Patronages, mutualités.
-"1 3° Enseignement et éducation 4)
+3° Enseignement et éducation
 Conférences, leçons. — Enseignement professionnel.
 Us Personnel enseignant.
+4° Fêtes et distractions
 Fêtes, soirées artistiques et récréatives. — Chorales. TA
-Cercles de lecture. — Déclamation. — Excursions et sports. à
-1 5° Fédérations départementales et régionales
-LE Rapports avec les Universités populaires voisines.
-Organisation de la Fédération Nationale s'il y a lieu. pol
+Cercles de lecture. — Déclamation. — Excursions et sports.
+5° Fédérations départementales et régionales
+Rapports avec les Universités populaires voisines.
+Organisation de la Fédération Nationale s'il y a lieu.
 Les Universités populaires et les Fédérations devront
 envoyer leurs rapports divisés en chapitres correspondant
 
 [p. 15] aux sections ci-dessus; ces rapports devront être précis,
-aussi résumés que possible et écrits sur un seul côté des
+aussi résumés que possible et écrits sur un seul côté
 feuilles.
 Il sera établi, à l'aide de ces documents, un rapport général
 pour chaque section; ces rapports, imprimés et distribués
@@ -234,7 +222,7 @@ aux délégués dès l'ouverture du Congrès, serviront de base
 aux discussions.
 Il est donc absolument nécessaire que les rapports des
 Universités populaires et des Fédérations parviennent au
-- secrétaire avant le 20 avril, dernier délai, afin qu'il reste le
+secrétaire avant le 20 avril, dernier délai, afin qu'il reste le
 temps matériel de rédiger les rapports généraux et de les
 faire imprimer.
 Matin: 8 h. 30. — Réception des délégués à l'Union
@@ -250,36 +238,36 @@ Le soir. — Banquet et fête de clôture.
 Organisation de promenades et excursions pour les
 délégués qui pourront disposer de cette journée.
 Les Universités populaires ou Fédérations d'Universités
-: populaires qui veulent adhérer au Congrès (même celles
-à qui ont déjà envoyé une adhésion provisoire) sont priées
+populaires qui veulent adhérer au Congrès (même celles
+qui ont déjà envoyé une adhésion provisoire) sont priées
 
-Dee [p. 16] de remplir la formule ci-jointe et de la renvoyer le plus tôt
-‘Re possible au secrétaire, accompagnée d'un mandat ou bonM4) poste de: haie
+[p. 16] de remplir la formule ci-jointe et de la renvoyer le plus tôt
+possible au secrétaire, accompagnée d'un mandat ou bonM4) poste de: haie
 ._ 5 francs pour les Universités populaires; bi:
 ‘NRA 10 francs pour les Fédérations.
-0e Chaque Université populaire a droit à deux délégués,
-MEPE chaque Fédération à quaire délégués. (Les dames peuvent
+Chaque Université populaire a droit à deux délégués,
+chaque Fédération à quatre délégués. (Les dames peuvent
 être déléguées.)
 1407 Les camarades d'Universités populaires s'intéressant au
 Congrès peuvent adhérer personnellement moyennant une
 cotisation de 3 francs.
 SES Il est désirable que le plus grand nombre d'Universités.
-150 populaires adhèrent au Congrès et y envoient leurs délégués personnels. Cependant, pour faciliter l'adhésion des
-A Universités populaires que leurs moyens financiers ou
+populaires adhèrent au Congrès et y envoient leurs délégués personnels. Cependant, pour faciliter l'adhésion des
+Universités populaires que leurs moyens financiers ou
 toute autre cause empêcheraient de déléguer un de leurs
-00 membres, il a été décidé que les Universités populaires
+membres, il a été décidé que les Universités populaires
 adhérentes pourraient se faire représenter par un délégué #4
 te d'une autre Université populaire ou par un camarade!
-182 parisien, étant toutefois bien entendu qu'aucun déléguéne
+parisien, étant toutefois bien entendu qu'aucun délégué
 ne pourra cumuler plus de deux mandats.
-NE En aucun cas, les décisions du Congrès ne pourront porter
-A atteinte à l'autonomie des Universités populaires, qui resD ï tent complètement libres et indépendantes. Re.
+En aucun cas, les décisions du Congrès ne pourront porter
+atteinte à l'autonomie des Universités populaires, qui restent complètement libres et indépendantes. Re.
 0 1 Recevez, monsieur et cher camarade, mes bien cordiales
 salutations.
 Pour le Comité: Te
 Toute la correspondance doit être adressée à H. Ablonet,
 QUE Voici la liste des Universités populaires qui, à la
-100 suite de cette circulaire, ont envoyé leur adhésion au
+100 suite de cette circulaire, [p. 25] ont envoyé leur adhésion au congrès:
 
 je CONS Kate Es
 
@@ -352,7 +340,7 @@ Le banquet annoncé pour le lundi soir sera remplacé
 par un déjeuner; les promenades projetées pour le
 mardi n'auront pas lieu, les camarades de province
 
-. étant obligés de repartir au plus tôt.
+étant obligés de repartir au plus tôt.
 
 Pour permettre à tous les délégués de prendre part
 aux travaux des Commissions, il est décidé que le Congrès nommera pour chaque commission un bureau
@@ -362,33 +350,26 @@ un rapporteur; et que les délégués se rendront, à leur
 choix, dans le bureau dont les travaux les intéresseront
 le plus.
 
-16 congrès des UP; /1004
 [p. 28] Le Congrès procède ensuite à la nomination de ces
 FLRUES bureaux, qui sont constitués comme suit:
 
 Le Président: CAsevirz (Fédération de Paris); Assesseur: -
-RAS ExerTiIER (Troyes); Secrétaire: Mars (Albi); RapporLB teur: Madame Warmer (Université populaire du
+RAS ExerTiIER (Troyes); Secrétaire: Mars (Albi); RapporLB teur: Madame Wathier (Université populaire du
 
-RAS tard); Secrétaire: CHALLAYE (Evreux et Laval); Rappor-
+RAS tard); Secrétaire: CHALLAYE (Evreux et Laval); Rapporteur : CLAIR (Fraternelle),
 
-teur : CLAIR (Fraternelle),
+2140 GiRARD (Montrouge); Secrétaire : Madame Maria Vérone (Égalité du neuvième); Rapporteur: Gaston Rabaud
+(Paris).
+Quatrième Commission: Fêtes et Distractions Président: Maurice Bouchor (Paris); Assesseur: Mertz (Meaux); Secrétaire: Coulet (Marseille); Rapporteur: Georges BAER (Foyer du Peuple).
 
-2140 GiRARD (Montrouge); Secrétaire : Madame Maria VÉRONE !
-
-(Egalité du neuvième); Rapporteur: Gaston RABaup
-de (Paris).
-Georges BAER (Foyer du Peuple).
-
-Rae Président: Fcor (Châlons-sur-Marne); Assesseur: SCHAYA cner (Le Mans); Secrétaire: DAuDiIN (Bayonne); Rapporteur: Kasror (Fédération de Paris).
+Rae Président: Fcor (Châlons-sur-Marne); Assesseur: SCHAYA cner (Le Mans); Secrétaire: DAuDiIN (Bayonne); Rapporteur: Kastor (Fédération de Paris).
 
 A 10 heures un quart, les Commissions se réunissent
 dans les bureaux pour lecture et examen détaillé des
-cinq rapports généraux établis d'après les rapports par-
-
-100 ticuliers envoyés par chaque Université populaire.;
+cinq rapports généraux établis d'après les rapports particuliers envoyés par chaque Université populaire.;
 
 [p. 29] Séance du Dimanche 22 Mai
-Ouverture de la séance à 2 heures trois quarts.
+(après-midi) Ouverture de la séance à 2 heures trois quarts.
 Lecture du rapport de la deuxième Commission par
 le camarade Clair, rapporteur. (1)
 Les rapports qui doivent exister entre les Universités
@@ -409,37 +390,35 @@ adressés par différentes Universités populaires adhé-
 
 4 procès-verbal des séances
 4 [p. 30] rentes à ce congrès, nous constatons que la majorité
-4 vivent en excellents termes avec les syndicats; plu-
-
-1 sieurs même ont leur siège dans les bourses du travail;
+vivent en excellents termes avec les syndicats; plusieurs même ont leur siège dans les bourses du travail;
 d'autres nous disent n'avoir aucun rapport avec les
 syndicats; quelques-unes même affirment y rencontrer
 54 l'hostilité.
-ï Pour ces dernières cela est réellement fâcheux, car il
-es ne faut pas oublier que c'est là que nous pouvons
+Pour ces dernières cela est réellement fâcheux, car il
+ne faut pas oublier que c'est là que nous pouvons
 trouver notre meilleure clientèle, l'ouvrier ou l'employé
 qui fait partie d'un syndicat, qui fréquente une bourse
 du travail, en un mot qui commence à avoir souci de
 ses intérêts, est un excellent terrain pour les Universités populaires, qui pourront lui fournir l'arme qui lui
 est nécessaire pour arriver à conquérir ses droits,
-À l'instruction, qui en le rendant conscient lui permettra
+l'instruction, qui en le rendant conscient lui permettra
 d'arriver à son émancipation tant rêvée, mais jamais
-a obtenue.
+obtenue.
 Si nous envisageons la question à un autre point de
-ï vue, les Universités populaires peuvent trouver dans
+vue, les Universités populaires peuvent trouver dans
 les syndicats, dans les bourses du travail, un local
 pour faire leurs conférences, local qui, lorsqu'il ne leur
 sera pas offert gratuitement, pourra néanmoins leur
 permettre de n'avoir que la moitié de la location à
 payer, ce qui n'est pas à dédaigner vu la situation
 financière de la plupart des Universités populaires.
-à De plus, lorsque ces deux organisations se trouvent
+De plus, lorsque ces deux organisations se trouvent
 
-À dans le même local, les fêtes, soirées, conférences,
+dans le même local, les fêtes, soirées, conférences,
 peuvent être données en commun et les Universités
-4 populaires, surtout celles qui possèdent un groupe
-artistique, peuvent prêter leur concours, ce qui tout À
-; naturellement amènera une certaine familiarité entre
+populaires, surtout celles qui possèdent un groupe
+artistique, peuvent prêter leur concours, ce qui tout
+naturellement amènera une certaine familiarité entre
 
 les membres des deux organisations, familiarité quine
 
@@ -449,7 +428,7 @@ moitié des Universités populaires, une grande partie
 de leurs membres font partie d'un syndicat.
 COOPÉRATIVES
 Dans les coopératives, les Universités populaires
-- devraient toujours rencontrer un bon accueil, car ne
+devraient toujours rencontrer un bon accueil, car ne
 visent-elles pas le même but? Tandis que les coopératives cherchent à affranchir le travailleur sur le terrain économique par l'organisation de la production et
 de la consommation, les Universités populaires cherchent à l'affranchir moralement en le débarrassant de
 tous les dogmes et les préjugés qui obscurcissent
@@ -461,16 +440,14 @@ camarades moins fortunées les Universités populaires,
 qui, en échange, pourraient organiser un certain nombre
 de conférences dans les coopératives, ce qui leur permettrait de travailler ensemble à l'affranchissement du
 prolétariat, tout en gardant leur indépendance absolue.
+GROUPES POLITIQUES
 Est-il utile pour les Universités populaires d'avoir
-4 des rapports avec les groupes politiques?
+des rapports avec les groupes politiques?
 Pour notre compte nous ne le croyons pas; nous
 
-procès-verbal des séances
 [p. 32] allons même plus loin, nous croyons que cela ne
 
-(6 pourrait que leur être nuisible et nous avons Con-
-
-: staté que la plupart des Universités populaires qui
+pourrait que leur être nuisible et nous avons Constaté que la plupart des Universités populaires qui
 
 nous ont adressé des rapports sont unanimes sur ce
 
@@ -480,43 +457,38 @@ En effet, dans nos conférences nous faisons appel à
 
 tout le monde sans nous occuper des opinions; d'où il
 
-A suit que nous pouvons nous trouver en présence de
-: camarades reflétant les opinions les plus diverses; dans
+suit que nous pouvons nous trouver en présence de
+camarades reflétant les opinions les plus diverses; dans
 
 ces conditions, être en rapport avec un groupe politique
 
-à quel qu'il soit, risquerait de froisser certains de nos
+quel qu'il soit, risquerait de froisser certains de nos
 
-; camarades qui ne seraient pas du même avis, et
+camarades qui ne seraient pas du même avis, et
 
 comme nous devons les persuader et non leur imposer
 
-1 un dogme, nous estimons que nous devons éviter à
+un dogme, nous estimons que nous devons éviter
 à tout prix les rapports avec les groupes politiques.
 
 Que l'on étudie les sciences politiques et sociales
 
-dans les Universités populaires, rien de mieux, au contraire; mais nous ne devons pas entrer, en tant qu'Uni-
-
-è versités populaires, dans un groupement politique
+dans les Universités populaires, rien de mieux, au contraire; mais nous ne devons pas entrer, en tant qu'Universités populaires, dans un groupement politique
 quelconque.
 Pour les patronages, nous pensons que les Universités populaires ne doivent pas hésiter à leur apporter
 le concours le plus grand, car il ne faut pas oublier que;
-le patronage est aux enfants ce que l'Université popu- À
-à laire est aux adultes, c'est-à-dire, en quelquesorte, une
+le patronage est aux enfants ce que l'Université populaire est aux adultes, c'est-à-dire, en quelque sorte, une
 Université populaire enfantine. Or, comme nous avons
-; constaté, tous, les nombreuses difficultés que nous
-1 éprouvons pour amener l'adulte à écouter une confé-
-: rence, nous avons certainement tous compris que le
-: seul moyen d'y réussir était d'habituer dès l'enfance
+constaté, tous, les nombreuses difficultés que nous
+éprouvons pour amener l'adulte à écouter une conférence, nous avons certainement tous compris que le
+seul moyen d'y réussir était d'habituer dès l'enfance
 
 [p. 33] nos futurs adhérents à suivre des cours ou des conférences en dehors de l'école, en un mot de les habituer
 à éprouver le besoin d'augmenter continuellement la
 somme de leurs connaissances. Il serait donc intéressant de voir les Universités populaires prêter leur salle
 aux patronages qui n'en possèdent pas, organiser des
 petites fêtes enfantines, chercher, par tous les moyens,
-à éveiller l'esprit des enfants et même les faire accom-
-; pagner dans leurs promenades par des membres des
+à éveiller l'esprit des enfants et même les faire accompagner dans leurs promenades par des membres des
 Universités populaires, lorsque cela pourra se faire
 sans trop de difficultés.
 La deuxième commission estime qu'en raison des
@@ -526,30 +498,28 @@ recommander l'établissement de rapports moraux entre
 les Universités populaires et les mutualités.
 La commission estime qu'il y a au contraire tout
 avantage à établir des rapports d'ordre matériel entre
-les Universités populaires et les mutualités. Les Uni-
-‘versités populaires, dans cet ordre d'idées, pourraient,
+les Universités populaires et les mutualités. Les Universités populaires, dans cet ordre d'idées, pourraient,
 par exemple, prêter leurs locaux aux mutualités pour
 le paiement de leurs cotisations, leurs assemblées générales. Ce serait un moyen de combattre l'alcoolisme, en
 substituant les locaux des Universités populaires aux
 débits de vins où se font généralement ces opérations;
 ce serait aussi un moyen d'attirer aux Universités
-populaires la clientèle des mutualités. RG)
-. Il est bien entendu que les questions de mutualité
+populaires la clientèle des mutualités.
+Il est bien entendu que les questions de mutualité
 pourront faire l'objet de conférences et de discussions
 
-ta du procès-verbal des séances LOF
-ï [p. 34] au sein des Universités populaires, comme rentrant
-à à dans le programme d'éducation qu'elles se proposent.
+[p. 34] au sein des Universités populaires, comme rentrant
+dans le programme d'éducation qu'elles se proposent.
 
 CONCLUSIONS
 
 De tout ce qui précède, nous pouvons donc conclure
 
-as que nous devons faire tous nos efforts pour entretenir
+que nous devons faire tous nos efforts pour entretenir
 
-2 des rapports amicaux avec les syndicats, coopératives
+des rapports amicaux avec les syndicats, coopératives
 
-5 et patronages; que nous devons nous prêter un mutuel
+et patronages; que nous devons nous prêter un mutuel
 
 appui, ainsi qu'un concours sans limite, car de l'union
 
@@ -557,17 +527,16 @@ appui, ainsi qu'un concours sans limite, car de l'union
 dépendra la libération du prolétariat des nombreuses
 oppressions dont il est victime, et plus l'union sera
 
-È étroite, plus cette libération sera proche. À
-: « Tandis que si ces différents organismes continuaient
-É à lutter séparément, il serait à craindre que leurs
-efforts restent inutiles encore pendant longtemps. À
+étroite, plus cette libération sera proche.
+Tandis que si ces différents organismes continuaient
+à lutter séparément, il serait à craindre que leurs
+efforts restent inutiles encore pendant longtemps.
 N'est-ce pas la loi même de l'évolution qui les pousse
-À pour ainsi dire l'un vers l'autre, pour hâter l'effondre- À
-ne ment de la société capitaliste d'aujourd'hui et l'avè-
-4 nement de la société idéale de demain.
+pour ainsi dire l'un vers l'autre, pour hâter l'effondre- À
+ne ment de la société capitaliste d'aujourd'hui et l'avènement de la société idéale de demain.
 Prenons donc, camarades, la résolution de faire tous
-1 nos efforts pour amener le plus tôt possible ces rapES ports si désirables. La tâche, nous en sommes certains,
-3 nous sera facilitée par les militants des différentes
+nos efforts pour amener le plus tôt possible ces rapports si désirables. La tâche, nous en sommes certains,
+nous sera facilitée par les militants des différentes
 à Le rapporteur, ni
 
 grès discute sur le mode de votation. Plusieurs cama- à
@@ -604,49 +573,48 @@ syndicats et Universités populaires.
 procès-verbal des séances FRE
 [p. 36] Quelques Universités populaires n'ont pu s'entendre avec
 les Bourses, ces dernières craignant que les conférences un
-ne peu générales et abstraites des Universités Populaires ne
+peu générales et abstraites des Universités Populaires ne
 détournent les camarades de l'action syndicaliste purement
-Hi. militante. En plusieurs villes /Toulouse, Bourges}, cette
-hs.: méfiance des syndicats s'atténue et on espère arriver à
+militante. En plusieurs villes /Toulouse, Bourges}, cette
+méfiance des syndicats s'atténue et on espère arriver à
 une cordiale entente. Des Universités populaires fondées
 par l'élément bourgeois sont peu à peu devenues ouvrières,
-1 mais alors l'élément bourgeois diminue et tend à dispa-:
-raître.
+mais alors l'élément bourgeois diminue et tend à disparaître.
 de Des camarades émettent l'opinion que les Universités
 populaires créées par les bourgeois ne peuvent être
-3 d'aucune utilité: les Universités populaires doivent être
+d'aucune utilité: les Universités populaires doivent être
 ouvrières ou ne pas être. D'autres camarades ne partagent
 pas cet avis et croient que, sur certains points, ouvriers et
 bourgeois peuvent faire une action commune, les bourgeois apportant les ressources financières et les ouvriers le
-10 concours actif. Un camarade (L'Étoile Bleue, Levallois) dit
-À que toutes les Universités populaires sont utiles, elles sont
-: en évolution plus ou moins avancée dans des milieux.
-4 divers, il ne s'agit que de les diriger vers leur véritable
+concours actif. Un camarade (L'Étoile Bleue, Levallois) dit
+que toutes les Universités populaires sont utiles, elles sont
+en évolution plus ou moins avancée dans des milieux.
+divers, il ne s'agit que de les diriger vers leur véritable
 on but: l'émancipation ouvrière. Un camarade de la même
-; Université populaire s'élève contre l'esprit qui semble anij mer le Congrès; il n'est pas d'avis que les Universités
-: populaires doivent être exclusivement ouvrières: il dit
+Université populaire s'élève contre l'esprit qui semble animer le Congrès; il n'est pas d'avis que les Universités
+populaires doivent être exclusivement ouvrières: il dit
 que les bourgeois, encore plus que les ouvriers, ont besoin
 d'éducation: on l'a vu lors de l'affaire Dreyfus. À quoi un
-: autre camarade répond que si l'affaire Dreyfus a aidé à la
-a création d'Universités populaires, c'est que certains bourgeois y ont été entraînés pour aider sincèrement les
-À ouvriers à obtenir justice dans leur cause contre la bourKE geoisie. D'autres disent qu'on s'est servi des bourgeois
-de pour créer les Universités populaires, mais que ceux-ci ne
-2 sont pas sincères dans leur association avec les ouvriers.
-À Des camarades protestent. Un camarade dit que seules les
+autre camarade répond que si l'affaire Dreyfus a aidé à la
+création d'Universités populaires, c'est que certains bourgeois y ont été entraînés pour aider sincèrement les
+ouvriers à obtenir justice dans leur cause contre la bourgeoisie. D'autres disent qu'on s'est servi des bourgeois
+pour créer les Universités populaires, mais que ceux-ci ne
+sont pas sincères dans leur association avec les ouvriers.
+Des camarades protestent. Un camarade dit que seules les
 Universités populaires qui s'appuient sur les organisations
 ouvrières sont réellement solides, pour si misérables qu'elles
 paraissent actuellement.
-À Saint-Quentin répond que sans le concours de bourgeois
+Saint-Quentin répond que sans le concours de bourgeois
 
 [p. 37] intellectuels, leur U. P. n'aurait pu se créer et vivre; pourtant, il constate qu'aux conférences faites paies ouvriers, Ne
-les bourgeois ne viennent pas... D'autre part, on fait remar- LRS
-quer qu'il faudrait définir le mot « bourgeois certains ENCR
-ouvriers ayant l'esprit très « bourgeois ». je
+les bourgeois ne viennent pas... D'autre part, on fait remarquer
+qu'il faudrait définir le mot « bourgeois ». certains
+ouvriers ayant l'esprit très « bourgeois ».
 
-Rapports des Universités populaires avec les Coopéralives. — Le Foyer de la Ménagère, fondé par une coopérative, pense qu'il vaut mieux dépendre financièrement d'une
+Rapports des Universités populaires avec les Coopératives. — Le Foyer de la Ménagère, fondé par une coopérative, pense qu'il vaut mieux dépendre financièrement d'une
 coopérative que d'un syndicat.
 
-: L'Union populaire du quatorzième arrondissement a organisé quelques conférences au local de la coopérative de à
+L'Union populaire du quatorzième arrondissement a organisé quelques conférences au local de la coopérative de
 son quartier, et reçoit en échange une légère subvention.
 
 Nanterre a été fondée avec l'aide d'une coopérative, la
@@ -656,60 +624,58 @@ ne sont pas venus.
 Après échanges de diverses idées, il paraît bon qu'une.
 Université populaire ait des rapports et soit même subventionnée par une coopérative, mais il semble mauvais que
 l'Université populaire dépende absolument et soit gérée
-effectivement par la coopérative. ME
+effectivement par la coopérative.
 
 Rapports des Universités populaires avec les Groupes
 politiques. — Le Congrès constate qu'une expérience toujours confirmée prouve que les Universités populaires vont
 à leur perte lorsqu'elles s'associent à un groupe politique.
 Tous les faits concordent., — Un camarade demande si les
 sections de la Ligue des droits de l'homme sont des
-É groupes politiques. — Un camarade lui répond que les
+groupes politiques. — Un camarade lui répond que les
 groupes politiques dangereux sont ceux, quels qu'ils,
 soient, qui se mêlent aux compétitions électorales.
 Rapports des Universités populaires avec les Patronages.
 « — Sur ce point, au contraire, le Congrès est d'avis de:
 resserrer le plus possible les liens unissant les Universités
 populaires et les patronages, et de donner de l'extension
-É aux rapports déjà existants. LAS
+aux rapports déjà existants. LAS
 ï Des Universités populaires ont organisé des après-midi
-récréatives du dimanche, des promenades, des fêtes à ». Noël, à Pâques, etc., soit exclusivemert pour les enfants
+récréatives du dimanche, des promenades, des fêtes à ». Noël, à Pâques, etc., soit exclusivement pour les enfants
 
-procès-verbal des séances ane [p. 38] a
+[p. 38] a
 de leurs sociétaires, soit pour tous les enfants se présenpi, tant.!
 Late Nancy donne chaque dimanche une causerie sur un
 point de morale. Généralement on a eu de bons résultats,
 mais il faut beaucoup de patience et de dévouement pour
-44 organiser ces réunions enfantines. Un camarade désirerait
-1 qu'il fût fait un choix d'œuvres facilement assimilables
+organiser ces réunions enfantines. Un camarade désirerait
+qu'il fût fait un choix d'œuvres facilement assimilables
 aux enfants : rondes, fables, récits, petites pièces
-trales, etc., cela faciliterait beaucoup la besogne des orga-
-“il nisateurs.
+théâtrales, etc., cela faciliterait beaucoup la besogne des organisateurs.
 Nanterre a pu obtenir l'autorisation de faire une loterie
-Fan dans le but spécial de créer un patronage; de sorte que
+dans le but spécial de créer un patronage; de sorte que
 celui-ci, ayant des ressources, pourra loger l'Université
 populaire, contrairement à la conception habituelle de
 l'Université populaire logeant le patronage. Un camarade
-É indique ce qui a été fait au château du Peuple pour les
+indique ce qui a été fait au château du Peuple pour les
 fêtes enfantines mensuelles organisées spécialement pour
 les enfants d'une institution. Une autre Université populaire, à Paris /quatorzième), a organisé des fêtes où elle a
-pu invité des enfants des écoles communales. Un camarade
+invité des enfants des écoles communales. Un camarade
 préconise l'organisation d'écoles de vacances en plein air,
 sur le modèle de Cempuis. À Nancy, l'Université populaire
 a demandé dans les écoles des listes d'enfants peu heureux
-et de mauvaise santé, elle a trouvé des fonds et a niser des colonies de vacances à la campagne.
+et de mauvaise santé, elle a trouvé des fonds et a pu organiser des colonies de vacances à la campagne.
 Un camarade de l'Université populaire de Saint-Gilles
-(Belgique) dit qu'ils ont organisé à leur Université popu-
-; laire desgroupes de jeunes gens et de jeunes filles, se
+(Belgique) dit qu'ils ont organisé à leur Université populaire desgroupes de jeunes gens et de jeunes filles, se
 réunissant plusieurs fois par semaine; à ces réunions on
 114 fait des causeries, on organise des jeux, il y a un choral,
 des cours de diction, et enfin on initie toute cette jeunesse
 à l'administration de l'Université populaire, de manière à
-À en faire plus tard de futurs membres ayant tout à la fois
+en faire plus tard de futurs membres ayant tout à la fois
 l'esprit de méthode et de camaraderie. Cette action, lente
-À il est vrai, semble bonne et solide; les Universités populaires ne fleuriront vigoureusement que pour la génération
+il est vrai, semble bonne et solide; les Universités populaires ne fleuriront vigoureusement que pour la génération
 future si la nôtre sait l'y bien préparer. Si certains se sont
 trop tôt découragés, c'est qu'ils avaient cru la récolte mûre;
-nous n'en sommes cncore qu'au labour et aux semailles.
+nous n'en sommes encore qu'au labour et aux semailles.
 
 [p. 39] Lecture du rapport de la première Commission par
 madame Wathier, rapporteur.
@@ -719,14 +685,14 @@ vingt et un rapports, dont seize provenant de la banlieue
 et de la province et cinq d'Universités populaires
 parisiennes.
 Pour faciliter notre tâche, nous avons annexé à notre
-: rapport un tableau présentant l'aspect général de l'organisation de chacune des Universités populaires qui
+rapport un tableau présentant l'aspect général de l'organisation de chacune des Universités populaires qui
 ont répondu à nos questions.
 
 Nous nous sommes efforcés de dégager, le plus clairement possible, les réflexions et conclusions qui
 paraissent ressortir de la lecture attentive des documents qui nous ont été soumis.
 Avant d'aborder les questions posées, la plupart des
 Universités populaires ont élaboré une sorte d'étude
-rétrospective sur elles-mêmes, d'où semblentse dégager
+rétrospective sur elles-mêmes, d'où semblent se dégager
 
 deux questions d'ordre moral plutôt qu'organique et
 qui paraissent devoir retenir l'attention.
@@ -744,26 +710,25 @@ intérêts immédiats, sollicitent leur attention; d'autre-
 
 à procès-verbal des séances PERS
 [p. 40] part, les partis qui avaient intérêt à entraver le progrès
-; des Universités populaires ont exploité, contre les
+des Universités populaires ont exploité, contre les
 intellectuels, cette lutte sourde qui divise les classes
 prolétarienne et bourgeoise, et cette tactique devait
-porter ses fruits. à
-È Il est une autre cause à cet échec: les intellectuels,
-à habitués à un auditoire que son instruction a préparé à
+porter ses fruits.
+Il est une autre cause à cet échec: les intellectuels,
+habitués à un auditoire que son instruction a préparé à
 les comprendre, se sont élevés peut-être un peu trop
 haut dans leurs conférences; tous n'ont pas trouvé le
 langage qui convenait à des auditeurs mal préparés:
 ces derniers se sont crus traités en écoliers, n'ont pas
 persévéré; et les professeurs, croyant leur peine perdue,
-; ont peut-être, eux aussi, éprouvé des déceptions.
-: Quoi qu'il en soit, nous nous refusons à croire qu'il y
+ont peut-être, eux aussi, éprouvé des déceptions.
+Quoi qu'il en soit, nous nous refusons à croire qu'il y
 ait une barrière entre ces deux éléments; nous avons
 la conviction qu'à mesure qu'il s'éclaire et s'instruit
 davantage, l'ouvrier comprend mieux l'intérêt qu'il y a
-4 pour lui à s'affranchir intellectuellement afin de tra-
-ï vailler plus efficacement à son affranchissement économique. C'est surtout aux administrateurs des divers
+pour lui à s'affranchir intellectuellement afin de travailler plus efficacement à son affranchissement économique. C'est surtout aux administrateurs des divers
 groupes qu'il appartient de rechercher quels sont les
-À conférenciers et les sujets qui conviennent le mieux à
+conférenciers et les sujets qui conviennent le mieux à
 leurs adhérents, selon les milieux où ils vivent. C'est
 aussi dans la région parisienne et sa banlieue qu'il
 semble que se soit produit ce mouvement de' recul,
@@ -772,7 +737,7 @@ populaires ». Les rapports provenant de province ne
 signalent rien de semblable. Le milieu, essentiellement
 mobile et d'esprit peu persévérant, où nous vivons,
 semble être la cause primordiale de cet échec, plus
-è apparent que réel. Notre population, sollicitée par des
+apparent que réel. Notre population, sollicitée par des
 distractions sans nombre, se fixe difficilement; et [p. 41] pourtant c'est avec une joie profonde que nous constatons,
 dans les rapports, un mouvement progressif général
 dans les premiers mois de 1904.
@@ -785,15 +750,14 @@ emballement, parce qu'ils ont constaté l'utilité de notre
 propagande, ils grouperont, autour de leurs organisations, les éléments d'un succès prochain et durable,
 auquel nous croyons sincèrement.
 
-La première question: Organisation générale, statuts, offre beaucoup de points de contact entre les diférentes Universités populaires. Partout (une ou deux
+La première question: Organisation générale, statuts, offre beaucoup de points de contact entre les différentes Universités populaires. Partout (une ou deux
 exceptions seulement), la carte d'adhérent est exigée;
-pour avoir accès dans le groupe. Toutes les Universités populaires sont régies par un Conseil d'adminis-;
-tration choisi parmi les membres actifs ou fondateurs.
+pour avoir accès dans le groupe. Toutes les Universités populaires sont régies par un Conseil d'administration choisi parmi les membres actifs ou fondateurs.
 
 Ces conseils, plus ou moins nombreux, selon l'importance du groupe, sont renouvelables par tiers ou par
 moitié, précaution fort sage pour la bonne direction et
 
-: l'esprit de suite, indispensable aux œuvres d'éducation, et qui présente cet autre avantage de mettre le
+l'esprit de suite, indispensable aux œuvres d'éducation, et qui présente cet autre avantage de mettre le
 groupe à l'abri de certains empiétements hostiles.
 
 Le Conseil d'administration de l'Université populaire
@@ -850,7 +814,7 @@ l'embryon d'un groupe qui se développait ensuite par
 autant, puis, les jours de marchés ou de foires de la
 région, il réunissait ses disciples qui étaient venus là
 pour leurs affaires; on organisait une causerie, une
-‘réunion, en déjeunant à l'auberge: c'était lenoyau d'une
+‘réunion, en déjeunant à l'auberge: c'était le noyau d'une
 
 Fédération.
 
@@ -872,27 +836,26 @@ dans les petites villes du département. Son rapport
 nous apprend que l'Université populaire a retiré de
 grands avantages de la création de ses sections, et tout
 
-! procès-verbal des séances Lo.
 [p. 44] d'abord un plus grand nombre d'adhérents, parce qu'on
-1 est allé chercher les ouvriers au centre de leurs habiL à tations; ensuite des liens étroits de bonne camaraderie
+est allé chercher les ouvriers au centre de leurs habitations; ensuite des liens étroits de bonne camaraderie
 se sont établis: l'ouvrier, qui se sent au milieu des
 (ie siens, ne craint pas d'être ridiculisé, lorsqu'il pose des
 questions aux conférenciers; par suite l'enseignement
 
 devient plus fécond; tandis qu'assistant à une conférence
-4 a dans un local central, au milieu d'inconnus, l'ouvrier
-r'oserait pas interroger et perdrait ainsi le fruit de son
+dans un local central, au milieu d'inconnus, l'ouvrier
+n'oserait pas interroger et perdrait ainsi le fruit de son
 
 audition.
 
 Cette organisation pourrait suggérer aux Universités
-{Se populaires dont les adhérents sont un peu disséminés,
-? la pensée d'organiser des conférences périodiques dans
-! À des locaux qui pourraient être mis à leur disposition,
-1) sur des points différents de leur ressort. On obtiendrait
-AGE sans doute des résultats avantageux.
+populaires dont les adhérents sont un peu disséminés,
+la pensée d'organiser des conférences périodiques dans
+des locaux qui pourraient être mis à leur disposition,
+sur des points différents de leur ressort. On obtiendrait
+sans doute des résultats avantageux.
 
-ï Le rapport très intéressant de madame DesparmetRuello, présidente de l'Université populaire lyonnaise,
+Le rapport très intéressant de madame DesparmetRuello, présidente de l'Université populaire lyonnaise,
 
 nous dit:
 
@@ -900,17 +863,17 @@ le En 1899, au congrès des Petites Amicales, après un échange
 
 de vues, on décida la formation d'une Société, composée de
 professeurs des trois ordres, de techniciens, industriels,
-4 é commerçants, avocats, médecins, etc... ayant pour but de
-5 créer, à Lyon, des Foyers populaires. La Société lyonnaise
+commerçants, avocats, médecins, etc... ayant pour but de
+créer, à Lyon, des Foyers populaires. La Société lyonnaise
 d'instruction et d'éducation populaires compte 140 membres,
 
 versant une cotisation de 6 à 100 et 200 francs par an;
 
-‘ee jusqu'en juillet 1900, elle dut se borner à organiser des
+jusqu'en juillet 1900, elle dut se borner à organiser des
 
-de conférences ou à répondre à l'appel des organisations qui
+conférences ou à répondre à l'appel des organisations qui
 lui demandaient des conférenciers. Ce n'est qu'à l'avènement de la municipalité socialiste qu'elle obtint, en plein
-: quartier ouvrier, à la Croix-Rousse, un local scolaire en
+quartier ouvrier, à la Croix-Rousse, un local scolaire en
 
 partie désaffecté; la municipalité fit les réparations, fournit
 
@@ -919,7 +882,7 @@ des meubles, des vitrines, des bibliothèques, et ainsi put
 [p. 45] être créé le premier Foyer populaire, dit Maison du Peuple,
 assez semblable aux Universités populaires parisiennes.
 Les membres auditeurs qualifiés de participants paient une
-. cotisation de 3 francs par an; on accepte aussi 0 franc
+cotisation de 3 francs par an; on accepte aussi 0 franc
 par mois. Cette Maison du Peuple est dirigée par la Société
 qui l'a fondée.
 
@@ -930,8 +893,7 @@ vue duquel ils avaient agi, ne répondait pas à leur appel,
 ils s'adressèrent aux organisations ouvrières et firent
 entrer dans leur comité quelques membres de ces
 organisations. Ces deux éléments vivaient côte à côte
-‘sans se fondre, les deux conceptions devaient être tota-:
-lement opposées; mais, peu à peu, les auditeurs, plus
+‘sans se fondre, les deux conceptions devaient être totalement opposées; mais, peu à peu, les auditeurs, plus
 nombreux et plus assidus, payant une cotisation de
 o franc 50 par mois et o franc 55 par famille, affirmèrent
 le droit qu'ils avaient d'être consultés dans la direction
@@ -940,11 +902,11 @@ Ce fut alors que le comité directeur, en face d'embarras
 financiers, — les dons de la première heure n'affluant;
 plus, —convoqua les adhérents et leur soumit la situation.
 
-À Le comité directeur se retira, promettant de combler le
+Le comité directeur se retira, promettant de combler le
 déficit, et depuis, ce sont les adhérents eux-mêmes qui
 dirigent cette œuvre. Réorganisée sur d'autres bases,
 
-À elle est prospère et procède en ce moment à son agrandissement.
+elle est prospère et procède en ce moment à son agrandissement.
 
 Nous ne saurions clore ce chapitre sans signaler à
 votre attention les Soirées ouvrières de Montreuil,
@@ -953,9 +915,7 @@ l'aïeule des Universités populaires.
 Nous nous inclinons devant le dévouement et la
 persévérance de ces vaillants ouvriers. Au début, ily a
 
-procès-verbal des séances
-[p. 46] bien près de dix ans, ils étaient 5 ou 6 libertaires orga-
-._ nisateurs; aujourd'hui, ils sont 15 ou 20, d'une opinion
+[p. 46] bien près de dix ans, ils étaient 5 ou 6 libertaires organisateurs; aujourd'hui, ils sont 15 ou 20, d'une opinion
 politique divergente de celle de leurs prédécesseurs;
 mais ils respectent l'œuvre primitive en vivant dans une
 confiance mutuelle, sans statuts; les emplois sont remplis par des bonnes volontés qu'on n'offense pas par un
@@ -973,7 +933,7 @@ existantes ou à créer, telle ou telle formule de statuts,
 telle organisation plutôt que telle autre; les milieux, les
 circonstances obligent à bien des diversités; notre tâche
 consistait surtout à coordonner, pour les soumettre au
-! congrès, les renseignements qui nous ont été fournis,
+congrès, les renseignements qui nous ont été fournis,
 afin de permettre à chacun de profiter, s'il y a lieu, de
 l'expérience d'autrui.
 Deux considérations semblent dominer cette étude:
@@ -986,20 +946,20 @@ inconvénient.
 QUESTION FINANCIÈRE
 
 [p. 47] En abordant la question purement financière, nous
-<onstatons, ce qui est connu, que surtout dans la région
+constatons, ce qui est connu, que surtout dans la région
 parisienne, en raison du prix excessif des loyers et
-4 autres frais généraux, les Universités populaires vivent
+autres frais généraux, les Universités populaires vivent
 péniblement. Il est incontestable que la cotisation de
 : franc 50 par mois, généralement adoptée, fut une faute
 du début, et qu'à l'heure actuelle il serait dangereux de
 vouloir l'élever; mais elle est sûrement insuffisante
 pour couvrir les frais.
 La plupart des Universités populaires, — on pourrait
-! ù dire toutes, — sont obligées d'organiser des fêtes, des
-tombolas, d'accepter ou solliciter des dons ou subvenf tions.
-! Pour obvier à cette précarité, et ne pouvant élever la
+dire toutes, — sont obligées d'organiser des fêtes, des
+tombolas, d'accepter ou solliciter des dons ou subventions.
+Pour obvier à cette précarité, et ne pouvant élever la
 cotisation obligatoire, dans la crainte d'écarter les
-: adhérents, on en est réduit à ces seuls moyens:
+adhérents, on en est réduit à ces seuls moyens:
 recruter le plus d'adhérents possible, ce que font toutes
 les Universités populaires, et s'adresser à la bonne
 volonté de ceux qui veulent bien s'imposer un sacrifice
@@ -1014,31 +974,30 @@ système du recouvrement à domicile. Depuis cette
 époque, sa situation, qui n'était pas mauvaise, s'est
 améliorée sensiblement, — 600 francs de réserve en un
 
-procès-verbal des séances
-LP} [p. 48] an. — Elle est la plus prospère de celles qui nous ont
+[p. 48] an. — Elle est la plus prospère de celles qui nous ont
 envoyé leurs rapports. Le montant des cotisations
-. perçues indique au moins 400 membres. Son dernier
+perçues indique au moins 400 membres. Son dernier
 1.500 francs en caisse, une bibliothèque de 1.010 voArs lumes qu'elle enrichit constamment. Ce résultat est
 atteint presque sans aide (87 francs de dons). Son loyer
-; est peu élevé: 333 francs, le local étant seulement destiné aux services et aux bibliothèques; les conférences
+est peu élevé: 333 francs, le local étant seulement destiné aux services et aux bibliothèques; les conférences
 ont lieu à la justice de paix et à l'hôtel de ville. —
 Cotisation: o franc 50 par mois.
-- Voici quel moyen préconise l'Effort de Montrouge,
-À dont tout le rapport serait à citer:
+Voici quel moyen préconise l'Effort de Montrouge,
+dont tout le rapport serait à citer:
 Une Université populaire dans laquelle les cotisations
 ne sont pas recueillies régulièrement, à moins de circonstances spéciales, est condamnée à mort. La Fédération de
 Paris a adopté une méthode qui donne de bons résultats;
 elle taxe d'un supplément de o france 25 toute cotisation non
-parvenue à temps. — Cette méthode, bonne pour les collecLE tivités, nous paraît moins applicable aux individualités. Il
+parvenue à temps. — Cette méthode, bonne pour les collectivités, nous paraît moins applicable aux individualités. Il
 serait à craindre qu'elle n'éloigne des adhérents; elle serait
 considérée comme ayant un caractère pénal et autoritaire.
 — La perspective d'être considérés comme démissionnaires,
-4 pour retard de versement, n'est pas suffisante à stimuler
-1} le zèle de certains adhérents qui, venant à de rares intervalles à l'Université populaire, ne considèrent pas comme une
+pour retard de versement, n'est pas suffisante à stimuler
+le zèle de certains adhérents qui, venant à de rares intervalles à l'Université populaire, ne considèrent pas comme une
 grande privation de n'y plus venir. Nous avons souffert de
 cet état de choses et nous avons résolu d'y porter remède.
 Écartant toute idée d'amende ou de coercition, pensant que
-à la meilleure sanction dans un groupe d'éducation sociale
+la meilleure sanction dans un groupe d'éducation sociale
 est celle que nous voudrions voir instaurer dans la société
 future, celle qui résulte de l'estime de ses camarades, nous
 avons décidé que tout retardataire de plus de trois mois,
@@ -1052,8 +1011,8 @@ encore d'en apprécier les résultats, mais, du principe d'où
 elle découle, nous la croyons bonne pour continuer à développer chez les hommes le sentiment du devoir et de la
 responsabilité des actes.
 En ce qui concerne les dons et subventions, presque
-4 toutes les Universités populaires les acceptent ou les
-É sollicitent. La plupart, pour éviter que les donateurs ne
+toutes les Universités populaires les acceptent ou les
+sollicitent. La plupart, pour éviter que les donateurs ne
 deviennent des directeurs, les éloignent de leur conseil
 d'administration; d'autres n'acceptent que les dons
 anonymes; en général toutes se prémunissent contre
@@ -1061,10 +1020,9 @@ tout ce qui pourrait les faire dévier de la voie qu'elles
 entendent suivre.
 Un rapporteur se montre très sévère sur cette question; il ne nous paraît pas que le mot servilisme, dont « il se sert, soit applicable en cette occurrence. Chaque
 Université populaire doit rester juge de ce qu'elle peut
-accepter ou solliciter, elle seule connaissant les per-
-; sonnes qui déclarent s'intéresser à son développement, à
+accepter ou solliciter, elle seule connaissant les personnes qui déclarent s'intéresser à son développement, à
 — En ce qui concerne les subventions, à la condition
-qu'elles n'entraiînent aucune entrave au développement
+qu'elles n'entraînent aucune entrave au développement
 de l'œuvre, il apparaît qu'elles peuvent être sollicitées
 sans scrupules. Étant prélevées sur un budget auquel
 tous les citoyens apportent leur part contributive, toutes
@@ -1075,14 +1033,13 @@ Un autre moyen d'augmenter les ressources des Universités populaires a été pr
 M. Guieysse; il est basé sur la puissance de consommation des adhérents de chaque Université populaire.
 Il peut recevoir des applications diverses, selon les cas,
 
-procès-verbal des séances
-4 [p. 50] selon que les Universités populaires dépendent ou non
+[p. 50] selon que les Universités populaires dépendent ou non
 d'une coopérative. Notre camarade Philippe, membre
 de la commission, vous expliquera les diverses applications qui ont été tentées.
 
 Nous terminerons cette étude par la lecture d'une
 
-ï proposition émanant du Foyer du Peuple, dix-septième
+proposition émanant du Foyer du Peuple, dix-septième
 arrondissement :
 
 Considérant la situation précaire d'un grand nombre
@@ -1096,8 +1053,8 @@ faveur des Universités populaires;
 
 une deuxième délégation ayant pour mission d'agir
 
-1 auprès des pouvoirs publics par l'entremise de conseillers
-; municipaux ou autres personnages s'intéressant aux Universités populaires, à l'effet d'obtenir des subventions;
+auprès des pouvoirs publics par l'entremise de conseillers
+municipaux ou autres personnages s'intéressant aux Universités populaires, à l'effet d'obtenir des subventions;
 comme conséquence, la création d'un fonds de réserve.
 
 La commission provisoire se montre favorable au
@@ -1105,7 +1062,7 @@ principe de cette proposition, sous réserve des modifications à y apporter.
 
 En venant se fondre dans une caisse générale, les
 
-1 dons ne donneraient plus aucune influence spéciale à
+dons ne donneraient plus aucune influence spéciale à
 ceux qui les offriraient.
 
 La commission, croyant avoir rempli sa tâche consciencieusement, adresse son salut fraternel à ses
@@ -1118,7 +1075,7 @@ MARIE WATHIER
 après examen et discussion approfondis, recommande aux
 Universités populaires d'introduire dans leurs statuts un
 article ainsi conçu ayant pour but d'éviter l'immixtion,
-4 dans l'administration, des éléments hostiles au but poursuivi:
+dans l'administration, des éléments hostiles au but poursuivi:
 Les membres des Universités populaires comprennent:
 . 1° des membres adhérents ayant le droit de participer à
 tous les avantages, conférences, fêtes, etc.; ils verseront
@@ -1128,11 +1085,11 @@ membres adhérents.
 Les membres actifs participent à la nomination d'un
 conseil d'administration.
 Les membres adhérents deviendront membres actifs en
-È satisfaisant à une ou plusieurs des conditions suivantes:
+satisfaisant à une ou plusieurs des conditions suivantes:
 avoir trois ou six mois de présence;
 être présenté par deux ou trois membres actifs;
 être agréé par le conseil d'administration;
-être agréé par l'assemblée générale des membres
+d) être agréé par l'assemblée générale des membres
 actifs;
 3° des membres honoraires payant une cotisation comprise entre certaines limites, de 5 à 20 francs par an, par
 exemple.
@@ -1142,19 +1099,18 @@ certaine somme étant d'ailleurs maintenu, de manière à
 donateurs trop généreux, toute somme dépassant les
 20 francs de cotisation maxima étant considérée comme
 don anonyme.
-(1) Ce vœu ayant été présenté à la réunion plénière du congrès,
+(1) (1) Ce vœu ayant été présenté à la réunion plénière du congrès,
 il n'a pas été décidé de le comprendre dans la liste des vœux
 publiés.
 
-procès-verbal des séances
 [p. 52] La première commission a également proposé à la réunion
 plénière du Congrès le vœu suivant:
 Il est recommandé aux Universités populaires de faire la
 déclaration prescrite par la loi de 1901 sur les associations;
 cette déclaration a pour but de donner à l'Université populaire la capacité juridique et de lui éviter de se voir dénier
 la propriété de son matériel et de son mobilier. (1)
-QUESTIONS FINANCIÈRES :
-La commission prend connaissance du rapport du rade Casevitz, trésorier de la Fédération de Paris et de la
+QUESTIONS FINANCIÈRES
+La commission prend connaissance du rapport du camarade Casevitz, trésorier de la Fédération de Paris et de la
 banlieue, président de la commission:
 La Fédération des Universités populaires de Paris et
 de la banlieue s'est constituée en septembre 1902 et a
@@ -1169,10 +1125,8 @@ au début de 26; il est aujourd'hui de 34, après avoir
 oscillé et être parvenu, de février à mai 1903, jusqu'au
 total de
 Nous n'avons compris dans ces chiffres que les Universités populaires payant régulièrement leur cotisation
-et ayant participé réellement aux travaux de la Fédé-
-ration.
-Le nombre d'Universités populaires ayant actuelle-
-; ment fait acte d'adhésion, et n'ayant pas signalé leur
+et ayant participé réellement aux travaux de la Fédération.
+Le nombre d'Universités populaires ayant actuellement fait acte d'adhésion, et n'ayant pas signalé leur
 disparition, est, non pas de 34, mais de
 (1) La publication de ce vœu a été décidée.
 
@@ -1185,32 +1139,29 @@ Le loyer est payé par la Société des Universités populaires.
 Ce budget laisse donc mensuellement un boni de
 francs environ.
 Dans ce budget ne sont pas comprises, évidemment,
-|. les recettes et les dépenses exceptionnelles, telles que
+les recettes et les dépenses exceptionnelles, telles que
 deux dons se montant au total de 261 francs 65 et versés
 par deux Universités populaires ayant cessé d'exister,
 telles encore qu'une subvention de 100 francs, allouée
 par la Fédération à la commission d'organisation du
-La Fédération en outre, contribué à plusieurs
+Congrès. La Fédération a. en outre, contribué à plusieurs
 œuvres et organisations. C'est ainsi qu'elle a organisé
 parmi les Universités populaires une souscription au
 monument Zola,souscription qui a rapporté 91 francs
 Elle a également organisé diverses fêtes etréceptions,
 
-procès-verbal des séances
-) [p. 54] notamment la réception des camarades des Universités
+[p. 54] notamment la réception des camarades des Universités
 populaires belges du mois d'août 1903, laquelle réception
 a occasionné un mouvement de fonds de près de
 francs.
 La Fédération put d'ailleurs, grâce aux ressources
-spéciales créées par des fêtes antérieures à l'organid sation de la Fédération, contribuer pour une somme de
+spéciales créées par des fêtes antérieures à l'organisation de la Fédération, contribuer pour une somme de
 426 francs 65 à ces fêtes; notons également la matinée
 
-; donnée le 29 novembre dernier au Théâtre du Peuple
+donnée le 29 novembre dernier au Théâtre du Peuple
 pour la représentation de la Bonne Espérance, et enfin
 l'organisation d'une souscription pour l'envoi d'un
-camarade à l'exposition de Saint-Louis, par l'inter-
-
-médiaire du comité central d'organisation des bourses
+camarade à l'exposition de Saint-Louis, par l'intermédiaire du comité central d'organisation des bourses
 de voyage à l'exposition de Saint-Louis, pour laquelle
 il a été recueilli 143 francs
 
@@ -1221,16 +1172,14 @@ L'encaisse de la Fédération était, fin avril, de
 143 francs 30 affectés spécialement au fonds de l'exposition de Saint-Louis;
 
 La cotisation mensuelle des Universités populaires
-adhérentes fixée dès le début à 3 francs est donc suffi-
-
-, sante pour assurer les services de la Fédération.
+adhérentes fixée dès le début à 3 francs est donc suffisante pour assurer les services de la Fédération.
 
 De plus, on peut estimer à environ 5 francs 55 par mois
 l'économie qui résulte pour chaque Université populaire
 de son adhésion à la Fédération.
 
 En effet, avant l'organisation de la Fédération, chaque
-Université populaire avait à s'assurer elle-même du …
+Université populaire avait à s'assurer elle-même du
 
 concours de ses conférenciers; elle devait écrire
 plusieurs fois à chacun d'eux pour obtenir un certain
@@ -1251,59 +1200,57 @@ Cependant, certaines Universités populaires désirant
 s'attacher certains conférenciers ou leur demander des
 modifications à des dates précédemment fixées, il faut
 compter encore pour chacune environ.. francs 2 »
-De plus, l''Emancipatrice, imprimerie communiste, 3, rue de Pondichéry, imprime les programmes des Universités populaires par l'intermédiaire de la Fédération à 2 francs le mille, soit 2 »
+De plus, l'Émancipatrice, imprimerie communiste, 3, rue de Pondichéry, imprime les programmes des Universités populaires par l'intermédiaire de la Fédération à 2 francs le mille, soit 2 »
 Il convient d'ajouter à ces frais le montant de
-la cotisation à la Fédération, soit....... 3 »
+la cotisation à la Fédération, soit....... 3 » Soit au total... francs 7 »
 d'où une économie de 12,75 — 7 5 francs 75 par mois
 et par Université populaire.
 
-En procès-verbal des séances 14100
 [p. 56] Nous avions, au début, fixé le mode de recouvrement
-des cotisations, par l'article VII des statuts, ainsi conçu:
-F. ARTICLE Vi. — La cotisation mensuelle est fixée à 3 francs
-à rat par mois et par Université populaire. Le trésorier pourra
+des cotisations, par l'article VII des statuts, ainsi conçu: Article vu. — La cotisation mensuelle est fixée à 3 francs
+par mois et par Université populaire. Le trésorier pourra
 faire recouvrer par la poste le montant des cotisations
-SA arriérées de toute Université populaire en retard de deux
+arriérées de toute Université populaire en retard de deux
 mois au moins; dans ce cas, le montant des cotisations
-4 arriérées sera augmenté de o franc 50 par mois pour frais
+arriérées sera augmenté de o franc 50 par mois pour frais
 de recouvrement.
 Toute Université en retard de trois mois de cotisations ne
-4 pourra plus jouir des avantages de la Fédération jusqu'à
+pourra plus jouir des avantages de la Fédération jusqu'à
 ce qu'elle se soit remise à jour.;
-ù Malheureusement, le délai de 2 à 3 mois ainsi imparti
-aux Universités populaires pour s'acquitier leur fut
+Malheureusement, le délai de 2 à 3 mois ainsi imparti
+aux Universités populaires pour s'acquitter leur fut
 
-- plus nuisible qu'utile. Une Université populaire, gênée
+plus nuisible qu'utile. Une Université populaire, gênée
 
 momentanément, remettant au mois suivant le règlement
 
 de sa cotisation, et se trouvant à ce moment encore plus
 
-. obérée, était dans l'impossibilité d'acquitter 6 francs au
+obérée, était dans l'impossibilité d'acquitter 6 francs au
 
 lieu de 3 francs qu'elle devait précédemment.
 
-. De plus, certaines Universités populaires prenaient
+De plus, certaines Universités populaires prenaient
 
-; l'habitude de se libérer régulièrement avec deux mois
+l'habitude de se libérer régulièrement avec deux mois
 
-: de retard.
+de retard.
 
-: Enfin, le nombre d''Universités populaires en retard de
-à leurs cotisations, qui avait été nul jusqu'en février 1903,
+Enfin, le nombre d''Universités populaires en retard de
+leurs cotisations, qui avait été nul jusqu'en février 1903,
 4 8 en mai; et 15 en juin, sur 41 Universités populaires en
 ce moment.
 Cet état de choses pouvait devenir dangereux pour;
 l'existence même de la Fédération; aussi le 7 juin 1903,;
 si l'assemblée générale modifia comme suit l'article VII des
-statuts : :
+statuts :
 La cotisation mensuelle est fixée à 3 francs par mois et
 par Université populaire. Les cotisations qui n'auraient
 
 [p. 57] pas été acquittées dans les cinq jours suivant l'assemblée
 générale mensuelle, seraient recouvrées par la poste et le,
 montant en sera augmenté de 50 centimesspour frais de
-recouvrement. .
+recouvrement.
 Toute Université populaire en retard de ses cotisations
 ne pourra plus jouir des avantages de la Fédération jusqu'à ce qu'elle se soit remise à jour. Toutefois, dans ce cas,
 Y'Université populaire pourra demander à se libérer par
@@ -1314,34 +1261,30 @@ ne put pas régler sa cotisation.
 Depuis cette époque, les recouvrements des cotisations arriérées se font régulièrement par la poste et;
 aucune difficulté ne s'est élevée à ce sujet.
 Je crois donc devoir appeler l'attention des camarades de province sur l'urgence qu'il y a tant pour une
-; Fédération que pour une Université populaire à ne pas
+Fédération que pour une Université populaire à ne pas
 laisser se créer des arriérés de cotisations.
 Beaucoup d'Universités populaires parisiennes ont
 disparu parce qu'elles ne surent pas encaisser régulièrement leurs cotisations.
-Alors que le nombre d'inscrits aurait largement sufi
+Alors que le nombre d'inscrits aurait largement suffi
 à subvenir aux besoins de l'Université populaire si
 chacun avait payé la cotisation annuelle de 6 francs,
 beaucoup profitaient de la faculté qui leur était laissée
-; de s'acquitter mensuellement, réglant un premier mois,
-È parfois un deuxième, puis étant restés pour une cause
+de s'acquitter mensuellement, réglant un premier mois,
+parfois un deuxième, puis étant restés pour une cause
 ou une autre absents de l'Université populaire pendant
-ï un temps plus ou moins long, cessant d'y retourner à
+un temps plus ou moins long, cessant d'y retourner
 parce que l'arriéré de cotisations se trouvait être trop;
 considérable.
 
-procès-verbal des séances
-[p. 58] C'est ainsi que nous avons vu des Universités popuji laires de cinq à six cents adhérents recouvrer à grand
+[p. 58] C'est ainsi que nous avons vu des Universités populaires de cinq à six cents adhérents recouvrer à grand
 peine 30 à 40 francs par mois, et ainsi, non seulement
 se débattre dans des difficultés financières, mais encore
 vis d'elles pour revenir.
-À À La vraie solution, à notre avis, est d'exiger dès leur
-D. échéance le règlement régulier de toutes les cotisa-
-; tions; le versement de petites sommes ne gêne personne et nous recommandons même le recouvrement à
+La vraie solution, à notre avis, est d'exiger dès leur
+échéance le règlement régulier de toutes les cotisations; le versement de petites sommes ne gêne personne et nous recommandons même le recouvrement à
 domicile.
 
-L'Université populaire a l'avantage ainsi, non seu-
-
-é lement de toucher ses ressources en temps utile, mais.
+L'Université populaire a l'avantage ainsi, non seulement de toucher ses ressources en temps utile, mais.
 encore de savoir exactement le nombre d'adhérents.
 sur lesquels elle peut compter.
 
@@ -1354,23 +1297,21 @@ Nous citerons à titre de comparaison le système
 adopté par les grandes coopératives belges: la Maison
 du Peuple, de Bruxelles, le Vooruit, de Gand, qui, loin
 de faire crédit, font payer même le pain d'avance à
-Ce leurs adhérents; elles accordent d'ailleurs la gratuité
+leurs adhérents; elles accordent d'ailleurs la gratuité
 absolue à tout adhérent malade ou sans travail pendant
-À six mois, mais seulement après délibération du Conseil
-à d'administration.
+six mois, mais seulement après délibération du Conseil
+d'administration.
 C'est ce que nous voudrions voir adopter par les
-Universités populaires; et nous voudrions que les adhé-
-A rents fissent consister la solidarité non pas dans une
+Universités populaires; et nous voudrions que les adhérents fissent consister la solidarité non pas dans une
 timidité mal placée à l'égard d'un camarade débiteur,
-; mais dans le sentiment de chacun de s'acquitter régu- À
-lièrement de ses dettes envers le fonds commun.
+mais dans le sentiment de chacun de s'acquitter régulièrement de ses dettes envers le fonds commun.
 
 [p. 59] Après cette lecture, la première Commission recommande
 aux Universités populaires d'insérer dans leurs statuts une.
 clause analogue à la suivante:!
 è La cotisation, fixée par exemple à 6 francs par an, peut
 être payée à raison de cinquante centimes par mois et
-: d'avance; les camarades doivent s'acquitter de la cotisation
+d'avance; les camarades doivent s'acquitter de la cotisation
 ( dans le mois courant. Les cotisations qui ne seraient pas
 (4 À acquittées dans les cinq jours suivant la fin du mois
 seraient recouvrées par la poste. Pour répartir sur deux:
@@ -1385,7 +1326,7 @@ les camarades n'ayant pas fréquenté l'Université populaire, et également de 
 cotisations en interdisant absolument l'entrée aux membres
 en retard.
 La fermeté des organisations, sur ce point particulier,
-? est le plus souvent une question de vie ou de mort pour
+est le plus souvent une question de vie ou de mort pour
 les organisations. Le recouvrement à domicile ne peut
 donner des résultats effectifs qu'à la condition que les
 membres soient habitués à ce procédé. IL est certain que
@@ -1468,7 +1409,13 @@ populaire par an
 dit Maison du Peuple o franc
 Lyon par mois » à
 
-[p. 65] etc., etc.
+[p. 65] FINANCIERS
+
+ORGANISATION
+
+DONS SUBVENTIONS ALLOCATIONS
+
+etc., etc.
 
 Situation précaire. Composée exclusivement d'ouvriers. ,
 
@@ -1484,8 +1431,9 @@ L'Université populaire y a son siège,
 ce qui la dispense de frais de loyer.
 Conseil de 12 membres. 4 membres
 d'organisations ouvrières de la
-l'Université populaire. 4 membres
+Bourse. 4 professeurs enseignant à l'Université populaire. 4 membres
 actifs. Les statuts assurent l'influence des ouvriers syndiqués.
+Pas de moyens financiers extraordinaires.
 Dirigé par la Société Lyonnaise d'in-
 Pas de moyens finan- struction et d'éducation populaires
 ciers extraordinai- qui l'a fondée. Dans le Conseil de
@@ -1510,16 +1458,16 @@ la Ligue de l'Ensei- devenirmembres actifs, après3mois,
 gnement à sa fonda- en payant la cotisation de o franc
 tion. et s'ils sont admis par le Conseil.
 Ne sollicite pas de
-dons pour éviter Elle comprend 5 sections ou Univerlimmixtion patro- sités populaires. Dirigées par un
+dons pour éviter l'immixtion patronale. A reçu à titre exceptionnel 400 fr. des Conseils Municipal et Général. Elle comprend 5 sections ou Univerlimmixtion patro- sités populaires. Dirigées par un
 nale. À reçu à titre conseil de 20 membres, à raison de
 , exceptionnel 400 fr. 4 membres par section. Assemblée
-des Conseils Munici- semestrielle.
+semestrielle. Fêtes, représentations. N'accepte que des Conseils Munici- semestrielle.
 pal et Général.
 ; pps pour deux ans. Renouvelable par
 come des moitié. 33 membres choisis parmi
-! dons ou Mar membres actifs. Assemblée semesmi trielle.
+! dons ou Mar membres actifs. Assemblée semestrielle.
 Reçoivent environ Sans statuts, ni conseil, La cotisation
-600 francs par an des n'est versée que par les membres
+600 francs par an des 3oo personnes avec lesquelles ils sont en rapports. Sans statuts, ni conseil. La cotisation n'est versée que par les membres
 300 personnes avec organisateurs (15 ou 20) responsalesquelles ils sont bles personnellement des frais géorganisation financière et administrative
 des ET Trot
 actifs ou honoraires
@@ -1531,19 +1479,20 @@ par mois
 mois EN
 Paris PASSE une famille AN à
 
-[p. 69] etc. etc.
+[p. 69] FINANCIERS DONS SUBVENTIONS ALLOCATIONS etc., etc. etc.
 
 A manqué d'organisation au début et
 s'en ressent toujours, ce qui est
 d'autant plus regrettable que ses
-, cours avaient un réel succès.
+cours avaient un réel succès.
+Lors de sa création, a eu un don du Conseil Municipal pour achat de livres.
 Administrée par un Conseil de 13mems::
 a Conseil ses conférences, à la Bourse du
 Travail, elle reçoit les auditeurs
 Municipal pour achat: Élèy
 ÉTÉ gratuitement et ne prélève la cotisation que sur les membres qui la
 paient volontairement.
-Conseil d'administration de 15 memDonateurs: son tréso- bres, élus pour trois ans, renouverier, 500 francs par lable par tiers. Assemblée générale
+Donateurs: son trésorier, 5oo francs par an; son président l'aide également. Conseil d'administration de 15 memDonateurs: son tréso- bres, élus pour trois ans, renouverier, 500 francs par lable par tiers. Assemblée générale
 an; son président annuelle. Sont électeurs les mem-
 l'aide également. bres ayant payé régulièrement leur
 cotisation pendant un an. -
@@ -1557,7 +1506,7 @@ te par mois par famille
 
 [p. 71] etc., etc.
 
-Compte 120 membres Conseil de 12 membres actifs, nomnt et énviron més en assemblée générale pour
+Compte 120 membres actifs et environ 4o membres honoraires. A eu une subvention de ioo francs d'une coopérative et 5o francs de la Caisse des Écoles. Conseil de 12 membres actifs, nomnt et énviron més en assemblée générale pour
 embees Hong. dix-huit mois, renouvelable par
 A ne cube tiers tous les six mois. 5 membres
 Holaran rares suppléants renouvelables tous les
@@ -1572,10 +1521,10 @@ tous les ans; 5 suppléants ayant
 voix consultative. Conseil général
 composé du conseil précédent et de
 15 membres actifs, élus pour cinq
-ans, renouvelable 2 par an. Ce con-
-; seil est chargé de la direction d'ensemble. Les groupes sportif et draFA matique sont autonomes, sous le
+ans, renouvelable 2 par an. Ce conseil est chargé de la direction d'ensemble. Les groupes sportif et dramatique sont autonomes, sous le
 contrôle du conseil, qui fixe leur
 budget.
+Composée d'ouvriers et employés.
 Conseil de 73 membres élus pour un
 an en assemblée générale. Les adhé-
 Composée d'ouvriers rents votent au bout de six mois.
@@ -1584,7 +1533,7 @@ et employés. Son budget est équilibré par une
 et Recouvrements
 
 de la Fédération Parisienne des Universités Populaires
-(1) [p. 73] En février: don du Réveil des I*" et Il, 211 fr. 65; subvention
+(1) (1) [p. 73] En février: don du Réveil des I*" et Il, 211 fr. 65; subvention
 au congrès, 100 francs. — (2) En mars: don de Voltaire, 50 francs.
 
 Séance du Lundi 23 Mai
@@ -1596,13 +1545,13 @@ L'enseignement dans les Universités populaires (x) a
 pour but de compléter l'instruction que donnent l'école
 et les œuvres post-scolaires; il ne doit pas seulement
 munir l'esprit de connaissances plus étendues et plus
-( précises; il contribue aussi à l'éducätion mutuelle des
+( précises; il contribue aussi à l'éducation mutuelle des
 caractères et à rendre les citoyens plus conscients de
 leur solidarité, de leurs droits et de leurs devoirs dans «
 (1) Des rapports sur ce sujet ou: des notes et documents ont été
 envoyés au congrès par la Fédération des Universités populaires
 Pyrénéennes, les Universités populaires de Lyon, Brest, Limoges,
-à Laval, Caveirac, Fontenay-le-Comte, Sens, Saint-Quentin, Angers,
+Laval, Caveirac, Fontenay-le-Comte, Sens, Saint-Quentin, Angers,
 Auvers-sur-Oise, Les Lilas, Choisy-le-Roï, Meaux, Nancy, Le Mans,
 Montreuil, la Société d'enseignement populaire de l'Hérault, la
 Fédération post-scolaire de Saint-Gilles, les Universités populaires
@@ -1631,10 +1580,10 @@ C'est l'incohérence érigée en théorie. Si l'on a chance
 ainsi d'éveiller des idées nouvelles, cet avantage ne
 compense pas l'inévitable danger de la confusion qui se
 produira dans les cerveaux.
-D. Or c'est de clarté qu'ils ont besoin. La plupart des
-Universités où ce défaut de logique et de suite dans l'enL seignement a été imposé par les circonstances ne demandent qu'à s'en affranchir.
+Or c'est de clarté qu'ils ont besoin. La plupart des
+Universités où ce défaut de logique et de suite dans l'enseignement a été imposé par les circonstances ne demandent qu'à s'en affranchir.
 Il a été très nettement marqué et condamné par cer-
-(G) Deherme: Une tentative d'éducation et d'organisation populaires.
+Deherme: Une tentative d'éducation et d'organisation populaires.
 
 CE CHE A A de:
 
@@ -1642,58 +1591,56 @@ PASS séance du lundi 23 mai PVO
 (No [p. 76] taines Universités populaires. Celle de Montrouge:
 s'exprime ainsi
 ( On -pourrait reprocher à l'enseignement reçu dans les
-ne Universités populaires d'être quelque peu chaotique. Les
-conférences s'y suivent sans méthode, sans gradation à
-ï aucune. Telle conférence, par exemple, traitant des principes élémentaires d'un sujet, viendra après telle autre,
+Universités populaires d'être quelque peu chaotique. Les
+conférences s'y suivent sans méthode, sans gradation
+aucune. Telle conférence, par exemple, traitant des principes élémentaires d'un sujet, viendra après telle autre,
 commentant au contraire les conclusions, les conséquences
-ï ou les applications de ce même sujet. Telle conférence qui
-eüt eu besoin de telle autre pour être intelligible vient
-; cependant avant celle-ci, et ainsi de suite; de même des
-Te opinions absolument coniradictoires et incompatibles sont si
+ou les applications de ce même sujet. Telle conférence qui
+eût eu besoin de telle autre pour être intelligible vient
+cependant avant celle-ci, et ainsi de suite; de même des
+opinions absolument contradictoires et incompatibles sont
 successivement formulées à quelques jours de distance par
 des conférenciers également documentés, appuyant leurs
-assertions contraires sur des faits de part et d'autre scienS tifiquement contrôlés. Qui croire? ‘ia
-: Si cette méthode, ou plutôt ce manque deméthodeasonbon
+assertions contraires sur des faits de part et d'autre scientifiquement contrôlés. Qui croire?
+Si cette méthode, ou plutôt ce manque de méthode a son bon
 côté en ce sens qu'elle oblige l'auditeur à une gymnastique
 intellectuelle de réflexion, de comparaison, qui, en somme,
 est salutaire parce qu'elle le force à se faire par lui-même
 une opinion au lieu d'accepter comme article de foi des
-opinions toutes faites, elle par contre, le grave inconvénient d'exposer l'auditeur à mal concevoir un sujet, à mal
-1 en apercevoir la filière, et à se fourvoyer en se formant une
+opinions toutes faites, elle a, par contre, le grave inconvénient d'exposer l'auditeur à mal concevoir un sujet, à mal
+en apercevoir la filière, et à se fourvoyer en se formant une
 conviction soit prématurée, soit fondée sur des appréciations incomplètes ou erronées de faits exacts.
 Il importe donc d'apporter de la méthode dans Le choix et
 la disposition des conférences.!
 
 : « Nous faisons tous nos efforts pour mettre un peu
-d'ordre dans ce chaos écrit l'Université populaire de « Limoges.
+d'ordre dans ce chaos », écrit l'Université populaire de « Limoges.
 
 Et celle de Montreuil: « C'est pour nous un vif désir
 
-a que nos causeries et conférences, tout en étant variées,
+que nos causeries et conférences, tout en étant variées,
 
 Il conviendra toujours de traiter en des conférences.
 
 isolées certains sujets particuliers, notamment des [p. 77] questions d'intérêt actuel, mais nous pensons, nous aussi,
 qu'il faut, dans l'enseignement, de la cohésion.
 Cours. — Faut-il créer des cours proprement dits?
-Il ne semble pas que ce soit nécessaire là où fonctionnent des associations s'inspirant de l'esprit républicain et des principes scientifiques: telles la Philo-.
-technique, la Polymathique, la Polytechnique, l'Union
+Il ne semble pas que ce soit nécessaire là où fonctionnent des associations s'inspirant de l'esprit républicain et des principes scientifiques: telles la Philotechnique, la Polymathique, la Polytechnique, l'Union
 française de la jeunesse, la Société républicaine des
-conférences populaires, le Cercle populaire d'enseignej
-ment laïque, etc.
+conférences populaires, le Cercle populaire d'enseignement laïque, etc.
 Il est loisible, à la vérité, d'organiser tel ou tel cours
 qui n'existe pas dans les sections de ces diverses
 ) sociétés ou qui peut être utilement doublé. 1108)
 Quant aux localités où ne seraient pas ouverts des
 cours pour les adultes, une longue suite de leçons:
-. régulières sur une même matière serait diflicile à
+. régulières sur une même matière serait difficile à
 établir.
 à Ce système d'ailleurs est moins propre à réaliser
 notre conception de l'enseignement dans les
 Il a réussi à Tarbes, à Bayonne, surtout à Lyon;
-1 mais outre que cette dernière ville dispose de ressources rares, les leçons alternent de façon à plaire
-aux auditeurs par la variété et « certains jours sont ÿ.,
-Ê consacrés à des lectures commentées, discutées, à des
+mais outre que cette dernière ville dispose de ressources rares, les leçons alternent de façon à plaire
+aux auditeurs par la variété et « certains jours sont
+consacrés à des lectures commentées, discutées, à des
 concerts ou des représentations théâtrales ».
 (1) L'Université populaire de Bourges a créé pour les adultes des
 cours élémentaires; beaucoup de soldats illettrés les ont suivis et
@@ -1701,12 +1648,9 @@ y ont appris en très peu de temps à lire et à écrire.
 
 À chaque Université populaire de faire œuvre utile, suivant les
 ressources et les nécessités locales; mais en général l'enseignement
-dans les Universités populaires doit compléter, plutôt que rempla-;
-cer, les institutions scolaires ou post-scolaires.
+dans les Universités populaires doit compléter, plutôt que remplacer, les institutions scolaires ou post-scolaires.
 
-séance du lundi 23 mai
-[p. 78] A Paris, la Solidarité du es, après une expé-
-NE rience de trois ans, a abandonné les leçons.
+[p. 78] A Paris, la Solidarité du es, après une expérience de trois ans, a abandonné les leçons.
 L''U. P. Fontenaisienne a fait aussi l'épreuve que le
 développement d'un long programme rend « les salles
 À Nous estimons donc que, sauf exception, le système
@@ -1720,14 +1664,14 @@ bien ordonné.
 C'est ainsi qu'à Laval il y a eu des séries de conférences sur la situation des ouvriers dans différents
 pays, la législation ouvrière, la médecine et l'hygiène,
 
-l'astronomie, l'histoire naturelle, musique, la coopération.
+l'astronomie, l'histoire naturelle, la musique, la coopération.
 
 Et la meilleure preuve de l'utilité de ces séries et de
 leur valeur pratique, c'est le résultat qui les a suivies:
 les deux dernières ont amené les auditeurs à fonder
 une chorale et une coopérative.
 
-Au Mans, ont été traitées en séries les quéstions de
+Au Mans, ont été traitées en séries les questions de
 politique extérieure, les constitutions françaises au
 vingtième siècle, les applications de l'électricité.
 
@@ -1750,7 +1694,7 @@ L'Union populaire du quatorzième arrondissement a
 entendu depuis sa fondation des séries sur l'histoire du
 théâtre, sur le dix-huitième siècle, sur l'histoire de la
 Révolution, sur le Directoire et le Consulat, sur le premier Empire et la Restauration. Les séries sur des
-; sujets scientifiques ont été très nombreuses et très
+sujets scientifiques ont été très nombreuses et très
 goûtées, notamment sur les maladies contagieuses et
 sur l'histoire de la terre (système de Laplace), la nébuleuse primitive, la formation des terrains, l'apparition
 de la vie, l'origine des espèces, l'évolution vers le type
@@ -1789,13 +1733,12 @@ moyens d'enseignement, si la distribution hebdomadaire ou mensuelle du travail e
 d'études, et tel autre jour à un ordre différent: à
 VP'Union populaire du quatorzième arrondissement, par
 exemple, le lundi est attribué aux questions sociales et
-contemporaines; le mercredi, à l'histoire et à la littérature; le vendredi, aux sciences, à l'hygiène, à la philo- À
-sophie.
+contemporaines; le mercredi, à l'histoire et à la littérature; le vendredi, aux sciences, à l'hygiène, à la philosophie.
 
 C'est donc le système des séries, d'un petit nombre
 de conférences bien choisies, coordonnées et clairement
 
-. exposées, qui nous semble le meilleur à recommander
+exposées, qui nous semble le meilleur à recommander
 ‘aux Universités populaires.
 
 Causeries. — Avec ou sans séries, l'enseignement!
@@ -1814,21 +1757,21 @@ même d'instruire, tandis que les manuels n'ont qu'à s'instruire.
 Il ne s'agit pas ici de maîtres et d'élèves, de pédagogues
 pontifiant cathedra. IL faut réaliser la coopération des
 
-: idées par la discussion ouverte, à laquelle le plus possible
+idées par la discussion ouverte, à laquelle le plus possible
 des auditeurs doivent prendre part, et aussi en poussant à
 parler ceux qu'une modestie trop grande, une défiance
 
 d'eux-mêmes engage à garder le silence.
 
-À L'Université populaire d'Angers, comme celle de
-Montpellier, invite à tenir compte des bonnes volontés à
-de tous les camarades: « On n'encourage pas assez se
+L'Université populaire d'Angers, comme celle de
+Montpellier, invite à tenir compte des bonnes volontés
+de tous les camarades: « On n'encourage pas assez
 les hésitants, ceux dont l'instruction et la facilité d'élocution laissent quelque peu à désirer, mais qui peuvent
 avoir d'excellentes idées à développer. »
 
-Celui qui juge une conférence uniquement par le talent
+(1) Celui qui juge une conférence uniquement par le talent
 
-dexposition de l'orateur porte un jugement superficiel. (2) À
+dexposition de l'orateur porte un jugement superficiel. (2)
 
 J'en appelle à ceux de nos amis qui ont pu constater le
 
@@ -1844,34 +1787,33 @@ ou un défaut dans la composition de la conférence, ils montreraient par là qu
 qu'est l'enseignement populaire et prouveraient à tous
 qu'ils auraient mieux fait de rester chez eux.
 
-; L'Université Populaire de Montrouge ajoute:
+L'Université Populaire de Montrouge ajoute:
 
 Il serait bon qu'il s'organisät des sortes de causeries au
-É cours desquelles chacun des adhérents viendrait à tour de
-4 rôle... exposer ses idées personnelles sur tel ou tel sujet à
-4 qui lui serait familier, avec le pourquoi de ces idées. Peut-
+cours desquelles chacun des adhérents viendrait à tour de
+rôle... exposer ses idées personnelles sur tel ou tel sujet
+qui lui serait familier, avec le pourquoi de ces idées. Peut-
 
-Angers. Rapport.
+(1) Angers. Rapport.
 
 (2) Montpellier, brochure citée, pages 28 et
 
 séance du lundi 23 mai
 [p. 82] être y aurait-il beaucoup de bêtises débitées, peut-être y
-RAC aurait-il beaucoup d'orateurs fastidieux. Mais, ne l'oublions
-pas, l'Université populaire est un organe d'éducation et À
+aurait-il beaucoup d'orateurs fastidieux. Mais, ne l'oublions
+pas, l'Université populaire est un organe d'éducation et
 l'on n'apprend à raisonner juste, à exposer ses idées avec
-ne ordre et méthode, qu'après un assez long entraînement.;
+ordre et méthode, qu'après un assez long entraînement.;
 Tout adhérent peut dire, d'après ses réflexions, ses
-4 à occupations, son expérience, bien des choses suscep4. tibles d'intéresser les camarades. Il serait très intéressant, par exemple, que chaque ouvrier de profession
+occupations, son expérience, bien des choses susceptibles d'intéresser les camarades. Il serait très intéressant, par exemple, que chaque ouvrier de profession
 différente vint parler de son métier, suivant l'heureuse
 initiative de l'Université populaire de Montpellier.
 Tous les auditeurs profiteraient de renseignements
-techniques; la discussion aurait des dessous plus À
-solides et les jeunes gens présents tireraient de des
+techniques; la discussion aurait des dessous plus
+solides et les jeunes gens présents tireraient de là des
 indications fructueuses pour le choix d'une carrière.
-A l'Université populaire du quatorzsième un bou- à
-langer a traité, de façon remarquable, de l'évolution
-; de la boulangerie; de même le secrétaire de la fédération du livre et celui de la fédération du papier ont
+A l'Université populaire du quatorzième un boulanger a traité, de façon remarquable, de l'évolution
+de la boulangerie; de même le secrétaire de la fédération du livre et celui de la fédération du papier ont
 fait les monographies de ces groupements; un délégué
 du syndicat des typographes de Paris a fait connaître
 comment est préparé un numéro de journal.
@@ -1888,29 +1830,28 @@ pas perdu sa soirée.
 Les causeries ne seraient pas seulement animées,
 comme le réclame l'Université populaire fontenaisienne; elles feraient penser.
 Lectures. — Pour suppléer au manque de conférenciers ou pour varier l'enseignement nous signalons aussi
-2 les lectures à haute voix. Elles ont été employées dès
-À 1848 à l'éducation populaire. (1) Elles permettent de
-. passer en revue, sans fatigue de préparation, des chefsd'œuvre de prose ou de poésie des genres les plus
-divers, les textes et documents historiques les plus significatifs. Si onne fait pas connaître un ouvrage entier,
+les lectures à haute voix. Elles ont été employées dès
+1848 à l'éducation populaire. (1) Elles permettent de
+passer en revue, sans fatigue de préparation, des chefsd'œuvre de prose ou de poésie des genres les plus
+divers, les textes et documents historiques les plus significatifs. Si on ne fait pas connaître un ouvrage entier,
 soit parce qu'il est trop long, soit parce que tout n'y
 est pas attrayant ou utile, on choisit des fragments;
 une analyse du reste du livre les précède, les accompagne ou les suit; on y joint parfois une explication,
-- comme entre parenthèses, ou un commentaire plus développé de manière à tirer de cet exercice tout l'effet
+comme entre parenthèses, ou un commentaire plus développé de manière à tirer de cet exercice tout l'effet
 désirable.
 Dans les petites localités où des conférences ne peuvent être organisées, les personnes qui se chargent des
 lectures publiques imiteront avec profit l'Université
-4 populaire de Caveirac où les lectures sont « spécialisées » c'est-à-dire roulent pendant plusieurs soirées sur
+populaire de Caveirac où les lectures sont « spécialisées » c'est-à-dire roulent pendant plusieurs soirées sur
 un même sujet pour le faire connaître sous tous ses
 aspects, par exemple sur l'hygiène et l'économie domestique. On évite ainsi l'incohérence et l'on obtient quelques-uns des avantages des conférences en séries.
 (1) V. Article de Sainte-Beuve, Causeries du Lundi (21 janvier 1850).
 
-séance du lundi 23 mai
-, [p. 84] Des programmes de lectures méthodiques devraient
-A être préparés par la Fédération des Universités populaires et mis à la disposition des camarades qui en
-{3 feraient la demande. Il serait souhaitable de leur À
+[p. 84] Des programmes de lectures méthodiques devraient
+être préparés par la Fédération des Universités populaires et mis à la disposition des camarades qui en
+feraient la demande. Il serait souhaitable de leur
 fournir aussi des livres qu'ils n'ont pas toujours sous
 la main.
-Cela n'empêchera pas tout camarade qui aura lu un Ne
+Cela n'empêchera pas tout camarade qui aura lu un
 livre ancien ou récent de l'analyser à l'occasion devant
 ceux qui ne le connaissent pas. Tous seront mis au
 courant, par ce procédé, de telle publication nouvelle
@@ -1919,13 +1860,12 @@ eu le temps de lire; ils s'assimileront vite ce qu'elle
 aura de plus substantiel, chacun aidant par ses remarques à en mieux pénétrer le sens.
 Discussions. — Après conférences, causeries ou lectures, des discussions doivent s'engager: elles ne sont
 pas le moindre moyen d'enseignement et d'éducation.
-D'heureux essais en ce sens ont eu lieu déjà dans plu-;
-sieurs Universités populaires. Deux conférenciers, par
+D'heureux essais en ce sens ont eu lieu déjà dans plusieurs Universités populaires. Deux conférenciers, par
 dictoires; puis la discussion, tout en restant courtoise,
 n'est que plus ardente. (1) Parfois les auditeurs, après la
 séance, notent par écrit leurs observations: le terrain
-estainsi déblayé pour la prochaine réunion. Ailleurs, (2) À
-16 un adhérent donne un bref aperçu du sujet, pose la.
+est ainsi déblayé pour la prochaine réunion. Ailleurs, (2)
+un adhérent donne un bref aperçu du sujet, pose la.
 question, ensuite les débats sont ouverts.
 La tentative de Persan-Beaumont est particulièrement
 Montpellier.
@@ -1938,57 +1878,45 @@ entendre discuter. Chacun se prépare et, au soir
 marqué, 200 personnes dans ce village de 2.000 habitants viennent écouter la conférence et y participer. On
 s'est même avisé d'écrire sur deux tableaux juxtaposés
 
-: les arguments pour et contre: à chacun de tirer la clusion. à
+les arguments pour et contre: à chacun de tirer la conclusion.
 D'autres (1) reviennent, à huit jours d'intervalle, sur
 un sujet assez longuement retourné de tout sens; les
-. - idées naissent alors plus abondantes: ils en ont fait à
+idées naissent alors plus abondantes: ils en ont fait
 l'expérience et les entretiens, sur une même matière,
-étant plus nourris, soutenus chaque fois par des argu-
-. ments nouveaux,se multiplient tant que la curiosité des
+étant plus nourris, soutenus chaque fois par des arguments nouveaux,se multiplient tant que la curiosité des
 disputeurs ne se lasse pas.
 -On peut varier les procédés: l'essentiel est qu'on
 discute.
 Il ne faut pas qu'une fausse pudeur ou une discrétion
-; hors de place empêche de poser des questions, de dé-:
-finir des objections, de signaler des lacunes ou des
+hors de place empêche de poser des questions, de définir des objections, de signaler des lacunes ou des
 erreurs. Les conférenciers ne viendront que mieux
 armés en vue de ces débats amicaux et les auditeurs, au
-lieu de rester passifs, parleront à leur tour: la confé-
-; rence reprendra son sens étymologique et accroîtra sa
+lieu de rester passifs, parleront à leur tour: la conférence reprendra son sens étymologique et accroîtra sa
 valeur éducatrice. Les discussions porteront sur les
-Ï causeries et les lectures, commentées ou non, aussi
+causeries et les lectures, commentées ou non, aussi
 bien que sur les conférences. Elles développeront les
-, points de vue, feront jaillir plus de lumière et conduiront à plus de vérité. Elles seront du moins une merveilleuse gymnastique pour l'esprit.;
+points de vue, feront jaillir plus de lumière et conduiront à plus de vérité. Elles seront du moins une merveilleuse gymnastique pour l'esprit.;
 (Rouen).
 
-48 séance du lundi 23 mai
-Ni [p. 86] On y gagnera encore de devenir plus justes les uns
+[p. 86] On y gagnera encore de devenir plus justes les uns
 pour les autres et plus sociables.
 L'homme, dit l'Université populaire de Montrouge, ne se
 Être - perfectionnera moralement qu'autant qu'il aura la force
-de traiter avec indulgence les imperfections de ses sem-;
-blables.
-Me Cette tolérance pour autrui, cette habitude de ne « point considérer comme un fripon ou un imbécile qui-;
-ï conque ne pense pas comme nous influera à la longue
+de traiter avec indulgence les imperfections de ses semblables.
+Me Cette tolérance pour autrui, cette habitude de ne « point considérer comme un fripon ou un imbécile quiconque ne pense pas comme nous influera à la longue
 sur les mœurs publiques.
 4 « Après avoir écouté un contradicteur sans l'inter- À
 ; rompre dans une salle d'Université populaire, on sera
-à plus disposé à laisser les candidats aux mandats poli-
-4 tiques développer leurs programmes dans les réunions
-ê publiques; on discutera avec eux ou leurs partisans -
+plus disposé à laisser les candidats aux mandats politiques développer leurs programmes dans les réunions
+publiques; on discutera avec eux ou leurs partisans
 ou leurs adversaires, avec chaleur et vivacité sans;
-doute, mais sans grossièreté, sans violence; on laissera définitivement de côté les huées et les injures À
+doute, mais sans grossièreté, sans violence; on laissera définitivement de côté les huées et les injures
 pour les remplacer par des faits bien observés, par des
 arguments bien déduits.
-La Politique. — Ce n'est pas que l'Université popue
-1 laire doive s'occuper de politique électorale, au cop-;
-traire. Quand elle est ainsi sortie de sa voie, elle s'est
-ge, perdue: nous pourrions citer exemples à l'appui. Done
+La Politique. — Ce n'est pas que l'Université populaire doive s'occuper de politique électorale, au contraire. Quand elle est ainsi sortie de sa voie, elle s'est
+perdue: nous pourrions citer exemples à l'appui. Donc
 pas d'esprit de coterie, pas de propagande pour un
-groupe ou une personne; mais un effort pour dévelop-:
-per l'esprit politique, pour s'élever au-dessus des querelles de partis, pour s'instruire de la politique géné-
-2 rale, pour connaître les doctrines, en saisir les consé- de
-quences, en juger la valeur, voilà ce que doivent se
+groupe ou une personne; mais un effort pour développer l'esprit politique, pour s'élever au-dessus des querelles de partis, pour s'instruire de la politique générale, pour connaître les doctrines, en saisir les conséquences, en juger la valeur, voilà ce que doivent se
 proposer les membres des Universités populaires. Tous.
 
 [p. 87] assurément appartiennent aux diverses fractions de la
@@ -2000,9 +1928,7 @@ mieux, chacun pour sa part de citoyen, le progrès
 
 démocratique et social.
 
-Tels sont les rapports très généraux, mais impor-
-
-. tants et bienfaisants de la politique et des Universités
+Tels sont les rapports très généraux, mais importants et bienfaisants de la politique et des Universités
 
 populaires.
 
@@ -2010,26 +1936,24 @@ Enseignement professionnel. — De l'enseignement
 
 professionnel, nul ne conteste l'utilité. L'Université
 
-. populaire de Montrouge le met bien en relief:
+populaire de Montrouge le met bien en relief:
 
 Dès sa sortie de l'école, l'enfant est placé n'importe où,
 
-au premier poste venu, — pourvu qu'il rapporte, — conforme ou non à ses aptitudes. Il ne suit point un appren-
-
-; tissage, on en fait un manœuvre, et le voilà condamné
+au premier poste venu, — pourvu qu'il rapporte, — conforme ou non à ses aptitudes. Il ne suit point un apprentissage, on en fait un manœuvre, et le voilà condamné
 toute sa vie à l'incertaine et précaire situation d'homme de
 
 peine parce que ses parents n'ont pas eu le moyen d'attendre, avant qu'il arrive à gagner, qu'il ait appris un
 
-métier. ?
+métier.
 
 Est-ce l'Université populaire qui remédiera à ce
 
-mal? Peut-être en quelques endroits, à condition d'instituer un ou deux jours de la semaine, füt-ce le
+mal? Peut-être en quelques endroits, à condition d'instituer un ou deux jours de la semaine, fût-ce le
 
-À dimanche, des cours professionnels où enfants et jeunes
+dimanche, des cours professionnels où enfants et jeunes
 
-gens se mettraient sans eflort « un métier dans les
+gens se mettraient sans effort « un métier dans les
 mains ». Un matériel pour ces cours serait coûteux.
 Mais l'Université populaire de Montrouge propose une
 solution à cette difficulté
@@ -2039,30 +1963,26 @@ N'y a-til pas parmi les adhérents des ouvriers travaillant à leur compte ou m�
 ne séance du lundi 23 mai 1°
 [p. 88] espérer des grands, — qui puissent réunir chez eux des:
 apprentis de l'Université populaire et faire leur instruction
-Le: d'après leur propre matériel? ‘il
+d'après leur propre matériel?
 Cela ne semble pas impossible à réaliser, surtout si
 les grands patrons s'en mêlaient; cela leur ferait
-ï honneur et tournerait à leur profit, leurs futurs
-ouvriers devant être plus habiles dès l'entrée dans leur À
+honneur et tournerait à leur profit, leurs futurs
+ouvriers devant être plus habiles dès l'entrée dans leur
 maison.
 Il est vrai qu'en DTisouEe localités l'enseignement
-professionnel a déjà une place et il dépend des muni- à
-: cipalités, de particuliers ou de groupes disposant de
-fonds suffisants de le créer là où il rendrait des ser- À
-vices.
+professionnel a déjà une place et il dépend des municipalités, de particuliers ou de groupes disposant de
+fonds suffisants de le créer là où il rendrait des services.
 À Limoges par exemple, il est admirablement organisé par la Bourse du travail. Des cours de peinture,
-é de modelage, de coupe, de dessin y sont professés.
+de modelage, de coupe, de dessin y sont professés.
 Au Mans, il est donné aussi à la Bourse du travail
 par divers syndicats; il y a notamment un cours de
 dessin pour les ouvriers en voitures.
-La Fraternelle du HI° pense que l'Université popu- A
-laire n'est pas apte à l'enseignement professionnel; il
+La Fraternelle du HI° pense que l'Université populaire n'est pas apte à l'enseignement professionnel; il
 fait, dit le rapporteur, « l'objet propre de l'apprentissage lequel ne saurait porter de fruits que s'il est cultivé dans le cadre où il est appelé à se développer et à
 acquérir sa maîtrise, c'est-à-dire à la fabrique. Non,
-nous ne pouvons faire des cordonniers, des menuisiers, LE:
+nous ne pouvons faire des cordonniers, des menuisiers,
 des mécaniciens, etc. Dans tout travailleur, il faut considérer l'homme dans sa plénitude et l'ouvrier dans sa
-spécialisation; le premier relève de l'Université popu- "4
-laire; le second, de l'atelier. » A
+spécialisation; le premier relève de l'Université populaire; le second, de l'atelier. »
 Cela est vrai en théorie; mais la distinction de
 
 [p. 89] l'homme et de l'ouvrier dans le travailleur est un peu
@@ -2074,17 +1994,15 @@ l'interdirait-elle? Ne nous enfermons pas en des cadres
 trop rigides qui empêchent une action bienfaisante.
 L'enseignement professionnel, écrit l'Université
 populaire de Choisy-le-Roi, peut exister quand une
-3 profession domine dans un pays; à Choisy, la princi-
-‘pale industrie étant la faïencerie, il pourrait être établi
+profession domine dans un pays; à Choisy, la principale industrie étant la faïencerie, il pourrait être établi
 un cours d'art décoratif, dessin et modelage.
 Des cours susceptibles d'être utiles dans plusieurs
-professions, par exemple, la sténographie et la compta-
-. bilité, les langues vivantes, ont été faits dans plusieurs
+professions, par exemple, la sténographie et la comptabilité, les langues vivantes, ont été faits dans plusieurs
 É Laissons donc chaque groupe étendre ou réduire son
 champ d'activité suivant ses ressources, les désirs de;
-ses adhérents, et les besoins locaux. à
+ses adhérents, et les besoins locaux.
 Bibliothèque. — La bibliothèque est le complément
-À nécessaire de l'enseignement oral. Chaque Université
+nécessaire de l'enseignement oral. Chaque Université
 populaire devrait avoir la sienne dans une salle à
 part; les lecteurs qu'une conférence n'intéresse pas
 s'instruiraient ou se divertiraient suivant leurs préférences. A leur disposition il faudrait, plutôt que des
@@ -2094,12 +2012,12 @@ d'histoire, des récits de voyage, des atlas, des cartes
 géographiques.
 Il est nécessaire encore, dit avec raison la Fraternelle du
 If, qu'un certain nombre de revues soient reçues régulièséance du lundi 23 mai FIGE
-; [p. 90] rement afin que les adhérents puissent se tenir au courant À
+; [p. 90] rement afin que les adhérents puissent se tenir au courant
 du mouvement des idées.
 Livres ou abonnements étant assez cher, la Fraternelle se crée des ressources par une initiative qui est
 d'un bon exemple: CRE
 : Nous avons formé, écrit son rapporteur, avec l'aide des
-! camarades les plus assidus, une petite association dans
+camarades les plus assidus, une petite association dans
 l'Université populaire, ayant pour but de fournir les?
 sommes nécessaires à l'abonnement de revues jugées indispensables. Ce sous-groupe n'a ni caractère officiel ni existence distincte; il abandonne purement et simplement à
 l'Université populaire les ressources recueillies à l'aide de
@@ -2114,10 +2032,10 @@ pourraient organiser une bibliothèque circulante
 comme en a le musée pédagogique; elles enverraient
 ainsi aux diverses Universités populaires des livres
 pour des lectures publiques ou pour l'usage particulier
-des adhérents; les frais d'envoi seraient à la charge LE
+des adhérents; les frais d'envoi seraient à la charge
 du groupe ou des emprunteurs particuliers.
 Publications. — Le premier fonds de ces bibliothèques pourrait consister dans la publication de conférences populaires d'intérêt régional ou d'intérêt général.
-On les lirait à haute voix dans les Universités populaires qui manquent de conférenciers ou que touche À
+On les lirait à haute voix dans les Universités populaires qui manquent de conférenciers ou que touche
 la question traitée. Partout les auditeurs, surtout lors- ni
 ; qu'ils ont eu quelque peine à suivre le développement
 
@@ -2128,94 +2046,86 @@ Ce résumé serait rédigé par le conférencier lui-même,
 par un membre du comité ou par un adhérent de bonne
 volonté, et revu, en ce cas, par le conférencier.
 Telles fédérations (Universités populaires
-néennes, — Hérault et Gard), telles Universités populaires (Amiens, Lyon, Meaux, Nancy) ont en caisse
-: assez d'argent pour faire imprimer des bulletins ou des
+Pyrénéennes, — Hérault et Gard), telles Universités populaires (Amiens, Lyon, Meaux, Nancy) ont en caisse
+assez d'argent pour faire imprimer des bulletins ou des
 brochures contenant des rapports, des notices sur leurs
 sociétés et des travaux de chacune d'elles.;
 De ces indications tireront parti les autres Universités:
-populaires. Leur trésorier, mieux que personne, sera à
+populaires. Leur trésorier, mieux que personne, sera
 en mesure de préciser si elles doivent imiter ces exemples ou en proposer d'autres.
 Séduisante est toujours pour une société la tentation
 d'avoir son bulletin: mais l'impression est cher, la
-à publicité insuffisante le plus souvent à couvrir les frais,
+publicité insuffisante le plus souvent à couvrir les frais,
 et les abonnés sont rares, parce qu'ils ont d'autres
 charges.
 Matériel d'enseignement. — Une des dépenses de
-première nécessité, c'est l'achat d'un matériel d'ensei-
-: gnement, cartes de géographie, tableaux noirs, surtout
+première nécessité, c'est l'achat d'un matériel d'enseignement, cartes de géographie, tableaux noirs, surtout
 lanternes à projections. Car on a éprouvé quel succès
-à obtiennent les conférences illustrées de projections. Il
+obtiennent les conférences illustrées de projections. Il
 est excellent de se procurer tout ce qui peut servir à
-l'enseignement par l'aspect; ce que les yeux voient, A
+l'enseignement par l'aspect; ce que les yeux voient,
 l'esprit le saisit plus vite et le retient mieux.
 Aussi les conférences scientifiques accompagnées
 
-È séance du lundi 23 mai ‘TS
 [p. 92] d'expériences ne sont-elles pas seulement plus goûtées,
 le profit en est plus complet, plus immédiat et plus
-À durable.
-Une petite réserve de fonds à cet usage n'est-elle pas À
-à: à conseiller ? :
+durable.
+Une petite réserve de fonds à cet usage n'est-elle pas
+à conseiller ? :
 L'Art et les Universités populaires. — « Le peuple a
-droit à la beauté fait dire l'auteur des Mauvais ber-;
-gers à l'un de ses personnages. Les Universités popu-
-, laires ne doivent pas négliger l'éducation artistique.
+droit à la beauté », fait dire l'auteur des Mauvais bergers à l'un de ses personnages. Les Universités populaires ne doivent pas négliger l'éducation artistique.
 Certaines d'entre elles (Coopération des idées, Union « Mouffetard, Union populaire du quatorzième) se sont
 préoccupées d'orner leurs locaux de reproductions;
 d'œuvres d'art, gravures, photographies, moulages.
 En attendant qu'il ait été ouvert, comme il en a été
 question, des musées du soir où l'ouvrier puisse passer
-: quelquefois un moment de loisir, plusieurs Universités
+quelquefois un moment de loisir, plusieurs Universités
 populaires ont conduit leurs membres dans des musées.
 Ainsi ont fait Le Foyer du Peuple du dix-septième, Le
-Livre du sixième; à Montreuil, mademoiselle France À
+Livre du sixième; à Montreuil, mademoiselle France
 Raphaël a expliqué l'évolution de la peinture et de la
 sculpture; tous les mois elle a emmené ses auditeurs
-dans un musée. LR:
+dans un musée.
 Mais, pour éviter une déperdition de forces, la Fédération des Universités populaires parisiennes s'est
 afliliée à une très intéressante association, fondée surtout par des ouvriers du treizième, l'Art pour tous.
 Sous la direction d'une personne compétente, on /2)
 visite tous les dimanches soit un petit musée comme la
 maison de Victor Hugo, soit une salle d'un grand
-musée, soit dans ce musée une école de peinture ou de #1
+musée, soit dans ce musée une école de peinture ou de
 sculpture, soit les œuvres de tel ou tel artiste. Par
 
 [p. 93] exemple, le programme portera une fois: la sculpture
 grecque; une autre fois, les figurines de Tanagra; les
-. vases peints; la sculpture à la Renaissance; ou encore:
+vases peints; la sculpture à la Renaissance; ou encore:
 les primitifs; ou l'œuvre de Raphaël d'après les
 tableaux du Louvre; celle de Léonard de Vinci, de
 Velasquez, des frères Le Nain, de Valentin, de Chardin,
-; d'Ingres, de Delacroix, de Géricault, etc.
+d'Ingres, de Delacroix, de Géricault, etc.
 On ne se borne pas aux galeries publiques; on se
-met en peine d'avoir accès dans de belles galeries vées, telles que celles de MM. de Camondo, Chéramy, à
+met en peine d'avoir accès dans de belles galeries privées, telles que celles de MM. de Camondo, Chéramy, à
 etc.
 Alexandre Charpentier, ont ouvert aussi leurs ateliers;
-à l'Art pour tous et par conséquent aux Universités 5#
-à populaires.
+à l'Art pour tous et par conséquent aux Universités
+populaires.
 Pas une manifestation de l'art qui laisse cette société
-. indifférente: salons annuels, exposition de photogra-:
-É. phie, exposition de dentelles, exposition de l'ivoire, etc.
-. L'Art pour tous a guidé ses adhérents dans tous les
+. indifférente: salons annuels, exposition de photographie, exposition de dentelles, exposition de l'ivoire, etc.
+L'Art pour tous a guidé ses adhérents dans tous les
 établissements remarquables par l'originalité du travail
 humain: à l'imprimerie nationale, à la manufacture de
 tabac, à celle d'allumettes de Pantin et d'Aubervilliers,
 à celle de porcelaine de Sèvres, à la cristallerie de
 Saint-Denis, aux ateliers du maître forgeron Robert, à
 ‘école Estienne (reliure), à une usine à gaz, à l'usine
-à électrique des Halles, etc.
-; L'Art pour tous a fondé aussi des concerts populaires
-; qui ont eu lieu le jeudi au Théâtre du Peuple.:
-L'entente avec l'Art pour tous permet ainsi à la plu-
-; part des Universités populaires de Paris de profiter à
+électrique des Halles, etc.
+L'Art pour tous a fondé aussi des concerts populaires
+qui ont eu lieu le jeudi au Théâtre du Peuple.:
+L'entente avec l'Art pour tous permet ainsi à la plupart des Universités populaires de Paris de profiter
 aisément de toutes les richesses artistiques de la ville
 et de la banlieue.
 
-séance du lundi 23 mai
 [p. 94] On a même organisé des excursions et des voyages
 en lointain pays. Si les membres de telle Université
-populaire, Union Mouffetard, la Fraternelle du troi- à
-sième, l'Union du quatorzième, sont allés par groupe à
+populaire, Union Mouffetard, la Fraternelle du troisième, l'Union du quatorzième, sont allés par groupe à
 Bellevue, à Saint-Germain, à Versailles, l'Art pour tous
 et la Fédération des Universités populaires ont poussé
 jusqu'à Dieppe, à Rouen, à Bruxelles: on se propose:
@@ -2230,18 +2140,18 @@ Museum. (1) C'est alors la leçon de choses, l'enseignement par l'aspect.
 Dans les départements, ces moyens d'action ont été
 employés avec succès à Montpellier, à Nimes, à
 Caveirac (promenades à Arles, au Pont-du-Gard, à
-- Aigues-Mortes). Ils sont à recommander et à généraliser.
+Aiguës-Mortes). Ils sont à recommander et à généraliser.
 Partout on peut rendre ces courses fructueuses: chacun
-doit y parler, s'informer, interroger, expliquer ce qu'il sait, ‘Al
+doit y parler, s'informer, interroger, expliquer ce qu'il sait,
 et bien souvent les intellectuels sont les premiers à retirer
 profit de ces leçons de choses. Au cours de ces promenades,
 des entretiens plus suivis qu'à la fin des conférences se LA
-nouent entre les camarades pour le plus grand bien de tous. À
+nouent entre les camarades pour le plus grand bien de tous.
 Il est rare qu'on en revienne les uns et les autres sans se je)
 , rendre compte qu'on avait mal apprécié ou superficielle-
 (1) Ainsi a fait l'Université populaire de Choisy-le-Roi.
 
-4 [p. 95] ment jugé tel ou tel, et sans se féliciter de le mieux
+[p. 95] ment jugé tel ou tel, et sans se féliciter de le mieux
 connaître. Dans certaines villes il est possible de visiter en
 pleine activité des usines, des chantiers, des laboratoires,
 et ce n'est pas un des moindres résultats que de montrer
@@ -2253,24 +2163,22 @@ milieu de leur vie laborieuse, que chacun croyait connaître
 et sur laquelle on portait des jugements si prématurés et
 si injustes. On apprend ainsi à réfléchir, à rendre meilleure
 
-; justice, à faire une sorte d'examen de conscience et à com-
-
-; parer intérieurement ce que font les autres à ce que l'on
-: fait soi-même; et s'il arrive qu'on en retire et quelque
-: vanité légère, il est bien plus fréquent qu'on recçoive une
-4 - leçon de modestie. Rien n'est plus salutaire à la rectitude
+justice, à faire une sorte d'examen de conscience et à comparer intérieurement ce que font les autres à ce que l'on
+: fait soi-même; et s'il arrive qu'on en retire et là quelque
+vanité légère, il est bien plus fréquent qu'on reçoive une
+leçon de modestie. Rien n'est plus salutaire à la rectitude
 
 ultérieure des jugements.
 
 Si l'on peut, comme on l'a fait à Montpellier, trouver un
 
-1 lieu de réunion permanente à la campagne et rendre ainsi
+lieu de réunion permanente à la campagne et rendre ainsi
 
 hebdomadaires tout au moins ces réunions si heureuses, on
 
 n'aura garde d'y manquer.
 
-É Quand on est curieux d'aller au loin, puissent les
+Quand on est curieux d'aller au loin, puissent les
 
 compagnies de transports en commun accorder à ces
 compagnies laïques d'ouvriers autant de faveur qu'aux
@@ -2286,82 +2194,78 @@ Groult, d'Ouilly-le-Vicomte, près Lisieux.
 Ces Musées de nouvelle espèce ressemblent à une Société
 
 de Secours Mutuels, où chacun apporte, comme mise de
-- fonds, son savoir et sa bonne volonté. Ils ont pour but
+fonds, son savoir et sa bonne volonté. Ils ont pour but
 
 d'éveiller le goût des arts et de vulgariser toutes les connaissances utiles, dans une région déterminée.
 Le local est presque toujours offert gratuitement par la
 municipalité du chef-lieu de canton.
 
-É à séance du lundi 23 mai FRS
 [p. 96] Les collections, pour la plupart essentiellement locales,
-Une sont fournies gratuitement par les habitants du canton.
+sont fournies gratuitement par les habitants du canton.
 On y trouve, grâce aux notices explicatives accompagnant
-chacun des objets exposés, des renseignements sur lan
-ET thropologie, l'hygiène, l'agriculture, l'industrie, l'histoire
-4 naturelle de la région et sur les Colonies françaises. On y
+chacun des objets exposés, des renseignements sur l'anthropologie, l'hygiène, l'agriculture, l'industrie, l'histoire
+naturelle de la région et sur les Colonies françaises. On y
 voit la photographie des monuments du canton avec leurs
-7 dates; des notices biographiques sur tous les hommes
+dates; des notices biographiques sur tous les hommes
 illustres de l'arrondissement; le tableau d'honneur des
 soldats du canton morts pour la patrie; la liste des bienfaiteurs du canton. (1)
-Cette œuvre d'initiative éclairée pourrait servir beau-
-: coup, si elle était imitée, à l'instruction populaire, à
-y l'éducation artistique et à l'émancipation intellectuelle
+Cette œuvre d'initiative éclairée pourrait servir beaucoup, si elle était imitée, à l'instruction populaire, à
+l'éducation artistique et à l'émancipation intellectuelle
 du peuple des campagnes.
 Aucune forme d'art ne doit être négligée.
 Dans plusieurs Universités populaires ont été faits
 régulièrement des cours de solfège.
 Dans d'autres, on a fondé une chorale.
 Dans les mêmes ou dans d'autres, il y a des cours de
-si diction.
+diction.
 Il appartient aussi à chaque Université populaire
-À d'instituer, suivant le vœu d'une d'elles, « des fêtes
-ide éducatives mensuelles on y ferait entendre les chefsd'œuvre des génies dramatiques ou des grands maîtres
+d'instituer, suivant le vœu d'une d'elles, « des fêtes
+éducatives mensuelles on y ferait entendre les chefsd'œuvre des génies dramatiques ou des grands maîtres
 de la musique.
 Cette tentative a très bien réussi déjà dans quelques
 arrondissements: au troisième, au treizième, au qua-
 en particulier, à Villeneuve-Saint-Georges, etc.
-M. Groult a fait tenir au Congrès des Universités populaires
-une très intéressante communication sur ce sujet. À
+(1) M. Groult a fait tenir au Congrès des Universités populaires
+une très intéressante communication sur ce sujet.
 
 [p. 97] Des troupes d'amateurs se sont formées, sous la direction de Maurice Bouchor, Paul Dupuy, madame Gil
-: Baer, et ont passé d'une scène à l'autre.
+Baer, et ont passé d'une scène à l'autre.
 Il ne s'agit pas là d'une fête simplement divertissante: une petite causerie d'introduction, une remarque
-DAT bien placée, un commentaire sobre et clair, et surtout
+bien placée, un commentaire sobre et clair, et surtout
 le caractère de l'œuvre présentée au public, donnent à
 ces exercices qui plaisent entre tous et qui sont à
 encourager et multiplier, un véritable caractère d'enseignement.
 Personnel enseignant. — Des instituteurs, des professeurs républicains de l'enseignement secondaire ou
 supérieur, des élèves de l'École Normale supérieure à
 Paris, des professeurs d'École normale dans les départements, des secrétaires ou des membres des syndicats, des militants ouvriers, des industriels et des
-négociants, des magistrats, des avocats, des médecins, Le
+négociants, des magistrats, des avocats, des médecins,
 des architectes, des publicistes, telles sont surtout les
 personnes qui ont donné aux Universités populaires
 l'enseignement. Quelques pasteurs y ont aussi collaboré en s'abstenant de tout propos confessionnel; des
-hommes politiques pareïllement, en se gardant de toute
+hommes politiques pareillement, en se gardant de toute
 avance électorale et de toute manœuvre de politicien.
 
 Il n'est guère fréquent, à Paris, qu'une Université
 populaire, comme celles du cinquième, du treizième, du
 quatorzième, puisse presque, par sa composition, se
 
-: suffire à elle-même.
+suffire à elle-même.
 Les secrétaires, et ce n'est pas leur moindre besogne,
-À doivent chercher des collaborateurs au dehors et de « bien des côtés.
+doivent chercher des collaborateurs au dehors et de « bien des côtés.
 È Por simplifier ce recrutement et rendre plus méthoséance du lundi 23 mai
 
 [p. 98] dique la distribution du travail, la Fédération parisienne centralise les offres et les demandes. Elle fournit
 des conférenciers aux Universités populaires qui en
 
-; manquent, suggère aussi des sujets. Elle rend par là
+manquent, suggère aussi des sujets. Elle rend par là
 des services sensibles.;
 
 Les Fédérations des départements font ou peuvent
 
-. faire de même; témoin celle des Universités populaires
+faire de même; témoin celle des Universités populaires
 Pyrénéennes. Leur tâche serait bien facilitée si les
 
-à compagnies de chemins de fer accordaient des réduc-
-\tions de tarif aux conférenciers en tournée, comme
+compagnies de chemins de fer accordaient des réductions de tarif aux conférenciers en tournée, comme
 elles en consentent pour les congréganistes en voyage.
 La propagation de la science vaut bien la propagation
 
@@ -2385,29 +2289,29 @@ conscience de leur devoir et de leur solidarité sociale.
 
 Les collaborations étant bénévoles, les conférenciers
 n'en doivent être que plus consciencieux, soit pour
-tenir leurs promesses et être exacts aux rendé-vous:
+tenir leurs promesses et être exacts aux rendez-vous:
 
 [p. 99] pris, soit pour ne traiter que des sujets qu'ils connaissent bien ou qu'ils ont préparés avec soin:
 Il ne faudrait accepter comme conférenciers, remarque
 l'Université populaire de Choisy-le-Roi, que des personnes
-; d'une compétence certaine; en grande partie, d'eux dépend
+d'une compétence certaine; en grande partie, d'eux dépend
 le succès de l'Université populaire; car, s'il faut des
-; adhérents pour assurer l'existence du groupe, il faut des
-1 conférenciers non seulement instruits, mais susceptibles
+adhérents pour assurer l'existence du groupe, il faut des
+conférenciers non seulement instruits, mais susceptibles
 de contact avec leurs auditeurs.:
 La variété étant souvent le secret de plaire, on fait
 appel à toutes les bonnes volontés; il est utile de ne
 pas les laisser inactives; il importe de montrer que
 beaucoup de gens sont attachés à notre œuvre; mais
 gardons-nous d'un écueil très joliment signalé par
-1 l'Université populaire de Montpellier, que j'ai plaisir
+l'Université populaire de Montpellier, que j'ai plaisir
 à citer :
 Les organisateurs doivent mettre de côté leur désir si
 naturel de politesse et ne pas faire parler (quitte à lui
-1 déplaire) un orateur qui risque de faire le vide dans la
+déplaire) un orateur qui risque de faire le vide dans la
 salle. N'épargnez pas à votre public les sujets sévères et
 À difficiles; soyez certains qu'ils ne l'éloigneront pas: mais
-épargnez-lui la conférence eénnuyeuse, car il ne l'a pas
+épargnez-lui la conférence ennuyeuse, car il ne l'a pas
 méritée.
 À La collaboration des ouvriers eux-mêmes, pour les
 ( questions techniques, pour les sujets concernant leur
@@ -2416,62 +2320,56 @@ serait des plus précieuses. Certains ne l'ont pas marchandée et les séances o
 ; souvent les plus intéressantes par le mouvement d'idées
 
 44 [p. 100] qui s'y est produit. Les camarades entrent plus volontiers
-Ne #7 en propos, la discussion est plus animée, plus féconde,
+en propos, la discussion est plus animée, plus féconde,
 d'un tour plus pratique.
-1 1 Il ne faut pas sacrifier trop exclusivement au désir de
-"41 la variété dans le choix des conférenciers.
-A Il y a toujours plus de chaleur communicative, quand:
+Il ne faut pas sacrifier trop exclusivement au désir de
+la variété dans le choix des conférenciers.
+Il y a toujours plus de chaleur communicative, quand:
 Ne: ceux qui parlent et ceux qui écoutent ne sont pas des:
 étrangers les uns pour les autres.
 Il serait excellent, note la Fraternelle du troisième, que
-4 chaque Université populaire eût à sa disposition un certain
+chaque Université populaire eût à sa disposition un certain
 nombre de conférenciers attitrés; la fréquence des rencontres
-À entre ces derniers et le même auditoire amène nécessairement une camaraderie et un attachement réciproques. De
-7 plus, le conférencier connaissant mieux son public s'y
+entre ces derniers et le même auditoire amène nécessairement une camaraderie et un attachement réciproques. De
+plus, le conférencier connaissant mieux son public s'y
 adapte, et celui-ci appréciant ces efforts rivalise d'assiduité;
-un lien d'affection s'établit. C'est ainsi que vraiment peut rot
-se réaliser l'union de l'intellectuel et du travailleur, si profi-
-; table l'un à l'autre. Les auditeurs familiarisés ne craindront
+un lien d'affection s'établit. C'est ainsi que vraiment peut
+se réaliser l'union de l'intellectuel et du travailleur, si profitable l'un à l'autre. Les auditeurs familiarisés ne craindront
 pas d'entamer des discussions, et si l'on réfléchit que ce;
-sont ces dernières qui sont les plus intéressantes, on comprendra toute l'importance de ces collaborations régu-
-‘ne lières.
+sont ces dernières qui sont les plus intéressantes, on comprendra toute l'importance de ces collaborations régulières.
 La pierre de touche par excellence des théories c'est
 l'expérience; or, à la Fraternelle, nous nous sommes
 constamment inspirés des idées que nous préconisons; ici;
 encore l'essai est concluant et décisif. Qu'il nous suffise de
-: dire que nous pourrions citer tels conférenciers dont le
-PAU concours ne nous fit jamais défaut depuis notre fondation;
-é le public leur fut constamment fidèle. Ceux-là ont mérité le
+dire que nous pourrions citer tels conférenciers dont le
+concours ne nous fit jamais défaut depuis notre fondation;
+le public leur fut constamment fidèle. Ceux-là ont mérité le
 titre de camarades et nous savons bien ne pouvoir leur
-à faire de plus grand plaisir que de leur décerner ici ce
+faire de plus grand plaisir que de leur décerner ici ce
 vocable.
-ce L'Université populaire du quatorzième, d'autres
+L'Université populaire du quatorzième, d'autres
 encore, pourraient avancer des faits analogues et
-s'associer à ces paroles comme à ces sentiments. De
+s'associer à ces paroles comme à ces sentiments.
 
 [p. 101] C'est ainsi qu'est réalisée dans l'Université populaire
 la suppression des classes.
-Conclusion. — Enrésumé, voilà comment nos œuvres,
+Conclusion. — En résumé, voilà comment nos œuvres,
 
-par leurs formes si variées d'enseignement, par le mou-;
-vement qu'elles suscitent et entretiennent dans les are
-- esprits, par la fraternité qui unit leurs adhérents, tra- HER
-vaillent chaque jour avec une virile sagesse et un
+par leurs formes si variées d'enseignement, par le mouvement qu'elles suscitent et entretiennent dans les are
+- esprits, par la fraternité qui unit leurs adhérents, travaillent chaque jour avec une virile sagesse et un
 intelligent civisme à la révolution sociale.,
 Un camarade soulève une discussion sur le droit de
 réponse dans les Universités populaires et notamment sur
-le cas particulier d'un prêtre qui n'a pu répondre à une à
-conférence de M. Maurice Vernes. Le congrès ne peut s'oc-
-; cuper de ce cas particulier. CE
+le cas particulier d'un prêtre qui n'a pu répondre à une
+conférence de M. Maurice Vernes. Le congrès ne peut s'occuper de ce cas particulier. CE
 
-É Un camarade appelle l'attention des Universités popu- #12
-laires sur l'organisation des « Journaux pour tous ».
-à Marseille fait une communication sur la Société
-À Lakanal.
+É Un camarade appelle l'attention des Universités populaires sur l'organisation des « Journaux pour tous ».
+Marseille fait une communication sur la Société
+Lakanal.
 Montpellier rend compte de visites faites dans une
-grande imprimerie pendant le tirage d'un journal, d'une Des
+grande imprimerie pendant le tirage d'un journal, d'une
 autre visite faite dans les coulisses d'un théâtre pendant
-ï la représentation d'une féerie. LE
+la représentation d'une féerie. LE
 a Brioude dit que le ministère de l'instruction publique, à
 qui on avait demandé des livres, a envoyé des ouvrages
 
@@ -2480,33 +2378,30 @@ séance du lundi 23 mai PARA
 romans d'une littérature inférieure. à
 eu ! Un camarade dit qu'il serait désirable que les Universités
 populaires soient sur le même pied que les bibliothèques
-À A municipales etla Ligue de l'Enseignement.
+municipales et la Ligue de l'Enseignement.
 Une camarade pense, au sujet des conférences, que celles:
 à qui traitent de sujets scientifiques doivent être des conférences séries, tandis que celles sur la morale de la vie pratique peuvent être des causeries isolées, sans lien direct
 avec le programme du mois.
-Brioude a fondé des sections rurales, et réunit ainsi cinq;
-Je. àsix cents adhérents. Chaque section a un bureau, et reçoit
-A chaque mois un stock de livres, vingt à trente volumes, qui
+Brioude a fondé des sections rurales, et réunit ainsi cinq à six cents adhérents. Chaque section a un bureau, et reçoit
+chaque mois un stock de livres, vingt à trente volumes, qui
 circulent, puis sont renouvelés. Le personnel est rare pour
-les conférences. A Brioude, on en donne deux par semaine. À
+les conférences. A Brioude, on en donne deux par semaine.
 Les instituteurs, dans les campagnes, donnent peu.
 Bourges a fait des conférences dans vingt-sept communes
 importantes, a créé trois sections rurales, s'est associé aux
 groupes post-scolaires et a créé des cours d'adultes où trois
-à cent cinquante-sept soldats, dont cent soixante illettrés,
+cent cinquante-sept soldats, dont cent soixante illettrés,
 des Bretons, — sont venus, avec l'autorisation des autorités
 militaires.
-Rouen est d'avis qu'on n'applaudisse ni ne murmure pendant les discussions: cela excite les conférenciers à recher-
-4: cher les succès oratoires; il est d'avis qu'il faut que les
+Rouen est d'avis qu'on n'applaudisse ni ne murmure pendant les discussions: cela excite les conférenciers à rechercher les succès oratoires; il est d'avis qu'il faut que les
 conférenciers ne préparent pas leurs conférences, qu'ils
 improvisent dans toute la force du terme, qu'ils causent et
-1 pensent avec et devant leur public, quitte à « bafouiller
-un peu. »
-ah Montpellier signale le cercle de lecture de Lamblade. Tout À
-le village se réunit les mardi soirs pour écouter une confé-
-DE rence, un chœur chanté par les élèves de l'école, échanger À
-( les livres en lecture, et décider les achats à faire. C'estun
-ni milieu protestant. À
+pensent avec et devant leur public, quitte à « bafouiller
+» un peu. »
+ah Montpellier signale le cercle de lecture de Lamblade. Tout
+le village se réunit les mardi soirs pour écouter une conférence, un chœur chanté par les élèves de l'école, échanger
+les livres en lecture, et décider les achats à faire. C'est un
+milieu protestant. À
 
 trième commission par le camarade Georges Baër, rapporteur.
 Les organisateurs du premier congrès des Universités
@@ -2541,53 +2436,52 @@ Chacun de nous peut avoir besoin par exemple de
 3 l'avis technique d'un professionnel de tel métier qu'il à de
 ignore.
 
-[p. 104] Nous souhaiterions que dans chacune de nos associa-
-1! tions, — l'idée est mise en pratique par plusieurs
-4 d'entre elles, — il existât un tableau des demandes
-au d'avis, de conseils, de renseignements, qui permit à
+[p. 104] Nous souhaiterions que dans chacune de nos associations, — l'idée est mise en pratique par plusieurs
+d'entre elles, — il existât un tableau des demandes
+d'avis, de conseils, de renseignements, qui permit à
 nos camarades de s'assurer, à ce point de vue déjà,
 l'aide qu'ils sont en droit d'espérer les uns des autres;
 — et même nous serions heureux si, au siège de la
 Fédération, pouvait naître un service qui, au cas où les
 Universités populaires ne trouveraient point chez elles
-è les compétences désirées, ferait en sorte de les leur
+les compétences désirées, ferait en sorte de les leur
 découvrir chez des voisins plus favorisés. Ce n'est
 1 qu'un vœu, il sera loisible au congrès de le rejeter ou;
 d'y applaudir.
 Parmi les renseignements qui peuvent être recherchés
-à dans nos associations, il en est que beaucoup ne sauraient assurer à leurs membres. Combien d'Universités
+dans nos associations, il en est que beaucoup ne sauraient assurer à leurs membres. Combien d'Universités
 populaires où il n'y a ni médecin ni avocat qui puisse
 donner un conseil d'hygiène ou une consultation de
 droit!
 A la vérité, le besoin d''instituer dans toutes nos
 sociétés une consultation médicale ne se fait pas sentir
-1 d'une manière impérative. Il n'est guère de ville qui
+d'une manière impérative. Il n'est guère de ville qui
 n'ait à la disposition de nos camarades soit un hôpital,
-nt: soit une clinique où il leur soit facile d'avoir, pour ainsi
+soit une clinique où il leur soit facile d'avoir, pour ainsi
 dire, sans bourse délier, l'avis qui leur est nécessaire.
 D'autre part, l'examen d'un malade n'étant point très
 aisé dans les locaux mêmes d'une Université populaire,!
-À ne serait-ce point abuser de l'obligeance de nos amis À
-à médecins, que de leur demander des visites gratuites!
+À ne serait-ce point abuser de l'obligeance de nos amis
+médecins, que de leur demander des visites gratuites!
 À pour tous nos camarades, en quelque circonstance que
 ce soit. Il ne nous a point paru convenable d'y songer,
-d'autant que, s'il ne s'agit que d'un avis, — et il ne peut À
+d'autant que, s'il ne s'agit que d'un avis, — et il ne peut
 
 [p. 105] guère être question d'autre chose, — il nous sera toujours facile de glisser, au docteur ou à l'interne, la petite
 question qui nous intéresse, à la fin d'une de ces conférences d'hygiène ou de médecine pratique, de jour en
 jour plus nombreuses, où nous sommes heureux de voir
 assidûment assister tous ceux qui sont susceptibles
-ke. d'être présents à l'Université populaire le jour où elles
-. sont données.
+d'être présents à l'Université populaire le jour où elles
+sont données.
 Sans insister davantage, passons aux consultations
 de droit.
 Le point de vue est tout différent.
-) Nulle part de services comparables à ceux des hôpitaux ou des cliniques gratuites; dans quelques villes, "HO
-; des consultations sont données par l'Ordre des avocats. DAE
-: Il en est ainsi à Paris.
+) Nulle part de services comparables à ceux des hôpitaux ou des cliniques gratuites; dans quelques villes,
+des consultations sont données par l'Ordre des avocats.
+Il en est ainsi à Paris.
 Le consultant doit aller au Palais, au secrétariat de
-- l'Ordre, solliciter une consultation: on lui donne un
-numéro lui faisant connaître la date à laquelle il devra À
+l'Ordre, solliciter une consultation: on lui donne un
+numéro lui faisant connaître la date à laquelle il devra
 revenir. Premier dérangement, première perte de!
 temps. — Le jour de la consultation arrivé, il perdra
 encore une demi-journée à attendre son tour. L'heure
@@ -2597,63 +2491,61 @@ trop souvent au détriment des malheureux l'apprentissage de leur profession, �
 ayant le devoir d'écouter mais n'ayant pas le droit
 d'examiner les documents qui sont l'occasion d'une
 difficulté.
-De telle sorte que le solliciteur aura laissé son travail QUE
+De telle sorte que le solliciteur aura laissé son travail
 et perdu son temps, pour obtenir un avis incomplet et? 1$
-peut-être inexact. ni
+peut-être inexact.
 Aussi l'ouvrier, l'employé, le petit commerçant, ou-::
 Hors,
 
 1 séance du lundi 23 mai
 [p. 106] blient-ils bien vite le chemin du Palais. Ils courent au
-de « contentieux » du coin, chez un individu qui se dit
+« contentieux » du coin, chez un individu qui se dit
 jurisconsulte et qui n'a parfois appris le droit que dans
 les prétoires de justice où de malheureuses affaires
 l'ont entraîné pour son compte personnel. Ils lui versent
-4 deux ou cinq francs pour une consultation qui ne les
-72 vaut pas, et qui souvent leur coûte infiniment plus, une À
+deux ou cinq francs pour une consultation qui ne les
+vaut pas, et qui souvent leur coûte infiniment plus, une
 signature donnée à la légère, une procédure mal introduite, conduisant facilement à la ruine un plaideur mal:
 éclairé.
 Des consultations sérieuses s'imposaient donc et la
 Fédération des Universités populaires de la Seine s'est
 préoccupée d'en instituer.
-Elles ne pouvaient être données au siège des Univer- À
-sités populaires, les avocats inscrits à un barreau et les
+Elles ne pouvaient être données au siège des Universités populaires, les avocats inscrits à un barreau et les
 officiers ministériels ne pouvant consulter ailleurs que
 chez eux, les explications des intéressés nécessitant
-: d'autre part un secret diflicile à confier dans un local
+d'autre part un secret difficile à confier dans un local
 d''Université populaire largement ouvert à tous; enfin
 et surtout, parce que le consulté n'y a pas à sa
-disposition les textes de lois et les décisions de jurisprudence, innombrables, que peut nécessiter un avis À
+disposition les textes de lois et les décisions de jurisprudence, innombrables, que peut nécessiter un avis
 consciencieux.
 La Fédération a donc informé en janvier dernier les
-; Universités populaires de son ressort qu'à des heures à
+Universités populaires de son ressort qu'à des heures
 choisies en considération du travail même de nos
-4 camarades, un certain nombre de juristes se tenaient à
+camarades, un certain nombre de juristes se tenaient à
 leur disposition chez eux, au milieu de leurs livres, — et
 que même ils répondraient par lettre à toute demande
-de consultation qui leur serait adressée par la poste. À
+de consultation qui leur serait adressée par la poste.
 Il faut le reconnaître, ce service de consultations n'a
 point donné encore tous les résultats qu'on en espérait.
 
 [p. 107] C'est tout au plus si chaque consulté a reçu deux ou
 trois demandes de renseignements, par mois, — en
-: dehors des avis que les Universités populaires ellesmêmes ont réclamés de l'un d'eux relativement à leurs
+dehors des avis que les Universités populaires ellesmêmes ont réclamés de l'un d'eux relativement à leurs
 rapports avec la Société des auteurs de musique, —
 question dont nous aurons à entretenir le Congrès dans
-la deuxième partie de ce Rapport. à.
-Voilà ce qui a été fait pour Paris. À
+la deuxième partie de ce Rapport.
+Voilà ce qui a été fait pour Paris.
 Que se passe-t-il en province à ce point de vue? Nous
 n'en avons point été informés.
-: Et nous concluons sur cet ensemble de questions en
+Et nous concluons sur cet ensemble de questions en
 proposant au Congrès les vœux suivants:
 1° que dans toute Université populaire soit apposé
-un tableau des demandes et offres de renseignements, LE
+un tableau des demandes et offres de renseignements,
 et qu'il soit créé, au siège de la Fédération, — que
 la commission espère voir naître de ce Congrès, — un
 service central de même nature.
 2 qu'il soit institué un comité qui centralise, examine
-et solutionne toutes les difficultés de droit qui pour- (
-raient intéresser les Universités populaires en tant que:
+et solutionne toutes les difficultés de droit qui pourraient intéresser les Universités populaires en tant que:
 sociétés, notamment au point de vue des statuts, des
 cotisations, des rapports entre associations et sociétés
 d'auteurs, etc.
@@ -2662,34 +2554,32 @@ fonctionne à Paris, soit désormais un service de la
 Fédération auquel nos camarades de province qui
 n'auraient point une organisation locale de cette nature,
 pourront adresser leurs demandes de conseils dans les.
-conditions mêmes que nous avons rapportées précédemment. .
+conditions mêmes que nous avons rapportées précédemment.
 
 [p. 108] A séance du lundi 23 mai ROBES
 Les Universités populaires doivent-elles offrir des
 fêtes et donner des soirées artistiques et littéraires?
 LA La majorité des rapports qu'elles nous ont adressés
 sont très affirmatifs. Toutes, — pourrions-nous dire, s'il
-n'y avait une exception, — estiment qu'il les faut multiee plier non seulement parce qu'elles leur permettent d'at- …
-ne tirer des adhérents, mais encore parce qu'elles constituent un puissant moyen d'éducation sociale et 1]
+n'y avait une exception, — estiment qu'il les faut multiplier non seulement parce qu'elles leur permettent d'at- …
+ne tirer des adhérents, mais encore parce qu'elles constituent un puissant moyen d'éducation sociale et
 esthétique en même temps qu'un instrument de lutte
 à (TE contre le mauvais goût.
-A Seule, la Fraternelle, du troisième arrondissement de
+Seule, la Fraternelle, du troisième arrondissement de
 Paris, a émis une opinion diamétralement opposée, que;
 limpartialité de notre travail nous fait un devoir de
 rapporter.
 Dans les Universités populaires, dit-elle, les délassements artistiques sont trop imparfaits et, comme
-; moyens d'éducation, avantageusement remplacés par
-les théâtres et concerts populaires. Pour aider à la pro-
-De pagande, les fêtes n'ont aucune efficacité, les personnes
+moyens d'éducation, avantageusement remplacés par
+les théâtres et concerts populaires. Pour aider à la propagande, les fêtes n'ont aucune efficacité, les personnes
 qui y assistent ne vont pas aux conférences. En vain
 les multiplie-t-on: avec leur développement semble
 coïncider ce que l'on a appelé la « crise des Universités
-À populaires ». Au surplus, cette façon de faire des
-adeptes a quelque chose d'humiliant : …
-Hat Attirer les gens sous prétexte de distraction pour leur
+populaires ». Au surplus, cette façon de faire des
+adeptes a quelque chose d'humiliant :
+Attirer les gens sous prétexte de distraction pour leur
 faire de la morale et leur représenter entre deux couplets
-que, si on les assemble ainsi, c'est pour tàcher de les ame-;
-ner, par un chemin détourné, à s'associer à l'œuvre pour.
+que, si on les assemble ainsi, c'est pour tâcher de les amener, par un chemin détourné, à s'associer à l'œuvre pour.
 suivie, apparaît plutôt comme un subterfuge amoindrissant.
 Les individus susceptibles de fréquenter les Universités
 
@@ -2697,18 +2587,16 @@ Les individus susceptibles de fréquenter les Universités
 pour s'y rendre, et c'est avoir une bien mauvaise opinion
 .d'eux que de recourir à pareil procédé.
 La Fraternelle estime au surplus que toute réclame
-est inutile; qu'il n'y a pas d'associations aussi favorisées au point de vue publicité que les Universités popu-
-. laires et que, si l'on n'y va point, ce n'est pas par igno-
-À rance, mais par apathie. Seule une attitude hautaine et
+est inutile; qu'il n'y a pas d'associations aussi favorisées au point de vue publicité que les Universités populaires et que, si l'on n'y va point, ce n'est pas par ignorance, mais par apathie. Seule une attitude hautaine et
 sévère convient aux Universités populaires : .
 Nous ne devons pas dire que l'on s'occupe d'y passer le
 temps agréablement, qu'on y chante et même que quelquefois on y danse. Nous devons proclamer fièrement que si
-nous nous réunissons ainsi, c'est pour travailler, étudier, Ses
+nous nous réunissons ainsi, c'est pour travailler, étudier,
 discuter.
 Telle est la thèse.
 Nous estimons, — et le congrès nous dira si c'est à
 tort, — que toutes ces raisons ne sont pas solides.
-; Envisagées au point de vue éducatif, les soirées
+Envisagées au point de vue éducatif, les soirées
 musicales et littéraires sont d'une utilité que la Fraternelle ne conteste pas; en affirmant qu'on les remplacera
 avantageusement parles théâtres et concerts populaires,
 nos camarades semblent supposer tout d'abord que les
@@ -2723,9 +2611,8 @@ ce n'est point apprendre quelque chose à qui que ce soit;
 que d'indiquer l'incontestable supériorité des auditions
 gratuites, comme trop rarement il en est donné aux
 
-A séance du lundi 23 mai
 [p. 110] Français, à l'Opéra ou à l'Opéra-Comique, par rapport
-EF. aux modestes spectacles qu'une Université populaire
+aux modestes spectacles qu'une Université populaire
 peut offrir à ses amis. Les ambitions des Universités
 populaires sont moins hautes; elles n'ont jamais été de
 concurrencer aucun théâtre, aucun concert, si ce n'est
@@ -2759,8 +2646,7 @@ hésitation. Cela n'implique aucune mauvaise opinion de
 ceux que nous voulons voir venir à nous, mais nous
 aimons mieux qu'ils nous joignent par une route facile
 et gaie que par un chemin abrupt et sauvage.
-Quelle erreur enfin, cette affirmation qu'aucune asso-
-À ciation n'est, au point de vue de la réclame, plus favorisée que l'Université populaire! Est-il possible de
+Quelle erreur enfin, cette affirmation qu'aucune association n'est, au point de vue de la réclame, plus favorisée que l'Université populaire! Est-il possible de
 prétendre que les programmes inscrits à la troisième
 ou la quatrième page de certains journaux sont lus
 avec attention par d'autres que par nous-mêmes?
@@ -2784,13 +2670,13 @@ contre leur apathie, dominant la fatigue résultant de;
 séance du lundi 253 mai
 , [p. 112] leur travail de la journée, ils apporteront leur contribution d'idées à la discussion contradictoire des cause-
 : ries d'autres soirs: ils seront bien nôtres.
-Toutes ces raisons nous font affirmer qu'il faut conti4 nuer à marcher dans la voie où la plupart des Universités populaires sont entrées, et puisque les représentations sont nécessaires, qu'il faut se préoccuper de les
+Toutes ces raisons nous font affirmer qu'il faut continuer à marcher dans la voie où la plupart des Universités populaires sont entrées, et puisque les représentations sont nécessaires, qu'il faut se préoccuper de les
 améliorer et de les faciliter.
-. Une difficulté se présente peut-être, — et je vous ai
+Une difficulté se présente peut-être, — et je vous ai
 annoncé par avance son examen. Pour qu'elles
 puissent représenter en public une œuvre quelconque,
 il faut que les Universités populaires paient des droits
-aux sociétés d'auteurs. Ces droits sont très élevés pour À
+aux sociétés d'auteurs. Ces droits sont très élevés pour
 des associations dont les adhérents paient trois ou
 cinq francs par an. Sauf discussion de leur montant, ils
 sont cependant dus chaque fois que la représentation
@@ -2806,8 +2692,7 @@ un moyen d'éviter des difficultés avec certains agents
 locaux des sociétés d'auteurs, beaucoup plus farouches
 à notre endroit que ces associations elles-mêmes.;
 Mais tout cela est peut-être bien complexe et la Fédération de la Seine a estimé qu'une situation nette était
-encore préférable; à l'heure présente son avocat con- À
-seil, qui a l'honneur d'être en même temps le rapporteur
+encore préférable; à l'heure présente son avocat conseil, qui a l'honneur d'être en même temps le rapporteur
 
 [p. 113] qui présente ce travail, est en pourparlers avec les
 sociétés des auteurs dramatiques et des auteurs compositeurs et éditeurs de musique et il peut affirmer au
@@ -2815,10 +2700,9 @@ congrès que d'ici peu une solution favorable aux Universités populaires interv
 autrement si l'on considère que le secrétaire général du
 syndicat des auteurs, compositeurs et éditeurs de
 musique, Victor Meusy, est en même temps, dans ce
-congrès même, le délégué de nos camarades de Lagny. à
-- Ce petit obstacle surmonté, nos représentations réus-, à
-; siront si elles sont séduisantes. Il faut pour cela que
-leur programme plaise et que l'interprétation soit satisLe faisante.
+congrès même, le délégué de nos camarades de Lagny.
+Ce petit obstacle surmonté, nos représentations réussiront si elles sont séduisantes. Il faut pour cela que
+leur programme plaise et que l'interprétation soit satisfaisante.
 Il faut que leur programme plaise: il y a là
 une question de tact de la part des organisateurs; plusieurs
 Universités populaires se plaignent de voir chez elles
@@ -2829,7 +2713,7 @@ populaire, nous écrivent nos amis de Lyon, doit protester contre l'abaissement 
 que l'audition d'œuvres vraiment belles et simples, et
 d'un caractère élevé, tant au point de vue des paroles
 que de la musique. » On ne peut mieux dire et le but
-ainsi tracé, ce sont les organisateurs mêmes des soirées qui doivent ne pas l'oublier. a
+ainsi tracé, ce sont les organisateurs mêmes des soirées qui doivent ne pas l'oublier.
 De lexpérience des associations qui nous ont
 adressé des communications, il résulte que ce qui séduit
 le plus, ce sont les petites pièces en un ou deux actes:
@@ -2837,17 +2721,17 @@ le plus, ce sont les petites pièces en un ou deux actes:
 séance du lundi 23 mai
 [p. 114] de Courteline, de Mirbeau, de Villiers de l'Isle-Adam,
 de Meilhac et Halévy, de Pierre Veber, de Tristan Bernard; les auditions données par un professeur de
-musique ou de chant s'intéressant à notre œuvre onteu
+musique ou de chant s'intéressant à notre œuvre ont eu
 lieu dans plusieurs Universités populaires avec un très
 
 grand succès; enfin des pièces longues, classiques ou:
-modernes, lues après préparation, ont toujours été accueillies par les plus vifs et les plus sincères applaudissements de tous. Constatons à ce sujet que nos camarades n'ayant pas généralement le temps d'apprendre À
-par cœur, le procédé de la lecture préparée, usité dans À
+modernes, lues après préparation, ont toujours été accueillies par les plus vifs et les plus sincères applaudissements de tous. Constatons à ce sujet que nos camarades n'ayant pas généralement le temps d'apprendre
+par cœur, le procédé de la lecture préparée, usité dans
 beaucoup d'Universités populaires, est à la fois commode et très suffisant pour donner à nos soirées le
-relief qui leur est nécessaire. À
+relief qui leur est nécessaire.
 
 Vouloir au surplus poser des règles d'interprétation
-est superflu. Chaque Université populaire donnera des É À
+est superflu. Chaque Université populaire donnera des
 soirées qui dépendront du personnel de ses adhérents
 et des concours dont elle disposera. Beaucoup de nos
 amis de province se plaignent à ce propos de ne pas
@@ -2855,19 +2739,18 @@ trouver chez eux les assistances qu'ils souhaiteraient
 recevoir. D'autre part, nous avons des exemples d'Universités populaires, disposant de très modestes ressources et de très peu de camarades susceptibles de se
 consacrer à une œuvre de cette nature, qui sont cependant arrivées à d'excellents résultats. L'exemple de
 l'Éducation mutuelle de Laval est de nature à profiter
-à tous: malgré beaucoup de diflicultés, elle est parvenue
+à tous: malgré beaucoup de difficultés, elle est parvenue
 à avoir une chorale, une troupe de diseurs et de chanteurs, un théâtre, dont un camarade, à ses moments de
 loisir, a brossé les décors, et où, une fois tous les deux
 mois, elle donne des représentations pleines d'entrain.
 Que nos amis persistent donc; qu'ils s'organisent
 
-[p. 115] avec beaucoup de bonne volonté et un peu d'indulgence réciproque, ils arriveront au but. Nous ne pensons pas qu'ils doivent, en général, — encore qu'ils en À
+[p. 115] avec beaucoup de bonne volonté et un peu d'indulgence réciproque, ils arriveront au but. Nous ne pensons pas qu'ils doivent, en général, — encore qu'ils en
 aient formulé le vœu, — compter, quant à présent, sur
 des concours parisiens; à moins qu'il ne s'agisse d'une
 localité très proche, les frais sont si considérables que
 peu de nos camarades seraient en état de se déplacer,
-et que, de leur côté, peu d'Universités populaires vou-;
-draient débourser ce que le voyage d'une troupe entière
+et que, de leur côté, peu d'Universités populaires voudraient débourser ce que le voyage d'une troupe entière
 pourrait coûter. L'idée qui nous paraît le plus sage
 -est celle que nous propose l'Effort de Montrouge:
 « Il est impossible, — et ici, nous ne faisons que citer, —
@@ -2876,35 +2759,33 @@ unique de toutes les Universités populaires. L'éloignement des distances rendr
 avis, ce serait de faciliter aux groupes régionaux d'Universités populaires l'organisation de ces troupes régionales en fournissant un matériel circulant (décors,
 costumes, etc...) qui pourrait être prêté de groupe à
 groupe, suivant les besoins des représentations. » Il
-à faudra donc que la Fédération groupe les demandes et
+faudra donc que la Fédération groupe les demandes et
 les offres de concours, qu'elle les fasse connaître dans
-ses communications aux Universités populaires etnous;
+ses communications aux Universités populaires et nous
 ne doutons pas que le congrès n'estime tout à fait utile
 la création d'un service de cette nature. N'eût-il pour
 résultat que de faciliter le groupement de plusieurs
 Universités populaires désireuses de donner une fête,
 et prêtes à s'aider les unes les autres, son rôle serait
-justifié. L'exemple donné le 10 avril au lac Saint- à
+justifié. L'exemple donné le 10 avril au lac Saint-
 Fargeau par trois Universités populaires de la région
 parisienne, — l'Université populaire Zola, la Semaille,
 
-séance du lundi 23 mai
 [p. 116] et le Progrès Social des Lilas, — n'est pas seulement
 à retenir; il est à imiter.:
 Un tel accord sera fertile en résultats lorsque, réunies
 dans un commun désir de célébrer le souvenir d'un
 grand événement et d'un grand penseur, plusieurs Universités populaires voudront donner de grandes fêtes.
 Et c'est ici le moment de signaler un vœu qui nous
-été transmis par le Foyer du Peuple du dix-septième
+a été transmis par le Foyer du Peuple du dix-septième
 arrondissement. Nos camarades ne se contentent pas
-seulement d'applaudir au succès d'Universités popu-
-laires qui, comme celles du Mans, ont fêté les centenaires d'Hugo et d'Edgar Quinet. Ils voudraient que le
+seulement d'applaudir au succès d'Universités populaires qui, comme celles du Mans, ont fêté les centenaires d'Hugo et d'Edgar Quinet. Ils voudraient que le
 congrès prit l'initiative, en désignant une commission
 permanente de fêtes, de proposer aux autres sociétés
-? démocratiques l'élaboration d'un plan général de fêtes:
+démocratiques l'élaboration d'un plan général de fêtes:
 laïques à opposer à celles de l'Église. L'idée n'est pas À
 nouvelle: elle est de Michelet. Elle peut se résumer en
-une formule: les fêtes ont été instituées par l'Église À
+une formule: les fêtes ont été instituées par l'Église
 catholique, elles sont l'annexe d'une religion à laquelle
 le grand nombre ne croit plus; elles n'ont de raison
 d'être que par elle. « Il faut leur opposer des cérémonies
@@ -2912,7 +2793,7 @@ par lesquelles nous affirmerons notre élan vers le vrai,
 le beau, le bien. » Votre Commission, favorable en
 principe à l'adoption de cette motion, est d'avis de la
 renvoyer à l'examen de la deuxième commission du
-Résumant cette partie de notre exposé, nous proposerons au congrès, comme conclusions:
+Congrès. Résumant cette partie de notre exposé, nous proposerons au congrès, comme conclusions:
 1° d'affirmer la nécessité des fêtes et des soirées dans
 un but d'éducation et de propagande;
 2° de créer un service, commun à toutes les [p. 117] Universités populaires, chargé de s'occuper de tout ce qui peut
@@ -2920,7 +2801,7 @@ intéresser les représentations que nous prétendons
 donner, notamment en fournissant à nos amis des programmes-types des distractions artistiques et aussi
 d'étudier au point de vue pratique pour lui donner
 suite, s'il est possible, le vœu qui tend à la création
-: de troupes régionales;
+de troupes régionales;
 3° d'attribuer à ce service la charge du groupement
 des demandes et des offres de concours qu'il appartiendra à la Fédération de faire connaître aux Universités populaires intéressées;
 4 de renvoyer à votre deuxième commission, avec
@@ -2938,43 +2819,39 @@ laïques et pour la constitution desquels il serait bon
 de désigner une commission d'amis compétents.
 Le succès de nos efforts à ces divers points de vue
 sera facilité par les cours de musique, de chant et de
-déclamation qui existent dans presque toutes les Universités populaires, et dont nous n'avons ici qu'à con-;
-stater l'existence en leur souhaitant le plus de prospérité "552
+déclamation qui existent dans presque toutes les Universités populaires, et dont nous n'avons ici qu'à constater l'existence en leur souhaitant le plus de prospérité "552
 possible.
 
-Fe) séance du lundi 23 mai
-, [p. 118] Ces cours spéciaux, comme toutes ces distractions,
-! rapprochent les adhérents les uns des autres, leur permettent de mieux se connaître, de mieux s'apprécier,
+[p. 118] Ces cours spéciaux, comme toutes ces distractions,
+rapprochent les adhérents les uns des autres, leur permettent de mieux se connaître, de mieux s'apprécier,
 
-de mieux s'entr'aider. Après avoir assisté aux soirées, à
+de mieux s'entr'aider. Après avoir assisté aux soirées,
 
 aux conférences, aux cours, ils sont heureux de se
 
-trouver ensemble et d'organiser à cet effet les excur-
-é sions dont il est de notre mission de vous entretenir en À
+trouver ensemble et d'organiser à cet effet les excursions dont il est de notre mission de vous entretenir en
 peu de mots.
 La plupart de nos amis réunissent en effet leurs
-adhérents, non seulement à des banquets pleins de À
+adhérents, non seulement à des banquets pleins de
 cordialité qu'ils donnent chez eux, au siège même de
 leurs associations comme l'Université populaire du
 
-dixième, mais aussi à des réunions qui sont, en même À
-temps qu'une distraction, une occasion et un moyen de À
+dixième, mais aussi à des réunions qui sont, en même
+temps qu'une distraction, une occasion et un moyen de
 s'instruire.
-De Saint-Quentin, ils organisent une promenade à À
+De Saint-Quentin, ils organisent une promenade à
 Pierrefonds et à Chantilly où ils rencontrent leurs
-camarades du Foyer du Peuple parisien, retour de À
+camarades du Foyer du Peuple parisien, retour de
 Compiègne. Ceux de Nîmes et de Montpellier visitent
 les monuments romains, le Pont du Gard, Aiïgues-
 Mortes, etc. Ceux de Lyon, s'inspirant des commodités de leur grande cité, visitent les usines des bords
 du Rhône; d'autres fois, guidés par un sociétaire
 archéologue, ils revivent la vie du vieux Lugdunum,
-cependant qu'un autre camarade évoque le souvenir 3%
+cependant qu'un autre camarade évoque le souvenir
 des hommes célèbres qui ont illustré leur région. Ceux
 
 d'Angers organisent des promenades à travers champs
-et bois, demandant à la nature même des leçons d'his- "4
-toire naturelle. Ceux de Bruxelles reçoivent sur le
+et bois, demandant à la nature même des leçons d'histoire naturelle. Ceux de Bruxelles reçoivent sur le
 champ de bataille de Waterloo les enseignements du
 passé.
 Constatons tous ces résultats; efforçons-nous de nous
@@ -2985,7 +2862,7 @@ préparer les voyages de vacances de tous nos amis.
 IL faut de l'argent, nous dira-t-on, et l'argent manque.
 
 Le Progrès Social des Lilas nous donne peut-être la
-solution de cette difliculté; il a créé une caisse de
+solution de cette difficulté; il a créé une caisse de
 voyages qui permet aux adhérents de l'Université
 
 populaire d'économiser peu à peu, par un versement
@@ -2994,7 +2871,7 @@ nécessaires à l'excursion dont tel congrès de Belgique
 sera le but. Ce sera sans effort qu'ils auront préparé
 leur voyage, et la dépense leur pèsera d'autant moins
 que la Fédération des Universités populaires saura
-leur procurer, s'ilest nécessaire, des conditions spéciales
+leur procurer, s'il est nécessaire, des conditions spéciales
 de transports, conditions qu'avec un peu d'habileté il
 est presque toujours possible d'obtenir de la part des
 Compagnies de chemins de fer.
@@ -3009,14 +2886,13 @@ trop brèves. Sur d'innombrables questions nous avons
 cherché en vain le résultat de leur expérience. Ceci
 excusera l'imperfection de l'œuvre que nous vous présentons.
 
-[p. 120] A De même s'expliquera notre silence sur « les cercles
-bou de lecture » qu'aux termes mêmes des conditions de
+[p. 120] De même s'expliquera notre silence sur « les cercles
+de lecture » qu'aux termes mêmes des conditions de
 ce congrès, notre commission était chargée d'étudier.
 — Il ne nous en a été rien dit.
 Aussi à défaut de base de discussion votre commission s'est-elle contentée de vous présenter les vœux de
 plusieurs de ses membres, tendant
-.1° à ce que toute Université populaire s'efforce d'ob- Le
-tenir de chaque ministère pour sa bibliothèque les
+.1° à ce que toute Université populaire s'efforce d'obtenir de chaque ministère pour sa bibliothèque les
 publications officielles de la nature de celles qui sont
 publiées par l'Office du travail ou le ministère des
 finances ;
@@ -3025,7 +2901,7 @@ finances ;
 
 d'acquisitions de livres, service chargé de veiller aussi
 
-à une meilleure répartition et à un meilleur choix des À
+à une meilleure répartition et à un meilleur choix des
 ouvrages que le ministère de l'instruction publique met
 à notre disposition;
 3° à l'élaboration d'un règlement de Fédération qui
@@ -3033,11 +2909,10 @@ assure l''échange régulier de livres entre les diverses
 bibliothèques d'Universités populaires.
 GEORGES BAËR
 
-Sur la première partie: consultations médicales et juridiques, l'Université populaire du Mans indique qu'elle a À
+Sur la première partie: consultations médicales et juridiques, l'Université populaire du Mans indique qu'elle a
 
 organisé des consultations juridiques gratuites, données;
-par un premier clerc de notaire et un avocat; ces consulta- ‘hi
-tions fonctionnent très bien. 3%
+par un premier clerc de notaire et un avocat; ces consultations fonctionnent très bien.
 
 [p. 121] L'Université populaire de Lyon a de même organisé des
 consultations, mais à deux degrés: la cause est d'abord
@@ -3047,7 +2922,7 @@ consultant.
 Sur la deuxième partie: Fêtes et distractions, une longue
 discussion s'engage entre les partisans des fêtes purement
 distractives et les partisans des fêtes éducatives, sans
-. compter ceux qui sont partisans de la suppression des fêtes.
+compter ceux qui sont partisans de la suppression des fêtes.
 Le délégué de La Fraternelle développe les idées exposées
 dans son rapport et reproduites dans le rapport général:
 -les moyens dont disposent les Universités populaires lui
@@ -3055,20 +2930,20 @@ semblant insuffisants, cette Université populaire a renoncé
 à donner des fêtes, mais s'est entendue avec différentes
 sociétés musicales pour obtenir l'entrée à leurs concerts à
 des prix réduits pour les adhérents de l'Université populaire, auxquels on assure ainsi la bonne exécution des
-morceaux qu'ils entendent. te
+morceaux qu'ils entendent.
 De nombreux camarades protestent, affirmant que les
-fêtes ont produit d'excellents résultats dans de nombreuses Universités populaires et l'un d'eux fait observer À
+fêtes ont produit d'excellents résultats dans de nombreuses Universités populaires et l'un d'eux fait observer
 qu'il a assisté, à La Fraternelle même, à des fêtes très bien
 réussies.
 Il est midi. Le Congrès suspend ses travaux et un
 grand nombre de camarades se dirigent vers le restaurant, où un banquet simple et substantiel a été préparé.
-Sous l'amicale présidence de Gabriel Séailles, 65 con__ vives causent joyeusement et échangent leurs impressions
+Sous l'amicale présidence de Gabriel Séailles, 65 convives causent joyeusement et échangent leurs impressions
 sur les discussions précédentes. Au dessert, le camarade;
 Maurice Bouchor, avec sa bonne grâce habituelle, nous
 dit la Chanson du Tisserand et la Syndicale, sur l'air si
 frais et si populaire de la Carmagnole que tous reprennent au refrain.
 
-[p. 122] La séance est ouverte à deux heures et demie.
+[p. 122] (après-midi) La séance est ouverte à deux heures et demie.
 On reprend la discussion du matin sur l'utilité ou
 l'inutilité des fêtes et représentations théâtrales.
 ; Rouen dit qu'il n'y a qu'un moyen de faire comprendre
@@ -3077,15 +2952,15 @@ Maurice Bouchor développe par quel choix méthodique
 des œuvres littéraires ou musicales, on pourrait intéresser
 ceux dont l'éducation esthétique est à faire. Il est possible,
 et même facile, dans les Universités populaires, par des
-explications données avec chaque morceau ou pièce, deles
-À rendre plus compréhensibles pour le public que ne le ferait A
-À une représentation réelle. La lecture de pièces à plusieurs
-. voix peut donner de meilleurs résultats que des représentations de pièces organisées avec des moyens insuflisants.
+explications données avec chaque morceau ou pièce, de les
+rendre plus compréhensibles pour le public que ne le ferait
+une représentation réelle. La lecture de pièces à plusieurs
+voix peut donner de meilleurs résultats que des représentations de pièces organisées avec des moyens insuflisants.
 Quant à la musique, on trouve, en s'en donnant la peine, des
-{4 morceaux simples et intelligibles à tous, même dans les
+morceaux simples et intelligibles à tous, même dans les
 œuvres des musiciens passant pour les plus difficiles à
 comprendre. Ce n'est que progressivement qu'on peut
-former l'oreille et le goût. El.
+former l'oreille et le goût.
 
 [p. 123] On passe ensuite à la lecture du rapport de la
 cinquième commission.
@@ -3117,18 +2992,17 @@ Deux-Sèvres qui vient de se fonder.:
 Le Mans, favorable au principe d'une Fédération
 Nationale, croit que l'organisation des fédérations
 
-séance du lundi 23 mai
-[p. 124] régionales doit précéder la création de l'organisme En
+[p. 124] régionales doit précéder la création de l'organisme
 central.
 Nous répondons: faut-il donc attendre que toutes
-“Me les régions soient pourvues d'un assez grand nombre A
+les régions soient pourvues d'un assez grand nombre
 d'Universités populaires organisées en fédérations
-régionales ? ;
+régionales ?
 N'est-il pas vrai plutôt que les Universités populaires
-: isolées tireraient de grands avantages de leurs rapports
+isolées tireraient de grands avantages de leurs rapports
 avec la Fédération Nationale qui pourrait, par des
-moyens divers, faciliter leur développement et leur à
-permettre d'étendre leur zone d'influence, donner Ne.
+moyens divers, faciliter leur développement et leur
+permettre d'étendre leur zone d'influence, donner
 naissance à d'autres groupes élargissant de plus en plus
 le cercle de leur action?
 Montreuil souscrit à une action plus générale, à
@@ -3139,16 +3013,16 @@ seule, rejette la création d'une fédération nationale. A
 Les rapports des Universités populaires entre elles sont
 peu étendus; on peut même dire qu'en dehors de la Fédération, lien purement administratif, elles n'en ont vraiment
 aucun. Cet état de choses est peut-être regrettable, mais
-4 nous ne voyons pas, pour le moment, comment on pourrait
+nous ne voyons pas, pour le moment, comment on pourrait
 y remédier, avec la distribution actuelle. Quant aux
 rapports avec les Universités populaires départementales,
-ils sont encore plus problématiques. Une Fédération Nationale peut-elle obvier à cet inconvénient? Pas à notre avis, À
+ils sont encore plus problématiques. Une Fédération Nationale peut-elle obvier à cet inconvénient? Pas à notre avis,
 surtout si nous nous basons sur les résultats obtenus à
 Paris, où les Universités populaires ont pourtant infiniment
-: plus de facilités de rapprochement. La création d'une ‘hi!
+plus de facilités de rapprochement. La création d'une
 Fédération Nationale n'apparaît pas du reste comme une
 nécessité; rien n'en fait sentir le besoin et rien n'en
-demande la formation. A notre avis, cette nouvelle [p. 125] institution présenterait plutôt des:nconvénients que des avantages. Cet organisme nouveau serait un vaste trompe-l'œil,
+demande la formation. A notre avis, cette nouvelle [p. 125] institution présenterait plutôt des inconvénients que des avantages. Cet organisme nouveau serait un vaste trompe-l'œil,
 faisant croire à un développement des Universités
 populaires non en rapport avec leur situation véritable, si
 modeste. En outre, si une telle fondation s'imposait, il
@@ -3172,7 +3046,7 @@ il nous semble qu'il est du devoir des plus importantes
 d'aider, par tous les moyens, celles qui sont moins
 prospères. N'est-il pas logique que ce soient les plus
 indispensables, celles qui vivent dans les milieux les
-plus déshérités, qui scient par cela même les plus
+plus déshérités, qui soient par cela même les plus
 pauvres et n'est-ce pas notre devoir de grouper toutes
 nos forces, de coordonner tous nos efforts pour aider au
 développement de ces centres éducateurs, si utiles et si
@@ -3180,32 +3054,28 @@ bienfaisants? Ne sont-ce pas ceux qui ont déjà conquis:
 une partie de leur affranchissement qui doivent aider
 leurs frères à s'affranchir à leur tour?
 
-séance du lundi 23 mai ARE
-158) [p. 126] Nous sommes heureux de constater qu'en cela nous
-sommes d'accord avec la majorité et nous citons, à “1
-. l'appui, un extrait du rapport de l'Effort de Montrouge,
-reflétant fort bien les avis épars dans les autres rap-.
-ports :
+[p. 126] Nous sommes heureux de constater qu'en cela nous
+sommes d'accord avec la majorité et nous citons, à
+l'appui, un extrait du rapport de l'Effort de Montrouge,
+reflétant fort bien les avis épars dans les autres rapports :
 L'œuvre des Fédérations doit être une œuvre d'adjuvance, comme on disait autrefois, et non une œuvre de
-direction. Si les Universités populaires se pénètrent bien "1
+direction. Si les Universités populaires se pénètrent bien
 de ce principe, elles estimeront qu'il importe en effet que
-; des fédérations départementales et régionales soient fon-
+des fédérations départementales et régionales soient fondées
 Paris et sa banlieue ont leur Fédération; nous ignorons
 s'il en existe en province, mais nous serions fort étonnés
-si, dans un bref délai, il ne s'en fondait pas. L'esprit de À
-solidarité, de mutualité et de sympathie réciproque que A
-développe l'Université populaire, tend de plus en plus à 4)
-élargir son cercle, et de cette tendance naîtra bientôt sürement le besoin de fédérer les Universités populaires voisines.
-Outre la raison de sentiment, la raison d'intérêt impose à
+si, dans un bref délai, il ne s'en fondait pas. L'esprit de
+solidarité, de mutualité et de sympathie réciproque que
+développe l'Université populaire, tend de plus en plus à
+élargir son cercle, et de cette tendance naîtra bientôt sûrement le besoin de fédérer les Universités populaires voisines.
+Outre la raison de sentiment, la raison d'intérêt impose
 cette tactique. Les fédérations, soit départementales, soit
-régionales, peuvent rendre d'importants services aux Uni-
-versités populaires. C'est ainsi qu'elles devraient servir de à
+régionales, peuvent rendre d'importants services aux Universités populaires. C'est ainsi qu'elles devraient servir de
 lien entre les Universités populaires pour leur facilite
 nombre de tâches, leur éviter nombre de frais. N'est-ce pas à
-elles qu'incombe, par exemple, la centralisation des rensei- si
-gnements utiles tels que: offres de conférences, de cours,
+elles qu'incombe, par exemple, la centralisation des renseignements utiles tels que: offres de conférences, de cours,
 À etc. N'est-il pas tout indiqué qu'elles réunissent une
-à bibliothèque centrale et organisent des prêts de livres aux
+bibliothèque centrale et organisent des prêts de livres aux
 diverses Universités populaires qui, individuellement,
 n'ont pas les moyens d'avoir un assortiment de livres
 important? Elles pourraient à cette intention insister
@@ -3221,51 +3091,46 @@ les Universités populaires adhérentes.Disposant de moyens
 plus étendus qu'une Université populaire individuellement,
 ces fêtes pourraient avoir un plus grand retentissement et
 contribuer ainsi à faire connaître l'œuvre des Universités
-populaires et leur amener des adhésions nouvelles; ajou-
-
-ù tons que, pour faciliter l'échange des renseignements, il
+populaires et leur amener des adhésions nouvelles; ajoutons que, pour faciliter l'échange des renseignements, il
 serait peut-être utile de créer un Bulletin des Universités
 populaires. Quant à l'organisation d'une Fédération nationale, nous la croyons utile pour achever de relier entre
 elles les diverses Universités populaires et Fédérations d''Universités populaires de France; après elle, peut-être
-aura-t-il lieu d'examiner l'organisation d'une Fédération
-internationale. :
+y aura-t-il lieu d'examiner l'organisation d'une Fédération
+internationale.
 
 Le rapporteur ajoute que, dès le début, il serait
 important de créer à la Fédération nationale une
 mutualité des Universités populaires de France, destinée à aider les Universités populaires naissantes et
-soutenir celles qui sont en péril; les cotisations qui;
+à soutenir celles qui sont en péril; les cotisations qui;
 seraient versées dans cette intention pourraient être
 calculées en vertu du principe de « chacun selon ses
-forces et d'après le nombre d'adhérents.
-La commission, unanime sur l'utilité des groupe- À
-ments fédératifs, a résumé à grands traits les avantages qu'ils peuvent offrir:
+forces », et d'après le nombre d'adhérents.
+La commission, unanime sur l'utilité des groupements fédératifs, a résumé à grands traits les avantages qu'ils peuvent offrir:
 FÉDÉRÉES OU NON
 Visites de l'une à l'autre, de localité à localité. —
-Voyages, excursions en commun. — Groupement de plu-.
-sieurs Universités populaires pour les grandes conférences, telles que celles du docteur Poirrier sur la téléséance du lundi 23 mai
-[p. 128] graphie sans fil, qui nécessite un matériel d'expéri-:
-NEA mentation.
+Voyages, excursions en commun. — Groupement de plusieurs Universités populaires pour les grandes conférences, telles que celles du docteur Poirrier sur la téléséance du lundi 23 mai
+[p. 128] graphie sans fil, qui nécessite un matériel d'expérimentation.
 Groupement et répartition des conférences. — Entente
-avec les conférenciers. — Matériel roulant pour projections. — Collections de vues. — Bibliothèque circulante, échange de livres. — Organisation de tournées à
+avec les conférenciers. — Matériel roulant pour projections. — Collections de vues. — Bibliothèque circulante, échange de livres. — Organisation de tournées
 de représentations littéraires et théâtrales, etc.
 Avantages pécuniaires résultant des économies réalisées sur les impressions, telles que cartes d'adhérents,
 statuts, programmes, etc.., les achats de livres, maté- « riel, reliure, rabais obtenus en raison de la quantité, et
 tout ce que l'expérience journalière peut suggérer.
 La Fédération nationale serait surtout une grande;
 force morale vis-à-vis des pouvoirs publics; agissant.
-au nom d'un certain nombre de collectivités, elle aurait +22
-plus de poids pour obtenir des subventions, des locaux, LL:
+au nom d'un certain nombre de collectivités, elle aurait
+plus de poids pour obtenir des subventions, des locaux,
 des livres, du matériel, tout ce qui dépend des services
 administratifs.
 Elle aurait la gérance du fonds de réserve créé
-: d'après le vœu du Foyer du Peuple, vœu déposé à la À
+d'après le vœu du Foyer du Peuple, vœu déposé à la
 première commission.
-à Elle offrirait les mêmes avantages d'économie que les
+Elle offrirait les mêmes avantages d'économie que les
 Fédérations régionales et pour les mêmes motifs. Elle
 pourrait créer des séries de clichés pour projections/
-de vues pour lanternes magiques à l'usage des Univer- De
+de vues pour lanternes magiques à l'usage des [p. 129] Univer-
 
-[p. 129] sités populaires enfantines. Chargée de centraliser.
+sités populaires enfantines. Chargée de centraliser.
 tous les renseignements concernant les Universités
 populaires, elle publierait un bulletin les informant de
 tout ce qui peut les intéresser, organiserait à certaines
@@ -3276,7 +3141,7 @@ toutes les Universités populaires et les personnes qui
 s'y intéressent, les conférenciers, etc.
 Enfin, elle créerait une bibliothèque sur le plan
 
-- suivant :
+suivant :
 
 1° Une bibliothèque documentaire, composée d'ouvrages spéciaux à consulter sur place au local de la
 Fédération ou qui pourront être prêtés pour un temps
@@ -3301,28 +3166,26 @@ volumes dans n'importe quelle Université populaire en
 échange d'un autre volume portant la même estampille.
 
 La cinquième commission conclut donc à la création,:
-par le congrès, de la Fédération Nationale des Univer-
+par le congrès, de la Fédération Nationale des [p. 130] Univer-
 
-LEA séance du lundi 23 mai
-[p. 130] sités populaires, persuadée qu'elle est appelée à rendre
-de grands services à la cause de l'émancipation intel
-lectuelle du peuple.
-La cinquième commission adresse son salut fraternel À
-; à ses nouveaux collègues et forme des vœux pour la
-1 pleine réussite du congrès.
+sités populaires, persuadée qu'elle est appelée à rendre
+de grands services à la cause de l'émancipation intellectuelle du peuple.
+La cinquième commission adresse son salut fraternel
+à ses nouveaux collègues et forme des vœux pour la
+pleine réussite du congrès.
 MARIE WATHIER
-Le comité de Limoges, fondateur de cinq sections ou Si
+Le comité de Limoges, fondateur de cinq sections ou
 Universités populaires, sur le point d'en créer d'autres
-dans les petites villes du département, pose la question à
+dans les petites villes du département, pose la question
 suivante :
-En dehors de ces fédérations, croyez-vous que notre “4
+En dehors de ces fédérations, croyez-vous que notre
 affiliation aux Jeunesses laïques n'aurait pas de précieux
 résultats ?
 Notre but n'a-t-il pas en effet quelque analogie? Comme
-nous, ne rêvent-elles pas une humanité meilleure? Ne “4
+nous, ne rêvent-elles pas une humanité meilleure? Ne
 cherchent-elles pas à faire disparaître la mentalité qu'ont
 créée l'atavisme et l'éducation religieuse? Ne poursuiventelles pas l'instauration de la société future? Si nos deux
-actions ne doivent pas se confondre, ne croyez-vous pas ne
+actions ne doivent pas se confondre, ne croyez-vous pas
 qu'elles doivent être parallèles
 Nous sommes autorisés par la Fédération des Jeunesses
 laïques à vous informer que chaque fois qu'un de ses
@@ -3330,29 +3193,28 @@ membres partira de Paris pour une tournée de conférences,
 le citoyen Antarieu, secrétaire, en informera la Fédération
 des Universités populaires, qui préviendra celles de la
 région, afin qu'elles puissent, si elles le désirent, s'entendre
-À avec lui pour l'organisation d'une conférence sous leurs "1
+avec lui pour l'organisation d'une conférence sous leurs
 auspices.
 Ayant à peu près les mêmes parrains que les Universités
-populaires, les Jeunesses laïques ne recherchent pas dans … à
+populaires, les Jeunesses laïques ne recherchent pas dans
 leurs rapports avec elles l'appoint d'une cotisation fort
 
 [p. 131] minime en soi; elles recherchent l'entente et l'appui moral
 que doivent se prêter les organisations qui poursuivent le
 même but: l'émancipation intellectuelle et économique
-: des travailleurs.
+des travailleurs.
 
-Bayonne donne le compte rendu d'une organisation de;
+DISCUSSION Bayonne donne le compte rendu d'une organisation de;
 Fédération régionale. Dans le sud-ouest, l'Université populaire de Tarbes a aidé d'autres Universités populaires à se
 
-- créer dans les environs; la Fédération comprend Tarbes,
-Bayonne, Biarritz, Agen, Toulouse. On a pu ainsi organiser LE:
+créer dans les environs; la Fédération comprend Tarbes,
+Bayonne, Biarritz, Agen, Toulouse. On a pu ainsi organiser
 des circulations de livres, échanger des conférenciers, créer
-un Bulletin des Universités populaires de la région, etc. à
-(Dans le nord-est, Bar-le-Duc a fait œuvre de même genre.) de
-Pourtant il conclut que la création d'une Fédération natio- si
-nale n'est pas mûre, mais qu'on pourrait nommer une pos
+un Bulletin des Universités populaires de la région, etc.
+(Dans le nord-est, Bar-le-Duc a fait œuvre de même genre.)
+Pourtant il conclut que la création d'une Fédération nationale n'est pas mûre, mais qu'on pourrait nommer une
 commission préparatoire chargée d'étudier la question afin
-qu'au prochain Congrès annuel la décision püt être prise. KL?
+qu'au prochain Congrès annuel la décision put être prise.
 
 Sur cette création d'une Fédération nationale divers avis
 pour et contre sont émis; quelques camarades semblent
@@ -3373,31 +3235,29 @@ projet général et des statuts; ce premier travail sera imprimé et envoyé à 
 
 France avec un questionnaire. Au retour de ce questionnaire
 
-séance du lundi 23 mai He:
-: [p. 132] le projet sera modifié selon les vues des Universités popu
-: laires et leur sera retourné avec un second questionnaire.
+[p. 132] le projet sera modifié selon les vues des Universités populaires et leur sera retourné avec un second questionnaire.
 Cette même méthode sera employée une troisième fois si Ni
 : cela est nécessaire. De cette façon on arrivera à éliminer les
 points pouvant donner lieu à des malentendus et à bien
 préciser ceux sur lesquels tous peuvent être d'accord. Ce
 mode de discussion par écrit, un peu long il est vrai, a le
-se grand avantage d'être beaucoup plus net, plus méthodique à
+grand avantage d'être beaucoup plus net, plus méthodique
 et moins décousu que la discussion verbale.
-. Le prochain Congrès aura donc ainsi fait une bonne
+Le prochain Congrès aura donc ainsi fait une bonne
 partie de sa besogne par avance et n'aura que fort peu à
 discuter sur cette importante question. Si même il y a d'ici
 le prochain Congrès accord suffisant entre les Universités
 intéressées, leur adhésion pourrait se faire par correspondance, et le Congrès de 1905 serait alors ouvert par la
 Fédération nationale elle-même réellement constituée.
-; L'assemblée décide que le prochain Congrès aura lieu
+L'assemblée décide que le prochain Congrès aura lieu
 à Paris. La date est fixée à Pâques, 23 avril 1905.
 Le texte suivant est adopté à mains levées par tous les
 délégués présents, sauf un
-Le Congrès charge le bureau de la Fédération parisienne il
+Le Congrès charge le bureau de la Fédération parisienne
 de préparer la constitution de la Fédération nationale des
 Universités populaires dans le plus bref délai et d'en proposer la fondation au prochain Congrès qui aura lieu le ne
 avril 1905, à Paris.
-On passe ensuite à l'examen des vœux. À
+On passe ensuite à l'examen des vœux.
 Étant bien entendu que ces vœux, même s'ils sont:
 adoptés à une grande majorité, ne sauraient eng'ag'er
 
@@ -3406,12 +3266,12 @@ admettraient pas la teneur, plusieurs camarades proposent soit que l'on supprime
 
 vote pas sur leur texte.
 
-Après discussion, l'assemblée décide que les vœux qui ES
+Après discussion, l'assemblée décide que les vœux qui
 seront acceptés ne seront pas l'expression des volontés da.
 
 2 des Universités populaires présentes, tendant à créer:
 obligation pour la totalité des Universités populaires,
-mais seulement des proposilions, qui seront annexées LA
+mais seulement des propositions, qui seront annexées LA
 
 la suite des travaux du Congrès lors de l'impression de
 ceux-ci.
@@ -3422,38 +3282,31 @@ conditions : s'à
 
 Le Congrès invite les Universités populaires à faire leur
 
-déclaration, conformément à la loi de 1901 sur les asso- AE.
-
-ciations, afin de pouvoir jouir de la capacité juridique et Re.
-de ne pas se voir dénier la propriété de leur matériel et #3
+déclaration, conformément à la loi de 1901 sur les associations, afin de pouvoir jouir de la capacité juridique et
+de ne pas se voir dénier la propriété de leur matériel et
 mobilier.
 
-Le Congrès est d'avis de conseiller aux Universités popu- -
-laires de se rendre dans les Bourses du Travail faire des ce
-conférences sur le but des Universités populaires et d'orga-
-
-; niser dans le sein des Universités populaires de nombreuses;
+II Le Congrès est d'avis de conseiller aux Universités populaires de se rendre dans les Bourses du Travail faire des
+conférences sur le but des Universités populaires et d'organiser dans le sein des Universités populaires de nombreuses;
 
 conférences sur des questions économiques faites par des;
 
 militants des syndicats corporatifs.
 
-Attendu que les Universités populaires n'ont d'intérêt que
+III Le Congrès: Attendu que les Universités populaires n'ont d'intérêt que
 si elles contribuent à l'œuvre de justice et de progrès social;
 
-14 séance du lundi 23 mai;
 [p. 134] Attendu qu'elles ne peuvent vivre que par la confiance
 des ouvriers ou employés, ainsi que l'expérience l'a prouvé;
-ï Souhaite que les Universités populaires soient de plus en
+Souhaite que les Universités populaires soient de plus en
 plus les émanations de la classe ouvrière; que leur administration soit confiée, dans la mesure la plus large, aux
 représentants des institutions ouvrières: Bourses du Travail, Syndicats, ou Coopératives;?
 a Souhaite que les Congrès syndicaux et coopératifs
 mettent à leur ordre du jour la question des Universités
 populaires.
-Le Congrès des Universités populaires exprime sa sym- A
-pathie en faveur de la campagne antialcoolique. À
+Le Congrès des Universités populaires exprime sa sympathie en faveur de la campagne antialcoolique.
 Le Congrès émet le vœu que les Universités populaires
-ayant des buvettes n'y admettent aucune boisson aleoolique distillée.
+ayant des buvettes n'y admettent aucune boisson alcoolique distillée.
 Considérant que la femme, — cette éternelle esclave, —
 n'est pas toujours émancipée et se trouve par suite adversaire des organisations démocratiques, croyant que celles-ci
 ne sont pas favorables à ses intérêts;
@@ -3473,18 +3326,18 @@ l'auditoire.
 soit instituée.
 VIII
 Au moment où le conflit russo-japonais multiplie, en
-- Extrême-Orient, les souffrances, les massacres et les calamités de toutes sortes;
+Extrême-Orient, les souffrances, les massacres et les calamités de toutes sortes;
 Le Congrès des Universités populaires, réuni à Paris,
 proteste une fois de plus contre les horreurs de la guerre,
-. et émet le vœu que dans les prochaines conférences données
+et émet le vœu que dans les prochaines conférences données
 dans les Universités populaires on développe le plus
 souvent possible cette belle et utile maxime: « Si tu veux la:
-paix, prépare la paix qui peut seule conduire à l'établissement des Etats-Unis du monde.
+paix, prépare la paix », qui peut seule conduire à l'établissement des Etats-Unis du monde.
 Comme corollaire du vœu précédent, un camarade propose que l'on vulgarise le plus possible la bonne et saine
 Histoire de France du camarade Gustave Hervé.
 Le congrès des Universités Populaires émet un vœu en;
 faveur de la séparation des Églises et de l'Etat.;
-Sont renvoyés pour examen jusqu''après la fondation à
+Sont renvoyés pour examen jusqu''après la fondation
 de la Fédération Nationale des Universités populaires,
 les vœux suivants, demandant
 — La création d'une commission permanente des fêtes
@@ -3493,18 +3346,17 @@ L'adoption de fêtes éducatives
 — Qu'il soit établi une liste des pièces de théâtre susceptibles d'être jouées dans les Universités populaires; à
 
 séance du lundi 23 mai SE ENTER
-[p. 136] — L'étude d'une caisse centrale de subventions; ‘ft À
+[p. 136] — L'étude d'une caisse centrale de subventions;
 — Qué le prochain Congrès étudie l'organisation et le:
-fonctionnement des Universités populaires dans les cam- à
-pagnes.
-Une communication est faite relativement aux Jeunesses laïques dont a parlé le rapport de la cinquième: 4]
+fonctionnement des Universités populaires dans les campagnes.
+Une communication est faite relativement aux Jeunesses laïques dont a parlé le rapport de la cinquième:
 commission; une autre communication est relative à il
-l'envoi de délégués à l'Exposition de Saint-Louis, et un à
+l'envoi de délégués à l'Exposition de Saint-Louis, et un
 appel en ce sens est adressé aux Universités populaires
 des départements.;
 Avant de clore le congrès, Maurice Bouchor, qui a
 présidé la deuxième partie de cette séance, remercie les.
-congressistes de leur assiduité au travail et adresse un À
+congressistes de leur assiduité au travail et adresse un
 souvenir ému à la mémoire d'Emile Duclaux, qui fut un
 ami sincère et dévoué de l'éducation populaire.
 Le Congrès est clos à six heures et quart.:
@@ -3512,7 +3364,7 @@ Le Congrès est clos à six heures et quart.:
 [p. 137] FÊTE DE CLOTURE
 
 [p. 139] La fête de clôture du Congrès a eu lieu le lundi
-Ê soir 23 mai, à 8 heures et demie, au Nouveau-Théâtre,
+soir 23 mai, à 8 heures et demie, au Nouveau-Théâtre,
 
 . 15, rue Blanche. Le programme comportait une représentation de Liberté, drame en 3 parties avec prologue
 et intermèdes de Maurice Pottecher, musique de Lucien
@@ -3521,44 +3373,39 @@ La distribution était la suivante: CRT
 Représentant:
 Toussaint, drapier.
 
-Hommes et Femmes du Peuple, Soldats, etc. ni
+Hommes et Femmes du Peuple, Soldats, etc.
 Prologue et intermèdes:
-Récitants, solistes et chœurs par les camarades des Uni-
-versités populaires.
+Récitants, solistes et chœurs par les camarades des Universités populaires.
 
 [p. 140] Après une allocution de Paul Kastor, secrétaire de
 la Fédération des Universités populaires de Paris et
-de la Banlieue, qui avait organisé la représentation, DE
+de la Banlieue, qui avait organisé la représentation,
 Maurice Kahn fit la causerie d'introduction suivante:
 Mesdames,
 Messieurs,
 Camarades,
 La fête qui nous réunit ce soir a été organisée à l'occasion du premier congrès des Universités populaires de
 France, par la Fédération des Universités populaires de
-Paris et de la banlieue. …
-La pièce que vous allez entendre, — et dont, rassurezvous, je ne retarderai pas bien longtemps la représenta-;
-tion, — appartient au répertoire du Théâtre du Peuple de;
+Paris et de la banlieue.
+La pièce que vous allez entendre, — et dont, rassurezvous, je ne retarderai pas bien longtemps la représentation, — appartient au répertoire du Théâtre du Peuple de;
 Bussang.
 Un certain hasard, sans doute, n'est pas étranger à cette
 rencontre, si l'on appelle hasard le rapprochement involontaire d'hommes attelés à des besognes différentes et qui,
 sans avoir décidé la constitution d'un Comité, mais, au
 contraire, dans une action tout à fait libre et individuelle,
 ont mis en commun, momentanément, leurs efforts, pour.
-une tâche déterminée, chacun, d'ailleurs, conservant, même En
+une tâche déterminée, chacun, d'ailleurs, conservant, même
 dans cette circonstance, ses préoccupations particulières, et
 se consacrant à l'œuvre commune pour des motifs, avec:
 des sentiments différents.
 Mais le rapprochement, fortuit, de deux éléments aussi
 distincts que les Universités populaires d'une part, et le
-Théâtre du Peuple de Bussang d'autre part, un tel rap-,
-prochement peut avoir des conséquences, nullement pré-,,
+Théâtre du Peuple de Bussang d'autre part, un tel rapprochement peut avoir des conséquences, nullement pré-,,
 méditées, peut-être même inaperçues de ceux qui s'y sont Le
-4 employés. L'une de ces conséquences sera peut-être de "3
-rapprocher d'une façon plus étroite les Universités popu-.
-laires et le Théâtre du Peuple: tous n'auraient qu'à y LA
-gagner. Et les récentes représentations de Liberté données À
-en province, par le Théâtre du Peuple, ont permis de con- ne:
-stater les heureux effets de cet accord: en certaines villes
+4 employés. L'une de ces conséquences sera peut-être de
+rapprocher d'une façon plus étroite les Universités populaires et le Théâtre du Peuple: tous n'auraient qu'à y
+gagner. Et les récentes représentations de Liberté données
+en province, par le Théâtre du Peuple, ont permis de constater les heureux effets de cet accord: en certaines villes
 
 [p. 141] le Théâtre du Peuple a aidé l'Université populaire à grouper des auditoires de 2.000 personnes; — et, d'autre part,
 l'Université populaire a fourni au Théâtre du Peuple
@@ -3569,17 +3416,15 @@ et très satisfaisant, — qui a été obtenu cette année.,
 ; Je voudrais, — dans cette très rapide causerie, — vous
 montrer, en quelques mots, combien, à mon sens, ces
 conséquences sont heureuses, et combien le hasard, qu'on
-dit souvent aveugle, a fail preuve cette fois de clairvoyance;
+dit souvent aveugle, a fait preuve cette fois de clairvoyance;
 . et de sagesse,
 Les Universités populaires vous sont assez connues, et
-ceux d'entre vous qui ont assisité au congrès ne me par-: MER
-donneraient pas d'apporter ici, après les conversations qui:
+ceux d'entre vous qui ont assisté au congrès ne me pardonneraient pas d'apporter ici, après les conversations qui:
 ont été échangées pendant deux journées, une définition
 des Universités populaires ou des vues personnelles sur
 leur objet, leur fonctionnement, leurs tendances. Il convient cependant de rappeler à ceux de nos camarades qui
 n'ont pas assisté au congrès, — et c'est la grande majorité;
-de cette salle, — que l'Université populaire est une asso-;
-ciation pour l'étude, destinée dans la pensée de ses:
+de cette salle, — que l'Université populaire est une association pour l'étude, destinée dans la pensée de ses:
 membres à affranchir l'individu de ses préjugés moraux,
 de ses servitudes intellectuelles, concurremment avec les
 organisations corporatives, et d'un ordre plus spécial, et
@@ -3591,11 +3436,11 @@ la tendance générale qui s'est dégagée du congrès.
 Les Universités populaires sont donc, avec leurs moyens
 propres, dans le détail desquels je n'ai pas à entrer, des
 écoles de liberté.
-Le Théâtre du Peuple, tel que l'a conçu M. Maurice Pot-
+Le Théâtre du Peuple, tel que l'a conçu M. Maurice [p. 142] Pot-
 
-[p. 142] à techer et tel qu'il l'a réalisé à Bussang, atteint, avec des
+techer et tel qu'il l'a réalisé à Bussang, atteint, avec des
 moyens différents, un but absolument analogue.
-: Le Théâtre du Peuple de Bussang fut fondé, en 1895, par;
+Le Théâtre du Peuple de Bussang fut fondé, en 1895, par;
 
 Maurice Pottecher et une équipe de collaborateurs anonymes.
 
@@ -3603,31 +3448,30 @@ Il est construit en plein air, sur le penchant d'une prairie
 souriante, adossée à une colline. La salle est d'un carac- »
 tère rustique: toute en bois; bancs de bois, analogues à
 
-. ceux qu'on rencontre dans les promenades et en forêt; un
+ceux qu'on rencontre dans les promenades et en forêt; un
 coin de ciel sur la tête; par endroits, un morceau de verdure qui danse sous la brise; de toutes paris les parfums
 de la campagne environnante.
 La scène est en bois; elle est vaste et agencée comme
 celle d'un vrai théâtre; on y a pu jouer, en 1902, le Macbeth de Shakespeare, beaucoup mieux qu'à l'Odéon. On y
-avait un avantage unique, dont Maurice Pottecher a plusieurs fois tiré un excellent parti: le décor naturel dela
+avait un avantage unique, dont Maurice Pottecher a plusieurs fois tiré un excellent parti: le décor naturel de la
 prairie servait de toile de fond. Lorsqu'au cinquième acte,
 le rideau s'ouvrait sur la forêt de Dunsinane, c'était sous
 de vrais arbres et sous du vrai feuillage que se dissimulaient
-vie pénétrait par cette ouverture et donnait au spectacle
+les soldats de Malcolm. De la lumière, de la vérité, de la vie pénétrait par cette ouverture et donnait au spectacle
 un magnifique accent de sincérité.
 Le public du théâtre de Bussang est très particulier: ce
-sont bussenets et bussenettes, habitants des villages voi- il
-sins, touristes en villégiature à Bussang et dans les autres
+sont bussenets et bussenettes, habitants des villages voisins, touristes en villégiature à Bussang et dans les autres
 stations des Vosges: on vient même de fort loin et un
 train spécial amène chaque année des spectateurs, de
 Le spectacle enfin est hautement éducatif. L'auteur ma
-aucune prétention à « moraliser ». On lui a attribué ces in- il
-tentions moralisatrices, et, à la vérité, la première de ses À
+aucune prétention à « moraliser ». On lui a attribué ces intentions moralisatrices, et, à la vérité, la première de ses
 pièces prétait à la confusion, Elle était intitulée Le Diable à
-marchand de goutte, et peignait les ravages de l'alcool à
+marchand de goutte, et peignait les ravages de l'alcool
 dans une petite ville. On voulut y voir une propagande
-antialcoolique. Et pourtant l'auteur s'était borné à repré- À
-senter sous les traits du diable les empoisonneurs publics:
+antialcoolique. Et pourtant l'auteur s'était borné à représenter sous les traits du diable les empoisonneurs publics:
 dont les noms sont bien connus.
+
+En affirmant qu'il n'y a, dans le théâtre dé Maurice
 
 [p. 143] Pottecher, aucune intention de moraliser, je n'exprime
 point mon idée personnelle et je ne fais que répéter ce que
@@ -3638,14 +3482,14 @@ Ce qui donne au théâtre de Maurice Pottecher sa valeur
 Les dix pièces représentées sur la scène de Bussang
 depuis 1895 appartiennent en effet aux genres les plus;
 divers; il se trouve dans ce répertoire: un drame rustique:
-(l'Héritage}, une comédie villageoise /C'est le Vent un a
+(l'Héritage}, une comédie villageoise /C'est le Vent un
 drame historique /Liberté), un drame légendaire /Morte-
 : ville}, une féerie /Chacun cherche son trésor), une farce QUE
 VÉcu d'argent), et même une tragédie /Macbeth}.
-C'est principalement, me semble-t-il, ce qui fait du
+C'est là principalement, me semble-t-il, ce qui fait du
 Théâtre du Peuple une école de liberté. La variété de ce
 répertoire oblige le public à passer par des émotions:
-diverses; la sensibilité du spectateur s'y enrichit d'année 1 il
+diverses; la sensibilité du spectateur s'y enrichit d'année
 en année, — sans que jamais soient flattées ses passions,
 sans que jamais l'auteur ait fait sa pièce en vue d'un
 public déterminé, sans que jamais la manière soit de parti-
@@ -3665,49 +3509,45 @@ divers s'intéressent également à l'œuvre représentée, sym-;
 
 [p. 144] aux sentiments exprimés, — « fraternisent au
 
-12 théâtre comme dit Michelet. — Et lorsqu'ils ne poussent
-pas jusque-là teur sympathie, lorsqu'ils ne vont pas jusqu'à
+théâtre », comme dit Michelet. — Et lorsqu'ils ne poussent
+pas jusque-là leur sympathie, lorsqu'ils ne vont pas jusqu'à
 fraterniser, — ce qui à mon sens n'est pas nécessaire et dans
-A à certains cas même serait regrettable, — à tout le moins
+certains cas même serait regrettable, — à tout le moins
 écoutent-ils avec intérêt l'expression de sentiments quine
-ee" sont pasles leurs, mais dont il leur est impossible dene pas
+sont pas les leurs, mais dont il leur est impossible de ne pas
 reconnaître la vérité. Ce n'est plus alors la fraternité qui
 est suscitée par le spectacle, c'est, chose bien plus belle,
 et bien plus difficile, les préjugés qui s'évanouissent et la
-liberté de l'esprit qui est conquise. — Et c'est un art sain, DIS
-sans outrances, sans flatteries, sans mensonges, qui a rem- nil
-É 1 porté cette victoire.:;
+liberté de l'esprit qui est conquise. — Et c'est un art sain,
+sans outrances, sans flatteries, sans mensonges, qui a remporté cette victoire.:;
 AUS La pièce qui sera jouée ici ce soir, Liberté, est une œuvre
 très différente, par sa forme, de celles auxquelles le théâtre
 contemporain nous a accoutumés. Elle se rapproche plutôt
-des spectacles du théâtre grec antique, où l'action dramatique était entrecoupée de récits lyriques, où un chœurévoluait sur la scène, commentait les événements, traduisait
+des spectacles du théâtre grec antique, où l'action dramatique était entrecoupée de récits lyriques, où un chœur évoluait sur la scène, commentait les événements, traduisait
 en langage poétique et musical les émotions provoquées
-chez les spectateurs, — où enfin, par cette intervention Bit il
-constante de la foule et aussi grâce au prolongement indéfini de la musique, le drame prenait des proportions grandioses, revêtait un caractère de généralité plus vaste qu'un à
-drame limité à des individus et réduit pour s'exprimer à “ii À
-l'usage des mots. "8 à
+chez les spectateurs, — où enfin, par cette intervention
+constante de la foule et aussi grâce au prolongement indéfini de la musique, le drame prenait des proportions grandioses, revêtait un caractère de généralité plus vaste qu'un
+drame limité à des individus et réduit pour s'exprimer à
+l'usage des mots.
 L'auteur de Liberté a voulu, avec un sujet moderne,
-retrouver cette grandeur d'impression du théâtre antique; il À
+retrouver cette grandeur d'impression du théâtre antique; il
 a tenté de nous donner, — par l'action de quelques hommes,
 — l'image en raccourci d'un grand drame humain.
-Nous sommes en 1792 dans un village perdu de la montagne vosgienne. 1792! Depuis trois ans la France se débattait dans la Révolution. La Bastille avait été prise, les pri
-vilèges abolis, la Déclaration des Droits de l'Homme et du
-Citoyen proclamée; le peuple avait chassé son roi: le peuple …
+Nous sommes en 1792 dans un village perdu de la montagne vosgienne. 1792! Depuis trois ans la France se débattait dans la Révolution. La Bastille avait été prise, les privilèges abolis, la Déclaration des Droits de l'Homme et du
+Citoyen proclamée; le peuple avait chassé son roi: le peuple
 faisait les lois et régnait au nom de la justice et de la liberté.
 
 [p. 145] Il y avait en France et dans le monde un grand bouleversement.
 
-À Isolés dans leur montagne, nos paysans ignorent tous
-ces faits. Comment les auraient-ils appris? Jadis, un colporteur traversait de temps à autre le pays et leur apportait, avec ses livres, l'écho des bruits lointains. depuis
+Isolés dans leur montagne, nos paysans ignorent tous
+ces faits. Comment les auraient-ils appris? Jadis, un colporteur traversait de temps à autre le pays et leur apportait, avec ses livres, l'écho des bruits lointains. Or depuis
 trois ans le colporteur n'a point paru. Nos paysans ignorent
-donc tout de la Révolution. Et le sujet du drame, — indépen-
-
-; damment d'une intrigue, que je ne vous raconte pas, et dont
+donc tout de la Révolution. Et le sujet du drame, — indépendamment d'une intrigue, que je ne vous raconte pas, et dont
 vous trouverez le résumé au dos du programme, (1) — ce sera,
 
-È au contre-coup des événements révolutionnaires, l'éveil à la
+au contre-coup des événements révolutionnaires, l'éveil à la
 liberté de paysans ignorants de leurs droits et qui sont prêts
-- à les revendiquer dès qu'on leur a appris à les connaître.
+à les revendiquer dès qu'on leur a appris à les connaître.
 
 Dans la notice résumée à laquelle j'ai fait allusion tout à
 l'heure, on lit la phrase suivante qui se rapporte à toute la
@@ -3716,17 +3556,17 @@ République et réclamant des défenseurs pour le pays
 envahi, met fin à ces luttes et réconcilie tout le monde
 dans un transport d'enthousiasme patriotique. »
 
-Cet enthousiasme patriotique fort loin; les paysans
+Cet enthousiasme patriotique va fort loin; les paysans
 s'enrôlent à qui mieux mieux, quand on leur annonce que,
 selon le mot fameux, « la patrie est en danger ». Ils prêtent
 serment sur une borne baptisée « autel de la patrie » et
 
-5 ils partent en chantant la Marseillaise.
+ils partent en chantant la Marseillaise.
 
 C'est ainsi qu'on faisait en 1792, — et, c'est le cas de le dire,
 on faisait comme on pouvait.
 
-« L'action se passe en 1792, dans un village de la montagne
+(1) « L'action se passe en 1792, dans un village de la montagne
 vosgienne. Les grands événements de la Révolution, subitement
 révélés à ces habitants d'un pays reculé et resté à demi sauvage, se
 mêlent à une tragédie intime entre un vieillard aveugle, attaché aux
@@ -3743,50 +3583,44 @@ le pays envahi, met fin à ces luttes et réconcilie tout le monde
 
 dans un transport d'enthousiasme patriotique. »
 
-[p. 146] Ce patriotisme, d'ailleurs, avait un caractère bien parti-
-73 culier. En nous le faisant saisir, le drame de Maurice.
+[p. 146] Ce patriotisme, d'ailleurs, avait un caractère bien particulier. En nous le faisant saisir, le drame de Maurice.
 ; Pottecher nous donne une excellente leçon, tout à fait
 analogue à celles que nous demandons aux Universités
 populaires lorsque nous y étudions un mouvement auquel
-nous ne participons pas sans réserves, ou des faits contre #4
-lesquels nous nous efforçons de réagir. C'est une leçon de à
+nous ne participons pas sans réserves, ou des faits contre
+lesquels nous nous efforçons de réagir. C'est une leçon de
 liberté, puisque, pour comprendre, nous sommes obligés
 de nous affranchir de ce qui tient le plus à notre personne:
 de nos préjugés, de nos préférences.
-: Vous voyez que je n'avais pas tort de vous annoncer en
-commençant que le Théâtre du Peuple rejoignait iei les à
+Vous voyez que je n'avais pas tort de vous annoncer en
+commençant que le Théâtre du Peuple rejoignait ici les
 Universités populaires et que toutes deux étaient des écoles
-En 1792, donc, patriotisme et révolution se confondaient.;
+de liberté. III En 1792, donc, patriotisme et révolution se confondaient.;
 « La patrie était en danger ». C'est-à-dire que la liberté
 était menacée.
 Les succès de la Révolution et la chute de Louis
 effrayaient l'Europe. Les peuples applaudissaient, pleuraient
-d'émotion. Mais les rois, naturellement, tremblaient et sen-;
-taient chanceler leurs trônes. Leur intervention, crurent-ils,
+d'émotion. Mais les rois, naturellement, tremblaient et sentaient chanceler leurs trônes. Leur intervention, crurent-ils,
 pourrait rétablir la tyrannie et mettre à la raison la France
-révolutionnaire. Cependant, les officiers français, tous d'ori- À
-gine noble, trahissaient, apportant aux souverains étrangers
+révolutionnaire. Cependant, les officiers français, tous d'origine noble, trahissaient, apportant aux souverains étrangers
 leur épée, quelquefois entraînant leurs troupes. La France
-n'avait pas le choix. De toutes parts les volontaires accoürurent, en bandes, en famille: frères, enfants, parents, amis,
+révolutionnaire environnée d'ennemis, bientôt envahie, n'avait pas le choix. De toutes parts les volontaires accoururent, en bandes, en famille: frères, enfants, parents, amis,
 voulaient combattre côte à côte.
 Il ne s'agissait point alors de conquête, ni de gloire militaire; il s'agissait de sauvegarder le plus précieux des
 biens: la liberté. C'est pour soi-même qu'on portait les
 armes. Ce n'était point pour le caprice d'un monarque, ni
-pour les intérêts d'un groupe de financiers. On ne masquait à
+pour les intérêts d'un groupe de financiers. On ne masquait
 point des tripotages sous le prétexte de porter la civilisation à des peuples paisibles, qui vivent heureux sans
-4 connaître l'Evangile ni les agréments inappréciables de
-
-De PES.
+connaître l'Evangile ni les agréments inappréciables de
 
 [p. 147] l'occupation européenne. On n'ambitionnait ni accroissement territorial, ni décorations, ni avancement; on
-- défendait la Révolution, « l'âme sans épouvante comme
+défendait la Révolution, « l'âme sans épouvante », comme
 a dit superbement Hugo, « et les pieds sans souliers ».
 Et la Marseillaise, composée par Rouget de l'Isle à Strasbourg, à deux pas de l'ennemi, n'était pas le chant de haine
 qu'elle est devenue dans la bouche de nos farouches nationalistes; c'était un chant de liberté, — rappelez-vous les
-É premières paroles, — c'était l'appel aux armes contre
-Vétendard sanglant de la tyrannie.
-Nous le comprendrons mieux encore quand nous enten-
-. drons tout à l'heure la Marseillaise dans le cadre historique
+premières paroles, — c'était l'appel aux armes contre
+l'étendard sanglant de la tyrannie.
+Nous le comprendrons mieux encore quand nous entendrons tout à l'heure la Marseillaise dans le cadre historique
 où nous la présente le drame de M. Maurice Pottecher. Si
 éloignés que nous soyons de ce « culte » de la patrie qui
 nous semble aujourd'hui suranné comme les autres cultes,
@@ -3795,7 +3629,7 @@ lui c'en était fait de la Révolution. Nous saluerons dans le
 chant révolutionnaire de 1792 l'ancêtre des chants révolutionnaires que nous aimons maintenant, songeant que la
 Marseillaise de Rouget de l'Isle a ouvert les voies à celle
 de Lamartine et que si le premier n'avait pas été entendu
-lorsqu'il appela « aux armes nous ne pourrions pas
+lorsqu'il appela « aux armes », nous ne pourrions pas
 aujourd'hui répéter avec le second:
 Je suis concitoyen de toute âme qui pense:
 La vérité, c'est mon pays!
@@ -3818,35 +3652,32 @@ congrès des U. 1904,
 Organisation du Congrès.............
 Réunion mensuelle de la Fédération des Universités populaires de Paris le 13 décembre 1903,
 proposition d'un délégué; adoptée à l'unanimité;
-décision ; commission d'organisation; circulaire :
+décision ; décision; commission d'organisation; circulaire
 du 10 janvier 1904; où inclus circulaire numéro
 sur un congrès national des Universités populaires; organisation générale; enseignement et
-- éducation; institutions annexes; fédérations Si
+éducation; institutions annexes; fédérations
 départementales et régionales; signée pour les
 Membres de la Commission provisoire d'organisation, H. Ablonet, Charles Guieysse; Le Secré-
 
 : congrès des U. P. 1904 LUE
 [p. 150] taire de la Fédération des U. P., Paul Kastor.
-é réunion du 13 mars; adhésions provisoires; SCC
-deuxième circulaire; comité; but du congrès; RCE.
-plan des travaux; organisation générale; in- Kat
-stitutions annexes; enseignement et éducation
-; fêtes et distractions; fédérations départemen- SAR)
-.. tales et régionales; programme du congrès;
+réunion du 13 mars; adhésions provisoires;
+deuxième circulaire; comité; but du congrès;
+plan des travaux; organisation générale; institutions annexes; enseignement et éducation
+; fêtes et distractions; fédérations départementales
+et régionales; programme du congrès;
 adhésions; signée pour le Comité, Le Secrétaire,
-H. Ablonet; liste des Universités populaires qui ne.
-ont envoyé leur adhésion; départements; “5
-villes; titres des Universités populaires; délé-
-laires ;
+H. Ablonet; liste des Universités populaires qui
+ont envoyé leur adhésion; départements;
+villes; titres des Universités populaires; délégués ;
 
 Ouverture de la séance; souhaits de bienvenue; appel nominal; nomination du bureau;
-allocution de M. Gabriel-Séailles, nommé pré- Res
-sident; quelques renseignements sur l'organisation du Congrès; le déjeuner; un bureau par
+allocution de M. Gabriel-Séailles, nommé président; quelques renseignements sur l'organisation du Congrès; le déjeuner; un bureau par
 commission; nomination de ces bureaux; cinq à
 commissions; réunion de ces commissions;
 cinq rapports généraux ;
 Séance du Dimanche 22 Mai, après-midi...
-Rapport de la deuxième commission, énstitutions annexes; lecture par le camarade Clair, Fe.
+Rapport de la deuxième commission, institutions annexes; lecture par le camarade Clair, Fe.
 avant discussion du rapport, discussion sur
 mode de votation; non vote; surtout congrès
 d'études; utile de se compter; ne pourront
@@ -3859,13 +3690,12 @@ avec les Patronages;
 Rapport de la première commission, organisation générale; lecture par madame Wathier,
 rapporteur; organisation générale, statuts;
 question financière ; annexes ; statuts; questions
-financières; où inclus rapport du camarade CaL sevitz, trésorier de la Fédération de Paris et de
+financières; où inclus rapport du camarade Casevitz, trésorier de la Fédération de Paris et de
 la banlieue, président de la commission; ce rapport est sur le budget de cette Fédération; une
 recommandation dela première Commission, aux
 Universités populaires, d'insérer dans leurs statuts une clause analogue à la suivante, fermeté
 dans le recouvrement des cotisations; projet de
-constitution d'une caisse centrale de sub-:
-ventions; dans chaque région; organisation
+constitution d'une caisse centrale de subventions; dans chaque région; organisation
 financière et administrative; tableaux synoptiques; désignation des Universités populaires;
 moyens financiers ; cotisations ; membres actifs ;
 membres adhérents ou participants; membres
@@ -3875,8 +3705,7 @@ populaires ; 1902, 1903, 1904; disponible, monument Zola, fêtes, matinées, Sai
 Séance du Lundi 23 Mai, matin.........
 Plusieurs lettres et télégrammes d'excuses;
 rapport de la troisième commission, enseignement et éducation; lecture par le camarade Rabaud, rapporteur; conférences isolées; cours;
-séries; causeries; lectures; discussions; la Politique; enseignement professionnel; bibliothè-:
-que; publications; matériel d'enseignement;
+séries; causeries; lectures; discussions; la Politique; enseignement professionnel; bibliothèque; publications; matériel d'enseignement;
 l'Art et les Universités populaires, PArt pour
 tous, les Musées cantonaux; personnel enseià congres-des P./T9047
 Rapport de la quatrième commission, fêtes et #3
@@ -3921,32 +3750,26 @@ concluent logiquement à créer, après la Fédé- Me
 
 ration Nationale, une Fédération Internatio- 1%
 
-nale des Universités populaires ou organi-
-? sations similaires; Auvers-sur-Oise; Fontenayen-Vendée; Fédération post-scolaire des DeuxSèvres; le Mans; Montreuil; la Fraternelle;
+nale des Universités populaires ou organisations similaires; Auvers-sur-Oise; Fontenayen-Vendée; Fédération post-scolaire des DeuxSèvres; le Mans; Montreuil; la Fraternelle;
 rejette la création d'une fédération nationale;
 discussion, réponse, d'accord avec la majorité;
 l'Effort de Montrouge; un Bulletin des Universités populaires; une mutualité des Universités
-4 populaires de France; rapports entre Univer-
-; sités populaires voisines fédérées ou non; rôle
+populaires de France; rapports entre Universités populaires voisines fédérées ou non; rôle
 des fédérations départementales et régionales;
-fédération nationale; une bibliothèque documen-;
-5 taire; une bibliothèque circulante; conclusion;
+fédération nationale; une bibliothèque documentaire; une bibliothèque circulante; conclusion;
 annexe ; Limoges, affiliation aux Jeunesses
 ques; discussion; Bayonne, Tarbes, Bar-le-Duc;
 le prochain congrès; à mains levées, une
 seule voix contre, le bureau de la Fédération
-parisienne chargé de préparer la constitution 3 #2
-de la Fédération nationale des Universités po-:
-pulaires dans le plus bref délai et d'en proposer “2
+parisienne chargé de préparer la constitution
+de la Fédération nationale des Universités populaires dans le plus bref délai et d'en proposer
 la fondation au prochain Congrès qui aura lieu
 le 23 avril 1905, à Paris;
-Vœux; examen des vœux; discussion préala-.
-ble sur la valeur et la portée de ces vœux; les
+Vœux; examen des vœux; discussion préalable sur la valeur et la portée de ces vœux; les
 supprimer; ne pas voter; ne créent pas obligation pour la totalité des Universités populaires; mais simples propositions annexées à la
 suite des travaux du Congrès; dix vœux
 acceptés; cinq vœux renvoyés pour examen
-, jusqu''après la fondation de la Fédération natio-
-: nale des Universités populaires;;
+, jusqu''après la fondation de la Fédération nationale des Universités populaires;;
 une communication Jeunesses laïques; une
 communication Exposition de Saint-Louis
 remerciements de Maurice Bouchor président
@@ -3955,19 +3778,18 @@ aux congressistes; un souvenir ému à la mémoire d''Émile Duclaux ;
 
 su FÊTE DE CLOTURE FES
 
-A Le lundi soir 23 mai, à huit heures et demie, LE
-; au Nouveau-Théâtre, une représentation de RES »
-22610! Liberté, drame en 3 parties avec prologue et TER
+A Le lundi soir 23 mai, à huit heures et demie,
+au Nouveau-Théâtre, une représentation de RES »
+22610! Liberté, drame en 3 parties avec prologue et
 intermèdes de Maurice Pottecher, musique de SSR
-: 1 après une allocution de Paul Kastor, secré-
-73 1 taire de la Fédération des Universités populaires 211000
-: de Paris et de la Banlieue avait organisé
-de la représentation, une causerie d'introduction TES
+: 1 après une allocution de Paul Kastor, secrétaire de la Fédération des Universités populaires
+de Paris et de la Banlieue avait organisé
+la représentation, une causerie d'introduction TES
 ù de Maurice Kahn:
 Maurice KAun, — causerie sur Liberté....
-à Nous avons donné le bon à tirer après corrections …
+à Nous avons donné le bon à tirer après corrections
 pour trois mille deux cents exemplaires de ce vingtième
-cahier le mardi 13 septembre 1904.
+cahier le mardi 13 septembre 190Ç. Le Gérant: Charles Péguy Ce cahier a été composé et tiré au tarif des ouvriers syndiqués. Imprimerie de Sukesnes (Ed. Grenier, directeur), 9, rue du Pont. — 9091 1904.
 TER Le Gérant : CHARLES PÉGUY
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués.
 

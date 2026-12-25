@@ -45,22 +45,22 @@ série; toute personne qui jusqu'au 31 décembre 1905
 à toute personne qui nous en fait la demande.
 
 … SCENE aux Cahiers de la Quinzaine
-MaAxIME VuILLAUME. — mes cahiers rouges. — I. —
+Maxime Vuillaume. — mes cahiers rouges. — I. —
 
-… une journée à la cour martiale du Luxembourg.
+une journée à la cour martiale du Luxembourg.
 
 — le Jeudi 25 mai 1871. — dixième cahier de la
 neuvième série:
 
 Avant-Propos de Lucien DEscaves;
 
-MAxIME VUILLAUME. — nes cahiers rouges.
+MAxIME VUILLAUME. — mes cahiers rouges.
 
 une journée à la cour martiale du Luxembourg:
 
-2108 main de victoire; perquisitions;,
+2108 main de victoire; perquisitions;
 
-; BUIL — Citoyen!; entre les deux gendarmes; ma montre;
+— Citoyen!; entre les deux gendarmes; ma montre;
 
 « le Socialisme un prêtre; le Prévôt; sur deux
 
@@ -69,29 +69,25 @@ Il: — devant le tribunal; le Sabre; Interrogatoires; à la
 
 l'Enfer; attendrissement; refuge;
 
-._ V. — l'abattoir du Luxembourg; errant; dénonciations;
+V. — l'abattoir du Luxembourg; errant; dénonciations;
 
-VI. — Petites cours martiales; l'Opéra; Au mur les godil-
-
-à lots; le charnier de Charonne; le puits des Fédérés;
+VI. — Petites cours martiales; l'Opéra; Au mur les godillots; le charnier de Charonne; le puits des Fédérés;
 
 408; le compte des morts;
 
-- un cahier blanc de 108 pages, marqué... deux francs
+un cahier blanc de 108 pages, marqué... deux francs
 
 aux Gahiers de la Quinzaine
-…. Maxime VusraumE. — mes cahiers rouges.— Il. —
+Maxime Vuillaume. — mes cahiers rouges.— Il. —
 … un peu de vérité sur la mort des otages. — 24 et
 26 mai 1871. — onzième cahier de la neuvième série:
 l'histoire qui ment;
-L'ARCHEVÊQUE {mercredi 24 mai). — le capitaine de Beau-
-. fort; premier cadavre; la cantinière Lachaise; Six fusillés,
-… six otages; Nous voulons l'archevêque; Et notamment l'ar-
+L'ARCHEVÊQUE {mercredi 24 mai). — le capitaine de Beaufort; premier cadavre; la cantinière Lachaise; Six fusillés,
+six otages; Nous voulons l'archevêque; Et notamment l'ar-
 … chevêque; La Descente; Vers la mort; la fusillade; le nain à
-féroce; Devant le Conseil de guerre; Poignante confron-
-- tation; les acteurs du drame; Sen,
+féroce; Devant le Conseil de guerre; Poignante confrontation; les acteurs du drame; Sen,
 - L'HOMME DU MEXIQUE /vendredi 26 mai). — Si nous allions
-… chercher Jecker; les cinq à la Roquette; Interrogatoire; La
+chercher Jecker; les cinq à la Roquette; Interrogatoire; La
 montée; Le « mur » de Jecker;
 LA RUE mAxO (vendredi 26 mai). — Préparatifs; il w'en » faut cinquante; Conversation à la prison; les quatre otages
 civils; Largillière, Ruault et Greffe; Jusqu'à la Mairie de
@@ -100,14 +96,14 @@ Belleville; Rue de Paris; Rue Haxo; le mur; le massacre;
 Saint-Omer; Émile Gois; Aujourd'hui; Comparaison;
 un cabier blanc de 132 pages, marqué.... deux francs
 
-- aux Cahiers de la Quinzaine
+aux Cahiers de la Quinzaine
 
-MaAxIME VurLLAUME. — mes cahiers rouges.—Ill. —
+Maxime Vuillaume. — mes cahiers rouges. — —
 
 quand nous faisions le « Père Duchéne ».— marsavril-mai 1871. — douzième cahier de la neuvième
 
 à Colonne en fête; II. — La République ou la Mort! la mère
-- Gaittet; l'argent; IL. — Il esi bougrement en colère; IV. —
+Gaittet; l'argent; IL. — Il esi bougrement en colère; IV. —
 Mort et Résurrection;
 
 4 mune proclamée; Celui qui n'est pas là; Jusqu'à la mort;
@@ -118,11 +114,11 @@ En. Rossel; IV. — Raoul Rigault; V. — Déjeuner chez Protot;
 
 VI. — notre citoyen curé; VII — Gaietés;
 
-un bataillon! Brillant uniforme; ne pas! chez Rossel;
+un bataillon! Brillant uniforme; Ça ne va pas! chez Rossel;
 
 Déjeuner à la Caserne; II. —Bataille; Jusqu'au Père-Lachaise;
-DERNIERS JOURS, — 1.— Diner chez Rachel; Le Père Duchêne
-+0 a véeu; ce qu'était devenu Vermersch; IL. — notre ami Paget-
+DERNIERS JOURS, — 1.— Diner chez Rachel; Le Père Duchéne
+a vécu; ce qu'était devenu Vermersch; IL. — notre ami Paget-
 
 Lupicin; I. — notre fortune; Collectionneurs, ouvrez l'œil;
 
@@ -131,16 +127,15 @@ un cahier blanc de 144 pages, marqué.... deux francs
 eue A
 
 Pour les personnages qui ont été cités déjà l'année
-de nière dans les trois premiers cabiers rouges,
+de nière dans les trois premiers cahiers rouges,
 dessus annoncés, on pourra se reporter aux notices
 biographiques individuelles publiées à mesure dans
 ces trois premiers cahiers; le troisième cahier, quand
-nous faisions le « Père Duchêne douzième cahier
+nous faisions le « Père Duchêne », douzième cahier
 de la neuvième série, contenait, page 365, un Index
-alphabétique général des notices biographiques indivi-
-. duelles, et page 367, un Index alphabétique général
-Vdes noms propres cités dans tous les trois premiers
-cahiers. -
+alphabétique général des notices biographiques individuelles, et page 367, un Index alphabétique général
+des noms propres cités dans tous les trois premiers
+cahiers.
 On ne trouvera dans les trois cahiers de cette année
 que les notices biographiques individuelles des person-
 
@@ -155,7 +150,7 @@ de cartouches que l'on range le long des pavés. La
 voiture vidée, on détèle le cheval blanc, pour l'atteler
 à une mitrailleuse restée en panne. L'attelage grimpe
 le boulevard.
-. L'ami Maitre, notre chef de bataillon des Enfants du
+L'ami Maitre, notre chef de bataillon des Enfants du
 — Où vas-tu?
 — Au Panthéon.
 Sont-ils loin?
@@ -169,7 +164,7 @@ Mort en 1905.
 quelques-uns de la Commune
 Maître me résume, en quelques mots rapides, la
 défense. La place Saint-Michel fermée par la grosse
-barricade de la Fontaine. La rue Saïint-Séverin hérissée
+barricade de la Fontaine. La rue Saint-Séverin hérissée
 de pavés. La rue des Écoles, le boulevard, coupés de
 fossés. La rue Racine, la rue de l'École-de-Médecine
 barricadées. Et, forteresse colossale, la barricade de
@@ -198,16 +193,16 @@ Et l'infortuné cafetier, avançant la tête, embrasse
 d'un long regard d'angoisse la place de la Sorbonne,
 
 [p. 23] où les pavés montent, fermant les rues adjacentes, et
-… où flambent au soleil les faisceaux des fusils.
+où flambent au soleil les faisceaux des fusils.
 — Allons, ouvre vite, dit Rigault nerveux. Et fousnous la paix.
-. Nous entrons. La salle est obscure. Seules quelques
+Nous entrons. La salle est obscure. Seules quelques
 lames ensoleillées s'échappent des jointures des volets.
 Nous nous asseyons. Cinq. Rigault. Un grand jeune
 homme en costume de lieutenant, un élève des Beaux-
 Arts, habitué comme nous, de la brasserie Saint-
 Séverin, Huet. Il je m'en souviens, de hautes bottes
-…. de cuir jaune, qu'il étend sur une chaise, à demi
-. endormi. Je ne connais pas le troisième. Maître est
+de cuir jaune, qu'il étend sur une chaise, à demi
+endormi. Je ne connais pas le troisième. Maître est
 en chef de bataillon. Moi en civil et képi de
 D'un trait, Rigault avale le verre de grenadine qu'il
 s'est fait servir. Il me frappe sur l'épaule.
@@ -219,26 +214,25 @@ Il scande ses paroles.
 — Fusillé.. Qui?
 — Chaudey.
 Maître n'a jeté un regard rapide. Huet n'a pas
-bougé... Il est toujours somnolent.… Il doit être au cou-
-À rant. Peut-être — sa fatigue semble l'indiquer — n'a-t-il
+bougé... Il est toujours somnolent.… Il doit être au courant. Peut-être — sa fatigue semble l'indiquer — n'a-t-il
 pas quitté Rigault depuis l'heure tragique...
 — Fusillé?... Mais, comment...
 Un frisson me traverse comme un coup de poignard.
 Je voudrais parler... savoir.
 Mais Rigault ne nous laisse pas, à Maître et à moi, le
-à temps de l'interroger. Il se lève, raccroche son sabre
+temps de l'interroger. Il se lève, raccroche son sabre
 
 quelques-uns de la Commune
 [p. 24] qu'il avait détaché pour frapper aux volets... Nous
 sortons. —
 À tout à l'heure... Au Panthéon. ÉRRRSS
-Le lendemain. Sept heures du matin. Je descends hâtivement la rue Gay-Lussac. Partout des moris. Morts
+Le lendemain. Sept heures du matin. Je descends hâtivement la rue Gay-Lussac. Partout des morts. Morts
 de la veille, morts de la nuit, morts du combat ou de
 la fusillade, Au pied du haut mur du couvent des
 Dames Saint-Michel, au carrefour de la rue Saint.
 Jacques, toute une file de morts. Les faces cachées sous
-une couche de paille sanglante. CSA
-: Des morts encore contre la maisôn étroite, au portail Le
+une couche de paille sanglante.
+Des morts encore contre la maison étroite, au portail
 ogival, aujourd'hui le numéro 26 de la rue Gay-Lussac.
 Tout près, adossé au mur de l'institution Lelarge, un
 cadavre coiffé d'un képi rabattu sur le front. Celui d'un
@@ -257,8 +251,8 @@ Un soldat, qui se détache du groupe, s'agenouille,
 soulève le linge.
 
 [p. 25] Rigault, que j'ai quitté la veille, là, à cent pas...
-me semble que tout mon sang, à moi, s'en va. Mes
-- jambes se dérobent…
+II me semble que tout mon sang, à moi, s'en va. Mes
+jambes se dérobent…
 Encore un regard... C'est bien lui C'est bien sa
 
 barbe. raidie de poussière et de sang. Le crâne
@@ -269,17 +263,17 @@ Je presse le pas.
 … Tout le jour, dans mon effroyable station à la Cour:
 martiale du Luxembourg, je reverrai cette vision » d'horreur... le cadavre à la face broyée. la foule qui
 
-… Ventoure…. le soldat qui se penche et qui détache le
+l'entoure... le soldat qui se penche et qui détache le
 linge, collé sur l'affreuse plaie.
 
 à A Légende et Vérité
 
 La mort de Raoul Rigault a été maintes fois racontée.
 
-A Dès le début de l'exil, plusieurs versions circulaient.
+Dès le début de l'exil, plusieurs versions circulaient.
 Celle que je vais donner ici — déjà publiée par moi
 
-K. dans la Liberté de Bruxelles, en juin 1873 — est faite
+dans la Liberté de Bruxelles, en juin 1873 — est faite
 
 de renseignements recueillis, à Genève, près des combattants.
 
@@ -290,22 +284,22 @@ Pilotell, qui l'avait vu mort lui aussi, et moi — beaucoup
 
 s'acharnaient à croire qu'il allait un jour nous prendre, comme l'avaient déjà fait tant d'autres, que la
 bataille avait épargnés.
-à Rigault était mort et bien mort. Le cadavre de la
-. rue Gay-Lussac était le sien. Après nous avoir quittés,
+Rigault était mort et bien mort. Le cadavre de la
+rue Gay-Lussac était le sien. Après nous avoir quittés,
 
 quelques-uns de la Commune #4
 [p. 26] Rigault avait fait une courte apparition à la mairie du
 Panthéon, d'où il était sorti, se dirigeant par la rue
 Saint-Jacques. Il était environ trois heures, quand, les
 barricades déjà évacuées, il se trouvait au carrefour
-des rues Saint-Jacques et Gay-Lussac, et sonnaït à la
+des rues Saint-Jacques et Gay-Lussac, et sonnait à la
 porte de l'hôtel Gay-Lussac, au numéro 29 — toujours
 le même. Qu'allait-il y faire? Voir sa maîtresse, une
 jeune artiste, Mile D...? Changer de costume, quitter
 l'uniforme qu'il n'avait revêtu que pour présider au
 drame de Sainte-Pélagie? Observer, d'une fenêtre élevée, le mouvement des troupes? On ne sait.
 
-« Toujours est-ii qu'au moment même où Rigault, très
+« Toujours est-il qu'au moment même où Rigault, très
 myope, sonnait à la porte de l'hôtel, les soldats de
 Versailles envahissaient les rues Saint-Jacques et GayLussac, ouvertes par la prise de la barricade de la rue
 de l'Abbé-de-l'Épée.
@@ -319,7 +313,7 @@ entrer chez vous...
 
 Ils saisissent le propriétaire, M. Chrétien, malgré les
 
-. explications que cherche à donner sur l'innocence de
+explications que cherche à donner sur l'innocence de
 ce dernier un chirurgien aide major qui habite la
 maison. —
 
@@ -337,25 +331,24 @@ fusiller avec moi.
 [p. 27] Aussitôt descendu, aussitôt pris, entouré, désarmé.
 
 L'un prend son sabre, l'autre son revolver.
-- Allons au Luxembourg ! …
-Le cortège grossit à chaque pas. En face de la barri-
-._ cade de la rue Royer-Collard, on croise un groupe d'où
+- Allons au Luxembourg !
+Le cortège grossit à chaque pas. En face de la barricade de la rue Royer-Collard, on croise un groupe d'où
 se détache un officier: -
 — Quel est cet homme? » — Je suis Raoul Rigault, procureur de la Commune
 de Paris.
 ï Ah! vous êtes Rigault. Eh bien! vous allez crier:
 « À bas la Commune! »
-: Le prisonnier eut un sourire de dédain. Certainement,
+Le prisonnier eut un sourire de dédain. Certainement,
 à ce moment suprême, l'ombre de son aîné, Chaumette,
 le procureur de la grande Commune, passa devant ses
-yeux. . —
+yeux. —
 Vive la Commune! cria-t-il d'une voix forte.
 Rigault tomba, le crâne fracassé. L'officier, disent
-. les uns, un sergent de chasseurs de l'escorte, disent les
+les uns, un sergent de chasseurs de l'escorte, disent les
 autres, lui avait fracassé la tête.
 Telle est la légende, dans laquelle entre — les documents écrits en font foi, entre autres une lettre adressée
 aux journaux de l'époque par M. Chrétien — une bonne
-. part de vérité. (1)
+part de vérité. (1)
 (1) D'autres légendes ont couru. Quelques heures après que
 … Rigault eut été tué, un interne du Midi, bien connu au Quartier,
 où sa ressemblance avec le prince Napoléon lui avait valu le sur_ nom de Plonplon, vint. Il se baissa, toucha de ses lèvres le front
@@ -363,14 +356,14 @@ où sa ressemblance avec le prince Napoléon lui avait valu le sur_ nom de Plonp
 - — Autre légende. La propriétaire du nouveau Cochon jidéie (autre-
 … fois rue des Cordiers, disparue), installé tout près, rue Gay-Lussae,
 … écœurée des insultes lancées au cadavre, jeta sur le mort une couverture. En ces jours abominables, où la plus légère sympathie
-- aux vaincus conduisait à la fusillade, tout au moins à arrestation,
+aux vaincus conduisait à la fusillade, tout au moins à arrestation,
 … c'était là un vrai courage.
 
 À RICA MONTS
 
 quelques-uns de la Commune HEURES
 
-[p. 28] Quelques jours après la défaite de la Commune, on
+[p. 28] Témoignage Quelques jours après la défaite de la Commune, on
 causait, dans la salle de rédaction d'un grand journal
 parisien, des circonstances qui avaient marqué la mort
 
@@ -390,9 +383,9 @@ du mercredi.
 Rue Saint-Jacques, je rencontre mon sergent.
 
 — Venez donc voir, lieutenant, me dit-il. Nous venons de
-fusiller un chef. Il a les galons de commandant. à
+fusiller un chef. Il a les galons de commandant.
 
-— Vous avez eu tort de ne pas nrattendre, dis-je au sergent. Je vous ai donné l'ordre de ne pas fusiller les ofliciers;
+— Vous avez eu tort de ne pas m'attendre, dis-je au sergent. Je vous ai donné l'ordre de ne pas fusiller les ofliciers;
 sans me prévenir.
 
 — Mais, il a fait l'insolent! me répond le sergent.
@@ -402,7 +395,7 @@ barricade qui fermait la rue Royer-Collard.
 
 Le fusillé était étendu à l'endroit où il avait été tué. On
 
-: l'avait recouvert avec sa tunique.
+l'avait recouvert avec sa tunique.
 
 Je me baïissai pour examiner son visage.
 
@@ -417,32 +410,32 @@ Je fis immédiatement mon rapport au colonel
 [p. 29] Du récit du lieutenant Ney, il ressort que Rigault fut
 tué, sans que personne de ceux qui l'accompagnaient a
 —on le conduisait certainement à la cour martiale déjà
-… installée au Luxembourg — se füt douté que le prison.
+installée au Luxembourg — se fût douté que le prison.
 nier était le procureur de la Commune.
 Toute une partie de la légende est ainsi détruite.
-- Le récit de Napoléon Ney nra été communiqué par
+Le récit de Napoléon Ney nra été communiqué par
 mon confrère E.-A. Spoll, devant qui il fut fait.
+Autre Témoignage
 Pour la mort au pied de la barricade de la rue Royer_ Collard, j'ai retrouvé un témoin, (1) non seulement de
-. l'exécution elle-même, mais des faits qui suivirent, après
+l'exécution elle-même, mais des faits qui suivirent, après
 que Rigault eut été abattu par le coup de revolver du
 sergent. —
 J'avais quitté vers trois heures — me raconta Charles
-… Jolÿ—la barricade de la rue Saint-Jacques, en face de l'AcaF4 démie. J'étais rentré chez moi, rue Royer-Collard, 14, à
+Joly — la barricade de la rue Saint-Jacques, en face de l'AcaF4 démie. J'étais rentré chez moi, rue Royer-Collard, n" 14, à
 l'hôtel Royer-Collard, rasant les murs pour éviter le feu des
-ts. soldats qui tiraient de l'église Saint-Jacques du Haut-Pas.
+soldats qui tiraient de l'église Saint-Jacques du Haut-Pas.
 Quelques instants après, les rues voisines étaient occupées.
 Je finissais de me vêtir, quand ma femme qui se tenait
 derrière les vitres, m'appelle.
 . Vois donc! Des soldats qui emmènent un oflicier!
 __. Je la rejoins. Je vois un groupe qui entoure un comman_ dant. L'oflicier fédéré tournait le dos. Je ne pouvais le re_ connaître. Brusquement, un sergent lève son revolver et
 (r) Ce témoin, un de mes confrères, Charles Joly, fut longtemps
-correspondant du Moniteur du Puy-de-Dôme et de plusieurs jour- A
-naux algériens. Joly, sans prendre une part active à la Commune,:
+correspondant du Moniteur du Puy-de-Dôme et de plusieurs journaux algériens. Joly, sans prendre une part active à la Commune,:
 avait, comme bien d'autres, conservé sa place dans le bataillon
 auquel il appartenait. Il est mort en décembre 1902.
 
-quelques-uns de la Commune [p. 30] à
-tire. L'officier fédéré tombe... Le groupe s'éloigne... Un quart
+quelques-uns de la Commune
+[p. 30] tire. L'officier fédéré tombe... Le groupe s'éloigne... Un quart
 d'heure après, je descends, et j'entre chez le marchand de
 vins voisin.
 
@@ -451,7 +444,7 @@ le visage, mangeait à une table.
 
 — On peut circuler sans danger, mon lieutenant?
 
-— Non. Restez encore chez vous. -
+— Non. Restez encore chez vous.
 
 Je remonte. Une heure après, je me hasarde jusqu'à la
 rue Gay-Lussac, et c'est là, au coin de la rue Royer-Collard,
@@ -467,7 +460,7 @@ on avait poussé un bouchon de paille.
 
 Le soir du jeudi, on enleva le cadavre, et je sus qu'on
 l'avait porté rue Saint-Jacques, tout près de l'église SaintJacques du Haut-Pas, dans une maison (aujourd'huilen° 250),
-où sous le siège, avait été élablie une ambulance. Onl'étendit
+où sous le siège, avait été établie une ambulance. Onl'étendit
 sur une grande table. Le lendemain, le public défila devant
 ce cadavre, que la décomposition gagnait déjà.
 
@@ -479,21 +472,20 @@ Nous causions un jour, Avrial et moi, de la sanglante
 journée du jeudi 25 mai qui vit tomber Vermorel et
 Delescluze. La veille, les otages avaient été fusillés à
 la Roquette. La troupe occupait la caserne du Château-
-d'Eau. Derrière les pavés écroulés, les derniers défen_ seurs de la formidable barricade qui barrait l'entrée du
-. boulevard Voltaire, répondaient encore au feu terrible
+d'Eau. Derrière les pavés écroulés, les derniers défenseurs de la formidable barricade qui barrait l'entrée du
+boulevard Voltaire, répondaient encore au feu terrible
 qui plongeait sur eux.
-Nous partimes de la mairie du onzième vers quatre heures
+Nous partîmes de la mairie du onzième vers quatre heures
 — me dit Avrial —
 Vermorel, Theisz et moi. Nous primes
 par la rue Oberkampf et la rue Amelot. Au coin de cette
-dernière rue et du boulevard, la barricade était aban-
-. donnée. Le feu des Versaillais était effrayant.
-4€ Tout à coup, à dix pas de nous, Lisbonne, en uniforme
+dernière rue et du boulevard, la barricade était abandonnée. Le feu des Versaillais était effrayant.
+Tout à coup, à dix pas de nous, Lisbonne, en uniforme
 de colonel, fléchit et s'aflaisse.
 — Lisbonne... Lisbonne blessé! s'écrie Vermorel...
 Vermorel n'a pas achevé, que je sens son bras s'appuyer
 sur mon épaule. Il chancelle, pälit, Une balle l'a frappé au
-- haut de la cuisse, tout près de laine, trouant l'écharpe
+haut de la cuisse, tout près de laine, trouant l'écharpe
 
 quelques-uns de la Commune
 
@@ -508,25 +500,24 @@ Nous croisons bientôt Delescluze.
 
 — Vermorel est blessé, lui crions-nous.
 
-; Delescluze, s'approche, prend la main de son collègue.
+Delescluze, s'approche, prend la main de son collègue.
 
 — Ah! pauvre ami. —
 
-N'allez pas plus loin! dis-je à Delescluze. Les barri-:
-cades sont abandonnées, ou à peu près. La mitraille balaie
+N'allez pas plus loin! dis-je à Delescluze. Les barricades sont abandonnées, ou à peu près. La mitraille balaie
 nos positions. Lisbonne vient d'être atteint. C'est vouloir
 marcher à la mort... Retournez avec nous...
 
-; — Non, non, répond Delescluze. Laissez-moi. Je ne crains?
+— Non, non, répond Delescluze. Laissez-moi. Je ne crains?
 pas la mort. Vous êtes jeunes, vous. Mais moi, ma vie est
 finie.
 
-Nous laissames Delescluze continuer sa rouie vers le
+Nous laissâmes Delescluze continuer sa route vers le
 Château-d'Eau. Je ne devais plus le revoir.
 
 Arrivés à la mairie, nous étendîimes Vermorel sur la table
 de la salle où siégeaient les membres de la Commune encore présents. Ferré entra. Il courut vers le blessé, serra
-ses mains déjà brülantes de fièvre.
+ses mains déjà brûlantes de fièvre.
 
 — C'est vous, Ferré, dit doucement Vermorel. Vous voyez,
 cher ami, que la minorité (1) sait aussi se faire tuer.
@@ -544,7 +535,7 @@ trouva dès lors partagée en minorité (les vingt-deux membres) et
 majorité. Vermorel appartenait à la minorité, Ferré à la majorité.
 
 (2) Pain (Olivier), journaliste, rédacteur de l''Affranchi, secrétaire
-général du délégué aux relations extérieures (Paschal Grousset). a
+général du délégué aux relations extérieures (Paschal Grousset).
 Condamné à la déportation enceinte fortifiée. S'évada avec Roche-,.
 fort de la Nouvelle-Calédonie.
 
@@ -589,13 +580,13 @@ brochés. Un maigre mobilier en acajou.
 
 La vente dut produire quelques centaines de francs.
 
-: [p. 35] un nouveau Baudin!
+[p. 35] un nouveau Baudin!
 
 Quand le corps de Delescluze fut trouvé, le vendredi
 matin 26 mai, au pied de la barricade qui fermait le
 boulevard Voltaire, en face le numéro 5, il fut déposé,
-- pêle-mêle avec les autres cadavres, dans une boutique
-- éventrée, qui faisait le coin de la place du Château_ d'Eau, en face les Magasins réunis, aujourd'hui l'Hôtel
+pêle-mêle avec les autres cadavres, dans une boutique
+éventrée, qui faisait le coin de la place du Château_ d'Eau, en face les Magasins réunis, aujourd'hui l'Hôtel
 Moderne.
 
 En fouillant les vêtements du mort, on retrouva sa
@@ -605,7 +596,7 @@ objets, un crayon à manche d'ivoire, sa montre d'argent, la canne à pomme d'or
 morts, par l'architecte Lenormand.
 
 Je tiens de source sûre qu'on alla alors avertir le
-- général qui commandait les troupes.
+général qui commandait les troupes.
 
 . L'officier chargé de la démarche demanda au général
 s'il fallait mettre de côté le corps du délégué à la guerre
@@ -615,30 +606,30 @@ de la Commune.
 
 È Ce fut la seule réponse du général.
 
-à quelques-uns de la Commune
+[p. 36] à Sainte-Elisabeth
 
-[p. 36] Le cadavre de Delescluze, après avoir été exposé,
+Le cadavre de Delescluze, après avoir été exposé,
 avec une centaine d'autres, sur les marches qui sont
 à l'entrée du boulevard des Filles-du-Caivaire, audessous de la porte du théâtre Déjazet, fut transporté
 
-à dans l'église Saintc-Élisabeth, en face le marché du
+dans l'église Saintc-Élisabeth, en face le marché du
 Temple.
 
 Je suis allé, il y a une douzaine d'années de cela, revoir
-la place où git, pendant deux jours, étendu sur la dalle
+la place où gît, pendant deux jours, étendu sur la dalle
 nue, le cadavre du dernier délégué à la guerre de la
 
 J'ai interrogé un employé de l'église, alors vieux
 de quatre-vingts ans, et qui, malgré ce grand âge, avait
 
-- conservé, des faits tragiques qui s'étaient déroulés sous
+conservé, des faits tragiques qui s'étaient déroulés sous
 ses yeux, le souvenir le plus précis.
 
 — L'église était pleine de morts et de blessés, me dit
 le vieil employé. Ici, tout près de la chaire, côté du
 chœur, était étendu le commandant d'artillerie Lebas,:
 tué au Château-d'Eau. Nous avions mis deux cierges
-sa tête, et un crucifix sur son uniforme. Autour de lui
+à sa tête, et un crucifix sur son uniforme. Autour de lui
 ses soldats pleuraient.
 
 Le vieillard me conduisit vers l'abside.
@@ -653,19 +644,18 @@ Après avoir fait le tour complet de l'abside, nous
 arrivâmes à la grille, fermée, qui donne accès à la nef
 droite. Le vieillard m'indiqua, au pied de la muraille
 
-[p. 37] qui enferme le chœur, en face du confessionnal de mon-,
-sieur le curé, une place, à l'entrée.
+[p. 37] qui enferme le chœur, en face du confessionnal de monsieur le curé, une place, à l'entrée.
 — C'est ici qu'était monsieur Delescluze... En arrivant,,
 
 on l'avait mis en face, de l'autre côté. Mais comme il
-. venait beaucoup de monde pour le voir, des officiers,
-4% des généraux, on l'a changé... Il fait plus clair là... On
-4 le voyait mieux...
-À — Vous vous rappelez comment il était vêtu?
+venait beaucoup de monde pour le voir, des officiers,
+des généraux, on l'a changé... Il fait plus clair là... On
+le voyait mieux...
+— Vous vous rappelez comment il était vêtu?
 
 — Tout en noir. En redingote. Quelques taches de
 
-sang sur la chemise... Je me rappelle que, sur la poi_ trine, il avait une peau de chat.
+sang sur la chemise... Je me rappelle que, sur la poitrine, il avait une peau de chat.
 
 Et m''interrogeant à son tour:
 
@@ -678,18 +668,18 @@ son nom gravé?
 - Le vieillard protesta avec énergie.
 
 — Non, non. Il n'avait absolument rien quand on l'a
-apporté idi, où il resta quarante-huit heures, avant
+apporté ici, où il resta quarante-huit heures, avant
 d'être transporté, avec les autres, au square du Temple,
 
 et de là au cimetière Montmartre.
 
-4 l'anneau de plomb
-W. Quand on porta au square du Temple le cadavre de
+l'anneau de plomb
+Quand on porta au square du Temple le cadavre de
 
 Delescluze, il était vêtu de sa redingote noire ouatée,
 une cravate noire autour du cou. Aux pieds des chaussettes de laine. Les bottines avaient été volées. La
-4 canne, le crayon, la montre, trouvés sur Jui, furent
-…. envoyés à Versailles, ainsi que la rosette à franges d'or
+canne, le crayon, la montre, trouvés sur lui, furent
+envoyés à Versailles, ainsi que la rosette à franges d'or
 
 et l''écharpe de membre de la Commune que Delescluze avait tenu à honneur de ceindre pour mourir.
 
@@ -731,7 +721,7 @@ de jeter le corps dans la tranchée.
 
 [p. 39] Que l'on s'arrête à l'une ou à l'autre de ces versions,
 ce qui est certain, c'est que le fait fut dénoncé à l'oflicier qui accompagnait les morts. On raconte que ce
-dernier se répandit en menaces contre ceux qu'il soupconnait d'être les auteurs de cet acte de piété funèbre.
+dernier se répandit en menaces contre ceux qu'il soupçonnait d'être les auteurs de cet acte de piété funèbre.
 Les coupables furent conduits sous la voûte qui donnait
 accès à la nécropole. Les chassepots furent braqués sur
 eux. Ils en furent quittes pour la peur.
@@ -747,17 +737,16 @@ l'acacia
 On avait compté sans le dévouement. Quelqu'un fixa
 dans son souvenir l'emplacement de la fosse, et aussi
 celui du cadavre, non loin d'une tombe qui avait été
-é ornée d'un petit entourage.
+ornée d'un petit entourage.
 Au premier anniversaire de la semaine de Mai, des
 fleurs furent déposées. La police les fit enlever. Un jour,
 un fidèle apporta un jeune acacia. La tombe de Delescluze était cette fois consacrée. L'acacia grandit.
 Quand, en novembre 1883, les amis de Delescluze
-; commencèrent les fouilles pour rechercher ses restes,
+commencèrent les fouilles pour rechercher ses restes,
 l'acacia indiqua la place du premier coup de pioche.
 Le corps fut retrouvé à un mètre environ de distance,
 encore recouvert de débris de vêtements.
 
-quelques-uns de la Commune
 [p. 40] Delescluze repose aujourd'hui, avec sa sœur, (1) au
 cimetière du Père-Lachaise, à quelques pas de l'endroit
 où tonnaient, aux derniers jours de la bataille, les batteries fédérées.
@@ -787,8 +776,8 @@ Delescluze était rentré à la mairie, découragé. Une demidouzaine de membres
 de la grande table où nous siégicens. Dans une pièce voisine,
 Franckel (3) blessé, et, près de lui, madame Dmitrieff, la
 
-Delescluze enleva sa redingote, et se mit en bras de
-chemise. signa divers ordres, puis, brusquement remit
+blonde insurgée russe. Delescluze enleva sa redingote, et se mit en bras de
+chemise. Il signa divers ordres, puis, brusquement remit
 
 (à) Cest à cette sœur bien-aimée que Delescluze écrivait, avant
 de marcher à la mort, admirable lettre dont on trouvera le texte
@@ -798,23 +787,22 @@ dans la plupart des ouvrages publiés sur la Commune.
 nommé Mac-Kean (je le rencontrai plus tard en Suisse) était venu
 offrir à la Commune la médiation des Allemands.
 
-(3) Franckel (Léo), membre de la Commune (treizième arrondisAU à Bude (Hongrie) en 1844. Mort à Paris.
+(3) Franckel (Léo), membre de la Commune (treizième arrondissement). Né à Bude (Hongrie) en 1844. Mort à Paris.
 
 “Se CEUX QUI VONT À LA MORT
 
-4 [p. 41] son vêtement, prit sa canne... Je le regardai.. Une indé-
-à finissable expression de tristesse se lisait sur son visage
+4 [p. 41] son vêtement, prit sa canne... Je le regardai.. Une indéfinissable expression de tristesse se lisait sur son visage
 à émacié.
 Il se leva lentement, jeta un regard sur ceux qui
 : 11 me sembla qu'il voulait parler. Il nous regarda tous, les:
 : uns après les autres. Chacun de nous sentait que la minute
-4 était solennelle, et que cet homme venait de prendre une.
+était solennelle, et que cet homme venait de prendre une.
 ‘a résolution terrible.
-Delescluze se dirigea vers la porte. Nous le suivimes des
-4 yeux jusqu'à ce qu'il disparût.
+Delescluze se dirigea vers la porte. Nous le suivîmes des
+yeux jusqu'à ce qu'il disparût.
 Pas un mot ne sortit de ses lèvres.
 J'ai toujours le souvenir de ce dernier regard. J'en suis
-À encore tout pénétré de douleur. N'avions-nous donc pas
+encore tout pénétré de douleur. N'avions-nous donc pas
 assez fait pour mériter son adieu suprême?.…
 autre récit
 Alavoine, qui accompagna Delescluze jusqu'à la rue
@@ -848,7 +836,7 @@ quelques-uns de la Gommune
 ricochent sur la chaussée, soulevant de petits nuages de?
 poussière.
 
-Deleseluze, muet, la tête penchée, marche droit devant lui.
+Delescluze, muet, la tête penchée, marche droit devant lui.
 
 Après avoir dépassé Saint-Ambroise, nous quittons, un
 ami et moi, le groupe pour aller donner des ordres aux
@@ -868,21 +856,21 @@ qu'il était allé chercher.
 
 : [p. 45] Cigares d'un sou
 Rue de Grenelle, le lendemain du 18 mars. La grande
-ï. cour du ministère de l'Instruction Publique est pleine
-né: de fédérés. Les faisceaux formés. Accroupis en cercle
+cour du ministère de l'Instruction Publique est pleine
+de fédérés. Les faisceaux formés. Accroupis en cercle
 sous la voûte d'entrée, une demi-douzaine de gardes
 
-Ne. jouent aux cartes.
+jouent aux cartes.
 La curiosité me fait passer le seuil. Je franchis la
 
 première porte qui se présente devant moi. J'erre à
 travers des dédales de corridors qui sentent le vieux
-1 bouquin et qu'encombrent des piles de papiers jaunis.
+bouquin et qu'encombrent des piles de papiers jaunis.
 ‘il Brusquement, que vois-je? Assis, devant une petite
 table, mon vieil ami Paget-Lupicin, un des fidèles de
 notre pelite brasserie de la rue Saint-Séverin. Sa calotte
 de fourrure qu'il porte en tout temps — à la main, car il
-4 est toujours têle nue, comme le père Gaillard, (1) —
+est toujours têle nue, comme le père Gaillard, (1) —
 est posée près de lui.
 
 — Eh! Qu'est-ce que tu fais là, Lupicin?
@@ -895,11 +883,10 @@ quelques-uns de la Commune ITA
 [p. 46] ne songeait. Je suis seul ici... C'est donc moi qui suis
 ministre.
 Et Lupicin éclata de rire, à cette seule pensée qu'il
-était bel et bien, à ce moment, grand maître de l'Uni-
-versité.
+était bel et bien, à ce moment, grand maître de l'Université.
 Ce brave Paget n'était du reste pas le premier venu.
 Il avait publié, après le 2 décembre, un petit journal
-. d'enseignement, l'Éducateur Populaire, qui avait eu
+d'enseignement, l'Éducateur Populaire, qui avait eu
 quelque succès dans le monde enseignant. Trop de succès même, puisqu'il avait été supprimé, avec adjonction
 de prison et d'amende pour son propriétaire. Paget,
 vieux proudhonien, avait publié aussi une petite brochure: Les droits du travailleur.
@@ -918,14 +905,13 @@ Il me fit entrer dans une salle assez pauvrement
 éclairée. La sœur de l'un de nous, qui possédait une
 belle voix de contralto, avait bien voulu faire un peu
 de musique. Paget me présenta à un haut fonctionnaire
-du ministère — de l'ancien — qui, un peu gêné, honoraït
+du ministère — de l'ancien — qui, un peu gêné, honorait
 de sa présence les salons du nouveau ministre.
 
-[p. 47] Réception bourgeoise. Canettes de bière, sirops mul- de
-ticolores, montés par le mastroquet d'en face. Cigares
-d'un sou. Paget ne voulait pas qu'on dépensât l'argent {4
+[p. 47] Réception bourgeoise. Canettes de bière, sirops multicolores, montés par le mastroquet d'en face. Cigares
+d'un sou. Paget ne voulait pas qu'on dépensât l'argent
 du peuple en londrès.
-._ — Des cigares d'un sou. Je n'en veux plus d'autres
+— Des cigares d'un sou. Je n'en veux plus d'autres
 ici, avait-il ordonné impérieusement.:
 Pendant le règne éphémère de Paget, les londrès
 furent remplacés par les petits bordeaux. Seule réforme
@@ -935,7 +921,7 @@ Milieu de mai. Une après-midi, nous voyons flamber,
 à la porte de l'échoppe de la rue du Croissant, où nous
 vendons le Père Duchéne, la face ronde et fleurie de
 Paget. Treillard, mis par la Commune à la tête de
-E. l'Assistance publique, vient de le nommer à la direction
+l'Assistance publique, vient de le nommer à la direction
 de l'Hôtel-Dieu.
 4 — Eh quoi! vous ne venez seulement pas me voir!
 Demain, on vous attendra à déjeuner... Je ne fais que
@@ -943,14 +929,13 @@ passer.
 — Entendu. A demain.
 Le lendemain, nous étions, Vermersch, Humbert et
 moi, au parvis Notre-Dame. Paget nous attendait, faisant les cent pas devant le portail.
-1 — Ah! si ma mère me voyait! nous dit en nous
+— Ah! si ma mère me voyait! nous dit en nous
 abordant, d'un accent tout ému, Paget, ce qu'elle serait
-b. heureuse! Dire qu'elle m'en veut toujours de n'être
+heureuse! Dire qu'elle m'en veut toujours de n'être
 (1) Après les élections du 26 mars, la Commune nomma une
 commission de l'enseignement. Le 20 avril, elle choisit Vaillant
 1 comme délégué à l'instruction publique.
 
-quelques-uns de la Commune
 [p. 48] qu'officier de santé et de ne pas prendre mes inscriptions pour le doctorat. Mais maintenant...
 
 C'était une des sorties familières de notre vieil ami,;
@@ -958,10 +943,10 @@ qui songeait toujours, malgré ses cinquante ans passés,
 à passer son doctorat pour contenter sa maman.
 
 Nous franchissons le portique de l'hôpital. Paget nous
-précède. Il gravit l'escalier, d'un aïr digne, son éternelle
+précède. Il gravit l'escalier, d'un air digne, son éternelle
 calotte dansant au bout de son bras. Nous allions nous
 engager dans un long corridor, quand Paget se retourne,
-et, d'un aïr triomphant:
+et, d'un air triomphant:
 
 — Eh bien! jeunes gens, vous ne remarquez rien?:
 
@@ -996,34 +981,33 @@ Une commission est instituée pour substituer de nouveaux noms dans toutes les s
 Le directeur de l'Assistance publique,:
 
 [p. 49] Pur n'a pas perdu de temps.
-— Ah! les saints! Ce que je les ai. badigeonnés! Ça -
+— Ah! les saints! Ce que je les ai. badigeonnés! Ça
 n'a pas été long... Ils n'y reviendront plus.;
-b. Nous traversons ainsi — je crois bien que Paget,
+Nous traversons ainsi — je crois bien que Paget,
 dans sa joie, nous fit faire le tour de la maison — de
-- nombreux corridors, dont les inscriptions d'hier — cor_ ridor saint ou sainte quelque chose — avaient disparu
+nombreux corridors, dont les inscriptions d'hier — corridor saint ou sainte quelque chose — avaient disparu
 pour faire place à des appellations plus conformes au
-. décret du directeur de l'Assistance pubiique de la
-Tout le calendrier révolutionnaire avait été mis à
-1 contribution. Paget, en vieux proudhonien, n'avait pas
-oublié son maitre.
+décret du directeur de l'Assistance publique de la
+Commune. Tout le calendrier révolutionnaire avait été mis à
+contribution. Paget, en vieux proudhonien, n'avait pas
+oublié son maître.
 — Au moins, lui dis-je, tu as eu soin de ne pas mettre
 trop près l'un de l'autre Barbès et Blanqui.
-É Paget me lança un coup d'œil qu'il chercha à rendre
+Paget me lança un coup d'œil qu'il chercha à rendre
 sévère. Et subitement : —
 Et ce n'est rien que cela. Vous allez voir mes
 sœurs.
-É la gloire de Paget
-Le Paget nous a fait préparer, dans une embrasure de
-._ fenêtre du réfectoire, une petite table. Le vieux tiate, qui a toujours vécu durement, ne possède à
+la gloire de Paget
+Paget nous a fait préparer, dans une embrasure de
+fenêtre du réfectoire, une petite table. Le vieux tiate, qui a toujours vécu durement, ne possède à
 l'hôpital qu'une petite chambrette, semblable à celle
 que je lui connais depuis deux ans dans un modeste
 hôtel meublé. Pas de service spécial pour le citoyen
-; directeur. Pas de domestiques autres que ceux qui servent les malades. Sur la table, dans une assiette, un
-paquet de cigares « d'un sou les mêmes qui ornaïent
+directeur. Pas de domestiques autres que ceux qui servent les malades. Sur la table, dans une assiette, un
+paquet de cigares « d'un sou », les mêmes qui ornaïent
 les soucoupes du ministère de l'instruction publique,
 pendant son intérim après le 18 mars.
 
-quelques-uns de la Commune
 [p. 50] Paget nous dit ses rêves administratifs.
 
 — Il faudra déménager cette vieille baraque où nous
@@ -1037,7 +1021,7 @@ coups de canon, bientôt.
 
 Paget reste songeur. —
 
-cependant toujours bien, là-bas! nous dit-il
+Ça va cependant toujours bien, là-bas! nous dit-il
 en montrant l'horizon.
 
 — Oh! très bien! très bien! répondis-je, désolé de
@@ -1046,7 +1030,7 @@ lavoir inquiété.
 Paget, qui avait douté un instant de la stabilité de sa
 direction, sembla satisfait. Nous avions fini le déjeuner.
 
-à — Et maintenant, venez voir mes bonnes sœurs.
+— Et maintenant, venez voir mes bonnes sœurs.
 
 — Tes sœurs! —
 
@@ -1071,48 +1055,46 @@ maintenant en sœurs de la Commune.
 [p. 51] Le visage de Paget rayonne. Ce qu'il ne nous dit pas,
 est que lui, révolutionnaire enragé, mais le meilleur
 set le plus doux des hommes, admire ces braves filles,
-Md'un dévouement et d'une abnégation sans bornes.
+d'un dévouement et d'une abnégation sans bornes.
 
 Si Paget aime ses sœurs, les Augustines le lui rendent bien. Quand l'armée entra, quelques jours après
 
 notre visite, elles lui offrirent un refuge chez elles, dans
 
-Meur maison. Et c'est ainsi que notre vieux Paget fut
+leur maison. Et c'est ainsi que notre vieux Paget fut
 
 Sauvé de l'exécution sommaire.
 
 ! Et puisqu'elles m'ont fait une concession sur le
 
-Mcostume, reprend notre ami, je n'ai pas voulu être en
-este avec elles. Approchez-vous. Dérangez ce bouquet
+costume, reprend notre ami, je n'ai pas voulu être en
+reste avec elles. Approchez-vous. Dérangez ce bouquet
 
 de lilas à la tête du lit. Ma foi, vous voyez, derrière,
 
 Péest un Christ. Ceux qui ne veulent pas le voir ne
 
-1 joient que les lilas. Voilà tout.
+voient que les lilas. Voilà tout.
 
 Nous restions ébahis.
 
 Ce Paget! Était-il malin!
 
-Mais nous n'en avions pas fini de nos étonne-
-
-ents.
+Mais nous n'en avions pas fini de nos étonnements. —
 
 Là-bas... ces grosses gerbes de fleurs... continue
 
-AU Et il fait glisser lui-même, sur le marbre d'une conole, — nous croyons que c'est une console — les vases
+AU Et il fait glisser lui-même, sur le marbre d'une console, — nous croyons que c'est une console — les vases
 
 Pleins de fleurs des champs.
 
 Eh bien oui! C'est l'autel! Que diable! On n'est
 as un ogre, pour être de la Commune! N'est-ce pas,
-ma sœur ajouta Paget en interrogeant du regard
+« ma sœur ajouta Paget en interrogeant du regard
 une des religieuses qui nous accompagne.
 
 La sœur rit avec nous, de bon cœur, de l'innocent
-übterfuge du directeur de la Commune.
+subterfuge du directeur de la Commune.
 Et cependant, dit l'une d'elles, M. le directeur ne
 nous permet pas tout. Il nous a refusé ce matin.
 
@@ -1132,9 +1114,9 @@ Le fonctionnaire se réveilla à ce moment:
 
 — Mon vieux Paget, Treillard ferait comme nous.
 
-Il est temps de partir. Le Père Duchéne du lendemäin
+Il en rirait... Il est temps de partir. Le Père Duchéne du lendemain
 nous réclame. Nous longeons, pour gagner la porte du
-parvis, les corridors illustrés des noms des révolutionpaires aimés de Paget.
+parvis, les corridors illustrés des noms des révolutionnaires aimés de Paget.
 
 — Et surtout, lui disons-nous en le quittant, ne va}
 pas, pour faire plaisir à tes sœurs, rétablir les noms
@@ -1153,12 +1135,12 @@ partir pour Lons-le-Saunier.
 Je fis l'étonné. Qu'avait donc fait M. Paget?
 
 — Ah! mais, monsieur, c'est pour les affaires
-Paris qu'on l'a arrêté... C'était un bien brave homme
+de Paris qu'on l'a arrêté... C'était un bien brave homme
 Vous le connaissiez?
 
 [p. 53] La servante me regardait dans les yeux. Je répondis
 
-! je ne sais plus quoi, que je l'avais vu avec un ami. Je
+je ne sais plus quoi, que je l'avais vu avec un ami. Je
 
 payai ma dépense, et filai, ne soupçonnant point la
 brave fille, mais redoutant la curiosité d'un gendarme
@@ -1169,13 +1151,13 @@ L'arrestation de Paget avait été demandée à la commission d'enquête par M. 
 
 Paget était accusé de complicité dans la tentative
 
-1 d'incendie de Notre-Dame.
+d'incendie de Notre-Dame.
 
 ( — Le gouvernement de l''Hôtel-Dieu
 
 — dit M.de Quinsonas,
 
-. — avait été confié par la Commune à un nommé Paget-
+— avait été confié par la Commune à un nommé Paget-
 
 Lupicin. Il y avait là quatre internes en pharmacie. Ces
 
@@ -1185,7 +1167,7 @@ jeunes gens lui ont demandé les pompes de l''Hôtel-Dieu
 
 ont été refusées. Je ne sais si ce Paget-Lupicin est arrêté.
 
-Le général en a-til connaissance?
+Le général en a-t-il connaissance?
 
 — Je n'en sais rien,
 
@@ -1212,7 +1194,7 @@ contre la Commune, officier d'ordonnance du général Cissey.
 
 quelques-uns de la Commune LA
 
-[p. 54] Sa prison finie, Paget, qui avaït usurpé toutes sortes
+[p. 54] Sa prison finie, Paget, qui avait usurpé toutes sortes
 de fonctions, en dehors de la pacifique mission de
 directeur de l'Hôtel-Dieu, fut pris de terreurs. Il se
 réfugia à Saxon, dans le Valais, d'où il m'écrivait, le
@@ -1225,7 +1207,7 @@ de prison et que j'aie purgé la condamnation qui me frappait d'un an de détent
 Je n'ai été condamné que pour usurpation de fonctions à
 l''Hôtel-Dieu. Je crains qu'on ne revienne à la charge pour
 
-? usurpation au ministère de l'instruction publique et à celui
+usurpation au ministère de l'instruction publique et à celui
 des travaux publics. Je ne suis plus assez fort pour passer
 des mois et des années en cellule.
 
@@ -1243,7 +1225,7 @@ de longue durée. Un journal du Valais, que j'ouvris un
 jour dans un café, à Zurich, annonçait la mort subite
 du « docteur Paget, le sympathique proscrit ».
 
-15 [p. 55] mai 1871. Au ministère de la justice. Cinq heures.
+[p. 55] mai 1871. Au ministère de la justice. Cinq heures.
 
 [La colonne est par terre. Je ne m'en irai pas sans dire
 
@@ -1251,25 +1233,25 @@ du « docteur Paget, le sympathique proscrit ».
 
 investi des hautes fonctions de concierge du ministère
 le la justice — de la délégation disions-nous — Besson
-quitte plus le large et magistral fauteuil qui orne la
+ne quitte plus le large et magistral fauteuil qui orne la
 
-Moge d'entrée de la rue Cambon. Ce fauteuil est pour
+loge d'entrée de la rue Cambon. Ce fauteuil est pour
 
 IL un trône. Je suis sûr qu'il ne le changerait pas pour
 
 à chaise du délégué lui-même.
 
-À Besson est venu quelquefois avec moi pendant le
+Besson est venu quelquefois avec moi pendant le
 
-ège à la brasserie Saint-Séverin. Je l'ai rencontré pour
+siège à la brasserie Saint-Séverin. Je l'ai rencontré pour
 
 Ma première fois à la manufacture d'armes du quai
 
 d'Orsay. Mon bataillon, le 248°, tardant d'être armé,
 
-lai fini par regarder avec dédain, presque avec honte,
-nes brillants galons de lieutenant. J'ai rencontré un
-our mon vieux professeur et ami Moutier, qui m'eneignait la physique à l'institution Barbet, rue des
+j'ai fini par regarder avec dédain, presque avec honte,
+mes brillants galons de lieutenant. J'ai rencontré un
+jour mon vieux professeur et ami Moutier, qui m'eneignait la physique à l'institution Barbet, rue des
 
 Feuillantines, vers 1863.
 
@@ -1279,23 +1261,23 @@ fait maintenant des cartouches au lieu de tabac. Vous
 Voilà comment je fis des cartouches jusqu'au 22 janvier. Le lendemain, ma foi, je jugeai plus prudent de
 ne plus reparaître à mon poste. N'avais-je pas promis
 
-; quelques-uns de la Commune [p. 56] À
+[p. 56] À
 aux amis, en cas de succès de l'émeute, de livrer lake
 manufacture, et bien entendu, les cartouches avec elle?k1
 
-Besson faisait, lui aussi, des cartouches, ou plutôthk
+Besson faisait, lui aussi, des cartouches, ou plutôt
 nous étions, l'un et l'autre, surveillants d'un atelier delp
 cinq ou six cents jolies filles, qui collaient les amorcesk
 au fulminate. Parfois, une amorce éclatait. Toute une;
 tablée s'envolait, pour revenir bien vite, comme del
 gentils papillons. »
 .
-Je crois bien que ce furent mes conseils subversifsk;;
+Je crois bien que ce furent mes conseils subversifs;;
 qui détournèrent Besson de la bonne voie, et qui le lan-}},;
-cèrent dans le mouvement. Il était du onzième, un Can
+cèrent dans le mouvement. Il était du onzième, un
 arrondissement dévoué d'avance à la Commune. Quand};
 vint le 18 mars, Besson marcha sur l'Hôtel de Ville aveckk;:
-son bataillon. Le
+son bataillon.
 Quelques jours plus tard, je ne fus qu'à demi étonné;
 en le voyant entrer dans notre échoppe du Père};
 Duchéne, rue du Croissant.
@@ -1305,10 +1287,10 @@ Protot. Je veux entrer à la justice.
 déjeune au ministère ce matin.
 A midi, nous étions au ministère. A l'heure de lal}
 table, Besson prit place près de moi. C'était une joie,
-pour ce brave garçon de manger avec une fourchetié
+pour ce brave garçon de manger avec une fourchette
 marquée au chiffre royal et d'asseoir son postérieur
 sur les mêmes sièges où s'étaient reposés peut-être
-des derrières de princesses. IL
+des derrières de princesses.
 — Cette fois, ça y est bien, me disait-il en se
 rant. Nous sommes chez nous.
 Le lendemain, quand je revins place Vendôme, je}.
@@ -1316,47 +1298,44 @@ trouvai Besson rayonnant. Je ne sais quelle fonction
 avait été confiée. En capote verte, le képi vainqueur, il
 
 [p. 57] usait avec vivacité dans un groupe de fédérés qui
-“Igardaient la grande porte de la place Vendôme.
+“gardaient la grande porte de la place Vendôme.
 Je revoyais Besson chaque fois que j'allais voir
 ‘Protot.
 A Un jour, c'était dans les premiers de mai, Besson me
 “prit à part et m'emmena dans le jardin, ayant, disait-il,
 à me confier quelque chose de grave.
-À" — J'ai besoin de ta protection, me dit-il.
+— J'ai besoin de ta protection, me dit-il.
 ù ‘une bonne place libre. Le vieux réactionnaire qui était
-ï encore concierge ces jours-ci à la porte de la rue
+encore concierge ces jours-ci à la porte de la rue
 Cambon s'en va. Ce n'est pas trop tôt. On peut me
 confier ça. Sûr, que je ne laisserai passer personne de
 1 suspect. Enfin, parles-en au délégué... Ma femme
 viendrait avec moi... Ce qu'elle serait contente d'être
-ja: Et puis, c'est pour la vie... Une place sûre.
+là: Et puis, c'est pour la vie... Une place sûre.
 Je regardai ce brave Besson. Il ne se doutait donc de
 rien! Il croyait fermement que cela allait durer toujours!
 Ii ne connaissait pas, l'excellent garçon, le mot
-profond de la vieille Lætitia, qui au milieu des splen-
--deurs de la cour impériale, regardait du coin de l'œil,
+profond de la vieille Lætitia, qui au milieu des splendeurs de la cour impériale, regardait du coin de l'œil,
 avec méfiance, toutes ces dorures et tous ces falbalas.
 « Pourvou que ça doure! » grommelait, avec son accent
 italien, la mère de César.
-Besson, li, n'avait aucune méfiance. Quand, du portail du ministère où il plastronnait, il avait vu, pendant
+Besson, lui, n'avait aucune méfiance. Quand, du portail du ministère où il plastronnait, il avait vu, pendant
 : le jour, scier la colonne, ou caracoler quelques brillants
 officiers de l'état-major, installé dans l'hôtel en face, sa
 tranquillité d'âme était complète.
 — Un gouvernement qui a le toupet de foutre en bas
 Napoléon, se disait-il, ça doit être un gouvernement fort.
-à Et Besson croyait, hélas! plus confiant que la mère
-- de César, que cela ne finirait jamais.
+Et Besson croyait, hélas! plus confiant que la mère
+de César, que cela ne finirait jamais.
 
-: quelques-uns de la Commune RER
-
-[p. 58] Son rêve fut réalisé. Il fut nommé. ne
+[p. 58] Son rêve fut réalisé. Il fut nommé.
 
 Si Besson ne connut que huit jours la joie et l'orgueil
 du fonctionnaire important qu'est le concierge de la rue
 Cambon, il savoura ces huit jours de pouvoir avec
-délices. …
+délices.
 
-Il voulut absolument qu'un soir nous allions, Vermersch À
+Il voulut absolument qu'un soir nous allions, Vermersch
 et moi, dîner chez lui, dans sa loge officielle. «
 
 La femme de Besson, une forte et gentille ménagère,
@@ -1384,33 +1363,33 @@ là-bas — tout cela était bien fait pour nous serrer le
 cœur. —
 
 Mon vieux, — me dit subitement Vermersch avec
-cette pointe d'ironie gouaïlleuse qui était pour lui une
+cette pointe d'ironie gouailleuse qui était pour lui une
 pose constante — les gens comme Besson sont les vrais
-heureux. Je te parie qu'il dort maintenant à poings fermés avec sa fen:me.
+heureux. Je te parie qu'il dort maintenant à poings fermés avec sa femme.
 
 [p. 59] — À moins qu'il ne soit à ronfler dans son fauteuil,
-? répondis-je en riant.
+répondis-je en riant.
 Quinze jours plus tard, le mercredi 24 mai — le
-4 ministère de la justice avait été occupé par les troupes
-À le mardi — je rencontrai Besson, boulevard Voltaire, à
+ministère de la justice avait été occupé par les troupes
+le mardi — je rencontrai Besson, boulevard Voltaire, à
 mi-chemin du Château-d''Eau. Équipé, son chassepot à
-main. —
+la main. —
 Eh bien! Et ton fauteuil? lui dis-je en riant.
 Son fauteuil, hélas! il ne le reverrait plus. Il avait,
-7 même dû, pour échapper aux Versaillais, laisser entre
+même dû, pour échapper aux Versaillais, laisser entre
 leurs mains sa magnifique batterie de cuisine. Adieu les
-bonnes soirées, les diners tranquilles entre amis, adieu
+bonnes soirées, les dîners tranquilles entre amis, adieu
 les honneurs, et la satisfaction d'une bonne place pour
 la vie, avec la retraite au bout.
 — Et qu'est-ce que tu fais par ici? lui demandai-je.
 — Eh bien; mais, j'ai rejoint mon ancien bataillon.
-Cela ne va pas être longtemps sans ronfler. Pour l'ink stant, je crois que nous allons foutre le feu là-dedans.
+Cela ne va pas être longtemps sans ronfler. Pour l'instant, je crois que nous allons foutre le feu là-dedans.
 Et il montrait l'église Saint-Ambroise.
-Nous nous quittàmes.
+Nous nous quittâmes.
 Je n'entendis jamais plus parler de Besson.
 Longtemps, ses proches cherchèrent à connaître son
 sort. L'infortuné, brave autant que simple et dévoué,
-. futil un de ceux que l'on fusilla à la Roquette, et
+fut-il un de ceux que l'on fusilla à la Roquette, et
 desquels M. de Mun a dit qu'ils étaient morts « avec
 insolence (1) Dort-il dans quelque square ou dans
 quelque fosse creusée dans les nécropoles après le
@@ -1432,11 +1411,11 @@ une toute petite salle. A gauche, le comptoir. Encadrée
 par les vases de métal argenté, garnis de cuillères à
 café, à mazagran et à soda, trône devant une glace
 
-: mouchetée de taches grisâtres, la caissière, blonde et
+mouchetée de taches grisâtres, la caissière, blonde et
 forte.
 
 Le patron, Huber, petit, l'air d'un employé correct,
-bras, salue le client..
+jaquette noire vernissée, cheveux rebelles, serviette au bras, salue le client..
 
 Bonjour, monsieur Vallès.. Monsieur Humbert...
 Monsieur Maroteau.….
@@ -1449,24 +1428,24 @@ A droite, la salle est assez vaste. Tables de marbre
 blanc. Piano au fond. Le soir, la petite brasserie est
 
 quelques-uns de la Commune ARE Li:
-[p. 64] un café-chantant, un beuglant. Pauvre beuglant, dont ni:
-la partie musicale est confiée à une seule artiste, une il
+[p. 64] un café-chantant, un beuglant. Pauvre beuglant, dont
+la partie musicale est confiée à une seule artiste, une
 grosse fille brune, courte sur pattes, les joues colorées,
-que nous appelons Rebecca. #0
+que nous appelons Rebecca.
 Dès que les clients d'après-diner sont une demi de:
 douzaine, assis devant leurs mazagrans ou leurs
-canettes, Rebecca s'accoude à la planchette du piano. À
-L'accompagnateur, qui plaque ses accords rétribués par 3%
+canettes, Rebecca s'accoude à la planchette du piano.
+L'accompagnateur, qui plaque ses accords rétribués par
 une demi-douzaine de bocks gratis, quitte son verre
 entamé, et, la pipe fumante aux dents, s'assied au
 tabouret.
-Rebecca revêt, pour la soirée chantante, un vague A
+Rebecca revêt, pour la soirée chantante, un vague
 costume de Suissesse, jupe rouge et corsage de velours
 noir à chaïînettes d'argent, suffisamment décolleté pour
 découvrir la naissance d'une gorge opulente et rose.
 Quand le silence s'est fait, la chanteuse ronronne, d'une
 voix fluette et chevrotante, une rengaine idiote, toujours la même. Je l'ai entendue si souvent, que jai
-conservé dans ma mémoire, d'où certainement, hélas, DER
+conservé dans ma mémoire, d'où certainement, hélas,
 il ne s'échappera plus, le refrain:
 J'en ai de toutes les façons
 Voilà la marchande /bis)
@@ -1479,7 +1458,7 @@ la soirée.
 Rebecca, elle, s'en va. Son service est fini. Elle
 occupe là-haut, dans les combles, une chambre débarras, où elle remise son costume de Suissesse et où,
 
-spi [p. 65] dit-on, elle n'est pas trop cruelle au client qu'elle a su
+[p. 65] dit-on, elle n'est pas trop cruelle au client qu'elle a su
 charme. Parfois, elle ne fait que sauter de la porte
 d'Huber à celle d'en face, de l'autre côté des marches
 de l'escalier de pierre, à la Dame Blanche, le caboulot
@@ -1519,7 +1498,7 @@ Maroteau, Humbert, Francis Enne, Longuet, étaient
 des fidèles de chez Huber. Vermorel y faisait de
 
 quelques-uns de la Commune De:
-[p. 66] courtes apparitions, restant debout dans sa longue 2%
+[p. 66] courtes apparitions, restant debout dans sa longue
 lévite noire de prêtre. Rigault, Breuillé, (1) Dacosta, (2)
 Callet, (3) Albert Fermé, qui venait de faire paraître
 ses deux petits livres sur les procès de Strasbourg et
@@ -1527,10 +1506,10 @@ de Boulogne. Édouard Roullier quittait, pour nous rejoindre chez Huber, son éc
 Sommerard. Paget-Lupicin arrivait toujours tête nue,
 sa calotte de vieille fourrure usée serrée sous l'aisselle,
 soufflant dans ses doigts d'étudiant quinquagénaire.
-Des amis. Soubeiran, qui mourut, il y a deux ou trois Di,
+Des amis. Soubeiran, qui mourut, il y a deux ou trois
 ans, secrétaire-rédacteur à la Chambre. Gustave Puissant, l'auteur des Écrevisses du Petit Auguste. Un
 étudiant en médecine, Herluison, que Vallès s'entêtait
-à appeler « Ver luisant parce qu'il l'avait, disait-il,
+à appeler « Ver luisant », parce qu'il l'avait, disait-il,
 surpris à lancer de tendres œillades à Rebecca.
 — Allons, Ver luisant, assieds-toi là, disait Vallès
 de sa grosse voix d'Auvergnat rieur,
@@ -1552,12 +1531,12 @@ Madame, sous vos pieds, dans l'ombre, un homme est là «
 Qui vous aime, perdu dans la nuit qui le voile:
 « Qui souffre, ver de terre amoureux d'une étoile, »
 
-ê [p. 67] montrait des reproductions photographiques de lettres
+[p. 67] montrait des reproductions photographiques de lettres
 d'Émile Ollivier, qu'il se proposait de porter le soir à un
 journal ami, le Rappel ou la Marseillaise.
 Entre Albert Fermé. Et, après lui, Vermorel.
 
-: Albert Fermé, trapu, la barbe noire entière, l'œil vif
+Albert Fermé, trapu, la barbe noire entière, l'œil vif
 et perçant, est en frac, cravate blanche et bottines
 vernies. —
 
@@ -1583,26 +1562,24 @@ cravate blanche, qui revenait de chez Ollivier.
 Pi! Les deux cadrans sont toujours là. A certains jours,
 quand on avait assez de la chanson de Rebecca, on se
 retrouvait aux Cadrans. Edouard Roullier, qui traînait
-toujours, accroché à sa blouse, quelqu'un de ses ionomnbrables mioches, trouvait qu'Huber était bien loin.
-Paget-Lupicin logeait dans un hôtel meublé du quai 3)
+toujours, accroché à sa blouse, quelqu'un de ses innombrables mioches, trouvait qu'Huber était bien loin.
+Paget-Lupicin logeait dans un hôtel meublé du quai
 voisin, l'Hôtel de Suède. Il était tout de suite aux
-à Cadrans.
+Cadrans.
 LOTS Le mot d'ordre se donne, le matin, au déjeuner:
 — Ce soir, on ira aux Cadrans. Dans la salle du
 haut. Aux billards.
 C'est dans cette salle du haut des Cadrans que nous
-passâmes l'une des plus tragiques soirées de cette der-
-À nière année de l'Empire. ne
+passâmes l'une des plus tragiques soirées de cette dernière année de l'Empire.
 Le 10 janvier, avant diner, je fais les cent pas autour
 des billards, dans la salle déserte. J'attends une figure
 amie... Un homme débouche de l'escalier qui descend
-au rez-de-chaussée. C'est Sornet, qui, plus tard, après ni
-avoir été le gérant du petit brülot, la Misère, que jefis
+au rez-de-chaussée. C'est Sornet, qui, plus tard, après
+avoir été le gérant du petit brülot, la Misère, que je fis
 avec Passedouet, (1) sera gérant du Père Duchéne.:
 : ( La Misère, journal quotidien, format quarto, sept numéros,
-du 6 au 12 février 1870. Bureaux: 52-80, boulevard Montparnasse, ME
-Paris. C'est aux bureaux de la Misère que fut mise en vente la bro-
-: chure Les Droits du Travailleur, par le citoyen Paget-Lupicin. REURe
+du 6 au 12 février 1870. Bureaux: 52-80, boulevard Montparnasse,
+Paris. C'est aux bureaux de la Misère que fut mise en vente la brochure Les Droits du Travailleur, par le citoyen Paget-Lupicin.
 
 [p. 69] Sornet se précipite. Il pose son chapeau. Son crâne,
 
@@ -1612,7 +1589,7 @@ flamboie..
 
 LUE Il y a... Mais, tu ne sais donc pas...
 
-Pierre Bonaparte a tué Victor Noir.
+Il y a que Pierre Bonaparte a tué Victor Noir.
 
 Sornet, qui vient du Corps législatif, y a appris la
 terrifiante nouvelle. Il me prend le bras, me fait dégringoler l'escalier.
@@ -1646,32 +1623,27 @@ près de nous. Il demande un journal, le déplie, s'abrite
 derrière. Sûrement, il nous écoute. Roullier, qui, comme
 Rigault, se pique de flairer le mouchard à cent pas,
 
-quelques-uns de la Commune
+[p. 70] s'inquiète. Sa barbe d'insurgé s'agite. Il apostrophe le
 
-[p. 70] s'inquiète. Sa barbe d'insurgé s'agite. Il apostrophe le a
+lecteur peu pressé. Son mufle de gnaff toujours rugissant menace. —
 
-lecteur peu pressé. Son mufle de gnaff toujours rugis-
-
-sant menace. —
-
-Monsieur, vous écoutez notre conversation... Est-ce À
-
-: que, par hasard, tu serais de la maison d'en face?
+Monsieur, vous écoutez notre conversation... Est-ce
+que, par hasard, tu serais de la maison d'en face?
 
 Tapage.
 
-Nous ne revinmes plus aux Cadrans. 1 À.
+On va se colleter. Nous ne revînmes plus aux Cadrans.
 Quelques amis avaient déjà choisi comme repaire la
 
 brasserie Kræber, en face du théâtre de Cluny. Le lendemain, nous les y avions rejoints, abandonnant, en
-- même temps que les Cadrans, Huber et les paillassons
+même temps que les Cadrans, Huber et les paillassons
 
 de Rebecca.
 Notre court passage chez Huber devait faire une
 victime, en La personne de ce brave Huber lui-même.
 Quand vint la Commune, Huber se souvint de nous,
 
-. qui étions au pouvoir. Il s'en alla, m''a-t-on raconté,
+qui étions au pouvoir. Il s'en alla, m''a-t-on raconté,
 voir Rigault. Il se mit sous sa protection, invoquant les
 bonnes relations de jadis. Bref, il fut, quelques jours
 avant la débâcle, nommé quelque chose comme inspecteur des halles et marchés.
@@ -1680,7 +1652,7 @@ Dénoncé à l'entrée des troupes, conduit à Versailles,
 Huber fut mis aux Chantiers, d'où, fort heureusement
 pour lui, le fit sortir une ordonnance de non:-lieu.
 
-[p. 71] Mai 1870. Boulevard Saint-Germain. Face, ou à peu FER
+[p. 71] Mai 1870. Boulevard Saint-Germain. Face, ou à peu
 près, au théâtre Cluny. Au coin de la rue Saint_ Jacques et d'un cul-de-sac, longtemps occupé par un
 4 marchand d'antiquités médiocres, disparu à la suite du
 percement de la rue Dante. La maison, qui porte le
@@ -1697,48 +1669,47 @@ que lui a valu sa condamnation. André Gill, qui crayonne
 là, dans l'isolement de l'après-midi, ses projets de charges
 de l'Éclipse. Vermersch. Charles Frémine, (1) qui vient
 de publier chez Lemerre son premier volume de vers,
-: (1) Frémine (Charles), poète et journaliste. Rédacteur au Rappel.
+(1) Frémine (Charles), poète et journaliste. Rédacteur au Rappel.
 Sous le siège, de la baiterie du parc Notre-Dame. Ne prit pas part
 à la Commune. Mort en 1906.
 
 quelques-uns de la Commune
 : [p. 72] Floréal. Henri Bellengre, qui est de tous les journaux
-de Vallès, grande et petite Rue. Un peïntre, Noro, attelé
+de Vallès, grande et petite Rue. Un peintre, Noro, attelé
 à une grande toile, les Derniers Montagnards; il sera,
-en mai 1871, colonel de la 4° légion. Des étudiants, des 1"
-poètes, dont je retrouve les minuscules plaquettes dans “1.
+en mai 1871, colonel de la 4° légion. Des étudiants, des
+poètes, dont je retrouve les minuscules plaquettes dans
 l'amas de brochures de l'époque que j'ai conservées:
 les Clochettes, de Léon Roger, qui sera lieutenant de
-; mon 248°, sous le siège; les Pyrénéennes, de Bernard
-Perez, un Méridional aux yeux de feu, étudiant en droit,
+mon 248°, sous le siège; les Pyrénéennes, de Bernardin Ferez, un Méridional aux yeux de feu, étudiant en droit,
 pion à l'occasion, parti au moment de la guerre, et dont
 “personne n'eut plus de nouvelles.
 
 Une note spéciale à ce brave baron de Ponnat, baron
-authentique, blanquiste et athée. Épais, chauve, vers À
+authentique, blanquiste et athée. Épais, chauve, vers
 la cinquantaine, toujours trottinant, le baron arrive,
 dépose sur sa table une énorme serviette bourrée de
-papiers, les notes qu'il a prises à la Bibliothèque impériale pour son {listoire des variations de l'Église, parue
+papiers, les notes qu'il a prises à la Bibliothèque impériale pour son Histoire des variations de l'Église, parue
 plus tard, en deux volumes, chez Charpentier. Le baron
 passe toutes ses journées, plongé dans les in-folios de
 Suarez et de saint Thomas d'Aquin. A moins qu'il ne
 rencontre un enterrement civil. Ce jour-là, c'est fête pour
-fougueux libre-penseur qu'est le baron. Le défunt dont
+le fougueux libre-penseur qu'est le baron. Le défunt dont
 passe la dépouille mortelle? De Ponnat ne s'en inquiète
 guère. Il se mêle au cortège. Il arrive au premier rang,
 derrière le corbillard. Il salue les parents, cause au
 besoin. Tout cela pour préparer la scène finale, la célébration des vertus du libre-pensé"r qu'il ne connaît, bien
 entendu, ni d''Eve ni d'Adam. Mais de Ponnat s'est mis
 
-! en tête de faire de la propagande. Il la fait à toute occasion, envers et contre tous, s'il le faut. Personne ne l'empêchera, le mort arrivé à la fosse, de prendre la parole
+en tête de faire de la propagande. Il la fait à toute occasion, envers et contre tous, s'il le faut. Personne ne l'empêchera, le mort arrivé à la fosse, de prendre la parole
 et de jeter sur le cercueil le bouquet de fleurs [p. 73] d'immortelles symbolique. La légende veut que le baron, pour
 _amorcer l'assistance, commence son éloge funèbre par
 
-5 une phrase lapidaire et invariable:
+une phrase lapidaire et invariable:
 
 « Citoyennes et citoyens. C'est toujours avec un nouveau plaisir que je viens sur la tombe d'un libre penseur,
 
-Treillard, un vieux de 48 et de 51, qui devait mourir,
+etc.. » Treillard, un vieux de 48 et de 51, qui devait mourir,
 en mai, fusillé dans la cour de l'École polytechnique;
 son fils Camille, futur lieutenant d'artillerie du parc
 Notre-Dame, sous le siège, viennent chez Krœber. Le
@@ -1758,17 +1729,15 @@ Flamant de Sapho. Flamant, le graveur qui, par amour
 de sa maîtresse, fabrique de faux billets de banque.
 
 Kræber, le patron qui a donné son nom à la brasserie d'en face Cluny, devait nous quitter d'étrange façon.
-Un beau jour, — c'était en septembre, avant l'investissement, — nous nous heurtämes à une devanture baissée. Qu'y a-t-il? Plus de Krœæber?
-
-Krœber, blond, maigre, la physionomie plutôt
+Un beau jour, — c'était en septembre, avant l'investissement, — nous nous heurtämes à une devanture baissée. Qu'y a-t-il? Plus de Krœber? Krœber, blond, maigre, la physionomie plutôt
 bonasse, de rapports aimables, — il ne réclame que
 
 quelques-uns de la Commune
 [p. 74] timidement les arriérés que plusieurs laissent à la
 caisse, — est Allemand.
 
-Est-il parti volontairement? A-til été touché par une
-mesure d'expulsion ? …
+Est-il parti volontairement? A-t-il été touché par une
+mesure d'expulsion ?
 
 Le soir, nous nous retrouvons à la brasserie de la;
 rue Saint-Séverin, chez Glaser, où nous nous arrêtons
@@ -1793,7 +1762,7 @@ appelions toujours, par habitude, chez Kræber, et la
 brasserie Saint-Séverin, que le siège et la Commune
 devaient rendre célèbre.
 
-[p. 75] Place de l'Observatoire. Au coin du boulevard Mont_ parnasse et de l'avenue, bordée de grands marronniers,
+[p. 75] Place de l'Observatoire. Au coin du boulevard Montparnasse et de l'avenue, bordée de grands marronniers,
 qui conduit à la grille de l'établissement scientifique.
 Au rez-de-chaussée, deux salles meublées de tables et
 de bancs de noyer ciré. Bière blonde de Strasbourg,
@@ -1803,7 +1772,7 @@ Au fond de la salle d'entrée, une petite porte, qui, par
 une sente rapide et agreste, conduit à un jardin en
 contrebas, peuplé de bosquets feuillus. Le soir, autour
 des moos et des verres, la causerie y est délicieuse.
-à Nous montons souvent, les soirs d'été, chez Hoffmann,
+Nous montons souvent, les soirs d'été, chez Hoffmann,
 où il fait frais et où nous rencontrons des amis.
 Vermersch est, depuis des années, assidu des soirées
 d'Hoffmann.
@@ -1821,15 +1790,14 @@ peintre d'histoire, élève de Delaroche, Jules Vialle, qui
 amène Picchio, le peintre de la Mort de Baudin. Vialle
 
 s'est battu en 48. Il a conservé la balle qu'il faillit
-recevoir au Palais-Royal, et qu'il détacha de la porte Es,
+recevoir au Palais-Royal, et qu'il détacha de la porte
 contre laquelle elle s'était écrasée. Quand nous allons
-bavarder dans son petit atelier de la rue de la Grande- de:
-Chaumière, où il brosse, à la douzaine, pour les magasins de l'abbé Migne, des chemins de croix et des archevêques « en pied il nous la montre avec orgueil. Un
+bavarder dans son petit atelier de la rue de la Grande-
+Chaumière, où il brosse, à la douzaine, pour les magasins de l'abbé Migne, des chemins de croix et des archevêques « en pied », il nous la montre avec orgueil. Un
 jour, un farceur qui nous avait accompagnés voulait à
 toute fin que la balle qui avait failli tuer le peintre fût
 une balle chassepot. Vialle voulait l'étrangler. Un sculpteur, Lebœuf, qui a fait à Guernesey un buste de Victor
-Hugo, dont les reproductions se vendent dans les libraï- à
-ries du boulevard Saint-Michel. Un protégé de Nefftzer,
+Hugo, dont les reproductions se vendent dans les librairies du boulevard Saint-Michel. Un protégé de Nefftzer,
 qui collabore de-ci de-là au Temps, un grand Alsacien
 blond, Ritzinger. De temps à autre, l'écrivain catholique Constant Thirion, qui abandonne, pour venir chez
 
@@ -1841,25 +1809,25 @@ phrases de combat:
 — Enfin, vous me direz ce que vous voudrez. Mais
 j'ai constaté aujourd'hui que l'on parle encore de
 Bossuet au cabaret.
-Seul, devant sa chope, dans la salle du rez-dechaussée, son dogue noir assis sur la banquette, l'auieur du Vandalisme révolutionnaire, alors professeur
+Seul, devant sa chope, dans la salle du rez-dechaussée, son dogue noir assis sur la banquette, l'auteur du Vandalisme révolutionnaire, alors professeur
 à Sainte-Barbe, Eugène Despois.
 Un soir, quelques jours avant la déclaration de
 
-3 [p. 77] ni re, j'entre chez Hoffmann avec Rogeard. Personne.
-Nous descendons au jardin. Cinq ans d'exil ont assom__ bri Rogeard. Il désespère. IL me dit ses rancœurs.
+[p. 77] ni re, j'entre chez Hoffmann avec Rogeard. Personne.
+Nous descendons au jardin. Cinq ans d'exil ont assombri Rogeard. Il désespère. IL me dit ses rancœurs.
 Quoi! personne ne se lèvera pour jeter bas le régime
 abhorré… J'écoute, silencieux... Je laisse le vieux
-maître épancher ses tristesses.. Mais voilà que,de lun
-7, des bosquets, une voix nous arrive: CE
-È Non, la jeunesse n'est pas morte!
-à. Dans sa colère, elle a surgi...
+maître épancher ses tristesses.. Mais voilà tpie, de l'un
+des bosquets, une voix nous arrive:
+Non, la jeunesse n'est pas morte!
+Dans sa colère, elle a surgi...
 Rogeard s'est tu... Sa large face, naturellement
 colorée, flamboie... —
 Vous voyez, dis-je.
-a Le chanteur fredonne le couplet jusqu'au bout.
+Le chanteur fredonne le couplet jusqu'au bout.
 Vous riez, parce qu'il sommeille.
 Prenez garde qu'un beau matin
-ne s'éveille!
+Il ne s'éveille!
 Il ne dort que sur une oreille,
 Le lion du Quartier Latin.
 La chanson, (1) que le chanteur ne dit qu'à mi-voix, —
@@ -1891,16 +1859,14 @@ mélancolique.
 
 Nous ne devions revoir que longtemps, longtemps
 après, le coin du boulevard Montparnasse et de l'avenue
-de l'Observatoire. Et, encore, ne revimes-nous pas Hoffmann, ni ses tables de bois ciré, ni ses bosquets pro-
-
-. pices aux bonnes causeries. Une lourde maïson de six:
+de l'Observatoire. Et, encore, ne revîmes-nous pas Hoffmann, ni ses tables de bois ciré, ni ses bosquets propices aux bonnes causeries. Une lourde maison de six:
 étages s'était élevée, étouffant pour jamais les bavardages, les rires et les chansons d'autrefois. A la place
 où, pensif, caressant sa longue barbe noire semée de
 fils d'argent, s'asseyait Eugène Despois, un employé
 travaille, aujourd'hui, derrière un guichet. La maison
 est un bureau de poste.
 
-è [p. 79] l'Empire
+[p. 79] l'Empire
 
 Rue Saint-Séverin. La deuxième maison à gauche,
 
@@ -1924,7 +1890,7 @@ Une belle chambrée, quand nous sommes là, le soir,
 sur le coup de dix ou onze heures. Tous, à quelques
 rares exceptions, plus tard, de la Commune. Les uns
 
-quelques-uns de la Commune Me [p. 80] à
+[p. 80] à
 à l'Hôtel de Ville: Vallès, Longuet, Vaillant, Rigault,
 
 Tridon, Courbet. (3) Vermersch (qui vient rarement),
@@ -1936,7 +1902,7 @@ il ira, lui aussi, au bagne. Roullier, Briosne, Ducasse,
 Teulière, orateurs en vogue dans les réunions publiques.
 Passedouet sera maire du treizième et mourra, comme
 
-. Maroteau, en Calédonie. Maître sera chef de bataillon.
+Maroteau, en Calédonie. Maître sera chef de bataillon.
 
 ; Caulet de Tayac, directeur de la prison de la Santé. A
 cette table sont assis une demi-douzaine d'habitués qui
@@ -1945,13 +1911,13 @@ iront, à côté de Rigault et de Ferré, à la préfecture de
 
 police: Breuillé, Levraud, Costa (les deux frères),
 
-- Sornet. Aconin, adjoint au Panthéon après avoir été
+Sornet. Aconin, adjoint au Panthéon après avoir été
 
 capitaine au 248. Eudes (5) et Brideau, (6) qui seront
 pris pour l'affaire de La Villette, condamnés à mort,
 délivrés, à la veille d'être fusillés, par le Quatre-
 
-Melliet (Léo). Membre de la Commune (treizième arrondissenent). Membre du Comité de Salut public (2 mai). Commissaire
+(1) Melliet (Léo). Membre de la Commune (treizième arrondissement). Membre du Comité de Salut public (2 mai). Commissaire
 civil délégué, à l'armée de l'aile gauche (Wroblewski).
 
 (2) Oudet (Émile), peintre sur porcelaine. Membre de la Commune (dix-neuvième arrondissement). Membre de la commission:
@@ -1966,8 +1932,7 @@ Membre du Comité central. Arrêté, il s'échappa et fit dès lors une:
 violente opposition à la Commune. Condamné à mort, commué
 aux travaux forcés.
 
-Eudes (Emile), membre de la Commune (onzième arrondisse
-ment). Membre du Comité de Salut public (10 mai). Condamné à
+(5) Eudes (Emile), membre de la Commune (onzième arrondissement). Membre du Comité de Salut public (10 mai). Condamné à
 mort (29 août 1870), avec Brideau, pour l'affaire de La Villette.
 
 (6} Brideau (Gabriel), chef de la police municipale sous la Commune. Condamné à mort. Mort à Londres pendant l'exil.
@@ -1975,26 +1940,26 @@ mort (29 août 1870), avec Brideau, pour l'affaire de La Villette.
 [p. 81] Septembre. Pilotell sera commissaire spécial de police; Se
 il arrêtera Gustave Chaudey. Un ancêtre à la moustache
 de Gaulois, déjà blanchie, Pilhes, ancien représentant
-4 du peuple, ex-prisonnier de Belle-Isle, qui sera, comme
+du peuple, ex-prisonnier de Belle-Isle, qui sera, comme
 Eudes, Brideau, Breuillé, de La Villette, en août qui vient.
 Dès que nous eûmes accaparé la salle de la petite
 brasserie, la police a eu l'œil sur nous.
-ne Chaque soir, des hommes rôdent autour de notre
+Chaque soir, des hommes rôdent autour de notre
 repaire. Peu d'entre eux s'avisent d'entrer.
-À Un soir, ils se décident, cependant. Rigault est là. Il
+Un soir, ils se décident, cependant. Rigault est là. Il
 se précipite, la tabatière ouverte.
 — Allons, tel et tel, — il les nomme par leurs noms,
 — une prise, hein!
 ; Les deux pauvres diables rebroussent vite chemin,
 sous nos rires.
 Nous causons, trois ou quatre. Entre un ami. Il est
-accompagné d'un tout jeune homme, brun, pâle, mous_ tache fine.
+accompagné d'un tout jeune homme, brun, pâle, moustache fine.
 — Un ami... Antoine.
-Antoine est neveu de Blanqui. Le fils de l'admirable à
-4 sœur de l'éternel prisonnier.
+Antoine est neveu de Blanqui. Le fils de l'admirable
+sœur de l'éternel prisonnier.
 Le lendemain, je vais voir Antoine,
 — Venez, m'a-t-il dit. Je vous montrerai la petite
-pièce où travaille « mon oncle — mon oncle, c'est
+pièce où travaille « mon oncle », — mon oncle, c'est
 Auguste Blanqui, — quand il paraît à la maison.
 Le logis qu'occupait la sœur de Blanqui a disparu.
 Barrant le boulevard Saint-Germain, à la hauteur de la
@@ -2014,9 +1979,9 @@ attire le regard. Un homme, jeune, les bras croisés,
 cheveux ras, visage allongé, yeux ardents, lèvres
 minces, comme découpées au couteau.
 
-: — Mon frère, dit madame Antoine.
+— Mon frère, dit madame Antoine.
 
-è Le portrait est celui de Blanqui en 1838. Blanqui a
+Le portrait est celui de Blanqui en 1838. Blanqui a
 trente-trois ans. Peint par sa femme, Suzanne-Amélie,;
 dans cette petite maison de Jancy, sur les bords de
 l'Oise, où le gouvernement de Louis-Philippe la interné,
@@ -2049,19 +2014,19 @@ Rogeard a terminé les cinq ans de proscription
 
 [p. 83] de sa condamnation de 1865 pour les Propos de La-
 
-Fe, Beaucoup de mous, la plupart, ne connaissent pas
+Fe, Beaucoup de nous, la plupart, ne connaissent pas
 
 encore Rogeard. Les plus vieux avaient vingt ans quand
 parut le célèbre pamphlet. Aussi nous apprètons-nous
 
 à faire fête au vieux maître.
 
-: Neuf heures. Longuet, qui nous a quittés, rentre avec
+Neuf heures. Longuet, qui nous a quittés, rentre avec
 
 un gros homme, grisonnant, chauve, la face rougeaude,
 l'air timide.
 
-- Rogeard balbutie quelques paroles en réponse à notre
+Rogeard balbutie quelques paroles en réponse à notre
 
 accueil enthousiaste.
 
@@ -2078,7 +2043,7 @@ Il est désormais des nôtres.
 
 Un matin. Assis avec quelques amis, un oflicier.
 
-Sur la table, une lougue boîte en carton. L'oflicier
+Sur la table, une longue boîte en carton. L'oflicier
 l'ouvre et en retire un superbe claque, avec un bouquet
 de plumes tricolores.
 
@@ -2090,30 +2055,28 @@ arrive en uniforme, c'est qu'il doit faire quelque part,
 au ministère de la guerre ou ailleurs, une visite d'apparat. Peu désireux de descendre le boulevard SaintMichel coiffé de son chapeau à plumes, il vient en képi,
 le carton renfermant le fameux chapeau à la main.
 
-quelques-uns de la Commune
-[p. 84] Un soir, quelques mois plus tard, Blot nous surpren- Se
-dra. En août. Désigné pour un régiment, au lendemain
+[p. 84] Un soir, quelques mois plus tard, Blot nous surprendra.
+En août. Désigné pour un régiment, au lendemain
 de la déclaration de guerre, il a été fait prisonnier
-l'une des grandes batailles. Il s'est échappé, déguisé en
+à l'une des grandes batailles. Il s'est échappé, déguisé en
 bouvier.
 Il restera à Paris, tout le siège.
 La Commune venue, on lui offre d'être général. IL
 refuse. Il ne nous quitte pas, cependant. Nous le voyons
-presque tous les jours à la brasserie. Pendant la “2
-semaine de Mai, il donne ses conseils pour l'attaque, à LE
-; l'artillerie, de la gare Montparnasse, déjà occupée par a.
-l'armée de Versailles. -
+presque tous les jours à la brasserie. Pendant la
+semaine de Mai, il donne ses conseils pour l'attaque, à
+l'artillerie, de la gare Montparnasse, déjà occupée par
+l'armée de Versailles.
 Le capitaine instructeur de Saint-Cyr, la Commune
-définitivement vaincue, tous ses amis disparus, tués, en -
+définitivement vaincue, tous ses amis disparus, tués, en
 prison, en exil, se voua au professorat. Il fut longtemps,.
 m'a-t-on dit, professeur d'histoire aux Dominicains
 d'Arcueil.
 la Guerre
 Édouard Vaillant, qui sera membre de la Commune,
 arrive d'Allemagne, où il était, comme Rogeard, à de
-Sur sa route, il a vu défiler l'armée allemande, mar- a
-chant vers la frontière.
-Vaillant nous dit ses craintes patriotiques. L'ennemi à
+Sur sa route, il a vu défiler l'armée allemande, marchant vers la frontière.
+Vaillant nous dit ses craintes patriotiques. L'ennemi
 s'avance, chantant les airs de bataille et de triomphe,:
 comme s'il était sûr déjà de fouler bientôt notre sol
 Et nous restons, silencieux, pensifs, le cœur serré. te
@@ -2122,27 +2085,27 @@ police du quartier, qui ont donné à quelques-uns d'entre
 nous pas mal de fil à retordre, sont toujours là. Comse [p. 85] ment! Barlet est encore à son bureau de la rue des
 
 Noyers! Allard, rue Suger! Allons chez Barlet. Et nous
-partons, une demi-douzaine, à la conquête du commisCie sariat.
+partons, une demi-douzaine, à la conquête du commissariat.
 Barlet n'est pas là. Un employé, un secrétaire, seul
-ne. 7 dans les bureaux abandonnés. Il n'y a rien à faire. Nous
-D. nous étions cependant bien promis de mettre la main
+dans les bureaux abandonnés. Il n'y a rien à faire. Nous
+nous étions cependant bien promis de mettre la main
 sur le commissaire et de le conduire, en triomphe, à
-… l'Hôtel de Ville.
-Nous revenons assez déçus, rapportant comme troa - phée — victoire bien mince — la plaque émaillée vissée
-À à la porte du commissaire. Une belle plaque, toute
-2 fraîche, avec, en lettres noires sur blanc: CABINET
+l'Hôtel de Ville.
+Nous revenons assez déçus, rapportant comme trophée — victoire bien mince — la plaque émaillée vissée
+à la porte du commissaire. Une belle plaque, toute
+fraîche, avec, en lettres noires sur blanc: CABINET
 Te Le soir, j'emporte la plaque chez moi. Je l'accroche
 bien en vue. Quand, la grande défaite venue, on quisitionnera dans mon logis de la rue du Sommerard,;
-2 on trouvera cette plaque. Une pièce à conviction de
+on trouvera cette plaque. Une pièce à conviction de
 plus. Mes crimes sont toutefois si nombreux — le conseil
 de guerre qui jugea le procès du Père Duchéne eut à
 examiner soixante-neuf chefs d'accusation, assassinat,
-5 incendie, pillage, etc., jusqu'au grief, bien enfantin,
+incendie, pillage, etc., jusqu'au grief, bien enfantin,
 d'insulte à la religion de l'État — que le vol de la plaque
-du commissaire de la rue des Noyers devait disparaitre
-3 dans le tas.
+du commissaire de la rue des Noyers devait disparaître
+dans le tas.
 Quelqu'un entre, s'assied, raconte que, tout près de
-1 chez lui, en voulant détacher les larges médailles d'or
+chez lui, en voulant détacher les larges médailles d'or
 ou d'argent, à l'efligie de Badiuguet, qui rappelaient
 ses récompenses aux expositions, un charcutier trop
 zélé a fait voler en éclats la glace de sa devanture.
@@ -2151,12 +2114,13 @@ quelques-uns de la Commune fs.
 [p. 86] — Mais, fait observer l'un de nous, on n'a pas encore
 abattu les aigles de la fontaine Michel...
 Nous sortons. A deux pas. 3208
-Les deux énormes aïgles en plomb, qui, aux deux
-angles de la corniche, tout là-haut, étendent leurs ailes, À
+Les deux énormes aigles en plomb, qui, aux deux
+angles de la corniche, tout là-haut, étendent leurs ailes,
 sont bien là.
 Nous levons le nez...
+Un groupe se forme.
 Bientôt, ce n'est plus une demi-douzaine de nez, mais
-. une centaine, qui se dirigent, menaçants, vers les LE
+une centaine, qui se dirigent, menaçants, vers les
 aigles déjà condamnées.
 — Il faut les abattre.
 — Une honte de supporter cela plus longtemps.
@@ -2172,8 +2136,7 @@ des magasins de Pygmalion.
 Très peu de monde quand nous entrons. Les fidèles.
 Eudes, Brideau, que le Quatre-Septembre vient de
 délivrer. Edmond Levraud, qui sera colonel de la Commune. Breuillé. Balzencq, gérant de la Patrie en danger.
-Albert Regnard, qui sera secrétaire général de la préfec-:
-ture de police avec Rigault. Caria. (1) Oudet. Édouard
+Albert Regnard, qui sera secrétaire général de la préfecture de police avec Rigault. Caria. (1) Oudet. Édouard
 Caria (Léopold), blanquiste. Prit part à l'affaire de La Villette.
 A l'état-major de la Légion d'honneur avec Eudes. Condamné aux
 travaux forcés par conseils de guerre.
@@ -2181,17 +2144,17 @@ travaux forcés par conseils de guerre.
 [p. 87] Roullier. Granger, qui a payé de sa poche les revolvers
 de La Villette. Une cinquantaine d'autres.
 Assis sur le rebord du billard, Moutard, mon ancien
-- professeur à l'institution Barbet et à Sainte-Barbe.
+professeur à l'institution Barbet et à Sainte-Barbe.
 Moutard, alors jeune ingénieur, a refusé le serment
 au Deux-Décembre. Plus tard, professeur à l'École
 polytechnique, inspecteur général des mines. Il est
-venu en curieux, comme J.-J. Weiss vient, lui aussi.
+venu là en curieux, comme J.-J. Weiss vient, lui aussi.
 
 Où est Blanqui?
 
 Une table en bois blanc, haussée sur une estrade. Je
 m'approche. Tridon cause avec un petit homme au nez
-- fortement busqué, le visage rasé, la tête un peu penchée, l'œil noir extraordinairement perçant.
+fortement busqué, le visage rasé, la tête un peu penchée, l'œil noir extraordinairement perçant.
 
 C'est LUI.
 
@@ -2222,24 +2185,22 @@ Ah! ce regard!
 Lullier, tout décontenancé, balbutie quelques mots
 et disparaît.
 
-quelques-uns de la Commune
 [p. 88] Trente et un octobre. Tout le monde est à l'Hôtel
-de Ville. -
+de Ville.
 Minuit. Quelques-uns sont déjà rentrés. On cause
 autour du poêle de Glaser. Au dehors, le rappel bat
 encore dans la rue de La Harpe.
 Un ami, qui sera près de Rigault à la préfecture,
 Émile Giffault, raconte notre aventure.
 Nous sommes, vers onze heures, dans le Salon rouge,
-où sont Blanqui, Flourens, Millière et d'autres. à &.
-à Autour de nous, on dit que les bataillons réaction- eus
-naires sont en marche sur l'Hôtel de Ville. D'une minute
-à l'autre, nous allons être envahis. ne
+où sont Blanqui, Flourens, Millière et d'autres.
+Autour de nous, on dit que les bataillons réactionnaires sont en marche sur l'Hôtel de Ville. D'une minute
+à l'autre, nous allons être envahis.
 Giffault se penche à mon oreille. Au milieu du
 brouhaha, il me crie
 — J'ai des bombes dans ma poche..
-Que faire? “il
-Sortir avec? a
+Que faire?
+Sortir avec?
 Dangereux.
 Où les cacher?
 Et nous voilà, à travers les groupes de tirailleurs, à
@@ -2256,7 +2217,7 @@ Enfin, à trois heures, nous partons.
 La nuit est tout en brouillard.
 A la hauteur du jardin de Cluny, à deux pas de moi,
 
-[p. 89] ami, que j'ai vu la soirée à l'Hôtel de Ville.
+[p. 89] un ami, que j'ai vu la soirée à l'Hôtel de Ville.
 
 fidèle de Blanqui. Il pleure et sanglote. MEPLLE,
 —lly a. Ily mon vieux, que la Commune est
@@ -2264,23 +2225,23 @@ fidèle de Blanqui. Il pleure et sanglote. MEPLLE,
 jours. Ami, ombre, séide de Blanqui. Flotte, les cinq
 années de détention auxquelles il a été condamné
 à la suite du 15 Mai terminées, s'en est allé à San200 Francisco. Cuisinier d'élite, il a fondé une maison
-prospère. Il est revenu à Paris dans les environs dela
+prospère. Il est revenu à Paris dans les environs de la
 déclaration de guerre.
-: Un soir, nous causons de Blanqui. Flotte garde le
+Un soir, nous causons de Blanqui. Flotte garde le
 EN “silence. —
-Eh bien! toi. Dis-nous quelque chose. #.
+Eh bien! toi. Dis-nous quelque chose.
 — Quand je l'ai revu, il y a trois mois, pour la
 première fois depuis le procès de Bourges. c'était
 chez sa sœur, madame Antoine... Elle m'avait averti,:
 - la veille, de son arrivée... Je n'avais pas dormi de la;
 nuit. Le revoir! Quand j'ai franchi la porte du petit
 salon que tu connais bien, — mon cœur battait... Je le
-a reconnais... Il est là, assis devant une table. Il lit...
+reconnais... Il est là, assis devant une table. Il lit...
 Nous allons nous jeter dans les bras l'un de l'autre...
 nous embrasser en vieux frères d'armes. Songez,
 « à Chambre... J'étais à côté de lui partout...;
 ur: Et Flotte s'arrête un instant.
-1 — Non... il ne bouge pas.
+— Non... il ne bouge pas.
 — C'est Flotte, lui dit sa sœur.
 — Ah! c'est toi... Et il me tend, sans se lever, une
 main que je serre... Ce fut là toutes nos effusions…
@@ -2298,12 +2259,12 @@ pourrais pas.
 
 Flotte, qui touchait à la soixantaine, — visage long,:
 cheveux blancs coupés ras, — resta avec nous pendant
-la Commune, tout entier à son projet d'échange de -
-Blanqui contre l'archevêque et divers otages. A
+la Commune, tout entier à son projet d'échange de
+Blanqui contre l'archevêque et divers otages.
 
 — Ah! quand nous LE reverrons ici — disait-il, un
 
-soir, à Vallès — jeme mettrai moi-même aux fourneaux
+soir, à Vallès — je me mettrai moi-même aux fourneaux
 de Glaser, et je vous ferai, de mes mains, ce que vous
 n'avez jamais mangé. Un délice... Je suis seul à connaître la recette. L'omelette aux foies de poulet...
 
@@ -2314,7 +2275,7 @@ Hélas! La défaite vint... Ceux qui survécurent s'en
 allèrent en exil... Flotte retourna à San Francisco. Et
 nous ne sûmes jamais ce qu'était la délicieuse omelette
 
-: de Benjamin Flotte, l'ancien cuisinier, le séide de
+de Benjamin Flotte, l'ancien cuisinier, le séide de
 Blanqui.
 
 22 janvier 1871. Le jour s'est levé sur un ciel sombre
@@ -2323,31 +2284,31 @@ jours, ce sera la capitulation. Paris est à bout de forces.
 On distribue parcimonieusement l'horrible pain noir de
 riz et d'avoine. Les derniers chevaux sont mangés. La
 veille, pendant que nous étions là, devisant autour du
-poële éteint, une vieille femme, proprette, a fait le tour
+poêle éteint, une vieille femme, proprette, a fait le tour
 des tables du café, soulevant le couvercle d'un panier
 d'osier qu'elle portait avec précaution à la main. Dans
 
 le panier, un gros matou à la robe tigrée, les mous90
 
-. [p. 91] taches eflilées, l'œil jaune coupé d'une raie noire.
+. [p. 91] lâches effilées, l'œil jaune coupé d'une raie noire.
 Appétissant, le matou. Le dernier matou du siège.
 Pauvre matou. Il n'a pas trouvé acquéreur chez Glaser.
 Deux heures. Filons vite. Notre bataillon, le 248, a
 rendez-vous rue des Écoles, pour marcher sur l'Hôtel
 de Ville. Charles Frémine boucle son ceinturon, coiffe
-. son képi d'artilleur de la batterie Notre-Dame, — la
-batterie du Æappel, — où sont Vermorel, Lefrançais, (1)
+son képi d'artilleur de la batterie Notre-Dame, — la
+batterie du Rappel, — où sont Vermorel, Lefrançais, (1)
 Pilotell, Rogeard, Treillard. Paget-Lupicin sort avec
 nous, en amateur, sa calotte sous le bras. Roullier
-nous dépasse de sa haute taille, sa longue barbe d'ini surgé de juin constellée de petites étoiles de givre.
+nous dépasse de sa haute taille, sa longue barbe d'insurgé de juin constellée de petites étoiles de givre.
 
 Nous rencontrons le bataillon au parvis Notre-Dame.
 Longuet en tête, dans sa longue capote grise de commandant, Aconin (qui sera adjoint au Panthéon après
 le 18 Mars) près de lui. Une cinquantaine d'hommes.
 Le reste n'est pas venu. On dit que ça va chauffer.
 
-, Pont d'Arcole. La place de l'Hôtel de Ville est pleine
-- d'une foule bigarrée. La foule des dimanches. Des
+Pont d'Arcole. La place de l'Hôtel de Ville est pleine
+d'une foule bigarrée. La foule des dimanches. Des
 gardes nationaux. Des femmes. Des enfants. Les
 fenêtres de l'Hôtel de Ville sont closes. Au coin de
 lavenue Victoria, des groupes en armes. Rue de
@@ -2367,16 +2328,16 @@ quelques-uns de la Commune
 
 [p. 92] Des coups de feu, subits, sans que rien aïît les
 annoncer, À toutes les fenêtres de l'Hôtel de Ville, des
-nuages de fumée blanche... Encore des coups de feu... #3
-La place riposte. Et, derrière nous, ripostent aussi des a.
+nuages de fumée blanche... Encore des coups de feu...
+La place riposte. Et, derrière nous, ripostent aussi des
 gardes nationaux, embusqués dans les bâtiments,
-encore inachevés, de l'Hôtel-Dieu... De l'Hôtel de Ville, - -
+encore inachevés, de l'Hôtel-Dieu... De l'Hôtel de Ville,
 on tire partout. Sur la place, sur l'avenue Victoria, sur
-lHôtel-Dieu, sur le pont, où nous sommes toujours, À -
+lHôtel-Dieu, sur le pont, où nous sommes toujours,
 figés d'épouvante et de colère.
 
 Plus rien. La place est vide... Nous avons avancé...:
-Un groupe vient vers nous. Au milieu une grosse …
+Un groupe vient vers nous. Au milieu une grosse
 tache rouge... Nous nous approchons.
 
 La tache rouge, c'est un édredon, porté sur deux
@@ -2384,9 +2345,9 @@ La tache rouge, c'est un édredon, porté sur deux
 képi à quatre galons... Parmi ceux qui accompagnent
 le blessé, un ami, un habitué de chez Glaser.. Lucipia.
 
-— C'est Sapia, nous dit Lucipia. À
+— C'est Sapia, nous dit Lucipia.
 
-— Mori? —
+— Mort? —
 
 Non. Blessé à la hanche. Une balle, là, dans l'avenue... Il levait sa badine pour crier « en avant » quand
 il a été frappé... Nous le portons à l'Hôtel-Dieu.
@@ -2405,12 +2366,12 @@ et longue. Dans un coin, on à poussé des barres [p. 93] parallèles sur lesque
 gymnastes. Je me hisse pour jouir du coup d'œil.
 Foule. Des femmes. A la tribune, — une estrade, —
 un orateur. Une face, émaciée, d'une pâleur atroce.
-Le Les yeux, noirs, brillants. Barbe noire embroussaillée.
+Les yeux, noirs, brillants. Barbe noire embroussaillée.
 Cheveux longs. C'est Briosne. (1)
-de La voix, caverneuse, malgré tout, de superbes
+de La voix, caverneuse, a, malgré tout, de superbes
 éclats.Il parle dans le silence des assistants, suspendus
 à ses périodes classiquement ordonnées.
-— Citoyennes et citoyens... Nous résisterons jusqu'à -
+— Citoyennes et citoyens... Nous résisterons jusqu'à
 la mort... Paris s'ensevelira sous ses ruines. Nous
 perdrons tout, sauf l'honneur.
 Ce sont des applaudissements, des voix qui crient et
@@ -2418,24 +2379,23 @@ Ce sont des applaudissements, des voix qui crient et
 as Briosne attend. Quand le bruit s'est apaisé, il reprend,
 de sa voix grave, à l'accent prophétique:
 — Citoyennes et citoyens. Quand Jérusalem fut
-- assiégée par les soldats de Titus, quand tous les com-
-; battants eurent succombé, les femmes, debout sur les
+assiégée par les soldats de Titus, quand tous les combattants eurent succombé, les femmes, debout sur les
 remparts à demi écroulés, ramassaient les cadavres de
 leurs époux et de leurs fils, et les lançaient, superbes
 de rage et de désespoir, à la face des assaillants...
 Un grondement court sur les bancs où les femmes
 sont assises, le regard fixé sur Briosne, rouges, comme
 — Citoyennes et citoyens... C'est ainsi que feront
-: nos femmes... Paris peut succomber. Il ne se rendra
+nos femmes... Paris peut succomber. Il ne se rendra
 jamais.
 (1) Briosne, élu membre de la Commune (neuvième arrondissement) aux élections complémentaires du 16 avril, Refusa de siéger.
 
 quelques-uns de la Commune
-[p. 94] — Je demande la parole, crie une voix que je reconpais à son timbre faubourien.
+[p. 94] — Je demande la parole, crie une voix que je reconnais à son timbre faubourien.
 La voix de notre ami Roullier.
 Briosne a fini. Je le vois qui s'en va, la face blème
 couverte de gouttes de sueur...
-La longue blouse bleu pâle de Roullier flotte audessus de l'estrade. En
+La longue blouse bleu pâle de Roullier flotte audessus de l'estrade.
 — Vous avez entendu le citoyen Briosne, commence
 Roullier.. Eh bien! jurons tous ici de mourir plutôt
 que de nous rendre aux Prussiens.
@@ -2457,17 +2417,17 @@ heure, dans mon logis de la rue du Sommerard, à
 brûler les papiers compromettants, pour moi et pour
 d'autres, que deux mois d'insurrection ont accumulés.
 
-Es [p. 95] Voici des lettres, cependant, que je ne brûlerai pas.
+[p. 95] Voici des lettres, cependant, que je ne brûlerai pas.
 Les lettres de l'archevêque à M. Thiers.
 Quand il fut question de publier dans le Journal
 officiel — le nôtre — le récit des pourparlers engagés
-à entre la Commune et le gouvernement de Versailles (ce
-5 récit a paru, sous ma signature, dans le numéro du
+entre la Commune et le gouvernement de Versailles (ce
+récit a paru, sous ma signature, dans le numéro du
 27 avril 1871), l'archevêque remit à Flotte, qui était allé
 le voir dans sa cellule de Mazas, une copie, de sa main,
 de sa lettre à M. Thiers, datée de Mazas, le 12 avril.
 A cette lettre du 12 avril, le prélat prisonnier avait
-- ajouté une copie du court billet de rappel adressé
+ajouté une copie du court billet de rappel adressé
 par lui à son grand vicaire, l'abbé Lagarde, alors à
 , Versailles. Ce billet daté de Mazas, 19 avril.
 Avec ces deux précieux documents, je détiens encore
@@ -2516,13 +2476,13 @@ et l'oreille aux aguets. Je suis libre. Libre. Je descends
 d'un pas léger la rue du Mont-Blanc. Le colosse de
 glace scintille là-bas, loin, loin — en France. Il ne me
 prend nulle envie d'aller l'admirer de près. J'ai trop
-: peur encore des gendarmes.:
+peur encore des gendarmes.:
 Quelqu'un me tombe sur les épaules, m'étrangle de
 ses deux bras, m'embrasse à pleines joues.
 — On m'a dit hier soir que tu étais ici...
 C'est Brunereau. (1)
 Brunereau, le commandant du 228° bataillon. Le
-« terrible fourreur de la rue des Martyrs comme
+« terrible fourreur de la rue des Martyrs », comme
 lappellent les journaux versaillais. Brunereau s'est
 (1) Brunereau (Louis), ancien délégué à la commission du travail
 du Luxembourg en 1848, chef du 117* bataillon sous le siège, du
@@ -2534,18 +2494,18 @@ quelques-uns de la Commune
 
 Brunereau est mêlé, depuis les dernières années de
 l'Empire, au mouvement politique. Il est grand ami de
-: Félix Pyat et de Gambon. (1) Beau-père de Gromier, DER
+Félix Pyat et de Gambon. (1) Beau-père de Gromier,
 secrétaire de Pyat, qui a lu au banquet du 21 janvier
-1870, à Saint-Mandé, le toast fameux « à la petite se
-balle ». Il me raconte qu'on l'accuse, dans son quarter, d'où il reçoit des nouvelles, de tous les méfaits.:
+1870, à Saint-Mandé, le toast fameux « à la petite
+balle ». Il me raconte qu'on l'accuse, dans son quartier, d'où il reçoit des nouvelles, de tous les méfaits.:
 Sa boutique de marchand de fourrures de la rue des
 Martyrs étant toute proche de Notre-Dame de Lorette,:
 on veut absolument qu'il ait tenté de mettre le feu à:.
 l'église. C'est lui qui a fondé le club qui s'est tenu le
 soir dans le sanctuaire! C'est lui qui a tout fait! Et
-, c'est pour cela qu'il est le terrible fourreur. Ne.
+c'est pour cela qu'il est le terrible fourreur.
 Brunereau, en me racontant cela, rit de son bon rire.
-; Je le regarde pendant qu'il parle. La défaite n'a pas
+Je le regarde pendant qu'il parle. La défaite n'a pas
 entamé son corps trapu et solide. Sur ses larges
 épaules, une tête puissante, un visage volontaire, au:
 front têtu, où brillent deux yeux noirs. La barbe et la
@@ -2555,16 +2515,16 @@ Brunereau me nomme ceux qui sont là.
 Cœurderoy. Chardon... —
 Chardon est arrivé?
 (1) Gambon (Ferdinand), membre de la Commune (dixième arrondissement), ancien représentant du peuple à la Constituante (1848),
-député à l'Assemblée nationale (1831). Membre Comité de Salut;
-(2) Martelet, membre de la Commune (quatorzième arrondisse- ei:
-ment), représenta la Commune aux obsèques de Pierre Leroux.
+député à l'Assemblée nationale (1831). Membre du Comité de Salut;
+(2) Martelet, membre de la Commune (quatorzième arrondissement),
+représenta la Commune aux obsèques de Pierre Leroux.
 (3) Legrandais, chef de bataillon après le 18 Mars. Plus tard,
 conseiller municipal du quartier Clignancourt (Montmartre).:
 
 [p. 101] Et tout de suite, je revois, devant moi, l'ami Chardon,
 dans son brillant uniforme de colonel commandant l'expréfecture de police. Chardon à très grand air sous
-; l'uniforme. Grand, droit, la carrure imposante, la mous__ tache blonde barrant la face pleine et rougeaude, les
-yeux bleus à fleur de tête, il porte à merveille — a
+l'uniforme. Grand, droit, la carrure imposante, la moustache blonde barrant la face pleine et rougeaude, les
+yeux bleus à fleur de tête, il porte à merveille — il a
 été soldat — la tunique à revers rouges et à boutons
 dorés. A cheval, il est magnifique, quand, l'écharpe
 rouge de membre de la Commune en sautoir, les glands
@@ -2598,17 +2558,17 @@ Alors, il est ici?
 — Oui. Il n'y a guère plus d'une huitaine qu'il nous
 
 quelques-uns de la Commune
-[p. 102] est tombé un soir au Nord, sans crier gare, encore tout À
+[p. 102] est tombé un soir au Nord, sans crier gare, encore tout
 frotté de poussière de charbon...
 
 Et, comme j'interrogeais du regard:
 
 : — Ah! c'est vrai. Tu ne sais pas. Eh bien, pour passer
-la frontière, Chardon s'est entendu avec d'anciens camarades des ateliers du chemin de fér d'Orléans, où il
+la frontière, Chardon s'est entendu avec d'anciens camarades des ateliers du chemin de fer d'Orléans, où il
 avait été ouvrier chaudronnier. Avec la complicité du
 mécanicien et du chauffeur du train de Genève, les
 braves gens l'ont enfermé — oui, enfermé — dans le
-; charbon du tender. Ils avaient aménagé, dans le tas de
+charbon du tender. Ils avaient aménagé, dans le tas de
 houille, une cachette, une vraie cellule, où le fugitif
 s'est enterré jusqu'à Bellegarde. A Bellegarde, arrêt du
 train, visite des passeports. Mon Chardon était bien tranquille. Le train remis en marche, les amis l'ont délivré...
@@ -2647,7 +2607,7 @@ serre la main de son patron et celles de ses camarades.
 Nous partons tous trois.
 
 — Je vais faire un brin de toilette. Je demeure là, tout
-près, rue Guillaume-Tell. Dame! n'est pas tout à fait
+près, rue Guillaume-Tell. Dame! Ce n'est pas tout à fait
 le chouette appartement de la Préfecture... Un cabinet
 de douze francs par mois. Dans une demi-heure, au
 Nord.
@@ -2656,7 +2616,7 @@ La demi-heure écoulée, Chardon, ponctuel, la moustache relevée, l'œil bleu r
 et canne à la main, nous rejoignait. Un oflicier de cavalerie en civil. L'uniforme, hélas, est loin...
 
 Nous allons dîner tous trois, dans un restaurant,
-aujourd'hui disparu peut-être, chez Juge, dont les fenëtres donnent sur le fleuve.
+aujourd'hui disparu peut-être, chez Juge, dont les fenêtres donnent sur le fleuve.
 
 Toute la soirée, on s'en doute, nous parlons des jours
 disparus, des amis dont on n'a pas de nouvelles, de
@@ -2676,7 +2636,7 @@ la devanture du magasin de chaudronnerie, la haute
 
 quelques-uns de la Commune! à Ee.
 
-[p. 104] stature de Chardon, sa chemise largement ouverte découvrant le poitrail perlé de gouttes de sueur tachées ss.
+[p. 104] stature de Chardon, sa chemise largement ouverte découvrant le poitrail perlé de gouttes de sueur tachées
 de vert — le vert-de-gris du cuivre, sur iequel il battait
 sans relâche.:
 
@@ -2685,10 +2645,10 @@ membre de la Commune ?
 
 Je le lui demandai un jour.
 
-Ça — ne ta rien fait de te remettre, tout de suite, dE.
+Ça — ne ta rien fait de te remettre, tout de suite,
 comme ça, au travail?
 
-, — Moi? ne pouvait tout de même pas durer se
+, — Moi? ne pouvait tout de même pas durer
 
 toujours, d'être colonel... Je n'y pense plus du tout.. ES
 
@@ -2697,21 +2657,20 @@ ces journées dont le souvenir ne pouvait s'arracher de
 notre mémoire.
 
 Ouvrier d'élite, Chardon ne tarda pas à se faire
-remarquer. Une puissante société de construction géne- ce)
-voise l'envoya en Égypte, puis à la Havane et à Haïti,
+remarquer. Une puissante société de construction genevoise l'envoya en Égypte, puis à la Havane et à Haïti,
 installer des machines à glace du système Raoul Pictet.
 Il resta à Port-au-Prince, où il fit une petite fortune.
 
 Un soir de 1909, on vint me prévenir au Radical que
 quelqu'un me demandait.
 
-C'était Chardon, que m'amenait Alavoine. Fer
+C'était Chardon, que m'amenait Alavoine.
 
-Chardon, toujours un colosse. Mais un colosse dont à
+Chardon, toujours un colosse. Mais un colosse dont
 la panse s'est développée. Tout son être respire
 l''aisance cossue. A sa boutonnière, un ruban tricolore.
 
-— Qu'est-ce que c'est que? ça Te voilà décoré, maintenant! Si la Commune revenait, ferait bien sur ton
+— Qu'est-ce que c'est que? ça Te voilà décoré, maintenant! Si la Commune revenait, ça ferait bien sur ton
 uniforme. —
 
 Mon vieux, me dit Chardon, quand nous fûmes
@@ -2745,7 +2704,7 @@ Bazire ne s'est pas trop compromis pendant la Commune. Il n'a guère fait autre 
 correspondances à la Liberté de Bruxelles. Mais il a
 fort mauvaise réputation. Dans les environs de juin
 1870, un jour que l'empereur sortait, en voiture, par le
-guichet du quai, Bazire s'est hissé sur les épaulés de
+guichet du quai, Bazire s'est hissé sur les épaules de
 ses voisins, et il a crié de sa voix zézayante: Vive la
 République! » Il a fréquenté, à Paris, le salon de Nina,
 où visitaient des gens suspects, comme Raoul Rigault.
@@ -2770,10 +2729,10 @@ plus lugubre du monde.
 — Voilà. Je cherchais un passeport que je ne trouvais
 pas. On vient me dire qu'un ami conduisait hors frontière le corps de sa femme, récemment décédée. IL
 m''offre de l'accompagner. Je serai le beau-frère... Nous
-, prenons place tous les deux dans le wagon funéraire.
+prenons place tous les deux dans le wagon funéraire.
 Une première fois, on visite les passeports. Je me fais
 le plus possible une figure d'enterrement.. Le commissaire ouvre la porte. Devant ce spectacle navrant de
-._ deux hommes veillant un cadavre, il s'arrête, se découvre, salue. Le train repart... Même scène à la
+deux hommes veillant un cadavre, il s'arrête, se découvre, salue. Le train repart... Même scène à la
 frontière... Je n'avais plus qu'à essuyer mes pleurs.
 C'était fini. Le tour —un tour qui manquait de gaieté,
 mais qui ne m'en sauvait pas moins — était joué.
@@ -2821,7 +2780,7 @@ Ce nez est un signalement à lui tout seul. Comment
 diable les argousins ont-ils pu laisser passer à la frontière un nez qui dénonce son homme à première vue!
 Jamais appendice nasal d'honnête homme — car le père
 Gaïllard est un brave homme s'il en fut, travailleur et
-probe, — n'a été plus bizarrement retourné, contourné, à
+probe, — n'a été plus bizarrement retourné, contourné,
 aplati. Notre ami Léon Massol, qui, en qualité d'ingénieur de la ligne en construction Genève-Annemasse,
 a des mathématiques, trouvera, dès sa première rencontre avec le père Gaillard, que ce nez est en paraboloïde hyperbolique!
 
@@ -2835,31 +2794,31 @@ Claris a rencontré le père Gaillard — car c'est bien
 taine, ce qui, pour nous, jeunes gens, est être déjà très
 vieux — cherchait depuis le matin où pouvaient bien LE
 cher les amis réfugiés à Genève.
-Gaillard prend place. Présentation et serrements de À
+Gaillard prend place. Présentation et serrements de
 mains. Massenet, seul de nous, le connaît pour avoir été
 ‘Ep de service avec lui pendant la Commune.
-Bazire l'a rencontré sous l'Empire, à la Marseillaise. PES
-… Moi, je l'ai vu dans les réunions publiques. Une entre Es
+Bazire l'a rencontré sous l'Empire, à la Marseillaise.
+Moi, je l'ai vu dans les réunions publiques. Une entre
 autres, à Belleville, le soir même du Quatre-Septembre.
 La scène se représente à ma mémoire.
-Dans une salle de café-concert, une foule houleuse. Trèr:
+Dans une salle de café-concert, une foule houleuse.
 J'étais entré avec Vallès. Nous avions pris place tous
-deux au bureau, comme assesseurs. À
+deux au bureau, comme assesseurs.
 Brusquement, sans crier gare, un homme, tête nue,
-a la chevelure et la barbe grisonnantes, fend la foule, se
-à précipite sur l'estrade.
+la chevelure et la barbe grisonnantes, fend la foule, se
+précipite sur l'estrade.
 — Citoyens, les sergents de ville de Piétri se sont re_ formés.llspoursuiventles patriotes. Nous sommes trahis.;
-Et l'orateur saisit une hache, jusque-là cachée sous +72
+Et l'orateur saisit une hache, jusque-là cachée sous
 son veston. Il la brandit,
 Aux armes! Secourons nos frères!
 La foule s'affole. Un pauvre diable, qui cherche à
 fuir, se jette, tête baissée, dans une glace qu'il prend
 pour une porte ouverte. La glace se brise. L'homme
-4 hurle de douleur. Une lampe à pétrole se décroche et:
+hurle de douleur. Une lampe à pétrole se décroche et:
 tombe. Brouhaha… —
 Si nous fichions le camp? me glisse Vallès.;
 Nous filons par la porte des artistes.
-. Nous tombons dans une cour plantée d'arbres.
+Nous tombons dans une cour plantée d'arbres.
 
 quelques-uns de la Commune dE
 
@@ -2874,7 +2833,7 @@ barricades, que j'ai admiré un jour, debout sur le glacis
 de la formidable machine qu'il avait édifiée à l'entrée
 de la rue de Rivoli?
 
-y Je revois le colonel, en plein soleil de mai, dans son
+Je revois le colonel, en plein soleil de mai, dans son
 uniforme élégamment sanglé. Revers rouges à la
 tunique. Épée au côté. Revolver passé dans le ceinturon verni. Glauds d'or de la dragonne battant sur la
 cuisse. Cinq galons d'or aux manches et au képi.
@@ -2920,7 +2879,7 @@ fils. C'était tout.
 
 Quand je quittai, au commencement de 1873, Genève
 pour aller habiter Altorf, je perdis de vue le père
-Gaillard. Je ne devais le revoir que longtemps, longtemps après. « Un jour, il y a de cela une dizaine d'années, j'élais
+Gaillard. Je ne devais le revoir que longtemps, longtemps après. « Un jour, il y a de cela une dizaine d'années, j'étais
 allé à l'Hôtel de Ville voir mon ami Albert Callet, ancien
 communard comme moi, alors régisseur des propriétés
 communales. Nous vinmes à causer du père Gaillard.
@@ -2932,40 +2891,38 @@ communales. Nous vinmes à causer du père Gaillard.
 — Eh bien, rends-toi place des Petits-Pères, au numéro 2. Frappe à la vitre de la loge du concierge. Le
 père Gaillard viendra l'ouvrir.
 
-: quelques-uns de la Commune
-[p. 112] A Gaillard: vieux, sans Motndro de
-sollicité une place de concierge de l'un des immeubles
+[p. 112] A Gaillard: vieux, sans le moindre sou de
+côté, avait sollicité une place de concierge de l'un des immeubles
 appartenant à la Ville. Callet lavait fait nom mer à la
 place des Petits-Pères. 1/16 TRACER
 J'allai voir le père Gaillard. Chaque fois que je passais par là, je m'accoudais, pour causer, aux jours de.
 la belle saison, sur le rebord de la large baie derrière.
 on laquelle il tapait sur la semelle sans répit.
 Je le rencontrai pour la dernière fois sur le quai
-marchait devant moi, droit et sec, le chef tout blane
+marchait devant moi, droit et sec, le chef tout blanc
 toujours découvert, balançant de la main gauche
 paquet noir, probablement des bottines qu'il allait
-livrer. Je passai près de lui. Il ne me vit pas. Je lui …
-frappai sur l'épaule.; PTE
-3 — Eh bien! Comment va?
-es — Vois-tu, me répondit tristement le vieux frère:
+livrer. Je passai près de lui. Il ne me vit pas. Je lui
+frappai sur l'épaule.;
+— Eh bien! Comment va?
+— Vois-tu, me répondit tristement le vieux frère:
 De d'armes, je vieillis — il était plus qu'octogénaire. Je: ne
 vois plus clair. Ù motos
-Je le regardai. Ses prunelles étaient comme déco- « à lorées et vides. Nous fimes ensemble une cinquant aine
-à de mètres. —
-Allons, à un de ces jours. APN
-: Quelques semaines après, ouvrant le Temps, je trouvai
-nécrologie du vieux barricadier. Le brave père Gaillard
-s'était éteint à l'âge respectable de quaire-vingt-quatre
+Je le regardai. Ses prunelles étaient comme déco- « à lorées et vides. Nous fîmes ensemble une cinquantaine
+de mètres. —
+Allons, à un de ces jours.
+Quelques semaines après, ouvrant le Temps, je trouvai
+la nécrologie du vieux barricadier. Le brave père Gaillard
+s'était éteint à l'âge respectable de quatre-vingt-quatre
 ans, laissant, m'a-t-on raconté, un fils jeune encore,;
-qu'il avait baptisé des prénoms de Jean-Paul, en l'hon
-neur de son maître, l'Ami du Peuple.
-: Par une ironie du sort, Gaillard, lui, le révolutionnaire, maratiste fervent jusqu'à sa dernière heure,
+qu'il avait baptisé des prénoms de Jean-Paul, en l'honneur de son maître, l'Ami du Peuple.
+Par une ironie du sort, Gaillard, lui, le révolutionnaire, maratiste fervent jusqu'à sa dernière heure,
 s'appelait Napoléon.
 
 [p. 113] Premiers jours de septembre 1871. — Nous nous
 sommes donné rendez-vous, une douzaine, sur le pont
 
-- du Mont-Blanc. Nous irons jusqu'à la frontière. Au
+du Mont-Blanc. Nous irons jusqu'à la frontière. Au
 Grand-Saconnex. Ce n'est pas loin. Une petite heure
 de marche. Nous arroserons de quelques picholettes de
 vin blanc une miche de pain et une tranche de gruyère.
@@ -2976,8 +2933,7 @@ jours surtout — ne peut comprendre ce que ce mot,
 frontière, renferme d'angoisses et de désirs.
 
 La frontière, c'est la chaîne qui, comme au ghetto,
-ferme aux exilés le chemin de la Patrie. Si nous fran-;
-chissons cette barrière, c'est pour chacun de nous le
+ferme aux exilés le chemin de la Patrie. Si nous franchissons cette barrière, c'est pour chacun de nous le
 bagne ou la déportation, peut-être même le poteau de
 Satory.
 
@@ -3005,7 +2961,7 @@ Va — nous cueillir un bouquet, là, de l'autre côté...
 
 La petite nous regardait, comme elle eût regardé des
 
-: gens qui n'avaient pas leur raison.
+gens qui n'avaient pas leur raison.
 
 Des fleurs! Un bouquet! Mais est-ce que nous n'en:
 avions pas tant que nous voulions, des fleurs, à portée
@@ -3045,22 +3001,22 @@ fines baguettes, une cage à poulets. Malon assis près de
 un vannier émérite, comme son maître Gafliot, qui, lui,
 sourit dans sa belle barbe brune, quand il voit son
 élève embarrassé dans ses osiers.
-: Un de nous court chez Gafliot. Malon n'y est pas.
+Un de nous court chez Gafliot. Malon n'y est pas.
 — Allons, en route!
 Nous sommes tous là.
 Arthur Arnould, l'ancien membre de la Commune du
-. quatrième arrondissement, rédacteur, avant le siège, à
+quatrième arrondissement, rédacteur, avant le siège, à
 la Marseillaise de Rochefort. Dans son veston de
 velours boutonné, haut et droit, si ce n'étaient ses cheveux longs rejetés en arrière, on dirait quelque oflicier
 de cavalerie en villégiature. Chardon, notre ami le
-; colonel, qui a accompagné Duval — général d'un jour,
+colonel, qui a accompagné Duval — général d'un jour,
 qu'une mort glorieuse a sacré à nos yeux, — au plateau
 de Châtillon. Babick, (1) élu à la Commune par le
-: dixième arrondissement, disciple de la religion fusionnienne, qui date ses lettres de Genève-Jérusalem, an
+dixième arrondissement, disciple de la religion fusionnienne, qui date ses lettres de Genève-Jérusalem, an
 de l'ère nouvelle. Razoua, (2) ex-commandant de l'École
 militaire, député démissionnaire de l'Assemblée ver_ saillaise. Brunereau. Petite et Perrier, capitaines fédérés. Claris, chef du bureau de la presse à l'intérieur.
 Le père, ou plutôt le frère Macé, qui, avec son ami
-Babick, membre de la Commune (dixième arrondissement).
+(1) Babick, membre de la Commune (dixième arrondissement).
 Fusionnien. Né en 1819, mort à l'hôpital de Genève en 1902,
 (2) Razoua (Eugène), homme de lettres, ancien maréchal des logis
 de spahis, rédacteur du Réveil, de Delescluze, Représentant de
@@ -3069,35 +3025,33 @@ Paris à l'Assemblée nationale (1871), démissionnaire. Colonel commandant l'Ec
 quelques-uns de la Commune
 [p. 116] Thimfoeqy a organisé les manifestations maçonniques.
 aux remparts et aux avant-postes de Neuilly.
-Le Nous marchons par petits groupes. Je suis avec
+Nous marchons par petits groupes. Je suis avec
 Razoua et Petite.
-Petite. Un grand et bon diable de Parisien, horloger ones
+Petite. Un grand et bon diable de Parisien, horloger
 d'élite. Plusieurs d'entre nous possèdent encore a
 Se montre qu'il exécutait à notre intention, tantôt avec
 boitier orné de la République de Courbet, tantôt avec
 quelque date républicaine inscrite à l'intérieur. Jecon
 nais Petite depuis le siège. Haut sur jambes, hardiment
 découplé, la moustache tombante à la gauloise, la
-: mâchoire solide en avant comme s'il voulait mordre, à TES
-marche, le chapeau campé en arrière, toujours prtà:
+mâchoire solide en avant comme s'il voulait mordre, à TES
+marche, le chapeau campé en arrière, toujours prêt à
 rugir. Petite est la terreur des bons bourgeois du café
 ‘du Nord. Un soir, ayant eu maille à partir avec quel
-. qu'un, bien entendu à propos de la Commune, il …
-poigna, de ses deux pattes qui étaient deux formidables ES
-; étaux, le marbre blanc d'une table, qu'il brandissait,
+. qu'un, bien entendu à propos de la Commune, il empoigna, de ses deux pattes qui étaient deux formidables
+étaux, le marbre blanc d'une table, qu'il brandissait,
 exaspéré et menaçant. En un clin d'œil, la salle s'était
-. vidée. Et mon Petite, éclatant de rire, reposait trans
-quillement le marbre sur ses pieds de fonte.:
+vidée. Et mon Petite, éclatant de rire, reposait tranquillement le marbre sur ses pieds de fonte.:
 — Tas de jean-foutre! criait-il hors de lui, de sa voix
-; traînante de parigot. Tas de clampins! Ah! ils
-reviendront plus, à se foutre, devant moi, de la Com
+traînante de parigot. Tas de clampins! Ah! ils
+n'y reviendront plus, à se foutre, devant moi, de la Com
 mune.
-L'après-midi est brûlante. Ta
+L'après-midi est brûlante.
 Razoua, silencieux, la pensée envolée vers quelque
 vision d'Afrique, bat à petits coups de canne les fleurs
-qui bordent la route. Il y a huit jours, il était encore en:
+qui bordent la route. Il y a huit jours, il était encore
 enfermé dans sa cellule de la prison de Genève, le
-gouveruement français ayant réclamé son extradition. Dee
+gouvernement français ayant réclamé son extradition.
 
 [p. 117] Me Pelite souflle et s'éponge le front, tout en me contant,
 pour la vingtième fois, ses prouesses du 22 janvier, sur
@@ -3105,11 +3059,11 @@ pour la vingtième fois, ses prouesses du 22 janvier, sur
 4. — Ah! mon vieux, fallait voir ça... J'avais mes poches
 pleines de petites bombes, grosses comme des œufs de SE
 pigeon. J'étais tout près de la grille, tout au bas des
-“4 fenêtres d'où partait la fusillade. Je voyais sortirles
+fenêtres d'où partait la fusillade. Je voyais sortir les
 canons des fusils. Les lâches! pour tirer, ils se
-12 cachaïent derrière les murs... Ce que je te leur en
-4 envoyais, des pruneaux... Je les entendais éclater, d'un
-Re. coup sec... Paf... Paf... Je n'ai foutu le camp que quand
+cachaient derrière les murs... Ce que je te leur en
+envoyais, des pruneaux... Je les entendais éclater, d'un
+coup sec... Paf... Paf... Je n'ai foutu le camp que quand
 j'ai vu, par le quai, arriver Clément Thomas (1)avee
 la troupe.
 Pendant que Petite parle, je me rappelle, moi aussi,
@@ -3118,7 +3072,7 @@ Le soir, à la brasserie Saint-Séverin, où nous avions
 rappliqué tous après l'échauffourée, Petite était là,
 dans son costume de capitaine du 130°, secouant,
 de sa main enfoncée dans la poche de sa vareuse, la
-43 douzaine de bombes qu'il n'avait pas employées,
+douzaine de bombes qu'il n'avait pas employées,
 comme il eût secoué des pralines dans un sac.
 — Mais, animal, tu vas nous faire sauter tous!
 Razoua s'était mis à marcher à l'écart, battant les
@@ -3131,11 +3085,11 @@ de sable, plein la place de l'Hôtel-de-Ville. Quand les
 coups de fusils des mobiles bretons partirent, fallait
 (r) Clément Thomas, commandant en chef des gardes nationales
 de la Seine (4 novembre 1850). Arrêté à Montmartre le 18 mars, il
-É fut fusillé rue des Rosiers avec le général Lecomte.
+fut fusillé rue des Rosiers avec le général Lecomte.
 
 quelques-uns de la Commune
 [p. 118] voir comme tout le monde se foutait à plat ventre
-derrière les tas. Dame! la peau avant tout. se comprend... Moi, nom de Dieu, je lançais toujours mes
+derrière les tas. Dame! la peau avant tout. Ça se comprend... Moi, nom de Dieu, je lançais toujours mes
 bombes à la volée... Je ne sais pourquoi, je fais quelques pas en arrière... Je me fous dans un bonhomme,:
 aplati comme une punaise... Un commandant, mon
 vieux. Oui, un commandant... Avec une vareuse à longs
@@ -3145,7 +3099,7 @@ dire:
 Razoua s'était rapproché.
 — Eh bien! C'était.
 (Ici, le nom d'un de nos amis les plus chers. Un
-membre de la Commune.) HS:
+membre de la Commune.)
 — Vous pensez, ajouta philosophiquement Petite.
 Vous pensez si j'étais em... bêté.
 Autour d'une grande table. À la porte d'une petite
@@ -3161,16 +3115,16 @@ Le soir, il nous conte qu'il est allé, dans les bois,
 
 [p. 119] invoquer les esprits. Ce dont nous sommes sûrs, c'est
 
-4 qu'il part, quand il fait beau, un panier au bras,
+qu'il part, quand il fait beau, un panier au bras,
 
-- comme une ménagère, et qu'il rapporte le panier plein
+comme une ménagère, et qu'il rapporte le panier plein
 de beaux champignons, des clavaires, qui ressemblent;
 à de petits arbustes de cuivre rouge.
 
 — Oui, dit Macé, ronronnant. C'est moi qui ai planté
 sur le rempart, la bannière de la Loge l'Avenir de l'Humanité. Une belle bannière, toute brodée de temples et
 
-- de compas d'or. Ce que ça sifflait autour de moi, les
+de compas d'or. Ce que ça sifflait autour de moi, les
 
 a obus! —
 
@@ -3183,7 +3137,7 @@ bonhomme qui a vu le feu”?
 vaguement compromis avec ses menées maçonniques.
 C'est tout son bagage de communard. Le ventre proéminent, la face rasée et ronde plantée dans un vaste
 
-: faux-col à la Garnier-Pagès, Macé porte des culottes de
+faux-col à la Garnier-Pagès, Macé porte des culottes de
 coutil qui lui viennent à mi-jambe, si larges qu'elles
 
 , flottent autour de lui comme un drapeau blanc. Son
@@ -3194,7 +3148,7 @@ Macé n'a pas du tout l'air d'un émeutier.
 Josselin, lui, est également d'une carrure respectable.
 Mais il a été du Comité du 18 Mars. Puis, colonel
 d'artillerie. Décemment, nous ne pouvons pas le blaguer. C'est un chef. Un jour que nous causions
-ensemble de la « prochaine ce brave Josselin, qui, de
+ensemble de la « prochaine », ce brave Josselin, qui, de
 
 son métier, était comptable, me dit à brûle-pourpoint:
 Voyons, toi qui connais les mathématiques, fau-
@@ -3205,7 +3159,7 @@ due quelques-uns de la Commune
 [p. 120] dra me donner des leçons DEAIE ON trie. Sert,
 Le paraît-il, pour l'artillerie. Faut nous prépare à tout.
 Hélas! Il y a déjà longtemps que ce brave Josselin
-é est mort. Et la « prochaine » n'est pas encore venue. À
+est mort. Et la « prochaine » n'est pas encore venue.
 La nuit est tombée. RIRES
 À cent pas de nous, en France, les fenêtres s'éclairent.
 Cest dimanche. Un flon-flon s'élève. Ce doit être la.
@@ -3215,11 +3169,11 @@ nous saisit la picholette voisine et se verse un verre.
 Personne ne dit plus rien.
 — Eh bien! dit en se levant Chardon, je vais vous en
 chanter une. Ça nous remettra en train:
-Et l'ancien colonel, Pair grave, les yeux tournés vers Le:
+Et l'ancien colonel, Pair grave, les yeux tournés vers
 les lumières de là-bas, entonne la chanson populaire:
 : Pauvre exilé, sur la terre étrangère, Se:
 à LUE Rêve souvent au pays, ses amours... “EN
-à Naïfs communards que nous sommes! Dire qu'en …
+à Naïfs communards que nous sommes! Dire qu'en
 écoutant ce bon colosse de Chardon nous débiter, d'une
 voix teintée d'émotion, la vieille rengaine sentimentale,
 quelques-uns de nous sentent se mouiller leurs pau
@@ -3250,7 +3204,6 @@ voilà donc.
 
 — Il n'est ici que depuis cette nuit... Je te l'amènerai
 
-quelques-uns de la Commune
 [p. 122] ce soir. Je l'ai vu ce matin avec Perrier... Ah! ce qu'il
 a été arrangé!
 Et Brunereau, en quelques mots, me dit la poignante
@@ -3260,9 +3213,9 @@ Déshabillé.. Vêtu à la hâte d'habillements civils. Emporté, caché, soign�
 — Ce soir. Ce soir, me dit Brunereau en me serrant
 la main à la hâte... Chez toi... Je l'amènerai diner...
 Perrier l'envoyer une paire de perdreaux, que ta
-femme nous accommodera... Ce soir. Je file vite chez HER
-un client... Tu sais, le brillant, donne, mais faut
-Je suis resté seul sur le quai. Je me hâte vers mon À
+femme nous accommodera... Ce soir. Je file vite chez
+un client... Tu sais, le brillant, ça donne, mais faut
+Je suis resté seul sur le quai. Je me hâte vers mon
 logis, rue Guillaume-Tell. Un tas de souvenirs se dressent devant moi... La place Vendôme... La grande salle
 à manger de la délégation à la justice... La colonne
 que j'ai vu tomber, tout à côté de Protot, sur le balcon,:
@@ -3287,7 +3240,7 @@ et ma cathédrale.
 
 Trêve aux souvenirs. Il faut songer au diner de ce
 
-: soir. Pressons le pas, pour avertir à temps la ménagère.
+soir. Pressons le pas, pour avertir à temps la ménagère.
 
 Machinalement, à mi-chemin du logis, je lève la tête
 
@@ -3312,26 +3265,24 @@ aime cependant qu'on aille tailler une bavette avec lui.
 C'est pour cela qu'il a orné sa mansarde d'un petit
 drapeau rouge. —
 
-Si vous voyez le petit drapeau, nous a-til dit,
+Si vous voyez le petit drapeau, nous a-t-il dit.
 c'est que je suis là, Quand je pars à la pêche, je le
 décroche.
 
 Le drapeau rouge de ce brave Miot ne blesse personne à Genève. Personne ne l'a, à coup sûr, remarqué.
 Nous, il nous remplit de joie... De la terrasse du café
 
-[p. 124] Perdu Nord, nous le voyons tressaillir au nt, omme
-s-Tautre, célui qui m'est plus.
-à Le soir. Chez moi. Le couvert est mis sur nappe DE
+[p. 124] Perdu Nord, nous le voyons tressaillir au vent, comme l'autre, celui qui m'est plus.
+à Le soir. Chez moi. Le couvert est mis sur la nappe
 toute blanche. La propriétaire, une brave Genevoise,—
-maman Chauvin, comme nous l'appelons, — a prêtéses
+maman Chauvin, comme nous l'appelons, — a prêté ses
 fourneaux. Les perdreaux sont à point. Toute la journée,
-nous avons causé de l'ami que nous attendons. Char-
-7 don, qui dans le même appartement, son petit cabinet ce
-de douze francs par mois, a sauté de joie quand je Jui
+nous avons causé de l'ami que nous attendons. Chardon, qui a, dans le même appartement, son petit cabinet
+de douze francs par mois, a sauté de joie quand je lui
 ai dit que Protot était la.
 — Je m'invite au café, a-til dit. LACS:
 Un coup de sonnette.:;
-Brunereau entre le premier. Perrier après lui. ETS
+Brunereau entre le premier. Perrier après lui.
 Protot est là. Effusions. Un large bandeau blancen
 toure la face, la cachant à moitié. La blessure. L'horrible blessure. Je ne puis la voir. Mais je la devine.
 Elle a crevé la joue, mutilé la mâchoire. Fort heureusement, le solide et haut Bourguignon qu'est Protot a du
@@ -3339,27 +3290,27 @@ sang dans les veines. Un autre que lui n'eût pas
 survécu.
 Si je lui faisais raconter tout de suite son histoire...
 Mais non... Attendons. Ça sera pour le dessert, quand
-Chardon sera là. FRA ‘#4
+Chardon sera là.
 Nous causons de choses et d'autres. De la Commune.
 Nous ne pensons, tous que nous sommes, qu'à elle.
 Je rappelle à Protot notre dernière rencontre au
 ministère de la justice, le dimanche soir. Les Versaillais
-étaient entrés depuis quelques heures déjà. J'étais allé ES
+étaient entrés depuis quelques heures déjà. J'étais allé
 aux nouvelles. Bricon, un des juges d'instruction, qui
-logeait au ministère, et moi, avions pris une voiture. - NE
+logeait au ministère, et moi, avions pris une voiture.
 Au grand galop le long du quai, vers Passy. Voilàun
 
 [p. 125] grand quart d'heure que nous filons. Nous sommes au.
 
-È Trocadéro. Tout à coup, des chants nous viennent aux
+Trocadéro. Tout à coup, des chants nous viennent aux
 oreilles. Un gros de troupes en armes. Des gardes
 nationaux. —
 
 Mais est-ce qu'ils n'ont pas des brassards? me
-soufle Bricon.
+souffle Bricon.
 
 Mais si. Des brassards tricolores. Quelques-uns du
-moins... Nous sommes trabis..… Vite en arrière. Le
+moins... Nous sommes trahis..… Vite en arrière. Le
 cocher fouette son cheval. Nous l'avons échappé
 
 belle.
@@ -3368,9 +3319,9 @@ C'est Chardon.
 
 Les deux colosses — Protot et Chardon ont chacun
 presque leurs six pieds de haut — se jettent dans les
-- bras l'un de l'autre. Ils se sont vus pour la dernière fois
+bras l'un de l'autre. Ils se sont vus pour la dernière fois
 
-- à l'Hôtel de Ville, le mercredi matin, quand, déjà, les
+à l'Hôtel de Ville, le mercredi matin, quand, déjà, les
 flammes léchaient le beffroi.
 
 Chardon est un tendre. Il pleure pour tout de bon.
@@ -3393,21 +3344,20 @@ tous les défenseurs étaient Lombés. Je restais presque
 seul. Tout d'un coup, je suis précipité à terre par une
 violente poussée. Une balle explosible — qui m'a fait
 
-: quelques-uns de la Commune [p. 126] a
-sept blessures, La joue crevée, le visage et la vareuse ne
+[p. 126] a
+sept blessures, La joue crevée, le visage et la vareuse
 couverts de sang.
 
 — Et comment avez-vous échappé?:
 
 — Un admirable dévouement. Quelqu'un, d'une
-fenêtre voisine, m'avait vu. Vite, je fus porté à l'ambu-;
-lance voisine. Mes vêtements militaires arrachés et
+fenêtre voisine, m'avait vu. Vite, je fus porté à l'ambulance voisine. Mes vêtements militaires arrachés et
 remplacés par des vêtements civils. Transporté dans
-une maison proche. À peine mes sauveurs avaient-ils, À
+une maison proche. À peine mes sauveurs avaient-ils,
 avec moi, quitté l'ambulance, qu'un officier versaillais
-arrivait. (Qu'avez-vous fait de l'homme que nous avons TES
+arrivait. (Qu'avez-vous fait de l'homme que nous avons
 vu tomber? Nom de Dieu! C'était un membre de la ES
-Commune! » Les infirmiers firent les ignorants. Ils À
+Commune! » Les infirmiers firent les ignorants. Ils
 n'avaient rien vu... On me banda le visage... Constamment, le mari, mon sauveur, se tenait près du lit, simulant le médecin... Un jour, un piquet de soldats vint À
 perquisitionner.. Le faux médecin déclara que j'avais
 un érésipèle, et que la moindre émotion pouvait me;
@@ -3415,14 +3365,14 @@ tuer. Enfin, je guéris, ou à peu près, et, avec un passeport au nom d'un ami,
 toutefois d'être pincé à la visite du train, une fois les
 fortifications passées. Le commissaire de police chargé
 de la visite était précisément D..., un ancien camarade
-delutte, sous l'Empire,nommé après le Quatre-Septembre.
+de lutte, sous l'Empire,nommé après le Quatre-Septembre.
 
 Je lui présentai mon passeport... Il me fixa... Je suis
 sûr qu'il me reconnut, bien que ma figure ne fût qu'un
 paquet de bandages et de chiffons. Il ne dit rien.
 
 Protot s'était tu. Il se leva, rajusta son bandeau, qui
-s'était déplacé. Nous sortimes faire un tour et rejoindre
+s'était déplacé. Nous sortîmes faire un tour et rejoindre
 les amis qui l'attendaient pour fêter son arrivée.
 
 Près de quarante années se sont écoulées depuis le
@@ -3441,11 +3391,13 @@ Si vous allez, un jour, à la Bibliothèque nationale,
 regardez à l'une des tables du fond, à gauche. Ce solide
 gaillard, penché sur une pile de bouquins, la joue glorieusement étoilée d'une terrible blessure, — c'est
 
-[p. 128] à Lucien Descaves
+[p. 128] OISEAUX DE PASSAGE
+
+à Lucien Descaves
 
 1872. Sur la terrasse du Casino. Nous tuons le temps,
 autour d'une table. Nous ressassons des projets, et des:
-projets. Une histoire iliustrée, en livraisons, comme
+projets. Une histoire illustrée, en livraisons, comme
 cela se fait à Paris, du Peuple suisse? Slom ferait les
 dessins. Nous l'attendons par le bateau qui doit l'amener:
 le soir de Genève. Un éditeur nous a promis son concours.:
@@ -3454,7 +3406,7 @@ de la révision de la Constitution fédérale? Comment, en
 somme, gagner sa vie? C'est le grand sujet de conversation de tous les jours.
 Vallès, qui est des nôtres depuis un mois ou deux,
 tire de sa poche un petit carnet, sur lequel il note à la
-bâte, au crayon, quelque impression. Il ferme son carnet, le remet en poche, le sort de nouveau, écrit autre
+hâte, au crayon, quelque impression. Il ferme son carnet, le remet en poche, le sort de nouveau, écrit autre
 chose... —
 Un article pour Paris?
 — Non. Une autobiographie. Mes mémoires, si vous
@@ -3463,9 +3415,9 @@ voulez...
 
 À Ces notes sont pour Jacques Vingtras.
 
-; — Je ferai cela à Londres,-reprend Vallès.. A propos,
+— Je ferai cela à Londres,-reprend Vallès.. A propos,
 
-. je suis allé voir Agar. (1)
+je suis allé voir Agar. (1)
 
 La tragédienne mise à l'index à Paris — elle avait
 paru sur la scène des concerts organisés par la Commune aux Tuileries — poursuivie, dénoncée par les
@@ -3473,10 +3425,10 @@ paru sur la scène des concerts organisés par la Commune aux Tuileries — pour
 journaux, a organisé une tournée en Suisse. Elle est à
 Lausanne depuis quelques jours. Le soir même, on joue
 
-Vallès nous raconte que n'ayant pas trouvé Agar chez
+Horace — ou le Cid. Vallès nous raconte que n'ayant pas trouvé Agar chez
 elle, il l'a cherchée au théâtre.
 
-— J'entre. Personne. Je pousse une porte. L'obseurité.
+— J'entre. Personne. Je pousse une porte. L'obscurité.
 Mon front heurte quelque chose qui fait un bruit de casserole. Le casque d'Horace... Je manque de m'éborgner à l'épée du Cid... Ah! la tragédie.
 
 — Enfin, vous l'avez vue!
@@ -3486,7 +3438,7 @@ Je retournerai demain chez elle... On m'a dit qu'elle
 restait quelques jours... Elle doit jouer le Passant...
 Coppée est ici.
 
-Nous habitons, depuis les beaux jours, à cinq ou -
+Nous habitons, depuis les beaux jours, à cinq ou
 six, un chalet à mi-côte, sur la route ombragée qui,
 du lac, monte à la ville. A la Croix d'Ouchy, chez
 Ponnaz. Une maison à tuiles rouges, autour de laquelle
@@ -3500,22 +3452,21 @@ Mustapha (Algérie) en 1891.
 quelques-uns de la Commune
 glaces géantes, et, quand l'air est limpide, la rive de
 Savoie, la rive française.
-Parfois, la lorgnette en main, nous suivons les évolu- Se,
-tions du bateau qui aborde, en face de nous, à Évian. TEA
+Parfois, la lorgnette en main, nous suivons les évolutions du bateau qui aborde, en face de nous, à Évian.
 Nous voyons, hauts comme des mouches, les passagers
-quitter le pont, s'engager sur la passerelle, passer à.
+quitter le pont, s'engager sur la passerelle, passer
 devant les deux gendarmes français, mettre le pied sur
-cette terre dont l'accès nous est interdit — à moins de se
-risquer lie bagne, ou, tout au moins, la déportation. à
-Huit heures. Slom devrait être là. Je me mets au 3-53
+cette terre dont l'accès nous est interdit — à moins de
+risquer lie bagne, ou, tout au moins, la déportation.
+Huit heures. Slom devrait être là. Je me mets au
 balcon. Le lac est atroce. Les vagues frangées d'écume
 se heurtent et se soulèvent comme sur l'Océan. Le
-bateau est en retard. Nous pointons la lorgnette sur à
-Ouchy. Pas de bateau. Une demi-heure, une heure. à
+bateau est en retard. Nous pointons la lorgnette sur
+Ouchy. Pas de bateau. Une demi-heure, une heure.
 Toujours pas de bateau. Un de nous descend jusqu'au:
-port. Il remonte : ; —
+port. Il remonte : —
 Le bateau a eu beaucoup de peine à aborder
-Évian. Le capitaine n'a pas osé traverser. Bateau et
+à Évian. Le capitaine n'a pas osé traverser. Bateau et
 passagers ne passeront le lac que demain matin.
 Stupeur. Alors, Slom est à Évian? En France. Et les:
 gendarmes? Il a à son actif une condamnation pour
@@ -3534,9 +3485,9 @@ Notre ami a couché tranquillement dans une petite
 
 auberge d'Évian. Il n'était pas très rassuré. Mais, comme
 
-74 personne ne le connaissait, il s'en est tiré sans fracas,
+personne ne le connaissait, il s'en est tiré sans fracas,
 
-43 et sans péril. y
+et sans péril.
 
 C'est tout un phalanstère, cette petite maison de la
 
@@ -3544,9 +3495,9 @@ Croix d'Ouchy. Nous y vivons fort tranquilles, en bons
 
 bourgeois, ne nous occupant guère, pas du tout, de ce
 
-: qui se passe autour de nous. Fuyant les disputes, les
+qui se passe autour de nous. Fuyant les disputes, les
 
-Es potins de l'exil. Ah! l'exil! Les premiers jours, c'est
+potins de l'exil. Ah! l'exil! Les premiers jours, c'est
 
 tout enthousiasme. On s'embrasse. Le cœur bat quand
 
@@ -3558,16 +3509,14 @@ Nous sommes isolés,
 
 Le soir, autour de la table, nous nous rencontrons
 une dizaine. Toujours les mêmes. Protot, sa blessure
-encore mal fermée. Dessesquelle, son secrétaire à la -
+encore mal fermée. Dessesquelle, son secrétaire à la
 place Vendôme, gros, bon vivant, avec sa jeune femme,
 allaitant, pendant que nous causons, son enfant. Bricon,
 un des juges d'instruction de Protot, qui commence
-courageusement sa médecine (il mourut en 1888, assis-
-
-; tant du docteur Bourneville à Bicêtre). Slom, déjà
+courageusement sa médecine (il mourut en 1888, assistant du docteur Bourneville à Bicêtre). Slom, déjà
 nommé, qui fait la navette entre Genève et Lausanne.
 Moi. Des amis viennent après diner. Emmanuel Delorme,
-petite quotidienne). Engagé comme franc-tireur, je l'ai
+le chansonnier. Un camarade de la Rue de Vallès (la petite quotidienne). Engagé comme franc-tireur, je l'ai
 rencontré, quelques jours après l'armistice, en costume
 de commandant, la casquette au quadruple galon d'or.
 Ce pauvre Delorme vit durement, n'ayant souvent, pour
@@ -3577,23 +3526,22 @@ dès le matin, pêcher sur la rive.
 
 Malheur! Voilà que le lac est en colère!
 
-quelques-uns de la Commune
 Déjeuner et diner. Souvent le problème qui, dès;
 l'aurore, se pose. L'éternel problème de lexil.
 Nous avons découvert un mode, sinon nouveau, tout
 au moins original, d'enrichir à peu de frais notre menu.
 Protot, grand marcheur, toujours en promenade, le couteau en main, coupant, aux arbres des bois, des cannes
-qu'il taille au retour, un jour, du bout de son bâton,:
-fouillé les haïes qui bordent les vignes magnifiques du
+qu'il taille au retour, a, un jour, du bout de son bâton,:
+fouillé les haies qui bordent les vignes magnifiques du
 pays de Vaud. On est en octobre. L'escargot dormeur;
 et prévoyant a clos sa coquille. Protot met au jour des
-familles d'escargots, au dos zébré de raïes brunes. Le;
+familles d'escargots, au dos zébré de raies brunes. Le;
 soir, il arrive les poches pleines.:
 Le lendemain, nous nous régalons. Protot, bourguignon, connaît la bonne recette. Nous nous y mettons.
 tous. Je m'en lèche encore les lèvres.
-Chaque matin, nous partons « aux escargots ». Les à
+Chaque matin, nous partons « aux escargots ». Les
 bons Vaudois nous observent, quelque peu inquiets.
-— Qu'est-ce qu'ils font là, ces satanés commu-
+— Qu'est-ce qu'ils font là, ces satanés communards
 On ne parla bientôt plus à Lausanne, que des Parisiens de la Croix d'Ouchy. Ignorés hier, nous étions
 désormais célèbres.
 Cette célébrité devait nous être douloureuse.
@@ -3606,30 +3554,29 @@ mais j'ai toujours l'enveloppe. Une grande enveloppe
 jaunie, jadis blanche, sur laquelle se détache un cachet
 timbré en noir. Dans l'ovale du cachet: « Canton de
 
-. Vaud. Affaire officielle. Préfecture de Lausanne. » Le
+Vaud. Affaire officielle. Préfecture de Lausanne. » Le
 timbre de la poste est daté du 20 novembre 18792 Se
-Nous ouvrons les enveloppes. Nous nous regar- Le
-C'est, pour chacun de nous, l'expulsion du territoire ARC
-du canton. F'AESS
-à - Expulsés! Pourquoi? ce
+Nous ouvrons les enveloppes. Nous nous regardons.
+C'est, pour chacun de nous, l'expulsion du territoire
+du canton. Expulsés! Pourquoi?
 — Je vais chez Ruchonnet, dit Protot. De
 Es; Ruchonnet est membre du grand conseil du canton.
 Il nous a toujours manifesté de la sympathie. ME
-Le Au retour, Protot nous raconte son entrevue. RER
+Le Au retour, Protot nous raconte son entrevue.
 — On vous accuse de faire du bruit, du scandale, dans!
 la ville, avait dit le conseiller.;
 — Comment! Nous! Mais nous ne sortons jamais que
 pour nous promener dans les alentours. L'après-midi,
 
 nous allons la plupart du temps à la bibliothèque.
-4. Bref, il faut partir.
+Bref, il faut partir.
 L'hiver, précoce, est très rude. Il a neigé à gros
 flocons. Le matin, avant de sortir, pour consolider nos
 semelles amincies par le long usage, nous fourrons
 dans nos souliers des journaux pliés et découpés.
 ù Quelques mois après notre expulsion du canton de
 Vaud, je transportais mes pénales à Altorf, où je restai
-jusqu'en 1879, altaché à l'entreprise du percement du
+jusqu'en 1879, attaché à l'entreprise du percement du
 grand tunnel du Gothard.
 Un beau matin, on m'apporte une carte de visite. Celle
 du président de la Confédération. M. Paul Gerésole,
@@ -3638,12 +3585,12 @@ l'entrepreneur des travaux, Louis Favre.
 Favre est absent. Je fais avertir le président, qui, fort
 
 quelques-uns de la Commune;
-- aimablement, m'invite à partager son déjeuner à l'hôtel
+aimablement, m'invite à partager son déjeuner à l'hôtel
 de la Clef d'Or.
 
 Tout en déjeunant, je raconte à Cerésole mon expulsion de Lausanne.
 
-— Mais c'est moi qui l'ai signée! s'exclame-til en
+— Mais c'est moi qui l'ai signée! s'exclame-t-il en
 riant,. J'étais alors président du grand conseil du canton
 de Vaud. Ah! je vous dois une revanche.
 
@@ -3656,11 +3603,10 @@ entendre ses magistrats rendre compte de leur mandat.
 Dès que la présence du président de la Confédération
 a été connue, les autorités d''Uri ont pris les dispositions nécessaires pour lui faire honneur. Une voiture
 attend, au bas du perron de lhôtel, qu'il veuille bien
-monter. Le président me fait asseoir près de lui. Et,
+y monter. Le président me fait asseoir près de lui. Et,
 quand nous arrivons à l'assemblée, les tambours qui
 battent aux champs pour le plus haut magistrat suisse,
-battent également pour moi. Je vois avec orgueil s'in-:
-cliner devant ma modeste personne l'étendard d'Uri, où
+battent également pour moi. Je vois avec orgueil s'incliner devant ma modeste personne l'étendard d'Uri, où
 se détache sur fond d'or la tête noire du taureau légendaire. Le colonel Arnold, alors président du grand
 conseil du canton, vient, en souriant, me serrer la
 main.
@@ -3681,7 +3627,7 @@ lac des Quatre-Cantons, à Fluelen. Le bateau est en vue.
 Je braque ma lorgnette sur le pont. Je n'ai pas revu
 Vermersch depuis les derniers jours de la Commune. Je
 
-. me fais une fête de l'embrasser. Le bateau aborde. Le
+me fais une fête de l'embrasser. Le bateau aborde. Le
 voilà, avec sa femme et son jeune enfant.
 — Tes bagages?
 
@@ -3698,9 +3644,7 @@ pour lui découvrir un logis.
 Sur les confins de la petite ville, une petite maison,
 au milieu d'un verger. J'ai loué le premier et seul étage.
 Le rez-de-chaussée occupé par le propriétaire, Un
-prêtre. :
-
-quelques-uns de la Commune
+prêtre.
 Un brave curé, qui vit là, dans la retraite et le
 
 silence. —
@@ -3712,15 +3656,14 @@ Un poète. —
 
 Ah! Eh bien, nous causerons ensemble... D'où
 vient-il, votre ami? Est-ce qu'il est comme vous...
-de Paris? LAN
+de Paris?
 
 Tout le monde, bien entendu, à Altorf, sait que j'ai
-été de la Commune. à
+été de la Commune.
 
 — Non. Il vient de Belgique.
 
-Ma foi, je n'ai pas osé avouer au curé que son nou-:
-veau locataire était, lui aussi, un communard. À
+Ma foi, je n'ai pas osé avouer au curé que son nouveau locataire était, lui aussi, un communard.
 
 Peut-être eût-il été effrayé, le digne homme, de sentir
 désormais près de lui, sous le même toit, jour et:
@@ -3738,7 +3681,7 @@ n'a pas été de la Commune, mais qui a revêtu, pendant
 la guerre, le costume de chef de bataillon des gardes
 
 nationales lyonnaises. Dès mon arrivée ici, nous avons
-été amis. écoute sans sourciller le récit de nos
+été amis. Il écoute sans sourciller le récit de nos
 
 aventures. Il crie volontiers, avec moi, au cours de nos
 
@@ -3748,36 +3691,34 @@ des montagnes renouvelle. A Altorf, ça ne fait de
 
 mal à personne.
 
-Cet ami a nom Lautard. Mais sa ressemblance étonnante avec Napoléon IIT fait que nous l'appelons
+Cet ami a nom Lautard. Mais sa ressemblance étonnante avec Napoléon III fait que nous l'appelons
 Badinguet.
 
 Emo sommes, à Altorf, une demi-douzaine de Fran-,
 ais attachés à l'entreprise de percement du grand
-tunnel du Gothard. Lautard dirige le magasin alimen- à
-é taire installé sur les chantiers du grand tunnel, à
+tunnel du Gothard. Lautard dirige le magasin alimentaire installé sur les chantiers du grand tunnel, à
 Gœschenen. Il vient nous voir à Altorf aux jours de
 fête. Le soir, on danse dans la grande salle de la Clef
-É d'or. Et la joie de Lautard, quand le bal bat son plein,
-ne est de faire son apparition en frac, la moustache cirée,,
+d'or. Et la joie de Lautard, quand le bal bat son plein,
+est de faire son apparition en frac, la moustache cirée,,
 les cheveux en accroche-cœur, le large ruban rouge de
-la Légion d'honneur barrant la poitrine. Il salue, majeser tueux et souriant, les danseurs.
-2 — C'est bien lui! Vive l'empereur! Vive Badinguet!
+la Légion d'honneur barrant la poitrine. Il salue, majestueux et souriant, les danseurs.
+— C'est bien lui! Vive l'empereur! Vive Badinguet!
 Vive Lautard!
 Il y a pourtant, hors ce bon Lautard, quelques comv# munards à Altorf, ou, du moins, au Gothard.
 A Aüirolo, à l'embouchure sud de la galerie, mon
 vieil ami, J.-B. Dumay qui est aux ateliers de réparation
-des machines. Il y resta jusqu'à l'amnistie. A Gæœschenen, c'est un ancien huissier de la Commune — la
+des machines. Il y resta jusqu'à l'amnistie. A Gœschenen, c'est un ancien huissier de la Commune — la
 Commune nomma des huissiers — qui tient la cantine.
 Marcelin Chain fut nommé huissier par Protot, par
-arrêté du 28 avril 1871. Il se fait appeler là-bas Rambaud. Il pour aide, un ancien capitaine fédéré,
-Michault, qu'il tarabuste et qu'il envoie faire les com-
-- missions. Michault renâcle et grogne:
+arrêté du 28 avril 1871. Il se fait appeler là-bas Rambaud. Il a, pour aide, un ancien capitaine fédéré,
+Michault, qu'il tarabuste et qu'il envoie faire les commissions. Michault renâcle et grogne:
 
 — M'envoyer chercher le lait. Moi... Un ancien
 officier supérieur
 
 Aux ateliers des machines de Gœschenen, Fernand
-Bourgeat, qui commanda la canonnière la Ziberté,
+Bourgeat, qui commanda la canonnière la Liberté,
 l'ancienne canonnière Farcy du siège.
 
 Des amis passent. Les uns qui traversent la monquelques-uns de la Commune
@@ -3790,8 +3731,7 @@ Le père Beslay habite Neuchâtel. Il n'y a pas bien
 longtemps que je me suis assis à sa table.
 — Bonjour, jeune citoyen.
 L'excellent homme entre, s'assied.
-— Vous ne savez pas pourquoi je viens vous déran-;
-ger si matin? Je tiens à visiter les travaux du tunnel.
+— Vous ne savez pas pourquoi je viens vous déranger si matin? Je tiens à visiter les travaux du tunnel.
 Vous savez, j'ai été ingénieur, entrepreneur, moi aussi.
 Je viens vous demander une lettre de recommandation.
 — Vous allez bien déjeuner avec nous?
@@ -3816,7 +3756,7 @@ Juvénal, qu'il ne quitte que pour s'aticler à l'ingrate
 pape CEUX DE L'EXIL
 
 besogne qui lui permet de vivre. Il rédige presque en
-cE entier, pour l'éditeur Madre, de la rue du Croissant, le
+entier, pour l'éditeur Madre, de la rue du Croissant, le
 Grelot, journal hebdomadaire illustré. Quand il a fini
 son Grelot, il abat du roman, du gros roman-feuilleton,
 les Amants de la Guillotine, ou autres machines terrifiantes. Je lui en vis faire au moins une demi-douzaine.
@@ -3884,30 +3824,27 @@ la commission militaire (16 mai).
 Nos va
 
 LE Wiget, c'est la brasserie, le Schützengarten, où nous
-allons bavarder le soir. de
+allons bavarder le soir.
 En voyage donc pour la Furka. A Gœschenen, nous
-accrochons Badinguet. Toute une caravane. LE
-En route, nous descendons de nos voitures pour sou
-2 lager l'attelage.:
-Le: Lonclas, qui parcourt pour la première fois la mon-:
-
-; tagne, s''émerveille à chaque pas. Il arrache aux rochers
+accrochons Badinguet. Toute une caravane.
+En route, nous descendons de nos voitures pour soulager l'attelage.
+Lonclas, qui parcourt pour la première fois la montagne, s''émerveille à chaque pas. Il arrache aux rochers
 des touffes de roses des Alpes, qu'il lie à son alpenstock,;
 122 comme autrefois, aux avant-postes, les lilas au bout des
-48 fusils. Le bâton sur l'épaule, il marque le pas avec la
-4 chanson de route du siège, la même que scandaient,
+fusils. Le bâton sur l'épaule, il marque le pas avec la
+chanson de route du siège, la même que scandaient,
 rue de Belleville, ceux qui conduisirent les otages
 jusqu'au mur de la rue Haxo:
 3% Quoi! ce bon garçon, travailleur et joyeux, c'est ce
-à £. même Lonclas de qui les journaux ont dit mille
-“4 horreurs. Jusqu'à imprimer — cela a été reproduit dans
+même Lonclas de qui les journaux ont dit mille
+horreurs. Jusqu'à imprimer — cela a été reproduit dans
 un livre édité en 1871 — que Lonclas a tenu, avec son
-à collègue Philippe, (1) une et même deux maisons de
+collègue Philippe, (1) une et même deux maisons de
 prostitution !
-Le! Que tout cela est loin! Je n'ai plus revu Lonclas.
+Que tout cela est loin! Je n'ai plus revu Lonclas.
 Trois années après cette gaie excursion à la Furka,
 une mort affreuse terrassait Vermersch. Sauf Dumay et
-! moi, je crois bien qu'il ne reste plus personne sur
+moi, je crois bien qu'il ne reste plus personne sur
 cette terre de ceux dont j'ai prononcé ici les noms.
 é (1) Philippe, membre de la Commune (douzième arrondissepi ment). Condamné à mort par le conseil de guerre, Philippe fut
 . fusillé à Satory, en même temps que Bénot, qui avait incendié
