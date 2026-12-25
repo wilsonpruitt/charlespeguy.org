@@ -85,8 +85,6 @@ Qu'Urbain Gohier dans *l'Aurore*, et que l'Universitaire de *la Petite Républiq
 
 (1) La Coopération des Idées faubourg Saint-Antoine), première U. P. véritablement con[?]ue, fut fondée par quelques centaines de personnalités de [la] bourgeoisie libérale (Société des U. P.) qui se groupèrent [autour de] Deherme, et lui confièrent la direction absolue de l'[?]
 
-DONE: leaves 0081-0104, total words: ~7800, Guieysse essay starts leaf 0096 (inner title page); main text starts on leaf 0098 p. 13. (Péguy VRAIMENT VRAI avertissement runs leaves 0086-0095.)
-
 Les catholiques ont bien compris que les U. P. poursuivent exclusivement la liberté.
 
 Lorsque, il y a deux ans, les U. P. donnaient le spectacle d'une paix sociale conclue entre bourgeois et ouvriers, ils se sont tenus sur l'expectative. Ils savent que partout où s'établit la paix sociale, partout où l'idée de lutte et d'affranchissement par soi-même disparaît, ils peuvent s'introduire utilement pour endormir les souffrances de la servitude dans la soumission dévote, pour les justifier par le spectacle des jouissances surnaturelles dont l'Église s'est rendue maîtresse. Et le mot d'ordre était de s'introduire dans les U. P. par la tactique habituelle, au nom de la liberté. (1)
@@ -457,8 +455,6 @@ L'U. P. évoluera; elle achèvera de perdre les caractères que lui a donnés la
 [p. 69] ont été cités ici. On sait l'état lamentable du Parti socialiste aujourd'hui, sa poursuite d'une unité étroite, pour laquelle les individus les meilleurs comme les pires dépensent leurs forces, l'immoralité flagrante de la presse que lit la classe ouvrière; on sait aussi les tendances fédéralistes qui commencent à faire leur apparition, l'idée qui vient d'unir les institutions ouvrières d'une même ville, d'une même région, et la fondation de journaux ouvriers locaux. On comprend que la lutte qui se manifeste là entre la centralisation et le fédéralisme, les vilenies des centralisateurs et les gaucheries et maladresses des fédéralistes, auront une influence considérable sur le développement et l'évolution des U. P.
 
 Vouloir en effet soustraire les U. P. aux influences diverses qui se manifestent dans le mouvement ouvrier, ce serait folie. Ce serait aussi une erreur grave, une faute lourde. Il faut que, au risque d'y périr, les diverses U. P. jouent leur rôle; que, au risque de se corrompre, elles cherchent à influer sur le développement des autres institutions ouvrières, politiques ou économiques. L'on a dit qu'au moment où il a fallu maintenir les principes de justice et de liberté individuelle, les intellectuels sont sortis de leur « tour d'ivoire et l'on a conçu de grandes espérances de leur participation
-
-DONE: leaves 0128-0150, total words: ~7100, colophon leaf NONE (not this range — text continues past 0150)
 
 [p. 70] à la vie publique; il ne faudrait pas que les U. P. devinssent des tours nouvelles où des hommes de la classe ouvrière s'enfermeraient avec des intellectuels. Qu'au moment de leur naissance, leur vie soit tout intérieure, c'est nécessaire; mais, quand elles sont grandissantes, elles doivent témoigner de leur force en intervenant partout où il faut maintenir les principes de justice et de liberté, elles doivent avoir une vie extérieure; sans quoi, elles ne mériteraient aucun intérêt.
 

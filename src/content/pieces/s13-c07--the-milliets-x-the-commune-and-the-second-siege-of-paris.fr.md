@@ -1154,8 +1154,6 @@ Notre vénéré capitaine, M. Delbrouck, vient de mourir. C'était un homme doux
 
 Sur la tombe de Delbrouck, M. Trélat prononça ces
 
-OCR resume 2026-05-24: leaves 0612-0619 (pp.117-124, including TOC and colophon). Sentence "M. Trélat prononça ces" on completes on p.117.
-
 courageuses paroles dont l'éloquence est faite de sincère émotion:
 
 ... « Voilà donc la fin de cette incomparable abnégation qui fut toute votre vie, mon ami! Que diront les hommes? Beaucoup, le plus grand nombre, vous confondront avec les vulgaires perturbateurs. D'autres seront indifférents ou dédaigneux. L'empire des âmes supérieures reste un foyer caché que n'aperçoivent pas les foules. Autour s'agenouillent ensemble de rares croyants. Ceux-ci laisseront dire de vous, Delbrouck, que vous ne fûtes pas habile, et que vous avez mal mené votre barque. Mais ce premier devoir de l'homme, qui est de dépenser son cœur, qui l'a mieux rempli que vous? En cela vous fûtes le modèle sans tache, et pour notre temps écrasé de si grands maux, et si mal pourvu de dévouements, vos amis ne cesseront pas de le répéter, votre exemple fut le plus saint et le plus noble qui se puisse citer, car vous vous êtes donné tout entier et jusqu'à la mort. »
@@ -1242,4 +1240,3 @@ Ce cahier a été composé et tiré par des ouvriers syndiqués
 
 JULIEN CRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 6220
 
-end cahier; leaves 0620-0628 are blank endpapers library pocket binding photos
