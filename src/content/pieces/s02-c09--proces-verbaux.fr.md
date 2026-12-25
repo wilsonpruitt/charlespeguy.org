@@ -85,7 +85,7 @@ commission spéciale instituée pour examen de lincident :
 Donne son approbation complète à la conduite du
 Conseil d'administration exposée dans le rapport;
 Approuve le Conseil d'administration de s'être
-hi, nhsténu pouce les fégARRE de Péguy, qui,
+abstenu de discuter les allégations de Péguy, qui,
 
 depuis treize mois, visent la maison et ceux qui y donnent leur peine;
 

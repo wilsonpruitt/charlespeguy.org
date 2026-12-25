@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Pick pages with garbled spots for scripts/read-spots.mjs. Usage: spots_sample.py N SEED OUTDIR
+"""Pick pages with garbled spots for scripts/read-spots.mjs. Usage: spots_sample.py N|all SEED OUTDIR [DIR-ALREADY-READ]
 Each page also gets two controls: a word both readings agree on, deliberately misspelt; the reader must give back the true word."""
-import sys, random, urllib.request
+import sys, random, time, urllib.request
 from settle_french import *
 from concurrent.futures import ThreadPoolExecutor as T
 def groups():
@@ -16,7 +16,10 @@ def groups():
     return {k: v for k, v in G.items() if any(c == 'garbled' for _, c in v)}
 SW = {'e': 'c', 'n': 'u', 'l': 'i', 't': 'l', 'c': 'e', 'u': 'n', 'é': 'è', 'a': 'o', 'r': 'v', 'i': 'l', 's': 'a'}
 if __name__ == '__main__':
-    N, seed, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]; random.seed(seed); G = groups()
+    seed, out = int(sys.argv[2]), sys.argv[3]; random.seed(seed); G = groups()
+    if len(sys.argv) > 4:
+        for j in json.load(open(sys.argv[4] + '/pages.json')): G.pop((j['piece'], j['vol'], j['n'], j['num']), None)
+    N = len(G) if sys.argv[1] == 'all' else int(sys.argv[1])
     print(len(G), 'pages', sum(len(v) for v in G.values()), 'spots'); P = random.sample(sorted(G, key=str), N); by = pages(); lex = json.load(open(IA + 'agreed-words.json')); J = []
     for k in P:
         pc, vol, n, num = k; b = body_of(PC + pc + '.fr.md')[1]; p = next(q for q in by[pc] if q['vol'] == vol and q['n'] == n)
@@ -29,7 +32,7 @@ if __name__ == '__main__':
             S.append({'kind': 'control', 'at': at, 'ours': bad, 'truth': w, 'text': b[max(0, at-90):at] + '[[' + bad + ']]' + b[at+len(w):at+len(w)+90]})
         S.sort(key=lambda s: s['at'])
         for i, s in enumerate(S, 1): s['id'] = i
-        J.append({'piece': pc, 'vol': vol, 'n': n, 'num': num, 'image': f'{vol}-{n}.jpg', 'spots': S})
+        J.append({'piece': pc, 'vol': vol, 'n': n, 'num': num, 'id': f'p{len(J):04d}', 'image': f'{vol}-{n}.jpg', 'spots': S})
     def get(j):
         f = f"{out}/{j['image']}"
         if os.path.exists(f) and os.path.getsize(f) > 20000: return
@@ -38,6 +41,11 @@ if __name__ == '__main__':
                 d = urllib.request.urlopen(urllib.request.Request(f"https://archive.org/download/{j['vol']}/page/n{j['n']}_w1000.jpg", headers={'User-Agent': 'Mozilla/5.0'}), timeout=25).read()
                 assert d[:2] == b'\xff\xd8' and d[-2:] == b'\xff\xd9'; open(f, 'wb').write(d); return
             except Exception: pass
-        raise SystemExit('no image ' + f)
-    list(T(6).map(get, J)); json.dump(J, open(out + '/pages.json', 'w'), ensure_ascii=False, indent=1)
+            time.sleep(2 * a + 1)
+        miss.append(f)
+    miss = []
+    json.dump(J, open(out + '/pages.json', 'w'), ensure_ascii=False, indent=1)
     print('sample', len(J), collections.Counter(s['kind'] for j in J for s in j['spots']))
+    todo = list({j['image']: j for j in J}.values())
+    for i in range(0, len(todo), 200): list(T(8).map(get, todo[i:i+200])); print('images', min(i + 200, len(todo)), 'of', len(todo), 'missing', len(miss), flush=True)
+    print('MISSING', miss)

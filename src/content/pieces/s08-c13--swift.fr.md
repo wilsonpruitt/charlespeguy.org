@@ -224,7 +224,7 @@ La condescendance des ministres n'était point une simple comédie, destinée à
 
 (a) Laracor et ses autres petites cures ne rapportaient en tout que 400 livres. Il avait la charge de sa sœur, qui après un sot mariage se fût trouvée dans le dénûment le plus complet s'il ne lui était pas venu en aide. , On découvrit aussi après sa mort qu'il augmentait considérablement sans le lui dire la petite rente qu'il servait à Mrs. Dingley au nom de la famille Temple.
 
-[p. 35] térêt seul ne l'attachait pas à la fortune de Harley et de Bolingbroke. Il les aimait sincèrement. On ne peut en douter quand ce cri lui échappe dans le journal après la tentative d'assassinat commise par Guiscard sur Harley :
+[p. 35] L'intérêt seul ne l'attachait pas à la fortune de Harley et de Bolingbroke. Il les aimait sincèrement. On ne peut en douter quand ce cri lui échappe dans le journal après la tentative d'assassinat commise par Guiscard sur Harley :
 
 « Oh, chère M. D...; j'ai presque le cœur brisé. — M. Harley a reçu un coup de poignard cet après-midi à trois heures, à une séance du conseil. Pardonnez mon affolement, je vous prie ; je pense maintenant à toute la bonté qu'il m'a témoignée. » Et comme il est de ceux qui aiment et qui haïssent bien, il parle avec férocité de l'assassin Guiscard.
 
@@ -721,7 +721,7 @@ et sans interrogatoire et j'espère être des premiers à
 voir la loi exécutée contre ma personne. » (18 Avril
 En 1719, il dit: « Je suis plus vieux de six ans et
 plus abêti de vingt ans. » (1 six years' older and
-twenty years duller.) Mots ironiques, arrachés par
+twenty years' duller.) Mots ironiques, arrachés par
 l'impatience d'agir et l'ennui, non par la conscience
 réelle du déclin. Il n'avait que cinquante et un ans. En
 réalité, ces années d'apparente inactivité avaient été
@@ -735,7 +735,7 @@ bientôt l'aisance. Le gouvernement le laissait tranquille;
 l'atmosphère politique semblait s'éclaircir, et Bolingbroke lui-même commençait à parler de retour.
 Swift ne pouvait plus rentrer dans la vie publique
 comme l'homme d'un parti. Mais les rancunes qui
-couvaient en lui avivèrent son indignation contre le syvivait alors en commun avec ses amis Worrall, par économie, donnant seulement deux réceptions par semaine au:
+couvaient en lui avivèrent son indignation contre le système d'oppression éhonté mis en vigueur en Irlande (1) Il vivait alors en commun avec ses amis Worrall, par économie, donnant seulement deux réceptions par semaine au:
 Doyenné. On dit que la chère y était fort simple, mais le vin
 excellent.
 
@@ -780,7 +780,7 @@ libertés irlandaises, lorsque l'incident Wood lui permit
 de prendre position plus hardiment encore. L'enthousiasme du peuple ne connut plus de bornes quand
 parurent les premières Lettres du Drapier.
 Grâce à l'influence de la duchesse de Kendal, maîtresse de Georges Ie", un nommé Wood obtint le droit
-de frapper pour l'Irlande 108.000 livres de « half nor
+de frapper pour l'Irlande 108.000 livres de « half pence » et de « farthings ». Ni le Lord Lieutenant, ni le
 « Privy Council » ne furent consultés. Contre l'extraordinaire audace et l'arbitraire de cette mesure,
 Swift, indigné, s'éleva. Le billon manquait réellement
 et Wood, dit-on, exécutait le contrat loyalement. Mais
@@ -991,15 +991,14 @@ d'un coup. Cher Jim, pardonnez-moi; je ne sais plus ce
 
 [p. 72] que je dis: croyez-moi, une violente amitié est beaucoup
 plus durable et vous prend beaucoup plus profondément
-qu'un violent amour. » (Lettre à Stopford):
-À Il écrit à Sheridan: « Il n'est rien, dans les nouvelles
+qu'un violent amour. » (Lettre à Stopford) Il écrit à Sheridan: « Il n'est rien, dans les nouvelles
 que vous me donnez, à quoi je ne me sois attendu
 depuis quelque temps avec la plus horrible angoisse. Je
 ‘considère ceci comme le plus grand événement qui
 puisse jamais m'arriver; mais tous mes efforts pour m'y
 préparer ne sufliront pas à me le faire supporter comme
 un philosophe, ni même tout à fait comme un chrétien.
-Jugez dans quelle disposition d'esprit j'écris. En ce mopro ment même, je me dis que la plus belle âme qui fut au
+Jugez dans quelle disposition d'esprit j'écris. En ce moment même, je me dis que la plus belle âme qui fut au
 monde a quitté son corps. Je suis depuis longtemps las
 du monde, et pour le restant de mes jours je serai las
 de la vie, car j'aurai perdu pour toujours cette amitié
@@ -1254,7 +1253,7 @@ S'il eût été d'un tempérament moins généreux et
 
 moins actif, sa misanthropie n'eût sans doute abouti
 
-qu'à l'inertie de l'igoïsme; mais tout en déclarant
+qu'à l'inertie de l'égoïsme; mais tout en déclarant
 
 l'humanité irrémédiablement mauvaise, il continua de
 
@@ -1331,9 +1330,7 @@ LAS rôle de tribun, mais il ne cessa de s'intéresser aux affaires
 publiques jusqu'aux derniers temps de sa vie.
 Voir les nombreuses publications de la fin de sa vie: Tableau
 de l'état de l'Irlande, — Histoire d'une dame infortunée, — Lettre d l'Archevêque de Dublin à propos des Tisserands, etc. Il avait aussi
-trouvé un moyen pratique d'aider les pauvres: dès qu'il put écono-
-At) 4 que d'a 1 qu'il put écc
-Mr: miser 500 livres, il en constitua un premier fonds destiné à de.
+trouvé un moyen pratique d'aider les pauvres: dès qu'il put économiser 500 livres, il en constitua un premier fonds destiné à de.
 petits prêts; l'argent devait être restitué peu à peu, chaque
 semaine, par sommes insignifiantes. On laccusa naturellement de
 faire de l'usure. On raconte qu'un jour, un homme très pauvre
@@ -1515,7 +1512,7 @@ sur moi. »
 La conversation avait toujours été sa distraction
 favorite et restait, même au cours de cette agonie, son
 plaisir unique. Une lettre de Mr. Deane Swift à Lord
-; Orrery, dit qu'en Août et Septembre 1739, il pouvait
+Orrery, dit qu'en Août et Septembre 1739, il pouvait
 encore causer avec un étranger, pourvu qu'un ami fût;
 là pour l'aider quand sa mémoire défaillait: il demandait alors d'un air détaché: « Qu'allais-je donc dire? »
 et « rassemblait ses idées au moindre mot ». Mais il!
@@ -1577,8 +1574,7 @@ et sous ses cheveux d'un blanc de neige, son visage, dit
 Mrs.Whiteway, prit une expression douce et enfantine. il
 À Quelques mots lui échappaient de temps en temps, « une
 ou deux fois par semaine ». Ayant un jour vainement
-essayé de dire quelque chose, il ajouta: « Je suis un +4
-Du imbécile. » On le vit aussi se contempler dans la glace
+essayé de dire quelque chose, il ajouta: « Je suis un imbécile. » On le vit aussi se contempler dans la glace
 avec pitié, puis dire: « Pauvre vieux! » — Et comme
 on enlevait un couteau qui se trouvait à sa portée, il
 murmura en secouant la tête: « Je suis ce que je suis! »
@@ -1626,9 +1622,7 @@ The public Spirit the Whigs, set forth their generous
 
 4 de Observations on the Seasonableness, Candour, Erudition
 
-ne A Letter from the facetious Dr. Andrew Tripe, Bath, tothe.
-
-Le The History the four last Years the Queen (first prin210 ted 1758).
+ne A Letter from the facetious Dr. [p. 97] Andrew Tripe, Bath, to The History the four last Years the Queen (first prin210 ted 1758).
 
 Some free Thoughts upon the présent State Affairs. — 1714.
 

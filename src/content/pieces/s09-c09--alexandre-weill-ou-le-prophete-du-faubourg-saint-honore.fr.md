@@ -78,7 +78,7 @@ asiatiques. — Les Pléiades. — La Renaissance.
 — « Ottar Jarl, pirate norvégien » — Dernières
 années
 
-un cahier blanc de xu--360 pages, marqué............
+un cahier blanc de xii+360 pages, marqué............
 On sait que ce cahier est complètement épuisé; la:
 seule édition de ce Gobineau qui soit aujourd'hui dans
 le commerce est l'édition Calmann Lévy annoncée ciaprès, en vente à la librairie des cahiers.
@@ -88,10 +88,10 @@ Robert Dreyfus. — Essai sur les lois agraires
 à Rome; Spurius Cassius Vicellinus et les premiers
 démagogues Tiberius Sempronius Gracchus et Caïus
 Sempronius Gracchus; crises sociales et secousses
-agraires; — Calmann Lévy, éditeurs.................
-Rogerr DREYFUS. — La vie et les prophéties du
+agraires; — Calmann Lévy, éditeurs........
+trois francs cinquante Robert Dreyfus. — La vie et les prophéties du
 comte de Gobineau; — nouvelle édition; — Calmann
-Danrez HALÉVY ET ROBERT DREYFUS. — une traduction française de Frédéric Nietzsche. — le Cas
+Lévy, éditeurs ........ trois francs cinquante Daniel Halévy et Robert Dreyfus. — une traduction française de Frédéric Nietzsche. — le Cas
 Wagner, un problème musical.......... deux francs
 
 aux Cahiers de la Quinzaine
@@ -186,7 +186,7 @@ on peut se procurer presque tous les livres d'Alexandre Weill à la
 [p. 25] qu'elle refusait d'approuver ses idées sur le Pentateuque.
 Alexandre Weill avait, sur le Pentateuque, des idées
 fort originales. Au reste, il avait des idées originales
-Ersue toutes choses. Ou plutôt, il avait sur toutes choses
+sur toutes choses. Ou plutôt, il avait sur toutes choses
 une idée originale.
 Entendez par là que, dans les méditations de sa vie,
 qui fut très longue, (1) Alexandre Weill fut constamment assiégé par une idée, — je dis bien, une seule, —
@@ -194,7 +194,7 @@ mais qui lui était très personnelle, et qui était hardie,
 et qui est peut-être assez importante. Cette idée (que je:
 vous exposerai de mon mieux vers la fin de cette causerie), Alexandre Weill l'a contrôlée inlassablement à
 tous les plus hauts problèmes de la religion et de la
-philosophie, et aux accidents les plus menus de lhistoire, de la politique, ou même de la vie privée. Et pendant un demi-siècle, il l'a caressée et servie à sa
+philosophie, et aux accidents les plus menus de l'histoire, de la politique, ou même de la vie privée. Et pendant un demi-siècle, il l'a caressée et servie à sa
 manière, c'est-à-dire de mille manières: en français et
 en allemand; en prose et en vers, — en très mauvais
 vers; par des envolées, des fureurs et des boutades, —
@@ -276,7 +276,7 @@ Je suis né, ;
 
 dans une époque
 où les principes de 89 ont commencé à pénétrer la moelle
-du judaïsme et à expulser les parties corrompues du Talmudisme. À cheval sur un passé qui se meurt et un avenir
+du judaïsme et à expulser les parties corrompues du Talmudisme. A cheval sur un passé qui se meurt et un avenir
 qui naît, je ferai connaître au public tout un monde à lui
 inconnu, qui va disparaissant depuis cinquante ans, et qui,
 malgré les tentatives réactionnaires des prêtres et des
@@ -382,11 +382,9 @@ que cela voulait dire. Aujourd'hui encore, les savants germains se creusent la t
 (On a prétendu, vous le savez, qu'il faut voir dans cette
 interjection l'assemblage des lettres initiales des trois
 
-mots de la phrase latine: Jierosoly ma est perdita, « Jérusalem est anéantie! » C'est bien compliqué. On y a
+mots de la phrase latine: Hierosolyma est perdita, « Jérusalem est anéantie! » C'est bien compliqué. On y a
 
-vu aussi une Corruption de l'impératif allemand Æebe
-
-Ù (arrête jeté au Juif. Et j'observerai, à l'appui de cette
+vu aussi une Corruption de l'impératif allemand Hebe (arrête jeté au Juif. Et j'observerai, à l'appui de cette
 
 dernière interprétation, que les cochers de Paris ont
 
@@ -477,7 +475,7 @@ Juifs. Le commissaire de la commune leur assurait le
 souper et le gîte, chez un coreligionnaire. Dans la ville
 où ils se rendaient, ils avaient aussi l'espérance d'être
 pourris par les habitants juifs. En effet, l'usage était
-qu'à tour de rôle chaque famille israélite admiît quelques
+qu'à tour de rôle chaque famille israélite admît quelques
 étudiants à sa table, aux différents jours de la semaine.
 du ciel te jettera une amande en guise de récompense. — Il y a
 donc des amandiers au ciel? lui répondis-je. » (Ma Jeunesse, page 30)
@@ -510,7 +508,7 @@ Ma Jeunesse... Sans pouvoir le suivre dans toutes ses
 pérégrinations romanesques, je vous transporterai tout
 de suite dans la ville où s'effectua sa rupture avec la
 synagogue, —-- à Francfort.
-Alexandre Weïll approchaït de sa vingtième année.
+Alexandre Weill approchait de sa vingtième année.
 Il était très petit, chétif, avec des yeux intelligents, un
 grand nez, et des favoris floconneux. Il avait plus d'une
 fois souffert de la gaie, qui était, disait-il, la compagne
@@ -537,7 +535,7 @@ tantôt en promettant d'apprendre à écrire à Sarah, la
 vieille servante, ou en chantant à Bella Schloss des airs
 sacrés le vendredi soir.
 
-Chaque matin, les étudiants s'assemblaiïient chez le
+Chaque matin, les étudiants s'assemblaient chez le
 
 grand-rabbin Trier. Alexandre Weill nous a conservé
 un tableau très mouvementé des disputes talmudiques
@@ -553,7 +551,7 @@ grands jours de fête, de Rasch Haschana et de Jom Kipour me rapportaient d'ordi
 (x) « Le matin, en plein hiver, je me levais à six heures et demie.
 L'ablution à l'eau étant obligatoire pour le juif avant de faire la
 prière, et mon eau étant toujours gelée dans le pot de grès, force
-me fut, et cela durait trois mois, de casser la glace avec mon tirebottes. Levé et habillé, je me rendais à la Xlause, pour la balayer
+me fut, et cela durait trois mois, de casser la glace avec mon tirebottes. Levé et habillé, je me rendais à la Klause, pour la balayer
 et la chauffer. Cela me rapportait trente kreutzers par mois. Jai
 fait ce métier pendant une année. Au point du jour, les fidèles
 arrivaient pour la prière. » (Ma-Jeunesse, page 210)
@@ -682,7 +680,7 @@ d'école sur les textes de la Bible et du Talmud. Comment n'eût-elle pas entra�
 déséquilibre, que suscitent toujours, même chez des
 jeunes gens mieux avertis ou plus frivoles, les premières
 ivresses de l'émotion philosophique?
-Chez le petit Alexandre Weill, qui était outrancier ets
+Chez le petit Alexandre Weill, qui était outrancier et
 logicien par tempérament, ce choc fut terrible. Justement parce que sa nature était dogmatique et religieuse,
 son premier élan d'incrédulité lemporta d'abord bien
 au delà du point auquel il devait finalement se tenir.
@@ -725,7 +723,7 @@ De telles natures ignorent l'art d'accommoder le juge-
 Réginèle, mon premier amour.
 
 (2) Ma Jeunesse, page 364- [p. 42] ment à la conduite. Chez elles, l'acte suit toujours de
-prèslla décision intérieure. La peur du scandale leur est
+près la décision intérieure. La peur du scandale leur est
 inconnue, et celle de ses conséquences... Alexandre
 Weill, âgé de vingt-deux ans, sortit donc avec fracas de
 la synagogue.
@@ -1159,12 +1157,12 @@ s'affranchir des besognes ingrates du journalisme, et
 s'adonner à sa flamme d'inspiré. Agathina comprenait
 qu'il en devait être ainsi. Elle était fière de son époux.
 Le ménage habita longtemps la maison qui porte le
-numéro 11 du faubourg Saint-Honoré, près la rue Boissyd'Anglas. Agathina y avait son magasin de modes, et
+numéro 11 du faubourg Saint-Honoré, près la rue Boissy-d'Anglas. Agathina y avait son magasin de modes, et
 
 elle offrait des soirées aux gens de lettres amis
 
 Elle était modiste, il était prophète. Et lui-même se
-surnommait l'Zsaie du faubourg Saint-Honoré…
+surnommait l'Isaïe du faubourg Saint-Honoré…
 
 Je voudrais caractériser rapidement ce prophète et
 dire le secret de ses prophéties.
@@ -1226,7 +1224,7 @@ emplit ses innombrables livres.
 Cette idée, c'est que la plus grande fraude historique,
 religieuse et philosophique, qui ait jamais été commise,
 a été l'introduction mensongère et funeste de la fête du
-Grand-Pardon — ou de Xipour — dans la législation
+Grand-Pardon — ou de Kipour — dans la législation
 attribuée à Moïse par les rédacteurs du Pentateuque; que
 « depuis l'existence du monde, toutes les superstitions
 réunies de toutes les nations n'ont pas produit autant
@@ -1248,7 +1246,7 @@ Weill a publié tant d'ouvrages que personne n'a lus ni
 ne lira jamais, et notamment ce grand commentaire des
 « Cinq livres (mosaïstes) de Moïse », où il affirme que
 deux religions cohabitent dans le Pentateuque, l'une de
-raison et de lumière, due à Moïse, et l'autre de thaumaturgie et de mensonge, due à Esra (Æsdras) et aux docteurs de la Grande Synagogue... (1)
+raison et de lumière, due à Moïse, et l'autre de thaumaturgie et de mensonge, due à Esra (Esdras) et aux docteurs de la Grande Synagogue... (1)
 Cette affirmation, nous devons en convenir, Alexandre
 Weill ne l'appuie que sur des raisonnements abstraits,
 et nulle part il ne l'accompagne du moindre essai de
@@ -1259,11 +1257,11 @@ Alexandre Weill croit en Dieu et se confie (peut-être
 est libre et que le sort de l'homme est susceptible de se
 prédire, parce que, dans un temps donné, les suites de
 (1) Les Cinq livres (mosaïstes) de Moïse, traduits textuellement sur
-l'hébreu avec commentaires et élymologies, avec élimination des falsifications qu'Esra et la Grande Synagogue ont frauduleusement mises
+l'hébreu avec commentaires et étymologies, avec élimination des falsifications qu'Esra et la Grande Synagogue ont frauduleusement mises
 dans la bouche de Moïse. — Cinq volumes, Paris, 1890-1891.
 (2) Alexandre Weill émet une pareille hypothèse au sujet de
-lAthique de Spinoza. (Voir La Parole Nouvelle, page 59; édition de
-1892) Il voit des contradictions dans l'Zthique et décide, en conséquence, qu'elle n'est pas tout entière de Spinoza. Cela peut mettre
+l'Ethique de Spinoza. (Voir La Parole Nouvelle, page 59; édition de
+1892) Il voit des contradictions dans l'Ethique et décide, en conséquence, qu'elle n'est pas tout entière de Spinoza. Cela peut mettre
 en défiance,
 
 [p. 61] tout acte humain se mesurent à la valeur de cet acte,
@@ -1293,11 +1291,11 @@ loi immuable de Dieu, des causes et des effets par le Temps,
 chaque cause produisant son effet sans qu'aucun pouvoir » puisse détacher les effets de sa cause par un miracle ou par
 (1) Lettres de vengeance d'un Alsacien, page
 
-trs a AN te
+16.
 
 Alexandre Weill; du
 
-[p. 62] le pardon, uhe action de vertu ou de justice produisant
+[p. 62] le pardon, une action de vertu ou de justice produisant
 forcément un bien, et une action de vice et de crime forcément le mal. Sur ce principe, le prophète, connaissant la:
 loi de Dieu qui ne change jamais, peut prédire un avenir
 heureux, selon les vertus et les crimes des nations et de
@@ -1419,7 +1417,7 @@ article (avant ou après la guerre où il se plaignait d'avoir
 
 ( qui lui demanda s'il croyait à l'immortalité de l'âme! Mais
 Wolff lui-même avait aussi de l'humanitairerie, sous forme
-de progrès, (au sens du temps), et de bon-garconnisme.
+de progrès, (au sens du temps), et de bon-garçonnisme.
 J'ignorais le grand secret d'Alexandre Weill, que vous!
 révélez, sa théorie mosaïste anti-esdrasienne, du Jéovah
 non clément. Au fond cela veut dire que les actions portent
@@ -1442,7 +1440,7 @@ En vraie confraternité philosophique et littéraire.
 
 [p. 67] DEUX ARTICLES
 
-M. André Beaunier (r) et M. Édouard Drumont (2) se
+M. André Beaunier (1) et M. Édouard Drumont (2) se
 sont récemment occupés d'Alexandre Weill; chacun,
 cela va de soi, à sa manière.
 

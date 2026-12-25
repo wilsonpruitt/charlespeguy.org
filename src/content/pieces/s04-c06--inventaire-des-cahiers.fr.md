@@ -132,7 +132,7 @@ achevé d'imprimer le 20 octobre 1899, un volume de
 
 les 17 derniers exemplaires, à trois francs,
 
-RomaiIN RozLanp. — Les Loups, trois actes, représenté pour la première fois au théâtre de l'Œuvre, le
+Romain Rolland. — Les Loups, trois actes, représenté pour la première fois au théâtre de l'Œuvre, le
 18 mai 1898, sous le titre de Morituri, épigraphe
 
 [p. 9] homo homini lupus, la scène à Mayence en
@@ -178,10 +178,8 @@ L'Instruction morale à l'école;
 
 La Question religieuse: La Laïcité de l'Enseignement;
 
-Les libertés du personnel enseignant. — Znterpellation
-Thierry Cases;
-
-Inventaire des cahiers
+Les libertés du personnel enseignant. — Interpellation
+Thierry Cazes;
 [p. 10] L'Enseignement laïque et l'enseignement clérical;
 La crise de l'Université;
 Le Socialisme et les Peuples:
@@ -212,7 +210,7 @@ L'action internationale;
 [p. 11] Premier cahier, du 5 janvier 1900, un cahier de
 
 Lettre du Provincial;
-A. cembre 1899 :
+Réponse au Provincial;
 
 Le « Triomphe de la République
 
@@ -273,7 +271,7 @@ mercredi 12 juillet; une déclaration de Jaurès dans
 la Petite République du lendemain jeudi 13; le manifeste
 à la France ouvrière et socialiste communiqué à la
 presse le même jeudi par le Parti Ouvrier Français,
-le Parti Socialiste Révolutionnaire et l'Alliance ComMmuniste Révolutionnaire texte emprunté à la Petite
+le Parti Socialiste Révolutionnaire et l'Alliance Communiste Révolutionnaire texte emprunté à la Petite
 République du samedi 15; un article de Jaurès en
 réponse, la lutte de classe, dans la même Petite
 République: une lettre du citoyen Carnaud, député,
@@ -808,7 +806,7 @@ du mardi premier janvier 1901, un article de Jaurès,
 29 décembre une lettre du capitaine Alfred Dreyfus au
 président du conseil, datée du mercredi 26 décembre
 1900, adressée à monsieur le président du conseil,
-signée Alfred Dreyfus; Pierre Félix, Paris, 10 janvier Iÿ01I, une contribution aux Preuves:;
+signée Alfred Dreyfus; Pierre Félix, Paris, 10 janvier 1901, une contribution aux Preuves:;
 
 Lionel Landry, courrier de Chine, un courrier daté
 de Tien-Tsin, 13 novembre 1900; un courrier daté de
@@ -1047,10 +1045,10 @@ Jean Jaurès, Vérité, un article dans la Petite République du jeudi 11 couran
 
 Attentats dans l'Yonne: qu'il ne faut jamais se
 brouiller avec son curé; en avril 1900, la Fédération
-socialiste de l'Yonne fit paraître à Sens un organe hebdomadaire: Le Travailleur Socialiste: Archiprétre et
+socialiste de l'Yonne fit paraître à Sens un organe hebdomadaire: Le Travailleur Socialiste: l'Archiprêtre et
 les conscrits, article du Sans-Patrie dans le Travailleur, novembre 1900; l'archiprêtre et les conscrits,
-deuxième article; l'archiprétre et les conscrits, troisième article; christianisme et catholicisme: l'archiprêtre et les conscrits, la troisième de M. l'Archiprètre;
-christianisme et catholicisme, suite; l'archiprétre et les
+deuxième article; l'archiprêtre et les conscrits, troisième article; christianisme et catholicisme: l'archiprêtre et les conscrits, la troisième de M. l'Archiprètre;
+christianisme et catholicisme, suite; l'archiprêtre et les
 conscrits, la quatrième et dernière de M. l'Archiprètre;
 lettre ouverte de Sans-Patrie à M. l'Archiprètre; christianisme et catholicisme, suite; christianisme et catholicisme, suite et fin; une épigraphe à un article de
 Sans-Patrie, notre glorieuse armée en Chine;
@@ -1156,7 +1154,7 @@ force ouvrière ;
 Les intellectuels dans les U. P.; l'enseignement;
 l'éducation artistique;
 
-rieure; lecercle et l'U. P.;
+Vie et fonctionnement de l'U. P.; organisation intérieure; le cercle et l'U. P.;
 rieure; le cercle et
 
 L'avenir des U. P.;
@@ -1172,7 +1170,7 @@ du même, sans couverture,
 9 exemplaires, à un franc, à francs
 
 Troisième cahier de la troisième série, un cahier de
-72 pages, bon à tirer du samedi 26 octobre 1901: Georges Sorel. — De l'Église et de l'État, /ragments;
+72 pages, bon à tirer du samedi 26 octobre 1901: Georges Sorel. — De l'Église et de l'État, fragments;
 
 sur la couverture, quatrième page, une rectification
 de notre collaborateur mademoiselle Louise Lévi:
@@ -1186,7 +1184,7 @@ du même, sans couverture,
 21 exemplaires, à un franc, 12 francs
 
 [p. 44] Quatrième cahier de la troisième série, un cahier de
-Gvi 276 pages, fini d'imprimer du jeudi 5 décembre
+CVI + 276 pages, fini d'imprimer du jeudi 5 décembre
 
 JEAN JAURÈS. — Études Socialistes :
 
@@ -1584,7 +1582,7 @@ la première, intitulée fiche rectificative à joindre au
 dossier du Mouvement Socialiste (lettre de l'inculpé
 Morizet) ; commentaires ;
 
-René Salomé, courrier de Belgique: grève dite génélundi 14, mardi 15, du mercredi 16 au vendredi
+René Salomé, courrier de Belgique: grève dite générale d'avril dernier; choses vues, documents; daté jeudi 10 avril, vendredi 11, samedi 12, dimanche 13, lundi 14, mardi 15, du mercredi 16 au vendredi
 envoi du 3 juin;
 
 cahier marqué un franc; en dehors des collections
@@ -1686,7 +1684,7 @@ juillet; formule d'adhésion au congrès; citations du Pro
 Armenia, numéro 1, première année, 25 novembre 1900;
 
 [p. 59] numéro 2, première année, 10 décembre 1900; numéro
-première année, 25 décembre 1900; la presse des opprimés, liste des principaux journaux arméniens, jeunesturcs, macédoniens, arabes, albanais, kurdes: bibliographie sommaire des principaux ouvrages concernant
+première année, 25 décembre 1900; la presse des opprimés, liste des principaux journaux arméniens, jeunes-turcs, macédoniens, arabes, albanais, kurdes: bibliographie sommaire des principaux ouvrages concernant
 la question arménienne;
 
 cahier marqué trois francs; en dehors des collections
@@ -1730,9 +1728,9 @@ secrétaire de l'U.
 
 Calais, en germe depuis novembre 1899, a pris forme
 
-au mois de février dernier, le président Ledoux, le secrédernier, a inauguré ses conférences le 19 novembre sui-
+au mois de février dernier, le président Ledoux, le secrétaire Gustave Brullé; Clermont-Ferrand, 19 avril 1901, fondée en septembre dernier, a inauguré ses conférences le 19 novembre sui-
 
-Épernay, l'Émancipation intellectuelle, C. Lœvwenguth,
+Épernay, l'Émancipation intellectuelle, C. Lœwenguth,
 secrétaire général de l'U. P. d'Épernay (Marne);
 
 Firminy, 19 avril 1901, fondée au mois de novembre,
@@ -1853,7 +1851,7 @@ complètes, il en reste
 Inventaire des cahiers
 
 [p. 64] Vingt-et-unième cahier de la troisième série, un cahier
-de xn1+244 pages, bon à tirer du samedi 16 août 1902:
+de xii+244 pages, bon à tirer du samedi 16 août 1902:
 
 JEAN DECK. — Pour la Finlande, mémoire et documents:
 

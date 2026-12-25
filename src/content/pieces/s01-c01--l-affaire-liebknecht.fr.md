@@ -263,7 +263,7 @@ Et maintenant, j'ai fini. Il n'y avait pas de temps à perdre. Si je ne m'étais
 W. Liebknecht
 *Traduction préparée par Ernest Tonnelat*
 
-*L'Action française,* dans son numéro 10, du 1^{er} décembre 1899, donna en supplément une traduction de ces articles ainsi présentée :
+*L’Action française,* dans son numéro 10, du 1^{er} décembre 1899, donna en supplément une traduction de ces articles ainsi présentée :
 
 **W. LIEBKNECHT ET L'AFFAIRE DREYFUS (1)**
 
@@ -473,7 +473,7 @@ Je demande, maintenant, la permission à notre doyen de rétablir dans leur vrai
 
 Je ne lui ai pas reproché ses nouveaux amis. J'ai dit qu'il serait bien étonné s'il connaissait ceux qui le louent aujourd'hui, après l'avoir abreuvé de calomnies et de bas outrages lorsqu'ils ignoraient son zèle antidreyfusard.
 
-Mais puisqu'il fait allusion aux nôtres, voici un fait contre lequel aucune dissertation ne saurait prévaloir. Les républicains bourgeois à côté de qui nous avons mené campagne dans l'affaire Dreyfus combattaient le militarisme, l'antisémitisme, le nationalisme, le clérism. Ils les combattaient avec les mêmes arguments, les mêmes formules que nous.
+Mais puisqu'il fait allusion aux nôtres, voici un fait contre lequel aucune dissertation ne saurait prévaloir. Les républicains bourgeois à côté de qui nous avons mené campagne dans l'affaire Dreyfus combattaient le militarisme, l'antisémitisme, le nationalisme. Ils les combattaient avec les mêmes arguments, les mêmes formules que nous.
 
 Au contraire, les journaux qui savent gré à Liebknecht de son attitude, ne cachent pas leurs desseins : coup d'État militaire, anéantissement de la liberté, confiscation de la République au profit des prêtres ou son renversement au profit du Roy.
 
@@ -588,7 +588,7 @@ Mon entrée en matière était tout indiquée. Je me suis empressé de demander 
 
 — Non. Je suis à peu près le seul de mon opinion, mais ça m’est égal. Sous l’influence de la presse bourgeoise tout entière, ils sont pour la plupart encore pour Dreyfus dans mon parti. Mais les opinions changent. Du reste, j’ai toujours été d’avis que c’était une faute de faire du cas de Dreyfus une affaire de parti. Aussi mon organe, le *Vorwaerts*, n’a-t-il rien tenté de défavorable à la revision.
 
-<div style="text-align: right">Marcel Hutin</div>
+Marcel Hutin
 
 *L’Écho de Paris* a publié dans son numéro du samedi 23 décembre l’article et la lettre suivants :
 
@@ -654,7 +654,7 @@ En revanche, Liebknecht ne tarit pas d’éloges sur l’attitude qu’ont obser
 
 » Je répète — et Millerand pourra me comprendre — que le socialisme doit se fortifier par sa propre action, et ne chercher sa puissance qu’en lui-même. Toute puissance en dehors de nous, à laquelle nous serions tentés de nous appuyer, serait pour nous un affaiblissement. Notre succès extraordinaire, presque miraculeux, réside uniquement dans la conscience de notre force, dans la croyance en notre destinée : la conquête sociale du monde. »
 
-<div style="text-align: right">Marcel Hutin</div>
+Marcel Hutin
 
 [p. 109] Nous recevons la lettre suivante :
 
@@ -758,7 +758,7 @@ Brusquement il est question du général Mercier à propos de Galliffet. Et il l
 
 » L’empereur cherche visiblement les occasions de se mettre bien avec la France ; il désirerait probablement visiter, lui aussi, l’Exposition. En tout cas, du chauvinisme contre votre pays, vous le trouverez tout au plus chez les militaristes à outrance ; dans le peuple, point. Et cela me cause beaucoup de joie... »
 
-<div style="text-align: right">Marcel Hutin</div>
+Marcel Hutin
 
 Quand j’eus recueilli ces renseignements, j’allai trouver le docteur socialiste révolutionnaire moraliste internationaliste et je lui dis : « Citoyen docteur, mon ami le [p. 115] citoyen provincial voudrait bien savoir ce que c’est que cet internationalisme qui n’empêche pas de crier : *à bas Liebknecht! que cet internationalisme qui demande ensuite que l’on envoie une adresse de félicitations au vénéré doyen. »
 

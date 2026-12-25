@@ -81,8 +81,7 @@ mois et seize francs d'amende.
 Genty, mêmes inculpations, quatre mois de prison et
 seize francs d'amende. Denis Gros, mêmes inculpations, et port d'armes prohibées, six mois de prison, seize francs d'amende, cinq francs
 pour contravention à un arrêté municipal.
-de Marius Gros, mêmes inculpations, mêmes condamnätions.
-En à Caiïllet, violences et contravention, trois mois de prison,
+de Marius Gros, mêmes inculpations, mêmes condamnations. Caillet, violences et contravention, trois mois de prison,
 seize francs d'amende et cinq francs pour contravention.
 Bague, mêmes inculpations, deux mois, seize francs
 d'amende, et cinq francs pour contravention.
@@ -90,8 +89,7 @@ Merle, mêmes inculpations, condamné seulement à cinq
 francs d'amende.
 Matron, inculpé d'injures à la gendarmerie, dix jours de
 prison et cinq francs d'amende.
-L'exagération de ces peines produit ici un effet déplo-
-“as 537 Ayant oublié ainsi les condamnations, elle s'est
+L'exagération de ces peines produit ici un effet déplorable (1). Ayant oublié ainsi les condamnations, elle s'est
 abstenue de faire campagne en faveur de la grâce.
 (1) La Petite République a oublié d'enregistrer ces condamnations. se
 RES Note des Temps Nouveaux.
@@ -123,7 +121,7 @@ présenté au public français; mais, depuis 1895, date de son
 De nparuion, il avait déjà été traduit en une vingtaine de
 langues ou dialectes; et sa vente, dès la première année,
 s'est chiffrée par un million d'exemplaires aux États-Unis,
-en lialie, 150.000 en Allemagne. Un tel engouement
+en Italie, 150.000 en Allemagne. Un tel engouement
 dans des pays si divers doit avoir des causes profondes.
 Et, de fait, il se justifie par l'importance des questions en
 jeu, par une application singulièrement neuve des procédés
@@ -192,7 +190,7 @@ Le très retentissant et très légitime succès du Panorama
 Le « Panorama Marchand » est le seul qui ait été officiellement admis par le commissariat général à l'Exposition
 et dont les curieuses toiles sont dues à M. Castellani, le
 peintre de la mission Marchand.
-ee) Tous les jours, de new heures à onze heures du matin,
+Tous les jours, de new heures à onze heures du matin,
 sauf dimanches et jours fériés, les sous-officiers, caporaux et
 soldats des armées de terre et de mer, en uniforme, seront
 admis au Panorama de Madagascar, place du Trocadéro.
@@ -217,7 +215,7 @@ Je lis dans la Petite République du dimanche 10 juin
 Tous les jours, de neuf heures à onze heures du soir, sauf
 dimanche et jours fériés, les sous-officiers, caporaux et soldats des armées de terre et de mer, en uniforme, seront
 admis au Panorama de Madagascar, place du Trocadéro.
-Je lis dans l'Aurore du dimanche 10 juin: #4
+Je lis dans l'Aurore du dimanche 10 juin:
 Gondola! Gondola! tel est le joyeux cri de ralliement de
 toutes nos élégantes et du monde qui s'amuse, depuis qu'il
 est de bon ton de se donner rendez-vous à Venise à Paris.
@@ -292,9 +290,9 @@ de Mars, avant d'entrer à l'Exposition, vont voir Fachoda,
 diorama de la mission Marchand, qui se trouve tout à côté,
 
 au numéro 16 de l'avenue de Suffren.: ont
-a C'est un spectacle fort instructif que tous les amate de A
+a C'est un spectacle fort instructif que tous les amateurs de A
 
-[p. 27] Je lis dans la Petite République du lendemain vende dredi
+[p. 27] Je lis dans la Petite République du lendemain vendredi 6:
 Comme il fallait s'y attendre, le très retentissant et très
 légitime succès du Panorama Marchand a amené des imitations du captivant spectacle de la mission Congo-Nil. Mais
 le public ne s'y peut tromper, car le Panorama Marchand —
@@ -357,7 +355,7 @@ Vacher ne disait pas qu'il avait fait de la gynécologie.
 Je finis. Je lis dans la Petite République du jeudi
 juillet :
 FAN Au flot toujours montant des visiteurs au Diorama de
-NEER _Fachoda, 16, avenue de Suffren, on peut mesurer l'intérêt de
+Fachoda, 16, avenue de Suffren, on peut mesurer l'intérêt de
 cette attraction. Les dix immenses toiles qui racontent les
 principaux épisodes de la mission sont harmonisées avec
 des premiers plans nature qui imposent la parfaite illusion
@@ -470,15 +468,14 @@ dans un cadre parfait que la logique peut tracer, déter-
 
 [p. 33] — et préciser rigoureusement, mais que les faits
 feront éclater du premier coup.
-etla liberté — et je maintiens que la liberté est nécessaire
+et la liberté — et je maintiens que la liberté est nécessaire
 à l'humanité.
 Je ne veux pas dire qu'il n'y ait rien à faire, loin
 de là. En 1869 nous fondions à Orléans une société coopérative n'a péri que devant l'indifférence absolue des
-FAN » qui periq
-A ouvriers, plutôt hostiles même qu'indifférents.
+ouvriers, plutôt hostiles même qu'indifférents.
 Il semble que depuis lors les idées — mettons sociétaires — ont progressé, quoique certaines écoles socia-,
 SANT listes les proscrivent comme n'étant propres qu'à énerver l'action socialiste.
-Elles ont progressé surtout hors de France, mais soutre à vent aussi elles ont dévié.
+Elles ont progressé surtout hors de France, mais souvent aussi elles ont dévié.
 Quoi qu'il en soit ces idées sont à mon sens les seules
 qui puissent améliorer le sort des Prolétaires, les conduire non pas à la destruction, mais à la conquête du
 capital, chose indispensable pour eux.
@@ -543,7 +540,7 @@ Permettez-moi seulement d'insister, d'appeler vos
 ne: À ne lurelle, loi inconciliable avec les calculs géométriques
 de systèmes de la vie sociale.
 Pourquoi venons-nous au monde non pas seulement
-msi différents, mais frappés de tant d'inégalités?
+si différents, mais frappés de tant d'inégalités?
 Le problème est redoutable, il est effrayant et nous
 Le ôte tout moyen d'envisager clairement l'avenir de l'humanité.
 Nous devons nous borner à travailler pour le progrès
@@ -587,7 +584,7 @@ envoyé dans un autre département pour y renouveler
 ses exploits. Et j'en conclus que l'idée a fait peu de
 
 [p. 37] chemin, car elle s'est heurtée dès ses premiers pas à un
-terrible obstacle: c'est l'horrible amoncellement de rancunes, de haines, d'amours-propres, d'intérêts person_ nels, de petitesses et de bêtises qu'on nomme la politi-
+terrible obstacle: c'est l'horrible amoncellement de rancunes, de haines, d'amours-propres, d'intérêts personnels, de petitesses et de bêtises qu'on nomme la politi-
 si Mon cher ami,
 'Tn trouveras ci-inclus un mandat de cinq francs, qui,
 ai peur, ne pourra l'être payé qu'à la Poste centrale.
@@ -610,8 +607,7 @@ Le milieu anglais me paraît triste dans tous les sens du
 
 mot. Vous vous plaignez des nationalistes: en Angleterre je crois bien qu'il y en à vingt millions. Ils montent sur les chaises des jardins publics pour expliquer
 qu'ils ont seuls des droits en Chine et qu'il importe de
-se débarrasser au plus vite de l'ignoble bande de Krü- de
-ger — j'ai entendu cette expression un peu forte. Les
+se débarrasser au plus vite de l'ignoble bande de Krüger — j'ai entendu cette expression un peu forte. Les
 Anglais ont le triomphe féroce. Et puis j'assiste à la
 fabrication des journaux: faussetés, faussetés, et [p. 38] à Paris le public avale les dépêches anglaises — toutes à
 la gloire de l'Angleterre; naturellement on supprime les
@@ -744,7 +740,7 @@ Il faut te dire que depuis trois mois que la revue
 blanche publie les saletés de Mirbeau, je suis de quinzaine en quinzaine envahi d'une rage intérieure qui
 [p. 43] croissait et me mangeait. Je suis né rageur. Je suis
 devenu rageur. Je suis rageur. Si j'avais un mètre
-sta et les muscles que j'ai toujours!
+quatre-vingt-quinze et les muscles que j'ai toujours!
 vainement souhaités, je ragerais moins. Mais je n'ai,
 ajoutés au mètre habituel, que soixante centimètres.
 Avec cela coléreux et, disent mes amis, violemment
@@ -762,7 +758,7 @@ colère. Je leur enlevai brutalement le livre des mains.
 Ils me regardèrent vagues, parce qu'ils ne savaient pas
 
 Mr) que j'étais rageur. Pourquoi lisez-vous? ça — Parce que
-ebnnnissez pas M. Mirbeau. — Si monsieur. Même qu'il
+connaissez pas M. Mirbeau. — Si monsieur. Même qu'il
 est avec nous, puisqu'il est venu l'année dernière à la
 Tourbe-la-Grande avec le citoyen Pressensé faire une 1 VAN
 
@@ -925,8 +921,7 @@ Ajournée de semaine en semaine, la requête vint enfin
 le samedi 35 juillet dernier. (1) La séance du vénérable
 
 Comité s'annonçait comme une séance orageuse.
-ne SRE CRT
-11 yavait là beaucoup de ministériels et beaucoup d'antiministériels. Mais il y avait peu de véritables socia-
+Il y avait là beaucoup de ministériels et beaucoup d'antiministériels. Mais il y avait peu de véritables socia-
 
 Listes et de véritables révolutionnaires. Il y avait là des
 délégués titulaires et des délégués suppléants. Les guesdistes étaient tous venus, suppléants ou titulaires,
@@ -1001,13 +996,13 @@ la rédaction du citoyen Dubreuilh était un peu trop intelligente. La requête 
 è - fin de la séance précédente, il fallut encore procéder:''HPONE
 4 4 deux scrutins: le premier pour savoir si vraiment la taie
 . … discussion de cette requête viendrait aujourd'hui, et le en)
-second pour savoir si vraiment la discussion de -cette rite
-De dénrd'hoi. Le secrétaire proclama que le premier et que
+second pour savoir si vraiment la discussion de cette requête viendrait au commencement
+de la séance d'aujourd'hui. Le secrétaire proclama que le premier et que
 le second vote avaient donné les résultats suivants: que
 l'unanimité des délégués présents avait décidé que
 la requête viendrait aujourd'hui, — et que l'unanimité
 des délégués présents avait décidé que la' requête viendrait au commencement de la séance d'aujourd'hui. En
-efet les guesdistes voyaient dans la querelle sémitique
+effet les guesdistes voyaient dans la querelle sémitique
 une bonne occasion d'embêter Jaurès. Les blanquistes ARTE
 faisaient la même chose que les guesdistes. Les allemanistes étaient heureux d'affirmer tout ce que leur dreyfusisme avait eu de profondément révolutionnaire. Les
 broussistes n'étaient pas fâchés de prononcer ce que
@@ -1140,13 +1135,11 @@ général compliqué d'énervement, d'impatience et de
 capitulation. C'était l'heure où tous les soirs de Comité
 Jaurès, un peu fatigué d'avoir tant donné son âme et son me
 4 corps à l'action révolutionnaire depuis plus de dix ans,
-particulièrement épuisé des deux formidables efforts de
-+4 des grèves de Carmaux et de l'affaire Dreyfus, enfin;
+particulièrement épuisé des deux formidables efforts des grèves de Carmaux et de l'affaire Dreyfus, enfin;
 dans cette séance — enfin c'est l'heure où Jaurès,
 envahi de fatigue et inondé d'un renforcement de la *OSERS
 endresse habituelle qu'il a pour ses ennemis, — c'est
-donc l'heure où Jaurès commence à renoncer aux pro- De
-nonitene qu'il a formulées lui-même au commencement
+donc l'heure où Jaurès commence à renoncer aux propositions qu'il a formulées lui-même au commencement
 de la séance. Au commencement de cette mémorable
 séance, qui seule nous intéresse, le citoyen Jaurès:
 avait pensé à présenter à l'approbation du Comité
@@ -1177,8 +1170,7 @@ Socialiste naissant la honte et le déshonneur de repousser une simple motion d'
 de penser qu'il était si facile de lui éviter ce déshonneur
 en ne lui présentant pas cette motion. Outre que
 
-lhumanité du Parti serait plus tard diminuée par cela ue.
-è seul que le Comité général aurait ainsi repoussé une.
+lhumanité du Parti serait plus tard diminuée par cela seul que le Comité général aurait ainsi repoussé une.
 simple motion d'humanité. Mieux valait donc ne pas;
 
 lui donner l'occasion de la repousser. Sans compter que
@@ -1194,7 +1186,7 @@ laquelle décidément il ne présenterait pas sa motion
 scrutin allait encore opposer les deux inévitables moitiés du parti. Dans combien de scrutins déjà, venus
 à la même heure des séances, les deux inévitables moitiés
 du Parti Socialiste, la moitié démagogique et la moitié
-démocratique, ne s'étaient-elles pas affroniées comme
+démocratique, ne s'étaient-elles pas affrontées comme
 deux blocs. Pénibles précédents. Évidemment la meilleure manière de fomenter l'unité attendue était d'éviter
 la régularité de ces votes fâcheux. Mieux valait donc
 se rallier à quelque motion ennemie éventuellement capable de rallier l'unanimité des suffrages. On verrait
@@ -1223,7 +1215,7 @@ imprimeurs la copie d'un volume, le bien connu premier
 volume de vers. Il avait préféré signer d'un pseudonyme,
 et les imprimeurs avaient déjà composé le nom quil A
 
-avait choisi: Jacques Delespinière,— sans doute en sou- 180)
+avait choisi: Jacques Delespinière, — sans doute en sou- 180)
 
 venir de Spinosa qu'il aimait beaucoup — pour le titre et
 pour la première page de la couverture. Survint l'affaire
@@ -1241,14 +1233,13 @@ dans l'usage habituel.
 Fort différent du jeune Isaac, le second Juif du Comité
 général était antisémite, comme le sont devenus les
 trois quarts de la haute bourgeoisie juive, la moitié de
-la bourgeoisie moyenne, et le tiers de la petite bour- ASUS
+la bourgeoisie moyenne, et le tiers de la petite bour-
 
 geoisie. Au commencement de l'affaire Dreyfus il s'était
 
 précipité dans les rangs du Parti Ouvrier Français. Un
 ) instinct profond lui avait enseigné de bonne heure que
-les persécutés doivent se concilier leurs ennemis, puisqu'ils n'ont rien à redouter de leurs amis. Sanstardeæ
-ï. pseudonyme, alléguant que tel était l'usage au Parti 13 A ne:
+les persécutés doivent se concilier leurs ennemis, puisqu'ils n'ont rien à redouter de leurs amis. Sans tarder un seul instant, il se mit en devoir de se donner un pseudonyme, alléguant que tel était l'usage au Parti 13 A ne:
 pis Ouvrier Français. Il choisit innocemment le nom de
 Roger Dumanoir. Il vaut toujours mieux avoir un nom
 bien français. Et même il est toujours bon d'avoir un
@@ -1311,8 +1302,7 @@ Considérant que tous les citoyens qui ne marchent
 pas délibérément contre l'antisémitisme font le jeu de la
 réaction;
 le Comité Général décide que nous devons marcher
-résolument contre l'antisémitisme. RÉUMEST
-À Je laisse dans cette réponse la phrase comme elle était faite
+résolument contre l'antisémitisme. (1) Je laisse dans cette réponse la phrase comme elle était faite
 au commencement des vacances. Nous aurons l'occasion de dire
 combien la concurrence électorale d'Allemane et de Fabérot nous
 semble révéler une inquiétante mentalité.
@@ -1383,9 +1373,7 @@ Considérant que le premier devoir du Parti Socialiste unitairement constitué e
 Prolétariat dans la lutte que la classe ouvrière soutient
 contre la classe capitaliste;
 Regrettant que l'on ose proposer au Prolétariat des
-devoirs de luxe quand le peuple suffit à peine au come
-
-mencement d'exécution de ses devoirs nécessaires;
+devoirs de luxe quand le peuple suffit à peine au commencement d'exécution de ses devoirs nécessaires;
 
 Constatant que les devoirs modestes et nécessaires
 doivent passer avant les devoirs de luxe, — et d'orgueil;
@@ -1404,8 +1392,7 @@ En vain le citoyen Longuet, par un dernier effort,
 demanda-t-il qu'on votât par division sur chacun des
 considérants et sur le dispositif. On lui refusa bruyamment la division. Il oublia qu'elle était le droit. L'ensemble fut voté à mains levées. Le seul citoyen Longuet leva la main à la contre-épreuve.
 — N'oublions pas, dit le citoyen Desmarais, que nous
-devons donner à la décision un sens restrictif, c'est_ à-direlimitatif.
-4 ï Le citoyen Dumanoir avait déjà rédigé la phrase. Il
+devons donner à la décision un sens restrictif, c'est-à-dire limitatif. Le citoyen Dumanoir avait déjà rédigé la phrase. Il
 reprit pour s'appuyer
 à à Décide qu'il sera donné aide et protection à tout Juif
 _. quisera du Parti;
@@ -1464,7 +1451,7 @@ trop d'attestations soudaines.
 La délibération commune était devenue un dialogue
 accommodant de plusieurs citoyens.
 — Il ne me semble pas, recommença le citoyen Desmarais, que cette attestation puisse avoir quelque valeur
-si elle d'esi pas contresignée par quelqu'un qui nous
+si elle n'est pas contresignée par quelqu'un qui nous
 présente quelque garantie. —
 Parfaitement, répondit le citoyen Dumanoir. Nous
 aurons ou plutôt nous exigerons que deux signatures,
@@ -1501,7 +1488,7 @@ suspensif, c'est-à-dire que pendant tout le temps de
 l'instance le Juif bénéficiaire n'ait pas le bout de
 papier. — Parfaitement, répondit Dumanoir.
 A — Il serait préférable que cette attestation fût scellée
-si dun sceau officiel. Mais nous n'avons aucun sceau off-
+d'un sceau officiel. Mais nous n'avons aucun sceau off-
 … — C'est vrai, dirent les assistants, effarés à la pensée
 soudaine qu'ils n'avaient aucun sceau officiel.
 En Parfaitement, dit Dumanoir. Nous mettons à l'ordre
@@ -1515,7 +1502,7 @@ qu'à étayer les Preuves de Jaurès.
 
 manoir, est encore d'imaginer un sceau d'une imitation difficile, un cachet d'une empreinte compliquée,
 un symbole inextricable, un papier d'une pâte inconnue,
-d'un grain nouveau, d'un aspect mystérieux, etnous 4708
+d'un grain nouveau, d'un aspect mystérieux, et nous
 ferons filigraner dans ce papier le sceau du Comité général du Parti socialiste français. Nous exigerons que
 les attestations soient données sur ce papier. —Pas
 d'opposition? C'est entendu.
@@ -1560,7 +1547,7 @@ Nous avons besoin d'un seul mot qui remplace profession de foi.
 Nous nommons l'acte un billet de confession.
 « 1 Dumanoir soudain pâlit de colère. Il venait de s'apercevoir que tous les mots adoptés à l'instigation de
 Jacob Isaac, bénéficiaires, témoins, parrain, marraine,
-Ne g'arde des sceaux étaient des mots éminement bourdouzième et dernier cahier de la première série
+garde des sceaux étaient des mots éminement bourdouzième et dernier cahier de la première série
 [p. 70] geois et cléricaux. Profondément humilié d'avoir marché, il dit vivement, balbutiant un peu:
 — Nous renvoyons à une séance ultérieure le choix
 définitif de tous ces vocables.
@@ -1596,7 +1583,7 @@ moi que nous ne pouvons accorder la double expédition. Ce serait encourager les
 
 ne. les Juifs ont le même nom. Tant pis pour ceux qui
 auront perdu le billet: vous demeurez, par exemple, à
-nu. Castelréactionnaire. Un Juif se présente à vous et vous
+Castelréactionnaire. Un Juif se présente à vous et vous
 demande aide et protection. — Avez-vous le billet? —
 Oui. — Montrez-le moi. — Je l'ai perdu au buffet de
 Mauléon dans mon dernier voyage à Bayonne. Ou bien:
@@ -1621,7 +1608,7 @@ socialiste,
 DE — Je vous laisse, messieurs, je vous laisse. Mais vous
 avez négligé de considérer que la fabrication de ces
 billets nous reviendrait un bon prix et que nous avons
-._ des finances très obérées. Le citoyen trésorier ne me
+des finances très obérées. Le citoyen trésorier ne me
 démentira pas. La souscription que nous avons ouverte
 en faveur de l'organisation du Congrès international ne
 marche pas. Le peuple est capricieux. Les ouvriers, qui
@@ -1658,7 +1645,7 @@ Quand leurs études sont d'ensemble et un peu longues,
 ils peuvent les rédiger. Mais toutes les fois qu'ils nous
 en voi ent des renseignements pour ainsi dire instantanés,
 mieux: vaut nous écrire privément et laisser au citoyen
-4 eur le soin d'exercer son métier..
+rédacteur le soin d'exercer son métier..
 
 Nos cahiers ne sont pas mis séparément dans le commerce, nous ne les vendons qu'à nos abonnés.
 
@@ -1672,8 +1659,7 @@ la rédaction
 ( Eine le jeudi soir de deux heures à sept heures et de
 huit heures à dix heures,
 Le vendredi matin de huit heures à onze heures.
-Adresser: à M. André Bourgeois, administrateur des Lee
-cal iers, 16, rue de la Sorbonne, Paris, la corr'esponfée d'administration: abonnements et réabonnements,
+Adresser: à M. André Bourgeois, administrateur des cahiers, 16, rue de la Sorbonne, Paris, la correspondance d'administration: abonnements et réabonnements,
 rectifications et changements d'adresse, cahiers manquants, mandats, indication de nouveaux abonnés.
 N'oublier pas d'indiquer dans la correspondance le
 numéro de l'abonnement, comme il est marqué sur

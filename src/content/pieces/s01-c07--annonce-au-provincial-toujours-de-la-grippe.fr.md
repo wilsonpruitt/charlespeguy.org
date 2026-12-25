@@ -134,7 +134,7 @@ l'enseignement, des idées simples révolutionnaires. J'espère que la révoluti
 adhésion libre, l'universelle conversion libre à quelques )
 
 idées simples moralistes socialistes. C'est pourquoi l'on
-ma quelquefois dénommé obscurantiste, ou ignoranliste.
+ma quelquefois dénommé obscurantiste, ou ignorantiste.
 
 — Laissons ces misères. Moi non plus je ne crois pas
 que le socialisme soit aussi malin qu'on nous le fait
@@ -263,7 +263,7 @@ Scandinaves. Et nous serions retournés à Jéhovah, qui
 [p. 10] ne craint pas de se contredire, et au Deutéronome
 16). Alors nous serions derechef revenus
 à Pyrrhus, le fils d'Achille, naguère délaissé. Mais
-Caiïllaud nous eût hardiment conduits chez certaines
+Caillaud nous eût hardiment conduits chez certaines
 tribus du désert africain. Et Fraser en Perse. Et
 Lafargue en Norvège. Quant à Athènes, le pouvoir.
 civil se chargea de frapper le coupable, le plus proche
@@ -804,7 +804,7 @@ la mort des chrétiens. Il me semble que nous avons
 
 semble qu'outre cela le christianisme encore démunit le
 
-chrétien devant la maladie et devant la mort. Permettezce moi, docteur, de vous rappeler ce que nos bons professeurs de philosophie nommaient l'influence du moral
+chrétien devant la maladie et devant la mort. Permettez-moi, docteur, de vous rappeler ce que nos bons professeurs de philosophie nommaient l'influence du moral
 
 sur le physique.
 — Je me rappelle parfaitement, citoyen: il y avait
@@ -864,7 +864,7 @@ excès, qui donnent réponse même à l'excès du tempérament. Il paraît à pr
 riche que la vie. Et c'est pour cela qu'il paraît souvent
 se suflire à lui-même. Il ne paraît se suffire à lui-même,
 citoyen, que par l'insuflisance de son exigence. Beaucoup d'hommes se sont imaginé qu'il était toute une «
-vie. Mais à peine est-il tout un monde. Et il n'est qu'un ‘#4
+vie. Mais à peine est-il tout un monde. Et il n'est qu'un
 semblant de la vie, une image grossière, une étrange
 combinaison d'infini déraisonnable et de vie assez malade. J'irai jusqu'à dire qu'il est une contrefaçon, une
 malfaçon de la vie. Sous prétexte que ce qui n'est pas
@@ -997,7 +997,7 @@ librairie et d'édition, 17, rue Cujas.
 plus tard, docteur, mais surtout parce que cette maison
 est, à ma connaissance, la première et la seule coopérative de production et de consommation qui travaille
 à l'industrie et au commerce du livre. En attendant que
-nous ayons le texte original, conientons-nous, docteur,
+nous ayons le texte original, contentons-nous, docteur,
 de ce que nous avons: Antigone mise à la scène française par Paul Meurice et Auguste Vacquerie, et nous
 
 avons encore la musique de Saint-Saëns, partition chant
@@ -1065,7 +1065,7 @@ Sur la rive traîtresse
 La marâtre effrénée
 Des deux fils de Phinée
 Les enterra vivants.
-Et leur mère, 6 ma fille,: EVER
+Et leur mère, 6 ma fille, Était de la famille
 D'Érechthée! et ses jeux,
 Borée étant son père.
 Affrontaient le tonnerre
@@ -1151,8 +1151,8 @@ que nous avons de ce que nous voulons à l'égard de la
 ce qu'ils croient aux mêmes égards. Leur épouvante me
 tient à l'âme. Il n'y a pas seulement, des catholiques
 à nous, la distance d'une imagination vaine à une sincère
-critique universelle; cela ne serait rien en comparaison.
-Een, d'une imagination perverse à une raison modeste amie
+critique universelle; cela ne serait rien en comparaison
+de ce qu'il y a: mais vraiment il y a l'inconciliabilité d'une imagination perverse à une raison modeste amie
 de la santé. J'ai pensé beaucoup à cela pendant plusieurs années que mes amis Marcel et Pierre Baudouin
 travaillaient à un drame en trois pièces qu'ils finirent
 d'écrire en juin 1897 et que les imprimeurs finirent primer en décembre de la même année.
@@ -1401,7 +1401,7 @@ volonté des hommes en dehors de leur parti, et que tout
 militant détaché dans l'un quelconque des pouvoirs publics
 demeure toujours responsable de sa conduite et de ses
 actes devant le parti socialiste, dans des formes à déterminer.
-b}) Il doit être entendu par tous, une fois pour toutes, que
+b) Il doit être entendu par tous, une fois pour toutes, que
 la conquête des pouvoirs publics n'est pas le but de l'action
 socialiste, mais seulement un moyen de mettre le parti en
 puissance de réaliser la transformation sociale qui est sa

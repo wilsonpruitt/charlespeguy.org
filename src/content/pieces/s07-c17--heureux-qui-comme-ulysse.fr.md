@@ -307,8 +307,8 @@ Il ajouta vivement: — Tant pis! tu verras que les huîtres sont bonnes.,
 De l'instant qu'il fut assis, il changea de manières,
 parut s'absorber. Il ne mangeait pas, pétrissait des
 blocs de mie et sans cesse th'ait sa montre. — Renaud
-crut quelques prévenances opportunes, mais n'obtint que de maussades réponses. Il fit un dernier et;
-craïntif effort, revint une fois de plus aux souvenirs
+crut quelques prévenances opportunes, mais n'obtint que de maussades réponses. Il fit un dernier et
+craintif effort, revint une fois de plus aux souvenirs
 d'école : —
 Et qu'est devenue cette dame qu'on voyait
 l'attendre au parloir ? —
@@ -316,7 +316,7 @@ Tante Lucrèce? Elle vit avec ma femme. » — Et tu avais ton père, des oncles
 Cyrille dit sèchement::
 — Mieux vaut ne pas parler d'eux!
 . Renaud comprit qu'il avait dit quelque sottise et
-ne s'inquiéta que davantage. Desfgouttes annonçant
+ne s'inquiéta que davantage. Des gouttes annonçant
 la pluie, il regarda, peureux, l'obscur intérieur de la
 
 [p. 20] boutique et le tremblement qu'avait Cyrille aux
@@ -414,7 +414,7 @@ miséricorde, me leurrer du peu qu'il m'en reste.
 Mais tu me prends pour imbécile!.. Je ne lai que
 trop reconnu! Rien qu'à voir ses mains tachées
 d'encre. Mes propres mains! Un duvet trop précoce, un dos voûté!.. Et ce regard, ce port de tête!
-Je te dis: tout l'enfantvicieux et menteur que j'étais
+Je te dis: tout l'enfant vicieux et menteur que j'étais
 alors!... Dommage que tu ne m'aies pas connu! SE
 
 [p. 23] Tu n'aurais pas oublié, certes! Pour un sou je
@@ -450,7 +450,7 @@ Renaud blessé : —
 Pardon. Tu me racontes tes déboires. Je
 ne m'en informais pas. Rends-toi du moins compréhensible. Cyrille se leva: —
 À quoi bon? Nous allons répéter la scène
-d'hieæ soir. Une fois suffit.
+d'hier soir. Une fois suffit.
 Ils marchèrent jusqu'au bout du quinconce. Mais
 on entendit l'heure à quelque église. Renaud dut
 songer qu'il faudrait bientôt partir et sa démangeaison s'aviva.
@@ -714,8 +714,7 @@ qu'un tendre tourbillon de cheveux, il souffla dans
 le col de la chemise. Rémy grogna, se retourna et,
 sans ouvrir les yeux, frappa Cyrille à la figure.
 — Bien touché! Hé, là, le paresseux!
-. Son père lui chatouilla les côtes. L'enfant maron-
-. naït et se défendait gauchement, les mains molles
+. Son père lui chatouilla les côtes. L'enfant maronnait et se défendait gauchement, les mains molles
 _de sommeil et de rire.
 — Voilà des bras que je voudrais plus durs, dit
 Cyrille en les tâtant.
@@ -1355,8 +1354,7 @@ asseoir sur un cornet d'encre... Si tu savais comme
 devient poli.
 Chacun levé, la vieille femme prit Cyrille à
 part : —
-Tu ne vois donc pas que la tête lui tournel à
-._ — Comment, puisqu'il travaille?
+Tu ne vois donc pas que la tête lui tourne! — Comment, puisqu'il travaille?
 — Pour se vanter de tes cadeaux. Tu crois que je
 ten aurais donné de pareils?
 — Je sais ce que je fais. Rémy et moi, ça n'est
@@ -1580,11 +1578,8 @@ capable... Tu étais petit, — on ne pouvait pas tout te
 encore. J'attends demain des lettres... très importantes. Ta mère s'affole et toi aussi. juste au
 
 moment que tout s'arrange. Tu deviens homme...
-Ton avenir sera comme tu le souhaites... Que veux- +140
-tu de plus?... Qu'est-ce que c'est que les injures
-d'une fille? — Avoue, mon petit, que tu étais absurde. Je veux que tu en ries toi-même... Allons mor
-
-: Il était enjoué, pressant. Enfin Rémy eut un 0100
+Ton avenir sera comme tu le souhaites... Que veux-tu de plus?... Qu'est-ce que c'est que les injures
+d'une fille? — Avoue, mon petit, que tu étais absurde. Je veux que tu en ries toi-même... Allons?... Il était enjoué, pressant. Enfin Rémy eut un 0100
 ne incertain mouvement de tête, d'épaules. Il sourit,
 mais les cils baissés ne laissaient pas voir ses
 
@@ -1594,7 +1589,7 @@ promènes autour de la table et voilà Claire sortie
 et sa tasse encore pleine!
 — Je n'avais pas remarqué. Son chapeau n'est
 plus là? -
-Un regard dans l'antichambre, —etilétait dehors
+Un regard dans l'antichambre, — et il était dehors
 - Jui-même. — « Pardi! les lettres. » Il traversa le
 jardin, ouvrit la grille en maintenant la sonnette: es
 Claire se tenait au coin de la rue, guettant plus loin.;
@@ -1729,8 +1724,8 @@ Je me donnerais, moi, des airs de passer sa
 faute au torchon !
 — Tu parles comme une vieille fille. J'imagine
 qu'en seize ans sa faute a eu le temps de sécher!
-Il crut qu'elle allait étoufter.
-TRES Je m'en vais... je m'en vais... Ça finirait par
+Il crut qu'elle allait étouffer.
+— Je m'en vais... je m'en vais... Ça finirait par
 une paire de calottes…
 Se Il la retint:
 …._ — Tu vas la chercher?
@@ -1831,12 +1826,12 @@ C'est toi qui perds la tête. De quoi oses-tu
 user ?
 — Ils ont décidé qu'on me chasserait de la classe... A la récréation ils m'ont jeté dehors.
 Cyrille comprit enfin :
-Mais ce n'est pas Claire! C'est cette rouleuse:
+Mais ce n'est pas Claire! C'est cette rouleuse de Brigitte!
 — Quoi? fit la vieille.
 — La fille Martin. Elle sait toutes nos histoires,
 celles du souteneur, celles de papa. Et c'est Rémy
 qu'elle en accable. Tu trouves ça propre, toi! Je ne
-sais pas ce qui m'arrête…. etrien quepourteprouver…:
+sais pas ce qui m'arrête... et rien que pour te prouver...
 Elle l'étouffait à lui vouloir fermer la bouche. Il
 
 [p. 78] — Je tiendrai ma langue, n'aie pas peur... Toi.
@@ -1881,8 +1876,7 @@ poings sa figure détournée.
 Ce n'est pas vrai!
 - Mais de sa paume mouillée, une larme glissa le
 long de son poignet.
-— Ça, non!il n'y a pas de quoi se désoler ! :
-_te boude ici, il ne manque pas d'écoles. meilleures!
+— Ça, non!il n'y a pas de quoi se désoler ! Si l'on te boude ici, il ne manque pas d'écoles. meilleures!
 ne. Ces paroles ne portaient pas. Rémy s''enfermait
 dans son irritation. Il dit en repoussant du pied ses
 livres: ;. —
@@ -1890,7 +1884,7 @@ Il était encore plus facile. de ne pas s'attirer
 cette affaire.
 
 [p. 80] La réponse de Cyrille fut mal assurée:
-— Ne la regrette pas. elle ta prouvé ton éner- à
+— Ne la regrette pas. elle ta prouvé ton énergie... — Et autre chose!
 Ce mot tombé dans le silence, l'audace de l'enfant
 s'en accrut : —
 Qu'on doit laisser en paix ceux qui vous
@@ -1940,9 +1934,8 @@ Pas avant que tu saches.….
 — Pas de scènes ni de larmes, je t'en supplie.
 C'est une vieille histoire. Je n'en garde rancune à personne... Je le jure... Lâche-moi. Elle gémit: Le
 15 — Une vieille histoire!.… depuis quinze ans. qui
-ne me laisse pas vivre. quine veut pas disparaître. pe.
-Et je lutte... et maintenant que presque je méritais a
-De Loubli.:, ; —
+ne me laisse pas vivre. quine veut pas disparaître.
+Et je lutte... et maintenant que presque je méritais l'oubli...
 
 [p. 84] Jamais tu n'aurais oublié, comme tu vas le
 pouvoir... Ton mal est sorti... écoulé.
@@ -1957,8 +1950,8 @@ Elle cria passionnément:
 — Pourquoi mentiraient-elles?
 
 — Il trompait tout le monde. IL osait bien te
-tromper toi! +4
-Cyrille l'interrompit. durement: à
+tromper toi!
+Cyrille l'interrompit durement:
 
 — Laisse-le en paix! LE
 
@@ -2068,7 +2061,7 @@ Il demeura longtemps, accablé, le front sur une me
 le soir et, debout contre la fenêtre, à peine il eut
 
 assez de lumière pour noter ses calculs.
-- Illiquidait son entreprise, supputait de nouveaux
+Il liquidait son entreprise, supputait de nouveaux
 appointements, l'installation dans une grande ville,
 les études de Rémy, aussi parfaites que possible. — “4
 calculait encore, lorsque l'enfant se glissa, de la
@@ -2129,7 +2122,7 @@ L'enfant dit tristement:;
 Alors Cyrille, pantelant:?
 — Mon petit... qu'est-ce qu'elles ont fait de toi?
 Si je temmenais... je jure qu'après huit jours, tu
-serais gai, ambitieux... Si tu voulais... rien qu'esrsayer?
+serais gai, ambitieux... Si tu voulais... rien qu'essayer?
 
 [p. 90] — Et Maman, murmura Rémy.
 — Elle t'a eu quinze ans; moi, même pas une
@@ -2188,7 +2181,7 @@ Elle dit: a
 ï Le moment d'après, elle revint:
 — Il n'est ni dans sa chambre, ni chez Claire. La
 bonne croit qu'elle l'a vu sortir.
-Il prit son front entre ses paumes: Me #4
+Il prit son front entre ses paumes:
 — Je ne peux pas. tante Lucrèce, je ne peux pas.
 Rien qu'une fois l'embrasser… "AC
 — Tu n'as pas trop de temps.

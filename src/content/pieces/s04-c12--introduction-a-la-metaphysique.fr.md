@@ -649,11 +649,11 @@ de 5 fr. pour l'Union postale.
 La Deuxième Année (janvier à août 1902) est en vente au prix de
 8 fr. pour la France et de 10 fr. pour l'Union postale,
 
-philosophie (thèse, M. Raun). — Mars: Discussion sur les Eléments
+philosophie (thèse, M. RAUH). — Mars: Discussion sur les Eléments
 chrétiens de la conscience contemporaine (thèse, M. A. DarLu). —
 Avril: Sur les rapporta de la logique et de la mélaphvsique de Leibniz M. uni. — Mai: Le matérialisme historique
 (thèse, M. SorEL). — Juin: Le luxe (thèse, M. BELOT). — Juillet et
-Août: Constitution d'un vocabulaire philosophique (thèse, MM. BeLOT, COUTURAT, DELBOS, LALANDE).
+Août: Constitution d'un vocabulaire philosophique (thèse, MM. BELOT, COUTURAT, DELBOS, LALANDE).
 
 Congrès international de Philosophie
 
@@ -759,8 +759,8 @@ rapide, nous fixons obstinément les
 yeux vers quelques débris qu'on
 aperçoit encore sur le rivage; tandis
 que le courant nous entraîne et nous
-pousse à reculons vers les abimes.
-{De la Démocratie en Amérique,
+pousse à reculons vers les abîmes. TOCQUEVILLE
+(De la Démocratie en Amérique,
 
 J'étudie dans ce livre le fonctionnement du gouvernement
 démocratique. Mais ce ne sont pas les institutions qui sont
@@ -1089,7 +1089,7 @@ des masses. Son impuissance foncière à servir d'instrument d'éducation politi
 jugement politique, il tendit à stéréotyper l'opinion,
 en collaborant, du reste, à un mouvement général
 qui avait pour effet l'effacement de l'individualité;
-«ce now think battalions. Comment le Caucus, en
+«ce now think in battalions. Comment le Caucus, en
 faisant de l'unité du parti un objet de dévotion qui
 dispense de professer des principes raisonnés, développait l'impatience de la discussion, le fanatisme et
 l'intolérance, en même temps qu'il portait les esprits
@@ -1392,7 +1392,7 @@ nature du continent et des efforts de l'homme qui le
 mettait en valeur nourrissaient sa sensibilité patriotique. Comment le troisième facteur dont fut créé le
 nouveau monde, la liberté, qui s'y manifesta [p. 50] « mystique etindéfinie devint aussi un élément du culte
 patriotique et consacra l'orgueil national qu'inspiraient les succès matériels. Comment l'adoration de
-la patrie /our country, right wrong}, et le patriotisme de deuxième degré, non moins fétichiste, celui
+la patrie /our country, right or wrong), et le patriotisme de deuxième degré, non moins fétichiste, celui
 du parti, tinrent lieu de conscience civique au citoyen
 et lui permirent de servir l'idéal et de se libérer de
 ses devoirs civiques, dans la vie de tous les jours, à
@@ -1531,7 +1531,7 @@ parti a accentué la faiblesse que le pouvoir d''intimidation [p. 54] sociale re
 de l'opinion s'appesantir sur tout le monde. Comment
 la pression morale de la multitude, partout et de
 tout temps considérable dans la vie sociale, s'étant
-relächée dans les relations privées, grâce au progrès
+relâchée dans les relations privées, grâce au progrès
 de la liberté individuelle, a atteint un haut degré
 d'intensité dans la vie publique, sous le régime de la
 démocratie. Effacement de l'individu; « fatalisme des
@@ -1987,7 +1987,7 @@ des autres circonscriptions; comment tant de paix a
 donné tant de guerre; comment tant de solidarité a
 
 [p. 69] donné tant d'inimitié; comment le fonctionnement de la
-représentation parlementaire est devenu dans la réakité
+représentation parlementaire est devenu dans la réalité
 l'exercice d'une guerre civile perpétuelle, comment, loin
 de monter du nationalisme à l'internationalisme, au
 contraire nous sommes redescendus, dans la réalité, du

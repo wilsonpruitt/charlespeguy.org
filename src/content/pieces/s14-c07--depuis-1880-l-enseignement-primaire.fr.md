@@ -20,7 +20,7 @@ année 1901-1902, nos cahiers ont publié: MEN ET
 Guizysse. — Les Universités Populaires et le ne
 — Georges Sorel. — De l'Eglise et de l'Etat,
 ILI-6. — Jean HuGues. — la Grève. — trois actes... 1 »
-III-8. — BerNARD-LAzARE.—1les Juifs en Roumanie. 2 »
+III-8. — Bernard-Lazare. — les Juifs en Roumanie. 2 »
 Ill-9. — Tolstoï. — une lettre inédite adressée à AS
 UI-10. — les Universités Populaires 1900-1901.Paris à
 Jl-11. — Romain Rolland. — le 14 Juillet, — action
@@ -33,7 +33,7 @@ Ill-17. — cahier de courriers. — Félicien Challaye. —
 impressions sur la vie japonaise. — Edmond Bernus. —
 la Russie vue de la Vistule. — Jean Deck. — courrier:
 de Finlande,; pes. eee see SSSR
-Ul-19. — Pierre QuicraRD. — Pour l'Arménie... 3
+Ul-19. — Pierre Quillard. — Pour l'Arménie... 3
 — Jean Deck. — Pour la Finlande.......... »
 Pour tous renseignements sur les Cahiers de la
 Quinzaine et le prix de l'abonnement, demander à
@@ -134,7 +134,7 @@ apprendre, avant toutes choses, d'obéir à Dieu, et ensuite
 à leurs parents; leur enseigner les principes de la Foi,
 l'Oraison dominicale, la Salutation angélique, le Symbole
 
-[p. 10] des Apôtres, et les Commandémens de Dieu et de l'Église;
+[p. 10] des Apôtres, et les Commandemens de Dieu et de l'Église;
 et afin de rendre cette instruction facile, le Maître sera tenu
 d'avoir en son École un Tableau ou une Image représentant notre Seigneur crucifié, ou la Très-Sainte Vierge,
 devant laquelle, auparavant de commencer les Leçons,
@@ -156,8 +156,7 @@ Curé de la Paroisse, pour convenir avec lui du jour où il
 pourra lui amener les Écoliers pour les confesser. Quant
 à lui-même, il doit non-seulement s'approcher des Sacrements
 aux-dites Solennités, mais le bon exemple demanderait.
-encore qu'il le fit régulièrement tous les mois: nous l'exhor- ere
-. tons à suivre cette sainte pratique.
+encore qu'il le fit régulièrement tous les mois: nous l'exhor- tons à suivre cette sainte pratique.
 4° Le Maître aura soin de faire assembler, les Dimanches
 et Fêtes, les Garçons de son Ecole, pour assister au Service
 divin; il les placera dans l'endroit de l'Église qui leur est
@@ -179,7 +178,7 @@ il fera son possible pour que ceux des enfans de sa classe
 qui sont également avancés pour la lecture, aient les
 mêmes livres, prenant garde, en les faisant lire, qu'ils ne
 contractent point de mauvaises habitudes dans la prononciation, et qu'ils observent les accents, les points et les
-por 8° Le Maître aura toujours beaucoup de respect pour
+virgules. 8° Le Maître aura toujours beaucoup de respect pour
 M. le Curé de la Paroisse, et prendra ses avis pour tout ce
 qui peut contribuer au bien de son École.
 9° Les Écoles tiendront tous les jours ouvriers de la
@@ -188,7 +187,7 @@ de l'après-midi du Jeudi, qui sera accordée aux Écoliers
 pour leur servir de délassement.
 : 10° Les Maîtres d'Écoles entretiendront la paix et l'union
 entre eux: et en cas qu'ils aient quelque différent concernant le fait des Écoles, ils se pourvoiront par-devant
-Nous, pour être réglé ce qu'il appartiendra. Ils ne se diffage meront point les uns les autres, et ne diront aucunes
+Nous, pour être réglé ce qu'il appartiendra. Ils ne se diffameront point les uns les autres, et ne diront aucunes
 injures, sous peine de destitution.
 11° Aucun Maître ne prendra un logement dans la même
 rue d'un autre Maitre comme lui, sans notre permission.
@@ -424,13 +423,13 @@ famille, ou ceux qui en tiennent lieu, sur une liste de
 « 24°.. es » candidats reconnus éligibles par une commission
 spéciale (Décret du 7 brumaire an Il);
 Ils sont nommés par les représentants du peuple,
-sur l'indication des sociétés populaires (Décret du:
-._ Ils sont nommés par le peuple. Néanmoins, pendant
+sur l'indication des sociétés populaires (Décret du
+8 pluviôse an II); c) Ils sont nommés par le peuple. Néanmoins, pendant
 la durée du gouvernement révolutionnaire, ils sont élus
 par un jury d'instruction composé de trois membres;
 … désignés par l'administration du district et pris hors de
 son sein par les pères de famille (Décret du 27 brumaire
-+2 Ils sont nommés:par les administrateurs du département sur la présentation des administrations munici-:
+an III); d) Ils sont nommés:par les administrateurs du département sur la présentation des administrations municipales (Loi du 3 brumaire an III); e)
 Ils sont choisis par les maires et les conseils municipaux (Loi du 11 floréal an X).
 Jusqu'en 1808, la loi du 11 floréal an reste en:
 . vigueur. Maïs, à partir de la promulgation du décret
@@ -626,7 +625,7 @@ pénètre trop les influences de l'actualité, on y sent la
 différence des temps et des hommes. Il n'est donc pas
 surprenant que, dans l'application, aient apparu des
 
-. difficultés insoupçonnées tout d'abord, causes d'hésita2ù Naudy. — a
+. difficultés insoupçonnées tout d'abord, causes d'hésita- Naudy. — a
 
 [p. 26] tions et de tiraillements dans l'exécution, d'abandons
 regrettables de prescriptions essentielles, de divergences d'interprétation nuisibles à plus d'un titre ‘et
@@ -742,7 +741,7 @@ ses formes, lui manque encore en grande partie; que
 l'instruction seule lui fournira les moyens de l'acquérir;
 de prouver qu'il peut être l'égal, souvent aussi le supérieur de ceux qui, jusqu'à ce jour, l'ont tenu éloigné du
 
-[p. 30] banquet, l'ont obligé à se tenir confiné dans srangs
+[p. 30] banquet, l'ont obligé à se tenir confiné dans les rangs
 et dans les occupations secondaires. Il ne veut pas être
 tout, non, mais il veut être l'égal de tous. Que l'on y
 prenne garde, aucun obstacle ne le rebutera, aucun
@@ -1030,7 +1029,7 @@ mérites et l'estime en laquelle le plus grand nombre
 
 méritent d'être tenus. — Mais ce qu'il faut, c'est que
 
-[p. 40] les titres, si élevés sgient-ils, ne suffisent pot Rex.
+[p. 40] les titres, si élevés soient-ils, ne suffisent pot Rex.
 . obtenir cette situation, et qu'avant d'en avoir l'honneur
 et la charge on en ait montré l'aptitude, ou on en ait
 au moins la connaissance parfaite, par la
@@ -1214,7 +1213,7 @@ qui existe entre ces dernières et les écoles publiques;
 une incise RÉ.
 [p. 46] savoir à quel point, dans la plupart, l'enseignement est
 mécanique, livresque et routinier; comment l'éducation
-est énervée, toùte de compromissions et de surface, en;
+est énervée, toute de compromissions et de surface, en;
 raison des ménagements à garder vis-à-vis de la clientèle payante.
 
 Que l'on ne se récrie pas et que l'on ne prétende point
@@ -1405,7 +1404,7 @@ pour tout dire, lui montrerait le chemin qui conduit à
 la victoire?
 Non, vraiment, le monopole est une arme trop dange5x;
 
-[p. 52] use reuse, une arme à deux tranchants, avec laquelle peut
+[p. 52] reuse, une arme à deux tranchants, avec laquelle peut
 se blesser et se tuer celui qui veut s'en servir. Ale
 4 réflexion, les vrais hommes de liberté, les vrais républicains, les vrais prévoyants ne peuvent-en vouloir.
 4 nouveau rôle, ce rôle si louable, les écoles privées
@@ -1490,7 +1489,7 @@ culture, les grandes questions d'ordre littéraire, historique, géographique et
 professeurs spéciaux, mais principalement en vue du
 bénéfice qu'en peut retirer le développement de l'intelligence et la formation du jugement; on apprendrait,
 
-[p. 55] een somme, à étudier, à fouiller une question, ainsi
+[p. 55] en somme, à étudier, à fouiller une question, ainsi
 qu'on le fait dans les différentes Facultés.
 Mais, ce qui constituerait l'originalité propre des
 écoles normales, ce qui en' serait la caractéristique et
@@ -1639,7 +1638,7 @@ a la lourde charge de former les instituteurs, m'ait plus
 
 à les connaître dès qu'ils sont sortis d'entre ses mains.
 
-[p. 60] Il n'a plus à les suivre, ni à savoir le parti qu'ils ontsu
+[p. 60] Il n'a plus à les suivre, ni à savoir le parti qu'ils ont su tirer de ses enseignements; il n'a pas à se formaliser,
 même pas à s'étonner si, après lui, ceux qui guident MA
 contrôlent désormais leurs efforts, le font selon les principes les plus contraires à ceux qu'il leur avait exposés.
 Trop souvent, son œuvre est battue en brèche, ses
@@ -1792,7 +1791,7 @@ passé, les nécessités de l'heure présente, le souci de
 l'avenir. »
 Qui, en effet, n'a encore présentes à l'esprit, les
 
-[p. 65] paroles LE DéFFONARCS les plus considérables du parti SUD à sou les époques, pour
+[p. 65] paroles enflammées des personnages les plus considérables du parti SUD à sou les époques, pour
 flétrir avec la plus grande indignation les pratiques de
 l'Empire et, parmi toutes, plus que toutes, bien au_ dessus de toutes, l'intervention des Préfets dans le «. domaine de l'instruction publique, dans l'administration directe de l'enseignement primaire?
 Qui ne se souvient des promesses formelles, sans
@@ -1932,7 +1931,7 @@ en tout cas, de si heureuse façon.
 
 Comme les écoles normales élémentaires, les deux
 
-écoles normales supérieures @nt été à la fois « des
+écoles normales supérieures ont été à la fois « des
 
 établissements d'instruction générale et des maisons
 d'éducation professionnelle ». Elles conservent encore
@@ -1972,8 +1971,7 @@ déboires, et s'adapter de façon merveilleuse aux vrais
 besoins de l'éducation des filles.; ESS
 LE Cette œuvre, cette création des deux Écoles normales
 supérieures d'enseignement primaire est, assurément,
-une des plus belles, une des plus surprenantes, j'allais #4
-as dire, une des plus glérieuses de la Troisième République. Elle est de celles qui ne laissent après elles
+une des plus belles, une des plus surprenantes, j'allais dire, une des plus glorieuses de la Troisième République. Elle est de celles qui ne laissent après elles
 d'autres souvenirs que ceux des progrès accomplis et...
 des services rendus.
 Mais le temps a marché; avec lui des besoins plus
@@ -2033,8 +2031,7 @@ département, et parce que l'enseignement ne concourt
 
 pas toujours et partout, comme il conviendrait, à assurer le parfait développement des œuvres d'originalité
 particulière qui sont un des principaux facteurs de Pt:
-a richesse nationale. one ÉR5SeS
-Se S'il est nécessaire de marquer les limites maxima des
+a richesse nationale. S'il est nécessaire de marquer les limites maxima des
 connaissances générales à exiger de tout futur instituteur et de toute future institutrice et, par conséquent,
 d'indiquer les grandes lignes des programmes qui
 
@@ -2094,7 +2091,7 @@ presque totale de son état général, si bien même qu'il
 put reprendre ses travaux personnels momentanément
 abandonnés, et se préparer à l'examen de l'Inspection et de la Direction des écoles normales. Dès sa
 première tentative, il réussit complètement, car il était
-aussi inteMigent que laborieux. Bientôt, ensuite, il se
+aussi intelligent que laborieux. Bientôt, ensuite, il se
 trouva assez rétabli pour fonder une famille; il se
 maria.
 
@@ -2132,7 +2129,7 @@ l'Administration, les bureaux, s'ils ne pouvaient résister ouvertement au Minis
 formels, avaient certainement le devoir strict de lui
 démontrer qu'il était impossible de frapper avec cette
 rigueur un fonctionnaire dont le dossier ne renfermait
-que des éloges, et qu'il convenait de lui ténioigner des
+que des éloges, et qu'il convenait de lui témoigner des
 sentiments de bienveillance et d'équité, en lui fixant un
 poste qui constituât, sinon un avancement, tout au
 
@@ -2493,7 +2490,7 @@ dénomination de Ministère de l'Instruction publique
 attribuée à l'ensemble de l'administration centrale de:
 l'enseignement en France.
 En effet, le Ministre qui siège rue de Grenelle a sous
-sa juridiction, à la fois l'enseignement smpérieur, l'enseignement secondaire et l'enseignement primaire, et
+sa juridiction, à la fois l'enseignement supérieur, l'enseignement secondaire et l'enseignement primaire, et
 dans chacun de ces trois grands services, l'enseignement public et l'enseignement privé. En outre, il doit
 connaître de toutes les œuvres générales et particulières d'éducation qui, de près ou de loin, se rattachent aux différentes écoles de ces divers groupements.
 Il devrait donc, plus justement, porter le titre de
@@ -2688,8 +2685,7 @@ Viennent ensuite les visites aux Écoles Normales.
 Même entretien préalable, mêmes questions posées aux.
 directeur et directrice, sans doute, toujours, afin d'avoir
 l'esprit plus dégagé de tout parti pris vis-à-vis du personnel. Puis, assistance à deux ou trois cours, réunion
-générale des élèves, allocution... variable selon les +2 Se:
-: milieux et surtout selon les époques.
+générale des élèves, allocution... variable selon les milieux et surtout selon les époques.
 Le directeur et la directrice reçoivent, eux aussi, un
 très long questionnaire qu'ils devront remplir et.
 remettre, généralement, le lendemain. Toutes les parties
@@ -3226,11 +3222,10 @@ supérieur et de l'enseignement secondaire.
 
 C'est pourquoi je voudrais à côté de lui et présidé
 par lui, que soit constitué un Conseil académique priles conseils de l'enseignement primaire
-[p. 110] maire, et qui nat un premier pas vers les
+[p. 110] maire, et qui marquerait un premier pas vers les
 ou de décentralisation universitaire qu'il faudra bien
 aborder franchement quelque jour. Et ce serait
-RENE aussi, un rapprochement significatif entre les tro ADR)
-“4 ordres d'enseignement, en attendant l'époque qui
+RENE aussi, un rapprochement significatif entre les trois ordres d'enseignement, en attendant l'époque qui
 A leur pénétration complète, dont la nécessité devient de
 jour en jour plus manifeste et que désirent de plus en
 plus tous les esprits sages et libéraux. FRE
@@ -3488,7 +3483,7 @@ Mais des Congrès limités à des catégories bien déterminées du personnel, e
 esprits posés et mesurés puissent prendre part aux
 discussions, où le travail des commissions soit bien be.
 préparé.
-Congrès présidés par de hautes personnalités admi-: À
+Congrès présidés par de hautes personnalités administratives.
 Congrès limités, surtout, à un très petit nombre de
 questions bien groupées, afin que les conclusions et les
 votes puissent servir d'indications précises, et soient le

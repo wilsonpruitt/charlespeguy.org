@@ -27,11 +27,11 @@ d'intérêt, lorsque bientôt il la retrouvera mêlée à de
 tragiques événements.
 
 Déjà lors de notre premier séjour à Genève,
-M. Milliet s'était lié d'amitié avec M. Reynaud, mix
+M. Milliet s'était lié d'amitié avec M. Reynaud,
 
 horloger-bijoutier.
 
-+208 A (1) Il lui confia d'assez grosses sommes qui se trouvérent: bien compromises, quand son ami vint à mourir. M. Reynaud était un
+(1) Il lui confia d'assez grosses sommes qui se trouvérent: bien compromises, quand son ami vint à mourir. M. Reynaud était un
 très honnête homme et un excellent commerçant; sa loyauté dans
 les affaires et la distinction de ses manières étaient très appréciées par les Anglais, ses clients, mais sa veuve fut, je crois, victime
 
@@ -332,9 +332,7 @@ préoccupe, c'est qu'ils ont lancé de nombreuses invitations,
 
 persuadés que beaucoup de personnes n'accepteraient pas,
 
-mais, désespoir! tout le monde accepte. Bétant, Decrue,
-
-5 tous leurs anciens ennemis! Cela les ruinerait, s'ils ne
+mais, désespoir! tout le monde accepte. Bétant, Decrue, tous leurs anciens ennemis! Cela les ruinerait, s'ils ne
 
 l'étaient pas déjà. Le repas est à 4 fr. 50 par tête! Enfin,
 
@@ -387,7 +385,7 @@ grand nombre; les professeurs et les honoraires invités:
 sont venus aussi presque tous, au grand détriment de notre
 caisse. Discours, toasts, chansons, chœurs de la section de
 chant, récitations comiques se sont succédé sans interruption. La Symphonie enfantine a été exécutée avec le plus
-grand succès par l'orchestre bellétrien. Rœbhrich dirigeait.
+grand succès par l'orchestre bellétrien. Rœhrich dirigeait…
 MM. Bétant, Longchamp et Decrue étaient venus, et ce
 dernier nous a lu une très jolie chanson de Juste Olivier,
 sur l'air de la Dame Blanche et dont voici le refrain:;
@@ -445,8 +443,8 @@ Nous avons attendu le départ de M. Longchamp pour
 faire des discours en latin de cuisine; cela aurait assuré
 3 à ment troublé sa digestion. Le tout nous revient à la modique somme de 562 francs! Nous sommes ruinés de fond
 en comble! Il faudra faire une contribution forcée.
--J'espère que tu resteras toujours bellétrienpe; quant, a
-à moi, je crois bien que je n'ouplierai jamais les bons
+-J'espère que tu resteras toujours bellétrienne; quant
+à moi, je crois bien que je n'oublierai jamais les bons
 moments que j'ai passés dans cette Société.
 Je viens d'être nommé correspondant de Neufchâtel, moi:
 qui aime si peu à écrire. Heureusement notre correspondance n'est pas très active. Ce n'est pas comme la tienne;
@@ -623,7 +621,7 @@ une tête de mort coiffée d'un foulard jaune cadmium
 
 une épée, une tête d'enfant en plâtre, une rose, une coupe,
 
-_ete.., etc. Tout est vanité!
+etc…, etc… Tout est vanité!
 
 Mon cher Henri, tâchez d'aller voir le Musée Campana, il
 renferme, dit-on, des merveilles d'orfèvrerie antique. Le
@@ -1023,9 +1021,7 @@ leçons du jeune Albert Lugardon, une fois par semaine.
 Hélas, j'ai bien peur, après avoir jeté ma lyre au lac, d'en
 être réduit à briser mes pinceaux... Une ressource me
 reste, le jeu! Oui, je me plongerai dans les dominos; je me
-lancerai dans une étude approfondie du bézigue; peut-être:
-
-ê m'éleverai-je au jaquet!
+lancerai dans une étude approfondie du bézigue; peut-être m'éleverai-je au jaquet!
 
 Ton père découragé et bien à plaindre. (1):
 
@@ -1154,7 +1150,7 @@ gland, pour les plantes, la graine... » Je n'en finirais pas si à
 je te racontais toutes ses questions, mais remarque la justesse de son sentiment: elle voit bien que l'esprit ne peut
 pas créer la matière.;
 Ton père m'a fait cadeau de la Sorcière de Michelet. Jen
-ai déjà dévoré la moitié. Comme iltape bien sur le catholicisme!
+ai déjà dévoré la moitié. Comme il tape bien sur le catholicisme!
 
 devenir brave, mais le bon peut aussi devenir méchant; parfois
 
@@ -1193,9 +1189,9 @@ Enter écrivait-il, à ren
 PNR; du grec, puis du latin,:
 des mathématiques, de la géographie, de l'histoire, de la ET
 4 logique, etc... C'est ce qu'il appelle se reposer. Encore,
-si j'étais sûr que dans trois mois tout cela soit fini, jeme
-rés gnerais, mais rien n'est moins certain. Que deviendrai-je, s'il me faut rester ici trois mois de plus Nue
-à Je suis bien isolé: Personne à qui parler. Pas même eee
+si j'étais sûr que dans trois mois tout cela soit fini, je
+me résignerais, mais rien n'est moins certain. Que deviendrai-je, s'il me faut rester ici trois mois de plus Nue
+à Je suis bien isolé: Personne à qui parler. Pas même mes
 
 [p. 46] livres favoris, car je m'en suis privé, pour être tout entier
 à mon examen.
@@ -1367,7 +1363,7 @@ pour les bêtes qu'on ne mange pas. »
 Notre revue continue comme par le passé. Le numéro de
 janvier n'a pas encore paru. Je veux proposer une Chrestomathie bellétrienne. J'ai déjà plusieurs morceaux tout prêts
 dans le « Pantologue ». Ce sera sur le plan de Vinet, trois
-parties: Enfance, Adolescence, Age mür. Je suis embarrassé pour l'art dramatique de l'âge mür.
+parties: Enfance, Adolescence, Age mûr. Je suis embarrassé pour l'art dramatique de l'âge mûr.
 
 Adieu, mon cher ami, écris-moi bientôt, envoie-moi des
 consolations.
@@ -1791,8 +1787,8 @@ les oreilles en avant, ses naseaux roses dilatés, son grand
 les chasseurs d'Afrique sont aussi une troupe d'élite. MUR
 M. de Tucé à madame Milliet
 J'ai reçu ta dépêche (x) trop tard pour faire comprendre
-Fernand parmi ceux qui sont désignés pour le Mexique. IL
-verra aÿec chagrin ses camarades partir sans lui pour cette
+Fernand parmi ceux qui sont désignés pour le Mexique. Il
+verra avec chagrin ses camarades partir sans lui pour cette
 (1) Cédant aux sollicitations de Fernand, mes parents avaient
 fini par- accorder leur permission.;
 
@@ -1869,7 +1865,7 @@ vie-là,*qui te semblerait si pénible, Cela vient de la difrérence de nos cara
 Le jour de mon départ pour Saumur n'est Pas encore fixé.
 Je te serre la main et l'embrasse de tout cœur.
 Ton frère et ami.
-(1) Les chefs-d'œuyre ne se fabriquent pas si vite et j'attends
+(1) Les chefs-d'œuvre ne se fabriquent pas si vite et j'attends
 encore le mien.
 
 [p. 68] Fernand à sa mère
@@ -2022,7 +2018,7 @@ Ses membres sont perclus, et son cœur circonspect
 Appelle la pitié « Dangereuse chimère
 Farci de vieux clichés, son esprit embaumé.
 Ne voit dans le Progrès qu'un brigand mal famé;
-À la tradition il est attentatouäre! »
+À la tradition il est attentatouâre! »
 Aux élans généreux l'égoïste fermé
 Nous rabâche cent fois sa personnelle histoire,
 -Opinant qu'après lui tout sera consommé!
@@ -2387,8 +2383,6 @@ Aux mystères trop hauts notre âme n'est point faite;
 De l'infini des cieux escaladez le faite,
 Nous, restons ici-bas pour aimer et pleurer.
 
-big dtie one sédibiatrige dti. 8 dote des deg ES den
-
 [p. 87] Obligés d'étudier les grands écrivains, les jeunes
 gens sont amenés tout naturellement à les imiter, et ils
 se bercent de l'espoir de les égaler un jour. Cette illusion est bienfaisante; elle les soutient dans leurs
@@ -2564,14 +2558,13 @@ Pont cultivé. Les propriétaires actuels sont les descendants
 des guerriers conquérants. Le vol à main armée, telle est
 l'origine de la grande propriété foncière et de la vieille
 noblesse.— J'ai ajouté depuis: les descendants des seigneurs
-(1) Jai à m'excuser de donner encore une fois cet apologue que
+(1) J'ai à m'excuser de donner encore une fois cet apologue que
 jai déjà publié dans les Trois âmes, mais Cest pour la Société
 de Belles-Lettres qu'il a été composé.
 
 [p. 92] ne s'étonneront pas si le peuple réclame un jour les biens
 dont il a été spolié par la violence. Ceux qui meurent de
-faim accepteront difficilement la théorie de la prescripk Ù tion. (1)
-put — Le progrès pacifique n'est pas impossible, Il suffit que
+faim accepteront difficilement la théorie de la prescription. (1) — Le progrès pacifique n'est pas impossible, Il suffit que
 le peuple sache bien ce qu'il veut, et qu'il ne veuille que ce
 qui est légitime. Alors sa voix ne sera pas celle d'un brigand révolté, ce sera la voix de la Justice elle-même; qui
 criera aux riches: La bourse ou la vie! » Malheur aux
@@ -2582,12 +2575,12 @@ Et je citais la terrible prophétie de saint Matthieu:
 Tout arbre donc qui ne produit point de bon fruit,
 va être coupé et jeté au feu. »
 (1) Quelques grandes fortunes ont une autre source qui n'est pas
-plus pure: Pagiotage et les spéculations de Bourse.
+plus pure: l'agiotage et les spéculations de Bourse.
 
 [p. 93] Ivre de sa rosée et de son doux printemps,
 La terre s'éveillait sous la divine Aurore;
 La brise secouait son aile humide encore
-Et la fleur entr'ouverté exhalait son encens.
+Et la fleur entr'ouverte exhalait son encens.
 Dans les bois d'oliviers que le Céphise arrose,:
 Où le portaient ses pas, Lykos allait rêveur;
 Sentant avec angoisse un vide dans son cœur,
@@ -2689,13 +2682,11 @@ Crois-moi l'amour seul peut éteindre
 
 à À : ST VERS
 
-port; [p. 96] Cette ardeur qui vient tembraser.
-a Hâte-toi, la Mort est avide,
+port; [p. 96] Cette ardeur qui vient t'embraser. Hâte-toi, la Mort est avide,
 Bientôt de sa lèvre livide
 Tu sentiras le froid baiser:
 Les NUAGES
-Assez de profanes paroles!
-Pere Il faut, enfant, que tu t'envoles
+Assez de profanes paroles! Il faut, enfant, que tu t'envoles
 Dans l'éther, bien loin du réel.
 Ne songe plus à la matière,
 Ton corps demain sera poussière,
@@ -2773,7 +2764,7 @@ Oh! le soleil est si beau!
 Que la forêt retentisse,:
 Que lhymme sacré jaillisse
 En soupirs mélodieux!
-Phœæbus, je chante ta gloire,
+Phœbus, je chante ta gloire,
 Oh, de ta lyre d'ivoire
 Réponds-moi du haut des cieux;
 Dis-moi qui vient dès l'aurore
@@ -2781,7 +2772,7 @@ Dis-moi qui vient dès l'aurore
 Je veux, pour lui faire fête,
 Chanter autour de sa tête,
 Oh, quel parfum de jeunesse!
-Po, po, poi! D'une déesse!
+Po, po, poï! D'une déesse!
 Po, poï! fut-il enfanté?
 Pourquoi vient-il sous les saules,
 Et qui donc, sur ses épaules,
@@ -3172,8 +3163,7 @@ expriment d'une façon complète la vision qu'ils ont eue
 d'avance de leur œuvre achevée et parfaite. Telles sont
 les idées que j'enveloppai dans une légende symbolique.
 LE JUPITER DE PHIDIAS
-Nous approchions d'Olympie, nous entretenant, Caillis-;
-5 thènes et moi, des merveilles que nous venions y chercher}
+Nous approchions d'Olympie, nous entretenant, Callisthènes et moi, des merveilles que nous venions y chercher}
 J'étais bien jeune encore et peu versé dans l'étude des:
 beaux-arts, dont mon compagnon s'occupait depuis longues
 années avec passion. Comme je m'étonnais de son enthousiasme pour le Zeus de Phidias, je lui dis: L'idée que jeme
@@ -3341,10 +3331,8 @@ préoccupés, non pas tant du visage, que de la chose
 vraiment essentielle, les proportions. On peut prendre
 quelques mesures même à travers les vêtements, et?
 l'on devine aussi l'harmonie des systèmes osseux et
-musculaire, rien qu'à voir la souplesse, la grâce, leu
-rythmie de tous les mouvements.
-Pour le vulgaire au contraire, ERE LES
-Gat le costume fait partie
+musculaire, rien qu'à voir la souplesse, la grâce, l'eurythmie de tous les mouvements.
+Pour le vulgaire au contraire, le costume fait partie
 intégrante de l'individu: une jolie toilette, c'est la moitié
 d'une jolie femme. La paysanne ingénue qui, devenue
 nourrice à la ville, y retrouve son amoureux, sous le riche,
@@ -3363,11 +3351,11 @@ porter un jour dans son sein toute une ribambelle de petits
 dragons reluisants.
 Il y a d'ailleurs une part de vérité dans l'opinion commune sur l'importance du costume. Les philosophes nous
 l'apprennent, l'unique réalité que puisse atteindre la con naissance humaine est celle de rapports entre les phénomènes. Or,'sous nos climats, il est si rare de rencontrer les
-gens naturalibus, qu'un homme ou une femme nus peuvent être considérés presque comme des « choses en soi »
+gens in naturalibus, qu'un homme ou une femme nus peuvent être considérés presque comme des « choses en soi »
 inaccessibles à la connaissance. Vêtus, ils deviennent des
 phénomènes saisissables; c'est ainsi qu'ils nous apparaissent
 tous les jours. Les rapports qui s'établissent entre une fleur
-Dxrpuse et une belle chevelure noire, entre un ruban bleu
+rouge et une belle chevelure noire, entre un ruban bleu
 
 [p. 118] pâle et des cheveux blonds ne sont pas choses indifférentes.
 Ces rapprochements, en exaltant l'éclat des tons, les nuancent d'un charme imprévu, soit par la vigueur des contrastes,
@@ -3457,7 +3445,7 @@ n'a pas de prise sur elles. Les grands maîtres' de l'art sont
 venus avec leurs chefs-d'œuvre; il faut les remercier, ces
 magiciens, il faut les aimer, les vénérer, les adorer; car en
 créant des images durables de l'éphémère beauté, ils ont su
-à É Jui donner une jeunesse éternelle. Grand miracle! Dans le
+lui donner une jeunesse éternelle. Grand miracle! Dans le
 flux perpétuel des choses et des êtres, l'art demeure; il.
 ; nous suit partout, il nous charme et nous console. C'est lui
 
@@ -3491,7 +3479,7 @@ Société, je ne l'oublierai pas. Les plaisirs que j'ai partagés
 avec vous sont de ceux, bien rares, quine laissent après
 eux aucune amertume.
 Un jour peut-être quelques-uns d'entre vous viendront à
-"hf Paris; frappez alors à ma porte, un ami vous y attendra
+Paris; frappez alors à ma porte, un ami vous y attendra
 
 à EN PER
 
@@ -3632,7 +3620,7 @@ abstraction et d'une manière toute relative que nous
 pouvons parler de repos, d'immobilité et de durée
 indéfinie.
 
-Spinoza, daps ses heures de mysticisme, était très
+Spinoza, dans ses heures de mysticisme, était très
 occupé de ce pseudo-concept. Il avait fini par y croire,
 de la meilleure foi du monde, comme Platon croyait
 peut-être à l'existence réelle des Idées générales abstraites. Le « sub specie aeternitatis » devint le « tarte
@@ -3792,8 +3780,7 @@ avec des formules algébriques, sans jamais substituer LE
 Nous devons nous défier beaucoup des expressions
 a l'Ensemble des êtres, le grand Tout, l'Univers, la Synthèse totale, etc. :
 Ces expressions vicieuses portent en elles des contradictions latentes qu'il faut dégager. La distinction cartésienne entre l''Infini et l'Indéfini peut seule nous;
-mettre en garde contre certains sophismes de la méta-
-En Le monde extérieur, le Non-moi, est indéfini, il n'a”
+mettre en garde contre certains sophismes de la métaphysique et de la logique formelle. Le monde extérieur, le Non-moi, est indéfini, il n'a”
 
 [p. 133] pas de limites, mais il a des parties, il est indéfiniment
 divisible, et, quelques-unes de ses parties nous étant
@@ -3836,8 +3823,7 @@ se confond avec le Néant.
 C'est aux mathématiciens que revient l'honneur
 d'avoir fait la démonstration la plus irréfutable contre
 l'existence de Dieu: Infini — Zéro. Le Dieu des spiritualistes n'existe pas. Mais cette démonstration ne vaut
-aucunement contre le Dieu des panthéistes. Dieu, assis
-2 milé à l'Univers, est seulement indéfini.
+aucunement contre le Dieu des panthéistes. Dieu, assimilé à l'Univers, est seulement indéfini.
 L'Infini mathématique est un mot commode pour.
 ES donner une apparence de réalité à ce qui n'est qu'un
 __artifice de langage.

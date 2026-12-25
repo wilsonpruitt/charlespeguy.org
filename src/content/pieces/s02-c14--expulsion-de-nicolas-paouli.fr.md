@@ -58,8 +58,7 @@ service, nous avons pu obtenir de nos anciens collègues,
 la lettre adressée à notre Chef par Paouly et dont ci-joint
 une copie décalquée, qui vous prouvera la trahison de
 votre Cher Ami.
-Si nous pouvions voir un des vôtres, nous aurions certainement, long à en dire à ce sujet, seulement nous crain- À
-derions voir étouffer cette affaire, et pour le moment nous
+Si nous pouvions voir un des vôtres, nous aurions certainement, long à en dire à ce sujet, seulement nous crainderions voir étouffer cette affaire, et pour le moment nous
 nous contentons de vous faire parvenir cela.
 
 P.S.— Au dernier moment nous avons appris que c'est

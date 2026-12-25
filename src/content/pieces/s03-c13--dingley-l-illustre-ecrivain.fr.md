@@ -343,7 +343,7 @@ les teints les plus éclatants de jeunes filles semblaient livides. Avant l'affi
 tromper l'angoisse, les gens rassemblés là chuchotaient très bas, très bas comme s'ils avaient eu peur
 de réveiller, dans une salle voisine, quelque bête
 redoutable. La distinction entre les classes était
-abolie; Dingley vit des gentlemen aux cylindresles [p. 21] plus reluisants causer avec des gens à casquettes
+abolie; Dingley vit des gentlemen aux cylindres les [p. 21] plus reluisants causer avec des gens à casquettes
 des femmes de la plus fine aristocratie en confidences avec des femmes vêtues de haillons. Ces
 instants d'égalité parfaite duraient jusqu'à l'apparition des listes. Alors c'était une poussée; à
 qui verrait! Ceux qui n'avaient lu au tableau
@@ -443,8 +443,7 @@ flambaient au bout des cannes.
 
 croyance à l'envoûtement n'est pas morte!
 
-. — Cest vrai, répondit Jeanne; nos contempo-
-. rains brülent Krüger en effigie, comme au Moyen-Age bon percçait d'une aiguille le cœur figuré en cire de son ennemi.
+. — Cest vrai, répondit Jeanne; nos contemporains brûlent Krüger en effigie, comme au Moyen-Age on perçait d'une aiguille le cœur figuré en cire de son ennemi.
 
 De toutes ces impressions l'écrivain avait composé
 la première partie de son roman. L'œuvre était
@@ -1304,7 +1303,7 @@ la maison était encore très confortable. Mais on l'a
 fait sauter ce matin après un petit combat.
 — Qui s'est livré non loin d'ici
 A cinq ou six milles. Vous avez dû passer
-ttpar la
+par là.
 On a tué beaucoup de monde? J'ai traversé un
 véritable charnier.
 N...on: Un petit engagement, une dizaine de
@@ -1664,7 +1663,7 @@ fallait ramasser tous Les blessés.
 
 — Alors! Faut-il qu'il crève comme un chien,
 contre la voie, s'écrièrent des hommes furieux.
-Nous ne pouvons l'emporter: il ne peut se teniren
+Nous ne pouvons l'emporter: il ne peut se tenir en
 selle.
 
 Dingley mit la tête à la portière. Devant lui une

@@ -715,7 +715,7 @@ P.S.— Voudriez-vous, par la même occasion, nous dire
 quel est notre propriétaire? Est-ce monsieur Péguy, est-ce
 monsieur Bourgeois, ou est-ce quelque autre? car je l'ignore
 encore à l'heure qu'il est. J'avais cru que c'était monsieur
-Péguy; mais une lettre de ce dernier nva fait savoir qu'il
+Péguy; mais une lettre de ce dernier m'a fait savoir qu'il
 n'était rien dans la boutique. Quel est le signataire du
 bail ?
 
@@ -813,7 +813,7 @@ ANDRÉ
 
 Le surlendemain vendredi, 4 juillet, vers quatre
 heures du soir, je me trouvais à l'École des Hautes
-Études Sociales, bureau du secrétaire, qfand M. Bourgeois entra.
+Études Sociales, bureau du secrétaire, quand M. Bourgeois entra.
 
 — Tiens! lui dis-je, bonjour! J'allais justement vous
 écrire ! —
@@ -832,7 +832,7 @@ Je suis bien heureux de connaitre enfin, la raison de
 
 [p. 40] votre résistance jusqu'ici incompréhensible pour mon
 âme simple. Je sais maintenant que si vous vous opposez
-à notre déménagement c'est que vous étiez müû par la
+à notre déménagement c'est que vous étiez mû par la
 « soif de l'or
 
 ». Mais alors pourquoi ne point être venu tout bonnement
@@ -852,7 +852,7 @@ Finissons-en! Ma lettre ne m'engage pas, tout contrat
 dans le genre du nôtre est bilatéral: si les Journaux pour
 Tous consentaient à vous payer un loyer, c'était à la condition que vous leur fourniriez un local. Je suppose que
 vous ne décorez pas de ce nom le passage, aussi public
-qu'étroit, dans#equel avec un rare esprit d'altruisme, vous
+qu'étroit, dans lequel avec un rare esprit d'altruisme, vous
 nous avez confinés et contre lequel nous avons protesté dès
 l'origine. Étant données ces protestations maintes fois
 répétées et notre intention clairement manifestée de ne pas
@@ -1010,7 +1010,7 @@ Charles Péguy
 
 Vous m'en auriez voulu, Messieurs, si je ne vous
 avais pas mis sous les yeux cette lettre écrite par [p. 45] monsieur Charles Péguy à un juge de paix: elle se passe de
-commemtaires qui, d'ailleurs, seraient plutôt attristants.
+commentaires qui, d'ailleurs, seraient plutôt attristants.
 
 Je n'usai pas du permis de citer qui me fut délivré par
 le juge. J'espérais toujours le retour d'anciens amis à
@@ -1288,7 +1288,7 @@ seraient facultatives et annoncées au plus tard la veille
 par voie d'afliches; en ce qui concerne le contrôle des
 salaires, on résolut de demander à l'Administration des
 mines de communiquer périodiquement des renseignements statistiques permettant d'établir ce contrôle;
-enfin les Compagnies ofifrirent une majoration des
+enfin les Compagnies offrirent une majoration des
 retraites, Mais l'entente ne put se faire sur la question
 des salaires, qui fut laissée à la décision d'arbitres dont
 la sentence serait souveraine. Les arbitres choisis se
@@ -1369,13 +1369,13 @@ travail de Berlin. — L'ivresse et les accidents du
 travail 883
 Autriche : Placement. — Grèves.
 Canada : Revue du travail. — Grèves.
-États-Unis: Grève générale des mineurs de Pensylvanie. — L'assurance-accidents dans le Maryland..
-Grande-Bretagne: Revué du travail. — Grèves. — Le
+États-Unis: Grève générale des mineurs de Pensylvanie. — L'assurance-accidents dans le Maryland.
+. . 890 Grande-Bretagne: Revue du travail. — Grèves. — Le
 congrès des Trades-Unions. — Réparation des [p. 61] acci-
 
 À dents du travail (1901). — Les sociétés coopératives
 de consommation et de production..,......
-Nouvelle-Zélande: L'inspection des fabriques (r901Suisse: Application de la loi fédérale sur les fabriques.
+Nouvelle-Zélande: L'inspection des fabriques (1901-1902) 904 Suisse: Application de la loi fédérale sur les fabriques.
 — Loi du 26 juin 1902 sur le paiement des salaires et
 Actes et documents officiels
 Décret du 21 novembre 1902 interdisant le « pompage »
@@ -1384,7 +1384,7 @@ commerce, en date du 15 novembre 1902, sur les
 conditions des avances aux banques coopératives
 ouvrières. — Lettre du Sous-Secrétaire d'État des
 Postes et Télégraphes, en date du 11 août 1902, sur
-Etat des travaux législatifs (novembre-décembre 1902). gog
+Etat des travaux législatifs (novembre-décembre 1902). 909
 Analyse, par département, des renseignements fournis:
 1° par les associations patronales, etc.; 2' par les
 Analyse, par département, des renseignements fournis

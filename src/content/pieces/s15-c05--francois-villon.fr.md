@@ -49,7 +49,7 @@ François n'est pas un ribleur ordinaire:
 il est savant, presque d'Église sera
 peut-être docteur, ou grand juge, ou
 évêque, ou qui sait quoi? En attendant,
-il fait le ribaud et l'espiègile.
+il fait le ribaud et l'espiègle.
 
 Au Cimetière des Innocents, tout le
 monde tourne et tourne entre les tombes:
@@ -177,9 +177,7 @@ au cher corps des femmes comme le jus
 parfumé de tout l'été à la pulpe des
 pêches.
 A quelques jours près, et peut-être le
-Jour même où les Anglais brüûlèrent
-
-: portraits te ne SE
+Jour même où les Anglais brûlèrent
 [p. 20] Jehanne, la bonne Lorraine, à Rouen,
 François Villon naissait à Paris, près
 Pontoise.
@@ -464,7 +462,7 @@ est sa campagne; ses couchers de soleil,
 les rixes dans la rue.
 Cette langue plaît par la saveur
 
-[p. 33] oyable du mot à côté du mot. Et le
+[p. 33] incroyable du mot à côté du mot. Et le
 mot jaillit de la chose, comme source du
 rocher sous bois. La courte phrase est un
 mets simple, de qualité parfaite, assaisonné de parfaites épices. Toute la bouche
@@ -477,13 +475,10 @@ LE avec lui: on y est.
 On ne les ayme que pour l'eure.
 Et m''eust il fait les rains trayner, 1 FES
 LIRE S'il m'eust dit que je le baisasse….
-Mais que ce jeune bacheler;
-2: Laissast ces jeunes bacheletes? AURA
-paie Faulse beauté qui tant me couste chier,
+Mais que ce jeune bacheler Laissast ces jeunes bacheletes? Non! et le deust on vif brusler. Faulse beauté qui tant me couste chier,
 Charme félon, la mort d'ung povre cuer,…
 
-ne [p. 36] Et à pour mieulx des corps s'aisier… FPE
-A Tout aux tavernes et aux filles.
+ne [p. 36] Et à pour mieulx des corps s'aisier... Tout aux tavernes et aux filles.
 SUR Où mieulx te plaist qu'onneur ceste meschance.
 Villon, le premier aussi, me semble
 avoir connu l'extrême dépit de la luxure.
@@ -492,7 +487,7 @@ cessant jamais de séduire.
 Où commence la luxure? et qu'est-ce
 enfin ?
 Innocente comme le plaisir, mais moins
-heureuse, la luxure est l'inquiétude +700
+heureuse, la luxure est l'inquiétude
 passionnée des sens, et l'ardente recherche
 d'une satisfaction qui fuit toujours plus
 lointaine, si même elle n'est pas inaccessible. Elle est le luxe des puissances
@@ -566,8 +561,7 @@ de luxure, fait oraison:
 mon péché, et si j'en soufre.
 
 [p. 40] SES « J'y suis lié, comme la femme du
-sultan nouée au chat et à la vipère, dans pes
-es le sac qu'on jette au Bosphore. Jen suis me
+sultan nouée au chat et à la vipère, dans le sac qu'on jette au Bosphore. Jen suis me
 tee torturé, jusqu'à ce que je meure, comme
 le scorpion, qui fait l'anneau avec la scorpionne, pour qu'elle le dévore; comme les
 chiens cordés l'un à l'autre par le roide
@@ -576,7 +570,7 @@ se séparer; où comme le prince des
 abeilles, qui expire dans le corps de sa
 reine enivrante et fécondée.;
 « Sinon vous, Seigneur, rien ne peut
-m'arracher à cette prise profonde. Rien Vel
+m'arracher à cette prise profonde. Rien
 ne peut me sauver. Et nul ne peut rompre
 que vous, Seigneur, cette attache cruelle. »
 Quelle que soit sa repentance, Villon
@@ -700,7 +694,7 @@ moyen âge, vit encore parmi nous, et
 peut-être pour tous les temps.
 Cette fatale tristesse descend dans Lee
 l'homme à de telles profondeurs, qu'elle
-porte tous les palais enchantés de l'espémort partout présente est l'une de ses
+porte tous les palais enchantés de l'espérance et de l'illusion. Le sentiment de la mort partout présente est l'une de ses
 
 [p. 48] racines: et l'autre, l'instinct de raillerie:
 Se le besoin de moquer la réalité et de
@@ -880,8 +874,7 @@ soit fait, le seau renversé dans la cour
 de la ferme, l'eau du puits par là-dessus,
 les brins de paille et le purin. se
 . Est-ce que je calomnie ces docteurs et
-ces mortes hermines? De quoi se plain- à
-; draient-ils, tous? Bien leur prend d'avoir
+ces mortes hermines? De quoi se plaindraient-ils, tous? Bien leur prend d'avoir
 connu Villon, et de l'avoir mis à mal.
 S'ils ont encore un nom, c'est grâce à
 lui. Sans ce vaurien qu'ils ont tourmenté,
@@ -947,8 +940,7 @@ XII
 Il donnait à rougir de lui. Ses plaisanteries sont trop bonnes: ce ruffian, ce:
 
 [p. 60] voleur, ce condamné à mort, ce trois fois
-pendu et dépendu, qui nomme ses léga- #4
-se laires les plus austères personnages et
+pendu et dépendu, qui nomme ses légataires les plus austères personnages et
 les plus gens de loi! Il charge les
 conseillers au Parlement de veiller aux
 legs qu'il prétend faire à des condamnés
@@ -1070,7 +1062,7 @@ partout au souffle du hasard, et sous le
 vie marquent Villon pour la chute; et. à
 comme la fleur de lis sur l'épaule, elles
 le désignent au désordre et à la
-saille, si ce n'esl au bourreau.
+saille, si ce n'est au bourreau.
 Il faut bien comprendre que cette âme
 si faible et si forte ensemble, si indolente
 à tout ce qui la gêne, si prompte à son
@@ -1190,7 +1182,7 @@ avait pu mener la vie de petit commis
 à l'Hôtel de Ville, il n'eût jamais été
 Verlaine. Et il l'eût été plus souvent, s'il
 n'avait pas dû consumer tant de jours
-détestables dans le dénûüment et à l'hôpital.
+détestables dans le dénûment et à l'hôpital.
 
 [p. 72] Qu'on ne rie pas de Villon accusant la
 54; me fait frémir. Lui, toujours si vrai, il
@@ -1224,9 +1216,9 @@ connaissance qu'ont seuls les pauvres,
 quand la pauvreté n'a pas détruit les
 forces spirituelles, comme il arrive si
 souvent.
-Les hommes à conscience ou à imagi-;
+Les hommes à conscience ou [p. 74] à imagi-
 
-[p. 74] nation criminelle savent ce que les esprits
+nation criminelle savent ce que les esprits
 paisibles ne soupçonnent pas. Les poètes
 
 sont du petit nombre, qui visite les abîmes,
@@ -1460,7 +1452,7 @@ allait leur couper le cou.
 Partout ce trait d'un œil aigu, ce regard qui
 pénètre, ce don des caractères; et dans la
 violence ou l'horreur même, cette exquise
-élégance qui est le parfum de tous nos raffidoute il est musicien, Cependant, sa dévotion
+élégance qui est le parfum de tous nos raffinements. Il va de soi qu'il aime la musique, et sans doute il est musicien, Cependant, sa dévotion
 
 [p. 91] à Beethoven l'a mal servi. C'est la moindre
 partie de son œuvre, la seule où il enfle la
@@ -1494,8 +1486,7 @@ le fauve ébouriffé des chefs d'orchestre allemands; car il n'en est pas un qui
 [p. 92] longuement, comme un comédien au miroir,.
 la tête échevelée de Beethoven et ses yeux en;
 fatales cavernes. Maïs je ris de l'antre; et si
-je dis: « Bien rugi! » c'est à Bottom.:
-; Avec Naudin comme avec Watteau, la
+je dis: « Bien rugi! » c'est à Bottom. Avec Naudin comme avec Watteau, la
 grâce de Paris est bien athénienne.
 Dans la rue et dans les salons, à la guerre
 et dans les mansardes, jusque sur les lits
@@ -1711,12 +1702,11 @@ l'aide, il ne vante pas ses larmes. Il s'en rirait
 plutôt; à la barbe des bourreaux, pour achever d'être libre, sa souffrance se raille en les
 raillant. Il a fallu quatre siècles, pour qu'on
 
-aât plus loin dans l'émotion et la connaissance de soi. Telle est l'étonnante nouveauté
+allât plus loin dans l'émotion et la connaissance de soi. Telle est l'étonnante nouveauté
 de Villon et sa prise originale sur nous: il a
 le génie de la douloureuse conscience. Non:
 seulement Yorick, Villon, c'est le Bon Larron
-à Paris. Et tel il fut, selon moi, tel il est à pré-
-è - sent dans les images de Bernard Naudin, né
+à Paris. Et tel il fut, selon moi, tel il est à présent dans les images de Bernard Naudin, né
 pour le povre Villon et pour nous le rendre.
 
 Ne nier Dieux... 1 et EST -
@@ -1739,7 +1729,7 @@ XIV. — Pense-t-on que Villon 63
 XV. — Ses amis allant et venant.........
 XVI. — On le fait ou trop pervers, ou trop
 XVII. — Villon sait bien sa mauvaise vie...
-XVIII. — Une profonde connaissance de lavie
+XVIII. — Une profonde connaissance de la vie
 L'erreur emporte les hommes et là......
 Il croit donc à son malheur, plus qu'à son
 XIX. — Où aller enfin, à travers ce char- LE

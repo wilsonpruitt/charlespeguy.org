@@ -59,8 +59,8 @@ n'a point exposé ce que Proudhon pensait du divorce.
 Pourquoi ne pas nous avoir fait connaître la conception
 de la vie que Proudhon a tant de fois développée? Le
 travail est une émission de l'esprit, le privilège et la
-[p. 23] Wgloire de l'homme; il ne sera jamais attrayant, mais il
-peut être ennobli; il ira toujours en croissant etlhumanité ne dépassera jamais une honnête et décente pauvreté. Ces conceptions austères ne sont pas du goût de
+[p. 23] gloire de l'homme; il ne sera jamais attrayant, mais il
+peut être ennobli; il ira toujours en croissant et l'humanité ne dépassera jamais une honnête et décente pauvreté. Ces conceptions austères ne sont pas du goût de
 tout le monde aujourd'hui.
 
 Pourquoi n'avoir pas dit un mot du projet de réforme
@@ -112,7 +112,7 @@ et un respect croissant des formes juridiques, il se
 produise, suivant des règles de droit, un équilibre qui
 donne, aussi bien que possible, satisfaction au besoin de
 justice. —Il n'eût pas été inutile à ce propos de signaler
-l'importance qu'il attachait aux formes légales etl'opposition qu'il fit à la loi sur le droit de coalition.
+l'importance qu'il attachait aux formes légales et l'opposition qu'il fit à la loi sur le droit de coalition.
 L'influence de Proudhon n'a pas été très grande
 jusqu'ici sur le socialisme français: les idées fédéralistes
 
@@ -335,8 +335,7 @@ pas pur; qu'une fois son office rempli par la révélation de
 l'idéal et l'impulsion donnée à la conscience, nous devons
 l'écarter, comme le berger, après avoir fait cailler le lait,
 en retire la présure; et que toute conversation amoureuse,
-même entre fiancés, même entre époux, est messéanie,
-4, destructive du respect domestique, de l'amour du travail et
+même entre fiancés, même entre époux, est messéante, destructive du respect domestique, de l'amour du travail et
 de la pratique du devoir social.
 (1) Madame Ackermann fut, un jour, scandalisée de voir un crucifix suspendu dans la chambre de madame Proudhon.
 
@@ -538,7 +537,7 @@ Sainte-Geneviève ne m'effraient pas plus que l'état-major
 de la rue Saint-Dominique ou le pape du Vatican. Voyez-vous que j'aie chassé Boisdeffre du ministère et bravé la
 Société de Jésus pour subir les. sévérités de M. Jean Grave,
 ci-devant savetier, « tombé » journaliste ?
-Ce publiciste éminent nous reproche de manquer d'artuments. Nous devons en avoir, puisqu'il les prend et fabrique
+Ce publiciste éminent nous reproche de manquer d'arguments. Nous devons en avoir, puisqu'il les prend et fabrique
 son « canard » à coups de ciseaux dans notre journal. En
 voici quelques autres qu'il ne nous empruntera sûrement
 pas. Il emploie le mot de « journaliste » comme une injure;
@@ -587,7 +586,7 @@ nos ennemis.
 [p. 38] Qu'il soit prince, balayeur, évêque, général ou tondeur
 
 de chiens, l'homme qui pense ainsi ne peut être qu'une
-._ créature méchante et vile.
+créature méchante et vile.
 
 J'ajouterai deux faits.
 
@@ -833,7 +832,7 @@ motifs le Pape anarchiste de la rue Mouffetard nous accablait de ses foudres, ap
 avons rendus aux compagnons.
 Pourquoi ce prudent bonhomme, qui s'abstient de toutes
 « personnalités » quand il s'agit de financiers, de généraux
-ou de moines, se déchaïinait-il tout à coup sans retenue
+ou de moines, se déchaînait-il tout à coup sans retenue
 contre nos modestes personnes?
 Pourquoi ce flux soudain de menaces bouffonnes et d'injures ordurières?
 Pourquoi ce tiers-point et ces de mouton brandis sur
@@ -1308,9 +1307,9 @@ Hector Dépasse, homme de lettres.
 Lucien Descaves, homme de lettres.
 Docteur Paul Dubuisson, médecin-chef de l'asile
 Sainte-Anne.
-Émile Ducraux, membre de l'Institut, directeur
+Émile Duclaux, membre de l'Institut, directeur
 de l'Institut Pasteur.
-A. Esrivas, professeur à la Sorbonne.
+A. Espinas, professeur à la Sorbonne.
 D'EsrourNELLES DE CONSTANT, ministre plénipotentiaire, député.
 Arthur FONTAINE, directeur du Travail au Ministère du Commerce.
 Lucien FONTAINE, industriel.
@@ -1321,7 +1320,7 @@ Paul Guieysse, ancien ministre, député.
 Charles GuIEYSsE, secrétaire général de la Société des Universités populaires.
 Étienne JacquiN, conseiller d'État, président de
 la Ligue de l'Enseignement.
-A. Keurer, secrétaire de la Fédération du Livre,
+A. Keufer, secrétaire de la Fédération du Livre,
 vice-président du Conseil supérieur du Travail.
 Ernest LavissE, membre de l'Académie française.
 Jules LERMNA, homme de lettres.

@@ -213,7 +213,7 @@ M. Lévy ou M. Cahen, il n'osera pas, s'il devient
 ministre, l'attacher à son cabinet.
 L'Administration? — Il y a dix ans, trois ou
 quatre préfets étaient juifs. Aujourd'hui, un.
-Les Administrations? — Parmi les officiers généseul israélite; parmi les colonels, un seul également.
+Les Administrations? — Parmi les officiers généraux en activité de service, je crois qu'il n'y a qu'un seul israélite; parmi les colonels, un seul également.
 — Il ne suflit sans doute pas, au Conseil d'État, de
 deux conseillers israélites sur quarante-cinq et de
 deux maîtres des requêtes sur trente-deux, — à la
@@ -237,7 +237,7 @@ Mais ce ne sont pas là des fonctions administratives,
 puissantes et dorées, à propos desquelles, pour le
 moindre incident de service intérieur, l'inférieur
 « aryen » puisse gémir d'être sous la main d'un
-supérieur juif; ce sont des postes d'honneur intelFR lectuels, où l'on n'arrive pas au petit bonheur des
+supérieur juif; ce sont des postes d'honneur intellectuels, où l'on n'arrive pas au petit bonheur des
 camaraderies politiques ou par le fonctionnement
 paresseux des hiérarchies automatiques, et personne
 encore dans ce pays ne reprocherait sérieusement à
@@ -289,7 +289,7 @@ contenue et que la plante était plus « neuve ». Etsi,
 . depuis une trentaine d'années, ce mouvement des
 jeunes gens israélites vers les professions libérales
 s'est accentué, s'ils sont chaque jour plus nombreux
-ceux qui, fils de drapiefs, de banquiers et de colporsoit que cette autre vie leur apparaisse comme plus
+ceux qui, fils de drapiefs, de banquiers et de colporteurs, veulent devenir officiers, médecins, avocats, soit que cette autre vie leur apparaisse comme plus
 
 [p. 11] élevée intellectuellement que celle de leurs pères,
 soit pour échapper par une « carrière sûre » aux hasards et aux tracas des affaires, ce n'est pas à notre
@@ -337,7 +337,7 @@ jeunesse encore hardie pour « chercher autre chose
 ; une situation moins dépendante des administrations officielles, et plus lucrative: car voici que se
 réveillent des désirs qu'autrefois, dans l'orgueil de
 leur mandarinat, ces jeunes gens méprisaient ou
-blämaient autour d'eux, jusque chez ceux dont la.
+blâmaient autour d'eux, jusque chez ceux dont la.
 volonté de « gagner de l'argent » leur avait assuré
 44 les moyens d'être des mandarins. Ils ont [p. 13] s'apercevoir que l'argent est indispensable pour vivre,
 qu'il faut en acquérir par sa propre activité si l'on
@@ -417,7 +417,7 @@ soit « juif » ou « chrétien »: il n'y a pas de raison
 pour qu'un industriel sémite soit une « sangsue »
 si son confrère non-sémite est un « homme de
 bien pour que le ruban rouge soit ridicule ou
-inconvenant sur la poitrine d'un couturier, s'appelt-il Isidore, comme le faisait remarquer un de ces
+inconvenant sur la poitrine d'un couturier, s'appelât-il Isidore, comme le faisait remarquer un de ces
 messieurs de la droite avec une insistance spirituelle, — s'il ne l'est pas à la boutonnière d'un
 fabricant d'alcools catholique qui a fait de « ponnes
 affaires » en empoisonnant ses concitoyens. Pourquoi un groupe de coulissiers juifs serait-il plutôt
@@ -465,8 +465,8 @@ lutte doit être d'autant plus vive qu'ils sont juifs
 tous les deux.
 Dans les professions libérales particulièrement,
 dans tous les « milieux » où le Juif était encore une
-exception, l'arripé prenait volontiers une attitude à
-l'égard de l'arrivant. Ceëüx des Juifs qui avaient
+exception, l'arrivé prenait volontiers une attitude à
+l'égard de l'arrivant. Ceux des Juifs qui avaient
 réussi, il y a vingt-cinq ou trente ans, à sortir du
 monde commerçant, étaient encore en nombre très
 restreint, et ils n'avaient acquis cette situation
@@ -622,7 +622,7 @@ c'est l'étranger. Mais je ne sache pas que, dans les
 salons les plus élégamment antisémites, on soit si
 exclusivement et si farouchement Français. La
 société française dans son ensemble me rappelle
-cette grande dame qui aeçueillait dans son cercle,
+cette grande dame qui accueillait dans son cercle,
 avec une faveur marquée, un bonhomme suspect
 qui se présentait comme capitaine roumain, et
 fit une moue glaciale, tout un jour, à quelqu'un
@@ -737,7 +737,7 @@ Parisien en verve, n'était-il pas Jacques Offenbach, juif allemand? Et cet homm
 français entre tous par l'élégance, la discrétion,
 l'ironie aimable et fine, ne s'appelle-t-il pas
 Ludovic Halévy, vieux Français, mais Juif? Il
-était Juif, « le chevaleresque Franchetti (1) commandant des Éclaireurs de la Presse, qui fut tué à
+était Juif, « le chevaleresque Franchetti », (1) commandant des Éclaireurs de la Presse, qui fut tué à
 Champigny. Ils étaient Juifs, le sergent Dennery
 qui périt il y a vingt ans avec la mission Flatters,
 
@@ -1393,7 +1393,7 @@ paraître dans le cortège officiel.
 « Elle invite les socialistes marseillais à crier sur le
 passage des soudards: « Vivent les Chinois! A bas la
 « guerre ! »
-Hélas! ce n'était que desrêves! J'oubliais que M. Flaissières, qui est un homme arrivé, devait parler et agir
+Hélas! ce n'était que des rêves! J'oubliais que M. Flaissières, qui est un homme arrivé, devait parler et agir
 avec toute la réserve et toute la prudence des gens
 arrivés, et qu'il n'aime pas l'esclandre. J'oubliais que
 M. Loubet, qui est plus arrivé encore, n'a qu'une ambition
@@ -1455,9 +1455,7 @@ celui-là on en aurait trouvé dix autres. La vraie cause si de cet enthousiasme
 
 moderne à voler au secours des missionnaires et à les
 
-venger, c'est tout simplement l'arrivée au pouvoir, depuis un siècle, de la bourgeoisie capitaliste, maï-
-
-4 tresse de la grande industrie, du grand commerce et de la plupart des grands journaux quotidiens. Sous le: régime de concurrence acharnée qui nous étreint, il faut
+venger, c'est tout simplement l'arrivée au pouvoir, depuis un siècle, de la bourgeoisie capitaliste, maîtresse de la grande industrie, du grand commerce et de la plupart des grands journaux quotidiens. Sous le: régime de concurrence acharnée qui nous étreint, il faut
 à nos maîtres des débouchés lointains pour leurs produits manufacturés, créés à vil prix par le machinisme
 
 [p. 57] - moderne; il leur faut de la matière première à vil prix
@@ -1625,7 +1623,7 @@ Une telle doctrine, incontestablement, ne fait pas des
 résignés et il est arrivé, dans ces dernières années, que
 plusieurs anarchistes, qui avaient particulièrement
 souffert dans leur chair ou dans leur cerveau, des vices
-de notre société, qui avaient trouvé cette société partine culièrement marâtre, sont sortis de la vie en claquant
+de notre société, qui avaient trouvé cette société particulièrement marâtre, sont sortis de la vie en claquant
 les portes et en brisant les vitres. Mais les procédés
 terroristes ne sont pas spéciaux aux anarchistes: tous
 les partis, les catholiques, les royalistes, les républicains ont eu des exaltés qui y ont eu recours à l'occasion, .
@@ -1660,8 +1658,7 @@ mieux employé à organiser en liberté les groupements
 antimilitaristes en vue d'un mouvement d'ensemble;
 enfin, à donner de tels conseils, on risque le bagne,
 dans la République française, et je désire y aller le plus
-tard possible. C'est le souhait que je me suis présenté bn: has as "4
-15 [p. 64] à moi-même le premier janvier dernier, de bon matin,
+tard possible. C'est le souhait que je me suis présenté [p. 64] à moi-même le premier janvier dernier, de bon matin,
 
 avant d'aller présenter mes vœux aux amis.
 
@@ -1804,7 +1801,7 @@ exprès préparée, qu'une ancienne leçon meilleure, que
 l'on sért sans la penser. Mais la préparation est rigoureusement indispensable quand on veut parler au
 peuple, parce que cet auditoire est nouveau pour nous.
 Les plus compétents, parce qu'ils sont les plus honnêtes, éprouvent le besoin de se repréparer ainsi. Ni
-briel Monod des croisades, ni M. Duclaux de la rage,
+M. Gustave Lanson ne parlerait de Corneille, ni M. Gabriel Monod des croisades, ni M. Duclaux de la rage,
 dans n'importe quelle Université populaire, sans y avoir
 pensé. Nous savons tous comme est désagréable, dans
 
@@ -1861,7 +1858,7 @@ mon cher docteur, il faudrait être bourgeois, vu que
 l'humanité n'est pas faite afin de réaliser le socialisme,
 et que c'est nous au contraire qui faisons le socialisme
 afin de réaliser l'humanité.
-Je ne crois plus, mon cher docteur, aux hommes pressés. Tous les affairés, tous les aflolés, tous les rapides
+Je ne crois plus, mon cher docteur, aux hommes pressés. Tous les affairés, tous les affolés, tous les rapides
 que j'ai connus n'ont jamais rien produit à ma connaissance; mais il m'a été donné d'approcher quelques-uns
 des hommes qui produisent le plus de travail ouvrable.
 Soyez assuré, docteur, qu'ils ne courent pas au pas

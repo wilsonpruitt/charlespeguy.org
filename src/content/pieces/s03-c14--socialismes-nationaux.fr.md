@@ -129,7 +129,7 @@ Tout cela n'est-il qu'un immense divertissement?
 Quand je m'y suis mis quelquefois, à considérer. les
 diverses agitations des hommes, et les périls et Les
 peines où ils S'exposent, dans la cour, dans la guerre,
-doù naissent tant de querelles, de passions, d'éntreÀ Prises hardies et souvent mauvaises, etc., j'ai découvert
+d'où naissent tant de querelles, de passions, d'entreprises hardies et souvent mauvaises, etc., j'ai découvert
 que tout le malheur des hommes vient d'une seule chose,
 À qui est de ne savoir Pas demeurer en repos, dans une
 chambre. Un homme qui a assez de bien pour vivre, s'il
@@ -392,7 +392,7 @@ Qui ne voit pas la vanité du monde est bien vain
 lui-même. Aussi qui ne la voit, excepté de jeunes gens
 qui sont tous dans le bruit, dans le divertissement, et
 dans la pensée de l'avenir? Mais, ôtez leur divertissement, vous les verrez se sécher d'ennui; ils sentent alors
-leur néant sans le connaître: car c'est bien ëtre
+leur néant sans le connaître: car c'est bien être
 malheureux que d'étre dans une tristesse insupportable,
 aussitôt qu'on est réduit à se considérer, et à n'en étre
 point diverti.
@@ -409,7 +409,7 @@ Les hommes n'ayant pu guérir la mort, la misère,
 l'ignorance, ils se sont avisés, pour se rendre heureux,
 de n'y point penser.
 Nonobstant ces misères, il veut étre heureux, et ne
-veut étre qu'heureux, et ne peut ne vouloir pas l'étre;
+veut étre qu'heureux, et ne peut ne vouloir pas l'être;
 mais comment prendra-t-? Il faudrait, pour bien
 faire, qu'il se rendit immortel: mais, ne le pouvant, il
 s'est avisé de s'empêcher d'y penser.
@@ -889,12 +889,12 @@ métaphorique des mots que Marx compare le capitaliste
 à un législateur privé, rédigeant un code qui (2) « n'est
 RG) Dubois. Les. Chemins! de fer aux États-Unis, pages
 4 (2) Capital, tome page 183, colonne 2. — Cette législation privée
-fprivatgesetzlich, und eigenherrlich) manque de rationalité; elle est
+(privatgesetzlich, und eigenherrlich) manque de rationalité; elle est
 donc bien une caricature de l'ordre qui correspond à l'organisation
 … delatelier, tandis que la législation publique est une élévation de
 la vie économique à la rationalité.
 
-[p. 38] qu'une caricature de la régulation sociale (Æapitalistische Karikatur der gesellschaftlichen Regulirung
+[p. 38] qu'une caricature de la régulation sociale (kapitalistische Karikatur der gesellschaftlichen Regulirung
 des Arbeitsprocesses) telle que l'exigent la coopération
 en grand et l'emploi des moyens de travail communs ».
 
@@ -918,7 +918,7 @@ changement est interprété en partant de l'ancienne doctrine juridique du trava
 allonger la journée sans augmenter le salaire, il semblerait naturel de dire qu'il diminue le prix de l'heure;
 (1) Marx se demande (page 113, colonne 1) si le fabricant d'acier,
 Sanderson, croit posséder, en vertu de son outillage, un droit de
-vingt-quatre heures sur ses ouvriers {Anweisung auf die Arbeitpage 116, colonne 1 et colonne
+vingt-quatre heures sur ses ouvriers {Anweisung auf die Arbeitzeit.) (2) Capital, page 103, colonne 1; comparer page 114, colonne 2, — page 116, colonne 1 et colonne
 
 [p. 39] à Marx, (1) à limitation des ouvriers anglais, dit que le
 patron profite du travail non payé (unbezahlte Arbeit,
@@ -940,12 +940,12 @@ La notion du domicile légal constitue un deuxième
 . les ouvriers attachent une certaine valeur juridique au
 lieu où ils ont le droit de travailler; il y a quelques
 L'années, au Congrès de Cardiff, les trade-unionistes
-demandaient qu'une loi interdit de faire venir des traL vailleurs de districts étrangers. Cette influence traditionnelle du domicile légal a été renforcée par un fait
+demandaient qu'une loi interdit de faire venir des travailleurs de districts étrangers. Cette influence traditionnelle du domicile légal a été renforcée par un fait
 
-(1) Capital, page 108, colonne 1. — J'ai fait observer déjà {Revue de
+(1) Capital, page 108, colonne 1. — J'ai fait observer déjà (Revue de
 Sociologie, avril 1900, pages 268-269) que toute la théorie de la valeur
 de Marx est dominée par les idées anglaises qui font de l'homme
-« un temps de travail personnifié » {Capital, page 104, colonne 2).
+« un temps de travail personnifié  » (Capital, page 104, colonne 2).
 
 [p. 40] très important; les grandes industries sont généralement concentrées sur une faible étendue de pays; il est
 facile de voir combien chez les cotonniers et les constructeurs de navires cette concentration a développé
@@ -957,7 +957,7 @@ anglaise; les ouvriers pensaient que la production
 anglaise était assez forte pour imposer ses prix et que
 les crises provenaient de l'imprudence des fabricants.
 Avec une marche sage, rien ne pouvait s'opposer à
-l'établissement de bons salaires (living age); etpour.
+l'établissement de bons salaires (living wage); et pour
 assurer cette marche sage le contrôle des trade-unions
 pouvait être seul efficace, parce qu'il pouvait empêcher
 la surproduction.
@@ -976,7 +976,7 @@ syndical.
 dans les grèves se manifeste un sentiment qui correspond à cette
 notion juridique; maïs il reste presque instinctif et ne s'intellectualise guère chez nous. — Une partie des analogies signalées ici entre
 les expositions de Marx et les idées des ouvriers anglais a déjà été a
-indiquée dans l'Idea giuridica nel maræismo (Rivista storia
+indiquée dans l'Idea giuridica nel marxismo (Rivista di storia e di filosofia del diritto, août 1899).
 
 [p. 41] Dans le monde moderne les progrès incessants que la
 science apporte, constituent une source énorme de
@@ -1362,7 +1362,7 @@ pour leur confusion mais pour leur plus prompt
 avancement: c'est cette ignorance, ce manque d'habitude, je dirai même cette incapacité des formes légales
 qui a fait jusqu'à présent leur infériorité. » (1)
 Les conflits qui se rattachent à la liquidation de
-laffaire Dreyfus ont donné un grand développement à
+l'affaire Dreyfus ont donné un grand développement à
 la démagogie en France; les grèves tendent à devenir
 de moins en moins des questions économiques pour
 passer dans le domaine de la politique. Les conflits du
@@ -1408,8 +1408,7 @@ n'en a rien été; les tendances politiques semblant
 même devenir tout à fait dominantes, l'avenir du
 socialisme en France donne beaucoup à réfléchir:
 Devons-nous penser que le monde des travailleurs se
-mettra désormais à la remorque de démagogues qui lui À
-promeéttront de faire passer une partie de la richesse
+mettra désormais à la remorque de démagogues qui lui promettront de faire passer une partie de la richesse
 des gras aux maigres? Le socialisme est-il destiné à
 
 [p. 55] devenir (suivant une expression du vieil Engels) un
@@ -1543,7 +1542,7 @@ Dans le système de machines, la grande industrie crée
 un organisme de production complètement objectif ou
 impersonnel, que l'ouvrier trouve dans l'atelier comme
 la condition matérielle toute prête de son travail (als
-fertige materielle Productionsbedingung:). Le caractère
+fertige materielle Productionsbedingung). Le caractère
 coopératif du travail y devient une nécessité technique
 dictée par La nature même de son moyen. » Mais dans
 la fabrique tout dépend d'une volonté extérieure, en
@@ -1617,10 +1616,10 @@ grand intérêt pour l'avenir.
 Le socialisme traverse, ce moment, une grande
 crise, qui trouble les meilleurs esprits; les gens qui se
 contentent de grands mots et de formules aussi vides
-que pompeuses; sont les seuls à nier cette crise. Les
+que pompeuses, sont les seuls à nier cette crise. Les
 thèses que l'on regardait jadis comme classiques, ne
-s'appliquent pas aux besoins de la pratique actuelle
-ilya dissociation entre la doctrine et la conduite; le
+s'appliquent pas aux besoins de la pratique actuelle;
+il y a dissociation entre la doctrine et la conduite; le
 socialisme aboutit à une casuistique permettant toutes
 les compromissions. Les résultats sont d'autant plus
 arbitraires que l'écart est plus fort entre la théorie et
@@ -1629,7 +1628,7 @@ la pratique; aussi les plus opportunistes d'entre les socialistes trouvent-ils p
 Critica sociale mai 1898): « La science est, pour
 
 Marx, simplement l'expression abstraite d'une certaine manière d'exercer noire pouvoir Sur les choses. Je ne puis pas croire que l'avenir prévu par les programmes
-maxima soit une des choses sur lesquelles nous exercions notre pouvoir. Les programmes minima, trop
+maxima soit une des choses sur lesquelles nous exercions notre pouvoir... Les programmes minima, trop
 souvent encore, dépassent les limites de notre action
 possible; ils dépassent donc ce. que nous pouvons dire
 de scientifique sur les questions sociales. » Au dernier
@@ -1758,13 +1757,12 @@ mon arrivée prochaine. Depuis, il y a eu de nouveaux
 troubles universitaires à Pétersbourg et à Moscou: on à
 arrêter, perquisitionner. Mon ami est une noble et
 généreuse nature: il a dû être arrêté, condamné peut-être;
-on a dû saisir chez lui ma lettre, et, dans cette lettre purement amicale, sans contenu politique, découvrir des sous-\
-entendus mystérieux et compromettants: Cest la seule,
+on a dû saisir chez lui ma lettre, et, dans cette lettre purement amicale, sans contenu politique, découvrir des sous-entendus mystérieux et compromettants: Cest la seule,
 
 [p. 67] explication que je puisse concevoir de la mesure prise
 contre moi.
 Vers dix heures du soir, je quitte un moment ma cabine
-pour regarder briller dans la nuit les lumières de Vladixostock. Accoudé sur le bastingage, tout près de ma porte,
+pour regarder briller dans la nuit les lumières de Vladivostock. Accoudé sur le bastingage, tout près de ma porte,
 mon policier surveille toujours...
 Il fait très froid; une fine pluie glaciale, que le vent jette
 par paquets, rend le pont intenable. Les grands Coréens,
@@ -1792,7 +1790,7 @@ dans Pot-Bouille, pour rendre ces livres inoffensifs! — Je
 me pose cette question plus générale: comment la douane
 russe pourrait-elle raisonnablement laisser pénétrer en
 Russie n'importe quelle grande œuvre française de ces dix
-dernières années? Tous nos ehef-d'œuvres actuels sont, par
+dernières années? Tous nos chef-d'œuvres actuels sont, par
 tel ou tel côté, révolutionnaires: comparées à eux, les
 « œuvres allemandes et même anglaises du même temps
 apparaissent bien anodines, beaucoup moins redoutables
@@ -1888,7 +1886,7 @@ du port. Celui-ci m'emmène dans sa voiture, me fait visiter
 la ville, me donne toutes sortes de renseignements: très
 aimable toujours, informé et intelligent, parlant tour à tour
 français, allemand et anglais, comme aiment à faire les
-Russes cultivés. Son optimisme ofliciel s'afirme en tout ce qu'il dit. Ainsi nulle part, selon lui, la situation des
+Russes cultivés. Son optimisme officiel s'affirme en tout ce qu'il dit. Ainsi nulle part, selon lui, la situation des
 ouvriers des docks ne serait meilleure qu'à Vladivostock
 l''ouvrier blessé en travaillant, la famille de l'ouvrier mort
 dans un accident de travail, reçoivent des sommes considérables; tant l'État russe est paternel. Je me méfie
@@ -1961,7 +1959,7 @@ les tsars, on a grand peur des anarchistes en Russie. —
 Monsieur le Ministre, dis-je avec un grand salut d'adieu,
 je vous assure qu'à mon arrivée à Vladivostock je n'avais
 de bombes ni dans ma poche ni dans ma valise. —"Oh!
-j'en suis persuadé », répondit Monsieur le Ministre, cherchant à corriger sa gafïe.
+j'en suis persuadé », répondit Monsieur le Ministre, cherchant à corriger sa gaffe.
 Suivant ce conseil, en rentrant en France vers le milieu
 d'août, je déposai une plainte au Ministère des Affaires étrangères.
 On me fit dire qu'on en prenait « bonne note ». On vient de

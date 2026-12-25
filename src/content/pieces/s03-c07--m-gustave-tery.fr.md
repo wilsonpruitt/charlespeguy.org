@@ -67,7 +67,7 @@ de service entre ces différents abonnements. Nous voulons seulement que nos cah
 le monde également.
 Le prix de nos abonnements ordinaires est à peu près
 égal au prix de revient: le prix de nos abonnements de
-propagande est donc très sensiblement inférieur auprix
+propagande est donc très sensiblement inférieur au prix
 de revient. :
 Nous ne consentons des abonnements de propagande
 que pour la France et pour la Belgique.::
@@ -77,7 +77,7 @@ d'abonnements gratuits.
 paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
 
-: Nous avons en vente à la librairie des cahiers Len
+: Nous avons en vente à la librairie des cahiers le
 roman de Tristan et Iseut, deuxième édition, un
 Re: volume à trois francs cinquante, où plutôt deuxième!
 tirage, puisque les éditeurs ont mauvaise habitude
@@ -94,7 +94,7 @@ dans le français de l'auteur.
 « 58 M. Bédier a patiemment, fidèlement restitué pour
 4 nous l'image fruste laissée par les vieux poètes. Je me
 représente cette image d'après le texte. De quel droit
-un dessinateur vient-il interposer, entre l'image origiT4 nale et la représentation que j'en ai, une image qu'il
+un dessinateur vient-il interposer, entre l'image originale et la représentation que j'en ai, une image qu'il
 “He plus ou moins. Il faut respecter cette liberté du lecteur. À
 Dre Naturellement l'auteur n'en savait rien et ne s'en «
 aperçut que quand le livre apparaissait aux galeries
@@ -266,7 +266,7 @@ une,œuvre excellente, dont nous sommes tous deux
 collaborateurs. Si M. X. — comme semblent l'indiquer
 tes réticences — veut prendre la responsabilité de ces
 indiscrétions, je suis prêt à lui répondre; mais pour
-l'heure, je n'ai pas besoin d'y recourir pour me tilier.
+l'heure, je n'ai pas besoin d'y recourir pour me justifier.
 
 En recueillant mes souvenirs, mon cher Péguy, voici
 le sens des paroles que nous avons échangées. Je dis
@@ -438,7 +438,7 @@ lettre à partir de: « Es-tu satisfait? » Il est inutile, je
 pense, d'invoquer ces précisions budgétaires, et surtout
 de mettre ma femme en cause. Mais j'ai tenu à ne rien
 te cacher, sûr de ta discrétion. Je veux te voir.
-[p. 12] CnarLes PÉGUY
+[p. 12] Charles Péguy
 Quand la réponse de Téry me parvint, j'avais
 commencé à rédiger le témoignage que je veux contribuer à l'éclaircissement du cas Hervé. Je continuerai
 cette rédaction. Mais je veux déblayer mon témoignage
@@ -702,7 +702,7 @@ suis presque allé pour Jaurès au devant des critiques à lui faire. Je lui ai 
 
 [p. 20] — Pour moi aussi tout jugement est revisable.
 
-$. — Oui, l'article que nous avons reproduit prouverait du libéralisme. Je ne crois pas que Téry se soit
+§. — Oui, l'article que nous avons reproduit prouverait du libéralisme. Je ne crois pas que Téry se soit
 conduit et se conduise conformément à cet article.
 
 $. — Je crois que j'ai une conception du libéralisme
@@ -1075,7 +1075,7 @@ République tout ce qu'il m'a dit aux cahiers de la Petite
 République et de Téry, et s'il a tout rapporté, l'a-l-il fait sur le ton tragique ou plaisant, qui ne blessent pas,
 comme la bouffonnerie de l'esclave antique, ou sur le
 ton sérieux, qui touche.
-$. — Citer à comparoir devant l'intègre Pégur. Si
+$. — Citer à comparoir devant l'intègre Péguy. Si
 cette expression vicieuse est de Hervé, ce garçon a
 commis une mauvaise action. Hervé sait à quoi nous
 employons aux cahiers le peu de temps qui nous reste
@@ -1105,7 +1105,7 @@ modestement, parmi nous, il a lui tout seul, ou presque,
 chambardé tout le travail commun, et il me demande
 arriver à quoi? Il a été pendant six mois l'antiministre
 de l'instruction publique. Et il me demande, mon pauvre
-Pégur. $. —
+Péguy. §. —
 Défiance. Que Téry se rassure. Ce n'est pas
 encore par la défiance de ses chefs que ce peuple
 pèche. Il pèche par la méfiance de la vérité désagréable.
@@ -1415,7 +1415,7 @@ pas assez oublié les tranches empoisonnées de la petite
 histoire de France qu'on lui faisait apprendre par cœur
 à l'école, appelle sans ironie l'anniversaire de Wagram
 « un anniversaire glorieux ». Il déplore que l'héroïsme
-de nos aînés ait été tourné en ridicule par les mascarades etles clowneries de la fête du régiment à Auxerre.
+de nos aînés ait été tourné en ridicule par les mascarades et les clowneries de la fête du régiment à Auxerre.
 « Si les vieux grognards de Wagram, ajoute-t-il,
 avaient pu, pour quelques heures, revenir parmi nous,
 comme ils auraient, à coups de bottes, balayé la cour de
@@ -1624,7 +1624,7 @@ indépendants. Ainsi M. Charles Keller nous a commandé
 pour Nancy vingt exemplaires de la Grève.
 Si je le puis, je publierai avant Pâques un nouveau
 bilan, non seulement financier, mais de personnes. Je
-désire passionnément que la troisième série soit complète. Beaucoup d'honnètes gens nous ont apporté de
+désire passionnément que la troisième série soit complète. Beaucoup d'honnêtes gens nous ont apporté de
 la copie. Je leur en sais particulièrement gré, car les
 auteurs que nous publions connaissent à leur égard le
 bilan de l'opération. Avoir: ils sont publiés au moins à
@@ -1794,7 +1794,7 @@ lentement.
 Ce qu'il y a peut-être de plus effrayant en Indo-Chine,
 c'est que les Français y sont presque unanimes à
 mépriser l'indigène, à justifier ou du moins à accepter
-sans protestation les brutalités commises contre l'Annamite. — Au début dela conquête, on a voulu « assimiler »
+sans protestation les brutalités commises contre l'Annamite. — Au début de la conquête, on a voulu « assimiler »
 les Annamites, leur « conférer les bienfaits de la civilisation notre civilisation, nos coutumes, nos institutions ne sont-elles pas les meilleures absolument,
 rationnellement, pour tous les peuples du monde?
 

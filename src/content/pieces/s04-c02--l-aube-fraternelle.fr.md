@@ -357,7 +357,7 @@ caserne se fleurit de vocables faubouriens, de termes
 d'argot, empruntés au langage des garçons bouchers et
 des camelots: on se chuchote « vingt-deux » dans les
 rangs, quand apparaît le profil de l'adjudant, les mots
-de « perle », « liquette « lingue » sont d'usage courant
+de « perle », « liquette », « lingue » sont d'usage courant
 pour désigner du tabac, une chemise, un couteau.
 
 Rien n'est drôle comme de voir un lourdaud de la
@@ -405,7 +405,7 @@ publics, les mœurs, les convenances, les barrières
 élevées par l'orgueil et l'égoïsme m'en séparaient.
 Je l'ai vu représenté dans le roman, mais je sais bien
 que ces images sont fausses, embellies ou trivialisées,
-défofmées par la vision de l'artiste et les exigences de
+déformées par la vision de l'artiste et les exigences de
 PArt.
 Pourtant j'ai lu Michelet: quel hymne en l'honneur
 de son énergie, de sa bonté originelle. Le vieux Jacques
@@ -1539,7 +1539,7 @@ vanité :
 Il a l'orgueil d'être artilleur.
 
 Il faut l'entendre prodiguer aux fantassins les appellations injurieuses qu'il s'est hâté d'apprendre de plus
-malins: biflin, écrevisse de rempart, griveton et sale
+malins: biffin, écrevisse de rempart, griveton et sale
 bobosse, pittoresque litanie où il met toute la profondeur
 d'ironie et de dédain que la nature lui a répartie. En
 vain lui objecte-t-on qu'il n'a pas de cheval, et que ce
@@ -1555,7 +1555,7 @@ une compagnie d'infanterie. Les rivalités s'aiguisent au;
 au travail sur les talus, maniant la pelle ou la pioche,
 charriant sous le soleil les madriers et les lambourdes,
 à deux pas de nous, dans l'herbe haute, se lèvent des
-têtes coïlfées de képis rouges. Ce sont les fantassins
+têtes coiffées de képis rouges. Ce sont les fantassins
 paresseusement couchés, après la marche du matin, qui
 nous observent avec une curiosité équivoque et une
 railleuse sympathie. Parfois, quand il faut donner un
@@ -1735,7 +1735,7 @@ de choux.
 
 [p. 67] — Charrie, vieux, on te laissera, Polyte.
 
-— Tais-toi, panouille!
+— Tais-toi, panouille! — Betterave!
 
 — Pied de choux!
 
@@ -1866,7 +1866,7 @@ yeux limpides et bleus, filles des vieux monts chevelus,
 vous me fûtes douces à cette heure de détresse. Charitablement, vous avez pansé les blessures que les
 hommes avaient ouvertes dans ma chair. Je trempai
 dans les ruisseaux des bandes de toile, des mouchoirs; j'en bandai ma tête et j'en enveloppai mes
-mains, marrêtant de temps à autre pour arroser le
+mains, m'arrêtant de temps à autre pour arroser le
 pansement d'eau fraîche, et je pus continuer ma
 route.
 
@@ -1901,7 +1901,7 @@ assiettes de faïence fleuries de coqs rouges et d'oiseaux bleus font une claire
 passe et repasse le pendule de cuivre de la haute [p. 73] horloge et le cadran d'émail est entouré de fleurs en métal
 doré où sont sertis des cabochons de verres roses et
 bleus, qui jettent des feux comme des pierreries. Dans
-lâtre, parmi les cendres, devant la plaque de fonte
+l'âtre, parmi les cendres, devant la plaque de fonte
 historiée qui se dresse dans la cheminée ronronne un
 gros chat roux dont les yeux verts s'entr'ouvrent et
 luisent par instants. Le couvercle d'un « coquemar » de
@@ -1996,7 +1996,7 @@ d'hommes se démènent jetant du charbon dans la gueule
 béante. C'est étrange et terrible: on dirait un monstrueux travail de Cyclopes.
 
 Tout à coup une voix lointaine sort d'un cornet
-acoustique: en avant; la machine sifile, soufile, la
+acoustique: en avant; la machine siffle, souffle, la
 vapeur fuse, les engrenages du treuil de fer grincent,
 
 Et là haut sur nos têtes, une détonation formidable.

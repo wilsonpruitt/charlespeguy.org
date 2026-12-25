@@ -9,7 +9,7 @@ wordCount: 8046
 ---
 Dans les dix-neuf cahiers de leur septième série,
 année scolaire 1905-1906, nos cahiers ont publié::
-tique du catalogue eaers 2 sommaire et table
+tique du catalogue analytique sommaire et table
 analytique très sommaire de la sixième série......, 7 »
 VII-3. — CnarLes PéÉGuyx. — notre patrie.......... 1
 00e MENT RER Rte »
@@ -23,10 +23,10 @@ VU-12. — FÉLICIEN Challaye. — Le Congo français 2 » VII-i3. — Georges P
 VIl-15. — les cahiers d'Arnold Scherer......... 2
 — Pierre Mille, Félicien Challaye. — les deux Congo »
 VIl-17. — JEAN ScHLUMBERGER. — Heureux qui
-comme Ulysse.:....5..,5247RR ORNE RTS
-VII18. — Romain Rolland. — Vies des hommes
+comme Ulysse........ 2 »
+VII-18. — Romain Rolland. — Vies des hommes
 illustres. — la vie de Michel-Ange. — I. — la lutte.. ÉPUISÉ
-, Vil19. — Émize MoseLzy. — les retours. — les AE:
+VII-19. — Émile Moselly. — les retours. — les AE:
 Voir à l'intérieur en fin des autres cahiers les conditions et le prix de l'abonnement.
 Nous mettons le présent cahier dans le commerce;
 dixième cahier de la onzième série; un cahier Jaune de 116 pages; in-i8 grand Jésus; nous le vendons deux francs. onzième série; un cahier jaune.
@@ -144,7 +144,7 @@ Le beau globe en cristal qu'aucun fil ne retient,
 Roule, silencieux, sur l'éther qui le tient;:
 Il est bleu, vers la lune, et vers le soleil, rose,
 Mais sa double couleur l'une à l'autre s'oppose;
-Il monte, puis descend, ainsi qu'un ludion,; à
+Il monte, puis descend, ainsi qu'un ludion,
 Sous l'invisible main qui lui fait pression.
 C'est sans doute un jouet de force et d'équilibre
 Construit par le souci d'un dieu savant et libre,
@@ -175,7 +175,7 @@ Dont nous nous servirons pour brûler des encens
 A certain dieu niais, maladroit et salace.
 On perd ses meilleurs ans à songer à la race, SAP
 À la Patrie! on vit dans un fou contre-sens, Le
-Eh On bâtit des futurs sans giîter aux présents,
+Eh On bâtit des futurs sans gîter aux présents,
 Le lendemain plus vide à la veille s'enlace.
 Que la vie est donc brève et falot le destin,
 Et que le soir d'un jour est près de son matin; A NET
@@ -193,8 +193,7 @@ Sous l'argile d'un corps à l'argile enlevé
 _._ Onsent courir un feu pris aux tombes voisines;
 L'homme est le feu follet qui tremble sans racines
 Et rentre dans le sol dont il s'était levé. A
-De L'échelle de Jacob où l'esprit ascensionne. Tes
-LE Est à chaque échelon l'astre qu'on abandonne;
+De L'échelle de Jacob où l'esprit ascensionne Est à chaque échelon l'astre qu'on abandonne;
 Chacun de nos tombeaux ouvre un nouveau chemin.
 Les soirs d'amour, les soirs de sang, les soirs de lutte
 Sont des clairons d'ardeur pour l'ange et pour la brute;
@@ -247,8 +246,7 @@ Plus de reflets mouvants, plus d'images, plus d'ailes!.
 LES CIGARE O sol! en te frappant mes pas sont très joyeux THE
 Es De sentir que tu sers de sarcophage immense! FEI
 Tu satisfais mon cœur d'un désir de vengeance
-Qui l'habite parfois quand je suis loin des cieux! SÈUIENS
-__. Tu les renfermes donc, ces fous, ces orgueilleux;
+Qui l'habite parfois quand je suis loin des cieux! Tu les renfermes donc, ces fous, ces orgueilleux;
 Qui passaient en riant dans leur vaine insolence
 Et dont les chars traînant l'inutile opulence:
 Écorchaient tes beaux flancs de leurs sillons boueux
@@ -345,8 +343,8 @@ Il en est qui la nuit, cherchant la solitude
 A deux, d'un même pas,.
 
 -la maison vers le lof SERA
-[p. 22] Viennent très lentement sous la sollicitude LE TÉPRRNE
-Des arbres dans les champs, des astres dans la nue, LEE ee.
+[p. 22] Viennent très lentement sous la sollicitude De ce qu'ils ne voient pas,
+Des arbres dans les champs, des astres dans la nue,
 Du doux crapaud chanteur. me.
 Ils ignorent ce soir la fatale advenue:
 Du moment destructeur.
@@ -378,8 +376,7 @@ RER Enfant pieux, mais fol,
 Ton père, ce matin est mort, prends son cothurne,
 Sans peur frappe le sol!
 Comme un essaim vibrant les allègres vaillances
-Entends ses actions clamer leurs résistances, +2
-Me Et son cheval hennir.
+Entends ses actions clamer leurs résistances, Et son cheval hennir.
 Contemple l'arsenal; seraient-ce des dépouilles
 Ces résolutions;
 Ces gloires que jamais n'entamèrent les rouilles:
@@ -398,10 +395,7 @@ De. Les morts se sont accrus,
 Les morts vivent en toi; brise les maléfices Re.
 - - De l'urne et du caveau,
 Sauve leurs durs efforts, leurs vertus et leurs vices,
-Relève le flambeau! LES
-
-Fa. la maïson vers le lac
-: [p. 24] L'ouragan dérisoire a démoli la tente,! RU.
+Relève le flambeau! [p. 24] L'ouragan dérisoire a démoli la tente,! RU.
 Es Mais n'a rien emporté,
 Sois le guerrier nouveau qui demeure et s'implante
 Par son fils escorté;
@@ -437,7 +431,7 @@ Et tu partiras seule à l'astre qui t'acclame! lac. — a
 Le vent du carrefour, le vent méchant qui fuit,:
 Flétrira sur leur sein tes larmes de minuit. ue,
 à Pourquoi semer des fleurs sur un parvis profane?
-Dee 2 Ecoute: dans les champs mystérieux du soir À
+Écoute: dans les champs mystérieux du soir À
 Res L'âme rêveuse va par les fécondes landes
 Chercher pour ses autels de mystiques guirlandes; a
 Et les subtils parfums qu'exige l'encensoir.
@@ -507,7 +501,7 @@ La Nos yeux emporteront tous les graves reflets
 De notre illusion qui fut toujours si douce.;
 Le Notre âme se promène au fond d'un noir jardin. —
 Rêvons toujours — crois-tu qu'il soit encor lointain
-Cet ineffable soir qu'aucune aube n'éveille? ÉTRCRTES
+Cet ineffable soir qu'aucune aube n'éveille?
 Il se peut que déjà, du haut de l'éther froid, CE
 Une invisible nef descende au monde étroit, RUES
 Et que, déjà, la Mort vers nos fronts appareille
@@ -588,7 +582,7 @@ Son pied sûr fut toujours insensible à la ronce,
 Son front comme un rocher a des marques d'hivers,
 Ses rides ont fait peur au carrefour pervers,
 Et sa mitre, à l'étoile, est un feu qui l'annonce.
-Le rude impéraior a crié vers l'exil,
+Le rude impérator a crié vers l'exil,
 Et, serrant son archet comme un sceptre subtil,
 Il rêve de lions vieillis aux altitudes.
 Suivons-le pas à pas, pieds et fronts nus, sans bruit,
@@ -605,8 +599,7 @@ L'intérêt n'est donc plus qu'à l'éternel décor,
 Immobile tantôt comme une idole d'or
 Et fluide tantôt comme l'eau de ses fleuves! À
 Or, je ne comprends rien au monde que je vois,.
-Je n'entends rien non plus de son intime voix, #4
-dE Mais sa détresse aiguë est chère aux âmes veuves! -.
+Je n'entends rien non plus de son intime voix, Mais sa détresse aiguë est chère aux âmes veuves! -.
 
 [p. 37] EST la voix gutturale et mâle des chanteurs
 Qui m'empoisonne ainsi d'indicibles langueurs,
@@ -626,10 +619,6 @@ O se débarrasser des formules acquises,;
 Du fardeau de savoir, et des vertus apprises!
 Vibrer! mais seulement sous la force du vent,
 … Et non pas comme un luth qu'on tourmente souvent!
-
-CRT RENE RCE PNR AN RON TE nes dE
-
-la maison pers le lac EN
 [p. 38] ne 11 faut aller pleurer aux pieds d'une inconnue
 D'une jeune de corps, la première venue,
 Et se prendre au filet magique du plaise
@@ -1043,7 +1032,7 @@ de papiers et de monogrammes d'artistes et de collectionneurs;
 Dans le premier volume, après une introduction sur;
 l'histoire de la collection de dessins français du Louvre,
 on trouvera la description des dessins d'Anguier,
-; d'Étienne Aubry, d'Augustin, de Baudoin, de Berain,
+d'Étienne Aubry, d'Augustin, de Baudoin, de Berain,
 de Borelly, de Boissieu, d'Abraham Bosse et de Bouchardon, des gouaches de Bagetti exécutées pendant la
 campagne d'Italie par ordre de Napoléon. Ce volume
 est illustré de 427 reproductions.

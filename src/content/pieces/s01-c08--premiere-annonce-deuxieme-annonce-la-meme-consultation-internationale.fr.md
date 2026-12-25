@@ -59,7 +59,7 @@ de cette année scolaire, distribué parmi les étudiants
 
 des Facultés le programme du Groupe.
 Ce programme était ainsi disposé au recto
-Siège social: 23, rue de Pontoise {près le square Monge)
+Siège social: 23, rue de Pontoise (près le square Monge)
 Aux Étudiants de l'Université de Paris
 Camarades,
 Au lendemain de la redoutable crise que nous venons de
@@ -119,7 +119,7 @@ la concentration capitaliste
 : FévRIER GASTON MOCH L'organisation des
 milices et la suppression des armées per-
 l'évolution
-de BROUCKÈRE L'oplimisme économique au dix-huitiè-
+LOUIS de BROUCKÈRE L'optimisme économique au dix-huitiè-
 
 [p. 5] Causeries à l'intérieur du groupe, à son siège social, 23, rue de
 Pontoise, près le square Monge
@@ -185,7 +185,7 @@ ALBERT RICHARD Organisation politique et organidu Parti ouvrier socialiste satio
 révolutionnaire
 PAUL FAUCONNET Le parti démocrate socialiste alleagrégé de philosophie mand
 SZMÉRÉ Le parti socialiste autrichien
-membre du Groupe y
+membre du Groupe
 G. PINARDI Le parti socialiste italien
 correspondant de l'Avanti
 membre du Groupe
@@ -531,7 +531,7 @@ Fauteuils d'orchestre, fauteuils de balcon, 5 francs: deuxième balcon, 3 francs
 troisième balcon, 2 francs; stalles d'amphithéâtre, 1 fr. 50; amphithéâtre,! franc. (ON PEUT RETENIR SES PLACES PAR CORRESPONDANCF-) [p. 21] Le dernier jour, samedi 14, la récapitulation des ar-
 présente quelques modifications.
 Tu connais beaucoup moins ces fêtes que tu ne connais les conférences données à l'Hôtel des Sociétés savantes par le Groupe des Étudiants Collectivistes. Elles
-sont beaucoup plus récentes. La première, à ma connaissance, remonte à peu près au temps où le socialisme avoisinait avec le dreyfusisme et où le dreyfucelle-ci à ton intention. Mais je ne le pouvais, pour la
+sont beaucoup plus récentes. La première, à ma connaissance, remonte à peu près au temps où le socialisme avoisinait avec le dreyfusisme et où le dreyfusisme rendait beaucoup. J'aurais été heureux d'aller à celle-ci à ton intention. Mais je ne le pouvais, pour la
 raison dessus dite. Heureusement que le camarade
 Émile Boivin, toujours ami des grandeurs, s'était fait
 nommer commissaire. J'ai eu ainsi quelques renseignements. Nul n'ignore que les commissaires sont des
@@ -554,7 +554,7 @@ expression technique: au rideau, au rideau, à ce
 moment les citoyens d'en haut entonnèrent en chœur
 l'Internationale.
 
-Onse fût d'abord imaginé quelque congrès national
+On se fût d'abord imaginé quelque congrès national
 
 ou international. Mais bien loin que l'hymne socialiste
 révolutionnaire fût chantée en chœur, au moins au
@@ -653,7 +653,7 @@ est le confrère de l'artiste qui a conçu les lignes d'une
 statue ou choisi les tons d'un tableau.
 
 Venez donc, vous par qui les objets usuels sont revétus de beauté, venez en foule harmonieuse, venez graveurs et lithographes, mouleurs du métal, de l'argile et
-du plâtre, fondeurs de caractères et typographes, imprimeurs sur étoffe et sur papier, peintres de décors, bijouteurs, qui nous donnez la joie des formes heureuses et
+du plâtre, fondeurs de caractères et typographes, imprimeurs sur étoffe et sur papier, peintres de décors, bijoutiers, orfèvres, potiers, verriers, tabletiers, brodeurs, tapissiers, gainiers, relieurs, artisans, artistes, consolateurs, qui nous donnez la joie des formes heureuses et
 des couleurs charmantes, bienfaiteurs des hommes,
 
 [p. 26] venez avec les peintres, les sculpteurs et les architectes.
@@ -800,7 +800,7 @@ dialectique de Hegel et de Marx. Ecrivain de talent, il est un des
 organisateurs de l'Union des Socialistes-Révolutionnaires-Russes, qui
 
 s'inspire à la fois du socialisme moderne et de la vieille tactique du
-Parti de la Volonté du Peuple{Narodnaja Vola), et dont il dirige, avec
+Parti de la Volonté du Peuple (Narodnaja Vola), et dont il dirige, avec
 ses amis, l'organe l'Ouvrier Russe {Rousski Rabotschi), paraissant
 à Genève.
 
@@ -841,7 +841,7 @@ d'action commune possible entre les socialistes, qui
 cherchent à détruire l'ordre existant, et les représentants
 de la bourgeoisie, qui ne songent qu'à conserver ce que les
 socialistes attaquent.
-tionaux, nous avons écrit son nom Schiflonski. Nous prions nos *°4
+tionaux, nous avons écrit son nom : Schiflonski. Nous prions nos *°4
 lecteurs de vouloir bien faire la rectification. Nous faisons tout ce
 que nous pouvons pour éviter de semblables erreurs. Nous savons «
 que ces cahiers n'auraient aucun intérêt véritable s'ils n'étaient pas
@@ -1086,7 +1086,7 @@ devenu un mouvement de masses, le point de ralliement de
 toutes les forces vives du prolétariat et des autres couches
 démocratiques les plus accessibles aux idées socialistes.
 
-C'est donc, en même temps que son honneur et son prolit, un signe de clairvoyance et une preuve de la force accrue
+C'est donc, en même temps que son honneur et son profit, un signe de clairvoyance et une preuve de la force accrue
 du prolétariat français d'être intervenu — aussi énergiquement et aussi promptement que les circonstances le permettaient — dans le conflit entre la réaction militariste et
 cléricale et la démocratie, et d'avoir ainsi fait pencher la
 balance du côté de la démocratie.

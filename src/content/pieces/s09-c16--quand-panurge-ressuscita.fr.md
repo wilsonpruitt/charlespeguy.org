@@ -31,7 +31,7 @@ autant qu'il se pouvait, une image en bref, un raccourci. une idée, abrégée, 
 dans l'ordre; il suffit de le lire pour trouver, à leur
 place, les références demandées.
 Ce catalogue, grand jésus, forme un cahier
-très épais de XI1+408 pages très denses, marqué cinq
+très épais de XII+408 pages très denses, marqué cinq
 francs; ce cahier comptait comme premier cahier de la
 sixième série et nos abonnés l'ont reçu à sa date, le
 2 octobre 1904, comme premier cahier de la sixième
@@ -81,7 +81,7 @@ en vente à la librairie des cahiers
 Pierre Mille. — De Thessalie en Crète, — impresSions de campagne Avril-Mai 1897; — avec 16 gravures hors texte, — Berger-Levrault et Ci° éditeurs,
 1808; En Thessalie; de Nisch à Pharsale; de Pharsale
 à Domokos; le soldat turc; En Grèce et en Crète;
-Athènes; l''Hétairie ethnique; en Crète; les événements;
+Athènes; l'Hétairie ethnique; en Crète; les événements;
 les insurgés; les insurgés et les puissances............
 PIERRE Mie. — Au Congo belge, — avec des notes
 et des documents récents relatifs au Congo français; —
@@ -226,7 +226,7 @@ pas voulu que le fils du grand-prêtre Alkimos fût défiguré. Je ne m'en éton
 de ma naissance, m'a toujours dit que j'étais appelé à
 de superbes avenirs, à la domination; et ce miracle a
 été prédestiné pour me faire distinguer parmi les
-hommes! » En effet, les vendeurs de graines de pastèques grillées, ceux qui quisent les gâteaux de miel et
+hommes! » En effet, les vendeurs de graines de pastèques grillées, ceux qui cuisent les gâteaux de miel et
 de sésame, et tous les oisifs du marché disaient sur son
 passage: « Est-ce toi, Joël, sur qui le Très-Haut s'est
 manifesté? » Ce n'est pas tout: les femmes chananéennes, dont la joue est marquée de trois étoiles..
@@ -418,7 +418,7 @@ et que même on l'avait vue à un enterrement civil. On
 se trompait sur un point: elle était bonapartiste. « En
 fait de gouvernement, avait-elle coutume ‘de dire, le;
 meilleur que j'aie connu est celui de Sa Majesté l'Empereur et Roi. » Et elle méprisait Napoléon Il, parce - )
-qu'il n'était qu'empereur et mauvaise copie de loriginal. Mais, comme la plupart des petits bourgeois élevés
+qu'il n'était qu'empereur et mauvaise copie de l'original. Mais, comme la plupart des petits bourgeois élevés
 pendant la révolution, alors que les églises étaient [p. 25] fer-
 
 mées et que les communautés enseignantes demeuraient
@@ -442,13 +442,13 @@ Espérandieu n'était pas un peu trop jeune pour jouer
 avec moi ». Je pris cet homme en abomination.
 n'avait pourtant rien de fanatique
 aus sa int prise que comme une assurance
-bnitre les 1 de l'au-delà. Elle faisait la charité
+contre les risques de l'au-delà. Elle faisait la charité
 ser 1000. remplissait ses devoirs religieux aux
 quatre grandes fêtes, arrivait à la messe juste pour
 l'Évangile, — cela suffit pour que la messe compte, —
-et partait {près l'Jte missa est, sans attendre la lecture
+et partait après l'Ite missa est, sans attendre la lecture
 de de saint Jean, dont elle disait qu'elle n'y
-“hs rien du tout, ce qui prouve qu'elle n'avait
+comprenait rien du tout, ce qui prouve qu'elle n'avait
 
 quand Panurge ressuscita@
 
@@ -473,11 +473,11 @@ Nous vivions dans un rêve magnifique.
 — … La maison à pilastres, où il y a aujourd'hui un
 photographe? C'était la maison des Pages. Ils avaient
 des vêtements de soie gris-perle, ou noirs comme le
-jais, ou parfois couleur de feu, l'air insoïent avec les
+jais, ou parfois couleur de feu, l'air insolent avec les
 hommes, amoureux avec les filles, et couraient au manège sur des chevaux vifs, à tête courte et busquée,
 comme il n'y en a plus.
 
-Ce qu'on appelle le petit temple, dans la fabrque?
+Ce qu'on appelle le petit temple, dans la fabrique?
 Ce n'était pas un temple, maïs une salle à manger d'été:
 au milieu d'un parc. La table était dressée dans le
 sous-sol et se levait comme par enchantement, au »
@@ -511,7 +511,7 @@ touffus et des yeux verts dont la pupille agrandie avait
 des lueurs de pierre impénétrable et froide. Mais il se
 passa alors quelque chose d'inattendu et d'épouvantable:
 
-VPimpiété de ses premières années!
+Madame Clémence Espérandieu-Tassart retourna à l'impiété de ses premières années!
 
 Ayant dépassé les limites ordinaires de la vie humaine, immobile devant le changement des choses, les
 voyant sans cesse recommencer, se retrouvant en république, après avoir vu crouler les royaumes et les empires, et toujours en vie, elle, avec les mêmes membres,
@@ -957,12 +957,12 @@ parce qu'elle communiquait avec les courants cachés
 qui continuent à filtrer dans les profondeurs quand le
 soleil a bu les rivières de la surface. Sous mes pieds
 nus les galets noyés restaient chauds, demeurés en
-contact avec ceux de la berge, avec les rocs surchauftés
+contact avec ceux de la berge, avec les rocs surchauffés
 des collines, avec toute la terre ivre de soleil. Parfois
 
 quand Panurge
 [p. 42] des racines de saule, souples et chevelues, s'enroulaient
-autour de moi, exprès je l'aurais juré, et j'en frissonpais
+autour de moi, exprès je l'aurais juré, et j'en frissonnais
 d'inquiétude et de plaisir. De très petits poissons, qui
 n'avaient rien à craindre des larges mailles du piège, et
 que ce remue-ménage amusait, tout simplement, venaient
@@ -974,17 +974,17 @@ ma tâche. Le filet atteignit l'autre bout de la mare, et
 nous l''amenâmes doucement à terre, en ayant soin de
 tenir les plombs en dessous. (Pêcheur, parle bas! Le
 roi des mers ne t'échappera pas! hurla Touloumès.)
-Mais il nous échappa insolemment, et c'est nous qui fâmes
+Mais il nous échappa insolemment, et c'est nous qui fûmes
 attrapés: sept ou huit goujons, trois chevesnes, une
 douzaine et demie d'ablettes: en tout une petite livre
-de mauvaise blanchaiïlle. C'était pour ce beau résultat
-que j'avais Cpataugé » pendant une heure.
+de mauvaise blanchaille. C'était pour ce beau résultat
+que j'avais « pataugé » pendant une heure.
 — Et les brochets? Et les perches? fis-je avec indignation.
 — Tu ne les as pas vus filer? dit froidement Touloumès. Ah! les crapules! Un brochet d'au moins huit
 livres! C'est ta faute: tu n'as pas su bien garder le
 fond.
 Je haussai les épaules sans répondre.
-Get échec ne nous empêcha point d'aller nous mettre;
+Cet échec ne nous empêcha point d'aller nous mettre;
 à l'ombre pour déjeuner, avec appétit, d'un saucisson »
 qui fleurait l'ail, de deux perdreaux rouges — dans le
 Midi, la chasse est toujours ouverte — de pêches
@@ -1022,9 +1022,7 @@ dernier, tu en ferais un poème épique.
 
 Le Monarque haussa les sourcils d'un air étonné:
 
-— Vous ne savez pas? dit-il. Vous ne savez vraïment
-
-- pas! C'est parce que je ne f... rien. Alors, je vis comme
+— Vous ne savez pas? dit-il. Vous ne savez vraiment pas! C'est parce que je ne f... rien. Alors, je vis comme
 un roi.
 
 Cette définition du régime monarchique avait le
@@ -1470,10 +1468,10 @@ saintes et inyariables.
 
 entre l'Église et l'État
 
-.… CGettuy jour et les autres subséquents, nulle terre
+... Cettuy jour et les autres subséquents, nulle terre
 
 ni autres choses nouvelles n'apparurent à Pantagruel,
-Panurge, Epistémon, Ponocrates et tous ceux qui s'en
+Panurge, Épistémon, Ponocrates et tous ceux qui s'en
 allaient par mer ouïr parler l'oracle de la Dive Bouteille. Au quatrième jour, commençant tournoyer le
 pôle, s'éloignant de l'équinoxiale, aperçurent l'ile Sonnante. Mais fut d'avis Pantagruel que, paravant d'y
 aborder, descendissent premièrement en un esquif sur
@@ -1546,7 +1544,7 @@ affaire-ci ? —
 Belle demande! dirent les Lanternois: en lanternois; et ainsi l'avions débattue entre Lanternois, dans
 
 [p. 60] l'Assemblée lanternoise, tout à la bonne manière Jante
-noise, qui n'est pas briève. EN
+noise, qui n'est pas briève.
 
 — Je vois déjà, fit le sage Pantagruel, que cer
 de l'ile Sonnante n'y étaient point. Clerice, éclaire
@@ -1624,14 +1622,14 @@ Empêché méchamment leurs consuls de faire mourir
 taureaux es cirques ? —
 Non pas, fit le pauvre Anarque, non pas! Je n'au- « rais garde: mais veulent que buvions leur vin.
 Ce qu'entendant, jeta Panurge un grand cri horrifique, par effet de stupeur non feinte, et tomba sur les
-cailloux et fétus du sol à jambes rebindaïnes. Puis « demeura pantois, assis sur son bonnet, lequel en fut
+cailloux et fétus du sol à jambes rebindaines. Puis « demeura pantois, assis sur son bonnet, lequel en fut
 tout foupi.
 — Sommes-nous ici, dit-il, avec gémissements, chez
 ces pauvres extravagants dont est parlé au livre De frigidis et maleficiatis, lesquels ne peuvent boîre de vin?
 Viens-t'en, frère Jean! Quittons ce pays! Je me sens
 
 [p. 63] mourir de pépie, la gorge me sèche, j'ai la fressure
-_encollée. Ils ne boivent pas de vin! Ce sont fous, mon
+encollée. Ils ne boivent pas de vin! Ce sont fous, mon
 bel ami; ce sont félons, ce sont diables flammivomes.
 - ne boivent pas de vin! Viens-t'en, frère Jean, vienst'en!
 — Ce n'est pas cela, dit Anarque, ce n'est pas cela!
@@ -1748,13 +1746,11 @@ Et ainsi manquèrent les Albingois à faire boire leur
 vin, par cette male erreur d'avoir dit eux-mêmes qu'il
 était dépravé.
 
-[p. 67] Foù Panurge calomnia un élément
+[p. 67] où Panurge calomnia un élément
 
 .… ayant passé le pays d'Outre, qui est plus
 loin que tout, comme de son nom pouvez inférer, arrivèrent Pantagruel et Panurge, sans compter les autres,
-au royaume de la Quinte-Essence, où ne sont qu'hommies
-
-- bien savants, car méprisent ce qu'est nature, vivent » par raisonnement au principal, par bâilleries au particulier, et pour rendre l'air es chambres bien pur et
+au royaume de la Quinte-Essence, où ne sont qu'hommes bien savants, car méprisent ce qu'est nature, vivent » par raisonnement au principal, par bâilleries au particulier, et pour rendre l'air es chambres bien pur et
 maisons par les fenêtres, afin de mieux tout nettoyer.
 Ainsi font depuis l'année mil sept cent octante et neuf,
 et disent qu'agir autrement est superstition.
@@ -1808,7 +1804,7 @@ crainte.
 
 Et pour montrer que le piot n'était empoisonné,
 comme celui que- versèrent les Flamands aux reîtres et
-bacquebuttiers du seigneur Jean d'Autriche, but un troisième gobelet. Mais ces Quinte-Essents demeurèrent
+hacquebuttiers du seigneur Jean d'Autriche, but un troisième gobelet. Mais ces Quinte-Essents demeurèrent
 tout mélancoliques, et semblait que ce vin clair leur fût plomb fondu. — Voici beaux soupeurs! cria Panurge. Tout le monde
 chevauchera, et ils mèneront l'âne par la bride! Buvez,
 ( je vous dis, buvez! C'est du vin!
@@ -1931,7 +1927,7 @@ heureux, et un peu fous.
 Alors nous commençâmes à rire comme des enfants.
 L'automobile grinçait et soufflait sur la route montante.
 Puis nous arrivâmes sur un plateau sauvage.La machine
-marcha plus vite, comme d'elle-même. Puis nous parvinmes à l'autre pente, celle qui descendait, et nous
+marcha plus vite, comme d'elle-même. Puis nous parvînmes à l'autre pente, celle qui descendait, et nous
 nous laissâmes aller. Ce n'était pas notre faute: puisque
 
 [p. 77] ça descendait! Nous eûmes l'impression d'être un torrent, d'être irrésistiblement forts, d'absorber cinq cent
@@ -1969,7 +1965,7 @@ la mort, ça n'existe pas. Il n'existe que le mouvement,
 
 [p. 78] le mouvement éternel et infini. Et je suis dans le mouvement.
 Je jure à la face du ciel que jamais ni la Pologne sous
-Auguste de Saxe, ni l'Angleterre un jour de bankholiday ou même de jubilé, ni les nègres de Brazzaville
+Auguste de Saxe, ni l'Angleterre un jour de bank-holiday ou même de jubilé, ni les nègres de Brazzaville
 au Congo le quatorze juillet, n'ont été plus totalement
 ivres que je l'étais à ce moment. J'espère l'avoir fait
 comprendre. Et pourtant nous n'avions rien bu, rien
@@ -2282,11 +2278,11 @@ antre obscur, une galerie qui s'enfonce au sein de la
 terre. Ainsi les troglodytes contemporains ont agrandi
 simplement d'une façade l'abri des troglodytes des
 anciens jours; et peut-être n'est-il pas tout à fait téméraire de croire que quelques-uns en descendent.;
-C'est sur les parois de telles grottes, aux Combarelies et aux Fonts-de-Gaume, que M. Peyrony, instituteur aux Eyzies-de-Tayac, découvrit il y à deux où …
+C'est sur les parois de telles grottes, aux Combarelles et aux Fonts-de-Gaume, que M. Peyrony, instituteur aux Eyzies-de-Tayac, découvrit il y à deux où …
 trois ans les traces immortelles du génie de l'homme
 préhistorique. Je n'oublierai jamais les deux jours que
 j'ai passés dans la compagnie de ce savant modeste et
-enthousiaste. Je lui dois beaucoup de reconnaissance: #4
+enthousiaste. Je lui dois beaucoup de reconnaissance:
 il m'a fait comprendre des choses que j'ignorais; il
 a surtout élargi le champ de mes imaginations, l'espèce
 de pénombre que tout le monde possède, plus ou moins
@@ -2331,14 +2327,14 @@ partout, sont gardées avec une science inattendue, quelle
 que soit la taille de l'animal. Chose étonnante: plus
 celui-ci était vaste dans la réalité du monde extérieur,
 plus le graveur a compris d'instinct qu'il en devait
-réduire les dimensions. J'ai vu là un mammouthramené
+réduire les dimensions. J'ai vu là un mammouth ramené
 à la taille d'un chien de berger; il apparaît cependant
 tel qu'il fut lorsqu'il enfonçait dans les graviers de la
 Vézère les quatre pieds massifs soutenant son poids
 gigantesque; ramassé dans sa force, sa croupe baissant
 
 brusquement depuis le crâne bombé, si intelligent,
-jusqu'à la queue courte et tombante; tout velu, recourbant sa trompe, sans quoi elle traïnerait plus basque
+jusqu'à la queue courte et tombante; tout velu, recourbant sa trompe, sans quoi elle traînerait plus basque
 terre; les défenses colossales redressant leurs monstrueuses volutes; l'œil donnant par sa petitesse même
 une expression d'astuce tranquille: l'œil d'une bête
 puissante qui a dû régner sur le grand steppe avant
@@ -2448,7 +2444,7 @@ les tailla dans le tronc d'un chêne des Causses, a donné
 au Crucifié ces mêmes traits, changeant seulement
 en expression désespérée le grand rire triomphant du
 chasseur. Ce fut là peut-être la plainte suprême et inconsciente d'un fils de ces artistes des cavernes. Mais
-en même temps, il avait prouvé de la sorte la survi_ vance de leur race.
+en même temps, il avait prouvé de la sorte la survivance de leur race.
 
 [p. 94] Sainte-Hélène
 
@@ -2594,7 +2590,7 @@ l'avantage de la France — sa figure politique actuelle.
 Le fond de la population est formé par un mélange
 irrégulier de blancs, de nègres et de Chinois; et, pourtant, qui sait s'il ne reste pas, dans les veines de quel-.
 
-[p. 99] peus, parmi cette race, quelques gouttes de sang
+[p. 99] ques-uns, parmi cette race, quelques gouttes de sang
 napoléonien? Qu'est-ce qu'ils vont devenir? Retourne_ ront-ils à la barbarie? Vont-ils, presque abandonnés
 par leurs maîtres, oublier jusqu'à l'anglais, inventer un
 langage inconnu et neuf, où le nom même de Napoléon
@@ -2641,7 +2637,7 @@ faible et terne Europe! Mais si le fossé eût été plus
 large et la Méditerranée moins peuplée d'îles, combien
 plus de temps Europe n'eût-elle pas ignoré les grands
 empires où les hommes vivaient groupés sous des souverains religieux, gravaient sur la pierre ou moulaient
-dans la brique leurs lois et leur histoire, sculptaientle
+dans la brique leurs lois et leur histoire, sculptaient le
 roc, bâtissaient des palais, alors qu'en Occident ils
 étaient encore pareils aux castors sauvages, cachés au
 milieu des lacs, dans des huttes de paille et de boue!:
@@ -2707,7 +2703,7 @@ Ce palais de la pointe du vieux Stamboul fut abandonné par les sultans vers le 
 nous accompagne. Et comment surtout avoir délaissé
 ce site sublime pour le triste Yildiz-Kiosk?
 
-Ï ne me répondit pas. C'était là une chose sur laquelle il ne se permettait pas d'avoir une opinion, car tout jugement sur une désision du maître est un péché. Nous
+Il ne me répondit pas. C'était là une chose sur laquelle il ne se permettait pas d'avoir une opinion, car tout jugement sur une décision du maître est un péché. Nous
 avons peine à nous figurer une telle discipline de pensée
 en Occident. Elle a sa grandeur. Pour détourner la
 conversation, il me dit:
@@ -2769,8 +2765,7 @@ quand Panurge ressuscia:
 [p. 106] l'essieu d'une voiture rangée derrière les troupes. Le
 sultan ne fut pas atteint, mais l'explosion fit une cinquantaine de victimes. Le petit minaret élevé devant la
 grille de la mosquée fut percé comme par un obus. Un
-homme fut tué derrière Abdul Hamid, qui méchappa
-- que par miracle; et c'est ainsi qu'aujourd'hui. encore
+homme fut tué derrière Abdul Hamid, qui n'échappa que par miracle; et c'est ainsi qu'aujourd'hui. encore
 une sorte d'attente affreuse plane par souvenir.
 … Il est midi. Loin, très loin de cette voie formidable
 et défendue où doit passer un seul homme, cinq cents
@@ -2819,7 +2814,7 @@ redressé. Il a l'air plus vif, plus jeune, ses mains tiennent le fouet et les r
 fils est assis à sa gauche. Il enlève les chevaux d'un
 geste aisé, une minute de galop les met au sommet de
 la pente, et le ministre de la guerre, les vieux généraux,
-les vizirs, les fonctionnaires blanchis sous le harnoïs
+les vizirs, les fonctionnaires blanchis sous le harnois
 courent à pied derrière lui, trébuchent, repartent,
 halettent, s'obstinent: fourreaux d'épées, qui s'emmêlent, cliquetis de décorations, spectacle inoubliable qui
 dure le temps d'un éclair.
@@ -2896,8 +2891,7 @@ la fraîcheur de l'eau, de la couleur du ciel, des arbres
 et de l'herbe.
 L'autre jour il me dit: — Il y a aujourd'hui une cérémonie chez les derviches
 tourneurs. Mais vous avez vu cela sans doute à Con-
-- Je n'avais pas vu les derviches tourneurs à Constan-
-Vhospitalité le fit battre des mains.;
+- Je n'avais pas vu les derviches tourneurs à Constantinople. Je l'avouai à M. Bay, et le sens qu'il a de l'hospitalité le fit battre des mains.;
 — Une cérémonie des tourneurs de Brousse est en
 Turquie ce qu'est une grand messe à la cathédrale de
 Lyon, en France; le fin du fin. Je vais vous la montrer.
@@ -2956,7 +2950,7 @@ visage découvert, car, chose inattendue, voir tourner
 les derviches constitue l'une des distractions favorites
 de beaucoup de juives et de chrétiennes. .…
 
-À pas lents, les derviches, précédés de leur cheïk,
+À pas lents, les derviches, précédés de leur cheik,
 firent le tour du plancher, en suivant la balustrade. Le
 cheik était coiffé d'un turban vert. Revenu à la porte
 d'entrée, il traversa la salle d'un pas majestueux pour
@@ -3092,7 +3086,7 @@ sorte de double cercle, qui parfois s'élargit, parfois se
 resserre, À des intervalles très courts, la voix des chan-:
 
 [p. 117] teurs se presse et monte; et les fidèles, frappant le sol
-d'un pied sonore, répondent par une espèce de gémissement sombre et terrible, sorti du fond de leur poicercle se resserre. « Hou! hou! hou! » Et ce hurlement
+d'un pied sonore, répondent par une espèce de gémissement sombre et terrible, sorti du fond de leur poitrine: « Hou! », et le cercle s'élargit. « Hou! », et le cercle se resserre. « Hou! hou! hou! » Et ce hurlement
 
 suit pourtant la ligne de la mélopée, il lui fait une
 
@@ -3179,7 +3173,7 @@ bleus profonds dont je viens de parler sont verdis par
 des rosaces d'or presque imperceptibles, l'air est teint,
 impressionné, imprégné par le décor général; et c'est
 alors la couleur des cyprès, celle des chênes, des platanes, des mûriers et des vignes; celle de l'eau des
-mers et des sources, celle des aïigues-marines, des
+mers et des sources, celle des aigues-marines, des
 pierres de la Mecque et des émeraudes. Voilà ce que
 produit l'enchantement des reflets, divin mensonge,
 adorable artifice.
@@ -3257,8 +3251,7 @@ fécondité réunit les essences exigeant les sols les plus
 Pays qui est l'orgueil du laboureur patient, pays qui
 réveille chez le voyageur le souvenir des paysages où
 vécut Virgile et qu'il aima: à
-Muscosi fontes et somno mollior herba.:
-: Car ce n'est pas ici la « grande nature les rocs
+Muscosi fontes et somno mollior herba. Car ce n'est pas ici la « grande nature les rocs
 décharnés, les torrents pleins de cris, que notre romantisme a voulu nous faire aimer, c'est la belle et noble
 terre cultivée, harmonieuse et raisonnable, telle que la
 goûtèrent nos sages aïeux.
@@ -3300,8 +3293,7 @@ devant la beauté créée par les hommes. Que c'est donc
 beau, les imaginations d'une race jeune! Que c'est naïf,
 que c'est fort, et que le cœur en est plus directement
 
-Toutefois, dans ce pays charmant, les mœurs « n'avaient pas tardé à s'adoucir; même la foi musuk
-mane fut comme baignée de scepticisme. M. Bay a
+Toutefois, dans ce pays charmant, les mœurs « n'avaient pas tardé à s'adoucir; même la foi musulmane fut comme baignée de scepticisme. M. Bay a
 réuni la plus grande partie des contes populaires qu'on
 a faits sur le hodja Nazr Eddin. Ce Nazr Eddin était un
 saint. Mais comme l'a dit quelque part Anatole France,
@@ -3488,12 +3480,12 @@ Qu'est devenue, disait-il, cette liberté dont vous
 
 [p. 130] — Il y a eu erreur, répondis-je. Je suis sûr qu'il y a
 eu erreur!
-Quelques jours plus tard, comme je vagabondaisavec
-cet étranger dans les rues de Galata, j'aperçus à l'étalage d'un bouquiniste une édition classique du TZélémaque de Fénelon, annotée par M. l'abbé Auger, « chanoine titulaire de Poitiers, historiographe du diocèse,
+Quelques jours plus tard, comme je vagabondais avec
+cet étranger dans les rues de Galata, j'aperçus à l'étalage d'un bouquiniste une édition classique du Télémaque de Fénelon, annotée par M. l'abbé Auger, « chanoine titulaire de Poitiers, historiographe du diocèse,
 correspondant de M. le ministre de l'instruction publique ». Je l'achetai pour vingt centimes. Ce modeste
 volume s'ouvrit de lui-même à la page 31, qui semblait
 avoir été fréquemment lue et relue. Je lus à mon tour:
-dit Narbal,::
+dit Narbal,
 craignez de tomber dans les
 mains de Pygmalion, notre roi... Pygmalion, tourmenté par
 une soif insatiable des richesses, se rend de plus en plus

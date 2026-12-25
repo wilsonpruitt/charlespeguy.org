@@ -69,13 +69,11 @@ lire dix-septième cahier de la cinquième
 série ; “es faut, la date du bon à tirer, ou, à son défaut, la date du. fini d'imprimer, ou, à son
 défaut, la date du cahier même;
 à quand il y a lieu, c'est-à-dire pour nos
-éditions antérieures et pour nos cinq pre- sITAUSS
-De mières séries, la page du catalogue analytique sommaire où ce cahier se trouve
+éditions antérieures et pour nos cinq premières séries, la page du catalogue analytique sommaire où ce cahier se trouve
 catalogué.
 Jérôme et Jean Tharaud, — le Coltineur débile: l'Échafaudage, la Merveille, sur les routes, la Détresse, août 1898
 : 40 AU — — la Lumière: le navire, le magicien, Timor, les
-— a Dingley, l'illustre écrivain (Ul-13, samedi 12 avril QUE
-Dai 1902, un cahier épuisé, n'est plus mis en vente que dans les
+— a Dingley, l'illustre écrivain (Ul-13, samedi 12 avril 1902, un cahier épuisé, n'est plus mis en vente que dans les
 collections complètes de la troisième série.............
 
 du même auteur
@@ -191,7 +189,7 @@ où il habitait une chambre misérable meublée d'un
 divan et d'une malle, et sur les murs de laquelle il
 avait écrit au charbon cette devise qui résumait
 pour lui toute l'histoire d'Israël depuis la dispersion: « Nous ne subirons pas. » Nulle part je n'ai
-ressenti pareille impression d'exotisme, de dépaysequ'il avait choisi ce quartier sordide, bien qu'il eût
+ressenti pareille impression d'exotisme, de dépaysement, de lointain... Sur un ton où il était difficile de départager le plaisant et le sérieux, il me disait qu'il avait choisi ce quartier sordide, bien qu'il eût
 un palais à Venise et un hôtel à Vienne, dans le: À
 À quartier de la Burg, pour y vivre comme avaient
 “vécu à travers les siècles d'innombrables gens de sa
@@ -208,12 +206,11 @@ Consul général, avec les meubles, la cuisine et les
 vins de France, cet esprit superficiel et délié, cette
 ignorance avertie qui fait parfois d'un simple homme
 du monde de chez nous un des plus élégants spécimens de l'humanité. Je le priai d'inviter mon étudiant à dîner. Il commença par regimber (un juif!
-Chez lui!); mais je lui représentai vivement quele A. à
+Chez lui!); mais je lui représentai vivement que le
 spectacle d'un homme qui voulait troquer contre la
 nôtre l'âme que lui avaient fabriquée les siècles,
 c'était en somme le spectacle le plus original que ce
-pays pût nous offrir. Il fut convenu que je lui amè ni
-nerais le lendemain mon Sémite à diner.
+pays pût nous offrir. Il fut convenu que je lui amènerais le lendemain mon Sémite à diner.
 Quand je communiquai à mon ami l'invitation du
 Consul, il me remercia avec une effusion qui alla
 jusqu'au baisement de main, mais le soir même il
@@ -265,7 +262,7 @@ ni allait se confondre avec les mines jaunies de ces
 jeunes rabbins que l'on voit au milieu d'objets de
 cuivre et d'or, au fond des synagogues de Rembrandt, quand je reçus cette lettre: Sa
 « Cher Monsieur le Professeur,:
-« Vous souvenez-vous encore de votre ancien disRe ciple Bar-Cochebas? J'ai quitté l'Université un an
+« Vous souvenez-vous encore de votre ancien disciple Bar-Cochebas? J'ai quitté l'Université un an
 après que vous-même en êtes parti, car ma bourse
 d'études ne m'a pas été renouvelée et mes ressources
 étaient insuflisantes pour y prolonger mon séjour.
@@ -381,12 +378,11 @@ vous trouve un emploi. On m'assure qu'il existe à
 la Bibliothèque nationale des textes mandchous
 qui vous attendent. En route donc! mon cher ami.
 Arrachez-vous à votre cauchemar et au mirage de
-votre puszla embrasée. En route et à bientôt! »
+votre puszta embrasée. En route et à bientôt! »
 Mon ami ne me répondit pas; je lui adressai un
 second billet qui resta également sans réponse.
 J'écrivis alors au consul pour le prier de s'en- me
-de quérir auprès des autorités de K... de son hôte d'un (fs
-Diljour.. ce
+de quérir auprès des autorités de K... de son hôte d'un jour.
 J'appris alors ceci:
 Les gens attablés dans l'auberge du village virent
 un soir entrer mon ami, un revolver à la main
@@ -411,8 +407,7 @@ si difficiles par elles-mêmes et si longues, la réalité où
 nous les poursuivons depuis le Zangwill est par elles
 même si invinciblement inépuisable que ces recherches
 non seulement ne s'achèveraient point, mais que même
-sans doute elles n'avanceraient pas si nous y inter- « LES
-calions, à mesure qu'elles se produisent, et les objections, et les réponses aux objections. C'est alors que
+sans doute elles n'avanceraient pas si nous y intercalions, à mesure qu'elles se produisent, et les objections, et les réponses aux objections. C'est alors que
 sans aucun doute nous n'arriverions jamais nulle part.
 de Lei Von veut bien considérer que même en n'intercalant
 pas, en continuant tout droit, en n'interrompant pas, au
@@ -839,7 +834,7 @@ moderne, à la science, moderne, — cette idée que nous
 
 [p. 43] avons reçue si souvent de lui, qui est essentielle dans. À
 son système d'idées, qui nous paraît en eflet essentielle,
-dans tout système d'idées: que la technique a une immencement et depuis le commencement du monde
+dans tout système d'idées: que la technique a une importance capitale, en tout, et que s'il y a eu, au commencement et depuis le commencement du monde
 moderne, cette explosion d'industrie, scientifique, autant
 et plus que de science, industrielle, ce n'est point qu'au
 seuil du monde moderne les hommes aient brusque- pa:
@@ -1229,7 +1224,7 @@ succession des métaphysiques et des philosophies dans.
 l'histoire du monde comme une succession linéaire,
 comme une chaîne ininterrompue, continue ou discontinue, toujours linéaire, dont chaque maille [p. 56] annu-
 
-lerait ou dépasserait la maille immédiatement préil [On entend bien qu'une série, qu'une suite historique
+lerait ou dépasserait la maille immédiatement précédente. [On entend bien qu'une série, qu'une suite historique
 
 ‘peut être à la fois ininterrompue et discontinue. Ininterrompue en ce sens qu'il y aurait communication d'un
 
@@ -1294,8 +1289,7 @@ pratiques. Ce sont les pratiques, les techniques, les
 économies qui avancent ou qui peuvent avancer d'un
 progrès linéaire, chaque ou toute pratique meilleure,
 chaque technique plus avancée, toute économie ultérieure, toute machine suivante, tout mécanisme, outil,
-appareil, outillage, appareillage inventé, imaginé, réa-
-4 son précédent, — son concurrent, son modèle? — son
+appareil, outillage, appareillage inventé, imaginé, réalisé meilleur annulant, supprimant, dépassant ipso facto son précédent, — son concurrent, son modèle? — son
 antérieur, son antécédent.
 Mais de ce que les pratiques avancent par un progrès
 linéaire ininterrompu continu ou discontinu, il ne suit
@@ -1373,7 +1367,7 @@ Ce qui revient à dire que nous montrerons et que nous
 aurons à montrer que la distinction, assez récemment
 introduite, entre la physique et la métaphysique ne
 recouvre pas, loin de là, cette autre distinction, infiniment plus profonde et plus utile, qu'une grande philosophie a reconnue entre le rêve et l'action.
-+4 è Il n'y a qu'un mot à dire, et les personnes qui savent;
+Il n'y a qu'un mot à dire, et les personnes qui savent;
 et qui ont réfléchi combien les opérations du jeu entrent
 profondément dans les opérations de la vie, les personnes qui ont pensé un peu à cette entrée, à cette
 pénétration, si inquiétante et si profondément, si
@@ -1398,9 +1392,9 @@ Les quelques recouvrements que l'on pourrait signaler
 ou bien ne sont que des recouvrements apparents, ou
 bien n'intéressent pas la métaphysique et la philosophie.:
 Dans l'un et l'autre cas, ils n'établissent ni ne permettent aucunement d'établir qu'il y ait ni qu'il y ait eu
-un plwgrès linéaire des métaphysiques et des philosophies. Deux exemples pour aujourd'hui nous sufliront.: (ir
+un progrès linéaire des métaphysiques et des philosophies. Deux exemples pour aujourd'hui nous sufliront.: (ir
 Il est expressément vrai, comme on me l'opposera, que
-les arguments des Eléates helléniques ont attendu jusk qu'à ce jour pour trouver une réfutation, mettons pour
+les arguments des Eléates helléniques ont attendu jusqu'à ce jour pour trouver une réfutation, mettons pour
 la recevoir. Mais si l'on veut bien y regarder d'un peu
 plus près, on verra que cette réfutation n'est point une
 réfutation par dépassement ni recouvrement linéaire. Il
@@ -1459,8 +1453,7 @@ a en ce sens un fait acquis. Mais ce dépassement est un
 dépassement scientifique. C'est presque un dépassement
 technique. Ce progrès linéaire est un progrès linéaire
 discontinu scientifique, ininterrompu si l'on veut. Ce
-n'est pas une théorie qui chasse une théorie. Car il ne \“UR
-1 s'agit point là de théorie, mais de savoir en fait, en
+n'est pas une théorie qui chasse une théorie. Car il ne s'agit point là de théorie, mais de savoir en fait, en
 événement, comment jouent, comment fonctionnent,
 comment s'obtiennent certains mécanismes, certains résultats, déterminés, de la connaissance psychologique. Et pour la part où il y aurait peut-être intercalation de théories, nous démontrerons en son temps
 qu'il ne s'agit plus d'un dépassement linéaire, mais,
@@ -1497,7 +1490,7 @@ bien vouloir dire que de prétendre, avoir dépassé
 Platon.
 Platon est, comme les autres. S'il n'était pas, ce n'est
 pas vous qui l'inventeriez. Vous pourriez y mettre tout
-11108 l'apparatus criticus que vous voudrez, assaisonné de
+l'apparatus criticus que vous voudrez, assaisonné de
 cet esprit scientifique, le seul esprit de sel que notre
 collaborateur M. Fernand Gregh, ami, comme son maître
 Hugo, des calembours vraiment spirituels, ait osé, par
@@ -1555,12 +1548,12 @@ De telles pertes sont irréparables. Une diminution
 générale de la culture, un réenvahissement de la barbarie nous enseignent assez, nous font assez voir et
 mésurér quelle était la valeur et le sens, quel était
 le prix, le rare prix de la culture antique, éminemment de
-la culture hellénique, depuis quelques années séülément
+la culture hellénique, depuis quelques années seulement
 qu'une poussée de la démagogie primaire politiciénne et
 de la démagogie scolaire intellectuelle moderne, basse:
 ment utilitaire, l'a fait chasser de nos enseignements. A
 la grandeur du défaut, à la grandeur de ce qui nous
-manque, aujourd'hui déjà, noùs pouvons mesurer la
+manque, aujourd'hui déjà, nous pouvons mesurer la
 grandeur de la perte. Demain, et infiniment plus,
 et infiniment autrement, quand la même pousséé, s'attaquant successivement à toutes les culturés qui ont fait
 la grandeur et la force et la moelle de l'humanité, aura
@@ -1595,8 +1588,7 @@ AS assistent, dans l'ordre de la vie sociale, à quelque
 désintégration, à quelque désorganisation de quelque
 corps, quand ils obtiennent quelque désorganisation et
 désintégration de quelque corps, ils allument aux frontons en faux ionien des sous-préfectures démocratiques
-les lampions vraiment laïques des électorales réjouis-
-! sances nationalés. Qu'ils rassurent, pourtant. Quand
+les lampions vraiment laïques des électorales réjouissances nationales. Qu'ils rassurent, pourtant. Quand
 une métaphysique et une religion, quand une philosophie disparaît de l'humanité, c'est tout autant, c'est
 
 [p. 68] peut-être bien plus l'humanité qui disparaît de cette
@@ -1649,7 +1641,7 @@ nous voyons que nous en sommes dépris, ne nous van- a
 
 4 [p. 70] gonflons pas et ne faisons pas les sots, et ne disons pas
 que nous l'avons dépassée. Car il n'y a pas de quoi
-nous vanter et faire les malins. Tout ce qui se produit alors signifie simplement que nous sommes désac-
+nous vanter et faire les malins. Tout ce qui se produit alors signifie simplement que nous sommes désaccordés.
 Un esprit qui commence à dépasser une philosophie
 est tout simplement une âme qui commence à se désaccorder du ton et du rythme, du langage et de la
 résonance de cette philosophie. Quand nous ne consonons plus, alors nous disons que nous commençons à

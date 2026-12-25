@@ -428,7 +428,7 @@ pour la Posnanie.
 consacrées au polonais. En 1900, il n'y en a plus du tout. Voyez
 (6) Voyez entre autres Particle dela Posener Zeitung du 2 mai 1900. Po:
 (7) Voyez une pétition des Polonais de Pleschen à l'archevêque
-de Posen, dans lOrendownik du 2 mars 1901.
+de Posen, dans l'Orendownik du 2 mars 1901.
 
 [p. 236] ments de Wreschen, dont nous aurons à parler plus “1
 nn: loin, n'ont pas eu d'autre cause que cette brutale substitution de l'allemand au polonais pour l'enseignement
@@ -453,8 +453,7 @@ a dû inventer un système de roulement entre les différentes classes; parfois 
 
 [p. 237] enfants sont refusés et ajournés à un an, faute de place.
 Et pourtant les classes sont bourrées, si bien que l'instituteur ne sait plus où donner de la tête. Dans le cercle
-d'inspection de Kônigshütte, qui est un des plus favorisés, il y a une moyenne de 70 élèves par maître; à LPRE
-Bogutschütz, il y en a 84, à Brzezinka 94. Pour avoir des
+d'inspection de Königshütte, qui est un des plus favorisés, il y a une moyenne de 70 élèves par maître; à Bogutschütz, il y en a 84, à Brzezinka 94. Pour avoir des
 classes avec une moyenne de 65 élèves, il faudrait nommer 258 instituteurs de plus. Dans ces classes surpleines, Et;
 Vair est vicié; maître et enfants en souffrent. Tout instituteur devrait prendre comme devise: « Apprends à
 souffrir sans te plaindre. » Comment, avec une pareille
@@ -559,7 +558,7 @@ Prusse Orientale 2,49 0/0, en Silésie 0,74 0/0; alors que
 la province la plus arriérée ensuite, la Poméranie, n'en
 volume II, 1893. — Les chiffres cités par Fink (Der Kampf die
 Ostmark, Berlin, 1897) sont encore moins favorables aux Allemands.
-(2) Voyez Schlesische Schulzeitung du 3 mars 1904: Ueber preuski sische Schulzustände. Conférez les chiffres donnés pour 1864 et 1886
+(2) Voyez Schlesische Schulzeitung du 3 mars 1904: Ueber preussische Schulzustände. Conférez les chiffres donnés pour 1864 et 1886
 par Vallentin: Ouvrage cité, pages 6-7.
 (3) Voyez Vallentin: Ouvrage cité, page 76, d'après l'Annuaire
 statistique de l'empire allemand, année 1890.
@@ -567,8 +566,7 @@ statistique de l'empire allemand, année 1890.
 [p. 241] Mais la germanisation par l'école a un côté plus
 sombre encore et plus triste. Pour mater les enfants
 
-polonais, les instituteurs usent et abusent des châtiments corporels, cette honte de la pédagogie alle- #0 À
-mande. (1) Ainsi, c'est par des coups que l'on inculque
+polonais, les instituteurs usent et abusent des châtiments corporels, cette honte de la pédagogie allemande. (1) Ainsi, c'est par des coups que l'on inculque
 
 à de malheureux écoliers l'amour de la langue allemande. Et l'on trouve des inspecteurs, hommes graves,
 imbus des théories de Kant et de Herbart, pour présider
@@ -580,7 +578,7 @@ faits comme ceux de Wreschen, ils peuvent obtenir de:
 l'avancement, être loués par des journaux et défendus
 
 à la tribune par des ministres, leur vraie carrière
-pédagogique est finie. Les bourreaux sont des germanisateurs sans doute; ils ne seront jamais des édu- 5:40
+pédagogique est finie. Les bourreaux sont des germanisateurs sans doute; ils ne seront jamais des éducateurs.
 
 Les incidents de Wreschen ont soulevé à juste titre
 
@@ -688,7 +686,7 @@ me réjouis d'être Allemande! » s'écria: « Je me réjouis de ne pas: (NES
 qui faisait chanter « Ich bin ein Preusse « Je ne suis pas
 Prussienne, je suis Polonaise. » Son père fut déplacé.
 
-[p. 244] En ler et de Herder, n'hésitent pas à violer l'âme des
+[p. 244] ler et de Herder, n'hésitent pas à violer l'âme des
 enfants. D'aussi monstrueuses inconséquences sont la
 rançon ordinaire de l'injustice.
 Peut-être qu'un jour les Allemands se réveilleront; ils
@@ -782,8 +780,7 @@ un exemple typique de l'esprit qui anime l'administration prussienne, (1) Le con
 tarda pas à devenir aigu. Jusque-là, la poste avait
 accepté sans embarras les lettres dont l'adresse était À
 
-(1) Sur la question postale, voyez surtout Paalzow: Zur Polen- DEAN
-Jfrage. Berlin 1902, pages 47-84 et Herr: Ouvrage cité, pages 78-81.
+(1) Sur la question postale, voyez surtout Paalzow: Zur Polenfrage. Berlin 1902, pages 47-84 et Herr: Ouvrage cité, pages 78-81.
 
 [p. 248] à écrite en polonais. Mais devant la persécution de leur
 langue, les Polonais se mirent à écrire systématiquement toutes les adresses dans leur idiome. Ce fut un
@@ -939,9 +936,9 @@ elle invente des noms nouveaux, tels que « Wilhelmsau À
 
 Spécialement dans la région de Chelmno (Kulm). « Dembin »
 
-devient « Eichwalde », « Czarnowo » fait place à « Scharnau etc,
+devient « Eichwalde », « Czarnowo » fait place à « Scharnau », etc.
 
-6) Ainsi « Sokolniki » devient « Falkenau ».
+(5) Ainsi « Sokolniki » devient « Falkenau ».
 
 [p. 252] « Friedrichshuld », « Bismarcksfeld ». Il y a là une
 
@@ -1065,8 +1062,8 @@ Bochum, (4) mais aussi dans les provinces orien- (1
 Arrêts: Volume XXXII, pages 396 et suivantes.;
 
 (G) Voyez l'article de Blümke dans la Deutsche Zeitung des 24 et
-25 décembre 1897, et Zorn: Verwaltungsarchie. Volume Heft
-Voyez Külnische Zeitung du 13 février 1902.:
+25 décembre 1897, et Zorn: Verwaltungsarchiv. Volume Heft
+Voyez Kölnische Zeitung du 13 février 1902.:
 
 44 de la résistance du peuple polonais
 4 [p. 256] taies: d'où nouvelles protestations des députés polonais
@@ -1087,8 +1084,7 @@ désirerait que l'on pût dissoudre les sociétés dont les
 débats auraient lieu en polonais.
 (5) Il paraît en tout cas probable que le droit de réunion
 recevra sous peu une grave atteinte et qu'une des plus Ne
-(1) Voyez l'article de L. Trampe: Das Urteil des Oberverwal-:
-tungsgerichts vom 20 März 1903, dans Ostmark, IX, 9. Conférez la
+(1) Voyez l'article de L. Trampe: Das Urteil des Oberverwaltungsgerichts vom 20 März 1903, dans Ostmark, IX, 9. Conférez la
 conférence de Wagner sur le droit de réunion: supplément de
 4 (2) Paalzow: Ouvrage cité, et Hubrich: Die Sprachenfreiheit
 il (3) Voyez le vœu exprimé par le comité général de l'Ostmarkenverein dans sa séance plénière du 29 octobre 1905. (Ostmark,
@@ -1591,7 +1587,7 @@ Or, dans la déclaration de principes, les délégués de- à
 
 Une brochure de propagande du parti est intitulée: Le socialiste peut-il aussi être catholique? La réponse est naturellement
 
-affirmative. Voyez la traduction de cette plaquette dans Die Polen cut
+affirmative. Voyez la traduction de cette plaquette dans Die Polen im
 rheinisch-westfälischen Steinkohlenbezirke, pages 155-162.
 À 6) Le parti « Social-Démocrate » polonais, bien que favorable à
 lautonomie nationale, donne une importance plus grande aux
@@ -1804,11 +1800,11 @@ Et que des douleurs terribles nous oppressent,
 Nous crions, irréductibles, sous le poids de nos chaînes:
 Seigneur, que votre Règne vienne. »
 ni (1) Le premier juin 1900, paraît à Krotoschin une nouvelle feuille,
-le Chorongiew (drapeau); un mois après naît à Wongrowitz le:
-a Palucsanin. En 1902, paraît en Silésie le Gornoslonzak. A Danzig, il
+le Chorongiew (drapeau); un mois après naît à Wongrowitz le
+Paluczanin. En 1902, paraît en Silésie le Gornoslonzak. A Danzig, il
 1 il a pas moins de trois journaux polonais: Gazeta Gdanska,
 En 1906, se fonde à Brème la Bremia, qui s'adresse spécialement
-1% Ne pas oublier que certains journaux galiciens, spécialement le
+aux émigrants polonais. Ne pas oublier que certains journaux galiciens, spécialement le
 Lech, sont très lus en Prusse.
 
 [p. 280] Pour l'océan de nos malheurs donnez-nous une goutte de consolation.
@@ -1846,11 +1842,10 @@ Stuhm, qui sont en Prusse Occidentale. Celui de Kulm
 l'archevêque de Posen. Son autorité s'étend sur la plus
 grande partie de la Prusse Occidentale, maïs aussi sur de
 À le cercle rural de Bromberg (Posnanie), sur trois cercles
-poméraniens (Lauenburg, Bütow et Rummelsburg), ne
-enfin sur le diaconat de Pomésanie (cercles de Neïden- à
-burg et d'Osterode), en Prusse Orientale.
-L'archevêque de Posen-Gnesen est le chef ecclésiasde la résistance du peuple polonais "4
-[p. 282] tique de la Posnanie (moins le cercle rural de Bromberg),
+poméraniens (Lauenburg, Bütow et Rummelsburg),
+enfin sur le diaconat de Pomésanie (cercles de Neidenburg et d'Osterode), en Prusse Orientale.
+L'archevêque de Posen-Gnesen est le chef [p. 282] ecclésias-
+tique de la Posnanie (moins le cercle rural de Bromberg),
 
 du cercle de Deutsch-Krone et d'une partie de celui de
 Thorn, en Prusse Occidentale, enfin de deux cercles
@@ -1874,7 +1869,7 @@ droit au titre de « primat de Pologne », (4) les paysans
 polonais le considèrent en quelque sorte comme le
 
 représentant officiel de la nation. (5) Stablewski, le dernier archevêque, avait évidemment une position délicate, souvent difficile. Il cherchait à tenir la balance
-(1) Moins l'archi-presbytériat de Katscher, qui dépend de larchevêque d'Olmütz, et le décanat de Neurode, qui fait partie de
+(1) Moins l'archi-presbytériat de Katscher, qui dépend de l'archevêque d'Olmütz, et le décanat de Neurode, qui fait partie de
 
 l''archevêché de Prague.
 
@@ -1886,9 +1881,9 @@ la mélodie était celle d'un chant national polonais. (Voyez Gazeta
 absolument d'autorité sur son clergé.
 
 (4) En 1805, ce titre passa à l'archevêché de Varsovie. L'archevêque
-de Posen-Gnesen reçut en échange le titre honorifique de Legatus
+de Posen-Gnesen reçut en échange le titre honorifique de legatus
 
-: 6) Lors de son passage à Grätz, en 1896, l'archevêque put lire
+natus. (5) Lors de son passage à Grätz, en 1896, l'archevêque put lire
 
 une inscription de bienvenue portant ces mots: « Salut au primat ».
 
@@ -1906,7 +1901,7 @@ parti et de désavouer un candidat germanophile. (3)
 Il est peu probable que, d'une manière générale, le
 gouvernement consente à laisser occuper de nouveau
 le siège archiépiscopal par un Polonais. La nomination de l'archevêque est réglée par le Breve quod de
-Jfidelium. Les chapitres de Posen et de Gnesen proposent une liste de candidats au gouvernement, mais
+fidelium. Les chapitres de Posen et de Gnesen proposent une liste de candidats au gouvernement, mais
 le consentement du roi est réservé. (4) Les deux chapitres ont eu jusqu'ici une majorité polonaise. Mais
 rien ne dit qu'il en sera toujours ainsi. Les 14 chanoines
 (8 pour Posen et 6 pour Gnesen) sont nommés d'une
@@ -1916,7 +1911,7 @@ pendant les autres mois. (5) Il n'y,a donc pas impossibilité, si les circonstan
 gouvernement s'assure d'une majorité allemande. (6)
 (2) Voyez la lettre que lui adressa l'empereur en janvier 1906.
 (Temps du 8 janvier 1906)
-! (4) Voyez Zorn: Xirchenrecht, page 311. il
+! (4) Voyez Zorn: Kirchenrecht, page 311. il
 
 [p. 284] Même pour la nomination des simples prêtres, l'État?
 n'est pas complètement désarmé. Les lois du 11 mai
@@ -1937,7 +1932,7 @@ de toute catégorie sont considérés comme devant être
 des agents directs de germanisation. La neutralité,
 qu'on leur demandait jadis, n'est plus de mise. Ce:
 qu'on attend de leur obéissance, une circulaire minis-
-: térielle l'indique clairement: -
+: térielle l'indique clairement:
 Il incombe aux fonctionnaires de fortifier par leur exemple
 l'esprit patriotique et de seconder les efforts de la population allemande dans ce sens. (2)
 Ce qui veut dire: ne pas parler polonais; entrer, si
@@ -1946,7 +1941,7 @@ possible, dans l''Ostmarkenverein, et surtout ne pas
 frapper ceux de ses agents qui ne lui semblent pas
 assez conscients de leur mission politique. Nous voyons
 A (1) Sur la politique administrative, voyez surtout Herr: Ouvrage
-cité, et Massow: Ouvrage cité, chapitre xn.
+cité, et Massow: Ouvrage cité, chapitre xii.
 (2) Voyez la circulaire dans Deutscher Reichsanzeiger du 12 avril
 
 [p. 285] un employé de chemin de fer congédié, parce qu'il a
@@ -1990,20 +1985,19 @@ Strasburg, Schwetz,
 Konitz, Flatow et Schlochau; (x) en Posnanie, ceux de
 Hohensalza) et Wongrowitz. De plus, il faudrait créer
 de nouveaux districts de police, ce qui a déjà été fait?
-en 1901 dans les cercles de Neutomischel et Schmie-
+en 1901 dans les cercles de Neutomischel et Schmiegel. (2)
 Dans la vie communale, les Polonais ne peuvent
 
 exercer qu'une minime influence, car l'administration
 locale est soumise à des restrictions telles, qu'en réalité
-les libertés communales sont un leurre. (3) Le droit ji.
-à (1) Dans ces deux derniers cercles, les Polonais sont en minorité
-(26 ojo et 13 o/o), mais ces circonscriptions sont excessivement
+les libertés communales sont un leurre. (3) Le droit (1) Dans ces deux derniers cercles, les Polonais sont en minorité
+(26 o/o et 13 o/o), mais ces circonscriptions sont excessivement
 grandes (152.629 et 213.660 hectares), ce qui complique la tâche du À
-Voyez Amisblatt der Regierung Posen, 1901, pages 324 et
+Voyez Amtsblatt der Regierung in Posen, 1901, pages 324 et
 suivantes.
 (3) A consulter sur l'administration locale: Flandin: Institutions
 politiques de l'Europe contemporaine. Allemagne, pages 196-209 (très
-insuffisant). — Oscar Pyfferven: L'électorat politique et [p. 287] adminisadministratif prussien est extrêmement compliqué: il ne
+insuffisant). — Oscar Pyfferven: L'électorat politique et [p. 287] administratif prussien est extrêmement compliqué: il ne
 varie pas seulement de province à province, mais encore;
 ; souvent de commune à commune. (1) D'une manière
 générale, les citoyens fortunés sont favorisés au détriment des pauvres, ce qui restreint considérablement les
@@ -2081,7 +2075,7 @@ A notre avis, cet article n'ajouterait pas grand chose
 à une législation hypocrite, qui donne déjà à l'État tous
 les droits.
 Le gouvernement a pris soin d'avoir dans sa main
-les assemblées de cercle Kreïstage et les Comités
+les assemblées de cercle (« Kreistage ») et les Comités
 permanents Kreisausschuss qui en émanent. La
 Posnanie a été exclue de la plupart des dispositions de
 la Kreisordnung » de 1872 et de la « Provinzialordnung » de 1875. (1) La loi du 19 mai 1889 a encore renforcé l'autorité de l'État, en permettant au gouverneur
@@ -2093,7 +2087,7 @@ Les assemblées de cercle de la Posnanie sont composées des possesseurs de terr
 communes rurales. Les « Rittergutsbesitzer » ont chacun
 une voix, alors que les villes et les campagnes nomment
 des délégués. Cette représentation donne naturellement
-(tr) La Posnanie est encore régie par la « Kreisordnung » du
+(1) La Posnanie est encore régie par la « Kreisordnung » du
 20 mai 1828 et la « Provinzialordnung du 27 mars
 
 4 de la résistance du peuple polonais
@@ -2124,13 +2118,13 @@ En résumé, la situation est telle, que dans la vie poli-
 (1) Voyez Berichte des Abgeordneten-Hauses, 1889. Volume
 À page 660, cité par Herr: page 23..
 (2) Dans les anciennes provinces, le gouvernement s'est réservé
-le droit de dissolution par Particle 179 de la « Kreisordnung » du
+le droit de dissolution par l'article 179 de la « Kreisordnung » du
 décembre 1872.
 
 14 [p. 291] tique provinciale et locale, les Polonais n'ont rien à
 espérer d'un self-government de façade.
-Au Landtag prussien, leur rôle est un peu plus consiD
-dérable.
+Au Landtag prussien, leur rôle est un peu plus considérable.
+(1)
 Malgré le système détestable du suffrage, (2) le nombre
 des députés polonais oscille entre 14 (en 1898) et
 (1879). Maïs il est évident que contre la majorité gouvernementale, leur, influence est à peu près nulle. Ils:
@@ -2152,7 +2146,7 @@ polonais est gêné par le règlement intérieur du Reichstag. Pour qu'il y ait 
 qu'au moins cinquante membres le réclament. Or, les
 ! y a quelques Polonais à la Chambre des Seigneurs: un
 ( Radziwill, un Sulkowski, les comtes Kwilecki et de Koscielski.:
-Mais il va sans dire qu'ils ne peuvent y jouer aucun rôle marKe: quant.! à (Li
+Mais il va sans dire qu'ils ne peuvent y jouer aucun rôle marquant. (2)
 Système censitaire à trois classes. Élection à deux degrés.
 Vote public.
 
@@ -2209,8 +2203,7 @@ ont manifesté en votant pour des candidats anti- 4)
 4 allemands. (8) En Westphalie et dans le bassin rhénan,
 la manifestation électorale fut grandiose et ne laissa
 pas d'inquiéter les Prussiens. Les candidats polonais
-( Ce sont les circonscriptions de Stuhm-Marienwerder, Rosen-
-è (2) Wirsitz-Schubin; actuellement représentée par un Polonais.
+( Ce sont les circonscriptions de Stuhm-Marienwerder, Rosenberg-Löbau, Graudenz-Strasburg, Schwetz, Thorn-Kulm-Briessen. (2) Wirsitz-Schubin; actuellement représentée par un Polonais.
 À ment représentée par un Polonais).
 voix).
 de (5) Schlochau-Flatow (5.617 voix polonaises en 1903).
@@ -2292,8 +2285,7 @@ coadjuteur du prélat défunt. Qui sera le successeur de
 Stablewski? Nous avons déjà expliqué l'importance de
 cette question pour la cause polonaise. IL est certain
 que le gouvernement prussien désirerait voir un Allemand occuper le siège archiépiscopal. Il aurait songé,
-dit-on, à l'évêque de Kulm, dont les tendances germa- tr:
-, nisatrices sont connues. Mais les chanoines de Posen-;
+dit-on, à l'évêque de Kulm, dont les tendances germanisatrices sont connues. Mais les chanoines de Posen-;
 Gnesen ne se le laisseront certainement pas imposer
 ) facilement. Peut-être, grâce à la politique du Saint-Siège,
 si favorable à la Prusse, trouvera-t-on un de ces compromis dont Rome a le secret. Moyennant l'abandon de
@@ -2392,8 +2384,7 @@ prononcer catégoriquement.
 Polonais. Par contre, l'archevêque de Léopol a défendu la cause
 polonaise dans un rapport au cardinal Merry del Val. En janvier,
 la Correspondance politique de Vienne, ordinairement bien informée, annonça que le Pape ne désavouerait pas le clergé posnanien.
-Mais, d'après le Temps (premier février 1907), monseigneur Li- “3
-4 kowski, administrateur provisoire du diocèse de Posen, aurait
+Mais, d'après le Temps (premier février 1907), monseigneur Likowski, administrateur provisoire du diocèse de Posen, aurait
 
 informé les'curés que le Pape désirait la fin de la grève scolaire.
 
@@ -2413,10 +2404,10 @@ Silésie (Oppeln, Pless et Lublinitz) et une en Prusse
 Occidentale (Schwetz). A Thorn-Kulm, le candidat
 national-libéral n'a été élu contre le Polonais que par
 onze voix de majorité.
-Dans la circonscription silésienne de Gross-Strehlitznommé que grâce à l'appoint des voix conservatrices. (2)
+Dans la circonscription silésienne de Gross-Strehlitz-Kosel, il y a eu ballottage, et le candidat du Centre n'a été nommé que grâce à l'appoint des voix conservatrices. (2)
 .(1) Rappelons qu'en 1873, Stablewski, alors chargé de l'instruction religieuse au gymnase de Schrimm, préféra abandonner ses
 fonctions plutôt que de donner son enseignement en allemand.
-(Voyez Achter Jahresbericht des Küniglischen Gymnasiums
+(Voyez Achter Jahresbericht des Königlischen Gymnasiums zu Schrimm)
 (2) Il y a eu ballottage, en outre, dans les circonscriptions de
 Graudenz, Schlochau et Gleiwitz.
 
@@ -2429,10 +2420,9 @@ industriels rhéno-westphaliens, les Polonais ont réuni
 au premier tour plus de vingt-six mille voix. (1)
 , C'est ainsi que la population slave de l'Empire allemand a manifesté une fois de plus sa volonté de ne pas
 se laisser dénationaliser.
-(r) D'après la Xôlnische Zeitung, elles se décomposent ainsi:
-Düsseldorf..."
-sue Ni ON Fes
-À (2) Pour compléter la bibliographie du sujet, nous attirons l'attention sur les publications suivantes, parues dans le courant de
+(r) D'après la Kölnische Zeitung, elles se décomposent ainsi:
+Düsseldorf........
+268 Essen........ 2.540 Duisburg-Mühlheim-Ruhrort........ 5.455 Bochum-Gelsenkirchen........ 8.683 Dortmund-Hörde........ 5.087 Recklinghausen ........ 4.495 (2) Pour compléter la bibliographie du sujet, nous attirons l'attention sur les publications suivantes, parues dans le courant de
 l'année 1906 :
 Untergange des polnischen Reiches. 1906, Berlin. Vossische Buch-
 Schiele: Briefe über Landflucht und Polenfrage. Berlin, 1906.

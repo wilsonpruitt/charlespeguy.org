@@ -73,8 +73,8 @@ SIMPLICIANE, licteur.
 UNE SENTINELLE.
 PREMIER SOLDAT.
 DEUXIÈME SOLDAT.
-TROISIÈME SOLDAT, ;
-UN viIL ESCLAVE.
+TROISIÈME SOLDAT.
+UN VIEIL ESCLAVE.
 Un CENTURION (romain).
 Un Décurion (gladiateur).
 VALERIA
@@ -141,8 +141,8 @@ UN ANCIEN GLADIATEUR, UN ANCIEN LÉGIONNAIRE, UN
 SOYEUR, UN MENDIANT, attablés dans la grande salle,
 27 négresse, vaquant à la cuisine et au service.
 Holà! sorcière maudite, et ton boudin? de quelle
-_carne le fabriques-tu? Les jeux seront finis avant
-biique tu ne le serves?
+carne le fabriques-tu? Les jeux seront finis avant
+que tu ne le serves?
 
 LE MENDIANT
 
@@ -190,7 +190,7 @@ de Capoue, de Naples et de Rome. J'ai laissé partout des lambeaux de ma chair; 
 dessus. Mais j'ai parié cent sesterces avec Trebonius que Spartacus et ses hommes seraient vainqueurs des Samnites. Et quand j'engage mon
 argent, je ne peux plus regarder le combat. J'ai trop
 d'émotion. :
-Qui ça, Spartacus? le déserteur Thrace? Ilaeu …
+Qui ça, Spartacus? le déserteur Thrace? Il a eu
 trop de chance, déjà, qu'on ne l'exécutât pas sur le
 front de sa cohorte, quand on l'a repris. Un déserteur! C'est là-dessus que tu places tes économies ?
 Pardon! déserteur.…. Il avait combattu comme un
@@ -273,14 +273,14 @@ la litière, quand Sylla s'est tourné vers le consulaire
 
 [p. 11] Cornelius Dolabella et lui a dit: « Tu crois peut-être que cette plèbe m'applaudit? Non, mon cher,
 elle applaudit mes cuisiniers, qui l'ont gavée de,
-viandes et de vin... Tourbe servile! a-til ajouté,
+viandes et de vin... Tourbe servile! a-t-il ajouté,
 j'ai eu beau refuser la tyrannie, tu sauras bien trou-
 Et les autres, qu'est-ce qu'ils ont répondu? les
 consulaires, les sénateurs, les Pères du Peuple!
 PRIE
 À Se Les sénateurs, rien. Mais Lucius Sergius Catilina
 l'a regardé dans les yeux en murmurant: « Un
-tyran, les lâches le souffriront, les braves le suppri-
+tyran, les lâches le souffriront, les braves le supprimeront. »
 Sylla s'est contenté de hausser les épaules.
 LE MENDIANT
 Il a peut-être bien fait. Avec un lascar tel que
@@ -307,7 +307,7 @@ d'avance.
 [p. 14] DEUXIÈME CITOYEN
 
 Non pas. Nous avons tous baissé le pouce avec
-ensemble. Croiriez-vous que ce coquin a saisi uimême Fépée de son adversaire à deux mains, et se,
+ensemble. Croiriez-vous que ce coquin a saisi lui-même l'épée de son adversaire à deux mains, et se,
 l'est enfoncée dans la poitrine en hurlant: « Romains, peuple de bourreaux, soyez maudits!
 PREMIER CITOYEN »
 Oui; c'était un Espagnol; sa voix stridente a
@@ -326,7 +326,7 @@ fait tuer sur le champ de bataille où nous les avons »
 [p. 15] pris, ils ne seraient pas obligés de se faire tuer dans
 le cirque.
 “8 Mais la grande bataille? les quarante Thraces
-comire les quarante Samnites?
+contre les quarante Samnites?
 ‘ME PREMIER CITOYEN
 Elle est commencée. Seulement, nous n'avons rien parié... Les Samnites sont meilleurs; mais Spartacus est avec les Thraces; alors.
 - Ils sont aux prises?.. Oh! je veux voir la fin.
@@ -392,9 +392,9 @@ massif. Mais il a le cuir d'un cochon malade.
 LE MENDIANT A
 a la gale.
 
-[p. 19] ACTE PREMIER Se
+[p. 19] LE GLADIATEUR Il
 
-Ila la teigne. ESS
+a la teigne. ESS
 
 C'est le sang de ses victimes qui suinte par tous
 les pores de sa peau.
@@ -541,7 +541,7 @@ Et les Germains? LA
 
 Les Germains attendent le signal.
 AMIE
-Mais Catilina.… Catilina!.. Marcherat-il avec a
+Mais Catilina... Catilina!... Marchera-t-il avec a
 nous?
 Un patricien, contre Rome, avec des esclaves!
 Il avait juré.
@@ -609,8 +609,7 @@ Comme Tiberius et Caius Gracchus, comme tous
 les tribuns dévoués au peuple.
 CATILINA
 Tous abattus pour la même cause, et par les
-?. Il a du toupet, le seigneur Catilina. Livius Drusus
-… disait aux sénateurs, dans les Comices: « Vous
+?. Il a du toupet, le seigneur Catilina. Livius Drusus disait aux sénateurs, dans les Comices: « Vous
 avez Ôté au peuple tout ce qu'on pouvait lui ôter;
 vous ne lui avez laissé que l'air et la lumière: et
 c'est parce que vous n'avez pas encore trouvé le
@@ -694,7 +693,7 @@ vous assommer!
 [p. 36] de Spartacus
 Nous assommer, toi, pourri!
 Il se jette sur Catilina. Mais il est ivre mort. 2 PARTS
-SE Catilina labat d'un coup de poing; puis il saisit, de la.
+SE Catilina l'abat d'un coup de poing; puis il saisit, de la.
 main gauche, le mendiant à la gorge, et le jette à terre.
 De la main droite, il tire un glaive court et large, et se
 rue, en frappant du pommeau sur les crânes.
@@ -715,7 +714,7 @@ Quelques pas en arrière de Catilina, Spartacus et Artorix se
 sont avancés dans la salle commune.
 Des ivrognes assommés, les uns demeurent immobiles; es
 3 d'autres se relèvent et s'en vont, appuyés le long des
-ets' y endorment.
+murs; d'autres se cramponnent aux escabeaux, aux tables, et s'y endorment.
 Artorix est déjà sur le seuil.
 Spartacus va le suivre, quand il aperçoit — dans le coin de
 4 droite — Trebonius et Lutatia qui raniment une jeune
@@ -728,7 +727,7 @@ SPARTACUS, la regardant de plus près
 Quoi donc?
 
 [p. 38] pie La connais-tu?
-trs Euh... Quelquefois elle entre ici... Les gens l'appellent Rodopea, parce qu'elle a été achetée dans
+LUTATIA Euh... Quelquefois elle entre ici... Les gens l'appellent Rodopea, parce qu'elle a été achetée dans
 le dernier convoi de Thraces.
 SPARTACUS, écartant Trebonius et Lutatia, prend la jeune fille:
 Le dans ses bras, l''appuie sur un banc; il s'agenouille près d'elle
@@ -752,7 +751,7 @@ SPARTACUS, avec angoisse:
 
 Esclave... seulement?... dans ce bouge. FER
 Ils m'ont vendue à Velenius.
-a Vendue à cet immonde!... Tu es...
+SPARTACUS Vendue à cet immonde!... Tu es...
 MIRZA, tombant à genoux
 Frère, ils m'ont battue de verges.. ils m'ont déchirée de coups de fouet... ils m'ont brûlée au fer
 rouge….
@@ -853,8 +852,8 @@ grave.
 EUTIBIDE :
 De. Il est prouvé?!
 BESTIA
-Ulpianus lui-même, sa famille et ses clients l'at-
-É Le collège des Augures, convoqué d'urgence, s'est
+Ulpianus lui-même, sa famille et ses clients l'attestent.
+PISON Le collège des Augures, convoqué d'urgence, s'est
 réuni tout entier pour en délibérer. On attend
 l'oracle.
 
@@ -1069,8 +1068,8 @@ EUTIBIDE
 Vous gémissez, en effet, comme des esclaves au
 lieu d'agir comme des patriciens.
 PISON
-Pour parler au peuple, il nous aurait fallu Cicé-
-…. ron:etce pleutre se fait embaucher par le parti des
+Pour parler au peuple, il nous aurait fallu Cicéron:
+et ce pleutre se fait embaucher par le parti des
 plus forts.
 CETEGUS
 Pour agir, il nous faudrait une armée: où la
@@ -1286,7 +1285,7 @@ Nous en avons le droit...
 
 CATILINA ;
 
-Que crains-tu? Si nous associons nos eflorts aux
+Que crains-tu? Si nous associons nos efforts aux
 tiens, nous devons connaître ton apport. Si nous ne
 
 pouvons nous entendre, notre intérêt te garantit
@@ -1427,8 +1426,8 @@ Sans doute.
 
 [p. 74] CATILINA
 
-Nous adoucirons les lois; nous protégerons la vie;
-_de l'esclave contre les violences du maître.
+Nous adoucirons les lois; nous protégerons la vie
+de l'esclave contre les violences du maître.
 à Mais vous maintiendrez l'esclavage?.
 Les trois Romains se regardent avec stupeur.
 CATILINA
@@ -1490,8 +1489,7 @@ Insensé !
 CETEGUS
 
 [p. 77] prie Mon rêve sera fécond plus que vos calculs, parce
-qu'il porte en lui l'avenir... Adieu. LE
-4e CATILINA ES :
+qu'il porte en lui l'avenir... Adieu. CATILINA
 Adieu donc. Et que les dieux te sauvent s'ils le
 peuvent. BESTIA Si les dieux ne sont pas un mythe, que leur foudre t'écrase! Ils sortent à
 
@@ -1500,8 +1498,7 @@ Je n'ai qu'une politique: garder pure la cause
 que je sers. Sa pureté fait sa grandeur et sa force.
 Tant qu'elle sera pure, elle vivra. Elle est perdue,
 si jamais de basses compromissions la souillent. La
-défaite ou la victoire d'un jour ne sont rien; lhonRL
-16 neur sans tache: tout est là.
+défaite ou la victoire d'un jour ne sont rien; l'honneur sans tache: tout est là.
 EUTIBIDE
 Du moins, si tu les a repoussés... tu me gardes?
 Oublie-moi. J'ai dit.
@@ -1708,7 +1705,7 @@ chers amis: vous serez tous morts avant moi. Lui,
 d'abord!... Appelant. Crisogone!... Il ne verra pas
 mes funérailles, celui-là... Il n'a pas payé son
 amende avec de l'argent; il paiera son insolence )
-avec du sang... Crisogone!... Lesclave est incliné devant
+avec du sang... Crisogone!... L'esclave est incliné devant
 lui. Écoute-moi bien. Tu vas prendre les hommes et
 
 [p. 91] les chevaux qu'il te faudra. Tu connais l'édile de
@@ -1770,9 +1767,7 @@ SYLLA
 Euh!. L'œuvre est faite, et parfaite. Mais elle
 ne paraîtra qu'après moi.
 
-[p. 94] PONZANIUS
-
-ï Faut-il que tu nous prives, nous, tes dévoués, de
+[p. 94] PONZANIUS Faut-il que tu nous prives, nous, tes dévoués, de
 la plus forte jouissance que nous pussions attendre
 de la vie !
 SYLLA
@@ -1886,10 +1881,10 @@ sur les convives.
 entre eux, s'avance, — À. ART
 Au tiers de la scène, elle regarde Spartacus, puis Sylla
 La surprise, la colère, le vin, achèvent d'abrutir Sylla.
-[p. 100] Eh à aute,
+[p. 100] VALERIA
 
 Quoi! mon auguste époux donne des festins où je
-ne suis pas conviée?.. Les chants etles rires. ou
+ne suis pas conviée?.. Les chants et les rires... ou
 les hoquets..…. pénètrent jusqu'au fond de ma retraite. Ce n'est pas, cependant, que mon sexe soit;
 banni de vos fêtes. Mais la fille de Valerius Messala,
 la sœur de Quintus Hortensius, n'est pas digne de
@@ -2053,7 +2048,7 @@ Allons donc! Ton orgueil, je t'en avertis,
 va fondre sous mes paroles comme la neige aux rayons
 du soleil. Je sais par quel défaut de ta cuirasse
 pénétrer jusqu'à ton cœur... Avant de sauver ton
-ami, jai délivré ta sœur.
+ami, j'ai délivré ta sœur.
 Mirza! mon enfant! Qui t'a dit. à
 
 [p. 109] Tu l'as retrouvée mourante, esclave d'un infâme.
@@ -2771,7 +2766,7 @@ Me proposer ?
 D'abord, de fixer la rançon des quatre mille prisonniers que tu retiens dans ton camp... Quelle
 somme exiges-tu?
 Quelle somme? dix mille armures: boucliers,
-casques, cuirasses, épées, sortant de vos arse-
+casques, cuirasses, épées, sortant de vos arsenaux.
 Je t'offre de l'argent, pas des armes.
 
 [p. 149] ACTE QUATRIÈME
@@ -2796,10 +2791,10 @@ seront pendus.
 [p. 150] CRASSUS
 
 Pendus!.. La fleur de nos chevaliers:
-Quand je dis pendus. ce sera peut-être crucifés,
+Quand je dis pendus. ce sera peut-être crucifiés,
 comme vous crucifiez les nôtres... A moins que nous
 ne les fassions s'égorger entre eux, sous les piques
-rougies au feu des lorarü, comme vous nous faisiez
+rougies au feu des lorarii, comme vous nous faisiez
 nous entr'égorger au Cirque. Eh! c'est bien à votre
 tour de nous réjouir par votre mort... à
 Vous osez bien. C'est tout?
@@ -2818,7 +2813,7 @@ Quoi donc?.… Tu es jeune. Devant toi s'ouvrent
 de longues années de gloire, de bonheur... Tu as
 bien servi dans nos légions comme soldat et comme
 décurion... Tu y rentrerais comme questeur de
-l'armée d'Espagne... Ou si tu préfères une préfec-
+l'armée d'Espagne... Ou si tu préfères une préfecture en Afrique...
 Et les esclaves de l'Italie? du monde entier?
 CRASSUS :
 Ils resteront esclaves, naturellement.
@@ -2885,8 +2880,7 @@ surviennent.
 Ne tremble pas. Tu diras de ma part au Sénat;
 qu'il dépasse en abjection son peuple de bandits. Et tu lui transmettras ma décision pour les
 prisonniers: avant la fin de la deuxième semaine,
-dix mille armures ou quatre mille pendus... Recon.
-duisez-le.
+dix mille armures ou quatre mille pendus... Reconduisez-le.
 L'officier bande les yeux à Crassus et l'emmène.
 
 [p. 155] SPARTACUS — OCNOMAO — ARTORIX — CRISSUS
@@ -3112,8 +3106,7 @@ LE VIEILLARD
 Je pars.
 EUTIBIDE
 
-Le jour qui vient verra tomber ici-même l'invin
-cible Spartacus.
+Le jour qui vient verra tomber ici-même l'invincible Spartacus.
 
 [p. 167] ACTE QUATRIÈME
 
@@ -3174,7 +3167,7 @@ ACTE CINQUIÈME
 Le voilà, le bandit.
 Les soldats marchent vers Valeria, qui recule jusqu'auprès du corps de Spartacus.
 VALERIA, au centurion
-Sulpicius, porteras-tu la main sur Valeria Mesni) sala 7...
+Sulpicius, porteras-tu la main sur Valeria Messala?...
 LE CENTURION, écartant de la main les soldats
 La veuve de Sylla!
 VALERIA

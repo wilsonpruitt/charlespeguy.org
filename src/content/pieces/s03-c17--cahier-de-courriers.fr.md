@@ -208,7 +208,7 @@ un entassement stupide d'œuvres d'art, appréciées
 d'autant plus qu'elles coûtent plus cher, sert à exprimer
 l'insultante fortune de leur possesseur, non à satisfaire
 l'instinct naturel du beau; chez les demi-pauvres, de
-misérables bibelots s'efforcent à dissimuler la demipauvreté dont on a honte. Le poids du luxe et du fauxluxe écrase l'essor de l'art. Toute la vie estenlaidiepar
+misérables bibelots s'efforcent à dissimuler la demipauvreté dont on a honte. Le poids du luxe et du fauxluxe écrase l'essor de l'art. Toute la vie est enlaidie par
 le préjugé commun, qui confond richesse et beauté, par
 la vanité vulgaire, qui transforme l'art en un moyen
 commode d'exprimer l'odieuse distinction des classes.
@@ -491,7 +491,7 @@ Au-dessus ou à côté de cet art populaire, il y a le
 grand art traditionnel classique, les peintures des
 Écoles de Tosa et de Kano. Plusieurs Japonais des
 hautes classes n'apprécient que cette forme de leur art.
-Je visitai un jour un ancien daimyo, le baron K., type
+Je visitai un jour un ancien daïmyo, le baron K., type
 curieux de grand seigneur de la période féodale: la révolution de 1868 a passé à côté de lui sans rien modifier
 en lui. Dans son salon japonais, tout simple, mais paré
 de quelques étranges et magnifiques œuvres d'art, dans
@@ -561,12 +561,12 @@ commerciaux de vente et d'achat, une sorte de brutalité choquante au tact des J
 d'intérêts, ils cherchent à faire l'occasion d'un échange
 d'amabilités. Pour un service rendu, pour l'achat d'un
 objet, nul ne se sent quitte avec l'argent qu'il donne: il
-doit y joindre un remerciment, un geste courtois, un
+doit y joindre un remercîment, un geste courtois, un
 sourire. Dans les hôtels japonais du type traditionnel,
 lhôtelier établit la note au plus juste prix; c'est au
 voyageur d'ajouter selon son bon plaisir un présent de
 thé plus ou moins considérable, c'est-à-dire une somme
-d'argent qui constituera le principal bénéfice de l'hôtelier; celui-ci, avec mille remerciments, répond au présent de thé par de petits cadeaux, des gâteaux, une
+d'argent qui constituera le principal bénéfice de l'hôtelier; celui-ci, avec mille remercîments, répond au présent de thé par de petits cadeaux, des gâteaux, une
 serviette à grands ramages, un éventail. Au lieu d'être
 simplement un rapport brutal d'achat et de vente, le
 paiement d'une note prend ainsi l'allure joyeuse d'une
@@ -707,8 +707,8 @@ même vie matérielle simple et embellie; c'est le même
 goût pour la nature, le,même sentiment artistique;
 c'est la même douceur de manières, la même cordialité; c'est la même espèce de moralité, simple [p. 27] embellissement de la nature: c'est la même nuance de joie, le
 même intérêt à la vie: « Nous prenons le plus vif plaisir
-à toute la vie du monde... Oh! que j'aime la terre, etles
-Saisons, et l'air! que j'aime la terre, et tout ce qui naît
+à toute la vie du monde... Oh! que j'aime la terre, et les
+saisons, et l'air! que j'aime la terre, et tout ce qui naît
 d'elle, et tout ce qui vit! Si je pouvais seulement dire
 ou montrer comme je l'aime! »
 
@@ -857,8 +857,7 @@ Polonais, originaire de Galicie. Je couchai dans un lit
 
 [p. 34] dont les draps n'avaient pas été changés depuis qu'un
 hôte de la veille y avait reposé.
-Le lendemain, je voulus faire le tour du lac de Goplo.
-. Le fils de mon hôte, garçon d'environ quatorze ans,
+Le lendemain, je voulus faire le tour du lac de Goplo. Le fils de mon hôte, garçon d'environ quatorze ans,
 s'offrit pour me servir de guide. Comme il parlait couramment le polonais, j'acceptai avec plaisir, et nous
 nous mîmes en route. Par un beau soleil de printemps,
 cette contrée plate ne manque pas de charme. et là,
@@ -969,7 +968,7 @@ la poussa assez rudement.
 
 Au bout de deux heures, nous étions arrivés à un
 grand casernement. On nous fit d'abord entrer dans
-une chambrée, où, faute de sièges, nous nous assimes
+une chambrée, où, faute de sièges, nous nous assîmes
 par terre. Les soldats s'empressèrent de nous entourer.
 
 Ils s''amusèrent bientôt à cracher sur un des paysans
@@ -1035,7 +1034,7 @@ français. On ne doit pas s'occuper de ces choses
 
 [p. 40] me dit-il sévèrement. J'ai toujours trouvé ce mot très.
 typique. Puis le bureaucrate tira victorieusement de
-. xmuon inépuisable portefeuille une carte de visite, qui
+mon inépuisable portefeuille une carte de visite, qui
 m'avait servi une fois pour un jeu de société et où se
 trouvaient gribouillées des questions et des réponses.
 sur n'importe quoi; par hasard je l'avais conservée.
@@ -1065,7 +1064,7 @@ de deux églises. Dès que le char s'arrêta, nous fûmes
 entourés d'une foule de Juifs sordides, dont plusieurs
 portaient une sorte de caftan noir et avaient des
 mèches de cheveux qui tombaient en tire-bouchons de
-‘chaque côté du front. Tout ce monde hurlaït, piaillaïit à
+‘chaque côté du front. Tout ce monde hurlait, piaillait à
 tort et à travers, nous accablant de questions ou
 criant: « Au cachot! au cachot! » Ces paroles charitables nous semblèrent très peu réconfortantes. Poussés
 par cette cohue et toujours accompagnés par nos soldats, nous entrâmes chez un fonctionnaire, dont j'ignore.
@@ -1080,8 +1079,8 @@ cellule; nous étions seuls, mais le local était tout aussi
 sale que le précédent. Une sorte de tréteau de bois
 servait de couche; une couverture grouillant de vermine
 complétait l'installation. C'est ainsi que nous passâmes
-la nuit, sans avoir mangé de toute la journée. Nous,
-dormimes cependant, car nous étions très fatigués.
+la nuit, sans avoir mangé de toute la journée. Nous
+dormîmes cependant, car nous étions très fatigués.
 
 Le lendemain, dès six heures, un char et deux soldats nous attendaient. Mon petit compagnon se trouvait mal. Heureusement qu'au moment où nous allions
 partir, un paysan arriva en courant et nous remit un
@@ -1345,7 +1344,7 @@ char avec un gardien pour une station, dont j'ai oublié
 le nom. De là, le chemin de fer nous mena à Alexandrowo, où il fallut encore courir chez un fonctionnaire
 à uniforme, pour faire signer des papiers. A la gare,
 des gendarmes et un inspecteur nous demandèrent trois
-fois notre passeport, que le gardien exhibaït avechumilité. S'il n'est pas facile d'entrer en Russie, il est encore
+fois notre passeport, que le gardien exhibait avec humilité. S'il n'est pas facile d'entrer en Russie, il est encore
 plus difficile d'en sortir. Enfin le train partit; nous
 arrivâmes dans la nuit à Thorn, en territoire prussien.
 Mon portefeuille et ma carte, qui avaient eu l'honneur d'être mis jusque sous les yeux du comte Schouwaloff, alors gouverneur à Varsovie, me furent rendus
@@ -1584,7 +1583,7 @@ toute la brutalité coutumière. Le détachement qui est
 en haut met pied à terre, charge ses fusils, et quelques
 soldats mettent en joue la foule sur la place. Pourquoi? Mais ce n'est encore rien. Un quatrième détachement va exécuter une charge au grand trot dans une
 
-rue avoisinante, et un cinquième se jance contre la foule
+rue avoisinante, et un cinquième se lance contre la foule
 massée sur un coin de la place, chargeant sur les trottoirs, frappant à coups de fouet même des femmes.
 J'assiste ainsi, jusqu'à quatre heures cinq, à trois
 charges consécutives contre une foule qui ne manifestait même pas par des cris.
@@ -1689,7 +1688,7 @@ de personnes de toute classe. Ils s'engagèrent à faire
 respecter l'ordre, si on n'appelait plus de troupes, et
 surtout des troupes russes. Le gouverneur général a
 donné son consentement. — D'autre part, le conseil
-municipal ouvritune enquête sur les incidents, et décida
+municipal ouvrit une enquête sur les incidents, et décida
 d'envoyer une pétition à l'empereur, pour se plaindre
 de l'attitude de la police, du maître de police et du
 gouverneur, qui n'avait pas même observé les prescriptions édictées par le Code pénal en matière de
@@ -1742,8 +1741,8 @@ ennemis, aussi bien ceux du dedans que ceux du
 dehors.
 
 Quant aux personnages responsables, par leur incapacité, des événements, l'empereur, à l'occasion des
-fêtes de Pâques, les a récompensés: Kaïgorodoff a reçu
-une tabatière ornée de diamants (6.000 francs), Carlstedt a été nommé colonel, et Kaïtokangas a reçu une
+fêtes de Pâques, les a récompensés: Kaigorodoff a reçu
+une tabatière ornée de diamants (6.000 francs), Carlstedt a été nommé colonel, et Kaitokangas a reçu une
 bague ornée d'un diamant (800 francs).
 
 à RAT
@@ -1814,7 +1813,7 @@ Je crois, monsieur le ministre, en vous informant
 de ces incidents et en vous demandant d'en tirer
 les conséquences qu'ils comportent, rendre service
 à mes compatriotes. Alors qu'un Roumain jouit de
-toute liberté en France, un Français, mesemble-t-il,
+toute liberté en France, un Français, me semble-t-il,
 doit à son tour jouir de toute liberté en Roumanie.
 
 Veuillez agréer, etc.

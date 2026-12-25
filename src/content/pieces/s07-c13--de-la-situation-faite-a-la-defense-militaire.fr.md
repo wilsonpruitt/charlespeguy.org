@@ -100,20 +100,19 @@ n'a point cessé de nous menacer.
 Jentends dire quelquefois, — et l'on me dit que c'est
 des langages de Jaurès, — aux jeudis des cahiers
 me j'entends dire, — mais on sait de reste que les
-dis des cahiers n'exercent aucune autorité de com
-andement ni d'entraînement sur la marche de cette;
-titution, — que les affaires du Maroc sont des affaires
+dis des cahiers n'exercent aucune autorité de commandement ni d'entraînement sur la marche de cette
+institution, — que les affaires du Maroc sont des affaires
 ancières. C'est ce que l'on nomme aujourd'hui un peu
 mmodément le matérialisme de l'histoire.
 l'on veut dire qu'il y a des affaires financières dans
 affaires du Maroc, cela est possible, cela est proble, cela est même sûr. Cela était sûr et acquis a
-iori, car il y a partout, aujourd'hui, des affaires finanes. Mais quand on a dit cela, on n'a rien dit, justent parce qu'il y a partout, aujourd'hui, des affaires
+priori, car il y a partout, aujourd'hui, des affaires financières. Mais quand on a dit cela, on n'a rien dit, justement parce qu'il y a partout, aujourd'hui, des affaires
 Justement pour cela cette proposition n'apporte plus,
 jourd'hui, aucun caractère discriminant. Et s'imaginer
-jourd'hui qu'on a vidé une histoire de son contenu
+aujourd'hui qu'on a vidé une histoire de son contenu
 humanité parce qu'on a dit qu'il y a dans cette histoire
-affaires financières, c'est commettre un des intellecalismes les plus marqués de tous ceux qui aujourd'hui
-asitent le vieux socialisme révolutionnaire.
+affaires financières, c'est commettre un des intellectualismes les plus marqués de tous ceux qui aujourd'hui
+parasitent le vieux socialisme révolutionnaire.
 Je vais plus loin: les financiers, qui sont eux-mêmes:
 parasites, ne peuvent vivre qu'à la condition de
 
@@ -142,7 +141,7 @@ détestable démagogie hervéiste. Sous l'invocation de.
 Louis de Gonzague nous avons résolu de conduire à son”
 plein achèvement cette septième série comme si de rien
 n'était.
-Les études que l'on va lire ont été publiées pour lan
+Les études que l'on va lire ont été publiées pour la
 première fois dans l'Aurore, à peu près régulièrement
 deux ou trois fois par mois. Trop peu de personnes les
 avaient lues dans l'Aurore. Nous sommes particulière
@@ -513,8 +512,8 @@ un fort contingent d'artillerie à pied pour le service des
 pièces de place et de position; des pionniers, des soldats
 
 du train, etc.
-Il est probable qu'en cas de guerre ces troupes ne se:
-borneraïent pas à observer une attitude passive. Rien
+Il est probable qu'en cas de guerre ces troupes ne se
+borneraient pas à observer une attitude passive. Rien
 ne serait moins conforme aux principes en honneur
 dans l'armée allemande. Des entreprises contre notre
 frontière sont donc à prévoir, et il dépend beaucoup de
@@ -557,7 +556,7 @@ façon méthodique de procéder aux opérations de mobilisation. Le 11 juillet 1
 l'attitude menaçante de la France, avait invité son
 ministre de la guerre, von Roon, à lui proposer quelques
 mesures préparatoires en vue d'une mobilisation possible. Le ministre demanda de n'en rien faire. Il
-déconseiïlla même de donner aucun ordre au sujet de
+déconseilla même de donner aucun ordre au sujet de
 Saarlouis, petite place située très en l'air, à 7 kilomètres
 seulement de la frontière française, IL voulait que tout
 le mécanisme de la mobilisation se déclanchât à la fois
@@ -701,7 +700,7 @@ de cent à cent cinquante kilomètres avant d'atteindre « notre frontière, le 
 
 remplir une tâche relativement aisée: celle de concentrer sur son propre territoire, — en utilisant les ressources
 
-de son réseau ferré, — les forces nécessaires pour s'opposer à la marche de l'envahisseur. Ces forces trouveligne, le camp retranché de Maubeuge; plus en arrière,
+de son réseau ferré, — les forces nécessaires pour s'opposer à la marche de l'envahisseur. Ces forces trouveraient d'ailleurs d'excellents points d'appui: en première ligne, le camp retranché de Maubeuge; plus en arrière,
 les groupes fortifiés de La Fère, de Laon et de Reims.
 
 Je crois en avoir assez dit pour montrer que, même
@@ -749,7 +748,7 @@ Saint-Maurice, qui barrent les principales routes d'invasion venant de l'Italie.
 
 [p. 22] Le système militaire belge repose, au contraire, sur
 l'emploi combiné d'une armée permanente et de
-gique en principe, du moment qu'il s'agit d'un pays
+retranchements puissamment organisés: procédé logique en principe, du moment qu'il s'agit d'un pays
 généralement dépourvu de défenses naturelles.
 Le recrutement de l'armée belge est analogue à celui
 de l'ancienne armée française. Il est assuré en partie au
@@ -1050,7 +1049,7 @@ pour obtenir un résultat. L'œuvre de mort s'accomplit
 avec plus de lenteur, avec moins d'énergie.
 A l'époque du grand Frédéric, les forces en présence
 perdaient couramment 15, 20, 30 o/o de leur effectif; on
-a l'exemple de pertes prussiennes qui se sont élevéesàa
+a l'exemple de pertes prussiennes qui se sont élevées à 41
 0/0. Dans ce temps-là une bataille durait de quatre à
 six heures, rarement davantage.
 Les batailles napoléoniennes ne furent pas plus sanglantes, mais elles se terminaient moins vite parce que
@@ -1065,7 +1064,7 @@ alliées eurent 16 hommes, sur cent, hors de combat, les
 Français 22 à 23 sur cent, y compris beaucoup de prisonniers.
 En 1850-1871, les armes étaient déjà très perfectionnées, Français et Allemands possédaient des fusils à tir
 rapide. Cependant les pertes ne sont pas comparables à
-ce qu'elles étaient par le passé. Sans doute, à Wærth,
+ce qu'elles étaient par le passé. Sans doute, à Wœrth,
 les Français perdirent 30 0/0 de leurs soldats, en huit
 heures, mais près de la moitié des manquants sont des
 prisonniers non blessés; quant aux Allemands, ils laissent ce jour-là 11 0/0 des leurs sur le carreau. Mars-la-
@@ -1108,7 +1107,7 @@ et d'hommes dispersés). C'est là tout le dommage qu'ont
 pu produire l'entrain japonais et la ténacité russe
 opposés l'un à l'autre dans des combats d'une longueur
 de a Comment expliquer cette anomalie entre l'effet terrible des armes modernes et le résultat pratique obtenu ?
-FER Quand les fusils portaient efficacement à 2 ou 300mètres; quand les canons ne commençaient à cracher la
+FER Quand les fusils portaient efficacement à 2 ou 300 mètres; quand les canons ne commençaient à cracher la
 mitraille qu'à 4 ou mètres, les troupes marchaient
 à la bataille en lignes serrées ou en colonnes profondes.
 Les gens des premiers rangs voyaient distinctement
@@ -1166,7 +1165,7 @@ loin le contingent fourni par les grosses agglomérations urbaines telles que Pa
 
 Mais, en règle générale, et notamment en ce qui concerne l'infanterie, les jeunes gens domiciliés dans une
 
-subdivision de région sont affectés au régiment staFe tionné dans cette subdivision et lorsqu'il s'agit de fournir des soldats à plusieurs régiments, les commandants
+subdivision de région sont affectés au régiment stationné dans cette subdivision et lorsqu'il s'agit de fournir des soldats à plusieurs régiments, les commandants
 de recrutement ont ordre de grouper autant que possible les hommes de chaque canton et de chaque com- « 4 mune pour les envoyer au même corps.
 Quant aux jeunes soldats mariés ou aux veufs avec
 enfants, ils font de droit leur service militaire dans le
@@ -1200,8 +1199,7 @@ recrues d'une région de corps d'armée faire leur service
 militaire dans une autre région. Récemment encore, un
 homme appelé à servir trois ans ne devait être affecté
 
-[p. 38] en aucun cas au régiment stationné anus le eee à
-; de région où il habitait. On craignait que l'influence de
+[p. 38] en aucun cas au régiment stationné dans la subdivision de région où il habitait. On craignait que l'influence de
 
 sa famille, que le voisinage trop immédiat du pays, ne
 nuisit à son éducation militaire!
@@ -1216,7 +1214,7 @@ instruits comme jeunes soldats,
 La rapidité de la mobilisation exige, en effet, impérieusement, que les hommes de la réserve se rendent à
 la caserne, en cas de guerre, par le plus court chemin. « On est donc obligé de les affecter au régiment le plus
 voisin de leur domicile, c'est-à-dire à celui-là même où
-il était interdit de les envoyer pour accomplir leur serRON, vice actif.
+il était interdit de les envoyer pour accomplir leur service actif.
 N'est-il pas, au contraire, bien plus naturel que le
 soldat de la réserve revienne autant que possible dans
 la compagnie qui l'a instruit, auprès des chefs qu'il 1 naît et dont il est connu? N'y a-t-il pas là une garantie
@@ -2006,7 +2004,7 @@ bataillons seraient réservés pour garder les Balkans ou
 surveiller la Turquie. La majeure partie d'entre eux
 sont stationnés non pas dans leur pays d'origine, mais
 bien au cœur même de la monarchie: sur le territoire
-du 2° corps (Vienne), du 3 (Graiz), du 4° (Budapest).
+du 2° corps (Vienne), du 3e (Gratz), du 4° (Budapest).
 Le blâme du Grand État-Major retombe sur l'Autriche-
 Hongrie au moins autant que sur nous.
 Mais l'armée allemande elle-même est-elle pure de
@@ -2396,7 +2394,7 @@ dans des conditions vraiment peu ordinaires.
 Citerai-je cet officier inscrit au tableau d'avancement
 à quatre ans de grade de capitaine, et qui passera
 commandant sans avoir figuré un instant à la tête d'un
-escadron? L'allure de èarrière ne s'en trouvera d'ailleurs pas modifiée. N'est-ce pas de lui qu'un ministre
+escadron? L'allure de sa carrière ne s'en trouvera d'ailleurs pas modifiée. N'est-ce pas de lui qu'un ministre
 disait, il y a quelques années, parlant à un protecteur
 influent que M. Étienne connaît bien: « Le charger
 d'une nouvelle mission? Mais je n'en vois pas d'autre à
@@ -2657,8 +2655,7 @@ On à insinué maintes fois, dans le camp réactionnaire, que si le législateur
 [p. 86] officiers à partager pendant quelques mois l'existence
 de la troupe, c'est qu'il s'est plu à exercer sur eux;
 une puérile brimade, c'est qu'il a obéi à je ne sais
-quel sentiment de jalousie égalitaire, mesquin et ran-
-à Ce sont là de bien misérables chicanes. Comme s'il
+quel sentiment de jalousie égalitaire, mesquin et rancunier. Ce sont là de bien misérables chicanes. Comme s'il
 n'était pas nécessaire, indispensable, que celui qui
 assume la lourde responsabilité d'instruire et, le cas
 échéant, de mener au feu les défenseurs de notre indépendance nationale, sache par sa propre expérience ce
@@ -2693,7 +2690,7 @@ s'occuper avec compétence, n'aspirent qu'au jour où ils
 pourront s'évader dans quelque situation, — emploi.
 bureaucratique, mission, service personnel auprès d'un
 grand chef, — où leur bagage théorique plus ou moins
-bien digéré, leurs qualités d'hoïïme du monde ou leur
+bien digéré, leurs qualités d'homme du monde ou leur
 aptitude à l'intrigue leur permettront d'espérer un
 avenir plus brillant que celui qu'ils pourraient atteindre:
 en se consacrant, avec leurs camarades sortis du rang,

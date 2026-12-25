@@ -56,7 +56,7 @@ les maisons. L'emplacement occupé doit être étonnamment vaste; les distances 
 quelques visites d'arrivée, je circule pendant des
 heures entières, en une de ces légères voiturettes où le
 cocher indigène et le voyageur se trouvent assis dos à
-dos: d'où, — paraît-il, — leur nom de sado/—Des canaux,
+dos: d'où, — paraît-il, — leur nom de sado! — Des canaux,
 pleins d'une eau jaunâtre, traversent la ville de tous
 côtés, se coupant à angle droit: nous sommes ici en
 Hollande, en une Hollande tropicale.
@@ -121,7 +121,7 @@ le rijstafel (table de riz); c'est une sorte de carry
 beaucoup plus compliqué que celui des Anglais de
 l'Inde: du riz, assaisonné de sauces variées et fortement épicées, dans lequel on mélange les viandes et
 les légumes les plus divers, du bœuf, du veau, du
-buflle, de la volaille, du poisson, des œufs, un morceau
+buffle, de la volaille, du poisson, des œufs, un morceau
 d'omelette, une sorte de pâté de foie, des légumes de
 toute espèce, de la poudre de noix de coco... C'est un
 
@@ -282,7 +282,7 @@ murs de terre, superposées au-dessus les unes des
 
 [p. 11] autres; beaucoup sont inondées; dans la boue travaillent
 les paysans javanais: corps brun, chapeau conique en
-paille, petite veste, culotte retroussée jusqu'aux genoux. D'énormes buflles gris les aident, tirent patiemment la
+paille, petite veste, culotte retroussée jusqu'aux genoux. D'énormes buffles gris les aident, tirent patiemment la
 charrue. Souvent le train traverse de merveilleuses
 forêts, comme on n'en peut voir sans doute qu'ici ou à
 Ceylan. Des arbres immenses, couverts parfois de
@@ -450,7 +450,7 @@ des lianes.
 
 Au village, je suis content de retrouver mon kahar;
 il commence à faire très chaud, la course à cheval
-est fatigante. J'arrive à Garoet pour le ristafel. Lassé
+est fatigante. J'arrive à Garoet pour le rijstafel. Lassé
 par l'excursion, je jouis beaucoup de la sieste de
 laprès-midi, pendant qu'au dehors l'orage éclate, et
 que de véritables torrents tombent du ciel noir de
@@ -719,7 +719,7 @@ On m'a vivement conseillé de ne pas quitter Java sans
 visiter les régions volcaniques de l'extrême-est, sans
 faire l'ascension du Bromo. Il faut, pour cela, partir
 de Soerabaya, le principal port oriental de l'île, et d'abord
-gagner, en chemin de fer, Pasocroean.
+gagner, en chemin de fer, Pasoeroean.
 
 A la gare de Pasoeroean, beaucoup de voyageurs
 appartenant à toutes les races qui se mêlent à Java: des
@@ -772,7 +772,7 @@ partage avec mon cocher. La vie indigène est ici,
 comparée à la vie européenne, d'un extrême bon
 marché.
 
-Ma voiture s'arrête à Poespo. C'est l'heure du rijstaJfel. Un gros aubergiste européen s'avance vers moi:
+Ma voiture s'arrête à Poespo. C'est l'heure du rijstafel. Un gros aubergiste européen s'avance vers moi:
 en anglais, je lui demande de me servir à déjeuner; il
 me répond en français, s'excusant d'ignorer l'anglais.
 C'est un Suisse allemand, venu à Java comme soldat de
@@ -1137,7 +1137,7 @@ la générosité, du moins l'intelligence pratique.
 Même aux adversaires de la violence, et de l'injustice, cette étude rapide permettra peut-être d'établir
 certaines règles utiles à l'orientation de toute politique
 coloniale. Certes aucun ami de la paix, aucun ami de la
-justice n'acceptera jamais l'esprit de la méthode hollandaise. Pour nous résigner au fait inévitable de la colonisation, nous devons exiger, au moins, que l'administration de la colonie soit dirigée dans lintérêt des
+justice n'acceptera jamais l'esprit de la méthode hollandaise. Pour nous résigner au fait inévitable de la colonisation, nous devons exiger, au moins, que l'administration de la colonie soit dirigée dans l'intérêt des
 indigènes autant que dans celui de la métropole. La
 nation dite protectrice n'a moralement le droit de
 chercher au système colonial qu'un double avantage:
@@ -1162,9 +1162,7 @@ leur race, comme à Java. L'application de ces quelques
 règles très simples diminuerait immédiatement les
 souffrances lamentables des indigènes dans beaucoup
 de colonies européennes. (1) — Plus tard, à mesure
-qu'en Europe se poursuivra le progrès moraletpolitique,
-
-! à mesure que l'esprit de justice se répandra parmi les
+qu'en Europe se poursuivra le progrès moral et politique, à mesure que l'esprit de justice se répandra parmi les
 peuples, ceux-ci comprendront de mieux en mieux leur
 devoir colonial; ils chercheront à rendre les races
 sujettes assez riches, instruites et fortes pour qu'elles
@@ -1490,7 +1488,7 @@ Si de la ville vous passez au village et à la ferme, de
 chez le marchand chez le colon, vous trouvez toujours
 le mème sentiment de haine pour l'Israélite. Sur les
 
-[p. 54] coteaux du Sahel, dans les plaines grasses dela Mitidja
+[p. 54] coteaux du Sahel, dans les plaines grasses de la Mitidja
 et du Chéliff, sur la Hammada des Hauts Plateaux, partout en un mot l'antisémitisme pousse aussi dru que le
 blé, la vigne ou l'alfa. Et ici encore ce sont des raisons
 d'ordre économique qui expliqueront cette floraison des
@@ -1707,7 +1705,7 @@ le dos les Français « vendus aux youtres eux toujours,
 eux partout. Et les Algériens les plus honnêtes, grisés
 par la contagion, suivaient aveuglément. Les mamans
 disaient à leurs bébés: « Crie, mon petit, crie: En bas
-les Juifs! » Je vis une filiette de douze ans qui épelait à
+les Juifs! » Je vis une fillette de douze ans qui épelait à
 un perroquet le refrain du chant antijuif. Les femmes se
 mêlaient aux manifestations, s'accrochant au bras du
 premier venu. Plus de retenue, plus de pudeur. Un peu
@@ -1721,7 +1719,7 @@ les judaïsants n'avaient à opposer que des troupes
 clairsemées: les Juifs, un petit nombre de Français, et
 dans certaines villes, par suite de circonstances spéciales, quelques naturalisés.
 
-Jusqu'alors les Juifs avaient été divisés. Ils se partageaient en deux « cçofs dont l'un votait avec les
+Jusqu'alors les Juifs avaient été divisés. Ils se partageaient en deux « çofs », dont l'un votait avec les
 opportunistes, l'autre avec les radicaux. Mais, à l'approche du danger, ils écoutèrent les conseils des [p. 62] Consistoires, qui prêchaient l'apaisement, et ils s'unirent
 contre le danger commun. Sans doute il y eut quelques
 trahisons, et l'on vit par exemple à Alger un Moïse Chaloum signer des articles à l'Antijuif. Mais ces désertions restèrent isolées, et les suffrages israélites allèrent
@@ -1808,7 +1806,7 @@ bord d'une balancelle et gagna l'Espagne. Surviennent
 les élections municipales de 1900; la liste antijuive est
 
 élue: M. Voinot, maire sortant, arrive en tête, Max [p. 65] Régis en queue. La mairie revenait naturellement à
-M. Voinot; mais « lexilé d'Alicante » commençait à
+M. Voinot; mais « l'exilé d'Alicante » commençait à
 regretter Alger; la « nostalgérie » le prenait. Bientôt
 l'Antijuif publia une lettre où M. Max Régis suppliait
 M. Voinot de retirer sa candidature de maire devant la
@@ -1993,7 +1991,7 @@ tête; en guise de veston ils portent une blouse qui
 descend à peine jusqu'aux reins; leur pantalon, trop
 court, n'atteint pas la cheville: et ils marchent, chaussés de ces « alpargates » qui laissent à découvert le
 -cou-de-pied et les orteils. Quelques-uns ont un châle
-sur les épaules. Ce sont des « pataouètes » où Espagnols
+sur les épaules. Ce sont des « pataouètes » ou Espagnols
 
 [p. 72] nouvellement débarqués: sous peu, ils deviendront des
 citoyens français. A Philippeville, à Bône, ce sont plutôt

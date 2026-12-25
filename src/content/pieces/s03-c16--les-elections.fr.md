@@ -10,7 +10,7 @@ wordCount: 18136
 de Quinzaine
 8, rue de la Sorbonne, au rez-de-chaussée
 Il va de soi que la note publiée dans le quatorzième
-ture, n'engageait en aucun sens Romain Rolland. Cette
+cahier de la troisième série, page deux de la couverture, n'engageait en aucun sens Romain Rolland. Cette
 note était l'expression de mon sentiment personnel.
 Comme lecteur, comme spectateur, comme éditeur,
 comme gérant, je devais dire, au moins en bref, ce que
@@ -33,7 +33,7 @@ surchargés de circulaires et de programmes électoraux,
 pensèrent que ce cahier n'était pas du courrier pour les
 élections, et le remirent au lendemain.
 Dans la Petite République datée du dimanche
-fmai, Téry, par manière d'apologue, nomme libelle
+4 mai, Téry, par manière d'apologue, nomme libelle
 diffamatoire mon cahier des personnalités, Sur ce que
 lui-même je l'aurais nommé arriviste cruel. Cette violence de langage ne me fera pas sortir de la mesure où
 je veux rester. J'ai seulement écrit: Quand nous barrons
@@ -171,7 +171,7 @@ Au contraire ce qu'il y a de bon dans les deux scrutins, les voix ministérielle
 gauche, n'a que le pouvoir d'une suspension. Elles ne
 représentent pas des gens qui sont contents de ce ministère, contents de cette république. Elles ne représentent
 pas des gens qui sont pour nous. Elles signifient que ce
-pays nous accôrde, accorde à la république, à la politique, à l'action républicaine un crédit beaucoup plus
+pays nous accorde à la république, à la politique, à l'action républicaine un crédit beaucoup plus
 grand que celui que nous avons mérité. Elles signifient
 
 [p. 6] que ce pays a un fonds non encore épuisé de confiance
@@ -191,7 +191,7 @@ peuple en ait gardé la mémoire profonde, mais de plus
 en plus obscure. Ainsi le peuple n'a plus la mémoire de
 la révolution républicaine assez claire, assez présente
 pour la continuer en une révolution sociale. Mais il en
-a gardé la mémoire assez profonde pourse rappeler que
+a gardé la mémoire assez profonde pour se rappeler que
 ça coûte cher, que ça devait être bien, qu'il faut dès
 lors conserver les résultats; le peuple est devenu sinon
 conservateur de la révolution au moins conservateur
@@ -234,7 +234,7 @@ franchement, proprement, brutalement dreyfusards avaient sans relâche continué
 abandonnée, sinon reniée, il y aurait quatre cents
 dreyfusards élus. Et la République ne se porterait
 pas aussi mal. C'est un fait que les purs dreyfusards,
-impénirents et insolents, ont passé bien ou très bien.
+impénitents et insolents, ont passé bien ou très bien.
 Le triomphe ne va pas aux incertains et aux faibles.
 On a fait l'amnistie; et il y avait de bonnes raisons
 pour la faire; outre les raisons qu'on a communément
@@ -253,7 +253,7 @@ quatre ans vous rendre compte de mon mandat comme
 je le devais, parce qu'il y avait les gendarmes et les
 bandes réactionnaires; aujourd'hui qu'il n'y a plus de
 gendarmes et que les bandes réactionnaires ne sont
-plus les plus fortes, je vais commencer par vous expliquer ce que c'est que l'affaire Dreyfus. Vous verrez par ge.
+plus les plus fortes, je vais commencer par vous expliquer ce que c'est que l'affaire Dreyfus. Vous verrez par là si j'ai eu raison d'y agir comme j'ai fait. Et il s'est
 hautement glorifié auprès d'eux d'avoir été l'un des promoteurs dreyfusards. Il a littéralement traité son élection, conduit sa campagne sur le mode suivant: Gloire
 à moi. Gloire à moi parce que je fus et que je suis
 [p. 9] resté un dreyfusard. Ainsi le grand orateur pratiquait
@@ -493,7 +493,7 @@ l'acte était le même. Pelletan allant au secours de
 Viviani, ou Pelletan allant au secours de Ghesquière,
 c'est toujours le même Pelletan, et c'est toujours le
 même secours. Soyons justes. Ou bien approuvons
-également ces deux démarches. Ou bien blämons-les
+également ces deux démarches. Ou bien blâmons-les
 également.
 
 Il est singulier que des jeunes gens qui veulent introduire parmi nous l'hégémonie matérielle du matéria [p. 18] lisme historique oublient aussi aisément le jeu des
@@ -596,7 +596,7 @@ et tenace et croissante, le jeu de la réaction nationaliste. Ils ont encouru ai
 paix internationale une redoutable responsabilité. Cette
 responsabilité fût apparue formidable si les autres républicains n'avaient sauvé la République.
 
-Il est vrai que dans plusieurs circonscriptions la cranerie socialiste révolutionnaire a entraîné les masses
+Il est vrai que dans plusieurs circonscriptions la crânerie socialiste révolutionnaire a entraîné les masses
 
 : oules a soutenues, mais non pas tant par la force de la
 vertu socialiste révolutionnaire même que par la force
@@ -1013,7 +1013,7 @@ exactement dreyfusiste. IL faut aussi avoir étendu à
 toutes les opérations de la vie, à toutes les actions, si
 ce n'était déjà fait avant l'affaire, les méthodes qui
 dans l'affaire Dreyfus reçurent leur application éminente. Garder dans l'affaire et dans les conséquences
-étroites de l'affaire une attitude efligielle et pour tout
+étroites de l'affaire une attitude effigielle et pour tout
 le reste conduire sa vie exactement comme s'il n'y avait
 jamais eu d'affaire, comme si l'on n'avait jamais reçu les
 enseignements de l'affaire, à parler proprement, c'est
@@ -1118,7 +1118,7 @@ institution en toute liberté. Aujourd'hui, après quelques
 années d'existence, eux-mêmes ils brisent leur propre
 institution. N'est-ce pas encore une amnistie?
 On me dit: L'engagement formel pris par Vaughan
-au nom de {'Aurore, et que nous nous rappelons fort
+au nom de l'Aurore, et que nous nous rappelons fort
 bien, tant il nous avait frappés, ne pouvait lier Pressensé, parce que Pressensé est entré au journal dans des
 conditions un pen différentes; il n'était pas appointé; il
 fournissait du travail gratuit; il pouvait donc demeurer
@@ -1199,7 +1199,7 @@ font payer ce qu'ils donnent.
 
 J'avais dès le principe redouté la candidature Pressensé. J'en ai suivi le développement sans enthousiasme.
 
-[p. 42] En effet quelle devenait la politique de {Aurore au
+[p. 42] En effet quelle devenait la politique de l'Aurore au
 moment où cette candidature fut annoncée, et quelle était
 la politique du Mouvement, politique récente, mais formellement recommandée? La politique de l'Aurore
 ‘était antiministérielle; Pressensé lui-même était antiministériel; Gohier demandait que dans toutes les
@@ -1337,7 +1337,7 @@ de la politique.
 Sans se laisser aller à un optimisme de commande, il est
 permis d'affirmer que, sous l'action des circonstances, vont
 s'imposer à notre parti des formations nouvelles, qui,
-mieux que par le passé, maintienäront l'idéal socialiste.
+mieux que par le passé, maintiendront l'idéal socialiste.
 Ou les mots n'ont aucun sens, ou formations nouvelles
 signifient un tiers parti, un nouveau parti dans le parti.
 
@@ -1458,7 +1458,7 @@ un organe officieux; un organe oflicieux a tous les inconvénients d'un officiel
 les responsabilités s'y diffusent; la suspicion du publie
 est la même, au moins; et l'action manque de vigueur,
 d'exactitude, de loyauté.
-Si la Ligue veutrestituer l'ancienne action dreyfusiste,
+Si la Ligue veut restituer l'ancienne action dreyfusiste,
 ce n'est point par des banquets et des congratulations
 
 [p. 51] qu'elle y réussira. Laissons aux partis politiques les

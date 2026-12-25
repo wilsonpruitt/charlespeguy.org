@@ -46,7 +46,7 @@ Mais si ce grand chrétien était né parmi nous, il n'aurait
 pas de plus grands ennemis, de détracteurs plus acharnés, d'envieux plus mangeurs que la foule de nos
 démagogues anticléricaux.
 Il est permis d'être antichrétien, et je crois bien qu'en
-un sens nous sommes inchréliens. Mais c'est par un
+un sens nous sommes inchrétiens. Mais c'est par un
 singulier malentendu, criminel s'il est volontaire, et
 singulièrement plat s'il est inconscient, c'est par un
 contresens inouï, redoutable en tout cas, voulu ou non. …
@@ -284,7 +284,7 @@ perdrait en correction, en style, en perfection technique, je ne m'en soucierais
 aucune indignation à l'incendie de la bibliothèque
 d'Alexandrie. Que nous fait ce passé mort qui nous
 écrase, et cet échafaudage de sciences, d'arts, de
-civilisations, entassés sur la vie? Qui nous en débar4 rassera?
+civilisations, entassés sur la vie? Qui nous en débarrassera?
 « La première science du monde est la science de
 vivre de manière à faire le moins de mal possible et Le
 plus de bien possible. Le premier art du monde est l'art
@@ -499,7 +499,7 @@ général, disent-ils, le bien, le beau ne peut être
 (1) Raturé: « de ce que ces prêtres prétendent ».
 (2) Raturé: « sont indispensables parce qu'ils produisent le plus
 grand bien ».
-{#4 Raturé: « anti-scientifique et anti-artistique ».
+(3) « reconnaître ». (4) Raturé: « anti-scientifique et anti-artistique ».
 
 [p. 25] défini. » Mais ils mentent. De tout temps, l'humanité n'a pas fait autre chose dans son progrès que
 de définir le bien et le beau. Mais cette définition
@@ -691,7 +691,7 @@ la plus convaincante de la vérité de ce raisonnement dans son sentiment intime
 grand bonheur que l'homme connaisse, l'état le
 plus libre, le plus heureux, est celui de l'abnégation
 et de l'amour. La raison découvre à l'homme la
-seule voie du bonheur possible, etle sentiment l'y
+seule voie du bonheur possible, et le sentiment l'y
 pousse.
 Si les idées que je tâche de vous communiquer
 ne vous paraissent pas claires, ne les jugez pas trop

@@ -25,8 +25,7 @@ courriers d'Indo-Chine, courriers du Japon, courriers
 
 de Finlande, courrier de Russie, cahier d'Arménie,
 
-cahier de Roumanie, courriers de France, publiés ans
-« HIGNAENE les trois premières séries de cahiers, se référer au
+cahier de Roumanie, courriers de France, publiés dans les trois premières séries de cahiers, se référer au
 rues Sixième cahier de la quatrième série, cahier de courrier, inventaire des cahiers, en forme de catalogue, un
 
 : EURE Nous publierons dans un cahier de la cinquième série
@@ -78,9 +77,7 @@ Jaune (3) publié par M. Delcassé. Enfin j'avais entendu
 
 à Athènes, pendant près d'un mois, la critique ardente
 
-de ce même Livre jaune, auquel les Grecs ne repro-
-
-; FEA chaïent rien moins que mauvaise foi, mensonges, faux.
+de ce même Livre jaune, auquel les Grecs ne reprochaient rien moins que mauvaise foi, mensonges, faux.
 
 Donc je ne savais rien. Mais j'étais averti. Le Livre
 
@@ -135,7 +132,7 @@ Je ne me flatte point d'avoir atteint à la vérité. Mais.
 le mécontentement général que j'ai provoqué m'a été
 
 [p. 8] la plus douce des satisfactions: les Turcs m'ont trouvé
-ERA bulgarophile; les Bulgares, encore indulgent aux
+bulgarophile; les Bulgares, encore indulgent aux
 Turcs; les Russes, peu aimable pour les Slaves; les
 Grecs, trop favorable au panslavisme. Cette unanimité
 m'assure du moins que je suis resté impartial.
@@ -156,10 +153,10 @@ J'ai le devoir, en terminant, et je ne veux pas manque
 publicistes, diplomates et consuls, Turcs et Européen:
 — qui m'ont aidé à me reconnaître dans l'inextricable
 confusion d'intérêts qu'est la Macédoine. Nos consuls
-français me permettront de leur consacrer un souveni
+français me permettront de leur consacrer un souvenir
 particulier: c'est une rare fortune pour le voyageur que
 
-[p. 9] de rencontrer le concours efficace et l'accueil réconfor-
+[p. 9] de rencontrer le concours efficace et l'accueil réconfortant de M. Steeg à Salonique, de M. Choublier à
 Uskub, de M. Gautier à Monastir.
 Je tiens enfin à dire ici un mot personnel de reconnaissance à M. Georges Gaulis, qui fut longtemps correspondant du Temps à Constantinople, et qui a accompli
 avant moi plusieurs voyages dans,les pays balkaniques. J'ai trouvé partout les traces de son passage; LE
@@ -370,7 +367,7 @@ vu l'inspecteur à la besogne. Je l'ai vu, assis devant
 une table chargée de dossiers, de cigarettes, de boissons chaudes et froides, sans cesse offertes et sans à
 — recevoir, pendant que nous causions, dix visites en
 deux heures de temps, donner des ordres à dix secrétaires ou officiers, leur distribuer ou leur expliquer le
-travail, au fur et à mesure que les papiers lui parvedépêches ou rapports, d'un ton très net et sans se
+travail, au fur et à mesure que les papiers lui parvenaient, lire, examiner, annoter, signer, critiquer vingt dépêches ou rapports, d'un ton très net et sans se
 départir d'une absolue courtoisie.
 
 Il est aimé de ses sous-ordres et auprès d'eux presque
@@ -485,7 +482,7 @@ définitive: n'est point arrivée. La Sublime-Porte n'est
 jamais pressée. Voici ces deux propositions, dont
 Hilmi pacha m'a communiqué le détail.
 Le passage de la note austro-russe concernant les
-gardes-champêtres, — begichis, — est ainsi rédigé: « Les
+gardes-champêtres, — begtchis, — est ainsi rédigé: « Les
 gardes-champêtres seront chrétiens là où la majorité
 de la population est chrétienne... » Hilmi pacha n'avait
 à se préoccuper que du mode de nomination de ces
@@ -947,7 +944,7 @@ instruits, officiers, professeurs, étudiants: ce sont les
 cadres et l'état-major de l'armée insurrectionnelle.
 Haut comité macédonien, comité dissident et comités
 régionaux de l'Organisation intérieure sont le plus souvent confondus sous le nom général de « comités
-», — komitadjis.— Les Turcs sont les auteurs de cette confusion; elle leur est nécessaire pour rendre la Bulgarie
+», — komitadjis. — Les Turcs sont les auteurs de cette confusion; elle leur est nécessaire pour rendre la Bulgarie
 responsable de l'agitation macédonienne: si l'Organisation intérieure est bulgare, il y a commencement
 de guerre; si elle est macédonienne, il y a insurrection. La Turquie semble désireuse de conserver son
 
@@ -1067,7 +1064,7 @@ monstre d'égoïsme et de cruauté: les intérêts allemands
 sont « de misérables intérêts financiers il faut à
 l'Allemagne une Macédoine turque pour y exporter ses
 produits; il lui faut une Turquie aussi forte que possible, pour que la consommation des produits allemands
-y soit aussi considérable que possible; le Drang nach:
+y soit aussi considérable que possible; le Drang nach
 Osten réclamerait volontiers la domination turque dans
 tous les États balkaniques pour que les produits allemands établissent leur triomphe sur le marché européen, de la mer Baltique à la mer Égée, des bouches
 de l'Elbe à celles du Danube! « Nous sommes à la
@@ -1085,8 +1082,8 @@ rancunes, toutes ces haines stériles feront place à la
 féconde union. Serbes, Bulgares, Roumains, Grecs, sont moins différents que Bretons, Bourguignons et
 -Gascons. Le péril étranger a imposé l'union aux peuples Et
 
-courrier [p. 44] de Macédoine, samedi 28 mars 1903
-1 dela Gaule; le péril allemand imposera l'union aux
+courrier de Macédoine, samedi 28 mars 1903
+[p. 44] de la Gaule; le péril allemand imposera l'union aux
 peuples slaves. La question d'une fédération balkanique se posera au lendemain même de l'autonomie de
 la Macédoine.
 Et c'est pourquoi il faut résoudre la question macédonienne. Il faut la résoudre comme une phase importante, essentielle, décisive, de la question balkanique.
@@ -1286,9 +1283,9 @@ et la diplomatie. (Questions diplomatiques et coloniales, 15 août 1903)
 L'auteur M. Karayowoff, ancien vice-président du Haut Comité
 macédo-andrinopolitain, y expose la thèse de l'autonomie.
 
-[p. 51] Le Temps du mardi 7 avril: #4
+Le Temps du mardi 7 avril: [p. 51] L'affaire d'Ichtip Uskub, mercredi premier avril
 
-Le village d'Ichtip est situé dans le vilayet de Kossud-est d'Uskub, près de la limite du vilayet de Salonique.
+Le village d'Ichtip est situé dans le vilayet de Kossovo, à soixante-dix kilomètres, — à vol d'oiseau, — sud-sud-est d'Uskub, près de la limite du vilayet de Salonique.
 
 Le village bulgare de Karabintzi se trouve à deux
 
@@ -1347,7 +1344,7 @@ bulgare : «
 Le mercredi 25, à midi, le village de Karabintzi a été
 cerné par une troupe d'un millier d'hommes grossie
 d'environ cent cinquante bachi-bouzouks d'Ichtip et des
-levo, etc.). Dans la maison du villageois Dane Dambeffse
+villages voisins (Kozek, Argulitza, Radana, Tservoulevo, etc.). Dans la maison du villageois Dane Dambeffse
 trouvait une bande d'une vingtaine de personnes. La
 troupe ayant su la présence de cette bande a attaqué la
 
@@ -1514,7 +1511,7 @@ moi, dans la question macédonienne, un élément dont
 vous ne tenez pas compte: c'est l'élément concurrence.
 Je m'explique. Vous savez quelle énorme quantité de
 Macédoniens encombrent, en Bulgarie, toutes les fonctions publiques, toutes les carrières libérales; selon une
-statistique, peut-être exagérée, que je lisais dernièrement dans le Livre bleu, il yauraït 10.000 Macédoniens
+statistique, peut-être exagérée, que je lisais dernièrement dans le Livre bleu, il y aurait 10.000 Macédoniens
 à Sofia et 8.000 à Philippopoli; sur 6.000 instituteurs, À
 2.300 seraient Macédoniens; sur 38.000 fonctionnaires,
 15.000 Macédoniens: sur 8 métropolitains, 4 Macédoniens; sur 3.412 popes, 1.262 Macédoniens; dans l'armée, un tiers des officiers, Macédoniens; enfin, toujours
@@ -1570,7 +1567,7 @@ d'Uskub tous les deux jours seulement, — lundis, mercredis, vendredis, — et 
 également, — mardis, jeudis, samedis de sorte qu'on
 est obligé de passer à Mitrovitza une après-midi ou deux
 jours et demi. Distance: 120 kilomètres; c'est-à-dire.
-six heures de trajet. On monte à plus de 500 mètres; +22
+six heures de trajet. On monte à plus de 500 mètres;
 il neige: les wagons ne sont pas chauffés. Et comme
 Mitrovitza fut, la semaine dernière, le théâtre de
 graves événements, le voyage prend des proportions à
@@ -1619,14 +1616,13 @@ Impériale de rétablir la paix en Albanie. A chaque
 
 station, de nombreux citoyens à fez et à turban viennent
 
-présenter leurs devoirs à Leurs Excellences: salama-
+présenter leurs devoirs à Leurs Excellences: salamaleks,
 
 cigarettes, cafés.
 
 A Orhanié, — une heure et demie d''Uskub, — le quai
 
-présente un aspect curieux: des soldats, comme partout, allant et venant, démarche lourde, allure dé- à
-braïllée, l'arme à la bretelle, la ceinture bardée de
+présente un aspect curieux: des soldats, comme partout, allant et venant, démarche lourde, allure débraillée, l'arme à la bretelle, la ceinture bardée de
 cartouches; et parmi ces masses menaçantes une
 cinquantaine de gosses, garçons et filles de quatre à
 dix ans, se faufilant, agiles, les mains garnies de;
@@ -1831,7 +1827,7 @@ pays béni. Alors il ne faut plus rien dire.
 [p. 71] Le Temps du samedi 18 avril:
 Depuis quelques jours on entend beaucoup parler
 des bandes. Les rencontres deviennent plus fréquentes.
-Des bruits inquiétants circulent: la date de l'insurrectemps, les trains militaires succèdent aux bateaux
+Des bruits inquiétants circulent: la date de l'insurrection générale serait fixée; cent mille Macédoniens seraient prêts à se soulever au premier signe. En même temps, les trains militaires succèdent aux bateaux
 militaires: ce sont, officiellement, des renforts envoyés
 pour réduire les Albanais; mais peut-être assistonsnous sous ce prétexte à une mobilisation plus conséquente et dirigée vers la frontière.
 J'ai constaté à Sofia que le gouvernement bulgare
@@ -1879,7 +1875,7 @@ autant qu'on en peut juger à travers les versions contradictoires, n'étaient p
 Un télégramme du consul de Russie à Uskub, daté
 du 27 mars, dit qu'il y a dans la région un grand nombre
 de bandes dont plusieurs sont fortes de plus de cent
-hommes. Depuis quelques jours seulement, leur apparition plus fréquente dénote un commencement d'elïer- à
+hommes. Depuis quelques jours seulement, leur apparition plus fréquente dénote un commencement d'effervescence.
 La situation du vilayet reste sensiblement moins
 critique que ne le prétend le télégramme du 27 mars. Il
 n'est pas vrai que les communications par chemin de
@@ -1889,7 +1885,7 @@ victimes de la part des partisans des comités tendent à
 aggraver la situation. Hilmi pacha, interrogé par moi,
 n'a pu me citer aucun cas précis concernant le vilayet
 de Kossovo. De même, pour ce qui est de l'importance
-des bandes, le chiffre de cent hommes lui paraît au-dessus de la vérité. L'inspecteur n'est pas suspect de tendresse pour les Æomitadjis. Ses dénégations me confirment dans l'opinion que le consul russe d'Uskub — ou
+des bandes, le chiffre de cent hommes lui paraît au-dessus de la vérité. L'inspecteur n'est pas suspect de tendresse pour les komitadjis. Ses dénégations me confirment dans l'opinion que le consul russe d'Uskub — ou
 le Messager officiel — a confondu le vilayet de Kossovo avec celui de Salonique et surtout avec celui de
 Monastir.
 Dans la région de Salonique, les « affaires » sont
@@ -1962,13 +1958,10 @@ permis de s'étonner; car de deux choses l'une: ou les
 relations proclamées par le Messager officiel entre le
 consulat de Russie et les chefs des comités sont
 récentes, et dans cette hypothèse on ne s'expliquerait
-pas qu'elles eussent pu naître à l'occasion d'une eom- ‘ei
-1 peu bienveillante; ou ces relations sont
+pas qu'elles eussent pu naître à l'occasion d'une communication peu bienveillante; ou ces relations sont
 (1) Le consul de Russie à Monastir était M. Rostkowsky; on sait
 qu'il a été tué le 8 août dernier, a
-(2) C'est moi qui souligne, +4
-
-courrier de Macédoine, dimanche 12 [p. 76] arilrgoanciennes, et dans ce cas on est endroit de se demander
+(2) C'est moi qui souligne. avril 1903 [p. 76] anciennes, et dans ce cas on est endroit de se demander
 
 si elles n'ont pas eu dans le passé un caractère très
 différent de celui qu'elles affectent aujourd'hui.
@@ -1980,8 +1973,7 @@ chefs des comités, — qui s'abstiennent soigneusement de
 se faire connaître; — aucun d'eux ne peut donc agir;
 aucun ne peut, par des « déclarations officielles
 |. faire entendre aux meneurs de l'insurrection des.
-FURERS paroles de sagesse, pas même ceux dont la voix auto-
-:ABPE risée, et notoirement désintéressée, pourrait courir la
+FURERS paroles de sagesse, pas même ceux dont la voix autorisée, et notoirement désintéressée, pourrait courir la
 chance d'être écoutée sans suspicion.
 
 [p. 77] Le Temps des vendredi 24 et jeudi 30 avril, et
@@ -1990,8 +1982,7 @@ Insécurité et misère. — Une maison à une heure d''Uskub. Re:
 — Le marché de Sofia. — Difficultés d'une enquête.
 a Grande et petite propriété. — Trois modes d'exploitation.
 — Un bail entre propriétaire et ouvriers, Monastir. — RATÉ
-Concurrence et émigration.— Transformation de la pro-:
-tées. — Les charges d'un village. — Le budget d'une
+Concurrence et émigration.— Transformation de la propriété. — Travaux nécessaires. — Améliorations projetées. — Les charges d'un village. — Le budget d'une
 famille. — Conclusion. A?
 Le Parisien qui arrive en Macédoine éprouve, dés l'abord, une déception: il est venu pour voir des massacres, des « atrocités et il ne voit pas de massacres. Déjà satisfait de sa déception, il est tenté de
 s'écrier, — j'ai entendu tenir ce propos « Mais la
@@ -2247,8 +2238,8 @@ de nouveaux emprunts. a
 Métayer, le paysan conserve la propriété des bestiaux et des instruments de labour. Le propriétaire
 fournit le terrain et la semence. Le métayer laboure,
 sème, récolte et bat. La récolte faite, on prélève la dîme.
-Puis, on retire, — ou on ne retire pas: c'est selon convencourrier de Macédoine, mercredi 15 avril 1903
-[p. 86] tions, — la semence pour l'année suivante. Et le reste est
+Puis, on retire, — ou on ne retire pas: c'est selon [p. 86] conven-
+tions, — la semence pour l'année suivante. Et le reste est
 partagé, par moitié, entre le propriétaire et le métayer.
 Le métayer s'endette le plus souvent pour achat et
 l'entretien du matériel d'exploitation, soit auprès du
@@ -2465,8 +2456,7 @@ ces Impressions de Constantinople. À
 
 [p. 95] SE. ( es] 28 mat et mardi 2 Juin Hier
 je Les responsabilités. — La répression.
-Il y a quinze jours que se sont produits ici les effroya- (ANNEE
-bles attentats à la dynamite; et, bien qu'on voie un
+Il y a quinze jours que se sont produits ici les effroyables attentats à la dynamite; et, bien qu'on voie un
 peu plus clair que le premier jour dans la situation, il
 est trop tôt encore pour pouvoir déterminer exactement
 si l'on se trouve en présence d'un acte émanant des
@@ -2520,8 +2510,7 @@ aussi entachée de partialité que l'affirmation turque.
 La vérité me semble être, comme elle est presque
 toujours, entre les deux extrêmes. Le groupe installé à
 Salonique, partisan d'une action violente, aurait travaillé sous une inspiration étrangère à celle de l'Organisation intérieure, mais avec, sinon l'appui, tout au
-moins l'approbation de cette dernière. Et l'affaire du 1e
-Guadalquivir, — 28 avril, — et la tentative de déraillement faite le soir du même jour sur le train de Constantinople à son arrivée à Salonique, tendent à prouver
+moins l'approbation de cette dernière. Et l'affaire du Guadalquivir, — 28 avril, — et la tentative de déraillement faite le soir du même jour sur le train de Constantinople à son arrivée à Salonique, tendent à prouver
 cette entente. Depuis longtemps, d'ailleurs, l'Organisation intérieure annonçait son dessein de faire sauter
 quelques monuments. Il n'avait pas été question de
 miner une ville, mais cela ne veut pas dire qu'on n'y
@@ -2539,9 +2528,7 @@ semaines; ils recevaient de l'argent tantôt de Genève, je
 comités bulgares, Sarafof aurait eu avec eux des relations restées obscures.
 Je suis loin d'attacher à ces faits une importance
 très considérable. J'y vois cependant une indication, peu
-nette, mais qu'on ne saurait négliger, et d'oùÿgconclus,
-
-courrier de Macédoine, vendredi 15 mai 1903
+nette, mais qu'on ne saurait négliger, et d'où je conclus,
 [p. 98] simplement, que l'existence à Salonique d'un groupe
 isolé, agissant de son propre chef et par ses moyens
 propres, est possible: que ce groupe ait ou n'ait pas
@@ -2590,7 +2577,7 @@ recours aux moyens illégaux: les handjis, — propriétaires
 d'auberges, — et la police sont là; le bakchich fait son
 œuvre. D'où, conséquence dernière et essentielle,
 impossibilité de surveiller à Salonique le mouvement
-de la population bulgare, les {eskérés portant des indications fausses.
+de la population bulgare, les teskérés portant des indications fausses.
 La police. — Coupable de complaisances irréfléchies,
 la police turque se distingue par une imprévoyance
 dont elle vient de donner une preuve incontestable. Les
@@ -2638,7 +2625,7 @@ portes de la ville son siège social. La Compagnie française du port et des qua
 Compagnie du gaz, emploient un personnel nombreux
 composé en majeure partie d'Européens. Plusieurs
 pays, — la France, l'Autriche, — ont organisé un service postal. Les grandes compagnies de navigation,
-generale italiana, — ont ouvert un bureau. Les intérêts;
+— Messageries Maritimes, Lloyd autrichien, Navigazione generale italiana, — ont ouvert un bureau. Les intérêts;
 européens à Salonique sont considérables.
 Le choix des dynamiteurs indique, pour moi, que les
 attentats des 28 et 29 avril étaient dirigés non contre la
@@ -2675,7 +2662,7 @@ que de 70 ou 75.000; de sorte que la population musulmane est peut:
 être plus nombreuse que mes chiffres ne le supposent. Elle reste
 cependant une minorité certaine, et infime par rapport au total.
 
-[p. 103] ment mauvais, qu'on ne rencontre ni à Salonique nià 3 à
+[p. 103] ment mauvais, qu'on ne rencontre ni à Salonique ni à à
 Monastir: les mohadjirs, qui remplissent tout un
 quartier d'Uskub. On désigne sous ce nom les musulmans qui habitaient autrefois les provinces turques
 devenues européennes, — Bosnie-Herzégovine, Bulgarie
@@ -2811,7 +2798,7 @@ prévenu, le détail est amusant, par un mouchard du
 poste. Il me réclama, fit quelque bruit, et comme on
 attendait des ordres qui n'arrivaient pas, obtint [p. 107] l'au-
 
-PAR de m'emmener au konak chez le chef dela 4. à
+PAR de m'emmener au konak chez le chef de la
 police. Après nos explications et quelques mots de. Es
 protestation, ce haut fonctionnaire me faisait mettre
 en liberté, en s'excusant de la méprise.
@@ -2850,7 +2837,7 @@ la protection de l'Europe pour assurer son existence? La Turquie peut-elle par e
 son existence?: EURS
 
 courriers de Macédoine
-[p. 110] me Évouarp DrrAuLr. — La question d'Orient depuis ses origines jusqu'à nos jours. — octavo, Alcan. Paris, deuxième
+[p. 110] Édouard Driault. — La question d'Orient depuis ses origines jusqu'à nos jours. — octavo, Alcan. Paris, deuxième
 édition, 1900.
 Cet ouvrage est une compilation un peu rapide:
 La question d'Orient et la question d'Extrême-Orient
@@ -2859,17 +2846,17 @@ On y trouve cependant des renseignements. Sur
 la question macédonienne, voir la troisième partie,
 chapitre' VIII, paragraphe
 iv. Victor Bérard. — La Turquie et l'Hellénisme contemporain.
-Vrcror BérArD. — La Macédoine. — In-18, Colin. Paris,
+Victor Bérard. — La Macédoine. — In-18, Colin. Paris,
 — Les finances de la Turquie.
 octavo, Guillaumin. Paris, 1902.
 Contient des renseignements intéressants sur l'administration turque.
-GrorGes GAuzis. — La question de Macédoine. — Pages
-Gzorces GAuLIS. — Bulgarie et Macédoine. — Revue de
+Georges Gaulis. — La question de Macédoine. — Pages
+Georges Gaulis. — Bulgarie et Macédoine. — Revue de
 Paris, du premier novembre 1902.
 Georges Gaulis. — En Albanie. — Revue de Paris, du
 premier mars 1903.
 Victor Bérard. — La note austro-russe. — Revue de
-Vicror BérarD. — La Macédoine. — Revue de Paris, du
+Victor Bérard. — La Macédoine. — Revue de Paris, du
 juin 1905.
 P. ARMINJON. — La protection religieuse dans l'empire
 ottoman, — Revue de Paris, du 15 avril 1903.

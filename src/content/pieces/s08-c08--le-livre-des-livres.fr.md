@@ -70,7 +70,7 @@ en caractères fin dix-huitième siècle (Didot) de la derie Mayeur (Allainguill
 
 À le livre des livres
 
-nr. RAND MÈRE, qui, le soir, au rougeoiement des bûches, Et
+GRAND MÈRE, qui, le soir, au rougeoiement des bûches, Et
 È Disiez des souvenirs de votre jeune temps
 Avec des mots tremblants de peur et si chantants;:
 Qu'ils semblaient un joyeux bourdonnement de ruches
@@ -87,8 +87,7 @@ LAN ne :
 ni L'aveugle bandeau noir qu'Amour met aux amants; à
 Les jours vous semblent courts ainsi que des moments;
 Le réel s'exagère à la clarté des lampes: rte FAT
-Seul est beau le passé vêtu de flamboiemenis. RTE
-NE Grand mère, s'il est vrai que votre temps fut grave
+Seul est beau le passé vêtu de flamboiements. Grand mère, s'il est vrai que votre temps fut grave
 Et noble comme un songe et beau comme l'amour,
 Ce n'est point dans la vie indécise d'un jour,; RAA
 Mais dans les livres vieux où le passé se grave
@@ -244,7 +243,7 @@ Dévide à son fuseau l'inexorable Parque.
 [p. 24] Mais l'or se défleurit et la blancheur s'efface;
 Et de fauves reflets nuancent le vélin
 41 ui, fané dans son rêve et pâle en son destin
-Imite la douceur pieuse d'une châsse: “pe
+Imite la douceur pieuse d'une châsse
 Que ferment les volets d'un diptyque d'ivoire.
 Le silence lui pèse et les siècles l'écaillent,
 ‘SR Et l'ombre se dessine à ses plats endormis Es
@@ -336,7 +335,7 @@ Que m'expliquait ma mère, à mi-voix, sous la lampe.
 [p. 30] un livre de prix de l'an douze TANT
 
 1 à mon cousin Marcel Bonnerot
-+114 fes comme un pastel et comme un vieux visage,
+GERCÉ comme un pastel et comme un vieux visage,
 C'est un livre de prix conservé d'un autre âge,
 Dont la peau se dessèche et s'arrache par plaques.
 
@@ -383,8 +382,7 @@ Mettez, en souvenir des songes d'autrefois,
 Le signet odorant d'une fleur écrasée.
 [p. 33] en marge d'un Ronsard
 à Henri
-VRIL est descendu avec ses corbeïllées;
-È La chanson des oiseaux du ciel s'est éveillée;
+VRIL est descendu avec ses corbeillées; La chanson des oiseaux du ciel s'est éveillée;
 Et dans l'air enivrant de fleurs et de bourgeons
 Flotte l'odeur d'amour des premières feuillées.
 Et ce matin, rêveur à l'âme bruissante,
@@ -475,8 +473,7 @@ Ma petitesse avorte en face du passé!
 
 Sur les papyrus bruns d'écorce un peu ridée, RFA
 ni ME Nos phrases et nos mots et toutes nos idées de
-je Gisent, à tout jamais vivaces avant nous, 4 P'APRTOS
-DRRUUIN Comme un rêve inéclos sommeille en des yeux doux.
+je Gisent, à tout jamais vivaces avant nous, Comme un rêve inéclos sommeille en des yeux doux.
 Et je me sens ému de tendresse profonde ?
 Pour ces livres d'hier que le hasard entasse: HAVE
 À Car ils sont nos amis et leur œuvre est féconde.
@@ -491,7 +488,7 @@ Sur les plats encadrés de deux filets d'or, garde
 L'immortel souvenir des mains qui l'ont poli.
 Sous le paraphe noir, écartelé, on lit
 La prière en latin et les notes de garde: EN
-À Que de son écriture incertaine et bâtarde: 16}
+À Que de son écriture incertaine et bâtarde Grava
 Louis Bourbon en hommage à loubli.
 Le titre est décoré tel un beau bréviaire,
 Et chaque majuscule, enluminée et claire,;
@@ -527,7 +524,7 @@ Car tu es le meilleur et le plus vrai des livres!:
 1 16700
 [p. 45] Almanach de demoiselle
 à ma tante Marie Beaujard à
-3 le premier tiroir du chiffonnier de rose,: +20
+3 le premier tiroir du chiffonnier de rose,
 Ouvragé d'ornements fleuris en cuivre blond,
 Sous l'ombre recueillie et vieille du salon
 Où toute mon enfance est demeurée enclose,
@@ -560,8 +557,7 @@ Aïeule au nom fané des romances du temps,
 Fleurant, sous leur habit verdi qui se détend,
 Parfum mauve de soie et verte bergamote.
 Je revois, dans le cadre en or de la grand chambre,
-Votre visage étroit d'un blane pastellisé,
-ui: Auprès d'une.sanguine où l'oncle au teint bronzé
+Votre visage étroit d'un blanc pastellisé, Auprès d'une.sanguine où l'oncle au teint bronzé
 Vous brave d'un regard, se raidit et se cambre, se
 
 [p. 47] Vos cheveux blancs d'argent, frisés en papillotes,
@@ -665,7 +661,7 @@ Tandis qu'à deux genoux sur les pages vaincues
 Et poussant de longs cris de triomphe énervé,
 Un enfant déchirait mes rêves éphémères.
 
-Et voici qu'en mon àme où le passé s'éplore, EE:
+Et voici qu'en mon àme où le passé s'éplore,
 Évoquant en secret l'estampe d'autrefois
 Où Rachel amoureuse au bord de la fontaine
 Offrait au clair passant l'eau fraîche de l'amphore,
@@ -677,8 +673,7 @@ Mettra son baiser d'aube à mes lèvres d'aurore!
 F. CES que mon cœur blessé s'apaise et refleurisse "CNSIER
 Comme au printemps d'avril le taillis embaumé
 Se dore de la feuille et du bourgeon propice,
-Prenez ce petit livre aux pages déchirées 1 Lo.
-hr: Vêtu grossièrement de parchemin blondi, À
+Prenez ce petit livre aux pages déchirées Vêtu grossièrement de parchemin blondi, À
 VU: Que ferme sur la tranche en deux boucles pourprées 217400
 Ni Le ruban de satin où l'âge se raidit.: *ATeNe
 

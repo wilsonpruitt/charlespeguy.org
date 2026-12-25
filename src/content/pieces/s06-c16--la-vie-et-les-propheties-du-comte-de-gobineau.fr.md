@@ -66,7 +66,7 @@ elle vous force trop à penser.
 Un jeune diplomate. — Salons
 de Rome.
 
-La morale aristocratique du comte de Gohbineau
+La morale aristocratique du comte de Gobineau
 
 Au mois de juillet 1902, le hasard me fit ouvrir un
 numéro de la Gazette de Francfort. Ce journal
@@ -320,7 +320,7 @@ il les étonnait. (Voir Manouvrier, l'indice céphalique et la pseudo-,
 sociologie, dans la Revue de l'École d'anthropologie de Paris, août
 
 [p. 13] blier la curiosité de Gobineau envers la talismanique
-orientale et sa sympathie pour ce « bäbisme » persan, qui s'épanouit présentement dans une manière
+orientale et sa sympathie pour ce « bâbisme » persan, qui s'épanouit présentement dans une manière
 de renouveau?
 
 Lorsqu'il s'est agi pour moi de construire l'angle
@@ -441,7 +441,7 @@ Nous verrons alors comment il fut contraint d''établir et d'avouer lui-même so
 entreprise. Là-dessus, toutefois, entendons-nous,
 car il ne sied pas de laisser ici se glisser quelque
 équivoque. Certes, Gobineau, je n'en disconviens en
-aucune manière, n'a jamais cessé d'affirmer l'inég'alité des diverses variétés humaines, la supériorité
+aucune manière, n'a jamais cessé d'affirmer l'inégalité des diverses variétés humaines, la supériorité
 intrinsèque du type blanc sur le type noir et sur le
 type jaune, et, parmi les blancs, du pur Aryensur le
 
@@ -542,7 +542,7 @@ et de le combiner seulement avec le code complémentaire de sa « hiérarchie in
 
 [p. 22] sans abroger l'un par l'autre. C'est ainsi que, dans
 “cette seconde phase, il admit que les supériorités
-atayviques pouvaient renaître et resurgir à l'improviste, sans qu'il fût facile, ni même possible, d'en
+ataviques pouvaient renaître et resurgir à l'improviste, sans qu'il fût facile, ni même possible, d'en
 analyser le comment, dans le sang des individus
 d'origines mêlées qui composent l'humanité contemporaine. (1) Si bien que le facteur ethnique demeurerait toujours à la source obscure, mais féconde,
 de la supériorité que possèdent les quelques milliers d'individus, formant de nos jours l'élite, auxquels il adjuge la dénomination symbolique de « fils
@@ -559,7 +559,7 @@ scientifique, et bien moins historique que moral.:
 Même dans ceux de ses livres intermédiaires qui
 ne sont pas des œuvres d'imagination, — tels que
 
-(1) Voir Meuvième Causerie.
+(1) Voir Neuvième Causerie.
 
 [p. 23] Trois ans en Asie, le Traité des écritures cunéiformes et les Religions et les Philosophies dans
 l'Asie centrale, — il paraît sacrifier graduellement
@@ -638,13 +638,13 @@ cette méditation. M. de Gobineau fut invité par lui
 
 la vie et les prophéties du comte de Gobineau
 [p. 26] à venir à Bayreuth, et devint à deux reprises l'hôte
-de Wabnfried, aux printemps 1881 et 1882, c'est-
+de Wahnfried, aux printemps 1881 et 1882, c'est-
 à-dire dans les deux dernières années de sa
 vie. Wagner éprouvait pour lui de l'admiration et
 de l'amitié, sentiments dont il n'était pas prodigue.
 M. de Gobineau, qui possédait à fond la langue allemande, écrivit un article pour les Bayreuther
-Blätter. (1) À diverses reprises, cette revue de
-VAssociation- Wagner a publié mainte analyse et
+Blätter. (1) A diverses reprises, cette revue de
+l'Association- Wagner a publié mainte analyse et
 maint commentaire des œuvres de Gobineau; elle
 lui a consacré, à sa mort, une notice nécrologique
 qui n'eut point son équivalent en France. (2) Plus
@@ -653,9 +653,9 @@ le pseudonyme de Philipp von Hertefeld) y a publié
 ses souvenirs personnels sur le comte de Gobineau, et les lettres qu'il reçut de son ami. (3) Tous
 les wagnériens de marque, en Allemagne, possèdent une tradition gobinienne et sont voués au
 culte de Gobineau. Je vous ai dit que le prince
-d''Eulenburg est devenu un des membres prépondérants de la Gobineau-Vereinigung. Et M. le professeur Schemann, président de cette Association, apu
+d''Eulenburg est devenu un des membres prépondérants de la Gobineau-Vereinigung. Et M. le professeur Schemann, président de cette Association, a pu
 
-(1) £in Urtheil über die jetzige Weltlage. — Avec un avertissement
+(1) Ein Urtheil über die jetzige Weltlage. — Avec un avertissement
 de Richard Wagner. (Bayreuther Blätter, IV, 5; mai-juin 188r).
 
 [p. 27] écrire, dans un louable sentiment de gratitude
@@ -684,7 +684,7 @@ de posséder Gobineau, pour être frappé de leur
 accord sur la position des problèmes et le choix des
 
 ( L. Schemann, Den Manen Richard Wagners, en dédicace au
-tome IV de sa traduction allemande de lÆssai sur l'inégalité des
+tome IV de sa traduction allemande de l'Essai sur l'inégalité des
 races humaines.
 
 [p. 28] solutions philosophiques. A cet égard, M. Kretzer
@@ -724,10 +724,10 @@ non plus, — recueillis dans ces archives. Aussi
 M. Kretzer n'a-t-il point considéré l'absence des
 œuvres de Gobineau, à Weimar, comme une preuve
 que Nietzsche ne les eût point lues. Il est allé plus
-avant. Il a consulté madame Elisabeth FôrsterNietzsche, sœur du philosophe. Elle n'a fait aucune
+avant. Il a consulté madame Elisabeth Förster-Nietzsche, sœur du philosophe. Elle n'a fait aucune
 difficulté de lui répondre sur-le-champ: Certainement, mon frère a connu les écrits de Gobineau. Et
 comme il l'a vénéré! » Madame Fôrster se souvenait
-d'avoir lu à haute voix l'EÆssai sur l'inégalité des
+d'avoir lu à haute voix l'Essai sur l'inégalité des
 races à son frère, à Bâle, pendant l'un des deux
 hivers 1875-56 ou 1877-78. Elle se souvenait aussi
 qu'après la mort de Gobineau, comme elle déplorait
@@ -823,7 +823,7 @@ et le sens final de l'aristocratisme du comte de Gobineau. C'est là que nous re
 [p. 37] Années de jeunesse (1816-1855)
 L' « Essai sur l'inégalité »
 
-Un savant allemand, à qui M. le professeur Kretzer, de Francfort-sur-le-Meiïn, (1) vantait le génie de
+Un savant allemand, à qui M. le professeur Kretzer, de Francfort-sur-le-Mein, (1) vantait le génie de
 feu le comte de Gobineau, doucha ainsi son interlocuteur:
 
 — Je ne me sens point disposé, dit-il, à introduire
@@ -869,7 +869,7 @@ fort, navigua vers l'Angleterre, traversa la Manche,
 puis, s'étant fixé au pays de Bray, fit souche de la
 famille de Gournay, dont les Gobineau se détachèrent au XV: siècle et formèrent une branche.
 M. de Gobineau accordait sur le tard à cette fantaisie une estime extrême. Ses ouvrages fondamentaux (tels que l'Essai sur l'inégalité des races
-humaines etl Histoire des Perses) n'étaient destinés,
+humaines et l' Histoire des Perses) n'étaient destinés,
 à l'en croire, qu'à servir de « préface » et de commentaire à cette imaginaire histoire. C'est qu'en
 c roman orgueilleux, mais philosophique, il était satisfait d'avoir donné leur achèvement, leur forme
 imagée et vivante, à ses plus chères théories sur la
@@ -1030,7 +1030,7 @@ labeur sévère en suivant sa veine poétique et en
 
 Il parlait volontiers par images,
 écrit madame la comtesse de la Tour, dans la biographie non signée qu'elle a donnée en tête d'Amadis, (1)
-etse laissait entraîner, pour
+et se laissait entraîner, pour
 l''amusement de sa sœur (2) et de ses amis, à l'invention des
 histoires les plus merveilleuses. Très jeune de caractère et
 d'une gaieté enfantine, il exigeait que son auditoire s'assît
@@ -1042,7 +1042,7 @@ l'abandonna jamais, fut le soleil de sa vie.
 ( Plon, 1887. — Il existe deux sources originales de la biographie de Gobineau, excellentes toutes deux. La première est cette
 Préface du poème posthume d'Amadis, édité par l'amitié pieuse de
 la comtesse de la Tour. L'autre se trouve en tête de la seconde
-édition de lPÆssai sur linégalité (Firmin-Didot, 1884); elle est
+édition de l'Essai sur linégalité (Firmin-Didot, 1884); elle est
 l'œuvre de feu le comte de Basterot.
 
 (2) Marie-Caroline-Hippolyte de Gobineau. Entra en religion, et
@@ -1067,7 +1067,7 @@ porte sur lui. Et plus tard, quand la tourmente de
 Février et de Juin 48 avive après elle les espérances
 
 (1) Le Prisonnier Chanceux, trois volumes, Paris, Louis Chlendowski, 1847; Ternove, Bruxelles, Livourne et Leipsig, Meline,
-Cans et C:°, deux volumes, 1848; ete. — La Chronique rimée de Jean
+Cans et C:°, deux volumes, 1848; etc. — La Chronique rimée de Jean
 Chouan et de ses compagnons (Paris et Leipsig, Franck, 1846), et Les
 Adieux de Don Juan, drame romantique en un prologue et trois actes
 (Paris, Jules Labitte, 1844) sont aussi de cette époque.
@@ -1127,7 +1127,7 @@ Il avait un certain goût pour la force,
 et la basse et féroce
 population métisse des grandes villes lui inspirait un profond dégoût.
 (1) Anecdote contée par M. Jacques Morland.
-(2) Biographie de la seconde édition de lPÆssai. — Cette biographie est signée d'un simple
+(2) Biographie de la seconde édition de l'Essai. — Cette biographie est signée d'un simple
 
 la vie et les prophéties du comte de Gobineau
 
@@ -1375,7 +1375,7 @@ fût porté à admettre la diversité fondamentale
 des types ethniques, aux périodes d'apparition de
 l'espèce humaine sur la planète Terre. Mais, soit
 soumission concertée à la cosmogonie de la Genèse, soit réserve prudente et doute scientifique,
-auteur de l'Æssai n'a osé nulle part l'assertion
+auteur de l'Essai n'a osé nulle part l'assertion
 catégorique, dont le croyant, le savant, et le philosophe auraient pu sévèrement lui demander
 compte, à des titres divers: il a eu l'esprit de fortifier sa méthode, en prohibant à ses recherches les
 brumes de la préhistoire.
@@ -1416,7 +1416,7 @@ faire sortir que le mélange, alors la doctrine des Unitaires
 se trouve bien pressée et ne peut se soustraire à reconnaître que, du moment où les types sont si complètement
 héréditaires, si constants, si permanents, en un mot, malgré
 les climats et les temps, l'humanité n'est pas moins complètement et inébranlablement partagée que si les distinctions
-spécifiques prenaient leur source dans une diversité prèmitive d'origine. (1)
+spécifiques prenaient leur source dans une diversité primitive d'origine. (1)
 
 [p. 61] Cette permanence est, selon Gobineau, un fait
 d'expérience, une loi de la nature: elle se constate
@@ -1482,11 +1482,11 @@ espèce.
 Ainsi, de son propre aveu, la « civilisation » a
 pour terme indispensable le mélange des races.
 Seules, se: civilisent les races d'hommes capables de
-se croiser avec d'autres races. Gette thèse est neuve,
+se croiser avec d'autres races. Cette thèse est neuve,
 ingénieuse. Elle paraît en harmonie avec les données
 de l'histoire. Mais vous apercevez déjà son très apparent désaccord avec la théorie gobinienne de la
 « dégénération ». Car si l'aptitude au croisement est
-cipilisatrice (donc heureuse), — par quelle étrangeté l'effet des croisements tourne-t-il du favorable
+civilisatrice (donc heureuse), — par quelle étrangeté l'effet des croisements tourne-t-il du favorable
 au pernicieux, et devient-il soudain l'instrument de
 la décadence?
 
@@ -1546,7 +1546,7 @@ mauvais et nuisibles. Les petits ont été élevés. Malheureusement les grands,
 un mal que rien ne compense ni ne répare... Si donc les mélanges sont, dans une certaine limite, favorables à la masse
 de l'humanité, la relèvent et l'ennoblissent, ce n'est qu'aux
 dépens de cette humanité même, puisqu'ils l'abaissent,
-lénervent, l'humilient, l'élètent dans ses plus nobles éléments, et quand bien même on voudrait admettre que mieux
+lénervent, l'humilient, l'étêtent dans ses plus nobles éléments, et quand bien même on voudrait admettre que mieux
 vaut transformer en hommes médiocres des myriades
 d'êtres infimes que de conserver des races de princes dont
 le sang, subdivisé, appauvri, frelaté, devient l'instrument
@@ -1570,7 +1570,7 @@ découvre ainsi une vue scientifique d'un grand
 prix. Mais cette vue tend à déboucher sur une philosophie de l'histoire qui risquerait d'être une apologie de la mésalliance.. Son idiosyncrasie nobiliaire s''éveille à ce péril; elle se révolte; elle lui
 commande de déshonorer le « mélange », par où
 s'oblitère la pureté des races de héros, et de nier le
-progrès, — füt-ce au prix d'un désaccord, — plutôt
+progrès, — fût-ce au prix d'un désaccord, — plutôt
 que de convenir qu'il soit le résultat du mélange...
 Et voici fondé, selon le triomphe ordinaire
 de nos préférences instinctives sur les idées. qui
@@ -1626,12 +1626,12 @@ temps avant sa mort, et sa Biographie par le comte de Basterot. Le
 texte des deux éditions est identique.
 
 [p. 72] la vie et les prophéties du comte de Gobineau
-Il écyit, sans que sa plume tremble:
+Il écrit, sans que sa plume tremble:
 
-Je ute avec les premiers peuples qui furent jadis,
+Je débute avec les premiers peuples qui furent jadis,
 pour chercher jusqu'à ceux qui ne sont pas encore. (1)
 
-Mais bien grue ses prophéties soient établies sul science:
+Mais bien grue ses prophéties soient établies sur la science:
 
 Personne n'est autorisé à expliquer le jeu compliqué des rapports sociaux, les motifs des élévations et
 des décadences nationales avec l'unique secours des considérations abstraites qu'une philosophie sceptique peut fournir. Puisque les faits positifs abondent désormais, qu'ils
@@ -1649,7 +1649,7 @@ un Gobineau avec un Bonald, un Joseph de Maistre,
 et de présumer qu'il n'a rien ajouté de son cru
 aux lectures qu'il en a pu faire. Comme Gobineau,
 
-Æssai, Dédicace. —
+Essai, Dédicace. —
 
 [p. 73] si ce n'est pas avec la même indépendance d'esprit,
 ni avec la même immensité de connaissances, —
@@ -1953,7 +1953,7 @@ configuration géographique et atmosphérique?
 Renan fut jadis sur le chemin de cette pensée, au
 temps où, dans son désir d'expliquer pourquoi
 Israël fut amené à la notion d'un Dieu unique, il se
-contentait d'indiquer: « Le désertest monothéiste.… »
+contentait d'indiquer: « Le désert est monothéiste... »
 — Et nous savons quel emploi brillant, mais peutla vie et les prophéties du comte de Gobineau
 [p. 84] être assez artificiel, fit, plus tard, M. Taine de la
 « théorie des milieux
@@ -2162,7 +2162,7 @@ Société des études juives, (1) vous trouverez la con-
 (1) La prétendue race juive, conférence donnée à la Société des
 études juives, le 6 décembre 1903, par M. Salomon Reinach,
 membre de l'Institut. — Cette conférence a été publiée par la Revue
-des études juives, dans son fascicule doctobre-décembre 1908.
+des études juives, dans son fascicule d'octobre-décembre 1903.
 
 [p. 95] sultation la plus scrupuleuse et la plus satisfaisante
 sur l'attitude actuelle des anthropologistes en
@@ -2412,7 +2412,7 @@ fut fondée en 1839. Et Broca fonda la Société d'anthropologie de Paris en 185
 
 [p. 105] années après la publication de Y Essai. Rien n'indique
 que M. de Gobineau ait jamais pris une part quelconque aux travaux de cette société. IL n'était pas
-un spécialiste de lethnologie et de l'anthropologie:
+un spécialiste de l'ethnologie et de l'anthropologie:
 il était un historien. Mais parmi les historiens, je
 crois bien qu'il fut le plus original dans sa volonté
 d'extraire de ces sciences une rénovation de la méthode historique et de la philosophie de l'histoire:
@@ -2453,8 +2453,7 @@ de préparer le piédestal majestueux, mais très finement ouvragé, de sa moral
 
 M. de Gobineau ne reconnaît ni les vingt-six variétés de l'espèce humaine discernées par Blumenbach,
 
-[p. 107] ni les sept variétés cataloguées par Prichard.(r)
-Refusani de s'intéresser à l'individu adamite (ou de
+[p. 107] ni les sept variétés cataloguées par Prichard. (1) Refusant de s'intéresser à l'individu adamite (ou de
 formation originelle), il rencontre les « races bien
 caractérisées » (2) au nombre de trois seulement,
 qui sont la blanche, la noire et la jaune. En effet,
@@ -2490,7 +2489,7 @@ limmensité de ces causes ne permet point qu'on les:
 assimile à la mesquine influence des ambiances
 Il n'y eut pas besoin de croisements ethniques pour
 amener ces modifications spéciales; elles préexistèrent à
-tous les alliages. C'estvainement qu'onchercherail aujourd'hui
+tous les alliages. C'est vainement qu'on chercherait aujourd'hui
 à les constater dans l'agglomération métisse qui constitue Ce
 qu'on nomme la race blanche. (1)
 Autrement dit, au commencement était Espèce.
@@ -2566,11 +2565,11 @@ les éléments ethniques qui le forment, dans la proportion où ces éléments s
 former. D'autre part, il sera pourvu de cette « originalité nouvelle ». qui est, selon Gobineau, le produit
 spécifique des combinaisons de races, et vaudra ce
 qu'elle vaut.
-Si vous acceptez ces principes et concédez à Gobineau que les noirs ne palent pas les jaunes, que les
+Si vous acceptez ces principes et concédez à Gobineau que les noirs ne valent pas les jaunes, que les
 jaunes ne valent pas les blancs, que le Sémite originaire ne valait point l'Aryen originaire, — voici
-Idessinée toute l'échelle de la hiérarchie ethnique:
+dessinée toute l'échelle de la hiérarchie ethnique:
 fil ne reste plus qu'à peindre en couleur la multitude de ses échelons. Au reste, je ne vous sollicite
-(point de vous rallier à ces théories, mais seuleiment de les comprendre, et de consentir, en [p. 112] conséla vie et les prophéties du comte de Gobineau
+(point de vous rallier à ces théories, mais seulement de les comprendre, et de consentir, en [p. 112] conséla vie et les prophéties du comte de Gobineau
 quence, un crédit provisoire aux assertions de
 Gobineau: Quand l'histoire,
 
@@ -2586,9 +2585,8 @@ morale historique, M. de Gobineau n'envisage nullement les individus, mais les m
 Je me refuse absolument à cette façon d'argumenter
 qui consiste à dire: Tout nègre est inepte, ma principale
 raison pour men abstenir, c'est que je serais forcé de
-reconnaître, par compensation, que tout Européen est intel.
-ligent, et je me tiens à cent lieues d'un pareil paradoxe.
-Je n'atitendrai pas que les amis de l'égalité des races
+reconnaître, par compensation, que tout Européen est intelligent, et je me tiens à cent lieues d'un pareil paradoxe.
+Je n'attendrai pas que les amis de l'égalité des races
 
 viennent me montrer tel passage de tel livre de missionnaire ou de navigateur, d'où il conste (2) qu'un Yolof s'est
 montré charpentier vigoureux, qu'un Hottentot est devenu
@@ -2596,12 +2594,12 @@ bon domestique, qu'un Cafre danse et joue du violon, et
 qu'un Bambara sait l'arithmétique...
 
 Je vais même plus loin que mes adversaires, puisque je
-ne révoque pas en doute qu'un bon nombre de chefs nègres]
+ne révoque pas en doute qu'un bon nombre de chefs nègres
 
-(2) Consrer, dit Littré, v. n. et impersonnel. Terme de jurispru
-dence. Etre bien établi d'une façon certaine. — « Par lesquelle;
+(1) Essai, I, 14. (2) Conster, dit Littré, v. n. et impersonnel. Terme de jurisprudence.
+Etre bien établi d'une façon certaine. — « Par lesquelles lettres
 
-lettres il constera qu'il fait rémission. » (Bossuet, Déf)— Vieux.
+il constera qu'il fait rémission. » (Bossuet, Déf.) — Vieux.
 
 [p. 113] dépassent, par la force et l'abondance de leurs idées, par la
 puissance de combinaison de leur esprit, par l'intensité de
@@ -2634,7 +2632,7 @@ dissemblables, très inégales, (1) ou, pour mieux dire, en
 
 (1) On reconnaît ici les « maîtres » et les « esclaves » de
 
-la vie et les prophéties du comie de Gobineau
+Nietzsche.
 [p. 114] une série de catégories subordonnées les unes aux autres et
 où le degré d'intelligence marque le degré d'élévation.
 
@@ -2743,12 +2741,12 @@ que la créature mélanienne préfère, la musique tient la première place, en 
 avec excès; pourtant, combien il reste étranger à ces conventions délicates par lesquelles l'imagination européenne
 a appris à ennoblir les sensations!
 Dans l'air charmant de Paolino du Mariage secret:
-Pria che spunii ciel l'aurora, etc...
+Pria che spunti in ciel l'aurora, etc...
 la sensualité du blanc éclairé, dirigée par la science et la
 réflexion, va, dès les premières mesures, se faire, comme
 où dit, un tableau. La magie des sons évoque autour de lui
 un horizon fantastique où les premières lueurs de l'aube
-jonchentun ciel déjà bleu! L'heureux auditeur sent la fraîche
+jonchent un ciel déjà bleu! L'heureux auditeur sent la fraîche
 chaleur d'une matinée printanière se répandre et le pénétrer
 dans cette atmosphère idéale où le ravissement le transporte.
 Les fleurs s'ouvrent, secouent la rosée, répandent discrètement leurs parfums au-dessus du gazon humide parsemé
@@ -2860,7 +2858,7 @@ bourgeoisie que tout civilisateur désirerait choisir pour
 
 (1) Un dernier rapprochement, fort piquant, m'a été signalé par
 mon maître M. Jalliffier; il se rapporte à la théorie esthétique
-offerte par lÆssai. Cette théorie, ainsi qu'on vient de voir,
+offerte par l'Essai. Cette théorie, ainsi qu'on vient de voir,
 consiste à tenir le « génie artistique » pour « également étranger aux trois grands types », et naissant de « hymen des
 blancs avec les noirs ». Or, on retrouve exactement la même
 théorie chez Viollet-le-Duc (Dictionnaire raisonné de l'architecture
@@ -2874,12 +2872,12 @@ pas douteux qu'il l'ait mis à contribution. En effet, après avoir
 déclaré que « toute explosion d'art, et la sculpture en première
 
 [p. 126] base de sa société: ce n'est cependant pas de quoi créer
-cette société ni lui donner du nerf, de la beauté et de laction. (1)
+cette société ni lui donner du nerf, de la beauté et de l'action. (1)
 
 Seuls, les peuples blancs engendrent ces facteurs
 essentiels. La beauté physique, la puissance intellectuelle, l'énergie réfléchie, la persévérance, « un
 instinct extraordinaire de l'ordre, non plus seulement comme gage de repos et de paix, mais comme
-moyen indispensable de conservation, ef, en même
+moyen indispensable de conservation, et, en même
 temps, un goût prononcé pour la liberté, même
 extrême », (2) — tels sont les attributs du blanc. Et
 ces dons ont assuré sa suprématie sur le globe. Enfin, la caractéristique de l'homme blanc est son
@@ -2897,7 +2895,7 @@ les « singulières évolutions de Part de la sculpture pendant le
 moyen-âge ». Ensuite, il esquisse un portrait des blancs, des noirs
 et des jaunes, des Aryens et des Sémites, copié dans l'Essai à ce
 point que, seul avec M. de Gobineau peut-être, il orthographie
-partout « Aryans? et non pas « Aryens ». — En chemin, cette
+partout « Aryans », et non pas « Aryens ». — En chemin, cette
 phrase donne à rêver: « La philologie, écrit Viollet-le-Duc, a démontré que les Sémites ne sont pas des Aryans…. »
 
 [p. 127] attribuent plus de prix, ils la ménagent davantage, en
@@ -2913,10 +2911,10 @@ sont, également, inconnus aux jaunes et aux noirs. (1)
 Entre tous les blancs, les Aryens (ou « Arians
 sont nobles. Leur nom même est le plus beau
 qu'une race d'hommes pût s'arroger, car il signifie
-honorable. (Rapprochez la racine du grec 'Apns
+honorable. (Rapprochez la racine du grec Ἄρης
 « qui personnifie l'être honorable par excellence, le
-dieu des batailles, le héros parfait », (2) et de l'allemand Æhre, synonyme d'honneur. On la retrouve
-encore dans le grec àpert, c'est-à-dire « vertu »). —
+dieu des batailles, le héros parfait », (2) et de l'allemand Ehre, synonyme d'honneur. On la retrouve
+encore dans le grec ἀρετή, c'est-à-dire « vertu »). —
 Visage harmonieux, stature élancée, magnifique vigueur musculaire, carnation blonde, voilà l'Aryen!
 M. de Gobineau n'hésite que sur la couleur des
 yeux. La raison de ce doute ne serait-elle point que
@@ -2996,7 +2994,7 @@ masses noires de la vallée du Nil. — L'Assyrie,
 phénicienne et juive, est la seule civilisation proprement sémitique qu'ait connue l'histoire. — L'antique société chinoise est née d'une alluvion aryenne
 sur couches jaunes. Dans les temps modernes, les
 Chinois ont été deux fois conquis. Mais ils ont éliminé leurs vainqueurs mongols, et élimineront de
-même leurs vainqueurs mandchoux:
+même leurs vainqueurs mandchoux: Ils
 
 leur ont imposé le respect de leurs mœurs; ils leur ont
 beaucoup donné, et n'en ont presque rien reçu. Une fois,
@@ -3030,7 +3028,7 @@ semble donc entraîné dans le sens de la civilisation chinoise par les résulta
 et en même temps il y résiste par l'effet de principes ethniques qui n'appartiennent pas au sang finnois. En effet, il
 existe certainement dans la population japonaise une forte
 dose d'alliage noir, et peut-être mème quelques éléments
-blancs dans les hautes classes de la société. Ce qui confirj merait l'idée que des colonies de race blanche ont civilisé
+blancs dans les hautes classes de la société. Ce qui confirmerait l'idée que des colonies de race blanche ont civilisé
 primitivement la population malaise qui fait le fond de ce
 (1) Écrit en 1853, C'est-à-dire quinze années avant la Révolution
 japonaise.
@@ -3088,8 +3086,8 @@ Voilà bien le type du Grec trempé de phénicien; voilà
 lhomme qui nommerait certainement, dans sa généalogie,
 plus de mères chananéennes que de femmes arianes. Courageux, mais seulement quand il le faut, astucieux par préférence, sa langue est dorée, et tout imprudent qui l'écoute
 plaider est séduit. Nul mensonge ne l'effraye, nulle fourberie
-ne l''embarrasse, aucune perfidie ne lui coûte. Il sait tout.
-EÉloquent, artiste, fourbe et dangereux, c'est un compatriote,
+ne l''embarrasse, aucune perfidie ne lui coûte. Il sait tout...
+Éloquent, artiste, fourbe et dangereux, c'est un compatriote,
 
 la vie et les prophéties du comte de Gobineau
 [p. 134] un émule du pirate-marchand né à Sidon, du sénateur qui
@@ -3139,7 +3137,7 @@ Perside, mais aussi plus d'Hellade: l'univers occidental
 n'avait désormais qu'une seule civilisation. (2)
 
 L'unité spécieuse du monde hellène se réalise
-ainsi dans la déchéance politique et morale, conséquerce du déséquilibre ethnique:
+ainsi dans la déchéance politique et morale, conséquence du déséquilibre ethnique:
 
 En substituant l'orgueil factice du citoyen au légitime
 sentiment de dignité de la créature pensante, le système
@@ -3168,8 +3166,7 @@ dans le vrai sens du mot. (1)
 Un seul homme fit exception, — Socrate: A
 En cherchant à rendre l'idée du vice et de la vertu indépendante de l'intérêt politique, et à élever l'homme intérieur
 à côté et en dehors du citoyen, ce rhéteur avait au moins
-entrevu la difficulté... Socrate était lantagoniste du patriotisme absolu. À ce titre, il méritait que le système le frap- À
-pat.
+entrevu la difficulté... Socrate était lantagoniste du patriotisme absolu. À ce titre, il méritait que le système le frappât. (2)
 Voilà, sur Socrate, un jugement dont l'exacte
 contre-partie est dans Nietzsche. Rappelez-vous le
 
@@ -3177,7 +3174,7 @@ contre-partie est dans Nietzsche. Rappelez-vous le
 
 (2) Essai, IV, 3.
 
-[p. 137] « problème de Socrate, » dans Gützen-Dämmerung.
+[p. 137] « problème de Socrate, » dans Götzen-Dämmerung.
 Gobineau déclare: — Socrate fut un noble Hellène,
 un aristocrate. — Et Nietzsche de répliquer:
 
@@ -3323,7 +3320,7 @@ trois civilisations, — alléghanienne, péruvienne et
 mexicaine, — rencontrées au seizième siècle par les
 conquérants espagnols, résultaient de la fécondation
 des métis noirs-jaunes d'Amérique (prétendue race
-rouge) par d'aventureux navigateursislandais, héros
+rouge) par d'aventureux navigateurs islandais, héros
 de la mer... Voilà pour les aborigènes. Et la descendance des colons anglo-saxons agonise:
 
 Pour peu que le mouvement qui pousse chaque année
@@ -3332,7 +3329,7 @@ le sol américain se soutienne encore quelque temps, avant
 
 la fin du siècle, la race nationale sera en partie éteinte. Du
 reste, elle est déjà fortement affaiblie par les mélanges. Elle
-continuera sans doute quelque temps encore à donner lapparence de l'impulsion; puis cette apparence s'effacera, et
+continuera sans doute quelque temps encore à donner l'apparence de l'impulsion; puis cette apparence s'effacera, et
 l'empire sera tout à fait aux mains d'une famille mixte, où
 l'élément anglo-saxon ne jouera plus qu'un rôle des plus
 subordonnés.
@@ -3463,7 +3460,7 @@ ont paru, paraissent et paraîtront sur la terre, et ils finissent
 un jour par résumer leurs sentiments en ces mots, qui,
 comme l'outre d'Eole, renferment tant de tempêtes: « Tous
 les hommes sont frères! » (1)
-Ne Done, l'égalité n'est pas: elle devient. Elle est le
+Donc, l'égalité n'est pas: elle devient. Elle est le
 produit, — le funeste produit, — des mélanges de
 
 la vie et les prophéties du comte de Gobineau
@@ -3516,7 +3513,7 @@ pareilles dans les instincts, mesures analogues dans les
 facultés, et ce niveau général, encore une fois, sera de la
 plus révoltante humilité (4).
 
-la vie et les prophéties [p. 150] du comie de Gobineau
+la vie et les prophéties [p. 150] du comte de Gobineau
 
 La vie de l'humanité prend ainsi une signification d'ensemble qui rentre absolument dans l'ordre des manifestations cosmiques.
 
@@ -3603,12 +3600,12 @@ thèmes: « Le fanatisme, le luxe, les mauvaises
 mœurs et l'irréligion n'amènent pas nécessairement
 la chute des sociétés; le christianisme ne crée pas
 
-Ungleichheit menschlicher. Racen hauptsächlich con sprachwissenschaftlichen Standpunkte, unter besonderer Berücksichtigung von des
+Ungleichheit menschlicher Racen hauptsächlich von sprachwissenschaftlichen Standpunkte, unter besonderer Berücksichtigung von des
 von Gobineau
 
 (2) Schopenhauer, Parerga und Paralipomena. — La citation de
-Gobineau est empruntée au chapitre de lÆssai (VI, 3) intitulé
-Capacilé des races germaniques natives.
+Gobineau est empruntée au chapitre de l'Essai (VI, 3) intitulé
+Capacité des races germaniques natives.
 
 [p. 157] et ne transforme pas l'aptitude civilisatrice ». Par
 lettre, il en fit ses compliments à l'auteur:
@@ -3639,7 +3636,7 @@ leur perspicacité n'anticipait point sur l'histoire
 des idées et des faits, jusqu'à prévoir les événe-
 
 (1) Lettre non datée, mais qui est sans doute de 1854. — Les
-letires de Mérimée à M. de Gobineau ont été publiées par M. Schemann (Æeoue des Deux-Mondes des 15 octobre et 1* novembre 1902).
+letires de Mérimée à M. de Gobineau ont été publiées par M. Schemann (Revue des Deux-Mondes des 15 octobre et 1* novembre 1902).
 
 [p. 158] ments dont l'étrange force a partout rajeuni l'instinct de race à la fin du XIX: siècle.
 Aujourd'hui seulement, instruits comme nous
@@ -3716,7 +3713,7 @@ crois, M. de Gobineau qu'en un seul endroit. C'est
 dans Leurs Figures. Ainsi parle M. Maurice
 Barrès :
 
-Chéramy, avoué de M. Eifrel et disciple de Stendhal et
+Me Chéramy, avoué de M. Eifrel et disciple de Stendhal et
 de Gobineau, put noter ces expressions caractéristiques,
 
 « la main-d'œuvre blanche... la main-d'œuvre noire, qui
@@ -3830,7 +3827,7 @@ justement servent d'assises à la doctrine du nationalisme contemporain, comme o
 textes significatifs, qu'il m'est advenu de lire devant
 
 vous. Mais autant le nationalisme nécessiterait, pour
-être efficace, que limmobilité de la race, et, avec;
+être efficace, que l'immobilité de la race, et, avec;
 elle, des traditions et des cultures, fût une possibilité
 historique: autant l'auteur de l'Essai constate que
 la mobilité de ces éléments est le facteur caché de
@@ -3927,7 +3924,7 @@ ont pour eux les « lois immuables du monde ». Tandis que le nationalisme est d
 l'histoire.
 
 Si les théoriciens lettrés du nationalisme ont
-médité comme il convenait sur la doctrine de l'Æssai, comment n'approuverait-on pas leur silence?
+médité comme il convenait sur la doctrine de l'Essai, comment n'approuverait-on pas leur silence?
 
 Certes, Gobineau est leur maître. Maïs quel maître
 déconcertant! Isoler la nation parmi les nations et
@@ -4362,7 +4359,7 @@ se connurent dans la famille Scheffer, un peu avant
 le mariage de M. Renan, (i) et ne se perdirent jamais de vue dans la vie. M. de Gobineau
 (1) Vraisemblablement, fin 1854. En effet, M. de Gobineau partit
 pour la Perse au début de 1855, et il y passa trois années. D'autre
-part, M. Renan, qui épousa mademoiselle Scheffer au mois de tembre 1856, ne commença d'être reçu dans la famille Scheffer
+part, M. Renan, qui épousa mademoiselle Scheffer au mois de septembre 1856, ne commença d'être reçu dans la famille Scheffer
 que deux années auparavant.
 
 [p. 188] était de sept ans l'aîné. Et dans les premiers entretiens qu'apparemment ils eurent ensemble sur les
@@ -4381,13 +4378,13 @@ Or, tout porte à croire que ce fut après.
 
 Consultons les dates.
 
-Les deux premiers tomes de l'Æssai sur l'inég'alité ont paru en 1853. L'Histoire générale des langues sémitiques, d'Ernest Renan, en 1855. (2) Mais
+Les deux premiers tomes de l'Essai sur l'inég'alité ont paru en 1853. L'Histoire générale des langues sémitiques, d'Ernest Renan, en 1855. (2) Mais
 le premier manuscrit du travail de Renan avait
 été présenté au concours du prix Volney, en 1847.
 Pour affirmer l'influence de l'Essai sur l'Histoire
 
 (G) Madame Psichari se souvient d'avoir entendu dire à son père
-que la lecture de P£ssai lui avait « beaucoup appris ».
+que la lecture de l'Essai lui avait « beaucoup appris ».
 
 (2) M. de Boisjolin et M. Kretzer ont donné par erreur la date
 de 1859. L'édition originale du livre de Renan est de 1855. La
@@ -4532,7 +4529,7 @@ seule Italie révélait jadis à l'auteur de la Chartreuse les élans de la pass
 vanité, insoucieuse du ridicule, et telle enfin (il faut
 en convenir) qu'il lui arrive aussi parfois de pousser
 dans les pays du nord... — M. de Gobineau réinventa les Persans et la Perse, à son usage, comme
-Stendhal avait réinpenté l'Italie et les Italiens.
+Stendhal avait réinventé l'Italie et les Italiens.
 
 Ce premier séjour en Perse enrichit son tempérament, en renouvelant sa culture, et laissa dans sa
 vie une empreinte exquise. Vieux, il eût souhaité
@@ -4616,7 +4613,7 @@ science asiatique, M. de Gobineau avait les moyens d'ou-
 Birmanie, la Malaisie, le Japon et les Etats-Unis (Plon, 1879). —
 M. de Gobineau est nommé dans le premier de ces ouvrages
 
-[p. 197] (page 26). vrir le chemin difficile des khanats de l'Asie centrale à
+[p. 197] vrir le chemin difficile des khanats de l'Asie centrale à
 M. de Rochechouart qui s'offrait pour cette intéressante
 mission.
 
@@ -4627,7 +4624,7 @@ Chimérique! tel est bien le reproche que M. de
 Gobineau était destiné à rencontrer sur tous les
 domaines. — En 1859, il avait eu des démêlés avec
 le Journal asiatique, à propos de ses premières
-avait servi de conciliateur. Et parlant de M. de Gobineau, l'érudit M. de Mobhl avait dit à Mérimée:
+avait servi de conciliateur. Et parlant de M. de Gobineau, l'érudit M. de Mohl avait dit à Mérimée:
 
 Je désire bien ardemment qu'il prouve [son dire] et nous
 délivre du scythique, mais qu'il le prouve en donnant sa
@@ -4800,7 +4797,7 @@ les étudier dans leur ordre strictement chronologique. Cela aurait d'autant moi
 À (1) On sait, d'autre part, l'enthousiasme de Guillaume II pour les
 écrits de M. Houston Stewart Chamberlain. Or, ce dernier, bien
 quil ait pris le parti de s'en taire, n'est qu'un audacieux adaptateur
-—. de lÆssai sur l'inégalité des races humaines. — Il s'est « annexé »
+—. de l'Essai sur l'inégalité des races humaines. — Il s'est « annexé »
 l'œuvre du comte de Gobineau, dit M. Ernest Seillière (Journal des
 Débats, 17 août 1904). Et M. le Dr. Kretzer écrit: « Le livre de Chamberlain eût été simplement impossible sans Gobineau: ce n'est
 autre chose, en somme, qu'une transposition des théories gobiniennes par un lecteur pensant et jugeant par lui-même. » (Eugen
@@ -4903,10 +4900,9 @@ de tenir place dans des séries historiques, et c'est ainsi que
 j'ai pu former une collection qui m'a aidé plusieurs fois
 déjà et m'aide en ce moment surtout à jeter une lumière
 utile au milieu des annales iraniennes.
-J'ai des pierres qui viennent du Kaboul, d'autres de dahar, de Merw, du nord des provinces caspiennes, du Fars
+J'ai des pierres qui viennent du Kaboul, d'autres de Kandahar, de Merw, du nord des provinces caspiennes, du Fars
 et de la Susiane, aussi bien que de l'Aragh et de la Mésopotamie... Tracées sur améthyste, grenat, sardoine, onyx,
-cornaline, jaspe et toutes les espèces d'agate, les intailles
-. sont d'abord purement grecques quant au style, pas toujours
+cornaline, jaspe et toutes les espèces d'agate, les intailles sont d'abord purement grecques quant au style, pas toujours
 quant aux sujets. Je possède un nicolo de travail d'ailleurs
 médiocre, où l'on voit un personnage coiffé du bonnet
 parthe triangulaire et qui poignarde un démon... (1)
@@ -4914,7 +4910,7 @@ Ailleurs, « trois cylindres en jaspe vert et une
 _cornaline ovale » lui donneront, par leurs figurines,
 . la « preuve matérielle d'une accession des populations helléniques aux dogmes orientaux. (2) » Ou
 bien, il contera avec amour la conquête qu'il sut
-faire du Koush-namebh, ce rarissime manuscrit d'un
+faire du Koush-nameh, ce rarissime manuscrit d'un
 poème historique persan, égalé par lui en valeur au
 
 (1) VI, 3. — (L'Iran sous les Parthes). à
@@ -4982,7 +4978,7 @@ puis vous rapporter l'opinion d'un James Darmesteter: il aimait infiniment cette
 [p. 210] Perses, et louait M. de Gobineau d'avoir parfaitement senti et compris l'Iran.
 
 Pour moi, je veux me contenter d'attirer ici votre
-attention sur ce quim'apparaît comme sa conception
+attention sur ce qui m'apparaît comme sa conception
 doublement symbolique de l'histoire..
 
 La méthode moderne, familière à la science allemande, traite l'histoire ancienne par grandes masses,
@@ -5237,7 +5233,7 @@ les Normands, se seraient trouvés sur les rives du Nil, sur
 les bords de la mer des Indes, dans des cités construites au
 fond du golfe d'Oman, non moins que sur les plaines centrales de la Perse, de la Mésopotamie et du Taurus. L'histoire complète eût été changée, et nous ne pouvons guère
 
-nous rendre un compte quelque peu exact des immenses difJférences que l'humanité pensante aurait eu à subir. Cependant nous parvenons à comprendre que le centre du monde
+nous rendre un compte quelque peu exact des immenses différences que l'humanité pensante aurait eu à subir. Cependant nous parvenons à comprendre que le centre du monde
 fût resté aux environs de la Mésopotamie, et que Londres et
 Paris ne se seraient jamais mirées, telles qu'elles sont
 : aujourd'hui, dans les eaux de la Tamise et de la Seine.
@@ -5364,7 +5360,7 @@ la plus commode et la moins mensongère.
 Je songe ici à cette maxime que M. de Gobineau
 répétait volontiers à la fin de sa vie, dans ses entretiens familiers: « Ce que l'on apprend, disait-il,
 n'est qu'une porte que l'on ouvre sur l'immensité;
-plus il y a d'ouvertures, plus le regard y pénè-
+plus il y a d'ouvertures, plus le regard y pénètre. » (1)
 
 Les livres de notre premier groupe vont nous
 montrer un Gobineau en train de se renouveler et d'apprendre. Grâce à eux, nous prendrons sur le fait sa curiosité instinctive, et nous
@@ -5593,7 +5589,7 @@ est dissimulée à ce point que le plus souvent elle
 — (Aden).
 
 [p. 235] échapperait à un lecteur non prévenu, qui n'aurait
-pas lu l'Æssai sur l'inégalité.
+pas lu l'Essai sur l'inégalité.
 
 Ce qui me paraît non moins remarquable, c'est la
 démarche assouplie et le ton plus reposé de l'auteur.
@@ -5617,7 +5613,7 @@ Les marchands sont assis sur le rebord des boutiques, où
 les marchandises s'étalent avec un art d'exposition que
 nous avons perfectionné. Les loutys coudoient la foule, le
 bonnet de travers, la poitrine débraillée, la main sur le
-gàmà. Les aveugles chantent. Un raconteur d'histoire s'est
+gâmâ. Les aveugles chantent. Un raconteur d'histoire s'est
 emparé du chemin et hurle à pleins poumons les douleurs
 ou les attendrissements ou les paroles édifiantes d'un roman.
 Là, passent des Kurdes avec leur turban énorme et leur
@@ -5649,7 +5645,7 @@ tête, par-dessus le voile bleu, et retombe devant jusqu'à
 terre, et rend impossible d'apercevoir ni de deviner les
 traits. Un carré brodé à la hauteur des yeux, leur permet de
 voir très bien et de respirer à travers ce rou-bend ou lien de
-visage. Sous le voile bleu appelé {chader, qui est surtout
+visage. Sous le voile bleu appelé tchader, qui est surtout
 destiné à envelopper depuis la tête jusqu'aux genoux de la
 personne, se met encore un vaste pantalon à pied qui contient les jupes et qu'on ne revêt que pour sortir. Ainsi calfeutrées, enfermées, les femmes cheminent en traînant leurs
 petites pantoufles à talons avec un balancement qui n'a rien
@@ -5734,7 +5730,7 @@ système :
 M. de Gobineau,
 écrit M. Oppert,
 déchiffra quatre fois de suite les mêmes
-textes cunéiformes, chaque fois d'une facon toute différente,
+textes cunéiformes, chaque fois d'une façon toute différente,
 mais toujours avec un succès égal, et lut le même texte de
 sept manières différentes, de droite à gauche, de gauche à
 droite, de haut en bas, de bas en haut, diagonalement de
@@ -5837,7 +5833,7 @@ en Perse sur l'histoire, la poésie, La philosophie, les sciences occultes, etc.
 perpétuait très vivante dans certains milieux théosophiques, en
 un temps où son œuvre était entièrement oubliée du grand public.
 
-[p. 244] aux prises de la science, et se manifestent, chez certains êtres très nerveux, par d'étranges dons divimnatoires…
+[p. 244] aux prises de la science, et se manifestent, chez certains êtres très nerveux, par d'étranges dons divinatoires...
 Du reste, il convient de se montrer très prudent
 sur le terrain où je risque cette conjecture, lorsqu'on
 n'y est en somme autorisé que par certains linéaments et certaines touches à peine accentuées de
@@ -5854,7 +5850,7 @@ Cet ouvrage est recommandable au premier chef,
 de Gobineau sur Les religions et les philosophies dans l'Asie centrale est épuisé sans qu'un de ses compatriotes ait eu la pensée
 de le remettre sous les yeux du public. Cest un auteur allemand qui réédite aujourdhui le livre de l'illustre Français. Le
 fait est assez extraordinaire pour mériter une explication... »
-M. Schemann fait ensuite connaître l'existence de laæ« Société Gobineau », fondée par lui en 1894: « Le premier but de cette association fut de rassembler les fonds nécessaires pour les éditions
+M. Schemann fait ensuite connaître l'existence de la «  Société Gobineau », fondée par lui en 1894: « Le premier but de cette association fut de rassembler les fonds nécessaires pour les éditions
 allemandes; le second — celui dont je m'occupe présentement —
 est La réimpression des œuvres épuisées et la publication des œuvres
 posthumes du comte de Gobineau. »
@@ -5867,7 +5863,7 @@ volume signé de lui qui a jusqu'ici le mieux réussi
 en France. Renan le cite avec éloge à la fin de ses
 Apôtres. (1) Et M. Albert Sorel écrit: « Quand je
 rencontrai le comte de Gobineau, je n'avais lu de lui
-que son Æssai sur les religions et philosophies dans
+que son Essai sur les religions et philosophies dans
 l'Asie centrale, qui est demeuré, pour moi, son
 ouvrage le plus original, le plus accompli, et qui
 aurait dû suflire à sa réputation. » (2).
@@ -6062,15 +6058,15 @@ conscience de chaque fidèle, c'est le même que celui prêté
 par M. Proudhon à ce qu'il appelle Justice, et en analysant
 de près les deux conceptions, peut-être Les trouverait-on
 plus étroitement parentes qu'il ne semble. De cela je conla vie et les prophéties du comte de Gobineau
-[p. 252] clurai qu'en fait d'idées dissolvantes, le bäbysme peut
+[p. 252] clurai qu'en fait d'idées dissolvantes, le bâbysme peut
 servir de preuve que les Orientaux ne sont pas en arrière
-de nous. Si le bäbysme est une utopie, des utopies semblables existent également chez les sectes philanthropiques
+de nous. Si le bâbysme est une utopie, des utopies semblables existent également chez les sectes philanthropiques
 d'Angleterre, d'Allemagne et de France; s'il est susceptible
 de recevoir une réalisation, les utopies européennes pourront également, sous une forme ou sous une autre, faire
 subir quelque jour à une portion quelconque de nos
 sociétés, les effets de leur expérimentation. (1)
 
-Le Bäb, dans son adolescence, ne s'était pas seulement adonné à l'étude des doctrines guèbres: il
+Le Bâb, dans son adolescence, ne s'était pas seulement adonné à l'étude des doctrines guèbres: il
 avait lu les évangiles dans les traductions répandues
 par les missions protestantes. Et souvent il avait
 conversé avec les juifs de Schyraz. Or, les juifs
@@ -6235,8 +6231,7 @@ M. de Gobineau aurait pu tout aussi bien leur
 [p. 258] offrir l'Éthique de Spinoza, ou la Logique de
 Hegel. Mais il ne le fit point, et nous en dit les
 raisons :
-J'ai donc procuré aux Persans le Discours sur la Mé-
-thode. (r) Il m'a paru que, dans toute notre philosophie, rien
+J'ai donc procuré aux Persans le Discours sur la Méthode. (1) Il m'a paru que, dans toute notre philosophie, rien
 ne pouvait avoir chance de produire des résultats plus singuliers parmi eux. Ils ne sont pas gens à tomber dans les
 excès de la méthode expérimentale, et il n'y a pas d'apparence qu'on supprime jamais chez eux l'abus de l'induction. On n'en voit pas davantage qu'ils arrivent à tirer du
 cogito ergo sum le parti modéré auquel les Européens ont
@@ -6415,8 +6410,8 @@ rouge; Akrivie Phrangopoulo; et la Chasse au
 
 De l'avis unanime des « gobiniens », la plus
 
-[p. 269] accomplie de ces trois nouvelles est Akripie
-Phrangopoulo (à).
+[p. 269] accomplie de ces trois nouvelles est Akrivie
+Phrangopoulo (1).
 Je me suis promis de vous la conter.
 
 Elle nous transporte à Naxie, dans l'archipel
@@ -6558,7 +6553,7 @@ heures à arpenter le pont, en regardant la mer:
 
 Le ciel de la nuit était limpide et profond, la lune étincelante; chacune des milliers d'étoiles flamboyait; certainement son âme ne brillait pas moins en lui-même. Elle passait, comme un général d'armée, une étrange revue; celle
 des formes charmantes auxquelles depuis qu'elle se connaissait elle avait voué, ne fût-ce qu'une semaine, un sentiment de tendre admiration. La fraîche Irlandaise aux traits
-fins qui l'avait fait rêver quand il était sorti d'Eton; Moily
+fins qui l'avait fait rêver quand il était sorti d'Eton; Molly
 Greeves, qui avait tant pleuré quand il avait quitté la maison de son oncle après son premier congé; Catherine
 Ogleby, à laquelle il avait été fiancé, et qui avait épousé un
 officier des gardes pendant son séjour en Chine; Mercédès
@@ -6629,7 +6624,7 @@ des fois depuis quelques mois déjà, et à chaque rencontre,
 il trouvait plus difficile de résoudre le problème, ou, pour
 mieux dire, il descendait un degré de plus vers une réponse
 méprisante. Cétait à ce tournant de son existence que la
-fortune l'amenait à Naxos, où rien de ce qu'il avast contemplé jusqu'alors n'existait, et elle lui montrait Akrivie.
+fortune l'amenait à Naxos, où rien de ce qu'il avait contemplé jusqu'alors n'existait, et elle lui montrait Akrivie.
 
 Fort incertain malgré tout, hésitant encore si
 cette belle fille n'est qu'une magnifique créature
@@ -7159,7 +7154,7 @@ distraire à cette analyse, en consultant dans
 sa mémoire, — comme nous y invite Conrad
 Lanze, — « la liste des gens que vous connaissez
 de près ou de loin ». Pour moi, elle m'a persuadé que
-si la mixture émbécile-drôle est peut-être la plus
+si la mixture imbécile-drôle est peut-être la plus
 répandue, la mixture drôle-fils de roi est assurément la plus savoureuse, la mieux faite pour constituer le « Grand Homme ». — (Napoléon et Gœthe
 ne vous apparaissent-ils point comme d'excellents
 exemplaires de ces « drôles » mâtinés de fils de rois
@@ -7301,7 +7296,7 @@ die Zeit).
 (3) Le comte de Gobineau et l'Aryanisme historique, page 354, en
 note.
 
-[p. 299] moins une mine d'idées ef, à sa manière, une création de génie. » (1)
+[p. 299] moins une mine d'idées et, à sa manière, une création de génie. » (1)
 
 Pour moi, je m'étais d'abord senti de fortes
 résistances à l'admiration, lors de mon premier contact avec la Renaissance. Mais j'ai souvent repris
@@ -7814,7 +7809,7 @@ Angleterre; les conflits sont de tous les genres et de tous
 les jours; les intérêts contendants ne prennent pas de
 repos, et aussitôt que le sang germanique, qui faisait marcher le tout d'un pas à peu près égal dans la grande civilisation des xr°, xi° et xu° siècles, commence à se perdre,
 en partie par extinction, en partie par submersion dans
-des mélanges trop variés, onse trouve au seuil d'une situation qui ne permet plus d'espérer, dès le xXv° siècle, que
+des mélanges trop variés, on se trouve au seuil d'une situation qui ne permet plus d'espérer, dès le xXv° siècle, que
 rien de durable, de solide, de sérieux s'établisse dans un
 pays voué tantôt au despotisme, tantôt à l'anarchie. (1)
 
@@ -7875,7 +7870,7 @@ servir l'ambition des conquérants, car avec des phrases et
 du brillant on pouvait la mener partout, licence impossible
 à prendre avec l'ancienne, très obstinée à ne servir que ses
 quarante jours par an, et à passer sa vie au milieu de son
-monde, à moins qu'elle ne courûüt l'univers pour son propre
+monde, à moins qu'elle ne courût l'univers pour son propre
 compte. En réalité, la France avait gagné ce qui devait la
 rendre peu à peu la terreur et l'ennui des nations*voisines:
 ce tempérament remuant et batailleur, insolent et pourfendeur, goguenard et prétentieux de ses armées futures, et elle
@@ -7954,13 +7949,13 @@ sa noblesse pût paraître suspecte à un rigoriste tel
 
 (1) Ottar Jarl, IX, 8. — (Juristes, marchands et soldats).
 
-(2) L'Action francaise, 17 décembre 1904.
+(2) L'Action française, 1er décembre 1904.
 
 [p. 326] que le duc de Saint-Simon, — serait reçu comme
 « vrai noble » par l'école « traditionniste » contemporaine. Car il descendait, sans conteste, d'excellents bourgeois de Gascogne, qui, « s'étant élevés
 à une situation considérée », surent s'y maintenir.
 Du quinzième au dix-huitième siècle, ces fiers
-bourgeois, ses ancêtres, derniers héritiers de l'Aonneur, — sinon du sang d'Ottar Jarl, — achètent des -
+bourgeois, ses ancêtres, derniers héritiers de l'honneur, — sinon du sang d'Ottar Jarl, — achètent des -
 terres à Izon, près d'Anglade et de la Mothe Saint-Sulpice, dans le voisinage de Libourne:
 
 Il est curieux de voir que Matthieu de Gournay, le sénéchal des Landes, avait des droits à Izon comme prévôt de
@@ -8163,7 +8158,7 @@ sévérité? Dans un cercle littéraire, il fut appelé, par un écrivain de:
 beaucoup d'esprit, « Alceste du patriotisme », et si quelque jour
 les pages qu'il écrivit alors sont publiées, on comprendra combien était puissant son amour pour la France. »
 
-(1) Renseignements inédits. — A cette époque de sa vie, il s'amusait pourtant quelquefois à une sorte de sélectionnisme: Quand
+(1) Renseignements inédits. — A cette époque de sa vie, il s'amusait pourtant quelquefois à une sorte de sélectionnisme: «  Quand
 nous le poussions beaucoup en le taquinant, m'écrit madame la
 comtesse de la Tour, il finissait par convenir qu'un mélange bien
 combiné, — prépondérance blanche, pour le génie et l'ordonnance;
@@ -8171,7 +8166,7 @@ un peu de noir, pour laptitude aux arts; un peu de jaune, très
 peu, pour la pratique de la vie, — serait peut-être après tout dans
 les vues de la Providence pour le perfectionnement du genre
 humain. Et alors, quelle destruction de jaunes notre imagination
-arrivait à concevoir! Ce wétaient que des plaisanteries. L'Amadis
+arrivait à concevoir! Ce n'étaient que des plaisanteries. L'Amadis
 est absolument pessimiste, »
 
 Ce pessimisme s'accuse dans la conclusion de l'article que M. de
@@ -8230,7 +8225,7 @@ comte Gobineau, qui vous intéresserait beaucoup, un charmant général génevoi
 
 (1) — « M. de Gobineau voudrait nous ramener au moyen-âge! »
 s'écrie un jour devant lui un ministre italien. Et lui de répliquer:
-— « Oh! pas vous, monsieur... Moi, c'est autre chose! » (Bayreuther Blätter, 11).
+— « Oh! pas vous, monsieur... Moi, c'est autre chose! » (Bayreuther Blätter, V, 11).
 
 (2) Préface d'Amadis. — « Si ses boutades étincelantes, souvent
 ironiques et volontiers paradoxales, plaisaient aux uns, souvent
@@ -8240,7 +8235,7 @@ perte devant des gens hostiles et obtus, il répondit en riant: « Ils
 m'ennuyaient, et je me suis tiré un feu d'artifice à moi-même pour
 me distraire. »
 
-(3) Adelheid von Schorn, Franz Liszt et la princesse de SaynWittgenstein (Souvenirs intimes et correspondance). Traduit de
+(3) Adelheid von Schorn, Franz Liszt et la princesse de Sayn-Wittgenstein (Souvenirs intimes et correspondance). Traduit de
 lallemand par L. de Sampigny. Paris, Dujarric, 1904. — Page
 
 la vie et les prophéties du comte de Gobineau
@@ -8267,12 +8262,12 @@ Wagner lut la Renaissance, puis l'Essai sur l'inégalité des races humaines. En
 1882, M. de Gobineau devint son hôte à Bayreuth.
 
 (1) Adelheid von Schorn, page 331. — Mademoiselle de Schorn
-semble anticiper un peu sur les dates, en ce qui regarde Pintimité
+semble anticiper un peu sur les dates, en ce qui regarde l'intimité de M. de Gobineau et de la famille Wagner.
 
 (2) Voir Première Causerie, page 25. — M. Schemann, dans
 l'introduction à sa traduction allemande de la Renaissance, a dit
 comment la révélation de la pensée gobinienne inspira Religion et
-Art, Héroisme et Christianisme, les derniers écrits théoriques de
+Art, Héroïsme et Christianisme, les derniers écrits théoriques de
 Wagner. — Voir aussi Ernest Seillière, pages 355 et suivantes,
 
 [p. 337] On écoutait, on aimait beaucoup M. de Gobineau
@@ -8298,9 +8293,9 @@ son délabrement. Les médecins lui firent défense
 dont aucun Hindou ne se serait rendu coupable; et si la dureté
 de cette thèse a ici-bas contre elle la douce morale du christianisme, le comte pouvait répondre par son propre exemple,
 qu'une nature d'élite sait d'elle-même être miséricordieuse, et se
-dévouer pleinement sans obéir à aucune contrainte. » (Bayreuther
+dévouer pleinement sans obéir à aucune contrainte. » (Bayreuther Blätter, V, 11. — Graf Arthur Gobineau; ein Erinnerungsbild aus Wahnfried).
 
-(2) Das Leben Friedrich Nielzsche's, tome IL, page
+(2) Das Leben Friedrich Nietzsche's, tome IL, page
 
 la vie et les prophélies du comte de Gobineau
 [p. 338] de lire et d'écrire, et lui ordonnèrent les eaux de
@@ -8389,7 +8384,7 @@ Cela m'a déchiré le cœur. C'était une âme si noble, un véritable représen
 Quichotte, ou un Roland sous des formes diplomatiques et
 sociales. Racontez cela à Liszt, et dites-lui que cette mort
 soudaine, dans un voyage que le comte Gobineau faisait
-de France à Rome, nr'a mise hors de moi! Je l'attendais déjà
+de France à Rome, m'a mise hors de moi! Je l'attendais déjà
 
 [p. 341] depuis quatre jours, et au lieu de venir ici, il est allé dans
 un monde meilleur! Je prie et j'ai fait dire des Messes pour

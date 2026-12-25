@@ -162,7 +162,7 @@ Nous avons donné la liberté de la presse telle qu'aucun
 régime en France ne l'a connue; nous avons donné la
 liberté de réunion telle qu'aucune forme de gouvernement en France n'aurait jamais pu vivre sous un pareil
 régime; et nous sommes en train d'établir, malgré vous,
-(lorateur désigne la droite) la liberté de conscience,
+(l'orateur désigne la droite) la liberté de conscience,
 en libérant ce pays du joug de l'Église catholique. (Très
 bien! très bien! à gauche)
 
@@ -339,7 +339,7 @@ qu'on nous a invités à en deviner l'auteur. Au moment
 où M. Lintilhac a dénoncé Aristote, j'allais dire:
 « Ignace de Loyola ». (Nouvelle hilarité)
 
-Car vous avez bien retrouvé là le perinde cadaver;
+Car vous avez bien retrouvé là le perinde ac cadaver;
 c'est bien la doctrine de l'absorption totale, sans
 réserve et complète, de l'individu dans la corporation.
 C'est l'idéal de la congrégation que vous reprenez à
@@ -364,7 +364,7 @@ Il y a trois ordres d'enseignement. Les libéraux du
 monopole ne demandaient le monopole que pour l'enseignement primaire; et puis, quand il s'est agi de savoir
 
 où commencerait la liberté de l'homme et où finirait
-Jannibhilation de l'enfant, les hommes de logique ont
+l'annihilation de l'enfant, les hommes de logique ont
 demandé qu'on leur concédât encore l'enseignement
 
 ; exige le monopole de l'enseignement supérieur, c'est-à-
@@ -1652,7 +1652,7 @@ citoyens que je pense. Le projet de M. Thézard a tous
 les inconvénients du monopole, et il y ajoute tous les
 dangers de la liberté. C'est l'omnipotence de l'État, corrigée par l'arbitraire, (Sourires) l'omnipotence de l'État,
 de l'État changeant. Qu'auriez-vous dit d'un Louis XIV
-qui aurait révodué l'édit de Nantes un jour et persécuté
+qui aurait révoqué l'édit de Nantes un jour et persécuté
 les catholiques le lendemain? C'eût été le gâchis. C'est
 le gâchis que vous nous préparez.
 
@@ -1790,7 +1790,7 @@ est-ce une raison pour refuser la liberté de l'enseignement?
 
 Laissez-moi donc le dire, je ne m''isole pas de vous;
 
-[p. 53] (lorateur désigne la gauche) malgré vous, je demeure
+[p. 53] (l'orateur désigne la gauche) malgré vous, je demeure
 solidaire de mon parti à condition qu'il représente nos
 idées; et si mon parti abandonne, pour un moment, ces
 idées, je continuerai, fussé-je seul, à les défendre!
@@ -1983,7 +1983,7 @@ offrir, sans pouvoir se couvrir d'une autre autorité que
 d'hommes comme lui, le fruit de l'expérience accumulée
 des siècles sur tel ou tel point de la connaissance
 humaine. Pour le comprendre, l'enfant se voit requis de
-produire un douloureux eflort d'intelligence, toujours
+produire un douloureux effort d'intelligence, toujours
 plus grand, jusqu'à ce que le dégoût vienne de la
 tension rebutante dont nulle fin ne se découvre. Des
 livres consultés montrent bientôt que sur les questions
@@ -2009,7 +2009,7 @@ ces choses. Même s'il ne doit jamais les comprendre, il
 n'en sent pas moins, toutefois, que son pédagogue
 omniscient n'a pas réponse à tout, — loin de là, — et
 cela lui est une souffrance. Ce qu'il voudrait c'est que,
-pour chaque problème qui se présente on luiofiritune
+pour chaque problème qui se présente on lui offrît une
 solution claire, simple, définitive, qui fût le dernier mot
 sur la matière. Le Magister dixit est né de ce besoin.
 Hélas! Le maître dit, et quand il a dit, il reste, il restera
@@ -2075,7 +2075,7 @@ Devine si tu peux, et choisis si tu l'oses! -
 Entre le prêtre, représentant de la puissance souveraine du monde, et le maître du modeste savoir humain,
 
 voilà l'enfant placé. Deux conceptions du monde sont
-aux prises pour la possession de sa naissante intelligence. Il faut fhire un choix, semble-t-il, car elles apparaissent radicalement inconciliables. Notez que, dans
+aux prises pour la possession de sa naissante intelligence. Il faut faire un choix, semble-t-il, car elles apparaissent radicalement inconciliables. Notez que, dans
 la plupart des cas, les parents ont d'avance choisi pour
 l'enfant, par le baptême, comme leurs parents avaient
 choisi pour eux. La marque d'une doctrine est sur lui
@@ -2348,7 +2348,7 @@ des moyens. Le but, c'est un peu moins de mal sur la
 terre. Il faut trouver à ces leviers de l'esprit un point
 d'appui plus sûr que l'enfantine promesse des célestes
 séjours. Il faut découvrir de la vérité, sur l'univers et
-sur nous-mêmes, tout ce que nos facultés nous permeltent d'en comprendre. Qu'importent les limites de
+sur nous-mêmes, tout ce que nos facultés nous permettent d'en comprendre. Qu'importent les limites de
 
 [p. 72] l'esprit? Savoir qu'on ne sait pas, c'est savoir encore,
 puisque c'est se connaître.
@@ -2397,7 +2397,7 @@ mémoires et dossiers du cas Hervé; aujourd'hui nous
 sommes particulièrement heureux de joindre au présent
 cahier de dossier un article de Hervé publié dans le
 Travailleur Socialiste de l'Yonne sur le cas Dimier; cet
-article vient en appoint, et méme en couronnement aux
+article vient en appoint, et même en couronnement aux
 mémoires et dossiers que nous avons publiés alors; il
 prend en outre. un intérét singulier au lendemain du
 
@@ -2553,13 +2553,13 @@ matin que le général André, ministre de la guerre,
 
 vient de donner l'ordre à MM. Buret et Desemblanc,
 
-les survivants du drame d'Argoungrou, de rejoindre leur
+les survivants du drame d'Argoungou, de rejoindre leur
 
 corps avant le 15 décembre, pour les punir, cités en
 
 témoignage devant la cour d'assises de l'Yonne par
 
-gnage le récit des événements sur qui portait le débat.
+M. Urbain Gohier, d'avoir apporté librement en témoignage le récit des événements sur qui portait le débat.
 
 L'ordre ministériel aurait été envoyé le lendemain de
 
@@ -2569,9 +2569,7 @@ tenus, non seulement de multiplier les abus, les injustices, mais de choisir, co
 
 parmi ces injustices, exactement celles qui ont un
 
-caractère pour ainsi dire techniquement antidrey-
-
-Jusiste. il
+caractère pour ainsi dire techniquement antidreyfusiste.
 
 [p. 82] En même temps que se poursuivait pour et contre la
 liberté de l'enseignement le débat dont nous constituons
@@ -2696,7 +2694,7 @@ L'élimination de la force dans les rapports humains
 est le plus noble rêve. L'avons-nous réalisé entre Français? Pas encore. Je crains bien qu'il ne soit encore
 plus difficile de le réaliser entre des peuples que tant
 d'intérêts opposés, tant de malentendus séparent. Pourquoi ne pas commencer par chercher la solution des
-difficultés existantes, au lieu de poser de grands priscipes généraux pour ne les point appliquer, comme
+difficultés existantes, au lieu de poser de grands principes généraux pour ne les point appliquer, comme
 MM. Delcassé et d'Estournelles, qui instituent l'arbitrage, — dont nous disposions déjà avant eux, — pour de
 minuscules questions de justice de paix, et laissent à
 la violence des armes la solution des dissentiments
@@ -2913,7 +2911,7 @@ ne m'a pas empêché d'avoir toujours présente à l'esprit;
 la fatalité d'un retour du droit vaincu. Pressensé n'a
 envisagé que l'hypothèse d'un duel entre l'Allemagne et
 la France. Les questions de politique extérieure lui
-sont trop familières pour qu'il ne sache pas qu'une solimettre quelque jour en présence des coalitions diversement formées. Ne croit-il donc pas qu'un tel jour,
+sont trop familières pour qu'il ne sache pas qu'une solidarité d'intérêts, terriblement enchevêtrés, pourra mettre quelque jour en présence des coalitions diversement formées. Ne croit-il donc pas qu'un tel jour,
 dont il ne dépend ni de lui ni de moi de provoquer ou —
 d'arrêter la venue, — doive nous trouver en disposition
 de revendiquer notre droit? Pour moi, je n'hésite pas
@@ -3155,11 +3153,10 @@ et de l'Allemagne
 Le point de départ de l'affaire est un discours de
 M. Massabuau dans lequel ce député nationaliste a loué:
 M. Jules Ferry à la tribune, d'avoir voulu l'alliance
-nels que nous les avons connus, les nationalistes en
+franco-allemande. D'anciens revanchards professionnels que nous les avons connus, les nationalistes en
 sont venus là, et M. Déroulède lui-même, après avoir.
 mis l'honneur de son « patriotisme » à saccager les;
-brasseries où se débitait la bière allemande, a tranquillement ajourné aux ultimes calendes le retour de AI
-sace-Lorraine à la patrie française, — jadis point central
+brasseries où se débitait la bière allemande, a tranquillement ajourné aux ultimes calendes le retour de l'Alsace-Lorraine à la patrie française, — jadis point central
 et unique raison d'être de son programme d'action.
 M. Charles Ferry a cru devoir protester contre l'assertion
 de M. Massabuau, et affirmer, — ce qui est la vérité, —
@@ -3318,7 +3315,7 @@ de salut que dans la dictature?
 La politique coloniale et ses conséquences
 
 L'un des grands ressorts de l'opportunisme pour
-détourner le pays des réformes intérieures fut les expébonheur, (1) auxquelles on a voulu donner, par la dénomination de « politique coloniale », une apparence de
+détourner le pays des réformes intérieures fut les expéditions lointaines engagées successivement au petit bonheur, (1) auxquelles on a voulu donner, par la dénomination de « politique coloniale », une apparence de
 conception d'ensemble. Comment ces entreprises ont
 
 (1) Il n'y a jamais eu aucun plan de politique coloniale. En théo*
@@ -3412,7 +3409,7 @@ le Jaurès actuel, compagnon politique de Millerand et
 
 de Waldeck-Rousseau.
 
-cembre 1885) que le peuple français se laissait trop
+Au moment où je constatais (séance du 24 décembre 1885) que le peuple français se laissait trop
 
 souvent mener avec des mots et des déclamations de
 
@@ -3512,7 +3509,7 @@ autre question écartée, que son premier devoir est
 d'arrêter partout le gaspillage. Nous sommes le pays
 du monde le plus chargé d'impôts, nous sommes le
 pays du monde où l'impôt est le plus mal réparti, et
-l'organisation financière de la monarchie est énergiquemént défendue par les « républicains de gouvernement ». Cependant, nul n'ignore que nous sommes au
+l'organisation financière de la monarchie est énergiquement défendue par les « républicains de gouvernement ». Cependant, nul n'ignore que nous sommes au
 
 [p. 116] bout de notre capacité contributive et que la continuation du système actuel prépare une catastrophe dont
 on ne saurait mesurer les conséquences.
@@ -3583,7 +3580,7 @@ Votre budget colonial est une anomalie si extraordinaire, qu'il
 dépasse non seulement le budget du peuple qui dépense le plus
 après vous pour ses colonies, mais encore les dépenses accumulées
 
-[p. 118] hors d'étdt de comprendre, faut-il croire, que la véritable conquête aujourd'hui, est de commerce, non de
+[p. 118] hors d'état de comprendre, faut-il croire, que la véritable conquête aujourd'hui, est de commerce, non de
 guerre, et que les expéditions guerrières, par le surcroît
 de dépenses qu'elles entraînent, élèvent le prix de la
 main-d'œuvre, chargent la production, et ferment ainsi
@@ -4473,7 +4470,7 @@ la critique du ministère, en vue des sympathies nationalistes. Trop d'habileté
 Question des sucres. — La conférence internationale de
 Bruxelles. L'abolition des primes.
 
-La Traite rétablie. — Le recrutement d'Annamites, transen dehors des collections, ce numéro est complètement
+La Traite rétablie. — Le recrutement d'Annamites, transportés en Nouvelle-Calédonie. en dehors des collections, ce numéro est complètement
 épuisé.
 Les deux premières feuilles de ce cahier étaient tirées
 quand l'Aurore publia, dans son numéro du vendredi

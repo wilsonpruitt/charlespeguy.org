@@ -1227,7 +1227,6 @@ Quand l’ordre est l’injustice, le désordre est déjà un commencement de ju
 ## HULIN
 
 La justice ! La justice est de ne pas demander aux choses ce qu’elles ne peuvent pas donner. On ne
-- A : Pre. MEN.
 refait pas le monde, il n’y a donc qu’à l’accepter. Pourquoi vouloir l’impossible ?
 
 ## HOCHE
@@ -1967,7 +1966,7 @@ Pour faire tomber les chevaux.
 
 UN OUVRIER TYPOGRAPHE
 
-Camuset, eh!
+Camuset, eh !
 
 UN AUTRE
 

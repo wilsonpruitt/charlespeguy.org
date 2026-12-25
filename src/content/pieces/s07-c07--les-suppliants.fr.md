@@ -14,8 +14,7 @@ A chaque jour, — poèmes, — dix-septième cahier
 
 de la cinquième série deux francs
 
-Here ne À
-Met À ma grand mère, — un poème, — dans le deuxième
+A ma grand mère, — un poème, — dans le deuxième
 Cahier de Noël, septième cahier de la sixième série
 
 110 [p. 107] -
@@ -131,7 +130,7 @@ Plus fortement la main invisible se pose
 Voir sa honte, espérer. Déjà sur le pavé:
 S'avance obliquement l'aurore: il est sauvé.
 Jésus, pour la dernière fois, lointain azur
-…_O Sanslimite, éclaircie entre les cheminées
+Sans limite, éclaircie entre les cheminées
 Vers le silencieux infini, grand jour pur,
 Descends, force la nuit où vont nos destinées,
 Montre à nu le visage ancien de la douleur,
@@ -178,8 +177,7 @@ Il chante: Espère, l'heure est venue. On le croit.
 Naguères, la souffrance avait honte: maussade,
 Dérobant aux regards sa plaie empoisonnée,
 Elle rasait les murs, tournait la palissade
-Du terrain vague avec la chienne abandonnée. ne
-E=- Mais aujourd'hui qu'un seul cœur bat, qu'un seul profond,
+Du terrain vague avec la chienne abandonnée. Mais aujourd'hui qu'un seul cœur bat, qu'un seul profond,
 Irrésistible rythme ondule dans la foule,
 D. Tout est égal, souffrance, amour, tout se confond?
 Dans un remous, un bruit de grand fleuve qui roule.

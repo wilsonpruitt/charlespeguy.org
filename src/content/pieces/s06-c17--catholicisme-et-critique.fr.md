@@ -23,7 +23,7 @@ séries des cahiers, 1900-1904, envoyer un mandat de
 cinq francs à M. André Bourgeois, même adresse; on
 recevra en retour le catalogue analytique sommaire,.
 1900-1904, de nos cinq premières séries, Mmier cahier
-de la sixième série, un très fort cahier de XI1+408
+de la sixième série, un très fort cahier de XII+408
 pages très denses. grand jésus, marqué cinq francs.
 
 Pour s'abonner à la sixième série des cahiers, qui est
@@ -82,7 +82,7 @@ catholicisme et critique
 réparation et tardif honneur
 
 Êtes-vous curieux de savoir si une pure idée, spéculation métaphysique, notion d'astronomie, d'histoire, de
-philologie, peut à la fin produire dans une société vivante des déplacements de force?.. A quelles conditions, par quelles transformations elle le peut? Essayezvous de mesurer jusqu'où va, où échoue cette eflicacité
+philologie, peut à la fin produire dans une société vivante des déplacements de force?.. A quelles conditions, par quelles transformations elle le peut? Essayez-vous de mesurer jusqu'où va, où échoue cette efficacité
 dynamique de l'idée pure? Un appareil excellemment
 démonstratif pour une telle enquête est l'Église chrétienne catholique.
 
@@ -288,7 +288,7 @@ pour expliquer que les autorités épiscopales et pontificale aient déployé ta
 contre le meilleur cerveau, apparemment, qu'il y ait
 aujourd'hui dans l'Église catholique, M. Alfred Loisy.
 Je crois volontiers qu'en des temps de possession paisible l'on:aurait montré plus d'égards à ce critique excellent. Mais le moment est aux conservateurs purs. Des
-deux grands partis qui sont parmi les clercs, les /ntégristes, comme on dit en jargon de séminaire, et les
+deux grands partis qui sont parmi les clercs, les Intégristes, comme on dit en jargon de séminaire, et les
 Concessionnistes, c'est le premier qui l'emportera, tant
 que durera la lutte politique du clergé catholique pour
 l'existence. Les Concessionnistes, rejetés déjà par Léon
@@ -584,7 +584,7 @@ et cette aisance, pour nous Français qui sommes habitués
 est un émerveillement. Certes il croit, petto, puisqu'il
 
 [p. 23] est catholique et prêtre; mais il ne prend pas l'attitude
-du croyant dans les questions oùilest possible d'arriver
+du croyant dans les questions où il est possible d'arriver
 à savoir. Par exemple, lorsqu'il publie les Fastes épiscopaux de la Gaule, il déblaie d'un coup toutes les traditions sans textes sur l'origine apostolique des évêchés;
 il ne les conteste pas, et les traite simplement par
 prétérition, ce qui est encore plus mortifiant pour les
@@ -606,7 +606,7 @@ plus qu'humain, allait se rétrécissant.
 Alors les gardiens de la tradition sentirent d'instinct
 que leur crédit était miné. M. Icard, supérieur de Saint-Sulpice, défendit à ses séminaristes d'assister au cours
 de M. Duchesne. L'Institut catholique est patronné par
-un comité d'évèques; plusieurs de ceux-ci virent avec
+un comité d'évêques; plusieurs de ceux-ci virent avec
 déplaisir que certaines légendes consacrées par leur
 
 catholicisme et crilique
@@ -749,7 +749,7 @@ officielle qui vient de le désavouer.
 
 L'entreprise est délicate, car M. Loisy ne met pas en
 évidence l'originalité de ses idées. Au contraire, il l'enveloppe, afin de rassurer. Au devant d'une étude sur Les
-Paraboles de l'Évangile, qui estune belle réussite d'analyse psychologique et de discussion philologique, l'auteur s'abrite derrière M. Jülicher, professeur à l'Université de Marbourg, dont un ouvrage venait de paraître
+Paraboles de l'Évangile, qui est une belle réussite d'analyse psychologique et de discussion philologique, l'auteur s'abrite derrière M. Jülicher, professeur à l'Université de Marbourg, dont un ouvrage venait de paraître
 sur ce même objet. — « C'est, dit M. Loisy, un ouvrage
 capital... La présente étude n'en est ni une analyse, ni
 une critique, mais elle se fonde, dans l'ensemble, sur le
@@ -970,7 +970,7 @@ plus matériellement saisissable, mais comme laccommodation, le plus souvent na�
 [p. 40] Enfin, dernière divergence, tandis que le publiciste
 orthodoxe est préoccupé de travailler à l'avancement
 de son lecteur dans la piété, et de se dire, avant de
-communiquer ce qu'il trouve: la vérité que voici ferat-elle du bien ou du mal? — M. Loisy veut simplement
+communiquer ce qu'il trouve: la vérité que voici fera-t-elle du bien ou du mal? — M. Loisy veut simplement
 voir ce qui est, et le dire. Que les conséquences soient
 ce qu'elles peuvent! L'effet de la vérité sur le public
 juge le publie, et non la vérité. Au reste, un public se
@@ -984,7 +984,7 @@ aux uns l'édification d'abord, aux autres l'exactitude
 d'abord. Certes la démarcation entre les deux catégories de lecteurs n'est pas facile; mais dans cet embarras, vaut-il mieux frustrer les désireux de savoir, afin de
 ne pas troubler les incurieux? Le clergé a pour le repos
 de ces derniers une sollicitude extrême. Naguère un
-prince de l'Église observait à M. Loisy qu'il courtrisque,
+prince de l'Église observait à M. Loisy qu'il court risque,
 par les résultats de sa critique, de scandaliser la foi
 des simples; à quoi le critique répondit avec un sourire
 déférent que peut-être tient-on trop peu de compte,
@@ -1016,7 +1016,7 @@ conformes ou non conformes? Voilà ce qu'ils se demandent. Et ils bataillent, se
 Mais M. Loisy s'efface; il les laisse seuls avec les faits,
 avec les textes et ce qu'il est désormais impossible
 
-[p. 42] de n'y pas voir: qu'ils s'en tirent comme ïls pourroni!
+[p. 42] de n'y pas voir: qu'ils s'en tirent comme ils pourront!
 
 N'admettons pas, toutefois, qu'il y ait, sur un fait,
 sur un texte, un point de vue « croyant » et un point
@@ -1180,7 +1180,7 @@ D'abord, en ce qui concerne les monuments du christianisme naissant (jusqu'au de
 soupçon d'imposture. La fabrication des faits irréels
 supposerait chez ces témoins anciens et pieux un dédoublement, une indépendance sceptique à l'égard de leur
 matière, la conscience d'une inégalité d'intelligence
-enire eux et leur public, qui sont des perversions froides
+entre eux et leur public, qui sont des perversions froides
 et modernes; même les écrits pseudonymes, à l'âge
 apostolique, ne sont presque jamais mensongers en leur
 teneur... Reconnaissons donc, sauf preuve du contraire,
@@ -1871,8 +1871,8 @@ sa lecture des règles de vie, et qu'ainsi il est placé, par
 profession, au point de jonction de la spéculation et de «
 la pratique, c'est-à-dire au nœud même de la philosophie. C'est pourquoi M. Loisy, philosophe et chrétien
 spirituel, gardera toujours M. Loisy, historien de la
-religion, de résoudre cette histoire en un pur phénomécatholicisme et critique
-[p. 76] nisme. Au travers des phénomènes il saisit l'Esprit, qui
+religion, de résoudre cette histoire en un pur [p. 76] phénomé-
+nisme. Au travers des phénomènes il saisit l'Esprit, qui
 en est le principe; son expérience des afflux et des
 déficiences de l'Esprit au-dedans de lui-même l'assure
 que la communication à l'homme de cet Esprit créateur
@@ -1936,7 +1936,7 @@ ou catholique est le principe premier du christianisme,
 le principe vrai. Observons qu'ici le différend n'est
 pas entre deux interprètes de l'Écriture, mais, pardessus eux, entre deux théologies, la réformée et la
 romaine. En effet, M. Loisy s'en prend, de la conception
-témiéraire de Harnack, à la formation protestante de
+téméraire de Harnack, à la formation protestante de
 son sens historique: IL est trop aisé de comprendre,
 dit-il, que des théologiens individualistes n'aient pas le
 sens de cette vie collective et continue de l'Évangile
@@ -1953,7 +1953,7 @@ Ainsi l'auteur censuré de l'Évangile et l'Église demeure décidément catholi
 préservé justement par ses conceptions singulières sur
 la vérité religieuse indépendante de l'exactitude historique, et sur le Développement chrétien: ces deux
 théories, dont la première isole le dogme et la seconde
-le déraiïdit, le rendent enfin très acceptable à un libre
+le déraidit, le rendent enfin très acceptable à un libre
 esprit. Merveilleuse utilité de l'intelligence! Ce qui
 servit au critique à se protéger contre les croyants sans
 critique lui sert encore à protéger sa croyance propre
@@ -1985,7 +1985,7 @@ d'un terme tendre et prudent qui laisse du jeu aux variations métaphysiques et 
 profonde, authentique de la sainte personne au dedans
 des âmes.
 
-véler à ses coreligionnaires, s'ils avaient eu assez de
+Quel beau secret d'invulnérabilité M. Loisy eût pu révéler à ses coreligionnaires, s'ils avaient eu assez de
 compréhension des opportunités modernes ‘pour s'en
 saisir !
 
@@ -2289,8 +2289,8 @@ c'était en 1893; — aucune thèse propre à M. Loisy ne
 s'était produite sous son nom: l'abbé d'Hulst passait
 à ce moment-là pour le tenant de l'&école large c'est
 alors que Léon XIII fit paraître, sous la date du 18 novembre 1893, l'encyclique Providentissimus « de studiis
-scriplurae sacrae, par laquelle il se flattait d'« exciter,
-recommander et diriger temporum necessilates congruentius » l'étude des « lettres sacrées ».
+scripturae sacrae, par laquelle il se flattait d'« exciter,
+recommander et diriger temporum necessitates congruentius » l'étude des « lettres sacrées ».
 
 [p. 94] Cette pièce de chancellerie n'est pas seulement copieuse, onctueuse et pompeuse, comme il convient;
 elle est surtout évasive. A part une permission, celle
@@ -2445,9 +2445,9 @@ araméen, son allemand, son anglais; il ne dit pas: la
 théorie de M. Loisy sur l'enseignement de Jésus, mais
 « la théorie de J. Weiss vulgarisée par M. Loisy il
 insinue que ce dernier a puisé dans une page de Harnack l'idée maîtresse de l'Évangile et l'Église, et quant
-à la critique lumineuse que M. Loiïisy a faite du procédé
-des paraboles, prononce que ce « canon de Jülicher…
-m'est rien moins qu'assuré: M. Loisy l''admet, M. Harnack se réserve, M. Bugge le déclare inacceptable.
+à la critique lumineuse que M. Loisy a faite du procédé
+des paraboles, prononce que ce « canon de Jülicher...
+n'est rien moins qu'assuré: M. Loisy l''admet, M. Harnack se réserve, M. Bugge le déclare inacceptable.
 ainsi, en lieu de raisonnement, des autorités, prises de
 part et d'autre afin de rendre la question confuse, en
 sorte qu'il ne sert de rien d'avoir raison par preuves, et
@@ -2616,7 +2616,7 @@ de sa propre conscience, que l'on sent n'être que naturelle, peu sûre et trop 
 Le catholique s'effraie de choir dans ce précipice du
 sens propre. Et le consentement à soi-même, principe
 du courage intellectuel, il ne l'a pas, car il ne s'approuve
-pas d'oser voir clair. M. Durkheïm l'a remarqué: « les
+pas d'oser voir clair. M. Durkheim l'a remarqué: « les
 représentations d'ordre religieux s'opposent aux autres
 comme les opinions obligatoires aux libres opinions. »
 Cesser de croire, pour le catholique, c'est mal faire:
@@ -2624,7 +2624,7 @@ non licet. Cesser de croire, c'est encore se séparer,
 s'isoler, sortir de la fraternité dont on a mangé en commun les bons fruits et goûté en commun la bonne
 paix...
 
-Le labeur est aussi grand que le péril. Il fant avoir
+Le labeur est aussi grand que le péril. Il faut avoir
 été commensal d'un prêtre pour imaginer à quel point
 la vie ecclésiastique est faite de répétitions; l'activité
 se meut comme l'aiguille sur le cadran, en revenant
@@ -2655,7 +2655,7 @@ avec émotion profonde:
 
 Quis est homo qui non fleret
 
-Maïs la vision âpre de Mantegna en a fait quelque
+Matrem Christi si videret In tanto supplicio? Quis non posset contristari...? Mais la vision âpre de Mantegna en a fait quelque
 chose de plus corporel encore, avec cette femme vieille
 
 [p. 110] aux épaules maigres, roulée dans ses voiles, grimaçant
@@ -2717,7 +2717,7 @@ mère selon la chair, mais la communauté judéochrétienne, comme M. Loisy le m
 conception très voisine de celle-là fut familière aux
 mystiques; au septième siècle déjà, Isidore de
 Séville prononce: « Marie est la figure de l'Église
-une miniature fameuse de l'Aortus deliciarum, au douzième siècle, groupe sur le calvaire, à côté des personnages traditionnels, l'Église, étendard déployé, couronne en tête, assise sur un animal tétracéphale, emblème des quatre évangiles, recueillant dans un calice
+une miniature fameuse de l'Hortus deliciarum, au douzième siècle, groupe sur le calvaire, à côté des personnages traditionnels, l'Église, étendard déployé, couronne en tête, assise sur un animal tétracéphale, emblème des quatre évangiles, recueillant dans un calice
 le sang qui jaillit du flanc percé du Rédempteur; la
 Synagogue aussi est là. Un vitrail splendide à Bourges,
 un autre au Mans, un autre à Sens, traduisent aux yeux
@@ -2928,7 +2928,7 @@ clair que la secousse du déracinement doit être la plus
 
 terrible là justement où la transcendance a son fort,
 dans le christianisme catholique, où la scolastique est
-mêlée de sentiments tendres et jaloux, où tout le suprahumäin de la vieille métaphysique s'appuie sur tout )
+mêlée de sentiments tendres et jaloux, où tout le suprahumain de la vieille métaphysique s'appuie sur tout )
 l'intimement humain. Dans le Droit, la même révolution ne s'est pas accomplie sans lutte: le vieux « droit
 naturel », absolu, transcendant, s'est opiniâtrément défendu. Dans la Morale, le renversement est en train de
 se faire; les tenants du « bien en soi » y assistent le

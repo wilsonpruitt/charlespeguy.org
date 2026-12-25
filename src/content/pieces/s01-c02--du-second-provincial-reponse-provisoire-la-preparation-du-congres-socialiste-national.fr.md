@@ -962,8 +962,7 @@ Je laisse à Carnaud, à Cadenat, aux militants de
 Marseille, le soin de dire eux-mêmes si nous avons
 essayé de tirer à nous le bénéfice du grand combat
 livré dans l'affaire Dreyfus, si nous n'avons pas conseillé et rétabli l'union. Ce n'est pas à moi de rappeler
-les émouvantes et fortes paroles de Carnaud au ban:-
-quet. Ce que je sais seulement, c'est que, avant-hier,
+les émouvantes et fortes paroles de Carnaud au banquet. Ce que je sais seulement, c'est que, avant-hier,
 nous avons été frappés par le manifeste comme par un
 
 [p. 35] coup de couteau: et au bas du manifeste, sur la lame
@@ -1122,7 +1121,7 @@ en hâte, au retour de la grève de Dijon, et c'est eux qui
 [p. 40] me le montrèrent, dans un journal de l'État-Major. Cinq
 minutes après, je pouvais le lire dans un autre journal
 réactionnaire, l'Écho du Nord, qui étalait sa joie en
-pleine première page, à renfort de titres et de sousütres où chantaient les espérances de l'ennemi.
+pleine première page, à renfort de titres et de sous-titres où chantaient les espérances de l'ennemi.
 
 — Donc, nous voilà ennemis? dis-je à un camarade
 de luttes de vingt ans.
@@ -1159,7 +1158,7 @@ réactionnaires, qui sont ici une forte minorité.
 
 Je fus cruel jusqu'à la férocité
 — Ne vous désolez pas. Peut-être la manière dont vos
-chefs entendent la politique de classe vous permettrat-elle de conserver la mairie en la partageant avec les
+chefs entendent la politique de classe vous permettra-t-elle de conserver la mairie en la partageant avec les
 réactionnaires. Le pacte de Bordeaux, qui associe au
 pouvoir municipal les socialistes et les monarchistes,
 pourra servir de modèle, on pourra s'en autoriser
@@ -1603,7 +1602,7 @@ toute l'enquête de la chambre criminelle, qui a mis à nu
 [p. 55] tant de plaies, aurait été impossible ou anéantie si le.
 parti socialiste, agissant en révolutionnaire, n'avait fait
 équilibre à la démagogie antisémite et césarienne? Des
-deux fractions bourgeoises la républicaine était de beaucoup la plus faible. Dès le premier jour, elle eût été as_ sommée par la coalition des curés, des soudards, des
+deux fractions bourgeoises la républicaine était de beaucoup la plus faible. Dès le premier jour, elle eût été assommée par la coalition des curés, des soudards, des
 modérés mélinistes, des antisémites, des radicaux militaristes, si le parti socialiste n'avait donné de plein
 cœur dans la bataille. Et Lafargue ne pourrait élever un
 trophée socialiste avec les armes brisées des deux clans.
@@ -1764,7 +1763,7 @@ car il avait une situation personnelle irréprochable,
 inabordable à tous égards, et il défendait ainsi préalablement contre lui-même et ses propres amis un adversaire dont la situation personnelle était parfaitement
 accessible. J'admirais sa modération, sa réserve, sa
 bonté. Je me demandai sérieusement si je n'avais pas
-été un mufile en faisant les personnalités que j'avais
+été un muffle en faisant les personnalités que j'avais
 précédemment faites.
 
 — Continuez, citoyen. —
@@ -2097,7 +2096,7 @@ faux-talons? Histoire généralisée, histoire
 histoire anoblie est d'autant faussée. Ne faisons pas
 de l'histoire universelle, ne faisons pas de l'histoire philosophique, ne faisons pas de l'histoire morale, ne faisons pas de l'histoire polie, ne faisons pas de l'histoire
 générale, ne faisons pas de l'histoire légale, ne faisons
-pas de l'histoire sociologique, ne faisons pas de l'histoire bourgeoise, ou réactionnairé, ne faisons pas de
+pas de l'histoire sociologique, ne faisons pas de l'histoire bourgeoise, ou réactionnaire, ne faisons pas de
 l'histoire socialiste, ou révolutionnaire; soyons socialistes et révolutionnaires, et faisons de l'histoire exacte,
 faisons de l'histoire historique, faisons de l'histoire. Ne
 sociologiquons pas l'histoire, ne la généralisons pas,
@@ -2245,7 +2244,7 @@ heures.
 
 CHARLES BERNARD. — Huit heures.
 
-M. [p. 77] Massaguau. — Nous ne faisons pas faillite à nos principes, nous. /Exclamations à gauche) Nous sommes pour la
+M. [p. 77] Massabuau. — Nous ne faisons pas faillite à nos principes, nous. /Exclamations à gauche) Nous sommes pour la
 journée de huit heures; je l'ai toujours déclaré.
 
 M. LE MINISTRE. — Je constate en ce moment un fait, c'est
@@ -2261,7 +2260,7 @@ tribune, que la question du travail des enfants et des femmes
 qui vous est en ce moment soumise est l'objet de toutes
 les préoccupations du monde du travail...
 
-M. CuexeL. — C'est évident.
+M. Chenel. — C'est évident.
 
 M. LE MINISTRE... qu'industriels et ouvriers demandent
 que la question soit réglée. Il n'est pas possible que la
@@ -2271,7 +2270,7 @@ Chambre prenne la responsabilité d'un nouvel ajournement.
 
 M. Edouard Vaillant. — Je demande la psirole contre la clôture.
 
-M. ÉnouarD VarzLanr. — Messieurs, il n'est pas possible
+M. Édouard Vaillant. — Messieurs, il n'est pas possible
 que vous prononciez la clôture. M. Lemire s'est trompé en
 disant que j'avais demandé le renvoi à demain: j'ai demandé
 le renvoi après le budget. La question est trop grave pour
@@ -3102,7 +3101,7 @@ tenue: à partir du 1* janvier, on appliquerait la loi de
 1892; [p. 101] on retirerait pour le moment de l'ordre du jour les
 modifications qu'on veut y apporter. Si, au contraire, vous
 acceptez cette disjonction, qui est une proposition incompréhensible de la part d'un homme de progrès comme
-M. Dubief, (1) jvous empêcherez l'application de la loi du
+M. Dubief, (1) vous empêcherez l'application de la loi du
 novembre 1892, et, en outre, vous voterez une mesure
 homicide pour l'enfant.
 
@@ -3295,7 +3294,7 @@ journée de dix heures non pas seulement aux enfants, mais
 bien! très bien! à gauche. — Interruptions à l'extrême
 gauche et à droite)
 
-LAURENT BOUGÈRE. — C'est de l'opportunisme !
+M. Laurent Bougère. — C'est de l'opportunisme !
 
 M. le ministre. — J'ai placé la Chambre en face de la
 
@@ -3422,9 +3421,9 @@ par l'exemple des législations des-autres pays que cette
 disposition est parfaitement applicable, puisqu'elle a été
 appliquée dans plusieurs pays étrangers. Si c'est possible
 dans ces pays, pourquoi serait-ce impossible en France?
-[p. 109] LAURENT BOUGÈRE. — Il n'y a pas de ministres socialistes dans ces pays-là!
+M. [p. 109] Laurent Bougère. — Il n'y a pas de ministres socialistes dans ces pays-là!
 
-M. ÉpouarD VAILLANT. — Vers 1848, — le fait a été rappelé à cette tribune par un orateur socialiste, le citoyen
+M. Édouard Vaillant. — Vers 1848, — le fait a été rappelé à cette tribune par un orateur socialiste, le citoyen
 Guesde, je crois; — vers 1848, un ministre anglais avait
 accordé à quelques industriels la faveur de ne pas voir la
 loi appliquée à leur égard, il avait donné des instructions
@@ -3460,7 +3459,7 @@ nous voulons introduire dans la loi des dispositions claires,
 nettes, qui ne permettent pas aux règlements d'administration publique de faire le mal qu'ils ont déjà fait, qui ne leur
 permettent pas de venir compliquer la loi, de la contredire
 et de rendre difficile son application.
-Vous arriverez de cette façon à une amélioration ecrtaine. Mais cette amélioration vous ne pouvez l'obtenir
+Vous arriverez de cette façon à une amélioration certaine. Mais cette amélioration vous ne pouvez l'obtenir
 qu'à la condition de discuter l'ensemble de la loi, ce que je
 demande. Remarquez — je ne saurais trop insister sur ce
 point et je vous prie d'y apporter toute votre attention
@@ -3482,7 +3481,7 @@ voudra pas en prendre connaissance; il la repoussera, et
 vous aurez ainsi purement et simplement augmenté le
 temps de travail des enfants; ce sont les malheureux enfants qui auront été sacrifiés! /Applaudissements à droite et
 sur plusieurs bancs à l'extrême gauche)
-BREUIL, COMTE DE PONTBRIAND. — Nous ne pouvons pas sacrifier l'enfance!
+M. DU BREUIL, COMTE DE PONTBRIAND. — Nous ne pouvons pas sacrifier l'enfance!
 M. ÉpouarD VarcLanT. — Cela ne fait pas l'ombre d'un
 doute; mais permettez-moi d'ajouter une autre [p. 111] considération très brève que je développerai davantage à propos
 des amendements: c'est que, dans le monde entier, la diminution du travail pour les enfants entraîne, pour les
@@ -3551,7 +3550,7 @@ pour l'enfant.
 C'est dans ces conditions que je tiens à ce que vous compreniez toute la responsabilité de votre vote, et que je vous
 demande de repousser par voie de scrutin la disjonction
 qui est, je le répète, de la part de la commission, une proposition tellement grave, tellement fâcheuse et détestable,
-que je ne puis pas croire que vous puissiez la vôter./Applaudissements sur divers bancs à l'extrême gauche. — Mouvements divers)
+que je ne puis pas croire que vous puissiez la voter. (Applaudissements sur divers bancs à l'extrême gauche. — Mouvements divers)
 [p. 113] s'opposent à l'adoption de la proposition de résolution de
 M. Dron.
 
@@ -3569,7 +3568,7 @@ La Chambre des députés a adopté.
 ombre des Minis 00". tre.
 La Chambre des députés a adopté.
 
-Le citoyen Colliard@® a voté contre.
+Le citoyen Colliard a voté contre.
 
 Tous les autres citoyens ont voté pour.
 
@@ -3670,7 +3669,7 @@ articles de la loi du 2 novembre 1892, sauf l'article 3. »
 
 M. ÉpouarD VaicLanr. — J'ai demandé que toute disjonction fût repoussée et qu'on inscrivit à l'ordre du jour la
 
-- vembre 1892.
+discussion et la réforme de l'ensemble de la loi du 2 novembre 1892.
 
 M. LE PRÉSIDENT. — Je mets aux voix le projet de résolution de la commission.
 
@@ -3907,7 +3906,7 @@ Je sais bien qu'ils disent: l'armée a été attaquée et
 ces injures! Rappelez-vous cette séance de la Chambre
 où M. Sarrien démontrait à la tribune qu'il avait voulu
 poursuivre certains outrages à l'armée. Vous savez qui
-l'a empêché de le faire. Ghanoïine! Chanoiïne! » Vifs
+l'a empêché de le faire. (« Chanoine! Chanoine! » Vifs
 
 applaudissements) Est-ce à ceux qui s'indignent de voir certains journalistes, certaines individualités, attaquer l'armée en
 généralisant les fautes ou les crimes de certains individus qui en ont fait partie, est-ce à eux d'agir exactement de la même façon en attribuant à tout le parti
@@ -4323,7 +4322,7 @@ noire qui se dit le seul parti national: c'est l'Église qui
 au nom de la Patrie française mobilise, dans un intérêt
 de domination supérieur à toutes les patries, toutes ses
 congrégations, commandées par des chefs étrangers,
-animées d'un esprit antnational.
+animées d'un esprit antinational.
 
 Sur ce point encore, M. Léon Bourgeois est très net:.
 et il ne se contente pas de flétrir le cléricalisme au
@@ -4406,7 +4405,7 @@ socialisme est entré si profondément dans la République même bourgeoise qu'o
 Le Gérant : CHARLES PÉGuy
 
 Ce cahier est composé par des ouvriers syndiqués
-Suresnes. — Imprimerie GA. Ricanp CW, 9, rue du Pont.
+Suresnes. — Imprimerie G.-A. RICHARD & Cie, 9, rue du Pont.
 
 qui nous servirions utilement des abonnements éventuels
 ou des abonnements gratuits payés d'ailleurs

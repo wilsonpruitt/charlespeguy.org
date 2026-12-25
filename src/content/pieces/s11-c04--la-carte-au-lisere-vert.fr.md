@@ -199,10 +199,10 @@ plaine alsacienne, mais celle-ci, pendant environ un siècle
 (septième-huitième siècles), vécut sous l'autorité presque
 autonome d'une sorte de dynastie de chefs militaires: ce
 furent les ducs d'Alsace: le nom de la région physique
-(Æll-sass, qui voulait dire peut-être pays de l'Ill) (1)
+(Ell-sass, qui voulait dire peut-être pays de l'Ill) (1)
 Étymologie d'ailleurs très controversée, de nos jours surtout.
 Pour M. Chr. Pfister (Duc. mérov. d'Als., p. 6), le nom vient de
-Vexpression Alesacianes, (résidents à l'étranger », que les Alamans
+l'expression Alesacianes, (résidents à l'étranger », que les Alamans
 
 [p. 17] devenait celui d'une région politique: ducatus Alsatiæ,
 et, même après la disparition du duché, son souvenir
@@ -225,8 +225,8 @@ formation, se divisa lui-même (855), l'aîné des fils eut
 l'Italie, toujours avec l'Empire qui, traditionnellement,
 en dépendait; le plus jeune, la Provence et la Bourgogne; l'autre, Lothaire II, de la Bourgogne à la mer:
 Dore ;
-ce fut le « royaume de Fothaire Lothari regnum,
-É d'où Loherreigne, et finalement, Lorraine; mais cette
+ce fut le « royaume de Lothaire », Lotharii
+regnum, d'où Loherreigne, et finalement, Lorraine; mais cette
 Lorraine comprenait encore l'Alsace.
 
 de la rive droite du Rhin auraient employée à l'égard de leurs
@@ -235,10 +235,10 @@ compatriotes de la rive gauche, au cours de la domination de
 ceux-ci sur l'Alsace avant Tolbiac. — Voir à la suite des Annexes
 VIndex des ouvrages consultés.
 
-Dne à (1) C£. Prost, Lorr., p.xv. Dans le nouvel Etat se confondaient des
+(1) Cf. Prost, Lorr., p.xv. Dans le nouvel Etat se confondaient des
 pays aujourd'hui très divers pour nous: des parties de Suisse: le
 Valais, Genève, Berne, Bâle; la Bourgogne, l'Alsace, le Palatinat cis-rhénan, la Lorraine, le Barrois, les Trois-Evêchés:; des
-parties du Luxembourg, du Limbourg; Cologne, Trèves; le HaiLEA naut, le Brabant, la Hollande, la Zélande.
+parties du Luxembourg, du Limbourg; Cologne, Trèves; le Hainaut, le Brabant, la Hollande, la Zélande.
 
 [p. 18] Cependant les différences de l'avenir se dessinaient:
 dès 842, Louis le Germanique et Charles le Chauve, se
@@ -262,7 +262,7 @@ secours du dehors: il s'appuie sur l'ouest — la France —
 contre l'est — la Germanie, — la Germanie se venge en
 soumettant à son autorité duc et duché: la Lorraine, à
 son tour, faisait désormais partie du Saint-Empire. Pourtant, —et malgré les apparences, puisqu'à cinquante-cinq
-ans seulement de distance, le ducatus Alsaciæ et le Lotharit regrnum entraient tous deux dans le Saint Empire
+ans seulement de distance, le ducatus Alsaciæ et le Lotharii regnum entraient tous deux dans le Saint Empire
 Romain Germanique, — la différenciation allait continuer, leurs destinées allaient se poursuivre distinctes,
 
 [p. 19] — Du Saint-Empire à la Révolution
@@ -317,7 +317,7 @@ antérieures à leur élévation à l'Empire, ils étaient plus
 directement touchés par les affaires d'Alsace: ainsi
 Frédéric Barberousse, un Hohenstauffen, dont la maison, avant d'être impériale, gouvernait le duché de
 Souabe, auquel se rattachait alors l'Alsace; ainsi
-Rodolphe de Habsbourg, dont les possessions patrimoF niales s'étendaient partie en Suisse, partie dans la
+Rodolphe de Habsbourg, dont les possessions patrimoniales s'étendaient partie en Suisse, partie dans la
 Mais, du jour où les empereurs n'eurent plus de raison
 personnelle de s'intéresser à elle, où leur attention, au
 contraire, dut se porter plutôt vers les provinces orientales de l'Empire menacées par les Slaves et les
@@ -407,7 +407,7 @@ consisté à faire entrer le roi de France dans le Saint-Empire comme vassal de 
 l'empereur craignait la puissance envahissante du roi,
 et il préféra couper ses liens avec l'Alsace, tout en ne:
 les coupant pas tout à fait. Un certain article
-Teneatur tamen Rex Christianissimus.. fit plus tard
+87: Teneatur tamen Rex Christianissimus... fit plus tard
 couler des flots de discussion. (1) Les articles précédents
 (33, 74, 79) avaient énuméré les possessions cédées au
 roi: Brisach, le landgraviat de Haute-Alsace, le landgraviat de Basse-Alsace, le Sundgau, la Préfecture des
@@ -417,7 +417,7 @@ cette cession, à l'interdiction générale d'aliéner les biens
 et droits de l'Empire. L'article 87 survient tout à coup,
 maintenant, pour les évêques de Strasbourg et de Bâle,
 la ville de Strasbourg, les Dix villes libres, etc., leur
-« liberté etimmédiateté envers le Saint-Empire Romain ».
+« liberté et immédiateté envers le Saint-Empire Romain ».
 Avec cette finale qui remet les choses en l'état premier:
 Ita tamen ut. « De façon toutefois que rien ne soit
 considéré comme changé par la présente déclaration
@@ -462,10 +462,10 @@ Louis XIV y prit une raison de se montrer tout ensemble
 plus tenace dans la poursuite de son œuvre et plus prudent dans le choix des moyens. Ainsi il savait les Alsaciens attachés à leurs usages, et qu'on devait chez eux
 innover le moins possible; d'autre part, il savait y établir
 une cour de justice, comme dans toute province nou-
-: _vellement réunie: ce qui était, à la fois, la marque juridique de la prise de possession par le roi, et un moyen
+: vellement réunie: ce qui était, à la fois, la marque juridique de la prise de possession par le roi, et un moyen
 d'étendre sur les sujets nouveaux sa juridiction royale,
 un peu de l'esprit de la France et le bienfait de l'unité
-française. Il se servit donc d'une vieille institution autrichienne, la « Régence », établie à Ensisheïm, à laquelle
+française. Il se servit donc d'une vieille institution autrichienne, la « Régence », établie à Ensisheim, à laquelle
 il substitua un « Conseil Supérieur », qu'il transféra
 ensuite à Brisach, et dont il fit un instrument d'unification. — Ensuite, on peut dire que les « chambres de
 réunion » de 1677-1680 furent une conséquence des
@@ -485,7 +485,7 @@ Supérieur de Brisach eut aussi, à partir de 1680, sa
 Il faut, ici encore, se reporter au temps: il n'y avait
 point parité de civilisation politique entre la France et
 l'Allemagne, et il était impossible qu'un pays, passant
-alors de la Xleinstaaterei allemande, de l'Allemagne,
+alors de la Kleinstaaterei allemande, de l'Allemagne,
 compliquée à l'infini, à la France une, ne participât point
 bientôt, en sa constitution personnelle, si je puis dire,
 de cette unité générale. Or, le traité de Nimègue (1679)
@@ -508,7 +508,7 @@ malheureuse ne s'était point corrigée: aimant à
 louvoyer, dans le flux et le reflux des armées, de
 le Cf. L. Lefébure, Drame de l'âme alsac., Corresp.,
 
-la carte au liséré vert
+p. 233.
 [p. 28] celle dont elle craignait le plus à celle dont elle
 craignait le moins, elle avait paru fixer sa conduite
 en faveur des Impériaux (pendant la guerre « de
@@ -568,7 +568,7 @@ procurait à l'Alsace une sécurité depuis longtemps inconnue, ranimait l'agric
 d'industries bientôt puissantes, permettait enfin au
 
 pays de poursuivre à son aise.un développement auquel
-la Xleinstaaterei n'aurait sans doute pas de longtemps
+la Kleinstaaterei n'aurait sans doute pas de longtemps
 
 offert d'aussi favorables conditions.
 
@@ -584,9 +584,7 @@ des Pandours, l'Alsace lui fit une réception triomphale.
 
 En 1781, Strasbourg célébra par de grandes fêtes le
 
-LA Cf. L. Lefébure, Drame de l'âme alsac. à
-
-la carte au liséré vert
+LA Cf. L. Lefébure, Drame de l'âme alsac.
 
 [p. 30] centenaire de sa réunion à la France, et le « Magistrat »
 
@@ -622,7 +620,7 @@ l'Alsace.
 Reuss, As. pend. «
 
 Cette reddition à la France fut le bonheur de Strasbourg, » —
-dans le t. III de l'Histoire de Strasbourg, Neue caterländische
+dans le t. III de l'Histoire de Strasbourg, Neue vaterländische
 
 Geschichte der Stadt Strasburg, (5 vol. 1791-1801) par Jean Friese,
 Strasbourg, 1792 (cité dans Messager d'Als.-Lorr., 28 septembre
@@ -714,15 +712,15 @@ fortune de Charles le Téméraire sous les murs de
 Nancy (1475), sut réunir sous son pouvoir ou celui des
 siens, non seulement le comté de Bar, mais encore les
 évêchés de Metz, de Toul, de Verdun, le comté de Blamont, Épinal, Sarrebourg, et consacrer l'union du Barrois avec la Lorraine, en ordonnant pour l'avenir que
-le Barroïs passerait toujours à l'héritier de la Lorraine,
+le Barrois passerait toujours à l'héritier de la Lorraine,
 sans en être jamais distrait au profit des cadets de
 la famille ducale. Et Antoine, successeur de René,
 obtint de la Diète de Nuremberg, en 1542, une déclaration ratifiée par Charles-Quint l'année suivante,
 en vertu de laquelle le duché de Lorraine, moyennant une contribution financière, fut libéré désormais
 de toute juridiction de la part du Saint-Empire: il est
-désormais duché indépendant, liber et non incorpo-
+désormais duché indépendant, liber et non incorporabilis.
 Dans le même temps, Metz (avec Toul et Verdun:
-les Trois-Évéchés) se libérait aussi de l'Empire. De:
+les Trois-Évêchés) se libérait aussi de l'Empire. De:
 même que les ducs de Lorraine, les évêques de ces
 trois évêchés avaient tendu à l'indépendance, obtenant
 des privilèges sur les comtes, devenant à leur place les
@@ -770,7 +768,7 @@ la carte au liséré vert Le
 et se retire soudain, de peur d'être saisie jusqu'au
 poignet et trop serrée. Ainsi le duc Charles III, gendre
 de Henri II, avait laissé le roi de France s'emparer des
-Trois-Évéchés, puis patronné la Ligue, jusqu'à ce que
+Trois-Évêchés, puis patronné la Ligue, jusqu'à ce que
 les Guises l'eussent détrompé dans son espoir de gagner
 le trône de France pour son fils. Ainsi Charles IV, qui
 passa son temps à combattre avec les ennemis de la
@@ -795,8 +793,7 @@ de Louis XV, qui avait déclaré la Lorraine neutre,
 
 mais envers qui Léopold s'engageait à laisser violer
 cette neutralité si des occasions de guerre l'exigeaient.
-De siècle en siècle, au fur et à mesure que se relä-
-chaïent ou se brisaient ses liens avec l'agrégat germanique, la Lorraine, qui avait absorbé Bar et réalisé
+De siècle en siècle, au fur et à mesure que se relâchaient ou se brisaient ses liens avec l'agrégat germanique, la Lorraine, qui avait absorbé Bar et réalisé
 
 [p. 37] l'unité pour elle-même, tendait à son tour à se laisser
 absorber par la monarchie unitaire des rois de France:
@@ -806,7 +803,7 @@ du grand fleuve.
 
 Lorsqu'à la mort de Léopold, en 1729, la duchesse prit
 le gouvernement, en l'absence de leur fils, François IT,
-qui était élevé par songrand-père l'empereur Charles VI
+qui était élevé par son grand-père l'empereur Charles VI
 à la cour de Vienne pour devenir le mari de Marie-Thérèse, cette circonstance étrangère et lointaine précipita d'une dernière poussée les destins de la Lorraine
 vers la France. L'empereur venait en effet de s'engager
 dans la guerre de succession de Pologne; or, son candidat, Auguste de Saxe, ne devint roi de Pologne que
@@ -882,7 +879,7 @@ en Alsace y eurent leurs représentants, et Merlin de
 (1) Règlement du 7 février 1789, « fait par le roi pour l'exécution
 de ses lettres de convocation aux prochains Etats-Généraux dans
 sa province d'Alsace » publié par Rod.Reuss, Alsace pend. la Révol.,
-: Erp. Muret, Af. des princes possess.,
+t. I, p. 3. (2) Cf. P. Muret, Af. des princes possess.,
 
 [p. 41] Douai put dire, à l'Assemblée Nationale, le 28 octobre
 1790, que le temps n'était plus, quoique proche encore,
@@ -1175,7 +1172,7 @@ jusqu'au fond de son âme de l'effort commun vers l'indé-
 
 (1) « Le Rhin, fleuve de l'Allemagne, non frontière de l'Allemagne. »
 
-[p. 54] pendanceet sent que la lutte ne sera pas vaine. Brochures
+[p. 54] pendance et sent que la lutte ne sera pas vaine. Brochures
 (Le Rhin est-il la frontière naturelle et sûre de l'Allemagne poésies (La Frontière, de Frédéric Stolberg),
 articles de journaux (Feuilles allemandes, Mercure
 rhénan) se multiplièrent, donnant le même mot d'ordre,
@@ -1289,9 +1286,7 @@ congrès de naturalistes, à Spire, des convives allemands
 
 lui parlèrent du retour de l'Alsace à la Confédération,
 
-(2) A. de Rappolstein, A/s.-Lorr.,
-
-la carte au liséré vert EPS HAS
+(2) A. de Rappolstein, Als.-Lorr., p. 9.
 [p. 58] et il dut, pour couper court à leur insistance, répondre;
 sur le mode énergique: « Vous devriez au moins nous
 demander si nous avons quelque envie de revenir à
@@ -1336,11 +1331,10 @@ Alors, nous aussi, quand nous serions victorieux dans la
 prochaine guerre, ce qui est hors de doute, nous vous
 presserons fraternellement contre notre forte poitrine.
 Mais avant, jamais! Diximus et salvavimus animam. (1) —
-— Parallèlement, les petitslivresreprenaientleuroffice.
+— Parallèlement, les petits livres reprenaient leur office.
 En 1860, une brochure compacte et grave, éditéé à Berlin,
 sans nom d'auteur, sous ce titre simple jusqu'à la brutalité: « Elsass und Lothringen deutsch », (2) avec
-une épigraphe empruntée à Arndit:
-; et cette majestueuse dédicace:
+une épigraphe empruntée à Arndt: So weit die deutsche Zunge klingt... (3) et cette majestueuse dédicace:
 montrait aux Allemands leur devoir. Nous hésitions à
 souhaiter, à espérer, oui — nous hésitions à vouloir.
 ‘N'hésitons plus. Notre croyance en un destin meilleur
@@ -1348,7 +1342,7 @@ ne repose pas sur notre imagination: elle a pour fondement notre volonté. (5) D
 à nous l'Alsace et la Lorraine. Nous avons failli les
 reconquérir en 1815 — et la brochure contient quatre
 chapitres (plus de la moitié de l'ouvrage) sur ces déce-
-Zmpartial du Rhin (Strasbourg), 19 mai 1865.
+(1) Impartial du Rhin (Strasbourg), 19 mai 1865.
 (2) L'Alsace et la Lorraine — allemandes. Un volume de
 (3) « Aussi loin que résonne la langue allemande. »
 
@@ -1419,8 +1413,7 @@ militaire. Et n'allons pas accepter qu'on neutralise;
 l'Alsace et la Lorraine! Nous n'avons déjà que trop permis de neutralisations, à notre détriment. L'Alsace et
 la Lorraine doivent être incorporées à un État sain et
 vigoureux, à l'Allemagne, à la Prusse marchant en tête
-de l'Allemagne impériale. (5) « Das walte Gott!
-Berg... » »
+de l'Allemagne impériale. (5) « Das walte Gott! » »
 6) Franz von Lôher (Abrechnung mit Frankreich), cité par Gustav
 Meyer — voir plus bas — demande lArtois, Dunkerque et Lille
 avec les Flandres, le Luxembourg français le comté de Montbéliard, et quelques colonies d'outre-mer: « Artois, Dünkirchen mit
@@ -1437,7 +1430,7 @@ Prusse orientale si elle préfère l'annexion de l'Alsace et
 de la Lorraine à une liberté commerciale plus grande
 avec la Russie qu'on obtiendrait par le desserrement
 douanier? La réponse n'est pas douteuse, et pourtant
-personne ne doute du patriotisme de la Prusse orieng: tale et il s'amuse à rappeler une plaisanterie sur
+personne ne doute du patriotisme de la Prusse orientale et il s'amuse à rappeler une plaisanterie sur
 le professeur allemand qui, avec les morceaux de ses
 vieilles robes de chambre, raccommode les trous de
 l'édifice du monde. (4)
@@ -1447,8 +1440,8 @@ le plus puissamment sur l'âme allemande dans la lutte
 (1) Sur ces mots se termine la brochure du docteur Wagner,
 comme — voir plus haut — « Elsass und Lothringen deutsch »
 LE (2) « Elsass und Lothringen », eine volkswirthschaftliche Studie,
-NE - Russland vorziehe? Die Antwort darauf kann nicht zweifelhaft
-DES Stopft die Lücken des Weltenbaw's. »
+Russland vorziehe? Die Antwort darauf kann nicht zweifelhaft
+DES Stopft die Lücken des Weltenbau's. »
 
 [p. 64] contre Napoléon premier, c'était, sous l'inspiration des
 poètes, des historiens, des philosophes, le souvenir de
@@ -1473,7 +1466,7 @@ peut revendiquer le triste honneur d'avoir forgée » à
 felt wenig Unterschied. Der Freiheit, weil der politischen Selbstbeherrschung und des Rechtsgefühl gegen andre wird dieses Volk
 Frankreich,
 
-2) F. Lichtenberger, Protest. guerre de 1870.
+2) F. Lichtenberger, Protest. et guerre de 1870.
 
 [p. 65] notre adresse. Le poète Stolberg, à l'heure de Leipzig,
 honnissait déjà « le frivole voisin (1) et le général
@@ -1496,9 +1489,9 @@ plus grands souvenirs que ceux de la Révolution française, cette catastrophe p
 
 (2) Cité par A. Chuquet, Alsace en 1814,
 
-6) Nationalzeitung, 1871: cité par F. Lichtenberger, ibid.
+(3) Nationalzeitung, 1871: cité par F. Lichtenberger, ibid.
 
-(4) Schicksale der Protestanten Frankreich und drohende Gefahren, par Schræder, docteur en théologie et philosophie, prédicateur de la Cour, 1871 (/d., ibid.)
+(4) Schicksale der Protestanten Frankreich und drohende Gefahren, par Schrœder, docteur en théologie et philosophie, prédicateur de la Cour, 1871 (/d., ibid.)
 
 (5) Weihnachtsgrüss an die Württembergischen Krieger Frankreich, 1870. « Salut de Noël aux guerriers wurtembergeois en
 
@@ -1545,9 +1538,9 @@ faisait d'un _embarras diplomatique un outrage à
 national; la responsabilité de la guerre habilement
 transférée ainsi à la France, « avec l'aide de Dieu et du
 télégraphe (1) l'Alsace, la Lorraine, la France
-envahies: des villages alsaciens, Wærth, Frœschwiller,
+envahies: des villages alsaciens, Wœrth, Frœschwiller,
 Reichshoffen, Morsbronn, inconnus le 5 août 1850, tristement immortels depuis le 6; l'armée de Mac-Mahon
-précipitant sa retraite jusqu'à Châlons: Napoléon HII- de
+précipitant sa retraite jusqu'à Châlons: Napoléon III
 prisonnier à Sedan le 1“ septembre et la République:
 proclamée à Paris le 4; Strasbourg investie pendant
 sept semaines, bombardée de 193.000 projectiles — près;
@@ -1560,7 +1553,7 @@ aventures où le soutenait son ardente confiance dans
 la République — la libératrice de 1792! — Metz livrée;
 
 Belfort résistant pendant cent trois jours et Bitche huit
-mois; Paris assiégé,le gouvernement dela Défense Nationale détachant une Délégation à Tours, puis à Bordeaux;
+mois; Paris assiégé, le gouvernement de la Défense Nationale détachant une Délégation à Tours, puis à Bordeaux;
 le roi de Prusse salué empereur d'Allemagne à Versailles, dans le Salon des Glaces du Palais de Louis XIV;
 l'armistice enfin, les élections, l'Assemblée Nationale
 
@@ -1696,7 +1689,7 @@ avait seul la vertu libératoire. De la sorte, le paiement intégral
 
 ne devait dater que du jour où, comme ils disaient, « le paiement
 
-aurait été reconnu ». Or, ce comptage et cette vérification demanse daient du temps... L'Allemagne n'avait aucun intérêt à se presser
+aurait été reconnu ». Or, ce comptage et cette vérification demandaient du temps... L'Allemagne n'avait aucun intérêt à se presser
 
 dans ses mouvements et à rapatrier ses troupes. C'était le Trésor
 
@@ -1915,7 +1908,7 @@ entendu aucun député de l'Alsace, — le maire de Stras-
 [p. 80] bourg, le doyen de notre députation, à l'heure où Je VOUS SAP
 parle, se meurt de douleur et de chagrin; son agonie est le
 plus éloquent des discours. Ce n'est pas seulement comme
-Alsacien, c'est comme Français que je souffre; je viens #4
+Alsacien, c'est comme Français que je souffre; je viens
 réclamer ma part de l'honneur français... J'ai tenu, ayant
 de quitter cette enceinte, à protester comme Alsacien et
 comme Français contre un traité qui, à mes yeux, est une
@@ -2045,7 +2038,7 @@ ligne des Vosges, — dit le vicomte de Meaux dans son
 rapport à l'Assemblée Nationale pour la ratification du
 traité (18 mai 1871), (1) — rejoindre ainsi au nord le
 ballon d'Alsace, et garder sur ce point, avec 6.000 hectares, 27.000 Français de plus », nous abandonnerions
-ee. (1) Cf. Villefort, Recueil des traités, t. II, p. 93 sqq.
+(1) Cf. Villefort, Recueil des traités, t. II, p. 93 sqq.
 
 [p. 84] sur notre frontière du Luxembourg « une longueur de
 8 à 10 kilomètres, une superficie de 10.000 hectares et
@@ -2087,7 +2080,7 @@ Ce que fut ce voyage, on le devine aisément: le
 lieutenant-colonel Laussedat, commissaire français, et
 Hauchecorne, l'ingénieur des mines, commissaire allemand, allant chacun de son côté, ne se parlant que
 pour le service, quoique l'Allemand, vainqueur et content, lui, eût fait l'aimable et proposé qu'on voyageât
-de compagnie, Reconnaissances de bornes déjà existantes (la frontière nouvelle coïincidait souvent avec les
+de compagnie, Reconnaissances de bornes déjà existantes (la frontière nouvelle coïncidait souvent avec les
 anciennes limites de départements), examen des mappes
 cadastrales, piquetage des sommets, plantations de
 jalons, — opérations matérielles auxquelles le « sapeur »
@@ -2197,7 +2190,7 @@ français. Mais on ne leur accorda pas davantage: ni la
 voie Avricourt-Moussey, ni une neutralisation de Moussey, — rien qui facilitât le raccord avec le canal de la
 Marne au Rhin. Et il fallut toujours donner une compensation: la construction d'une gare, aux frais de la
 France, entre les deux points d'embranchement des deux
-petites lignes (Avricourt-Cirey-Blamont et AvricourtE — Moussey-Dieuze) sur la grande (Paris-Strasbourg).
+petites lignes (Avricourt-Cirey-Blamont et Avricourt- Moussey-Dieuze) sur la grande (Paris-Strasbourg).
 Au Donon, la situation pouvait être, stratégiquement,
 plus inquiétante qu'à Igney, et la solution fut moins satisfaisante pour nous. La frontière, montant de la plaine,
 devait désormais suivre la ligne de faîte des Vosges. Or,
@@ -2367,10 +2360,10 @@ ce qu'on aurait pu dire sur la fraternité des peuples,
 comme l'illusion de quelques-uns y excellait trois ou
 quatre années plus tôt, n'empêchait pas qu'on eût
 vu, de ses yeux vu, le général Werder, surnommé
-; Mœærder, « le Meurtrier », entrer dans Strasbourg
+Mœrder, « le Meurtrier », entrer dans Strasbourg
 qu'il avait bombardée trente et un jours, — et sur les
 murs des villages, s'étaler en un français barbare
-la rude menace des envahisseurs. (1) On ne sophistiss quait plus. L'étranger était là, vainqueur et ennemi.
+la rude menace des envahisseurs. (1) On ne sophistiquait plus. L'étranger était là, vainqueur et ennemi.
 Le fils, si l'on restait, devrait, peut-être bientôt,
 endosser cet uniforme... Aussi n'y eut-il pas un être
 humain, entre la frontière d'hier et celle d'aujourd'hui,
@@ -2430,7 +2423,7 @@ la fécondité, ne sauraient être détournées de leur but de
 délivrance et de réorganisation générale... L'exception sollicitée ici en faveur de certains fonctionnaires a paru,
 d'autre part, à plusieurs membres de la commission, pouvoir d'autant moins être accueillie, qu'à leurs yeux elle
 semblerait consacrer cette erreur que les fonctions sont
-…._ une sorte de propriété.
+une sorte de propriété.
 Toutefois, la commission jugea « convenable de
 témoigner de l'intérêt que lui paraissaient mériter les »
 fonctionnaires signalés et ceux dont la position est
@@ -2558,7 +2551,7 @@ ici de ses professeurs, quoiqu'ils ne fussent pas proprement d'Etat,
 ce n'est pas seulement parce que la confirmation par l'Etat leur
 conférait une sorte d'assimilation avec leurs collègues du lycée,
 mais encore à cause du rôle considérable qu'il jouait, à côté
-du lycée, dans l'éducation de la jeune bourgeoisié strasbourla carte au liséré vert
+du lycée, dans l'éducation de la jeune bourgeoisie strasbourgeoise.
 [p. 106] ville, la foule de tous ceux qui sont plus liés au sol,
 qui vivent davantage — appoint souvent indispensable
 au traitement — dans la maison et de la terre paternelles. Devinez-vous l'état d'âme de cet instituteur
@@ -2582,7 +2575,7 @@ instituteurs, qui ne « servent » pas seulement de leur
 personne, — gêne intime et limitée, — mais qui, au-delà d'elle, engagent l'avenir, il leur faudrait enseigner
 l'histoire allemande, et à l'allemande: méthode patriotique, ardemment, presque exclusivement, qui ne se
 préoccupe guère de faire à l'usage des écoles primaires de la science impartiale et sereine: l'Allemagne,
-« bienfaisante à tous, à personne redoutable [p. 107] Charlemagne, empereur allemand, rien qu'allemand; (1) l'AIsace insidieusement ravie par Louis XIII et Louis XIV,
+« bienfaisante à tous, à personne redoutable [p. 107] Charlemagne, empereur allemand, rien qu'allemand; (1) l'Alsace insidieusement ravie par Louis XIII et Louis XIV,
 
 mais Frédéric II proclamé grand roi pour avoir pris la
 Silésie; (2) l'Allemagne touchant, au nord, la Baltique
@@ -2600,7 +2593,7 @@ dans l'Ile-de-France. (4) Il faudrait bien — conséquence
 
 fatale de cette méthode germanocentriste — se mettre
 
-nissen geschildert, von Prof. Doct. Daniel, deux volumes, Leipzig,
+(1) Deutschland nach seinen physischen und politischen Verhältnissen geschildert, von Prof. Doct. Daniel, deux volumes, Leipzig,
 
 1870: cité par E. Lavisse, Un livre français et un livre allemand sur
 l'Allemagne (Revue des Deux-Mondes, 15 juin 1875).
@@ -2612,7 +2605,7 @@ nombre d'éditions, se répandit beaucoup en Allemagne ;
 
 et le parti pris contre la France s'y manifestent crûment ».(J. Heimweh, Triple Alliance et Als.-Lorr., p. 23)
 
-(3) Deutschland nach seinen.….: voir plus haut.
+(3) Deutschland nach seinen...: voir plus haut.
 
 (4) Handbuch der Erdkunde, von A. Hummel, 1856: cité par Brunetière (Un manuel allemand de géographie, dans Revue des Deux-Mondes, 1* juin 1876), qui fait remarquer que l'auteur est professeur dans un séminaire, qu'il s'agit d'un ouvrage sérieux et
 d'enseignement. Ce dernier livre est, il est vrai, par sa date de
@@ -2623,7 +2616,7 @@ hésite à citer davantage: « Les habitants de la Champagne sont
 apparentés de très près aux Lorrains orientaux; leur stature imla carte au liséré vert SÉPARER
 
 [p. 108] à enseigner que l'annexion récente de l''Alsace-Lorraine
-ne fut pas, pour les Allemands, une conquête (Zroberung), mais une reprise (Zurückeroberung)... Dans.
+ne fut pas, pour les Allemands, une conquête (Eroberung), mais une reprise (Zurückeroberung)... Dans
 cette atmosphère étrangère, des fonctionnaires français
 pourraient-ils vivre? A le tenter même, beaucoup en
 éprouvaient d'avance comme une honte. De tous ces
@@ -2639,7 +2632,7 @@ l'Allemagne n'est pas loin. » « Dans les veines du Normand bat
 encore, à ne s'y pas méprendre, un sang germanique... De là son
 aptitude aux affaires, son habileté, son coup d'œil... Cest un
 arrière-souvenir du temps des anciens rois de mer. La Bourgogne
-est, de toute la France, la province qui ressemble le plus à PAllemagne… Même dans la grande ville industrielle de Lyon, c'est à
+est, de toute la France, la province qui ressemble le plus à l'Allemagne... Même dans la grande ville industrielle de Lyon, c'est à
 peine, comme enfin dans toutes les contrées avoisinantes, si l'on rencontre quelques traces de l'inconsistance et de la frivolité françaises. »
 
 « En Languedoc, la race est forte, sérieuse: … c'est que, dans ces contrées, les conquérants Visigoths ont détruit l'élément gaulois, ou du.
@@ -2720,7 +2713,7 @@ provoqua, sans intention, mais non sans tumulte, le
 règlement de la question. Par cette lettre, du 26 juillet
 1872, lue en chaire dans toutes les paroisses de son diocèse, y compris les annexées, (1) Mgr. Foulon annonçait
 
-cembre 1871 et en attendant les arrangements définitifs prévus
+(1) Par l'article 9 de la Convention additionnelle du 11 décembre 1871 et en attendant les arrangements définitifs prévus
 par l'article 6 du traité de Francfort, les évêques établis dans les
 
 [p. 111] pour le septembre la fête du couronnement de Notre-Dame-de-Sion, invitant les fidèles à venir prier pour
@@ -2745,8 +2738,8 @@ toute son étendue » leur autorité spirituelle et restaient « libres
 de pourvoir aux besoins religieux des populations confiées à
 leurs soins
 (1) F. Klein (abbé), Dupont des Loges,
-(2) Décrets pontificaux des 10 et 14 juillet 1874: « … Argen-
-… diatam, erga Sanctam Sedem apostolicam, ecclesiasticis et spiritualibus subjectionem. » (Villefort, Recueil des traités, {. IV, p. 127)
+(2) Décrets pontificaux des 10 et 14 juillet 1874: « ... ut Argentinensis seu Strasburgensis alteraque Metensis ecclesia episcopalis, quæ in Alsatia-Lorena consistae sunt,
+... paterna ex ejusdem Summi Pontificis benignitate salutarique in Domino providentia, nedum honorificentius, sed etiam consultius praeseferant immediatam, erga Sanctam Sedem apostolicam, ecclesiasticis et spiritualibus subjectionem. » (Villefort, Recueil des traités, {. IV, p. 127)
 III
 
 la carte au liséré pert VOTES
@@ -2797,8 +2790,8 @@ prussiennes, dont les obus pleuvaient sur la cathédrale,
 respectaient le quartier de leur temple Saint-Thomas (2)
 D. jusqu'à ce que les faits démentissent d'eux-mêmes
 cette calomnie. Les pasteurs tiendraient donc d'autant
-plus à honneur de proclamer leurs sentiments patriotiques. Et puis, ils savaient bien que les vainqueurs ne;
-… s'arréteraient pas, en matière d'administration, à des
+plus à honneur de proclamer leurs sentiments patriotiques. Et puis, ils savaient bien que les vainqueurs ne
+s'arrêteraient pas, en matière d'administration, à des
 
 considérations de religion commune: on avait parlé
 tout de suite de supprimer le séminaire protestant,
@@ -2823,7 +2816,7 @@ cour au régime nouveau, profiter de la communauté
 des traditions pour se rapprocher de lui; pour les
 autres, au contraire, empêcher l'invasion des pasteurs
 
-CCG Fischbach, Siège de Stre,
+CCG Fischbach, Siège de Str.,
 
 la carte au liséré vert
 [p. 114] d'outre-Rhin qui ne manqueraient pas de venir, officiants
@@ -3023,7 +3016,7 @@ Mais ces démarches, discussions et règlements, qui;
 atténuaient le mal présent, n'assuraient pas l'avenir. Il
 fallait s'en préoccuper. On a vu déjà, dans les discussions relatives à la délimitation de la frontière, Hayange
 et Cirey faire valoir des considérations économiques en;
-Cf. G. Bergmann, Rapport, p. 10-11. Voir aux Annexes.
+Cf. G. Bergmann, Rapport..., p. 10-11. Voir aux Annexes.
 
 …. [p. 121] faveur de leur maintien sur territoire français. Du jour
 au lendemain, les forges et fonderies, les fabriques de
@@ -3436,7 +3429,7 @@ deux modifications à l'organisation du pays, telle qu'elle
 résultait de ces deux lois du 9 juin et du 30 décembre
 1871. Dorénavant, au lieu d'être promulguées par l'empereur avec le seul assentiment du Conseil fédéral, les
 lois particulièrés à l'Alsace-Lorraine devront recevoir
-également l'assentiment du Reiïichstag. (1) En outre, la
+également l'assentiment du Reichstag. (1) En outre, la
 Terre d'Empire aura le droit d'envoyer, comme les
 États de l'Empire, des députés au Reichstag. Le premier
 Parlement de l'Empire, qui siégeait depuis le 21 mars
@@ -3487,7 +3480,7 @@ même sort en 1866).
 la carte au liséré vert.
 [p. 140] naux, tous avec des attributions très étendues — que
 chaque jour des incidents nouveaux irritent les esprits.
-Pour avoir fondé une association que l'autorité soupçonnait de détourner les enfants de l'école et de voural de l'évêché de Strasbourg, avait dû choisir dans
+Pour avoir fondé une association que l'autorité soupçonnait de détourner les enfants de l'école et de vouloir s'occuper d'élections politiques, Rapp, vicaire général de l'évêché de Strasbourg, avait dû choisir dans
 les vingt-quatre heures entre l'expulsion et la forteresse (mars 1873). Lichtenberger avait reçu l'ordre de
 quitter le territoire, à la suite d'une conférence où il
 traitait « de l'influence des femmes sur la littérature
@@ -3507,10 +3500,10 @@ française (Paris, Sandoz et Fischbacher, in-32, 1873). — On dit
 même que les allusions de l'orateur firent moins contre lui qu'un
 contre-sens de la traduction allemande: opposant la femme allemande à la femme anglaise, il avait dit que, « comme les mystiques, elle aspire à se dépouiller d'elle-même », que « son individualité a quelque chose de la cire, qui est bien capable de
 recevoir, mais non de donner une empreinte or, cire était
-devenu pâte molle pour le rédacteur, et pâté gras — eine felte
+devenu pâte molle pour le rédacteur, et pâté gras — eine fette
 Pastete — pour le traducteur de l'officieux Courrier du Bas-Rhin.
 
-[p. 141] naiïire chargé de l'administration municipale; puis, le
+[p. 141] naire chargé de l'administration municipale; puis, le
 conseil municipal ayant protesté contre cette nomination, le préfet avait suspendu le conseil qui sera
 dissous quelques mois plus tard et rétabli seulement en
 1886 —). Et lorsque l'administration s'était décidée, en
@@ -3705,9 +3698,7 @@ recevoir sa bénédiction. »
 
 la carte au liséré vert
 [p. 146] Francfort protesta le lendemain contre le tumulte et les
-rires ironiques qui avaient accompagné la protestation. (1) Après la séance, Teutsch et sept de ses collègues, Mgr. Dupont des Loges, Abel, Germain, Haeffely,;
-
-. Lauth, Pougnet et l'abbé Sœhnlin, résolurent de quitter:
+rires ironiques qui avaient accompagné la protestation. (1) Après la séance, Teutsch et sept de ses collègues, Mgr. Dupont des Loges, Abel, Germain, Haeffely, Lauth, Pougnet et l'abbé Sœhnlin, résolurent de quitter:
 le Parlement pour n'y plus revenir, tandis que les autres
 prenaient le parti de demeurer à Berlin et de continuer
 à suivre les séances.;:
@@ -3817,16 +3808,15 @@ ii du traité de Francfort, qui comprenait dans la règle du
 « traitement réciproque sur le pied de la nation la plus
 favorisée » « l'admission et le traitement des sujets des
 deux nations ainsi que de leurs agents ». D'autres mesures ne firent pas moins de bruit: suppression de la
-Presse d'Alsace et de Lorraine (188r), de l'Ælsässisches
-Volksblatt (1882), de l'Union d'Alsace-Lorraine, de lOdilienblatt, de V'Écho de Schiltigheim (1884), journaux qui
+Presse d'Alsace et de Lorraine (188r), de l'Elsässisches
+Volksblatt (1882), de l'Union d'Alsace-Lorraine, de l'Odilienblatt, de V'Écho de Schiltigheim (1884), journaux qui
 ne s'occupaient pas tous également de politique, mais
 qui, aux yeux de l'administration, étaient également coupables d'exciter la population contre l'idée allemande; (à)
 — interdiction au député de Metz, Antoine, l'ardent
 protestataire, de faire paraître son journal projeté
 Metz, quoiqu'il eût rempli toutes les formalités légales
 en vue de cette publication (août 1883), perquisitions
-chez Antoine, publication dans la Norddeutsche Allg'e-
-meine Zeitung de lettres privées que l'autorité judiciaire avait saisies dans ces perquisitions; quelques
+chez Antoine, publication dans la Norddeutsche Allgemeine Zeitung de lettres privées que l'autorité judiciaire avait saisies dans ces perquisitions; quelques
 semaines plus tard, son arrestation sous une inculpation
 (1) « Deutschthum ». Cf. Débats sur l'Abol., p. 17 sqq. « L'idée
 allemande, disait l'abbé Winterer, existe-t-elle dans les dispositions du traité de Francfort? En quelle façon les journaux supprimés ont-ils violé ce traité? L'idée allemande existe-t-elle dans
@@ -3855,7 +3845,7 @@ paix ou la guerre — les propos du statthalter, les articles
 menaçants dont les journaux officieux étaient pleins,
 ne laissaient pas de doute aux Alsaciens-Lorrains sur
 les responsabilités qu'ils allaient prendre; (3) — les
-(1) Ses successeurs furent: le prince Clovis de Hohenlohe-Schil_._ lingsfürst (1885-1894), le prince Hermann de Hohenlohe-Langenburg,
+(1) Ses successeurs furent: le prince Clovis de Hohenlohe-Schillingsfürst (1885-1894), le prince Hermann de Hohenlohe-Langenburg,
 
 (5) Le 9 février, Hohenlohe, le statthalter, à la fin d'un banquet
 offert à la Délégation, avait dit que le vote du septennat militaire
@@ -3984,7 +3974,7 @@ souhaite, pour qu'en échange il desserre les liens, laisse
 
 Messag. d'Als.-Lorr., 3 novembre 1906.
 
-(3) Cf. J. Heimweh, ARég. des passep., p. 37 sqq. — En 1893, tandis
+(3) Cf. J. Heimweh, Rég. des passep., p. 37 sqq. — En 1893, tandis
 
 que Pétri, indigène, mais gouvernemental, et Bebel, Allemand, mais
 socialiste, et par conséquent désagréable au gouvernement, se
@@ -4056,10 +4046,10 @@ pas rêveries vagues et constructions sur le sable: les
 Alsaciens-Lorrains étaient encore chez eux en Alsace-
 Lorraine. Certes, une armée de fonctionnaires était
 venue, d'outre-Rhin, prendre la direction des affaires du
-pays, occuper les places qu'avait refusées, au lendemain de la guerre, la fierté des Alsaciens; mais tous,:
+pays, occuper les places qu'avait refusées, au lendemain de la guerre, la fierté des Alsaciens; mais tous,
 
-la carte au -hisené perte FES
-[p. 158] merveille pour faire de l'Alsace-Lorraine « un champ
+Prussiens, Bavarois, Wurtembergeois, s'entendant [p. 158] à
+merveille pour faire de l'Alsace-Lorraine « un champ
 d'expériences où le pangermanisme s'entraîne à gouverner (1) laissaient, par là même, les indigènes indifférents ou hostiles. Certes, l'Alsace-Lorraine s'était
 appauvrie, de 1871 à 1895, par l'émigration, d'environ 200.000
 personnes, mais ce chiffre, considérable, ne représentait pourtant qu'un huitième environ de la population de
@@ -4192,8 +4182,7 @@ le dialecte alsacien.
 
 la carte au liséré vert ARRETE
 [p. 162] prix aux concours agricoles, je fais partie de la Société des
-anciens soldats, j'ai toujours recommandé l'engrais ariifi- a
-ciel, je salue le gendarme, je ne manque jamais le banquet
+anciens soldats, j'ai toujours recommandé l'engrais artificiel, je salue le gendarme, je ne manque jamais le banquet
 officiel à la fête de l'empereur, je travaille toujours pour le
 candidat du gouvernement... (A part Il est vrai que je
 ne vote jamais pour lui, mais cela, personne ne le sait...
@@ -4261,7 +4250,7 @@ bien, soit dit en passant, de quel cœur part toujours
 
 le rythme de ces pulsations lointaines; et c'est un peu
 
-de nous et de nos disputes que nousreconnaissons,aux
+de nous et de nos disputes que nous reconnaissons, aux
 
 Vogesenbilder, par Hansi, deux albums in-4°, Ch. Bahy,
 
@@ -4370,7 +4359,7 @@ Terre d''Empire comme une colonie taillable et corvéable.
 - n'y a pas si longtemps qu'on découvrit que le fonds
 spécial mis à la disposition du statthalter (Dispositionsfond) sur le budget de la Terre d'Empire pour subventionner certaines œuvres intéressant le pays et ses habitants (encouragement aux arts, bourses de voyage, etc.),
 avait servi exagérément (200.000 francs) à enfler les
-recettes trop maigres de la souscription pour le monument projeté de Guillaume sur la Xaiserplatz de
+recettes trop maigres de la souscription pour le monument projeté de Guillaume sur la Kaiserplatz de
 Strasbourg, (2) — et que le comité a finalement restitué
 les 200.000 francs. Récemment encore, la Délégation
 soulevait la question, très controversée, il est vrai,
@@ -4405,7 +4394,7 @@ la patrie; quelques-uns même voudraient, dit-on, revenir sur la généreuse dis
 et supprimer les statues françaises que ceux-ci avaient
 laissées sur leurs socles. Voilà comment la question des
 noms à faire inscrire aux registres d'état civil donne
-encore lieu, de temps en temps, à des incidents héroicomiques; comment il faut déployer autant d'habileté
+encore lieu, de temps en temps, à des incidents héroï-comiques; comment il faut déployer autant d'habileté
 que d'énergie si l'on veut continuer à s'appeler commercialement Dupont frères au lieu de se germaniser en
 Gebrüder Dupont; comment, il y a quelques semaines
 (1) Journal de Colmar, 33 août et 6 septembre 1908.
@@ -4469,7 +4458,7 @@ celui d'une entreprise exclusivement alsacienne. Les
 études préparatoires n'avaient pas encore abouti, lorsqu'en 1890 un ingénieur badois s'efforça de démontrer
 qu'on pouvait arriver sans canal latéral au résultat sou-
 
-.haïté, qu'une régularisation du Rhin supérieur permettrait de créer, avec une dépense beaucoup moindre,
+haité, qu'une régularisation du Rhin supérieur permettrait de créer, avec une dépense beaucoup moindre,
 
 [p. 171] une voie ouverte presque toute l'année. Cette régularisation serait moins avantageuse pour l'Alsace-Lorraine
 ; qu'un canal latéral, parce que celui-ci seul pouvait
@@ -4616,8 +4605,7 @@ comme secrétaire, pour étudier les diverses motions
 présentées. Cette commission a conclu (6 juillet 1909) en
 demandant au gouvernement de favoriser par tous les
 moyens l'enseignement nécessaire de la langue frannie la carte au liséré vert
-[p. 176] çaise: eninstituant l'enseignementobligatoire dufrançais,
-à ‘avec un minimum de quatre heures par semaine, dans les
+[p. 176] çaise: en instituant l'enseignement obligatoire du français, avec un minimum de quatre heures par semaine, dans les
 classes supérieures des écoles primaires; en ne restreignant pas plus que dans les États confédérés l'enseignement privé du français par des personnes nappartenant pas au personnel scolaire; en autorisant les
 instituteurs des écoles primaires à enseigner le français,
 en dehors de leurs classes, sans restriction du nombre
@@ -4747,7 +4735,7 @@ tandis qu'en lui continuait de vivre, non plus une Alsace
 
 mouvement du génie alsacien dans le sens du génie allemand que
 
-de évolution du génie enr dans le sens du génie français
+de évolution du génie allemand dans le sens du génie français
 
 que dépendra la plus ou moins rapide disparition des différences
 
@@ -4755,7 +4743,7 @@ qui séparent de l'Allemagne le génie alsacien. »
 
 la carte au liséré vert AVES
 [p. 180] de Barberousse ou de Habsbourg, mais celle de Kellermann, de Kléber et de Lefèvre, de Dollfus, de Risler et
-de Kæchlin, de toutes ses gloires et de tous ses intérêts
+de Kœchlin, de toutes ses gloires et de tous ses intérêts
 français. Il ne songeait pas à tout ce qui les sépare et:
 les séparera longtemps encore... Contrastes de tous
 les instants, qu'un mot, une attitude, un geste fait apparaître.. Dans la banlieue de Strasbourg, près de
@@ -4767,7 +4755,7 @@ de l'antique formule: Ultima ratio. A la vue de ces:
 la bouche du père un seul mot tomba, grave, solennel,
 répété trois ou quatre fois par lui-même, puis par la
 femme, par les enfants, avec une sorte d'émotion:
-Rieseng'ebäude! Rieseng'ebäude! (1) Pas de réflexion.
+Riesengebäude! Riesengebäude! (1) Pas de réflexion.
 philosophique sur le mal de la guerre éternelle, pas;
 d'ironie attristée sur la destination de ces casernes, rien
 qu'une admiration religieuse pour la force qui les a
@@ -4846,10 +4834,10 @@ limites de ce qui fut un jour le liséré vert, on ne saurait promener de simple
 n'est indifférent. Des champs de bataille, des tombes,
 
 des monuments commémoratifs, il y en a ailleurs, sur
-le territoire resté français; mais, entre Woœærth, Frœschwiller et Reichshoffen, entre le Kronprinz Friedrich,
+le territoire resté français; mais, entre Wœrth, Frœschwiller et Reichshoffen, entre le Kronprinz Friedrich,
 colossal cavalier qui domine la vallée, et ce fantassin de
 
-bronze qui, au bord de la route de Woærth à Morsbronn,
+bronze qui, au bord de la route de Wœrth à Morsbronn,
 
 s'élance, farouche, pour donner « l'exemple aux générations futures (1) la pensée ne peut pas être de tristesse
 
@@ -4990,7 +4978,7 @@ Bas-Rhin, du Haut-Rhin, de la Moselle, de la Meurthe et
 des Vosges, à l'égard de l'Alsace et de la Lorraine,
 Par MM. Léon Gambetta, Grosjean, Humbert, Küss,
 
-Edouard Teutsch, Dornès, Hartmann, Ostermann, La Flize,
+Saglio, H. Varroy, Titot, André, Kablé, Tachard, Rehm, Édouard Teutsch, Dornès, Hartmann, Ostermann, La Flize,
 D'après le document ayant appartenu à M. Scheurer1 Kestner, sénateur, et portant les signatures recueillies par lui à
 Bordeaux.
 
@@ -5262,7 +5250,7 @@ ARTICLE 9
 Il est bien entendu que les présentes ne peuvent donner
 à l'autorité militaire allemande aucun droit sur les parties
 du territoire qu'elle n'occupe point actuellement.
-“Les présentes seront immédiatement soumises à la ratification de l'Assemblée Nationale française siégeant à Bor- à
+“Les présentes seront immédiatement soumises à la ratification de l'Assemblée Nationale française siégeant à Bordeaux et de S. M. l'Empereur d'Allemagne.
 
 [p. 201] En foi de quoi les soussignés ont revêtu le présent Traité
 préliminaire de leurs signatures et de leurs sceaux.
@@ -5277,7 +5265,7 @@ germanique, les soussignés adhèrent à la présente Convention au nom de leurs
 
 Versailles, le 26 février 1871.
 Comte de BRAY-STEINBURG. MITTNACHT.
-Baron de WAECHTER. Jozzy.
+Baron de WAECHTER. JOLLY.
 
 M. Jules Favre, Ministre des affaires étrangères de la
 
@@ -5319,7 +5307,7 @@ article des Préliminaires, doit rester à la France avec la
 ville et les fortifications de Belfort.
 Le Gouvernement allemand est disposé à élargir ce rayon
 
-de manière qu'il comprenne les cantons de Belfort, de Delle Es
+de manière qu'il comprenne les cantons de Belfort, de Delle
 
 et de Giromagny, ainsi que la partie occidentale du canton
 
@@ -5395,9 +5383,7 @@ Le montant des primes d'enrôlement et de remplacement appartenant aux militaire
 territoires cédés qui auront opté pour la nationalité allemande ;
 
 Le montant des cautionnements des comptables de
-l'Etat;
-
-la carte au liséré pert 8):
+l'État;
 [p. 204] Le montant des sommes versées pour consignations
 judiciaires, par suite de mesures prises par les autorités
 administratives ou judiciaires dans les territoires cédés.
@@ -5830,9 +5816,7 @@ exécution, des franchises édictées par le paragraphe 1° de
 l'article 1° de la présente Convention.
 
 Le même régime sera concédé, à titre de réciprocité, aux
-produits français désignés à l'article 5 de la présente Con-;
-duits français désig l'article 5 de la y te
-- vention, objets de marchés conclus par des fabricants alsaciens et lorrains en France avant ou pendant la guerre. y
+produits français désignés à l'article 5 de la présente Convention, objets de marchés conclus par des fabricants alsaciens et lorrains en France avant ou pendant la guerre. y
 Le Gouvernement allemand rétrocédera à la France
 1° Les communes de Raon-les-Leau et de Raon-sur-Plaine,
 exclusivement de toute propriété domaniale ainsi que des
@@ -5965,34 +5949,32 @@ BRUNETIÈRE (Ferd.). — Un manuel allemand de géographie
 
 Cahen (L.) et Mathiez (A.). — Les Lois françaises de 181 5 à nos jours (in-18, Paris, Alcan, 1906).
 
-Cauquer (Arthur). — L'Alsace en 1814 (in-8°, Paris, Plon,
+Chuquet (Arthur). — L'Alsace en 1814 (in-8°, Paris, Plon,
 
-CLUNET (Édouard). — Questions de droit relatives à l'incident
+1900). Clunet (Édouard). — Questions de droit relatives à l'incident
 franco-allemand de Pagny-sur-Moselle (affaire Schnaebelé)
-(in-8°, Paris, Marchal et Billard, 1889).
+(in-8°, Paris, Marchal et Billard, 1887).
 
-CocorpAN (G.). — La nationalité au point de vue des rapports internationaux (in-8°, Paris, Larose et Forcel, 1890).
+Cogordan (G.). — La nationalité au point de vue des rapports internationaux (in-8°, Paris, Larose et Forcel, 1890).
 
-DELagrousse (Lucien). — Valentin et les derniers jours du
+Delabrousse (Lucien). — Valentin et les derniers jours du
 siège de Strasbourg (in-8", Paris, Berger-Levrault, 1897). A
 
-Dumonr (Albert). — L'administration et la propagande à.
+Dumonr (Albert). — L'administration et la propagande prussiennes en Alsace (in-18, Paris, Didier, 1871). Duruy (Capne Victor). — L'Armée allemande et l'Alsace-
 
-Durux (Cap” Victor). — L'Armée allemande et l'Alsace-
-
-EccaArp (K.). — La Constitution de l'Alsace-Lorraine (dans
+Lorraine en 1905 et 1906 (in-8°, Paris, Chapelot, 1906). Eccard (F.). — La Constitution de l'Alsace-Lorraine (dans
 la Revue alsacienne illustrée, 1” janvier 1906).
 
 EnRHARD (L.). — La Question d'Alsace-Lorraine et Frédéric- À
 le-Grand (Extrait de la Revue d'Alsace, Strasbourg, Schlesier et Schweikhardt, 1901).
 
-[p. 223] ELsreiN (G. D'). — L'Alsace-Lorraine sous la domination
-Fiscugacu (G.). — Le Siège de Strasbourg (in-4°, Strasbourg,
-Imprimerie alsacienne, 1899).
+[p. 223] Elstein (G. D'). — L'Alsace-Lorraine sous la domination
+Fischbach (G.). — Le Siège de Strasbourg (in-4°, Strasbourg,
+Imprimerie alsacienne, 1897). Fischer (W.). — Manteuffel in Elsass-Lothringen (in-8°,
 Bâle, Bernheim, 1885).
-FLacn (G.). — Le notariat en Alsace-Lorraine (in-8', Strasbourg, Noiriel, 1874).
+Flach (G.). — Le notariat en Alsace-Lorraine (in-8', Strasbourg, Noiriel, 1874).
 FLoRENT-MaTTER. — L'Alsace-Lorraine de nos jours (in-18,
-Focmer (Emm.). — L'Exploitation des Chemins de fer par
+Paris, Plon, 1908). Fochier (Emm.). — L'Exploitation des Chemins de fer par
 l'Etat en Allemagne (in-8°, Paris, Larose, 1901). FusTEL DE CoULANGEs. — L'Alsace est-elle allemande ou
 GERBER (Ph.). — La Condition de l'Alsace-Lorraine dans
 l'Empire allemand (in-8', Lille, Morel, 1906).
@@ -6006,11 +5988,11 @@ Les finances de l'Empire allemand (dans la Revue
 des Deux-Mondes, 1° septembre 1882).
 — — La population de l'Empire allemand (dans la Revue
 des Deux-Mondes, 1° 15 janvier 1885).
-GuyneMEr (M.). — La colonisation alsacienne-lorraine en
+Guynemer (M.). — La colonisation alsacienne-lorraine en
 Haas (D' A.). — La situation de l'Alsace-Lorraine en 1895
 (dans la Revue des Revues, 15 janvier 1896).
-Hanotaux (Gabriel). — Histoire de la France contempo1 raine, L. (in-8', Paris, Combet, 1903).
-HauG (Hugo). — La navigation intérieure en Alsace-Lorraine
+Hanotaux (Gabriel). — Histoire de la France contemporaine, t. I (in-8°, Paris, Combet, 1903).
+Haug (Hugo). — La navigation intérieure en Alsace-Lorraine
 (Communication faite au 2° Congrès national de
 
 [p. 224] index des principaux ouvrages
@@ -6023,15 +6005,15 @@ Heimweh (Jean). — Le Régime des Passeports en Alsace-
 — — La Question d'Alsace (in-18, Paris, Hachette, 1892).
 — — L'Alsace-Lorraine et la paix. — La Dépêche d'Ems a
 — — Droit de conquête et plébiscite (petit in-16, Paris,
-Colin. 1896). — — Allemagne, France, Alsace -Lorraine (petit in-16, Paris, Colin, 1896).
-Hgpp (Eug.)}, — Du droit d'option des Alsaciens-Lorrains
+Colin. 1896). — — Allemagne, France, Alsace -Lorraine (petit in-16, Paris, Colin, 1899).
+Hepp (Eug.). — Du droit d'option des Alsaciens-Lorrains
 pour la nationalité française (in-12, Paris, Sandoz et
 Fischbacher, 1872).
-Kæxer (EF.). — Die elsässische Bourgeoisie (dans la Revue
+Kiener (F.). — Die elsässische Bourgeoisie (dans la Revue
 alsacienne illustrée, 1909).
-Kzumn (Abbé Félix). — Vie de Mgr. Dupont des Loges (in-8',
+Klein (Abbé Félix). — Vie de Mgr. Dupont des Loges (in-8',
 LALANCE (Aug). — L'avenir des peuples de l'Europe
-Lanrz (Lazare). — Notice historique et statistique sur le
+Lantz (Lazare). — Notice historique et statistique sur le
 syndicat industriel du Haut-Rhin (in-4°, Mulhouse, Bader,
 LarcHEy (Lorédan). — Le Pays Messin (dans la Lorraine
 illustrée. — Voir: Prost). Laugel (Anselme). — Le Théâtre alsacien (dans la Revue
@@ -6040,8 +6022,7 @@ alsacienne illustrée, 1900, 1907). 8 de
 [p. 225] Laugel (Anselme). — L'Art alsacien, ses origines et Les conditions de son développement (Extrait du Bulletin de la
 Société industrielle de Mulhouse, Mulhouse, Bader, 1905).
 — — L'avenir intellectuel de l'Alsace (dans la Revue
-2 politique et parlementaire, 10 août 1908). Laussedat (A.). — La Délimitation de la frontière franco-
-UN Lavrsse (Ernest). — La Fondation de l'Université de Berlin,
+2 politique et parlementaire, 10 août 1908). Laussedat (A.). — La Délimitation de la frontière franco-allemande (in-8°, Paris, Delagrave, s. d.). Lavisse (Ernest). — La Fondation de l'Université de Berlin,
 avec une notice sur l'Université allemande de Strasbourg, AURA
 je — — Études sur l'Histoire de Prusse (in-8°, Paris, Hachette,
 te — — Essais sur l'Allemagne impériale (in-12, Paris, va
@@ -6051,16 +6032,15 @@ a — — La Question d'Alsace dans une âme d'Alsacien (petit
 — Le Drame de l'âme alsacienne au dixseptième siècle. — De l'autonomie à l'union (1635-1681)
 (dans le Correspondant, 25 juillet 1908).
 Hachette, : 1881).
-Dot Léon (Paul). — Fleuves, Canaux, Chemins de fer (in-18, à
-‘#8 — — Le Port de Strasbourg (dans la Revue alsacienne Le
+Dot Léon (Paul). — Fleuves, Canaux, Chemins de fer (in-18, Paris, Colin, 1903). — — Le Port de Strasbourg (dans la Revue alsacienne Le
 mir illustrée, 1904). il
 Le Roy de Sainte-Croix. — Les Anniversaires glorieux de:
-l'Alsace (1781-1848) (petit in-12, Strasbourg, Hagemann,;
-Lévy (Isaac). — Adieu à l'Alsace (in-8", Paris, Sandoz et A
+l'Alsace (1781-1848) (petit in-12, Strasbourg, Hagemann,
+1881). Lévy (Isaac). — Adieu à l'Alsace (in-8", Paris, Sandoz et A
 À Ai Fischbacher, 1872).
 
 index des principaux ouvrages
-[p. 226] LIGHTENBERGER (E.). — L'Alsace pendant et après la guerre
+[p. 226] Lichtenberger (F.). — L'Alsace pendant et après la guerre
 (in-8°, Paris, Sandoz et Fischbacher, 1873).
 — — L'Alsace en deuil (in-8, Paris, Sandoz et Fischbacher, 1873). il!
 LICHTENBERGER (H.). — La Question d'Alsace (dans la Revue
@@ -6071,8 +6051,7 @@ suite de la guerre de 1870-1891 (Extrait des Mémoires de
 l'Académie de Stanislas, 1907-1908), pour paraître dans: à
 Le Traité de Francfort, Etude d'histoire diplomatique et
 Murer (Pierre). — L'Affaire des princes possessionnés
-d'Alsace (Extrait de la Revue d'Histoire moderne et À
-NysrrôMm (D' Anton), — L'Alsace-Lorraine (traduit du
+d'Alsace (Extrait de la Revue d'Histoire moderne et contemporaine, 1899-1900). Nyström (D' Anton), — L'Alsace-Lorraine (traduit du
 suédois; avec une préface de A. Millerand) (in-8°, Paris,
 Ollendorff, 1903).
 ParTIEns. — L'Alsace-Lorraine devant l'Europe (in-18, Paris,
@@ -6081,7 +6060,7 @@ PERRIQUET (Eugène). — Traité historique et pratique de la
 propriété et de la transmission des offices ministériels
 (in-8, Paris, Marchal et Billard, 1874).
 
-: Prisrer (Chr.). — Le Duché mérovingien d'Alsace et la
+Pfister (Chr.). — Le Duché mérovingien d'Alsace et la
 légende de Sainte-Odile (in-8', Paris-Nancy, Berger-
 Levrault, 1899). — —
 
@@ -6098,8 +6077,8 @@ Tableau de Nancy et de la Lorraine pendant le règne
 [p. 227] Raphaël (Gaston). — Le Rhin allemand (in-16, Paris,
 Cahiers de la Quinzaine, 1903).
 
-RAPPOLSTEIN (Alfred pe). — L'Alsace-Lorraine {1870-1884}
-Bâle, Bernheim, 1884).
+RAPPOLSTEIN (Alfred DE). — L'Alsace-Lorraine (1870-1884)
+(in-8°, Bâle, Bernheim, 1884).
 
 — Aperçu de la législation en vigueur en
 
@@ -6110,50 +6089,45 @@ L'Alsace pendant la Révolution française (2 vol.
 
 — — La Cathédrale de Strasbourg pendant la Révolution
 
-Strasbourg, Noiriel; Paris, Sandoz et Fischbacher; 18691873).
+Strasbourg, Noiriel; Paris, Sandoz et Fischbacher; 1869-1873).
 
-SamrT-Genis (Victor DE). — Histoire de Savoie, t. (in-18,
+SAINT-GENIS (Victor DE). — Histoire de Savoie, t. (in-18,
 
 de la Lorraine à l'Assemblée Nationale de Bordeaux
-(in-8°, Paris, Berger-Levraull: Extrait de la Revue alsacienne, mai 1887).
+(in-8°, Paris, Berger-Levrault: Extrait de la Revue alsacienne, mai 1887).
 
 — — Souvenirs de jeunesse (in-18, Paris, Fasquelle, 1905).
 
 SCHUTZENBERGER (Ch.). — Rapport sur les travaux de l'École
-de médecine autonome (in-8°, Strasbourg, Fischbach, 1892).
+de médecine autonome (in-8°, Strasbourg, Fischbach, 1872).
 
-SBINGUERLET (E.). — Strasbourg pendant la Révolution
+SEINGUERLET (E.). — Strasbourg pendant la Révolution
 
-SELOSSE (R.). — Traité de l'annexion (in-8', Paris, Larose,
+(in-8°, Paris, Berger-Levrault, 1881). SELOSSE (R.). — Traité de l'annexion (in-8', Paris, Larose,
 
-STAEHLING (Ch.). — Histoire contemporaine de Strasbourg
+1879). STAEHLING (Ch.). — Histoire contemporaine de Strasbourg
 et de l'Alsace (2 vol. in-8', Paris, Fischbacher, 1884).
 STEPHANY (A.). — Les scandales allemands en Alsace-
 
 SorEL (Albert). — Histoire diplomatique de la guerre
 
-franco-allemande (2 vol. in-8°, Paris, Pion, 1875). — — L'Europe et la Révolution, t. I, II, III, VIII, (in-8% Paris, Pion, 1885-1904). [p. 228] Srraus (Émile). — La Nouvelle Alsace (in18, Paris, tion
-
-Teurscu (Edouard). — Notes pour servir à l'histoire de
+franco-allemande (2 vol. in-8°, Paris, Pion, 1875). — — L'Europe et la Révolution, t. I, II, III, VIII, (in-8% Paris, Pion, 1885-1904). [p. 228] Straus (Émile). — La Nouvelle Alsace (in18, Paris, Édition de La Critique, 1902). Teutsch (Edouard). — Notes pour servir à l'histoire de
 l'annexion de l'Alsace-Lorraine (in-8, Nancy, Berge SAN
 BRUT et en France (dans la Revue des Deux-Mondes, 1° juin 1879 Yan 7 UN
 À — — La réconciliation de M. de Bismarck et du Saint-Siège
 (dans la Revue des Deux-Mondes, 1° octobre 1881). à
 DRE ViILLEFORT (A.). — Recueil des traités, conventions, Lots
 A AU décrets et autres actes relatifs à la paix avec l'Allemagne
-Wuss (J.-J.). — Au pays du Rhin (in-18, Paris, Chap
-A WELSGHINGER (Henri). — Souvenirs sur l'Assemblée Nationale (dans le Journal des Débats, 1908, 1909). À
+(5 vol. in-4°, Paris, Imprimerie Nationale, 1872-1879). Weiss (J.-J.). — Au pays du Rhin (in-18, Paris, Charpentier,
+1886). Welschinger (Henri). — Souvenirs sur l'Assemblée Nationale (dans le Journal des Débats, 1908, 1909). À
 Elsass (dans la Revue alsacienne illustrée, 1900) (ad.
 : A par André Korn: Le Génie national des races française
-et allemande en Alsace, in-8°, Paris, Giard et Brière, 1903). PAU
-Aou — — Civilisation et patriotisme en Alsace-Lorraine (trad:
-(ae et préf. par Henri Lichtenberger, Strasbourg, Édition de,
+et allemande en Alsace, in-8°, Paris, Giard et Brière, 1903). — — Civilisation et patriotisme en Alsace-Lorraine (trad. et préf. par Henri Lichtenberger, Strasbourg, Édition de,
 Le — L'Alsace-Lorraine sous le régime allemand (dans la
-Revue des Deux-Mondes, 15 mars 1878). A
-rare “3% J7Alsace-Lorraine et l'Empire germanique (in-18,
+Revue des Deux-Mondes, 15 mars 1878). — L'Alsace-Lorraine et l'Empire germanique (in-18,
 RCE L'Alliance franco-allemande, par un Alsacien (in-8°, Nancy,
 Berger-Levrault, 1888).
-Die Bevôlkerung Elsass-Lothringen (A. Textlicher Teil) 2018
+Die Bevölkerung in Elsass-Lothringen (A. Textlicher Teil) 2018
 ES Les Débats sur l'abolition de la dictature en Alsace-Lorraine
 (Séance du Reichstag du 28 janvier 1885) (petit in-8',
 Strasbourg, Fischbach, 1885). ?
@@ -6161,8 +6135,7 @@ Strasbourg, Fischbach, 1885). ?
 
 Ai Les Murailles d'Alsace-Lorraine (in-f, Paris, Le Chevalier,
 . Notice sur l'industrie et le commerce de l'Alsace (Exposition
-universelle de Vienne) (in-32, Strasbourg, Maurice Schauen-
-bourg, 1873).
+universelle de Vienne) (in-32, Strasbourg, Maurice Schauenbourg, 1873).
 
 Organisation du gouvernement — Alsace-Lorraine (Assemblée générale des maires et des notables, à Strasbourg,
 le 16 avril 1871) (Pièce, Strasbourg, Schauenbourg, 1871).

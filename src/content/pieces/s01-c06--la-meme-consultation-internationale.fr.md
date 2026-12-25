@@ -70,7 +70,7 @@ Bien cordialement à vous.
 
 KEIR HARDIE
 
-Il est avec Tom Mann l'âme de l'Independent Labour Party qu'ila
+Il est avec Tom Mann l'âme de l'Independent Labour Party qu'il a
 
 fondé, avec lui, en 1891. Il a depuis cette époque sans cesse été
 réélu par cette organisation socialiste anglaise à la présidence de
@@ -1008,5 +1008,5 @@ Dreyfus. Ce qui aurait surpris dans un tel combat, ç'aurait
 l'énergie vitale du mouvement socialiste repose dans cette
 idée que nous combattons partout et toujours pour la justice.
 Recevez, chers citoyens, mes salutations fraternelles.
-Le Gérant : CnarLes PÉGuy
+Le Gérant : Charles Péguy
 Ce cahier a été composé par des ouvriers syndiqués

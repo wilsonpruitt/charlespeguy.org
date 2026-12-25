@@ -59,8 +59,7 @@ Au moment de l'examen d'admission, la chaleur suffocante et peut-être l'émotio
 miner ma version, je ne fus admis qu'en seconde. Ce
 retard était heureux pour moi; il m'obligeait à revoir.:
 ces premiers éléments, si essentiels dans l'étude des
-sciences ou des lettres, et que je n'ai jamais bien posRU À. sédés. LE
-ete (1) A Bonneville, il était le premier de sa classe, à Genève, en
+sciences ou des lettres, et que je n'ai jamais bien possédés. (1) A Bonneville, il était le premier de sa classe, à Genève, en
 seconde, il fut le quinzième. TE
 A (2) Les versions étaient faites sans dictionnaire.
 
@@ -141,8 +140,7 @@ inspection générale. C'est l'examen passé par un général de
 division de toutes les parties du service, instruction, administration, etc. Seulement il n'y a pas de distribution de
 
 [p. 15] prix ni de vacances. Aussitôt le général parti, on n'a pas;
-même un jour de congé, on recommence de plus belle. Be.
-._ Quoiqu'il n'y ait pas de distribution de prix, il y a
+même un jour de congé, on recommence de plus belle. Quoiqu'il n'y ait pas de distribution de prix, il y a
 cependant des récompenses, et les plus méritants sont proposés pour occuper un emploi supérieur. Je suis bien aise
 de te faire part aussi de mes succès. Je suis proposé pour
 l'emploi de chef d'escadrons, et il est probable que je serai
@@ -197,8 +195,8 @@ fastidieuse correction des copies. Peu expert dans l'art.
 de tromper, je fus pincé, et la gravité de ma faute
 m'apparut aussitôt. Elle était préméditée; je pouvais
 enlever un prix à un camarade à la fin de l'année.
-Voler une place n'est pas plus beau que voler eee
-Se M. Oltramare me regarda d'un air sévère, mais pas
+Voler une place n'est pas plus beau que voler de
+l'argent. M. Oltramare me regarda d'un air sévère, mais pas
 de sermon Mon cœur battait, je vous l'assure, lorsqu'il
 me remit mes notes. Le livret me brûlait les doigts; j'y
 lus ces simples mots: « Milliet a oublié ce que l'on se
@@ -309,7 +307,6 @@ Fonctionnaire? « Il faudrait savoir flatter le pouvoir
 et mettre à sa disposition son honneur et sa conscience. »
 Prêtre? « Je n'ai pas foi dans les pratiques de la
 religion. Je sais que, pour les personnes qui ne regardent
-5: niglon. que, qui egara
 que leur intérêt, cela n'est pas une raison; mais si l'on
 a du cœur, on n'acceptera jamais une mission quel'on
 ne peut pas remplir consciencieusement. »
@@ -336,18 +333,16 @@ magasin pour m'y façonner de bonne heure au noble métier du
 mensonge ou art de vente. Choqué des tricheries et
 
 [p. 21] grand. D'abord, il faut de l'activité et de l'intelligence; » le corps et l'esprit sont toujours occupés; le négociant
-est libre, il ne dépend que de son honnêteté. Cette carrière exige des connaissances variées; plus le commers
-Gant sera instruit, plus il aura de chances de réussir;
+est libre, il ne dépend que de son honnêteté. Cette carrière exige des connaissances variées; plus le commerçant sera instruit, plus il aura de chances de réussir;
 c'est par lui que les nations échangent leurs produits,
 et que les climats moins favorisés jouissent des bien
 faits accordés aux autres pays. Il n'importe pas seule
 ment les produits mais encore les idées, les mœurs, les
 coutumes, et contribue plus que qui que ce soit à effacer
 les haines de nationalités. Il sert de lien aux nations et cest le lien le plus fort, parce qu'il les tient par leur.
-intérêt. C'est le commerçant qui étàblira l'unité delan
+intérêt. C'est le commerçant qui établira l'unité delan
 gage et l'unité de mesures, c'est lui qui en a le plus
-besoin. Nous admirons ces bateaux à vapeur qui si
-Jonnent les mers, mais ce ne sont que les instruments,
+besoin. Nous admirons ces bateaux à vapeur qui sillonnent les mers, mais ce ne sont que les instruments,
 les corps; le négociant est l'âme les fait mouvoir..
 des PS; 8 qui ECS
 Mie: les peuples auront toujours besoin d'échange
@@ -357,8 +352,7 @@ la conquête de leur planète par l'industrie. REPRISE
 décident pour le commerce. Tu connais mon caractère;
 c'est à toi de juger si j'ai bien vu les choses sous leur
 véritable point de vue. Je m'en remettrai toujours à ta vigilante affection. Sois convaincu que, lorsque tu
-que je voyais, j'allais tirer à part les marchands et les leur révéler. PRE 2 es
-A Lun d'eux, dans sa plainte, eut la maladresse de me déceler, ce
+que je voyais, j'allais tirer à part les marchands et les leur révéler. L'un d'eux, dans sa plainte, eut la maladresse de me déceler, ce
 qui me valut une ample fessée. Mes parents, voyant que j'avais du
 goût pour la vérité, s'écrièrent d'un ton de réprobation: Cet
 enfant ne vaudra jamais rien pour le commerce. » de. -
@@ -518,7 +512,7 @@ Municipalité. Tout est terminé. Malgré ces deux nuits et un
 jour passés en voiture, je ne suis pas fatigué et suis très
 -bien portant. ATEN
 “3 Ces messieurs du bureau doivent être bien mécontents,
-j'en suis fâché pour eux, mais c'est comme ça! 6% “4
+j'en suis fâché pour eux, mais c'est comme ça!
 Je suis avec Michel (Rey) qui n'a pas encore terminé ses
 
 [p. 29] examens de droit, Il m'a appris qu'Émile (Reynaud) n'était
@@ -593,8 +587,7 @@ Le 7" Lanciers fait partie de l'armée de Paris.
 
 [p. 31] mon escadron est au dépôt, ce qui me fait désirer encore
 plus vivement mon épaulette de chef d'escadrons, c'est la
-seule manière de sortir de Saint-Mihiel…
-à Adieu, ma chère Louise, du courage pour supporter cette
+seule manière de sortir de Saint-Mihiel… Adieu, ma chère Louise, du courage pour supporter cette
 épreuve difficile. J'espère que ce temps ne sera pas long, à
 en juger par la manière dont les Autrichiens sont poussés.
 Adieu, je vous embrasse tous.;
@@ -629,8 +622,7 @@ bataille semblait perdue, et le général autrichien avait Le
 Es déjà télégraphié sa victoire, quand vers six heures,
 Mac-Mahon arriva. Il enleva le village de Magenta et
 poursuivit les Autrichiens dans les maisons où ils
-s'étaient réfugiés. +44
-Fer Lorsque, à huit heures, on vint annoncer à l'Empereur cette grande victoire, il fut profondément étonné;
+s'étaient réfugiés. Lorsque, à huit heures, on vint annoncer à l'Empereur cette grande victoire, il fut profondément étonné;
 et en effet, son fameux plan n'y était pour rien. Il ne
 sut même pas poursuivre l'ennemi.
 Le 8 juin, Garibaldi s'était emparé de Bergame. Il
@@ -698,7 +690,7 @@ soldats du pape. Parmi les Français qui sont ici, plusieurs
 ont déjà servi en Crimée. Je ne suis bien lié avec aucun
 d'eux, il y en a trop de mal élevés. Je suis toujours sur le
 qui-vive, il faut toujours avoir sa baïonnette au côté, mais
-comme je suis bien décidé à clouer le premier qui m'embèetera, on ne me dit rien. Hier on a désarmé deux Italiens
+comme je suis bien décidé à clouer le premier qui m'embêtera, on ne me dit rien. Hier on a désarmé deux Italiens
 qui se battaient avec leurs baïonnettes, et on les a mis aux.
 fers. Tout le monde est volé, A moi on m'a déjà pris une
 paire de souliers. Si nous avions des sacs, nous pourrions
@@ -730,7 +722,7 @@ Chère mère,
 Arrivés à San-Giovanni, le soir nous avons dansé au son
 de notre musique et de celle du pays qui jouaient devant la
 maison du colonel. Le lendemain nous sommes partis à
-_deux heures du matin et arrivés à Plaisance à neuf heures
+deux heures du matin et arrivés à Plaisance à neuf heures
 et demie, tout cela sans manger. Réception magnifique,
 bravos, bouquets, etc…., etc... La ville nous a payé double
 ration de vin, du salé, enfin nous avons été admirablement
@@ -1224,9 +1216,9 @@ la politique. (1) Je me liai avec quelques-uns d'entre eux
 
 (1) Je citerai: MM. Jules Nicole, le savant helléniste; Édouard
 
--Naville, lillustre égyptologue; G. Favon, qui fut en quelque sorte
+Naville, l'illustre égyptologue; G. Favon, qui fut en quelque sorte
 
-le Jaurès genevois; les deux Darier: Stræbhlin, qui a professé à
+le Jaurès genevois; les deux Darier; Strœhlin, qui a professé à
 
 Sorbonne; Ed. Sarasin; W. Favre; Louis Ferrière; Gouy qui;
 
@@ -1246,8 +1238,7 @@ germer et fleurir de durables sympathies. Après les
 relations fortuites et passagères de l'enfance, avant les
 joies et les tourments passionnés de l'amour, l'adolescence est l'âge heureux où l'amitié règne presque
 sans partage.
-A peine quelques êtres de même espèce se trouvent- …
-ï ils en contact, on voit aussitôt se manifester les deux
+A peine quelques êtres de même espèce se trouvent-ils en contact, on voit aussitôt se manifester les deux
 forces opposées qui régissent l'Univers, l'attraction et
 la répulsion. Les semblables s'unissent, mais bien vite
 aussi les contraires entrent en lutte. L'émulation et la
@@ -1259,7 +1250,7 @@ lorsqu'il s'agissait de choisir un Président, un Secrétaire, un Trésorier (so
 allemands: le spirituel E. Richard qui devint un avocat très en
 vogue et qui joua un rôle politique important comme Conseiller
 d'Etat. Un peu plus avancés dans leurs études étaient nos amis de
-la Société de Belles-Lettres, Roehrich, Balayoine et Doret qui sont
+la Société de Belles-Lettres, Roehrich, Balavoine et Doret qui sont
 d'éloquents pasteurs.
 
 [p. 53] lourd), et même un Censeur, dont la frimousse imberbe
@@ -1311,20 +1302,19 @@ costumes, presque tout Othello. Le rôle principal était tenu avec
 
 conviction par le futur prédicateur Balavoine. J'avais accepté celui
 
-de Zago, dont personne ne voulait, mais comment trouver une;
+de Iago, dont personne ne voulait, mais comment trouver une
 Desdémone? Un travesti eût été ridicule; le rôle fut sans façon
 supprimé. L'inconscience de la jeunesse a seule de pareilles
 
 audaces.
 
-[p. 54] vies parallèles d'un soldat ‘et d'un écoier.
-: Ses donne ma démission! » On le suppliait de garde
+[p. 54] vies parallèles d'un soldat ‘et d'un écolier donne ma démission! » On le suppliait de garde
 charge, ce dont il avait grande envie, et il finissait par
 céder à nos instances. Cette petite comédie se renouvelait si souvent qu'elle nous amusait beaucoup.
 Quelques désordres venaient de nous attirer la malveillance de nos professeurs: vitres cassées, portail;
 brisé, tout cela n'avait rien de bien grave, mais une
 Société nouvelle, la Pédagog'ia, avait été fondée en rivalité avec la nôtre. Les thunes y étaient totalement interdites, et nos professeurs la recommandaient aux parents,
-de préférence à cette turbulente Société de Bellesce Lettres.
+de préférence à cette turbulente Société de Belles- Lettres.
 Désireux de rétablir notre bonne renommée, les étudiants sobres regrettaient de favoriser de leurs deniers l'intempérance de quelques camarades. Ils demandèrent que chacun payât ses consommations person-.
 4 »elles. De là des protestations indignées, au nom de la
 bonne camaraderie et de la solidarité.?
@@ -1332,8 +1322,7 @@ Pour mes débuts à la Société de Belles-Lettres,
 j'écrivis dans un petit recueil humoristique, intitulé le
 Caméléon, une sorte de procès-verbal burlesque de nos
 orageuses discussions sur les thunesofficielles:
-La scène se passait en Chine; l'huile de ricin remplaçait la bière, et les noms des orateurs étaient facilement reconnaissables: Empaytaz, Roehrich, Balavoïne,
-É. Zurlinden, Léchet, étaient devenus les mandarins
+La scène se passait en Chine; l'huile de ricin remplaçait la bière, et les noms des orateurs étaient facilement reconnaissables: Empaytaz, Roehrich, Balavoine, Zurlinden, Léchet, étaient devenus les mandarins
 Empé-Ko, Ri-Ko, Bala-Tchiou, Zur-Lao, Ourma-Létché,
 etc. De longs et éloquents discours étaient prononcés: à
 . 18 Zur-Lao célébrait avec enthousiasme la vérité et la
@@ -1349,8 +1338,7 @@ mentant,
 leurs amis, se mentant à eux-mêmes, mentant à Dieu!
 mentant, mentant! » Enfin, supposant le
 triomphe de la tempérance, j'ajoutais cette péroraison:
-« Et maintenant, vitres, dormez en paix! Réjouissez- ‘Eee
-y vous, portails, et grincez de joie sur vos gonds! »
+« Et maintenant, vitres, dormez en paix! Réjouissez-vous, portails, et grincez de joie sur vos gonds! »
 A son tour, le président Ourma-Létché vantait, lui
 aussi, les doux liens de l'amitié qui ne peuvent se Lee
 … resserrer qu'au sein des agapes fraternelles.
@@ -1598,14 +1586,11 @@ Troublent-ils des forêts la triste majesté? à
 Es Pourquoi l'oiseau de proie, abandonnant son aire A
 EPST SE Loin de nos monts fuit-il épouvanté?
 L'aigle romain, qui sent le lion de l'Afrique
-Se tordre agonisant sous sa griffe d'acier, #4
-ÈS) Veut déchirer aussi le vautour helvétique
-L'ART EEME Et planer maître au-dessus du glacier. nes
-NE Les divers épisodes de la lutte sont racontés en
+Se tordre agonisant sous sa griffe d'acier, Veut déchirer aussi le vautour helvétique
+L'ART EEME Et planer maître au-dessus du glacier. Les divers épisodes de la lutte sont racontés en
 détail :
 On combattit longtemps, la vallée était noire,
-Quand sous le ciel pensif l'on n'entendit plus rien -
-“ge Que le fracas des eaux et le chant de victoire.
+Quand sous le ciel pensif l'on n'entendit plus rien Que le fracas des eaux et le chant de victoire.
 . De l'Helvétien.
 C'est avec une sauvagerie d'un réalisme barbare que
 le jeune poète décrivait le carnage et toutes ses féroces
@@ -1710,8 +1695,7 @@ Vous vous moquez du ciel, du printemps, de la rose...;
 Jamais l'enthousiasme aux baisers pleins de feu
 — Ne pose sur vos fronts ses lèvres inspirées,
 Ni sur ses ailes empourprées
-— Ne vous emporte au ciel, en extase, vers Dieu!:
-“#4 Riez donc, moquez-vous! Que m'importe! Et pourtant
+— Ne vous emporte au ciel, en extase, vers Dieu!… Riez donc, moquez-vous! Que m'importe! Et pourtant
 Je voudrais épancher mon âme dans une âme.
 —. … De trouverai-je, ami, toi que j'aimerais tant?
 — Pour le Bien, tous les deux, nous aurons même flamme.
@@ -1745,7 +1729,7 @@ parole :
 On peut fabriquer de toutes pièces un poème où un traité « en prose et le revêtir d'un titre d'ouvrage suivi d'un nom
 d'auteur. C'est ce qu'avaient imaginé dans le temps, au
 profit de la littérature française, deux étudiants de ma
-Me (x) Reoue des Études grecques, tome 18, numéro 80, 3%
+(1) Revue des Études grecques, tome 18, numéro 80, 3%
 
 É. [p. 67] connaissance (qu'on me pardonne ce souvenir de jeunesse):
 peu contents de l'accueil fait par la Société dont ils étaient
@@ -1756,8 +1740,7 @@ complète servait d'introduction à l'analyse du drame,
 laquelle était illustrée de tirades et même de scènes
 entières, texte conforme à celui de la première et unique
 édition. Je me rappelle encore ce vers cornélien, tiré d'un
-portrait de Coriolan le Volsque; tracé par un certain Tullus ARS
-É Son bras se lève: on tremble; il l'abaisse: on est mort,
+portrait de Coriolan le Volsque; tracé par un certain Tullus Aufidius: Son bras se lève: on tremble; il l'abaisse: on est mort,
 _vers dont on était invité à savourer la sublime énergie.
 Quelques jugements des contemporains les plus célèbres,de
 Boileau et de Racine entre autres, et aussi des critiques du
@@ -1914,11 +1897,9 @@ En présence de la jeunesse genevoise, si studieuse et
 si puritaine, mon père était plus étonné que charmé.
 Élevé dans un milieu encore pénétré des idées de
 Diderot et de Voltaire, il s'était fait un idéal moins
-sévère, plus humain, et il l'exprimait en vers très har-
-Été Printemps de la vie, à belle jeunesse
+sévère, plus humain, et il l'exprimait en vers très harmonieux: CARPE DIEM Printemps de la vie, à belle jeunesse
 Que l'espoir emporte aux bleus horizons,:
-Le présent te verse à longs flots l'ivresse:
-Lr> Au sein des plaisirs, au bruit des chansons.
+Le présent te verse à longs flots l'ivresse Au sein des plaisirs, au bruit des chansons.
 L'essaim des amours, troupe enchanteresse,
 Papillons légers,
 Près de tes vingt ans voltige sans cesse,:
@@ -1949,8 +1930,8 @@ Mais auprès d'eux voici de blondes fiancées
 De leurs bras amoureux tendrement enlacées.…
 - Aussitôt fut brisé leur magnifique essor.
 Avant que vint le soir, cohortes harassées,
-Les poètes ailés descendaient vers la mort. (1):
-(x) Cest encore la même idée que j'ai cherché à exprimer dans
+Les poètes ailés descendaient vers la mort. (1)
+(1) C'est encore la même idée que j'ai cherché à exprimer dans
 le sonnet suivant::
 LES SIRÈNES
 Puissante Volupté, des mortels souveraine,
@@ -1969,9 +1950,7 @@ Tu succombes. Déjà j'entends un bruit moqueur,
 Le rire sans pitié des lascives Sirènes. a
 
 : vies parallèles d'un soldat ‘ét Annee Fes
-[p. 74] Où trouver la vérité? Faut-il se rallier à la thèse épieu
-
-: rienne, ou à celle des ascètes? Evidemment la sagesse est
+[p. 74] Où trouver la vérité? Faut-il se rallier à la thèse épicurienne, ou à celle des ascètes? Evidemment la sagesse est
 dans la voie moyenne, mais qui nous dira la juste mesure
 
 entre l'usage et l'abus? Les besoins du corps doivent
@@ -2013,13 +1992,13 @@ ne saurait être la violation de ces lois.
 
 Devenu vieux, j'assiste souvent à la Sorbonne à
 
-quelques-unes de ces brillantes conférences d'agréga- à
+quelques-unes de ces brillantes conférences [p. 75] d'agréga-
 
-[p. 75] lion où, sous la direction de maîtres éminents, de très
+lion où, sous la direction de maîtres éminents, de très
 
 jeunes philosophes, déjà étonnamment érudits, agitent ce”
 . avec passion les questions les plus graves et les plus
-abs ses de la métaphysique. Je l'avouerai, au sortir
+abstruses de la métaphysique. Je l'avouerai, au sortir
 de ces discussions savantes sur un passage obscur
 d'Aristote ou de Kant, je suis tenté de revenir un peu Sos
 - au sentiment de mon père; je plains presque ces adolescents penchés sur leur grimoire, et j'ai envie de leur
@@ -2030,13 +2009,11 @@ et des vers, lisez-leur les vieux poètes qui furent jeunes
 comme vous, qui ont aimé, et qui ont chanté avec tant » de charme les printemps d'autrefois. Plus tard, le plus
 tard possible, quand l'ardeur du sang sera refroidie,
 quand le courant vital circulera moins rapide dans vos
-nerfs, il sera temps de vous plonger dans la métaphy-
-. Mais j'oublie, hélas, qu'il faut gagner sa vie, et que: LEA
+nerfs, il sera temps de vous plonger dans la métaphysique. Primum vivere, deinde philosophari. Mais j'oublie, hélas, qu'il faut gagner sa vie, et que: LEA
 pour la plupart d'entre vous les hautes spéculations ne
 peuvent pas rester désintéressées, la philosophie est
-devenue un métier. ARE
-Te Saint-Mihiel, 23 août 1859. ne
-Je ne vois pas troÿ quel changement l'amnistie peut
+devenue un métier. 9 M. de Tucé à sa sœur Saint-Mihiel, 23 août 1859. ne
+Je ne vois pas trop quel changement l'amnistie peut
 apporter dans votre existence, sauf la faculté de venir en
 France vaquer à vos affaires. Je pense que vos intérêts de
 [p. 76] toute sorte vous retiendront encore quelque temps en
@@ -2065,11 +2042,10 @@ Genève d'abord, puis à Versailles, où mon ancien professeur, M. Fleury, avait
 (1) Ludovici Magni morientis pareum puerum, regni heredem et
 
 [p. 79] Adrien de Tucé et son neveu. — Baalbeck, Jérusalem,: Au
-À Le gouvernement turc avait nommé un Xaïmakan où
-- lieutenant druse (1) pour les districts du sud de la
+À Le gouvernement turc avait nommé un Kaïmakan ou lieutenant druse (1) pour les districts du sud de la
 Syrie où les Druses et les chrétiens Maronites étaient
 mélangés. Ces derniers beaucoup plus riches que les
-(1 Les Druses. — Au sud des Maronites, depuis Beyrouth jusquà Ces
+(1 Les Druses. — Au sud des Maronites, depuis Beyrouth jusqu'à
 Sour et jusqu'à Damas, sur le versant occidental du Liban, les
 Druses forment une population presque indépendante. Leur religion est un mélange bizarre de judaïsme, d'islamisme et de
 christianisme. Célèbres autrefois pour l'austérité de leurs mœurs,
@@ -2301,7 +2277,7 @@ maîtresse de langue s'appelle Basseïa, c'est une belle brune,
 avec des yeux superbes et des cheveux traînant jusqu'à Te
 : terre. Je ne lui reproche que deux choses, c'est de marcher Si
 - nu-pieds et de ne pas porter de corset. Mes camarades font
-aussi tout leur possible pour apprendre l'arabe avec mesde
+aussi tout leur possible pour apprendre l'arabe avec mesdemoiselles Gandoura, Mansoura, Sophéïa, Jasmine,
 etc., etc... …
 et je assure que c'est un joli spectacle de voir le dimanche
 toutes ces demoiselles à la messe dans leurs habits fantasia.
@@ -2449,7 +2425,7 @@ couvert de broderies; puis une ceinture garnie de toutes
 les armes possibles, depuis le poignard jusqu'au tromblon,
 un sabre turc et un fusil; ils ont l'air d'affreux coquins.
 Les femmes se montrent peu, elles ne sont pas belles et
-affublées de vêtements qui ne les font pas valoir. (1) +4
+affublées de vêtements qui ne les font pas valoir. (1)
 Adieu, tout à vous,
 à ADRIEN
 Fernand à son père
@@ -2478,8 +2454,7 @@ Muses. Ceci doit s'entendre avec restriction: ces belles statues
 sont souvent drapées avec des lambeaux; l'air de misère, de saleté
 et de souffrance dégrade ces formes si pures; un teint cuivré
 cache la régularité des traits; en un mot, pour voir ces femmes
-telles que je viens de les peindre, il faut les contempler d'un peu =.
-se. loin, se contenter de l'ensemble, et ne pas entrer dans les détails. »
+telles que je viens de les peindre, il faut les contempler d'un peu loin, se contenter de l'ensemble, et ne pas entrer dans les détails. »
 
 [p. 91] suis allé dîner chez M. Duchesne; tous les enfants se sont
 mis à jouer avec moi, l'un traînait mon sabre, l'autre se
@@ -2610,7 +2585,7 @@ un sol semblable au fond d'une mer depuis longtemps retirée:
 des plages de sel, une vase desséchée, des sables mouvants et
 comme sillonnés par les flots. Çà et là des arbustes chétifs croissent péniblement sur cette terre privée de vie; leurs feuilles sont.
 couvertes du sel qui les a nourries, et leur écorce a le goût et
-l'odeur de la fumée. Au lieu de villages, on aperçoit les ruinesde
+l'odeur de la fumée. Au lieu de villages, on aperçoit les ruines de
 quelques tours. Au milieu de la vallée passe un fleuve décoloré;
 à il se traîne à regret vers le lac empesté qui l'engloutit. On ne
 ‘distingue son cours au milieu de l'arène que par les saules et les
@@ -2629,10 +2604,7 @@ porter l'eau à ma bouche. Il me fut impossible de l'y retenir. La
 salure en est beaucoup plus forte que celle de la mer, et elle
 produit sur les lèvres l'effet d'une forte solution d'alun. Mes bottes
 furent à peine séchées, qu'elles se couvrirent de sel; nos vêtements, nos chapeaux, nos mains, furent en moins de trois heures
-imprégnés de ce minéral. » PR:
-
-de een dau
-É [p. 95] pendant huit jours, qu'il se présentät an bateau. Enfin, le
+imprégnés de ce minéral. » [p. 95] pendant huit jours, qu'il se présentät an bateau. Enfin, le
 Lloyd Autrichien est arrivé, qui nous a ramenés à Beyrouth.
 Pendant ce voyage, il est tombé tellement de neige dans
 le Liban, que les communications avec Kabélias sont interrompues depuis trois semaines et qu'elles le seront encore
@@ -2658,10 +2630,9 @@ Adieu, ma chère amie, je voudrais pouvoir vous envoyer.
 : un peu du-beau soleil qui chauffe les palmiers et les orangers de notre jardin, car vous êtes, je pense, à l'époque de
 la bise et des grands froids.;
 Maintenant que j'ai vu Baalbeck et la Palestine, je ne
-serai content que lorsque j'aurai vu Damas... Quant à SE
-._. Palmyre, c'est un voyage difficile et sur lequel nous avons
-peu de renseignements.:
-._ … Nous venons de faire une jolie tournée, les deux;
+serai content que lorsque j'aurai vu Damas... Quant à Palmyre, c'est un voyage difficile et sur lequel nous avons
+peu de renseignements.
+5 Fernand à sa mère Kab-Elias, 4 avril 61. … Nous venons de faire une jolie tournée, les deux;
 escadrons de Chasseurs d'Afrique, avec le colonel et mon
 
 [p. 96] oncle. Nous avons été en plein pays Druse. Chaque fois que
@@ -2784,7 +2755,7 @@ officiers, ayant rendu leurs galons, sont beaucoup plus
 méritants que lui. Fernand met dans sa lettre une fleur
 pour Alix, c'est une giroflée du Jardin des Oliviers; elle a Le
 : servi à faire les bouquets qui ornent le tombeau de J.-C. es
-… Votre lettre nya été remise à mon retour d'un voyage
+… Votre lettre m'a été remise à mon retour d'un voyage
 que j'ai fait à Damas, où j'ai passé deux jours entiers. Fernand n'a pas trop à se plaindre, je l'avais emmené avec
 moi, et il peut dire qu'il a fait une excursion des plus
 agréables et des plus curieuses. )
@@ -2794,8 +2765,7 @@ route qui est assez insignifiante; nous avons couché à
 Dimash dans la maison du cheik du village, et le lendemain
 la caravane est arrivée sur les dix heures en vue de Damas.
 C'était un coup d'œil ravissant. La ville est dans une
-grande plaine, au milieu d'une oasis de verdure, d'où jai
-lissent des minarets blancs et les dômes des mosquées. De
+grande plaine, au milieu d'une oasis de verdure, d'où jaillissent des minarets blancs et les dômes des mosquées. De
 hautes tours carrées flanquent l'enceinte, dont les murs
 sont revêtus de marbre jaune et noir. Tout cela prend au
 soleil des colorations d'une richesse et d'une harmonie
@@ -2809,8 +2779,7 @@ courent d'un arbre à l'autre.
 La ville est propre et les rues sont assez larges, les mai
 Es - sons couvertes en terrasses, de nombreux palais, le plus
 beau est le seraï, résidence du gouverneur. Notre caravane
-s'est engagée dans les bazars d'où j'ai cru que nous ne sor-
-Du EdHions pas, tellement ils sont longs. Nous sommes enfin Se
+s'est engagée dans les bazars d'où j'ai cru que nous ne sortirions pas, tellement ils sont longs. Nous sommes enfin Se
 
 vies parallèles d'un soldat et d'un écolier »
 arrivés à notre gîte. C'est un hôtel tenu par un grec; maison
@@ -2887,7 +2856,7 @@ Addèle Cadère, et il à eu lotorisation pour nous et il s'est faufilé
 avec les ordonnances. Lémire il nous a reçu bien poliment, que:
 c'est un bien bel homme et pas fier avec les sousordre. Il a très
 bien reconnu monsieur Fernand pour être venu la veye avec les
-officiers. Je vous dirai que le mar chal Logichef Bourdin il été
+officiers. Je vous dirai que le mar chal dé Logichef Bourdin il été
 bien empenne pour savoir ce qui dirai à un si grand chef. Il a dit
 à monsieur Fernand de dire le petit compliment à Addèle Cadère.
 
@@ -2920,7 +2889,7 @@ en Syrie jusqu'au 5 juin 1861. Bientôt les Druses con- »
 damnés à mort virent leur peine commuée en une
 déportation à Tripoli. Cinq ans après, ils furent amnistiés et rentrèrent dans leur pays.
 .… Nous voici de retour en Afrique. Embarqués sur la
-frégate le Canada, nous sommes arrivés le 4 à Stora; notre.
+frégate le Canada, nous sommes arrivés le 4 à Stora; notre
 traversée a été très bonne. Une partie de l'escadron était
 sur la frégate l'Ariège que nous avons attendue ici pour
 rentrer tous ensemble à Constantine, et pour reposer un peu

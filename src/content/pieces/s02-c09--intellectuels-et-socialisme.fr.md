@@ -74,7 +74,7 @@ plus juste que nous pourrons, cela vaut mieux que de
 remplacer le charlatanisme d'une fausse science par
 le fétichisme d'une science à naître.
 Mais tout ceci n'est que la bagatelle de la porte: j'arrive à ce qui me tient vraiment à cœur. L'avènement
-nécessaire de la société collectiviste fütil une vérité
+nécessaire de la société collectiviste fût-il une vérité
 certaine comme en donne le calcul des éclipses, est-ce
 pour cela que nous serons socialistes, que nous devrons
 être socialistes? Eh bien, non! Cela, pour une raison

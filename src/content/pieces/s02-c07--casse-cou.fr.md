@@ -18,7 +18,7 @@ parce que j'ai employé les moyens révolutionnaires.
 
 — Serait-ce, dit Pierre Baudouin, que vous vous êtes
 frappé la poitrine à tour de bras, que vous êtes monté
-sur les tables, que vous avez poussé des clameurs inarticuülées, assommé votre médecin, battu votre femme,
+sur les tables, que vous avez poussé des clameurs inarticulées, assommé votre médecin, battu votre femme,
 incendié votre maison.
 
 — Point. Je me suis couché de mon long dans mon
@@ -715,7 +715,7 @@ analogie, en vous la franchise, la droiture philosophique
 
 [p. 24] chancelle devant le monisme ainsi que la droiture politique a chancelé devant l'unité. Si tous les phénomènes et
 tous les êtres sont les manifestations infiniment variées
-d'une méme force ou d'une méme idée, aucun ne peut
+d'une méme force ou d'une même idée, aucun ne peut
 prétendre à opprimer les autres. On serait aussi fondé
 à dire: Si tous les hommes sont frères, aucun ne peut
 prétendre à opprimer les autres; ou bien: si tous les
@@ -1014,7 +1014,7 @@ cause pour son compte les données antérieures. Mais,
 plus profondément que dans l'art, et plus profondément
 que dans la philosophie, on n'est pas un homme si dans
 la vie on n'a pas une fois tout remis en cause. Malheureux celui qui n'a pas au moins une fois, pour un amour
-ou pour une amitié, pour une charité, pour une solidarité, remis tout en cause, éprouvé les mêmes fondements, analysé lui-même leg actes les plus simples.
+ou pour une amitié, pour une charité, pour une solidarité, remis tout en cause, éprouvé les mêmes fondements, analysé lui-même les actes les plus simples.
 Malheureux et peu révolutionnaire.
 Car c'est ici que vous jouez de male chance: les formes de la pensée, les formes de l'action que vous éliminez en accordant je ne sais quel monopole à quelle unité
 
@@ -1024,7 +1024,7 @@ exactement révolutionnaires. La science n'est pas révolutionnaire. Quand Zola 
 révolutionnaires les moyens les plus puissants de la
 révolution, et il entend que l'application des résultats
 scientifiques souvent conduit à des pratiques ou à des
-effets révolutionnaires. Mais la science pure n'estpas
+effets révolutionnaires. Mais la science pure n'est pas
 révolutionnaire. Elle n'est rien du tout, que scientifique,
 sincère et patiente. Elle ne peut nous donner que des
 renseignements, des indications, puisqu'elle n'est qu'une
@@ -1073,7 +1073,7 @@ Il m'a été donné de causer plusieurs fois quelques
 minutes avec Duclaux. Vous ne contesterez pas qu'il ne
 soit un véritable savant. On est tout surpris qu'il ait
 cette souplesse et cette mobilité. Ces hommes sont toujours prêts à douter de tout ce qu'ils ont fait, pourvu
-qu'on leur démontre que cela est douteux. Ils accueiïlleront toujours l'hypothèse nouvelle, pourvu qu'elle soit
+qu'on leur démontre que cela est douteux. Ils accueilleront toujours l'hypothèse nouvelle, pourvu qu'elle soit
 plus probable, eux-mêmes ils propageront l'idée nouvelle, pourvu qu'elle soit ou leur semble juste, quand
 même leurs trente ans de laboratoire en seraient [p. 37] inutilisés, quand même l'unité de leur vie en serait rompue.
 C'est en cela qu'ils sont profondément révolutionnaires.
@@ -1339,7 +1339,7 @@ passe, — pour les divers crimes, faux témoignages, faux et
 complicité de faux, falsification de dossiers judiciaires, collusion, etc., dont ils peuvent être accusés, sont justiciables
 de conseils de guerre. C'est assez dire. Faut-il ajouter qu'en
 lespèce ces « tribunaux » seraient d'autant plus suspects
-qu'ils se composegaient d'ofliciers plus élevés en grade?
+qu'ils se composeraient d'ofliciers plus élevés en grade?
 D'autre part, il nous répugnerait (car nous avons eu et nous
 aurons de ces délicatesses), de faire abolir la compétence
 des conseils de guerre-en matière de droit commun, par une
@@ -1408,7 +1408,7 @@ Chambre qui impose à leur attention, dans tous les coins
 du pays, les grandes affiches blanches portant le discours
 de M. Waldeck-Rousseau, les électeurs vont-ils s'initier
 à la controverse subtile des jurisconsultes, prendre parti
-pour ou contre « la cause ou l'objet contraire à l'ordre puble et avoir une opinion précise sur le droit commun ou
+pour ou contre « la cause ou l'objet contraire à l'ordre public », et avoir une opinion précise sur le droit commun ou
 le droit d'exception applicable aux congrégations religieuses?
 Leur jugement, sans doute, sera moins technique et plus
 simple. Les uns jugeront que « la République » déclare la

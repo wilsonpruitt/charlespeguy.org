@@ -38,8 +38,8 @@ traiter les questions de principe, mais il demande qu'on
 respecte l'ordre du jour, et il pense que les points touchés
 par Joindy seront mieux à leur place lors du débat sur la
 tactique parlementaire.
-Wizzm lit la déclaration émanée du secrétariat du
-nifeste affirme que le projet d'unification du Comité général
+Willm lit la déclaration émanée du secrétariat du
+P. O. S. R. après consultation de tous les groupes. Ce manifeste affirme que le projet d'unification du Comité général
 la création de fédérations autonomes régionales, mais
 demande qu'il n'y ait pas une fédération unique pour le
 département de la Seine, et déclare, d'autre part, que l'unification du parti socialiste présenterait des dangers si elle
@@ -56,8 +56,8 @@ La proposition Joindy est renvoyée à la commission.: -
 - des fédérations du Doubs et du Haut-Rhin. Cette déclaration condamne la méthode dite « d'action nouvelle ». Présentement, l'unification n'est pas possible, mais le
 demande, dans l'intérêt du Parti socialiste, que le Congrès
 recherche les moyens d'établir des liens entre les diverses
-organisations. Il dépose enfin une motion de bläme
-DeLesALLe souhaite que bientôt le P. O. F. entre dans la
+organisations. Il dépose enfin une motion de blâme à Millerand. (Agitation)
+Delesalle souhaite que bientôt le P. O. F. entre dans la
 grande famille socialiste. {Des guesdistes massés aux [p. 21] tri-
 
 bunes crient: « Jamais! Il dépose la résolution suivante: Dans les fédérations départementales et au Comité
@@ -111,7 +111,7 @@ nécessaires. Dès l'entrée de Millerand au ministère, j'ai
 considéré que, par le fait même qu'il se constituait un parti
 ministériel dans le socialisme, celui-ci courait le plus grand
 danger moral et matériel. Si cette position durait, le Parti?
-socialiste serait bientôt perdu, il se séparerait de la classeouvrière et la classe ouvrière le renierait. Il est nécessaire
+socialiste serait bientôt perdu, il se séparerait de la classe ouvrière et la classe ouvrière le renierait. Il est nécessaire
 qu'on déclare qu'à aucun moment Millerand n'a représenté
 le Parti socialiste, il est nécessaire de désavouer le parti
 ministérialiste. C'est pourquoi nous nous rallions à la
@@ -288,7 +288,7 @@ On demande le vote par mandat. Le vote par mandat est
 accordé.
 
 Pendant qu'on dépouille le scrutin, un vote par acclamation a lieu sur la proposition du P. O.S. R. flétrissant la
-guerre de Chine. /Cris: Abas la guerre! guerre à la guerre
+guerre de Chine. (Cris: A bas la guerre! guerre à la guerre
 
 On décide de nommer la commission. Il y a environ mille
 ‘mandats représentés; on accorde un membre de la commission par vingt-cinq mandats.
@@ -312,7 +312,7 @@ Compte rendu analytique non ofheciel Le
 [p. 28] travail, que le rapport sur la proposition De la Porte et le
 rapport sur la proposition du P. S. R. viendront en tête.
 
-MoxaGixoT rappelle que la mission essentielle du Congrès
+Monginot rappelle que la mission essentielle du Congrès
 est le projet d'unification. IL demande que le rapport
 sur cette question vienne le premier en discussion.
 se rallie à la proposition Landrin.
@@ -320,12 +320,12 @@ Viviani déclare qu'il est prêt à se rallier à la proposition Landrin à la c
 mesure dans une heure ou une heure et demie de venir
 donner un rapport sur les différentes questions. /Cris du
 
-Viviaxi: « Maïs cela est matériellement impossible. Et
+P. S. R.: Sur la question De la Porte!) Viviani: « Maïs cela est matériellement impossible. Et
 c'est l'après-midi et peut-être la soirée qui vont être perdus.
 
 Et il est une question, celle des accusations, que vous
-apportez depuis quelque temps contre certains députés.
-{Tumulte) et je m'étonne que les accusateurs ne soient pas
+apportez depuis quelque temps contre certains députés...
+(Tumulte) et je m'étonne que les accusateurs ne soient pas
 prompts à monter à cette tribune pour apporter la preuve
 de ces accusations et pour examiner si les ordres du jour en
 faveur du ministère partent de ceux des députés qu'on « qualifie de ministériels. D'un côté comme de l'autre, il y a
@@ -343,26 +343,26 @@ quand plusieurs des députés, comme le citoyen Vaillant,
 sont à la commission. Quant au reproche qui m'est fait
 à propos des fêtes de Toulon, je me demande quelle assimilation il peut y avoir entre accepter un portefeuille dans un
 
-ministère et accepter une place dans une voiture. Ona
+ministère et accepter une place dans une voiture. On a
 cherché en soulevant cette question à faire une misérable
 diversion. »
 
-Vivraxi ayant voulu reprendre la parole est accueilli à la
+Viviani ayant voulu reprendre la parole est accueilli à la
 [p. 29] tribune par un tumulte indescriptible, il se produit même
 “des scènes de pugilat.
 
-Laxprix dit que les tristes scènes dont on vient d'être
+Landrin dit que les tristes scènes dont on vient d'être
 témoin montrent la sagesse de sa proposition. Il réclame
 de nouveau la suspension de la séance.
 
-- Koscruzsxo fait appel à des sentiments de conciliation,
+Kosciuzsko fait appel à des sentiments de conciliation,
 il affirme ne marcher à la remorque d'aucune personnalité;
 « mais l'ordre du jour doit être suivi et si le citoyen De la
 Porte a cru devoir introduire une proposition qu'on
 examine en ce moment à la commission, ce n'est pas une
 raison pour ne pas poursuivre nos travaux et en particuier la question de l'admission des syndicats ».
 
-GapouT, Moxxier et plusieurs autres délégués expriment
+Gadout, Moxxier et plusieurs autres délégués expriment
 le sentiment de douleur qu'ils éprouvent en voyant
 l'attitude du Congrès, les manifestations haineuses qui s'y
 produisent, l'impuissance à laquelle il est réduit par la
@@ -564,8 +564,7 @@ Une voix du P.S. R.: « Millerand, c'est un assassin!
 [p. 34] à Briand : « Politicien! » »
 
 BriaxD à Ebers: « Et c'est toi, Ebers, qui me traites depoliticien!!... Je dis que lorsqu'un ouvrier vient nous traiter
-de politiciens, je l'excuse, mais toi, Ebers!!., » /Tumulteformidable):
-BriAnp: « Vous déclarez que Millerand a commis des.
+de politiciens, je l'excuse, mais toi, Ebers!!., » (Tumulte formidable) Briand: « Vous déclarez que Millerand a commis des.
 fautes et vous voulez le condamner sans l'entendre. La
 différence entre nos deux motions est que nous reconnais
 sons bien qu'il a commis des fautes; mais avant de le juger.
@@ -633,7 +632,7 @@ ministère ou s'il n'en a jamais fait partie. Nous pensons
 qu'il a été membre du Parti jusqu'à son entrée au ministère
 
 [p. 36] et qu'alors il s'est considéré comme étant dégagé du Parti.
-Vous voulez avoir une motion qui vous permette daflirmer
+Vous voulez avoir une motion qui vous permette d'affirmer
 que le Congrès a refusé de se prononcer. Mais nous vous
 demandons pourquoi vous refusez d'adopter la formule
 que vous-mêmes êtes obligés de reprendre dans vos discussions. Nous voulons que vous proclamiez vous-mêmes
@@ -719,7 +718,7 @@ pourparlers semblables étaient repris, je me verrais obligé
 de -déclarer que le Parti socialiste ne participerait en rien
 à de telles combinaisons car le socialisme ne peut participer
 à un pouvoir bourgeois, Millerand fit un geste d'acquiescement. Le groupe sortit peu à peu, je n'entendis pas la
-motion Gadenat; si je l'avais entendue, je n'aurais pas eu
+motion Cadenat; si je l'avais entendue, je n'aurais pas eu
 à la soutenir car je croyais que la tentative ne se renouvellerait pas et je n'aurais pas voulu admettre une participation comme possible. Je le répète, le groupe n'était pas
 convoqué à cet effet, Millerand nous racontait le fait comme
 un simple objet de curiosité et cependant des pourparlers
@@ -812,7 +811,7 @@ citoyen Millerand s'est exclu lui-même du Parti, il est bien
 moins le constater. Je pose pour la dernière fois la question
 au citoyen Briand. »
 
-Brraxp: « Vous aviez semblé admettre qu'il n'y aurait
+Briand: « Vous aviez semblé admettre qu'il n'y aurait
 pas de décision pour exclure définitivement Millerand du
 Parti socialiste, maintenant votre motion implique l'exclusion absolue de Millerand, à moins, dit le citoyen De la
 Porte, que des circonstances nouvelles. Quelles circonstances nouvelles? »
@@ -824,9 +823,9 @@ parmi nous. »
 
 BrrAND: « Je suis très satisfait de ces explications. Vous
 voulez vous donner des allures d'intransigeance que d'après
-vos explications... » /Tumulte)
+vos explications... » (Tumulte)
 
-Lavaup précise l'attitude du P. O. S.R. « On a la mauvaise foi de nous classer parmi les ministériels et nous demandons à relire notre déclaration. » (Il lit la déclaration
+Lavaud précise l'attitude du P. O. S.R. « On a la mauvaise foi de nous classer parmi les ministériels et nous demandons à relire notre déclaration. » (Il lit la déclaration
 déjà connue)
 
 Un délégué de la Fédération de Seine-et-Oise déclare que
@@ -849,7 +848,7 @@ mandat.
 Le P. 0.5. R. réclame vivement la priorité pour sa déclaration.
 appuie la priorité en faveur de la motion du
 P. O.S.R., puis il demande qu'on vote après sur celle de
-De la Porte. {(Tumulte)
+De la Porte. (Tumulte)
 Le président déclare que la première proposition parvenue
 au bureau est celle du P. O. S. R. et que les délégués de
 cette organisation ont en même temps demandé la priorité.
@@ -909,10 +908,9 @@ sommes contre la disparition des organisations. “773
 RÉvVELIN demande qu'on passe immédiatement à la question de l'unification.
 BAGNoL dit au nom des Coopératives: « Nous ne sortirons
 pas de cette salle sans que l'unité soit accomplie. »
-Poxarp parle dans le même sens. É à
-Vivraxi fait appel au dévouement de tous en faveur du
+Ponard parle dans le même sens. Viviani fait appel au dévouement de tous en faveur du
 prolétariat.
-CarxauD parle dans le même sens, mais repousse toute
+Carnaud parle dans le même sens, mais repousse toute
 coercition. « Nous devons donner l'exemple de l'amour
 entre nous. »
 La séance est suspendue. Fe.
@@ -927,7 +925,7 @@ nous ne voulons pas régler d'avance ce que seront les rapports des syndicats et
 rigides; laissant au temps le soin de les déterminer. Nous
 mesurons seulement la force des syndicats et des coopératives par le nombre des inscrits; et comme dans la
 constitution commune, nous donnons un mandat pour
-çant qu'il va lire article par article le projet d'unification
+deux cents membres cotisants. » Révelin finit en annonçant qu'il va lire article par article le projet d'unification
 qui sera ainsi voté au fur et à mesure que les articles
 seront lus.
 ALLEMAXE dit qu'il est partisan de la ratification ultérieure du projet par les groupes du P. O.S.
@@ -1028,7 +1026,7 @@ du Parti.
 
 « La part de chaque fédération est proportionnelle au
 nombre de ses membres cotisants. »
-. Srerx, des Fédérations autonomes, réclame que conformément à une décision du Congrès de 1899, un contrôle soit
+Stern, des Fédérations autonomes, réclame que conformément à une décision du Congrès de 1899, un contrôle soit
 exercé sur les élus par le Comité général.
 
 FerrouL propose qu'ils soient sous le contrôle des Congrès.
@@ -1069,7 +1067,7 @@ La séance est reprise à neuf heures. Re:
 socialiste de solliciter la Légion d'honneur. Renvoyé à
 
 [p. 49] l'examen du Comité général, ainsi que tous les amendements présentés sur les différents articles.
-On adopte sans discussion tout le reste du projet d'unilication.
+On adopte sans discussion tout le reste du projet d'unification.
 ARTICLE 26. — « Le Comité général reçoit les cotisations
 perçues au profit de l'organisme central par les fédérations. »
 ARTICLE 27. — « Le Comité général prépare les rapports
@@ -1305,8 +1303,8 @@ suivantes
 
 Les Coopératives en France.. A.
 
-9. La Réaction nationaliste.... Joixpx
-12. La Question militaire,.... Gasrox Mocn
+9. La Réaction nationaliste.... Joindy
+12. La Question militaire........ Gaston Moch
 14. Action ministérielle et Législation ouvrière........ PAUL DRAMAS
 La Coopération socialiste.
 16, La Lutte politique et la Lutte
@@ -1325,8 +1323,8 @@ Pour LA CATÉGORIE III /Histoire du socialisme) :
 Biographies socialistes: Thomas Morus et Campanella,
 Robert Owen, Babeuf, Saint-Simon, Charles Tourier, Louis Blanc, Proudhon, A. Blanqui, Karl Marx, Benoît Malon,
 Lassalle, Pierre Lavroff, Michel Bakounine, César de
-Paepe, etc., etc. De:
-{Questions d'actualité intéressant le Parti socialiste):
+Paepe, etc., etc. Pour la catégorie IV
+(Questions d'actualité intéressant le Parti socialiste):
 La religion à travers les âges. — Le rôle des jésuites.
 plébiscite. — La question coloniale. — La liberté de l'enseignement et les congrégations.
 Nota. — Nous prions tous ceux qui voudraient écrire sur les
@@ -1438,7 +1436,7 @@ Ses réunions sont ouvertes à tous les sociétaires et
 aux personnes présentées par les sociétaires.
 TITRE
 Ressources annuelles et Fonds de réserve De.
-ARTICLE 17. — Les recettes de l'Association sont les sui- 3 Evanies: à
+ARTICLE 17. — Les recettes de l'Association sont les suivantes: 1° Les cotisations annuelles;
 2° Le produit des fêtes, conférences, représentations, etc.,
 données au profit de la Société;
 3° Le revenu des fonds disponibles et constituant le capital
@@ -1456,7 +1454,7 @@ ARTICLE 19. — Au mois de décembre de chaque année, le
 Comité d'administration arrête le budget des recettes et
 dépenses prévues pour l'année suivante.
 
-Le Comité présente au mois de janvier sôn compte de
+Le Comité présente au mois de janvier son compte de
 gestion pour l'année expirée.
 
 ARTICLE 20. — Le rapport du Trésorier sera vérifié par
@@ -1466,7 +1464,7 @@ générale.
 TITRE
 
 Assemblées générales Article 21. — L'Assemblée générale des membres
-de PAssociation se réunit une fois par an et chaque fois
+de l'Association se réunit une fois par an et chaque fois
 qu'elle est convoquée par le Comité d'administration ou
 
 sur la demande de cinquante au moins de ses membres.
@@ -1517,7 +1515,7 @@ générale sur le rapport du Comité d'administration.
 ayant été rayé pour quelque cause que ce soit, demandera
 sa réintégration, sera soumis aux mêmes formalités que le
 candidat qui se présente pour la première fois.
-ARriGLe 31. — La dissolution est prononcée par une
+ARTICLE 31. — La dissolution est prononcée par une
 [p. 63] ment à cet effet, et qui doit comprendre la moitié plus un
 des membres inscrits. Si cette proportion n'est pas atteinte,
 l'Assemblée est convoquée de nouveau à quinze jours au

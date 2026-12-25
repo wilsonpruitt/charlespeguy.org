@@ -62,7 +62,7 @@ L'Éducation intellectuelle, morale, physique, traduit
 
 de l'anglais de Herbert Spencer, in-12. à
 Se La Monadologie; les Nouveaux Essais sur l'Entendement humain, de Leibniz (édition classique).
-ee. Le De Vità beatà de Sénèque (édition classique).
+Chez DELAGRAVE Le De Vità beatà de Sénèque (édition classique).
 La Déclaration des Droits de l'homme et du citoyen:
 (Origines, Discussions parlementaires, Critiques),
 in-8°. Chez PICARD Extraits des « Séances et Travaux de l'Académie des Sciences
@@ -257,8 +257,7 @@ Paris, Alphonse Picard et fils, éditeurs, 82, rue Bonaparte, 82, 1904; docteur 
 professeur de Philosophie à la Faculté des Lettres de
 l'Université de Lyon, chargé du cours de Sociologie à
 l'Enseignement supérieur municipal, correspondant de
-l'Institut: tels seraient les titres de vanité que son édi- à
-; teur aligneraïit au titre de ses volumes pour des ouvrages
+l'Institut: tels seraient les titres de vanité que son éditeur alignerait au titre de ses volumes pour des ouvrages
 destinés au célèbre grand public, à la vanité, à l'inexistence du fameux grand public; c'est de titres beaucoup
 plus précieux que l'auteur de ce cahier se réclame
 auprès du public particulièrement averti de nos cahiers.
@@ -744,9 +743,9 @@ Cette ignorance de la servitude industrielle avait pris
 au commencement des cahiers une forme particulièrement joyeuse; pendant les trois premières séries et
 même au cours de la quatrième, — et hier encore on
 me l'a dit une fois, mais c'était avec bonté, — il n'était
-point rare qu'un bon camarade, me rencontrant remonXXXIT:
+point rare qu'un bon camarade, me rencontrant [p. XXXIII] remon-
 
-[p. XXXIII] tant la rue de la Sorbonne, me dit amicalement, serrant
+tant la rue de la Sorbonne, me dit amicalement, serrant
 ma main loyale: Eh bien, qu'est-ce que tu fais, avec les
 
 cahiers? Entendez bien, car ils ne parlaient point tous
@@ -1310,7 +1309,7 @@ les seules connaissances pratiques qui conviennent à sa
 profession et dont il pourrait tirer un profit immédiat.
 Il va de soi que, pour créer ces cours professionnels, il
 faudrait laisser toute initiative au conseil des professeurs et à l'administration locale. » Aux yeux de ces
-professeurs expérimentés, et qui voient de près la réanil lité des choses et les besoins des familles, l'école primaire supérieure est donc une école de culture générale complétée, selon les besoins régionaux, par l'adjonction de cours professionnels qui peuvent varier
+professeurs expérimentés, et qui voient de près la réalité des choses et les besoins des familles, l'école primaire supérieure est donc une école de culture générale complétée, selon les besoins régionaux, par l'adjonction de cours professionnels qui peuvent varier
 indéfiniment.
 Tout le monde, il est vrai, ne les envisage pas sous
 cet aspect. En voici la preuve dans un fait tout récent
@@ -1535,7 +1534,7 @@ outillées; elles n'auront jamais ni trop de maîtres ni trop
 d'élèves. Mais rien ne serait plus aveugle que de les
 multiplier au détriment de la culture générale, au
 moment surtout où nous voyons, par l'essor même du
-machinisme, l'ouvrier devenir ingénieur, ingénieurnieur c'est le mot à la mode, dans le langage usuel
+machinisme, l'ouvrier devenir ingénieur, ingénieur-électricien, ingénieur-chimiste, ingénieur-agricole. Ingénieur c'est le mot à la mode, dans le langage usuel
 comme dans les comédies et dans les romans; mais ce
 mot implique une culture générale, suppose des connaissances théoriques. Et je n'entends pas dire simplement que notre premier métier c'est notre métier
 d'homme. Je veux dire que toute technique se fonde sur
@@ -1570,7 +1569,7 @@ Minerve avait perdu son grec.
 Voici donc à quelle conclusion aboutit toute cette
 suite d'arguments à la fois pédagogiques et politiques.
 Nous voyons distinctement, quoique encore dans le
-lointain, le régime d'enseignement intégral qui succédera, dans l'enseignement secondaire, au régime avantui coureur et trop « dispersif » des cycles; tous les jeunes
+lointain, le régime d'enseignement intégral qui succédera, dans l'enseignement secondaire, au régime avant-coureur et trop « dispersif » des cycles; tous les jeunes
 Français appelés à ces études recevront la même instruction à base commune de sciences, diversifiée seulement par la complète liberté d'option au sujet de
 l'étude des langues soit anciennes, soit modernes, étude
 considérée non comme un accessoire, mais comme un
@@ -1750,7 +1749,7 @@ Me plaçant d'abord au point de vue pédagogique,
 je mettrai sans hésiter en pleine évidence ce qui
 pourrait sembler le point faible et ruineux de mon:
 second cycle sont démesurément surchargés. Ils ont
-cela de commun avec ceux de la section latinsciences: il y aurait là quelque chose d'inquiétant si
+cela de commun avec ceux de la section C, latin-sciences: il y aurait là quelque chose d'inquiétant si
 ces programmes étaient comme les Dieux des théologiens, immuables, et devaient demeurer définitifs. Mais
 reportez-vous à la séance du Conseil supérieur où ils
 furent ratifiés; consultez le compte rendu officiel. Les
@@ -1960,7 +1959,7 @@ pratiques toutes nouvelles et, au lieu des exercices de
 pure parade, le souci constant d'encourager les initiatives personnelles, jadis paralysées dans la docilité
 passive et simplement réceptive de la théorie figée et
 stéréotypée dans Le cerveau des chefs; l'école et la manœuvre ne perdent rien à cette transformation de simples instructeurs en véritables éducateurs militaires.
-Tant que notre enseignement secondaire a oublié l'hy2: pothèse, il n'a pu produire que le factice et Le stérile.
+Tant que notre enseignement secondaire a oublié l'hypothèse, il n'a pu produire que le factice et Le stérile.
 L'hypothèse, dans l'armée, c'est la guerre; l'hypothèse,
 
 [p. 49] dans l'enseignement, c'est la vie, la vie sociale avec ses
@@ -1969,7 +1968,7 @@ innombrables activités.
 Activités, dis-je, innombrables, et par conséquent
 
 infiniment variées, changeantes et dissemblables. Ne
-craignez donc pas outre mesure la pléthore et l'encombrement des carrières administratives. Elle n'est redoutable que dans un système d'études où les « fils àpapa
+craignez donc pas outre mesure la pléthore et l'encombrement des carrières administratives. Elle n'est redoutable que dans un système d'études où les « fils à papa »,
 qui se sont donné simplement la peine de naître, se
 donnent simplement la peine de laisser maquiller pendant sept ans, par des préparateurs officiels, leur incurable médiocrité. Que l'homme fait subisse, avec toutes
 ses conséquences, l'inexorable lutte pour la vie, rien de
@@ -2003,7 +2002,7 @@ budgétaire. Il se peut qu'on redoute, non la dépense, qui
 serait minime, mais les répercussions financières que
 la réforme pourrait avoir sur d'autres sources des venus de l'État. Ne voyez-vous pas, dira-t-on, que-la
 conséquence logique de la gratuité des études seconde daires sera de faire déserter les écoles payantes, de
-dépeupler nos Lycées et nos Collèges? Je ne me retranFA cherai pas derrière ce fait que c'est seulement la quatrième section du second cycle des études secondaires
+dépeupler nos Lycées et nos Collèges? Je ne me retrancherai pas derrière ce fait que c'est seulement la quatrième section du second cycle des études secondaires
 qui deviendra gratuite, et que vraisemblablement on se
 soucierait toujours fort peu de faire au peuple l'onéreux présent du grec et du latin. J'aime mieux demander qu'on me prouve d'abord que nos Lycées et
 nos Collèges sont une source de revenus pour l'État.
@@ -2233,7 +2232,7 @@ avez raison! s'inclinent avec onction et componction
 devant celui qui triomphe aujourd'hui, faisant en eux-mêmes cette prudente restriction mentale: demain tu
 n'auras pas de plus féroce adversaire.
 Je résumerais volontiers toutes mes critiques en deux
-É mots: instruction encyclopédique par les cycles, cyclo1% péenne par les sections des cycles. Vous savez que le
+É mots: instruction encyclopédique par les cycles, cyclopéenne par les sections des cycles. Vous savez que le
 Cyclope n'avait qu'un œil et vous n'ignorez pas comment
 Ulysse, le type de l'intelligence armée de toutes pièces,
 en se pliant à toutes les situations triompha, comme en
@@ -2366,7 +2365,7 @@ régime des classes successives, par exemple la classe
 de quatrième (on y commençait les vers latins) ou la
 rhétorique (c'était la classe du discours latin). Aujourd'hui ces classes ont perdu leur caractéristique, puisqu'on n'écrit plus en latin, ni en vers, ni en prose, ou si
 peu qu'il est inutile d'en parler.
-Un vieux régent, à qui l'on demanderait quelle diffétrop que dire à l'heure actuelle: c'est presque un rébus.
+Un vieux régent, à qui l'on demanderait quelle différence il y a entre la troisième et la seconde, ne saurait trop que dire à l'heure actuelle: c'est presque un rébus.
 Quand un élève sort de troisième, voici le mot d'ordre
 qui s'impose: « Continuez! » Il n'y en a pas d'autre.
 Voilà donc la confusion et la continuité remplaçant la
@@ -2470,7 +2469,7 @@ Non que je prône ou que je prêche le positivisme, mais
 système, me semble éminemment propre à guider la
 pédagogie de l'enseignement secondaire. Tout le monde
 sait qu'elle échelonne et hiérarchise les sciences de la
-mathématique à la morale: 1° mathématiques; 2° astro-
+mathématique à la morale: 1° mathématiques; 2° astronomie; 3° physique; 4° chimie; 5° biologie; 6° sociologie; 7°
 morale. ;
 Cest l'ordre du développement historique des
 à sciences, Avec Comte, je crois que chaque esprit individuelle développe comme s'est développée l'humanité:
@@ -3350,7 +3349,7 @@ trop élevé encore, des études, les Collèges une fois réorganisés seraient 
 fléaux qui nous assiègent: la concurrence cléricale et
 linternat. Au lieu d'en transformer inutilement un
 grand nombre en lycées onéreux, que ne les a-t-on multipliés en transformant au contraire en collèges les
-écoles mal définies d'enseignement primaire supérieur qui donnent un enseignement presque secondaire, quoiI0I VI.
+écoles mal définies d'enseignement primaire supérieur qui donnent un enseignement presque secondaire, quoi- VI.
 [p. 102] que actuellement mutilé et déguisé? Mettez donc un
 collège à la portée de toute famille où naît cette espérance, un enfant; n'essayez pas, craignez au contraire
 d'y attirer beaucoup d''internes et encouragez le système tutorial: pension chez les professeurs, pension
@@ -3360,7 +3359,7 @@ accepter.
 Je remercie M. le docteur Jabely de m'avoir suggéré
 cette excellente désignation: le Lycée ou le Collège de,
 quatre ans. Abréger les études secondaires est une nécessité du temps présent. La division triennale (sciences
-logico-sociologiques) s'adapterait mieux, je le sais,
+mathématico-astronomiques, physico-chimiques, biologico-sociologiques) s'adapterait mieux, je le sais,
 à la classification positiviste, mais j'ai consulté avant
 tout ma vieille expérience de professeur de lycées
 et de collèges. Quatre années n'ont paru nécessaires
@@ -3476,7 +3475,7 @@ la solidarité humaine et la piété du passé. La pensée
 habituelle des fondateurs de la science, invisible, mais
 présente à son enseignement, lui confère un surcroît de
 
-[p. 107] vie et de vertu éducative. — 2 La science allant touvelles, il faut que chaque professeur comprenne que
+[p. 107] vie et de vertu éducative. — 2 La science allant toujours s'accroissant, s'enrichissant d'acquisitions nouvelles, il faut que chaque professeur comprenne que
 l'art d'enseigner, comme l'art d'écrire, vit de perpétuels
 sacrifices, que l'élève et surtout le maître se garde de
 confondre un enseignement intégral avec un enseignement encyclopédique. Il faut choisir, dans chaque
@@ -4103,7 +4102,7 @@ puisqu'il a pour caractère d'être non pas encyclopédique, mais ce qui est le 
 cent fois répété qu'en se proposant d'enseigner Le tout
 on s'interdit par là même de tout enseigner. IL a toute;
 la souplesse et toute la consistance qu'on peut désirer:
-pour éviter à la fois l'anarchie, qui disperse etneutralise à
+pour éviter à la fois l'anarchie, qui disperse et neutralise
 les meilleures volontés, et la monotonie et l'uniformité,;
 d'où naissent infailliblement l'ennui, le dégoût et le
 découragement. Qu'on ne se hâte pas de dire qu'il n'est
@@ -4132,7 +4131,7 @@ supérieure à la nôtre et telle qu'elle sera un jour, l'en133!
 VIII
 
 seignement intermittent sera, je n'en fais pas doute, un
-puissant moyen d'action. On saura profiter de ces puissances diverses, de l'élan du jeune homme, du recueilde l'autre. » Notre enseignement intégral est donc dès
+puissant moyen d'action. On saura profiter de ces puissances diverses, de l'élan du jeune homme, du recueillement du vieillard, de la flamme de l'un, de la lumière de l'autre. » Notre enseignement intégral est donc dès
 à présent possible et réalisable partout où les jeunes
 gens n'ont pas désappris l'art d'être jeunes ni les vieillards l'art d'être vieux. Je n'ai point prétendu pourtant
 donner un exemple définitif ou un modèle immuable,
@@ -4263,8 +4262,7 @@ où inclus, à la fin, les dix-huit propositions;
 L'organisation rationnelle des Universités
 En populaires: :
 Troisième partie. — L'organisation rationnelle
-des Universités populaires.) 27.100 WENORIErr
-UN Communication au congrès de la Ligue fran-
+des Universités populaires........117 Communication au congrès de la Ligue fran-
 S'AR çaise de l'Enseignement, vingt-deuxième conAU 72; »
 Es grès national, tenu à Lyon du 25 au 28 septembre 1902;
 1 où inclus un tableau de la correspondance

@@ -492,7 +492,7 @@ que Zola écrivit au président de la République cette
 lettre mesurée et terrible qui dénonçait le faux et la
 forfaiture.
 
-De quelles fureurs il fut alors assailli par les criminels, par leur: défenseurs intéressés, par leurs complices involoniaires, par les partis coalisés de toutes
+De quelles fureurs il fut alors assailli par les criminels, par leur: défenseurs intéressés, par leurs complices involontaires, par les partis coalisés de toutes
 les réactions, par la foule trompée, vous le savez et
 vous avez vu des âmes innocentes se joindre avec une
 sainte simplicité au hideux cortège des aboyeurs à
@@ -740,7 +740,7 @@ d'amertume. Il me semble, à distance, que ce visage
 sort des ténèbres où Carrière se plaît à noyer ses portraits. Nous parlâmes littérature, théâtre. Je risquai, sur
 la fin, une allusion aux événements politiques. Il répondit deux mots, se tut, puis reprit de sa voix mordante:
 
-[p. 28] « Cette affaire nva rendu meilleur. » Tout ce qu'on
+[p. 28] « Cette affaire m'a rendu meilleur. » Tout ce qu'on
 pourrait dire de plus sur les rapports mystérieux de
 son action et de son œuvre serait moins simple, et
 donc moins beau.
@@ -997,7 +997,7 @@ l'avait pas sentie de lui-même, Sully-Prudhomme (1) la
 lui aurait enseignée:
 Du plus aveugle instinct je me veux rendre maître,
 Hélas! non par vertu, mais par compassion;
-Dans l'invisibie essaim des condamnés à naître,
+Dans l'invisible essaim des condamnés à naître,
 Je fais grâce à celui dont je sens l'aiguillon.
 L'homme à qui son pain blanc maudit des populaces
 Pèse comme un remords des misères d'autrui,
@@ -1023,7 +1023,7 @@ nos enfants ne produisent pas, comme ils consommeront
 quand même, ils seront des parasites: mieux vaut n'en
 pas avoir. Si nos enfants produisent, et consomment
 
-une égale valeur, ils deviennentsocialementindifférents.
+une égale valeur, ils deviennent socialement indifférents.
 Si nos enfants produisent, et consomment un peu moins,
 s'ils produisent beaucoup et ne consomment guère, ils
 enrichiront le domaine commun de l'humanité. » Je
@@ -1199,8 +1199,8 @@ futures ?
 Levons nos regards humains vers les dieux du ciel.
 Vénus ne fut pas une déesse de paix, de bonté. Si
 Iahvèh fut un dieu jaloux, les dieux de l'Olympe étaient
-des dieux envieux. Les dieux d'en haut n'ont pas toucinquième cahier. de la quatrième série
-[p. 44] jours aimé la fécondité humaine. La morne Niobé
+des dieux envieux. Les dieux d'en haut n'ont pas [p. 44] tou-
+jours aimé la fécondité humaine. La morne Niobé
 ne s'enorgueillit pas un long temps de ses sept filles
 et de ses sept fils.
 Fécondité n'est pas un livre de charité. Si la maison
@@ -1253,11 +1253,7 @@ en affaires, d'une rudesse d'homme sanguin, qui s'entêtait à ne jamais rien l�
 Marianne, au déclin de sa vie, est malade d'âme et
 court le danger de mort par la tristesse de cette guerre
 intestine. Je demande s'il n'y a pas des mères qui
-meurent tout à fait quand Grégoire exerce, en aflaires,
-
-.
-
-cinquième cahier de la quatrième série
+meurent tout à fait quand Grégoire exerce, en affaires,
 [p. 46] sa rudesse d'homme sanguin contre des hommes qui ne
 sont pas des Froment.;
 Que l'on y fasse attention: dans cette aventure de la
@@ -1269,7 +1265,7 @@ des biens. Ces Froment vivent en bourgeois. Denis,
 succédant à l'usine à son frère Blaise assassiné, veut
 cependant que l'on prélève « sur les bénéfices une pension pour Charlotte, la veuve ». (1) Et l'auteur estime
 que c'est par une honnêteté délicate. Parmi les « cent
-cinquants-huit enfants, petits-enfants, arrière-petits-enfants, sans compter quelques petits derniers-nés, ceux
+cinquante-huit enfants, petits-enfants, arrière-petits-enfants, sans compter quelques petits derniers-nés, ceux
 de la quatrième génération » (2) qui figurent uniformément au grand banquet des noces de diamant, il doit y
 avoir, si le livre est conforme aux réalités de la vie,
 sous l'apparente uniformité de la fète en commun, des
@@ -1308,8 +1304,8 @@ La famille française est « forcée parfois de faire elle-même le coup de feu 
 sont tout de même des coups de fusil. Tirer un coup de
 fusil ailleurs qu'au stand est une opération grave.
 
-Loin que Fécondité soit un livre d'humanité, de solicinquième cahier de la quatrième série
-[p. 48] darité, c'est le livre de la conquête de l'humanité par
+Loin que Fécondité soit un livre d'humanité, de [p. 48] soli-
+darité, c'est le livre de la conquête de l'humanité par
 
 les Froment. C'est, en un sens, le recommencement,
 beaucoup plus dangereux, parce qu'il paraît moral, de
@@ -1377,7 +1373,7 @@ luttant, travaillant dans la souffrance, allant sans cesse
 à plus de vie, à plus d'espoir. » (x)
 Je consens que ce soient des motifs conducteurs,
 pourvu que cette expression n'implique l'idée d'aucun
-artifice de style, mais corresponde seulement aurythme
+artifice de style, mais corresponde seulement au rythme
 profond qui secoue toute l'œuvre. Ici encore si de distance en distance l'auteur nous redonne les mêmes mots,
 les mêmes phrases, les mêmes stances, les mêmes élans,
 c'est parce que la vie elle-même a ces mêmes recommencements. Ce n'est pas que le « bon Homère... sommeille parfois ». (2) C'est toujours la sincérité classique.
@@ -1450,7 +1446,7 @@ Fécondité, page 85 et suivantes.
 [p. 53] lité bourgeoise. Or Séguin est un bourgeois, Mathieu
 est un bourgeois. Justement parce que Séguin a des
 besoins d'argent croissants, il doit faire chanter
-Mathieu. La théorie des mitoyennetés, des contiguités
+Mathieu. La théorie des mitoyennetés, des contiguïtés
 et des enclaves est l'a, du propriétaire terrien.
 Séguin est un chasseur, un propriétaire terrien, et il
 n'est pas une bête. Pourquoi n'exerce-t-il pas l'inévitable chantage, le chantage qu'exerce, en un Sens, le
@@ -1662,13 +1658,12 @@ Justice n'est pas fait.
 
 Nous publierons une étude sur Travail et sur Vérité
 aussitôt que nous le pourrons. C'est aussi pour donner
-à cette étude éventuelle un départ que nous avons reproduit l'article nrécédent.
+à cette étude éventuelle un départ que nous avons reproduit l'article précédent.
 
 Dans ce méme numéro 94%, deuxième année, du
 18 octobre 1902, Pages libres reproduit le texte de
 Jaccuse et donne un curieux fac-similé de l'Aurore
-même, première page, numéro du jeudi 13 jan
-vier 1898. Nous avons fait composer sur le texte de
+même, première page, numéro du jeudi 13 janvier 1898. Nous avons fait composer sur le texte de
 Pages libres. Nous avons collationné sur le texte publié
 dans la Vérité en marche. La présente édition est
 donc, si l'on veut, une édition critique.
@@ -2078,11 +2073,11 @@ dignité, dans notre besoin de justice. Il s'agit du
 
 Virgule, dans la Vérité en marche.
 
-(2) guerre, il est donc coupable; dans la Vérité en marche.
+(2) guerre, il est donc coupable;... dans la Vérité en marche.
 
-(G) Virgule, dans la Vérité en marche.
+(3) Virgule, dans la Vérité en marche.
 
-(4) que nous l'aimions, la respections. Ah! dans la Vérité en marche.
+(4) que nous l'aimions, la respections. Ah!... dans la Vérité en marche.
 
 (5) Virgule, dans la Vérité en marche.
 
@@ -2198,7 +2193,7 @@ et il est temps de conclure.
 J'accuse le lieutenant-colonel du Paty de Clam d'avoir
 été l'ouvrier diabolique de l'erreur judiciaire, en
 inconscient, je veux le croire, et d'avoir ensuite défendu
-son œuvre néfaste, depuis trois ans, par les machinaüons les plus saugrenues et les plus coupables.
+son œuvre néfaste, depuis trois ans, par les machinations les plus saugrenues et les plus coupables.
 
 J'accuse le général Mercier de s'être rendu complice,
 tout au moins par faiblesse d'esprit, d'une des plus
@@ -2208,7 +2203,7 @@ grandes iniquités du siècle.
 
 Vérité en marche. [p. 82] J'accuse le général Billot d'avoir eu entre les mains
 les preuves certaines de l'innocence de Dreyfus et de
-les avoir étouftfées, de s'être rendu coupable de ce
+les avoir étouffées, de s'être rendu coupable de ce
 crime de lèse-humanité et de lèse-justice, dans un but
 politique et pour sauver l'état-major compromis.
 
@@ -2360,7 +2355,7 @@ Depuis trois années, je rassemblais les documents de ce
 grand ouvrage et le présent volume était même écrit lorsque
 la chute des Bonaparte, dont j'avais besoin comme artiste,
 et que toujours je trouvais fatalement au bout du drame, sans
-oser l'espérer si prochaine, est venue me donner le dénoüùment terrible et nécessaire de mon œuvre. Celle-ci est, dès
+oser l'espérer si prochaine, est venue me donner le dénoûment terrible et nécessaire de mon œuvre. Celle-ci est, dès
 aujourd'hui, complète; elle s'agite dans un cercle fini, elle
 devient le tableau d'un règne mort, d'une étrange époque
 de folie et de honte.
@@ -2370,7 +2365,7 @@ sous le second empire. Et le premier épisode: La Fortune
 des Rougon, doit s'appeler de son titre scientifique: Les
 Origines.
 Paris, le premier Juillet 1871.
-La Gurée, édition complète en un volume, 387 pages;
+La Curée, édition complète en un volume, 387 pages;
 Le Ventre de Paris, édition complète en un volume,
 La Conquête de Plassans, édition complète en un
 La Faute de l'abbé Mouret, édition complète en
@@ -2586,7 +2581,7 @@ du vrai, d'entendre des gens vous accuser d'avoir eu pour
 unique but la peinture de tableaux obscènes. Je me suis
 trouvé dans le cas de ces peintres qui copient des nudités,
 sans qu'un seul désir les effleure, et qui restent profondément surpris lorsqu'un critique se déclare scandalisé par
-les chairs vivantes de leur œuvre. Tant que j'ai écrit Thérêse Raquin, j'ai oublié le monde, je me suis perdu dans la
+les chairs vivantes de leur œuvre. Tant que j'ai écrit Thérèse Raquin, j'ai oublié le monde, je me suis perdu dans la
 copie exacte et minutieuse de la vie, me donnant tout entier
 à l'analyse du mécanisme humain, et je vous assure que
 les amours cruelles de Thérèse et de Laurent n'avaient pour
@@ -2644,7 +2639,7 @@ défaut qui vous fermera toutes les portes: vous ne pouvez
 causer deux minutes avec un imbécile sans lui faire comprendre qu'il est un imbécile. » Cela doit être, je sens le
 tort que je me fais auprès de la critique en laccusant
 
-[p. 97] d'inintelligence, et je ne puis pourtant m'empécher de
+[p. 97] d'inintelligence, et je ne puis pourtant m'empêcher de
 témoigner le dédain que j'éprouve pour son horizon borné
 et pour les jugements qu'elle rend à l'aveuglette, sans aucun
 esprit de méthode. Je parle, bien entendu, de la critique
@@ -2707,7 +2702,7 @@ Je voulais répondre en vingt lignes à des attaques irritantes par leur naïve 
 me mets à causer avec moi-même, comme cela m'arrive
 toujours lorsque je garde trop longtemps une plume à la
 main. Je m'arrête, sachant que les lecteurs n'aiment pas
-cela, Si j'avais eu la volonté et le loisir d'écrire un manifeste, peut-être aurais-je essayé de défendre ce qu'un journaliste, en parlant de T'hérèse Raquin, a nommé « la littérature putride ». D'ailleurs, à quoi bon? Le groupe d'écrivains
+cela, Si j'avais eu la volonté et le loisir d'écrire un manifeste, peut-être aurais-je essayé de défendre ce qu'un journaliste, en parlant de Thérèse Raquin, a nommé « la littérature putride ». D'ailleurs, à quoi bon? Le groupe d'écrivains
 naturalistes auquel j'ai l'honneur d'appartenir a assez de
 courage et d'activité pour produire des œuvres fortes, portant en elles leur défense. Il faut tout le parti pris d'aveuglement d'une certaine critique pour forcer un romancier
 à faire une préface. Puisque, par amour de la clarté, j'ai
@@ -2794,7 +2789,7 @@ octobre 1865.
 
 Naïs Micoulin, édition complète en un volume,
 
-Ce volume contient, outre Maïs Micoulin:
+Ce volume contient, outre Naïs Micoulin:
 
 La mort d'Olivier Bécaille;
 
@@ -2864,7 +2859,7 @@ certes, mais pour la comparaison intéressante que les
 curieux de littérature pourront être tentés de faire un jour,
 entre ces premières pages et celles que j'ai écrites plus tard.
 
-Émize ZoLA
+Émile Zola
 
 Médan, premier septembre 1889.
 
@@ -2918,7 +2913,7 @@ passionné des publics. C'est ainsi qu'elle m'a fait, en critique, ce que je sui
 émotion et je lui en garderai une éternelle reconnaissance.
 
 Ce sont donc ici des articles de combat, des manifestes, si
-l'on veut, écrits dans la fougue même de l'idée, sans auçun
+l'on veut, écrits dans la fougue même de l'idée, sans aucun
 raffinement de rhétorique. Ils devaient passer par une traduction, ce qui m'enlevait toute préoccupation de la forme.
 Ma première idée était de les récrire, avant de les publier
 en France. Mais, en les relisant, j'ai compris que je devais
@@ -3000,7 +2995,7 @@ pour me venger de mes chutes, parlant de tout, de mes
 œuvres particulièrement, à l'exception des pièces jouées.
 
 Je n'ai qu'une façon de répondre: réunir mes articles et
-les publier. C'est ce que je fais. On verra, je l'espère, qu'ilsse
+les publier. C'est ce que je fais. On verra, je l'espère, qu'ils se
 tiennent et qu'ils s'expliquent, qu'ils sont à la fois une logique
 et une doctrine. Avec ces fragments, bâclés à la hâte
 et sous le coup de l'actualité, mon ambition serait d'avoir
@@ -3056,13 +3051,13 @@ Théâtre classique ;
 Alexandre Dumas fils;
 Sardou ;
 Eugène Labiche ;
-Meilhac et Haléoy;
+Meilhac et Halévy; Edmond Gondinet; Édouard Pailleron; Adolphe d'Ennery;
 Théodore Barrière ;
 Octave Feuillet ;
 George Sand;
 Théodore de Banville;
 Edmond et Jules de Goncourt;
-Erckmann-Chatrian.
+Alphonse Daudet; Erckmann-Chatrian.
 
 [p. 110] Documents littéraires, études et portraits, édition
 complète en un volume, 422 pages;
@@ -3660,7 +3655,7 @@ la scène de l'Académie Nationale de Musique, le
 70 pages, Paris, Fasquelle, 1898, un franc
 
 [p. 129] L'Ouragan, drame lyrique en quatre actes, poème de
-Émire ZocA, musique de Arrrep BRUNEAU, représenté
+Émire ZocA, musique de ALFRED BRUNEAU, représenté
 pour la première fois sur le Théâtre National de l'Opéra-Comique, le 29 avril 1907; le poème, un volume grand
 de 54 pages, Paris, Fasquelle, 1901, un franc
 
@@ -3668,13 +3663,13 @@ Le Rêve, drame lyrique en quatre actes, huit tableaux, d'après le roman de Ém
 Louis Gallet, musique de ALFRED BRUNEAU, représenté
 pour la première fois à Paris, sur le Théâtre national
 de l'Opéra-Comique, le 18 juin 1891, direction de
-M. Léon CARvALHO; le poème, un volume grand
+M. Léon CARVALHO; le poème, un volume grand
 de 66 pages, Fasquelle, sans date, un franc
 
 L'Attaque du Moulin, drame lyrique en quatre
 actes, d'après Émixe ZoLA, poème de Louis GALLET,
 musique de ALFRED BRUNEAU, représenté, pour la première fois, à Paris, sur le Théâtre national de l'Opéra-Comique, le 23 novembre 1893, direction de M. Léon
-Carvazno; le poème, un volume grand de
+CARVALHO; le poème, un volume grand de
 66 pages, Paris, Fasquelle, 1894, un franc
 
 [p. 130] À La République et la Littérature, une plaquette
@@ -3850,9 +3845,7 @@ dans les bureaux de l'Aurore, M. de Pressensé partageait mon opinion. Il n'appr
 articles, disait-il; mais il en approuvait hautement le
 fond. Je ne saisissais pas bien la nuance, parce que je
 ne connais qu'une manière d'exprimer ma pensée.
-Mais l'approbation « du fond » me suflisait.
-
-cinquième cahier de la quatrième série
+Mais l'approbation « du fond » me suffisait.
 
 [p. 142] Mon loyal ami, M. de Pressensé, m'approuvait si bien
 qu'il me fournissait quelquefois des munitions. Par

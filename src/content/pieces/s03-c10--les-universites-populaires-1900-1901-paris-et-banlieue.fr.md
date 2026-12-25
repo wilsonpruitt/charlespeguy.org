@@ -410,7 +410,7 @@ prud'hommes, les marques syndicales, etc. Les leçons de
 l'École socialiste sont venues, à partir de mars, compléter
 et élargir ce programme.
 Le mardi (délégué: A. Jardé, agrégé de l'Université) est
-réservé à l'histoire politique de l'Europe centemporaine.
+réservé à l'histoire politique de l'Europe contemporaine.
 Le mercredi (délégué: Léon Deshairs, licencié es lettres)
 est réservé à l'histoire de l'art. Les séances sont accompagnées de projections. Signalons parmi les sujets traités
 architecture à Paris (7 causeries); la sculpture française au
@@ -518,7 +518,7 @@ prochain notre organisation nous permettra de faire
 besogne utile.
 
 Actuellement l'élément bourgeois domine plutôt dans nos
-. nieurs, employés de commerce, voyageurs); le milieu où
+130 membres (commerçants, industriels, docteurs, ingénieurs, employés de commerce, voyageurs); le milieu où
 
 [p. 20] nous nous fondons va, pensons-nous, nous permettre d'y
 associer largement l'élément ouvrier manuel; c'est le but
@@ -725,7 +725,7 @@ Les samedis sont scrupuleusement réservés à des soirées
 
 littéraires et musicales, organisées pour la plupart avec
 nos propres ressources. Nous y sommes simultanément
-acteurs, musiciens, metteurs en scène, régisseurs.… ete. La
+acteurs, musiciens, metteurs en scène, régisseurs… etc. La
 faveur du public a jusqu'ici récompensé nos efforts d'une
 
 façon presque inespérée.
@@ -847,7 +847,7 @@ l'arbitrage entre nations; — contre le blanc de céruse, etc.)!
 D. Bibliothèque. — Environ 2.600 volumes, — prêts du
 
 premier avril au 3i décembre 1900: y 3:2 volumes dont: 400 romans, 54 livres de philosophie, 51 de sociologie, 29 de
-sciences; — la moyenne des prêts par mois est de 175 voÛ lumes.
+sciences; — la moyenne des prêts par mois est de 175 volumes.
 Jeudis scolaires. — Fondés l'an passé par un de nos
 
 camarades, réorganisés cette année sous la direction d'un
@@ -856,14 +856,14 @@ comité de dames membres actifs de l'association, ils réunissent les enfants de
 lecture, de chant, occupent l'après-midi; on apprend à faire
 des fleurs en papier, on regarde des projections et... on
 goûte. Les jeunes membres actifs sont au nombre de
-É Groupe d'aide mutuelle. — Ce groupe a pour but de procurer à ses membres un secours en cas de maladie; constitué par des camarades au sein de l'association, il s'admiy nistre lui-même et possède naturellement un budget
+É Groupe d'aide mutuelle. — Ce groupe a pour but de procurer à ses membres un secours en cas de maladie; constitué par des camarades au sein de l'association, il s'administre lui-même et possède naturellement un budget
 indépendant. Créé le premier janvier 1901, il compte actuellement 3; membres. Au début, pour constituer un fonds de
 réserve les adhérents ont versé 1 franc par mois, puis la
 
 cotisation a été abaissée à o franc 50. Voici son bilan
 3 versements ont été faits: l'un de 10 francs 60, l'autre
 de 52 francs 50, le troisième de 31 francs 50 — ce qui fait
-un total de 9% francs
+un total de 94 francs
 à Local, — La F. U. B. est « chez elle une maison avec
 jardin. Au rez-de-chaussée: salle de conférences (150 places)
 buvette, une chambre de résident. Au premier: bibliothèque,
@@ -873,7 +873,7 @@ n. une salle de théâtre occupe une aile séparée.
 
 [p. 31] Ressources financières. — Elles comprennent: I. Les
 cotisations des membres actifs (0,50 par mois ou 6 francs par
-ax) encore insuffisantes malheureusement pour permettre à
+an) encore insuffisantes malheureusement pour permettre à
 la E. U. B. de vivre par elle-même. — II. Les cotisations de
 membres honoraires, les unes fixes (minimum 10 francs),
 les autres sous forme de dons. — III. La buvette, dont les.
@@ -931,7 +931,7 @@ d'entrée réservée au bureau ainsi qu'à la bibliothèque
 plus grande, servant de salle de conférences et de lieu de
 1728 réunion.
 Notre université fonctionne sous la direction d'un secrétaire assisté d'un sous-secrétaire ainsi que d'un trésorier,
-Plus un conseil, composé de trente membres, sesubdivisant
+Plus un conseil, composé de trente membres, se subdivisant
 en commissions, s'occupant de l'administration. Malgré ça,
 chaque membre a l'obligation morale de s'occuper des intéut « rêts communs, et par ses actes de contribuer au bon fonctionnement de notre association.
 Jusqu'à présent, sauf au début un don (400 francs je
@@ -1022,7 +1022,7 @@ notre réussite rapide à Nanterre, les Sœurs, qui tiennent
 locaux ce dernier: d'où notre expulsion.
 Nous voilà donc sans domicile, et ne trouvant aucun
 propriétaire consentant à nous louer. Ce n'est qu'après
-deux mois de recherches que nous réussimes enfin à trouÉ: ver une maison entière qu'on nous loua pour la somme
+deux mois de recherches que nous réussîmes enfin à trouÉ: ver une maison entière qu'on nous loua pour la somme
 annuelle de 600 francs.
 Ce local se composait d'un rez-de-chaussée de trois pièces
 et une cuisine, et d'un premier étage de quatre pièces. Un
@@ -1033,7 +1033,7 @@ Un camarade sous-loua le premier étage pour lui et sa famille, et nous pûmes a
 … demeure qui pût entretenir le local, et dont la femme!
 
 [p. 36] voulût bien s'occuper du service de la bibliothèque et du prêt à domicile.
-De deux des pièces du rez-de-chaussée nous fimes une
+De deux des pièces du rez-de-chaussée nous fîmes une
 
 salle de conférences en abattant la cloison: la troisième nous sert de bibliothèque. Enfin, nous espérons sous peu
 
@@ -1057,7 +1057,7 @@ chanson.
 
 Nous organisons en ce moment des cours de dessin et de
 solfège gratuits pour les membres et enfants des membres
-de l'U. P., et sous peu nous aurons des concerts-conférences sur l'histoire de lamusique.
+de l'U. P., et sous peu nous aurons des concerts-conférences sur l'histoire de la musique.
 Ce qui, à notre avis, est des plus intéressants, c'est l'intimité des rapports qui se sont créés entre « Germinal » et
 « la Ruche », société coopérative de consommation de Nan- » terre. Outre le ferme appui matériel et moral que nous
 prêtent les camarades administrateurs de « la Ruche ces
@@ -1083,14 +1083,14 @@ avait toutes chances d'aboutir à un bon résultat.
 Une grande réunion fut organisée dans la salle des Fêtes
 de la Revendication, Société coopérative de-consommation,
 pour recevoir les adhésions. Sans donner les résultats que
-nous étions en droit d'espérer, nous recueillimes néanPEN moins une trentaine d'adhérents. C'était, à notre avis, plus
+nous étions en droit d'espérer, nous recueillîmes néanmoins une trentaine d'adhérents. C'était, à notre avis, plus
 que suffisant, et l'U. P. était fondée avec cette nuance, toutefois, que nous étions, comme les vagabonds, sans domicile connu, les lois fondamentales de la propriété ne nous
 permettant pas de considérer comme tel la salle à manger
 qu'un de nos camarades voulait bien nous prêter et qui,
 d'ailleurs, était notoirement insuflisante. Enfin, après
-avoir fouillé dans tout Puteaux, nous finimes par découvrir un hangar à charbon qui nous parut faire merveilleusement notre affaire, vu la modicité du prix de location.
+avoir fouillé dans tout Puteaux, nous finîmes par découvrir un hangar à charbon qui nous parut faire merveilleusement notre affaire, vu la modicité du prix de location.
 Après lui avoir fait subir de nombreux lavages et passé
-. quatre couches de chaux sur les murs, nous nous y instalÿ lâmes et nous y sommes encore, avec l'espérance d'en
+. quatre couches de chaux sur les murs, nous nous y installâmes et nous y sommes encore, avec l'espérance d'en
 sortir le plus rapidement possible. Nous sommes aujourd'hui 125 adhérents et ce chiffre va en progressant graduellement.
 Nos ressources financières se composent purement et
 simplement de nos cotisations, notre U. P. ne comprenant
@@ -1118,7 +1118,7 @@ cité libre et juste de l'avenir.
 La Vérité, Levallois-Perret
 Admirateurs fervents de l'œuvre des U. P., conscients du
 bien qu'elles peuvent faire dans nos milieux travailleurs
-et pensant qu'il n'y avait pas de raison pour que Levallois_ - Perret restât en dehors de ce beau mouvement de progrès
+et pensant qu'il n'y avait pas de raison pour que Levallois- Perret restât en dehors de ce beau mouvement de progrès
 social créé dans la grande cité parisienne, entre quelques
 camarades que les événements de ces dernières années
 avaient fait se connaître et s'estimer, nous avons fondé en
@@ -1158,7 +1158,7 @@ système de quête, qui est très bien reçu, et couvre un peu
 nos frais. Ces matinées ont un succès très grand: trois
 cents personnes assistaient à la dernière.
 Les résultats obtenus jusqu'à présent et l'accueil fait à
-Din otre œuvre dans certain milieu, nous permettent d'espérer
+notre œuvre dans certain milieu, nous permettent d'espérer
 une certaine réussite dans l'avenir, surtout si nous savons
 ployer l'action désirable pour cela. Aussi avons-nous
 l'intention de redonner une grande fête en automne dans
@@ -1230,7 +1230,7 @@ enthousiasmés plus que cela de ces fêtes qui finiraient par
 faire considérer notre U. P. comme une société lyrique, ce
 à quoi nous ne tenons pas du tout! Si le concert est quelquefois obligatoire, surtout le dimanche, nous voudrions
 pourtant arriver à en bannir les gaudrioles de café-concert,
-en intéressant notre public par des interprétations absolument littéraires, accompagnées de bonne et belle muei siqueÀ Pour arriver à ce résultat, absolument nécessaire, il faut
+en intéressant notre public par des interprétations absolument littéraires, accompagnées de bonne et belle musique. Pour arriver à ce résultat, absolument nécessaire, il faut
 qu'on nous aide à recruter de bons et dévoués artistes volontaires, qui viendraient dans notre commune réveiller l'âme
 de nos concitoyens, en interprétant quelques-unes de ces
 belles poésies qui prédisposent à comprendre et à aimer la
@@ -1294,7 +1294,7 @@ par là, que la ménagère n'a pas toujours le temps de
 fréquenter VU. P., quand elle travaille au dehors, et
 surtout si le ménage a des enfants. Qu'a-t-on fait pour. À
 elle? les conférences pour la plus grande partie ne sont
-pas de nature à l'intéresser. En réalité peut-être ne pouvaitarr on rien faire. On a créé des cartes de famille: je ne sais pas!
+pas de nature à l'intéresser. En réalité peut-être ne pouvait-on rien faire. On a créé des cartes de famille: je ne sais pas!
 ._ si elles ont été beaucoup utilisées en dehors des matinées
 du dimanche. ue,
 Me: 1: Cest la lutte pour la vie. L'organisation de l'enseignement dans l'U. P. a absorbé toutes les forces vives. Les
@@ -1419,7 +1419,7 @@ cotisations; on limiterait les défections au minimum
 possible; on intéresserait la femme au bon fonctionnement Hi:
 de l'association.
 La cotisation serait portée à 1 franc 50 ou 2 francs, dont.
-A la moitié sufhrait pour la caisse de secours, et dont l'autre
+A la moitié suffirait pour la caisse de secours, et dont l'autre
 
 à la date du 1% mars 1902
 Le Réveil des et II, 14, rue Marie-Stuart.
@@ -1450,18 +1450,17 @@ La Semaille du XX°, 78, rue des Partants.
 ALFORTVILLE et MAISONs-ALFoRT: L'Idée, 6 bis, rue des
 Le ARGENTEUIL: L'U. P., boulevard Héloïse (ancienne
 mairie).
-Bezoxs: Fructidor, maison Dubuisson, 7, quai de
+BEZONS: Fructidor, maison Dubuisson, 7, quai de
 CHARENTON: L'Essor, 29, rue de Paris.
-Cnoisy-Le-Rot: Éducation mutuelle, 36, rue de Vitry.
-Cuicuy: L'U. P., 82, rue de Paris.
+CHOISY-LE-ROI: Éducation mutuelle, 36, rue de Vitry.
+CLICHY: L'U. P., 82, rue de Paris.
 Colombes: L'Avenir, salle de l'Étoile, 41, boulevard de
-la République, à la Garenne. De.
-LevaLrLois-PErrer: La Vérité, 46, rue Rivay.
+la République, à la Garenne. LEVALLOIS-PERRET: La Vérité, 46, rue Rivay.
 Les Lilas: Le Progrès social, 4, rue Bernard.
 Meudon: chez M. Guichard, 4, rue Lavoisier. À
 MoxrReuIL-sOUs-Bois: Soirées ouvrières, 15, rue des
 Écoles.
-MowrROUGE: L'Effort, 33, rue du Marché.
+MONTROUGE: L'Effort, 33, rue du Marché.
 SAINT-OUEN: L'U. P., chez M. Lamotte, 8, rue Raspail.
 Pureaux: L'Idée, 15, rue Parmentier.
 VERSAILLES: L'Institut populaire, 15, rue Colbert.
@@ -1472,8 +1471,7 @@ chez M. Bedeaux, 11, rue de Crosne.
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
 Nous mettons ce cahier dans le commerce; nous le
-vendons un franc. +308
-LES Pour la propagande nous en vendons
+vendons un franc. Pour la propagande nous en vendons
 six exemplaires pour cinq francs ne
 4: douze exemplaires pour huit francs
 vingt exemplaires pour douze francs.

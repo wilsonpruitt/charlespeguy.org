@@ -12,21 +12,21 @@ ndons 8, rue de la Sorbonne, au rez-de-chaussée
 
 Dans les treize cahiers de leur dixième série, année
 scolaire 1908-1909, nos cahiers ont publié:;
-— Pierre Mizee.— l'enfant et la reine morte.
+— Pierre Mille. — l'enfant et la reine morte.
 PrRrRE Hamp. — dix contes écrits dans le
 — Pierre HAMP. — la peine des hommes. —
-— marée fraiohs 5"... 21 cdd ÉPUISÉ
+— marée fraîche........ ÉPUISÉ
 — Pierre Hamp. — la peine des hommes.
 IL. — vin de Champagne........................... ÉPUISÉ —
 —
 Suarès. — le portrait d''Ibsen........... ÉPUISÉ
 — RENÉ SALOMÉ. — plus près des choses... ÉPUISÉ
-— MAxIME VUILLAUME. — mes cahiers rouges.
-? — IV. — quelques-uns de la Commune........... ÉPUISÉ
-— MaAxIME VUILLAUME. — mes cahiers rouges.
+— Maxime Vuillaume. — mes cahiers rouges.
+— IV. — quelques-uns de la Commune........ ÉPUISÉ X-8.
+— Maxime Vuillaume. — mes cahiers rouges.
 — Roman RoLLAND. — Jean-Christophe à
 Paris. — Il. — dans la maison. —
-Romain RoLzLanp. — Jean-Christophe à
+Romain Rolland. — Jean-Christophe à
 Paris, — Il. — dans la maison. —
 MAXIME VUILLAUME. — mes cahiers rouges.
 — CHARLES PÉGUY. — à nos amis, à nos
@@ -102,7 +102,7 @@ défaut, la date du cahier même;
 c) le prix actuel;
 
 quand il y a lieu, c'est-à-dire pour nos
-éditions antérieures et pour nos cinq premières séries, la page du catalogue analrtique sommaire où ce cahier se trouve
+éditions antérieures et pour nos cinq premières séries, la page du catalogue analytique sommaire où ce cahier se trouve
 catalogué.
 
 é Gabriel Trarieux, — Émile Zola, homme d'action ({V-5,
@@ -190,7 +190,7 @@ Donnant ton être sans compter, plus pâle à peine,
 Moins meurtri que surpris de connaître la haine,
 De juste tu devins héros, sans le savoir,
 La Mort vint te surprendre au milieu de ta route,
-Sans te faire souffrir, sans L'aflliger d'un doute.
+Sans te faire souffrir, sans t'affliger d'un doute.
 Et ton front s'inclina lumineux, dans le soir.
 
 [p. 22] le portique
@@ -232,7 +232,7 @@ Où pend l'aile des moulins à vent vermoulus,
 J'ai longuement rêvé, cher pays de Saintonge!
 
 Je te dois mes plus purs trésors: le goût du songe,
-Le silence, et l'amour de ceux qui nefsont plus.
+Le silence, et l'amour de ceux qui ne sont plus...
 
 [p. 24] le portique;
 Avant Rome et la Gaule historique, des races
@@ -328,7 +328,7 @@ Ses emblèmes, ses buis, jusque dans la mer pure,
 
 : le portique
 ï [p. 30] J'ai vu sortir du cloître gris les Nonnes blanches
-Quatre par quatre; elles chantaieut; l'antique chant
+Quatre par quatre; elles chantaient; l'antique chant
 Montait suave dans la pourpre du couchant;
 Elles croisaient leurs mains légères sous leurs manches.
 Au loin resplendissaient les neiges, avalanches
@@ -638,9 +638,9 @@ D'incertitude, et comme il fut près de se rendre!
 Mais la vie entre nous creusait ses noirs abimes, à DE:
 Plus profonds que la mer, et des ombres sublimes
 Nous appelaient dans l'air nocturne, avec des cris. 1 SEE.
-Je ne sais plus les mots qu'alors vous entendites. NAT
-Je sais que, nous étant levés, vous vous perdites, A. je à
-Chère Épaye, en l'océan triste de Paris! DR:
+Je ne sais plus les mots qu'alors vous entendîtes.
+Je sais que, nous étant levés, vous vous perdîtes,
+Chère Épave, en l'océan triste de Paris! DR:
 
 [p. 52] le portique
 
@@ -695,7 +695,7 @@ Tant que Dieu gardera le souci de deux âmes...
 Le monde est à celui qui s'empare d'un cœur.
 Parmi les malheureux c'est peu d'être un vainqueur;
 Avoir eu ton sourire est une autre victoire!
-Cerzx-là peuvent descendre seuls dans la nuit noire,
+Ceux-là peuvent descendre seuls dans la nuit noire,
 Sans cortèges sacrés, sans palmes et sans chœurs,
 Le Ceux-là peuvent périr tout entiers, sans mémoire.::
 
@@ -757,8 +757,8 @@ Avec, peut-être, un vol de plumes en voyage... ÉTAT
 Car ton âme un peu triste a la sérénité
 De la mer, qu'à jamais enchante une clarté, DE à
 LE “En Azur tendre, ou mélancolique clair de lune. Et ta
-vie est pareille aux purs sables dormants PARU:
-Oùse déplie, emblème exact des cœurs aimants
+vie est pareille aux purs sables dormants Où
+se déplie, emblème exact des cœurs aimants
 Qui ne fleurissent qu'une fois, le lis des dunes, ne. LEE
 
 [p. 59] Tes aïeux ont quitté l'énergique Angleterre,
@@ -993,24 +993,22 @@ Le barbare pullule; un sombre lendemain
 Semble guetter, vautour obscur, le genre humain;
 La secte chrétienne, herbe infecte, croît vite.
 Mais le Sage ne craint ni le sort, ni les dieux.
-L'iflexible univers prend un sens radieux
+L'inflexible univers prend un sens radieux
 Pour celui dont le seul trésor est sa pensée;
-Et, prenant dans le coin de sa tente un rouleau À
-Frustement relié d'écorce de bouleau,
+Et, prenant dans le coin de sa tente un rouleau Frustement relié d'écorce de bouleau,
 Marc Aurèle poursuit la page commencée.
 
 [p. 80] a Tolstoi
 
 Tu fus chasseur, tu fis l'amour, tu fis la guerre.
 Tu fus maître des champs, des villes et des bois;
-Tu sus forcer le cerf et la femme aux abois; {348
+Tu sus forcer le cerf et la femme aux abois;
 Que l'on souffrit, alors, tu ne t'en troublais guère!
 Un jour, tu prends ta plume, et, comme ont fait naguère
 Les chanteurs des vieux temps, tu dis ce que tu vois;
 Un grand peuple muet sort de tombe à la voix. Et la
 gloire te vient. Tu la trouves vulgaire.
-Alors, ayant vidé le vin jusqu'à la lie, DRE +. »
-; De. Tu fis appel à la merveilleuse folie: ME
+Alors, ayant vidé le vin jusqu'à la lie, Tu fis appel à la merveilleuse folie: ME
 Des saints; et tu devins un prêtre, presque un dieu... Fes
 MONS Les :
 NE « Ton soir, à grand Moujick, est splendide d'étoiles.
@@ -1072,8 +1070,7 @@ Chevauchant sa chimère en bon preux hidalgo,
 Pendant cinq heures, d'un élan que rien n'arrête,
 Il écrivait debout, lançant son Quos Ego
 A l'Empire, exaltant la Bible ou Cérigo,
-Le corps toujours d'aplomb, l'esprit toujours en fête... ere
-Œr. À table, même entrain. Il disait: « La tortue, L'aigle et moi, nous digérons tout; rien ne nous tue! »
+Le corps toujours d'aplomb, l'esprit toujours en fête... A table, même entrain. Il disait: « La tortue, L'aigle et moi, nous digérons tout; rien ne nous tue! »
 Bel orgueil, qu'il justifiait par son repas.
 Ensuite, il menuisait, charpentait avec rage,
 LA Ou s'allait promener dans l'île, sous l'orage,
@@ -1245,7 +1242,7 @@ Franches gaîtés, sur les gazons, du prolétaire,
 Je vous connais, à pauvres bonheurs de la terre,
 Où la douleur entre toujours comme un levain,
 Bonheurs saignants et lumineux comme le vin
-De vendanges qui sort du pressoir salutaire! Eur mA ne:
+De vendanges qui sort du pressoir salutaire! Je vous connais, et me résigne, peu à peu,
 A subir, sans en être dupe, l'amer jeu LE LUTTER
 DU: Du Destin, Janus au front double sous ses voiles, LE
 ! a Par qui la pâle Automne est du Printemps suivie,
@@ -1520,7 +1517,7 @@ Tend les mains, sans savoir au juste ce qu'il voit.
 Comme un gueux émigrant de taudis en taudis,
 Ai-je donc habité tant d'écorces, jadis? rai en
 :. 4 - Et mon cœur est-il presque aussi vieux que les choses? 1240
-Verrai-je refleurir des iilas et des roses
+Verrai-je refleurir des lilas et des roses
 Plus beaux, en des jardins fraîchement reverdis? Le
 
 Ou bien, de monde en monde, enfers ou paradis,
@@ -1551,7 +1548,7 @@ Nos visages réels, nous ne les voyons pas...
 [p. 123] Il a été tiré de ce cahier douze exemplaires sur
 whatman ainsi distribués:
 premier exemplaire de souche, exemplaire du gérant;
-deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de limprimeur;
+deuxième exemplaire de souche, exemplaire de l'administrateur; troisième exemplaire de souche, exemplaire de l'imprimeur;
 et neuf exemplaires d'abonnement, numérotés de 1 à
 exemplaires d'abonnement.
 

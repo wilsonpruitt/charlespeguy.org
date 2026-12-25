@@ -30,7 +30,7 @@ Ines grecs et moines russes se disputent l'hégémonie
 la sainte montagne, et si en principe les moines;
 ses reconnaissent la suprématie du patriarche grec,
 'est pas mauvais, nous dit-on, pour être reçu avec
-ucoup de bonne grâce, d'arriver chez eux avec une
+beaucoup de bonne grâce, d'arriver chez eux avec une
 du représentant du tsar auprès du sultan, — alors À
 ans le caïque qui nous emmenait à travers la Corne
 [p. 42] d'Or de la rive de Galata au Phanar, on nous conte que
@@ -334,7 +334,7 @@ pierres de granit jusqu'aux murs du monastère grec de
 Xeropotamou, qui ressemble à une grande ferme provençale bien tenue, parmi les plantations en terrasses
 de vignes et d'oliviers. Le long de la muraille extérieure, dans une rigole de pierre, coule l'eau d'une
 source voisine: nos mulets s'abreuvent à la rigole;
-lagoyate, — conducteur de chevaux ou de mulets, —
+l'agoyate, — conducteur de chevaux ou de mulets, —
 puise à la source dans une coupe de bois. A mesure
 que nous montons, les châtaigniers et les chênes remplacent les oliviers et les vignes. Des prairies étroites
 
@@ -1080,7 +1080,7 @@ se marier, parce que les femmes, voyez-vous, les
 … femmes, excite. — Et, ce disant, il imite avec
 
 son pouce le geste d'un homme qui fait sauter le
-bouchon d'gne bouteille de champagne.
+bouchon d'une bouteille de champagne.
 
 Johann, qui entend ça, part d'un grand éclat de rire,
 
@@ -1142,7 +1142,7 @@ il nous répond:;
 
 [p. 75] — Messieurs, connaissez-vous Assouân? Quelles
 cataractes! Vous savez, n'est-ce pas, qu'on a découvert
-à Lougsor, sur un bloc de granit rouge, le plan détaillé
+à Louqsor, sur un bloc de granit rouge, le plan détaillé
 d'une locomotive et le tracé d'une voie ferrée. Les
 anciens Égyptiens connaissaient donc la vapeur et ses
 
@@ -1167,7 +1167,7 @@ En arrière, disposées en arc de cercle sur la plage de
 sable fin, les cabanes de bois d'un minuscule village de
 moines pêcheurs, toutes munies d'une petite véranda
 ornée de fleurs, s'accolent aux murailles du couvent:
-… de grands filets et des voiles rouges pendent des balus_ trades en planches. Nous regardons tomber le soir au
+… de grands filets et des voiles rouges pendent des balustrades en planches. Nous regardons tomber le soir au
 bord de la mer. Des pêcheurs de Longos et de Cassandra, les jambes nues, habillés de haillons, tirent à la
 
 [p. 76] À grève, rangés sur deux files, un long filet maintenu au

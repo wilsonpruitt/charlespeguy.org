@@ -158,7 +158,7 @@ On sait qu'on ne put fermer l'Exposition pour cette date du
 
 14 juillet qui avait été primitivement fixée; le catalogue illustré
 
-forme un beau volume octavo de XXXH+154+X+78+ VI pages,
+forme un beau volume octavo de XXXII+154+X+78+VI pages,
 
 avec de nombreuses reproductions; administration de l'exposition;
 
@@ -313,7 +313,7 @@ peinture, il est vrai, paraît abandonnée: on ne rencontre guère,
 pour la représenter, qu'un pauvre diable d'ouvrier, lequel barbouille un mur à Tours, et qui s'appelle Pot-à-Feu. C'est qu'en effet
 rien n'est plus rare alors qu'un mur à décorer: l'architecture
 gothique, folle de géométrie et d'idéals échafaudages, toute hérissée
-en lines verticales, hardiment supprime les surfaces, les parois,
+en hauteurs, en flèches, en clochetons, fuyant éperdument au ciel en lignes verticales, hardiment supprime les surfaces, les parois,
 trop terrestre et encombrant bagage: et ainsi décharnée, aérienne
 sur ses piliers comme une abstraction de pierre, elle n'admet, pour
 s'en vêtir, combler ses ouvertures béantes, qu'une draperie
@@ -342,7 +342,7 @@ mêmes y travaillent. On y occupe des équipes de Flamands.
 Dante appelle l'enluminure l'art, — on dirait déjà: l'article, — de
 Paris. Cela se colporte, voyage, sème par toute la chrétienté nos
 idées et nos modes. Il est incroyable à quel point les nouveautés
-au moyen âge se propagent vite, combien les distances sont méables: nos chemins de fer, nos télégraphes n'ont presque rien
+au moyen âge se propagent vite, combien les distances sont perméables: nos chemins de fer, nos télégraphes n'ont presque rien
 ajouté à la facilité des échanges. L'art est déjà une chose presque
 internationale. Paris, du reste, si infatigable à donner, n'est pas
 moins prompt à recevoir. On trouve à la cour, en 1304, sous des
@@ -428,7 +428,7 @@ détail, mais il en dit long sur les approches de l'humanisme: elles
 représentaient l'histoire de César.
 
 Le peu d'œuvres du temps qui se soient conservées ne laissent
-pas d'être éloquentes. Ce que d'abord on y perçoit, c'est l'extrème
+pas d'être éloquentes. Ce que d'abord on y perçoit, c'est l'extrême
 raffinement. La pièce fameuse sous le nom du Parement de Narbonne, et qui était, en effet, une parure d'autel, en offre tous les
 caractères. C'est une composition peinte sur cette soie blanche et
 précieuse, qu'on appelait samit. Sept scènes de la Passion s'y
@@ -497,9 +497,7 @@ sans en avoir donné une foule d'originaux, il suffirait à notre
 4 gloire d'avoir su, seuls depuis les Grecs, faire de la vie une œuvre
 d'art, et de notre société un chef-d'œuvre.
 
-AS TE Een RENE RAA
-
-[p. 31] inst définie, quel est l'esprit de notre école? Qu'y chercheA ton? et qu'y fait-on? Les choses seront plus claires à
+[p. 31] Ainsi définie, quel est l'esprit de notre école? Qu'y chercheA ton? et qu'y fait-on? Les choses seront plus claires à
 considérer la statuaire, où nous excellons, toujours comme les
 Grecs, et qui, outre l'avantage de la simplicité et de la concision,
 
@@ -547,7 +545,7 @@ pauvrement, tout se subordonne à la lête, cette tête trop grosse et
 trop lourde, au long nez ingénu, à la grande bouche souriante et
 pleine de bonté, aux petits yeux charmants qui font penser à
 saint Louis. D'un siècle à l'autre, le style a-t-il faibli? Non pas:
-il est encore tout entier dans cet art supérieur des simplifieations
+il est encore tout entier dans cet art supérieur des simplifications
 
 et des justes sacrifices. Mais l'esprit a changé d'objet. Au lieu
 d'une pensée, il trace un caractère. Il n'exprime plus un idéal,
@@ -632,7 +630,7 @@ au martyre. Il y en a deux impassibles qui regardent ailleurs.
 Mais deux autres, placés derrière, semblent avoir une discussion
 sur la sentence qui s'exécute: le premier, de ses mains ouvertes
 dont il montre les paumes, fait un geste admirable de détachement
-et d'indifférence, comme s'il déelinait, laissait tomber sur d'autres
+et d'indifférence, comme s'il déclinait, laissait tomber sur d'autres
 toute la responsabilité du crime; mais son voisin, portant à ses
 lèvres deux doigts, détourne vers un point vague ses yeux pleins
 d'interrogation, de doute et d'angoisse et se demande: « Sont-ce
@@ -686,7 +684,7 @@ La Flandre, en effet, depuis 1384, appartient par mariage au
 duc de Bourgogne. Ce prince fastueux, ami des arts comme ses
 frères de France et de Berry, a son Louvre à Dijon. C'est là que
 
-: Claus Sluter seulpte son prodigieux Puits de Moïse, dans le
+Claus Sluter sculpte son prodigieux Puits de Moïse, dans le
 cloître de cette Chartreuse que le duc fait construire pour être la
 
 [p. 37] nécropole de son orgueilleuse maison. Une école rayonne autour
@@ -840,7 +838,7 @@ centre du tableau, comme le gage du salut des hommes, la plus
 pure des créatures, la Mère de Dieu, est à genoux; son visage, un
 peu paysan, est pourtant digne du Pérugin pour la béatitude et
 l'extase. Sa robe bleue s'étale sur un disque blanc de nuages,
-dont l'obre protège la terre: « Cieux, enfantez votre rosée. »
+dont l'ombre protège la terre: « Cieux, enfantez votre rosée. »
 Et aux yeux éblouis des séraphins d'azur, des chérubins de feu,
 la Trinité couronne la Vierge immaculée. Incomparable groupe!
 Le Père, le Fils ont tous les deux les traits du Christ: l'un n'est-il pas le Verbe de l'autre? Tous deux ont pour nimbe la croix de
@@ -1421,9 +1419,7 @@ ont légué la légende l'avaient faite, la faisaient et la refaisaient
 sans cesse; les Tharaud sont deux conteurs de plus, après et
 parmi tant de conteurs.
 
-[p. 133] ana que
-
-evaup de Penhoat, seigneur de la terre d'Outre-Jourdain
+[p. 133] RENAUD de Penhoat, seigneur de la terre d'Outre-Jourdain
 par la volonté de Godefroi de Bouillon, premier roi de
 Jérusalem, tua son frère et sa femme qu'il avait surpris, seuls
 dans une chambre et se parlant d'amour.
@@ -1439,7 +1435,7 @@ qui est mort pour nos péchés.
 
 Renaud de Penhoat mourut très vieux, au bord de la mer
 d'Akaba: il avait transporté dans les sables, à dos de chameau,
-une flotte de cent vingt navires, .-t il s'apprètait à faire voile pour
+une flotte de cent vingt navires, .-t il s'apprêtait à faire voile pour
 
 jeter au vent les cendres du Prophète. Un soir, sur une plage
 ardente, sentant venir la mort, il appela son chapelain el, rassemblant sous sa tente ses chevaliers, il leur commanda de conduire

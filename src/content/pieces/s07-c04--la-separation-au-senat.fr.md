@@ -123,7 +123,7 @@ Siècle; — préface de Henri Brisson; — résultats et conclusions de cette e
 Raoul Allier. — Trois projets de loi; une négation
 de l'histoire; la question des synodes; un amendement
 malheureux; la précaution inutile; une correction à À
-préciser; associations cultuelles; encore les associafiscations; l'État entrepreneur de messes; autres questions de propriété; les édifices antérieurs au Concordat;
+préciser; associations cultuelles; encore les associations cultuelles; confiscations arbitraires; autres confiscations; l'État entrepreneur de messes; autres questions de propriété; les édifices antérieurs au Concordat;
 solutions de guerre civile; solution de bonne volonté;
 indemnités et pensions; le projet de M. Bienvenu-
 
@@ -222,7 +222,7 @@ d'oublier. Chaque fois qu'ils auront l'air de l'oublier,
 leurs propositions n'auront aucune chance de succès. Je
 
 crains bien que celle de M. Augagneur ne se heurte:
-contre un sentiment invincible. Iln'y pour s'en assurer,
+contre un sentiment invincible. Il n'y a, pour s'en assurer,
 - qu'à relire les articles qu'elle a provoqués. Huit fois sur.
 ‘dix, ils ne traduisent qu'un sursaut d'étonnement devant
 ce « cadeau de tant de biens-fonds au clergé romain ».
@@ -688,7 +688,7 @@ permettra de lui emprunter quelques exemples. « Voici,
 dit-il, quels sont les personnages qui amènent, en 1690,
 la confiscation du chœur de l'église de Jelsheim, commune alors entièrement luthérienne de la seigneurie
 de Ribeaupierre. Le premier est un Suisse immigré,
-Jean Weïimer, converti en 1687, sur la promesse qu'on
+Jean Weimer, converti en 1687, sur la promesse qu'on
 lui avait faite de le nommer prévôt de l'endroit: sa
 famille est encore protestante. Le second, Jean Meyer,
 est venu de Colmar: il est converti depuis six mois; le
@@ -734,7 +734,7 @@ emparèrent. »
 (1) Op. cit. page 549. « A Munzenheim, raconte encore M. Rodolphe
 Reuss, le bailli catholique de Riquewihr, nommé Barter, essaye de
 convertir les habitants, tous luthériens, en compagnie du
-Boniface Breden, curé de Widensohlen; deux d'entre eux seulement se font rebaptiser, dont l'un était simple d'esprit. Le bailli,
+R. P. Boniface Breden, curé de Widensohlen; deux d'entre eux seulement se font rebaptiser, dont l'un était simple d'esprit. Le bailli,
 homme d'expérience, nomme alors pour la paroisse un maître
 d'école catholique, un veilleur de nuit catholique, un berger catholique, pris dans les communes voisines, et constitue ainsi le quorum
 
@@ -936,7 +936,7 @@ pour but principal de leur assurer une éducation religieuse.
 
 Sans doute, la jurisprudence peut changer. Mais il
 faut bien remarquer que le principe actuellement invoqué
-par elle subirait une atteinte singulière. Il serait biflé,
+par elle subirait une atteinte singulière. Il serait biffé,
 tout simplement. L'État ferait dans des proportions
 inouïes ce qu'il n'avait jamais accepté de faire même
 dans les proportions les plus minimes. Ceci ne serait-il
@@ -1163,7 +1163,7 @@ des cultes sont des personnes morales qui prennent fin;
 les biens qu'elles possédaient deviennent vacants; l'État
 fait donc aux sociétés cultuelles, par son régime de
 concessions, une gracieuseté, une faveur. J'ai discuté
-jadis cette doctrine, (1)jen'yreviens pas. Mais je remarque;
+jadis cette doctrine, (1) je n'y reviens pas. Mais je remarque;
 que la commission, voulant mettre les formules de
 M. Combes d'accord avec sa philosophie juridique, lui
 avait fait accepter une correction. Au lieu de « les biens
@@ -1187,7 +1187,7 @@ confondre son système avec celui de M. Combes. On
 était loin, — et on le sentait bien, — de ce régime de
 concessions gratuites et précaires qui devait fournir à
 À l'État des occasions perpétuelles de s'immiscer dans les
-1 atfaires religieuses. Il s'agissait ici d'une administration
+affaires religieuses. Il s'agissait ici d'une administration
 indéfinie, sans aucune menace de précarité, — du moins
 sans menace inscrite dans le texte. Et, pourtant, l'on
 n'était pas rassuré: est facile de distinguer pourquoi.
@@ -1201,8 +1201,7 @@ pas, une pensée de derrière la tête? Et quelle pouvait
 être cette pensée?
 Je crois que l'idée de la commission n'était pas fort
 compliquée. Celle-ci était préoccupée par le problème qui
-réapparaît sans cesse au cours des débats: le vrai pro-
-à 4 priétaire est-il bien la fabrique ou le conseil presbytéral?
+réapparaît sans cesse au cours des débats: le vrai propriétaire est-il bien la fabrique ou le conseil presbytéral?
 N''est-il pas plutôt, dans chaque paroisse, la collectivité
 
 [p. 40] des fidèles? Or, ce n'est pas cette préoccupation que
@@ -1229,7 +1228,7 @@ changé depuis ces temps anciens. Et c'est pourquoi le
 texte voté n'inquiète plus personne.
 La seconde modification à l'article 4 a été introduite
 par M. Alfred Massé. Les biens dévolus ne le seront
-qu' « avec leur affectation spéciale ». C'était sousentendu par tout le monde. On a voulu inscrire dans la
+qu' « avec leur affectation spéciale ». C'était sous-entendu par tout le monde. On a voulu inscrire dans la
 loi que ces biens seraient scrupuleusement employés
 selon la volonté des testateurs ou donateurs et qu'ils ne
 pourraient être détournés pour un but politique. C'était
@@ -1595,7 +1594,7 @@ protestant, de m'associer à l'introduction légale de la
 cohue dans les sociétés cultuelles catholiques.
 
 Au fond, M. Buisson ne réclame pas cette invasion
-de l'Église par les anti-catholiques ou par les indifiérents. On se trompe, quand on lui prête cette pensée.
+de l'Église par les anti-catholiques ou par les indifférents. On se trompe, quand on lui prête cette pensée.
 
 A la séance de « Union pour l'action morale » que
 j'ai rappelée, M. Vandervelde l'a interrompu par ce
@@ -1706,7 +1705,7 @@ n'offre qu'une garantie dérisoire et dont l'autre serait
 sûrement dénoncé comme persécuteur, il n'y a qu'un
 moyen terme admissible: c'est celui qui, sans contrarier en rien la hiérarchie, lui imposerait comme condition de réunir un certain quorum.
 
-Exiger ce quorum, ce n'est pas intervenir dans l'appréciatior des qualités qui font le catholique fidèle. Mais
+Exiger ce quorum, ce n'est pas intervenir dans l'appréciation des qualités qui font le catholique fidèle. Mais
 c'est forcer le personnage ecclésiastique qui organise
 une association cultuelle à grouper autour de lui, non
 pas un cénacle d'agents triés sur le volet et bien soumis,
@@ -2084,7 +2083,7 @@ On commence à s'en apercevoir. Mais c'est un peu tard.
 Cette impression est singulièrement confirmée chez
 moi par les lettres que je reçois. Aucune ne porte sur
 les articles qui ont fait s'entre-choquer tant de discours
-sans produire beaucoup de lumière. Toutes visent l'article 17. Les dissertations parlementaires de ces joursci paraissent obscures au public; il ne s'y intéresse
+sans produire beaucoup de lumière. Toutes visent l'article 17. Les dissertations parlementaires de ces jours-ci paraissent obscures au public; il ne s'y intéresse
 guère, il en est même un peu lassé. En revanche, ce
 qu'il aimerait savoir, c'est si les associations cultuelles
 ne seront que de petits comités, formés par une sorte
@@ -2095,7 +2094,7 @@ Un de mes lecteurs, pour me montrer combien cette
 dernière pensée s'accorde avec la tradition, m'adresse
 de Saint-Jean-du-Gard un document fort curieux. C'est
 une transaction, passée en février 1341, entre le prieur
-de « Saïnt-Jean-de-Gardonnenque » et ses paroissiens.
+de « Saint-Jean-de-Gardonnenque » et ses paroissiens.
 Elle porte sur seize points et touche aux principales
 difficultés qui peuvent diviser les fidèles et leur curé.
 Elle se termine de la façon suivante:;
@@ -2106,7 +2105,7 @@ peuple étant réuni pour le culte, et les articles ayant été
 lus pour lesdits paroissiens et ledit prieur contradictoirement, et rédigés mot à mot en langue latine et expliqués
 aux auditeurs, au sujet de la définition, convention et transaction entre le susdit sieur prieur et leurs procurateurs, le
 notaire a requis à haute voix Guillaume du Travès, etc.
-{suivent vingt-deux noms), et d'une manière générale tous
+(suivent vingt-deux noms), et d'une manière générale tous
 les autres hommes de la ville et de la paroisse dudit Saint-Jean, réunis et convoqués..., de déclarer expressément que
 ladite transaction est louée, approuvée, homologuée, ratifiée
 et confirmée par eux, afin que dans la suite il ne puisse
@@ -2143,14 +2142,14 @@ que le motif de la présente convocation et assemblée était
 de nommer et élire deux citoyens d'entre eux, pour veiller
 à l'entretien et à la conservation de ce temple et à l'administration des aumônes.. Sont comparus à cette présente
 assemblée le citoyen Lelièvre, ministre et ancien curé de
-cette commune, Jean Mitteau, François Boïin,.…… /suivent
+cette commune, Jean Mitteau, François Boin,... (suivent
 soixante-deux autres noms), tous laboureurs, cultivateurs,
 artisans, manœuvres et journaliers de cette commune, tous
 faisant et composant le plus grand nombre et la plus grande
 partie des citoyens de cette commune, lesquels, après la
 lecture faite par le maire de cette dite commune, du contenu et des motifs de la présente assemblée, et avoir mûrement délibéré entre eux sur l'objet de la présente convocation, ont unanimement déclaré qu'ils en approuvent les dispositions et tout leur contenu, et que pour remplir son
 objet ils ont nommé et nomment pour le premier administrateur de la fabrique de cette commune le citoyen Michel-
-Nicolas Gaultier, propriétaire aux Pellerins de cette commune de Blancafort, et pour second administrateur de ladite fabriquele citoyen Silvain Girard, cultivateur, demeurant
+Nicolas Gaultier, propriétaire aux Pellerins de cette commune de Blancafort, et pour second administrateur de ladite fabrique le citoyen Silvain Girard, cultivateur, demeurant
 au domicile de l''Haste, commune de Blancafort...
 Le 27 brumaire an XIV, le préfet écrit au maire et
 l'invite à s'entendre avec le curé pour lui envoyer une
@@ -2172,7 +2171,7 @@ ne serait pas sérieux. Ce serait une façon de dire
 « Nous supprimons le régime du Concordat. C'est déjà
 bien, mais nous allons faire mieux. Nous nous conduirons comme si le Concordat n'avait pas fonctionné,
 comme s'il n'avait pas produit ses effets naturels,
-comme si un siècle ne s'était pas écoulé. Nous ne voulons rien savoir de ce qui s'est passé depuis lan et
+comme si un siècle ne s'était pas écoulé. Nous ne voulons rien savoir de ce qui s'est passé depuis l'an X et
 nous allons agir comme si nous avions affaire à des
 Français d'il y a cent ans. »
 Ce n'est pas notre faute à nous, si Bonaparte a fait
@@ -2757,8 +2756,7 @@ capacité juridique serait pour le protestantisme français
 dont le caractère est essentiellement national, au plus haut
 degré injuste et oppressive.
 De même, à plusieurs reprises, le Synode général de
-l'Eglise de la confession d'Augsbourg, ou sa commis-
-À sion exécutive, a protesté contre la seule pensée de
+l'Eglise de la confession d'Augsbourg, ou sa commission exécutive, a protesté contre la seule pensée de
 supprimer, dans le régime nouveau, l'union des associations. Le Synode général des « Eglises libres
 », c'est-à-dire des Eglises séparées de l'Etat depuis 18/9,
 À ne se réunira que dans quelque temps. Mais il [p. 96] s'exprimera, lui aussi, sur ce même point, avec la même
@@ -3285,7 +3283,7 @@ les actes de gestion et d'administration de la Commission permanente du Synode s
 générale. Si ces formalités n'étaient pas remplies, une
 amende de 16 à 200 francs, et en cas de récidive une
 
-[p. 115] amende double, serait encourue en vertu de lar-
+[p. 115] amende double, serait encourue en vertu de l'article 21. » (1)
 
 En ce qui me concerne, je ne suis pas sûr que les
 inquiétudes de mon correspondant soient absolument
@@ -3313,7 +3311,7 @@ Chambre ne signifie pas autre chose. (2) Il serait
 
 (2) Le juriste, dont je cite plus haut l'opinion, a refusé de partager
 ma conviction. Après la publication de mon article, il m'a écrit:
-« Ce passage de la réponse du Ministre des Cultes aux [p. 116] observaabsurde d'acculer des Églises d'organisation démocratique à l'alternative suivante: ou bien substituer, dans
+« Ce passage de la réponse du Ministre des Cultes aux [p. 116] absurde d'acculer des Églises d'organisation démocratique à l'alternative suivante: ou bien substituer, dans
 tous les cas de gestion, à leur régime représentatif et
 parlementaire les ennuis et les impossibilités du gouvernement direct, — ou bien renoncer à leur organisa- LA
 2 -
@@ -3365,10 +3363,10 @@ chose de vague, d'indéterminé, qui ne permet pas de voir bien
 clair dans les intentions et la pensée du législateur? Je désirerais
 avoir à ce sujet au moins quelques précisions.
 
-« Je demanderais par exemple quon voulût bien changer un mot
+« Je demanderais par exemple qu'on voulût bien changer un mot
 
-À et le remplacer par un autre, qu'on mît un adjectif à la place d'un
-article. Au lieu de dire: « exclure Vassemblée générale de leurs
+et le remplacer par un autre, qu'on mît un adjectif à la place d'un
+article. Au lieu de dire: « exclure l'assemblée générale de leurs
 membres de La participation à l'administration légale des biens
 
 ne pourrait-on dire: « exclure l'assemblée générale de leurs
@@ -3377,8 +3375,7 @@ biens » «
 Ce léger changement dun mot permettrait de faire plus clairement concorder le texte avec les explications fournies par l'honorable M. Briand et l'honorable Ministre des Cultes. »
 Là-dessus, M. Cruppi a proposé sa rédaction qui, selon le président de la Chambre, avait pour but de « donner satisfaction à tout
 le monde », et qui, par conséquent, était daccord avec la doctrine
-À du ministre. La conviction de tous était telle que lPamendement a
-- été voté à mains levées. Il n'en demeure pas moins qu'un texte,
+À du ministre. La conviction de tous était telle que l'amendement a été voté à mains levées. Il n'en demeure pas moins qu'un texte,
 proposé et voté dans une excellente intention, peut devenir dangereux sil prête, dans sa lettre, à un contre-sens. Il est de toute
 nécessité que ce danger soit écarté par le Sénat.
 
@@ -3745,7 +3742,7 @@ de la séparation les ministres dont il s'agit soient
 rétribués par l'État. » Cette dernière clause écarterait
 ce que l'on redoute, cette nuée de prêtres auxquels
 l'État ne donne rien actuellement et qu'il serait absurde
-d'admeitre, en vertu d'un article mal rédigé, parmi les
+d'admettre, en vertu d'un article mal rédigé, parmi les
 pensionnés de l'État. Mais il ne serait pas moins
 absurde, — il serait même injuste, — d'écarter bon
 nombre d'hommes qui, depuis de longues années, sont
@@ -4299,7 +4296,7 @@ prêtre, — emporté ou non par des illusions, peu importe,
 À — fait la philosophie véritable de la séparation en
 marquant les conséquences sociales de cette réforme:
 « Nous souffrons tous, dit-il, de l'abusive concentration
-aux mains de l'État d'une foule de services qui fonctionL neraient beaucoup mieux s'ils étaient abandonnés à la
+aux mains de l'État d'une foule de services qui fonctionneraient beaucoup mieux s'ils étaient abandonnés à la
 concurrence des citoyens ou des associations. On n'a
 fait que de timides essais jusqu'à présent pour lutter
 
@@ -4630,7 +4627,7 @@ qui ont aujourd'hui une peine extrême à maintenir sa
 cohésion ».
 
 Il n'y a pas en France les éléments nécessaires pour
-former un grand parti catholique; ce motif sufhrait
+former un grand parti catholique; ce motif suffirait
 
 (1) Le Siècle du 9 juillet 1905 reproduit l'article suivant qui a été
 publié par la Correspondance hebdomadaire sous ce titre, Un parti
@@ -4658,7 +4655,7 @@ impossible ? «
 
 Ce qui la rendue momentanément impossible, c'est qu'on avait
 tenté de l'identifier avec une certaine attitude politique et qu'on
-prétendait en exclure tous ceux qui ne professaient pas une [p. 162] conpour détourner de cette tâche impossible. M. Hemmer
+prétendait en exclure tous ceux qui ne professaient pas une [p. 162] pour détourner de cette tâche impossible. M. Hemmer
 en indique un autre, qui n'est pas moins décisif, mais qui,
 pour nous, est peut-être plus intéressant encore. Il se;
 place dans l'hypothèse où ce rêve politique ne serait
@@ -4671,7 +4668,7 @@ n'est plus contraire au sentiment le plus profondément
 gravé dans l'âme de nos concitoyens et à la conception
 moderne de la moralité. Même dans les milieux où sans
 « pratiquer » vraiment, on n'est pas hostile à la religion, on ne veut pas sentir planer sur soi l'ombre du
-curé, — pas plus qu'on ne voudrait sentir celle du genfiance absolue dans la vertu des institutions qui nous régissent,
+curé, — pas plus qu'on ne voudrait sentir celle du gendarme, de M. le maire ou de M. le préfet. fiance absolue dans la vertu des institutions qui nous régissent,
 ou qui combattaient trop vivement les républicains au pouvoir.
 Aujourd'hui, cette raison n'existe plus. Le régime actuel a déversé
 sur notre malheureux pays un tel déluge de hontes et d'iniquités
@@ -4684,7 +4681,7 @@ a été comblé par les événements..
 ne veut pas que cette union soit le parti catholique, on l'appellera
 avec Pie le parti de Dieu, l'action catholique ou l'action des catholiques. Partout où naît une association paroissiale, il se crée
 une section de cette grande union,, faisant appel aux catholiques
-de toute nuance et de toute opir'on, et le réseau de ces associations paroissiales formera bientôt l'ossature du grand parti de
+de toute nuance et de toute opinion, et le réseau de ces associations paroissiales formera bientôt l'ossature du grand parti de
 Dieu. »
 
 [p. 163] Le malheur des catholiques français, et surtout de
@@ -4828,7 +4825,7 @@ une situation extraordinaire. (1)
 (1) Un article très curieux de M. André Mater, dans l'Européen
 (26 août 1905), montrait récemment que la Direction des Cultes n'a
 cessé d'aggraver ce méfait du Concordat. J'en cite une partie:
-« L'évêque de Séez avait frappé d'interdiction l'abbé Ziüll Désilles et
+« L'évêque de Séez avait frappé d'interdiction l'abbé Zill Désilles et
 lui avait fait défense de porter le costume ecclésiastique. L'archevêque de Rouen, sur appel, avait confirmé la sentence. Mais l'abbé,
 considérant qu'on l'avait condamné contrairement aux formes
 régulières de la procédure canonique, et qu'on avait usé envers
@@ -4840,7 +4837,7 @@ a recours au Conseil d'Etat dans tous les cas d'abus des supérieurs
 et autres personnes ecclésiastiques, et dans tous les cas où il est
 porté atteinte au libre exercice des cultes. Le Conseil d'Etat
 statue non par voie d'appel, mais par voie de recours proprement
-dit. Il ne réforme pas la décision incriminée, il lannule; et, comme.
+dit. Il ne réforme pas la décision incriminée, il l'annule; et, comme.
 il ne peut pas intervenir dans les rapports disciplinaires de la hiérarchie catholique, il ne contraint pas l'autorité épiscopale à rapporter la mesure déclarée abusive, mais donne aux personnes
 atteintes par cette mesure le moyen de ne pas la laisser exécuter
 quant à ses effets matériels et temporels. La loi et la jurisprudence
@@ -4913,7 +4910,7 @@ prononcées par les autorités ecclésiastiques. Pie IX censura, en
 gouvernement à faire exécuter les peines canoniques.
 « Or, le Concordat de l''Equateur pas cours en France. Les
 évêques français ont toujours refusé de reconnaître la bulle
-cœæna Domini, et le Conseil d'Etat, seul qualifié pour recevoir les
+In cœna Domini, et le Conseil d'Etat, seul qualifié pour recevoir les
 bulles, n'a jamais voulu autoriser la publication officielle et encore
 moins lapplication du Syllabus. En sorte que la Direction des
 Cultes, pour se conformer à des règles qui n'ont aucune valeur en
@@ -5129,8 +5126,7 @@ M. Hemmer ajoute qu'il y aurait lieu de mettre à l'essai,
 dans ces assemblées, une participation de députés élus
 par le clergé du second ordre.
 
-Reste la nomination future des évêques. Elle appartiendra, cela va sans dire, au Saint-Siège. Mais se fera-_
-t-elle sans que le clergé français ait le droit d'exprimer
+Reste la nomination future des évêques. Elle appartiendra, cela va sans dire, au Saint-Siège. Mais se fera-t-elle sans que le clergé français ait le droit d'exprimer
 ses vœux? Et si celui-ci possède ce droit, comment
 l'exercera-t-il ?
 
@@ -5187,7 +5183,7 @@ seraient dangereux pour le catholicisme. D'abord ces
 coups d'autorité « donneraient l'impression d'un gouvernement de bon plaisir sans respect du droit des personnes, capable de déshonorer le Saint-Siège en déposant,
 en dehors du jugement régulier, des évêques auxquels
 le Saint-Siège a librement et volontairement conféré
-(1) Dans Le Siècle du 15 août 1905, jai publié les renseignements
+(1) Dans Le Siècle du 15 août 1905, j'ai publié les renseignements
 qui m'étaient envoyés, à ce moment même, par un personnage bien
 placé pour savoir ce qui se passe au Vatican. Je les reproduis ici:
 « Au printemps de 1904, le pape voyait les choses fort simplement. Il considérait que la rupture avec la France, préparée par;
@@ -5197,7 +5193,7 @@ traces de gallicanisme.;
 « A celle époque, plusieurs religieux, d'origine française, mais
 établis depuis longtemps à Rome où ils sont consulteurs dans
 diverses congrégations, furent appelés à la curie. Soit qu'ils en
-eussent reçu l'ordre, soit pris d'un bel accès de zèle, ils se lvrèrent
+eussent reçu l'ordre, soit pris d'un bel accès de zèle, ils se livrèrent
 à une double besogne. D'une part, ils préparèrent des listes de
 candidats à l'épiscopat, sur lesquelles, naturellement, on m'avait
 guère fait figurer que des moines. D'autre part, ils dressèrent la
@@ -5512,12 +5508,12 @@ par l'État, les départements ou les communes.
 La loi du 27 juin 1885, relative au personnel des Facultés
 de théologie catholique supprimées, est applicable aux professeurs, chargés de cours, maîtres de conférences et étudiants des Facultés de théologie protestante.
 
-Les pensions et allocations prévues ci-dessus serontinces- à
+Les pensions et allocations prévues ci-dessus seront [p. 193] inces-
 
-[p. 193] sibles et insaisissables dans les mêmes conditions que les
+sibles et insaisissables dans les mêmes conditions que les
 pensions civiles. Elles cesseront de plein droit en cas de
 condamnation à une peine afflictive ou infamante ou en cas
-de condampation pour l'un des délits prévus aux articles
+de condamnation pour l'un des délits prévus aux articles
 
 34 et 35 de la présente loi. Le droit à l'obtention ou à la jouissance d'une pension ou
 allocation sera suspendu par les circonstances qui font
@@ -5556,7 +5552,7 @@ présente loi est compromise par insuffisance d'entretien, et
 après mise en demeure dûment notifiée du Conseil municipal ou, à son défaut, du Préfet;
 4° Si l'association cesse de remplir son objet ou si les édifices sont détournés de leur destination;
 5° Si elle ne satisfait pas soit aux obligations de l'article
-ï ou du dernier paragraphe du présent article, soit aux pres-
+ï ou du dernier paragraphe du présent article, soit aux prescriptions
 relatives aux monuments historiques.
 La désaffectation de ces immeubles pourra, dans les cas
 ci-dessus prévus, être prononcée par décret rendu en Conseil d'État. En dehors de ces cas, elle ne pourra l'être que
@@ -5795,7 +5791,7 @@ de la loi du 28 mars 1882, l'enseignement religieux ne peut
 écoles publiques, qu'en dehors des heures de classe.;
 
 Il sera fait application aux ministres des cultes, qui
-enfreindraient ces prescriptions, des dispositions de larticle 14 de la loi précitée.
+enfreindraient ces prescriptions, des dispositions de l'article 14 de la loi précitée.
 
 Article 31. — Sont punis d'une amende de seize francs
 (16 francs) à deux cents francs (200 francs) et d'un emprisonnement de 6 jours à 2 mois ou de l'une de ces deux peines
@@ -6014,7 +6010,7 @@ qu'une association déclarée aurait été dissoute par le tribunal, c'est à el
 décider de l'emploi de ses biens et d'en faire la dévolution
 à une autre association de son choix. {Loi du premier
 
-[p. 209] Tant de raisons militert assurément en faveur de la fondation d'Associations paroissiales, même en régime concordataire. Mais que dire de ces associations dans l'hypothèse
+[p. 209] Tant de raisons militent assurément en faveur de la fondation d'Associations paroissiales, même en régime concordataire. Mais que dire de ces associations dans l'hypothèse
 de la séparation de l'Église et de l'État ?
 L'Association paroissiale ne sera plus seulement alors
 d'une très grande utilité, mais bien d'une véritable nécessité.,
@@ -6344,8 +6340,7 @@ déclarée.
 Enfin, il y a une raison qui pèse d'un très grand poids
 en faveur de l'Association déclarée.
 
-La nécessité des circonstances peut nous amener à cher- 3 NL!
-cher dans la loi de 1901 le moyen de reconstituer légalement, non seulement la paroisse, mais le diocèse lui-même.
+La nécessité des circonstances peut nous amener à chercher dans la loi de 1901 le moyen de reconstituer légalement, non seulement la paroisse, mais le diocèse lui-même.
 Le diocèse, ce sera l'union obligatoire de toutes les Associations paroissiales. Or, une union d'Associations ne peut
 légalement comprendre que des Associations de même catégorie. Il faudra donc que toutes les Associations d'un même
 diocèse, si elles veulent s'unir ensemble, soient ou des
@@ -6418,7 +6413,7 @@ future association cultuelle. Dans l'une et l'autre de ces
 formes paroissiales, plus effacé et plus passif serait assurément le rôle du simple fidèle, puisqu'il s'agirait alors de
 cérémonies du culte, dont il n'est, le plus souvent, que le
 témoin, et de l'administration de sacrements qu'il se borne
-à recevoir. Mais si nous pénétrons dans le domaine particulier de lassociation paroissiale non cultuelle, nous
+à recevoir. Mais si nous pénétrons dans le domaine particulier de l'association paroissiale non cultuelle, nous
 changeons d'atmosphère; ceux qui viendront s'y grouper n'y entreront qu'en raison de leurs convictions communes et que dans le but d'aider à les propager ou à
 les défendre par l'action ou par l'apostolat: aussi leur concours sera-t-il plus facile à utiliser, mais partant plus inévitable.
 L'auteur de l'article précise ensuite le caractère de la
@@ -6737,7 +6732,7 @@ On n'a pas manqué de faire ressortir ces liens de dépendance canonique dans la
 
 Nous savons déjà qu'on y a marqué le caractère d'Association canoniquement paroissiale, en y inscrivant que « le
 curé de la paroisse ou l'administrateur régulièrement
-nommé par l'Évêèque est de droit président du Conseil;
+nommé par l'Évêque est de droit président du Conseil;
 central
 
 ». On a voulu affirmer davantage encore ce caractère, dès
@@ -6919,7 +6914,7 @@ ardents suivront, et si on les convie à venir entendre la messe
 « dans des granges ou des caves », suivant une formule déjà chère
 à certains catholiques belliqueux, ils iront. Mais n'est-il pas à
 craindre que les tièdes, qui pourraient bien être à l'heure présente
-la majorité, ne demeurent sourds à l'appel, rebelles à leffort, et
+la majorité, ne demeurent sourds à l'appel, rebelles à l'effort, et
 que, lhumble église où les conduisait le sentier coutumier étant
 fermée, ils napprennent pas le chemin de la nouvelle où cesseraient de les attirer l'habitude et le souvenir? Ce qu'il faut, c'est
 tirer de leur indifférence un certain nombre de catholiques. En
@@ -7015,7 +7010,7 @@ en France, et assurer la liberté du culte.
 On inscrira sur la liste les noms du père et de la mère
 comme associés, et on indiquera à côté le nombre de
 garçons et de filles habitant la maison paternelle. Ce dernier renseignement sera très intéressant et pourra devenir
-fort utile dans l'avenir.On indiquera les pauvresparunsigne.
+fort utile dans l'avenir.On indiquera les pauvres par un signe.
 La signature des associés pourra ne pas être exigée dans
 ce travail préliminaire; mais il faudra toujours l'autorisation claire et précise des intéressés, pour que le curé leur;
 fasse l'honneur de les inscrire sur cette liste.
@@ -7061,8 +7056,7 @@ premiers mois de chaque année.
 
 A Vitry-le-François
 
-Nous découpons dans la Semaine Religieuse de Chä-
-lons la lettre suivante, que M. Nottin, archiprêtre à
+Nous découpons dans la Semaine Religieuse de Châlons la lettre suivante, que M. Nottin, archiprêtre à
 Vitry-le-François, adresse à ses paroissiens:
 
 Notre association paroissiale est née, forte et bien vivante,
@@ -7121,21 +7115,21 @@ déclarée.
 Voici la note que publie la S:maine religieuse de Grenoble:
 
 Dans notre diocèse, un courait se dessine en faveur des
-associations non déclarées au rroins pour le moment.
+associations non déclarées au moins pour le moment.
 
 On sait que les associations non déclarées sont légales,
 
-(1) Cette association était naguëe donnée comme le type à imiter. Mais l'abbé Nottin a, paraît-il, des déboires. Le Bulletin religieux du diocèse de Tarentaise (numéro du premier octobre) dit:
+(1) Cette association était naguère donnée comme le type à imiter. Mais l'abbé Nottin a, paraît-il, des déboires. Le Bulletin religieux du diocèse de Tarentaise (numéro du premier octobre) dit:
 « Avec un zèle fort louable, il a fadé et organisé, voici deux mois,
-une association paroissiale qui nœs était donnée comme un modèle
+une association paroissiale qui nous était donnée comme un modèle
 du genre. Presque tous les paroi. siens avaient répondu à son appel
-et s'étaient inscrits pour des cotsations variant entre 60 centimes
-et francs par an. Tout semilait donc devoir marcher à souhait. Mais quand les associés s; sont aperçus que les autres, C'est-
-à-dire ceux qui avaient refusé Bur concours, étaient traités sur le
+et s'étaient inscrits pour des cotisations variant entre 60 centimes
+et francs par an. Tout semblait donc devoir marcher à souhait. Mais quand les associés s; sont aperçus que les autres, C'est-
+à-dire ceux qui avaient refusé leur concours, étaient traités sur le
 même pied qu'eux, non seul'ment dans les choses nécessaires
 comme les sacrements, mais encore dans les cérémonies et les
 pompes du culte, ils ont crié à l'injustice et la débandade a été
-générale. » IL paraît que les nembres de l'association paroissiale
+générale. » IL paraît que les membres de l'association paroissiale
 de Vitry désiraient une plac: de choix à l'église et des prix de
 faveur pour les mariages et les funérailles. En accueillant cette
 demande, le curé aurait écaté pour toujours les paroissiens qui
@@ -7150,7 +7144,7 @@ L'association paroissiale sera non déclarée
 le projet de séparation voté, — parce que l'association paroissiale non déclarée:
 
 1) Est plus facile à établir: elle n'est astreinte à aucune
-formalité; elle se forms librement, sans autorisation, ni déclaration préalable.
+formalité; elle se forme librement, sans autorisation, ni déclaration préalable.
 
 2) Elle est plus sûre de son existence et de son autonomie, parce qu'elle ne livre à l'administration civile aucun
 
@@ -7167,17 +7161,17 @@ ni acquérir, mais dans un temps où, par prudence, toutes
 nos œuvres devraient être location, ce n'est peut-être pas
 un très gros inconvénient.
 
-3) D'autant que l'associati non déclarée peut suflire à
+3) D'autant que l'association non déclarée peut suflire à
 assurer la vie de la paroisse, car il sera toujours permis à
 un particulier de louer, en nom personnel, tel ou tel
-immeuble et d'y installer chezlui, sinon chez elle, l'association paroissiale. — L'associathn non déclarée, au surplus, « peut recevoir et administrer 16 cotisations de ses membres
+immeuble et d'y installer chez lui, sinon chez elle, l'association paroissiale. — L'association non déclarée, au surplus, « peut recevoir et administrer 16 cotisations de ses membres
 et subventionner, avec le pioduit de ses collectes, les
 œuvres qu'elle soutient. Elle « légalement » en marge de « la loi, formant une associationdans le genre de l'Œuvre de
 la propagation de la foi.
 
-En fait, tout au moins, et want le vote du projet de séparation, l'association non déclarée paraît également préférable, car:
+En fait, tout au moins, et avant le vote du projet de séparation, l'association non déclarée paraît également préférable, car:
 
-1) Il ne s'agit pas pour le mon »nt d'acquérir des [p. 243] immeubles ou d'ester en justice, mais de préparer l'organisation
+1) Il ne s'agit pas pour le moment d'acquérir des [p. 243] immeubles ou d'ester en justice, mais de préparer l'organisation
 
 des paroisses catholiques: or l'association non déclarée
 
@@ -7516,7 +7510,7 @@ des journaux, il y en a les trois quarts au moins qui sont
 contre la religion et Église, qui attaquent nos dogmes, nos
 institutions, notre histoire dans le passé, notre attitude
 dans le présent. Avec une habileté et une persévérance que
-nous devrions imiter, ils pervertissent les esprits etameutent
+nous devrions imiter, ils pervertissent les esprits et ameutent
 les volontés contre nous.
 
 Le remède est dans l'organisation de la bonne presse. Il
@@ -7619,7 +7613,7 @@ augmenter le nombre des associés et le chiffre des ressources;
 (3) Le maximum légal du taux de rachat étant 500 francs (loi du
 premier juillet 1901, article 6), ne prévoir le rachat que pour les
 cotisations susceptibles raisonnablement d'être rédimées à ce taux
-maximum; les grosses cotisations, s'il y en a, demeureront irraæ"
+maximum; les grosses cotisations, s'il y en a, demeureront irrachetables.
 (4) Ce chiffre ne peut être dépassé (Voir la note précédente).
 (5) Variante pour l'article 3: Elle se compose
 1° de membres individuels payant une cotisation annuelle
@@ -7757,7 +7751,7 @@ l'emploi de l'actif social dans un but conforme à celui de
 l'association. Le Conseil peut autoriser des reprises d'apports.
 
 Ce travail de liquidation est soumis à la ratification de
-lassemblée générale.
+l'assemblée générale. (1)
 Statuts pour une union départementale
 
 - Article premier. — Il est formé entre toutes les personnes
@@ -8098,7 +8092,7 @@ Considérant qu'il serait équitable d'autoriser la dévolution de ces biens à 
 soumises aux mêmes obligations légales que les associations
 cultuelles ;
 Considérant que d'après les articles organiques de
-lan et la loi du premier août 1879, le Gouvernement
+l'an X et la loi du premier août 1879, le Gouvernement
 exige de tous les candidats à un poste de pasteur rétribué
 par l'État, la production du diplôme de bachelier en théologie;
 Considérant que ce grade universitaire ne peut être
@@ -8140,7 +8134,7 @@ Considérant que par l'adoption, dans la séance du
 19 juin, de l'amendement présenté par M. Cruppi, l'article
 soumet au contrôle et à l'approbation de l'Assemblée générale des membres de l'Association tous les actes de gestion au
 
-; et d'administration accomplis par les directeurs ou admi- à
+; et d'administration accomplis par les directeurs ou administrateurs;
 
 Considérant qu'une telle obligation rendrait impossible le
 libre fonctionnement des associations nombreuses
@@ -8335,7 +8329,7 @@ corrigé? Il y a des cas où une déclaration autorisée à la
 tribune et le règlement d'administration publique suffisent. En voici un. Un article voté par la Chambre
 interdit de cumuler les pensions ecclésiastiques avec
 tout traitement payé par l'État, les départements ou les
-communes. D'autre part, l'article 2, modifié par l'amendement Sibille, permet les services rétribués d'aum6nérie. On a oublié de mettre les deux articles en conà [p. 280] cordance. Cela n'est pas grave. La commission du.
+communes. D'autre part, l'article 2, modifié par l'amendement Sibille, permet les services rétribués d'aumônerie. On a oublié de mettre les deux articles en conà [p. 280] cordance. Cela n'est pas grave. La commission du.
 Sénat a été saisie de la question: un ministre du culte
 pourra-t-il toucher une indemnité comme aumônier et
 jouir d'une pension? Elle s'est montrée favorable à ce
@@ -8353,10 +8347,10 @@ Sénat. Les chiffres entre parenthèses sont ceux du projet
 que les députés avaient sous les yeux. Le numérotage d été
 modifié après le vote du projet.
 Titre I. — Principes Article premier. — Page 119. Article 2. — Pages 279-280. Titre H. — Attribution des biens. — Pensions
-- Tirre Il. — Des édifices des cultes à
+Titre III. — Des édifices des cultes à
 Titre IV. — Des associations pour l'exercice des cultes
 112-119, 122-195, 132-133, 191-160, 275-277.
-Tirre V. — Police des cultes
+Titre V. — Police des cultes
 — Dispositions générales
 
 Article 37 (34). — Page io5. Article 39 (36). — Pages 106-110. Article 44 (39). — Page 119.
@@ -8368,7 +8362,7 @@ index alphabétique provisoire du catalogue analytique sommaire; notre petite ta
 Du même auteur en vente à la librairie des cahiers...
 Du même auteur aux Cahiers de la Quinzaine, — l'enseignement primaire des indigènes à Madagascar.. vin
 Du même auteur aux Cahiers de la Quinzaine, — la
-séparation des Églises et de l'État................. >.
+séparation des Églises et de l'État........ x
 La Séparation des Eglises et de l'Etat:
 Un monceau d'amendements; grand tapage
 autour de celui de M. Augagneur. Cet amendement mérite d'être étudié; les municipalités ne
@@ -8403,7 +8397,7 @@ Rêve idyllique. Simultaneum sera peut-être le
 résultat d'un progrès. Peut-il causer ce progrès
 lui-même? L'histoire, qu'on invoque à tort, ne
 le dit pas. Origine du régime en Alsace. Erreur
-de M. Léon Roquet. Les faits rétablis par M. Rodolphe Reuss. Le simultaneum, moyen de persécution contre les luthériens. Exemples: Jelsheiïm, «
+de M. Léon Roquet. Les faits rétablis par M. Rodolphe Reuss. Le simultaneum, moyen de persécution contre les luthériens. Exemples: Jelsheim,
 
 [p. 285] Dorlisheim, Münzenheim. Mêmes faits dans le;
 pays de Montbéliard: Héricourt, Chagey. Le
@@ -8632,7 +8626,7 @@ Projet de loi concernant la séparation des Églises et
 ES USE De vie eee cute see mcreis se;
 Une polémique. — Campagne de l'abbé Gayraud. —
 Opinion de l'abbé Pillet. — Réponse de l'abbé
-Gayraud. — La Croix. — Une citation de M. d''Haus-
+Gayraud. — La Croix. — Une citation de M. d'Haussonville (note) 232
 Lettres pastorales du cardinal Lecot..................
 Au diocèse de Quimper. — Lettre circulaire del'évêque
 A Vitry-le-François. — Lettre de l'abbé Nottin, archiprêtre, à ses paroissiens. — Déboires de l'abbé

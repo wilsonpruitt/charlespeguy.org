@@ -50,7 +50,7 @@ Journal intime et des lettres.
 
 Bientôt après, j'étais autorisé à lire et à classer ces
 manuscrits. Si j'en publie un certain nombre, à présent
-que M. Violet n'est plus, c'est que lui-même en a souhaité la publication. Il ne souffrait pas l'idée qu'Aurélia se perdit totalement dans la mort. Aussi joig'nit-il
+que M. Violet n'est plus, c'est que lui-même en a souhaité la publication. Il ne souffrait pas l'idée qu'Aurélia se perdit totalement dans la mort. Aussi joignit-il
 aux manuscrits une sorte de mémoire, fait de souvenirs
 personnels, pour combler une lacune du journal. Ce
 mémoire, mademoiselle Violet et le graveur Delbove
@@ -181,7 +181,7 @@ orthodoxes et peu patriotiques. La tête anguleuse
 et blanche de M. Suréda a acquiescé: Quand j'étais
 juge d'instruction à Évreux, prononça-t-il, j'ai pu
 noter maintes fois l'effet pernicieux des mauvaises
-lectures. Les romans de mœurs dépraventla sensibilité; les livres à couverture rouge remuent les passions révolutionnaires; il y a des vers abrutissants.
+lectures. Les romans de mœurs dépravent la sensibilité; les livres à couverture rouge remuent les passions révolutionnaires; il y a des vers abrutissants.
 
 Et à tour de rôle, ils ont entassé des montagnes
 de sentences. Alors, j'ai pensé à la lettre de maître
@@ -225,7 +225,7 @@ presque timide.
 Hélas‘! à présent, ces souvenirs ne m'émeuvent
 plus: je me les récite plutôt que je ne les vois.
 
-[p. 14] Hier,comme j'étaisassise au jardin, vers dix heures
+[p. 14] Hier, comme j'étais assise au jardin, vers dix heures
 du soir et que la lumière de la lune tombait d'aplomb
 autour de moi, je vis que les toits et les branches se
 découpaient durement. Ni demi-teintes, ni ombres
@@ -848,7 +848,7 @@ pourquoi cet acte d'oubli. Je vous aime.
 [p. 44] Extrait du journal
 
 Nicole ébat ses doigts agiles parmi des envolements d'étoffes. Une lumière lavée de pluie poudroie
-sur les soies et les gazes. M. Valentin Latour, hiératique, traite avec sérénité une question de métallurgie. Moi, je suis comme cet Anglais de l'Éve future, quand il converse avec une femme artificielle
+sur les soies et les gazes. M. Valentin Latour, hiératique, traite avec sérénité une question de métallurgie. Moi, je suis comme cet Anglais de l'Ève future, quand il converse avec une femme artificielle
 encore est-il troublé par les perfections de l'automate, et moi pas. Je ne m'émeus qu'à la longue en
 creusant et en rapprochant ces impressions d'automatisme: car les gens ne sont-ils pas tous des mécanismes qui hantent notre rêve perpétuel? Ils font
 ce qu'il faut à point nommé; ils ont aussi le geste
@@ -1369,7 +1369,7 @@ ma vieille maison. Elle cessa de m'expliquer le
 Capital de Karl Marx ou d'écouter mes dissertations
 sur Callot, Nanteuil et Aliamet. Ayant écrit aux
 Suréda, puis à Nicole, elle ne reçut point de
-réponse. Alors elle s'abîima dans une sorte de
+réponse. Alors elle s'abîma dans une sorte de
 torpeur animale.
 
 Laurence, un soir, lui prit la main, et de sa voix
@@ -1413,7 +1413,7 @@ d'opale. Un clairon sonna le couvre-feu.
 
 Laurence murmura: Je m'attriste sur vous, non
 sur vos rêves sublimes, car je les conçois mal,
-n'ayant qu'une petite âme recroquevillée. Mais ilme
+n'ayant qu'une petite âme recroquevillée. Mais il me
 semble que vous existez ailleurs que dans ces rêves.
 Il y a dans vos sens plus de tristesse égoïste que
 vous ne pensez. J'ai deviné cela dès votre arrivée,
@@ -1571,8 +1571,8 @@ Jacques. — Sans lui, dit-elle à Aurélia, je ne serais
 pas restée chez mademoiselle Berthier: ce n'est pas
 la place qu'il me faut. Je préfère les jeunes messieurs seuls.
 
-Laurence, Delbove et le docteur Michelot combattirent cette idée d'adoption, mais en vain. ils
-aliéguaient la paternité douteuse de Maurice Dubreuil, l'inexpérience pédagogique d'Aurélia, sa
+Laurence, Delbove et le docteur Michelot combattirent cette idée d'adoption, mais en vain. Ils
+alléguaient la paternité douteuse de Maurice Dubreuil, l'inexpérience pédagogique d'Aurélia, sa
 jeunesse stérilisée dans une tâche ingrate, le danger
 des commérages: elle n'écouta rien.
 
@@ -2052,7 +2052,7 @@ Delbove qui me demandait pardon.
 qu'une bête à instincts obscurs, à impulsions farouches. Je ne saurai jamais réfléchir ni prévoir.
 Maintenant je reste inerte auprès de votre désolation, parce que je n'imagine rien pour consoler.
 Vous le voyez, je ne suis bon qu'à froisser les
-cœurs. Pourtant ce n'esi pas tolérabie, de vous voir
+cœurs. Pourtant ce n'est pas tolérable, de vous voir
 en cet état: et j'ai envie de me faire tout petit, de
 me cacher, de disparaître, tant je suis humilié
 devant vous, pour n'avoir pas su me taire tout
@@ -2140,7 +2140,7 @@ devant la cheminée qui flambe, lui à mes pieds sur
 un tabouret, la tête appuyée contre mes genoux.
 Il me demande des éclaircissements sur les histoires que je lui ai contées. Les arbres pensent-ils?
 Ont-ils des entretiens entre eux? Et les dames qui
-giîtent sous l'écorce sont-elles jolies?
+gîtent sous l'écorce sont-elles jolies?
 Dehors un silence épais, des murs de charbon.
 Annette vient me dire qu'il neige. Une cloche, au
 loin, tinte, la voix étouffée., Je songe aux misères

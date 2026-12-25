@@ -59,8 +59,7 @@ La lutte dure depuis plusieurs années.
 A l'heure du matin où la ville d'habitation s'éveille,
 où les corvées militaires disparaissent, du haut des
 passerelles de fer jetées sur le canal glacé encombré de
-bateaux portant le nom Juces CHAGor, MonTcEAU-
-LES-MINEs, on peut voir, par-dessus son mur d'enceinte,
+bateaux portant le nom Jules Chagot, Montceau-les-Mines, on peut voir, par-dessus son mur d'enceinte,
 la ville de travail, aujourd'hui morne en sa solitude.
 
 [p. 46] Pourtant une des cheminées commence à fumer, celle
@@ -99,7 +98,7 @@ Tant que Jules Chagot vécut, il représenta, aux yeux
 de l'ouvrier, le propriétaire légitime avec ses défauts et
 ses qualités. Il avait fait de gros efforts, fourni un travail
 individuel considérable, montré une grande activité; il
-avait créé l'œuvre. Le mineur qui n'a pas, comme Fouvrier des väles, uniquement ses outils et la connaissance
+avait créé l'œuvre. Le mineur qui n'a pas, comme Fouvrier des villes, uniquement ses outils et la connaissance
 
 de son métier pour vivre, mais qui, de plus, très souvent
 est propriétaire, — puisqu'à Montceau-ies-Mines sur un
@@ -374,13 +373,13 @@ femmes, toujours proprement vêtues, sont plutôt les
 [p. 56] mères de famille, les jeunes ne venant guère à la corvée;:
 sous le fichu blanc ou la fanchon dont elles se couvrent
 la tête, elles ont en général des airs fatigués et vieillis;
-abîimées par la maternité, l'insuffisance de nourriture
+abîmées par la maternité, l'insuffisance de nourriture
 depuis plusieurs générations, et aussi l'usage de l'alcool!,
 elles donnent le sentiment d'une très ancienne misère.
 Elles apportent sous leur bras, dans des serviettes d'une
 blancheur irréprochable, fréquemment changées, une
 soupière, ou un légumier, un saladier, une laitière, une
-casserole, une bouiïllotte, enfin un ustensile quelconque
+casserole, une bouillotte, enfin un ustensile quelconque
 dont la capacité corresponde à la ration qu'elles doivent
 emporter dans la serviette dont elles auront noué les
 quatre coins, et qu'elles prendront ensuite par le nœud
@@ -431,7 +430,7 @@ lieue s'il reste de la soupe, on leur en donne, sinon
 « Eh bien, vous n'êtes qu'à la première section ici,
 vous en avez encore trente-deux autres à visiter, c'est
 
-bien le diable si... Seulement dépèchez-vous. » Et les
+bien le diable si... Seulement dépêchez-vous. » Et les
 
 autres tendent le dos et filent vivement.
 
@@ -567,7 +566,7 @@ se porter en masse sur une autre, ils se heurtèrent à un
 fort barrage de police et de troupes rassemblées là par
 le sous-préfet. Celui-ci leur ordonna de s'arrêter, mais
 ils ne voulurent rien entendre. Alors un tambour sortit
-des rangs pour qae l'on fit les sommations. Au premier
+des rangs pour que l'on fit les sommations. Au premier
 roulement, un des grévistes bondit sur le tambour et
 d'un furieux coup de pied de bas en haut creva la caisse,
 
@@ -626,8 +625,7 @@ On applaudit ferme; la foule s'excite visiblement, et
 puis, c'est si commode de crier sous un parapluie!
 
 Enfin paraissent au balcon les orateurs habituels de
-la grève, les plus écoutés jusqu'à ce jour par les gré”
-vistes: Goujon, Chalmandrier, secrétaire du syndicat,
+la grève, les plus écoutés jusqu'à ce jour par les grévistes: Goujon, Chalmandrier, secrétaire du syndicat,
 et Maxence Roldes; ils combattent la violence, font
 appel à l'union, défendent le drapeau rouge. Mais l'expression deuil et misère a frappé la foule; elle reste
 favorable au drapeau noir.
@@ -761,7 +759,7 @@ Il y a, près de la mairie, un café qui s'appelle Café
 de l'Hôtel-de-Ville, mais que l'on ne désigne que sous.
 le nom de Fort-Chabrol, parce que cest là que les
 jaunes se réunissent. Or, en attendant Guesde et
-Lafargue, on surveillait du coin de lœil le Fort-Chabrol, et voilà que, tout d'un coup, on y voit entrer,
+Lafargue, on surveillait du coin de l'œil le Fort-Chabrol, et voilà que, tout d'un coup, on y voit entrer,
 se suivant de près et narguant la foule, deux jaunes
 des plus connus. Alors, il y eut une poussée; les
 femmes arrivaient, voulant voir: « Fallait-il qu'ils en

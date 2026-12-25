@@ -135,8 +135,7 @@ ne [Il est clair que les espaces pourraient être considérés
 ::1 [p. 8] indépendamment des temps employés à les parcourir.
 C'est ce qui se fait, par exemple, dans la science dite
 
-« de l'Énergie ». Il y est dit (et cela peut déconcerter) 1}
-"vi que l'espace parcouru par un corps — ou encore le produit de cet espace par le poids de ce corps, soit le
+« de l'Énergie ». Il y est dit (et cela peut déconcerter) que l'espace parcouru par un corps — ou encore le produit de cet espace par le poids de ce corps, soit le
 « travail mécanique » accompli par ce corps — est
 indépendant du temps: cela ne veut pas dire, évidemment, que cet espace — ou ce travail — n'a pas exigé,
 pour se produire, un certain temps bien déterminé;
@@ -266,7 +265,7 @@ si longue soit-elle, n'implique en rien sa nécessité.] (3)
 “1 (2) Voir, sur la nécessité des idées préconçues, Henri Poincaré
 (Science et Hypothèse, page 1390).
 (3) Il s'agit ici du savant idéal. Le savant humain, lui, chérit
-: 7008 lobjet de sa foi, et, son hypothèse reconnue fausse, il n'y renonce
+l'objet de sa foi, et, son hypothèse reconnue fausse, il n'y renonce
 qu'avec peine. Très exceptionnel est cet admirable langage de
 M. Poincaré (Science et Hypothèse, page 179): « Le physicien qui
 vient de renoncer à une de ses hypothèses devrait être plein de
@@ -703,8 +702,7 @@ y aurait beaucoup de réserves à faire à ce sujet et je pense que; 11148
 les images sont exigées moins par la faiblesse de notre esprit que
 par l'insuffisance des mathématiques. Je suis persuadé que les
 mathématiques ne sauraient se développer si elles n'avaient pour
-soutiens des systèmes d'images qui opèrent, d'une manière inconm
-. sciente, chez le géomètre et qui en font un artiste. 2 (rie
+soutiens des systèmes d'images qui opèrent, d'une manière incon sciente, chez le géomètre et qui en font un artiste. 2 (rie
 
 [p. 30] hypothèses; maintenant on n'en attache aucune. Lord
 Kelvin (qui cependant croit à la possibilité de connaître
@@ -924,11 +922,11 @@ sur les parois une pression par leur percussion. (2
 Conférez un article de lui dans la Revue générale des Sciences du a
 à 30 juillet 1894 sur les difficultés que présente le postulat de Maxwell.
 
-[p. 38] rien dans l'enseigmement, occupe une place considérable
+[p. 38] rien dans l'enseignement, occupe une place considérable
 dans l'histoire; il paraît certain qu'elle détermina la!
 vocation de Clausius et cela seul suffirait pour la sauver
 
-de loubli; à l'exemple de Clausius beaucoup de
+de l'oubli; à l'exemple de Clausius beaucoup de
 savants regardèrent le principe de l''équivalence comme
 
 étant une conséquence évidente du théorème des forces
@@ -965,9 +963,9 @@ savoir que: toute la théorie nouvelle de la chaleur était
 
 subordonnée à des explications mécaniques; et il plaçait au second rang les propositions qu'il ne pouvait
 
-4 (x) Poncélet mentionne la thèse de Carnot, en ‘passant, ‘dans "fl
+(1) Poncelet mentionne la thèse de Carnot, en passant, dans l'Introduction
 
-Pintroduction La mécanique ‘industrielle (tome 1, page 16); il
+à la mécanique ‘industrielle (tome 1, page 16); il
 annonce qu'il reviendra sur la question, mais il n'y est pas revenu …
 Il énonça, lui-même, un principe qui a une remarquable analogie
 
@@ -1110,7 +1108,7 @@ que l'on ne tarderait pas à découvrir le mécanisme qui est caché
 sous la loi d'attraction newtonienne. (Annuaire du Bureau des
 longitudes pour l'an 1896, 35}
 
-[p. 44] Il est douteux qu'avant le dix-sepiième siècle on eût
+[p. 44] Il est douteux qu'avant le dix-septième siècle on eût
 ï l'idée parfaitement claire de lois Ciernelles et immuables;
 les philosophes avaient toujours eu quelques hésitations
 et ils s'arrangeaient pour pouvoir introduire un peu
@@ -1278,14 +1276,13 @@ un peintre recommandant à ses élèves de faire un choix
 judicieux de couleurs et de pinceaux. (2)
 Les laboratoires des physiciens ressemblent aujourd'hui à des usines et beaucoup d'usines renferment des
 métiers bien autrement précis que les appareils que
-connaissaient les physiciens il y a seulemeït un siècle. À
+connaissaient les physiciens il y a seulement un siècle. À
 Tout le chapitre II de la troisième partie est consacré à illustrer les principes du contrôle de l'expérience: « Le principe du
 déterminisme n'admet pas des faits contradictoires; le principe A
 de du déterminisme repousse les faits indéterminés ou irrationnels
 le principe du déterminisme exige que les faits soient comparativement déterminés. »
 a (2) « Le choix heureux d'un animal, un instrument construit «
-d'une certaine façon, l'emploi d'un réactif au lieu d'un autre, +10
-: suffisent souvent pour résoudre les questions générales les plus
+d'une certaine façon, l'emploi d'un réactif au lieu d'un autre, suffisent souvent pour résoudre les questions générales les plus
 élevées. Il faut avoir vécu dans les laboratoires pour bien sentir
 toute l'importance de tous ces détails de procédés d'investigation, DUC.
 É qui sont si souvent ignorés et méprisés par les faux savants qui
@@ -1294,9 +1291,8 @@ s'intitulent généralisateurs. » (Claude Bernard, Loc. cit., pages 27-28) il
 [p. 51] Dans les deux cas, nous voyons triompher l'art du; ne
 constructeur qui sait établir des outils fonctionnant
 avec la perfection des figures que considère la cinématique. L'habileté de l'opérateur ne joue plus un rôle
-prépondérant, comme cela avait lieu au temps où il fallait expérimenter avec des instruments rudimen- \9
-. taires; (1) maintenant l'automatisme se retrouve plus
-ou moins partout et il faut plus d'attention que d'ap-
+prépondérant, comme cela avait lieu au temps où il fallait expérimenter avec des instruments rudimentaires; (1) maintenant l'automatisme se retrouve plus
+ou moins partout et il faut plus d'attention que d'apprentissage
 manuel.
 Le grand fait qui domine toute la science moderne est
 cette identification croissante de l'atelier, de la fabrique::2000
@@ -1315,7 +1311,7 @@ produisait des mouvements plus rapides et plus précis
 que les mécanismes; la division du travail a disparu
 quand on sut tailler des appareils suivant des principes
 1 (1) Le très ancien laboratoire a été souvent caractérisé par ce
-riences.
+mot de Franklin: « Scier avec une lime et limer avec une scie. » Il fallait se tirer d'affaire avec des outils mal adaptés aux expériences.
 
 [p. 52] géométriques. Lorsque nous voyons aujourd'hui un
 homme travailler avec un outillage primitif, nous comprenons que son corps, la pièce qu'il tient à la main et
@@ -1376,9 +1372,9 @@ la pièce d'œuvre est le ciel.
 
 La machine est une combinaison de pièces ayant pour
 but de produire certains mouvements: (2) les moyens
-qu'emploient les physiciens et ceux que met en usage:
+qu'emploient les physiciens et ceux que met en usage
 
-Pingénieur d'atelier, se ressemblent par les principes
+l'ingénieur d'atelier, se ressemblent par les principes
 
 cinématiques mis en œuvre et non par les résultats: si
 l'on fait abstraction de ceux-ci dans la comparaison
@@ -1389,7 +1385,7 @@ contre, il me semble fort douteux, malgré l'autorité de
 
 Claude Bernard, que la médecine devienne jamais une
 
-science expérimentale, parce que les eombinaisons
+science expérimentale, parce que les combinaisons
 
 physiologiques ne peuvent pas être assimilées à celles
 
@@ -1485,7 +1481,7 @@ entre la pièce d'œuvre théorique et les mécanismes à
 
 ait avec À exactement la relation exprimée par la loi; il reste entre
 
-et C une loi approchée et toujours revisable (Loc. cit., page 166). #02
+et C une loi approchée et toujours revisable (Loc. cit., page 166).
 
 Il serait plus exact de dire que tous les termes réels ont été remplacés par des termes fictifs.
 
@@ -1505,7 +1501,7 @@ peuvent s'adapter aux formules; mais la question est
 d'ordre philosophique plutôt que d'ordre mathématique
 l'hypothèse qui offre le plus d'homogénéité avec le mécanisme expérimental, est celle qui satisfait le mieux
 les aspirations de la science. (3)
-Le but de la séience expérimentale est donc de
+Le but de la science expérimentale est donc de
 à (r) Je me permets de revenir à ce que j'ai dit déjà sur ce point
 dans la Revue de Métaphysique et de Morale, numéro de novembre
 1903, page 720. Les anciens imaginaient dans le ciel des sphères
@@ -1544,7 +1540,7 @@ de plus en plus marquée, à demander la solution de
 chaque question à des procédés particuliers qui,le plus
 souvent, ‘diffèrent complètement des procédés de la
 nature... Il n'y a guère que les rêveurs qui cherchent
-‘encore, de temps à autre, à imiter les procédés natu
+‘encore, de temps à autre, à imiter les procédés naturels. » (2) (1) Reuleaux, Loc. cit., pages 553-554. (2) Reuleaux donne quelques exemples remarquables: « Pendant
 longtemps les efforts faits en vue de la création de la machine à
 coudre sont restés infructueux, parce qu'on s'obstinait à reproduire la couture à la main; mais à partir du jour où l'on se fut
 
@@ -1560,8 +1556,7 @@ qu: entre la science et la nature.
 Au fur et à mesure que nous imaginons de nouvelles
 dispositions expérimentales, nous découvrons des phénomènes insoupçonnés jusque-là; nous nous apercevons
 que certaines lois n'ont pas la généralité qu'on leur
-accordait et nous sommes amenés à fabriquer de noyJR A....
-velles hypothèses qui maintiennent la science en harmonie avec une expérience de plus en plus étendue.
+accordait et nous sommes amenés à fabriquer de nouvelles hypothèses qui maintiennent la science en harmonie avec une expérience de plus en plus étendue.
 Nous avons vu que M. Poincaré a signalé limportance
 de cette adaptation continuellement perfectionnée de la
 science aux faits.
@@ -1599,7 +1594,7 @@ encore trouvé que très peu de choses et que nous aurions
 la possibilité de réaliser beaucoup de combinaisons
 imprévues. « Plus une méthode est nouvelle et féconde,
 dit Joseph Bertrand, (2) plus elle étend le champ de
-l'inconnu. » Depuis que nous possédans une mécanique
+l'inconnu. » Depuis que nous possédons une mécanique
 si prodigieusement riche en comparaison de la méca-
 A Ce sont là deux conclusions très singulières que les fondateurs de la thermodynamique tirèrent de leurs doctrines: non'
 seulement ils traitèrent le monde comme limité, mais encore ils
@@ -1668,8 +1663,7 @@ avoir, à première vue, aucune analogie avec elle. La
 loi anciennement observée peut dépendre moins de la
 particularité de l'ancienne expérimentation que des propriétés générales de la famille; il est donc possible
 (1) Et réciproquement des lois fort dissemblables ont pu être
-regardées comme vérifiées par une même série d'expériences. nat
-(2) C'est ce qui résulte des analyses faites par Reuleaux; quel-
+regardées comme vérifiées par une même série d'expériences. (2) C'est ce qui résulte des analyses faites par Reuleaux; quel-
 ; quelquefois des machines tout à fait étranges peuvent être ramenées
 à des types généraux qu'on n'aurait jamais soupçonné leur être
 apparentés. On en trouve un exemple des plus singuliers dans
@@ -1689,7 +1683,7 @@ qu'on appelle énergie dans chaque cas particulier. (1)
 Il se pourrait que nous fussions donc dupes d'une illusion de langage; mais il semble bien cependant que
 tous les mécanismes possibles de la mécanique rationnelle soient tenus de se subordonner à une loi qui
 empêche le mouvement de produire les effets indé-
-Les lois de l'énergie pourraient bien appartenir à la.°#i
+Les lois de l'énergie pourraient bien appartenir à la
 
 science et ne pas être des lois de la nature.
 
@@ -1716,9 +1710,7 @@ applique de la manière la plus arbitraire; quelquefois
 même les applications qu'on trouve dans les livres sont
 positivement absurdes. On obtient ainsi une image de
 la nature qu'il faut encore corriger, pour arriver à la
-réalité, au moyen de coefficients que les praticiens ee:
-Mur 11e
-‘ii manient d'une manière plus ou moins adroite. Il
+réalité, au moyen de coefficients que les praticiens manient d'une manière plus ou moins adroite. Il
 semble, au premier abord, qu'une manière de procéder
 
 [p. 66] si barbare ne devrait pas conduire à des résultats bien
@@ -1818,8 +1810,7 @@ oscillations n'était diminuée que dans une proportion
 prodigieusement faible; on peut donc comprendre: Ce
 ‘Vi que dans l'acoustique on n'ait pas à se préoccuper des
 résistances passives; mais il est clair que nous avons
-là un accident; cet accident a eu une très grande +1
-il ne portée, parce qu'il favorise la tendance qui conduisait à
+là un accident; cet accident a eu une très grande portée, parce qu'il favorise la tendance qui conduisait à
 identifier la nature avec la mécanique rationnelle.
 Les recherches faites à propos du deuxième principe
 de la thermodynamique ont jeté beaucoup de clarté sur
@@ -1861,8 +1852,7 @@ c'est parce qu'on a cru que la nier équivaudrait à
 admettre le mouvement perpétuel; mais M. Poincaré
 observe que (1) « l'impossibilité du mouvement perpétuel n'entraîne la conservation de l'énergie que pour les
 phénomènes
-à Les méthodes expérimentales permettent, dans un La
-Det, très grand nombre de cas, de rendre tout à fait négligeable l'influence des résistances passives et d'établir
+à Les méthodes expérimentales permettent, dans un très grand nombre de cas, de rendre tout à fait négligeable l'influence des résistances passives et d'établir
 ainsi des contacts plus ou moins parfaits entre la science,
 ; et la nature; ce sont ces contacts qui se traduisent par
 des lois qui font croire à la possibilité d'une identification permanente et universelle entre la science et la
@@ -1900,7 +1890,7 @@ sur une partie détruisit l'harmonie de l'ensemble et aboutit à une se
 à mouvement absolu.
 Ce sont les principes du déterminisme qui se trouvent,
 : surtout éclaircis par cette doctrine de la science; je”
-vais indiquer sommairement sous quels aspects ils sew
+vais indiquer sommairement sous quels aspects ils se
 présentent. On peut distinguer dans le déterminisme.
 NE trois axiomes :
 1° Si tous les phénomènes ne sont pas susceptibles
@@ -1963,7 +1953,7 @@ traduit dans les Saggi critica).
 1900 juillet Le système des mathématiques.
 1901 mai La valeur sociale de l'art (tirage à part
 chez Jacques, éditeur).
-1902 septembre La crise de la pensée catholique (rééon: dité chez Jacques, éditeur).
+1902 septembre La crise de la pensée catholique (réé- dité chez Jacques, éditeur).
 1903 novembre Sur divers aspects de la mécanique. il
 1 1905 novembre Les préoccupations métaphysiques des
 Comme annexe à cet article, nous reproduisons ciaprès le compte rendu que M. Sorel fit du livre de
@@ -2096,8 +2086,7 @@ parce que l'on a voulu réduire la science à des applications di:
 de peine à s'orienter aujourd'hui. Mais n'y at-il point
 quelque chose qui n'est ni la nature, ni le discours parfait,
 quelque chose qui est l'objet même de la science et l'organe
-de la recherche scientifique? Ce quelque chose est le méca- a ét:
-2 (1) Dans un article intitulé: Ancienne et Nouvelle Métaphysique.
+de la recherche scientifique? Ce quelque chose est le méca- (1) Dans un article intitulé: Ancienne et Nouvelle Métaphysique.
 
 (Ère nouvelle, mars, avril, mai, juin, 1894) [p. 81] nisme qui revêt trois formes: dans les arts usuels, dans
 l'expérience de laboratoire, dans les hypothèses modernes.

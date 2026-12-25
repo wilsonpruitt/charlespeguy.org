@@ -55,7 +55,7 @@ gratuits ont aussi organisé des abonnements collectifs,
 c'est-à-dire payés-par plusieurs personnes qui s'arrangent entre elles. Autant les groupes sont odieux quand
 ils sont des rendez-vous de bafouillage, d'envie et
 d'autorité, autant ils sont précieux quand ils sont des
-{oyers de travail, de lecture, de liberté.
+foyers de travail, de lecture, de liberté.
 
 [p. 3] Nous avons pu reconstituer avec nos retours quelques
 premières séries complètes. Nous les vendons au prix
@@ -170,7 +170,7 @@ Nous servons des abonnements ordinaires
 à vingt francs
 et des abonnements de propagande
 à huit francs.
-Il voa sans dire qu'il n'y a pas une seule différence
+Il va sans dire qu'il n'y a pas une seule différence
 de service entre ces deux abonnements. Nous voulons
 seulement que nos cahiers soient accessibles à tout le
 monde également.

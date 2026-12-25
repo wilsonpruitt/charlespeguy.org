@@ -268,7 +268,7 @@ chemise entr'ouvert laissait voir son encolure terrible
 et sa poitrine velue, ruisselante de sueur. Il portait aux
 oreilles des boucles d'or, et sa barbe sale, toute grise
 de poussière, retombait comme une broussaille sur sa
-blouse, dont le devant, enduit de crasse, avait une rigidité de carton. On le craignait, mais on ne le respectait pas, bien qu'il fût riche, car c'était un soiflard
+blouse, dont le devant, enduit de crasse, avait une rigidité de carton. On le craignait, mais on ne le respectait pas, bien qu'il fût riche, car c'était un soiffard
 sans pareil, et comme il se soûlait avec ses domestiques, quand il avait bu il ne savait pas tenir son
 
 rang, si bien que ses gens le relevaient des fumiers où
@@ -348,8 +348,6 @@ aiguë, affolante, que les paysans ont de la justice,
 battait en retraite, se faisait humble, résigné et coi,
 attendant le bon plaisir du maître et souverain de la
 commune.
-
-le livre de la hore
 
 [p. 20] — C'est dit, Coliche, et que ça ne traîne pas. Je vais
 faire enlever votre fumier d'office.
@@ -601,7 +599,7 @@ mouvements rapides de ses doigts gourds.….
 
 Jean des Brebis l'avait abordée doucement:
 
-— Madame Rosalie, ça serait-y un effet de vot'hbonté
+— Madame Rosalie, ça serait-y un effet de vot'bonté
 de nous donner à souper et pis à coucher? Nous sommes
 venus pour la fête.
 
@@ -2624,7 +2622,7 @@ Alors le maire ricana:
 vous, y a encore trois lieues à faire. C'est dans le pays
 de cherche-midi à quatorze heures!
 
-Le garde-champètre souligna d'un gros rire, goguenard et complaisant, cette bordée de plaisanteries.
+Le garde-champêtre souligna d'un gros rire, goguenard et complaisant, cette bordée de plaisanteries.
 
 Le maire coupa court:
 
@@ -3132,8 +3130,8 @@ infiniment triste. Il pensait à des choses vagues et
 douces qu'il ne savait pas dire à cette femme qui était
 sa mère, et qui, refoulées et contenues en lui, l'agitaient et l'oppressaient de toute leur émouvante profondeur.
 Cela dura longtemps, cette recherche angoissante!
-La flamme de l'âtre, qui menaçait de s'éteindre, se ral_ lumaït parfois et jetait sur le visage de l'homme une
-grande clarté rougeûtre, vacillante, qui faisait danser
+La flamme de l'âtre, qui menaçait de s'éteindre, se rallumait parfois et jetait sur le visage de l'homme une
+grande clarté rougeâtre, vacillante, qui faisait danser
 ses traits immobiles.
 
 Il n'y avait pas de doute: c'était bien son enfant. Ce
@@ -3806,7 +3804,7 @@ soirs-là, il s'asseyait sur un escabeau de bois, tout
 contre la fenêtre, d'où tombait un reste de jour pâle,
 une lumière indécise et frissonnante, et j'aimais entendre
 le choc mat du marteau martelant le cuir, le bruit aigu
-et léger duligneul, qu'il cirait dans ses mains poisseuses.
+et léger du ligneul, qu'il cirait dans ses mains poisseuses.
 11 me semblait que ces bruits familiers, que ces bruits
 de travail me réconfortaient au milieu de l'immense
 détresse et de l'abandon où tout mon être affalé sombrait, et qu'ils éveillaient en moi des choses paisibles,
@@ -4066,7 +4064,7 @@ comme pour mettre autour de son sommeil un ronronnement berceur de paroles amica
 cette fois. Sacré Bouif, en v'là un rigolo qui se relevait
 la nuit, pour faire l'exercice comme les bobosses. Ça
 serait pas à faire qu'un homme de la classe se mette à
-tourner d'lœil. Dis donc, hé, vieux, y a besef qu'on est
+tourner d'l'œil. Dis donc, hé, vieux, y a besef qu'on est
 d'la classe!
 
 Et s'approchant du malade, il lui cria dans la face
@@ -4100,7 +4098,7 @@ disant des choses vagues, des encouragements que
 l'autre n'entendait pas.
 
 — Demain, l'pays, tu t'feras porter malade. Le major
-tenverra à l'infirmerie-hôpital. Là, tu tla couleras
+tenverra à l'infirmerie-hôpital. Là, tu t'la couleras
 douce, et tu t'les rouleras auprès du fourneau. T'auras
 pu rien à faire, qu'à boire la tisane de la sœur Célestine et à suçoter des blancs de poulet. Et puis tu C''appuieras une bonne convalescence de deux mois, et
 t'iras au pays téter un'goutte. Non, vrai, ce que
@@ -4682,7 +4680,7 @@ faufilés par la porte de la masure entr'ouverte, d'où
 sortaient des bruits de vaisselle remuée. Ils étaient bien
 six ou sept, tous pareils, ayant des cheveux couleur
 filasse, trainaillant leurs sabots sur le gravier des
-allées étroites, bordées de tuiles cassées et de touftes
+allées étroites, bordées de tuiles cassées et de touffes
 de buis rare et roussi par les gelées d'hiver. Ils se battaient et se chamaillaient avec des pleurs, des grognements et des éclats de rire. L'un d'eux s'étant buté à
 un caillou, s'affala tout de son long, entraînant toute la
 bande qui s'était agrippée à lui et les rires recommencèrent. Les plus petits vinrent s'accrocher à la culotte
@@ -5128,7 +5126,7 @@ joyeusement. Ses vêtements trempés laissaient derrière
 lui un ruissellement d'eau boueuse, qui faisait de
 grandes flaques dans la poussière de la route. Le père
 Hantz, jovial, lui détachait à chaque pas une large
-bourrade dans le dos, à lui casser les reins, et lui répétait: « Ah! mon caïillard. Che te tiens. » On l'enferma
+bourrade dans le dos, à lui casser les reins, et lui répétait: « Ah! mon caillard. Che te tiens. » On l'enferma
 dans un petit réduit situé derrière la maison du barragiste. On y remisait d'ordinaire des gaffes, des crocs,
 des engins de batellerie. Tremblant de tous ses membres, le Trompion songeait à des choses tristes, aux
 gens de police inexorables, à l'amende qu'il faudrait
@@ -5293,7 +5291,7 @@ restait sur la peau de chamois:
 Il se dirigea vers le lit du brigadier, et empoignant la
 couverture, il la tira à lui vigoureusement:
 
-- loutu, tout ça. Ces gens sont sales.
+— Quatre jours, brigadier Anstell, quatre jours! Mal foutu, tout ça. Ces gens sont sales.
 — L'autre se retournait, ramenait à son menton la
 
 [p. 184] couverture et tout endormi, se débattait sous la voix

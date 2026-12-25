@@ -53,8 +53,7 @@ série; nous l'envoyons contre un mandat de cinq francs
 à toute personne qui nous en fait la demande. “ee
 
 aux Cahiers de la Quinzaine
-Pierre Hamr. — dix contes écrits dans le Nord: pre de
-ES un brave homme;
+Pierre Hamr. — dix contes écrits dans le Nord: un brave homme;
 - une bonne âme;
 Buvons la bière du Nord! une ville riche;
 la plus grande canaille de la terre;
@@ -171,7 +170,7 @@ Un autre, penché sur leur trou, en tirait les paniers
 pleins. Ils avaient de l'ouvrage. Outre sa pêche, le
 bateau rapportait les filets pleins du « Bon Vent », un
 Boulonnais perdu dans la mer du Nord avec onze
-hommes et deux mousses. Par gros temps, ses Croyes »
+hommes et deux mousses. Par gros temps, ses « royes »
 avaient endigué un banc de harengs, haut comme une
 maison. Le bateau pencha sur son filet trop lourd.
 Le patron hésitait à le couper. La bourrasque n'hésita
@@ -201,7 +200,7 @@ Se hommes, enjambant les bateaux à quai, nouaient;
 l'amarre. Le cabestan à vapeur la tendit raide et hala
 ferme. Les barques voisines larguaient, sans prière,
 pour céder à la coque de fer.
-Que lle poussait implacablement, malgré la mauvaise
+Elle poussait implacablement, malgré la mauvaise
 humeur de la marine à voile:
 « Pétrolier! Pourri! Il n'y en a que pour eux! » FEES
 _. Quand le progrès du gros bateau eut fait du jour,
@@ -257,7 +256,7 @@ la corde, comme du fond d'un puits, les paniers pleins.
 [p. 23] Sur les planchers gluants, les matelots marchaient à
 pleines bottes parmi le poisson mêlé de glace souillée.
 Les mousses abrités par un tablier de toile raidi en
-rbotant dans la marchandise.
+cuirasse, s'enduisaient d'écailles jusqu'aux yeux en barbotant dans la marchandise.
 Ils triaient, à la volée, les espèces par tas: les
 __soles mi-parties, collées par deux, blanc sur blanc; les
 luxueux turbots d'une largeur d'éventail; les raies visqueuses aux piqûres sournoises; les barbues en fer de
@@ -331,7 +330,7 @@ mauvaise humeur des hommes les met en fuite. Elles
 recom menu à côté. De petits bonshommes, plus
 “vifs, raflent le butin sous le vent de leurs doigts. Le
 n'ont comme outil qu'un bout de ficelle, pour
-enfiler, par les ouies, le chapelet des poissons rapinés.
+enfiler, par les ouïes, le chapelet des poissons rapinés.
 Les matelots crient sur les femmes qui essaient de;
 voler, les femmes crient sur les petits chenapans qui y
 réussissent, et les petits chenapans qui ne disent;
@@ -381,7 +380,7 @@ l'homme surgissait à mi-corps. Dans sa figure soufflée;
 
 [p. 27] de saut-du-lit, sa moustache, jaunie par le tabac, pleuvait sur sa bouche.
 Ses vêtements sans prestance sanglaient en saucisse à
-Le buste rembourré de gilets. Leurs boutonnières, écarje ées, se cramponnaient, de toutes leurs forces, aux
+Le buste rembourré de gilets. Leurs boutonnières, écartelées, se cramponnaient, de toutes leurs forces, aux
 boutons décousus par ce surmenage.
 Un porte-plume mâché, placé sous son képi, écussonné du cygne municipal, lui égouttait sur l'épaule.
 Le beffroi ayant tinté la rentrée du « surmulet », il
@@ -426,7 +425,7 @@ Le vent, montant avec la marée, éclaircissait la
 brume. De l'autre côté du port, apparu plus vaste dans
 la clarté grandissante, balançait le pont blanc de là :
 malle anglaise accostée au quai Chanzy. Les buissons
-touflus des mâtures de la flotte atterrie dépassaient le
+touffus des mâtures de la flotte atterrie dépassaient le
 
 quai. Les hommes de terre halaient avec moins de
 
@@ -479,7 +478,7 @@ les grandes anguilles aux yeux frais répandues autour
 de ses souliers. La réduction en faïence de ce petit homme aurait fait un confortable pot à tabac: des
 jambes très courtes sur des pieds très larges, beaucoup
 _de ventre, peu de cou; le menton, touchant la poitrine,
-galait la srosse tête rouge.
+calait la grosse tête rouge.
 La casquette armoriée du cygne surmontait ce tas
 
 la peine des hommes
@@ -540,8 +539,7 @@ sur les queues, elles sortaient du tas une grande vilaine
 bête, lourde à soulever des genoux, le museau traînant.
 Les petits, envoyés à tour de bras, tombaient avec
 un bruit de seau d'eau sur la fange du sol, où coulait
-le sang de leurs ouiïes.
-Engros, le chien de mer vaut de cinq à huit sous le:
+le sang de leurs ouïes. En gros, le chien de mer vaut de cinq à huit sous le:
 . kilo, poids au jugé. La première vente de onze grosses
 pièces atteignit vingt-et-un francs.;
 
@@ -555,7 +553,7 @@ lèvres, ce qui les révélait capables d'acheter cher
 par dépit.
 Une petite bonne heurta du panier Marie Legagneux
 qui lui dit des insolences. Impatientée de voir sa ser
-; vante en arrêt, sa maîtresse la tançca ne pas savoir
+; vante en arrêt, sa maîtresse la tança de ne pas savoir
 traverser un marché sans se prendre de bec avec des
 — « Mais, Madame ! »
 Cette jolie personne, aux traits un peu grossis,
@@ -591,8 +589,8 @@ la vieille anglaise:
 … « Mais tenez, ma mère, vous ne trouverez pas mieux. »
 Elle lui promenait sous les lunettes sa plus vieille
 marchandise. La petite intervint, voyant clair, et elle débattit en un français timide, sifflé plutôt que parlé.,
-ni Elles partirent avec six merlans raides, l'œil clairet
-; ouie rouge, pris la nuit à l'hameçon par une barquette
+ni Elles partirent avec six merlans raides, l'œil clair
+et l'ouïe rouge, pris la nuit à l'hameçon par une barquette
 du Portel.
 Le poisson amené à la ligne, se débat dans l'eau où
 rien _ne le heurte, meurt vite et intact. Dans le chalut,
@@ -601,7 +599,7 @@ molle.
 Un grand monsieur à petite casquette, droit comme
 un pieu de la jetée où il venait d'accomplir son « airing »
 matinal, aborda sans sourire la maigre dame à lunettes
-_et l'agile petite aux joues roses.:
+et l'agile petite aux joues roses.:
 s'en allèrent tous trois, de leur pas d'homme,
 derrière la fumée de la pipe paternelle, ouvrant la
 En les étals des marchandes inclinés vers le publie, Aus
@@ -666,14 +664,14 @@ rues montantes de Saint-Pierre, le lent troupeau des
 files en jupe rousse.
 Vers Outreau, au-dessus des usines à ciment, le travail des cheminées à fumées blanches et des cheminées
 à fumées noires, illustrait l'espace de dessins imprévus.
-…—. L'horizon ouvert par le cours de la Liane s'approfon-
+…—. L'horizon ouvert par le cours de la Liane s'approfondissait.
 L'ascension des bateaux sur l'eau montante variait
 l'aspect du port. Quittant la vase du fond, la flotte
 tirait sur ses amarres et dépassait de toute la coque le
 bord du quai.
 Les barques où il restait du poisson le descendaient
 à terre comme d'un premier étage. Girouettes au ciel,
-… cllesnageaient, heureuses, la quille libre sur plus de fond.
+elles nageaient, heureuses, la quille libre sur plus de fond.
 Leur balancement dans l'eau inquiète révélait le gros
 ‘où emps au large, et le vent du Nord-Est commençant de
 
@@ -705,9 +703,7 @@ Le charbon encrassait sa peau, ses habits. Elle était
 
 borgne. De sorte que sur cet être, trempé par un magicien féroce dans un bain de ténèbres indélébiles, les
 
-seules choses claires étaient un tout petit œil qui lou-
-
-Le chaïit et des écailles fraîches de poisson volé pailletant
+seules choses claires étaient un tout petit œil qui louchait et des écailles fraîches de poisson volé pailletant
 
 les haillons.
 
@@ -769,7 +765,7 @@ de beurre, de chocolat, de café et, sous ce régal, le
 
 corps d'hommes toujours mouillés au dehors.
 
-« Paré? » demandait le patron J. Lamblin, du chalu-
+« Paré? » demandait le patron J. Lamblin, du chalutier
 
 Sainte Rose 2.908, onze hommes et deux mousses. -
 
@@ -856,7 +852,7 @@ large. Ses mâts craquant sous la folie de la toile ivre
 de brise, elle fila dans le travers des lames, la proue
 saluée par leurs bonds d'écume.
 Du vent et de la vague : du temps de marin.
-mereux au Portel, l'eau assaillant la côte, savonnait, « à
+De Wimereux au Portel, l'eau assaillant la côte, savonnait, « à
 de sa perpétuelle mousse blanche, les murs de falaise
 et les plages de sables.
 Les plus robustes lames gravissaient le parapet du
@@ -912,7 +908,7 @@ ma sons pauvres et tenait au linge des femmes. La ville
 
 entière, jusque dans ses dessous, puait son métier: le
 
-É bes matelotes gagnaient les portes à enseignes:
+poisson. Les matelotes gagnaient les portes à enseignes:
 EXPÉDITION. EXPORTATION »
 et résumaient leur besogne, bras retroussés, devant de
 de tas de poissons et des baquets d'eau. Du couteau
@@ -961,15 +957,14 @@ contre le Monopole et hurla ses injures habituelles: À
 Faut nous la payer! »
 
 [p. 45] - courait, remuant en nageoires ses oreilles minces.
-Son souflle court donnait à ses prunelles des ahurisse_ ments d'asphyxié.
+Son souflle court donnait à ses prunelles des ahurissements d'asphyxié.
 Il arrivait les bras flottants, le nez haut, comme tiré
 ‘un hameçon, puis frétillait, à bout d'haleine. On eût
 dit qu'on venait de le pêcher.
 Cette excitation ne modifiait rien; elle passait inaperçue dans le tumulte du roulement des brouettes.
 Cependant, Narcisse Belleau disait vrai: pas assez de
 place. Un seul quai où, dans les jours laissés entre les
-tampons des wagons, les voitures de mareyeurs accostaient à reculons, roue sur roue.: xPET
-frubes chevaux, alignés de front, se flattaient des
+tampons des wagons, les voitures de mareyeurs accostaient à reculons, roue sur roue. Les chevaux, alignés de front, se flattaient des
 naseaux, et leur patience heureuse rehaussait le malheur
 des hommes frénétiques derrière eux.
 Enfin placé, Narcisse Belleau travaillant de la langue, des bras et des oreilles, s'empara de deux
@@ -1020,8 +1015,8 @@ par an, deux faux-cols par jour, un foulard la nuit,
 usait le bouton de déclanchement et stimulait son collègue du Triage:
 
 —…._ « Vient-il ce ravitaillement? »
-Il dut recevoir une réponse désespérante, car il se retourna, vif comme un homme qui se brûle et faillit se?
-orter du nez avec le chef entré en courant:
+Il dut recevoir une réponse désespérante, car il se retourna, vif comme un homme qui se brûle et faillit se
+heurter du nez avec le chef entré en courant:
 
 ME « Enfin, Monsieur Barbès, que se passe-t-il? »
 
@@ -1047,7 +1042,7 @@ point content, sais !
 
 [p. 48] — T'as ben raison, Georges, ils nous feront point
 
-cracher dans bistouille! RÉSESRS
+cracher dans not' bistouille! — ........ »
 
 Le voyant téléphoner, le sous-ch'ef s'enquit:
 « C'est le ravitaillement?
@@ -1063,7 +1058,7 @@ Arras à partir, puis Saint-Omer; les machines pour le
 
 port et ça va être l'heure des rapides, C'est toujours le
 même mastic. 3°
-Comme le sous-chef fermait la porte vitrée pourne
+Comme le sous-chef fermait la porte vitrée pour ne
 
 plus l'entendre, il conclut: Le
 
@@ -1225,7 +1220,7 @@ a vec le bateau de Londres. Derrière un pilote balançant
 
 un feu rouge au pas accéléré, les grandes locomotives
 Compound tiraient doucement, sur les voies du port,
-wagons à boggies inondés de lumière élec- À PS.
+wagons à boggies inondés de lumière électrique.
 Des gens bien assis prenaient leurs aises.
 Le Boulogne-Ville. Deux minutes d'arrêt. Direction
 d'Amiens, Laon, Reims et Bâle. En voiture! »
@@ -1355,7 +1350,7 @@ frais. Leurs poitrines se gonflaient d'aise et ils respiraient goulûment: comme
 Toutes les dix minutes, l'habile coup de pelle de:
 pile éparpillait le poussier humide. Son poids,
 savamment distribué, ne ralentissait pas la flamme.
-Elle Vengouffrait aussitôt: le charbon noir disparu dans
+Elle l'engouffrait aussitôt: le charbon noir disparu dans
 le travail rouge du feu infatigable. Pour le nourrir et
 maintenir, sur tout le parcours, les quinze degrés de
 pression normale, la pelle du chauffeur devait remuer
@@ -1363,8 +1358,8 @@ quatre mille kilos de combustible.
 Le vent de mer emplit l'espace de nuages. Les
 ténèbres se tassèrent entre la terre et le ciel rappro_chés. Le train gardait, dans cette encre, sa vigoureuse
 vitesse. Mais un peu de lune suivit de nouveau le fil du
-rail poli. Des marais luirent dans la plaine d'Abbeaiguille du manomètre Bourdon marqua cent vingt
-omètres à l'heure. Les bielles se mouvaient avec la
+rail poli. Des marais luirent dans la plaine d'Abbeville. L'aiguille du manomètre Bourdon marqua cent vingt
+kilomètres à l'heure. Les bielles se mouvaient avec la
 rapidité des ailes d'une mouche. Dans la bouteille à
 moitié vide, le restant de bière moussait jusqu'au bouchon. Le quart de zinc faisait, sur le couvercle sonore
 du coffre, une musique en « furioso ».
@@ -1427,7 +1422,7 @@ Pendant ce temps, le trafic de marché roulait sur le
 boulevard de Strasbourg. Au long des rails déserts de
 « Montrouge-Gare de l'Est » revenaient les carrioles
 des maraîchers de Saint-Ouen dont le cheval, tranquille
-nrous les rênes molles, suivait la route par habitude.:
+sous les rênes molles, suivait la route par habitude.:
 —. Il allait être quatre heures du matin. Au carrefour
 des grands boulevards filèrent trois fiacres en cortège.
 Derrière leurs glaces l'ombre entourait des plastrons
@@ -1437,9 +1432,7 @@ Le geste cadencé des balayeuses au nez rouge tenait
 tout le trottoir désert, leur bouleau attaquant l'ordure
 en un cercle pur tracé du pied des boutiques au ruisseau courant.
 Un violoniste, retiré en escargot sous le mince col de
-sa jaquette, marchait si rapetissé que ses genoux caressaient son menton. Il changea son étui de bras afnde
-
-la peine des hommes
+sa jaquette, marchait si rapetissé que ses genoux caressaient son menton. Il changea son étui de bras afin de
 [p. 60] secourir un bout de cigare poursuivi par les grands
 balais.
 Dans la distance, les sergents de ville passaient
@@ -1471,7 +1464,7 @@ feuilles.
 ALES MARÉE FRAICHE Lee LEE ;
 
 [p. 61] Les ivrognes, que la maison publique avait expulsés
-pour sauvegarder sa réputation, arrivaient par la rue pes
+pour sauvegarder sa réputation, arrivaient par la rue Rambuteau:
 « Meunier! Meunier! Tu es...! »
 La renifleuse les suivait. Ils faisaient d'elle tout ce
 qu'ils voulaient, sous promesse d'une soupe au fromag e. Un homme à chaque bras lui maniait les seins.
@@ -1485,9 +1478,9 @@ nait la fille moins que les autres mais la regardait plus.
 Elle mangeait ses pommes frites, aussi peu surprise
 de la caresse des hommes que d'une chose inévitable
 comme le vent. Ils lui proposèrent de boire chez un
-“marchand de vins de la rue Pirouette, du côté du ruisles, voyageant incognito.
+“marchand de vins de la rue Pirouette, du côté du ruisseau où la police a ramassé S. A. R. le Prince de Galles, voyageant incognito.
 La vente commençait. Le trafic des légumes occupait
-la chaussée, par tas, en hottes et en sacs fichés de pla-
+la chaussée, par tas, en hottes et en sacs fichés de plaquettes émaillées:
 « PRUD'HOMME, cultivateur à
 La verdure entourait le pavillon de marée qui n'utilise pas ses trottoirs pour exposer sa marchandise. Des
 
@@ -1638,14 +1631,12 @@ ventres heureux parmi les têtes rouges que le plein air
 et les demi-setiers font aux gens des Halles.;
 Des plongeurs de restaurant, en veste bleue, le torchon noué au cou en La Vallière, processionnaient du
 marché à leur fourgon.
-Devant l'étal de madame veuve Maintenant, mar- me
-siers de Saint-Philippe-du-Roule
+Devant l'étal de madame veuve Maintenant, marchande au détail, musaient, manne au pied, deux pâtissiers de Saint-Philippe-du-Roule
 recommandé pour ses timbales de filets de soles. Les
 apprentis concurrents se témoignaient du dédain, chaque
 maison étant la première de Paris.
 Les deux « Paton » passaient le temps à mettre
-en rage un « Truquelin, Avenue des Ternes » sta NE
-tionné en face le banc de madame Foulon. La rivalité
+en rage un « Truquelin, Avenue des Ternes » stationné en face le banc de madame Foulon. La rivalité
 des pâtisseries voisines excitait les apprentis à se battre.
 « Eh ben! mon vieux, ça va chez toi? On fait toujours
 des turbans de filets de soles avec des escalopes de
@@ -1721,8 +1712,7 @@ en craquant comme des meubles de spirite.
 A TGESS Puis il s'en alla par des rues où le personnel inoccupé des hôtels: cuisiniers aux figures jaunes et
 garçons de salle aux figures bleues, piétinaient, dos
 au mur, sous les enseignes connues des bureaux de
-placement. Louchant de rancune, ils descendaient du À
-oir mince pour faire place au grand patron. Des
+placement. Louchant de rancune, ils descendaient du trottoir mince pour faire place au grand patron. Des
 timides le saluèrent; les farouches durent imiter.
 Un vieux cuisinier malheureux le qualifia de noms
 _infâmes, redit les vilaines histoires sur l'origine de sa
@@ -1781,8 +1771,7 @@ Sa coiffure le proclamait chef. Seul, il la portait en
 galette; le personnel subalterne étriquait ses toques en
 moule à charlotte. Les traditions corporatives se maintenaient ici tenacement: l'ouvrier principal coiffait le. 2703
 plus gros bonnet. D'accord en tout avec l'esprit des.
-ancêtres, M. Nivois gueulait abondamment et se saou
-à, lait à profusion.
+ancêtres, M. Nivois gueulait abondamment et se saoulait à profusion.
 Venant de vomir son vin dans un coin de la plonge,
 il en ressortait la bouche pleine de cris, impatient de “4
 eu montrer, pour le salut de son autorité, que sa déchéance
@@ -1797,8 +1786,7 @@ Le saucier, pressé par les commandes, poussait son
 cri de guerre:
 es « Des filets de soles! »
 Le gascon lui apporta, au trot, les suprêmes des
-poissons pris par la « Marie-Rose ». Un aide les mit DEA
-_pocher au court-bouillon. Ce jeune homme mal payé
+poissons pris par la « Marie-Rose ». Un aide les mit pocher au court-bouillon. Ce jeune homme mal payé
 préparait, pour la célébrité, des bancs de soles Ouvrard.
 Son livre de recettes la fixait ainsi: RER
 « Marquer un blanc mouillé avec le bouillon des arêtes de soles; passez; liez; beurrez fortement; finir
@@ -1812,8 +1800,7 @@ gros saucier à voix de fifre recommençait son appel: à
 « Des filets de soles!
 - Et le petit rôtisseur grondait, du fond de sa méridionale poitrine:
 « Nous enverrons trois perdreaux, trois! »
-Les aides garde-manger accouraient parmi les bous-:
-culac es et les apostrophes. Ce métier a la violence d'une? À
+Les aides garde-manger accouraient parmi les bousculades et les apostrophes. Ce métier a la violence d'une? À
 
 : la peine des hommes ÉSR
 [p. 74] Par dessus le pupitre passe-plats, limitant le chantier
@@ -1889,7 +1876,7 @@ Le jeune homme à barbe blonde, objet de cette courtoisie, répondit que sa fami
 : Fils de M. Antoine Hardet, grand fabricant de sardines à l'huile, en relation avec M. Ouvrard par la
 filière des syndicats de la Nourriture Parisienne, il. à
 suivait à Paris les cours de l'École des Hautes Études
-Commerciales et dînait ce soir en compagnie de madepar les anciennes camarades, à cause de sa hauteur,
+Commerciales et dînait ce soir en compagnie de mademoiselle Rose Chamoine, surnommée Chameau rose par les anciennes camarades, à cause de sa hauteur,
 depuis qu'elle s'était découvert la bosse de la noblesse,
 
 pour se titulariser: Rose de Chamoin.
@@ -2053,8 +2040,7 @@ des cahiers et de cette Union reçoive, par l'administration de cette publicatio
 et aussi importante sanction.
 
 On nous demande souvent de quoi se compose
-officiellement une collection complète des ee,
-— À la date du premier novembre 1908, une
+officiellement une collection complète des cahiers. A la date du premier novembre 1908, une
 collection complète des cahiers se compose
 officiellement de: A.
 — une collection complète de nos éditions

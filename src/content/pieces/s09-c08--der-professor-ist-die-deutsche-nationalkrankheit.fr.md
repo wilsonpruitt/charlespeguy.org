@@ -19,15 +19,15 @@ DANIEL HALÉvy. — Histoire de quatre ans,
 ; — Henri Michel.— Notes sur la Hollande et sur
 l'intimité. — Henri Lebeau, Jérôme et Jean Tharaud.—
 Romain Rolland. — Jean-Christophe. — CRT
-— RomaIN RoLLAND. — Jean-Ghristophe.
+— RomaIN RoLLAND. — Jean-Christophe.
 la seule édition complète. — II. — le matin.........
-— M. M, Mangasarian. — Le monde sans Dieu 2 » Sail
+— M. M, Mangasarian. — Le monde sans Dieu 2 » V-12.
 — petites garnisonS.....
 — GABRIEL TRARIEUX. — Hypatie............. —
-Émrze Mosezcy. — Jean des Brebis ou le
+Émile Moselly. — Jean des Brebis ou le
 — le congrès de Dresde, — édition GASTON.
 RAPHAËL. —
-Lours MéÉnaRD ». — Prologue d'une Révo- TEA
+Louis Ménard. — Prologue d'une Révolution
 Voir à l'intérieur en fin de ce cahier les conditions
 et le prix de l'abonnement.
 Nous mettons le présent cahier dans le commerce;
@@ -105,11 +105,10 @@ d'éducation et criait casse-cou à tous ceux qui voulaient
 bien l'entendre. Il répétait sans cesse son leitmotiv: « Le
 professeur est la maladie nationale de l'Allemagne...
 L'éducation actuelle de la jeunesse allemande est une
-sorte de nouveau massacre des innocents de Beth-,
-_Ges avertissements furent entendus. Depuis l'apparition du livre les critiques adressées à l'école allemande
+sorte de nouveau massacre des innocents de Bethléem. » (1) Ces avertissements furent entendus. Depuis l'apparition du livre les critiques adressées à l'école allemande
 se multiplièrent. A vrai dire on en avait toujours fait.
 Car du jour où un esclave instruit, ou bien un professeur, fut chargé de l'éducation d'un enfant, l'enfant et
-(1) Rembrandt ais Ersieher, page 94. L'ouvrage parut en 1890 sans
+(1) Rembrandt als Erzieher, page 94. L'ouvrage parut en 1890 sans
 .. nom d'auteur. On apprit depuis qu'il avait été écrit par M. Julius
 
 [p. 16] ses parents se plaignirent de l'éducateur. L'Allemagne
@@ -150,7 +149,7 @@ artistique? Eh bien! enseignez l'art à l'école. — Mais
 l'école ne peut déjà plus suffire à sa besogne. — Pourquoi pas? Il y a encore beaucoup de place dans les. programmes.-—A quoi bon inscrire dans les programmes
 3 des matières qu'on ne pourra pas étudier? — Que le
 diable emporte les professeurs! » Et plus loin: « Un
-économiste a calculé que trop de champignons pourris_ sent dans les bois. Eh! l'école. Des leçons sur les
+économiste a calculé que trop de champignons pourrissent dans les bois. Eh! l'école. Des leçons sur les
 champignons! Les arbres fruitiers pourraient produire:
 bien davantage: l'école! Des leçons sur les arbres
 fruitiers! Les élections sont mauvaises: des leçons sur
@@ -165,8 +164,7 @@ fort à des pantalonnades. On en trouverait sans peine
 une foule d'autres du même genre. Elles ne mériteraient
 a (1) Ceux qui s'occupent particulièrement des antiquités grecque
 et latine.
-“is (2) Arthur Bonus. Cité par Münch: Æltern, Lehrer und Schalen.
-6) L. Gurlitt: Der Deutsche und seine Schule. Page
+“is (2) Arthur Bonus. Cité par Münch: Eltern, Lehrer und Schulen. Pages 86 et 87. (3) L. Gurlitt: Der Deutsche und seine Schule. Page
 
 [p. 18] pas davantage une attention sérieuse. Mais les exagérations mises à part, un fait important reste acquis: les
 Allemands sont peu satisfaits de l'enseignement donné
@@ -266,7 +264,7 @@ représentent pas trois ou quatre heures de travail à
 
 [p. 23] effectuer pour faire les devoirs et apprendre les leçons.
 » qui implique une journée de travail de dix à douze heures. Est-il nécessaire d'insister sur les effets funestes;
-d'une telle journée sur la santé des enfants? Les médeciss allemands sont unanimes à s'en plaindre et rendent
+d'une telle journée sur la santé des enfants? Les médecins allemands sont unanimes à s'en plaindre et rendent
 l'école responsable pour une grande part des maladies;
 qu'ils soignent. Ils se lamentent en particulier sur la:
 myopie si fréquemment constatée à l'école, sur les
@@ -345,11 +343,11 @@ a bien appris tout ce que l'on a vu dans la dernière
 quinzaine? Aussi l'Extemporale est-il d'un usage fréquent et tout à fait recommandé. Malheureusement les
 abus ne font point défaut. N'a-t-on point trouvé même
 des professeurs allemands qui remplissaient par un
-Extemporale Yheure où la fatigue, la somnolence les
+Extemporale l'heure où la fatigue, la somnolence les
 gagnaient? D'autres prônent à tel point ces exercices,
 leur attribuent une telle valeur, les font miroiter à tel
 point que leurs élèves n'en peuvent plus détacher leurs
-yeux et sont envahis par une excitation incomparablement. plus vive que celle causée par nos composiN 2 Professor. —
+yeux et sont envahis par une excitation incomparablement. plus vive que celle causée par nos composi- —
 
 [p. 26] a tions si décriées. Et surtout comment corrige-t-on ces
 Extemporalien? Il semble dans de nombreux cas que
@@ -516,7 +514,7 @@ corriger. Ces excès ont disparu. Entièrement? Cela est
 moins que certain, au dire des intéressés eux-mêmes.
 « Il y a des villes où l'on multiplie les instructions, les
 circulaires de façon à étouffer toute initiative, à détruire
-(à) Seyfert: Schulpraxis. Page 12 et dans d'innombrables articles
+(1) Seyfert: Schulpraxis. Page 12 et dans d'innombrables articles
 de journaux ou revues.
 (2) L. Gurlitt: Der Deutsche und seine Schule, Page
 
@@ -552,7 +550,7 @@ importants, qu'on a jugé nécessaire de créer toujours
 que dans les décades précédentes un seul homme de
 valeur dirigeait effectivement l'enseignement secondaire
 dans une province, en était l'âme en même temps que
-jinle chéf, maintenant les tétrarques ou les hexarques
+le chef, maintenant les tétrarques ou les hexarques
 n'ont guère d'influence sur la vie du tout, d'autant plus
 qu'ils perdent une grande partie de leur temps à des
 occupations administratives d'ordre purement extérieur, » (1) S'attachant surtout aux détails, les supérieurs
@@ -568,9 +566,9 @@ en rencontrant chez les professeurs des sentiments
 analogues à ceux qu'éprouve un peuple sous la domination de l'étranger. Il n'en peut que résulter une soumission passive, ou bien le découragement d'une révolte!
 impuissante, Ces sentiments ne sont fertiles ni les uns
 ni les autres. L'œuvre de véritable éducation est une
-W. Münch: Zakunftspädagogik. Page 26. Il faudrait citer tout
+(1) W. Münch: Zukunftspädagogik. Page 26. Il faudrait citer tout
 le chapitre relatif à l'administration (pages 260-269). M. Münch est
-professeur de pédagogie à l'Université de Berlin et seflorce de
+professeur de pédagogie à l'Université de Berlin et s'efforce de
 déméler, parmi les critiques et les réformes utopiques proposées,
 quels sont les changements qui peuvent et doivent être apportés
 à l'école allemande.
@@ -638,9 +636,9 @@ main, pour apprivoiser l'enfant et le rendre vertueux,
 en temps de suicides d'enfants. » (1) Sans envisager
 d'aussi graves conséquences on en signale d'autres singulièrement fâcheuses. C'est porter une atteinte durable
 au naturel et à la gaieté que de faire vivre pendant des
-années les enfants dans la contrainte et la peur. Pourquoi donc en faire de tristes timides? S'ils se soumettent, on peut dire qu'ils ne retrouveront que diffcilement la volonté consciente et naïve qui les rendrait
+années les enfants dans la contrainte et la peur. Pourquoi donc en faire de tristes timides? S'ils se soumettent, on peut dire qu'ils ne retrouveront que difficilement la volonté consciente et naïve qui les rendrait
 des hommes. Pourquoi les briser ainsi? Si la soumission n'est qu'apparente ils en viennent à commettre des
-Schülerlügen, comme diseat les Allemands. Mensonges
+Schülerlügen, comme disent les Allemands. Mensonges
 d'élèves insignifiants au fond, mais peut-être pas sans
 influence à la longue. L'élève qui invente une excuse
 lorsqu'il veut échapper à la punition, ne gardera pas « nécessairement cette habitude. C'est trop cependant de:
@@ -682,7 +680,7 @@ conservé des formes de défense et de commandement
 qui révoltent ces jeunes gens qui ont déjà cessé d'être
 des enfants. Je crois qu'à cet égard aussi les Anglais et
 les Américains nous sont supérieurs. Sans doute nous
-nes en train de jeter bas de vieilles coutumes et
+sommes en train de jeter bas de vieilles coutumes et
 
 [p. 38] d'édifier de nouvelles mœurs maïs on trouve des
 restes, il se produit des rechutes, dont L'effet destructif
@@ -721,12 +719,12 @@ et suivantes.
 [p. 39] croissant et pèsent comme un lourd cauchemar sur toute
 notre éducation, L'État a peur de chasser l'Église de
 son dernier fief, l'école primaire, pour ne pas se
-b@uiller avec de puissants partis. Aussi l'Allemagne
+brouiller avec de puissants partis. Aussi l'Allemagne
 perd du terrain à l'Est et au Sud-Ouest au profit des
 sympathies pour la Pologne et la France. L'État est si
 aveugle qu'à la même heure il travaille pour et contre
 Allemagne, pour et contre l'Église, pour et. contre
-la véritable civilisation. Mais il est si doux de goubre vernerl.. » (1) à
+la véritable civilisation. Mais il est si doux de gouverner!... » (1) à
 PER les maîtres
 Lorsque les Allemands se prirent à réfléchir sur leurs
 campagnes victorieuses contre l'Autriche et la France,
@@ -742,7 +740,7 @@ la nécessité et la valeur de l'école et des maîtres, on les
 souffre plus qu'on ne les aime. « Maîtres et écoles sont
 aux yeux d'une grande partie de notre peuple un mal
 inévitable. Et la plus grande part des efforts qu'ils ré-
-Ne W. Rein: Xirche, Slaat und Sthule. Page
+Ne W. Rein: Kirche, Staat und Schule. Page 29.
 
 [p. 40] clament ou des notions qu'ils inculquent, les familles
 aussi bien que les élèves envisagent tout cela comme un
@@ -862,7 +860,7 @@ parce qu'ils ont été nommés à cet effet, parce que c'est
 leur profession, parce qu'ils sont payés pour cette
 : besogne et non pas parce que c'est leur vocation
 intime, leur devoir d'enseigner, parce qu'ils sont épris
-L. Gurlitt: Der Deutsche und seine Schale. Pages 137138.
+L. Gurlitt: Der Deutsche und seine Schule. Pages 137-138.
 
 [p. 44] de leur profession. Voilà ce qui pour ainsi dire, gèle les
 élèves, cette indifférence de professeur qui ne s'élève
@@ -881,8 +879,8 @@ application consciencieuse au directeur et à l'inspecteur, certains professeurs
 rouge. Tout devient matière à correction: l'écriture, la
 ponctuation, l'orthographe, le plan, les expressions, les
 transitions et que sais-je encore! » (2) Aussi l'Allemagne
-est, dit-on, le pays de la plus grande consommation:
-d'engre rouge. Une faute contre une règle de grammaire
+est, dit-on, le pays de la plus grande consommation
+d'encre rouge. Une faute contre une règle de grammaire
 peut coûter sa réputation à un bon élève. Il lui arrive
 d'être traité en minus habens pour avoir écrit faciebatur
 au lieu de fiebat. (3) Un directeur résumait naïvement
@@ -918,7 +916,7 @@ préparation minutieuse qu'on réclame, la correction
 scrupuleuse des devoirs doublent ou triplent ce chiffre,
 surtout si l'on songe qu'un même professeur est en
 général chargé de plusieurs enseignements. (1) Un seul
-exemple typique suffira: « Un professeur d'une _RealAPS _schule (école sans grec ni latin) devait faire vingt-trois
+exemple typique suffira: « Un professeur d'une Realschule (école sans grec ni latin) devait faire vingt-trois
 heures par semaine. L'année passée il était chargé
 d'enseigner l'allemand en 5°, 4° et 3°. La 5° comptait
 pendant le premier semestre 48 élèves et 49 pendant le
@@ -947,7 +945,7 @@ France à y accomplir des tâches fixées, tâches de
 nature scolaire bien souvent. L'enseignement y est vraiment supérieur et scientifique. Il ne s'agit pas, comme.
 le disait un jour l'historien Henri de Sybel: « de faire
 pénétrer dans la mémoire des étudiants sous une forme
-résumée le bagag= de connaissances qui peut leur être
+résumée le bagage de connaissances qui peut leur être
 nécessaire pour un examen, mais de leur faire connaître
 les méthodes de la science dont nous nous occupons, de'
 les mettre en état, sinon de devenir eux-mêmes de vrais
@@ -1029,7 +1027,7 @@ Ils sont tenus de faire certaines études de pédagogie,
 d'apprendre, en regardant faire d'autres, la manière de
 bien enseigner. Bien appliquées, ces mesures sont sages
 et utiles. Mais en va-t-il toujours ainsi?
-En 1900, une comédie de Max Dreyer, der ProbekanF didat (le stagiaire) montra, peut-être bien sous l'éclat
+En 1900, une comédie de Max Dreyer, der Probekandidat (le stagiaire) montra, peut-être bien sous l'éclat
 exagéré des feux de la rampe, que le stage pouvait en
 Allemagne présenter des inconvénients. Un jeune stagiaire a entretenu ses élèves de la théorie de Darwin.
 Grand scandale à l'école! Le directeur lui demande
@@ -1070,7 +1068,7 @@ l'enseignement empêche le fond même d'exercer toute
 (1) Cité par L. Weill. Revue Internationale de l'Enseignement.
 
 [p. 51] l'action spontanée, immédiate, dont il est susceptible. » (1)
-Au ftal ces maîtres produisent l'effet de pédagogues
+Au total ces maîtres produisent l'effet de pédagogues
 au sens défavorable du mot. Ils ne conservent pas cette
 jeunesse de caractère indispensable pour élever les
 enfants. « A vingt-cinq ou trente ans ils sont plus vieux
@@ -1091,7 +1089,7 @@ semble être plutôt de contraindre au travail que de
 fortifier la volonté, d'inculquer des principes que d'ouvrir les esprits, de restreindre que de développer, d'enseigner que de former les caractères. De là cette
 impression qui se grave dans la conscience des enfants
 « que l'école et la vie dans ses manifestations les plus
-(2) W. Münch: Æltern, Lehrer und Schulen. Page
+(2) W. Münch: Eltern, Lehrer und Schulen. Page
 ter F. Holländer: Der Weg des Thomas Truck.
 
 [p. 52] naturelles sont deux mondes différents ». (1) De là cette
@@ -1127,8 +1125,8 @@ livrés durant ces dernières années les plus acharnés
 combats.
 Ces écoles de culture générale se subdivisent à leur
 tour. On trouve le gymnase (gymnasium) avec une
-variante dénommée gymnase réformé (Reformgymna_ sium) (r) et dont le latin et le grec sont les matières
-fondamentales d'enseignement; le gymnase réal (Real7. gymnasium) qui enseigne le latin, mais non le grec, et
+variante dénommée gymnase réformé (Reformgymnasium) (1) et dont le latin et le grec sont les matières
+fondamentales d'enseignement; le gymnase réal (Realgymnasium) qui enseigne le latin, mais non le grec, et
 fait plus de place aux langues modernes et aux sciences;
 ne l'École réale supérieure (Oberrealschule) ou simplement;
 École réale (Realschule) lorsqu'elle n'a point les classes
@@ -1212,8 +1210,8 @@ les réflexions et les recherches personnelles. Il vaudrait
 ; mieux leur raconter moins de choses, mais en échange
 les rendre plus curieux et plus désireux de savoir. » (3)
 
-(2) Schultze: Deutsche Ersiehung. Pages 302 et
-(3) L. Gurlitt: Der Deutsche und séin Vaterland. Page
+(2) Schultze: Deutsche Erziehung. Pages 302 et
+(3) L. Gurlitt: Der Deutsche und sein Vaterland. Page
 
 : [p. 56] C'était également l'avis d'un grand médecin, von
 Esmarch, qui disait déjà le 20 novembre 1885: « Peu
@@ -1279,7 +1277,7 @@ aussi peut-être d'éveiller quelques* sentiments. Mais le
 corps? les sens? le cœur? la volonté? On les néglige.
 « L'école fait beaucoup trop peu pour satisfaire aux
 demandes des savants et des historiens de la civilisation modernes. Elle exerce trop peu la saine volonté
-pratique, elle éduque trop peu le éœur, elle soigne peu
+pratique, elle éduque trop peu le cœur, elle soigne peu
 ou prou la vie des sens, tandis qu'elle cultive à l'excès
 la vie interne. » (2) Inutile d'ajouter qu'en agissant ainsi
 on se facilitera sans doute sa tâche — car il est infiniment plus aisé de cultiver et surtout de contrôler l'intelligence que toute autre faculté — mais que l'on commet
@@ -1306,7 +1304,7 @@ temps toujours plus sensible, sur tout son être. » (2)
 Et cela d'autant plus qu'il faut souvent entendre cette
 culture de l'intellect dans un sens bien étroit. Dans les
 belles œuvres des littératures antiques ou modernes,
-ce n'est pas sur la beauté qu'insistent certains profes_ seurs. Ce n'est même pas sur leur contenu intellectuel
+ce n'est pas sur la beauté qu'insistent certains professeurs. Ce n'est même pas sur leur contenu intellectuel
 pare à ( Cet égarement s'explique en partie par les origines moyenâgeuses du gymnase; mais aussi par les principes philosophiques
 . posés par Herbart et les conséquences pédagogiques qu'on en à
 ; tirées. Pour Herbart l'intelligence est la faculté fondamentale. Le
@@ -1316,7 +1314,7 @@ et le vouloir est incontestable. Il suflit de cultiver l'intelligence qui
 commande tout, pour développer en même temps le cœur, la
 volonté, en un mot toute la personnalité. Pour la discussion et la
 « réfutation de cette thèse, voir: W. Münch. Zukunftspädagogik,
-Herbart. La psychologie appliquée à l'éducation. Revue Pédagogique,
+page 166; Natorp: Sozialpädagogik, pages 299-302; Dereux: Herbart. La psychologie appliquée à l'éducation. Revue Pédagogique,
 premier semestre 1891 (trois articles).
 
 [p. 60] et moral, sur leur signification historique, sur les renseignements ou les comparaisons qu'on en peut tirer.
@@ -1415,7 +1413,7 @@ les suivantes. Le maître a pour tâche de faire pénétrer
 certaines connaissances dans la tête de l'élève. Mais il
 ne saurait considérer celui-ci comme une substance inerte
 sur laquelle on imprime à volonté. L'élève au contraire
-Schultze, Gurlitt, Münch, ete.
+Schultze, Gurlitt, Münch, etc.
 
 [p. 64] est susceptible d'une activité qui facilitera la besogne.
 Donc le maître devra mettre en branle cette activité,
@@ -1447,13 +1445,13 @@ les esprits des élèves.
 Au cours de ces diverses opérations le maître use
 par moments de lexposition dogmatique. Mais il doit
 revenir tout de suite au système des questions et réponses, et procédera toujours ainsi non seulement pour
-expliquer un texte littéraire, mais encore pour enseigner la géographie comme les langues, comme les ma_ thématiques, comme les sciences naturelles. Un livre
+expliquer un texte littéraire, mais encore pour enseigner la géographie comme les langues, comme les mathématiques, comme les sciences naturelles. Un livre
 ou un tableau mis entre les mains des élèves deviendra:
 - en quelque sorte le texte sur lequel élèves et professeurs
 se livreront au même exercice dialogué.
 Les excellents résultats obtenus par cette méthode
 ont frappé tous ceux qui visitaient une école allemande.
-Les classes sont animées: questions et réponses se succèdent sans interruption dans un cliquetis parfois étour_ dissant. Point d'arrêt pendant les quarante-cinq ou cinquante minutes de la classe. Point d'oubliés ni d'endormis. Tout le monde en garde. Rien dans cette poésie ou
+Les classes sont animées: questions et réponses se succèdent sans interruption dans un cliquetis parfois étourdissant. Point d'arrêt pendant les quarante-cinq ou cinquante minutes de la classe. Point d'oubliés ni d'endormis. Tout le monde en garde. Rien dans cette poésie ou
 dans ce chapitre d'histoire n'est oublié. Tout est expliqué, nettement délimité. Pour être rapide le travail
 n'est pas hâtif. Sur des fondements sûrs s'élève une
 construction durable. Et vraiment la quantité de connaissances que cette méthode perfectionnée permet
@@ -1515,7 +1513,7 @@ comme réponse une phrase entière. Mais le second mouvement des élèves est de
 vérité, si les interrogations n'avaient point d'autre
 résultat, ce serait piètre. Ce serait enseigner tout bonnement le psittacisme. Aussi faut-il reconnaître que l'on
 exige encore autre chose des enfants. On réclame d'eux
-une réponse exprimée en une phrase complète et con__ struite par eux-mêmes. Mais en fuyant un écueil on
+une réponse exprimée en une phrase complète et construite par eux-mêmes. Mais en fuyant un écueil on
 
 [p. 68] tombe dans un autre. On exige que cette phrase personnelle soit correcte. Dès lors, l'attention de l'élève se
 porte sur la réponse à construire plutôt que sur la chose
@@ -1584,7 +1582,7 @@ professeur. C'est lui qui toujours en scène conduit la
 sans interruption. C'est lui qui amène les réponses sur
 les lèvres de ses élèves par les questions mêmes qu'il
 pose. Cest lui qui leur prépare toute la besogne et ne
-leur laisse plus qu'un effort minime à accemplir.
+leur laisse plus qu'un effort minime à accomplir. Et
 notez que plus il sera adroit dans cet art de suggestion
 et moins cet effort sera important. Au fond l'activité
 spirituelle que doivent déployer les élèves est si peu
@@ -1605,7 +1603,7 @@ solide apparence des objets de valeur. Mais en les
 regardant mieux on remarque leur qualité inférieure.
 Made Germany, disent les Anglais. De même le
 vaste savoir des élèves est incontestable. Mais il
-manque peut-être de solidité. Il leur a été insufñilé plutôt
+manque peut-être de solidité. Il leur a été insufflé plutôt
 
 Le [p. 71] qu'ils ne l'ont acquis. Trop rarement ils ont été abandonnés à leurs propres forces. Ils savent beaucoup de
 choses mais ils n'ont pas appris à apprendre. Leurs facultés réceptives ont été singulièrement développées,
@@ -1618,7 +1616,7 @@ Aussi n'est-il point surprenant que des craintes sérieuses aient été exprimé
 de cette méthode d'instruction.
 On a contesté d'abord — et constaté non sans effroi
 — que les résultats obtenus soient aussi durables qu'on
-- lespérait. L'inspecieur Kerchensteiner de Münich a
+l'espérait. L'inspecteur Kerchensteiner de Münich a
 trouvé à la suite d'une enquête que, deux ou trois ans
 après la sortie de l'école primaire, le savoir des enfants
 (1) Conférez encore une observation du même professeur anglais.:
@@ -1630,16 +1628,14 @@ Et lorsque j'indiquais la grande valeur du travail fait par les
 enfants eux-mêmes, dans le silence et sans aide, plus d'une fois on
 ma répondu: « Oui, vos enfants anglais peuvent le faire; ils peu_ « vent travailler d'eux-mêmes; les nôtres ne le peuvent pas; ils
 « ont besoin d'être guidés et aidés; si nous les laissions seuls, ils
-« feraient des non-sens. La différence est dans le caractère natio-;
-. « mal; ce n'est pas simplement une différence dans les méthodes -
+« feraient des non-sens. La différence est dans le caractère natio- « mal; ce n'est pas simplement une différence dans les méthodes -
 « Scolaires Il n'y a point de doute que nos élèves anglais, dans
 le primaire ou le secondaire, ont beaucoup plus d'indépendance
 intellectuelle et peuvent travailler sans les questions et les secours
 perpétuels du maitre: Winch. Pages 42-43. Justes remarques
 qui doivent inciter à la prudence lorsqu'on emprunte à un pays
 étranger certains principes ou procédés pédagogiques. À supposer,
-. qu'ils fussent bons pour de jeunes Allemands, il ne s'en stit pas
-; nécessairement qu'ils le soient aussi pour de jeunes Français ou
+. qu'ils fussent bons pour de jeunes Allemands, il ne s'en suit pas nécessairement qu'ils le soient aussi pour de jeunes Français ou
 de jeunes Anglais.
 
 [p. 72] était infime et « que le cerveau des jeunes gens de dix-sept et dix-huit ans ressemblait à un chaudron récuré
@@ -1699,9 +1695,9 @@ Plus redoutable peut-être encore est une autre conséquence. Puisque l'école p
 réussit pas à développer l'activité personnelle, il s'en suit
 Par le fait même qu'elle est impuissante à développer
 les individualités. Son but est de donner à tous les élèves
-À IL. Muthesius: Die Bedingungen und die Anlage des modernen
+(1) H. Muthesius: Die Bedingungen und die Anlage des modernen
 Landhauses. Cité par Gurlitt. Page
-Page o.
+115. (2) E. Goldbeck: Krieg in Sicht. Page 40.
 
 [p. 74] les mêmes connaissances par les mêmes procédés. Pour
 y parvenir on a imaginé en quelque sorte un type schématique d'élève moyen pour lequel ces connaissances
@@ -1850,9 +1846,7 @@ l'emporte sur toute autre forme de gouvernement et,
 sans leur cacher les difficultés sociales de l'ère actuelle,
 les mettre vivement en garde contre les théories malsaines. « L'enseignement relatif à des questions économiques et sociales qui ont trait à notre époque (réservé À
 ) (1) est à noter que les fêtes ne sont pas pour les élèves uniquement des jours de congé. Au contraire, ils sont réunis à l'école
-pour célébrer dignement fète en commun,
-
-1e Ans
+pour célébrer dignement la fête en commun.
 
 [p. 80] aux classes de seconde, première division, et de première, seconde division) exige un tact particulièrement
 sûr et une grande circonspection dans le choix des
@@ -1956,7 +1950,7 @@ la médaille il ne montrera que l'avers. Il est certain par
 exemple que les peuples germaniques ont connu des
 heures peu glorieuses, et que leurs souverains ont
 commis des actes non exemplaires. Or évidemment ces;
-.… détails seront omis ou tout au plus eflleurés. Les élèves
+.… détails seront omis ou tout au plus effleurés. Les élèves
 auront donc acquis des notions inexactes.; Fra
 . Et justement il se trouve qu'en matière politique on;
 insiste particulièrement sur les devoirs de loyale fidélité
@@ -2032,9 +2026,9 @@ jeune stagiaire, qui vient à peine de terminer ses
 joyeuses et humides années d'Université, monte dans la
 (1) Conférez les avertissements comminatoires du pasteur Stocker
 « à tous ceux qui nient les vérités de la révélation divine, partant
-… le caractère sacré de la Bible, la divinité du Christ, ete. que ces
+… le caractère sacré de la Bible, la divinité du Christ, etc... que ces
 gens parlent du haut d'une chaire d'église ou d'école, non seulement dans les Universités, mais encore dans les Gymnases et les
-écoles primaires ». Zägliche Rundschau, 4 mai 1905, Cité par Gurlitt,
+écoles primaires ». Tägliche Rundschau, 4 mai 1905, Cité par Gurlitt,
 
 [p. 86] chaire de l'aula de l'école, pour faire un véritable
 sermon » pourrez-vous espérer qu'ils sont touchés de la
@@ -2059,14 +2053,14 @@ dans l'Allemagne actuelle. C'est lui qui explique le
 besoin d'ordre, de discipline et de servilité qu'on
 remarque souvent, et « ce ramollissement progressif de
 (1) L. Gurlitt: Der Deutsche und seine Schule. Page
-(2) W. Rein: Xirche, Staat und Schule, page 28. Il ajoute ce détail
+(2) W. Rein: Kirche, Staat und Schule, page 28. Il ajoute ce détail
 piquant: « Les parents qui veulent échapper à la tyrannie de la
 droite et de la gauche, mais qui sont obligés par l'Etat de faire
 donner à leurs enfants un enseignement religieux, en sont réduits
 à leur faire suivre les cours de la religion juive.
 
 1 [p. 87] a colonne vertébrale passé à l'état endémique depuis
-une vingtaine d'années » (1) dont on a parlé. C'est ini
+une vingtaine d'années » (1) dont on a parlé. C'est lui
 qui explique encore l'attitude antipathique de nombreux
 Allemands. Exagérément fiers de leur pays, de leur
 race et d'eux-mêmes, confiants dans une justice immanente et brutale, dans leur Dieu et leurs canons, ils
@@ -2089,8 +2083,7 @@ individu. Car on peut souvent distinguer entre le cerveau etle
 social-démocratie allemande. L'internationalisme n'est encore
 pour elle qu'un concept. Elle est nationale sinon nationaliste de TE
 A A De même l'ardeur avec laquelle les socialistes suivent leurs #3 ».… chefs, ne diffère pas en nature de celle qui pousse les autres Allemands à obéir à leur empereur. Ce n'est pas sans quelque raison
-que maître Hervé a pu parler du kaiser Bebel au récent congrès » international de Stuttgart. C'est dans le même sens que certains 2 A a
-._ Allemands peuvent être souples et arrogants, ardents et abattus,
+que maître Hervé a pu parler du kaiser Bebel au récent congrès » international de Stuttgart. C'est dans le même sens que certains Allemands peuvent être souples et arrogants, ardents et abattus,
 
 [p. 88] moral qu'on leur a vanté avec le spectacle qui se
 déroule à leurs yeux enfin ouverts, pour que la plus
@@ -2233,19 +2226,16 @@ triomphe de la véritable éducation?
 
 SOMMAIRE BIBLIOGRAPHIQUE
 
-A. A. [p. 93] — Ouvrages généraux et documents,
-=. PAULSEN. — Geschichté" des gelehrten Unterrichts. Leip-
+A. A. [p. 93] — Ouvrages généraux et documents
+F. Paulsen. — Geschichte des gelehrten Unterrichts. Leipzig, 1885. W. Lexis. — Das Unterrichtswesen im Deutschen Reich.
 
 Berlin. Asher. (6 volumes formant un total de plus
 
-Eine Denkschrift herausgegeben vom sächsischen Lehrer-
+Eine Denkschrift herausgegeben vom sächsischen Lehrervereine. Dresden, 1900.
 
-vereine. Dresden, 1900.
-
-H. Grorry. — Bestimmungen des Kôniglichen preussischen
-Preussen. ._
-Fræpgz. — Documents relatifs à la Réforme de l'enseignement secondaire en Prusse, 1900-1902. Paris, Delagrave,
-: B.— Études oritiques (ouvrages ou brochures) [p. 94] tàlen, wie sie heutzutage eingerichtet sein sollten. Gôt-
+H. Groffy. — Bestimmungen des Kôniglichen preussischen
+Ministeriums vom 1. Juli, betreffend das Præparanden = und Seminarwesen. Berlin-Leipzig, 1902. Zentralblatt für die gesamte Unterrichtsverwaltung in Preussen. Friedel. — Documents relatifs à la Réforme de l'enseignement secondaire en Prusse, 1900-1902. Paris, Delagrave,
+1902. B. — Études oritiques (ouvrages ou brochures) [p. 94] tàlen, wie sie heutzutage eingerichtet sein sollten. Gôt-
 
 tingen. 1898. A. DôRiNG. — System der Pâdagogik im Umriss. Berlin,
 
@@ -2309,7 +2299,7 @@ SOMMAIRE BIBLIOGRAPHIQUE
 Conférez les articles et brochures de Johannes Müller,
 — Revues pédagogiques
 Zeitung.
-Zeitschrift fur die Reform der hôheren Schulen. Organ des
+Zeitschrift fur die Reform der höheren Schulen. Organ des
 Revue pédagogique.
 Revue internationale de l'enseignement.
 Revue Bleue.

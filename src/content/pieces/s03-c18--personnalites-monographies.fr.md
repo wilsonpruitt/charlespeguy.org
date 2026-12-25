@@ -121,7 +121,7 @@ républicanisme de leurs concurrents: ils ne peuvent être
 pires.
 
 Je ne voudrais pas, pour ma part, qu'on put me reprocher
-d'avoir contribué — n'eüt-ce été que par mon abstention—
+d'avoir contribué — n'eût-ce été que par mon abstention—
 au triomphe d'une candidature antirépublicaine.
 
 C'est à ce point que je n'hésiterais pas une minute à voter
@@ -219,7 +219,7 @@ Il me semble bien que je ne parle pas très différemment
 aujourd'hui et que si je suis en contradiction avec quelqu'un,
 ce n'est pas avec moi-même.
 
-J'aurais pu demander qu'on s'entint à cette note. Je ne le
+J'aurais pu demander qu'on s'entînt à cette note. Je ne le
 voulus pas. Urbain Gohier vint après moi et fit la question
 sienne: on sait dans quelle mesure.
 
@@ -382,7 +382,7 @@ c'est de l'absurdité, de réunir tous ces gens pour prêcher
 ensemble, dans leurs langues diverses, du haut de la
 
 [p. 10] même chaire. Et, dans un journal politique, c'est pis que
-de Vabsurdité,
+de l'absurdité.
 
 On pourrait m'accuser d'intolérance si je réclamais.
 un bâillon pour mes contradicteurs. On ne peut pas
@@ -411,7 +411,7 @@ Or, c'est une méprise. Je ne suis ni un instrument
 aveugle ni une dupe. J'entends combattre les jésuites
 rouges avec la même vigueur que les jésuites noirs, et
 secouer les galons des états-majors Portefoin avec la
-même irrévérence que les plumets de l'état-major Saint-Dominique. Si je retrouve Baïhaut, Wilson, Esterbazy,
+même irrévérence que les plumets de l'état-major Saint-Dominique. Si je retrouve Baïhaut, Wilson, Esterhazy,
 Caffarel, Chagot, Motte, Rodin sous de nouveaux
 masques, je revendique mon droit de les démasquer,
 sans m'occuper de leurs alliances.!
@@ -635,10 +635,10 @@ Georges Bourdon, homme de lettres, secrétaire général
 adjoint.
 LuciEN FONTAINE, industriel, trésorier général.
 
-ÉMILE BourGxotis, maître de Conférences à l'École normale
+Émile Bourgeois, maître de Conférences à l'École normale
 supérieure.
 
-E. BrissaAu professeur à la Faculté de médecine, médecin
+E. Brissaud, professeur à la Faculté de médecine, médecin
 des hôpitaux.
 
 ouvrier électricien.
@@ -654,7 +654,7 @@ Pasteur.
 
 HENRI FONTAINE, industriel.
 
-Docteur Gzey, professeur agrégé à la Faculté de médecine
+Docteur Gley, professeur agrégé à la Faculté de médecine
 de Paris.
 PAUL GUIEYSSE, ancien ministre, député.
 
@@ -667,7 +667,7 @@ physiologie de la Faculté de médecine de Paris.
 
 Docteur Georges Hervé, professeur à l'École d'Anthropologie.
 
-[p. 19] Docteur J.-P. LaAnGLois, professeur agrégé à la Faculté de
+[p. 19] Docteur J.-P. Langlois, professeur agrégé à la Faculté de
 
 Médecine de Paris.
 
@@ -679,24 +679,24 @@ A. Mounier, professeur à l'Ecole des Chartes.
 
 THADÉE NATANSON, rédacteur en chef de La Revue Blanche.
 
-FRANCIS DE PRESSENSÉ, publiciste.
+Francis de Pressensé, publiciste.
 
-Eucène PRÉvosT, avocat à la Cour d'appel de Paris.
+Eugène Prévost, avocat à la Cour d'appel de Paris.
 
-JEAN PsicxaRr, directeur d'études à l'École des Hautes-
+Jean Psichari, directeur d'études à l'École des Hautes-
 
 Etudes.
 
 A. RANG, ancien sénateur, rédacteur au Radical.
 
-Pauz Reczus, membre de l'Académie de Médecine.
+A. Ratier, sénateur. Paul Reclus, membre de l'Académie de Médecine.
 
 Joseph Reinach, ancien député.
 
-CHARLES RicneT, professeur à la Faculté de médecine, membre de l'Académie de Médecine.
+Charles Richet, professeur à la Faculté de médecine, membre de l'Académie de Médecine.
 
 GABRIEL SÉAILLES, professeur à la Faculté des Lettres.
-Srranogos, maitre de Conférences à la Faculté des Lettres.
+Seignobos, maître de Conférences à la Faculté des Lettres.
 — ERNEST VAUGHAN, directeur de l'Aurore.
 
 D'un côté un assemblage nombreux des noms les plus
@@ -829,9 +829,7 @@ sont bien obligés de trouver quand même quelque chose à
 dire.
 
 Mes chers Concitoyens, vous me connaissez. Je compte
-sur yous.
-
-VIVE PARIS! VIVE LA France! vive la liberté! VIVE PARIS! VIVE UA RÉPUBLIQUE ! .
+sur vous. VIVE LA France! vive la liberté! VIVE PARIS! VIVE UA RÉPUBLIQUE ! .
 
 “Nous empruntons ce texte à l'Union du seizième
 arrondissement, journal politique et littéraire, cinquième année, numéro 27, du dimanche 20 avril 1902.
@@ -899,7 +897,7 @@ s'intéressent au Talmud, à l'Ancien Testament au même ÉLECTION BEAUREGARD
 Admettons pourtant que vous ayez réussi à établir vos
 statistiques juives et maçonniques sur les seules bases
 scientifiques dignes d'un professeur d'économie politique
-de l'Université de Paris? Comment ramènerez-vousles Juifs
+de l'Université de Paris? Comment ramènerez-vous les Juifs
 et francs-maçons à ne plus occuper des postes d'État, qu'au
 prorata de leur nombre? Je ne vous demande pas si, étant
 au pouvoir, vous agiriez par voie de réductions immédiates sur les disciples de Moïse et de la Veuve en surnombre, Je
@@ -923,7 +921,7 @@ la Proportionnalité,
 
 1° Si des détenteurs de la puissance publique deviennent
 francs-maçons au cours de leur carrière — car vous n'ignorez
-pas que bien peu d'étudiants de vingt ans sont déjà franesmaçons.
+pas que bien peu d'étudiants de vingt ans sont déjà francs-maçons.
 
 2° Si de vos élus chrétiens ont l'idée originale assurément,
 mais licite de judaïser.
@@ -941,7 +939,7 @@ neutralité confessionnelle et la valeur scientifique de son
 enseignement.
 
 Vos amis ont poursuivi avec une ardeur implacable le
-professeur Hervé, parce que, soûs le couvert d'ailleurs d'un
+professeur Hervé, parce que, sous le couvert d'ailleurs d'un
 anonymat fort discret, il avait, disiez-vous, révélé une mentalité incompatible avec ses fonctions de professeur, en
 
 s'élevant, dans un journal socialiste, contre l'ordre social
@@ -1127,7 +1125,7 @@ sont autorisés à suivre le Convoi qu'à la condition qu'ils entonneront le can
 dix-huitième cahier de la troisième série
 
 [[p. 32] Ces documents intéresseront particulièrement nos
-abénnés; ils nous sont envoyés d'un département que
+abonnés; ils nous sont envoyés d'un département que
 nous connaissons un peu, du département où Hervé
 était professeur, du département où il fait de la propagande. La plupart de nos abonnés ont suivi passionnément, sur les documents et sur les renseignements que
 nous avons publiés dans le quinzième cahier de la
@@ -1165,7 +1163,7 @@ Et c'est un calotin,
 Pour nous c'est un fumiste,
 C'est un clérical
 Qui fait carnaval,
-Un fameux nationaliste! /bis}
+Un fameux nationaliste! (bis)
 
 en a qui vont voter pour lui,
 Ce sont des imbéciles.
@@ -1216,7 +1214,7 @@ Soit « Lucien Cornet
 », Faut qu'Fillot reste à sa mercerie,!
 C'est pourquoi Hurpeau
 Et tous les corbeaux,
-Lui tiendront sa queue de pie. {bis}
+Lui tiendront sa queue de pie. (bis)
 
 [p. 35] Nous avons reçu la lettre suivante. Elle n'est pas de
 Lagardelle.
@@ -1264,7 +1262,7 @@ Pourtant comme un blâme de toi, Anastasie insoupçonnable,
 ne peut être injustifié, je me suis reporté à mes chroniques.
 
 J'y ai trouvé — c'est à n'y rien comprendre — que j'avais
-une seule fois parlé de Zévaës, (1) à propos du discours qu'il
+une seule fois parlé de Zévaès, (1) à propos du discours qu'il
 prononça lors de l'interpellation Pastre. Tu le regrettes.
 Pourquoi? Je l'ignore. Mais sans doute tu as tes raisons.
 
@@ -1323,7 +1321,7 @@ pour preuve que l'attitude de certains députés socialistes
 Nous nous trouvons, au Parlement, en présence de deux
 groupes: si l'un, le « Groupe socialiste révolutionnaire
 1 maintient intacte son unité et efficace son activité, l'autre,
-le « Groupe socialiste parlementaire », se divise incessamment contre lui-même et fait trop souvent le jeu du pouvoir. L'action d'une notable partie des membres de ce dernier groupe est manifestement inspirée par leplus détestable
+le « Groupe socialiste parlementaire », se divise incessamment contre lui-même et fait trop souvent le jeu du pouvoir. L'action d'une notable partie des membres de ce dernier groupe est manifestement inspirée par le plus détestable
 esprit de compromissions politiciennes.
 Mais ces luttes appartiennent au passé, du moins en ce
 qui concerne le « groupe socialiste parlementaire ». L'obsession ministérialiste a paralysé ses moindres gestes.
@@ -1400,7 +1398,7 @@ gouvernement, deux jours après, ne pouvait s'alarmer
 beaucoup d'interpellations et questions à lui faites par un
 « ami » si cher!
 
-De l'interpellation de M. Georges Berry sur le conflit anglotransvaalien, nous ne dirions rien — le nationalisme anglophobe n'ayant rien de commun avec la solidarité internationale des socialistes pour tous les opprimés — si précisément
+De l'interpellation de M. Georges Berry sur le conflit anglo-transvaalien, nous ne dirions rien — le nationalisme anglophobe n'ayant rien de commun avec la solidarité internationale des socialistes pour tous les opprimés — si précisément
 un député du « groupe parlementaire socialiste le citoyen
 Clovis Hugues, n'était venu à la tribune apporter les sentiments de ses collègues socialistes. Singulière intervention!
 Ne plus pouvoir embrasser ses enfants sans penser aux
@@ -1538,13 +1536,12 @@ central, par le vote du budget, par des alliances avec des partis
 bourgeois, fournir aucun des moyens pouvant prolonger la domination de la classe ennemie.
 
 Pour les organisations représentées au Conseil central
-{Suivent les signatures des délégués mandatés à cet effet).
+: (Suivent les signatures des délégués mandatés à cet effet).
 
 Le candidat des groupes adhérents au Parti socialiste de France
 dans la circonscription de............. et qui a souscrit à la
 
-formule ci-dessus énoncée est le citoyen.........
-{Ici le nom du candidat)
+formule ci-dessus énoncée est le citoyen........(Ici le nom du candidat)
 Vu le candidat.
 
 On peut, sur cette déclaration, avoir des réserves à faire;
@@ -1650,7 +1647,7 @@ L'éditorial signé Pierre et Paul (r) annonçait
 « Le comité radical de Carmaux vient de donner un bel
 exemple de discipline et d'abnégation républicaines. Il a
 décidé de soutenir exclusivement la candidature de notre
-éminent ami Jaurès et même de combattre toute candidature républicaine, füt-elle radicale, qui pourrait mettre en
+éminent ami Jaurès et même de combattre toute candidature républicaine, fût-elle radicale, qui pourrait mettre en
 suspens l'élection du leader socialiste. On se souvient,
 ajoutait non sans ironie l'auteur, que le Parti Socialiste,
 par l'organe de M. Jaurès, nous notifia ici même son intention de susciter ici et là des candidatures socialistes, même
@@ -1659,7 +1656,7 @@ et surtout dans les circonscriptions à tendances radicales.
 Il n'y avait rien à redire... nous ne pûmes que souscrire à cette décision... Mais l'exemple de Carmaux vient à son heure. Les radicaux ont commencé. Aux socialistes de
 suivre. »
 
-Les socialistes ont suivi; pas de radicaux contre les socialistes, pas de socialistes contre les radicaux. (2) « Gette union de tous les républicains s'est faite étroite et loyale,
+Les socialistes ont suivi; pas de radicaux contre les socialistes, pas de socialistes contre les radicaux. (2) « Cette union de tous les républicains s'est faite étroite et loyale,
 et depuis trois années, le gouvernement, composé de citoyens
 pris dans toutes les fractions du parti républicain, peut
 travailler au rétablissement de la paix dans le pays, et étudier les améliorations qu'il convient d'apporter au sort de
@@ -1714,8 +1711,8 @@ dissipe, et cela ne peut se faire que par la constitution
 (1) Même discours.
 
 [p. 50] définitive du parti de démocratie réformiste en formation,
-Le sogialisme aura à traverser des jours difficiles. Ce qu'il
-doit 1balgré tout souhaiter le plus ardemment, c'est que la
+Le socialisme aura à traverser des jours difficiles. Ce qu'il
+doit malgré tout souhaiter le plus ardemment, c'est que la
 différenciation se fasse très nette de part et d'autre, pour
 qu'il maintienne son idéal intact, et pour qu'à la Chambre
 prochaine, chacun fasse en toute bonne foi la tâche qu'il se
@@ -1819,7 +1816,7 @@ Les politiciens qui sont, tout à fait nombreux, dans
 l'Unité Socialiste Révolutionnaire ne valent pas mieux
 
 [p. 53] que les politiciens qui sont, très nombreux, dans l'Unité
-Jfédérative: les honnêtes gens qui sont dans l'Unité
+fédérative; les honnêtes gens qui sont dans l'Unité
 fédérative — il y en a plusieurs dans l'État-Major et
 beaucoup parmi les troupes — valent les honnêtes gens
 qui sont dans l'Unité Socialiste Révolutionnaire — il y
@@ -1833,7 +1830,7 @@ pas souvent.
 J'ai reçu le 31 mai la lettre suivante, même en-tête que
 la première
 à joindre au dossier du Mouvement socialiste
-{Lettre de l'inculpé Morizset)
+{Lettre de l'inculpé Morizet)
 Ledit inculpé prie l'Incorruptible de joindre cette rectification à sa précédente lettre lorsquil dressera son acte.
 d'accusation. II le prie en même temps de croire que, le
 jour où partira la charrette, le seul souci qu'il emportera,
@@ -1842,7 +1839,7 @@ sera d'avoir obscurci un instant l'inaltérable pureté d'une
 belle âme...
 chef d'accusation «
 Nous y avons lu tous les huit jours avec stupeur que
-M. Zévaës tous les jours sauvait l'honneur du socialisme
+M. Zévaès tous les jours sauvait l'honneur du socialisme
 français. »
 Le nom du citoyen Zévaès est encore une fois mentionné
 dans le numéro du 17 mai. C'est la seconde!!!

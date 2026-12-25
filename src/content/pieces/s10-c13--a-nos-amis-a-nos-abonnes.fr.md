@@ -764,7 +764,7 @@ postérité.
 
 Reine du temps. Même. Regina temporis acti. Et
 Reine terrienne. Reine temporelle.
-ï terrarum et rerum praetereuntium. Eh
+Regina terrarum et rerum praetereuntium.
 Où sont, dira-t-elle, où sont les marques de votre
 action, les signes, les mesures de votre dévouement, les.
 mesures de vos sacrifices? Où sont vos documents, vos
@@ -936,7 +936,7 @@ cette semaine tragique, la plus belle peut-être de toutes,
 . ‘semaine de mai, de qui mai est taché pour son éternité
 temporelle, semaine tragique, grande comme l'antique,
 plus grande, si puissamment, si grandement tragique,
-si douce à moi cruelle. Tant de grandeur, tant de bastrente mille meurtres; trente mille crimes. Des dévouements sans nom. Trente mille sacrifices; trente mille
+si douce à moi cruelle. Tant de grandeur, tant de bassesse(s). Trente mille martyrs; trente mille morts; trente mille meurtres; trente mille crimes. Des dévouements sans nom. Trente mille sacrifices; trente mille
 folies. La terreur et le meurtre. Et dans tout ça, mélées,
 des histoires de concierge. L'assouvissement des haines.
 La luxure du meurtre et du sang. Un orgueil fou. Une
@@ -1014,8 +1014,8 @@ sur la trajectoire de ce boulet de faible calibre. Car il
 commençait de devenir ainsi suspect de vouloir devenir
 
 [p. 36] candidat à devenir de la matière d'hôpital. était parle
-chemin de ce village allemand. Ilavait à
-le maréchal Bessières, ou plutôt sur le maréchal Bessières. Une route vers Essling, une route vers Aspern.Ces
+chemin de ce village allemand. Il avait eu cette affaire avec
+le maréchal Bessières, ou plutôt sur le maréchal Bessières. Une route vers Essling, une route vers Aspern. Ces
 journées du Danube et de Vienne qui tiraient déjà, qui
 montraient déjà la corde, qui sentaient, quiannonçaient
 les difficultuosités des difficultés ultérieures, les lointaines
@@ -1043,7 +1043,7 @@ bord d'un autre fossé. Quelques sombres réflexions au
 bord d'un fossé, la main sur les yeux, et les jambes
 croisées l'une sur l'autre... lorsqu'un petit boulet de
 
-[p. 37] trois, lancé par le canon d'Ensersdorf, arrive en
+[p. 37] trois, lancé par le canon d'Enzersdorf, arrive en
 Ce fut alors qu'il commença de sortir de mon domaine.
 Il faisait très chaud pour une amputation. Il mourut dans
 une des meilleures maisons d'Ebersdorf. 11 y avait eu
@@ -1059,7 +1059,7 @@ docteur Yoan et moi cherchions-nous à le calmer. il ne
 nous comprenait plus: sa surexcitation allait toujours
 croissant; il ne reconnaissait même plus l'Empereur!.… Cet état dura plusieurs jours sans que le
 maréchal dormît un seul instant, ou cessât de combattre
-imaginairement!.… Enfin, dans la nuit du 29 au 30, il
+imaginairement!… Enfin, dans la nuit du 29 au 30, il
 s'abstint de donner des ordres de combat; un grand
 affaissement succéda au délire; il reprit toutes ses facultés mentales, me reconnut, me serra la main, parla
 de sa femme et de ses cinq enfants, de son père... et,
@@ -1150,7 +1150,7 @@ philosophies nous ont enseigné, une philosophie notamment nous a révélé que 
 qu'elle a une valeur intrinsèque infiniment autre, infini-
 (1) Fou.ues était là, comme on s'en doute, uniquement pour la
 couleur locale, et parce que l'histoire voulait se mettre au ton de
-son sujet. On sait assez en quoi consiste le langage révolutionnaire. Et aussi parce que c'est un langage militaire. — Note de. - #0
+son sujet. On sait assez en quoi consiste le langage révolutionnaire. Et aussi parce que c'est un langage militaire. — Note de
 la rédaction.
 
 [p. 41] ment supérieure, qu'elle a d'infiniment autres exigences,
@@ -1279,7 +1279,7 @@ sait pas le prix du silence. Nourris dans d'autres disciplines, nous savons que 
 qu'elle ne donne que des cendres. Mais non pas même
 des cendres continues, totales, une continuité et une totalité, au moins, de cendres. Un système de cendres. Non,
 quelques cendres discontinues, disrompues, des fragments de cendres même, des brisures de cendres dans
-le creux de la main. Sovet saeclum favilla. — Solvit;
+le creux de la main. Solvet saeclum in favilla. — Solvit;
 solvitur; solutum est. Le siècle temporel n'attendra point
 le règne éternel pour se résoudre en cendre. Tous les
 jours du temps dans le présent nous le voyons qui s'y
@@ -1319,7 +1319,7 @@ mesure que tout l''événement campé, sur tout ce front
 universel, tombe comme une immense cascade incessante, comme une cataracte, perpétuelle, régulière,
 inépuisable, temporellement éternelle barrant pour
 cette chute inépuisable d'un barrage latéral et ainsi
-perpendicuiaire le cours, le fleuve immense, temporellement universel de l'événement, à mesure que sur ce
+perpendiculaire le cours, le fleuve immense, temporellement universel de l'événement, à mesure que sur ce
 front tout l'événement tombe, descend inépuisablement
 du présent dans le passé, de ce qui se fait à ce qui est
 fait, du discuté à l'acquis, de ce qui est en cause à ce
@@ -1506,7 +1506,7 @@ société moderne. Il y avait sans doute alors beaucoup
 plus de crimes et encore un peu plus de vice(s). Mais
 il y avait aussi infiniment plus de ressources. Cette pour:
 
-_rituré [p. 53] était pleine de germes. Ils n'avaient pas cette
+_riture [p. 53] était pleine de germes. Ils n'avaient pas cette
 sorte de promesses de stérilités que nous avons aujourd'hui, si l'on peut dire, si ces deux mots peuvent aller
 ensemble.
 Nous sommes des vaincus. Je crois, je suis assuré
@@ -1671,7 +1671,7 @@ quand il faut, des soldats admirables. N'est-ce pas:
 d'ailleurs une guerre qu'ils soutiennent perpétuellement
 contre nous, contre la nation, un commencement de
 guerre civile; déjà une guerre; des préparations, des
-exercices, militaires, desçapprentissages, des grandes
+exercices, militaires, des apprentissages, des grandes
 manœuvres de guerre civil. Qui leur donnent un certain
 entraînement. Quel peuple était plus pacifique, plus
 pacifiste, officiellement et réellement, formellement et
@@ -1935,7 +1935,7 @@ l'autre. Entre l'événement réel de la réalité et l'événement feint, imagi
 creuse instantanément partout, à chaque instant, à
 mesure, automatiquement, une fissure, intercalaire, une
 intercalation court partout. Un frémissement, un frissonnement, un frisson de rupture secrète court partout.
-- Uns:tuc. Un ébranlement irréductible, — Une dégradation perpétuelle. Et ce qui est de l'autre côté n'a plus
+Un σεισμός. Un ébranlement irréductible, — Une dégradation perpétuelle. Et ce qui est de l'autre côté n'a plus
 rien de commun avec ce qui est de ce côté-ci.
 Jamais je ne vis dans un tel éclair, dans un tel saisissement, qu'il y a le présent, et qu'il y a le passé. Le
 présent, quel qu'en soit la longueur de temps, où l'on

@@ -374,7 +374,7 @@ toute façon, par conséquent, il paraît qu'un jugement
 ordonnant la liquidation s'impose. Il conviendra,
 d'ailleurs, spécialement dans le cas où des tiers munis
 de titres se présenteraient comme propriétaires, de
-k. maccomplir aucun acte matériel qui, en faisant obstacle
+n'accomplir aucun acte matériel qui, en faisant obstacle
 à l'exercice de leur droit apparent, pourrait déterminer
 une responsabilité.
 
@@ -384,7 +384,7 @@ laquelle dépendent ses différents établissements. S'il
 [p. 10] existe une maison mère, un siège principal de la congrégation, pas de difficulté. C'est le tribunal du lieu de
 ce siège social qui intervient et sa décision s'étend à
 tous les établissements sans qu'un autre jugement soit
-nécessaire. Mais certaines congrégationss par exemple
+nécessaire. Mais certaines congrégations, par exemple
 les Capucins, Bénédictins, Jésuites, etc., n'ont pas de
 principal établissement, mais des maisons distinctes.
 La direction centrale est fixée à l'étranger. Les Jésuites
@@ -411,7 +411,7 @@ les espèces, mais ce qu'il importe de déterminer, c'est
 [p. 11] une règle de conduite générale. Convient-il de décider
 d'appliquer, partout où s'opérera cette transformation,
 les dispositions de l'article 14 et de considérer les
-…._ ex-religieux devenus séculiers comme des personnes
+ex-religieux devenus séculiers comme des personnes
 
 Telles sont les questions qui se sont présentées à mon
 esprit et qu'il m'a paru nécessaire de soumettre à une
@@ -945,7 +945,7 @@ de ces formules diplomatiques destinées à sauvegarder
 les amours-propres et à donner une certaine parure aux
 inévitables.
 
-Nobis nominavit!.. Quand j'ai pris la direction des
+Nobis nominavit!... Quand j'ai pris la direction des
 cultes, l'État avait coutume de ne pas prendre au [p. 38] tragique cet exécrable latin. Il ne lui apparaissait ni assez
 clair pour être accepté sans mot dire, ni assez anticontractuel pour mériter un éclat. À un langage obscur il
 répondait par des réserves très claires qui maintenaient formellement les droits qu'il tient du concordat
@@ -1418,7 +1418,7 @@ Cette hypothèse était aventureuse, sans doute, mais
 
 [p. 54] moins étrange que celle des gens inventant spontanément par le seul effort de leur imagination cette prodigieuse comédie.
 Un peu plus tard encore, ce fut mon confrère et collègue Vallé qui, ayant lu aussi ma plaidoirie, me parla
-d'un procès dont il était chargé par un M. Cattaui. Je;
+d'un procès dont il était chargé par un M. Cattauï. Je
 lui tins le même langage. Il revint à plusieurs reprises
 sur cette affaire; il se plaignait que le Parquet eût
 donné suite à une plainte en usure formée par les
@@ -1780,7 +1780,7 @@ La loi de 1901 entraînait, comme dépenses d'établissement, 50 millions, comme
 publics, et je me hâte de constater que depuis le jour
 où ils avaient éveillé mes préoccupations, ils n'ont pas
 changé. Mais on devait encore tenir compte des
-déperses inhérentes à l'exécution complète de la loi de
+dépenses inhérentes à l'exécution complète de la loi de
 1886; et, si l'on additionnait, et les dépenses des constructions tenant à cette double cause, et les dépenses
 de traitements, on arrivait à un chiffre de 110 millions pour les dépenses de premier établissement et de
 12 millions environ pour les dépenses de traitements.
@@ -2473,8 +2473,7 @@ Mais je passe.
 En ce qui touchait l'autre question non moins grave,
 l'interdiction d'enseigner à toutes les congrégations
 autorisées, le Gouvernement déclarait que cette disposition ne se trouvait pas à sa place dans le projet que
-nous discutons. Il annonçait la préparation d'une œuvre
-sd: plus importante qui aurait embrassé tous les ordres
+nous discutons. Il annonçait la préparation d'une œuvre plus importante qui aurait embrassé tous les ordres
 d'enseignement. Il aurait été logique alors de résoudre
 ce difficile problème.
 Je suppose que M. le ministre de l'instruction publique
@@ -2775,7 +2774,7 @@ tant d'autres des difficultés plus graves et qu'il ne les
 résout pas.
 sut) En demandant que la question qu'il soulève trouve sa
 place dans le projet général qui a été annoncé dans un
-autre débat, nous ne demandons rien que le Gouvernement n'ait proposé lui-même; si pour rester trop attadot ché à une solution qu'il avait préconisée, nous sommes,
+autre débat, nous ne demandons rien que le Gouvernement n'ait proposé lui-même; si pour rester trop attaché à une solution qu'il avait préconisée, nous sommes,
 par un phénomène singulier, en état d'opposition imprévue, aucune explication ne peut affaiblir la portée de
 cette constatation que c'est cependant à la déclaration
 ministérielle lue, il y a huit jours, à cette tribune, que
@@ -2876,7 +2875,7 @@ créé du jour au lendemain (1) une de ces situa-
 
 (1) Rayé: des obligations des charges.;
 
-[p. 119] pes: - tions auxquelles ni les ressorts ordinaires du
+[p. 119] tions auxquelles ni les ressorts ordinaires du
 pouvernt gouvernement ni ses ressources ne suflisent —
 Aussi n'ai-je jamais pensé. —
 LE Nous n'avons donc pas considéré que le
@@ -2918,9 +2917,9 @@ limiter le patrimoine
 
 contrôle? oui puisque dissolution. Mais n' n'avons jamais eu la témérité de penser qu'elle
 permit en 6 mois ou en une année de transformer l'âme
-elle intéressait 70.000 pers. l'organ® de l'ass. et de
+elle intéressait 70.000 pers. l'organon de l'ass. et de
 l''instr. dans toutes les communes elle comportait pour
-_l'enseignt seult un progr de
+l'enseignt seult un progr de
 
 iio m. m. Les chiffres donnés 5q m. m. et 9.600.000 mais si on ajoute à cela dépense
 
@@ -2935,17 +2934,17 @@ possible de doter ce service
 si le budget doit être grevé du chef de l'enseignt d'une
 charge annuelle de 12 mill. et d'une dép. extraor. de
 
-52 ou de iio... Que la loi de 1901 n'a pas suffi à l'œuvre qu'on a entreprise, c'est lui reprocher de ne pas s'être retournée
+52 ou de 110 ... Que la loi de 1901 n'a pas suffi à l'œuvre qu'on a entreprise, c'est lui reprocher de ne pas s'être retournée
 contre la pensée qui l'avait inspirée.
 
-[p. 122] Et maint®rant, — si déclare prêt... cette loi n'est-elle
+[p. 122] Et maintenant, — si déclare prêt... cette loi n'est-elle
 
 pas ma loi?.. il pourrait ajouter la situation n'est-elle
 pas grave, l'agitation hier apaisée ne reparaît-elle pas
 
 aujourd'hui — est-ce qu'après deux années de tranquillité la rue n'est pas de nouveau troublée?..
 
-Ainsi son argum‘#tior pourr'it devenir plus pressante,
+Ainsi son argumentation pourrait devenir plus pressante,
 mais elle ne me convaincrait pas et je me refuse à
 reconnaître que je ne sais quelle fatalité m'ait condamné à n'être que l'homme des situations trop difficiles.
 
@@ -2962,13 +2961,13 @@ répondre à des interpellations si pressantes.
 
 Je dirai donc mon sentiment, très simplemt et très
 impartialemt et ma tâche est en vérité moins difficile
-qu'elle ne paraît, car s'il arrivait que je sois en contradittin avec le cabinet actuel, ce ne serait qu'autant
+qu'elle ne paraît, car s'il arrivait que je sois en contradiction avec le cabinet actuel, ce ne serait qu'autant
 qu'il paraîtrait être en contradiction avec lui-même.
 
 Ce qui pèse sur l'application de la loi ce qui la
 rendue plus irritante c'est qu'on [a pu] peut dire et on
 
-[p. 123] l'a dit (x) qu'elle ne tenait pas un cpte suflist des engagements qu'elle avait consacrés et d'autre part qu'on a
+[p. 123] l'a dit (x) qu'elle ne tenait pas un cpte suffist des engagements qu'elle avait consacrés et d'autre part qu'on a
 voulu lui faire produire des effets différents de ceux qui
 avaient été prévus.
 
@@ -2977,19 +2976,19 @@ par une première brèche ouverte sinon dans son texte
 au moins dans son esprit.
 
 Une loi avait été jugée nécessaire et pour qu'une
-congrég®tir future se formât et p°" qu'une congrégation
+congrégation future se formât et p°" qu'une congrégation
 déjà fondée pût subsister — art. 13. art.
 
 Le 19 juin Bérenger à la tribune —
-en cas de projet de refus? Sera-ce dev®rt la Ghambre
-seule't que la demande sera portée?..
+en cas de projet de refus? Sera-ce devant la Chambre
+seulent que la demande sera portée?..
 
 Décret du 16 août. « Cond. a l'aut. on a rejet.
 
-On a craint que procédw® trop longue — Décret du
+On a craint que procédure trop longue — Décret du
 
 Il en est résulté que les conseils du Sénat ont manqué
-au Gouvt — sa tâche facilitée s'ils ne lui euss®?t pas fait
+au Gouvt — sa tâche facilitée s'ils ne lui eussent pas fait
 défaut.
 
 Cette facilité a suggéré — non pas au gouv!', (2) une
@@ -3028,7 +3027,7 @@ Tous ses efforts ont été vains.
 [p. 125] sur papier blanc, au crayon]
 — Ici je n'ai rien à dire que le gouvt n'ait admis et
 soutenu tout d'abord —
-Dépôt du 2 XP... interpell®® Plichon 15 janvier.
+Dépôt du 2 Xbre... interpellon Plichon 15 janvier.
 Son opinion ne fut pas partagée par la Com —
 54 articles — pas de discussion!
 intervention dans le bureau — pour
@@ -3040,8 +3039,7 @@ Une question politique se substitua à l'acte de juridiction…
 [ne pas chercher ailleurs
 Peu de justice à ne pas dire comment sous la pression de quels évén' cette déviation s'est produite,
 et après la discussion
-au mom: de l'autorist.
-: les élections.
+au mom: de l'autorist. les élections.
 l'esprit gouvern®! — ce que nous avons voulu...
 pas par pusillan — la politique compte avec les faits
 la Sté Française — ne pas poursuivre la Sté relig.
@@ -3182,7 +3180,7 @@ En ce qui concerne les autres ordres.
 « sation.
 [sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 Ainsi dans l'application on recherchera si les services
-de l'Etat du Départt de la Commune peuvent se substituer à l'action des commté religieuses —
+de l'Etat du Départt de la Commune peuvent se substituer à l'action des commtés religieuses —
 On devra apprécier la nature des demandes
 leur opportunité.
 le caractère de l'œuvre
@@ -3309,7 +3307,7 @@ individuel y seront respectés et qu'on y respectera aussi
 cette autre association supérieure qui s'appelle l'État.
 
 [sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
-ÆEn voici bien assez pour fixer la pensée, la portée la
+En voici bien assez pour fixer la pensée, la portée la
 volonté de la loi.
 Une loi d'autor. nécessaire —
 sera donnée à bon escient
@@ -3339,7 +3337,7 @@ l'énormité de sa tâche.
 L'art. 13. « Aucune congrég®" ne pourra se fonder
 sans être autorisée par une loi qui déterminera les conditions de son fonctiont..
 
-L'art. 21. Règlemt d'ad°: après avoir consulté les
+L'art. 21. Règlemt d'adon: après avoir consulté les
 
 min. intéressés, (1) il soumet au Parlemt les
 projets de loi tend! soit à accorder soit à
@@ -3358,7 +3356,7 @@ Me : - A an) Late
 [sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 —
 
-[p. 147] Cependant si on examine la rere application faite à
+[p. 147] Cependant si on examine la 1ere application faite à
 — elle se rapproche beaucoup plus de la conception
 que le gouvt avait combattue que de celle qui avait
 prévalu.
@@ -3368,7 +3366,7 @@ fausse conception du régime parlementaire qui réservant
 aux adversaires du gouv! le droit de critique priverait
 ses amis du droit de conseil. Je n'obéis qu'au désir
 d'éviter des fautes qui auraient pour effet non d'assurer
-laccomplisst de l'œuvre nécessaire entreprise en 1901,
+l'accomplisst de l'œuvre nécessaire entreprise en 1901,
 mais de l'exposer à des retours imprévus et aux surprises
 de l'avenir. Je connais trop le fardeau imposé à nos
 successeurs pour former aucun autre souhait que ne pas
@@ -3392,7 +3390,7 @@ devait être associé à son œuvre législative.
 Le sens pas douteux. Les débats ne fournissent qu'une
 brève indication, mais elle atteste combien peu la question paraissait douteuse.
 
-L'art. 21 du Règlemt d'Ad® publique du
+L'art. 21 du Règlemt d'Adon publique du
 
 porte la disposition suivante:
 Cette disposition arrêtée d'accord avec le
@@ -3405,11 +3403,11 @@ Bérenger — séance du 19 juin.
 dirige sa critique contre l'attribution au Parlemt du
 droit d'autoriser ou de ne pas autoriser — il (x) soutenait
 que l'autorisation par une loi constituait une procédure
-peu favorable aux Congregt — et parlant alors de la
+peu favorable aux Congregts — et parlant alors de la
 procédure non au point de vue des autor. mais des
 refus :
 
-En cas de non autorisation c'est bien autrem! grave.
+En cas de non autorisation c'est bien autremt grave.
 
 Et ici permettez-moi une question incidente sur laquelle
 il faudrait bien que nous fussions éclairés. Sera-ce devt
@@ -3423,7 +3421,7 @@ NE À ille de papier ministre tome
 [p. 151] La Comm°" a demandé une modification
 Disposition nouvelle.
 
-Avis du 20 gbre 1901 — [au crayon]
+Avis du 20 9bre 1901 — [au crayon]
 
 Alors méthode qui a permis de mettre
 au jour.
@@ -3443,7 +3441,7 @@ C'est contre cette procédure que je me
 [sur feuillet jaune, à l'encre, à l'intérieur de [p. 153] la cote précédente]
 La C°* a demandé une modification à cette procédure.
 Le C d'État saisi à nouveau a modifié le règlemt
-d'ad® publique du —
+d'adon publique du —
 
 Disposition nouvelle
 
@@ -3525,7 +3523,7 @@ missionnaires. L'art 13 avait prévu le cas, il fournissait
 la solution.
 
 Il permettait de rejeter tout ce qui concernait les
-écoles, de retenir et d'autoriser les établiss‘t de bienfaisance.
+écoles, de retenir et d'autoriser les établisst de bienfaisance.
 
 [sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 
@@ -3564,7 +3562,7 @@ au mois d'août, fermeture d'écoles
 [au crayon bleu]
 fondées sous le régime de la loi de
 et lesquelles aucune autor. demandée
-depuis le 1° juillet rgox.
+depuis le 1° juillet 1901. Recours possible —
 les intéressés ont suivi d'autres
 inspirations…
 
@@ -3639,7 +3637,7 @@ intransigeance en colère. et paradoxe singulier ceux-là
 qu'on s'est imaginé frapper triomphent et ce sont les
 autres qui sont humiliés.
 
-Si de ces événem! qui sont d'hier je remonte un
+Si de ces événemts qui sont d'hier je remonte un
 peu plus haut, si j'évoque le souvenir des élections de
 1902 dont j'ai pu suivre sur tout le territoire les moindres
 incid' et les plus graves, jamais période électorale ne
@@ -3667,8 +3665,8 @@ Eh bien oui, il faut le leur demander.
 (1) de justes retours en surcharge.
 [à l'encre, sur feuille de papier ministre formant cote
 
-[p. 169] Le propre de l'esprit gouvern‘!
-n'allons pas au delà de ce que apons
+[p. 169] Le propre de l'esprit gouvernal
+n'allons pas au delà de ce que ns avons mûrement résolu.
 Nous avons voulu.
 Cette constante préoccupation dictée
 par l'esprit de prévoyance — de politique autant que de mesure —
@@ -3909,8 +3907,7 @@ et dont le souvenir est d'hier.
 6) faire tomber... l'État en surcharge.
 (6) Rayé: vous voulez.
 (2) IL faut... comm°”" en surcharge.
-,. ( il ne faut pas qu'on puisse dire Le
-Ray: éoites qu'il soit possible de dire Telles ont été pronon,
+,. ( il ne faut pas qu'on puisse dire évitez qu'il soit possible de dire Telles ont été pronon-
 cées sans défense et sans débats.
 (8) Accomplissons.... lois en surcharge. [à l'encre, sur feuille de papier ministre formant cote
 
@@ -4013,11 +4010,11 @@ aucun problème religieux.
 La politique doit tenir compte des faits et il n'en est
 pas de plus considérable que ce fait historique qui
 s'appelle le catholicisme: traversant tous les âges jusqu'à la réforme avec le monopole de l'enseignemt
-moral. il a représenté pour le peuple sa part d'idéal et
+moral, il a représenté pour le peuple sa part d'idéal et
 d'éducation et aujourd'hui encore il est pour tous ceux
 et presque indifférentes endormies y vibrent parfois avec une
 
-ï quil en est. tout entier, en surcharge. — que l'on croit desséchées, surajouté. — réveille, en surcharge au lieu de développe.
+soudaineté surprenante ». qu'il en est. tout entier, en surcharge. — que l'on croit desséchées, surajouté. — réveille, en surcharge au lieu de développe.
 surajouté. —
 
 On lit encore: « que sous un choc imprudent certaines fibres
@@ -4151,8 +4148,8 @@ une nouv. loi destructrice de la première.
 
 [à l'encre, sur feuillet de papier blanc]
 
-L'application de la loi qui allait être votée intéresserait des milliers [70.000] (1) de personnes. elle impliil Waldeck-Rousseau
-[p. 192] quait dans tous les départ" et dans toutes les communes
+L'application de la loi qui allait être votée intéresserait des milliers [70.000] (1) de personnes. elle [p. 192] impli-
+quait dans tous les départ" et dans toutes les communes
 une transformation des services de l'enseignement, des
 œuvres d'assistance proprt dite, de celles qui concernant l'enfance coexistaient avec l'école. — On ne pouF: vait, je le pensais du moins, compter qu'il fût possible
 d'exécuter en quelques mois une loi dont le vote avait
@@ -4487,7 +4484,7 @@ adressée au gouvernement, le 27 mars 1904, sur
 les retraites ouvrières; [Cap-d'Ail, 19 mars 1904]
 Projet de discours contre la séparation des Églises
 et de l'État 35 Projet de discours au Sénat écrit par
-M. Waldeck-Rousseau après son dernier minisF tère;
+M. Waldeck-Rousseau après son dernier ministère;
 Résumé de l'affaire et documents annotés; un
 télégramme circulaire de la Sûreté aux commissaires spéciaux, du 9 mai 1902, jour de la fuite
 des Humbert, à cinq heures du soir; en marge,
@@ -4532,14 +4529,12 @@ des démarches d'autorisation déposées sur le
 bureau du Sénat; ne
 
 Collège de France. — Premier semestre 190-190
-Man: — MM. les lecteurs et professeurs ouvriront leurs co: urs
+Man: — MM. les lecteurs et professeurs ouvriront leurs cours le lundi 5 décembre 1904.
 Philosophie moderne. — M. Bergson, membre de
 l'Institut, Académie des Sciences morales et politiques, -
 le traitera de l'Évolution du problème de la liberté, les
-vendredis, à quatre heures trois quarts. Il corRnenene 19)
-‘INA elques passages des Premiers principes de Herbert
+vendredis, à quatre heures trois quarts. Il commentera quelques passages des Premiers principes de Herbert
 Spencer, les samedis, à quatre heures.: »4
 
-Nous mettons le présent cahier dans le nee
-48 cinquième cahier de la sixième série: un cahier vert
-« de XVI+ 216 pages; grand jésus; nous le
+Nous mettons le présent cahier dans le commerce; cinquième cahier de la sixième série: un cahier vert
+« de XVI + 216 pages; grand jésus; nous le

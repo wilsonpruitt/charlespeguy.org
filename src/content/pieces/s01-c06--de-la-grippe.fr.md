@@ -62,7 +62,7 @@ comme il convient à un convalescent. Pour quelles raisons vouliez-vous échappe
 
 [p. 3] je savais que ma mort causerait une épouvantable souffrance à quelques-uns, une grande souffrance à plusieurs, (34
 une souffrance à beaucoup.
-— Bien. Nous sommes ainsi reconduits de la consi-
+— Bien. Nous sommes ainsi reconduits de la considération de la mort à la considération de la douleur et du mal.
 — J'aurais eu de la peine réciproquement si je m'étais
 représenté que la mort consistait sans doute à quitter
 les survivants. Mais je n'arrivais pas à me donner cette
@@ -284,7 +284,7 @@ propre sentiment. —
 
 J'entends, docteur; et je n'adresserai ma réponse
 qu'à ce philosophe Euthyphron, cet homme au sens
-droit, qui, dansles premiers jours du mois de mai 1871...
+droit, qui, dans les premiers jours du mois de mai 1871...
 
 — Vive la Commune! citoyen.
 — … qui dans les premiers jours du mois de mai 1871,
@@ -390,7 +390,7 @@ plus facile à organiser que les communications interplanétaires. Et cela n'est
 à M. Renan — je dirai plus: en attendant que nous ayons
 socialisé, universalisé la culture, si je m'arrête à la
 considération du présent soucieux et d'un avenir prochain, dans le village où nous demeurons, celui que
-vous nommez le magister, celui qu'on nommaitnaguère
+vous nommez le magister, celui qu'on nommait naguère
 
 le maître d'école, et que nous intitulons sérieusement.
 l'instituteur n'est pas un homme insupportable au contemplateur tranquille. Et il est un auxiliaire indispensable au contemplateur inquiet, que nous nommons
@@ -640,7 +640,7 @@ valent ce commentaire. Alors on distinguerait les discontinuités de la pensée 
 continuité de la phrase, du mouvement. Alors on apercevrait les inconsistances de la pensée admirablement
 maintenues par la tenue de la forme. Alors on demanderait au moins quelques définitions préalables.
 
-— Ilest vrai, docteur, que ces dialogues, souples et
+— Il est vrai, docteur, que ces dialogues, souples et
 
 merveilleux, réconcilient avec ces excès de définition
 
@@ -649,7 +649,7 @@ souples et moins merveilleux. Ils réconcilieraient
 presque avec les manies scolastiques. Ils réconcilient
 avec tous les échafaudages de Kant. Ils font aimer plus
 que jamais les bonnes habitudes scolaires des honnêtes professeurs de philosophie. Et même ils feraient
-aimer les gens qui ont eu souci de bGralipton. Et ils
+aimer les gens qui ont eu souci de baralipton. Et ils
 feraient pardonner aux jésuites leurs —
 Vous parlez de Kant, mon ami: quelle ignorance
 — voulue — ou quelle méconnaissance des frontières
@@ -1120,7 +1120,7 @@ qu'ils ne purent s'empêcher de le témoigner, disant que
 c'était une marque d'appréhension à quoi ils ne s'attendaient pas de sa part. Mon frère, voyant l'émotion que
 cela avait causée, en fut fâché, et me dit: J'eusse
 voulu communier; mais puisque je vois qu'on est surpris de ma confession, j'aurais peur qu'on ne le fût
-davantage; c'est pourquoi il vaut mieux diftérer.
+davantage; c'est pourquoi il vaut mieux différer. M.
 le curé ayant été de cet avis, il ne communia pas.
 Cependant son mal continuait; comme M. le curé le venait voir de temps en temps par visite, il ne perdait pas
 une de ces occasions pour se confesser, et n'en disait
@@ -1133,7 +1133,7 @@ les médecins: mais, quoi qu'ils pussent dire, il dit toujours qu'il était en d
 
 [p. 40] La fin du paragraphe est de la pauvreté.
 Il joignait à cette ardente charité pendant sa maladie une patience si admirable, qu'il édifiait et surprenait
-toutes les personnes qui étaient autour de lui, et üil
+toutes les personnes qui étaient autour de lui, et il
 
 disait à ceux qui témoignaient avoir de la peine de
 voir l'état où il était, que, pour lui, il n'en avait pas,et.

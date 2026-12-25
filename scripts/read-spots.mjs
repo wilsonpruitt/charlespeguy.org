@@ -24,6 +24,41 @@ if (rest.includes("--count")) {
   const t = (await Promise.all(jobs.slice(0, 6).map((j) => api.messages.countTokens(params(j))))).map((r) => r.input_tokens);
   console.log("input tokens per page", t, "input cost for all", ((t.reduce((a, b) => a + b) / t.length) * jobs.length * PRICE[0] / 1e6).toFixed(3)); process.exit();
 }
+// --batch N: send the next N pages whose image is on disk, at half price. --poll: collect whatever has ended.
+// State is DIR/batches.json; a page already in a batch is never sent again. DIR/sending marks a send whose outcome is unknown.
+if (rest.includes("--batch") || rest.includes("--poll")) {
+  const sf = `${dir}/batches.json`, rf = `${dir}/${model}.json`, flag = `${dir}/sending`;
+  const st = fs.existsSync(sf) ? JSON.parse(fs.readFileSync(sf, "utf8")) : [], res = fs.existsSync(rf) ? JSON.parse(fs.readFileSync(rf, "utf8")) : {};
+  const save = () => { fs.writeFileSync(rf, JSON.stringify(res)); fs.writeFileSync(sf, JSON.stringify(st, null, 1)); };
+  if (rest.includes("--poll")) for (const b of st.filter((b) => !b.done)) {
+    const r = await api.messages.batches.retrieve(b.id); console.log(b.id, r.processing_status, JSON.stringify(r.request_counts));
+    if (r.processing_status !== "ended") continue;
+    b.usd = 0; b.bad = {};
+    for await (const it of await api.messages.batches.results(b.id)) {
+      if (it.result.type !== "succeeded") { b.bad[it.custom_id] = it.result.type; continue; }
+      const m = it.result.message, u = m.usage;
+      b.usd += ((u.input_tokens + (u.cache_creation_input_tokens ?? 0) * 1.25 + (u.cache_read_input_tokens ?? 0) * 0.1) * PRICE[0] + u.output_tokens * PRICE[1]) / 2e6;
+      try { if (m.stop_reason !== "end_turn") throw 0; res[it.custom_id] = JSON.parse(m.content.filter((c) => c.type === "text").map((c) => c.text).join("")).items; }
+      catch { b.bad[it.custom_id] = m.stop_reason; }
+    }
+    b.done = true; save();
+  }
+  const fin = st.filter((b) => b.done), spent = fin.reduce((a, b) => a + b.usd, 0), n = fin.reduce((a, b) => a + b.ids.length, 0);
+  const each = n ? spent / n : 0.013, open = st.filter((b) => !b.done).reduce((a, b) => a + b.ids.length, 0);
+  console.log(`spent $${spent.toFixed(2)} on ${n} pages ($${each.toFixed(4)} each) | waiting ${open} | read ${Object.keys(res).length} of ${jobs.length} | not usable`, JSON.stringify(Object.assign({}, ...fin.map((b) => b.bad))).slice(0, 600));
+  if (rest.includes("--batch")) {
+    if (fs.existsSync(flag)) throw new Error(`${flag} exists: an earlier send did not report back. Check the batch list before sending more.`);
+    const sent = new Set(st.flatMap((b) => b.ids)), ok = (j) => { try { const f = fs.readFileSync(`${dir}/${j.image}`); return f.length > 5000 && f.at(-2) === 0xff && f.at(-1) === 0xd9; } catch { return false; } };
+    let mb = 0; // a batch may be 256 MB, and base64 adds a third
+    const W = jobs.filter((j) => !sent.has(j.id) && ok(j)).slice(0, Number(rest[rest.indexOf("--batch") + 1])).filter((j) => (mb += fs.statSync(`${dir}/${j.image}`).size / 1e6) < 165);
+    const worst = spent + (open + W.length) * each * 1.3; console.log(`sending ${W.length}; total would be at most about $${worst.toFixed(2)}`);
+    if (!W.length || worst > cap) throw new Error("nothing to send, or over the cap");
+    fs.writeFileSync(flag, W.map((j) => j.id).join(" "));
+    const b = await api.messages.batches.create({ requests: W.map((j) => ({ custom_id: j.id, params: { ...params(j), max_tokens: MAX } })) }, { maxRetries: 0, timeout: 9e5 });
+    st.push({ id: b.id, created: b.created_at, ids: W.map((j) => j.id) }); save(); fs.unlinkSync(flag); console.log("sent", b.id);
+  }
+  process.exit();
+}
 const ledger = `${dir}/spend.json`, spend = fs.existsSync(ledger) ? JSON.parse(fs.readFileSync(ledger, "utf8")) : [];
 const total = () => spend.reduce((a, s) => a + s.usd, 0); let held = 0;
 const out = `${dir}/${model}.json`, done = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, "utf8")) : {};

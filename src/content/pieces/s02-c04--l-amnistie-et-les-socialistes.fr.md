@@ -156,7 +156,7 @@ patriotique des partis radicaux et radicaux-socialistes soient à jamais anéant
 On a donc été vaincu. Nous laissons de côté tous
 les résultats indirects de cette prodigieuse Affaire,
 qui a si fortement mis à nu les conditions politiques
-etsociales dela France actuelle. Ces résultats ne sont
+etsociales de la France actuelle. Ces résultats ne sont
 l'œuvre de personne: ils se sont naturellement produits. Mais pour ce qui relevait de notre action spécifiquement propre, c'est un échec que nous avons subi.
 Les éléments bourgeois libéraux ont seuls triomphé:
 ils ont conquis le pouvoir, et ils veulent le garder.

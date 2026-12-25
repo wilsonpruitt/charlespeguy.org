@@ -132,14 +132,13 @@ politiques.
 Conférences, leçons. — Enseignement professionnel.
 Fêtes, soirées artistiques et récréatives. — Personnel enseignant.
 
-[p. 12] Chorales, cercles de lecture et de déclamation. — Excur-
-CNRS sions et sports. — Patronages. — Mutualités, etc.
+[p. 12] Chorales, cercles de lecture et de déclamation. — Excursions et sports. — Patronages. — Mutualités, etc.
 4° Fédérations départementales et régionales
 Rapports avec les Universités populaires voisines.
 - Organisation de la Fédération, s'il y a lieu. —
 La Nous vous prions donc de vouloir bien écrire de suite à
 
-H. Ablonet, à l'Union Moufjetard, 76, rue Mouffetard,:
+H. Ablonet, à l'Union Mouffetard, 76, rue Mouffetard,:
 Lee Paris (5°): 1° si votre Université populaire est disposée, en.
 à principe, à adhérer au Congrès; 2° si vous avez des observations à faire au programme provisoire ci-dessus exposé;
 3° lui donner une liste des adresses de toutes les Universités populaires de votre région, pour que nous puissions
@@ -171,18 +170,18 @@ deuxième circulaire suivante::
 Monsieur et cher camarade,
 Sur l'initiative de la Fédération des Universités populaires de Paris et de la banlieue, un Congrès National des
 Universités populaires aura lieu à Paris les dimanche 22 et
-lundi 23 mai 1904 (Pentecôte). Ce Congrès se tiendra dans les locaux de l'Union Mouf-
+lundi 23 mai 1904 (Pentecôte). Ce Congrès se tiendra dans les locaux de l'Union Mouffetard, 76, rue Mouffetard (5e arr.).
 Comité d'organisation a été constitué sous la présidence de M. Gabriel Séailles, professeur à la Sorbonne,
 ; résident de la Société des Amis des Universités populaires; il comprend en outre:
-Secrétaire: H. ABLoNET, ouvrier ciseleur (de l'Union Mouf-;
-Secrétaire-adjoint: HAULTECŒUR, employé (de l'Université
+Secrétaire: H. ABLoNET, ouvrier ciseleur (de l'Union Mouffetard);
+Secrétaire-adjoint: Haultecœur, employé (de l'Université
 populaire Emile Zola) ;
 Trésorier: G. Paire, employé (de l'Université populaire la Fraternelle); -
 Fédération des Universités populaires de Paris (de l'Université populaire Germinal, de Nanterre);
-CLarr, employé au Syndicat des Chemins de fer (de l'Université populaire La Fraternelle);
+Clair, employé au Syndicat des Chemins de fer (de l'Université populaire La Fraternelle);
 : Ch. Guieysse, administrateur de Pages libres, ancien
 secrétaire de la Société des Universités populaires;
-Paul Kasror, employé, secrétaire de la Fédération des
+Paul Kastor, employé, secrétaire de la Fédération des
 Universités populaires de Paris (de l'Université populaire
 le Foyer du Peuple);
 - Ed. Marx, voyageur de commerce (de l'Université populaire du X:);
@@ -242,8 +241,7 @@ populaires qui veulent adhérer au Congrès (même celles
 qui ont déjà envoyé une adhésion provisoire) sont priées
 
 [p. 16] de remplir la formule ci-jointe et de la renvoyer le plus tôt
-possible au secrétaire, accompagnée d'un mandat ou bonM4) poste de: haie
-._ 5 francs pour les Universités populaires; bi:
+possible au secrétaire, accompagnée d'un mandat ou bon-poste de: 5 francs pour les Universités populaires; bi:
 ‘NRA 10 francs pour les Fédérations.
 Chaque Université populaire a droit à deux délégués,
 chaque Fédération à quatre délégués. (Les dames peuvent
@@ -256,8 +254,7 @@ populaires adhèrent au Congrès et y envoient leurs délégués personnels. Cep
 Universités populaires que leurs moyens financiers ou
 toute autre cause empêcheraient de déléguer un de leurs
 membres, il a été décidé que les Universités populaires
-adhérentes pourraient se faire représenter par un délégué #4
-te d'une autre Université populaire ou par un camarade!
+adhérentes pourraient se faire représenter par un délégué d'une autre Université populaire ou par un camarade!
 parisien, étant toutefois bien entendu qu'aucun délégué
 ne pourra cumuler plus de deux mandats.
 En aucun cas, les décisions du Congrès ne pourront porter
@@ -353,16 +350,15 @@ le plus.
 [p. 28] Le Congrès procède ensuite à la nomination de ces
 FLRUES bureaux, qui sont constitués comme suit:
 
-Le Président: CAsevirz (Fédération de Paris); Assesseur: -
-RAS ExerTiIER (Troyes); Secrétaire: Mars (Albi); RapporLB teur: Madame Wathier (Université populaire du
+Première Commission: Organisation générale Président: Casevitz (Fédération de Paris); Assesseur: Exertier (Troyes); Secrétaire: Mathis (Albi); Rapporteur: Madame Wathier (Université populaire du
 
-RAS tard); Secrétaire: CHALLAYE (Evreux et Laval); Rapporteur : CLAIR (Fraternelle),
+dixième). Deuxième Commission: Institutions annexes Président: Mercier (Angers); Assesseur: Pernet (Mouffetard); Secrétaire: Challaye (Évreux et Laval); Rapporteur : CLAIR (Fraternelle),
 
 2140 GiRARD (Montrouge); Secrétaire : Madame Maria Vérone (Égalité du neuvième); Rapporteur: Gaston Rabaud
 (Paris).
 Quatrième Commission: Fêtes et Distractions Président: Maurice Bouchor (Paris); Assesseur: Mertz (Meaux); Secrétaire: Coulet (Marseille); Rapporteur: Georges BAER (Foyer du Peuple).
 
-Rae Président: Fcor (Châlons-sur-Marne); Assesseur: SCHAYA cner (Le Mans); Secrétaire: DAuDiIN (Bayonne); Rapporteur: Kastor (Fédération de Paris).
+Cinquième Commission: Fédérations Président: Flot (Châlons-sur-Marne); Assesseur: Schacher (Le Mans); Secrétaire: DAuDiIN (Bayonne); Rapporteur: Kastor (Fédération de Paris).
 
 A 10 heures un quart, les Commissions se réunissent
 dans les bureaux pour lecture et examen détaillé des
@@ -643,8 +639,7 @@ aux rapports déjà existants. LAS
 récréatives du dimanche, des promenades, des fêtes à ». Noël, à Pâques, etc., soit exclusivement pour les enfants
 
 [p. 38] a
-de leurs sociétaires, soit pour tous les enfants se présenpi, tant.!
-Late Nancy donne chaque dimanche une causerie sur un
+de leurs sociétaires, soit pour tous les enfants se présentant. Nancy donne chaque dimanche une causerie sur un
 point de morale. Généralement on a eu de bons résultats,
 mais il faut beaucoup de patience et de dévouement pour
 organiser ces réunions enfantines. Un camarade désirerait
@@ -661,7 +656,7 @@ fêtes enfantines mensuelles organisées spécialement pour
 les enfants d'une institution. Une autre Université populaire, à Paris /quatorzième), a organisé des fêtes où elle a
 invité des enfants des écoles communales. Un camarade
 préconise l'organisation d'écoles de vacances en plein air,
-sur le modèle de Cempuis. À Nancy, l'Université populaire
+sur le modèle de Cempuis. A Nancy, l'Université populaire
 a demandé dans les écoles des listes d'enfants peu heureux
 et de mauvaise santé, elle a trouvé des fonds et a pu organiser des colonies de vacances à la campagne.
 Un camarade de l'Université populaire de Saint-Gilles
@@ -977,7 +972,7 @@ améliorée sensiblement, — 600 francs de réserve en un
 [p. 48] an. — Elle est la plus prospère de celles qui nous ont
 envoyé leurs rapports. Le montant des cotisations
 perçues indique au moins 400 membres. Son dernier
-1.500 francs en caisse, une bibliothèque de 1.010 voArs lumes qu'elle enrichit constamment. Ce résultat est
+1.500 francs en caisse, une bibliothèque de 1.010 volumes qu'elle enrichit constamment. Ce résultat est
 atteint presque sans aide (87 francs de dons). Son loyer
 est peu élevé: 333 francs, le local étant seulement destiné aux services et aux bibliothèques; les conférences
 ont lieu à la justice de paix et à l'hôtel de ville. —
@@ -1188,8 +1183,8 @@ nombre seulement de réponses affirmatives et discuter
 [p. 55] avec eux les dates des conférences. Pour chacun des
 neuf conférenciers nécessaires mensuellement, il fallait
 donc compter::
-Environ 3 lettres pour une réponse aflirRAR CET lait Rte late RUN DID TES
-Environ 1 lettre pour discuterles dates,ci 7 —
+Environ 3 lettres pour une réponse affirmative, ci ........3 timbres
+Environ 1 lettre pour discuter les dates, ci 1 —
 Environ 1 lettre pour mise d'accord, 1 —
 Soit 5 timbres par conférencier ou 45 timbres en tout
 par mois, soit une dépense de..... francs 6,7.
@@ -1249,7 +1244,7 @@ par Université populaire. Les cotisations qui n'auraient
 
 [p. 57] pas été acquittées dans les cinq jours suivant l'assemblée
 générale mensuelle, seraient recouvrées par la poste et le,
-montant en sera augmenté de 50 centimesspour frais de
+montant en sera augmenté de 50 centimes pour frais de
 recouvrement.
 Toute Université populaire en retard de ses cotisations
 ne pourra plus jouir des avantages de la Fédération jusqu'à ce qu'elle se soit remise à jour. Toutefois, dans ce cas,
@@ -1452,13 +1447,12 @@ MoxrreuiL-sous-Bois par semaine
 
 Fêtes et représenta- Conseil de 9 membres actifs élus à
 tions. À reçu 200 fr. l'assemblée générale pour deux ans,
-de la Société des renouvelable par moitié. CommisUniversités popu- sion de contrôle 3 membres élus.
+de la Société des renouvelable par moitié. Commission de contrôle 3 membres élus.
 laires; 100 francs de Les membres adhérents peuvent
-la Ligue de l'Ensei- devenirmembres actifs, après3mois,
-gnement à sa fonda- en payant la cotisation de o franc
+devenir membres actifs, après 3 mois, en payant la cotisation de o franc
 tion. et s'ils sont admis par le Conseil.
 Ne sollicite pas de
-dons pour éviter l'immixtion patronale. A reçu à titre exceptionnel 400 fr. des Conseils Municipal et Général. Elle comprend 5 sections ou Univerlimmixtion patro- sités populaires. Dirigées par un
+dons pour éviter l'immixtion patronale. A reçu à titre exceptionnel 400 fr. des Conseils Municipal et Général. Elle comprend 5 sections ou Universités populaires. Dirigées par un
 nale. À reçu à titre conseil de 20 membres, à raison de
 , exceptionnel 400 fr. 4 membres par section. Assemblée
 semestrielle. Fêtes, représentations. N'accepte que des Conseils Munici- semestrielle.
@@ -1468,7 +1462,7 @@ come des moitié. 33 membres choisis parmi
 ! dons ou Mar membres actifs. Assemblée semestrielle.
 Reçoivent environ Sans statuts, ni conseil, La cotisation
 600 francs par an des 3oo personnes avec lesquelles ils sont en rapports. Sans statuts, ni conseil. La cotisation n'est versée que par les membres
-300 personnes avec organisateurs (15 ou 20) responsalesquelles ils sont bles personnellement des frais géorganisation financière et administrative
+300 personnes avec organisateurs (15 ou 20) responsables personnellement des frais géorganisation financière et administrative
 des ET Trot
 actifs ou honoraires
 
@@ -1486,15 +1480,14 @@ s'en ressent toujours, ce qui est
 d'autant plus regrettable que ses
 cours avaient un réel succès.
 Lors de sa création, a eu un don du Conseil Municipal pour achat de livres.
-Administrée par un Conseil de 13mems::
+Administrée par un Conseil de 13 membres. Depuis qu'elle a accès, pour
 a Conseil ses conférences, à la Bourse du
 Travail, elle reçoit les auditeurs
 Municipal pour achat: Élèy
 ÉTÉ gratuitement et ne prélève la cotisation que sur les membres qui la
 paient volontairement.
-Donateurs: son trésorier, 5oo francs par an; son président l'aide également. Conseil d'administration de 15 memDonateurs: son tréso- bres, élus pour trois ans, renouverier, 500 francs par lable par tiers. Assemblée générale
-an; son président annuelle. Sont électeurs les mem-
-l'aide également. bres ayant payé régulièrement leur
+Donateurs: son trésorier, 5oo francs par an; son président l'aide également. Conseil d'administration de 15 membres, élus pour trois ans, renouvelable par tiers. Assemblée générale
+an; son président annuelle. Sont électeurs les membres ayant payé régulièrement leur
 cotisation pendant un an. -
 
 organisation financière et administrative Dhs
@@ -1506,11 +1499,11 @@ te par mois par famille
 
 [p. 71] etc., etc.
 
-Compte 120 membres actifs et environ 4o membres honoraires. A eu une subvention de ioo francs d'une coopérative et 5o francs de la Caisse des Écoles. Conseil de 12 membres actifs, nomnt et énviron més en assemblée générale pour
+Compte 120 membres actifs et environ 4o membres honoraires. A eu une subvention de ioo francs d'une coopérative et 5o francs de la Caisse des Écoles. Conseil de 12 membres actifs, nommés en assemblée générale pour
 embees Hong. dix-huit mois, renouvelable par
 A ne cube tiers tous les six mois. 5 membres
 Holaran rares suppléants renouvelables tous les
-d'une coopérâtive et six mois. Une commission de
+six mois. Une commission de
 50 francs de la Caisse contrôle de 3 membres, ROUES
 à chaque assemblée. Assemblée
 générale
@@ -1526,8 +1519,7 @@ contrôle du conseil, qui fixe leur
 budget.
 Composée d'ouvriers et employés.
 Conseil de 73 membres élus pour un
-an en assemblée générale. Les adhé-
-Composée d'ouvriers rents votent au bout de six mois.
+an en assemblée générale. Les adhérents votent au bout de six mois.
 et employés. Son budget est équilibré par une
 
 et Recouvrements
@@ -1861,7 +1853,7 @@ aura de plus substantiel, chacun aidant par ses remarques à en mieux pénétrer
 Discussions. — Après conférences, causeries ou lectures, des discussions doivent s'engager: elles ne sont
 pas le moindre moyen d'enseignement et d'éducation.
 D'heureux essais en ce sens ont eu lieu déjà dans plusieurs Universités populaires. Deux conférenciers, par
-dictoires; puis la discussion, tout en restant courtoise,
+exemple, exposent successivement leurs idées contradictoires; puis la discussion, tout en restant courtoise,
 n'est que plus ardente. (1) Parfois les auditeurs, après la
 séance, notent par écrit leurs observations: le terrain
 est ainsi déblayé pour la prochaine réunion. Ailleurs, (2)
@@ -3481,8 +3473,8 @@ Ce qui donne au théâtre de Maurice Pottecher sa valeur
 éducative, c'est d'abord son souci de vérité et son inspiration. Et c'est encore son étonnante variété.
 Les dix pièces représentées sur la scène de Bussang
 depuis 1895 appartiennent en effet aux genres les plus;
-divers; il se trouve dans ce répertoire: un drame rustique:
-(l'Héritage}, une comédie villageoise /C'est le Vent un
+divers; il se trouve dans ce répertoire: un drame rustique
+(l'Héritage), une comédie villageoise /C'est le Vent un
 drame historique /Liberté), un drame légendaire /Morte-
 : ville}, une féerie /Chacun cherche son trésor), une farce QUE
 VÉcu d'argent), et même une tragédie /Macbeth}.
@@ -3700,7 +3692,7 @@ financière et administrative; tableaux synoptiques; désignation des Universit�
 moyens financiers ; cotisations ; membres actifs ;
 membres adhérents ou participants; membres
 honoraires; dons, subventions, allocations; organisation; fédération parisienne des Universités
-hérentes et recouvrements; compte des disponibilités de la fédération parisienne des Universités
+populaires, nombre d'Universités populaires adhérentes et recouvrements; compte des disponibilités de la fédération parisienne des Universités
 populaires ; 1902, 1903, 1904; disponible, monument Zola, fêtes, matinées, Saint-Louis, totaux ;
 Séance du Lundi 23 Mai, matin.........
 Plusieurs lettres et télégrammes d'excuses;
@@ -3750,7 +3742,7 @@ concluent logiquement à créer, après la Fédé- Me
 
 ration Nationale, une Fédération Internatio- 1%
 
-nale des Universités populaires ou organisations similaires; Auvers-sur-Oise; Fontenayen-Vendée; Fédération post-scolaire des Deux-Sèvres; le Mans; Montreuil; la Fraternelle;
+nale des Universités populaires ou organisations similaires; Auvers-sur-Oise; Fontenay-en-Vendée; Fédération post-scolaire des Deux-Sèvres; le Mans; Montreuil; la Fraternelle;
 rejette la création d'une fédération nationale;
 discussion, réponse, d'accord avec la majorité;
 l'Effort de Montrouge; un Bulletin des Universités populaires; une mutualité des Universités

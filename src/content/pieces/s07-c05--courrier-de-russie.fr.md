@@ -695,7 +695,7 @@ depuis cette date, changé une virgule.
 Ce texte appellerait des commentaires infinis. Nos
 abonnés les feront eux-mêmes, en eux-mêmes, dans le
 secret de leur cœur. Ils seront eux-mêmes saisis par
-cette opposition saisissante entre les lenteurs et les inade.: boutissements du mouvement libéral constitutionnel et
+cette opposition saisissante entre les lenteurs et les inaboutissements du mouvement libéral constitutionnel et
 toute l'abrupte soudaineté du soulèvement populaire.
 Moi qui lis tant d'épreuves et qui devrais être blasé, la
 contrariété en forme de choc de ces deux premières

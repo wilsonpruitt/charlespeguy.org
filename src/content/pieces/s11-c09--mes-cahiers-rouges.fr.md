@@ -12,9 +12,7 @@ périodique paraissant tous les deux dimanches
 
 DU MÊME AUTEUR
 
-aux Cahiers de la Quinzaine Se
-Fes LEE Le présent petit index donne automati- RARE
-ie" MESURES quement pour tout volume et pour tout À
+aux Cahiers de la Quinzaine Le présent petit index donne automatiquement pour tout volume et pour tout À
 : 1 1 32808 ne: le numéro d'ordre de ce cahier dans
 le classement général de nos collections LES
 TPE complètes, le numéro d'ordre de la série
@@ -25,8 +23,7 @@ que y-17 par exemple doit évidemment se
 218: lire dix-septième cahier de la cinquième
 11, See faut, la date du fini d'imprimer, ou, à son
 défaut, la date du cahier même;
-LE; le prix actuel; nee
-AT: À;: quand il y a lieu, c'est-à-dire pour nos
+LE; le prix actuel; d) quand il y a lieu, c'est-à-dire pour nos
 éditions antérieures et pour nos cinq premières séries, la page du catalogue analytique sommaire où ce cahier se trouve aie
 PRE catalogué.
 Maxime Vuillaume, — mes cahiers rouges, — 1. — une
@@ -57,7 +54,7 @@ sur un lit, voisin de celui sur lequel s'est étendu Ferré.
 Pilotell. Mais dans des suaires.
 — Qu'importe, répond Ferré.
 Le matin, à la première heure du jour, Mégy (2) est
-Wurth (Émile), juge d'instruction au parquet du procureur de
+(1) Wurth (Émile), juge d'instruction au parquet du procureur de
 la Commune (18 mai).
 (2) Mégy (Edmond) commandant du fort dIssy (18 avril), connu
 pour avoir lué d'un coup de pistolet, sous l'Empire, l'agent de
@@ -138,8 +135,7 @@ Un Vengeur s'approche de Veysset, un mouchoir à la main..
 Le prisonnier ne fait aucune résistance.
 Le voilà, debout, la face barrée d'une large bande blanche.
 Il étend les bras.
-— Je vous pardonne ma mort. (1)
-Fes, Les fusils sont en joue.
+— Je vous pardonne ma mort. (1) Les fusils sont en joue.
 — Feu! dit Ferré.
 Veysset, frappé presque à bout portant, reste cependant
 debout... Puis il s'affaisse.
@@ -266,10 +262,10 @@ peuvent être suivis les différents incidents du drame, depuis
 l'arrestation des Pères jusqu'à leur sortie du fort de Bicêtre, le
 jeudi 25 mai. Ce plan (page 93) a été dressé par Lucipia, pour son
 défenseur M' Renoult, lorsqu'il attendait, dans la prison, l'heure
-ù téide comparaître devant le conseil de guerre,!
+de comparaître devant le conseil de guerre,!
 
 [p. 21] à Glasgow, le 11 décembre 1871.
-L'NFa rare 150 Bucelench Street.
+150 Bucelench Street.
 Mon cher Maitre,
 Vous me priez de vous dire tout ce que je sais à propos
 des Dominicains d'Arcueil. Voici:
@@ -358,9 +354,7 @@ renseignements pour son journal. (1)
 
 Je ne sais si j'arrivai à temps et je ne puis rien en dire,
 
-car, au moment de mon arrivée, l'attitude des gardes natio-
-
-…. (1) Lucipia faisait partie de la rédaction du Crt du Peuple de
+car, au moment de mon arrivée, l'attitude des gardes natio- (1) Lucipia faisait partie de la rédaction du Crt du Peuple de
 
 Vallès. Sa présence au fort de Bicêtre et à Arcueil le jour de l'arrestation des Dominicains le fit comprendre dans les poursuites.
 
@@ -378,39 +372,36 @@ de Wroblevski. — B. B. B. Casernements des bataillons fédérés.
 les tranchées.
 
 nes ‘aatres otages an.
-726 [p. 24] naux ne me parut nullement violenie, ostilité de
-ee. quelques-uns ne se traduisait que par quelques plaisanteries
-…._ 7 d'un goût douteux que je fis cesser immédistement
+726 [p. 24] naux ne me parut nullement violente, et l'hostilité de
+quelques-uns ne se traduisait que par quelques plaisanteries
+d'un goût douteux que je fis cesser immédiatement.
 Cependant je ne pouvais rester là toute La soirée, mes
 occupations m'appelant ailleurs, et quittant l'École, je ne
 4 pouvais plus répondre de rien. Que faire! Pour apprécier à
 sa juste valeur la résolution que j'ai prise alors, je vous conseillerai de prendre l'avis de M. Turquet (1) et des généraux
-Chanry Langourian, à qui je n'ai pu rendre service qu'en
+Chanzy et Langourian, à qui je n'ai pu rendre service qu'en
 les jetant en prison et le revolver au poing. Je rassemblai
 donc quelques hommes de cœur que je chargeai à haute
-É woix de conduire les Pères à Bicètre, en rendant les officiers.
+É woix de conduire les Pères à Bicêtre, en rendant les officiers.
 5 commandant des bataillons et compagnies responsables sur
-En leur tête de la non-exécution de mes ordres: je fis parürle
-13 xor°, qui se rendit immédiatement aux tranchées, et prenant
-une voiture, je ramenai avec moi Luacipia, que je voulais
+En leur tête de la non-exécution de mes ordres: je fis partir
+le 101e, qui se rendit immédiatement aux tranchées, et prenant
+une voiture, je ramenai avec moi Lucipia, que je voulais
 charger d'une lettre pour la Commune dans le cas où
-la gravité des circonstances m'empêcherait de quitter le fort
-Jemmenai également avec moi un assistant de l'École dont
+la gravité des circonstances m'empêcherait de quitter le fort.
+J'emmenai également avec moi un assistant de l'École dont
 je voulais connaître la version sur ce qui venait de se.
 passer. Cet homme fut mis en liberté immédiatement après
 EU. - m'avoir fait son récit.
-Le soir, les Dominicains furent appelés au fort, et, àce —
+Le soir, les Dominicains furent appelés au fort, et, à ce moment, l'attitude des gardes nationaux étant complètement changée, je me vis obligé d'improviser un juge d'instruction
 que je chargeai d'informer immédiatement, et, dans des
-_…. circonstances aussi graves, Lucipia n''hésita pas à m'eider
+circonstances aussi graves, Lucipia n''hésita pas à m'eider
 PPT en acceptant ces compromettantes fonctions. Il y passa
 presque toute La nuit. Pendant ce temps, je me rendais au quartier général de
-Wroblevski, pour savoir comment un pareil acte avait pu -
-_.. -
-s'exécuter à mon insu: l'ordre était venu de la Guerre, qui
+Wroblevski, pour savoir comment un pareil acte avait pu s'exécuter à mon insu: l'ordre était venu de la Guerre, qui
 prétendit l'avoir reçu du Comité de Salut Publie. Le Comité
-n'était pas réuni quand j'arrivai à l'Hôtel de Ville, et, à mon …
-; {1) Edmond Turquet, député, arrêté le 19 mars avec les généraux
-a nu. Chanry de Langourian. (Voir plus loin (page 35) la note de
+n'était pas réuni quand j'arrivai à l'Hôtel de Ville, et, à mon (1) Edmond Turquet, député, arrêté le 19 mars avec les généraux
+Chanzy et de Langourian. (Voir plus loin (page 35) la note de
 Gaudin de Villaine)
 
 [p. 25] retour au fort, je trouvai un ordre qui m'enjoignait de ne
@@ -472,8 +463,7 @@ village.
 A la même distance, à peu près, mais à droite, était
 ) une seconde redoute, les Hautes-Bruyères.
 Hautes-Bruyères et Moulin-Saquet, gardées toutes
-deux par des bataillons d'élite. (1),
-2% Le Moulin-Saquet dominait toute la plaine qui s'étend
+deux par des bataillons d'élite. (1) Le Moulin-Saquet dominait toute la plaine qui s'étend
 de Villejuif à la Seine, et de Vitry à Choisy-le-Roi, cou-
 (1) La 13° légion, commandée par Serizier, se composait des 42°,
 
@@ -658,8 +648,7 @@ même temps que les deux généraux, prit la parole pour
 rappeler les faits, et rendre justice à ceux qui les avaient
 sauvés de la fureur de la foule. Parmi ces sauveurs:
 …. Léo Melliet et Serizier.
-Arrêté dans la matinée du 19 mars 1871, — écrit M. Gaudin de Villaine — aux fortifications de Paris, près la gare Ne
-._ … d'Orléans, avec le général de Langourian, traînés de là et à
+Arrêté dans la matinée du 19 mars 1871, — écrit M. Gaudin de Villaine — aux fortifications de Paris, près la gare d'Orléans, avec le général de Langourian, traînés de là et à
 travers les faubourgs déjà en insurrection, jusqu'à la
 prison du Secteur de l'avenue d'Italie, nous y retrouvâmes:
 le général Chanzy et d'autres prisonniers. À
@@ -1137,7 +1126,7 @@ Le jour où la poudrière du Gros-Caillou sauta, je me rende dais en voiture dé
 camarade de la guerre du Mexique, le colonel Kodolich,
 aide de camp de l'empereur Maximilien, et à ce moment-là
 aide de camp de l'empereur d'Autriche.
-Avenue de La Motte Picquet, nous offrimes notre voiture.
+Avenue de La Motte Picquet, nous offrîmes notre voiture.
 pour transporter les blessés du Gros-Caillou et nous rendîmes à pied chez Razoua, à qui je présentai le colonel
 Kodolich. Nous primes l'absinthe ensemble, et le colonel
 fut émerveillé de l'ordre et du calme qui régnaient à l'École
@@ -1161,10 +1150,9 @@ bien cordiales salutations.:
 Jamais une parole amère. Jamais un regret. Ilpourrait être à Versailles, tranquillement assis sur le velours
 rouge de son fauteuil législatif. Toucher, chaque mois,
 à la caisse de l'Assemblée, la bonne prébende. Il est à
-Genève. Sans ressources. SARA
-Ilne fait entendre aucune plainte.
-Son devoir était de venir combattre aux côtés de ceux de
-_._ qui lui avaient donné leurs voix.
+Genève. Sans ressources. Il
+ne fait entendre aucune plainte.
+Son devoir était de venir combattre aux côtés de ceux qui lui avaient donné leurs voix.
 Il les a rejoints. Sans s'interroger une minute. Sans
 …—. se demander s'il marchait vers la victoire ou vers la
 défaite. Vers l'exil. Vers la mort peut-être.
@@ -1213,9 +1201,7 @@ où il va lire ses journaux de France, l'absinthe évocatrice de rêves, la blag
 économe, sobre, heureuse... en attendant de revoir la
 Patrie.
 
-[p. 51] STARS RAZOUA ; -
-
-À css A Zurich, où je suis depuis quelques jours. Une
+[p. 51] la mort A Zurich, où je suis depuis quelques jours. Une
 dépêche.
 O stupeur. Razoua est mort.
 C'est un ami de Genève qui m'annonce la fatale
@@ -1253,7 +1239,7 @@ et la crinière ont pris, dans l'exil, des tons d'argent.
 Humbert, toujours parlant, discutant, appuyant ses
 arguments de coups de poing sur la table. Gill, qui n'a
 pas quitté Paris, et qui, comme jadis, porte beau.
-Cournet. Avrial. Lissagaray. Les rédacteurs de l'Zntransigeant. Olivier Pain, qui conte ses souvenirs de
+Cournet. Avrial. Lissagaray. Les rédacteurs de l'Intransigeant. Olivier Pain, qui conte ses souvenirs de
 Plevna. (1) Ayraud-Degeorge, Vaughan, Bazire. Le
 peintre Picchio. (2) Tant d'autres.
 Face à face, silencieux, dans un coin isolé, deux qui
@@ -1269,7 +1255,7 @@ sans tribulations.
 Fédérés.
 
 [p. 53] Le noir, c'est Magnin, qui fonda plus tard le Petit
-8 oyen, et mourut eee par un express.
+Troyen, et mourut tragiquement, écrasé par un express.
 L'autre. Jourde, l'ancien délégué aux finances de la
 Commune.
 Jourde et Magnin s'asseyent ainsi tous les jours l'un
@@ -1290,8 +1276,7 @@ Quand la partie est finie, les amis se rapprochent.
 Jourde renversé sur le dos de la banquette, prend un
 temps de repos. Et la conversation s'engage. Comme
 toujours, la Commune.
-De quoi parlerions-nous, si ce n'était des jours inou-
-5 _bliés et inoubliables!
+De quoi parlerions-nous, si ce n'était des jours inoubliés et inoubliables!
 - — Quand j'étais aux finances.
 C'est Jourde qui raconte quelque incident de son
 passage, en avril et mai 71, au ministère de la rue
@@ -1332,8 +1317,8 @@ cordon maçonnique barrant sa redingote — la maçonnerie était alors très en
 auditeurs.
 
 [p. 55] La légende est déjà solidement établie, de son
-habileté firancière, de son intégrité. Son avocat au
-conseil de guerre, Carraby, a lancé le premier
+habileté financière, de son intégrité. Son avocat au
+conseil de guerre, Me Carraby, a lancé le premier
 l'histoire de la femme de Jourde, allant sous le Siège,
 et sous la Commune — la femme d'un ministre! — laver
 son linge au lavoir... Cela ne fait-il pas venir des
@@ -1352,7 +1337,7 @@ tardant à prendre position pour l'un ou pour l'autre, je
 te demandai, puisque tu retournais à Paris, de faire
 presser sur lui par nos amis communs...
 — C'est vrai. Je me rappelle maintenant... C'est Rogeard qui alla trouver Rochefort. Et, le soir même,
-—. lInitransigeant appuyait ta candidature …
+l'Intransigeant appuyait ta candidature …
 — Oui... C'est cela. Et Jourde se désista… Ce fut
 du reste Lagrange qui passa.
 Et je me disais, en causant avec Humbert de cet incident lointain, que j'avais peut-être été cause que
@@ -1396,16 +1381,15 @@ dans une salle d'où je voyais le peloton d'exécution formé
 [p. 57] pour me fusiller. On m'avait déjà dit de me tenir prêt,
 Que arriva un ordre du maréchal, prévenu de l'incident,
 de surseoir à mon exécution...
-Et voilà comment je suis ici. LNAPEES
-- La dernière fois que je vis Jourde, déjà miné parla
+Et voilà comment je suis ici. pauvreté La dernière fois que je vis Jourde, déjà miné parla
 ._ maladie, c'était dans son très modeste logement de la
 rue
 Il partit dans le Midi. Nous ne devions plus le revoir...
 Un matin, on me remit une lettre de deuil.
 Vous êtes prié d'assister aux convoi et enterrement de AVE
-._ décédé à Nice, le 20 mars 1893, à l'âge de 50 ans; quise
-… feront le vendredi 24 courant, à midi précis. LA
-- Nous conduisimes son cercueil, drapé de rouge, au
+._ décédé à Nice, le 20 mars 1893, à l'âge de 50 ans; qui
+se feront le vendredi 24 courant, à midi précis. LA
+- Nous conduisîmes son cercueil, drapé de rouge, au
 PIE à ?
 cimetière Montparnasse.
 Comme tous ceux de la Commune, Jourde était mort
@@ -1524,7 +1508,7 @@ Agréez, avec toute l'estime que j'ai toujours eue pour
 vous, l'assurance de ma profonde amitié. 4]
 CHARLES
 Ancien combattant de Juin 1848, poursuivi
-pour la Nemesis et la Marianne,fondatèur
+pour la Nemesis et la Marianne, fondateur
 de la Libre Pensée de 1869, arrêté en
 août 70, libéré le 5 septembre, membre
 du Comité central du 18 mars,condamné
@@ -1572,8 +1556,7 @@ jours de la Commune. Très fatigué au moment de l'entrée
 des Versaillais dans Paris, il vint me prier de passer la
 nuit à l'Intendance avec Gaudier, me promettant d'être le
 lendemain matin de retour à son poste.
-Il était cinq heures lorsque nous nous réveillèmes, Gau-
-: dier et moi. Nous étions étendus tout habillés dans un;
+Il était cinq heures lorsque nous nous réveillâmes, Gaudier et moi. Nous étions étendus tout habillés dans un;
 fauteuil où se trouvait le coffre-fort dont il (Moreau) avait
 les clefs. Les coups de feu arrivaient jusqu'aux approches;
 du ministère (de la guerre). Je parcourus tous les bureaux.
@@ -1581,7 +1564,7 @@ Déjà tout le monde était parti. Dans la grande salle, les
 armes étaient étendues par terre. Je dus, dans ce terrible
 moment, recevoir un envoyé de l'École Militaire qui venait
 demander des renforts et des ordres, et qui s'en retourna -
-Nous nous décidèmes à partir, Gaudier et moi, à l'Hôtel
+Nous nous décidâmes à partir, Gaudier et moi, à l'Hôtel
 de Ville, avec l'espoir d'y rencontrer Moreau. Le poste du
 ministère prit les armes et barricada la rue. Pendant ce
 temps, Moreau arrivait par la rue de l'Université...
@@ -1653,7 +1636,7 @@ Le général Vinoy a déclaré que le Comité central avait
 commis une faute en ne marchant pas tout de suite sur
 Versailles.
 Eh bien! c'est à te sujet que le Comité avait cru devoir
-donner à Lullier l'ordre de s'emparer, avec des forces sufli4 santes, du Mont-Valérien. On sait comment Lullier se laissa
+donner à Lullier l'ordre de s'emparer, avec des forces suffisantes, du Mont-Valérien. On sait comment Lullier se laissa
 jouer par le commandant de l'armée de Versailles. Venant
 rendre compte de sa mission au Comité, il parla de l'assurance qui lui avait été donnée que le fort ne tirerait pas et
 qu'il laisserait passer les troupes parisiennes.
@@ -2147,7 +2130,7 @@ fois tonner, sur la place de l'Hôtel-de-Ville, les [p. 78] acclamations d'autre
 qu'était resté Privé!
 Je donne un petit coup au carreau de la porte. Privé
 lève le nez.:
-— Entre, me criéft-il sans bouger.
+— Entre, me crie-t-il sans bouger.
 Et continuant : —
 Les clients ne se sont guère montrés aujourd'hui.
 Je t'avertis que je suis maussade... C'est demain le
@@ -2196,7 +2179,7 @@ coin, vite la veste à bas, et la chemise, et si vous pouvez;
 avoir un brin d'eau de cologne ou de vinaigre, frottez dur.
 Ça fait passer la rougeur...
 
-— Te voilà donc au bas du mur du Père-Lachäise? -
+— Te voilà donc au bas du mur du Père-Lachaise?
 — Tu connais le restaurant qui fait le coin du boulevard
 et de la rue du Repos, où nous nous réunissons, à chaque:
 anniversaire, pour aller porter au Mur les couronnes. Cest
@@ -2288,7 +2271,7 @@ soir Mérigot corriger attentivement ses épreuves. Il les
 corrigea courageusement, luttant contre la maladie,
 jusqu'au soir où, en avril 1907, le mal le terrassa et le
 mit au tombeau.
-Nul journal, autre que le Radical, où je fis la « nécro_
+Nul journal, autre que le Radical, où je fis la « nécrologie » du vieux camarade, ne parla de Mérigot. Qui ça,
 Mérigot? Inconnu. Et, cependant, aux plus sombres
 jours du Siège de 1870, ce nom fut jeté par les orateurs
 des clubs à la foule affolée de vengeance et de désespoir.
@@ -2302,7 +2285,7 @@ Favié des tempêtes d'acclamations. Le 29 décembre 1870
 — quelques jours seulement avant le bombardement—
 un orateur monte à la tribune:
 . — Citoyens, s'écrie-t-il, il faut, pour nous délivrer,
-user des moyens les plus barbares. Pourquoi n'userions_ nous pas du feu grégeois! Un savant vient de retrouver
+user des moyens les plus barbares. Pourquoi n'userions-nous pas du feu grégeois! Un savant vient de retrouver
 sa composition mystérieuse depuis les croisades. Il la
 perfectionné. Une seule fusée peut tuer des milliers de
 Prussiens, pourvu seulement qu'ils se touchent...
@@ -2321,7 +2304,7 @@ d'humeur égale, s'occupait déjà de chimie.
 (1) Voici le titre de cette brochure: « Délivrance de Paris. Le Feu
 Grégeois, par G. Mérigot, membre du Comité du Feu Grégeois.
 Administration centrale et Comité du Feu Grégeois, 3, rue de
-YIsly. Bureaux de la souscription, 2, rue Vivienne. »
+l'Isly. Bureaux de la souscription, 2, rue Vivienne. »
 
 [p. 84] Le Siège vint. On était aux premiers jours de
 novembre, quand nous le vîmes entrer un soir, en
@@ -2444,15 +2427,11 @@ le Feu grégeois, dont je n'entendis plus parler
 Radical, courbé, usé avant l'âge, sa calotte de fourrure
 à la main, vint m'apporter mes épreuves.
 
-ne quon
-
-Raoconté par un canonnier de Montmartre (1) FER
+LE 18 MARS Raconté par un canonnier de Montmartre (1) FER
 
 La veille. — Les canonniers de la 9° batterie d'artillerie de la garde nationale — à laquelle j'appartiens—
 réunissent, sur convocation du capitaine, au café
-Michaux, (2) 9, place Pigalle. Vers minuit, je regagne ne
-
-._ mon domicile, 13, rue Saint-André. (3) Je traverse la
+Michaux, (2) 9, place Pigalle. Vers minuit, je regagne mon domicile, 13, rue Saint-André. (3) Je traverse la
 place Saint-Pierre. Tout est désert. La Butte perdue
 dans l'obscurité. Là-haut, les sentinelles veillent sur les
 canons.
@@ -2609,8 +2588,8 @@ On dégringole les pentes. On s'aborde.. Nouvelles
 embrassades.. Ce sont les bataillons de Belleville, avec
 les soldats que l'on a envoyés contre eux, et qui, comme
 ceux des Buttes, ont fraternisé.. Là-haut, c'est une
-Fetes.
-Victoire!.… C'est fini... Il n'y aura pas eu de sang
+fête...
+Victoire!... C'est fini... Il n'y aura pas eu de sang
 versé.
 Neuf heures. — On élève à la hâte des barricades à
 l'entrée des rues qui conduisent aux Buttes. Les soldats du 88 sont toujours là. Il faut s'occuper d'eux...
@@ -2720,19 +2699,18 @@ guerre. -
 Personne ne sortira d'ici.
 Et, quelqu'un ajouta::
 LITE — Nous sommes fichus. Vous resterez avec nous. Il
-n'y avait pas à s'insurger. Nous convinmes d'envoyer
+n'y avait pas à s'insurger. Nous convînmes d'envoyer
 
 un de nous chercher l'ordre de Ferré à la mairie du; Es
-onzième. je
-- _. Delescluze et nous qui l'accompagnions fûmes conduits,
+onzième. Delescluze et nous qui l'accompagnions fûmes conduits,
 
 par les gardes, baïonnettes aux fusils, chez un marchand
 de vins de la place de la Nation. Là, Delescluze se laissa tomber sur une chaise, écroulé,
 tué par la douleur et la honte.
 — Je ne veux plus vivre! répétait-il. Non. Tout est fini
 pour moi.:
-Nous n'attendimes pas l'ordre de Ferré.
-Nous reprimes le chemin de la place Voltaire, et rentrâmes
+Nous n'attendîmes pas l'ordre de Ferré.
+Nous reprîmes le chemin de la place Voltaire, et rentrâmes
 à la mairie, où nous mîmes nos collègues au courant des
 incidents auxquels nous venions d'être mêlés..
 Je n'abandonnais pas cependant le projet.
@@ -2762,7 +2740,7 @@ ETS de
 
 [p. 100] un témoin
 Il y a quelques années de cela, à la suite d'un article!
-sur la mort de Delescluze, je recevais d'un de nrès lecteurs le précieux témoignage suivant. Je le publie, sans
+sur la mort de Delescluze, je recevais d'un de mes lecteurs le précieux témoignage suivant. Je le publie, sans
 rien y changer.
 Paris, le 14 février 1901.
 
@@ -2887,7 +2865,7 @@ voisine ?
 Dorment-ils au pied du Mur, les cent quarante-sept
 qui furent passés par les armes, tout près, le dimanche
 matin, sur le tertre, encore verdoyant aujourd'hui, où
-s'ouvrirent, pour cacher le grand massacre, les épou-:
+s'ouvrirent, pour cacher le grand massacre, les épouvantables
 fosses communes ?
 
 Nous échangions, tout en interrogeant les tombes
@@ -3102,7 +3080,7 @@ Non que nous soyons le moins du monde surpris.
 Mais nous attendons ce que va nous raconter B...
 
 Dans les environs du 16 mai — nous dit notre confrère
-je me trouvais chez le procureur de la République d'alurs,
+je me trouvais chez le procureur de la République d'alors,
 parent — frère ou cousin — du général du même nom, qui
 fut ministre de la guerre.
 
@@ -3323,8 +3301,8 @@ Voici le texte exact, donné par l'Autographe. Les mots
 manquant — le papier avait été déchiré et on n'en a retrouvé que des fragments — sont ici remplacés par des
 points : : .
 F....... archevêque... et les otages, incend.... Tuileries...
-le Palais-Royal et repliez... sur la rue G.....ain des Prés. à
-«.…rocureur de la ….mmun.
+le Palais-Royal et repliez... sur la rue G.....ain des Prés. «
+...rocureur de la ….mmun.
 « Ici tout va bien. »
 
 [p. 119] L'Autographe, après avoir fait remarquer qu'aucun cachet
@@ -3340,7 +3318,7 @@ l'écriture de Rigault a été imitée. Caractères grossis,
 appuyés, hésitants, sans liaison de lettre à lettre, comme;
 cela existe dans l'écriture courante. Cela suffirait déjà à
 faire rejeter la pièce.
-as chirure n'a laissé subsister que les lettres éal, très nettes.
+Le document est daté de Floréal an 79, 3 h. soir. La déchirure n'a laissé subsister que les lettres éal, très nettes.
 Ce n'est pas ial, mais éal, l'é avec boucle et accent.
 Or, depuis le samedi 19 mai, nous ne sommes plus en
 Floréal, mais en Prairial. Les otages ont été exécutés, non
@@ -3348,13 +3326,13 @@ pas en Floréal, mais les 5 et 7 Prairial (mercredi 24 à la Roquette, vendredi 
 Rigault n'aurait certainement pas commis cette faute
 grave de faire mentir le calendrier révolutionnaire.
 La dépêche est adressée au citoyen Latron.….e.
-Qui est ce Latron..e?
+Qui est ce Latron...e?
 L'Autographe, s'appuyant je ne sais sur quoi, traduit CE
 en Latronche.
 Quel Latronche ?
 Consultez l'Officiel de la Commune, ou, plutôt, pour aller
 plus vite, le Livre Rouge de d'Heilly, qui réunit les noms (1) à
-de de ceux qui ont joué un rôle principal ou occupé une fonction, vous ne rencontrerez ni Latronche ni même Latron...e.;
+de de ceux qui ont joué un rôle principal ou occupé une fonction, vous ne rencontrerez ni Latronche ni même Latron...e.
 Et ce Latronche introuvable eût-il existé, pourquoi Rigault:
 eût-il adressé à un vague personnage une dépêche d'une
 telle importance ?
@@ -3737,8 +3715,7 @@ de Londres, après la défaite. Lettres exaspérées.. Son
 séjour, près de nous, à Altorf. Sa vie calme des premiers mois, là-bas, hors la petite ville, locataire d'un
 curé. Puis, un changement subit... Un soir, il est venu
 me prendre, comme d'habitude, pour aller, dans quelque
-petite brasserie, causer des vieux jours... Brusque- HAT
-6 ment, au cours d'une explication, il s'est dressé devant LES
+petite brasserie, causer des vieux jours... Brusquement, au cours d'une explication, il s'est dressé devant LES
 moi. Que voulait-il? Pourquoi me menaçait-il?.. Ah! LHARR
 4 je comprends, maintenant. 1 EST
 7244. J'ai toujours à la main la lettre encadrée de noir. Es
@@ -3746,15 +3723,13 @@ moi. Que voulait-il? Pourquoi me menaçait-il?.. Ah! LHARR
 ont la douleur de vous faire part de la perte cruelle qu'ils
 viennent d'éprouver dans la personne de leur bien-aimé
 mari, père, gendre et beau-frère,
-ses journaliste et docteur ès-lettres (1) 18%
+ses journaliste et docteur ès-lettres (1)
 NÉ A LILLE (FRANCE).
 7 mort à Londres, le 9 octobre 1838, à l'âge de 33 ans
 et deux mois, après une longue et pénible maladie.
 L'enterrement civil aura lieu à New South Gate, au Great
 Northern Cemetery, le dimanche 13 octobre, à trois heures.
-(1) Vermersch n'était pas docteur és-lettres.
-
-autres faits et
+(1) Vermersch n'était pas docteur ès-lettres.
 
 [p. 132] Depuis que, en octobre 1875, moins d'un an après être
 venu m'y retrouver, Vermersch avait quitté Altorf, je

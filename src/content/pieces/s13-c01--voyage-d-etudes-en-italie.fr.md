@@ -45,7 +45,7 @@ Goupil; nous en aurons au moins la photographie.
 M. Gleyre doit venir demain me donner une consultation
 pour « ma fille ». Je voudrais qu'il vienne, et pourtant je
 ne l'attends qu'en tremblant. La malade conserve encore
-des traces de son 1orticolis et j'ai affaire à un terrible
+des traces de son torticolis et j'ai affaire à un terrible
 médecin. S'il allait lui couper bras ou jambes, s'il allait lui
 couper la tête! J'en frémis. — Je compte passer l'hiver pro- MURS
 chain en Italie; si mon tableau n'est pas prêt, eh bien, l'exposition de 1869 devra se résigner à s'en passer. M. Gleyre
@@ -93,8 +93,7 @@ sol vient à manquer sous les pas. (2) Je crois pourtant
 Le: 5 avait raison.
 4 (2) J'ai repris la même idée dans des vers intitulés:
 “ta L'ART RÉALISTE
-L'idéal est bien loin, le réel est vivant.
-Rens Observe avec amour et, dans ton humble sphère,
+L'idéal est bien loin, le réel est vivant. Observe avec amour et, dans ton humble sphère,
 Creuse droit ton sillon et tâche à le parfaire.
 Du fumier surgira le lis pur et l'enfant.
 Mit Ne t'abandonne pas au rêve inconsistant
@@ -135,15 +134,15 @@ l'espère, lui fera honneur un jour.
 Je ne partage pas, tu le penses bien, l'opinion mal sonnante de M. Perrin à ton égard, et ce que tu me dis de ses
 théories m'étonne au dernier point. Je vois avec plaisir
 que tu n'es pas tenté de mordre à son système réaliste, a Ne
-A Quant à Orsel, si, à la volonté qui a fait sa force, il edf; je
+A Quant à Orsel, si, à la volonté qui a fait sa force, il eût
 joint ce je ne sais quoi qu'on appelle sentiment
 ; tique, ou mieux inspiration, il eût été un plus grand)
 peintre. Le travail, le raisonnement, l'analyse sont des cuis
 (1) Au moment de la fondation des ateliers gratuits et HAE
-de l'Ecole des Beaux-Arts. 'MATANMEN
+de l'Ecole des Beaux-Arts.
 
 [p. 15] lités excellentes et même nécessaires, mais n'excluent ni ne
-NE mplacent l'imagination, c'est-à-dire la force eréatrice... -
+NE mplacent l'imagination, c'est-à-dire la force créatrice…
 Une des qualités les plus précieuses de l'artiste c'est de
 marquer à son coin ses œuvres, moins par le faire que par
 l'expression profonde de son sentiment.
@@ -167,7 +166,7 @@ chênes; je ne puis te dire quelle bonne impression m'a
 … faite ton Hamadryade; la tête est charmante; le petit
 élargissement des épaules l'a rendue bien mieux portante;
 — elle peut attendre ton retour en toute sécurité, tu la
-‘là rerras avec grand plaisir.
+reverras avec grand plaisir.
 Paul à sa mère
 de Ce que tu me dis de mon Hamadryade m'a fait plaisir,
 quoique je sache très bien que tu en parles ainsi pour me
@@ -233,7 +232,7 @@ J'ai fait un croquis d'après un charmant tableau de Luini,
 assez peu connu, représentant l'Ivresse de Noé. C'est admirable de clarté, de simplicité et de naturel.
 Au monastère de Saint-Maurice Majeur, Luini a peint
 une série de grandes fresques, avec de nombreuses figures
-de saintes, dont le style rappelle celui des della Robbia.:
+de saintes, dont le style rappelle celui des della Robbia.
 Même lorsqu'il est négligé, son dessin conserve toujours la
 saveur des choses vues; il a quelque chose de joyeux et de:
 jeune, une liberté, une facilité, une souplesse d'exécution
@@ -293,8 +292,7 @@ Il parle sans amertume, attristé mais résigné. Les apôtres
 s'étonnent et s'indignent; ils protestent; leurs visages et
 leurs gestes disent avec énergie les sentiments divers qui
 les animent; peut-être les disent-ils un peu trop. Chez les
-maîtres primitifs, des attitudes simples et graves mar- )
-quaient une sorte de consternation silencieuse, plus émouvante qu'une gesticulation de sourds-muets. Sans doute
+maîtres primitifs, des attitudes simples et graves mar- quaient une sorte de consternation silencieuse, plus émouvante qu'une gesticulation de sourds-muets. Sans doute
 l'artiste a craint de n'être pas compris, mais la mimique
 est un langage qui manque parfois de précision. Un apôtre,
 par exemple, — le second à la droite du spectateur, —
@@ -437,7 +435,7 @@ orchestre: les cuivres rugissent, les clarinettes nasillent,
 les petites flûtes gazouillent, les harpes lancent au ciel
 leurs arpèges enthousiastes, violes et violons, luths,
 guitares et mandolines accompagnent de pizzicati joyeux
-les fioritures suraiguëés des petits soprani célestes qui
+les fioritures suraiguës des petits soprani célestes qui
 braillent à gorge déployée: Hosanna! Gloria excelsis! Et
 
 ) les bassons de ronronner, tandis que triangles et cymbales
@@ -864,7 +862,7 @@ régime: Je me baigne, je me lave avec délices, et je sens
 tomber peu à peu toute cette crasse d'atelier et d'école
 qu'on appelle le chic. Je suis comme un poisson dans l'eau,
 mais dans une eau fortement chargée d'électricité. Jen suis
-tout hors de moi, et tu dois me trouver bien exallé; mais
+tout hors de moi, et tu dois me trouver bien exalté; mais
 je sens que cette exaltation est bonne et salutaire.;
 Contempler de belles choses, c'est pour l'esprit une véritable purification.
 
@@ -945,7 +943,7 @@ j'aime le'mieux ce sont tes dessins. Je crois que M. Perrin
 en sera joliment content. « Les allégories de Giotto m'ont beaucoup plu, quoique
 elles ne soient pas toutes très claires: la Prudence est
 assise à un comptoir et regarde sa montre? Je ne vois
-pas ce qu'elle a de pfudent. L'Imprudence est un sauvage
+pas ce qu'elle a de prudent. L'Imprudence est un sauvage
 ventru tenant une massue, je ne vois pas ce qu'il a.
 d'imprudent.
 
@@ -970,9 +968,9 @@ marchande assise à son comptoir; elle ne s'agite pas, elle
 se regarde dans un miroir, symbole de la méditation réfléchie, ou simplement de la conscience. L'image reflétée par
 le miroir peut aussi représenter la pensée vraie, portrait
 fidèle des choses. La tête est très belle; la photographie
-1 fenlaidit par des demi-teintes trop foncées. Elle est coiffée
+l'enlaidit par des demi-teintes trop foncées. Elle est coiffée
 rien arrière d'une sorte de masque; ce second visage, qui
-198. ést celui d'un vieillard, exprime la mémoire, l'expérience
+est celui d'un vieillard, exprime la mémoire, l'expérience
 qui nous sert de guide dans la vie. La Prudence tient un
 compas: Ne doit-elle pas mesurer avec soin toutes choses?
 PAR En, face est Stultitia, la Folie ou la Sottise. Son costume À
@@ -1182,7 +1180,7 @@ avec assurance la tradition de ceux qui ont louché avant
 eux.
 Remarque-le bien, la grosse erreur de perspective que je
 te signale n'est pas chose accidentelle; pendant des siècles
-elle a été enseignée comme une règle sacro-sainte. Tu serveras, sans une seule exception, dans toutes les mosaïques,
+elle a été enseignée comme une règle sacro-sainte. Tu l'observeras, sans une seule exception, dans toutes les mosaïques,
 dans tous les ivoires, dans toutes les miniatures des Byzantins. Docilement, dévotement, sottement, pendant des siècles,
 peintres et sculpteurs ont répété la même bévue, énorme,
 sans avoir une seule fois l'idée de regarder ce qu'ils avaient
@@ -1364,7 +1362,7 @@ respectueusement aux dogmes récents? Cela ne te [p. 56] tourmente pas outre mes
 soutenait l'Inquisition par les moyens persuasifs que tu
 connais. — Des brebis couchées aux pieds du pape Benoit
 figurent les croyants. Ces chiens tachetés de blanc et de
-noir, ce sont les Dôminicains, domini canes (calembour
+noir, ce sont les Dominicains, domini canes (calembour
 latin); ils triomphent de l'hérésie représentée par des loups
 qu'ils mordent à belles dents. Les dévots n'ont d'ailleurs
 jamais perdu l'habitude de déchirer leur prochain.
@@ -1893,7 +1891,7 @@ grâce l'emporte. — Les Florentins sont les uns si naïfs dans,
 leur manière, si charmants dans leurs fautes, les autres si
 fiers et si nobles dans leur emphase, ils ont tant de jeunesse, d'élan, de vie que je me laisse séduire malgré Giotto,
 malgré Phidias et malgré Minerve. Cependant si j'arrive
-devant ce beau bronze qu'on nomme l'/dolino, alors, comme
+devant ce beau bronze qu'on nomme l'Idolino, alors, comme
 en face des frontons du Parthénon, Michel-Ange me semble
 un géant malade, noblement exalté par la fièvre. Sa fougue,
 son âpre génie, sa douleur tragique ne valent pas la sérénité grecque.
@@ -2132,7 +2130,7 @@ laide, assise à la fenêtre d'une minuscule tourelle, dans
 bas se penchent deux femmes, à demi cachées par des
 remparts crénelés. Leurs noms sont inscrits au-dessus
 d'elles, fort heureusement, sans cela j'aurais eu grand'peine
-à deviner que c'est la Pureté avec la Force d'âme /Munditia
+à deviner que c'est la Pureté avec la Force d'âme (Munditia
 et Fortitudo). Elles présentent la lance et le bouclier à un
 jeune néophyte nu qui, très humblement, lave ses péchés
 dans l'eau bénite. A gauche, un saint guerrier tient une
@@ -2213,9 +2211,7 @@ en ce bas monde.
 
 Novembre 68.
 
-Ce matin j'irai faire visite à Raphaël. Les fresques de lan
-
-, Farnésine ne sont visibles que le 1° et le 15 de chaque mois,
+Ce matin j'irai faire visite à Raphaël. Les fresques de la Farnésine ne sont visibles que le 1° et le 15 de chaque mois,
 
 [p. 83] Madame Milliet à son fils
 Paris, ce 15 novembre
@@ -2473,7 +2469,7 @@ un spectacle dont rien n'approche, la plus splendide
 mosaïque qui soit au monde.
 
 Figure-toi dans un ciel bleu de lin, strié de grands
-nuages gris, les monstrueux symboles des quatre Évangélistes surgissant, à peine eétrevus, comme dans un
+nuages gris, les monstrueux symboles des quatre Évangélistes surgissant, à peine entrevus, comme dans un
 rêve. Dans le bas, quelques personnages coupés à mi-corps: sainte Pudentienne et sainte Praxède tenant des
 couronnes au-dessus des têtes de saint Pierre et de saint,
 Paul. Au fond, un portique en hémicycle, dont les sombres
@@ -2620,7 +2616,7 @@ garçon, une figure ouverte et avenante.
 Chose singulière, les deux mots de M. Gleyre ont fait
 plus d'impression à Louise que tous les compliments de
 
-[p. 93] Perrin; elle s'est sentie quelqu'un. M. Perrin #dmirait
+[p. 93] Perrin; elle s'est sentie quelqu'un. M. Perrin admirait
 ses compositions naïvement, mais comme elle était parfaitement de son avis et qu'elle l'eût sans doute trouvé un
 idiot s'il ne les avait pas appréciées, cela avait glissé sur
 elle; tandis que l'attention avec laquelle M. Gleyre s'est
@@ -2950,8 +2946,7 @@ précipités. — Au milieu des airs descend en planant un
 
 À la Farnésine,
 
-[p. 104] fauve démon, aux cornes de taureau, aux larges ailes +3
-griffues; son visage haineux se retourne comme pour;.
+[p. 104] fauve démon, aux cornes de taureau, aux larges ailes griffues; son visage haineux se retourne comme pour;.
 
 cracher à la face de Dieu un dernier blasphème. Il emporte
 sur son dos une femme nue, frissonnante, échevelée, livide
@@ -3147,7 +3142,7 @@ figures qui s'envolent. Les raccourcis sont violents, les
 genoux semblent toucher les mentons; on ne distingue
 guère que les pieds et les jambes des beaux adolescents
 aus qui emportent la Vierge dans un tourbillon triomphal. Cela forme un fouillis tellement inextricable qu'on
-la comparé irrévérencieusement à un plat de gre
+la comparé irrévérencieusement à un plat de grenouilles.
 
 [p. 109] J'ai fait de grands efforts pour comprendre cette
 vaste composition, mais je ne la connais bien que grâce
@@ -3257,7 +3252,7 @@ bribes de son superflu; lui qui ne sort de Paris que pour
 
 [p. 115] vivre à Rome et qui est continuellement dans une atmosphère saturée d'idéal..
 
-.… Tu me demandes si le mouvement politique m'intéresse. Il faudrait être bien égoïste pour y demeurer complè-
+.… Tu me demandes si le mouvement politique m'intéresse. Il faudrait être bien égoïste pour y demeurer complètement étranger. J'ai suivi quelques réunions électorales;
 j'ai eu l'honneur d'être bousculé par les sergents de ville;
 j'ai entendu des discours furibonds, où Jules Favre était
 accablé d'injures; on lui reprochait surtout de n'être pas
@@ -3301,7 +3296,7 @@ blâme, mais il m'est impossible d'admirer et de juger à la
 fois. .…
 
 Tu me parles de Rome, mais de la Rome antique, de
-sa force, de ses conquêtes, de sa civilisation si peu difrérente de la nôtre; mais dans la Rome des Papes il ne reste.
+sa force, de ses conquêtes, de sa civilisation si peu différente de la nôtre; mais dans la Rome des Papes il ne reste.
 
 rien de cela. J'ai été véritablement attristé, et, sans les
 chefs-d'œuvre qui font oublier tout le reste, on se dégoûterait vite de cette sale ville et de son sale peuple. Je ne
@@ -3606,7 +3601,7 @@ chaque mot de Strepsiade venait réveiller les souvenirs des
 temps heureux. Je te voyais assis à côté de moi, en face de
 
 Bétant qui faisait le paysan: « Viens ici pour que tu
-pleures. » Et « croquer le marmot Et « empompadourer
+pleures. » Et « croquer le marmot Et « empompadourer »!
 S'il y a un paradis et que nous y allions, je suis bien sûr
 que nous y recommencerons les Nuées.
 

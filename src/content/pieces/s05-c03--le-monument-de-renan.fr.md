@@ -229,10 +229,10 @@ nous rapprocher de toi, on nous accuse d'avoir commis
 un crime contre l'esprit humain en rompant des chaînes
 dont se passait Platon.
 
-Toi seule es jeune, à Cora; toi seule es pure,
-Vierge; toi seule es saine, à Hygie; toi seule es forte, à
-Victoire. Les cités, tu les gardes, à Promachos; tu as
-ce qu'il faut de Mars, Ô Aréa; la paix est ton but, à
+Toi seule es jeune, ô Cora; toi seule es pure,
+Vierge; toi seule es saine, ô Hygie; toi seule es forte, à
+Victoire. Les cités, tu les gardes, ô Promachos; tu as
+ce qu'il faut de Mars, ô Aréa; la paix est ton but, à
 Pacifique. Législatrice, source des constitutions justes;
 Démocratie, (1) toi dont le dogme fondamental est que
 tout bien vient du peuple, et que, partout où il n'y a pas
@@ -564,7 +564,7 @@ qui l'associe de façon plus intime à l'œuvre de justice
 accomplie aujourd'hui.
 
 D'autres diront, avec une autorité à laquelle je ne saurais
-prétendre, quel incomparable écrivain fut Renan, [p. 19] étudieront cette langue simple, sans apprêt comme sans <ffort,
+prétendre, quel incomparable écrivain fut Renan, [p. 19] étudieront cette langue simple, sans apprêt comme sans effort,
 tour à tour familière et élevée, aussi propre à traduire la
 poésie pénétrante des souvenirs émus qu'il évoque ou des
 paysages charmeurs qu'il décrit, qu'à envelopper d'une
@@ -1092,7 +1092,7 @@ une très haute idée de la valeur morale du [p. 38] christia-
 nisme. La disposition favorable de son esprit paraît dès
 l'examen des sources. Avec quelles précautions il manie
 ces documents fragiles et comme on voit qu'il veut en
-sauver pour l'histoire autant et plus même qu'iln'est
+sauver pour l'histoire autant et plus même qu'il n'est
 possible !
 
 Dans ces textes où Strauss ne voyait que des mythes,
@@ -1241,7 +1241,7 @@ Pompée et une foule sans cesse accrue de Syriens,
 de Chaldéens, d'Égyptiens vivent des métiers les plus )
 vils, déchargent les chalands, échangent des allumettes
 contre des verres cassés, vendent des loques et des
-rogatoris; leurs femmes vont dire la bonne aventure
+rogatons; leurs femmes vont dire la bonne aventure
 dans les maisons des riches; leurs enfants mendient;
 pieds nus dans lés bosquets d'Égérie.;
 Rome châtie avec une sévérité impitoyable et distraite
@@ -1473,7 +1473,7 @@ maison de sa pensée. J'appellerai ses amis, ses disciples, et tous ceux qui l'o
 tous de sa bonté, de sa tendresse, de sa douceur et de son courage.
 
 Renan se fit toujours du devoir une idée précise et
-rigoureuse. Pour satisfaire à ses obligations de linguiste, d'épigraphiste, d'exégète, d'archéologue, lje ne
+rigoureuse. Pour satisfaire à ses obligations de linguiste, d'épigraphiste, d'exégète, d'archéologue, je ne
 dirai pas qu'il se priva de tout plaisir. Si nous en
 croyons d'excellents philosophes, c'eût été commettre
 
@@ -1728,7 +1728,7 @@ indulgence intellectuelle et toute scientifique le soutint
 souvent; il se vit, sans surprise, sous l'Empire, destitué de
 sa chaire au Collège de France. Mais, précisément parce qu'il
 connaissait les outrages à la liberté, il se serait réjoui de
-l'éclatante cérémonie trécorroise, Il y aurait salué, à cause
+l'éclatante cérémonie trécorroise. Il y aurait salué, à cause
 
 [p. 60] du caractère nouveau de ces fêtes, à cause de ce concours
 du peuple et des plus hautes autorités, c'est-à-dire de la
@@ -1763,7 +1763,7 @@ son piédestal. Rendons honneur au statuaire. Renan eût
 aimé à se voir sous la protection de la déesse dont il
 comprit si bien le culte, de cette déesse étrange qui devait
 nous conduire à l'examen critique de tous les dieux. Cela
-n'empêche point Pallas Athëné de porter au front une chimère. La pensée dégagée des superstitions qui l'énervent,
+n'empêche point Pallas Athênê de porter au front une chimère. La pensée dégagée des superstitions qui l'énervent,
 n'en atteint le rêve que plus sûrement. Qui mieux que
 Renan nous l'a prouvé? La réalité, l''humaine et cosmique
 réalité donne à l'idéal son essor véritable. La poésie de
@@ -1777,7 +1777,7 @@ milieu de vous, une émotion particulière, après tant de
 deuils et d'épreuves qui nous ont frappés depuis sa mort.
 C'est d'un cœur attendri, comme un fils pieux et aussi, me
 sera-t-il permis d'ajouter, comme un tout petit arrièreneveu de la Glaucopide, que je viens aujourd'hui, sur la
-terre bretonne, dans l'évocation de l'Idée hellène, glorilier
+terre bretonne, dans l'évocation de l'Idée hellène, glorifier
 avec vous le génie qui sut fondre et unir le Rêve et la
 Raison.
 Après les discours, mademoiselle Moreno a dit la
@@ -1790,7 +1790,7 @@ commémoration l'étude suivante, que nous avons reçue
 de M. René Litalien, professeur au lycée de Brest; nos
 anciens abonnés, qui ont lu le vingtième cahier de la
 troisième série, Universités Populaires
-partements, se rappellent que la notice afjérente à
+partements, se rappellent que la notice afférente à
 l'U. P. brestoise avait été rédigée par notre camarade,
 secrétaire de cette U. P.:
 
@@ -1842,8 +1842,7 @@ assurer à sa mère une vieillesse tranquille et respectée,
 avait accepté à Tréguier, puis à Paris, la tâche quelquefois humiliante, toujours pénible, de l'institutrice.
 Mais, avant d'abandonner Tréguier, elle avait pris.
 déjà dans l'âme de Renan une place éminente qu'elle
-ne quitta jamais. Elle fut pour lui comme une mère plus #4
-proche: (1) et elle put toujours le mieux comprendre,
+ne quitta jamais. Elle fut pour lui comme une mère plus proche; (1) et elle put toujours le mieux comprendre,
 parce qu'elle l'avait précédé. A dix-sept ans, Henriette
 voulait entrer au couvent de Sainte-Anne à Lannion;
 mais une instruction plus étendue, l'étude surtout,
@@ -1883,7 +1882,7 @@ fallait choisir une profession, des mauvais effets d'une,
 décision précipitée, de la nécessité de consentir librement, avant de s'y engager, à la destinée que rêva
 quelquefois une fantaisie d'enfant. Le jeune séminariste écoutait, sans se les appliquer à lui-même, ces
 réflexions qui ne se présentaient pas comme des conseils; il n'avait pas encore médité sur les problèmes
-dont il possédait les solutions certaines, ni sur la possi1 (1) Lettres intimes, page
+dont il possédait les solutions certaines, ni sur la possi- (1) Lettres intimes, page
 
 (3) Ma sœur Henriette, page
 
@@ -1893,7 +1892,7 @@ dont il possédait les solutions certaines, ni sur la possi1 (1) Lettres intimes
 Henriette le quitta, en 1841, pour aller vivre en Pologne,
 avant que l'irrésolution fût entrée en lui. Peut-être déjà
 entrevoyait-il, par moments, quelques difficultés: il:
-« évitait de les approfondir ». (1) S'ileut déjà des « tentations contre la foi », il suivit la pratique ordinaire: il
+« évitait de les approfondir ». (1) S'il eut déjà des « tentations contre la foi », il suivit la pratique ordinaire: il
 n'y fit pas attention. (2) Mais lorsqu'à Issy il commença
 de réfléchir sur son avenir, lorsqu'il fut frappé « de
 l'influence prodigieuse des premiers actes de la vie sur
@@ -1982,7 +1981,7 @@ réflexions.
 La première marque de La vocation ecclésiastique,
 c'est l'éloignement des choses du monde, et des gens
 qui aiment le monde. (2) Elle est manifeste chez l'ancien élève de ce collège de Tréguier où se perpétuait
-._ l'état d'esprit des élèves du moyen âge ou des plus
+l'état d'esprit des élèves du moyen âge ou des plus
 austères chrétiens du dix-septième siècle. Quand il
 considère les différentes professions qui s'offrent à son
 choix, il jette sur le monde le regard hautain du sermonnaire; il se débarrasse par une allusion rapide
@@ -2020,7 +2019,7 @@ puisés à vos côtés qui m'ont conduit vers le sacerdoce. »
 [p. 73] de répandre parmi les hommes les grâces de Dieu; il
 est le serviteur de Dieu, le serviteur du « prochain ».
 Renan sent déjà qu'il n'est pas fait pour l'action, mais
-pour pensée; il est tout entier au plaisir, à la « pasculation; il est déjà « le pur chercheur de vérité ». (2)
+pour pensée; il est tout entier au plaisir, à la « passion », à la « fureur » (1) de la recherche et de la spéculation; il est déjà « le pur chercheur de vérité ». (2)
 C'est une anomalie singulière que le séminaire prépare
 à l'action par l'isolement; la réflexion solitaire n'a pas
 développé chez Renan le zèle de l'action sociale; la
@@ -2109,7 +2108,7 @@ courtisan et rampant ». (5) Il a beau traiter ces vues de.
 à. « superficielles », déclarer qu'il faut « faire abstraction
 des hommes et voir les choses en elles-mêmes, si fon':
 veut trouver quelque chose de bon et de beau
-solvuntur objecta, sans doute; mais ces objections
+ »; (6) solvuntur objecta, sans doute; mais ces objections
 cependant reviennent toujours dans son esprit, parce
 que toujours la réalité est là qui le choque. Et quand
 on le voit écrire à sa sœur: « Hélas! ma bonne Henriette, je ne me flatte point le tableau... Mais que
@@ -2252,11 +2251,8 @@ directeur. » (5) La placidité, la sérénité du bon
 M. Gosselin, son diagnostic un peu émoussé, (6) le
 faisaient pencher pour une prompte décision qui lui
 paraissait d'une évidente sagesse; ses conseils furent
-FRA (3) Lettres du séminaire, 28 avril 1843. L'NTENENER
-DUREE (4) Théorie et pratique des sacrements, tome III, pages 32-33.
-À 6) Lettres du séminaire, 28 avril 1843, o <çatr
-
-: [p. 81] même, à un certain moment, « positifs (1) mais les tentations, les incertitudes de son élève redoublant, il
+FRA (3) Lettres du séminaire, 28 avril 1843. (4) Théorie et pratique des sacrements, tome III, pages 32-33.
+À 6) Lettres du séminaire, 28 avril 1843. [p. 81] même, à un certain moment, « positifs (1) mais les tentations, les incertitudes de son élève redoublant, il
 dut consentir à un délai. C'est probablement à la suite
 de cette crise que M. Gosselin devina chez l'excellent
 séminariste « certaines tendances d'esprit qu'il n'avait
@@ -2366,8 +2362,7 @@ scientifique. Et cependant il reçoit la tonsure. C'est
 qu'il a trouvé un directeur plus agissant que le doux
 M. Gosselin. Dès son entrée à Saint-Sulpice, on l'avait
 invité à faire ce premier pas. Ses doutes, un moment
-exorcisés, étaient revenus le tourmenter. Mais si la: #08
-4 (4) Lettres du séminaire, 6 novembre 1843.
+exorcisés, étaient revenus le tourmenter. Mais si la (4) Lettres du séminaire, 6 novembre 1843.
 
 [p. 85] voie était douloureuse, on lui persuadait qu'elle le
 menait vers la croyance de ses maîtres; de ces « peines
@@ -2495,7 +2490,7 @@ quand, un peu plus tard, ses maîtres lui offriront une,
 
 à gratification pour une conférence d'hébreu, et que cette
 
-offre lui paraîtra faite au futursulpicien, ils'endéfendra
+offre lui paraîtra faite au futur sulpicien, il s'en défendra
 
 (1) Lettres intimes, page 176. eu de à
 
@@ -2535,13 +2530,12 @@ multiplient qui révèlent son détachement des doctrines
 (5) Ibid., page 208.
 
 [p. 90] il y retrouve avec un charme toujours nou an le
-dresse de sa mère et les souvenirs de son afa
-. mais qu'il se sent loin déjà de ses vieux maîtres! Ces
+dresse de sa mère et les souvenirs de son enfance; mais qu'il se sent loin déjà de ses vieux maîtres! Ces
 prêtres bretons, qui avaient incarné pour lui la vraie foi,
 qui lui avaient représenté l'Église dans toute sa pureté,
 lui paraissent maintenant, « quoique respectables —.
 « circonscrits dans un cercle de vues si étroites qu'il”
-; craindrait qu'un contact trop immédiat ou trop prolongé ne finît par l'y renfermer avec eux ». (1)ILoceupe “4
+; craindrait qu'un contact trop immédiat ou trop prolongé ne finît par l'y renfermer avec eux ». (1) Il occupe
 ses vacances à lire les poèmes hébraïques, particulièrement les psaumes, et il en parle comme il en parlera
 mare toujours, comme d'une œuvre admirable, mais pure
 ment humaine, type de la poésie spontanée des anciens
@@ -2590,12 +2584,12 @@ prudence lui défendrait de choquer, quand même la
 
 probité ne lui commanderait pas envers eux la reconnaissance ». (6) Comme au temps d'Issy, l'espoir renaît
 
-chez Henriette; à ce retour d'indécision, à cette hypo-:
+chez Henriette; à ce retour d'indécision, à cette [p. 92] hypo-
 
-[p. 92] thèse d'un recul possible, elle comprend que son frère
+thèse d'un recul possible, elle comprend que son frère
 se dégage enfin, elle va l'y aider de toute son autorité.
 Sans retard, elle lui répond, et elle lie en un solide raisonnement, par lequel elles prennent une force toute
-tele: les idées un peu éparses de Renan. « Oui... il
+nouvelle, les idées un peu éparses de Renan. « Oui... il
 faut que ta détermination vienne d'une volonté éclairée
 et Libre. Or, pour qu'elle soit libre, il faut que tusortes, en à
 pour quelque temps au moins, de l'atmosphère où tu as
@@ -2643,7 +2637,7 @@ renouvelé, vit sur les raisonnements naïfs des premiers
 (2) Vincent de Lérins, Commonitorium peregrini,
 (3) Jangey, Dictionnaire apologétique de la foi catholique, article
 Dogme catholique.
-(4) R. P. de la Barre, S. J., La vie du dogme catholique (Étude [p. 94] relichrétiens ou des anciens juifs. Pour Renan au contraire, les mystères et les dogmes ne sont qu'une
+(4) R. P. de la Barre, S. J., La vie du dogme catholique (Étude [p. 94] chrétiens ou des anciens juifs. Pour Renan au contraire, les mystères et les dogmes ne sont qu'une
 « mythologie » (x) qui tombe devant la critique, une
 construction élevée par des âmes obscures ou mystiques; les sacrements et le culte ne dérivent des Évangiles que par une série de « suppositions gratuites (2). Lies
 3 et forment un singulier travestissement « d'une institution qui ne devait avoir aucune forme extérieure ». (3)
@@ -2684,10 +2678,10 @@ mort l'avait poursuivi, (7) quand la mort lui avait
 semblé le seul remède à ses maux, (8) quand le souvenir toujours présent de sa mère l'avait « navré de
 tristesse », (9) la passion de Jésus l'avait soutenu
 dans la sienne. A ce moment encore, la marche de sa
-pensée l'elfraie; il voudrait croire qu'il en est encore au
+pensée l'effraie; il voudrait croire qu'il en est encore au
 doute; et, torturé, il s'écrie: « Et pourtant ils vous
 disent qu'il faut admettre tout cela, qu'on n'est pas
-catholique sens cela. O mon Dieu, mon Dieu, que faut_ il être donc?.. » (10)
+catholique sens cela. O mon Dieu, mon Dieu, que faut-il être donc?.. » (10)
 (1) Lettres in limes, page 228. (2) 1862, leçon d'ouverture au Collège de France.
 - (6) Souvenirs, page 309, lettre à Liart, du 22 mars 1845.
 
@@ -2743,7 +2737,7 @@ poésie, de l'érudition et de la philosophie » (4) qui
 (2) Sa mère s était alarmée lorsqu'elle avait appris qu'il suivait
 un cours au Collège de France; il l'avait rassurée en distinguant
 les leçons scientifiques de M. de Quatremère des calomnies et des
-À 7 pat de Quinet et de Michelet. {Lettres du séminaire, 2 mai
+À 7 pat de Quinet et de Michelet. (Lettres du séminaire, 2 mai
 
 [p. 98] seule pouvait satisfaire les goûts multiples Me
 À nature; en même temps ils lui faisaient regretter de
@@ -2811,7 +2805,7 @@ de la terre d'Égypte, pour suivre vers le désert la,
 
 [p. 100] marchait devant lui (1) et il connaît alors « le calme
 supérieur qui suit l'accomplissement d'un a cri
-Ainsi se dénoua la crise religieuse de Renan, par um. FN:
+Ainsi se dénoua la crise religieuse de Renan, par un
 de ces actes de volonté comme cet irrésolu sut en
 accomplir toutes les fois que l'exigèrent de lui la
 science ou la conscience; cet acte prend peut-être plus

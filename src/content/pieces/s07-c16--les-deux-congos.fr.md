@@ -181,8 +181,7 @@ M. Gentil, publiquement lavé des accusations portées:
 contre lui.
 Ne pas publier le rapport de la Commission nommée,
 en apparence, « pour rédiger le rapport d'ensemble que à
-Ne M. de Brazza n'avait pu écrire », en réalité pour contrôler les rapports rédigés par les membres de cette mis- À
-ee. motifs pour ne pas publier ce rapport: le premier était
+Ne M. de Brazza n'avait pu écrire », en réalité pour contrôler les rapports rédigés par les membres de cette mission, traités en suspects. M. Clémentel alléguait deux motifs pour ne pas publier ce rapport: le premier était
 que le Ministère des affaires étrangères y voyait les
 plus graves inconvénients, — ce qui était d'ailleurs
 implicitement reconnaître que la publication de cette
@@ -388,7 +387,7 @@ dans son essence. Dans un excellent ouvrage, M.G. François vient de déclarer q
 cocotier, les grandes concessions ne pouvaient réussir au
 Dahomey, et que toutes celles qui avaient été concédées
 en 1900 avaient dû être retirées. IL en donne les motifs
-les plus convaincants, avec une grande clarté. (1) IHya
+les plus convaincants, avec une grande clarté. (1) Il y a
 quelques années, les efforts généreux de M. Ballay, alors
 gouverneur général de l'Afrique Occidentale, et de plusieurs grands négociants, ont empêché qu'il en fût accordé
 au Soudan et en Guinée française. Il faut citer ici M. Émile
@@ -465,13 +464,13 @@ accordées en 1899-1900; l'administration et la politique indigène au Congo Fra
 cherché à décrire la situation actuelle du Congo Français et à établir le programme des réformes indispensables. Depuis que ce Cahier a été écrit, le Ministre des
 Colonies, M. Clémentel, a fait paraître des décrets?
 réorganisant le Congo et envoyé au commissaire général des instructions ministérielles prescrivant la politique
-nouveile à suivre (11 février 1906). Puis la Chambre des
+nouvelle à suivre (11 février 1906). Puis la Chambre des
 Députés a discuté diverses interpellations sur l'état de!
 la colonie;-elle a entendu les interpellateurs, MM.Rouanet, Le Hérissé et Hubert, le Ministre des Colonies, enfin
 MM. Caillaux et Jaurès (séances des 19, 20 et 21 février
 : De ces deux événements, que résulte-t-il pour le
 Congo? Qu'a-t-on fait ou que fera-t-on, pour éclairer
-Vopinion publique en France, pour améliorer le personnel, pour réformer les méthodes d'administration et le
+l'opinion publique en France, pour améliorer le personnel, pour réformer les méthodes d'administration et le
 régime économique de la colonie?
 M. Clémentel ne s'est décidé à faire publier, avant la
 séance de la Chambre, ni les rapports de la Mission de
@@ -508,7 +507,7 @@ demande, messieurs, si maintenant une Chambre française
 de documents officiels, les constatations faites par une Commission, sous prétexte que des Compagnies concessionnaires
 trouvent que les conclusions auxquelles sont arrivés les
 fonctionnaires et la grande Commission sont de nature à
-) porter tort à leurs intérêts et à leur crédit. {Très bien! très “34
+) porter tort à leurs intérêts et à leur crédit. (Très bien! très “34
 bien! à l'extrême gauche)
 Et plus loin:
 M. le Ministre des Colonies. — J'ai déjà une demande officielle, de la part d'une Compagnie concessionnaire, de
@@ -588,17 +587,16 @@ pages 63-64) Nous découvrons ici limitation de procédés appliqués
 va ! ‘au Congo Belge: au Congo Belge « le Gouvernement ne manque
 point de prendre sur le papier les mesures les plus humanitaires et
 de lancer les circulaires les plus louables. Mais il ne poursuit,
-d'autre but, en le faisant, que de se forger des arguments à Le
-…._. opposer à ceux qui le critiquent. L'intention d'appliquer les circulaires n'existe pas au moment où on les signe. On ne tient nulle- à
+d'autre but, en le faisant, que de se forger des arguments à opposer à ceux qui le critiquent. L'intention d'appliquer les circulaires n'existe pas au moment où on les signe. On ne tient nulle- à
 “ment la main à leur exécution ». (Félicien Cattier. Etude sur la
 situation de l'Etat Indépendant du Congo, Bruxelles, Larcier, 1906,
 
 page 120) [p. 28] Cependant il se pourrait que M. Gentil, s'il retourne
-au Congo (ce quisatisferait son amour-propre), n'y reste
+au Congo (ce qui satisferait son amour-propre), n'y reste
 (comme l'ont dit certains journaux) que quelques
 mois. Puis le danger résultant de son maintien à la tête
 de la colonie est atténué par le choix excellent de deux
-Ne teur en chef des colonies, promu au grade de gouverneur, nommé secrétaire-général du gouverneur-général;
+nouveaux collaborateurs: M. Fourneau, administrateur en chef des colonies, promu au grade de gouverneur, nommé secrétaire-général du gouverneur-général;
 n. M. le docteur Cureau, administrateur en chef des
 colonies, chargé de l'administration du Moyen-Congo.
 Ces deux fonctionnaires ont laissé au Congo une réputation
@@ -671,11 +669,9 @@ demande, à juste titre, le développement du service
 sanitaire et de l'instruction professionnelle des noirs.
 L'une de nos préoccupations essentielles au Congo plus;
 encore peut-être que dans nos autres grandes colonies, doit:
-(1) J'ai déjà signalé le fait que le chemin de fer projeté N'Djoléconcessionnaires, dont lune ne paye aucune redevance à la
+(1) J'ai déjà signalé le fait que le chemin de fer projeté N'Djolé-Ouesso profitera presque exclusivement à deux Compagnies concessionnaires, dont lune ne paye aucune redevance à la
 
-colonie. (Douzième cahier de la septième série, page 89);
-
-Sat [p. 31] être de protéger l'indigène dans la vitalité même de sa race.
+colonie. (Douzième cahier de la septième série, page 89) [p. 31] être de protéger l'indigène dans la vitalité même de sa race.
 Des conditions d'existence déplorables, l'ignorance, la barbarie font que la mortalité atteint parfois des proportions
 effrayantes; on peut même craindre un dépeuplement
 rapide de tout le bassin du grand fleuve africain, tant sont
@@ -698,7 +694,7 @@ concessionnaires. Leurs agents, transformés en maîtres
 d'école, abuseront de leur autorité pour exploiter sous
 une forme nouvelle les populations qu'ils tyrannisent
 déjà si lourdement: ils obligeront les enfants des indigènes, sous prétexte d'instruction professionnelle, à
-…._ (1) Anstructions Ministérielles du 11 février 1906.
+(1) Instructions Ministérielles du 11 février 1906.
 (2) Instructions Ministérielles du 11 février 1906.
 
 [p. 32] faire gratuitement les outils, les machines, les bâtiments
@@ -724,9 +720,9 @@ soit pas prélevé dans toute l'étendue de la colonie: le
 commissaire-général pourra exempter d'impôt telle ou
 telle région, pour des considérations soit économiques
 (mauvaises récoltes), soit politiques (état de trouble ou LE ï À
-a (1) Voir Dousième cahier de la septième série, page 94. 1790
+a (1) Voir Douzième cahier de la septième série, page 94. 1790
 (2) Instructions Ministérielles du 11 février 1906. Il est remarquable
-que M. Le Hérissé, qui s'est fait à la Chambre lavocat de
+que M. Le Hérissé, qui s'est fait à la Chambre l'avocat de
 M. Gentil, ait nettement condamné sur ce point la politique de son
 client: « Je déplore profondément qu'on ait décidé que les administrateurs seraient chargés d'établir l'impôt sur toutes les populations de leur territoire, et qu'on leur ait fait sentir que plus ils
 pourraient faire rentrer d'impôt, plus leur avancement serait DRUGeS
@@ -777,7 +773,7 @@ publique, leur cause est bien compromise. À la Chambre,
 nul n'a osé les défendre contre de rudes attaques: ni
 M. Étienne, sous l'inspiration duquel elles se sont
 constituées, ni M. Guillain, qui a signé les décrets les
-geot, nommé tout récemment président du Conseil
+établissant, ni M. Motte, concessionnaire, ni M. Mougeot, nommé tout récemment président du Conseil
 d'administration de la Haute-Sangha. M. Clémentel,
 qui a subi si docilement leur pression, n'a rien dit
 d'efficace en leur faveur. Au contraire tous les orateurs
@@ -832,7 +828,7 @@ Tous les orateurs ont signalé les torts graves dont se
 rendent coupables les Compagnies concessionnaires à
 l'égard des indigènes. Rouanet a cité les violences de À
 quelques-uns de leurs agents. M. Le Hérissé a déclaré
-que « les populations indigènes se sont trouvées pressumr rées presque en même temps et par les agents du fisc
+que « les populations indigènes se sont trouvées pressurées presque en même temps et par les agents du fisc
 qui venaient leur réclamer le montant de l'impôt, et par
 les Sociétés concessionnaires nouvellement installées et
 pressées de réaliser des bénéfices ». (3) Il a reconnu que
@@ -892,7 +888,7 @@ allusion aux « graves embarras diplomatiques » et aux
 des grandes concessions. (2)
 Ainsi, au Parlement, tous les orateurs ont signaler.
 1 les dangers du régime des grandes concessions sans
-d'appliquer le Ministre à de si grands maux unanimement constatés? M. Caillaux répond: « des demibe. mesures ». (3)
+d'appliquer le Ministre à de si grands maux unanimement constatés? M. Caillaux répond: « des demi-mesures ». (3)
 D'abord M. Clémentel a promis de ne donner aucune
 nouvelle concession. (4) S'il était resté ministre, aurait
 Re: il tenu cette promesse? Ses successeurs se considéreront-ils comme engagés par cette parole? L'expérience
@@ -901,11 +897,8 @@ ci'aintes. — A la séance de la Chambre, M. Clémentel a déclaré (tous les a
 personnellement jamais accordé de concession. La
 phrase est supprimée dans le compte rendu sténographique, revu et corrigé. M. Clémentel avait oublié sans es
 à doute, il a dû se rappeler ensuite que le Journal
-officiel du 27 mars 1905 renferme un décret de concession signé de son nom: la Compagnie N'Goko- A"ÿ à
-Sangha, résultant de la fusion de deux sociétés voi
-4 (1) Journal officiel du 22 février 1906, page 924. "LENS
-(2) Journal ofiiciel du 22 février 1906, page 924. {ro
-4, (3) Journal ofiiciel du 22 février 1906, page 925.
+officiel du 27 mars 1905 renferme un décret de concession signé de son nom: la Compagnie N'Goko-Sangha, résultant de la fusion de deux sociétés voi
+4 (1) Journal officiel du 22 février 1906, page 924. (2) Journal officiel du 22 février 1906, page 924. (3) Journal ofiiciel du 22 février 1906, page 925.
 (4) Journal officiel du 22 février 1906, page 923. ET À
 
 4 [p. 39] sines, (1) reçoit, à la suite d'une entente avec la Société
@@ -1068,7 +1061,7 @@ paire des usines, (1) fit une démarche au ministère des
 colonies, pour que le Ministre des colonies, sans attendre le
 moindre avis de son gouverneur, détruisit par dépêche l'arrangement intervenu entre M. Gentil et M. de Brazza, et
 imposât d'office le rétablissement du payement en nature, du
-payementen caoutchouc/Exclamations à l'extrême gauche). DE
+payement en caoutchouc (Exclamations à l'extrême gauche)…
 Paris, 30 juin 1909. Gouverneur Brazzaville. Je suis saisi
 réclamation délégué colonie.
 M. le Ministre des Colonies. — Délégué élu...
@@ -1088,7 +1081,7 @@ réjouir de ce que dans la région de Brazzaville le payement
 en argent avait remplacé le payement en nature; vous
 deviez tout au moins attendre que M. Gentil, qui n'est pas
 préoccupé de conceptions systématiques, vous signalât le
-(1) Plus exactement, M. William Guynet est à la fois concessionnaire (Société de l£kéla-Kadéi-Sangha, fusion des sociétés n» 5 et
+(1) Plus exactement, M. William Guynet est à la fois concessionnaire (Société de l'Ekéla-Kadéi-Sangha, fusion des sociétés n» 5 et
 10 du tableau publié dans le Douzième cahier de la septième série) —
 et principal intéressé dans la Société générale des produits d'extraction du caoutchouc, propriétaire de l'usine de Brazzaville, qui n'est
 pas une Société concessionnaire.
@@ -1114,7 +1107,7 @@ ces choses, et quel crédit pouvons-nous faire à une politique
 
 qui parle d'humanité, de civilisation, de progrès, et qui rétablit
 
-sur les indigènes le pire système d'exploitation? /Applaudissements à l'extrème-gauche et sur divers bancs à gauche) (1)
+sur les indigènes le pire système d'exploitation? /Applaudissements à l'extrême-gauche et sur divers bancs à gauche) (1)
 
 Le Ministre s'est borné à répondre qu'il ne savait pas
 
@@ -1184,7 +1177,7 @@ Au Japon et en Extrême-Orient, par FÉLICIEN
 CHALLAYE. — Paris, Armand Colin, 1905..............
 Et du même auteur aux Cahiers de la Quinzaine: » Pages
 Félicien Challaye, — Courrier d'Indo-Chine, — épuisé,
-n'est plus mis en vente que dans les collections complètes de la troisième série: #1... 6e RES
+n'est plus mis en vente que dans les collections complètes de la troisième série........ 113
 — — la Russie vue de Vladivostock, journal
 — — impressions sur la vie jJaponaise.........
 — — Second courrier d'Indo-Chine, un france
@@ -1357,7 +1350,7 @@ seul? Car, à ses côtés viendra siéger M. Liebrechts, le
 même Liebrechts qui sinon conçu, du moins appliqué
 le régime des primes accordées aux fonctionnaires du
 
-; nomique » de leur province. (Lisez: selon le nombre de
+Congo proportionnellement au « développement économique » de leur province. (Lisez: selon le nombre de
 
 tonnes de caoutchouc extorquées aux indigènes.) Le
 
@@ -1388,7 +1381,7 @@ M. Fivé, ancien inspecteur d'État, explorateur de salon,
 [p. 57] qui avait mission de signaler les abus de l'administration
 Congolaise et n'a jamais rien vu, rien entendu
 Ajoutez à ce salmigondis, quelques coloniaux obscurs et
-sans expérience, MM. Chenot et Tombeur. Ajoutez M. Gohr,;
+sans expérience, MM. Chenot et Tombeur. Ajoutez M. Gohr,
 directeur de la justice, et voilà la majorité de la Commission assurée, leurs votes certains, tout danger écarté. « 7°
 a Quant à MM. de Hemptinne, Mois et Davignon, c'est sans
 doute leur grande compétence des affaires coloniales qui les
@@ -1547,7 +1540,7 @@ du Congo, sans,;parlement ni contrôle d'aucune sorte,
 de se créer un « Domaine de la Couronne » qui constitue sa propriété personnelle, et dont il touche tous les
 revenus, sans jamais publier aucun compte. Ce domaine,
 grand comme la moitié de la France, mesure 298.375
-kilomètres carrés, et contient un tiers de la zone caoutrapportées au roi Léopold l'exploitation de cette immense
+kilomètres carrés, et contient un tiers de la zone caoutchougnière exploitée actuellement. Quelles sommes a rapportées au roi Léopold l'exploitation de cette immense
 propriété? Il n'a publié aucun document permettant de
 le connaître. Mais M. Cattier arrive à une évaluation
 approximative au moyen du calcul suivant: depuis
@@ -1761,7 +1754,7 @@ des pensions qu'on ne s'oblige du reste pas à payer: pour
 les obtenir, il faut avoir recueilli beaucoup de caoutchouc.
 Un fait plus grave, c'est que l'État n'a pas hésité à
 rétablir la traite des nègres pour recruter les soldats.
-— Voici le texte d'une instruction adressée par M. Van Eetwelde, il y a quelques années, à des officiers qui partaient
+— Voici le texte d'une instruction adressée par M. Van Eetvelde, il y a quelques années, à des officiers qui partaient
 pour le Congo
 « Il sera alloué par l'Etat, pour chaque enrôlé, une prime
 d'engagement fixée comme suit:
@@ -1842,7 +1835,7 @@ dites-le catégoriquement!
 M. [p. 70] VANDERVELDE. — Quelle que soit l'importance épisodique de ce débat sur l'existence d'un Bureau de la Presse,
 ce qui domine tout, c'est l'institution de ce fameux Domaine
 de la Couronne...
-M. VAN DEN Heuver, ministre de la justice. — Vous vous
+M. Van den Heuvel, ministre de la justice. — Vous vous
 dérobez de nouveau! /Bruit)
 M. Loranp. — C'est vous qui vous dérobez. {Le bruit
 continue.)
@@ -1872,7 +1865,7 @@ Congo, la Belgique pouvait se faire renseigner sur la situation financière du C
 de MM. Beernaert et De Lantsheere, ce contrôle fut supprimé par le parlement à la demande du gouvernement.
 La dette congolaise s'élevait, en 1898, à 2.283.000 francs;
 
-… 1905, 80.631.000 [p. 71] francs! /ÆExclamalions sur les bancs socialistes) Et à ce chiffre, il faut ajouter les 32 millions prêtés
+… 1905, 80.631.000 [p. 71] francs! (Exclamations sur les bancs socialistes) Et à ce chiffre, il faut ajouter les 32 millions prêtés
 par la Belgique et 50 millions, produit net de l'emprunt à
 lots de 150 millions. Au total donc, c'est à 130 millions que
 se chiffre la dette actuelle du Congo et cette dette, le cas
@@ -2003,7 +1996,7 @@ son gouvernement, armé d'un ministre des affaires
 M. Verhaegen, dans la séance du 28 février, prononça
 un brillant discours, dans lequel il prit la défense des
 missions catholiques. Il déclara s'associer à la proposition de M. Vandervelde, qui avait demandé qu'on
-discutat le plus prochainement possible le projet de loi
+discutât le plus prochainement possible le projet de loi
 du 7 août 1901, mais repousser l'enquête, qui en ce.
 moment serait prématurée.
 M. Bertrand a critiqué la politique financière de l'État
@@ -2320,14 +2313,13 @@ fournit le texte au ministre des affaires étrangères sont des
 communiqués comme ceux qui traînent dans sa presse et
 jusque sur les tables des wagons-lits. /On rit) “3
 Nos diplomates à l'étranger emboîtent, paraît-il, le pas
-à nos ministres et proclament que tout est calomnie. Quant 3 #2
-de. au gouvernement, il prête au Congo ses magistrats, ses
+à nos ministres et proclament que tout est calomnie. Quant au gouvernement, il prête au Congo ses magistrats, ses
 fonctionnaires qu'on emploie au Bureau de la Presse, à
 l'administration, et aussi nos ofliciers, détournés ainsi (du
 noble métier des armes pour faire celui de récolteurs de es.
 A caoutchouc. Mais cette fois la coupe est pleine; elle
 déborde. Vous avez tort de refuser d'écouter l'indignation
-Jene comprends pas que le gouvernement ne dise pas
+publique. Je ne comprends pas que le gouvernement ne dise pas
 au Congo: « Voilà assez d'abus! Ils crient vengeance; ils
 doivent disparaître sur l'heure, sinon vous n'aurez plus la
 collaboration de nos ofliciers, de nos magistrats et de nos
@@ -2339,8 +2331,7 @@ l'honneur de la Belgique! /Applaudissements à l'extrême- la
 . gauche. — L'orateur reçoit les félicitations de ses amis politiques.)
 M. de Smet de Naeyer, ministre des finances et des
 travaux publics, qui parla ensuite, se borna à soutenir,
-comme toujours « qu'il n'y avait eu au Congo que des 2 Ne
-À #4 erreurs et des crimes individuels ». Et il ajouta que la
+comme toujours « qu'il n'y avait eu au Congo que des erreurs et des crimes individuels ». Et il ajouta que la
 Commission d'enquête avait proclamé hautement:
 À RCE, 1° Le droit de l'État de s'approprier les terres vacantes; É à
 … 2' Le droit et la nécessité pour l'État d'exploiter lui-même
@@ -2382,7 +2373,7 @@ Je le demande. Pouvons-nous prêter des ofliciers belges
 au Congo pour acheter des esclaves et lancer des menaces
 tendant à exterminer les nègres jusqu'au dernier? Prêter
 ainsi des officiers au Congo ce n'est pas développer l'esprit
-militaire dans l'armée belge; c'est au contraire la déshoLS norer! /Très bien! à l'extrême gauche)
+militaire dans l'armée belge; c'est au contraire la déshonorer! (Très bien! à l'extrême gauche)
 La discussion se termina dans la séance du 2 mars.
 La Chambre avait à choisir entre trois ordres du jour.
 Le premier était présenté par M. Beernaërt, membre de
@@ -2396,7 +2387,7 @@ de Berlin, rend hommage à tous ceux qui se sont consacrés
 « Passe à l'ordre du jour, et décide de procéder sans retard à l'examen du projet de loi du 7 août 1907 sur le gouvernement des possessions coloniales de la Belgique.
 » Le second, présenté par M. Masson, de la gauche,
 appuyé par MM. Vandervelde, Janson, Neujean et
-— Mechelynck, était rédigé en ces termes:
+Mechelynck, était rédigé en ces termes:
 « La Chambre, prenant acte de la constitution d'une Commission de réformes à la suite des constatations faites par
 
 [p. 86] la Commission d'enquête instituée par l'État Indépendant:
@@ -2419,7 +2410,7 @@ c'est bien ainsi, d'ailleurs, que l'entendaient leurs chefs
 « Invite le gouvernement à suspendre l'autorisation pour
 des militaires belges de s'engager au Congo jusqu'à la mise
 en vigueur d'un nouvel état de choses compatible avec la
-dignité de l'armée belge et passe à l'ordre du jour. » {Très
+dignité de l'armée belge et passe à l'ordre du jour. » (Très
 bien! sur les bancs socialistes)
 L'ordre du jour de M. Beernaërt fut adopté à l'unani- »
 mité. Celui de M. Masson contenait une proposition

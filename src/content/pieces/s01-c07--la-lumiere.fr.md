@@ -457,7 +457,7 @@ pas et je ne le puis pas moi-même. De nouveau la vie les avait réunis au bord 
 Reims aimait profondément Majorel, Majorel ne
 savait pas s'il aimait Reims ou s'il le haïssait. Il
 entendit un saut sur le plancher.
-Clément au milieu de la chambre délirait. L'en513 trée de Majorel l'éveilla.
+Clément au milieu de la chambre délirait. L'entrée de Majorel l'éveilla.
 Il recula terrifié avec la confuse pensée qu'un
 fantôme de son rêve avait pris forme, et le chassait
 devant lui, vivant, palpable, invincible.
@@ -503,20 +503,19 @@ païen et le mendiant.
 
 Ce cahier a été composé par des ouvriers syndiqués
 
-Suresnes. — Imprimerie G.-A. Ricmarp Compagnie, 9, rue du Pont. — 2226
+Suresnes. — Imprimerie G.-A. Richard & Compagnie, 9, rue du Pont. — 2226
 
-Nous publions vraiment notre état de siluation: ROUS
+Nous publions vraiment notre état de situation: nous
 avons tiré le sixième cahier à 800 exemplaires. de
 tuits et 25 exemplaires d'abonnements annuels gratuits
-payés d'ailleurs,
-ee" nous l'avons envoyé à 135 abonnés ferme, (124.
+payés d'ailleurs, nous l'avons envoyé à 135 abonnés ferme, (124.
 Le et nous avons fait 22 services, dont 5 aux imprimeurs.
 DUR. Nous continuerons dans le prochain cahier à publier
 Se: le second roman de Jérôme et Jean Tharaud: la
 27 0 lumière; nous en publierons toute la deuxième partie
 le magicien. ms:
-Demander à la Société nouvelle de librairie et d'édi
-tion, 17.rue Cujas, Paris, le premier roman de Jérôme
+Demander à la Société nouvelle de librairie et d'édition,
+17, rue Cujas, Paris, le premier roman de Jérôme
 et de Jean Tharaud: le Coltineur débile. un beau volume
 jésus de 116 pages, pour un franc.
 Aussitôt que nous aurons fini de publier la lumière.
@@ -526,7 +525,6 @@ pour un franc. Nous prions ceux de nos correspondants
 ni, voudraient nous l'acheter de vouloir bien nous en
 avertir. Ajouter o fr. 50 pour les frais d'envoi en province et à l'extérieur.
 Vient de paraître à la Société nouvelle de librairie et
-d'édition, 17,rue Cujas, Paris. le Procès des Assomplionnistes, réquisiloire du Parquet, exposé et réquisi-
-à loire du Procureur de la République. compte rendu
+d'édition, 17,rue Cujas, Paris. le Procès des Assomptionnistes, réquisitoire du Parquet, exposé et réquisitoire du Procureur de la République. compte rendu
 de 2 sténographique partiel des débats, arrêt. 1 volume,
 Gpages, imprimées très denses. 6, pour cin uante +4

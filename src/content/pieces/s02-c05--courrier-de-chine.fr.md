@@ -310,7 +310,7 @@ pillé. J'ai rencontré ces officiers allemands si chics
 qui redescendent de Pékin en étalant des fourrures
 qui ne leur ont pas coûté cher. En fait, tel lieutenant allemand a six mille francs d'économies; nous
 n'en avons pas encore. »
-« Le général Baïlloud s'est honoré et nous a hono-
+« Le général Bailloud s'est honoré et nous a honorés à Pao-Ting-Fou. »
 « Militairement parlant, les seules forces sérieuses
 ici sont les forces françaises, allemandes et japonaises. Les Américains sont une jolie bande d'aventuriers, fort beaux hommes et bien équipés. Les
 Indous sont de beaux brigands d'opéra. Les Russes

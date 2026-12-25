@@ -289,12 +289,12 @@ ils sentaient que de toute façon la guerre pèserait le
 plus lourdement sur eux. Cela les inquiétait. Les journaux tout en parlant d'une guerre éventuelle espéraient
 que la paix triompherait. D'ailleurs le parti libéral
 demeurait assez sympathique à la France. Sympathie
-beaucoup moins efficace que ne l'imaginaient les révoon alla dans certaines villes allemandes comme Karls-
+beaucoup moins efficace que ne l'imaginaient les révolutionnaires français, mais réelle. En novembre 1840 on alla dans certaines villes allemandes comme Karls-
 
 (1) Cité par Treitschke dans: Geschichte Deutschlands XIX.
 2) Protocole secret du 14 août 1840. Treitschke, tome page
 
-[p. 14] de. rube, Mannheim, Heidelberg jusqu'à ouvrir des souscriptions en faveur des victimes des inondations du
+[p. 14] ruhe, Mannheim, Heidelberg jusqu'à ouvrir des souscriptions en faveur des victimes des inondations du
 Rhône à Lyon.
 Mais les concessions s'arrêtaient là. Les Allemands
 désiraient la paix sans doute. Mais malheur à la
@@ -367,8 +367,7 @@ le journal de la localité. »
 (2) Le Rheinlied parut le 18 septembre 1840 dans la
 Gazette de Trèves, sans titre:
 
-À Sich heiser darnach schreï'n,
-; à (1) Il semble que Becker envoya également sa poésie à ses amis
+À Sich heiser darnach schrei'n, (1) Il semble que Becker envoya également sa poésie à ses amis
 les poètes Matzerath et Freiligrath qui la publièrent dans le deuxième
 volume de leur revue: Das Rheinische Jahrbuch en lui donnant
 son titre: der deutsche Rhein.
@@ -420,8 +419,7 @@ Aussi longtemps qu'une chanson vivra —
 Sur les lèvres de ses chanteurs! — (1)
 18 seinem Strome, (dans son cours) au lieu de an seinem Strome (le long
 de son cours). Strophe 6, vers 1: die Flossen (les nageoires) au lieu
-de die Flosse (la nageoïire).
-1 (1) Cette strophe a été omise,dans presque toutes les traductions
+de die Flosse (la nageoire). (1) Cette strophe a été omise,dans presque toutes les traductions
 françaises.
 
 [p. 19] Ils ne l'auront pas,
@@ -430,7 +428,7 @@ Jusqu'à ce que ses flots aient enseveli
 Les ossements du dernier homme.
 La poésie était signée N. B. a. G. Sur les questions
 du président de province von Schaper, le journal publia
-la signature entière: Nicolaus Becker aus Geïlenkirchen. à
+la signature entière: Nicolaus Becker aus Geilenkirchen.
 Le nom de Becker devint célèbre. Ses compatriotes
 organisèrent une démonstration en son honneur. Le
 18 novembre 1840 un cortège aux flambeaux se rendit à
@@ -524,7 +522,7 @@ national. Les soldats le chantent comme chanson de
 marche. » (1) « Même à Berlin le Rheinlied fut accueilli
 avec enthousiasme; dans toutes les réunions, dans
 toutes les rues, partout où jouait un orgue de Barbarie,
-partout on entendait l'inévitable: Ils ne lauront
+partout on entendait l'inévitable: Ils ne l'auront pas... » (2) En souvenir de la fête du 15 octobre et en
 opposition à a Marseillaise, le Journal de Leipzig
 proposa de surnommer le Rheinlied, die Colognaise. Un
 débat sérieux et vif s'ouvrit dans le journal sur l'opportunité de ce surnom.
@@ -588,7 +586,7 @@ M.:.; long its winding current Ni
 long as
 Shall cleave its rippling breast.
 Ne: Our free-born German Rhine,
-ckerische Rheinlied.(Erlangen 1841). C'est un recueil d'un certain nombre de poésies suscitées par le Rheinlied. L'auteur les a réunies
+ckerische Rheinlied. (Erlangen 1841). C'est un recueil d'un certain nombre de poésies suscitées par le Rheinlied. L'auteur les a réunies
 sans indiquer ni la provenance ni la date.
 (2) Voir dans ce cahier page 45. À
 
@@ -664,8 +662,7 @@ Si tu ne sens pas ta servitude, — » Nous te ferons rentrer
 Dans tes devoirs d'enfant; —
 (1) Jeu de mots en allemand: O Strassburg, Burg der Strassen.
 
-[p. 28] LLC À qu'un jour tes enfants, — tes
-{53 Et fêter les vainqueurs
+[p. 28] LLC À qu'un jour tes enfants, — Puissent être Allemands — Et fêter les vainqueurs
 De leurs pères! —
 Ainsi nous voulons l'avoir —
 Le vieux Rhin allemand. —
@@ -718,7 +715,7 @@ eut la fortune d'être misé en musique d'une façon définitive par Karl Wilhel
 comme chant national. Les troupes allemandes la chantèrent pendant l'hiver de 1870. (1)
 Wer will des Stromes Hüter sein?
 (1) La poésie de Hoffmann von Fallersleben: das Lied aller
-Deutschen (Deutschland, Deutschland über alles), qui est devenue un
+Deutschen (Deutschland, über alles), qui est devenue un
 autre chant national allemand, fut écrite en 1841. Aucune des nombreuses poésies suscitées par la guerre franco-allemande ne le
 devint. Les chants nationaux allemands datent de 1840-41 et non de 1870-71,
 
@@ -793,9 +790,7 @@ je A côté de ces poésies inspirées ou imitées du
 
 Rheinlied, d'autres parurent qui le parodièrent. Il ne
 
-pouvait impunément être joué par les orgues de BarNATHAN. sous.
-
-dE RATES barie. De nombreuses rivières, des ruisseaux furent
+pouvait impunément être joué par les orgues de Barbarie. De nombreuses rivières, des ruisseaux furent
 
 refusés aux Français. Lorsque l'actrice berlinoise
 
@@ -866,8 +861,7 @@ Car alors nous aurons réussi à l'attacher éternellement à
 La liberté dorée sera le lien! — [nous: —
 Alors il vaudra la peine de combattre jusqu'à la mort, —
 Car allemand et libre, alors il restera notre (2) Rhin. —
-Quelques poésies plus hardies furent même nette-
-LIVES ment internationalistes. Rudolph Gottschall dédiait ces
+Quelques poésies plus hardies furent même nettement internationalistes. Rudolph Gottschall dédiait ces
 strophes :
 Au Rhin
 Et toi, fils libre des montagnes libres, —
@@ -894,8 +888,7 @@ Pour fermer le poing avec des gestes convulsifs —
 Et devenir des patriotes grimaçants? —
 Ne sois pas un mur qui sépare, sois le pont,
 O Rhin, qui conduit les peuples les uns vers les autres,
-Afin que la Discorde, obstacle à leur bonheur, — a
-N'aitise pas plus longtemps en ricanant le brasier infernal
+Afin que la Discorde, obstacle à leur bonheur, — N'attise pas plus longtemps en ricanant le brasier infernal
 Que sur tes ondes une barque amène —
 La Réconciliation, portant la branche de palmier! —
 Point d'Allemands, point de Français! Oubliez les noms! — À
@@ -1063,7 +1056,7 @@ patriotisme dans la paix. » (3) Il se proclame cosmopolite car la religion nous
 suis homme avant d'être Français, Anglais ou Russe,
 et s'il y avait opposition entre l'intérêt étroit du
 (1) Dans son Cours familier de littérature. Lamartine dit que sa
-poésie, qu'on lui reproghe mais qu'il ne désavoue pas, a été écrite
+poésie, qu'on lui reproche mais qu'il ne désavoue pas, a été écrite
 « dans un temps où une mesquine politique voulait nous agacer
 contre l'Allemagne et nous exciter contre l'Angleterre ». Cours familier de littérature, VII,
 (3) Discours du premier décembre 1840. Ulbach, III, 21. Déjà dans
@@ -1225,7 +1218,7 @@ la Marseillaise de la Paix
 Rhin! Nil de l'Occident! coupe des nations!
 Et des peuples assis qui boivent tes eaux vives;
 Emporte les défis et les ambitions! à
-Il ne tachera plus le cristal de ton onde, sal
+Il ne tachera plus le cristal de ton onde,
 Le sang rouge du Franc, le sang bleu du Germain;
 Ils ne crouleront plus sous le caisson qui gronde,
 Ces ponts qu'un peuple à l'autre étend comme une main! es
@@ -1556,7 +1549,7 @@ Fais en sorte, au plus tôt, d'arborer sur tes rives
 Le superbe drapeau de la paix à tout prix.
 J'ai dit; et maintenant voici ce que j'ajoute: 4 te,
 Becker, dont le talent est loin du mien sans doute,
-S'est vu pour sa chanson, couvert d'or et béni. {SH
+S'est vu pour sa chanson, couvert d'or et béni. Or
 si l'on paye ainsi l'œuvre d'un pauvre hère,
 La mienne doit au moins valoir un ministère,
 Qu'on me nomme ministre et que tout soit fini.
@@ -1566,7 +1559,7 @@ pardonner son audace malheureuse. Dès le numéro du MR:
 15 juin 1841 elle publiait une réponse à Lamartine
 d'Edgar Quinet :
 Au premier coup de bec du vautour germanique,
-Qui vient te disputer ta part d'onde et de ciel, Dee
+Qui vient te disputer ta part d'onde et de ciel,
 Tu prends trop tôt l'essor, roi du chant pacifique,
 Noble cygne de France, à la langue de miel.
 Quoi! sans laisser au moins une plume au rivage, 2420
@@ -1943,11 +1936,10 @@ Ne réveillent les morts de leur repos sanglant. (1)
 se A Lettres parisiennes (Œuvres complètes de madame Emile de
 Girardin, tome pages 170 à 174). Madame de Girardin, dans une
 lettre à Lamartine, datée du 2 juin 1841, a donné une version différente de l'origine de la poésie de Musset: « Je ne comprends pas que
-(18 si malade et désolé vous ayez encore des inspirations si admirabless"
-Mont ces vers qui me désolent sont bien beaux. Je les ai relus ce matin
+(18 si malade et désolé vous ayez encore des inspirations si admirables; ces vers qui me désolent sont bien beaux. Je les ai relus ce matin
 avec Théophile Gautier. Il en était enchanté, et ce soir j'ai vu Alfred A
 JE de Musset qui les savait par cœur. Il m'en a apporté de très jolis”
-sur le même sujet. Ils sont railleurs et insolents. Lui m'a priée dev
+sur le même sujet. Ils sont railleurs et insolents. Lui m'a priée de
 les publier, lui me les a donnés pour la Presse. Il ne devinait pas
 tout le chagrin qu'il me faisait en les apportant. » /Lettres à Lamartine, publiées par madame Valentine de Lamartine, page 182). Ce qui
 ; varie dans cette seconde version ce sont les sentiments que se prête
@@ -2046,7 +2038,7 @@ allemand. »
 Imitation de Gellert. (2)
 Nous l'avons eu — mot de misère
 Nous l'aurions — grand mot des sots! ES
-Nous l'aurons — ne console guères! SE
+Nous l'aurons — ne console guères!
 Nous l'avons — c'est le mot des mots!.
 Gardez modestement votre part retenue, RES
 
@@ -2115,26 +2107,23 @@ Orphéon de Barmen. Paroles prises par Louis Waeles pour
 épigraphe.
 (2) Chronique de la Revue de Paris du premier juillet 1841.
 
-Degrnour. — Histoire diplomatique de l'Europe. Paris,
-CnARLes SgrenoBos. — Histoire politique de l'Europe con-”
+Debidour. — Histoire diplomatique de l'Europe. Paris,
+Charles Seignobos. — Histoire politique de l'Europe con-”
 Paris, 1897.
-Épouarp Drrauzr. — La question d'Orient depuis ses
+Édouard Driault. — La question d'Orient depuis ses
 origines jusqu'à nos jours. Paris, 1900. à
 — Histoire de la Monarchie de Juillet.
 volumes. Gotha, 1870.
-G. Werzz. — La France sous la Monarchie constitution-
+G. Weill. — La France sous la Monarchie constitution-
 Leipzig, 1850.
 E. Denis. — L'Allemagne de 1810 à 1852. Paris, sans date.
-Zmæcxzer. — Die Hauptstrômungen des 19. Jahrhunderts.
+Ziegler. — Die Hauptstrômungen des 19. Jahrhunderts.
 Berlin, 1900.
 
-Documents, articles et mémoires à
-: Epcar Quiner. — Allemagne et Italie. — 1815-1840. —
+Documents, articles et mémoires Edgar Quinet. — Allemagne et Italie. — 1815-1840. —
 Avertissement au pays. — Correspondance.
 
-Henri Heine. — Lutèce (articles parus de 1840 à 1843). #4
-
-SOMMAIRE BIBLIOGRAPHIQUE à a
+Henri Heine. — Lutèce (articles parus de 1840 à 1843).
 
 Séances de la Chambre des Députés et de la Chambre des
 Pairs, dans le Moniteur.
@@ -2147,14 +2136,14 @@ Siècle, le Charivari).
 Becker et le Rheinlied
 Louis Waeles. — N. Becker, der Dichter des Rheinlieds.
 Bonn, 1896.
-neuesten Ereignisse und sunächst durch das Becker'sche
+neuesten Ereignisse und zunächst durch das Becker'sche
 Rheinlied. Erlangen, 1841.
 Leipzig, 1841.
-K. Gogpexe. — Deutschlands Dichter von 1813 bis 1843. ni
+K. Goedeke. — Deutschlands Dichter von 1813 bis 1843. ni
 Nombreuses brochures sur la question rhénane.
 Lamartine et Musset
 Emile Deschanel. — Lamartine, 1 volumes. Paris, 1898.
-L. Ursacx. — La France parlementaire, œuvres oratoires
+L. Ulbach. — La France parlementaire, œuvres oratoires
 et écrits politiques, par Alphonse de Lamartine. 4 volumes.
 
 Correspondance de Lamartine publiée par madame Valentine de Lamartine. 5 volumes. Paris, 1873. ROM
@@ -2164,5 +2153,5 @@ Madame DE GIRARDIN. — Lettres parisiennes. Œuvres
 complètes. Tomes IV et V. Paris, 1860. Georges Renard. — Les opinions politiques d'Alfred …
 LATE de Musset. Revue politique et parlementaire du 10 novembre 1902. -
 Revue Bleue du 20 mai 1899. Frédéric Passy. — Lamartine et la Paix. Conférence faite
-É Fra Me ent Je 15 juillet 1900 à la mairie de Passy pour l'assemblée
+le 15 juillet 1900 à la mairie de Passy pour l'assemblée
 annuelle du Salon Lamartine. Revue Bleue du 28 juillet 1900. …

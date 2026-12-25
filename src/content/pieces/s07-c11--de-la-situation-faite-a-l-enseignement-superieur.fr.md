@@ -407,7 +407,7 @@ Cette vaillante petite Université n'a pas rencontré
 auprès de l'Administration de la rue de Grenelle l'appui
 que lui méritaient ses efforts et ses succès.
 
-; si 4 [p. 118] J'ai déjà dit quele personnel de la Faculté des Lettres,
+; si 4 [p. 118] J'ai déjà dit que le personnel de la Faculté des Lettres,
 et même de la Faculté des Sciences, était d'une insuffisance numérique scandaleuse. Le mot n'est pas trop
 fort. Il n'y a pas d'Université allemande, suisse ou italienne, de cette importance, qui se contente de 7 chaires
 
@@ -619,7 +619,7 @@ service de géographie, ni d'archéologie, ni de psycho-;
 et Saint-Sauveur pour des raisons sentimentales. C'est sur cet emplacement qu'étaient les « Grandes Ecoles » de l'Université de Caen
 depuis 1476. Voyez la description de Ch. de Bourgueville, sieur de
 Bras, Les recherches et antiquitez de la province de Neustrie.. mais
-plus spéciallement de La Ville et Université de Caen (Caen, 1588, in-{°)
+plus spéciallement de La Ville et Université de Caen (Caen, 1588, in-4°)
 pages 328-329 de la réimpression de Trébutien (1833). Le vieil historien
 caennais les qualifie de « grand, magnifique et superbe bâtiment »!
 
@@ -642,8 +642,8 @@ l'État ont fait une chose intelligente; ils construisent à
 frais communs une bibliothèque où fusionnent les services universitaires et municipaux.
 Il reste cependant beaucoup à faire. L'Observatoire
 du Puy-de-Dôme, dépendance de la Faculté des Sciences,;
-est sans logements, sans abris, sans instruments sufti-
-sants. (
+est sans logements, sans abris, sans instruments suffisants.
+(2) (1)
 Voyez plus loin, page
 (2) [La situation de l'Observatoire s'est un peu améliorée depuis,
 non certes grâce à l'administration de la rue de Grenelle, — mais le
@@ -732,7 +732,7 @@ se seraient livrés aux exercices corporels indispen-
 (1) L'Université se trouve actuellement dispersée en 5 endroits
 Raphaël, cours Barbey, jardin public. Si, vers 1880, on eût adopté
 un plan mieux conçu et suffisamment vaste, on aurait pu grouper
-tous les services dans un graÂd et vaste palais universitaire
+tous les services dans un grand et vaste palais universitaire
 d'aspect imposant. Et cela n'aurait pas coûté plus cher.
 
 [p. 128] sables, (1) dans l'idée des Anglo-Saxons, aux études universitaires.
@@ -778,7 +778,7 @@ Montpellier), pas plus que Paris, du reste, ne sont agencées pour la vie d'étu
 Ceci a des conséquences très graves. On s'est étonné
 que les familles françaises ne donnent pas, autant qu'il
 est désirable, à leurs enfants au sortir du lycée, l'éducation universitaire, si en faveur en Allemagne, en
-Suisse, en Scandinavie, aux États-Unis. Les raiavec des dentelles de plâtre et fomment un ensemble des plus harmonieux et des plus agréables à Pœil. D'autres inscriptions rappellent les noms des savants musulmans de l'Algérie… L'édification de ce monument a produit la plus heureuse impression sur
+Suisse, en Scandinavie, aux États-Unis. Les raiavec des dentelles de plâtre et forment un ensemble des plus harmonieux et des plus agréables à l'œil. D'autres inscriptions rappellent les noms des savants musulmans de l'Algérie… L'édification de ce monument a produit la plus heureuse impression sur
 la population musulmane à qui elle a montré sous une forme tangible la façon dont le gouvernement de France sait donner satisfaction aux aspirations intellectuelles et morales de ses sujets indigènes.
 « L'administration poursuit également la construction d'un nouveau bâtiment pour l'installation de la médersa à Tlemcen. Cest
 le même architecte, M. Petit, qui en a dressé les plans et devis.
@@ -797,8 +797,7 @@ Droit ou des Lettres en regard de celle des médersas algériennes
 ferait un contraste violent.
 
 [p. 130] sons ne sont pourtant pas difficiles à comprendre.
-On ne tient pas à laisser seul un jeune homme, presque FES
-Era un enfant, (1) sans confortable, sans surveillance aussi, tra
+On ne tient pas à laisser seul un jeune homme, presque un enfant, (1) sans confortable, sans surveillance aussi, tra
 à dans une de nos maussades cités provinciales. En fait,
 les trois quarts peut-être des étudiants de province habitent avec leur famille la ville d'université, ou bien si
 la famille n'y habite pas, les étudiants prennent des
@@ -1031,8 +1030,7 @@ Dee: à
 [p. 138] France plus jeune que partout ailleurs (sauf l'Espagne
 toujours). D'autre part, il est fâcheux que les futurs
 professeurs de lycée n'aient aucune notion de Droit ni
-d'Économie politique. Une année commune, propédeu
-hu. tique, serait de la plus haute utilité pour les uns et pour
+d'Économie politique. Une année commune, propédeutique, serait de la plus haute utilité pour les uns et pour
 les autres. Elle pourrait comprendre par exemple: 1° une
 partie commune avec des notions générales de droit, le
 droit constitutionnel et l'histoire du droit français, un
@@ -1052,7 +1050,7 @@ désignée pour cette tâche.
 
 La grande objection c'est qu'on allongerait ainsi d'un
 
-0 _an les études de la licence en droit. Mais serait-ce un
+an les études de la licence en droit. Mais serait-ce un
 
 mal? En somme, dans cette année propédeutique, on étudierait à peu près la moitié du programme de la première année de droit actuelle. On serait plus au large
 
@@ -1240,11 +1238,9 @@ même réduire ce chiffre à 2 si le professeur fait, en outre,
 un cours public. Mais il faut à tout prix exiger et le plus
 (1) [Depuis la rédaction de ces lignes, M. Lavisse a quitté la Sorbonne pour la direction de l'Ecole Normale. J'ai cru bon cependant de les maintenir.] ‘HE
 
-Ne [p. 144] tôt possible que, chaque semaine, le professeur titu
-: 864 laire (1) donne au public studieux: LE
+Ne [p. 144] tôt possible que, chaque semaine, le professeur titulaire (1) donne au public studieux: LE
 ne 1° 2 heures d'exercice de « séminaire
-2 2° 3 heures de cours publics ou fermés.:
-Rens En tout 5 heures par semaine au lieu des 3 heures
+2 2° 3 heures de cours publics ou fermés. En tout 5 heures par semaine au lieu des 3 heures
 actuelles. C'est un minimum. Je répète qu'en Alle
 magne la plupart des professeurs « ordinaires » donHi nent 6, 7, 8 et parfois 10 heures par semaine. On peut
 et on doit exiger des nôtres 5 heures sanS aucun mords.
@@ -1369,7 +1365,7 @@ Etudes n'a pas d'examens.
 temps.
 Laissons pour l'instant l'agrégation. Depuis trente
 ans on a tout dit sur ce fléau national, mais personne
-44 n'a tenté sérieusement d'y porter remède. Nous verEEE rons en terminant s'il n'est pas possible d'en diminuer
+44 n'a tenté sérieusement d'y porter remède. Nous verrons en terminant s'il n'est pas possible d'en diminuer
 la malfaisance. — L'agrégation, étant un concours préparatoire à l'Enseignement secondaire, n'avait rien à
 faire, en bonne justice, avec l'Enseignement scientifique
 d'une Faculté. On semble l'avoir compris et la récente
@@ -1386,7 +1382,7 @@ DE: les étrangers. Comme il ne confère aucun avantage, les
 dit que personne n'en saisit la portée, principalement ceux »
 qui les ont inspirés.
 (2) Jai eu des amis qui m'ont demandé de les guider à la salle
-de doctorat au moment où ils allaient soutenir leur thèse de docNE teur ès-lettres. Ils ignoraient totalement les détours du « Sérail ».
+de doctorat au moment où ils allaient soutenir leur thèse de docteur ès-lettres. Ils ignoraient totalement les détours du « Sérail ».
 
 [p. 149] du temps et de l'argent perdus. L'équivalent du « doctorat de philosophie » allemand et américain, c'est donc
 notre licence. Mais quel équivalent! — En Allemagne,
@@ -1658,7 +1654,7 @@ nuise à leurs travaux scientifiques. Ces partisans du
 laisser filer sont enchantés que les deux tiers des
 étudiants ne viennent pas suivre leurs conférences. Les
 
-13e provinciaux, eux, sont consternés, mais on ne leur
+provinciaux, eux, sont consternés, mais on ne leur
 
 (1) Parfois le chiffre tombe à 12 ou 15. C'est misérable si lon
 
@@ -1872,8 +1868,7 @@ doit y en avoir aucune de nature.
 (1) Je supplie qu'on ne comprenne pas: un seul type d'enseignement, ce qui serait tout le contraire de ma pensée.
 
 [p. 161] L'établissement de 10° ordre a droit, tout comme le
-grand lycée parisien, lyonnais, bordelais, à un personnel expérimenté. C'est dire qu'il est intolérable qu'on à
-Ini envoie un tout jeune homme « licencié », ignorant le
+grand lycée parisien, lyonnais, bordelais, à un personnel expérimenté. C'est dire qu'il est intolérable qu'on lui envoie un tout jeune homme « licencié », ignorant le
 premier mot de son métier. Un stage pédagogique est SERA
 exigible pour l'enseignement du collège aussi bien que
 du lycée. Je ne crois pas que personne puisse le contester.
@@ -1913,7 +1908,7 @@ Malheureusement il n'est pas assuré que la sélection se
 fasse d'une manière probante. Nos agrégations ont un
 programme qui change tous les ans. Réussissent ceux
 qui ont de la mémoire et un certain tour de main. Ce
-ne sont pas nécessairement les meilleurs, ni aupointde.
+ne sont pas nécessairement les meilleurs, ni au point de
 vue scientifique (et la preuve c'est que des Professeurs
 de Facultés, membres de l'Institut, seraient certainement refusés à l'agrégation), — ni au point de vue professionnel, puisque d'excellents professeurs de collège,
 formés par plusieurs années de pratique, très bien cotés par leurs supérieurs, appréciés des élèves et des
@@ -2080,8 +2075,7 @@ De même en Suisse, là où on sépare en deux, comme
 en France, la « Faculté de Philosophie ». Ainsi à Fribourg, en Suisse, la section Histoire-Philologie comptait
 l'an dernier seulement 51 étudiants pour 22 professeurs
 Rte ordinaires, 6 extraordinaires, et 2 lecteurs).;
-: De même en Russie. Ainsi la Faculté bhistorico-
-à philologique de l'Université de Kazan avait 55 auditeurs
+: De même en Russie. Ainsi la Faculté historico-philologique de l'Université de Kazan avait 55 auditeurs
 pour 22 professeurs (12 ordinaires, 2 extraordinaires,
 (1) Serait-ce faire preuve de « rosserie » que d'attribuer à cette
 circonstance le caractère scientifique que les études économiques
@@ -2111,9 +2105,9 @@ De même les rhétoriques supérieures préparatoires à Me
 la Faculté de Philosophie les étudiants en histoire, philosophie,
 philologie, des étudiants en mathématiques et sciences naturelles,
 le nombre des premiers, — quoique supérieur à celui de tout autre
-pays, — n'a rien bien souvent d'extraordinaire, ainsi, à Tubingue,.
+pays, — n'a rien bien souvent d'extraordinaire, ainsi, à Tubingue, 90
 étudiants pour 21 professeurs. En Allemagne encore on voit à
-Gættingue un gros chiffre d'étudiants en philosophie, histoire,
+Gœttingue un gros chiffre d'étudiants en philosophie, histoire,
 lettres, etc., 284. Mais ils ont 41 professeurs (Lyon, notre plus
 grande Faculté des Lettres provinciale, en a 27). Sur ces 41, on
 compte 25 ordinaires, 6 extraordinaires, 8 dozents, 2 lecteurs. A Giessen, pendant l'été de 1903, sur 500 étudiants environ de la
@@ -2136,8 +2130,7 @@ là la supériorité de l'enseignement secondaire en ce
 pays. Il est clair que si l'État français était aussi conscient de ses devoirs que les États allemands ou les
 cantons suisses, le public scolaire de nos Facultés des
 Lettres et des Sciences doublerait en peu de temps.
-Le public des « étudiants en lettres ». raréfié artifi-
-à à ciellement(r) par une organisation surannée, ne constitue
+Le public des « étudiants en lettres ». raréfié artificiellement(1) par une organisation surannée, ne constitue
 pas l'unique auditoire des professeurs des Facultés. Les
 plus petites ont des étudiants bénévoles, érudits locaux
 désireux de compléter leurs études. Les élèves des
@@ -2175,7 +2168,7 @@ allemande ne renferme qu'un assez petit nombre
 
 (1) Parfois trop. Certains maîtres de conférences se laissent
 
-absorber par lextension, l'œuvre des étudiants étrangers, les
+absorber par l'extension, l'œuvre des étudiants étrangers, les
 cours publics, les conférences, etc., au point de négliger de préparer leurs thèses de doctorat. Et cela dans de très petites Universités. «
 
 d' [p. 172] « historiens » véritables. Mais l'étranger, qui ne sait
@@ -2215,7 +2208,7 @@ de Philosophie et de Lettres ». Puis vient une période
 
 de trois ans d'études « spéciales ». Ce système est
 
-excellent. Il combine les mérites des méthodes allemandes et françaises et en supprime les inconvése nients. (1) Que voyez-vous dans les deux premières
+excellent. Il combine les mérites des méthodes allemandes et françaises et en supprime les inconvénients. (1) Que voyez-vous dans les deux premières
 
 (1) Du côté français les inconvénients existent aussi, bien que
 
@@ -2245,8 +2238,7 @@ reste, que la chose n'étonne ni ne scandalise nos voisins
 belges. Etant donné le système, elle est forcée. Même
 dans les énormes Universités américaines, le public débordant qui remplit les cours des quatre premières
 années, — à peu près communes à tous, — se restreint;
-dans des proportions extrêmes dans le Graduate depart- ‘id
-ment, c'est-à-dire dans les Hautes Études où commence Le
+dans des proportions extrêmes dans le Graduate department, c'est-à-dire dans les Hautes Études où commence Le
 : histoire, ses institutions, son droit privé, ses mœurs, ses idées?
 C'est un formalisme vide. — En Allemagne ceci est impossible. Les
 « philologues » forment l'auditoire le plus assidu des cours d'histoire et d'art antiques. Comment n'est-il jamais venu à l'idée des
@@ -2259,8 +2251,7 @@ moelle.
 Les nouvelles conditions exigées pour l'agrégation de grammaire #1
 (18 juin 1904, arrêté) marquent un recul à ce point de vue. La leçon
 d'institutions antiques cesse d'être demandée au candidat. Par une
-contradiction amusante on exige, — et c'est une innovation excel- Fais
-lente,— une composition sur la civilisation des candidats aux agrégations de langue vivante (allemand, anglais, espagnol, italien). —
+contradiction amusante on exige, — et c'est une innovation excellente,— une composition sur la civilisation des candidats aux agrégations de langue vivante (allemand, anglais, espagnol, italien). —
 La civilisation gréco-latine, cela n'offre donc aucun intérêt au regard:L'
 de la civilisation espagnole!
 
@@ -2270,14 +2261,13 @@ d'Amérique, des exemples à peine croyables.,
 LACS Qu'on cesse donc de se récrier sur la faiblesse numérique du public scolaire de nos Facultés des Lettres et
 
 que nos professeurs eux-mêmes essuyent leurs pleurs.
-Notre organisation ne permet pas que chacun d'eux aït
-15 un nombreux auditoire et partout où fonctionne une
+Notre organisation ne permet pas que chacun d'eux ait un nombreux auditoire et partout où fonctionne une
 organisation analogue c'est la même chose. Ce qu'il
 faut regretter c'est que des règlements malfaisants,
 
 comme l'institution du concours d'entrée à Normale, précipitent en rhétorique supérieure à Paris des provinciaux
 
-qu'on retire, — presque de force, — aux Facultés provinRes ciales. Qu'on restitue à celles-ci ces écoliers de vingt
+qu'on retire, — presque de force, — aux Facultés provinciales. Qu'on restitue à celles-ci ces écoliers de vingt
 ans qui leur reviennent de droit, — en supprimant les
 
 rhétoriques supérieures de Paris; qu'on exige de tout
@@ -2327,8 +2317,8 @@ une Faculté des « Lettres » qui a si peu d'élèves! — On
 oublie que les enseignements qui nous manquent
 dépassent très souvent le cercle très restreint de la
 Faculté des Lettres et s'adressent à presque tout le
-public scolaire de l'Université et, en outre, au public He.
-Jai cité plus haut l'exemple de Giessen qui sur 500 étudiants
+public scolaire de l'Université et, en outre, au public (1)
+J'ai cité plus haut l'exemple de Giessen qui sur 500 étudiants
 de la Faculté de Philosophie n'en compte que 7 à 8 pour l'histoire,
 ce qui n'empêche pas le personnel des professeurs d'être nombreux. :
 
@@ -2368,7 +2358,7 @@ les Taine, les Gabriel Monod et tant d'autres, les ministres
 et les directeurs qui se sont efforcés de traduire leurs idées
 en projets de loi, tous demandaient que les Universités
 fussent peu nombreuses et puissamment outillées. Guizot
-n'en voulait pas plus de quatre; Claude Bernard, Pasteur, Berthelot, ne croyaient pas possible d'allewau-delà de cinq ou
+n'en voulait pas plus de quatre; Claude Bernard, Pasteur, Berthelot, ne croyaient pas possible d'aller au-delà de cinq ou
 six. En tout cas, de l'avis de ceux-là mêmes qui entrevoyaient
 clairement la difficulté de lutter contre les influences locales, PARUS
 à malheureusement toujours prépondérantes dans les assemblées, il ne fallait pas dépasser le nombre de huit. On sait
@@ -2397,14 +2387,14 @@ qu'ils admiraient tant à juste titre, — car celles-ci étaient
 nombreuses, comme aujourd'hui. — Elle dut leur être
 inspirée par des raisons pratiques. La vie politique et;
 (1) L'organisation de Y « Université de France » date de 1808. — Dès
-1809, Charles de Villers en dénonçait l'insuffisance. Avec une sagacité vraiment merveilleuse ce Français, professeur à Gœættingue, à
+1809, Charles de Villers en dénonçait l'insuffisance. Avec une sagacité vraiment merveilleuse ce Français, professeur à Gœttingue,
 prévoyait les maux qu'elle devait engendrer, maux dont nous
 avons souffert pendant trois quarts de siècle et qui n'ont pas tous
 disparu à heure actuelle.
 Il y a mieux encore: Dans une supplique présentée par Haffner
 à la Convention pour lui conseiller d'épargner l'Université de
 Strasbourg, ce professeur montrait qu'elle n'avait rien de commun avec les fantômes d'Universités des vieilles provinces
-françaises, mais qu'elle se rapprochait de Gættingue et de Halle,
+françaises, mais qu'elle se rapprochait de Gœttingue et de Halle,
 les deux plus célébres Universités de l'Europe au dix-huitième;
 siècle. Il conseillait de refondre, au contraire, nos Universités sur
 le modèle des deux célèbres établissements du Hanovre et de la
@@ -2434,8 +2424,7 @@ pas. Il y a des signes de curiosité intellectuelle, — encore
 trop faibles, — mais indéniables. (2)
 D'autre part, un Parlement démocratique se montre
 généralement mieux disposé envers les besoins scientifiques du pays qu'un gouvernement despotique ou oligar-
-Réformateurs théoriques. Leur conception n'a pas aboutiet,
-YPun d'eux a été longtemps au pouvoir. N'est-ce pas mauvais
+Réformateurs théoriques. Leur conception n'a pas abouti et l'un d'eux a été longtemps au pouvoir. N'est-ce pas mauvais
 signe?
 2) Esthétiquement, — la province française demeure à peu près
 nulle, — par malheur.?
@@ -2459,7 +2448,7 @@ cette opération de réduire ses Universités (elle s'en garde
 bien). (2) Ainsi il est lourd pour le Grand-Duché de Bade
 (1) Renan crut longtemps le contraire, — de là son antipathie première contre la Démocratie. Il en revint plus tard. On ne
 s'explique pas comment le préjugé put demeurer si longtemps
-enraciné dans son esprit. Il avait eu cependant le spectacle de Piny différence, disons mieux, de la haine des assemblées de Père de
+enraciné dans son esprit. Il avait eu cependant le spectacle de l'indifférence, disons mieux, de la haine des assemblées de Père de
 Louis-Philippe et de l'Empire, à l'égard de la culture intellectuelle.
 Et les « ruraux » de l'Assemblée Nationale de 1872-1877. Comme ils
 auraient écrasé l'Enseignement Supérieur, s'ils en avaient eu le
@@ -2531,11 +2520,11 @@ serait piquant de voir combien appartiennent au ressort académique, — en deho
 
 8 [p. 183] millions de revenus. De même le gigantesque Harvard, avec ses 9.000 étudiants, ses 7 à 8 millions de
 rente, n'empêche pas que le Massachusetts ne possède
-5 autres centres universitaires. (1) L'État d'Ohio en; #2
+5 autres centres universitaires. (1) L'État d'Ohio en
 compte également 5. (2) On pourrait multiplier ces
 exemples.
 Qu'on cesse de nous rebattre les oreilles avec ces
-vieux sophismes. Nous n'avons, certes, pas trop d'Universités. Dissipons cette chimère quela suppression des
+vieux sophismes. Nous n'avons, certes, pas trop d'Universités. Dissipons cette chimère que la suppression des
 petites Universités favoriserait les grandes. Le Français;
 de province ne connaît que deux villes, sa ville natale et
 Paris. Comme il n'existe pas en France de capitales secondaires comme en Allemagne, il n'y a pas de « grandes
@@ -2558,8 +2547,8 @@ déduction faite des non-valeurs, — un nombre d'Universités quadruple.
 
 [p. 184] Comment expliquer que Leipzig, à son tour, ne nuise
 nullement à la prospérité de Halle qui est plus importante que Lyon même, notre première Université pro-
-à vinciale. Et Halle est à une heure d'express de Leipzig!
-Gættingue, à son tour, est proche de Halle. Giessen
+vinciale. Et Halle est à une heure d'express de Leipzig!
+Gœttingue, à son tour, est proche de Halle. Giessen
 est à 40 kilomètres de Marburg, etc. Les Universités
 allemandes sont aussi mal distribuées que possible;
 ? elles se touchent et, — cependant, — toutes sont prospères, toutes sont peuplées. (1)
@@ -2654,7 +2643,7 @@ qu'elle puisse lutter plus longtemps contre la concurrence de À
 FAT Genève, dont le personnel est le triple de celui de la Faculté
 française.
 
-[p. 187] Câen est demeurée misérable. Supprimez-la et, —
+[p. 187] Caen est demeurée misérable. Supprimez-la et, —
 comme je l'ai dit plus haut, — toute la population scolaire se dirigera vers Paris. Pas un étudiant n'ira à
 Rennes, pas un, on peut en être sûr.
 
@@ -2672,8 +2661,7 @@ Au reste, à Caen, à Poitiers, à Dijon, l'Université
 n'est pas en son entier misérable. En chacune de ces
 villes la Faculté de Droit compte 3 à 400 étudiants.
 C'est beaucoup. Bien des Universités allemandes n'en
-ont pas autant dans leurs Juristische Fakultäten. Pour-
-À quoi donc supprimerait-on ces Facultés?
+ont pas autant dans leurs Juristische Fakultäten. Pourquoi donc supprimerait-on ces Facultés?
 ! D'autre part, quoi qu'il advienne, on y maintiendra à
 coup sûr les Ecoles de Médecine., De
 Restent les Sciences et les Lettres. Ces Facultés sont'
@@ -2681,11 +2669,11 @@ peu fréquentées par le public scolaire. Mais on oublie que leur action dépass
 nombre des étudiants de licence et d'agrégation. La
 Faculté des Sciences de Caen rend des services à l'agriculture de toute la Normandie par ses cours de chimie
 et de botanique agricoles. De même Dijon pour le vignoble bourguignon avec sa station œnologique. De
-même Clermont à l'Auvergne avec son institut limnologique; Besançon à l'industrie horlogère, ete. (1) Et ces 2)
+même Clermont à l'Auvergne avec son institut limnologique; Besançon à l'industrie horlogère, etc. (1) Et ces 2)
 Et l'électricité industrielle qu'on commence à enseigner partout. Les ouvriers sont nombreux aux cours du soir, même à (re
 Caen.
 
-[p. 188] services méritent bien le maintien de ces Facultés, dûtpeu suivi du public. (1)
+[p. 188] services méritent bien le maintien de ces Facultés, dût-il y avoir çà et là un cours de hautes mathématiques peu suivi du public. (1)
 Pour les Lettres, on conviendra qu'il serait humiliant
 que de vieilles cités comme Caen et Dijon, où un petit
 mouvement intellectuel ne cessa jamais malgré l'engourdissement provincial, se vissent privées de cours d'histoire, de philosophie et de littérature. Ce serait une
@@ -2711,7 +2699,7 @@ Dijon au strict minimum 2 professeurs, Fun pour les mathématiques et l'astronom
 Impossible de faire moins.
 (2) Dans un petit pays voisin la proximité de Genève n'a empêché,
 cependant, ni la création de l'Université de Lausanne, ni celle de
-l'Académie de Neuehätel. —
+l'Académie de Neuchâtel.
 
 [p. 189] public fidèle qui s'accroît lentement mais constamment.
 On sait, d'ailleurs, le goût des Francs-Comtois pour la
@@ -2960,11 +2948,11 @@ Nos étudiants ne deviendraient pas pour cela des
 polyglottes. Mais, grâce à ces exigences, ils pourraient se
 débrouiller dans un livre écrit en allemand, en anglais,
 en italien. Cela n'est pas énorme et ce serait beaucoup. (1:
-ER: La dernière statistique de la Philosophische Fahkultät
+ER: La dernière statistique de la Philosophische Fakultät
 en Allemagne indique un total de 16.000 étudiants.
 Ce total englobe à la fois l'auditoire de ce que nous
 appelons Faculté des Lettres, Faculté des Sciences et,
-en outre, École de Pharmacie. On estime qu'en moyenne. jan pen
+en outre, École de Pharmacie. On estime qu'en moyenne
 les étudiants en philologie ancienne et moderne, en
 histoire, en philosophie, forment 50 pour cent du total
 de la Philosophische Fakultät. En gros nous pouvons
@@ -3043,8 +3031,7 @@ Berlin dépasse Paris en population scolaire.
 [p. 202] Facultés étrangères d'une vieille renommée n'en ont
 pas autant, et l'on voudrait que nos petites Facultés;
 de récentes, mal installées, insuffisamment dotées de personnel, atteignissent ces chiffres! C'est abuser de la crédulité publique. A la Sorbonne, même après la soustraction opérée plus haut, il ne reste pas 1.500 étudiants
-(HA : ces :
-5e en lettres. S'il y en a la moitié d' « effectifs », c'est
+en lettres. S'il y en a la moitié d' « effectifs », c'est
 beaucoup.
 C'est qu'en effet, répétons-le, l'état d'anarchie où on
 laisse l'organisation de notre haut enseignement permet aux étudiants de ne suivre ni cours ni conférences,
@@ -3098,8 +3085,7 @@ un gros déficit.
 simples fonctions. Ceux-là, ne vaudrait-il pas mieux avoir le courage de les éliminer promptement. D'autant plus que le répétitorat
 devenant vraiment un marche-pied aux fonctions de professeur, ÉER
 De) une sélection plus sévère s'impose dès le début. On ne doit pas Te.
-É admettre dans l'enseignement secondaire, à quelque titre que-ce: +50
-kel soit, des gens qui n'ont ni le goût ni les capacités suffisantes pour
+É admettre dans l'enseignement secondaire, à quelque titre que-ce soit, des gens qui n'ont ni le goût ni les capacités suffisantes pour
 exercer un jour un métier difficile.
 
 [p. 205] Les crédits de matériel des Universités;
@@ -3173,14 +3159,14 @@ cité plus haut, (2) enfin après avoir manié avec précaution la Minerva, (3) 
 concernant les budgets des Instituts universitaires
 comprennent: 1° l'ensemble des ressources provenant
 aussi bien des droits payés par les étudiants que de la
-(1) Jai obtenu des réponses de MM. les professeurs Ladislas von A
+(1) J'ai obtenu des réponses de MM. les professeurs Ladislas von A
 (lena). Je dois des remerciements tout particuliers aux correspondants qui ont bien voulu menvoyer les budgets rectifiés de leurs
-Universités: M. le professeur W. Lexis (Gættingen), Georg Schanz
+Universités: M. le professeur W. Lexis (Gœttingen), Georg Schanz
 (Würzburg), M. le docteur A. Vorberg, bibliothécaire de Rostock,
 — enfin, pour Strasbourg, M. le docteur Hausmann, secrétaire de
-YUriversité, grâce à l'intervention bienveillante de M. le professeur ee:
+l'Université, grâce à l'intervention bienveillante de M. le professeur Bresslau. (2) Page 6, note 1.
 (3) Pour les dix Universités prussiennes, on trouve les renseignements nécessaires dans une annexe du budget du royaume de
-Prusse: Preussischer Staatshaushaltsetat, Anlageband, 1, numéro
+Prusse: Preussischer Staatshaushaltsetat, Anlageband, II, numéro
 page 251 et suivantes, qui existe à la Bibliothèque Nationale, —
 Pour la Bavière, l'ouvrage de Lexis fait la distinction entre les
 traitements du personnel « inférieur » et le budget du matériel. En
@@ -3190,11 +3176,11 @@ mais de l'Académie des Sciences; mais, comme les membres de
 cette Académie sont les professeurs de l'Université et que le publie
 A qui fréquente ces établissements est formé des étudiants, il
 n'y avait pas lieu de s'arrêter à une distinction purement administrative et j'ai ajouté naturellement aux chiffres de dotation de l'Université (fournis par l'ouvrage de Lexis, pages 458-465), ceux de la
-direction académique (fournis par la Minerca, 1903-1904, page 718).
+direction académique (fournis par la Minerva, 1903-1904, page 718).
 — Pour la Saxe royale, Lexis opère les distinctions nécessaires. —
 De même pour la Hesse. — Pour le grand-duché de Bade, il suffit Le
 de lire les chiffres de dotation des Instituts donnés par Lexis et la
-Mineroa, pour voir qu'ils sont exclusivement « sachlieñ ». — Pour
+Mineroa, pour voir qu'ils sont exclusivement « sachlich ». — Pour
 Minerva (1903-1904, pages 463-464), montre que, tandis que le premier
 ouvrage offre les chiffres globaux (matériel et personnel), le second
 ne donne que le budget du matériel; c'est donc ce dernier qu'il
@@ -3242,7 +3228,7 @@ cialiste qui étudierait sur place, une à une, les Universités des deux pays. 
 Facultés de second ordre, telles Rostock ou Iena, dépenser 269.000 et 322.134 marks pour la Clinique générale,
 
 Rostock 46.850 marks pour la Clinique des maladies
-des yeux, lena 210.408 marks pour l'/rrenheilanstalt, il
+des yeux, lena 210.408 marks pour l'Irrenheilanstalt, il
 saute aux yeux qu'on porte au compte de l'Université,
 qui reçoit des ressources en conséquence, (1) des dépenses qui sont chez nous à la charge des municipalités,
 de l'assistance publique. Nombreuses sont les petites
@@ -3261,8 +3247,7 @@ trouvent ainsi fortement grossis. Ne pas oublier non plus que les
 Facultés de Théologie, dont nous n'avons pas à tenir compte,
 augmentent aussi le total, quoique légèrement.
 
-(2) A Giessen, l'ensemble des dépenses des cliniques montait, en #4
-Etat Hessois versait la différence, soit 342.233 marks. Voyez Lexis,
+(2) A Giessen, l'ensemble des dépenses des cliniques montait, en 1903, à 652.963 marks. Les recettes s'élevaient à 314.730 marks, l'Etat Hessois versait la différence, soit 342.233 marks. Voyez Lexis,
 
 (3) 11 faudrait tenir compte des subventions des villes françaises.
 
@@ -3316,15 +3301,12 @@ Géographie à la section Histoire-Philologie, pour faciliter
 la comparaison avec la France.
 tableau n" 3, pour ne pas multiplier les rubriques, on a réuni
 à la colonne Divers des choses assez disparates. Pour Berlin, les LE
-24.350 marks représentent la portion de la dotation en Matériel de LEE
-VInstitut d'Océanographie; pour Bonn (240 marks), le Musée des
-Antiquités Rhénanes; pour Kiel (3.150 marks), le Museum oaterlän- lié de
-._ discher Alterthümer; pour Würtzburg (11.000 marks), le Wagnerischer Muséum; les 5.400 marks de Leipzig se décomposent en
+24.350 marks représentent la portion de la dotation en Matériel de l'Institut d'Océanographie; pour Bonn (240 marks), le Musée des
+Antiquités Rhénanes; pour Kiel (3.150 marks), le Museum vaterländischer Alterthümer; pour Würtzburg (11.000 marks), le Wagnerischer Muséum; les 5.400 marks de Leipzig se décomposent en
 6.800 marks pour le Séminaire de Pédagogie, 600 marks pour une
 collection de Numismatique; de même à Rostock, les 150 marks
 s'appliquent à la Numismatique; à Strasbourg (2.500 marks), à
-l'Archéologie chrétienne. — En majorité, on le voit, ces sommes »=.
-pa: s'appliquent à des Musées locaux et grossissent les chiffres, déjà
+l'Archéologie chrétienne. — En majorité, on le voit, ces sommes s'appliquent à des Musées locaux et grossissent les chiffres, déjà
 
 es et naturelles
 
@@ -3376,7 +3358,7 @@ de la Province les budgets des Museums d'Histoire
 naturelle, « municipaux mais dirigés presque toujours
 par les professeurs de l'Université. J'ai dû y renoncer.
 Ces budgets sont difficiles à obtenir et ensuite ils sont
-très instables. Quand nos villes ont une gestion financière embarrassée, — ce qui n'est pas chose extraordi_ maire, — c'est sur les chapitres de nature scientifique
+très instables. Quand nos villes ont une gestion financière embarrassée, — ce qui n'est pas chose extraordinaire, — c'est sur les chapitres de nature scientifique
 qu'elles font de préférence porter leurs économies. Si bien
 que nos Museums municipaux de province sont plutôt
 une virtualité qu'une réalité concrète. (3)
@@ -3416,7 +3398,7 @@ Universités. Pendant cette décade, au contraire, les.
 
 La misère des « Séminaires » français, quand parfois
 il en existe, est telle, qu'il eût été ridicule de tenter de »
-dresser un tableau. Il n'y aurait guère eu que des zéros. fs.
+dresser un tableau. Il n'y aurait guère eu que des zéros
 à mettre dans les cases. A vrai dire, il n'y a même pas
 chez nous de séminaires vraiment constitués. A Paris,
 
@@ -3452,7 +3434,7 @@ papier les disciplines similaires enseignées dans les divers établissements de
 défaut pour les acquisitions de livres nouveaux. Il
 faudrait pour bien faire une série de salles consacrées,
 
-l'une à la philologie romane en général, une autreàla
+l'une à la philologie romane en général, une autre
 à la langue et à la littérature françaises, une troisième à
 l'Italie, une quatrième à l'Espagne et au Portugal,
 à cinquième à la Roumanie, d'autres à la littérature comparée, etc.; en un mot un petit Institut spacieux et
@@ -3488,7 +3470,7 @@ Victor Cousin offre un fonds excellent; malheureusement elle est quasi inaccessi
 dispositions saugrenues empêchent de l'utiliser plus de
 trois fois par semaine.
 Pour l'Orientalisme, la bibliothèque de l'École des
-Langues Orientales a un fonds remarquable; malheureusement ses crédits d'entretien sont d'une insuflisance
+Langues Orientales a un fonds remarquable; malheureusement ses crédits d'entretien sont d'une insuffisance
 misérable et on a commis la lourde faute de reconstruire
 cette école rue de Lille, au lieu de la transporter dans le;
 quartier Latin, à côté du Collège de France et de l'École
@@ -3498,7 +3480,7 @@ Si bien qu'il y aurait presque de toutes pièces à créer
 un Séminaire oriental (divisé en plusieurs sections) (1)
 à la Sorbonne. Il en existe à la Bibliothèque de l'École
 des Hautes Études un embryon.
-Quant à la Psychologie expérimentale c'est inénar2 rable. Elle est coupée en plusieurs tronçons: École des
+Quant à la Psychologie expérimentale c'est inénarrable. Elle est coupée en plusieurs tronçons: École des
 Hautes Études troisième section (sciences naturelles),
 École des Hautes Études quatrième section (histoire et
 philologie), une chaire au Collège de France, une conférence à la Faculté des Lettres, des conférences dans les
@@ -3563,7 +3545,7 @@ etc. En 1903, à Caen la géographie avait 500 francs et
 l'archéologie classique autant (allocations de l'Université); — à Clermont l'archéologie environ 400 francs; —
 à Lille on signale pour la géographie 2.000!francs de
 l'Université, 1.000 francs de l'État, — pour l'histoire de
-Vart 550 francs de l'Université, 3.000 francs de l'État, —
+l'art 550 francs de l'Université, 3.000 francs de l'État, —
 mais ce sont des crédits extraordinaires que je ne
 
 devrais pas mentionner puisque je n'ai rien dit pour
@@ -3598,7 +3580,7 @@ etc., indispensables pour les cours maïs qui ne servent
 qu'aux professeurs. Cette subvention n'est pas à dédaigner puisqu'elle atteignait, en 1903, la somme de
 51.000 francs pour l'ensemble des Universités, (1) mais
 elle est mal répartie et n'a point de fixité, La comparaison avec les Universités allemandes montre que, —
-exception faite de Paris, de Lyon, de Bordeaux quiont
+exception faite de Paris, de Lyon, de Bordeaux qui ont
 
 Toulouse 2.333. — L'extrême irrégularité de ces chiffres, qui ne
 tiennent aucunement compte de l'importance respective des

@@ -96,7 +96,7 @@ discussions commencèrent aussitôt dans la presse, libérée
 de toute censure. Parmi les publicistes qui firent campagne en faveur de la représentation proportionnelle,
 le mérite principal revient, je crois, à un non-Spécialiste,
 le docteur G. von Wendt. Dans une série d'articles
-parus dans un journal de Helsing'fors, Hufvudstadsbladet, il proposa un système très radical, excluant
+parus dans un journal de Helsingfors, Hufvudstadsbladet, il proposa un système très radical, excluant
 même les circonscriptions géographiques; il publia
 un projet de loi basé sur ces principes. D'autres
 systèmes furent également publiés et discutés.
@@ -135,10 +135,10 @@ s'inspirer d'une bonne loi, il ne faut pas qu'ils puissent
 répondre avec un semblant de raison: nous n'en avions
 qu'une connaissance imparfaite, et ne pouvions la lire
 dans sa teneur.
-(1) Docteur Georg von Wendt. Die Proportionalwahl sur finnischen
+(1) Docteur Georg von Wendt. Die Proportionalwahl zur finnischen Volksvertretung. Leipzig, Veit, 1906. 46 pages in-8°.
 
 [p. 15] Depuis que-cet avant-propos a été rédigé, divers incidents sont survenus, qui n'ont lait que me confirmer dans
-mes appréhensions. La Commission de la Chambre française a déposé un projet de représentation proportionnelle,quiest ce qu'on pouvait en attendre; il réunit tous les
+mes appréhensions. La Commission de la Chambre française a déposé un projet de représentation proportionnelle, qui est ce qu'on pouvait en attendre; il réunit tous les
 inconvénients des systèmes connus et pratiqués jusqu'ici.
 Sous couleur sans doute de simplicité, il est habilement
 
@@ -212,10 +212,10 @@ divisée en cercles électoraux dont la liste suit:
 
 2. Cercle électoral Sud du gouvernement d'Abo, comprenant les bailliages d'Âland, Vehmo, Wirmo, Piikkis, Halikko et Masku;
 
-3. Cercle électoral Nord du gouvernement d'Âbo, comprenant les bailliages d'Ulfsby, Ikalis, Tyrvis et Loimijoki;
+3. Cercle électoral Nord du gouvernement d'Åbo, comprenant les bailliages d'Ulfsby, Ikalis, Tyrvis et Loimijoki;
 
 4. Cercle électoral Sud du gouvernement de Tavastehus,
-comprenant les bailliages de Tarmmela, Hauho et Hollola;
+comprenant les bailliages de Tammela, Hauho et Hollola;
 
 8. Cercle électoral Nord du gouvernement de Tavastehus,
 comprenant les bailliages de Birkkala, Ruovesi et Jämsä;
@@ -224,7 +224,7 @@ comprenant les bailliages de Birkkala, Ruovesi et Jämsä;
 comprenant les bailliages de Kymmene, Lappvesi et
 
 7. [p. 20] Cercle électoral Est du gouvernement de Viborg,
-comprenant les bailliages de Jääskis, Ayräpäaä, Kexholm,
+comprenant les bailliages de Jääskis, Äyräpää, Kexholm,
 Kronoborg, Sordavala, et Salmis;
 
 8. Cercle électoral du gouvernement de Saint-Michel;
@@ -233,7 +233,7 @@ Kronoborg, Sordavala, et Salmis;
 comprenant les bailliages de Rautalampi, Kuopio et Idensalmi;
 
 10. Cercle électoral Est du gouvernement de Kuopio,
-comprenant les bailliages de Libelits, Ilomants et Pielisjàrvi;
+comprenant les bailliages de Libelits, Ilomants et Pielisjärvi;
 
 11. Cercle électoral Ouest du gouvernement de Vasa, comprenant les bailliages de Laukas et Kuortane;
 
@@ -241,15 +241,15 @@ comprenant les bailliages de Libelits, Ilomants et Pielisjàrvi;
 communes d'Ylistaro et de Storkyro;
 
 13. Cercle électoral Nord du gouvernement de Vasa, comprenant les communes d'Ylistaro et de Storkyro du bailliage
-de Korsholm, et les bailliages de Lappo et de Pedersôre;
+de Korsholm, et les bailliages de Lappo et de Pedersöre;
 
-14. Cercle électoral Sud du gouvernement d'Uleäborg,
+14. Cercle électoral Sud du gouvernement d'Uleåborg,
 comprenant les bailliages de Salo, Haapajärvi et Kajana, et
-les communes d'Uleä, Uleäsalo, Kempele, Lumijoki, Limingo,
-Temmes, Tyrnävàä, Muhos et Utajärvi du bailliage d'Uleä;
+les communes d'Uleå, Uleåsalo, Kempele, Lumijoki, Limingo,
+Temmes, Tyrnävä, Muhos et Utajärvi du bailliage d'Uleå;
 
-15. Cercle électoral Nord du gouvernement d'Uleäborg,
-comprenant le bailliage de Kemi et les communes de Kuivaniemi, Haukipudas, Kiïiminki, Ylikiiminki, Pudasjärvi, Taivalkoski et Kuusamo du bailliage d'Uleä;
+15. Cercle électoral Nord du gouvernement d'Uleåborg,
+comprenant le bailliage de Kemi et les communes de Kuivaniemi, Haukipudas, Kiiminki, Ylikiiminki, Pudasjärvi, Taivalkoski et Kuusamo du bailliage d'Uleå;
 
 16. Cercle électoral de Laponie, comprenant le bailliage
 de Laponie.
@@ -287,7 +287,7 @@ Toute commune rurale ayant plus de quinze cents habitants sera divisée par la c
 de vote, en observant pour principe que chaque district, à
 moins que les conditions locales ne l'exigent autrement,
 compte au plus le chiffre ci-dessus d'habitants et forme en
-même temps dans la commune un terriloire d'un seul tenant
+même temps dans la commune un territoire d'un seul tenant
 et délimité d'après les communications. De mème toute ville
 de plus de trois mille habitants sera divisée par le magistrat dans le nombre voulu de districts de vote.
 Une commune comptant moins d'habitants qu'il n'est dit
@@ -337,10 +337,9 @@ qui au commencement de l'année ont atteint l'âge de vingt-
 quatre ans.
 Outre cette liste, le greffier dressera trois listes complémentaires, une pour la première, une pour la seconde et.
 une pour la troisième des trois années suivantes, comprenant, chacune dans le même ordre, les personnes domiciliées dans le district de vote qui, pendant l'année précédant
-L:. "œelle pour laquelle la liste est faite, ont atteint vingt-quatre
+celle pour laquelle la liste est faite, ont atteint vingt-quatre
 ans.
-Les listes sont rédigées sur des formulaires fournis aux à
-grefliers par les soins du sénat.
+Les listes sont rédigées sur des formulaires fournis aux greffiers par les soins du sénat.
 S'il y a un motif connu qui prive du droit de vote une
 personne comprise sur la liste, mention en sera faite en
 regard de son nom.
@@ -419,7 +418,7 @@ l'arrêt. je
 après le terme ci-dessus, les envoyer, avec une copie de
 l'arrêt et des pièces de l'affaire, à l'autorité judiciaire suprème du pays. En cas contraire, le gouverneur avisera le
 comité que l'arrêt a acquis force légale.
-Le tribunal suprême fait parvenir au comité électoral, par#
+Le tribunal suprême fait parvenir au comité électoral, par
 l'intermédiaire du gouverneur, son arrêt dans la cause.
 Si aucune demande de changement à la liste électorale
 n'a été remise au comité électoral dans les délais prescrits,
@@ -512,7 +511,7 @@ le portera comme candidat. "Al:
 Si une union d'électeurs, à raison de ce qu'un des candidats présentés par elle figure également sur la liste d'une "73
 1 autre union, veut rayer ce candidat de sa liste et le remplacer par un autre, elle sera libre de le faire.
 Si la déclaration de formation ne contient pas l'autorisation expresse pour le délégué de prendre une telle mesure,
-celle-ci ne peut être prise que Sur une déclaration écrite, “tie
+celle-ci ne peut être prise que Sur une déclaration écrite,
 datée et signée de la moitié au moins des électeurs qui ont
 signé la déclaration primitive. À
 L'avis de modification à la liste des candidats de l'union BEN
@@ -520,8 +519,7 @@ L'avis de modification à la liste des candidats de l'union BEN
 Der du cercle électoral au plus tard le seizième jour avant le PR:
 (8 scrutin. Il sera légalisé comme il est dit à l'article 20.
 Si le délégué n'est pas autorisé lui-même à opérer ce #3
-Le?*hangement, l'avis sera accompagné de la déclaration mentionnée dans l'article 23 paragraphe et contiendra lattes
-tation donnée par le délégué que les signatures sont au- Ne
+Le?*hangement, l'avis sera accompagné de la déclaration mentionnée dans l'article 23 paragraphe et contiendra l'attestation donnée par le délégué que les signatures sont au- Ne
 À Si deux ou plusieurs unions électorales veulent travailler
 ensemble pour le scrutin, elles auront le droit de se réunir
 en une alliance électorale.
@@ -632,7 +630,7 @@ qu'on voie nettement de quelle manière ils doivent être pliés
 et fermés, et ne doivent porter rien d'autre que ce qui est RU:
 Le stipulé ci-dessus.
 ‘ER En même temps que les bulletins de vote, il est envoyé
-aux commissions électorales un nombre suflisant d'exemplaires de la feuille rectifiée comprenant les listes de; #48
+aux commissions électorales un nombre suflisant d'exemplaires de la feuille rectifiée comprenant les listes de
 candidats et un timbre électoral avec accessoires. La feuille
 rectifiée est en outre distribuée comme il est dit à l'article
 Le timbre électoral doit être identique pour tous les districts de vote dans le cercle électoral.
@@ -696,7 +694,7 @@ il est dit à l'article 45, l'ordre dans lequel il désire les voir
 Si un électeur veut donner sa voix à la liste de candidats
 d'une union d'électeurs inscrite sur le bulletin de vote, il
 marquera cette liste d'un trait rouge. S'il veut modifier
-lordre des noms sur la liste de candidats, il placera le
+l'ordre des noms sur la liste de candidats, il placera le
 chiffre 1 devant le nom qu'il met en tête et le chiffre
 devant le nom qui doit être le second.
 Si l'électeur n'approuve aucune des listes de candidats
@@ -762,8 +760,7 @@ Si les bulletins émis ne peuvent être comptés de suite
 parce que l'heure est trop avancée, il est procédé avec
 l'urne comme il est dit à l'article 48; les bulletins sont
 comptés et placés sous enveloppe le lendemain.
-Lors des opérations du scrutin un des membres du co-.
-fité électoral rédige un procès-verbal indiquant le jour du
+Lors des opérations du scrutin un des membres du comité électoral rédige un procès-verbal indiquant le jour du
 scrutin, les membres présents du comité, les heures d'ouverture, de suspension et de clôture des opérations, les
 personnes ayant pris part au vote en vertu d'un extrait de
 la liste électorale d'un autre district de vote et celles d'entre
@@ -957,7 +954,7 @@ Le mandat de député à la diète aura la teneur suivante:
 
 « Aux élections à la diète, qui le... ont eu lieu
 dans le cercle électoral de; N. N., domicilié à à été élu membre de la diète du
-Grand-Duché de Finlande, à dater de ce jour jusqu'à la elôture des prochaines opérations électorales. La présente
+Grand-Duché de Finlande, à dater de ce jour jusqu'à la clôture des prochaines opérations électorales. La présente
 attestation servira de mandat de député à la diète. » Lieu et
 
 date.
@@ -1018,8 +1015,7 @@ secrétaire.
 CHAPITRE VIN
 
 Celui qui veut contester une élection de député à la diète
-doit le faire par écrit, et remettre sa plainte au gouverneur,
-…._ au plus tard le quatorzième jour avant midi après le jour
+doit le faire par écrit, et remettre sa plainte au gouverneur, au plus tard le quatorzième jour avant midi après le jour
 où les résultats du vote ont été affichés conformément à
 
 [p. 46] Si des contestations touchant une élection lui sont par- (oh
@@ -1031,8 +1027,7 @@ appliquera les prescriptions des articles 12 et 13. MA
 Toutes les dépenses des comités électoraux seront payées
 par les communes; le prix des bulletins de vote et toutes
 les dépenses des comités électoraux centraux sont payés
-sur le budget de l'état. st:
-<RR Les comités centraux et les comités électoraux ont lafran
+sur le budget de l'état. Les comités centraux et les comités électoraux ont lafran
 chise postale.
 à ARE:
 1148 Si un jour fixé dans cette loi tombe un jour férié, les dis- Le
@@ -1238,7 +1233,7 @@ nombre de voix que doit réunir un candidat pour être
 élu. Les électeurs se répartissent en n groupes comprenant chacun électeurs, et votent chacun pour un seul
 candidat. — Ce mode de groupement étant évidemment
 irréalisable, il doit se produire des accumulations de
-suflrages sur certains noms, d'où un excédent qui serait
+suffrages sur certains noms, d'où un excédent qui serait
 perdu si l'électeur ne plaçait sur son bulletin un où plusieurs noms de réserve, sur lesquels se reporte sa
 
 [p. 56] voix si le premier candidat est déjà élu. Le scrutin de
@@ -1276,7 +1271,7 @@ système finlandais.
 D'après la loi électorale finlandaise, les électeurs
 peuvent se grouper, au nombre de cinquante au moins,
 dresser et présenter une liste de trois candidats; cette
-liste doit être acceptée et publiée comme liste oflicielle; #4
+liste doit être acceptée et publiée comme liste officielle
 de candidats. — En outre ces unions d'électeurs sont
 libres de se grouper entre elles en alliances électorales,
 dont les listes diverses, comme on le verra plus loin, A
@@ -1362,12 +1357,11 @@ comme on sait, le beau travail de M. Ostrogorski sur -
 l'organisation de la démocratie. Il veut voir les partis
 politiques faire place aux ligues basées sur les intérêts
 réels, plus souples et plus mobiles. Le système électoral nécessaire à une telle organisation est précisément
-la représentation proportionnelle avec l'institation de
+la représentation proportionnelle avec l'institution de
 petites listes et d'alliances de listes. S'il est vrai que la
 fonction se crée un organe, il est permis d'espérer que,:
 inversement, l'organe pourra susciter la fonction, Qu'on
-applique ce système; la logique de son fonctionnement
-sn. amènera les électeurs à se grouper au mieux de leurs
+applique ce système; la logique de son fonctionnement amènera les électeurs à se grouper au mieux de leurs
 intérêts.
 Ainsi qu'en peut le voir en lisant le texte de la loi,
 
@@ -1427,12 +1421,12 @@ voter. C'est trop tard, surtout avec des listes non obligatoirement limitées.
 On peut craindre, il est vrai, que l'initiative ainsi remise aux électeurs n'amène une dispersion du parti.
 Mais en fait il y a une limite à cette liberté: c'est la
 nécessité de ne pas dépasser le chiffre maximum de
-candidats permis dans le cercle, tout en restant à l'intérieur de l'alliance du parti. Quant à la tentative de sés
+candidats permis dans le cercle, tout en restant à l'intérieur de l'alliance du parti. Quant à la tentative de sé
 parer le parti en deux alliances, elle est trop dangereuse; le parti y perdrait des sièges, comme on le verra
 plus loin (Calcul des voix et Manœuvres électorales).
 La limitation obligatoire des listes a encore un autre y
 c'est de rendre le suffrage égal. Le projet
-français le rend inégal. L'électeur y dispose d'autant de, #3
+français le rend inégal. L'électeur y dispose d'autant de
 voix qu'il y a de sièges dans le cercle. Pourquoi un
 électeur de la Seine aura-t-il 10 suffrages, tandis que
 celui des Basses-Alpes n'en aura que 3? Le fait d'habiter dans une circonscription plus peuplée ne constitue
@@ -1507,7 +1501,7 @@ pratique et raisonné de représentation proportionnelle.
 Elle peut se formuler de la façon suivante. Étant donné
 qu'on doit élire un nombre n de personnes, et que plu-!
 sieurs listes CG... ont réuni des suffrages, soient À
-x... ces suffrages. On forme successivement les sédire qu'on prend successivement de chaque nombre de
+x... ces suffrages. On forme successivement les séries de nombres x, x/2, x/3,… y, y/2, y/3,… z, z/2, z/3,… c'est-à-dire qu'on prend successivement de chaque nombre de
 suffrages la totalité, la moitié, le tiers, etc. Les chiffres
 
 ainsi obtenus sont rangés par ordre de grandeur décroissante, et les n sièges à pourvoir sont affectés aux
@@ -1638,8 +1632,7 @@ mettre à l'épreuve une loi électorale, c'est-à-dire examiner les probabilit�
 1 il faut se placer dans les conditions réelles de cette loi.
 Pour la loi finlandaise, il faudrait dressèr un schéma; À
 4 comprenant au moins 4 ou 5 alliances et un assez grand
-nombre de listes isolées. Le nombre des sièges àrem-
-. plir doit être de 15 à 20, le nombre des votes émis d'au
+nombre de listes isolées. Le nombre des sièges à remplir doit être de 15 à 20, le nombre des votes émis d'au
 moins 50.000, et sur ces bulletins il doit y avoir au
 moins plusieurs centaines de candidats isolés. Beaucoup de combinaisons théoriques se révèlent, dès qu'on Et
 opère sur de telles masses, comme impossibles en pratique. — Mais, ne voulant ici que donner une applica- à
@@ -1650,7 +1643,7 @@ contenterons à moins de frais.
 Soit donc un cercle élisant 9 députés. Il y a en présence :
 1° Une alliance électorale (parti A) comprenant 3 unions
 HIER A;, A+, A>, dont les listes de candidats sont respectivement
-1 {4° Une union isolée D avec les candidats Da, Db, Dec;
+1 {4° Une union isolée D avec les candidats Da, Db, Dc;
 5° Une union isolée avec les candidats Ea, Eb, Ec.
 La liste A, a 2.200 suffrages; 1.600 conservent l'ordre
 Les voix acquises par chacun seront donc:
@@ -1678,9 +1671,7 @@ ordre Be, Bd, Bf. Le classement dans l'alliance à
 
 Les deux listes de l'alliance ont respectivement:
 LA 2.750, et 1.450 voix; l'ordre des candidats dans
-les listes n'est pas changé. On a alors pour lalliance:
-
-. La liste D a 3.100 suffrages; l'ordre des candidats
+les listes n'est pas changé. On a alors pour l'alliance: La liste D a 3.100 suffrages; l'ordre des candidats
 n'est pas modifié. Les chiffres de comparaison sont donc:
 La liste a 1.500 suffrages; passe avant, Æb. il
 Chiffres de comparaison
@@ -1723,7 +1714,7 @@ organisations analogues au système finlandais :
 
 de la représentation proportion: elle
 Wie [p. 74] rien que de un du moment que, par le système
-des listes obligatoirement limitéeséla loi finlandaise
+des listes obligatoirement limitées, la loi finlandaise
 contraint les partis à se scinder en plusieurs fractions,
 
 et que, dans cette scission, les candidats placés en fin
@@ -1776,7 +1767,7 @@ Donc un candidat commun à plusieurs listes d'une
 alliance concourt, dans le classement des candidats de: Ni
 l'alliance, avec la somme des chiffres de comparaison
 primaires qu'il obtient dans chaque liste isolée. — Supposons que, dans l'exemple cité plus haut, les candidats
-_Bc et de l'alliance soient une seule et même personne. Dans le classement, ce candidat aura pour Le
+Bc et de l'alliance soient une seule et même personne. Dans le classement, ce candidat aura pour Le
 chiffre primaire la somme des chiffres de'Be et Be,
 n'a que …
 Lorsqu'un candidat est commun à plusieurs groupes
@@ -1920,13 +1911,12 @@ manifestent dans ces votes préliminaires. On ne voit
 pas de place pour une pression du comité central.
 Au contraire l'expérience des élections finlandaises
 À de lui.
-Glassement définitif des candidats
+Classement définitif des candidats
 Revenons à l'exemple de scrutin étudié plus haut.
 Supposons que, dans l'alliance A, Ae et Ab, Ah et Af soient les mêmes personnes; de même dans l'alliance! À
 est le même que Ab. Enfin, parmi les candidats isolés,
-Fest le même que Ca, le même que Bb.
-Le classement des alliances se modifie. Dans Pal
-liance et disparaissent. Ah a pour chiffre pri-
+F est le même que Ca, le même que Bb.
+Le classement des alliances se modifie. Dans l'alliance et disparaissent. Ah a pour chiffre pri-
 ï Les chiffres secondaires ne changent pas de valeur,
 mais de titulaires. est devenu 3° et a 2.500; est
 l'alliance disparaît, et passe au second rang
@@ -1937,9 +1927,8 @@ Les candidats communs à une alliance et à une liste
 Deck.
 
 1 [p. 82] isolée, etc., sont séparés des autres. Pour ces candidats,
-les chiffres de comparaison deviennent ape
-til Le classement général des candidats, en combinant les résultats de la page 91 avec ceux de ce:
-cune, n'a pas de siège en propre, mais est
+les chiffres de comparaison deviennent Ab (+ Ec) 2.500 + 750 = 3.250 Bd (+ Db) 1.712 1/2 + 1.550 = 3.262 1/2 Ca (+ F ) 4.200 + 312 = 4.512 Bb (+ H ) 2.283 1/3 + 207 = 2.490 1/3 Le classement général des candidats, en combinant les résultats de la page 91 avec ceux de ce
+chapitre: 1 Ag 7.500 4 Aa 3.750 7 Ab 3.250 2 Ba 6.850 5 Be 3.425 8 Da 3.100 3 Ca 4.512 6 Bd 3.262 1/2 9 Bb 2.490 1/3 L'alliance A a trois sièges, B quatre, C et D un chacune, E n'a pas de siège en propre, mais est
 aussi son représentant, de même que est aussi
 celui de D. S'il n'y avait pas eu de candidats communs, le résultat
 aurait été :
@@ -1981,7 +1970,7 @@ obtient 2.850 voix et passe avant Aa;
 2° Un parti fort se dédouble et met au second rang un
 candidat commun pour obtenir une place de plus. Supposons un parti À comptant sur 12.000 voix. Il se divise
 
-nant chacune la moitié des suffrages du parti, soit:
+en deux listes alliées Aa, Ab, Ac et Ad, Ab, Ae, obtenant chacune la moitié des suffrages du parti, soit:
 
 Aa, et ont donc chacun 6.000 voix; si l'un
 d'eux est élu, tous les trois le sont.
@@ -2013,7 +2002,7 @@ ne gagne pas perd toujours beaucoup. Et il est plus sensible pour un parti d'avo
 de plus que son dû. — On peut donc considérer que les
 manœuvres indiquées ci-dessus n'ont qu'un intérêt théorique;
 il est peu probable qu'on essaie jamais les
-mettre en pratique. À ce titre, la loi finlandaise offre de.}
+mettre en pratique. À ce titre, la loi finlandaise offre de
 précieuses garanties pour la sincérité des élections. A.
 
 Il a été tiré de ce cahier douze exemplaires sur

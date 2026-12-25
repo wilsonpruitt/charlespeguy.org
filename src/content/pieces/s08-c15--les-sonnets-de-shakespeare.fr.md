@@ -96,8 +96,7 @@ Die: Revue internationale de l'enseignement, septembre 1902: AS
 Notre devoir intellectuel en Indo-Chine;:.
 Revue germanique, janvier 1905 :
 Les « Sonnets élisabéthains » de Sidney Lee;
-Autour du Monde, Félix Alcan, 1904:.! 0 ES
-7e PAR
+Autour du Monde, Félix Alcan, 1904:
 Les Américains aux Philippines, pages 172-205.
 
 DU MÈME AUTEUR
@@ -183,7 +182,7 @@ Que celle qui m'est née ou me naîtra de vous.
 Rassasié d'amour ou languissant encore,
 Je souffre la famine ou tout mon bien dévore.
 
-(td vers est dénué de parure orgueilleuse
+Mon vers est dénué de parure orgueilleuse
 
 Et fuit les nouveautés et les subtils détours.
 Je ne recherche point les rimes batailleuses
@@ -351,7 +350,7 @@ Il est un autre mal que mon courage a fui: A
 C'est qu'en tel de ses vers votre face se dresse
 Me laissant sans modèle et tout à ma faiblesse.
 
-pœu! tu es d'un prix trop haut pour ma misère; ‘CES
+ADIEU! tu es d'un prix trop haut pour ma misère; ‘CES
 1] Tu as en ta valeur une trop juste foi:
 , Ce prix même est la charte, Ami, qui te libère TRUITE
 Et brise les liens qui m'attachaient à toi.
@@ -370,7 +369,7 @@ Garnier.
 les sonnets de Shakespeare Fra
 [p. 126] Quand tu croiras venu le moment du mépris,
 Jetant à ton dédain mon mérite en pâture,
-J'enrèôlerai pour toi mon amour aguerri,
+J'enrôlerai pour toi mon amour aguerri,
 ) Afin de me prouver la vertu du parjure.
 Mieux informé que lui de mes propres défauts, RAS
 À mon accusateur je confierai l'histoire
@@ -413,8 +412,6 @@ A Il faut donner l'assaut, et sur ma lèvre épandre
 D'abord le plus amer de tous mes châtiments.
 Et le flot douloureux qui monte dans mon cœur, à
 Toi perdu, n'est pas même un semblant de douleur!
-
-LA l'éutil F'NTFARI
 [p. 129] Les uns mettent leur gloire en leur haute naissance,
 D'autres en leur argent, la force de leur corps,
 Ou dans leurs vêtements, dernière extravagance,:
@@ -486,8 +483,7 @@ Ces lèvres, qui nous font le récit de tes jours,
 Voudraient en mots lascifs commenter ton histoire;
 Mais la haine te touche et rebondit amour!
 Ton nom seul sanctifie un cri blasphématoire!
-Oh! quel palais n'ont pas ces vices respectés, {110000
-À Qui font de ton grand cœur leur demeure choisie,
+Oh! quel palais n'ont pas ces vices respectés, Qui font de ton grand cœur leur demeure choisie,
 Où leur laideur se tisse un voile de beauté,
 Où leur poison se change en divine ambroisie! ‘IN
 Redoute, Aimé, ce privilège trop subtil:
@@ -528,8 +524,7 @@ Ni Sentant passer l'hiver, les feuilles en pâlissent.
 [p. 136] VER Loin de vous, quand les fleurs du printemps se déclosent,
 Quand Avril, émaillé de somptueux atours,
 Met âme de jeunesse au cœur ému des choses, Don
-ni Et danse aux bras rieurs d'un Saturne moins lourd, Ne
-: +5 Ni les pétales peints que la brise cajole,
+ni Et danse aux bras rieurs d'un Saturne moins lourd, Ni les pétales peints que la brise cajole,
 Ni gazouillis d'oiseaux, ni parfums floréals
 Ne poussent mes doigts morts à cueillir les corolles,
 N'appellent à ma lèvre un couplet estival!
@@ -579,8 +574,7 @@ ue: Sur eux s''émoussera le tranchant de sa faulx! RENE,
 [p. 139] Tu négligeas le vrai qu'empourpre la beauté: À ne
 Du vrai comme du beau mon amour est la châsse;
 Avec eux il t''enferme, et c'est ta dignité, ‘is
-Peut-être réponds-tu: « Quel besoin de peinture Au jun:
-À le vrai, qui s'exprime en ses seules couleurs?
+Peut-être réponds-tu: « Quel besoin de peinture A le vrai, qui s'exprime en ses seules couleurs?
 Et le beau, dont le vrai peint toute la nature?
 Au parfait, le respect peut seul garder sa fleur. »
 — S'il peut se passer de louange, est-ce une excuse
@@ -595,8 +589,7 @@ J'aime aussi chaudement sous plus froide apparence
 Qui publie en tous lieux son cœur et ses discours
 Trafique en amitié comme un autre en finance.
 Neuve était notre amour et comme en son printemps
-Quand je la saluais en des vers qui fleuronnent; ARE.
-A S'élancent, pour se taire aux jours mûrs qui rayonnent.
+Quand je la saluais en des vers qui fleuronnent; Sur le seuil de l'Été Philomèle et ses chants S'élancent, pour se taire aux jours mûrs qui rayonnent.
 “10 L'Eté garde toujours même suavité; A
 Qu'aux nuits où languissait sa musique plaintive;
 Mais les bois sont grisés de lourdes voluptés:!
@@ -711,7 +704,7 @@ Au jour fixé jadis, inchangé par les jours,
 Et mouillé de ces pleurs qui laveront ma faute. » si
 À. Crois-moi: si les ardeurs du sang de mes pareils
 Ont souvent assiégé ma fragilité d'homme,
-Point n'ai-je absurdement obscurei mon soleil,
+Point n'ai-je absurdement obscurci mon soleil,
 Ni troqué contre un rien l'amour qui me renomme,
 Et ce vaste univers est un rien à mes yeux
 À Toi seule y vit, ma Rose, et c'est tout sous les cieux!
@@ -784,7 +777,7 @@ ha: Doivent à votre amour cette étrange alchimie
 De métamorphoser des monstres de laideur
 En chérubins moulés à votre ressemblance? A.
 De créer du parfait avec de la hideur
-Aux magiques rayons de leur eflorescence?
+Aux magiques rayons de leur efflorescence?
 Non! c'est la flatterie! et, très royalement,
 Mon esprit assoiffé l'aspire avec ivresse
 Mon œil sait ce qui plaît à son palais d'amant
@@ -824,7 +817,7 @@ Ici-bas, si ma foi devient une hérésie,
 Jamais on n'eut d'amour! ni moi de poésie!
 
 [p. 155] Formulez vos griefs: c'est vrai, je fus avare
-En payant de retour vos bienfaits opulents; 1 {11
+En payant de retour vos bienfaits opulents;
 Je désertai l'amour où toutes les amarres
 De la vie attachaient mon esquif vacillant.
 J'ai galvaudé mon âme aux âmes inconnues,
@@ -837,8 +830,6 @@ Ajoutez l'hypothèse aux plus sûrs documents; FAN À.
 Dans l'éveil du courroux ne tirez pas, pourtant
 Que prouvait mon appel? — Il voulait, sans offense, ne
 Éprouver votre amour, sa force et sa constance!
-
-nue les sonnets de Sha tespeure "IR
 [p. 156] Li: L'homme, pour relever son appétit baissant,
 Excite son palais de condiments acides;
 Pour tenir à l'écart de ses sens languissants
@@ -861,7 +852,7 @@ J'ai perdu, croyant vaincre en ces sanglants assauts!
 Mon cœur, en qui sourdait félicité bénite,
 Misérable, péchait lors même contre vous!
 Oh! comme ils ont, mes yeux, bondi dans leur orbite
-En l'épouvantement de ces délires fous! On #3
+En l'épouvantement de ces délires fous!
 Mais à présent je sais, bienfait de la souffrance,
 Que le bien par le mal se hausse jusqu'au mieux;
 Et l'amour en décombre, au jour des renaissances, 1560
@@ -1295,8 +1286,7 @@ Pourquoi loyer si fort pour un bail aussi court?
 En Pourquoi se ruiner pour un palais qui croule?
 Héritier de ce luxe, il arrive, il accourt!
 Le ver rongeur! Est-ce donc là que ton corps roule?
-O mon âme, vis donc des affres de ma chair, il.
-\3 Qui gémira pour enrichir ton intime; à.
+O mon âme, vis donc des affres de ma chair, Qui gémira pour enrichir ton intime; à.
 ne Acquiers siècles divins au prix d'heures d'enfer: À
 Au dehors, misérable; au dedans richissime !
 “14 Repais-toi de la Mort qui se repaît de nous:
@@ -1401,9 +1391,7 @@ En ta nuit j'ai plongé mon honneur lumineux!
 Car j'ai juré très haut de ta haute tendresse, À
 “1 De ton amour constant et de ta passion!
 J'illuminai mes yeux aveuglés de détresse
-Pour t''inonder des feux de mon illusion!
-Erer de:
-"3 Et j'ai juré de ta beauté, dernier blasphème
+Pour t''inonder des feux de mon illusion! Et j'ai juré de ta beauté, dernier blasphème
 Contre la vérité, -contre celle que j'aime!
 
 rez-de-chaussée, Paris, cinquième arrondissement.

@@ -319,12 +319,12 @@ définition commune. On comprend d'abord sous
 cette expression tous les gens qui ont une culture
 quelque peu développée, qui ont, si vous voulez,
 reçu un enseignement secondaire ou supérieur, et
-avant tout ceux qui exercent les professions libéécrivains, etc. — On y fait entrer ensuite les
+avant tout ceux qui exercent les professions libérales: avocats, juges, médecins, ingénieurs, professeurs, instituteurs, fonctionnaires, journalistes, écrivains, etc. — On y fait entrer ensuite les
 ouvriers d'art, les employés de bureau, etc., —en un
 mot tous ceux dont l'activité pratique. est d'ordre
 spécialement cérébral: c'est en ce sens que le terme
 d'intellectuel s'oppose au terme de manuel.
-Vous savez que cette distinction instituée entre travail manuel ettravailintellectuel n'est fondée ni physiologiquementnitoujoursexpérimentalement.Dans
+Vous savez que cette distinction instituée entre travail manuel et travail intellectuel n'est fondée ni physiologiquement ni toujours expérimentalement. Dans
 le travail manuel, tout effort intellectuel ne disparaît pas, — et que de travaux dits intellectuels ne
 le sont guère! Mais cette différenciation nous est
 
@@ -668,7 +668,7 @@ du mouvement et de l'organisation, ce rôle a varié,
 Prenons le mouvement socialiste contemporain
 au moment où il se forme, où il opère son premier
 passage de l'utopie à la science, où il abandonne
-ses conceptions apriorisliques pour atteindre à une
+ses conceptions aprioristiques pour atteindre à une
 connaissance de plus en plus exacte des conditions
 réelles du développement historique. A cette phase
 initiale, que nous pouvons placer avant et vers
@@ -826,7 +826,7 @@ les vagues souvenirs littéraires qu'on débite avec
 emphase, tout cela est de nature à faire illusion
 à des esprits qui n'ont que des compétences professionnelles et limitées à leur milieu.
 
-Mais au moins quelle influence l'action des intellectuels — et je parle de tous, des politiciens d'aventure comme des théoriciens respectables —exercet-elle sur les éléments ouvriers pleinement conscients du mouvement”? Elle provoque une réaction
+Mais au moins quelle influence l'action des intellectuels — et je parle de tous, des politiciens d'aventure comme des théoriciens respectables — exerce-t-elle sur les éléments ouvriers pleinement conscients du mouvement”? Elle provoque une réaction
 contre les intellectuels en général, et contre l'action
 politique en particulier. C'est l'origine du manuellisme et du syndicalisme antiparlementaire.
 

@@ -311,7 +311,7 @@ Je reviendrai à Thèbes, sage fils d'Échion.
 PENTHÉE
 Tu m'as dit sous quel nom te connaissent les
 peuples de l'Ourse; dis-moi quel est ton nom dans
-le pays akhaïen. ne
+le pays akhaien.
 
 [p. 19] Je suis le fils de Danaé, Persée! Au revoir, Pen-
 Dieux ingrats, pourquoi cherchez-vous à égarer
@@ -600,7 +600,7 @@ les difficultés. Compte donc sur ma reconnaissance.
 
 Je vais réunir les citoyens pour attaquer la bande
 
-désordonnée des Bacchantes. Gaucos sort. O Zeus puissant, c'est pour toi que je combats! cet étranger
+désordonnée des Bacchantes. Glaucos sort. O Zeus puissant, c'est pour toi que je combats! cet étranger
 
 qui se dit ton fils te détrônerait si je le laissais faire.
 
@@ -634,7 +634,7 @@ bâtard issu de cette race, fruit de la faute de Sémélé,
 revient de la Lydie, où il s'est fait passer pour dieu.
 Il ramène avec lui une tourbe de prostituées et de
 gens sans aveu qui vivent dans le désordre et
-l'ivresse, dévastent les pays où ils passert etence
+l'ivresse, dévastent les pays où ils passent et en ce
 moment, campés devant la porte Elektra, menacent
 Thèbes elle-même. Ce Bacchus, ou Iacchus, dit
 Sabazius, dit Bromius, portant enfin plus de noms
@@ -717,7 +717,7 @@ DIOMÉDON
 
 Lorsque, par un soir d'hiver, tu sieds dans ta
 salle de festin, entouré de tes fidèles, buvant
-dromel et le vin noir, et que tu te sens heureux
+l'hydromel et le vin noir, et que tu te sens heureux
 d'être ainsi enveloppé de lumière et de joie, tu vois
 parfois un oiseau entrer par une porte entrebaillée,
 
@@ -860,8 +860,6 @@ Qui est Zagreus?
 
 Fils de Coré et de Hadès, le même que Iacchus.
 
-PENTHÉE
-
 [p. 43] Quel est encore celui-là?
 C'est Bacchus enfant, autrement dit Coros, époux
 et fils de Coré.
@@ -971,7 +969,7 @@ le pouvoir, avec quelle férocité méticuleuse n'exterminerais-tu pas tous ceux
 que toi sur la vie de ton maître et la moralité de ses
 exploits! En Damis, je punirai la rage néfaste des
 subtilités mystiques Sur un geste de Penthée on entraîne Damis et »
-on amène Autonoé devant lui. Enlève ton voile, femme, et dismoi ton nom.
+on amène Autonoé devant lui. Enlève ton voile, femme, et dis-moi ton nom.
 AUTONOÉ
 
 J'aime mieux, s'il le faut, mourir voilée et inconnue.
@@ -1111,7 +1109,7 @@ baignée de larmes, je vis à côté de moi, dans
 une clarté vague, un homme, vêtu de blanc et que
 je ne reconnus point. Il me dit: Femme, pourquoi
 pleures-tu? et je lui dis: Je pleure parce que j'ai
-perdu Jacchus, mon maître et mon dieu — et, sant que c'était un serviteur du palais, j'ajoutai
+perdu Iacchus, mon maître et mon dieu — et, sant que c'était un serviteur du palais, j'ajoutai
 à Ne peux-tu me dire où ils le retiennent captif? —
 Mais il m'appela de mon nom: Autonoé! Je le
 
@@ -1126,8 +1124,8 @@ son heure est venue. Tout ce que je vois, tout ce
 que j'entends accroît ma haine. La trahison s'est
 assise à mon foyer; ma sœur se prostitue à mon
 pire ennemi; mais plus grand est le danger, plus
-terrible sera la vengeance. Qu'on m'amène Bacchus! Des esclaves sortent, ete par Glaucos. Cet homme
-déshonore par sa naissance le sang des Cadméides. — 4 Autono: En ta personne, il essaya de
+terrible sera la vengeance. Qu'on m'amène Bacchus! Des esclaves sortent, conduits par Glaucos. Cet homme
+déshonore par sa naissance le sang des Cadméides. — A Autonoé: En ta personne, il essaya de
 le déshonorer encore, mais maintenant son heure
 est venue. — a Tirésias: Tu assisteras au jugement
 de ton complice. Assieds-toi, et écoute.
@@ -1298,12 +1296,12 @@ un blasphème?
 Tirésias fait un geste de découragement. mA
 J'aime mieux que tu parles ainsi. Au moins tu
 mourras sans t'être démenti. Mais je veux savoir
-aussi comment tu excuseras les crimes qu'on tereproche.
+aussi comment tu excuseras les crimes qu'on te reproche.
 Quels crimes? Ma vie fut toujours pure et conforme à mon enseignement.
 
 PENTHÉE
 
-En Etolie, tu fus l'hôte Æneus.
+En Étolie, tu fus l'hôte d'Æneus.
 Il reçut en effet ma doctrine.
 PENTHÉE
 
@@ -1381,7 +1379,7 @@ il s'écroulera avec toi, et avec tous les grands dieux
 Ouraniens! Malheur à toi! Je serai vengé et je
 connais mon vengeur, et ton pouvoir divin, ô Baçchus! ne saura l'arrêter, car il ignore la crainte. —
 Voici devant vous le dernier descendant de Cadmus,
-père de la cité. njette ses armes. Frappez-moi, si vous
+père de la cité. Il jette ses armes. Frappez-moi, si vous
 l'osez! Tous hésitent. Qui donnera le coup de la Mort au
 dernier des grands rois Thébains?
 
@@ -1508,12 +1506,12 @@ ensuite, et, fermant la marche, le Grand-Prêtre Damis.
 et maintenant les yeux profanes peuvent le voir
 sans danger.
 Les Thébains se relèvent, secouant leurs robes aux genoux.
-BACCHUS, désignant Tirésias de son fhyrse
+BACCHUS, désignant Tirésias de son thyrse
 Voilà l'insolent qui osa nier ma divinité!
 Vieillard! Faut-il te répéter ce que tu devrais
 savoir? Tu donnes pour mère au dieu Bacchus une
-simple mortelle! 4 pamis: Prêtre, proclame la vérité,
-afin que nul n'erre à l'avenir! sassiea.
+simple mortelle! A Damis: Prêtre, proclame la vérité,
+afin que nul n'erre à l'avenir! Il s'assied.
 L'Enfant que Zeus engendra dans le sein de la
 vierge Coré fut transmis à Sémélé par Hermès.
 Ainsi Bacchus naquit trois fois: de Coré d'abord,
@@ -1789,7 +1787,7 @@ Je m'humilie devant ta sagesse.
 BACCHUS, bas
 Il faut gagner cet homme. Je connais sa vaillance,
 son désintéressement et l'idéal qu'il poursuit. Si
-[p. 85] nous pouvions ion PFavoir avec nous, nous ne crainLC à — -
+[p. 85] nous pouvions l'avoir avec nous, nous ne crainLC à — -
 Et comment veux-tu faire?
 a BACCHUS, bas
 Je veux redevenir pour lui ce que j'étais autrefois
@@ -2151,10 +2149,9 @@ qu'ils établirent anciennement à Thèbes. Tu ne
 peux donc refuser de reprendre les traditions de
 Penthée, qui lui-même les tenait de Cadmus, son
 auguste grand-père. Il s'agit de présider à une
-vigoureuse politique de résistance contre ces blä-
-mables innovations, qui —
+vigoureuse politique de résistance contre ces blâmables innovations, qui —
 
-[p. 101] En un mot, Persée, il faut abolir ce titre de grand_ prêtre, qui rappelle la déplorable époque d'une
+[p. 101] En un mot, Persée, il faut abolir ce titre de grand-prêtre, qui rappelle la déplorable époque d'une
 théocratie obscurantiste, et revenir aux saines traditions des âges
 
 Mais vous n'y êtes pas du tout —

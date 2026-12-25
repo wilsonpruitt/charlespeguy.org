@@ -131,8 +131,7 @@ contre la série, est légitime et salutaire; cette divergence de résultat trad
 
 [p. VII] de situation dans le travail; et elle est, aussi, une
 résultante et une manifestation de notre commune
-Mere.
-à Heureuse et juste liberté de travail; parce que ce
+liberté. Heureuse et juste liberté de travail; parce que ce
 cahier est un cahier de juin 1848, et non pas encore un
 cahier de Louis Ménard, la notice de Halévy est brève;
 mais parce qu'elle est une notice biographique de Louis
@@ -1422,7 +1421,7 @@ Cependant, ceux contre lesquels on prenait tant de;
 précautions, le lendemain de leur victoire, se montraient
 
 [p. 43] sublimes de pardon, de clémence et d'oubli. Le Peuple
-embrassa tous ses ennemis dans une amnistie univerde Février étaient noyés dans un déluge de proclamations à la garde nationale, à l'école polytechnique,
+embrassa tous ses ennemis dans une amnistie universelle. Quelques rares éloges donnés aux combattants de Février étaient noyés dans un déluge de proclamations à la garde nationale, à l'école polytechnique,
 ( à l'armée elle-même; le régiment de ligne dont quelques
 compagnies avaient rendu leurs armes au Peuple fut
 proclamé le premier régiment de la République. (Plus
@@ -1450,7 +1449,7 @@ despotisme sous l'Empire, par dix-huit ans de honte
 sous la dynastie de juillet, n'était plus le drapeau
 de 93; lui aussi avait été traîné dans le sang du Peuple,
 
-lors des massacres de Lyon, de la rue Transnonaïn, du
+lors des massacres de Lyon, de la rue Transnonain, du
 cloître Saint-Merry.
 
 Le Peuple savait bien et Lamartine aussi, qu'à une
@@ -1816,7 +1815,7 @@ le joug. La Pologne, l'Irlande, l'Italie, croyaient pouvoir
 compter, sinon sur les armées, du moins sur la protection diplomatique de la France; le rayonnement pacifique dont parlait Lamartine leur semblait peu efficace,
 et ils avaient espéré mieux que cette politique de métaphore. Mais il y avait dans le Peuple une telle effervescence d'enthousiasme pour les Peuples opprimés qui
 parlaient de soulèvement, qu'on s'inquiéta peu du langage officiel du pouvoir.
-Chaque jour des bandes de patriotes étrangers s'asrendaient, leur drapeau en tête, à l'Hôtel-de-Ville: ils
+Chaque jour des bandes de patriotes étrangers s'assemblaient sur la place de la Révolution, (1) et de là se rendaient, leur drapeau en tête, à l'Hôtel-de-Ville: ils
 sollicitaient l'appui de la France, et des armes pour la
 campagne démocratique qu'ils allaient entreprendre.
 On leur répondait par des phrases équivoques et de
@@ -2606,7 +2605,7 @@ Guillaume-Lion et les maisons voisines où les ouvriers
 s'étaient retranchés. La lutte devenait trop inégale pour
 ceux-ci; ils demandèrent à parlementer, et furent forcés
 à la fin de se soumettre sans condition. Ils détruisirent
-saire du Gouvernement, et le maire provisoire de Rouen,
+eux-mêmes leurs barricades. M. Deschamps, commissaire du Gouvernement, et le maire provisoire de Rouen,
 parcoururent les rues de la ville; mais à peine furent-ils
 partis que le combat recommença. L'insurrection, qui
 s'était d'abord concentrée dans la partie orientale de la
@@ -2665,7 +2664,7 @@ voyant les progrès de la réaction en France; on avait
 cru à une révolution sérieuse, tout se bornait à un changement de cabinet.
 
 [p. 91] Réunion de l'Assemblée nationale. — Acclamation unanime de la République. — Le Gouvernement provisoire
-rend ses comptes. — On lui vote des remerciments. —
+rend ses comptes. — On lui vote des remercîments. —
 Protestation de Barbès.
 
 Création d'une commission exécutive. — Exclusion des
@@ -3962,7 +3961,7 @@ nominations multiples, plusieurs départements, notamment celui de la Seine, ava
 démocratique furent mis en avant par la bourgeoisie et
 patronés ouvertement par le Gouvernement. L'auteur
 de l'embastillement de Paris, des lois de septembre, des
-massacres de la rue Transnonaiïn, (1) fut élu dans cinq
+massacres de la rue Transnonain, (1) fut élu dans cinq
 départements. On osa afficher la candidature du prince
 de Joinville. On dit même qu'il vint à Paris terminer
 des affaires d'intérêt compromettantes que son père
@@ -4252,7 +4251,7 @@ groupes nombreux en criant: « Du pain, du travail ou
 du plomb! »
 
 [p. 147] Paris prit en quelques heures cet aspect d'inquiétude
-vague qui précède les jours d'émeute. Les partis royalistes, pressentant pour le lendemain la lutte qu'ils préleurs agents parcouraient les groupes populaires, excitant par mille récits l'irritation croissante des ouvriers;
+vague qui précède les jours d'émeute. Les partis royalistes, pressentant pour le lendemain la lutte qu'ils préparaient depuis longtemps, redoublèrent d'activité; leurs agents parcouraient les groupes populaires, excitant par mille récits l'irritation croissante des ouvriers;
 des distributions d'argent eurent lieu, et le cri de Vive
 Napoléon! se mêla sur quelques points aux cris de: A
 bas Marie! à bas la Commission exécutive! à bas
@@ -4288,7 +4287,7 @@ aussitôt qu'elle serait élevée ou seulement commencée,
 mais Cavaignac exigea que l'armée fût tout entière sous
 sa main, qu'elle fût massée et lancée ensuite sur les
 points attaqués. L'honneur de l'armée, disait-il, exige
-que je persiste dans mon système: si une de mes compagnies était désarmée, je me brüûülerais la cervelle;
+que je persiste dans mon système: si une de mes compagnies était désarmée, je me brûlerais la cervelle;
 que la garde nationale attaque les barricades. Si elle
 est battue, j'aime mieux me retirer dans la plaine Saint-Denis, et y livrer bataille à l''émeute. Cavaignac voulait
 une victoire. La Commission s'aperçut trop tard qu'elle
@@ -4454,9 +4453,7 @@ par dire qu'il n'a pas à répondre à des hommes qui
 
 étaient sur les barricades.
 
-« Nous en élevions ensemble en 1832, lui répondit-on. Vous ne vous souvenez donc plus du cloître Saini-
-
-Merry ? »
+« Nous en élevions ensemble en 1832, lui répondit-on. Vous ne vous souvenez donc plus du cloître Saint-Merry? »
 
 La rue Saint-Jacques (3) et toutes les rues avoisinantes
 : Alors très resserré entre l'ancien Hôtel-Dieu, du côté de la
@@ -5827,7 +5824,7 @@ où il n'y ait eu des massacres semblables pendant et
 après la victoire: on fusilla notamment à la caserne du
 Foin, (3) près la rue Saint-Jacques, à la caserne de la
 
-(1) Elle était à la place où l'avenue Parmentier rejoint maintenant la rue du aubourg-du-Temple. — Note des éditeurs.
+(1) Elle était à la place où l'avenue Parmentier rejoint maintenant la rue du Faubourg-du-Temple. — Note des éditeurs.
 
 (2) Cette partie de la rue de Ménilmontant porte maintenant le
 nom de rue Commines. Il s'agit de l'angle des rues Turenne et
@@ -6260,7 +6257,7 @@ trompés d'abord sur le véritable sens de l'émeute,
 eussent porté au comble, par une politique fatale,
 l'exaspération de ces hommes dont le cri de ralliement
 était: du pain ou du plomb! Oh! alors il faudrait
-reconnaître que la guerre civile qui vient d'ensangianter
+reconnaître que la guerre civile qui vient d'ensanglanter
 le berceau de la République a été un affreux malheur,
 mais que grâce au ciel il n'y a pas de coupables, qu'il
 n'y a que des victimes.
@@ -7322,7 +7319,7 @@ l'amorce de son fusil, M. Marchand demanda et obtint la
 
 de ces citoyens M. Bianchi ajoute ceux de M. Marchand,
 
-capitaine, de M. Arbout, membre du bureau de bienfai-
+capitaine, de M. Arbout, membre du bureau de bienfaisance de Lille, de M. Caillons, de Lille, de M. Lestocart, de
 
 Roubaix, qui sont prêts à confirmer les détails fournis par
 
@@ -7780,7 +7777,7 @@ témoins mesdames Danjou et Dietrick. Madame Danjou, faubourg Saint-Denis, 104 b
 
 98, faubourg Saint-Denis, me l'a également attesté.
 
-M. Cahaïigne, rédacteur de la Commune de Paris, mwa
+M. Cahaigne, rédacteur de la Commune de Paris, m'a
 écrit de nombreux détails sur les traitemens que subissaient les prisonniers dans les premiers jours; il me parle
 de la fusillade du pavillon d'Austerlitz, à laquelle échappa
 
@@ -7851,7 +7848,7 @@ des pièces justificatives, vous ne ferez pas seulement un
 acte de justice pour éclairer votre conscience, vous ferez
 une bonne action.
 Je dois d'abord vous dire qui je suis afin de vous renseigner sur les antécédents de mon fils.
-J'habite depuis quarante ans le onzième (1) arrond'
+J'habite depuis quarante ans le onzième (1) arrondt
 où je suis propriétaire de plusieurs maisons pour lesquelles je paye plus de 1.500 fr. d'impôt foncier; Depuis
 quarante ans, j'ai été constamment libraire, de
 papiers en gros et Banquier ou plutôt escompteur; les renseignements que vous pouvez avoir sur moi sont faciles;
@@ -8038,7 +8035,7 @@ PAGES
 
 Notre catalogue analytique sommaire
 de la couverture
-Avertissement, notre collaborateur Émile Buré.
+Avertissement, notre collaborateur Émile Buré
 Renommée, ignorance ; notoriété singulière ;
 ni un amuseur, ni un maître; un curieux des
 choses de l'esprit; apprécié de ces seuls curieux

@@ -12,14 +12,12 @@ wordCount: 15518
 8, rue de la Sorbonne, au rez-de-chaussée
 
 FRE Du même auteur, en vente à la librairie des hiers:
-; 5 Joseph d'Arimathée, un volume
-tbe Hypatie SUR mer dure
+; 5 Joseph d'Arimathée, un volume Hypatie SUR mer dure
 Sur la foi des Étoiles, drame,: un volume
 FORMES La Chanson du Prodigue, poèmes, un volume
 La Coupe de Thulé, poèmes, un volume
 a Pygmalion et Daphné, un acte, une plaquette
-La Lanterne de Diog'ène, essais, un volun
-val La Guerre au Village, trois actes. 45 TION
+La Lanterne de Diog'ène, essais, un volume Pour paraître: La Guerre au Village, trois actes. 45 TION
 se Les Petites Provinciales, essais.
 
 - A monsieur Édouard Schuré
@@ -75,7 +73,7 @@ CÉPHAS, jeune Pharisien. (Le jeune homme riche) SUR
 
 HANAN, Sadducéen, beau-père de Caïphe.
 
-CAIPHE, grand-prètre, chef du Sanhédrin.: LES
+CAIPHE, grand-prêtre, chef du Sanhédrin.: LES
 
 PONCE PILATE, procurateur de Judée.
 
@@ -88,8 +86,7 @@ MARIE DE MAGDALA. '■
 
 LA MÈRE DES ZÉBÉDÉES.
 
-MARIE, mère de Jacques. ( Se; ‘#8
-JEANNE, femme de Chuza. rot
+MARIE, mère de Jacques. JEANNE, femme de Chuza. rot
 
 DE Jésus.
 
@@ -106,7 +103,7 @@ La pièce que l'on va lire a été lue à la Bodinière, par
 M. Coquelin aîné, les 15 et 20 avril 1897 et jouée au
 théâtre Antoine le 8 avril 1898.
 PILATE Gémier :
-La Mère pes Zépénées Dorsy ‘nes
+La Mère des Zébédées Dorsy ‘nes
 
 ACTE PREMIER
 
@@ -333,7 +330,7 @@ NICODÈME, avançant d'un pas
 C'est moi. (°F
 Tu défends le Galiléen? OUR
 Nicodème a perdu l'esprit! a
-Je dis la vérité, que vous savez tous. Jésusn'apas
+Je dis la vérité, que vous savez tous. Jésus n'a pas
 dit qu'il fût roi, il ne veut pas l'être!
 
 [p. 19] Qu'en savons-nous?
@@ -685,8 +682,7 @@ qu'ils sortiraient en hâte de leurs demeures et
 qu'ils auraient honte de leurs vies... mais quoi?
 Nous sommes parqués ici comme des moutons dans
 un enclos. au dehors, dans la nuit, les loups rôdent,
-et le Berger peut-être est loin... (11 s'approche de la baïe
-etregarde.) Voici que Jérusalem s'éveille…. les hommes
+et le Berger peut-être est loin... (11 s'approche de la baie et regarde.) Voici que Jérusalem s'éveille…. les hommes
 s'en vont à leurs besognes, et les pierres ne crieront
 pas qu'un prophète ici mourir!
 Jésus est-il perdu sans ressources? Ne gardez-vous aucun espoir?
@@ -1003,7 +999,7 @@ PONCE PILATE
 C'est bien.
 Il se dirige vers le prétoire. Ils sortent.
 CÉPHAS
-Voici la main de Dieu! oh! victoire!...lepeuple
+Voici la main de Dieu!... oh! victoire!... le peuple
 aimera mieux Jésus !..
 NICODÈME !
 Peut-être
@@ -1032,7 +1028,7 @@ Nous sommes arrivés. C'est ici.
 Nicodème et l''Essénien, qui portaient un fardeau, le déposent doucement sur le sol.
 NICODÈME
 La porte.
-Je vais la fermer. Häâtons-nous. (li referme la porte
+Je vais la fermer. Hâtons-nous. (Il referme la porte
 et, demeurant là, écoute au dehors en parlant.) Pesez sur l'an
 neau de la muraille, la pierre cédera d'elle-même...
 Est-ce fait?
@@ -1081,9 +1077,9 @@ le mal.
 fermer le sépulcre, et nul homme ne doit plus le
 revoir.
 NICODÈME
-C'est vrai... (Unsilence.) IL est donc là comme tous
+C'est vrai... (Un silence.) Il est donc là comme tous
 les êtres, le plus grand des vainqueurs de la nuit!
-Pourquoi ai-je vécu cette seconde?.. (Unsilence.) Fermons…..
+Pourquoi ai-je vécu cette seconde?... (Un silence.) Fermons...
 Remettez la pierre à sa place, qu'elle soit bien
 scellée dans le mur... C'est cela.
 Nicodème et l'Essénien reviennent dans la salle.
@@ -1350,7 +1346,7 @@ bon? Pour qu'un autre s'en enrichisse? Pour qu'ils
 
 [p. 58] aillent grossir le trésor dans les cuves du temple
 Ou bien pour les donner, peut-être, aux mendiants
-de Siloé?.. Il pouvait m'accueillir pour disciple
+de Siloé?... Il pouvait m'accueillir pour disciple
 avec tous mes biens, s'il voulait de moi... J'aurais
 bien valu, je suppose, un pêcheur ou un péager…
 Et que m'eût-il donné en échange? Quel trésor, quel.
@@ -1393,7 +1389,7 @@ la main, sans connaître la béatitude dont il enchantait ses Élus. N'est-ce pa
 
 Tu as trop discuté en toi-même. Il fallait se
 donner sans comprendre... Ce n'est pas à moi de te
-blämer.
+blâmer.
 
 CÉPHAS
 
@@ -1924,7 +1920,7 @@ La justice se lève !
 Ils périront tous par la corde! 4 3 ES
 
 [p. 84] PIERRE Paix, frères. Il ne nous revient pas de juger.
-Entrent les deux Pélerins d'Emmaüs, un bâton à la main.
+Entrent les deux Pèlerins d'Emmaüs, un bâton à la main.
 LE PREMIER PÈLERIN
 Où est Simon, fils de Jona?
 PIERRE

@@ -55,42 +55,42 @@ difficulté.
 École de Morale, École sociale, École de Journalisme
 
 rue de la Sorbonne, à Paris
-Président: Émize Bourroux, de l'Institut
-MM. FÉLIX Alcan, éditeur. — Aulard, professeur à la Faculté des lettres de l'Université de Paris. — G. Bezor, membre
+Président: Émile Boutroux, de l'Institut
+MM. FÉLIX Alcan, éditeur. — Aulard, professeur à la Faculté des lettres de l'Université de Paris. — G. Belot, membre
 du Conseil supérieur de l'instruction publique, professeur
 au lycée Louis-le-Grand. — Marcel Bernés, professeur
-au lycée Louis-le-Grand. — BerrTRéLEMY, professeur à la
+au lycée Louis-le-Grand. — Berthélemy, professeur à la
 Faculté de droit de l'Université de Paris. — BERTHELOT,
 sénateur, ancien ministre de l'instruction publique. —
-BourGrois, maître de conférences à l'Ecole normale supérieure. — Léon Bourgeois, député, ancien
-ministre de l'instruction publique, — Aporpne BrissoN,
+Émile Bourgeois, maître de conférences à l'Ecole normale supérieure. — Léon Bourgeois, député, ancien
+ministre de l'instruction publique, — Adolphe Brisson,
 rédacteur au Temps. — FERDINAND Buisson, professeur
 à la Faculté des lettres de l'Université de Paris. — Jures
-CLARETIE, de l'Académie française. — Madame CorGner.
+CLARETIE, de l'Académie française. — Madame Coignet. — MM. J. Cornély, journaliste. — Alfred Croiset, de
 l'Institut, doyen de la Faculté des lettres de l'Université
 Les administrateurs sont délégués par le Conseil de direction. Le
 
 Conseil de direction se recrute par cooptation,.
 
 premier cahier de la deuxième série
-[p. 32] de Paris. — DARLU, maître de conférences à l'École normale de Sèvres. — DAurrAG, professeur honoraire à la
+[p. 32] de Paris. — DARLU, maître de conférences à l'École normale de Sèvres. — Dauriac, professeur honoraire à la
 Faculté des lettres de l'Université de Montpellier. —
 Deherme, directeur de la Coopération des Idées. — Éme
 Ducraux, directeur de l'Institut Pasteur. — Dumay, administrateur de la Bourse du Travail. — Espinas, professeur à la Faculté des lettres de l'Université de Paris. —
-FouxLée, de l'Institut. — Henry Fouquier, journaliste.
+Fouillée, de l'Institut. — Henry Fouquier, journaliste.
 — EUGÈNE FoURNIÈRE, député. — Charles Gide, professeur à l'Université de Montpellier, chargé de cours à la
-Faculté de droit de Paris. — Enmonp Goupcraux, membre
+Faculté de droit de Paris. — Edmond Goudchaux, membre
 du Conseil de surveillance de l'Assistance publique
 à Paris. — CHARLES GuIEYSsE, ancien officier d'artillerie,
 secrétaire général de la Société des Universités populaires. — PAUL GuIEYSSE, député. — ÉTIENNE JACQUIN,
 conseiller d'État, président de la Ligue de l'Enseignement.
 — Gustave Lanson, maître de conférences à l'École normale supérieure. — Gustave Larroumet, de l'Institut. —
 Ernest Lavisse, de l'Académie française, professeur à la
-Faculté des lettres de l'Université de Paris. — H. LemonNIER, professeur à la Faculté des lettres de l'Université
-de Paris. — Xavier Léon, directeur de la Revue de Métaphysique et de Morale. — Anatole Leroy-Beaulieu, de l'Institut. — MaLArErT, professeur au lycée Louis-leGrand. — ManriLrrer, maître de conférences à l'École des
+Faculté des lettres de l'Université de Paris. — H. Lemonnier, professeur à la Faculté des lettres de l'Université
+de Paris. — Xavier Léon, directeur de la Revue de Métaphysique et de Morale. — Anatole Leroy-Beaulieu, de l'Institut. — MaLArErT, professeur au lycée Louis-leGrand. — Marillier, maître de conférences à l'École des
 Hautes-Études. — Le R. P. Maumus, dominicain. — GABRIEL
 Moxop, de l'Institut, maître de conférences à l'École normale supérieure. —, Gaston Moch, ancien capitaine
-d'artillerie. — Georges Renard, professeur au Conservatoire des Arts-et-Métiers. — CHaArRLes Ricner, professeur
+d'artillerie. — Georges Renard, professeur au Conservatoire des Arts-et-Métiers. — Charles Richet, professeur
 à la Faculté de médecine de lUniversité de Paris.
 Rose, ancien directeur commercial des cristalleries de
 Baccarat. — Paul de Rousiers, publiciste. — Mademoiselle SALOMON, directrice du collège Sévigné. — MM. ArMAND SCHILLER, secrétaire de la rédaction du Temps. —
@@ -134,11 +134,11 @@ maître de conférences à l'École normale de Sèvres.
 3. Les agents de l'éducation morale: M. BERNÈS, professeur de lycée.
 
 4. L'éducation morale par les classes: Classes élémentaires et primaires. Rôle de la femme dans les classes
-M. Korrz, proviseur du lycée Montaigne. — En grammaire: M. CLarrIN, professeur de lycée. — c) En lettres
-sciences: M. Brocue, professeur de lycée. —f) En philosophie: M. MArAPERT, professeur de lycée.
+M. Kortz, proviseur du lycée Montaigne. — En grammaire: M. Clairin, professeur de lycée. — c) En lettres
+sciences: M. Bioche, professeur de lycée. —f) En philosophie: M. MArAPERT, professeur de lycée.
 
 5. Y a-t-il lieu de faire des conférences spéciales de
-morale en dehors de la classe?: M. BeLor, professeur de
+morale en dehors de la classe?: M. Belot, professeur de
 lycée.
 
 LA MORALE ET L'ARMÉE, ROLE DE L'OFFICIER
@@ -159,7 +159,7 @@ M. Xavier Léon, directeur de la Revue de métaphysique
 et de morale
 
 l'éducation de famille. — A Meissen: l'instruction primaire chez
-le pasteur Krebel. — À Schulpforta: la vie et les années de
+le pasteur Krebel. — c) A Schulpforta: la vie et les années de
 collège. — d) A Iéna: l'étudiant en théologie.
 
 (4) M. Thamin ayant été nommé recteur de l'Académie de Rennes
@@ -183,7 +183,7 @@ V. Le retour en Suisse, 1793. — a) Mariage de Fichte et voyage de
 noces. — Les écrits sur la liberté de penser et sur la Révolution
 française.
 
-VI. La chaire d''Iéna, 1794-1795. — a) Appel de Fichte à la succession de Reïnhold,à Iéna; les relations de Fichte; ses premiers
+VI. La chaire d''Iéna, 1794-1795. — a) Appel de Fichte à la succession de Reinhold, à Iéna; les relations de Fichte; ses premiers
 succès. — Le cours sur la théorie de la science et les conférences
 morales. — c) L'opposition du parti clérical aux conférences du
 dimanche. — d) La dissolution des associations, des « ordres »
@@ -212,7 +212,7 @@ LES DOCTRINES DE HAINE
 M. Anatole Leroy-Beaulieu, de l'Institut
 Introduction. — L'antisémitisme. — L'antiprotestantisme. — L'anticléricalisme, — Conclusion.
 L'OBLIGATION MORALE ET LA COUTUME
-M. L. MariLiier, maître de conférences à l'École des
+M. L. Marillier, maître de conférences à l'École des
 I. L'habitude et la tradition. — II. La loi et la contrainte sociale.
 — II. La suggestion et l'imitation sociales. — IV. La morale obligatoire et la morale idéale.
 
@@ -377,12 +377,12 @@ CozLins. — Premier théoricien du collectivisme.
 
 Pecqueur. — Isolé, qui invente le collectivisme.
 
-CABET. — Son voyage en Îcarie etson nouveau christianisme. Action
+CABET. — Son voyage en Icarie et son nouveau christianisme. Action
 du Populaire dans la classe ouvière. L'exode en Amérique.
 
 Louis BLanc. — Son Organisation du travail.
 
-Les BABOUVISTES. — Buonarroti, Blanqui. Leur doctrine communiste. Leur action révolutionnaire.
+Les Babouvistes. — Buonarroti, Blanqui. Leur doctrine communiste. Leur action révolutionnaire.
 
 Proudhon. — Sa critique sociale économique. — Le mutuellisme.
 
@@ -480,7 +480,7 @@ teur au Temps.
 1. [p. 43] — L'évolution de la presse anglaise. — M. PrErRRE Mure,
 rédacteur au Temps.
 
-2. — La Presse sous la Restauration. — M. Lucrex Maury,
+2. — La Presse sous la Restauration. — M. Lucien Maury,
 publiciste.
 
 3. — Histoire de la Presse sous le règne de Louis-Philippe
@@ -507,7 +507,7 @@ journalisme politique. — M. Charles Seignobos, maître de conférences à la F
 Paris.
 Il. — LES PRESSES ÉTRANGÈRES
 
-1. — La Presse russe. —M. AxDrÉé TripoN, attaché à l'agence
+1. — La Presse russe. —M. André Tridon, attaché à l'agence
 Havas.
 
 1. Caractères généraux et législation de la presse russe. — 2 et
@@ -600,7 +600,7 @@ et de la salle de lecture (journaux, revues, etc.).
 
 Recevront le titre de membres donateurs les personnes ayant versé une somme de 100 francs au moins; elles pourront assister en tout temps aux cours, conférences et visites.
 
-ArricLe PREMIER. — L'École des Hautes Études sociales délivre deux sortes de diplômes: un diplôme de
+Article premier. — L'École des Hautes Études sociales délivre deux sortes de diplômes: un diplôme de
 section et un diplôme d'École.
 
 ARTICLE 2. — Le diplôme de section porte le titre de
@@ -655,7 +655,7 @@ cours public fait en Sorbonne sur Pascal. Dès les leçons
 et la conclusion de ce cours M. Boutroux continuait
 à sauver où à sauvegarder la famille, la patrie, l''humanité, la dignité de la personne, la liberté, l'art, la science,
 la philosophie, la morale. Toute la passion intérieure
-épuisée qu'il apportait à tant de travail nous semblaïtun
+épuisée qu'il apportait à tant de travail nous semblait un
 peu douloureusement vaine et fatigante. — Aujourd'hui
 M. Boutroux a lu son discours beaucoup plus assuré,
 beaucoup plus efficace, beaucoup moins fatigué, parce
@@ -905,7 +905,7 @@ des sociétés modernes, l'égalité de droit et même
 de pouvoir de tous les individus tend de plus en
 plus à se réaliser. Or qui pourrait affirmer que
 Hobbes s'est trompé du tout au tout, quand il a posé
-en principe que légalité, c'est la guerre? Si l'égalité laisse subsister dans les âmes légoïsme,
+en principe que légalité, c'est la guerre? Si l'égalité laisse subsister dans les âmes l'égoïsme, l'amour de la domination, la passion de la
 jouissance, si elle n'a pas pour complément, et en
 quelque sorte pour fondement intérieur et moral,
 le respect du droit d'autrui, la sympathie
@@ -1099,7 +1099,7 @@ dans la masse du public.
 [p. 65] Comme nous sommes à l'avance convaincus que cette
 enquête portera ses fruits et qu'elle donnera de bons résultats, nous avons immédiatement demandé à notre collègue
 et ami M. Buisson, toujours prêt à toutes les œuvres
-ætiles, de faire une enquête toute pareille pour l'enseignement primaire; M. Buisson était plus caractérisé qu'un
+utiles, de faire une enquête toute pareille pour l'enseignement primaire; M. Buisson était plus caractérisé qu'un
 autre pour cette œuvre, car il s'est depuis longtemps
 préoccupé d'introduire l'enseignement moral et civique
 dans l'enseignement primaire. Eh bien, une enquête, qui

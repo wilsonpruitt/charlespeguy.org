@@ -40,8 +40,8 @@ encore mieux. C'est la même tactique que celle du
 Groupe d'Étudiants Collectivistes de Paris. -Mais le
 plus beau à citer serait le manifeste de ce groupement,
 qui est l'expression de la plus belle hypocrisie qui se
-.. « puisse voir et où, entre autres, on donne comme programme: socialiser le fond des principes en radicalik sant les moyens. Lisez: se réclamer du programme
-socialiste en se faisant passer pour radical. O Zévaës,
+.. « puisse voir et où, entre autres, on donne comme programme: socialiser le fond des principes en radicalisant les moyens. Lisez: se réclamer du programme
+socialiste en se faisant passer pour radical. O Zévaès,
 que de groupes pourraient se réclamer de ton nom!
 Mon cher Péguy, de ce petit pays où je suis en
 vacances, il faut que je l'envoie un mot. Qui lirait mes
@@ -55,7 +55,7 @@ Nous rappelons que l'expression Parti ouvrier, tout sec, appartient
 aux Guesdistes par usage et tradition. Nous saisissons avec empressement cette occasion de rappeler que ces cahiers ne sont pas moins
 libres des Indépendants qu'ils ne le sont des Guesdistes. — Nous
 avons l'intention de publier un jour un alphabet socialiste
-à l'usage des commencants.
+à l'usage des commençants.
 d'applaudir bruyamment à ce qui me paraît bien. Sinon
 j'applaudirais à l'heureuse idée qu'a eue l'Aurore de
 nous donner Zadig, puis le Père Goriot. Je n'avais
@@ -221,7 +221,7 @@ Le parti et l'organisation du parti et l'opinion des
 Chefs du parti ne nous intéressent pas et mènent, selon nous, aune tyrannie autrement féroce que celle que
 nous voulons détruire. Le militarisme civil nous fait
 peur autant que l'autre.
-Bien cordialement Dumesniz RECLUS
+Bien cordialement Dumesnil Reclus Lundi 13 août 1900
 Monsieur et cher camarade
 Nous avons eu ici la conférence nationaliste dont je
 vous ai parlé, conférence privée naturellement: huis
@@ -378,7 +378,7 @@ pas moins que: une décision officielle, émanée des représentants officiels d
 
 Si c'est au Socialiste qu'incombe la faute, il est certes
 inutile de parler du fait dans vos cahiers, ce journal en
-étant arrivé à un tel degré de malhonnèteté — affaire
+étant arrivé à un tel degré de malhonnêteté — affaire
 des œuvres de Marx — que c'est perdre son temps que
 d'essayer de le relever, mais si c'est la Petite République qui a tort — je pense qu'il vous sera facile de le
 vérifier — et si vraiment les rédacteurs de la Petite
@@ -393,7 +393,7 @@ articles, en habituant le peuple au mensonge, à la
 calomnie gratuite, nous cultivons un terrain qui sera
 tout prêt à recevoir la semence nationaliste.
 
-Et cette tâche qui consiste à débourgeoiserles milieux
+Et cette tâche qui consiste à débourgeoiser les milieux
 socialistes est urgente, car la situation actuelle est bien
 pénible pour les tout jeunes gens comme nous qui sont
 venus au socialisme par dégoût de la bourgeoisie, et
@@ -401,7 +401,7 @@ qui ne sommes pas assez sûrs de nous pour nous!
 risquer, comme les cahiers ou comme les anarchistes,
 
 à une action purement individuelle. Entre le guesdisme
-démagogique d'une part, — et, d'autre part, les indégeoises — pour ces dernières voir les articles de Turot,
+démagogique d'une part, — et, d'autre part, les indépendants aux procédés bourgeois, aux théories bourgeoises — pour ces dernières voir les articles de Turot,
 Fournière dans la Petite République, de Rouanet dans
 la Revue Socialiste, articles que pouvait publier Le
 Temps ou tout au moins le Figaro, — qui nous font.
@@ -425,7 +425,7 @@ pas protesté; — je ne crois même pas qu'elle les ait
 signalées.
 
 Dans le numéro du Socialiste que je vous envoie, j'ai
-aûssi souligné un article intitulé Pleurs et Regrets, et
+aussi souligné un article intitulé Pleurs et Regrets, et
 où, sous la forme haineuse habituelle au Socialiste, on
 trouve certains reproches adressés à la Petite République qui sont incontestablement fondés, au sujet de la
 manière dont elle interprète souvent certains faits

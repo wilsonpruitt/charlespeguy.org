@@ -97,9 +97,7 @@ jeune homme au corps maigre, au teint mauvais,
 d'une blancheur faubourienne. Il portait au cou des
 cicatrices de scrofules, et son visage n'avait de
 beauté que par l'expression volontaire, l'éclat dur
-des yeux clairs.:
-
-Daniel Haléoy ne
+des yeux clairs.
 Son père et son amie le regardaient d'en bas:
 Julien détournait les yeux. Il n'aimait pas son père
 et le méprisait. Il aimait Adeline et l'estimait assez,
@@ -229,7 +227,7 @@ exemple, qui a le temps de lire tous les livres... »
 
 Adeline suivait sans hâte la rue populeuse de
 Ménilmontant. Elle rentrait chez elle et rentrait à
-regret, car elle savait qu'aucun des siens ne compatirait à sa peine, ni son père fatigué, nit sa mère
+regret, car elle savait qu'aucun des siens ne compatirait à sa peine, ni son père fatigué, ni sa mère
 toujours grondante: et son besoin était extrême de
 n'être ni seule, ni rudoyée. Sa tristesse était plus
 poignante dans cet entour de maisons familières
@@ -287,11 +285,11 @@ par l'essai d'une vaine parure, en faisaient sentir
 davantage la désolation.
 
 Ils étaient réunis au nombre de sept, derniers
-fidèles, derniers soutiens de cette société qui dépécomptable, au vaste corps un peu courbé, au front
+fidèles, derniers soutiens de cette société qui dépérissait malgré leurs efforts: Rudoul, employé-comptable, au vaste corps un peu courbé, au front
 plissé, homme d'espoir invincible qui depuis vingt
 années suscitait et faisait durer des groupes d'action ouvrière. Ses cheveux grisonnaient, il sentait
 la fatigue de l'âge et la mélancolie du médiocre
-succès: mais un instinct de lutte le maiïntenait touet barbue, bourgeois de mise râpée. IL avait été
+succès: mais un instinct de lutte le maintenait toujours. — Marot, vieillard ténu, à figure fine, longue et barbue, bourgeois de mise râpée. IL avait été
 « pion » dans un collège, et répétiteur de mathématiques; puis, retiré, vivait d'une rente infime mais
 suffisante pour ses goûts. Il aimait la science, et
 savait toujours dénicher quelques livres à lire. IL
@@ -845,7 +843,7 @@ Il alla vers les quartiers riches et se promena
 Élysées, les quais. Il se réjouissait d'être à Paris
 seul, ignoré; il pensait avec une joie mauvaise que
 ses amis, ses parents, devaient s'étonner de son
-absence et l'attendre. « Qu'ils s'étonnent! pensatil. Ils s'étonneront bien davantage quand j'aurai
+absence et l'attendre. « Qu'ils s'étonnent! pensa-t-il. Ils s'étonneront bien davantage quand j'aurai
 fait mon coup. » Son suicide lui paraissait une
 chose glorieuse. Il décida qu'il écrirait une lettre,
 afin que les journaux parlent de lui, du jeune ouvrier qui s'est tué parce que sa vie ne pouvait être
@@ -1086,9 +1084,7 @@ serons encore. Tous vos amis sont mes amis. Pour.
 quoi, dites pourquoi vous ne répondez pas?
 à Dorsel, s'étant levé, s''approcha du lit. Guinou se
 retourna, présentant son dos.
-— Guinou! fit Dorsel d'une voix triste et repro-
-à chante.
-À Sa main toucha l'épaule de Guinou qui la chassa
+— Guinou! fit Dorsel d'une voix triste et reprochante. Sa main toucha l'épaule de Guinou qui la chassa
 :d'un mouvement léger. Il resta quelques minutes,.
 hésitant auprès de ce lit; il aperçut les livres sur la
 table et lut les noms de Baudelaire et d'Huysmans.

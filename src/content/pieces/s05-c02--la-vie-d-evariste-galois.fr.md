@@ -257,7 +257,7 @@ directs, tantôt des traditions conservées dans la
 famille depuis soixante-quatre ans que Galois a disparu. De ce côté mon acquisition principale a été celle
 du portrait de Galois fait d'après nature, lorsqu'il
 avait quinze ou seize ans. Je le dois à l'extrême obligeance de sa nièce, madame Guinard, fille de la sœur
-aînée de Galois, madame Chantelot. Qu'il me soit permis de lui adresser ici tous mes remerciments, pour le
+aînée de Galois, madame Chantelot. Qu'il me soit permis de lui adresser ici tous mes remercîments, pour le
 zèle avec lequel elle m'a secondé. Je n'en dois pas
 moins à M. et à madame Bénard, au colonel Guinard,
 à M. Gabriel Demante, ancien professeur à la Faculté
@@ -638,7 +638,7 @@ trouveraient leur emploi toutes les énergies de son
 cerveau et de son cœur. N'était-elle pas, en même
 temps que la première école de mathématiques, une
 fille de la Révolution restée fidèle à ses origines, malgré
-tous les eflorts des princes et des rois pour l'attacher à
+tous les efforts des princes et des rois pour l'attacher à
 leur dynastie? N'était-ce pas sur son exemple que se
 réglaient les pensées de toute la jeunesse libérale? Et,
 du fond de leurs sordides études, quand les collégiens
@@ -1163,7 +1163,7 @@ est beaucoup plus furieux que lorsqu'il chassait les
 Suisses... Je voudrais bien vous dire que je suis heureux, ou satisfait au moins; je suis profondément
 affecté des affaires publiques; je n'aurais jamais cru
 que je pusse y prendre un intérêt si vif, mais le commencement était si beau que je m'y suis attaché malgré
-moi, et maintenant je souffre; desinit piscem.… Je ne
+moi, et maintenant je souffre; desinit in piscem... Je ne
 fais rien du tout, je ne vois absolument personne.
 Toutes mes connaissances sont devenues sous-préfets,
 ou même conseillers d'État. Le plus petit nombre se
@@ -1221,7 +1221,7 @@ gros de menaces pour Galois. On sentait trop qu'une
 main vigoureuse venait de se poser sur l'École et ne la
 lâcherait plus: Galois en fit personnellement l'expérience, et, vers la fin de novembre, se vit infliger par
 M. Guigniault une consigne indéfinie. (2) À ce moment
-même, les élèves de l'École polytechnique s'assem_ blaient pour délibérer et voter sur leur règlement, en
+même, les élèves de l'École polytechnique s'assemblaient pour délibérer et voter sur leur règlement, en
 
 présence de leur directeur Arago, et, à force de chanter
 la Marseillaise aux oreilles de leur directeur d'études,
@@ -1516,8 +1516,8 @@ amener mon expulsion.
 IL est bien vrai qu'avant mon départ, nécessité par un
 refus matériel de subsistance, on vous avait suppliés de
 consommer cet acte de justice, et quoique rien n'eût troublé
-notre union, on vous conseillait par l'organe de M. Haiber,:
-maîitre-surveillant, de vous opposer à mon plus long séjour
+notre union, on vous conseillait par l'organe de M. Haiber,
+maître-surveillant, de vous opposer à mon plus long séjour
 à l'École; mais vous avez repoussé ces honteuses insinuations. Faites plus; mes camarades; je ne vous demande rien
 pour moi! mais parlez pour votre honneur et suivant votre
 conscience. Vous avez décliné la responsabilité que semblait vous imposer l'auteur de la lettre. Démentez maintenant une assertion d'autant plus fâcheuse que votre silence
@@ -1567,7 +1567,7 @@ l'École normale de Galois doit être attribuée avant tout
 
 [p. 56] à des sentiments de droiture intransigeante, exaltés
 chez lui par la conscience d'un génie supérieur, auquel
-avait été refusée la seule récompense qu'il ambitionrât
+avait été refusée la seule récompense qu'il ambitionnât
 vraiment: l'admission à l'École polytechnique.
 
 Galois avait quitté l'École normale le 9 décembre;
@@ -1859,8 +1859,7 @@ pareille accusation que parce qu'elle entraînait un
 procès en cour d'assises, où l'acquittement était probable; trois mois de prévention ne paraissaient pas
 suflisants pour réparer l'acquittement du 16 juin; il
 fallait une bonne condamnation, et l'on n'avait chance
-de l'obtenir que des juges correctionnels. Malheureusement pour lui, Galois n'en avait pas assez fait: octobre, il comparut en police correctionnelle avec Duchä-
-telet, sous l'inculpation de port illégal d'un costume militaire.
+de l'obtenir que des juges correctionnels. Malheureusement pour lui, Galois n'en avait pas assez fait: octobre, il comparut en police correctionnelle avec Duchâtelet, sous l'inculpation de port illégal d'un costume militaire.
 
 Les deux prévenus répondirent pour leur défense
 qu'ayant appartenu avant le premier janvier à l'ancienne artillerie de la garde nationale, ils s'étaient cru
@@ -2193,7 +2192,7 @@ les dupes d'une infâme coquette: ils étaient de bonne
 foi. Alexandre Dumas, dans ses Mémoires, dit expres-
 (1) Né le 17 décembre 1814. (Archives du Bourg-la-Reine)
 
-[p. 76] sément que l'un d'eux était Pécheux d'Herbinville, Pun
+[p. 76] sément que l'un d'eux était Pécheux d'Herbinville, l'un
 des acquittés du procès des Dix-neuf, et que c'est lui
 qui blessa Galois. Or Pécheux n'était certainement pas
 un faux frère: tous les hommes de la police qui
@@ -2319,8 +2318,7 @@ le corbillard fut arrivé à la barrière; comme autrefois
 (2) Communiqué par M. l'abbé Demante.
 (3) Registre de décès de l'hôpital Cochin.
 
-[p. 80] le corps de son père sur la route de Bagneux au Bourg- …
-la-Reïine, celui d'Évariste fut porté par les bras de ses
+[p. 80] le corps de son père sur la route de Bagneux au Bourg-la-Reine, celui d'Évariste fut porté par les bras de ses
 amis jusqu'au bord de la fosse. Plusieurs discours
 furent prononcés. Parmi les orateurs figurèrent deux
 des principaux chefs de la Société des Amis du peuple,
@@ -2343,7 +2341,7 @@ bien lui-même, lui qui écrivait au milieu de ses calculs:
 L'éternel cyprès m'environne: À
 Plus pâle que la pâle automne,
 Je m'incline vers le tombeau. (3)
-eee à
+(1)
 National et Tribune du 3 juin. La mort et les obsèques du
 général Lamarque, en absorbant l'attention de toute la presse, ont
 empêché les journaux de donner aucun renseignement détaillé sur
@@ -2370,7 +2368,7 @@ pour l'âme ardente, pour le cœur tourmenté et misérable, et de dresser enfin
 représentait que des idées, la figure vivante d'un
 homme.
 
-À Pauz Duruy
+Paul Dupuy (1)
 
 Communiqué par M. Gabriel Demante.
 

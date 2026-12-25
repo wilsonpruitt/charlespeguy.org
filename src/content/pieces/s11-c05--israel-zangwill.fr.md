@@ -10,8 +10,7 @@ wordCount: 20693
 périodique paraissant tous les deux dimanches
 . 8, rue de la Sorbonne, au rez-de-chaussée
 
-SRÈTÉENSS « J'aimerais à me plonger dans la vie commune et à me laisser aller au grand flot dela Ste
-É pas la cause. Pourquoi Joseph, revoyant en AUS
+SRÈTÉENSS « J'aimerais à me plonger dans la vie commune et à me laisser aller au grand flot de la vie. Si je ne le fais pas, ne m'en demandez pas la cause. Pourquoi Joseph, revoyant en AUS
 . TNT Egypte les frères qui l'avaient vendu, laissa-t-il
 échapper des larmes de joie? Pourquoi, malgré RER
 TASSE) l'horreur qu'il inspire, ce chaos de coutumes de
@@ -51,8 +50,8 @@ villes où son père fut obligé de résider pour étudier la, 2504
 peinture. Pour un Juif naître à Munich, c'était la pire
 des malchances.
 Premier prix de dissertation française, premier prix.
-d'histoire, premier prix de philosophie, l'élève Sitlen.
-heim, à Munich, avait appelé l'Inspecteur d'Académie,
+d'histoire, premier prix de philosophie, l'élève Sittenheim,
+né à Munich, avait appelé l'Inspecteur d'Académie,
 à la distribution des prix du Concours général; et les
 lycéens avaient regardé sans bienveillance leur concurrent
 victorieux. Né à Munich, disaient les palmarès; né.
@@ -96,14 +95,13 @@ sur la réforme de l'impôt présenté par l'ancien typo
 Decroisic, député des Flandres. Decroisic devenu Ministre plaça mon ami à la tête de son Cabinet; puis
 trois mois après, le nomma Conseiller Référendaire à la
 Censure des comptes.
-Un Conseiller Maître anticlérical donma sa fille à
+Un Conseiller Maître anticlérical donna sa fille à
 Sittenheim. Ce fut à la Mairie du Septième une étonnante pompe civile en musique. La mariée avait pour
 témoins un ancien Président du Conseil et un Général
 
 à plumes blanches. Et les revues illustrées reproduisirent en première page la robe de point d'Angleterre que portait la jolie Madame Sitenème-Martin.
 IL eut une automobile. Il retourna dans le monde. Il
-était le chef de 21.000 gardes-frontières, de 11.000 gabe:
-lous. Pouvais-je lui en vouloir d'oublier ses incultes,
+était le chef de 21.000 gardes-frontières, de 11.000 gabelous. Pouvais-je lui en vouloir d'oublier ses incultes,
 bornés, infréquentables alliés d'un moment. Des
 hommes de sa trempe sont nécessaires au Gouvernement. Il avait bravement combattu dans l'opposition.
 Vainqueur, il faisait son devoir bravement, au poste où
@@ -224,7 +222,7 @@ l'odeur d'une rose, au rire d'un enfant, à la vue d'une
 croyances et tant que vous n'aurez pas tué la race vous
 n'aurez pas tué la croyance.
 Cela seul serait satisfaisant: Dieu! Dieu! Il avait
-soif de Dieu. Il était ivre de Dieu, sans le calme de SpiKES noza, sans la certitude de Spinoza. Il appelait un Dieu
+soif de Dieu. Il était ivre de Dieu, sans le calme de Spinoza, sans la certitude de Spinoza. Il appelait un Dieu
 réel, un Dieu vivant, quelqu'un qui entendît, qui fût
 
 « conscient de son existence à-lui; bien plus, qui manifestât par un signe qu'il n'est pas une fiction métaphysique. Pitié, amour, justice, justice pour l'individu, justice pour tous les êtres, jusqu'aux moineaux qui se
@@ -250,9 +248,7 @@ vieille peut-être des chansons populaires. Israël qui
 s'efface en nous, Israël qui meurt absorbé dans un
 monde qui ne le vaut pas, dressé tout à coup, « une
 figure de granit », devant notre face mobile: pour nous,
-Dreamers the Ghetto, p. 453 et suiv.;
-
-TONNES
+Dreamers the Ghetto, p. 453 et suiv.
 
 pour tous ceux qui dans leur enfance ont connu les derniers vestiges du culte domestique, quel rappel, quels
 retours? Me voilà comme aux heures de mes plus gros
@@ -287,8 +283,7 @@ bibliographiques, au milieu de cette vie infernale où je
 
 n'ai le temps ni de digérer mes repas, ni d'être juste.
 
-J'avais par hasard un peu de loisir, et nous convinmes
-À que lorsque je saurais quelque chose sur Zangwill je
+J'avais par hasard un peu de loisir, et nous convînmes que lorsque je saurais quelque chose sur Zangwill je
 viendrais. en parler à mon ami.
 
 J'appris que Zangwill est un des écrivains vivants les
@@ -566,12 +561,12 @@ position qui éblouit le ghetto, causer du temps des
 Olov Hasholom (1) avec leurs vieilles camarades...
 Scène sans pareille dans l'histoire cette fantasmagorie
 de chenilles et de papillons se rencontrant, comme au
-bon vieux temps, sur le lieu même de leur ponte. Conpeut rencontrer de pareil que sur les champs d'or où
+bon vieux temps, sur le lieu même de leur ponte. Contraste de richesse et de pauvreté si brutal qu'on n'en peut rencontrer de pareil que sur les champs d'or où
 dans les pays neufs, et jeté tout naturellement au milieu
 d'une civilisation sans couleur par un peuple doué d'un
-don indestructible pour le pittoresque. » (2):
-(1) Cest-àa-dire: des temps où, quand on parlait d'un mort, on
-disait Olos Hasholom (paix soit sur lui); du bon vieux temps.
+don indestructible pour le pittoresque. » (2)
+(1) C'est-à-dire: des temps où, quand on parlait d'un mort, on
+disait Olov Hasholom (paix soit sur lui); du bon vieux temps.
 
 [p. 23] Les Enfants du Ghetto
 
@@ -712,9 +707,7 @@ acheter les provisions. Quand l'argent manque, elle
 va au fourneau populaire, « pareille, avec sa démarche
 orientale, à une Réhecca en miniature allant au puits ».
 Elle rêve, comme tous les pauvres gens, du jour où le
-travail, la chance lui apporteront une vie moins hale-
-
-. [p. 27] tante, moins incertaine, Mais, le plus souvent, ses rêves:
+travail, la chance lui apporteront une vie moins hale- [p. 27] tante, moins incertaine, Mais, le plus souvent, ses rêves:
 sont déçus: elle heurte la porte de son galetas et la
 _cruche pleine de bouillon tombe à terre, se casse. Le
 shilling qu'elle a économisé pour acheter le poisson:
@@ -939,7 +932,7 @@ son enfance le secret de la grise atmosphère de son esprit.
 C'est là qu'elle avait insensiblement absorbé ces lourdes;
 vapeurs qui formaient l'arrière-fond de son être, un écran
 toujours sombre derrière les couleurs irisées des émotions
-joyeuses. Qu'avait-elle de commun avec ce dénüment?
+joyeuses. Qu'avait-elle de commun avec ce dénûment?
 
 [p. 33] Quoi? Tout. C'est avec cela que son âme avait d'imperceptibles affinités, non avec la gloire du soleil, de la mer et de
 la forêt, les palmes et les temples du Sud. (1)
@@ -986,7 +979,7 @@ vivre qu'il n'a pas écouté les Seigneurs qui venaient le:
 plaindre dans les Universités populaires et qu'il est
 retourné à la joie grossière de ses cafés-concerts. Les
 vrais militants étaient plus clairvoyants que les jeunes
-gens bien mis. Îls connaissent la valeur de la joie.
+gens bien mis. Ils connaissent la valeur de la joie.
 Presque tous sont de francs bons garçons comme la:
 plupart des entraîneurs d'hommes. Le secret de leur
 D. influence n'est pas seulement dans leur « esprit de hardiesse », mais aussi dans leur jovialité.
@@ -1000,8 +993,7 @@ tables. (3) Ils ont empêché le Peuple Juif de se « frapper »
 et par suite de se laisser mourir. C'est par leur bonhomie un peu terre à terre, et qui a toujours exaspéré les
 mystiques, qu'Israël a duré au milieu de l'écroulement:
 Erckmann-Chatrian.
-5 (2) Voir le portrait de Reb Shemuel, dans Zangwill, CA. the à
-FANS Moïse Schuhl, Sentences du Talmud et du Midrasch, Paris,
+5 (2) Voir le portrait de Reb Shemuel, dans Zangwill, Ch. of the Gh., 63 et suiv. et 170 et suiv. (3) Moïse Schuhl, Sentences du Talmud et du Midrasch, Paris,
 Imprimerie Nationale, 1858.
 
 [p. 36] des nations. Enseignant moins une religion qu'une
@@ -1044,7 +1036,7 @@ Quelle chance vous avez! — C'est ce qui vous trompe;
 car il ne peut s'empêcher d'y jouer.
 
 Zangwill sourit. Et voyant ces deux têtes pâles, rapprochées l'une de l'autre, ces corps inclinés sur ces
-sièges bas, je me demandais si j'étais dans le siftingroom d'un modeste hôtel anglais de la rue Saint-
+sièges bas, je me demandais si j'étais dans le sitting-room d'un modeste hôtel anglais de la rue Saint-
 Hyacinthe, ou dans une de ces académies orientales où
 les sages talmudistes enseignaient selon la méthode
 hagadique, par questions et par réponses, par maximes,
@@ -1060,7 +1052,7 @@ les foules juives se grisaient de ses paraboles. Ainsi
 parlèrent les Rabbis, car la Loi est une corbeille pleine
 de fruits délicieux, mais lourde, ronde et lisse; « l'apologue est l'anse par laquelle il est possible de saisir la
 
-Aussi le peuple juif possède-t-il un immense folk-lore:
+Aussi le peuple juif possède-t-il un immense folk-lore: historiettes,
 
 fables, récits, légendes, calembours, bons
 
@@ -1111,15 +1103,15 @@ Arménienne désire avoir la figure si ronde que son amant
 puisse la comparer à une pomme, à une grenade, à une
 orange, à la face elle-même de la lune. Une race vaincue
 ou trop longtemps bafouée finit par se mépriser elle-même. » Elle n'admire plus que le type de ses vainqueurs, et leur
-âme. IL y a certes des Juifs qui, pour des raisons désintéressées et de foi, cessent d'être Juifs, bien qu'ils enrai gent de n'avoir pu changer de tête en changeant de
-; semitismus ist mir neu (1) fut obligé de dire à l'un
+âme. IL y a certes des Juifs qui, pour des raisons désintéressées et de foi, cessent d'être Juifs, bien qu'ils enragent de n'avoir pu changer de tête en changeant de
+Dieu. « Ihr Antesemitismus war mir bekannt, Ihr Antisemitismus ist mir neu (1) fut obligé de dire à l'un
 d'eux un chrétien effaré du zèle de son nouveau
 coreligionnaire. D'autres, sans se convertir, sont flattés
 « quand on leur dit qu'ils n'ont pas le nez juif, les
 cheveux juifs, les manières juives. Ces Juifs-là ont désidéalisé leur type et au lieu d'exalter leurs différences,
 de s'efforcer de rester eux-mêmes et bien à part, ils
 s'adaptent, se fondent, se conforment, et diminuent en
-E. Votre antésémilisme m'était connu, votre antisémitisme m'est
+E. Votre antésémitisme m'était connu, votre antisémitisme m'est
 tout neuf. S. Freud. Der Wilz und seine Beziehung zum [p. 40] Unbewussquelque sorte par leur fait cette diversité des êtres
 qui est une bénédiction de la nature. Cette espèce de
 Juifs ont peur sans cesse qu'un malotru ne leur reproche
@@ -1657,7 +1649,7 @@ aiguisée; un tisonnier chauffé à blanc enfoncé dans l'œil
 d'une femme; un crâne d'enfant broyé sous le talon
 d'un Vrai Russe. Bourgeois, tonna-t-il, je veux vous
 
-(1) Zlijah's Goblet dans Gh. Com.
+(1) Elijah's Goblet dans Gh. Com.
 
 André Spire ne.
 ,
@@ -1951,7 +1943,7 @@ Organisation » (I. T. O.), et, trois semaines après le
 refus du congrès sioniste, se déclara prêt à accepter le.
 territoire Est-Africain. Malheureusement, le Gouvernement anglais en avait déjà disposé. Depuis lors
 Zangwil dirige l'Ito. Il négocie, voyage, fait des [p. 68] conférences, des discours, écrit des pamphlets, des manifestes, échange une énorme correspondance, intervient
-devant la justice. Il a maintes fois développé le programme de lIto. Mais où nous trouvons ce programme
+devant la justice. Il a maintes fois développé le programme de l'Ito. Mais où nous trouvons ce programme
 exposé avec le plus de clarté et de grandeur c'est dans
 cinq discours prononcés, l'un devant la Court Chancery, le 9 avril 1908, à l'occasion d'un conflit entre sionistes et territorialistes, plaidoyer minutieux d'avocat
 d'affaires, les autres devant de grandes masses d'ouvriers juifs dans des réunions publiques tenues à Manchester, à Leeds ou à Londres en décembre 1907, en mai
@@ -2037,7 +2029,7 @@ leur patriotisme. D'autre part leur situation mondaine
 est bien plus compromise par l'existence d'abattoirs et
 
 [p. 71] de cloaques, comme le Territoire russe et la Mellah
-marocaine, que par un État juif prospère. S'imaginent_ ils que leurs amis chrétiens reviennent avec beaucoup
+marocaine, que par un État juif prospère. S'imaginent-ils que leurs amis chrétiens reviennent avec beaucoup
 de respect pour les Juifs, du Maroc où le proverbe dit;
 que tout Arabe peut tuer sept Juifs, et où des créatures
 déchues, dégradées, vivent dans une condition encore
@@ -2123,7 +2115,7 @@ un grand mouvement d'émigration spontanée. Les Juifs
 réunis sous la direction de leaders et d'instituteurs
 juifs, pouvant en cas de danger se grouper pour la
 (x) Voir le compte rendu de lentrevue entre Ahmed Riza et le
-Grand Rabbin de Turquie dans 1! Corriere Israelitico de Trieste,
+Grand Rabbin de Turquie dans Il Corriere Israelitico de Trieste,
 numéro du 30 avril 1909.
 
 [p. 74] Self defence, et disposant d'une certaine puissance électorale, auront une vie respectée.
@@ -2163,7 +2155,7 @@ lest plus pesant, et des ombres plus froides que les
 ballons et les aéroplanes des autres citoyens. Et ce
 n'est pas dans les pays.libres que l'antisémitisme est
 le moins menaçant. Gibraltar, port anglais, a refusé de
-recevoir cinq cents Juifs fuyant les horreurs de Casal blanca; et même si la Douma russe devenait un Parlement constitutionnel, ce n'est pas elle qui pourrait
+recevoir cinq cents Juifs fuyant les horreurs de Casablanca; et même si la Douma russe devenait un Parlement constitutionnel, ce n'est pas elle qui pourrait
 refuser des lois antisémites aux paysans fanatisés par
 les popes et la petite noblesse paresseuse. Partout les
 Juifs ont tout à craindre de la minute qui vient; partout
@@ -2303,7 +2295,7 @@ moi, n'est pas celui de Vera, mais l'amour que l'Amérique
 me montra le jour où elle me recueillit contre sa poitrine.
 Beaucoup de nations nous ont recueillis. La Hollande
 nous reçut quand l'Espagne nous chassa; mais nous ne
-devinmes pas des Hollandais. La Turquie nous reçut quand
+devînmes pas des Hollandais. La Turquie nous reçut quand
 4 l'Allemagne nous opprima, nous ne sommes pas devenus
 des Turcs.
 DAVID
@@ -2364,7 +2356,7 @@ Mère.
 
 Et toi aussi. Elle applique de force un autre faux nez sur la face de
 Mendel, et rit de l'effet avec une joie puérile. Puis elle se met à danser au
-son de la musique. Kathleen se faufle en scène et danse joyeusement à côté
+son de la musique. Kathleen se faufile en scène et danse joyeusement à côté
 de sa maîtresse.
 
 DAVID, les yeux pleins de larmes rit avec les autres
@@ -2381,7 +2373,7 @@ Romans — Nouvelles — Essais — Poèmes
 
 The Premier and the Painter /en collaboration avec Louis
 Children the Ghetto, 1892.
-Blind Children {Poèmes), 1903.
+Blind Children (Poèmes), 1903.
 Six Persons. — Children the Ghetto {en anglais et en
 The Melting Pot /Drame).
 A part les pièces de théâtre, dont la plupart ne se trouvent pas

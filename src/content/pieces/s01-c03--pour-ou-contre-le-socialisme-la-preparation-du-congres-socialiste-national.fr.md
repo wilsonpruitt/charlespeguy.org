@@ -270,7 +270,7 @@ lui as donné ce qui lui était le plus convenable.
 
 De tous les biens qui peuvent flatter un homme, il
 
-ne goûte que l'alcool. J'en juge à ce qu'il puait l'eaude-vie, quand il m'approcha. Mais tel qu'il est, il
+ne goûte que l'alcool. J'en juge à ce qu'il puait l'eau-de-vie, quand il m'approcha. Mais tel qu'il est, il
 
 est notre ouvrage. Notre orgueil fut son père; notre
 
@@ -775,7 +775,7 @@ titres, et pour les luttes et pour les joies de la vie, ils
 ont droit aussi à un enseignement qui soit aussi plein et
 aussi complet à sa manière que celui qui est donné aux
 enfants de la bourgeoisie. » (1) — « IL faut encore apprendre à cette jeune démocratie le goût de la liberté.
-Elle a la passion de légalité; elle n'a pas, au même degré, la notion de la liberté, qui est beaucoup plus diffcile et beaucoup plus longue à acquérir. Et voilà pourquoi il faut donner aux enfants du peuple, par un exercice suffisamment élevé de la faculté de penser, le sentiment de la valeur de l'homme et, par conséquent, du
+Elle a la passion de légalité; elle n'a pas, au même degré, la notion de la liberté, qui est beaucoup plus difficile et beaucoup plus longue à acquérir. Et voilà pourquoi il faut donner aux enfants du peuple, par un exercice suffisamment élevé de la faculté de penser, le sentiment de la valeur de l'homme et, par conséquent, du
 prix de la liberté, sans laquelle l'homme n'est pas. » (2)
 A cette fin, il voulait « faire concourir toutes les forces
 de l'enseignement secondaire et de l'enseignement supérieur à ce qu'on peut appeler l'éducation de l'enseignement primaire. » (3) Il voulait que les professeurs
@@ -2322,7 +2322,7 @@ partis et des hommes. C'était une imagination. Voyez-vous comme les partis et l
 apporté les documents et les renseignements que j'aurai recueillis sur la décomposition du dreyfusisme en
 France. —
 
-Vous avez raison: le dreyfusisme, qui s'était composé rapidement, péniblement, volontairement, se dérecomposera-t-il plus tard? On voit d'anciens dreyfusards qui prêchent bonnement l'abstention. Les bourgeois ont commencé à pardonner à Mercier. Les socialistes ont fini de pardonner à Guesde, qui fut beaucoup
+Vous avez raison: le dreyfusisme, qui s'était composé rapidement, péniblement, volontairement, se décompose rapidement, aisément, naturellement. Se recomposera-t-il plus tard? On voit d'anciens dreyfusards qui prêchent bonnement l'abstention. Les bourgeois ont commencé à pardonner à Mercier. Les socialistes ont fini de pardonner à Guesde, qui fut beaucoup
 moins coupable. —
 
 [p. 90] Nous en causerons, docteur, quand j'aurai recueilli
@@ -2367,7 +2367,7 @@ au collet de l'assassin, en admettant qu'il ait un collet,
 ce qui était le cas. Et il est à peu près impossible de
 sauter au collet de quelqu'un sans faire à son égard
 quelque personnalité. Nous avons fait la personnalité
-ral de Boisdeffre, et celle de M. du Paty de Clam, et
+de M. le général Mercier, la personnalité de M. le général de Boisdeffre, et celle de M. du Paty de Clam, et
 celle de M. Deniel. Avons-nous assez fait de personnalités? En tout cas n'avons-nous pas fait la personnalité
 de M. Alfred Dreyfus, un capitaine jadis ignoré. La personnalité de l'attaque suppose la personnalité de la défense, et inversement. Et quand nous crions encore
 aujourd'hui dans nos processions et dans nos manifestations: au bagne, Mercier, au bagne, est-ce que nous
@@ -3606,7 +3606,7 @@ de cette tribune...
 M. CADENAT. — Ah! vous ne m'en avez pas avisé, mon
 cher collègue. /On rit}
 
-M. Louis Ricarp (Seine-Inférieure). — Faudra-t-il donc
+M. Louis Ricard (Seine-Inférieure). — Faudra-t-il donc
 que, désormais, lorsque nous aurons des conversations avec
 des collègues, nous ayons le soin d'indiquer qu'elles ne sont
 pas faites pour être rapportées à la tribune? Pour ma part,
@@ -3647,7 +3647,7 @@ M. CADENAT. — Je crois qu'il n'y a rien d'immoral dans
 ce que jai dit /Rires) à moins que l'on ne voie dans mes
 paroles autre chose que ce qu'elles signifient.
 Je dis donc qu'il n'a tenu qu'à la volonté des patrons que
-la loi ne füt pas appliquée; elle aurait pu l'être, s'il y avait
+la loi ne fût pas appliquée; elle aurait pu l'être, s'il y avait
 eu, depuis qu'elle a été votée, des ministres tels que celui
 que nous avons aujourd'hui /Ah! Ah! sur divers bancs) Eh
 bien, pour faire en sorte que les enfants mineurs n'aient
@@ -3687,8 +3687,8 @@ part des patrons; mais lorsqu'il s'agit d'une loi qui frappe
 les ouvriers, lorsqu'il s'est agi, par exemple, comme on le
 rappelait tout à l'heure, des lois qualifiées à juste titre de
 « scélérates » dans la Chambre, vous n'avez pas attendu
-longtemps pour les appliquer; et encore de quelle façon!..
-{Applaudissements à l'extrême gauche. — Interruptions au
+longtemps pour les appliquer; et encore de quelle façon!...
+(Applaudissements à l'extrême gauche. — Interruptions au
 centre)
 
 Est-ce que quelqu'un en douterait? Faudrait-il vous
@@ -3819,7 +3819,7 @@ ménagements considérables. Si vous examiniez la santé de
 vos propres enfants qui sont dans les collèges, je vous demande si vous accepteriez qu'ils entrassent à l'âge de treize
 [p. 131] ans dans les ateliers pour travailler? et surtout pour travailler pendant onze heures!
 
-M. ÉpouarD VAILLANT. — Il est certain que vous hésiteriez, parce que vous vous rendriez aussitôt compte que ce
+M. Édouard Vaillant. — Il est certain que vous hésiteriez, parce que vous vous rendriez aussitôt compte que ce
 serait là un réel danger pour leur santé, un empêchement
 certain pour leur croissance. En effet, à cet âge, le squelette
 n'est pas encore formé, c'est alors surtout que les organes
@@ -3882,13 +3882,13 @@ Vaux.
 N'ont pas pris part au vote les citoyens Chassaing et Narbonne.
 
 Tous les autres citoyens ont voté pour.
-M. LE PRÉSIDENT. — Je donne lecture du deuxième paragraphe: « § 2. — La durée du travail du jeune ouvrier et de la [p. 133] parajeune ouvrière de seize à vingt ans ne pourra jamais
+M. LE PRÉSIDENT. — Je donne lecture du deuxième paragraphe: « § 2. — La durée du travail du jeune ouvrier et de la [p. 133] jeune ouvrière de seize à vingt ans ne pourra jamais
 excéder la moitié de la durée de la journée de travail fixée
 par la loi pour l'ouvrier et l'ouvrière adultes. »
 
 La parole est à M. Vaillant.
 
-M. Épouarp VAILLANT. — Messieurs, la commission du
+M. Édouard Vaillant. — Messieurs, la commission du
 travail a déclaré qu'une de ses principales préoccupations
 était de détruire les effets fâcheux résultant du rapport
 inexact qu'il y avait entre la durée du travail de l'enfant et
@@ -4158,7 +4158,7 @@ bien! sur divers bancs à l'extrême gauche)
 M. LE PRÉSIDENT. — Je mets aux voix les deux derniers
 paragraphes de l'amendement de M. Vaillant et ses
 collègues.
-M. LE RAPPORTEUR, — La commission etle Gouvernement
+M. LE RAPPORTEUR, — La commission et le Gouvernement
 les repoussent.
 M. LE PRÉSIDENT. — Il y a une demande de scrutin, signée
 de MM. Walter, Vaillant, Bourrat, Poulain, Lamendin,
@@ -4230,7 +4230,6 @@ j'ose espérer que la Chambre voudra bien prendre notre
 amendement en considération. /Applaudissements à l'extrème gauche et à gauche)
 M. LE RAPPORTEUR. — Le bénéfice de la loi que nous
 demandons à la Chambre de voter est tout entier dans
-des nine LE
 [p. 143] Vunification du travail à un nombre d'heures déterminé
 pour tous les ouvriers d'un même établissement industriel.
 La proposition de notre collègue M. Groussier va à l'encontre de cet intérêt puisqu'elle crée deux catégories d'ouvriers avec une durée légale différente de travail et qu'elle
@@ -4274,7 +4273,7 @@ l'adoption de l'amendement de mon collègue et ami
 M. Groussier. /Applaudissements à l'extrême gauche)
 M. LE PRÉSIDENT. — Je mets aux voix l'amendement de
 M. Groussier et ses collègues.
-M. CuaRLes Ferry, président de la commission. — La commission, d'accord avec le Gouvernement, repousse l'amendement.
+M. Charles Ferry, président de la commission. — La commission, d'accord avec le Gouvernement, repousse l'amendement.
 M. LE PRÉSIDENT. — Il y a une demande de scrutin, signée
 de MM. Groussier, Walter, Vaillant, Renou, Poulain, Paschal Grousset, Lamendin, Laloge, Fournière, Florent,
 La Chambre des députés n'a pas adopté.
@@ -4312,7 +4311,7 @@ nous l'envoyons à 86 abonnés ferme.
 et 5 services aux imprimeurs.
 
 Nous continuerons sans doute et nous finirons de
-publier. dans le prochain cahier, les principaux do:uments commentés de la préparation du Congrès socialiste national et la discussion, à la Chambre, de la
+publier. dans le prochain cahier, les principaux documents commentés de la préparation du Congrès socialiste national et la discussion, à la Chambre, de la
 proposition de loi sur le travail des enfants, des filles
 mineures et des femmes dans les établissements indus
 Nous publions le 5 de chaque mois l'état de notre

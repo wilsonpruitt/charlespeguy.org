@@ -77,14 +77,14 @@ le compte des morts;
 
 un cahier blanc de 108 pages, marqué... deux francs
 
-aux Gahiers de la Quinzaine
+aux Cahiers de la Quinzaine
 Maxime Vuillaume. — mes cahiers rouges.— Il. —
 … un peu de vérité sur la mort des otages. — 24 et
 26 mai 1871. — onzième cahier de la neuvième série:
 l'histoire qui ment;
-L'ARCHEVÊQUE {mercredi 24 mai). — le capitaine de Beaufort; premier cadavre; la cantinière Lachaise; Six fusillés,
+L'ARCHEVÊQUE (mercredi 24 mai). — le capitaine de Beaufort; premier cadavre; la cantinière Lachaise; Six fusillés,
 six otages; Nous voulons l'archevêque; Et notamment l'ar-
-… chevêque; La Descente; Vers la mort; la fusillade; le nain à
+chevêque; La Descente; Vers la mort; la fusillade; le nain à
 féroce; Devant le Conseil de guerre; Poignante confrontation; les acteurs du drame; Sen,
 - L'HOMME DU MEXIQUE /vendredi 26 mai). — Si nous allions
 chercher Jecker; les cinq à la Roquette; Interrogatoire; La
@@ -107,7 +107,7 @@ Gaittet; l'argent; IL. — Il esi bougrement en colère; IV. —
 Mort et Résurrection;
 
 4 mune proclamée; Celui qui n'est pas là; Jusqu'à la mort;
-…. JL. —le Canon du Père Duchène; des Héros; IV. — Henriette
+…. JL. —le Canon du Père Duchêne; des Héros; IV. — Henriette
 la jolie cantinière; à Beaujon; Funérailles rouges;
 
 En. Rossel; IV. — Raoul Rigault; V. — Déjeuner chez Protot;
@@ -127,7 +127,7 @@ un cahier blanc de 144 pages, marqué.... deux francs
 eue A
 
 Pour les personnages qui ont été cités déjà l'année
-de nière dans les trois premiers cahiers rouges,
+dernière dans les trois premiers cahiers rouges,
 dessus annoncés, on pourra se reporter aux notices
 biographiques individuelles publiées à mesure dans
 ces trois premiers cahiers; le troisième cahier, quand
@@ -144,7 +144,7 @@ Naud où
 Mercredi 24 mai. Midi. La fusillade crépite tout à
 lentour. On attend l'attaque. Dans une heure, deux
 heures au plus, ce sera la bataille.
-Rue Racine, en face du Soufllet, une voiture est
+Rue Racine, en face du Soufflet, une voiture est
 arrêtée près de la barricade. On en descend des caisses
 de cartouches que l'on range le long des pavés. La
 voiture vidée, on détèle le cheval blanc, pour l'atteler
@@ -286,8 +286,6 @@ s'acharnaient à croire qu'il allait un jour nous prendre, comme l'avaient déj�
 bataille avait épargnés.
 Rigault était mort et bien mort. Le cadavre de la
 rue Gay-Lussac était le sien. Après nous avoir quittés,
-
-quelques-uns de la Commune #4
 [p. 26] Rigault avait fait une courte apparition à la mairie du
 Panthéon, d'où il était sorti, se dirigeant par la rue
 Saint-Jacques. Il était environ trois heures, quand, les
@@ -351,11 +349,9 @@ aux journaux de l'époque par M. Chrétien — une bonne
 part de vérité. (1)
 (1) D'autres légendes ont couru. Quelques heures après que
 … Rigault eut été tué, un interne du Midi, bien connu au Quartier,
-où sa ressemblance avec le prince Napoléon lui avait valu le sur_ nom de Plonplon, vint. Il se baissa, toucha de ses lèvres le front
+où sa ressemblance avec le prince Napoléon lui avait valu le surnom de Plonplon, vint. Il se baissa, toucha de ses lèvres le front
 —. saignant, et, en souvenir, détacha un des boutons de manchettes.
-- — Autre légende. La propriétaire du nouveau Cochon jidéie (autre-
-… fois rue des Cordiers, disparue), installé tout près, rue Gay-Lussae,
-… écœurée des insultes lancées au cadavre, jeta sur le mort une couverture. En ces jours abominables, où la plus légère sympathie
+- — Autre légende. La propriétaire du nouveau Cochon fidèle (autrefois rue des Cordiers, disparue), installé tout près, rue Gay-Lussac, écœurée des insultes lancées au cadavre, jeta sur le mort une couverture. En ces jours abominables, où la plus légère sympathie
 aux vaincus conduisait à la fusillade, tout au moins à arrestation,
 … c'était là un vrai courage.
 
@@ -413,22 +409,21 @@ tué, sans que personne de ceux qui l'accompagnaient a
 installée au Luxembourg — se fût douté que le prison.
 nier était le procureur de la Commune.
 Toute une partie de la légende est ainsi détruite.
-Le récit de Napoléon Ney nra été communiqué par
+Le récit de Napoléon Ney m'a été communiqué par
 mon confrère E.-A. Spoll, devant qui il fut fait.
 Autre Témoignage
-Pour la mort au pied de la barricade de la rue Royer_ Collard, j'ai retrouvé un témoin, (1) non seulement de
+Pour la mort au pied de la barricade de la rue Royer-Collard, j'ai retrouvé un témoin, (1) non seulement de
 l'exécution elle-même, mais des faits qui suivirent, après
 que Rigault eut été abattu par le coup de revolver du
 sergent. —
 J'avais quitté vers trois heures — me raconta Charles
-Joly — la barricade de la rue Saint-Jacques, en face de l'AcaF4 démie. J'étais rentré chez moi, rue Royer-Collard, n" 14, à
+Joly — la barricade de la rue Saint-Jacques, en face de l'Académie. J'étais rentré chez moi, rue Royer-Collard, n" 14, à
 l'hôtel Royer-Collard, rasant les murs pour éviter le feu des
 soldats qui tiraient de l'église Saint-Jacques du Haut-Pas.
 Quelques instants après, les rues voisines étaient occupées.
 Je finissais de me vêtir, quand ma femme qui se tenait
 derrière les vitres, m'appelle.
-. Vois donc! Des soldats qui emmènent un oflicier!
-__. Je la rejoins. Je vois un groupe qui entoure un comman_ dant. L'oflicier fédéré tournait le dos. Je ne pouvais le re_ connaître. Brusquement, un sergent lève son revolver et
+. Vois donc! Des soldats qui emmènent un officier! Je la rejoins. Je vois un groupe qui entoure un commandant. L'officier fédéré tournait le dos. Je ne pouvais le reconnaître. Brusquement, un sergent lève son revolver et
 (r) Ce témoin, un de mes confrères, Charles Joly, fut longtemps
 correspondant du Moniteur du Puy-de-Dôme et de plusieurs journaux algériens. Joly, sans prendre une part active à la Commune,:
 avait, comme bien d'autres, conservé sa place dans le bataillon
@@ -515,7 +510,7 @@ finie.
 Nous laissâmes Delescluze continuer sa route vers le
 Château-d'Eau. Je ne devais plus le revoir.
 
-Arrivés à la mairie, nous étendîimes Vermorel sur la table
+Arrivés à la mairie, nous étendîmes Vermorel sur la table
 de la salle où siégeaient les membres de la Commune encore présents. Ferré entra. Il courut vers le blessé, serra
 ses mains déjà brûlantes de fièvre.
 
@@ -526,7 +521,7 @@ Ferré tenait toujours dans ses mains les mains de Vermorel. Sur son visage éne
 tristesse et de regret. Avait-il douté un instant de cette âme
 vaillante entre toutes?.…
 
-Nous conduisimes Vermorel dans un asile où déjà se
+Nous conduisîmes Vermorel dans un asile où déjà se
 cachait un ami, Olivier Pain, (2) blessé dans la matinée. Je
 
 (1) Par une déclaration, en date du 15 mai, vingt-deux membres
@@ -586,7 +581,7 @@ Quand le corps de Delescluze fut trouvé, le vendredi
 matin 26 mai, au pied de la barricade qui fermait le
 boulevard Voltaire, en face le numéro 5, il fut déposé,
 pêle-mêle avec les autres cadavres, dans une boutique
-éventrée, qui faisait le coin de la place du Château_ d'Eau, en face les Magasins réunis, aujourd'hui l'Hôtel
+éventrée, qui faisait le coin de la place du Château-d'Eau, en face les Magasins réunis, aujourd'hui l'Hôtel
 Moderne.
 
 En fouillant les vêtements du mort, on retrouva sa
@@ -773,7 +768,7 @@ route avaient refusé le passage à Delescluze.
 foutre le camp.
 
 Delescluze était rentré à la mairie, découragé. Une demi-douzaine de membres de la Commune étaient assis autour
-de la grande table où nous siégicens. Dans une pièce voisine,
+de la grande table où nous siégions. Dans une pièce voisine,
 Franckel (3) blessé, et, près de lui, madame Dmitrieff, la
 
 blonde insurgée russe. Delescluze enleva sa redingote, et se mit en bras de
@@ -830,8 +825,6 @@ Nous nous engageons boulevard Voltaire.
 Quelques-uns de nous l'interrogent.
 11 garde le silence.
 Le feu des Versaillais devient, à chaque pas, plus meurtrier. Les projectiles tailladent les branches des arbres, qui
-
-quelques-uns de la Gommune
 [p. 42] tombent sur les trottoirs. Les balles frappent les murs, et
 ricochent sur la chaussée, soulevant de petits nuages de?
 poussière.
@@ -870,7 +863,7 @@ bouquin et qu'encombrent des piles de papiers jaunis.
 table, mon vieil ami Paget-Lupicin, un des fidèles de
 notre pelite brasserie de la rue Saint-Séverin. Sa calotte
 de fourrure qu'il porte en tout temps — à la main, car il
-est toujours têle nue, comme le père Gaillard, (1) —
+est toujours tête nue, comme le père Gaillard, (1) —
 est posée près de lui.
 
 — Eh! Qu'est-ce que tu fais là, Lupicin?
@@ -999,7 +992,7 @@ Et ce n'est rien que cela. Vous allez voir mes
 sœurs.
 la gloire de Paget
 Paget nous a fait préparer, dans une embrasure de
-fenêtre du réfectoire, une petite table. Le vieux tiate, qui a toujours vécu durement, ne possède à
+fenêtre du réfectoire, une petite table. Le vieux spartiate, qui a toujours vécu durement, ne possède à
 l'hôpital qu'une petite chambrette, semblable à celle
 que je lui connais depuis deux ans dans un modeste
 hôtel meublé. Pas de service spécial pour le citoyen
@@ -1251,7 +1244,7 @@ d'Orsay. Mon bataillon, le 248°, tardant d'être armé,
 
 j'ai fini par regarder avec dédain, presque avec honte,
 mes brillants galons de lieutenant. J'ai rencontré un
-jour mon vieux professeur et ami Moutier, qui m'eneignait la physique à l'institution Barbet, rue des
+jour mon vieux professeur et ami Moutier, qui m'enseignait la physique à l'institution Barbet, rue des
 
 Feuillantines, vers 1863.
 
@@ -1262,12 +1255,12 @@ Voilà comment je fis des cartouches jusqu'au 22 janvier. Le lendemain, ma foi, 
 ne plus reparaître à mon poste. N'avais-je pas promis
 
 [p. 56] À
-aux amis, en cas de succès de l'émeute, de livrer lake
+aux amis, en cas de succès de l'émeute, de livrer la
 manufacture, et bien entendu, les cartouches avec elle?k1
 
 Besson faisait, lui aussi, des cartouches, ou plutôt
-nous étions, l'un et l'autre, surveillants d'un atelier delp
-cinq ou six cents jolies filles, qui collaient les amorcesk
+nous étions, l'un et l'autre, surveillants d'un atelier de
+cinq ou six cents jolies filles, qui collaient les amorces
 au fulminate. Parfois, une amorce éclatait. Toute une;
 tablée s'envolait, pour revenir bien vite, comme del
 gentils papillons. »
@@ -1276,24 +1269,24 @@ Je crois bien que ce furent mes conseils subversifs;;
 qui détournèrent Besson de la bonne voie, et qui le lan-}},;
 cèrent dans le mouvement. Il était du onzième, un
 arrondissement dévoué d'avance à la Commune. Quand};
-vint le 18 mars, Besson marcha sur l'Hôtel de Ville aveckk;:
+vint le 18 mars, Besson marcha sur l'Hôtel de Ville avec
 son bataillon.
 Quelques jours plus tard, je ne fus qu'à demi étonné;
-en le voyant entrer dans notre échoppe du Père};
-Duchéne, rue du Croissant.
+en le voyant entrer dans notre échoppe du Père
+Duchêne, rue du Croissant.
 — Citoyen Vuillaume, tu me donnes un mot pour
 Protot. Je veux entrer à la justice.
 — Mieux que cela, tu vas venir le voir avec moi. Je},
 déjeune au ministère ce matin.
-A midi, nous étions au ministère. A l'heure de lal}
+A midi, nous étions au ministère. A l'heure de la
 table, Besson prit place près de moi. C'était une joie,
 pour ce brave garçon de manger avec une fourchette
 marquée au chiffre royal et d'asseoir son postérieur
 sur les mêmes sièges où s'étaient reposés peut-être
 des derrières de princesses.
 — Cette fois, ça y est bien, me disait-il en se
-rant. Nous sommes chez nous.
-Le lendemain, quand je revins place Vendôme, je}.
+carrant. Nous sommes chez nous.
+Le lendemain, quand je revins place Vendôme, je
 trouvai Besson rayonnant. Je ne sais quelle fonction
 avait été confiée. En capote verte, le képi vainqueur, il
 
@@ -1659,7 +1652,7 @@ percement de la rue Dante. La maison, qui porte le
 numéro 33 de la rue Saint-Jacques, est en forme amincie
 de proue de navire. Le rez-de-chaussée est aujourd'hui
 occupé par un restaurant, à l'enseigne de l'Étoile Bleue.
-Aux derniers mois de 1870, c'est là la brasserie Kræber.
+Aux derniers mois de 1870, c'est là la brasserie Krœber.
 Notre petite bande de chez Huber et des Cadrans se
 grossit, chez Krœber, où nous trouvons, déjà habitués,
 une dizaine d'amis.
@@ -1670,7 +1663,7 @@ là, dans l'isolement de l'après-midi, ses projets de charges
 de l'Éclipse. Vermersch. Charles Frémine, (1) qui vient
 de publier chez Lemerre son premier volume de vers,
 (1) Frémine (Charles), poète et journaliste. Rédacteur au Rappel.
-Sous le siège, de la baiterie du parc Notre-Dame. Ne prit pas part
+Sous le siège, de la batterie du parc Notre-Dame. Ne prit pas part
 à la Commune. Mort en 1906.
 
 quelques-uns de la Commune
@@ -1836,16 +1829,12 @@ L'auteur? Rogeard lui-même... Lui, qui, tout à l'heure,
 désespérait de nous autres, jeunes...
 Ne m'en voulez pas, me dit Rogeard, quand nous
 nous fûmes levés pour quitter le jardin d'Hoffmann.….
-: Non, je me trompais... » Les jours sombres écoulés, nous nous retrouvàämes,
+: Non, je me trompais... » Les jours sombres écoulés, nous nous retrouvâmes,
 Rogeard et quelques amis, à Zurich, Un soir que nous
 —
 (1) La chanson Le Lion du Quartier Latin se trouve, page
 . dans Pauvre France! par A. Rogeard, brochure de 56 pages. Paris
 et Bruxelles, chez tous les libraires. 1870.
-
-PRET Le
-
-quelques-uns de la Commune ee:
 
 [p. 78] étions assis devant deux chopes de bière de Munich,
 
@@ -1904,7 +1893,7 @@ Passedouet sera maire du treizième et mourra, comme
 
 Maroteau, en Calédonie. Maître sera chef de bataillon.
 
-; Caulet de Tayac, directeur de la prison de la Santé. A
+Caulet de Tayac, directeur de la prison de la Santé. A
 cette table sont assis une demi-douzaine d'habitués qui
 
 iront, à côté de Rigault et de Ferré, à la préfecture de
@@ -1924,7 +1913,7 @@ civil délégué, à l'armée de l'aile gauche (Wroblewski).
 de sûreté générale. à
 
 3) Courbet (Gustave), membre de la Commune (sixième arrondissement).
-Né en 1819 à Ornans (Doubs). Mort à La Tour de Peïlz
+Né en 1819 à Ornans (Doubs). Mort à La Tour de Peilz
 (Suisse), le 31 décembre 1877. L'auteur célèbre de la Remise de Che- -
 
 (4) Lullier (Charles), lieutenant de vaisseau démissionnaire.
@@ -2012,9 +2001,7 @@ C'est Longuet qui nous apporte cette nouvelle.
 
 Rogeard a terminé les cinq ans de proscription
 
-[p. 83] de sa condamnation de 1865 pour les Propos de La-
-
-Fe, Beaucoup de nous, la plupart, ne connaissent pas
+[p. 83] de sa condamnation de 1865 pour les Propos de Labienus. Beaucoup de nous, la plupart, ne connaissent pas
 
 encore Rogeard. Les plus vieux avaient vingt ans quand
 parut le célèbre pamphlet. Aussi nous apprêtons-nous
@@ -2095,7 +2082,7 @@ Nous revenons assez déçus, rapportant comme trophée — victoire bien mince �
 à la porte du commissaire. Une belle plaque, toute
 fraîche, avec, en lettres noires sur blanc: CABINET
 Te Le soir, j'emporte la plaque chez moi. Je l'accroche
-bien en vue. Quand, la grande défaite venue, on quisitionnera dans mon logis de la rue du Sommerard,;
+bien en vue. Quand, la grande défaite venue, on perquisitionnera dans mon logis de la rue du Sommerard,;
 on trouvera cette plaque. Une pièce à conviction de
 plus. Mes crimes sont toutefois si nombreux — le conseil
 de guerre qui jugea le procès du Père Duchéne eut à
@@ -2106,11 +2093,9 @@ du commissaire de la rue des Noyers devait disparaître
 dans le tas.
 Quelqu'un entre, s'assied, raconte que, tout près de
 chez lui, en voulant détacher les larges médailles d'or
-ou d'argent, à l'efligie de Badiuguet, qui rappelaient
+ou d'argent, à l'effigie de Badinguet, qui rappelaient
 ses récompenses aux expositions, un charcutier trop
 zélé a fait voler en éclats la glace de sa devanture.
-
-quelques-uns de la Commune fs.
 [p. 86] — Mais, fait observer l'un de nous, on n'a pas encore
 abattu les aigles de la fontaine Michel...
 Nous sortons. A deux pas.
@@ -2219,8 +2204,7 @@ A la hauteur du jardin de Cluny, à deux pas de moi,
 
 [p. 89] un ami, que j'ai vu la soirée à l'Hôtel de Ville.
 
-fidèle de Blanqui. Il pleure et sanglote. MEPLLE,
-—lly a. Ily mon vieux, que la Commune est
+fidèle de Blanqui. Il pleure et sanglote. — Eh bien! qu'y a-t-il donc? — Il y a... Il y a, mon vieux, que la Commune est
 “LS Une figure. Benjamin Flotte. Un ancien des grands
 jours. Ami, ombre, séide de Blanqui. Flotte, les cinq
 années de détention auxquelles il a été condamné
@@ -2311,7 +2295,7 @@ Pont d'Arcole. La place de l'Hôtel de Ville est pleine
 d'une foule bigarrée. La foule des dimanches. Des
 gardes nationaux. Des femmes. Des enfants. Les
 fenêtres de l'Hôtel de Ville sont closes. Au coin de
-lavenue Victoria, des groupes en armes. Rue de
+l'avenue Victoria, des groupes en armes. Rue de
 Rivoli, un bataillon débouche. Au-dessus des têtes, le
 bonnet phrygien, rouge, d'un drapeau.
 
@@ -2326,7 +2310,7 @@ réunions publiques, Né en 1826, Mort en 1901.
 
 quelques-uns de la Commune
 
-[p. 92] Des coups de feu, subits, sans que rien aïît les
+[p. 92] Des coups de feu, subits, sans que rien ait pu les
 annoncer, À toutes les fenêtres de l'Hôtel de Ville, des
 nuages de fumée blanche... Encore des coups de feu...
 La place riposte. Et, derrière nous, ripostent aussi des
@@ -2807,7 +2791,7 @@ deux au bureau, comme assesseurs.
 Brusquement, sans crier gare, un homme, tête nue,
 la chevelure et la barbe grisonnantes, fend la foule, se
 précipite sur l'estrade.
-— Citoyens, les sergents de ville de Piétri se sont re_ formés.llspoursuiventles patriotes. Nous sommes trahis.;
+— Citoyens, les sergents de ville de Piétri se sont reformés. Ils poursuivent les patriotes. Nous sommes trahis.;
 Et l'orateur saisit une hache, jusque-là cachée sous
 son veston. Il la brandit,
 Aux armes! Secourons nos frères!
@@ -2882,7 +2866,7 @@ pour aller habiter Altorf, je perdis de vue le père
 Gaillard. Je ne devais le revoir que longtemps, longtemps après. « Un jour, il y a de cela une dizaine d'années, j'étais
 allé à l'Hôtel de Ville voir mon ami Albert Callet, ancien
 communard comme moi, alors régisseur des propriétés
-communales. Nous vinmes à causer du père Gaillard.
+communales. Nous vînmes à causer du père Gaillard.
 
 — Tu veux le voir? me demanda Callet.
 
@@ -2998,10 +2982,10 @@ rue du Rhône, il fait des paniers et des paniers. Je suis
 monté chez lui l'autre matin. Il construisait, avec ses
 fines baguettes, une cage à poulets. Malon assis près de
 - Jui, s'essayait à une corbeille. Malon a juré de devenir
-un vannier émérite, comme son maître Gafliot, qui, lui,
+un vannier émérite, comme son maître Gaffiot, qui, lui,
 sourit dans sa belle barbe brune, quand il voit son
 élève embarrassé dans ses osiers.
-Un de nous court chez Gafliot. Malon n'y est pas.
+Un de nous court chez Gaffiot. Malon n'y est pas.
 — Allons, en route!
 Nous sommes tous là.
 Arthur Arnould, l'ancien membre de la Commune du
@@ -3014,7 +2998,7 @@ qu'une mort glorieuse a sacré à nos yeux, — au plateau
 de Châtillon. Babick, (1) élu à la Commune par le
 dixième arrondissement, disciple de la religion fusionnienne, qui date ses lettres de Genève-Jérusalem, an
 de l'ère nouvelle. Razoua, (2) ex-commandant de l'École
-militaire, député démissionnaire de l'Assemblée ver_ saillaise. Brunereau. Petite et Perrier, capitaines fédérés. Claris, chef du bureau de la presse à l'intérieur.
+militaire, député démissionnaire de l'Assemblée versaillaise. Brunereau. Petite et Perrier, capitaines fédérés. Claris, chef du bureau de la presse à l'intérieur.
 Le père, ou plutôt le frère Macé, qui, avec son ami
 (1) Babick, membre de la Commune (dixième arrondissement).
 Fusionnien. Né en 1819, mort à l'hôpital de Genève en 1902,
@@ -3298,7 +3282,7 @@ ministère de la justice, le dimanche soir. Les Versaillais
 étaient entrés depuis quelques heures déjà. J'étais allé
 aux nouvelles. Bricon, un des juges d'instruction, qui
 logeait au ministère, et moi, avions pris une voiture.
-Au grand galop le long du quai, vers Passy. Voilàun
+Au grand galop le long du quai, vers Passy. Voilà un
 
 [p. 125] grand quart d'heure que nous filons. Nous sommes au.
 
@@ -3340,7 +3324,7 @@ fraîche et rose encore.
 du faubourg du Temple, nous dit Protot. Le vendredi.
 
 Nous nous battions là depuis le matin. Vers cinq heures,
-tous les défenseurs étaient Lombés. Je restais presque
+tous les défenseurs étaient tombés. Je restais presque
 seul. Tout d'un coup, je suis précipité à terre par une
 violente poussée. Une balle explosible — qui m'a fait
 
@@ -3595,7 +3579,7 @@ riant,. J'étais alors président du grand conseil du canton
 de Vaud. Ah! je vous dois une revanche.
 
 Ce -jour-là, un beau dimanche ensoleillé, c'était, à
-Altorf, ce qu'on appelle la Landsg'emeinde. L'assemblée
+Altorf, ce qu'on appelle la Landsgemeinde. L'assemblée
 populaire, où, dans une prairie voisine de la petite
 capitale du canton d'Uri, le peuple se rassemble pour
 entendre ses magistrats rendre compte de leur mandat.
@@ -3694,7 +3678,7 @@ mal à personne.
 Cet ami a nom Lautard. Mais sa ressemblance étonnante avec Napoléon III fait que nous l'appelons
 Badinguet.
 
-Emo sommes, à Altorf, une demi-douzaine de Fran-,
+Nous sommes, à Altorf, une demi-douzaine de Fran-,
 ais attachés à l'entreprise de percement du grand
 tunnel du Gothard. Lautard dirige le magasin alimentaire installé sur les chantiers du grand tunnel, à
 Gœschenen. Il vient nous voir à Altorf aux jours de
@@ -3705,8 +3689,8 @@ les cheveux en accroche-cœur, le large ruban rouge de
 la Légion d'honneur barrant la poitrine. Il salue, majestueux et souriant, les danseurs.
 — C'est bien lui! Vive l'empereur! Vive Badinguet!
 Vive Lautard!
-Il y a pourtant, hors ce bon Lautard, quelques comv# munards à Altorf, ou, du moins, au Gothard.
-A Aüirolo, à l'embouchure sud de la galerie, mon
+Il y a pourtant, hors ce bon Lautard, quelques communards à Altorf, ou, du moins, au Gothard.
+A Airolo, à l'embouchure sud de la galerie, mon
 vieil ami, J.-B. Dumay qui est aux ateliers de réparation
 des machines. Il y resta jusqu'à l'amnistie. A Gœschenen, c'est un ancien huissier de la Commune — la
 Commune nomma des huissiers — qui tient la cantine.
@@ -3751,7 +3735,7 @@ les glaciers voisins et lui disait les vieilles légendes du
 pays d'Uri.
 Vermersch est le plus casanier des horimes. Tout le
 jour plongé dans son dictionnaire latin. traduit alors
-Juvénal, qu'il ne quitte que pour s'aticler à l'ingrate
+Juvénal, qu'il ne quitte que pour s'atteler à l'ingrate
 
 pape CEUX DE L'EXIL
 
@@ -3829,13 +3813,12 @@ En voyage donc pour la Furka. A Gœschenen, nous
 accrochons Badinguet. Toute une caravane.
 En route, nous descendons de nos voitures pour soulager l'attelage.
 Lonclas, qui parcourt pour la première fois la montagne, s''émerveille à chaque pas. Il arrache aux rochers
-des touffes de roses des Alpes, qu'il lie à son alpenstock,;
-122 comme autrefois, aux avant-postes, les lilas au bout des
+des touffes de roses des Alpes, qu'il lie à son alpenstock, comme autrefois, aux avant-postes, les lilas au bout des
 fusils. Le bâton sur l'épaule, il marque le pas avec la
 chanson de route du siège, la même que scandaient,
 rue de Belleville, ceux qui conduisirent les otages
 jusqu'au mur de la rue Haxo:
-3% Quoi! ce bon garçon, travailleur et joyeux, c'est ce
+Y a la goutte à boire là-bas, Y a la goutte à boire... Quoi! ce bon garçon, travailleur et joyeux, c'est ce
 même Lonclas de qui les journaux ont dit mille
 horreurs. Jusqu'à imprimer — cela a été reproduit dans
 un livre édité en 1871 — que Lonclas a tenu, avec son
@@ -3846,6 +3829,6 @@ Trois années après cette gaie excursion à la Furka,
 une mort affreuse terrassait Vermersch. Sauf Dumay et
 moi, je crois bien qu'il ne reste plus personne sur
 cette terre de ceux dont j'ai prononcé ici les noms.
-é (1) Philippe, membre de la Commune (douzième arrondissepi ment). Condamné à mort par le conseil de guerre, Philippe fut
+é (1) Philippe, membre de la Commune (douzième arrondissement). Condamné à mort par le conseil de guerre, Philippe fut
 . fusillé à Satory, en même temps que Bénot, qui avait incendié
 les Tuileries, et Decamps, le 22 janvier 1873,

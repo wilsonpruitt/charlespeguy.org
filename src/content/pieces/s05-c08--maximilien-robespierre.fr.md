@@ -110,7 +110,7 @@ Nous publions ci-après la préface de la première édition allemande:;
 [p. 7] Si quelque chose peut fournir la preuve de la faiblesse
 humaine, c'est la triste expérience, faite chaque jour et
 
-même à toute heure du jour,èque le succès est la seule
+même à toute heure du jour, que le succès est la seule
 base du jugement chez la plupart des individus. L'homme
 qui, après le coup d'État heureux du 2 décembre, fut
 encensé dans presque toute l'Europe comme le sauveur de
@@ -202,7 +202,7 @@ Constance fondée en 175; à Arras par le prétendant
 Charles-Édouard. Comme toutes les loges écossaises
 de cette époque, elle avait un but politique et poursuivait spécialement le rétablissement du trône des
 
-. Stuarts.” Quant à la mère de Maximilien, Jacqueline-;
+Stuarts. Quant à la mère de Maximilien, Jacqueline-;
 Marguerite Carrault, elle était la fille d'un brasseur
 aisé du faubourg de Rouville. Outre Maximilien, qui
 fut leur premier enfant, le jeune ménage donna encore
@@ -369,8 +369,7 @@ de vin; il était, par contre, grand ami des fruits et du
 café. Après le dîner, il faisait une promenade et travaillait ensuite jusqu'au soir. Il passait les soirées dans
 le cercle de ses amis ou de ses tantes qui aimaient,
 ainsi que les vieilles gens, à faire une partie, mais lui
-ne touchait jamais une carte. Et néanmoins elles l'idolä-
-traient, comme en témoignent les paroles suivantes que
+ne touchait jamais une carte. Et néanmoins elles l'idolâtraient, comme en témoignent les paroles suivantes que
 l'une d'elles prononça vers cette époque et qui devaient
 
 se réaliser: « C'est un ange, aussi est-il fait pour être la
@@ -670,7 +669,7 @@ de la défiance. » La motion fut cependant adoptée.
 Robespierre, rallié à la proposition de Mirabeau, l'avait
 soutenue. (1) Il est curieux de noter ici que Mirabeau
 
-@ll yaici un peu de confusion. Le passage cité se trouve dans
+(1) Il y a ici un peu de confusion. Le passage cité se trouve dans
 une lettre intime de Robespierre à son ami Buissart et non dans un
 discours. À l'Assemblée, Robespierre combattit, en effet, la motion
 Rabaut Saint-Etienne par laquelle des commissaires devaient aller
@@ -950,9 +949,9 @@ Une émeute causée par la famine étant survenue le
 21 octobre, et un boulanger, nommé François, y ayant
 trouvé la mort, la tyrannie bourgeoise, qui aurait
 volontiers pris la place des privilégiés, vit là une occasion favorable pour commencer à sévir. L'âme de la
-bourgeoisie, à ce moment, était Brissot; son représenn tant le plus en vue, le maire de Paris, Baïlly, et son
+bourgeoisie, à ce moment, était Brissot; son représentant le plus en vue, le maire de Paris, Bailly, et son
 bras droit le commandant de la Garde nationale, La
-« l'ayette. Comme nous venons de le dire, la bourgeoisie
+Fayette. Comme nous venons de le dire, la bourgeoisie
 aperçut dans ce malheureux événement une occasion
 arrivée à souhait pour obtenir, au moyen d'une loi
 martiale, la permission de tirer sur le peuple, qui commençait depuis longtemps à la gêner. Robespierre lutta;
@@ -980,8 +979,8 @@ chambre des seigneurs, des majorats et autres belles institutions
 de ce genre. — Quant à Robespierre qui, le premier, dans notre
 pays, parla en faveur du suffrage universel, il n'obtint gain de
 cause que sous la Convention, et ce droit, effacé après sa mort, —
-la Constitution de 1795 rétablit la distinction entre les citoyens « actifs etles citoyens passifs, — ne devait plus reparaître qu'en 1848,
-— Note du troducteur. À
+la Constitution de 1795 rétablit la distinction entre les citoyens « actifs et les citoyens passifs, — ne devait plus reparaître qu'en 1848,
+— Note du traducteur.
 
 [p. 39] distinction, toute exception doivent disparaître. La
 Constitution établit que la souveraineté réside dans le
@@ -1016,7 +1015,7 @@ représentent toute la Nation et non pas seulement leurs
 second degré, le cens était de dix journées de travail; enfin l'imposition d'un marc d'argent, — environ cinquante francs, — était
 nécessaire pour les éligibles. Dix millions de Français étaient rayés
 de la liste des citoyens par les dispositions de cette loi qui provoqua
-uneasi vive irritation dans le peuple. — Note du traducteur.
+une si vive irritation dans le peuple. — Note du traducteur.
 
 (2) Nous verrons plus tard quelle fut son attitude sur cette
 question. — Note du traducteur.
@@ -1216,13 +1215,13 @@ M. Lanjuinais a proposé d'épuiser les voies de
 conciliation avant d'employer la force militaire contre
 le peuple qui a brûlé les châteaux...
 
-D'EsPREMÉNIL (l'interrompant): Ce n'est pas le
+D'Espreménil (l'interrompant): Ce n'est pas le
 peuple, ce sont des brigands.
 
 — Si vous voulez, je dirai: les citoyens accusés
-d'avoir brûlé les châteaux.
+d'avoir brûlé les châteaux...
 
-D'EsPREMÉNIL: Dites donc des brigands!
+D'Espreménil: Dites donc des brigands!
 
 — … Je ne me servirai que du mot « hommes », et
 je caractériserai assez ces hommes en disant le crime
@@ -1459,7 +1458,7 @@ menacent. »
 
 Dans le débat sur le paiement de la contribution patriotique,
 Robespierre insista particulièrement pour qu'on fit cesser les
-inquiétudes et qu'on ramenûât les esprits à la confiance. — Note du
+inquiétudes et qu'on ramenât les esprits à la confiance. — Note du
 traducteur.
 
 [p. 54] contre Robespierre, et ils dépassèrent, dans leurs journaux, toute mesure. C'est ainsi, par exemple, que
@@ -1488,7 +1487,7 @@ la liberté; mais, rompant avec les autres orateurs qui
 
 (1) Bismarck. — Note du traducteur.
 
-[p. 55] avaient soutenu le jury, il voudrait qu'on l'étendiît aux
+[p. 55] avaient soutenu le jury, il voudrait qu'on l'étendît aux
 
 affaires civiles : «
 
@@ -1564,7 +1563,7 @@ législateurs, qui doivent être les organes et les interprètes des lois étern
 hommes, d'effacer du code des Français les lois de
 sang qui commandent des meurtres juridiques, et que
 repoussent leurs mœurs et leur constitution nouvelle.
-Je veux leur prouver: 1° que la peine de mort est essentiellement injuste; 2° qu'elle n'est pas la plusréprimante
+Je veux leur prouver: 1° que la peine de mort est essentiellement injuste; 2° qu'elle n'est pas la plus réprimante
 des peines, et qu'elle multiplie les crimes beaucoup plus
 qu'elle ne les prévient.
 « Hors de la société civile, qu'un ennemi acharné
@@ -1604,7 +1603,7 @@ pouvaient mériter une peine plus douce que la mort, à
 moins de se rendre coupable lui-même de lèse-majesté?
 
 « Quand le fanatisme, né de l'union monstrueuse de
-l'ignorance et du despotisme, inventa à sôn tour les
+l'ignorance et du despotisme, inventa à son tour les
 crimes de lèse-majesté divine, quand il conçut dans son
 délire de venger Dieu lui-même, ne fallut-ii pas qu'il lui
 offrit aussi du sang, et qu'il le mît au moins au niveau
@@ -1618,7 +1617,7 @@ Hélas! avant la mort, combien de douleurs physiques
 et morales l'homme ne peut-il pas endurer.
 
 « Le désir de vivre cède à l'orgueil, la plus [p. 59] impérieuse de toutes les passions qui maîtrisent le cœur de
-lhomme; la plus terrible de toutes les peines pour
+l'homme; la plus terrible de toutes les peines pour
 l'homme social, c'est l'opprobre, c'est l'accablant témoignage de l'exécration publique. Quand le législateur
 
 peut frapper les citoyens par tant d'endroits et de tant
@@ -1719,7 +1718,7 @@ par des tortures, alors elles altèrent dans le cœur des
 
 citoyens les idées du juste et de l'injuste, elles font
 
-…._ germer au sein de la société des préjugés féroces qui
+germer au sein de la société des préjugés féroces qui
 
 en produisent d'autres à leur tour. L'homme n'est plus
 
@@ -1958,7 +1957,7 @@ actif et qui n'ont recueilli que des infirmités et la misère, dont les
 
 [p. 68] l'opinion publique. Ce jour-là, guidé par le seul amour
 de la justice, il défendit le représentant Lautrec, (1)
-son adversaire politique, arrêté à cause de ses manœu-:
+son adversaire politique, arrêté à cause de ses manœuvres contre-révolutionnaires. Robespierre se prononça
 hautement pour l'inviolabilité des représentants de la
 nation: « Qu'est-ce que l'inviolabilité? Ce n'est point
 un privilège, et cependant c'est quelque chose de plus
@@ -2014,7 +2013,7 @@ ancienne ordonnance interdisait aux galériens de s'approcher de la cour. La lib
 Robespierre en cette occasion lui valut de la part d'une
 
 (1) Comparer mon ouvrage: Trois Martyrs suisses de la liberté au
-siècle dernier (Drei schweïizer Freiheits-Martyrer des vorigen Jahrhunderts), Frauenfeld, J. Huber, 1861. — Note de l'auteur.
+siècle dernier (Drei schweizer Freiheits-Martyrer des vorigen Jahrhunderts), Frauenfeld, J. Huber, 1861. — Note de l'auteur.
 
 [p. 70] feuille réactionnaire, l'Ami du Roi, le surnom honorable d' « avocat des galériens ». Un autre pamphlet
 croyait l'insulter en le donnant à ses lecteurs comme un
@@ -2039,7 +2038,7 @@ journal de Barère. — Note du traducteur.:
 (3) On trouvera dans le journal de Desmoulins, les Révolutions
 de France et de Brabant, en même temps que les éloges les plus
 enthousiastes de Robespierre, une image fidèle des idées politiques
-de celui-ci dont Camille fut, pendant toute la Révolution, le [p. 71] disment à ce concert d'éloges, et il le fit en ces termes:
+de celui-ci dont Camille fut, pendant toute la Révolution, le [p. 71] ment à ce concert d'éloges, et il le fit en ces termes:
 « Tous les partis s'accordent à rendre à M. Robespierre
 la justice qu'il n'a jamais renié les principes de la
 liberté, et il n'est pas beaucoup de membres dont on
@@ -2058,15 +2057,14 @@ du titre d'homme le plus aimé de France. On voyait
 Du superbe oppresseur ennemi redoutable,
 Incorruptible ami du peuple qu'on accablé,
 Il fait briller au sein des viles factions
-Les vertus d'Aristide et l'âme des Catons.
-- Et, en vérité, Robespierre formait un parti à lui seul,
+Les vertus d'Aristide et l'âme des Catons. Et, en vérité, Robespierre formait un parti à lui seul,
 le parti de la fidélité aux principes.
 Nous avons encore à mentionner toute une série de
 - discours appartenant à l'année 1790 et dans lesquels
 Robespierre se montra, au milieu d'occasions très
 ciple fervent et ému. Desmoulins a revêtu les théories de Robespierre de son admirable prose, aussi pure et aussi ferme que celle
 de Pascal et de Voltaire dont il rappelle à la fois l'indignation éloquente et la fine raillerie. — Note du traducteur.
-(1) Bismarck. À la suite des événements de 1848. — Note du [p. 72] traducdiverses, l'ami le plus sincère du peuple, le défenseur
+(1) Bismarck. À la suite des événements de 1848. — Note du [p. 72] diverses, l'ami le plus sincère du peuple, le défenseur
 le plus ferme de ses droits sur lesquels il veillait avec « un soin jaloux. Le 21 juillet, il défend le droit desmunicipalités à établir une taxe du pain en faveur de la
 classe la plus pauvre; le 28 juillet, il combat une motion
 tendant à sévir isolément et précipitamment contre le
@@ -2176,7 +2174,7 @@ Jacobins de consacrer le souvenir de la fête donnée en l'honneur
 
 de ces malheureux soldats par cette inscription: Le 15 avril 1792,
 Tan IV de la liberté, la pauvreté et le peuple triomphérent avec les
-gardes-francaises, les soldats de Châteauvieux et tous les bons citoyens
+gardes-françaises, les soldats de Châteauvieux et tous les bons citoyens
 persécutés pour la cause de la Révolution.
 
 — « Lors de ma mission à l'armée de l'Ouest, écrit P. Choudieu dans
@@ -2213,8 +2211,8 @@ ils avaient été, peu auparavant, les adversaires acharnés; aucun moyen ne leu
 atteindre et calomnier Robespierre; ils cherchèrent
 même à lui enlever la parole, de sorte qu'il se vit
 réduit à faire imprimer une lettre ouverte à la nation
-! « On me force à défendre à la fois mon honneur et maw
-patrie. Je remplirai cette double tâche ». ( Etil ne se
+! « On me force à défendre à la fois mon honneur et ma
+patrie. Je remplirai cette double tâche ». (1) Et il ne se
 (1) Le rôle de Robespierre en 1791 est admirablement exposé
 dans cette brochure de 49 pages. Lés derniers travaux historiques,
 et en particulier les documents publiés par M. Aulard sur le club
@@ -2339,7 +2337,7 @@ pas la charge d'une armée permanente. De cruels événements ont
 empêché la France d'entrer dans cette voie. — Note du traducteur.
 
 [p. 81] des fugitifs à Varennes. Le directoire du département
-… cauld, s'était aussi déclaré en permanence dès le
+de Paris, sous la présidence du duc de la Rochefoucauld, s'était aussi déclaré en permanence dès le
 afin de prendre les mesures dictées par la situation.
 Le 22 juin, à dix heures du soir, le chirurgien Magnin,
 de Varennes, qui avait parcouru en vingt heures une
@@ -2348,7 +2346,7 @@ l'arrestation de la famille royale. (1)
 (1) M. le docteur Brunnemann donne alors le récit de Magnin -
 — d'après les procès-verbaux du Conseil général. Nous nous permettons de supprimer deux pages environ et de montrer à la place
 quelle fut l'attitude observée par Robespierre dans cette période
-assurément fort critique. Nous avons ici pour guide Camille Desmoulins, — Révolutions de France et de Brabant, numéro LxXxxn.
+assurément fort critique. Nous avons ici pour guide Camille Desmoulins, — Révolutions de France et de Brabant, numéro LXXXII.
 Le 21 juin, Robespierre se rendit aux Jacobins vers dix heures du
 soir, en sortant de l'Assemblée nationale. Il parla longuement, avec
 une animation extraordinaire: « Ce n'est pas à moi que la fuite du
@@ -2419,9 +2417,7 @@ n'est à attaquer la liberté et les lois, à se venger de
 ceux qui auront constamment défendu contre lui la
 cause publique? Au contraire, les ressorts du gouver-
 (1) Robespierre voulait que le roi et la reine fussent interrogés
-par le tribunal de l'arrondissement des Tuileries. — Note du traduc-
-
-Maximilien Robespierre, ne.
+par le tribunal de l'arrondissement des Tuileries. — Note du traducteur.
 [p. 84] nement se relâchent-ils dans ses mains, alors les rênes
 du gouvernement flottent nécessairement entre les
 mains de quelques factieux qui le serviront, le trahiront, le caresseront, l'intimideront tour à tour, pour
@@ -2439,7 +2435,7 @@ réduit à voir sacrifier aujourd'hui les premiers principes de la liberté, je 
 voudrais être le défenseur des trois gardes du corps,
 de la gouvernante du dauphin, de M. Bouillé lui-même.
 Dans les principes de vos comités, le roi n'est pas
-coupable, il n'y a point de délit!... Mais partout où iln'y
+coupable, il n'y a point de délit!... Mais partout où il n'y
 a pas de délit, il n'y a pas de complices. Messieurs, si
 épargner un coupable est une faiblesse, immoler un
 coupable plus faible au coupable puissant, c'est une;
@@ -2595,7 +2591,7 @@ Robespierre, Duport abandonna, en effet, son poste de juge. —
 Note du traducteur.
 (1) Pour accepter le poste d'accusateur public, Robespierre avait
 dû démissionner, à Versailles, de son poste de juge au tribunal.
-Il le fit dans deux belles lettres adressées, l'une au procureurd syndic du département de Seine-et-Oise, l'autre à la Société des
+Il le fit dans deux belles lettres adressées, l'une au procureur-syndic du département de Seine-et-Oise, l'autre à la Société des
 Amis de la Constitution de Versailles. Dans cette dernière lettre, il
 appelle son nouveau poste « de toutes les charges, la plus contraire
 à mon goût et à mon caractère ». Cette charge allait l'engager
@@ -2737,11 +2733,11 @@ lesquels il était comme un apôtre. Il faudrait en vérité
 
 connaître bien peu le genre humain pour croire que
 
-l'hofme qui exerçait une telle action sur tout un
+l'homme qui exerçait une telle action sur tout un
 
 peuple, n'a été qu'un individu d'intelligence médiocre.
 
-D'autres, — nominasunt odiosa, — séduisent les peuples
+D'autres, — nomina sunt odiosa, — séduisent les peuples
 
 par le génie de la force brutale; Robespierre s'imposait à l'amour des masses par l'énergie de son caractère, par l'ascendant de ses vertus, par la grandeur de
 
@@ -2785,7 +2781,7 @@ pas, trait pour trait, en sa première chasteté morale de constituant,
 
 l'avocat d'Arras, l'incorruptible Robespierre (nous sommes en 1790),
 
-avec sa vertu, son désintéressement, son passé provincial et laborieux?» — Les Orateurs de la Législative et de la Convention, II, 231. [p. 94] labotoujours fidèle à ces principes immortels. Même plus
+avec sa vertu, son désintéressement, son passé provincial et laborieux?» — Les Orateurs de la Législative et de la Convention, II, 231. [p. 94] toujours fidèle à ces principes immortels. Même plus
 tard, au moment où il ne s'agissait plus, pour la Révolution, que de vaincre ou de mourir, quand on fut
 obligé de recourir à des mesures sévères pour sauver
 la patrie, déchirée à l'intérieur par les partis, menacée
@@ -3202,7 +3198,7 @@ dans une circulaire adressée aux sociétés affiliées des
 . départements: « Le système de la guerre est celui qui
 domine dans la société. » Appelé par Robespierre à
 fournir des explications sur ce fait, Louvet voulut justifier le comité et se servit d'un langage tel qu'il lui
-puisée dans la raison même. Un petit nombre d'exiraits en donneront quelque idée.
+puisée dans la raison même. Un petit nombre d'extraits en donneront quelque idée.
 Robespierre constate avec franchise que son opinion n'est point
 populaire. «
 Des deux opinions qui ont été balancées dans cette assemblée, l'une a pour elle toutes les idées qui flattent l'imagination,
@@ -3334,8 +3330,7 @@ d'un même État, étendu à tous les peuples de la terre;
 le devoir des peuples libres de protéger les peuples
 opprimés; c'est-à-dire les idées qui constituent le Droit
 social, formaient les principes politiques de Robespierre.
-En d'autres termes, Robespierre et les Girondins repré
-sentaient deux principes antagonistes: le principe de
+En d'autres termes, Robespierre et les Girondins représentaient deux principes antagonistes: le principe de
 la fraternité et celui de l'individualisme, entre lesquels
 l'univers oscille encore aujourd'hui; la philosophie du
 sentiment, qui rapproche, et la philosophie de la raison
@@ -3827,13 +3822,13 @@ loin des exemples. — Note du traducteur.
 originaire de la Belgique, cherchât à éloigner leurs
 épouses du foyer domestique pour les attirer dans un
 club de femmes et en s'autorisant des noms de Robespierre et de Collot d'Herbois. Il repoussa, indigné, cette
-accusation; de sorte que Théroïgne, dans un accès de
+accusation; de sorte que Théroigne, dans un accès de
 fureur, sauta de la galerie des femmes sur la tribune,
 ce qui força le président à lever la séance. A partir de
 ce moment, Théroigne passa dans le camp des ennemis
 de Robespierre.:
 Nous rappellerons aussi un fait, — en apparence insignifiant, — à cause du contraste qu'il forme avec notre
-époque où l'univers entier s'enthousiasme pour fes
+époque où l'univers entier s'enthousiasme pour les
 fusils Mauser et pour les canons Krupp, et parce qu'il
 montre de nouveau l'humanité de Robespierre. Les belliqueux Girondins avaient appuyé dans le club des
 Jacobins une motion tendant à voter des subsides pour
@@ -3893,7 +3888,7 @@ deux tâches, mais que si je m'apercevais qu'elles étaient au-dessus.
 de mes forces, je préférerais la plus utile et la plus périlleuse; que
 nulle puissance ne pouvait me détacher de cette grande cause des
 nations que j'avais défendue, que les devoirs de chaque homme
-étaient écrits dans sonfcœur et dans son caractère, et que, s'il le
+étaient écrits dans son cœur et dans son caractère, et que, s'il le
 fallait, je saurais sacrifier ma place à mes principes, et mon intérêt
 
 [p. 126] Les Girondins ne manquèrent naturellement pas de
@@ -3945,7 +3940,7 @@ rendre la presse favorable. « Agitateur », « tribun qui
 veut accaparer toute réputation afin de dominer
 », « flatteur du peuple ». « tyran des opprimés », homme
 « qui distille le poison de la défiance », « bavard
-É « intrigant », « insensé », « furieux « patriote hypocrite « Jupiter denuntiator « Masaniello tels sont
+É « intrigant », « insensé », « furieux « patriote hypocrite « Jupiter denuntiator », « Masaniello », tels sont
 quelques échantillons des gentillesses par lesquelles
 les Girondins cherchaient à ébranler la popularité
 toujours croissante de Robespierre; ils allèrent même, —
@@ -4011,7 +4006,7 @@ méritent au moins une réponse. »
 dans la Révolution pour oser censurer les autres, Robespierre répondit sans affecter une fausse modestie, mais avec l'assurance
 fière de l'homme qui a rempli son devoir: « Jamais personne ne à
 m''accusa d'avoir exercé un métier lâche, ni flétri mon nom par des
-liaisons honteuses, ou par des procès scandaleux, mais on m'accusa de défendre, avec trop de chaleur, la cause des faibles opprimés contre les oppresseurs puissants; on m'accusa, avec juste [p. 129] raipeuple, de l'égalité, de la Constitution qu'on attaque en
+liaisons honteuses, ou par des procès scandaleux, mais on m'accusa de défendre, avec trop de chaleur, la cause des faibles opprimés contre les oppresseurs puissants; on m'accusa, avec juste [p. 129] peuple, de l'égalité, de la Constitution qu'on attaque en
 son, d'avoir violé le respect dû aux tribunaux tyranniques de
 l'ancien régime, pour les forcer à être justes, par pudeur; d'avoir
 immolé à l'innocence outragée l'orgueil de l'aristocratie bourgeoise,
@@ -4139,7 +4134,7 @@ l''abandonne; je l'abandonne à tous les esprits faibles et versatiles que l'imp
 [p. 132] Ami du peuple, quoique ce dernier sût fort bien qu'il
 n'était pas sympathique à Robespierre (1) et qu'il le
 connût personnellement si peu que, dans sa feuille, il
-écrivait toujours son nom Roberspierre. Maïs nous fatirépandent. J'aurai l'orgueil encore de préférer à leurs frivoles
+écrivait toujours son nom Roberspierre. Mais nous fatirépandent. J'aurai l'orgueil encore de préférer à leurs frivoles
 applaudissements le suffrage de ma conscience et l'estime de tous
 les hommes vertueux et éclairés; appuyé sur elle et sur la vérité,
 j'attendrai le secours tardif du temps, qui doit venger l'humanité
@@ -4533,12 +4528,12 @@ dépendent de la nature du gouvernement, et du résultat des institutions politi
 jours auparavant, le 20 juillet, il s'était écrié: « Si vous ne voulez
 pas sauver le peuple, déclarez-le donc, afin qu'il se sauve lui-même », formule solennelle qu'on ne trouve dans la bouche de
 
-[p. 142] pour çoncerter les mesures à prendre; il était composé
+[p. 142] pour concerter les mesures à prendre; il était composé
 des personnes suivantes: de Vaugeois, Debessé, du
 
 professeur Guillaume (de Caen), du journaliste Simond
 (de Strasbourg), de Gallinot, Kienlin, Layray, Garin, et
-du maire de Metz, Anthoïne. Celui-ci habitait, comme:
+du maire de Metz, Anthoine. Celui-ci habitait, comme:
 Robespierre, chez Duplay, dans la rue Saint-Honoré; (1) NS.
 il avait également combattu la motion de Lasource, aux
 Jacobins, dans la séance du
@@ -4726,7 +4721,7 @@ ou de ceux qui, dans ce temps-là, jouissaient de l'autorité et répondaient se
 tous qui arrivions désintéressés de nos déserts? Pétion et Manuel
 étaient alors les magistrats de Paris. Ils répondaient à quelqu'un,
 — Robespierre, comme on le verra plus loin, — qui leur conseillait
-d'aller aux prisons, qu'ils ne voulaient point risquer leur popuds larité! Celui qui voit égorger sans pitié est plus cruel que celui qui
+d'aller aux prisons, qu'ils ne voulaient point risquer leur popularité! Celui qui voit égorger sans pitié est plus cruel que celui qui
 tue; mais lorsque l'intérêt a fermé le cœur des magistrats du
 peuple, et les a dépravés jusqu'à prétendre conserver leur popularité en ménageant le crime, on doit conclure qu'ils méditaient un
 crime eux-mêmes, qu'ils ont dû conspirer contre la République car

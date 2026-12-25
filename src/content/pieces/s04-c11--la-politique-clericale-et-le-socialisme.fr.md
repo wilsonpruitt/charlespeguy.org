@@ -321,8 +321,7 @@ c'est reproduire sous une autre forme la séparation
 des pouvoirs et la distinction des classes, les deux
 instruments les plus énergiques de la tyrannie gouvernementale et de la subalternisation des travailleurs. Que les prolétaires y songent! Si l'école des
 Mines est autre chose que le travail des mines,
-accompagné des études propres à l'industrie miné-
-Ÿale, l'école n'aura pas pour objet de faire des
+accompagné des études propres à l'industrie minérale, l'école n'aura pas pour objet de faire des
 mineurs, mais des chefs de mineurs, des aristocrates… C'est ainsi que nous voyons les choses se
 passer dans notre régime d'oppression politique et
 d'anarchie industrielle. Nos écoles, quand elles ne
@@ -369,7 +368,7 @@ dans la vertu du surnaturel démocratique, ne vienne
 pas à la traverse; que les ouvriers se maintiennent
 sur leur terrain propre, et ils réaliseront l'unité.
 Or, seule, l'unité prolétarienne nous intéresse; car
-étle ne sera pas, comme l'unité que rêvent les catholiques et les bourgeois, une unité dogmatique, transcendantale, faite par la subordination des producteurs aux non-producteurs, mais elle sera une unité
+elle ne sera pas, comme l'unité que rêvent les catholiques et les bourgeois, une unité dogmatique, transcendantale, faite par la subordination des producteurs aux non-producteurs, mais elle sera une unité
 pratique, réaliste, établissant le libre gouvernement
 des producteurs par les producteurs eux-mêmes. Ce
 n'est pas après tout de réciter tel ou tel catéchisme,
@@ -442,7 +441,7 @@ un enseignement secondaire libres, non. Il ne s'agit
 nullement de faire violence à des croyances; quoi
 qu'on en dise, l'enseignement de l'État est vraiment
 impartial, scientifique, respectueux de toutes les
-convictions. Concevrait-6n une justice à la merci
+convictions. Concevrait-on une justice à la merci
 des opinions et des partis? De même que le Juge
 dit le droit, dans une pleine indépendance, et sans
 acception de personnes, de même le professeur doit
@@ -748,7 +747,7 @@ universitaire pour infuser à la bourgeoisie française,
 nouvelles! Il nous donnera, assure-t-on, des esprits
 libres, affranchis de tout dogme. Cela même est-il
 sûr? Un esprit libre, c'est un esprit qui sait voir le
-réel, qui n'a aucune œæillère, aucune lunette s'interposant entre la réalité et son jugement pour le prédisposer et, partant, le fausser; et l''éducateur idéal
+réel, qui n'a aucune œillère, aucune lunette s'interposant entre la réalité et son jugement pour le prédisposer et, partant, le fausser; et l''éducateur idéal
 est celui qui s'efface le plus derrière son élève, de
 manière à influencer le moins possible son esprit et
 
@@ -813,7 +812,7 @@ déblayé le terrain des ennemis trop encombrants,
 rentrerait dans la coulisse et laisserait la liberté
 s'avancer librement sur la scène. Cette hypothèse
 nous paraît bien peu probable. Ce n'est pas à l'heure
-(1) Problèmes politiques, voir article sur la Liberté de [p. 36] l'enseigneoù les républicains songent à rétablir le serment
+(1) Problèmes politiques, voir article sur la Liberté de [p. 36] où les républicains songent à rétablir le serment
 politique, à surveiller de près tous les fonctionnaires; ce n'est pas à l'heure où le vent politique
 souffle au jacobinisme officiel, où l'on veut créer
 l'unité morale du pays par la récitation unanime
@@ -1237,7 +1236,7 @@ le commencement de la piété et de la... sagesse.
 
 L'Église a été très habile d'ailleurs; elle a multiplié les œuvres sociales, elle essaie de toute façon
 de demeurer une réalité rationnelle et pratique aux
-yeux du peuple. Prétant son appui au capitalisme,
+yeux du peuple. Prêtant son appui au capitalisme,
 elle fonde des mutuelles, des coopératives, des
 syndicats catholiques. Elle a beau faire, cependant;
 déjà épiphénomène, comme dit Sorel, elle ne redeviendra pas une réalité juridique essentielle; elle a
@@ -1362,7 +1361,7 @@ gérant de lŒuvre du Livre pour tous, 8, rue de la
 
 Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement.
 
-A peine ai-je besoin d'avertir que nous n'avons maincommune; écrasés entre la réaction des réactionnaires
+A peine ai-je besoin d'avertir que nous n'avons maintenu ni le nom de cet instituteur, ni le nom de sa commune; écrasés entre la réaction des réactionnaires
 
 et la réaction des radicaux, entre la stupidité des foules
 

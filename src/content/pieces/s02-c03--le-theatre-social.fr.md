@@ -323,7 +323,7 @@ il ne voyait partout que déguisement, hypocrisie,
 la considération attachée à ce qui grandit par n'importe quel moyen, et dans cette sorte de bagarre
 des intérêts aveugles, la petite bourgeoisie routinière, moutonnière, aveugle, s'entretenant de cancans misérables, suivant au hasard ceux qui diffament ou ceux qui imaginent, mais incapable de
 
-[p. 68] discerner la vérité. Et Ibsen cria: partout déguisela liberté aux individus! (Vifs applaudissements)
+[p. 68] discerner la vérité. Et Ibsen cria: partout déguisement, partout hypocrisie, partout mensonge! Rendez la liberté aux individus! (Vifs applaudissements)
 
 Citoyens, vous voyez quelle est la différence du
 

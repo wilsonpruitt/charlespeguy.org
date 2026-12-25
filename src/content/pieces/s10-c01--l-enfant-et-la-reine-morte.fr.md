@@ -195,7 +195,7 @@ de ce métier.
 En outre et particulièrement la mise en
 pages sera faite page par page Sur La copie
 et dessinée page par page sur les épreuves
-en premières par M. Péguy, fondateurgérant des Cahiers de la Quinzaine et secrétaire de la rédaction.
+en premières par M. Péguy, fondateur-gérant des Cahiers de la Quinzaine et secrétaire de la rédaction.
 En outre la lecture typographique et
 textuelle des épreuves sera faite et assurée,
 en outre des imprimeurs, par M. Péguy; par
@@ -214,7 +214,7 @@ nous envoyant leur inscription. Ces exemplaires seront livrés en feuilles colla
 deux couvertures à part, dans un grand
 cartonnage lui-même enveloppé dans un
 emballage protecteur. Cette solution présente, on le sai® wmé avantage considérable
-que la situation resw ainsi entière pour le
+que la situation reste ainsi entière pour le
 relieur. Et il ne faut jamais empêcher quelqu'un de faire monter, s'il en a le bon goût,
 les beaux papiers en onglet comme un
 atlas.
@@ -307,7 +307,7 @@ anglais; l'exemplaire.......... 85 franos
 
 [p. 29] Deuxième papier.— Exemplaires sur alfa;
 Troisième papier. — où commence la
-famille des pélins. — Exemplaires sur vélin
+famille des vélins. — Exemplaires sur vélin
 blanc à la cuve; exemplaire. 120 francs
 Quatrième papier. — Exemplaires sur vélin À
 blanc à la forme; l'exemplaire. 200 francs
@@ -341,8 +341,7 @@ barbarie, et aussi sans (aucun) byzantinisme.
 La fabrication aussi soignée d'un ouvrage
 aussi considérable devant nous demander un
 très long temps et beaucoup de travail, nous
-prions les personnes qui voudront bien s'inscrire pour un {ou plusieurs) exemplaire{s)
-, de vouloir bien envoyer leur inscription dans
+prions les personnes qui voudront bien s'inscrire pour un {ou plusieurs) exemplaire(s) de vouloir bien envoyer leur inscription dans
 le plus bref délai à M. André Bourgeois,;
 administrateur des cahiers, 8, rue de la
 Sorbonne, rez-de-chaussée, Paris, cinquième
@@ -403,21 +402,19 @@ Pierre Mille. — De Thessalie en Crète, — impressions de campagne Avril-Mai 
 1898; En Thessalie; de Nisch à Pharsale; de Pharsale
 à Domokos; le soldat turc; En Grèce et en Crète: à
 Athènes; l'Hétairie ethnique; en Crète; les événements;
-les insurgés; les insurgés et les puissances............
-Prerre Mizce. — Au Congo belge, — avec des notes
+les insurgés; les insurgés et les puissances........
+trois francs cinquante Pierre Mille. — Au Congo belge, — avec des notes
 et des documents récents relatifs au Congo français;
 Armand Colin et Ci° éditeurs, 1899; caractéristiques du
 Congo Belge; le bas fleuve; de Matadi au Stanley-
 Pool; le chemin de fer; le système d'exploitation; l'État
 et son souverain; le Congo français; les sociétés dans
-les deux Congos; les points faibles du Congo léopoldien trois francs cinquante [p. 43] léopolen vente à la librairie des cahiers
+les deux Congos; les points faibles du Congo léopoldien trois francs cinquante [p. 43] en vente à la librairie des cahiers
 
 Pierre Mille, — Sur La Vaste Terre; — Calmann-
 Lévy éditeurs, 1906; — Ramary et Kétaka; Barnavaux,
 général: Ruy Blas; Barnavaux, homme d'État; la précaution inutile; Kidi; le dieu; la vengeance de madame
-Murray; les Chinois; l'aveugle 552 CES
-
-… Perre Mise. — Barnavaux et quelques femmes;
+Murray; les Chinois; l'aveugle ........ trois francs cinquante Pierre Mille. — Barnavaux et quelques femmes;
 
 — Calmann-Lévy éditeurs, 1908; — Marie-faite-en-fer ;
 
@@ -588,7 +585,7 @@ est toujours si grave, si ferme, si royal! On lui apporta
 donc une grande chaise et il signa: Pierre Mouvenot,
 en longues lettres penchées.
 Des gens du peuple endimanchés, des boutiquiers,
-de belles curieuses endeuillées montaientetdescendaient
+de belles curieuses endeuillées montaient et descendaient
 un grand escalier aux dalles de marbre; et, tout le
 long des parois, des cuirasses, des épées, des gantelets,
 brillaient doucement dans l'air assoupi. Cela me fit
@@ -602,8 +599,7 @@ tapissiers, nous entrâmes enfin dans la chapelle ardente.
 Les murs et le parquet étaient tendus de noir. Des
 crêpes noirs tombaient sur les lustres et les cheminées,
 les rideaux étaient baissés; et, à la lueur de hauts candélabres aux bras multiples, on apercevait sur un socle
-de velours noir argenté une figure blanche, surhumaïne- à
-ment, inhumainement blanche, qui n'avait plus de
+de velours noir argenté une figure blanche, surhumainement, inhumainement blanche, qui n'avait plus de
 regard. Une foule mêlée, respectueuse extérieurement,
 profondément indifférente au fond du cœur, passait,
 passait et s'écoulait. Et moi, je me sentis venir une
@@ -738,7 +734,7 @@ qu'elle avait vingt chevaux (le plus curieux, c'est qu'on
 ne voit pas ces chevaux: je suppose qu'ils sont dessous).
 Je n'avais plus l'habitude du grand air, et la voiture me
 secoua tellement que je n'avais pas repris mon sangfroid, et me sentais au contraire tout trépidant, quand
-nous arrivâmes chez M. Mac Cormick. LA
+nous arrivâmes chez M. Mac Cormick.
 Ce gentleman est d'ailleurs assez bien élevé; il m'accueillit avec de grandes démonstrations de plaisir et de
 déférence. Mais retrouvant toute ma franchise de
 marin, je lui dis très rudement que si c'était pour À à
@@ -846,7 +842,7 @@ m'appartiens pas!
 
 [p. 63] journal d'un condamné à mort
 On vient encore une fois de
-prendre un saule pleureur aux pésur la tombe d'Alfred de Musset.
+prendre un saule pleureur aux pépinières d'Auteuil pour le replanter sur la tombe d'Alfred de Musset.
 Le sol du Père-Lachaise ne convient pas à ce végétal, qui dépérit
 rapidement et ne tarde pas à expirer
 sur la sépulture du poète.
@@ -868,7 +864,7 @@ mais notre santé est loin d'en souffrir. Car nos plus
 lointains ancêtres habitaient au bord des fleuves: l'Euphrate a reflété la douleur un peu affectée de nos ANNE
 
 [p. 64] attitudes. Nous avons eu, dès les époques les plus
-reculées, des relations sémites, et si l'on découvrait un. #4
+reculées, des relations sémites, et si l'on découvrait un
 jour que nous accompagnâmes l'une des dix tribus
 emmenées par Nabuchodonosor en esclavage, il ne
 faudrait pas s'en étonner: Nabuchodonosor, on le sait,
@@ -1065,7 +1061,7 @@ par un médaillon qui figurait, aux trois couleurs, le
 portrait du fabricant: un homme chauve, avec une
 grande barbe. Puis il s'éloigna, étonné de mon mépris.
 J'entendis, à côté de moi, une voix qui disait:
-— Le Tribulat Bonhommet de Villiers de l'Isle-Adam 1}
+— Le Tribulat Bonhommet de Villiers de l'Isle-Adam
 ne s'était pas trompé. Bientôt nous remplirons le ciel
 d'annonces, avec des projecteurs lumineux. Car le ciel
 est vide, le ciel est vide! C'est le congrès de la libre
@@ -1142,7 +1138,7 @@ jardin, il y a des fleurs.
 la publicité. Si vous voule
 
 [p. 74] les jardins de la Veuve
-) - la Roquette étant démolie, décou5 vert dans Paris une autre place
+) - la Roquette étant démolie, découvert dans Paris une autre place
 publique, sur laquelle désormais
 les journaux, 1900 à
 ù.… 1 est certain qu'on ne peut pas guillotiner les
@@ -1254,7 +1250,7 @@ devrait —
 Mais enfin, continuai-je, vous n'avez pas été ofliciellement prévenus?
 
 [p. 78] — Officieusement, me répondit M. Pingard avec discrétion, officieusement peut-être avons-nous été pres-! à
-sentis. Maïs nous ne sorymes pas les seuls. Ignorez-vous
+sentis. Maïs nous ne sommes pas les seuls. Ignorez-vous
 que tout près de nous, de l'autre côté de la Seine...
 — N'ajoutez rien, fis-je, j'ai compris: vous faites « aïilusion au square de la cour du Louvre! J'aurais dûy « penser plus tôt. Ne vous formalisez pas si je vous quitte
 un peu brusquement: je cours où le devoir m'appelle.
@@ -1272,7 +1268,7 @@ tacheté. Osons dire le mot: il était pie! Cette particularité, assez fréquen
 très rare chez l'homme. Je ne pus réprimer l'expression
 de mon étonnement.
 — Monsieur le marquis, lui dis-je, est-ce bien vous?
-— C'est moi-même, répliqua-t-il: Marie-Paul-Josephk Roch-Yves-Gilbert de Motier de La Fayette. Et durant
+— C'est moi-même, répliqua-t-il: Marie-Paul-Joseph-Roch-Yves-Gilbert de Motier de La Fayette. Et durant
 ma vie, j'étais aussi blanc que quiconque. Par malheur:
 les Américains, qui sont des gens riches, ont tenu à
 donner à la République française ma statue en plâtre
@@ -1388,8 +1384,7 @@ avec dignité, que vous calomniez les établissements de
 
 l'État! Et il se leva, pour me montrer que l'audience était
 terminée.
-J'obtins ensuite, et toujours par des procédés télépa-;
-thiques, une entrevue de M. Henri Lavedan. Je me
+J'obtins ensuite, et toujours par des procédés télépathiques, une entrevue de M. Henri Lavedan. Je me
 reprochais d'avoir manqué de méthode avec M. Gréard.
 J'eusse dû borner mon enquête à la question des
 vaches. C'est ce que je fis avec le brillant dramaturge,
@@ -1420,7 +1415,7 @@ même. Et le chien de M. Bergeret vint vers moi en À
 
 — Ne vous offusquez point, me dit l'ancien professeur, de ces démonstrations. Cette petite bête innocente;
 agit seulement d'instinct comme ses ancêtres, autour
-des huttes silvestros qu'habitèrent les premiers hommes,
+des huttes silvestres qu'habitèrent les premiers hommes,
 
 avaient coutume de faire quand approchaient des
 étrangers, c'est-à-dire des ennemis. Ils payaient volontairement de la sorte l'hospitalité qu'on leur donnait.
@@ -1628,8 +1623,7 @@ encore beaucoup de. bouillie pour les chats.
 
 [p. 92] entre quatre grands personnages
 Quatre événements en une seae: maine: Un homme politique a
-essayé d'escroquer la Grande Ghar-
-. treuse; un canard « au sang » à
+essayé d'escroquer la Grande Chartreuse; un canard « au sang » à
 empoisonné douze convives; on
 veut dénoncer le Concordat; et
 une locomotive a éclaté.
@@ -1762,7 +1756,7 @@ Puis il prononça:
 |. — Ce qui m'arrive est excessivement gai!
 Jamais je n'ai pu m'habituer aux bêtises qu'on est
 forcé d'entendre, quand on exerce comme moi, sans
-tenthousiasme et pour gagner péniblement sa vie, le
+enthousiasme et pour gagner péniblement sa vie, le
 métier de reporter. On a fait battre, à Saint-Sébastien,
 un taureau contre un tigre: dans une cage, comme si
 les cages existaient dans la nature! Le tigre a eu tout
@@ -1793,7 +1787,7 @@ mangent des hommes, et même des buffles. J'en suis
 Ney sûr: j'ai vu des images où des tigres mangeaient des
 — Pendant le jour? fit le taureau, plein d'une impertinente ironie.
 Je ne comprenais pas le sens de cette question. Le
-taureau daigna s'expliquer. — Sites congénères, continua:t-il, et ce sont leshommes
+taureau daigna s'expliquer. — Sites congénères, continua-t-il, et ce sont les hommes
 que je veux dire, avaient la plus petite notion des lois
 de l'histoire naturelle, ils sauraient que les tigres ne
 chassent pas plus les buffles, pendant le jour, que les
@@ -2015,7 +2009,7 @@ qui séquestraient leurs filles depuis cinquante ans,
 mirent en liberté leurs victimes, et celles-ci, dans un
 élan de reconnaissance, vinrent se jeter aux genoux de
 la femme éloquente et sensible à qui elles devaient leur
-liberté. La garnison de Compiègne dut être mobiïlisée,
+liberté. La garnison de Compiègne dut être mobilisée,
 le peuple parlant d'aller ouvrir les portes de la maison
 centrale. Mais le maire fit respecter fort adroitement le
 violon de la commune en déclarant que celui-ci avait
@@ -2070,7 +2064,7 @@ Et qui jamais ne parle aux ombres qu'il conduit.
 « que le douanier doit passer la seconde partie de sa
 « vie avec les vivants. Cela est incontestable, puisque
 « c'est en général contre les vivants qu'il exerce son
-« métier. Je dis en général seulement, car de sages dispe « positions permettent en France de percevoir à la fron-
+« métier. Je dis en général seulement, car de sages dis- « positions permettent en France de percevoir à la fron-
 « tière, et à la porte des grandes villes, un droit sur le
 « bétail abattu comme sur le bétail sur pied, toutefois!
 « un peu moins fort; et d'autre part la législation de!
@@ -2122,7 +2116,7 @@ les considérations suivantes:
 « « point à un autre le concours des forts de la Halle.
 « Au point de vue de l'histoire naturelle, les oiseaux
 « se divisent en deux grandes classes: celle des oiseaux
-« morts et celle des oiseaux vivanis.
+« morts et celle des oiseaux vivants.
 « Les oiseaux morts sont le perdreau, la caille, le
 « faisan, le tétras, le canard sauvage, différentes espèces
 « de sarcelles, l'alouette. Tout nous porte à croire que
@@ -2219,11 +2213,11 @@ qui confirme d'ailleurs l'opinion que les oiseaux morts.
 
 « graphe et du gramophone, instruments infiniment)
 
-[p. 113] techomnés. Cependant il était plus portatif.
+[p. 113] « plus perfectionnés. Cependant il était plus portatif.
 « L'autre est le serin. On le peint ordinairement en
 
 « jaune ou en vert et on lui met un sifflet dans le ventre
-« pour amuser les demoiselles qui travaillent à leur fe-
+« pour amuser les demoiselles qui travaillent à leur fenêtre.
 « Enfin on donne également le nom d'oiseaux, par
 
 « une extension du terme qui prouve la pauvreté de la
@@ -2391,8 +2385,7 @@ deux fois, trois fois pas le droit de venir m'ennuyer!;
 Une fois, parce que je ne suis pas costumé en lord
 
 [p. 119] Byron, mais en garde national: que lord Byron reçoive
-des fantômes, c'est tout naturel; mais pour un g&fde
-. national, c'est contraire aux usages, à la couleur locale
+des fantômes, c'est tout naturel; mais pour un garde national, c'est contraire aux usages, à la couleur locale
 et au sens commun. Deux fois, parce qu'il est trop tard:
 le coq va chanter, et si vous vous faites pincer dans les
 rues après qu'il aura chanté, il vous arrivera les plus
@@ -2441,7 +2434,7 @@ un état de déplorable infériorité. Mais vous avez, précisément, le bulleti
 et on va aux urnes pour nous. C'est défendu par les
 lois, mais on le fait tout même, et comme l'entreprise est risquée, elle n'est tentée que par des citoyens
 hardis, appartenant aux partis violents, et de connivence
-avèc les scrutateurs. Vous n'imaginez pas combien ces
+avec les scrutateurs. Vous n'imaginez pas combien ces
 errements sont pénibles pour notre corporation: nos
 prétendus mandataires n'ont cure des opinions que
 nous avons le plus énergiquement exprimées de notre
@@ -2499,15 +2492,14 @@ disparut.
 
 [p. 123] Un accident assez grave vient
 d'avoir lieu au théâtre des Variétés.
-lienne d'Alençon ont été blessés.
+Lassouche et mademoiselle Émilienne d'Alençon ont été blessés.
 : — On croit que l'affaire Dreyfus
 va recommencer...
 — Le Venezuela a déclaré la
 guerre à la Colombie... Nouvelles toutes publiées le même
 soir par les journaux, 1901.
 Hier ou avant-hier, comme Juan-Henriquez Alvaro,
-général colombien, accompagné d'un nombreux état- june
-major et précédé d'une belle troupe de sept à huit cents
+général colombien, accompagné d'un nombreux état-major et précédé d'une belle troupe de sept à huit cents
 cavaliers, longeait une plantation de cannes à sucre,
 dans la vallée d'un afffuent de la Magdalena, des coups
 de fusil ridiculement nombreux éclatèrent pour ainsi
@@ -2519,8 +2511,7 @@ feuillues comme des tiges de maïs, offre un abri commode aux personnes malveill
 perdre leur poudre en tirant de trop loin. On devrait
 toujours faire fouiller ces plantations par des éclaireurs.
 
-[p. 124] C'est à quoi pensa, un peu tard, le général -Henriquez
-ù Alvaro: il avait déjà une douzaine d'hommes par
+[p. 124] C'est à quoi pensa, un peu tard, le général J.-Henriquez Alvaro: il avait déjà une douzaine d'hommes par
 terre.
 Presque dans le même temps, une voix le somma de
 se rendre. Le général, homme expérimenté et plein de
@@ -2642,7 +2633,7 @@ qu'elle a appelé.:.
 Fray Maldonaldo songea qu'il pouvait citer saint
 Augustin, puisque, étant Polonais, Ostrapolski devait savoir le latin
 — Nondum amabas, sed amare amabas, et amans
-— Oui, dit le révolutionnaire. Et maintenant, lugeté
+— Oui, dit le révolutionnaire. Et maintenant, lugete
 veneres. Si je me suicidais en son honneur? Il me paraît
 nécessaire qu'il se passe, en Colombie, quelque chose
 se rapportant à cet événement parisien..
@@ -2705,7 +2696,7 @@ Une automobile s'arrêta en soufflant. Il en descendit;
 des hommes très sérieux, vêtus de noir. Puis des fiacres
 arrivèrent, en retard sur l'automobile, et dégorgèrent
 d'autres hommes graves. On les entendit causer avec
-les gardiens de cette geôle de bêtes innocentes, et ceuxouvrirent les cages des trois chiens, comme au hasard.
+les gardiens de cette geôle de bêtes innocentes, et ceux-ci ouvrirent les cages des trois chiens, comme au hasard.
 « Prenez ceux-là », dirent-ils. Lizzie sortit par grands
 bonds légers, encensa l'air de sa tête brillante et de ses
 longues oreilles, puis alla frotter son échine amoureuse
@@ -2818,7 +2809,7 @@ fait est public M. Jondeau est
 l'objet de toutes les curiosités
 féminines.
 les journaux, 1904
-M. Paulin Costepierre, de l'Académie des inscriptions Nes
+M. Paulin Costepierre, de l'Académie des inscriptions
 et belles-lettres, professeur au Collège de France, était
 un homme simple et bon. Le matin du 1° janvier, passant devant la loge de son concierge, il en ouvrit discrètement la porte et déposa un louis d'or tout neuf sue
 petite crédence qui se trouvait, juste à portée de sa
@@ -2925,7 +2916,7 @@ L'une était grande et mince, avec des yeux chauds;
 l'autre blonde, très jeune: un duvet lumineux dorait sa
 peau tendre. À sa grande terreur elles entrèrent dans
 la loge; la plus grande s'inclina au-dessus de sa tête,
-tandis que la belle blonde se plaçait devant lui. Et lan
+tandis que la belle blonde se plaçait devant lui. Et la
 première dit en riant:
 — Bonjour, monsieur le nouveau concierge!
 à L'autre ne lui dit rien du tout, mais le regarda fort
@@ -2963,7 +2954,7 @@ pour un homme de cinquante-trois ans.
 
 [p. 140] Cette situation, pleine d'angoisses et de délices, prit
 12088 0 per l'arrivée des pompiers. Le et
-les accompagnait. M. Paulin Costepierre FRE tro
+les accompagnait. M. Paulin Costepierre était trop
 complètement hors de lui-même pour ne pas lui faire
 connaître, en quelques phrases hachées, les singuliers
 événements qui venaient de se passer. Il ajouta:
@@ -2976,7 +2967,7 @@ TER Cest pourquoi, à mon grand regret, j'ai envoye MA
 
 [p. 141] la vérité sur l'Agrach et l'Agrachien
 La police a arrêté, aux environs; de
-du Mont-Valérien, un étrange vagahond qui parle une langue que
+du Mont-Valérien, un étrange vagabond qui parle une langue que
 nul ne connait, et à laquelle il
 donne le nom d'agrach. Aucun
 des philologues qui jusqu'à présent l'ont interrogé n'a pu comprendre ce langage.
@@ -3019,7 +3010,7 @@ rassurés par l'avantage du nombre, les braves servis
 : teurs de la loi se décidèrent à l'arrêter. Le mystérieux
 rôdeur n'opposa aucune résistance, et demeura muet
 Il ne fut trouvé nanti d'aucune somme d'argent.
-Ce fut cette particularité, téléphonée sans tarder aum
+Ce fut cette particularité, téléphonée sans tarder au
 parquet, qui attira sur lui les premiers soupçons et fit
 présumer que son cas était grave. Le procureur général
 répondit que s'il pouvait prouver qu'il avait des dettes
@@ -3033,7 +3024,7 @@ conduit devant un juge d'instruction. Il n'avait pas À
 encore ouvert la bouche. Le magistrat, conformément
 à la loi, ainsi qu'aux usages de la bonne société, lui
 demanda correctement à qui il avait l'honneur de s'adresser. Ce fut à cet instant qu'on s'aperçut que le prisonnier parlait un langage étrange.
-— Laurèsjimuche Lanjebi! s'écria-til. Livevo la « as
+— Laurèsjimuche Lanjebi! s'écria-t-il. Livevo la « as
 Ces paroles causèrent une certaine surprise au juge
 d'instruction; mais il sut la dissimuler adroitement sous
 l'appareil de la gravité judiciaire!
@@ -3056,9 +3047,9 @@ années, une savante étude. Mais il est ici mélé de quelques mots
 empruntés à l'ancien argot de la Cour des Miracles. À
 
 [p. 144] Le prisonnier fit un geste d'horreur et protesta
-— Les laventurmuches colonialduco alteqbi et Iyni « 5 quemençudi rouvertuches, lournironfez une liversiondem
+— Les laventurmuches colonialduco alteqbi et lyniquemençudi rouvertuches, lournironfez une liversiondem
 
-Jabomaicheux lationalèsmuche. Loufoc! (1) 2)
+au loblemèdupro losialem et un létextepruche à un labomaicheux lationalèsmuche. Loufoc! (1) 2)
 pie — Décidément, fit le juge, je crois que c'ést de
 l'esquimau. Qui diable peut parler cette langue en
 Europe ? —
@@ -3093,7 +3084,7 @@ soir, et principalement pour le Temps. à
 
 prétexte à un nationalisme tapageur.
 
-(2) Le général républicain, qui a disputé aux menées de law
+(2) Le général républicain, qui a disputé aux menées de la
 réaction l'âme de l'armée, représente pour moi le véritable amour,
 de la patrie.
 
@@ -3101,7 +3092,7 @@ de la patrie.
 l'indignation du prévenu. Ce fut avec un accent de
 fureur qu'il s'écria: Eux
 — Le Boitard listilleduche lonsem soirne leninvdure
-lontrecuche la lendeurdusple de la lévolutionrem locia-
+lontrecuche la lendeurdusple de la lévolutionrem locialodusem. (1)
 Telles furent les seules explications qu'on put obtenir
 de lui. La justice, après mûr examen, apprécia qu'elles
 n'étaient pas suffisantes. C'est alors, on s'en souvient,
@@ -3118,7 +3109,7 @@ et dolichocéphale, qui réside quelque part dans le Caucase, répondit l'anthro
 affirment qu'elle est issue des nombreux enfants qu'au
 rait eus le comte de Gobineau, à l'époque où il traversa
 ce massif montagneux pour se rendre en Perse. Mais
-d'autres Ini attribuent une origine beaucoup plus
+d'autres lui attribuent une origine beaucoup plus
 ancienne.
 À la fin, le greffier dit timidement: De
 — Monsieur le juge d'instruction... si c'était du grec?
@@ -3127,7 +3118,7 @@ Personne ne le sait plus.
 
 [p. 146] tot fous m'épouvantez! ige. Qui en eflet sait
 LA — Le concierge de l'École normale, peut-être, suggéra le greffier. On manda ce fonctionnaire. Il accourut.
-Het 14 prisonnier, il fit un geste de surprise; mais se contenant
+A la vue du prisonnier, il fit un geste de surprise; mais se contenant
 par un effort de volonté, il se pencha vers le juge d'instruction et lui dit à voix basse: - LEE
 Les — Pourquoi avez-vous arrêté M. Jaurès?
 Il ne nous reste plus qu'à expliquer la cause de ce
@@ -3179,8 +3170,8 @@ de présenter aux coups toutes les parties de leur corps.
 L'esprit slave — sa littérature même le prouve —est
 singulièrement réaliste. Il tient compte des faits, ne se
 meut pas longtemps dans les abstractions. En cela, ces.
-gens de l'Est, jadis vaincus par les Japonais, sontbeau-"
-coup plus près qu'on ne pense des Japonais et des
+gens de l'Est, jadis vaincus par les Japonais, sont
+beaucoup plus près qu'on ne pense des Japonais et des
 Chinois: le Syndicat industriel des entreprises dem
 destruction avait prévu qu'on aurait besoin de ses
 services ; vices; il savait bien que la construction, à peine sortie
@@ -3228,7 +3219,7 @@ sur lui. Enfin, son sujet était dramatique. Il permettait
 les gestes, il engendrait les images. Celles-ci, à l'appel
 du rythme pour ainsi dire préétabli de ses périodes,
 venaient s'assembler en troupes ordonnées, en théories
-graves, en processions religieuses. IL fut antiquerment
+graves, en processions religieuses. IL fut antiquement
 beau. On croyait entendre, derrière lui, vibrer l'accent
 des flûtes et des lyres, comme aux tribunes rostrales de
 la Rome républicaine, voici deux mille et cent années.
@@ -3275,8 +3266,8 @@ rapporté.
 les journaux, novembre 1905
 C'est samedi dernier, et non pas dimanche, on s'en. souvient, que selon les premiers arrangements pris
 devait arriver, dans sa bonne et féale ville de Paris,
-M. Paul Déroulède. L'Ætincelle, notre meilleur confrère
-nationaliste, décida naturellement de lui dépêcher, à lan
+M. Paul Déroulède. L'Étincelle, notre meilleur confrère
+nationaliste, décida naturellement de lui dépêcher, à la
 gare même, un de ses reporters, M. Léger, chargé de
 lui arracher quelques mots, avant même qu'il descendit
 la dernière marche de son compartiment,
@@ -3494,7 +3485,7 @@ carrière. Un lot de pins maritimes, avec tous les tamaris
 qu'il faudra, doit être aménagé par M. Montenard.
 M. Didier-Pouget dirigera la plantation des bruyères.
 Notons également — comment pourrions-nous l'oublier!
-— une réduction élégante et précise du lac de Nemi à
+— une réduction élégante et précise du lac de Nemi
 qu'illustrèrent déjà les brosses de l'immortel Corot.
 
 [p. 160] Des négociations viennent d'être engagées à ce sujet:
@@ -3551,7 +3542,7 @@ contrefacteurs, poursuivis comme tels et condamnés; a.
 Triomphe de la Démocratie ou la Distribution des
 récompenses ou des Cardinaux jouant à la main chaude.
 D'ailleurs la police, les gendarmes et les gardes champêtres seront chargés de les arrêter et de les conduire
-au violon s'ils sont jamais rencontrés, dans un champ #1
+au violon s'ils sont jamais rencontrés, dans un champ
 ou au coin d'un bois, se livrant à leur coupable industrie.
 
 [p. 162] le nouveau livre de la Jungle
@@ -3561,8 +3552,7 @@ près d'Étampes, a disparu depuis
 quinze jours. On pense qu'il à été
 assassiné, mais le cadavre reste à
 introuvable. Le Matin a lancé
-travers la campagne, entre Cha
-tenay et Étampes, un dompteur
+travers la campagne, entre Chatenay et Étampes, un dompteur
 qui tient une hyène en laisse. On
 compte sur le flair de cet animal « pour retrouver le cadavre.
 les journaux, 1906 &.
@@ -3675,23 +3665,22 @@ sans insister davantage, est rentré dans la cour de
 l'hôtel du Grand-Monarque, où il s'est mis à se repaître
 tranquillement de son butin. » à
 « Seconde alerte: un des condors, après avoir tracé
-de larges cercles dans les hautes régions de l'atmosphère, a foncé subitement vers un objet que nous ne: sr)
+de larges cercles dans les hautes régions de l'atmosphère, a foncé subitement vers un objet que nous ne
 pouvions apercevoir parce qu'il se trouvait dans un
 jardin privé, clos de murailles. Bondir par-dessus ces
 murailles n'a été qu'un jeu pour moi et mes confrères.
-Nous ne pûmes alors que constater une méprise regret- DOME:
-table; le condor venait d'enlever le chien du sous-préfet.
+Nous ne pûmes alors que constater une méprise regrettable; le condor venait d'enlever le chien du sous-préfet.
 « On annonce l'arrivée de madame de Thèbes, de
-vingt-sept fakirs hindous, de quarante-troïis hodjas:
+vingt-sept fakirs hindous, de quarante-trois hodjas
 
 [p. 166] turcs, de la confrérie des Aïssaouas, au grand complet,
-d'un mage esquimau, et de Papus.; 2 ne.
+d'un mage esquimau, et de Papus.
 « Le boa du sorcier dahoméen a déjà découvert une
 foule de choses: dix-neuf poules, plusieurs dindons,
 oies et canards, quelques lapins. Il gonfle à vue d'œil. »
 « Horrible malheur: le professeur Pickmann a été
 entièrement dévoré par l'hyène. »
-Ici s'arrêtent les dépêches de notre correspondant. Lam
+Ici s'arrêtent les dépêches de notre correspondant. La
 dernière nous inspira quelques doutes. L'hyène, animal
 plus lâche que féroce, a passé jusqu'à ce jour pour ne
 s'attaquer jamais à une proie vivante. Nous avons donc"
@@ -3701,9 +3690,8 @@ a répondu: « Un tel événement est par malheur
 variété striata, la plus commune, est en effet relativement inoffensive. Mais celle dont vous nous parlez
 appartient évidemment à la variété crocuta, qui a
 conservé les habitudes et les traditions de son terrible
-ancêtre des cavernes, et que le savant Schweïinfurth a
-retrouvée dans son voyage de 1868 chez les Mombout-…
-tous. Cet animal est assez rare. Nous serions heureux
+ancêtre des cavernes, et que le savant Schweinfurth a
+retrouvée dans son voyage de 1868 chez les Mombouttous. Cet animal est assez rare. Nous serions heureux
 d'avoir son squelette et sa peau. »
 Actuellement, du reste, la nouvelle est officiellement
 confirmée: le professeur Pickmann est mort victime de.
@@ -3723,7 +3711,7 @@ qu'on ne saurait, sans inconvénient pour la dignité de
 la magistrature, et en particulier pour celle des juges
 d'instruction, charger du soin des enquêtes judiciaires
 des animaux plus ou moins sauvages, non assermentés,
-et qui n'ont aucune teinture appréciable de droit cri- #3
+et qui n'ont aucune teinture appréciable de droit criminel. »
 
 [p. 168] l'Empereur
 M. Jacques Lebaudy vient de se
@@ -3760,7 +3748,7 @@ du Touût, alors que M. Jacques Lebaudy est empereur
 du Sahara? Le Touât est à moi, puisque je vous le dis.
 Et vous voyez que mes conquêtes ont été rapides:
 depuis hier j'ai annexé à cet empire le Baghirmi,
-l'Adrar, et d'autres pays dont j'ai déjà oublié les roms. Een.
+l'Adrar, et d'autres pays dont j'ai déjà oublié les noms.
 Mais ils existent, soyez-en sûr, ils sont sur la carte. Et; Ta à
 cela les distingue du château de Marcotte.
 — Vous n'aviez pas parlé d'abord de l'Adrar, observâmes-nous timidement.
@@ -3855,10 +3843,9 @@ assuré de leur fidélité au régime.
 FRE MAS ARTICLE 7. — La capitale de notre Empire portera le
 nom sacré de Néphélococcygie. Les séances d'été de la
 Cour de La Haye auront lieu dans ses murs.
-ARTICLE 8. — La guerre est déclarée par nous, empeTASER 25 DRE
-reur du Touût, à Jacques Lebaudy, empereur du Sahara.
+ARTICLE 8. — La guerre est déclarée par nous, empereur du Touût, à Jacques Lebaudy, empereur du Sahara.
 Sept hommes seront mobilisés.
-Fait en notre Palais-Palace-Konak-Sérai de Néphélococcygie, Le 20 Dante 119 du calendrier positiviste. Late
+Fait en notre Palais-Palace-Konak-Séraï de Néphélococcygie, Le 20 Dante 119 du calendrier positiviste. Late
 
 [p. 173] Nous allons les rendre fous ROME
 : Le roi Sisowath, successeur de RÈRE
@@ -3867,8 +3854,7 @@ L'histoire que je vais vous raconter se passe avant,
 pendant et après. Entendez qu'il y en a une partie qui
 est arrivée, une partie qui est en train d'arriver, et une
 autre qui arrivera. Croyez-le puisque je vous le dis;
-c'est le plus sûr. De
-.__ Il y avait une fois un roi et plusieurs reines. Le roi
+c'est le plus sûr. Il y avait une fois un roi et plusieurs reines. Le roi
 s'appelait Sisowath. Les reines, je ne sais pas, et il n'en
 sera plus question. Et Sisowath s'appelait aussi Brah
 Pad, « les pieds sacrés Paramanatha, « le suprême
@@ -3884,7 +3870,7 @@ très pauvre homme. ARE TRES
 
 [p. 174] Les mantri, qui sont les ministres, les amrat, qui sont
 
-les conseillers, les eriddha, qui sont les anciens, avaient.
+les conseillers, les vriddha, qui sont les anciens, avaient.
 dit à son prédécesseur: O toi qui es élevé parmi les
 hommes, et qui pour cette cause t'appelles Norodôm!
 Encore un peu de temps, et tu ne seras plus rien du
@@ -3935,12 +3921,11 @@ lorsque je rencontrais, dans les rues de Pnom-Penh, un
 ferblantier européen, pour détourner les yeux, et affecter de ne l'avoir pas vu. Mais quand je serai en France,!
 où je suppose qu'il y a beaucoup plus de ferblantiers,
 pourrai-je continuer à les ignorer?
-— Sire, répondit le blanc-qui-savait, cela s'arran-
+— Sire, répondit le blanc-qui-savait, cela s'arrangera.
 — D'ailleurs, je vous avoue, continua le roi Sisowath, que c'est là le moindre de mes soucis. Tout va bien,
 poiu-vu que je vive. Mais j'ai justement là-dessus quelques inquiétudes. On m'a juré, quand j'ai quitté mon
 royaume, que M. Fallières ne me faisait pas venir pour
-n'étrangler. Je veux bien le croire. Mais la chaîne à À
-Jaquelle on m'attachera sera-t-elle bien lourde?:
+n'étrangler. Je veux bien le croire. Mais la chaîne à laquelle on m'attachera sera-t-elle bien lourde?:
 À Le blanc-qui-savait affirma qu'il ne saisissait pas la
 Portée de cette question. En quoi il altérait la vérité.
 — Quand mon prédécesseur le roi Norodôm, continua
@@ -4004,8 +3989,8 @@ paraissaient en raffoler. Un Annamite avait passé son
 petit doigt dans celui d'une demoiselle, et celle-ci se
 laissait mener au hasard, comme une chatte affamée
 suit le boucher dans la rue. Un Arabe en serrait une
-autre dans les plis de son burnous sale, et il disait: RAT
-. Taïba! » d'un air concupiscent. Enfin, Mahmadou
+autre dans les plis de son burnous sale, et il disait:
+« Taïba! » d'un air concupiscent. Enfin, Mahmadou
 13ir Ali, portefaix de Ségou, et il y a six mois esclave, promenait fièrement un harem de trois femmes blanches, qui était bien à lui, et qu'il n'avait point payé.
 Le soir, on conduisit le roi Sisowath au théâtre, pour
 
@@ -4024,11 +4009,11 @@ une humilité pleine de mépris, en scandant chaque partie
 
 des mots, comme font ces peuples dont la propre langue
 
-est monosyllabique:.
+est monosyllabique:
 
-—Ïls-nous-pren-nent-pour-des-prin-ces.- Ces-gens-sont:
+— Ils-nous-pren-nent-pour-des-prin-ces.-
 
-très-i-gno-rants!;
+Ces-gens-sont-très-i-gno-rants!
 
 Mais le roi Sisowath prenait goût aux honneurs.
 
@@ -4079,7 +4064,7 @@ C. — un abonnement à la dixième série;
 D. — une inscription pour un exemplaire du
 Polyeucte.
 
-Ces quatre éléments sont également indisbensables et nulle collection ne peut, dans le
+Ces quatre éléments sont également indispensables et nulle collection ne peut, dans le
 commerce de la librairie, être tenue pour!
 zomplète si elle manque, en tout ou en partie,
 le l'un quelconque de ces quatre éléments.
@@ -4091,12 +4076,12 @@ B. — nos neuf premières séries sont énumérées
 à la fin du premier cahier de la présente série;
 
 C. — les conditions de l'abonnement à la
-ixième série, qui commence avec le présent
+dixième série, qui commence avec le présent
 ahier, sont énoncées ci-après;
 
 D. — les conditions de l'inscription pour un
-f“emplaire du Polyeucte ont été énoncées en
-Vte de ce cahier.
+exemplaire du Polyeucte ont été énoncées en
+tête de ce cahier.
 
 Sous Le nom d'éditions antérieures, ou, plus complètement, d'éditions des cahiers antérieures à la fondation
 
@@ -4122,8 +4107,8 @@ lo Pierre Baudouin. — Marcel, — premier dialogue de
 JÉRÔME ETJEAN THarAuD.—le Coltineur débile, 2 »
 Jérôme ET Jean Tharaud. — le Coltineur débile. 2 »
 Jérôme et Jean Tharaud. — la Lumière i »
-Romain ROLLAND. — Aërt, — trois actes......
-RomaIN RozLanp. — le Triomphe de la Raison,
+Romain ROLLAND. — Aërt, — trois actes........
+prix actuel 7 » Romain Rolland. — le Triomphe de la Raison,
 Romain Rolland. — les Loups, — trois actes ÉPUISÉ
 JEAN JauRËS. — Action Socialiste. — le Socialisme
 et l'Enseignement; le Socialisme et les Peuples.
@@ -4132,7 +4117,7 @@ Pour tous renseignements les plus complets sur ces
 
 Dans les douze cahiers de leur première série, année
 scolaire 1900, nos cahiers ont publié:
-— Charles Péguy. — Lettre du Provincial; Réponse au Provincial; le « Triomphe de la Répulique ». — L'affaire Liebknecht. — Avant la première quinzaine prix actuel lo »
+— Charles Péguy. — Lettre du Provincial; Réponse au Provincial; le « Triomphe de la République ». — L'affaire Liebknecht. — Avant la première quinzaine prix actuel lo »
 1-2. — Du second Provincial. — Réponse provisoire.
 — La ne un du congrès socialiste national. —
 Travail des enfants. — Quinzaine....... prix actuel 12 »
@@ -4141,7 +4126,7 @@ tion du congrès socialiste national. — Travail des
 — Charles Péguy. — De la grippe.
 ration du congrès socialiste national. — Travail des
 1-5. — La Consultation internationale ouverte à La
-Petite République sur l'affaire Dreyfus et le cas MilTan ess eue coco DriX ACLUCL TUE
+Petite République sur l'affaire Dreyfus et le cas Millerand........ prix actuel 8 »
 1-6. — Charles Péguy. — De la grippe. — La même
 — Charles Péguy. — Annonce au Provincial;
 Toujours de la grippe. — La dernière pose
@@ -4158,8 +4143,8 @@ Annonce. — Emile Vandervelde. — Socialisme et colso see. PUIS
 — le Socialisme et les Intellectuels. — Comparaison.
 — La même Consultation internationale............. ÉPUISÉ
 Administration; Nouvelles communications ;
-pronne qui étaient abonnées à la première
-série de nos cahiers ont recu pris l'année scolaire
+Demi-réponse à M. Cyprien Lantier .... prix actuel 8 » Les personnes qui étaient abonnées à la première
+série de nos cahiers ont reçu pendant l'année scolaire
 1900, pour le prix de leur abonnement ordinaire, à
 leur date, généralement et régulièrement de quinzaine
 en quinzaine, les douze cahiers de cette première série
@@ -4201,7 +4186,7 @@ l'instituteur de village.................... prix actuel 12 »
 Georges Sorel. — quelques mots sur Proudhon......
 
 1-14. — Expulsion de Nicolas Paouli. — Léon
-Deshairs. — Hoecklin chez les Français. — Louise
+Deshairs. — Boecklin chez les Français. — Louise
 Lévi. — Congrès de Lyon. — Société des Universités
 Populaires. — Lionel Landry. — courrier de Chine. 1 »
 
@@ -4225,8 +4210,7 @@ ILI-3. — Georges Sorel. — De l'Église et de l'État,
 JEAN HuGues. — la Grève. — trois actes... 1 »
 ILI-8. — BErNARD-LAZARE.— les Juifs en Roumanie. 2 »
 Il-10. — les Universités Populaires 1900-1901 Paris
-TIRE nee ma one de sie se tele teee Ciel)
-Ill-11. — Romain Rolland. — le 14 Juillet, —action populaire, — action
+et banlieue........ 1 » III-11. — Romain Rolland. — le 14 Juillet, —action populaire, — action
 — Monographies. — Personnalités..........
 — Jérôme ET JEAN
 — Georges Sorel. — Socialismes nationaux...
@@ -4246,7 +4230,7 @@ troisième série énoncés ci-dessus. Pour tous renseignements les plus complet
 
 Dans les vingt-deux cahiers de leur quatrième série,
 année scolaire 1902-1903, nos cahiers ont publié::
-— ANATOLE FRANCE. — l'affaire Crainque-:
+— ANATOLE FRANCE. — l'affaire Crainque-
 bille, — édition complète........................... ÉPUISÉ
 — Mosezzy. — l'aube fraternelle............
 — Charles Péguy. — de Jean Coste...........
@@ -4256,10 +4240,10 @@ Textes et commentaires. — Emile Zola... 2
 — inventaire des cahiers...................
 — Villon, Tolstoi, Tharaud, Gillet. — cahier CAS ; »
 —
-René Salomé. — Monsieur Matou et les circonstances de s4:fle: des sun auarues Dern SACS 2 IDR
+René Salomé. — Monsieur Matou et les circonstances de sa vie........ 2 IDR
 — almanach des cahiers pour l'an 1903... 1 »
 IV-10. — Romain Rolland. — Vies des hommes pue
-one le socialisme... 00 ete
+one le socialisme........ 1 »
 IV-12. — Vient de paraître. Henri Bergson. — Introduction à la métaphysique, — conclusion......... »
 IV-13. — cahier de courriers. — Félicien Challaye. ‘La
 — poor sur Java. — François Dagen. — cour-
@@ -4269,23 +4253,23 @@ IV-16. — GABRIEL TRARIEUX. — les Vaincus.
 Joseph d'Arimathée. — rois actes..................
 — Affaire Dore — Débats parlemen-
 IV-18. — Affaire Dreyfus. — Cahiers de la Quinzaine.— Débats parlementaires...........,........:.
-— GASTON RAPHAËL. — le Rhin allemand...
-1V-20. — Affaire Dreyfus. — Cahiers de la Quinzaine. — reprise politique parlementaire..............
+— GASTON RAPHAËL. — le Rhin allemand..
+1 » IV-20. — Affaire Dreyfus. — Cahiers de la Quinzaine. — reprise politique parlementaire..............
 1V-22. — Maurice KAuN.— courriers de Macédoine 2 »
 Les personnes qui étaient abonnées à la quatrième
 série de nos cahiers ont reçu pendant toute l'année
 scolaire 1902-1903, ponr le prix de leur abonnement;
 ordinaire, à leur date “alement et régulièrement
 de quinzaine en es vingt-deux cahiers de
-cette quatrième nonces ci-dessus. Paur tous renseignements lets sur cette quatrième série,
-consulter 1aio0e analytique sommaire.
+cette quatrième série énoncés ci-dessus. Pour tous renseignements lets sur cette quatrième série,
+consulter notre catalogue analytique sommaire.
 
 Dans les ving't cahiers de leur cinquième série, année
 scolaire 1903-1904, nos cahiers ont publié:
 
 — Henri DAGAN. — les massacres de Kichinef. 2 »
 
-— Pauz Duruy.— la vie d'Évariste Galois.. 2
+— Paul Dupuy. — la vie d'Évariste Galois.. 2
 
 — GEORGES CLEMENCEAU. — Discours pour la liberté 2 »
 
@@ -4310,10 +4294,10 @@ la seule édition complète. — II. — le matin.........
 
 Emile Moselly. — Jean des Brebis ou le
 
-livre de la misère prix actuel 5 » V-16. — le congrès de Dresde, — édilion GASTON
-nuls ouraee nue nait deco ne
+livre de la misère prix actuel 5 » V-16. — le congrès de Dresde, — édition Gaston
+Raphaël
 
-— Lours MÉNARD. — Prologue d'une Révo-
+— Louis Ménard. — Prologue d'une Révo-
 
 Les personnes qui étaient abonnées à la cinquième
 série de nos cahiers ont reçu pendant toute l'année scolaire 1903-1904, pour le prix de leur abonnement
@@ -4328,24 +4312,24 @@ VI-r. — Charles Péguy. — Texte sans commentaires. — Catalogue analytique 
 — ISRAËL ZANGwILL. — Chad Gadya !........ »
 —
 Raou ALLIER. — L'enseignement primaire des indigènes à Madagasoar...............
-VIS. — Roma RozcanD. — Jean-Christophe.
+VIS. — ROMAIN ROLLAND. — Jean-Christophe.
 la seule édition complète. — III. — L'adolescent...
 — Textes formant dossier. — La délation aux:
-VI-10. — BRENN. — Yves Madec professeur de colRe sans nee ne aigle ain o das ete 2 RON
+VI-10. — BRENN. — Yves Madec professeur de collège........ 3 50
 VI-11. — Suarès. — La tragédie d''Elektre et
-Vi-13. — Tozsror. — l'Église et l'État; les événements actuels en Russie.:..:.:.......%..1:....100100D
+Vi-13. — TOLSTOI. — l'Église et l'État; les événements actuels en Russie........ 1 » VI-14.
 — Une campagne du Siècle; — RAOUL ALLIER. —
 la séparation des Eglises et de l'Etat......... 6 »
 VI-15. — Eddy Marix. — La tragédie de Tristan
-become ose veceu reste NON
+et Iseut........ 6 »
 VI-16. — Robert Dreyfus. — La vie et les prophéties du comte de Gobineau.................. KPUISÉ
 VI-17. — Paul Desjardins. — Catholicisme et critique. Réflexions d'un profane sur l'affaire Loisy..... 2 »
 Les personnes qui étaient abonnées à la sixième série
 de nos cahiers ont reçu pendant toute l'année scolaire
 190/ 5, pour le prix de leur abonnement ordinaire,:
-à leur du°:, vénéralement et régulièrement de quinzaine
+à leur date, généralement et régulièrement de quinzaine
 les dix-sept cahiers de cette sixième série
-non l-ssus.
+énoncés ci-dessus.
 
 Dans les dix-neuf cahiers de leur septième série,
 année scolaire 1905-1906, nos cahiers ont publié:
@@ -4363,7 +4347,7 @@ VII-15. — les cahiers d'Arnold Scherer......... 2 »
 VII-16. — Pierre Mille, Félicien Challaye. — les
 deux Congo a » VII-17. — JEAN SCHLUMBERGER. — Heureux qui
 VII-18. — RomaIN RoLLAND. — Vies des hommes
-illustres. — la vie de Michel-Ange. — I.— la lutte.. épuisé VII-19. — Emize Mosezzy. — les retours. — Les
+illustres. — la vie de Michel-Ange. — I.— la lutte.. épuisé VII-19. — Émile Moselly. — les retours. — Les
 Les personnes qui étaient abonnées à la septième série
 de nos cahiers ont reçu pendant toute l'année scolaire
 1905-1906, pour le prix de leur abonnement ordinaire, à leur date, généralement et régulièrement de
@@ -4384,16 +4368,15 @@ la seule édition complète. — IV. — la révolte.
 Shakespeare, — essai d'une interprétation en vers
 VILI-8. — JEAN BONNEROT. — Charles Péguy. — de la situation faite au parti intellectuel dans le livre des livres, —
 la seule édition complète. — IV. — la révolte.
-VIll-10. — Enmonp BERNUS. — Polonais et Prussiens, — Charles-Marie Garnier. — les sonnets de la résistance du peuple polonais aux:
+VIll-10. — EDMOND BERNUS. — Polonais et Prussiens, — Charles-Marie Garnier. — les sonnets de la résistance du peuple polonais aux:
 exactions de la germanisation prussienne. — I...... 2 »
-Vili-12. — Epmonp BERNUS. — Polonais et Prussiens, — de la résistance du peuple polonais aux
+Vili-12. — EDMOND BERNUS. — Polonais et Prussiens, — de la résistance du peuple polonais aux
 . exactions de la germanisation prussienne. — IL.... 2 »
-VIIL-14. — EnMonp BERNUS. — Polonais et Prussiens, — de la résistance du peuple polonais aux
+VIIL-14. — EDMOND BERNUS. — Polonais et Prussiens, — de la résistance du peuple polonais aux
 exactions de la germanisation prussienne. — IIL.... 2
 CnARLES-MARIE GARNIER.— les sonnets de »
 Shakespeare, — essai d'une interprétation en vers
-se mes d'odue edited de DOC
-VIIL-16. — GEORGES SOREL. — les préoccupations métaphysiques des HÉrRens modernes, — avantMiOD0s de Julien Benda 110. 700 RER
+français. — II... 2 » VIII-16. — GEORGES SOREL. — les préoccupations métaphysiques des physiciens modernes, — avant-propos de Julien Benda ... 2 »
 Les personnes qui étaient abonnées à la huitième série
 de nos cahiers ont reçu pendant toute l'année scolaire
 1906-1907, pour le prix de leur abonnement ordinaire, à leur date, généralement et régulièrement de
@@ -4432,7 +4415,7 @@ whatman ainsi distribués:
 premier exemplaire de souche, exemplaire du gérant;:
 deuxième exemplaire de souche, exemplaire de l'administrateur ;
 troisième exemplaire de souche, exemplaire de l'imprimeur;
-dix exemplaires d'abonnement; numérotés de à 10 Pine
+dix exemplaires d'abonnement; numérotés de à 10
 exemplaires d'abonnement.
 
 et sept exemplaires d'auteur numérotés a,
@@ -4460,7 +4443,7 @@ séries des cahiers, 1900-1904, envoyer un mandat de
 cinq francs à M. André Bourgeois, même adresse; on
 recevra en retour le catalogue analytique sommaire,
 1900-1904, de nos cinq premières séries, premier cahier
-de la sixième série, un très fort cahier de XI1+408
+de la sixième série, un très fort cahier de XII+408
 pages très denses, grand-jésus,marqué cinq francs.
 Pour s'abonner à la huitième série des cahiers, qui -
 

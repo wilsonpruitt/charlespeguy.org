@@ -735,8 +735,8 @@ avait pleuré devant Beaufort, quand elle l'avait vu acculé au mur de la place 
 — Mais, puisque c'est la vérité, répétait-elle entre
 deux sanglots.
 
-(eo) La femme, la « compagne » de François, eut une attitude très
-Ene était aux derniers jours de sa grossesse. Elle devint mère
+(1) (1) La femme, la « compagne » de François, eut une attitude très
+crâne. Elle était aux derniers jours de sa grossesse. Elle devint mère
 au cours des débats.
 
 A l'une des audiences, en parlant de François, elle dit: « Mon;
@@ -796,7 +796,7 @@ Sicard est confronté avec d'autres, avec le brigadier
 
 Ramain, avec le gardien Picon, avec François — qu'il ne
 veut pas reconnaître — avec Genton, avec ceux qui ont
-désigné un autre accusé, Pigerre, (1) comme lofticier
+désigné un autre accusé, Pigerre, (1) comme l'officier
 qui a conduit le peloton d'exécution, avec le greffier
 Jarraud, qui le reconnaît, lui, Sicard, et qui sauve du
 même coup Pigerre.
@@ -889,7 +889,7 @@ Une vingtaine de barils de cartouches étaient rangés à
 l'écart.
 
 Trois hommes donnaient des ordres aux combattants:
-Liberton, commandant du 275°; G..., capitaine d'armement au même bataillon, et Adolphe Baudoïn, lieutenant
+Liberton, commandant du 275°; G..., capitaine d'armement au même bataillon, et Adolphe Baudoin, lieutenant de la 1re compagnie.
 
 Ce 275°, bien que tardivement formé, n'en prit pas
 moins une part très active à la lutte. Lorsque le 9 mars
@@ -1157,7 +1157,7 @@ De l'autre côté du mur, un terrain aujourd'hui en
 
 (1) Aujourd'hui rue des Pyrénées.
 
-(2) Il y avait alors deux rues des Gâtines, la rue des Hautes-Gâtines (aujourdhui rue Orfila) et la rue des Basses-Gâtines (aujourd'hui rue des Gâtines). Le mur contre lequel fut adossé Jecker
+(2) Il y avait alors deux rues des Gâtines, la rue des Hautes-Gâtines (aujourd'hui rue Orfila) et la rue des Basses-Gâtines (aujourd'hui rue des Gâtines). Le mur contre lequel fut adossé Jecker
 est donc actuellement à l'angle de la rue des Gâtines et de la rue
 de la Chine. L'hôpital Tenon, la mairie du vingtième et le square
 qui les sépare aujourd'hui, n'existaient pas en 1871. Les terrains
@@ -1253,7 +1253,7 @@ se reconnaissaient à leur costume vert foncé, pantalon
 de cuir. Comme coiffure, un chapeau mou, dit garibaldien, et plume de coq.
 — Il faut aller demander l'avis d'Eudes, dit quelqu'un.
 Il doit être au secteur.
-(à) Maxime du Camp (Conoulsions, 1, édition, page Soi) dit que
+(à) Maxime du Camp (Convulsions, I, 8e édition, page Soi) dit que
 Gois avait reçu de la Commune un ordre vague, ne désignant personne nominativement, « prescrivant au directeur du Dépôt des
 condamnés, François, de remettre à qui de droit les gendarmes
 détenus à la Grande Roquette et tous les otages que le peloton d'escorte pourrait emmener ».
@@ -2355,7 +2355,7 @@ Commune pour échanger les otages contre Blanqui,
 alors prisonnier au fort du Taureau. Ce fut chez Gois
 que se fabriquèrent une part des fameux poignards
 dont furent armés les blanquistes qui collaborèrent à
-léchauffourée de La Villette, le 13 août 1870.
+l'échauffourée de La Villette, le 13 août 1870.
 Quand l'heure de l'amnistie eut sonné, Gois, qui
 s'était réfugié à Londres, revint à Paris, où il se méla
 de nouveau au mouvement révolutionnaire. Il était alors
@@ -2397,7 +2397,7 @@ joyeuse des gamins danse et rit, à cette même place où
 les cinquante otages attendirent la mort.
 
 Le grand bâtiment à un étage, surmonté d'un cloche-
-(x) Écrit en 1898. Voir pour la disposition du jardin en 1851, à défaut de photographie de l'époque, une gravure de l'{Uustration Au
+(x) Écrit en 1898. Voir pour la disposition du jardin en 1851, à défaut de photographie de l'époque, une gravure de l'Illustration du 13
 avril 1872.
 
 un peu de périlé sur la mort des otages
@@ -2423,7 +2423,7 @@ ne ridait son front.;
 Brusquement, au détour d'une allée, apparurent trois
 prêtres, très vieux. Ils marchèrent lentement vers le
 
-mur. Nous les vimes s'agenouiller.
+mur. Nous les vîmes s'agenouiller.
 
 Nous nous dissimulâmes, attendant, pour poursuivre
 notre visite, qu'ils se fussent éloignés.
@@ -2681,7 +2681,7 @@ au chemin de ronde. A huit heures, ils sont exécutés.
 Voilà donc, une fois pour toutes, les heures des
 diverses phases du drame bien fixées.
 
-Mais eüt-il été six heures et demie, comme le veut
+Mais eût-il été six heures et demie, comme le veut
 Costa, que mes lanternes ont encore leur explication.
 
 En quittant leurs cellules, les otages durent descendre
@@ -2708,7 +2708,7 @@ l'entrée du ‘peloton à la prison, on m'a fait éclairer le:
 corridor qui conduisait à l'escalier de secours. J'ai vu
 passer les otages, etc. »
 
-Ce Vaitier, qui éclairait le corridor sur lequel s'ouvraient les cellules, a certainement éclairé l'escalier,.
+Ce Vattier, qui éclairait le corridor sur lequel s'ouvraient les cellules, a certainement éclairé l'escalier,.
 plus obscur encore.
 
 Mes lanternes sont ainsi expliquées. Elles ne sont

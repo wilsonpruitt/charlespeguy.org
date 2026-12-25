@@ -107,7 +107,7 @@ L'une d'elles, mademoiselle Carlux, depuis deux ans à la tête
 de l'école du Pont-Neuf, avait trouvé 180 élèves quand elle en
 avait pris la direction. Quand elle a été frappée, ce nombre
 avait atteint 330, malgré la concurrence d'établissements
-congrézanistes voisins, ce qui prouve bien, il me semble,
+congréganistes voisins, ce qui prouve bien, il me semble,
 que cette institutrice luttait pour l'esprit laïque.
 Je n'ai pas les chiffres pour l'autre institutrice, mais la
 proportion est la même.
@@ -332,7 +332,7 @@ Elles ont été déplacées pour avoir assisté à des conférences
 organisées par les ennemis de l'enseignement universitaire et des institutions républicaines.
 MINISTRE. — J'ai à examiner une dernière question.
 M. Lavertujon vous a dit qu'à un moment donné M. le
-préfet dela Haute-Vienne avait donné l'ordre à M. l'inspecteur Gourdon de procéder à une perquisition au domicile
+préfet de la Haute-Vienne avait donné l'ordre à M. l'inspecteur Gourdon de procéder à une perquisition au domicile
 particulier de mademoiselle Marsat.
 La presse s'est emparée de l'incident qui n'a pas tardé
 à être défiguré par la passion des polémiques.
@@ -529,7 +529,7 @@ Non, en vérité, le Discours Non! en vérité, le Disde la Méthode n'a point f
 époque dans l'histoire de point fait époque dans
 nee pare! Here l'histoire de notre littérature! Et si la littérature a fini par devenir tare: ‘Pleine d'obiotes
 purement française, elle le
-doit au réveil de l'idée chré- Pour le géomètre, les contienne. temporains du « philosophe/ » l'ont presque ignoré
+doit au réveil de l'idée chré- Pour le géomètre, les contemporains du « philosophe/ » l'ont presque ignoré
 comme tel. Et si la littérature a fini par secouer le
 joug de toutes ces influences, qui semblaient conjurées contre elle pour pécher de devenir purement
 française, elle le doit à de
@@ -568,29 +568,28 @@ ou de déraisonnable dans tous les moyens — tout ce
 l'organisation de la société. quil trouve d'irrationnel
 ou seulement de déraisonnable dans l'organisation « 8 de la société.
 (1) Je les ai toutes retrouvées, sauf deux. Voici, par ordre, les
-pages d'où elles sont tirées, 225, 221, 229, 235, 255 (première “hong
+pages d'où elles sont tirées, 225, 221, 229, 235, 255 (première colonne).
 
 [p. 19] deuxième colonne, dix-septième ligne
 
 De là ses attaques à la religion qu'il considère à la fois comme inhumaine et irrationnel te. page 349 petit texte De là ses attaques contre
 la religion qu'il considère à la religion qu'il considère
 Jois comme inhumaine et à la fois comme inhumaine,
-De uhonnelle. irrationnelle et « bonne
+irrationnelle et « bonne
 pour la canaille ».
 PETITE RÉPUBLIQUE
 deuxième colonne, ligne 20
 Qu'au surplus dans sa po- Qu'au surplus, dans sa
 lémique injurieuse et gros- polémique injurieuse et
 grossière contre le christianisme grossière contre le chris-
-— il a manqué non seule- inisme — il a manqué
-ment de justice, mais de É derionce
+— il a manqué non seulement de justice, mais de loyauté en méconnaissant la
 supériorité du christianisme 74 de For ane
 sur le mahométisme ou sur COnnaissant la supériorité,
 le paganisme. du christianisme sur le
 mahométisme, par exemple, ou sur le paganisme;
 si, du point de vue purement historique et humain,: ARR
 le christianisme a renouvelé la face du monde, —
-et si, d'autre part, l'intolé-
+et si, d'autre part, l'intolérance et le « fanatisme » ne
 l'ont point attendu pour se
 déchaîner parmi les hommes.
 me semble qu'en coupant la phrase après le mot de
@@ -730,7 +729,7 @@ maintenant au roi d'Angleterre ou à l'empereur
 d'Allemagne.
 Or, il y avait à Sens un professeur qui, en dehors de
 ses classes, tenait des propos non moins abomix
-[p. 25] mables; il se disait socialiste, internationaliste, révolutionnaire; il avait assez peu de respect humain et assez
+[p. 25] nables; il se disait socialiste, internationaliste, révolutionnaire; il avait assez peu de respect humain et assez
 peu de respect de lui-même pour faire sa société habi_tuelle d'ouvriers manuels, dont plusieurs étaient mal
 vêtus. C'était précisément M. Hervé.
 La rumeur publique eut vite fait de lui attribuer les
@@ -806,7 +805,7 @@ Vous avez appris qu'il a été dit
 « Tu aimeras ton prochain et tu haïras ton ennemi.
 « Maïs moi je vous dis: aimez vos ennemis et bénissez
 ceux qui vous maudissent; faites du bien à ceux qui vous
-haïssent et priez pour ceux qui vous frappent-et vous per- are
+haïssent et priez pour ceux qui vous frappent-et vous persécutent. »
 Voilà, mes très chers frères, l'essence de la doctrine chrétienne.
 Or, que vous demande-t-on, quand on exige de vous le
 service militaire ?
@@ -905,7 +904,7 @@ catholiques auxquels tous nos consuls rendent de si glorieux
 hommages et que des Français ont eu le triste courage d'accuser d'avidité et d'exactions, quand ils donnent gratuitement leur vie pour étendre au loin l'influence de la civilisation chrétienne et française.
 Mais plus que la victoire du corps, il faut demander pour
 eux la victoire de l'âme, afin qu'ils restent purs et croyants
-pour se garder vaillants et forts, invulnérables et invulnérés; car, düt-on m'accuser de prôner, à mon tour, l'alliance du sabre et du goupillon, je le proclame, l'histoire
+pour se garder vaillants et forts, invulnérables et invulnérés; car, dût-on m'accuser de prôner, à mon tour, l'alliance du sabre et du goupillon, je le proclame, l'histoire
 en main, c'est la religion qui fait les soldats complets, qui
 inspire et soutient la fidélité chevaleresque, qui est comme
 un rayon de soleil sur le drapeau national, qui jette sur
@@ -1017,7 +1016,7 @@ la réserve de ce contrôle que j'accepte, loyalement pratiqué, veuillez publie
 cru devoir donner à une falsification anonyme, ce premier
 article d'un nouveau correspondant qui signe et reste, tant
 que vous le voudrez, gratuitement à votre disposition
-{Ici l'allocution aux conscrits publiée dans notre dernier
+: (Ici l'allocution aux conscrits publiée dans notre dernier
 numéro)
 Voilà, sinon complet, du moins fidèle dans son résumé,
 le texte d'une allocution qui n'a rien de commun, vous le
@@ -1077,7 +1076,7 @@ attribuais, avec une ironie évidente, dans notre numéro
 d'il y a quinze jours, mon intention manifeste était, non
 point de chercher une querelle personnelle à M. l'abbé
 Olivier, que je ne connaissais alors ni de vue ni de
-nom, mais de montrer d'une façon frappante et saisissante à nos lectedts combien le catholicisme actuel diffère profondément du christianisme évangélique.
+nom, mais de montrer d'une façon frappante et saisissante à nos lecteurs combien le catholicisme actuel diffère profondément du christianisme évangélique.
 
 A l'appui de ma thèse, j'ai cité des passages significatifs du fameux sermon sur la montagne: « Vous avez
 appris qu'il a été dit: œil pour œil, et dent pour dent.
@@ -1139,7 +1138,7 @@ préparer cette édition qui parut sous un de ses successeurs, le pape Clément 
 catholique que j'ai sous les yeux, l'édition de 1859,
 approuvée par D. Auguste, archevêque de Paris.
 Sacra,
-maximi, jussu recognila et démentis VIII auctoritate
+maximi, jussu recognita et démentis VIII auctoritate
 édita) C'est le texte de cette édition que j'ai traduit
 littéralement, scrupuleusement. Que M. larchiprêtre
 prenne surtout garde, maintenant qu'il sait avoir affaire
@@ -1150,7 +1149,7 @@ de douter de l'authenticité de ce texte.
 Je puis garantir, en outre, à M. l'archiprêtre, sans
 être bien fort en latin, que ma traduction ne contient
 aucun contre-sens, pas même le moindre faux-sens.
-Notre administrateur-gérant, le camarade Dupore, tient
+Notre administrateur-gérant, le camarade Duporc, tient
 mon texte à la disposition de M. l'abbé Olivier, ou de
 tout autre lecteur connaissant un peu le latin. Si ma
 traduction n'est pas, comme je l'affirme, exacte, fidèle,
@@ -1211,7 +1210,7 @@ chaire d'histoire en Sorbonne? :
 
 Je me demande, stupéfié, comment, à quel prix, par combien d'investigations il a pu se procurer un volume aussi
 
-rare, aussi introuvable que la Biblia sacra, Vulgatae editionis, Sixti Pontificis maximi jussu recognita et démentis VIII auctoritate edita; surtout dans l'édition
+rare, aussi introuvable que la Biblia sacra, Vulgatae editionis, Sixti V Pontificis maximi jussu recognita et démentis VIII auctoritate edita; surtout dans l'édition
 princeps de 1859, approuvée par un certain D. Auguste,
 
 archevêque de Paris, qui a daigné, lui, du moins, nous
@@ -1243,7 +1242,7 @@ clarté qui le distingue, un texte qu'il trouvera apparemment
 dans le même volume, s'il est complet, en saint Mathieu,
 
 du [p. 41] quae sunt Caesaris, Caesari; et un autre, qu'il trouvera
-sets 2 et 4: qui résista potestati, Dei ordinationi resistit…
+sets 2 et 4: qui résista potestati, Dei ordinationi resistit... non enim sine causa gladium portat. Dei autem minister
 est, vindex iram qui malum agit. Priez-le de relire
 en saint Mathieu, chapitre vi, l'histoire du centurion
 qui se flatte, si je comprends le latin, d'avoir des soldats
@@ -1423,7 +1422,7 @@ par vous en faveur de votre thèse et mis faussement dans
 ma bouche, ne vous autorisent pas à dire, à me faire dire
 surtout que le Christ, mon Maître, devenu soudain le
 vôtre, à sa grande surprise et à celle du public, convie
-« les conscrits à refuser le service militaire », ni qu'il proclame « l'incompatibilité du métier des armes avec la qualité de chrétien ». Car voilà {extuellement votre traduction
+« les conscrits à refuser le service militaire », ni qu'il proclame « l'incompatibilité du métier des armes avec la qualité de chrétien ». Car voilà textuellement votre traduction
 ou votre commentaire, comme vous voudrez, que je persiste à trouver, à déclarer franchement, carrément trop
 libre et très fantaisiste. C'est fait et tous vos faux-fuyants
 n'ont pas dépisté nos lecteurs, soyez-en sûr.
@@ -1507,8 +1506,7 @@ pour l'épouser, nous le félicitons hautement d'avoir
 renoncé à un célibat contre nature, source de toutes
 corruptions pour tant d'ensoutanés restés fidèles au
 froc. Voilà ce que nous dirons au tribunal et bien
-d'autres choses encore plus précises et plus crous
-tillantes, si le procès dont on nous menace vient au
+d'autres choses encore plus précises et plus croustillantes, si le procès dont on nous menace vient au
 jour.
 Hélas! nous tremblons que les intéressés, les calomniés, ne soient comme M. Olivier que des matamores
 qui menacent tout d'abord d'aller jusqu'au bout et qui,
@@ -1542,7 +1540,7 @@ diffuse et embarrassée. Ma conscience ne sera en repos que
 lorsque je verrai, dans une petite brochure facile à faire
 circuler parmi vos ouailles, mes subtilités chinoises, mes
 discussions byzantines et mes pauvres démonstrations aux
-prises avec votre puissante logique et votre solide docu-
+prises avec votre puissante logique et votre solide documentation.
 Je suis convaincu que votre inépuisable esprit de charité,
 que je sens déborder de toutes vos lettres, ne me refusera
 pas, votre modestie non plus, je l'espère, d'user du seul
@@ -1573,7 +1571,7 @@ réfutation eût mieux fait l'affaire de nos lecteurs et leur
 eût paru plus digne de mon distingué contradicteur. —
 
 Je ne sais si ces mêmes lecteurs, peu au courant des
-finasseries et des distinguo des écrivains ecclésiass
+finasseries et des distinguo des écrivains ecclésias
 tiques, ont savouré, comme elle le méritait, la phrase
 où M. l'abbé Olivier me déclare qu'il persiste à trouver
 
@@ -1605,14 +1603,12 @@ fantaisiste » du sermon sur la montagne.
 Que M. l'archiprètre le veuille ou non, il n'y a que deux commentaires admissibles du texte que j'invoque;
 je le mets au défi d'en trouver un troisième soutenable
 et plausible.
-Il y a d'abord l'interprétation étroite, littérale, rigoureuse: « Le Christ a formellement interdit derépondre
-
-quinzième cahier de la deuxième série
+Il y a d'abord l'interprétation étroite, littérale, rigoureuse: « Le Christ a formellement interdit de répondre de la deuxième série
 [p. 54] à la violence par la violence et a ordonné d'aimer ses ennemis; donc un chrétien ne peut se prêter à aucun
 acte de violence à main armée: il ne peut tuer; il ne
 peut être soldat, car la fin du métier militaire c'est la
 guerre. » Cette interprétation est la seule qui me
-paraisse vraiment lozique pour un chrétien sincère.
+paraisse vraiment logique pour un chrétien sincère.
 C'est celle que j'attribuais ironiquement à M. l'abbé
 Olivier dans le sermon fantaisiste que je lui ai prêté
 avec une si vilaine indélicatesse. Ah! certes, cette
@@ -1633,7 +1629,7 @@ Au seizième siècle, lorsque la Réforme protestante à
 mis une partie de la société européenne face à face
 avec le texte évangélique soustrait aux regards des
 fidèles pendant douze siècles par l'Église romaine, il
-s'est trouvé en Allemagne une secte, celle des Mén0Le nites, assez idéaliste et assez chrétienne pour refuser, ue.
+s'est trouvé en Allemagne une secte, celle des Ménonites, assez idéaliste et assez chrétienne pour refuser, ue.
 a”: sans violence, passivement, de contribuer à la défense
 armée du pays; au dix-septième siècle, les Quakers,
 autre secte protestante encore nombreuse en Amérique,
@@ -1708,7 +1704,7 @@ ans de prédications pareilles, l'Église catholique eût
 créé au sein de nos sociétés écrasées de charges militaires et empoisonnées de chauvinisme jusqu'aux
 moelles, en France et à l'étranger, un courant pacifique
 qui eût emporté pour toujours le culte barbare de la
-force brutale et l'idolâtrie du sabre, elle eût étoufté se
+force brutale et l'idolâtrie du sabre, elle eût étouffé
 dans leur germe les conflits internationaux et elle eût
 réparé, dans une certaine mesure, par ce grand service
 rendu à l'humanité, toutes ses violences et tous ses
@@ -1720,7 +1716,7 @@ et élémentaire, M. l'abbé Olivier a manqué gravement:
 que nos lecteurs plutôt relisent son sermon. Sans se
 laisser éblouir par la beauté de la forme, par ces
 images grandioses qui révèlent en M. l'abbé Olivier un
-nouveau Bossuet (je leur recommañhde tout particulièrement « l'ange de la France feuilletant les registres où
+nouveau Bossuet (je leur recommande tout particulièrement « l'ange de la France feuilletant les registres où
 sont inscrites les réserves saintes de la nation que
 nos lecteurs aillent droit au fond. Qu'ils jugent la misérable pensée du prêtre catholique en la comparant à la
 parole sublime de Jésus.
@@ -1744,8 +1740,7 @@ est capable de tenir un pareil langage, dans une telle.
 circonstance, il n'a plus le droit de se dire un disciple
 du Christ, ou tout au moins, s'il a le droit de s'affubler?
 de n'importe quel nom, il donne à tous ceux chez qui le
-sens critique n'a pas été atrophié par les pratiques ma:
-chinales et l'enseignement de mots du séminaire, la
+sens critique n'a pas été atrophié par les pratiques machinales et l'enseignement de mots du séminaire, la
 preuve manifeste qu'il est resté complètement fermé a
 l'esprit du christianisme primitif.
 Si je n'étais pas, selon l'heureuse trouvaille de
@@ -1783,7 +1778,7 @@ païens récalcitrants et l'un de leurs chefs, Charlemagne,
 faisait décapiter, en un seul jour, 4.500 prisonniers
 saxons. Du onzième au treizième siècle, l'Église lançait
 des millions de catholiques contre les musulmans qui
-occupaient Jérusalem: ce furent les cmæisades. Lors de
+occupaient Jérusalem: ce furent les croisades. Lors de
 
 [p. 60] la première, il y eut un tel carnage d'infidèles que dans
 l'un de leurs temples, le sang s'élevait jusqu'à la bride

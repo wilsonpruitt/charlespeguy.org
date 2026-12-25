@@ -99,10 +99,8 @@ avec un commentaire des deux plus anciennes.]
 9. L. Mec: Précis du droit public du Grand-Duché
 de Finlande. Paris, Guillaumin, 1886. [L'ouvrage est épuisé
 le contenu en est repris dans le suivant.]
-10. L. Mecneuix: Das Staatsrecht des Grossfürstentums À
-: Finnland dans Marquardsens Handbuch des ôffentlichen
-, 11. R. HERMANSON: Ein Beitrag sur Beurteilung der
-slaatsrechtlichen Stellung des Grossfürstentums Finnland.
+10. L. MECHELIN: Das Staatsrecht des Grossfürstentums Finnland dans Marquardsens Handbuch des öffentlichen Rechts IV, 1, 1. Fribourg en Brisgau, Morf, 1889. 11. R. HERMANSON: Ein Beitrag sur Beurteilung der
+staatsrechtlichen Stellung des Grossfürstentums Finnland.
 Leipzig, Duncker und Humblot, 1900, une brochure. [Résumé
 d'un ouvrage en suédois du même auteur sur « Le droit
 public de la Finlande ». La doctrine y est sur certains
@@ -126,11 +124,11 @@ Le livre qui leur donna naissance est l'ouvrage russe de
 
 14. K. Orne: Pokorenje Finljandij. [La conquête de la
 
-Russischen Reiche. Helsingfors, Weilin et Güôs, 1891, un volume, 199 pages [traduit sur la deuxième édition de l'original en suédois]. Il existe aussi une traduction anglaise parue
+Russischen Reiche. Helsingfors, Weilin et Göös, 1891, un volume, 199 pages [traduit sur la deuxième édition de l'original en suédois]. Il existe aussi une traduction anglaise parue
 Parmi les ouvrages ou pamphlets russes, il suffit de citer”
 16. Th. ELÉNErF: Les prétentions des séparatistes finlandais. Aperçu critique de la doctrine séparatiste en Finlande, Paris, 1895, et!
 
-19. P.-J. Messarocu: F'inljandja. — Gosudarstvo ili russkaja okraina? [La Finlande est-elle un État ou une province russe], Saint-Pétersbourg, 1897 [se distingue par l'ardeur de
+19. P.-J. Messaroch: Finljandja. — Gosudarstvo ili russkaja okraina? [La Finlande est-elle un État ou une province russe], Saint-Pétersbourg, 1897 [se distingue par l'ardeur de
 
 ses sentiments antifinlandais].
 
@@ -206,11 +204,11 @@ Stockholm :
 et suivantes, 66 numéros parus. [Deux séries à 20 numéros
 parues, la troisième en cours de publication.] Le journal
 n'a pas de périodicité fixe.;
-si 34. Il faut mentionner également la Finnländische RundA schau (voir le numéro 1), [la deuxième année en cours
+si 34. Il faut mentionner également la Finnländische Rundschau (voir le numéro 1), [la deuxième année en cours
 de publication].
 À se publie en outre, à des dates encore plus irrégulières,
 et depuis le printemps de 1900, trois journaux
-2 35. Chronique de Finlande, Paris, imprimerie Lhen, 15 nuë méros parus.
+2 35. Chronique de Finlande, Paris, imprimerie Lhen, 15 numéros parus.
 Erlangen,
 5 °6 numéros parus. [Ces deux journaux non mis dans le
 commerce.
@@ -241,7 +239,7 @@ la Suède, qui, dès le douzième siècle, commença à s'emparer du pays, où s
 La conquête, la colonisation suédoise et la conversion
 au christianisme marchèrent du même pas. Au seizième
 siècle le pays, qui constituait une province distincte,
-reçut le titre de Grand-Duché (Storfurstendüme). Au
+reçut le titre de Grand-Duché (Storfurstendöme). Au
 (1) Je me suis appuyé surtout, dans cette partie du travail, sur
 l'introduction de l'ouvrage Finlands nyaste historia. On trouvera
 aussi un résumé de cette période dans la brochure de M. René
@@ -346,8 +344,7 @@ d'Elisabeth. Malgré l'appui de Sprengtporten, il ne fut
 pas écouté. De leur côté, les conjurés l'abandonnèrent.
 Le seul résultat de cette conspiration fut la promulgation par Gustave III, le 3 avril 1789, d'un Acte d'union
 et de sûreté qui renforçait le pouvoir du roi et diminuait celui de la diète. Cet acte est demeuré l'une des
-lois constitutionnelles du pays. (1) La paix de Wärälä
-… (1789) rétablit le statu quo. (2)
+lois constitutionnelles du pays. (1) La paix de Wärälä (1789) rétablit le statu quo. (2)
 Le moment approchait de la conquête. La faiblesse
 et l'incapacité du roi de Suède Gustave IV, et les bouleversements produits en Europe par l'ambition napoléonienne hâtèrent un événement qui était sans doute
 (1) Voir Constitution, pages 67-72 et 188-196.
@@ -424,14 +421,14 @@ Tout d'abord, ce fut une députation qui se rendit
 
 Pour la Finlande
 [p. 10] chargé de rapporter les affaires finlandaises, travaillaient dans le même sens. Le premier février 1809 était
-convoquée la diète de Borgä. (1);
+convoquée la diète de Borgå. (1)
 Elle s'ouvrit le 27 mars. L'empereur Alexandre était.
 
 venu en personne. Le 29, devant les états assemblés
 dans la cathédrale, il fit lire par Sprengtporten son
 acte de garantie des lois finlandaises, ainsi conçu:
 Acte de garantie de Sa Majesté Impériale à tous les habitants
-de la Finlande; donné à Borgä, le 15/27 mars 1809
+de la Finlande; donné à Borgå, le 15/27 mars 1809
 Nous Alexandre Empereur et Autocrate de toutes les
 Russies, Grand-Duc de Finlande, etc., etc., etc., savoir
 faisons: La volonté du Très-Haut Nous ayant fait entrer
@@ -494,7 +491,7 @@ qu'elle l'invoquait.
 
 D'autre part, les polémistes russes, dans la discussion
 qu'ils font de la question juridique, nient que les promesses d'Alexandre aient le sens et la valeur que
-leur attribuentles Finlandais. (1)
+leur attribuent les Finlandais. (1) a)
 
 Sur le sens. — Les mots « constitution » et « lois
 fondamentales » ne sauraient avoir, et n'ont pas eu pour
@@ -576,7 +573,7 @@ successeurs avaient donné de grands territoires. (1)
 - Dès l'année 1802, une commission avait été instituée en
 vue d'étudier les moyens de relever cette province,
 alors appelée la Finlande. L'oukase qui instituait cette
-commission (19 mai 1802 vieux style) contient un préamdivers systèmes en vue d'améliorer la situation économique de ce pays, condition des progrès du peuple; mais, à Notre te
+commission (19 mai 1802 vieux style) contient un préambule bon à citer: Depuis la réunion de la Finlande à la Russie, on a essayé divers systèmes en vue d'améliorer la situation économique de ce pays, condition des progrès du peuple; mais, à Notre te
 ; grand chagrin, Nous voyons que ce territoire se trouve de
 , maintenant dans une situation si lamentable qu'elle ne
 diffère pas beaucoup de celle dans laquelle était le pays peut
@@ -923,7 +920,7 @@ le comte Adlerberg. En 1881, Adlerberg fut remplacé
 par le comte Heiden, qui s'était acquis une grande réputation comme militaire, mais qui fut un administrateur
 médiocre. IL a laissé en Finlande une mémoire peu
 aimée; et de fait nous verrons qu'il y fit du mal. Pourtant, il est difficile de l'apprécier exactement. Si j'en
-crois des informations de gens qui l'ont connu, Heïden
+crois des informations de gens qui l'ont connu, Heiden
 aurait été un caractère faible. En face des instructions
 et injonctions impériales, il ne savait que rédiger des
 mémoires où il combattait les mesures proposées, mais
@@ -932,10 +929,10 @@ sa mort (1901) des papiers qui le feraient voir sous ce
 jour. En tous cas, Le résultat est le même, et jusqu'ici!
 on ne peut juger que sur le résultat. Comme ministre
 de Finlande, de 1888 à 1899, on eut successivement trois
-généraux: Ehrnrooth, von Dæhn et Procopé, sans connaissances juridiques préalables, dont les uns necher30
+généraux: Ehrnrooth, von Dæhn et Procopé, sans connaissances juridiques préalables, dont les uns ne
 
-4 [p. 31] chèrent pas à combler cette lacune, et dont l'autre, von
-Dæbn, ne le fit que trop tard. En outre, il faut déclarer
+cher- [p. 31] chèrent pas à combler cette lacune, et dont l'autre, von
+Dæhn, ne le fit que trop tard. En outre, il faut déclarer
 nettement qu'ils manquèrent de caractère, parfois même
 de loyauté. Dans les occasions décisives, ce fut à qui se
 défilerait pour raisons de santé. — Il est vain de chercher à refaire l'histoire; mais quand on voit combien de
@@ -1089,7 +1086,7 @@ Il est vrai de dire, à l'excuse des Finlandais, que
 personne ne les avertit. Le départ de Heiden tient peut-être à ce qu'il savait quels desseins on nourrissait à
 Saint-Pétersbourg, desseins auxquels il ne voulait pas se
 prêter. En tous cas, quand on songe que la convocation
-à la Diète parut en juillet 1898, il semble bien invraisemblable qu'en juin le ministre von Dæhn r'ait rien
+à la Diète parut en juillet 1898, il semble bien invraisemblable qu'en juin le ministre von Dæhn n'ait rien
 su de ce qui se préparait. C'est cependant le moment
 qu'il choisit pour prendre sa retraite; et en s'en allant
 il ne prévint personne de ce qui se tramait, de ce qu'il devait savoir, à moins qu'il ne fût un incapable. Le
@@ -1141,7 +1138,7 @@ se laissa si bien travailler qu'il finit par consentir, sur
 l'invitation de Kouropatkine, à avancer d'un an la session de la Diète ordinaire, qui devait avoir lieu en 1900.
 Le ministre de Finlande Procopé n'était au courant de
 rien; il apprit la décision impériale dans une conversation avec Kouropatkine. Aidé du procureur du sénat,
-à Sôüderhjelm, alors de passage à Pétersbourg, le général
+Söderhjelm, alors de passage à Pétersbourg, le général
 Procopé rédigea une pétition au souverain, obtint
 audience, et lui montra quelle sensation produirait cette
 mesure illégale; le tsar déchira le rescrit tout prêt, et
@@ -1272,8 +1269,7 @@ Pétersbourg le 14 au soir, il n'emportait que des documents sans
 valeur officielle; et il lui fallait une solide confiance dans la faiblesse de l'empereur pour les présenter le lendemain au sénat.
 
 [p. 43] successeurs, d'institutions spéciales, en ce qui concerne
-son administration intérieure et sa législation, qui répon- Loto
-dent aux conditions locales du pays. *UTVENS
+son administration intérieure et sa législation, qui répondent aux conditions locales du pays. *UTVENS
 Mais, indépendamment des questions de législation
 locale de la Finlande découlant des particularités de son
 organisation sociale, il se présente dans le domaine de la (334
@@ -1453,7 +1449,7 @@ soir même pour Pétersbourg, de demander une audience
 auprès du tsar, et de lui exposer la situation. Deux séna49
 
 Pour la Finlande
-[p. 50] teurs (dont l'un était Yrjo-Koskinen) le lui conseiïllèrent;
+[p. 50] teurs (dont l'un était Yrjö-Koskinen) le lui conseillèrent;
 mais à la séance du soir personne (pas même ceux qui
 avaient soulevé la question ou appuyé le projet) ne
 reparla du voyage; d'autres l'avaient déconseillé, et le
@@ -1479,7 +1475,7 @@ absolue,
 
 Pour: les sénateurs Bergbom, Borenius, Eneberg,
 Schauman,
-Sohlman, Tudeer et Yrjo-Koskinen, soit
+Sohlman, Tudeer et Yrjö-Koskinen, soit
 Contre: les sénateurs Cederholm, Charpentier, Clouberg, Gripenberg, Hornborg, Hougberg, Ignatius,
 
 S'il était parti, la séance définitive eût été nécessairement
@@ -1489,8 +1485,7 @@ du procureur avait échoué, le résultat du vote eût été différent.
 [p. 51] Le procureur dicta ses réserves au procès-verbal.
 Elles étaient ainsi conçues: Eu
 Le manifeste qui vient d'être envoyé au Sénat Impérial
-aux fins de promulgation n'est pas émané selon la procé- ERUES
-dure fixée par le 4o de la Forme de Gouvernement du
+aux fins de promulgation n'est pas émané selon la procédure fixée par le 4o de la Forme de Gouvernement du
 13 avril 1869 pour la création des lois fondamentales en
 Finlande; d'autre part, aucun Finlandais compétent dans
 les questions de législation n'a pris part à la préparation de
@@ -1534,7 +1529,7 @@ présidents des quatre états.
 
 Le tsar refusa de recevoir et les députés du sénat et
 ceux des états. Quand le ministre Procopé lui lut!
-l'adresse du sénat, il se montra fort irrité qu'on püi le
+l'adresse du sénat, il se montra fort irrité qu'on pût le
 supposer capable de violer son serment. Du moment
 qu'il s'était réservé de décider quelles seraient les
 « affaires d'empire », c'était, disait-il, la meilleure
@@ -1785,14 +1780,14 @@ cinq personnes: M. Trarieux représentait la France et
 présidait la délégation; le professeur de droit Emilio
 Brusa, l'Italie; le professeur de droit Van der Vingt, la
 Hollande; le professeur de médecine Norman-Hansen,
-le Danemark; le professeur de géologie Brœgger, la Norvège; et le grand explorateur Nordenskjüld, la Suède.
+le Danemark; le professeur de géologie Brœgger, la Norvège; et le grand explorateur Nordenskjöld, la Suède.
 Les députés, arrivés à Pétersbourg le 26 juin, furent
 promenés de ministre en ministre, et finirent par recevoir le 2 juillet de Goremykine une réponse négative
 l'empereur ne voulait recevoir ni les députés ni les
 adresses. La députation revint par la Finlande, où elle
 fut reçue le 3 juillet à Helsingfors, et se dispersa à
 Stockholm. Les adresses ont été déposées à La Haye. (1)
-(1) Pour tout ce chapitre, on peut consulter dans la Finnländisché
+(1) Pour tout ce chapitre, on peut consulter dans la Finnländische
 Rundschau deux articles (Aus den Februar- und Märztagen des
 schwarzen Jahres) qui sont une adaptation des chapitres correspondants de Finlands nyaste historia. Sur l'adresse internationale, le livre de M. Van der Vlugt. Il est assez probable que les
 adresses sont par voie indirecte parvenues à l'empereur en copie.
@@ -1903,7 +1898,7 @@ Stjernvall-Walleen) aurait caché en 1878 au ministre de
 la guerre (comte Milioutine) la demande faite par la
 diète au sujet de ces quatorze paragraphes, pour éviter
 l'opposition du ministre, et arracher ainsi par tromperie la sanction impériale. Cette histoire, soulevée une
-première fois par le comité russe, fut portée par Koux [al [p. 67] opatkine à la connaissance de l'empereur (14 novembre
+première fois par le comité russe, fut portée par Koux [al [p. 67] ropatkine à la connaissance de l'empereur (14 novembre
 1898) et renvoyée par celui-ci à la diète.
 La diète nomma immédiatement deux commissions:
 lune dite de législation, qui se chargea d'examiner si
@@ -1919,7 +1914,7 @@ demandèrent alors si, devant la menace de voir la question militaire résolue p
 la diète ne devait pas refuser d'examiner les projets
 qui lui étaient soumis, pour ne pas prêter la main à
 l'illégalité possible. La majorité se rangea pourtant à
-Vavis contraire, et les travaux continuèrent.
+l'avis contraire, et les travaux continuèrent.
 
 Le 19 mai les deux rapports étaient distribués. La EN
 commission de législation avait mis en lumière et réfuté toutes les violations de la constitution, tacites ou for- VUE
@@ -2125,7 +2120,7 @@ automne 1899.
 J0UR:VAUX SUSPENDUS
 Durée en mois
 "Titre, lieu de publication fois fois fois fois Total
-(Uleäborg).
+(Uleåborg).
 Sanomat (Viborg).
 Pour la première moitié de 1900, les chiffres sont relativement plus modérés: sept suspensions seulement et
 aucune suppression. Mais cela tient en partie à la [p. 76] sévé-
@@ -2222,8 +2217,7 @@ fie général Bobrikoff se tourna aussi contre les associations et réunions. Le
 12) réunion étaient réglés par des dispositions assez libérales,
 qui ne concordaient pas du tout avec les tendances autoritaires du gouverneur-général. Il profita de
 deux occasions pour les faire restreindre partiellement. à 1° La loterie à l'occasion de la presse. Sur la demande
-de Bobrikoff, le tsar décida qu'à l'avenir le gouverneur- LLHÈSES
-( général aurait seul le droit d'autoriser des loteries, de
+de Bobrikoff, le tsar décida qu'à l'avenir le gouverneur-général aurait seul le droit d'autoriser des loteries, de
 quelque nature qu'elles fussent.
 
 Un dîner offert à M. Mechelin pour son soixantième 40)
@@ -2631,17 +2625,17 @@ systématiquement de Finlandais les services qui les touchent immédiatement. Au
 le ministre-adjoint Procopé fut remplacé par un [p. 97] Finlan-
 
 Vas, le comte Armfelt; mais celui-ci eut pour successeur, dans ses fonctions de chef de la chancellerie, un
-juriste russe, créature de M. de Plehwe, D. Ohrstrôm. AS
+juriste russe, créature de M. de Plehwe, D. Öhrström.
 En outre, le ministre se fit adjoindre pour missions
 spéciales un professeur de droit à l'Université de
-Jaroslav, Eduard Berendis, qui avait étudié le droit
+Jaroslav, Eduard Berendts, qui avait étudié le droit
 suédois. — A la fin de 1901 d'ailleurs, l'empereur « relevait de ses fonctions » le comte Armfelt, qui fut remplacé
-par Ohrstrôm. Un autre fonctionnaire finlandais, le
+par Öhrström. Un autre fonctionnaire finlandais, le
 baron Indrenius, quitta le secrétariat d'État pour succéder au directeur des douanes révoqué en 1901; il Vite
 fut remplacé par un Russe, ainsi qu'un troisième fonctionnaire mort dans l'automne de 1901. Lorsque, après
 l'assassinat de Sipiaguine, von Plehwe fut nommé
 ministre de l'intérieur, il conserva ses fonctions de
-ministre de Finlande; Ohrstrôm expédie les affaires A
+ministre de Finlande; Öhrström expédie les affaires A
 courantes.
 Quant à la chancellerie du gouverneur-général, elle
 . Se vide aussi peu à peu de Finlandais. — A la suite des
@@ -2650,8 +2644,7 @@ le général de Pont, avait donné sa démission, déclarant
 qu'il né voulait pas appliquer ces décrets illégaux. Il
 fut remplacé par le colonel von Minckwitz, chef de la
 chancellerie du gouverneur-général. Le poste vacant
-fut attribué à un oflicier de l'état-major russe en Fin- ATCATESS
-lande, le colonel Seyn, qui s'était fait connaître par des
+fut attribué à un oflicier de l'état-major russe en Finlande, le colonel Seyn, qui s'était fait connaître par des
 brochures et des conférences antifinlandaises. Puis vinrent les fonctionnaires russes chargés de missions
 spéciales. On s'ingénia à faire des choix blessants pour
 les Finlandais, en particulier celui du fils de Jeléneff. Et
@@ -2698,7 +2691,7 @@ lettre du 22 avril, le colonel Seyn avait noté que « des
 plaintes déposées contre le bailli Simola par des colporteurs russes prouvaient que Simola était incapable de
 remplir les fonctions qu'il occupait ». C'était sans
 doute le véritable motif de sa révocation.
-En face de cette russilication systématique et de cette
+En face de cette russification systématique et de cette
 introduction de l'arbitraire dans l'administration, le sénat, qui devrait défendre les droits des fonctionnaires. à
 finlandais, ne proteste pas, et même il se place par
 faiblesse du côté du gouverneur-général. Aucune protestation ni objection n'a eu lieu, ni contre les nominations, ni contre les révocations illégales. Bien plus,
@@ -3240,7 +3233,7 @@ tint du reste pas à cette mesure; le gouverneur-général
 en obtint de plus eflicaces. A la Noël 1901, le directeur
 général des douanes Winter et le directeur général du.
 service pénitentiaire Gripenberg étaient révoqués sans autre forme de procès. En mars 1902 ce fut le tour des
-membres de la direction médicale, du directeur de lenseignement Lindelôf et d'un inspecteur général, du chef
+membres de la direction médicale, du directeur de l'enseignement Lindelöf et d'un inspecteur général, du chef
 
 du bureau de statistique et du directeur des forêts.
 
@@ -3278,7 +3271,7 @@ ministre de la guerre, le régiment de dragons serait
 licencié et remplacé par un régiment russe de « dragons
 
 finlandais ». On ne tarda point à connaître les raisons
-véritables de ce licenciement. Dans une visite à Vüllmanstrand, lieu de garnison du régiment, le gouverneurgénéral s'était montré particulièrement grossier envers
+véritables de ce licenciement. Dans une visite à Villmanstrand, lieu de garnison du régiment, le gouverneurgénéral s'était montré particulièrement grossier envers
 le colonel Schauman, qui commandait le régiment de
 dragons (9 novembre). Celui-ci, froissé et de l'injustice
 et du ton de ces remarques faites par un supérieur,
@@ -3381,12 +3374,12 @@ demeure d'obéir. Sur résultats connus, on avait
 46 refus et 34 concessions.
 
 La déception du gouvernement fut certainement très
-vive. Celle du gouverneur Kaïgorodoff se tourna
+vive. Celle du gouverneur Kaigorodoff se tourna
 contre les personnes qui, lors de la seconde délibération,
 avaient proposé un second refus. Il les fit poursuivre
 devant les tribunaux (par exemple à Helsingfors, à
 
-Borgà, à Ekenäs, à Hangô). Mais il paraît bien probable
+Borgà, à Ekenäs, à Hangö). Mais il paraît bien probable
 qu'il recueillera partout des échecs: le tribunal de
 Hangô a acquitté la personne accusée, et condamné le
 ministère public pour fausse dénonciation à trois cents
@@ -3422,9 +3415,7 @@ de se soustraire à cette obligation en se faisant mettre
 en congé pour raisons de santé. Le 15 avril, jour où
 (1) Je dis expressément; car la loi de 1878 porte que les délégués
 communaux ne siègent que pour les opérations relatives à leur
-commune; dans l'esprit de la loi, leur présence est donc nécesL'saire.
-
-Pour la Finlande:
+commune; dans l'esprit de la loi, leur présence est donc nécessaire.
 [p. 126] devaient commencer les opérations du recrutement, deux
 commissions se trouvaient sans médecins. Le sénat, le!
 17 avril, décida de nommer à ces deux commissions
@@ -3456,7 +3447,7 @@ cette fois comme tant d'autres, les chefs montrèrent
 moins d'indépendance que leurs subordonnés. Le
 conseil de guerre le condamna au maximum de la
 peine: la mise en réforme (30 mai).
-[p. 127] Le plus difficile restait pourtant à faire. On s'était His è es procuré les tableaux de recensement et les commissions
+[p. 127] Le plus difficile restait pourtant à faire. On s'était procuré les tableaux de recensement et les commissions
 de recrutement. Il fallait se procurer les conscrits. Des
 efforts énergiques avaient été faits de part et d'autre.
 
@@ -3470,7 +3461,7 @@ opérations commençaient le 15 avril. Les nouvelles reçues dès les premiers j
 
 efforts du parti adverse avaient eu un succès trop réel et dont la responsabilité doit retomber pour une part sur le clergé. Mais partout ailleurs la majorité, et dans
 beaucoup d'endroits la totalité des jeunes gens refusait de se présenter à l'appel. Des incidents inattendus se produisaient. Dans le district de Tavastehus, où l'on
-commençait par la commune de Sääksmäki, les, délégués communaux protestèrent et se retirèrent; le
+commençait par la commune de Sääksmäki, les délégués communaux protestèrent et se retirèrent; le
 secrétaire de la commission se joignit à eux, et il fallut renoncer à terminer ce jour-là. Ailleurs, les jeunes gens se présentaient, déposaient une protestation en bonne
 et due forme, et se retiraient. D'autre part, il se révélait
 que la plus grande partie des jeunes gens présents
@@ -3517,9 +3508,9 @@ Halikko, Angelniemi, Kiükka et
 Éetala et-Kadisjoki::7.2: 0000
 Hura et Karinais. 012 eme
 
-Lemland et Lumparland......
-Hammarland et Eckerô.....
-Kumlinge, Brändô et Sottunga... 21 13 -
+Lemland et Lumparland........
+Hammarland et Eckerö ........
+Kumlinge, Brändö et Sottunga... 21 13 -
 Il ressort de suite de ce tableau qu'un bon nombre
 des conscrits ont refusé ou négligé de se présenter à
 l'appel de leur classe (voir plus loin les résultats d'ensemble). Mais l'état de choses réel est encore moins
@@ -3564,10 +3555,10 @@ Lies L'APPEL DE 1902
 
 Nyland fait savoir au public quelle est autorisée en pa- que, dans le cas où ces dé- reil cas par la loi à employer
 sordres viendraient à se re- ses armes, dont les effets,
-produire, il serait obligé de avecl'armement actuel, sont
+produire, il serait obligé de avec l'armement actuel, sont
 continuer à appliquer les effrayants.
 , dispositions du chapitre 16, Pour prévenir des sacri-
-6 du Code pénal général fices inutiles, j'invite les ci_ pourle Grand-Duchéde Fin- toyens à ne pas troubler
+§ 6 du Code pénal général fices inutiles, j'invite les ci_ pourle Grand-Duchéde Fin- toyens à ne pas troubler
 lande et du Décret Impérial l'ordre public, et surtout à
 du 20 janvier 1896 concer- ne pas permettre aux ennant le recours à la force fants et aux femmes de se
 armée. joindre aux attroupements.
@@ -3630,13 +3621,13 @@ nouvelles opérations. Le résultat est peu encourageant
 Gouvernement de Nyland
 Gouvernement de Vasa
 Jyväskylä, campagne, et Toivakka.
-Sumiais et Kongiskangas......
+Sumiais et Kongiskangas........
 J'ai réuni, pour plus de commodité, en un tableau
 unique les résultats de l'appel de 1902 tels qu'ils ont été
 
 [p. 144] publiés jusqu'à la date du premier juillet dans les Fria
 Ord. Voici les chiffres auxquels on aboutit
-Uleäborg.
+Uleåborg.
 Vasa.
 
 Comme on le voit, (r) le taux général des absences est
@@ -3656,7 +3647,7 @@ cas insignifiante. Le nombre total des communes est de
 à 85 [p. 145] un second (trois provinces) avec un taux
 
 20 °/,. Dans un quart des communes, aucun conscrit
-ne s'est présenté. À la date du 3 juin, le taux des absences était le suivant: Nyland 86,7; Uleäborg 91,3;
+ne s'est présenté. À la date du 3 juin, le taux des absences était le suivant: Nyland 86,7; Uleåborg 91,3; Vasa 85,6; Kuopio 82,3; Tavastehus 46,6; Viborg 44,0;
 
 Saint-Michel 41,4; Abo 17,0 °,. Les modifications
 survenues depuis lors n'ont pas influé sur le résultat
@@ -3760,7 +3751,7 @@ campagne en faveur de nouvelles ordonnances destinées
 [p. 150] plaignait que le finnois n'eût point dans les administrations la place qui lui revenait. Il est possible que
 ces plaintes fussent justifiées: je ne connais pas assez
 la situation pour en juger. Mais il était de toute manière
-très inprudent, au lendemain du manifeste de juillet
+très imprudent, au lendemain du manifeste de juillet
 1900, de soulever la question de nouvelles ordonnances.
 Quoi qu'il en soit, le sénateur Eneberg dressa l'hiver
 dernier un projet d'ordonnance, qu'il fit approuver de
@@ -4089,7 +4080,7 @@ seul port de Hangô, par les bateaux d'une seule compa- 1} à
 gnie, furent transportés, en 1899, 12.065 individus, au lieu er,
 
 Pour la Finlande
-[p. 164] de 2.500 en 1898 et de 3.655 en 1897. La statistique mencaelle est du reste encore plus instructive
+[p. 164] de 2.500 en 1898 et de 3.655 en 1897. La statistique mensuelle est du reste encore plus instructive
 Janvier.
 Ce chiffre de 12.065 individus ne représente d'ailleurs
 pas le total. Il faut y ajouter ceux qui sont partis par
@@ -4098,7 +4089,7 @@ se sont enfuis en passant la frontière suédoise ou en
 traversant le golfe de Bothnie sans passeports ni
 papiers réguliers. Officiellement on avoue 12.347 personnes, chiffre sûrement au-dessous de la réalité.
 La situation ne s'est pas améliorée depuis. Le chiffre
-annuel des émigrants pour le port de Hangôü reste toujours aussi élevé. Les données officielles sont en effet
+annuel des émigrants pour le port de Hangö reste toujours aussi élevé. Les données officielles sont en effet
 
 [p. 165] Années Émigrants 1899 12.357 1900 10.642 1901 12.659 Total 35.658 A ajouter: Janvier-mars 1902.
 avril 1902, environ.
@@ -4132,10 +4123,9 @@ presque déserts. Ce sont des familles entières qui émigrent, et probablement 
 sont déjà en Amérique. Il est inutile d'insister sur le
 double danger que cette situation présente pour la Finà
 
-[p. 167] lande. Danger économique par la disparition de la maïn-
-… d'œuvre agricole dans certaines régions; danger politique également, si le comité slave se met à acheter les
+[p. 167] lande. Danger économique par la disparition de la main-d'œuvre agricole dans certaines régions; danger politique également, si le comité slave se met à acheter les
 terres et à coloniser (ceci me paraît du reste peu vraisemblable).
-L'exemple donné par les émigrants ne peut évidemmentpas être suivi par tout le monde. Et il faut cependant trouver une attitude. On parle de « résistance
+L'exemple donné par les émigrants ne peut évidemment pas être suivi par tout le monde. Et il faut cependant trouver une attitude. On parle de « résistance
 passive ». Le mot est bien fait pour rassurer les esprits
 timides; en fait il n'y a de possible qu'une agitation souvent révolutionnaire. Les circonstances y conduisent du
 reste d'elles-mêmes. Etant donnée l'attitude du sénat,
@@ -4143,7 +4133,7 @@ le parti de la résistance est amené inévitablement à
 ruiner par sa propagande le principe d'autorité. D'autre
 part, l'insoumission au recrutement, de quelque nom
 qu'on veuille l'appeler, est une attitude révolutionnaire
-au premier chef. Il est désirable que les Finlandais perà sévèrent dans cette voie. Le sentiment du danger couru
+au premier chef. Il est désirable que les Finlandais persévèrent dans cette voie. Le sentiment du danger couru
 a rapproché les classes dirigeantes des autres, et il
 n'est pas impossible qu'il sorte de cette crise une agitaÀ tion en faveur de réformes politiques et sociales. La
 perception nette de cette nécessité mettra peut-être du temps à s'établir; mais il n'y a pas de meilleure école que celle de l'épreuve. Le rapprochement avec la Russie se fera sans doute aussi graduellement, mais pas au sens où le veulent les gouvernants. L'intérêt pour l'agitation en Russie grandit chez les Finlandais, en même
@@ -4310,7 +4300,7 @@ au Moyen-Age, ouvrage traduit sur l'exemplaire revu
 et corrigé de l'auteur par SALoMoN REINAcH, tome HI,
 domaines particuliers de l'activité inquisitoriale, un
 très fort volume de 900 pages très denses, À
-Les franciscains spirituels; Guillelma et Dolcino;les fraticelii à
+Les franciscains spirituels; Guillelma et Dolcino; les fraticelli;
 L'hérésie politique utilisée par l'Église, en particulier
 Jérôme Savonarole;
 L'hérésie politique utilisée par l'État, en particulier les
@@ -4435,7 +4425,7 @@ Vingtième cahier. — Les Universités Populaires
 4900-1901, IT, Départements, préface de Charles
 Guieysse, un cahier de 156 pages, deux francs
 
-JEAN DECK. — Pour la Finlande, mémoire et docu- fort cahier de 240 pages, trois francs cinquante
+JEAN DECK. — Pour la Finlande, mémoire et documents, vingt-et-unième cahier de la troisième série, un fort cahier de 240 pages, trois francs cinquante
 
 Les Cahiers servent des abonnements ordinaires à
 vingt francs et des abonnements de propagande à
@@ -4786,7 +4776,7 @@ membre de l'Institut.
 
 On se rappelle que le Comité catholique pour la
 défense du droit, presque seul parmi les catholiques,
-prit parti résolument pour la justice dans l'affaire Drey-
+prit parti résolument pour la justice dans l'affaire Dreyfus.
 
 L'Éclair du jeudi 24 juillet publiait cette lettre de
 M. René Goblet: Monsieur le directeur de l'Éclair,
@@ -5193,7 +5183,7 @@ Elle a été approuvée par l'unanimité des partis radicaux, radicaux-socialist
 les progressistes, attaquée avec violence par les nationalistes, les impérialistes, les royalistes et les cléricaux. A côté de leurs manifestations il faut placer les
 observations ou protestations de M. René Goblet, du
 Comité catholique pour la défense du droit, de MM. Gabriel Monod et Michel Bréal qui se sont joints à lui, et
-de quelques notabilités protestantes qui se sont agré-
+de quelques notabilités protestantes qui se sont agrégées à MM. de Mun et Denys Cochin.
 Fait notoire, si nous faisons abstraction du Comité
 catholique, de ses adhérents, et de M. Goblet, tous les
 réactionnaires, de M. Drumont à M. de Mackau, de M. Méhne à M. de Cassagnac, de M. François Coppée à M. Jules Roche, de l'abbé Gayraud à M. Jules Lemaître,
@@ -5204,7 +5194,7 @@ société civile et ont applaudi la légitimité de la force mise
 au service de ces droits. C'est là un fait gravé, car il ne
 
 (1) Ordre au préfet de mettre en demeure les congréganistes.
-de se retirer dans un délai de huit jours au siège de leur maisonmére.
+de se retirer dans un délai de huit jours au siège de leur maison-mère.
 
 [p. 215] constitue rien moins que le renversement des positions
 prises dans ces dernières années. Il permet d'établir que
@@ -5599,7 +5589,7 @@ par les lois sur l'enseignement.
 « Quant au droit d'ouvrir des écoles primaires, la
 
 [p. 228] Chambre sait à merveille qu'il est réglé par une loi
-spéciale. S'il s'agit d'enseignement supérieur, ilfaut
+spéciale. S'il s'agit d'enseignement supérieur, il faut
 une autorisation; s'il s'agit de l'enseignement primaire, il suffit d'une simple déclaration. L'école est « alors placée sous le contrôle et l'inspection de FÉtat,
 mais l'autorisation d'ouvrir une école primaire ne peut!
 être réglementée que par la législation spéciale à
@@ -5630,7 +5620,7 @@ d'autres, sinon des universitaires. En qui donc aurons-nous confiance? En ceux q
 car nous avons foi en elle, et nous avons foi en la raison. Nous n'avons pas à adopter la doctrine protectionniste des antisémites, celle qui dit: pour vaincre ENT
 24 notre adversaire il nous faut le lier: attachons le Juif et
 nous l'abattrons facilement. Ne sommes-nous capables LE
-Mais alors quelle liberté d'enseignement demandonsà nous? La liberté absolue, la liberté pour tous, y compris pour la raison, car aujourd'hui c'est elle qui est:
+Mais alors quelle liberté d'enseignement demandons-nous? La liberté absolue, la liberté pour tous, y compris pour la raison, car aujourd'hui c'est elle qui est:
 bâillonnée. Le jour où on aura fait la séparation de l'Église et de l'État, que le prêtre parle à l'enfant, LE
 
 1 qu'importe, puisque aussi bien, si on ferme son école,
@@ -5665,9 +5655,7 @@ celle que draine l'Église. Eh bien, la bourgeoisie anticléricale peut enlever 
 puissants, un de ses plus sûrs moyens de séduction.
 Pour cela, qu'elle ne contraigne plus le prolétariat à recevoir une assistance qu'elle est incapable de lui donner,
 qu'elle ne laisse pas l'Église l'attirer par la charité, le
-retenir dans ses écoles par le secours et par l'aumône.
-
-‘#4 [p. 231] Et nous en revenons ici à dire, ce que le parti socialiste semble aujourd'hui oublier, que la question du
+retenir dans ses écoles par le secours et par l'aumône. [p. 231] Et nous en revenons ici à dire, ce que le parti socialiste semble aujourd'hui oublier, que la question du
 cléricalisme ne saurait être résolue en dehors et indépendamment de la question sociale; qu'on ne peut
 enfin libérer de la servitude religieuse ceux qui vivent
 dans la servitude patronale. Mais que le monopole de
@@ -5822,11 +5810,9 @@ excessive; il est homme de talent; il fabrique [p. 237] abon-
 damment le calembour, surtout le calembour littéraire.
 Croyez bien qu'aujourd'hui, tout occupé à régenter la
 congrégation qu'il vient de fonder sur le sable des
-grèves, il n'y pense déjà plus. “ee
-Le: Il est pénible qu'un homme de votre âge, de votre
+grèves, il n'y pense déjà plus. Il est pénible qu'un homme de votre âge, de votre
 culture, de votre autorité, de votre passé, un père de
-famille, ramasse un calembour d'un jeune amuseuret
-résiste, cela pouvait vous arriver; mais devenir téryste.
+famille, ramasse un calembour d'un jeune amuseur et nous le présente comme un principe d'action. Devenir jaurésiste, cela pouvait vous arriver; mais devenir téryste.
 Vous faites appel dans l'avant-dernier paragraphe et
 dans le dernier, dans les paragraphes péroratoires, à la
 peur. Vous serez écouté. On ne fait jamais en vain

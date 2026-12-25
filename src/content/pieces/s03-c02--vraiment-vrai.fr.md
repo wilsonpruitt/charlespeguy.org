@@ -76,7 +76,7 @@ Paris.
 Nous souhaitons que les cahiers nivernais naissent et se vivent justes, vrais, utiles, prospères, libres, qu'ils travaillent solidairement avec nous, mais qu'ils soient libres de nous aussi.
 Le Gérant : CHARLES PÉGUY
 
-À Ce cahier a élé composé et tiré au tarif des ouvriers syndiquës
+À Ce cahier a été composé et tiré au tarif des ouvriers syndiquës
 
 Bee Le: prix de nos abonnements ordinaires est à peu près
 égal au prix de revient; le prix de nos abonnements de

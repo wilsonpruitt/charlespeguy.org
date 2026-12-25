@@ -79,16 +79,16 @@ de là-bas reconnus soudain loin du pays, retrouvés, au.
 nord, au sud, à l'ouest, à travers tout ce qui reste du
 territoire national, et qu'on prolonge instinctivement,
 tout de suite, du souvenir de leur origine Staehling?
-Flach? Strasbourg; Kocchlin? Engel? Mulhouse;
-Gauckler? Wlssembourg; Blcch? Saïnte-Marie-aux-
-Mines...-— des chefs d'usine interpellant leurs ouvriers
-dans le dialecte de Schtlke (t) ou celui de Dornach(2>;
-des rapports de contremaîtres orthographiés à l'alsacienne; Ics« kilbés»(3)dcs environs de Bei-Abbès où les
+Flach? Strasbourg; Koechlin? Engel? Mulhouse;
+Gauckler? Wissembourg; Blech? Sainte-Marie-aux-Mines...
+— des chefs d'usine interpellant leurs ouvriers
+dans le dialecte de Schilke (1) ou celui de Dornach (2);
+des rapports de contremaîtres orthographiés à l'alsacienne; les « kilbés » (3) des environs de Bei-Abbès où les
 légionnaires alsaciens s'amusent comme dans leurs
 villages; ceux qui reviennent, d'Afrique ou d'Asie,
 glorieux d'un peu de gloire française quand même,
 mais qu'une frontière impitoyable arrête à quelques
-quarts d'heure de la mal ion où leurs « vieux » voudraient encore une fois les icvor: ceux qui ne reviennent pas...; le chez-nous qui surgit soudain, parce
+quarts d'heure de la mal ion où leurs « vieux » voudraient encore une fois les revoir; et ceux qui ne reviennent pas...; le chez-nous qui surgit soudain, parce
 qu'un professeur dans sa chaire, un avocat à la barre,
 un colonel devant le front de son régiment ont prononcé
 les mots les plus simples, les plus banals, mais en
@@ -97,10 +97,10 @@ d'une certaine manière où l'on a senti tout à coup, avec
 un frisson, vibrer le passé; le petit marchand d'en face,
 sous ma fenêtre, qui n'a « jamais voulu y retourner
 pour ne pas voir les Prussiens chez lui », et cet autre,
-ancien instituteur à Obcrmodern, « non-replacé » en
+ancien instituteur à Obermodern, « non-replacé » en
 France, qui pousse une petite voiture des « quatre-
 
-(i) Dénomination populaire de Schilligheim, prés de Strasbourg.
+(i) Dénomination populaire de Schiltigheim, près de Strasbourg.
 (a) Faubourg de Mulhouse.
 (1) Fête du village », dans le Haut-Rhin.
 
@@ -302,16 +302,16 @@ de revivre en restant à France: Elbeuf allait s'enrichir de tout ce que perdit 
 
 L'activité industrielle de Bischwiller avait son origine
 au début du dix-septième siècle. Hameau bâti autour
-d'une ferme de l'évôché de Strasbourg (Btschoçlswiler,
-Episcopl villa), Bischwiller n'avait été longtemps qu'une
-seigneurie sans importance, maintes fois yeHqM$ ou
+d'une ferme de l'évêché de Strasbourg (Bischoviswiler,
+Episcopi villa), Bischwiller n'avait été longtemps qu'une
+seigneurie sans importance, maintes fois vendue ou
 engagée à des nobles du pays. Survient la Réforme,
 cause générale dont les répercussions locales vont
 déterminer toute la suite des destins de Bisçhwilier.
 Non loin de là, au débouché d'un col des Vosges, mais
 sur leur versant occidental, une ville neuve s'éleva
 bientôt, Phalsbourg, oeuvre du comte palatin Jean-
-George de Veldençe, refuge largement ouvert aux prç.
+George de Veldence, refuge largement ouvert aux prç.
 
 l'exode
 [p. 32] testants persécutés de France et des Pays-Bas, indus*
@@ -345,7 +345,7 @@ par les premières colonnes de réfugiés, « il y avait
 
 », [p. 33] dit un jour le D"" Luroth, on bon administrateur de
 Bischwiller, « il y avait un levain qui devait, tôt on
-tard, faire lever toute la pâte ». Lorsqu'on 1811 l'admirable préfet que fnt Lezay-Maraésia se fit rendre
+tard, faire lever toute la pâte ». Lorsqu'on 1811 l'admirable préfet que fut Lezay-Marnésia se fit rendre
 compte de la situation industrielle de Bischwiller, la
 ville comptait près de habitants, la population
 ouvrière était de 1.700 personnes, dont 1.100 occupées
@@ -376,9 +376,9 @@ anciennes et six rues nouvelles, d'une largeur uniforme, sur un plan d'alignemen
 petites maisons commodes, peu coûteuses, à simple
 rez-de-chaussée, qu'il fallut, souvent, surbâtir par la
 suite. ... Tout à coup, par un matin d'été, l'écho de canonnades proches, puis, l'après-midi, des lueurs d'incendie
-du côté de Froeschwiller, un cheval au galop, sans
-maître, revenant, affolé, vers son campementde l'ayant»
-veille, quelques malheureux en fuite, et, le lendemain
+du côté de Frœschwiller, un cheval au galop, sans
+maître, revenant, affolé, vers son campement de
+l'avant-veille, quelques malheureux en fuite, et, le lendemain
 matin, un peloton de dragons badois, pistolet au poing,
 par les rues de la petite ville. C'en est fait de la prospérité de Bischwiller. On ne construira plus de quartiers nouveaux, on n'aura plus besoin de surbâtir les
 rez-de-chaussée.
@@ -386,9 +386,9 @@ rez-de-chaussée.
 Mais Bischwiller était, comme toute l'Alsace, ardemment française. Faut-il dire aussi qu'elle mettait quelque
 coquetterie à garder un air révolutionnaire, et que son
 humeur indépendante devait mal augurer de l'avenir?
-L'Alsace, l'Alsace des Dix Villes Libres, de la Répuhouse, l'Alsace de la Marseillaise allait tomber
+L'Alsace, l'Alsace des Dix Villes Libres, de la République de Strasbourg et de la République de Mulhouse, l'Alsace de la Marseillaise allait tomber
 sous un joug étranger, le plus rude qui fût. Or, dans
-l'Alsace démocratique, les Bischwillérols se vantaient
+l'Alsace démocratique, les Bischwillérois se vantaient
 particulièrement de n'avoir pas, en 1793, arboré le
 
 [p. 35] drapeau blanc à l'approche des Autrichiens, d'avoir
@@ -411,7 +411,7 @@ brillants orateurs de la Chambre et un des plus vaillants défenseurs des libert
 rencontre et le salua avec des transports de joie... Le vieux et
 Infatigable athlète du régime représentatif... harangua la foule
 d'une voix vibrante d'émotion et de bonheur... Ses paroles,
-rehaussées par l'éclat d'une belle této de vieillard, dont la longue
+rehaussées par l'éclat d'une belle tête de vieillard, dont la longue
 chevelure blanche flottait au vent, produisirent une véritable
 Ivresse de bonheur chez la population... » Quand il mourut, en
 « un service commémoratif fut célébré en son honneur à
@@ -454,7 +454,7 @@ de sa personne... Raisons et raisonnements qui
 
 (1) Voir pages a5,91, et Annexe IV.
 
-[p. 37] soutenaient l'élan» premier, mais n'ôtalent rien à sa
+[p. 37] soutenaient l'élan» premier, mais n'ôtaient rien à sa
 beauté. On voulait, et on pouvait partir; on s'y décida,
 sans hésitation, non sans angoisse. Malgré tout, l'avenir
 était incertain. Ne serait-il pas plus hasardeux de
@@ -516,11 +516,11 @@ premières; ou, du moins, une d'entre elles, très usitée à
 Bischwiller, ne l'était pas du tout à Elbeuf: la Mousse,
 c'est-à-dire les parties de laine trop courtes pour
 contribuer à la formation du ruban de peigné et qui
-tombent des machines au cours du pelgnage; dérivés
+tombent des machines au cours du peignage; dérivés
 de la laine-mère dont on peut tirer parti, soit en les
 employant seuls, soit en les mélangeant, au cardage,
 avec de la laine-mère. Différence, enfin, dans les procédés de fabrication. Jusqu'en 1871, la plupart des
-industriels clbeuviens étalent ce qu'on appelle des
+industriels elbeuviens étaient ce qu'on appelle des
 « fabricants en chambre tout se faisait à façon,
 depuis le nettoyage de la laine jusqu'au tissage des
 draps, ils n'avaient chez eux aucun outillage, mais
@@ -533,9 +533,9 @@ au contraire, étaient de l'école de Mulhouse: ils
 apportaient et ils mirent en pratique à Elbeuf la formule moderne de la concentration dans les grandes
 Sans doute, l'action ne fut pas unilatérale, l'influence
 
-[p. 40] ne vint pas des Blschwillérois seuls; il y eut pénétration réciproque. Au bout de quelque temps, les Blschwillérois fabriquèrent de la « nouveauté », comme les
-Elbcuviens; l'usage de la Mousse se répandit; l'expérience et l'habileté des façonniers elbcuviens dans chacune des opérations distinctes où ils se spécialisaient
-depuis des siècles, assurèrent le goût des Blschwillérois,
+[p. 40] ne vint pas des Bischwillérois seuls; il y eut pénétration réciproque. Au bout de quelque temps, les Bischwillérois fabriquèrent de la « nouveauté », comme les
+Elbeuviens; l'usage de la Mousse se répandit; l'expérience et l'habileté des façonniers elbeuviens dans chacune des opérations distinctes où ils se spécialisaient
+depuis des siècles, assurèrent le goût des Bischwillérois,
 rendirent plus difficile à contenter leur désir du fini et
 du parfait... Mais — pour n'insister que sur un point —
 cette lointaine spécialisation, contraire à l'esprit
@@ -543,7 +543,7 @@ moderne du travail, n'était pas sans danger: elle
 avait brillamment réussi à Elbeuf, de nombreux fabricants lui devaient leur renommée et leur fortune;
 aussi ne tenaient-ils guère à changer de système, étant
 assez riches pour se laisser vivre, c'est-à-dire pour
-mourir lentement; tandis que les Blschwillérois avaient
+mourir lentement; tandis que les Bischwillérois avaient
 besoin de mettre en oeuvre toutes leurs ressources
 d'initiative et d'énergie, s'ils voulaient s'implanter
 là où ils s'étaient transplantés; et l'on peut dire que la
@@ -641,8 +641,7 @@ espoirs que la guerre a brisés.
 
 de faire autrement. Un» d'entre elles, apprenant le mariage d'une
 Jeune de la bourgeoisie Indigène avec un Allemand, disait en
-son dialecte: Ieh thaï mteh awer schâme, wenn leh Mamsell «car,
-elner tu hlrolhel » « J'aurais honte, si j'étais une demoiselle,
+son dialecte: « Ich thät mich awer schäme, wenn ich e Mamsell wär, so einer zu hirothe! » « J'aurais honte, si j'étais une demoiselle,
 d'en épouser un comme çà! »
 
 [p. 44] Elbeuf. Le chiffre d'affaires des Bischwiliérois est*
@@ -688,7 +687,7 @@ me maîtrisais mal, je me sentais fébrile, je me croyais
 là-bas, chez eux, chez moi... Ils se sont longtemps
 mariés entre « pays » (et cette tradition non plus n'est
 pas perdue): Philippe Oser, d'Oberhoffen, avec Julie
-Danner, de Bischwiller; Françok ochiellein, de Lembach, avec Sophie Dott, de Bischwiller; Mathias Nonnenmacher, tisseur, à Niederschoeftblsheim, fils de
+Danner, de Bischwiller; François Schiellein, de Lembach, avec Sophie Dott, de Bischwiller; Mathias Nonnenmacher, tisseur, à Niederschæffolsheim, fils de
 Mathias et de Catherine Kieffer, avec Sophie Kugelmann, épinceteuse, née à Bischwiller, fille de Georges
 et de Sophie Danner. Et quels témoins Constant Jehl,
 Jacques Becht, Charles Danner, Antoine Zipfel, Jacques'
@@ -735,12 +734,12 @@ fallu, pour cela, parler, écrire, apitoyer, attendre, peut-être [p. 47] aussi 
 montrer aux camarades de quoi on est capable, pour
 venir les rejoindre... Ils firent la route en trente-trois
 jours. A la frontière, le douanier français était de
-Haguenau; près de Châlons, ils eurent affaire à un gendarme qui était de Mulzig: bienheureux hasards, qui
+Haguenau; près de Châlons, ils eurent affaire à un gendarme qui était de Mutzig: bienheureux hasards, qui
 redonnaient de l'entrain à toute la troupe. Par contre, il
 arrivait qu'on restât trois jours sans entendre le parler
 du pays. Alors Philomène pleurait... Oui, je le sais, ce
-drame éternel est déjà dans Virgile: Nos patriaefines et
-dulcla linquimus arva. Mais Virgile est bien loin; tandis
+drame éternel est déjà dans Virgile: Nos patriae fines et
+dulcia linquimus arva. Mais Virgile est bien loin; tandis
 que Bischwiller, c'est de notre histoire à nous, de notre'
 chair, et de notre cœur. eceur.
 
@@ -815,14 +814,14 @@ pour la construction des maisons, des pâturages pour
 leurs grands et petits bestiaux. Efficace « publicité ».
 Il en vint de partout, de Lorraine, de Metz, du Barrois,
 des Ardennes, des Pays-Bas. Lui, assistait, passionné,
-à la réalisation de sa ville — Vfahburg, la Ville du
+à la réalisation de sa ville — Pfalzburg, la Ville du
 Palatin, — ou, quand il s'en éloignait, se faisait
 adresser des rapports détaillés, la liste des arrivants,
 « les noms de ceux qui bâtissent « ce iourd'huy
 il» d'avril 1672 «... Me Hance, forestier, Monsr de
-Confian, Anthoine le Picard, George de Doulouard,
+Conflan, Anthoine le Picard, George de Doulouard,
 cordier, Le petit boucher, Le gros tanneur, Quentin le
-masson, George le charpentier, Alleman... « tous
+masson, George le charpentier, Alleman... »; « tous
 
 (1) En français et en allemand.
 
@@ -836,7 +835,7 @@ heures au Rhin, en une journée à la Sarre, en trois
 jours à la Moselle, en quatre à la Meuse, à la Marne ou au Danube; à peine davantage pour la Seine, le Rhône,
 la Loire. Quelques routes nouvelles à créer, de Phalsbourg à Spire, à Énsisheim, à Blamont, et l'on rejoindra
 facilement par là les communications régulières avec
-Augsbourg et Vienne, Innsbrûck et l'Italie, Nancy,
+Augsbourg et Vienne, Innsbrück et l'Italie, Nancy,
 Lyon et Paris. Toutes les matières premières, Phalsbourg
 les a sous la main, ou les aura: la laine, des marchés
 de Brumath, Saverne, Haguenau, a pris dès longtemps
@@ -851,7 +850,7 @@ près de trois siècles, dont un savant ingénieur strasbourgeois, l'illustre Sp
 conçues « pour la perte des pauvres gens et contre
 l'ordre de Dieu »... Jean-George avait pu, pendant plus
 
-Petite-Pierre, Revue d'Alsace 1880, pages 100-ioj; WOLFRAM, op. cit.,
+Petite-Pierre, Revue d'Alsace 1880, pages 100-104; WOLFRAM, op. cit.,
 
 page 241. [p. 55] de dix ans, tout à son aise, bâtir, réglementer et rêver.
 Hélas! ce grand administrateur avait mal administré.
@@ -878,10 +877,10 @@ de paroistre sur les rangs pour soutenir l'honneur de
 voire religion qui tombe par terre?... » Qu'est-ce donc
 que des ministres « ainsi subjects, ou plustost esclaves
 d'un tas de savetiers », d'une « racaille d'artizans », qui
-peuvent, « s'il leur plafst, vous déministrer, et casser
+peuvent, « s'il leur plaist, vous déministrer, et casser
 aux gages?... O le brave Consistoire!... » Mais, si
 «enserré» qu'il soit «dedans une contradiction aperte»
-ou « accroché par la serre de quelque prelgnant enthymème », « le monstre, estendu demy-mort aux pieds de
+ou « accroché par la serre de quelque preignant enthymème », « le monstre, estendu demy-mort aux pieds de
 la vérité, par excès d'obstination ne se veut pas
 
 [p. 56] rendre, encore qu'il donne la pistole et rende ses
@@ -903,17 +902,17 @@ payait d'énormes tributs comme contribution aux ennemis, à moins que ce ne fû
 (1) a La religion prétendue mourante à Pfalzbourg entre les mains
 de ses médecin et ministre d'un coup de pistole le ta avril ifot,
 après avoir esté vaincue diverses fois par disputes entre le
-Nicolas Oudé Jésuite, et le sieur Brasl ministre, comme il est icy
-narré fldellcraenl par M'* Dominicque Didetot Théologien Curé à
-Pfallzbourg — Au Pont-à-Mousson, par Charles Marchant,
-Imprimeur de Son Altesse. — Cf. également dans ^Encyclopédie
+Nicolas Oudé Jésuite, et le sieur Brasi ministre, comme il est icy
+narré fidellement par M'* Dominicque Didetot Théologien Curé à
+Pfaltzbourg », — Au Pont-à-Mousson, par Charles Marchant,
+Imprimeur de Son Altesse. — Cf. également dans l'Encyclopédie
 des Sciences religieuses de Lichtenberger (art.: Lorraine), d'autres
-titres non moins expressifs: a llalaam et son compagnon arrestes
+titres non moins expressifs: « Balaam et son compagnon arrestez
 par l'espée de l'ange de Dieu, ou les sieurs Nie. Oudé jésuite et
-Dominique Didelot curé Pfallzbourg, frappez par le glaive
+Dominique Didelot curé à Pfaltzbourg, frappez par le glaive
 à deux tranchants de J.-C. l'ange du grand conseil », etc., par Jean
-Brazl, ministre de la Parole de Dieu en l'Église réformée dudit
-Pfallzbourg; « Colonne de Diamant érigée sur le cénotaphe, ou
+Brazi, ministre de la Parole de Dieu en l'Église réformée dudit
+Pfaltzbourg; « Colonne de Diamant érigée sur le cénotaphe, ou
 tombeau vide basti par Est. Bouchard, hérétique, à trois
 facultés de médecine, grec et poésie, enrichie de notes et apostilles », par te R. P. Nie. Oudé de la Compagnie de Jésus, Pont-à-
 Mousson, Dans la Religion prétendue mourante, le R. P. Oudé
@@ -926,9 +925,9 @@ borgne entre les aveugles ».
 [p. 57] payait pour le rachat de pillages que ce rachat n'empêchait point, payait et voyait sa maison brûler au départ
 des troupes, payait et mangeait des racines, des feuilles
 sèches, parfois des cadavres: par les chemins qui descendaient de Phalsbourg dans la plaine, un certain
-capitaine Rflst, surnommé La Plante, chef de partisans,
-incorrigibills adalter, môrdrischer concussor, distribuait la mort aux passauts de toutes les conditions,
-sowohl publicis als prlvatis, ohne distinction, dit le procureur qui l'accabla sous des épithètes en trois langues,
+capitaine Rüst, surnommé La Plante, chef de partisans,
+incorrigibilis adulter, môrdrischer concussor, distribuait la mort aux passauts de toutes les conditions,
+sowohl publicis als privatis, ohne distinction, dit le procureur qui l'accabla sous des épithètes en trois langues,
 quand il fut pris, au bout de dix ans.
 A travers toutes ces vicissitudes, la marche de la
 France se dessinait, continue, persévérante, sûre de soi,
@@ -948,7 +947,7 @@ fut fortifiée: une ceinture de bastions et de demi-lunes,
 
 (1) Article XIII du texte du traité. Cf., pour la continuité de ce
 dessein de la France, article XIV du même traité: « Est convenu en
-oulre,que lechemin cy-dèssuscommencera depuis le dernier village
+outre, que le chemin cy-dessus commencera depuis le dernier village
 du Paîs Messin entre Metz et Vie, jusques à Phalsbourg Inclusivement, et appartiendra en toute souveraineté à Sa Majesté sans
 aucune Interruption pour la longueur, et aura de largeur demi
 
@@ -965,7 +964,7 @@ tête de route, par où relier plus commodément à
 l'intérieur du royaume l'Alsace française Au commencement du règne de Louis fût jetée entre Saverne
 et Phalsbourg, entre l'Alsace et la Lorraine, cette
 somptueuse et robuste chaussée, grimpante sans
-rudesse grâce à ses serpeatements habiles, chef-d'oeuvre
+rudesse grâce à ses serpentements habiles, chef-d'oeuvre
 de l'art des routes, qui fut fort à la mode parmi les
 contemporaines (elles portèrent des chaînes en spirales
 à la montée de Saverne) et qui fait encore aujourd'hui
@@ -980,7 +979,7 @@ donner seur et libre passage par ses Etats aux Armées de
 Sa Majesté pour entrer en Allemagne... ultérieurement,
 article des Lettres patentes du duc Léopold l" à la suite du
 traité du ai janvier 1718: nomenclature, modifiée, des villages qui
-seront compris dans la a demi lleuê de route » à laquelle le roi de
+seront compris dans la a demi lieuë de route » à laquelle le roi de
 
 France a droit. [p. 59] passer dans le bruissement des feuilles le rythme délicieux et mélancolique des Trois Marches de Marbre
 
@@ -1007,9 +1006,9 @@ périls: passer sous son canon, laisser la place
 derrière soi, menaçante, peiner sur des chemins de
 fortune, comme celui qui s'appelle encore dans le pays
 
-(1) Wahrheit und Diehtung, livre 10: c... gelangten wir frûh den
-andern Morgen elnem ôffenllichen Werk, das hochst wûrdig
-den Eingang eln maehtiges Kônigreich erôffnet »
+(1) Wahrheit und Dichtung, livre 10: c... gelangten wir früh den
+andern Morgen zu einem öffentlichen Werk, das höchst würdig
+den Eingang in ein mächtiges Kônigreich eröffnet. »
 
 [p. 60] Chemin des Cosaques ou des Alliés; la grande
 chaussée, seule pratique pour des armées et leurs
@@ -1075,14 +1074,13 @@ de la maréchale Lobau; — CASTOXAMB, op. cit., page
 
 l'exode
 [p. 62] électoral il siège aux assises ou répartit de:
-indemnités; lieutenant Cabanier, commandant Colli
-gnon, capitaine Lang, capitaine Lebrun,' « jurés non
-électeurs », général Thierry, capitaine Nicolinl, du jury
+indemnités; lieutenant Cabanier, commandant Collignon, capitaine Lang, capitaine Lebrun,' « jurés non
+électeurs », général Thierry, capitaine Nicolini, du jury
 d'expropriation; l'un même, le colonel Uhrich, délégué
 cantonal au demeurant, se découvre archéologue, envoi»
 des notices à la Société d'Archéologie Lorraine sur
 deux Mercures et un cippe votif à Jupiter et Apollon
-qu'il a rencontrés dans les « montagnes qui avoisinen
+qu'il a rencontrés dans les « montagnes qui avoisinent
 Phalsbourg » ()... S'il avait des fils, 11 rêvait pour
 eux un avancement qu'il n'avait pas eu lui-même — forme
 militaire du rêve éternel des pères — et souvent
@@ -1091,9 +1089,8 @@ de militaires ou de bourgeois, de capitaines en retrait*
 on de portiers-consignes, de serruriers ou d'aubergistes, il y en avait partout à travers le territoire;
 de Phalsbourg on les suivait, on en savait le nombre,
 qui ils étaient, où, sans avoir besoin de l'Annuaire, par cœur; Uhrich, l'autre, le frère du retraité? général
-commandant la 16* division, à Rennes (a); Micheler?
-Rome, commandant la 2* brigade de la division d'occu
-pation; Charras? en exil, après avoir été lieutenant
+commandant la 16* division, à Rennes (2); Micheler? à
+Rome, commandant la 2* brigade de la division d'occupation; Charras? en exil, après avoir été lieutenant
 colonel à trente-huit ans; Hirsch? capitaine à Versailles, au 2* régiment des grenadiers de la garde
 Gangloff? au 40* de ligne; et Logerot (3), le gendre
 de madame Lecker, et les trois fils du sacristain Strauch..
@@ -1110,7 +1107,7 @@ de ligne, qui revenait de Crimée... » Leurs remparts,
 leur garnison, ils les aimaient comme leur raison d'être.
 Ils les aimaient, non sans orgueil: il y avait quelque
 chose d'eux-mêmes, d'eux tous et de la cité dans le
-Conscrit dei8i3, dans le Blocus, dans 1 l'aier/oo,dans
+Conscrit dei8i3, dans le Blocus, dans Waterloo, dans
 toute l'œuvre d'Erckmann-Chatrian, Phalsbourgeois de
 Phalsbourg ou Lorrain d'à côté; il ne leur déplaisait
 point que leur petite ville — trois cents mètres à peine
@@ -1141,7 +1138,7 @@ garnison: un régiment remplacé par un bataillon, par
 un dépôt, par quatre compagnies qui ne formaient pas
 corps, et tout le monde allait rappelant l'ardeur des
 républicains de 48, de M. Germain, qui ne jurait que
-par Charras, d'Krckmann (1), du D'" Léman; qu'au
+par Charras, d'Erckmann (1), du D'" Léman; qu'au
 10 décembre Phalsbourg avait « voté Cavaignac » (2),
 et qu'au passage du prince-président, en on avait
 un peu trop crié: « Vive la République! »... Ils
@@ -1169,7 +1166,7 @@ Cavaignac, 1.733. (Journal de la Meurthe et des Vosges, du
 
 [p. 65] soldat originaire du pays, des Quatre-Vents, entre en
 ville, affolé, avec d'autres, qu'il a ramenés par la vallée
-de Dossenhcim; après ceux-là, dans la nuit, quelques
+de Dossenheim; après ceux-là, dans la nuit, quelques
 cuirassiers, misérables débris des charges immortelles...
 C'est la défaite qui passe, maintenant. Le matin du 7, à
 cinq heures et demie, le Maréchal lui-même. L'homme
@@ -1191,7 +1188,7 @@ dit: « Si l'ennemi vient jusqu'à nous, nous le recevrons en Phalsbourgeois, je
 Les troupes d'investissement se succèdent autour de
 la ville, les parlementaires aux bastions, toujours en
 vain. Des nouvelles circulent, vraies, fausses, communiquées par les parlementaires, apportées par des
-mobiles qui viennent rejoindre leur poi#% nées on ne
+mobiles qui viennent rejoindre leur poste, nées on ne
 sait où, partout, nulle part, dans l'air qu'on respire:
 le roi Victor-Emmanuel arrive au secours de la France;
 le prince Charles, devant Metz, a demandé i*< armistice
@@ -1201,7 +1198,7 @@ l'exode
 80,000 [p. 66] hommes, — verbe à double sens qui échauffa
 également les optimistes et les pessimistes; grande
 victoire de Mac-Mahon à Chaumont, le kronprinz prisonnier; proclamation de la République; bataille du
-Mont-Valérfen, 160.000 Prussiens hors de combat. Pendant ce temps, le canon tonnait toujours du côté de
+Mont-Valérien, 150.000 Prussiens hors de combat. Pendant ce temps, le canon tonnait toujours du côté de
 Strasbourg: une sortie? une bataille, et Strasbourg
 débloquée? — On ne sait rien. Un troisième bombardement, le août; un quatrième, le septembre; un
 cinquième, le 25 novembre... On sait, maintenant; on
@@ -1293,7 +1290,7 @@ esprits la place éminente, la prise des âmes par des
 traditions étrangères, hostiles... Oui, vraiment, tout les
 poussait dehors. Il y avait sans doute une philosophie
 dans l'article 2 du traité; rester Français dans Phalsbourg allemande, rude entreprise, peut-être... Alors,
-tout doucement, presque en cachette, on allait à Miltelbronn, à une demi-heure de marche, chez le comptable
+tout doucement, presque en cachette, on allait à Mittelbronn, à une demi-heure de marche, chez le comptable
 de la carrière, ancien séminariste, passionné de géométrie, qui enseignait la terminologie française des
 mathématiques; ou, à Phalsbourg même,chez le rabbin,
 qui redressait le dominons en dominus; puis, un beau
@@ -1405,7 +1402,7 @@ verbe haut... Un jour,après quatre mois de tumulte qui
 l'avaient laissé tranquillement identique à lui-même,
 il vit arriver, billet de logement en main,... des chasseurs de Brunswick. Quelle mystérieuse lueur dissipa
 soudain les fumées de son cerveau? A ceux-là rien ne
-fut permis. S'ils s'agitaient dans la petite comy. s'ils
+fut permis. S'ils s'agitaient dans la petite cour, s'ils
 faisaient trop de bruit en jouant aux cartes, s'ils
 criaient, même s'ils riaient un peu fort, notre homme
 mettait un doigt sur ses lèvres et prononçait, correctement: « On n'ose pas »... Je n'ai jamais revu Phalsbourg sans penser à ce geste d'un simple... La ville est
@@ -1429,9 +1426,8 @@ fortifié, Belfort porte un nom qui dépeint son séculaire
 aspect et qui résonne de toute son histoire (1). A vrai
 dire, on rencontre dans la ville les vestiges d'un
 
-(1) Cf. ScnoerrLiN, AlsaUa tlluslrata, tome II, page 4(:
-amoenttate sttus, tel praestanlla munltlonts, nomen suum
-fidelur — et Mémoires de deux voyages, op. dl., page: a (Test
+(1) Cf. Schœpflin, Alsatia illustrata, tome II, page 44: « Castrum ab amœnitate situs, vel praestantia munitionis, nomen suum
+traxisse videtur »; — et Mémoires de deux voyages, op. dl., page: a (Test
 une des clefs de l'Alsace, et la situation avantageuse de son
 château lui a fait donner le nom de Belfort. »
 
@@ -1442,16 +1438,16 @@ de quelques seigneuries de la haute Alsace pour le
 récompenser du traité des Pyrénées, forge alors ruinée
 par les guerres, aussitôt relevée par les soins du
 cardinal, puis exploitée par ses héritiers. Aujourd'hui
-encore, si l'usine d'ouire-Vosgcs qui s'est installée, il y
+encore, si l'usine d'outre-Vosges qui s'est installée, il y
 a vingt-cinq ans, dans les débris de l'établissement de
 Mazarin, jouit d'un droit de prise d'eau d'un mètre
 dans l'étang de Malsaussé, c'est en vertu d'une autorisation consentie, le 2 juillet 1671, par les propriétaires
 de l'étang, à « Mgr Armand Charles, duc de Mazarini,
 pair de France et comte de Belfort »... Mais la forge de
 Mazarin ne fut jamais qu'un bien de famille. Belfort
-était ville de guerre, et le resta. « Alsatiae et Lolharingiae securitas de ce litre l'honorait déjà, peu
+était ville de guerre, et le resta. « Alsatiae et Lotharingiae securitas »: de ce litre l'honorait déjà, peu
 après la paix de Westphalie, une médaille commémorative de l'entrée des Français. Sous ces murs, dans
-une maison du Valdoio, Turenne dormit sa dernière
+une maison du Valdoie, Turenne dormit sa dernière
 nuit avant son intrépide chevauchée de l'autre côté des
 Vosges, dont les Impériaux devaient apprendre, trop tard
 pour eux, l'étonnante nouvelle. Quelques mois après, en
@@ -1471,7 +1467,7 @@ la résistance civique fut menée par 1' « inspecteur des
 bâtiments du district », un Strasbourgeois de naissance, carrure et coeur de soldat: Kléber; en 1814» dans
 la ville bloquée quatre mois, le commandant Legrand,
 malgré toutes les sommations, refuse de se rendre; en
-le général Lccourbe, par « dix combats livrés ou
+le général Lecourbe, par « dix combats livrés ou
 soutenus », défend le sol pied à pied, « des portes
 d'Huningue aux murs de Belfort» (1); sous la Restauration, un colonel et quelques lieutenants complotent au
 nom de la cocarde tricolore... Bouillonnements de cerveaux militaires, belle tenue à l'ennemi: Belfort a
@@ -1480,12 +1476,12 @@ tumultes des places de guerre.
 
 Dans l'étymologie de Mulhouse, point de château
 fort, dans ses armes point de « tour pavillonnée d'or,
-giroucltéc d'argent », mais, simplement, une roue de
+girouettée d'argent », mais, simplement, une roue de
 moulin, agreste, industrieuse: Mulhouse, Mulnhusen,
 de son vieux nom germanique, un moulin entouré de
 maisons. Jusqu'en 1845, la force armée n'y fut représentée que par un maréchal des logis de gendarmerie,
 
-(1) Ordre du jour du général Lccourbe, du juillet
+(1) Ordre du jour du général Lecourbe, du juillet
 
 l'exode
 [p. 80] après 1845 — et jusqu'en 1864 seulement 1 — par deux
@@ -1512,10 +1508,10 @@ allait déterminer pour Mulhouse toute la suite de son
 
 (1) Mémoires de deux voyages, op. cit., page
 
-J2. (a) La Municipalité. [p. 81] histoire. J.-J. Schmaltzcr, un jeune Mulhousien qui avait
-l'indienne, Dollfu3, peintre, et Samuel Koechlin,
+J2. (a) La Municipalité. [p. 81] histoire. J.-J. Schmaltzer, un jeune Mulhousien qui avait
+appris, à Bar-le-Duc et à Neuchâtel, l'industrie de l'indienne, J.-H. Dollfus, peintre, et Samuel Koechlin,
 ancien négociant, le « capitaliste » de l'affaire, s'associèrent pour la fabrication des toiles peintes, sous la
-raison sociale Koechlin, Schmaltzcr et C*. Ce fut l'acte
+raison sociale Kœchlin, Schmaltzer et C*. Ce fut l'acte
 de fondation de l'industrie mulhousienne. Analogues au
 petit établissement de la rue Fritschmann (i), quinze
 maisons, en vingt ans, se créèrent, puis, successivement, comme si elle poursuivait le grand dessein de se
@@ -1547,12 +1543,12 @@ causes, politiques ou sociales, locales ou générales, ne
 marquèrent jamais dans le développement de Mulhouse
 que des temps d'arrêt très courts, suivfc «le reprises
 immédiates, et l'on peut dire que le développement de
-Mulhouse français fut aussi régulier qu'extraordinailors de la réunion à la France), millions de francs
+Mulhouse français fut aussi régulier qu'extraordinairement rapide: 70.000 habitants en 1870 (6.000 en 1798, lors de la réunion à la France), millions de francs
 de salaires, pour le seul textile, 10 millions de francs
 d'affaires, rien que pour les machines, et, dirigeant,
 animant tout cet organisme, une bourgeoisie puissante
 et riche. Richesse qui n'était point de prébendiers sans
-audace: l'un d'eux, Nicolas Koechlin, fat le créateur
+audace: l'un d'eux, Nicolas Kœchlin, fut le créateur
 des premiers chemins de fer alsaciens. Richesse qui
 n'était pas de routiniers et d'ignorants: comme ils
 avaient travaillé eux-mêmes, parfois de leurs mains,
@@ -1593,8 +1589,8 @@ Talteyrand, qu'on félicitait un jour devant l'Empereur
 pour quelque acte diplomatique heureux: « Convenez,
 
 (1) Discours de Thiers au cours de la discussion du traité
-(séance du mai 1831), dans Vai.KKonT, op. til., tome 11, page lai.
-(a) ld., tbld., page la?.
+(séance du mai 1831), dans Villefort, op. cit., tome 11, page 121.
+(2) Id., ibid., page la?.
 
 l'exode
 [p. 84] Talleyrand, que je suis bien pour quelque chose dans
@@ -1667,7 +1663,7 @@ Thann, de Wesseriing, tout ce qui pouvait partir s'est
 entraient à la mairie, inconnus, sans amis; c'est
 toujours en présence des mêmes témoins automatiques
 que l'acte est dressé, Joseph Piquet, concierge, et
-Célestin Bonrquard, employé, ou Eugène Clerc, instituteur. Ils apposaient au bas de l'acte une signature
+Célestin Bourquard, employé, ou Eugène Clerc, instituteur. Ils apposaient au bas de l'acte une signature
 parfois difficile, mais qui ne fut jamais hésitante, puis
 ils s'en allaient fidèles, et désemparés. 1.488 options,
 rien que du 1*' avril au septembre 1872, plus
@@ -1691,7 +1687,7 @@ et s'y transférer en même temps, puis, au bout d'un an ou deux,
 revinrent en Alsace, convaincus que les quelques mois pendant
 lesquels ils avaient été réellement domiciliés en France, sauvegarderaient pour toujours aux yeux des Allemands leur qualité de
 Français; — sources de difficultés sans nombre, et causes Initiales
-de certaines situations extraordinairemenlcompliquées.
+de certaines situations extraordinairement compliquées.
 
 [p. 87] France suffisait, en vertu, écrivit un jour au Garde des
 Sceaux le président de la Commission d'Émigration de
@@ -1705,21 +1701,20 @@ enfants, l'alné seul est resté au pays, dans le Bas-Rhin,
 maintenant il veut rejoindre les autres, n'a pas d'argent
 pour le voyage; là, c'est le bordereau d'expédition
 d'un Chemin de croix que les Alsaciens de Mulhouse
-offrent à leurs compatriotes établis à AIn-Fékan, près
+offrent à leurs compatriotes établis à Aïn-Fékan, près
 de Mascara; là, les papiers d'un ouvrier de Grandvillars, que l'autorité allemande détient à Altkirch comme
 n'ayant pas satisfait à la loi militaire, d'un autre, qui
 habite Rougemont, (2) «incorporé de force dans l'armée
 allemande, quoique ayant opté régulièrement pour la
 nationalité française ». — Puis, les engagements,
 pour la seule période du 27 septembre 1872 au 19 février
-Koehl, Bogen, Goetschy, Krebs, Higelin, Gross, Ziegler,
-"Wolff, Schwindenhammer, de Bennwihr, de Wlntzenheim,deThann, de Cemay, de Molsheim, de Nledermorschwiller, de Pfastatt, de Soulfz, de Bergheim, de
+1873, 414 du 13 mars 1874 au 17 février 1875: Bader, Kœhl, Bogen, Goetschy, Krebs, Higelin, Gross, Ziegler,
+"Wolff, Schwindenhammer, de Bennwihr, de Wintzenheim, de Thann, de Cernay, de Molsheim, de Niedermorschwiller, de Pfastatt, de Soultz, de Bergheim, de
 
-(a) Rougemont-le-Château, dont le Courvoister, de GrandvU-
-lars, disait, dans un rapport manuscrit sur le mouvement de la
+(a) Rougemont-le-Château, dont le Dr Courvoisier, de Grandvillars, disait, dans un rapport manuscrit sur le mouvement de la
 i3/$>): Sa situation au pied des Vosges en fait la retraite
 favorite des familles alsaciennes qui viennent y psalmodier le
-Saper /lamina Babylonls des Hébreux déportés. »
+Super flumina Babylonis des Hébreux déportés. »
 
 [p. 88] Markolsheim, — au 7* dragons, au 4' hussards, au 18*,
 3* zouaves, au au 8* chasseurs à cheval, au chasseurs d'Afrique, au cuirassiers: semble qu'on voie
@@ -1768,12 +1763,12 @@ broches et de métiers que toutes celles du Zollverein
 réunies. (1) Aux craintes allemandes correspondaient
 les illusions françaises: plusieurs des orateurs qui, à
 
-(t) Il donnait (séance du Reichstag du 13 avril 1831, dans VIndustriel alsacien du d'après le Journal de Genève) les chiffres
+(t) Il donnait (séance du Reichstag du 13 avril 1831, dans l'Industriel alsacien du d'après le Journal de Genève) les chiffres
 suivants: pour l'Alsace, a.i;o.ooo broches, métiers; pour.le
 Zollverein, 1.560.000 broches, 48.000 métiers. L'orateur ne semble
 pas, pour l'Alsace du moins, s'être sensiblement écarté de la
 vérité. Les chiffres totaux donnés par Aug. Dollfus (Notes statistiques...), se rapportant à la même époque, sont de 1.834.833broches
-et 5t.3oo métiers (Cf. également O. Relier et L. Lants, op. cit.).
+et 51.300 métiers (Cf. également O. Relier et L. Lantz, op. cit.).
 Une comparaison absolument précise serait, du reste, très difficile à établir, les auteurs n'indiquant pas toujours si leurs calculs
 s'appliquent au colon seul ou au colon et à la laine ensemble, aux
 seules broches à filer ou également aux broches de retordage.
@@ -1822,7 +1817,7 @@ centres de tissage de leur versant occidental elle grand
 centre de teinture, de blanchiment, d'impression de
 leur versant oriental. A ne prendre de cette situation
 complexe qu'une vue générale, on peut dire que Mulhouse, avant la guerre, filait le coton, l'envoyait pour
-élre tissé sur le côté lorrain des Vosges, recevait le
+être tissé sur le côté lorrain des Vosges, recevait le
 tissu en retour, pour le blanchiment, la teinture et
 l'impression, les deux versants des Vosges -formant
 ainsi un tout complet, un seul et immense atelier; or,
@@ -1898,14 +1893,13 @@ des faubourgs comme ceux de la Bourse, se retrouvent
 sur les contrôles de la garde mobile, des francs-tireurs,
 de la Légion d'Alsace et Lorraine formée à Lyon. Le
 4* bataillon de la Mobile du Haut-Rhin, recruté spécialement dans l'arrondissement de Mulhouse, avait eu sa
-belle part de péril et d'honneur à Bellegarde, à Beaune-
-Ia-Rolande, à Villcrsexcl, à Héricourt. Tout le monde
+belle part de péril et d'honneur à Bellegarde, à Beaune-la-Rolande, à Villersexel, à Héricourt. Tout le monde
 se rappelait, à Mulhouse, les canons braqués sur trois
 usines parce que la population avait hué quelques
 soldats, la réquisition de 5o.ooo francs en or, et le geste
 de Jean Dollfus, le maire, jetant sa croix de la Couronne
 fie Prusse, souvenir de quelque Exposition récente, aux
-pieds dtt général ennemi, qui voulait exercer contre la
+pieds du général ennemi, qui voulait exercer contre la
 ville des représailles injustes. Tout le monde se rappelait
 l'impression produite par la première visite du préfet
 allemand au Conseil municipal, déclarant, dès le
@@ -1984,9 +1978,9 @@ suisse; citoyen français, à grand peine, dans des
 [p. 97] cas très exceptionnels. Aussi, quand les fils revenaient
 pour travailler avec le père, se préparer à « prendre sa
 suite », il leur fallait, s'ils étaient citoyens français, se
-soumettre à des formalités diflicullucuscs,demander à
+soumettre à des formalités difficultueuses, demander à
 la police des autorisations de séjour, A faire renouveler tous les mois, tolérances toujours révocables,
-ou bien, habiter Bâlc, venir le matin à Mulhouse,
+ou bien, habiter Bâle, venir le matin à Mulhouse,
 repartir le soir. Plus d'un s'était promis que, le jour où
 ses fils seraient grands, il s'en irait, lui, et eux. Plus
 d'un n'avait accepté de conserver son usine à Mulhouse
@@ -2004,7 +1998,7 @@ la concurrence allemande, plus de quarante ans se sont écoulés; et les faits, 
 n'ont pas démenti leurs prévisions.
 Sans doute, dans certains cas, des causes accessoires
 ou qui n'ont pas de rapport avec la question nationale,
-influèrent sur le destin des industries mtilhousienncs.
+influèrent sur le destin des industries mulhousiennes.
 Ainsi pour l'impression. La mode ne réclame pas toujours les mêmes articles, ceux qui ont fait la fortune de
 Mulhouse ne se sont pas maintenus constamment en
 faveur. En outre, les industriels mulhousiens se sont
@@ -2028,7 +2022,7 @@ luxueux pour se mettre au niveau de la clientèle allemande, ont relevé peu à 
 en Allemagne; et la tradition mulhousienne a été ainsi
 sauvegardée. Mais, pour toutes les qualités moyennes,
 les centres d'impression, qui étaient, il y a quarante ans,
-Elbcrfeld, Heidcnhclm dans le Wurtemberg, Augsbourg,
+Elberfeld, Heidenheim dans le Wurtemberg, Augsbourg,
 sont devenus beaucoup plus nombreux (on imprime
 partout, maintenant, en Allemagne, depuis Elberfeld
 jusqu'en Silésie, sauf dans la région du nord de Berlin),
@@ -2093,15 +2087,15 @@ A l'actif de l'Allemagne ils avaient omis de compter
 ce ferment de richesse: la victoire. Frœschwiller.
 Sedan, Francfort: vocables dont on considérait «lors, la
 seule valeur historique, mais dont on a comsieiter»
-depuis, la portée économique. Avec la Grtitrdungspériode (période de fondation) de l'Empire allemand
+depuis, la portée économique. Avec la Gründungsperiode (période de fondation) de l'Empire allemand
 s'ouvrit, presque simultanément, et non sans r%*iou
-de cause à effet, une Griindungsperiode de l'industrie
+de cause à effet, une Gründungsperiode de l'industrie
 et du commerce allemands. Fiers de leur gloire, le»
 Allemands se sentirent aussitôt plus d'autorité, plus
 d'ambition, plus d'orgueil aussi; il semble que,
 de propos délibéré, ils aient entrepris de triompher sur le
 terrain économique, comme sur le terrain militaire. Les
-banques ouvrirent de larges crédits, non point stn des
+banques ouvrirent de larges crédits, non point sur des
 garanties financières, valeurs en dépôt, etc., comme en
 France, mais sur des espérances, sur la confiance dans
 l'individu, sur ses qualités de travail, de méthode,
@@ -2115,8 +2109,8 @@ le paiement à six mois, plus le mois d'achat, aujourd'hui
 le client allemand est souvent — quand il ne veut pa-s
 
 [p. 102] « aller trop vite » — un Kassemann, un homme qui paie
-à caisses ouvertes, « Ils ont gegriindet, gegriindet,
-gegriindet, avec des queues de crédit... », me disait
+à caisses ouvertes, « Ils ont gegriindet, gegründet,
+gegründet, avec des queues de crédit... », me disait
 plaisamment un Mulhousicn. Oui, ils ont fondé sans
 argent, avec le risque de ne pas réussir, et de ne pas
 payer; mais ils ont fondé, et pour fonder, ils avaient
@@ -2131,9 +2125,9 @@ pour entraver la germanisation (on sait qu'elle n'y a
 pas fait de progrès, qu'il n'y a pas plus de 10.000 Allemands à Mulhouse, et qu'un seul des grands établissements mulhousiens est entre des mains allemandes),
 mais pour devenir à leur tour des intelligences et des
 âmes dirigeantes, dans des industries où le chef ne
-remplit tout son office de chef qu'à la condition d'y ètro
+remplit tout son office de chef qu'à la condition d'y être
 né, d'y avoir été élevé; des capitaux qui, restant à
-MUIIIOUBC, auraient servi à organiser plus largement
+Mulhouse, auraient servi à organiser plus largement
 les représentations et les voyages en Allemagne, à
 transformer l'installation, à renouveler le matériel, à
 lutter avec plus d'avantages peut-être pour la conquête
@@ -2180,7 +2174,7 @@ de ces ateliers, point de rues aux vieux noms pittoresques
 où l'esprit s'amuse; non, mais autre chose, dont on
 ne sourit pas: rue de Saverne, rue de Strasbourg, rue de
 Mulhouse, rue de Thann, avenue d'Alsace, rue du
-i4'Juillet, ruo du Haut-Rhin, rue de Saint-Prlvat, rue de
+14-Juillet, rue du Haut-Rhin, rue de Saint-Prlvat, rue de
 la Marseillaise, rue Quand-Même. Tous les jours,
 le Mûlhauser Tagblatt arrive par ballots. Le patois dans
 les rues, non pas le patois d'ici, déjà roman, un peu
@@ -2188,7 +2182,7 @@ vosgien, avec des intonations traînantes, mais le patois
 de l'autre côté, des yô! dont le circonflexe s'allonge à
 n'en plus finir, et nos jurons d'Alsace sonores comme
 des tambours, et les appellations familières entre Haut*
-Rhinois et Bas-Rhinois: « Overlânderl Unterlânder! »
+Rhinois et Bas-Rhinois: « Overländer! Unterländer! »
 Retournent-ils quelquefois au-delà des Vosges? « Je ne
 m'y fie guère », dit l'un. « Pas si bête! » dit un autre,
 puis beaucoup d'autres. Quand ils ont quitté l'Alsace,
@@ -2269,7 +2263,7 @@ troupeau contre les Barbares tel l'évêque Wala, qui
 tomba, le jeudi saint de 882, à Rcmich-sur-Moselîe,
 sous les coups de l'envahisseur normand, — ou,
 
-[p. 111] plus tard, contre la « malhcuretre gangraino » de
+[p. 111] plus tard, contre la « malheureuse gangraine » de
 l'hérésie protestante, lorsque « l'Eglise et la Religion »
 furent en butte à « toute la furie de l'enfer » (i); chéris
 du peuple de Metz qui les avait élus et qui les soutenait contre quelque intrus de soudaine investiture
@@ -2277,7 +2271,7 @@ impériale, ou brouillés avec leurs électeurs et fuyant la
 ville, transportant à Vie le chef-lieu de leur résidence;
 qu'ils fussent Guise et Vaudemont, premiers courriers
 de la Lorraine, elle-même avant-courrière de la France,
-ou, comme l'illustre Colslin, bienfaisants représentants de la Franco désormais souveraine; maîtres
+ou, comme l'illustre Coislin, de bienfaisants représentants de la Franco désormais souveraine; maîtres
 temporels de la ville on glorieusement esclaves de leur
 mission pastorale, évoques batailleurs, évoques bâtisseurs, évêques de parti, évoques de cour, évêques
 d'État, ils ont rempli Metz de leur action, ils ont
@@ -2291,9 +2285,9 @@ près de cinq siècles, Metz fut une république presque
 indépendante, gouvernée par un syndicat de quelques
 familles, les' paraiges, bourgeoisie aristocratique ou
 aristocratie bourgeoise, lointaine infiltration des phratries ou des génies. Les bonnes gens des paraiges/ Les
-paraiges de Porte-Muzclle, de Juruo, de Saint-Martin,
-de Porl-Saillis, d'Oulrc-Seille et du Commun Les
-Chaverson.et les Faulquenel, les Burthemin, les Collignon, les Renguillon, et ces Baudocho dont Barrés
+paraiges de Porte-Muzelle, de Jurue, de Saint-Martin,
+de Port-Saillis, d'Outre-Seille et du Commun Les
+Chaverson et les Faulquenel, les Burthemin, les Collignon, les Renguillon, et ces Baudoche dont Barrés
 
 l'exode
 [p. 112] glorifia la descendance doucement obstinée: expressions et noms, de quartiers ou de clans, qu'on retrouve
@@ -2320,7 +2314,7 @@ titre même; mais, de cette vie civique d'autrefois, des
 souvenirs demeurèrent, prêts à se réveiller aux époques
 de crise, comme les visions d'enfance dans un soudain
 péril. Le vieux titre échevinal, à une heure tragique,
-d'instinct, le peuple messin le retrouva. « Notro mattreéchevin», ce fut, un jour, Félix Maréchal, le maire
+d'instinct, le peuple messin le retrouva. « Notre maître-échevin », ce fut, un jour, Félix Maréchal, le maire
 de 1870... La lignée des caractères s'était perpétuée. Égal
 amour de l'ordre et de la liberté, dévouement passionné
 
@@ -2384,9 +2378,9 @@ divine, humaine et morale: l'establissement de la Cour du Parlement à Mets; et 
 de ladite Cour, par Esprit Gobineau, sieur de Mont-Luisant,
 Chartrain (Met*, Claude Félix, 16*4, ln-4').
 
-[p. 115] Monnler au mariage de sa fille avec M. de ValcUbon,
+[p. 115] Monnler au mariage de sa fille avec M. de Valdahon,
 la plainte énergiquement soutenue du sieur Boulanger,
-ancien chirurgien-major, contre le baron d'Huaul, ancien.
+ancien chirurgien-major, contre le baron d'Huart, ancien
 capitaine d'infanterie, pour un serin volé, un serin
 qui lui « était cher au sein de sa médiocrité an séria
 « formé par le goût de Favart » et qui chantait si
@@ -2407,9 +2401,9 @@ ou un avocat, un avoué ou un greffier, et tout Mets
 Tout Metz, plus encore, était de l'armée. Périodique*
 ment, les tumultes militaires avaient fait vibrer ses
 murs, ses carrefours et ses hommes. Mets gaulois
-donna, dit-on, cinq mille soldats à Verclogétorix;:
+donna, dit-on, cinq mille soldats à Vercingétorix:
 glorieux préambule à l'histoire de son patriotisme. Le»
-Romains l'érigent en forteresse contre les iitmalcM»
+Romains l'érigent en forteresse contre les invasions
 germaniques, et voilà Metz désigné pour les siècles
 comme un bastion d'honneur et de péril soir les
 « marches » du monde latin. A maintes reprises, des
@@ -2424,7 +2418,7 @@ Ambroise Paré et Charles-Quint. A travers ces
 péripéties de ville assiégée qui devait toujours se
 tenir prête pour des attaques nouvelles, la carrière
 militaire de Metz s'était spécialisée. Avec ses bouches
-à feu de petit calibre qui, dès roanoeuvrées
+à feu de petit calibre qui, dès 1324, manœuvrées
 dans une sortie, au bas de la côte de Saint-Julien,
 forcèrent le roi de Bohême à « corner la retraite
 avec ses « serpentines » légères accompagnant
@@ -2442,11 +2436,10 @@ latins; à dresser ces « tours », à creuser ces fossés, à
 étudier, combiner, transformer les robustes défenses de
 Metz, combien d'ingénieurs militaires s'exercèrent
 
-Vrbs muntta nlmls, quarn elngit murus et amnls...
-Laudo minas murl, quadrls exaedlficall,
-Nonfactlts sotvl, non expugnabills hostl...
-Mensurans lalum, stapeas suecreseere longum;
-Suspletens turres, Babylonls suspleor arees...
+Urbs munita nimis, quam cingit murus et amnis...
+Laudo minas muri, quadris exaedificati, Non facilis solvi, non expugnabilis hosti...
+Mensurans latum, stupeas succrescere longum;
+Suspiciens turres, Babylonis suspicor arces...
 
 [p. 117] depuis lors 1 et Metz fut de tout temps la ville bénie des
 Artillerie et génie s'y installèrent donc un jour comme
@@ -2489,7 +2482,7 @@ l'atmosphère messine leur était d'une familiale douceur Beaucoup de ces jeunes
 des environs: de toute la province française, c'est le
 département de la Moselle qui a fourni le plus d'élèves
 à l'École polytechnique. Et puis, la plus indirecte
-recommandation suffisait pour faire du sous-lieutenàntélève le fils adoptif d'une famille de Metz. Chacune
+recommandation suffisait pour faire du sous-lieutenant-élève le fils adoptif d'une famille de Metz. Chacune
 avait « son élève ». « Amenez-moi votre élève », se
 disait-on de l'une à l'autre, en traînant un peu sur Va,
 en appuyant un'peu sur le final, à la messine: jolis
@@ -2599,7 +2592,7 @@ Fontainebleau. (1) De la vieille tradition militaire
 [p. 122] française, il ne restait, il ne pouvait rien rester dans
 Metz annexé. Rien que le souvenir, et des souvenirs:
 statues, « maisons natales », noms de rues, Fabert,
-Ney, Lasalle, Rlchepance, Paixhans: tristes ombres
+Ney, Lasalle, Richepance, Paixhans: tristes ombres
 qui ne sont point la vie. Et que les nouveaux arrivants
 n'eussent point de racine dans la population, qu'il n'y
 eût plus à Metz, au lieu des familles et de « leurs »
@@ -2627,9 +2620,9 @@ de l'ancienne Cour de Metz seraient convoqués provisoirement
 quatrième Chambre de Nancy ne fut créée que l'année suivante
 mars 189a), création temporaire qui devint définitive en
 (a) Décret du mars isja nommant, à la Cour de Nancy, comme
-président de Chambre: M. Gérard d'Hannoncelies, ancien
+président de Chambre: M. Gérard d'Hannoncelles, ancien
 conseiller a Metz [né à Verdun, mais de famille messine]; comme
-conseillers: MM. des Godins de Souhesmes,Chonetde Bollemont
+conseillers: MM. des Godins de Souhesmes, Chonet de Bollemont
 [de Metz]; Henrlet, Thilloy [de Sarreguemines], Cotelle, Pidancet
 
 [p. 123] d'atteindre la limite d'âge, c'est « à la suite » de la
@@ -2646,7 +2639,7 @@ menace des vainqueurs, il n'abandonnerait pas son
 troupeau malheureux, il saurait refaire, de ses longues
 mains pâles, les gestes sacrés qui défendirent, de tout
 temps, les chrétiens en péril. « Mes chers diocésains
-n'ont plus que moi... », disait-il. Defensor clvitatls/ Les
+n'ont plus que moi... », disait-il. Defensor civitatis! Les
 évêques des temps troublés revivaient en lui. Il mena
 seize ans cette rude et noble existence, exact à remplir
 tous les devoirs de SA charge sans jamais donner au
@@ -2656,11 +2649,11 @@ général, Af. Poulet, avocat général à Alger(depuis le avril 1831),
 mats, précédemment, substitut du procureur général à Metz;
 M. Godelle, avocat général à Metz, passa aussi, comme procureur
 général, à Nancy. (i) Décrets du 3o mars et du a3 juin 1872: MM. Limbourg [de Florange], président honoraire; Gougeon, de Turmel [de Metz];
-Dufour, De nengeot [de Bar-le-Duc] et Viliard [de RethelJ, conseillers honoraires. (M. Gougeon avait déjà l'honorariat à Metz avant
+Dufour, Demengeot [de Bar-le-Duc] et Villard [de RethelJ, conseillers honoraires. (M. Gougeon avait déjà l'honorariat à Metz avant
 la guerre). 11 faut ajouter à cette liste des « Messins » devenus
 « honoraires » à Nancy: M. Grand, qui ne se trouve pas dans ces
 décrets (je ne sais pourquoi, car, retraité comme M. de Turmel ou
-M. Dufour, à la date du 8 mal il figura comme eux à l'Annuaire parmi les « honoraires » de Nancy); — M. ttuot, qui était
+M. Dufour, à la date du 8 mal il figura comme eux à l'Annuaire parmi les « honoraires » de Nancy); — M. Huot, qui était
 (comme M. Gougeon), conseiller honoraire à Metz dès 1869; — et
 le baron de Gérando, procureur général à Mets, nommé premier
 président honoraire à Nancy, le octobre
@@ -2683,7 +2676,7 @@ très digne, invoquant la fidélité à son passé et la
 religion de ses souvenirs. « Nous dormions à son
 ombre, devait écrire un de ses fidèles, et il semblait
 que cet homme ne dût jamais mourir. »...(3) Il mourut;
-et si son premier successeur, Mgr. Flcck, un Alsacien,
+et si son premier successeur, Mgr. Fleck, un Alsacien,
 qu'il avait réussi à se faire donner comme coadjuteur
 avec succession future, dirigea l'administration du
 diocèse selon le coeur du grand prélat mort, ce ne
@@ -2692,7 +2685,7 @@ tolérance d'en haut qui n'engageait point le lendemain.
 Il est vrai que des décrets pontificaux consécutifs au
 
 (t) Le mot est du chanoine Dacheux, dans sa Cathédrale de
-(a) Césl même lui, dit-on, qui fit inscrire sur une des faces du
+Strasbourg, page 59. (2) C'est même lui, dit-on, qui fit inscrire sur une des faces du
 monument ce texte des Macchabées: Malheur à mol! Fallait-il
 naître pour voir la ruine de mon peuple, la ruine de la cité et
 pour demeurer au milieu d'elle, pendant qu'elle est livrée aux mains
@@ -2734,7 +2727,7 @@ aux plénipotentiaires réunis à Bruxelles pour négocier
 le traité définitif: historique complet de Metz; des faits,
 éloquents par leur énumération seule et leur précision.
 « La ville de Metz a été de l'Empire », certes, mais,
-avant d'être du Saint-Empire, cile fut de l'Empire de
+avant d'être du Saint-Empire, elle fut de l'Empire de
 Charlemagne, du royaume de Clovis, de la Gaule indépendante; Metz a été de l'Empire, mais comme en ont
 été « d'autres parties de la France, comme l'Italie,
 comme l'Allemagne », un des « Étals indépendants» de
@@ -2746,7 +2739,7 @@ par l'Empereur », et, « pour ce qui est de la juridiction,
 ils avaient interdit tout appel des jugements de leurs
 magistrats à la Chambre Impériale ». Même dans ces
 temps lointains, c'est vers les foires de Champagne et
-le Iiandit de Paris que les marchands messins se dirigeaient. Dès 1214, un des plus anciens titres législatifs
+le Landit de Paris que les marchands messins se dirigeaient. Dès 1214, un des plus anciens titres législatifs
 écrits en français, avec date certaine, est un document
 messin, la lettre de la commune paix de Metz. Ainsi,
 « même quand Metz, ville libre, était, par un lien
@@ -2766,7 +2759,7 @@ logique, dévouement inutiles. Les Messins n'avaient pas
 à comprendre ni à approuver. Le traité fut signé.
 L' « annexion violente » s'accomplit.
 Les Messins continuèrent à ne pas comprendre, et à
-te dire. Lors des premières élections de l'AIsace-
+te dire. Lors des premières élections de l'Alsace-
 Lorraine pour le Reichstag, en 1874, Edmond Goudchaux, qui était Israélite et républicain, se chargea, on
 le sait, au nom d'un groupe de Messins, d'offrir la candidature à Mgr. Dupont des Loges, et il n'eut pas de peine
 à rallier toutes les opinions comme toutes les confessions sur le nom de l'évêque de Metz. « Je ferai voter mon
@@ -2781,7 +2774,7 @@ Reichstag décider: que les populations de l'Alsace?
 Lorraine, incorporées sans leur consentement à l'Empire
 d'Allemagne par le traité de Francfort, seront appelées
 à se prononcer d'une manière spéciale sur cette incorporation. » Aux élections de 1877, « leur » évêque ne se
-représentant plus, c'est leur maltre-échevin que les
+représentant plus, c'est leur maître-échevin que les
 Messins envoyèrent au Reichstag, Paul Bezanson, maire
 de Metz, qui venait d'être révoqué pour avoir fait acte
 
@@ -2799,7 +2792,7 @@ maux, nous aurions bien un moyen, de soulagement
 à vous proposer; mais ce serait un moyen héroïque:
 laisser l'Alsace à elle-même... » Bezanson mort (1882),
 M. Antoine lui. succéda, l'ardent Dominique Antoine,
-qui connut toutes les grandeurs et toutes les ûpretés de
+qui connut toutes les grandeurs et toutes les âpretés de
 la lutte, les vexations policières, la prison, la Cour de
 Leipzig, l'exil. Puis, après Antoine» d'autres encore,
 qui durent être parfois, plus que leurs prédécesseurs,
@@ -2826,61 +2819,61 @@ industriels de Nancy, ce sont des hommes et des capitaux de Met* qui les ont fai
 Société d'archéologie et d'histoire de la Moselle donnaient, avant la guerre, une image assez exacte de la
 bourgeoisie messine. Des hommes de situations très
 diverses s'y rencontraient: des avocats, Dommanget,
-Maguin, Gh. Abel, EUézer Lambert; des magistrats, le
+Maguin, Gh. Abel, Eliézer Lambert; des magistrats, le
 président Salmoo, de Gérando, le procureur général, le
-conseiller Thllloyjdes officiers, le commandant Goulier,
+conseiller Thilloy; des officiers, le commandant Goulier,
 le général Didion, le colonel Virlet; des ecclésiastiques,
 l'abbé Fleck, le pasteur Cuvicr; des artistes, Emile
-Michel, Hnssenot, Ch. Pêtre; des médecins, le D'Haro,
+Michel, Hussenot, Ch. Pêtre; des médecins, le D'Haro,
 le D' Isnard, le D"" Scoutetten. Et bien d'autres encore:
 M. Aug. Prost, l'historien de Metz, le Maréchal, le
 maire, M. de Chameau, M. de Tinseau, M. Bouchotte,
 M. de Bouteiller, les deux Simon, le chimiste et le
 banquier, M. Méziè.res, recteur émérite, M. Claude
-Coillgnon, M. Alcan, libraire-éditeur, le vicomte de
-Pange, le comte du Coétlosquet, M. Olry Terquem,
+Collignon, M. Alcan, libraire-éditeur, le vicomte de
+Pange, le comte du Coëtlosquet, M. Olry Terquem,
 ancien pharmacien, Th. et Gh. de Gargan, les maîtres
-de forges, M. Justin Worms, homme de lettres et banquier, M..Vever, bijoutier,' M. Simon-Fabvier, pépiniériste, M. Ed. Mouzin, le directeur de l'École de
+de forges, M. Justin Worms, homme de lettres et banquier, M. Vever, bijoutier, M. Simon-Fabvier, pépiniériste, M. Ed. Mouzin, le directeur de l'École de
 musique: mais tous vieux Messins, Messins de famille
 
 l'e.xode
 [p. 130] et de naissance, ou, quelques-uns, de fervente adoption,
 non moins Messins que s'ils avaient en venant au
 monde respiré l'air de la place Sainte-Croix ou de la
-Porte Saint-Thlébault... «. annexion » dispersa toute
+Porte Saint-Thiébault... L' « annexion » dispersa toute
 cette société messine; a travers les Annuaires et les
 rapports on en peut suivre l'émigration. L'Académie
-Stanislas, de Nancy, s'ouvrit largement à la « Sociétésoeur elle reçut comme titulaires, au fur et à mesure
+Stanislas, de Nancy, s'ouvrit largement à la « Société-sœur », elle reçut comme titulaires, au fur et à mesure
 des vacances, plusieurs des titulaires de Metz (i), et
 elle ajouta à ses « associés-correspondants nationaux
 date du novembre 1879, une section nouvelle,
 la a Section de Metz », comprenant tous les membres
-de l'Académie de Mèlz réfugiés à Nancy. Quant a la
+de l'Académie de Metz réfugiés à Nancy. Quant a la
 Société d'archéologie et d'histoire de la Moselle, elle
 « avait fini par n'avoir plus de bureau », dit son
-secrétaire-archiviste (a); elle ne publia sps
-et elle était presque dissoute en fait, lorsque le président de la Lorraine, en îifffÔ,s'occiijm de la reconstituer en
+secrétaire-archiviste (a); elle ne publia plus ses mémoires que de loin en loin, en 1876, en 1879, en 1885,
+et elle était presque dissoute en fait, lorsque le président de la Lorraine, en 1888, s'occupa de la reconstituer en
 y appelant les Immigrés.
 Metz s'était
 vidé, rapidement, de sa grande btâji*
 
-France était si proche point de fleuve, point jjtôijl
-tagno pour lés séparer d'elle; une route toute droite,
-tout unie, ou quelques minutes de chemin de fèty et
+France était si proche point de fleuve, point de
+montagne pour lés séparer d'elle; une route toute droite,
+tout unie, ou quelques minutes de chemin de fer, et
 ces Messins échapperaient a l'étranger, retrouveraient la
-Fratlèé, les Français, la langue française. En ib% y
+France, les Français, la langue française. En 1869, il y
 
-(1) |<e général Didlon, Magnln, Emile Michel.
-(9) L'abbô Ledaln, séance du mars 18$. L'anctcH
-.
-M. de BooteUler, les deux vlce-présldènts, MSI. qù|yeénè et
-Dommanget, le secrétaire, M. Durand de pistrofr, étalent tous
+(1) |<e général Didion, Maguin, Emile Michel.
+(2) L'abbé Ledain, séance du mars 1873. L'ancien
+président,
+M. de Bouteiller, les deux vice-présidents, MM. Dufresne et
+Dommanget, le secrétaire, M. Durand de Distroff, étaient tous
 partis pour la France.
 
 [p. 131] avait à Mets habitants; le décembre 1871, Il
 in-folios banals, des noms de rues, des numéros de
 maisons, des noms de famille, des prénoms: c'est le
-a recensement » de la ville en 1869, nomenclatureadministrative, sèche et froide. Oui, mais regardez bien, et
+a recensement » de la ville en 1869, nomenclature administrative, sèche et froide. Oui, mais regardez bien, et
 vous verrez, tout d'un coup, se dérouler l'exode, car,
 ces feuilles remplies à la veille de la guerre ont été
 mises a jour au lendemain de la paix, a la fin de 1879,
@@ -2888,10 +2881,10 @@ et, dans la dernière colonne, celle des Observations, un
 petit mot, toujours le même, simple et navrant, se
 répète a l'infini, quelquefois sur plus de la moitié des
 lignes d'une page: «parti», «parti à Pont-à-Mousson
-« j>arii |Nancy « parti a Parts», « parti en France»,
+ », « parti à Nancy », « parti a Parts», « parti en France»,
 parti pour,a franco « parti pour la France », « partie», « parti»...
 Et peu à peu aussi les places vides se remplissaient.
-Je ne yoii^rals pas insister — car des faits nouveaux
+Je ne voudrais pas insister — car des faits nouveaux
 sont survenus et l'illusion nous serait dangereuse sur
 —
 la pauvreté dont souffrit longtemps l'Allemagne, sur
@@ -2900,15 +2893,14 @@ depuis les temps les plus reculés jusqu'à des jours très
 voisins de nous, leur ciel hostile et leurs sillons rebelles:
 il y a plus de dix-huit cents ans déjà, c'est parce qu'il
 était las de ses solitudes marécageuses, dit Tacite, (i)
-qqe 10 Germain envahissait périodiquement les Gaules,
-brty.anj de posséder ce sol fertile, de posséder
+que le Germain envahissait périodiquement les Gaules,
+brûlant du désir de posséder ce sol fertile, de posséder
 lusil eeçsl q|j| l'habitaient: fecundisstmum hoc solum
-VQsqy? ipsos possiderent; et, hier encore, interprètes
+vosque ipsos possiderent; et, hier encore, interprètes
 
-ît) Eadem stmptr causa transctndtndl Qalllas, libido ttqat
-àçaritïa, mulàndap tedUamor, ut, rcUctls paladibas totiladt-
-tMiu sàts, fecphiïidmnm hoc sàlam tosqae Ipso* potsUUrent. »
-(Discours Cerlalls, TACITB, Hisl., IV,
+(1) « Eadem semper causa transcendendi in Gallias, libido atque avaritia, et mutandae sedis amor, ut, relictis paludibus et
+solitudinibus suis, fecundissimum hoc sàlam tosqae Ipso* potsUUrent. »
+(Discours de Cerialis, TACITE, Hist., IV,
 
 [p. 132] peut-être malicieux, mais non point infidèles, du vieux
 texte latin, de brillants polémistes alsaciens exerçaient
@@ -2930,9 +2922,9 @@ vieilles invasions, mais qu'il faut rappeler de temps en
 temps et que Metz illustre de son douloureux exemple.
 La population messine d'avant la guerre ne comprenait guère que des originaires du pays. Je ne crois pas
 qu'il y eût alors à Metz 1 i/a 0/0 d'habitants venus
-d'Allemagne; tous les autres, sauf quelques excep-
+d'Allemagne; tous les autres, sauf quelques exceptions (2 à 3 0/0 de Français de l'intérieur,
 
-(1) Le Nouvelliste d'Alsace-Lorraine, du 11 janvier
+1 1/2 0/0 (1) Le Nouvelliste d'Alsace-Lorraine, du 11 janvier
 (a) Discours de Paul Bezanson au Reichstag, mars
 (S) Nous savons ce que nous perdons, disait, à cette époque,
 un haut fonctionnaire allemand de Metz, et nous connaissons
@@ -2981,20 +2973,20 @@ pas en personne; livre émouvant, non seulement parce
 qu'on s'y heurte parfois à des mentions comme celles-ci,
 pleines de passé, d'autant plus pénibles qu'elles sont
 plus bizarres: « Compagnon, Colonel Potier », « De
-Richard d'Aboncourl, Major a. D., Lille Qraf de
-la Rochethulon, General, Paris », « Maizières, Brben
-« Michel Bmil, Haaptmann, Lorlent, Frankr. » (i); non-seulement parce que les petites étoiles, c'est Pont-à-
+Richard d'Aboncourt, Major a. D., Lille Qraf de
+la Rochethulon, General, Paris », « Maizières, Erben »,
+« Michel Emil, Hauptmann, Lorient, Frankr. » (i); non-seulement parce que les petites étoiles, c'est Pont-à-
 Mousson, c'est Bar-le-Duc, c'est Verdun, c'est Vitry-le-
 François, c'est Paris, c'est Nancy, et encore Nancy, et
 toujours Nancy; mais simplement parce que ces maisons, c'étaient, autrefois, la maison Pierson, la maison
 Humbert, ou Daubrée, ou Vautrin, ou Tabellion, et que
 lés nouveaux propriétaires s'appellent Crummenauer et
-Rhelnlfinder, Schftnlng et Lauxtermann, Enders et
+Rheinländer, Schöning et Lauxtermann, Enders et
 Krause, Thielen et Langhommer...
 
 (i) J'ai respecté l'orthographe, a Colonel à Poitiers ». a Major
 en retraite, Lille ». « Comte..., général, Paris ». « Héritiers
-Maizléres ». « Capitaine, Lorlent, France ». Les héritiers itêUUren:
+Maizières ». « Capitaine, Lorlent, France ». Les héritiers Maizières:
 il s'agit Ici de la maison familiale de M. Alfred Mézières, de
 l'Académie française.
 
@@ -3022,7 +3014,7 @@ beau de protester. Mais pourquoi? Il serait si simple de
 nous entendre, nous qui arrivons, vous qui partez » Il
 ne semble pas que Metz ait obéi à ces suggestions.
 Autrefois, un peuple homogène et d'un seul coeur;
-aujourd'hui, deux populationsjuxtaposées, non fondues,
+aujourd'hui, deux populations juxtaposées, non fondues,
 gênées [et méfiantes, l'une parce qu'il y a trop d'étrangers dans sa ville, l'autre parce que la ville lui
 demeure, malgré tout, étrangère. 11 n'y a pas un Messin
 qui ne sache, sans la moindre hésitation, dénombrer
@@ -3115,7 +3107,7 @@ Roi et aux quatre-vingt-six départements de la France, Paris,
 Dentu, 1847, In*; — Baillet, Projet d'an village et d'une grande
 ferme normande en Algérie, Rouen, iSfo, in*; — Lieutaud notaire
 à Alger, Société angevine pour le placement de* colons en Algérie,
-Angers,; — Aug. Ronciére, Colonisation française de
+Angers,; — Aug. Roncière, Colonisation française de
 l'Algérie, Initiative bretonne, Salnt-Brleuc, 18», in*.
 
 [p. 141] qui naquit presque simultanément sur plusieurs points
@@ -3174,14 +3166,14 @@ vers l'Algérie, non plus, cette fois, pour y vivre une
 vie plus large dans une France plus jeune, mais pour
 y retrouver un peu de la France perdue.
 
-(i) Kurttr und gtûndttcher Beschrteb ûbet die Kolonfe Afrlka,
-*«m Oebrauch der Auswanderer und Aaswanderangstmttgen,
+(i) Kurzer und gründlicher Beschrieb über die Kolonfe Afrlka,
+*«m Oebrauch der Auswanderer und Auswanderungslustigen, Colmar, Decker, 1853, in-8°.
 
-[p. 143] Le projet Beleastel était d'une simplicité spécieuse et
+[p. 143] Le projet Belcastel était d'une simplicité spécieuse et
 d'une générosité qui devaient séduire l'Ame populaire,
 à cette heure où, quoique vaincus, « les Français
 croyaient à la France » (i). Des approbations chaleureuses l'accueillirent. Le journal la Patrie, qui avait
-émis le premier l'idée dont le projet Beleastel était la
+émis le premier l'idée dont le projet Belcastel était la
 traduction en style législatif, (a) critiqua tout ce qu'on
 avait imaginé avant lui, « offres particulières », « combinaisons partielles », sans aucune possibilité d'« effet
 pratique et étendu », et ajouta avec une confiance
@@ -3190,13 +3182,13 @@ cela à offrir à nos malheureux compatriotes des provinces qui nous sont arrach
 l'Algérie... Que notre colonie devienne l'Alsace et la
 Lorraine Nous aurons reconquis pour la France un
 million de véritables Français, et les Alsaciens auront
-changé de sol sans changer de patrie. » VAkhbar,
+changé de sol sans changer de patrie. » L'Akhbar,
 journal de l'Algérie, proclama d'une voix plus vibrante
 encore: «... Celte terre qui vous attend, ce n'est pas
 
 (t) Le mot est d'un journal anglais, le Globe, de Londres, cité
 dans la Patrie du 98 juin 1871.
-(9) Avant même le dépôt de la proposition Beleastel, dés le
+(9) Avant même le dépôt de la proposition Belcastel, dès le
 février, la Société d'Agriculture d'Alger, à la suite de la publication d'une brochure du docteur Warnier, ex-préfet d'Alger, sur
 l'Algérie et les Victimes de la guerre, avait nommé une commission pour «.étudier de concert avec l'auteur les moyens d'appeler
 immédiatement en Algérie les familles agricoles, victimes de la
@@ -3220,7 +3212,7 @@ colonie l'appoint qui lui fait défaut, de cultivateurs
 laborieux, de mains calleuses habituées à faire jaillir la
 richesse des flancs de la terre... Vous doublerez notre
 production et notre commerce; vous nous initierez à
-vos industries... Algérie Alsacefor evert » (i) L'opinion pourtant ne fut pas unanime. M. Raudot, député de
+vos industries... Algérie et Alsace for ever! » (i) L'opinion pourtant ne fut pas unanime. M. Raudot, député de
 l'Yonne, se fit, devant l'Assemblée Nationale, le porte-parole des prudents et des sceptiques. Offrir aux Alsaciens et aux Lorrains des facilités particulières en
 Algérie, c'est « exciter ces populations si patriotiques à
 quitter l'Alsace et la Lorraine », au lieu qu'en restant
@@ -3231,7 +3223,7 @@ satisfaction à M. de Bismarck ». Et tous ces sacrifices
 ne seront même pas utiles à la France. En distribuant
 gratuitement des terres, on ne fera que de mauvaise
 colonisation, on recommencera la malheureuse expérience de 1848, beaucoup de millions seront dépensés
-en pure perte. M. de Beleastel, puis M. Lucet, député
+en pure perte. M. de Belcastel, puis M. Lucet, député
 
 [p. 145] de Constantine, rapporteur de la loi, n'eurent pas de
 peine à triompher des arguments de l'opposant. Il ne
@@ -3249,7 +3241,7 @@ beaucoup s'en vont, s'en iront, même sans nous, plutôt
 que de « jouer bénévolement le rôle de pierre d'attente
 ils s'en iront, comme autrefois, vers l'Amérique, ce qu'il
 faut, c'est les « diriger chez nous ». « Il me semble,
-concluait M. de Beleastel, que dans un temps où il est
+concluait M. de Belcastel, que dans un temps où il est
 universellement reconnu que... la terre morte n'est rien
 et que les hommes sont tout,... à ce moment, il y a
 quelque chose de grand et de moral à dire aux Alsaciens: « Nous avons cédé votre territoire, nous n'avons
@@ -3260,8 +3252,8 @@ fécondée par votre travail, ennoblie par votre fidélité
 à la mère-patrie. »
 La loi fut votée le ai juin (1). Une nouvelle loi, le
 
-(1) Avec une légère modification dans le texte: « L'nc concession
-de cent mille hectares des meilleures terres dont l'Klat dispose
+(1) Avec une légère modification dans le texte: « Une concession
+de cent mille hectares des meilleures terres dont l'Etat dispose
 en Algérie est attribuée, à titre gratuit, aux habitants de l'Alsace
 et de la Lorraine qui voudraient conserver la nationalité française
 
@@ -3379,9 +3371,9 @@ qui ne connaîtraient pas eux-mêmes les joies de la
 délivrance. Le premier appel fut lancé à Strasbourg, le
 décembre 1871, par quelques dames de la ville (a).
 
-(a) Mesdames Momy, to, rue des Pucelles, Oioxln, 4, place Safnt-
-Pierre-le-Jeune, Mathilde Lichtenberger, 1, rue du Noyer, Mathllde
-W'eisé, ao, rue du Dôme, Alfred Oit, 8, rue de la Nuée-Bleue. —
+(a) Mesdames Momy, to, rue des Pucelles, Gloxin, 4, place Saint-
+Pierre-le-Jeune, Mathilde Lichtenberger, 1, rue du Noyer, Mathilde
+Weisé, 20, rue du Dôme, Alfred Oit, 8, rue de la Nuée-Bleue. —
 Déjà, dans le courant de novembre, un « billet de banque de
 francs » avait été envoyé au ministre des Finances, « pour
 venir en aide au paiement de l'indemnité de guerre », par E. D.,
@@ -3392,8 +3384,8 @@ envoi l'exemple de cet officier et ce premier don isolé.
 [p. 150] Quelques jours plus tard, le 28, les Mulhousiennes
 écrivirent au président de la République, joignant à
 leur lettre un chèque de a'i.^S francs: « Vous l'accepterez comme l'obole de la veuve... » Puis, ce furent les
-dames de Saverno: francs, et celles de Bischwiller:
-3.740 francs, et celles de Wisscmbourg: f^ioo francs,
+dames de Saverne: 1.630 francs, et celles de Bischwiller:
+3.740 francs, et celles de Wissembourg: 4.100 francs,
 et celles Munster: francs, et Schlesladt, et
 Sainte-Marie-aux-Mines, et Hagucnau. L'enthousiasme
 gagna de proche en proche. Un comité se forma à
@@ -3407,15 +3399,15 @@ million, pour laquelle il a suffi de trois jours et de
 quinze adhésions. Sur toute l'étendue du territoire, des
 bonnes volontés surgissent sous les formes les plus
 diverses; listes publiées par les journaux (et que de
-noms alsaciens y figurent, des Boeckei des Steinheil,
-des Dollfus et des Schaller, des Iteibcll et des Hartmann lettres chaleureuses de Legouvé, d'Ad. Crémieux, Littré; troncs dans les églises, destinés au
+noms alsaciens y figurent, des Boeckel et des Steinheil,
+des Dollfus et des Schaller, des Reibell et des Hartmann lettres chaleureuses de Legouvé, d'Ad. Crémieux, Littré; troncs dans les églises, destinés au
 Denier pour la Patrie; meeting organisé au Cirque des
-Champs-Elysées par Ernest Legouvé, Alhanasc Coquercl
-et Etig. Yung; Barrias, Détaille, Worms, Robert-Fleury,
+Champs-Elysées par Ernest Legouvé, Athanase Coquerel
+et Eug. Yung; Barrias, Détaille, Worms, Robert-Fleury,
 d'autres artistes encore, s'engagent à donner chacun
 « au moins une de leurs oeuvres la Chambre des
 
-(1) Lettre aux journaux, de M. Jules Gougucnheim, trésorier du
+(1) Lettre aux journaux, de M. Jules Gouguenheim, trésorier du
 Comité, initiateur de cette nouvelle forme de la souscription, « que
 les députés des départements de l'Est se chargèrent de recommander à toute la France ». Cf. Leroy, op. cit., pages 07-100.
 
@@ -3453,7 +3445,7 @@ de six millions effectivement versés. Or, au mois de
 juillet, l'emprunt de trois milliards ayant réussi, ces
 six millions se trouvèrent disponibles. Et ils furent, sur
 
-la proposition de M. Wolowskl, (a) par une loi du
+la proposition de M. Wolowski, (2) par une loi du
 18 décembre suivant, affectés aux Alsaciens-Lorrains,
 un tiers pour création de bourses dans les établissements d'enseignement, orphelinats, etc., un tiers pour
 assistance directe aux familles, un tiers, enfin, pour
@@ -3464,7 +3456,7 @@ dévouement commun dés dames de Strasbourg et de
 Mulhouse, des normaliens de Tarbes et des typographes
 de Lille, de Barrias et de Littré...
 D'autres hommes, en dehors du Parlement, en dehors
-de l'État, poursuivaient le même rêve que M. de Beleastel: Jean Dollfus et le comte d'Haussonville. — Jean
+de l'État, poursuivaient le même rêve que M. de Belcastel: Jean Dollfus et le comte d'Haussonville. — Jean
 Dollfus, le grand industriel mulhousien, fit reconnaître
 la région de Tizi-Ouzou par un homme d'expérience,
 Gerst, autre Alsacien, ancien fonctionnaire des Finances
@@ -3504,12 +3496,12 @@ se trouvèrent réunis: ce fut la célèbre Exposition des
 
 (1) Discours prononcé par M. Mannberguer à l'inauguration du
 monument du comte d'Haussonville, au Camp-du-Maréchal
-(9).KIeibc, inspecteur général des Ponts et Chaussées, WurU,
+(avril 1887). (2) Kleitz, inspecteur général des Ponts et Chaussées, Wurtz,
 doyen de la Faculté de Médecine de Paris, Léon et Gustave de
-Bussiére, Alexandre, président à la Cour d'Appel de Paris,
-Rumpler, Ruch, négociants, Schaeffer, Plaxland, industriels, Henri
-Aron, banquier, comte Edmond de Pourtalés, commandant Hepp,
-comte de Franquevllle, Lefébure, député, Himly, professeur 4 la
+Bussière, Alexandre, président à la Cour d'Appel de Paris,
+Rumpler, Ruch, négociants, Schaeffer, Flaxland, industriels, Henri
+Aron, banquier, comte Edmond de Pourtalès, commandant Hepp,
+comte de Franqueville, Lefébure, député, Himly, professeur 4 la
 Sorbonne, Cuvler, sous-gouverneur de la Banque de France, etc.
 (3) L'Hôtel actuel de la Présidence de la Chambre. (L'Exposition
 s'ouvrit le »3 avril 1854.)
@@ -3543,9 +3535,8 @@ Worms), par les Comités de Marseille, du Havre, de Nîmes, de
 Nancy, de Nice, etc. A l'occasion et au profit de la souscription
 de la presse, la Société des Gens de Lettres édita un volume:
 L'Offrande, auquel collaborèrent G. Sand, V. Hugo, H. Martin,
-F. Coppée, A. Assolant, A. Houssaye, A. Barbier, Erekmann-
-Chàlrian, H. Malot, Tb. Gautier, Lud. Halévy, Th. de Banville,
-E. Legouvé, E. About, F. Passy, L. Ratlsbonne, etc.
+F. Coppée, A. Assolant, A. Houssaye, A. Barbier, Erckmann-Chatrian, H. Malot, Tb. Gautier, Lud. Halévy, Th. de Banville,
+E. Legouvé, E. About, F. Passy, L. Ratisbonne, etc.
 
 [p. 155] comités qui se formèrent alors, beaucoup de leurs
 compatriotes, Algériens d'avant la guerre, dont les
@@ -3574,7 +3565,7 @@ d'Alger, le troisième comme avocat, à Alger également,
 (3) Aujourd'hui, présidents de Chambre à la Cour d'Alger.
 (i) Aujourd'hui, procureur général prés la Cour d'Appel de Pau.
 
-[p. 156] Boeraer, substitut à Saverne, procureur de la Répu-
+[p. 156] Bœrner, substitut à Saverne, procureur de la Répu-
 Mais, dans le désarroi de ces jours tragiques, quelles
 que fussent ces bonnes volontés, elles ne pouvaient
 suffire à toute la tâche. Les immigrants arrivaient,
@@ -3589,9 +3580,9 @@ A l'arrivée, l'autorité militaire leur prêtait des tentes,
 
 (t) Depuis, conseiller à la Cour du Pau. D'autres encore: Racle,
 de Scnlestadt, nommé juge de paix à Souk-Ahras, depuis avocat
-général à Alger et premier président à Rouen, Weheklnd, de
-Mulhouse, nommé juge de paix Oued-Athménla, depuis procureur de la République à Nancy et conseiller à Amiens, Gauvenet
-dit Dijon, de Strasbourg, nommé juge de paix à Ténés, en dernier
+général à Alger et premier président à Rouen, Wehekind, de
+Mulhouse, nommé juge de paix à Oued-Athménia, depuis procureur de la République à Nancy et conseiller à Amiens, Gauvenet
+dit Dijon, de Strasbourg, nommé juge de paix à Ténès, en dernier
 lieu juge au Havre, sont venus directement d'Alsace en Algérie
 au lendemain de la paix. — Un des rares magistrats français qui
 restèrent en fonctions en Alsace r. suite de l'annexion,
@@ -3603,15 +3594,15 @@ Lorrains: M. Leclerc, de Metz, avocat à Mets en 1867, juge
 suppléant à Sarreguemlnes en 1869, nommé juge de paix à
 l'Aima, dans le département d'Alger, en 18; 1, et qui « fait,
 depuis, la plus grande partie de sa carrière en Algérie et en
-Tunisie; en dernier lieu, conseiller à la Cour de Besancon; —
-et M. CaiUjr.de Metz également (fils de M.Ch. Cailly, bitonnier
+Tunisie; en dernier lieu, conseiller à la Cour de Besançon; —
+et M. Cailly, de Metz également (fils de M.Ch. Cailly, bitonnier
 de l'ordre des avocats de Metz), venu en Algérie un peu plus tard,
 mais qui n'a jamais quitté la colonie: suppléant rétribué
 à Aumale en 1882, puis suppléant, juge de paix, substitut on juge,
 à Bou-Medfa, à Alger, à Tizl-Ouzou, à Batna, actuellement juge à
 Tizl-Ouzou. (M. Poulet, substitut du procureur général à Metz,
 ne resta que quelques mois en Algérie, comme avocat général
-à Alger: voir page isa, note
+à Alger: voir page 122, note
 
 [p. 157] ou les Installait dans les mauvaises masures en pierres
 sèches d'un village kabyle abandonné; quelquefois, par
@@ -3689,12 +3680,12 @@ Du mois d'octobre 1871 au mois de mars 1875,
 Des confins du Maroc à ceux de la Tunisie, près de
 cent villages où les familles alsaciennes-lorraines ont
 été, suivant la formule administrative, « admises au
-peuplement ATn-Fekan, Bon-Khanefls, Oued-Fodda,
-L'Aima, Corso, Ménerville, Zàajra, Souk-el-Haad, et
+peuplement  »: Aïn-Fekan, Bou-Khanefis, Oued-Fodda,
+L'Aima, Corso, Ménerville, Zaatra, Souk-el-Haad, et
 Rebeval, et Mirabeau, et Dra-el-Mizan, et Zemmorah,
 et tous ceux qu'on a dénommés en souvenir: Strasbourg, Metz, Colmar, Belfort, Chèvremont, Horbourg,
-Sainte-Marie-aux-Mines, Marsal, Landser, Bltcbe,
-Eguisheïm, Altkirch, Ribeauvillé, Obernai, Rouffacb,
+Sainte-Marie-aux-Mines, Marsal, Landser, Bitche,
+Eguisheim, Altkirch, Ribeauvillé, Obernai, Rouffach,
 
 [p. 160] La Robertsau (t); je ne pouvais songer à les voir tous;
 mais, ambitieux de recueillir, où que les ait jetés le
@@ -3713,23 +3704,22 @@ de manier, avec la pioche, le fusil. La trace de ces
 préoccupations apparaît dans le Rapport du Comité
 
 (1) Sauf pour le premier de ces centres (Strasbourg) et les deux
-derniers (Rouflach et la Robertsau),les noms indigènes sont généralement restés seuls en usage: Akbou (Metz), Oued-Amlzour
-(Colmar), Ain-Tinn (Belfort), Aln-Tagrout(Chèvremont),ATn-TouU
-(Horboorg), Khencbela (Sainte-Marie), AIn-Abessa (Marsal), Ain-
-Roua (Landser), Kl-Kseur (Bltcbe), Bou-Malek (Bguisnelm), Sidl-
+derniers (Rouffach et la Robertsau),les noms indigènes sont généralement restés seuls en usage: Akbou (Metz), Oued-Amizour
+(Colmar), Aïn-Tinn (Belfort), Aïn-Tagrout (Chèvremont), Aïn-Touta (Horbourg), Khenchela (Sainte-Marie), Aïn-Abessa (Marsal), Ain-
+Roua (Landser), El-Kseur (Bitche), Bou-Malek (Eguisheim), Sidi-Khalifa (Altkirch), Bled-Youssef (Ribeauvillé), Aïn-Melouk (Obernai).
 Tous ces villages aux noms alsaciens sont dans le département de
-Constanllne, et le conseiller Rtchert, qui était président de la
+Constantine, et le conseiller Richert, qui était président de la
 commission de séquestre dans ce département,né fut pas étranger
 au choix de ces appellations. N'importe quel fonctionnaire du
 gouvernement général ou de la préfecture aurait pu trouver Strasbourg, Colmar, Metz et Bitcbe, mais, pour penser à Chèvremont,
-Uorbourg, Rouflach, la Robertsau, il fallait un Alsacien
+à Horbourg, à Rouffach, à la Robertsau, il fallait un Alsacien
 d'Alsace. (2) Dans le département d'Alger, à 48 kilomètres à l'est d'Alger.
 Centre de colonisation officielle.
 
 [p. 161] consultatif de colonisation relatif à la création de Belle-
 Fontaine: il faut « garantir la sécurité du pays par le
 peuplement de colons français Il faut « établir entre
-la Mitldja et Dellys une solide barrière de villages fortifiés, c'est par ce chemin seul que l'insurrection a
+la Mitidja et Dellys une solide barrière de villages fortifiés, c'est par ce chemin seul que l'insurrection a
 menacé de nous envahir « cinquante feux pouvant
 donner cent fusils nous paraissent le minimum à
 adopter pour les futurs villages » (i). Quelques jours
@@ -3739,11 +3729,11 @@ autres travaux de défense que deux blockhaus à établir
 à ses extrémités », et il faisait hâter les préparatifs, car
 « le temps presse », « chaque courrier nous amène des
 J'ai vu l'état de lotissement du village: le nom de
-chaque habitant du nouveau centre est suivi de la mention de son origine, presque toujours la même: quelquefois, mais trèf» rarement, «Algérien», ou « colon du
+chaque habitant du nouveau centre est suivi de la mention de son origine, presque toujours la même: quelquefois, mais très rarement, «Algérien», ou « colon du
 pays généralement, « Alsacien », ou « Lorrain
-Schupp Ignace-Dominique, KIock Alexandre, LorenU
-Jacques, Yung Jean, Seltzer Ferdinand,Krempp Charles,
-Barbé Quirin, Ducros Joseph, Yinum Joseph, Firmery
+Schupp Ignace-Dominique, Klock Alexandre, Lorentz
+Jacques, Yung Jean, Seltzer Ferdinand, Krempp Charles,
+Barbé Quirin, Ducros Joseph, Vinum Joseph, Firmery
 Georges, Victor et André, Roll Sébastien, Tschirland
 Alexis... Et ils se rappellent les quatre jours passés à
 Nancy, puis une journée à Marseille, et la traversée, le
@@ -3766,30 +3756,30 @@ aussi, enseignait à lire et à écrire aux enfants de Belle-
 Fontaine. Aujourd'hui encore la population du village
 est presque exclusivement alsacienne. Tous ceux du
 début, sauf les Seltzer et les Schlegel, sont présents, ou
-représentés par leurs fils. Ils viennent de Dcltwiller, de
-Kalhouso, de Gros-Réderchtng... y en a même un de
+représentés par leurs fils. Ils viennent de Dettwiller, de
+Kalhouse, de Gros-Réderching... Il y en a même un de
 chez moi, et je crois bien qu'avec sa grande barbe
 blanche, ses lunettes à lourde monture, sa carrure de
 bûcheron, ses histoires d'artilleur de la caserne d'Austerlitz à Strasbourg, sa cordialité rude, ses coups de
 boutoir et son accent, c'est le plus magnifique Alsacien
 de Belle-Fontaine. Alors, les gens et les choses du
 « pays », les vivants et les morts, ceux qu'il appelle les
-fils et qui pour moi sont les pères, le Kumraer,
+fils et qui pour moi sont les pères, le Dr Kummer,
 le pasteur Herrmann, Lams, le maire, qui était de
 Quatre-Vents, le grand Gerst, l'hôtelier de l'Agneau,
 qui était de Pfaffenhofen, et le perroquet du père
 Trou*-d, à la porte de l'épicerie, là, dans la petite rue
 qui » - jnte, en face de la mairie — ce Zwei Su Siropp,
-Monsieur Trouard, und Helje desùl » (i) et tous
+Monsieur Trouard, und Helje dezü! » (i) et tous
 
-(i) a Deux sous de mélasse, et une image avec! Ilelje: originairement, lletllgenblld, image de saint; d'où, dans la langue
+(i) a Deux sous de mélasse, et une image avec! Helje: originairement, Heiligenbild, image de saint; d'où, dans la langue
 populaire, toute Image coloriée.
 
-[p. 163] les coins et recoins du village, la Hintergmse,
-YRntenpfuhl, le MCthlberg, tout cela bondit et rebondit
+[p. 163] les coins et recoins du village, la Hintergasse,
+l'Entenpfuhl, le Mühlberg, tout cela bondit et rebondit
 et se heurte dans notre conversation précipitée; et si
 je sais maintenant que sur l'emplacement de la brasserie Haag il y avait jadis une fabrique de garance
-dans l'enclos AwBôthhcf, si je n'ignore plus d'où vient
+dans l'enclos du Röthhof, si je n'ignore plus d'où vient
 à cette vieille cour paisible ce nom rutilant, c'est que je
 l'ai appris, à cinq cents lieues de la Moder, modeste
 affluent du Rhin, chez un colon de la Mitidja...
@@ -3814,9 +3804,9 @@ son village une école d'agriculture, une bibliothèque.
 Craignit-il, lui, l'homme des réalisations immédiates,
 que la tentative ne fût trop longue à produire d'heureux
 
-(i) A 4 kilomètres à l'ouest de Tizl-Ouzou. Centre de coloni-
+(i) A 4 kilomètres à l'ouest de Tizl-Ouzou. Centre de colonisation
 
-l'exode
+privée.
 [p. 164] résultats? Comprit-il, après expérience, que d'autres
 sauraient mieux que lui recruter des agriculteurs? ou
 bien, qu'à lui seul il ne pourrait pas suffire longtemps
@@ -3847,7 +3837,7 @@ pourvoira les familles de maisons, de cheptels et d'instruments
 aratoires, assurera leur subsistance Jusqu'à la première récolte,etc.,
 le tout à litre d'avances, dont le remboursement doit lui permettre de réaliser d'autres créations du même genre. (Le commandant Riff disait, à propos d'un de ces villages: ne faut
 pas qu'Azib-Zamoun devienne un hôtel où on ne paie pas.
-Quant au colon, Il s'engage à résider sur ses terres et à les [p. 165] cultlparatt-il, le service rendu n'était pas en rapport avec
+Quant au colon, Il s'engage à résider sur ses terres et à les [p. 165] paraît-il, le service rendu n'était pas en rapport avec
 la dépense, la Société fut plus économe et construisit
 sans véranda. Aussi, aujourd'hui encore, le long de
 l'unique rue de Bou-Khalfa, les maisons Dollfus et les
@@ -3876,10 +3866,10 @@ faites, il devient propriétaire de sa concession. La Société de protection, c
 colons la valeur de leurs maisons. La Société était d'autant plus
 disposée à prendre la suite de Jean Dollfus à Bou-Khalfa, qu'elle
 pouvait considérer ce centre comme une compensation à la perte
-de celui d'Aln-Tinn (départementde Constantlne), qui lui avait été
+de celui d'Aïn-Tinn (département de Constantine), qui lui avait été
 concédé en 1873 et auquel elle renonçait à ce moment même
 (difficultés dans le transport des matériaux, la route n'étant pas
-achevée entre Constantlne et Aîn-Tlnn, etc.)
+achevée entre Constantlne et Aïn-Tinn, etc.)
 
 [p. 166] «rd'Haussonville » ou « Dollfus les maisons de
 Bou-Khalfa ont gardé leur modestie un peu triste de la
@@ -3937,40 +3927,40 @@ s'empressent vers la maison des' grains. Au centre de
 la cuisine, un arbre de Noël, « pin d'Alep », qui
 arrive du Jardin d'Essai, à Alger, et une grande caisse,
 
-il) Ibld., a janvier
+(1) Ibid., 2 janvier
 
 l'exode
 [p. 168] recouverte d'un drap, avec des jouets, venus de Paris:
-la fête fut « aussi éclatante de jolp que de lumières ».
+la fête fut « aussi éclatante de joie que de lumières ».
 Et te lendemain, jour de Noël, le desservant de Bordj-
-Menalel vint dire la messe dans la salle même du
+Menaïel vint dire la messe dans la salle même du
 réveillon: c'était un jeune prêtre- alsacien, originaire de
-Pfaflenhofen, ancien sous-officier, aumônier de la prison
+Pfaffenhofen, ancien sous-officier, aumônier de la prison
 centrale d'Ensisheim lors de la guerre, qui faisait ses
 tournées à cheval, en bottes molles, et portant avec lui
 un « autel de campagne ».
 J'ai fait, ici aussi, l'appel du passé: Ackermann
 Joseph était maréchal des logis du train des équipages
 quand il demanda une concession à Azib-Zamoun;
-Bossert, Hermann, Kleltz, Sand, Stinus, d'autres encore,
+Bossert, Hermann, Kleitz, Sand, Stinus, d'autres encore,
 terminaient également leur congé, quand ils arrivèrent
 ici, jeunes agriculteurs, qui n'avaient pas tous pratiqué
 le travail de la terre avant de partir au régiment, — et
 jeunes mariés, car, le célibat étant un peu suspect, pour
 obtenir la concession, on allait prendre femme dans un
 orphelinat d'Alger (i). Dahlem, Priant, Muller, Runlz,
-et tous les Schetd: ouvriers de fabrique, qui avaient
+et tous les Scheid: ouvriers de fabrique, qui avaient
 travaillé à Bischwiller, à Sarreguemines, à Guebwiller,
 et au Zornhof, près de Saverne. Quelques Isolés
 d'origines plus singulières encore, un surveillant de
 pénitencier militaire et un contrebandier. Mais Blatt,
-mats Heilzler, mais Godfroy, mais Grusenmeyer, et
-les deux Heinrich, et Lorentz, et Heppert, et Hosli, et
+mais Heitzler, mais Godfroy, mais Grusenmeyer, et
+les deux Heinrich, et Lorentz, et Heppert, et Hosti, et
 
 (i) Je ne sais s'il y eût dés ce moment un service organisé pour
 les protestants; en tous cas, quelques années plus tard, une pièce
 louée dans la maison du colon Sand leur servit d'oratoire. En
-1884, le pasteur de Tizl-Ouzou exprima le voeu que l'église d'Haussonvillérs fût soumise à ce régime du slmultaneum qui est bien
+1884, le pasteur de Tizl-Ouzou exprima le voeu que l'église d'Haussonvillérs fût soumise à ce régime du simultaneum qui est bien
 connu en Alsace (l'église servant tour à tour aux deux cultes)
 
 [p. 169] Marchai, et Starck, et Zlngraff, et Marlzloff, tous
@@ -4009,7 +3999,7 @@ la poussée des Arabes qui, depuis plusieurs années,
 achetant ou louant, reprennent sur Haussonvillers de
 leurs anciennes terres, serait encore plus forte et peut-être plus inquiétante sans ce fonds de colons solides,
 venus* d'Ettendorf, d'Artolsheim, de Garrebourg, de
-Domnom, d'Eckarlswiller, de Schorbach.
+Domnom, d'Eckartswiller, de Schorbach.
 
 Plus heureux que ses aînés, dernier venu de la
 colonisation alsacienne, le Camp-du-Maréchal (i) fut
@@ -4029,7 +4019,7 @@ leur, chef de pose, chef d'équipe, chauffeur, brigadier de la voie,
 chef de train, commis principal,chef de bureau, etc. L'ingénieur
 en chef de l'exploitation est de Strasbourg. On peut noter aussi
 que la partie de la ligne qui est dans la province d'Alger, a été
-construite par un Messin, et l'autre, celle qui est dans Constantlne, par un Wissembourgeots.
+construite par un Messin, et l'autre, celle qui est dans Constantlne, par un Wissembourgeois.
 (1) Entre Haussonvillers et Bou-Khalfa.
 
 [p. 171] commission devant laquelle comparaissaient les futurs
@@ -4054,13 +4044,12 @@ centres de ravitaillement aux colonnes, — aujourd'hui,
 le Camp-du-Maréchal est une parfaite enclave d'Alsace
 sur le sol de l'Algérie. Voici la maison Kern Joseph.
 Voici la maison du père Hildenbrand. Bonjour, Madame
-Goetzl Bonjour, Madame Kast.. Les souvenirs du
+Goetz! Bonjour, Madame Kast.. Les souvenirs du
 départ viennent aux lèvres, créent tout de suite une
 intimité, dès l'accolade à la gare, dès les poignées de
 mains du débarquement... Le père travaillait, contre-
 
-(t) Elle était composée du comte d'Haussonville, de M. E. Le-
-derlln, professeur à la Faculté de droit de Nancy, et de M. Penot,
+(t) Elle était composée du comte d'Haussonville, de M. E. Lederlin, professeur à la Faculté de droit de Nancy, et de M. Penot,
 secrétaire général de la Société.
 
 [p. 172] maître, à Mulhouse, « chez André Koechlin ». La
@@ -4096,7 +4085,7 @@ d'Haussonville installait son bureau, lorqu'il venait au
 Alsacien aussi, le premier instituteur, M. Schoeffler,
 ancien élève de l'école normale de Colmar, instituteuradjoint à Wintzenheim avant la guerre, — et qui
 n'enseigna pas seulement les petits, car, un jour,
-Fieckinger André, qui avait vingt-cinq ans, et Riemer
+Fleckinger André, qui avait vingt-cinq ans, et Riemer
 Jérôme, qui en avait trente-cinq, et Timmel Charles,
 qui en avait quarante-quatre, s'en vinrent chez lui,
 pour le prier « d'ouvrir une école du soir, afin qu'ils
@@ -4118,20 +4107,20 @@ militaire allemande: aussitôt ses quarante-cinq ans
 sonnés, il prendra son passage et partira, « Pour toujours? —... Oui,... si les choses changeraient/ » Son
 frère, maréchal des logis d'artillerie, a été tué, il y a
 
-(i) Les princes d'Orléans, les Chalats-Pérlgord. les de Broglie,
+(i) Les princes d'Orléans, les Chalais-Périgord, les de Broglie,
 les Greffulhe avaient, avec le comte d'Haussonville, participé aux
 frais de construction et d'entretien de cette école (F. Mannber-
 
 l'exode
 [p. 174] deux ans, dans le massacre de Fez. Tous ils en sont, de
 là-bas, et, presque tous, de deux mêmes villages, Seltz
-et Belnheim, dans l'arrondissement de Wissembourg.
+et Beinheim, dans l'arrondissement de Wissembourg.
 Tous ils en sont, même les Kabyles: je n'ai pas
 pu voir Kroumpire-Hans, (i) celui d'entre eux qui a le
 mieux adopté la langue maternelle des gens du Camp,
 il était au labour et toutes les recherches furent vaines,
 mais on m'a présenté un de ses émules, et comme je
-demandais à celui-là s'il parlait aussi Vetsâsser ditsch,
+demandais à celui-là s'il parlait aussi l'elsässer ditsch,
 ce diable noir en burnous m'a répondu par un Alleweyl(?) sonore et chantant, superbement du cru, que
 je n'oublierai de ma vie et que ne dépara point, croyez-
 Des aspects et des usages d'Alsace revivent sur ce
@@ -4150,8 +4139,8 @@ comme dans les.maisons de chez eux. Et puis,... « un
 
 (i) Surnom en patois alsacien qu'on pourrait traduire par;
 Jean des Patates.
-(i) Déformation et contraction populaire de: aile Wegi ».
-a Certainement, bien sûr 1 » Il est vrai qu'on cite un des Alsaciens
+(i) Déformation et contraction populaire de: aile Wege ».
+« Certainement, bien sûr 1 » Il est vrai qu'on cite un des Alsaciens
 d'ici qui peut tenir tous les discours du monde en allemand et en
 kabyle, mais, en français, point.
 
@@ -4168,18 +4157,18 @@ natif de Monswiller notre Dans Schnookeloch
 d'Alsace, comme un air de ralliement entre « pays
 admirer, au mur, une pancarte calligraphiée et coloriée,
 la liste des membres de cette authentique municipalité
-alsacienne—Eininger Félix, maire, Schweitzer Laurent,
+alsacienne — Eininger Félix, maire, Schweitzer Laurent,
 adjoint, Streicher Jean-Baptiste, Kern Joseph, Albrecht
-Joseph, Albrecht Eugène, Kast Mathieu, Fttttd Jérôme,
+Joseph, Albrecht Eugène, Kast Mathieu, Fund Jérôme,
 Marier Joseph, Goetz Jérôme,conseillers municipaux-—
 dans un encadrement d'arabesques où se devinent des
 personnages kabyles dégustant le couscous en famille;
 voir surgir des feuillets de l'état civil, pêle-mêle,
 Eugène Oland, fils de Georges, et de Marie-Eve Keller,
-Mohammed Chaouch, fils Chaouch Ali Ben Mouloud
-et de Khctab l'aima bent Smali, Jean-Pierre Kuntz, fils
+Mohammed Chaouch, fils de Chaouch Ali Ben Mouloud
+et de Khetab Fatma bent Smaïl, Jean-Pierre Kuntz, fils
 de Joseph, et de Marle-Berthe Bauer, Fatma Akrour,
-fille de Akrour ben Saïd et de Allouât Yamîna bent
+fille de Akrour ben Saïd et de Allouât Yamina bent
 Sald; rencontrer, à quelques'mètres du Sebaou, à
 l'ombre des eucalyptus, tu* 5 oeuvre de Falguière, l'effigie
 du comte d'Haussonville, sur une pyramide de marbre
@@ -4372,7 +4361,7 @@ vit autour delà justice disparut avec elle. Wissembourg
 était ville-frontière, centre d'un service de douanes
 important: tout un personnel qui recula en même
 temps que la frontière, jusqu'où le traité la transportait: « La douane s'est repliée », me dit un de mes
-interlocuteurs: expression concise, imagée, doulou-
+interlocuteurs: expression concise, imagée, douloureuse... « Des Wissembourgeois, dit un autre, il n'y en
 a plus qu'au cimetière ». Là, du moins, à côté du monument élevé «Aux soldats français — nos frères —
 morts pour la patrie », il y a encore des Veling et des
 
@@ -4413,8 +4402,8 @@ un de ses employés, originaire d'au-delà de l'ancienne
 frontière, et chez qui l'on voit, pendue au mur de soi
 bureau, avec un portrait de Guillaume II, une «repro
 duction du tableau bien connu: « Heldentod der
-elf Schill'scken Offiziere vor Wesel— 16. Septembei
-1809 je suis certain que la maison de son prédécesseur contenait d'autres souvenirs que celui-là..
+elf Schill'schen Offiziere vor Wesel — 16. September
+1809 »: je suis certain que la maison de son prédécesseur contenait d'autres souvenirs que celui-là..
 Entre ceux qui sont partis et ceux qui sont arrivés, il
 y a égalité de nombre, non point équivalence de qualité:
 
@@ -4472,7 +4461,7 @@ Courteau Laurent, menuisier, n'a pas voulu rester,
 
 [p. 188] « à cause de ses trois fils », — vous devinez pourquoi, — il est parti avec eux à Nancy; Grosjean Jean-
 Pierre, vigneron, parti à Bezange; Parisot Silvain?
-garde-forestier à Champënoux; Rose Masson? marchande de bonbons à Essey-les-Nancy; Lefèvré Charles?
+garde-forestier à Champenoux; Rose Masson? marchande de bonbons à Essey-les-Nancy; Lefèvre Charles?
 chef de musique à Paris; Lhote, le charpentier? Nancy;
 Michel Dominique? Saint-Nicolas; Mathis François'?
 Alger; Parent Martin, vigneron, — vous savez bien,
@@ -4484,7 +4473,7 @@ Doiteau le Nicolas, charcutier, Beaudoin Jean-Pierre,
 boulanger, Poinsignon Nicolas, cordier, et Pâté Charles,
 de Lindre-Haute, et le Jean-Baptiste, l'épicier, le frère
 du Constant, et Etienne Alexis, pauvre diable de cantonnier, parti à Moncel, qui est revenu mourir ici, et la'
-veuve pevanel avec ses enfants, qui habitait la maison
+veuve Devanel avec ses enfants, qui habitait la maison
 de Sophie Muller, et le Théodore-Charles, le vigneron
 du Coin des Quatre-Voleurs... On est parti... Plus du
 tiers de la population... Tenez, place du Moulin, où
@@ -4545,7 +4534,7 @@ Quirin (i). Et Cirey a recueilli Saint-Quirin. Aujourd'hui, parmi les « polisse
 les autres, venus, soit tout de suite après la guerre,
 soit quelques années plus tard, quand fut fermée
 l'usine de Saint-Quirin sont des gens de Lorquin,
-d'Abreschwiller, de Lafumbolle, de Nitting, de Niederhof, d'Hermelange, de Vasperviller, de Walscheld...
+d'Abreschwiller, de Lafrimbolle, de Nitting, de Niederhof, d'Hermelange, de Vasperviller, de Walscheid...
 A Raon-1'Étape, sur cinq raille habitants environ,
 près d'un millier sont d'origine alsacienne. En
 plus de cent jeunes gens d'outre-Vosges, vinrent tirer
@@ -4554,7 +4543,7 @@ listes où, un par un, pour lui-même et les siens, chaque
 chef de famille immigrante « déclare opter pour la
 nationalité française et fixer son domicile à Raon-
 
-(1) fins exactement: Lellembach, prés de Saint-Quirin. Mais la
+(1) Plus exactement: Lettembach, près de Saint-Quirin. Mais la
 dénomination: Verreries de Saint-Quirin est d'usage courant.
 
 [p. 191] l'Étape du 15 février au 9 juin, cent vingt
@@ -4590,7 +4579,7 @@ l'exode: des comptes de la Préfecture avec la Compagnie de l'Est, émigrants tr
 [p. 192] l'exode
 — le relevé des opérations du Comité de Saint-
 Dié: 1.390 places de chemins de fer et voitures:
-2.87} fr. 25 à recouvrer sur le gouvernement français
+9.345 fr. 75, et 6.331 repas, et 10.900 kgr. de pain, et 2.873 fr. 25 à recouvrer sur le gouvernement français
 pour transport des jeunes gens alsaciens de la classe
 — les mémoires établis tous les quinze jours par
 l'aubergiste Bojoly, d'Épinal, pour l'entretien des jeunes
@@ -4607,7 +4596,7 @@ hiérarchiquement transmises, par l'inspecteur primaire,
 en faveur de M. Lirhantz, ex-instituteur-adjoint à Thann,
 non replacé dans les Vosges, « car il y en a trop
 
-(1) celle-ci, particulièrement dramatique: de Xavier Maycrhoffer, ouvrier fondeur à Cornimont. Rngagé volontaire pour la
+(1) celle-ci, particulièrement dramatique: de Xavier Mayerhoffer, ouvrier fondeur à Cornimont. Engagé volontaire pour la
 durée de la guerre au zouaves, puis versé au tirailleurs
 algériens, il est fait prisonnier à l'armée de la Loire, s'évade,
 retourne a son régiment, qui est renvoyé en Afrique. Lui-même,
@@ -4615,8 +4604,8 @@ libéré a la fin de la guerre, quitte le service, opte pour la France,
 regagne « ses foyers », en Alsace, mais il n'y trouve plus personne:
 ses parents ont opté, eux aussi, et sont déjà partis, pour Vierzon, où il les rejoint. Il n'a pas de ressources, il n'a pas de travail. Il
 trouve a s'occuper pour un mois, à Auxerre, puis va chercher
-ailleurs, aboutit 4 Cornlmonl. Mais il a souffert de trop de privations, Il tombe malade, demande un secours... Il meurt, quelques
-jours après, à Cornlmonl, soigné chez un autre Alsacien, qui n'a
+ailleurs, aboutit à Cornimont. Mais il a souffert de trop de privations, Il tombe malade, demande un secours... Il meurt, quelques
+jours après, à Cornimont, soigné chez un autre Alsacien, qui n'a
 pas voulu être dédommagé de ses frais.
 
 [p. 193] replacer », ou de M. Windenberger, dont le traitement,
@@ -4743,10 +4732,10 @@ jusque dans leurs habitudes d'existence et de travail,
 dans leur manière de comprendre et de pratiquer l'économie. Les Boulay, les Jacobé, les Christophe, les
 Thiriet, les Husson, les Grandjacquot, les Daviller, sont
 du vieux fonds vosgien, mais les Welker, les Dreyer,
-les Hallcr, les Christen, les Schwcbel, viennent de la
-vallée de Wesserling, de Fellering, d'Oderen, Hussercn, de Saint-Amarin, et tout ce qui est (i) ï.ederlin,
-Diclerlen, Diehl, Lcypold, Banzet, Christmann, Malaisé,
-Schromm, Claude, Hollwcck, tous ceux-là sont de
+les Hallcr, les Christen, les Schwebel, viennent de la
+vallée de Wesserling, de Fellering, d'Oderen, de Husseren, de Saint-Amarin, et tout ce qui est (i) Lederlin,
+Dieterlen, Diehl, Leypold, Banzet, Christmann, Malaisé,
+Schromm, Claude, Hollweck, tous ceux-là sont de
 Rothau. Les gens de Wesserling sont catholiques
 comme les Vosgiens qu'ils étaient venus rejoindre; dès
 l'arrivée des premiers immigrants, on agrandit l'église,
@@ -4801,11 +4790,11 @@ ne puis. Que la statistique cotonnière du Rayon des
 Fosses indique quatre fois plus de broches et trois
 fois plus de métiers aujourd'hui qu'à l'époque de la
 guerre, ce n'est là, malgré tout, que la floraison magnifique d'un champ rétréci. Que Sarreguemines ait
-essaimé jusqu'à Dlgoin et Rtxheim jusque dans le
+essaimé jusqu'à Digoin et Rixheim jusque dans le
 Doubs, qu'on retrouve Ars-sur-Moselle à Pompey,
 Forbach à Pont-à-Mousson, Niederbronn à Lunôville,
 Sarre-Union à Lunéville aussi et à Nancy (i), que la
-vie actuelle de Salnt-Dlé, de Remlremont, de Sedan,
+vie actuelle de Saint-Dié, de Remlremont, de Sedan,
 soit faite, en grande partie, de l'émigration alsacienne,
 qu'on rencontre des tuiliers d'Altklrch en Champagne
 et des verriers de Lemberg à Saint-Denis, tout ce
@@ -4821,9 +4810,7 @@ repliée, et ce mot, malgré quarante ans écoulés, il n'est
 pas possible à un Français de l'entendre, de le prononcer, de l'écrire, sans un sursaut violent d'émotion et
 de regret. Ne point penser d'une pensée constante à la
 
-(i) Cf. L. LAFFITTB, Rapport... cité, passlm.
-
-l'exode
+(i) Cf. L. LAFFITTE, Rapport... cité, passim.
 [p. 200] diminution subie, ce serait y acquiescer du coeur, se
 replier encore davantage. Même l'élan généreux
 de l'exode et tout ce qui d'Alsace et de Lorraine continue
@@ -4837,8 +4824,8 @@ plus amère la douleur de les avoir perdus.
 
 1914.
 
-[p. 205] L'auteur, très modéré, des lettres tFAlsace (t) qui parurent
-dans i'Augsburger AUgemeine Zeltung, a rappelé en ces
+[p. 205] L'auteur, très modéré, des Lettres d'Alsace (1) qui parurent
+dans l'Augsburger Allgemeine Zeitung, a rappelé en ces
 termes, peu de temps après l'événement (i8?4-35), l'impression produite en Alsace par l'obligation immédiate du
 service militaire, et quelles furent les conséquences de
 celle mesure au point de vue de l'émigration:
@@ -4859,9 +4846,7 @@ toute l'Alsace se sentit douloureusement atteinte. Non-seulement les femmes, mai
 en âge de servir, furent consternés en présence d'une loi
 qui pouvait les faire marcher demain contre leurs propres
 
-(i) Voir plus haut, page ao, et a Vtndex: Aus dem Hlsass.
-
-l'exode
+(i) Voir plus haut, page ao, et à l'Index: Aus dem Elsass.
 [p. 206] frères. 11 faut savoir combien étaient étroits, dans les
 dernières années particulièrement, les rapports militaires
 qui unissaient l'Alsace à la Franco; il n'y avait pas une
@@ -4887,7 +4872,7 @@ contemporains, deux lettres particulièrement propres à
 éclairer cette situation, qui parurent, à quelques jours
 d'intervalle, en novembre-décembre 1871.
 L'une, publiée par l'Industriel Alsacien (a), avait pour
-auteur Gli. Dollfas. En votel les principaux passages:
+auteur Ch. Dollfus. En voici les principaux passages:
 «... A l'égard des Alsaciens, la politique d'atténuation
 devrait, à mon avis, se résumer en deux points: 1° Autonomie administrative de l'Alsace; Service militaire
 
@@ -4908,9 +4893,9 @@ Mais les choses vues de Strasbourg, de Colmar ou de
 Mulhouse, et les choses vues de Berlin n'ont pas même
 aspect. A Berlin, le service militaire universel est un article
 de foi, et l'on y pense aussi, probablement, qu'il constituerait, à rencontre de l'Alsace, une école de germanisation.
-On pourrait se tromper à Berlin. L'exemple des Francfortols et des Hanovrlens qu'on Invoquo volontiers est loi
+On pourrait se tromper à Berlin. L'exemple des Francfortois et des Hanovriens qu'on Invoquo volontiers est loi
 sans portée, car il ne tient nul compte de cette différence
-énorme que les Hanovrlens et les Francfortols étalent des
+énorme que les Hanovriens et les Francfortois étaient des
 Allemands avant Sadowa, tandis que les Alsaciens, avant
 comme après Sedan, étaient des Français et de chaleureux
 Français.,. Qu'on y prenne garde... cette politique Irait à
@@ -4936,7 +4921,7 @@ l'apôtre de la conscience, de Schiller, le poète de la liberté,
 mais de Goethe, le plus humain des Allemands, qui écrivit
 ces vers immortels, Imprescriptibles dans leur vérité:
 
-Name ist Schall und Hauch,
+Name ist Schall und Rauch,
 
 « Durant la guerre, la passion domine les âmes et comme
 dans un torrent de feu et de sang emporte les meilleures
@@ -5005,13 +4990,13 @@ trompe. Cela n'est pas aussi simple, on le sait bien.,, Il est
 impossible que leurs yeux maintenant ne soient pas ouverts
 sur les conséquences infaillibles d'une faute qui ne serait
 que le prélude de beaucoup d'autres. Qu'arrivera-t-il,
-lorsque, îoul espoir s'étant dissipé, les familles se trouve.
+lorsque, tout espoir s'étant dissipé, les familles se trouve.
 ont à la veillé du recrutement? Ceux qui pourront émigrer quitteront la terre natale, et sans l'emporter à la semelle
 de leurs souliers, ils emporteront de l'autre côté de la frontière, en France, le ressentiment légitime qu'une telle violence morale, qu'un tel mépris de ce qu'ils ont en eux de
 meilleur et de plus Intime aura nécessairement engendré...
 Les plus modérés en viendront là, les plus justes, et non
 par leur faute; ils partiront avec la haine au coeur. Leur
-malédiction émlgrera aveo eux. Pense-t-on que ces exilés
+malédiction émigrera avec eux. Pense-t-on que ces exilés
 auxquels on aura réussi à enseigner la haine, porteront
 avec eux l'apaisement dans la Franco déjà surexcitée?.,,
 Ils seront de l'huile sur le feu...
@@ -5033,7 +5018,7 @@ commun accord entre la France et l'Allemagne, jusqu'à la
 Forêt-Noire, formant une zone de paix et de réconciliation
 entre les deux peuples unis et non plus séparés parla
 province limitropheI Mais ne rêvons pas et restons dans le
-présent. « S'il est vrai, comme on le prétend, que le service facultatif admis transitolrement en Alsace, sauf à demander un
+présent. « S'il est vrai, comme on le prétend, que le service facultatif admis transitoirement en Alsace, sauf à demander un
 impôt général de rachat à la province, soit une hérésie
 constitutionnelle dont les dogmatiques de la loi ne sauraient
 envisager l'idée sans horreur, qu'on accorde au moins un
@@ -5105,7 +5090,7 @@ changement de domicile, non-seulement les Alsaciens et
 les Lorrains domiciliés en Alsace-Lorraine, mais encore les
 habitants du pays qui n'en étaient pas originaires: interprétation unilatérale, qui ne fut jamais adoptée par la
 France, mais qui, appliquée par l'Allemagne (dépêche
-d'Arnlm à Itémusat, septembre 187a), augmenta encore
+d'Arnlm à Rémusat, 1er septembre 187a), augmenta encore
 le nombre de ceux qui durent émigrer s'ils voulaient rester
 Français. Même effet d'une cause analogue: pendant les
 premiers mois qui suivirent le traité, les mineurs, émancipés ou non, furent considérés, d'un commun accord,
@@ -5117,7 +5102,7 @@ représentants légaux, opter pour la nationalité française,
 si ces représentants n'optaient pas, eux aussi: d'où nouvelles entraves à l'option, ou nouvelles obligations de
 départ. D'autre part, on a vu plus haut quelle émotion
 
-(1) Cf. O. May, op. cit., pages itfi et suivantes. — Voir plus haut,
+(1) Cf. O. May, op. cit., pages 143 et suivantes. — Voir plus haut,
 
 page 24. [p. 215] soulevèrent dans le pays les prescriptions relatives à
 l'incorporation immédiate des recrues alsaciennes et lorraines. Ces diverses circonstances rendaient l'opinion (on
@@ -5161,7 +5146,7 @@ nouveaux maîtres, qui sont du même sang et qui parlent
 la même langue, semble presque en proportion de leur
 ignorance. Mais il ne faut pas oublier que leurs maîtres
 allemands étaient leurs ennemis d'hier, et que leurs anciens
-maîtres français ont été, dans leur opinion, leurs bienfaiteurs depuis deux siècles. »(i)—Le Mornlng Posl: « Accordons mémo que la conquête de l'Alsace-Lorraine, quoique
+maîtres français ont été, dans leur opinion, leurs bienfaiteurs depuis deux siècles.  » (1) — Le Morning Post: « Accordons mémo que la conquête de l'Alsace-Lorraine, quoique
 absolument en contradiction avec toutes les assurances
 pacifiques d'une politique purement défensive, avec lesquelles on a endormi les appréhensions de l'Europe au
 commencement de la guerre franco-prussienne, accordons
@@ -5184,7 +5169,7 @@ néanmoins conserver à leurs enfants la nationalité française, le gouvernemen
 d'accepter l'option de ces enfants, quoique validée par
 l'autorité de leurs tuteurs naturels, à moins que la famille
 
-[p. 217] entière ne parte pour l'exil. » (i)— Le Preeman, de Dublin:
+[p. 217] entière ne parte pour l'exil. » (i)— Le Freeman, de Dublin:
 « On prétend que les Français ne sont point colonisateurs.
 Ce qui est certain, c'est que les populations qui ont vécu
 de longues années sous la loi française conservent des
@@ -5208,13 +5193,13 @@ pour un jour », dit le rédacteur des ^Débats, qui rapporte
 quelques-unes de ces opinions étrangères. (3)
 
 (a) Journal de* Débats, du 5 octobre 1879.
-(1) Article signé HKMRY AROJT, ld., Ibld.
+(1) Article signé Henry Aron, id., ibid.
 
 [p. 218] La frontière établie par le traité de Francfort était une
 frontière (t) économique en même temps que politique. Non
 point qu'il en fût nécessairement ainsi. Mais la guerre avait
 rais Un au traité de commerce conclu en entre la France
-et la Prusse agissant au nom de l'Union douanière allemande (Zollvereln), et ce traité ne fut pas rétabli à la paix.
+et la Prusse agissant au nom de l'Union douanière allemande (Zollverein), et ce traité ne fut pas rétabli à la paix.
 La politique financière de Thiers, lequel, d'ailleurs, avait
 toujours été protectionniste, consistait à « chercher dans
 les relèvements de tarifs les ressources budgétaires dont la
@@ -5229,10 +5214,10 @@ du côté de l'Allemagne, au détriment des producteurs
 allemands. Tant et si bien que la prorogation jusqu'au
 décembre 1831 de la franchise complète de droits convenue d'abord jusqu'au août (Arrangement du 9 avril
 entre Pouyer-Quertier, ministre des finances, et trois
-délégués de l'industrie alsacienne, Aug. Dollfus, Spoerry,
+délégués de l'industrie alsacienne, Aug. Dollfus, Spœrry,
 
 (1) Voir plus haut, page page 30, pages et et suivantes.
-(1) Voir plus haut, pages 65 et O. MAY, pages ifl et afo.
+(1) Voir plus haut, pages 65 et O. MAY, pages 173 et afo.
 
 [p. 219] Marin,—puis,article du Traité de paix) ne fut concédée par
 M. Thiers qu'en échange d'avantages auxquels il attachait
@@ -5267,7 +5252,7 @@ déclaration; a Au moment de quitter celle enceinte, où
 notre dignité ne nous permet plus de siéger... », équivalait
 à une démission collective des députés alsaciens et lorrains.
 Il est vrai qu'à la suite de cette lecture, un membre de
-l'Assemblée, M. de Trévcneuc, s'écria: a Pourquoi les représentants de l'Alsace ne resteraient-ils pas parmi nous?
+l'Assemblée, M. de Tréveneuc, s'écria: «  Pourquoi les représentants de l'Alsace ne resteraient-ils pas parmi nous?
 — qu'Henri Martin, à la séance du 3, demanda à l'Assemblée
 « de constater qu'ils sont toujours les députés de la France
 entière, attendu que les représentants élus par telle ou telle
@@ -5329,13 +5314,13 @@ sièges étaient vacants, presque tous par suite de l'élection
 d'un certain nombre de députés dans plusieurs départements
 à la fois). C'est alors que quelques Algérois pensèrent
 à offrir un de leurs deux sièges vacants à un des députés
-d'Alsace: d'abord à M. Jules Grosjcan, du Ilaul-llliln, « un
+d'Alsace: d'abord à M. Jules Grosjcan, du Haut-Rhin, « un
 riche manufacturier de l'Alsace, dit le Moniteur de FAlgérle
 (n* du il mars 1851), à qui les affaires de l'Algérie ne sont
 pas inconnues, par suite d'un séjour de quelques années
 dans noire colonie », mais il semble que ce projet fut rapidement abandonné; — ensuite à M. Keiler, également
 député du Haut-Rhin, qui accepta. « C'est un beau spectacle,
-écrivait VAhhbar, Journal de l'Algérie (n* du juin 1871),
+écrivait l'Akhbar, Journal de l'Algérie (n* du juin 1871),
 que l'Algérie donne au monde en tendant par-dessus la
 Méditerranée la main au grand citoyen que l'invasion
 victorieuse a chassé de son siège, pour lui dire: cœur resté
@@ -5353,10 +5338,10 @@ Journal officiel du mars
 
 [p. 223] l'exil à l'humiliation de vivre sur le sol étranger, et par
 l'Assemblée Nationale d'offrir à ces émigrants 100.000 hectares en Algérie. La Chambre, en acceptant la proposition
-Beleastel, a rempli un devoir, à nous de faire le nôtre
+Belcastel, a rempli un devoir, à nous de faire le nôtre
 ayant à élire nos représentants, si nous en prenons un
 parmi nous, choisissons pour l'autre « le plus aimé, le plus
-estimé d'cnlro les Alsaciens, celui auquel ils auraient donné
+estimé d'entre les Alsaciens, celui auquel ils auraient donné
 leurs suffrages,si ces suffrages leur avaient été demandés...»
 M. Keller fit des déclarations dans te même sens: «... C'est
 sur une terre française qu'ils [les Alsaciens et les Lorrains]
@@ -5369,7 +5354,7 @@ affermir notre unité nationale, je ne me croirai pas te droit
 de refuser ses suffrage». nlh'Ahhbar, des a juillet 1871)
 Mais, par suite des modifications territoriales récentes,
 un siège de député avait été attribué au territoire de Belfort, qui seul restait français de l'ancien département du
-Haut-Ilhin (1), et l'élection de ce député était fixée (a) au
+Haut-Rhin (1), et l'élection de ce député était fixée (a) au
 2 juillet, comme l'ensemble des élections complémentaires
 à l'Assemblée Nationale pour les sièges de la métropole.
 M. Keller ayant été élu a Belfort, abandonna sa candidature.
@@ -5415,7 +5400,7 @@ lots aura lieu par ordre d'arrivée; autant que possible, leur
 de la famille et l'importance des ressources pécuniaires
 dont elle dispose.
 6. — Chaque centre de population sera pourvu, aux frais
-de l'État: dVaux ntlmcnlatres (fontaine ou puits, lavoir
+de l'État: 1° d'eaux alimentaires (fontaine ou puits, lavoir
 et abreuvoir); d'une mairie; 3* d'une école; 4° d'un
 édifice du culte avec ses accessoires obligés; 5* des voies de
 communication nécessaires pour le relier à l'artère principale de la contrée et aux centres voisins.
@@ -5470,18 +5455,18 @@ corps électoral de cent citoyens français au moins.
 
 TITRE II
 
-6. — Le gouverneur général est autorisé à consentir, soùj
+6. — Le gouverneur général est autorisé à consentir, sous
 promesse de propriété dM$t|yJ> |uf $$j0tqt$ ci-après
-exprimées, des locations de terrés domaniales d'une dUjféfl
+exprimées, des locations de terrés domaniales d'une durée
 de neuf années en faveur de tous Français d'origine européenne autres que ceux désignés an titre premier.
 7. — La location est faite à condition de résidence sur l'a
 terre louée. Le locataire paiera annuellement et d'avance, à
 la caisse du receveur dj|| domaine* U.,flÇ00fji>Jifâ
-biens, la somme de un franc; Quelle que soit l'étendue <ïè
+biens, la somme de un franc; Quelle que soit l'étendue de
 son lot.
 9. — La contenance de chaque lot est proportionnée à
-la composition de famille' du locataire, à ''fmçjf, de dix
-hectares au plus et de trois hectares au moins par lelfde
+la composition de famille' du locataire, à raison de dix
+hectares au plus et de trois hectares au moins par tête de
 résident européen (hommes, femmes, enfants ou gens à
 gages). L'acte de location déterminera, pour chaque cas
 particulier, le nombre d'Européens à entretenir sur fini-
@@ -5581,14 +5566,14 @@ sur notre attitude future dans l'intérêt de notre propre
 sécurité. Nous devons nous dire que, bien que nous ayons été
 Fan passé attaqués par, ta France sans aucune espèce de
 provocation de notre part, l'exaspération de voir que nous
-nous sommes défendus victorieusement a atteint jvtqne dans
+nous sommes défendus victorieusement a atteint jusque dans
 les cercles où se recrutent les jurés, les fonctionnaires de la
 justice civile, les avocats et les juges, un degré si passionné
 que dans les négociations qui doivent Intervenir encore entre
 nous et la France, nous avons à nous préoccuper d'assurer
 non-seulement l'exécution des conditions de la paix, mais
 aussi la force défensive de notre position dans les départements qui sont encore occupés par nous.
-et Votre Excellence se souvient que les dernières négociations engagées avec M. Pouyer-Querller oui été conduites
+et Votre Excellence se souvient que les dernières négociations engagées avec M. Pouyer-Quertier ont été conduites
 sous l'impression de la confiance que la cessation du dernier
 reste de notre occupation pourrait, grâce à un accord
 réciproque, avoir lieu dans un délai plus court que celui
@@ -5603,7 +5588,7 @@ a Les rares voix qui ont eu le courage de risquer un blâme
 timide, n'expliquent ce blâme que par des considérations
 (Futilité pratique, et notamment par cette considération que
 les Allemands, par leur occupation, -sont encore à même de
-Jalre du mal à la France, mais aucune d'elles n'y joint cette
+faire du mal à la France, mais aucune d'elles n'y joint cette
 déclaration que la sentence qui a été rendue est Incompatible avec les principes éternels de la justice, de Fordre politique, et avec Fêtai actuel de la civilisation. Il semble
 donc que même ces faibles hommages rendus au droit se
 tairaient le jour notre occupation aurait cessé.
@@ -5613,7 +5598,7 @@ langage ne laisse percer la moindre trace d'irritation de
 notre part pour le gouvernement de la République. Loin de
 ta, Votre Excellence Insistera de préférence sur le regret
 et le désappointement que nous éprouvons en voyant, immédiatement après que nous avons donné les preuves de notre
-esprit conciliant, surgir des faits jin présence desquels je
+esprit conciliant, surgir des faits en présence desquels je
 me vols, malheureusement, dans l'obligation de qualifier de
 prématuré notre espoir de voir renaître entre les deux pays
 la confiance réciproque.
@@ -5624,7 +5609,7 @@ Elle causa, en France et en Europe, une impression considérable. Même les jour
 ne contestaient point que le chancelier fût fondé à présenter
 quelques observations, trouvaient qu'« un tel langage pourrait être difficilement justifié par les circonstances présentes ». Le Times, le Morning Post, le Standard sont
 encore plus énergiques (a). Le général de Manteuffel, commandant en chef de l'armée d'occupation, à Nancy, dans un
-entretien avec le comte de Salnt-Valller, commissaire extraordinaire du gouvernement français auprès du quartier général, exprima formellementsa désapprobation.*Je quitte M. de
+entretien avec le comte de Saint-Vallier, commissaire extraordinaire du gouvernement français auprès du quartier général, exprima formellementsa désapprobation.*Je quitte M. de
 Manteuffel, écrivait M. de Saint-Vallier le décembre (3);
 il vient de m'exprimer les sentiments de douleur qu'éveille
 en lui la lecture de l'inqualifiable dépêche adressée, le
@@ -5668,31 +5653,31 @@ DOLLFUS (Aug.). — Notes statistiques sur les diverses industries du Haut-Rhin,
 Société Industrielle de Mulhouse, année
 FAmiral de Gueydon (in-4% Alger, Jourdan, 1908).
 
-[p. 239] KttTBiN (G. d). — L'Alsace-Lorraine sous la domination
+[p. 239] ELSTEIN (G. d). — L'Alsace-Lorraine sous la domination
 allemande (in-8*, Paris, Olmer, 1877).
 EMMRRY. — Recueil des Édits... enregistrés au Parlement
-ENOBL (Alfred).—Documentsofficiels concernant le 4* Bataillon de la Mobile tin Haut-Rhin (in-8*, Mulhouse, Mclnlngcr,
+ENGEL (Alfred). — Documents officiels concernant le 4* Bataillon de la Mobile tin Haut-Rhin (in-8*, Mulhouse, Mclnlngcr,
 FiscHBR(Dagobcrl).—DieStadt Pfalsburg Qn*i9, Mulhouse,
 
 — — Le Comté de la Petite-Pierre sous la Domination
 Palatine, dans; Revue d'Alsace (1879-1880).
 FRAKNKRL(Paul). — Rapportfait ta Chambre de Commerce
 d'Elbeuf, séance du a février 1910 (in-8*, Elbeuf, Crepel,
-GAUBN (Paul). — Éphémérides alsaciennes de FAnnée
+1910). GALIEN (Paul). — Éphémérides alsaciennes de l'Année Terrible (in-16, Colmar, J.-B. Jung, 1910).
 GLUCK (Emile). — Le 4' Bataillon de la Mobile du Haut-Rhin
-GnAD (Ch.). — Considérations sur les finances et l'administration de FAlsace-Lorrainesous le régime allemand (In-8*,
+GnAD (Ch.). — Considérations sur les finances et l'administration de l'Alsace-Lorraine sous le régime allemand (In-8*,
 Strasbourg, Noirlel; Mulhouse, Bader; Paris, Germer-
-— — Die Optanlenfrage vor dem deutsehen Relehstag
+— — Die Optantenfrage vor dem deutsehen Relehstag
 GuiLMBTn (A.). — Histoire de la Ville et des Environs
 d'Elbeuf (in-8*, Rouen, Berdalle, 184a).
 mission générale des Alsaciens-Lorrains au nom du Comité
 de colonisation de l'Algérie (in-4*, Paris, Imprimerie
-HALLAYS (André). — A travers FAlsace (ln-16, Paris, Perrin,
+HALLAYS (André). — A travers l'Alsace (in-16, Paris, Perrin,
 
 [p. 240] index des principaux ouvrages
 — Met* ancien Ça vol. in-fol.,
 HANOTAUX (G.). — Histoire de la France contemporaine,
-t. Le Gouvernement de M. Thiers (in-8*, Paris, Combel).
+t. Le Gouvernement de M. Thiers (in-8*, Paris, Combet).
 — Lettres du Gouverneurgénéral,
 des et décembre 1876 (insérées au Journal officiel du
 — — La Colonisation officielle en Algérie, dans: Revue
@@ -5700,58 +5685,58 @@ des Deux Mondes, 1" juin et 1" juillet
 HBIM (Ed.). — La question des optants en Alsace-Lorraine,
 dans: Revue Alsacienne, décembre 1880.
 HEPP (Eug.). — Du droit d'option des Alsaciens-Lorrains
-pour la nationalité française (in-ia, Paris, Sandoz et
-HBRMIKB (H. de Y). — Mémoires de deux voyages et séjours
-HOLLBNDBR (Lieutenant-Colonel A.). — Le Siège de Phalsbourg en (in-8', Paris, H.-Ch. Lavauzelle).
+pour la nationalité française (in-12, Paris, Sandoz et
+HERMINE (H. de Y). — Mémoires de deux voyages et séjours
+HOLLENDER (Lieutenant-Colonel A.). — Le Siège de Phalsbourg en (in-8', Paris, H.-Ch. Lavauzelle).
 KELLER. — Ailes und neues von Pfahburg (in-8*, Sarrebourg,
 1874). Keller (O.). — Situation de l'Industrie du Coton et de l'Industrie de la Laine dans le département du Haut-Rhin,
 dans: Bulletin de la Société Industrielle de Mulhouse,
-KIENBR (P.). — Die elsâssische Bourgeoisie, dans: Revue
+KIENBR (P.). — Die elsässische Bourgeoisie, dans: Revue
 KLEIN (abbé Félix). — Vie de Mgr. Dupont des Loges
-KLIPFFEL (IL). — Les Paratges messins (in-8*, Metz-Paris,
-KOBCHLIN (A.). — L'Industrie cotonnière en Allemagne (in-8',
+KLIPFFEL (H.). — Les Paratges messins (in-8*, Metz-Paris,
+KOECHLIN (A.). — L'Industrie cotonnière en Allemagne (in-8',
 
-[p. 241] LAFFITTB (Louis). — Rapport général sur FBxpositlon Internationale de FBst de la France (in-4*, Paris-Nancy, Berger-
+[p. 241] LAFFITTE (Louis). — Rapport général sur l'Exposition Internationale de l'Est de la France (in-4*, Paris-Nancy, Berger-
 — — La Région lorraine, dans: Les divisions
 de la France (in-8*, Paris, Alcan, 1913).
-LALAKCB(A.).—Mulhousefrançais (ln-8% Paris, Chaix, 1898).
-LAMOTHB (H. de). — Les Alsaciens-Lorrains en Algérie,
+LALANCE (A.). — Mulhouse français (in-8°, Paris, Chaix, 1898).
+LAMOTHE (H. de). — Les Alsaciens-Lorrains en Algérie,
 dans: Revue Alsacienne, octobre 1878.
 ,
 LAMTZ (Lazare). — Notice historique et statistique sur le
 Syndicat industriel du Haut-Rhin (in-4*, Mulhouse, Bader,
 Larchey (Lorédan). — Les maîtres bombardiers, canonniers
-et couleuvrinlers de la cité de Mets (in-8*, Paris, Domaine,
+et couleuvriniers de la cité de Mets (in-8*, Paris, Domaine,
 
 — — Le Pays messin, dans: La Lorraine Illustrée (In-fol.,
 Paris, Berger-Levrault, 1886).
-LASABLIÊRB (Ch. de). — Notice historique sur la ville de
-Mulhouse, dans: Revue d'Alsace, I85O-I85I.
-LAVISSB (Ernest). —La Question d'Alsace dans une âme
+LASABLIÈRE (Ch. de). — Notice historique sur la ville de
+Mulhouse, dans: Revue d'Alsace, 1850-1851.
+LAVISSE (Ernest). —La Question d'Alsace dans une âme
 d'Alsacien (in-i6, Paris, Colin, 1891).
-LsoBRim (A.). — Monographie de l'Industrie cotonnlère
+LEDERLIN (A.). — Monographie de l'Industrie cotonnlère
 LBROY (O.). — Notre histoire au jour te jour, 1" partie
-Léw (R.). — Histoire économique de L'Industrie cotonnière
+LÉVY (R.). — Histoire économique de L'Industrie cotonnière
 en Alsace (in-8*, Paris, Alcan, 191a).
 .
 Société de Protection, dans: Revue des.Deux Mondes,
-à partir de Fannée 1840 (in-8*, Bischwiller, Posth, 1864).
+à partir de l'année 1840 (in-8*, Bischwiller, Posth, 1864).
 
 iudex des principaux ouvrages
 L. K. [p. 242] — Une ville de garnison sous l'ancien régime (In-8*,
 L. M. — Mulhouse, dans: Revue de Paris, mars 1898.
 Mannberguer (F.). — Éloge de feu M. te comte d'Haussonville, de l'Académie française, sénateur, président de la
-Société de Protection (in-8*, Paris, Châlx, 1884).
+Société de Protection (in-8*, Paris, Chaix, 1884).
 MAY (Gaston). — Le Traité de Francfort (In-8*, Paris-Nancy,
-MBIKINOBR (Ernest). — Essai de description, de statistique
+MEININGER (Ernest). — Essai de description, de statistique
 et d'histoire de Mulhouse (in-4*, Mulhouse, i885).
 — — Le Traité de Réunion de Mulhouse à la France en
-MÉZIÈRBS (Alfred).—Récitsde l'Invasion, Alsace et Lorraine
+MÉZIÈRES (Alfred). — Récits de l'Invasion, Alsace et Lorraine
 NÉREB QUÉPAT (René PAQUET).—Dictionnaire biographique
 de l'ancien département de la Moselle (in-4*, Paris-Metz,
 PBNOT (D* A.). — La Société Industrielle, dans: Bulletin de
 la Société Industrielle de Mulhouse, 1876.
-PBYBRIHHOFF (H. de). — Enquête sur les résultats de la
+PEYERIMHOFF (H. de). — Enquête sur les résultats de la
 nart, gouverneur général de l'Algérie vol. in-4', Alger,
 PROST (Aug.). — Journal du Siège de Mets, manuscrit de la
 — — Le Blocus de Mets, Publication du Conseil municipal
@@ -5781,17 +5766,17 @@ décrets et autres actes relatifs à la paix avec FAllemagne
 
 index des principaux ouvrages
 WAHL (Maurice). — L'Algérie (in-8*, Paris, Alcan, édition,
-WBBER-KOECIILIN (D'Jean). — Les Prussiens à Mulhouse en
-der Gr&ndung von Pfahburg, mllelner Einletlung..., dans:
-Jahrbuch der Gesellschaft fur lothrlngische Geschtchte
-und Allertumsfiunde, 1908 (in-4*, Metz).
+WEBER-KOECHLIN (Dr Jean). — Les Prussiens à Mulhouse en
+der Gründung von Pfalzburg, mit einer Einleitung..., dans:
+Jahrbuch der Gesellschaft für lothringische Geschichte
+und Altertumskunde, 1908 (in-4*, Metz).
 WORHS (Justin). — Histoire de la Ville de Mets depuis
 l'établissement de la République jusqu'à la Révolution
 française (in-8% Metz-Nancy-Paris, 1849).
 ZURLINDBN (Général). — Mes souvenirs depuis la guerre
 (In-i6, Paris, Perrin, igi3).
 
-Aus dem Elsass, — Zustânde, Sllmmungen und Erwariungen Neuen Relchsland (in-16, Leipzig, J.-J. Weber,
+Aus dem Elsass, — Zustände, Stimmungen und Erwartungen Neuen Reichsland (in-16, Leipzig, J.-J. Weber,
 Causes célèbres, t. CXXXIV (in-12, Paris, 1786).
 Histoire documentaire de l'industrie de Mulhouse et de ses
 environs au dix-neuvième siècle (Publication de la Société Industrielle de Mulhouse) (2 vol. in-fol., Mulhouse,
@@ -5801,7 +5786,7 @@ Bulletin de la Société d'Agriculture d'Alger, 1871.
 Mémoires de l'Académie de Met*, 1873-1873.
 Mémoires de FAcadémie Stanislas, 1870, etc.
 
-L'Austrasie (M. Thlria); Les Cahiers Alsaciens (D'P. Bûcher);
+L'Austrasie (M. Thiria); Les Cahiers Alsaciens (D'P. Bûcher);
 Les Marches de FEst (M. Georges Ducrocq); Le Messager
 
 (SAlsace-Lorraine (M. Henri Albert); Le Pays Lorrain

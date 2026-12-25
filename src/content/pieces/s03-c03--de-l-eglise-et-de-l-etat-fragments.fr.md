@@ -42,13 +42,13 @@ la Ruine du monde antique, un volume à
 
 Karz Marx. — La Commune de Paris, traduction nouvelle et préface de Charles Longuet, un volume
 
-francs.
+2 francs
 
-Épouarp BerrH. — Dialogues socialistes, un volume
+50. Édouard Berth. — Dialogues socialistes, un volume
 
-Juces GuEspe. — Quatre ans de lutte de classe, deux volumes, chaque 3 francs.
+3 francs 50. Jules Guesde. — Quatre ans de lutte de classe, deux volumes, chaque 3 francs.
 
-Josepn SARRAUTE. — Socialisme d'opposition,
+Joseph Sarraute. — Socialisme d'opposition,
 
 socialisme de gouvernement et lutte de classe,
 un volume 2 francs.
@@ -122,7 +122,7 @@ surveillance de l'État les biens du clergé séculier
 la loi que l'on vient de voter établit un régime analogue pour ceux du clergé régulier. Les associations religieuses ne sont plus des sociétés pouvant
 (1) Je crois qu'on ne peut donner une théorie satisfaisante de la
 propriété, au point de vue de la philosophie de l'histoire, quand on
-ne la rattache pas à la famille. Beaucoup de théoriciens ont comrprtal négligé ce point de vue, faute d'avoir considéré les
+ne la rattache pas à la famille. Beaucoup de théoriciens ont complètement négligé ce point de vue, faute d'avoir considéré les
 
 faits. poursuivre librement des fins particulières; il faudra
 plutôt les comparer aux séminaires, chapitres de
@@ -192,7 +192,7 @@ révolte qui s'empara de l'humanité au seizième
 siècle; ce seraient trois aberrations de l'esprit,
 
 dont le protestantisme devrait porter la principale responsabilité. (1) « C'est le même faux dogme de la liberté absolue qui, après avoir commencé son ne œuvre de destruction dans le domaine religieux, après avoir continué ses ravages dans l'ordre politique, devait compléter son action dissolvante dans l'ordre économique. » Il semble beaucoup plus vraisemblable que c'est l'inverse qui est vrai; le protestantisme est devenu libre quand il a pénétré dans
-(1) Charles Antoine, Cours d'économie sociale, pages 190-191. L'auPal teur est jésuite.
+(1) Charles Antoine, Cours d'économie sociale, pages 190-191. L'auteur est jésuite.
 
 LISTE USSR
 
@@ -242,7 +242,7 @@ Contre ce procédé, les criminologistes contemporains ont élevé beaucoup d'ob
 facile, évidemment, de montrer que le procès civil
 : 112 et le procès criminel ne se ressemblent en aucune
 façon; mais tout le monde le sait aussi bien qu'eux;
-un: _ilne s'agit pas du fond du procès, mais des moyens
+il ne s'agit pas du fond du procès, mais des moyens
 que l'on peut employer pour garantir l'accusé contre
 l'autorité qui le poursuit. Suivant les criminologistes, il aurait fallu remettre l'accusé à des experts
 chargés d'examiner quelles sont les mesures les
@@ -266,7 +266,7 @@ faits justificatif s choisis par le juge: la conscience
 du magistrat était souveraine. (1) Un dernier reste
 de cette doctrine se retrouve dans une disposition
 célèbre de la loi du 22 prairial, an: II « La loi donne pour défenseurs aux patriotes calomniés des
-jurés patriotes; elle n'en accorde point aux conspif Ds:
+jurés patriotes; elle n'en accorde point aux conspi-
 (1) On prétendait ainsi rechercher la vérité par les moyens les
 plus simples et se mettre à l'abri des faux témoignages combinés
 entre les amis de l'accusé; ainsi quand un fait était déjà considéré
@@ -401,7 +401,7 @@ République et la ruine de ses ennemis » (article 8).
 n'y a de constitution, dit Aristote, qu'à la condition de la
 souveraineté des lois. Si donc la démocratie est une des deux
 espèces principales de gouvernement, l'État où tout se fait à coup
-de décrets populaires n'est pas une démocratie, » {Politique,
+de décrets populaires n'est pas une démocratie, » (Politique,
 livre VI, chapitre 7)
 
 [p. 15] En changeant patrie et République en Église, on
@@ -474,12 +474,12 @@ tradition catholique et celui que dessine peu à peu
 la science contemporaine soient « irréductibles l'un
 à l'autre », on ne saurait accepter pour cela ses
 conclusions sans preuves; il faudrait établir, par
-des faits nombreux, précis et vraiment démonstraÉ tifs, que cette discordance est de nature à troubler
+des faits nombreux, précis et vraiment démonstratifs, que cette discordance est de nature à troubler
 le jugement des catholiques, soit dans la vie civile,
 soit dans les recherches scientifiques. Taine, qui
 est d'ordinaire si désireux d'apporter des preuves
 à l'appui de ses moindres affirmations, se contente
-ici d'un raisonnement. Sa psychologie intellectuaŸ (1) Taine. Le régime moderne, tome II, page
+ici d'un raisonnement. Sa psychologie intellectua- (1) Taine. Le régime moderne, tome II, page
 
 [p. 18] liste et quasi-mathématique ne lui permettait pas de
 SA comprendre qu'il n'y eût pas un parallélisme absolu
@@ -614,7 +614,7 @@ cause de son rôle dans l'affaire Dreyfus.
 (2) Sur la grande importance de la langue, lire le chapitre
 Nationalité dans les Paradoxes sociologiques de M. Max Nordau.
 « Des millions d'êtres repensent ce qui a été pensé pour eux et ce
-54 quileur est devenu seulement accessible par la langue » (page 143).
+qui leur est devenu seulement accessible par la langue » (page 143).
 
 [p. 23] devenus “républicains parce qu'ils ne peuvent
 arriver à se représenter un autre gouvernement
@@ -688,8 +688,7 @@ moderne, il faut toujours tenir compte de la très
 grande place occupée aujourd'hui par ce que Hegel
 appelait l'état pensant, c'est-à-dire par l'ensemble
 des hommes qui vivent en dehors de la production
-[p. 26] et s'occupent des intérêts généraux et idéaux pre
-11 fesseurs, légistes, etc.). Les prêtres forment un
+[p. 26] et s'occupent des intérêts généraux et idéaux (professeurs, légistes, etc.). Les prêtres forment un
 groupement de théologiens qui raisonnent sur des
 textes sacrés, qui font de la haute philosophie et
 formulent des dogmes à l'usage des fidèles. Par
@@ -789,7 +788,7 @@ avait laissés la société du Moyen-Age, plus elle s'est
 (1) Cf. Gasquet. Essai sur le culte et les mystères de Mithra,
 pages 104-105. — Il est à noter que durant les derniers siècles
 du paganisme il se produisit une sorte de concentration des magies,
-mais sans que les païens pussent parvenir àd'unité.
+mais sans que les païens pussent parvenir à l'unité.
 
 [p. 30] dégagée des intérêts politiques de ses dignitaires,
 pour acquérir la claire conscience de ses principes,
@@ -963,15 +962,14 @@ communauté a pour base des similitudes instinctives, très mal déterminées da
 
 chacun; — dans le Parlement se forment des
 groupes qui participent aux instincts des masses,
-mais dont les tendances sont beaucoup plus intelVE lectualisées que celles des hommes qu'ils sont
+mais dont les tendances sont beaucoup plus intellectualisées que celles des hommes qu'ils sont
 
 [p. 37] censés représenter (1) — ce ne sont pas encore ces , groupes qui font les lois, mais un très petit nombre
 de personnages qui ont le flair politique, c'est-à-dire
 qui sont capables de rédiger des formules que la
 majorité agréera sans les toujours bien comprendre. ai
 Cest le résultat de tout ce long et compliqué travail
-que les philosophes réduisent à une manifestation Lie
-+3 simple d'une force simple et qu'ils appellent le
+que les philosophes réduisent à une manifestation simple d'une force simple et qu'ils appellent le
 produit de la pensée sociale: Il serait beaucoup
 plus exact de dire que les idées nationales se déterminent en raison des lois qui sont imposées à la à
 1 mation; les lois sont comme des noyaux autour
@@ -1067,8 +1065,7 @@ donner le plus d'ampleur et d'indépendance possible, Leur rôle est
 devenu considérable; elles sont généralement en opposition avec la
 classe des juristes.
 
-[p. 41] traduite seu ement par des maladresses insignes et par le désastre de Khartoum. 15500
-Aufuretà mesure que le régime parlementaire
+[p. 41] traduite seu ement par des maladresses insignes et par le désastre de Khartoum. Au fur et à mesure que le régime parlementaire
 ARC développe dans un pays, que les problèmes
 d'administration intérieure deviennent plus complexes et exigent la constitution de corps plus massifs, il se produit une séparation de plus en plus
 marquée entre la politique intérieure et l'extérieure;
@@ -1120,7 +1117,7 @@ moderne résulte de ce que le législateur se croit
 tenu de donner satisfaction à cette aspiration; on
 pourrait dire, en imitant les formules révolutionnaires, que le premier de tous nos droits est le
 
-droit au progrès par la liberté. La politique à. _modèle sur l'économie et cherche à réaliser ce pro grès par des procédés qui rappellent, à bien des
+droit au progrès par la liberté. La politique se modèle sur l'économie et cherche à réaliser ce pro grès par des procédés qui rappellent, à bien des
 égards, la poursuite du progrès dans la production capitaliste.
 L'Église considère les choses tout autrement; à
 
@@ -1303,7 +1300,7 @@ de l'Église devait soulever le pays contre le
 gouvernement qui la protégeait. Sous le règne de
 Louis-Philippe, les cléricaux adoptent une nouvelle
 (1) Le cardinal Manning avait pris, dans sa jeunesse, pour devise
-SRE Aut Caesar, aut nihil. L'anglicanisme ne pouvait, évidemment,
+: Aut Caesar, aut nihil. L'anglicanisme ne pouvait, évidemment,
 ! satisfaire un tel affamé de pouvoir.
 [p. 51] tactique; ils ne parlent plus que de défendre les
 droits du peuple foulés aux pieds par la bourgeoisie
@@ -1344,9 +1341,7 @@ l'Église ne distingua pas le mariage et le concubinat (Œuvres
 complètes, tome XX, page 128). M. P. Allard, dont le livre a été
 
 couronné par l'Académie française et honoré d'une lettre du pape,
-dit que « la distinction entre l'uxor et la concubina était purement \1
-
-ù civile ». {Les Esclaves chrétiens, troisième édition, page 286)
+dit que « la distinction entre l'uxor et la concubina était purement civile ». (Les Esclaves chrétiens, troisième édition, page 286)
 
 [p. 52] cette période fut presque totalement dominée par
 la question romaine; il s'agissait de savoir si la
@@ -1485,8 +1480,7 @@ qu'on est habitué à l'étranger à regarder la France
 comme un pays exceptionnel, dans lequel Les Mar:
 conflits sociaux sont des luttes d'Idées; tous les
 adversaires du cléricalisme espéraient que la
-victoire resterait aux représentants de la pensée (ie
-moderne. (x) Mais si cette manière de comprendre
+victoire resterait aux représentants de la pensée moderne. (1) Mais si cette manière de comprendre
 les affaires de France est fausse, il est certain que
 toutes les luttes qui se produisent chez nous intéressent tous les esprits libéraux: il n'y a pas de
 pays, en effet, où les forces réactionnaires soient
@@ -1641,8 +1635,7 @@ compromettre leur situation.
 s'ils n'avaient charge d'âmes, s'ils n'étaient destinés
 à former les hommes de l'avenir, si leur pédagogie
 ne devait avoir pour effet de produire une société
-régénérée. Dans leur chaire ils se considèrent FAR
-‘#1 comme étant des journalistes en disponibilité et ils
+régénérée. Dans leur chaire ils se considèrent comme étant des journalistes en disponibilité et ils
 se croient des militants chargés de défendre l'esprit
 moderne.
 Les résultats obtenus par l'action de ce parti
@@ -1691,7 +1684,7 @@ La bataille que se livrent le parti clérical et ce
 parti politico-scolastique n'a pas un très grand
 
 [p. 65] intérêt direct pour la démocratie; quel que fût le
-vainqueur, le peuple trouverait des maîtres impi-
+vainqueur, le peuple trouverait des maîtres impitoyables.
 Ce qui nous apparaît comme étant la plus haute
 mission de l'État, c'est de défendre la liberté de
 penser, aussi bien contre la caste des prêtres que
@@ -1745,7 +1738,7 @@ Commune de Paris, pages 36-43.
 
 [p. 67] vieux parti radical, lorsque celui-ci se trouve, par
 hasard, porté au pouvoir, Mais dans ces derniers
-2 xnpe, depuis que l'on a tant disserté sur ce que
+temps, depuis que l'on a tant disserté sur ce que
 permet et ce que défend la lutte de classe, quelques
 personnes se sont demandé si les socialistes étaient
 bien logiques en suivant d'instinct ce courant, qui

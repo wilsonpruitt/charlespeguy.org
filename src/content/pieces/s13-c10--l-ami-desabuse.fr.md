@@ -10,7 +10,7 @@ wordCount: 10390
 l'ami désabusé
 
 L'hôpital de province
-on! je n'attendrai pas que ton laquais m''évince, jte
+on! je n'attendrai pas que ton laquais m'évince,
 Je gagnerai bientôt l'hôpital de province.
 Sans faire aucun adieu, mes départs seront prêts,;
 Vois mes sabots d'exil, mon bâton en cyprès,
@@ -528,7 +528,7 @@ En attendant l'heure du Maître!
 Si tu savais ce qu'il advient
 De tes travaux et de tes peines,
 Que l'âme revit, se souvient
-De son passage dans nes plaines,
+De son passage dans nos plaines,
 Que l'existence de demain
 Dépend de celle de la veille,
 Et que la tombe est un chemin
@@ -556,11 +556,10 @@ C'est la beauté qu'on abandonne;
 C'est le temple par intérêt;
 Le Pour un talent, pour une mine,
 LES à C'est le citoyen toujours prêt
-Pour Marathon ou Salamine!
-NTUUN La bonté, placement certain,
+Pour Marathon ou Salamine! La bonté, placement certain,
 Donne pour cent, bien plus de mille;
 Le beau, sur l'oreiller s'éteint,
-Le dévoment tend sa sébile, Le
+Le dévoûment tend sa sébile, Le
 Sur des voluptés anticipe,
 Qui dureront l'éternité,
 A moins cependant qu'on te pipe!
@@ -631,16 +630,16 @@ Foin! des posthumes boniments,
 Soyez prudents et soyez sages,
 Surtout, n'allez pas écouter
 A la cloison des sarcophages!
-Ne rèdez plus sur les remparts,
+Ne rôdez plus sur les remparts,
 Et délaissez les cimetières,
 Songez aux ultimes départs Avec des volontés plus fières
 Et l'audace des triomphants.
 Les jours sont brefs, la vie est rude,
 Mais nous ferons de beaux enfants
 A la féconde incertitude!
-Ah! l'étrange réveil aux remparts d''Elseneur!
-Il faudrait qu'au clocher s'empressèt le sonneur,
-Afin que chaque cloche égrenût ses solfèges
+Ah! l'étrange réveil aux remparts d'Elseneur!
+Il faudrait qu'au clocher s'empressât le sonneur,
+Afin que chaque cloche égrenât ses solfèges
 Pour donner une voix à la fête des neiges!
 La lèvre du matin a rougi sur le flanc
 De la campagne; tout, a fait un rêve blanc.
@@ -729,7 +728,6 @@ Il t'enseignait aussi, dès tes primes années,
 L'amour pour les douleurs et les choses fanées,
 Cependant que la nuit pleurant sur la forêt,
 
-l'ami désabuséi 7 CSN
 [p. 50] Laissait sur chaque tige une larme en arrêt,
 Et que plus loin, là-bas, sous l'œil las de Lucine,
 On entendait hurler une femme en gésine!
@@ -1034,7 +1032,7 @@ Et son sein garde un sang trop chaste pour couler.
 Rien n'est souillé ni rouge en ce divin martyre,
 C'est un corps glorieux qui vers Dieu se retire.
 Saint Sébastien se meurt ainsi que l'outremer
-Pâlit sur les hauteurs. Soir triste, non amer! ee:
+Pâlit sur les hauteurs. Soir triste, non amer!
 On ne voit nulle part sa douleur ou sa peine; .
 Ne serait-ce qu'un lys que le vent tord à peine?
 Tout au fond, des lointains font un cirque bleuté ce
@@ -1203,7 +1201,7 @@ Qui, farouches avec leurs torches et leurs lances,
 Sur des rochers mouvants vont à l'assaut d'un dieu
 Inconnu, dérobé, qui n'est en aucun lieu!
 Et lorsque la nuit vient, je compte leurs cadavres
-Sur les sables perdus des déserts et des hàâvres! “1
+Sur les sables perdus des déserts et des hâvres!
 Je sens passer en moi les lamentables sorts
 Que la foudre frappa dans leurs nobles essors;
 Prophètes et penseurs tués en hécatombe,

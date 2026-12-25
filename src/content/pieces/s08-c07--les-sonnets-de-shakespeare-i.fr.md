@@ -22,9 +22,7 @@ hi: Seul et brillant héraut du printemps qui se pare,
 Pourquoi celer ta sève en tes bourgeons jeunets,
 1; Méchant, qui se gaspille en jouant à l'avare? 1 TER
 Oh! prends pitié du monde ou sois-en le bourreau:
-Dévore son espoir, pourvoyeur du tombeau! #1
-
-Lis [p. 14] Lorsque quarante hivers, assiégeant ta jeunesse,
+Dévore son espoir, pourvoyeur du tombeau! [p. 14] Lorsque quarante hivers, assiégeant ta jeunesse,
 De menaçants fossés auront creusé ton front,
 Ils feront un haillon sans fierté, sans noblesse
 Du fier et noble corps que tous croyaient fécond.
@@ -54,9 +52,7 @@ Au vitrail entr'ouvert par l'âge au doigt cruel,.
 Tu verras tes fruits d'or se gonfler et mûrir.
 
 Mais si tu vis et veux ne pas laisser de trace,; hi:
-Meurs et scelle au tombeau ton image et ta race! à
-
-1 les sonnets de Shakespea
+Meurs et scelle au tombeau ton image et ta race!
 [p. 16] Prodigue de ton charme, Ami, pourquoi répandre
 Sur toi, toi seul, le legs divin de ta beauté?
 La Nature nous prête et c'est pour nous reprendre!
@@ -114,10 +110,7 @@ Comme un vieillard déchu dans le soir et la mort
 Et de l'astre impuissant, l'œil, autrefois servile,
 Sans respect se détourne, et sans regret s'endort.
 Il sonne, le midi de ta jeunesse altière!
-Sans un regard, ainsi tu meurs si tu n'es père.:'4
-
-{1 les sonnets de Shakespeare ‘.
-À HA) [p. 20] Pourquoi, vous, ma Musique, entendre avec douleur
+Sans un regard, ainsi tu meurs si tu n'es père. [p. 20] Pourquoi, vous, ma Musique, entendre avec douleur
 La musique? le doux au doux fait-il la guerre?
 Pourquoi chérir l''émoi qui fait couler vos pleurs
 Ou goûter le nectar au fond de l'urne amère? au
@@ -169,7 +162,7 @@ La sève de printemps qui fut son sang natal
 Reste à jamais ton bien quand ton printemps s'achève.
 Ici, vivent sagesse et progrès et beauté,
 Et là, c'est la vieillesse absurde et décrépite.
-Que tous pensent de même, adieu l'humanité! Afal à
+Que tous pensent de même, adieu l'humanité!
 Au bout de soixante ans le monde est en faillite!
 Laisse ceux que Nature a mis hors de sa loi,
 
@@ -197,9 +190,7 @@ Ne prêtent plus leur dais aux vaches assoupies
 
 à. Et que les trèfles verts, en gerbes tortillés,
 
-Passent sur leur brancard, face hirsute et blèmie;
-
-“4 Alors, cher, ta beauté me revient à l'esprit,
+Passent sur leur brancard, face hirsute et blêmie; Alors, cher, ta beauté me revient à l'esprit,
 
 Qui doit sombrer aussi dans le commun naufrage;
 
@@ -239,11 +230,8 @@ A l'éternelle mort de la froide impuissance!
 
 Ah! ce serait folie, et toi, Will, ma hantise, à
 
-Dis-toi: « J'avais un père. » — et que ton fils le dise!
-
-a PNR _les sonnets à Shakespeare.
-ut. [p. 26] Point ne sais les secrets de la nuit étoiïlée IL SPAS
-À Et pourtant je me sens astronome et devin,
+Dis-toi: « J'avais un père. » — et que ton fils le dise! Shakespeare.
+ut. [p. 26] Point ne sais les secrets de la nuit étoilée Et pourtant je me sens astronome et devin,
 Non pour prédire aux champs le sec ou la gelée,
 Peste noire au bétail ou disette au moulin,
 Ni la bonne aventure à chacun de nos mois,
@@ -451,8 +439,6 @@ Pour qu'il soit digne, Ami, de tes aimes bontés.
 Alors, je te crierai l'amour que je te porte!
 Ce soir, humble et sans voix, je m'assieds sous ta porte...
 
-ne anog du
-
 [p. 39] Accablé de fatigue, au lit je me retire,
 Asile reposant du vagabond lassé;
 Mais je reprends ma route en ma tête en délire
@@ -489,15 +475,13 @@ Et chaque nuit remet au vif l'âpre blessure.
 Et jetant mes vains cris à l'orbe sourd des cieux,
 Je vois ce que je suis et ma tâche maudite.
 Je voudrais ressembler aux riches en espoir,
-Posséder leurs amis et leurs traits pleins de grâce; » +100
-Le J'envie à l'un son art, à l'autre son pouvoir
+Posséder leurs amis et leurs traits pleins de grâce; J'envie à l'un son art, à l'autre son pouvoir
 Ce qui me plaît le plus alors le plus me lasse.
 Pourtant, dans ces pensers d'universel mépris,
 - (4 S'il se tourne vers toi, mon cœur chante Noël! à
 A l'aube, l'alouette, ainsi, des chaumes gris,
 Monte et s'en va chanter à la porte du ciel!
 L'appel de ton amour n'est parfait réconfort:
-CARE a ._
 Je me rirais d'être monarque au sceptre d'or.
 
 [p. 42] Quand je fais comparoir les images passées
@@ -508,8 +492,7 @@ Je soupire au défaut des défuntes pensées,
 Pour les amis celés dans la nuit de la mort,
 Rouvre le deuil de l'amour morte et s'apitoie
 Au réveil sépulcral des intimes remords.
-Je souffre au dur retour des tortures souffertes, "#70
-‘AUS Je compte d'un doigt las, de douleur en douleur,
+Je souffre au dur retour des tortures souffertes, Je compte d'un doigt las, de douleur en douleur,
 Le total accablant des blessures rouvertes: de
 Et j'acquitte à nouveau ma dette de malheur.
 Mais alors si mon âme, Ami, vers toi se lève,
@@ -569,9 +552,7 @@ Et me laisser sortir sans l'abri d'un manteau, LA
 D'obscurcir ta clarté d'un ténébreux rideau? Vois: il ne suffit pas que tu perces la nue
 Pour sécher l'eau du ciel qui vient battre ton front
 “4 Comment bénir la main sur mes maux étendue
-Qui guérit la douleur, mais sans guérir laffront?
-ne Tes regrets ne sauraient refermer ma blessure. 21%
-DE Tu te repens, c'est vrai; mais je souffre toujours; me
+Qui guérit la douleur, mais sans guérir l'affront? Tes regrets ne sauraient refermer ma blessure. Tu te repens, c'est vrai; mais je souffre toujours; me
 dues,
 Pour qui geint sous la croix d'une intime torture,
 Le remords du coupable est un faible secours.
@@ -596,7 +577,7 @@ Le PAR
 
 [p. 48] LAISSE-MOI confesser qu'il nous faut rester deux (54
 Bien qu'unis en un seul d'une amour indivise:
-Ainsi je porterai mes stigmates hideux 3 (ét
+Ainsi je porterai mes stigmates hideux
 Seul, sans ton aide, afin que seul les coups me visent.
 Ils ont, nos deux amours, la même dignité,
 {1288 Encor que séparés de volontés fatales
@@ -612,7 +593,7 @@ Tout ton être étant mien, mienne est aussi ta gloire. Ki:
 [p. 49] ALORS
 
 4 3 Un père prend plaisir, anémié par l'âge,
-A voir son fils bondir sous le flux du sang fort; +102
+A voir son fils bondir sous le flux du sang fort;
 Ainsi, rendu boiteux par le Sort et sa rage,
 Je puise en ta vigueur mon plus cher réconfort.
 à L'esprit et la beauté, le rang et l'opulence,
@@ -636,8 +617,7 @@ S'il reste de mes vers rien qui vaille un regard;
 Connaît-on le muet qui n'ait de l'éloquence
 Quand sur lui tu répands les flots sacrés de l'art?
 Sois la dixième Muse, Ami, dix fois plus tendre
-Que les Neuf d'autrefois, chères aux ménestrels, "+1
-te Et donne à ton poète aimé, pour le défendre
+Que les Neuf d'autrefois, chères aux ménestrels, Et donne à ton poète aimé, pour le défendre
 Des embûches du Temps, les nombres éternels. Ni
 À Si mon humble vers plaît à ces jours curieux,
 mA) A moi la peine, à toi le laurier glorieux!
@@ -757,8 +737,7 @@ Car je te les renvoie et redeviens tout triste … ARE:
 
 Et mon œil et mon cœur sont en lutte mortelle
 Pour partager le cher butin de tes regards
-L'œil veut au cœur cacher le profil qu'il cisèle,: mer
-à ani Le cœur ravir à l'œil l'usage de sa part.
+L'œil veut au cœur cacher le profil qu'il cisèle, Le cœur ravir à l'œil l'usage de sa part.
 Mon cœur prétend qu'en lui tu fixas ta demeure,
 Coffret que ne força jamais œil déloyal;
 Mais l'accusé soutient que ce n'est là qu'un leurre
@@ -792,8 +771,7 @@ Toi, près de qui joyaux ne sont que bagatelles,
 Toi, suprême délice et suprême douleur,
 Toi, le plus cher souci qui toujours me harcèle,;
 Toi, je te laisse en proie aux plus abjects voleurs!
-Toi, point ne t'enfermai dans aucuns de mes coffres, ne À
-mt. Sauf en celui qui, sans t'avoir, te tient pourtant,
+Toi, point ne t'enfermai dans aucuns de mes coffres, Sauf en celui qui, sans t'avoir, te tient pourtant,
 Le tiède et doux coffret que ma poitrine t'offre RM:
 CIRE D'où tu sors à ta guise, en tous lieux, en tous temps.
 J'ai peur qu'en cet écrin même lu ne sois pris:
@@ -801,7 +779,7 @@ L'Honneur fait le larron pour ravir un tel prix! à
 
 [p. 61] Contre le temps, s'il doit venir, où mes défauts
 En toi ne trouveront qu'un sourcilleux comptable,
-Où, voulant arrêter la dépense et le taux, "2 +15 »
+Où, voulant arrêter la dépense et le taux,
 Tu les contrôleras d'un œil impitoyable;
 Contre le temps, où le rayon de tes clairs yeux
 A peine saluera ma figure étrangère,: SA
@@ -847,8 +825,7 @@ Par amour excusant ma rosse et son méfait: HÉTE
 L'ONR se Garde ton amble égal: moi, j'ai l'aile des brises!
 
 [p. 64] Je ressemble à ce riche, auquel sa clef bénie
-Verse la volupté d'un suave trésor, Es 2018
-Suprème bien qu'avec prudence il se dénie
+Verse la volupté d'un suave trésor, Suprême bien qu'avec prudence il se dénie
 Pour n'en pas émousser l'exquis aiguillon d'or.
 Les fêtes ont gardé leur grandeur solennelle,
 Grâce au retour discret de leur vol coutumier,
@@ -1082,13 +1059,11 @@ Des fantômes de fleurs, et non la fleur qu'il porte? Et
 Pourquoi vivre en un monde épuisé de son
 “34 Et vidé du sang pur qui rougit les artères? PAS
 “oh La Nature en faillite en lui trouve un trésor,
-Et, fière d'autres gains, vit sur son aumoniére. LU
-Ne - L'opulente beauté des anciens jours heureux,
-DL. VPar lui seul se conserve en ces temps désastreux.
+Et, fière d'autres gains, vit sur son aumônière. L'opulente beauté des anciens jours heureux,
+Par lui seul se conserve en ces temps désastreux.
 
 [p. 80] Sa joue est le tableau des jours évanouis:
-"es Où naissait et mourait le beau, comme une plante, i\57eS
-1104 Où ces bourgeons bâtards, d'hier épanouis,
+"es Où naissait et mourait le beau, comme une plante, Où ces bourgeons bâtards, d'hier épanouis,
 N'osaient encor parer une beauté vivante; LA
 Où les cheveux dorés des chers morts respectés
 

@@ -84,8 +84,12 @@ No translation has run since v2. `translate-batch.ts` is not built.
      Really left: ~6,500 garbled spots on ~4,070 pages in 158 pieces, + ~2,100 unknown names/capitals. Those need the page images (costs money: test, price, ask).
      **Page-image test 2026-12-25** (40 pages, 59 spots, $1.26 of a $2 cap; `scripts/spots_sample.py`, `read-spots.mjs`, output `raw/spots-test/`): use Opus 5.6 at low effort.
      On 7 pages checked by eye it was right on 14 of 15 spots (the 15th was on another page and it said so); Sonnet dropped words at line ends. $0.0206/page live, half that in a batch:
-     3,927 pages = ~$81 live, ~$40 batch. ⬜ Wilson's OK. Before applying: an answer longer than our text may repeat words we already have beside it, so check the neighbours;
-     skip answers marked unsure; spots at a page edge may be on the page before or after.
+     3,927 pages = ~$81 live, ~$40 batch. Approved.
+     **Full batch DONE + applied 2026-12-25**: 3,881 of 3,887 pages read, $41.11 (cap $50); planted errors 7,639/7,659 right, 2 confidently wrong. `scripts/apply_spots.py`
+     wrote 5,368 changes in 156 pieces (+4,281 words); 975 were already right; 924 not applied, with reasons, in `raw/ia/spots-held.json` (395 unsure, 133 two-column laws in s06-c14 etc.).
+     Undo log `raw/ia/spots-applied.json`. One-off: do NOT re-run on the corrected text.
+     ⚠ **The flagged spots are not all the errors.** 4 random pages compared with the scan: every applied reading right, but 3 of the 4 pages had other errors never flagged
+     (a wrong but real word, *mûrement* for *librement*; a small word missing; two lines out of order in s04-c20 p. 2-3). ⬜ Measure it: whole-page transcription of ~40 random pages, then decide.
      It cannot help text restored from archive.org (one reading only).
 
 **Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →

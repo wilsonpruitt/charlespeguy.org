@@ -616,10 +616,7 @@ domestiques.
 Ils traversaient un pays montueux et pauvre. Peu
 de champs de blé; des sarrazins, des maïs. Jean
 s'intéressait à la culture et à l'entretien de son
-domaine. Ils longèrent un étang.;
-
-Jérôme et Jean Tharaud MAENNER
-148 [p. 32] — Vois-tu, dit Jean, si on desséchait cet étang
+domaine. Ils longèrent un étang. [p. 32] — Vois-tu, dit Jean, si on desséchait cet étang
 
 on aurait une terre magnifique, on cultiverait ce
 qu'on voudrait, même du blé et de la vigne.
@@ -651,8 +648,7 @@ Sur la route, Jean continua de récriminer contre
 ses paysans, puis il revint à son idée de dessécher
 leur étang.
 
-Pierr la cult it, lui répondait,
-“il ierre, que la culture ennuyait, lui répondait,
+Pierre, que la culture ennuyait, lui répondait,
 pour écarter la conversation de son départ.
 — Je parie que ces terres sont à Boucille.
 
@@ -805,8 +801,7 @@ d'entrer en campagne, Victor Emmanuel, prêt à
 passer les Alpes.
 — Sapristi! ma messe! criaitle curé.Ils'esquivait « vers l'église. Le crâne rocheux de Sourdille,
 l'épicier, apparaissait à la fenêtre.
-— Quelles nouvelles dans la Gazette, père Sour-
-0 — L''épicier, déployant sur l'appui de la croisée la
+— Quelles nouvelles dans la Gazette, père Sourdille?... — L''épicier, déployant sur l'appui de la croisée la
 Gazette libérale du Périgord déclarait que la guerre
 s'annonçait comme devant être surtout navale.
 Les hobereaux penchés sur son journal commentaient les manœuvres de l'escadre du nord. On allait
@@ -1135,7 +1130,7 @@ on a été battu deux fois.
 
 — Dans des endroits qu'on appelle Fresch...
 
-Fresch.. Freschwiller! L'autre endroit.
+Freschwiller! L'autre endroit.
 Francillou chercha dans sa mémoire. Le nom de
 la seconde défaite jaillit à son esprit:
 
@@ -1237,7 +1232,7 @@ Montcharmin déboutonna le haut de sa veste, sur
 il s'en est passé de belles!
 — Oui, répondit Jean avec tristesse, il s'en est
 passé de belles.
-— Comment!tusais”? fit Montcharmin étonné. Qui;
+— Comment! tu sais? fit Montcharmin étonné. Qui;
 te l'a dit? Cela s'est passé hier au soir.
 — Quoi? qui me l'a dit?
 Vivans regarda Montcharmin avec angoisse.

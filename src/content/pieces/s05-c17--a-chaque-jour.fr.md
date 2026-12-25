@@ -196,7 +196,7 @@ aient changeants, selon le ciel: quelquefois bleus
 Comme, au soleil, la mer, lorsqu'on nage sous l'onde 5140
 que les fonds ont des lueurs d'écaille blonde. DE
 dans ces yeux, d'eau pure alors, que n'ai-je pas,
-squ'à douter si leur traîtrise était un songe,
+Jusqu'à douter si leur traîtrise était un songe,
 
 [p. 30] Entrevu d'innocence enfantine, là-bas, NOUS
 Dans cette profondeur marine où l'âme plonge!
@@ -699,7 +699,7 @@ Des navires à sa poursuite ont levé l'ancre.
 [p. 77] Le soir, de cinq à sept, dans les mille lueurs ACTE
 Des boulevards où l'air qu'on respire crépite,
 
-C'est, vers le ciel, une âme en fureur qui palpite 7 JireS
+C'est, vers le ciel, une âme en fureur qui palpite
 Et s'enflamme, chauffée à toutes les sueurs.
 C'est une patience à bout, comme un orage
 Qui, couvé tout le jour, éclate! un cri de rage Étouffé, depuis l'aube, entre les murs, au fond
@@ -1038,9 +1038,7 @@ Mais quel réveil, au coin du pont: un coup de feu
 A retenti. L'écho dans mon cœur vibre encore.
 C'était une nuit froide et pure, de ces nuits Lointaines, où l'espace calme est si sonore
 
-Qu'on entend finement trembler les moindres bruits.: "#0
-
-TENTE
+Qu'on entend finement trembler les moindres bruits.
 
 [p. 108] Que pesait dans ce grand équilibre qui plane
 

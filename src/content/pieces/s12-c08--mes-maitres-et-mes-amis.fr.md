@@ -12,7 +12,7 @@ scolaire 1903-1904, nos cahiers ont publié
 — Henri DAGAN.— les massacres de Kichinef.
 — Paul Dupuy. — la vie d'Évariste Galois.. 2
 — le monument de Renan...................
-— Grorces CLEMENCEAU. — Discours pour la liberté 2 »
+— Georges Clemenceau. — Discours pour la liberté 2 »
 —
 Daniel Halévy. — Histoire de quatre ans, =.
 — Henri Michel.— Notes sur la Hollande et sur
@@ -20,11 +20,11 @@ l'intimité. — Henri Lebeau, Jérôme et Jean Tharaud.
 Robespierre“... MAMIE Ne SEE —
 —
 Romain RoLLanD. — Jean-Christophe. —
-"le matin... 2%, provactuel
+II. — le matin........ prix actuel
 — M.M.MaAnGasARIAN.— Le monde sans Dieu 2 »
 V-13.— GABRIEL TRARIEUX.— (les Vaincus.— Hypatie 3 »
-— Émize Moseicy. — Jean des Brebis ou le
-Gore dela misère. eee du crier SHARE à
+— Émile Moselly. — Jean des Brebis ou le
+livre de la misère........ ÉPUISÉ
 — le congrès de Dresde, — édition GASTON
 — FRANÇOIS PoRCHÉ. — à chaque jour....... —
 Louis MÉNARD. — Prologue d'une Révo- ati
@@ -143,7 +143,7 @@ A Genève, les étudiants de l'Académie constituèrent
 aussitôt un corps de volontaires, sous les ordres du
 général Klapka. La Société de Zofingue mit au concours
 un chant patriotique sur l'air du « Rufst du mein Vater- … « land et ce fut le jeune bellétrien Henri Rœhrich, étudiant en philosophie, qui obtint le prix. Voici quelques
-verside ce chant qui est devenu l'hymne national de la
+vers de ce chant qui est devenu l'hymne national de la
 O monts indépendants,
 Répétez nos accents
 
@@ -179,7 +179,7 @@ l'esprit délié et subtil. Dans nos discussions, sa tendance
 à la controverse se traduisait par certaines thèses paradoxales, qu'il lançait hardiment et soutenait avec beaucoup de verve. Ses convictions religieuses n'ont jamais
 ‘rien d'étroitement dogmatique. Je me trompe sans
 doute, mais j'ai souvent eu l'idée que, s'il eût été élevé
-dans un autre milieu, sa nature peu mystique leût eu
+dans un autre milieu, sa nature peu mystique l'eût
 peut-être incliné vers le scepticisme. (1) Quoi qu'ilen De.
 soit, ses jolies lettres de jeunesse montreront la précoce
 gravité de son esprit philosophique.
@@ -385,8 +385,8 @@ mes maîtres et mes amis VOTE
 François d'Assise, et me séduit par ses affinités avec le
 panthéisme. ..
 
-Eh oui! j'avais levé l'ancre pour Rheiïinfelden quandtu LE
-abordais à Genève. À Rheïinfelden on a pour cultiver son
+Eh oui! j'avais levé l'ancre pour Rheinfelden quand tu
+abordais à Genève. A Rheinfelden on a pour cultiver son
 sens esthétique, 1° un orchestre dont je n'ai pas de mal à
 dire, sauf qu'il abuse quelquefois du droit qu'ont les
 orchestres de se faire entendre. 2° des constructions genre
@@ -407,7 +407,7 @@ beaux effets. — Ce Sont des velours profonds, chauds, de
 tons variés et toujours riches, avec les taches noires des
 dessous et les stries des troncs blancs sur les verts; des
 amoncellements, des moutonnements de verts dorés, à la
-fois massifs et légers. La moitié nord du cirque est badoïse, |."
+fois massifs et légers. La moitié nord du cirque est badoise,
 l'autre est suisse. Entre les deux coule le Rhin « tranquille
 et fort », comme dit l'autre. — Pardon, je crois que Boileau
 dit « tranquille et fier » — tant pis! j'aime mieux ma
@@ -496,8 +496,8 @@ c'est, je crois, une qualité pour un professeur et, sur ce
 point, tu penseras comme moi. Il est très artiste et son
 enseignement n'a rien.de routinier. Quant à l'atelier, ce
 sont les élèves qui le font marcher; l'un d'eux, le massier,
-s'occupe des finances, des modèles, des achats deplâtres, etc.
-À Les rapins sont turbulents, cependant les travailleurs sont
+s'occupe des finances, des modèles, des achats de plâtres,
+etc... Les rapins sont turbulents, cependant les travailleurs sont
 respectés et le nombre en est assez grand. Je ne saurais que
 4 encourager dans ton dessein d'entrer dans cet atelier et
 cela d'autant plus que je ne suis point désintéressé dans
@@ -511,7 +511,7 @@ concurrents est grand (300) et le nombre des acceptés n'est
 que'de 89. On dit que les recommandations ne sont pas
 inutiles pour obtenir le succès. L'examen consiste en un
 dessin d'après le modèle vivant, fait en 12 heures. Nous
-avions pour modèle un nomméMayenberger qui a posé pour
+avions pour modèle un nommé Mayenberger qui a posé pour
 un des trois Suisses de Lugardon, celui du milieu, je crois.
 Dis-moi ce que tu fais et parle-moi des élèves de l'Aca- » démie du soir, de Galetty, de Badel, de Piguet, Furet, etc...
 Je vois quelquefois Plissonnier qui t'envoie ses bonnes
@@ -617,7 +617,7 @@ comme si c'était un autre qui dût s'en aller: j'écris, je réponds, je cours,
 de ma vie, celle qui m'inquiète le plus, qui m'empêche de
 dormir, mais on dirait tout à fait que c'est du dévouement.
 Viendra aussi pour moi l'heure où je verrai fuir mon pays,
-les montagnesique je n'ai jamais quittées… à
+les montagnes que je n'ai jamais quittées… à
 
 Cher ami, j'ai trouvé, j'ai trouvé! Je pars à la fin de ce;
 mois pour l'Allemagne. Tout est au-delà de mes plus audacieuses espérances. Mon élève n'est pas un de ces bambins
@@ -669,7 +669,7 @@ et la dame répond qu'elle acceptait mes conditions. Ma
 fermeté' lui avait plu. Pense, pense un peu à ma surprise
 et à mon bonheur! La dame m'a plu infiniment; ses
 idées sont si élevées pour une personne de haute classe;
-{car ce sont de grands personnages). Elle me disait que son
+(car ce sont de grands personnages). Elle me disait que son
 fils, sachant déjà qu'il serait riche et très en vue, regardait
 comme ses inférieurs les pauvres et les simples citoyens
 « Je désire beaucoup que l'instituteur combatte cette disposition, » — Je crois que de ce côté-là, elle a bien trouvé son
@@ -702,10 +702,8 @@ toutes les classes, dans celles où l'homme doit lutter contre
 la pauvreté ou même contre l'opulence.
 
 J'aurais eu grand plaisir à bouquiner un peu sur les quais,
-àtonintention, (1) mais tu m'excuseras si je ne le fais pas de
-suite. Les examens de l'École des Beaux-Arts commence-
-
-à ront lundigt dureront toute la semaine. Quand je dis examens, je me trompe, c'est bien pire, c'est un concours de
+à ton intention, (1) mais tu m'excuseras si je ne le fais pas de
+suite. Les examens de l'École des Beaux-Arts commenceront lundi et dureront toute la semaine. Quand je dis examens, je me trompe, c'est bien pire, c'est un concours de
 places. Il ne suffit pas de dessiner passablement, il faut faire
 
 mieux que les autres; on a à lutter contre un adversaire
@@ -893,7 +891,7 @@ Ines: maires et Mmes \amus PEN ONE
 [p. 36] dimanche, jour de repos; j'ai promené mes élèves et je. du)
 puis m'occuper un peu de moi, pendant qu'ils jouent à
 cache-cache. (N. L'aîné a seize ans, le cadet quatorze)
-Me voici donc\ à trois cents lieues de mon beau pays, à
+Me voici donc à trois cents lieues de mon beau pays, à
 quatre cents des universités allemandes. Mais tout est pour
 le mieux: Je sens à ma fatigue d'esprit qu'aller tout de
 suite en Allemagne commencer de fortes études aurait été
@@ -948,7 +946,7 @@ espèce de réserve et d'humilité. Je te dirai que Murillo me
 semble un plus grand peintre qu'à toi. Dans plusieurs de
 ses tableaux il y a, il est vrai, une désagréable tendance à
 l'effet; quelques-unes de ses vierges ont de petites manières,
-mais dans ses chefs-d'œuvyre, lorsqu'il est inspiré, il montre
+mais dans ses chefs-d'œuvre, lorsqu'il est inspiré, il montre
 une grâce, une pureté et une hardiesse admirables. Et
 quelle couleur! Le Musée possède une peinture de ce maître
 qui m'a surtout frappé et à laquelle je pensais en parlant
@@ -962,7 +960,7 @@ mes maîtres et mes amis
 [p. 38] portraits équestres de princes et de grands personnages
 espagnols; Philippe IV et Charles II enfant ont été peints!
 par lui plusieurs fois. Tu sais que ces rois étaient de pauvres
-sires, laids et bêtes. Eh bien, l'admirable peintre a suù leur
+sires, laids et bêtes. Eh bien, l'admirable peintre a su leur
 arracher le peu d'âme et d'idée qu'ils avaient; de sorte que
 leurs figures, tout en étant, dit-on, très ressemblantes, ont
 de l'expression et de la beauté. Dans une collection de nains
@@ -1020,7 +1018,7 @@ J'ai eu pourtant, il y a deux mois, quelques heures de
 joie et de poésie. Nous avons été voir l'Escurial le Vendredi-Saint. Je connaissais l'Escurial par la géographie, par
 
 l'histoire et surtout par ce vers de Ruy-Blas:
-Seul dans l'Escurial parmiiles morts qu'il foule.
+Seul dans l'Escurial parmi les morts qu'il foule.
 
 L'Escurial est adossé à la Sierra de Guadarrama qui forme )
 un demi-cercie et qui est à cet endroit d'une effrayante
@@ -1039,7 +1037,7 @@ une série de galeries voûtées, et je me dirige vers l'église
 du monastère.
 
 [p. 40] C'est alors que je revins peu à peu de mon désappointement. Ces grandes voûtes de granit massif, nues ou garnies
-de sévères peintures4le batailles, préparent l'effet grandiose
+de sévères peintures de batailles, préparent l'effet grandiose
 que le temple devait me produire pour toujours. Non, de ma
 vie je n'oublierai cette magnificence. De massifs piliers
 de granit s'élevant avec une puissance écrasante; au centre
@@ -1632,7 +1630,7 @@ Bien qu'élève de Gros, Lugardon ne pouvait pas
 R. Tôpfer, que le dessin, plus encore que la couleur et
 que la lumière, est un puissant moyen d'expression. (1)
 
-(1) Gette opinion est discutable, mais l'exposition complète de
+(1) Cette opinion est discutable, mais l'exposition complète de
 ce problème nous mènerait trop loin.
 
 [p. 60] Une bonne méthode devrait avoir assez de souplesse
@@ -1915,7 +1913,7 @@ Parmi ses œuvres principales nous citerons: La Délivrance de Bonivard par les 
 — Prise du château de Rossberg. 1827 (au docteur Cordès).
 — Le Serment du Grütli. 1836 (exposé à Paris. — Musée de
 Genève).— Agar dans le désert (à mademoiselle A. Colladon).
-ral). — Arnold de Melchtal. 1841 (musée de Genève). — Le
+— Guillaume Tell sauvant Baumgarten. 1835 (Palais Fédéral). — Arnold de Melchtal. 1841 (musée de Genève). — Le
 Christ expirant sur la croix. 1843 (église de Gex), — Ruth
 
 [p. 68] et Booz (à M. Dufour, banquier à Paris). — Calvin refuse
@@ -1945,7 +1943,7 @@ choisi pour guide l'auteur de l'Hercule aux pieds
 
 Peintres de genre, comme Toulmouche, Anker,
 Hirsch, etc., décorateurs de style, comme Monchablon
-et François Ehrmann, qui débutaient alors, tous s'aflirmaient comimne les défenseurs résolus des traditions
+et François Ehrmann, qui débutaient alors, tous s'affirmaient comme les défenseurs résolus des traditions
 classiques, d'un dessin précis, savant et correct, d'un
 goût sobre, et de cette facture consciencieuse qui
 dédaigne l'étalage de la virtuosité. (1)
@@ -2142,7 +2140,7 @@ de questions indiscrètes, finit par lui répondre avec brusquerie:
 publiquement comme on s'y est pris. » La création artistique a en
 effet sa pudeur.
 
-[p. 78] Heuzey a contribué d'une manière bien plus effcace à la formation du goût public en France, en rectifiant les fausses conceptions qu'on se faisait avant lui
+[p. 78] Heuzey a contribué d'une manière bien plus efficace à la formation du goût public en France, en rectifiant les fausses conceptions qu'on se faisait avant lui
 de l'antiquité.
 
 Ayant terminé depuis peu son séjour à l'École
@@ -2186,7 +2184,7 @@ jeune fille de faire quelques pas, elle s'avança d'une
 démarche si simplement noble et chaste que toute la salle
 éclata en applaudissements. C'était une statue animée,
 une cariatide de l'Erechtheion, ou plutôt une vierge athénienne du temps de Périclès qui vivait sous nos yeux.
-Souvent à ces séances d'étude sur les costumes antiques assistent quelques a@eurs célèbres et les directeurs
+Souvent à ces séances d'étude sur les costumes antiques assistent quelques acteurs célèbres et les directeurs
 de nos théâtres parisiens. Aussi, grâce à M. Heuzey,
 nos tragédiens et tragédiennes ont-ils cessé d'être
 ridicules dans leurs ajustements. Ce qui leur manque
@@ -2372,8 +2370,7 @@ avec le Léman. À Milan, je ne me suis pas arrêté pour cette:
 a fois, c'est une ville toute parisienne et, n'étaient les jolies
 
 Milanaises avec leur voile noir, leurs grands yeux, leur
-sourire de Jocondes, on pourrait se croire sur nos boule6 vards.
-4 Jusqu'à Bologne, rien de remarquable, mais, de Bologne
+sourire de Jocondes, on pourrait se croire sur nos boulevards. Jusqu'à Bologne, rien de remarquable, mais, de Bologne
 à Florence, le chemin de fer s'élance avec une étonnante
 hardiesse au beau milieu des Apennins. Il se joue de tous
 les obstacles. Rencontre-1-il une montagne, il lui passe au
@@ -2773,7 +2770,7 @@ mes maîtres et mes amis, EN MONO
 [p. 100] suisse était là. J'étais invité et j'ai vu cueillir les dernières
 grappes. Un grand chariot peint en rouge dans le goût
 étrusque était traîné par des bœufs blancs, au poil ras,;
-qui semblaient être de marbre. Des hommes hälés, qui
+qui semblaient être de marbre. Des hommes hâlés, qui
 semblaient de bronze, les conduisaient, et ces robustes
 gaillards aux mouvements rythmés, lents et majestueux,
 prenaient sans s'en douter des poses de statues.
@@ -2849,7 +2846,7 @@ clair de lune; rien de plus fantastique: les rues montent,
 descendent, tournent sur elles-mêmes, se perdent dans de
 mystérieuses profondeurs. Sombres palais, avec leurs
 étroites fenêtres grillées, leurs énormes anneaux de fer et
-leurs tours crénelées; seul le premier étage s'éclaire d'élétout rappelle les haines des partis et leurs luttes sanglantes.
+leurs tours crénelées; seul le premier étage s'éclaire d'élégantes ogives. Ici, rien n'a changé depuis quatre cents ans, tout rappelle les haines des partis et leurs luttes sanglantes.
 — La place est en amphithéâtre et couronnée par un
 immense demi-cercle de palais. Au bas, une fontaine en
 marbre blanc, avec les admirables bas-reliefs de Jacopo
@@ -3357,7 +3354,7 @@ attention, et souvent les larmes me sont venues aux
 yeux, comme si je pénétrais pour la première fois dans
 votre intelligence; du reste, votre parole écrite n'est si
 
-vraie, que parce que votre âme est la vérité méme. Quel
+vraie, que parce que votre âme est la vérité même. Quel
 
 bonheur que vous soyez comme cela! Je serre vos
 
@@ -3897,6 +3894,6 @@ ce but.
 Croyez, madame la Maréchale, que j'apprécie vos généreux
 efforts comme ils le méritent et que je voudrais pouvoir
 accepter quoi que ce fût qui me vint par vous, mais
-A 14 lPhonneur d'une vie comme la mienne a ses exigences.
+l'honneur d'une vie comme la mienne a ses exigences.
 Pardonnez-le moi, madame la Maréchale, et veuillez
 agréer l'assurance de mon respect et de ma plus profonde

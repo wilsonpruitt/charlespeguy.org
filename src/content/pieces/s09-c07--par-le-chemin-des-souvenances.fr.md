@@ -1282,9 +1282,8 @@ Depuis des temps immémoriaux, et son bâton
 
 Pose sur son épaule était coiffé — ô joie
 
-Renouvelée toujours! — du grand chapeau do soie [p. 70] Qu'il avait mis pour-le ménager, sans doute,;
-Etpour avoir le front plus léger sur la route. ere à
-: À notre table, il abondait en fins propos; en
+Renouvelée toujours! — du grand chapeau do soie [p. 70] Qu'il avait mis pour-le ménager, sans doute,
+Et pour avoir le front plus léger sur la route. A notre table, il abondait en fins propos; en
 Du moins je l'en soupçonnais fort, car, sur sa peau
 Corroyée par les ans, les froids, les vents acides, La
 ; Le soleil, se creusaient et se croisaient des rides,
@@ -1303,7 +1302,7 @@ Avec l'art minutieux et lent des cuisinières,
 Et connaissait la vie privée de Monsieur Thiers;
 Du temps jadis où l'on circulait dans des rues SARA
 D'ombre et d'eau croupissante, aujourd'hui disparues, à
-Mais où l'on n'était ni malotru ni maussade; Past SA:.
+Mais où l'on n'était ni malotru ni maussade;
 Du temps jadis où l'on dressait des barricades
 Pour y mourir avec des gestes de Talma 2 ARE
 
@@ -1457,9 +1456,7 @@ Vous m'avez fait songer aux dandys romantiques.
 
 [p. 83] Lei, le ciel est transparent
 
-on, le ciel est transparent. Tout s'y profile, CAPES RES
-polecilesttr Tout fil
-Ï Tout s'y étale et tout s'y meut d'un air facile. de
+on, le ciel est transparent. Tout s'y profile, Tout s'y étale et tout s'y meut d'un air facile. de
 bon coteaux sont tracés d'un crayon ferme et sûr;;
 Qui sait bien où il va et qui craint les fissures CE A
 Ou les crochets dont d'autres lieux sont coutumiers; DES
@@ -1533,7 +1530,7 @@ Devant les grands manteaux emperlés des trois rois.
 Voici un bœuf Notre Seigneur taillé en bois
 Qu'on a verni et peint de couleurs qui s'effritent,
 Va sur l'ânesse, et cette ànesse est bien contrite, “4
-Bien douce et bien modeste et bien sage et bien probe; ee:
+Bien douce et bien modeste et bien sage et bien probe;
 
 On lui a peint des raies de zèbre sur sa robe,
 De sorte qu'on fit d'elle un animal étrange.;:4
@@ -1576,15 +1573,13 @@ Les murs des logis posés de guingois,
 
 Les murs écaillés, fendillés et moites.
 
-[p. 90] Révél es bâillaient sur notre passage, Au on
+[p. 90] Des croisées bâillaient sur notre passage, Au on
 SE: réunis des époux bien sa ERA) CAE
 NAT avez montré un vieux cimetière
 Que les murs géants des maisons nouvelles RTE
 On l'utilisai gens y viennent.
 
-FER 1; matin; j'étais très petite; ne
-LEE ee. peur de me piquer aux orties FAR
-RUE; rre et des
+FER 1; matin; j'étais très petite; J'avais peur de me piquer aux orties — Mais je vis du lierre et des
 clématites.
 
 [p. 91] C'était une sœur du couvent d'en haut
@@ -1623,7 +1618,7 @@ Me font fuir au passé toujours viril et vert
 Qui retourne vers nous ses petits yeux narquois.
 Le vieux Monsieur vivait aux champs pour être coi
 
-[p. 94] Et grignoter en paix sa pension deretraite. ROC
+[p. 94] Et grignoter en paix sa pension de retraite. Il
 revient Ce sont bien sa canne et ses lunettes,
 Sa petite barbiche argentée, son manteau gris,
 Son haut chapeau de soie, ses guêtres de coutil TAEES
@@ -1636,7 +1631,7 @@ Illustré avec des personnages d'autrefois.
 Il revient C'est à la maison. Je Le revois.
 Il s'assied au salon d'acajou, dans les choses
 Qui tout comme lui ont l'air d'un autre âge, et il cause
-Avec des mots choisis et bien articulés, Es #52
+Avec des mots choisis et bien articulés,
 Et chacun prend plaisir à son charmant parler. FUsESS
 SRE Sur la pendule on voit parader Annibal,
 Un Annibal ressemblant à lord Palmerston
@@ -1649,8 +1644,8 @@ Le visiteur est fort galant. Il offre aux dames
 Des bonbons et des fruits confits qu'il fut chercher
 Tout exprès à Paris, au Fidèle Berger; SEX
 a pour les offrir des paroles exquises, Des baise-mains, des saluts qu'on faisait aux marquises
-Dont les falbalas blanes neigeaient à Trianon.
-ape il fut à la cour et porte un noble nom.
+Dont les falbalas blancs neigeaient à Trianon.
+Car il fut à la cour et porte un noble nom.
 revient, Je le trouve amusant et brave homme.
 En quittant le logis, il emporte l'album LES
 Du salon pour y déposer un madrigal.
@@ -1658,8 +1653,7 @@ Car il rime au printemps et n'a point son égal; A
 L'institutrice a lu parfois à ses élèves Peer
 : Au grand ennui de deux conseillers radicaux)
 Des vers qu'il fit pour feu son perroquet Jacquot. RE:
-LE Et quand on a donné les prix dans la grand salle &ra Peu
-Rise (Aux sons cuivrés de la Fanfare municipale)
+LE Et quand on a donné les prix dans la grand salle (Aux sons cuivrés de la Fanfare municipale)
 
 par le chemin
 [p. 96] Sur l'estrade où siégeaient le maire et le curé
@@ -1696,8 +1690,7 @@ Qui me font évoquer les cieux purs de l'Attique,
 Tu étais un musée charmant d'êtres antiques.
 -
 
-[p. 99] Notre pendule n'est pas frivole. Eat à
-N°" pendule n'est pas frivole ou lunatique. REZ
+[p. 99] Notre pendule n'est pas frivole. Notre pendule n'est pas frivole ou lunatique. REZ
 (Se Je parle ici de celle qu'on voit dans la grand salle
 Et qui connaît la théorie et la pratique
 De son métier qu'elle exerce en être moral,
@@ -1828,25 +1821,22 @@ Tout nu, blondin, frisé, joufflu, le nez en l'air,
 Assis sur un genou de la Vierge sa mère,
 Montrant d'un doigt le ciel à ces humains fragiles
 Et désignant, de l'autre doigt, son Évangile TASER
-es Qui gît ouvert, livre blanc, sur l'autre genou. MCE SE
-Rise Le donateur et sa famille, ainsi que nous, RES
+es Qui gît ouvert, livre blanc, sur l'autre genou. Le donateur et sa famille, ainsi que nous, RES
 Sont gens de chair et d'os qui boivent et qui mangent. DE
 due Mais ils ont rencontré des saintes et des anges Et les voici tout près de Marie et Jésus
-Sans être intimidés ni surpris ni émus, TEDNEE
-Carils ne voient pas là de redoutables juges,
+Sans être intimidés ni surpris ni émus, Car
+ils ne voient pas là de redoutables juges,
 Mais deux bons habitants de la cité de Bruges
 Dont, par la porte ouverte à droite, on aperçoit
 Deux tours, un petit pont de pierre et quelques toits
 Dont les pignons font des escaliers qui s'affrontent.
 Et, parmi ces logis pointus, la Vierge blonde,
-Aux humbles yeux presque à fleur de tête, aux traitsfins
-y presque à
+Aux humbles yeux presque à fleur de tête, aux traits fins Que
 l'artisan brugeois avec amour a peints
 Malgré que le nez soit un peu charnu des ailes, AVES
 a À sa maison de brique où chantent avec elle on
 JE Aux soirs de Mai les enfants et les demoiselles DOME
-RER sont venus la voir en longeant les canaux. Fey AS
-Crest là, dans des coffrets plaqués d'or et d'émaux,
+RER sont venus la voir en longeant les canaux. C'est là, dans des coffrets plaqués d'or et d'émaux,
 Qu'elle a ses voiles, ses robes bleues et de grands peignes
 Pour onduler ses cheveux couleur de châtaigne. “ETES
 

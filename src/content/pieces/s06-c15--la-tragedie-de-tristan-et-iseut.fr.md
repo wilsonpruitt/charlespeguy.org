@@ -146,9 +146,9 @@ D''els dous il tut altresi
 Quant il est si laciez pris;
 tuz entur le fust s'est mis,
 Ensemble poent bien durer;
-Mès puis les vuelt desevrer,
+Mès ki puis les vuelt desevrer,
 La coldre muert hastivement
-Bele amie, si est de nus:
+E li chievrefoilz ensement Bele amie, si est de nus:
 « Ne vus sanz mei ne ieo sanz vus.
 MARIE DE FRANCE, »
 À Marc fit planter une vigne sur le cercueil de Tristan,
@@ -200,8 +200,8 @@ Puis d'autres la suivront tant qu'une adroite lutte
 Sur notre sol rougi n'aura jeté la brute.
 C'est pourquoi chaque vierge, en larmes sous le lin,
 Tend aux guerriers un bras suppliant et câlin
-Et d'un geste promet sa bouche séduetrice
-À qui voudra tenter l'œuvre libératrice.
+Et d'un geste promet sa bouche séductrice
+A qui voudra tenter l'œuvre libératrice.
 Iseut, la seule Iseut, ma fille, que son rang
 Dispense du tribut de la chair et du sang,
 Mais dont la beauté jeune et la haute fortune
@@ -336,8 +336,6 @@ Vous auriez ce pouvoir?
 à LA REINE
 Le sortilège est prêt!
 Et bientôt tu tiendras l'amour dans un coutret!
-
-la tragédie de Tristan et Iseut
 Surtout, tu prendras soin que nul autre ne puisse
 À ce vase goûter le brûlant artifice
 Car malheur à ceux-là qu'unira la boisson
@@ -396,7 +394,7 @@ la tragédie de Tristan'et Iseut
 Non, je ne le crains point que la fleur se décime;
 En vivant dans le vent plus large de la cime!
 Laissons l'enfant mortel risquer son sort fier;
-Et vous, à pubertés qui naquites hier,
+Et vous, à pubertés qui naquîtes hier,
 Et sentez dans vos chairs jeunes monter des houles,
 Suivez joyeusement le bon pasteur des foules!
 BRANGIEN
@@ -983,7 +981,7 @@ Et sans aller dormir au sein profond de l'onde
 Autant que je le puis fuir la lumière blonde!
 BRANGIEN, à elle-même
 Le philtre a déjà fait sa route en elle! Eh bien,
-Toi qui les as perdus qu'essairas-tu, Brangien?
+Toi qui les as perdus qu'essaîras-tu, Brangien?
 Et pour ton imprudence et pour ta male garde
 Quelle expiation offriras-tu? Regarde:
 L'inexorable vent pousse sur cette mer
@@ -1078,7 +1076,7 @@ Que du funeste jour où je vous aperçus!
 O gaîté du départ d'Irlande, quand la croupe
 Des premiers coursiers blancs se courba sous la poupe:
 O vœux impatients dont nous implorions
-Les souffles descendus des froids septentrions:
+Les souffles descendus des froids septentrions;
 Et toi, qui réveillais ma bravoure coquette,
 Ardeur d'aller à Marc raconter ma conquête,
 Qu'êtes-vous devenus? Ce jour-là, dans votre œil,
@@ -1350,7 +1348,7 @@ Pour vous et pour un autre à bon droit empressé!
 Ceux-là devaient s'aimer, qui le boiraient ensemble,
 D'irrésistible amour qui devant rien ne tremble,
 Plus ferme que l'airain, plus vaste que le temps!
-Et Tristan a volé sa part des flots tentanits!
+Et Tristan a volé sa part des flots tentants!
 Merci, Brangien, merci! Déjà sa mâle étreinte
 Avait chassé de moi le chagrin et la crainte,
 Mais tu me dis encor qu'il m'aime, et j'en bénis
@@ -1715,8 +1713,6 @@ La flamme intérieure et folle du baiser.
 Infortunés! Ils croient qu'en dehors de leurs âmes
 Le philtre souverain fait jaillir ses dictames
 
-à ACTE TROISIÈME
-
 [p. 71] Et suscite, du sein des objets enchantés,:
 Des amis bienveillants par leur souci hantés!
 GORVENAL
@@ -2012,7 +2008,7 @@ De mes angoisses rompt mes lèvres au sceau frêle,
 Tant mieux! Tu comprendras quel tourbillon de grêle
 Pouvait seul ébranler notre alliance et si
 J'ai tort pardonne et plains-moi d'un esprit rassi!
-Ah! laissez-moi rentrer dans le manoir, car toute
+TRISTAN Ah! laissez-moi rentrer dans le manoir, car toute
 La vérité de vos soupçons, quoi qu'il en coûte,:
 La reine doit l'entendre et quels honneurs lui rend
 Son époux! Laissez-moi passer! Je fus garant
@@ -2175,9 +2171,7 @@ Je prendrai, si tu veux, cet instrument rustique
 Dont nous avons tous deux été les artisans.
 Ami, chante ton lai qui passera les ans,
 Dis comment sur le sol que le bois mort endeuille
-Au coudrier rompu s'enlace un chèvreféuille,
-
-la tragédie de Tristan et Iseut
+Au coudrier rompu s'enlace un chèvrefeuille,
 [p. 96] Module: « Iseut amie, ainsi s'en va de nous:
 « Voyez: ni vous sans moi non plus que moi sans vous. »
 Viens donc et que la brise errant au ras de l'herbe
@@ -2946,7 +2940,7 @@ Rêéveuse tout le jour, d'esprit désabusé,
 Et ton regard jamais sur ces choses posé,
 Tu t'en allais au loin, malgré moi toujours libre,
 Sur la route où, dans l'air, le rayon du jour vibre!
-: Te l'avoürai-je, Iseut? Par toi je me jugeais
+: Te l'avoûrai-je, Iseut? Par toi je me jugeais
 Rabaissé dans ma gloire et parmi mes sujets
 Jusqu'à n'être souvent, ainsi qu'un roi d'Asie,
 Qu'un geôlier tout transi de basse jalousie!

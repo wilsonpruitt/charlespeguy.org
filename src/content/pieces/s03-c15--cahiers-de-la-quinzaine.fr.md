@@ -465,7 +465,7 @@ blanchies à la chaux, et qui ne gardaient plus de
 leur antique splendeur que des cheminées monumentales de pierre grise et de marbre noir surmontées de pompeuses Vertus en ronde bosse. Une
 Justice, sculptée vers 1600 par quelque artiste flamand italianisé, la gorge libre et la cuisse hors de
 sa tunique fendue, tenait d'un bras grasses balances
-affolées dontles plateauxse choquaient comme des
+affolées dont les plateaux se choquaient comme des
 cymbales. Cette déesse tournait la pointe de son
 glaive contre une petite malade couchée dans un
 lit de fer, sur un matelas aussi mince qu'une serviette pliée. On eût dit un enfant.
@@ -648,7 +648,7 @@ comme lui, et comme lui perfectible.
 PREMIER JUGE. — Juge, ouvre ton livre et lis
 ce qui est écrit. Car c'est Dieu qui l'a dicté à ceux
 qui croyaient en lui: Sic locutus est patribus nostris
-Abraham et semini ejus sæcula.
+Abraham et semini ejus in sæcula.
 
 SECOND JUGE. — Ce qui est écrit par les morts
 sera biffé par les vivants, sans quoi la volonté de
@@ -1006,7 +1006,7 @@ répétés)
 
 Ils sont les candidats des moines de toute robe,
 noirs, blancs,
-etraisins secs. Leur liberté a un nom. C'est la
+mi-blancs, mi-noirs, noisette, figue et raisins secs. Leur liberté a un nom. C'est la
 liberté Falloux. Ils sont les candidats de ces moines
 qui ont dévoré l'Italie, dévoré l'Espagne, et que la
 République française, plus longanime que la vieille

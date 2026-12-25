@@ -18,8 +18,7 @@ Mer. pays est comme un doux berceau
 De rameaux verts, de moissons et de fruits,
 D'arbres géants, de tendres arbrisseaux,
 a De ceps feuillus longtemps cuits et recuits,
-De beaux matins couchés dans les pâtures, SES
-_. De beaux soirs las sur des touffes de buis, LORS
+De beaux matins couchés dans les pâtures, De beaux soirs las sur des touffes de buis, LORS
 
 e. Notre pays FAITES
 La: De frais jardins que la raison mesure,
@@ -50,13 +49,11 @@ Fil Les chiens, les bœufs, les moutons et les poules,. NE
 Les vagabonds, les routiers et la foule
 Des bonnes gens qui sortent de l'église
 Quand la chanson du clocher se déroule,
-Les vignerons soucieux de la bise #4
-ES Et de la gréle et des givres soudains
+Les vignerons soucieux de la bise Et de la gréle et des givres soudains
 Et de l'usure aux sournoises mainmises, à
 - Les cerfs branchus, les lièvres et les daims,
 Les bouleaux blancs, les ormes et les hêtres,
-Et les grands lys aux airs de paladins,
-See Les apprentis, les compagnons, les maîtres
+Et les grands lys aux airs de paladins, Les apprentis, les compagnons, les maîtres
 Portant l'étain, le bois, le fer, la pierre
 Et le rouleau des règles à connaître,
 Les chaperons, les heaumes, les visières,
@@ -314,8 +311,7 @@ be. Les coins épais de fraîcheur et d'accueil, ne ne
 
 L'insecte d'or et l'insecte écarlate,;
 L'orgue confus des faiseuses de miel,
-Le souffle chaud des coupes d'aromates, ne.
-…._ Les fils de Vierge aux fenêtres du ciel,
+Le souffle chaud des coupes d'aromates, Les fils de Vierge aux fenêtres du ciel,
 
 Le sable fin qui ouate les allées, À
 Le temps discret et confidentiel,
@@ -443,8 +439,7 @@ Les tout petits qui se tiennent bien droits, 0100
 
 L'oncle soldat qui jure comme un drille.. Je
 
-Ilya là aussi, graves et cois, Los:
-é…_ Dans les fumets, les clartés et les choses, {138860
+Ilya là aussi, graves et cois, Dans les fumets, les clartés et les choses,
 Tout ce qui fut et vécut autrefois. 200 dE
 a là dans l'ombre où
 s'ankylosent Meubles boiteux, horloge, vieux fusils. L'humble vertu qui produit et dispose,
@@ -464,8 +459,7 @@ LÉCOES La Patience auguste des aïeux, se Sa)
 D. Les yeux petits clignant au fond d'un creux,:
 Les doigts noueux, les mains grises qui sentent
 Le foin, la terre et les fruits de l'année,
-Les cheveux drus et qui collent aux tempes; #4
-LES La très fidèle et très enracinée,
+Les cheveux drus et qui collent aux tempes; La très fidèle et très enracinée,
 La permanente et la recommençante,
 Le dur lien de cette maisonnée.. ÊTES
 Et bien prudente et toujours avisée ne
@@ -561,7 +555,7 @@ Ces belles-là depuis l'ombre païenne,
 Depuis les dieux cachés dans la fontaine, RENE
 ne Depuis la nymphe éparse dans les chênes
 Avaient chanté, dansé les douces rondes, Re):
-Laissé la nuit coiffer leurs tresses blondes,; ET ‘fe
+Laissé la nuit coiffer leurs tresses blondes,
 Jeté des cris sous les voûtes profondes;
 La lune avait, perçant le lourd feuillage,
 Teinté d'argent leurs grâces de village,
@@ -662,7 +656,7 @@ En attendant la suprême journée.
 
 Het) PAPE MES LAN à
 
-56440 [p. 44] Il est aussi comme la vie étroite; +1 ES
+56440 [p. 44] Il est aussi comme la vie étroite
 D'un journalier qui casse des cailloux
 Pour soutenir sa famille humble et coite;
 Il trime, il peine, il rêve peu ou prou,
@@ -786,8 +780,7 @@ Il est tombé dans un piège sournois… Le
 EPS L'envie obscure autour de nous dissoute,
 Le patient et souple séducteur
 L'a ressaisi dans la faute première,
-Dans la faiblesse et le doute et l'erreur,
-1197: #0 Dans le mensonge et les fausses lumières,
+Dans la faiblesse et le doute et l'erreur, Dans le mensonge et les fausses lumières,
 RÉCÈNE Dans l'appétit violent des délices
 Et dans l'oubli des profondes prières. «
 Et le voilà parmi ces immondices:
@@ -812,14 +805,12 @@ Et contre moi se tasse l'horizon... »
 Il va trouver sa compagne du soir, TES
 En: Sa pauvre lampe aux clartés incertaines LÉO
 A Et lui demande une goutte d'espoir...
-Alors, perçant les fantômes de haine Meet.
-12024 Un fin rayon s'élève jusqu'au mur
+Alors, perçant les fantômes de haine, Un fin rayon s'élève jusqu'au mur
 D'où se détache une image soudaine. Net
 Et le pécheur voit le sourire pur,
 Les yeux mi-clos et l'agenouillement,
 Le voile en lin et la robe de bure,.
-Et les longs doigts joints monastiquement Deer
-rit De Celle qui porta dans ses entrailles
+Et les longs doigts joints monastiquement De Celle qui porta dans ses entrailles
 Le Donateur de l'Affranchissement,
 Ce doux enfant qui rêve sur la paille.
 [p. 52] Il est aussi comme, aux jours de scandales,
@@ -893,7 +884,7 @@ A nos terroirs, à nos âmes commis, -
 Prudhomme aussi, sénéchal et baron:
 Qui vint quérir Jeannette à Domremy.
 
-[p. 56] Il est aussi pareil à la fileuse "#0
+[p. 56] Il est aussi pareil à la fileuse
 Filant de jour, de nuit, filant sans cesse,: KS,
 Le Il est aussi pareil à la pauvresse:
 De nuit, de jour filant dans sa chaumière
@@ -944,8 +935,7 @@ Les pieds transis dans ses pauvres souliers, es.
 Psalmodiant tout bas comme à la messe,
 Ses doigts meurtris étirent la filasse
 Pendant qu'au loin le royaume en détresse
-Palpite et geint sous les bêtes voraces,
-“Sal Sous l'hiver gris, sous la chape de neige,
+Palpite et geint sous les bêtes voraces, Sous l'hiver gris, sous la chape de neige,
 Sous les grands vols qui passent et croassent,
 0, Pendant qu'au loin nul homme ne protège
 L'enfant, la veuve et l'église et la croix, AU
@@ -1002,11 +992,10 @@ De "PAREIL À LA FILEUSE LAS
 [p. 61] Cette fileuse en délire se fond,
 Laisse tomber au carreau sa quenouille,
 Laisse tomber ses deux mains et son front; Me
-Les oraisons et le fil, tout s'embrouille, En.
-7% Tout s'est mêlé dans une paix félonne,
+Les oraisons et le fil, tout s'embrouille, Tout s'est mêlé dans une paix félonne,
 Tout a coulé dans une nuit de houille….
 Mais là, dehors, en manteau qui rayonne,.
-Sur le tapis de neige immaculée,:'H0SS
+Sur le tapis de neige immaculée,
 Vient doucement la Reine des Patronnes,;
 Elle descend au fond de la vallée, ES
 A Pousse la porte, entre dans la chaumière,
@@ -1035,11 +1024,11 @@ L'oncle Guillaume a couché sous un hêtre STE
 : AREA L'enfant tout blanc, mais qui respire un peu.
 
 [p. 63] Guillaume a vu ses hommes disparaître
-Parmi les flots de la paiïennerie
+Parmi les flots de la païennerie
 En combattant pour Jésus, notre Maître:
 sa Tous ces Chrétiens dans la Mahommerie,
 Tous ces Français dans les Sarrasinois,
-Tous ces féaux dans la félonnerie… me Le.
+Tous ces féaux dans la félonnerie...
 Et maintenant, les membres déjà froids,
 Vivien meurt sous ce hêtre, à la nuit... LOIS
 Guillaume est triste et parle à demi-voix:
@@ -1124,10 +1113,10 @@ Chez la danseuse à qui l'on dit « ma chère 7 le
 Dans les salons et feuilles modernistes,
 ne Dans les fumoirs, les cafés, les parlotes,
 1208 Chez les traitants, les bouffons, les droguistes, as
-É Dans les fumoirs où les ventrus jabotent, pe. a
+É Dans les fumoirs où les ventrus jabotent,
 Dans les salons des dames argentines,
 Dans les boudoirs des dames hottentotes, a
-Chez les cropnpiers et chez les ballerines, REX:
+Chez les croupiers et chez les ballerines, REX:
 Chez les larrons, chez les entremetteurs,
 Chez les malins qui cachent les farines,
 
@@ -1135,8 +1124,7 @@ Chez les malins qui cachent les farines,
 Chez les vendeurs de femmes et de titres,
 
 Chez les gâcheurs et chez les saboteurs,
-Chez les bavards, les oisons, les belitres,
-; Chez le grimaud, le cuistre et le faquin,
+Chez les bavards, les oisons, les belîtres, Chez le grimaud, le cuistre et le faquin,
 
 ) Les charlatans, les hâbleurs et les pitres,
 Dans les bordeaux vraiment républicains,
@@ -1184,9 +1172,7 @@ Dans cette mort et cette pourriture,;
 Certe il n'est pas comme ces pacifistes
 Qui pour ne point se risquer à la dure,
 
-Pour demeurer dans leur néant boudhiste,,
-
-à Pour demeurer dans leur fainéantise,
+Pour demeurer dans leur néant boudhiste, Pour demeurer dans leur fainéantise,
 
 Pour demeurer de maîtres ironistes, FAR
 
@@ -1310,7 +1296,7 @@ Qui cheminait depuis les premiers temps
 
 Pour être juste à point dans ce mystère,
 
-Pour guider l'or et la myrrhe et l'encens… se nee
+Pour guider l'or et la myrrhe et l'encens...
 Mais au-dessous l'Étoile messagère
 Brillait plus claire et plus vive et plus fine,
 Glissait aux cieux plus libre et plus légère
@@ -1357,7 +1343,7 @@ Un homme est là dans son long vêtement;
 
 [p. 78] À Un homme est là dans le soir incertain
 Qui méle et fond les choses peu à peu, “4
-SE Un homme est là, vague, dans l'air éteint. « Ils se saluent, ils échangent des vœux, nas
+SE Un homme est là, vague, dans l'air éteint. « Ils se saluent, ils échangent des vœux,
 Et les voilà tous les trois qui cheminent,
 S'étant appris qu'ils vont au même lieu...
 Mais l'inconnu dont l'œil perçant devine
@@ -1440,7 +1426,7 @@ Et reviendrait pour assurer vos cœurs?.….
 4 de « Le roi moqué, les hardes qu'on partage,;
 « Ils avaient dit la croix sur son échine,
 « Le manteau rouge et l'échelle et la lance,
-QEt ce grand cri tombant de la colline.
+« Et ce grand cri tombant de la colline.
 
 »
 
@@ -1455,10 +1441,10 @@ Voient Ses deux mains trouées de part en part
 Rompre le pain comme Il faisait toujours À
 ES Quand on dînait ensemble sur le tard,
 De. Il verse aussi, comme au soir de ce jour
-30% Qu'Il fut vendu pour les trente deniers
+Qu'Il fut vendu pour les trente deniers
 Le Vin pourpré, tiède et vivant secours...
 Il dit aussi: « Mon Père a des greniers
-Qrs « Remplis de grain qu'on n'épuisera pas;
+«  Remplis de grain qu'on n'épuisera pas;
 « Toujours du vin remplira ses celliers… ne
 « Ne craignez rien si vous suivez Mes pas
 « Malgré la nuit, la tourmente, la haine,
@@ -1469,14 +1455,12 @@ Qrs « Remplis de grain qu'on n'épuisera pas;
 
 [p. 83] « Malgré Satan qui vous lèche ou vous mord,
 « Malgré le jeu des oublis, des silences, RES
-Re. « Malgré l'envie et les princes de l'or, 1} TETE
-Le « Malgré la nuit qui baigne vos souffrances
+Re. « Malgré l'envie et les princes de l'or, « Malgré la nuit qui baigne vos souffrances
 « La solitude œuvre des trahisons,
 « La lâcheté qui fuit votre constance:
 « Qui M'aime bien ne sent point Mon absence...
 « Seriez-vous deux en Mon Nom réunis
-« Que vos deux cœurs sentiraient Ma Présence. 5 Nes
-e. Maïs c'est aux jours dont Je semble banni, RCE
+« Que vos deux cœurs sentiraient Ma Présence. « Mais c'est aux jours dont Je semble banni, RCE
 De « C'est quand triomphe et commande la Bête,
 « C'est quand le juste et le pur sont honnis,
 « C'est quand le saint, le héros, le prophète, PAIE ne
@@ -1504,8 +1488,7 @@ De notre Dieu lamentable apparu,
 [p. 85] Il va dans ses guenilles et pieds nus
 Quand il n'a point quelques mauvais souliers,
 
-Il va, boiteux, pleurant sur ce qu'il fut, oe.
-LR: Il va n'ayant ici d'autre foyer
+Il va, boiteux, pleurant sur ce qu'il fut, Il va n'ayant ici d'autre foyer
 Que ce foyer qui dévore son âme LAC
 Depuis qu'un Dieu saignant le fit ployer.
 Les feux d'en haut lui labourent le crâne, ERA
@@ -1549,8 +1532,7 @@ Et le voilà qui va dans les haros,
 Dans les sifflets des morveux et des pitres,
 Dans la torpeur des hommes de bureau,
 
-[p. 87] Dans le niais sourire des behtres,
-mar. Dans l'infatuation des docteurs, 2 VETTEE
+[p. 87] Dans le niais sourire des belîtres, Dans l'infatuation des docteurs, 2 VETTEE
 ARS Dans ce bourbier que font l'or et les titres. de) “1
 Il est mal vu des illustres voleurs,
 Il est mal vu des pâles cabotines,.

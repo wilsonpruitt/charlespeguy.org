@@ -19,7 +19,7 @@ année Scolaire 1901-1902, nos cahiers ont publié:
 
 —
 
-JEAN HuGues. — la Grève. — {rois actes... 7 »
+JEAN HuGues. — la Grève. — trois actes... 1 »
 IlI-8. — BERNARD-LAZARE.— les Juifs en Roumanie. 2
 — Tolstoï. — une lettre inédite............... »
 III-10. — les Universités Populaires 1900-1901 Paris
@@ -124,7 +124,7 @@ un peu de vérité sur la mort des otages. — 24 et
 
 l'histoire qui ment;
 
-L'ARCHEVÊQUE {mercredi 24 mai). — le capitaine de Beaufort; premier cadavre; la cantinière Lachaise; Six fusillés,
+L'ARCHEVÊQUE (mercredi 24 mai). — le capitaine de Beaufort; premier cadavre; la cantinière Lachaise; Six fusillés,
 
 six otages; Nous voulons l'archevêque; Et notamment l'archevêque; La Descente; Vers la mort; la fusillade; le nain
 féroce; Devant le Conseil de guerre; Poignante confrontation; les acteurs du drame;
@@ -171,7 +171,7 @@ de France.
 
 « C'est un drapeau rouge qu'il faut leur foutre dans la main! »
 
-[p. 260] vient-il? Je me rappelle qu'il a quelque peu fait sa médecine. Je m'explique son uniforme. Tout le mondemat-il pas un uniforme? Gill (1) lui-même, le bon Gill, qui
+[p. 260] vient-il? Je me rappelle qu'il a quelque peu fait sa médecine. Je m'explique son uniforme. Tout le monde n'a-t-il pas un uniforme? Gill (1) lui-même, le bon Gill, qui
 n'est cependant pas belliqueux, est apparu l'autre jour
 
 à notre brasserie de la rue Saint-Séverin, vêtu de pied
@@ -403,7 +403,7 @@ Le Père Duchéne était né.
 la mère Gaittet
 
 Nous nous étions rencontrés, pour la première fois
-— Humbert, Vermersch et moi — chez la mère Gaïttet.
+— Humbert, Vermersch et moi — chez la mère Gaittet.
 
 Qui se souvient aujourd'hui de la mère Gaittet!
 
@@ -420,17 +420,17 @@ Quand, à une demi-douzaine, toujours les mêmes
 années du Second Empire.
 
 (2) Maroteau (Gustave), condamné à mort, puis commué aux travaux forcés à perpétuité pour un article de son journal Montagne:
-« Ah! jai bien peur pour Monseigneur lArchevêque de Paris!
+« Ah! j'ai bien peur pour Monseigneur lArchevêque de Paris!
 Né » à Chartres (1843). Mort au bagne de l'île Nou (Calédonie), en 1875.
 Un déporté sculpta, sur la pierre de son tombeau, (depuis longtemps
 envahi par la brousse calédonienne), un livre grand ouvert.
 
 (3) Enne (Francis), journaliste, collabora à la Rue, de Vallès et aux
-petites feuilles républicaines de la fin de l'Empire. Après la Commune, à laquelle il ne se mêla pas, rédacteur au?adical. Mort à Oran.
+petites feuilles républicaines de la fin de l'Empire. Après la Commune, à laquelle il ne se mêla pas, rédacteur au Radical. Mort à Oran.
 
-(4) Puissant (Gustave), collabora à la Aue.
+(4) Puissant (Gustave), collabora à la Rue.
 
-6) Pilotell (Georges), dessinateur, commissaire spécial à la préfecture de police sous la Commune. Condamné à mort (contumax).
+(5) Pilotell (Georges), dessinateur, commissaire spécial à la préfecture de police sous la Commune. Condamné à mort (contumax).
 Né à Poitiers (1845).
 
 (6) Passedouet (Auguste), journaliste. Maire du treizième arrondissement. Condamné à la déportation. Mort en Calédonie.
@@ -472,7 +472,7 @@ Rochefort. Condamné à la déportation.
 Là. Au fond. La porte avec les marches.
 
 Je vais tourner le bouton, entrer, quand, derrière
-lhuis, éclate un formidable bacchanal. J'attends. Je
+l'huis, éclate un formidable bacchanal. J'attends. Je
 retourne près de mon gnaf.
 
 — Mais, on se bat là-dedans. On se dispute tout au
@@ -533,7 +533,7 @@ de s'enrichir. Mon grade de lieutenant du 248 m'a juste
 rapporté les fameux trente sous par jour. Humbert n'a
 pas été plus favorisé. Pas d'argent donc.
 
-(1) Sornet (Léon), avant d'être le gérant de notre Pére Duchéne,
+(1) Sornet (Léon), avant d'être le gérant de notre Père Duchêne,
 avait été mêlé à quelques-unes des affaires politiques de la fin de
 lEmpire. Gérant de la Misère (Passedouet-Vuillaume), 1870.
 
@@ -797,8 +797,7 @@ la grimace quand nous leur eûmes expliqué notre projet.
 Humbert et Vermersch partaient pour Lyon. Moi, je
 restais à Paris, montant la garde. Le lendemain, on:
 ramasserait tout l'argent dû par les vendeurs. Et au
-large! S'il arrive quelque chose ici, eh bien! je m'arranquand nous faisions le Père Duchène
-; [p. 278] gerai. Du reste, nous conservons la composition du numéro. Ce sera toujours cela de fait.
+large! S'il arrive quelque chose ici, eh bien! je m'arran- [p. 278] gerai. Du reste, nous conservons la composition du numéro. Ce sera toujours cela de fait.
 Vermersch et Humbert, accompagnés de Simon, se
 mirent en route le soir même. Les affiches furent posées
 à Lyon. Mais il ne fut nul besoin de faire paraître le
@@ -855,7 +854,7 @@ Je soulève le couvercle.
 
 — Des bijoux! Et que voulez-vous que nous en fassions?
 
-— Ce que vous voudrez. Vendez-les. Et versez le produit de la vente à l'ôtel-de-Ville.
+— Ce que vous voudrez. Vendez-les. Et versez le produit de la vente à l'Hôtel-de-Ville.
 
 Je n'efforce de démontrer à la citoyenne que ce n'est
 pas sa modeste offrande qui pourra avancer d'un seul
@@ -887,7 +886,7 @@ sont tombés les bijoux de la brave citoyenne. (1)
 
 (1) Voir le numéro 40 du Père Duchéne (5 floréal/24 avril).,
 
-[p. 283] la Gommune Proclamée
+[p. 283] la Commune Proclamée
 
 Vingt-huit Mars. Quatre heures. Je suis au beau mi-_
 lieu de mon article. Je n'ignore pas qu'au même instant,
@@ -1127,7 +1126,7 @@ trembler les colonnes du forum lors de la proclamation du nouveau César.
 
 III
 
-[p. 291] le Ganon du Père Duchéne
+[p. 291] le Canon du Père Duchéne
 — Citoyen, vint nous dire un jour un de ces artilleurs
 de la Commune qui furent autant d'obscurs héros, nous
 vous attendons demain. Pas à la Porte Maillot, à celle
@@ -1351,7 +1350,7 @@ convoi jusqu'au Père-Lachaise.
 
 [p. 298] La belle fille eut comme un sursaut de révolte. Comment avais-je pu penser qu'elle manquerait à ses devoirs
 de cantinière fédérée et de citoyenne!
-— Tu ne vois donc pas que je suis sur mon trenteet-un! me cria-t-elle avant de me quitter.
+— Tu ne vois donc pas que je suis sur mon trente-et-un! me cria-t-elle avant de me quitter.
 Curieux type que cette Henriette — nous ne lui connaissions pas d'autre nom — qui s'était jetée, comme
 bien des femmes, et de jeunes et jolies femmes, à corps
 perdu dans le combat, hardies comme des hommes, et
@@ -1471,7 +1470,7 @@ derrière eux, un fleuve humain qui ne fait que s'allonger
 (1) Amouroux (Charles), membre de la Commune (quatrième
 arrondissement). Membre de la Commission des relations extérieures (21 avril). Secrétaire de la Commune. Les procès-verbaux
 manuscrits des séances de la Commune qui sont conservés à la:
-bibliothèque Lepellelier-Saint-Fargeau sont presque en entier de
+bibliothèque Lepelletier-Saint-Fargeau sont presque en entier de
 sa main.
 
 (2) Arnould (Arthur), membre de la Commune (quatrième arrondissement). Ancien rédacteur de la Marseillaise (1870).
@@ -1577,7 +1576,7 @@ Ou comme Hanriot:
 
 Vermersch et Humbert n'attendaient rue du Croissant. Nous lûmes et relûmes, enthousiasmés, la page
 magnifique. Le temps de composer, et nous faisions
-porter les épreuves tout humides chez Lachätre. Le:
+porter les épreuves tout humides chez Lachâtre. Le
 lendemain matin, comme nous nous y étions engagés,
 le manifeste était sur tous les murs — ainsi que dans le
 Père Duchéne du jour.:
@@ -1815,7 +1814,7 @@ Nous emmenâmes Rossel à notre restaurant habituel,
 un marchand de vins qui faisait l'angle de la place des
 Victoires et de la rue des Petits-Champs. Vers midi,
 c'était là le rendez-vous de nombreux journalistes et
-membres de la Commune. Vallès, Longuet, J.-B. Clé-
+membres de la Commune. Vallès, Longuet, J.-B. Clément, Vaillant, Rogeard, Pierre Denis, (1) Casimir
 Bouis, (2) Henri Brissac, (3) Lucipia, (4) tous du Cri du
 Peuple, du Vengeur, du Mot d'Ordre. Les membres de
 la Commune portaient, épinglée au revers du veston
@@ -1832,7 +1831,7 @@ Danger.
 
 (3) Brissac (Henri), rédacteur au Vengeur, secrétaire du Comité
 de Salut Public. Condamné aux travaux forcés à perpétuité. Mort
-(pes (Louis), journaliste, rédacteur du Cri du Peuple. Condamné aux travaux forcés à perpétuité pour participation à laffaire des Dominicains. Président du conseil municipal de Paris (1899).
+en 1907. (4) Lucipia (Louis), journaliste, rédacteur du Cri du Peuple. Condamné aux travaux forcés à perpétuité pour participation à laffaire des Dominicains. Président du conseil municipal de Paris (1899).
 Mort en 1903.
 
 [p. 317] Vermersch lui-même, qui, avant de quitter la rue du.
@@ -2262,7 +2261,7 @@ L'abbé Perrin en fut quitte pour deux ans de prison.
 
 Qu'est devenu notre citoyen-prêtre? Où est-il? Que
 fait-1? S'est-il repenti? Vit-il encore? Personne de
-nous n'a, depuis le jour deisa condamnation, entendu
+nous n'a, depuis le jour de sa condamnation, entendu
 parler de lui.
 
 ( Voir Gazette des Tribunaux, le procès de l'abbé Perrin, devant
@@ -2462,7 +2461,7 @@ L'uniforme des officiers eût été vraiment enviable —
 s'il eût existé.
 Tunique noire à revers rouges croisée sur la poitrine,
 avec boutons semblables à ceux du bataillon des Défenseurs de la République, (1) collet rouge. Képi d'officier d'infanterie, turban noir, la veste rouge. Pantalon
-terie et revolver. Bottes à la Souvarow!
+noir à bandes rouges. Caban à capuchon. Sabre d'infanterie et revolver. Bottes à la Souvarow!
 L'état-major se composait, en dehors du commandant,
 du capitaine trésorier et du capitaine adjudant-major,
 d'une commission de trois membres nommés par le
@@ -2678,7 +2677,7 @@ moi quand j'ai pris le commandement de la barricade. C'est
 notre bataillon qui a tenu la dernière barricade du sixième
 arrondissement.
 
-(1) Maxime du Camp (Conculsions, 1, 84) publie un reçu signé )
+(1) Maxime du Camp (Convulsions, I, 84) publie un reçu signé )
 Sanson, probablement pris, comme le sabre, sur le cadavre du
 capitaine d'élat-major (et non commandant) du bataillon des
 Enfants du Père Duchéne, fusillé à la Croix-Rouge.
@@ -2759,7 +2758,7 @@ blonde, avec ses grands yeux de pervenche, sa taille
 élancée, enveloppée dans un peignoir bleu pâle garni
 de dentelles. Cadre magnifique. Meubles de laque incrustés de nacre, sur lesquels volent des oiseaux d'or
 aux grandes ailes couleur de ciel. Nous nous mettons à
-rière la vitrine. Le dîner fut d'une gaîté sans nuage. On
+table. Service impeccable. Vaisselle plate brillant derrière la vitrine. Le dîner fut d'une gaîté sans nuage. On
 était dans la première quinzaine de ce mois de mai 1857,
 qui fut bien le plus beau mois de mai que la nature ait
 inventé. À longs intervalles, nous arrive le grondement sourd du canon de la Porte-Maillot. Tout à coup —
@@ -3122,7 +3121,7 @@ même payé 5 francs!
 
 Les dix premiers numéros du Père Duchéne eurent
 l'honneur d'un tirage spécial, à dix exemplaires, sur
-papier de luxe, avec les mots PÈRE DUCHÈNE en rouge
+papier de luxe, avec les mots PÈRE DUCHÊNE en rouge
 
 sur chaque numéro. Ces numéros de luxe furent brochés
 sous couverture jaune, la même que celle qui renfermait
@@ -3178,7 +3177,7 @@ la notice page 143 il a été porté membre de la Commune pour le
 onzième arrondissement. Il avait en effet été élu dans ces deux
 arrondissements, par 20.264 voix dans le onzième et 5.846 dans
 le 19'. Geresme. Pages 172. 173. 174. Il faut partout écrire Geresme.;
-Treillard. Pages 10. 88. 358. Il faut partout écrire Treil/ard.
+Treillard. Pages 10. 88. 358. Il faut partout écrire Treillard.
 Page 214, ligne 15. Au moment où il fut question de l'échange
 des otages, Blanqui, arrêté le 17 mars à Figeac (Lot), était enfermé
 à la prison de Cahors. Transféré le 22 mai au fort du Taureau, il

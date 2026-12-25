@@ -37,14 +37,14 @@ moitié de ses frais généraux. Le surplus, et la totalité du
 bénéfice net, sont fournis par la publicité.
 
 Si, au lieu des comptes du Figaro, nous examinions çeux
-du Times, journal à trente centimes, nous verrions S'accentuer le phénomène de la perte sur le papier; compensée
+du Times, journal à trente centimes, nous verrions s'accentuer le phénomène de la perte sur le papier; compensée
 par le produit des annonces. Que serait-ce si, du Times,
 nous passions au New-York Herald et à ses numéros du
-dimanche qui, pour cing sous, donnent soixante-qualre
+dimanche qui, pour cinq sous, donnent soixante-quatre
 pages de grand format dont chacune contient autant de
-matières que: les quatre pages d'un journal parisien!
+matières que les quatre pages d'un journal parisien!
 
-Voilà done en France, en Angleterre, aux États-Unis,
+Voilà donc en France, en Angleterre, aux États-Unis,
 
 trois journaux en pleine prospérité, ne vivant que de la
 publicité. IL n'y à pas là, comme on le croit, un mal résultant du bas prix des journaux:

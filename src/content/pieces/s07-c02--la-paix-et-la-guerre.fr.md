@@ -265,7 +265,7 @@ générations, — afin de payer cette dette de guerre?
 serait pas difficile de prouver que la charge des contribuables allemands n'a pas été diminuée d'un demipfennig à la suite de cette trompeuse pluie d'or. Et nous
 savons combien ce sacrifice a pesé et pèse encore sur la
 France.
-Donc, — point de doute à cet égard, — au point devue
+Donc, — point de doute à cet égard, — au point de vue
 du bonheur individuel, la guerre apporte plus de maux
 que de biens, et la disproportion est effrayante.
 On peut comparer la guerre à une épidémie. Que la
@@ -401,7 +401,7 @@ et qu'il leur dise: « Allez! je trouverai très beau le
 courage de ces malheureux qui sans hésiter montent à
 l'assaut... Mais mon admiration pour cet héroïsme sera
 modérée; car, derrière ce grand courage, j'aperçois
-toute une immense forêt de sottises et de haiïnes.
+toute une immense forêt de sottises et de haines.
 
 Pourquoi prêcher d'ailleurs cette idée surannée que le
 mépris de la mort est le summum de la vertu? Autant
@@ -1183,7 +1183,7 @@ que les armées des dévastateurs et des conquérants né
 4 l'aient pas davantage entravé.
 Au point de vue économique, le bilan de la guerre
 n'est pas long à établir. Elle coûte annuellement 10 liards. Pour seul avantage économique elle entretient
-Ne d'explosifs, constructions de cuirassés, confection d'équiFA pements et d'uniformes. Tout cela vit de la guerre,
+Ne d'explosifs, constructions de cuirassés, confection d'équipements et d'uniformes. Tout cela vit de la guerre,
 comme vivent de l'armée et de la guerre les petites
 villes qui ont l'unique avantage de posséder une importante garnison. Mais cette richesse n'est qu'une apparence; car c'est l'État, — la communauté des citoyens,
 — qui paye ces dépenses.
@@ -1365,7 +1365,7 @@ aux relations individuelles entre citoyens d'un même
 pays, autant nous sommes restés des barbares pour les:
 relations internationales.
 Et si l'on objecte que la lutte entre les nations n'est
-que le développement de létat naturel, comment
+que le développement de l'état naturel, comment
 peut-on expliquer toutes ces transformations de l'état
 naturel en un état social, bien différent: protection des
 faibles, châtiment des coupables, punition de l'inceste,
@@ -1421,8 +1421,7 @@ plus contraire à la nature de l'homme que l'organisation
 de ces immenses machines policées, qui n'ont rien
 d'analogue dans les sociétés animales.
 
-Je ne réfuterai pas par le détail cette étonnante aflir-.
-mation que, puisque toujours il y a eu des guerres, il y
+Je ne réfuterai pas par le détail cette étonnante affirmation que, puisque toujours il y a eu des guerres, il y
 en aura toujours; car c'est là une de ces propositions
 qui se réfutent d'elles-mêmes, quoiqu'elles soient accueillies avec faveur par les simples d'esprit.
 
@@ -1497,7 +1496,7 @@ les très jeunes gens d'aujourd'hui; c'est-à-dire que, dans
 une cinquantaine d'années, et peut-être même plus tôt,
 il n'y aura plus, pesant sur tous les citoyens d'un pays,
 
-[p. 51] la menace d'une grande guerre internationale, abpe surde. (1)
+[p. 51] la menace d'une grande guerre internationale, absurde. (1)
 La raison qui me fait croire au rapide avènement
 d'une ère de paix, c'est qu'en dix ans l'idée pacifique a
 fait des progrès plus considérables qu'en dix siècles. Elle
@@ -1760,8 +1759,7 @@ le bonheur des autres nations, est destiné à retentir sur
 nous; et nous sommes forcément amenés à en profiter,
 Les hommes d'aujourd'hui sont, bien plus encore que
 du temps de Sénèque, membra corporis magni; et ce
-nest pas seulement au point de vue d'une haute moralité, mais encore dans notre intérêt bien entendu, qu'il
-\4 faut désirer, non la misère, mais la prospérité de nos
+nest pas seulement au point de vue d'une haute moralité, mais encore dans notre intérêt bien entendu, qu'il faut désirer, non la misère, mais la prospérité de nos
 voisins.
 On comprendrait peut-être que le spectacle de la ruine
 d'autrui fût réjouissant, si les biens à partager étaient
@@ -1893,13 +1891,12 @@ accéléré. Nous pouvons, en luttant pour la paix, préserver de la guerre une 
 C'est une très noble tâche, et il me semble que le
 moraliste et le philosophe ne puissent guère s'en proposer de plus belle.
 
-Notre catalogue analytique sommaire, notre pelil
-DE. index alphabétique provisoire du catalogue analytique sommaire; notre petite table analytique provisoire très sommaire de notre sixième série......... il
+Notre catalogue analytique sommaire, notre petit index alphabétique provisoire du catalogue analytique sommaire; notre petite table analytique provisoire très sommaire de notre sixième série......... il
 L'étude que l'on lire; la Revue philosophique.......
 Nous degons remercier... 4220600.
 
 Nous avons donné le bon à tirer après corrections
-pour trois mille exemplaires de ce deuxième cahier le mardi 3 octobre igoo. Le gérant: Charles Péguy Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Suresnes. — Imprimei-ie Ernest Payen, i3, rue Piecre-Dupont. — 417
+pour trois mille exemplaires de ce deuxième cahier le mardi 3 octobre igoo. Le gérant: Charles Péguy Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Suresnes. — Imprimei-ie Ernest Payen, i3, rue Pierre-Dupont. — 417
 
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 

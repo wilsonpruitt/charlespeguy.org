@@ -159,7 +159,7 @@ confié comme à vous.
 — Clément est aveugle, mais il a des oreilles pour
 entendre, des jambes pour marcher — une poitrine
 solide pour respirer l'air des grandes étendues —
-une intelligence pour penser. La vie et le rève
+une intelligence pour penser. La vie et le rêve
 ouvrent leurs doubles routes devant lui: elles traversent des champs fleuris par toutes les passions
 des hommes. Il se penchera pour couper les tiges
 des lys et cueillir les roses du désir.

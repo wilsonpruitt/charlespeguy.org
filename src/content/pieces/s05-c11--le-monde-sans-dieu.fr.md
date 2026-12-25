@@ -389,8 +389,8 @@ Demande. — Laquelle ?
 41. *Demande.* — Une telle crainte est-elle justifiée?
 *Réponse.* — Non. Au nom de la Révélation ou de « la parole de Dieu » bien des crimes les plus affreux ont été perpétrés, (2) tandis que d'autre part plusieurs
 
-(1) « Perdu à la nuit tombante dans une forêt, je n'ai qu'une faible chandelle, dit-il, c'est mon guide. Arrive un étranger:: Souffllez votre « chandelle », dit-il, « et vous serez à même de mieux voir le chemin ». Cet étranger est un théologien. » (Diderot). — « Toutes les religions ont demandé le sacrifice de la raison. La religion de l'avenir rendra ce terrible sacrifice inutile. » Cf. la brochure de l'auteur *Religion the future*, page
-(2) Théodore de Bèze, le successeur de Jean Calvin comme chef de l'église réformée de Genève, fit publiquement l'éloge de Poltrot de Meré, l'assassin de François de Guise, prince catholique, et lui promit une croix lumineuse dans le ciel. Jean Calvin lui-même, au nom de « la parole de Dieu », condamna Michel Servet aux flammes. L'assassin d'Henri III de France n'est presque pas dénoncé par les divins des mains des catholiques. Son nom fut introduit dans les litanies de l'église, son portrait fut exhibé sur les saints autels, et son livre forfait fut assimilé aux sacrés mystères de la religion. Le maire de Jacques Clément, l'assassin, vint à Paris demander une récompense pour le crime de son fils, et les prêtres organisèrent une souscription en sa faveur, et la portèrent en procession comme la femme bénie qui avait donné le jour à l'assassin d'un roi qui favorisait les hérétiques... Cf. *Esprit de la ligne*, Estoile, volume III, page 94; aussi Jules Simon, *la liberté de conscience*, pages 86, 87. — On pourrait aisément fournir bien des exemples similaires, pour montrer que la Révélation, loin de protéger les hommes, leur a souvent rendu plus violentes. Tout les supposés enseignements de l'ancien Testament cités ici commis avec la formule: « Et le Seigneur parla à Moïse, disant, etc. »
+(1) « Perdu à la nuit tombante dans une forêt, je n'ai qu'une faible chandelle, dit-il, c'est mon guide. Arrive un étranger: « Soufflez votre « chandelle », dit-il, « et vous serez à même de mieux voir le chemin ». Cet étranger est un théologien. » (Diderot). — « Toutes les religions ont demandé le sacrifice de la raison. La religion de l'avenir rendra ce terrible sacrifice inutile. » Cf. la brochure de l'auteur *Religion the future*, page
+(2) Théodore de Bèze, le successeur de Jean Calvin comme chef de l'église réformée de Genève, fit publiquement l'éloge de Poltrot de Méré, l'assassin de François de Guise, prince catholique, et lui promit une croix lumineuse dans le ciel. Jean Calvin lui-même, au nom de « la parole de Dieu », condamna Michel Servet aux flammes. L'assassin d'Henri III de France n'est presque pas dénoncé par les divins des mains des catholiques. Son nom fut introduit dans les litanies de l'église, son portrait fut exhibé sur les saints autels, et son livre forfait fut assimilé aux sacrés mystères de la religion. Le maire de Jacques Clément, l'assassin, vint à Paris demander une récompense pour le crime de son fils, et les prêtres organisèrent une souscription en sa faveur, et la portèrent en procession comme la femme bénie qui avait donné le jour à l'assassin d'un roi qui favorisait les hérétiques... Cf. *Esprit de la ligne*, Estoile, volume III, page 94; aussi Jules Simon, *la liberté de conscience*, pages 86, 87. — On pourrait aisément fournir bien des exemples similaires, pour montrer que la Révélation, loin de protéger les hommes, leur a souvent rendu plus violentes. Tout les supposés enseignements de l'ancien Testament cités ici commis avec la formule: « Et le Seigneur parla à Moïse, disant, etc. »
 
 *le monde sans Dieu*
 
@@ -1084,7 +1084,7 @@ CHAPITRE
 5. *Demande.* — Veuillez spécifier quelques points de ressemblance entre l'homme et les animaux.
 *Réponse.* — L'homme n'a pas un muscle, pas un et pas un organe dont le correspondant ne se retrouve chez les animaux.
 
-(1) Cf. *Natural history man* de Pichard; *Man's place nature* du professeur Huxley; *Descent man* de Charles Darwin; *Unité de l'espèce humaine*, de Quatrefages, Paris, 1861; *Early history man*, de Tylor; *Antiquity man*, de Lubbock.
+(1) Cf. *Natural history of man* de Pichard; *Man's place nature* du professeur Huxley; *Descent of man* de Charles Darwin; *Unité de l'espèce humaine*, de Quatrefages, Paris, 1861; *Early history of man*, de Tylor; *Antiquity of man*, de Lubbock.
 (2) La plus haute classe des vertébrés, — tous les animaux qui nourrissent leurs petits de leur lait.
 
 6. [p. 58] *Demande.* — Quoi encore?
@@ -1542,7 +1542,7 @@ bienheureux vous qui avez faim maintenant, parce que vous serez rassasiés. Vous
 [p. 83] CHAPITRE
 
 *Demande.* — Définissez le mot « église ».
-*Réponse.* — Il dérive du grec « ecclesia qui veut dire assemblée ou congrégation.
+*Réponse.* — Il dérive du grec « ecclesia », qui veut dire assemblée ou congrégation.
 
 2. *Demande.* — Définissez cette idée.
 *Réponse.* — Au commencement l'Église fut d'abord une république de fidèles de la même foi, — une organisation en Esprit; ensuite il s'éleva graduellement une séparation entre les clercs et les laïques. L'enseignement dans l'Église fut monopolisé par le prêtre et l'évêque, qui prétendirent aussi au pouvoir de sauver ou de damner les âmes pour l'éternité. République à l'origine, l'Église devint un corps hiérarchisé.
@@ -1934,7 +1934,7 @@ Réponse. — Des hypocrites.
 *Réponse*. — De l'Église et par l'imposition des mains. (1)
 
 3. *Demande*. — D'où vient le mot *clergé*?
-*Réponse*. — Il vient des mots *clèros* ou *clèricus*, qui en grec signifient un tirage au sort ou un mode de votation quelconque.
+*Réponse*. — Il vient des mots *clèros* ou *clèricos*, qui en grec signifient un tirage au sort ou un mode de votation quelconque.
 
 4. *Demande*. — Que signifie ceci?
 *Réponse*. — Que les prêtres étaient désignés par un tirage au sort. (2)
@@ -2087,7 +2087,7 @@ III
 29. *Demande*. — Expliquez ce point.
 *Réponse*. — L'Athée dit qu'il n'y a pas de Dieu; le Déiste dit: Il y a un Dieu, mais il n'a de relations d'aucune espèce avec nous; le Théiste dit: Dieu existe et gouverne les hommes, mais par des prières et des
 
-(1) Luther dit: « Tous ces accomplisseurs de la loi, tous ces ouvriers d'œuvres morales sont maudits, car ils marchent dans la présomption de leur justification. Celui qui dit que l'Évangile exige des œuvres pour le salut, je dis moi, tout simple et net, que c'est un menteur ». — *Propos de table*. — Et John Wesley, fondateur de l'Église méthodiste, était aussi positif dans son enseignement, malgré ce que beaucoup de ses paroissiens conquéris pour nous-mêmes, car il dit: « Nous sommes très heureux que nos paroissiens deviennent plus diligents et honnêtes, qu'ils pratiquent à la fois la justice et la pardon; au moins nous nous flattons que nos enseignements peuvent contribuer à les rendre meilleurs hommes; mais la vérité est que nos méthodistes savent en enseignant que *tout cela n'est rien* devant Dieu. » — *Œuvres de John Wesley*, volume III, page 99. — « Le salut est un acte de grâce, et peut être accordé même à celui qui ne mérite pas ce salut. » — *Catholic Belief*, page 263, par le Père Lambert. — La doctrine du salut par la grâce seule est sans aucun doute enseignée dans les textes suivants du Nouveau Testament: Jean, VI, 44; Éphésiens, II, 8; C'est aussi la base de toutes les sectes du méthodisme: Calvinistes, Wesleyens, etc. La doctrine qu'il convienne d'agir bien, voulue par Wesley et auxquels offices de l'Église et qui a placé la médiation des prêtres parmi les moyens du salut.
+(1) Luther dit: « Tous ces accomplisseurs de la loi, tous ces ouvriers d'œuvres morales sont maudits, car ils marchent dans la présomption de leur justification. Celui qui dit que l'Évangile exige des œuvres pour le salut, je dis moi, tout simple et net, que c'est un menteur ». — *Propos de table*. — Et John Wesley, fondateur de l'Église méthodiste, était aussi positif dans son enseignement, malgré ce que beaucoup de ses paroissiens conquéris pour nous-mêmes, car il dit: « Nous sommes très heureux que nos paroissiens deviennent plus diligents et honnêtes, qu'ils pratiquent à la fois la justice et la pardon; au moins nous nous flattons que nos enseignements peuvent contribuer à les rendre meilleurs hommes; mais la vérité est que nos méthodistes savent en enseignant que *tout cela n'est rien* devant Dieu. » — *Œuvres de John Wesley*, volume III, page 99. — « Le salut est un acte de grâce, et peut être accordé même à celui qui ne mérite pas ce salut. » — *Catholic Belief*, page 263, par le Père Lambert. — La doctrine du salut par la grâce seule est sans aucun doute enseignée dans les textes suivants du Nouveau Testament: Jean, VI, 44; Ephésiens, II, 8; C'est aussi la base de toutes les sectes du méthodisme: Calvinistes, Wesleyens, etc. La doctrine qu'il convienne d'agir bien, voulue par Wesley et auxquels offices de l'Église et qui a placé la médiation des prêtres parmi les moyens du salut.
 (2) « La religion catholique est une méthode pour obtenir le ciel en se mendiant, parce qu'il serait trop pénible de le gagner. — Les prêtres sont les courtiers de cette transaction. » — *Vie de Schopenhauer*, par Zimmern, page 124. — Cette critique s'applique avec autant de force aux Eglises protestantes.
 
 *le monde sans Dieu*
@@ -2140,7 +2140,7 @@ Réponse. — Le mouvement.
 9. *Demande*. — Mais est-elle toujours un malheur?
 *Réponse*. — Quand elle termine une carrière utile, sépare des cœurs aimants et rend des enfants orphelins, elle paraît une calamité. Mais quand elle apporte la délivrance à ceux qui sont fatigués, âgés et souffrants, elle est une bénédiction. (1)
 
-(1) « Parmi les légendes à moitié païennes qui avaient cours en Irlande au Moyen-Age, une des plus belles est celle des Iles de la vie et de la mort. Dans un certain lac, à Munster, est-il raconté, se trouvaient deux îles; dans la première la mort ne pouvait jamais entrer, mais l'âge, la maladie et le dégoût de la vie y étaient tous connus. Ils firent leur œuvre à tel point que les habitants, fatigués de leur immortalité, apprirent à jeter leurs yeux sur l'autre île comme sur un port de refuge; ils lancèrent leurs barques sur les flots sombres; ils touchèrent son rivage, et furent en repos. » — Lecky, *History European morals*, volume page
+(1) « Parmi les légendes à moitié païennes qui avaient cours en Irlande au Moyen-Age, une des plus belles est celle des Iles de la vie et de la mort. Dans un certain lac, à Munster, est-il raconté, se trouvaient deux îles; dans la première la mort ne pouvait jamais entrer, mais l'âge, la maladie et le dégoût de la vie y étaient tous connus. Ils firent leur œuvre à tel point que les habitants, fatigués de leur immortalité, apprirent à jeter leurs yeux sur l'autre île comme sur un port de refuge; ils lancèrent leurs barques sur les flots sombres; ils touchèrent son rivage, et furent en repos. » — Lecky, *History of European morals*, volume page
 
 10. [p. 119] *Demande*. — Pourrait-il exister aucun progrès dans le monde sans la mort?
 *Réponse*. — Comme les vieilles feuilles doivent tomber des branches pour faire place aux nouvelles, — plus vertes, — ainsi nous devons mourir pour faire place aux hommes et femmes de l'avenir, — meilleurs que nous.
@@ -2156,7 +2156,7 @@ Réponse. — Le mouvement.
 13. *Demande*. — Comment Socrate jugeait-il la mort?
 *Réponse*. — Il pensait que si elle terminait la vie, ce n'était pas un malheur; mais que si elle libérait l'âme du corps, c'était certainement « le plus grand des bienfaits ». (1) (1)
 
-(1) « Il n'est pas de sujet auquel le sage pense moins qu'à la mort. » — Spinosa, *Morale*, IV, 67. — « La mort ne nous concerne pas, car tant que nous sommes la mort n'est pas, et quand la mort est, nous ne sommes plus. » — Epicure, *Diog. Laert.*, 27. — « Les nobles esprits sont affranchis des superstitions qui sont le cauchemar des faibles. » — Lecky, *History European morals*, volume page 213. — Perdre ce qui ne peut plus nous manquer n'est pas un mal.
+(1) « Il n'est pas de sujet auquel le sage pense moins qu'à la mort. » — Spinosa, *Morale*, IV, 67. — « La mort ne nous concerne pas, car tant que nous sommes la mort n'est pas, et quand la mort est, nous ne sommes plus. » — Epicure, *Diog. Laert.*, X, 27. — « Les nobles esprits sont affranchis des superstitions qui sont le cauchemar des faibles. » — Lecky, *History of European morals*, volume page 213. — Perdre ce qui ne peut plus nous manquer n'est pas un mal.
 
 *le monde sans Dieu*
 

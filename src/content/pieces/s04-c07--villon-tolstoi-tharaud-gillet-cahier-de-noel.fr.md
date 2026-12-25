@@ -25,7 +25,7 @@ En ceste foy vueil viure et mourir.
 A vostre Filz dictes que suis sienne;
 De luy soyent mes pechiez aboluz:
 Pardonne moy comme à l'Egipcienne,
-Ou comme il feist au clere Théophilus,
+Ou comme il feist au clerc Théophilus,
 Lequel par vous fut quitte et absoluz,
 Combien qu'il eust au deable fait promesse.
 
@@ -36,12 +36,12 @@ Le sacrement qu'on célèbre à la messe.
 En ceste foy vueil viure et mourir.
 
 Femme suis pourette et ancienne,
-Qui riens ne sçay: oncques lettre ne leuz;
+Qui riens ne sçay: oncques lettre ne leuz; Au moustier voy dont suis paroissienne
 Paradis paint, où sont harpes et luz,
 Et ung enfer où dampnez sont boulluz:
 L'ung me fait paour, l'autre ioye et liesse.
 La ioye auoir me fay, haulte Deesse,
-À qui pécheurs doiuent tous recourir,
+A qui pécheurs doiuent tous recourir,
 Comblez de foy, sans fainte ne paresse.
 En ceste foy vueil viure et mourir.
 
@@ -55,7 +55,7 @@ Offrit à mort sa très chiere ieunesse.
 Nostre Seigneur tel est, tel le confesse,
 En ceste foy vueil viure et mourir.
 
-Ces lettres ont été publiées dans V'Athenaeum du
+Ces lettres ont été publiées dans l'Athenaeum du
 octobre 1902, avec la permission de M. Aylmer
 Maude.
 
@@ -65,7 +65,7 @@ qui avait refusé, au nom de ce comité, l'argent offert
 par M. Aylmer Maude et provenant de sa traduction de
 Résurrection. Il avait écrit à Tolstoi pour lui reprocher
 limmoralité de son livre, se plaignant surtout du
-chapitre xvir du livre I. Les deux autres lettres sont en
+chapitre xvii du livre I. Les deux autres lettres sont en
 russe.
 
 Traduction établie pour les cahiers par les soins de
@@ -790,7 +790,7 @@ nuit comme le jour, et à porter des fardeaux.
 Mais le chevalier ne put se résigner à ne pas la
 suivre dans la forêt silencieuse. Il attacha son cheval à un arbre et de loin il suivit cette alerte forme
 
-snoire qui glissait sur l'herbe humide. Après la
+noire qui glissait sur l'herbe humide. Après la
 
 forêt de sapins, une forêt de hêtres, après les hêtres
 
@@ -1049,7 +1049,7 @@ Si pure était la voix, si belle la chanson, si délicieux le son de la viole, q
 
 [p. 57] passaient la porte revenaient vers l'autel discrètement, sur la pointe du pied, pour ne pas troubler
 le chanteur. Et de tous les coins d'ombre de l'église
-souterraine, des hommes, des femmes abîimées dans
+souterraine, des hommes, des femmes abîmées dans
 la prière, entendant la musique du jongleur,
 accouraient autour de lui. Et Pierre de Syglar, de
 sentir ainsi son âme en communion avec celle de
@@ -1233,7 +1233,7 @@ des ruses que lui suggéraient ses expériences
 d'amour: tant qu'elle devint folle de lui et que
 tous les deux commencèrent de vivre, en secret,
 une vie criminelle: elle, abandonnée sans remords,
-sans regret à sa passion, lui impuissant à étoufler
+sans regret à sa passion, lui impuissant à étouffer
 la voix de son âme. Souvent il fut tenté de fuir,
 de mettre entre sa maîtresse et lui des fleuves et
 des montagnes: jamais il n'eut la force de passer
@@ -1530,12 +1530,12 @@ l'arrière, pour pilote, un ange debout les ailes
 J'ai cru mieux faire de réserver les vers 3 et 4 pour
 le dernier trait.
 Quand j'écrivis cette pièce, dans le premier mois
-d'un leng séjour en Bretagne, je crus avoir affaire à
+d'un long séjour en Bretagne, je crus avoir affaire à
 une œuvre populaire. Je l'ai trouvée à la suite de la
 -légende de saint Budoc, publiée par Albert Le Grand,
 de Morlaix, en 1640, dans la nouvelle édition que les
 chanoines de Quimper ont donnée de son grand ouvrage.
-(La vie des Saints de la Bretagne Armorique,
+(La vie des Saints de la Bretagne Armorique, in
 
 [p. 77] quarto, cinquième édition, 1901, page 645). l'y donnent pour « œuvre d'un poète anonyme », et l'ont
 extraite du Barzaz-Breiz, où elle se lit en effet (neuvième édition, page 490). J'ignorais alors tout le travail
@@ -1647,8 +1647,8 @@ Le peuple pleure: Ah! pauvre père!
 Mais la chienne ardente après eux:
 — C'est œuvre pie, une vipère!
 De l'écraser avec ses œufs.
-Hobhé! souffleurs,! de l'haleine!
-Hohé! soufflons,! des poumons.
+Hohé! souffleurs, ho! de l'haleine!
+Hohé! soufflons, ho! des poumons.
 bons gars, à bouche pleine.
 Soufflions ce feu comme démons.
 J'ai beau souffler, j'y perds ma peine.

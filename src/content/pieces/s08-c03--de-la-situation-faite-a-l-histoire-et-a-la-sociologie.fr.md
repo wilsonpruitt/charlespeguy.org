@@ -112,7 +112,7 @@ situation faite à l'histoire dans les temps modernes,
 et quelle est la situation faite à la sociologie dans ces
 
 mêmes temps; l'histoire et la prétendue sociologie
-soutiennent en effet une relation telle que lhistoire
+soutiennent en effet une relation telle que l'histoire
 forme un système de connaissance du premier degré ou
 degré de base et que la sociologie formerait un système
 de connaissance du deuxième degré, d'un deuxième
@@ -248,7 +248,7 @@ faire, s'ils sont outillés, situés pour en faire; ne leur
 demandons point de faire de la critique, de la philosophie, de la métaphysique. Tenons-nous-en à l'histoire.
 Ceux qui appartiennent à l'enseignement primaire sont
 
-officiellement chargés, sous le gouvernement des prépeuple une histoire gratuite, laïque et obligatoire; sous
+officiellement chargés, sous le gouvernement des préfets, leurs supérieurs hiérarchiques, d'enseigner au peuple une histoire gratuite, laïque et obligatoire; sous
 
 le gouvernement de la République ils sont tenus d'enseigner au peuple une histoire de défense [p. 16] républicaine; sous un gouvernement réactionnaire ils seraient
 contraints, plus brutalement encore, d'enseigner au
@@ -328,7 +328,7 @@ science un peu moins cinéraires, c'est au personnel actuel
 de l'enseignement secondaire qu'il faudra les demander.
 Ce n'est point en multipliant les internats, les instituts,
 
-[p. 19] eur les vases clos qu'on les obtiendra jamais:
+[p. 19] les serres et les vases clos qu'on les obtiendra jamais:
 ne c'est en donnant honnêtement les moyens de vivre en
 travaillant à ceux qui se sont mis dans les conditions
 de la vie. Un État qui serait vraiment soucieux de régénérer le travail scientifique n'aurait ni à imaginer ni à
@@ -336,8 +336,7 @@ multiplier des instruments d'État. Il n'aurait qu'à donner
 les moyens de vivre et de travailler au personnel tout
 existant, tout dévoué de notre actuel enseignement
 secondaire. Quand dans les conditions actuelles de leur
-existence on voit ces professeurs abattre un travail +0
-de: scientifique si considérable encore, on admire leur;
+existence on voit ces professeurs abattre un travail scientifique si considérable encore, on admire leur;
 … énergie, on s'étonne, on admire leur puissance, et l'on
 est assuré au moins qu'ils ne font pas de l'histoire pour NU.
 “2! avancer d'autant sur le chemin de la fortune. Il n'y
@@ -372,7 +371,7 @@ peut et ce que l'on ne peut pas, ce que l'on obtient et ce
 que l'on n'obtient pas, ce que l'on n'obtiendra jamais,
 et s'ils ne l'écrivent pour ainsi dire jamais non plus,
 c'est que sous la domination de la science historienne,
-rien ne serait aussi dangereux qu'une insubordipation.
+rien ne serait aussi dangereux qu'une insubordination.
 Une hérésie, on saurait bien l'empêcher de durer.
 Quant à la sociologie, dans l'état actuel de nos connaissances universitaires, un auteur, un professeur qui
 voudrait soulever le joug, secouer seulement la tête,
@@ -460,8 +459,7 @@ cause, aux travaux de la recherche désintéressée. Leur
 expérience a je ne sais quelle bonté calme, elle reçoit,
 elle donne, elle communique je ne sais quel avertissement perpétuel que l'érudition peut nourrir mais qu'elle
 ne remplacera jamais.
-Que telle soit l'organisation ou plutôt le commande-
-È _. ment de l'Etat dans l'enseignement de lhistoire, c'est
+Que telle soit l'organisation ou plutôt le commandement de l'Etat dans l'enseignement de lhistoire, c'est
 d'ailleurs ce que nous aurons à examiner de très près
 
 quand au courant de ces études, et assez près de leur
@@ -518,14 +516,14 @@ ne les distinguait pas à la parole: si c'était parce que
 la mère avait une voix mâle comme son fils, ou le fils
 une voix efféminée comme sa mère, qu'il n'ose pas le
 décider. IL vous révélera que Nembrot était gaucher,
-et Sésostris ambidextre; que c'est une erreur de s'imaginer qu'un Artaxerxe ait été appelé Longuemain,;
+et Sésostris ambidextre; que c'est une erreur de s'imaginer qu'un Artaxerxe ait été appelé Longuemain,
 parce que les bras lui tombaient jusqu'aux genoux, et;
 non à cause qu'il avait une main plus longue que
 l'autre; et il ajoute qu'il y a des auteurs graves qui
 affirment que c'était la droite; qu'il croit néanmoins
 être bien fondé à soutenir que c'est la gauche.
 
-à Hermag'oras n'est point seulement un maniaque, et il
+ » Hermagoras n'est point seulement un maniaque, et il
 n'est point seulement ce qui est beaucoup plus, un
 
 [p. 26] caractère de la Bruyère; cest un don des grands
@@ -555,9 +553,7 @@ savoir s'il est grotesque et s'il fait un caractère, de:
 
 les dynasties impériales allemandes contemporaines, ou
 
-royales françaises. Il s'agira de se demander si Hermagoras connaît et peut connaître les dynasties babylo-
-
-Je miennes, et surtout il s'agira de se demander dans quel
+royales françaises. Il s'agira de se demander si Hermagoras connaît et peut connaître les dynasties babyloniennes, et surtout il s'agira de se demander dans quel
 sens et dans quelle mesure il peut connaître les dynasties
 
 allemandes et françaises. Dans quel sens et dans
@@ -721,7 +717,7 @@ fait ces œuvres essentielles, les pèlerins d'Emmaüs, la
 neuvième, Polyeucte, les Pensées, on reconnaîtra peut-être que c'est en particulier ceci que pour de tels
 hommes et pour de telles œuvres ce point de disloquement cesse de fonctionner, ce point de dislocation que
 nous reconnaissons au contraire comme valable et capital, comme donné, comme irrévocablement acquis pour
-les autres hommes, pour limmense commun des
+les autres hommes, pour l'immense commun des
 hommes et des auteurs, pour la plèbe immense des
 œuvres de talent. Ou plutôt des ouvrages, car il vaut
 mieux réserver le nom d'œuvres aux œuvres du génie.
@@ -886,28 +882,28 @@ que la vie se faisait longue, parce que la mort tardait à
 [p. 38] venir, parce que l'éternité reniée se faisait attendre. Ou
 plutôt témoignage entre deux vies, testament après
 ; l'achèvement, après un premier achèvement, qu'il
-pouvait croire définitif, de la vie sacerdotale et relile commencement de la deuxième carrière, avant
+pouvait croire définitif, de la vie sacerdotale et religieuse, engagement, promesse, témoignage, vœu avant le commencement de la deuxième carrière, avant
 l'inauguration de la carrière scientifique.
 l'ay quafi peur que voftre Alteffe ne penfe que ne?
 parle pas icy ferieufement; mais cela ferait contraire
 au refpect que luy dois, que ne manqueray
 iamais de lui rendre. Et puis dire, auec vérité, que la
-principale règle que toufiours obferuée en mes
+principale règle que tousiours obferuée en mes
 études, celle que croy m'auoir le plus feruy pour
-acquérir quelque connoiffance, « a efté que n'ay iamais
+acquérir quelque connoissance, a efté que n'ay iamais
 employé que fort peu d'heures, par iour, aux penfées
 qui occupent l'imagination, fort peu d'heures, par an,
 à celles qui occupent l'entendement feul, que tay
 donné tout le refte de mon temps au relafche des fens
-au repos de l'efprit; mefme conte, entre les exercices de l'imagination, toutes les conuerfations ferieufes,
+au repos de l'esprit; mefme conte, entre les exercices de l'imagination, toutes les conuerfations serieuses,
 tout ce à quoy il faut auoir de l'attention. C'eft ce
 qui ma fait retirer aux champs; (Adam-Tannery,
 d''Egmond du Hoef) Observandum, non adeo incumbendum esse meditationibus, nec rébus metaphysicis, nec
 
 [p. 39] tant, nam ipse satis alte eas exorsus est. Sed sufficere
-É et sensibilibus, et faciunt eam ineptam illas conside- «
-autem satis est persecutus res metaphysicas Meprra-
-TIONIBUS contra Scepticos, etc., et adstruxit earum
+É et sensibilibus, et faciunt eam ineptam illas considerandas, quod tamen maxime optandum ut homines facerent, quia inde utilitas ad vitam redundaret. Ipse
+autem satis est persecutus res metaphysicas in
+MEDITATIONIBUS contra Scepticos, etc., et adstruxit earum
 certitudinem, sic omnes tentare et aggredi non
 
 ; tome page 165; Correspondance, DXIV, Entretien de
@@ -949,7 +945,7 @@ d'avoir connu le premier livre des Principes, dans lequel
 sont contenues ces [choses] qui tirées des Métaphysiques pour les Physiques etc. sont nécessaires à savoir..
 Telles sont les limites et les conditions imposées par
 un Descartes à l'administration de la métaphysique dans nos administrations générales. Au moins pour le
-temps, l'importance, la relation. Pour l'usage, lutilsation. Mais le souci métaphysique ressort toujours,
+temps, l'importance, la relation. Pour l'usage, l'utilisation. Mais le souci métaphysique ressort toujours,
 déborde des limites, brise les conditions. Il est difficile
 de faire une fois pour toutes, semel, sa part à Finquiétude métaphysique. Descartes lui-même, nous ne
 savons pas si Descartes n'a donné que fort peu
@@ -1007,7 +1003,7 @@ jeune homme.
 
 A première vue l'Avenir de la Science est un livre de
 
-jeune homme, surtout si on le compare aux auires
+jeune homme, surtout si on le compare aux autres
 ouvrages de Renan; une certaine, une singulière abondance, presque une redondance; comme une chaleur,
 
 un enthousiasme; une commotion perpétuelle, un mouvement copieux, généreux, un mouvement de vibration
@@ -1351,9 +1347,7 @@ Ils ont ainsi gardé tout.
 C'est pour cela qu'ils ne pardonnent point à ceux qui;
 . font la deuxième sortie, le deuxième saut. Juste au moment où leur ancienne révolution, devenue bien conserva.
 toire et très comme il faut, commençait à être reçue dans
-le monde. Bien portée. Portée comme une de ces décora-
-
-- miste. Et voilà que ce retardé, par sa nouvelle sortie,
+le monde. Bien portée. Portée comme une de ces décorations révolutionnaires. Légitime enfin. Presque légitimiste. Et voilà que ce retardé, par sa nouvelle sortie,
 par son deuxième saut, jette une fâcheuse suspicion sur
 cette opération première que vous aviez faite en « commun avec lui. Sur cette opération originaire, sur
 
@@ -1450,13 +1444,12 @@ monde moderne autour d'un homme, autour d'une
 parfaits silences qui pour cette sorte sont plus mortels
 que la mort même.
 Et il y a encore l'immense tourbe, la foule [p. 57] innumérable, l'incalculable plèbe de tous ceux qui ne seront
-jamais ni amis ni ennemis, des morts indiflérents. Et il y
+jamais ni amis ni ennemis, des morts indifférents. Et il y
 avait aussi ceux qui étaient ennemis d'avant, d'avance,
 avant tout commencement de vie, avant toute explication, pour ainsi dire par définition et tradition, avant
 toute entrée en matière de jeunesse même.
 Les anciennes censures, l'ostracisme grec, l'exil
-ancien, l'extermination de la cité, la mise au ban, les De
-… lexcommunication, l'index étaient ou comportaient des
+ancien, l'extermination de la cité, la mise au ban, les pénalités médiévales, féodales, royales, ecclésiastiques, l'excommunication, l'index étaient ou comportaient des
 sanctions redoutables. Souvent mortelles. Souvent elles À
 étaient capitales. Elles atteignaient peut-être moins Ne.
 Sûrement leur effet, sinon leur objet, elles atteignaient
@@ -1466,7 +1459,7 @@ boycottage organisé dans le monde moderne par le
 monde moderne contre tout ce qui toucherait à la domination du moderne. C'est une des raisons pour lesquelles
 et cela sans aucun doute, les activités intellectuelles
 sont moins nombreuses dans le monde moderne qu'elles
-ne l'ont jamais été, dans aucun monde, moins considéneuves, moins jaillissantes. Beaucoup moins que dans
+ne l'ont jamais été, dans aucun monde, moins considérables, moins libres surtout, moins fraîches, moins neuves, moins jaillissantes. Beaucoup moins que dans
 aucun monde connu. Il faut aux œuvres, à presque
 toutes les œuvres, et à presque tous les auteurs, sinon À
 un accueil enthousiaste, à défaut même de la simple
@@ -1514,8 +1507,7 @@ le citoyen qui ne veut pas marcher droit.
 D'autres temps nous ont laissé d'autres chefs-d'œuvre;
 
 « des temples, des cathédrales, des statues, des tragédies;
-mais ceci sera proprement, devant l'éternité, le chef- #2
-d'œuvre des temps modernes.
+mais ceci sera proprement, devant l'éternité, le chef-d'œuvre des temps modernes.
 Au moins les anciennes sanctions n'étaient-elles point
 hypocrites. Elles désignaient celui qu'elles voulaient
 frapper.

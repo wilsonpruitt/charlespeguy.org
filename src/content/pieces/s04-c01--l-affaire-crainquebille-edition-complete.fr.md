@@ -19,8 +19,7 @@ cahiers : Et
 é Le Crime de Sylvestre Bonnard.
 L''Etui de nacre.
 Le Jardin d'Épicure.
-Jocaste et le chat maigre. +.
-de Le Livre de mon ami. ‘it
+Jocaste et le chat maigre. Le Livre de mon ami. ‘it
 La Le Puits de Sainte Claire.
 La Rôtisserie de la Reine Pédauque. SUCRE
 La Vie littéraire, quatre volumes.
@@ -29,8 +28,7 @@ III. L'Anneau d'Améthyste.
 LEA Te : PUS ;
 « de RTE CAT +.
 Le Si Pierre Nozière, un volume à trois francs cinqua si A
-Poésies. — Les Poèmes dorés. Les Noces cos
-2 thiennes, un volume à six francs, dans la colle: SEE
+Poésies. — Les Poèmes dorés. Les Noces Corinthiennes, un volume à six francs, dans la colle: SEE
 tion des auteurs contemporains. 10 ne
 
 54 5 Les cahiers ont publié du même auteur: à à
@@ -38,8 +36,7 @@ Dans le troisième cahier de la première série, daté du
 5 février 1900, aujourd'hui épuisé, n'existe plus que,
 dans les collections complètes, d'après les journaux du
 jeudi 23 novembre 1899, le discours prononcé par;
-Anatole France à l'inauguration de VÉmancipation,
-2% université populaire du quinzième arrondissement.
+Anatole France à l'inauguration de l'Émancipation, université populaire du quinzième arrondissement.
 Nous avons reproduit ce discours, la liberté par l'étude,
 dans le quinzième cahier de la troisième série, Anatole
 France, Cahiers de la Quinzaine;
@@ -54,7 +51,7 @@ troisième cahier de la première série ce titre général:
 Pour et contre le Socialisme. Nous ne les avons pas
 reproduits dans le quinzième cahier de la troisième
 série. Les deux premiers de ces articles ont passé dans
-Monsieur Bergeret à Paris, quatrième volume de l'Hisde toire contemporaine, un volume à trois francs cinquante:
+Monsieur Bergeret à Paris, quatrième volume de l'Histoire contemporaine, un volume à trois francs cinquante:
 Dans le septième cahier de la deuxième série, aujour-
 Le. d'hui épuisé, n'existe plus que dans les collections complètes, d'après la Petite République datée du mardi
 16 31 juillet 1900, le discours prononcé l'avant-veille à la
@@ -115,7 +112,7 @@ l'affaire Crainqguebille
 
 8, rue de la Sorbonne, au rez-de-chaussée
 
-o Avant que l'on commence à relire l'histoire de Craince quebille, Anatole France me pardonnera d'y épingler
+o Avant que l'on commence à relire l'histoire de Crainquebille, Anatole France me pardonnera d'y épingler
 une citation, parce que cette citation jette une lumière
 sur les débats engagés pour et contre la liberté de
 l'enseignement: LUE
@@ -669,7 +666,7 @@ la fois? Il tient pour irréfutable le témoignage d'un
 gardien de la paix, abstraction faite de son humanité et conçu métaphysiquement en tant qu'un
 numéro matricule et selon les catégories de la
 police idéale. Non pas que Matra (Bastien), né à
-… Cinto-Monte (Corse), lui paraisse incapable d'erreur.
+Cinto-Monte (Corse), lui paraisse incapable d'erreur.
 
 [p. 40] Il n'a jamais pensé que Bastien Matra fût doué d'un
 grand esprit d'observation, ni qu'il appliquât à
@@ -796,7 +793,7 @@ sa pensée, un auguste mystère, un de ces articles
 
 [p. 46] de foi auxquels les croyants adhèrent sans les comprendre, une révélation obscure, éclatante, adorable et terrible.
 Ce pauvre vieil homme se reconnaissait coupable:
-d'avoir mystiquement offensé l'agent 64, commele
+d'avoir mystiquement offensé l'agent 64, comme le
 petit garçon qui va au catéchisme se reconnaît coupable du péché d'Ëve. II lui était enseigné, par son
 arrêt, qu'il avait crié: « Mort aux vaches! » C'était
 donc qu'il avait crié « Mort aux vaches! » d'une
@@ -1033,7 +1030,7 @@ humain, qui, durant un demi-siècle, porta, sur son
 
 [p. 57] étal roulant, aux citadins brûlés de veilles et de
 soucis, la fraîche moisson des jardins potagers. Et
-secouant la tête il soupira: 1} NE
+secouant la tête il soupira:
 — Non! j'ai plus le courage que j'avais. Je suis
 fini. Tant va la cruche à l'eau qu'à la fin elle se
 casse. Et puis, depuis mon affaire en justice, je
@@ -1041,8 +1038,7 @@ n'ai plus le même caractère. Je suis plus le même
 homme, quoi!
 ‘MER Enfin il était démoralisé. Un homme dans cet
 état-là, autant dire que c'est un homme par terre
-et incapable de se relever. Tous les gens qui pas- NOR
-- sent lui pilent dessus.
+et incapable de se relever. Tous les gens qui passent lui pilent dessus.
 
 [p. 59] Satan, de
 
@@ -1157,7 +1153,7 @@ s'enfonça sous la pluie dans l'ombre.
 
 [p. 63] TABLE
 
-CxaPrTRE IL. L'aventure de Crainquebille Chapitre III. Crainquebille devant la justice Chapitre IV. Apologie pour M. le Président Bourriche.
+Chapitre II. L'aventure de Crainquebille Chapitre III. Crainquebille devant la justice Chapitre IV. Apologie pour M. le Président Bourriche.
 
 CHAPITRE VI. Crainquebille devant l'opinion.....
 
@@ -1209,7 +1205,7 @@ prix de 7 francs
 170 [p. 68] exemplaires, sur vélin à la cuve des papeteries du
 
 de Nicole Langelier;
-Gravées par Derocne, les deux FROMENT, ERNEST;
+Gravées par Deloche, les deux FROMENT, ERNEST;
 Grand et petit quarto, tirage à la presse à bras,
 Un exemplaire — numéro 1 — sur peau de vélin, contenant
 tous les dessins originaux, avec une double suite d'épreuves d'artiste signées, sur japon ancien et sur chine,
@@ -1317,13 +1313,12 @@ de l'Académie française
 de l'Académie française
 sur bois par Florian
 
-98 [p. 72] illustrations de BELLERY-DESFONTAINES, gravées:
-è par Froment
+98 [p. 72] illustrations de BELLERY-DESFONTAINES, gravées par Froment
 38 compositions dessinées et gravées
 par FRÉDÉRIC FLORIAN
 31 compositions de SxEINLEN, gravées
 par les deux Froment
-gravécs par Émile Froment
+gravées par Émile Froment
 
 3 rez-de-chaussée, Paris.
 
@@ -1367,8 +1362,7 @@ novembre; :
 préface, République et Socialisme; le mouvement rural;
 ébauches ;
 
-revision nécessaire; évolu--
-knecht et la tactique;
+revision nécessaire; évolution révolutionnaire: majorités révolutionnaires; Liebknecht et la tactique;
 socialisme et les privilégiés; les raisons de majorité ;
 grève générale et révolution; le
 but; le socialisme et la vie; de la propriété individuelle
@@ -1439,8 +1433,7 @@ cahier de 72 pages, un franc
 JÉRÔME ET Jean Tharaud. — Dingley, l'illustre écrivain, treizième cahier de la troisième série, un
 cahier de 88 pages, un franc
 Quatorzième cahier. — Georges Sorel, Socialismes ;
-nationaux; Félicien Challaye, la Russie vue de Vladi
-vostock, journal d'un expulsé, un cahier de 72 pages,
+nationaux; Félicien Challaye, la Russie vue de Vladivostock, journal d'un expulsé, un cahier de 72 pages,
 à un franc
 la liberté par l'étude; la loi est morte, mais le juge est
 vivant; vol domestique; les juges intègres; discours

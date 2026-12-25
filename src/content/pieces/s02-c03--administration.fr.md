@@ -241,7 +241,7 @@ partout, sur tous les faibles par tous les forts, sur les
 simples par les habiles, sur les ignorants par les savants,
 sur les enfants, sur les soldats, sur les ouvriers, sur les
 
-électeurs, sur le peuple des animaux au langage inarticulé, sur le peuple des hommes. On leur mentaiït pour
+électeurs, sur le peuple des animaux au langage inarticulé, sur le peuple des hommes. On leur mentait pour
 leur bien. C'est la méthode pratiquée sur la plupart
 des âmes adolescentes par la plupart des âmes adultes.
 Cette méthode a tout pour elle. Idoine à la paresse et
@@ -313,8 +313,8 @@ les dix ans, intérêts composés. A cet égard j'étais comptable. Au bout des 
 des souscriptions mensuelles continuerait inépuisable.
 Et quand le public aurait en mains pour la première
 fois de sa vie un journal honnête, un journal bien fait,
-il nous ferait un accueil tel que le journal serait indéra-
-J'adminisirais la comptabilité. Je fabriquai des registres, simples cahiers scolaires. Je tins une comptabilité
+il nous ferait un accueil tel que le journal serait indéracinable.
+J'administrais la comptabilité. Je fabriquai des registres, simples cahiers scolaires. Je tins une comptabilité
 mystérieuse. A la fois scrupuleuse et mystérieuse. Les
 mouvements des fonds étaient marqués par la valeur,
 par la date, et par les seules initiales. Au cas où la
@@ -720,7 +720,7 @@ adresses, nous allons envoyer gratuitement plusieurs numéros, et ils verront al
 s'abonner. —
 Et tu penses, Charles Gé, que ceux qui recevront plusieurs
 Moi, je crois qu'ils liront ce que tu leur enverras, mais
-qu'après ils ne s'ahbonneront pas. Je suis très sceptique.
+qu'après ils ne s'abonneront pas. Je suis très sceptique.
 — Moi je crois que si nous pouvons leur envoyer assez
 de numéros pour qu'ils nous connaissent, tous ceux qui
 peuvent dépenser quelques sous s'abonneront. Ce que je
@@ -773,12 +773,12 @@ en première page une assez longue dépêche relatant les
 incidents d'audience du procès, les noms des citoyens
 poursuivis et leurs condamnations.
 
-Yérifiez l'exactitude de cette rectification. Rien de plus
+Vérifiez l'exactitude de cette rectification. Rien de plus
 facile. La collection du journal est à votre disposition.
 Opérez vous-même, cette fois. Il n'est jamais trop tard pour
 revenir à la recherche scientifique de la vérité, quand on
 sest abandonné aux entraînements de la polémique
-nationaliste qui consiste à mettre des poux dans latête
+nationaliste qui consiste à mettre des poux dans la tête
 d'autrui pour être sûr d'en trouver.
 
 Vous seriez bien aimable de publier cette lettre et de
@@ -953,7 +953,7 @@ bons citoyens. Le crime du François est beaucoup plus
 un crime militaire que le crime de Chalon. Mais tous
 les deux sont avant tout des crimes bourgeois si l'on
 veut les qualifier en général, et si l'on veut spécifier
-des crimes patronaux, en un sens des crimes g'ouvernementaux, ou des crimes cléricaux non moins que militaires. Et la condamnation des grévistes fut un crime
+des crimes patronaux, en un sens des crimes gouvernementaux, ou des crimes cléricaux non moins que militaires. Et la condamnation des grévistes fut un crime
 Judiciaire, un crime de la justice civile. Et l'acquittement des gendarmes fut un crime à la fois judiciaire et
 militaire, un crime de la justice militaire. A chacun le
 sien. Donner à toute l'affaire de Chalon, comme titre

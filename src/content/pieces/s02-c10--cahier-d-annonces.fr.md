@@ -146,10 +146,10 @@ Camarades, faisant abstraction pour un moment de
 nos opinions politiques, unissons-nous pour exprimer
 aux Etudiants Russes notre unanime sentiment de
 fraternité.
-MEETINCSALLE D'ARRAS, 3, rue d'Arras, le mercredi 27 mars
+MEETING SALLE D'ARRAS, 3, rue d'Arras, le mercredi 27 mars
 à huit heures et demie du soir
 VOTE D'UNE ADRESSE AUX CAMARADES RUSSES LA CARTE d'Étudiant sera rigoureusement exigée Il sera perçu 0 franc 25 pour les frais
-Hesse (Lettres), Dantez Le Hire (Docteur en droit),
+Hesse (Lettres), Daniel Le Hire (Docteur en droit),
 philosophie), CHarLes PÉGuy (Lettres), DE LA PORTE
 (Agrégé de philosophie), Wersxopr (Lettres).
 
@@ -265,8 +265,7 @@ Les étudiants de l'Université de Kiev ayant manifesté.
 contre un professeur qu'ils accusaient d'ignorance,
 le général gouverneur de la ville intervint pour révoquer
 ce professeur. Les étudiants, estimant qu'une question
-universitaire devait être réglée par l'autorité universi-
-täire, ne trouvèrent pas qu'une telle mesure füt de nature
+universitaire devait être réglée par l'autorité universitaire, ne trouvèrent pas qu'une telle mesure fût de nature
 à leur donner satisfaction.: 3 À
 Sur ces entrefaites, un incident d'un autre ordre vint
 augmenter le mécontentement; un étudiant, en compagnie d'une fille, et plus ou moins ivre, avait échangé des
@@ -606,11 +605,10 @@ Marie WATSON, PIERRE WEINBERG, exprofesseur à l'Université de Pétersbourg;
 [p. 24] dixième cahier de la deuxième série
 l'Université de Pétersbourg; Gorky (ALExXIS
 directeur de la revue la Vie;
-à l'Université de Pétersbourg; VLaprmim
-Lessevrrcn, professeur de philosophie
+à l'Université de Pétersbourg; Vladimir
+Lessevitch, professeur de philosophie
 à l'Université de Pétersbourg; MARIE LETKOv,
-femme de lettres; D. Manixe-Sipirrak,
-MixnaiLovsky, directeur de la revue
+femme de lettres; D. Manine-Sibiriak, Paul Mokievsky, A. Mertvago, Nicolas Mikhailovsky, directeur de la revue
 la Richesse de la Russie ;
 Pétersbourg; P. LesHAFT, professeur d'anatomie à l'Université de Pétersbourg.
 
@@ -643,7 +641,7 @@ la souveraineté nationale, c'est la république. Ces deux
 conséquences ne furent pas tirées tout de suite. Au lieu
 de la démocratie, les hommes de 1789 établirent un régime censitaire, bourgeois. Au lieu de la république, ils
 organisèrent une monarchie limitée. C'est seulement le
-roaoûtr792 que les Français se formèrent en démocratie
+10 août 1792 que les Français se formèrent en démocratie
 par l'institution du suffrage universel. C'est seulement
 le 22 septembre 1792 qu'après avoir aboli la monarchie
 ils se formèrent en république. On peut dire que la
@@ -787,7 +785,7 @@ dixième cahier de la deuxième série de
 [p. 32] Une bibliothèque monumentaire de l'affaire Dreyfus
 est ainsi constituée:
 Le Procès Zola devant la Cour d'assises de la Seine et
-la Cour de cassation (7 février-23 février; 31 marsavril 1898). Compte rendu sténographique extenso
+la Cour de cassation (7 février-23 février; 31 mars-2 avril 1898). Compte rendu sténographique extenso
 et documents annexes. Deux volumes 10 francs
 l''Affaire Dreyfus. — La revision du procès à la Cour
 de cassation (27, 28 et 29 octobre 1898). Compte rendu
@@ -959,8 +957,8 @@ adresses passent dans tout le village. Que s'il y a
 vous écris, c'est que je ne suis pas riche et cependant je voudrais
 en lire pour savoir ce qui se es dans notre pays et ailleurs,
 
-surtout pes notre République. Voilà donc: je vous prie que vous
-ayez la bonté de m'envoyer un de vos Fes Four De Je vous dirai sioge
+surtout pour notre République. Voilà donc: je vous prie que vous
+ayez la bonté de m'envoyer un de vos journaux. Je vous dirai que
 je suis un ouvrier journalier, et cependant j'aimerais à lire, — Pas
 autre chose à vous dire pour le moment,
 … « Agréez donc mes salutations.
@@ -1154,8 +1152,8 @@ membres Bienfaiteurs et de membres actifs ou Visiteurs.
 Les Visiteurs voient à domicile les familles qui sont
 adoptées après enquête, ils apportent à chacune d'elles
 l'appui moral ou matériel reconnu le plus efficace, sans
-se cantonner dans un mode unique d'assistance: pladixième cahier de la deuxième série
-[p. 46] cement, avances d'argent, dons de vêtements, recommandations aux œuvres spéciales et aux diverses administrations, etc.
+se cantonner dans un mode unique d'assistance: [p. 46] pla-
+cement, avances d'argent, dons de vêtements, recommandations aux œuvres spéciales et aux diverses administrations, etc.
 
 Le secours pécuniaire est donné en principe sous la
 forme d'un prêt gratuit, aussi élevé que possible,
@@ -1273,8 +1271,7 @@ ARTICLE 17. — Le Président fera connaître à l'autorité compétente tous le
 du bureau et chaque année il lui adressera un compte rendu
 sur la situation morale et financière de la Société.
 
-[p. 50] -
-Anricie 18. — Nul ne peut assister aux réunions s'il n'a
+[p. 50] Article 18. — Nul ne peut assister aux réunions s'il n'a
 été reçu membre actif dans la forme prévue par les statuts.
 ARTICLE 19. — La Société devra se pourvoir d'une autorisation spéciale pour chaque fête organisée par ses soins, à
 laquelle seraient admises d'autres personnes que les sociétaires. Article 20. — En cas de modifications aux statuts,
@@ -1468,37 +1465,37 @@ Articles de théorie ou de tactique
 ADLER: Théorie et tactique d'après Bernstein. — BELFORT
 À Bax: Bernstein et la théorie socialiste de l'histoire. —
 
-Berxsren: Des forces de la Démocratie industrielle. —
+Bernstein: Des forces de la Démocratie industrielle. —
 Démocratie industrielle et démocratie politique. — Démocratie et socialisme. — Edouard Berth: A propos de la
-lutte de classe. — Pauz DramaAs: Le cas Millerand, —
-Excecs: Lettres inédites sur la politique socialiste. —
+lutte de classe. — Paul Dramas: Le cas Millerand, —
+Engels: Lettres inédites sur la politique socialiste. —
 A. GRAZrADEI: La théorie du profit (réponse à Jaurès). —
 
-J. Gozpsreix: La question de la dépopulation en France.
+J. Goldstein: La question de la dépopulation en France.
 — JEAN Jaurès: Bernstein et l'évolution de la méthode
-socialiste. — La leçon des fêtes de Bruxelles. — Karr
-Kaursky: Démocratie et lutte de classe. — Jaurès et Millerand. — Le cas Millerand et le socialisme français.
+socialiste. — La leçon des fêtes de Bruxelles. — Karl
+Kautsky: Démocratie et lutte de classe. — Jaurès et Millerand. — Le cas Millerand et le socialisme français.
 ANTonIo LABRIOLA : À propos du livre de Bernstein. —
 Hubert Lagardelle: Le socialisme et l'affaire Dreyfus. —
 A propos des Universités populaires. — Le parti socialiste
-et la crise. — Rosa LuxemBurG: Le cas Millerand, — Karz
-Marx: La Commune. —Marcez Mauss: L'action socialiste.
-— Louis Réveunx: La liberté de l'enseignement. — Emile Vandervelde: La décadence de la propriété personnelle.
+et la crise. — Rosa LuxemBurG: Le cas Millerand, — Karl
+Marx: La Commune. — Marcel Mauss: L'action socialiste.
+— Louis Révelin: La liberté de l'enseignement. — Emile Vandervelde: La décadence de la propriété personnelle.
 Histoire et organisation des partis socialistes
 Enquête sur l'organisation intérieure des partis socialistes
-Braux. — Le parti socialiste allemand.
+unifiés: Braun. — Le parti socialiste allemand.
 BissozATI. — Le parti socialiste italien. Iglesias. — Le parti socialiste espagnol.
 à VANDERVELDE. — Le parti socialiste belge.
 Troelstra. — Le parti socialiste hollandais.
 ApLEr. — La Démocratie socialiste en Autriche.
 Ellenbogen.— Le parti socialiste autrichien.
-BorGB3ERG. — Le parti socialiste danois.
+Borgbjerg. — Le parti socialiste danois.
 
 A. [p. 60] Braun: Le prétendu « Caporalisme » des socialistes
-allemands. — PAuz FAucoxxer: Les débats sur la tactique
-au congrès de Hanovre. pe:
+allemands. — Paul Fauconnet: Les débats sur la tactique
+au congrès de Hanovre. Ch.
 
-CorneLissex: Le socialisme en Hollande (réponse à Vliegen).…
+Cornelissen: Le socialisme en Hollande (réponse à Vliegen).…
 
 L'Angleterre et le socialisme.
 
@@ -1506,11 +1503,11 @@ L'unité du parti ouvrier anglais. — QueLcu: L'organisation
 unitaire du socialisme anglais. — A propos de l'unité du
 parti ouvrier anglais.
 
-RENÉ Aror: Le socialisme aux Antilles.
+René Arot: Le socialisme aux Antilles.
 
-GEORGES FauQuET: L'organisation du parti socialiste et les
-syndicats. — JEAN JAURÈS: L'unité socialiste. — PniLIPPE
-Lanprtœu: Les fédérations départementales. — W. Lies
+Georges Fauquet: L'organisation du parti socialiste et les
+syndicats. — JEAN JAURÈS: L'unité socialiste. — Philippe
+Landrieu: Les fédérations départementales. — W. Lies
 KNECHT: Soyons unis. — HUBERT LAGARDELLE: Pour l'unité
 socialiste. — Le congrès national du socialisme français. —
 L'œuvre du congrès. — Le congrès socialiste international.
@@ -1518,62 +1515,62 @@ L'œuvre du congrès. — Le congrès socialiste international.
 — Vers l'unité. — La leçon de la conférence Guesde-Jaurès.
 congrès de l'unité socialiste. — Le second congrès du parti
 socialiste français. — Marcel Mauss: L'union et la question
-ministérielle. — Ponarp: Réflexions d'un militant ouvrier
+ministérielle. — Ponard: Réflexions d'un militant ouvrier
 avant le congrès national de 1900. — Révelin: Le congrès
 général du parti socialiste. — L'œuvre du congrès national.
 La Politique à l'Étranger
 Louis BERTRAND: La Banque nationale en Belgique. —
-P. La CnEsnais: Remarques arithmétiques sur les élections
-belges. — AuGusTE DEWINNE: Le nouveau régime électoral
+P. La Chesnais: Remarques arithmétiques sur les élections
+belges. — Auguste Dewinne: Le nouveau régime électoral
 belge. — Les alliances électorales et le parti ouvrier belge.
 — Le résultat des élections en Belgique. — ELLENBOGEN
-L'antisémitisme à Vienne. — Orro Pour: L'antisémitisme
-et les élections municipales à Vienne. — Errore CIcco®rt
-L'unité italienne. — G. PixARD1: Les élections italiennes: —
-Jean Deck: La situation en Finlande. — Issayey « Les
+L'antisémitisme à Vienne. — Otto Pohl: L'antisémitisme
+et les élections municipales à Vienne. — Ettore Ciccotti:
+L'unité italienne. — G. Pinardi: Les élections italiennes: —
+Jean Deck: La situation en Finlande. — Issayev: Les
 finances russes. — Pablo Iglesias: Les élections législatives
-en Espagne. — Marcez Mauss: La guerre du Transvaal.
+en Espagne. — Marcel Mauss: La guerre du Transvaal.
 
-[p. 61] — FRANCIS DE PRESSENSÉ : L'Angleterre et le Transvaal. -
+[p. 61] — FRANCIS DE PRESSENSÉ : L'Angleterre et le Transvaal. —
 
-Supexum: La justice de classe en Allemagne. — PoPoviTcx
+SUDEKUM: La justice de classe en Allemagne. — PoPoviTcx
 Situation économique de la Serbie. — Rivière: Les Trusts
 en Amérique.
 Législation ouvrière
 
 Max ALBERT: L'Inspection du travail en France.
 BRAUN : L'état et l'évolution de la législation —
-ouvrière en Allemagne. — E. Briar: Congrès de la
-Prud'homie, — Pau DramaAs: La loi du 9 avril 1898, sur
+ouvrière en Allemagne. — E. BRIAT: Congrès de la
+Prud'homie, — PAUL DRAMAS: La loi du 9 avril 1898, sur
 les accidents du travail. — FAUQUET: La réduction de la
 journée de travail. — Le congrès international pour la
-protection légale des travailleurs. — HiLFERDING: L'Inspection du travail en Autriche. — HuBERT LAGARDELLE: La
+protection légale des travailleurs. — HILFERDING: L'Inspection du travail en Autriche. — HuBERT LAGARDELLE: La
 nouvelle loi sur la durée du travail. — ANATOLE DE MONZIE
 Le droit ouvrier.— Les conseils de l'Industrie et du Travail
 en Belgique. — Les conseils du travail en France. — MARIUS
-Mourter: La réforme de la loi sur les syndicats: le projet
+MOUTET: La réforme de la loi sur les syndicats: le projet
 Waldeck-Rousseau-Millerand.— Rivière: La législation du
 travail en Australie. — L'industrie à domicile.
 
 Mouvement syndical. — Grèves, etc.
 
-Danemark. — La fin du lockout danois. — Brrar: La
+Danemark. — La fin du lockout danois. — BRIAT: La
 bourse du travail de Paris. — Le syndicat des ouvriers en
 instruments de précision. — Adolf Braun: Les syndicats
 allemands. — Coupar: L'union des ouvriers mécaniciens
 
-de la Seine. — Victor Dalle: Les employées et leur congrès. — Dewinxe: La question syndicale en Belgique. —
-Euro: Grève générale des mineurs belges. — Pau
-Fauconxer: Les secrétariats ouvriers en Allemagne. —
-Georges Fauquet: L'interpellation sur le chômage et la fédération des Bourses de Travail. — GuérARD: La Confédération du Travail. — À. Hameznx: La fédération française
+de la Seine. — Victor Dalle: Les employées et leur congrès. — DEWINNE: La question syndicale en Belgique. —
+Euro: Grève générale des mineurs belges. — PAUL
+FAUCONNET: Les secrétariats ouvriers en Allemagne. —
+Georges Fauquet: L'interpellation sur le chômage et la fédération des Bourses de Travail. — GuérARD: La Confédération du Travail. — A. HAMELIN: La fédération française
 des travailleurs du livre. — H. Hanriot: Les employés de
 magasin au Havre. — Le mouvement ouvrier au Havre. —
-HixrerpiNG: La grève générale des mineurs autrichiens.
+HILFERDING: La grève générale des mineurs autrichiens.
 dixième cahier de la deuxième série
 [p. 62] Laporte: Les travailleurs de la voie ferrée. — Deux
 congrès des travailleurs de chemin de fer. — Jean Longuet:
-Le congrès international des mineurs. — Norrt: Organisation des ouvriers et employés de chemins de fer en Italie.
-— A. Ocrors: Les Dockers belges. — Le premier congrès
+Le congrès international des mineurs. — Nofri: Organisation des ouvriers et employés de chemins de fer en Italie.
+— A. Octors: Les Dockers belges. — Le premier congrès
 fédéral des Bourses du Travail. — La fédération des Bourses
 du Travail et ses congrès. — Révelin: La grève de Calais.
 — Rivière: La crise de l'industrie textile. — MAXENCE
@@ -1582,60 +1579,59 @@ HAERT: La fédération des ouvriers gantiers et ses congrès.
 
 Mouvement coopératif
 
-Émize Aumerr: La verrerie ouvrière d'Albi. — ANSRELE
+Émile Alibert: La verrerie ouvrière d'Albi. — ANSRELE
 La coopération et le socialisme. — Bocx: La coopérative
-« l''Abeïlle suresnoiïise ». — DEewinne: La coopération en
+« l'Abeille suresnoise ». — Dewinne: La coopération en
 Belgique. — Xavier Guillemin: L'Avenir de Plaisance.
 Une association coopérative en —
-rique. — Marcez Mauss: Le congrès des coopératives socialistes. — Samson: La coopérative « l'Union de Lille ».
+rique. — Marcel Mauss: Le congrès des coopératives socialistes. — Samson: La coopérative « l'Union de Lille ».
 Socialisme et militarisme
-Bedel: Le militarisme et le socialisme. — Paul Brousse: Le désarmement. — Engels: La puissance militaire de la Russie. — Paul Fauconnet: La réforme militaire. — GaAsTON VANDERMEEREN: La propagande antimilitariste en Belgique.
+Bedel: Le militarisme et le socialisme. — Paul Brousse: Le désarmement. — Engels: La puissance militaire de la Russie. — Paul Fauconnet: La réforme militaire. — Gaston Vandermeeren: La propagande antimilitariste en Belgique.
 BRuNELLIÈRE: L'agriculture dans l'ouest de la France.
 Critique du programme agraire du —
 Hubert Lagardelle: Le programme agraire du P.O:F:
 jugé par le P. O.F. lui-même. — VANDERVELDE: Influence
 des villes sur les campagnes: le Limbourg et Anvers, la
-province de Liège. — Les villes tentaculaires. — Le recensement agricole en Belgique. — VLmGEn: La question
+province de Liège. — Les villes tentaculaires. — Le recensement agricole en Belgique. — Vliegen: La question
 agraire en Hollande.
 
 [p. 63] Socialisme municipal
 
-CraBrouIzLAUD: L'œuvre de la municipalité socialiste de
-Roubaix. — Maurice CHARNAY: L'action socialiste au conseil municipal de Paris. — Le gaz à Paris. — GHESQUIÈRE
+Chabrouillaud: L'œuvre de la municipalité socialiste de
+Roubaix. — Maurice Charnay: L'action socialiste au conseil municipal de Paris. — Le gaz à Paris. — Ghesquière:
 La municipalité de Lille. — HuBerT LAGARDELLE: Les élections municipales et le parti socialiste. — MARPAUx
 L'œuvre de la municipalité socialiste de Dijon. — SINGER
 L'action socialiste au conseil municipal de Berlin. — EMILE
 VINcr: Le socialisme municipal en Belgique.
 Hygiène sociale
 Docteur V. AuGAGneuR: Les vraies causes et les vrais
-remèdes de l'alcoolisme. — L. GraAux: Les habitations
-ouvrières. — Maurice LAUZzEL: L'alcoolisme. — André Spire: Le budget d'un alcoolique. — Docteur VERHAEGHE
+remèdes de l'alcoolisme. — L. Graux: Les habitations
+ouvrières. — Maurice LAUZzEL: L'alcoolisme. — André Spire: Le budget d'un alcoolique. — Docteur Verhaeghe:
 Le parti socialiste et la lutte contre l'alcool. — La lutte
 contre l'alcool.
 Revue critique
-E. Berth: Le socialisme et M. Faguet. — MARCEL LANDRIEU: La concentration des forces ouvrières dans l'Amérique du Nord.— A. Lévy: Réponse de Kautsky à Bernstein.
+E. Berth: Le socialisme et M. Faguet. — Marcel Landrieu: La concentration des forces ouvrières dans l'Amérique du Nord.— A. Lévy: Réponse de Kautsky à Bernstein.
 Les industries monopolisées aux États-Unis. — La Prévoyance sociale en Italie. — La participation aux bénéfices.
 Arts et littérature
 Henry BAUER: Critique littéraire. — Bourgin: L'Anneau
 d'améthyste, d'Anatole France. — DE BrouckèrE: Le socialisme et les intellectuels. — Emile Buré: Chroniques dramatiques: En Paix. — Le Ressort. — La Robe rouge. — La
-Poigne. — Desnars: Art et socialisme. — Les Façades, —
-Corot et les impressionnistes. — J. Dazou: L'art à l'Exposition. — ANATOLE FRANCE: Science et prolétariat. — A.- Ferdinand Hérold: Henry Becque. — Le fruit d'immortalité (nouvelle). — JEAN Jaurès: L'art et le socialisme. —
+Poigne. — Deshairs: Art et socialisme. — Les Façades, —
+Corot et les impressionnistes. — J. Dalou: L'art à l'Exposition. — ANATOLE FRANCE: Science et prolétariat. — A.- Ferdinand Hérold: Henry Becque. — Le fruit d'immortalité (nouvelle). — JEAN Jaurès: L'art et le socialisme. —
 
-[p. 64] Manrivs-Ary LeBLoxp: Résurrection, de Tolstoi. — La charpente, de J.-H. Rosny. — Maurice MAGRE: L'adieu du wer- À
-rier (vers). — Le mineur (vers). — Octave MIRBEA&: Scrupule (nouvelle). — William Morris: Une leçon de roi
+[p. 64] Marius-Ary Leblond: Résurrection, de Tolstoi. — La charpente, de J.-H. Rosny. — Maurice MAGRE: L'adieu du verrier (vers). — Le mineur (vers). — Octave MIRBEA&: Scrupule (nouvelle). — William Morris: Une leçon de roi
 (nouvelle). — Charles Péguy: Les récentes œuvres de Zola.
 GxAUD: De la constitution d'un théâtre populaire. — Hymne
 au jour (vers).
 Informations — Variétés, etc.
 
-Mar BoxnevraL: Le congrès de la condition des droits
-de la femme. — Cu. Boorx: Les clubs ouvriers à Londres.
+Marie Bonnevial: Le congrès de la condition des droits
+de la femme. — Ch. Booth: Les clubs ouvriers à Londres.
 — Joseph Boucher: Le congrès des étudiants et anciens
-étudiants socialistes. — Vicror CHARBONNEL: Les jeunes
+étudiants socialistes. — Victor Charbonnel: Les jeunes
 catholiques et l'action sociale. — HuBERT LAGARDELLE: A
 la mémoire de Liebknecht. — Bernard Monod: Les réfugiés
 politiques en Angleterre. — SoreL: L'économie politique
-à l'Exposition. — SORGUE: Aline Valette. — EmIxE VaxDERVELDE: La nouvelle maison du peuple de Bruxelles.
+à l'Exposition. — SORGUE: Aline Valette. — Émile Vandervelde: La nouvelle maison du peuple de Bruxelles.
 
 « Nous répétons pour nos nouveaux abonnés ce que
 nous avons déclaré dès le commencement: que nous.
@@ -1683,7 +1679,7 @@ Revue d'Art dramatique a beaucoup à faire. Le retentissement d'une pauvreté mi
 voir que le public des représentations théâtrales est au
 moins aussi abruti que les autres publics bourgeois.
 [p. 67] Un camarade nous communique cette annonce
-Libraires de l'Institut Pasieur de Paris, de l'Institut Pasteur de Lille,
+Libraires de l'Institut Pasteur de Paris, de l'Institut Pasteur de Lille,
 de l'École Normale supérieure, du Ministère du Commerce,
 du Laboratoire d'Évolution des Êtres organisés, des Laboratoires de Botanique
 et de Chimie physique (Sorbonne),
@@ -1754,9 +1750,8 @@ par les actionnaires de la Société nouvelle.
 
 connET, agrégé de l'Université; LucIEN HERR, agrégé
 de l'Université; HuBerr LAGARDELLE, directeur dus
-LonquEr; Marcez Mauss, agrégé de l''Univer sité;
-Encarp MicnAu agrégé de l'Université; EUGÈNE
-Penir, docteur en droit; ABEL REY, agrégé de niversité; FRANÇOIS Smmranp, agrégé de l'Université.
+LonquEr; Marcez Mauss, agrégé de l'Université; EDGARD MILHAUD, agrégé de l'Université; EUGÈNE
+PETIT, docteur en droit; ABEL REY, agrégé de l'Université; FRANÇOIS SIMIAND, agrégé de l'Université.
 Les cours de l'École socialiste s'adressent à tous ce
 qui veulent entreprendre ou poursuivre leur éducation
 Ils ne sont pas faits pour satisfaire des curiosités )
@@ -1764,15 +1759,15 @@ vaines ou pour entretenir de vagues sympathies; is)
 veulent préparer à une action socialiste effective et
 j réfléchie.
 'j L'enseignement aura un caractère scientifique. #4
-Le programme de la première année comporte natre
+Le programme de la première année comporte quatre
 séries de leçons ayant pour objet: “URSS
 1° L'Histoire des doctrines socialistes;
 L'Organisation des partis socialistes français et
 étrangers
-L'Organisation économique (coopératives, SYndEN
+L'Organisation économique (coopératives, syndi
 cats, socialisme communal) ;
 La Législation sociale.
-Le Le programme sera, d'année en année, A bte
+Le Le programme sera, d'année en année, élargi et
 complété.
 
 [p. 71] Le Lundi à 9 heures du soir
@@ -1787,7 +1782,7 @@ SYNDICATS
 
 5° 18 mars I. Les formes d'organisation économique
 et le syndicat professionnel.
-6° 25 mars IL. Structure syndicale et fonction syn-
+6° 25 mars IL. Structure syndicale et fonction syndicale.
 
 7° 15 avril III. Les buts syndicaux.
 822 avril IV. Les méthodes syndicales.

@@ -35,7 +35,7 @@ dans l'ordre; il suffit de le lire pour trouver, à leur
 place, les références demandées.
 
 Ce catalogue, grand jésus, forme un cahier
-très épais de XI1+-G08 pages très denses, marqué cinq
+très épais de XII+408 pages très denses, marqué cinq
 francs; ce cahier comptait comme premier cahier de la
 sixième série et nos abonnés l'ont reçu à sa date, le
 2 octobre 1904, comme premier cahier de la sixième
@@ -97,7 +97,7 @@ où le débat sort des généralités préliminaires pour
 entrer dans le détail de l'application.
 
 Ce que l'on trouvera dans ce cahier, ce n'est pas seulement un exposé du jeu de certaines combinaisons juridiques; l'appareil juridique, sous les mêmes apparences,
-peut revétir deux ordres de réalités différents, et méme
+peut revêtir deux ordres de réalités différents, et méme
 
 contraires; il peut répondre à deux ordres de préoccupations opposés; il peut servir à remplacer, pour ainsi
 dire, le droit et le fait; il peut essayer, vainement, de
@@ -437,7 +437,7 @@ les questions d'origine et de fin et que la foi personnelle
 subsiste, non seulement comme un sentiment respectable
 devant lequel il faut s'incliner, mais qu'encore elle est à son
 tour, un fait, un fait positif, et que ne saurait considérer
-comme une quantité négligeable la sagesse des gouvernements. {C'est vrai! Très bien!)
+comme une quantité négligeable la sagesse des gouvernements. (C'est vrai! Très bien!)
 
 Aussi bien n'est-ce pas là ce qui fait la difficulté, mais
 l'existence des sociétés religieuses et notamment de la plus
@@ -519,7 +519,7 @@ n'entame pas mes convictions personnelles sur ce point.
 (Applaudissements) Notre devoir, sur cette question, demeure celui-ci: défendre énergiquement les droits de la société civile; tenir
 les ministres du culte écartés de l'école et de la politique.
 On ne soupçonnera pas de faillir à ce devoir le ministère
-qui a rendu le Panthéon à sa destination laïque. {Non! non!
+qui a rendu le Panthéon à sa destination laïque. (Non! non!
 Bravos. Double salve d'applaudissements)
 Si j'ai reproduit, dans cette préface, mon écrit de
 1868 comme écrivain de l'opposition et mon discours de
@@ -688,7 +688,7 @@ sera compris, consolidera la République par la pacification des esprits ou la c
 Il faut que chacun dise nettement son avis sur la
 question posée. J'apporterai ici, en toute liberté, ma
 pensée personnelle. Je l'exprimerai sous ma propre
-responsabilité. Je n'engage que moi. Aucun de nos col_ laborateurs n'est solidaire des idées que je développerai. Il faut que ceci soit bien entendu. D'autre part, je
+responsabilité. Je n'engage que moi. Aucun de nos collaborateurs n'est solidaire des idées que je développerai. Il faut que ceci soit bien entendu. D'autre part, je
 ne sers pas de porte-plume à un groupe. Je suis protestant. Je crois, — et j'ai de bonnes raisons pour le:
 croire, — que je me trouve en conformité de pensée
 avec la grande majorité du peuple protestant de France.
@@ -821,7 +821,7 @@ très écartée et qui créait, en même temps qu'une caisse
 
 de secours, la confédération des Églises réformées du
 
-- Vivarais, du Languedoc et du Dauphiné.:
+Vivarais, du Languedoc et du Dauphiné.:
 
 Les années se passent. La loi de germinal an reconnaît officiellement l'existence des Églises réformées.
 Elle énumère les attributions des synodes d'arrondissement. Elle passe sous silence le synode général. Le
@@ -908,7 +908,7 @@ et, par la circulaire du 9 juillet 1872, il convoqua le synode pour le
 33 juillet. Le, projet de réorganisation préparé par l'assemblée fut
 soumis au gouvernement; mais plusieurs chutes de ministères et
 les crises politiques retardèrent le vote de la loi jusqu'en 1879.
-. Gette loi du 1° août 1879 met le synode national au sommet de
+Cette loi du 1° août 1879 met le synode national au sommet de
 l'Eglise luthérienne,
 
 [p. 11] guerait ici que la logique du despotisme et de l'arbitraire.;
@@ -1272,7 +1272,7 @@ fondamental en les contraignant à se diviser en tron- …
 
 (1) Voici la répartition des groupements des Églises libres, qui
 sont au nombre de 61: Paris, 5; Ardèche, 5; Gard, 8; Hérault,
-Bouches-du-Rhône, 1; Alpes-Maritimes, 1; Loÿère, 2; Puy-de-Dôme,
+Bouches-du-Rhône, 1; Alpes-Maritimes, 1; Lozère, 2; Puy-de-Dôme,
 
 1; Haute-Loire, 1; Tarn, 7; Aveyron, 2; Tarn-et-Garonne, 1; Basses-Pyrénées, 1; Gironde, 3; Dordogne, 2; Charente, 3; Charente-Inférieure, 2; Deux-Sèvres, 1; Vienne, 1; Haute-Vienne, 1; Maine-et-Loire, 1; Eure-et-Loir, 1; Loire, 2; Saône-et-Loire, 3; Rhône,
 Doubs,
@@ -1404,13 +1404,13 @@ grouper de leur côté et de se grouper encore mieux s'ils
 « en sont capables.
 ainsi les ressources indispensables à nos écoles bien plus coûteuses
 qu'autrefois avec l'ancien personnel congréganiste. Fondées à cet
-effet conformément à la loi de rgo071, des associations catholiques
+effet conformément à la loi de 1901, des associations catholiques
 assureront la vie de ces écoles et en empêcheront l'effondrement à
 la mort ou lors du déplacement du curé. Ainsi l'école paroissiale
 ne sera plus l'œuvre éphémère d'un homme, elle sera l'œuvre
 durable et la propriété d'une paroisse. Une fois établie, l'union
 paroissiale ne s'occupera pas seulement de l'école, mais elle pourvoira,
-suivant les circonstances, à la défense de lous les intérêts catholiques,
+suivant les circonstances, à la défense de tous les intérêts catholiques,
 aujourd'hui si menacés. » Cest moi qui ai souligné ces quelques
 mots.
 
@@ -1742,10 +1742,9 @@ société laïque, c'est la prétention du pape à diriger
 les catholiques, non seulement par les évêques, mais
 surtout par des missi dominici, par des « visiteurs
 par des « enquêteurs », qui agiront au nom du Saint-Siège, le mettront courant de ce qui se passera dans
-les diocèses et mèneront à la baguette les évêques sus
-pects d'indépendance. (1) Ces personnages ne seront
+les diocèses et mèneront à la baguette les évêques suspects d'indépendance. (1) Ces personnages ne seront
 
-È (1) Dans le Siècle du 10 août dernier, j'ai publié des indications
+(1) Dans le Siècle du 10 août dernier, j'ai publié des indications
 qui m'étaient fournies par un de mes amis de Rome, en bonne
 position pour savoir ce qui se passe au Vatican: « Si la rupture
 se fait, m'écrivait ce correspondant, le Saint-Siège ne perdra pas
@@ -1774,7 +1773,7 @@ plus étendus, recrutée à peu près exclusivement parmi les réguliers établi
 capucin français, fixé depuis bien des années à Rome, consulteur
 du Saint-Office, membre de la congrégation des Evêques et Réguliers, qui a assisté le Souverain Pontife dans le choix des hommes
 auxquels sera confiée la plus délicate des missions. Ces envoyés,
-désignés par le pape sur les conseils du capucin français, recevront le titre de visitalores apostolici, qui leur conférera, ipso facto,
+désignés par le pape sur les conseils du capucin français, recevront le titre de visitatores apostolici, qui leur conférera, ipso facto,
 les pouvoirs les plus étendus. Ils auront toute liberté d'action, de
 vêtement, etc. » Quelques modifications peuvent avoir été apportées, dans ces derniers mois, à ce projet. Mais ce n'est un mystère
 pour personne que Pie vit avec la pensée de « purifier » l'épiscopat français, c'est-à-dire de le « romaniser » un peu plus. Il y a
@@ -1853,7 +1852,7 @@ nos côtes de la Méditerranée devront-elles, si elles veulent
 avoir leurs lieux de culte, se transporter un peu plus
 loin, sur la même Côte d'Azur, mais au-delà de la frontière 2 On n'a pas pensé à tout cela, en écrivant cet article de loi. C'est possible. Mais voilà comment le nationalisme de fonctionnaires tatillons comprend les intérêts
 nationaux.
-Laïissons cette question. Celle du domicile a son im-
+(1) Laissons cette question. Celle du domicile a son im-
 (1) n'y avait qu'à se souvenir de la loi de rgor, dont l'article
 est ainsi conçu: « Les associations composées en majeure partie
 d'étrangers, celles ayant des administrateurs étrangers ou leur siège
@@ -1873,8 +1872,8 @@ Et les minorités religieuses qui ne possèdent que des
 groupes d'adhérents dispersés sur les points les plus
 divers d'un arrondissement ou même d'un département,
 comment s'y prendront-elles? Voici, par exemple, la
-paroisse réformée de Nauroy (Aisne). Elle a trois annexes: Levergies, Monthechaïn, Serain. Ces deux dernières, les plus importantes, sont dans le canton de
-Bohaiïin, tandis que Nauroy se trouve dans le canton du
+paroisse réformée de Nauroy (Aisne). Elle a trois annexes: Levergies, Montbechain, Serain. Ces deux dernières, les plus importantes, sont dans le canton de
+Bohain, tandis que Nauroy se trouve dans le canton du
 Catelet. Comment s'arranger avec les exigences du projet de loi? Il est vraiment dommage que les mouvements d'âmes négligent de se régler sur les divisions
 administratives.
 
@@ -1886,7 +1885,7 @@ fournis par M. Rigot dans sa réponse à l'enquête du Siècle.
 
 [p. 48] pliquer? Elles ne peuvent concéder la liberté sans
 essayer de la « diriger » dans tous les détails. Elles ne
-tolèrent les initiatives qu'à la @ondition de les gêner
+tolèrent les initiatives qu'à la condition de les gêner
 sans cesse. Seulement ces prétentions indiscrètes et visiblement malveillantes s'appellent, dans l'espèce, entraves à la liberté religieuse, entreprises contre les consciences.
 
 Je conclus sur cet article 6 du projet de M. Combes.
@@ -2163,7 +2162,7 @@ ecclésiastique reconnu par la loi pourra également,
 [p. 59] avec l'autorisation du gouvernement, acquérir des
 biens immeubles ou des rentes. — Article 3: Les immeubles ou rentes appartenant à un établissement
 ecclésiastique seront possédés à perpétuité par ledit
-établissement, et seront inaliénables, à moins que lPaliénation n'en soit autorisée par le gouvernement, »
+établissement, et seront inaliénables, à moins que l'aliénation n'en soit autorisée par le gouvernement, »
 
 Les mots: donnés, acquérir, appartenant, possédés
 sont suflisamment clairs. Aussi, pour désigner les biens
@@ -2573,7 +2572,7 @@ sont et demeurent propriétés de l'État, des départements
 et des communes. »
 Une distinction est ainsi faite entre les édifices antérieurs au Concordat et ceux qui ont été construits au
 
-[p. 75] courant du siècle dernier. Il me paraïît\difficile de contester que les premiers appartiennent à la nation.
+[p. 75] courant du siècle dernier. Il me paraît difficile de contester que les premiers appartiennent à la nation.
 Celle-ci les a mis à la disposition des Églises. Le contrat conclu arrive à son terme. La nation reprend ses
 biens. C'est à elle de voir à quelles conditions il convient d'accorder la jouissance de ces biens aux associations cultuelles. Pourvu que ces conditions soient suflisamment libérales, pourvu qu'elles tiennent compte de
 sentiments très naturels et ne contrarient pas comme à
@@ -2962,7 +2961,7 @@ Le premier point soulevé par cette objection est de
 savoir si le Concordat à opéré une véritable restitution.
 L'article 12 de la convention de Messidor porte ceci:
 « Toutes les églises métropolitaines, cathédrales,
-paroissiales et autres non aliénées, hécessaires au culte,
+paroissiales et autres non aliénées, nécessaires au culte,
 seront mises à la disposition des évêques. » L'article
 des Organiques est ainsi conçu: « Les édifices anciennement destinés au culte catholique, actuellement entre
 les mains de la nation, à raison d'un édifice par cure
@@ -3079,8 +3078,8 @@ Nous la chercherons sans parti pris.
 M. F. de Schickler me communique des détails extrêmement
 topiques sur certains des édifices consacrés aujourd'hui au culte
 réformé. Au Collet-de-Dèze (Lozère), le temple a été construit
-avant lan sur les anciens murs de celui qui existait avant la
-Révocation. À Æynesse (Gironde), le temple, pris aux protestants
+avant l'an X sur les anciens murs de celui qui existait avant la
+Révocation. A Eynesse (Gironde), le temple, pris aux protestants
 à la Révocation, leur fut rendu en 1804. A Eymet (Dordogne), le
 temple a été reconstruit sur le terrain occupé par l'ancien temple,
 démoli par décret du Parlement de Bordeaux (1661); il a été bâti
@@ -3694,7 +3693,7 @@ et que les crédits universitaires disparaissent du budget
 national. Dans la pensée des promoteurs de cette réforme, les membres actuels de l'instruction publique
 finiraient bien Par Se caser dans les cadres nouveaux
 de l'enseignement libre. Mais, pour aucun Parlement,
-ce ne Scrait une raison de Supprimer la dette contractée À
+ce ne serait une raison de supprimer la dette contractée À
 par l'État à leur égard. La question est claire.
 A parler franchement, il est inévitable que, durant
 
@@ -4108,7 +4107,7 @@ de reversion au profit des membres restants, l'administration de
 l'Enregistrement les traiterait comme elle traite les autres associations régies par la loi de 1901: elle ne voudrait pas les soumettre
 à la taxe sur le revenu et à la taxe d'accroissement prévues par
 les lois du 28 décembre 1880, du 29 décembre 1884 et du
-16 avril 1895. expression dassociations religieuses, employée dans
+16 avril 1895. L'expression d'associations religieuses, employée dans
 ces deux dernières lois, a un sens précis, bien défini par la Cour
 de cassation, et nul ne songera à l'appliquer à des associations
 composées en majeure partie de laïques, parce qu'elles auront un
@@ -4471,7 +4470,7 @@ même. Mais il aurait fallu mentionner l'exemption de la
 taxe de 4 o/o sur le revenu. Car il est à craindre que
 cette imposition ne soit exigée sous prétexte du silence
 de la loi et des arrêts de la Cour de cassation du
-vrier 1903. L'abus serait criant. Il faut le prévoir et
+4 février 1903. L'abus serait criant. Il faut le prévoir et
 l'empêcher.
 
 Enfin la commission a résolu dans le sens le plus
@@ -4942,7 +4941,7 @@ Brisson, chercher un moyen ingénieux de parer à ces
 détresses et de procurer aux groupes trop indigents
 l'excédent de recettes des autres. (1) Oui, l'on n'a que
 
-(à) Voir l'article de M. Henri Brisson, dans Le Siècle du 27 février 1905. [p. 161] fétrop raison de penser qu'il serait inique de faire, en
+(à) Voir l'article de M. Henri Brisson, dans Le Siècle du 27 février 1905. [p. 161] trop raison de penser qu'il serait inique de faire, en
 quelque sorte, de l'exercice des cultes un privilège de
 la fortune.
 
@@ -5058,7 +5057,7 @@ a fait écarter cette idée. Je ne puis citer qu'un court fragment de
 
 son rapport: « Si chaque église paie directement son pasteur,
 
-qwarrivera-t-il? La pression exercée est en raison de la proximité,
+qu'arrivera-t-il? La pression exercée est en raison de la proximité,
 
 [p. 165] Il n'est pas malaisé de supposer tel village ou même
 
@@ -7352,7 +7351,7 @@ par suite l'association cultuelle, est contractée « dans un but
 autre que de partager des bénéfices ».
 
 Le projet du gouvernement est muet sur cette question
-d'impôts. Il laisse donc les associations cultuelles sous lempire des dispositions exceptionnelles des articles 3 de laloi
+d'impôts. Il laisse donc les associations cultuelles sous lempire des dispositions exceptionnelles des articles 3 de la loi du 28 décembre 1880 et 7 de la loi du 29 décembre 1884.
 
 Sur ce point comme sur les précédents, il manifeste à
 leur égard les dispositions les plus malveillantes.
@@ -8601,7 +8600,7 @@ Briand, et c'est une question vitale pour l'exercice du culte.
 Il prévoit et admet la location par l'Église des édifices consacrés au culte. Eh bien, il y a des pays où cela pourra
 n'offrir aucune difficulté, ce seront les contrées riches,
 Paris, par exemple. Mais, dans les diocèses comme le mien,
-où la grande masse des fidèles esi composée d'ouvriers,
+où la grande masse des fidèles est composée d'ouvriers,
 d'artisans, de cultivateurs, comment arriverons-nous à
 payer celte location? L'évêque pourra-t-il, osera-t-il demander à la ménagère chrétienne de restreindre la part nécessaire à l'entretien de ses enfants pour payer à l'État la
 location de l'église où ils vont.prier? L'évêque pourra-t-il
@@ -9048,7 +9047,7 @@ on nous dépouille de ce qui nous appartient! Je n'y souscrirai pas. Tenez, mons
 par an la cathédrale de Meaux que je refuserais, de même
 pour cet évêché que j'habite depuis vingt-cinq ans. Oh!assurément ce ne sera pas sans un chagrin profond que je l'abandonnerai pour aller me loger n'importe où, dans un petit
 appartement en ville, mais plutôt que de verser un centime
-pour la location de eet immeuble je préférerais habiter un
+pour la location de cet immeuble je préférerais habiter un
 grenier. Louer les monuments consacrés à la religion à un
 gouvernement qui nous en aura illégalement frustrés!
 Jamais. —
@@ -9077,9 +9076,7 @@ Ici, nous aurons encore les grands industriels comme
 M. Menier: que la séparation soit ou ne soit pas votée, ce
 n'est pas inquiétant pour l'église de Noisiel, je puis vous
 l'assurer. Mais ce qui me tourmente, ce sont nos pauvres
-petits villages, où il n'y a que de malheureux eultivateurs
-
-l'enquête du Siècle
+petits villages, où il n'y a que de malheureux cultivateurs
 
 [p. 292] qui peuvent à peine payer leur pain; comment feront-ils,
 ceux-là, pour s'imposer la dîme nécessaire à la nourriture
@@ -9408,7 +9405,7 @@ conforme aux instructions de Sa Sainteté Léon XII, mais
 encore, à mon avis, elle était utile aux intérêts de l'Église.
 Eh bien, il a fallu qu'un homme comme M. Combes vint
 détruire tous nos efforts et, par son esprit sectaire, par son
-désir de persécution, nous contraigniît à changer d'attitude.
+désir de persécution, nous contraignît à changer d'attitude.
 
 Jadis, des hommes d'État, de vieux républicains comme
 M. Spuller, avaient compris la nécessité de cette union entre
@@ -9702,9 +9699,7 @@ bienveillance ait présidé à l'élaboration du projet.
 
 Mais, si on l'étudie plus attentivement, on ne tarde pas à
 
-(1) Le ministère Combes. — Note des édileurs.
-
-l'enquête du Siècle
+(1) Le ministère Combes. — Note des éditeurs.
 [p. 314] se convaincre que ces apparences masquent des dispositions combinées avec une astuce incroyable pour détruire
 en France l'Église catholique.
 
@@ -9716,9 +9711,7 @@ normalement.
 Pour démontrer le véritable esprit du projet, rétablissons
 dans leur ordre logique ses diverses dispositions et étudions-les successivement.
 
-Ces rapports, dans le projet de loi, n'existent plus; PÉtat
-
-è français feint, désormais, d'ignorer l'existence de l'Église
+Ces rapports, dans le projet de loi, n'existent plus; l'État français feint, désormais, d'ignorer l'existence de l'Église
 
 catholique, le culte devient l'affaire individuelle des citoyens
 français.
@@ -9974,7 +9967,7 @@ la Caisse des dépôts et consignations (article 9, paragraphe 2).
 Enfin, qu'un prêtre soit poursuivi à raison des paroles
 prononcées par lui dans l'église, la concession peut être
 retirée à l'association (article 20, paragraphe 2). Or, à moins
-que les prêtres n'acceptent le rôle de canes muli, il sera
+que les prêtres n'acceptent le rôle de canes muti, il sera
 toujours facile de les trouver en contravention. C'est l'Évangile même qui est en contravention avec les lois de la
 franc-maçonnerie.
 
@@ -10241,7 +10234,7 @@ Extrait d'une lettre pastorale de M. Dubillard,
 évêque de Quimper (1):
 
 Non, ce ne sera pas sans une poignante émotion et
-d'indescriptibles douleurs que nous verrons la France ofli-
+d'indescriptibles douleurs que nous verrons la France offi-
 
 (1) Le Siècle du 4 mars 1905 reproduit les déclarations faites par
 ce prélat à un rédacteur du Gaulois:
@@ -10486,7 +10479,7 @@ un dessein formé, on lui a donné un caractère politique?
 N'y a-t-il pas quelque urgence à la traiter, cette affaire de la
 nomination des évêques?
 
-Extrait d'une lettre pastorale de M. Denéchaud,
+Extrait d'une lettre pastorale de M. Denêchaud,
 évêque de Tulle (1):
 
 Quant à la séparation de l'Église et de l'État, c'est une
@@ -11401,7 +11394,7 @@ Grüner, F. de Schickler et Rigot ont pris la parole.]
 Propositions remises à la Commission et résumant les
 réclamations des Eglises protestantes::
 
-I. — Liberté de culte, comportant le droit d'ouvyir un
+I. — Liberté de culte, comportant le droit d'ouvrir un
 temple ou un oratoire après une déclaration unique faite à
 la municipalité.
 
@@ -11506,9 +11499,7 @@ Votre article ne m'en a pas moins vivement intéressé.
 J'y ai retrouvé le souci du réel et du vrai, votre esprit de
 modération et d'impartialité, et ce goût, cet amour de la
 liberté, qui a pu être plus vif autrefois, mais qui n'a jamais
-été plus sincère, je le crois, dans votre famille depuis l'illustre auteur des Considérations sur la Révolution francaise
-
-l'enquête du Siècle
+été plus sincère, je le crois, dans votre famille depuis l'illustre auteur des Considérations sur la Révolution française
 [p. 362] jusqu'à l'homme éminent qui a écrit l'Église romaine et le
 premier Empire.
 
@@ -12097,7 +12088,7 @@ Arrondissement de Die........... 1559 signatures d'électeurs
 .…… Lorsque M. Combes prononça ces paroles (le discours
 d'Auxerre), on lui attribua, d'après des renseignements très
 autorisés, le dessein de ne faire la séparation que progressivement, par voie d'extinction, en laissant aux ministres
-du culte actuellement en fonctions l'intégralité de leurs traitements jusqu'à la fin de leur existence et en mettant gratuitement les édifices geligieux au service des fidèles. Il semblait obéir à cette idée très juste et très politique qu'une
+du culte actuellement en fonctions l'intégralité de leurs traitements jusqu'à la fin de leur existence et en mettant gratuitement les édifices religieux au service des fidèles. Il semblait obéir à cette idée très juste et très politique qu'une
 réforme qui affecte la vie religieuse d'une grande nation ne
 peut s'accomplir comme une révolution et qu'elle a besoin
 de la collaboration du temps pour s'enraciner et pour s'acclimater. Or le projet de loi ne contient pas la moindre
@@ -12423,9 +12414,9 @@ l'Église et la France. Nous avons la conviction qu'en agissant ainsi nous répo
 France ne veut pas de bouleversement politique; elle ne
 veut pas non plus de persécution religieuse.
 
-Le projet de séparation conduit nécessairement à la persécution religieuse et n'est pas l'expression de volonté
+Le projet de séparation conduit nécessairement à la persécution religieuse et n'est pas l'expression de la volonté
 
-Évèques français, nous avons, en parlant aujourd'hui,,
+nationale. Évêques français, nous avons, en parlant aujourd'hui,,
 dégagé notre responsabilité envers le pays. Nous ne voulons pas désespérer de le voir reconnaître la vérité et la
 sincérité de nos conseils; si nous devions souffrir les
 douloureuses hostilités des sectes antichrétiennes, nous ne
@@ -12435,8 +12426,8 @@ Veuillez agréer, Monsieur le Président de la République,
 lhommage de notre profond respect.
 
 François, cardinal Richard, archevêque de Paris;
-d'Autun; PIERRE, cardinal Couzuié, archevêque de
-Lyon; V.-L., cardinal Lecor, archevêque de Bordeaux; J., cardinal Labouré, archevêque de Rennes. Paris, le 28 mars 1906. Lapouré, archevèque de Rennes.
+d'Autun; PIERRE, cardinal Coullié, archevêque de
+Lyon; V.-L., cardinal Lecot, archevêque de Bordeaux; J., cardinal Labouré, archevêque de Rennes. Paris, le 28 mars 1906. Lapouré, archevèque de Rennes.
 
 [p. 391] Le Siècle a toujours été, depuis sa fondation en 1836,
 un organe zélé des revendications de la liberté de conscience et le défenseur, souvent l'initiateur, des mesures
@@ -12684,7 +12675,7 @@ dans Le Siècle du 29 décembre 1864, à toute la société,
 qui remet en question toutes les conquêtes de la raison
 et de la conscience », et il ajoute: « Les sociétés laïques
 mises en péril, menacées, anathématisées, ne se laisseront pas renverser sans protestation. » C'était l'avertissement donné à Rome de la séparation de son Église
-d'avec l'État français, siles successeurs de Pie IX ne
+d'avec l'État français, si les successeurs de Pie IX ne
 que la religion de l'Église catholique est uniquement la vraie
 religion.
 
@@ -12719,7 +12710,7 @@ civil prévaut.
 
 XLIII. La puissance laïque a le droit de casser, de déclarer et
 rendre nulles les conventions solennelles (concordats) conclues avec
-le Siège Apostolique, relativement à l'usage des droits qui [p. 399] apparretiraient pas les menaces dirigées par ce dernier contre
+le Siège Apostolique, relativement à l'usage des droits qui [p. 399] retiraient pas les menaces dirigées par ce dernier contre
 
 toutes les libertés et contre le pouvoir laïque lui-même.
 
@@ -12757,9 +12748,7 @@ familles religieuses, leurs droits et leurs fonctions, bien plus, la
 puissance civile peut donner son appui à tous ceux qui voudraient
 quitter l'état religieux qu'ils avaient embrassé et enfreindre leurs
 vœux solennels; de même, elle peut Supprimer complètement ces
-mêmes communautés religieuses, aussi bien que les églises collégiales et bénéfices simples, même de droit de palronage, attribuer
-
-J.-L. de Lanessan
+mêmes communautés religieuses, aussi bien que les églises collégiales et bénéfices simples, même de droit de patronage, attribuer
 [p. 400] clame de nouveau la souveraineté temporelle de l'Église au-dessus de toutes les souverainetés, aussi bien celle des chefs
 d'État et des peuples que celle du père de famille.
 
@@ -13752,7 +13741,7 @@ vertus et de leur science religieuse.
 Là est, à mon avis, la difficulté capitale avec laquelle
 l'Église catholique se trouvera aux prises, le lendemain
 de la Séparation. Elle devra, sans doute, réduire le
-nombre de ses prêtres, en les choisissant ntieux. En
+nombre de ses prêtres, en les choisissant mieux. En
 trouvera-t-elle beaucoup réalisant les multiples conditions d'indépendance matérielle, de foi, de prudence, de
 neutralité politique qui seront indispensables au maintien de sa propre autorité? Si oui, les associations cultuelles prévues par la loi seront entre ses mains, et nul
 schisme ne se produira; si non, elle verra naître les [p. 429] divisions et les schismes dont la menace l'évêque de
@@ -14796,7 +14785,7 @@ certain, qu'au lendemain de la promulgation de la loi,,
 le pape, par une manifestation solennelle, réprouvera
 d'une manière absolue la constitution d'associations
 cultuelles, dont l'existence serait une méconnaissance
-absolue de la discipline ecclésiastique et de la hiérarpense que le pape interdira toute association cultuelle
+absolue de la discipline ecclésiastique et de la hiérarchie spirituelle. » En d'autres termes, M. Dubillard pense que le pape interdira toute association cultuelle
 qui se formerait en dehors de l'autorité des évêques et
 du pape lui-même. S'il agit de la sorte, le pape fera,
 
@@ -14868,7 +14857,7 @@ deux termes presque synonymes. Or, les catholiques eux-mêmes se sont, en majeur
 des doctrines ultramontaines. Qui donc oserait parler
 aujourd'hui du rétablissement du pouvoir temporel des;
 papes? Créé par les congrégations qui sont de véritables milices pontificales, l'enseignement libre religieux
-n'a pu échapper aux doctrines ultramontaines que law
+n'a pu échapper aux doctrines ultramontaines que la
 grande majorité des Français condamne. S'il se montrait désormais le soutien et le propagateur de cet
 enseignement, le clergé français ne saurait échapper à
 l'accusation de travailler au profit de Rome contre la
@@ -14917,46 +14906,43 @@ pour la tranquillité publique. suivants:
 
 Article 2. — 11 sera fait par le « Je jure et promets à Dieu,
 Saint-Siège, de concert avec le sur les saints Evangiles, de garGouvernement, une nouvelle der obéissance et fidélité au
-circonscriplion des diocèses gouvernement établi par la
+circonscription des diocèses gouvernement établi par la
 français.. Constitution de la République
 
 Article 3. 213 Saïnteté dé: française. Je promets aussi de
-clare aux titulaires des évêchés wavoir aucune intelligence, de
+clare aux titulaires des évêchés n'avoir aucune intelligence, de
 français qu'elle attend d'eux n'assister à aucun conseil, de
 avec une ferme confiance, pour entretenir aucune ligue, soit
-le bien de la paix et de Punité, AU dedans, soit au dehors, qui
+le bien de la paix et de l'unité, au dedans, soit au dehors, qui
 toute espèce de sacrifices, même contraire à la tranquillité
 celui de leurs sièges. publique; si dans mon dio-
 
 D'après cette exhortation, sils Cèse où ailleurs, j'apprends quil?
 se refusaient à ce sacrifice com- trame quelque chose au prémandé par le bien de PEglise judice de l'Etat, je le ferai sa-
-(refus néanmoins auquel Sa YOir au gouvernement, » À
-Saintelé ne s'altend pas), il sera Article 7.— Les ecclésiastiques
-pourvu, par de nouveaux lilu- second ordre prêteront le
+(refus néanmoins auquel Sa YOir au gouvernement, » Sainteté ne s'attend pas), il sera Article 7.— Les ecclésiastiques
+pourvu, par de nouveaux titu- second ordre prêteront le
 laires, au gouvernement des même serment entre les mains
-évèchés de la circonscription des autorités civiles désignées
+évêchés de la circonscription des autorités civiles désignées
 nouvelle de la manière Sui- bar le gouvernement. À
 
 vante: à ;
 
-Article 4. — Le premier Con- Article 8 — ÆEa formule sde
-
-RNA prière suivante sera récitée à
+Article 4. — Le premier Con- Article 8 — ÆEa formule de sul de la République nommera, prière suivante sera récitée à
 
 RARES a fin de l'office divin dans
-dans les‘trois mois qui suivront LOU LeS ISLE tholi
-évêchés de la circonscription Consul
-nouvelle. Sa Sainteté conférera JUICPR ES
+les trois mois qui suivront toutes les églises catholiques de la publication de la bulle de Sa France: Domine, salvam fac Sainteté, aux archevêchés et Rempublicam; Domine, salvos
+évêchés de la circonscription fac Consules.
+nouvelle. Sa Sainteté conférera
 l'institution canonique suivant Article 9. — Les évêques feles formes établies par rapport ront une nouvelle circonscrip- "al
 à la Francé avant le change- tion des paroisses de leurs dioment de gouvernement. cèses, qui n'aura d'effet que
 
-d'après le consentement du gouvernement. Article 5. — Les nominations aprés le consentement 4@
-aux évêchés qui vaqueront dans ROVER #1
-la suite seront également faites Article 10.— Les évêques nom
+d'après le consentement du gouvernement. Article 5. — Les nominations
+aux évêchés qui vaqueront dans
+la suite seront également faites Article 10. — Les évêques nom
 par le premier Consul, et l'in- meront aux cures.
-slitution canonique sera donnée Leur choix ne pourra tomber
+stitution canonique sera donnée Leur choix ne pourra tomber
 par le Saint-Siège, en confor- que sur des personnes agréées
-mité de Particle précédent. par le Gouvernement. ni!
+mité de l'article précédent. par le Gouvernement. ni!
 
 Article 6.— Les évêques, avant Article 11. Les évêques
 d'entrer en fonctions, prêteront pourront avoir un chapitre dans
@@ -14992,53 +14978,45 @@ même ne concernant que les Article 3. — Les décrets des
 Es particuliers, ne pourront être synodes étrangers, même ceux
 reçus, imprimés, ni autrement des conciles généraux, ne pourDr
 
-[p. 472] ront être publiés en France Article 8. — Le recours comavant que le gouvernement en pétera à toute personne intéait examiné la forme, leur con- ressée. A défaut de plainte
-formité avec les lois, droits et particulière, il sera exercé d'offranchise de la République fran- fice par les préfets. Le fonctionçaise, et tout ce qui, dans leur naire public, l'ecclésiastique ou
+[p. 472] ront être publiés en France avant que le gouvernement en ait examiné la forme, leur conformité avec les lois, droits et franchise de la République française, et tout ce qui, dans leur naire public, l'ecclésiastique ou
 publication, pourrait altérer ou la personne qui voudra exercer
 intéresser la tranquillité publi- ce recours adressera un méque. moire détaillé et signé au conseiller d'Etat chargé de toutes
 Article 4. — Aucun concile les affaires concernantles cultes,
-national ou métropolitain, au- lequel sera tenu de prendre,
-cun synode diocésain, aucune dans le plus bref délai, tous les
+national ou métropolitain, aucun synode diocésain, aucune dans le plus bref délai, tous les
 lieu sans la permission expresse et sur son rapport, affaire sera
-du Gouvernement. suivie et définitivement termiArticle 5. — Toutes les fonc- 2 ans one Fons
-tions ecclésiastiques seront gra- Ne Ou FER yon CIes en
+du Gouvernement. Article 5. — Toutes les fonctions ecclésiastiques seront gra- Ne Ou FER yon CIes en
 É 5: nce des cas, aux autorités
 tuites, sauf les oblations qui sence à
 seraient autorisées et fixées par
 les règlements.
 Article 6. — Il y aura recours TITRE IL
 au Conseil d'État dans tous les
-cas d'abus de la part des supé- PES LURENRES
-Les cas d'abus sont: l'usurpation ou l'excès de pouvoir; la Article 9. — Le culte catholicontravention aux lois et règle- que sera exercé sous la direcments de la République; lVin- {ion des archevêques et évêques
+cas d'abus de la part des supérieurs et autres personnes ecclésiastiques.
+Les cas d'abus sont: l'usurpation ou l'excès de pouvoir; la contravention aux lois et règle- que sera exercé sous la direcments de la République; lVin- {ion des archevêques et évêques
 fraction des règles consacrées ans leurs diocèses, et sous
-par les canons reçus en France; Gelle des curés dans leurs pal'attentat aux libertés, franchi-,isses.
+par les canons reçus en France; Gelle des curés dans leurs pal'attentat aux libertés, franchises et coutumes de l'Église
 gallicane, et toute entreprise Article 10. — Tout privilège
-ou tout procédé qui, dans lexer- portant exemption ou attribucice du culte, peut compromet- tion de la juridiction épiscopale
-tre l'honneur des citoyens, trou- est aboli.
-bler arbitrairement leur con- Article 11.— Les archevêques
-science, dégénérer contre eux et évêques pourront, avec l'auen oppression ou en injure, Où torisation du Gouvernement,
+ou tout procédé qui, dans l'exercice du culte, peut compromettre l'honneur des citoyens, troubler arbitrairement leur con- Article 11.— Les archevêques
+science, dégénérer contre eux en oppression ou en injure, ou
 scandale public. établir dans leurs diocèses des:
 Metiel 1 »eil chapitres cathédraux et des sé-;
 RTE SOC 5 sements ecclésiastiques sont;
 s'il est porté atteinte à exercice SEA
 que les lois et les règlements garantissent à ses ministres. Article 8. — Le recours compétera à toute personne intéressée. A défaut de plainte particulière, il sera exercé d'office par les préfets. Le fonctionnaire public, l'ecclésiastique ou la pei'sonne qui voudra exercer ce recours adressera un mémoire détaillé et signé au conseiller d'Etat chargé de toutes les affaires concernant les cultes, lequel sera tenu de prendre, dans le plus bref délai, tous les ' renseignements convenables; et sur son rapport, l'affaire sera suivie et définitivement terminée dans la forme administrative, ou renvoyée, selon l'exigence des cas, aux autorités compétentes. TITRE II DES MINISTRES Section I. — Dispositions générales Article 9. — Le culte catholique sera exercé sous la direction des archevêques et évêques dans leurs diocèses, et sous celle des curés dans leurs paroisses. Article 10. — Tout privilège portant exemption ou attribution de la juridiction épiscopale est aboli. Article 11.— Les archevêques et évêques pourront, avec l'autorisation du Gouvernement, établir dans leurs diocèses des chapitres cathédraux et des séminaires. Tous autres établissements ecclésiastiques sont supprimés. Article 12. — Il sera libre aux À
-garantissent à ses ministres. archevêques et évêques [p. 473] d'ajouter à leur nom:le titre de Ci- chargé de toutes les affaires
-toyen ou celui de Monsieur. concernant les cultes.
+garantissent à ses ministres. archevêques et évêques [p. 473] d'ajouter à leur nom:le titre de Citoyen ou celui de Monsieur. concernant les cultes.
 Toutes autres qualifications sont:
-interdites. Article 18. — Le prêtre nompar le premier Consul fera
-les diligence:
+interdites. Article 18. — Le prêtre nommé par le premier Consul fera
+les diligences
 ou métropolitains Il ne pourra exercer aucune
 Article 15. — Les archevêques ion es la Dune
 et installeront tes LE ‘en
-part, ils seront suppléés par le DISsont Le CNE
-plus ancien évêque de l'arron- Jon Ne entre croient
-dissement métropolitain. ment français et le Saint-Siège.
+part, ils seront suppléés par le
+plus ancien évêque de l'arrondissement métropolitain. ment français et le Saint-Siège.
 Ce serment sera prêté au
 Article 14. — Ils veilleront au premier Consul; il en sera
-maintien de la foi et dela disci- dressé procès-verbal par le sepline dans les diocèses dépen- crétaire d'Etat.
-dant de leur métropole.
+maintien de la foi et de la discipline dans les diocèses dépendant de leur métropole.
 Article 15. — Ils connaîtront nommeront et institueront les
-des réclamations et des plaintes curés; néanmoins, ils ne maniportées contre la conduite et festeront leur nomination et
+des réclamations et des plaintes portées contre la conduite et festeront leur nomination et
 les décisions des évêques suf- ïls ne donneront l'institution
 fragants, canonique qu'après que cette.
 nomination aura été agréée par
@@ -15052,14 +15030,13 @@ tion de l'arrêté de nomination, généraux, et chaque archevêque
 celui ou ceux qui seront propo- pourra en nommer trois; ils les
 sés seront tenus de rapporter choisiront parmi les prêtres
 une attestation de bonnes vie ayant les qualités requises pour
-et mœurs, expédiée par lPévê- être évêques.
-que dans le diocèse duquel ils
+et mœurs, expédiée par l'évêque dans le diocèse duquel ils
 auront exercé les fonctions du ministère ecclésiastique; et ils seront examinés sur leur doctrine par un évêque et deux prêtres, qui seront commis par le premier Consul, lesquels adresseront le résultat de leur examen au conseiller d'Etat chargé de toutes les affaires concernant les cultes. Article 18. — Le prêtre nommé par le premier Consul fera les diligences pour rapporter l'institution du pape. Il ne pourra exercer aucune fonction avant que la bulle portant son institution ait reçu l'attache du Gouvernement, et qu'il ait prêté en personne le serment prescrit par la convention passée entre le Gouvernement français et le Saint-Siège. Ce serment sera prêté au premier Consul; il en sera dressé procès-verbal par le secrétaire d'Etat. Article 19. — Les évêques nommeront et institueront les curés; néanmoins, ils ne manifesteront leur nomination et ils ne donneront l'institution canonique qu'après que cette nomination aura été agréée par le premier Consul. Article 20. — Ils seront tenus de résider dans leurs diocèses; ils ne pourront en sortir qu'avec la permission du premier Consul. Article 21. — Chaque évêque pourra nommer deux vicaires généraux, et chaque archevêque pourra en nommer trois; ils les choisiront parmi les prêtres ayant les qualités requises pour être évêques. Article 22. — Ils visiteront
 ministère ecclésiastique; et ils annuellement et en personne
 seront examinés sur leur doc- une partie de leur diocèse et,
 trine par un évêque et deux dans lespace de cinq ans, le
 prêtres, qui seront commis par diocèse entier.
-le premier Consul, lesquels En cas dempêchement légiadresseront le résultat de leur time, la visite sera faite par un
+le premier Consul, lesquels En cas d'empêchement légitime, la visite sera faite par un
 examen au conseiller d'Etat vicaire général, -
 
 [p. 474] Article 33. — Les évêques se- cès-verbal de cette prestation
@@ -15069,15 +15046,15 @@ glements de cette organisation leur en sera délivrée.
 seront soumis à lapprobation Article seine eerontente
 du premier Consul. en possession par le curé ou
 
-Article 2%. — Ceux qui seront le prêtre que l'évêque désichoisis pour Penseignement gnera.
-Article 29. — Ils seront tenus
-le déclaration faite Le de résider dans leurs paroisses.
+Article 2%. — Ceux qui seront le prêtre que l'évêque désichoisis pour l'enseignement gnera.
+dans les séminaires souscriront Article 29. — Ils seront tenus
+la déclaration faite Le de résider dans leurs paroisses.
 de France en 1682 et publiée
 par an édit de la même année; Article 30. — Les curés seront
 ils se soumettront à enseigner immédiatementsoumis aux évêéla doctrine qui y est contenue; ques dans l'exercice de leurs
 et les évêques adresseront une fonctions.;
 expédition en forme de cette Article 31. — Les vicaires et
-soumission au conseiller d'Etat desservants exerceront leur michargé de toutes les affaires histère sous la surveillance et
+soumission au conseiller d'Etat desservants exerceront leur michargé de toutes les affaires nistère sous la surveillance et
 concernant les cultes. la direction des curés:
 
 Article 25. — Les évêques en- Ils seront approuvés par l'é-
@@ -15087,8 +15064,8 @@ personnes qui étudieront dans ne pourra être employé dans
 neront à l'état ecclésiastique. clésiastique sans la permission
 
 Article 26. — Ils ne pourront du Gouvernement.
-Jrpnre EuCUn ecclésiastique Article 33 2 Toute fonction
-LE est interdite à tout ecclésias-,
+ordonner aucun ecclésiastique Article 33. — Toute fonction
+est interdite à tout ecclésias-
 s'il ne justifie d'une propriété, produisant au moins un revenu annuel de trois cents francs; s'il n'a atteint l'âge de vingt-cinq ans et s'il ne réunit les Article 54. — Un prêtre ne
 qualités requises par les canons Pourra quitter son diocèse pour
 reçus en France, aller desservir dans un autre
@@ -15105,7 +15082,7 @@ Article 27, — Les curés ne Article 35. — Les archevêques
 pourront entrer en fonctions et évêques, qui voudront user
 qu'après avoir prêté, entre les de la faculté qui leur sera donmains' du préfet, le serment née d'établir des chapitres, ne
 prescrit par la convention pas- pourront le faire sans avoir
-sée entre le Gouvernement etle rapporté l'autorisation du Gou-
+sée entre le Gouvernement et le rapporté l'autorisation du Gou-
 
 Saint-Siège. Il sera dressé pro- vernement, tant pour l'établiss
 
@@ -15114,8 +15091,8 @@ Saint-Siège. Il sera dressé pro- vernement, tant pour l'établiss
 Aticle 36 Pendantila va et ornements convenables à
 
 cance des sièges, il sera pourvu
-par le métropolitain, et, à son texte en la couleur dtte
-défaut, par le plus ancien des mar Le distinctives réservées
+par le métropolitain, et, à son texte, prendre la couleur et les
+défaut, par le plus ancien des marques distinctives réservées
 
 évêques suffragants, au gouvernement des diocèses.
 
@@ -15129,9 +15106,7 @@ ment. à ce costume la croix pastorale
 
 tains, les chapitres cathédraux Article 44. — Les chapelles
 
-seront tenus, sans délai, de domestiques,les oratoires partidonnér avis au Gouvernement euliers ne pourront être établis
-
-a de la vacance des sièges et des Sans une permission expresse
+seront tenus, sans délai, de domestiques,les oratoires partidonnér avis au Gouvernement culiers ne pourront être établis de la vacance des sièges et des Sans une permission expresse
 
 mesures qui auront été prises du Gouvernement accordée sur
 
@@ -15140,7 +15115,7 @@ mesures qui auront été prises du Gouvernement accordée sur
 Article 38. — Les vicaires gé- nie religieuse maura lieu hors
 néraux qui gouvernent pendant la vacance, ainsi que les métropolitains ou capitulaires, ne se permettront aucune innovation dans les usages et coutumes des diocèses. TITRE III Article 3g. — Il n'y aura qu'une liturgie et un catéchisme pour toutes les églises catholiques de France. Article 4o. — Aucun curé ne pourra ordonner des prières publiques extraordinaires dans sa paroisse sans la permission spéciale de l'évêque. Article 41. — Aucune fête, à l'exception du dimanche, ne pourra être établie sans la permission du Gouvernement. Article 42. — Les ecclésiastiques useront, dans les cérémonies religieuses, des habits et ornements convenables à leur titre; ils ne pourront dans aucun cas, ni sous aucun prétexte, prendre la couleur et les marques distinctives réservées aux évêques. Article 43. — Tous les ecclésiastiques seront habillés à la française et en noir. Les évêques pourront joindre à ce costume la croix pastorale et les bas violets. Article 44- — Les chapelles domestiques, les oratoires particuliers ne pourront être établis sans une permission expresse du Gouvernement accordée sur la demande de l'évoque. Article 45. — Aucune cérémonie religieuse n'aura lieu hors des édifices consacrés au culte
 la vacance, ainsi que les métro- catholique, dans les villes où il
-politains ou capitulaires, ne se des temples destinés à difpermettront aucune innovation férents cultes.
+politains ou capitulaires, ne se y a des temples destinés à difpermettront aucune innovation férents cultes.
 
 ; dans les usages et coutumes Article 46. — Le même temple
 des diocèses. ne pourra être consacré qu'à
@@ -15162,45 +15137,34 @@ Pexception du dimanche, ne Article 49. — Lorsque le Goupourra être établie s
 
 [p. 476] concerteront avec le préfet et établi par les lois de la Répule commandant militaire du blique; on désignera les jours
 lieu, pour le jour, l'heure etle par les noms qu'ils avaient
-mode d'exécution de ces ordon- dans le calendrier des solstices.
+mode d'exécution de ces ordonnances.
 Article 57. — Le repos des
 Article 50. — Les prédications fonctionnaires publics sera fixé
 solennelles appelées sermons, au dimanche.
 et celles connues sous le nom
 de stations de l'avent et du carême, ne seront faites que par TITRE IV
-des prêtres qui en auront obtenu une autorisation spéciale DE LA CIRCONSCRIPTION DES ARde l'évêque. CHEVÊCHÉS, DES ÉVÊCHÉS ET
+des prêtres qui en auront obtenu une autorisation spéciale de l'évêque. Article 51. — Les curés, aux
 prônes des messes paroissiales DESTINÉS AU NOR AS
 prieront et feront prier pour la
-prospérité de la République Section I. — De la circonscripfrançaise et pour les consuls. tion des archevéchés et des
-Article 52. — Ils ne se per- évéchés.
-mettront, dans leurs instruc- À
-recte ou indirecte, soit contre France dix archevéchés ou méles personnes, soit contrelesau- tropoles et cinquante évêchés.
-tres cultes autorisés dans l'Etat. Article 59. — La circonscrip-;
-Article 53. — Ils ne feront au tion des métropoles et des dioprône aucune publication étran- cèses sera faite conformément
-gère à l'exercice du culte, à au tableau ci-joint.
-moins qu'ils n'y soient autorisés par le Gouvernement. Section IL — De la circonArticle 54. — Ils ne donne- scription des paroisses
-ront la bénédiction nuptiale (
+prospérité de la République française et pour les consuls. tion des archevéchés et des
+Article 52. — Ils ne se permettront, dans leurs instructions, aucune inculpation directe ou indirecte, soit contre les personnes, soit contre les autres cultes autorisés dans l'Etat. Article 59. — La circonscrip-;
+Article 53. — Ils ne feront au prône aucune publication étrangère à l'exercice du culte, à au tableau ci-joint.
+moins qu'ils n'y soient autorisés par le Gouvernement. Article 54. — Ils ne donneront la bénédiction nuptiale (
 qu'à ceux qui justifieront, en Article 60. — Il y aura au
 bonne et due forme, avoir con- MOins une paroisse par justice …
 iracté leur mariage devant l'officier civil. Il sera, en outre, établi au-
 à tant de succursales que le beArticle 55. — Les registres soin pourra l'exiger.:
-tenus par les ministres du culte n'étant et ne pouvant être rela- Article 61. — Chaque évêque,
-tifs qu'à l'administration dessa- de concert avec le préfet, récrements,ne pourront, dans au- glera le nombre et l'étendue de
-cun cas, suppléer les registres Ces succursales. Les plans arrê- À
-ordonnés par la loi pour con- tés seront soumis au Gouvernestater l'état civil des Français. ment et ne pourront être mis
+tenus par les ministres du culte n'étant et ne pouvant être relatifs qu'à l'administration des sacrements, ne pourront, dans aucun cas, suppléer les registres Ces succursales. Les plans arrê- À
+ordonnés par la loi pour constater l'état civil des Français. ment et ne pourront être mis
 Article 56. — Dans tous les AN sans sgu AS
 actes ecclésiastiques et religieux, on sera obligé de se ser- Article 62. — Aucune partie
 vir du calendrier d'équinoxe du territoire français ne pourra
 
-[p. 477] être érigée en cure ou en suc- lorisés à recevoir pour l'admicursale sans lautorisation ex- nistration des sacrements. Les
-presse du Gouvernement. projets de règlement rédigés
+[p. 477] être érigée en cure ou en succursale sans l'autorisation expresse du Gouvernement. projets de règlement rédigés
 ù par les évêques ne pourront
-Article 63. — Les prêtres des- &tre Dubai Litrement mis
-. servant les succursales sont à exécution qu'après avoir été
-nommés par les ÉMÉRGES approuvés par le Gouvernement.
-Section III — Des traitements à se
-GES PATATE Article 50. — Tout ecclésiastique pensionnaire de lEtat
-; Article 64. — Le traitement Sera privé de sa pension s'il
+Article 63. — Les prêtres desservant les succursales sont à exécution qu'après avoir été
+nommés par les évêques.
+Section III — Des traitements des ministres Article 64. — Le traitement Sera privé de sa pension s'il
 des archevêques sera de 15.000 refuse, sans cause légitime, les
 francs. fonctions qui pourront lui être
 confiées.
@@ -15210,15 +15174,13 @@ francs. généraux de département sont
 
 autorisés à procurer aux arche-
 
-Article 66. — Les curés seront vêques et évêques un logement
+Article 66. — Les curés seront
 distribués en deux classes. convenable.
 
 Le traitement des curés de la
 première classe sera porté à Article 72. — Les presbytères
 1.500 francs; celui des curés de et les jardins attenants, non
-la seconde classe à 1.000 francs. Article 67. — Les pensions dont ils jouissent, en exécution des lois de l'Assemblée constituante, seront précomptées sur leur traitement. Les conseils généraux des grandes communes pourront, sur leurs biens ruraux ou sur leurs octrois, leur accorder une augmentation de traitement, si les circonstances l'exigent. Article 68. — Les vicaires et desservants seront choisis parmi les ecclésiastiques pensionnés en exécution des lois de l'Assemblée constituante. Le montant de ces pensions et le produit des oblations formeront leur traitement. Article 69. — Les évêques rédigeront les projets de règlement relatifs aux oblations que les minisires du culte sont autorisés à recevoir pour l'administration des sacrements. Les projets de règlement rédigés par les évêques ne pourront être publiés ni autrement mis à exécution qu'après avoir été approuvés par le Gouvernement. Article 70. — Tout ecclésiastique pensionnaire de l'Etat sera privé de sa pension s'il refuse, sans cause légitime, les fonctions qui pourront lui être confiées. Article 31. — Les conseils généraux de département sont autorisés à procurer aux archevêques et évêques un logement convenable. Article 32. — Les presbytères et les jardins attenants, non aliénés, seront rendus aux curés et aux desservants des suc-
-
-Article 67. — Les pensions cursales. A défaut de ces presbydont ils jouissent, en exécution tères, les conseils généraux des
+la seconde classe à 1.000 francs. Article 67. — Les pensions dont ils jouissent, en exécution des lois de l'Assemblée constituante, seront précomptées sur leur traitement. Les conseils généraux des grandes communes pourront, sur leurs biens ruraux ou sur leurs octrois, leur accorder une augmentation de traitement, si les circonstances l'exigent. Article 68. — Les vicaires et desservants seront choisis parmi les ecclésiastiques pensionnés en exécution des lois de l'Assemblée constituante. Le montant de ces pensions et le produit des oblations formeront leur traitement. Article 69. — Les évêques rédigeront les projets de règlement relatifs aux oblations que les minisires du culte sont autorisés à recevoir pour l'administration des sacrements. Les projets de règlement rédigés par les évêques ne pourront être publiés ni autrement mis à exécution qu'après avoir été approuvés par le Gouvernement. Article 70. — Tout ecclésiastique pensionnaire de l'Etat sera privé de sa pension s'il refuse, sans cause légitime, les fonctions qui pourront lui être confiées. Article 31. — Les conseils généraux de département sont autorisés à procurer aux archevêques et évêques un logement convenable. Article 32. — Les presbytères et les jardins attenants, non aliénés, seront rendus aux curés et aux desservants des succursales. A défaut de ces presbytères, les conseils généraux des
 des lois de l'Assemblée consti- communes sont autorisés à leur
 
 tuante, seront précomptées sur procurer un logement et un
@@ -15233,7 +15195,7 @@ l'Etat; elles seront acceptées
 
 Article 68. — Les vicaires et par l'évêque diocésain, et ne
 desservants seront choisis par- pourront être exécutées qu'avec
-les ecclésiastiques pension- lautorisation du Gouvernenés en exécution des lois de ment.
+l'autorisation du Gouvernenés en exécution des lois de ment.
 constituante.
 
 Le montant de ces pensions Article 74. — Les immeubles, à
@@ -15242,43 +15204,38 @@ formeront leur traitement. au logement, et les jardins
 
 attenants, ne pourront être
 
-Article 69. — Les évêques ré- affectés à des titres ecclésiasdigeront les projets de règle- tiques, ni possédés par les
+Article 69. — Les évêques ré- affectés à des titres ecclésiastiques, ni possédés par les
 ment relatifs aux oblations que ministres du culte à raison de
 les ministres du culte sont au- leurs fonctions.
 
 [p. 478] Section IV. — Des édifices des- Article 56, — Il sera établi
-tinés au calte des fabriques pour veiller à
+des fabriques pour veiller à
 l'entretien et à la conservation
-Article 95. — Les édifices an- des temples, à administration
-ciennement destinés au culte des aumônes.
+Article 95. — Les édifices an- des temples, à l'administration des aumônes.
 sus 5 ce tea Le d'édifice disponible pour le
-position des évêques par arrêté le préfet pour la désigne:
-du préfet du département. Une qun édifice convenable.
+position des évêques par arrêté le préfet pour la désignation d'un édifice convenable.
 expédition de ces arrêtés sera
-adressée au conseiller d'Etat (Suit le tableau de la circonchargé de toutes les affaires scriplion des nouveaux archevéconcernant les cultes. chés et évêchés de la France.)
+adressée au conseiller d'Etat (Suit le tableau de la circonscription des nouveaux archevêchés et évêchés de la France.)
 Articles organiques des cultes protestants;
 TITRE PREMIER DISPOSITIONS GÉNÉRALES POUK TOUTES LES COMMUNIONS PROTESTANTES. Article premier. — Nul ne pourra exercer les fonctions du culte s'il n'est Français. Article 2. — Les Eglises protestantes, ni leurs ministres, ne pourront avoir des relations avec aucune puissance ni autorité étrangère. Article 3. — Les pasteurs et ministres des diverses communions protestantes prieront et feront prier, dans la récitation de leurs offices, pour la prospérité de la République française et pour les consuls. Article 4. — Aucune décision doctrinale ou dogmatique, aucun formulaire, sous le titre de confession ou sous tout autre titre, ne pourront être publiés ou devenir la matière de l'enseignement, avant que le Gou-!
 DISPOSITIONS GÉNÉRALES pour vernement en ait autorisé la
 TOUTES LES COMMUNIONS pro- publication ou promulgation. !
 TESTANTES. Article 5. — Aucun changeAge tan Nul ment dans la discipline n'aura
-Arüele premier, — AU: 6 jieu sans la même autorisation. à
+lieu sans la même autorisation. à
 pourra exercer les fonctions du
 culte sil n'est Français. Article 6. — Le Conseil d'Etat
 connaîtra de toutes les entre-
 Article 2. — Les Eglises pro- prises des ministres du culte,
 testantes, ni leurs minisires, ne et de toutes dissensions qui
-pourront avoir des relations pourront s'élever entre ces miavec aucune puissance ni auto- nistres.
-rité étrangère.
+pourront avoir des relations pourront s'élever entre ces ministres.
 Article 7. — Il sera pourvu
 Article 3. — Les pasteurs au traitement des pasteurs des
-ministres des diverses commu- Eglises consistoriales; bien ennions protestantes prieront et tendu qu'on imputera sur ce
+ministres des diverses commu- Eglises consistoriales; bien entendu qu'on imputera sur ce
 feront prier, dans la récitation traitement les biens que ces
 de leurs offices, pour la prospé- Eglises possèdent, et le produit
-rité de la République française desoblationsétablies par lusage
-et pour les consuls. ou par les règlements.
+des oblations établies par l'usage ou par les règlements.
 Article 4. — Aucune décision Article 8. — Les dispositions
-doctrinale ou dogmatique, au- portées par les articles orga:
-eun formulaire, sous le titre de niques du culte catholique sur
+doctrinale ou dogmatique, au- portées par les articles organiques du culte catholique sur
 confession où sous tout autre la liberté des fondations, et sur
 titre, ne pourront être publiés la nature des biens qui peuvent
 
@@ -15287,17 +15244,13 @@ titre, ne pourront être publiés la nature des biens qui peuvent
 À par le Gouvernement.
 Article 9. — Il y aura deux
 académies ou séminaires dans
-… struction des ministres de la
-Confession d'Augsbourg. Article 10. — Il y aura un sé- Section première. — De l'orminaire à Genève, pour l'in- ganisalion générale de ces
-… struction des ministres des Lolises.
+l'Est de la France, pour l'instruction des ministres de la
+Confession d'Augsbourg. Article 10. — Il y aura un séminaire à Genève, pour l'instruction des ministres des Eglises protestantes. (1)
 Article 11. — Les professeurs formées de France auront des
-de toutes les académies ou sé- pasteurs, des consistoires lo-
-::,. 2 » minaires seront nommés par le Caux et des synodes.
+de toutes les académies ou séminaires seront nommés par le Caux et des synodes.
 premier Consul. Article 16. — Il y aura une
 Article 12. — Nul ne pourra Eglise consistoriale pour six
-être élu ministre ou pasteur Mille âmes de la même commu-
-d'une Eglise de la Confession MIOn-
-… dAugsbourg, s'il étudié, Article 17. — Cinq Eglises » pendant un temps déterminé, consistoriales formeront lar-
+être élu ministre ou pasteur Mille âmes de la même communion. Article 17. — Cinq Eglises » pendant un temps déterminé, consistoriales formeront lar-
 … dans un des séminaires fran- rondissement d'un synode.
 çais destinés à l'instruction des
 ministres de cette Confession, Section IL — Des pasteurs et
@@ -15306,22 +15259,21 @@ en bonne forme, constatant son » temps d'étude, sa capacité et Article 18. �
 ses bonnes mœurs. de chaque Eglise sera composé
 Article 13. — On ne pourra du pasteur ou des pasteurs desêtre élu ministre ou pasteur Servant cette Eglise,et d'anciens
 d'une Egliseréformée sans avoir Ou notables laïques, choisis
-|. étudié dans le séminaire de Ge- Parmi les citoyens les plus imnève, si on ne rapporte un POsés au rôle des contributions
-certificat dans la forme énoncée directes; le nombre de ces no_. dans l'article précédent. tables ne pourra être au-dessous
-de six, ni au-dessus de douze:
-sur l'administration et la police ArucIe 19 Le nombre tes
+|. étudié dans le séminaire de Ge- Parmi les citoyens les plus imposés au rôle des contributions
+certificat dans la forme énoncée directes; le nombre de ces notables ne pourra être au-dessous
+de six, ni au-dessus de douze.
+Article 19. — Le nombre tes
 A Te et, ministres ou pasteurs, dans une
 le nombre et la qualité des pro: RSS Pense Rene. me
-fesseurs, sur la manière d'ensei- POUTTA que MARGE sans Fate
-gner et sur les objets d'ensei- lorisation du Gouvernement.
+fesseurs, sur la manière d'ensei- POUTTA que MARGE sans l'autorisation du Gouvernement.
 nement, ainsi que sur la forme Article 20. — Les consistoires
 des certificats ou attestations veilleront au maintien de la
 (1) A dE où fut promulguée cette loi, Genève faisait partie de la
-France plus CRE de théologie protestante fut établie à Monauban, une autre à Paris.
+France plus CRE de théologie protestante fut établie à Montauban, une autre à Paris.
 
-[p. 480] discipline, à l'administrationdes ment, qui les approuvera ou
+[p. 480] discipline, à l'administration des ment, qui les approuvera ou
 biens de lEglise et à celle des les rejettera.
-deniers provenant des aumônes. Article 26 MEN Cas deldéres
+deniers provenant des aumônes. Article 26. — En cas de décès
 Article 21. — Les assemblées ou de démission volontaire, ou
 des consistoires seront prési- de destitution confirmée d'un
 dées par le pasteur ou par le pasteur, le consistoire, formé
@@ -15360,9 +15312,7 @@ de la destitution au Gouverne- mission du Gouvernement, On
 
 [p. 481] DÉCRET DU 26 MARS l85a
 
-donnera connaissance préalable les cultes {ministre des cultes),
-
-: au conseiller d'Etat chargé de qui, dans le plus court délai, en
+donnera connaissance préalable les cultes (ministre des cultes), au conseiller d'Etat chargé de qui, dans le plus court délai, en
 É toutes les affaires concernant fera son rapport au Gouverne-
 À les cultes (ministre des cultes) ment.
 des matières qui devront y être
@@ -15379,10 +15329,7 @@ DISPOSITIONS COMMUNES AUX consistoire, et chaque conseil
 Article premier. — Chaque légué laïque. ;
 
 Paroisse ou section d'Eglise:
-bytéral composé de quatre mem-; Dre ROAD
-de comme le conseil presbytéral.
-
-bres laïques au moins, de sept à
+bytéral composé de quatre membres laïques au moins, de sept à
 
 ARE Après chaque renouvellement,
 
@@ -15392,7 +15339,7 @@ teur ou par l'un des pasteurs. Il y a une paroisse partout où l'Etat rétribue 
 
 y a paroisse ne où Pasteurs qui Sie membres,
 
-et l'élection est Soumise à lagrénue piusieurs ment du Gouvernement.
+et l'élection est Soumise à l'agrément du Gouvernement.
 
 ministrent les paroisses sous de _. FRS Le
 
@@ -15402,24 +15349,24 @@ Pautorité des consistoires. Ils 2; REA
 sont élus par le suffrage parois- 3 à Le
 sial, et renouvelés par moitié S°ixante et dix ans ou qu'il se
 
-tous les trois ans. Sont électeurs se Len pas
+tous les trois ans. Sont électeurs
 
-les membres de PEglise portés en paie
+les membres de l'Eglise portés
 
 sur le registre paroissial ra, après avis du consistoire,
 
 AS lui donner le titre de président
 
-Article 2.— Les conseils pres- honoraire, et le consistoire fera
+Article 2. — Les conseils pres- honoraire, et le consistoire fera
 bytéraux des chefs-lieux de cir- un nouveau choix.
 conscriptions consistoriales recevront du Gouvernement le Article 4£:— Les protestants
-titre de consistoires et les pou- des localités où le Gouvernevoirs qui y sont attachés. ment n'a pas encore institué de
-Dans ce cas, le nombre des pasteur seront rattachés admimembres du conseil presbytéral nistrativement au consistoire le
+titre de consistoires et les pou- des localités où le Gouvernement n'a pas encore institué de
+Dans ce cas, le nombre des pasteur seront rattachés administrativement au consistoire le
 sera doublé. plus voisin.
 
 courir à l'exécution des mesures
 CHAPITRE II prescrites par le présent décret.
-[p. 482] DISPOSITIONS SPÉCIALES A L'ÉGLI- IL 'est compose, ponte la pre
+DISPOSITIONS SPÉCIALES A L'ÉGLI- IL 'est compose, ponte la pre
 sui mière fois, de notables protesSE RÉFORMÉE
 tants, nommés par le GouverArticle 5. — Les pasteurs de nement, et des deux plus anPEglise réformée sont nommés ciens pasteurs de Paris.
 par le consistoire; le conseil Article 7.— Lorsqu'une chaire
@@ -15427,7 +15374,7 @@ presbytéral de la paroisse inté- de professeur de la religion réressée pourr
 liste de trois candidats classés facultés de théologie, le conseil
 par ordre alphabétique. central recueille les votes des
 lee Test tab GONE et Se
-Paris un conseil central des 592 AVIS, au mMmisre,
+Paris un conseil central des son avis, au ministre.
 Eglises réformées de France.
 Ce conseil représente les Egli- CHAPITRE III
 ses auprès du Gouvernement et
@@ -15455,7 +15402,7 @@ demander l'autorisation exigée par le présent décret. Il ne statue que pour
 l'avenir et respecte tout ce qui peut se prévaloir d'une possession utile et
 notoire. »
 
-[p. 483] minal an sera, sur la de- dela même loi (articles organimande des consistoires, donnée ques des cultes protestants).
+[p. 483] minal an sera, sur la demande des consistoires, donnée ques des cultes protestants).
 par nous en notre Conseil Nos préfets continueront de
 d'Etat, sur le rapport de notre ministre des cultes. Article 2. — Nos préfets continueront de donner les autorisations pour l'exercice public temporaire des mêmes cultes. En cas de difficultés, il sera statué par nous en notre Conseil d'Etat. Article 3. — Si une autorisation est demandée pour l'exercice public d'un culte non reconnu par l'Etat, cette autorisation sera donnée par nous en Conseil d'Etat, sur le rapport de notre ministre de l'intérieur, après avis de notre ministre' des cultes. Les réunions ainsi autorisées pour l'exercice public d'un culte non reconnu par l'Etat, sont soumises aux règles générales consacrées par les articles 4, 3a et 5a de la loi du 18 germinal an X (articles organiques du culte catholique) et 2 de la même loi (articles organiques des cultes protestants). Nos préfets continueront de donner dans le même cas les
 ministre des cultes. autorisations qui seront demanArticle 2. — Nos préfets con- done ME
@@ -15463,16 +15410,16 @@ tinueront de donner les auto- CeS GUrteSs
 Vexer Article 4. — Lorsqu'il y aura
 de 2? lieu de révoquer les autorisaA Ste a Lis tions données dans les cas prévus par l'article premier et par
 l'article 3, Paragraphe premier,
-È Article 3. — Si une autorisa- du présent décret, cette révotion est demandée pour lexer- cation sera prononcée par nous
+È Article 3. — Si une autorisa- du présent décret, cette révocation sera prononcée par nous
 cice public d'un culte non re- en Conseil d'Etat. Toutefois,
 connu par l'Etat, cette autorisa- les ministres compétents pourtion sera donnée par nous en ront, en cas d'urgence, et pour
-Conseil d'Etat, sur le rapport cause d'inexécution des condide notre ministre de Pintérieur, tions ou de sûreté publique,
+Conseil d'Etat, sur le rapport cause d'inexécution des conditions ou de sûreté publique,
 après avis de notre ministre suspendre provisoirement lefdes cultes. Les réunions ainsi fet desdites autorisations. La
 autorisées pour l'exercice pu- Suspension cessera de plein
 blic d'un culte non reconnu par droit à l'expiration du délai de
-PEtat, sont soumises aux règles trois mois, si dans ce délai la
-générales consacrées par les révocation n'a été définitivearticles 4, 32 et 52 de la loi du ment prononcée, comme il est
-18 germinal an (articles orga- dit au paragraphe premier du
+l'Etat, sont soumises aux règles trois mois, si dans ce délai la
+générales consacrées par les révocation n'a été définitivement prononcée, comme il est
+18 germinal an X (articles orga- dit au paragraphe premier du
 niques du culte catholique) présent article,
 Avis du Conseil d'État
 (Considérants sur La légalité du Synode général des Églises réformées)
@@ -15520,9 +15467,7 @@ et 30 ne donnent aux consistoires et aux synodes d'arrondissement que des pouvoi
 synodes généraux ;
 
 Que l'Église réformée ne possède aucune autorité autre
-que le synode général, qui puisse édicter, soit les modificas
-
-tions à la discipline prévues par Y'article 5, soit les
+que le synode général, qui puisse édicter, soit les modifications à la discipline prévues par Y'article 5, soit les
 
 verses décisions prévues par l'article 5, soit les diverses
 
@@ -15548,8 +15493,7 @@ d'Augsbourg a des pasteurs, 1° Etre Français ou d'origine
 des inspecteurs ecclésiastiques, française;
 des conseils presbytéraux, des 2 Etre âgé de vingt-cinq ans;
 consistoires, des synodes parti- 3 Etre
-Elle à aussi une faculté de théo- LIST RSO BIENS
-logie. par une faculté française, et
+Elle à aussi une faculté de théologie. par une faculté française, et
 d'un acte de consécration.
 ECCLÉSIASTIQUES oire sur a
 conseil presbytéral.
@@ -15557,33 +15501,30 @@ Article 2. — Chaque circon- La nomination est soumise à
 scription paroissiale a un ou l'agrément du gouvernement.
 plusieurs pasteurs. Dans le cas où le choix du
 
-[p. 486] consistoire donne lieu à une et d'un nombre danciens déréclamation, il est procédé terminé par le synode particucomme il est dit à l'article 21. lier, mais qui ne pourra être
+[p. 486] consistoire donne lieu à une réclamation, il est procédé comme il est dit à l'article 21. lier, mais qui ne pourra être
 Article 5. — Les pasteurs moindre de huit.
-peuvent être suspendus ou des- Article 8. — Le conseil presUtués par le synode particulier, bytéral est élu par les fidèles
+peuvent être suspendus ou destitués par le synode particulier, bytéral est élu par les fidèles
 conformément à la discipline selon les règles actuellement
 ecclésiastique. Les motifs de la en vigueur. Il est renouvelé
 suspension où de la destitution par moitié tous les trois ans.
 seront présentés au Gouvernement qui les approuve ou les rejette. Article 6. — Les inspecteurs ecclésiastiques sont chargés de la consécration des candidats au saint ministère, de l'Installation des pasteurs, de la consécration des églises. Ils ont la surveillance des pasteurs et des Eglises de leur ressort; ils veillent à l'exercice régulier du culte et au maintien du bon ordre dans les paroisses. Ils sont tenus de visiter périodiquement les Eglises. Ils font chaque année au synode particulier un rapport général sur leur circonscription. Ils siègent, en leur qualité, au synode général et sont membres de droit de la commission synodale prévue à l'article ao ci-dessous, mais ils ne la président pas. Ils sont nommés pour neuf ans par le synode particulier et rééligibles. Ils ne peuvent être révoqués que par le synode général. TITRE II DES CONSEILS PRESBYTÉRAUX Article 7. — Chaque Eglise qui ne forme pas à elle seule un consistoire a un conseil presby tarai composé du pasteur ou des pasteurs de la paroisse et d'un nombre d'anciens déterminé par le synode particulier, mais qui ne pourra être moindre de huit. Article S. — Le conseil presbytéral est élu par les fidèles selon les règles actuellement en vigueur. Il est renouvelé par moitié tous les trois ans. Article 9. — Le pasteur ou le
-rejette plus ancien des pasteurs ést
-ï Ê président du conseil presbytéecclésiastiques sont chargés de
-la consécration des candidats Article 10. — Le conseil pres
-au saint ministère, de linstal- bytéral est chargé de veiller à MA
+rejette plus ancien des pasteurs est président du conseil presbytéecclésiastiques sont chargés de
+la consécration des candidats Article 10. — Le conseil presbytéral est chargé de veiller à MA
 lation des pasteurs, de la con- l'ordre, à la discipline et au
 sécration des églises. développement religieux de la
 Ils ont la surveillance des paroisse, à l'entretien et à la
-pasteurs et des Eglises de leur conservation des édifices reliressort; ils veillent à l'exercice Sieux et des biens curiaux. IL
+pasteurs et des Eglises de leur conservation des édifices religieux et des biens curiaux. IL
 régulier du culte et au main- administre les aumônes et ceux
 tien du bon ordre dans les pa- des biens et revenus de
-roisses. communauté qui sont affectés à
+la communauté qui sont affectés à
 Ils sont tenus de visiter pé- l'entretien du culte et des
-riodiquement les Eglises. fices religieux, le tout sous la
+édifices religieux, le tout sous la
 font chaque année au synode Surveillance du consistoire.
-particulier un rapport général Il délibère sur lacceptation
-sur leur circonscription. des legs et donations qui peu-
-Ils siègent, en leur qualité, au vent lui avoir été faits. Il prosynode général et sont mem- pose au choix des consistoires a
-bres de droit de la commission trois candidats pour les foncsynodale prévue à l'article 20 tions de receveur paroissial.
-ci-dessous, mais ils ne la pré- pourra y avoir un recesident pas. veur collectif pour la totalité
-Ils sont nommés pour neuf des paroisses d'une même conans par le synode particulier et Sistoriale ou pour plusieurs
+particulier un rapport général Il délibère sur l'acceptation des legs et donations qui peu-
+Ils siègent, en leur qualité, au vent lui avoir été faits. Il propose au choix des consistoires a
+bres de droit de la commission trois candidats pour les fonctions de receveur paroissial.
+ci-dessous, mais ils ne la pré- pourra y avoir un receveur collectif pour la totalité
+Ils sont nommés pour neuf des paroisses d'une même consistoriale ou pour plusieurs
 rééligibles. Ils ne peuvent être d'entre elles. ‘#4
 révoqués que par le synode ta
 général.
@@ -15591,31 +15532,27 @@ TITRE III La,
 Article 7. — Chaque Eglise est composé de tous les pas
 qui forme pas à elle seule teurs de la circonscription et
 un consistoire a un conseil d'un nombre double d'anciens
-presbyléral composé du pasteur délégués par les conseils pres-w
-ou des pasteurs de la paroisse bytéraux. «
+presbyléral composé du pasteur délégués par les conseils presbytéraux.
 
-[p. 487] Dans le cas où il existerait Les Eglises de l'Algérie peudans une paroisse un titre de vent faire représenter par
+[p. 487] Dans le cas où il existerait dans une paroisse un titre de vent faire représenter par
 pasteur auxiliaire, le synode des délégués choisis dans la
 particulier pourra exceptionnel- mère-patrie.
 lement attribuer au titulaire ï à
-droit de présence et voix déli- Article 18. — En cas durbérative au consistoire. gence, la commission synodale
-: NAN love peut le convoquer en session
+droit de présence et voix délibérative au consistoire. gence, la commission synodale
+peut le convoquer en session
 Article 12. — Le consistoire extraordinaire.
 est renouvelé par moitié tous
-les trois ans. Les membres sortants sont rééligibles. Article i3. — A chaque renouvellement, il élit un président ecclésiastique et un secrétaire laïque. Article 14. — Le consistoire veille au maintien de la discipline, il contrôle l'administration des conseils presbytéraux dont il règle les budgets el arrête les comptes. Il nomme les receveurs des communautés de son ressort; il délibère sur l'acceptation des donations et legs faits au consistoire ou confiés à son administration. Il donne son avis sur les délibérations des conseils presbytéraux qui ont pour objet les donations ou legs faits aux communautés de la circonscription. TITRE IV DES SYNODES PARTICULIERS Article i5. — Les circonscriptions réunies de plusieurs consistoires forment le ressort d'un synode particulier. Article 16. — Le synode particulier se compose de ions les membres des consistoires du ressort. Article 17. — Il se réunit une fois chaque année et nomme son bureau. Les Eglises de l'Algérie peuvent s'y faire représenter par des délégués choisis dans la mère-patrie. Article 18. — En cas d'urgence, la commission synodale peut le convoquer en session extraordinaire. Article 19. — Le synode déli-
-à sortants sont rééligibles. bère sur toutes les questions
-SE ni d'A Etes d'éducation et d'évangélisation, établies par lui ou plaArticle 14. — Le consistoire cées sous son patronage. Il
-: veille au maintien de la disci- statue sur l'acceptation des do-
-ù pline, il contrôle l'administra- nations ou legs qui lui sont
+les trois ans. Les membres sortants sont rééligibles. Article i3. — A chaque renouvellement, il élit un président ecclésiastique et un secrétaire laïque. Article 14. — Le consistoire veille au maintien de la discipline, il contrôle l'administration des conseils presbytéraux dont il règle les budgets el arrête les comptes. Il nomme les receveurs des communautés de son ressort; il délibère sur l'acceptation des donations et legs faits au consistoire ou confiés à son administration. Il donne son avis sur les délibérations des conseils presbytéraux qui ont pour objet les donations ou legs faits aux communautés de la circonscription. TITRE IV DES SYNODES PARTICULIERS Article i5. — Les circonscriptions réunies de plusieurs consistoires forment le ressort d'un synode particulier. Article 16. — Le synode particulier se compose de ions les membres des consistoires du ressort. Article 17. — Il se réunit une fois chaque année et nomme son bureau. Les Eglises de l'Algérie peuvent s'y faire représenter par des délégués choisis dans la mère-patrie. Article 18. — En cas d'urgence, la commission synodale peut le convoquer en session extraordinaire. Article 19. — Le synode délibère sur toutes les questions
+SE ni d'A Etes d'éducation et d'évangélisation, établies par lui ou placées sous son patronage. Il
+veille au maintien de la disci- statue sur l'acceptation des donations ou legs qui lui sont
 tion des conseils presbytéraux faits.
-dont il règle les budgets et Il veille au maintien de la conarrête les comptes. nomme stitution de l'Eglise, à celui de
+dont il règle les budgets et Il veille au maintien de la constitution de l'Eglise, à celui de
 les receveurs des communau- discipline et à la célébration
 tés de son ressort; il délibère du culte.
-sur l'acceptation des donations Il prononce sur toutes les conct legs faits au consistoire ou testations survenues dans lPé-
+sur l'acceptation des donations Il prononce sur toutes les contestations survenues dans lPé-
 confiés à son administration. 11 tendue de la juridiction, sauf
 donne son avis sur les délibé- appel au synode général.
-rations des conseils presbyté-:
-Taux qui ont pour objet les do- Article 20. — Dans l'intervalle
+rations des conseils presbytéraux qui ont pour objet les do- Article 20. — Dans l'intervalle
 nations ou legs faits aux com- de ses sessions, le synode est
 munautés de la circonscrip- représenté par une commission
 tion. synodale prise dans son sein
@@ -15624,49 +15561,44 @@ DES SYNODES PARTICULIERS laïques. Ces quatre derniers
 sont nommés pour six ans.
 Article 15. — Les circonscrip- La commission synodale se
 tions réunies de plusieurs con- renouvelle par moitié tous les
-sistoires forment le ressort d'un trois ans. Les membres sorsynode particulier. lants sont rééligibles.
+sistoires forment le ressort d'un trois ans. Les membres sortants sont rééligibles.
 Article 16. — Le synode par- La commission synodale
 ticulier se compose de tous les nomme son président.
 membres des consistoires du Article ar, La commission
 RCI est chargée de la suite à donner
 Article 17. — se réunit une aux affaires et aux questions
-fois chaque année et nomme qui ont fait l'objet des délibérason bureau. tions du synode.
+fois chaque année et nomme qui ont fait l'objet des délibérations du synode.
 
-[p. 488] Elle transmet au Gouverne- prouve les livres ou formument les nominations de pas- laires liturgiques qui doivent
-teurs faites par les consistoires, servir au culte et à l'enseignelorsque, dans les dix jours de ment religieux.
+[p. 488] Elle transmet au Gouvernement les nominations de pas- laires liturgiques qui doivent
+teurs faites par les consistoires, lorsque, dans les dix jours de ment religieux.
 la nomination, il n'est survenu Il nomme une commission
 aucune réclamation. exécutive qui communique avec
 En cas de réclamation, la com- le Gouvernement. Cette commission synodale en apprécie mission présente, de concert
-le bien ou mal fondé et la sou- avec les professeurs de théolomet, s'il y a lieu, au synode par- gie de la confession d'Augsticulier, qui décide. bourg, les candidats aux chaires
+le bien ou mal fondé et la soumet, s'il y a lieu, au synode par- gie de la confession d'Augsbourg, les candidats aux chaires
 vacantes et aux places de maître de conférences.
 TITRE Il juge en dernier ressort les
-difficultés auxquelles peut donDU SYNODE GÉNÉRAL ner lieu l'application des règlements concernant le régime in-;
-Article 22. — Le synode géné- térieur de Eglise. (
+difficultés auxquelles peut donner lieu l'application des règlements concernant le régime intérieur de Eglise. (
 ral est l'autorité supérieure de à À
-l'Eglise dela Confession d'Augs- Article 26. — Le synode géné-;
-bourg. Il se compose: ral se réunit au moins tous les
+l'Eglise dela Confession d'Augs- Article 26. — Le synode général se réunit au moins tous les
 1° De pasteurs et d'un nombre Paris et à Montbéliard, ou dans
-de laïques double de celui des {ute autre ville désignée par
+toute autre ville désignée par
 pasteurs, élus par les synodes juiÿ peut, pour un motif
 particuliers; grave, et sur la demande de;
-D'un délégué de la faculté l'un des synodes ou du Gouverde théologie. nement, être convoqué extra-;
+D'un délégué de la faculté l'un des synodes ou du Gouvernement, être convoqué extra-;
 Les membres laïques peuvent DRM AMEMENS
-être choisis en dehors de la cir- Article 97. — Le synode géconscription du synode parti- néral peut, si les intérêts de;
-culier. l'Eglise lui paraissent lexiger,
-convoquer un synode consti-
-Article 33. — Les députés au mAiotE des deux
+être choisis en dehors de la cir- Article 97. — Le synode général peut, si les intérêts de l'Eglise lui paraissent lexiger,
+convoquer un synode constituant. La majorité des deux
 Enone sent TenonyenERE tiers au moins du nombre des
-par moitié tous les trois ans;,embres du synode est nécesdans chaque circonscription dune pour cette convocation.
+par moitié tous les trois ans;,embres du synode est nécessaire pour cette convocation.
 synode particulier. Les mem- Le synode constituant sera
 bres sortants sont rééligibles. composé d'un nombre double
-Article 24. — Les synodes par- de celui des membres du synticuliers sont représentés au ode général. À
+Article 24. — Les synodes par- de celui des membres du synode général. À
 synode général en raison de la Article +8. — La loi du 18 ger
 population de leur ressort. Tou- ina (rtitles ocenS STS
-tefois, un synode ne pourra pas minal an (arti te TE
-être représenté par moins de des cultes protestants) et
-quinze membres. cret-loi du 26 mars 1852, portant réorganisation des cultes
+tefois, un synode ne pourra pas minal an X (articles organiques des cultes protestants) et
+le décret-loi du 26 mars 1852, portant réorganisation des cultes
 Article 25. — Le synode gé- protestants, sont abrogés en ce
-néral veille au maintien de la qu'ils ont de contraire aux moconstitution de l'Eglise; il ap- difications ci-dessus arrêtées.
+néral veille au maintien de la qu'ils ont de contraire aux modifications ci-dessus arrêtées.
 
 [p. 489] LOI DU 8 FÉVRIER l83l
 
@@ -15709,7 +15641,7 @@ tres Juifs, il n'y a d'autre différence également contre les étrangers.
 Ordonnance du roi portant règlement pour l'organisation du culte israélite
 Article premier. — Le culte Paragraphe premier. — Du
 . israélite a un consistoire cen- consisloire central
-tral, des consistoires départementaux, des grands-rabbins, Article 5. — Le cnPers
+tral, des consistoires départementaux, des grands-rabbins, Article 5. — Le consistoire
 des rabbins communaux et des oral se compose d'un grandministres officiants. rabbin et d'autant de membres
 laïques
 départementaux.
@@ -15728,15 +15660,14 @@ israélites dans le même dépar- notre approbation.
 
 fonctions des membres laïques
 en proche sur autant de dépar- A ÉRniene
-avoir plus d'un consistoire par EnQUARe Annee;
-département Les membres sortants sont
-rééligibles.
+avoir plus d'un consistoire par Les membres sortants sont
+département. rééligibles.
 
 Article 4. — Les consistoires Article 9. — Le consistoire;
 actuellement existants, leur central nomme son président
 siège et leur circonscription, et son vice-président pour qua- À
 tels qu'ils sont fixés par le décret du 11 décembre 1808, sont
-maintenus. Article 10. — Le consisioire
+maintenus. Article 10. — Le consistoire
 
 Dans le cas où il y aura lieu central est l'intermédiaire entre À
 de former un ou plusieurs con- le ministre des cultes et les
@@ -15745,11 +15676,10 @@ nance royale qui en prononcera Il est chargé de la haute surla création désig
 temps la ville où ils seront israélite.
 établis. Il approuve les règlements
 
-[p. 491] relatifs à l'exercice du culte sure à l'égard des rabbins comdans les temples. munaux.
-Aucun ouvrage d'instruction Il peut prononcer leur suspenreligieuse ne peut être em- sion pour un an au plus.
+[p. 491] relatifs à l'exercice du culte dans les temples. munaux.
+Aucun ouvrage d'instruction religieuse ne peut être em- sion pour un an au plus.
 ployé dans les écoles israélites, Il prononce leur révocation,
-s'il n'a été approuvé par le con- sauf la confirmation de notre
-sistoire central, sur l'avis con- ministre des cultes.
+s'il n'a été approuvé par le consistoire central, sur l'avis con- ministre des cultes.
 forme du grand-rabbin. Il statue sur la révocation
 central a le droit de censure à Sée Par les consistoires déparl'égard des membres laïques enenne
 des consistoires départemen- Article 13. — Le consistoire
@@ -15757,7 +15687,7 @@ taux. central peut être dissous par
 Il peut provoquer, pour des ordonnance royale.
 causes graves, auprès de notre Dans ce cas, l'administration
 ministre des cultes, la révoca- du culte israélite est déléguée,
-tion de ces membres, et même jusqu'à l'installation du noula dissolution d'un consistoire veau consistoire, à une comdépartemental. mission composée de grands-
+tion de ces membres, et même la dissolution d'un consistoire veau consistoire, à une comdépartemental. mission composée de grands-
 . ARE rabbins et de quatre notables
 Article 12. — Le consistoire désignés par notre ministre des
 central délivre seul les diplômes
@@ -15765,17 +15695,17 @@ de second degré pour
 Fexercice des fonctions rabbiniques, sur le vu des certificats Paragraphe 2. — Des
 d'aptitude obtenus conformé- consistoires départementaux
 ment au règlement du 15 octo- Article 14. — Chaque consisbre 1832. toire départemental se compose
-donne son avis sur la Gun grand-rabbin de la cirnomination des rabbins dépar- conscription et de quatre memtementaux et communaux. bres laïques, dont deux au
+donne son avis sur la nomination des rabbins départementaux et communaux. Il
 peut, sur la proposition du sont choisis parmi les
 consistoire départemental, et Labitants de la ville où siège le
 avec l'approbation de notre eonsistoire.
 ministre des cultes, ordonner
 le changement de résidence Article 15. — Le grand-rabbin
 des rabbins communaux dans le ressort du consistoire. » Le consistoire central a le droit de censure à l'égard des grands -rabbins consistoriaux, mais seulement sur la plainte de leurs consistoires respectifs. Il peut provoquer auprès de notre ministre des cultes leur suspension ou leur révocation, suivant les cas. Il a directement, après avoir pris l'avis du consistoire et du grand-rabbin, le droit de censure à l'égard des rabbins communaux. Il peut prononcer leur suspension pour un an au plus. Il prononce leur révocation, sauf la confirmation de notre ministre des cultes. Il statue sur la révocation des ministres officiants, proposée par les consistoires départementaux. Article i3. — Le consistoire central peut être dissous par ordonnance royale. Dans ce cas, l'administration du culte israélite est déléguée, jusqu'à l'installation du nouveau consistoire, à une commission composée de grands-rabbins et de quatre notables désignés par notre ministre des cultes. Paragraphe 2. — Des consistoires départementaux Article 14. — Chaque consistoire départemental se compose d'un grand-rabbin de la circonscription et de quatre membres laïques, dont deux au moins sont choisis parmi les habitants de la ville où siège le consistoire. Article i5. — Le grand-rabbin et les membres laïques sont
-le ressort du consistoire. élus par l'assemblée des notaLe consistoire central a le bles de la circonscription.
-grands-rabbins consistortaux, Article 10. — Les membres
-mais seulement sur la plainte laïques sont choisis parmi Jes
-de leurs consistoires respectifs. HODIERUAENNCR Con
+le ressort du consistoire. élus par l'assemblée des notables de la circonscription.
+Article 10. — Les membres
+mais seulement sur la plainte laïques sont choisis parmi les
+de leurs consistoires respectifs.
 Il peut provoquer auprès de Article 17. — La durée des
 notre ministre des cultes leur fonctions des membres laïques
 suspension ou leur révocation, est de 4 ans.
@@ -15784,37 +15714,31 @@ Il a directement, après avoir par moitié tous les deux ans.
 pris l'avis du consistoire et du Les membres sortants peuvent
 grand-rabbin, le droit de cen- être réélus.
 
-[p. 492] Article 18. — Le consistoire à former tant contre le grandnomme son président et son rabbin que contre les rabbins
+[p. 492] Article 18. — Le consistoire nomme son président et son rabbin que contre les rabbins
 vice-président pour deux an- de sa circonscription.
 nées. Il fait, sur l'approbation du
 È dent consistoire central, les règle-
-Article 19. — Le consistoire a;5ents concernant les cérémo-
-Padministration Le police des nies religieuses relatives aux À
-temples de sa circonscription ishumations et à l'exercice du
-RSS RER DUECRER Si 550" culte dans tous les temples de
-ciations pieuses qui s'y ratta- son ressort,
-chent. Il est chargé de veiller: à
+Article 19. — Le consistoire a l'administration et la police des nies religieuses relatives aux À
+temples de sa circonscription ishumations et des établissements et associations pieuses qui s'y rattachent. Il est chargé de veiller: à
 délivre les diplômes du qu'il ne soit donné aucune
 premier degré pour l'exercice struction ou explication de la
 des fonctions rabbiniques, sur loi qui ne soit conforme aux;
-le pu des certificats énoncés réponses de l'assemblée génédans Particle 12. Roues rale des israélites, converties
+le pu des certificats énoncés dans l'article 12. Il
 représente en justice les décisions doctrinales par le
 synagogues de son ressort, et grand sanhédrin; » à ce qu'ilne
-exerce en leur nom les droits forme, sans autorisation, auqui leur appartiennent, sous la &une assemblée de prières.;
+exerce en leur nom les droits qui leur appartiennent, sous la &une assemblée de prières.;
 réserve portée à l'article
 Il nomme les commissions Article 21. — Le consistoire
 destinées à procéder à l'élection institue, par délégation, auprès
 des rabbins communaux et des de chaque temple, et selon les
 ministres officiants ainsi qu'il besoins, soit un commissaire
 est réglé par les articles 48 et administrateur, soit une commission administrative agissant
-Il donne au consistoire cen- sous sa direction et sous son
-tral son avis sur ces élections. autorité.
-11 nomme le mohel etle scho- Le commissaire ou la commishet pour le chef-lieu consistorial sion rend compte annuellement à
-sur l'avis du grand-rabbin, et, de sa gestion au consistoire dépour les autres communes, sur partemental..
+Il donne au consistoire central son avis sur ces élections. autorité.
+11 nomme le mohel et le schohet pour le chef-lieu consistorial sion rend compte annuellement à
+sur l'avis du grand-rabbin, et, pour les autres communes, sur partemental..
 le certificat du rabbin du ressort,
 confirmé par le grand-rabbin. Article 22. — Chaque année,
-Les nominations sont révoca- le Consistoire adresse au préfet
-bles par le consistoire,sur l'avis Un rapport sur la situation modu grand-rabbin. rale des établissements de SUR rité, de bienfaisance ou de reliArticle 20. — Le consistoire 4 sion spécialement destinés aux
+Les nominations sont révocables par le consistoire,sur l'avis du grand-rabbin. Article 20. — Le consistoire 4 sion spécialement destinés aux
 le droit de suspension à l'égard israélites.
 des ministres officiants, après!
 avoir pris l'avis du commissaire Article 23. — Les consistoires
@@ -15822,21 +15746,17 @@ administrateur ou de la com- départementaux peuvent être
 mission administrative ci-après dissous par arrêté de notre miinstituée. nistre des cultes.
 Il propose, quand il y a lieu, Dans ce cas, l'administration
 leur révocation au consistoire des affaires de la circonscripcentral. tion est déléguée, jusqu'à Pin-
-Il adresse au consistoire cen- À stallation d'un nouveau consistral les plaintes qu'il peut avoir toire, à une commission [p. 493] composée du grand-rabbin consis- appartiennent à Pune des catétorial et de quatre notables dé- gories suivantes:
-par le consistoire cen- 1° Les fonctionnaires publics
-de l'ordre administratif;
-Paragraphe 3. — Dispositions Les fonctionnaires de l'orcommunes au consistoire cen- dre judiciaire;
-tral et aux consistoires dépar- 3 Les membres des conseils
-tementaux. généraux, des conseils d'arrondissement et des conseils muArticle 4. — La nomination nicipaux;
-liste électorale et du jury;
+Il adresse au consistoire central les plaintes qu'il peut avoir toire, à une commission [p. 493] composée du grand-rabbin consistorial et de quatre notables désignés
+par le consistoire central.
+Paragraphe 3. — Dispositions communes au consistoire central et aux consistoires dépar- 3 Les membres des conseils
+tementaux. généraux, des conseils d'arrondissement et des conseils muArticle 4. — La nomination des membres laïques des consistoires est soumise à notre
 agrément.
 L'époque de leur entrée en 5° Les officiers de terre et de
-fonctions est fixée au premier Mer, en activilé et en retraite;
+fonctions est fixée au premier mer, en activité et en retraite;
 janvier. 4: 6 Les membres des chambres
 Le père, le fils ou les petits- de commerce et ceux qui font
 fils, le beau-père, les gendres partie de la liste des notables
-et les frères ou beaux-frères ne commerçants;
-bres d'un consistoire. cine Bree ne RUE
+et les frères ou beaux-frères ne peuvent être ensemble membres d'un consistoire. cine Bree ne RUE
 Pour le premier renouvellement,
 la série des membres Les professeurs dans les
 sortants est désignée par la facultés et dans les collèges
@@ -15849,16 +15769,16 @@ Article 25. — Il y pour cha- départemental et du préfet, et
 que circonscription consisto- ce, jusqu'à concurrence du
 riale, un corps de notables sixième de la liste totale, les
 chargés d'élire: 1° le grand- israélites qui ne seraient pas
-rabbin consistorial; les mem- compris dans ces catégories, et
-bres laïques du consistoire dé- qui, par leurs services, se separtemental; 3° un membre laï- raient rendus dignes de celte
+rabbin consistorial; 2° les mem- compris dans ces catégories, et
+bres laïques du consistoire dé- qui, par leurs services, se seraient rendus dignes de celte
 que du consistoire central; distinction.
-deux délégués ROUTE Pélectio Article 28. — Nul ne fera pardu grand-rabbin du consistoire tie de la liste des notables sil
+4° deux délégués pour l'élection Article 28. — Nul ne fera partie de la liste des notables sil
 central, ainsi qu'il est dit en qualité de Français, s'il a
-Vautiele {2 subi une condamnation crimiArticle 26. — Font partie du nelle ou une des condamnations
+l'article 42. subi une condamnation criminelle ou une des condamnations
 corps de notables les israélites correctionnelles portées aux
 âgés de 25 ans accomplis, et qui articles 401, 405 et 408 du code
 
-[p. 494] pénal, s'il est failli non réhabi- moitié au moins de la liste tolité, et s'il west depuis deux tale.
+[p. 494] pénal, s'il est failli non réhabi- moitié au moins de la liste lité, et s'il n'est depuis deux tale.
 ans au moins domicilié dans la Si ce nombre n'est pas atteint,
 circonscription consistoriale. une seconde réunion est conArticle 29. — Les listes seront; es A
 dressées par les consistoires; a SAONE
@@ -15872,7 +15792,7 @@ sera statué par le préfet, sur s'élèvent touchant les opéraVavis du consist
 cours à notre ministre des voix du président est préponcultes par la voie adminisira- dérante:;
 tive. Le ministre prononcera Les réclamations contre la
 définitivement, sur l'avis du décision du bureau ne sont pas
-consistoire central. DUSDEDENSE EMes on portées
+consistoire central. suspensives. Elles sont portées,
 
 Les listes arrêtées par le pré- parle Voie administratives de-;
 fet serviront pour un an. vant notre Ministre des Cultes,
@@ -15895,57 +15815,53 @@ membres du consistoire. toires départementaux est faite
 par le préfet, qui reçoit, de la
 Article 31. — L'assemblée des part de chaque membre, le sernotables est convoquée par le ment prescrit par la loi du
 
-consistoire départemental, sur août 1330.
-Vautorisation du préfet du dé- Le serment est prononcé en
+consistoire départemental, sur août 1830.
+l'autorisation du préfet du dé- Le serment est prononcé en
 
-partement, pour procéder aux jevant la main, sans autre for-.
+partement, pour procéder aux levant la main, sans autre for-.
 
 Article 37. — Si le consis-
 
 Article 32. — Les élections toire se refusait à Vaccomplisont lieu à la majorité absolue sement des obligations qui lui
 des membres présents. sont imposées par la présente
 
-Le nombre des membres pré- section, il y serait pourvu par;
+Le nombre des membres pré- section, il y serait pourvu par
 sents au vote doit être de la le préfet.
 
 TITRE tables de toutes les circonscriptions nomment, à l'époque fixée
 [p. 495] TITRE II
 DES MINISTRES DU CULTE par le Consistoire central, cha-
 : cune deux délégués pour proParagraphe premier. — Du céder, conjointement avec les
-Grand-Rabbin du Consistoire membres du Consistoire cencentral. tral, à l'élection du Grand-RabArticle 38. — Le Grand-Rabbin.
+Grand-Rabbin du Consistoire central. Article 38. — Le Grand-Rabbin.
 bin à droit de surveillance et Article 41. — Les délégués
 d'admonition à l'égard de tous $ont choisis parmi les Rouble
-les ministres du culteisraélite. de la circonscription où parmi
+les ministres du culte israélite.
 Il a droit d'officier et de pré- ceux du collège de Paris.
-cher dans toutes les synago- Si plusieurs collèges choisisgues de France. sent à Paris le même délégué,
+cher dans toutes les synagogues de France. sent à Paris le même délégué,
 Aucune délibération ne peut Je Consistoire central tire au
 être prise par le Consistoire Sort circonscription dont le
-central, concernant les objets membre élu sera le représenreligieux ou du culte, sans l'ap- tant. Les autres ont à nommer
+central, concernant les objets religieux ou du culte, sans l'ap- tant. Les autres ont à nommer
 probation du Grand-Rabbin. un nouveau délégué.
-Néanmoins, en cas de dissentiment entre le Consistoire cen- Article 42. — La présidence de
-tral et son Grand-Rabbin, le l'assemblée des délégués et des
-Grand-Rabbin du Consistoire membres du Consistoire cende Paris est consulté. tral, réunis pour procéder à
-Si les deux Rabbins diffèrent lélection, appartient au Présidavis, le plus ancien de nomi- dent du Consistoire central.
-nation des Grands-Rabbins con- Le plus jeune des membres
+Néanmoins, en cas de dissentiment entre le Consistoire central et son Grand-Rabbin, le l'assemblée des délégués et des
+Grand-Rabbin du Consistoire de Paris est consulté. tral, réunis pour procéder à
+Si les deux Rabbins diffèrent d'avis, le plus ancien de nomination des Grands-Rabbins con- Le plus jeune des membres
 sistoriaux est appelé à les dé- remplit les fonctions de Secré-
 partager. taire.
 Article 39. — Le Grand-Rab- L'élection a lieu à la majorité
 Destin rte absolue des voix et au scrutin
 À secret. Elle nest valable qu'auNul ne peut être Grand-Rabbin
-s'il n'est âgé de quarante RAS UUNZe ETOMOECS A
-ans accomplis, muni d'un di- MOMSY ons COOL;
-plôme de second degré rabbin- Le DER éxbal de Pélection
+s'il n'est âgé de quarante
+ans accomplis, muni d'un diplôme de second degré rabbinnique, délivré conformément au Règlement du 15 octobre
 1832, et s'il n'a rempli pendant Central.
 dix ans au moins les fonctions
-de Rabbin communal, ou pen- Paragraphe 2. — Des Grandsdant cinq ans celles de Grand- Rabbins des Consistoires dé-
-Rabbin consistorial ou de pro- partementaux.
-fesseur à PEcole centeele rabbi- Article 43. — Les Grands-Rabnique: Néanmoins, ges CES bins des Consistoires départenine Hors ne Seront mentaux ont droit de surveilexigibles qu'à partir de 1850. lance sur les Rabbins et sur les
-Article 40. — En cas de décès ministres officiants de leur cirou de démission du Grand- conscription.
+de Rabbin communal, ou pendant cinq ans celles de Grand- Rabbins des Consistoires dé-
+Rabbin consistorial ou de professeur à l'Ecole centrale rabbinique. Néanmoins, ces deux dernières conditions ne seront exigibles qu'à partir de 1850. lance sur les Rabbins et sur les
+Article 40. — En cas de décès ou de démission du Grand- conscription.
 Rabbin, les Assemblées de no- ont droit d'officier et de
 
 [p. 496] prêcher dans tous les temples aucun cas, ne peut être au-desde leur circonscription. sous de cinq.
-Article 44. — Nul ne peut être LE COnSISLOITE deb temental
-Grand-Rabbin consistorial s'il MÉTÉNEU LE PROCÉE Vera ne
+Article 44. — Nul ne peut être Le consistoire départemental
+Grand-Rabbin consistorial s'il transmet le procès-verbal de
 n'est âgé de trente ans, et s'il l'élection, avec les pièces à l'apwest porteur d'un diplôme de A
 derbi probation denotre Ministre des
 Article 45. — Les Grands- Cultes.
@@ -15954,8 +15870,8 @@ ceux des Grands-Rabbins Choisis parmi les élèves de
 des autres circonscriptions qui l'école centrale rabbinique pourse font inscrire au siège du vus du diplôme exigé.
 Consistoire; parmiles Rabbins Si l'école ne fournit pas un
 en fonctions sortis de l'école nombre de candidats suffisant,
-centrale rabbinique; 3 parmi tout israélile remplissant les
-les Rabbins ayant cinq ans Conditions prescrites par Pardexsreice, quand ils ne sontpas ticle 47 ci-dessus peut être admis
+centrale rabbinique; 3 parmi tout israélite remplissant
+les Rabbins ayant cinq ans Conditions prescrites par Pardexsreice, quand ils ne sont pas ticle 47 ci-dessus peut être admis
 élèves de cette école, et parmi Comme candidat.!
 les professeurs de la même
 école. Leur nomination est sou- Paragraphe 4. — Des Ministres
@@ -15965,11 +15881,11 @@ communaux ministre officiant s'il west âgé
 4 de vingt-cinq ans,et s'il ne proArticle 46. — Les Rabbins Quit un certificat du grand-rabofficient et prêchent dans les bin de la circonscription, attes- à
 temples de leur ressort. tant qu'il possède les connais-;
 Article 47. — Nul ne peut être sances religieuses suffisantes.
-Rabbin s'il n'est âgé de vingt- Le consistoire central détercinq ans accomplis, et porteur Minera la forme de ces certifi-
+Rabbin s'il n'est âgé de vingt- Le consistoire central détercinq ans accomplis, et porteur minera la forme de ces certifi-
 d'un diplôme du premier degré
 rabbinique. Article 51. — Les ministres
 Article 48. — Les rabbins sont élus par une assemblée de notables désignés par le consistoire départemental et choisis de préférence parmi les notables du ressort. Le commissaire administrateur ou le président de la commission administrative préside cette assemblée. Le consistoire règle, suivant l'importance du ressort à desservir, le nombre des membres qui la composent, lequel, en aucun cas, ne peut être au-dessous de cinq. Le consistoire départemental transmet le procès-verbal de l'élection, avec les pièces à l'appui, au consistoire central. La nomination est soumise à l'approbation de notre Ministre des Cultes. Article 49- — Les rabbins sont choisis parmi les élèves de l'école centrale rabbinique pourvus du diplôme exigé. Si l'école ne fournit pas un nombre de candidats suffisant, tout israélite remplissant les conditions prescrites par l'article 4? ci-dessus peut être admis comme candidat. Paragraphe 4- — Des Ministres officiants Article 5o. — Nul ne peut être ministre officiant s'il n'est âgé de vingt-cinq ans, et s'il ne produit un certificat du grand-rabbin de la circonscription, attestant qu'il possède les connaissances religieuses suffisantes. Le consistoire central déterminera la forme de ces certificats. Article 5i. — Les ministres officiants sont élus dans la for-
-, élus par une assemblée de no- me déterminée par Particle
+, élus par une assemblée de no- me déterminée par l'article 48.
 tables désignés par le consis- Leur élection est confirmée
 toire départemental et choisis par le consistoire central.
 de préférence parmi les nota- Le consistoire départemental
@@ -15982,12 +15898,11 @@ l'importance du ressort à des- approuvées; il indique les jus
 servir, le nombre des membres tifications produites parles nouqui la composent, lequel, en veaux titulaires.
 
 ,
-: ALES Article 55. — Toutes entrepriFun 7 Mohel ses des [p. 497] ministres du culte israé-
-GAL CRONE lite, toutes discussions qui
+: ALES Article 55. — Toutes entrepriFun 7 Mohel ses des [p. 497] ministres du culte israélite, toutes discussions qui
 Article 5. — Nul ne peut pourront s'élever entre ces miexercer les fonctions de mohel nistres, toute atteinte à lexeret de schohet s'il nest pourvu €ice du culte et à la liberté gad'une autorisation spéciale du rantie à ces ministres, nous
 consistoire de la circonscrip- seront déférées en notre Contion. seil d'Etat, sur le rapport de
 Le mohel et le schohet sont notre Ministre des Cultes, pour
-soumis, dans l'exercice deleurs être par nous slatué ce quil
+soumis, dans l'exercice de leurs être par nous statué ce qu'il
 fonctions, aux règlements
 noie Céparlemes Article 56. — Nul ministre du
 . NÉSNN ASISLOE culte israélite ne peut donner
@@ -16002,9 +15917,9 @@ ion religi ans les
 nuptiale qu'à ceux
 qui justifient avoir contracté Article 57.— Nul ne peut être
 mariage devant officier de nommé grand-rabbin, rabbin
-La bénédiction nuptiale n'est s'il nest Français.
+La bénédiction nuptiale n'est s'il n'est Français.
 donnée que dans l'intérieur du Des dispenses d'âge peuvent
-temple,saufle cas d'autorisation être accordées aux grands-rabspéciale accordée par le consis- bins, aux rabbins communaux
+temple, sauf le cas d'autorisation être accordées aux grands-rabspéciale accordée par le consis- bins, aux rabbins communaux
 toire départemental. et aux ministres officiants, par
 Les ministres du culte assis- notre Ministre des Cultes, sur
 teront aux inhumations,suivant la proposition du consistoire
@@ -16018,46 +15933,36 @@ une autorisation expresse du la loi du août 1830. Le serment
 Gouvernement. du grand-rabbin du consistoire
 
 [p. 498] central est prêté entre les mains Article 63. — Tout chef de fade notre Ministre des Cultes. mille peut, en rapportant l'avis
-favorable du consistoire dépar-
-; es Done nee procédé, temental, obtenir ne
-“loue de che ce de d'ouvrir un oratoire chez lui et
+favorable du consistoire départemental, obtenir l'autorisation de che ce de d'ouvrir un oratoire chez lui et
 ES y ANS : à ses frais.
 tion, à l'installation des rabbins
-et des ministres officiants. Cetteautorisation sera donnée
-Procès-verbal de cette instal- ÉRLE ces tétng
-lation est transmis, en double tre Ministre des Cultes,
+et des ministres officiants. Cette autorisation sera donnée
+Procès-verbal de cette installation est transmis, en double tre Ministre des Cultes.
 expédition, par le consistoire départemental, au consistoire
-central et au préfet du départe- TITRE
-ment où réside le nouveau tituisraélites ne peuvent, sans auDES CIRCONSCRIPTIONS RABBINI- lorisation préalable, intenter
+central et au préfet du département où réside le nouveau titulaire. TITRE III DES CIRCONSCRIPTIONS RABBINI- lorisation préalable, intenter
 fendre, accepter des donations
-Article 60. — Il ne peut être et legs, en faire l'emploi, venétabli aucune nouvelle circon- dre ou acheter.
-scription rabbinique, ni être fait
-tuellement existantes,qu'en ver- liste générale des notables dans
-tu de notre autorisation, donnée Chaque circonscriplion consissur le rapport de notre Ministre toriale, il sera procédé au
-des Cultes, et sur l'avis du con- nouvellementintégral des mem.
-sistoire central, des communes bres laïques du consistoire cenintéressées et du préfet du dé- tral et des consistoires départe-
+Article 60. — Il ne peut être établi aucune nouvelle circonscription rabbinique, ni être fait
+aucune modification aux circonscriptions rabbiniques actuellement existantes,qu'en ver- liste générale des notables dans
+tu de notre autorisation, donnée sur le rapport de notre Ministre toriale, il sera procédé au
+des Cultes, et sur l'avis du consistoire central, des communes intéressées et du préfet du dé- tral et des consistoires départe-
 partement. mentaux.
 à À Les membres nouvellement
-Article 61. — Dans la ville éjus entreront en fonctions imcheflieu du consistoire dépar- mnédiatement après que leur
-iemental peut étre adjoint k(0tionlaurd ete Content par
-sieurs rabbins communaux, se- sa
-‘lon les besoins de la population. 1 Suns pos enenunes!
-Test tata lentes ement périodique, leur entrée
-gard par:
+Article 61. — Dans la ville chef-lieu du consistoire départemental, il peut étre adjoint au grand-rabbin un ou
+plusieurs rabbins communaux, se- sa
+‘lon les besoins de la population. Il est statué à cet égard par
 ordonnance royale. en fonctions
-du 1% janvier qui suivra leur
+ne comptera que du 1er janvier qui suivra leur
 Article 62. — Il ne peut être installation.
 créé de titre de ministre officiant à la charge de l'Etat que Article 66. — Continueront à
 par un arrêté de notre Ministre être observés, dans toutes les
 des Cultes, sur la demande du consistoire départemental et l'avis du consistoire central et du préfet. Article 63. — Tout chef de famille peut, en rapportant l'avis favorable du consistoire départemental, obtenir l'autorisation d'ouvrir un oratoire chez lui et à ses frais. Cette autorisation sera donnée par nous, sur le rapport de notre Ministre des Cultes. TITRE IV DISPOSITIONS DIVERSES Article 64. — Les consistoires israélites ne peuvent, sans autorisation préalable, intenter une action en justice ou.y défendre, accepter des donations et legs, en faire l'emploi, vendre ou acheter. Article 65. — Aussitôt après la formation et la clôture de la liste générale des notables dans chaque circonscription consistoriale, il sera procédé au renouvellement intégral des membres laïques du consistoire central et des consistoires départementaux. Les membres nouvellement élus entreront en fonctions immédiatement après que leur élection aura été confirmée par nous. Néanmoins, pour le renouvellement périodique, leur entrée en fonctions ne comptera que du ior janvier qui suivra leur installation. Article 66. — Continueront à être observés, dans toutes les dispositions qui ne sont pas
-consistoire départemental et contraires à la présente ordonl'avis du consistoire central et nance, les décrets des 179 mars (4
+consistoire départemental et contraires à la présente ordonnance, les décrets des 179 mars (4
 du préfet. et 11 décembre 1808, les [p. 499] ordon-
-nances royales des 29 juin 1819, l'exécution de la présente août 1823, 6 août 1831, 19 juil- donnance, qui sera insérée au
-let et 31 décembre 1841. Bulletin des Lois.
+nances royales des 29 juin 1819, l'exécution de la présente août 1823, 6 août 1831, 19 juillet et 31 décembre 1841. Bulletin des Lois.
 Article 67. — Notre Garde des Au PAS de Neuilly, le
 Sceaux, ministre de la justice Mai des cultes, est chargé de Signé: LOUIS-PHILIPPE
 A tous nos vénérables Frères, les Patriarches, les Primats,
-les Archevèques et Évèques en grâce et en communion avec
+les Archevêques et Évèques en grâce et en communion avec
 le Siège Apostolique.
 PIE IX, PAPE.
 VÉNÉRABLES FRÈRES,
@@ -17077,7 +16982,7 @@ les cultes protestants;,
 3° Le décret du 17 mars 1808 et la loi du 8 février 1831 sur
 le culte israélite;
 
-5° Les articles 100 et 101, les paragraphes 11 et 12 de larticle 136 de la loi du 5 avril 1884.
+5° Les articles 100 et 101, les paragraphes 11 et 12 de l'article 136 de la loi du 5 avril 1884.
 
 XII. — Le projet Combes et la Commission
 
@@ -17218,7 +17123,7 @@ ainsi rédigé:
 culte. «
 
 Les établissements publics des cultes actuellement reconnus
-sont supprimés, sous réserve des dispositions énoncées à lar- À
+sont supprimés, sous réserve des dispositions énoncées à l'article 3.
 
 « Seront également supprimées des budgets de l'État, des [p. 531] dépar-
 

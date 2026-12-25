@@ -243,7 +243,7 @@ C'est, d'abord, dans leur Histoire de la Société fran- A
 , çaise pendant la Révolution, que les Goncourt écrivent:
 « Ne vous laissez pas tromper à ces Due à ces £2.2
 qui ne sont pour ainsi dire qu'une manière de ponctuation; surmontez le dégoût, et vous trouverez au delà de
-ce parler de la Râpée, une tactique habile, un adroïit
+ce parler de la Râpée, une tactique habile, un adroit
 alléchement pour le populaire, une mise à sa portée des
 thèses gouvernementales et des propositions abstraites
 
@@ -558,7 +558,7 @@ la colonne. (1) C'est déjà quelque chose... Une autre
 plus dénonciatrice encore. La carte verte délivrée par
 la Commune, sorte de coupe-file que l'on ne donnait
 (1) On trouvera la reproduction de cette carte, délivrée par le
-major de la place Vendôme, page 284 de l'album l'/noasion, le Siège,
+major de la place Vendôme, page 284 de l'album l'Invasion, le Siège,
 la Commune, par Armand Dayot.
 
 [p. 35] qu'à bon escient. Elle indique mes nom et prénoms,
@@ -585,9 +585,7 @@ blondinette de trois ou quatre ans dont je caresse
 les boucles folles, comme si j'étais un habitué de la
 maison. Allez donc me prendre avec cela pour un
 insurgé.…
-Tridon A à membre de la Commune (5° arrondissement). Auteur des Hébertistes. Né à Dijon en 1841, député (démissionnaire) à l'Assemblée de Bordeaux. Mort à Bruxelles (1891).
-
-1 une journee
+Tridon A à membre de la Commune (5° arrondissement). Auteur des Hébertistes. Né à Dijon en 1841, député (démissionnaire) à l'Assemblée de Bordeaux. Mort à Bruxelles (1871).
 [p. 36] pavés maudits —
 Nous remontons au quartier, hein? dis-je à l'ami
 qui m'accompagne.
@@ -717,7 +715,7 @@ quadruple galon d'argent.
 
 Je me sens saisir le bras. C'est un ami, Henri Bellenger, rédacteur au Cri du Peuple de Vallès. (1)
 
-(1) Vallés (Jules). Membre de la Commune (5° arrondissement),
+(1) Vallès (Jules). Membre de la Commune (5° arrondissement),
 
 . une Journée
 [p. 40] Je lui conte rapidement ce que j'ai fait depuis notre
@@ -844,7 +842,7 @@ défaite, on ne prononce le nom qu'avec terreur. Je ne
 suis qu'à l'antichambre. C'est déjà l'abattoir, avec des
 paquets grands ouverts étalés sur le sol et d'où s'échappent des vêtements, des armes, des papiers...
 Je suis debout, attendant je ne sais quoi. L'homme au
-brassard nous a quittés. Il ne nv'a rien demandé. A mon
+brassard nous a quittés. Il ne m'a rien demandé. A mon
 ami non plus. Pourquoi diable nous at-il donc mis la
 main au collet? Certainement nous n'étions pas dénoncés d'avance. Il ne nous connaissait ni l'un ni l'autre.
 C'est une erreur, et bien sûr, dès que nous allons donner nos noms — de faux noms comme de juste — on va
@@ -1272,7 +1270,7 @@ avant moi...
 Je fixe toujours le sabre, dont je ne puis détacher
 
 mes yeux. Je le scrute dans ses moindres détails. Je
-voudrais nvassurer que c'est le sabre d'un autre,
+voudrais m'assurer que c'est le sabre d'un autre,
 
 (1) Maître (Gustave), chef du 205° bataillon fédéré, puis chef du
 bataillon des Enfants du Père Duchéne. Ce bataillon était caserné à
@@ -1288,8 +1286,7 @@ devise en gros caractères: « Vive le Roi! »
 Certainement, il serait difficile de rencontrer deux
 sabres semblables dans les deux armées en ce moment
 encore en présence. Découvert un jour dans une armoire
-du Palais de Justice, où il devait sommeiller depuis À
-mombre d'années, ce sabre étrange, qui avait orné le:
+du Palais de Justice, où il devait sommeiller depuis nombre d'années, ce sabre étrange, qui avait orné le:
 flanc d'un garde du corps de Louis XVIII ou de
 Charles était venu échouer à la caserne de la Cité,
 en face de Notre-Dame.
@@ -1347,7 +1344,7 @@ aux manches de lustrine qui tenait le rôle d'assesseur.
 — Vous vous appelez bien X..… (le nom n'est point
 resté dans ma mémoire) et vous demeurez rue Malebranche!
 — Oui, répondit la femme.
-— Où est votre mari? conjinua le greffier.
+— Où est votre mari? continua le greffier.
 — Je ne sais pas, répondit plus doucement la femme.
 Je ne sais pas.
 — Il s'est battu?
@@ -1357,7 +1354,7 @@ derniers !
 La jeune femme sentait s'enfoncer de plus en plus le:
 fer dans la plaie. Le prévôt ne la quittait point du regard.
 — Allons! Avouez, avouez, disait le greffier.
-— Je ne sais pas, reprenait toujours Faccusée. Je ne
+— Je ne sais pas, reprenait toujours l'accusée. Je ne
 sais pas s'il est rentré.
 — Allons donc! Dites-nous donc qu'il s'est battu,
 reprit l'homme en ricanant.
@@ -1412,8 +1409,8 @@ ceux qui attendent
 
 Je me retrouvai dans la petite cour du Sénat. Il était!
 environ une heure. Le désordre y était encore plus
-bruyant que lorsque je l'avais traversée pour la preune journée
-[p. 62] mière fois, après notre arrestation. Des soldats débraillés, des officiers en tenue de campagne, des agents à
+bruyant que lorsque je l'avais traversée pour la [p. 62] pre-
+mière fois, après notre arrestation. Des soldats débraillés, des officiers en tenue de campagne, des agents à
 brassard, des groupes d'inconnus lamentables, parqués
 ça et là, et dont on entrevoyait les faces hâves derrière
 les faisceaux des fusils.

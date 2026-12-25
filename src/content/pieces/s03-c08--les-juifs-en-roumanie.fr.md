@@ -21,15 +21,13 @@ Peuples, un volume de 560 pages, édité par la
 librairie Georges Bellais, devenue la Société Nouvelle.
 de Librairie et d'Edition, un volume à trois francs
 cinquante.
-Grorces SoreL. — De l'Église et de l'État, ments 1 franc JET
+Georges Sorel. — De l'Église et de l'État, ments 1 franc JET
 Et Vient de paraître à la librairie Jacques, en vente à la.
 librairie des cahiers:
 GEORGES SOREL. — Essai sur l'Église et l'État,
 édition complète, un volume in-octavo de 64 pages
 2 francs Extrait de la Revue Socialiste, août, septembre, 5208
-octobre 1901. —
-
-Cnarres GUIEYSSE. — Les Universités populaires
+octobre 1901. Charles Guieysse. — Les Universités populaires
 et le mouvement ouvrier 1 franc
 Les cahiers ont publié dans leur deuxième série
 É de village, un roman 3 francs
@@ -37,7 +35,7 @@ Dans ses deux premiers numéros hebdomadaires le
 nouveau Mouvement Socialiste a publié de M. Maxime
 Leroy une étude: Propriété individuelle et le Code -
 Le civil, réponse aux Études Socialistes que nous avons
-ubliées de Jaurès.
+publiées de Jaurès.
 Dans les mêmes numéros le Mouvement a commencé "ri
 - à publier les Tisserands, de Hauptmann, cinq actes,
 traduit par Jean Thorel.
@@ -55,21 +53,20 @@ pour les étrennes. Jean-Pierre a dans son numéro 3, du
 premier janvier, ajouté les livres suivants, Ces livres
 sont en vente à la librairie des cahiers.
 
-Docteur L. AzouLAY.— Oh! les jolies histoires d'animaux, album de planches en couleurs 3 francs
-Ortie, illustrations de BENIAMIN RABIER, album
-Dickexs. — L''Ami commun, 2 volumes
-Miss Cummixs. — L'Allumeur de réverbères
+Docteur L. Azoulay. — Oh! les jolies histoires d'animaux, album de planches en couleurs 3 francs
+Ortie, illustrations de Benjamin Rabier, album
+Dickens. — L''Ami commun, 2 volumes
+Miss Cummins. — L'Allumeur de réverbères
 ANATOLE FRANCE.— Le crime de Sylvestre Bonnard
 ANATOLE FRANCE.— Le livre de mon ami 3 francs
-DEmorper. — Le cœur des pauvres 3 francs
+Demolder. — Le cœur des pauvres 3 francs
 — Vieilles maisons, vieux papiers .
 Nous sommes heureux d'annoncer à nos abonnés de
-Paris et à nos abonnés de province qui sont de pere
-que le restaurant coopératif, au coin de la rue du Sommerard et de la rue Phénard, a fait effectuer dans ses
+Paris et à nos abonnés de province qui sont de passage
+que le restaurant coopératif, au coin de la rue du Sommerard et de la rue Thénard, a fait effectuer dans ses
 locaux l'agrandissement depuis longtemps attendu et
 impatiemment demandé. La surface utile a été majorée
-1 environ des deux Liers.
-, Nous avons reçu de M. Gustave Téry une réponse au
+1 environ des deux tiers. Nous avons reçu de M. Gustave Téry une réponse au
 sixième cahier.
 
 Nous avons donné le bon à tirer après corrections
@@ -248,10 +245,9 @@ les solutions à apporter et s'il en est qui soient indépendantes des changemen
 en Roumanie et la bibliographie en serait très longue à établir. Je
 me borne à renvoyer le lecteur à quelques ouvrages fondamentaux,
 historiques ou juridiques, et à quelques récentes études. La
-législation roumaine contre les Juifs a été classée par Edmond Se;
-Sincerus: Les Juifs en Roumanie (Londres, Macmillan and Co, 1901),
+législation roumaine contre les Juifs a été classée par Edmond Sincerus: Les Juifs en Roumanie (Londres, Macmillan and Co, 1901),
 elle a été étudiée par Bluntschli: Der Staat Rumaenien und das
-Sa Rechtsverhaeltniss der Juden Rumaenien (Berlin, 1879). L'histoire
+Rechtsverhaeltniss der Juden in Rumaenien (Berlin, 1879). L'histoire
 des Juifs roumains a été excellemment résumée par le docteur
 E. Schwarzfeld dans deux articles publiés par l'American Jewish
 Yearbook, 1901-1902 (Philadelphie, 1901). On peut aussi consulter le
@@ -297,7 +293,7 @@ qu'il établit en Moldavie. C'est d'ailleurs par la Pologne
 qu'arriva la plus grande partie des Juifs, au seizième
 siècle, par exemple, et surtout au dix-septième, au moment où l'insurrection des cosaques de Chmielnitzky
 et les tueries qui la signalèrent bouleversaient et dispersaient les communautés juives. Une partie, il est vrai,
-retourna en Pologne quand Timusb, fils de Chmielnitzky,
+retourna en Pologne quand Timush, fils de Chmielnitzky,
 vint en Moldavie, jusque sous les murs de Jassy
 (1652). Sur cette terre moldo-valaque ce fut un vaet-vient constant de Juifs, favorisés ou maltraités,
 appelés ou chassés; soit qu'on essayât de les convertir,
@@ -637,7 +633,7 @@ tailleurs, cordonniers, ferblantiers, ébénistes, maçons, couvreurs, forgerons
 fabrique, etc. C'est une population à peu près complètement urbaine, puisque le recensement de 1899 accuse,
 sur 269.000 Juifs, 190.000 habitants des villes dites urbaines, par opposition aux villes, bourgades et bourgs dits
 ruraux, grâce à un artifice dont le but était de chasser
-2" le devient cependant en Roumanie, comme dans la jeure partie de la Russie.
+2" le devient cependant en Roumanie, comme dans la majeure partie de la Russie.
 
 [p. 31] les Juifs des villages. En considérant que quelques-uns
 de ces gros bourgs ont encore une population juive
@@ -709,7 +705,7 @@ ministère Kretsoulesco, Jean Bratiano, qui avait
 inscrit dans le programme réformiste de 1848 l'émancipation des Juifs, et avait essayé en 1866 de la faire
 consacrer par la Constitution, Jean Bratiano, pour
 acheter en 1867 les votes des Moldaves et faire passer son projet de réorganisation militaire, prit des mesures
-contre les Juifs. Il remit en vigueur larticle du
+contre les Juifs. Il remit en vigueur l'article 50 du
 Règlement Organique et les circulaires qui leur interdisaient de demeurer dans les communes rurales,
 d'affermer des propriétés, et de se faire aubergistes
 ou cabaretiers. En même temps, il laissa se produire
@@ -813,7 +809,7 @@ Après la promulgation de cet article, les Juifs roumains purent se croire libre
 étaient simplement appelés à subir un système nouveau.
 et détourné de persécutions, qui devait peser sur eux
 plus durement que jamais. En annonçant au prince
-( (1) Article qui disait que seuls les chrétiens pouvaient être natu-
+( (1) Article qui disait que seuls les chrétiens pouvaient être naturalisés
 Roumains.
 [p. 37] Char es les décisions du congrès, Bratiano et Cogalniceano disaient que: « la signification de cette décision Re:
 4 ne souffrait aucune équivoque: les droits de citoyens
@@ -873,7 +869,7 @@ de l'Université de Jassy, a écrit à un journal israélite /Univers Israélite
 question juive en Roumanie était le baptême des Juifs, la religion
 juive étant l'obstacle à l'assimilation. Il faudrait selon lui: « refuser
 
-absolument aux Juifs non baptlisés la naturalisation ainsi que tout espoir de carrière publique et par contre naturaliser immédiatement tout Juif baptisé et lui ouvrir aussitôt toutes les voies ». S'il est
+absolument aux Juifs non baptisés la naturalisation ainsi que tout espoir de carrière publique et par contre naturaliser immédiatement tout Juif baptisé et lui ouvrir aussitôt toutes les voies ». S'il est
 
 vrai d'une part que le Juif soit la sangsue du peuple roumain, comment expliquer que cette sangsue devienne inoffensive par
 
@@ -920,7 +916,7 @@ protestèrent contre cette conception d'après laquelle
 les Juifs étaient considérés comme étrangers, ce que
 nulle nation ne pouvait admettre, puisqu'on les déclarait nés dans le pays et soumis au service militaire.
 D'autre part les antisémites roumains ne voulaient
-4% même pas accepter la naturalisation par catégories et
+même pas accepter la naturalisation par catégories et
 le ministre des affaires étrangères Boeresco le déclarait formellement. Devant la mauvaise foi des Roumains, M. Waddington demanda, d'accord avec l'Angleterre, qu'on introduisit dans la Constitution l'article
 suivant: « Les individus nés en Roumanie et y étant
 élevés jusqu'à leur majorité, qui n'auront jamais été
@@ -1068,7 +1064,7 @@ personnellement le service militaire.
 Article 2. — Les sujets des États étrangers ne peuvent
 faire partie de l'armée.
 
-[p. 46] C'était revenir à la loi de 184 d'ole façon détournée
+[p. 46] C'était revenir à la loi de 1864 d'une façon détournée
 et moins brutale. C'était dire que les Juifs étaient incorporés comme habitants du pays, non soumis à une
 protection étrangère. Ces textes inquiétèrent cependant
 les antisémites moldaves. Pour répondre à leurs
@@ -1223,8 +1219,7 @@ les, bourses, ni pour les subventions.
 La loi de 1899 sur l'enseignement professionnel renforça encore ces dispositions. Dans les écoles publiques, De
 - l'éducation professionnelle était donnée gratuitement; Si
 Les étrangers ne purent désormais la recevoir que si les
-Roumains laissaient des places disponibles et encore +44
-Re. « leur nombre ne pouvait dépasser la cinquième partie
+Roumains laissaient des places disponibles et encore « leur nombre ne pouvait dépasser la cinquième partie
 du nombre total des élèves ». Ceci avait un autre but,
 il est vrai, que celui de séparer intellectuellement le
 Juif du Roumain: on voulait favoriser la création d'une
@@ -1267,9 +1262,7 @@ en Roumanie sont de deux sortes, celles avec programme de l'État, tout à fait 
 scolaires, et celles avec programme propre, plus indé
 pendantes, les administrateurs des écoles libres juives
 (1) Devant les protestations, même des journaux antisémites Le
-100 modérés, le ministre dut retirer sa circulaire, dont le caractère anticonfessionnel était par trop palent.
-
-4 [p. 53] demandèrent à les transformer en écoles avec programme propre. L'autorisation leur fut refusée: « Nous
+100 modérés, le ministre dut retirer sa circulaire, dont le caractère anticonfessionnel était par trop patent. [p. 53] demandèrent à les transformer en écoles avec programme propre. L'autorisation leur fut refusée: « Nous
 pouvons accorder aux étrangers, dit le docteur Oncioul,
 inspecteur de l'enseignement privé, la faculté de créer
 des écoles primaires avec programme propre... Il n'en
@@ -1445,7 +1438,7 @@ courtiers, et des gens à leur service. La loi était applicable immédiatement,
 l'était que trois ans après la promulgation, car il y
 avait là des étrangers chrétiens qui auraient pu
 faire respecter leurs droits. Des banquiers et des
-commerçants roumains lésés aussi protestèrent, signa4 lant l'augmentation et la variabilité des courtages
+commerçants roumains lésés aussi protestèrent, signalant l'augmentation et la variabilité des courtages
 exigés par les agents et courtiers roumains, qui, ayant
 éliminé leurs concurrents, pouvaient imposer leurs
 tarifs: il était trop tard. Une loi du 24 juin 1886
@@ -1462,7 +1455,7 @@ courtiers ruinés se virent de plus empêchés d'être
 commissionnaires et expéditeurs en douane, la loi de
 1882 exigeant pour exercer cette fonction l'agrément du
 ministre. On avait voulu d'abord ne donner l'autorisation qu'à ceux qui étaient inscrits comme électeurs;
-mais devant les protestations des agents diplomatiques, on se contenta de l'assentiment ministériel, impi-
+mais devant les protestations des agents diplomatiques, on se contenta de l'assentiment ministériel, impitoyablement
 refusé aux Juifs.
 Le cercle se resserra encore. La loi du 16 juin 1886 et
 le règlement du 27 octobre 1893 interdirent à tout
@@ -1555,7 +1548,7 @@ sur les colporteurs chrétiens, indigènes ou étrangers,
 et qu'on les laissait librement trafiquer de leurs marchandises. Plus de 20.000 Israélites (2) furent réduits
 à la mendicité, et alors, on les traqua comme vagabonds; plusieurs périrent d'inanition, moururent en
 (1) « Je dois avouer, écrivait le député Panou dans le journal
-T'Amaradia (10 août 1884), que la loi sur le commerce ambulant À
+l'Amaradia (10 août 1884), que la loi sur le commerce ambulant À
 s'applique abusivement. Sous prétexte de commerce ambulant, on
 arrête bien souvent de pauvres gens innocents, on les séquestre
 dans les commissariats jusqu'à la constitution de leur dossier,
@@ -1576,7 +1569,7 @@ mesures restrictives, soit directement soit indirectement. Après la loi sur le 
 ordonna l'élimination des manufactures des ouvrières
 et ouvriers juifs (ils l'étaient tous en Moldavie), et si
 on y procéda progressivement, c'est parce que le personnel roumain manquait. A Jassy, par exemple, les
-À cigarettières israélites non encore renvoyées se mirent
+cigarettières israélites non encore renvoyées se mirent
 en grève; on les obligea, par la force, à réintégrer les
 ateliers, en attendant qu'on les expulsât. Après la loi
 sur le colportage, on interdit aux selliers, aux cordonniers, à d'autres artisans, de vendre, ailleurs qu'en des
@@ -1937,7 +1930,7 @@ par le conseil à la construction d'une cathédrale.
 En 1891 le même conseil obtint du gouvernement
 l'autorisation d'organiser une loterie garantie par cette
 taxe et on imposa aux Juifs de prendre des billets. (1)
-Onemploya au besoin pour cela des moyens coercitifs,
+On employa au besoin pour cela des moyens coercitifs,
 et l'officier de l'état civil alla jusqu'à s'opposer à l'inhu-
 (1) Les loteries de toute nature sont interdites en Roumanie, sauf
 les loteries « d'objets mobiliers en vue d'une œuvre de bienfaisance
@@ -1952,7 +1945,7 @@ bâtir une cathédrale.
 billets. La taxe frappa ceux mêmes des Israélites
 qui n'avaient pas recours au sacrilicateur. En 1895, ce conseil imagina un nouvel impôt sur la viande, exclusivement levé sur les Juifs. Dans le bourg de
 
-4; Bivolari, le sous-préfet fit payer par les Juifs quatre
+Bivolari, le sous-préfet fit payer par les Juifs quatre
 mille francs par an, pour rétribuer des agents de police,
 
 chargés de les pourchasser. (1) Et non seulement le
@@ -2075,7 +2068,7 @@ devant le tribunal. « Ne peux-tu pas reconnaître ceux
 qui t'ont frappé? » demande le président au milieu me (1) En 1885, un journaliste énuméra, dans le journal Fraternitatea,
 de nombreux cas de brutalités, de meurtres même, perpétrés sur les Juifs. On ne voulut pas le poursuivre, il aurait apporté des
 
-preuves. On préféra l'expulset, bien qu'il fût né en Roumanie, de
+preuves. On préféra l'expulser, bien qu'il fût né en Roumanie, de
 
 À A père né en Roumanie. Ce fut une leçon pour les autres, et c'est
 ainsi qu'on bâillonne les écrivains juifs en Roumanie,
@@ -2217,7 +2210,7 @@ l'armée leur service régulier, fut, en avril 1893, écartée
 (1) A ce moment, l'Association générale des Étudiants roumains crut
 devoir protester contre les organisateurs des troubles, et contre la
 minorité d'étudiants qui avaient coopéré à l'œuvre des bandes sémites.
-(2) On a même interdit aux membres de lacommunauté de se réunir
+(2) On a même interdit aux membres de la communauté de se réunir
 pour délibérer sur les besoins du culte.
 
 [p. 84] par le Sénat. On leur déniait maintenant le droit de se
@@ -2233,7 +2226,7 @@ voyant son but atteint. Jusqu'à fin mai 1900, en quelques
 Un millier se dirigea sur Paris, autant sur Londres;
 d'autres se répandirent dans l'Europe centrale, et le
 mouvement continua. « L'émigration, écrivait le journal
-la Roumanie (journal oflicieux}), prend des proportions
+la Roumanie (journal officieux), prend des proportions
 considérables, inquiétantes à certains égards ». elle
 « porte sur la classe israélite ouvrière, qui nous est
 utile et même indispensable, puisque le Roumain ne
@@ -2312,7 +2305,7 @@ que 1 des Juif.
 situation du pays même, situation déjà précaire et
 que le protectionnisme outrancier et barbare de ses
 législateurs ne pourra pas améliorer? En un mot,
-quelles sont les solutions possibles; seront-elles imposées par une pression extérieure ou par des néces- à
+quelles sont les solutions possibles; seront-elles imposées par une pression extérieure ou par des nécessités intérieures?
 
 [p. 89] Il faut d'abord nous demander si une intervention
 étrangère est possible, légitime, et de quelle façon elle
@@ -2348,12 +2341,11 @@ militaire, les Juifs étaient considérés par la loi comme
 « étrangers non soumis à une protection étrangère ».
 L'Europe a permis que cette définition absurde et antijuridique subsistât dans l'article de la nouvelle constitution roumaine, celle de 1879. Les intéressés auraient
 dû demander au congrès soit de nommer une puissance
-; protectrice de ces « étrangers non soumis à une protec+
-124708 tion étrangère », car il fallait bien les rattacher à une.
+; protectrice de ces « étrangers non soumis à une protection étrangère », car il fallait bien les rattacher à une.
 AI nationalité quelconque, soit de repousser une qualification qu'aucun principe du droit international ne peut …
 A admettre. (1) Ainsi la Roumanie eût été obligée de
 (1) Les masses juives de l'Europe orientale n'ont jamais été réellement défendues, et cela tient à ce que leurs représentants israélites,
-5 assimilés etchristianisés, de l'Europe occidentale, n'ont jamais connu
+5 assimilés et christianisés, de l'Europe occidentale, n'ont jamais connu
 leur état économique et leurs besoins. Le ghetto, en courbant les
 Juifs sous un formalisme religioso-juridique, a fait d'eux le type
 4 parfait de l'esclave social, de l'individu qui se laisse conduire par
@@ -2417,13 +2409,9 @@ cause de toutes les restrictions édictées contre les étrangers et don
 
 (2) Le cas semble se produire dès maintenant, Pour attirer les.
 
-capitaux étrangers en Roumanie, une loi sur l'industrie suerièr
+capitaux étrangers en Roumanie, une loi sur l'industrie sucrière fut votée il y a deux ans. Elle stipulait que: « les fabriques.
 
-; fut votée il y a deux ans. Elle stipulait que: « les fabriques.
-
-à de sucre existantes ou celles qui seront installées avec l'autoris
-
-sation du gouvernement auront droit, jusqu'au 31 mars 1914, à une
+à de sucre existantes ou celles qui seront installées avec l'autorisation du gouvernement auront droit, jusqu'au 31 mars 1914, à une
 
 prime de fabrication de 16 centimes par kilogramme de sucre
 
@@ -2433,16 +2421,11 @@ ou son exportation ». Cette loi eut pour résultat la création d'usines
 
 importantes créées par des étrangers attirés par les primes. En
 
-A une nouvelle loi a été votée sur la proposition du ministre Pallad
-2 reprenant la prime sous forme d'une taxe d'exportation de 0,16
+A une nouvelle loi a été votée sur la proposition du ministre Palladi, reprenant la prime sous forme d'une taxe d'exportation de 0,16
 
 2 par kilogramme de sucre, et en vertu de la loi, on arrêta à la frontière le sucre déjà vendu. Les commerçants français lésés ont
 
-adressé une réclamation à M. Delcassé et lui ont demandé d'inter=
-
-venir.
-
-CONCLUSION
+adressé une réclamation à M. Delcassé et lui ont demandé d'intervenir.
 
 [p. 93] jour-là d'autres revendications que celles spécialement
 mises en avant pourront se produire, et fatalement
@@ -2489,7 +2472,7 @@ la nécessité de proposer une loi réglementant et empêchant l'immigration, à
 de M. Balfour reconnaissant les conséquences dangereuses de
 l'immigration, mais déclarant qu'une enquête préalable devait être A
 ouverte, Des meetings ont eu lieu également, pour demander que
-l'immigration soit interdite. Leur caractère a été nettement antijuit.
+l'immigration soit interdite. Leur caractère a été nettement antijuif.
 (2) A la suite des représentations occasionnées par les mesures
 prises contre l'industrie sucrière, le ministre Aurélian, redoutant
 une nouvelle intervention étrangère, a modifié l'article 40 de son
@@ -2779,7 +2762,7 @@ en se libérant lui-même et en libérant le Juif.
 le samedi 15 février 1902 Re.
 21348 à l'Imprimerie de Suresnes
 
-[p. 107] Je forme une entreprise quin'eut jamais d'exemple
+[p. 107] Je forme une entreprise qui n'eut jamais d'exemple
 et dont l'exécution n'aura. pas d''imitateur. Je pais
 . montrer à mes semblables un homme dans toute la
 vérité de la nature et cet homme c'est moi: Je me
@@ -3001,7 +2984,7 @@ On a dit: C'est trop noir; ce n'est pas l'instituteur de
 Se village. Il est vrai que ce n'est pas l'instituteur moyen
 de village. Mais l'auteur n'a jamais dit que ce fût
 
-JEAN COSTE linstituteur moyen. Avec une rare probité il nous a
+l'instituteur moyen. Avec une rare probité il nous a
 
 rappelé, aussi souvent qu'il était nécessaire, quelle est
 dans le personnel primaire exactement la proportion
@@ -3012,7 +2995,7 @@ rejoint ici le grand Corneille, qui nous a si souvent proposé des vérités. d'
 propose une histoire vraie d'exception. Et non seulement cela, mais il nous avertit honnêtement qu'elle est
 
 une histoire d'exception. Cette exception est nombreuse.
-L'auteur nous dit de quel nombre, et en quelle proportion. Tout au long du ron:an il compare son Coste aux
+L'auteur nous dit de quel nombre, et en quelle proportion. Tout au long du roman il compare son Coste aux
 camarades, aux collègues.
 
 Dans la conférence académique en particulier, nous
@@ -3052,16 +3035,16 @@ par départements et régions. Ces variations sont.en
 partie déterminées, en partie fortuites, en partie commandées par la propagande et le travail de nos abonnés
 anciens. Nous n'avons aucun abonné dans les départements suivants: Aube, Haut-Rhin (territoire de Belfort),
 
-Vient de paraître à la Société Nouvelle delibrairieet
+Vient de paraître à la Société Nouvelle de librairie et
 d'édition, dans la Bibliothèque Socialiste, numéro
-36 à en vente à la librairie des cahiers: William Morris. — Nouvelles de nullepart.(News
+36 à en vente à la librairie des cahiers: William Morris. — Nouvelles de nulle part. (News
 from nowhere) — Extraits traduits par P. La Chesnais.
 I. une brochure o france
 La deuxième partie de ces extraits sera le numéro 12
 de la Bibliothèque.
 Édité par la Société Nouvelle de librairie et d'édition,
 en vente à la librairie des cahiers:
-Hexri-CHaRLes LEA. — Histoire de l'Inquisition #4
+Henri-Charles Lea. — Histoire de l'Inquisition
 au Moyen-Age, ouvrage traduit sur l''exemplaire revu
 et corrigé de l'auteur, par SALOMON REINACH, précédé
 d'une introduction historique de Paul Fredericq, professeur à l'Université de Gand.
@@ -3071,9 +3054,7 @@ Tome II. — L'Inquisition dans les divers pays
 de la chrétienté, un très fort volume de 682 pages
 très denses, avec un portrait de l'auteur 3 francs
 Le tome III est sous presse.
-Mêmes éditeurs, en vente à la librairie des cahiers: “1
-; Cu.-V. LaxGLois. — L'Inquisition, d'après des travaux récents, un volume de 144 pages 1frane Ne:
-Le Vient de paraitre chez Alcan, dans la Bibliothèque;
+Mêmes éditeurs, en vente à la librairie des cahiers: Ch.-V. Langlois. — L'Inquisition, d'après des travaux récents, un volume de 144 pages 1 franc Vient de paraître chez Alcan, dans la Bibliothèque;
 a générale des Sciences sociales. en vente à la librairie à
 : des cahiers
 : Paul Bureau. — Le contrat de travail, le rôle

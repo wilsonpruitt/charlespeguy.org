@@ -113,7 +113,7 @@ jeux. A huit ans, il entre au collège de Charolles, et
 il y a pour maître un ancien capitaine de dragons.Ilarrivait
 parfois à ce maître de faire la classe. Alors, ‘le VERS
 temps se passait à « revoir »les manœuvres de cavalerie auxquelles il avait pris part. Avec les grammaires
-des tout petits, il figurait des escadrons, desrégiments.…
+des tout petits, il figurait des escadrons, des régiments... Au commencement de 1812, le collège de Charolles
 devint un magasin à fourrages pour les chevaux de la
 Grande Armée. Les classes vaquèrent.. Bientôt, ce fut
 l'invasion. Encore enfant, à l'âge où la sensibilité est
@@ -145,7 +145,7 @@ expression de Quinet, lui cache l'Europe. Elle laisse se
 (Et produire autour de la France des déplacements de force
 matérielle ou d'ascendant moral, qui l'affaiblissent. Dès …
 1831, Quinet signale, avec une précision étonnante, le
-péril que crée pour notre pays le mouvement ascenES sionnel de la Prusse, qui va réaliser l'unité allemande,
+péril que crée pour notre pays le mouvement ascensionnel de la Prusse, qui va réaliser l'unité allemande,
 en se posant, en face de l'Autriche rétrograde, comme
 le représentant de l'esprit nouveau. L'étude qu'il publie
 alors, sous ce titre: De l'Allemagne et de la Révolution,
@@ -175,7 +175,7 @@ voit distinctement toute la portée de la question:.
 romaine. (2) Il pressent, il annonce que l'Italie ne pardonnera pas à la France de lui avoir barré la route de
 Rome, et qu'aux heures où la France pourrait avoir
 besoin de l'Italie, celle-ci se souviendra de la menace
-et de l'affront, plus que du secours. L'expédition du 7e « si
+et de l'affront, plus que du secours. L'expédition du
 Mexique apparaît à Quinet, dès la première heure,
 telle qu'elle devait être, en effet: une aventure criminelle qui va engloutir la richesse, les forces vives du
 pays. (3) La guerre de 1866 (4) ne justifie que trop les
@@ -260,9 +260,7 @@ langue de la liberté. (2) Le moment approche pourtant
 où Quinet va comprendre madame de Staël.
 (1) « Mon àme naissait dans ces courtes heures d'entretien. »
 Histoire de mes idées, page 74.: ti:
-(2) Histoire de mes idées, page 75. Ni Geuc
-
-me [p. 16] En 1820, — il est alors âgé de dix-sept ans, — il traverse une crise intellectuelle, la crise que beaucoup de
+(2) Histoire de mes idées, page 75. [p. 16] En 1820, — il est alors âgé de dix-sept ans, — il traverse une crise intellectuelle, la crise que beaucoup de
 jeunes gens ont connue vers cette date. La France, si
 abaissée, doit reprendre son rang. Ses destinées, si
 humbles sous la Restauration, doivent briller de nouveau de l'éclat le plus vif. Mais de quel éclat? Ce ne;
@@ -294,7 +292,7 @@ Madame Quinet pratiquait le christianisme le plus
 large et le plus libre, le plus indifférent aux rites et
 aux formules. Sincèrement pieuse, elle priait souvent.
 Elle priait où qu'elle se trouvât, aux champs, dans
-son jardin, variant chaque jour sa prière, l'accomjoies du moment. La prière de madame Quinet, c'était
+son jardin, variant chaque jour sa prière, l'accommodant aux besoins, aux tristesses, aux soucis, aux joies du moment. La prière de madame Quinet, c'était
 une conversation avec Dieu, dans l'abandon et leffusion du cœur. Ce fut ainsi, « pendant le doux printemps
 de Certines, en plein air, parmi les fleurs et les
 abeilles, à l'ombre des tilleuls et des saules », que
@@ -304,17 +302,16 @@ trappiste, qui avait passé les mauvais jours de la Révolution dans un ermitage
 la parole humaine. Il allait de chaumière en chaumière,;
 sa besace sur le dos, mendiant sa nourriture. Et le
 dimanche, il bégayait une messe hésitante, à laquelle
-madame Quinet ne manquait jamais d'assister. (1) eo:
+madame Quinet ne manquait jamais d'assister. (1)
 Entre les messes du vieux trappiste et les prières de
 sa mère, Quinet avait grandi sans connaître, sans
-soupçonner le conflit des dogmes, et sans en soufirir. de
+soupçonner le conflit des dogmes, et sans en souffrir.
 Une sorte de conciliation spontanée du protestantisme
 (1) Histoire de mes idées, page 31. QU.
 
 Es [p. 18] et du catholicisme s'était faite en lui. Le jour où il
 s'approcha des mystères de l'Église, il y porta une âme
-sincèrement, mais librement religieuse. Cette âme-là, «
-ei. PÉglise, mais il n'a jamais cru que l'on pût lutter avec
+sincèrement, mais librement religieuse. Cette âme-là, il l'a toujours gardée. Il a été un ennemi résolu de l'Église, mais il n'a jamais cru que l'on pût lutter avec
 avantage contre elle, sans offrir un aliment à ces
 besoins de l'âme, que l'Église travaille depuis tant de
 siècles à exciter et à satisfaire. )
@@ -340,7 +337,7 @@ la France engendrera le dogme nouveau. Ce dogme
 [p. 19] tient en deux mots: démocratie et liberté. La vie civile 500)
 n'a pas d'autre sens, elle n'a pas d'autre fin. Tous les
 peuples connaîtront un jour la liberté et la démocratie,
-la liberté par la démocratie. La France a été la première àles connaître, à les expérimenter. Elle a souffert,
+la liberté par la démocratie. La France a été la première à les connaître, à les expérimenter. Elle a souffert,
 au cours de ces expériences. Elle souffrira encore. Mais
 elle remplira sa tâche jusqu'au bout. La Révolution
 française se continue dans les cœurs, comme dans les
@@ -425,8 +422,7 @@ Il faut pourtant que ces trois ou quatre mondes, dont: À
 la loi est de s'exécrer mutuellement, soient réunis
 dans une même amitié. Qui fera ce miracle? Qui réunira ces trois ennemis acharnés, irréconciliables? Évidemment, un principe supérieur et plus universel, Ce
 
-[p. 22] principe, qui n'est celui d'aucune église, voilà la pierre bi:
-3% de fondation de l'enseignement laïque. » (1) RER.
+[p. 22] principe, qui n'est celui d'aucune église, voilà la pierre de fondation de l'enseignement laïque. » (1) RER.
 : Remarquez la formule de Quinet. Il ne dit pas que le
 catholique doit au juif, ou le luthérien au catholique, la
 « tolérance ». Il dit que les trois confessions, — et comment ne pas en ajouter une quatrième, la confession
@@ -623,28 +619,23 @@ de tous ses attributs, de toutes ses facultés, réduisez-le
 cherche, péniblement, l'Église qui lui apportera la
 paix. Il n'est qu'une Église pour lui, l'Église intérieure,
 elle dont il est à la fois le pontife et le fidèle, l'autel et
-a loi. Le système des idées de Quinet est suspendu à ni:
-ette notion de la c@nscience, comme à un roc aigu.
-la démocratie de s'y accrocher d'une prise victoieuse, si elle ne veut, après des vicissitudes qu'il n'est 4 À À
+a loi. Le système des idées de Quinet est suspendu à cette notion de la c@nscience, comme à un roc aigu.
+la démocratie de s'y accrocher d'une prise victorieuse, si elle ne veut, après des vicissitudes qu'il n'est 4 À À
 as malaisé d'imaginer, redevenir, quelque jour, la
 roie des doctrines d'autorité et d'hétéronomie. nu:
 On le voit: par delà l'influence positive exercée sur
-ertains points définis, il y a, dans l'œuvre d'Edgar!
-Juinet, des semences d'avenir, qui lèveront un jour.
+ertains points définis, il y a, dans l'œuvre d'Edgar
+Quinet, des semences d'avenir, qui lèveront un jour.
 a démocratie lui doit déjà beaucoup; elle lui devra
-ncore davantage, quand elle sera pénétrée de tant de; +.
-çons si hautes, quand elle aura fait sienne cette notion 7100
+ncore davantage, quand elle sera pénétrée de tant de leçons si hautes, quand elle aura fait sienne cette notion 7100
 la conscience, et de l'action de la conscience sur la
 le, individuelle ou collective.
 En attribuant à la conscience un rôle souverain, et en 1e
-reconnaissant une capacité illimitée de rajeunis- “14
-ment et de métamorphoses, Quinet substitue au vieil
-léal statique des dogmes et de la plupart des philoophies, un idéal dynamique, sans cesse en rénovation, à
-a progrès. Il ne dit pas à l'homme, avec ces philoso- sa à
-
-%. [p. 30] phies, avec ces dogmes: sois obéissant, humble, juste,
+reconnaissant une capacité illimitée de rajeunissement et de métamorphoses, Quinet substitue au vieil
+idéal statique des dogmes et de la plupart des philosophies, un idéal dynamique, sans cesse en rénovation, à
+a progrès. Il ne dit pas à l'homme, avec ces philoso- [p. 30] phies, avec ces dogmes: sois obéissant, humble, juste,
 bon. Il lui dit: sois toi-même, sois de plus en plus, de
-mieux en mieux, toi-même. À mesure que tu y réus4: 0 siras davantage, tu verras le champ de ton action.
+mieux en mieux, toi-même. À mesure que tu y réussiras davantage, tu verras le champ de ton action.
 Me à 1 s'étendre sous tes pieds, et les perspectives de ta vie
 morale s'élargir. Rien de ce que l'homme et la société
 ont fait jusqu'ici ne peut leur donner une idée complète, encore moins la mesure exacte de ce qu'ils
@@ -655,7 +646,7 @@ et de la conscience.
 Quinet approfondit ainsi, — dans ces pages dont
 l'accent et parfois les termes rappellent Emerson et
 Channing, — la notion que le dix-huitième siècle français s'était faite du progrès. Le dix-huitième siècle
-s'attachait surtout au progrès de l'intelligence, au proVEo., grès des moyens de connaître et des données de la
+s'attachait surtout au progrès de l'intelligence, au progrès des moyens de connaître et des données de la
 connaissance. Il devait entraîner, comme conséquence
 première, l'amélioration matérielle de la condition
 humaine, comme conséquence ultérieure, quoique:
@@ -669,7 +660,7 @@ ce mot plus souvent. Nul n'y a mis un son de voix plus
 vrai et plus pénétrant. Nul ne s'est créé, par là, un titre
 supérieur à la gratitude de la démocratie, qui a besoin
 d'entendre ce mot, et de le méditer. N'est-elle pas le
-seul régime où chaque membre de la cité soit rép:
+seul régime où chaque membre de la cité soit réputé
 
 [p. 31] d'avance, et par définition, — en attendant qu'il le
 devienne en fait, — une conscience vivante? N'est-elle
@@ -749,22 +740,18 @@ cahier de la cinquième série.
 
 [p. 35] Ils se rencontrèrent chez Cousin, un matin de mai
 825. Michelet, jeune homme de vingt-sept ans, avec
-les cheveux gris, un corps souffreteux, une physioomie nerveuse; Quinet, à vingt-deux ans plus impéueux qu'un enfant, grand, fort, magnifique, l'air plus
-dilitaire que professoral. Ils s'intéressèrent lun l'autre
+les cheveux gris, un corps souffreteux, une physionomie nerveuse; Quinet, à vingt-deux ans plus impéueux qu'un enfant, grand, fort, magnifique, l'air plus
+militaire que professoral. Ils s'intéressèrent lun l'autre
 t sortirent ensemble. Ils avaient un penchant commun on
 our la philosophie de l'histoire, où tous deux reconnaisaient un merveilleux progrès depuis Démosthènes
-usqu'à Royer-Collard. Michelet traduisait Vico, et A
-Juinet, Herder. Ils causèrent de leurs grands hommes, il;
-uis de maints sujets. Michelet projetait de longues
-uites d'études: une histoire romaine, puis toute une en.
-istoire de France; Quinet avait des voyages en tête, —
-atwe autres une certaine excursion en Angleterre
-lont « l'idée seule, écrit-il, lui faisait aimer la vie ». as #1
-\vant de se quitter ils prirent rendez-vous pour les
+usqu'à Royer-Collard. Michelet traduisait Vico, et Quinet, Herder. Ils causèrent de leurs grands hommes, puis de maints sujets. Michelet projetait de longues
+uites d'études: une histoire romaine, puis toute une histoire de France; Quinet avait des voyages en tête, —
+entre autres une certaine excursion en Angleterre
+lont « l'idée seule, écrit-il, lui faisait aimer la vie ». Avant de se quitter ils prirent rendez-vous pour les
 ours suivants, et leurs vies étaient liées.
 Ce ne fut pas vers l'Angleterre que se dirigea Quinet, TSS
 pais vers l'Allemagne, la douce et savante Allemagne
-alors. Il y étudie Schelling, Hegel: « Notre philoophie de l'histoire me semble encore tout à fait jeune,
+alors. Il y étudie Schelling, Hegel: « Notre philosophie de l'histoire me semble encore tout à fait jeune,
 crit-il à Michelet, jeune comme nous, et je me réjouis
 le voir combien il nous reste à travailler. » Il lui
 
@@ -790,8 +777,7 @@ mission, partit, chevaucha dans le Péloponèse dévasté, vit les ruines d'Ath�
 puis s'en revint « l'air hâve, hirsute d'un prisonnier de,
 : guerre », et plus heureux qu'il n'avait jamais été.
 Le charmant jeune homme s'établit à Paris et tous
-les mondes le fêtèrent. Il fréquenta madame Récamier et.
-: 48 son petit cercle, M. de Gérando et les philhellènes, et
+les mondes le fêtèrent. Il fréquenta madame Récamier et son petit cercle, M. de Gérando et les philhellènes, et
 toute la société libérale du « Globe », depuis Guizot
 jusqu'à Sainte-Beuve et Pierre Leroux. Mais le plus:
 ME souvent il dînait chez Michelet qui, mal portant et
@@ -832,8 +818,7 @@ Quoique très avare de son temps, il avait pris en main
 l'administration financière de ses publications et tenait »
 ! sa comptabilité avec le soin minutieux qu'il mettait à
 toutes choses. Les caractères de Michelet et de Quinet
-divergeaient en mûrissant, et leur amitié n'en était pas-_
-Un. diminuée: au contraire, ils semblaient prendre plaisir …
+divergeaient en mûrissant, et leur amitié n'en était pas diminuée: au contraire, ils semblaient prendre plaisir …
 Enfin, en 1838, le gouvernement alors plus favorable
 au libéralisme offrit à Quinet une chaire à Lyon.:
 DAURE « Acceptez, lui dit Michelet. Lyon est le chemin de
@@ -842,7 +827,7 @@ l'autorité, le charme. Son succès fut immédiat: douze
 cents personnes suivirent ses leçons. Il était heureux,
 mais un auditoire parisien restait son grand désir.
 L'opinion publique s'engoua si bien sur son nom que le
-Fes Quinet fut nommé professeur au Collège de France, où »
+gouvernement dut s'exécuter: en juillet 1841, Edgar Quinet fut nommé professeur au Collège de France, où »
 Michelet le reçut avec joie, satisfait de voir son a.
 ‘ue casé et de l'avoir pour collègue.
 Edgar Quinet devait traiter des « littératures et des
@@ -860,21 +845,18 @@ le l'enseignement qui, aujourd'hui encore, est pendante.
 Les deux maîtres avaient le prestige de leur talent,
 le leur audace et le prestige aussi de leur amitié, qui
 ffrait un spectacle touchant. Ils l'exposaient, à la
-nanière un peu théâtrale qui plaisait alors, ils l'afi- “4
-haïent, dirions-nous aujourd'hui, en venant mutuellement s'écouter, s'asseyant tour à tour à la droite de
+manière un peu théâtrale qui plaisait alors, ils l'affichaient, dirions-nous aujourd'hui, en venant mutuellement s'écouter, s'asseyant tour à tour à la droite de
 elui qui parlait. Le succès immédiat, extrême, qu'obint ce double cours, il faut être parisien, sans doute, dE:
 our le bien concevoir. On vint pour siffler, on vint
 our applaudir, et aussi pour le plaisir d'entendre.
-es étudiants arrivaient par bandes, en chantant, hos- ni
-les ou favorables. Ce fut un enthousiasme vrai, et
+es étudiants arrivaient par bandes, en chantant, hostiles ou favorables. Ce fut un enthousiasme vrai, et
 ne mode par hasard généreuse et pure. La sensation y
 si vive qu'elle subsiste après soixante années et si
 ne certaine poésie reste attachée aux noms de Quinet
 t de Michelet, cela est dû aux cours du Collège de
 rance.
 Guizot trouva ces incidents fâcheux. Il fit prier Edgar
-juinet d'étudier plus exactement les « Littératures A
-iéridionales ». Celui-ci refusa, et plutôt que de céder,
+Quinet d'étudier plus exactement les « Littératures méridionales ». Celui-ci refusa, et plutôt que de céder,
 uitta cette chaire tant désirée. Touts'apaisa. Michelet
 devint un professeur pacifique. Il ne fut inquiété que
 eux années plus tard, en décembre 18/7, à la veille
@@ -927,7 +909,7 @@ ami. « Voici vingt-cinq ans que j'ai commencé à être
 amoureux de votre génie, lui écrit-il en juillet 1852, et
 cela va en croissant. »
 L'opinion publique, hélas, prêtait une faible attention
-aux appels de l'exilé. Bientôt il s'en aperçut soufirit.
+aux appels de l'exilé. Bientôt il s'en aperçut et souffrit. Il
 se sentit comme deux fois séparé de son pays depuis
 que Michelet s'en était retiré. « Il me semble, écrivit-il,
 qu'il serait bon que l'on sût que nous vivons, que
@@ -940,7 +922,7 @@ Ce fut pour Quinet une dure surprise. Le coup d'État,
 
 [p. 42] a il l'avait prévu; maïs il n'avait prévu ni l'aisance avec
 laquelle le pays accepta, ni la rapidité de son oubli, ni
-son ihgratitude envers les proscrits. Cette légèreté le
+son ingratitude envers les proscrits. Cette légèreté le
 frappa douloureusement. Il craignit qu'un abîme ne se
 fût ouvert entre sa patrie et lui. Il sentit qu'il allait
 devenir sévère, peut-être un peu âpre, et qu'en France
@@ -952,8 +934,8 @@ Michelet revint à Paris; il y travailla beaucoup, et
 1008 d'une manière qui le satisfit. Il composait l'histoire de
 la Réforme et son imagination lui représentait avec
 » tant de vivacité les supplices infligés aux révoltés d'alors qu'il avait moins de pitié disponible pour ses amis
-de Cayenne ou de Bruxelles. En même temps il rédigeait l'Oiseau, etles mœurs exquises de ces petits êtres
-« lui donnaient du réconfort. L'artiste grandissant consode lait lidéologue vaincu. Il perdit sa fille et Quinet lui
+de Cayenne ou de Bruxelles. En même temps il rédigeait l'Oiseau, et les mœurs exquises de ces petits êtres
+« lui donnaient du réconfort. L'artiste grandissant consolait l'idéologue vaincu. Il perdit sa fille et Quinet lui
 écrivit aussitôt une lettre chaleureuse. « Je travaille, je
 ; vis, » répondit Michelet. Quinet perdit un enfant. «Travaillez-vous?» lui écrivit Michelet. L'égoïsme naturel,
 ou, pour mieux dire, l'absorption nécessaire aux grands
@@ -991,16 +973,14 @@ il annonçait les catastrophes inévitables. Michelet, qui blâmait sa retraite 
 adresse que trente personnalités signèrent. Au nom
 des intérêts mêmes du parti républicain, on priait Quinet! ma Le
 
-du [p. 44] comme élargie autour de lui. « Chaque année, écrivaitsic il, augmente la différence d'accent et de langage entre
-les Français du dedans et nous autres exilés. Ala
-Se songue nous formerions deux idiomes séparés dont la
+du [p. 44] comme élargie autour de lui. « Chaque année, écrivait-il, augmente la différence d'accent et de langage entre
+les Français du dedans et nous autres exilés. A
+la longue nous formerions deux idiomes séparés dont la
 langue-mère serait morte. »
 
 Cependant, à Paris, Michelet travaillait et produisait
 
-toujours. Une facilité, une sûreté merveilleuses récom- À
-
-: pensaient une vie de labeur quotidien. Chaque année
+toujours. Une facilité, une sûreté merveilleuses récompensaient une vie de labeur quotidien. Chaque année
 
 paraissait un volume de son Histoire. En même temps, et
 
@@ -1078,7 +1058,7 @@ brouillé avec ses petits-enfants, qu'une vive affection
 unissait aux Quinet. Des discussions politiques s'élevèrent entre les deux hommes. Quinet abhorrait les leurres
 de l'empire libéral qui faisait illusion alors.
 Des congratulations littéraires tinrent lieu de cordialité. Madame Michelet venait de publier ses Mémoires
-d'une enfant, et Michelet le dernier volume de son Histoire. Il avait enfin terminé cette œuvre immense, fruitde de son apparente faiblesse; il avait achevé de ressusciter la civilisation latine, depuis les origines de Rome
+d'une enfant, et Michelet le dernier volume de son Histoire. Il avait enfin terminé cette œuvre immense, fruit de son apparente faiblesse; il avait achevé de ressusciter la civilisation latine, depuis les origines de Rome
 jusqu'au dix-neuvième siècle. Un grand dîner fut offert
 à l'illustre ménage et Quinet, avec une émotion extrême,
 porta un toast à son ami: « Je bois à une chose immortelle, l'Histoire de France; le monument est achevé! »
@@ -1091,8 +1071,7 @@ de ses peines, non à une œuvre écrite, mais à une
 vertu, l'héroïsme.
 
 [p. 47] On se quitta avec, de part et d'autre, plus de soulagement que de regret. Mais l'échange de lettres qui
-suivit continua d'entretenir l''amertume. Michelet expri- SUCNS
-mait sans cesse des réserves qui, même légères, étaient
+suivit continua d'entretenir l''amertume. Michelet exprimait sans cesse des réserves qui, même légères, étaient
 sensibles à l'exilé. Celui-ci croyait bien deviner quelle;:
 force étrangère lui prenait son faible ami. Mais que
 pouvait-il contre elle? « Nous sommes unis, cher ami,
@@ -1208,8 +1187,7 @@ Le 11 février 1874, il apprit la mort de Michelet en
 ouvrant son journal. Il pâlit et tendit la feuille à sa
 
 [p. 51] femme. Elle était donc tranchée, cette amitié de cinquante années; elle n'était plus, cette intelligence aux
-reflets innombrables, cette âme merveilleuse, plus fémi- Rite
-nine que virile, qui décevait parfois, mais qui se faisait
+reflets innombrables, cette âme merveilleuse, plus féminine que virile, qui décevait parfois, mais qui se faisait
 toujours pardonner! « Je ne puis que vous dire mon
 saisissement... », écrivit-il à madame Michelet... « Je
 suis hors d'état d'ajouter un mot... Je l'essaie inutilement. Puissiez-vous avoir toute la force dont vous avez ES
@@ -1307,7 +1285,7 @@ alors, de nouveau, le silence, la terreur blanche, un
 long ennui.
 Chaque cataclysme social change la vie individuelle.
 D'abord élevé pour les camps, l'aventure, la mort sans
-doute, le jeune Quinet subit ensuite, dans ufe société
+doute, le jeune Quinet subit ensuite, dans une société
 plus réglée, les nécessités du collège. On l'envoie chez
 les Pères jésuites. Après la subite agonie de cette
 
@@ -1430,8 +1408,7 @@ question. Dans la confusion établie entre la théologie
 
 sacerdotale et la science humaine, qu'arrive-t-il?
 L'instituteur laïque, en intervenant dans l'Église, y
-fait entrer l'hérésie. Le prètre, en intervenant dans; FRÈRE
-Pécole, y fait entrer la servitude. Que faut-il donc
+fait entrer l'hérésie. Le prètre, en intervenant dans l'école, y fait entrer la servitude. Que faut-il donc
 faire? Les séparer.
 
 Quoi! Le sacerdoce n'aurait plus rien à faire dans les
@@ -1647,7 +1624,7 @@ principes philosophiques dans le recueillement de la
 solitude ont vu leurs maximes démenties par les choses
 dès qu'ils ont approché des affaires, et l'expérience les
 a contraints d'en changer. Pour moi, j'ai du moins le
-ne faibleettriste avantage que surpris au milieu dela spécupe lation philosophique par une révolution, et contraint
+ne faibleettriste avantage que surpris au milieu de la spéculation philosophique par une révolution, et contraint
 par des événements subits, d'être mêlé de près aux
 affaires publiques, il ne s'est pas accompli sous mes
 yeux un fait qui ne n'ait confirmé la vérité de tout ce
@@ -1678,9 +1655,9 @@ devons souhaiter à tous, ce sont, il me semble, des”
 LARSER idées nouvelles et vraies, qui nous rajeunissent. Nous
 avons tous notre confession à faire pour le passé, vous
 peut-être moins que personne. Pour moi je me confesse
-franchement d'avoir vu autrefois dans le napoléonism
+franchement d'avoir vu autrefois dans le napoléonisme
 un élément de liberté qui n'y a jamais été. Cet homme
-a tout foulé, tout écrasé, il a mis l'humanité en pousPRET A sière; ila ainsi jeté l'Europe dans le chemin de l'égalité,
+a tout foulé, tout écrasé, il a mis l'humanité en poussière; il a ainsi jeté l'Europe dans le chemin de l'égalité,
 mais d'une égalité matérielle, servile, dégradée, et cette.
 progression, si elle continuait, aurait pour dernier
 ierme un troupeau, un maître.
@@ -1688,7 +1665,7 @@ Voilà sur ce point ce que les événements ont montré:
 ARTE publierai très haut. Mais si telle est ma confession, il
 me semble que beaucoup d'autres ont à faire des aveux.
 TE. de ce genre et même beaucoup plus graves. Vous avez
-À la bonne fortune et le bon esprit de ne pas porter deu
+À la bonne fortune et le bon esprit de ne pas porter de
 système dans l'Histoire de France et par là vous avez
 
 [p. 73] moins de péchés sur la conscience qu'aucun autre.
@@ -1741,14 +1718,13 @@ au moins pour elles une apparence de réalité dans les
 années du régime parlementaire, la raison humaine se.
 taisait, s'inclinait; mais, aujourd'hui que cette apparence même est enlevée, on voit à nu le sophisme et
 l'on s'étonne qu'il ait été si facilement accepté. Voyez
-s'il n'y a pas là un mal très grand, très profond et où lan
+s'il n'y a pas là un mal très grand, très profond et où la
 société française peut aller s'abîmer sans retour. Ce
 mal vient de ce que les historiens se sont fait une idée
 superficielle et fausse de la liberté. Partout où ils ont
 
 [p. 75] vu le progrès dans l'ordre matériel ou même dans
-légalité, ils se sont dit: la Révolution est! là D'abord ‘il
-laplanissement du sol, la servitude de tous sous un
+légalité, ils se sont dit: la Révolution est! là D'abord l'aplanissement du sol, la servitude de tous sous un
 maître, l'extirpation de toutes les anciennes franchises;
 un pouvoir absolu qui prépare le terrain; plus tard la
 C'est là qu'est l'erreur profonde; et c'est à la fois une
@@ -2137,18 +2113,18 @@ et des principaux événements de l'exil, fort intéressant et
 dont l'ensemble représente une douzaine de volumes
 octavo.
 2° Il faut signaler diverses études
-Cu. L. Cassin. — Edgar Quinet, sa vie et son œuvre.
+Cu. L. Chassin. — Edgar Quinet, sa vie et son œuvre.
 Assez bon livre; mais il a paru en 1859, c'est-à-dire avant
 la publication de certains ouvrages essentiels.
 
 8) Articles de Revue
 SAINTE Beuve. — Napoléon de Quinet /Revue des Deux
-rains, tome Il, 1836) .
+Mondes, premier février 1836) Sainte Beuve. — M. Edgar Quinet (Portraits contemporains, tome Il, 1836) .
 (Sainte-Beuve, pour Quinet comme pour beaucoup d'autres
 écrivains de ce temps, a commencé par l'éloge pour
 tourner ensuite au dénigrement systématique.)
 
-AzexANDRE ViNer. — Études sur la littérature fran çaise au dix-neuvième siècle, tome III, — Poètes et prosateurs). c) Charles Magnin. — Ahasvérus {Revue des Deux Mondes,
+Alexandre Vinet. — Études sur la littérature fran çaise au dix-neuvième siècle, tome III, — Poètes et prosateurs). c) Charles Magnin. — Ahasvérus {Revue des Deux Mondes,
 premier décembre 1833).
 CHarLes MAGnIN. — Prométhée {Revue des Deux Mondes,
 excellentes études.

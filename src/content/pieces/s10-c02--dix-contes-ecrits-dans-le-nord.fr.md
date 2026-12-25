@@ -28,7 +28,6 @@ sommaire, 1900-1904, de nos cinq premières séries.
 Ce catalogue a été justement établi pour donner,
 ô à PISE LE
 autant qu'il se pouvait, une image en bref, un raccourci,
-1e L'AUTRE
 
 une idée, abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries; tout y est classé
 
@@ -37,7 +36,7 @@ dans l'ordre; il suffit de le lire pour trouver, à leur
 place, les références demandées.
 
 Ce catalogue, grand jésus, forme un cahier
-très épais de XI1+/408 pages très denses, marqué cinq
+très épais de XII+408 pages très denses, marqué cinq
 francs; ce cahier comptait comme premier cahier de la
 sixième série et nos abonnés l'ont reçu à sa date, le
 Rois: à.
@@ -49,8 +48,7 @@ série; nous l'envoyons contre un mandat de cinq francs
 à toute personne qui nous en fait la demande.
 
 IL y avait, dans ce bourg de la frontière belge,un
-forçat gracié, très sage, de cette sagesse des petites ral
-il as filles de parents sévères qui restent assises très longtemps et, vivant dans l'effroi, ne font rien qu'en demandant la permission. tu
+forçat gracié, très sage, de cette sagesse des petites filles de parents sévères qui restent assises très longtemps et, vivant dans l'effroi, ne font rien qu'en demandant la permission. tu
 c'était l'homme du bourg qui marchait le plus lentement, enfoui dans son tricot de laine aux poches déformées par l'habitude d'y mettre profondément les mains.
 Plus grand chose ne l'intéressait et il aimait ses souvenirs;
 cela se voyait à sa figure aussi tranquille que sa ne
@@ -634,8 +632,8 @@ fines plumes couleur faisan doré. Ils ne semblaient
 point se voir mais soudain l'un d'eux gloussa une fois et
 se raidit, attentif. Puis sa gorge fit un roulement continu, accéléré comme l'élan qu'il prit et qui se tut!
 brusquement sur un éclat furieux, car l'autre ayant fait
-à sa rencontre la moitié de la route, ils se heurtèrent et;
-rehondirent, se claquant sur l'estomac un grand coup
+à sa rencontre la moitié de la route, ils se heurtèrent et
+rebondirent, se claquant sur l'estomac un grand coup
 de leurs ergots d'acier; ébouriffés comme de vieux plumeaux, ils s'attaquaient corps à corps, la griffe ouverte,
 le bec fermé, dans un tourbillon de duvet. Cette passe
 forcenée leur coupa le souflle et ils posèrent, menaçants,;
@@ -679,8 +677,7 @@ chanta. On riait: « IL est ben temps! » Les parieurs malheureux injuriaient la
 A Mine. »
 
 [p. 37] Broutin, jurant comme une fontaine coule, le remit
-dans son sac et en frappa, à toute volée, le mur de la TRUE
-JIlne s'arrêta que lorsque la toile du sac se teignit de: À
+dans son sac et en frappa, à toute volée, le mur de la cour: « Vingt francs pariés! vingt francs perdus! » Il ne s'arrêta que lorsque la toile du sac se teignit de: À
 rouge et marqua le mur en lui éclaboussant le visage.
 Tiberghien, un panier de verres sur le ventre, criait: LEE
 « À qui des chopes? »
@@ -744,7 +741,7 @@ qu'il remit ses lunettes et laissa pendre ses mains vides..
 Résigné, M. Victor tourna le dos et s'en alla dîner au
 restaurant avec les ouvriers, émus de l'affront fait à cet
 homme de cinquante ans. Mais, à la suite, ils lui montrèrent moins d'égards. Entre eux, parlant de lui, ils « disaient: le père Victor; et le deuxième ouvrier, qui
-enviait sa place, osa un jour l'interpeller: « Eh'!levieux! »
+enviait sa place, osa un jour l'interpeller: « Eh! le vieux! »
 M. Victor en fut aussi ému que de la suppression de:
 son couvert. Le même soir, il aperçut son sac de tapisserie dans un débarras. Il sentit trop âprement qu'il
 était chez les autres et dit au patron, avec douceur et
@@ -794,20 +791,18 @@ rangea là des planchettes, de la toile, des coupes de
 
 … cuiret fabriqua des malles. Le jour du soupirail ne [p. 44] parcourait pas toute la cave et M. Victor devait travailler
 exactement sous l'ouverture.
-Beaucoup de mendiants quêétaiént dans ce quartier.
+Beaucoup de mendiants quêtaient dans ce quartier.
 pauvre. Le jeudi, on entendait sauter un gros sou
 ARTE un quart militaire désaffecté; un homme, la face vers.
-à le ciel, marchait au rythme de ce vacarme, brinquebalEee lant sa pancarte: #2
-à « J.-B. Dubus, aveuglé aux mines de Liétard en 18.5
+à le ciel, marchait au rythme de ce vacarme, brinqueballant sa pancarte: « J.-B. Dubus, aveuglé aux mines de Liétard en 18.5
 Il s'arrêtait auprès du soupirail et cachait le jour à
-M. Victor qui ne voyait plus ses clous dans ses sébilles
+M. Victor qui ne voyait plus ses clous dans ses sébilles;
 la cave s'emplissait de cris:
-Sa « Avôgle!.… A la fleur de l'âge!.. Seul dans la vie!...
+« Avôgle!... A la fleur de l'âge!.. Seul dans la vie!...
 ren) Il mettait des accents circonflexes sans compter. Son
 chien salissait les dalles. M. Victor, le marteau en
 arrêt, attendait la lumière.
-Le mardi, c'était un manchot qu'on appelait « CM:
-(ee coupé » à cause de son affreux moignon et de ses nombreux enfants. Ils allaient en troupeau devant lui, la
+Le mardi, c'était un manchot qu'on appelait « Mal coupé » à cause de son affreux moignon et de ses nombreux enfants. Ils allaient en troupeau devant lui, la
 mère portait le poupon et tous chantaient.
 Verse, verse des baisers.
 Le cri de la marmaille au bec écarquillé parcourait
@@ -1074,8 +1069,7 @@ paraître l'envers blanc de leur queue. Ils pullulaient.
 Les paysans pâtirent. A l'entour du bois les cultures
 étaient dévorées. Autant valait mettre les vieux chevaux au vert dans le blé en herbe que de le laisser
 piller par les garenneaux. Le château payait les dégâts,
-mais chichement. Les bonnes œuvres appauvyrissaient
-: madame de Samer. La politique du curé réprimait les
+mais chichement. Les bonnes œuvres appauvrissaient madame de Samer. La politique du curé réprimait les
 récalcitrants. «
 
 [p. 60] « Laissez en paix cette sainte femme qui est la Providence du pays. »
@@ -1387,7 +1381,7 @@ proie friande; la grappe lourde d'un vieux poirier
 balançait jusqu'à toucher les tuiles sous l'acharnement
 des moineaux ébouriffés qui piquaient les fruits verts.
 
-Atteignant les arbres, les pousses folles d'une wigne
+Atteignant les arbres, les pousses folles d'une vigne
 montaient, ses feuilles larges comme des ailes agitées
 au frôlement des oiseaux. Le sinueux cep noir se
 voyait de loin sur la chaux nouvelle du mur qui repoussait le vert des pampres. Tous les amoureux qui passaient devaient souhaiter de vivre là. Un pont, en dos
@@ -1556,7 +1550,7 @@ fils de l'ouvrier pauvre voit la prospérité du patron
 grandir et sa misère, à lui, succéder à la pauvreté de
 son père. De là, entre le petit nombre de patrons [p. 81] devenus très riches et le grand nombre des ouvriers restés
 très pauvres, une jalousie chez ces derniers qui fait
-d'Armentières un ardent foyer de haine. Et cela transforme la grève en une luite sans merci, où les passions
+d'Armentières un ardent foyer de haine. Et cela transforme la grève en une lutte sans merci, où les passions
 vieilles et profondes bondissent des cœurs dans les faits,
 déterminent l'émeute, le pillage.
 
@@ -1639,9 +1633,7 @@ bas, les volets craquent; de la porté montent ces plaintes
 
 sonores et ces craquements menus du bon bois que l'on
 
-défonce; puis, dans le salon envahi, un enfant de dix-huit ans, un flambeau de bronze dans chaque maiïn,
-
-ï frappe en mesure dans la glace dont de grands triangles
+défonce; puis, dans le salon envahi, un enfant de dix-huit ans, un flambeau de bronze dans chaque main, frappe en mesure dans la glace dont de grands triangles
 
 tombent et éclatent parmi les bibelots de la cheminée
 
@@ -2107,8 +2099,7 @@ garces ». Les gens passaient devant sa maison pour
 apercevoir ce terrible, mais il demeurait caché comme
 une bête sauvage et la mère Leru criait du seuil aux.
 Un curieux :
-« C'est des menteries! » (tr
-ni Une fois, il sortit derrière elle, en bras de chemise,
+« C'est des menteries! » Une fois, il sortit derrière elle, en bras de chemise,
 sa figure cicatrisée assombrie de fureur.
 Le front bas et les poings levés, il s'élança, criant:
 « Tonnerre de Dieu! Le premier qui m'em... je lui
@@ -2230,8 +2221,7 @@ le bandit se délassait de la torturante étreinte aussi
 
 SERRE sauter son corset, le garde lenvoya d'un coup de pied
 rouler dans la paille et referma la porte.
-Dès que tombé, l'homme s'endormit. A l'aide d'un
-tre brandon de papier passé par le guichet, on le vit, couché en chien de fusil, les mains jointes entre les
+Dès que tombé, l'homme s'endormit. A l'aide d'un brandon de papier passé par le guichet, on le vit, couché en chien de fusil, les mains jointes entre les
 4 « Le voilà tranquille, dit Blondeau; si seulement, DE
 PAU pouvait toujours dormir. »
 Le meunier devint inquiet
@@ -2287,13 +2277,13 @@ whatman ainsi distribués:
 
 premier exemplaire de souche, exemplaire du gérant;
 
-deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de limdix exemplaires d'abonnement, numérotés de à
+deuxième exemplaire de souche, exemplaire de l'administrateur; troisième exemplaire de souche, exemplaire de limdix exemplaires d'abonnement, numérotés de à
 
 à Tous nos exemplaires sur whatman sont numérotés
 
 à la presse et imprimés au nom du souscripteur; nos
 
-tirages d'exemplaires sur whatman sont rigoureusestant souscrits; nous ne vendons point d'exemplaires
+tirages d'exemplaires sur whatman sont rigoureusement limités au nombre d'abonnements à chaque instant souscrits; nous ne vendons point d'exemplaires
 
 sur whatman en dehors de l'abonnement; l'abonnement
 
@@ -2387,7 +2377,7 @@ destinataire contre certains abus; pour cette recommandation, pour tous pays, en
 Automatiquement et sans augmentation de prix les
 exemplaires sur whatman sont tous recommandés et
 envoyés aux souscripteurs dans des enveloppes-sacs.
-pos L'abonnement ordinaire cesse de fonctionner pour
+L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui suit » l'achèvement de cette série; ainsi jusqu'au 31 décembre
 1908 on peut encore avoir pour vingt francs les onze
 cahiers non épuisés de la neuvième série.

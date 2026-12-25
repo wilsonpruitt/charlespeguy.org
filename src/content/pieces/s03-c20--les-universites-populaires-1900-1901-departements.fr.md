@@ -98,8 +98,7 @@ au courant des événements éventuels, nous publierons
 des mêmes auteurs dés courriers à mesure que les
 événements le demanderont.
 René Salomé nous prépare un cahier de la-Belgique;
-on nous prépare un courrier de la Martinique; un ere
-EN de Madagascar: un d'Alger, éviction de l'antisémitisme.
+on nous prépare un courrier de la Martinique; un de Madagascar: un d'Alger, éviction de l'antisémitisme.
 
 1900-1901
 paraissant vingt fois par an
@@ -119,7 +118,7 @@ vingt exemplaires pour vingt-quatre francs.
 
 OUR CENTRE :
 
-Ce cahier, notices d'U. P. départementales pour 1900-1901, le dixième cahier de la troisième série, notices d'U. P. parisiennes pour 1900-1901, le Bulletin numérosecrétariat de la Société, 28, rue Serpente, Paris sixième,
+Ce cahier, notices d'U. P. départementales pour 1900-1901, le dixième cahier de la troisième série, notices d'U. P. parisiennes pour 1900-1901, le Bulletin numéro 2 de la Société des U. P. — qu'il suffit de demander au secrétariat de la Société, 28, rue Serpente, Paris sixième,
 
 — forment un ensemble de documents nécessaires su
 la période de naissance (1899-1901) des Universités
@@ -221,7 +220,7 @@ notices publiées ici, et qui en général ont été rédigées
 par des professeurs, on ne trouve guère de renseignements sur la vie ouvrière du lieu; les professeurs,
 d'U. P. ne s'avisent point, souvent, d'étudier les À
 conditions d'existence de ceux qu'ils appellent leurs
-camarades ouvriers. Et qu'ils n'obÿjectent pas qu'ils n'en
+camarades ouvriers. Et qu'ils n'objectent pas qu'ils n'en
 ont pas le loisir, que leur dévouement est déjà grand
 de préparer et de faire des conférences et des leçons;
 je ne pense pas qu'il faille parler beaucoup de
@@ -242,8 +241,7 @@ apercevra facilement que certaines U. P. font de.
 bonne besogne: il faudrait que toutes fissent de
 même.
 [p. 7] L'Université Populaire d'Alais a continué pendant l'hiver à
-1900-1907 l'œuvre commencée l'année précédente. Som
-… bureau a dû s'occuper tout d'abord de réaliser la décision
+1900-1907 l'œuvre commencée l'année précédente. Son bureau a dû s'occuper tout d'abord de réaliser la décision
 prise dans l'assemblée générale du mois de juillet dernier,
 c'est-à-dire de lui assurer un domicile fixe par la location
 d'une salle dont elle aurait la jouissance exclusive. La
@@ -568,7 +566,7 @@ Hygiène. — La phtisie. — Les maladies des peintres.
 Droit. — Explication du Code (questions nouvelles). — à
 
 Les textes de nos Lectures ont été empruntés à Molière,
-nand Gregh. Ce sont les poésies de V. Hugo et surtout les
+Regnard, Richepin, V. Hugo, Tolstoï, Zola, Daudet, Fernand Gregh. Ce sont les poésies de V. Hugo et surtout les
 comédies de Molière qui ont figuré le plus souvent au programme et qui ont obtenu le plus grand succès.
 
 En Musique, on a évité les œuvres banales, et les ouvriers
@@ -877,7 +875,7 @@ Quinet, mais j'ai compris aussi que cela est trop inactuel
 pour notre auditoire de travailleurs. Il leur faudrait encore
 et toujours de l'économie politique, et nous n'avons pas de
 spécialiste qui puisse se charger de cet enseignement. Des
-conférences sur l'organisation ouvrière, faites par un {ypographe, n'ont pas retenu davantage l'attention des
+conférences sur l'organisation ouvrière, faites par un typographe, n'ont pas retenu davantage l'attention des
 auditeurs.
 
 Nous nous promettons cependant de nous ingénier, de
@@ -888,7 +886,7 @@ Allemagne. Je continuerai dans la mesure de mon temps et
 de mes moyens.
 MARTIN
 
-[p. 26] Les Universités Populaires 1900-rgo7
+[p. 26] Les Universités Populaires 1900-1901
 L'Université Populaire de Bourges, dite l'Éducation
 Mutuelle, a été fondée l'été dernier sous les auspices de
 la Bourse du Travail. C'est une association régulièrement
@@ -977,7 +975,7 @@ Enfin, si nous avons le bonheur de pouvoir compter sur
 quelques-uns des conférenciers parisiens qui se sont donné
 la tâche de travailler à l'enseignement populaire du peuple,
 nous pourrons donner chaque mois ou tous les deux mois
-une conférence de plus grande portée, qui appellera l'attention sur notre société et contribuera à la rendre plus rospère.
+une conférence de plus grande portée, qui appellera l'attention sur notre société et contribuera à la rendre plus prospère.
 
 Secrétaire-trésorier
 
@@ -1298,7 +1296,7 @@ personnes.
 
 Afin de permettre au travailleur (pour qui les U. P. sont
 spécialement créées) un facile accès parmi nous, ses pareils,
-nous établimes la cotisation à 3 francs par an, avec faculté
+nous établîmes la cotisation à 3 francs par an, avec faculté
 de s'acquitter par mensualités, soit o franc
 
 Nos frais d'installation furent assez conséquents. Il est
@@ -1360,7 +1358,7 @@ bien régulières; mais nous nous proposons de faire le
 
 [p. 39] nécessaire pour organiser, l'hiver prochain, ce mode d'en- » seignement. Des concours nombreux nous sont promis.
 
-Des cours de filetageet machines, mathématiques élémentaires, géométrie et dessin, ainsi que de musique, ontfonc-
+Des cours de filetage et machines, mathématiques élémentaires, géométrie et dessin, ainsi que de musique, ont fonctionné cet hiver.
 
 Ceux de solfège et chant fonctionnent encore.
 
@@ -1580,7 +1578,7 @@ M. Merlant a parlé: du rire, du bon sens et de la pitié
 dans Molière; M. Lhuillier: de la science au seizième
 siècle et de la lumière; M. Henry: du paludisme; M. Lagniel: de la formation du capital par l'épargne; M. Bouquet: des mouvements de la Terre dans l'espace et du
 calendrier; M. Le Nadan: de la tuberculose; M. Dejean: de
-la Révolution; M.Naïl: de la Constitution de 1875; M. Suran
+la Révolution; M. Nail: de la Constitution de 1875; M. Suran
 des Universités populaires; M. Enjalran: de l'instinct.
 
 Une subvention de deux cents francs nous a permis d'acquérir quatre-vingts chaises. Nous comptions nous aboucher
@@ -1967,7 +1965,7 @@ depuis deux ans en pleine prospérité. Elle s'applique d'une
 part à varier ses exercices, à diversifier ses modes d'action,
 à éviter la monotonie et la routine, d'autre part à rester
 en contact avec le peuple, le vrai peuple, à fuir les bourgeois.
-C'est une société organisée, à cotisation modique (ofrane
+C'est une société organisée, à cotisation modique (0 franc 50
 par an au minimum), administrée par un comité de vingt
 membres, dont six ou sept ouvriers, et un bureau de quatre
 dont un vice-président ouvrier. Les cotisations (il en est
@@ -1979,7 +1977,7 @@ envoie dans les environs. Mais la principale ressource est
 la subvention municipale de mille francs qui nous met tout
 à fait à l'aise, d'autant plus que la Ville nous loge et supporte encore tous nos frais de chauffage et d'éclairage.
 Nous avons un local, une salle d'école désaffectée, modestement ornée de diagrammes antialcooliques, de quelques
-photographies, d'affiches de Hugo d'Aljési. Mais nous n'y
+photographies, d'affiches de Hugo d'Alési. Mais nous n'y
 donnons qu'une de nos deux réunions hebdomadaires, celle
 du jeudi. L'an dernier, toutes deux avaient lieu dans cette salle. Cette année, nous avons voulu aller chercher les
 ouvriers chez eux, dans leurs faubourgs étendus et lointains. Nous donnons quatre ou cinq conférences dans un
@@ -2147,7 +2145,7 @@ des systèmes, mais de jouer aux boules et de sympathiser
 entre braves gens faits pour s'entendre, mais qui passent
 dans la vie sans se voir. Nous voudrions les faire se connaître au lieu de se méconnaître.
 
-Surtout nous avors l'impression forte que tous ceux qui
+Surtout nous avons l'impression forte que tous ceux qui
 viennent sont nos amis au sens émouvant du mot. Ils ne
 cherchent pas à nos actes un but aussi caché que personnel. Nous leur ouvrons la main et ils y mettent la leur:
 voilà tout. IL nous semble que c'est beaucoup. Dans la
@@ -2249,7 +2247,7 @@ personnes: tout ce que notre salle, embrasures de fenêtres
 et échelles comprises, pouvait contenir. Aussi, pour répondre à cet empressement, avons-nous cru devoir multiplier les conférences. Nous avons décidé de faire deux conférences par semaine, au lieu d'une, sans compter un cours
 hebdomadaire de mécanique pour les ouvriers mécaniciens.
 Mais nous nous sommes aperçus, après une expérience de
-deux mois, que c'était trop: notre auditoire s'émiettaitet
+deux mois, que c'était trop: notre auditoire s'émiettait et
 menaçait de se disperser. Aussi sommes-nous revenus à la
 conférence hebdomadaire, plus un cours par semaine et,
 en moyenne, un concert par mois.
@@ -3200,8 +3198,7 @@ autre jour de la semaine, quand la bibliothèque, devenue
 plus importante, sera complètement organisée.
 
 [p. 92] Les notices que l'on vient de lire étaient classées par
-ordre alphabétique. RAD CES noi
-RE. Les notices que l'on va lire ont été classées à part, she
+ordre alphabétique. Les notices que l'on va lire ont été classées à part, she
 en dernier lieu, parce qu'elles présentent, comme on PRE:
 verra, un caractère particulier; pour la même son
 14 nous avons donné tout au long les documents annexés
@@ -3265,7 +3262,7 @@ institutions scolaires et aussi à l'appui de l'Université poitevine dont les m
 disposition pour toutes ses conférences.
 
 [p. 95] Disons que grâce au dévouement et à l'énergie de son
-vaillant président, M. le pasteur Soulier, l'Université poitesine va être le centre d'action de toutes les Universités
+vaillant président, M. le pasteur Soulier, l'Université poitevine va être le centre d'action de toutes les Universités
 : populaires de la région. Les neuf conférences qui ont été
 faites dans notre canton par ses membres vont porter leur
 fruit et sans nul doute de nouvelles universités vont surgir
@@ -3398,11 +3395,11 @@ pour M. Gustave de Coutouly, dont le sujet a été: Histoire
 d'une colonie française au Mexique, où M. de Coutouly a
 été ministre de France. Cette conférence a été présidée par
 M. André Magre, sous-préfet, membre, comme MM. Deschamps et de Coutouly, de l'Université poitevine. Les
-autres membres de l''Universilé poitevine, étrangers à la
+autres membres de l'Université poitevine, étrangers à la
 Coopération, qui sont venus donner des conférences à Chey,
 sont MM. Amédée de Parny: la démocratisation de l'art;
 Auguste Gaud: du rôle de la poésie dans l'éducation populaire, les poètes rustiques; Édouard Naudon: Madagascar;
-Robert Lorriaux: La misère à Paris. Des conférences donnéès cette année, deux ont été accompagnées de projections,
+Robert Lorriaux: la misère à Paris. Des conférences donnéès cette année, deux ont été accompagnées de projections,
 une de lectures et récitations.
 
 La bibliothèque s'est enrichie de plusieurs dons, notamment de M. François Lalot, du Comité central et du Comité
@@ -3466,7 +3463,7 @@ ses fêtes semestrielles.
 Elle est féconde la Coopération de Chey: première année,
 une première fille, la Mutualité scolaire de Chey, fondée
 sur l'initiative de madame Poupot, et grandie depuis; elle
-est devenue cantonale; seconde année, seconde fille, l'Universilé poilevine, dont il est question d'autre part; la troisième année verra quelque coopérative de production ou
+est devenue cantonale; seconde année, seconde fille, l'Université poitevine, dont il est question d'autre part; la troisième année verra quelque coopérative de production ou
 de consommation. à
 
 [p. 101] Article premier. — Il a été fondé à Chey (Deux-Sèvres),
@@ -3607,7 +3604,7 @@ j'ai soumis ce projet et avec lesquelles vous tiendrez sans
 doute à vous rencontrer pour entreprendre cette œuvre
 nécessaire.
 
-Veuillez croire, monsieur, à mes sentiments très sympa- à
+Veuillez croire, monsieur, à mes sentiments très sympathiques. Édouard Soulier
 
 [p. 105] Projet de statuts définitifs
 
@@ -3647,7 +3644,7 @@ acceptées.
 (1) Par exemple, dans le même local que l'Université populaire en
 projet.
 
-(2) MM. le Sous-P réfet; le Président du Conseil d'arrondissement
+(2) MM. le Sous-Préfet; le Président du Conseil d'arrondissement
 le Maire; le Président du Tribunal; le Procureur de la République
 l'Inspecteur de l'enseignement primaire; le Curé-Doyen; le Pasteur,
 président du Conseil presbytéral; le Principal; le Juge de paix.
@@ -3886,7 +3883,7 @@ sous-préfecture. Parmi eux, un curé et un pasteur. Aucune
 question ne se posait à ce sujet, sans un débat soulevé récemment dans les universités populaires, des comités et des
 corps enseignants desquelles nombre de pasteurs ont toujours fait partie: oui ou non, devait-on rejeter un prêtre
 hors de ces œuvres démocratiques? Avec MM. Buisson,
-Clemenceau, Deherme, ete., l'Université a conclu: non.
+Clemenceau, Deherme, etc., l'Université a conclu: non.
 Sans parler des titres artistiques, littéraires, scientifiques,
 philanthropiques que peut posséder un prêtre, elle ne saurait agir autrement dans un arrondissement où bien des
 pasteurs ont été membres et l'un même président du Conseil d'arrondissement, et où un monument est élevé à l'abbé
@@ -4200,7 +4197,7 @@ Anatole France pour la célébration de Diderot, Diderot, ami du peuple: un arti
 commentaire à ce discours; quelques citations, — dans
 le septième cahier de la deuxième série, épuisé,
 n'existe plus que dans les collections complètes;
-tième cahier de la deuxième série, épuisé,
+Lionel Landry. — Bacchus, drame en trois actes, huitième cahier de la deuxième série, épuisé,
 n'existe plus que dans les collections complètes
 Intellectuels et Socialisme, une réponse de Paul Mantoux, et une réponse de Charles Guieysse au cahier de
 Lagardelle, les Intellectuels devant le Socialisme, dans
@@ -4435,7 +4432,7 @@ d'Hippolyte Taine; les articles de Sainte-Beuve: Causeries du lundi,
 tome XIII, et Nouveaux lundis, tome VIII; de M. Paul Bourget: Essais
 de psychologie; du vicomte de Vogüé: Devant le siècle; de M. André
 Chevrillon, en tête du volume posthume des Origines de la France
-contemporaine; les Discours de M. Albert Sorel et du ducde Broglie à
+contemporaine; les Discours de M. Albert Sorel et du duc de Broglie à
 l'Académie française; des articles de MM. Bourdeau, Faguet, Anatole
 et Paul Leroy-Beaulieu, etc., et surtout l'excellent et consciencieux
 travail de M. Victor Giraud: Essai sur Taine, où l'on trouvera, outre
@@ -4443,7 +4440,7 @@ une biographie très fidèle, la bibliographie des œuvres de M. Taine
 (première édition), et une liste des principaux articles écrits sur lui
 de son vivant et après sa mort.
 
-(2) Lettre à M. Emile Planat /Marcelin] à propos d'un article de
+(2) Lettre à M. Emile Planat (Marcelin) à propos d'un article de
 la Vie parisienne dont on lui soumettait le texte: « Mais, mon cher
 Emile, est-ce que nous n'étions pas convenus que non? Cela est tout
 physique de ma part, tu le sais bien. Tout ce qu'on voudra sur
@@ -4481,7 +4478,7 @@ l'édition des Origines de la France contemporaine.
 [p. 135] conformer, tout en demeurant dans les limites qui nous ont
 été imposées par sa volonté suprême.
 I. — L'enfance et l'éducation.
-1 losophie, introduction de la Destinée humaine, examens
+La famille et la première éducation; l'année de Philosophie, introduction de la Destinée humaine, examens
 d'entrée à l'École normale.
 IL. — L'École normale.
 Première année: le nouveau milieu; la préparation à
@@ -4535,13 +4532,13 @@ supprimer tout à fait en temps de paix.
 
 rez-de-chaussée, Paris.
 
-: [p. 137] Les Cahiers de la Quinzaine paraissent par séries;
+: Les Cahiers de la Quinzaine paraissent par séries;
 
 les séries commencent et finissent avec l'année scolaire.
 
 La troisième série, année scolaire 1901-1902, est ainsi constituée
 Premier cahier. — Compte rendu de congrès; bilan;
-attentats dans l'Yonne (alïaires Hervé et Fradet),
+attentats dans l'Yonne (affaires Hervé et Fradet),
 mémoires et dossiers pour les libertés du personnel
 enseignant en France, un cahier de 52 pages, un franc
 

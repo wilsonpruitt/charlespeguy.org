@@ -228,9 +228,7 @@ brûlé! AU.
 DEBORA
 Que je meure comme Samson avec les Philistins! de.
 Que je meure aussi! LE
-Roulement de tambour.: #0
-
-LES FEMMES
+Roulement de tambour.
 
 [p. 10] Que font-ils?
 — Ils font cercle autour de la place.
@@ -306,8 +304,8 @@ défaut d'ennemis, nous avons assez à faire avec cette
 nature meurtrière, et ces espaces, qui semblent
 reculer à mesure qu'on avance.
 
-[p. 13] Heureusement! S'il n'y avait pas le plaisir dela
-difficulté vaincue!.… En.
+[p. 13] Heureusement! S'il n'y avait pas le plaisir de la
+difficulté vaincue!... MILES
 Vous n'avez pas l'air enthousiaste de votre
 Je suis honteux, mon cher. Toute cette force
 gigantesque, pour déposséder de leurs champs
@@ -404,9 +402,7 @@ détester. Je m'incline devant votre douleur, avec
 
 [p. 17] un ce passion profonde pour les malheurs que
 j'ai malgré moi apportés.
-DEBORA _.
-mencer, vous recommencerlez. 118440
-Se Oui. Depuis le commencement de la scène il regarde avec
+DEBORA Que me fait votre compassion? Si c'était à recommencer, vous recommenceriez. CLIFFORD Oui. Depuis le commencement de la scène il regarde avec
 attention le petit David. Votre enfant? Debora fait signe que
 oui. — Clifford se penche vers l'enfant, qui se cache. Restez,
 petit, ne vous sauvez pas.
@@ -543,7 +539,7 @@ Cette entérite du mois passé vous a rongé jusqu'aux moelles. Vous avez encore
 en ce moment.
 
 [p. 23] à
-va J'ai toujours la fièvre depuis... depuis ces évé- FAR
+va J'ai toujours la fièvre depuis... depuis ces événements... MILES
 Oui, oui, n'y pensez pas. — Ah! c'est un climat
 terrible, et vous étiez fortement atteint. Une consti
 
@@ -719,8 +715,7 @@ nation! Quelle fierté pour nous! — Où est le télégraphe ?
 CLODDS
 Le télégraphe est coupé.
 LEWIS-BROWN
-Par Dieu! II — faut envoyer un exprès. — Marc-
-chal!...
+Par Dieu! II — faut envoyer un exprès. — Maréchal!...
 CLIFFORD, tournant le dos à Lewis-Brown
 Occupez-vous de cela, Clodds.
 
@@ -1338,10 +1333,9 @@ partir. Les autres froncent le sourcil, Seule, Mrs. Simpson, toujours béate, cr
 elle s'aperçoit du silence des autres, se tait, comprend
 vaguement, mais ne veut pas comprendre.
 
-[p. 54] qui L'enfant s'en va à reculons, puis se sauve. Le
-52e Vermine !
+[p. 54] qui L'enfant s'en va à reculons, puis se sauve. GRAHAM Vermine !
 Il est charmant, ce petit. Elle ne trouve pas d'écho.
-Détournant la conversation. Oh! je me réjouis d'êtrevenue
+Détournant la conversation. Oh! je me réjouis d'être venue
 ici. Nous allons faire tant de bien!:
 me Nous en faisons déjà.
 SIMPSON
@@ -1799,7 +1793,7 @@ chez vous ?
 LE PRISONNIER, impertinent SES
 à Et vous?
 CLIFFORD
-De quoi vous mélez-vous? L'Italie n'est pas enpor de l'Angleterre.
+De quoi vous mélez-vous? L'Italie n'est pas ennemie de l'Angleterre.
 LE PRISONNIER
 Tout ce qui est injuste est mon ennemi.
 Vous avez assez à faire chez vous..°E
@@ -1887,7 +1881,7 @@ protégerai, autant qu'il me sera possible, des
 injures de la guerre.
 DEBORA
 Je ne veux pas de privilège. C'est un déshonneur
-d'être à l'abri, quand les autres soufirent.
+d'être à l'abri, quand les autres souffrent.
 CLIFFORD
 Ce serait un déshonneur pour moi, de consentir
 à votre requête. Vous ne savez pas ce que vous
@@ -2082,7 +2076,7 @@ de Debora.
 A la volonté de Dieu!
 110408 On l'emmène avec l'enfant.
 Un silence. LEWIS-BROWN, arrivant tout affairé
-Oùest le maréchal? IL faut que je lui parle. —
+Où est le maréchal? IL faut que je lui parle. —
 À Ah! 1 voit Clifford et va à lui. Maréchal...
 CLIFFORD, se levant brusquement et regardant, - :
 sa à Lewis-Brown avec une froide colère
@@ -2090,7 +2084,7 @@ Ah! vous voilà, vous! Qu'est-ce que vous
 
 voulez ?
 
-Re. 1 LEWIS-BROWN, sans prendre garde au ton de Clifford mere
+Re. 1 LEWIS-BROWN, sans prendre garde au ton de Clifford
 Maréchal, il y a urgence. L'eau envahit les puits.
 Guld-Fontein est menacé. Il me faut une centaine
 d'hommes pour combattre l'inondation. Veuillez
@@ -2398,12 +2392,11 @@ MILES
 
 Vous claquez des dents. Prenez un manteau
 La pluie est glacée. Ce maudit pays souflle la
-à Vous semblez souffrant. Ne craignez-vous pas À
-prever votre mal? 1 ni
+à Vous semblez souffrant. Ne craignez-vous pas d'aggraver votre mal? 1 ni
 
 [p. 98] Je vais bien, monsieur, je vais bien. — Allons!
 Ils sortent.
-MILES, les sæivant
+MILES, les suivant
 Donner sa démission? — Serment d'ivrogne ou
 de chasseur. Qui a bu boira. Qui a tué tuera.
 On plaint le gibier; mais il ne s'en porte pas mieux.
@@ -2454,7 +2447,7 @@ souffrir, eux aussi.
 
 OWEN
 
-[p. 100] Il vaut mieux soulirir et avoir été, — pas vrai?
+[p. 100] Il vaut mieux souffrir et avoir été, — pas vrai?
 ALAN
 Peut-être bien. Mais je ne sais pas pourquoi.
 OWEN
@@ -2647,8 +2640,8 @@ Au loin, la sentinelle crie: « Qui vive? » deux fois. On:
 entend une poursuite. Puis un double coup de feu. Une
 voix appelle au secours. Au premier cri, les hommes se
 sont jetés sur leurs fusils, et courent, sans parler, avec
-des jurons. Au dehors, une voix crie: « Par ià, cama-
-- rades! » — Ils reviennent, rapportant Alan, blessé.
+des jurons. Au dehors, une voix crie: « Par là, camarades!
+» — Ils reviennent, rapportant Alan, blessé.
 SOLDATS
 Ah! nom de Dieu!
 Il est blessé aussi. Je l'ai vu tomber.
@@ -2793,7 +2786,7 @@ Ah'!les cochons, les cochons de banquiers, de
 ministres, de généraux, de salauds, qui font tuer et
 damner les pauvres gens pour leur ambition et pour
 leur or! ALAN Ah! mon Dieu! Est-ce que Dieu me pardonnera?
-Laisse donc Dieu tranquille, et pardonne-toi toik même. Ce n'est pas ta faute, va. Pauvre diable, tu
+Laisse donc Dieu tranquille, et pardonne-toi toi-même. Ce n'est pas ta faute, va. Pauvre diable, tu
 
 [p. 114] as fait pour le mieux, bien sûr, en faisant le plus
 mal.
@@ -3362,7 +3355,7 @@ Ah! bon Dieu! laissez voir! — ha! ha! comme
 ils sont faits! — Voilà une tenue! — Et c'est ça qui
 nous tenait tête! N''est-il pas humiliant de forcer
 
-[p. 138] des gentlemen à se battre aveccetteespèce! Sont-ils;
+[p. 138] des gentlemen à se battre avec cette espèce! Sont-ils
 sales! — Et le vieux, c'est un singe! — Ah! vieux
 drôle, tu voulais résister à l'Angleterre! — IL faut
 le mettre en cage!;

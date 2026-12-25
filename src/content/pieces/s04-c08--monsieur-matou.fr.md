@@ -98,7 +98,7 @@ Matou? Monsieur Matou, qui est une manière
 d'anguille, se coule dans votre sanctuaire où il joue
 à piétiner vos protégés avec ses petites semelles
 arrondies et griflues. Même qu'il ose venir se vautrer sur moi, qui suis un vieux, utile et honorable serviteur de la maison. Je lui dis en étouffant
-— car il est très lourd, monsieur Matou eh, monsieur Matou, vous m'étouflez; sortez d'ici, que
+— car il est très lourd, monsieur Matou eh, monsieur Matou, vous m'étouffez; sortez d'ici, que
 diable! Sinon, Noémi, sans vous voir, poussera la
 porte, tournera la clef dans la serrure, et vous serez
 
@@ -199,7 +199,7 @@ la turque. Il attend qu'on vienne l'admirer.
 
 Mais il ne vient personne, sauf la brise du dehors.
 Seulement monsieur Matou se sent pincer et chatouiller par certain petit être qui se déplace derrière
-son oreille gauche. Pchtt!!! Pchtt!!! IL est insupportable d'être ainsi dérangé quand on est installé
+son oreille gauche. Pchtt!!! Pchtt!!! Il est insupportable d'être ainsi dérangé quand on est installé
 confortablement, à la manière d'un phoque, sur le
 faîte bien dur des cloisons et sur les angles non
 moins durs des boîtes, en attendant qu'on vienne
@@ -452,9 +452,7 @@ se tendent comme s'ils voulaient devenir des pantalons à l'anglaise; le panache
 
 [p. 29] d'une façon préméditée, mais surprenante, ses
 fourrures café au lait; ses yeux fixes ont des lueurs
-de lampes Édison.
-
-Cuip, cuip, cuip. — Le jeune moineau est déjà
+de lampes Édison. cuip, cuip. — Le jeune moineau est déjà
 bien loin, lui et sa chanson légère, qu'il a sans doute
 apprise à l'école des Moineaux.
 
@@ -653,7 +651,7 @@ de quatre mille ans, elles portent déjà des robes
 
 — Voilà qui est extraordinaire, déclare la Grammaire comparée de l'anglais et de l'allemand.
 Mais ces frivolités sont d'intérêt médiocre au prix
-des tablettes en terre cuite dont vous m'entretintes
+des tablettes en terre cuite dont vous m'entretîntes
 hier, lesquelles sont couvertes d'inscriptions qu'on
 n'a pas encore su déchiffrer.
 
@@ -667,7 +665,7 @@ féminin ou des archives en terre cuite.
 
 A l'aspect de monsieur Matou, le Dictionnaire
 grec et la Grammaire comparée de l'anglais et de
-l'allemand se taisent et se roïdissent: ils estiment
+l'allemand se taisent et se roidissent: ils estiment
 que les êtres savants et sages doivent se composer
 une attitude majestueuse quand ils se sentent menacés par l'ignorance et la barbarie.
 
@@ -1330,7 +1328,7 @@ Les choses du dehors consistent en tours et détours
 étranges, en enfants mal intentionnés, en bruits
 redoutables, en chiens qui aboient et en véhicules
 qui écrasent. Il s'y rencontre aussi nombre de soupiraux entr'ouverts sur des caves où il est bien
-chanceux de s'engoufirer, car beaucoup s'y aventurèrent qui jamais plus n'en sortirent. Monsieur
+chanceux de s'engouffrer, car beaucoup s'y aventurèrent qui jamais plus n'en sortirent. Monsieur
 Matou sait tout cela, confusément peut-être, mais
 il le sait: et vous voyez bien qu'il ne faut pas
 l'accuser d'ignorance et de barbarie.
@@ -1959,7 +1957,7 @@ griffonné des phrases votives sur l'un de ces petits
 rectangles, me l'aviez fait tenir en temps voulu, pour
 ma surprise et pour ma joie. La surprise passée,
 et la joie rassise, j'avais facilement deviné qu'on
-avait agi pour vous et quiavaitagi pour vous. L'idée
+avait agi pour vous et qui avait agi pour vous. L'idée
 imprévue, singulière, gravement comique venait
 d'une âme charmante que nous aimons tous deux.
 
@@ -2016,10 +2014,10 @@ c'est cette incohérence même qui lui vaut notre
 curiosité. Si vous entendiez le langage humain, et
 pouviez déchiffrer nos livres, vous eussiez découvert
 dans les Mémoires de Jeanne Marguerite Delaunay,
-baronne de Staal(1684-1750) cette pensée admirable:
+baronne de Staal (1684-1750) cette pensée admirable:
 Le vrai est comme il peut et n'a de mérite que d'être
 ce qu'il est. Ses irrégularités sont souvent plus
-agréables que la perpétuellesymétrie qu'on retrouve
+agréables que la perpétuelle symétrie qu'on retrouve
 dans tous les ouvrages de l'art.
 
 Il vous semblera peut-être bizarre qu'en ce petit

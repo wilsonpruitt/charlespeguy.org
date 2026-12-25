@@ -13,17 +13,16 @@ paraissant vingt fois par an
 
 De 8, rue de la Sorbonne, au rez-de-chaussée
 
-LE qui ne vifitent les Tables des liures, qu'affin d'y choi- ni
-4 ifir les matières qu'ils veulent voir, de s'exempter de la
-peine de lire le refte, ne tireront aucune fatisfaétion de celle
-: Car l'explication des queftions qui y sont marquées dépend quafi toufiours expreffement de ce qui les precede,
+LE qui ne vifitent les Tables des liures, qu'affin d'y choisir les matières qu'ils veulent voir, de s'exempter de la
+peine de lire le refte, ne tireront aucune satisfaction de celle
+: Car l'explication des queftions qui y sont marquées dépend quafi toufiours expreffement de ce qui les precede, &
 fouuent auffy de ce qui les fuit, qu'on ne la fcauroit entendre
 parfaitement on ne lift auec attention tout le liure. Mais
-pour ceux qui l'auront defia leu, qui fcauront affez bien les
-chofes les plus générales qu'il contient, cette Table leur pourra
-feruir; tant a les faire fouuentr des endroits où il eft parle des
+pour ceux qui l'auront defia leu, qui fcauront assez bien les
+choses les plus générales qu'il contient, cette Table leur pourra
+feruir; tant a les faire souuenir des endroits où il eft parle des
 plus particulières qui feront efchappées de leur mémoire; que
-…._ Jouuent auffy à leur faire prendre garde a celles qu'ils auront
+souuent auffy à leur faire prendre garde a celles qu'ils auront
 peuteftre paffées fans les remarquer.
 
 Nous avons publié dans nos éditions antérieures et
@@ -252,7 +251,7 @@ valable pour nos éditions antérieures et pour nos cinq
 Il sera constamment tenu à jour, c'est-à-dire que
 jusqu'à la publication du catalogue analytique sommaire
 de nos deuxièmes cinq séries, 1904-1909, le premier
-cahier de toute série nouvelle sera ce méme petit index
+cahier de toute série nouvelle sera ce même petit index
 alphabétique où nous aurons incorporé, en outre à
 chaque fois, l'avant-précédente série, la précédente étant
 chaque fois donnée, en fin du même cahier, et en attendant son établissement définitif dans le catalogue
@@ -274,7 +273,7 @@ sur la teneur des cahiers correspondants.
 du catalogue analytique sommaire
 Cahier d'annonces, — un cahier en voie d'épuisement, OUEN
 Aulard, — Histoire politique de la Révolution française, — extrait de l'avertissement, — un cahier en
-larcel et Pierre Baudouin, — Jeanne d'Arc, — drame
+Marcel et Pierre Baudouin, — Jeanne d'Arc, — drame
 en trois pièces, — Domremy, les batailles, Rouen...
 Pierre Baudouin, — Marcel, — premier dialogue de la
 DNS — La chanson du roi Dagobert, — première chansonnée.......................... un franc
@@ -286,8 +285,8 @@ mais en citation dans l'affaire Dreyfus), — clôture!..
 Henri Bergson, — introduction à la métaphysique, —
 conclusion, — d'après la Revue de Métaphysique et de
 Morale un franc 217 Bernard-Lazare, — l'oppression des Juifs dans l'Europe orientale, — les Juifs en Roumanie, deux francs
-— une lettre adressée à monsieur Th. Delcassé, ministre des affaires étrangères, — de Budapest, le 23 maï 1902-....:.:.:.:...0 44. CURE
-ï — — la loi et les congrégations, — consultation-.:............1..,0..2... trois francs {Cmquante en
+— une lettre adressée à monsieur Th. Delcassé, ministre des affaires étrangères, — de Budapest, le 23 mai 1902........ un franc
+151 — — la loi et les congrégations, — consultation-.:............1..,0..2... trois francs {Cmquante en
 Juifs de Roumanie, — une lettre à monsieur Anatole Leroy-Beaulieu............... un franc
 — — cinq brèves rectifications au courrier
 d'Algérie un franc 289 Bernard-Lazare et Trarieux, une communication de
@@ -310,7 +309,7 @@ Sociales, — un cahier en voie d'épuisement.........
 : Maximilien Robespierre jusqu'à son entrée dans;
 Cahiers nivernais, une annonce.............. un franc
 le comité catholique pour la Défense du Droit, une
-… Léon Chaine, — les Catholiques français et leurs difji-
+… Léon Chaine, — les Catholiques français et leurs difficultés
 n'est plus mis en vente que dans les collections complètes de la troisième série
 — — la Russie vue de Vladivostock, journal
 d'un expulsé un france 0143
@@ -339,7 +338,7 @@ MISES
 [p. 7] La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand,
 un cahier en voie d'épuisement......... huit francs 14 1 SAR
 — un cahier en voie d'épuisement........ — —
-uncahier épuisé, n'est plus mis en vente CARE
+un cahier épuisé, n'est plus mis en vente CARE
 4 5 que dans les collections complètes de la première.
 . Henri Dagan, — l'Oppression des juifs dans l'Europe FOR
 À AS orientale, — les massacres de Kichinef et la situation
@@ -350,8 +349,7 @@ si é Jean Deck, — cahier de courriers, — courrier de Fin- à
 me lande, — en particulier sur les troubles des 17 et; ME
 — — Pour la Finlande, mémoire et documents
 trois francs cinquante 167
-Daniel Delafarge, — M. Brunetière historien, — un ca-
-4 ‘#3 Pierre Deloire, — de la Gité Socialiste... dix centimes
+Daniel Delafarge, — M. Brunetière historien, — un cahier en voie d'épuisement........ huit francs 36 Georges Delahache, — Juifs........ un franc 104 Pierre Deloire, — de la Gité Socialiste... dix centimes
 Léon Deshairs, — Boecklin chez les Français, un france 35
 
 [p. 8] Pour et contre Diderot, — confrontation, — un cahier
@@ -360,7 +358,7 @@ Textes et documents, — le congrès de Dresde, — septembre 1903, — édition
 L'Affaire Dreyfus, — textes et documents, — un cahier
 ! — — Contribution aux Preuves, — un cahier
 en voie d'épuisement huit francs 28
-— — docteur Oyon,— précis de l'affaire DreyJus, lettre à un ami qui ne sait pas, préface d'Anatole
+— — docteur Oyon,— précis de l'affaire Dreyfus, lettre à un ami qui ne sait pas, préface d'Anatole
 France, éditions de Pages libres, annonce, un franc
 Affaire Dreyfus, — Débats parlementaires, — Intervention Jaurès; docteur Oyon, — précis de l'Affaire
 Dreyfus, — deuxième annonce
@@ -381,7 +379,7 @@ et du Citoyen; — manifeste; le comité central.......
 Émile Duclaux, directeur de l'École, — allocution prononcée pour l'inauguration des locaux et pour l'ouverture des cours à l'École des Hautes Etudes Sociales, — un cahier en voie d'épuisement............
 Édouard Dujardin, — la question budgétaire, — dans
 le cahier les Universités Populaires, 1900-1901, — I. —
-Parisietibanliene!. 1140042107). un franc 6138
+Paris et banlieue........ un franc 6138
 LA Paul Dupuy, — La vie d''Évariste Galois... deux francs
 École des Hautes Études Sociales, — école de morale,
 école sociale, école de journalisme, 1900-1901, — un
@@ -430,13 +428,12 @@ polémique Téry, — dans un cahier épuisé, n'est plus
 mis en vente que dans les collections complètes de
 série. …
 La vie d'Évariste Galois, — avec un très beau portrait et
-À Louis Gillet, — la tour d'Armor, — gwerz de Cornouail- Hoi:
-les, — dans le premier Cahier de Noël...... un franc
+À Louis Gillet, — la tour d'Armor, — gwerz de Cornouailles, — dans le premier Cahier de Noël...... un franc
 Urbain Gohier, — une lettre de rectification au dossier
 Jean Grave et Urbain Gohier, — un cahier en voie Au,
 3 — — dossier comment il a quitté l'Aurore...
 — — une rectification, dans le cahier Émile
-ns. AU — — annonce du Vieux Cordelier.. un france 216
+Zola........ deux francs 193 — — annonce du Vieux Cordelier.. un france 216
 
 [p. 12] Charles Guieysse, — Intellectuels et socialisme, — contribution, — un cahier en voie d'épuisement..........
 — — les Universités Populaires et le mouvement ouvrier niet en Me iiee *eNUIL ITA RES
@@ -499,7 +496,7 @@ relevé numérique, catalogue analytique sommaire,
 numéros et collections.................. deux francs
 ù Adolphe Landry, — annonce d'un article, la superstition des principes Pie et ON Fan
 1] Lionel Landry, — courrier de Chine, du temps de
-l'expédition de Chine, — un cahier en voie d'épuisefé ARR PLAN A Et huit francs
+l'expédition de Chine, — un cahier en voie d'épuisement huit francs
 — — Bacchus, — drame en trois actes, — un
 cahier en voie d'épuisement....- huit francs 3o — — courrier de Chine, même temps........
 À Antonin Lavergne, — Jean Coste ou l'instituteur de:
@@ -549,19 +546,17 @@ Jacob Holyoake, — traduction Jean le Clerc de Pulligny, — un cahier non mis 
 plus mis en vente que dans les collections complètes
 de la cinquième série 826 Le monde sans Dieu, de M.M. Mangasarian, — introduction de George Jacob Holyoake, — traduction Jean
 
-[p. 18] le Clerc de Pulligny, — préface par Émile Vander-:
+[p. 18] le Clerc de Pulligny, — préface par Émile Vandervelde, député au Parlement belge, — édition Cornély un franc cinquante 334
 Émile Moselly, — l'aube fraternelle, arrivée, au camp, 4188 Fa,
 BUS, au fort, — un cahier épuisé, n'est plus mis en vente Es)
 que dans les collections complètes de la quatrième a EUR ne
-4) — — Jean des Brebis ou le livre de la misère 4 PER
-hs.; NE trois francs cinquante 357. ne
+4) — — Jean des Brebis ou le livre de la misère trois francs cinquante 357. ne
 Le Mouvement Socialiste, — une annonce dans le cahier REA hi, Le)
 4: d'annonces, — un cahier en voie d'épuisement...... LE
 BORN, une citation du Mouvement Socialiste, incident Vliegen Se As
 du Mouvement Socialiste; au Mouvement Socialiste...…:
 de 4 le Mouvement Socialiste, annonces........... un franc 180 a
-Cahier de Noël; Villon; Tolstoi; Jérôme et Jean Tha-. AUSEE
-à Bulletin de l'Office du travail, — courrier de France, —
+Cahier de Noël; Villon; Tolstoi; Jérôme et Jean Tharaud; Louis Gillet........ un franc 194 O Bulletin de l'Office du travail, — courrier de France, —
 grève générale des mineurs....... un franc...
 M. Ostrogorski, — la Démocratie et l'organisation des
 partis politiques; avant-propos; table des titres des
@@ -579,7 +574,7 @@ Expulsion de Nicolas Paouli, — dossier..... un franc
 ï Gaston Paris, — avec un portrait de Gaston Paris; —
 Gaston Paris, Jaufré Rudel, une étymologie.........
 à Charles Péguy, — Lettre du Provincial; réponse au
-Provincial; le « Triomphe de la République l'afA - faire Liebknecht; avant la première quinzaine; — un
+Provincial; le « Triomphe de la République »; l'affaire Liebknecht; avant la première quinzaine; — un
 cahier en voie d'épuisement...... dix francs...
 
 [p. 20] Charles Péguy,— du second Provincial; réponse provisoire; la préparation du congrès socialiste national;
@@ -623,7 +618,7 @@ de l'administration; casse-cou; librairie des cahiers,
 annonces de librairie; pour et contre Diderot;
 librairie des cahiers; — un cahier épuisé, n'est plus
 mis en vente que dans les collections complètes de la
-— — cahierd'annonces; procès-verbaux; pour
+— — cahier d'annonces; procès-verbaux; pour
 les étudiants russes; Aulard, Histoire politique de la
 Révolution française; nos annonces; les Journaux
 pour tous; la Propagande socialiste; Société des
@@ -662,8 +657,8 @@ M. Charles Guieysse.............. un franc...
 ï — — introduction du gérant au cahier: Jean
 Hugues, la Grève; Racine; une lettre de Maurice
 Bouchor; l'affaire Téry; une lettre à M. Gustave Téry Je
-— — M. Gustave Téry, —'polémiques et dossiers; une réponse de Gustave Téry; réponses particulières à M. Gustave Téry; réponses particu- à
-4 la Grève; — un cahier épuisé, n'est plus mis en vente
+— — M. Gustave Téry, —'polémiques et dossiers; une réponse de Gustave Téry; réponses particulières à M. Gustave Téry; Gustave Hervé; bilan
+bref; la Grève; — un cahier épuisé, n'est plus mis en vente
 ) que dans les collections complètes de la troisième
 ï — — un avertissement à une lettre inédite de
 à Tolstoi, adressée à Romain Rolland........ un franc
@@ -672,7 +667,7 @@ Bouchor; l'affaire Téry; une lettre à M. Gustave Téry Je
 incident Vliegen; papeterie des cahiers..............
 — — les élections; emprunt des cahiers...
 40 — — cahier de courriers; courriers des ea- À
-À — — Personnalités, — Monographies; M. Urc bain Gohier, dossier comment il a quitté l'Aurore;
+À — — Personnalités, — Monographies; M. Urbain Gohier, dossier comment il a quitté l'Aurore;
 Ligue française pour la défense des Droits de l'Homme
 et du Citoyen; élection Beauregard, dossier préparé
 par M. Emile Terquem; élections dans l'Yonne, dossier préparé par M. Fradet; du Mouvement Socialiste;
@@ -681,7 +676,7 @@ Belgique; éditions d'art Édouard Pelletan; reliures:
 des cahiers.............. un franc...
 
 [p. 24] Charles Péguy, — Annonces de librairie, deux francs
-— — Annoncedelibrairie; Le Livre pour tous;
+— — Annonce de librairie; le Livre pour tous;
 pour et contre les congrégations, dossier
 trois francs cinquante... 191 et
 — — un mot de citation devant Anatole
@@ -709,7 +704,7 @@ annonce du Vieux Cordelier, un franc... 212, 215, et
 — — vient de paraître; une page devant:
 Henri Bergson, Introduction à la métaphysique,
 
-[p. 25] À clusion; Revue de Métaphysique et de Morale; Bulletin de la Société française de Philosophie; Bibliothèque
+[p. 25] clusion; Revue de Métaphysique et de Morale; Bulletin de la Société française de Philosophie; Bibliothèque
 
 du Congrès international de Philosophie; un article
 
@@ -726,7 +721,7 @@ Charles Péguy, — cahier de courriers; couverture, annonce du docteur Oyon, pr
 lettre à un ami qui ne sait pas, préface d'Anatole
 
 France, éditions de Pages libres..,........ un franc
-sieurs annonces d'Anatole France; l'affaire Crainquefs bille, administration....................... un franc 9233
+sieurs annonces d'Anatole France; l'affaire Crainquebille, administration ........ un franc 9233
 
 ton; — textes et documents; — deuxième annonce
 
@@ -743,7 +738,7 @@ de l'affaire Dreyfus depuis son recommencement,
 le comité catholique pour la Défense du Droit; une
 
 page devant: Léon Chaine, Les Catholiques français
-et leurs difficultés actuelles; un mot devant: Lieutenantcolonel Picquart, l'afjaire Henry-Reinach; une annonce; quelques commentaires; emprunt des cahiers
+et leurs difficultés actuelles; un mot devant: Lieutenantcolonel Picquart, l'affaire Henry-Reinach; une annonce; quelques commentaires; emprunt des cahiers
 
 deux francs... 243, 244, 240, 246, et 247 [p. 26] Charles Péguy,— Georges Clemenceau, — Discours pour
 « la liberté; — le droit des fonctionnaires, avertissement bref; une note de l'Aurore sur le rappel de
@@ -854,14 +849,14 @@ n'est plus mis en vente que dans les collections compiéleside lfquatrième sér
 — — Vies des hommes illustres,— Beethoven,
 — deuxième édition, sans le masque... deux francs
 — — Le temps viendra; — trois actes........
-le Theatre du Peuple:
+le Théâtre du Peuple:
 
 [p. 30] Romain Rolland, — Jean-Christophe. — I. — L'aube,
 deux francs 319 qRe
 à — — Jean-Christophe. — II. — Le matin; la
 , mort de Jean-Michel; Otto; Minna...... deux francs
 — — Jean-Christophe. — IL — Le matin,
-Pour les étudiants russes, — un cahier en voie d'épui-
+Pour les étudiants russes, — un cahier en voie d'épuisement
 René Salomé, — Vers l'action, — un cahier en voie
 1 — — courrier de Belgique......... un franc
 — — Monsieur Matou et les circonstances de
@@ -881,14 +876,12 @@ documents, — un cahier épuisé, n'est
 plus mis en vente que dans les collections complètes
 de la première série, quand il y en a................
 Société nouvelle de librairie et d'édition, une annonce
-dans le cahier d'annonces, — un cahier en voie d'é-
-
-L'al [p. 31] Société des Visiteurs, une annonce dans le cahier d'annonces, — un cahier en voie d'épuisement...........
+dans le cahier d'annonces, — un cahier en voie d'épuisement [p. 31] Société des Visiteurs, une annonce dans le cahier d'annonces, — un cahier en voie d'épuisement...........
 Nr. Georges Sorel, — quelques mots sur Proudhon; réfé-
 4 — — de l'Église et de l'État, — fragments.
 DE — — Jean Coste, — étude brève, deux francs
-— — Socialismes nationaux........ un france
-Laurent Taïlhade (en citation, et non point à titre de
+— — Socialismes nationaux........ un franc 142 T
+Laurent Tailhade (en citation, et non point à titre de
 collaborateur), — courrier de barbarie, — lettre familière à M. Joseph Viollet, ratichon......... un franc
 Jules Tannery, sous-directeur de l'École normale supérieure, — un avertissement à la vie d'Évariste Galois
 deux francs
@@ -1006,9 +999,9 @@ portant sur les frais d'envoi de notre catalogue analytique sommaire;
 
 Troisième cahier de la sixième série, un cahier blanc
 de XCII 56 pages, grand jésus, bon à tirer du
-mardi 25, fini d'imprimer du jeudi 27 octobre 1904...
+mardi 25, fini d'imprimer du jeudi 27 octobre 1904........
 
-ISRAËL ZANGwiIzz. — Chad Gadya! — traduit de
+deux francs Israël Zangwill. — Chad Gadya! — traduit de
 l'anglais par Mathilde Salomon, — avec une note de
 mademoiselle Mathilde Salomon sur Zangwill;
 
@@ -1059,12 +1052,12 @@ Sixième cahier de la sixième série, un cahier jaune
 de XXXII 164 pages, grand jésus, bon à tirer du
 GEORGES DELAHACHE. — juifs russes; —
 le bund et le sionisme; — un voyage d'études;
-Écre ÉgeruN. — Les partis juifs en Russie;
+Élie Éberlin. — Les partis juifs en Russie;
 Introduction; la population juive de la Russie: la
 bourgeoisie, la classe ouvrière, les petits marchands et
 les agriculteurs; les causes historiques, psychologiques
 et morales du mouvement révolutionnaire parmi les!
-Juifs russes; le mouvement ouvrier juif avant la création du « Bund le « Bund » et son activité, ses rapports avec le parti Social-Démocratique russe; le Siotraduit par Élie Éberlin; Élie Éberlin, Vladimir Korolenko
+Juifs russes; le mouvement ouvrier juif avant la création du « Bund le « Bund » et son activité, ses rapports avec le parti Social-Démocratique russe; le Sionisme; conclusion; Georges Delahache. — Un voyage d'études; Vladimir Korolenko. — La maison numéro 13; — traduit par Élie Éberlin; Élie Éberlin, Vladimir Korolenko
 dans le même cahier: Charles Péguy. — Cahiers de la Quinzaine; Raoul
 Allier, l'enseignement primaire des indigènes à Madagascar; le cours de notre collaborateur M. Romain;
 Rolland ;
@@ -1099,7 +1092,7 @@ Siffrein, par Nicolas Froment Grand Séminaire,
 Avignon; Charles 'V, statue en pierre, école française, deuxième moitié du quinzième siècle, musée du Louvre; à
 Vierge portant l'enfant, deuxième moitié du quinzième à
 l'enfant Jésus adoré par la Vierge, un chevalier et un
-évêque, école provençale, vers 1500, musée Calwet,
+évêque, école provençale, vers 1500, musée Calvet,
 Avignon; la Vierge et l'enfant Jésus, par Jean Fouquet,
 musée royal, Anvers; Étienne Chevalier, trésorier des
 finances du roi Charles VII, présenté par saint Étienne,
@@ -1107,7 +1100,7 @@ son patron, — par Jean Fouquet, — musée royal,
 Berlin; Jean Fouquet, — portrait de Guillaume Jouvenel
 des Ursins, vers 1460, bois, peinture à l'huile, musée du
 Louvre; portrait d'homme, par Jean Fouquet, collection
-du comte Wilezeck, Vienne; portrait de jeune homme,
+du comte Wilczeck, Vienne; portrait de jeune homme,
 par Jean Fouquet, galerie du prince de Liechtenstein,
 Vienne; la nativité de l'enfant Jésus, par le « maître de
 Moulins », palais épiscopal, Autun; un donateur avec
@@ -1122,7 +1115,7 @@ par Bourdichon, Bibliothèque Nationale, Paris; portrait
 présumé de Claude d'Urfé, par Jean Clouet, collection
 de Sa Majesté le roi d'Angleterre; portrait présumé de
 
-[p. 43] Guillaume Gouffer, sieur de Bonnivet, par Jean Clouet,
+[p. 43] Guillaume Gouffier, sieur de Bonnivet, par Jean Clouet,
 collection de M. E. Richtenberger, Paris; portrait du
 baron Guillaume de Montmorency, par Jean Clouet,
 musée de Lyon; portrait présumé de Charles de La Rochefoucauld, comte de Rendan, par François Clouet,
@@ -1134,7 +1127,7 @@ contes de la Vierge;
 
 Charles Péguy, — Contes de la Vierge;
 
-Rénaud lutte avec les mauvais anges; la Vierge aux
+Renaud lutte avec les mauvais anges; la Vierge aux
 colombes, — ou la Vierge ennemie d'orgueilleuse vertu;
 les trois ducats; la Vierge aux voleurs; la Vierge aux
 oiseaux; celui qui fit pleurer la rose; la jongleresse
@@ -1216,7 +1209,7 @@ Henri Brisson. — Préface :
 Raoul Allier. — Trois projets de loi; une négation
 de l'histoire; la question des synodes; un amendement
 malheureux; la précaution inutile; une correction
-préciser; associations cultuelles; encore les associations cultuelles; confiscations arbitraires; autres con- [p. 47] associafiscations; l'État entrepreneur de messes; autres questions de propriété; les édifices antérieurs au Concordat; solutions de guerre civile; solution de bonne
+préciser; associations cultuelles; encore les associations cultuelles; confiscations arbitraires; autres [p. 47] confiscations; l'État entrepreneur de messes; autres questions de propriété; les édifices antérieurs au Concordat; solutions de guerre civile; solution de bonne
 volonté; indemnités et pensions; le projet de
 M. Bienvenu-Martin; questions d'impôts; le nouveau
 projet et la commission; police des cultes; la liberté de
@@ -1249,7 +1242,7 @@ de Pâques, un cahier vert de XVI--176 pages, octavo
 grand jésus, bon à tirer du mardi 18, fini d'imprimer
 
 table analytique très sommaire
-[p. 48] Enpy Marx. — La tragédie de Tristan et Iseut; À
+[p. 48] Eddy Marix. — La tragédie de Tristan et Iseut; À
 cinq actes; une salle dans le palais de Weisefort, en
 Irlande; une tente sur le pont d'un navire; la nuit,
 devant le château de Tintagel; une grotte dans la forêt;
@@ -1271,7 +1264,7 @@ les grandes civilisations humaines, théorie de la démocratie, pessimisme; Gobi
 des valeurs gobiniennes; Gobineau, Renan et Taine,
 voyages et carrière (1855-1877), l'Histoire des Perses;
 le Génie asiatique, Trois ans en Asie, Traité des écritures cunéiformes, les religions et les philosophies dans
-l'Asie centrale ; l'Asie centrale; lttérature, Souvenirs de voyage,
+l'Asie centrale ; littérature, Souvenirs de voyage,
 
 [p. 49] Nouvelles asiatiques, les Pléiades, la Renaissance;
 « Ottar Jarl, pirate norvégien. », dernières années
@@ -1279,9 +1272,9 @@ dans le même cahier:
 Cahiers de la Quinzaine. — Les Libres Entretiens de
 l'Union pour l'Action morale;
 Dix-septième et dernier cahier de la sixième série,
-un cahier jaune de XÏI+-136 pages, grand jésus,
+un cahier jaune de XII+136 pages, grand jésus,
 bon à tirer du mardi 23 mai 1905.......... deux francs
-Pau DEsrARDINS. — Catholicisme et critique. —
+Paul Desjardins. — Catholicisme et critique. —
 Réflexions d'un profane sur l'affaire Loisy
 dans le même cahier
 Cahiers de la Quinzaine. — Bibliothèques publiques.

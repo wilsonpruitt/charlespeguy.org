@@ -29,9 +29,7 @@ courriers d'Indo-Chine, courriers du Japon, courriers
 de Finlande, courrier de Russie, cahier d'Arménie,
 cahier de Roumanie, courriers de France, publiés dans
 Les trois premières séries des cahiers, se référer au
-: (La Sixième cahier de la quatrième série, cahier de courTaie. « A...
-
-A AREA rier, courrier de Paris, inventaire des cahiers, en
+: (La Sixième cahier de la quatrième série, cahier de courrier de Paris, inventaire des cahiers, en
 forme de catalogue, un cahier de 72 pages, un franc
 Nous publierons dans un cahier de la cinquième série
 le relevé sommaire des courriers publiés dans la
@@ -109,7 +107,7 @@ souriant et jamais austère. Là même où l'homme est
 absent, on devine que la vie humaine est le centre-et le
 but des choses, et que la nature y a été vue par des
 yeux et réfléchie par une pensée. C'est un pays fidèle
-fait pour y méditer ou pour y aimer longuenient.
+fait pour y méditer ou pour y aimer longuement.
 
 « Si, passant de Belgique en Hollande, dit Michelet
 dans ses notes de voyage, vous voulez avoir du premier regard une impression vraie des Pays-Bas, prenez-les par leur côté le plus aquatique, par Bréda, Rotterdam. » Le conseil est judicieux; c'est celui d'un
@@ -233,7 +231,7 @@ reposées. Les confortables petites femmes s'arrêtèrent,
 pour nous voir partir, sur la passerelle de l'écluse,
 toutes deux une main sur la hanche, d'un geste
 arrondi de leur bras nu, et je me retournai pour voir
-de loin sur le ciel très doux leur double silhouette grafleuve, jusque-là plutôt vides et solitaires, prennent un
+de loin sur le ciel très doux leur double silhouette gracieuse. En approchant de Dordrecht, la campagne et le fleuve, jusque-là plutôt vides et solitaires, prennent un
 caractère de vie et d'animation. Le Dordsche-Kil,
 petit bras très étroit de la Meuse, est tout encombré d'embarcations. Comme la direction du vent les
 contraint à louvoyer, elles se croisent en tous sens,
@@ -453,7 +451,7 @@ fleurs; des fleurs encore derrière les vitres des vérandas; et, parfois, par u
 tenture, l'angle d'un haut buffet ou, dans l'ombre, le
 cuivre luisant d'un lustre. Sans doute il n'y a rien là de
 bien rare, et ce sont choses que l'on peut voir partout.
-Mais il en est des images de la vie comme des chefs-d'œuvre de l'art; leur valeur expressive tient à d'imque l'analyse ne peut atteindre et que l'à peu près du
+Mais il en est des images de la vie comme des chefs-d'œuvre de l'art; leur valeur expressive tient à d'imperceptibles nuances, à quelque chose d'insaisissable que l'analyse ne peut atteindre et que l'à peu près du
 langage est impuissant à exprimer. Je me souviens, à
 l'angle de deux canaux, d'une maison d'apparence
 plutôt modeste, tout enveloppée de feuillage, la pierre
@@ -743,8 +741,7 @@ qui se suffise à lui-même et n'emprunte rien du dehors.
 
 [p. 28] La plus furtive clarté, la plus timide chaleur de ce
 foyer secret a plus de prix pour nous que toutes les
-splendeurs extérieures. Aucune barrière ne paraît asse:
-EN sûre, aucun rideau assez épais pour soustraire au
+splendeurs extérieures. Aucune barrière ne paraît assez sûre, aucun rideau assez épais pour soustraire au
 regards étrangers ce domaine étroit qui est le nôtre
 Pour désigner ceux qui le peuplent, il ne suffit pas de
 dire nous, mais, par une fine nuance du langage usuel
@@ -776,7 +773,7 @@ poursuit, c'est l'assimilation parfaite; ce que l'on veut,
 reconnaisse en lui tout entier et qu'il n'ait plus rien de
 secret pour nous. Dans les paroles de notre amie, nous
 voulons retrouver notre propre pensée qui nous revient
-plus précieuse, avec une fraîcheur nouvelle etune grâce
+plus précieuse, avec une fraîcheur nouvelle et une grâce
 d'abandon. Cette identité sentimentale et cette confiance réciproque, harmonisant les visages selon l'harmonie des cœurs, créent à la longue des ressemblances
 lointaines qui ne résident pas dans les traits eux-mêmes,
 mais dans leur expression insaisissable, dans les mouvements qui s'y propagent du dedans comme des
@@ -881,7 +878,7 @@ rien de nouveau?.. Il a fait grand vent, le vent n'a donc
 rien détruit? La foudre a grondé, la foudre n'a donc
 rien frappé, ni vos champs, ni vos bêtes, ni vos toitures, ni vos travailleurs? Les enfants meurent, il
 n'y a donc pas de deuils? On ne pleure donc jamais chez
-vous? Vous avez tous été amoureux, comment le saïiton? » C'est que l'écueil, c'est que le mensonge de [p. 33] l'intimité est précisément sa réussite même. Croire toucher
+vous? Vous avez tous été amoureux, comment le sait-on? » C'est que l'écueil, c'est que le mensonge de [p. 33] l'intimité est précisément sa réussite même. Croire toucher
 le terme, c'est ne pas comprendre qu'il n'y a pas de;
 terme; penser tenir le bonheur, c'est en méconnaître
 l'énigme. Le rythme de nos désirs est plus compliqué,
@@ -1062,7 +1059,7 @@ de la grève exposait les revendications des tisseurs de
 toile. Il ne s'agissait plus seulement de faire appliquer
 intégralement le tarif de 1889, mais de poursuivre l'unification des salaires dans l'industrie textile par l'élaboration de tarifs nouveaux visant « l'application d'une
 base unique de salaires dans les filatures et les préparations pour chaque catégorie d'ouvriers », et, pour les
-tissages, Qun tarif-type ayant pour base la journée de
+tissages, « un tarif-type ayant pour base la journée de
 10 heures voulue par la loi Millerand-Colliard ».
 
 Cette demande d'établissement d'un tarif en vue de
@@ -1220,7 +1217,7 @@ du Nord.
 
 A la séance de la Chambre du 7 novembre, sur interpellation de M. Jaurès, député de Carmaux, l'ordre du
 jour suivant, déposé par l'interpellateur et accepté par;
-le Gouvernement, fut adopté à l'unanimité de 5o2votants:
+le Gouvernement, fut adopté à l'unanimité de 502 votants:
 
 La Chambre compte sur le Gouvernement pour renouveler, auprès des parties en lutte dans la grève de la vallée
 de la Lys, la proposition d'arbitrage; — Elle décide d'instituer, dans les formes déjà adoptées pour les mines, une
@@ -1951,7 +1948,7 @@ et qui ensuite régulièrement préparaient tous leur
 agrégation de l'enseignement secondaire, qui ensuite,
 après trois années d'un travail modeste, honnête, partaient à leur tour de liste pour les provinces lointaines,
 où ils enseignaient, du mieux qu'ils pouvaient, de véritables lettres, de véritables sciences, de véritable philosophie à quelques jeunes gens de la bourgeoisie,
-bons élèves, à quelques jeunes gens du peuple, boursiers, bons élèves, qui enfin donnaient cet enseignement, de liberté somme toute, malgré lécrasement
+bons élèves, à quelques jeunes gens du peuple, boursiers, bons élèves, qui enfin donnaient cet enseignement, de liberté somme toute, malgré l'écrasement
 bourgeois de la petite bourgeoisie provinciale; deuxièmement dans cette École ancienne il y avait un laboratoire d'enseignement supérieur, un des plus modestes
 et des plus sérieux laboratoires d'enseignement supérieur que nous connussions en France; troisièmement
 un petit contingent d'arrivistes, fermement résolus à se
@@ -2095,10 +2092,10 @@ n'est pas le maître impeccable de sa péroraison.
 CuarLes PÉGUY
 
 TABLE Pages Cahier de courriers.
-Henri Michel. — Notes sur la Hollande et sur l'intiRÉEL 0 ESANSRAMET ANEREPREN
+Henri Michel. — Notes sur la Hollande et sur l'intimité ........3 Henri Lebeau, Jérome et Jean Tharaud. — Moines de l'Athos ........39
 Bulletin de l'Office du travail. — La grève des tisseurs
 d'Armentières et de la région 97 Bulletin de l'Office du travail. — Couverture et sommaire d'un numéro, novembre 1903........
-Gers tdela Quinzaine Ne 42 eee Ce CPE
+Gers tdela Quinzaine ........111
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce septième cahier
 le mardi 5 janvier 1904.

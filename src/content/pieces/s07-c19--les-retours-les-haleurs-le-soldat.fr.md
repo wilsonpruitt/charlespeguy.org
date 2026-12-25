@@ -66,8 +66,7 @@ la demande.
 analytique très sommaire que nous avons publiée en fin de
 de ce cahier index. FAC
 
-À Arutc à la gloire du vieil Homère, \1720
-Molrse ère de tous ces retours.
+À Arutc à la gloire du vieil Homère, grand père de tous ces retours.
 
 aux Cahiers de la Quinzaine
 
@@ -140,7 +139,7 @@ par une angoisse. Un maraudeur sans doute, qui voulait
 pénétrer dans le chantier pour faire un mauvais coup, Le
 0 voler des ferrures ou des planches!
 L'homme parla:
-1 —J'vasvous dire! J'suispasexigeant.Unebricole, quoi!
+— J'vas vous dire! J'suis pas exigeant. Une bricole, quoi!
 Un coup de main, si l'ouvrage presse. De quoi gagner
 une pauv' pièce de vingt sous. J'vas vous dire, j'ai pas ne
 depuis hier soir.
@@ -315,8 +314,8 @@ condamner les gens. Tu ne sais pas, 'es trop jeune,
 À ce moment le chef de chantier reparut. Il dit'à
 l'homme: Me
 À. — Vous avez de la chance. V'là justement un ouvrier «
-; qui m'fait faux bond. Vous le remplacerez dans l'équipe #1
-quiva remonter un bateau de gravier jusqu'à l'écluse
+; qui m'fait faux bond. Vous le remplacerez dans l'équipe qui
+va remonter un bateau de gravier jusqu'à l'écluse
 Comme ça, vous gagnerez une vingtaine de sous, et
 vous pourrez coucher dans une auberge.;;
 : Puis la corne sonna la reprise du travail.
@@ -356,7 +355,7 @@ ne les répétait. Et la monotonie du chant disait bien le
 labeur des forçats, leur dur effort répété au long des
 jours, l'anéantissement de la pensée qui somnole, tour-
 
-Et [p. 23] ant dans un cercle étroit, comme un cheval de mamonta dans la nuit, ce chant désespéré, cherchant
+Et [p. 23] ant dans un cercle étroit, comme un cheval de manège. Ohé, — ho, — ohé, — ho, — ohé, — hisse. Il monta dans la nuit, ce chant désespéré, cherchant
 à étendre ses ailes dans l'air pesant, embrasé, où les
 
 créatures étouffaient. Plus haut, là haut, bien haut, il
@@ -555,8 +554,7 @@ s'il avait des papiers.
 Un travailleur se baissa et se mit en devoir d'ouvrir
 le col de la chemise. Il tâtonnait, les doigts hésitants.
 Les chairs gonflées rendaient l'opération difficile.
-A la fin, l'étoffe céda, et le torse apparut dans l'entre- LE
-4% bâillement de la chemise: les muscles saillaient comme
+A la fin, l'étoffe céda, et le torse apparut dans l'entrebâillement de la chemise: les muscles saillaient comme
 des cordes, les côtes trouaient la peau comme la carcasse
 d'une bête étique. Des cicatrices balafraient cette poitrine de rayures blanches.
 Le mousse poussa un cri étouffé: le doigt tendu, il
@@ -619,8 +617,7 @@ spectrales. Mince comme un fil, le croissant de la
 lune, à son dernier quartier, flottait mélancolique-; Fo.
 54 ment dans les couches d'air bleuâtre: Et la lueur
 qu'elle versait sur les champs se noyait étrangement
-d'ombre. On n'entendait rien, que le petit bruit des sources, De:
-Dnrouuant dans la prairie, sous le chuchotement
+d'ombre. On n'entendait rien, que le petit bruit des sources, bouillonnant dans la prairie, sous le chuchotement
 inquiet des roseaux.
 Le corps était très lourd. Parfois un des porteurs
 butait contre une pierre et poussait un juron.
@@ -755,7 +752,7 @@ quand il est parti. Le vieux répétait qu'il était mort
 pour lui, autant dire.
 — Oui, on dit ça, mais n'empêche.
 A ce moment, le pêcheur remua, sur sa chaise,
-comme s'il allait se réveiller, et les hommes sursau-
+comme s'il allait se réveiller, et les hommes sursautèrent.
 Mais non. Il dormait toujours.
 Le mousse se décida: — Faut en finir.
 É se dirigea résolument vers la porte. On entendit
@@ -823,7 +820,7 @@ et des hochements de tête.
 Le vieux les reconduisit sur la porte. La lune était
 couchée, la nuit noire. Il dit encore:
 
-— Le vlà tranquille, maintenant! Tout d'même. Y
+— Le v'là tranquille, maintenant! Tout d'même. Y
 n'nous à jamais fait que du mal!
 
 que Mare ETES
@@ -883,8 +880,7 @@ prenait des envies folles de gambader, comme un poulain lâché dans les prés, 
 moment où la flèche du clocher pointerait au fond du
 
 Une ferme était posée, à deux pas, au milieu des à
-à champs: une masure dont le toit de tuile glissait, tou- à
-chaïit presque le sol. Une femme en sortit, et elle se mit
+à champs: une masure dont le toit de tuile glissait, touchait presque le sol. Une femme en sortit, et elle se mit
 
 à appeler ses poules. leur jetant des poignées d'avoine
 qu'elle prenait dans son tablier: « Petits, cocottes,
@@ -936,7 +932,7 @@ rapide, tournoyant, glissant sur des lits d'herbes brillantes. La nappe verte, f
 devant lui, semblant lui montrer le chemin. Il coulait
 là-bas, dans les prés parsemés de saules difformes. Jean
 Gérard y avait fait de bonnes parties, étant enfant,
-quand il pêchait des moutoiles, avec nne charpagne
+quand il pêchait des moutoiles, avec une charpagne
 d'osier, qu'il promenait au creux des fosses.
 Une cloche sonna au loin, dans un village blotti au
 creux d'un sillon. Les sons montaient avec les sautes de
@@ -1011,7 +1007,7 @@ même place, heureuses, tranquilles, immuables, n'ayant
 pas l'air de savoir qu'il existât des Turcs, des Tartares,
 des Kayserlicks. Il s'étonnait: au bord des prés, la
 
-[p. 47] sat Matte bouillonnante lavait les planches vermoulues du
+[p. 47] source bouillonnante lavait les planches vermoulues du
 lavoir, où les battoirs sonnaient dans la semaine. Une
 rangée de grands peupliers frissonnants dans la lumière
 matinale, s'avivaient à leurs cimes de lueurs d'argent sous
@@ -1034,8 +1030,7 @@ manche de la charrue. Les vieux lui faisaient donner un ne
 0 mot de réponse par le maître d'école. Mais cette correspondance avait cessé quand il était parti dans les pays 14 ES
 Er.. étrangers, les vieux n'ayant pas su se reconnaître dans
 0 fatras des indications compliquées, dans l'orthographe
-des noms bizarres. Lui-même avait presque oublié ce EN
-…._ village, qui se faisait tout petit, au delà des mers, dans
+des noms bizarres. Lui-même avait presque oublié ce village, qui se faisait tout petit, au delà des mers, dans
 ces pays sans fin, aux étendues éternellement silencieuses...
 Avaient-ils acheté la chènevière si longtemps [p. 48] convoitée? Le bien n'avait-il pas dépéri sous leur gouverna
 tion? Avec une douceur recueillie, il pensait aussi à la
@@ -1095,7 +1090,7 @@ comme on se jette à l'eau
 rudement les émotionner de vous voir.
 Elle parlait encore, que déjà Jean Gérard s'était
 engagé dans la ravine. Il descendait, se retenant aux
-branches basses des pommiers. Des endroits qu'il recon5h naissait lui soufflaient au passage une odeur de passé,
+branches basses des pommiers. Des endroits qu'il reconnaissait lui soufflaient au passage une odeur de passé,
 « émouvante. Il avait conduit ses vaches, dans ce friche
 lavé par le ruissellement d'une source. Dans ces buissons de cornouiller, il avait tendu des sauterelles pour
 attraper les verdiers et les mésanges.
@@ -1119,7 +1114,7 @@ autour de lui une sorte d'illusion à la fois émouvante et
 
 fugace.
 
-Soudain, son attention fut attirée par le requilleur, à
+Soudain, son attention fut attirée par le requilleur,
 
 un jeune garçon qui relevait les quilles, et qu'un autre
 avait remplacé au bout du jeu.
@@ -1164,7 +1159,7 @@ se mit à pleurer.
 
 De grosses larmes, lentes, coulaient sur ses joues. Il
 
-[p. 51] ouchait, reniflait, le corps tout secoué de sanglots.
+[p. 51] se mouchait, reniflait, le corps tout secoué de sanglots.
 
 Et s'essuyant le visage de ses mains souillées de terre,
 il devenait une chose grotesque, émouvante.
@@ -1174,7 +1169,7 @@ de ni — Pleure pas comme Ça, bougre de serin! Y a pas
 mort d'homme.
 L'enfant put parler, un flux de paroles s'échappant de
 sa gorge, pêle-mêle avec des hoquets:
-— Ten vlà une affaire. Quoi qu'y vont dire, les
+— T'en v'là une affaire. Quoi qu'y vont dire, les
 vieux ? Si on s'attendait à ça! Le Thierry, de …
 ville, qu'était voltigeur de la garde, est venu exprès
 nous dire que t'étais mort, qu'y t'avait vu couché dans;
@@ -1192,7 +1187,7 @@ maison. Les gens revenaient de la messe; des femmes
 passaient, tenant à la main des morceaux de pain
 Ils tournèrent le mur de la sacristie, par un sentier où
 
-… Saient une ombre légère, criblée de soleil.
+les vieux sureaux, constellés d'ombelles blanches, versaient une ombre légère, criblée de soleil.
 — Jean Gérard aperçut sa mère.
 
 La Célestine allait et venait dans le petit jardin, que fermait une haie de troène, une raclotte de fer à la main,
@@ -1206,7 +1201,7 @@ Une mèche de cheveux blancs sortait de la coiffe de
 son bonnet, un bonnet de vieille, serré aux tempes, sans
 un ruban. Il avait peur de faire un mouvement, peur de
 prononcer une parole, comprenant que la secousse
-serait trop forte pour cette pauvre chose usée, trem-
+serait trop forte pour cette pauvre chose usée, tremblante, ratatinée.
 
 L'enfant cria joyeusement:
 
@@ -1252,7 +1247,7 @@ Alors, quoi qu'y disait l'autre?
 
 — Des fois, on s'trompe. Ça s'est vu.
 
-— Enfin te vlà. C'est le pu beau d'affaire.
+— Enfin te v'là. C'est le pu beau d'affaire.
 
 Le petit s'était mis à pleurer, gagné par l'attendrissement général. La mère souriait, tenant encore à la main
 la petite raclotte qui lui servait à sarcler les mauvaises
@@ -1288,8 +1283,7 @@ reflet d'eau. Le buffet de noyer aux panneaux fendillés
 par la sécheresse, luisait. L'horloge battait dans sa
 gaine de bois. Au-dessus des fourrés d'orties, le sentier
 
-[p. 54] courait dans la côte en friche, oblique et sinueu
-comme#un animal rampant. Une seconde fois Jean
+[p. 54] courait dans la côte en friche, oblique et sinueux comme un animal rampant. Une seconde fois Jean
 Gérard ressentit la même impression étrange, la même
 stupéfaction à la fois enveloppante et triste, en retrouvant toutes ces choses immobiles, somnolant dans leur
 torpeur séculaire. Et il lui semblait qu'il n'avait jamais
@@ -1399,8 +1393,7 @@ son plein. Les détonations des tirs forains se succédaient sèches, cassantes.
 à tue-tête dans des trompettes, et les chevaux de bois
 tournaient dans un éblouissement d'or, de glaces, de
 
-[p. 57] La curiosité se levait sur le passage de Jean Gérard. ta
-Desgensl'accostaient. Il racontait ses campagnes, tandis
+[p. 57] La curiosité se levait sur le passage de Jean Gérard. Des gens l'accostaient. Il racontait ses campagnes, tandis
 que le vieux, derrière lui, s'enorgueillissait.
 Une femme s'avançait dans la rue, traînant une
 ribambelle d'enfants accrochés à ses jupes. C'était la
@@ -1419,7 +1412,7 @@ ans qui lui ressemblait étrangement. Un petit homme,
 
 sec et brusque, marchait à ses côtés. Ce devait être le
 
-hr: Jean Gérard la regardait; la femme haletait; simplement il lui tendit la main.;
+mari. Jean Gérard la regardait; la femme haletait; simplement il lui tendit la main.;
 — Mâtin! t'as bien travaillé, dit-il, en indiquant les
 marmots.
 Il eut un gros rire, qui les soulagea tous les deux, les;
@@ -1452,7 +1445,7 @@ La femme rinça des verres. On causa de choses et 518)
 de d'autres; une gêne qui pesait sur les paroles, les rendait
 Roi précautionneuses,: ne;
 Le mari, bon enfant, tapait du poing sur la table.
-— En vlà une figure d'enterrement. Dégelez-vous
+— En v'là une figure d'enterrement. Dégelez-vous
 donc, vous autres. Mais ils n'y arrivaient pas, ils servaient, et les moindres mots qu'ils prononçaient, le
 propos le plus banal, prenaient des sens détournés,
 devenaient autant d'allusions au passé qui les effrayait. Re:
@@ -1480,14 +1473,12 @@ te Vâtre mort, assis au coin de la petite table. Une
 chandelle fumeuse jetait dans la pièce une lumière triste.
 La mère somnolait, la bouche ouverte, sa pauvre tête
 grise tombant par saccades sur sa poitrine avec une
-sorte de déclanchement lamentable. ES
-enr es-tu bien amusé, not' Jean?
+sorte de déclanchement lamentable. — T'as-tu bien amusé, not' Jean?
 — Ma foi, oui. Mais c'est la dernière fois. Tout
 ça n'est plus de mon âge.
 Les vieux lui conseillant d'aller se coucher, il refusa.
 On n'avait pas si longtemps à être ensemble. Et tous
-trois se mirent à causer, tout en buvant de petits coups vai
-d'éau-de-vie de marc, que la vieille avait apportée.
+trois se mirent à causer, tout en buvant de petits coups d'eau-de-vie de marc, que la vieille avait apportée.
 Le petit jour se glissa dans la pièce, rayant les murs
 d'ombres indécises. Un coq chanta.
 — En route, dit Jean Gérard.

@@ -124,13 +124,12 @@ Néanmoins les émeutes ne furent pas enrayées tout de
 suite. Voici le tableau des persécutions qui eurent lieu
 du mois de décembre 1881 au mois de juin 1882:
 décembre Varsovie.......... troubles, pillage;
-10 janvier... Radomysl......... pillage;
-Dur 18 —... Winnica.......... pillage d'un cabaret;
+10 janvier... Radomysl........ pillage; 18 —... Winnica........ pillage d'un cabaret;
 23 mars..... Saint-Pétersbourg. fermeture des pharmacies
 À juives ;
 expulsions:
-4 4 2 et 3 avril.. Mordarovka....... désordres;
-Le —.. Walegozoulof..... pillage, incendies;
+4 4 2 et 3 avril.. Mordarovka........ désordres;
+—.. Walegozoulof........ pillage, incendies;
 avril., Kherson......,.... incendies;
 
 [p. 14] avril, Pâques Varsovie..,....,.. désordres graves, pillage,
@@ -141,7 +140,7 @@ incendie;
 pillage;
 beaucoup de blessés;
 incendie considérable;
-—......... Elisabethgrad..... nouveaux troubles; :
+— ........ Elisabethgrad........ nouveaux troubles; :
 — SAUT AIT à CREER
 fin mai..... Kaynary.......... massacre d'une famille;
 
@@ -610,7 +609,7 @@ Je laisse aux maires et aux chefs des villages toute la
 responsabilité des troubles qui peuvent survenir dans leurs
 
 villages respectifs, et je tiens à leur rappeler que, d'après
-Varticle 341 du Code pénal, les autorités qui, par leur
+l'article 341 du Code pénal, les autorités qui, par leur
 incurie, n'auront pas empêché des troubles populaires, sont
 passibles de la perte de leurs droits civils et de la relégation en Sibérie.
 
@@ -991,7 +990,7 @@ commission fut appelée de Saint-Pétersbourg pour procéder à une seconde auto
 les précédentes. Ce qui n'empêche pas Bessarabetz de
 continuer sa campagne..
 Et lorsque le grand rabbin de Kichinef,
-s'adressa à l'archiéréi (évêque) pour lui demander d'apaiser les esprits, ce
+s'adressa à l'archiéréï (évêque) pour lui demander d'apaiser les esprits, ce
 prélat répondit qu'il croyait fermement que les juifs
 emploient le sang chrétien pour la fabrication de leurs
 pains
@@ -1245,7 +1244,7 @@ la ville. Les juifs se cachèrent en attendant que la troupe
 arrivât. Les régiments, les brigades et les bataillons qui
 ‘sont ici ou dans la banlieue comptent de huit à dix mille
 soldats. Mais ils n'ont été appelés que le troisième jour,
-alors qu'il était déjà trop tard. Les scènes les plus terœibles se sont déroulées le deuxième jour, le lundi 7 avril.
+alors qu'il était déjà trop tard. Les scènes les plus terribles se sont déroulées le deuxième jour, le lundi 7 avril.
 Sentant que ni la police ni la troupe n'interviendraient,
 les pillards sont devenus plus hardis. IL s'est formé des
 bandes comptant jusqu'à trois cents hommes. Elle a envahi
@@ -1265,11 +1264,11 @@ portes ni fenêtres, elles sont complètement vides. Les victimes sont principal
 petits marchands, employés. Les cadavres ne seront transportés qu'aujourd'hui à l'hôpital et au cimetière. Dans la
 hâte on les a oubliés. Le nombre des cadavres est déjà de;
 plus de trente et un. Voilà un journalier qu'on transporte et
-que je connais. Les enfants orphelins suivent etsanglotent.…
+que je connais. Les enfants orphelins suivent et sanglotent...
 Il y a encore dix cadavres dans divers quartiers de la ville.
 Dans les hôpitaux il y a soixante à soixante-dix personnes grièvement blessées; beaucoup d'entre elles sont
 près de mourir, les médecins n'ont plus d'espoir.
-Sur les atrocités commises, voici des détails emprun-
+Sur les atrocités commises, voici des détails empruntés au Peterbourgskia Viedomosti, numéro 109:
 Les massacreurs à coups de hache, de barres de fer, etc.
 frappèrent les juifs et saccagèrent leurs maisons, leurs.
 magasins et leurs biens. Après la mise à sac d'un magasin
@@ -1384,7 +1383,7 @@ lamentent.
 
 Des masses de juifs visitent l'hôpital et le cimetière.
 L'identité de quelques cadavres n'est pas encore établie. IL
-y a deux cadavres chrétiens à l'hôpita! communal. (1)
+y a deux cadavres chrétiens à l'hôpital communal. (1)
 
 (1) Le journal le Drapeau apprécia les nouvelles des massacres:
 « Avec les juifs il en est toujours ainsi: ils commettent d'abord des
@@ -1405,7 +1404,7 @@ voici la teneur:
 En raison de la tendance malfaisante du journal
 Voskhod manifestée, entre autres, par l'article intitulé
 Pour la semaine, qui a paru dans le numéro 17 de cette
-publication, le ministre de l'intérieur, en vertu del'articledu règlement de la Censure et de la Presse, code pénal,
+publication, le ministre de l'intérieur, en vertu de l'article 144 du règlement de la Censure et de la Presse, code pénal,
 volume XIV (édition de 1900), a décidé de donner au journal
 Voskhod un premier avertissement en la personne de son
 
@@ -1596,7 +1595,7 @@ que le journal de M. Krouchevan a ouvert une souscription
 
 en faveur. des chrétiens arrêtés! Le vice-gouverneur est
 
-M. Oustrougof: ilest le censeur de Kichine et un antisémite impitoyable.
+M. Oustrougof: il est le censeur de Kichine et un antisémite impitoyable.
 
 Ne terminons pas le chapitre des massacres sans
 noter le corps médical, dont le dévouement, comme on
@@ -1633,7 +1632,7 @@ qui s'était passé et j'ai éprouvé un sentiment poignant, à la
 populace et d'étonnement devant la bestialité de ces
 hommes, soi-disant chrétiens, du dégoût et de la nausée
 pour ces soi-disant hommes cultivés qui ont excité la foule
-etsympathisé avec ses actes et surtout de l'horreur pour le
+et sympathisé avec ses actes et surtout de l'horreur pour le
 vrai coupable à savoir notre gouvernement avec son clergé
 qui abêtit et fanatise le peuple et sa bande de tchinovniks
 brigands. Le crime de Kichinef n'est que la conséquence
@@ -1911,7 +1910,7 @@ Russie.
 
 Je vous ai donné-là quelques exemples d'hommes qui
 ont servi sous mes ordres, soit dans mon régiment, soit
-dans la- police new-yorkaise. Mais en dehors d'eux, plusiedrs de mes meilleurs amis, de ceux avec qui je suis
+dans la- police new-yorkaise. Mais en dehors d'eux, plusieurs de mes meilleurs amis, de ceux avec qui je suis
 dans la vie politique dans le contact le plus étroit, sont
 
 des juifs.
@@ -2049,7 +2048,7 @@ action et dans les cas où l'on se voit forcé pour rétablir
 
 l'ordre de recourir à cette extrémité.
 
-Relevons les inexactitudes de cette circulaire oflicieile.
+Relevons les inexactitudes de cette circulaire officielle.
 
 1. — S'il est vrai que la tension des rapports entre
 juifs et chrétiens soit une des causes générales des
@@ -2172,7 +2171,7 @@ pillé.
 
 Enfin voici des extraits d'une lettre particulière envoyée de Kichinef et datée du 10-23 avril:
 
-La conduite des autorités dans laffaire de Kichinef a
+La conduite des autorités dans l'affaire de Kichinef a
 été des plus coupables. Le 6 et le 7, lorsque les troupes
 avaient été mises à la disposition de la police, celle-ci, loin
 de retenir la foule déchaînée, l'invitait au contraire à poursuivre son œuvre. « Assez par ici, mes garçons; avançons
@@ -2309,7 +2308,7 @@ question qui double son intérêt social d'un intérêt historique.
 
 On a remarqué que Bernard de Clairvaux (1091-1153),
 qui s'occupe beaucoup des juifs, ne parle pas du meurtre
-rituel. L'historien H.-L. Strack (x) voit pour la première
+rituel. L'historien H.-L. Strack (1) voit pour la première
 fois cette accusation en 1236. Mais alors l'accusation
 est catégorique. Thomas de Cantimprey, mort en 1263,
 parle de « la malédiction des pères » qui a permis que
@@ -2634,7 +2633,7 @@ la culture du tabac.
 Le chiffre des indigents de Kichinef est considérable; il suffit,
 pour s'en rendre compte, de considérer le nombre de personnes
 ayant dû demander des secours aux établissements de bienfaisance
-au cours de ces dernières années. En 1895, 1.200 familles demandaient assistance pour les fêtes de Pâques; en 1899, le chiftre s'élève
+au cours de ces dernières années. En 1895, 1.200 familles demandaient assistance pour les fêtes de Pâques; en 1899, le chiffre s'élève
 à 1.505 familles; en 1900, il était de 2.204 familles.
 
 [p. 91] — CAUSES PARTICULIÈRES ET ADMINISTRATIVES.
@@ -2970,7 +2969,7 @@ habitants de la ville où ils demeurent. (8)
 A la Bourse d'Odessa ainsi qu'à celle de Varsovie,
 les juifs pouvaient faire partie du comité de la Bourse,
 être courtiers, experts et notaires. Il y avait en 1892,
-à Odessa, 65 0/0 de courtiers israélites et 35 ojo de
+à Odessa, 65 0/0 de courtiers israélites et 35 0/0 de
 
 (1) Kievlamin, 21 octobre-2 novembre 1892. Ce nombre a été un
 peu élevé récemment.
@@ -2989,7 +2988,7 @@ Recueil des lois, volume IX,
 
 (8) Ordre impérial du 20 mai 1874.
 
-[p. 101] chrétiens; à Varsovie 75 d'israélites et 25 ojo
+[p. 101] chrétiens; à Varsovie 75 d'israélites et 25 0/0
 de chrétiens. Mais une loi de 1892 a diminué encore les
 droits des israélites; désormais, les présidents et les
 membres des comités des Bourses ne pourront être
@@ -3023,8 +3022,8 @@ mal acquittés des fonctions municipales là où ils en avaient
 
 [p. 102] été investis. Or, c'est précisément le contraire qui est vrai.
 Voici un témoignage récent et peu suspect, emprunté à une
-publication officielle, les Annales du gouvernement de.
-Kopno: « Nous ne sommes pas habitués à chanter les éloges
+publication officielle, les Annales du gouvernement de
+Kovno: « Nous ne sommes pas habitués à chanter les éloges
 des juifs, cependant nous devons reconnaître que les conseillers municipaux de confession israélite ont apporté
 beaucoup de soin dans la gestion des affaires municipales
 et ont contribué efficacement au développement matériel
@@ -3064,7 +3063,7 @@ Il est interdit aux juifs de posséder des terres d'aucune
 sorte dans les provinces Baltiques. (30 mai 1869,
 
 Les juifs ne sont pas admis aux adjudications
-publiques des biens de la Couronne. (Volume IX, supplé-
+publiques des biens de la Couronne. (Volume IX, supplément § 2)
 
 Les juifs ne sont pas admis aux adjudications
 
@@ -3084,7 +3083,7 @@ locataire de terres situées hors des villes; il n'est pas
 permis non plus de donner procuration aux juifs en vue
 d'exploiter ce genre de propriétés et d'en disposer.
 
-Les juifs pourvus d'un diplôme de docteur en médecine et en chirurgie, ou d'un diplôme de docteur ou de [p. 104] médeprofesseur, ou d'un diplôme ordinaire de première
+Les juifs pourvus d'un diplôme de docteur en médecine et en chirurgie, ou d'un diplôme de docteur ou de [p. 104] professeur, ou d'un diplôme ordinaire de première
 classe de l'une des Facultés de l'Université, ne peuvent
 transmettre à leur femme ou à leurs enfants le droit
 qu'ils ont d'acquérir des propriétés immobilières hors
@@ -3425,7 +3424,7 @@ Causes générales et économiques. — Conflit
 permanent d'intérêts; législation d'exception ;
 résumé très sommaire; la rivalité mercantile et
 concurrence des bas salaires; misère du prolé-
-ê Ytariat juif; les juifs de Berditchef, la Gazette de
+tariat juif; les juifs de Berditchef, la Gazette de
 Moscou; statistiques ;
 Causes particulières et administratives. —
 Situation juridique des juifs de Russie. — Les Lois

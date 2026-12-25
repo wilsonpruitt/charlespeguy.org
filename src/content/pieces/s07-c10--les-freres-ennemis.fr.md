@@ -28,7 +28,7 @@ françaises et les Philosophische Fakultaeten d'Alle- TÉREATE
 
 français et enseignement
 
-Landwirthschaft et Économie agraire..............\ 56
+Landwirthschaft et Économie agraire........ 56
 Doubles emplois à Paris, et assimilations............ 56, 20%
 Allemagne 1904. — Tableau statistique. — Facultés
 
@@ -36,9 +36,8 @@ de philosophie; section des sciences mathématiques,
 physiques et naturelles; personnel enseignant. . 58 et 59 France 190%. — Tableau statistique. — Facultés des
 Sciences et Écoles spéciales; personnel enseignant. 6oet6r #0
 et » Mathématiques et astronomie.................
-Physique générale et appliquée.......:............
-Chimie. 21/25..22- nice vien ace miel nee ere
-ne 5° Minéralogie, géologie, paléontologie................
+Physique générale et appliquée........
+63 4° Chimie........ 64 5° Minéralogie, géologie, paléontologie................
 Zoologie, anatomie comparée, physiologie com; ;
 Botanique et biologie végétale......................
 Anthropologie et ethnographie.....................
@@ -156,11 +155,8 @@ peut consulter, — provisoirement, — la petite table RUES
 A de ce cahier index.
 
 a en vente à la librairie des cahiers Me:
-Jérôme et Jean Tharaud, — Le Coltineur débile: l'Échafaudage, la Merveille, sur les routes, la PPT Par
-
-de Détresse>. 11700000 2% deux francs
-ne — — la Lumière : le navire, le magicien, Rue
-ces RTC Dingley, Yillustre écrivain... un franc
+Jérôme et Jean Tharaud, — Le Coltineur débile: l'Échafaudage, la Merveille, sur les routes, la Détresse........ deux francs
+ne — — la Lumière : le navire, le magicien, Timor, les ténèbres........ un franc 2 — — Dingley, l'illustre écrivain... un franc
 — — La légende de la Vierge, dans le
 premier Cahier de Noël; cinq contes: du moine
 qui voulut voir Notre Dame; l'image; les trois
@@ -218,8 +214,7 @@ un de ses voyages; il refusait toujours, alléguant
 
 [p. 11] l'insécurité des routes, dangereuses même pour les: N.,
 postes du roi de France.
-Or, un matin que Guido Moroni surveillait le à
-barnachement de son cheval, il dit à sa femme:
+Or, un matin que Guido Moroni surveillait le harnachement de son cheval, il dit à sa femme:
 — Barbe, vous aurez ce soir une grande joie. de
 À ces mots elle se réjouit grandement, car elle ne
 douta plus qu'elle allait voir son fils, et tout le
@@ -331,11 +326,11 @@ ouvrir la porte, je dirai: Cet enfant est le vôtre. à
 ne ce fut Jean-Baptiste qui ouvrit la porte et je
 vous dis: « Voici votre fils. » Mais la vérité vraie,
 vous ne la connaissez pas.
-Barbe baissa la tête et pleura. Elle se reprità
-“4 chérir Ami avec une passion d'autant plus vive
+Barbe baissa la tête et pleura. Elle se reprit
+à chérir Ami avec une passion d'autant plus vive
 qu'en lui dérobant, un temps, sa tendresse, elle
 redoutait de s'être volée. Cependant, en dépit de
-l'équité des baisers maternels les enfants continuèrent de se détester et, à mesure qu'ils granta de raisons précises de haine.
+l'équité des baisers maternels les enfants continuèrent de se détester et, à mesure qu'ils grandissaient, leurs instincts contraires se fortifiaient de raisons précises de haine.
 
 [p. 17] ILS vivaient librement dans les rues d'une Genève
 
@@ -372,7 +367,7 @@ ghetto! Triste hospitalité du quartier des belles
 filles, — asile peu sûr, car des Madeleines impénitentes y retenaient toujours dans leurs bras quelques chanoines si blessés de Vénus qu'ils semblaient
 proprement revenus de la guerre. Courses nocturnes
 sur le lac! Rude accueil des montagnes!
-Ami, tantôt faisait le guet, tantôt servait de gaide,;
+Ami, tantôt faisait le guet, tantôt servait de guide,
 
 [p. 19] tantôt tenait la rame. Un amour ingénu des coups, ne
 
@@ -383,8 +378,7 @@ batailleuse de Genève, la ville des seigneurs et des
 riches marchands, des filles et des auberges, la
 Vierge folle de son corps.
 Son frère demeurait dans sa chambre, lisant les
-Écritures et prêchant les serviteurs à qui son humeur #i)
-pan triste inspirait un étonnement mêlé de crainte.
+Écritures et prêchant les serviteurs à qui son humeur triste inspirait un étonnement mêlé de crainte.
 Barbe Moroni leur partageait son cœur.
 
 [p. 20] OR, les gens de Genève inclinaient chaque jour
@@ -423,7 +417,7 @@ un beau massacre. On déniche les Christs, les
 Vierges et les Saints. N'est-il pas écrit dans la Loi:
 « Tu mettras bas les idoles par toute la terre Mille
 supercheries papistes imaginées depuis des siècles
-furentdévoilées en une heure. Le crâne de saint Pierre
+furent dévoilées en une heure. Le crâne de saint Pierre
 n'était qu'une pierre ponce; la voix de saint Pantaléon, un courant d'air dans un tuyau de grès; on
 découvrit dans les sacristies les écrevisses que le
 
@@ -511,7 +505,7 @@ respirait dans sa doctrine des souffles venus du
 Nord, les fleurs desséchées de la discipline intérieure et Calvin lui dispensait en retour cette tendresse ardente et glacée qu'il réservait à ses disciples, — graine mystique qu'il semait à tous les
 vents du monde pour la propagation de sa foi, et
 d'où levaient des moissons.
-Mais son frére exécrait dans le dur régent de sa
+Mais son frère exécrait dans le dur régent de sa
 patrie l'homme qui aurait tenaillé les seins même de
 Vénus. La nuit, avec de gais compagnons impatients
 de la tyrannie, il courait les rues, rossant quelqu'un
@@ -705,11 +699,9 @@ vente à la librairie des cahiers, sa:
 
 Bibliothèque sociale et philosophique
 à soixante centimes
-Volumes parus :
+Volumes parus: Camille Monier. — Résumé de Sociologie.
 
-Came MoniEr. — Résumé de Sociologie.
-
-Emize CoRRA. — La Philosophie positive.
+Émile Corra. — La Philosophie positive.
 
 — Les Devoirs naturels de l'homme.
 — La Morale sociale.
@@ -724,7 +716,7 @@ Pour paraître successivement:
 
 ANATOLE Francs. — L'Impérialisme.
 
-Emice CorrA. — L'Education positive.
+Émile Corra. — L'Education positive.
 
 — L'Humanité.
 
@@ -1111,7 +1103,7 @@ frelatées, inconnues, inintelligibles. Mais c'est en prenant tout bonnement l'e
 charge de mettre au jour de ces résultats. Parler de ce
 que l'on a fait et que l'on connaît, de sa propre expérience, de cette expérience personnelle en un sens
 incommunicable,
-geable, au lieu d'aller quémander pitoyable des exemples
+immutable, irremplaçable, ininterchangeable, au lieu d'aller quémander pitoyable des exemples
 étrangers, inconnus, ce n'est pas seulement la grande
 règle de modestie, c'est encore, et bien plus essentiellement, la grande règle de méthode, de toute méthode. Je
 
@@ -1205,9 +1197,7 @@ journaux, presque sans aucune exception, comment se
 
 fait-il que tous ces articles et que tous ces discours,
 
-ensemble et indivisément ceux du Mouvement Socia-
-
-É liste et ceux de l'Humanité, qui se rejoignent ici et
+ensemble et indivisément ceux du Mouvement Socia liste et ceux de l'Humanité, qui se rejoignent ici et
 
 coïncident, indivisément reposent sur ce postulat universel inavoué: que perpétuellement il y a un perpétuel
 miracle économique.
@@ -1700,7 +1690,7 @@ serez sacré non pas seulement grand homme, non pas
 seulement, ce qui pour eux est infiniment plus, grand
 
 [p. 74] savant, mais le savant limite, le savant modèle, étant
-celui qui au suprême degré avez atteint à cet imperER sonnalisme objectiviste que l'on s'obstine, je ne sais
+celui qui au suprême degré avez atteint à cet impersonnalisme objectiviste que l'on s'obstine, je ne sais
 pourquoi, sinon par je ne sais quelle indécente plaisanterie, que l'on s'obstine à confondre avec le non moins
 pur objectivisme impersonnaliste.
 Voilà ce que c'est que la personnalité.
@@ -1746,7 +1736,7 @@ ainsi dire toujours dans presque tous les débats, ce qui
 permet d'embrouiller les questions, ce qui permet aux
 responsabilités de s'évanouir, de s'esquiver, ce qui
 permet aux démagogies de réussir: la distinction
-de loficiel et du non-officiel, première distinction;
+de l'officiel et du non-officiel, première distinction;
 deuxième distinction, la distinction du public et du
 privé; troisième distinction, la distinction du personnel
 et de l'impersonnel. Ni ces distingués ni ces distinctions;
@@ -1825,12 +1815,12 @@ d'une distinction, ne se fait vraiment sentir que quand
 [p. 78] il y a doute, hésitation, scrupule sur le sens ou sur l'usage ES
 5 d'un mot, les doutes et les hésitations de sens n'étant
 elles-mêmes, au fond, que des hésitations d'usage,
-puisqu'un mot n'est qu'au sens et dans la mesure oùil
-ë. vit, puisqu'il n'existe qu'au sens et dans la mesure où il
+puisqu'un mot n'est qu'au sens et dans la mesure où
+il vit, puisqu'il n'existe qu'au sens et dans la mesure où il
 sert, où il travaille. Il ne faut jamais faire une défini tion, introduire une distinction par désœuvrement, ni
 par exercice, — ni pour s'amuser, ni pour s'exercer,
 comme d'ailleurs on ne doit généralement rien faire, —
-et on ne peut généralement rien faire de bon, —nipoue ne
+et on ne peut généralement rien faire de bon, — ni pour
 s'amuser ni pour s'exercer, — mais seulement quand et
 dans la mesure où dans le travail et dans la vie le
 besoin s'en fait réellement sentir. Quand donc le besoin “4
@@ -1874,8 +1864,7 @@ question difficile de la définition et de la distinction;
 mais j'en ai pu dire assez pour me permettre d'avancer
 un peu dans l'examen des exemples qui se sont trouvés;
 sur le chemin de ma réponse. ,
-En résumé la question de personnalité est une question d'auteur; publique ou privée, officielle ou non-off-
-? cielle, une opération est personnelle au sens et dans la
+En résumé la question de personnalité est une question d'auteur; publique ou privée, officielle ou non-officielle, une opération est personnelle au sens et dans la
 mesure où l'auteur de cette opération est une personne
 ; elle est impersonnelle au sens et dans la mesure où l'auteur de cette opération n'est pas une personne; Si Vous.
 
@@ -1957,8 +1946,7 @@ par exemple parce qu'elle n'est pas officiellement
 7208 avouable; ou simplement quand un électeur, qui n'est
 pas une bête, exerce, en matière publique, une action
 qui n'est point de forme officielle;
-ou combinaison subsidiaire à la deuxième combi- À
-pus officieuse: quand un chef de gouvernement, qui est une
+ou combinaison subsidiaire à la deuxième combinaison élémentaire: opération personnelle publique officieuse: quand un chef de gouvernement, qui est une
 personne, accomplit, en matière publique, un acte officieux, comme d'envoyer une note à un journal officieux;
 
 ce qui serait un acte officiel serait par exemple de faire
@@ -1966,7 +1954,7 @@ insérer un décret au Journal officiel: dans ce cas particulier la distance qu'
 
 mesure assez bien la distance qu'il y a de l'officiel à
 
-“4 lofficieux; ou, si l'on veut, cette distance apparaît dans
+l'officieux; ou, si l'on veut, cette distance apparaît dans
 un exemple encore plus resserré, par la distance qu'ily
 
 FACE dans le même Journal officiel, entre la partie officielle
@@ -1985,16 +1973,13 @@ ou quatrième combinaison élémentaire: opération
 personnelle privée non-officielle: quand un père de
 famille, qui est une personne, donne à son fils des conseils ou des renseignements sans aucune intervention
 formelle de la paternelle autorité; d)'
-ou combinaison subsidiaire à la quatrième combicieuse: quand un père de famille, qui est une personne,
-engage avec son fils une conversation de forme offou cinquième combinaison élémentaire: opération
+ou combinaison subsidiaire à la quatrième combinaison élémentaire: opération personnelle privée officieuse: quand un père de famille, qui est une personne,
+engage avec son fils une conversation de forme officieuse; e) ou cinquième combinaison élémentaire: opération
 impersonnelle publique officielle: un chef de gouvernement, qui n'existe pas, accomplit, en son office, en sa
 qualité officielle, un acte de son gouvernement; plus
-ne simplement un électeur, qui est une bête, — il y en — à
-- ou sixième combinaison élémentaire: opération
-4 impersonnelle publique non-officielle: un chef de gou- PS"
-: vernement, qui n'existe pas, accomplit, en matière
-publique, un acte non-officiel, par exemple un acte inavouable; simplement un électeur, qui est une bête, — il
-: y en a encore, — entreprend de convertir à ses idées
+ne simplement un électeur, qui est une bête, — il y en a, — va voter; f) ou sixième combinaison élémentaire: opération
+impersonnelle publique non-officielle: un chef de gouvernement, qui n'existe pas, accomplit, en matière
+publique, un acte non-officiel, par exemple un acte inavouable; simplement un électeur, qui est une bête, — il y en a encore, — entreprend de convertir à ses idées
 son voisin de campagne;
 es ou combinaison subsidiaire à la sixième combiofficieuse: un chef de gouvernement, qui n'existe pas,
 exerce, en matière publique, et à destination du public, de
@@ -2054,7 +2039,7 @@ jouent séparément, les combinaisons; ainsi généralement une combinaison C do
 combinaison C donnant n' alternatives, et une combinaison C" donnant n" alternatives donneront un nombre
 de combinaisons élémentaires ou de cas particuliers
 
-N=nn n': si nous avions envisagé en outre la
+égal à n n' n”. N = n n' n” : si nous avions envisagé en outre la
 
 distinction du singulier et du pluriel, nous eussions eu
 déjà seize combinaisons élémentaires ou cas particuliers; si la distinction de l'individuel et du collectif,
@@ -2223,14 +2208,13 @@ pelle publique non-officielle. Je ne fais point à M. Monod
 l'injure de lui attribuer cette grossière distinction vulgaire, pratique, mais populacière, que les lettres confusément personnelles, privées, non-oflicielles, — car ces
 trois caractères ne se distingueraient pas, — seraient
 des lettres où on dirait sa pensée et que les lettres
-confusémentimpersonnelles, publiques, officielles, — car
+confusément impersonnelles, publiques, officielles, — car
 ces trois caractères ne se distingueraient pas, — seraient
 des lettres où on ne dirait pas sa pensée, soit qu'on la
 masquât, soit qu'on l'altérât; ou simplement que les
 lettres indistinctement personnelles, privées,
 non-officielles seraient des lettres où on dirait le fond desa
-; pensée tandis que les lettres indistinctement imperson-
-; nelles, publiques, officielles seraient des lettres où on
+; pensée tandis que les lettres indistinctement impersonnelles, publiques, officielles seraient des lettres où on
 ne dirait que le dessus de sa pensée; dans ce que j'ai
 publié de la lettre de M. Gabriel Monod je ne vois,
 autant que je me rappelle, que deux parties.

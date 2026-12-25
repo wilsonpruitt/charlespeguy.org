@@ -716,7 +716,7 @@ de l'oublier désormais, cruche vous-même!
 Puis, c'est le tour d'un autre gamin, fils du chiffonnier, gros joufflu un peu niais, souvent puni et incapable de prononcer une phrase de cinq mots sans qu'il
 y en ait au moins trois de francisés.
 
-— M'sieur, — bafouille-t-il, — je ramassais de la fri-:
+— M'sieur, — bafouille-t-il, — je ramassais de la frigoule
 au truc de « la Bade » et j'ai dit qu'il y avait de
 l'aïguage sur les bertas, parce que je ne savais pas
 comme dire.
@@ -740,7 +740,7 @@ bras, prend une attitude d'homme soucieux et, le menton dans sa main droite, ré
 grave que Salomon en présence des deux mères. Puis,
 tout pesé, il glapit au milieu du silence général:
 
-[p. 26] — baiïs cercer! tu parles, toi, comme un Marseillais. Hum! hum! de l'orte pour « de la poirée », —
+[p. 26] — Ze bais cercer! tu parles, toi, comme un Marseillais. Hum! hum! de l'orte pour « de la poirée », —
 poursuit-il en secouant la tête, et les sourcils presque
 dressés en l'air. — Hum! hum! oui, il se peut que ce
 mot te soit inconnu... Jules, tu n'es pas coupable; tu as
@@ -1037,7 +1037,7 @@ ne lui disaient rien qui vaille. Il branlait la tête, craignant qu'il n'y eût 
 tous les tyrans qui croient avoir par la force imposé
 l'obéissance aux lois répressives et injustes et qui, dans
 
-[p. 35] leur sécurité trompeuse, n'entendent plus bouillonner Jes
+[p. 35] leur sécurité trompeuse, n'entendent plus bouillonner les
 colères populaires sous l'apparente tranquillité de la
 surface, il s'endormit peu à peu sur l'oreiller de la confiance. Pourquoi, en effet, n'aurait-il pas purgé nos
 rangs du terrible minotaure patois prêt à dévorer le
@@ -1715,7 +1715,7 @@ vient de Lodève et se dirige vers Montpellier n'y passe
 qu'à cinq heures et demie: M. Bastoul a donc le temps.
 
 11 chemine pensif, très lentement, en évitant les trous,
-pleins de poussière rouge, où l'on enfonce jusqu'à micheville.
+pleins de poussière rouge, où l'on enfonce jusqu'à mi-cheville.
 
 Le jour se lève. Les reliefs des objets apparaissent,
 les contours se précisent. Dans la fraîcheur matinale
@@ -1860,7 +1860,7 @@ Je viens de lire avec un réel intérêt, et je vous engage à
 lire le dernier numéro de Pages libres sur les décrets
 Combes.
 
-Pages libres est, on le sait, une publication hebdomadaire qui tire à 2.300 environ, et dont la plupart des rédacteurs sont d'anciens polytechniciens, d'anciens norma-:
+Pages libres est, on le sait, une publication hebdomadaire qui tire à 2.300 environ, et dont la plupart des rédacteurs sont d'anciens polytechniciens, d'anciens normaliens: Charles Guieysse, G. Sorel, D. Halévy, C. Bouglé,
 Maurice Kahn, André Bourgeois, L. Brunschwig, etc. Ces
 « intellectuels » prétendent penser et écrire, librement,
 pour les « manuels ». Ils mettent à cet apostolat une
@@ -2390,7 +2390,7 @@ pour l'un et pour l'autre.
 A peine le cahier était-il tombé que je reçus de
 M. Terquem une lettre de rupture d'une incroyable
 
-[p. 85] lenee et d'une insolence que je ne supporterai pas. Je
+[p. 85] lence et d'une insolence que je ne supporterai pas. Je
 ne suis pas un sous-oflicier d'artillerie qu'un lieutenant
 fait marcher à coups d'engueulades, à coups de pied
 dans le derrière. Et encore le coup de pied au derrière
@@ -2448,7 +2448,7 @@ sérieuses; y travaillait-on, sérieusement?
 
 — Ou au contraire le temps se passait-il en
 
-teries, jeux et plaisanteries; est-il ou n'est-il pas vrai:
+fumisteries, jeux et plaisanteries; est-il ou n'est-il pas vrai:
 que les plaisanteries de M. Colomb consistaient presque
 toutes aux obscénités les plus grossières?
 
@@ -2610,13 +2610,13 @@ ce journal-ci est un journal catholique; du Lavedan;
 science, le pendule de Foucault, sur l'expérience du Panthéon; puisque M. Colomb fait du latin pour amuser le
 populo, comment ne sait-il pas que vulgum pecus est
 une forme inexistante; il confond profanum vulgus et
-seroum pecus; quand on est pitre, il faut au moins
+servum pecus; quand on est pitre, il faut au moins
 Savoir son métier; encore une grande image militariste, mais navale, les nouvelles unités de notre
 flotte, trois types de bâtiments de guerre récemment
 lancés, dessin de M. G. Martin, le plus récent de nos
 contre-torpilleurs, le croiseur cuirassé « Jeanne d'Arc
 », le croiseur cuirassé « République les crépes de
-Nockhe, de M. Simon Toullannes, une histoire niaise de
+Noche, de M. Simon Toullannes, une histoire niaise de
 superstition bête et fade, faussement bretonnante; un
 portrait à la pose de M. Alfred Capus; une histoire
 militaire de M. Edmond Théry, militariste, morale,
@@ -2674,7 +2674,7 @@ rubrique importante ?
 
 Je demande qu'il n'y ait pas de malentendu sur ma
 
-question. Un combiste ici dirait: Commentsefait-ilque
+question. Un combiste ici dirait: Comment se fait-il que
 M. Georges Colomb, sous-directeur du laboratoire de
 botanique en Sorbonne, soit rédacteur habituel, régulier, attitré au Soleil du Dimanche? Mais je ne le dis
 pas. En droit public je crois que M. Georges Colomb,
@@ -2737,9 +2737,7 @@ qui sera la conclusion de ce premier entretien.
 
 Par le statut si large de cette institution, une quantité
 innombrable de journalistes passaient, républicains
-modérés, même républicains conservateurs, tradi-
-
-; [p. 97] radicaux, républicains de gouvernement, républicains
+modérés, même républicains conservateurs, traditionnalistes, républicains opportunistes, républicains [p. 97] radicaux, républicains de gouvernement, républicains
 radicaux socialistes, socialistes radicaux, socialistes
 révolutionnaires, communistes, collectivistes, anarchistes, républicains hors classe et hors parti, tout le
 monde passait, tout le monde excepté M. Colomb. Par
@@ -3081,7 +3079,7 @@ demandaient aux cahiers, qu'ils me demandaient, que
 je n'ai pas pris, que j'ai tenus tout de même. Depuis
 deux ans je me tais. Et non seulement je me tais mais
 j'ai fait dans ces cahiers aux éditions de la Société
-Nouvelle une publicité que plusieurs de nos amistrouvaient exagérée; je n'ai pas cessé de vendre à la librairie »
+Nouvelle une publicité que plusieurs de nos amis trouvaient exagérée; je n'ai pas cessé de vendre à la librairie »
 des cahiers le plus que je pouvais de leurs éditions; si
 j'ai dit à un seul abonné de m'acheter pas une édition de
 la Société Nouvelle, que cet abonné vienne, et parle;

@@ -136,7 +136,7 @@ Je prends ta tignasse pour moi.
 [p. 21] Le bon roi Dagobert,
 Son chapeau le coiffait en cerf;
 Le Le grand saint Éloi
-; Lui dit à mon roi, ete
+; Lui dit à mon roi, La corne au milieu
 Vous siérait bien mieux;
 À — C'est vrai, lui dit le roi,
 J'avais pris modèle sur toi.
@@ -156,13 +156,12 @@ are Chassait dans la plaine d'Anvers: Mer
 Le grand saint Éloi ce
 Ne Lui dit à mon roi,
 Est tout essoufflée; Erin
-— C'est vrai, lui dit le roi, Je
-Un lapin courait après moi.
-Le roi faisait des vers "LEE
-Mais il les faisait de travers: RSR
+— C'est vrai, lui dit le roi, Un lapin courait après moi.
+11 Le roi faisait des vers
+Mais il les faisait de travers:
 Le grand saint Éloi
-Faire dés chansons!
-ne — C'est vrai, lui dit le roi, LATNISS
+Lui dit ô mon roi, Laissez aux oisons Faire des chansons;
+— C'est vrai, lui dit le roi,
 C'est toi qui les feras pour moi.
 
 [p. 23] Le bon roi Dagobert
@@ -535,9 +534,7 @@ Voulait prêcher dans le désert a
 Parlez à Paris an
 Le Emprès Saint-Denis;
 C'est le plus grand désert
-Qu'ayons au royaume de France. à
-
-la chanson du roi Dagobert Bee
+Qu'ayons au royaume de France.
 [p. 44] Le bon roi Dagobert à
 Avait aux cahiers compte ouvert;
 Le sage Bourgeois
@@ -715,8 +712,7 @@ Lui dit mon roi, be.
 ‘je vis C'est quelque savant
 Qui va s'élevant: — Non, c'est un numéro; Montrant l'affiche:;
 Me Tous les jours Dagobert
-Consultait son Mathieu Laensberg:
-DE Le grand saint Eloi SEE
+Consultait son Mathieu Laensberg; Le grand saint Eloi SEE
 é Lui dit cette fois:
 Lisez nos savants mes
 Ne — Rien ne vaut, dit le roi,
@@ -780,8 +776,7 @@ Lui dit à mon roi, +0
 Ne sont pas lettrés;
 — Vaillant soldat du roi
 Ne doit signer que par sa croix
-Le bon roi Dagobert +40
-RSA. Le grand saint Eloi
+Le bon roi Dagobert Bafouillait à tort à travers; Le grand saint Eloi
 Lui dit à mon roi, 14100
 . 161 — Je resterai donc roi;
 Le roi est mort: vive le roi! ta
@@ -843,7 +838,7 @@ Vous pouvez rouler
 Jusqu'au quai d'Orsay; — J'ai peur, lui dit le roi,
 D'étouffer dessous tous ces quais.
 Pour un temps Dagobert.
-Ici brisa la rime en ert; A
+Ici brisa la rime en ert;
 Le grand saint Eloi
 Lui dit Ô mon roi,
 Tant avons chanté +108
@@ -893,8 +888,8 @@ d'artiste sur chine, au prix net de 350 francs
 net de 175 francs
 ; 368 exemplaires — numéros 33 à 400 — sur vélin à la forme
 des papeteries du Marais, filigrané KTHMA AEI, au
-prix de 50 franes
-IL a été tiré en outre:
+prix de 50 francs
+Il a été tiré en outre:
 20 collections d'épreuves monochromes et polychromes, sur » Chine, de toutes les gravures, au prix net de 100 francs
 
 De l'Académie Française
