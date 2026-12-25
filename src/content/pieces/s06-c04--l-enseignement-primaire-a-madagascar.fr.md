@@ -1024,13 +1024,13 @@ Circonscription scolaire centrale . . . . . . 10 —
 
 *Provinces*
 
-Mananjary . . . . . . . . . . . . . . . . . . 10 francs
-Ambositra . . . . . . . . . . . . . . . . . . 15 —
-Fianarantsoa . . . . . . . . . . . . . . . . . 15 [p. 140] —
-Andovoranto . . . . . . . . . . . . . . . . 15 francs
-Vatomandry-Mahanoro . . . . . . . . . . 15 —
-Tamatave . . . . . . . . . . . . . . . . . . 15 —
-Fenerive . . . . . . . . . . . . . . . . . . 15 —
+Mananjary . . . . . . . . . . . . . . . . . . 10 francs  
+Ambositra . . . . . . . . . . . . . . . . . . 15 —  
+Fianarantsoa . . . . . . . . . . . . . . . . . 15 —  
+[p. 140] Andovoranto . . . . . . . . . . . . . . . . 15 francs  
+Vatomandry-Mahanoro . . . . . . . . . . 15 —  
+Tamatave . . . . . . . . . . . . . . . . . . 15 —  
+Fenerive . . . . . . . . . . . . . . . . . . 15 —  
 Farafangana . . . . . . . . . . . . . . . . 10 —
 
 *Districts*
@@ -1061,10 +1061,10 @@ Le concours pour l’emploi de professeur assistant comprend des épreuves écri
 
 *Épreuves écrites*
 
-Une dictée d’un texte français ;
-Un thème ;
-[p. 141] Une version ;
-Une composition française ;
+Une dictée d’un texte français ;  
+Un thème ;  
+[p. 141] Une version ;  
+Une composition française ;  
 Deux problèmes d’arithmétique et de système métrique.
 
 *Épreuves pratiques*
@@ -1224,19 +1224,19 @@ ARTICLE 69. — Le concours pour l’emploi d’inspecteur indigène comprend de
 
 *Épreuves écrites*
 
-Une dictée d’un texte français ;
-Un thème ;
-Une version ;
-Une composition malgache sur un sujet de pédagogie ;
-Une composition française ;
+Une dictée d’un texte français ;  
+Un thème ;  
+Une version ;  
+Une composition malgache sur un sujet de pédagogie ;  
+Une composition française ;  
 Deux problèmes d’arithmétique et de système métrique.
 
 [p. 148] *Épreuves pratiques*
 
-Croquis à main levée d’un objet ;
-Relevé au net d’un croquis à une échelle donnée ;
-Interrogation sur l’agriculture ;
-Une séance de classe dans une école officielle ;
+Croquis à main levée d’un objet ;  
+Relevé au net d’un croquis à une échelle donnée ;  
+Interrogation sur l’agriculture ;  
+Une séance de classe dans une école officielle ;  
 L’inspection d’une classe.
 
 *Épreuves orales*

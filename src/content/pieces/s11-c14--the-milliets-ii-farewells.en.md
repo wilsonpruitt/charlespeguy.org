@@ -114,127 +114,127 @@ Our friends remaining in France did not forget us; their letters brought us the 
 
 ##### To Madame Clémentine Giedroyck
 
-O my sister, your voice is sweet,
-To our ear, to our heart;
-When one hears it, of sorrow
+O my sister, your voice is sweet,  
+To our ear, to our heart;  
+When one hears it, of sorrow  
 The sharpened sting is blunted.
 
-Sing on, charm our days!
-To your fraternal lyre,
-Like a simple and faithful echo
+Sing on, charm our days!  
+To your fraternal lyre,  
+Like a simple and faithful echo  
 Mine will always answer.
 
-With your pure hand
-You have wiped the exile's brow
-And, turning the affront away from him,
+With your pure hand  
+You have wiped the exile's brow  
+And, turning the affront away from him,  
 Covered the perjurer with shame.
 
-Thank you for your touching strains!...
-But these divine songs of the soul
-France in mourning claims from you:
+Thank you for your touching strains!...  
+But these divine songs of the soul  
+France in mourning claims from you:  
 For her your tears and your songs!
 
-To help me bear my pains,
-Heaven has set upon my way
-A companion with a divine heart
+To help me bear my pains,  
+Heaven has set upon my way  
+A companion with a divine heart  
 All filled with serene virtues.
 
-Beside her I find always
-Joy at the bottom of sadness,
-And, with a glance, the enchantress
+Beside her I find always  
+Joy at the bottom of sadness,  
+And, with a glance, the enchantress  
 Can gild my darkest days.
 
-From homesickness on the pale brow
-Her smile effaces the lines,
-She transforms into a paradise
+From homesickness on the pale brow  
+Her smile effaces the lines,  
+She transforms into a paradise  
 The very land of exile.
 
-But with tears of blood,
-Weep, weep upon the fatherland,
-This noble mother withered,
+But with tears of blood,  
+Weep, weep upon the fatherland,  
+This noble mother withered,  
 Whose flank a bandit tears.
 
-Let pity grave and serene
-Spread, like a white mantle,
-Over the martyr in the tomb,
+Let pity grave and serene  
+Spread, like a white mantle,  
+Over the martyr in the tomb,  
 Over the captive bearing his chain.
 
-Of the scourging iamb
-Arm yourself, wrathful muse,
-And let the lightning of thought
+Of the scourging iamb  
+Arm yourself, wrathful muse,  
+And let the lightning of thought  
 Make our oppressor pale.
 
-It must be, you see, that without respite
-Every song which is not gagged,
-Every arm which is not chained
+It must be, you see, that without respite  
+Every song which is not gagged,  
+Every arm which is not chained  
 Should slap him and call him coward.
 
-Then at last, weary of punishing,
-Sing in your prophetic voice
-The return of the Republic,
+Then at last, weary of punishing,  
+Sing in your prophetic voice  
+The return of the Republic,  
 That dawn of the future.
 
 *August 1852.*
 
 ##### THE EMPIRE
 
-The Empire! it is murderous, barren war,
-Beneath the hooves of horses crushing the ears of grain;
-It is the impetuous torrent leaving only wreckage;
+The Empire! it is murderous, barren war,  
+Beneath the hooves of horses crushing the ears of grain;  
+It is the impetuous torrent leaving only wreckage;  
 Lately it overflowed, sterilizing the world.
 
-The Empire! it is the horrible with the ridiculous,
-It is Mandrin's band plundering the treasury;
-Generals, magistrates, and prelates, gorged with gold,
+The Empire! it is the horrible with the ridiculous,  
+It is Mandrin's band plundering the treasury;  
+Generals, magistrates, and prelates, gorged with gold,  
 Wallow in blood, wine, and debauchery.
 
-The Empire! it is France in the power of a scoundrel,
-It is the scaffold, exile, prison, and tears.
-Our soldiers turned into jailers, into gendarmes,
+The Empire! it is France in the power of a scoundrel,  
+It is the scaffold, exile, prison, and tears.  
+Our soldiers turned into jailers, into gendarmes,  
 The lame stick that serves as helper to the ignoble cudgel!
 
-O bandit! the future does not stab itself!
-Immortal, it advances; upon its magnificent brow
-One sees these words shining: Liberty! Republic!
+O bandit! the future does not stab itself!  
+Immortal, it advances; upon its magnificent brow  
+One sees these words shining: Liberty! Republic!  
 And the peoples stretch toward it their thousand arms.
 
 ##### TO NEMESIS
 
-Come, Nemesis, avenging goddess,
-You who punish all perverse beings,
-Let your bloody scourge rise once more;
-To work, to work, O daughter of hell!
-Do you not see those haughty phalanxes
-Of criminals who must be terrified?
-Come, knot anew the cords of your lash,
+Come, Nemesis, avenging goddess,  
+You who punish all perverse beings,  
+Let your bloody scourge rise once more;  
+To work, to work, O daughter of hell!  
+Do you not see those haughty phalanxes  
+Of criminals who must be terrified?  
+Come, knot anew the cords of your lash,  
 There are still wicked ones to whip.
 
-Was there ever seen, overflowing on France,
-More infamy and corruption,
-Ever prelates showing such arrogance,
-Ever rascals of prouder ambition?
-Ever, in short, coming forth from the jesuit-warrens,
-So many owls braving the sun?
-Come, knot anew the cords of your lash,
+Was there ever seen, overflowing on France,  
+More infamy and corruption,  
+Ever prelates showing such arrogance,  
+Ever rascals of prouder ambition?  
+Ever, in short, coming forth from the jesuit-warrens,  
+So many owls braving the sun?  
+Come, knot anew the cords of your lash,  
 There are still scoundrels to whip.
 
-Frightful contrast, worthy of our sorrows,
-Iniquity, shame of the human race!
-See those palaces overflowing with wealth
-Beside the hovels where men die of hunger.
-For the small the laws are barriers,
-But over them the great can leap.
-Come, knot anew the cords of your lash,
+Frightful contrast, worthy of our sorrows,  
+Iniquity, shame of the human race!  
+See those palaces overflowing with wealth  
+Beside the hovels where men die of hunger.  
+For the small the laws are barriers,  
+But over them the great can leap.  
+Come, knot anew the cords of your lash,  
 There are still masters to whip.
 
-But in vain shall traitors and despots
-League themselves against liberty;
-Yes, we shall see their soldiers and their fleets
+But in vain shall traitors and despots  
+League themselves against liberty;  
+Yes, we shall see their soldiers and their fleets  
 Melt in the sun of Fraternity.
 
-No more tyrants! The peoples shall be brothers,
-Then, then they shall be able to repeat:
-Go, Nemesis, throw your lash far from you,
+No more tyrants! The peoples shall be brothers,  
+Then, then they shall be able to repeat:  
+Go, Nemesis, throw your lash far from you,  
 For there are no more wicked ones to whip.
 
 ##### 6
@@ -251,50 +251,50 @@ The poet, who had just expressed his indignation so energetically and who felt s
 
 ##### THE FAREWELLS
 
-When, banished from the sweet land of France,
-Under other skies I wandered as a fugitive,
-Switzerland, I came, my heart full of hope,
-To set my furtive foot upon your beautiful soil.
-I cried out: Hail, and be blessed,
-Land of Tell, I feel myself sheltered.
-And yet, driven out of Helvetia,
+When, banished from the sweet land of France,  
+Under other skies I wandered as a fugitive,  
+Switzerland, I came, my heart full of hope,  
+To set my furtive foot upon your beautiful soil.  
+I cried out: Hail, and be blessed,  
+Land of Tell, I feel myself sheltered.  
+And yet, driven out of Helvetia,  
 I go far away to seek liberty.
 
-For a year, in a modest asylum,
-Seeking calm and forgetfulness of our ills,
-I was breathing... In this town of exile
+For a year, in a modest asylum,  
+Seeking calm and forgetfulness of our ills,  
+I was breathing... In this town of exile  
 For the exile there is no rest.
 
-I wished only, to be born again to life,
-A little shade and security,
-And yet, driven out of Helvetia,
+I wished only, to be born again to life,  
+A little shade and security,  
+And yet, driven out of Helvetia,  
 I go far away to seek liberty.
 
-What then have I done?... Thinking of France,
-My lyre, one day, was the echo of my heart;
-It vibrated the hymn of vengeance,
-It cursed the Empire and the Emperor.
-But, weeping over France enslaved,
-Have I transgressed against hospitality?
-And yet, driven out of Helvetia,
+What then have I done?... Thinking of France,  
+My lyre, one day, was the echo of my heart;  
+It vibrated the hymn of vengeance,  
+It cursed the Empire and the Emperor.  
+But, weeping over France enslaved,  
+Have I transgressed against hospitality?  
+And yet, driven out of Helvetia,  
 I go far away to seek liberty.
 
-Since it must be so, farewell, fair Geneva,
-With regret I leave your pure sky.
-Farewell, Léman... I dreamed many a fair dream,
-My eyes fixed upon your limpid azure.
-I glimpsed the divine Harmony
-Pouring her benefits upon humanity.
-And yet, driven out of Helvetia,
+Since it must be so, farewell, fair Geneva,  
+With regret I leave your pure sky.  
+Farewell, Léman... I dreamed many a fair dream,  
+My eyes fixed upon your limpid azure.  
+I glimpsed the divine Harmony  
+Pouring her benefits upon humanity.  
+And yet, driven out of Helvetia,  
 I go far away to seek liberty.
 
-And you, friends, who from a fatal destiny
-Would have wished to ward off the power,
-In leaving you, hope remains with me;
-Instead of farewell, I say to you: Until we meet again!
-For the hour is near when democracy
-Will shine for all, sun of truth;
-Then I shall come into fair Helvetia,
+And you, friends, who from a fatal destiny  
+Would have wished to ward off the power,  
+In leaving you, hope remains with me;  
+Instead of farewell, I say to you: Until we meet again!  
+For the hour is near when democracy  
+Will shine for all, sun of truth;  
+Then I shall come into fair Helvetia,  
 To sing once more the hymn of liberty.
 
 *(From Mainz to Cologne, aboard the Gutenberg, 16 May 1853)*
@@ -343,52 +343,52 @@ Despite the sadnesses and cares of exile, my parents too underwent the influence
 
 ##### LIFE IN PINK
 
-Enemy of our repose,
-More than one tiresome moralist
-Wastes his time drawing up the list
-Of our failings and our ills.
-Away with the morose thinker
-Who paints us everything in black!
-For myself, I'd rather see
+Enemy of our repose,  
+More than one tiresome moralist  
+Wastes his time drawing up the list  
+Of our failings and our ills.  
+Away with the morose thinker  
+Who paints us everything in black!  
+For myself, I'd rather see  
 Life in pink.
 
-An old bachelor on the wane,
-Set by Venus to penance,
-Says: Trust my experience,
-Spare the fires of love!
-Folly of the morose old man!
-Let us love morning and evening!
-Woman makes us see
+An old bachelor on the wane,  
+Set by Venus to penance,  
+Says: Trust my experience,  
+Spare the fires of love!  
+Folly of the morose old man!  
+Let us love morning and evening!  
+Woman makes us see  
 Life in pink.
 
-I enter the salon and notice
+I enter the salon and notice  
 A portrait, ugly as nature.[^1]
 
 [^1]: The great vogue of Courbet and of Zola was beginning. The Romantics of 1850, bold innovators in their day, were exasperated by the innovations of the young school, which asserted itself as a reaction against idealist fancy.
 
-One goes into excessive ecstasies
-Over the bourgeois's real nose.
-Morose realism,
-To the devil with your mirror!
-The ideal makes us see
+One goes into excessive ecstasies  
+Over the bourgeois's real nose.  
+Morose realism,  
+To the devil with your mirror!  
+The ideal makes us see  
 Life in pink.
 
-A physician, learned doctor,
-In the name of famed Aesculapius,
-Forbids us the juice of the grape,
-Which, in secret, he often drinks.
-Away with the morose doctor,
-What matter his knowledge!
-Let us drink, wine makes us see
+A physician, learned doctor,  
+In the name of famed Aesculapius,  
+Forbids us the juice of the grape,  
+Which, in secret, he often drinks.  
+Away with the morose doctor,  
+What matter his knowledge!  
+Let us drink, wine makes us see  
 Life in pink.
 
-If you want a paradise,
-Says a priest, to lift up your soul,
-Flee science and woman
-Who long ago undid man!
-Away with the morose hypocrite!
-Let us leave him his snuffer,
-Which keeps him from seeing
+If you want a paradise,  
+Says a priest, to lift up your soul,  
+Flee science and woman  
+Who long ago undid man!  
+Away with the morose hypocrite!  
+Let us leave him his snuffer,  
+Which keeps him from seeing  
 Life in pink.
 
 ##### 2
@@ -419,32 +419,32 @@ Sturdier than we no doubt, our fathers had not yet recognized the sad consequenc
 
 ##### TO DOCTOR POLLET
 
-Let us sing the sublime science
-Of a joyous and lively doctor;
-By the virtue of his regimen
-One can be cured of every ill.
-With him, no insipid drink:
-Wine, rum, liqueur!
-Ah, how good it is to be sick
+Let us sing the sublime science  
+Of a joyous and lively doctor;  
+By the virtue of his regimen  
+One can be cured of every ill.  
+With him, no insipid drink:  
+Wine, rum, liqueur!  
+Ah, how good it is to be sick  
 When one has Pollet for one's doctor!
 
-Without fear break your head,
-Your loins, legs, and arms:
-Sancho bequeathed him the recipe
-For his Fierabras balm.
-Were you in pieces,
-With a single breath he gives you back your vigor.
-Ah, how good it is to be sick
+Without fear break your head,  
+Your loins, legs, and arms:  
+Sancho bequeathed him the recipe  
+For his Fierabras balm.  
+Were you in pieces,  
+With a single breath he gives you back your vigor.  
+Ah, how good it is to be sick  
 When one has Pollet for one's doctor!
 
-Since he cured of rabies
-A devout woman of the neighborhood,
-The pious souls of the village
+Since he cured of rabies  
+A devout woman of the neighborhood,  
+The pious souls of the village  
 Whisper that he is a sorcerer.
 
-But I say: The fellow
-Is only a scholar of good humor,
-Ah, how good it is to be sick,
+But I say: The fellow  
+Is only a scholar of good humor,  
+Ah, how good it is to be sick,  
 When one has Pollet for one's doctor.
 
 ##### 4
@@ -485,9 +485,9 @@ My first verses were a sort of mystical prayer in which my child's soul united, 
 
 ##### TO BONTI-PERIWINKLE
 
-Periwinkle of gentleness,
-To your flowering stem
-To abandon my life
+Periwinkle of gentleness,  
+To your flowering stem  
+To abandon my life  
 Is happiness for me.
 
 The very next day I was eager to share my new talent with Fernand. I wrote him:
@@ -687,28 +687,28 @@ The exile did not neglect an occasion to offer Madame Milliet new verses. In 185
 
 ##### To Louise
 
-Angel who hast followed me upon the foreign earth,
-Who in evil times showest thyself by turns
-Firm as Faith, tender as a mother,
+Angel who hast followed me upon the foreign earth,  
+Who in evil times showest thyself by turns  
+Firm as Faith, tender as a mother,  
 To thee my fervent vows, to thee all my love.
 
 Another year he composed this rondeau:
 
-The month of April is the month of loves,
-The old Romans devoted it to Cythera,
-And, of all those which time in its course
-Comes to tear from the book of our days,
-It is still the one I aloud prefer.
-To the nudities of austere nature
-Who comes to throw a velvet mantle,
-And adorn her with verdant attire?
+The month of April is the month of loves,  
+The old Romans devoted it to Cythera,  
+And, of all those which time in its course  
+Comes to tear from the book of our days,  
+It is still the one I aloud prefer.  
+To the nudities of austere nature  
+Who comes to throw a velvet mantle,  
+And adorn her with verdant attire?  
 The month of April.
 
-But is it in itself all that knows how to please me?
-No, and I will explain without circumlocution;
-A word often says more than a discourse:
-Of our union think of the anniversary,
-And you shall know why I love still
+But is it in itself all that knows how to please me?  
+No, and I will explain without circumlocution;  
+A word often says more than a discourse:  
+Of our union think of the anniversary,  
+And you shall know why I love still  
 The month of April.
 
 Meanwhile Fernand was about to be 14; he felt a great repugnance for sedentary life, and the study of Latin bored him profoundly. His parents asked him not only to choose a career, but to give reasons for his choice. The hope of long voyages and a life of adventure drew him then toward the navy. On the occasion of the first of January 1855, the adolescent writes to his mother, and it is with a certain gravity that he tells her of his plans. The young scatterbrain seems to divine the future that awaits him.
@@ -802,106 +802,106 @@ M. Milliet, deeply attached to his native soil, resigned himself only with regre
 
 ##### FAREWELLS TO THE OLD WORLD
 
-The vessel is about to leave the land;
-The passengers are on deck,
-And in their eyes and on their brow
-Passes a flash of bitter joy.
-Why do they flee under other skies?
-They go to seek a fatherland...
-From the bosom of the moved crowd
+The vessel is about to leave the land;  
+The passengers are on deck,  
+And in their eyes and on their brow  
+Passes a flash of bitter joy.  
+Why do they flee under other skies?  
+They go to seek a fatherland...  
+From the bosom of the moved crowd  
 Come to them these words of farewell:
 
 ##### THE CHORUS
 
-Pioneers of the future, full of a profound faith,
-You who keep watch when Paris sleeps,
-Depart! and may the sea cradle you on its waves,
+Pioneers of the future, full of a profound faith,  
+You who keep watch when Paris sleeps,  
+Depart! and may the sea cradle you on its waves,  
 May a good wind lead you to port.
 
-But they, seekers of the great problem,
-Unshakable in their faith,
-Mastering the emotion of their hearts,
+But they, seekers of the great problem,  
+Unshakable in their faith,  
+Mastering the emotion of their hearts,  
 Send forth a supreme farewell:
 
 ##### A WIDOW
 
-I leave you, O native land,
-And without remorse I can depart:
-Keep the gravestone
+I leave you, O native land,  
+And without remorse I can depart:  
+Keep the gravestone  
 Of my husband, valiant martyr...
 
-If I stayed in these regions,
-One day my sons, grown up,
-By force would go to swell the ranks
+If I stayed in these regions,  
+One day my sons, grown up,  
+By force would go to swell the ranks  
 Of soldiers, hired assassins.
 
-No, I hold them, I take them away
-Toward shores where Liberty,
-With the pure breath of her breath,
+No, I hold them, I take them away  
+Toward shores where Liberty,  
+With the pure breath of her breath,  
 Makes Humanity green again!
 
-The lioness, from the voracious tiger
-Knows how to snatch her cubs:
-Napoleon, I set space
+The lioness, from the voracious tiger  
+Knows how to snatch her cubs:  
+Napoleon, I set space  
 Between my sons and your executioners.
 
 ##### THE CHORUS
 
-Ravishing metamorphoses
-That the new times accomplish!
-Cypresses are changed into roses,
-The dead tree puts forth branches.
-Love alone is master of the world;
-One feels the earth tremble;
-From the bosom of the fertile tomb
-See life gushing forth in floods...
-The goddess of ancient times,
-Divine Hospitality,
-Has altars in America,
+Ravishing metamorphoses  
+That the new times accomplish!  
+Cypresses are changed into roses,  
+The dead tree puts forth branches.  
+Love alone is master of the world;  
+One feels the earth tremble;  
+From the bosom of the fertile tomb  
+See life gushing forth in floods...  
+The goddess of ancient times,  
+Divine Hospitality,  
+Has altars in America,  
 Where Liberty triumphs!
 
 ##### THE EXILE
 *(it is my father who speaks)*
 
-For four years, banished from France,
-I drag my sad days afar,
-Seeking to seize Hope...
-The phantom always escapes.
-But a noise comes to my ear!
-Is it Paris awakening?
-No, it is only a royal sabbath:
-The people of the great city
-Cuts capers like a servile dog
-And licks the hand that beats it.
-Worshipping the god of force,
-The vile Caesar of the false oath,
-It leaves in peace this Corsican tiger
-To grind France beneath his tooth.
-What am I saying? In its strange drunkenness,
-It finds itself happy in its mire,
-Provided the master has smiled.
-Hugo, lay aside your iambs!
-Paris sings the dithyrambs
-Of Belmontet and of Méry.
-Why come to trouble its feasts?
-Remain in forgetfulness, vanquished!
-Be silent, exiles and poets,
-Hide your sword, O Spartacus!
-All is finished. France entire
-Bends her head, once so proud,
-Before the triumphant crimes.
-Stepmother forgetful and frivolous,
-She dances like a madwoman
-On the tomb of her children.[^8]
-And I say: Woe, anathema,
-To him who does not hear the tocsin!
-O France, pale courtesan,
-Stay on the arm of the assassin.
-Lavish on this hideous vampire
-Both the pearls of your smile
-And the braided gold of your hair;
-Go, you are nothing but a body without a soul,
-I leave you with your infamous one,
+For four years, banished from France,  
+I drag my sad days afar,  
+Seeking to seize Hope...  
+The phantom always escapes.  
+But a noise comes to my ear!  
+Is it Paris awakening?  
+No, it is only a royal sabbath:  
+The people of the great city  
+Cuts capers like a servile dog  
+And licks the hand that beats it.  
+Worshipping the god of force,  
+The vile Caesar of the false oath,  
+It leaves in peace this Corsican tiger  
+To grind France beneath his tooth.  
+What am I saying? In its strange drunkenness,  
+It finds itself happy in its mire,  
+Provided the master has smiled.  
+Hugo, lay aside your iambs!  
+Paris sings the dithyrambs  
+Of Belmontet and of Méry.  
+Why come to trouble its feasts?  
+Remain in forgetfulness, vanquished!  
+Be silent, exiles and poets,  
+Hide your sword, O Spartacus!  
+All is finished. France entire  
+Bends her head, once so proud,  
+Before the triumphant crimes.  
+Stepmother forgetful and frivolous,  
+She dances like a madwoman  
+On the tomb of her children.[^8]  
+And I say: Woe, anathema,  
+To him who does not hear the tocsin!  
+O France, pale courtesan,  
+Stay on the arm of the assassin.  
+Lavish on this hideous vampire  
+Both the pearls of your smile  
+And the braided gold of your hair;  
+Go, you are nothing but a body without a soul,  
+I leave you with your infamous one,  
 And I curse you both!
 
 [^8]: When my father read us these verses, his voice altered, tears came to his eyes, and we all wept to see this man, so brave and so good, weep.
@@ -909,29 +909,29 @@ And I curse you both!
 ##### THE CHORUS
 *(it is my mother's voice)*
 
-Let your bitter lament
-Die without echo,
-For him who despairs
-Repose flies away.
-Let divine faith
-Kindle in your heart;
-Despise the thorn,
+Let your bitter lament  
+Die without echo,  
+For him who despairs  
+Repose flies away.  
+Let divine faith  
+Kindle in your heart;  
+Despise the thorn,  
 See only the flower.
 
 ##### A YOUNG GIRL
 
-France may treat me as a stepmother,
-She is my mother, and before her sorrow
-I feel still more how I idolize her,
-And I have fervent wishes for her happiness.
-Oh, soon let your long martyrdom cease,
-Beloved land... When to my future
-Happiness smiles with its sweetest smile,
+France may treat me as a stepmother,  
+She is my mother, and before her sorrow  
+I feel still more how I idolize her,  
+And I have fervent wishes for her happiness.  
+Oh, soon let your long martyrdom cease,  
+Beloved land... When to my future  
+Happiness smiles with its sweetest smile,  
 Hope comes to me that ills will end.
 
-She was still singing when, upon the wet plain,
-The ship suddenly took a rapid flight.
-The land disappears, and, in the noise of the waves,
+She was still singing when, upon the wet plain,  
+The ship suddenly took a rapid flight.  
+The land disappears, and, in the noise of the waves,  
 Are extinguished the farewells, the songs... and the sobs.
 
 Fernand wrote for his father's name-day:
@@ -1005,18 +1005,18 @@ Yet M. Milliet never abandoned himself altogether to sadness.
 
 ##### HOPE
 
-Our life is a mixture
-Of bitterness and sweetness,
-It is a strange assemblage
+Our life is a mixture  
+Of bitterness and sweetness,  
+It is a strange assemblage  
 Of misery and happiness.
 
-One sees in it gold and mire;
-The worm soils the flower;
-The demon is next to the angel;
+One sees in it gold and mire;  
+The worm soils the flower;  
+The demon is next to the angel;  
 From pleasure is born sorrow.
 
-To endure existence,
-One must have faith, hope
+To endure existence,  
+One must have faith, hope  
 And Love, divine torch.
 
 Woe to him who doubts,
@@ -1059,9 +1059,9 @@ Pray for their souls! So be it!!
 
 M. Fleury, our young rhetoric professor, painfully composed correct verses, which does not mean that he was a poet. His colleagues mocked a little at his Delille-style. In a description of trees in winter, I find, for example:
 
-The white frosts, slipping over their yellow foliage,
-Were for our children an attractive image
-Of those fruits hung with a generous sugar
+The white frosts, slipping over their yellow foliage,  
+Were for our children an attractive image  
+Of those fruits hung with a generous sugar  
 On which the first warbler sees us as greedy as they.
 
 One may be an excellent professor and a mediocre writer.
@@ -1110,9 +1110,9 @@ Add to that a few pages of Chateaubriand, and you know perhaps the defect of whi
 
 Oscar Orsat, the eldest of the nine children of the syndic of Samoëns, had written on my album a piece of verse. Schoolboys easily take themselves seriously. I therefore seized my lyre at once and thanked him by an acrostic. Excuse me if the bump of approbativeness leads me to copy here the flattering reply made by my friend:
 
-"**P**lein de parfums, de douceur et de vie,
-"**A**u milieu d'un jardin que sa fleur vient orner,
-"**U**n lys candide et pur croît, beau de poésie;
+"**P**lein de parfums, de douceur et de vie,  
+"**A**u milieu d'un jardin que sa fleur vient orner,  
+"**U**n lys candide et pur croît, beau de poésie;  
 "**L**is, et tu me diras qu'il a voulu rossonner.
 
 Oscar would have become, no doubt, like his brothers, a distinguished man. He was killed in the war of 1870.
@@ -1196,26 +1196,26 @@ To these destructive tastes, the little hordes join besides the highest civic vi
 
 After them, as formerly at Sparta, advanced a chorus of venerable old men. Their slightly quavering voices began in a minor key a song of regrets that began thus:
 
-When youth in flower rolled our gay springtimes,
-We flew to the aid of the weak, of slaves;
-If you could have seen how brave we were,
-Loving, generous!... Ah, those were the fine times,
+When youth in flower rolled our gay springtimes,  
+We flew to the aid of the weak, of slaves;  
+If you could have seen how brave we were,  
+Loving, generous!... Ah, those were the fine times,  
 Our joyous springtime! (bis)
 
 And the vibrant voices of the young men replied in a major key, with a manly pride:
 
-What you then were, today we are,
-We too love, we brave danger.
-We bear worthily the proud name of men:
-Nothing human, nothing great is foreign to us,
+What you then were, today we are,  
+We too love, we brave danger.  
+We bear worthily the proud name of men:  
+Nothing human, nothing great is foreign to us,  
 What matters danger! (bis)
 
 Then, like young roosters, the children drew themselves up to cry out in their shrill voices:
 
-Soon you shall see us walking in your tracks;
-We too know the path of honor.
-You are not so great that we may not surpass you,
-Better than you shall be the men of tomorrow,
+Soon you shall see us walking in your tracks;  
+We too know the path of honor.  
+You are not so great that we may not surpass you,  
+Better than you shall be the men of tomorrow,  
 We, men of tomorrow! (bis)
 
 We shall not describe the thirty-two choruses of the Phalange that filed past in turn, deploying all the luxury of their costumes and their decorations, all the magnificence of their oriflammes, of their banners adorned with embroideries and devices.
@@ -1230,18 +1230,18 @@ Utopias! someone will say. To this reproach I have answered thus:
 
 ##### To Charles Fourier
 
-Fruitful illusion, I admire your power:
-Too happy in not knowing its sad destinies,
-Columbus sets out, seeking the Fortunate Isles,
+Fruitful illusion, I admire your power:  
+Too happy in not knowing its sad destinies,  
+Columbus sets out, seeking the Fortunate Isles,  
 Marvelous paradise he thinks to perceive;
 
-And his dream, dazzling hippogriff to behold,
-Spreading in the azure its unbridled wings,
-With a powerful flight bears him to mistaken shores...
+And his dream, dazzling hippogriff to behold,  
+Spreading in the azure its unbridled wings,  
+With a powerful flight bears him to mistaken shores...  
 Genius astray is worth more than a cold knowledge.
 
-Valiantly accept ephemeral sorrows,
-Bold navigators, borne toward glory,
+Valiantly accept ephemeral sorrows,  
+Bold navigators, borne toward glory,  
 Sail, sail gaily upon the bitter waves!
 
 Yes, your illusions were often mothers,

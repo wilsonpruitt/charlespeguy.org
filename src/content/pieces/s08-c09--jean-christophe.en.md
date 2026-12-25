@@ -234,9 +234,9 @@ the heart and makes it sad!"
 
 Christophe lent to these thoughts a young, undaunted ardor, whose heroic laughter blossomed in these final confident and guileless verses:
 
-*Bist du doch nicht Regente,*
-*Der alles führen soll,*
-*Gott sitzt im Regimente,*
+*Bist du doch nicht Regente,*  
+*Der alles führen soll,*  
+*Gott sitzt im Regimente,*  
 *Und führet alles wohl.*
 
 "It is not you, after all, who reigns
@@ -246,14 +246,14 @@ and leads all things as he will!"
 
 And when there came that stanza of superb defiance --- which Christophe, with the insolence of a young barbarian, had calmly lifted from its original place within the poem to make it the conclusion of his *Lied:*
 
-*Und ob gleich alle Teufel*
-*Hier wollten widerstehn,*
-*So wird doch ohne Zweifel*
+*Und ob gleich alle Teufel*  
+*Hier wollten widerstehn,*  
+*So wird doch ohne Zweifel*  
 *Gott nicht zurücke gehn :*
 
-*Was er ihm vorgenommen,*
-*Und was er haben will,*
-*Das muss doch endlich kommen*
+*Was er ihm vorgenommen,*  
+*Und was er haben will,*  
+*Das muss doch endlich kommen*  
 *Zu seinem Zweck und Ziel.*
 
 "And even if all the devils

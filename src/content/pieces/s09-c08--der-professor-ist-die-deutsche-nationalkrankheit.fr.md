@@ -2306,24 +2306,24 @@ L. Gurrirr. — Der Deutsche und sein Vaterland. Berlin,
 
 Leipzig, 1904.
 
-L. [p. 95] Guruirr. — Der Deutsche und seine Schule. Berlin, 1905.
-Dresden, 1905.
-Berlin, 1905.
-A. von WaALpBErc. — Schlaglichter aus der Sphäre: des
+L. [p. 95] Guruirr. — Der Deutsche und seine Schule. Berlin, 1905.  
+Dresden, 1905.  
+Berlin, 1905.  
+A. von WaALpBErc. — Schlaglichter aus der Sphäre: des  
 Dresden, 1905.
 
 SOMMAIRE BIBLIOGRAPHIQUE
 
-Conférez les articles et brochures de Johannes Müller,
-— Revues pédagogiques
-Zeitung.
-Zeitschrift fur die Reform der höheren Schulen. Organ des
-Revue pédagogique.
-Revue internationale de l'enseignement.
-Revue Bleue.
-Revue Universitaire.
-D. — Œuvres littéraires ayant trait à l'école
-R. Musis. — Die Verwirrungen des Züglings Türless.
+Conférez les articles et brochures de Johannes Müller,  
+— Revues pédagogiques  
+Zeitung.  
+Zeitschrift fur die Reform der höheren Schulen. Organ des  
+Revue pédagogique.  
+Revue internationale de l'enseignement.  
+Revue Bleue.  
+Revue Universitaire.  
+D. — Œuvres littéraires ayant trait à l'école  
+R. Musis. — Die Verwirrungen des Züglings Türless.  
 Comptes rendus.
 
 F. Hozzänper. — Der Weg des Thomas Truck.

@@ -1428,51 +1428,51 @@ de l'association.
 La cotisation serait portée à 1 franc 50 ou 2 francs, dont.
 A la moitié suffirait pour la caisse de secours, et dont l'autre
 
-à la date du 1% mars 1902
-Le Réveil des et II, 14, rue Marie-Stuart.
-La Fraternelle du III‘, 6, rue de Montmorency.
-L'Aube du IV°, 24, rue du Bourg-Tibourg.
-L'Égälité du VII, salle Rousselet, 21, rue Cler.
-L'Égalité des IX° et X°, 6, rue Richer.
-L'Idéal social du X°, 5, rue de l'Hôpital-Saint-Louis.
-: La Coopération des Idées, 157, faubourg Saint-Antoine.
-ù Voltaire du XI°, 140, rue Saint-Maur.
-, Diderot du XII°, 8, rue Rondelet.
-À Sotidarité du XIII°, 4, rue Véronèse.
-Union du XIV®, 5, rue Texel.
-L'Émancipation du XV®, 38, rue de l'Église.
-L''Aurore du XV, 61, rue Boileau.
-Le Contrat social du VI, 12, rue Herran.
-L'Aube sociale du XVIL:, 8, rue des Apennins.
-Le Foyer du Peuple du XVIF, 8, place Boulnois.
-L'U. P. des Batignolles, 71 bis, rue de La Condamine.
-L'Éducation sociale de Montmartre, 3et5,rue Jules-Jouy.
-L'Enseignement mutuel du XVIII, 41, rue de la
-Chapelle.
-La Maison commune du XIX°, 27, rue Mathis.
-La Fondation universitaire de Belleville, 19, rue de
-Belleville.
+à la date du 1% mars 1902  
+Le Réveil des et II, 14, rue Marie-Stuart.  
+La Fraternelle du III‘, 6, rue de Montmorency.  
+L'Aube du IV°, 24, rue du Bourg-Tibourg.  
+L'Égälité du VII, salle Rousselet, 21, rue Cler.  
+L'Égalité des IX° et X°, 6, rue Richer.  
+L'Idéal social du X°, 5, rue de l'Hôpital-Saint-Louis.  
+: La Coopération des Idées, 157, faubourg Saint-Antoine.  
+ù Voltaire du XI°, 140, rue Saint-Maur.  
+, Diderot du XII°, 8, rue Rondelet.  
+À Sotidarité du XIII°, 4, rue Véronèse.  
+Union du XIV®, 5, rue Texel.  
+L'Émancipation du XV®, 38, rue de l'Église.  
+L''Aurore du XV, 61, rue Boileau.  
+Le Contrat social du VI, 12, rue Herran.  
+L'Aube sociale du XVIL:, 8, rue des Apennins.  
+Le Foyer du Peuple du XVIF, 8, place Boulnois.  
+L'U. P. des Batignolles, 71 bis, rue de La Condamine.  
+L'Éducation sociale de Montmartre, 3et5,rue Jules-Jouy.  
+L'Enseignement mutuel du XVIII, 41, rue de la  
+Chapelle.  
+La Maison commune du XIX°, 27, rue Mathis.  
+La Fondation universitaire de Belleville, 19, rue de  
+Belleville.  
 La Semaille du XX°, 78, rue des Partants.
 
-ALFORTVILLE et MAISONs-ALFoRT: L'Idée, 6 bis, rue des
-Le ARGENTEUIL: L'U. P., boulevard Héloïse (ancienne
-mairie).
-BEZONS: Fructidor, maison Dubuisson, 7, quai de
-Seine. CHARENTON: L'Essor, 29, rue de Paris.
-CHOISY-LE-ROI: Éducation mutuelle, 36, rue de Vitry.
-CLICHY: L'U. P., 82, rue de Paris.
-Colombes: L'Avenir, salle de l'Étoile, 41, boulevard de
-la République, à la Garenne. LEVALLOIS-PERRET: La Vérité, 46, rue Rivay.
-Les Lilas: Le Progrès social, 4, rue Bernard.
-Meudon: chez M. Guichard, 4, rue Lavoisier. À
-MoxrReuIL-sOUs-Bois: Soirées ouvrières, 15, rue des
-Écoles.
-MONTROUGE: L'Effort, 33, rue du Marché.
-SAINT-OUEN: L'U. P., chez M. Lamotte, 8, rue Raspail.
-Pureaux: L'Idée, 15, rue Parmentier.
-VERSAILLES: L'Institut populaire, 15, rue Colbert.
-ViLLENEUVE-SAiT-GEORGES : L'éducation mutuelle,
-chez M. Bedeaux, 11, rue de Crosne.
+ALFORTVILLE et MAISONs-ALFoRT: L'Idée, 6 bis, rue des  
+Le ARGENTEUIL: L'U. P., boulevard Héloïse (ancienne  
+mairie).  
+BEZONS: Fructidor, maison Dubuisson, 7, quai de  
+Seine. CHARENTON: L'Essor, 29, rue de Paris.  
+CHOISY-LE-ROI: Éducation mutuelle, 36, rue de Vitry.  
+CLICHY: L'U. P., 82, rue de Paris.  
+Colombes: L'Avenir, salle de l'Étoile, 41, boulevard de  
+la République, à la Garenne. LEVALLOIS-PERRET: La Vérité, 46, rue Rivay.  
+Les Lilas: Le Progrès social, 4, rue Bernard.  
+Meudon: chez M. Guichard, 4, rue Lavoisier. À  
+MoxrReuIL-sOUs-Bois: Soirées ouvrières, 15, rue des  
+Écoles.  
+MONTROUGE: L'Effort, 33, rue du Marché.  
+SAINT-OUEN: L'U. P., chez M. Lamotte, 8, rue Raspail.  
+Pureaux: L'Idée, 15, rue Parmentier.  
+VERSAILLES: L'Institut populaire, 15, rue Colbert.  
+ViLLENEUVE-SAiT-GEORGES : L'éducation mutuelle,  
+chez M. Bedeaux, 11, rue de Crosne.  
 À VINCENNES: L'Émancipation, 3, rue de l'Église.
 
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués

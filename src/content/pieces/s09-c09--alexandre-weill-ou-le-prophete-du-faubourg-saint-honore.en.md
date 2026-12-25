@@ -419,13 +419,13 @@ Now, if God could pardon, it would mean that nature would cease to reward the ju
 
 But Alexandre Weill has come... He knows God: "God is the incorruptible Justice, nothing but Justice, by virtue of which all things exist, from the blade of grass to the planet. Never does he detach an effect from its cause, never does he suspend his law, never does he pardon! Always and everywhere virtue produces peace and happiness, and vice produces war and misfortune, just as rottenness engenders vermin and gangrene, and cleanliness engenders health and gaiety." (1) -- Armed with this spiritualist determinism, Alexandre Weill can and does infallibly predict; he is a prophet. And among the ancient prophets, he chooses Isaiah as his prototype and model, because he loves his contempt for rites, his severity toward the great, and his promises of universal millennial brotherhood:
 
-For out of Zion shall go forth the law,
-And the word of the Lord from Jerusalem.
-He shall judge among the nations,
-And shall arbitrate for many peoples.
-They shall beat their swords into plowshares,
-And their spears into pruning hooks;
-Nation shall not lift up sword against nation,
+For out of Zion shall go forth the law,  
+And the word of the Lord from Jerusalem.  
+He shall judge among the nations,  
+And shall arbitrate for many peoples.  
+They shall beat their swords into plowshares,  
+And their spears into pruning hooks;  
+Nation shall not lift up sword against nation,  
 Neither shall they learn war any more. (2)
 
 The curious will find, in the books of Alexandre Weill, many predictions concerning nations and men. According to their author, all have been fulfilled, or will be. But Alexandre Weill was so skilled at discerning everywhere the marks of God's justice!

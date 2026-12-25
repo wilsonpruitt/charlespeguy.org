@@ -14,9 +14,9 @@ CXLIV. — J'ai deux Amours qui font mon heur et mon tourment!.. 184
 
 Intermède: lèvres enjouées.
 
-CXLV. — Ces lèvres qu'Amour fit de sa main blanche............. 185 À
-L'âme du poète se révolte.
-CXLVI. — Pauvre âme, centre obscur de mon limon pécheur...... 186
+CXLV. — Ces lèvres qu'Amour fit de sa main blanche............. 185 À  
+L'âme du poète se révolte.  
+CXLVI. — Pauvre âme, centre obscur de mon limon pécheur...... 186  
 Harassée par l'amour, elle s'abat vaincue. à
 
 CXLVIL — Mon amour est la fièvre encor passionnée............... 187
@@ -26,9 +26,9 @@ CXLVIII. — Hélas, quels yeux Amour a donc mis en ma tête........ 188
 CXLIX. — Comment peux-tu nier que je l'aime, cruelle... ROUTE
 CL. — Oh! quel Pouvoir te vaut cette insigne puissance....... 190
 
-CLI. — L'Amour, trop jeune enfant, n'a point de conscience....
-CLII. — En taimant tu sais bien que je suis un parjure.......... 192 te
-CL. — Deux versions d'une même épigramme de? deux sonnets
+CLI. — L'Amour, trop jeune enfant, n'a point de conscience....  
+CLII. — En taimant tu sais bien que je suis un parjure.......... 192 te  
+CL. — Deux versions d'une même épigramme de? deux sonnets  
 CLIV. — ( l'anthologie grecque sur Cupidon......... non insérés
 
 Nos Cahiers sont édités 193

@@ -158,18 +158,18 @@ PARIS
 
 This play was first performed on Saturday the 3rd of November 1900, on the stage of L'ÉMANCIPATION, Université Populaire of the fifteenth arrondissement. All the roles were played by workers.
 
-Mmes LATOUR, wife of Latour: Mlle Château, student.
-BAJOIE, worker's wife: Giry, student.
-MM. LATOUR, worker: MM. Grisier, clerk.
-GUÉRIN, worker: Repiquet, worker at the Tobacco works.
-LANTIER, striker: Martin, electrician.
-MAUTARD, blacksmith: Paul Aubriot, clerk.
-LE PARISIEN, worker: Daunay, jewellery worker.
-L'ORATEUR, mechanical worker: de Pinto, clerk.
-ROLLET, tavern keeper: Martin, electrician.
-LE PAYSAN: Ducocq, tortoiseshell worker.
-BONTEMPS, turner: Engrand, broker.
-GROS-JEAN, worker: Francfort, clerk.
+Mmes LATOUR, wife of Latour: Mlle Château, student.  
+BAJOIE, worker's wife: Giry, student.  
+MM. LATOUR, worker: MM. Grisier, clerk.  
+GUÉRIN, worker: Repiquet, worker at the Tobacco works.  
+LANTIER, striker: Martin, electrician.  
+MAUTARD, blacksmith: Paul Aubriot, clerk.  
+LE PARISIEN, worker: Daunay, jewellery worker.  
+L'ORATEUR, mechanical worker: de Pinto, clerk.  
+ROLLET, tavern keeper: Martin, electrician.  
+LE PAYSAN: Ducocq, tortoiseshell worker.  
+BONTEMPS, turner: Engrand, broker.  
+GROS-JEAN, worker: Francfort, clerk.  
 GODEFROY, worker: Franckel, locksmith.
 
 Women workers: Mmes Château, Giry.
@@ -183,17 +183,17 @@ The theatrical troupe of L'ÉMANCIPATION not providing a sufficient number of pl
 
 ### CHARACTERS OF THE FIRST ACT
 
-LATOUR, worker.
-GUÉRIN, worker.
-LANTIER, striker.
-OLD MAUTARD, blacksmith.
-LE PARISIEN, worker.
-MADAME LATOUR, Latour's wife.
-MADAME BAJOIE, woman worker.
-FOUR WORKERS SPEAKING.
-FOUR WOMEN WORKERS SPEAKING.
-A CHILD.
-A TOWN CRIER.
+LATOUR, worker.  
+GUÉRIN, worker.  
+LANTIER, striker.  
+OLD MAUTARD, blacksmith.  
+LE PARISIEN, worker.  
+MADAME LATOUR, Latour's wife.  
+MADAME BAJOIE, woman worker.  
+FOUR WORKERS SPEAKING.  
+FOUR WOMEN WORKERS SPEAKING.  
+A CHILD.  
+A TOWN CRIER.  
 Workers, men and women, non-speaking parts.
 
 *The play takes place in an industrial town in the provinces.*
@@ -532,23 +532,23 @@ Agenda: The strike. *Drum.*
 
 *First Part*
 
-L'ORATEUR [THE SPEAKER]. — Delegate from the Paris Union.
-THE CHAIRMAN. — An old worker.
-OLD MAUTARD, blacksmith.
-FOUR MEN'S VOICES.
-Fairly large groups of workers.
-Women, children.
+L'ORATEUR [THE SPEAKER]. — Delegate from the Paris Union.  
+THE CHAIRMAN. — An old worker.  
+OLD MAUTARD, blacksmith.  
+FOUR MEN'S VOICES.  
+Fairly large groups of workers.  
+Women, children.  
 Non-speaking parts.
 
 *Second Part*
 
-LANTIER, striker.
-LATOUR, worker.
-GUÉRIN, worker.
-MAUTARD, blacksmith.
-L'ORATEUR [THE SPEAKER].
-LE PARISIEN.
-LE CORNEC.
+LANTIER, striker.  
+LATOUR, worker.  
+GUÉRIN, worker.  
+MAUTARD, blacksmith.  
+L'ORATEUR [THE SPEAKER].  
+LE PARISIEN.  
+LE CORNEC.  
 Groups of workers.
 
 *Third Part*
@@ -849,13 +849,13 @@ OLD MAUTARD, *very loudly, sharing the same emotion*. — Long live the strike! 
 
 ### CHARACTERS OF THE THIRD ACT
 
-ROLLET, innkeeper.
-A PEASANT.
-MAUTARD, blacksmith.
-BONTEMPS, turner.
-GROS-JEAN, worker.
-SEVEN WORKERS SPEAKING, including GODEFROY.
-FIVE WOMEN SPEAKING.
+ROLLET, innkeeper.  
+A PEASANT.  
+MAUTARD, blacksmith.  
+BONTEMPS, turner.  
+GROS-JEAN, worker.  
+SEVEN WORKERS SPEAKING, including GODEFROY.  
+FIVE WOMEN SPEAKING.  
 Workers, women, townspeople.
 
 *Set. At left, counter and billiard tables; tables.*

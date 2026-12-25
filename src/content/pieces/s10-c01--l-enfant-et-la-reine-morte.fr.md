@@ -4216,9 +4216,9 @@ l'instituteur de village.................... prix actuel 12 »
 
 Georges Sorel. — quelques mots sur Proudhon......
 
-1-14. — Expulsion de Nicolas Paouli. — Léon
-Deshairs. — Boecklin chez les Français. — Louise
-Lévi. — Congrès de Lyon. — Société des Universités
+1-14. — Expulsion de Nicolas Paouli. — Léon  
+Deshairs. — Boecklin chez les Français. — Louise  
+Lévi. — Congrès de Lyon. — Société des Universités  
 Populaires. — Lionel Landry. — courrier de Chine. 1 »
 
 — Mémoires et dossiers pour les libertés du

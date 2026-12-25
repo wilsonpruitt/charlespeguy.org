@@ -504,50 +504,50 @@ Lugardon had just painted a very beautiful picture whose tender and melancholy f
 
 ##### Picture painted by Lugardon
 
-It was in Italy, in a convent, at evening,
-The sun was setting... At the edge of the terrace,
-A solitary monk had come to sit,
+It was in Italy, in a convent, at evening,  
+The sun was setting... At the edge of the terrace,  
+A solitary monk had come to sit,  
 Far from the noise, and pensive, his gaze into space
 
-Was losing itself... The bitter regrets and the sorrows
-Could be read upon his brow all laden with thoughts.
-He, he contemplated the last hours of the day,
-In silence he dreamed... His hands were laid,
-The one upon the old wall, the other upon his knees,
-Holding, half closed, his book of prayer.
-The sun lit with a vivid light
+Was losing itself... The bitter regrets and the sorrows  
+Could be read upon his brow all laden with thoughts.  
+He, he contemplated the last hours of the day,  
+In silence he dreamed... His hands were laid,  
+The one upon the old wall, the other upon his knees,  
+Holding, half closed, his book of prayer.  
+The sun lit with a vivid light  
 His brow at once grave and gentle.
 
-Youth, he was thinking, youth, thou takest flight,
-Leaving behind thee grief,
-And my days, consumed in frivolous practices,
-Already draw near to their end.
-Lord, what wilt Thou say at the supreme judgment,
-When Thou shalt see me all trembling before Thee,
-When Thy angels, pushing the monk, frightened, pale,
+Youth, he was thinking, youth, thou takest flight,  
+Leaving behind thee grief,  
+And my days, consumed in frivolous practices,  
+Already draw near to their end.  
+Lord, what wilt Thou say at the supreme judgment,  
+When Thou shalt see me all trembling before Thee,  
+When Thy angels, pushing the monk, frightened, pale,  
 Shall cast him at Thy knees!
 
-And yet I could have worked like another,
-Made the wheat grow in the furrows of the fields,
-Instead of reciting the vain paternoster,
-Protected the orphan, fought the wicked.
-I would have mingled my blood with yours, noble brothers,
+And yet I could have worked like another,  
+Made the wheat grow in the furrows of the fields,  
+Instead of reciting the vain paternoster,  
+Protected the orphan, fought the wicked.  
+I would have mingled my blood with yours, noble brothers,  
 Dead for liberty.
 
-What have I done, what have I done, Italy, O my mother,
-To wrest thee from captivity?
-Nothing, nothing! I have left thee a slave.
-Lord, if I had had the true faith,
-I could have served Thee in dying like a brave man,
+What have I done, what have I done, Italy, O my mother,  
+To wrest thee from captivity?  
+Nothing, nothing! I have left thee a slave.  
+Lord, if I had had the true faith,  
+I could have served Thee in dying like a brave man,  
 I could have... I could have... Lord, pardon me!
 
-The day was waning, the sky was deep, immense;
-An artist was then passing on the path,
-He saw the monk seated, who wept in silence,
-And held out his hand to him.
-Understanding his regrets, his bitter thoughts,
-He kept the memory of them,
-With his moved brushes he has retraced them,
+The day was waning, the sky was deep, immense;  
+An artist was then passing on the path,  
+He saw the monk seated, who wept in silence,  
+And held out his hand to him.  
+Understanding his regrets, his bitter thoughts,  
+He kept the memory of them,  
+With his moved brushes he has retraced them,  
 Less for us than for the future.
 
 (Geneva, August 1860.)
@@ -580,48 +580,48 @@ J. Nicole
 
 My friend knew, moreover, very well how to pass on occasion from the pleasant to the severe. More than once, he brought us verses full of breath and of vigor. I asked him to copy in my album his *Romans in Helvetia*, of which here are a few fragments:
 
-Why did the cries of the bear in the depths of its lair
-Trouble the sad majesty of the forests?
-Why does the bird of prey, abandoning its eyrie,
+Why did the cries of the bear in the depths of its lair  
+Trouble the sad majesty of the forests?  
+Why does the bird of prey, abandoning its eyrie,  
 Flee terrified far from our mountains?
 
-The Roman eagle, which feels the lion of Africa
-Writhe in agony beneath its claw of steel,
-Wishes to rend also the Helvetic vulture
+The Roman eagle, which feels the lion of Africa  
+Writhe in agony beneath its claw of steel,  
+Wishes to rend also the Helvetic vulture  
 And to soar as master above the glacier.
 
 The various episodes of the struggle are recounted in detail:
 
-Long was the fighting, the valley was black,
-When beneath the pensive sky nothing more was heard
-Than the crash of the waters and the song of victory
+Long was the fighting, the valley was black,  
+When beneath the pensive sky nothing more was heard  
+Than the crash of the waters and the song of victory  
 Of the Helvetian.
 
 It is with a savagery of a barbarous realism that the young poet described the carnage and all its ferocious horrors.
 
-And the sky smiled. He who avenges his fatherland
-In the eyes of the Almighty is never too cruel.
-The bloody vapor that soiled the meadow
+And the sky smiled. He who avenges his fatherland  
+In the eyes of the Almighty is never too cruel.  
+The bloody vapor that soiled the meadow  
 Rose like an incense to the Eternal.
 
-One no longer saw, when dawn lit the valley,
-The soldiers of the consul lower their standards
-To salute the day; the immaculate snow
+One no longer saw, when dawn lit the valley,  
+The soldiers of the consul lower their standards  
+To salute the day; the immaculate snow  
 Drank the blood of the scattered corpses.
 
-One does not spare time, one gives it life,
-Provided that, hard by, those famous conquerors,
-Defying them one by one, bend their infamy
+One does not spare time, one gives it life,  
+Provided that, hard by, those famous conquerors,  
+Defying them one by one, bend their infamy  
 Beneath the ox-yoke.
 
-An old herdsman holds the eagle, withered and bloody,
-And drives it impatiently into the flank of the vanquished,
-To hasten beneath the yoke the too-slow gait
+An old herdsman holds the eagle, withered and bloody,  
+And drives it impatiently into the flank of the vanquished,  
+To hasten beneath the yoke the too-slow gait  
 Of the children of Brutus.
 
-Let them pass, those conquerors of earth and of wave
-Who rejoiced at the death-rattle of the humans
-Crushed around them; pass, masters of the world,
+Let them pass, those conquerors of earth and of wave  
+Who rejoiced at the death-rattle of the humans  
+Crushed around them; pass, masters of the world,  
 Pass, Roman herds! (1)
 
 J. Nicole
@@ -634,18 +634,18 @@ May 1860.
 
 I was beginning to paint, and I loved above all to make numerous and vast projects of pictures and of poems. To celebrate the anniversary of my birth, my father wrote a few verses in my album:
 
-I love poetry and I love painting,
-Those two charming sisters who give each other the hand.
-Heaven made a gift of them to the poor human race
+I love poetry and I love painting,  
+Those two charming sisters who give each other the hand.  
+Heaven made a gift of them to the poor human race  
 So that it might understand, admire nature.
 
-Uniting color to the great art of drawing,
-The painter makes her be seen in all her adornment,
-The poet sings her and transfigures her for us,
+Uniting color to the great art of drawing,  
+The painter makes her be seen in all her adornment,  
+The poet sings her and transfigures her for us,  
 When of his golden dreams he makes the swarm fly.
 
-Happy is the mortal, great painter or holy poet,
-Who can, of beauty the very faithful interpreter,
+Happy is the mortal, great painter or holy poet,  
+Who can, of beauty the very faithful interpreter,  
 Translate a page of it and show us heaven!
 
 To intoxicate oneself at will with art and with poetry,
@@ -656,30 +656,30 @@ That would be to equal the drinkers of Ambrosia.
 
 ##### SIXTEEN YEARS OLD
 
-Sixteen years old! It is the happy age when, come out of childhood,
-The young man, suddenly, with a bold step springs forth
-Toward the vast horizon that beams before his eyes.
-He contemplates at once both the earth and the heavens,
-With a clear gaze, as on coming out of a dream;
-And life rises to his heart like a sap.
-Everything seems new to him: the mountains, the woods, the meadows,
-And the golden clouds, and the azure waves;
-He listens, enraptured, to the murmuring brook,
-The sighing breeze, and all of nature
-Speaks to him... And he, dreamer and joyful at once,
+Sixteen years old! It is the happy age when, come out of childhood,  
+The young man, suddenly, with a bold step springs forth  
+Toward the vast horizon that beams before his eyes.  
+He contemplates at once both the earth and the heavens,  
+With a clear gaze, as on coming out of a dream;  
+And life rises to his heart like a sap.  
+Everything seems new to him: the mountains, the woods, the meadows,  
+And the golden clouds, and the azure waves;  
+He listens, enraptured, to the murmuring brook,  
+The sighing breeze, and all of nature  
+Speaks to him... And he, dreamer and joyful at once,  
 Is astonished to understand at last all these voices.
 
-Sixteen years old! He is going to leave the roof that protects him
-And shake off gaily the dust of the college;
-In the great human drama, weary of being a spectator,
-He wishes to play his role and become an actor.
-Life is a combat, the world is a theater:
-He will have to, by turns, both play and fight.
-Come! Prepare thyself, young man with the boiling heart,
-Victory is not always to the most valiant,
-It is true; the skillful man can conquer by surprise;
-No matter! Go without fear, and take for thy device
-These words: Courage and Faith, Honor and Liberty,
+Sixteen years old! He is going to leave the roof that protects him  
+And shake off gaily the dust of the college;  
+In the great human drama, weary of being a spectator,  
+He wishes to play his role and become an actor.  
+Life is a combat, the world is a theater:  
+He will have to, by turns, both play and fight.  
+Come! Prepare thyself, young man with the boiling heart,  
+Victory is not always to the most valiant,  
+It is true; the skillful man can conquer by surprise;  
+No matter! Go without fear, and take for thy device  
+These words: Courage and Faith, Honor and Liberty,  
 Holy love of Progress and of Humanity.
 
 6 March 1860.
@@ -690,44 +690,44 @@ Like the peasants of Virgil, the student does not know his happiness. I was surr
 
 A ridiculous little Alceste, I cried out with bitterness:
 
-Jesters, leave me! With your frivolous wit
-Do not pursue me!
-You stop at every step
+Jesters, leave me! With your frivolous wit  
+Do not pursue me!  
+You stop at every step  
 With a mocking laugh my soul that takes flight.
 
-I have need of the peace of the silent woods,
-I have need to be alone. Your gaiety weighs upon me.
-Leave me to weep at my ease
+I have need of the peace of the silent woods,  
+I have need to be alone. Your gaiety weighs upon me.  
+Leave me to weep at my ease  
 And to contemplate long the stars of the heavens.
 
-Oh, why do you laugh thus at everything,
-Seeking the ridiculous and parodying all?
-You make wit everywhere,
+Oh, why do you laugh thus at everything,  
+Seeking the ridiculous and parodying all?  
+You make wit everywhere,  
 You mock heaven, the spring, the rose...
 
-Never does enthusiasm with kisses full of fire
-Lay upon your brows its inspired lips,
-Nor on its empurpled wings
+Never does enthusiasm with kisses full of fire  
+Lay upon your brows its inspired lips,  
+Nor on its empurpled wings  
 Carry you to heaven, in ecstasy, toward God!...
 
-Laugh then, mock! What does it matter to me!... And yet
-I should like to pour out my soul into a soul.
-Shall I find thee, friend, thou whom I should love so much?
+Laugh then, mock! What does it matter to me!... And yet  
+I should like to pour out my soul into a soul.  
+Shall I find thee, friend, thou whom I should love so much?  
 For the Good, both of us, we shall have the same flame.
 
-Often, when I am alone, I dream of thee, at evening,
-And on my brow I feel my thoughts flit...
-The playful little fairies
+Often, when I am alone, I dream of thee, at evening,  
+And on my brow I feel my thoughts flit...  
+The playful little fairies  
 On their wings of azure dart forth to see thee.
 
-The one says to thee softly: It is of thee that I think;
-The other closes thy eyes with a kiss, and thou,
-Thou must then think of me...
+The one says to thee softly: It is of thee that I think;  
+The other closes thy eyes with a kiss, and thou,  
+Thou must then think of me...  
 Oh, all that, my God, would it be only a dream?
 
-I should like upon my heart to feel another heart,
-I should like in my hand to clasp the hand of a brother;
-The friend I have dreamed of is not of this earth,
+I should like upon my heart to feel another heart,  
+I should like in my hand to clasp the hand of a brother;  
+The friend I have dreamed of is not of this earth,  
 No more than is happiness.
 
 If it had lasted, this exaltation would have become a sort of neurosis. Fortunately, joyous reality often tore me away from that imaginary life. One had to set oneself to howling with the wolves. People had mocked me; in my turn I mocked others a little. Jules Nicole has always had much wit; his gaiety had on me the happiest influence; it preserved me from that lamentable misanthropy into which I was about to fall. We then made, in collaboration, a few literary mystifications. We wished to give a lesson to young pedants who had the pretension of knowing everything. Nicole has recounted this anecdote much better than I should know how to do, (1) I leave him the floor:
@@ -772,59 +772,59 @@ The study of the Greek authors and of the great writers of our admirable sevente
 
 ##### SALLY
 
-Down with the pedestals of our little great men,
-Gorged, the aquiline ones, with vanity;
-To the devil with the satiated, cretins sleeping their slumbers
+Down with the pedestals of our little great men,  
+Gorged, the aquiline ones, with vanity;  
+To the devil with the satiated, cretins sleeping their slumbers  
 On the pillow of prejudices!
 
-A fig for the sad mannered ranters, the doctrinaires,
-The wheezy economists,
-The chaste grocers and the perfect notaries,
+A fig for the sad mannered ranters, the doctrinaires,  
+The wheezy economists,  
+The chaste grocers and the perfect notaries,  
 For all the positive men!
 
-Away, those wise rhymesters whose discreet muse,
-The verses aligned to the cord,
-Without passion, without life, in their correct form,
+Away, those wise rhymesters whose discreet muse,  
+The verses aligned to the cord,  
+Without passion, without life, in their correct form,  
 Would once have ravished Boileau.
 
-Have no fear that, carried away, they should leap the barrier,
-They are prudent horsemen,
-Their Pegasus is wheezy, it paws in the rut,
+Have no fear that, carried away, they should leap the barrier,  
+They are prudent horsemen,  
+Their Pegasus is wheezy, it paws in the rut,  
 But does not take the bit in its teeth.
 
-Speak to me of the lost children of Bohemia!
-In this century of miscreants,
-These pursuers of the Beautiful, these seekers of the problem
+Speak to me of the lost children of Bohemia!  
+In this century of miscreants,  
+These pursuers of the Beautiful, these seekers of the problem  
 Are the only true believers.
 
-It is not they whom one sees stop up their ears
-Like the prudent Ulysseses;
-When the forbidden fruit hangs in vermilion clusters,
+It is not they whom one sees stop up their ears  
+Like the prudent Ulysseses;  
+When the forbidden fruit hangs in vermilion clusters,  
 They bite into it heartily.
 
-They intoxicate themselves with the songs of the perfidious sirens;
-These adventurous passengers
-Fly heedless toward those charming queens
+They intoxicate themselves with the songs of the perfidious sirens;  
+These adventurous passengers  
+Fly heedless toward those charming queens  
 To drink death in their kisses.
 
-Possessors of châteaux in all the Spains,
-Rich with the maddest dreams,
-They have, in every country, villas, country houses,
+Possessors of châteaux in all the Spains,  
+Rich with the maddest dreams,  
+They have, in every country, villas, country houses,  
 Ruins in every Peru.
 
-O my fine lovers of mad poesies,
-Flout the school of good sense;
-Court boldly the blond fantasies,
+O my fine lovers of mad poesies,  
+Flout the school of good sense;  
+Court boldly the blond fantasies,  
 Intoxicate them with your incense!
 
-To you the air and space and the lyric impulses!
-No yoke upon your untamed brows!
-You bridled classicists, draw out tragic verses,
+To you the air and space and the lyric impulses!  
+No yoke upon your untamed brows!  
+You bridled classicists, draw out tragic verses,  
 Cloistered in the three unities!
 
-Stay, foundered horses, at the bottom of your stables,
-Ears low, eyes downcast,
-While there shall bound, making the sands fly,
+Stay, foundered horses, at the bottom of your stables,  
+Ears low, eyes downcast,  
+While there shall bound, making the sands fly,  
 The noble coursers with manes all flowing.
 
 ##### 8
@@ -833,18 +833,18 @@ In the presence of the Geneva youth, so studious and so puritan, my father was m
 
 ##### CARPE DIEM
 
-Springtime of life, O beautiful youth
-Whom hope carries off to the blue horizons,
-The present pours out to you in long streams the intoxication
+Springtime of life, O beautiful youth  
+Whom hope carries off to the blue horizons,  
+The present pours out to you in long streams the intoxication  
 In the bosom of pleasures, to the noise of songs.
 
-The swarm of loves, an enchanting troop,
-Light butterflies, chattering finches,
-Near your twenty years flutters without cease,
+The swarm of loves, an enchanting troop,  
+Light butterflies, chattering finches,  
+Near your twenty years flutters without cease,  
 Like the zephyr about the bushes.
 
-See, jealous time, with a hasty wing,
-Comes running, do not wait! The hour is fugitive,
+See, jealous time, with a hasty wing,  
+Comes running, do not wait! The hour is fugitive,  
 And tomorrow, alas! may vanish.
 
 Go, gather the days, flowers scarcely opened;
@@ -855,18 +855,18 @@ Later, I saw, among my comrades in study, young artists and young poets whose br
 
 ##### THE LOVE THAT KILLS
 
-When, daughter of the Morning, the rosy-fingered Dawn
-Appeared, fair children, lyre in hand, the brow pure,
-Spread their flight toward the limpid azure.
+When, daughter of the Morning, the rosy-fingered Dawn  
+Appeared, fair children, lyre in hand, the brow pure,  
+Spread their flight toward the limpid azure.  
 They had the freshness of flowers scarcely opened.
 
-And their song rose, joyous and grandiose,
-To the splendid lights, far from the obscure pit
-Where the human cattle drag their impure mourning;
+And their song rose, joyous and grandiose,  
+To the splendid lights, far from the obscure pit  
+Where the human cattle drag their impure mourning;  
 Higher! ever higher, without one ever resting!
 
-The poets soared and rose without effort...
-But beside them behold blond betrothed maidens
+The poets soared and rose without effort...  
+But beside them behold blond betrothed maidens  
 Tenderly entwined with their amorous arms.
 
 At once was broken their magnificent soaring.
@@ -877,18 +877,18 @@ The winged poets descended toward death. (1)
 
 ##### THE SIRENS
 
-Powerful Voluptuousness, sovereign of mortals,
-Dazzle no more my eyes with a splendid mirage!
-It is thy fatal call, thy poisoned breath,
+Powerful Voluptuousness, sovereign of mortals,  
+Dazzle no more my eyes with a splendid mirage!  
+It is thy fatal call, thy poisoned breath,  
 That drives our skiff to the inhuman rock.
 
-Cradled on the blue waves to the charming murmur,
-When the golden Illusion sings with its serene voice,
-Without effort we sail in the serene splendor
+Cradled on the blue waves to the charming murmur,  
+When the golden Illusion sings with its serene voice,  
+Without effort we sail in the serene splendor  
 Toward the troubling harmonies of a slumbering pleasure.
 
-Friend, dread the eternal languor of those voices,
-Fragile thresholds, the wall of its burning chains;
+Friend, dread the eternal languor of those voices,  
+Fragile thresholds, the wall of its burning chains;  
 Flee the fields of Circe, with their thickets of Hyenas!
 
 Flee!... But the love of reason remains victor.

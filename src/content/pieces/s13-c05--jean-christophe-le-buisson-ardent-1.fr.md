@@ -401,9 +401,9 @@ L'autre connaissance d'Olivier était d'une espèce plus originale. C'était un 
 
 --- Vous êtes Bourguignon ? demanda Olivier.
 
---- « *Bourguignon salé,*
-*L'épée au côté,*
-*La barbe au menton,*
+--- « *Bourguignon salé,*  
+*L'épée au côté,*  
+*La barbe au menton,*  
 *Saute Bourguignon.* »
 
 répondit, en riant, le facteur. Je suis du côté d'Avallon. J'ai des papiers de famille qui datent de 1200 et quelque...

@@ -492,19 +492,19 @@ La Commission de l'Armée reprit ses travaux le 24 avril, sous la présidence de
 
 INFANTERIE
 
-Effectifs minima Effectifs à l'incorporation
-Compagnie d'infanterie de couverture... 200 220
-Compagnie d'infanterie de l'intérieur... 140 154
+Effectifs minima Effectifs à l'incorporation  
+Compagnie d'infanterie de couverture... 200 220  
+Compagnie d'infanterie de l'intérieur... 140 154  
 CAVALERIE
 
 Régiment de cavalerie en France et chasseurs d'Afrique (couverture et intérieur). 740 810
 ARTILLERIE
 
-Batterie montée de couverture... 140 154
-Batterie montée de l'intérieur...
-Batterie à cheval (couverture et intérieur). 176 192
-Batterie de montagne... 140 154
-Batterie à pied de couverture... 160 176
+Batterie montée de couverture... 140 154  
+Batterie montée de l'intérieur...  
+Batterie à cheval (couverture et intérieur). 176 192  
+Batterie de montagne... 140 154  
+Batterie à pied de couverture... 160 176  
 Batterie à pied de l'intérieur...
 
 (1) « D'une manière générale, ils semblent avoir été parfaitement étudiés: ils sont ceux que réclamerait toute sage réforme, soucieuse à la fois d'échapper à tout reproche de mégalomanie, d'assurer à l'armée de bonnes conditions d'instruction et de ramener à des proportions raisonnables le nombre des réservistes dans les unités mobilisées. » (Les armements allemands et la réponse française, par un officier, dans le Parlement et l'Opinion du 15 avril; — de même, le commandant Thomasson dans Journal des Débats, etc.)

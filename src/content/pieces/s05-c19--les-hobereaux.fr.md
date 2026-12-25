@@ -1544,9 +1544,9 @@ nous sommes tous citoyens.
 — Comme en 93, ajouta l'ecclésiastique. Plus de
 classes, plus de Messieurs!
 
-— Je parie qu'il ne sait rien? cria Dagoury.
-— Ah ça! vous m'embêtez avec vos farces!
-: — La Ré-é-publique est proclamée! bafouilla du
+— Je parie qu'il ne sait rien? cria Dagoury.  
+— Ah ça! vous m'embêtez avec vos farces!  
+: — La Ré-é-publique est proclamée! bafouilla du  
 Landier.
 
 De sa place, chacun, en mangeant, jeta des lambeaux de nouvelles: L'empire renversé, la chambre

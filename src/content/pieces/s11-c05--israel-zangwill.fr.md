@@ -1590,11 +1590,11 @@ Pourrissant au soleil roumain, bauges en Territoire russe, Conduisant au Parc, a
 Tremblant devant les brutes, blessés de mille pointes,
 Habillés de pourpre, de lin, choyés à la cour des Rois;
 
-Fidèles amis de nos ennemis, esclaves d'une dédaigneuse clique,
-En Europe les seuls chrétiens qui présentent l'autre joue...
-Pour nos pays risquant nos vies, fiers des drapeaux de nos patries,
-En paiement mis à la porte, nos haillons sanglants sur les bras.
-O Tantale-Protée des Peuples, la sécurité vient du dedans!
+Fidèles amis de nos ennemis, esclaves d'une dédaigneuse clique,  
+En Europe les seuls chrétiens qui présentent l'autre joue...  
+Pour nos pays risquant nos vies, fiers des drapeaux de nos patries,  
+En paiement mis à la porte, nos haillons sanglants sur les bras.  
+O Tantale-Protée des Peuples, la sécurité vient du dedans!  
 Lion de Juda, où es-tu? Une peau d'âne sur le dos! (2)
 
 Et puis au fur et à mesure que les événements se déroulaient, que les expulsions et les massacres se préci-

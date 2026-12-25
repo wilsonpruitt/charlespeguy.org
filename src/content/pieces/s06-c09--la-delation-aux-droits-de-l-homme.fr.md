@@ -1396,26 +1396,26 @@ BOUGLÉ, professeur à l’Université de Toulouse; BONNET, CHARMONT, MESLIN, MI
 
 Adhésions parisiennes :
 
-MARIA VÉRONE, 7, rue Germain-Pilon (section des Grandes-Carrières, 18ᵉ);
-ALBERT LAMOTTE (n° 32.012), 7, avenue Victoria;
-LOUIS WOUTERS (n° 15.521);
-VICTOR CHARBONNEL (n° 14.826), 69, boulevard Saint-Michel ;
-ADRIEN VEIL (n° 13.862);
+MARIA VÉRONE, 7, rue Germain-Pilon (section des Grandes-Carrières, 18ᵉ);  
+ALBERT LAMOTTE (n° 32.012), 7, avenue Victoria;  
+LOUIS WOUTERS (n° 15.521);  
+VICTOR CHARBONNEL (n° 14.826), 69, boulevard Saint-Michel ;  
+ADRIEN VEIL (n° 13.862);  
 [H. SELIGÜNEZ], 9, rue Chaptal.
 
 Adhésions envoyées directement à Toulouse :
 
-PAUL LAPIE, professeur, Université de Bordeaux;
-GEORGES WEILL, professeur, lycée Louis-le-Grand;
-ANDRÉ CRESSON, professeur, Lyon;
-HENRI JAGOT, directeur du *Progrès du Nord*, Lille;
-GUSTAVE TÉRY;
-DANIEL BRUN, Neuilly;
-A. DESPOIS, Nancy;
-PAUL MARION, ancien président, section des Grandes-Carrières;
-GEORGES BARBEY, ancien secrétaire, section du Quartier-Latin;
-M., madame et mademoiselle MARCOU, boulevard de Port-Royal, Paris;
-F. ROBILLARD, Toulon;
+PAUL LAPIE, professeur, Université de Bordeaux;  
+GEORGES WEILL, professeur, lycée Louis-le-Grand;  
+ANDRÉ CRESSON, professeur, Lyon;  
+HENRI JAGOT, directeur du *Progrès du Nord*, Lille;  
+GUSTAVE TÉRY;  
+DANIEL BRUN, Neuilly;  
+A. DESPOIS, Nancy;  
+PAUL MARION, ancien président, section des Grandes-Carrières;  
+GEORGES BARBEY, ancien secrétaire, section du Quartier-Latin;  
+M., madame et mademoiselle MARCOU, boulevard de Port-Royal, Paris;  
+F. ROBILLARD, Toulon;  
 GOBLOT (pour la section de Caen).
 
 [p. 96] Le Havre, le 2 janvier 1905
@@ -1654,9 +1654,9 @@ DICK MAY
 
 Ont signé la déclaration :
 
-GRESSE, président de la section de Vercheny (Drôme);
-PAUL BRUN, conseiller municipal à Vercheny (Drôme);
-JULES POULET, président de la section de Pontaix-Barsac (Drôme);
+GRESSE, président de la section de Vercheny (Drôme);  
+PAUL BRUN, conseiller municipal à Vercheny (Drôme);  
+JULES POULET, président de la section de Pontaix-Barsac (Drôme);  
 PAUL RANDIN, ancien président de la section de Pontaix-Barsac (Drôme).
 
 La présente déclaration pourrait être envoyée avec succès à
@@ -1733,16 +1733,16 @@ de Toulouse.
 
 *P.-S.* — Ci-joint les noms exacts des signataires, au cas où les signatures ne seraient pas suffisamment lisibles :
 
-MM. RABAUD, Président du Consistoire;
-HENRI BOIS, Professeur à la Faculté de théologie;
-L. [p. 108] MAURY, Professeur à la Faculté de théologie;
-HUQUES, pharmacien;
-GUILLAU, imprimeur;
-JULES BERT, publiciste;
-PÉFOURQUE, propriétaire;
-ROUSSEAU, conseiller municipal de Reyniès;
-J. OLLIVIER, agréé près le tribunal de commerce;
-PIERRE BOUDET, étudiant en droit;
+MM. RABAUD, Président du Consistoire;  
+HENRI BOIS, Professeur à la Faculté de théologie;  
+L. [p. 108] MAURY, Professeur à la Faculté de théologie;  
+HUQUES, pharmacien;  
+GUILLAU, imprimeur;  
+JULES BERT, publiciste;  
+PÉFOURQUE, propriétaire;  
+ROUSSEAU, conseiller municipal de Reyniès;  
+J. OLLIVIER, agréé près le tribunal de commerce;  
+PIERRE BOUDET, étudiant en droit;  
 JUSTROBE.
 
 

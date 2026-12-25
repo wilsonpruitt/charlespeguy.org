@@ -1148,36 +1148,36 @@ En outre le département de l'Yonne a, pour la valeur
 du renseignement, l'avantage d'être à peu près un
 département moyen du centre.]
 
-Dans le même courrier Fradet nous envoyait cette
-chanson, vendue aussi par les socialistes au bénéfice de
-leur propagande:
-LA VESTE à FILLOT
-Air du Bal à l'Hôtel de Ville
-I
-Nous avons un chic candidat,
-C't ami Fillot y s'pose,
-Y'en a pas deux comme celui-là
-Car y n'vaut pas grand'chose,
-Y vend des bonnets d'coton,
+Dans le même courrier Fradet nous envoyait cette  
+chanson, vendue aussi par les socialistes au bénéfice de  
+leur propagande:  
+LA VESTE à FILLOT  
+Air du Bal à l'Hôtel de Ville  
+I  
+Nous avons un chic candidat,  
+C't ami Fillot y s'pose,  
+Y'en a pas deux comme celui-là  
+Car y n'vaut pas grand'chose,  
+Y vend des bonnets d'coton,  
 P'vêt' bien des pantalons,
 
-Il n'en a jamais d'reste;
-Mais comme député
-C'est un vrai curé,
+Il n'en a jamais d'reste;  
+Mais comme député  
+C'est un vrai curé,  
 On lui taillera une veste. /bis)
 
-[p. 33] Paraît qu'il parle épatamment,
-Il sait bien faire l'article.
-Lorsqu'on entend son boniment
-C'est parole d'Évangile.
-Y's' dit républicain
-Et c'est un calotin,
-Pour nous c'est un fumiste,
-C'est un clérical
-Qui fait carnaval,
+[p. 33] Paraît qu'il parle épatamment,  
+Il sait bien faire l'article.  
+Lorsqu'on entend son boniment  
+C'est parole d'Évangile.  
+Y's' dit républicain  
+Et c'est un calotin,  
+Pour nous c'est un fumiste,  
+C'est un clérical  
+Qui fait carnaval,  
 Un fameux nationaliste! (bis)
 
-III
+III  
 Y'
 
 en a qui vont voter pour lui,
@@ -1199,41 +1199,41 @@ On va les marier
 Avec les curés,
 Pour faire l'armée du Pape. /bis/
 
-[p. 34] Vous connaissez la Défense Sociale,
-Ce journal qu'on appelle infect,
-C'est par cette feuille cléricale
-Que Fillot dit qu'y s'respecte,
-Ben mon vieux Fillot!
-Va vendre tes maillots,
-T'aurais gagné de rester tranquille
-Et les électeurs
-Te disent tous en chœur,
-T'arriveras pas, n'te fais pas de bile. /bis)
-VI
-Lucien Cornet, c'est celui-là,
-Qui aura not' confiance.
-Dimanche prochain, c'est ce jour-là
-Qu'on don'ra la préférence
-A notre député
-Qu'il faut conserver, y
-Pour notre République,
-Et Fillot le candidat,
-Pour lui c'est basta
+[p. 34] Vous connaissez la Défense Sociale,  
+Ce journal qu'on appelle infect,  
+C'est par cette feuille cléricale  
+Que Fillot dit qu'y s'respecte,  
+Ben mon vieux Fillot!  
+Va vendre tes maillots,  
+T'aurais gagné de rester tranquille  
+Et les électeurs  
+Te disent tous en chœur,  
+T'arriveras pas, n'te fais pas de bile. /bis)  
+VI  
+Lucien Cornet, c'est celui-là,  
+Qui aura not' confiance.  
+Dimanche prochain, c'est ce jour-là  
+Qu'on don'ra la préférence  
+A notre député  
+Qu'il faut conserver, y  
+Pour notre République,  
+Et Fillot le candidat,  
+Pour lui c'est basta  
 Il fait partie de la clique. /bis]
 
 VII
 
-Électeurs, c'est dimanche prochain,
-Qu'il faut donner tous vos suffrages,
-A Cornet, c'vieux républicain Et surtout pas de ballottage,
-Que chaque billet
-Soit « Lucien Cornet
-», Faut qu'Fillot reste à sa mercerie,!
-C'est pourquoi Hurpeau
-Et tous les corbeaux,
+Électeurs, c'est dimanche prochain,  
+Qu'il faut donner tous vos suffrages,  
+A Cornet, c'vieux républicain Et surtout pas de ballottage,  
+Que chaque billet  
+Soit « Lucien Cornet  
+», Faut qu'Fillot reste à sa mercerie,!  
+C'est pourquoi Hurpeau  
+Et tous les corbeaux,  
 Lui tiendront sa queue de pie. (bis)
 
-[p. 35] Nous avons reçu la lettre suivante. Elle n'est pas de
+[p. 35] Nous avons reçu la lettre suivante. Elle n'est pas de  
 Lagardelle.
 
 LE Mouvement Socialiste Paris, le 30 avril 1902

@@ -1438,45 +1438,45 @@ C'était en Italie, en un couvent, le soir,
 
 Le soleil se couchait.. Au bord de la terrasse,
 
-Un moine solitaire était venu s'asseoir,
+Un moine solitaire était venu s'asseoir,  
 Loin du bruit, et pensif, son regard dans l'espace
 
-[p. 58] Se perdait. Les regrets amers et les douleurs
-Se lisaient sur son front tout chargé de pensées.
-Lui, contemplant du jour les dernières lueurs,
-En silence il rêvait... Ses mains étaient posées,
-L'une sur le vieux mur, l'autre sur ses genoux,
-Tenant, demi fermé, son livre de prière.
-Le soleil éclairait d'une vive lumière
-Son front à la fois grave et doux.
-Jeunesse, pensait-il, jeunesse, tu t'envoles,:
-Laissant après toi le chagrin,
-Et mes jours, consumés en pratiques frivoles,
-Déjà s'approchent de leur fin.;
-Seigneur, que direz-vous au jugement suprême,
-Lorsque vous me verrez tout tremblant devant vous,:
-Quand vos anges, poussant le moine effaré, blème,:
-Le jetteront à vos genoux!
-Et pourtant j'aurais pu travailler comme un autre,
-Faire pousser le blé dans les sillons des champs,
-Au lieu de réciter la vaine patenôtre,;
-Protéger l'orphelin, combattre les méchants.:
-J'aurais mêlé mon sang au vôtre, nobles frères,
-Morts pour la liberté.
-Qu'ai-je fait, qu'ai-je fait, Italie, ma mère,
-Pour t'arracher à la captivité?
-Rien, rien! Je t'ai laissée esclave.
-Seigneur, si j'avais eu la véritable foi,
-J'aurais pu vous servir en mourant comme un brave;
-J'aurais pu... j'aurais pu... Seigneur, pardonnez-moi!
-Le jour baissait, le ciel était profond, immense;.
-Un artiste passait alors sur le chemin,
-? Il vit le moine assis qui pleurait en silence,
-Et lui tendit la main.
-Comprenant ses regrets, ses amères pensées,
-: Il en garda le souvenir;
-De ses pinceaux émus il les a retracées,:
-Moins pour nous que pour l'avenir.
+[p. 58] Se perdait. Les regrets amers et les douleurs  
+Se lisaient sur son front tout chargé de pensées.  
+Lui, contemplant du jour les dernières lueurs,  
+En silence il rêvait... Ses mains étaient posées,  
+L'une sur le vieux mur, l'autre sur ses genoux,  
+Tenant, demi fermé, son livre de prière.  
+Le soleil éclairait d'une vive lumière  
+Son front à la fois grave et doux.  
+Jeunesse, pensait-il, jeunesse, tu t'envoles,:  
+Laissant après toi le chagrin,  
+Et mes jours, consumés en pratiques frivoles,  
+Déjà s'approchent de leur fin.;  
+Seigneur, que direz-vous au jugement suprême,  
+Lorsque vous me verrez tout tremblant devant vous,:  
+Quand vos anges, poussant le moine effaré, blème,:  
+Le jetteront à vos genoux!  
+Et pourtant j'aurais pu travailler comme un autre,  
+Faire pousser le blé dans les sillons des champs,  
+Au lieu de réciter la vaine patenôtre,;  
+Protéger l'orphelin, combattre les méchants.:  
+J'aurais mêlé mon sang au vôtre, nobles frères,  
+Morts pour la liberté.  
+Qu'ai-je fait, qu'ai-je fait, Italie, ma mère,  
+Pour t'arracher à la captivité?  
+Rien, rien! Je t'ai laissée esclave.  
+Seigneur, si j'avais eu la véritable foi,  
+J'aurais pu vous servir en mourant comme un brave;  
+J'aurais pu... j'aurais pu... Seigneur, pardonnez-moi!  
+Le jour baissait, le ciel était profond, immense;.  
+Un artiste passait alors sur le chemin,  
+? Il vit le moine assis qui pleurait en silence,  
+Et lui tendit la main.  
+Comprenant ses regrets, ses amères pensées,  
+: Il en garda le souvenir;  
+De ses pinceaux émus il les a retracées,:  
+Moins pour nous que pour l'avenir.  
 (Genève, août 1860).
 
 Le M. [p. 59] Morizot m'avait inspiré le goût des mathéma- » tiques. La géométrie et l'algèbre me plaisaient à peu
@@ -1612,13 +1612,13 @@ Pourvu que, près de là, ces conquérants fameux,
 DENT Défilant un par un, courbent leur infamie CELA
 ; Sous le sapin d'un joug à bœufs.
 
-[p. 63] Un vieux pâtre tient l'aigle et flétrie et sanglante,
-L'enfonce impatient dans le flanc des vaincus,
-Pour hâter sous le joug la démarche trop lente
-Des enfants de Brutus.
-; Qu'ils passent ces vainqueurs de la terre et de l'onde
-Qui se réjouissaient au râle des humains
-Écrasés autour d'eux; passez, maîtres du monde,
+[p. 63] Un vieux pâtre tient l'aigle et flétrie et sanglante,  
+L'enfonce impatient dans le flanc des vaincus,  
+Pour hâter sous le joug la démarche trop lente  
+Des enfants de Brutus.  
+; Qu'ils passent ces vainqueurs de la terre et de l'onde  
+Qui se réjouissaient au râle des humains  
+Écrasés autour d'eux; passez, maîtres du monde,  
 Passez, troupeaux romains! ; (1)
 
 J. Nicole Mai 1860.
@@ -1881,14 +1881,14 @@ Ils y mordent à belles dents.
 Ils s'enivrent aux chants des perfides sirènes:
 Ces aventureux passagers Volent insoucieux vers ces charmantes reines
 
-Boire la mort dans leurs baisers.
-Possesseurs de châteaux dans toutes les Espagnes,
-Riches des rêves les plus fous,
-Ils ont, en tout pays, des villas, des campagnes,:
-Des mines dans tous. les Pérous.
-O mes beaux amoureux des folles poésies,
-Narguez l'école du bon sens!:
-Courtisez hardiment les blondes fantaisies,
+Boire la mort dans leurs baisers.  
+Possesseurs de châteaux dans toutes les Espagnes,  
+Riches des rêves les plus fous,  
+Ils ont, en tout pays, des villas, des campagnes,:  
+Des mines dans tous. les Pérous.  
+O mes beaux amoureux des folles poésies,  
+Narguez l'école du bon sens!:  
+Courtisez hardiment les blondes fantaisies,  
 Enivrez-les de votre encens!
 
 vies parallèles d'un soldat et d'un écolier

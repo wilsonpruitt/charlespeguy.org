@@ -146,9 +146,9 @@ He leafed through a few pages, hesitant to choose, fearing to miss the delicious
 
 He considered the titles at the top of the pages: *Spleen and Ideal; Parisian Scenes; Wine; Revolt; Death*; he hesitated, kept leafing; finally, reaching the last page, he read:
 
-O Death, old captain, the time has come! Let us weigh anchor!
-This land wearies us, O Death! Let us set sail!
-If sky and sea are black as ink,
+O Death, old captain, the time has come! Let us weigh anchor!  
+This land wearies us, O Death! Let us set sail!  
+If sky and sea are black as ink,  
 Our hearts, which you well know, are filled with rays of light!
 
 Guinou remained motionless for a few moments, transfixed: he had understood a new language.
@@ -251,9 +251,9 @@ Guinou did not reply, but he bowed his head and, suddenly feeling the imminent u
 
 It was four o'clock. For two more hours he remained stretched out, trying to enjoy the fleeting moments, the air, his book, the light. He often repeated the stanza of Baudelaire that chance had revealed to him on the first day of his retreat:
 
-O Death, old captain, the time has come! Let us weigh anchor!
-This land wearies us, O Death! Let us set sail!
-If sky and sea are black as ink,
+O Death, old captain, the time has come! Let us weigh anchor!  
+This land wearies us, O Death! Let us set sail!  
+If sky and sea are black as ink,  
 Our hearts, which you well know, are filled with rays of light!
 
 He put down, he took up his book again, and sometimes managed to salvage some scrap of his threatened happiness: then he was seized again by dread.
@@ -270,25 +270,25 @@ He took a tram, got off at the faubourg, and again did not know where he would g
 
 The room they gave him was hideous with its dirty wallpaper. It exhaled an odor of filth, of women, and of stuffiness. Julien Guinou opened the window that looked onto a courtyard and breathed air scarcely less foul. He sat down, sad as a defeated man. Until now he had been more stunned than desperate: at last despair took him. He threw himself on the bed, constantly open for sordid loves, and was assailed by all the memories of this life to which his destiny cast him back: shouts, roughness, thick stupidity, disorder and negligence, doubtful lights, infamous odors. A few rhythms of Baudelaire came to him suddenly, crossing, wounding his mind with their mocking and lyrical cadences:
 
-Gleaming furniture,
-Polished by the years,
-Would adorn our chamber;
-The rarest flowers
-Mingling their scents
-With the vague fragrances of amber,
-The rich ceilings,
-The deep mirrors,
-The oriental splendor,
-All would speak there
-To the soul in secret
+Gleaming furniture,  
+Polished by the years,  
+Would adorn our chamber;  
+The rarest flowers  
+Mingling their scents  
+With the vague fragrances of amber,  
+The rich ceilings,  
+The deep mirrors,  
+The oriental splendor,  
+All would speak there  
+To the soul in secret  
 Its sweet native tongue.
 
 "My life, my whole life," Guinou asked himself; "is it really like this, forever sordid, forever lost?" He repeated those words, my life, clenching his hands as if to hold onto some precious possession of which he was being robbed. The light rhythm assailed him again:
 
-All would speak there
-To the soul in secret
-Its sweet native tongue.
-There, all is but order and beauty,
+All would speak there  
+To the soul in secret  
+Its sweet native tongue.  
+There, all is but order and beauty,  
 Luxury, calm, and delight.
 
 Powerless and furious like an animal caught in a trap, Julien let the night fall.

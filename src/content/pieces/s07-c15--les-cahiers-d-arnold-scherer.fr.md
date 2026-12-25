@@ -756,10 +756,10 @@ la liste libérale passeront à une grande majorité —. à
 
 Ce matin, avant déjeûner, j'ai continué la Prusse:
 
-(Affaire Danoise) — Canon tout le jour, plus ou moins.
-Lundi. 26 sept. Dépôt des armes à feu à la Mairie.
-Travaillé au journal, où j'ai trouvé une réponse du
-Bulletin Religieux à mon article de l'autre jour
+(Affaire Danoise) — Canon tout le jour, plus ou moins.  
+Lundi. 26 sept. Dépôt des armes à feu à la Mairie.  
+Travaillé au journal, où j'ai trouvé une réponse du  
+Bulletin Religieux à mon article de l'autre jour  
 Travaillé avec M. Bersot. Été à la poste — à l'Inter-
 
 Le résultat des élections municipales est très bon —

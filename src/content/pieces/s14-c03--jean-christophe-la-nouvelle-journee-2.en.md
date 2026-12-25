@@ -337,9 +337,9 @@ From this period date his most harrowing works, and also his most joyful: a scen
 
 --- a series of tragic *lieder* set to verses from popular Spanish *cantares*, among them a somber song, both amorous and funereal, like a black flame:
 
-*Quisiera ser el sepulcro*
-*Donde á ti te han de enterrar,*
-*Para tenerte en mis brazos*
+*Quisiera ser el sepulcro*  
+*Donde á ti te han de enterrar,*  
+*Para tenerte en mis brazos*  
 *Por toda la eternidad.*
 
 (« *I would be the sepulcher where they must lay you to rest, so as to hold you in my arms for all eternity.* »)

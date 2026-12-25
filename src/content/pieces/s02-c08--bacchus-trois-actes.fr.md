@@ -56,19 +56,19 @@ nous.
 PERSÉE
 Tu as touché le but, comme un habile archer.
 
-[p. 7] Tu commis un meurtre?
-PERSÉE
-A Larissa, oui, je commis un meurtre.
+[p. 7] Tu commis un meurtre?  
+PERSÉE  
+A Larissa, oui, je commis un meurtre.  
 PENTHÉE
 
-Quelle fut ta victime?
-PERSÉE
-Un vieillard qui m'avait opprimé jadis.
-PENTHÉE
-N'y avait-il pas dans le pays un roi qui pût te
-faire rendre justice?
-PERSÉE
-Celui que je tuai lui-même était roi; il avait retenu
+Quelle fut ta victime?  
+PERSÉE  
+Un vieillard qui m'avait opprimé jadis.  
+PENTHÉE  
+N'y avait-il pas dans le pays un roi qui pût te  
+faire rendre justice?  
+PERSÉE  
+Celui que je tuai lui-même était roi; il avait retenu  
 ma mère captive et tenté de me faire périr.
 
 PENTHÉE
@@ -81,9 +81,9 @@ et la paix. Faut-il préférer au salut d'un peuple le
 bonheur d'un seul? Et la victime d'une de ces nécessités politiques ne doit-elle pas s'incliner et se
 sacrifier?
 
-[p. 8] Mieux vaut sacrifier le coupable que la victime.
-Le roi que tu frappas était-il ton parent?
-PERSÉE
+[p. 8] Mieux vaut sacrifier le coupable que la victime.  
+Le roi que tu frappas était-il ton parent?  
+PERSÉE  
 Il fut le père de ma mère.
 
 Tu osas verser ton propre sang! Lure
@@ -344,14 +344,14 @@ tout sexe.
 
 PENTHÉE
 
-[p. 20] Où rejoignis-tu cette cohue? MAMA -
-Sur la route, au sortir de la porte Elektra.
-PENTHÉE PATTES
-Où Bacchus vous mena-t-il?
-GLAUCOS
-Sur la Montagne.
-PENTHÉE
-Sur le Cithéron?
+[p. 20] Où rejoignis-tu cette cohue? MAMA -  
+Sur la route, au sortir de la porte Elektra.  
+PENTHÉE PATTES  
+Où Bacchus vous mena-t-il?  
+GLAUCOS  
+Sur la Montagne.  
+PENTHÉE  
+Sur le Cithéron?  
 Sur le Cithéron. 1 CCR
 
 Quel enseignement donna-t-il?
@@ -486,9 +486,9 @@ PENTHÉE
 Que fites-vous après tous ces discours?
 GLAUCOS
 
-Les disciples de Bacchus passèrent la nuit sur la
-Montagne.
-PENTHÉE
+Les disciples de Bacchus passèrent la nuit sur la  
+Montagne.  
+PENTHÉE  
 Ils ne célébrèrent pas les Bacchanales ce soir-là? GLAUCOS
 
 Non, car le vin manquait.: me
@@ -895,10 +895,10 @@ C'est clair!
 
 DAMIS
 
-[p. 44] Et cette dualité se transforme ainsi en Trinité.
-Par quel moyen?
-DAMIS
-Ne connais-tu pas Bacchus Triphyès ou Trigonos?
+[p. 44] Et cette dualité se transforme ainsi en Trinité.  
+Par quel moyen?  
+DAMIS  
+Ne connais-tu pas Bacchus Triphyès ou Trigonos?  
 DEAR
 
 Je l'ignorais absolument.
@@ -1713,10 +1713,10 @@ Entrent une dizaine de pélerins, hommes et femmes; chacun remet
 une offrande à un prêtre placé près de l'entrée et va se prosterner
 devant Bacchus, puis sort par la porte de gauche.
 
-Pendant ce défilé, chant religieux
-Protège-nous!
-Bacchus aux deux mères! Protège-nous!
-Bacchus aux deux formes! Protège-nous!
+Pendant ce défilé, chant religieux  
+Protège-nous!  
+Bacchus aux deux mères! Protège-nous!  
+Bacchus aux deux formes! Protège-nous!  
 Protège-nous!
 
 [p. 78] Bacchus, roi de Nysos!
@@ -1741,12 +1741,12 @@ Protège-nous!
 
 Protège-nous!
 
-Protège-nous!
+Protège-nous!  
 Protège-nous!
 
-Protège-nous!
-Protège-nous!
-Protège-nous!
+Protège-nous!  
+Protège-nous!  
+Protège-nous!  
 Germe sacré des dieux!
 
 Protège-nous!
@@ -2141,11 +2141,11 @@ doucement vers les coussins où elle tombe assise, Puis il revient vers Bacchus.
 
 PERSÉE
 
-Bacchus, ton grand prêtre porte fort mal le vin.
-Quelle est cette plaisanterie?
-PERSÉE
-Damis est réellement sous une table.
-L'imbécile!
+Bacchus, ton grand prêtre porte fort mal le vin.  
+Quelle est cette plaisanterie?  
+PERSÉE  
+Damis est réellement sous une table.  
+L'imbécile!  
 PERSÉE
 
 De plus il m'a appris bien des choses que je ne
@@ -2293,10 +2293,10 @@ J'ai VU une flamme sortir de l'épée.
 
 CYNÈS
 
-Que signifient ces lettres?
-DIOTIMOS
-Persée! Persée! Aie pitié de nous!
-DAMIS, depuis un moment debout au seuil de la porte
+Que signifient ces lettres?  
+DIOTIMOS  
+Persée! Persée! Aie pitié de nous!  
+DAMIS, depuis un moment debout au seuil de la porte  
 A mes yeux, Thébains, Persée vient de disparaître;
 
 ils'élève vers l'Olympe dans un nuage de pourpre,
@@ -2336,18 +2336,18 @@ Gloire à la tradition! Gloire au respect! Gloire
 Persée et Bacchus, tout cela, ce sont des mythes
 solaires, n'est-ce pas? — —
 
-ne par Louis Ango,
-Claude Briand,
-Alexandre Collet,
-Émile Daviot,
-Jules Desportes,
-Gustave Lucas,
-Georges Moine,
-Charles Moge,
-César Petit,
-Ernest Payen,
-A Jacques Rétif,
-Camille Richard,
+ne par Louis Ango,  
+Claude Briand,  
+Alexandre Collet,  
+Émile Daviot,  
+Jules Desportes,  
+Gustave Lucas,  
+Georges Moine,  
+Charles Moge,  
+César Petit,  
+Ernest Payen,  
+A Jacques Rétif,  
+Camille Richard,  
 Es. Charles Robert,
 
 Nous prions ceux de nos abonnés qui nous envoient

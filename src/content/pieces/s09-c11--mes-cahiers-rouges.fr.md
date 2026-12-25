@@ -1239,10 +1239,10 @@ Et, fixant le cadavre:
 
 — Qui est-ce? Un mouchard? demanda Gois.
 
-— C'est Jecker,
-— Jecker!.. Où l'avez-vous été prendre?
-— A la Roquette.
-Gois sembla réfléchir.
+— C'est Jecker,  
+— Jecker!.. Où l'avez-vous été prendre?  
+— A la Roquette.  
+Gois sembla réfléchir.  
 — Ah! à la Roquette.…..
 
 un peu de vérité sur la mort des otages

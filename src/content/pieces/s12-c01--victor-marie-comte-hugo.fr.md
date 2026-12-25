@@ -1113,7 +1113,7 @@ Faut-il entrer enfin dans le fin du travail, dans le dernier métier, dans le de
 *Le croissant fin et clair parmi ces fleurs de l’ombre*  
 *Brillait à l’occident, et Ruth se demandait,*
 
-Et tout reste en l’air.
+Et tout reste en l’air.  
 Les.
 
 [p. 152] Voici à présent la première des deux, le premier essai, le premier modèle de la même structure, de la même charpente exactement ; *l’autre* avant-dernière, la première avant-dernière :

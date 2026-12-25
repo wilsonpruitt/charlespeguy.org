@@ -755,9 +755,9 @@ Il y a une chrétienté internelle, un internel chrétien qui toujours le même 
 
 [p. 133] Cahiers de la Quinzaine. — Mardi premier août 1911. — 258. — Il est vrai que nos fidélités ne sont plus les blés profonds. Elles sont devenues le chardon bleu des sables. — Maintenant que mon temps déroît comme un flambeau,
 
-Et je pense, écoutant gémir le vent amer,
-Et l'onde aux plus infranchissables;
-L'été rit, et l'on voit sur le bord de la mer
+Et je pense, écoutant gémir le vent amer,  
+Et l'onde aux plus infranchissables;  
+L'été rit, et l'on voit sur le bord de la mer  
 Fleurir le chardon bleu des sables.
 
 259. — Il n'a donc jamais entendu dire, il ignore totalement cette expression: la Sainte Famille; une Sainte Famille. C'est une expression toute faite, une expression habituée, à laquelle on ne fait même plus attention. Si on la décomposait pourtant, si on se remettait à son origine, à son point de formation quel singulier rapprochement de deux mots. Que la famille, que la simple famille, (que le privé par conséquent), ait été à ce point consacrée sacrée, consacrée sainte, soudée sacrée, qu'elle ait été ainsi sacrée sacrée, c'est ce que l'on ne considère pas, c'est ce à quoi l'on ne pense généralement pas assez.
@@ -1505,11 +1505,11 @@ Le pécheur et le saint sont deux parties on peut le dire également intégrante
 
 Celui qui n'est pas chrétien au contraire, celui qui n'est pas compétent en chrétienté, en matière de chrétienté, celui qui est étranger c'est celui au contraire qui n'est point pécheur, littéralement c'est celui qui ne commet aucun péché. Qui ne peut commettre aucun péché. Littéralement celui qui est pécheur, celui qui commet un péché est déjà chrétien, est en cela même chrétien. On pourrait presque dire est un bon chrétien.
 
-Ce non obstant qu'oncqnes rien ne valus.
-Les biens de vous, ma dame ma maistresse.
-Sont trop plus grans que ne suis pécheresse,
-Sans lesquelz biens ame ne peut merir
-N'auoir les cieulx. je n'en suis iungleresse.
+Ce non obstant qu'oncqnes rien ne valus.  
+Les biens de vous, ma dame ma maistresse.  
+Sont trop plus grans que ne suis pécheresse,  
+Sans lesquelz biens ame ne peut merir  
+N'auoir les cieulx. je n'en suis iungleresse.  
 En ceste foy vueil viure mourir.
 
 [p. 272] Le pécheur, ensemble avec le saint, entre dans le système, est du système de chrétienté.

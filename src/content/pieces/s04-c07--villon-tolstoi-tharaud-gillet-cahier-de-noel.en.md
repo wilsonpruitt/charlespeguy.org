@@ -24,47 +24,47 @@ PARIS
 
 BALLADE THAT VILLON MADE AT THE REQUEST OF HIS MOTHER TO PRAY TO OUR LADY
 
-Lady of the heavens, regent of the earth,
-Empress of the infernal marshes,
-Receive me, your humble Christian woman,
-That I may be counted among your elect,
-Notwithstanding that I was never worth anything.
-Your goods, my lady and my mistress,
-Are far greater than I am a sinner,
-Without which goods no soul can merit
-Nor have the heavens; I am no juggler.
+Lady of the heavens, regent of the earth,  
+Empress of the infernal marshes,  
+Receive me, your humble Christian woman,  
+That I may be counted among your elect,  
+Notwithstanding that I was never worth anything.  
+Your goods, my lady and my mistress,  
+Are far greater than I am a sinner,  
+Without which goods no soul can merit  
+Nor have the heavens; I am no juggler.  
 In this faith I wish to live and die.
 
-Tell your Son that I am his;
-May my sins be abolished by him:
-Forgive me as he did the Egyptian woman,
-Or as he did for the clerk Theophilus,
-Who through you was acquitted and absolved,
-Although he had made a promise to the devil.
-Preserve me, that I never do such a thing,
-Virgin who bore, without rupture incurring,
-The sacrament that is celebrated at mass.
+Tell your Son that I am his;  
+May my sins be abolished by him:  
+Forgive me as he did the Egyptian woman,  
+Or as he did for the clerk Theophilus,  
+Who through you was acquitted and absolved,  
+Although he had made a promise to the devil.  
+Preserve me, that I never do such a thing,  
+Virgin who bore, without rupture incurring,  
+The sacrament that is celebrated at mass.  
 In this faith I wish to live and die.
 
-I am a poor old woman,
-Who knows nothing; never did I read a letter;
-At the parish church I see
-Paradise painted, where there are harps and lutes,
-And a hell where the damned are boiled:
-The one frightens me, the other gives me joy and gladness.
-Grant me the joy, high Goddess,
-To whom all sinners must have recourse,
-Filled with faith, without pretense or sloth.
+I am a poor old woman,  
+Who knows nothing; never did I read a letter;  
+At the parish church I see  
+Paradise painted, where there are harps and lutes,  
+And a hell where the damned are boiled:  
+The one frightens me, the other gives me joy and gladness.  
+Grant me the joy, high Goddess,  
+To whom all sinners must have recourse,  
+Filled with faith, without pretense or sloth.  
 In this faith I wish to live and die.
 
 ENVOI
 
-You bore, worthy Virgin, princess,
-Jesus reigning, who has neither end nor cease.
-The Almighty, taking on our weakness,
-Left the heavens and came to succor us,
-Offered to death his most dear youth.
-Our Lord he is, such I confess him,
+You bore, worthy Virgin, princess,  
+Jesus reigning, who has neither end nor cease.  
+The Almighty, taking on our weakness,  
+Left the heavens and came to succor us,  
+Offered to death his most dear youth.  
+Our Lord he is, such I confess him,  
 In this faith I wish to live and die.
 
 ## Three Letters of Tolstoi
@@ -587,216 +587,216 @@ December 15, 1902
 
 I
 
--- Fishermen, if these vague ruins
-Were indeed Armor, has none of you
-Seen, toward the hour of shadows,
+-- Fishermen, if these vague ruins  
+Were indeed Armor, has none of you  
+Seen, toward the hour of shadows,  
 Lady Azenor on her knees?
 
--- Sir, we have seen her: where leans
-This black wall lashed by the squall.
-Black robe, white coif,
+-- Sir, we have seen her: where leans  
+This black wall lashed by the squall.  
+Black robe, white coif,  
 Pale brow, yet serene air.
 
 II
 
-One August day arrives a troop
-Of envoys of the blood of Tregor.
-One sees caparisons on the croup
+One August day arrives a troop  
+Of envoys of the blood of Tregor.  
+One sees caparisons on the croup  
 Of gray horses harnessed with gold.
 
-Down comes the man from the watchtower:
--- Sir, they are there in blue cloaks,
-A dozen of them, says the lookout;
+Down comes the man from the watchtower:  
+-- Sir, they are there in blue cloaks,  
+A dozen of them, says the lookout;  
 Shall I open? -- Open, by God!
 
-Have a table set in my great hall
-For them and for me.
-It is from God that guests come:
+Have a table set in my great hall  
+For them and for me.  
+It is from God that guests come:  
 Whoever is king, receive like a king!
 
--- Lord, our king sends us
-To ask of you a dear treasure:
-For his son to ravish your joy,
+-- Lord, our king sends us  
+To ask of you a dear treasure:  
+For his son to ravish your joy,  
 Your daughter Lady Azenor.
 
--- Ah! Gentlemen, with all my heart. She
-Is the sight of my eyes.
-They say he is handsome; my daughter is beautiful;
+-- Ah! Gentlemen, with all my heart. She  
+Is the sight of my eyes.  
+They say he is handsome; my daughter is beautiful;  
 A true couple of kings, gentlemen!
 
-The wedding lasted two weeks,
-The bishop of Ys officiated;
-Fifteen days the dancing goes on:
+The wedding lasted two weeks,  
+The bishop of Ys officiated;  
+Fifteen days the dancing goes on:  
 Harps, as in Paradise.
 
--- Now will you, my darling,
-Will you come away with us?
--- Lord, let my lord command:
+-- Now will you, my darling,  
+Will you come away with us?  
+-- Lord, let my lord command:  
 Where my king lives, to live is sweet.
 
-When she saw the beautiful girl,
-The mother-in-law was strangled with rage.
--- It is finished! The whole family
+When she saw the beautiful girl,  
+The mother-in-law was strangled with rage.  
+-- It is finished! The whole family  
 Will coddle that simpleton.
 
-All new, all fair. Well, what of it?
-These young ones... Woe to the old!
-New keys are preferred.
+All new, all fair. Well, what of it?  
+These young ones... Woe to the old!  
+New keys are preferred.  
 Yet the old ones open better.
 
-Before eight months -- at sea! at mountain!
-Eight months of love! Oh jealous time! --
-The old woman said: Is it well, Brittany,
+Before eight months -- at sea! at mountain!  
+Eight months of love! Oh jealous time! --  
+The old woman said: Is it well, Brittany,  
 To keep the wolf's moon?
 
-Fool, will you have no ears
-If you have no eyes? Daredevil,
-Dolt! The fox raids your vines,
+Fool, will you have no ears  
+If you have no eyes? Daredevil,  
+Dolt! The fox raids your vines,  
 And your nest lodges the cuckoo.
 
--- Thank you, madam. Ah! done with her.
-The traitor! The hussy to prison!
-Only mothers are faithful.
+-- Thank you, madam. Ah! done with her.  
+The traitor! The hussy to prison!  
+Only mothers are faithful.  
 In three days, to the fire with this poison!
 
 III
 
-When the old king learned the news,
-He wept -- wept! Poor king:
--- Old fool! Brainless madman!
+When the old king learned the news,  
+He wept -- wept! Poor king:  
+-- Old fool! Brainless madman!  
 Woe to me! Woe to me!
 
-At the hour when the fishing fleet
-Returns on serene evenings:
--- Has my daughter been burned,
+At the hour when the fishing fleet  
+Returns on serene evenings:  
+-- Has my daughter been burned,  
 Or does she still live, sailors?
 
--- She is not yet burned,
-Lord, they burn her tomorrow.
-In her tower, a resonant captive,
+-- She is not yet burned,  
+Lord, they burn her tomorrow.  
+In her tower, a resonant captive,  
 We heard her on our way.
 
-She was singing on the peninsula,
-In the shadow, a melodious bird.
-She was singing a tranquil air:
+She was singing on the peninsula,  
+In the shadow, a melodious bird.  
+She was singing a tranquil air:  
 -- Pity on them! Pity, my God!
 
 IV
 
-Azenor goes toward the pyre
-In a long shift and bare feet.
-The golden swarm hums around the hives:
+Azenor goes toward the pyre  
+In a long shift and bare feet.  
+The golden swarm hums around the hives:  
 Such is her beautiful ingenuous hair.
 
-The crowd rises on tiptoe to see her,
-One hears them whisper low:
--- It is a crime, a pregnant woman!
+The crowd rises on tiptoe to see her,  
+One hears them whisper low:  
+-- It is a crime, a pregnant woman!  
 A great crime to burn her.
 
-The people weep: Ah! Poor father!
-But the vicious woman, hot on their heels:
--- It is a pious work, a viper!
+The people weep: Ah! Poor father!  
+But the vicious woman, hot on their heels:  
+-- It is a pious work, a viper!  
 To crush it with its eggs.
 
-Heave ho! Blowers, ho! Give it your breath!
-Heave ho! Let us blow, ho! Give us your lungs.
-Blow, good lads, with full cheeks.
+Heave ho! Blowers, ho! Give it your breath!  
+Heave ho! Let us blow, ho! Give us your lungs.  
+Blow, good lads, with full cheeks.  
 Let us blow this fire like demons.
 
-I blow in vain, I waste my effort.
-Blow, blow. What ails this fire?
-It is dry wood, sir, ash wood.
+I blow in vain, I waste my effort.  
+Blow, blow. What ails this fire?  
+It is dry wood, sir, ash wood.  
 What ails this wood, good Lord?
 
--- It is true, not even a spark,
-Says the judge of Goello;
-This wood, demon, you bewitch it:
+-- It is true, not even a spark,  
+Says the judge of Goello;  
+This wood, demon, you bewitch it:  
 Ah! You will not burn: to the water!
 
 V
 
--- A canoe on the sea, look:
-Without mast, without oar, unfortunate!
-It carries on the wild sea
+-- A canoe on the sea, look:  
+Without mast, without oar, unfortunate!  
+It carries on the wild sea  
 A woman and her newborn.
 
-And the mother on this tomb
-Suckles him, poor little worm,
-Hanging, like a dove
+And the mother on this tomb  
+Suckles him, poor little worm,  
+Hanging, like a dove  
 At the edge of a seashell.
 
-Listen! She sings. Strange,
-On the sea her voice resounds:
--- Sleep, my love! Go, sleep, poor angel!
+Listen! She sings. Strange,  
+On the sea her voice resounds:  
+-- Sleep, my love! Go, sleep, poor angel!  
 Hush-a-bye, my poor little one.
 
-If only your father could see you so frail!...
-But your father is lost, poor child.
-Now her angel, right behind her,
+If only your father could see you so frail!...  
+But your father is lost, poor child.  
+Now her angel, right behind her,  
 Was piloting the skiff with his wings.
 
 VI
 
-Over Armor hovers a terror.
-At the foot of the walls full of murmur,
-The beeches that the harsh shadow fans
+Over Armor hovers a terror.  
+At the foot of the walls full of murmur,  
+The beeches that the harsh shadow fans  
 Are speaking! The old queen is dying.
 
--- My son! Hell opens. Ah, torture.
-God! The dreadful secret was choking me.
-Idiot, your wife was pure.
+-- My son! Hell opens. Ah, torture.  
+God! The dreadful secret was choking me.  
+Idiot, your wife was pure.  
 What have I done, alas! What have I done?
 
-Then like a hideous reptile,
-Her face, a rough and earthy orb,
-Spits a double-pointed tongue,
+Then like a hideous reptile,  
+Her face, a rough and earthy orb,  
+Spits a double-pointed tongue,  
 Which stinging her, she died.
 
-At once the credulous man runs off.
-Seven years the sea, from south to north,
-Wave upon wave, green or blue, undulates
+At once the credulous man runs off.  
+Seven years the sea, from south to north,  
+Wave upon wave, green or blue, undulates  
 Under the ship seeking Azenor.
 
-In every port, Cyprus, Surat,
-Rome, desire of the pilgrim,
-Sousse, the pirate's lair,
+In every port, Cyprus, Surat,  
+Rome, desire of the pilgrim,  
+Sousse, the pirate's lair,  
 Appeared the sorrowful pilot.
 
-Until he reaches the great island.
-A child was rigging, sweet face,
-At the edge of an idyllic shore,
+Until he reaches the great island.  
+A child was rigging, sweet face,  
+At the edge of an idyllic shore,  
 With a thread, the shell of a nut.
 
-Blond, blue-eyed -- the eyes of the waves --
-The eyes of Azenor, one would say:
-And there, vague tears
+Blond, blue-eyed -- the eyes of the waves --  
+The eyes of Azenor, one would say:  
+And there, vague tears  
 Spring up in the Breton's soul.
 
--- Your mama, dear child, what does she do?
--- She is a washerwoman, sir.
-There is her paddle beating
+-- Your mama, dear child, what does she do?  
+-- She is a washerwoman, sir.  
+There is her paddle beating  
 The laundry at the water's edge.
 
--- And your father, child? -- Hush! My father
-Is God. There, it is a secret:
-The other is dead. But one must be silent,
+-- And your father, child? -- Hush! My father  
+Is God. There, it is a secret:  
+The other is dead. But one must be silent,  
 You see: Mama would cry.
 
-And the man whose throat was heaving
-Ran: and the caressing child
-Had taken the paternal hand,
+And the man whose throat was heaving  
+Ran: and the caressing child  
+Had taken the paternal hand,  
 And in their hands their blood boiled.
 
-Mama! Mama! It is he! Look,
+Mama! Mama! It is he! Look,  
 Papa that we had lost!
 
--- People of the sea, glory to God! God keeps
+-- People of the sea, glory to God! God keeps  
 The father for his child returned!
 
-All the way to Armor they were escorted
-By a band of singing angels.
--- Thus does the Trinity protect
+All the way to Armor they were escorted  
+By a band of singing angels.  
+-- Thus does the Trinity protect  
 The sail of navigators!
 
-Louis Gillet
+Louis Gillet  
 Lesneven, October 1901

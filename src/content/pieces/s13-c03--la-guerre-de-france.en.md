@@ -1872,9 +1872,9 @@ The present generation is three-quarters gangrened, rotten. It is of the one to 
 
 The march of humanity undergoes a forced halt by this war, the last stage of barbarism. But progress will resume its civilizing march only after a revenge of right against brutal force. — It is not vain reprisals we seek; it is a work of justice we wish to accomplish. Forgetting is not possible. Expiation must precede pardon.
 
-*Stains on our honor remain indelible.*
-*— Ours needs a lye of blood;*
-*Germans, you have overstepped the limits,*
+*Stains on our honor remain indelible.*  
+*— Ours needs a lye of blood;*  
+*Germans, you have overstepped the limits,*  
 *Justice and right are no longer with you.*
 
 #### 2
@@ -1971,9 +1971,9 @@ Perhaps it is permitted to dream and to hope that an era of progress will open, 
 
 In the wake of our disasters, the honest Laprade, carried away by a very respectable patriotism, took up the heroic trumpet and set to exhaling in fine verses his furies of an enraged sheep. Perhaps he forced the note a little, when he let himself go to feelings of an abominable ferocity, as in the following lines:
 
-*…. Let us again become barbarians,*
-*Egoists, jealous… let us abjure pity.*
-*Let us close to the oppressed, let us close our miserly hearts,*
+*…. Let us again become barbarians,*  
+*Egoists, jealous… let us abjure pity.*  
+*Let us close to the oppressed, let us close our miserly hearts,*  
 *Of all the unhappy let us despise the friendship.*
 
 *Let us remain alone, cultivating hatred to the utmost.*
@@ -1989,7 +1989,7 @@ Time had, it is true, already done its work, when I wrote in reply to Laprade th
 
 #### TO THE LAND OF FRANCE
 
-*O France ever young, O hospitable land,*
-*The peoples in emulation celebrated thy beauty,*
-*All the noble spirits who seek clarity*
+*O France ever young, O hospitable land,*  
+*The peoples in emulation celebrated thy beauty,*  
+*All the noble spirits who seek clarity*  
 *Turn their eyes toward thee, radiant light.*

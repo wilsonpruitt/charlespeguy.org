@@ -97,121 +97,121 @@ Nos amis restés en France ne nous oubliaient pas; leurs lettres nous apportaien
 
 [p. 24] A madame Clémentine Giedroyck
 
-O ma sœur, votre voix est douce,
-A notre oreille, à notre cœur;
-Lorsqu'on l'entend, de la douleur
+O ma sœur, votre voix est douce,  
+A notre oreille, à notre cœur;  
+Lorsqu'on l'entend, de la douleur  
 L'aiguillon acéré s'émousse.
 
-Chantez encor, charmez nos jours!
-A votre lyre fraternelle,
-Comme un écho simple et fidèle
+Chantez encor, charmez nos jours!  
+A votre lyre fraternelle,  
+Comme un écho simple et fidèle  
 La mienne répondra toujours.
 
-Vous avez de votre main pure
-Du proscrit essuyé le front
-Et, de lui détournant l'affront,
+Vous avez de votre main pure  
+Du proscrit essuyé le front  
+Et, de lui détournant l'affront,  
 Couvert de honte le parjure.
 
-Merci pour vos accords touchants!...
-Mais ces divins chants de l'âme
-La France en deuil vous les réclame:
+Merci pour vos accords touchants!...  
+Mais ces divins chants de l'âme  
+La France en deuil vous les réclame:  
 Pour elle vos pleurs et vos chants!
 
-Pour m'aider à porter les peines,
-Le ciel a mis sur mon chemin
-Une compagne au cœur divin
+Pour m'aider à porter les peines,  
+Le ciel a mis sur mon chemin  
+Une compagne au cœur divin  
 Tout rempli de vertus sereines.
 
-Près d'elle je trouve toujours
-La joie au fond de la tristesse,
-Et, d'un regard, l'enchanteresse
+Près d'elle je trouve toujours  
+La joie au fond de la tristesse,  
+Et, d'un regard, l'enchanteresse  
 Sait dorer mes plus sombres jours.
 
-De la nostalgie au front blême
-Son sourire efface les plis,
-Il transforme en un paradis,
+De la nostalgie au front blême  
+Son sourire efface les plis,  
+Il transforme en un paradis,  
 La terre d'exil elle-même.
 
-Mais avec des larmes de sang,
-Pleure, pleure sur la patrie,
-Cette noble mère flétrie,
+Mais avec des larmes de sang,  
+Pleure, pleure sur la patrie,  
+Cette noble mère flétrie,  
 Dont un bandit déchire le flanc.
 
-[p. 25] Que la pitié grave et sereine
-S'étende, comme un blanc manteau,
-Sur le martyr dans le tombeau,
+[p. 25] Que la pitié grave et sereine  
+S'étende, comme un blanc manteau,  
+Sur le martyr dans le tombeau,  
 Sur le captif portant sa chaîne.
 
-De l'ïambe flagellateur
-Arme-toi, muse courroucée,
-Et que l'éclair de la pensée
+De l'ïambe flagellateur  
+Arme-toi, muse courroucée,  
+Et que l'éclair de la pensée  
 Fasse pâlir notre oppresseur.
 
-Il faut, vois-tu, que sans relâche
-Tout chant qu'il n'est pas bâillonné,
-Tout bras qui n'est pas enchaîné
+Il faut, vois-tu, que sans relâche  
+Tout chant qu'il n'est pas bâillonné,  
+Tout bras qui n'est pas enchaîné  
 Le soufflette et le nomme lâche.
 
-Puis enfin, lasse de punir
-Chante de ta voix prophétique
-Le retour de la République,
+Puis enfin, lasse de punir  
+Chante de ta voix prophétique  
+Le retour de la République,  
 Cette aurore de l'avenir.
 
-L'Empire! c'est la guerre homicide, inféconde,
-Sous les pieds des chevaux écrasant les épis;
-C'est le torrent fougueux ne laissant que débris;
+L'Empire! c'est la guerre homicide, inféconde,  
+Sous les pieds des chevaux écrasant les épis;  
+C'est le torrent fougueux ne laissant que débris;  
 Naguère il déborda, stérilisant le monde.
 
-L'Empire! c'est l'horrible avec le ridicule,
-C'est la bande à Mandrin qui pille le trésor;
-Généraux, magistrats et prélats, gorgés d'or,
+L'Empire! c'est l'horrible avec le ridicule,  
+C'est la bande à Mandrin qui pille le trésor;  
+Généraux, magistrats et prélats, gorgés d'or,  
 Se vautrent dans le sang, le vin et la crapule.
 
-L'Empire! c'est la France au pouvoir d'un gredin,
-C'est l'échafaud, l'exil, la prison et les larmes.
-Nos soldats transformés en geôliers, en gendarmes,
+L'Empire! c'est la France au pouvoir d'un gredin,  
+C'est l'échafaud, l'exil, la prison et les larmes.  
+Nos soldats transformés en geôliers, en gendarmes,  
 Le bancal qui sert d'aide à l'ignoble gourdin!
 
-O [p. 26] bandit! l'avenir ne se poignarde pas!
-Immortel il s'avance; à son front magnifique,
-On voit briller ces mots: Liberté! République!
+O [p. 26] bandit! l'avenir ne se poignarde pas!  
+Immortel il s'avance; à son front magnifique,  
+On voit briller ces mots: Liberté! République!  
 Et les peuples vers lui tendent leurs mille bras.
 
-Viens, Némésis, déesse vengeresse,
-Toi qui punis tous les êtres pervers
-Que de nouveau ton fouet sanglant se dresse;
-A l'œuvre, à l'œuvre, ô fille des enfers!
-Ne vois-tu pas ces phalanges altières
-De criminels qu'il faut épouvanter?
-Allons, refais des nœuds à tes lanières,
+Viens, Némésis, déesse vengeresse,  
+Toi qui punis tous les êtres pervers  
+Que de nouveau ton fouet sanglant se dresse;  
+A l'œuvre, à l'œuvre, ô fille des enfers!  
+Ne vois-tu pas ces phalanges altières  
+De criminels qu'il faut épouvanter?  
+Allons, refais des nœuds à tes lanières,  
 Il est toujours des méchants à fouetter.
 
-Vit-on jamais déborder sur la France
-Plus d'infamie et de corruption,
-Jamais prélats montrer tant d'arrogance,
-Jamais faquins plus fière ambition?
-Jamais enfin, sortant des jésuitières,
-Tant de hiboux le soleil affronter?
-Allons, refais des nœuds à tes lanières,
+Vit-on jamais déborder sur la France  
+Plus d'infamie et de corruption,  
+Jamais prélats montrer tant d'arrogance,  
+Jamais faquins plus fière ambition?  
+Jamais enfin, sortant des jésuitières,  
+Tant de hiboux le soleil affronter?  
+Allons, refais des nœuds à tes lanières,  
 Il est toujours des fourbes à fouetter.
 
-Contraste affreux, digne de nos tristesses,
-Iniquité, honte du genre humain!
-Vois ces palais regorgeant de richesses
-Près des taudis où l'on crève de faim.
-Pour les petits les lois sont des barrières,
-Mais par-dessus les grands peuvent sauter.
-Allons, refais des nœuds à tes lanières,
+Contraste affreux, digne de nos tristesses,  
+Iniquité, honte du genre humain!  
+Vois ces palais regorgeant de richesses  
+Près des taudis où l'on crève de faim.  
+Pour les petits les lois sont des barrières,  
+Mais par-dessus les grands peuvent sauter.  
+Allons, refais des nœuds à tes lanières,  
 Il est toujours des maîtres à fouetter.
 
-Mais c'est en vain que traîtres et despotes,
-Se ligueront contre la liberté;
-Oui, nous verrons leurs soldats et leurs flottes
+Mais c'est en vain que traîtres et despotes,  
+Se ligueront contre la liberté;  
+Oui, nous verrons leurs soldats et leurs flottes  
 Fondre au soleil de la Fraternité.
 
-[p. 27] Plus de tyrans! Les peuples seront frères,
-Alors, alors ils pourront répéter:
-Va, Némésis, jette loin tes lanières,
+[p. 27] Plus de tyrans! Les peuples seront frères,  
+Alors, alors ils pourront répéter:  
+Va, Némésis, jette loin tes lanières,  
 Car il n'est plus de méchants à fouetter.
 
 Comment la ville de Genève qui se glorifie d'une longue et généreuse tradition d'hospitalité, eut-elle le triste courage de renoncer au droit d'asile, et de repousser cette famille de républicains qui vivait chez elle si paisiblement? Des chansons! Quel grand crime! Les francs-maçons de Genève avaient fait à Félix Milliet un fraternel accueil; les Jésuites du Mans le dénoncèrent au gouvernement impérial qui exigea un nouvel exil; et les autorités genevoises, trop faibles pour résister à l'empereur des Français, crurent devoir lui obéir. — De grand matin des agents de police entrèrent chez nous, saisirent les papiers qui se trouvaient dans le secrétaire, et emmenèrent mon père en prison. Le Journal de Genève publia un article perfide dans lequel F. Milliet était représenté à la fois comme un conspirateur dangereux et comme un agent provocateur, « allié à la noblesse française ». On cherchait à le rendre suspect à ses amis.
@@ -224,50 +224,50 @@ Sous la garde d'un seul agent de police, F. Milliet fut expédié à Anvers et e
 
 Le poète qui venait d'exprimer si énergiquement son indignation et qui sentait si vivement les malheurs de son pays, accepta avec une résignation attristée sa propre infortune. C'est à son ami dévoué, au colonel Alexandre Humbert, qu'il dédia les vers suivants, d'une inspiration si noble et si émue:
 
-Lorsque, banni du doux pays de France,
-Sous d'autres cieux j'errais en fugitif,
-Suisse, je vins, le cœur plein d'espérance,
-Sur ton beau sol poser mon pied furtif.
-Je m'écriai: Salut et sois bénie,
-Terre de Tell, je me sens abrité.
-Et cependant, chassé de l'Helvétie,
+Lorsque, banni du doux pays de France,  
+Sous d'autres cieux j'errais en fugitif,  
+Suisse, je vins, le cœur plein d'espérance,  
+Sur ton beau sol poser mon pied furtif.  
+Je m'écriai: Salut et sois bénie,  
+Terre de Tell, je me sens abrité.  
+Et cependant, chassé de l'Helvétie,  
 Je vais au loin chercher la liberté.
 
-Depuis un an, dans un modeste asile,
-Cherchant le calme et l'oubli de nos maux,
-Je respirais... De l'exil en cet ville
+Depuis un an, dans un modeste asile,  
+Cherchant le calme et l'oubli de nos maux,  
+Je respirais... De l'exil en cet ville  
 Pour le proscrit il n'est point de repos.
 
-[p. 29] Je ne voulais, pour renaître à la vie,
-Rien qu'un peu d'ombre et de sécurité,
-Et cependant, chassé de l'Helvétie,
+[p. 29] Je ne voulais, pour renaître à la vie,  
+Rien qu'un peu d'ombre et de sécurité,  
+Et cependant, chassé de l'Helvétie,  
 Je vais au loin chercher la liberté.
 
-Qu'ai-je done fait?... En songeant à la France,
-Ma lyre, un jour, fut l'écho de mon cœur;
-Elle vibra l'hymne de la vengeance,
-Elle maudit l'Empire et l'Empereur.
-Mais en pleurant sur la France asservie,
-Ai-je forfait à l'hospitalité?
-Et cependant, chassé de l'Helvétie,
+Qu'ai-je done fait?... En songeant à la France,  
+Ma lyre, un jour, fut l'écho de mon cœur;  
+Elle vibra l'hymne de la vengeance,  
+Elle maudit l'Empire et l'Empereur.  
+Mais en pleurant sur la France asservie,  
+Ai-je forfait à l'hospitalité?  
+Et cependant, chassé de l'Helvétie,  
 Je vais au loin chercher la liberté.
 
-Puisqu'il le faut, adieu, belle Genève,
-Avec regret je quitte ton ciel pur.
-Adieu, Léman... j'ai fait plus d'un beau rêve,
-Les yeux fixés sur ton limpide azur.
-J'entrevoyais la divine Harmonie
-De ses bienfaits comblant l'humanité.
-Et cependant, chassé de l'Helvétie,
+Puisqu'il le faut, adieu, belle Genève,  
+Avec regret je quitte ton ciel pur.  
+Adieu, Léman... j'ai fait plus d'un beau rêve,  
+Les yeux fixés sur ton limpide azur.  
+J'entrevoyais la divine Harmonie  
+De ses bienfaits comblant l'humanité.  
+Et cependant, chassé de l'Helvétie,  
 Je vais au loin chercher la liberté.
 
-Et vous, amis, qui d'un destin funeste
-Auriez voulu conjurer le pouvoir,
-En vous quittant, l'espérance me reste;
-Au lieu d'adieu, je vous dis: Au revoir!
-Car l'heure est proche où la démocratie
-Luira pour tous, soleil de vérité;
-Lors je viendrai dans la belle Helvétie,
+Et vous, amis, qui d'un destin funeste  
+Auriez voulu conjurer le pouvoir,  
+En vous quittant, l'espérance me reste;  
+Au lieu d'adieu, je vous dis: Au revoir!  
+Car l'heure est proche où la démocratie  
+Luira pour tous, soleil de vérité;  
+Lors je viendrai dans la belle Helvétie,  
 Chanter encor l'hymne de liberté.
 
 (De Mayence à Cologne, à bord du Gutenberg, le 16 mai 1853)
@@ -307,50 +307,50 @@ C'était une fête pour ma sœur et pour moi d'accompagner parfois le docteur da
 
 Malgré les tristesses et les soucis de l'exil, mes parents subissaient, eux aussi, l'influence de cette gaîté. Mon père, doué d'une vive sensibilité, se mettait presque à l'unisson de l'aimable docteur. C'est à cette époque qu'il composa une joyeuse chanson intitulée:
 
-Ennemi de notre repos,
-Plus d'un ennuyeux moraliste
-Perd son temps à dresser la liste
-De nos travers et de nos maux.
-Fois du penseur morose
-Qui nous peint tout en noir!
-Pour moi j'aime mieux voir
+Ennemi de notre repos,  
+Plus d'un ennuyeux moraliste  
+Perd son temps à dresser la liste  
+De nos travers et de nos maux.  
+Fois du penseur morose  
+Qui nous peint tout en noir!  
+Pour moi j'aime mieux voir  
 La vie en rose.
 
-Un vieux garçon sur le retour,
-Par Vénus mis en pénitence,
-Dit: Croyez mon expérience,
-Ménager les feux de l'amour!
-Folie du vieillard morose!
-Aimons matin et soir!
-La femme nous fait voir
+Un vieux garçon sur le retour,  
+Par Vénus mis en pénitence,  
+Dit: Croyez mon expérience,  
+Ménager les feux de l'amour!  
+Folie du vieillard morose!  
+Aimons matin et soir!  
+La femme nous fait voir  
 La vie en rose.
 
-J'entre au salon et j'aperçois
+J'entre au salon et j'aperçois  
 Un portrait, laid comme nature. (1)
 
 (1) La grande vogue de Courbet et de Zola commençait. Les Romantiques de 1850, novateurs téméraires dans leur temps, s'exaspéraient par les innovations de la jeune école, qui s'affirmait comme une réaction contre la fantaisie idéaliste.
 
-[p. 38] On s'extasie outre mesure
-Devant le vrai nez du bourgeois. Réalisme morose Au diable ton miroir!
-L'idéal nous fait voir
+[p. 38] On s'extasie outre mesure  
+Devant le vrai nez du bourgeois. Réalisme morose Au diable ton miroir!  
+L'idéal nous fait voir  
 La vie en rose.
 
-Un médecin, docteur savant,
-Au nom du fameux Esculape,
-Nous défend le jus de la grappe,
-Dont, en cachette, il boit souvent.
-Foin du docteur morose,
-Qu'importe son savoir!
-Buvons, le vin fait voir
+Un médecin, docteur savant,  
+Au nom du fameux Esculape,  
+Nous défend le jus de la grappe,  
+Dont, en cachette, il boit souvent.  
+Foin du docteur morose,  
+Qu'importe son savoir!  
+Buvons, le vin fait voir  
 La vie en rose.
 
-Si vous voulez qu'un paradis,
-Dit un curé, monte votre âme,
-Fuyez la science et la femme
-Qui perdirent l'homme jadis!
-Foin du cafard morose!
-Laissons-le l'éteignoir,
-Qui l'empêche de voir
+Si vous voulez qu'un paradis,  
+Dit un curé, monte votre âme,  
+Fuyez la science et la femme  
+Qui perdirent l'homme jadis!  
+Foin du cafard morose!  
+Laissons-le l'éteignoir,  
+Qui l'empêche de voir  
 La vie en rose.
 
 L'hiver était venu; l'aspect de la vallée est en cette saison d'un caractère étrange et saisissant. On se croirait transporté dans le voisinage du pôle. Le manteau de neige qui recouvre la terre a souvent plus de deux mètres d'épaisseur et, sur cette blancheur immaculée, le soleil brille, sans parvenir à la fondre, à cause des gelées de la nuit.
@@ -376,32 +376,32 @@ Mais voici que l'orchestre commence une marche mystérieuse. Un magicien à gran
 
 [p. 42] Plus robustes que nous sans doute, nos pères n'avaient pas encore constaté les tristes conséquences de l'alcoolisme. A l'exemple de Béranger et de Désaugiers qui célébraient le doux jus de la treille et l'ivresse enchanteresse, mon père avait composé quelques chansons à boire, à l'occasion de banquets patriotiques. Cette poésie-là nous semble aujourd'hui bien démodée. Un feu grâce pourtant à quelques couplets écrits en l'honneur du docteur Pollet:
 
-Chantons la science sublime
-D'un docteur joyeux et dispos;
-Par la vertu de son régime
-On peut guérir de tous les maux.
-Avec lui, point de boisson fade:
-Du vin, du rhum, de la liqueur!
-Ah, qu'il est bon d'être malade
+Chantons la science sublime  
+D'un docteur joyeux et dispos;  
+Par la vertu de son régime  
+On peut guérir de tous les maux.  
+Avec lui, point de boisson fade:  
+Du vin, du rhum, de la liqueur!  
+Ah, qu'il est bon d'être malade  
 Lorsqu'on a Pollet pour docteur!
 
-Sans crainte cassez-vous la tête,
-Les reins, les jambes et les bras:
-Sancho lui légua la recette
-De son baume de Fier-à-Bras.
-Fussiez-vous en capilotade,
-D'un souffle, il vous rend la vigueur.
-Ah, qu'il est bon d'être malade
+Sans crainte cassez-vous la tête,  
+Les reins, les jambes et les bras:  
+Sancho lui légua la recette  
+De son baume de Fier-à-Bras.  
+Fussiez-vous en capilotade,  
+D'un souffle, il vous rend la vigueur.  
+Ah, qu'il est bon d'être malade  
 Quand on a Pollet pour docteur!
 
-Comme il a guéri de la rage
-Une dévote du quartier,
-Les bonnes âmes du village
+Comme il a guéri de la rage  
+Une dévote du quartier,  
+Les bonnes âmes du village  
 Disent tout bas qu'il est sorcier.
 
-[p. 43] Mais moi je dis: Le camarade
-N'est qu'un savant de belle humeur,
-Ah, qu'il est bon d'être malade,
+[p. 43] Mais moi je dis: Le camarade  
+N'est qu'un savant de belle humeur,  
+Ah, qu'il est bon d'être malade,  
 Quand on a Pollet pour docteur.
 
 Les joyeuses fêtes du Bérouze ne nous faisaient pas oublier notre cher Fernand, le pauvre interne, qui aurait été si heureux de participer à nos plaisirs. Sa mère lui écrivait:
@@ -436,9 +436,9 @@ Mes premières vers furent une sorte de prière mystique où mon âme d'enfant r
 
 A LA BONTI-PERVENCHE
 
-Pervenche de douceur,
-A ta tige fleurie
-Abandonner ma vie
+Pervenche de douceur,  
+A ta tige fleurie  
+Abandonner ma vie  
 C'est pour moi le bonheur.
 
 Dès le lendemain, j'avais hâte de faire part à Fernand de mon nouveau talent, je lui écrivis:
@@ -635,19 +635,19 @@ A toi mes vœux fervents, à toi tout mon amour.
 
 Une autre année il composa ce rondeau:
 
-Le mois d'Avril est le mois des amours,
-Les vieux Romains le vouaient à Cythère,
-Et, de tous ceux que le temps en son cours
-Vient arracher au livre de nos jours,
-C'est encor lui que tout haut je préfère.
-Aux nudités de la nature austère
-Qui vient jeter un manteau de velours,
+Le mois d'Avril est le mois des amours,  
+Les vieux Romains le vouaient à Cythère,  
+Et, de tous ceux que le temps en son cours  
+Vient arracher au livre de nos jours,  
+C'est encor lui que tout haut je préfère.  
+Aux nudités de la nature austère  
+Qui vient jeter un manteau de velours,  
 Et la parer de verdoyants atours?
 
-Mais est-ce en lui tout ce qui sait me plaire?
-Non, et je vais m'expliquer sans détours;
-Un mot souvent en dit plus qu'un discours:
-De notre hymen songe à l'anniversaire,
+Mais est-ce en lui tout ce qui sait me plaire?  
+Non, et je vais m'expliquer sans détours;  
+Un mot souvent en dit plus qu'un discours:  
+De notre hymen songe à l'anniversaire,  
 Et tu sauras pourquoi j'aime toujours
 
 Cependant Fernand allait avoir 14 ans, il éprouvait une grande répugnance pour la vie sédentaire, et l'étude du latin l'ennuyait profondément. Ses parents lui demandaient, non seulement de choisir une carrière, mais de motiver son choix. L'espoir de longs voyages et d'une [p. 63] vie d'aventures le poussa alors vers la marine. A l'occasion du premier janvier 1855, l'adolescent écrit à sa mère, et c'est avec une certaine gravité qu'il lui fait part de ses projets. Le jeune étourdi semble deviner l'avenir qui l'attend.
@@ -737,38 +737,38 @@ De toute la famille, Paul était peut-être celui que tentait le moins l'émigra
 
 M. Milliet, profondément attaché au sol natal, ne se résignait qu'à regret à quitter l'Europe. Forcé de reconnaître que le régime impérial se consolidait en France, et très attristé de voir se prolonger l'exil, il fut pris de découragement. Au moment de partir, il composa les vers suivants; « les plus désespérés sont les chants les plus beaux
 
-[p. 71] Le vaisseau va quitter la terre;
-Les passagers sont sur le pont,
-Et dans leurs yeux et sur leur front
-Passe un éclair de joie amère.
-Pourquoi fuient-ils sous d'autres cieux?
-Ils vont chercher une patrie...
-Du sein de la foule attendrie
+[p. 71] Le vaisseau va quitter la terre;  
+Les passagers sont sur le pont,  
+Et dans leurs yeux et sur leur front  
+Passe un éclair de joie amère.  
+Pourquoi fuient-ils sous d'autres cieux?  
+Ils vont chercher une patrie...  
+Du sein de la foule attendrie  
 Leur arrivent ces mots d'adieux:
 
-Pionniers de l'avenir, pleins d'une foi profonde,
-Vous qui veillez, quand Paris dort,
-Partez! et que la mer vous berce sur son onde,
+Pionniers de l'avenir, pleins d'une foi profonde,  
+Vous qui veillez, quand Paris dort,  
+Partez! et que la mer vous berce sur son onde,  
 Qu'un bon vent vous conduise au port.
 
-Mais eux, chercheurs du grand problème,
-Inébranlables dans leur foi,
-De leurs cœurs dominant l'émoi,
+Mais eux, chercheurs du grand problème,  
+Inébranlables dans leur foi,  
+De leurs cœurs dominant l'émoi,  
 Font entendre un adieu suprême:
 
-Je te quitte, ô terre natale,
-Et sans remords je puis partir:
-Garde la pierre sépulcrale
+Je te quitte, ô terre natale,  
+Et sans remords je puis partir:  
+Garde la pierre sépulcrale  
 De mon époux, vaillant martyr...
 
-Si je restais dans ces parages,
-Un jour mes fils, devenus grands,
-Des soldats, assassins à gages,
+Si je restais dans ces parages,  
+Un jour mes fils, devenus grands,  
+Des soldats, assassins à gages,  
 Par force iraient grossir les rangs.
 
-Non, je les tiens, je les emmène
-Vers des bords, où la Liberté,
-Au souffle pur de son haleine,
+Non, je les tiens, je les emmène  
+Vers des bords, où la Liberté,  
+Au souffle pur de son haleine,  
 Fait reverdir l'Humanité!
 
 [p. 72] La lionne au tigre vorace
@@ -788,73 +788,73 @@ Où triomphe la Liberté! I
 UN PROSCRIT
 (c'est mon père qui parle)
 
-Depuis quatre ans, banni de France,
-Je traîne au loin mes tristes jours,
-Cherchant à saisir l'Espérance...
-Le fantôme échappe toujours.
-Mais un bruit vient à mon oreille!
-Est-ce Paris qui se réveille?
-Non, ce n'est qu'un royal sabbat:
-Le peuple de la grande ville
-Fait le beau comme un chien servile
-En lèche la main qui le bat.
-Adorant le dieu de la force,
-Le vil César du faux serment,
-Il laisse en paix ce tigre corse
-Broyer la France sous sa dent.
-Que dis-je? En son ivresse étrange,
+Depuis quatre ans, banni de France,  
+Je traîne au loin mes tristes jours,  
+Cherchant à saisir l'Espérance...  
+Le fantôme échappe toujours.  
+Mais un bruit vient à mon oreille!  
+Est-ce Paris qui se réveille?  
+Non, ce n'est qu'un royal sabbat:  
+Le peuple de la grande ville  
+Fait le beau comme un chien servile  
+En lèche la main qui le bat.  
+Adorant le dieu de la force,  
+Le vil César du faux serment,  
+Il laisse en paix ce tigre corse  
+Broyer la France sous sa dent.  
+Que dis-je? En son ivresse étrange,  
 Il se trouve heureux dans sa fange,
 
-[p. 73] Pourvu que le maître ait souri.
-Hugo, laisse là tes ïambes!
-Paris chante les dithyrambes
-De Belmontet et de Méry.
-Que venez-vous troubler ses fêtes?
-Demeurez dans l'oubli, vaincus!
-Taisez-vous, proscrits et poètes,
-Cache ton glaive, ô Spartacus!
-Tout est fini. La France entière
-Courbe sa tête, jadis fière,
-Devant les crimes triomphants,
-Marâtre oublieuse et frivole,
-Elle danse, comme une folle,
-Sur la tombe de ses enfants. (1)
-Et je dis: Malheur, anathème,
-A qui n'entend pas le tocsin!
-O France, courtisane blême,
-Demeure au bras de l'assassin.
-Prodigue à ce hideux vampire
-Et les perles de ton sourire,
-Et l'or tressé de tes cheveux;
-Va, tu n'es plus qu'un corps sans âme,
-Je te laisse avec ton infâme,
+[p. 73] Pourvu que le maître ait souri.  
+Hugo, laisse là tes ïambes!  
+Paris chante les dithyrambes  
+De Belmontet et de Méry.  
+Que venez-vous troubler ses fêtes?  
+Demeurez dans l'oubli, vaincus!  
+Taisez-vous, proscrits et poètes,  
+Cache ton glaive, ô Spartacus!  
+Tout est fini. La France entière  
+Courbe sa tête, jadis fière,  
+Devant les crimes triomphants,  
+Marâtre oublieuse et frivole,  
+Elle danse, comme une folle,  
+Sur la tombe de ses enfants. (1)  
+Et je dis: Malheur, anathème,  
+A qui n'entend pas le tocsin!  
+O France, courtisane blême,  
+Demeure au bras de l'assassin.  
+Prodigue à ce hideux vampire  
+Et les perles de ton sourire,  
+Et l'or tressé de tes cheveux;  
+Va, tu n'es plus qu'un corps sans âme,  
+Je te laisse avec ton infâme,  
 Et je vous maudis tous les deux!
 
 (c'est la voix de ma mère)
 
-Que ta plainte amère
-Meure sans échos,
-Pour qui désespère
-S'enfuit le repos.
-Que la foi divine
-S'allume en ton cœur
-Méprise l'épine,
+Que ta plainte amère  
+Meure sans échos,  
+Pour qui désespère  
+S'enfuit le repos.  
+Que la foi divine  
+S'allume en ton cœur  
+Méprise l'épine,  
 Ne vois que la fleur.
 
 (1) Lorsque mon père nous lisait ces vers, sa voix s'altérait, des larmes lui montaient aux yeux et nous pleurions tous de voir pleurer cet homme si brave et si bon.
 
-[p. 74] La France a beau me traiter en marâtre,
-Elle est ma mère, et devant sa douleur,
-Je ressens mieux combien je l'idolâtre,
-Et j'ai des vœux fervents pour son bonheur.
-Oh, que bienfôt cesse ton long martyre,
-Pays aimé... Lorsqu'à mon avenir
-Le bonheur rit de son plus doux sourire,
+[p. 74] La France a beau me traiter en marâtre,  
+Elle est ma mère, et devant sa douleur,  
+Je ressens mieux combien je l'idolâtre,  
+Et j'ai des vœux fervents pour son bonheur.  
+Oh, que bienfôt cesse ton long martyre,  
+Pays aimé... Lorsqu'à mon avenir  
+Le bonheur rit de son plus doux sourire,  
 L'espoir me vient que les maux vont finir.
 
-Elle chantait encor quand, sur la plaine humide,
-Le navire soudain a pris un vol rapide.
-La terre disparaît, et, dans le bruit des flots,
+Elle chantait encor quand, sur la plaine humide,  
+Le navire soudain a pris un vol rapide.  
+La terre disparaît, et, dans le bruit des flots,  
 S'éteignent les adieux, les chants... et les sanglots.
 
 Fernand écrivait pour la fête de son père:
@@ -924,16 +924,16 @@ Ce qui faisait le poids du mal accablant pour mes forces, c'était la nature int
 
 Pourtant M. Milliet ne s'abandonnait jamais tout à fait à la tristesse.
 
-Notre vie est un mélange
-D'amertume et de douceur,
-C'est un assemblage étrange
-De misère et de bonheur.
-On y voit l'or et la fange; Le ver y souille la fleur;
-Le démon est près de l'ange;
+Notre vie est un mélange  
+D'amertume et de douceur,  
+C'est un assemblage étrange  
+De misère et de bonheur.  
+On y voit l'or et la fange; Le ver y souille la fleur;  
+Le démon est près de l'ange;  
 Du plaisir naît la douleur.
 
-Pour supporter l'existence,
-Il faut la foi, l'espérance
+Pour supporter l'existence,  
+Il faut la foi, l'espérance  
 Et l'Amour, divin flambeau.
 
 Malheur à celui qui doute,
@@ -971,9 +971,9 @@ Priez pour leurs âmes! Ainsi soit-il!!
 
 M. Fleury, notre jeune professeur de rhétorique, composait péniblement des vers corrects, ce qui ne veut pas dire qu'il fût poète. Ses collègues se moquaient un [p. 85] peu de son style à la Delille. Dans une description des arbres en hiver, je trouve par exemple:
 
-Les blancs frimas, glissant sur leur jaune feuillage,
-Étaient pour nos enfants une attrayante image
-De ces fruits suspendus d'un sucre généreux
+Les blancs frimas, glissant sur leur jaune feuillage,  
+Étaient pour nos enfants une attrayante image  
+De ces fruits suspendus d'un sucre généreux  
 Dont le premier fauvet nous voit friands comme eux.
 
 On peut être un excellent professeur, et un médiocre écrivain.
@@ -1102,26 +1102,26 @@ A ces goûts de destruction, les petites hordes joignent d'ailleurs les plus hau
 
 Après eux, comme autrefois à Sparte, s'avança un chœur de vieillards vénérables. Leurs voix un peu chevrotantes entonnèrent en mineur un chant de regrets qui commençait ainsi:
 
-Quand la jeunesse en fleurs roulait nos gais printemps,
-Nous volions au secours des faibles, des esclaves;
-Si vous aviez voir comme nous étions braves,
-Amoureux, généreux!... Ah, c'était le beau temps,
+Quand la jeunesse en fleurs roulait nos gais printemps,  
+Nous volions au secours des faibles, des esclaves;  
+Si vous aviez voir comme nous étions braves,  
+Amoureux, généreux!... Ah, c'était le beau temps,  
 Notre joyeux printemps! (bis)
 
 Et les voix vibrantes des jeunes gens répondirent sur un ton majeur, avec une mâle fierté:
 
-Ce qu'alors vous étiez, aujourd'hui nous le sommes,
-Nous aussi nous aimons, nous bravons le danger.
-Nous portons dignement le superbe nom d'hommes:
-Rien d'humain, rien de grand ne nous est étranger,
+Ce qu'alors vous étiez, aujourd'hui nous le sommes,  
+Nous aussi nous aimons, nous bravons le danger.  
+Nous portons dignement le superbe nom d'hommes:  
+Rien d'humain, rien de grand ne nous est étranger,  
 Qu'importe le danger! (bis)
 
 Puis, semblables à de jeunes coqs, les enfants se redressèrent pour s'écrier de leurs voix aiguës:
 
-Bientôt nous nous verrez marcher sur votre trace;
-Nous aussi de l'honneur nous savons le chemin.
-Vous n'êtes pas si grands que l'on ne vous surpasse,
-Meilleurs que vous seront les hommes de demain,
+Bientôt nous nous verrez marcher sur votre trace;  
+Nous aussi de l'honneur nous savons le chemin.  
+Vous n'êtes pas si grands que l'on ne vous surpasse,  
+Meilleurs que vous seront les hommes de demain,  
 Nous, hommes de demain! (bis)
 
 Nous ne décrirons pas les trente-deux chœurs de la Phalange qui défilèrent tour à tour, déployant tout le luxe de leurs costumes et de leurs décorations, toute la magnificence de leurs oriflammes, de leurs bannières ornées de broderies et de devises.
@@ -1132,20 +1132,20 @@ Les voix harmonieusement mêlées étaient soutenues avec puissance par tous les
 
 « Représentez-vous, dit Considérant, la fête ainsi célébrée le même jour sur toute la terre, l'encens, les fleurs, les hymnes et les cantiques montant au ciel de tous les points du Globe: le Globe entier, d'un pôle à l'autre, pavoisé de sa grande humanité, mariant toutes ses voix, ralliant ses peuples et ses races en un immense accord, en un seul hymne chanté dans la même langue, la langue d'amour et de bonheur... Ah! c'est à ravir l'âme au ciel! Vous croiriez que les Phalanges et les Jérusalem célestes sont descendues d'en haut sur cette Terre bénie et radieuse! Terre paradisiaque, qui communies maintenant dans l'harmonie mesurée des sphères, Terre radieuse, qui roules dans le Ciel comme un diamant étincelant sous les feux du soleil, Terre, tu es dans le ciel; qu'as-tu maintenant à envier au ciel? »
 
-Utopies! dira-t-on. A ce reproche j'ai répondu ainsi:
-A Charles Fourier
-Féconde illusion, j'admire ton pouvoir:
-Trop heureux d'ignorer ses tristes destinées,
-Colomb s'en va, cherchant les Iles Fortunées,
+Utopies! dira-t-on. A ce reproche j'ai répondu ainsi:  
+A Charles Fourier  
+Féconde illusion, j'admire ton pouvoir:  
+Trop heureux d'ignorer ses tristes destinées,  
+Colomb s'en va, cherchant les Iles Fortunées,  
 Merveilleux paradis qu'il croit apercevoir;
 
-Et son rêve, hippogriffe éblouissant à voir,
-Déployant dans l'azur ses ailes effrénées,
-D'un vol puissant l'entraîne aux plages erronées...
+Et son rêve, hippogriffe éblouissant à voir,  
+Déployant dans l'azur ses ailes effrénées,  
+D'un vol puissant l'entraîne aux plages erronées...  
 Le génie égaré vaut plus qu'un froid savoir.
 
-Acceptez vaillamment les douleurs éphémères,
-Hardis navigateurs, vers la gloire emportés,
+Acceptez vaillamment les douleurs éphémères,  
+Hardis navigateurs, vers la gloire emportés,  
 Voguez, voguez gaîment sur les ondes amères!
 
 Oui, vos illusions furent souvent des mères,

@@ -593,9 +593,9 @@ Voici, tel qu'il existe dans les papiers du capitaine Gourlaouen, l'état nomina
 
 *État nominatif des Officiers du Bataillon*
 
-Le comte de Legge, chef de bataillon.
-Bernard, adjudant-major.
-État-major Le Stunf, officier-payeur. (1)
+Le comte de Legge, chef de bataillon.  
+Bernard, adjudant-major.  
+État-major Le Stunf, officier-payeur. (1)  
 Nicolas, aide-major.
 
 Compagnie. — Capitaine Martineau, Henri; lieutenant Piriou, Victor; sous-lieutenant Henry, Mathieu.

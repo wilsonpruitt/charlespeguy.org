@@ -13,26 +13,26 @@ paraissant vingt fois par an
 
 Cahier de Noël
 
-Dame des cieulx, régente terrienne,
-Emperiere des infernaux paluz,
-Que comprinse soye entre vos esleuz,
-Ce non obstant qu'oncques rien ne valuz.
-Les biens de vous, ma dame et ma maistresse,
-Sont trop plus grans que ne suis pécheresse,
-Sans lesquelz biens ame ne peut merir
-N'auoir les cieulx, le n'en suis iungleresse.
-En ceste foy vueil viure et mourir.
-A vostre Filz dictes que suis sienne;
-De luy soyent mes pechiez aboluz:
-Pardonne moy comme à l'Egipcienne,
-Ou comme il feist au clerc Théophilus,
-Lequel par vous fut quitte et absoluz,
+Dame des cieulx, régente terrienne,  
+Emperiere des infernaux paluz,  
+Que comprinse soye entre vos esleuz,  
+Ce non obstant qu'oncques rien ne valuz.  
+Les biens de vous, ma dame et ma maistresse,  
+Sont trop plus grans que ne suis pécheresse,  
+Sans lesquelz biens ame ne peut merir  
+N'auoir les cieulx, le n'en suis iungleresse.  
+En ceste foy vueil viure et mourir.  
+A vostre Filz dictes que suis sienne;  
+De luy soyent mes pechiez aboluz:  
+Pardonne moy comme à l'Egipcienne,  
+Ou comme il feist au clerc Théophilus,  
+Lequel par vous fut quitte et absoluz,  
 Combien qu'il eust au deable fait promesse.
 
-Ballade que Villon feit à la requeste de sa mère
-Preseruez moy, que ne face iamais ce,
-Vierge portant, sans rompure encourir,
-Le sacrement qu'on célèbre à la messe.
+Ballade que Villon feit à la requeste de sa mère  
+Preseruez moy, que ne face iamais ce,  
+Vierge portant, sans rompure encourir,  
+Le sacrement qu'on célèbre à la messe.  
 En ceste foy vueil viure et mourir.
 
 Femme suis pourette et ancienne,
@@ -47,12 +47,12 @@ En ceste foy vueil viure et mourir.
 
 ENVOI
 
-Vous portastes, digne Vierge, princesse,
-Jesus régnant, qui n'a ne fin ne cesse.
-Le Tout-Puissant, prenant nostre foiblesse,
-Laissa les cieulx et nous vint secourir,
-Offrit à mort sa très chiere ieunesse.
-Nostre Seigneur tel est, tel le confesse,
+Vous portastes, digne Vierge, princesse,  
+Jesus régnant, qui n'a ne fin ne cesse.  
+Le Tout-Puissant, prenant nostre foiblesse,  
+Laissa les cieulx et nous vint secourir,  
+Offrit à mort sa très chiere ieunesse.  
+Nostre Seigneur tel est, tel le confesse,  
 En ceste foy vueil viure et mourir.
 
 Ces lettres ont été publiées dans l'Athenaeum du
@@ -1564,166 +1564,166 @@ mais non avec têtu, etc. Tout cela n'empêche pas que
 je ne me reproche ces licences, et que sans trouver des
 vers moins bons pour manquer à cette règle, je ne travaille de tout mon cœur à y conformer les vers que
 
-[p. 79] — Pécheurs si ces vagues décombres
-Furent bien Armor, nul de vous
-N'a-t-il vu, vers l'heure des ombres,
-Madame Azénor à genoux ? —
-Monsieur nous l'avons vue: où penche
-Ce mur noir fouetté par le grain.
-Front pâle, et l'air pourtant serein.
-Il Un jour d'août arrive une troupe
-D'envoyés du sang de Trégor.
-On voit des housses sur la croupe
+[p. 79] — Pécheurs si ces vagues décombres  
+Furent bien Armor, nul de vous  
+N'a-t-il vu, vers l'heure des ombres,  
+Madame Azénor à genoux ? —  
+Monsieur nous l'avons vue: où penche  
+Ce mur noir fouetté par le grain.  
+Front pâle, et l'air pourtant serein.  
+Il Un jour d'août arrive une troupe  
+D'envoyés du sang de Trégor.  
+On voit des housses sur la croupe  
 Des chevaux gris harnachés d'or.
 
-[p. 80] Descend l'homme de l'échauguette: es
-— Sire ils sont là de manteaux bleus
-Une douzaine, dit la guette;
-Faut-il ouvrir? — Ouvre parbleu! Fais dresser dans ma salle haute
-Une table pour eux et moi.
-C'est de Dieu que viennent les hôtes:
-Quiconque est roi reçoive en roi!:
-— Seigneur notre roi nous envoie
-Vous demander un cher trésor:
-Pour son fils ravir votre joie,
-Votre fille dame Azénor.
-— Ab! Messieurs de tout mon cœur. Elle,
-Elle est le regard de mes yeux.;
-On le dit beau, ma fille est belle
-Un vrai couple de rois, messieurs!
-La noce dura deux semaines, À
-Officiait l'évêque d'Ys;
-Quinze jours la danse se mène:
+[p. 80] Descend l'homme de l'échauguette: es  
+— Sire ils sont là de manteaux bleus  
+Une douzaine, dit la guette;  
+Faut-il ouvrir? — Ouvre parbleu! Fais dresser dans ma salle haute  
+Une table pour eux et moi.  
+C'est de Dieu que viennent les hôtes:  
+Quiconque est roi reçoive en roi!:  
+— Seigneur notre roi nous envoie  
+Vous demander un cher trésor:  
+Pour son fils ravir votre joie,  
+Votre fille dame Azénor.  
+— Ab! Messieurs de tout mon cœur. Elle,  
+Elle est le regard de mes yeux.;  
+On le dit beau, ma fille est belle  
+Un vrai couple de rois, messieurs!  
+La noce dura deux semaines, À  
+Officiait l'évêque d'Ys;  
+Quinze jours la danse se mène:  
 Des harpes, comme en Paradis.
 
-[p. 81] — Maintenant veux-tu, ma mignonne,
-Veux-tu nous en venir chez nous?
-— Seigneur, que mon seigneur ordonne:
-Où vit mon roi, vivre m'est doux.
-Quand elle vit la belle fille,
-La belle-mère en étrangla.
-— C'est fini! Toute la famille
-Va choyer ce béjaune-là.
-Tout nouveau tout beau. Bah qu'y faire?
-Ces jeunesses... Malheur aux vieux!
-Les clefs neuves on les préfère.
-Pourtant les vieilles ouvrent mieux.
-Avant huit mois — à mer ! montagne !
-Huit mois d'amour! à temps jaloux! —
-La vieille dit: C'est bon, Bretagne,
-De garder la lune du loup?
-Nigaud, n'auras-tu pas d'oreilles
-Si tu n'as pas d'yeux? Casse-cou,
-Sot! Le renard pille tes treilles,
+[p. 81] — Maintenant veux-tu, ma mignonne,  
+Veux-tu nous en venir chez nous?  
+— Seigneur, que mon seigneur ordonne:  
+Où vit mon roi, vivre m'est doux.  
+Quand elle vit la belle fille,  
+La belle-mère en étrangla.  
+— C'est fini! Toute la famille  
+Va choyer ce béjaune-là.  
+Tout nouveau tout beau. Bah qu'y faire?  
+Ces jeunesses... Malheur aux vieux!  
+Les clefs neuves on les préfère.  
+Pourtant les vieilles ouvrent mieux.  
+Avant huit mois — à mer ! montagne !  
+Huit mois d'amour! à temps jaloux! —  
+La vieille dit: C'est bon, Bretagne,  
+De garder la lune du loup?  
+Nigaud, n'auras-tu pas d'oreilles  
+Si tu n'as pas d'yeux? Casse-cou,  
+Sot! Le renard pille tes treilles,  
 Et ton nid loge le coucou.
 
-[p. 82] — Merci madame. Ah! fini d'elle.
-La perfide! Gueuse en prison!
-Seules les mères sont fidèles.
-Dans trois jours au feu ce poison!
-III
-Quand le vieux roi sut la nouvelle,
-Il pleura, — pleura! pauvre roi:
-— Vieil imprudent! fou sans cervelle!
-Malheur à moi! malheur à moi!
-A l'heure où rentre la flottille
-Des pêcheurs par les soirs sereins:
-— Est-ce qu'on m'a brûlé ma fille,
-Ou vit-elle encore, marins?
-— Elle n'est pas brûlée encore,
-Seigneur, on la brûle demain.
-Dans sa tour, captive sonore,
-Nous l'entendîmes en chemin.
-Elle chantait sur la presqu'île,
-Dans l'ombre, oiseau mélodieux.
-Elle chantait un air tranquille:
+[p. 82] — Merci madame. Ah! fini d'elle.  
+La perfide! Gueuse en prison!  
+Seules les mères sont fidèles.  
+Dans trois jours au feu ce poison!  
+III  
+Quand le vieux roi sut la nouvelle,  
+Il pleura, — pleura! pauvre roi:  
+— Vieil imprudent! fou sans cervelle!  
+Malheur à moi! malheur à moi!  
+A l'heure où rentre la flottille  
+Des pêcheurs par les soirs sereins:  
+— Est-ce qu'on m'a brûlé ma fille,  
+Ou vit-elle encore, marins?  
+— Elle n'est pas brûlée encore,  
+Seigneur, on la brûle demain.  
+Dans sa tour, captive sonore,  
+Nous l'entendîmes en chemin.  
+Elle chantait sur la presqu'île,  
+Dans l'ombre, oiseau mélodieux.  
+Elle chantait un air tranquille:  
 — Pitié pour eux! pitié mon Dieu!
 
-[p. 83] Azénor se rend vers les bûches
-En chemise longue et pieds nus.
-L'essaim d'or vibre autour des ruches:
-Tels ses beaux cheveux ingénus.
-La foule pour la voir se hausse,
-On les entend bas se parler:
-— C'est un crime, une femme grosse!
-Un grand crime de la brûler.
-Le peuple pleure: Ah! pauvre père!
-Mais la chienne ardente après eux:
-— C'est œuvre pie, une vipère!
-De l'écraser avec ses œufs.
-Hohé! souffleurs, ho! de l'haleine!
-Hohé! soufflons, ho! des poumons. Soufflez, bons gars, à bouche pleine.
-Soufflions ce feu comme démons.
-J'ai beau souffler, j'y perds ma peine.
-Soufllez, soufflez. Qu'a-t-il ce feu?
-C'est du bois sec, monsieur, du frêne,
+[p. 83] Azénor se rend vers les bûches  
+En chemise longue et pieds nus.  
+L'essaim d'or vibre autour des ruches:  
+Tels ses beaux cheveux ingénus.  
+La foule pour la voir se hausse,  
+On les entend bas se parler:  
+— C'est un crime, une femme grosse!  
+Un grand crime de la brûler.  
+Le peuple pleure: Ah! pauvre père!  
+Mais la chienne ardente après eux:  
+— C'est œuvre pie, une vipère!  
+De l'écraser avec ses œufs.  
+Hohé! souffleurs, ho! de l'haleine!  
+Hohé! soufflons, ho! des poumons. Soufflez, bons gars, à bouche pleine.  
+Soufflions ce feu comme démons.  
+J'ai beau souffler, j'y perds ma peine.  
+Soufllez, soufflez. Qu'a-t-il ce feu?  
+C'est du bois sec, monsieur, du frêne,  
 Qu'est-ce qu'il a ce bois, bon Dieu?
 
-[p. 84] — C'est vrai, pas même une étincelle,
-Fait le juge de Goello;
-Ce bois, démon, tu l'ensorcelles:
-Ah! tu ne brûles pas: à l'eau!
-— Un canot sur la mer, regarde
-Sans mât, sans rame, infortuné!:
-IL porte sur la mer hagarde
-Une femme et son nouveau-né.
-Et la mère sur cette tombe
-L'allaite, pauvre petit ver,:
-Suspendu, comme une colombe
-Au bord d'une conque de mer.
-Écoutez! elle chante. Etrange
-Sur la mer sa voix retentit
-— Dors, mon amour! va dors, pauvre ange!
-Fais dodo, mon pauvre petit.
-Que ton père te vit si frêle!.…
-Mais ton père est perdu, chétif.
-Or son ange, droit derrière elle,
+[p. 84] — C'est vrai, pas même une étincelle,  
+Fait le juge de Goello;  
+Ce bois, démon, tu l'ensorcelles:  
+Ah! tu ne brûles pas: à l'eau!  
+— Un canot sur la mer, regarde  
+Sans mât, sans rame, infortuné!:  
+IL porte sur la mer hagarde  
+Une femme et son nouveau-né.  
+Et la mère sur cette tombe  
+L'allaite, pauvre petit ver,:  
+Suspendu, comme une colombe  
+Au bord d'une conque de mer.  
+Écoutez! elle chante. Etrange  
+Sur la mer sa voix retentit  
+— Dors, mon amour! va dors, pauvre ange!  
+Fais dodo, mon pauvre petit.  
+Que ton père te vit si frêle!.…  
+Mais ton père est perdu, chétif.  
+Or son ange, droit derrière elle,  
 Pilotait des ailes l'esquif.
 
-[p. 85] Sur Armor plane une épouvante.
-Au pied des murs pleins de rumeur
-Les hêtres que l'ombre âpre évente
-Parlent! La vieille reine meurt.
-— Mon fils! l'enfer s'ouvre. Ah torture.
-Dieu! l'affreux secret m'étouffait.
-Idiot, ta femme était pure.
-Qu''ai-je fait, hélas! qu'ai-je fait?
-Alors comme un hideux reptile,
-Sa face, orbe terreux et brut,
-Crache une langue à double style,
-Qui la piquant, elle mourut.
-Aussitôt s'en court le crédule.
-Sept ans la mer, du sud au nord,
-Flot à flot, verte ou bleue, ondule
-Sous la nef quêtant Azénor.
-Dans tous les ports, Chypre, Surate,
-Rome, désir du pèlerin,
-Sousse, repaire du pirate,
+[p. 85] Sur Armor plane une épouvante.  
+Au pied des murs pleins de rumeur  
+Les hêtres que l'ombre âpre évente  
+Parlent! La vieille reine meurt.  
+— Mon fils! l'enfer s'ouvre. Ah torture.  
+Dieu! l'affreux secret m'étouffait.  
+Idiot, ta femme était pure.  
+Qu''ai-je fait, hélas! qu'ai-je fait?  
+Alors comme un hideux reptile,  
+Sa face, orbe terreux et brut,  
+Crache une langue à double style,  
+Qui la piquant, elle mourut.  
+Aussitôt s'en court le crédule.  
+Sept ans la mer, du sud au nord,  
+Flot à flot, verte ou bleue, ondule  
+Sous la nef quêtant Azénor.  
+Dans tous les ports, Chypre, Surate,  
+Rome, désir du pèlerin,  
+Sousse, repaire du pirate,  
 Parut le pilote chagrin.
 
-[p. 86] Tant qu'il aborde à la grande île.
-Un enfant gréait, doux minois,.
-Au bord d'une grève d'idylle,
-D'un fil la coque d'une noix.
-Blond, les yeux bleus, — les yeux des vagues,
-Les yeux d'Azénor, dirait-on
-Et voilà que des larmes vagues
-Germent dans l'âme du Breton.
-— Ta maman, mignon, que fait-elle?
+[p. 86] Tant qu'il aborde à la grande île.  
+Un enfant gréait, doux minois,.  
+Au bord d'une grève d'idylle,  
+D'un fil la coque d'une noix.  
+Blond, les yeux bleus, — les yeux des vagues,  
+Les yeux d'Azénor, dirait-on  
+Et voilà que des larmes vagues  
+Germent dans l'âme du Breton.  
+— Ta maman, mignon, que fait-elle?  
 — C'est laveuse, monsieur, qu'elle est.
 
-Voilà son battoir qui martèle
-La lessive au bord du galet.
-— Et ton père, enfant? — Chut! mon père
-C'est Dieu. Voilà, c'est un secret: à
-L'autre est mort. Mais il faut se taire,
-Voyez-vous: maman pleurerait.
-Et l'homme dont la gorge anhèle
-Courait: et l'enfant caressant
-Avait pris la main paternelle,
+Voilà son battoir qui martèle  
+La lessive au bord du galet.  
+— Et ton père, enfant? — Chut! mon père  
+C'est Dieu. Voilà, c'est un secret: à  
+L'autre est mort. Mais il faut se taire,  
+Voyez-vous: maman pleurerait.  
+Et l'homme dont la gorge anhèle  
+Courait: et l'enfant caressant  
+Avait pris la main paternelle,  
 Et dans leurs mains bouillait leur sang.
 
-Maman! maman! c'est lui! regarde,
+Maman! maman! c'est lui! regarde,  
 Papa que nous avions perdu!
 
 — Gens de mer, gloire à Dieu! Dieu garde

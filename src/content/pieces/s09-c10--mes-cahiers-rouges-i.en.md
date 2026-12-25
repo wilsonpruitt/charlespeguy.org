@@ -36,14 +36,14 @@ How beautiful it was, that pension Laveur, where Gambetta came, where Courbet sa
 
 And the cabaret on the Rue Dauphine, where Vermersch and Verlaine tuned their viols...; for the terrible author of *The Incendiaries* was, at heart, only a Rossel of Parnassus, impatient for literary glory, as the other was for promotion. And the brasserie Müller, neighbor of that boarding house on the Rue Vavin, where Vermersch conducted his love affairs, broadcast by the most charming strophe of his *Grand Testament* in imitation of Villon:
 
-If gold loafs about in my vest,
-Let it be taken to Rachel, a girl
-Who lives alone, without family,
+If gold loafs about in my vest,  
+Let it be taken to Rachel, a girl  
+Who lives alone, without family,  
 And lodges near the Châtelet.
 
-She is pretty and disreputable;
-She has blue eyes, large and mocking,
-And of the queens of my heart
+She is pretty and disreputable;  
+She has blue eyes, large and mocking,  
+And of the queens of my heart  
 She is the one I loved best!
 
 Nor do I forget, rest assured, Vuillaume -- the brasserie de l'Union, the brasserie on the Rue Monsieur-le-Prince, kept by Théodore, where one met, with Vallès still, with Courbet always, with Vermersch of course, the poets Glatigny, Lemoyne, Mérat, and d'Hervilly, the draftsman Félix Régamey, the engraver Cattelain, chief of security under the Commune, Castagnary the art critic, and Pierre Dupont, from whose mouth songs no longer issued except like gold coins from a crumbling coffer.

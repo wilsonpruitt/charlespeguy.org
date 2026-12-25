@@ -95,29 +95,29 @@ Rising regularly at six, he was in the habit of working until eight; then he att
 
 It is very characteristic of Robespierre to see him, already at this period, the supporter of the oppressed and the avenger of innocence unjustly pursued, as he always was during his short existence. The proof lies in a series of cases argued by him from the first days of his return to Arras. Thus he preserved for an old servant of his friend Carnot a legacy that was disputed by a powerful and high-ranking party; he successfully took up the defense of a young seamstress against a monk of the very powerful convent of Saint-Sauveur d'Anchin; he attacked, in the name of tolerance, the will of a man who, having become Protestant, wished to disinherit his Catholic relatives in order to give his fortune to a pious foundation; and he argued, finally, for a person condemned by the Saint-Omer tribunal to remove a lightning rod placed on his house: he sustained this case despite the ill will of the inhabitants, narrowly bigoted, who saw in the establishment of this lightning rod an affront to divine wisdom. (1) In a word, Dubois de Fosseux does not exaggerate when he thus sings of Robespierre in 1784:
 
-Into my arms fly with assurance,
-Support of the wretched, avenger of innocence,
-You live for virtue, for sweet friendship,
+Into my arms fly with assurance,  
+Support of the wretched, avenger of innocence,  
+You live for virtue, for sweet friendship,  
 And you may claim of my heart the half.
 
 (1) On all these trials, many interesting details may be found in the well-documented book of M. E. Hamel (History of Robespierre, vol. I). M. Hamel also mentions the case argued by Robespierre in favor of poor peasants against their powerful lord, the bishop of Arras. — Translator's note.
 
 This humane and truly philanthropic spirit, which led him to undertake painful tasks with no hope of material reward, was seconded by a compelling eloquence. He knew how to win hearts and succeeded, in the purest language, in convincing everyone of the correctness of his views. One of his companions from the Society of the Rosati wrote, around this time, the following stanza:
 
-Oh! Redouble your attention!
-I hear the voice of Robespierre!
-This young rival of Amphion
+Oh! Redouble your attention!  
+I hear the voice of Robespierre!  
+This young rival of Amphion  
 Would soften a panther!
 
 It is not surprising that so rich a nature, in both the intellectual and the moral sense, should have made upon women the deepest impression. The testimonies of contemporaries expressly confirm it. He was, indeed, in social and epistolary relations with the most distinguished women of the city. We still possess a madrigal of delicate thought written by him around this period:
 
-Believe me, young and fair Ophelia,
-Whatever the world may say and despite your mirror,
-Content to be beautiful and to know it not,
-Keep always your modesty.
-Over the power of your charms
-Remain forever uneasy:
-You will be all the better loved
+Believe me, young and fair Ophelia,  
+Whatever the world may say and despite your mirror,  
+Content to be beautiful and to know it not,  
+Keep always your modesty.  
+Over the power of your charms  
+Remain forever uneasy:  
+You will be all the better loved  
 If you fear not to be loved at all.
 
 His reputation as an advocate earned him from the bishop of Arras a well-paid position as judge at the patrimonial and episcopal tribunal; but he sacrificed it some time later to his convictions, the day after he had been obliged to condemn to death, according to existing laws, a criminal whose offense was not in doubt. Indeed, he was already, at that period, an adversary of the death penalty.

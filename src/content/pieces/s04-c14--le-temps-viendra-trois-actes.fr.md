@@ -241,53 +241,53 @@ Que je meure comme Samson avec les Philistins! de.
 Que je meure aussi! LE
 Roulement de tambour.
 
-[p. 10] Que font-ils?
-— Ils font cercle autour de la place.
-— Ils abaissent notre drapeau! Ils vont hisser le
-leur.
-DEBORA
-Cela ne sera pas. Dieu, fais que cela ne soit pas!
-NOËMI, se levant
-Le miracle! Je le sens.
-DEBORA
-Prions. Elles s'agenouillent toutes. Nous vous attendons,
-Seigneur! Mon âme vous appelle dans la nuit!
-UNE FEMME
-Le pauvre ne sera point trompé dans son espérance!
-UNE AUTRE FEMME
-C'est le Seigneur qui blesse, et c'est lui qui
-guérit!
-DEBORA
-Écrase tes ennemis! Efface-les de la terre!
-Frappe!... Elles se taisent, frémissantes, les unes les mains jointes et
-levées, les autres couchées de tout leur corps à terre. —
-Debora, les bras en croix serrés sur sa poitrine, toute
-droite, les yeux droit devant elle, fixant Dieu.
-Au milieu du silence, s'élève au dehors le God save the king.
-— Elles se regardent, les unes avec désespoir, les autres
-avec accablement, l'enfant avec stupéfaction. La figure de
-la vieille Noëmi tremble. Debora a fermé les yeux; des
+[p. 10] Que font-ils?  
+— Ils font cercle autour de la place.  
+— Ils abaissent notre drapeau! Ils vont hisser le  
+leur.  
+DEBORA  
+Cela ne sera pas. Dieu, fais que cela ne soit pas!  
+NOËMI, se levant  
+Le miracle! Je le sens.  
+DEBORA  
+Prions. Elles s'agenouillent toutes. Nous vous attendons,  
+Seigneur! Mon âme vous appelle dans la nuit!  
+UNE FEMME  
+Le pauvre ne sera point trompé dans son espérance!  
+UNE AUTRE FEMME  
+C'est le Seigneur qui blesse, et c'est lui qui  
+guérit!  
+DEBORA  
+Écrase tes ennemis! Efface-les de la terre!  
+Frappe!... Elles se taisent, frémissantes, les unes les mains jointes et  
+levées, les autres couchées de tout leur corps à terre. —  
+Debora, les bras en croix serrés sur sa poitrine, toute  
+droite, les yeux droit devant elle, fixant Dieu.  
+Au milieu du silence, s'élève au dehors le God save the king.  
+— Elles se regardent, les unes avec désespoir, les autres  
+avec accablement, l'enfant avec stupéfaction. La figure de  
+la vieille Noëmi tremble. Debora a fermé les yeux; des  
 larmes coulent le long de ses joues.
 
-[p. 11] UNE FEMME s'approche craintivement de la fenêtre et regarde
-Le drapeau flotte!
-LA VIEILLE NOËMI, que ses servantes aident à se relever
-Ce sera pour plus tard.
-Elles se relèvent avec découragement. à
-Qu'attends-tu donc, ô Dieu?
-DEBORA
-Que nous agissions pour lui! où
-Elle se relève, indomptable.
-,. UNE SERVANTE, entrant, effrayée
-Leur général! Il entre dans la cour. Se
-Emmenez-moi!
-Elles disparaissent en silence.:
-Lord Clifford entre, suivi du docteur sir Thomas Miles et
-du soldat Owen.
-MILES, jetant, du seuil, un regard autour de la pièce
-Personne.
-CLIFFORD
-La porte se referme. Ils viennent de disparaître.
+[p. 11] UNE FEMME s'approche craintivement de la fenêtre et regarde  
+Le drapeau flotte!  
+LA VIEILLE NOËMI, que ses servantes aident à se relever  
+Ce sera pour plus tard.  
+Elles se relèvent avec découragement. à  
+Qu'attends-tu donc, ô Dieu?  
+DEBORA  
+Que nous agissions pour lui! où  
+Elle se relève, indomptable.  
+,. UNE SERVANTE, entrant, effrayée  
+Leur général! Il entre dans la cour. Se  
+Emmenez-moi!  
+Elles disparaissent en silence.:  
+Lord Clifford entre, suivi du docteur sir Thomas Miles et  
+du soldat Owen.  
+MILES, jetant, du seuil, un regard autour de la pièce  
+Personne.  
+CLIFFORD  
+La porte se referme. Ils viennent de disparaître.  
 [p. 12] ATOS La
 
 En traversant la cour, j'ai vu leurs silhouettes à
@@ -437,28 +437,28 @@ Pardon. — Quel âge avait-il?
 CLIFFORD
 Huit ans. — Et celui-ci? 008)
 
-DEBORA
-[p. 18] Six ans.
+DEBORA  
+[p. 18] Six ans.  
 CLIFFORD
 
-Il est plus fort que le mien.
-DEBORA
-Quand l'avez-vous perdu?
-CLIFFORD
-Il y a trois semaines.
-DEBORA
-Ici? Clifford fait signe que oui. Sa mère vit-elle encore?
-CLIFFORD
-Elle est morte avec lui.
-DEBORA remue les lèvres, semble pleine de pitié, et prête;
-à l'exprimer; puis elle se reprend
-Dieu est juste. Dieu est juste.
-CLIFFORD
-Vous êtes plus cruelle que nous, madame.
-Elle se tait. Avez-vous d'autres fils?
-DEBORA
-Deux autres plus âgés, de douze et quatorze ans.
-CLIFFORD
+Il est plus fort que le mien.  
+DEBORA  
+Quand l'avez-vous perdu?  
+CLIFFORD  
+Il y a trois semaines.  
+DEBORA  
+Ici? Clifford fait signe que oui. Sa mère vit-elle encore?  
+CLIFFORD  
+Elle est morte avec lui.  
+DEBORA remue les lèvres, semble pleine de pitié, et prête;  
+à l'exprimer; puis elle se reprend  
+Dieu est juste. Dieu est juste.  
+CLIFFORD  
+Vous êtes plus cruelle que nous, madame.  
+Elle se tait. Avez-vous d'autres fils?  
+DEBORA  
+Deux autres plus âgés, de douze et quatorze ans.  
+CLIFFORD  
 Où sont-ils?
 
 [p. 19] Ils se battent contre vous. NE
@@ -673,9 +673,9 @@ connaître ce qui suit:
 « I. — La sûreté personnelle et l'immunité de
 toute vexation sont garanties à la population non combattante... »
 
-Le général Graham entre sans frapper.
-MILES, se retournant
-Graham.
+Le général Graham entre sans frapper.  
+MILES, se retournant  
+Graham.  
 GRAHAM
 
 Pardon si je vous interromps. Des nouvelles
@@ -1249,13 +1249,13 @@ Et les gens du pays, comment les trouvez-vous?
 
 MRS.
 
-SIMPSON
-Oh! ils sont si gentils!
-LEWIS-BROWN
+SIMPSON  
+Oh! ils sont si gentils!  
+LEWIS-BROWN  
 Vos hôtes vous ont bien accueillis?
 
-SIMPSON TES [p. 49] à
-Admirablement.
+SIMPSON TES à  
+[p. 49] Admirablement.
 
 Qu'est-ce qu'ils vous ont dit? à
 
@@ -1363,17 +1363,17 @@ donne du sucre, le caresse, le regarde.
 
 [p. 52] LEWIS-BROWN
 
-Eh! voyez donc, mrs. Simpson. FFE ENS
-Et Ah! l'amour, qu'il est joli! quels beaux cheveux!
-Donnez-le moi.
-Tous s'empressent autour de l'enfant, qui se débat. me
-Non! — pas vous!
-Mt: Vous êtes son favori. MILES Parbleu! il lui donne des bonbons.
-LEWIS-BROWN :
-Ah! l'intrigant !
-SIMPSON
-Tenez, mon petit ange.;
-Le. bourrent l'enfant de gâteaux.
+Eh! voyez donc, mrs. Simpson. FFE ENS  
+Et Ah! l'amour, qu'il est joli! quels beaux cheveux!  
+Donnez-le moi.  
+Tous s'empressent autour de l'enfant, qui se débat. me  
+Non! — pas vous!  
+Mt: Vous êtes son favori. MILES Parbleu! il lui donne des bonbons.  
+LEWIS-BROWN :  
+Ah! l'intrigant !  
+SIMPSON  
+Tenez, mon petit ange.;  
+Le. bourrent l'enfant de gâteaux.  
 Comment vous appelez-vous?
 
 SIMPSON
@@ -1475,9 +1475,9 @@ Ils lèvent leurs verres.
 
 MRS.
 
-SIMPSON
-Oh! voyez! un piano! — Lawrence, vous qui
-(1) Discours du docteur Watson, du culte évangélique écossais.
+SIMPSON  
+Oh! voyez! un piano! — Lawrence, vous qui  
+(1) Discours du docteur Watson, du culte évangélique écossais.  
 (2) Discours de l'archevêque de Canterbury.
 
 [p. 57] jouez d'une façon si ravissante, faites-nous entendre
@@ -1513,10 +1513,10 @@ des sentinelles
 troupe de prisonz
 marcher plus vite
 
-LAN Quoi donc? 1 2 NSP RES
-Rien.
-Une autre tasse, maréchal? 11:10
-MA la patrie!
+LAN Quoi donc? 1 2 NSP RES  
+Rien.  
+Une autre tasse, maréchal? 11:10  
+MA la patrie!  
 FES La terre — six pieds de terre. SEE
 
 ACTE II
@@ -1813,22 +1813,22 @@ Hérode! Hérode!... LAWRENCE Ils l'invectivent.
 
 [p. 70] Ne Du TAPER
 
-Il n'aurait pas dû se montrer là.
-CLODDS
-Il marche à petits pas au milieu des mains menaçantes, et des hurlements.;
-LAWRENCE
-Il est inaccessible à la pitié.
-SIMPSON, mécontent
-Ce n'est pas convenable. Ce n'était pas là sa place.
-MILES
-Elles vont le déchirer.
-RICHARD CARNBY
-Ah! la gueuse! avez-vous? vu Elle lui a jeté de la
-boue !
-SOLDATS
-Gredine!
-Un des soldats met son fusil en joue.
-RICHARD CARNBY
+Il n'aurait pas dû se montrer là.  
+CLODDS  
+Il marche à petits pas au milieu des mains menaçantes, et des hurlements.;  
+LAWRENCE  
+Il est inaccessible à la pitié.  
+SIMPSON, mécontent  
+Ce n'est pas convenable. Ce n'était pas là sa place.  
+MILES  
+Elles vont le déchirer.  
+RICHARD CARNBY  
+Ah! la gueuse! avez-vous? vu Elle lui a jeté de la  
+boue !  
+SOLDATS  
+Gredine!  
+Un des soldats met son fusil en joue.  
+RICHARD CARNBY  
 Tire donc!
 
 Au milieu des vociférations, Clifford paraît au fond de la
@@ -2045,11 +2045,11 @@ sous la roue d'un chariot.
 
 CLIFFORD
 
-[p. 80] Et si votre foi se trompe? Si Dieu vous a abandonnés?
-DEBORA
-Cela ne se peut. Il n'y aurait pas de Dieu.
-CLIFFORD
-Qui sait?
+[p. 80] Et si votre foi se trompe? Si Dieu vous a abandonnés?  
+DEBORA  
+Cela ne se peut. Il n'y aurait pas de Dieu.  
+CLIFFORD  
+Qui sait?  
 DEBORA
 
 Alors, il resterait nous. Bombardez nos villes,
@@ -2567,44 +2567,44 @@ souffrir, eux aussi.
 
 OWEN
 
-[p. 100] Il vaut mieux souffrir et avoir été, — pas vrai?
-ALAN
-Peut-être bien. Mais je ne sais pas pourquoi.
-OWEN
-Moi non plus. Mais je sens ça.
-ALAN
-Comme tout est difficile à comprendre, tout!
-Il montre machinalement le ciel et la plaine.
-Un silence.
-OWEN
-Il ne faut pas laisser éteindre le feu. ii remue le
-brasier. On est trempé par la pluie, tout le jour. Et
-quand le soleil vient de se coucher, il vous tombe
-une glace sur les épaules.
-ALAN
-Regarde là-bas, Owen.
-OWEN
-Des feux sur les collines. C'est l'ennemi.
-ALAN
-Des feux comme chez nous. Ils se faisaient signe,
+[p. 100] Il vaut mieux souffrir et avoir été, — pas vrai?  
+ALAN  
+Peut-être bien. Mais je ne sais pas pourquoi.  
+OWEN  
+Moi non plus. Mais je sens ça.  
+ALAN  
+Comme tout est difficile à comprendre, tout!  
+Il montre machinalement le ciel et la plaine.  
+Un silence.  
+OWEN  
+Il ne faut pas laisser éteindre le feu. ii remue le  
+brasier. On est trempé par la pluie, tout le jour. Et  
+quand le soleil vient de se coucher, il vous tombe  
+une glace sur les épaules.  
+ALAN  
+Regarde là-bas, Owen.  
+OWEN  
+Des feux sur les collines. C'est l'ennemi.  
+ALAN  
+Des feux comme chez nous. Ils se faisaient signe,  
 de montagne en montagne.
 
-[p. 101] Et les cornemuses se répondaient dans la nuit.
-ALAN Et les cloches des vaches, tu te rappelles, Owen?
-OWEN
-On croyait les entendre passer autour de soi.
-Elles sortaient des lacs et des herbes de la prairie.
-ALAN
-Les lacs! Les étoiles fourmillaient dedans.
-C'était comme des poissons.
-OWEN
-Comme on est loin, Alan! — Et pourquoi est-on venu?
-ALAN
-Pourquoi?
-UN SOUS-OFFICIER, appelant
-Alan! Alan se lève sans répondre, OWEN
-Tu t'en vas?
-ALAN
+[p. 101] Et les cornemuses se répondaient dans la nuit.  
+ALAN Et les cloches des vaches, tu te rappelles, Owen?  
+OWEN  
+On croyait les entendre passer autour de soi.  
+Elles sortaient des lacs et des herbes de la prairie.  
+ALAN  
+Les lacs! Les étoiles fourmillaient dedans.  
+C'était comme des poissons.  
+OWEN  
+Comme on est loin, Alan! — Et pourquoi est-on venu?  
+ALAN  
+Pourquoi?  
+UN SOUS-OFFICIER, appelant  
+Alan! Alan se lève sans répondre, OWEN  
+Tu t'en vas?  
+ALAN  
 C'est mon tour de faction. ME,
 
 ter"
@@ -2749,10 +2749,10 @@ commander aux plus faibles: c'est la morale.
 
 Un grand silence.
 
-SOLDAT, à mi-voix, montrant l'espace autour d'eux. —
-Comme c'est grand, tout ça! On est perdu.
-Silence.
-OWEN, gravement
+SOLDAT, à mi-voix, montrant l'espace autour d'eux. —  
+Comme c'est grand, tout ça! On est perdu.  
+Silence.  
+OWEN, gravement  
 Les plus forts, camarade? Qui est le plus fort?
 
 [p. 107] Il ne faut pas dire ça. On est toujours plus faible
@@ -3218,9 +3218,9 @@ Voilà pourquoi, Miles, je vous ai demandé; il faut
 me promettre. Surveillez-moi; et si ma volonté fléchissait une minute, rendez-moi ce service, brûlez
 moi la cervelle. Vous m'avez compris?
 
-MILES
-Oui.
-[p. 125] CLIFFORD
+MILES  
+Oui.  
+[p. 125] CLIFFORD  
 Vous promettez ?
 
 MILES, après un court silence
@@ -3458,9 +3458,9 @@ Dieu, tu n'en as pas le droit.
 
 MRS.
 
-SIMPSON
-Dieu est avec la force et avec la vertu.
-DEBORA
+SIMPSON  
+Dieu est avec la force et avec la vertu.  
+DEBORA  
 Dieu est avec ceux qui souffrent pour la justice.
 
 MRS.
@@ -3766,11 +3766,11 @@ Laissez-la.
 
 MILES
 
-De la toile.
-DEBORA
-Je vais en chercher.
-Elle court dans la maison. CLIFFORD
-Apportez-moi l'enfant.
+De la toile.  
+DEBORA  
+Je vais en chercher.  
+Elle court dans la maison. CLIFFORD  
+Apportez-moi l'enfant.  
 On apporte le petit David, qui a peur, se débat, et pleure.
 
 DAVID

@@ -288,8 +288,8 @@ Une flamme percera des ténèbres éternelles.
   
   
 Le prêtre dit.  
-Ministre de Dieu le prêtre dit
-Le Rte ; :
+Ministre de Dieu le prêtre dit  
+Le Rte ; :  
 *Quelles sont les trois vertus théologales ?*  
   
 L’enfant répond :  
@@ -639,7 +639,7 @@ Jusqu’à la résurrection des corps son corps ainsi reposera.
 Il pense avec tendresse à ce temps où on n’aura pas besoin de lui.  
 Et où ça ira tout de même.  
 Parce qu’il y en aura d’autres.  
-Qui porteront la même charge. EU
+Qui porteront la même charge. EU  
 Et qui peut-être, et qui sans doute la porteront mieux.  
   
 Il pense avec tendresse à ce temps où il ne sera plus.  
@@ -992,7 +992,7 @@ Enfants près de qui les plus grands saints ne sont que vieillesse et décrépit
 Nous savons bien pourquoi.  
 Un regard, un mot de vous fait plier les plus dures têtes.  
 Vous êtes les maîtres et nous le savons bien.  
-Nous savons bien pourquoi. Va
+Nous savons bien pourquoi. Va  
 Vous êtes tous des enfants Jésus.  
   
   

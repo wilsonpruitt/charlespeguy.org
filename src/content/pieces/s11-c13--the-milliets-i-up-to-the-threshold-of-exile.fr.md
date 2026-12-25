@@ -28,9 +28,9 @@ Dans le moi que je sais et que j'ai reçu d'eux,
 La part que j'ai fournie est un grain de poussière,
 Cet atome est à moi, le reste est aux aïeux.
 
-Nous pensons leurs désirs, leurs espoirs, leurs colères,
-Nous revivons ainsi tout ce qu'ils ont vécu;
-C'est en vain que le temps nous a ravi nos pères,
+Nous pensons leurs désirs, leurs espoirs, leurs colères,  
+Nous revivons ainsi tout ce qu'ils ont vécu;  
+C'est en vain que le temps nous a ravi nos pères,  
 Ils sont encore en nous, et le temps est vaincu. »
 
 LÉONCE GUIMBERTEAU: le Devenir humain.
@@ -104,11 +104,11 @@ J'aime la chevelure
 Dont la noire parure Se sépare en bandeaux, Puis doucement s'arrange
 Autour de ton front d'ange
 
-[p. 20] De tes seize ans parée
-Et de joie enivrée,
-Lorsque tu viens au bal,
-J'aime la rose blanche
-Dont la tige se penche
+[p. 20] De tes seize ans parée  
+Et de joie enivrée,  
+Lorsque tu viens au bal,  
+J'aime la rose blanche  
+Dont la tige se penche  
 Sur ton front virginal. (1)
 
 Ne croirait-on pas voir un portrait peint par Winterhalter? Plus loin, on dirait un croquis de Viollet-le-Duc.
@@ -140,14 +140,14 @@ Rase en glissant les bords où leur cours se dessine.
 
 [p. 21] était pas invité! Enfer et malédiction! Désespoir et jalousie!
 
-Lorsqu'au milieu des jeux, des ris, des danses folles,
-Les hommes, à l'envi, vers toi se presseront,
-Ton oreille entendra de bien douces paroles,
+Lorsqu'au milieu des jeux, des ris, des danses folles,  
+Les hommes, à l'envi, vers toi se presseront,  
+Ton oreille entendra de bien douces paroles,  
 Qui feront de plaisir rougir ton jeune front.
 
-Alors songe parfois que, loin de cette fête,
-Loin de tout le bonheur que le monde promet,
-Il est un cœur aimant, une âme de poète,
+Alors songe parfois que, loin de cette fête,  
+Loin de tout le bonheur que le monde promet,  
+Il est un cœur aimant, une âme de poète,  
 Qui te chante tout bas et t'adore en secret.
 
 Il faudrait raconter les prodiges de diplomatie, les visites, les flatteries, les intrigues employées par le jeune sous-lieutenant pour se faire inviter chez madame de Marescot. Elle riait la vieille dame en faisant languir le soupirant. Sa qualité d'excellent valseur lui ouvrit enfin les portes.
@@ -156,39 +156,39 @@ Une page naïve du candide Bernardin de Saint-Pierre nous décrit des réunions 
 
 «... il est d'usage que les demoiselles de la même société s'invitent tour à tour à des assemblées. Elles se rendaient avec leur mère chez celle qui les a invitées. Colacé leur sert du café à la crème, avec toutes sortes de pâtisseries et de confitures faites de sa main. Tantôt elle dévoile à leurs yeux, sur une grande pièce de tapisserie, à laquelle elle travaille jour et nuit, des forêts de saules toujours verts qu'elle a plantés elle-même, et des ruisseaux de moire qu'elle a fait couler avec son aiguille. Tantôt elle marie sa voix au son du clavecin, et semble réunir dans son appartement tous les oiseaux des bocages. Elle invite ses compagnes à chanter à leur tour. C'est alors que les doges redoublent: leurs mères, comblées de joie, s'applaudissent en secret, comme Niobé, [p. 22] des louanges données à leurs filles. Quelques officiers en uniforme et en bottes, échappés furtivement de leurs exercices, viennent jouir parmi elles d'un instant de calme délicieux; et pendant que chacune d'elles espère trouver dans l'un d'eux son protecteur et son ami, chacun d'eux soupire après la compagne qui doit adoucir un jour, par le charme des talents domestiques, la rigueur des travaux militaires. »
 
-Les flambeaux pâlissaient, et l'élégante foule,
-Désertant les salons comme une eau qui s'écoule,
-De la fin des plaisirs a donné le signal.
-Et vous êtes partie, encor fraîche et rieuse,
-Mais oubliant, hélas! peut-être dédaigneuse,
+Les flambeaux pâlissaient, et l'élégante foule,  
+Désertant les salons comme une eau qui s'écoule,  
+De la fin des plaisirs a donné le signal.  
+Et vous êtes partie, encor fraîche et rieuse,  
+Mais oubliant, hélas! peut-être dédaigneuse,  
 Votre joli bouquet de bal.
 
-Moi, je l'ai recueilli. D'une main attentive
-Je l'ai mis rafraîchir dans une eau pure et vive,
-Après l'avoir couvert d'un long baiser brûlant.
-Et j'ai vu chaque fleur, sur sa tige flétrie,
-Reprendre son éclat et renaître à la vie
+Moi, je l'ai recueilli. D'une main attentive  
+Je l'ai mis rafraîchir dans une eau pure et vive,  
+Après l'avoir couvert d'un long baiser brûlant.  
+Et j'ai vu chaque fleur, sur sa tige flétrie,  
+Reprendre son éclat et renaître à la vie  
 Comme par un enchantement.
 
-Ce bouquet d'éveille, qu'il m'eût été plus doux
-De l'obtenir d'un cœur touché de ma constance,
-Comme un symbole heureux de joie et d'espérance
+Ce bouquet d'éveille, qu'il m'eût été plus doux  
+De l'obtenir d'un cœur touché de ma constance,  
+Comme un symbole heureux de joie et d'espérance  
 Que l'on reçoit à deux genoux!
 
 Puis, quand les fleurs se sont fanées, le poète continue sur un ton plus grave:
 
-Eh bien! je t'aime ainsi, pâle et triste relique,
-Quand je tourne vers toi mon œil mélancolique,
-Il s'échappe un soupir de mon cœur oppressé;
-Une larme, parfois, vient mouiller ma paupière,
-C'est que je songe alors à ta splendeur première,
+Eh bien! je t'aime ainsi, pâle et triste relique,  
+Quand je tourne vers toi mon œil mélancolique,  
+Il s'échappe un soupir de mon cœur oppressé;  
+Une larme, parfois, vient mouiller ma paupière,  
+C'est que je songe alors à ta splendeur première,  
 A ton éclat trop tôt passé.
 
-[p. 23] C'est que je vois en toi la plus fidèle image
-De nos illusions, des rêves du bel âge,
-De ces beaux songes d'or que l'on fait à vingt ans,
-Brillants comme les fleurs, comme elles éphémères,
-Et qu'on voit s'envoler, hélas! tristes chimères,
+[p. 23] C'est que je vois en toi la plus fidèle image  
+De nos illusions, des rêves du bel âge,  
+De ces beaux songes d'or que l'on fait à vingt ans,  
+Brillants comme les fleurs, comme elles éphémères,  
+Et qu'on voit s'envoler, hélas! tristes chimères,  
 Sur l'aile froide des autans.
 
 Jeudi 12 juillet 1838. — Visite à madame de Marescot, confidence proposée et « reçûte ».
@@ -231,18 +231,18 @@ Bientôt le jeune officier dut quitter Montoire pour aller en garnison à Vendô
 
 [p. 27] quoi j'ai éprouvé une impression douloureuse. C'est le regret, hélas! Bientôt je ne pourrai plus la voir... Et personne à qui confier mes peines! Les cœurs amis en qui j'espérais de trouver ma douleur, m'ont paru tellement froids, que je l'ai renfermée en moi-même.
 
-Plus je l'aime, ô mon Dieu! plus je suis misérable,
-Dans son brillant chemin je passe inaperçu;
-En vain je la supplie, elle est inexorable,
+Plus je l'aime, ô mon Dieu! plus je suis misérable,  
+Dans son brillant chemin je passe inaperçu;  
+En vain je la supplie, elle est inexorable,  
 Et ce que j'ai souffert pourtant elle l'a su.
 
-Tout bonheur ici-bas repose sur le sable;
-Mon espoir du matin n'ague soir est déçu;
-De ses refus amers le cruel m'accable,
+Tout bonheur ici-bas repose sur le sable;  
+Mon espoir du matin n'ague soir est déçu;  
+De ses refus amers le cruel m'accable,  
 Et j'aurai tout donné sans avoir rien reçu.
 
-Je demandais si peu pour chérir l'existence,
-Si peu pour être heureux: une ombre d'espérance,
+Je demandais si peu pour chérir l'existence,  
+Si peu pour être heureux: une ombre d'espérance,  
 Un seul mot de pitié... qui n'est venu jamais!
 
 Ai-je malgré moi mériter votre blâme?
@@ -271,15 +271,15 @@ Dimanche. — Dansé la première contredanse avec mademoiselle Louise pour vis-
 
 La soirée terminée, madame de Tucé m'a prié d'aller chercher le manteau de sa fille. Dans la joie mêlée de surprise que ces mots m'ont causée, je suis parti comme un fou, sans prendre, je crois, le temps de répondre. Le domestique courait après le cheval qui s'était échappé à travers les arbres en abandonnant la voiture. Les manteaux n'y étaient pas. Heureux dire cela à madame de Tucé. Puis, je suis revenu en hâte auprès du domestique qui m'a montré le manteau et le châle assis sur un banc de pierre. Je les ai pris, on m'a remercié, et les voilà parties. Ma voiture de louage s'est trouvée derrière la leur pendant tout le trajet... Et c'a été la fin de mon bonheur.
 
-Maudissant son absence
-Je la voyais en rêve,
+Maudissant son absence  
+Je la voyais en rêve,  
 Mais mon bonheur s'achève,
 
-Tout s'embellit, se dore,
-S'anime et se colore
-De ce rayon d'espoir.
-Caché dans la verdure,
-Le gai ruisseau murmure:
+Tout s'embellit, se dore,  
+S'anime et se colore  
+De ce rayon d'espoir.  
+Caché dans la verdure,  
+Le gai ruisseau murmure:  
 Tu vas bientôt la voir!...
 
 Mon ami C... a dit à mademoiselle Ch... que j'étais très amoureux de mademoiselle de Tucé, que j'avais fait des vers pour elle, et qu'il les avait déjà mis en musique.
@@ -308,70 +308,70 @@ Si je passe sur le grave inconvénient de marier Louise avant ses dix-huit ans a
 
 Décembre est venu, mais l'amoureux brave la pluie et la neige. Le poète écrit à un ami:
 
-Vois-tu, si tu n'as pas, une fois en ta vie,
-Éprouvé de l'amour la puissance magique,
-Tu ne comprendras pas l'ineffable bonheur,
-L'indicible plaisir qui vous remplit le cœur,
-Le Dimanche à midi, quand, quittant la semaine,
-On s'élance à cheval tout à travers la plaine,
-Au galop, plein d'espoir, ivre d'amour. Souvent
-Lorsque tombe la pluie et que souffle le vent,
-Pour passer, ruisselant, sur un ouvrier qui fume
-Et qui mâche en courbant son mors blanchi d'écume,
-Devant une fenêtre, où l'on verre soudain
-Un rideau, soulevé par une blanche main,
-Puis, vous apparaître le gracieux visage
-D'une enfant aux yeux bleus qui, de votre passage
-Inquiète, attendait le moment désiré
+Vois-tu, si tu n'as pas, une fois en ta vie,  
+Éprouvé de l'amour la puissance magique,  
+Tu ne comprendras pas l'ineffable bonheur,  
+L'indicible plaisir qui vous remplit le cœur,  
+Le Dimanche à midi, quand, quittant la semaine,  
+On s'élance à cheval tout à travers la plaine,  
+Au galop, plein d'espoir, ivre d'amour. Souvent  
+Lorsque tombe la pluie et que souffle le vent,  
+Pour passer, ruisselant, sur un ouvrier qui fume  
+Et qui mâche en courbant son mors blanchi d'écume,  
+Devant une fenêtre, où l'on verre soudain  
+Un rideau, soulevé par une blanche main,  
+Puis, vous apparaître le gracieux visage  
+D'une enfant aux yeux bleus qui, de votre passage  
+Inquiète, attendait le moment désiré  
 Peut-être hélas trop lent à venir à son gré.
 
-[p. 32] Tu ne comprendras pas l'ivresse, le délire,
-La volupté qu'on a de penser, de se dire
-Que votre ange adoré, en vous voyant ainsi,
-Vous plaindra, puis tout bas murmurera: merci.
-Car elle saura bien que c'est à cause d'elle
-Que sur votre manteau la pluie à flots ruisselle,
-Que c'est pour elle seule et pour voir ses beaux yeux,
-Pour ouïr de sa voix le son mélodieux,
-Pour voir son beau col blanc, semé de veines bleues,
+[p. 32] Tu ne comprendras pas l'ivresse, le délire,  
+La volupté qu'on a de penser, de se dire  
+Que votre ange adoré, en vous voyant ainsi,  
+Vous plaindra, puis tout bas murmurera: merci.  
+Car elle saura bien que c'est à cause d'elle  
+Que sur votre manteau la pluie à flots ruisselle,  
+Que c'est pour elle seule et pour voir ses beaux yeux,  
+Pour ouïr de sa voix le son mélodieux,  
+Pour voir son beau col blanc, semé de veines bleues,  
 Qu'au galop vous avez parcouru quatre lieues.
 
 L'art seul peut rendre l'amoureux digne de celle qu'il aime.
 
-Je voudrais que ma poésie
-Fût harmonieuse et choisie,
-Comme le chant du rossignol;
-Alors mon ardente pensée,
-Dans une strophe cadencée,
-Jusque vers toi prendrait son vol.
-Je voudrais que ma poésie
+Je voudrais que ma poésie  
+Fût harmonieuse et choisie,  
+Comme le chant du rossignol;  
+Alors mon ardente pensée,  
+Dans une strophe cadencée,  
+Jusque vers toi prendrait son vol.  
+Je voudrais que ma poésie  
 Fût harmonieuse et choisie.
 
-Je voudrais, par un sortilège,
-Avoir le pinceau du Corrège,
-De l'Albane ou de Raphaël:
-Ta beauté, lumineuse étoile,
-Rayonnerait sur l'humble toile,
-Son éclat serait immortel.
-Je voudrais, par un sortilège,
+Je voudrais, par un sortilège,  
+Avoir le pinceau du Corrège,  
+De l'Albane ou de Raphaël:  
+Ta beauté, lumineuse étoile,  
+Rayonnerait sur l'humble toile,  
+Son éclat serait immortel.  
+Je voudrais, par un sortilège,  
 Avoir le pinceau du Corrège.
 
-Je voudrais être un statuaire
-Et, donnant ta forme à la pierre,
-T'asseoir sur un haut piédestal,
-Dans une ravissante pose;
-Puis, au socle de granit rose,
-Burine ton nom virginal.
-Je voudrais être un statuaire
+Je voudrais être un statuaire  
+Et, donnant ta forme à la pierre,  
+T'asseoir sur un haut piédestal,  
+Dans une ravissante pose;  
+Puis, au socle de granit rose,  
+Burine ton nom virginal.  
+Je voudrais être un statuaire  
 Pour donner ta forme à la pierre.
 
-[p. 33] Je voudrais être, en mon ivresse,
-Le sylphe léger, qui caresse
-Ton beau front pendant le sommeil;
-Puis, le matin, quand ta paupière
-Ouvre ses cils à la lumière,
-Être un blanc rayon de soleil.
-Je voudrais être, en mon ivresse,
+[p. 33] Je voudrais être, en mon ivresse,  
+Le sylphe léger, qui caresse  
+Ton beau front pendant le sommeil;  
+Puis, le matin, quand ta paupière  
+Ouvre ses cils à la lumière,  
+Être un blanc rayon de soleil.  
+Je voudrais être, en mon ivresse,  
 Le sylphe heureux qui te caresse.
 
 Mais hélas, je suis peu de chose,
@@ -383,18 +383,18 @@ Ni grand peintre, ni sylphe rose.
 
 En janvier 1839, fut enfin accordé le consentement si ardemment attendu. La joie du poète déborde et il y mêle déjà la gravité d'un serment solennel. Il promet à Louise d'embellir et bâtir sa nouvelle existence.
 
-Qu'elle ne puisse pas faire la différence
-De son bonheur présent à son bonheur passé,
-D'être un ormeau fidèle à cette tendre vigne
-Qui de la soutenir vient de me trouver digne,
-Oh, lorsqu'un nœud divin nous unira pour toujours
-Et mon âme à ton âme et mes jours à tes jours,
-Comme un fleuve aux flots d'or s'écouleront les heures.
-Si tu veux, nous fuirons loin des tristes demeures,
-Loin du bruit, de la foule, insupportable essaim,
-Et nous irons ensemble, et nous donnant la main,
-Promener lentement sur la verte colline,
-Près de la vieille tour, d'où le regard domine
+Qu'elle ne puisse pas faire la différence  
+De son bonheur présent à son bonheur passé,  
+D'être un ormeau fidèle à cette tendre vigne  
+Qui de la soutenir vient de me trouver digne,  
+Oh, lorsqu'un nœud divin nous unira pour toujours  
+Et mon âme à ton âme et mes jours à tes jours,  
+Comme un fleuve aux flots d'or s'écouleront les heures.  
+Si tu veux, nous fuirons loin des tristes demeures,  
+Loin du bruit, de la foule, insupportable essaim,  
+Et nous irons ensemble, et nous donnant la main,  
+Promener lentement sur la verte colline,  
+Près de la vieille tour, d'où le regard domine  
 Le vallon calme et frais, sillonné par le Loir.
 
 [p. 34] Je te dirai combien tristes étaient mes jours,
@@ -428,122 +428,122 @@ M. et madame Milliet passèrent gaiement leurs premières années de mariage. Le
 
 La vie militaire en province n'offrait pas grand attrait à des esprits avides de liberté et de vie intellectuelle. Aussitôt qu'un fils lui est né, Félix songe à quitter le service:
 
-Veux-tu nous faire une existence
-Fraîche comme un beau jour d'avril,
-Et que jamais ne recommence
-Pour nous la douleur de l'exil?
-Dis-moi, veux-tu que loin du monde
-Injuste, méchant et pervers,
-Nos jours s'écoulent, comme l'onde
+Veux-tu nous faire une existence  
+Fraîche comme un beau jour d'avril,  
+Et que jamais ne recommence  
+Pour nous la douleur de l'exil?  
+Dis-moi, veux-tu que loin du monde  
+Injuste, méchant et pervers,  
+Nos jours s'écoulent, comme l'onde  
 D'un ruisseau, sous des arbres verts?
 
-Viens avec moi dans ma patrie,
-Où le soleil sourit toujours,
-Douce compagne de ma vie,
+Viens avec moi dans ma patrie,  
+Où le soleil sourit toujours,  
+Douce compagne de ma vie,  
 Là, nous passerons d'heureux jours.
 
-Et ne crains pas que je regrette
-De n'entendre plus le clairon,
-De ne plus voir mon épaulette
+Et ne crains pas que je regrette  
+De n'entendre plus le clairon,  
+De ne plus voir mon épaulette  
 Briller au front d'un escadron;
 
-De ne pouvoir plus ceindre encore
-Le ruissant sabre d'acier
-Qui vient, avec un bruit sonore,
+De ne pouvoir plus ceindre encore  
+Le ruissant sabre d'acier  
+Qui vient, avec un bruit sonore,  
 Battre les flancs de mon coursier.
 
-Ah, sans regret je saurai dire
-Aux armes mes derniers adieux,
-Car ma gloire est à dans ton sourire
+Ah, sans regret je saurai dire  
+Aux armes mes derniers adieux,  
+Car ma gloire est à dans ton sourire  
 Et mon bonheur est dans tes yeux.
 
-Tout près du torrent qui s'épanche,
-Non loin du Rhône aux grandes eaux,
-Nous avons une maison blanche
+Tout près du torrent qui s'épanche,  
+Non loin du Rhône aux grandes eaux,  
+Nous avons une maison blanche  
 Qui s'élève au pied des coteaux.
 
-[p. 40] Tu ne seras pas châtelaine;
-Elle n'a ni donjon ni tour,
-Mais elle domine la plaine
+[p. 40] Tu ne seras pas châtelaine;  
+Elle n'a ni donjon ni tour,  
+Mais elle domine la plaine  
 Et les villages d'alentour.
 
-Mais dans cet asile modeste
-Avec nous viendra le plaisir,
-Et puis l'amour fera le reste,
+Mais dans cet asile modeste  
+Avec nous viendra le plaisir,  
+Et puis l'amour fera le reste,  
 Car l'amour sait tout embellir.
 
 Un peu plus tard Félix écrivit la jolie romance intitulée « Le Rêve » (musique de madame Magnin). Il ne faisait que traduire en vers une page de prose composée par Louise.
 
-Mon bien-aimé, j'ai fait un rêve
-(Que je veux te conter tout bas;
-Viens sur le sable de la grève,
+Mon bien-aimé, j'ai fait un rêve  
+(Que je veux te conter tout bas;  
+Viens sur le sable de la grève,  
 L'écho ne nous entendra pas.
 
-Tu partais pour un long voyage;
-Moi, sous la forme d'un nuage,
-Je nageais dans l'éther serein;
-A mes flancs portant ta pensée,
-Je suivais ta marche pressée
+Tu partais pour un long voyage;  
+Moi, sous la forme d'un nuage,  
+Je nageais dans l'éther serein;  
+A mes flancs portant ta pensée,  
+Je suivais ta marche pressée  
 Et donnais l'ombre à ton chemin.
 
-Suspendant ta course lointaine,
-Tu t'arrêtais à la fontaine
-Aux bords verdoyants et fleuris,
-Et moi, soudain, trois fois heureuse,
-Je devenais l'onde amoureuse,
+Suspendant ta course lointaine,  
+Tu t'arrêtais à la fontaine  
+Aux bords verdoyants et fleuris,  
+Et moi, soudain, trois fois heureuse,  
+Je devenais l'onde amoureuse,  
 Baignant tes pieds endoloris.
 
-Puis, le ciel s'étant voilé d'ombre,
+Puis, le ciel s'étant voilé d'ombre,  
 Tu rencontrais, près du bois sombre,
 
-[p. 41] J'étais alors la bonne épée,
-Prompte, fidèle et bien trempée,
+[p. 41] J'étais alors la bonne épée,  
+Prompte, fidèle et bien trempée,  
 Ma pointe allait le mordre au cœur.
 
-Mon bien-aimé, voilà mon rêve,
-Ma bouche te l'a dit tout bas,
-Viens en mes bras pour qu'il s'achève,
+Mon bien-aimé, voilà mon rêve,  
+Ma bouche te l'a dit tout bas,  
+Viens en mes bras pour qu'il s'achève,  
 L'écho ne nous entendra pas.
 
 Le rêve a été réalisé: ce que la jeune femme voulait être, l'admirable épouse l'a été.
 
 Lors de la naissance de son fils aîné, Félix exprima d'une façon charmante les sentiments délicats et tendres d'un jeune homme étonné d'être père pour la première fois. Il ose à peine toucher le nouveau-né, il reste plongé dans une contemplation délicieuse:
 
-Et mon âme s'arrête, en extase, ravie...
-C'est que tu m'apparais auprès de son berceau,
-Auprès de notre enfant dont le premier sourire
-Fut pour toi, la première, ô mère au cœur divin,
-Qui lui donnas le jour au prix d'un long martyre,
-Et qui pour le nourrir, donnas encor ton sein.
-Alors d'un bonheur pur mon triste front s'éclaire,
-Comme un sombre horizon aux rayons du soleil;
-Et je baise mon fils et je bénis sa mère,
-Et j'adresse pour eux une prière au ciel.
-A LA MÈRE DE MON ENFANT
-Mère, petite mère!... oh, comme à ton oreille
-Ce mot harmonieux paraîtra bien plus doux,
-Lorsqu'il s'échappera de la bouche vermeille
+Et mon âme s'arrête, en extase, ravie...  
+C'est que tu m'apparais auprès de son berceau,  
+Auprès de notre enfant dont le premier sourire  
+Fut pour toi, la première, ô mère au cœur divin,  
+Qui lui donnas le jour au prix d'un long martyre,  
+Et qui pour le nourrir, donnas encor ton sein.  
+Alors d'un bonheur pur mon triste front s'éclaire,  
+Comme un sombre horizon aux rayons du soleil;  
+Et je baise mon fils et je bénis sa mère,  
+Et j'adresse pour eux une prière au ciel.  
+A LA MÈRE DE MON ENFANT  
+Mère, petite mère!... oh, comme à ton oreille  
+Ce mot harmonieux paraîtra bien plus doux,  
+Lorsqu'il s'échappera de la bouche vermeille  
 De ton petit Fernand, assis sur tes genoux.
 
-[p. 42] Mais dans ce livre blanc toi seule oses lire;
-Tu lis dans son regard, tu lis dans son sourire,
+[p. 42] Mais dans ce livre blanc toi seule oses lire;  
+Tu lis dans son regard, tu lis dans son sourire,  
 O mère, ainsi que Dieu lit dans le fond du cœur.
 
-Oh, quelle poésie et pure et sans mélange
-Doit rayonner pour toi sur ce visage d'ange
-Qui pour les autres yeux n'exprime rien encore!
-Et dans les sons confus de sa voix enfantine,
-Langage bégayé que toi seule devines,
+Oh, quelle poésie et pure et sans mélange  
+Doit rayonner pour toi sur ce visage d'ange  
+Qui pour les autres yeux n'exprime rien encore!  
+Et dans les sons confus de sa voix enfantine,  
+Langage bégayé que toi seule devines,  
 Quelle douce harmonie et quel céleste accord!
 
-Dis-moi ce que tout bas son haleine murmure,
-Lorsque sur tes genoux tu berces son sommeil;
-Sans doute, quand vers lui tu penches ta figure,
+Dis-moi ce que tout bas son haleine murmure,  
+Lorsque sur tes genoux tu berces son sommeil;  
+Sans doute, quand vers lui tu penches ta figure,  
 Ton oreille recueille un son qui vient du ciel.
 
-Dis-moi ce que son œil, miroir de sa jeune âme,
-Reflète de divin, de pur et d'enivrant;
-Dis-moi ce qu'en ton cœur et de mère et de femme
+Dis-moi ce que son œil, miroir de sa jeune âme,  
+Reflète de divin, de pur et d'enivrant;  
+Dis-moi ce qu'en ton cœur et de mère et de femme  
 Verse de volupté ce sourire d'enfant.
 
 Oh, dis-moi tout cela, je saurai te comprendre,
@@ -772,35 +772,35 @@ Ces chansons eurent au Mans un vrai succès. Un jeune ouvrier mécanicien, Charl
 
 Béranger était alors le plus populaire des poètes. F. Milliet lui dédia une de ses chansons:
 
-... Le peuple souffre, adoucissez sa peine,
+... Le peuple souffre, adoucissez sa peine,  
 Chantez encore, ô Béranger.
 
-N'êtes-vous pas la muse qui console?
-Des parias l'ange libérateur?
-De l'ouvrier n'êtes-vous pas l'idole?
-Ne sait-il pas tous vos refrains par cœur?
-Hélas! en vain les pauvres prolétaires
-D'un joug fatal voudraient se dégager,
-Le capital les étreint dans ses serres:
+N'êtes-vous pas la muse qui console?  
+Des parias l'ange libérateur?  
+De l'ouvrier n'êtes-vous pas l'idole?  
+Ne sait-il pas tous vos refrains par cœur?  
+Hélas! en vain les pauvres prolétaires  
+D'un joug fatal voudraient se dégager,  
+Le capital les étreint dans ses serres:  
 Chantez encore, ô Béranger.
 
-La guerre sainte en Europe s'apprête;
-La liberté recrute ses soldats,
-Partout l'esclave a relevé la tête.
-Et devant lui tremblent les potentats.
-Contre les Rois, au signal de la France,
-Voyez, voyez nos frères s'insurger!
-Sonnez pour eux l'heure de délivrance,
+La guerre sainte en Europe s'apprête;  
+La liberté recrute ses soldats,  
+Partout l'esclave a relevé la tête.  
+Et devant lui tremblent les potentats.  
+Contre les Rois, au signal de la France,  
+Voyez, voyez nos frères s'insurger!  
+Sonnez pour eux l'heure de délivrance,  
 Chantez encore, ô Béranger.
 
-Doux souvenir! votre bouche indulgente
-Daigna sourire à mes modestes vers,
-Et votre voix m'a dit: jeune homme, chante,
+Doux souvenir! votre bouche indulgente  
+Daigna sourire à mes modestes vers,  
+Et votre voix m'a dit: jeune homme, chante,  
 Chante au soleil et même dans les fers;
 
-[p. 70] Et j'ai rêvé, mais j'étais en délire,
-De devenir un jour l'écho léger,
-Vague et lointain de votre grande lyre.
+[p. 70] Et j'ai rêvé, mais j'étais en délire,  
+De devenir un jour l'écho léger,  
+Vague et lointain de votre grande lyre.  
 Chantez encore, ô Béranger.
 
 «
@@ -820,36 +820,36 @@ Nous ne donnons ici que quelques spécimens des nombreuses chansons composées p
 
 Air du Dieu des bonnes gens
 
-Républicains, la lutte recommence!
-Déjà voyez tous nos blancs ennemis
-Insolemment déployer sur la France
-Leur labarum semé de fleurs de lis.
-C'est l'étendard est celui de l'Église;
-Le nôtre, amis, drapeau de l'avenir,
-Déploie au vent cette noble devise:
+Républicains, la lutte recommence!  
+Déjà voyez tous nos blancs ennemis  
+Insolemment déployer sur la France  
+Leur labarum semé de fleurs de lis.  
+C'est l'étendard est celui de l'Église;  
+Le nôtre, amis, drapeau de l'avenir,  
+Déploie au vent cette noble devise:  
 Vivre libre ou mourir!
 
-Pour comprimer la foi socialiste,
-Le pouvoir fait un inutile effort;
-Debout, toujours, la foi sainte résiste,
-Bravant les fers et l'exil et la mort.
-La vérité cesse d'être incomprise,
-Flambeau sacré, rien ne peut la ternir;
-A sa clarté nous lisons la devise:
+Pour comprimer la foi socialiste,  
+Le pouvoir fait un inutile effort;  
+Debout, toujours, la foi sainte résiste,  
+Bravant les fers et l'exil et la mort.  
+La vérité cesse d'être incomprise,  
+Flambeau sacré, rien ne peut la ternir;  
+A sa clarté nous lisons la devise:  
 Vivre libre ou mourir!
 
-Vous oubliez, ministres en démence,
-Qu'un jour le peuple a reconquis ses droits!
-Ce que son bras pèse dans la balance,
-Vous l'apprendrez, ô jongleurs maladroits;
-Car aujourd'hui, non, rien ne le divise,
-Comme un seul homme on le voit accourir,
-Sous le drapeau qui porte pour devise:
+Vous oubliez, ministres en démence,  
+Qu'un jour le peuple a reconquis ses droits!  
+Ce que son bras pèse dans la balance,  
+Vous l'apprendrez, ô jongleurs maladroits;  
+Car aujourd'hui, non, rien ne le divise,  
+Comme un seul homme on le voit accourir,  
+Sous le drapeau qui porte pour devise:  
 Vivre libre ou mourir!
 
-Pour raviver du Lion les blessures;
-Lancez sur lui tous vos traits à la fois!
-Le fier Lion méprise vos piqûres,
+Pour raviver du Lion les blessures;  
+Lancez sur lui tous vos traits à la fois!  
+Le fier Lion méprise vos piqûres,  
 N'espérez pas le réduire aux abois.
 
 [p. 72] Dans vos filets, s'il tomba par surprise,
@@ -863,40 +863,40 @@ Le 15 mai, une première émeute fut aisément réprimée; on emprisonna Blanqui
 
 Air nouveau de madame Laure Magnin
 
-Sur les pontons un prolétaire,
-Courbé sous le poids des malheurs,
-En songeant à sa vieille mère
-Sentait ses yeux mouillés de pleurs.
-Soudain, de sa lèvre pâlie
-S'échappe ce cri plein de foi:
-Liberté, rêve de ma vie,
+Sur les pontons un prolétaire,  
+Courbé sous le poids des malheurs,  
+En songeant à sa vieille mère  
+Sentait ses yeux mouillés de pleurs.  
+Soudain, de sa lèvre pâlie  
+S'échappe ce cri plein de foi:  
+Liberté, rêve de ma vie,  
 Il est doux de souffrir pour toi.
 
-[p. 73] Quand j'entendis la fusillade,
-O Liberté, rempli d'espoir,
-Je montai sur la barricade,
-Afin de mieux t'apercevoir.
-Blessé, pas une main amie,
-Hélas, ne s'étendit vers moi.
-Liberté, rêve de ma vie,
+[p. 73] Quand j'entendis la fusillade,  
+O Liberté, rempli d'espoir,  
+Je montai sur la barricade,  
+Afin de mieux t'apercevoir.  
+Blessé, pas une main amie,  
+Hélas, ne s'étendit vers moi.  
+Liberté, rêve de ma vie,  
 Il est doux de souffrir pour toi.
 
-On me garrotte, on m'emprisonne,
-On m'exile sans jugement.
-Plus tard, l'espérance rayonne,
-La France nomme un président.
-Il avait promis l'amnistie,
-Hélas, il mentait comme un roi.
-Liberté, rêve de ma vie,
+On me garrotte, on m'emprisonne,  
+On m'exile sans jugement.  
+Plus tard, l'espérance rayonne,  
+La France nomme un président.  
+Il avait promis l'amnistie,  
+Hélas, il mentait comme un roi.  
+Liberté, rêve de ma vie,  
 Il est doux de souffrir pour toi.
 
-Une fièvre ardente me mine,
-Bientôt je ne souffrirai plus.
-Voilà que la brise marine
-S'élève, on sonne l'angélus,
-C'est le glas de mon agonie:
-O Mort! je te vois sans effroi.
-Liberté, rêve de ma vie,
+Une fièvre ardente me mine,  
+Bientôt je ne souffrirai plus.  
+Voilà que la brise marine  
+S'élève, on sonne l'angélus,  
+C'est le glas de mon agonie:  
+O Mort! je te vois sans effroi.  
+Liberté, rêve de ma vie,  
 Il est doux de mourir pour toi.
 
 Le même sentiment est exprimé dans une autre chanson qui a pour refrain:
@@ -916,76 +916,76 @@ Déjà marqué d'un sceau fatal,
 Il trouve au bout de sa carrière
 La froide morgue ou l'hôpital.
 
-Travaille, travaille, travaille!
-Loin du soleil qui luit si beau,
-Travaille, travaille, travaille!
+Travaille, travaille, travaille!  
+Loin du soleil qui luit si beau,  
+Travaille, travaille, travaille!  
 Dans la mine, sombre tombeau.
 
-Hélas! le jour de sa naissance
-Sa mère n'osa le bénir;
-On la vit pleurer en silence:
-Elle songeait à l'avenir.
-A son premier cri dans ce monde,
-Il n'eut, pour apaiser sa faim,
-Rien qu'une mamelle inféconde
-Où sa bouche s'attache en vain. Travaille, etc..
-Le père, au retour de l'ouvrage,
-Prend l'enfant dans ses bras nerveux,
-Et dit à sa femme: Courage!
+Hélas! le jour de sa naissance  
+Sa mère n'osa le bénir;  
+On la vit pleurer en silence:  
+Elle songeait à l'avenir.  
+A son premier cri dans ce monde,  
+Il n'eut, pour apaiser sa faim,  
+Rien qu'une mamelle inféconde  
+Où sa bouche s'attache en vain. Travaille, etc..  
+Le père, au retour de l'ouvrage,  
+Prend l'enfant dans ses bras nerveux,  
+Et dit à sa femme: Courage!  
 Je travaillerai comme deux.
 
-[p. 75] La pauvre mère que déchire
-La maladie et les douleurs,
-A répondu par un sourire
-Encore plus triste que ses pleurs. Travaille, etc..
-O puissance de la nature!
-L'enfant croît dans ce triste lieu,
-Comme une plante sans culture
-Qui pousse à la grâce de Dieu.
-Sa faible main soulève à peine
-La pioche et la pince de fer.
-Que le père avec lui l'emmène:
-Ils se plongent dans leur enfer. Travaille, etc..
-Dans les entrailles d'une mine,
-Séjour à la tombe pareil,
-La travaille l'homme-machine,
-Manquant d'air pur et de soleil.
-Enseveli dans sa retraite,
-Il fouille du matin au soir
-Et, de temps à autre, l'on jette
-A sa faim un peu de pain noir. Travaille, etc..
-Il grandit, nouveau sacrifice!
-Il entend l'appel du tambour;
-L'État le prend pour le service.
-Sors de ces lieux, affreux séjour,
-Où ton corps chétif se déforme,
-Allons, conscrit, redresse-toi!
-Tu vas revêtir l'uniforme
-Et devenir soldat du Roi. Travaille, etc..
-Embrasse ton père et ta mère,
-Puis sous les drapeaux prends ton rang;
-Va donc, enfant du prolétaire,
+[p. 75] La pauvre mère que déchire  
+La maladie et les douleurs,  
+A répondu par un sourire  
+Encore plus triste que ses pleurs. Travaille, etc..  
+O puissance de la nature!  
+L'enfant croît dans ce triste lieu,  
+Comme une plante sans culture  
+Qui pousse à la grâce de Dieu.  
+Sa faible main soulève à peine  
+La pioche et la pince de fer.  
+Que le père avec lui l'emmène:  
+Ils se plongent dans leur enfer. Travaille, etc..  
+Dans les entrailles d'une mine,  
+Séjour à la tombe pareil,  
+La travaille l'homme-machine,  
+Manquant d'air pur et de soleil.  
+Enseveli dans sa retraite,  
+Il fouille du matin au soir  
+Et, de temps à autre, l'on jette  
+A sa faim un peu de pain noir. Travaille, etc..  
+Il grandit, nouveau sacrifice!  
+Il entend l'appel du tambour;  
+L'État le prend pour le service.  
+Sors de ces lieux, affreux séjour,  
+Où ton corps chétif se déforme,  
+Allons, conscrit, redresse-toi!  
+Tu vas revêtir l'uniforme  
+Et devenir soldat du Roi. Travaille, etc..  
+Embrasse ton père et ta mère,  
+Puis sous les drapeaux prends ton rang;  
+Va donc, enfant du prolétaire,  
 Tu n'as pas d'or, donne ton sang!
 
-[p. 76] Car, vois-tu bien, l'or seul exempte
-D'avoir du courage et du cœur.
-Celui qui possède une rente
-N'a pas besoin d'autre valeur. Travaille, etc...
-Du riche ayant payé la dette,
-Tu reviens, las de guerroyer;
-Mais la mort, hideuse muette,
-S'est assise au pauvre foyer.
-Ta mère n'est plus et ton père
-Gît sur une paille en fumier;
-Bientôt il meurt. Pour qu'on l'enterre,
-Tu donnes ton drap dernier. Travaille, etc..
-Doux miracle de la jeunesse!
-L'amour a fait battre ton cœur,
-Et, même au sein de la détresse,
-Il te fait rêver au bonheur.
-Hâte-toi, prends une compagne,
-Sois heureux avant de mourir,
-Car le mal du mineur te gagne,
+[p. 76] Car, vois-tu bien, l'or seul exempte  
+D'avoir du courage et du cœur.  
+Celui qui possède une rente  
+N'a pas besoin d'autre valeur. Travaille, etc...  
+Du riche ayant payé la dette,  
+Tu reviens, las de guerroyer;  
+Mais la mort, hideuse muette,  
+S'est assise au pauvre foyer.  
+Ta mère n'est plus et ton père  
+Gît sur une paille en fumier;  
+Bientôt il meurt. Pour qu'on l'enterre,  
+Tu donnes ton drap dernier. Travaille, etc..  
+Doux miracle de la jeunesse!  
+L'amour a fait battre ton cœur,  
+Et, même au sein de la détresse,  
+Il te fait rêver au bonheur.  
+Hâte-toi, prends une compagne,  
+Sois heureux avant de mourir,  
+Car le mal du mineur te gagne,  
 Il ne fait pas longtemps souffrir.
 
 Travaille, travaille, travaille!
@@ -996,65 +996,65 @@ Mars 1851.
 L'atténuation de la misère, tel est le grave et urgent problème auquel s'attachent avec passion tous les socialistes. Évidemment, l'inégalité actuelle dans la répartition des richesses et des joies de la vie est excessive et intolérable. Une société dans laquelle on voit, à côté de nombreux fainéants qui s'amusent, de
 [p. 77] courageux travailleurs réduits à mourir de faim, n'est pas une société bien organisée.
 
-Félix Milliet se fait l'écho des revendications ouvrières: ;
-LA FAIM
-Du pain, du pain!
-Voilà le refrain
-Que chante la faim.
+Félix Milliet se fait l'écho des revendications ouvrières: ;  
+LA FAIM  
+Du pain, du pain!  
+Voilà le refrain  
+Que chante la faim.  
 Vive le pain!
 
-Rois de notre république,
-Occupez-vous un peu moins
-De la grande politique,
-Un peu plus de nos besoins.
+Rois de notre république,  
+Occupez-vous un peu moins  
+De la grande politique,  
+Un peu plus de nos besoins.  
 Du pain, du pain, etc...
 
-Chefs de sectes et d'écoles,
-Ce travers vous est commun
-De n'avoir que des paroles
-Pour les estomacs à jeun.
-La jalousie inféconde N'excite pas nos désirs,
-Gardez, ô puissants du monde,
+Chefs de sectes et d'écoles,  
+Ce travers vous est commun  
+De n'avoir que des paroles  
+Pour les estomacs à jeun.  
+La jalousie inféconde N'excite pas nos désirs,  
+Gardez, ô puissants du monde,  
 Votre luxe et vos plaisirs.
 
-Et cependant, quand la fête
-Vous enivre de ses bruits,
-Sur l'aile de la tempête
+Et cependant, quand la fête  
+Vous enivre de ses bruits,  
+Sur l'aile de la tempête  
 La faim entre en nos réduits.
 
 Quand vos filles et vos femmes S'épanouissent au bal. Les nôtres, les pauvres âmes,
 Tremblent d'un frisson fatal.
 
-O [p. 78] vous qui dansez, légères,
-Aux sons d'accords enivrants,
-Savez-vous ce qu'à leurs mères
-Disent nos petits enfants:
+O [p. 78] vous qui dansez, légères,  
+Aux sons d'accords enivrants,  
+Savez-vous ce qu'à leurs mères  
+Disent nos petits enfants:  
 Du pain, du pain, etc...
 
-Près des palais, la misère
-A planté son étendard;
-Riches, des biens de la terre,
+Près des palais, la misère  
+A planté son étendard;  
+Riches, des biens de la terre,  
 Chacun doit avoir sa part.
 
-Que direz-vous, lorsqu'enfin
-Surgiront nos faces pâles,
+Que direz-vous, lorsqu'enfin  
+Surgiront nos faces pâles,  
 Au beau milieu du festin. (1)
 
-Il sera trop tard, mes princes,
-Pour faire de beaux discours;
-Quand leurs ventres sont trop minces,
+Il sera trop tard, mes princes,  
+Pour faire de beaux discours;  
+Quand leurs ventres sont trop minces,  
 Les hommes deviennent sourds.
 
-Du pain, du pain!
-Voilà le refrain
-Que chante la faim.
+Du pain, du pain!  
+Voilà le refrain  
+Que chante la faim.  
 Vive le pain!
 
 Cependant le jeune poète reste rempli d'espoir et prédit un avenir meilleur:
 
-Pour l'artisan, jeune fille,
-Vois comme le ciel est beau!
-Allons, quitte ton aiguille
+Pour l'artisan, jeune fille,  
+Vois comme le ciel est beau!  
+Allons, quitte ton aiguille  
 Et mets ton petit chapeau;
 
 (1) Ces vers annoncent le drame de Marsolleau « Mais quelqu'un troubla la fête... »
@@ -1077,11 +1077,11 @@ Souffrance est une auréole,
 Pauvre femme, chantons. (1)
 Le parti démocratique
 
-Pleure de vaillants soldats;
-Héros qu'un destin inique
-Confondu avec des forçats;
-Mais ils souffrent sans murmures,
-Et Dieu met sur leurs blessures
+Pleure de vaillants soldats;  
+Héros qu'un destin inique  
+Confondu avec des forçats;  
+Mais ils souffrent sans murmures,  
+Et Dieu met sur leurs blessures  
 L'espoir, baume souverain;
 
 (1) Le docteur Barbier critiquait, avec raison, ce refrain, qui paraît célébrer l'insouciance. Cependant les grands musiciens et les grands artistes ont aussi chanté leur douleur.
@@ -1095,27 +1095,27 @@ Il n'eût pas fallu chanter, mais veiller, et frapper vigoureusement les conspir
 A NOS ENFANTS
 Air nouveau de madame Laure Magnin
 
-Le monde ancien tombe en décrépitude,
-C'est le vieillard aux portes du tombeau,
-Qui, du manteau de notre servitude,
-Voudrait encor retenir un lambeau;
-Sa main se crispe et sa bouche flétrie
-A l'avenir jette un défi jaloux;
-Nous qui hâtons son heure d'agonie,
+Le monde ancien tombe en décrépitude,  
+C'est le vieillard aux portes du tombeau,  
+Qui, du manteau de notre servitude,  
+Voudrait encor retenir un lambeau;  
+Sa main se crispe et sa bouche flétrie  
+A l'avenir jette un défi jaloux;  
+Nous qui hâtons son heure d'agonie,  
 Enfants chéris, nous travaillons pour vous.
 
-Nous agitions la faux socialiste
-Qui doit bientôt faucher les vieux abus;
-Privilégiés que le progrès attriste,
-Résignez-vous, car les temps sont venus.
-Aux yeux troublés de vos prétendus sages
-Nous sommes tous des rêveurs et des fous;
-La foi nous fait mépriser leurs outrages.
+Nous agitions la faux socialiste  
+Qui doit bientôt faucher les vieux abus;  
+Privilégiés que le progrès attriste,  
+Résignez-vous, car les temps sont venus.  
+Aux yeux troublés de vos prétendus sages  
+Nous sommes tous des rêveurs et des fous;  
+La foi nous fait mépriser leurs outrages.  
 Enfants chéris, nous travaillons pour vous.
 
-Vous fonderez l'ère du nouveau monde!
-Courage, enfants! vos jeunes bataillons
-Récolteront cette moisson féconde
+Vous fonderez l'ère du nouveau monde!  
+Courage, enfants! vos jeunes bataillons  
+Récolteront cette moisson féconde  
 Dont nos labeurs creusèrent les sillons;
 
 [p. 81] Mais, sans atteindre à la terre promise,
@@ -1128,44 +1128,44 @@ MARCHONS EN FRÈRES
 
 Air nouveau de P. Garraud
 
-Trop longtemps attisant les haines,
-Divisant pour mieux asservir,
-Des maîtres ont rivé nos chaînes;
-L'union va nous affranchir.
-Dans les campagnes, dans les villes,
-Sous le chaume, dans les palais,
-Le tocsin des guerres civiles
+Trop longtemps attisant les haines,  
+Divisant pour mieux asservir,  
+Des maîtres ont rivé nos chaînes;  
+L'union va nous affranchir.  
+Dans les campagnes, dans les villes,  
+Sous le chaume, dans les palais,  
+Le tocsin des guerres civiles  
 N'aura plus d'échos désormais.
 
-[p. 82] Bourgeois, soldats et prolétaires
-Se sont enfin serré la main;
+[p. 82] Bourgeois, soldats et prolétaires  
+Se sont enfin serré la main;  
 Marchons en frères Sous l'étendard républicain.
 
-Nous sommes faits pour vivre ensemble,
-L'harmonie est l'état normal;
-Allons, qu'un seul lien rassemble
-Travail, talent et capital.
-Qu'à l'œuvre désormais commune
-Chacun apporte avec ardeur
-L'un ses bras, l'autre sa fortune,
+Nous sommes faits pour vivre ensemble,  
+L'harmonie est l'état normal;  
+Allons, qu'un seul lien rassemble  
+Travail, talent et capital.  
+Qu'à l'œuvre désormais commune  
+Chacun apporte avec ardeur  
+L'un ses bras, l'autre sa fortune,  
 L'autre son génie et son cœur.
 
-Notre société marâtre
-A tous ne donne pas du pain;
-Il faut encore lutter, combattre
-Contre la misère et la faim.
-Mais des cœurs la haine s'efface
-Comme l'ombre au lever du jour;
-Au banquet chacun aura place
+Notre société marâtre  
+A tous ne donne pas du pain;  
+Il faut encore lutter, combattre  
+Contre la misère et la faim.  
+Mais des cœurs la haine s'efface  
+Comme l'ombre au lever du jour;  
+Au banquet chacun aura place  
 Sous la nouvelle loi d'amour.
 
-La guerre homicide et cruelle
-N'exercera plus ses fureurs,
-Et de la paix universelle
-Nos fils savoureront les douceurs.
-Au foyer suspendront le glaive
-Dont la rouille éteindra l'éclair;
-Et l'enfant qui joue et qui rêve
+La guerre homicide et cruelle  
+N'exercera plus ses fureurs,  
+Et de la paix universelle  
+Nos fils savoureront les douceurs.  
+Au foyer suspendront le glaive  
+Dont la rouille éteindra l'éclair;  
+Et l'enfant qui joue et qui rêve  
 Dira: Mère, à quoi sert ce fer?
 
 (1) « L'erreur où sont tombés nos philosophes civilisés, c'est de croire qu'il faut travailler au bonheur des pauvres, sans rien faire pour les riches. On est bien loin des voies de la nature quand on n'a travaillé pas pour tous. » Manuscrit de Fourier, page
@@ -1188,56 +1188,56 @@ Le lendemain matin, la musique de la garde nationale venait sous nos fenêtres d
 
 Une amie de madame Milliet, madame Clémentine Giédroyck, lui écrivit:
 
-Louise, sans frémir il a joué sa vie
-Celui que tu chéris et que nous admirons!
-Ah, demandons, pour toi, pour nous, pour la Patrie,
+Louise, sans frémir il a joué sa vie  
+Celui que tu chéris et que nous admirons!  
+Ah, demandons, pour toi, pour nous, pour la Patrie,  
 Qu'il ménage l'espoir qu'en toi nous possédons.
 
-Et j'étais loin de toi...
-Mais j'ai qu'au dépôt, sublime de courage,
-Ta main avec amour avait pressé la main
-De celui qui, bravant une perfide rage,
+Et j'étais loin de toi...  
+Mais j'ai qu'au dépôt, sublime de courage,  
+Ta main avec amour avait pressé la main  
+De celui qui, bravant une perfide rage,  
 Pouvait laisser, hélas, ton cœur sans lendemain.
 
-Assez, assez de sang! Ce perfide barbare
-En dépit sur nous trop longtemps a régné.
-France, de tes enfants montre-toi plus avare,
+Assez, assez de sang! Ce perfide barbare  
+En dépit sur nous trop longtemps a régné.  
+France, de tes enfants montre-toi plus avare,  
 Ne permets le combat que pour la liberté!
 
-Et toi, la charmante sœur, toi qu'en un jour de fête
-Le ciel en souriant se plut à modeler,
-Si parfois des chagrins viennent courber ta tête,
+Et toi, la charmante sœur, toi qu'en un jour de fête  
+Le ciel en souriant se plut à modeler,  
+Si parfois des chagrins viennent courber ta tête,  
 N'as-tu pas ton poète et nos cœurs pour t'aimer?
 
 (1) On m'assure que M. Vallée était un parfait honnête homme et je veux le croire; mais il avait garde de son éducation catholique un certain masque de scrupules dans la polémique, et une prédilection bien spéciale aux dévots pour l'arme de Basile.
 
 [p. 85] Félix Milliet répondit:
 
-... Vous dont la main charmante
-Versa l'huile et le vin
-A ma muse gisante
-Au revers du chemin;
-Vous dont la voix est pleine
+... Vous dont la main charmante  
+Versa l'huile et le vin  
+A ma muse gisante  
+Au revers du chemin;  
+Vous dont la voix est pleine  
 De charme et de douceur, Bonne Samaritaine, Merci du fond du cœur.
 
-Qu'il inonde notre âme,
-Nos sens et notre cœur,
-C'est toujours d'une femme
+Qu'il inonde notre âme,  
+Nos sens et notre cœur,  
+C'est toujours d'une femme  
 Que nous vient le bonheur.
 
 [p. 87] Pour ceux qu'intéresse l'histoire du parti républicain socialiste en 1848, nous donnerons encore, à titre de documents, quelques vers de F. Milliet, qui nous semblent être un écho fidèle de cette opinion, en province, à cette époque.
 
-Démasquons bien le Jésuite,
-Car il se glisse partout,
-Ce gueux à face maudite
-Chez nous est encor debout;
-Pour en purger à jamais Le territoire français,
-Citoyens, citoyens, Nommons des Républicains,
-Citoyens, citoyens, Mais de vrais Républicains.
-Le Jésuite se transforme Comme un vrai caméléon,
-Il endosse l'uniforme
-Quand cela lui semble bon,
-Mais, soldat ou général,
+Démasquons bien le Jésuite,  
+Car il se glisse partout,  
+Ce gueux à face maudite  
+Chez nous est encor debout;  
+Pour en purger à jamais Le territoire français,  
+Citoyens, citoyens, Nommons des Républicains,  
+Citoyens, citoyens, Mais de vrais Républicains.  
+Le Jésuite se transforme Comme un vrai caméléon,  
+Il endosse l'uniforme  
+Quand cela lui semble bon,  
+Mais, soldat ou général,  
 Pour qu'il ne fasse aucun mal
 
 Ami des joies de la famille, F. Milliet n'avait pas la moindre ambition personnelle. Porté comme candidat à la députation, il avait des chances d'être élu, mais il se retira très correctement devant la candidature du grand orateur, Ledru-Rollin. (1)
@@ -1246,45 +1246,45 @@ Ami des joies de la famille, F. Milliet n'avait pas la moindre ambition personne
 
 [p. 89] Chanson dédiée au citoyen Ledru-Rollin, et chantée au banquet qui lui fut offert le 10 avril 1849
 
-... L'heure a sonné, commencez la campagne,
-Arrachez-nous au joug des oppresseurs,
-Tribuns ardents de la sainte Montagne,
+... L'heure a sonné, commencez la campagne,  
+Arrachez-nous au joug des oppresseurs,  
+Tribuns ardents de la sainte Montagne,  
 De tous nos droits soyez les défenseurs.
 
-Du capital qui nous écrase
-Brisez le pouvoir malveillant;
-Il faut enfin prendre pour base
+Du capital qui nous écrase  
+Brisez le pouvoir malveillant;  
+Il faut enfin prendre pour base  
 Le droit de vivre en travaillant...
 
-Voyez! le parti monarchique
-A déployé ses étendards;
-Au secours de la République
+Voyez! le parti monarchique  
+A déployé ses étendards;  
+Au secours de la République  
 Accourez, vaillants montagnards...
 
-O vous! sur qui la calomnie
-Longtemps distilla son poison,
-Courage! la ligue ennemie
+O vous! sur qui la calomnie  
+Longtemps distilla son poison,  
+Courage! la ligue ennemie  
 Se brise contre la raison.
 
 contre lui ne firent qu'accroître sa popularité. Plus tard, lors de l'expédition romaine en faveur du pape, il protesta énergiquement, et demanda la mise en accusation du Président Louis-Napoléon et de ses ministres. Puis, sa proposition ayant été repoussée, il se mit à la tête d'une insurrection qui fut réprimée promptement. Il se réfugia alors en Angleterre, où il resta vingt années; il y forma avec Mazzini, Kossuth et quelques autres chefs républicains un comité révolutionnaire international. Napoléon, qui lui gardait une rancune personnelle, l'excepta de l'amnistie de 1859 et même de celle de 1869; il avait été jusqu'à demander son extradition, mais le Gouvernement anglais s'honora de la refuser. Ledru-Rollin ne put rentrer en France qu'en 1870. Son âge et sa mauvaise santé ne lui permirent plus de jouer qu'un rôle effacé.
 
-[p. 90] La vérité, jusque dans la campagne,
-A fait tomber le bandeau de l'erreur,
-Ardent tribun de la sainte Montagne,
+[p. 90] La vérité, jusque dans la campagne,  
+A fait tomber le bandeau de l'erreur,  
+Ardent tribun de la sainte Montagne,  
 De tous nos droits soyez le défenseur.
 
 Le Prince Président avait promis de ramener en France le crédit et la richesse. C'est sur l'air de Cadet-Roussel que l'on chantait cette chanson:
 
-Monsieur Crédit, dans son exil,
-Longtemps a dit: Ainsi-soit-il!
-Pour qu'on le tire enfin de peine,
-Il a fait dire à un écrivain.
+Monsieur Crédit, dans son exil,  
+Longtemps a dit: Ainsi-soit-il!  
+Pour qu'on le tire enfin de peine,  
+Il a fait dire à un écrivain.  
 Monsieur Crédit est bon enfant.
 
-Monsieur Crédit serait content
-D'être choisi pour Président.
-Mais hélas! qu'on le lui pardonne,
-C'est en attendant la couronne. (1) Ah! ah! ah! oui vraiment
+Monsieur Crédit serait content  
+D'être choisi pour Président.  
+Mais hélas! qu'on le lui pardonne,  
+C'est en attendant la couronne. (1) Ah! ah! ah! oui vraiment  
 Monsieur Crédit est bon enfant.
 
 Monsieur Crédit nous a promis
@@ -1303,13 +1303,13 @@ Monsieur Crédit est bon enfant.
 
 Il y a seize couplets, je ne puis tout citer.
 
-Ignorance, fléau du monde,
-A ton joug on veut nous plier;
-Aux traits de la presse féconde
-Le dos oppose un bouclier.
-Le droit de penser et d'écrire
-Dans son essor est arrêté;
-Bientôt l'on ne pourra plus lire:
+Ignorance, fléau du monde,  
+A ton joug on veut nous plier;  
+Aux traits de la presse féconde  
+Le dos oppose un bouclier.  
+Le droit de penser et d'écrire  
+Dans son essor est arrêté;  
+Bientôt l'on ne pourra plus lire:  
 N'es-tu qu'un rêve, ô liberté!
 
 De tout républicain sincère
@@ -1330,43 +1330,43 @@ N'es-tu qu'un rêve, ô liberté!
 
 Air de Charlotte la Républicaine
 
-Je suis le gamin de Paris,
-Enfant de la sainte canaille;
-Bravant le fer et la mitraille,
+Je suis le gamin de Paris,  
+Enfant de la sainte canaille;  
+Bravant le fer et la mitraille,  
 Des tyrans je me ris.
 
-Lorsque de Février
-Brilla le jour magique,
-Sur la place publique
-On me vit le premier;
-Je n'avais à la main
-Sabre ni carabine,
+Lorsque de Février  
+Brilla le jour magique,  
+Sur la place publique  
+On me vit le premier;  
+Je n'avais à la main  
+Sabre ni carabine,  
 Et j'offrais ma poitrine
 
-Criant: Ne tirez pas!
-Devant vous sont des frères,
-Déposez vos colères
+Criant: Ne tirez pas!  
+Devant vous sont des frères,  
+Déposez vos colères  
 Et venez dans leurs bras;
 
-[p. 93] Marions en ce jour
-L'uniforme et la blouse,
-Que la haine jalouse
+[p. 93] Marions en ce jour  
+L'uniforme et la blouse,  
+Que la haine jalouse  
 Fasse place à l'amour!
 
-On entendit ma voix,
-On releva les armes;
-Point de sang, ni de larmes
-Du moins pour cette fois.
-Mais les municipaux,
-A mes cris de « Réforme! »
-Fondant en masse énorme
+On entendit ma voix,  
+On releva les armes;  
+Point de sang, ni de larmes  
+Du moins pour cette fois.  
+Mais les municipaux,  
+A mes cris de « Réforme! »  
+Fondant en masse énorme  
 Au galop des chevaux.
 
-Ces lâches, sans péril,
-Nous ont livré bataille!
-Ah, pour la représaille!
-Armons-nous du fusil.
-Et que, de toutes parts, Les grandes barricades Contre leurs cavalcades
+Ces lâches, sans péril,  
+Nous ont livré bataille!  
+Ah, pour la représaille!  
+Armons-nous du fusil.  
+Et que, de toutes parts, Les grandes barricades Contre leurs cavalcades  
 Nous servent de remparts!
 
 Alors l'arbre géant
@@ -1376,30 +1376,30 @@ Hélas, c'était trop tard!
 
 Aux marches du palais Où Guizot se prélasse,
 
-Promenons aux flambeaux
-Cette horrible hécatombe;
-Que tout ce sang retombe
+Promenons aux flambeaux  
+Cette horrible hécatombe;  
+Que tout ce sang retombe  
 Sur les lâches bourreaux!
 
-A tous les carrefours
-Où le convoi s'avance,
-L'écho redit: Vengeance!
-De la ville aux faubourgs.
-Du peuple et des bourgeois
-En un clin d'œil formée,
+A tous les carrefours  
+Où le convoi s'avance,  
+L'écho redit: Vengeance!  
+De la ville aux faubourgs.  
+Du peuple et des bourgeois  
+En un clin d'œil formée,  
 Marche au palais des rois.
 
-En vain le vieux renard
-Qui gouverne la France
-Proclame la régence,
-On répond: C'est trop tard!
-A bas les endormeurs
-Vive la République!
+En vain le vieux renard  
+Qui gouverne la France  
+Proclame la régence,  
+On répond: C'est trop tard!  
+A bas les endormeurs  
+Vive la République!  
 Fut le cri des vainqueurs.
 
-[p. 97] Je suis le gamin de Paris,
-Enfant de la sainte canaille;
-Bravant le fer et la mitraille,
+[p. 97] Je suis le gamin de Paris,  
+Enfant de la sainte canaille;  
+Bravant le fer et la mitraille,  
 Des tyrans je me ris.
 
 1851 - 1852

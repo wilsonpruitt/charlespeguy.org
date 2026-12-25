@@ -44,9 +44,9 @@ ACT ONE — THE AUTO-DA-FE OF VANITIES
 
 A square in Florence, at dawn. On the left, artisans' shops, the palace of the Ridolfi. In the background, houses with porticoes, a perspective of narrow streets. On the right, the church of Santa Maria del Fiore: a vast arched porch, raised by three steps. At the beginning of the act, Brother Dominique Buonvicini, dressed in the white cope of the Dominicans, walks before the church murmuring prayers. Children, also dressed in white, their heads crowned with olive, finish building a bonfire at the back of the square. They plant at the top a grotesque mannequin, decked in gaudy finery.
 
-THE CHILDREN
-The work is done, Brother Dominique!
-— What a fine bonfire that will make!
+THE CHILDREN  
+The work is done, Brother Dominique!  
+— What a fine bonfire that will make!  
 — Do you see old Master Carnival?
 
 They form a semicircle around the Brother.

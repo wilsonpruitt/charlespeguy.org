@@ -578,10 +578,10 @@ Mesdemoiselles RIOTTON et MARIÉ DE L'ILE (de l'Opéra-Comique) M. ISNARDON (de 
 
 Mademoiselle YAHNE
 
-Poèmes d'Alfred de Musset
-M. DE MAX
-Jeunes soldats (Lamennais;
-Mademoiselle BLANCHE DUFRÊNE
+Poèmes d'Alfred de Musset  
+M. DE MAX  
+Jeunes soldats (Lamennais;  
+Mademoiselle BLANCHE DUFRÊNE  
 Poèmes de Pottier
 
 M. GÈMIER

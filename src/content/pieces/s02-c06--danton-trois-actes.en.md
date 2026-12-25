@@ -132,9 +132,9 @@ Don't stay at the window, Lucile, it is cold. Come in.
 
 LUCILE *closes the window and comes back into the room with her child; she hums:*
 
-It rains, it rains, shepherdess,
-Bring in your white sheep.
-Quick, to the sheepfold!
+It rains, it rains, shepherdess,  
+Bring in your white sheep.  
+Quick, to the sheepfold!  
 Come, shepherdess, come…
 
 CAMILLE.
@@ -1392,10 +1392,10 @@ Certainly, I am happy. Whatever may come now, this time of misery will remain th
 
 THE WORKMEN, *in the courtyard, singing.*
 
-Let us saw, let us nail, let us forge well
-Gunstocks, pike-handles.
-Let us work at full speed.
-Soldiers of the Republic,
+Let us saw, let us nail, let us forge well  
+Gunstocks, pike-handles.  
+Let us work at full speed.  
+Soldiers of the Republic,  
 You shall lack for nothing.
 
 MADAME DUPLAY, *smiling.*
@@ -2102,10 +2102,10 @@ It cannot be denied that his features are known and feared throughout Europe.
 
 VADIER, *teasing. It is true that as a good sans-culotte, he readily shows the world*
 
-What Caesar, without shame, submitted
-To Nicomedes, in his fair youth,
-What once the hero of Greece
-So admired in his Hephaestion,
+What Caesar, without shame, submitted  
+To Nicomedes, in his fair youth,  
+What once the hero of Greece  
+So admired in his Hephaestion,  
 And what Hadrian placed in the Pantheon…
 
 SAINT-JUST, *violently.*

@@ -99,12 +99,12 @@ Dernier quartier le 14, à 1 heure 23 minutes du soir.
 our Nouvelle lune le 21, à 4 heures 40 minutes du matin.
 Premier quartier le 28, à 1 heure 18 minutes du soir.
 
-Premier octobre ou 24 octobre
+Premier octobre ou 24 octobre  
 De 4 ent lever |coucher| lever |coucher
 
-Pleine lune le 6, à 3 heures 33 minutes du soir,
-Dernier quartier le 13, à 8 heures 6 minutes du soir.
-LUXE! Nouvelle lune le 20, à 3 heures 39 minutes du soir,
+Pleine lune le 6, à 3 heures 33 minutes du soir,  
+Dernier quartier le 13, à 8 heures 6 minutes du soir.  
+LUXE! Nouvelle lune le 20, à 3 heures 39 minutes du soir,  
 Premier quartier le 28, à 8 heures 42 minutes du matin.
 
 14 heures 50 minutes de nuit. lever |coucher| lever coucher

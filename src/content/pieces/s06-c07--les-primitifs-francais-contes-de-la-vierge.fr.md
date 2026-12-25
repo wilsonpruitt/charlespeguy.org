@@ -43,35 +43,35 @@ COMPRENDS-MOI, j'ai rêvé qu'en hiver je frappais,
 
 A l'heure où va finir ta veillée, à ta porte.
 
-J'arrive par un train du soir, de loin, j'apporte
-Le trouble en ta maison de prière et de paix.
-La servante a des yeux effarés, je la laisse
-La lanterne à la main, tremblante sur le seuil,
+J'arrive par un train du soir, de loin, j'apporte  
+Le trouble en ta maison de prière et de paix.  
+La servante a des yeux effarés, je la laisse  
+La lanterne à la main, tremblante sur le seuil,  
 Et j'entre, et te voici pâle dans ton fauteuil,
 
-Et prise en me voyant d'une immense faiblesse.
-Dès le premier regard pourquoi parler? tu sais.
-Qu'est-ce encore? une faute ou des chagrins sans doute,
-Un désespoir de grand enfant tendre à l'excès.
-Nous nous taisons. Assis près de l'âtre, j'écoute
+Et prise en me voyant d'une immense faiblesse.  
+Dès le premier regard pourquoi parler? tu sais.  
+Qu'est-ce encore? une faute ou des chagrins sans doute,  
+Un désespoir de grand enfant tendre à l'excès.  
+Nous nous taisons. Assis près de l'âtre, j'écoute  
 Le silence des chambres closes où les lits
 
-Ont amorti chacun l'effort d'une agonie,
-Cependant qu'en mon cœur s'apaisent le roulis
+Ont amorti chacun l'effort d'une agonie,  
+Cependant qu'en mon cœur s'apaisent le roulis  
 Du voyage et, lointaine, tout au fond, honnie
 
-Et chère, la rumeur d'une grande cité...:
-Les armoires, les chaises luisantes, les glaces,
-Tous ces meubles soignés, en ordre, aux mêmes places,
-Fixent sur moi des yeux de tranquille clarté,;
-. Et la pendule, loin des passions, abrite
-Les longues heures sous son globe...:
-Comprends-moi,
-Dans mon sang, ce sang tien pourtant, je ne sais quoi
-D'impatient, d'insatisfait couve et s'irrite.
-Je me lève. Pardonne à ton orgueilleux fils.
-Lui si faible, il repart déjà, plein de défis.
-Vers quels rêves croit-il, le fou, que les trains roulent?
+Et chère, la rumeur d'une grande cité...:  
+Les armoires, les chaises luisantes, les glaces,  
+Tous ces meubles soignés, en ordre, aux mêmes places,  
+Fixent sur moi des yeux de tranquille clarté,;  
+. Et la pendule, loin des passions, abrite  
+Les longues heures sous son globe...:  
+Comprends-moi,  
+Dans mon sang, ce sang tien pourtant, je ne sais quoi  
+D'impatient, d'insatisfait couve et s'irrite.  
+Je me lève. Pardonne à ton orgueilleux fils.  
+Lui si faible, il repart déjà, plein de défis.  
+Vers quels rêves croit-il, le fou, que les trains roulent?  
 O pleureuse, tu ne dis rien, tes larmes coulent.
 
 Avant de reprendre ce train, accordons-nous le loisir et le
@@ -1600,20 +1600,20 @@ de Jérusalem, elle accorda le privilège de voler sans péché à tous
 
 les fils de Bohème.
 
-[p. 151] A Vierge fuit avec son enfant devant les soldats d'Hérode.
+[p. 151] A Vierge fuit avec son enfant devant les soldats d'Hérode.  
 La colombe demande à la Vierge: — Où vas-tu avec l'enfant?
 
-— Je fuis les soldats d'Hérode.
-Elle entend sonner le mors des chevaux.
-La caille demande à la Vierge:
-— Où vas-tu avec l'enfant?
-La Vierge répond: — Je fuis les soldats d'Hérode.
-Elle entend la voix des cavaliers.
-L'alouette demande à la Vierge:
-— Où vas-tu avec l'enfant?
-— Je fuis les soldats d'Hérode.
-L'alouette a caché la Vierge dans une touffe de sauge.
-Les soldats d'Hérode ont demandé à la colombe:
+— Je fuis les soldats d'Hérode.  
+Elle entend sonner le mors des chevaux.  
+La caille demande à la Vierge:  
+— Où vas-tu avec l'enfant?  
+La Vierge répond: — Je fuis les soldats d'Hérode.  
+Elle entend la voix des cavaliers.  
+L'alouette demande à la Vierge:  
+— Où vas-tu avec l'enfant?  
+— Je fuis les soldats d'Hérode.  
+L'alouette a caché la Vierge dans une touffe de sauge.  
+Les soldats d'Hérode ont demandé à la colombe:  
 — As-tu vu passer la Vierge avec l'enfant?
 
 [p. 152] La colombe a répondu : —
@@ -1737,14 +1737,14 @@ sur nous cette tempête pour le châtiment de sa nuit.
 
 Ils la précipitèrent dans les flots.
 
-Jérôme et Jean Tharaud
-[p. 162] En ce péril la jongleresse chanta un salut d'amour:
-Quand à sa douce mère Dieu envoya Ave
-Par Ave tout le monde de tous maux fut lavé.
-Êve apporte l'hiver, la tristesse et l''émoi.
-Ave donne l'été, les moissons et le mai.
-Ëve nous clôt le ciel mais Ave nous le rouvre,
-Ave! dans votre sein pour nous s'est hébergé
+Jérôme et Jean Tharaud  
+[p. 162] En ce péril la jongleresse chanta un salut d'amour:  
+Quand à sa douce mère Dieu envoya Ave  
+Par Ave tout le monde de tous maux fut lavé.  
+Êve apporte l'hiver, la tristesse et l''émoi.  
+Ave donne l'été, les moissons et le mai.  
+Ëve nous clôt le ciel mais Ave nous le rouvre,  
+Ave! dans votre sein pour nous s'est hébergé  
 Celui qui dans le ciel a la plus riche auberge.
 
 Accoudés aux terrasses du ciel, Notre Dame et les anges

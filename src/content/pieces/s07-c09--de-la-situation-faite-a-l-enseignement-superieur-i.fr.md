@@ -2182,14 +2182,14 @@ Langue et Littérature grecques.
 
 — —- anglaises.
 
-Littérature française.
+Littérature française.  
 Philologie française.
 
-Langues et littératures romanes.
-Linguistique générale et comparée.
-Histoire.
-Géographie.
-Archéologie et histoire de l'Art..
+Langues et littératures romanes.  
+Linguistique générale et comparée.  
+Histoire.  
+Géographie.  
+Archéologie et histoire de l'Art..  
 Langues et Littératures orientales.
 
 Au total 14 branches d'études au lieu de 8. Admettons

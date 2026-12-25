@@ -144,7 +144,7 @@ Le bonhomme avait prévu tout cela ; il en avait prévu bien d’autres ; il a
 
 Un vieillard près d’aller où la mort l’appeloit,  
 Mes chers enfants, dit-il, (à ses fils il parloit),  
-Voyez si vous romprez ces dards liés ensemble.
+Voyez si vous romprez ces dards liés ensemble.  
 XXXII
 
 [p. XXXIII] Je vous expliquerai le nœud qui les assemble.  

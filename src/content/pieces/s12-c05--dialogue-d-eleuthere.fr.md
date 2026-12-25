@@ -236,10 +236,10 @@ Aristote. »
 
 [p. 43] la chose « en puissance Ceux-ci (7) se tuent à chercher comment le Genre pourrait bien, tout en restant un lieu d'indiscernables, devenir cette chose-là, que je tiens, que je suis! Ceux-là (8) s'épuisent depuis deux mille ans à définir un Dieu tel que, sans qu'il cessât d'être éternel — c'est-à-dire qui ne choit pas sa chute fît cependant partie de sa définition! Celui-ci (9), qu'on disait mort au monde sensible & dont l'Infini semblait honnête, ne vaut pas mieux que les autres: le Fini le tourmente, & de son Infini il « déduit » la Passion! Cet autre (10) invente un Infini qui « s'achoppe » à ce qui n'est pas lui pour devenir les choses. Cet autre (11), un Infini qui « se revêt de matière qui « pénètre » le monde. Cet autre (12), un Infini qui « se sépare de soi » pour devenir la Nature!... Pas un n'accepte loyalement la solitude de l'Infini... Pardon. Les Éléates!... Ceux-là étaient fiers... Car ça date de Socrate cette prostitution du divin à l'humain. C'est lui qui porte le double poids
 
-L'École.
-Les Chrétiens.
-Probablement Fichte.
-Schelling.
+L'École.  
+Les Chrétiens.  
+Probablement Fichte.  
+Schelling.  
 Hegel.
 
 [p. 44] d'avoir souillé la métaphysique au service des choses humaines & obscurci les choses humaines à la clarté métaphysique. (13)
@@ -959,9 +959,9 @@ III-16. — Charles Péguy. — *les élections.*
 III-17. — *cahier de courriers.* — Félicien Challaye. — impressions sur la vie japonaise. — Edmond Bernus. — la Russie vue de la Vistule. — Jean Deck. — courrier de Finlande.
 — i »
 
-III-18. Charles Péguy. — Personnalités. — Monographies.
-III-19. — Pierre Quillard. — Pour l'Arménie. 3 »
-III-20. — Les Universités Populaires 1900-1901 *Départementales.*
+III-18. Charles Péguy. — Personnalités. — Monographies.  
+III-19. — Pierre Quillard. — Pour l'Arménie. 3 »  
+III-20. — Les Universités Populaires 1900-1901 *Départementales.*  
 III-21. — Jean Deck. — Pour la Finlande.
 
 Voir un fin des autres cahiers les conditions et les prix de l'abonnement.

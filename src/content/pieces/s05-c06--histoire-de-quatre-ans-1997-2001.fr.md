@@ -1276,18 +1276,18 @@ Trois fois elle répéta ses cris, puis redevint muette. Elle ne pouvait chanter
 
 Alors, le hasard fit qu’un groupe de Parisiens chanta la mélodie finale de la symphonie avec chœurs, popularisée en France au début du vingtième siècle par les simples et fortes paroles d’un poète demeuré inconnu :
 
-> Innombrables frères, hommes,
-> Après avoir tant lutté,
-> Sachons enfin que nous sommes
+> Innombrables frères, hommes,  
+> Après avoir tant lutté,  
+> Sachons enfin que nous sommes  
 > Une même humanité…
 
 137 vm.
 
 [p. 138] Les Germains, enthousiasmés, soutinrent le chant avec toute leur vigueur, entraînant avec eux quelques Italiens, quelques Anglais. L’hymne se répandit à travers les Champs-Élysées et, comme une vague immense, couvrit la place de la Concorde. Les fanfares soutenaient de leurs cuivres le rythme formidable :
 
-> Plus de haine, plus de guerres,
-> Plus de bagne et de prison :
-> Tous les hommes sont des frères
+> Plus de haine, plus de guerres,  
+> Plus de bagne et de prison :  
+> Tous les hommes sont des frères  
 > Et le monde est leur maison.
 
 La puissante mélodie que Beethoven avait trouvée à la fin de sa vie douloureuse, ces hommes en ressentaient la force entière. Ils pouvaient, comme le vieux maître, chanter le bonheur qui suit et précède les luttes. Ébranlés par le bruit de la canonnade et le son même de leurs voix ; partagés entre les souvenirs du passé, les plaisirs de cette minute et l’attente de l’avenir, ils ne savaient plus ce qu’ils éprouvaient : la joie nouvelle de l’union, ou celle antique des combats.

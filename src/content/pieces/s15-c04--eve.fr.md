@@ -3038,7 +3038,7 @@ Ne sont devant les bords de la mer atlantique.
   
 Seule vous le savez nos travaux et nos jours  
 Ne valent pas ces jeux qui baignaient dans l’espace.  
-Et nos soucis armés d’une griffe rapace ce
+Et nos soucis armés d’une griffe rapace ce  
 Ne valent pas ces jeux qui bondissaient toujours.  
 
   
@@ -3143,7 +3143,7 @@ Vous savez ce que c’est que d’avoir inventé.
 Seule vous avez pu faire la différence,  
 Mesurer l’Océan d’avec un pauvre port.  
 Il fallut demander à la jeune espérance  
-Ce qui jusqu’à ce jour était donné d’abord.
+Ce qui jusqu’à ce jour était donné d’abord.  
 133 Eve.
   
 
@@ -7825,8 +7825,8 @@ Qui nous ramasseront notre dernier amour.
 Et ce ne sera pas ces maîtres de lavoir  
 Qui sauront nous laver notre vieille guénille.  
 Et ce ne sera pas ces fils d’une illustre famille  
-Qui descendront pour nous la pente du guévoir.
-313 A
+Qui descendront pour nous la pente du guévoir.  
+313 A  
 Eve. — 18
   
 

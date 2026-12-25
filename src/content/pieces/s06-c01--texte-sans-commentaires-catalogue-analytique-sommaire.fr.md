@@ -269,44 +269,44 @@ La réforme du baccalauréat;
 
 Jaurès action socialiste
 
-L'action cléricale et l'Enseignement;
-Au clair de lune;
-Fin d'année;
-Le Pape des ouvriers
-Néant du Catholicisme social;
-L'Instruction morale à l'école;
-La Question religieuse; La Laïcité de l'Enseignement;;
+L'action cléricale et l'Enseignement;  
+Au clair de lune;  
+Fin d'année;  
+Le Pape des ouvriers  
+Néant du Catholicisme social;  
+L'Instruction morale à l'école;  
+La Question religieuse; La Laïcité de l'Enseignement;;  
 Les libertés du personnel enseignant. — Interpellation
 
 Thierry Cases; !
 
-L'Enseignement laïque et l'enseignement clérical;
+L'Enseignement laïque et l'enseignement clérical;  
 La crise de l'Université;
 
-Le Socialisme et les Peuples
-La
-Paix; Les Alliances européennes;
-Les Écoles militaires ;
-La Loi militaire égale pour tous;
-En revenant du régiment;
-Paix et revanche;!
-Un discours de M. de Bismarck;
-La Démocratie française en Europe;
-Nos camarades les socialistes allemands;
-La Conférence de Berlin;
-France et Russie;
-La France et le Socialisme;
-Armée et diplomatie;
-Les marins russes à Paris;
-Aux pays annexés;
-L'armée démocratique ;
-Les compétitions coloniales;
-Le tsar à Paris ;
-Les massacres d'Arménie;
-La guerre de l'Indépendance crétoise
-L'alliance russe et la réaction;
-La guerre hispano-américaine;
-Fashoda, l'Angleterre et la paix;
+Le Socialisme et les Peuples  
+La  
+Paix; Les Alliances européennes;  
+Les Écoles militaires ;  
+La Loi militaire égale pour tous;  
+En revenant du régiment;  
+Paix et revanche;!  
+Un discours de M. de Bismarck;  
+La Démocratie française en Europe;  
+Nos camarades les socialistes allemands;  
+La Conférence de Berlin;  
+France et Russie;  
+La France et le Socialisme;  
+Armée et diplomatie;  
+Les marins russes à Paris;  
+Aux pays annexés;  
+L'armée démocratique ;  
+Les compétitions coloniales;  
+Le tsar à Paris ;  
+Les massacres d'Arménie;  
+La guerre de l'Indépendance crétoise  
+L'alliance russe et la réaction;  
+La guerre hispano-américaine;  
+Fashoda, l'Angleterre et la paix;  
 L'action internationale.
 
 [p. 6] Premier cahier, du 5 janvier 1900, un cahier jaune de 144 pages Lettre du Provincial; de la Province, jeudi 21 décembre 1899 ; Le « Triomphe de la République »; L'affaire Liebknecht :

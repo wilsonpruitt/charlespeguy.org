@@ -75,43 +75,43 @@ M. Milliet célébra cet événement sur l'album d'Alix.
 
 CINQ FÉVRIER 1860
 
-Je me l'étais promis, je ne voulais écrire
-Sur ton gentil album rien que des vers joyeux;
-Chacun d'eux devait faire éclore ton sourire
-Et d'un éclair charmant illuminer tes yeux.
-Et cependant, hélas! voilà que je soupire! à
-C'est le jour du départ, c'est l'heure des adieux!
-C'est l'instant où l'on pleure, où le cœur se déchire.
-Ton frère bien-aimé s'en va sous d'autres cieux.
-Vous quittez tour à tour le doux nid de famille,
-O nos oiseaux chéris! le fils... et puis la fille.
-Tristes, nous vous suivons avec les yeux du cœur.
-Oh! que le ciel mesure à ton aile l'orage.
-L'un est parti déjà pour un lointain voyage;
-Toi, là-bas, pense à nous, même dans le bonheur! (1)
-M. Milliet, atteint d'une maladie sans gravité, fut
-envoyé aux eaux de Saint-Gervais par le docteur
-Mayor, l'un des plus renommés parmi les excellents
-médecins de Genève. Le malade regrettait la vie de
-famille, et le temps lui paraissait bien long. Selon son
-habitude, c'est dans un sonnet qu'il exhala son ennui:
-A Saint-Gervais-les-Bains, j'en donne ma parole,
-On s'embête souvent d'une atroce façon;
-Surtout lorsque la pluie en fait, sans hyperbole,
-Un marécage affreux, une humide prison.
-Je plains de tout mon cœur le martyr bénévole
-Qui, de maux très légers cherchant la guérison,
-S'en vient aveuglément s'enfermer dans la geôle
-Qu'il appelle sa chambre, et moi, son cabanon.
-4 (1) L'avenir ne devait pas réaliser ce vœu. Le bonheur de la
+Je me l'étais promis, je ne voulais écrire  
+Sur ton gentil album rien que des vers joyeux;  
+Chacun d'eux devait faire éclore ton sourire  
+Et d'un éclair charmant illuminer tes yeux.  
+Et cependant, hélas! voilà que je soupire! à  
+C'est le jour du départ, c'est l'heure des adieux!  
+C'est l'instant où l'on pleure, où le cœur se déchire.  
+Ton frère bien-aimé s'en va sous d'autres cieux.  
+Vous quittez tour à tour le doux nid de famille,  
+O nos oiseaux chéris! le fils... et puis la fille.  
+Tristes, nous vous suivons avec les yeux du cœur.  
+Oh! que le ciel mesure à ton aile l'orage.  
+L'un est parti déjà pour un lointain voyage;  
+Toi, là-bas, pense à nous, même dans le bonheur! (1)  
+M. Milliet, atteint d'une maladie sans gravité, fut  
+envoyé aux eaux de Saint-Gervais par le docteur  
+Mayor, l'un des plus renommés parmi les excellents  
+médecins de Genève. Le malade regrettait la vie de  
+famille, et le temps lui paraissait bien long. Selon son  
+habitude, c'est dans un sonnet qu'il exhala son ennui:  
+A Saint-Gervais-les-Bains, j'en donne ma parole,  
+On s'embête souvent d'une atroce façon;  
+Surtout lorsque la pluie en fait, sans hyperbole,  
+Un marécage affreux, une humide prison.  
+Je plains de tout mon cœur le martyr bénévole  
+Qui, de maux très légers cherchant la guérison,  
+S'en vient aveuglément s'enfermer dans la geôle  
+Qu'il appelle sa chambre, et moi, son cabanon.  
+4 (1) L'avenir ne devait pas réaliser ce vœu. Le bonheur de la  
 jeune femme fut de bien courte durée.
 
-Adieu, séjour vanté! Sans peine on te délaisse;
-Ton hôtel-hôpital suinte la tristesse;:
-On y respire un air plein de fades sueurs.
-La femme y jette en vain les parfums de sa grâce,
-Cet arôme divin, blanc nuage, s'efface
-Et se perd, englobé dans d'immondes vapeurs.
+Adieu, séjour vanté! Sans peine on te délaisse;  
+Ton hôtel-hôpital suinte la tristesse;:  
+On y respire un air plein de fades sueurs.  
+La femme y jette en vain les parfums de sa grâce,  
+Cet arôme divin, blanc nuage, s'efface  
+Et se perd, englobé dans d'immondes vapeurs.  
 Par un jour de pluie, juillet 1861.
 
 Alix à son père (aux bains de Saint-Gervais):
@@ -2654,83 +2654,83 @@ devenir peintre. La peinture est une maîtresse jalouse qui n'admet
 guère de rivale, A Paris je n'allais plus avoir envie d'écrire des
 vers, mais de faire des tableaux.
 
-[p. 94] Les FLeurs ;
+[p. 94] Les FLeurs ;  
 À Où t'en vas-tu si farouche,
 
-Mon bel éphèbe, où vas-tu?
-Pourquoi ce pli sur ta bouche,
-Pourquoi cet air abattu?
-Vois-tu pas sous les fleurs s'enneiger l'aubépine?:
-Vois-tu pas les doux nids cachés dans le buisson?
-Allons, que, le plaisir revienne en ta poitrine
-Et sur tes lèvres la chanson.
-Si tu connais l'amour, aime demain bien vite,
-Aime encor dès demain, si tu n'as pas aimé;
-Ne Partout la sève monte et le printemps palpite,
-Toi seul, enfant, n'es pas charmé.
-Tu foules d'un pied superbe
-La mousse et le frais brin d'herbe,
-Sans songer où vont tes pas.
-La terre, à pleines corbeilles,
-T'apporte des fleurs vermeilles…
-Que tu ne regardes pas.
-Viens, cueille-moi dès l'aurore,
-Cueille, il en est temps encore,
-Ah, je voudrais t'enlacer,
-Vivre un instant sur ta bouche,
-Et puis, si la mort me touche,
-) Expirer sous ton baiser.
-Ainsi chante la fleur, Lykos, l'âme ravie,
-Tout grisé de parfums, s'éloigne au fond des bois,
-Et sous les verts arceaux où palpite la vie,
-Il entend murmurer une confuse voix:
-LES ARBRES
-Bel enfant, toi qui t'enfonces
-Dans nos taillis inconnus,
-Malgré le lierre et les ronces,
-Chez nous sois le bienvenu.;
-Comme un jeune chevreuil qui bondit par les haies,
-Lance de tous côtés son timide regard,
-Et, quand la biche accourt vers lui dans les futaies,
+Mon bel éphèbe, où vas-tu?  
+Pourquoi ce pli sur ta bouche,  
+Pourquoi cet air abattu?  
+Vois-tu pas sous les fleurs s'enneiger l'aubépine?:  
+Vois-tu pas les doux nids cachés dans le buisson?  
+Allons, que, le plaisir revienne en ta poitrine  
+Et sur tes lèvres la chanson.  
+Si tu connais l'amour, aime demain bien vite,  
+Aime encor dès demain, si tu n'as pas aimé;  
+Ne Partout la sève monte et le printemps palpite,  
+Toi seul, enfant, n'es pas charmé.  
+Tu foules d'un pied superbe  
+La mousse et le frais brin d'herbe,  
+Sans songer où vont tes pas.  
+La terre, à pleines corbeilles,  
+T'apporte des fleurs vermeilles…  
+Que tu ne regardes pas.  
+Viens, cueille-moi dès l'aurore,  
+Cueille, il en est temps encore,  
+Ah, je voudrais t'enlacer,  
+Vivre un instant sur ta bouche,  
+Et puis, si la mort me touche,  
+) Expirer sous ton baiser.  
+Ainsi chante la fleur, Lykos, l'âme ravie,  
+Tout grisé de parfums, s'éloigne au fond des bois,  
+Et sous les verts arceaux où palpite la vie,  
+Il entend murmurer une confuse voix:  
+LES ARBRES  
+Bel enfant, toi qui t'enfonces  
+Dans nos taillis inconnus,  
+Malgré le lierre et les ronces,  
+Chez nous sois le bienvenu.;  
+Comme un jeune chevreuil qui bondit par les haies,  
+Lance de tous côtés son timide regard,  
+Et, quand la biche accourt vers lui dans les futaies,  
 . Dédaigneux s'enfuit à l'écart;
 
-[p. 95] Ainsi tu marches seul, sans savoir que lon taime,
-Tu vas loin de la danse et de tous les plaisirs,
-Tu vas, pensif et fier, amoureux de toi-même,
-Sans passions et sans désirs.
-Vois donc, les branches s'enlacent
-Et les lianes embrassent
-Les vieux chênes chevelus.
-Ab, ton cœur ne peut se taire,
-Bientôt, mon beau solitaire,
-Tout seul, tu ne viendras plus.
-Quand la vierge rougissante,
-Se donnera palpitante,
-Bel éphèbe, entre les bras.
-Sur vous, versant mon ombrage,
-Je veux joncher de feuillage
-Les sentiers verts sous vos pas.
-Et Lykos s'en allait éperdu, l'œil humide,
-Plein d'un trouble secret, souriant à demi,
-Mais l'amour l'effrayait et son désir timide
-N'appelait qu'un ami.
-Lykos
-Je voudrais m'appuyer sur l'épaule d'un frère,
-Et sentir sur mon bras sa tête se pencher.
-Nous irions de la vie admirant le mystère,
-Tristes de voir sitôt la fleur se dessécher.
-Nous irions, enivrés de la chaude lumière
-Qui ruisselle en flots d'or sur les fauves épis;
-: Nous irions en chantant une même prière
-Dans le calme des nuits.
-Les ROCHERS :
-D'un vain rêve, enfant, tu te leurres;
-Insensé, profite des heures,
-Cherche enfin la réalité.
-Ne songe plus qu'à la matière;
-L'idéal n'est qu'une chimère,
-Du corps seul vient la volupté.
-N'as-tu pas des bras pour étreindre?
+[p. 95] Ainsi tu marches seul, sans savoir que lon taime,  
+Tu vas loin de la danse et de tous les plaisirs,  
+Tu vas, pensif et fier, amoureux de toi-même,  
+Sans passions et sans désirs.  
+Vois donc, les branches s'enlacent  
+Et les lianes embrassent  
+Les vieux chênes chevelus.  
+Ab, ton cœur ne peut se taire,  
+Bientôt, mon beau solitaire,  
+Tout seul, tu ne viendras plus.  
+Quand la vierge rougissante,  
+Se donnera palpitante,  
+Bel éphèbe, entre les bras.  
+Sur vous, versant mon ombrage,  
+Je veux joncher de feuillage  
+Les sentiers verts sous vos pas.  
+Et Lykos s'en allait éperdu, l'œil humide,  
+Plein d'un trouble secret, souriant à demi,  
+Mais l'amour l'effrayait et son désir timide  
+N'appelait qu'un ami.  
+Lykos  
+Je voudrais m'appuyer sur l'épaule d'un frère,  
+Et sentir sur mon bras sa tête se pencher.  
+Nous irions de la vie admirant le mystère,  
+Tristes de voir sitôt la fleur se dessécher.  
+Nous irions, enivrés de la chaude lumière  
+Qui ruisselle en flots d'or sur les fauves épis;  
+: Nous irions en chantant une même prière  
+Dans le calme des nuits.  
+Les ROCHERS :  
+D'un vain rêve, enfant, tu te leurres;  
+Insensé, profite des heures,  
+Cherche enfin la réalité.  
+Ne songe plus qu'à la matière;  
+L'idéal n'est qu'une chimère,  
+Du corps seul vient la volupté.  
+N'as-tu pas des bras pour étreindre?  
 Crois-moi l'amour seul peut éteindre
 
 à À : ST VERS
@@ -2809,77 +2809,77 @@ Chuchoter en passant sous les saules en pleurs,
 Se frayait un chemin par les herbes humides
 Qui jusqu'à ses genoux montaient avec les fleurs.
 
-[p. 98] Soudain, en écartant un rideau de verdure,
-Il aperçoit la source au fond des bois déserts;
-: Il s'arrête, il se tait. L'onde s'étale, pure,
-Et les cris des oiseaux peuplent les chênes verts.
-Par ici, par ici, vite!
-Le voici près du ruisseau,
-A chanter tout nous invite,
-Oh! le soleil est si beau!
-Que la forêt retentisse,:
-Que lhymme sacré jaillisse
-En soupirs mélodieux!
-Phœbus, je chante ta gloire,
-Oh, de ta lyre d'ivoire
-Réponds-moi du haut des cieux;
-Dis-moi qui vient dès l'aurore
-Écouter ma voix sonore,
-Je veux, pour lui faire fête,
-Chanter autour de sa tête,
-Oh, quel parfum de jeunesse!
-Po, po, poï! D'une déesse!
-Po, poï! fut-il enfanté?
-Pourquoi vient-il sous les saules,
-Et qui donc, sur ses épaules,
-Ainsi versa la beauté?
-Par ici, par ici, vite!
-Le voici près du ruisseau,
-À A chanter tout nous invite,
-Oh! le soleil est si beau!
-En écoutant, Lykos s'arrêta dans sa course,
-Attiré par le calme et la fraîcheur de l'eau,
-Et, voulant se baigner dans les flots de la source,
+[p. 98] Soudain, en écartant un rideau de verdure,  
+Il aperçoit la source au fond des bois déserts;  
+: Il s'arrête, il se tait. L'onde s'étale, pure,  
+Et les cris des oiseaux peuplent les chênes verts.  
+Par ici, par ici, vite!  
+Le voici près du ruisseau,  
+A chanter tout nous invite,  
+Oh! le soleil est si beau!  
+Que la forêt retentisse,:  
+Que lhymme sacré jaillisse  
+En soupirs mélodieux!  
+Phœbus, je chante ta gloire,  
+Oh, de ta lyre d'ivoire  
+Réponds-moi du haut des cieux;  
+Dis-moi qui vient dès l'aurore  
+Écouter ma voix sonore,  
+Je veux, pour lui faire fête,  
+Chanter autour de sa tête,  
+Oh, quel parfum de jeunesse!  
+Po, po, poï! D'une déesse!  
+Po, poï! fut-il enfanté?  
+Pourquoi vient-il sous les saules,  
+Et qui donc, sur ses épaules,  
+Ainsi versa la beauté?  
+Par ici, par ici, vite!  
+Le voici près du ruisseau,  
+À A chanter tout nous invite,  
+Oh! le soleil est si beau!  
+En écoutant, Lykos s'arrêta dans sa course,  
+Attiré par le calme et la fraîcheur de l'eau,  
+Et, voulant se baigner dans les flots de la source,  
 A Il laissa retomber dans l'herbe son manteau.
 
-[p. 99] On eût dit voir Erôs, Ganymède ou Narcisse.
-Il avait couronné son front du roseau blanc,
-Comme aux jours où, joyeux, il venait, dans la lice,
-Lancer le javelot ou le disque pesant.
-On raconte qu'un jour, le voyant dans l'arène,
-Phidias l'embrassa, le pressa sur son cœur.
-« L'art est vaincu », dit-il, et les vierges d'Athènes,
-Admirant le jeune homme, enviaient le sculpteur.
-Lykos était debout, au soleil, sur la rive,
-Et son beau corps, brillant sous les rayons du jour,
-Avait tant de jeunesse et de grâce naïve
-Qu'en baisant ses pieds nus les flots parlaient d'amour.
-Lorsque tu parais sans voiles,
-Bel enfant, j'aime à te voir,.
-Aussi pur que les étoiles
-Qui brillent au front du soir.
-Ta taille est svelte et robuste
-Comme un gracieux arbuste,
-Ou comme un jeune palmier.
-Tes pieds effleurent la terre
-Et ta course est plus légère
-Que le vol du blanc ramier.
-Au sein des vagues lascives,
-Un seul instant reste encor.
-Tes yeux sont deux sources vives,
-Tes bras sont des anneaux d'or.
-D'une grenade entr'ouverte,
-Tes lèvres ont la fraîcheur;
-D'un jeune duvêt couverte,
-Ta joue a gardé sa fleur.
-Jette manteaux et tuniques!
-Tes jambes sont, ô Lykos, Deux colonnes ioniques En marbre blanc de Paros.
-Bonheur! Je puis, sans contrainte,
-Me jouer dans tes cheveux,
-Je puis, d'une molle étreinte,
+[p. 99] On eût dit voir Erôs, Ganymède ou Narcisse.  
+Il avait couronné son front du roseau blanc,  
+Comme aux jours où, joyeux, il venait, dans la lice,  
+Lancer le javelot ou le disque pesant.  
+On raconte qu'un jour, le voyant dans l'arène,  
+Phidias l'embrassa, le pressa sur son cœur.  
+« L'art est vaincu », dit-il, et les vierges d'Athènes,  
+Admirant le jeune homme, enviaient le sculpteur.  
+Lykos était debout, au soleil, sur la rive,  
+Et son beau corps, brillant sous les rayons du jour,  
+Avait tant de jeunesse et de grâce naïve  
+Qu'en baisant ses pieds nus les flots parlaient d'amour.  
+Lorsque tu parais sans voiles,  
+Bel enfant, j'aime à te voir,.  
+Aussi pur que les étoiles  
+Qui brillent au front du soir.  
+Ta taille est svelte et robuste  
+Comme un gracieux arbuste,  
+Ou comme un jeune palmier.  
+Tes pieds effleurent la terre  
+Et ta course est plus légère  
+Que le vol du blanc ramier.  
+Au sein des vagues lascives,  
+Un seul instant reste encor.  
+Tes yeux sont deux sources vives,  
+Tes bras sont des anneaux d'or.  
+D'une grenade entr'ouverte,  
+Tes lèvres ont la fraîcheur;  
+D'un jeune duvêt couverte,  
+Ta joue a gardé sa fleur.  
+Jette manteaux et tuniques!  
+Tes jambes sont, ô Lykos, Deux colonnes ioniques En marbre blanc de Paros.  
+Bonheur! Je puis, sans contrainte,  
+Me jouer dans tes cheveux,  
+Je puis, d'une molle étreinte,  
 Enlacer tes flancs nerveux.
 
-[p. 100] Lorsque tu parais sans voiles,
+[p. 100] Lorsque tu parais sans voiles,  
 Bel enfant, j'aime à te voir,;
 
 Aussi pur que les étoiles
@@ -2904,34 +2904,34 @@ Soudain, il voit frémir l'écorce du vieux rouvre.
 Ses yeux restent fixés au sein du flot vermeil.
 L'arbre, sans bruit, tressaille et lentement s'entr'ouvre,
 
-Et deux petites mains paraissent au soleil.
+Et deux petites mains paraissent au soleil.  
 La fissure grandit, deux bras sortent de l'arbre,
 
-Et puis un front serein baigné de blonds cheveux,
-: 102 Et puis un corps, plus pur et plus blanc que le marbre.
-; Cest une hamadryade au sein du chêne creux.
+Et puis un front serein baigné de blonds cheveux,  
+: 102 Et puis un corps, plus pur et plus blanc que le marbre.  
+; Cest une hamadryade au sein du chêne creux.  
 Enivré, haletant, Lykos respire à peine...
 
-Elle tourne vers lui ses yeux pleins de langueur,
-Et lui, brûlant d'amour, penché sur la fontaine,
-111% Sent bouillonner son sang et palpiter son cœur.
-11 avait dépouillé sa légère tunique,
-Mais il ne rougit point de voir sa nudité;
+Elle tourne vers lui ses yeux pleins de langueur,  
+Et lui, brûlant d'amour, penché sur la fontaine,  
+111% Sent bouillonner son sang et palpiter son cœur.  
+11 avait dépouillé sa légère tunique,  
+Mais il ne rougit point de voir sa nudité;  
 Rougir! N'était-il pas comme le marbre antique,
 
 Vêtu de sa beauté ?
 
-Le bonheur sur son front formait une auréole.
-Adieu la tristesse et l'ennui!
-Sa bouche restait sans parole,
-Mais son âme chantait en lui:
-O Terre ! O Soleil!
-Amour, tu me noies
-D'un rayon vermeil!
-À C'est toi! Tu m'entraînes,
-Ton feu, dans mes veines, ce
-A Coule en flot brûlant.
-Mes lèvres pâlissent, ;
+Le bonheur sur son front formait une auréole.  
+Adieu la tristesse et l'ennui!  
+Sa bouche restait sans parole,  
+Mais son âme chantait en lui:  
+O Terre ! O Soleil!  
+Amour, tu me noies  
+D'un rayon vermeil!  
+À C'est toi! Tu m'entraînes,  
+Ton feu, dans mes veines, ce  
+A Coule en flot brûlant.  
+Mes lèvres pâlissent, ;  
 À, Mes yeux s'obscurcissent,
 
 [p. 101] Le voilà l'idéal, le voilà le doux rêve!
@@ -2967,29 +2967,29 @@ Tandis que la grenouille, au fond de son marais,;
 
 [p. 102] Ne me fuis pas, jeune grec! Harmonieuse grenouille C'est pour toi que je gazouille
 
-Crois-moi, laisse la sagesse,
-Profite de ta jeunesse!
-Trop tôt la Parque traîtresse
+Crois-moi, laisse la sagesse,  
+Profite de ta jeunesse!  
+Trop tôt la Parque traîtresse  
 Finira ton peloton.
 
 Alors, que veux-tu qu'on fasse
 
-De ta livide carcasse,
-Quand tu seras chez Pluton?
-En plein jour rêver encore!
+De ta livide carcasse,  
+Quand tu seras chez Pluton?  
+En plein jour rêver encore!  
 Prends-moi deux grains d'ellébore
 
-Et ne va plus chez Platon;
-Mais entends ma voix sonore:
+Et ne va plus chez Platon;  
+Mais entends ma voix sonore:  
 Ne me fuis pas, jeune grec.
 
 Harmonieuse grenouille ;
 
 C'est pour toi que je gazouille
 
-Un faune qui passait eut pitié de sa peine
-Et, voyant son beau front tout couvert de rougeur,
-Lui dit: « N'embrasse plus désormais de vieux chêne,
+Un faune qui passait eut pitié de sa peine  
+Et, voyant son beau front tout couvert de rougeur,  
+Lui dit: « N'embrasse plus désormais de vieux chêne,  
 Ami, contente-toi d'un reflet du bonheur. »
 
 1861-1862

@@ -10,7 +10,6 @@ wordCount: 42553
 ---
 [s11-c03] Albert Thierry — L'Homme en proie aux enfants (roman)
 Troisième cahier de la onzième série. Cahiers de la Quinzaine, Paris.
-RESUME FROM: leaf 0345 (p.122 — Chapter VII). Through leaf 0344 (p.121, end Chapter *Les Arbres et le Ciel*) complete as 2026-05-24. Range ends leaf 0444; remaining 100 leaves. Book division: Livre Deuxième *Entrez dans la danse begins leaf 0328.
 
 l'homme en proie aux enfants
 
@@ -2255,9 +2254,9 @@ La musique est mouvement. La poésie donc, si elle est une musique, ne sera-t-el
 Je n'y songeais plus quand le hasard des lectures et des programmes m'amena à dicter, plusieurs fois de suite, des poèmes fortement ou délicieusement cadencés; — si puissants, dirai-je, si gorgés d'un chant intérieur qu'à les lire déjà une mélodie palpitait sur les lèvres.
 Un hymne incohérent et doux qui est dans l'*Art d'être grand-père*:
 
-Et sa pensée, errante alors comme les proues
-Dans l'onde, et les drapeaux dans les noires mêlées,
-Est un immense char d'aurore avec des roues
+Et sa pensée, errante alors comme les proues  
+Dans l'onde, et les drapeaux dans les noires mêlées,  
+Est un immense char d'aurore avec des roues  
 Ailées.
 
 [p. 126] Une ode si harmonieuse qu'il faut, parce qu'elle s'y trouve, pardonner à Paul Meurice d'avoir édité la *Dernière gerbe*:
@@ -2268,10 +2267,10 @@ S'y fait chêne et granit.
 
 Tel fragment sacré de Vigny que Henri, que Léon ne pouvaient redire sans étouffer:
 
-Du haut de nos pensers vois les cités serviles
-Comme les rocs fatals de l'esclavage humain.
-Les grands bois et les champs sont de vastes asiles,
-Libres comme la mer autour des sombres îles.
+Du haut de nos pensers vois les cités serviles  
+Comme les rocs fatals de l'esclavage humain.  
+Les grands bois et les champs sont de vastes asiles,  
+Libres comme la mer autour des sombres îles.  
 Marche à travers les champs une fleur à la main.
 
 Cette salutation de Michelet, où les yeux verts de Marcel s'abaissèrent: « Un jour reviendra la justice. Laisse-là ces vaines cloches, qu'elles jasent avec le vent. Ne t'alarme pas de ton doute: ce doute, c'est déjà la foi. Le droit ajourné aura son avènement. Il viendra siéger, juger, dans le dogme et dans le monde... Et ce jour du jugement, ce sera la Révolution. »
@@ -2286,10 +2285,10 @@ Et j'ai bien connu alors, au religieux silence, au machinal battement des syllab
 [p. 127] répétitif qui accompagnait ma voix relisant, que j'avais enfin planté la fleur, et que ces enfants, sans la comprendre, sans la pouvoir expliquer, adoraient la Beauté.
 — Maîtres qui me l'avez dévoilée, à qui je n'ai jamais su montrer ma gratitude, vous surtout qui lûtes *Eviradnus* à mes quinze ans enchantés, c'est vous, à travers moi, qu'ils remercieront plus tard, ces enfants, lorsque passant devant un café-concert où retentiront de sales rengaines et le dédaignant, ils se répéteront tendrement dans leur mémoire des vers dignes de l'amour:
 
-Le lys s'ouvre ainsi qu'un précieux coffret;
-Les agneaux sont dans la prairie;
-Le vent passe et me dit: Ton souffle est embaumé.
-Mon bien-aimé! Mon bien-aimé! Mon bien-aimé!
+Le lys s'ouvre ainsi qu'un précieux coffret;  
+Les agneaux sont dans la prairie;  
+Le vent passe et me dit: Ton souffle est embaumé.  
+Mon bien-aimé! Mon bien-aimé! Mon bien-aimé!  
 Toute la montagne est fleurie!
 
 [p. 128] VIII

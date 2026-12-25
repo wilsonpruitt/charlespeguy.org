@@ -50,9 +50,9 @@ I do not know whether the rising society will create its own new art. But what I
 
 One of the dangers of art noted by Tolstoy comes perhaps from the fact that these forces of the past, diverted from their purpose, transported into an environment to which they are not adapted, cause serious disorders. It is not only in morals that "a meridian decides truth" and "a river bounds it." It is the same in art. Centuries proscribed the nude, in the name of scruples not only moral but aesthetic. The sculptors of the Middle Ages excluded it as deformed, thinking that "clothing is necessary to the grace of the body." The painters of Giotto's school found in the female body "no perfect measure." (1) The men of the seventeenth century who knew Gothic architecture best (2) condemned it precisely in the name of the reasons that make us love it. A genius of the eighteenth century (3) was indignant, as at an insult, to be compared to Shakespeare. A great Italian painter (4) calls Flemish painting sacristy art, "good for women, monks, and the devout." And the muzhik of whom Tolstoy speaks looks with disgust at the Venus de Milo. It is possible that the beautiful for the elite is the ugly for the crowd, that it does not answer their needs, which are as legitimate as ours. Let us not then impose, without examination, on the people of the twentieth century the art and thought of aristocratic and vanished societies.
 
-(1) Cennino Cennini, in 1477.
-(2) Felibien, who had studied the churches of Paris; Perrault, etc.
-(3) Voltaire.
+(1) Cennino Cennini, in 1477.  
+(2) Felibien, who had studied the churches of Paris; Perrault, etc.  
+(3) Voltaire.  
 (4) Michelangelo.
 
 Moreover, the people's theater has much better things to do than pick up the leftovers of the bourgeois theater. We do not wish to extend the clientele of the current theaters: it is not for them that we are working; we need take into consideration only the welfare of the people.

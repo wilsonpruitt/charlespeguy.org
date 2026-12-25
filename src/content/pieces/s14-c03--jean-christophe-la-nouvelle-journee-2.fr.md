@@ -336,9 +336,9 @@ De cette époque datent ses œuvres les plus poignantes, et aussi les plus heure
 
 --- une série de *lieder* tragiques sur les vers de *cantares* populaires d'Espagne, entre autres une sombre chanson, amoureuse et funèbre, comme une flamme noire :
 
-*Quisiera ser el sepulcro*
-*Donde á ti te han de enterrar,*
-*Para tenerte en mis brazos*
+*Quisiera ser el sepulcro*  
+*Donde á ti te han de enterrar,*  
+*Para tenerte en mis brazos*  
 *Por toda la eternidad.*
 
 [p. 203] (« *Je voudrais être le sépulcre, où l'on doit t'ensevelir, afin de te tenir dans mes bras, pour toute l'éternité.* »)

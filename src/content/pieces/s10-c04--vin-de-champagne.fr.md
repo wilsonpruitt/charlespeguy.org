@@ -1172,9 +1172,9 @@ sur l'État qui ne délimitait pas la Champagne.
 Le député traita la question dans le préau de l'école,:
 un dimanche après-midi.
 
-Il vint des vignerons de toute la montagne de Reims.
-Le maire présidant la réunion proposa comme assesseurs
-Minouflet et Neveux, mais les gens de Berny crièrent:
+Il vint des vignerons de toute la montagne de Reims.  
+Le maire présidant la réunion proposa comme assesseurs  
+Minouflet et Neveux, mais les gens de Berny crièrent:  
 « Posier ! »
 
 La foule des hommes tranquilles et curieux regardaient l'estrade où le député remuait des papiers. Il

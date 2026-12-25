@@ -4051,9 +4051,9 @@ Quand je revins, il se leva, l'air résigné, remit son pouvoir
 à Parent, et, à la porte de la mairie, monta dans le fiacre où
 l'attendait le secrétaire de Washburne.
 
-(1) Parent était mon chef d'état-major à l'Hôtel de Ville (Note de
-Pindy).
-(2) Malroux (lieutenant-colonel), directeur de la cavalerie à la
+(1) Parent était mon chef d'état-major à l'Hôtel de Ville (Note de  
+Pindy).  
+(2) Malroux (lieutenant-colonel), directeur de la cavalerie à la  
 Guerre (16 mai).
 
 [p. 174] Les cavaliers, placés sur deux rangs, allaient entourer la

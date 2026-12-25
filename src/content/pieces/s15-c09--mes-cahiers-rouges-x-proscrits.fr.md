@@ -25,10 +25,10 @@ J'ai rencontré par hasard ton ami avant-hier près de chez moi, il était avec 
 
 (1) Vermersch, après avoir essuyé bien des refus, trouva asile, chez Théodore, le patron du café de la rue Monsieur-le-Prince, où fréquentaient Courbet, Vallès, Gill, etc. Vermersch nomme Théodore dans son sonnet à Courbet.
 
-Il entre, le voilà! superbement coiffé
-D'un large panama qu'il pose à la patère:
-O Théodore, il fait tressaillir ton café!
-*Deus, ecce Deus Tremble sous son pas, terre!
+Il entre, le voilà! superbement coiffé  
+D'un large panama qu'il pose à la patère:  
+O Théodore, il fait tressaillir ton café!  
+*Deus, ecce Deus Tremble sous son pas, terre!  
 (*Les Binettes Rimées,* par E. Vermersch)
 
 (2) Sornet (Léon), notre gérant du *Père Duchêne.* Nous l'appelions entre nous « l'imprimeur chaque numéro du P. D. portant, à la dernière page, la mention: « Imprimerie Sornet, 16, rue du Croissant ».

@@ -2013,13 +2013,13 @@ mômes, gamins abandonnés ou vagabonds qui partageaient le quartier des politiq
 grappes aux barreaux, entonnaient à leur tour la
 strophe des enfants: elle paraissait tomber du ciel.
 
-Nous entrerons dans la carrière
-Quand nos aînés n'y seront plus;
-Nous y trouverons leur poussière
+Nous entrerons dans la carrière  
+Quand nos aînés n'y seront plus;  
+Nous y trouverons leur poussière  
 Et la trace de leurs vertus.
 
-Bien moins jaloux de leur survivre
-Que de partager leur cercueil,
+Bien moins jaloux de leur survivre  
+Que de partager leur cercueil,  
 Nous aurons le sublime orgueil
 
 De les venger ou de les suivre!

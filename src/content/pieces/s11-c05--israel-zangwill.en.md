@@ -762,21 +762,21 @@ The Jew says also: nothing is of any use. But, at the bottom of himself, he thin
 
 Novels — Short stories — Essays — Poems
 
-The Premier and the Painter (in collaboration with Louis Cowen), 1888.
-The Bachelors Club, 1891.
-The Big Bow Mystery, 1891.
-The Old Maids Club, 1892.
-Children of the Ghetto, 1892.
-Merely Mary Ann, 1893.
-Ghetto Tragedies, 1893.
-The King of Schnorrers, 1894.
-The Master, 1895.
-Without Prejudice (Essays), 1896.
-Dreamers of the Ghetto, 1898.
-They that Walk in Darkness, 1899.
-The Mantel of Elijah, 1901.
-The Gray Wig, 1903.
-Blind Children (Poems), 1903.
+The Premier and the Painter (in collaboration with Louis Cowen), 1888.  
+The Bachelors Club, 1891.  
+The Big Bow Mystery, 1891.  
+The Old Maids Club, 1892.  
+Children of the Ghetto, 1892.  
+Merely Mary Ann, 1893.  
+Ghetto Tragedies, 1893.  
+The King of Schnorrers, 1894.  
+The Master, 1895.  
+Without Prejudice (Essays), 1896.  
+Dreamers of the Ghetto, 1898.  
+They that Walk in Darkness, 1899.  
+The Mantel of Elijah, 1901.  
+The Gray Wig, 1903.  
+Blind Children (Poems), 1903.  
 Ghetto Comedies, 1907.
 
 Theater

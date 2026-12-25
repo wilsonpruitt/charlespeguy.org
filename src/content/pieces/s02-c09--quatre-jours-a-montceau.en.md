@@ -108,9 +108,9 @@ The wood detail -- if you only knew how simple it is! There is at the port the e
 
 When nearly everyone has arrived, one of the cooks, a former Zouave, takes a bugle adorned with regulation tassels of tricolor cord, goes out into the street and stops in the middle of the crossroads, caresses the mouthpiece of the instrument with his lips for a moment, then, bell in the air, sounds with sharp tonguing the familiar refrain: "God damn it, you're never satisfied," which he immediately follows with the regulation call:
 
-It's not soup,
-It's stew,
-It's not soup,
+It's not soup,  
+It's stew,  
+It's not soup,  
 It's stew.
 
 And since he is a wag, the Malgache, and his "customers" have been waiting for half an hour stamping their feet in the snow, he hastens to add at the top of his lungs, turning on his heels, to the four corners of the horizon, the "Double-time" refrain -- you know the one, impossible to transcribe. And satisfied, wiping the back of his hand across his mouth, goes back inside, his bugle under his arm.

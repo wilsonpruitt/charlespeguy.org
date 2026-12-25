@@ -161,16 +161,16 @@ Elle avait entendu à Bayreuth le mystère chrétien, l'histoire de la douleur h
 
 [p. 30] Elle conçut un hymne bref qu'elle dédia à Frédéric Nietzsche :
 
-Comme l'ami aime l'ami,
-Ainsi je t'aime, vie surprenante !
-Que je jubile ou pleure en toi,
-Que tu me donnes souffrance ou joie,
-Je t'aime avec ton bonheur et ta peine :
-Et si tu dois m'anéantir,
-En te quittant je souffrirai
-Comme l'ami qui s'arrache aux bras de l'ami.
-Je t'étreins avec toute ma force :
-Si tu n'as plus aucun bonheur pour moi
+Comme l'ami aime l'ami,  
+Ainsi je t'aime, vie surprenante !  
+Que je jubile ou pleure en toi,  
+Que tu me donnes souffrance ou joie,  
+Je t'aime avec ton bonheur et ta peine :  
+Et si tu dois m'anéantir,  
+En te quittant je souffrirai  
+Comme l'ami qui s'arrache aux bras de l'ami.  
+Je t'étreins avec toute ma force :  
+Si tu n'as plus aucun bonheur pour moi  
 Soit ! Il me reste — ta souffrance.
 
 Nietzsche, ravi par l'offrande, voulut composer sur ces vers un dithyrambe douloureux. Depuis huit années il s'était interdit l'invention musicale qui l'énervait et l'épuisait. Le trop émouvant travail lui causa de grandes peines : névralgies, crises de doute, de sécheresse et de satiété. Il dut s'aliter quelques jours. De sa chambre même, il adressait à Lou Salomé de courts billets : « Au lit. Terrible accès. *Je méprise la vie.* »
@@ -712,16 +712,16 @@ Heinrich von Stein n'annonçait pas sa venue, ni ne donnait signe de vie. Quelle
 
 Frédéric Nietzsche pressentit un nouvel abandon. Il eut peur; et, cédant à une humble et triste impulsion, il écrivit, en forme de poème, un douloureux appel qu'il adressa au jeune homme :
 
-Oh Lebens Mittag ! Feierliche Zeit !
-Oh Sommergarten !
-Unruhig Glück im Stehn und Spähn und Warten !
-Der Freunde harr' ich, Tag und Nacht bereit;
+Oh Lebens Mittag ! Feierliche Zeit !  
+Oh Sommergarten !  
+Unruhig Glück im Stehn und Spähn und Warten !  
+Der Freunde harr' ich, Tag und Nacht bereit;  
 Wo bleibt ihr Freunde ? Kommt ! s'ist Zeit ! s'ist Zeit !
 
-O midi de la vie ! Temps solennel !
-O jardin d'été !
-Bonheur inquiet : je suis là, j'épie, j'attends !
-Nuit et jour, je vis en espérant l'ami;
+O midi de la vie ! Temps solennel !  
+O jardin d'été !  
+Bonheur inquiet : je suis là, j'épie, j'attends !  
+Nuit et jour, je vis en espérant l'ami;  
 Où êtes-vous, ami ? Venez ! Il est temps, il est temps !
 
 Heinrich von Stein dut répondre; il écrivit :

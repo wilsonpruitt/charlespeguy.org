@@ -264,15 +264,15 @@ That is why your poor lady had the same feelings and so to speak the same though
 
 "I shall quote it:
 
-*Holy sweetnesses of Heaven, adorable ideas,*
-*You fill a heart that can receive you.*
-*Souls possessed by your sacred attractions*
-*No longer conceive anything that can move them.*
-*You promise much and give still more,*
-*Your goods are not inconstant.*
-*And the happy death that I await*
-*Serves us only as a sweet passage*
-*To introduce us to the portion*
+*Holy sweetnesses of Heaven, adorable ideas,*  
+*You fill a heart that can receive you.*  
+*Souls possessed by your sacred attractions*  
+*No longer conceive anything that can move them.*  
+*You promise much and give still more,*  
+*Your goods are not inconstant.*  
+*And the happy death that I await*  
+*Serves us only as a sweet passage*  
+*To introduce us to the portion*  
 *That makes us content forever."*
 
 "Note, doctor, for it is time to say it, that these Christians whom I reproach for having loved or well received human illness and death also admitted, above all admitted, that there was an eternal suffering, and an eternal illness, and an eternal death contemporary with, or, to speak exactly, coeternal with, all their happiness, their eternal life, their beatitude, and their health."
@@ -319,9 +319,9 @@ We searched a long time for the Sophocles I thought I had. There was none.
 
 Movement of fright from the Chorus. Creon continues:
 
-*By her dear god Pluto perhaps she will obtain*
-*That her airless prison not be mortal to her.*
-*If not, she will learn that they do not serve us,*
+*By her dear god Pluto perhaps she will obtain*  
+*That her airless prison not be mortal to her.*  
+*If not, she will learn that they do not serve us,*  
 *The sterile honors rendered to the Gods below!*
 
 Antigone laments:
@@ -332,20 +332,20 @@ Antigone laments:
 
 Antigone laments, and her lamentation seems to me akin to the Christian lamentation:
 
-*What! their laughter follows me*
-*Without pity or remorse,*
-*Into my tomb-prison, dead for those who live,*
+*What! their laughter follows me*  
+*Without pity or remorse,*  
+*Into my tomb-prison, dead for those who live,*  
 *Living for the dead!*
 
 The condemnation pronounced, announced by Creon, seems to me like an indication of future damnations:
 
-*Do you not know that this funeral song*
-*Will cease only when death has silenced it!*
-*Come! carry out my sovereign order;*
-*Let her be borne at once to the underground vault*
-*And there leave her alone and close up the entrance.*
-*Then, let her die there! Or else let her live there buried!*
-*We shall not have her blood upon us. But let her eyes*
+*Do you not know that this funeral song*  
+*Will cease only when death has silenced it!*  
+*Come! carry out my sovereign order;*  
+*Let her be borne at once to the underground vault*  
+*And there leave her alone and close up the entrance.*  
+*Then, let her die there! Or else let her live there buried!*  
+*We shall not have her blood upon us. But let her eyes*  
 *Henceforth have nothing more to see with the heavens!*
 
 Antigone laments, and the expression of her lamentation itself is at once pagan with Christian indications:
@@ -355,61 +355,61 @@ Antigone laments, and the expression of her lamentation itself is at once pagan 
 
 And the chorus reminds her most opportunely that this kind of torture, which you will not prevent me from considering as a sketch of hell, had often been inflicted on great personages:
 
-*You are not the first*
-*Who lost the light*
-*And life at once.*
-*The misfortune that tries you*
-*Terrible, recurs*
+*You are not the first*  
+*Who lost the light*  
+*And life at once.*  
+*The misfortune that tries you*  
+*Terrible, recurs*  
 *Among gods and kings.*
 
 The chorus gives examples:
 
-*Like you condemned,*
-*Danaë was dragged*
-*She too, far from daylight*
-*And harshly captive*
-*Saw herself buried alive*
+*Like you condemned,*  
+*Danaë was dragged*  
+*She too, far from daylight*  
+*And harshly captive*  
+*Saw herself buried alive*  
 *In a tower of bronze.*
 
 Which we can read at will, for there is a variant:
 
-*Like you in the stone*
-*Danaë all proud*
-*That the sovereign God*
-*Great Zeus had loved her*
-*Was nonetheless enclosed*
+*Like you in the stone*  
+*Danaë all proud*  
+*That the sovereign God*  
+*Great Zeus had loved her*  
+*Was nonetheless enclosed*  
 *In a tower of bronze.*
 
 After a salutary reflection on the power of Destiny, the well-informed chorus gives a new example:
 
-*He had what is given you,*
-*This son of the king of Edonia,*
-*Insulter of the altar.*
-*And Bacchus silenced him*
-*By enclosing him underground*
+*He had what is given you,*  
+*This son of the king of Edonia,*  
+*Insulter of the altar.*  
+*And Bacchus silenced him*  
+*By enclosing him underground*  
 *In a cruel rock.*
 
 New salutary reflection and new and final example:
 
-*On the treacherous shore*
-*Where one sees Salmydessus*
-*Prey to all the winds,*
-*The unbridled stepmother*
-*Of the two sons of Phineus*
+*On the treacherous shore*  
+*Where one sees Salmydessus*  
+*Prey to all the winds,*  
+*The unbridled stepmother*  
+*Of the two sons of Phineus*  
 *Buried them alive.*
 
-*And their mother, my daughter,*
-*Was of the family*
-*Of Erechtheus! and her games,*
-*Boreas being her father,*
-*Braved the thunder*
+*And their mother, my daughter,*  
+*Was of the family*  
+*Of Erechtheus! and her games,*  
+*Boreas being her father,*  
+*Braved the thunder*  
 *On the stormy mountains!*
 
-*On the ice, intrepid*
-*And proud and swifter*
-*Than a furious horse,*
-*She went fearing nothing.*
-*The Fate knew how to reach*
+*On the ice, intrepid*  
+*And proud and swifter*  
+*Than a furious horse,*  
+*She went fearing nothing.*  
+*The Fate knew how to reach*  
 *This daughter of the Gods!*
 
 Antigone exits.

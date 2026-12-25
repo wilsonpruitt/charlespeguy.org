@@ -2986,13 +2986,13 @@ Elle me plaît. Je t’aurai. — Allons nous battre !
 
 *— Elle arrache un fusil à son voisin, et déclame au peuple, avec un enthousiasme joyeux, quelques vers de *Cinna*.*
 
-Ne crains point de succès qui souille ta mémoire !
-Le bon et le mauvais sont égaux pour ta gloire ;
-Et dans un tel dessein le manque de bonheur
-Met en péril ta vie, et non pas ton honneur ;
-Regarde le malheur de Brute et de Cassie :
-La splendeur de leur nom en est-elle obscurcie ?
-Sont-ils morts tout entiers avec leurs grands desseins ?
+Ne crains point de succès qui souille ta mémoire !  
+Le bon et le mauvais sont égaux pour ta gloire ;  
+Et dans un tel dessein le manque de bonheur  
+Met en péril ta vie, et non pas ton honneur ;  
+Regarde le malheur de Brute et de Cassie :  
+La splendeur de leur nom en est-elle obscurcie ?  
+Sont-ils morts tout entiers avec leurs grands desseins ?  
 Ne les compte-t-on plus pour les derniers Romains?
 
 Va marcher sur leurs pas où l’honneur te convie !
@@ -5797,9 +5797,9 @@ Mordieu ! vive le citoyen Dieu ! Une fois n’est pas coutume.
 
 [p. 232] ÉTUDIANTS, *bras dessus bras dessous avec des filles, chantant une chanson de Vadé*
 
-Le bonheur suprême,
-Le bien que j’aime,
-C’est la Liberté,
+Le bonheur suprême,  
+Le bien que j’aime,  
+C’est la Liberté,  
 Mon cœur en est enchanté...
 
 LE PEUPLE

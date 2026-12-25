@@ -168,9 +168,9 @@ Les autres exportations sont moins importantes : les bois ne représentent que 6
 
 Au Gabon, c’est le caoutchouc encore qui représente la principale exportation : 42 0/0 du chiffre total. Viennent ensuite les bois, 33 0/0, et l’ivoire, 18 0/0 :
 
-Total des exportations . . . . . . 3.757.000 francs.
-Caoutchouc . . . . . . . . . . . . . . . 1.575.000 francs.
-Bois . . . . . . . . . . . . . . . . . . . . . 1.240.000 francs.
+Total des exportations . . . . . . 3.757.000 francs.  
+Caoutchouc . . . . . . . . . . . . . . . 1.575.000 francs.  
+Bois . . . . . . . . . . . . . . . . . . . . . 1.240.000 francs.  
 Ivoire . . . . . . . . . . . . . . . . . . . . 697.000 francs.
 
 Le cacao ne représente encore que 2 0/0 des exportations (79.000 francs). Viennent ensuite les noix de palme, une sorte de raphia nommé piassava, le copal, et l’huile de palme.

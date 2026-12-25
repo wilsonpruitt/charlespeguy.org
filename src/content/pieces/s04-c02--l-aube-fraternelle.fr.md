@@ -2410,9 +2410,9 @@ aux élucubrations de Lidoire?
 
 Telle quelle, la voici:
 
-Dans cette vie
-Où tout varie
-Où chaque pas,
+Dans cette vie  
+Où tout varie  
+Où chaque pas,  
 Nous conduit au trépas, Portons gaiment, portons gaîment L'as de carreau.
 
 Cela se chante à la manière antique, par deux demichœurs qui se renvoient les mots (oh! ce trépas, chanté

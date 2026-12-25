@@ -55,18 +55,18 @@ closes again. Modesty aside, it seems to me nonetheless that I am rather making 
 
 #### REALIST ART
 
-The ideal is far off, the real is alive.
-Observe with love and, in your humble sphere,
-Drive your furrow straight and strive to perfect it.
+The ideal is far off, the real is alive.  
+Observe with love and, in your humble sphere,  
+Drive your furrow straight and strive to perfect it.  
 From the wild dung-heap [save] the pure fire and the child.
 
-Do not abandon yourself to an inconstant dream.
-Art does not dwell at the top of the Earth:
-If it ceases to draw from the breast of its mother
+Do not abandon yourself to an inconstant dream.  
+Art does not dwell at the top of the Earth:  
+If it ceases to draw from the breast of its mother  
 It casts about in vain, and sits down, [turned] to the East.
 
-Be simple and fear nothing. All is true in Homer;
-Imitate the hero who slew the Chimera.
+Be simple and fear nothing. All is true in Homer;  
+Imitate the hero who slew the Chimera.  
 Nourish yourself on nature and on reality.
 
 Greek art transfigures the ugliness of the old world,
@@ -387,18 +387,18 @@ Accept... etc.
 
 #### IDEALISM
 
-I have followed in its light flight the Fancy.
-The True that is said so beautiful, sometimes seems to me ugly
-And foul; I should like, with a good sweep of the broom,
+I have followed in its light flight the Fancy.  
+The True that is said so beautiful, sometimes seems to me ugly  
+And foul; I should like, with a good sweep of the broom,  
 To purify your temple, O chaste Poetry.
 
-The rut in which I stagnate, I did not choose it,
-And, being ill-satisfied with the foul mud,
-I dream of beauty, of love without jealousy,
+The rut in which I stagnate, I did not choose it,  
+And, being ill-satisfied with the foul mud,  
+I dream of beauty, of love without jealousy,  
 Of attractive work and of perfect happiness.
 
-Muse, my boat sails on the azure waves of the dream,
-See the liquid sapphire where my oar plunges,
+Muse, my boat sails on the azure waves of the dream,  
+See the liquid sapphire where my oar plunges,  
 Yonder the enchanted isle with its marvelous treasures;
 
 The harps of the breeze have divine accords,
@@ -657,18 +657,18 @@ I scarcely know more than one modern work that can rival that one for solemn sim
 
 I have expressed the same idea in the following verses:
 
-The peasant who finds a robust wild stock
-Wishes to correct the harshness of its bitter fruits.
-By what divine radiance of Goodness
+The peasant who finds a robust wild stock  
+Wishes to correct the harshness of its bitter fruits.  
+By what divine radiance of Goodness  
 Will the graft make of it a savory shrub?
 
-The woman is there, standing, who watches... She feels
-That her man is accomplishing something august,
-A hope of the future germinates in her rude soul:
-The mother has clasped her child in her arms.
+The woman is there, standing, who watches... She feels  
+That her man is accomplishing something august,  
+A hope of the future germinates in her rude soul:  
+The mother has clasped her child in her arms.  
 May he be strong, be good, be just!
 
-Now a painter who was at once simple and great,
+Now a painter who was at once simple and great,  
 Taking the emotion, incrusts it in his color.
 
 I have not consulted the archives, but I believe I can affirm without fear that Andrea Pisano did not sculpt the bas-relief of the Marriage and did not even inspire it. The artist — I suspect him of being some barbarian come from the North — saw the godfather his neighbor pass the ring onto the finger of the godmother his neighbor. The scene seemed funny to him, and he wished to make us laugh by relating it. Oh, he too, he observed the realities of life, but he saw them by the small side, vulgar and base, incapable as he was of raising himself to a general idea. In the midst of these works of grand style, he dared to place a genre scene, of Flemish taste. The figures piled in disorder overflow the frame; the personages are portraits, but ugly and of a trivial character. When the same artist showed us the shop of a goldsmith and a few housewives coming to bargain for vases, naturalism was more in its place, but here it is the Marriage, an eternally young subject, charming and grave; the realistic drolleries cut a sad figure there.
@@ -923,18 +923,18 @@ Humble Saint Francis, apostle of Poverty, what would you have said of your pilgr
 
 #### THE ROMAN CAMPAGNA
 
-Like a pale ribbon, the muddy Tiber
-Nonchalantly lingers in sinuous windings,
-In an immense plain where, morbid mystery,
+Like a pale ribbon, the muddy Tiber  
+Nonchalantly lingers in sinuous windings,  
+In an immense plain where, morbid mystery,  
 A warm vapor vibrates as it rises from the earth.
 
-No trees, no flowers, neither vine nor plowed land;
-In a dreary infinite, yonder, Rome appears.
-The fever reigns alone in the solitary fallows,
+No trees, no flowers, neither vine nor plowed land;  
+In a dreary infinite, yonder, Rome appears.  
+The fever reigns alone in the solitary fallows,  
 Beware of breathing in its noxious poisons.
 
-The stormy Sirocco, in the summer season,
-Is not the healthy breath of a lively gust,
+The stormy Sirocco, in the summer season,  
+Is not the healthy breath of a lively gust,  
 It benumbs, overwhelms, one falls asleep, one collapses.
 
 I call upon you, to the rescue! Triumphant Quinine,

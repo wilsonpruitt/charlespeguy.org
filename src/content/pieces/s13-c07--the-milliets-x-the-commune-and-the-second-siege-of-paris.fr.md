@@ -322,10 +322,10 @@ Pendant une année, au milieu de ces braves montagnards, il souffrit la faim, le
 
 Impliqué par la police impériale dans le Complot des bombes, Flourens fut condamné par la Haute-Cour de Blois aux travaux forcés à perpétuité. — Rentré en France au 4 septembre, il commanda les bataillons de Belleville. Trochu lui donna par dérision le titre de major de rempart, ne voulant pas le nommer colonel. Le 31 octobre, il installa Blanqui à l'Hôtel de Ville.
 
-« C'est pourquoi le penseur frémissant est forcé
-D'employer la lumière à des choses sinistres;
-Devant les rois, devant le mal et ses ministres,
-Devant ce grand besoin du monde, être sauvé,
+« C'est pourquoi le penseur frémissant est forcé  
+D'employer la lumière à des choses sinistres;  
+Devant les rois, devant le mal et ses ministres,  
+Devant ce grand besoin du monde, être sauvé,  
 Il sait qu'il doit combattre après avoir rêvé. »
 
 [p. 45] La conciliation armée. — Lettres de madame Pape. — Intervention de la franc-maçonnerie. — Delbrouck médiateur. — Dombrowski à Neuilly.
@@ -545,29 +545,29 @@ Aussi bien pendant le second siège que pendant le premier, j'ai assisté souven
 
 le deuxième siège de Paris
 
-[p. 68] L'aube froide blêmit, vaguement apparue.
-Une troupe défile en ordre dans la rue;
-Je la suis, entraîné par le grand bruit vivant
-Que font les pas humains quand ils vont en avant.
-Ce sont des citoyens partant pour la bataille.
-Purs soldats! Dans les rangs, plus petit par la taille,
-Mais égal par le cœur, l'enfant avec fierté
-Tient par la main son père, et la femme à côté
-Marche avec le fusil du mari sur l'épaule.
-C'est la tradition des femmes de la Gaule
-D'aider l'homme à porter l'armure, et d'être là,
-Soit qu'on nargue César, soit qu'on brave Attila...
-Ils arrivent aux murs...
-Tout à coup le vent chasse un flocon de fumée;
-Halte! c'est le premier coup de canon. Allons!
-Un long frémissement court dans les bataillons,
-Le moment est venu, les portes sont ouvertes,
-Sonnez clairons! voici là-bas les plaines vertes,
-Les bois où rampe au loin l'invisible ennemi,
-Et le traitre horizon, immobile, endormi,
-Tranquille, et plein pourtant de foudres et de flammes.
-On entend des voix dire: Adieu! — Nos fusils, femmes!
-Et les femmes, le front serein, le cœur brisé,
+[p. 68] L'aube froide blêmit, vaguement apparue.  
+Une troupe défile en ordre dans la rue;  
+Je la suis, entraîné par le grand bruit vivant  
+Que font les pas humains quand ils vont en avant.  
+Ce sont des citoyens partant pour la bataille.  
+Purs soldats! Dans les rangs, plus petit par la taille,  
+Mais égal par le cœur, l'enfant avec fierté  
+Tient par la main son père, et la femme à côté  
+Marche avec le fusil du mari sur l'épaule.  
+C'est la tradition des femmes de la Gaule  
+D'aider l'homme à porter l'armure, et d'être là,  
+Soit qu'on nargue César, soit qu'on brave Attila...  
+Ils arrivent aux murs...  
+Tout à coup le vent chasse un flocon de fumée;  
+Halte! c'est le premier coup de canon. Allons!  
+Un long frémissement court dans les bataillons,  
+Le moment est venu, les portes sont ouvertes,  
+Sonnez clairons! voici là-bas les plaines vertes,  
+Les bois où rampe au loin l'invisible ennemi,  
+Et le traitre horizon, immobile, endormi,  
+Tranquille, et plein pourtant de foudres et de flammes.  
+On entend des voix dire: Adieu! — Nos fusils, femmes!  
+Et les femmes, le front serein, le cœur brisé,  
 Leur rendent leur fusil après l'avoir baisé.
 
 Henri Payen, sergent de la garde nationale, avait défendu Paris contre les Allemands; il continua son service pendant le second siège contre les adversaires de la République. Sa jeune femme qui l'aimait trop pour se résigner à vivre séparée de lui, s'engagea comme ambulancière, afin de pouvoir l'accompagner jusque sous le feu de l'ennemi.
@@ -1110,26 +1110,26 @@ Les enfants faisaient « des folies de bravoure ».
 
 Je rappellerai seulement quelques vers de V. Hugo, qui immortalisent un de leurs plus beaux traits d'héroïsme:
 
-Sur une barricade, au milieu des pavés
-Souillés d'un sang coupable et d'un sang par lavés,
-Un enfant de douze ans est pris avec des hommes.
-— Es-tu de ceux-là, toi? — L'enfant dit: Nous en sommes.
-— C'est bon, dit l'officier, on va te fusiller.
-Attends ton tour. — L'enfant voit les éclairs briller,
-Et tous ses compagnons tomber sous la muraille.
+Sur une barricade, au milieu des pavés  
+Souillés d'un sang coupable et d'un sang par lavés,  
+Un enfant de douze ans est pris avec des hommes.  
+— Es-tu de ceux-là, toi? — L'enfant dit: Nous en sommes.  
+— C'est bon, dit l'officier, on va te fusiller.  
+Attends ton tour. — L'enfant voit les éclairs briller,  
+Et tous ses compagnons tomber sous la muraille.  
 Il dit à l'officier: Permettez que j'aille
 
 (1) Pour se rendre compte de la haine aveugle et féroce des réactionnaires, il faut lire ce qu'Alexandre Dumas fils écrivait à propos des Communeuses: « Nous ne dirons rien de leurs femelles, par respect pour les femmes à qui elles ressemblaient quand elles sont mortes. » Maxime Ducamp lui-même a pourtant fait justice de l'absurde légende des « pétroleuses ».
 
-[p. 115] Rapporter cette montre à ma mère chez nous?
-— Tu veux t'enfuir? — Je vais revenir. — Ces voyous
-Ont peur! Où loges-tu? — Là, près de la fontaine.
-Et je vais revenir, monsieur le capitaine.
-— Va-t'en, drôle! — L'enfant s'en va. — Piège grossier!
-Et les soldats riaient avec leur officier,
-Et les mourants mêlaient à ce rire leur râle;
-Mais le rire cessa, car soudain l'enfant pâle
-Brusquement reparu, fier comme Viala,
+[p. 115] Rapporter cette montre à ma mère chez nous?  
+— Tu veux t'enfuir? — Je vais revenir. — Ces voyous  
+Ont peur! Où loges-tu? — Là, près de la fontaine.  
+Et je vais revenir, monsieur le capitaine.  
+— Va-t'en, drôle! — L'enfant s'en va. — Piège grossier!  
+Et les soldats riaient avec leur officier,  
+Et les mourants mêlaient à ce rire leur râle;  
+Mais le rire cessa, car soudain l'enfant pâle  
+Brusquement reparu, fier comme Viala,  
 Vint s'adosser au mur et leur dit: Me voilà. (1)
 
 Dans la nuit du 21 mai, le capitaine Delbrouck, toujours sans armes, dirigeait les travaux de sa compagnie sur les remparts de Passy, lorsqu'il se trouva entouré à l'improviste par les troupes versaillaises entrées dans Paris par trahison. Fait prisonnier, il fut emmené à Versailles. Il défilait sous les insultes de la foule avec ses compagnons de captivité, quand une belle dame le montrant du doigt s'écria: « Voyez donc cette tête d'assassin! » — Il avait une tête de Christ. —
@@ -1170,14 +1170,14 @@ Peut-être à l'étranger quelques rares ouvriers éprouvèrent-ils pour leurs f
 
 La Commune n'en a pas moins sauvé la République et son programme sera réalisé.
 
-... Paris, ce que ta gloire attire,
-La dette qu'on te vient payer, c'est le martyre.
-Accepte. Va, c'est grand. Sois le peuple héros.
-Laisse après les tyrans arriver les bourreaux.
-Après le mal subis le pire, et reste calme.
-Ton épée en ta main devient lentement palme...
-... Mais, Paris, rien de toi n'est mort, ville sacrée,
-Ton agonie enfante et ta défaite crée.
+... Paris, ce que ta gloire attire,  
+La dette qu'on te vient payer, c'est le martyre.  
+Accepte. Va, c'est grand. Sois le peuple héros.  
+Laisse après les tyrans arriver les bourreaux.  
+Après le mal subis le pire, et reste calme.  
+Ton épée en ta main devient lentement palme...  
+... Mais, Paris, rien de toi n'est mort, ville sacrée,  
+Ton agonie enfante et ta défaite crée.  
 Rien ne t'est refusé; ce que tu veux sera.
 
 Les poètes ont reçu le don de prophétiser l'avenir. Hugo en fait surgir la claire vision. Qu'on le souhaite ou qu'on le redoute, la révolution sociale est devant nous. Les temps sont proches où sa grande vague submergera nos institutions caduques:
@@ -1185,25 +1185,25 @@ LE VIEUX MONDE O flot, c'est bien. Descends maintenant. Il le faut...
 Ta vague monte avec la rumeur d'un prodige!
 (I) Camille Pelletan.
 
-C'est ici ta limite. Arrête-toi, te dis-je.
-Les vieilles lois, les vieux obstacles, les vieux freins,
-Ignorance, misère et néant, souterrains
-Où meurt le fol espoir, bagnes profonds de l'âme,
-L'ancienne autorité de l'homme sur la femme,
-Le grand banquet, muré pour les déshérités,
-Les superstitions et les fatalités,
-N'y touche pas, va-t-en, ce sont les choses saintes.
-Redescends, et tais-toi! J'ai construit ces enceintes
-Autour du genre humain et j'ai bâti ces tours...
-Mais tu rugis toujours! mais tu montes toujours!
-Tout s'en va pêle-mêle à ton choc frénétique:
-Voici le vieux missel, voici le code antique,
-L'échafaud dans un pli de ta vague a passé.
-Ne touche pas au roi! ciel! il est renversé.
-Et ces hommes sacrés! je les vois disparaître.
-Arrête! c'est le juge. Arrête! c'est le prêtre.
-Dieu t'a dit: Ne va pas plus loin, ô flot amer!
-Mais quoi! tu m'engloutis! au secours, Dieu! la mer
+C'est ici ta limite. Arrête-toi, te dis-je.  
+Les vieilles lois, les vieux obstacles, les vieux freins,  
+Ignorance, misère et néant, souterrains  
+Où meurt le fol espoir, bagnes profonds de l'âme,  
+L'ancienne autorité de l'homme sur la femme,  
+Le grand banquet, muré pour les déshérités,  
+Les superstitions et les fatalités,  
+N'y touche pas, va-t-en, ce sont les choses saintes.  
+Redescends, et tais-toi! J'ai construit ces enceintes  
+Autour du genre humain et j'ai bâti ces tours...  
+Mais tu rugis toujours! mais tu montes toujours!  
+Tout s'en va pêle-mêle à ton choc frénétique:  
+Voici le vieux missel, voici le code antique,  
+L'échafaud dans un pli de ta vague a passé.  
+Ne touche pas au roi! ciel! il est renversé.  
+Et ces hommes sacrés! je les vois disparaître.  
+Arrête! c'est le juge. Arrête! c'est le prêtre.  
+Dieu t'a dit: Ne va pas plus loin, ô flot amer!  
+Mais quoi! tu m'engloutis! au secours, Dieu! la mer  
 Désobéit! la mer envahit mon refuge!
 
 Tu me crois la marée et je suis le déluge.

@@ -104,9 +104,9 @@ IL. — Le parti catholique français et la liberté
 de l'enseignement;
 in. — La tactique de M. de Falloux; IV. — La philosophie de M. l'hiers;
 
-Y, — Les « catholiques avant tout
-III. — l'expédition de Rome (1848-18/9).
-IL. — L'assassinat du comte Rossi;
+Y, — Les « catholiques avant tout  
+III. — l'expédition de Rome (1848-18/9).  
+IL. — L'assassinat du comte Rossi;  
 II. — Pie IX à Gaëte;
 
 III. — L'élection présidentielle ;

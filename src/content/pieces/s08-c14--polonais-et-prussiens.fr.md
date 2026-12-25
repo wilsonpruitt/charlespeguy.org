@@ -2179,10 +2179,10 @@ polonais est gêné par le règlement intérieur du Reichstag. Pour qu'il y ait 
 qu'au moins cinquante membres le réclament. Or, les
 !
 
-(1) Il y a quelques Polonais à la Chambre des Seigneurs: un
-( Radziwill, un Sulkowski, les comtes Kwilecki et de Koscielski.:
-Mais il va sans dire qu'ils ne peuvent y jouer aucun rôle marquant. (2)
-Système censitaire à trois classes. Élection à deux degrés.
+(1) Il y a quelques Polonais à la Chambre des Seigneurs: un  
+( Radziwill, un Sulkowski, les comtes Kwilecki et de Koscielski.:  
+Mais il va sans dire qu'ils ne peuvent y jouer aucun rôle marquant. (2)  
+Système censitaire à trois classes. Élection à deux degrés.  
 Vote public.
 
 [p. 292] Polonais n'ont jamais été plus de vingt. C'est ce qui

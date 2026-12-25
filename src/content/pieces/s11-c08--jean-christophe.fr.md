@@ -874,9 +874,9 @@ Christophe, se levant, alla au piano, et dit à Olivier :
 
 Il chanta, à mi-voix, pour ne pas réveiller l'enfant, quelques phrases d'un vieux *lied* populaire de Souabe :
 
-... Für die Zeit, wo du g'liebt mi hast
-Da dank'i dir schön,
-Und i wünsch', dass dir's anderswo
+... Für die Zeit, wo du g'liebt mi hast  
+Da dank'i dir schön,  
+Und i wünsch', dass dir's anderswo  
 Besser mag geh'n...
 
 (« *Pour le temps où tu m'as aimé, je te remercie, je souhaite qu'ailleurs ce soit mieux pour toi...* »)

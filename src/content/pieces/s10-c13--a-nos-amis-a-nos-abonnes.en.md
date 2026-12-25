@@ -134,25 +134,25 @@ Now reality is no more made for a perspective or exhausted by a perspective than
 
 — With what brilliance shone in the battle…
 
-*« Who shall give us back, said this heroic man,  *
-*On the banks of the Rhine, at Jemmape, at Fleurus,  *
-*Those peasants, sons of the Republic,  *
+*« Who shall give us back, said this heroic man,  *  
+*On the banks of the Rhine, at Jemmape, at Fleurus,  *  
+*Those peasants, sons of the Republic,  *  
 *To the frontier at her voice come running?  *
   
-*Barefoot, breadless, deaf to cowardly alarms,  *
-*All to glory went at the same pace.  *
-*The Rhine alone can temper our arms anew.  *
+*Barefoot, breadless, deaf to cowardly alarms,  *  
+*All to glory went at the same pace.  *  
+*The Rhine alone can temper our arms anew.  *  
 *God, my children, grants you a fine death!*
 
   
-*« With what brilliance shone in the battle  *
+*« With what brilliance shone in the battle  *  
 Those blue uniforms by Victory worn out.  
-*Liberty mingled with the grapeshot  *
+*Liberty mingled with the grapeshot  *  
 *Broken irons and shattered scepters.  *
   
-*The nations, queens by our conquests,  *
-*Crowned with flowers the brow of our soldiers.  *
-*Happy is he who died in those festivals!  *
+*The nations, queens by our conquests,  *  
+*Crowned with flowers the brow of our soldiers.  *  
+*Happy is he who died in those festivals!  *  
 *God, my children, grants you a fine death! »*
 
 It will even be necessary, says history, I shall have to conduct an inquiry, and a serious one, a philological and critical inquiry at last on those beautiful verses. For that Béranger died in '57, and *Les Châtiments* were composed at least since '51. And it is quite impossible not to recognize in those beautiful stanzas some of the most beautiful verses of my great friend. The admirable verse of *L'Expiation*:
@@ -171,14 +171,14 @@ And the accentuations of *the Soldiers of Year II: (on passive obedience)*
 *To the east, to the west, everywhere, to the south, to the poles,  *
 *With old muskets ringing on their shoulders,*
 
-*Crossing torrents and mountains,  *
-*They went  *
+*Crossing torrents and mountains,  *  
+*They went  *  
 (I no longer recall)  
-*Without rest, without sleep, elbows pierced, without rations,  *
-*They went, proud, joyous, and blowing in brass horns  *
+*Without rest, without sleep, elbows pierced, without rations,  *  
+*They went, proud, joyous, and blowing in brass horns  *  
 *Like demons!  *
   
-*Shocks, encounters, combats; and Joubert on the Adige,  *
+*Shocks, encounters, combats; and Joubert on the Adige,  *  
 *And Marceau on the Rhine!  *
   
 *The drums, the shells, the bombs, the cymbals,  *

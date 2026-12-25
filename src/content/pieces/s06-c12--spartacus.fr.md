@@ -50,85 +50,85 @@ Bienstock. — Urbain Gohier.
 
 LUS
 
-D. OCNOMAO, chef des gladiateurs germains.
-ARTORIX, chef des gladiateurs gaulois.
-CRISSUS, chef des gladiateurs.
-BREXOVIR, chef des gladiateurs.
-CATILINA.
-SYLLA.
-TREBONIUS, intendant de Valeria.
-Un Mendiant.
-Un Fossoyeur.
-Un Vœux GLADIATEUR.
-Un VÉTÉRAN LÉGIONNAIRE.
-CITOYEN.
-Me DEUXIÈME CITOYEN.
-Res LUPERCUS.
-GRANIUS. » PONZANIUS.
-CRISOGONE, intendant de Sylla.
-PISON.
+D. OCNOMAO, chef des gladiateurs germains.  
+ARTORIX, chef des gladiateurs gaulois.  
+CRISSUS, chef des gladiateurs.  
+BREXOVIR, chef des gladiateurs.  
+CATILINA.  
+SYLLA.  
+TREBONIUS, intendant de Valeria.  
+Un Mendiant.  
+Un Fossoyeur.  
+Un Vœux GLADIATEUR.  
+Un VÉTÉRAN LÉGIONNAIRE.  
+CITOYEN.  
+Me DEUXIÈME CITOYEN.  
+Res LUPERCUS.  
+GRANIUS. » PONZANIUS.  
+CRISOGONE, intendant de Sylla.  
+PISON.  
 LUCIUS BESTIA.
 
-CETEGUS.
-SURA.
-SIMPLICIANE, licteur.
-UNE SENTINELLE.
-PREMIER SOLDAT.
-DEUXIÈME SOLDAT.
-TROISIÈME SOLDAT.
-UN VIEIL ESCLAVE.
-Un CENTURION (romain).
-Un Décurion (gladiateur).
-VALERIA
+CETEGUS.  
+SURA.  
+SIMPLICIANE, licteur.  
+UNE SENTINELLE.  
+PREMIER SOLDAT.  
+DEUXIÈME SOLDAT.  
+TROISIÈME SOLDAT.  
+UN VIEIL ESCLAVE.  
+Un CENTURION (romain).  
+Un Décurion (gladiateur).  
+VALERIA  
 EUTIBIDE, courtisane grecque.
 
-MIRZA, sœur de Spartacus. 1.0
-Funèbre.
+MIRZA, sœur de Spartacus. 1.0  
+Funèbre.  
 ATTILIA, affranchie de Sylla.
 
 Une Fille. Courtisanes. Esclaves. Danseuses.
 
 Des Gladiateurs. Des Mendiants et Artisans. Des Chefs Gladiateurs. Des Soldats romains. Trois Licteurs (muets). Des Musiciens.
 
-Taverne de Venus Funèbre;
-Un fossoyeur. Une fille.
-Un vieux légionnaire. Des gladiateurs..
-Un vieux gladiateur. Premier citoyen.
-Deuxième citoyen.
-Artorix.
-Ocnomao.
-Crissus.
-Lutatia Monocola.
-Mirza.
-Une fille.
-Des gladiateurs.
-Des artisans.
-Premier citoyen. Des mendiants.
-Deuxième citoyen.. Des filles. ne.
-Artorix. La servante de Lutatia.
-Le Boudoir d'Eutibide à
-Spartacus. Gatilina.
-Gabinius.
-Pison. Ocnomao.
-Lucius Bestia. Eutibide.
+Taverne de Venus Funèbre;  
+Un fossoyeur. Une fille.  
+Un vieux légionnaire. Des gladiateurs..  
+Un vieux gladiateur. Premier citoyen.  
+Deuxième citoyen.  
+Artorix.  
+Ocnomao.  
+Crissus.  
+Lutatia Monocola.  
+Mirza.  
+Une fille.  
+Des gladiateurs.  
+Des artisans.  
+Premier citoyen. Des mendiants.  
+Deuxième citoyen.. Des filles. ne.  
+Artorix. La servante de Lutatia.  
+Le Boudoir d'Eutibide à  
+Spartacus. Gatilina.  
+Gabinius.  
+Pison. Ocnomao.  
+Lucius Bestia. Eutibide.  
 Cetegus, Une esclave (muette).
 
-Le Triclinium de Sylla
+Le Triclinium de Sylla  
 ; Un convive muet. Esclaves pour le service.
 
-É Le Camp des Gladiateurs
-Spartacus. Un Décurion:
-Premier soldat.
-Artorix. Deuxième soldat.
-Crissus. Troisième soldat.
-Brexovir. Trois licteurs (muets). :
-à Crassus. Des chefs libitum.
-Simpliciane. Des soldats libitum.
-Un vieil esclave. Eutibide,
-Une sentinelle. Mirza.
-Le Vainqueur
-Spartacus. Mirza.
-Un centurion romain. Soldats romains (muets).
+É Le Camp des Gladiateurs  
+Spartacus. Un Décurion:  
+Premier soldat.  
+Artorix. Deuxième soldat.  
+Crissus. Troisième soldat.  
+Brexovir. Trois licteurs (muets). :  
+à Crassus. Des chefs libitum.  
+Simpliciane. Des soldats libitum.  
+Un vieil esclave. Eutibide,  
+Une sentinelle. Mirza.  
+Le Vainqueur  
+Spartacus. Mirza.  
+Un centurion romain. Soldats romains (muets).  
 ; Un vieil esclave. Cadavres.
 
 Fe. La Taverne de Venus Funèbre
@@ -181,9 +181,9 @@ deux par la peau du cou, et je casse vos caboches
 l'une contre l'autre comme deux noix sèches.
 LE LEGIONNAIRE
 
-Paix! voilà le boudin.
-LA SERVANTE
-Voilà, voilà
+Paix! voilà le boudin.  
+LA SERVANTE  
+Voilà, voilà  
 Ils se servent et mangent gloutonnement. LUTATIA
 
 Vous n'êtes pas honteux de vous battre comme
@@ -342,9 +342,9 @@ Et Sylla?
 
 TREBONIUS
 
-Sylla s'est contenté de hausser les épaules.
-LE MENDIANT
-Il a peut-être bien fait. Avec un lascar tel que
+Sylla s'est contenté de hausser les épaules.  
+LE MENDIANT  
+Il a peut-être bien fait. Avec un lascar tel que  
 Catilina, on a plus vite attrapé un coup de poignard
 
 [p. 12] qu'un coup d'encensoir. S'il y avait quelques plébéiens comme ce patricien-là, le peuple romain sortirait de son bourbier. LE LÉGIONNAIRE
@@ -769,9 +769,9 @@ salmis de langoustes.
 
 [p. 33] ACTE PREMIER
 
-A la porte, l'aristocrate!
-; C'est à toi qu'ils en ont.
-CATILINA
+A la porte, l'aristocrate!  
+; C'est à toi qu'ils en ont.  
+CATILINA  
 A moi, cette vermine?
 
 ARTORIX
@@ -975,26 +975,26 @@ EUTIBIDE
 Depuis que dure ton adoration, tu n'es pas encore
 consumé?
 
-[p. 46] PISON
-Méchante !
-BESTIA
-Nerveuse ?
+[p. 46] PISON  
+Méchante !  
+BESTIA  
+Nerveuse ?  
 EUTIBIDE
 
-Un peu... Quelles nouvelles?
-PISON
-Quoi! tu ne sais pas l'événement dont Rome est
-occupée ?
-EUTIBIDE
-Non. Quel événement ?
-BESTIA
-Oh ! prodigieux, en vérité.
-PISON
-Prodigieux... Auprès d'Arimino, dans la villa
-d'Ulpianus, un coq s'est mis à parler.
-EUTIBIDE
-Est-il possible?
-PISON
+Un peu... Quelles nouvelles?  
+PISON  
+Quoi! tu ne sais pas l'événement dont Rome est  
+occupée ?  
+EUTIBIDE  
+Non. Quel événement ?  
+BESTIA  
+Oh ! prodigieux, en vérité.  
+PISON  
+Prodigieux... Auprès d'Arimino, dans la villa  
+d'Ulpianus, un coq s'est mis à parler.  
+EUTIBIDE  
+Est-il possible?  
+PISON  
 À parler comme un homme.
 
 LE : [p. 47] EUTIBIDE
@@ -1158,17 +1158,17 @@ quelque chose.
 
 [p. 54] GABINIUS
 
-Mais un milliard et demi de sesterces…
-EUTIBIDE
-Il est fâcheux, vraiment, que je n'aie pas connu
-plus tôt vos statistiques, pour parler affaires avec
-Crassus.
-BESTIA
-Son avarice est aussi renommée que sa richesse.
-EUTIBIDE
-Il me semble pourtant qu'avec les vestales…
-PISON
-La Religion!... ma chère.
+Mais un milliard et demi de sesterces…  
+EUTIBIDE  
+Il est fâcheux, vraiment, que je n'aie pas connu  
+plus tôt vos statistiques, pour parler affaires avec  
+Crassus.  
+BESTIA  
+Son avarice est aussi renommée que sa richesse.  
+EUTIBIDE  
+Il me semble pourtant qu'avec les vestales…  
+PISON  
+La Religion!... ma chère.  
 CATILINA
 
 Les biens de Crassus s'étalent au soleil. Avec les
@@ -1720,9 +1720,9 @@ comme une fille de carrefour... Oh!
 
 Par la porte de droite, l'esclave introduit Ocnomao, magnifique brute, immédiatement subjuguée par la courtisane élégante.:
 
-[p. 81] Qui es-tu? que veux-tu? Rene.
-ME OCNOMAO.
-Divine, je viens rejoindre ici Spartacus, quimattend.
+[p. 81] Qui es-tu? que veux-tu? Rene.  
+ME OCNOMAO.  
+Divine, je viens rejoindre ici Spartacus, quimattend.  
 EUTIBIDE
 
 Ah! ah! Spartacus.. t'attend... Tu es son compagnon?
@@ -2184,17 +2184,17 @@ et le fond de l'estrade Veillez là... et là... Les trois hommes sortent par le
 endroits indiqués. Spartacus attend. Toi, reste.
 [p. 104] TRANS
 
-Ils se regardent.
-VALERIA
-J'étais hier au Cirque.
+Ils se regardent.  
+VALERIA  
+J'étais hier au Cirque.  
 VALERIA
 
-Dans cette immensité? tu te vantes.
-Je t'ai vue. À la minute effrayante où le peuple
-demandait ma liberté, Sylla s'est tourné vers toi.
-J'ai vu tes yeux briller, j'ai vu tes lèvres s'ouvrir,
-et Sylla ratifier la volonté de cent mille hommes.
-VALERIA
+Dans cette immensité? tu te vantes.  
+Je t'ai vue. À la minute effrayante où le peuple  
+demandait ma liberté, Sylla s'est tourné vers toi.  
+J'ai vu tes yeux briller, j'ai vu tes lèvres s'ouvrir,  
+et Sylla ratifier la volonté de cent mille hommes.  
+VALERIA  
 Sais-tu ce que j'ai dit?
 
 [p. 105] ACTE TROISIÈME
@@ -3293,18 +3293,18 @@ CRISSUS ; À
 le misérable!
 Il ruinera l'œuvre commune... Vite, allons! À
 
-[p. 163] EUTIBIDE, restée seule, suit des yeux Spartacus et la foule
-Enfin! Elle se dirige vers la tente de Spartacus; le vieil
-esclave en sort à ce moment et, sur un signe, s'approche d'elle.
-.Tu es prêt à partir ?
-LE VIEILLARD
-Je suis prêt.
-EUTIBIDE, lui remettant un anneau qu'il passe à son doigt
-Get anneau te servira de sauf-conduit pour pénétrer jusqu'au consul.
-LE VIEILLARD
-Je verrai Marcus Crassus.
-EUTIBIDE, lui offrant une bourse pleine
-Et voici, pour à-compte…
+[p. 163] EUTIBIDE, restée seule, suit des yeux Spartacus et la foule  
+Enfin! Elle se dirige vers la tente de Spartacus; le vieil  
+esclave en sort à ce moment et, sur un signe, s'approche d'elle.  
+.Tu es prêt à partir ?  
+LE VIEILLARD  
+Je suis prêt.  
+EUTIBIDE, lui remettant un anneau qu'il passe à son doigt  
+Get anneau te servira de sauf-conduit pour pénétrer jusqu'au consul.  
+LE VIEILLARD  
+Je verrai Marcus Crassus.  
+EUTIBIDE, lui offrant une bourse pleine  
+Et voici, pour à-compte…  
 LE VIEILLARD
 
 [p. 164] EUTIBIDE

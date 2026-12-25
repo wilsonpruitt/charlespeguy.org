@@ -202,18 +202,18 @@ Statuts, moyens financiers, normaux et extraordinaires.
 
 2° Institutions annexes
 
-Rapports avec les organisations syndicales, coopératives,
-— Patronages, mutualités.
-3° Enseignement et éducation
-Conférences, leçons. — Enseignement professionnel.
-Us Personnel enseignant.
-4° Fêtes et distractions
-Fêtes, soirées artistiques et récréatives. — Chorales. TA
-Cercles de lecture. — Déclamation. — Excursions et sports.
-5° Fédérations départementales et régionales
-Rapports avec les Universités populaires voisines.
-Organisation de la Fédération Nationale s'il y a lieu.
-Les Universités populaires et les Fédérations devront
+Rapports avec les organisations syndicales, coopératives,  
+— Patronages, mutualités.  
+3° Enseignement et éducation  
+Conférences, leçons. — Enseignement professionnel.  
+Us Personnel enseignant.  
+4° Fêtes et distractions  
+Fêtes, soirées artistiques et récréatives. — Chorales. TA  
+Cercles de lecture. — Déclamation. — Excursions et sports.  
+5° Fédérations départementales et régionales  
+Rapports avec les Universités populaires voisines.  
+Organisation de la Fédération Nationale s'il y a lieu.  
+Les Universités populaires et les Fédérations devront  
 envoyer leurs rapports divisés en chapitres correspondant
 
 [p. 15] aux sections ci-dessus; ces rapports devront être précis,

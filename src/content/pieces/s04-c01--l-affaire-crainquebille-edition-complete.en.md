@@ -8,9 +8,9 @@ isAvertissement: false
 wordCount: 8431
 ---
 
-FIRST CAHIER OF THE FOURTH SERIES
-ANATOLE FRANCE
-THE CRAINQUEBILLE AFFAIR
+FIRST CAHIER OF THE FOURTH SERIES  
+ANATOLE FRANCE  
+THE CRAINQUEBILLE AFFAIR  
 COMPLETE EDITION
 
 CAHIERS DE LA QUINZAINE
@@ -22,23 +22,23 @@ We place this cahier in the trade; we sell it for one franc.
 
 By the same author, Calmann-Lévy publisher, volumes at three francs fifty, on sale at the cahiers bookshop:
 
-Balthasar.
-The Crime of Sylvestre Bonnard.
-The Mother-of-Pearl Case.
-The Garden of Epicurus.
-Jocasta and the Lean Cat.
-The Book of My Friend.
-The Red Lily.
-The Opinions of M. Jérôme Coignard.
-The Well of Saint Claire.
-The Rotisserie of the Queen Pédauque.
-Thaïs.
+Balthasar.  
+The Crime of Sylvestre Bonnard.  
+The Mother-of-Pearl Case.  
+The Garden of Epicurus.  
+Jocasta and the Lean Cat.  
+The Book of My Friend.  
+The Red Lily.  
+The Opinions of M. Jérôme Coignard.  
+The Well of Saint Claire.  
+The Rotisserie of the Queen Pédauque.  
+Thaïs.  
 Literary Life, four volumes.
 
-CONTEMPORARY HISTORY
-I. The Elm of the Mall.
-II. The Wicker Mannequin.
-III. The Amethyst Ring.
+CONTEMPORARY HISTORY  
+I. The Elm of the Mall.  
+II. The Wicker Mannequin.  
+III. The Amethyst Ring.  
 IV. M. Bergeret in Paris.
 
 Alphonse Lemerre publisher:

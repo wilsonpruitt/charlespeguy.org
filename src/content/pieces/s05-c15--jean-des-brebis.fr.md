@@ -4577,9 +4577,9 @@ sait plus où donner de la tête.
 Pourtant, un soir, l'un de nous se mit à chanter la
 chanson du Bouif:
 
-Puisqu'aujourd'hui, ma mignonne,
-Dans les grands bois d'alentour
-Tout s'anime et tout rayonne,
+Puisqu'aujourd'hui, ma mignonne,  
+Dans les grands bois d'alentour  
+Tout s'anime et tout rayonne,  
 Ouvre ton cœur à l'amour.
 
 Subissait-il la mystérieuse influence d'un soir gris,

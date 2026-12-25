@@ -1252,10 +1252,10 @@ départements, dans la séance du 24 février, est investi
 
 [p. 37] momentanément du soin d'organiser la victoire nationale, il est composé de:
 
-MM. Dupont (de l'Eure),
-Lamartine,
-Crémieux,
-Arago (de l'Institut),; Ledru-Rollin, Garnier-Pagès, Marie, «
+MM. Dupont (de l'Eure),  
+Lamartine,  
+Crémieux,  
+Arago (de l'Institut),; Ledru-Rollin, Garnier-Pagès, Marie, «  
 Ce gouvernement a pour secrétaires:
 
 MM. Armand Marrast, Louis Blanc,
@@ -5703,25 +5703,25 @@ Et c'est à vous, sans doute, à pleurer notre sort.
 
 [p. 195] Martyrs, dormez en paix: votre cause était sainte!
 
-Et vos noms blasphémés, qu'on veut enfin ternir,
-Après les jours de haine affronteront sans crainte
-Le calme jugement d'un plus juste avenir.
-Vous avez supporté, depuis votre victoire,
-Bien des nuits d'agonie et bien des mornes jours,
-Confiants, résignés, et ne voulant pas croire
-Que vos élus aussi vous trahiraient toujours.
-Chacun de vous trouvait, en rentrant dans son bouge,
-Pour hôtes obstinés la misère et la faim
-Jusqu'au jour où l'on vit flotter le drapeau rouge
-Où vous aviez écrit: « Du travail ou du pain: »
-Mais vos maîtres, devant les saintes barricades,
-Au testament sinistre inscrit sur vos drapeaux,
-Répondaient, à travers les longues fusillades:
-« L'ordre de Varsovie et la paix des tombeaux. »
-Et vous tombiez, les uns sur le pavé des rues,
+Et vos noms blasphémés, qu'on veut enfin ternir,  
+Après les jours de haine affronteront sans crainte  
+Le calme jugement d'un plus juste avenir.  
+Vous avez supporté, depuis votre victoire,  
+Bien des nuits d'agonie et bien des mornes jours,  
+Confiants, résignés, et ne voulant pas croire  
+Que vos élus aussi vous trahiraient toujours.  
+Chacun de vous trouvait, en rentrant dans son bouge,  
+Pour hôtes obstinés la misère et la faim  
+Jusqu'au jour où l'on vit flotter le drapeau rouge  
+Où vous aviez écrit: « Du travail ou du pain: »  
+Mais vos maîtres, devant les saintes barricades,  
+Au testament sinistre inscrit sur vos drapeaux,  
+Répondaient, à travers les longues fusillades:  
+« L'ordre de Varsovie et la paix des tombeaux. »  
+Et vous tombiez, les uns sur le pavé des rues,  
 Sous le fer et le plomb, moins cruels que la faim,
 
-Les autres, désarmés, le long des avenues,
+Les autres, désarmés, le long des avenues,  
 Sur le sable sanglant de l'abattoir humain.
 
 Ah! du moins, vous n'avez pas vu sous la mitraille
@@ -6855,68 +6855,68 @@ Et je voudrais aussi, secouant la poussière;
 ; Des siècles dans l'oubli plongés Évoquer leur douleur muette et satisfaire
 Tous les morts qu'on n'a pas vengés.
 
-[p. 240] Car l'expiation est chose grande et sainte
-Et comme un reproche éternel,
-Les douleurs sans vengeance élèvent une plainte
-Qui monte de la terre au ciel.
-Et de peur qu'il fût dit que cette loi suprême
-Pût être oubliée une fois,
-Pour absoudre le ciel, l'homme a cru que Dieu même
-Dût s'immoler sur une croix.
-La revanche viendra: le jour inévitable
-Des justes expiations Luira pour balayer une race coupable
-Au vent des révolutions;
-Alors on nous dira: « La vengeance est impie,
-Il faut pardonner, non punir ».
-Et quand le sang versé veut du sang qui l'expie
-On parlera de repentir.
-Pas de grâce. Pensons à la mort de nos frères,:
-A tant de maux inexpiés,
-Et que leur souvenir en profondes colères
-Transforme les lâches pitiés;
-Pensons aux jours de sang, de pillage et de ruine,
-Où dans nos faubourgs bombardés
-Le canon répondait aux cris de la famine,
-A nos murs de sang inondés.
-Le viol impur souillait les vierges sur les places,
-Les morts s'entassaient par milliers,
-Et quand les massacreurs, dont les mains étaient lasses,
-Eurent tué trois jours entiers,
-Vous couronniez leurs fronts et vos femmes si fières
-Battaient des mains, et croyant voir:
-Ces cosaques maudits, chers jadis à leurs mères,
+[p. 240] Car l'expiation est chose grande et sainte  
+Et comme un reproche éternel,  
+Les douleurs sans vengeance élèvent une plainte  
+Qui monte de la terre au ciel.  
+Et de peur qu'il fût dit que cette loi suprême  
+Pût être oubliée une fois,  
+Pour absoudre le ciel, l'homme a cru que Dieu même  
+Dût s'immoler sur une croix.  
+La revanche viendra: le jour inévitable  
+Des justes expiations Luira pour balayer une race coupable  
+Au vent des révolutions;  
+Alors on nous dira: « La vengeance est impie,  
+Il faut pardonner, non punir ».  
+Et quand le sang versé veut du sang qui l'expie  
+On parlera de repentir.  
+Pas de grâce. Pensons à la mort de nos frères,:  
+A tant de maux inexpiés,  
+Et que leur souvenir en profondes colères  
+Transforme les lâches pitiés;  
+Pensons aux jours de sang, de pillage et de ruine,  
+Où dans nos faubourgs bombardés  
+Le canon répondait aux cris de la famine,  
+A nos murs de sang inondés.  
+Le viol impur souillait les vierges sur les places,  
+Les morts s'entassaient par milliers,  
+Et quand les massacreurs, dont les mains étaient lasses,  
+Eurent tué trois jours entiers,  
+Vous couronniez leurs fronts et vos femmes si fières  
+Battaient des mains, et croyant voir:  
+Ces cosaques maudits, chers jadis à leurs mères,  
 Agitaient vers eux le mouchoir.
 
-[p. 241] Et puis le lendemain de la victoire impie
-L''insulte et la délation;
-Après l'assassinat, la lâche calomnie,
-L'implacable proscription.
-Comme ils ont bien d'avance absous nos représailles!
-Quand nos bras seront déchaînés,
-Pensons aux morts: il faut de grandes funérailles
-A nos frères assassinés.
-Ce sera votre tour, pas de pardon, nos maîtres,
-Nos représentants, nos élus,
-Vil troupeau d'assassins, de lâches et de traîtres
-A genoux, malheur aux vaincus! .
-Le jour de la justice est venu: pas de grâce!
-Ni prières, ni repentirs
-Ne vous empêcheront de baiser chaque place
-‘Où coula le sang des martyrs.
-Toi, l'aveugle instrument de leur froide colère,
-Vis, d'exécration chargé;
-Pourvu qu'à ton chevet le spectre de ton frère
-Se lève, le peuple est vengé.
-Vous, serfs de tout pouvoir, automates stupides,
-Bourreaux au meurtre condamnés,
-Qui tournez sans remords vos armes parricides
-Contre vos frères enchaînés,
-Et vous, vils trafiquants, race basse et rampante,
-Qui, dans ces jours maudits, alliez
-Soûlant d'or et de vin la horde rugissante Des égorgeurs stipendiés,
-Loin d'ici! vous souillez l'air pur de la patrie.
-Déjà terrible et menaçant,
-Le peuple est là qui veille: oh! fuyez, qu'il oublie
+[p. 241] Et puis le lendemain de la victoire impie  
+L''insulte et la délation;  
+Après l'assassinat, la lâche calomnie,  
+L'implacable proscription.  
+Comme ils ont bien d'avance absous nos représailles!  
+Quand nos bras seront déchaînés,  
+Pensons aux morts: il faut de grandes funérailles  
+A nos frères assassinés.  
+Ce sera votre tour, pas de pardon, nos maîtres,  
+Nos représentants, nos élus,  
+Vil troupeau d'assassins, de lâches et de traîtres  
+A genoux, malheur aux vaincus! .  
+Le jour de la justice est venu: pas de grâce!  
+Ni prières, ni repentirs  
+Ne vous empêcheront de baiser chaque place  
+‘Où coula le sang des martyrs.  
+Toi, l'aveugle instrument de leur froide colère,  
+Vis, d'exécration chargé;  
+Pourvu qu'à ton chevet le spectre de ton frère  
+Se lève, le peuple est vengé.  
+Vous, serfs de tout pouvoir, automates stupides,  
+Bourreaux au meurtre condamnés,  
+Qui tournez sans remords vos armes parricides  
+Contre vos frères enchaînés,  
+Et vous, vils trafiquants, race basse et rampante,  
+Qui, dans ces jours maudits, alliez  
+Soûlant d'or et de vin la horde rugissante Des égorgeurs stipendiés,  
+Loin d'ici! vous souillez l'air pur de la patrie.  
+Déjà terrible et menaçant,  
+Le peuple est là qui veille: oh! fuyez, qu'il oublie  
 Que le sang seul lave le sang.
 
 [p. 242] À Le procès

@@ -66,9 +66,9 @@ But Louis Ménard was neither an entertainer nor a master. He was a man curious 
 
 It is known that he was a polytheist, commentator on all myths, diviner of all mysteries; that he celebrated the rites of Venus and reverently venerated the chaste sister of that goddess, Mary, virgin and mother of Jesus.
 
-> Flower of paradise, Immaculate Virgin,
-> Since your chaste womb conceived the last God,
-> Reign beside your son, radiant, starred,
+> Flower of paradise, Immaculate Virgin,  
+> Since your chaste womb conceived the last God,  
+> Reign beside your son, radiant, starred,  
 > Your feet upon the moon, in the deep blue sky.
 
 It is known that these fantasies endangered the rectitude of his thought, and that Louis Ménard had an old age troubled by the multitude of his Gods; but it is less well known that this sad, ravaged man whose paradoxes we smiled at, was but the shadow of another man, of a vigorous and frank mind.
@@ -81,29 +81,29 @@ Prosecuted, Louis Ménard rejoiced and gathered his proofs for a public debate. 
 
 He had to leave France, dragged through three years of exile, and came back broken by the life he had led. The piece entitled *Cremutius Cordus*, dated 1852, is one of the most energetically sad he ever wrote.
 
-> Aging peoples need a master;
-> It is no longer in themselves they seek the law.
-> In another century I should have been born:
-> There is no place for me here.
->
-> The ideal my youth had dreamed,
-> The star to which my lost hopes rose,
-> It was not art, love, riches,
-> It was justice; and I no longer believe in it.
->
-> But I am weary of these tyrannies
-> That the world on its knees, trembling, adores:
-> Enervated peoples, crouching races,
-> We lick the feet that trample us.
->
-> The present is full of odious things,
-> The future is bleak and hopeless:
-> If one can choose one's metempsychoses,
-> It is not here that I shall be reborn.
->
-> When death, breaking the last fiber,
-> Comes to tear me from the native clay,
-> If somewhere there is a star still free,
+> Aging peoples need a master;  
+> It is no longer in themselves they seek the law.  
+> In another century I should have been born:  
+> There is no place for me here.  
+>  
+> The ideal my youth had dreamed,  
+> The star to which my lost hopes rose,  
+> It was not art, love, riches,  
+> It was justice; and I no longer believe in it.  
+>  
+> But I am weary of these tyrannies  
+> That the world on its knees, trembling, adores:  
+> Enervated peoples, crouching races,  
+> We lick the feet that trample us.  
+>  
+> The present is full of odious things,  
+> The future is bleak and hopeless:  
+> If one can choose one's metempsychoses,  
+> It is not here that I shall be reborn.  
+>  
+> When death, breaking the last fiber,  
+> Comes to tear me from the native clay,  
+> If somewhere there is a star still free,  
 > Up there, in the ether, I shall go seek it.
 
 Louis Ménard was thirty years old, and had his whole life as a man before him. He did a little painting, wrote a few essays, a few poems. Solicited by his friends, wearied of leisure, he wrote two small books, *Morals Before the Philosophers* and *Hellenic Polytheism*; then his *History of the Greeks*.

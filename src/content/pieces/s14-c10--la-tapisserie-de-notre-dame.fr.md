@@ -438,8 +438,8 @@ De nous trouver tout seuls par devant votre face.
 Mais voici que c’est vous, reine de majesté.  
 Comment avons-nous pu nous laisser décevoir,  
 Et marcher devant vous sans vous apercevoir.  
-Nous serons donc toujours ce peuple inconcerté.
-NAT de
+Nous serons donc toujours ce peuple inconcerté.  
+NAT de  
 Ce pays est plus ras que la plus rase table.  
 À peine un creux du sol, à peine un léger pli.  
 C’est la table du juge et le fait accompli,  
@@ -1289,7 +1289,7 @@ Nous ne savons plus rien que nos amendements.
 Nous sommes ces soldats qui grognaient par le monde,  
 Mais qui marchaient toujours et n’ont jamais plié,  
 Nous sommes cette Église et ce faisceau lié,  
-Nous sommes cette race internelle et profonde.
+Nous sommes cette race internelle et profonde.  
 Chartres.
 
 Nous ne demandons plus de ces biens périssables,  

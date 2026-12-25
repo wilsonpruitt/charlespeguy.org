@@ -38,9 +38,9 @@ One had to see Charles and Albert Darier, the two handsomest boys of the Society
 
 (1) It was for one of these festivals that Marc Doret composed a song whose tune is that of *The Town of Rolle*, whose refrain was a hundred times taken up in chorus in a lively allegro:
 
-    Of little white wine (twice),
-    The town of Rolle,
-    Upon my word,
+    Of little white wine (twice),  
+    The town of Rolle,  
+    Upon my word,  
     Has some famous little white wine!
 
 What charmed us still more, although in a half-unconscious manner, was to feel consolidating in these festivals the invisible bonds that unite comrades occupied with the same studies. Already, before knowing one another personally, we felt for each other that sympathy and that affectionate benevolence which ought to exist between all men.
@@ -57,20 +57,20 @@ Without having the pretension of equaling such models, I wish nevertheless that 
 
 When, in 1856, the king of Prussia threatened to retake Neuchâtel, and when the royalists of that canton attempted a coup, the Swiss Confederation rose up entirely in a magnificent surge of patriotic solidarity, ready to repel the powerful invader. At Geneva, the students of the Academy at once constituted a corps of volunteers, under the orders of General Klapka. The Society of Zofingue put up for competition a patriotic song to the tune of "Rufst du mein Vaterland," and it was the young Belles-Lettres member Henri Rœhrich, a student of philosophy, who won the prize. Here are a few verses of this song, which has become the national anthem of French-speaking Switzerland:
 
-    O independent mountains,
-    Repeat our strains
-    Our free songs!
-    To thee, fatherland,
-    Beloved Switzerland,
-    The blood, the life
+    O independent mountains,  
+    Repeat our strains  
+    Our free songs!  
+    To thee, fatherland,  
+    Beloved Switzerland,  
+    The blood, the life  
     Of thy children.
 
-    Let us guard with pride
-    The tree planted at Grütli
-    Liberty!
-    May from age to age,
-    Despite the storm,
-    This heritage
+    Let us guard with pride  
+    The tree planted at Grütli  
+    Liberty!  
+    May from age to age,  
+    Despite the storm,  
+    This heritage  
     Be respected.
 
 Rœhrich, at the time when he was still a simple student of theology, already brilliantly displayed his qualities as musician, poet, and philosopher. (1) We had named him president of the Society of Belles-Lettres, because no one else could have rightfully assumed it. It is with such men as with liquids: they quite naturally find their level. Rœhrich's comrades willingly accepted that legitimate authority which is given by elevation of mind and uprightness of character.
@@ -914,23 +914,23 @@ To what, then, I shall rather say, was Providence musing, if she occupied hersel
 
 Among the first memories of Marie Carpantier, here, traced in a few verses, is a simple little picture, all full of truth and of grace:
 
-    As a child, when I saw, on opening my eyelid,
-    The snow on the [bonds], in the meadows, on the earth,
-    Wild I dashed off!… then, when with a thousand designs
-    I had marked its dazzling cloth,
-    To the maternal kisses I came back, weeping,
+    As a child, when I saw, on opening my eyelid,  
+    The snow on the [bonds], in the meadows, on the earth,  
+    Wild I dashed off!… then, when with a thousand designs  
+    I had marked its dazzling cloth,  
+    To the maternal kisses I came back, weeping,  
     To warm again my little hands.
 
 The childhood of Marie Carpantier was sad. The domestic tasks hardly permitted her to mingle in the games of the other children, and solitude developed in her the habit of reflection. Her first verses translate in a touching manner the emotions of the little abandoned one:
 
-    Mother, the day is ending, your hand must be weary;
-    Leave at last your work; let me embrace you!
-    I know not what tells me that I am going to amuse you,
-    Come, I am afraid of life and, mother, what tedium!
-    Just now I saw my little companions depart…
-    Joyous in passing they called to me:
-    Come running, they said to me…
-    And I, my eyes in tears, my heart all swollen with longing,
+    Mother, the day is ending, your hand must be weary;  
+    Leave at last your work; let me embrace you!  
+    I know not what tells me that I am going to amuse you,  
+    Come, I am afraid of life and, mother, what tedium!  
+    Just now I saw my little companions depart…  
+    Joyous in passing they called to me:  
+    Come running, they said to me…  
+    And I, my eyes in tears, my heart all swollen with longing,  
     Could not answer them, and I fled away.
 
 Those who have suffered cannot without indignation see an innocent suffer. One day Marie was walking on the old ramparts of La Flèche, when she perceived three big boys who were maltreating a feeble child. The valiant little one rushed upon these cowards who took flight, and she consoled their victim. It is this fine sentiment, pity, that is going to inspire her whole life.
@@ -948,28 +948,28 @@ Gravely ill, Marie Carpantier was for a long time condemned by the doctor to an 
 
 She invokes the friends who have protected her youth, she dreams of going off onto the hill to intoxicate herself with perfumes, to intoxicate herself with sun.
 
-    There, I should live, friends, for it is fear that kills.
-    Oh! fear, of my life has made a long death-throe!
-    This horror of death, whence has it come to me?
+    There, I should live, friends, for it is fear that kills.  
+    Oh! fear, of my life has made a long death-throe!  
+    This horror of death, whence has it come to me?  
     Before loving you I did not fear it.
 
 M. Gossot rightly admires this last verse. It is friendship that makes life precious to us, in spite of its trials, and that makes us fear to lose it. But the young invalid struggles in vain against the frightful vision. The image of death pursues her:
 
-    Listen! listen to the dull noise of the tombs!
-    On the horizon already the shadows advance…
-    Sap iniquity even to its roots,
-    And replace, victors, on their throne in ruins
+    Listen! listen to the dull noise of the tombs!  
+    On the horizon already the shadows advance…  
+    Sap iniquity even to its roots,  
+    And replace, victors, on their throne in ruins  
     Justice and Humanity…
 
-    As for me, humble child, lost in the crowd,
-    A task less proud is given to my days;
+    As for me, humble child, lost in the crowd,  
+    A task less proud is given to my days;  
     Less proud, but gentler:
 
-    … Two natures in God, two loves to be merged,
-    Over the world, in torrents, pour the truth;
-    A few late flowers to make blossom;
-    To protect with my hands a dear old age,
-    And then, a sacred deposit committed to my tenderness,
+    … Two natures in God, two loves to be merged,  
+    Over the world, in torrents, pour the truth;  
+    A few late flowers to make blossom;  
+    To protect with my hands a dear old age,  
+    And then, a sacred deposit committed to my tenderness,  
     A suffering heart to gladden.
 
 The most illustrious writers of the time, Lamartine and many others, sent to mademoiselle Carpantier their congratulations. These letters, which all make the same praise, are astonishingly varied. We shall choose only a few passages which seem to us to characterize the temperament of each author:
@@ -1068,10 +1068,10 @@ I have seen, says he, in the courtyard of the Infant School of the rue Saint-Hip
 
 When all these little children are amusing themselves in the courtyard, where they amuse themselves so much that they would forget to eat, if one did not take care, behold the master gives a stroke of the whistle… At this stroke of the whistle, little girls and little boys suddenly quit the game and come to put themselves in file, each in his rank: three hundred children, and babies of twenty-two months! and all keeps silence! At this single stroke of the whistle, my children! says the master, and at the second stroke of the whistle, all cross their hands behind their back. At the third stroke of the whistle, the master beating time with a wooden book, the two regiments of little girls and little boys set themselves to march, marking the step and singing to the tune of Marlborough:
 
-    We set ourselves on the march,
-    Mironton, ton, ton, mirontaine;
-    We set ourselves on the march,
-    For one must work;
+    We set ourselves on the march,  
+    Mironton, ton, ton, mirontaine;  
+    We set ourselves on the march,  
+    For one must work;  
     In order not to grow bored.
 
 Does the master give a stroke of the whistle, all stops, march and song. It is a perfect silence; you would hear a fly buzz… — When the measure resumes, the march and the song resume. It is marvelous. Go and see this Infant School,

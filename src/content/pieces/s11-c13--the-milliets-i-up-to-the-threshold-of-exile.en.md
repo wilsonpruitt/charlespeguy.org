@@ -30,14 +30,14 @@ In our day, every family preserves in an album the photographs of all its member
 
 In an age fertile in revolutions, my parents found themselves in relations with men of the most varied kinds, some famous, others obscure, and the latter are not the least interesting. So it is that there are in our museums excellent portraits of unknown people. Men of genius themselves do sometimes no more than translate the sentiments that prevail in their age, but this translation, strongly impregnated with their exceptional personality, is less exact than that of more modest witnesses, and thereby closer to the average level. These last vibrate better in unison with their contemporaries and, if they have not played a great part in historical events, they at least make known to us the resonance of the facts in souls. Sometimes too they show us a few traits of that common and eternal stock which humanity as a whole transmits to the new generations.
 
-"Far more than the living, the dead govern the earth.
-In the self that I know and that I received from them,
-The part I have contributed is a grain of dust,
+"Far more than the living, the dead govern the earth.  
+In the self that I know and that I received from them,  
+The part I have contributed is a grain of dust,  
 This atom is mine, the rest belongs to the forefathers.
 
-We think their desires, their hopes, their angers,
-We thus relive all that they lived;
-In vain has time torn our fathers from us,
+We think their desires, their hopes, their angers,  
+We thus relive all that they lived;  
+In vain has time torn our fathers from us,  
 They are still within us, and time is vanquished."
 
 LÉONCE GUIMBERTEAU: *Human Becoming*.
@@ -120,18 +120,18 @@ Those who have observed the paintings and engravings of that time remember those
 
 Félix Milliet faithfully retraced from nature the portrait of Louise de Tucé:
 
-I love the head of hair
-Whose dark adornment
-Parts into bands,
-Then gently arranges itself
-Around your angel's brow
+I love the head of hair  
+Whose dark adornment  
+Parts into bands,  
+Then gently arranges itself  
+Around your angel's brow  
 In gracious ringlets.
 
-Adorned with your sixteen years
-And intoxicated with joy,
-When you come to the ball,
-I love the white rose
-Whose stem leans
+Adorned with your sixteen years  
+And intoxicated with joy,  
+When you come to the ball,  
+I love the white rose  
+Whose stem leans  
 Over your virginal brow. (1)
 
 Would one not think one saw a portrait painted by Winterhalter? Further on, one would say a sketch by Viollet-le-Duc.
@@ -140,23 +140,23 @@ Would one not think one saw a portrait painted by Winterhalter? Further on, one 
 
 The young officer recounts a joust on the water in which he had taken part. His eyes turned often toward the bank.
 
-Oh! it was that she was there, the young demoiselle,
-Seated on the bank of the Loir,
-Her album in hand, sketching the turret
+Oh! it was that she was there, the young demoiselle,  
+Seated on the bank of the Loir,  
+Her album in hand, sketching the turret  
 Of the Gothic manor.
 
 Madame de Marescot was one of those amiable persons who, when they have passed the age of pleasures, still love to attend the gay diversions of youth.
 
 She was announcing a great ball, and the young officer was not invited to it! Hell and malediction! Despair and jealousy!
 
-When amid the games, the laughter, the wild dances,
-The men, vying with one another, will press toward you,
-Your ear will hear words very sweet,
+When amid the games, the laughter, the wild dances,  
+The men, vying with one another, will press toward you,  
+Your ear will hear words very sweet,  
 That will make your young brow blush with pleasure.
 
-Then think sometimes that, far from this fête,
-Far from all the happiness that the world promises,
-There is a loving heart, a poet's soul,
+Then think sometimes that, far from this fête,  
+Far from all the happiness that the world promises,  
+There is a loving heart, a poet's soul,  
 That sings to you very low and adores you in secret.
 
 One would have to recount the prodigies of diplomacy, the visits, the flatteries, the intrigues employed by the young sub-lieutenant to get himself invited to Madame de Marescot's. She laughed, the old lady, as she made the suitor languish. His quality as an excellent waltzer at last opened the doors to him.
@@ -167,39 +167,39 @@ A naïve page of the candid Bernardin de Saint-Pierre describes for us gathering
 
 AFTER THE BALL
 
-The torches grew pale, and the elegant crowd,
-Deserting the salons like a water that flows away,
-Gave the signal of the end of pleasures.
-And you have departed, still fresh and laughing,
-But forgetting, alas! perhaps disdainfully,
+The torches grew pale, and the elegant crowd,  
+Deserting the salons like a water that flows away,  
+Gave the signal of the end of pleasures.  
+And you have departed, still fresh and laughing,  
+But forgetting, alas! perhaps disdainfully,  
 Your pretty bouquet from the ball.
 
-I, I gathered it up. With an attentive hand
-I set it to refresh in a water pure and living,
-After having covered it with a long burning kiss.
-And I saw each flower, on its withered stem,
-Recover its brilliance and be reborn to life
+I, I gathered it up. With an attentive hand  
+I set it to refresh in a water pure and living,  
+After having covered it with a long burning kiss.  
+And I saw each flower, on its withered stem,  
+Recover its brilliance and be reborn to life  
 As though by an enchantment.
 
-This bouquet of awakening — how much sweeter it would have been for me
-To obtain it from a heart touched by my constancy,
-As a happy symbol of joy and of hope
+This bouquet of awakening — how much sweeter it would have been for me  
+To obtain it from a heart touched by my constancy,  
+As a happy symbol of joy and of hope  
 That one receives upon both knees!
 
 Then, when the flowers have faded, the poet continues in a graver tone:
 
-Well then! I love you thus, pale and sad relic,
-When I turn toward you my melancholy eye,
-A sigh escapes from my oppressed heart;
-A tear, sometimes, comes to moisten my eyelid,
-It is that I think then of your former splendor,
+Well then! I love you thus, pale and sad relic,  
+When I turn toward you my melancholy eye,  
+A sigh escapes from my oppressed heart;  
+A tear, sometimes, comes to moisten my eyelid,  
+It is that I think then of your former splendor,  
 Of your brilliance too soon passed.
 
-It is that I see in you the most faithful image
-Of our illusions, of the dreams of the fair age,
-Of those beautiful golden dreams that one has at twenty years,
-Brilliant like the flowers, like them ephemeral,
-And which one sees fly away, alas! sad chimeras,
+It is that I see in you the most faithful image  
+Of our illusions, of the dreams of the fair age,  
+Of those beautiful golden dreams that one has at twenty years,  
+Brilliant like the flowers, like them ephemeral,  
+And which one sees fly away, alas! sad chimeras,  
 On the cold wing of the south winds.
 
 ##### 3
@@ -248,18 +248,18 @@ Soon the young officer had to leave Montoire to go in garrison to Vendôme. The 
 
 FAREWELL
 
-The more I love her, O my God! the more I am wretched.
-On her brilliant path I pass unnoticed;
-In vain I implore her, she is inexorable,
+The more I love her, O my God! the more I am wretched.  
+On her brilliant path I pass unnoticed;  
+In vain I implore her, she is inexorable,  
 And yet what I have suffered, she has known it.
 
-All happiness here below rests upon the sand;
-My morning hope by evening is deceived;
-With her bitter refusals the cruel one overwhelms me,
+All happiness here below rests upon the sand;  
+My morning hope by evening is deceived;  
+With her bitter refusals the cruel one overwhelms me,  
 And I shall have given all without having received anything.
 
-I asked so little to cherish existence,
-So little to be happy: a shadow of hope,
+I asked so little to cherish existence,  
+So little to be happy: a shadow of hope,  
 A single word of pity... which never came!
 
 Could I, in spite of myself, have merited your blame?
@@ -290,18 +290,18 @@ The evening over, Madame de Tucé asked me to go and fetch her daughter's cloak.
 
 HER RETURN
 
-I suffered in silence,
-Cursing her absence
-So slow to come to an end;
-I saw her in dream,
-But my happiness draws to its close,
+I suffered in silence,  
+Cursing her absence  
+So slow to come to an end;  
+I saw her in dream,  
+But my happiness draws to its close,  
 She is going to come back.
 
-All grows fair, gilds itself,
-Comes to life and takes color
-From this ray of hope.
-Hidden in the greenery,
-The gay brook murmurs:
+All grows fair, gilds itself,  
+Comes to life and takes color  
+From this ray of hope.  
+Hidden in the greenery,  
+The gay brook murmurs:  
 Soon you will see her!...
 
 My friend C... told Mademoiselle Ch... that I was very much in love with Mademoiselle de Tucé, that I had written verses for her, and that he had already set them to music.
@@ -334,110 +334,110 @@ The uprightness and the probity of Félix Milliet won over Mademoiselle Louise d
 
 December has come, but the lover braves the rain and the snow. The poet writes to a friend:
 
-You see, if you have not, once in your life,
-Felt the magic power of love,
-You will not understand the ineffable happiness,
-The unspeakable pleasure that fills the heart,
-On Sunday at noon, when, leaving the week behind,
-One dashes off on horseback right across the plain,
-At a gallop, full of hope, drunk with love. Often,
-When the rain falls and the wind blows,
-To pass, streaming, a workman who smokes
-And who chews while bowing his bit white with foam,
-Before a window, where one will suddenly see
-A curtain, lifted by a white hand,
-Then there will appear to you the gracious face
-Of a child with blue eyes who, of your passage
-Anxious, awaited the desired moment,
+You see, if you have not, once in your life,  
+Felt the magic power of love,  
+You will not understand the ineffable happiness,  
+The unspeakable pleasure that fills the heart,  
+On Sunday at noon, when, leaving the week behind,  
+One dashes off on horseback right across the plain,  
+At a gallop, full of hope, drunk with love. Often,  
+When the rain falls and the wind blows,  
+To pass, streaming, a workman who smokes  
+And who chews while bowing his bit white with foam,  
+Before a window, where one will suddenly see  
+A curtain, lifted by a white hand,  
+Then there will appear to you the gracious face  
+Of a child with blue eyes who, of your passage  
+Anxious, awaited the desired moment,  
 Perhaps, alas, too slow to come for her liking.
 
-You will not understand the intoxication, the delirium,
-The voluptuousness one has in thinking, in saying to oneself
-That your adored angel, in seeing you thus,
-Will pity you, then very low will murmur: thank you.
-For she will know well that it is because of her
-That on your cloak the rain streams in floods,
-That it is for her alone and to see her beautiful eyes,
-To hear the melodious sound of her voice,
-To see her beautiful white neck, sown with blue veins,
+You will not understand the intoxication, the delirium,  
+The voluptuousness one has in thinking, in saying to oneself  
+That your adored angel, in seeing you thus,  
+Will pity you, then very low will murmur: thank you.  
+For she will know well that it is because of her  
+That on your cloak the rain streams in floods,  
+That it is for her alone and to see her beautiful eyes,  
+To hear the melodious sound of her voice,  
+To see her beautiful white neck, sown with blue veins,  
 That at a gallop you have traveled four leagues.
 
 Art alone can make the lover worthy of the one he loves.
 
-I would wish that my poetry
-Were harmonious and choice,
-Like the song of the nightingale;
-Then my ardent thought,
-In a cadenced stanza,
-Would take its flight up toward you.
-I would wish that my poetry
+I would wish that my poetry  
+Were harmonious and choice,  
+Like the song of the nightingale;  
+Then my ardent thought,  
+In a cadenced stanza,  
+Would take its flight up toward you.  
+I would wish that my poetry  
 Were harmonious and choice.
 
-I would wish, by a spell,
-To have the brush of Correggio,
-Of Albani or of Raphael:
-Your beauty, luminous star,
-Would shine upon the humble canvas,
-Its brilliance would be immortal.
-I would wish, by a spell,
+I would wish, by a spell,  
+To have the brush of Correggio,  
+Of Albani or of Raphael:  
+Your beauty, luminous star,  
+Would shine upon the humble canvas,  
+Its brilliance would be immortal.  
+I would wish, by a spell,  
 To have the brush of Correggio.
 
-I would wish to be a sculptor
-And, giving your form to the stone,
-To seat you upon a high pedestal,
-In a ravishing pose;
-Then, on the base of rose granite,
-To engrave your virginal name.
-I would wish to be a sculptor
+I would wish to be a sculptor  
+And, giving your form to the stone,  
+To seat you upon a high pedestal,  
+In a ravishing pose;  
+Then, on the base of rose granite,  
+To engrave your virginal name.  
+I would wish to be a sculptor  
 To give your form to the stone.
 
-I would wish to be, in my intoxication,
-The light sylph who caresses
-Your beautiful brow during sleep;
-Then, in the morning, when your eyelid
-Opens its lashes to the light,
-To be a white ray of sun.
-I would wish to be, in my intoxication,
+I would wish to be, in my intoxication,  
+The light sylph who caresses  
+Your beautiful brow during sleep;  
+Then, in the morning, when your eyelid  
+Opens its lashes to the light,  
+To be a white ray of sun.  
+I would wish to be, in my intoxication,  
 The happy sylph who caresses you.
 
-But alas, I am little enough,
-Neither great painter, nor rosy sylph,
-Nor poet with the golden lyre;
-What does it matter, if you will take me
-Such as I am, a dreamer very tender,
-With my heart for my whole treasure.
-But alas, I am little enough,
+But alas, I am little enough,  
+Neither great painter, nor rosy sylph,  
+Nor poet with the golden lyre;  
+What does it matter, if you will take me  
+Such as I am, a dreamer very tender,  
+With my heart for my whole treasure.  
+But alas, I am little enough,  
 Neither great painter, nor rosy sylph.
 
 ##### 6
 
 In January 1839, the consent so ardently awaited was at last granted. The poet's joy overflows, and he already mingles with it the gravity of a solemn oath. He promises Louise to embellish and build her new existence.
 
-That she may not be able to tell the difference
-Between her present happiness and her happiness past,
-To be a faithful elm to this tender vine
-Which has just found me worthy to support it,
-Oh, when a divine knot unites us forever,
-Both my soul to your soul and my days to your days,
-Like a river with golden waves the hours will flow.
-If you wish, we shall flee far from sad dwellings,
-Far from the noise, from the crowd, that insufferable swarm,
-And we shall go together, and giving each other our hand,
-Walk slowly upon the green hill,
-Near the old tower, from which the gaze commands
+That she may not be able to tell the difference  
+Between her present happiness and her happiness past,  
+To be a faithful elm to this tender vine  
+Which has just found me worthy to support it,  
+Oh, when a divine knot unites us forever,  
+Both my soul to your soul and my days to your days,  
+Like a river with golden waves the hours will flow.  
+If you wish, we shall flee far from sad dwellings,  
+Far from the noise, from the crowd, that insufferable swarm,  
+And we shall go together, and giving each other our hand,  
+Walk slowly upon the green hill,  
+Near the old tower, from which the gaze commands  
 The valley calm and fresh, furrowed by the Loir.
 
-I shall tell you how sad my days were,
-Before your presence came to charm their course,
-How peacefully my childhood flowed by,
-How, while still very young, I knew suffering,
-And later, in the world where I tried my steps,
-How much bitterness I met with, alas!
-From the day I loved her, I shall tell you my fears,
-Then my flashes of hope, my sighs and my laments,
-And my days without rest and my nights without sleep,
-And the senseless vows I addressed to heaven.
-At last you will hear me say that I adore you,
+I shall tell you how sad my days were,  
+Before your presence came to charm their course,  
+How peacefully my childhood flowed by,  
+How, while still very young, I knew suffering,  
+And later, in the world where I tried my steps,  
+How much bitterness I met with, alas!  
+From the day I loved her, I shall tell you my fears,  
+Then my flashes of hope, my sighs and my laments,  
+And my days without rest and my nights without sleep,  
+And the senseless vows I addressed to heaven.  
+At last you will hear me say that I adore you,  
 Say it to you a hundred times, then say it to you again.
 
 April 1839.
@@ -470,131 +470,131 @@ Military life in the provinces offered no great attraction to minds avid for lib
 
 PLANS
 
-Do you wish us to make an existence
-Fresh as a fair April day,
-And that never again may begin
-For us the sorrow of exile?
-Tell me, do you wish that, far from the world
-Unjust, wicked, and perverse,
-Our days may flow by, like the water
+Do you wish us to make an existence  
+Fresh as a fair April day,  
+And that never again may begin  
+For us the sorrow of exile?  
+Tell me, do you wish that, far from the world  
+Unjust, wicked, and perverse,  
+Our days may flow by, like the water  
 Of a brook, beneath green trees?
 
-Come with me into my homeland,
-Where the sun always smiles,
-Sweet companion of my life,
+Come with me into my homeland,  
+Where the sun always smiles,  
+Sweet companion of my life,  
 There, we shall pass happy days.
 
-And fear not that I shall regret
-No longer hearing the bugle,
-No longer seeing my epaulette
+And fear not that I shall regret  
+No longer hearing the bugle,  
+No longer seeing my epaulette  
 Gleam at the head of a squadron;
 
-No longer being able to gird on
-The steel saber that streams,
-That comes, with a ringing sound,
+No longer being able to gird on  
+The steel saber that streams,  
+That comes, with a ringing sound,  
 To beat the flanks of my charger.
 
-Ah, without regret I shall know how to say
-To arms my last farewells,
-For my glory is in your smile
+Ah, without regret I shall know how to say  
+To arms my last farewells,  
+For my glory is in your smile  
 And my happiness is in your eyes.
 
-Close by the torrent that pours forth,
-Not far from the Rhône with its great waters,
-We have a white house
+Close by the torrent that pours forth,  
+Not far from the Rhône with its great waters,  
+We have a white house  
 That rises at the foot of the slopes.
 
-You will not be a châtelaine;
-It has neither keep nor tower,
-But it commands the plain
+You will not be a châtelaine;  
+It has neither keep nor tower,  
+But it commands the plain  
 And the villages round about.
 
-But in this modest refuge
-With us will come pleasure,
-And then love will do the rest,
+But in this modest refuge  
+With us will come pleasure,  
+And then love will do the rest,  
 For love knows how to embellish all things.
 
 A little later Félix wrote the pretty romance entitled "The Dream" (music by Madame Magnin). He did no more than translate into verse a page of prose composed by Louise.
 
 THE DREAM
 
-My beloved, I had a dream
-That I want to tell you very low;
-Come onto the sand of the shore,
+My beloved, I had a dream  
+That I want to tell you very low;  
+Come onto the sand of the shore,  
 The echo will not hear us.
 
-You were departing for a long voyage;
-I, in the form of a cloud,
-Was swimming in the serene ether;
-At my flanks bearing your thought,
-I followed your hurried march
+You were departing for a long voyage;  
+I, in the form of a cloud,  
+Was swimming in the serene ether;  
+At my flanks bearing your thought,  
+I followed your hurried march  
 And gave shade to your road.
 
-Suspending your distant course,
-You stopped at the fountain
-With its verdant and flowering banks,
-And I, suddenly, three times happy,
-Became the amorous wave,
+Suspending your distant course,  
+You stopped at the fountain  
+With its verdant and flowering banks,  
+And I, suddenly, three times happy,  
+Became the amorous wave,  
 Bathing your aching feet.
 
-Then, the sky having veiled itself with shadow,
-You met, near the dark wood,
-A provoking enemy;
-I was then the good sword,
-Prompt, faithful, and well tempered,
+Then, the sky having veiled itself with shadow,  
+You met, near the dark wood,  
+A provoking enemy;  
+I was then the good sword,  
+Prompt, faithful, and well tempered,  
 My point went to bite him at the heart.
 
-My beloved, that is my dream,
-My mouth has told it to you very low,
-Come into my arms that it may be fulfilled,
+My beloved, that is my dream,  
+My mouth has told it to you very low,  
+Come into my arms that it may be fulfilled,  
 The echo will not hear us.
 
 The dream was realized: what the young woman wished to be, the admirable wife was.
 
 At the birth of his eldest son, Félix expressed in a charming fashion the delicate and tender sentiments of a young man astonished at being a father for the first time. He hardly dares touch the newborn, he remains plunged in a delicious contemplation:
 
-And my soul stops short, in ecstasy, enraptured...
-It is that you appear to me beside his cradle,
-Beside our child whose first smile
-Was for you, the first, O mother with the divine heart,
-Who gave him life at the price of a long martyrdom,
-And who, to nourish him, gave too your breast.
-Then with a pure happiness my sad brow brightens,
-Like a somber horizon at the rays of the sun;
-And I kiss my son and I bless his mother,
+And my soul stops short, in ecstasy, enraptured...  
+It is that you appear to me beside his cradle,  
+Beside our child whose first smile  
+Was for you, the first, O mother with the divine heart,  
+Who gave him life at the price of a long martyrdom,  
+And who, to nourish him, gave too your breast.  
+Then with a pure happiness my sad brow brightens,  
+Like a somber horizon at the rays of the sun;  
+And I kiss my son and I bless his mother,  
 And I address for them a prayer to heaven.
 
 TO THE MOTHER OF MY CHILD
 
-Mother, little mother!... oh, how to your ear
-This harmonious word will appear far sweeter,
-When it escapes from the rosy mouth
+Mother, little mother!... oh, how to your ear  
+This harmonious word will appear far sweeter,  
+When it escapes from the rosy mouth  
 Of your little Fernand, seated upon your knees.
 
-But in this white book you alone dare to read;
-You read in his look, you read in his smile,
+But in this white book you alone dare to read;  
+You read in his look, you read in his smile,  
 O mother, even as God reads in the depth of the heart.
 
-Oh, what poetry, pure and unmixed,
-Must shine for you upon this angel's face,
-Which for other eyes expresses nothing yet!
-And in the confused sounds of his childish voice,
-A stammered language that you alone divine,
+Oh, what poetry, pure and unmixed,  
+Must shine for you upon this angel's face,  
+Which for other eyes expresses nothing yet!  
+And in the confused sounds of his childish voice,  
+A stammered language that you alone divine,  
 What sweet harmony and what celestial accord!
 
-Tell me what very low his breath murmurs,
-When upon your knees you rock his sleep;
-No doubt, when toward him you bend your face,
+Tell me what very low his breath murmurs,  
+When upon your knees you rock his sleep;  
+No doubt, when toward him you bend your face,  
 Your ear gathers a sound that comes from heaven.
 
-Tell me what his eye, mirror of his young soul,
-Reflects of the divine, of the pure, and of the intoxicating;
-Tell me what, in your heart of mother and of wife,
+Tell me what his eye, mirror of his young soul,  
+Reflects of the divine, of the pure, and of the intoxicating;  
+Tell me what, in your heart of mother and of wife,  
 This child's smile pours of voluptuousness.
 
-Oh, tell me all that, I shall know how to understand you,
-Tell me all your happiness, I beg you on my knees,
-For I envy you and, if I were less tender,
+Oh, tell me all that, I shall know how to understand you,  
+Tell me all your happiness, I beg you on my knees,  
+For I envy you and, if I were less tender,  
 And if I loved you less, I would become jealous of it.
 
 Pontivy, October 1840.
@@ -825,37 +825,37 @@ These songs had at Le Mans a true success. A young mechanic workman, Charles Del
 
 Béranger was then the most popular of poets. F. Milliet dedicated to him one of his songs:
 
-... The people suffers, soften its pain,
+... The people suffers, soften its pain,  
 Sing again, O Béranger.
 
-Are you not the muse who consoles?
-Of the pariahs the liberating angel?
-Of the workman are you not the idol?
-Does he not know all your refrains by heart?
-Alas! in vain the poor proletarians
-Would wish to free themselves from a fatal yoke,
-Capital grips them in its talons:
+Are you not the muse who consoles?  
+Of the pariahs the liberating angel?  
+Of the workman are you not the idol?  
+Does he not know all your refrains by heart?  
+Alas! in vain the poor proletarians  
+Would wish to free themselves from a fatal yoke,  
+Capital grips them in its talons:  
 Sing again, O Béranger.
 
-The holy war in Europe is preparing;
-Liberty recruits its soldiers,
-Everywhere the slave has lifted his head,
-And before him the potentates tremble.
-Against the Kings, at the signal of France,
-See, see our brothers rise up in revolt!
-Sound for them the hour of deliverance,
+The holy war in Europe is preparing;  
+Liberty recruits its soldiers,  
+Everywhere the slave has lifted his head,  
+And before him the potentates tremble.  
+Against the Kings, at the signal of France,  
+See, see our brothers rise up in revolt!  
+Sound for them the hour of deliverance,  
 Sing again, O Béranger.
 
 ENVOI
 
-Sweet memory! your indulgent mouth
-Deigned to smile at my modest verses,
-And your voice said to me: young man, sing,
+Sweet memory! your indulgent mouth  
+Deigned to smile at my modest verses,  
+And your voice said to me: young man, sing,  
 Sing in the sun and even in irons;
 
-And I dreamed, but I was in delirium,
-Of becoming one day the light echo,
-Vague and distant, of your great lyre.
+And I dreamed, but I was in delirium,  
+Of becoming one day the light echo,  
+Vague and distant, of your great lyre.  
 Sing again, O Béranger.
 
 April 15, 1849.
@@ -880,40 +880,40 @@ LIVE FREE OR DIE
 
 To the air of *The God of Good Folk*
 
-Republicans, the struggle begins again!
-See already all our white enemies
-Insolently unfurl over France
-Their labarum sown with fleurs-de-lis.
-That standard is the one of the Church;
-Ours, friends, the flag of the future,
-Unfurls in the wind this noble device:
+Republicans, the struggle begins again!  
+See already all our white enemies  
+Insolently unfurl over France  
+Their labarum sown with fleurs-de-lis.  
+That standard is the one of the Church;  
+Ours, friends, the flag of the future,  
+Unfurls in the wind this noble device:  
 Live free or die!
 
-To repress the socialist faith,
-Power makes a useless effort;
-Standing, always, the holy faith resists,
-Braving irons and exile and death.
-Truth ceases to be misunderstood,
-A sacred torch, nothing can tarnish it;
-By its light we read the device:
+To repress the socialist faith,  
+Power makes a useless effort;  
+Standing, always, the holy faith resists,  
+Braving irons and exile and death.  
+Truth ceases to be misunderstood,  
+A sacred torch, nothing can tarnish it;  
+By its light we read the device:  
 Live free or die!
 
-You forget, ministers in madness,
-That one day the people reconquered its rights!
-What its arm weighs in the balance,
-You will learn it, O clumsy jugglers;
-For today, no, nothing divides it,
-As a single man one sees it come running
-Beneath the flag that bears for its device:
+You forget, ministers in madness,  
+That one day the people reconquered its rights!  
+What its arm weighs in the balance,  
+You will learn it, O clumsy jugglers;  
+For today, no, nothing divides it,  
+As a single man one sees it come running  
+Beneath the flag that bears for its device:  
 Live free or die!
 
-To revive the Lion's wounds,
-Hurl upon him all your darts at once!
-The proud Lion scorns your stings,
-Hope not to reduce him to bay.
-In your nets, should he fall by surprise,
-With fright he will soon make you grow pale,
-Roaring his ancient device:
+To revive the Lion's wounds,  
+Hurl upon him all your darts at once!  
+The proud Lion scorns your stings,  
+Hope not to reduce him to bay.  
+In your nets, should he fall by surprise,  
+With fright he will soon make you grow pale,  
+Roaring his ancient device:  
 Live free or die!
 
 April 1849.
@@ -926,40 +926,40 @@ COURAGE AND FAITH
 
 A new air by Madame Laure Magnin
 
-On the prison-hulks a proletarian,
-Bent under the weight of misfortunes,
-In thinking of his old mother
-Felt his eyes moistened with tears.
-Suddenly, from his paled lip
-Escapes this cry full of faith:
-Liberty, dream of my life,
+On the prison-hulks a proletarian,  
+Bent under the weight of misfortunes,  
+In thinking of his old mother  
+Felt his eyes moistened with tears.  
+Suddenly, from his paled lip  
+Escapes this cry full of faith:  
+Liberty, dream of my life,  
 It is sweet to suffer for you.
 
-When I heard the fusillade,
-O Liberty, filled with hope,
-I climbed up onto the barricade,
-The better to catch sight of you.
-Wounded, not a friendly hand,
-Alas, was stretched out toward me.
-Liberty, dream of my life,
+When I heard the fusillade,  
+O Liberty, filled with hope,  
+I climbed up onto the barricade,  
+The better to catch sight of you.  
+Wounded, not a friendly hand,  
+Alas, was stretched out toward me.  
+Liberty, dream of my life,  
 It is sweet to suffer for you.
 
-They garrote me, they imprison me,
-They exile me without judgment.
-Later, hope shines forth,
-France names a president.
-He had promised the amnesty,
-Alas, he lied like a king.
-Liberty, dream of my life,
+They garrote me, they imprison me,  
+They exile me without judgment.  
+Later, hope shines forth,  
+France names a president.  
+He had promised the amnesty,  
+Alas, he lied like a king.  
+Liberty, dream of my life,  
 It is sweet to suffer for you.
 
-An ardent fever wears me away,
-Soon I shall suffer no more.
-Now the sea breeze
-Rises, the angelus rings,
-It is the knell of my agony:
-O Death! I see you without fright.
-Liberty, dream of my life,
+An ardent fever wears me away,  
+Soon I shall suffer no more.  
+Now the sea breeze  
+Rises, the angelus rings,  
+It is the knell of my agony:  
+O Death! I see you without fright.  
+Liberty, dream of my life,  
 It is sweet to die for you.
 
 The same sentiment is expressed in another song that has for its refrain:
@@ -973,104 +973,104 @@ THE MINER
 
 An unpublished lament
 
-A child conceived in the delirium
-Of a mutual and holy love,
-For him the martyrdom begins
-Before he has received the light of day.
-And, from the womb of his mother,
-Already marked with a fatal seal,
-He finds at the end of his career
+A child conceived in the delirium  
+Of a mutual and holy love,  
+For him the martyrdom begins  
+Before he has received the light of day.  
+And, from the womb of his mother,  
+Already marked with a fatal seal,  
+He finds at the end of his career  
 The cold morgue or the hospital.
 
-Work, work, work!
-Far from the sun that shines so fair,
-Work, work, work!
+Work, work, work!  
+Far from the sun that shines so fair,  
+Work, work, work!  
 In the mine, a somber tomb.
 
-Alas! on the day of his birth
-His mother dared not bless him;
-She was seen to weep in silence:
-She was thinking of the future.
-At his first cry in this world,
-He had, to appease his hunger,
-Nothing but a barren breast
-To which his mouth clings in vain.
+Alas! on the day of his birth  
+His mother dared not bless him;  
+She was seen to weep in silence:  
+She was thinking of the future.  
+At his first cry in this world,  
+He had, to appease his hunger,  
+Nothing but a barren breast  
+To which his mouth clings in vain.  
 Work, etc...
 
-The father, on returning from work,
-Takes the child in his sinewy arms,
-And says to his wife: Courage!
+The father, on returning from work,  
+Takes the child in his sinewy arms,  
+And says to his wife: Courage!  
 I shall work for two.
 
-The poor mother, torn
-By illness and by sorrows,
-Answered with a smile
-Even sadder than her tears.
+The poor mother, torn  
+By illness and by sorrows,  
+Answered with a smile  
+Even sadder than her tears.  
 Work, etc...
 
-O power of nature!
-The child grows in this sad place,
-Like an uncultivated plant
-That grows by the grace of God.
-His feeble hand can scarcely lift
-The pick and the iron crowbar.
-Let the father take him along with him:
-They plunge into their hell.
+O power of nature!  
+The child grows in this sad place,  
+Like an uncultivated plant  
+That grows by the grace of God.  
+His feeble hand can scarcely lift  
+The pick and the iron crowbar.  
+Let the father take him along with him:  
+They plunge into their hell.  
 Work, etc...
 
-In the entrails of a mine,
-A dwelling like the grave,
-There labors the man-machine,
-Lacking pure air and sun.
-Buried in his retreat,
-He digs from morning to evening
-And, from time to time, there is thrown
-To his hunger a little black bread.
+In the entrails of a mine,  
+A dwelling like the grave,  
+There labors the man-machine,  
+Lacking pure air and sun.  
+Buried in his retreat,  
+He digs from morning to evening  
+And, from time to time, there is thrown  
+To his hunger a little black bread.  
 Work, etc...
 
-He grows up, a new sacrifice!
-He hears the call of the drum;
-The State takes him for the service.
-Come out from these places, frightful dwelling,
-Where your puny body grows deformed,
-Come, conscript, straighten yourself up!
-You are going to put on the uniform
-And become a soldier of the King.
+He grows up, a new sacrifice!  
+He hears the call of the drum;  
+The State takes him for the service.  
+Come out from these places, frightful dwelling,  
+Where your puny body grows deformed,  
+Come, conscript, straighten yourself up!  
+You are going to put on the uniform  
+And become a soldier of the King.  
 Work, etc...
 
-Embrace your father and your mother,
-Then under the colors take your rank;
-Go then, child of the proletarian,
+Embrace your father and your mother,  
+Then under the colors take your rank;  
+Go then, child of the proletarian,  
 You have no gold, give your blood!
 
-For, you see well, gold alone exempts one
-From having courage and heart.
-He who possesses an income
-Has no need of other worth.
+For, you see well, gold alone exempts one  
+From having courage and heart.  
+He who possesses an income  
+Has no need of other worth.  
 Work, etc...
 
-Having paid the debt of the rich man,
-You come back, weary of waging war;
-But death, hideous and mute,
-Has seated itself at the poor hearth.
-Your mother is no more, and your father
-Lies upon straw in a dunghill;
-Soon he dies. That he may be buried,
-You give your last sheet.
+Having paid the debt of the rich man,  
+You come back, weary of waging war;  
+But death, hideous and mute,  
+Has seated itself at the poor hearth.  
+Your mother is no more, and your father  
+Lies upon straw in a dunghill;  
+Soon he dies. That he may be buried,  
+You give your last sheet.  
 Work, etc...
 
-Sweet miracle of youth!
-Love has made your heart beat,
-And, even in the bosom of distress,
-It makes you dream of happiness.
-Hasten, take a companion,
-Be happy before dying,
-For the miner's sickness gains on you,
+Sweet miracle of youth!  
+Love has made your heart beat,  
+And, even in the bosom of distress,  
+It makes you dream of happiness.  
+Hasten, take a companion,  
+Be happy before dying,  
+For the miner's sickness gains on you,  
 It does not make one suffer for long.
 
-Work, work, work!
-Far from the sun that shines so fair,
-Work, work, work!
+Work, work, work!  
+Far from the sun that shines so fair,  
+Work, work, work!  
 In the mine, a somber tomb.
 
 March 1851.
@@ -1081,63 +1081,63 @@ Félix Milliet makes himself the echo of the workers' demands:
 
 HUNGER
 
-Bread, bread!
-That is the refrain
-That hunger sings.
+Bread, bread!  
+That is the refrain  
+That hunger sings.  
 Long live bread!
 
-Kings of our republic,
-Concern yourselves a little less
-With grand politics,
-A little more with our needs.
+Kings of our republic,  
+Concern yourselves a little less  
+With grand politics,  
+A little more with our needs.  
 Bread, bread, etc...
 
-Chiefs of sects and of schools,
-This failing is common to you:
-To have nothing but words
+Chiefs of sects and of schools,  
+This failing is common to you:  
+To have nothing but words  
 For the empty stomachs.
 
-Barren jealousy
-Does not excite our desires;
-Keep, O powerful ones of the world,
+Barren jealousy  
+Does not excite our desires;  
+Keep, O powerful ones of the world,  
 Your luxury and your pleasures.
 
-And yet, when the fête
-Intoxicates you with its noises,
-On the wing of the tempest
+And yet, when the fête  
+Intoxicates you with its noises,  
+On the wing of the tempest  
 Hunger enters our hovels.
 
-When your daughters and your wives
-Bloom at the ball,
-Ours, the poor souls,
+When your daughters and your wives  
+Bloom at the ball,  
+Ours, the poor souls,  
 Tremble with a fatal shiver.
 
-O you who dance, light of foot,
-To the sounds of intoxicating chords,
-Do you know what to their mothers
-Our little children say:
+O you who dance, light of foot,  
+To the sounds of intoxicating chords,  
+Do you know what to their mothers  
+Our little children say:  
 Bread, bread, etc...
 
-Near the palaces, misery
-Has planted its standard;
-Rich ones, of the goods of the earth,
+Near the palaces, misery  
+Has planted its standard;  
+Rich ones, of the goods of the earth,  
 Each one must have his share.
 
-Modern Sardanapali,
-What will you say, when at last
-Our pale faces rise up,
+Modern Sardanapali,  
+What will you say, when at last  
+Our pale faces rise up,  
 In the very midst of the feast. (1)
 
 [note: (1) These verses announce the drama of Marsolleau: "But someone troubled the feast..."]
 
-It will be too late, my princes,
-To make fine speeches;
-When their bellies are too thin,
+It will be too late, my princes,  
+To make fine speeches;  
+When their bellies are too thin,  
 Men become deaf.
 
-Bread, bread!
-That is the refrain
-That hunger sings.
+Bread, bread!  
+That is the refrain  
+That hunger sings.  
 Long live bread!
 
 Yet the young poet remains full of hope and predicts a better future:
@@ -1146,54 +1146,54 @@ LET US SING
 
 Air: *In the autumn of life*
 
-For the artisan, young girl,
-See how the sky is fair!
-Come, leave your needle
+For the artisan, young girl,  
+See how the sky is fair!  
+Come, leave your needle  
 And put on your little hat;
 
-Close your half-open window,
-Come onto the green lawn
-Where the ball whirls;
-Of the noisy orchestra do you hear the signal?
-It is the dance
-That begins
-Its joyous festoons;
-The better to follow the cadence,
-Let us sing, let us sing,
+Close your half-open window,  
+Come onto the green lawn  
+Where the ball whirls;  
+Of the noisy orchestra do you hear the signal?  
+It is the dance  
+That begins  
+Its joyous festoons;  
+The better to follow the cadence,  
+Let us sing, let us sing,  
 My charming one, let us sing.
 
-What are you doing there in the street,
-Young woman with the painted complexion,
-Showing your bare shoulder
-To this belated passer-by?
-Ah! it is hunger that presses you,
-And you put all the treasures
-Of youth up for auction;
+What are you doing there in the street,  
+Young woman with the painted complexion,  
+Showing your bare shoulder  
+To this belated passer-by?  
+Ah! it is hunger that presses you,  
+And you put all the treasures  
+Of youth up for auction;  
 Prostitution rivets you to its iron collar!
 
-Foolish virgin,
-God consoles,
-He has his pardons.
-Suffering is a halo,
-Let us sing, let us sing,
+Foolish virgin,  
+God consoles,  
+He has his pardons.  
+Suffering is a halo,  
+Let us sing, let us sing,  
 Poor woman, let us sing. (1)
 
 [note: (1) Doctor Barbier criticized, with reason, this refrain, which appears to celebrate carelessness. Yet the great musicians and the great artists have also sung their sorrow.]
 
-The democratic party
-Mourns valiant soldiers;
-Heroes whom an iniquitous destiny
-Confounded with convicts;
-But they suffer without murmurs,
-And God places upon their wounds
+The democratic party  
+Mourns valiant soldiers;  
+Heroes whom an iniquitous destiny  
+Confounded with convicts;  
+But they suffer without murmurs,  
+And God places upon their wounds  
 Hope, a sovereign balm;
 
-Friends, let us sing like them this consoling refrain:
-Proletarian,
-The misery
-That we combat
-Will disappear from the earth;
-Let us sing, let us sing,
+Friends, let us sing like them this consoling refrain:  
+Proletarian,  
+The misery  
+That we combat  
+Will disappear from the earth;  
+Let us sing, let us sing,  
 Proletarians, let us sing.
 
 September 1849.
@@ -1204,32 +1204,32 @@ TO OUR CHILDREN
 
 A new air by Madame Laure Magnin
 
-The old world falls into decrepitude,
-It is the old man at the gates of the tomb,
-Who, of the mantle of our servitude,
-Would still like to keep a shred;
-His hand clenches, and his withered mouth
-Casts at the future a jealous defiance;
-We who hasten his hour of agony,
+The old world falls into decrepitude,  
+It is the old man at the gates of the tomb,  
+Who, of the mantle of our servitude,  
+Would still like to keep a shred;  
+His hand clenches, and his withered mouth  
+Casts at the future a jealous defiance;  
+We who hasten his hour of agony,  
 Cherished children, we labor for you.
 
-We were brandishing the socialist scythe
-That must soon mow down the old abuses;
-Privileged ones whom progress saddens,
-Resign yourselves, for the times have come.
-To the troubled eyes of your so-called wise men
-We are all dreamers and madmen;
-Faith makes us scorn their outrages.
+We were brandishing the socialist scythe  
+That must soon mow down the old abuses;  
+Privileged ones whom progress saddens,  
+Resign yourselves, for the times have come.  
+To the troubled eyes of your so-called wise men  
+We are all dreamers and madmen;  
+Faith makes us scorn their outrages.  
 Cherished children, we labor for you.
 
-You will found the era of the new world!
-Courage, children! your young battalions
-Will harvest that fecund crop
+You will found the era of the new world!  
+Courage, children! your young battalions  
+Will harvest that fecund crop  
 Whose furrows our labors dug;
 
-But, without reaching the promised land,
-We, your elders, we shall all succumb;
-We fulfill the role of Moses,
+But, without reaching the promised land,  
+We, your elders, we shall all succumb;  
+We fulfill the role of Moses,  
 Cherished children, we labor for you.
 
 November 1849.
@@ -1242,45 +1242,45 @@ LET US MARCH AS BROTHERS
 
 A new air by P. Garraud
 
-Too long stirring up the hatreds,
-Dividing the better to enslave,
-Masters have riveted our chains;
-Union is going to set us free.
-In the countryside, in the towns,
-Beneath the thatch, in the palaces,
-The tocsin of civil wars
+Too long stirring up the hatreds,  
+Dividing the better to enslave,  
+Masters have riveted our chains;  
+Union is going to set us free.  
+In the countryside, in the towns,  
+Beneath the thatch, in the palaces,  
+The tocsin of civil wars  
 Will have no more echoes henceforth.
 
-Bourgeois, soldiers, and proletarians
-Have at last clasped each other's hand;
-Let us march as brothers
+Bourgeois, soldiers, and proletarians  
+Have at last clasped each other's hand;  
+Let us march as brothers  
 Beneath the republican standard.
 
-We are made to live together,
-Harmony is the normal state;
-Come, let a single bond gather together
-Labor, talent, and capital.
-That to the henceforth common work
-Each one bring with ardor
-The one his arms, the other his fortune,
+We are made to live together,  
+Harmony is the normal state;  
+Come, let a single bond gather together  
+Labor, talent, and capital.  
+That to the henceforth common work  
+Each one bring with ardor  
+The one his arms, the other his fortune,  
 The other his genius and his heart.
 
-Our stepmother society
-Does not give bread to all;
-One must still struggle, combat
-Against misery and hunger.
-But from hearts hatred is effaced
-Like the shadow at the rising of day;
-At the banquet each one will have a place
+Our stepmother society  
+Does not give bread to all;  
+One must still struggle, combat  
+Against misery and hunger.  
+But from hearts hatred is effaced  
+Like the shadow at the rising of day;  
+At the banquet each one will have a place  
 Under the new law of love.
 
-Homicidal and cruel war
-Will exercise its furies no more,
-And of universal peace
-Our sons will savor the sweetnesses.
-At the hearth they will hang up the sword
-Whose rust will extinguish the gleam;
-And the child who plays and who dreams
+Homicidal and cruel war  
+Will exercise its furies no more,  
+And of universal peace  
+Our sons will savor the sweetnesses.  
+At the hearth they will hang up the sword  
+Whose rust will extinguish the gleam;  
+And the child who plays and who dreams  
 Will say: Mother, what is this iron for?
 
 ##### 4
@@ -1305,43 +1305,43 @@ The next morning, the band of the national guard came beneath our windows to giv
 
 A friend of Madame Milliet's, Madame Clémentine Giédroyck, wrote to her:
 
-Louise, without trembling he staked his life,
-He whom you cherish and whom we admire!
-Ah, let us ask, for you, for us, for the Fatherland,
+Louise, without trembling he staked his life,  
+He whom you cherish and whom we admire!  
+Ah, let us ask, for you, for us, for the Fatherland,  
 That he spare the hope that we possess in him.
 
-And I was far from you...
-But I learned that at the depot, sublime with courage,
-Your hand with love had pressed the hand
-Of him who, braving a perfidious rage,
+And I was far from you...  
+But I learned that at the depot, sublime with courage,  
+Your hand with love had pressed the hand  
+Of him who, braving a perfidious rage,  
 Could have left, alas, your heart without a morrow.
 
-Enough, enough of blood! This perfidious barbarian
-In spite of us too long has reigned over us.
-France, of your children show yourself more sparing,
+Enough, enough of blood! This perfidious barbarian  
+In spite of us too long has reigned over us.  
+France, of your children show yourself more sparing,  
 Permit combat only for liberty!
 
-And you, the charming sister, you whom on a day of fête
-Heaven, smiling, took pleasure in modeling,
-If sometimes sorrows come to bow your head,
+And you, the charming sister, you whom on a day of fête  
+Heaven, smiling, took pleasure in modeling,  
+If sometimes sorrows come to bow your head,  
 Have you not your poet and our hearts to love you?
 
 July 1851.
 
 Félix Milliet replied:
 
-... You whose charming hand
-Poured the oil and the wine
-Upon my Muse lying
-By the wayside of the road;
-You whose voice is full
-Of charm and of gentleness,
-Good Samaritan,
+... You whose charming hand  
+Poured the oil and the wine  
+Upon my Muse lying  
+By the wayside of the road;  
+You whose voice is full  
+Of charm and of gentleness,  
+Good Samaritan,  
 Thank you from the depth of my heart.
 
-Let it flood our soul,
-Our senses, and our heart,
-It is always from a woman
+Let it flood our soul,  
+Our senses, and our heart,  
+It is always from a woman  
 That happiness comes to us.
 
 #### APPENDIX TO CHAPTER III
@@ -1350,23 +1350,23 @@ For those whom the history of the republican socialist party in 1848 interests, 
 
 THE ELECTIONS OF 1848
 
-Let us thoroughly unmask the Jesuit,
-For he slips in everywhere,
-This rogue with the accursed face
-Is still standing among us;
-To purge of him forever
-French territory,
-Citizens, citizens,
-Let us name Republicans,
-Citizens, citizens,
+Let us thoroughly unmask the Jesuit,  
+For he slips in everywhere,  
+This rogue with the accursed face  
+Is still standing among us;  
+To purge of him forever  
+French territory,  
+Citizens, citizens,  
+Let us name Republicans,  
+Citizens, citizens,  
 But true Republicans.
 
-The Jesuit transforms himself
-Like a true chameleon,
-He dons the uniform
-When that seems good to him,
-But, soldier or general,
-That he may do no harm
+The Jesuit transforms himself  
+Like a true chameleon,  
+He dons the uniform  
+When that seems good to him,  
+But, soldier or general,  
+That he may do no harm  
 Citizens, etc...
 
 A friend of the joys of the family, F. Milliet had not the least personal ambition. Put forward as a candidate for the deputation, he had chances of being elected, but he very correctly withdrew before the candidacy of the great orator, Ledru-Rollin. (1)
@@ -1377,96 +1377,96 @@ TO THE REPRESENTATIVES OF THE MOUNTAIN
 
 A song dedicated to citizen Ledru-Rollin, and sung at the banquet that was offered to him on April 10, 1849
 
-... The hour has struck, begin the campaign,
-Tear us away from the yoke of the oppressors,
-Ardent tribunes of the holy Mountain,
+... The hour has struck, begin the campaign,  
+Tear us away from the yoke of the oppressors,  
+Ardent tribunes of the holy Mountain,  
 Of all our rights be the defenders.
 
-Of the capital that crushes us
-Break the malevolent power;
-One must at last take for a base
+Of the capital that crushes us  
+Break the malevolent power;  
+One must at last take for a base  
 The right to live by working...
 
-See! the monarchical party
-Has unfurled its standards;
-To the rescue of the Republic
+See! the monarchical party  
+Has unfurled its standards;  
+To the rescue of the Republic  
 Come running, valiant mountaineers...
 
 ENVOI
 
-O you! upon whom calumny
-Long distilled its poison,
-Courage! the enemy league
+O you! upon whom calumny  
+Long distilled its poison,  
+Courage! the enemy league  
 Breaks against reason.
 
-Truth, even in the countryside,
-Has made the blindfold of error fall away,
-Ardent tribune of the holy Mountain,
+Truth, even in the countryside,  
+Has made the blindfold of error fall away,  
+Ardent tribune of the holy Mountain,  
 Of all our rights be the defender.
 
 The Prince President had promised to bring back to France credit and wealth. It is to the air of *Cadet-Roussel* that this song was sung:
 
 MONSIEUR CREDIT
 
-Monsieur Credit, in his exile,
-Long said: So be it!
-That he might at last be drawn out of his trouble,
-He had it said by a writer.
-Ah! ah! ah! yes truly,
+Monsieur Credit, in his exile,  
+Long said: So be it!  
+That he might at last be drawn out of his trouble,  
+He had it said by a writer.  
+Ah! ah! ah! yes truly,  
 Monsieur Credit is a good fellow.
 
-Monsieur Credit would be content
-To be chosen for President.
-But alas! let it be pardoned him,
-It is while waiting for the crown. (1)
-Ah! ah! ah! yes truly,
+Monsieur Credit would be content  
+To be chosen for President.  
+But alas! let it be pardoned him,  
+It is while waiting for the crown. (1)  
+Ah! ah! ah! yes truly,  
 Monsieur Credit is a good fellow.
 
 [note: (1) Poet, prophet.]
 
-Monsieur Credit has promised us
-That one would be among his friends,
-Provided that one goes to mass,
-And that above all one confesses.
-Ah! ah! ah! yes truly,
+Monsieur Credit has promised us  
+That one would be among his friends,  
+Provided that one goes to mass,  
+And that above all one confesses.  
+Ah! ah! ah! yes truly,  
 Monsieur Credit is a good fellow.
 
-It is said that from these divine places
-The nobles will be cherubim,
-The Jesuits will be archangels,
-And all the Whites little angels.
-Ah! ah! ah! yes truly,
+It is said that from these divine places  
+The nobles will be cherubim,  
+The Jesuits will be archangels,  
+And all the Whites little angels.  
+Ah! ah! ah! yes truly,  
 Monsieur Credit is a good fellow.
 
 There are sixteen couplets, I cannot cite them all.
 
 ARE YOU BUT A DREAM?
 
-Ignorance, scourge of the world,
-To your yoke they wish to bend us;
-To the darts of the fecund press
-The back opposes a shield.
-The right to think and to write
-Is halted in its soaring;
-Soon one will be able to read no more:
+Ignorance, scourge of the world,  
+To your yoke they wish to bend us;  
+To the darts of the fecund press  
+The back opposes a shield.  
+The right to think and to write  
+Is halted in its soaring;  
+Soon one will be able to read no more:  
 Are you but a dream, O liberty!
 
-Of every sincere republican
-Making a vile conspirator,
-Every journal of the ministry
-Transforms itself into an accuser.
-Already the prosecutions begin...
-Then, the University is placed
-Under the extinguisher of the good Jesuits,
+Of every sincere republican  
+Making a vile conspirator,  
+Every journal of the ministry  
+Transforms itself into an accuser.  
+Already the prosecutions begin...  
+Then, the University is placed  
+Under the extinguisher of the good Jesuits,  
 Are you but a dream, O liberty!
 
-Upon the worker, upon the proletarian,
-The packsaddle is put back on his back;
-Far from relieving the misery,
-New taxes are forged.
-And the people, which serves as an anvil,
-Seeing its hope aborted,
-Says again, alas! full of bitterness:
+Upon the worker, upon the proletarian,  
+The packsaddle is put back on his back;  
+Far from relieving the misery,  
+New taxes are forged.  
+And the people, which serves as an anvil,  
+Seeing its hope aborted,  
+Says again, alas! full of bitterness:  
 Are you but a dream, O liberty!
 
 Let me be permitted to add still a very beautiful song that was often attributed to my father. This vivid and enthusiastic account of the "three glorious" days and of the fall of Louis-Philippe had a resounding success that still lasted under the Second Empire. At Geneva, while still a child, I more than once cried out at the top of my lungs my part in the chorus of the young proscribed, hurling at full throat those energetic words which a rousing music sets off so well. Thanks to the deep conviction of the singers, the effect was of a power that the warlike choruses of our most famous operas assuredly do not approach. The Geneva police, so good-natured, was somewhat frightened by it.
@@ -1475,101 +1475,101 @@ THE GAMIN OF PARIS
 
 To the air of *Charlotte the Republican*
 
-I am the gamin of Paris,
-Child of the holy rabble;
-Braving iron and grapeshot,
+I am the gamin of Paris,  
+Child of the holy rabble;  
+Braving iron and grapeshot,  
 At the tyrants I laugh.
 
-When of February
-Shone the magic day,
-On the public square
-I was seen the first;
-I had in my hand
-Neither saber nor carbine,
-And I offered my breast
+When of February  
+Shone the magic day,  
+On the public square  
+I was seen the first;  
+I had in my hand  
+Neither saber nor carbine,  
+And I offered my breast  
 To the wavering soldier.
 
 I am, etc...
 
-Crying: Do not fire!
-Before you are brothers,
-Lay down your angers
+Crying: Do not fire!  
+Before you are brothers,  
+Lay down your angers  
 And come into their arms;
 
-Let us wed on this day
-The uniform and the smock,
-Let jealous hatred
+Let us wed on this day  
+The uniform and the smock,  
+Let jealous hatred  
 Give place to love!
 
 I am, etc...
 
-My voice was heard,
-The arms were lowered;
-No blood, nor tears,
-At least for this once.
-But the municipal guards,
-At my cries of "Reform!"
-Bearing down in an enormous mass
+My voice was heard,  
+The arms were lowered;  
+No blood, nor tears,  
+At least for this once.  
+But the municipal guards,  
+At my cries of "Reform!"  
+Bearing down in an enormous mass  
 At the gallop of the horses.
 
 I am, etc...
 
-These cowards, without peril,
-Gave us battle!
-Ah, for the reprisal!
-Let us arm ourselves with the musket.
-And let, on every side,
-The great barricades
-Against their cavalcades
+These cowards, without peril,  
+Gave us battle!  
+Ah, for the reprisal!  
+Let us arm ourselves with the musket.  
+And let, on every side,  
+The great barricades  
+Against their cavalcades  
 Serve us as ramparts!
 
 I am, etc...
 
-Then the giant tree
-Succumbs beneath the axe,
-This paving-stone that is torn up
-Rises triumphant.
-But on the boulevard
-The fusillade bursts out;
-We come running in haste,
+Then the giant tree  
+Succumbs beneath the axe,  
+This paving-stone that is torn up  
+Rises triumphant.  
+But on the boulevard  
+The fusillade bursts out;  
+We come running in haste,  
 Alas, it was too late!
 
 I am, etc...
 
-On the steps of the palace
-Where Guizot takes his ease,
-Corpses in a mass
-Lie heaped up...
-Let us parade by torchlight
-This horrible hecatomb;
-Let all this blood fall back
+On the steps of the palace  
+Where Guizot takes his ease,  
+Corpses in a mass  
+Lie heaped up...  
+Let us parade by torchlight  
+This horrible hecatomb;  
+Let all this blood fall back  
 Upon the cowardly executioners!
 
 I am, etc...
 
-At all the crossroads
-Where the procession advances,
-The echo repeats: Vengeance!
-From the city to the suburbs.
-Of the people and of the bourgeois
-The formidable army,
-Formed in the blink of an eye,
+At all the crossroads  
+Where the procession advances,  
+The echo repeats: Vengeance!  
+From the city to the suburbs.  
+Of the people and of the bourgeois  
+The formidable army,  
+Formed in the blink of an eye,  
 Marches on the palace of the kings.
 
 I am, etc...
 
-In vain the old fox
-Who governs France
-Proclaims the regency,
-One answers: It is too late!
-Down with the lullers
-Of the monarchical party,
-Long live the Republic!
+In vain the old fox  
+Who governs France  
+Proclaims the regency,  
+One answers: It is too late!  
+Down with the lullers  
+Of the monarchical party,  
+Long live the Republic!  
 Was the cry of the victors.
 
-I am the gamin of Paris,
-Child of the holy rabble;
-Braving iron and grapeshot,
+I am the gamin of Paris,  
+Child of the holy rabble;  
+Braving iron and grapeshot,  
 At the tyrants I laugh.
 
 #### IV

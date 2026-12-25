@@ -657,11 +657,11 @@ Who is he who by force leads me to thee… alas! alas! alas!… closely chained?
 
 How is it possible that I am no longer mine? O God! O God! O God!… Who has torn me from myself?… Who can do more in me than I myself? O God! O God! O God!…
 
-*Come puo esser, ch'io non sia plu mio?*
-*O Dio, o Dio, o Dio!*
-*Chi m' ha tolto a me stesso,*
-*Ch' à me fusse piu presso*
-*O più di me potessi, che poss' io?*
+*Come puo esser, ch'io non sia plu mio?*  
+*O Dio, o Dio, o Dio!*  
+*Chi m' ha tolto a me stesso,*  
+*Ch' à me fusse piu presso*  
+*O più di me potessi, che poss' io?*  
 *O Dio, o Dio, o Dio!*…
 
 From Bologna, on the back of a letter of December 1507, this youthful sonnet, whose sensual preciosity evokes a vision of Botticelli:
@@ -676,9 +676,9 @@ Then come groans of grief:
 
 Ah! infinite suffering, that tears my heart, when it thinks that she whom I love so much loves me not! How am I to live?…
 
-… *Ahi, che doglia 'nfinita*
-*Sente 'l mio cor, quando li torna a mente,*
-*Che quella ch'io tant' amo amor non sente!*
+… *Ahi, che doglia 'nfinita*  
+*Sente 'l mio cor, quando li torna a mente,*  
+*Che quella ch'io tant' amo amor non sente!*  
 *Come restero 'n vita?*…
 
 These lines also, written near studies for the Madonna of the Medici chapel:
@@ -1003,9 +1003,9 @@ Michelangelo replied:
 
 Sleep is dear to me. Dearer still to me is to be of stone, while the wrong and the shame last. Not to see, not to hear is great good fortune for me: therefore, do not wake me, ah! speak low!
 
-*Caro m'è 'l sonno et piu l'esser di sasso,*
-*Mentre che 'l danno et la vergogna dura.*
-*Non veder, non sentir m'è gran ventura;*
+*Caro m'è 'l sonno et piu l'esser di sasso,*  
+*Mentre che 'l danno et la vergogna dura.*  
+*Non veder, non sentir m'è gran ventura;*  
 *Pero non mi destar, deh! parla basso.*
 
 There is sleep then in heaven, he cried in another poem, since one alone appropriates what was the good of so many men!

@@ -31,25 +31,25 @@ Gabriel Trarieux
 
 ### CHARACTERS
 
-JOSEPH OF ARIMATHEA, a Pharisee, friend of Jesus.
-NICODEMUS, a Pharisee, friend of Jesus.
-CEPHAS, a young Pharisee. (The rich young man.)
-HANAN, a Sadducee, father-in-law of Caiaphas.
-CAIAPHAS, high priest, head of the Sanhedrin.
-PONTIUS PILATE, procurator of Judea.
-PETER, disciple of Jesus, apostle.
-JOHN, disciple of Jesus, apostle.
-JUDAS OF KERIOTH, disciple of Jesus, apostle.
-MARY OF MAGDALA.
-THE MOTHER OF THE ZEBEDEES.
-MARY, mother of James.
-JOANNA, wife of Chuza.
-PHARISEES AND SADDUCEES, members of the Sanhedrin.
-DISCIPLES OF JESUS.
-THE PILGRIMS OF EMMAUS.
-ROMAN SOLDIERS.
-A SERVANT OF PONTIUS PILATE.
-AN ESSENE.
+JOSEPH OF ARIMATHEA, a Pharisee, friend of Jesus.  
+NICODEMUS, a Pharisee, friend of Jesus.  
+CEPHAS, a young Pharisee. (The rich young man.)  
+HANAN, a Sadducee, father-in-law of Caiaphas.  
+CAIAPHAS, high priest, head of the Sanhedrin.  
+PONTIUS PILATE, procurator of Judea.  
+PETER, disciple of Jesus, apostle.  
+JOHN, disciple of Jesus, apostle.  
+JUDAS OF KERIOTH, disciple of Jesus, apostle.  
+MARY OF MAGDALA.  
+THE MOTHER OF THE ZEBEDEES.  
+MARY, mother of James.  
+JOANNA, wife of Chuza.  
+PHARISEES AND SADDUCEES, members of the Sanhedrin.  
+DISCIPLES OF JESUS.  
+THE PILGRIMS OF EMMAUS.  
+ROMAN SOLDIERS.  
+A SERVANT OF PONTIUS PILATE.  
+AN ESSENE.  
 A SLAVE.
 
 *The drama takes place in Jerusalem, on the 14th, 15th, and 16th of Nisan, eighteen centuries ago.*

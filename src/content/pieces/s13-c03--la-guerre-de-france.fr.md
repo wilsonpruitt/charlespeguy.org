@@ -2155,9 +2155,9 @@ Certes l'éducation de la démocratie ne se fera pas en un jour ; elle se fera p
 
 Au lendemain de nos désastres, l'honnête Laprade, enfiévré par un patriotisme très respectable, embouchait la trompette héroïque et se mit à exhaler en beaux vers ses fureurs de mouton enragé. Peut-être forçait-il un peu la note, lorsqu'il se laissait aller à des sentiments d'une férocité abominable, comme dans les vers suivants :
 
-..... Redevenons barbares,
-Égoïstes, jaloux... abjurons la pitié.
-Fermons aux opprimés, fermons nos cœurs avares,
+..... Redevenons barbares,  
+Égoïstes, jaloux... abjurons la pitié.  
+Fermons aux opprimés, fermons nos cœurs avares,  
 De tous les malheureux méprisons l'amitié.
 
 ...................................................
@@ -2179,31 +2179,31 @@ Le temps avait, il est vrai, déjà fait son œuvre, lorsque j'écrivis en répo
 
 ### A LA TERRE DE FRANCE
 
-O France toujours jeune, ô terre hospitalière,
-Les peuples à l'envi célèbrent ta beauté;
-Tous les nobles esprits qui cherchent la clarté,
+O France toujours jeune, ô terre hospitalière,  
+Les peuples à l'envi célèbrent ta beauté;  
+Tous les nobles esprits qui cherchent la clarté,  
 Tournent les yeux vers toi, radieuse lumière.
 
-[p. 171] Démontrant l'unité de tout le genre humain
-Accourez, accourez, foules cosmopolites;
-Oubliez les leçons des maîtres hypocrites,
+[p. 171] Démontrant l'unité de tout le genre humain  
+Accourez, accourez, foules cosmopolites;  
+Oubliez les leçons des maîtres hypocrites,  
 Qui du glaive sauvage ont armé votre main !
 
-Terre de la pitié, douce terre de France,
-Nous t'aimons, nous ferons respecter ton honneur,
-Mais les rêves de sang nous remplissent d'horreur,
+Terre de la pitié, douce terre de France,  
+Nous t'aimons, nous ferons respecter ton honneur,  
+Mais les rêves de sang nous remplissent d'horreur,  
 Et nous ne hurlons plus de vains cris de vengeance.
 
 ...................................................
 
-Même dans son courroux la France reste humaine,
-Elle ignore l'envie et son amer poison;
-L'amour est dans son cœur comme dans sa raison,
+Même dans son courroux la France reste humaine,  
+Elle ignore l'envie et son amer poison;  
+L'amour est dans son cœur comme dans sa raison,  
 Rivale généreuse, elle ignore la haine.
 
 ...................................................
 
-Peuple libre, bientôt triomphant et robuste,
-Domptant les vieux instincts brutaux et scélérats,
-Tes ennemis vaincus, tu leur pardonneras,
+Peuple libre, bientôt triomphant et robuste,  
+Domptant les vieux instincts brutaux et scélérats,  
+Tes ennemis vaincus, tu leur pardonneras,  
 Celui qui sait sa force a souci d'être juste.

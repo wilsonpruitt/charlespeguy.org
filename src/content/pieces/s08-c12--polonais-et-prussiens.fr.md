@@ -896,9 +896,9 @@ du reste les tendances des hakatistes lui sont anti-
 Si auparavant les rapports entre Polonais et Allemands étaient déjà tendus, la création de l'Ostmarkenverein les rend presque impossibles. Désormais c'est la
 (1) Voyez le compte rendu de ce procès dans Ostmark, II, 9, pages 67-69.
 
-(2) Voyez entre autres le Czas (de Cracovie), 1897, numéro sg.
-(G) Voyez par exemple Gazeta Gdanska, 1897, numéro 99.
-(4) Voyez les extraits de la Gazeta Grudzionska cités par Wagner:
+(2) Voyez entre autres le Czas (de Cracovie), 1897, numéro sg.  
+(G) Voyez par exemple Gazeta Gdanska, 1897, numéro 99.  
+(4) Voyez les extraits de la Gazeta Grudzionska cités par Wagner:  
 Der Polenring, pages 65 et 66. Voyez aussi Ostmark, Il, 10, page
 
 de la résistance du peuple' polonais

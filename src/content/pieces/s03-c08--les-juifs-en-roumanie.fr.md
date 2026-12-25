@@ -97,13 +97,13 @@ Le Burne-jones Hals, Franz Rubens:
 van Eyck, Hubert
 und Jan Murillo Walleau
 
-Du même auteur, en vente à la librairie des cahiers
-Le Miroir des Légendes, 1892. — Lemerre, chez
-P.-V. Stock, un volume 3 francs 50
-L'Antisémitisme, son histoire et ses causes, 1894.
+Du même auteur, en vente à la librairie des cahiers  
+Le Miroir des Légendes, 1892. — Lemerre, chez  
+P.-V. Stock, un volume 3 francs 50  
+L'Antisémitisme, son histoire et ses causes, 1894.  
 — Chailley, chez P.-V. Stock, un volume 3 francs 50
 
-Figures contemporaines, 1895. — Perrin, un volume
+Figures contemporaines, 1895. — Perrin, un volume  
 Les Porteurs de Torches, 1897. — Colin, un volume
 
 La Porte d'Ivoire, 1897. — Colin, un volume

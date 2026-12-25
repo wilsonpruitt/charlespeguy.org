@@ -844,23 +844,23 @@ Agréez... etc.
 
 IDÉALISME
 
-J'ai suivi dans son vol léger la Fantaisie.
-Le Vrai qu'on dit si beau, parfois me semble laid
-Et sale, je voudrais, d'un bon coup de balai,
+J'ai suivi dans son vol léger la Fantaisie.  
+Le Vrai qu'on dit si beau, parfois me semble laid  
+Et sale, je voudrais, d'un bon coup de balai,  
 Purifier ton temple, à chaste Poésie.
 
-[p. 36] L'ornière où je croupis, je ne l'ai pas choisie,
-Et, de la boue immonde étant mal satisfait, À
-Je rêve de beauté, d'amour sans jalousie,
-De travail attrayant et de bonheur parfait.
-Muse, ma barque vogue aux flots d'azur du songe,
-Vois le saphir liquide où ma rame se plonge,
-Là-bas l'ile enchantée aux merveilleux trésors;
-Les harpes de la brise ont de divins accords,
-C'est comme un chant d'hymen qu'au loin l'écho prolonge...
+[p. 36] L'ornière où je croupis, je ne l'ai pas choisie,  
+Et, de la boue immonde étant mal satisfait, À  
+Je rêve de beauté, d'amour sans jalousie,  
+De travail attrayant et de bonheur parfait.  
+Muse, ma barque vogue aux flots d'azur du songe,  
+Vois le saphir liquide où ma rame se plonge,  
+Là-bas l'ile enchantée aux merveilleux trésors;  
+Les harpes de la brise ont de divins accords,  
+C'est comme un chant d'hymen qu'au loin l'écho prolonge...  
 Je t'aime, viens! Merci! Dans mes bras ton beau corps!
 
-Paul M. à sa mère;
+Paul M. à sa mère;  
 Padoue, oct. 68.
 
 Enfin je reçois votre lettre! J'étais triste, énervé. Il pleuvait. Les orages se succédaient sans interruption. Je me

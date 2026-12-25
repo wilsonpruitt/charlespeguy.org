@@ -1284,10 +1284,10 @@ sans tribulations.
 (2) Picchio (Ernest), auteur de la Mort de Baudin et du Mur des
 Fédérés.
 
-[p. 53] Le noir, c'est Magnin, qui fonda plus tard le Petit
-Troyen, et mourut tragiquement, écrasé par un express.
-L'autre. Jourde, l'ancien délégué aux finances de la
-Commune.
+[p. 53] Le noir, c'est Magnin, qui fonda plus tard le Petit  
+Troyen, et mourut tragiquement, écrasé par un express.  
+L'autre. Jourde, l'ancien délégué aux finances de la  
+Commune.  
 Jourde et Magnin s'asseyent ainsi tous les jours l'un
 
 en face de l'autre. Au Croissant. A la place Blanche de

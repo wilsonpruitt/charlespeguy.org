@@ -2084,72 +2084,72 @@ La conduite du camarade Heine est d’autant plus condamnable qu’il a eu le ma
 
 [p. 225] PRUSSE
 
-Haase — *Koenigsberg.*
-Fischer — *Berlin II.*
-Heine — *Berlin III.*
-Singer — *Berlin IV.*
-R. Schmidt — *Berlin V.*
-Ledebour — *Berlin VI.*
-Stadthagen — *Nieder Barnim.*
-Zubeil — *Teltow-Beeskow.*
-Peus — *Westhavelland.*
-Braun (1) — *Francfort-sur-l’Oder.*
-Koersten — *Randow.*
-Herbert — *Stettin-ville.*
-Tutzauer — *Breslau-est.*
-Bernstein — *Breslau-ouest.*
-Sachse — *Waldenbourg.*
-Kuehn — *Reichenbach.*
-Pfannkuch — *Magdebourg.*
-A. Schmidt — *Calbe.*
-Kunert — *Halle.*
-Thiele — *Weissenfels.*
-Mahlke — *Flensbourg.*
-Elm — *Ottensen.*
-Legien — *Kiel.*
-Frohme — *Altona.*
-Lesche — *Lauenbourg.*
-Meister — *Hanovre.*
-Hué — *Bochum.*
+Haase — *Koenigsberg.*  
+Fischer — *Berlin II.*  
+Heine — *Berlin III.*  
+Singer — *Berlin IV.*  
+R. Schmidt — *Berlin V.*  
+Ledebour — *Berlin VI.*  
+Stadthagen — *Nieder Barnim.*  
+Zubeil — *Teltow-Beeskow.*  
+Peus — *Westhavelland.*  
+Braun (1) — *Francfort-sur-l’Oder.*  
+Koersten — *Randow.*  
+Herbert — *Stettin-ville.*  
+Tutzauer — *Breslau-est.*  
+Bernstein — *Breslau-ouest.*  
+Sachse — *Waldenbourg.*  
+Kuehn — *Reichenbach.*  
+Pfannkuch — *Magdebourg.*  
+A. Schmidt — *Calbe.*  
+Kunert — *Halle.*  
+Thiele — *Weissenfels.*  
+Mahlke — *Flensbourg.*  
+Elm — *Ottensen.*  
+Legien — *Kiel.*  
+Frohme — *Altona.*  
+Lesche — *Lauenbourg.*  
+Meister — *Hanovre.*  
+Hué — *Bochum.*  
 Boemelburg — *Dortmund.*
 
 (1) Braun, invalidé, a été remplacé par Bassermann, le leader du parti national-libéral.
 
-[p. 226] Schmidt — *Francfort-sur-le-Mein.*
-Meist — *Lennep.*
-Molkenbuhr — *Elberfeld.*
+[p. 226] Schmidt — *Francfort-sur-le-Mein.*  
+Meist — *Lennep.*  
+Molkenbuhr — *Elberfeld.*  
 Scheidemann — *Solingen.*
 
 BAVIÈRE
 
-Birk — *Munich I.*
-Vollmar — *Munich II.*
-Ehrhart — *Spire.*
+Birk — *Munich I.*  
+Vollmar — *Munich II.*  
+Ehrhart — *Spire.*  
 Suedekum — *Naremberg.*
 
 SAXE
 
-Fischer — *Zittau.*
-Sindermann — *Loebau.*
-Kaden — *Dresde.*
-Gradnauer — *Dresde.*
-Horn — *Dresde-campagne.*
-Nitzschke — *Meissen.*
-Fraessdorf — *Pirna-Sebnitz.*
-Schulze — *Freiberg.*
-Gruenberg — *Doebeln.*
-Lipinski — *Oschatz.*
-Motteler — *Leipzig-ville.*
-Geyer — *Leipzig-campagne.*
-Schoepflin — *Borna-Pegau.*
-Goehre (1) — *Mittweida.*
-Schippel — *Chemnitz.*
-Auer — *Glauchau.*
-Stolle — *Zwickau.*
-Goldstein — *Stollberg.*
-Rosenow (2) — *Zschopau.*
-Grenz — *Annaberg.*
-Hofmann — *Auerbach.*
+Fischer — *Zittau.*  
+Sindermann — *Loebau.*  
+Kaden — *Dresde.*  
+Gradnauer — *Dresde.*  
+Horn — *Dresde-campagne.*  
+Nitzschke — *Meissen.*  
+Fraessdorf — *Pirna-Sebnitz.*  
+Schulze — *Freiberg.*  
+Gruenberg — *Doebeln.*  
+Lipinski — *Oschatz.*  
+Motteler — *Leipzig-ville.*  
+Geyer — *Leipzig-campagne.*  
+Schoepflin — *Borna-Pegau.*  
+Goehre (1) — *Mittweida.*  
+Schippel — *Chemnitz.*  
+Auer — *Glauchau.*  
+Stolle — *Zwickau.*  
+Goldstein — *Stollberg.*  
+Rosenow (2) — *Zschopau.*  
+Grenz — *Annaberg.*  
+Hofmann — *Auerbach.*  
 Gerisch — *Plauen.*
 
 (1) Goehre, ayant démissionné, a été remplacé par un socialiste.
@@ -2157,9 +2157,9 @@ Gerisch — *Plauen.*
 
 [p. 227] WURTEMBERG
 
-Hildenbrand — *Stuttgart.*
-Sperka — *Boeblingen.*
-Schlegel — *Esslingen.*
+Hildenbrand — *Stuttgart.*  
+Sperka — *Boeblingen.*  
+Schlegel — *Esslingen.*  
 Lindemann — *Goeppingen.*
 
 BADE
@@ -2230,10 +2230,10 @@ Metzger — *Hambourg III.*
 
 RECETTES
 
-Abonnements par les bureaux — 538.965,65
-Abonnements par la poste — 55.266,70
-Insertions — 192.853,20
-Excédent de la vente des brochures par les bureaux — 1.909,30
+Abonnements par les bureaux — 538.965,65  
+Abonnements par la poste — 55.266,70  
+Insertions — 192.853,20  
+Excédent de la vente des brochures par les bureaux — 1.909,30  
 Total — 788.994,85
 
 DÉPENSES
@@ -2295,16 +2295,16 @@ En caisse le 31 juillet 1902 — 6.786,35
 
 [p. 231] DÉPENSES
 
-Propagande générale — 67.949,57
-Propagande électorale — 282.058,05
-Secours — 16.252,48
-Procès et prison — 2.124,10
-Reichstag — 33.451,50
-Rétributions et administration — 17.029,65
-Compte de prêts — 103.046,17
-Secours aux journaux — 31.286,58
-Dépenses diverses — 1.013,78
-Total — 554.211,88
-Capitaux placés — 52.718,86
-En caisse le 31 juillet 1903 — 28.102,84
+Propagande générale — 67.949,57  
+Propagande électorale — 282.058,05  
+Secours — 16.252,48  
+Procès et prison — 2.124,10  
+Reichstag — 33.451,50  
+Rétributions et administration — 17.029,65  
+Compte de prêts — 103.046,17  
+Secours aux journaux — 31.286,58  
+Dépenses diverses — 1.013,78  
+Total — 554.211,88  
+Capitaux placés — 52.718,86  
+En caisse le 31 juillet 1903 — 28.102,84  
 635.033,58

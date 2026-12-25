@@ -223,10 +223,10 @@ To a wretched man, gangrened with consumption and with envy, who is going to die
 
 Raskolnikov, the murderer, to the holy prostitute: "You too, you have set yourself above the rule: you have destroyed a life, your own: it comes to the same thing." (4) — And again: "I wished to dare: I killed. And it is myself that I have killed." (1) — Or these traits worthy of prayer: "Christ is with the beasts before being with us." (2) — "If the judge were just, perhaps the criminal would not be guilty." (3)
 
-(1) *The Idiot.*
-(2, 3) *The Idiot.*
-(4) *Crime and Punishment*, IV, 4; V, 4.
-(1) *Crime and Punishment*, IV, 4; V, 4.
+(1) *The Idiot.*  
+(2, 3) *The Idiot.*  
+(4) *Crime and Punishment*, IV, 4; V, 4.  
+(1) *Crime and Punishment*, IV, 4; V, 4.  
 (2, 3) *The Brothers Karamazov*, XI, 6.
 
 §

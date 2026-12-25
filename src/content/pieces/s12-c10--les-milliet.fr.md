@@ -1512,10 +1512,10 @@ Nous avons pris une petite ville nommée Galiana, dont presque tous les habitant
 
 Madame Milliet voyait avec tristesse s'endurcir le cœur d'un honnête garçon. Pour un soldat, se battre devient le but unique de la vie, et cette préoccupation constante amène une sorte de régression vers la sauvagerie primitive. La justice finit par sembler chose secondaire et même négligeable.
 
-« On vient, on pille, on tue, on passe, et, sans effroi,
-On laisse des pays brûlés derrière soi…
-Et les choses qu'on fait dans le sang et les flammes
-Sont illustres, si non, elles seraient infâmes.
+« On vient, on pille, on tue, on passe, et, sans effroi,  
+On laisse des pays brûlés derrière soi…  
+Et les choses qu'on fait dans le sang et les flammes  
+Sont illustres, si non, elles seraient infâmes.  
 Victor Hugo »
 
 1864-1866

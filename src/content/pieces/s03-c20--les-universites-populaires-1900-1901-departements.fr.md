@@ -4395,47 +4395,47 @@ Histoire des origines du Christianisme
 Vie de Jésus.
 Les Apôtres
 
-[p. 130] Saint Paul, avec cartes des voyages de saint Paul.
-L'Antéchrist.
-Les Évangiles et la seconde génération chrétienne.
-L'Église chrétienne.
-Marc-Aurèle et la Fin du Monde antique.
-Index général pour les sept volumes de l'Histoire des
-Origines du Christianisme.
-Format in octavo
-Le Livre de Job, traduit de l'hébreu, avec une étude
-sur le plan, l'âge et le caractère du poème, un volume
-Le Cantique des Cantiques, traduit de l'hébreu, avec
-une étude sur le plan, l'âge et le caractère du poème,
-un volume L'Ecclésiaste, traduit de l'hébreu, avec une étude sur
-l'âge et le caractère du livre, un volume
-Histoire générale des langues sémitiques un volume
-Histoire du peuple d'Israël, cinq volumes
-Études d'histoire religieuse, un volume
-Nouvelles études d'histoire religieuse, un volume
-Averroës et l'averroïsme, essai historique, un volume
-Essais de morale et de critique, un volume
-Mélanges d'histoire et de voyages, un volume
-Questions contemporaines, un volume
-La Réfcrme intellectuelle et morale, un volume
-De l'Origine du langage, un volume
-Dialogues philosophiques, un volume
-Drames philosophiques, édition complète, un volume
-Souvenirs d'enfance et de jeunesse, un volume.
-Feuilles détachées, un volume
+[p. 130] Saint Paul, avec cartes des voyages de saint Paul.  
+L'Antéchrist.  
+Les Évangiles et la seconde génération chrétienne.  
+L'Église chrétienne.  
+Marc-Aurèle et la Fin du Monde antique.  
+Index général pour les sept volumes de l'Histoire des  
+Origines du Christianisme.  
+Format in octavo  
+Le Livre de Job, traduit de l'hébreu, avec une étude  
+sur le plan, l'âge et le caractère du poème, un volume  
+Le Cantique des Cantiques, traduit de l'hébreu, avec  
+une étude sur le plan, l'âge et le caractère du poème,  
+un volume L'Ecclésiaste, traduit de l'hébreu, avec une étude sur  
+l'âge et le caractère du livre, un volume  
+Histoire générale des langues sémitiques un volume  
+Histoire du peuple d'Israël, cinq volumes  
+Études d'histoire religieuse, un volume  
+Nouvelles études d'histoire religieuse, un volume  
+Averroës et l'averroïsme, essai historique, un volume  
+Essais de morale et de critique, un volume  
+Mélanges d'histoire et de voyages, un volume  
+Questions contemporaines, un volume  
+La Réfcrme intellectuelle et morale, un volume  
+De l'Origine du langage, un volume  
+Dialogues philosophiques, un volume  
+Drames philosophiques, édition complète, un volume  
+Souvenirs d'enfance et de jeunesse, un volume.  
+Feuilles détachées, un volume  
 Discours et conférences, un volume
 
-[p. 131] L'Avenir de la science, un volume
-Lettres intimes de Ernest Renan et Henriette Renan,
-un volume
-Lettres du séminaire, un volume
-Études sur la politique religieuse du règne de Philippe le Bel, un volume
-Conférences d'Angleterre, un volume
-Études d'histoire religieuse, un volume
-Vie de Jésus, édition populaire, un volume
-Souvenirs d'enfance et de jeunesse, un volume
-Feuilles détachées, un volume
-Pages choisies, un volume
+[p. 131] L'Avenir de la science, un volume  
+Lettres intimes de Ernest Renan et Henriette Renan,  
+un volume  
+Lettres du séminaire, un volume  
+Études sur la politique religieuse du règne de Philippe le Bel, un volume  
+Conférences d'Angleterre, un volume  
+Études d'histoire religieuse, un volume  
+Vie de Jésus, édition populaire, un volume  
+Souvenirs d'enfance et de jeunesse, un volume  
+Feuilles détachées, un volume  
+Pages choisies, un volume  
 Ma Sœur Henriette, un volume -
 
 Vient de paraître chez Hachette, en vente à la librairie des cahiers:

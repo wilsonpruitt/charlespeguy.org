@@ -762,9 +762,9 @@ The pinnacle of the art, and what pleased most, was when sexual immorality and C
 
 They played at being artists. They played at being poets. Nowhere did the poetic lie spread itself with more insolence than in the heroic drama. They had formed for themselves a burlesque conception of the hero:
 
-*What matters is to have a magnificent soul,*
-*An eagle's eye, a brow as wide and lofty as a portico,*
-*A bearing powerful and grave, moving, radiant,*
+*What matters is to have a magnificent soul,*  
+*An eagle's eye, a brow as wide and lofty as a portico,*  
+*A bearing powerful and grave, moving, radiant,*  
 *A heart full of shivers, and eyes full of dreams*
 
 Such verses were taken seriously. Beneath the trappings of these grand words, these plumes, these theatrical parades with tin swords and cardboard helmets, one always found the incurable frivolity of a Sardou, the intrepid vaudevillist, playing Punch and Judy with history. What in reality could correspond to the heroism of a Cyrano? These people stirred heaven and earth; they brought forth from their tombs the Emperor and his legions, the bands of the League, the *condottieri* of the Renaissance, all the human cyclones that devastated the universe: --- and it was only to show some puppet, impassive amid the massacres, surrounded by armies of mercenaries and serais of captives, who was consumed by a romantically foolish love for a woman he had glimpsed ten or fifteen years before --- or King Henri IV, going to his assassination because his mistress did not love him.

@@ -438,13 +438,13 @@ les plus distinguées de la ville. Il nous reste encore un
 madrigal d'une pensée délicate écrit par lui vers cette
 époque :
 
-Crois-moi, jeune et belle Ophélie,
-Quoi qu'en dise le monde et malgré ton miroir,
-Contente d'être belle et de n'en rien savoir,
-Garde toujours ta modestie.
-Sur le pouvoir de tes appas
-Demeure toujours alarmée:
-Tu n'en seras que mieux aimée,
+Crois-moi, jeune et belle Ophélie,  
+Quoi qu'en dise le monde et malgré ton miroir,  
+Contente d'être belle et de n'en rien savoir,  
+Garde toujours ta modestie.  
+Sur le pouvoir de tes appas  
+Demeure toujours alarmée:  
+Tu n'en seras que mieux aimée,  
 Si tu crains de ne l'être pas.
 
 Sa réputation, comme avocat, lui valut de la part de

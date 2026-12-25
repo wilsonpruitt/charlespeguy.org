@@ -52,7 +52,7 @@ if __name__ == '__main__':
             m = re.compile(r'\s+'.join(map(re.escape, old.split()))); n = len(m.findall(b))
             if n != 1: print('NOT APPLIED', n, repr(old)); continue
             b = m.sub(lambda _: new, b)
-        b = re.sub(r'([.?!:]) —[ ]*\n+(?=[A-ZÀÉ])', r'\1\n— ', b); b = re.sub(r'[ \t]+\n', '\n', b); b = re.sub(r'\n +(?=\S)', '\n', b); b = re.sub(r'(?<=\S)  +(?=\S)', ' ', b); b = re.sub(r'\n{3,}', '\n\n', b)
+        b = re.sub(r'([.?!:]) —[ ]*\n+(?=[A-ZÀÉ])', r'\1\n— ', b); b = re.sub(r'(?<!\S  )(?<![ \t])[ \t]+\n', lambda m: m[0] if m[0] == '  \n' else '\n', b); b = re.sub(r'\n +(?=\S)', '\n', b); b = re.sub(r'(?<=\S)  +(?=\S)', ' ', b); b = re.sub(r'\n{3,}', '\n\n', b)
         print('doubled words:', [b[max(0, m.start()-20):m.end()+12].replace('\n', ' ') for m in re.finditer(r"(?i)\b([\wà-ÿ']+)\s+\1\b", b) if m[1].lower() not in ('nous', 'vous')])
         open(ROOT + f'/src/content/pieces/{k}.fr.md', 'w').write(h + b)
         f = OUT + k[:7] + '-log.json'; old = json.load(open(f)) if os.path.exists(f) else []; json.dump(old + [L], open(f, 'w'), ensure_ascii=False, indent=0); print(len(L), 'changes in', k)

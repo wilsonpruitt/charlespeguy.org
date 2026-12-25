@@ -482,30 +482,30 @@ Edouard Dujardin
 
 List of the Popular Universities as of March 1, 1902
 
-Paris:
-Le Reveil des First and Second, 14, rue Marie-Stuart.
-La Fraternelle du Third, 6, rue de Montmorency.
-L'Aube du Fourth, 24, rue du Bourg-Tibourg.
-Union Mouffetard, 56, rue Mouffetard.
-L'Egalite du Seventh, salle Rousselet, 21, rue Cler.
-L'Egalite des Ninth and Tenth, 6, rue Richer.
-L'U. P. du Tenth, 103, quai de Valmy.
-L'Ideal Social du Tenth, 5, rue de l'Hopital-Saint-Louis.
-La Cooperation des Idees, 157, faubourg Saint-Antoine.
-Voltaire du Eleventh, 140, rue Saint-Maur.
-Diderot du Twelfth, 8, rue Rondelet.
-Solidarite du Thirteenth, 4, rue Veronese.
-Union du Fourteenth, 5, rue Texel.
-L'Emancipation du Fifteenth, 38, rue de l'Eglise.
-L'Aurore du Fifteenth, 61, rue Boileau.
-Le Contrat Social du Sixteenth, 12, rue Herran.
-L'Aube Sociale du Seventeenth, 8, rue des Apennins.
-Le Foyer du Peuple du Seventeenth, 8, place Boulnois.
-L'U. P. des Batignolles, 71 bis, rue de La Condamine.
-L'Education Sociale de Montmartre, 3 and 5, rue Jules-Jouy.
-L'Enseignement Mutuel du Eighteenth, 41, rue de la Chapelle.
-La Maison Commune du Nineteenth, 27, rue Mathis.
-La Fondation Universitaire de Belleville, 19, rue de Belleville.
+Paris:  
+Le Reveil des First and Second, 14, rue Marie-Stuart.  
+La Fraternelle du Third, 6, rue de Montmorency.  
+L'Aube du Fourth, 24, rue du Bourg-Tibourg.  
+Union Mouffetard, 56, rue Mouffetard.  
+L'Egalite du Seventh, salle Rousselet, 21, rue Cler.  
+L'Egalite des Ninth and Tenth, 6, rue Richer.  
+L'U. P. du Tenth, 103, quai de Valmy.  
+L'Ideal Social du Tenth, 5, rue de l'Hopital-Saint-Louis.  
+La Cooperation des Idees, 157, faubourg Saint-Antoine.  
+Voltaire du Eleventh, 140, rue Saint-Maur.  
+Diderot du Twelfth, 8, rue Rondelet.  
+Solidarite du Thirteenth, 4, rue Veronese.  
+Union du Fourteenth, 5, rue Texel.  
+L'Emancipation du Fifteenth, 38, rue de l'Eglise.  
+L'Aurore du Fifteenth, 61, rue Boileau.  
+Le Contrat Social du Sixteenth, 12, rue Herran.  
+L'Aube Sociale du Seventeenth, 8, rue des Apennins.  
+Le Foyer du Peuple du Seventeenth, 8, place Boulnois.  
+L'U. P. des Batignolles, 71 bis, rue de La Condamine.  
+L'Education Sociale de Montmartre, 3 and 5, rue Jules-Jouy.  
+L'Enseignement Mutuel du Eighteenth, 41, rue de la Chapelle.  
+La Maison Commune du Nineteenth, 27, rue Mathis.  
+La Fondation Universitaire de Belleville, 19, rue de Belleville.  
 La Semaille du Twentieth, 78, rue des Partants.
 
 Suburbs:

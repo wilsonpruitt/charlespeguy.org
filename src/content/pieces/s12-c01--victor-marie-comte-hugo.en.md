@@ -114,46 +114,46 @@ We feel it even more vividly in this form, in the contrary, inverse form: We are
 
 Who, emerging suddenly from the immortal rue Victor-Cousin,[^58] an extension of our rue de la Sorbonne, hurrying to take the train with you at this station _in the Grand Duchy of Luxembourg_, as a reservist from Palaiseau said, which proves that Palaiseau has not degenerated since Bara,[^59] and which also proves that the reserve has not degenerated, has not become unworthy of active duty, the same train, I think the 5:53 train, which is your train, because it stops at Massy-Palaiseau, which suddenly emerges in rue Soufïlot and will tell you, at the first word from you, without further warning, the verses of the Panthéon which is at the end of rue Souffilot:  
   
-_Those who piously died for the fatherland   
+_Those who piously died for the fatherland  
 Have rights that at their coffin crowds come and pray.  
 Among lovely names their name is the loveliest,  
-All glory by them stays and ephemerally falls;   
-     And, like a mother would,   
+All glory by them stays and ephemerally falls;  
+     And, like a mother would,  
 The voice of an entire people cradles them in their tomb!_
   
-_Glory to our eternal France!   
-Glory to those who died for her!   
-To the martyrs! the brave! the strong!   
-To those inflamed by their example,   
-Who want a place in the temple.   
+_Glory to our eternal France!  
+Glory to those who died for her!  
+To the martyrs! the brave! the strong!  
+To those inflamed by their example,  
+Who want a place in the temple.  
 And who will die like they died!_  
 
-_It is for these dead, whose shadow is welcome here,   
-That the high Pantheon raises into the clouds,   
-Above Paris, city of a thousand towers,   
-The queen of our Tyrs and of our Babylons,   
-This crown of columns   
+_It is for these dead, whose shadow is welcome here,  
+That the high Pantheon raises into the clouds,  
+Above Paris, city of a thousand towers,  
+The queen of our Tyrs and of our Babylons,  
+This crown of columns  
 May the rising sun brighten up every day!_  
 
-_Glory to our eternal France!   
-Glory to those who died for her!   
-To the martyrs! the brave! the strong!   
-To those inflamed by their example,   
-Who want a place in the temple.   
+_Glory to our eternal France!  
+Glory to those who died for her!  
+To the martyrs! the brave! the strong!  
+To those inflamed by their example,  
+Who want a place in the temple.  
 And who will die like they died!_  
   
-_Thus, when such dead slept in the tomb,   
-In vain forgetfulness, dark night where goes all that falls.   
-And stays over their sepulcher where we bow,   
-Each day, for them alone rising more faithful   
-The glory, ever new dawn,   
+_Thus, when such dead slept in the tomb,  
+In vain forgetfulness, dark night where goes all that falls.  
+And stays over their sepulcher where we bow,  
+Each day, for them alone rising more faithful  
+The glory, ever new dawn,  
 Makes their memory shine and gilds again their names!_
 
-_Glory to our eternal France!   
-Glory to those who died for her!   
-To the martyrs! the brave! the strong!   
-To those inflamed by their example,   
-Who want a place in the temple.   
+_Glory to our eternal France!  
+Glory to those who died for her!  
+To the martyrs! the brave! the strong!  
+To those inflamed by their example,  
+Who want a place in the temple.  
 And who will die like they died!_[^60]
   
 I didn't even know by heart that it was _July 1831_, nor that the title was _Hymne_. Whether it was a hymn or a hymne.[^61] He was twenty-nine. You have noticed. You never know the titles of Victor Hugo. Except for _the Expiation_. The movement is such that it is always the first line, or the leading lines, which eat up the title, which become the title. So this is not _Hymne_. It is _Those who piously died for the fatherland, or Glory to our eternal France! Glory to those who died for her!_ — _The Expiation_ even, it is much more often, it is much more often _Waterloo! Waterloo! Waterloo! gloomy plain!_ or _it was snowing. We were vanquished by his conquest._[^62] He himself named many in the first verses, and they are often the best named: _Oh! I know that they will tell lies without number. Vicomte de Foucault, when you grabbed. The highest attempt a man can make. Ring the bell, ring the bell always, [clarions of thought]._[^63] We were talking about Hervé,[^64] I believe. Which will make you notice, no doubt, that Hugo was not a Herveïst. We know the rest. And it would be a fool to point it out. Some pedant. A new kind of pedant. Of the same kind. A pedant all the same. But who will point out to you this curiosity, this rarity, as a collector, after Hervé, after Napoleon, and after Napoleon's soldiers, and after Napoleon's marshals, rightly made a spell, and at Wagram,[^65] and at the flag of Wagram? who will wince over this name of Wagram and make you wince, who will have fun making you observe, who will point out to you this fun, this meeting that is so amusing, this coincidence so curious that of so many battles, of all these military battles, (and God knows if he knows any of them. See rather, see elsewhere: _Thus Gaul, then France, then glory._[^66]). from all these battles it is precisely one that Hugo takes in the _Chatiments_ against all the others, among all the others in order to symbolize, in order to represent to us, in order to signify to us the French battle, the French victory, _military honor_, French honor (against the Second Empire, I do not need to tell you, and against the third Napoleon), and it is precisely the Battle of Wagram. And in this battle what he takes is precisely the flag. He makes it the very flag, as symbolic, as representative, as significant, of France itself, of military France, of the honor of France, of the military history of France. A kind of central and culminating flag:  
@@ -170,16 +170,16 @@ Power, freedom, _**old honor military,**
 
 Eh, _old honor military_. It's Wagram. It is true that it rhymes with Voltaire. It must also be admitted that Voltaire is good here:  
 
-_Power, freedom, the old honor military.   
-Principles, rights, thought, they make at this moment   
+_Power, freedom, the old honor military.  
+Principles, rights, thought, they make at this moment  
 Of all this glory a vast abasement._  
 
 _All their confidence is in their smallness.  
-They say, feeling themselves of a puny species:   
-“Bah! we weigh nothing! reign.” Noble hearts!   
-So they don't know, these poor victorious dwarfs,   
-Jumped on the bulwark from the depths of a cave,   
-When it is an illustrious people that one governs,   
+They say, feeling themselves of a puny species:  
+“Bah! we weigh nothing! reign.” Noble hearts!  
+So they don't know, these poor victorious dwarfs,  
+Jumped on the bulwark from the depths of a cave,  
+When it is an illustrious people that one governs,  
 A people in whom honor resounds and resounds…_[^67]  
 
 The honor is Wagram. Who in front of a setting sun, a beautiful setting sun over Luxembourg, seen opposite from the Panthéon, always saw from rue Soufïlot,[^68] always at the time of the train, or otherwise, at another hour, who in front of one of these marvelous suns setting on the quays, on the bridges, by the entrance to your place Dauphine, or behind Notre-Dame, behind the monuments, behind the herd of monuments, behind the simple houses, behind the suburban hills, and also behind the urban hills, behind the vaporous hills, behind the planted hills, behind the clothed hills, behind the hills warmly clothed with monuments and houses, which before one of those sunsets over the infinity of the plain, before one of those skies of Paris and Ile-de-France, in front of one of these wonderful sunsets as the Ile de France has the secret, and Paris in Ile de France,[^69] which lit only by this word of the sun setting will leave instantly on these verses :
@@ -195,65 +195,65 @@ Who to this single word sunset, or more fully to the spectacle of a sunset will 
 
 _This sun that we hope for is a setting sun!_  
 
-_« It is perhaps evening that we take for a dawn!   
-Perhaps this sun towards which the man is leaning.   
-This sun that we call at the horizon that it gilds,   
+_« It is perhaps evening that we take for a dawn!  
+Perhaps this sun towards which the man is leaning.  
+This sun that we call at the horizon that it gilds,  
 This sun that we hope for is a sun setting! »_[^71]  
 
 Who clinging to the single word of _tomorrow_, apropos, irrelevant, will leave at a single stroke, will spring without even noticing:  
 
-_Oh! tomorrow is the great thing!   
-What will tomorrow be made of?   
-Man today sows the cause,   
-Tomorrow God ripens the effect.   
-Tomorrow, it's lightning in the sail,   
-It's the cloud on the star,   
-It's a traitor who reveals himself,   
-It's the ram that beats the towers.   
-It is the star that changes zone,   
-It is Paris that follows Babylon;   
-Tomorrow is the tree of the throne.   
+_Oh! tomorrow is the great thing!  
+What will tomorrow be made of?  
+Man today sows the cause,  
+Tomorrow God ripens the effect.  
+Tomorrow, it's lightning in the sail,  
+It's the cloud on the star,  
+It's a traitor who reveals himself,  
+It's the ram that beats the towers.  
+It is the star that changes zone,  
+It is Paris that follows Babylon;  
+Tomorrow is the tree of the throne.  
 Today is it’s velvet!_  
 
-_Tomorrow is the horse that falls white with foam.   
-Tomorrow, oh conquering one, it's Moscow that lights up,   
-The night, like a torch.   
-It's your old guard in the distance, littering the plain.   
-Tomorrow is Waterloo! Tomorrow is Saint Helena!   
+_Tomorrow is the horse that falls white with foam.  
+Tomorrow, oh conquering one, it's Moscow that lights up,  
+The night, like a torch.  
+It's your old guard in the distance, littering the plain.  
+Tomorrow is Waterloo! Tomorrow is Saint Helena!  
 Tomorrow is the grave!_  
 
 
-_You can enter the cities   
-At the gallop of your steed,   
-Unravel the civil wars   
-With the edge of steel;   
-You can, O my captain.   
-Bar the haughty Thames.   
-Make victory uncertain   
-In love with your bugles,   
-Break all closed doors,   
-Surpass all fame.   
-Give as a star to armies   
+_You can enter the cities  
+At the gallop of your steed,  
+Unravel the civil wars  
+With the edge of steel;  
+You can, O my captain.  
+Bar the haughty Thames.  
+Make victory uncertain  
+In love with your bugles,  
+Break all closed doors,  
+Surpass all fame.  
+Give as a star to armies  
 The star of your spurs!_  
   
 
-_God keeps time and leaves you space;   
-You can have all the space on earth.   
-To be as tall as a brow can be under the sky;   
-Sire, you can take, at your fancy,   
+_God keeps time and leaves you space;  
+You can have all the space on earth.  
+To be as tall as a brow can be under the sky;  
+Sire, you can take, at your fancy,  
 Europe to Charlemagne, Asia to Mohamed;  
-But you will not take tomorrow from the Eternal One!_
+But you will not take tomorrow from the Eternal One!_  
 ###### III  
 
  _O setback! O lesson! "When this man's child…_[^72]
 We learned that in ninth grade, under the excellent M. Doret, in _optional_ lessons, which were, to tell the truth, a sort of reward. Also we know it. Who will tell you the same, because it is the same, starting from the foot; _ Eighteen eleven! — O time when peoples without number. _That's what we call it, how we've always called it. No one knows it's called _Napoleon II_. It's called _Eighteen eleven!_ — _O time_... and sometimes in the memoirs _Eighteen hundred and eleven_:
 
 
-_Eighteen eleven! — O time when countless peoples   
-Waited, prostrate under a dark cloud,   
-That the sky would have said yes!   
-Felt centuries-old States tremble beneath them,   
-And gazed at the Louvre surrounded by thunder,   
+_Eighteen eleven! — O time when countless peoples  
+Waited, prostrate under a dark cloud,  
+That the sky would have said yes!  
+Felt centuries-old States tremble beneath them,  
+And gazed at the Louvre surrounded by thunder,  
 Like Mount Sinai!_[^73]
 
 Whoever passes in front of Les Invalides will suddenly pick up the same one in the middle, because it is still the same:  
@@ -268,18 +268,18 @@ The monstrous cannons at your door crouch!_[^74]
 I made a discovery, Halévy. Do not laugh. It is, I fear that it is a bibliographical discovery, that it is of the order of bibliography. Do not laugh. I made a bibliographocal discovery. Is it good? Do not laugh. It is my discovery that is good. It is even better, you will see that it is (even) better than you think. My discovery enters, as an integral part, into the history of literature, and even into the history of French letters. Or else there is no more justice. (And above all there is no longer a system.) Hugo was a maker. Spare me, please don't laugh at me. My discovery is not that Hugo was a maker. It wouldn't be a discovery. But we say he was a maker but we don't know up to which point he was a maker. These are the things that we say, that we have become accustomed to saying, and we ourselves do not know to what extent it is true. Here is a monument. At the beginning of his career, and even throughout his career, (because he always (re)started, he found that he never had enough, he knew very well that we are always in the attitude of a beginner, which one always begins for fortune, and perhaps for art), but especially during the first half of his career he affected to put extraordinary epigraphs on the least of his poems to convince us that he had, as they say, _an inexhaustible literature_. It began with the _Odes et Ballades_. We also know that it was the habit of his time, I mean since Chateaubriand and throughout this first great half of Romanticism. It was the beginning of romanticism. In romanticism it was the beginning of archaeology. But this was not just the beginning of romantic archaeology. It was also and above all already the beginning of all our scientific archaeology. Now it is almost an important fact of literary history, at least of his history and of his literary history that this care he had, that he took, this complacency, this docility, this worry to follow everything one did in that time, everything that was done, whatever was good. Here is someone who wanted to make a career (it seems that he did), and who did not believe that a career is made by itself. The restless and attentive docility, the following of this great revolutionary to the people of his time, to the fashions of his time, to the movements of his time, to what succeeded, is a spectacle all the more delightful as it can be tasted without a second thought: it was so successful. Now the _fourth ballad_, — _to Trilby_, — _the elf of Argail_, — bears this epigraph:  
 
 _Over to you, light shade.  
-Who on a passing wing   
-By the world fly.   
-And with a hissing murmur   
-The shady greenery   
+Who on a passing wing  
+By the world fly.  
+And with a hissing murmur  
+The shady greenery  
 Gently shake;_
   
 
-_I offer these violets,   
-These lilies and these flowers,   
-And these roses here,   
-These ruby roses.   
-Freshly hatched,   
+_I offer these violets,  
+These lilies and these flowers,  
+And these roses here,  
+These ruby roses.  
+Freshly hatched,  
 And those carnations too!_  
 
 Now he cheerfully attributes these two stanzas as an _Old Song_. It's unbelievable. You will see yourself in an edition. These two stanzas that everyone knows, that since our early childhood we all hail as an old memory, as one of the most admirable play things of our great Du Bellay. I hear well. You will say to me: He is no less a great poet for that. I agree. It is even a little what we say. A _poet_ is not forced to know the history of literature, on the contrary, nor even the history of letters—Look! Finally, we should know. — A great poet doesn't have to have references. - I understand, but then he is not forced to put. I don't mind there being any reference. On the contrary, they bore me. They obsess me. And they don't succeed. You understand I may be stupid, they do not impose on me. They do not deceive me. Neither on the solidity of his knowledge, nor on the universality of his knowledge. It is true that I also do not ask that. Why then only does he pretend to offer it to me. Why does he put epigraphs on me, which I don't ask him for, and that being so, why does he put them on me falsely. Almost more than false, ignored. All Hugo is in there. That he doesn't give me references (I like that better), or that he gives me exact ones. Like everyone. But no, he brutalizes me, the public me, in all these ballads, in all his beginnings of work, in all his beginnings, in all his first half of life and work, in all his first half of career, and even in all the rest, he stupefies me with the most extraordinary references, which leave me in no doubt as to his erudition. Names we have never seen or known. Only in these ballads (not to mention the Odes, which already feared none), together Emile Deschamps; La Fontaine, _Imitation of Anacreon_; Shakespeare; Montenabri; Gonzalo Berceo, _The Battle of Simancas; Ancient chronicle; Reproaches al rey Rodrigo_; Avienus; André Ghenier. The references that I cannot verify are certainly good. What a pity that there is only one incomplete, vague, to the point of being literally false, and that it is this delicious poem, known to everyone, this delicious song by our very great Du Bellay, whom we have always found in the editions in _Les Jeux Rustiques_, as coming, as addressed. “_From a Winnower of Wheat to the Winds_.” Montenabri, Gonzalo Berceo, Avienus, and he does not know, or finally he does not recognize a large piece of Du Bellay, one of the most known. What is most extraordinary is that these _Ballades_, and all the former, the first Hugo, are full of references taken from Ronsard and la Pleiade. Or finally the French Renaissance. Only in these _Ballades_: Desportes, Baïf, Ronsard, (Segrais), and there are only fifteen ballads. And what is stronger than anything is that this Du Bellay, to whom we do not attribute in the book a text that everyone knows is by him, it is precisely to him that the whole the book is dedicated, or finally it is a reference to him which is, which makes the epigraph of the whole book:  
@@ -323,23 +323,23 @@ But generally this lease did not benefit him. This (State) monopoly made him mak
 
 _Fourth,_ and all of Hugo is still in there, to _make something old_, to authenticate his "old song" as old, he gave it an old, fancy spelling which is indeed the most amusing thing there is: _esbranlez, fraischement escloses_. Faced with an old text, there are only two attitudes to take: (don't worry, Halévy, we're going to recite it twice); (that's kind of why I'm doing it): or I write quietly in the modern style, without any affectation. Thus I find in a small international English edition published simultaneously in Paris, Brussels and Lausanne: _Les Chefs-d'Œuvres de la Poésie lyrique française. 'Lyrical works by Ronsard and his school. — Joachim du Bellay. — Rustic Games. — From a Winnower of Wheat, to the Winds_:  
 
-_To you, O airy band,   
+_To you, O airy band,  
 Blowing over the land  
-On gusts of fleeting wing,   
+On gusts of fleeting wing,  
 Who, rustling in the shade  
-Of leaves, grass, softly swayed,   
-Are faintly murmuring,   _
-_I bring, and offer you,   
+Of leaves, grass, softly swayed,  
+Are faintly murmuring,   _  
+_I bring, and offer you,  
 Lilies, and violets too,  
-And even roses: these,   
-Fresh-bloomed and ruby red   
-With petals rare, outspread;   
-And pinks too, if you please.   _
-_Blow fair and gentle, pray,   
-Over the plain this day,   
-Here, in the midday heat:   
-Whilst I, with every breath,   
-Gasping, near done to death,   
+And even roses: these,  
+Fresh-bloomed and ruby red  
+With petals rare, outspread;  
+And pinks too, if you please.   _  
+_Blow fair and gentle, pray,  
+Over the plain this day,  
+Here, in the midday heat:  
+Whilst I, with every breath,  
+Gasping, near done to death,  
 Toil winnowing my wheat._[^78]  
 
 or else take an old _writing style_ from an old edition or from a scholarly edition. This is how I find in Marty-Laveaux;[^79] and again it would be necessary to merge old rising ’s’ like’ _f_’, (and not all final ’s’ like our ’s’ today), which perhaps do not exist naturally at Allainguillaume in our current Didots[^80]:  
@@ -361,9 +361,9 @@ He had put the old spellings, or even not, here, there, why not there, we don't 
 
 The references that are not checked are the good ones. The proof. They're not just the best. An elder said that they are the (only) good ones. He was haunted by _ombre(s)_. It was on _ombre_ that he fell when he had to fall. In his very title _Rays and Shadows_. It is true that he had owed, or that he owed to this rhyme, adjoined to the deep rhymes in _oir_, one of his deepest, one of his greatest sinkings, quadrangular deepenings; and it is precisely in Rays and Shadows:  
 
-_The end of the road, which lives days without number, [nombre]   
-Where once to wait for me it liked to sit [à s’asseoir],   
-Has worn away by hitting, when the road is dark [sombre],   
+_The end of the road, which lives days without number, [nombre]  
+Where once to wait for me it liked to sit [à s’asseoir],  
+Has worn away by hitting, when the road is dark [sombre],  
 The great moaning chariots which return in the evening [soir]._ [^81]  
 
 The classics did not only have the rhymes in _èbre(s)_, if I may say so as expected rhymes;_ ténèbres, funèbres, célèbres _:  
@@ -482,12 +482,12 @@ _That I thus deprive myself of the only good that to me rests!_
 ##### Pauline
 _Save yourselves from a sight both disastrous._[^106]
 
-_I abhor false gods._
-##### POLYEUCT
-_And I hate them._
-##### NEARCH
-_I hold their unholy cult._
-##### POLYEUCT
+_I abhor false gods._  
+##### POLYEUCT  
+_And I hate them._  
+##### NEARCH  
+_I hold their unholy cult._  
+##### POLYEUCT  
 _And I hold it fatal._[^107]
 
 _But this same duty which conquered him in Rome,   
@@ -591,11 +591,11 @@ _ No, brothers! no, French of this age of waiting [attente]!_
 
 It is even certain, for someone who has had some experience of typography, _typographiarum cuidam perito_, that it is the lowercase _f_ of _frères_[brothers] that brought the lowercase _f_ of _French_. It is a well-known phenomenon. It is even perhaps the most frequent case. A seemingly identical recommencement in fact entails, as a result, in the composition a truly totally identical recommencement. _No_, _fr_ the first time inevitably leads to _non_, _fr_ the second time. Memory, in this case, continues. Memory, the recall of memory, then, plays full, plays to the full. The second time then happens, inevitably forms like the first. It is one of the best known, most common phenomena of current psychology which is learned in workshops and not in the _laboratories_ of more or less experimental _practical(s)_ psychology.
 
-_ No, brothers! no, French of this age of waiting [attente]!   
-We all grew up on the threshold of the tent.   
-Condemned to peace, eaglets banished from both [deux].   
-Let us know at least, watching over the glories paternal,   
-Guard against all affront, jealous sentinels.   
+_ No, brothers! no, French of this age of waiting [attente]!  
+We all grew up on the threshold of the tent.  
+Condemned to peace, eaglets banished from both [deux].  
+Let us know at least, watching over the glories paternal,  
+Guard against all affront, jealous sentinels.  
 The armor of our ancestors [aïeux]!_ [^133]
 
 An edition that exudes the lack of care, that's what we did for its _ne varietur_ edition and for its belt buckle tightened to the last notch.  
@@ -604,12 +604,12 @@ Such were the findings that we communicated, Halévy, the discoveries that we sh
 
 _One evening, do you remember?_ it was I who told you the sweet story, the story of _Jérimadeth_. That evening, therefore, we were not sailing in silence. You know, you remember what the problem was:
 
-_All rested in Ur and in Jerimadeth;   
-The stars dotted the sky, deep and dark [sombre];   
+_All rested in Ur and in Jerimadeth;  
+The stars dotted the sky, deep and dark [sombre];  
 The thin, clear crescent among these flowers of shadow [ombre]  
 Shone in the west, and Ruth wondered [se demandait],_
 
-_ Motionless, half opening her eyes under her veils.   
+_ Motionless, half opening her eyes under her veils.  
 What a god, what a reaper of eternal summer [été]  
 Had, in departing, negligently thrown [jeté]  
 This golden sickle into the field of stars [étoiles]._[^134]
@@ -624,9 +624,9 @@ _I rhyme with dait._
 
 And immediately there was a great dazzle in people's minds and many eyes opened. _The scales will fall from their eyes_[^136]. That was perhaps a bit, I think, of what our good masters called _renewing the question_, renewing **the state of the question**. You asked me, my friend, if it was I who had made this invention (this discovery?) It was obvious that it was not me. _A young man_, it was not me. _Advise_, it wasn't me. If I had ever been a shrewd young man, my dear Halévy, what would my fortune be today. I will not usurp vain glory. I will not adorn myself with a vain insight. I replied that I had found this _pipe_ a few years ago in a young little magazine sent to me, and that the article, as far as I remember, was signed by a name today. already much better known, for it was, I think, signed by the name of M. Eugène Marsan, attached today to _la Revue critique des Idées et des Livres, — Nouvelle librairie nationale_, — 85, rue de Rennes, Paris. Not very far from 149,[^137] as you can see. Which proves, Halévy, that one must always be on good terms with young people. And you should always read them. As for me, I admit that I totally admire the cheekbones he had that day. I totally admire him. Come to think of it, that was the day he made _Boaz Asleep_. He had slept with God. With Creator God:  
 
-_“For a long time, the one with whom I slept [dormi],   
-O Lord! left my bed for yours [vôtre];   
-And we are still all mixed up with each other [autre].   
+_“For a long time, the one with whom I slept [dormi],  
+O Lord! left my bed for yours [vôtre];  
+And we are still all mixed up with each other [autre].  
 She half alive and I dead by half [demi]._
 
 We have such the impression, we have such evidence that never perhaps a creature, that he himself was aware, that he himself had known with a sudden flash, suddenly, in a sudden flash that never man perhaps, that in a thrill of triumph he had felt that never man perhaps, not even the ancients, the Greeks, not even the ancient pagans, Homer, Hesiod, Aeschylus had entered so fully, so in the fullness of carnal creation, in the womb of creation, which he had I will not say only that he had not only reached a peak, (that would be speaking his language, his own language, but his ordinary language, his everyday language), but that suddenly, (not with a wingbeat), he dominated all carnal creation, all the temporal and carnal world, (that ever creature), that never man perhaps, not even the ancient pagans had entered so far, so fully, so suddenly into the secret, into the operation. one even of creation (carnal); and even literally of the incarnation, that is to say literally of the putting into flesh, of the insertion of the eternal into the temporal. He clearly felt that suddenly, by a masterstroke, he seized, he embraced, he dominated this whole carnal, temporal and carnal world, this whole world of fecundity, of carnal perpetuity, of the carnal race, and even, thereby, even the entrance, the inscription, the insertion of the eternal in the temporal, of the eternal in the carnal, of the eternal life in the carnal life.
@@ -636,9 +636,9 @@ And HOMO FACTUS EST.[^138] Gentiles and Jews generally do not consider the incar
 The incarnation is only a culminating case, more than eminent, supreme, a limit case, a supreme collection at one point of this perpetual inscription, of this (entirely) mysterious insertion of the eternal into the temporal, of the spiritual into the carnal which is the hinge, which is cardinal, which is, which makes the very articulation, the elbow and the knee of all creation of the world and of man, I mean of this world, the elbow and the knee, the joint of every creature, (of every human, material creature, of every creature of this world), the elbow, the knee, the joint of every man, the elbow, the knee, the joint of Jesus, the elbow, the knee, the articulation of the organization of all life, of all human life, of all material life, of all life in this world. We rejoin here what we said of _Polyeucte_, that any sanctification which is grossly abstracted from the flesh is an operation without _interest_. But and _homo factus_ is; there are two ways of considering this inscription, this mysterious, perpetual insertion. Or rather there are two _places_ from which to consider it. Christians generally consider it from the side of the eternal, from the place of the eternal, coming from the eternal, placing themselves with the eternal, (and my God, that's kind of their job). It's their job. It is from there that they contemplate this culminating insertion, this point of re-concentration, this gathering together in one point of all the eternal in all the temporal. That's usually their point of view, their own point, their point of view, their side of seeing, and my God it's quite natural. In a word they consider this great story, this unique story, this supreme case, this borderline case, this culmination, this flowering, this climax, this coronation, this carnal inscription, this temporal inscription, this point of completion, (and of beginning), especially as a story that happened to Jesus. _Et homo factus est_. Eternity was made, became time. The eternal has been made, has become temporal. The spiritual has been made, has become carnal. It is (mostly) a story that happened to eternity, to the eternal, to the spiritual, to Jesus, to God. To have the counterpart, the view from the other side, the reverse view so to speak, this story as a story _arriving on earth_, **of having given birth to God**, it is necessary that the opposite, we would have to that the earthly, the carnal, the temporal, the pagans (and the mystics of the first law, the Jews) should also consider the incarnation. But that's what they won't do. And my God it is also quite natural. And you can't blame them. We can't blame them. It was not, in a sense, their office. It was not, in a sense, their destination. Their profession. It would have had to consider the incarnation from their side, from their point of view. So that we had the other part, the counter part. So that contrary (jointly), this incarnation, this point of incarnation should come, present itself in the order of the temporal event like a flower and like a temporal fruit, like a flower and like a fruit of the earth, like a culmination, like a temporal crowning, like a supreme blow of temporal fecundity, so to speak, literally like an extraordinary success of carnal fecundity, like an inflorescence, like a carnal implantation, like a culmination, like a crown fructification, like a forcerie, however natural, like a carnal coronation, like a story (culminating, supreme, limited) arrived at the flesh and the earth. But finally, by lack, by deficiency we cannot perhaps ask the pagans, (the Jews), to consider, to contemplate the incarnation. Maybe it wasn't their natural destination. It may not be their job. So all the counter part we missed. When it is found a pagan, a singular, (and a Jew, a biblical one), to consider the incarnation from the carnal side; on the other side; to contemplate, to consider the insertion of the eternal in the temporal, of the spiritual in the corporeal, in the carnal, on the side of the temporal, on the side of the corporeal, on the side of the carnal. To consider, to contemplate from the other side, coming from the other side, located from the other side. To consider eternity coming from the century, him coming from the century, eternity entering the century, and jointly, complementarily the century welcoming eternity. To consider, to contemplate God from the side of his creature, coming from the side of his creature, situated as his creature and from the side of his creature. God entering into his creature, the creature welcoming (his) God, a series of creatures, the lineage of David, ending up in God as carnal fruit. The incarnation, seen from this side, the insertion, this cardinal insertion, thus appears as a welcome, as a greeting, as a recollection of the Eternal in the flesh, as a completion of a carnal series, as a crowning of a carnal race, and not only as a story that happened to the flesh, and to the earth, but as the crowning, as the culmination of a story that happened to the flesh, and to the earth.
 In this view the very people, the people of Israel culminates, like a tree of life, comes to an end, culminates to produce itself carnally God:
 
-_And this dream was such that Boaz saw an oak [chêne]   
-Which, coming out of his belly, went up to the blue sky [ciel bleu];   
-A race rose there like a long chain [chaîne];   
+_And this dream was such that Boaz saw an oak [chêne]  
+Which, coming out of his belly, went up to the blue sky [ciel bleu];  
+A race rose there like a long chain [chaîne];  
 A king was singing below, above was dying a god [dieu]._
 
 No doubt he put _dieu [god]_ with a small _d_: _un dieu [a god]_.[^139] But let's not hit each other. It is perhaps much less the culmination of paganism than a tribute paid to free thought. You had to be a free thinker in 1860 and some. Or _you shouldn't_ be a free-thinker. You had to be a free-thinker or a cleric. Politics wanted us to be one or the other. Hugo's politics notably wanted him to be one. Hugo had to be, for Hugo it was necessary to be a free-thinker. This _un dieu [a god]_, this little d is a good point, a surveillance that Hugo's policy exercised over his genius. The genius was naturally mystical. It's a bad trick, a (very) little bad trick that politics wanted to play on the genius, politics on the mystique, the politician on the man of genius, on the poet, and the mystic. Or don't we even hit so much, not even that: maybe it's just a stroke of typography, a little trick of typography, maybe it's just a _typo_: there are so many.
@@ -786,24 +786,24 @@ _Had, on leaving, negligently thrown away [jeté]_
 
 The different terrains, the different layers, the different strata appear very clearly, as in an honest geological section. He was so strong that day that he could even be honest. The rest must not be said to be filling, (filling him), but it is no longer articulation, framework. It is no longer organization and organ. It must therefore be said that it is filling. And not fullness, but the setting in fullness. It's almost a proliferation, it's a sedimentation, this kind of sedimentation that was specific to him. Finally verses like it did as much as he wanted, when things weren't bad. He would have done you until tomorrow morning:
 
-_The stars dotted the deep and dark sky [sombre];   
-The thin, clear crescent among these shade flowers [fleurs de l’ombre]   
-Shone in the west._
+_The stars dotted the deep and dark sky [sombre];  
+The thin, clear crescent among these shade flowers [fleurs de l’ombre]  
+Shone in the west._  
 _Immobile, half opening her eyes under her veils._
 
 In this sediment, in this fat silt and _Ruth wondered [Ruth se demandait_, at the end of the stanza, announcing the decisive strophe, the coronal strophe, isolating it, cutting it too, leaving it suspended, suspended over our heads like a block, like a square mountain, was itself its indispensable cornerstone, rectangular, quadrangular, its hewn stone, its stone which does not move. It had to be like that, and like that in the rhyme at the end of the stanza. It is the cornerstone. It's all up to her. So there had to be this other rhyme in _dait_.
 
 It would be necessary to have in typography as in geology colors to mark the different layers of such a construction, the foundations; the structure; what is primary, secondary, tertiary; what is flat and what is curved; what is horizontal and what smells; contour lines and terrain curves; isometries and planimetries; what is rock and what is humus, a deposit, a curve, a peat, a fertile mud.
 
-_All rested in Ur and in Jerimadeth; _
-The stars dotted the deep and dark sky [sombre];    
-The thin, clear crescent among these shade flowers [fleurs de l’ombre]    
+_All rested in Ur and in Jerimadeth; _  
+The stars dotted the deep and dark sky [sombre];  
+The thin, clear crescent among these shade flowers [fleurs de l’ombre]  
 Shone in the west, **and Ruth wondered,** [Ruth se demandait
 
-Motionless, half-opening its eyes under its veils.   
-_What a god_, **what a reaper of eternal summer**   
-_Had, on leaving_, **negligently thrown away**
-A time.
+Motionless, half-opening its eyes under its veils.  
+_What a god_, **what a reaper of eternal summer**  
+_Had, on leaving_, **negligently thrown away**  
+A time.  
 **This golden sickle in the field of stars.**
 
 We too, in the absence of colors, we have our hatchings. But we miss it. In particular, we need a stronger degree for the last line. For the sovereign plenitude, for the horizontal calm of this last verse.
@@ -812,9 +812,9 @@ Should we note, when we analyze a little in detail, that when the verses are not
 
 Should we finally go into the end of the work, into the last profession, into the last detail, point out this pushed parallelism, this singular conformity, more than conformity, identity of construction between this penultimate stanza and another _launching_ stanza, an another _penultimate_ stanza from the middle of the poem. An identity of structure, of striking framework. Oh oh are we also going to establish a _laboratory of French literature_ rue de la Sorbonne. I put the two stanzas on the table in my laboratory. Here is the first, that of the linen, the penultimate; we may be starting to know:
 
-_All rested in Ur and in Jerimadeth;   
-The stars dotted the deep and dark sky [sombre];    
-The thin, clear crescent among these shade flowers [fleurs de l’ombre]    
+_All rested in Ur and in Jerimadeth;  
+The stars dotted the deep and dark sky [sombre];  
+The thin, clear crescent among these shade flowers [fleurs de l’ombre]  
 Shone in the west, and Ruth wondered, [Ruth se demandait._
 
 And everything remains in the air.
@@ -847,14 +847,14 @@ finally the end of the end, the rich rhyme of a common noun with a proper noun, 
 
 Who will tell you the truth. Who will now reveal the secrets of the bill to you. For such were our serious Comic Relaxations.[^159] There are less serious ones. There are less wise ones. There are less crazy. Who will tell you about the plain, in front of another sunset, (there are so many), sad and red and big on the pond of Saclay, sad and long on the plain, on the stubble and on the wheat, in front, under a cloudy sky that will recite to you the great verses of rain and fine weather; the weather and how much time passes; temporal time and climatic time; _das Wetter_ and _die Zeit_; — _tempus, tempestas atque temperies_:
 
-_The sun set this evening in the clouds;   
-Tomorrow will come the storm, and the evening, and the night;   
-Then the dawn, and its clarity of obstructed vapours.   
+_The sun set this evening in the clouds;  
+Tomorrow will come the storm, and the evening, and the night;  
+Then the dawn, and its clarity of obstructed vapours.  
 Then the nights, then the days, no time fleeing!_
 
-_All these days will pass; they will pass buried   
-On the face of the seas, on the face of the mountains.   
-On rivers of silver, on forests where rolls   
+_All these days will pass; they will pass buried  
+On the face of the seas, on the face of the mountains.  
+On rivers of silver, on forests where rolls  
 Like a confused hymn of the dead we love._
 
 _And the face of the waters, and the forehead of the mountains.   
@@ -862,9 +862,9 @@ Wrinkled and unagèd, and the evergreen woods
 Will go rejuvenating; the river of the countryside   
 Will ceaselessly take to the mountains the flow that it gives to the seas._
 
-_But me, under each day bowing lower my head.   
-I pass, and, chilled under this joyous sun.   
-I'll be leaving soon, in the middle of the party.   
+_But me, under each day bowing lower my head.  
+I pass, and, chilled under this joyous sun.  
+I'll be leaving soon, in the middle of the party.  
 Without anything missing from the immense and radiant world!_[^160]
 
 _April 1829_. He was 27 years old. He wasn't quite ready to leave in the middle of the party. He passed, but he passed slowly. Fortunately, he cooled only gradually under this joyous sun. You said to me: _These verses, these poems are precisely the poems of this country, of this Ile de France._ They were made for this very country. They are nourished by this country. From these landscapes. From these horizons. It was this country that he crossed on foot when he went to see Madame Drouet. She lived here or within twenty leagues in such a country, in such a castle, in such a house. For I know more verses and you know more history. And so we play the blind and the paralyzed. We noticed in fact that the preceding poem, (in the same _Feuilles d'automne_; we do not notice enough this title, _les Feuilles d'automne_; it was at twenty-seven that he dropped his _Feuilles d'automne_ (that one, at twenty-six. He always knew how to do it. He was always precocious. He was always the king of the clever ones.) _to Mademoiselle Louise B._, was called Bièvre. It is not very successful. It's not even successful at all. It is a blank excitement of literature, false, a hodgepodge, a jumble, a heap of literature. Cold excitement. First it starts with the _ombre_ rhymes, which is always a bad sign in Hugo. We noticed on this that Hugo generally succeeds much less when he describes in order to describe, or finally when he wants to describe, especially a landscape, than when he describes without doing it on purpose, and perhaps without realizing it, in a certain sense, as much as a man like Hugo may not notice. And he may not be the only one. I mean that it describes much better, or finally that it describes well, if it is to describe, when without thinking about it, without heading so to speak towards the description, towards the landscape it situates in a country, involuntarily, almost, perhaps unconsciously, because it has to be, a feeling which then seems to fix all his attention (Between a thousand examples the _Tristesse d'Olympio_[^161]). (My God, how right those good country people, how right those wine-growers on the slopes of Orleans are to _know_ that I am a teacher). I replied that he had dedicated his poem to the worst disasters by placing it under the invocation of Fénelon.[^162] That everything that came from Fénelon brought bad luck. That it was his own encouragement to sputter, a guarantee of sputtering, and that he had followed that own encouragement. That, moreover, these landscapes (in nature) were infinitely more beautiful than for Fénelon. That it was a rude misinterpretation to have put them under Fenelon's invocation. That he was a sinister boss. That, moreover, this phrase, so much so, over which one goes into ecstasies in the boarding schools: _A horizon made to perfection for the pleasure of the eyes_ [^163] was the phrase that I hated the most in all French literature; and all the literature I know; and those that I don't know. That she annoys me; and in itself; and because she is from Fénelon; and because it is, I believe, from _Télémaque_. First, we always quote it. And I don't like quotes.
@@ -886,33 +886,33 @@ _What name do you call you, troubled hour where we are?_
 
 where are precisely the three or four main lines of this stanza:
 
-_It is perhaps the evening that we take for a dawn!   
-Perhaps this sun towards which the man is leaning.   
-This sun that we call on the horizon that it gilds.   
+_It is perhaps the evening that we take for a dawn!  
+Perhaps this sun towards which the man is leaning.  
+This sun that we call on the horizon that it gilds.  
 This sun that we hope for is a setting sun!_
 
 This connection to war, this Napoleonic connection is marked on the threshold of the collection, in the first poem of the collection, _Dicté après Juillet 1830_, in verses of which some are good and others bad:
 
-_Brothers ! and you too have your days!   
-Your victories, oak and crowned flowers.   
-Your civic laurels, your buried dead.   
-Your triumphs, so beautiful at the dawn of life.   
-Your young standards, with holes to envy   
+_Brothers ! and you too have your days!  
+Your victories, oak and crowned flowers.  
+Your civic laurels, your buried dead.  
+Your triumphs, so beautiful at the dawn of life.  
+Your young standards, with holes to envy  
 Old flags of Austerlitz!_
 
 But one cannot say that this kinship, this connection, escaped him.
 
-_Be proud; you have done as much as your fathers [pères].   
-The rights of an entire people _**conquered by so many wars [guerres],**   
-_You pulled them alive from the shroud.   
-July gave you, to save your families,..._
-_You are their sons! it's their blood, it's their soul…_
-_They started it all: you have your turn._
-_It is for you that they traced with funerals   
-This triumphal circle of plains of battles.   
-Victorious path, prodigious work.   
-Who departed from France to embrace the earth.   
-Passing through Moscow, Cadiz, Rome and Cairo,   
+_Be proud; you have done as much as your fathers [pères].  
+The rights of an entire people _**conquered by so many wars [guerres],**  
+_You pulled them alive from the shroud.  
+July gave you, to save your families,..._  
+_You are their sons! it's their blood, it's their soul…_  
+_They started it all: you have your turn._  
+_It is for you that they traced with funerals  
+This triumphal circle of plains of battles.  
+Victorious path, prodigious work.  
+Who departed from France to embrace the earth.  
+Passing through Moscow, Cadiz, Rome and Cairo,  
 Go from Jemappes to Montmirail!_
 
 § **3**. — One cannot read Hugo too much in order to take lessons in constancy. One cannot believe how many times he missed, attempted, tried, started over certain pieces, certain verses and certain stanzas, before reaching, in one day of happiness, the final form, the plenitude. How many times he threw essays in all directions, before getting the piece once. Essays that never came back to him, that never remained on his conscience, since he published them, since he published everything. There would be a whole job to do, or rather a multitude of _jobs_, to take all these families, all these relatives, all these filiations, all these contaminations, the good children and the bad, the good comers and the bad comers, the Apollonians and runts, the knights Phoebus and Quasimodo, follow all these traces, note the attempts, the glorious and the inglorious, measure the steps, finally achieve triumph with him. He had a unique gift among all, a particularly precious gift for the worker, for the producer, for a workaholic like himself, for a heavy workman: this particular cynicism, so perfect, this pagan impudence, this shamelessness which almost indiscriminately gave to the public, and sensibly as honorably as each other, all that he produced; the good and the bad; knowing well that in the heap there was (some) very good; and that if it wasn't for today it would be for tomorrow.
@@ -946,18 +946,18 @@ Magnetized your brows with a look!_
 _Eagle they were to follow, eagle of our army_
 § **14**. — It is immediately after that comes _II. — At the Column. — _The connection is not marked in the text only, it is marked in the very order of the poems. The epigraph teaches us, an epigraph which is no longer an old song and which is no longer by Du Bellay, an epigraph teaches us that _Several petitioners ask that the Chamber intervene to have Napoleon's ashes transported under the column of the Place Vendôme._
 
-_After a short deliberation, the House proceeds to the order of the day._
-_(Chamber of Deputies, session of October 7, 1830.)_
-This is the poem
-_Oh! when he was building, with his colossal hand,   
-For his throne, leaning on vassal Europe._
-_This sovereign pillar,   
-This bronze, in front of which all is only powder and sand,   
-Sublime monument, twice imperishable,_
-_Made of glory and brass;_
-_When he was building it, so that one day in the city   
-Or foreign war or civil war   
-There would smash their chariot,_
+_After a short deliberation, the House proceeds to the order of the day._  
+_(Chamber of Deputies, session of October 7, 1830.)_  
+This is the poem  
+_Oh! when he was building, with his colossal hand,  
+For his throne, leaning on vassal Europe._  
+_This sovereign pillar,  
+This bronze, in front of which all is only powder and sand,  
+Sublime monument, twice imperishable,_  
+_Made of glory and brass;_  
+_When he was building it, so that one day in the city  
+Or foreign war or civil war  
+There would smash their chariot,_  
 This is for the Commune. And also for war. For the two wars combined.
 
 § **15**. — If a note is learnèd, a note on a note is learnèd squared. So this is a note on the previous note. Similarly, parallel _supported on vassal Europe_ is also half _essai_, a pale essay of the great beginning of One thousand eight hundred and eleven! _—
@@ -988,10 +988,10 @@ _My Father, _
 **Stop worrying,** _you are not betrayed. _  
 **When you order,**_ you will be_ **obeyed. **  
 **My life is your property.**_ You want_ **to take it back**:  
-_Your orders_ **straightforwardly **_could have been heard.   
-With an eye_ **as happy,** _with a_ **heart** _also_ **submissive**   
+_Your orders_ **straightforwardly **_could have been heard.  
+With an eye_ **as happy,** _with a_ **heart** _also_ **submissive**  
 _That I accepted the husband_ **that you promised me, **  
-_I will know_, **if it is necessary,** _victim_ **obedient**,   
+_I will know_, **if it is necessary,** _victim_ **obedient**,  
 _Tend to Calchas iron a head_ **innocent**,  
 _And respecting the blow_ **by yourself ordered, **  
 _You_ **return** _all the blood_ **that you gave me.**[^168]
@@ -1006,45 +1006,45 @@ Appears in your eyes worthy of another reward,_ [^169]
 
 (Basically there is not a word that is not murderous). (And all of them should be marked).
 
-_If you complain of a mother in the troubles of rain,   
-I dare to tell you here that in the state where I am   
-Perhaps enough honors surrounded my life   
-Not to wish that it were taken away from me.   
-Nor that in snatching it from me a severe fate   
-So close to my birth would have marked the end of it.   
-Daughter of Agamemnon, it was I who first,   
-Lord, called you by this sweet name of father;   
-It is I who have so long pleased your eyes.   
+_If you complain of a mother in the troubles of rain,  
+I dare to tell you here that in the state where I am  
+Perhaps enough honors surrounded my life  
+Not to wish that it were taken away from me.  
+Nor that in snatching it from me a severe fate  
+So close to my birth would have marked the end of it.  
+Daughter of Agamemnon, it was I who first,  
+Lord, called you by this sweet name of father;  
+It is I who have so long pleased your eyes.  
 Made you of this name thank the Gods,_ [^170]
 
 (What verses; a unique sweetness; and only an aftertaste of filial cruelty remains, so to speak; a taste, a kind of filial cruelty of young Atride, of who knows what young Atride, with all the refinements, as in germ, in filial, in youth, in young bud. What incredible verses, expended on that. He too what a Christian poet he would have been, but _if he had been a Christian_.
 
-_And for whom so many times lavishing your caresses.   
-You have no blood disdained weaknesses.   
-Alas! with pleasure I was recounted   
+_And for whom so many times lavishing your caresses.  
+You have no blood disdained weaknesses.  
+Alas! with pleasure I was recounted  
 All the names of the countries that you are going to tame;_ [^171]
 
 (Compare the harsh, rude and almost insolent response, one would almost dare to say the putting in his place, the retortion, the retorting, the _refense_,[^172] the putting back in place of Rodrigue to his father, _after_, when he put on the right to do it, when he began by doing his duty, almost insolent, so together, so founded, so loyally respectful and almost insolent, no greater innocence. What innocence in this revolt of the Cid. What impotence of cruelty, of offense in these Cornelians. There is no danger that Iphigenie will be insolent. She is infinitely worse. Under each of her words, under her very silences, even more, under each of her silences smolders an insolence that she does not want to dispense, an impertinence voluntarily restrained, reduced, renewed, held in hand, held as a guide, an insolence, a royal impertinence, king's daughter, what a king, (secretly a daughter of Atride); or the last, the worst of all, an insolence of tenderness, a tender impertinence.
 
-_And already, of Ilion presaging the conquest,   
-Of such a beautiful triumph I prepare the feast.   
-I did not expect that to begin it,   
-My blood would be the first you had to shed.   
-Not that the fear of the blow with which I am threatened   
-Makes me recall your past goodness.   
-Have no fear: my heart, jealous of your honor,   
-Will not make a father like you blush;   
-And if I had only had my life to defend.   
-I would have had to contain such a tender memory.   
-But to my sad fate, you know it Lord,   
-A mother, a lover attached their happiness.   
-A king worthy of you thought he saw the day   
-Which was to light up our illustrious marriage.   
-Already sure of my heart to its promised flame.   
-He considered himself lucky: you had allowed me to.   
-He knows your purpose; Judge of its alarms.   
-My mother is in front of you, and you see her tears.   
-Forgive the efforts I have just made   
+_And already, of Ilion presaging the conquest,  
+Of such a beautiful triumph I prepare the feast.  
+I did not expect that to begin it,  
+My blood would be the first you had to shed.  
+Not that the fear of the blow with which I am threatened  
+Makes me recall your past goodness.  
+Have no fear: my heart, jealous of your honor,  
+Will not make a father like you blush;  
+And if I had only had my life to defend.  
+I would have had to contain such a tender memory.  
+But to my sad fate, you know it Lord,  
+A mother, a lover attached their happiness.  
+A king worthy of you thought he saw the day  
+Which was to light up our illustrious marriage.  
+Already sure of my heart to its promised flame.  
+He considered himself lucky: you had allowed me to.  
+He knows your purpose; Judge of its alarms.  
+My mother is in front of you, and you see her tears.  
+Forgive the efforts I have just made  
 To prevent the tears that I will cost them._
 
 ##### AGAMEMNON
@@ -1144,30 +1144,30 @@ This is the unique achievement.
 § **76**. — If one wanted to speak their jargon, one would say that figuration is precisely one of the factors, an important factor of this communion, of this communication; of this food; of this enlargement without loss; of this food without dissolution. Now it can operate precisely only in the Christian; in the sacred. Now it is very lacking in _Athalie_, although obviously it is not completely absent.
 § **77**. — Intercessions of saints for sinners and for saints (before), communion of saints and sinners, communion of saints and saints, efficacy of prayers and merits, reversibility of prayers and merits, in a sense reversibility of graces the intercessions of _Polyeucte_, the general theory, if I may say so, of intercession, several times presented, at least once expressly and as _ex professo_, and even several times, all these particular intercessions are not themselves, are still only the degrees, than the preparations, than the introductions (when even they are later), than the stools of this great anticipated intercession of Polyeucte for Pauline presents; this one, this supreme intercession gathers all the others; all the others announce it, and culminate in it. What makes the proper value of this intercession, its eminent value, its proper value and its value of representation, its proper value and its value of command, what goes beyond it itself, what goes beyond and enlarges the text, it is that it is itself and that it is more than itself, it is an ordinary prayer and at the same time, together it is already like an extraordinary prayer; it is a prayer of the earth, an ordinary prayer of the earth and at the same time it is already no longer a prayer of the earth, it is a prayer of the earth and already it is a prayer of heaven. It intervenes, it intercedes at the very heart of this tragic debate:
 
-_I am odious to you after having given myself!_
-##### POLYEUCT
-_Alas!_
-##### Pauline
-_How hard it is to get out of this, alas!   
-Even if he began a happy repentance,   
-That, forced as it is, I would find charms in it!   
-But courage, he is moved; I see tears flowing._
-##### POLYEUCTE
-_I pour it out, and would to God that by dint of pouring it out   
-This too hardened heart could at last be pierced!   
-The deplorable state in which I abandon you   
-Is well worthy of the tears that my love gives you;   
-And, if one can in heaven feel some pain.   
-I will weep there for you the excess of your misfortunes;   
-But if, in this abode of glory and light,   
+_I am odious to you after having given myself!_  
+##### POLYEUCT  
+_Alas!_  
+##### Pauline  
+_How hard it is to get out of this, alas!  
+Even if he began a happy repentance,  
+That, forced as it is, I would find charms in it!  
+But courage, he is moved; I see tears flowing._  
+##### POLYEUCTE  
+_I pour it out, and would to God that by dint of pouring it out  
+This too hardened heart could at last be pierced!  
+The deplorable state in which I abandon you  
+Is well worthy of the tears that my love gives you;  
+And, if one can in heaven feel some pain.  
+I will weep there for you the excess of your misfortunes;  
+But if, in this abode of glory and light,  
 This just and good God can suffer my prayer,  
-If he deigns to listen to a conjugal love,   
-On your blindness he will spread the Day.   
-Lord, from your bounties I must obtain it;   
-She has too many virtues not to be a Christian:   
-With too much merit it pleased you to form her,   
-Not to know you and not to love you,   
-To live in hell as an unfortunate slave,   
+If he deigns to listen to a conjugal love,  
+On your blindness he will spread the Day.  
+Lord, from your bounties I must obtain it;  
+She has too many virtues not to be a Christian:  
+With too much merit it pleased you to form her,  
+Not to know you and not to love you,  
+To live in hell as an unfortunate slave,  
 And under their sad Yoke- die as she is born._
 
 ##### PAULINE
@@ -1449,13 +1449,13 @@ I am, I remain your devoted
 	Par le monde volez,  
 	Et d'vn sifflant murmure  
 	L'ombrageuse verdure  
-	Doulcement esbranlez, _
+	Doulcement esbranlez, _  
 	_l’offre ces violettes.  
 	Ces lis & ces fleurettes,  
 	Et ces roses icy,  
 	Ces vermeillettes roses.  
 	Tout freschement écloses.  
-	Et ces œilletz aussi. _
+	Et ces œilletz aussi. _  
 	_De vostre doulce halaine  
 	Euentez ceste plaine,  
 	Euentez ce seiour :  

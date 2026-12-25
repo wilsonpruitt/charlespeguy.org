@@ -16,18 +16,18 @@ FETES vendons un franc
 
 eh ne LEE ONE =".
 
-Du même auteur, Calmann-Lévy éditeur, volumes à
-trois francs cinquante, en vente à la librairie des cahiers:
-Balthasar.
-Le Crime de Sylvestre Bonnard.
-L'Étui de nacre.
-Le Jardin d'Épicure.
-Jocaste et le chat maigre.
-Le Livre de mon ami.
-Le Lys rouge.
-Les Opinions de M. Jérôme Coignard.
-Le Puits de Sainte Claire.
-La Rôtisserie de la Reine Pédauque.
+Du même auteur, Calmann-Lévy éditeur, volumes à  
+trois francs cinquante, en vente à la librairie des cahiers:  
+Balthasar.  
+Le Crime de Sylvestre Bonnard.  
+L'Étui de nacre.  
+Le Jardin d'Épicure.  
+Jocaste et le chat maigre.  
+Le Livre de mon ami.  
+Le Lys rouge.  
+Les Opinions de M. Jérôme Coignard.  
+Le Puits de Sainte Claire.  
+La Rôtisserie de la Reine Pédauque.  
 La Vie littéraire, quatre volumes.
 
 de la Quinzaine

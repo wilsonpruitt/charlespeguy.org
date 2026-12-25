@@ -30,21 +30,21 @@ The drama that follows was written at the same time as the Dingley of Jerome and
 
 CHARACTERS
 
-LORD CLIFFORD, field marshal, 60 years old.
-SIR THOMAS MILES, surgeon-major, 65 years old.
-GRAHAM, general, 55 years old.
-SIMPSON, colonel, 55 years old.
-SIR LEWIS-BROWN, 50 years old.
-RICHARD CARNBY, 35 years old.
-THE PRESIDENT OF THE AFRICAN REPUBLIC, 70 years old.
-LAWRENCE, aide-de-camp to Lord Clifford, 25 to 30 years old.
-CLODDS, aide-de-camp to Lord Clifford, 25 to 30 years old.
-OWEN, soldier, 20 years old.
-ALAN, soldier, 20 years old.
-DEBORA ERASMUS DE WITT, 35 years old.
-NOEMI DE WITT, 65 years old.
-MRS. ISABEL SIMPSON, 45 years old.
-DAVID, son of Debora, 6 years old.
+LORD CLIFFORD, field marshal, 60 years old.  
+SIR THOMAS MILES, surgeon-major, 65 years old.  
+GRAHAM, general, 55 years old.  
+SIMPSON, colonel, 55 years old.  
+SIR LEWIS-BROWN, 50 years old.  
+RICHARD CARNBY, 35 years old.  
+THE PRESIDENT OF THE AFRICAN REPUBLIC, 70 years old.  
+LAWRENCE, aide-de-camp to Lord Clifford, 25 to 30 years old.  
+CLODDS, aide-de-camp to Lord Clifford, 25 to 30 years old.  
+OWEN, soldier, 20 years old.  
+ALAN, soldier, 20 years old.  
+DEBORA ERASMUS DE WITT, 35 years old.  
+NOEMI DE WITT, 65 years old.  
+MRS. ISABEL SIMPSON, 45 years old.  
+DAVID, son of Debora, 6 years old.  
 ENGLISH SOLDIERS, PRISONERS, WOMEN, BOER CHILDREN
 
 The scene, in 1902, at Christburg, in Africa.

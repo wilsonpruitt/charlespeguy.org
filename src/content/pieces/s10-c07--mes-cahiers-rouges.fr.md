@@ -155,10 +155,10 @@ le boulevard.
 L'ami Maitre, notre chef de bataillon des Enfants du
 — Père Duchêne.
 
-Où vas-tu?
-— Au Panthéon.
-Sont-ils loin?
-— Toujours rue Vavin, où Lisbonne (1) les arrète….
+Où vas-tu?  
+— Au Panthéon.  
+Sont-ils loin?  
+— Toujours rue Vavin, où Lisbonne (1) les arrète….  
 Nous longeons en causant le lycée Saint-Louis.
 
 (1) Lisbonne (Maxime), colonel fédéré. Blessé le 25 mai boulevard

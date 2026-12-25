@@ -164,11 +164,11 @@ finally and as a whole all the first thirty years of the life of Jesus, Jesus wo
 
 Simply. That is all that, in the system of M. Laudet, in the theology of M. Laudet, that is all of the life of Jesus that does not belong to us. That is all that falls away from the life of Jesus. That is all that in the theology of M. Laudet we have not the right to seize in the life of Jesus. So that M. Laudet retrenches from the Christian calendar, and even from the *Almanach des Postes et Télégraphes*, such as the postman of the Republic gave it to us for our New Year's gifts in the department of la Manche, at least the following feasts, (I am naturally following the calendar of 1911): (and certainly I do not exhaust them all): (I mean to say that certainly I do not exhaust their list): (far from it):
 
-First of January the Circumcision;
-6 January the Epiphany;
-2 February the Purification;
-25 March the Annunciation;
-24 June the Nativity of Saint John the Baptist;
+First of January the Circumcision;  
+6 January the Epiphany;  
+2 February the Purification;  
+25 March the Annunciation;  
+24 June the Nativity of Saint John the Baptist;  
 2 July the Visitation of the Virgin;
 
 perhaps 15 August the Assumption, for the assumption of the virgin does not appear to have been surrounded, as M. Laudet says, with great publicity;
@@ -781,9 +781,9 @@ There is an internal Christendom, an internal Christian which always the same be
 
 Cahiers de la Quinzaine. — Tuesday August first, 1911. — § 258. — It is true that our fidelities are no longer the deep grain. They have become the blue thistle of the sands. — *Now that my time wanes like a torch,*
 
-*And I think, listening to the bitter wind groan,*
-*And the wave at its most impassable;*
-*Summer laughs, and one sees on the edge of the sea*
+*And I think, listening to the bitter wind groan,*  
+*And the wave at its most impassable;*  
+*Summer laughs, and one sees on the edge of the sea*  
 *The blue thistle of the sands flower.*
 
 § 259. — He has therefore never heard say, he is totally ignorant of this expression: the Holy Family; a Holy Family. It is a ready-made expression, a habitual expression, to which one no longer even pays attention. If one decomposed it however, if one returned to its origin, to its point of formation, what a singular drawing-together of two words. That the family, that the simple family, (that the private consequently), should have been to this point consecrated sacred, consecrated holy, soldered sacred, that it should have been thus sacred sacred, that is what one does not consider, that is what one generally does not think enough about.
@@ -1401,11 +1401,11 @@ The sinner and the saint are two parts one may say equally integral, two pieces 
 
 He who is not Christian on the contrary, he who is not competent in Christendom, in matter of Christendom, he who is foreign is on the contrary he who is not a sinner, literally he who commits no sin. Who cannot commit any sin. Literally he who is a sinner, he who commits a sin is already Christian, is in this very fact Christian. One could almost say is a good Christian.
 
-*Ce non obstant qu'oncqnes rien ne valus.*
-*Les biens de vous, ma dame & ma maistresse.*
-*Sont trop plus grans que ne suis pécheresse,*
-*Sans lesquelz biens ame ne peut merir*
-*N'auoir les cieulx. je n'en suis iungleresse.*
+*Ce non obstant qu'oncqnes rien ne valus.*  
+*Les biens de vous, ma dame & ma maistresse.*  
+*Sont trop plus grans que ne suis pécheresse,*  
+*Sans lesquelz biens ame ne peut merir*  
+*N'auoir les cieulx. je n'en suis iungleresse.*  
 *En ceste foy ie vueil viure & mourir.*
 
 [Notwithstanding that I have never been worth anything. Your goods, my lady and my mistress, are far greater than I am a sinful woman, without which goods no soul can deserve nor have the heavens. I am no juggler about it. In this faith I wish to live and die.]

@@ -3223,9 +3223,9 @@ jeux des autres enfants, et la solitude développa en
 elle l'habitude de la réflexion. Ses premiers vers traduisent d'une façon touchante les émotions de la petite
 abandonnée :
 
-Mère, le jour finit, ta main doit être lasse;
-Laisse enfin ton travail; laisse que je embrasse!
-Je ne sais quoi me pèse et m'attriste aujourd'hui,
+Mère, le jour finit, ta main doit être lasse;  
+Laisse enfin ton travail; laisse que je embrasse!  
+Je ne sais quoi me pèse et m'attriste aujourd'hui,  
 : Viens, j'ai peur de la vie! O mère quel ennui!
 
 [p. 113] Tantôt j'ai vu partir mes petites compagnes….
@@ -3284,19 +3284,19 @@ plus belles odes de la poésie lyrique. »
 Il y a de beaux vers et surtout de beaux sentiments
 exprimés dans l'ode aux Poètes:
 
-.…. Aux cœurs désespérés rendez leur espérance,
-Sur le monde, à torrents, versez la vérité;
-Sapez l'iniquité jusque dans ses racines,
-Et replacez, vainqueurs, sur leur trône en ruines
-La Justice et l'Humanité.
-Pour moi, timide enfant, dans la foule perdue,
-Une tâche moins fière est donnée à mes jours;
-Moins fière, mais plus douce:
-Deux mères à chérir, deux amours à confondre,
-Des pleurs à partager, d'amers chagrins à fondre,
-Quelques tardives fleurs à faire épanouir;
-Protéger de mes mains une chère vieillesse,
-Et puis, dépôt sacré commis à ma tendresse,
+.…. Aux cœurs désespérés rendez leur espérance,  
+Sur le monde, à torrents, versez la vérité;  
+Sapez l'iniquité jusque dans ses racines,  
+Et replacez, vainqueurs, sur leur trône en ruines  
+La Justice et l'Humanité.  
+Pour moi, timide enfant, dans la foule perdue,  
+Une tâche moins fière est donnée à mes jours;  
+Moins fière, mais plus douce:  
+Deux mères à chérir, deux amours à confondre,  
+Des pleurs à partager, d'amers chagrins à fondre,  
+Quelques tardives fleurs à faire épanouir;  
+Protéger de mes mains une chère vieillesse,  
+Et puis, dépôt sacré commis à ma tendresse,  
 Un cœur souffrant à réjouir.
 
 [p. 115] Les plus illustres écrivains du temps, Lamartine et

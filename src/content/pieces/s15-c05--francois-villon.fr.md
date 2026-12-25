@@ -1391,39 +1391,39 @@ François Villon. de
 
 [p. 83] LE POVRE VILLON
 
-Au Charnier des Innocents,
-Dans l'éternel tourbillon
-Où roule toute la terre,
-Où tout s'en va pourrissant,
-Feuilles et fruits, fils et mère,
-Tu dors, Ô pauvre Villon:
-: C'est toi le plus innocent.
-Les chats fourrés glapissant,
-Sorbonne, ce corbillon
-D'ânes et d'oies tant altières.
-Les sots mîtrés, ni les cent
-Vertus, ni les cent vipères
-Ne te feront plus misère:
+Au Charnier des Innocents,  
+Dans l'éternel tourbillon  
+Où roule toute la terre,  
+Où tout s'en va pourrissant,  
+Feuilles et fruits, fils et mère,  
+Tu dors, Ô pauvre Villon:  
+: C'est toi le plus innocent.  
+Les chats fourrés glapissant,  
+Sorbonne, ce corbillon  
+D'ânes et d'oies tant altières.  
+Les sots mîtrés, ni les cent  
+Vertus, ni les cent vipères  
+Ne te feront plus misère:  
 C'est toi le plus innocent,
 
-[p. 84] Tous ceux qui furent paissant
-Un quignon de vie amère Dans les pleurs et la misère, Me
-Te chantent avec ta mère: CES
-Dors bien, mon pauvre Villon,
-C'est toi le plus innocent.
-Plus gras et plus pourrissant
-Dans leurs hautains pavillons,
-Les rois sont au cimetière;
-Leur chair pue et leur chef sent.:
-: Bonne nuit et bonne terre,
-Dors bien, mon pauvre Villon:
-C'est toi le plus innocent.
-Princes de l'or et du sang,
-Ici, au commun sillon.
-Vos Louvres n'ont plus de pierres; Le
-Le moindre est le plus puissant: «
-Plus que vous, il dure en terre!
-Dors bien, ô pauvre Villon:
+[p. 84] Tous ceux qui furent paissant  
+Un quignon de vie amère Dans les pleurs et la misère, Me  
+Te chantent avec ta mère: CES  
+Dors bien, mon pauvre Villon,  
+C'est toi le plus innocent.  
+Plus gras et plus pourrissant  
+Dans leurs hautains pavillons,  
+Les rois sont au cimetière;  
+Leur chair pue et leur chef sent.:  
+: Bonne nuit et bonne terre,  
+Dors bien, mon pauvre Villon:  
+C'est toi le plus innocent.  
+Princes de l'or et du sang,  
+Ici, au commun sillon.  
+Vos Louvres n'ont plus de pierres; Le  
+Le moindre est le plus puissant: «  
+Plus que vous, il dure en terre!  
+Dors bien, ô pauvre Villon:  
 C'est toi le plus innocent. LITE
 
 .

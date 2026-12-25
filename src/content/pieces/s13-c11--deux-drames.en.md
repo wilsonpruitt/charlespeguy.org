@@ -1023,63 +1023,63 @@ To Mademoiselle .....
 
 IF I WERE IN LOVE WITH YOU!
 
-If I were in love with you,
-In our hours of tête-à-tête
-My gaze, more tender and more sweet,
-Would unceasingly make a feast for you.
-If I were in love with you,
-There would come an adored minute
-When I would speak of those two follies
-That one knows not, but invents,
+If I were in love with you,  
+In our hours of tête-à-tête  
+My gaze, more tender and more sweet,  
+Would unceasingly make a feast for you.  
+If I were in love with you,  
+There would come an adored minute  
+When I would speak of those two follies  
+That one knows not, but invents,  
 If I were in love with you.
 
-If I were in love with you,
-At the moment when the sap rises,
-In May, month of newlyweds
-Where one loves, so they say,
-If I were in love with you,
-Just like a cat in the gutter
-I would think out some mi...a...ows!...
-To touch a soul of stone,
+If I were in love with you,  
+At the moment when the sap rises,  
+In May, month of newlyweds  
+Where one loves, so they say,  
+If I were in love with you,  
+Just like a cat in the gutter  
+I would think out some mi...a...ows!...  
+To touch a soul of stone,  
 If I were in love with you.
 
-If I were in love with you,
-Of your arms and their tenderness
-I would want to make halters
-That would imprison me without cease.
-If I were in love with you,
-Your eyes with their divine caresses
-Would be my treasures, my jewels,
-And I would count up my riches
+If I were in love with you,  
+Of your arms and their tenderness  
+I would want to make halters  
+That would imprison me without cease.  
+If I were in love with you,  
+Your eyes with their divine caresses  
+Would be my treasures, my jewels,  
+And I would count up my riches  
 If I were in love with you.
 
-If I were in love with you,
-With a senseless ardor
-Perhaps I would be jealous
-Of a glance or of a thought,
-But however severe you might be,
-I would find, to be absolved,
-Some good means, I hope,
+If I were in love with you,  
+With a senseless ardor  
+Perhaps I would be jealous  
+Of a glance or of a thought,  
+But however severe you might be,  
+I would find, to be absolved,  
+Some good means, I hope,  
 If I were in love with you.
 
-If I were in love with you,
-When some desire takes hold of me,
-My mind topsy-turvy
-Near you would beat the country.
-If I were in love with you,
-I would excite you, perhaps,
-Justifying your wrath,
-To throw me out the window,
+If I were in love with you,  
+When some desire takes hold of me,  
+My mind topsy-turvy  
+Near you would beat the country.  
+If I were in love with you,  
+I would excite you, perhaps,  
+Justifying your wrath,  
+To throw me out the window,  
 If I were in love with you.
 
-If I were in love with you,
-In my arm, cradling you bent over,
-I would hold you on my knees
-Smiling and half-reclined.
-If I were in love with you,
-At the hour of greyer tints,
-Perhaps toward the bolts...
-But hush! I would do... silly things
+If I were in love with you,  
+In my arm, cradling you bent over,  
+I would hold you on my knees  
+Smiling and half-reclined.  
+If I were in love with you,  
+At the hour of greyer tints,  
+Perhaps toward the bolts...  
+But hush! I would do... silly things  
 If I were in love with you.
 
 THE DROP OF INK
@@ -1091,156 +1091,156 @@ There are practical men.
 
 1
 
-My pen took from the inkwell
-The drop of ink I see,
-What will you become, black pearl?
-Tell me what is passing in you?
-I shall obey you, my poet.
-I am the great and the banal,
-Blasphemy and the cry of feast,
+My pen took from the inkwell  
+The drop of ink I see,  
+What will you become, black pearl?  
+Tell me what is passing in you?  
+I shall obey you, my poet.  
+I am the great and the banal,  
+Blasphemy and the cry of feast,  
 I am both Good and Evil!
 
 2
 
-Let us speak of God; that is the principle.
-Do you wish to pray or to blaspheme?
-He is: from him all things partake;
-We must know him and love him.
-He is not; wise is he who denies him;
-Reason condemns faith,
-The word God, with nothing to support it,
+Let us speak of God; that is the principle.  
+Do you wish to pray or to blaspheme?  
+He is: from him all things partake;  
+We must know him and love him.  
+He is not; wise is he who denies him;  
+Reason condemns faith,  
+The word God, with nothing to support it,  
 Is but a crown without a king!
 
 3
 
-Science enlightens the world;
-Let us carry its book wide open!
-Let its ray, deep gleam,
-Shine, illuminate openly! —
-Science harms us, my sisters;
-It emancipates minds:
-Let us know to put out the lights,
+Science enlightens the world;  
+Let us carry its book wide open!  
+Let its ray, deep gleam,  
+Shine, illuminate openly! —  
+Science harms us, my sisters;  
+It emancipates minds:  
+Let us know to put out the lights,  
 The efforts, the impulses, the noises!
 
 4
 
-Each for all! That is the device
-Which must rule humanity.
-To each his portion of the cold wind
-And of your hard bread, Charity! —
-Each for himself. The beggars are droll...
-I have earned my roof, my clothes,
-Furs for my shoulders,
+Each for all! That is the device  
+Which must rule humanity.  
+To each his portion of the cold wind  
+And of your hard bread, Charity! —  
+Each for himself. The beggars are droll...  
+I have earned my roof, my clothes,  
+Furs for my shoulders,  
 They have known how to earn nothing: too bad!
 
 5
 
-When our poverty hides itself
-Under the long folds of a proud rag,
-Let us never let a stain be seen
-Through the holes of the cloak!
-I take my good where I find it...
-A great fool who does not act so
-I am honest, I prove it,
+When our poverty hides itself  
+Under the long folds of a proud rag,  
+Let us never let a stain be seen  
+Through the holes of the cloak!  
+I take my good where I find it...  
+A great fool who does not act so  
+I am honest, I prove it,  
 Nothing is clearer: I have succeeded!
 
 6
 
-To marry! Courage and joy!...
-Two together is to seek one's happiness;
-Two together is to struggle in the way;
+To marry! Courage and joy!...  
+Two together is to seek one's happiness;  
+Two together is to struggle in the way;  
 Two together is to keep one's honor!
 
-A contract. It is an invoice
-That each spouse acquits at the bottom...
-A name is worth so much... But the bride
+A contract. It is an invoice  
+That each spouse acquits at the bottom...  
+A name is worth so much... But the bride  
 Gives in addition her body as makeweight...
 
 7
 
-Love is the blood of our being,
-Divine association...
-The soul of the child to be born...
-It is almost a creation! —
-All is sold! Everyone is for sale...
-For him who has succeeded in the marketplace.
-Let us buy; but let us know to take from it
+Love is the blood of our being,  
+Divine association...  
+The soul of the child to be born...  
+It is almost a creation! —  
+All is sold! Everyone is for sale...  
+For him who has succeeded in the marketplace.  
+Let us buy; but let us know to take from it  
 Only the pleasure... or the profit.
 
 8
 
-I can still, O my Poet;
-I can still sign with one stroke
-The order to the executioner for a head,
-Or endorse the warrant of Jean Huss!
-All is sold, of the martyr one mutilates,
-Glorifying the blighted name,
-With the one word: Gospel,
+I can still, O my Poet;  
+I can still sign with one stroke  
+The order to the executioner for a head,  
+Or endorse the warrant of Jean Huss!  
+All is sold, of the martyr one mutilates,  
+Glorifying the blighted name,  
+With the one word: Gospel,  
 Make a Cross of a pillory!
 
 9
 
-Thus spoke the black pearl;
-Then it said: Your plan conceived,
-Write: I shall be your history!
-The work is the man unwittingly!
-O Jew of thought
-Take care, for you shall remain...
-For, your existence past,
+Thus spoke the black pearl;  
+Then it said: Your plan conceived,  
+Write: I shall be your history!  
+The work is the man unwittingly!  
+O Jew of thought  
+Take care, for you shall remain...  
+For, your existence past,  
 Glorious, Cursed, you shall live!
 
 THE DANCE OF MEMORIES
 
-Tongs in hand I dream,
-And while stirring my fire,
-At the memory that rises from it
-I am going to say a last adieu...
-What do I see there? It is my Lisette,
-Gentle sprite of the hearth
-Who, with vapor of cigarette
+Tongs in hand I dream,  
+And while stirring my fire,  
+At the memory that rises from it  
+I am going to say a last adieu...  
+What do I see there? It is my Lisette,  
+Gentle sprite of the hearth  
+Who, with vapor of cigarette  
 Veils her coquettish face.
 
-Dance, dance (bis)
-Dance, dance, dear memory,
-Dance, dance (bis)
+Dance, dance (bis)  
+Dance, dance, dear memory,  
+Dance, dance (bis)  
 Into my wicked heart you come to bless!
 
-Lisette, the weather is superb:
-To Romainville! A cervelas sausage!
-Our tablecloth, for us, was the grass,
-And the cabinet, the lilacs.
-Then, coming back from Romainville,
-Of bootees and the corset,
-In ardor, my unskilled hand
+Lisette, the weather is superb:  
+To Romainville! A cervelas sausage!  
+Our tablecloth, for us, was the grass,  
+And the cabinet, the lilacs.  
+Then, coming back from Romainville,  
+Of bootees and the corset,  
+In ardor, my unskilled hand  
 Made the lace crack.
 
-Dance, dance (bis)
+Dance, dance (bis)  
 Dance, my joyous memories, etc...
 
-Do you remember the garret
-With its refrains of gaiety,
-And then, the sun that ventured
-Toward you, its impudent gaze?
-When in its indiscreet search
-It came, kissing your white breasts,
-Teasing you on your little bed,
+Do you remember the garret  
+With its refrains of gaiety,  
+And then, the sun that ventured  
+Toward you, its impudent gaze?  
+When in its indiscreet search  
+It came, kissing your white breasts,  
+Teasing you on your little bed,  
 Ah! what cries, what childish laughter!
 
-Dance, dance (bis)
+Dance, dance (bis)  
 Dance, amorous memories, etc.
 
-But one day, where then is Lisette?
-Where then is she? And all falls silent.
-Last word of my daisy,
-My mistress was abandoning me!
-In the sky my star hides itself...
-My sad happiness flew away,
-And gently, on my moustache
+But one day, where then is Lisette?  
+Where then is she? And all falls silent.  
+Last word of my daisy,  
+My mistress was abandoning me!  
+In the sky my star hides itself...  
+My sad happiness flew away,  
+And gently, on my moustache  
 My first tear ran down...
 
-Dance, dance (bis)
-You have taught me to suffer.
-Dance, dance (bis)
+Dance, dance (bis)  
+You have taught me to suffer.  
+Dance, dance (bis)  
 My heart wishes still to bless you...
 
 1867.
@@ -1498,9 +1498,9 @@ tracks. Below, the corpses were picked up, piled on open wagons, and transported
 
 The underlined name is that of a member of the Commune.
 
-Cassé (Germain). — 84.       Proust (Antonin). — 77.
-Castagnary. — 86.            Slom (André). — 23.
-Dereure. — 53.               Tibaldi. — 66.
+Cassé (Germain). — 84.       Proust (Antonin). — 77.  
+Castagnary. — 86.            Slom (André). — 23.  
+Dereure. — 53.               Tibaldi. — 66.  
 Monteil (Edgar). — 26.
 
 #### INDEX ALPHABÉTIQUE GÉNÉRAL DES NOMS PROPRES CITÉS
@@ -1672,9 +1672,9 @@ Vaillant. — 57. 64. 110. 172.    Washburne. — 172. 173. 174. 175.
 
 #### TABLE OF THIS CAHIER
 
-                                                          PAGES
-BY THE SAME AUTHOR in the Cahiers de la Quinzaine...      5
-MAXIME VUILLAUME. — my red notebooks                      7
+                                                          PAGES  
+BY THE SAME AUTHOR in the Cahiers de la Quinzaine...      5  
+MAXIME VUILLAUME. — my red notebooks                      7  
 VIII. — two dramas                                        9
 
 Gustave Chaudey                                          11
@@ -1834,9 +1834,9 @@ those of exile;
 MY FRIEND THE COLONEL; — Geneva;
 OLD GAILLARD; — Geneva;
 
-SUNDAY AT THE FRONTIER; — Geneva;
-PROTOT; — Geneva;
-BIRDS OF PASSAGE; — Lausanne;
+SUNDAY AT THE FRONTIER; — Geneva;  
+PROTOT; — Geneva;  
+BIRDS OF PASSAGE; — Lausanne;  
 EUGÈNE VERMERSCH; — Altorf.
 
 V. — through the revolted city;

@@ -11,11 +11,11 @@ sourceProvenance: "Ported from charlespeguy.com/src/content/translations/s03-c04
 
 JEAN JAURÈS
 
-The Rural Movement
-A Necessary Revision
-Revolutionary Evolution
-The Goal
-Socialism and Life
+The Rural Movement  
+A Necessary Revision  
+Revolutionary Evolution  
+The Goal  
+Socialism and Life  
 On Individual Property
 
 CAHIERS DE LA QUINZAINE
@@ -35,11 +35,11 @@ We ask those of our subscribers who might find on the quais old copies, even iso
 
 JEAN JAURÈS
 
-The Rural Movement
-A Necessary Revision
-Revolutionary Evolution
-The Goal
-Socialism and Life
+The Rural Movement  
+A Necessary Revision  
+Revolutionary Evolution  
+The Goal  
+Socialism and Life  
 On Individual Property
 
 CAHIERS DE LA QUINZAINE
@@ -90,23 +90,23 @@ By JEAN JAURÈS
 
 One thick quarto volume of 768 pages, 115 engravings of the period from original documents, 25 facsimiles of autographs. Published by Jules Rouff and Company, Cloître-Saint-Honoré. 40 francs.
 
-The table of chapters is arranged as follows:
-Introduction. Municipal life.
-Causes of the Revolution. The national properties.
-The elections and the cahiers. The Civil Constitution of the Clergy.
-Revolutionary days (June 26, July 14, October 5 and 6). The Federation.
-Laws of organization. The parties and the classes in 1791.
+The table of chapters is arranged as follows:  
+Introduction. Municipal life.  
+Causes of the Revolution. The national properties.  
+The elections and the cahiers. The Civil Constitution of the Clergy.  
+Revolutionary days (June 26, July 14, October 5 and 6). The Federation.  
+Laws of organization. The parties and the classes in 1791.  
 The flight to Varennes.
 
 8, rue de la Sorbonne, Paris
 
 JEAN JAURÈS
 
-The Rural Movement
-A Necessary Revision
-Revolutionary Evolution
-The Goal
-Socialism and Life
+The Rural Movement  
+A Necessary Revision  
+Revolutionary Evolution  
+The Goal  
+Socialism and Life  
 On Individual Property
 
 ÉDITIONS DES CAHIERS

@@ -49,13 +49,13 @@ ARTICLE 82. -- The Secretary General, the head of the education service, the adm
 Done at Tananarive, January 25, 1904.
 GALLIENI.
 
-Certified:
-The Director of Financial Control,
+Certified:  
+The Director of Financial Control,  
 FILLON.
 
-By the Governor General:
-The Chief Administrator serving as
-Secretary General,
+By the Governor General:  
+The Chief Administrator serving as  
+Secretary General,  
 VERGNES.
 
 (*Journal Officiel de Madagascar et dependances*, January 27, 1904)

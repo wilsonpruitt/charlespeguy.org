@@ -49,41 +49,41 @@ The author has here sought moral truth more than anecdotal truth. He believed it
 
 This play was first performed at the Théâtre de la Renaissance-Gémier, March 21, 1902, with the following cast:
 
-LA CONTAT — Mme Andrée Mégard
-LUCILE DUPLESSIS — Jane Heller
-MAMAN BOUJU — Renée Bussy
-FIRST WOMAN OF THE PEOPLE — Marcelle Jullien
-SECOND WOMAN OF THE PEOPLE — Jeanne Lion
-FIRST GIRL — Dinard
-SECOND GIRL — Hélène Milton
-THIRD GIRL — Delage
-A YOUNG GIRL — Renée Leduc
-LITTLE JULIE — la petite Marcelle
-HOCHE — MM. Gémier
-HULIN — Arvel
-MARAT — Beaulieu
-CAMILLE DESMOULINS — Capellani
-VINTIMILLE — Lenormant
-DE LAUNEY — Frédal
-THE MAN ON GUARD — Maxence
-GONCHON — Baudoin
-DE FLUE — Mosnier
-BÉQUART — Berthier
-ROBESPIERRE — Godeau
-A MANIAC — Jehan Adès
-A PORTER — Jarrier
-A NOTARY — Courcelles
-A FRENCH GUARD — Cailloux
-A STUDENT — Laforêt
-A BEGGAR — Edmond Bauer
-A MERCHANT — Gorieux
-FIRST NEWSPAPER CRIER — Bertin
-SECOND NEWSPAPER CRIER — Mallet
-AN ABBÉ — Keller
-FIRST BOURGEOIS — Thoulouze
-SECOND BOURGEOIS — Ludwig
-THIRD BOURGEOIS — Schells
-FOURTH BOURGEOIS — Regnier
+LA CONTAT — Mme Andrée Mégard  
+LUCILE DUPLESSIS — Jane Heller  
+MAMAN BOUJU — Renée Bussy  
+FIRST WOMAN OF THE PEOPLE — Marcelle Jullien  
+SECOND WOMAN OF THE PEOPLE — Jeanne Lion  
+FIRST GIRL — Dinard  
+SECOND GIRL — Hélène Milton  
+THIRD GIRL — Delage  
+A YOUNG GIRL — Renée Leduc  
+LITTLE JULIE — la petite Marcelle  
+HOCHE — MM. Gémier  
+HULIN — Arvel  
+MARAT — Beaulieu  
+CAMILLE DESMOULINS — Capellani  
+VINTIMILLE — Lenormant  
+DE LAUNEY — Frédal  
+THE MAN ON GUARD — Maxence  
+GONCHON — Baudoin  
+DE FLUE — Mosnier  
+BÉQUART — Berthier  
+ROBESPIERRE — Godeau  
+A MANIAC — Jehan Adès  
+A PORTER — Jarrier  
+A NOTARY — Courcelles  
+A FRENCH GUARD — Cailloux  
+A STUDENT — Laforêt  
+A BEGGAR — Edmond Bauer  
+A MERCHANT — Gorieux  
+FIRST NEWSPAPER CRIER — Bertin  
+SECOND NEWSPAPER CRIER — Mallet  
+AN ABBÉ — Keller  
+FIRST BOURGEOIS — Thoulouze  
+SECOND BOURGEOIS — Ludwig  
+THIRD BOURGEOIS — Schells  
+FOURTH BOURGEOIS — Regnier  
 Incidental music by M. Julien Tiersot
 
 ---
@@ -115,20 +115,20 @@ MARIE-LOUISE BOUJU, vegetable seller, 65 years old.
 
 (1) The roles of Cloots and Fauchet are cut in performance.
 
-A WOMAN OF THE PEOPLE, Julie's mother;
-A LITTLE BOY OF SEVEN;
-A PORTER;
-A MANIAC;
-A STUDENT;
-A NOTARY;
-NEWSPAPER SELLERS;
-MERCHANTS OF THE PALAIS-ROYAL;
-GIRLS OF THE PALAIS-ROYAL;
-FRENCH GUARDS;
-INVALIDES;
-SWISS;
-Idlers, strollers, dandies;
-Workers, beggars, women of the people, children:
+A WOMAN OF THE PEOPLE, Julie's mother;  
+A LITTLE BOY OF SEVEN;  
+A PORTER;  
+A MANIAC;  
+A STUDENT;  
+A NOTARY;  
+NEWSPAPER SELLERS;  
+MERCHANTS OF THE PALAIS-ROYAL;  
+GIRLS OF THE PALAIS-ROYAL;  
+FRENCH GUARDS;  
+INVALIDES;  
+SWISS;  
+Idlers, strollers, dandies;  
+Workers, beggars, women of the people, children:  
 all classes; all ages.
 
 ---
@@ -1674,14 +1674,14 @@ LA CONTAT. I like it. I'll have you. — Let's go fight!
 
 *She snatches a musket from her neighbor, and declaims to the people, with joyful enthusiasm, a few lines from* Cinna.
 
-*Fear not success that stains thy memory!*
-*The good and ill alike augment thy glory;*
-*And in such a design, failure's mere cost*
-*Risks but thy life, and not thine honor lost.*
-*Look on the fate of Brutus and of Cassius:*
-*Is the splendor of their name thereby obscured?*
-*Did they die wholly with their great designs?*
-*Are they not counted still among the last of Romans?*
+*Fear not success that stains thy memory!*  
+*The good and ill alike augment thy glory;*  
+*And in such a design, failure's mere cost*  
+*Risks but thy life, and not thine honor lost.*  
+*Look on the fate of Brutus and of Cassius:*  
+*Is the splendor of their name thereby obscured?*  
+*Did they die wholly with their great designs?*  
+*Are they not counted still among the last of Romans?*  
 *Go march in their steps where honor calls thee!*
 
 *She throws herself into the ranks of the people, who burst into applause.*

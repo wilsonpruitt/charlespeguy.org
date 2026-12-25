@@ -22,24 +22,24 @@ We are putting this cahier into the trade. We sell it for one franc.
 
 By the same author, Calmann-Levy publisher, volumes at three francs fifty, on sale at the bookshop of the cahiers:
 
-Balthasar.
-The Crime of Sylvestre Bonnard.
-The Mother-of-Pearl Case.
-The Garden of Epicurus.
-Jocasta and the Lean Cat.
-My Friend's Book.
-The Red Lily.
-The Opinions of Jerome Coignard.
-The Well of Saint Clare.
-The Rotisserie of Queen Pedauque.
-Thais.
+Balthasar.  
+The Crime of Sylvestre Bonnard.  
+The Mother-of-Pearl Case.  
+The Garden of Epicurus.  
+Jocasta and the Lean Cat.  
+My Friend's Book.  
+The Red Lily.  
+The Opinions of Jerome Coignard.  
+The Well of Saint Clare.  
+The Rotisserie of Queen Pedauque.  
+Thais.  
 The Literary Life, four volumes.
 
 CONTEMPORARY HISTORY
 
-I. The Elm on the Mall.
-II. The Wicker Mannequin.
-III. The Amethyst Ring.
+I. The Elm on the Mall.  
+II. The Wicker Mannequin.  
+III. The Amethyst Ring.  
 IV. Monsieur Bergeret in Paris.
 
 In the third cahier of the first series, dated February 5, 1900, now out of print, we published, from the newspapers of Thursday November 23, 1899, the speech given by Anatole France at the inauguration of Emancipation, the popular university of the fifteenth arrondissement. We reproduce this speech today:

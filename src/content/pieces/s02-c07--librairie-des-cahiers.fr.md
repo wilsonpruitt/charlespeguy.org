@@ -421,9 +421,9 @@ dans l'Aurore du 28 mai 1898, des 23, 24 et 31 janvier 1900.
 La préface du volume a été publiée dans l'Aurore
 du samedi 16 février 1901.
 
-Pris dans nos bureaux ou franco
-Franco à domicile en province ou à l'étranger:.
-Seul ou dans une commande inférieure
+Pris dans nos bureaux ou franco  
+Franco à domicile en province ou à l'étranger:.  
+Seul ou dans une commande inférieure  
 Dans une commande égale ou supérieure
 
 Cette confrontation devait passer dans la première

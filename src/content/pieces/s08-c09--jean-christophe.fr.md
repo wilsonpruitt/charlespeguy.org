@@ -237,9 +237,9 @@ le cœur et le rend triste ! »
 
 Christophe communiquait à ces pensées une jeune ardeur intrépide, dont le rire héroïque s'épanouissait dans ces derniers vers confiants et naïfs :
 
-*Bist du doch nicht Regente,*
-*Der alles führen soll,*
-*Gott sitzt im Regimente,*
+*Bist du doch nicht Regente,*  
+*Der alles führen soll,*  
+*Gott sitzt im Regimente,*  
 *Und führet alles wohl.*
 
 « Ce n'est pas toi, voyons ! qui règnes
@@ -249,14 +249,14 @@ et mène tout comme il faut ! »
 
 Et lorsque venait cette strophe de superbe défi, qu'il avait, avec son insolence de jeune barbare, arrachée tranquillement de sa place primitive dans l'ensemble du poème, pour en faire la conclusion de son *Lied :*
 
-*Und ob gleich alle Teufel*
-*Hier wollten widerstehn,*
-*So wird doch ohne Zweifel*
+*Und ob gleich alle Teufel*  
+*Hier wollten widerstehn,*  
+*So wird doch ohne Zweifel*  
 *Gott nicht zurücke gehn :*
 
-[p. 304] *Was er ihm vorgenommen,*
-*Und was er haben will,*
-*Das muss doch endlich kommen*
+[p. 304] *Was er ihm vorgenommen,*  
+*Und was er haben will,*  
+*Das muss doch endlich kommen*  
 *Zu seinem Zweck und Ziel.*
 
 « Et quand bien même tous les diables

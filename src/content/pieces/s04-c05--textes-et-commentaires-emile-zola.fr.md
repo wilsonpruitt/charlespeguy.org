@@ -2311,15 +2311,15 @@ Page 77, ligne 6: leur siège, est évidemment...;
 Page 77, ligne 8: guerre, il est donc coupable; et
 nous, ;
 
-Page 77, ligne 10: or, nous savons...;
+Page 77, ligne 10: or, nous savons...;  
 Page 77, ligne 13: inique, qui….:
 
-Page 77, ligne 24: peuple, et nous...;
-Page 78, ligne 8: innocent sans que.….;
-Page 78, ligne 13:
-Dreyfus.
-Quel coup...
-Page 79, ligne 19: crime, enfin, que...;
+Page 77, ligne 24: peuple, et nous...;  
+Page 78, ligne 8: innocent sans que.….;  
+Page 78, ligne 13:  
+Dreyfus.  
+Quel coup...  
+Page 79, ligne 19: crime, enfin, que...;  
 Page 80, ligne 10: d'autant plus que...
 
 [p. 86] Pour constituer la bibliographie que l'on va lire, nous
@@ -3074,14 +3074,14 @@ Voici mes études. On les jugera.
 E. Z.
 Ce volume contient Théâtre classique ; Victor Hugo; Émile Augier ;
 
-Alexandre Dumas fils; Victorien Sardou ;
-Eugène Labiche ;
-Meilhac et Halévy; Edmond Gondinet; Édouard Pailleron; Adolphe d'Ennery;
-Théodore Barrière ;
-Octave Feuillet ;
-George Sand;
-Théodore de Banville;
-Edmond et Jules de Goncourt;
+Alexandre Dumas fils; Victorien Sardou ;  
+Eugène Labiche ;  
+Meilhac et Halévy; Edmond Gondinet; Édouard Pailleron; Adolphe d'Ennery;  
+Théodore Barrière ;  
+Octave Feuillet ;  
+George Sand;  
+Théodore de Banville;  
+Edmond et Jules de Goncourt;  
 Alphonse Daudet; Erckmann-Chatrian.
 
 [p. 110] Documents littéraires, études et portraits, édition
@@ -3225,40 +3225,40 @@ Ce volume contient Un homme très fort..
 Les trente-six Républiques.
 Le parti de C l'indignation.
 
-[p. 114] L'encre et le sang.
-Victor Hugo.
-Impuissance de la critique.;
-Futur ministre.
-Un bourgeois.
-Une statue pour Balzac.
-Gambetta.
-Bêtise.
-Monsieur le comte.
-Le naturalisme.
-La fille au théâtre.
-Nana.
-Comment elles poussent.
-L'adultère dans la bourgeoisie.
-Femmes honnêtes.
-Le divorce et la littérature.
-Un cadavre récalcitrant.
-Edmond de Goncourt.
-La République en Russie.
-La politique expérimentale.
-Notre École Normale.
-Céard et Huysmans.
-Nos hommes d'esprit.
-Émile de Girardin.
-Protestantisme.
-Réponse aux protestants.
-Hugo et Littré.
-Souveraineté des lettres.
-Alexis et Maupassant.
-Pro domo mea.
-Le suffrage universel.
+[p. 114] L'encre et le sang.  
+Victor Hugo.  
+Impuissance de la critique.;  
+Futur ministre.  
+Un bourgeois.  
+Une statue pour Balzac.  
+Gambetta.  
+Bêtise.  
+Monsieur le comte.  
+Le naturalisme.  
+La fille au théâtre.  
+Nana.  
+Comment elles poussent.  
+L'adultère dans la bourgeoisie.  
+Femmes honnêtes.  
+Le divorce et la littérature.  
+Un cadavre récalcitrant.  
+Edmond de Goncourt.  
+La République en Russie.  
+La politique expérimentale.  
+Notre École Normale.  
+Céard et Huysmans.  
+Nos hommes d'esprit.  
+Émile de Girardin.  
+Protestantisme.  
+Réponse aux protestants.  
+Hugo et Littré.  
+Souveraineté des lettres.  
+Alexis et Maupassant.  
+Pro domo mea.  
+Le suffrage universel.  
 Pluie de couronnes.
 
-[p. 115] Esclaves ivres.
+[p. 115] Esclaves ivres.  
 La démocratie. Alphonse Daudet. Adieux.
 
 Nouvelle campagne, 1896, édition complète en un volume, 298 pages Tous les articles réunis dans ce volume ont paru dans le
@@ -3359,12 +3359,12 @@ les quelques documents de mon action personnelle, dont
 j'ai tenu à laisser le recueil à l'Histoire, à la Justice de
 demain.
 
-Paris, le premier février 1901.
+Paris, le premier février 1901.  
 [p. 118] Émize ZOLA
 
-M. Scheurer-Kestner, article paru dans le Figaro du 25 novembre 1897;
-Le Syndicat, dans le Figaro du premier décembre
-Procès-Verbal, dans le Figaro du 5 décembre 1897;
+M. Scheurer-Kestner, article paru dans le Figaro du 25 novembre 1897;  
+Le Syndicat, dans le Figaro du premier décembre  
+Procès-Verbal, dans le Figaro du 5 décembre 1897;  
 Lettre à la Jeunesse, brochure publiée le 14 décembre 1897;
 
 Lettre à la France, brochure publiée le 6 janvier 1898;
@@ -4016,11 +4016,11 @@ le petit bleu;
 la double boucle;
 Henry;
 
-Scheurer-Kestner La collusion;
-Appendice. — Henry et les cornets;
-Boisdeffre et Picquart;
-Le testament de Picquart;
-Ma visite chez Lebon;
+Scheurer-Kestner La collusion;  
+Appendice. — Henry et les cornets;  
+Boisdeffre et Picquart;  
+Le testament de Picquart;  
+Ma visite chez Lebon;  
 Les télégrammes Blanche-et Speranza.
 
 Dans le dixième cahier de la deuxième série, cahier

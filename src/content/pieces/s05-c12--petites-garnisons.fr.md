@@ -444,10 +444,10 @@ Vive l'union de tous les bons Français, de tous les patriotes, de tous les a vr
 
 A bas les Dreyfusards!
 
-A bas le Ministère!
-Christian d'ELVA,
-Maire de Changé,
-Conseiller général de Laval-Ouest,
+A bas le Ministère!  
+Christian d'ELVA,  
+Maire de Changé,  
+Conseiller général de Laval-Ouest,  
 Député de la Mayenne.
 
 Il n'y a peut-être pas eu dans toute la France une proclamation aux électeurs plus bête et en même temps plus cavalière et méprisante que celle du comte d'Elva: pas une idée; pas l'indication du moindre projet de réforme; un appel brutal au fanatisme, à l'intolérance, à la stupide crédulité.
@@ -1042,64 +1042,64 @@ Une agréable surprise était réservée à la nombreuse assistance. Un chanteur
 
 TRINITÉ RÉPUBLICAINE
 
-Qu'un chant, qu'un hymne d'hyménée
-Vous accueille, jeunes époux!
-Tous deux, bienvenus parmi nous,
-Unissez votre destinée;
+Qu'un chant, qu'un hymne d'hyménée  
+Vous accueille, jeunes époux!  
+Tous deux, bienvenus parmi nous,  
+Unissez votre destinée;  
 Échangez vos serments si doux.
 
-Planant sur l'enceinte où nous sommes,
-Maison de tous les citoyens,
-Celle qui délivre les hommes
-Veut sur vous répandre ses biens.
-La *Liberté*, bonne déesse,
-Qui rendit vos liens plus légers,
-De tous ses dons vous fait largesse,
+Planant sur l'enceinte où nous sommes,  
+Maison de tous les citoyens,  
+Celle qui délivre les hommes  
+Veut sur vous répandre ses biens.  
+La *Liberté*, bonne déesse,  
+Qui rendit vos liens plus légers,  
+De tous ses dons vous fait largesse,  
 En dépit des vieux préjugés.
 
-Qu'importe qu'un nuage passe
-Dans l'azur de votre beau ciel;
-L'amour ailé soudain l'efface,
-Là-haut de son souffle immortel.
-Chacun de vous en dot apporte
-Cœur généreux, droite raison ;
-Le bonheur qui frappe à la porte,
+Qu'importe qu'un nuage passe  
+Dans l'azur de votre beau ciel;  
+L'amour ailé soudain l'efface,  
+Là-haut de son souffle immortel.  
+Chacun de vous en dot apporte  
+Cœur généreux, droite raison ;  
+Le bonheur qui frappe à la porte,  
 Restera dans votre maison.
 
-Quittant sa demeure éthérée,
-On voit descendre dans ces lieux,
-L'*Égalité* de nos aïeux.
-La plus noble de leurs conquêtes,
-Sans entre vous faire aucun choix,
-Sous son niveau plaçant vos têtes,
+Quittant sa demeure éthérée,  
+On voit descendre dans ces lieux,  
+L'*Égalité* de nos aïeux.  
+La plus noble de leurs conquêtes,  
+Sans entre vous faire aucun choix,  
+Sous son niveau plaçant vos têtes,  
 Vous dit: « Ayez les mêmes droits. »
 
-[p. 120] Oui, l'homme, ainsi que sa compagne,
-Du foyer sont les souverains;
-Le sceptre d'or de Charlemagne
-Aujourd'hui brille dans leurs mains.
-Ils règnent sur un petit monde,
-Sans jalousie et sans orgueil;
-Une paix aimable et féconde
+[p. 120] Oui, l'homme, ainsi que sa compagne,  
+Du foyer sont les souverains;  
+Le sceptre d'or de Charlemagne  
+Aujourd'hui brille dans leurs mains.  
+Ils règnent sur un petit monde,  
+Sans jalousie et sans orgueil;  
+Une paix aimable et féconde  
 Leur sourit de loin sur leur seuil.
 
-Vers vous, enfin, grave et sereine,
-S'avance une dernière sœur:
-La Trinité républicaine
-Se complète dans sa splendeur.
-« Aimez et soutenez vos frères, »
-Soupire la *Fraternité*;
-«
-if. Calmons les maux et les misères,
+Vers vous, enfin, grave et sereine,  
+S'avance une dernière sœur:  
+La Trinité républicaine  
+Se complète dans sa splendeur.  
+« Aimez et soutenez vos frères, »  
+Soupire la *Fraternité*;  
+«  
+if. Calmons les maux et les misères,  
 Pour l'amour de l'humanité. »
 
-Devant vos pas s'ouvre la vie,
-Aux horizons mystérieux ;
-Elle n'est point toujours fleurie,
-La route que fixent vos yeux.
-Mais pour marcher sans qu'on chancelle,
-Et sans jamais se désunir,
-Vous aurez, ô couple fidèle.
+Devant vos pas s'ouvre la vie,  
+Aux horizons mystérieux ;  
+Elle n'est point toujours fleurie,  
+La route que fixent vos yeux.  
+Mais pour marcher sans qu'on chancelle,  
+Et sans jamais se désunir,  
+Vous aurez, ô couple fidèle.  
 De ce beau jour le souvenir.
 
 M. le maire procède à la remise de l'anneau nuptial aux nouveaux époux et prononce l'allocution suivante, que nous sommes heureux de publier:

@@ -690,20 +690,20 @@ Nous n'avons pas notre vrai prix d'abonnement. Notre prix de l'abonnement ordina
 
 D'autre part nos dépenses sont exagérées. Nos séries sont beaucoup trop épaisses. Quand nous avons fixé ce prix de l'abonnement ordinaire à vingt francs, (lui-même depuis, aujourd'hui devenu insuffisant), nous [p. 72] nous engagions à donner pour le prix de cet abonnement ordinaire que vingt cahiers par an. J'entends vingt cahiers de 72 pages, qui était alors notre unité. Vingt cahiers de 72 pages par an, par série, soit environ 1.440 pages. Tel était notre statut, l'espèce de contrat moral que nous passions avec nos abonnés. Aujourd'hui nous en sommes loin. Je crois que nous avons constamment dépassé ce nombre de 1.440 pages. Pour un très grand nombre de séries on sait que nous l'avons dépassé énormément. Même pour les séries ordinaires si je puis dire, pour les séries moins lourdes, moins chargées, pour les séries moins épaisses nos vieux abonnés savent que nous avons généralement dépassé ce nombre; qui était comme un nombre contractuel. Pour m'en tenir à cette onzième série, que nous venons d'achever, *année scolaire 1909-1910*, les quatorze cahiers de cette onzième série se sont échelonnés ainsi. Il faut compter que quand nous donnons un cahier de 216 pages, c'est comme si nous donnions trois cahiers :
 
-XI-1..................... 72 pages
-XI-2..................... 132 —
-XI-3..................... 216 —
-XI-4..................... 232 —
-XI-5..................... 88 —
-XI-6..................... 252 —
-XI-7..................... 124 —
-XI-8..................... 108 —
-XI-9..................... 156 —
-XI-10.................... 116 —
-XI-11.................... 72 —
-XI-12.................... 228 —
-XI-13.................... 116 —
-XI-14.................... 108 —
+XI-1..................... 72 pages  
+XI-2..................... 132 —  
+XI-3..................... 216 —  
+XI-4..................... 232 —  
+XI-5..................... 88 —  
+XI-6..................... 252 —  
+XI-7..................... 124 —  
+XI-8..................... 108 —  
+XI-9..................... 156 —  
+XI-10.................... 116 —  
+XI-11.................... 72 —  
+XI-12.................... 228 —  
+XI-13.................... 116 —  
+XI-14.................... 108 —  
 Total.................... 2020 pages
 
 [p. 73] Ainsi notre histoire est la suivante : Il y a douze et treize ans nous avons fait un statut par lequel nous nous engagions moralement si je puis dire à donner, pour le prix d'un abonnement ordinaire de vingt francs, vingt cahiers de 72 pages, soit sensiblement 1.440 pages. Depuis ces douze et ces treize ans l'événement économique a joué de telle sorte et en un tel sens et avec une telle rapidité que vingt francs aujourd'hui n'en valent plus que quinze ou seize. D'autre part nos 1.440 pages se sont gonflées jusqu'à en devenir généralement au moins deux mille. Et le premier cahier de cette douzième série avait déjà 268 pages.

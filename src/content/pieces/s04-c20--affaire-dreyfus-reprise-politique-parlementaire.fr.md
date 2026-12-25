@@ -2912,24 +2912,24 @@ faveur de ce qu'il estime être la Vérité.
 Et qu'il lui soit permis par là de libérer sa pensée et son
 âme.
 
-[p. 101] Table
-Du Militarisme :
+[p. 101] Table  
+Du Militarisme :  
 Le Nationalisme ;
 
-La Ligue des Femmes françaises:;
-Antisémitisme :
-Les Catholiques et le libre Examen politique: à
-Les catholiques et le bon vieux temps:
-L'éducation historique des catholiques
-De certaines dévotions nouvelles;
-La timidité intellectuelle de certains catholiques;
-L'esprit d'égalité dans l'Église:
-Les catholiques et la charité intellectuelle:
-L'Église et les hommes de bonne volonté;
-Le christianisme social et les conservateurs;
-La loi du premier juillet 1901 et les Dreyfusards;
-Autour des décrets Combes;
-Du clergé séculier et des congrégations;;
+La Ligue des Femmes françaises:;  
+Antisémitisme :  
+Les Catholiques et le libre Examen politique: à  
+Les catholiques et le bon vieux temps:  
+L'éducation historique des catholiques  
+De certaines dévotions nouvelles;  
+La timidité intellectuelle de certains catholiques;  
+L'esprit d'égalité dans l'Église:  
+Les catholiques et la charité intellectuelle:  
+L'Église et les hommes de bonne volonté;  
+Le christianisme social et les conservateurs;  
+La loi du premier juillet 1901 et les Dreyfusards;  
+Autour des décrets Combes;  
+Du clergé séculier et des congrégations;;  
 De la genèse de notre lettre et de ce livre.
 
 [p. 102] Dossier de l'affaire Dreyfus depuis son recommencement. Sans attendre ce recommencement nous avons

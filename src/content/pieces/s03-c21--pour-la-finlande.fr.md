@@ -2577,10 +2577,10 @@ suspensions depuis le premier janvier 1900 jusqu'à
 
 . Hämäläinen, Tavastehus;
 
-Titre, lieu de publication suspensions Date mois
-Hämäläinen, Tavastehus.... mars 2 À
-Pour la Finlande dits
-Titre, lieu de publication suspensions mois
+Titre, lieu de publication suspensions Date mois  
+Hämäläinen, Tavastehus.... mars 2 À  
+Pour la Finlande dits  
+Titre, lieu de publication suspensions mois  
 Titre, lieu de publication suspensions Date mois
 
 En comparant les résultats pour 1899, 1900) 4907 etre
@@ -3507,12 +3507,12 @@ colonne 2 indique le nombre de ces conscrits quand il est connu,
 
 Karislojo et Sammatti.......
 
-Pour la Finlande
-Hyrynsalmi et Ristijärvi....
-Gouvernement de Vasa
+Pour la Finlande  
+Hyrynsalmi et Ristijärvi....  
+Gouvernement de Vasa  
 Sumiais et Kongiskangas....…..
 
-Pour la Finlande
+Pour la Finlande  
 [p. 139] Gouvernement de Kuopio
 
 Nurmes et Rautavaara.......
@@ -3521,14 +3521,14 @@ Gouvernement de Tavastehus
 Pour la Finlande
 Gouvernement de Viborg
 
-Kymmene, Hogland et Tytärsaari
-Pour la Finlande
+Kymmene, Hogland et Tytärsaari  
+Pour la Finlande  
 Gouvernement de Saint-Michel
 
-Lappi, Hinnerjoki et Honkalahti.
-Pour la Finlande
-Halikko, Angelniemi, Kiükka et
-Éetala et-Kadisjoki::7.2: 0000
+Lappi, Hinnerjoki et Honkalahti.  
+Pour la Finlande  
+Halikko, Angelniemi, Kiükka et  
+Éetala et-Kadisjoki::7.2: 0000  
 Hura et Karinais. 012 eme
 
 Lemland et Lumparland........

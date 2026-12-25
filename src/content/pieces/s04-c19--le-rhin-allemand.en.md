@@ -83,37 +83,37 @@ Nicolas Becker was born in Bonn on 8 October 1809, the last of fourteen children
 
 The Rheinlied appeared on 18 September 1840 in the Trier Gazette, without title:
 
-They shall not have it,
-The free German Rhine,
-Though like greedy ravens
+They shall not have it,  
+The free German Rhine,  
+Though like greedy ravens  
 They croak themselves hoarse for it,
 
-So long as, rolling peacefully,
-It still wears its green robe,
-So long as, with a clear sound, an oar
+So long as, rolling peacefully,  
+It still wears its green robe,  
+So long as, with a clear sound, an oar  
 Strikes its waves!
 
-They shall not have it,
-The free German Rhine,
-So long as hearts refresh themselves
-With its fiery wine;
-So long as in its stream
-The rocks still firmly stand,
-So long as lofty cathedrals
+They shall not have it,  
+The free German Rhine,  
+So long as hearts refresh themselves  
+With its fiery wine;  
+So long as in its stream  
+The rocks still firmly stand,  
+So long as lofty cathedrals  
 Are seen in its mirror!
 
-They shall not have it,
-The free German Rhine,
-So long as bold lads
-Woo slender maidens;
-So long as a fish lifts
-Its fin upon its bed,
-So long as a song still lives
+They shall not have it,  
+The free German Rhine,  
+So long as bold lads  
+Woo slender maidens;  
+So long as a fish lifts  
+Its fin upon its bed,  
+So long as a song still lives  
 Upon its singers' lips!
 
-They shall not have it,
-The free German Rhine,
-Until its flood has buried
+They shall not have it,  
+The free German Rhine,  
+Until its flood has buried  
 The last man's bones!
 
 The poem was signed N. B. a. G. Upon the questions of the provincial president von Schaper, the newspaper published the full signature: Nicolaus Becker aus Geilenkirchen.

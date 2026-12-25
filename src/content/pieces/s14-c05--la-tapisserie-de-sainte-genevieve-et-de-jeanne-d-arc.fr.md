@@ -1015,8 +1015,8 @@ Le percepteur de Rome et le fieffé coquin
 Qui berne l’honnête homme et qui fait le faquin ;  
   
 L’avare péager, le servile sequin,  
-L’infidèle berger, le manteau d’Arlequin
-VERT À a.
+L’infidèle berger, le manteau d’Arlequin  
+VERT À a.  
 De vice et de vertu, le grossier mannequin  
   
 Qui fait peur aux moineaux, le rude casaquin  
@@ -1036,8 +1036,8 @@ Les armes de Satan c’est toute hyperbolique,
 Le masque de Satan c’est toute bucolique  
 Modulant sous le hêtre une pure idyllique ;  
   
-Les armes de tous deux c’est le mélancolique,
-De que,
+Les armes de tous deux c’est le mélancolique,  
+De que,  
 Soit qu’il soit descendu du vieux cèdre biblique,  
 Soit qu’il soit remonté de jeune république ;  
   

@@ -885,9 +885,9 @@ Le comble de l'art et ce qui plaisait le plus était quand pouvaient s'accorder,
 
 Ils jouaient aux artistes. Ils jouaient aux poètes. Nulle part, le mensonge poétique ne s'étalait avec plus d'insolence que dans le drame héroïque. Ils se faisaient du héros une conception burlesque :
 
-*L'important, c'est d'avoir une âme magnifique,
-Un œil d'aigle, un front large et haut comme un portique
-Un air puissant et grave, émouvant, radieux,
+*L'important, c'est d'avoir une âme magnifique,  
+Un œil d'aigle, un front large et haut comme un portique  
+Un air puissant et grave, émouvant, radieux,  
 Un cœur plein de frissons, du rêve plein les yeux*
 
 De tels vers étaient pris au sérieux. Sous l'affublement de ces grands mots, de ces panaches, de ces parades de théâtre avec des épées de fer-blanc et des casques en carton, on retrouvait toujours l'incurable futilité d'un Sardou, l'intrépide vaudevilliste, qui joue à Guignol avec l'histoire. À quoi pouvait répondre, dans la réalité, l'héroïsme d'un Cyrano ? Ces gens-là remuaient le ciel et la terre, ils faisaient sortir de leurs tombeaux l'Empereur et ses légions, les bandes de la Ligue, les *condottieri* de la Renaissance, tous les cyclones humains, qui dévastèrent l'univers : --- et c'était pour montrer quelque fantoche, impassible dans les massacres, entouré d'armées de reîtres et de sérails de captives, qui se consumait d'un amour de petit bêta romanesque pour une femme qu'il avait vue, dix ou quinze ans avant, --- ou le roi Henri IV, qui allait se faire assassiner, parce que sa maîtresse ne l'aimait pas.

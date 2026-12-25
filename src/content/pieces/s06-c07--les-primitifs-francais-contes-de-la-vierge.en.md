@@ -24,34 +24,34 @@ This catalogue, 18mo grand-jesus, forms a very thick cahier of XII + 408 very de
 
 TO MY GRANDMOTHER
 
-Understand me, I dreamed that in winter I was knocking,
-At the hour when your evening vigil ends, upon your door.
-I arrive by an evening train, from far away, I bring
-Trouble into your house of prayer and peace.
-The servant has frightened eyes, I leave her
-Lantern in hand, trembling on the threshold,
-And I enter, and here you are pale in your armchair,
-And seized on seeing me by an immense weakness.
-From the first glance why speak? You know.
-What is it again? A fault or sorrows no doubt,
-A despair of a tender child excessive in all.
-We are silent. Seated near the hearth, I listen
-To the silence of the closed rooms where the beds
-Have each softened the effort of an agony,
-While in my heart there calms the rolling
-Of the journey and, distant, deep within, reviled
-And dear, the murmur of a great city...
-The wardrobes, the gleaming chairs, the mirrors,
-All these cared-for furniture, in order, in the same places,
-Fix upon me eyes of tranquil clarity,
-And the clock, far from the passions, shelters
-The long hours beneath its globe...
-Understand me,
-In my blood, this blood yours yet, I know not what
-Impatient, unsatisfied thing broods and chafes.
-I rise. Forgive your proud son.
-He so weak, he sets off already, full of defiance.
-Toward what dreams does he think, the fool, that the trains roll?
+Understand me, I dreamed that in winter I was knocking,  
+At the hour when your evening vigil ends, upon your door.  
+I arrive by an evening train, from far away, I bring  
+Trouble into your house of prayer and peace.  
+The servant has frightened eyes, I leave her  
+Lantern in hand, trembling on the threshold,  
+And I enter, and here you are pale in your armchair,  
+And seized on seeing me by an immense weakness.  
+From the first glance why speak? You know.  
+What is it again? A fault or sorrows no doubt,  
+A despair of a tender child excessive in all.  
+We are silent. Seated near the hearth, I listen  
+To the silence of the closed rooms where the beds  
+Have each softened the effort of an agony,  
+While in my heart there calms the rolling  
+Of the journey and, distant, deep within, reviled  
+And dear, the murmur of a great city...  
+The wardrobes, the gleaming chairs, the mirrors,  
+All these cared-for furniture, in order, in the same places,  
+Fix upon me eyes of tranquil clarity,  
+And the clock, far from the passions, shelters  
+The long hours beneath its globe...  
+Understand me,  
+In my blood, this blood yours yet, I know not what  
+Impatient, unsatisfied thing broods and chafes.  
+I rise. Forgive your proud son.  
+He so weak, he sets off already, full of defiance.  
+Toward what dreams does he think, the fool, that the trains roll?  
 O weeping one, you say nothing, your tears flow.
 
 FRANCOIS PORCHE

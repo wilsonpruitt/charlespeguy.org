@@ -859,9 +859,9 @@ Christophe, rising, went to the piano and said to Olivier:
 
 He sang, softly, so as not to wake the child, a few phrases from an old Swabian folk *lied*:
 
-... Für die Zeit, wo du g'liebt mi hast
-Da dank'i dir schön,
-Und i wünsch', dass dir's anderswo
+... Für die Zeit, wo du g'liebt mi hast  
+Da dank'i dir schön,  
+Und i wünsch', dass dir's anderswo  
 Besser mag geh'n...
 
 (« *For the time when you loved me, I thank you; I hope that elsewhere things may go better for you...* »)

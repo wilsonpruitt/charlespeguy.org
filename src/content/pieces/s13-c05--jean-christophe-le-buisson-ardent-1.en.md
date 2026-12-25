@@ -398,9 +398,9 @@ Olivier's other acquaintance was of a more singular variety. He was a postman by
 
 --- You're Burgundian? asked Olivier.
 
---- «*Bourguignon salé,*
-*L'épée au côté,*
-*La barbe au menton,*
+--- «*Bourguignon salé,*  
+*L'épée au côté,*  
+*La barbe au menton,*  
 *Saute Bourguignon.*»
 
 replied the postman, laughing. I'm from near Avallon. I have family papers going back to 1200 and something...

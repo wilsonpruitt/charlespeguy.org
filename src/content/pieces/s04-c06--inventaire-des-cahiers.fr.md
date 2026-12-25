@@ -177,34 +177,34 @@ L'Instruction morale à l'école;
 
 La Question religieuse: La Laïcité de l'Enseignement;
 
-Les libertés du personnel enseignant. — Interpellation
-Thierry Cazes;
-[p. 10] L'Enseignement laïque et l'enseignement clérical;
-La crise de l'Université;
-Le Socialisme et les Peuples:
-La
-Paix; Les Alliances européennes ;
-Les Écoles militaires;
-La Loi militaire égale pour tous;
-En revenant du régiment;
-Paix et revanche;
-Un discours de M. de Bismarck;
-La Démocratie française en Europe;
-Nos camarades les socialistes allemands;
-La Conférence de Berlin;
-France et Russie;
-La France et le Socialisme;
-Armée et diplomatie;
-Les marins russes à Paris;
-Aux pays annexés
-L'armée démocratique;
-Les compétitions coloniales ;
-Le tsar à Paris:
-Les massacres d'Arménie ;
-La guerre de l'Indépendance crétoise;
-L'alliance russe et la réaction;
-La guerre hispano-américaine;
-Fashoda, l'Angleterre et la paix;
+Les libertés du personnel enseignant. — Interpellation  
+Thierry Cazes;  
+[p. 10] L'Enseignement laïque et l'enseignement clérical;  
+La crise de l'Université;  
+Le Socialisme et les Peuples:  
+La  
+Paix; Les Alliances européennes ;  
+Les Écoles militaires;  
+La Loi militaire égale pour tous;  
+En revenant du régiment;  
+Paix et revanche;  
+Un discours de M. de Bismarck;  
+La Démocratie française en Europe;  
+Nos camarades les socialistes allemands;  
+La Conférence de Berlin;  
+France et Russie;  
+La France et le Socialisme;  
+Armée et diplomatie;  
+Les marins russes à Paris;  
+Aux pays annexés  
+L'armée démocratique;  
+Les compétitions coloniales ;  
+Le tsar à Paris:  
+Les massacres d'Arménie ;  
+La guerre de l'Indépendance crétoise;  
+L'alliance russe et la réaction;  
+La guerre hispano-américaine;  
+Fashoda, l'Angleterre et la paix;  
 L'action internationale;
 
 [p. 11] Premier cahier, du 5 janvier 1900, un cahier de 144 pages Lettre du Provincial;

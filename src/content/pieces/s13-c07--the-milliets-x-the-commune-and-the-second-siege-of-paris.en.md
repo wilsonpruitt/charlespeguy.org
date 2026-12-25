@@ -340,11 +340,11 @@ Implicated by the imperial police in the Plot of the Bombs, Flourens was condemn
 
 *The armed conciliation. — Letters of Madame Pape. — Intervention of Freemasonry. — Delbrouck mediator. — Dombrowski at Neuilly.*
 
-> "That is why the trembling thinker is forced
-> To employ the light upon sinister things;
-> Before kings, before evil and its ministers,
-> Before this great need of the world, to be saved,
-> He knows that he must combat after having dreamed."
+> "That is why the trembling thinker is forced  
+> To employ the light upon sinister things;  
+> Before kings, before evil and its ministers,  
+> Before this great need of the world, to be saved,  
+> He knows that he must combat after having dreamed."  
 > Victor Hugo
 
 ### 1
@@ -580,29 +580,29 @@ As well during the second siege as during the first, I often witnessed this movi
 
 ### The Second Siege of Paris
 
-> The cold dawn pales, vaguely appeared.
-> A troop files in order through the street;
-> I follow it, drawn on by the great living noise
-> That human steps make when they go forward.
-> They are citizens departing for the battle.
-> Pure soldiers! In the ranks, smaller in stature,
-> But equal in heart, the child with pride
-> Holds his father by the hand, and the woman beside
-> Marches with her husband's rifle on her shoulder.
-> It is the tradition of the women of Gaul
-> To help the man bear the armor, and to be there,
-> Whether one defies Caesar, whether one braves Attila...
-> They arrive at the walls...
-> Suddenly the wind drives off a flake of smoke;
-> Halt! it is the first cannon shot. Come on!
-> A long shudder runs through the battalions,
-> The moment is come, the gates are open,
-> Sound, clarions! see down there the green plains,
-> The woods where creeps far off the invisible enemy,
-> And the treacherous horizon, motionless, asleep,
-> Tranquil, and yet full of thunders and flames.
-> Voices are heard saying: Farewell! — Our rifles, women!
-> And the women, brow serene, heart broken,
+> The cold dawn pales, vaguely appeared.  
+> A troop files in order through the street;  
+> I follow it, drawn on by the great living noise  
+> That human steps make when they go forward.  
+> They are citizens departing for the battle.  
+> Pure soldiers! In the ranks, smaller in stature,  
+> But equal in heart, the child with pride  
+> Holds his father by the hand, and the woman beside  
+> Marches with her husband's rifle on her shoulder.  
+> It is the tradition of the women of Gaul  
+> To help the man bear the armor, and to be there,  
+> Whether one defies Caesar, whether one braves Attila...  
+> They arrive at the walls...  
+> Suddenly the wind drives off a flake of smoke;  
+> Halt! it is the first cannon shot. Come on!  
+> A long shudder runs through the battalions,  
+> The moment is come, the gates are open,  
+> Sound, clarions! see down there the green plains,  
+> The woods where creeps far off the invisible enemy,  
+> And the treacherous horizon, motionless, asleep,  
+> Tranquil, and yet full of thunders and flames.  
+> Voices are heard saying: Farewell! — Our rifles, women!  
+> And the women, brow serene, heart broken,  
 > Give them back their rifle after having kissed it.
 
 Henri Payen, sergeant of the National Guard, had defended Paris against the Germans; he continued his service during the second siege against the adversaries of the Republic. His young wife, who loved him too much to resign herself to living separated from him, enlisted as an ambulance nurse, in order to be able to accompany him even under the fire of the enemy.
@@ -1125,10 +1125,10 @@ The Versaillais, exasperated by the resistance they met, massacred blindly all w
 
 The struggle ended on Sunday May 31 in the cemetery of Père-Lachaise:
 
-> ... Nothing human survives...
-> Bandits have killed sixty-four hostages.
-> They reply by killing six thousand prisoners. (3)
->
+> ... Nothing human survives...  
+> Bandits have killed sixty-four hostages.  
+> They reply by killing six thousand prisoners. (3)  
+>  
 > (Victor Hugo)
 
 (1) Rossel, *Papiers posthumes,* page 301.
@@ -1193,26 +1193,26 @@ The children performed "follies of bravery."
 
 I shall only recall a few verses of V. Hugo, which immortalize one of their most beautiful traits of heroism:
 
-> On a barricade, in the midst of the paving stones
-> Soiled with a guilty blood and a blood by washed,
-> A child of twelve is taken with men.
-> — Are you of those, you? — The child says: We are of them.
-> — Good, says the officer, you will be shot.
-> Wait your turn. — The child sees the flashes shine,
-> And all his companions fall under the wall.
+> On a barricade, in the midst of the paving stones  
+> Soiled with a guilty blood and a blood by washed,  
+> A child of twelve is taken with men.  
+> — Are you of those, you? — The child says: We are of them.  
+> — Good, says the officer, you will be shot.  
+> Wait your turn. — The child sees the flashes shine,  
+> And all his companions fall under the wall.  
 > He says to the officer: Permit me to go
 
 (1) To realize the blind and ferocious hatred of the reactionaries, one must read what Alexandre Dumas *fils* wrote about the Communard women: "We shall say nothing of their females, out of respect for the women whom they resembled when they are dead." Even Maxime Ducamp has done justice to the absurd legend of the "*pétroleuses.*"
 
-> Bring back this watch to my mother at home?
-> — You want to flee? — I am coming back. — These rascals
-> Are afraid! Where do you lodge? — There, near the fountain.
-> And I am coming back, Monsieur le capitaine.
-> — Go away, rascal! — The child goes away. — Coarse trap!
-> And the soldiers laughed with their officer,
-> And the dying mingled with this laugh their death rattle;
-> But the laughter ceased, for suddenly the pale child
-> Abruptly reappeared, proud as Viala,
+> Bring back this watch to my mother at home?  
+> — You want to flee? — I am coming back. — These rascals  
+> Are afraid! Where do you lodge? — There, near the fountain.  
+> And I am coming back, Monsieur le capitaine.  
+> — Go away, rascal! — The child goes away. — Coarse trap!  
+> And the soldiers laughed with their officer,  
+> And the dying mingled with this laugh their death rattle;  
+> But the laughter ceased, for suddenly the pale child  
+> Abruptly reappeared, proud as Viala,  
 > Came to lean against the wall and said to them: Here I am. (1)
 
 ### 6
@@ -1253,48 +1253,48 @@ Perhaps abroad a few rare workers felt for their Parisian brothers a vague senti
 
 The Commune none the less saved the Republic, and its program will be realized.
 
-> ... Paris, what thy glory attracts,
-> The debt that comes to be paid to thee, is martyrdom.
-> Accept. Go, it is great. Be the people hero.
-> Let after the tyrants come the executioners.
-> After the evil suffer the worst, and stay calm.
-> Thy sword in thy hand becomes slowly palm...
-> ... But, Paris, nothing of thee is dead, sacred city,
-> Thy agony gives birth and thy defeat creates.
+> ... Paris, what thy glory attracts,  
+> The debt that comes to be paid to thee, is martyrdom.  
+> Accept. Go, it is great. Be the people hero.  
+> Let after the tyrants come the executioners.  
+> After the evil suffer the worst, and stay calm.  
+> Thy sword in thy hand becomes slowly palm...  
+> ... But, Paris, nothing of thee is dead, sacred city,  
+> Thy agony gives birth and thy defeat creates.  
 > Nothing is refused thee; what thou willest shall be.
 
 The poets have received the gift of prophesying the future. Hugo brings forth its clear vision. Whether one desires it or fears it, the social revolution is before us. The times are near when its great wave will submerge our caducous institutions:
 
-> THE OLD WORLD:
->
-> O flood, it is well. Descend now. It must be...
-> Thy wave rises with the rumor of a prodigy!
+> THE OLD WORLD:  
+>  
+> O flood, it is well. Descend now. It must be...  
+> Thy wave rises with the rumor of a prodigy!  
 > This is thy limit. Stop, I say to thee.
 
 (1) Camille Pelletan.
 
-> The old laws, the old obstacles, the old brakes,
-> Ignorance, misery and nothingness, underground places
-> Where dies mad hope, deep prisons of the soul,
-> The ancient authority of man over woman,
-> The great banquet, walled up for the disinherited,
-> Superstitions and fatalities,
-> Touch them not, go away, these are the holy things.
-> Descend again, and be silent! I have constructed these enclosures
-> Around the human race and I have built these towers...
-> But thou roarest always! but thou risest always!
-> All goes pell-mell to thy frenzied shock:
-> Here is the old missal, here is the ancient code,
-> The scaffold in a fold of thy wave has passed.
-> Touch not the king! heavens! he is overthrown.
-> And these sacred men! I see them disappear.
-> Stop! it is the judge. Stop! it is the priest.
-> God said to thee: Go no further, O bitter flood!
-> But what! thou engulfest me! help, God! the sea
-> Disobeys! the sea invades my refuge!
->
-> THE FLOOD:
->
+> The old laws, the old obstacles, the old brakes,  
+> Ignorance, misery and nothingness, underground places  
+> Where dies mad hope, deep prisons of the soul,  
+> The ancient authority of man over woman,  
+> The great banquet, walled up for the disinherited,  
+> Superstitions and fatalities,  
+> Touch them not, go away, these are the holy things.  
+> Descend again, and be silent! I have constructed these enclosures  
+> Around the human race and I have built these towers...  
+> But thou roarest always! but thou risest always!  
+> All goes pell-mell to thy frenzied shock:  
+> Here is the old missal, here is the ancient code,  
+> The scaffold in a fold of thy wave has passed.  
+> Touch not the king! heavens! he is overthrown.  
+> And these sacred men! I see them disappear.  
+> Stop! it is the judge. Stop! it is the priest.  
+> God said to thee: Go no further, O bitter flood!  
+> But what! thou engulfest me! help, God! the sea  
+> Disobeys! the sea invades my refuge!  
+>  
+> THE FLOOD:  
+>  
 > Thou believest me the tide and I am the deluge.
 
 ---

@@ -102,57 +102,57 @@ ROMAIN ROLLAND. — The Wolves, three acts, performed for the first time at the 
 
 JEAN JAURÈS. — Socialist Action, first series, a large square duodecimo volume of 560 pages, editions of Georges Bellais,
 
-Socialism and Education:
-Municipal Popular Schools;
-To Schoolmasters and Schoolmistresses;
-The Organization of Primary Education;
-Capitalism, the Middle Class and Education;
-In the West;
-Thinking Youth and the People;
-The Ideal of Justice;
-The Spirit of the Peasants;
-Regional Universities;
-Reform of the Baccalaureate;
-Clerical Action and Education;
-By Moonlight;
-Year's End;
-The Workers' Pope;
-Nothingness of Social Catholicism;
-Moral Instruction in School;
-The Religious Question;
-The Secularism of Education;
-The Freedoms of Teaching Personnel. — Thierry Casès Interpellation;
-Secular Education and Clerical Education;
+Socialism and Education:  
+Municipal Popular Schools;  
+To Schoolmasters and Schoolmistresses;  
+The Organization of Primary Education;  
+Capitalism, the Middle Class and Education;  
+In the West;  
+Thinking Youth and the People;  
+The Ideal of Justice;  
+The Spirit of the Peasants;  
+Regional Universities;  
+Reform of the Baccalaureate;  
+Clerical Action and Education;  
+By Moonlight;  
+Year's End;  
+The Workers' Pope;  
+Nothingness of Social Catholicism;  
+Moral Instruction in School;  
+The Religious Question;  
+The Secularism of Education;  
+The Freedoms of Teaching Personnel. — Thierry Casès Interpellation;  
+Secular Education and Clerical Education;  
 The Crisis of the University;
 
-Socialism and the Peoples:
-Peace;
-European Alliances;
-Military Schools;
-Equal Military Law for All;
-Returning from the Regiment;
-Peace and Revenge;
-A Speech by M. de Bismarck;
-French Democracy in Europe;
-Our Comrades the German Socialists;
-The Berlin Conference;
-France and Russia;
-France and Socialism;
-Army and Diplomacy;
-The Russian Sailors in Paris;
-To the Annexed Lands;
-The Democratic Army;
-Colonial Competitions;
-The Tsar in Paris;
-The Armenian Massacres;
-The Cretan War of Independence;
-The Russian Alliance and Reaction;
-The Spanish-American War;
-Fashoda, England and Peace;
-International Action;
+Socialism and the Peoples:  
+Peace;  
+European Alliances;  
+Military Schools;  
+Equal Military Law for All;  
+Returning from the Regiment;  
+Peace and Revenge;  
+A Speech by M. de Bismarck;  
+French Democracy in Europe;  
+Our Comrades the German Socialists;  
+The Berlin Conference;  
+France and Russia;  
+France and Socialism;  
+Army and Diplomacy;  
+The Russian Sailors in Paris;  
+To the Annexed Lands;  
+The Democratic Army;  
+Colonial Competitions;  
+The Tsar in Paris;  
+The Armenian Massacres;  
+The Cretan War of Independence;  
+The Russian Alliance and Reaction;  
+The Spanish-American War;  
+Fashoda, England and Peace;  
+International Action;  
 195 copies, at three francs fifty, 409 francs
 
-CAHIERS DE LA QUINZAINE
+CAHIERS DE LA QUINZAINE  
 FIRST SERIES
 
 First cahier, of January 5, 1900, a cahier of 144 pages:

@@ -1130,21 +1130,21 @@ lui demeurait: l'étrange son qu'avait eu sa propre
 parole, quand pènché sur la rampe, il tentait
 d'appeler Rémy.
 
-Il découvrit l'enfant couché sur le perron, la tête
-entre les poings.
-— Que lis-tu?
-— Gulliver.
-Il s'assit sur une marche, l'haleine courte.
-— C'est donc bien passionnant. que tu ne puisses
-plus... lever la tête 2... À
-— Une fois que je suis lancé!.…. À
+Il découvrit l'enfant couché sur le perron, la tête  
+entre les poings.  
+— Que lis-tu?  
+— Gulliver.  
+Il s'assit sur une marche, l'haleine courte.  
+— C'est donc bien passionnant. que tu ne puisses  
+plus... lever la tête 2... À  
+— Une fois que je suis lancé!.…. À  
 Il ferma le livre et s'assit
 
-— Pourquoi m'examines-tu si drôlement?
-— Je n'ai donc pas le droit de te regarder?.….
-Éloigne-toi davantage. Non, la tête plus à gauche.
-— Enfin, qu'est-ce que j'ai donc ce matin?
-— Mais tu nas rien; seulement, mon petit. À
+— Pourquoi m'examines-tu si drôlement?  
+— Je n'ai donc pas le droit de te regarder?.….  
+Éloigne-toi davantage. Non, la tête plus à gauche.  
+— Enfin, qu'est-ce que j'ai donc ce matin?  
+— Mais tu nas rien; seulement, mon petit. À  
 Mets-toi en plein soleil... 1...: À
 
 [p. 51] — Tu n'as pas fini de te moquer ?
@@ -1267,10 +1267,10 @@ Elle réfléchit: —
 Une fois... lors de l'abordage du Goéland,
 quand je t'ai su parti sur un autre paquebot.
 
-— Tu as pleuré? Et c'était... dis, c'était?
-— De joie, mon petit.
-Il répéta, comme incrédule encore:?:
-— Alors tu crois. que c'était. de joie!
+— Tu as pleuré? Et c'était... dis, c'était?  
+— De joie, mon petit.  
+Il répéta, comme incrédule encore:?:  
+— Alors tu crois. que c'était. de joie!  
 Claire les interrompit. Elle s'assit, un peu égarée.
 
 — Qu'est-ce qui était arrivé? dit tante Lucrèce.
@@ -2103,9 +2103,9 @@ L'ombre lui cachant le visage de Rémy, il chancelait dans un doute éperdu:
 — Est-ce que tante Lucrèce le sait?
 — Oui.
 
-Et elle approuve. ce départ?
-— Oui.
-Le souffle lui manquait.
+Et elle approuve. ce départ?  
+— Oui.  
+Le souffle lui manquait.  
 — Je ne vois pas de nécessité. à ce que tu partes...
 
 Le silence de l'enfant le souleva d'un furieux

@@ -15373,9 +15373,9 @@ traitées. L'Assemblée sera tenue TITRE
 sous-préfet, et une expédition DE LA CONFESSION D'AUGSdu procès-verbal des délibérations sera adressée, par le préfet, au conseiller d'Etat chargé Abrogé et remplacé par la loi
 ï de toutes les affaires concernant Premier août 1879.
 
-Décret portant réorganisation des cultes protestants
-CHAPITRE PREMIER Tous les pasteurs du ressort
-Consistorial seront membres du
+Décret portant réorganisation des cultes protestants  
+CHAPITRE PREMIER Tous les pasteurs du ressort  
+Consistorial seront membres du  
 DISPOSITIONS COMMUNES AUX consistoire, et chaque conseil
 
 Article premier. — Chaque légué laïque. ;

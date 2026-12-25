@@ -742,76 +742,76 @@ SONG
 
 I
 
-Not long ago, I was a peasant;
-I gaily pushed the plough
-Beneath the scorching sun
-Or the surly north winds,
-And I was quite happy, down there!
+Not long ago, I was a peasant;  
+I gaily pushed the plough  
+Beneath the scorching sun  
+Or the surly north winds,  
+And I was quite happy, down there!  
 But at present, I am a soldier.
 
-A soldier of France;
-I have the fine madder-red trousers,
-The kepi of red cloth too
+A soldier of France;  
+I have the fine madder-red trousers,  
+The kepi of red cloth too  
 And my rifle.
 
-Refrain
-Rifle that I caress,
-That I burnish with tenderness,
-I make here this oath:
-Never, good and compassionate,
-Will we make the blood of the poor people flow.
-If you launch brutal
-Bullets,
-They will be, my good friend,
+Refrain  
+Rifle that I caress,  
+That I burnish with tenderness,  
+I make here this oath:  
+Never, good and compassionate,  
+Will we make the blood of the poor people flow.  
+If you launch brutal  
+Bullets,  
+They will be, my good friend,  
 I know for whom!
 
 II
 
-It may be, one day, that miners,
-Weary of the labor of which they die,
-Quit the depths
-And decide on the strike:
-It is the recourse of the wretched!
+It may be, one day, that miners,  
+Weary of the labor of which they die,  
+Quit the depths  
+And decide on the strike:  
+It is the recourse of the wretched!  
 One may throw me upon the spot
 
-Heavy with cartridges;
-In order to subdue these fierce ones,
+Heavy with cartridges;  
+In order to subdue these fierce ones,  
 The chiefs may command "fire"
 
 "For a bit of a laugh";
 
-Rifle, that I caress,
-That I burnish with tenderness,
-I make here this oath:
-Never, good and compassionate,
+Rifle, that I caress,  
+That I burnish with tenderness,  
+I make here this oath:  
+Never, good and compassionate,  
 Will we make the blood of the poor people flow.
 
-If you launch brutal
-Bullets,
-They will be, my good friend,
+If you launch brutal  
+Bullets,  
+They will be, my good friend,  
 I know for whom!
 
 III
 
-It may well happen also
-That they wish to lead me to war
-To slaughter without mercy
-Other men, my brothers,
-Or else to receive death from them.
-To defend the strong-box
-Of our vampires!
-Come, bourgeois, that is enough laughing;
-Among thieves tear yourselves to pieces,
+It may well happen also  
+That they wish to lead me to war  
+To slaughter without mercy  
+Other men, my brothers,  
+Or else to receive death from them.  
+To defend the strong-box  
+Of our vampires!  
+Come, bourgeois, that is enough laughing;  
+Among thieves tear yourselves to pieces,  
 But as for us,
 
-Rifle that I caress,
-That I burnish with tenderness,
-I make here this oath:
-Never, good and compassionate,
-Will we make the blood of the poor people flow.
-If you launch brutal
-Bullets,
-They will be, my good friend,
+Rifle that I caress,  
+That I burnish with tenderness,  
+I make here this oath:  
+Never, good and compassionate,  
+Will we make the blood of the poor people flow.  
+If you launch brutal  
+Bullets,  
+They will be, my good friend,  
 I know for whom!
 
 Do you prefer these ten commandments of the soldier?

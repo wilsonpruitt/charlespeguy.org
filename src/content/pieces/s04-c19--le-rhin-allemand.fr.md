@@ -404,17 +404,17 @@ Frappera ses flots! —
 
 Ils ne l'auront pas, —
 
-Le libre Rhin allemand,
-2: Aussi longtemps que les cœurs se réconforteront —
-A son vin de feu; —
-Aussi longtemps que dans son cours —
+Le libre Rhin allemand,  
+2: Aussi longtemps que les cœurs se réconforteront —  
+A son vin de feu; —  
+Aussi longtemps que dans son cours —  
 Les rochers se dresseront inébranlables, —
 
-Aussi longtemps que de hautes cathédrales —
-Se verront dans son miroir! —
-Ils ne l'auront pas, —
-Le libre Rhin allemand, —
-Aussi longtemps que des gars hardis —
+Aussi longtemps que de hautes cathédrales —  
+Se verront dans son miroir! —  
+Ils ne l'auront pas, —  
+Le libre Rhin allemand, —  
+Aussi longtemps que des gars hardis —  
 Brigueront la main des filles élancées; —
 
 Aussi longtemps qu'un poisson soulèvera —
@@ -551,26 +551,26 @@ Le Rheinlied fut traduit en diverses langues. Les premières traductions frança
 L'une, en prose, fut publiée par le Journal de Belgique
 dès novembre 1840. Une autre fut faite en vers: à
 
-Ils ne boiront pas de tes flots,
-Libre Rhin de la Germanie,
-Dussent-ils, avides corbeaux,
-S'épuiser de cris et d'envie!
-Libre Rhin, ils ne t'auront pas,
-Tant que les campagnes fécondes
-Charmeront nos heureux climats;
-Qu'un aviron battra tes ondes.
-Non, non!ils ne l'auront jamais
-Le fleuve de la Germanie,
-Tant que, délectant le palais,
-Ses vins verseront l'ambroisie;
-Tant que les rochers sourcilleux
-Braveront l'assaut des tempêtes,
-Que, dans son miroir orgueilleux,
-Nos tours reflèteront leurs faîtes!
-Insensés! ils ne l'auront pas,
-Tant que nos fils, au franc langage Ni
-A nos filles riches d'appas,
-Adresseront leur noble hommage; an
+Ils ne boiront pas de tes flots,  
+Libre Rhin de la Germanie,  
+Dussent-ils, avides corbeaux,  
+S'épuiser de cris et d'envie!  
+Libre Rhin, ils ne t'auront pas,  
+Tant que les campagnes fécondes  
+Charmeront nos heureux climats;  
+Qu'un aviron battra tes ondes.  
+Non, non!ils ne l'auront jamais  
+Le fleuve de la Germanie,  
+Tant que, délectant le palais,  
+Ses vins verseront l'ambroisie;  
+Tant que les rochers sourcilleux  
+Braveront l'assaut des tempêtes,  
+Que, dans son miroir orgueilleux,  
+Nos tours reflèteront leurs faîtes!  
+Insensés! ils ne l'auront pas,  
+Tant que nos fils, au franc langage Ni  
+A nos filles riches d'appas,  
+Adresseront leur noble hommage; an  
 ,
 
 START [p. 24] Tant que l'on verra le poisson. AGE
@@ -638,34 +638,34 @@ Que ce soit entre nous un combat à mort. —
 DE ps: Toute l'Allemagne en France!... —
 (1) Cité par Louis Waeles, page
 
-[p. 27] Sur la table du prince de Prusse, le futur empereur
-Guillaume premier, on trouva une poésie manuscrite.
-Elle lui fut attribuée. Il semble que ce ne soit pas avec
-fondement. Le prince s'est sans doute contenté de copier
-de sa main des vers où il retrouvait ses propres sentiments :
-Ils le possèdent là-bas —
-Le vieux Rhin allemand, —
-C'est pourquoi toujours tirée
-Doit être l'épée de l'Allemand.
-Avec quelle rouerie
-Louis nous a ravi le pays —
-Parce que l'Allemagne était en lutte —
-Avec le chef de l'Empire!
-O Strassbourg, citadelle des routes (1) —
-De France et de Bourgogne !
-Tant que les Français y séviront,
-Jamais l'Allemagne ne se portera bien!...
-Le Rhin doit redevenir
-Dans tout son parcours —
-Le bien des pays allemands! —
-Déployez votre bannière! —
-Et toi peuple des Vosges
-Et de la forêt des Ardennes,
-Nous voulons te délivrer —
-Du joug de l'imposteur étranger!
-Si tu résistais,
-Si tu ne sens pas ta servitude, — » Nous te ferons rentrer
-Dans tes devoirs d'enfant; —
+[p. 27] Sur la table du prince de Prusse, le futur empereur  
+Guillaume premier, on trouva une poésie manuscrite.  
+Elle lui fut attribuée. Il semble que ce ne soit pas avec  
+fondement. Le prince s'est sans doute contenté de copier  
+de sa main des vers où il retrouvait ses propres sentiments :  
+Ils le possèdent là-bas —  
+Le vieux Rhin allemand, —  
+C'est pourquoi toujours tirée  
+Doit être l'épée de l'Allemand.  
+Avec quelle rouerie  
+Louis nous a ravi le pays —  
+Parce que l'Allemagne était en lutte —  
+Avec le chef de l'Empire!  
+O Strassbourg, citadelle des routes (1) —  
+De France et de Bourgogne !  
+Tant que les Français y séviront,  
+Jamais l'Allemagne ne se portera bien!...  
+Le Rhin doit redevenir  
+Dans tout son parcours —  
+Le bien des pays allemands! —  
+Déployez votre bannière! —  
+Et toi peuple des Vosges  
+Et de la forêt des Ardennes,  
+Nous voulons te délivrer —  
+Du joug de l'imposteur étranger!  
+Si tu résistais,  
+Si tu ne sens pas ta servitude, — » Nous te ferons rentrer  
+Dans tes devoirs d'enfant; —  
 (1) Jeu de mots en allemand: O Strassburg, Burg der Strassen.
 
 [p. 28] LLC À qu'un jour tes enfants, — Puissent être Allemands — Et fêter les vainqueurs
@@ -1221,22 +1221,22 @@ ses vagues. »
 
 la Marseillaise de la Paix
 
-[p. 49] Roule, libre et superbe entre tes larges rives,
-Rhin! Nil de l'Occident! coupe des nations!
-Et des peuples assis qui boivent tes eaux vives;
-Emporte les défis et les ambitions! à
-Il ne tachera plus le cristal de ton onde,
-Le sang rouge du Franc, le sang bleu du Germain;
-Ils ne crouleront plus sous le caisson qui gronde,
-Ces ponts qu'un peuple à l'autre étend comme une main! es
-Les bombes, et l'obus, arc-en-ciel des batailles,?
-Ne viendront plus s'éteindre en sifflant sur tes bords;
-L'enfant ne verra plus du haut de tes murailles,
-Flotter ces poitrails blonds qui perdent leurs entrailles,!
-Ni sortir des flots ces bras morts! 4 à
-Roule libre et limpide en répétant l'image
-De tes vieux forts, verdis sous leurs lierres épais,
-Qui froncent tes rochers, comme un dernier nuage
+[p. 49] Roule, libre et superbe entre tes larges rives,  
+Rhin! Nil de l'Occident! coupe des nations!  
+Et des peuples assis qui boivent tes eaux vives;  
+Emporte les défis et les ambitions! à  
+Il ne tachera plus le cristal de ton onde,  
+Le sang rouge du Franc, le sang bleu du Germain;  
+Ils ne crouleront plus sous le caisson qui gronde,  
+Ces ponts qu'un peuple à l'autre étend comme une main! es  
+Les bombes, et l'obus, arc-en-ciel des batailles,?  
+Ne viendront plus s'éteindre en sifflant sur tes bords;  
+L'enfant ne verra plus du haut de tes murailles,  
+Flotter ces poitrails blonds qui perdent leurs entrailles,!  
+Ni sortir des flots ces bras morts! 4 à  
+Roule libre et limpide en répétant l'image  
+De tes vieux forts, verdis sous leurs lierres épais,  
+Qui froncent tes rochers, comme un dernier nuage  
 Fronce encor les sourcils sur un visage en paix.
 
 [p. 50] Ces navires vivans dont la vapeur est l'âme
@@ -1266,116 +1266,116 @@ Fleuve d'Arminius, du Gaulois, du Germain!
 Charlemagne et César, campés sur tes collines,
 T'ont sans t'épuiser dans le creux de leur main!
 
-[p. 51] Et pourquoi nous haïr et mettre entre les races
-Ces bornes ou ces eaux qu'abhorre l'œil de Dieu?
-De frontières au ciel voyons-nous quelques traces?
-Sa voûte a-t-elle un mur, une borne, un milieu?
-Nations! Mot pompeux pour dire barbarie!
-L'amour s'arrête-t-il où s'arrêtent vos pas? ne
-Déchirez ces drapeaux; une autre voix vous crie
-L'égoïsme et la haine ont seuls une patrie,
-La fraternité n'en a pas!
-Roule libre et royal entre nous tous, Ô fleuve!
-Et ne t'informe pas, dans ton cours fécondant,, à
-Si ceux que ton flot porte, ou que ton urne abreuve,
-Regardent sur tes bords l'aurore ou l'occident!
-Ce ne sont plus des mers, des degrés, des rivières,
-Qui bornent l'héritage entre l'humanité;;
-Les bornes des esprits sont leurs seules frontières,
-Le monde en s'éclairant s'élève à l'unité.
-Ma patrie est partout où rayonne la France,
-Où sa langue répand ses décrets obéis!
-Chacun est du climat de son intelligence,
-. Je suis concitoyen de toute âme qui pense:
-La vérité, c'est mon pays! de
-Roule libre et paisible entre ces fortes races
-Dont ton flot frémissant trempa l'âme et l'acier,
-Et que leur vieux courroux, dans le lit que tu traces,
+[p. 51] Et pourquoi nous haïr et mettre entre les races  
+Ces bornes ou ces eaux qu'abhorre l'œil de Dieu?  
+De frontières au ciel voyons-nous quelques traces?  
+Sa voûte a-t-elle un mur, une borne, un milieu?  
+Nations! Mot pompeux pour dire barbarie!  
+L'amour s'arrête-t-il où s'arrêtent vos pas? ne  
+Déchirez ces drapeaux; une autre voix vous crie  
+L'égoïsme et la haine ont seuls une patrie,  
+La fraternité n'en a pas!  
+Roule libre et royal entre nous tous, Ô fleuve!  
+Et ne t'informe pas, dans ton cours fécondant,, à  
+Si ceux que ton flot porte, ou que ton urne abreuve,  
+Regardent sur tes bords l'aurore ou l'occident!  
+Ce ne sont plus des mers, des degrés, des rivières,  
+Qui bornent l'héritage entre l'humanité;;  
+Les bornes des esprits sont leurs seules frontières,  
+Le monde en s'éclairant s'élève à l'unité.  
+Ma patrie est partout où rayonne la France,  
+Où sa langue répand ses décrets obéis!  
+Chacun est du climat de son intelligence,  
+. Je suis concitoyen de toute âme qui pense:  
+La vérité, c'est mon pays! de  
+Roule libre et paisible entre ces fortes races  
+Dont ton flot frémissant trempa l'âme et l'acier,  
+Et que leur vieux courroux, dans le lit que tu traces,  
 Fonde au soleil du siècle, avec l'eau du glacier!
 
-Alphonse de Lamartine
-[p. 52] Vivent les nobles fils de la grave Allemagne!
-é. Le sang-froid de leurs fronts couvre un foyer ardent;
-Chevaliers tombés rois des mains de Charlemagne,
-Leurs chefs sont les Nestors des conseils d'Occident!
-Leur langue a les grands plis du manteau d'une reine,
-La pensée y descend dans un vague profond,
-ï Leur cœur sûr est semblable au puits de la syrène,
-Où tout ce que l'on jette, amour, bienfait ou haine,
-; Ne remonte jamais du fond.
-Roule libre et fidèle entre tes nobles arches,
-O fleuve féodal calme, maïs indompté !
-Verdis le sceptre aimé de tes rois patriarches;
-Le joug que l'on choisit est encor liberté!
-: Et vivent ces essaims de la ruche de France,
-Avant-garde de Dieu, qui devancent ses pas!
-Comme des voyageurs qui vivent d'espérance,
-Ils vont semant la terre, et ne moissonnent pas...
-Le sol qu'ils ont touché germe, fécond et libre;
-à Ils sauvent sans salaire, ils blessent sans remord;
-Fiers enfans, de leur cœur l'impatiente fibre
-Est la corde de l'arc où toujours leur main vibre
-Pour lancer l'idée ou la mort!
-; Roule libre, et bénis ces deux sangs dans ta course;
-Souviens-toi pour eux tous de la main d'où tu sors:
-L'aigle et le fier taureau boivent l'onde à ta source;:
+Alphonse de Lamartine  
+[p. 52] Vivent les nobles fils de la grave Allemagne!  
+é. Le sang-froid de leurs fronts couvre un foyer ardent;  
+Chevaliers tombés rois des mains de Charlemagne,  
+Leurs chefs sont les Nestors des conseils d'Occident!  
+Leur langue a les grands plis du manteau d'une reine,  
+La pensée y descend dans un vague profond,  
+ï Leur cœur sûr est semblable au puits de la syrène,  
+Où tout ce que l'on jette, amour, bienfait ou haine,  
+; Ne remonte jamais du fond.  
+Roule libre et fidèle entre tes nobles arches,  
+O fleuve féodal calme, maïs indompté !  
+Verdis le sceptre aimé de tes rois patriarches;  
+Le joug que l'on choisit est encor liberté!  
+: Et vivent ces essaims de la ruche de France,  
+Avant-garde de Dieu, qui devancent ses pas!  
+Comme des voyageurs qui vivent d'espérance,  
+Ils vont semant la terre, et ne moissonnent pas...  
+Le sol qu'ils ont touché germe, fécond et libre;  
+à Ils sauvent sans salaire, ils blessent sans remord;  
+Fiers enfans, de leur cœur l'impatiente fibre  
+Est la corde de l'arc où toujours leur main vibre  
+Pour lancer l'idée ou la mort!  
+; Roule libre, et bénis ces deux sangs dans ta course;  
+Souviens-toi pour eux tous de la main d'où tu sors:  
+L'aigle et le fier taureau boivent l'onde à ta source;:  
 Que l'homme approche l'homme, et qu'il boive aux deux bords
 
-Amis, voyez là-bas! — La terre est grande et plane!
-L'Orient délaissé s'y déroule au soleil! He:
-L'espace y lasse en vain la lente caravane, À
-La solitude y dort son immense sommeil!
-Là, des peuples taris ont laissé leurs lits vides
-Là, d'empires poudreux les sillons sont couverts;
-Là, comme un stylet d'or, l'ombre des Pyramides
+Amis, voyez là-bas! — La terre est grande et plane!  
+L'Orient délaissé s'y déroule au soleil! He:  
+L'espace y lasse en vain la lente caravane, À  
+La solitude y dort son immense sommeil!  
+Là, des peuples taris ont laissé leurs lits vides  
+Là, d'empires poudreux les sillons sont couverts;  
+Là, comme un stylet d'or, l'ombre des Pyramides  
 Mesure l'heure morte à des sables livides ne
 
-Sur le cadran nu des déserts!
-Roule libre à ces mers où va mourir l'Euphrate, É.;
-Des artères du globe enlace le réseau,
-Rends l'herbe et la toison à cette glèbe ingrate, à
+Sur le cadran nu des déserts!  
+Roule libre à ces mers où va mourir l'Euphrate, É.;  
+Des artères du globe enlace le réseau,  
+Rends l'herbe et la toison à cette glèbe ingrate, à  
 Que l'homme soit un peuple et Les fleuves une eau!
 
-Débordement armé des nations trop pleines,
-Au soufile de l'aurore envolés les premiers,:
-Jetons les blonds essaims des familles humaines 160)
-Autour des nœuds du cèdre et du tronc des palmiers!
-Allons, comme Joseph, comme ses onze frères,
-Vers les limons du Nil que labourait Apis,
+Débordement armé des nations trop pleines,  
+Au soufile de l'aurore envolés les premiers,:  
+Jetons les blonds essaims des familles humaines 160)  
+Autour des nœuds du cèdre et du tronc des palmiers!  
+Allons, comme Joseph, comme ses onze frères,  
+Vers les limons du Nil que labourait Apis,  
 Trouvant de leurs sillons les moissons trop légères, À
 
-Et revinrent courbés d'épis! 2%
-Roule libre, et descends des Alpes étoilées
-L'arbre pyramidal pour nous tailler nos mâts, à
-Et le chanvre et le lin de tes grasses vallées
+Et revinrent courbés d'épis! 2%  
+Roule libre, et descends des Alpes étoilées  
+L'arbre pyramidal pour nous tailler nos mâts, à  
+Et le chanvre et le lin de tes grasses vallées  
 Tes sapins sont les ponts qui joignent les climats!
 
-; Alphonse de Lamartine RUE
-: Allons-y, mais sans perdre un frère dans la marche,
-Sans vendre à l'oppresseur un peuple gémissant,
-Sans montrer au retour aùu Dieu du patriarche,
-; Au lieu d'un fils qu'il aime, une robe de sang!
-Rapportons-en le blé, l'or, la laine et la soie,
-Avec la liberté, fruit qui germe en tout lieu!
-; Et tissons de repos, d'alliance et de joie À
-: L'étendard sympathique où le monde déploie
-à L'unité, ce blason de Dieu!
-Roule libre et grossis tes ondes printanières
-Pour écumer d'ivresse autour de tes roseaux,
-“2 Et que les sept couleurs qui teignent nos bannières,
-; Arc-en-ciel de la paix, serpentent dans tes eaux!
-L'esprit des temps rejoint ce que la mer sépare,
-Le titre de famille est écrit en tout lieu.
-L'homme n'est plus français, anglais, romain, barbare, ne
-Il est concitoyen de l'empire de Dieu! A.
-1] Les murs des nations s'écroulent en poussières,
-Les langues de Babel retrouvent l'unité,
-L'Évangile refait avec toutes ses pierres
-Le temple de l'humanité!
-Cf. madame de Staël. — De l'Allemagne, 2: « cette éminente
-À faculté de penser, qui s'élève et se perd dans le vague, pénètre et À
-de disparaît dans la profondeur ».;
-Dans les éditions de Lamartine, la Marseillaise de la
+; Alphonse de Lamartine RUE  
+: Allons-y, mais sans perdre un frère dans la marche,  
+Sans vendre à l'oppresseur un peuple gémissant,  
+Sans montrer au retour aùu Dieu du patriarche,  
+; Au lieu d'un fils qu'il aime, une robe de sang!  
+Rapportons-en le blé, l'or, la laine et la soie,  
+Avec la liberté, fruit qui germe en tout lieu!  
+; Et tissons de repos, d'alliance et de joie À  
+: L'étendard sympathique où le monde déploie  
+à L'unité, ce blason de Dieu!  
+Roule libre et grossis tes ondes printanières  
+Pour écumer d'ivresse autour de tes roseaux,  
+“2 Et que les sept couleurs qui teignent nos bannières,  
+; Arc-en-ciel de la paix, serpentent dans tes eaux!  
+L'esprit des temps rejoint ce que la mer sépare,  
+Le titre de famille est écrit en tout lieu.  
+L'homme n'est plus français, anglais, romain, barbare, ne  
+Il est concitoyen de l'empire de Dieu! A.  
+1] Les murs des nations s'écroulent en poussières,  
+Les langues de Babel retrouvent l'unité,  
+L'Évangile refait avec toutes ses pierres  
+Le temple de l'humanité!  
+Cf. madame de Staël. — De l'Allemagne, 2: « cette éminente  
+À faculté de penser, qui s'élève et se perd dans le vague, pénètre et À  
+de disparaît dans la profondeur ».;  
+Dans les éditions de Lamartine, la Marseillaise de la  
 Paix figure parmi les Épiîtres et Poésies diverses.
 
 [p. 56] Cette Marseillaise de la Paix fut mal reçue. Assurément il se trouva des esprits assez ouverts ou assez
@@ -1467,112 +1467,112 @@ Marseillaise de la Paix.
 
 [p. 59] La politique de M. de Lamartine
 
-Le sieur Becker, poète et sujet allemand,
-Ayant eu la bonté de m'envoyer un livre
-Où la France est traitée assez peu décemment;
-(Becker a du talent mais on dit qu'il s'enivre)
-Le feu sacré du vers m'a pénétré le corps;
-Sur Pégase aussitôt je me suis mis en selle,
+Le sieur Becker, poète et sujet allemand,  
+Ayant eu la bonté de m'envoyer un livre  
+Où la France est traitée assez peu décemment;  
+(Becker a du talent mais on dit qu'il s'enivre)  
+Le feu sacré du vers m'a pénétré le corps;  
+Sur Pégase aussitôt je me suis mis en selle,  
 Et, rajustant mon luth avec une ficelle
 
-J'ai fait entendre ces accords:
-O Rhin! entre tes bords, contre lesquels s'adosse
-L'Europe, dont la soif s''étanche dans tes eaux,
-Verse ton urne en paix; crois-moi, roule ta bosse,
-Toujours libre et joyeux à travers tes roseaux.: A
-Il ne troublera plus ta belle et large nappe,; à
-Le sang bleu du Germain, le sang rouge du Franc:
-À travers des rochers où le flot tourne et jappe,
-Tu ne reverras plus — spectacle déchirant! A
-Ces tas de flancs ouverts d'où glissent des entrailles,
-Ces bras sortant des eaux et semblant dire Holà!
-Ces corps coupés en deux par les faux des batailles,
-Qui dans tes profondeurs trouvent leurs funérailles;
+J'ai fait entendre ces accords:  
+O Rhin! entre tes bords, contre lesquels s'adosse  
+L'Europe, dont la soif s''étanche dans tes eaux,  
+Verse ton urne en paix; crois-moi, roule ta bosse,  
+Toujours libre et joyeux à travers tes roseaux.: A  
+Il ne troublera plus ta belle et large nappe,; à  
+Le sang bleu du Germain, le sang rouge du Franc:  
+À travers des rochers où le flot tourne et jappe,  
+Tu ne reverras plus — spectacle déchirant! A  
+Ces tas de flancs ouverts d'où glissent des entrailles,  
+Ces bras sortant des eaux et semblant dire Holà!  
+Ces corps coupés en deux par les faux des batailles,  
+Qui dans tes profondeurs trouvent leurs funérailles;  
 Tu ne verras plus tout cela.
 
-O vieux Rhin! pour ne pas t'ennuyer comme un cuistre,
-Reflète dans ton cours, soit l'arbre du chemin,
+O vieux Rhin! pour ne pas t'ennuyer comme un cuistre,  
+Reflète dans ton cours, soit l'arbre du chemin,  
 Soit le grand château fort, sombre comme un ministre
 
 Quand la majorité s'échappe de sa main.
 
-Sur ton robuste sein fais circuler en foule
-Les machines à haute ou basse pression; Le
-Qu'en tous lieux le piston que la vapeur refoule,
-Aux rouets des steamers donne l'impulsion!
-Fais voguer tes vaisseaux, soit vers la mer Baltique,
+Sur ton robuste sein fais circuler en foule  
+Les machines à haute ou basse pression; Le  
+Qu'en tous lieux le piston que la vapeur refoule,  
+Aux rouets des steamers donne l'impulsion!  
+Fais voguer tes vaisseaux, soit vers la mer Baltique,  
 Où le digne Hollandais s'engraisse de Harengs, (1) (1)
 
 Les Allemands font remarquer avec stupéfaction que le Rhin
 
 ne se jette pas dans la mer Baltique et que les Hollandais ne s'engraissent pas exclusivement de harengs.:
 
-ne Gaston Raphaël ON
-[p. 60] Soit vers les bords français, ou le sol helvétique
-Que ton flot s'émerveille au murmure exotique
-CARO De mille jargons différents!:
-“4 Roule, sans te gêner, à travers les décombres,
-Toi, dont Jules César autrefois a bu l'eau; à
-Qui sur Napoléon vis s'amasser les ombres,
-Et fus en pauvres vers célébré par Boileau.;
-Pourquoi nous épuiser en mauvaises chicanes?
-Et ceindre les Etats de fossés, de jalons?
-Voyons! le ciel a-t-il des lignes de douanes?
-Est-il borné partout comme un champ de melons?
-A la fraternité sachons ployer la terre
-Fondons le monde en une immense nation,
-Du Finmark au Maroc, de Chine en Angleterre
-Donnons-nous tous la main! formons un phalanstère;
-Messieurs, c'est mon opinion.
-Roule, roule toujours, beau fleuve; que t'importe
-Quand sur ton gravier fin tu cours libre et riant,
-Que t'importe si ceux dont tu baignes la porte,
-Préfèrent le porter aux vins de l'Orient?
-Le terroir allemand peu riche en aromates,
-Brille par ses chevaux, sa choucroute et son schnick
-Il se distingue encore par ses grands diplomates,
-Écoliers régentés par le vieux Metternich.
-Jamais d'étourderie et jamais de mécompte
-Parmi ces hommes froids, à l'œil fixe et vitreux,
-Jamais un foutriquet, moutard que rien ne dompte,
-N'ose de leurs conseils, sans scrupule et sans honte,
-Trahir les secrets ténébreux.
-Poursuis, poursuis, vieux Rhin, ta course vagabonde; a
-Laisse libre les deux côtés de ton courant
-L'ours et Le fier cheval boivent bien à ton onde,
-Laisses-y boire aussi le Germain et le Franc.
-La place, par hasard, au soleil manque-t-elle?:
+ne Gaston Raphaël ON  
+[p. 60] Soit vers les bords français, ou le sol helvétique  
+Que ton flot s'émerveille au murmure exotique  
+CARO De mille jargons différents!:  
+“4 Roule, sans te gêner, à travers les décombres,  
+Toi, dont Jules César autrefois a bu l'eau; à  
+Qui sur Napoléon vis s'amasser les ombres,  
+Et fus en pauvres vers célébré par Boileau.;  
+Pourquoi nous épuiser en mauvaises chicanes?  
+Et ceindre les Etats de fossés, de jalons?  
+Voyons! le ciel a-t-il des lignes de douanes?  
+Est-il borné partout comme un champ de melons?  
+A la fraternité sachons ployer la terre  
+Fondons le monde en une immense nation,  
+Du Finmark au Maroc, de Chine en Angleterre  
+Donnons-nous tous la main! formons un phalanstère;  
+Messieurs, c'est mon opinion.  
+Roule, roule toujours, beau fleuve; que t'importe  
+Quand sur ton gravier fin tu cours libre et riant,  
+Que t'importe si ceux dont tu baignes la porte,  
+Préfèrent le porter aux vins de l'Orient?  
+Le terroir allemand peu riche en aromates,  
+Brille par ses chevaux, sa choucroute et son schnick  
+Il se distingue encore par ses grands diplomates,  
+Écoliers régentés par le vieux Metternich.  
+Jamais d'étourderie et jamais de mécompte  
+Parmi ces hommes froids, à l'œil fixe et vitreux,  
+Jamais un foutriquet, moutard que rien ne dompte,  
+N'ose de leurs conseils, sans scrupule et sans honte,  
+Trahir les secrets ténébreux.  
+Poursuis, poursuis, vieux Rhin, ta course vagabonde; a  
+Laisse libre les deux côtés de ton courant  
+L'ours et Le fier cheval boivent bien à ton onde,  
+Laisses-y boire aussi le Germain et le Franc.  
+La place, par hasard, au soleil manque-t-elle?:  
 Je ne crois pas. Amis, là-bas est l'Orient,
 
-[p. 61] Ce vieux géant tenu par des nains en tutelle,
-Ce jardin de la terre, à l'aspect si friand.
-L'Orient est pour moi le rêve de Tantale; LES
-Je veux au coq gaulois en donner une part,
-Puis jeter le surplus, par portion égale,
-Au vautour de Russie, à l'aigle bicéphale,;
-Ainsi qu'au rusé léopard.?, Du:
-Continue à couler, large fleuve aux eaux vives,
-Mais sans jamais rouler de morts ni de débris,
-Fais en sorte, au plus tôt, d'arborer sur tes rives
-Le superbe drapeau de la paix à tout prix.
-J'ai dit; et maintenant voici ce que j'ajoute: 4 te,
-Becker, dont le talent est loin du mien sans doute,
-S'est vu pour sa chanson, couvert d'or et béni. Or
-si l'on paye ainsi l'œuvre d'un pauvre hère,
-La mienne doit au moins valoir un ministère,
-Qu'on me nomme ministre et que tout soit fini.
-La Revue des Deux Mondes avait été directement
-attaquée. Elle prit peur. Elle crut opportun de faire
-pardonner son audace malheureuse. Dès le numéro du MR:
-15 juin 1841 elle publiait une réponse à Lamartine
-d'Edgar Quinet :
-Au premier coup de bec du vautour germanique,
-Qui vient te disputer ta part d'onde et de ciel,
-Tu prends trop tôt l'essor, roi du chant pacifique,
-Noble cygne de France, à la langue de miel.
-Quoi! sans laisser au moins une plume au rivage, 2420
-Gardant pour ta couvée à peine un grain de mil,
-Des roseaux paternels tu cèdes l'héritage; à
+[p. 61] Ce vieux géant tenu par des nains en tutelle,  
+Ce jardin de la terre, à l'aspect si friand.  
+L'Orient est pour moi le rêve de Tantale; LES  
+Je veux au coq gaulois en donner une part,  
+Puis jeter le surplus, par portion égale,  
+Au vautour de Russie, à l'aigle bicéphale,;  
+Ainsi qu'au rusé léopard.?, Du:  
+Continue à couler, large fleuve aux eaux vives,  
+Mais sans jamais rouler de morts ni de débris,  
+Fais en sorte, au plus tôt, d'arborer sur tes rives  
+Le superbe drapeau de la paix à tout prix.  
+J'ai dit; et maintenant voici ce que j'ajoute: 4 te,  
+Becker, dont le talent est loin du mien sans doute,  
+S'est vu pour sa chanson, couvert d'or et béni. Or  
+si l'on paye ainsi l'œuvre d'un pauvre hère,  
+La mienne doit au moins valoir un ministère,  
+Qu'on me nomme ministre et que tout soit fini.  
+La Revue des Deux Mondes avait été directement  
+attaquée. Elle prit peur. Elle crut opportun de faire  
+pardonner son audace malheureuse. Dès le numéro du MR:  
+15 juin 1841 elle publiait une réponse à Lamartine  
+d'Edgar Quinet :  
+Au premier coup de bec du vautour germanique,  
+Qui vient te disputer ta part d'onde et de ciel,  
+Tu prends trop tôt l'essor, roi du chant pacifique,  
+Noble cygne de France, à la langue de miel.  
+Quoi! sans laisser au moins une plume au rivage, 2420  
+Gardant pour ta couvée à peine un grain de mil,  
+Des roseaux paternels tu cèdes l'héritage; à  
 à Et sur l'aile de l'hymne agrandi dans l'orage,
 
 Du Rhin tu fuis jusques au Nil! [p. 62] Ah! qu'ils vont triompher de ta blanche élégie!
@@ -1611,14 +1611,14 @@ Quand vit-on reculer le sanglant Sagittaire,
 Ou fuir les deux Gémeaux, s'inclinant jusqu'à terre,
 Dans la cité du Scorpion?
 
-[p. 63] L'humanité n'est pas la feuille vagabonde,
-Sans pays, sans racine, enfant de l'aquilon.
-C'est le fleuve enfermé dans le lit qu'il féconde,
-Parent, époux des cieux mélés à son limon.
-Au peuple ne dis pas: « Abandonne ta rive. »
-Quand lherbe boit le flot promis à l'Océan,
-C'est qu'aux sommets sacrés d'où l'avenir dérive,
-La source de l'idéé a tari toute vive
+[p. 63] L'humanité n'est pas la feuille vagabonde,  
+Sans pays, sans racine, enfant de l'aquilon.  
+C'est le fleuve enfermé dans le lit qu'il féconde,  
+Parent, époux des cieux mélés à son limon.  
+Au peuple ne dis pas: « Abandonne ta rive. »  
+Quand lherbe boit le flot promis à l'Océan,  
+C'est qu'aux sommets sacrés d'où l'avenir dérive,  
+La source de l'idéé a tari toute vive  
 Dans l'esprit glacé du géant.
 
 Du chœur des nations la lutte est l'harmonie;
@@ -1798,23 +1798,23 @@ Las de s'être mirés, vos gothiques ouvrages
 
 Iront joindre les rocs qui hérissent son cours;
 
-Arches de nouveaux ponts les débris de vos tours
-Du Rhin uniront les rivages.
-Oui nous l'aurons, ce Rhin, malgré vos cris sauvages;
-Alors vous tremblerez comme ses flots émus...
-Car la France enfin libre, il ne le sera plus!!!
+Arches de nouveaux ponts les débris de vos tours  
+Du Rhin uniront les rivages.  
+Oui nous l'aurons, ce Rhin, malgré vos cris sauvages;  
+Alors vous tremblerez comme ses flots émus...  
+Car la France enfin libre, il ne le sera plus!!!  
 Les hardis jeunes gens couchés dans la poussière,
 
-Ou courbés sous le poids d'un pardon généreux,
-Nous légueront leurs droits sur la blonde aux yeux bleus
+Ou courbés sous le poids d'un pardon généreux,  
+Nous légueront leurs droits sur la blonde aux yeux bleus  
 Qui nous rappellera sa mère.
 
-Oui nous l'aurons, ce Rhin, dévorant sa colère;
-À Alors vous tremblerez comme ses flots émus...
-Car la France enfin libre, il ne le sera plus!!!
-; Nous t'aurons, Rhin si fier, avant dix ans peut-être,
-Des déjà blanchis, sur tes bords écumants,
-Verronts'amonceler de nouveaux ossements
+Oui nous l'aurons, ce Rhin, dévorant sa colère;  
+À Alors vous tremblerez comme ses flots émus...  
+Car la France enfin libre, il ne le sera plus!!!  
+; Nous t'aurons, Rhin si fier, avant dix ans peut-être,  
+Des déjà blanchis, sur tes bords écumants,  
+Verronts'amonceler de nouveaux ossements  
 Réunis par la main d'un maître.
 
 Nous t'aurons, Rhin si fier ou qui veux le paraître;
@@ -1850,39 +1850,39 @@ Chacun s'écria: c'est superbe! J'aime bien aussi les
 derniers vers, dit madame de G. et prenant la Revue des
 Deux Mondes elle lut cette fin
 
-Roule libre, à ces mers où va mourir l'Euphrate,
-Des artères du globe enlace le réseau, «
-Rends l'herbe et la toison à cette glèbe ingrate,
-Que l'homme soit un peuple et les fleuves une eau! QE:
+Roule libre, à ces mers où va mourir l'Euphrate,  
+Des artères du globe enlace le réseau, «  
+Rends l'herbe et la toison à cette glèbe ingrate,  
+Que l'homme soit un peuple et les fleuves une eau! QE:  
 (1) Pseudonyme de madame Émile de Girardin.
 
-:._. Débordement armé des nations trop pleines, Lu.
-ERA Au souflle de l'aurore envolés les premiers,
+:._. Débordement armé des nations trop pleines, Lu.  
+ERA Au souflle de l'aurore envolés les premiers,  
 Jetons les blonds essaims des familles humaines pie
 
 Autour des nœuds du cèdre et du tronc des palmiers! à
 
-Allons, comme Joseph, comme ses onze frères,
-Vers les limons du Nil que labouraït Apis, à
-Trouvant de leurs sillons les moissons trop légères, “1
-La S'en allèrent jadis aux terres étrangères
-Et revinrent courbés d'épis!
-1 oule libre, et descends des Alpes étoilées
-Roule libre, et descends des Alpes étoilé
-L'arbre pyramidal pour nous tailler nos mâts,
-Et le chanvre et le lin de tes grasses vallées;
-Tes sapins sont les ponts qui joignent les climats!
-La - Allons-y, mais sans perdre un frère dans la marche,
+Allons, comme Joseph, comme ses onze frères,  
+Vers les limons du Nil que labouraït Apis, à  
+Trouvant de leurs sillons les moissons trop légères, “1  
+La S'en allèrent jadis aux terres étrangères  
+Et revinrent courbés d'épis!  
+1 oule libre, et descends des Alpes étoilées  
+Roule libre, et descends des Alpes étoilé  
+L'arbre pyramidal pour nous tailler nos mâts,  
+Et le chanvre et le lin de tes grasses vallées;  
+Tes sapins sont les ponts qui joignent les climats!  
+La - Allons-y, mais sans perdre un frère dans la marche,  
 Le Sans vendre à l'oppresseur un peuple gémissant,
 
-Sans montrer au retour au Dieu du patriarche, À
-7; Au lieu d'un fils qu'il aime, une robe de sang!
-Rapportons-en le blé, l'or, la laine et la soie,
-put Avec la liberté, fruit qui germe en tout lieu! “1:10
-; Et tissons de repos, d'alliance et de joie
-L'étendard sympathique où le monde déploie 1224
-L'unité, ce blason de Dieu!.…
-A - Roule libre, et grossis tes ondes printanières
+Sans montrer au retour au Dieu du patriarche, À  
+7; Au lieu d'un fils qu'il aime, une robe de sang!  
+Rapportons-en le blé, l'or, la laine et la soie,  
+put Avec la liberté, fruit qui germe en tout lieu! “1:10  
+; Et tissons de repos, d'alliance et de joie  
+L'étendard sympathique où le monde déploie 1224  
+L'unité, ce blason de Dieu!.…  
+A - Roule libre, et grossis tes ondes printanières  
 Pour écumer d'ivresse autour de tes roseaux,
 
 A Et que les sept couleurs qui teignent nos bannières,
@@ -1910,21 +1910,21 @@ donc! on lui avait donné deux cigares. Au bout d'un a.
 quart d'heure, on frappa à sa porte, on lui ouvrit: les
 cigares étaient consumés, les vers rimés, les voici: 2130
 
-Nous l'avons eu, votre Rhin allemand.
-Il a tenu dans notre verre. Ne
-Efface-t-il la trace altière "1
-Du pied de nos chevaux, marqué dans votre sang?
-Nous l'avons eu, votre Rhin allemand. À
-Son sein porte une plaie ouverte,
-Du jour où Condé triomphant
-: A déchiré sa robe verte.
-Où le père a passé, passera bien l'enfant.
-Nous l'avons eu, votre Rhin allemand.
-Que faisaient vos vertus germaines
-Quand notre César tout-puissant (Ya
-De son ombre couvrait vos plaines?
-Où tomba-t-il alors ce dernier ossement?
-Nous l'avons eu, votre Rhin allemand. HAS
+Nous l'avons eu, votre Rhin allemand.  
+Il a tenu dans notre verre. Ne  
+Efface-t-il la trace altière "1  
+Du pied de nos chevaux, marqué dans votre sang?  
+Nous l'avons eu, votre Rhin allemand. À  
+Son sein porte une plaie ouverte,  
+Du jour où Condé triomphant  
+: A déchiré sa robe verte.  
+Où le père a passé, passera bien l'enfant.  
+Nous l'avons eu, votre Rhin allemand.  
+Que faisaient vos vertus germaines  
+Quand notre César tout-puissant (Ya  
+De son ombre couvrait vos plaines?  
+Où tomba-t-il alors ce dernier ossement?  
+Nous l'avons eu, votre Rhin allemand. HAS  
 Si vous oubliez votre histoire, 1108
 
 MEN L'RNAES [p. 72] Vos jeunes filles sûrement,
@@ -1990,12 +1990,12 @@ dirai-je bêtise) répondit par l'un de ces immenses applaudissements que l'engo
 ment qui ne prouve qu'une chose: c'est que le patriotisme n'était
 pas plus poétique qu'il n'était politique en France en ce temps-là.
 
-Nous l'avons eu votre Rhin allemand,
+Nous l'avons eu votre Rhin allemand,  
 Il a tenu dans notre verre.
 
-Nous l'avons eu votre Rhin allemand,
-Si vous oubliez votre histoire,
-Vos jeunes filles sûrement
+Nous l'avons eu votre Rhin allemand,  
+Si vous oubliez votre histoire,  
+Vos jeunes filles sûrement  
 Ont mieux gardé notre mémoire;:
 
 Elles nous ont versé votre petit vin blanc, etc...

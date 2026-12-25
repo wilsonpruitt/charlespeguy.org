@@ -112,17 +112,17 @@ He did not know the great definitive rest until three years later. After thirty-
 
 *Epitaph composed by Swift.* In his testament dated May 1740, he gives instructions for the words below to be inscribed upon his tomb, on a tablet of black marble, "in large Characters, deeply engraved and well gilded."
 
-HIC DEPOSITUM EST CORPUS
-JONATHAN SWIFT, S.T.P.
-HUJUS ECCLESIAE CATHEDRALIS
-DECANI
-UBI SAEVA INDIGNATIO
-ULTERIUS COR LACERARE NEQUIT.
-ABI, VIATOR,
-ET IMITARE, SI POTERIS,
-STRENUUM PRO VIRILI LIBERTATIS VINDICEM.
-OBIIT ANNO (1745)
-MENSIS (OCTOBRIS) DIE (19)
+HIC DEPOSITUM EST CORPUS  
+JONATHAN SWIFT, S.T.P.  
+HUJUS ECCLESIAE CATHEDRALIS  
+DECANI  
+UBI SAEVA INDIGNATIO  
+ULTERIUS COR LACERARE NEQUIT.  
+ABI, VIATOR,  
+ET IMITARE, SI POTERIS,  
+STRENUUM PRO VIRILI LIBERTATIS VINDICEM.  
+OBIIT ANNO (1745)  
+MENSIS (OCTOBRIS) DIE (19)  
 AETATIS ANNO (78).
 
 *Here is laid the body of Jonathan Swift, Doctor of Sacred Theology, Dean of this Cathedral Church, where fierce indignation can no longer lacerate his heart. Go, traveler, and imitate, if you can, one who strove with all his might to champion liberty. He died in the year 1745, on the 19th day of October, in the 78th year of his age.*

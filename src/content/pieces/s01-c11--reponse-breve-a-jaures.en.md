@@ -135,25 +135,25 @@ It is a servitude still, an intimate servitude that one hardly thinks of. It is 
 
 Not only does the artist kill the artist, he kills all his fellow citizens. For everyone being made solidary with social work and with human work, without distinction of the social and the human, force being besides at every instant limited, all force given to the work of art is directly a force taken from insufficient social work. All force given to the work of art is directly a force taken from social action. I pity every artist in whom this observation would not have had a profound resonance. A great poet, who truly died a few years ago, M. Sully-Prudhomme, having keenly felt how formidable it is to found a race, felt no less justly how formidable it is to give one's time, one's life and one's strength to the work of art. It is even admirable that it was precisely apropos of this Louvre, of which Jaurès is going to speak to us, that the most clearly keen scruple of conscience came to the poet. You have not forgotten this poem where he is moved that statues should have palaces when deplorable human flesh is abandoned to the injurious climate. Such a scruple does not come spontaneously to optimists. But it is impossible that it should not have come to every profound artist having a certain sense of life and of moral antinomies. This poet, who never attained to the establishment of the only peremptory answers, had then an assured critical sense of questions. He never knew the solutions, but he was hardly ignorant of problems. All that there is in this admirable poem of *Justice* is the painful position of the social question of art. It is therefore not surprising that the poem ends with the position of the very question that Jaurès's article proposed to us:
 
-I invoke you, O Chénier, for judge and for model!...
-Teach me — for I still doubt if I betray,
-Patriot, my art, or singer, my country —
-That to these two great loves one can be faithful;
-That art itself deposits a generous leaven
-By the cult of beauty in all that it expresses;
-That a heroic call sounds better in rhyme;
-That there is no better bugle than a numerous verse;
-That the cause of beauty is never deserted
-By the cult of truth for the reign of good;
-That one can be at once poet and citizen
-And founder, Orpheus, Amphion and Tyrtaeus;
-That to sing is to act when one makes on one's steps
-Bow at one's voice and line up the trees,
-The wild beasts grow gentle, and the marbles be moved,
-And heroes arise for all the good combats!
-O Master, by turns so tender and so robust,
-Reassure, help, and defend, by your great memory,
-Whoever on his tomb dares dream of uniting
+I invoke you, O Chénier, for judge and for model!...  
+Teach me — for I still doubt if I betray,  
+Patriot, my art, or singer, my country —  
+That to these two great loves one can be faithful;  
+That art itself deposits a generous leaven  
+By the cult of beauty in all that it expresses;  
+That a heroic call sounds better in rhyme;  
+That there is no better bugle than a numerous verse;  
+That the cause of beauty is never deserted  
+By the cult of truth for the reign of good;  
+That one can be at once poet and citizen  
+And founder, Orpheus, Amphion and Tyrtaeus;  
+That to sing is to act when one makes on one's steps  
+Bow at one's voice and line up the trees,  
+The wild beasts grow gentle, and the marbles be moved,  
+And heroes arise for all the good combats!  
+O Master, by turns so tender and so robust,  
+Reassure, help, and defend, by your great memory,  
+Whoever on his tomb dares dream of uniting  
 The poet's laurel with the palm of the just.
 
 You ask yourself, my friend, why this unhappy poet let slip the finest occasion one has ever had to thus associate the poet's laurel with the palm of the just. It does not seem to me that he did it on purpose, that is to say that he was conscious of this vanishing. He was expecting the opposition of the city of art to civism and to justice, but he was not expecting an opposition of justice to patriotism, having prudently confused justice and patriotism at the heart of civic action. In the verses I have recited to you reside the elements of a nationalism. Finally it was reserved to act for the realization of the modest ideal to citizens who have long since renounced palms, renounced laurels, renounced even the tomb. It is no less true that the question posed here by M. Sully-Prudhomme is, making the suitable changes, exactly the question that Jaurès proposed to us. Let us extend M. Sully-Prudhomme's fatherland until it has become the human city, the universal city. At once the problem poses itself again, but with a universal extension. To this universalized problem Jaurès answers only by giving the present answer universalized: artists will be good citizens because they will be good artists. That is to speak with Sully-Prudhomme. I ask for the declassification, which seems to me new, which seems to me suitable, which seems to me indispensable, which seems to me due: Artists will be good citizens like all citizens. Period. Dash. — Artists will freely be artists.

@@ -150,12 +150,12 @@ La Coupe de Thulé........ un volume La Lanterne de Diogène (Notes sur le;
 
 théâtre) un volume
 
-Les Petites Provinciales (Sites et portraits) un volume
+Les Petites Provinciales (Sites et portraits) un volume  
 La Robe Blanche (drame
 
-MAL aux Cahiers de la Quinzaine STE
-MAN 1 Gabriel Trarieux, — Émile Zola, homme d'action...
-4008 — — Les Vaincus, — Joseph d'Arimathée, — : ) —
+MAL aux Cahiers de la Quinzaine STE  
+MAN 1 Gabriel Trarieux, — Émile Zola, homme d'action...  
+4008 — — Les Vaincus, — Joseph d'Arimathée, — : ) —  
 Les Vaincus, — Hypalie, — quatre
 
 TANT notre 4 CAS:
@@ -583,9 +583,9 @@ et les jetant sur le bûcher
 — Des voiles de soie!
 — Une tapisserie!
 
-— Une barrette de velours!
-— Des bijoux !
-— Une ceinture dorée!
+— Une barrette de velours!  
+— Des bijoux !  
+— Une ceinture dorée!  
 — Une chemise brodée!
 
 [p. 16] NTATRE — Oh! Oh! Qu'est cela?.… Voyez donc!
@@ -893,13 +893,13 @@ des mains. Le frère Dominique les dirige et fait disposer l'autodafé.
 
 VOIX DANS LA FOULE
 
-Miracle! Miracle ! - —
-Un rayon de soleil s'est posé sur lui!
+Miracle! Miracle ! - —  
+Un rayon de soleil s'est posé sur lui!  
 — Apporte du bois! une torche!
 
-TE [p. 28] — Tiens! déchire celle-là encore!
-— Allons piller le palais Strozzi! LAURENT
-“4 C'est plus beau qu'un tournoi de vingt lances!
+TE [p. 28] — Tiens! déchire celle-là encore!  
+— Allons piller le palais Strozzi! LAURENT  
+“4 C'est plus beau qu'un tournoi de vingt lances!  
 N'avoir rien à donner, quel ennui!
 
 PAGOLO
@@ -1020,12 +1020,12 @@ Tu seras damné, Botticelli! SANDRO
 En ta compagnie, Lorenzo!.. Mais je n'aurai pas
 peint de madones en sucre, ni d'apôtres en bois noirci!...
 
-LORENZO DI CREDI
-Insolent!…
-DIVERS
+LORENZO DI CREDI  
+Insolent!…  
+DIVERS  
 — Bonne langue! — Saisissons-le!...
 
-Prends garde à sa dague!.…
+Prends garde à sa dague!.…  
 LASER à: ANS
 
 [p. 33] Sacrilège!.. Te rebelleras-tu contre le vœu du
@@ -2153,10 +2153,10 @@ poings tendus.) Papauté, chimère monstrueuse
 pie dans ton antre de Rome, Idole des Idoles, Antéchrist! Je démolirai ta superbe et tu seras renouvelée, ou je me briserai contre toi! O s'il était
 possible encore de rompre un jour ces grandes ailes!
 
-Un silence. Il fait quelques pas.
-FRA BENEDETTO, rentrant
-Mon Père, une femme...
-SAVONAROLE nue. .
+Un silence. Il fait quelques pas.  
+FRA BENEDETTO, rentrant  
+Mon Père, une femme...  
+SAVONAROLE nue. .  
 Plus personne! je veux maintenant être seul...
 
 FRA BENEDETTO
@@ -2767,16 +2767,16 @@ le trouve embusqué!
 
 POPOLESCHI
 
-Il est plus fort que les gens d'Église!
-MACHIAVEL
-C'est trop d'honneur que vous me faites.
-RUCCELLAÏ
-Voici notre gonfalonnier, messires.. Longue vie
-au seigneur Bernardo!
-RIDOLFI, entrant par la droite
-Magnifiques Seigneurs, je vous salue... Nicolas
-Machiavel, un mot... (Il le prend à part. A mi-voix) —
-Qu'augures-tu de la foule?
+Il est plus fort que les gens d'Église!  
+MACHIAVEL  
+C'est trop d'honneur que vous me faites.  
+RUCCELLAÏ  
+Voici notre gonfalonnier, messires.. Longue vie  
+au seigneur Bernardo!  
+RIDOLFI, entrant par la droite  
+Magnifiques Seigneurs, je vous salue... Nicolas  
+Machiavel, un mot... (Il le prend à part. A mi-voix) —  
+Qu'augures-tu de la foule?  
 MACHIAVEL
 
 Douteuse. Valori, avec ses Piagnoni, peut tenir en
@@ -2924,10 +2924,10 @@ tout à l'heure...
 Un silence. Sur un signe de Ridolfi, Ceccone présente l'urne à la ronde. Chacun y dépose une fève. Ceccone
 donne l'urne à Machiavel.;
 
-MACHIAVEL, comptant les fèves
-Cinq fèves noires et trois blanches!
-Ils se regardent avec méfiance.
-RIDOLFI, frappant sur la table
+MACHIAVEL, comptant les fèves  
+Cinq fèves noires et trois blanches!  
+Ils se regardent avec méfiance.  
+RIDOLFI, frappant sur la table  
 Je ne supporterai pas cet affront!.. Jevousledis,
 
 [p. 117] même malgré vous, je livrerai Jérôme s'il recule...

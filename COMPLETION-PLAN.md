@@ -106,7 +106,10 @@ No translation has run since v2. `translate-batch.ts` is not built.
      Progress: ✅ **s13-c11 DONE in French (2026-12-25), pp. 15-221**, every page read against the scan, both indexes, the table and the summaries retyped. NEXT piece: s01-c01. The tool skips pages the map cannot place, so ALWAYS check that printed page numbers run on without a gap and fetch the missing image. Not checkable on our scan (HathiTrust splices, corrected by sense only): pp. 20-21 (two "248e" supplied) and pp. 118-121 (three "183e" supplied; a date before "soir." on p. 118 may be missing); the scan has four pages of *Un cas de conscience* bound in there.
      The ENGLISH of s13-c11 was made from the old, partly invented French: it must be redone (pp. 79, 99-101, 110, 156, 164 are the worst).
      `apply` turns verse line-end dashes round and strips two-space line breaks: restore both AFTER the last apply (`raw/proof/x/breaks.py`).
-     ⚠ FOUND 2026-12-25, not fixed: verse stored without two-space line breaks shows as run-on prose on the site. Péguy's own poems are fine; about 11,000 lines in up to ~50 other pieces look affected (rough count by line shape, includes false hits): s06-c15, s15-c10, s06-c11, s14-c08, s10-c06, s13-c10, s15-c01, s11-c02, s07-c08 and others. Free to fix by script + a look at each piece.
+     ✅ Verse line breaks: `scripts/verse_breaks.py` (2026-12-25) gave ~33,000 lines in ~150 FR/EN pieces real line breaks; spaces only, words verified identical. Not covered: prose plays, where a speaker's name still runs into the speech (s07-c14, s04-c14, s06-c12, s04-c16).
+     ✅ s12-c09 *L'ordination*: pp. 15-34 stood twice, spliced mid-sentence; repaired, pp. 60 and 90-92 corrected from the scan.
+     `scripts/doubled_passages.py` lists passages doubled in our text but printed once in the book (14 left in 11 pieces; largest s01-c01 641 words, s02-c05 772, s13-c09 278): fix each when its piece is proofread.
+     Image numbers: archive.org `page/nN` can be offset from the text-layer index (13 in s12-c09's volume): check the printed number on the image.
      (The working [NOTE] at the end of s12-c09 FR is removed.) Also found: three EN pages that say only "OCR source text is unreadable" (s13-c10, s15-c07, s15-c09).
      It cannot help text restored from archive.org (one reading only).
 

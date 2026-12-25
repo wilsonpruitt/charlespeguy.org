@@ -94,9 +94,9 @@ MARIE, mère de Jacques. JEANNE, femme de Chuza. rot
 
 DE Jésus.
 
-SOLDATS ROMAINS.
-Un SERVITEUR DE PONCE PILATE.
-Un Essénien.
+SOLDATS ROMAINS.  
+Un SERVITEUR DE PONCE PILATE.  
+Un Essénien.  
 UN ESCLAVE. «
 
 Le drame se passe à Jérusalem, les 14, 15 et 16 de Nisan, ne
@@ -1033,13 +1033,13 @@ Peut-être
 
 JOSEPH d'ARIMATHÉE
 
-Silence.
-Un long silence. Ils écoutent, la tête penchée.
-VOIX DU PEUPLE AU DEHORS
-Barrabas ! Barrabas! ;
-NICODÈME, avec un geste de colère.
-Malédiction !
-CÉPHAS
+Silence.  
+Un long silence. Ils écoutent, la tête penchée.  
+VOIX DU PEUPLE AU DEHORS  
+Barrabas ! Barrabas! ;  
+NICODÈME, avec un geste de colère.  
+Malédiction !  
+CÉPHAS  
 Jésus !.… .
 
 [p. 43] ACTE II
@@ -1498,10 +1498,10 @@ Depuis deux jours, quel est votre abri?
 
 JEAN
 
-Nous étions chez Marie et Marthe, sœurs de Lazare, à Béthanie.;
-Vous pleuriez ensemble... Alors, vous laissiez seul Jésus.
-JEAN
-Nous avons essayé de Le suivre.
+Nous étions chez Marie et Marthe, sœurs de Lazare, à Béthanie.;  
+Vous pleuriez ensemble... Alors, vous laissiez seul Jésus.  
+JEAN  
+Nous avons essayé de Le suivre.  
 Jusqu'où?
 
 JEAN

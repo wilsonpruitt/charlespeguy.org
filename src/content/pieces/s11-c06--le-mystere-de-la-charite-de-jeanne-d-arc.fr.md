@@ -2916,7 +2916,7 @@ Ce vieux sage homme.
 Un homme de bien.  
 Prudent comme sont les vieillards.
 
-Ménager.
+Ménager.  
 Pré Précautionneux.  
 Attentif.  
 Attentionné. Attentionneux.  

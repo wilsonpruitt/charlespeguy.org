@@ -3517,9 +3517,9 @@ Bien affectueusement à vous,
 
 Prosper FERRERO,
 
-Député de Toulon
-La Petite République du lundi 24 publiait la communication suivante
-Lettre du citoyen Dufour, député
+Député de Toulon  
+La Petite République du lundi 24 publiait la communication suivante  
+Lettre du citoyen Dufour, député  
 Issoudun, le 21 juillet 1899,
 
 Citoyen Jaurès, Signataire du manifeste publié par le Parti ouvrier français et le Parti socialiste révolutionnaire, permettez-moi de
