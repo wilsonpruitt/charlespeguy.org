@@ -89,7 +89,13 @@ No translation has run since v2. `translate-batch.ts` is not built.
      wrote 5,368 changes in 156 pieces (+4,281 words); 975 were already right; 924 not applied, with reasons, in `raw/ia/spots-held.json` (395 unsure, 133 two-column laws in s06-c14 etc.).
      Undo log `raw/ia/spots-applied.json`. One-off: do NOT re-run on the corrected text.
      ⚠ **The flagged spots are not all the errors.** 4 random pages compared with the scan: every applied reading right, but 3 of the 4 pages had other errors never flagged
-     (a wrong but real word, *mûrement* for *librement*; a small word missing; two lines out of order in s04-c20 p. 2-3). ⬜ Measure it: whole-page transcription of ~40 random pages, then decide.
+     (a wrong but real word, *mûrement* for *librement*; a small word missing; two lines out of order in s04-c20 p. 2-3). 
+     **MEASURED 2026-12-25, by eye, no API** (`scripts/fullpage_sample.py 40 4040 raw/fullpage-test`, drawn from 26,076 pages): **23 of 40 pages have at least one error that loses or changes content**
+     (16 of 26 in corrected pieces, 7 of 14 in pieces left alone as clean); 17 are sound apart from stray marks or punctuation. Mostly MISSING text: short or last lines, footnotes (s05-c04 p. 86, ~200 words),
+     speakers' names (s06-c11 p. 97, nearly all), figures and article numbers (s09-c05), short verse lines (s15-c10 p. 95), abbreviations in s07-c15 (*ms*, *ns*, &). Also wrong real words (*reconduire* for *l'éconduire*, s05-c13 p. 108),
+     raw OCR in s06-c06, and *Jean-Christophe* (Wikisource) follows a later edition than the cahiers (Reinhart / Kœchert).
+     **~30 of 40 of these errors are already right in archive.org's own text** (`pages()[...]['lines']`), so: ⬜ free pass that inserts missing runs from archive.org, incl. the "left alone" pieces;
+     ⬜ re-measure on 40 NEW random pages; only then price a whole-page image transcription (rough guess $350-450 for all pages, Opus batch). Full EN run waits for this.
      It cannot help text restored from archive.org (one reading only).
 
 **Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →
