@@ -47,7 +47,7 @@ def spot(b, at):
     return at
 
 # page numbers read by eye on the scans while proofreading: volume -> [(first image, last image, image minus number)]
-SEEN = {'s4cahiersdelaquinz11pg': [(214, 387, 205)], 's1cahiersdelaqui05pg': [(6, 77, 5)], 's2cahiersdelaquinz11pg': [(346, 397, 345)], 's2cahiersdelaquinz05pg': [(366, 419, 365)], 's3cahiersdelaquinz01pg': [(6, 77, 5)], 's3cahiersdelaquinz12pg': [(6, 75, 5)]}
+SEEN = {'s4cahiersdelaquinz11pg': [(214, 387, 205)], 's1cahiersdelaqui05pg': [(6, 77, 5)], 's2cahiersdelaquinz11pg': [(346, 397, 345)], 's2cahiersdelaquinz05pg': [(366, 419, 365)], 's3cahiersdelaquinz01pg': [(6, 77, 5)], 's3cahiersdelaquinz12pg': [(6, 75, 5)], 's5cahiersdelaquinz16pg': [(10, 242, 9)]}
 # Pages whose first words the scan's own text garbles: found by eye, (volume, n): (piece, first words).
 SEEN_AT = {('s4cahiersdelaquinz11pg', 226): ('s05-c12--petites-garnisons', 'l’*Hôtel de Paris*'),
            ('s4cahiersdelaquinz11pg', 292): ('s05-c12--petites-garnisons', 'ORLÉANS VU DE MONTARGIS'),
@@ -56,7 +56,14 @@ SEEN_AT = {('s4cahiersdelaquinz11pg', 226): ('s05-c12--petites-garnisons', 'l’
            ('s4cahiersdelaquinz11pg', 349): ('s05-c12--petites-garnisons', '20 novembre où il sauva'),
            ('s4cahiersdelaquinz11pg', 379): ('s05-c12--petites-garnisons', 'aujourd’hui en apparaissent'),
            ('s3cahiersdelaquinz01pg', 39): ('s03-c01--compte-rendu-de-congres', 'série plusieurs lettres signées'),
-           ('s3cahiersdelaquinz01pg', 58): ('s03-c01--compte-rendu-de-congres', 'et le travail d’autant plus libre')}
+           ('s3cahiersdelaquinz01pg', 58): ('s03-c01--compte-rendu-de-congres', 'et le travail d’autant plus libre'),
+           ('s5cahiersdelaquinz16pg', 11): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', 'Ne sais quand finirai ; ne nous'),
+           ('s5cahiersdelaquinz16pg', 12): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', 'À défaut de renseignement direct'),
+           ('s5cahiersdelaquinz16pg', 13): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', 'rendu direct, nous avons eu'),
+           ('s5cahiersdelaquinz16pg', 14): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', 'préparons pour être'),
+           ('s5cahiersdelaquinz16pg', 15): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', 'allemand ; il a traduit'),
+           ('s5cahiersdelaquinz16pg', 18): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', '« Depuis Halle (1)'),
+           ('s5cahiersdelaquinz16pg', 26): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', "Je vais compléter le dossier de l'affaire")}
 
 def main(apply):
     M = json.load(open(IA + 'page-map.json')); add_roman(M)
