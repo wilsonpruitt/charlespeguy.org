@@ -5,8 +5,20 @@ lang: fr
 title: Le congrès de Dresde, édition GASTON RAPHAEL
 author: charles-peguy
 isAvertissement: false
-wordCount: 58826
+wordCount: 59345
 sourceProvenance: "Archive.org s5cahiersdelaquinz16pg leaves 11-260 (printed p.1-250), vision re-OCR (Opus 4.8) 2026-06-20 — 11-batch transcription; replaces noisy prior OCR"
+---
+
+G. Jacques, éditeur, 1, rue Casimir-Delavigne, puis 36, boulevard Saint-Michel, Paris, vient d’arrêter, au moins provisoirement, la publication des *Études Socialistes,* qu’il avait commencée au premier janvier 1903 ; il a bien voulu nous communiquer la liste de ses abonnés ; nous présenterons nos cahiers, dès cette fin de la cinquième série, à ceux de ces abonnés qui ne les connaissent pas encore ; nous les traiterons en abonnés éventuels ; nous leur enverrons en octobre notre *catalogue analytique sommaire.*
+
+Les *Études Socialistes* paraissaient tous les deux mois ; le premier numéro fut celui de janvier-février 1903 ; il valait exceptionnellement 0 franc cinquante ; cinq autres numéros se succédèrent, de deux en deux mois ; ces autres numéros valaient régulièrement un franc ; l’abonnement était de quatre francs par an ; le dernier numéro a été celui de novembre-décembre 1903 ; ainsi avec six numéros, marqués en tout cinq francs cinquante, la première année a paru complète, et la publication a été arrêtée après l’achèvement de la première année.
+
+Nous nous sommes rendus acquéreurs d’un certain nombre de collections complètes et nous sommes en mesure d’envoyer à nos abonnés les *Études Socialistes,* première année complète, pour quatre francs, qui était le prix de l’abonnement, au lieu de cinq francs cinquante, qui est le total des prix marqués ; *envoyer un mandat de quatre francs à M. André Bourgeois, administrateur des cahiers ;* nous ne saurions trop engager ceux de nos abonnés qui veulent avoir un dossier complet du mouvement socialiste contemporain, et certains textes socialistes rétrospectifs particulièrement intéressants, à nous demander cette première année des *Études Socialistes ;* nous en publions à la fin du présent cahier, aussitôt après la *table,* page 249, une *table analytique sommaire ;* on verra tout ce qui a été publié dans ces six fascicules ; les six fascicules forment un volume *in octavo* de 384 pages très denses ; on notera que notre collaborateur M. Sorel était un des principaux collaborateurs des *Études Socialistes.*
+
+---
+
+Nous prévoyons que le premier cahier de la sixième série, paraissant le dimanche 2 octobre prochain, sera le *catalogue analytique sommaire de* nos *cinq premières séries;* nous demandons à nos abonnés, de même que nous pensons dès aujourd’hui à préparer l’établissement de ce catalogue, de penser, pour leur part, à en préparer la distribution utile; c’est-à-dire que nous leur demandons, pendant l’achèvement de cette cinquième série, de chercher et de nous indiquer à qui nous pourrons utilement envoyer ce *catalogue analytique sommaire,* comme nous envoyons nos *vient de paraître;* pour savoir ce qui aura paru dans les cinq premières séries des cahiers, il suffit d’envoyer dès aujourd’hui son nom et son adresse à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement; on recevra en octobre notre *catalogue analytique sommaire;* pour faire savoir à quelqu’un ce qui aura paru dans les cinq premières séries des cahiers, il suffit d’envoyer dès aujourd’hui à M. André Bourgeois le nom et l’adresse de la personne à qui on s’intéresse; avertir en même temps cette personne; elle recevra en octobre notre *catalogue analytique sommaire.*
+
 ---
 
 ## AVANT-PROPOS
@@ -260,18 +272,17 @@ J'en arrive à la conclusion.
 
 Qu'est donc l'activité de Franz Mehring depuis plusieurs années? Est-elle autre chose qu'une excitation des camarades les uns contre les autres? *(Très juste!)* est-elle autre [p. 24] chose que l'excitation de notre parti contre les partis étrangers?... Il n'y a sans doute qu'un homme en Allemagne qui soit satisfait de cette activité provocatrice, destructrice, de Franz Mehring, c'est le ministre de police prussien. *(Agitation)* C'est pourquoi je dis : comme ennemi, vous n'étiez pas dangereux pour nous et vous ne le seriez pas si vous deveniez à nouveau notre ennemi. *(Une voix :* Vous aussi! — *Hilarité)* Mais nous nous garderons contre vous, comme contre un ami menaçant de l'intérieur l'existence de notre parti. *(Approbation et sifflets)* (1)
 
+(1) *Protokoll,* pages 162-171.
+
 **Hoffmann,** *de Hambourg.* — Je regrette que Braun ait mêlé l'affaire Mehring à la question générale. J'approuve la déclaration du comité. Le mal vient en grande partie de ces gens qui, arrivés tard dans le parti, *(Une voix :* Socialistes de salon!) veulent conduire alors qu'ils devraient encore être conduits. *(Vive approbation)* (2)
+
+(2) *Protokoll,* page 172.
 
 **Kautsky.** — Il ne s'agit nullement d'une discussion privée entre Mehring et Harden. C'est de l'article de Bernhard qu'est sorti tout le débat. Bernhard disait dans cet article, intitulé : *Morale de parti,* que les chefs de notre parti pensent et parlent dans le privé autrement qu'en public. C'est moi qui ai connu le premier cet article et, indigné, l'ai signalé à Mehring en le priant d'y répondre. Et loin de redouter l'approche des élections, il était nécessaire d'y répondre avant les élections, sans quoi nos adversaires auraient eu la partie trop belle auprès des masses.
 
 Pour le fond,
 
-il ne s'agit pas de la liberté de pensée, mais d'une question de propreté publique. Représentez-vous qu'un camarade
-
-(1) *Protokoll,* pages 162-171.
-(2) *Protokoll,* page 172.
-
-[p. 25] eût le bon goût de monter sur un tas de fumier et de vouloir de là-haut haranguer le public ; n'aurions-nous pas le droit de lui dire : choisis une tribune plus propre. La liberté de pensée serait-elle menacée ? Assurément non. *(Hilarité. — Approbation. — Une voix :* Très spirituel !)
+il ne s'agit pas de la liberté de pensée, mais d'une question de propreté publique. Représentez-vous qu'un camarade [p. 25] eût le bon goût de monter sur un tas de fumier et de vouloir de là-haut haranguer le public ; n'aurions-nous pas le droit de lui dire : choisis une tribune plus propre. La liberté de pensée serait-elle menacée ? Assurément non. *(Hilarité. — Approbation. — Une voix :* Très spirituel !)
 
 Or, il est impossible de comparer la *Zukunft* aux journaux dans lesquels écrivirent Marx et Engels et Liebknecht. Elle est plutôt ce tas de fumier. Après les articles qu'elle a publiés contre nous, on ne peut comprendre comment un socialiste ose encore y écrire. Jadis il eût été chassé du parti. *(Vive approbation)*
 
