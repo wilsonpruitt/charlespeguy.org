@@ -1477,43 +1477,43 @@ avons vu. Les mobiles tout prêts. Je redis les paroles de
 attendons des renforts. Le peuple décidera. Nous sommes à
 ses ordres. » Je posais le pied à terre, abandonnant ma
 tribune improvisée, et je tendais les mains pour saisir le
-mousqueton que Charvet me tendait, quand un coup, sec et
-sourd, comme un coup de revolver tire de dessous un manteau, éclata du côté de la grille, là où j'avais vu, avant
+mousqueton que Chalvet me tendait, quand un coup, sec et
+sourd, comme un coup de revolver tiré de dessous un manteau, éclate du côté de la grille, là où j'avais vu, avant
 d'entrer à l'Hôtel de Ville, Vallès et Dumont. On m'a dit
-depuis que ce coup de revolver avait été tiré sur les trois
+depuis qu'un coup de revolver avait été tiré sur les trois
 officiers debout derrière la grille. Ce fut alors que le colonel, tirant son sabre, se précipita vers la porte de l'Hôtel de
-Ville, qu'il heurta, à trois reprises, de la poignée. Simultanément, arrivé au pas de course, par la rue du Temple, un
-fort peloton de gardes nationaux. L'avant-garde des Batignolles. Malon a leur parole. Le peloton fait halte et se
+Ville, qu'il heurta, à trois reprises, de la poignée. Simultanément, arrive, au pas de course, par la rue du Temple, un
+fort peloton de gardes nationaux. L'avant-garde des Batignolles. Malon a tenu parole. Le peloton fait halte et se
 range devant la grille, à gauche de la porte Henri IV.
 Venant des quais, tambours battants, drapeau rouge,
 l'allure décidée, sur quatre rangs, le 101e, Serizier en
-tête.
+tête. (1)
 
 Aux coups frappés de la poignée du sabre par le colonel,
 la porte de l'Hôtel de Ville s'est ouverte à deux battants,
-donnant passage aux mobiles postés sous la voûte. Éffarés
+donnant passage aux mobiles postés sous la voûte. Effrayée
 par ces préparatifs de bataille, la foule se rejette violemment en arrière. Saisi, enveloppé par le tourbillon, j'entends
 les coups de feu qui éclatent. Je vois, avenue Victoria, un
 groupe de gardes nationaux qui tirent, genou à terre.
-D'autres s'abritent, pour riposter, derrière les tas de sable
+D'autres s'abritent, pour épauler, derrière les tas de sable
 ou les lampadaires. La fusillade crépite. Des coups de feu
 partent des fenêtres du premier étage de l'Hôtel de Ville. Ce
 sont les mobiles de la salle du Trône, que nous venons de
 voir. Je rejoins mes amis postés rue Saint-Bon, à l'angle de
-la maison en pan coupé dont les devantures de femmes étalent
+la maison en pan coupé dont les devantures fermées étalent
 une immense redingote grise, une enseigne de tailleur. Je
 tire avec mes camarades. Mon dernier coup fait voler en
-éclats les vitres de la dernière fenêtre de gauche du premier
+éclat les vitres de la dernière fenêtre de gauche du premier
 
 (1) Duval, qui devait être fusillé le 4 avril par l'ordre du général
-Vinoy, conduisait, avec Serizier, le fameux
+Vinoy, conduisait, avec Serizier, le fameux 101e.
 
 [p. 64] étage... On vient nous avertir que les gardes républicains,
 venant par le Pont-Neuf, s'apprêtent à nous cerner... La
 partie est perdue. Je traverse au pas de course la rue de
 Rivoli. Je vois Vaillant, enveloppé dans son carrick, adossé
 au café de la Garde Nationale. Je lui dis que nous allons
-être cernés. Nous hâtons les derniers combattants et nous
+être cernés. Nous hélons les derniers combattants et nous
 nous perdons dans la rue du Temple...
 
 ceux de Belleville
@@ -1525,49 +1525,51 @@ ans de bagne en Calédonie, fut, sous le Siège, l'un des
 militants les plus décidés de Belleville. Voici ce qu'il
 m'a raconté de ses deux journées des 21 et 22 janvier:
 
+Le 21 janvier —
+
 me dit Girault —
 j'étais place de l'Hôtel-de-Ville avec quelques hommes de notre compagnie. La
-2e de tirailleurs du 33e bataillon, 37e régiment de marche. Le signal d'envahissement devrait être donné à trois heures. Il
-ne vint pas. Nous attendons. Enfin, la nuit tombée depuis
-longtemps déjà, un contre-ordre arrive. La partie était
+2e de tirailleurs du 25e bataillon, 29e régiment de marche. Le signal d'envahissement devait être donné à trois heures. Il
+ne vint pas. Nous attendions. Enfin, la nuit tombée depuis
+longtemps déjà, un contre ordre arriva. La partie était
 remise au lendemain 22. Nous n'avions plus qu'à remonter
 à Belleville. Rue du Temple, brusquement, un de nous,
-Demay, crie: Allons à Mazas. Felessus crie à son tour.
-Nous étions vingt-cinq en trente. Nous retournons sur nos
+Demay, crie: Allons à Mazas. Feltesse crie à son tour.
+Nous étions vingt-cinq ou trente. Nous retournons sur nos
 pas, et nous nous engageons dans la rue de Rivoli. À
 l'église Saint-Paul, nous rencontrons un groupe de petits
-gars, anciens tirailleurs du 33e bataillon de Germain
-Casse, (1) passés à la compagnie de tirailleurs du
+gris, anciens tirailleurs du 135e bataillon de Germain
+Casse, (1) passés à la 1re compagnie de tirailleurs du
 
-(1) Germain Casse, étudiant, présent aux premières réunions du
+(1) Germain Casse, étudiant, prend part au
 Congrès de Liège. Chef de bataillon sous le Siège. Député de la
-Guadeloupe et ensuite de Paris. — Demay, Felessus, Guillaume,
+Guadeloupe et ensuite de Paris. — Demay, Feltesse, Guillaume,
 nommés dans ce récit, militants révolutionnaires de Belleville.
 
-[p. 65] bataillon — le mien. Quelqu'un propose de sonner le
+25e [p. 65] bataillon — le mien. Quelqu'un propose de sonner le
 tocsin. D'autres gardes s'étaient joints à nous. Sur mon
-ordre — j'étais conseiller de famille et j'avais quelque autorité sur la compagnie, ainsi que sur un capitaine Seguin —
-on éteignit tous les becs de gaz sur les parcours.
+ordre — j'étais conseiller de famille et j'avais quelque autorité sur la compagnie, ainsi que sur son capitaine Seguin —
+on éteignit tous les becs de gaz sur le parcours.
 Nous voici en face de Mazas, faisant beaucoup de bruit
 pour paraître nombreux. Le capitaine Seguin nous fait
 ranger contre les murs de la prison. Excellente précaution.
 Nous sommes exactement cent vingt-cinq. Coups de crosses
-de fusils sur les pavés. Commandements de manœuvre de
+de fusils sur les pavés. Commandements de manœuvre du
 canon. Nous nous attelons à un tonneau d'arrosage, oublié
 là, que nous roulons à grand fracas, comme un affût.
-« Enfoncez la porte commande le capitaine. Nous étions
-tous à ce simulacre guerrier, quand nous apprenons qu'un
+« Enfoncez la porte », commande le capitaine. Nous étions
+tout à ce simulacre guerrier, quand nous apprenons qu'un
 de nous — je sus plus tard que ce parlementaire était un
 lieutenant, Bergeret, le Bergeret de la Commune — avait
 pris sur lui de parlementer avec le poste de gardes
 nationaux de la prison pour l'entrée de quelques délégués.
 La porte s'ouvre. Bergeret entre. Les gardes de l'intérieur
-voulant refermer la porte, qu'il est violemment poussé du
-dehors. Elle reste ouverte. Un grand diable s'arc-boute des
+veulent refermer la porte, qui est violemment poussée du
+dehors. Elle reste ouverte. Un grand diable s'arcboute des
 pieds et des mains pour défendre l'huis. Je pose délicatement
 le pommeau de mon sabre-baïonnette entre ses deux
 épaules, et j'accompagne ce geste d'un solide coup de
-paume de la main. La colonne s'enfondie. Le petit Denny
+paume de la main. Le colosse s'effondre. Le petit Demay
 s'est déjà faufilé entre ses jambes. Cette fois, l'entrée est
 libre. Personne ne tente plus de s'opposer à notre
 entrée.
@@ -1577,61 +1579,61 @@ sont vite délivrés. Je ne trouvais pas Humbert. Et comme il
 me semblait que le gardien, à qui je réclamais le numéro
 de sa cellule, ne se pressait guère de me renseigner, je profitai du moment où il me tournait le dos pour lui faire
 sentir, dans la partie charnue de son individu, la pointe de
-mon sabre-baïonnette... Et elle était terriblement effilée, la
+mon sabre-baïonnette. Et elle était terriblement effilée, la
 baïonnette... Le citoyen fit demi-tour, et il se précipita
-vers la porte de la cellule d'Humbert, qu'il ouvrit. Nonvelle manifestation de mauvaise humeur à la sortie. Gardes
+vers la porte de la cellule d'Humbert, qu'il ouvrit... Nouvelle manifestation de mauvaise humeur à la sortie. Gardes
 et gardiens formaient le cercle dans la rotonde, près de la
 
 [p. 66] porte de sortie. Nous n'étions plus que quatre dans la prison. Guillaume, qui fut déporté, Dumont le typo, l'autre
-Dumont qui fut tué à Issy, et moi. Nos mines baïonnettes
-au vent. Cela suffit encore pour ramener la bonne volonté.
-Quand nous fûmes dans la rue, nous rejoignons nos camarades qui, avec Flourens, étaient déjà à deux cents mètres.
-Où allions-nous? Les uns voulaient aller à la Conciergerie,
+Dumont qui fut tué à Issy, et moi. Nous mîmes baïonnettes
+en avant. Cela suffit encore pour ramener la bonne volonté.
+Quand nous fûmes dans la rue, nous rejoignîmes nos camarades qui, avec Flourens, étaient déjà à deux cents mètres.
+Où allons-nous? Les uns voulaient aller à la Conciergerie,
 enlever Tibaldi. (1) Humbert et moi proposions d'aller
 à l'Hôtel de Ville. Flourens voulait soulever Belleville. On
 suivit Flourens, sans écouter les conseils de ceux qui montraient que nous nous éloignions de la bataille et de l'action.
-A Belleville, notre nombre avait doublé. Nous marchons
+A Belleville, notre nombre avait doublé. Nous marchions
 contre le danger. Nous entrons à la mairie, alors en face de
-l'église Saint-Jean-Baptiste, qu'à l'heure où s'ouvre la rue du Jourdain.
+l'église Saint-Jean-Baptiste, où s'ouvre la rue du Jourdain.
 Là, on décide d'aller réveiller les chefs de bataillon, pour
-qu'ils ralliant leurs hommes. Mais les chefs de bataillon
+qu'ils rallient leurs hommes. Mais les chefs de bataillon
 accueillirent très mal, pour la plupart, les délégués de Flourens. Les autres ne prirent pas l'affaire au sérieux. On
 sonna le tocsin auquel personne ne répondit. Pendant ce
-temps, quelques-uns de gardes nationaux qui étaient
+temps, quelques-uns des gardes nationaux qui étaient
 venus grossir nos rangs s'occupaient à vider une pièce de
 vin, qu'ils avaient dressée et défoncée pour y puiser plus à
-l'aise. Au petit jour, nous nous séparâmes. Et Il ne resta
+l'aise... Au petit jour, nous nous séparâmes. Et il ne resta
 plus à la mairie, avec Flourens, que quelques hommes, et
 les ivrognes affalés contre la futaille à demi vidée...
 Belleville n'avait pas marché. Nous ne fûmes guère plus
 heureux quand, dans la matinée, nous tentâmes de réunir
-des combattants. Grossi de quelques gardes du 39e bataillon
-— un bataillon du 12e — nous parcourûmes les rues en
+des combattants. Grossi de quelques gardes du 209e bataillon
+— un bataillon du 11e — nous parcourûmes les rues en
 chantant la Marseillaise, la Carmagnole, appelant aux
 armes. Devant nous, un vieux tambour battait la charge
 avec une rage digne d'un meilleur sort. Nous n'étions pas
 plus d'une douzaine, quand nous descendîmes vers l'Hôtel
-de Ville. Nous ne recutions pas un chat dans le faubourg
+de Ville. Nous ne recrutons pas un chat dans le faubourg
 
-(1) Tibaldi, condamné en 1852 à la déportation pour complot
+(1) Tibaldi, condamné en 1857 à la déportation pour complot
 contre la vie de l'Empereur. Envoyé à l'île du Diable. De retour
 à Paris en 1870, il prit part, sous le Siège, au mouvement révolutionnaire. Arrêté après le 31 octobre.
 
 [p. 67] du Temple. À la hauteur de la rue de la Verrerie, nous
 apercevons en enfilade la façade de l'Hôtel de Ville et une
 partie de la place. Nous faisons encore quelques pas...
-Soudainement, un coup de feu isolé, et, pressque aussitôt, une
+Subitement, un coup de feu isolé, et, presque aussitôt, une
 fusillade qui, visiblement, à la fumée, part des fenêtres du
 palais. Constatation bizarre, les balles portent dans les
 boutiques de la rue de Rivoli, à droite de la rue du
 Temple. Quelques secondes après, les manifestants, hommes
-et femmes, ayant fait rapidement, je me rends compte de ce
+et femmes, ayant fui rapidement, je me rends compte de ce
 fait si simple, qui, un instant auparavant, me semblait
 inexplicable. Les tireurs, les mobiles campés dans la salle
-du Trône, tirant, de derrière les murailles de façade, par
+du Trône, tirent, de derrière les murailles de façade, par
 les baies ouvertes, se mettant ainsi à l'abri des assaillants.
 Leurs armes tirent en éventail, les unes atteignant la rue de
-Rivoli, les autres la place.
+Rivoli, les autres le quai.
 
 Je vois aussi, distinctement, trois ou quatre officiers de
 mobiles se diriger de la porte principale vers le petit poste
@@ -1640,12 +1642,12 @@ poste, quand, Guillaume et moi, nous faisons feu sur eux.
 L'un d'eux nous semble touché. Nous filons, par la rue de
 la Coutellerie, vers l'avenue Victoria où sont encore, quand
 nous arrivons, quelques tireurs. C'est l'un d'eux qui brisa
-les aiguilles de l'horloge. Un garde, blessé, sautant sur
-une jambe, nous rejoint. Je le vois emporter un mort, ou
+les aiguilles de l'horloge... Un garde, blessé, sautant sur
+une jambe, nous rejoint. Je vois emporter un mort, ou
 blessé grièvement. Derrière les tas de sable, des hommes
 étendus, qui se relèvent et se sauvent en courant. Nous regagnons la rue du Temple, où nous rencontrons un blessé,
 que deux camarades soutiennent et qu'ils conduisent à la
-pharmacie voisine. Les troupes arrivent. Chasseurs à
+pharmacie voisine... Les troupes arrivent. Chasseurs à
 cheval et lignards. Le moment est venu de filer. Nous
 n'avons que le temps, Guillaume et moi, de passer entre
 les premières files de chasseurs, que précède Vinoy... Nous
@@ -1669,20 +1671,20 @@ fois, nous marchons sur l'Hôtel de Ville? » C'est entendu.
 Je cours à la maison, où je décroche mon mousqueton
 d'artilleur. Je n'ai pas de cartouches, mais j'ai une solide
 baïonnette, bien effilée. Elle m'a déjà sauvé la vie au
-31 octobre. Dehors, la générale bat. Le tambour, un tout
+31 octobre... Dehors, la générale bat. Le tambour, un tout
 jeune garde, petit, maigre, blond. Je l'ai souvent rencontré
 au club de la rue Lemercier. Son nom, Léon Bousquet,
 étudiant en pharmacie. Pauvre petit Bousquet! Dans quelques heures, il sera frappé à mort, avenue Victoria, tout
 près de moi... Derrière le tambour, marchent deux gardes
 en armes, le fusil sur l'épaule. L'un d'eux, le vieux
-père Malézieu, ouvrier forgeron, un vieux de la vieille, qui s'est
+père Malézieux, ouvrier forgeron, un vieux de la vieille, qui s'est
 battu avec Barbès, et qui a été déporté en Juin. Je me joins
-au groupe. Le tambour bat toujours. Peu à peu, les gardes
+au groupe. Le tambour bat toujours. Un à un, les gardes
 nationaux sortent des maisons, fusil en main, et prennent
 place avec nous. Presque tous du 91e, le bataillon révolutionnaire et patriote — en ces temps c'était tout un... Tout
 à coup, nous voyons accourir, levant les bras, un gros
 homme. Le maire, François Favre. Il nous somme de nous
-disperser. François Favre a été dit après le 31 octobre.
+disperser. François Favre a été élu après le 31 octobre.
 Nous continuons notre route, sans autrement nous inquiéter
 
 (1) À son retour d'exil, M. Paul Martine a été nommé professeur
@@ -1690,17 +1692,17 @@ au lycée Condorcet, où il est resté jusqu'à sa retraite, en 1910.
 
 [p. 69] des sommations municipales. Mais il nous faut un chef.
 On s'en va chercher, avenue de Clichy, le commandant du
-91e. Mais il n'est pas, on ne veut pas être chez lui.
+91e. Mais il n'est pas, ou ne veut pas être chez lui.
 Nous parcourons le quartier, Bousquet battant toujours
 la générale. Voilà une heure que Bousquet fait sonner sa
 caisse. Nous sommes une cinquantaine. La plupart figures
 de connaissance. Il est environ midi. Nous n'avons toujours
 pas d'officiers. Nous nous dispersons. Rendez-vous, à une
 heure, boulevard des Batignolles, en haut de la rue de
-Romé, au coin du nouveau collège Chaptal.
-La faim commençant à me tirailler les entrailles, Bousquet,
+Rome, au coin du nouveau collège Chaptal.
+La faim commence à me tirailler les entrailles. Bousquet,
 qui a rejeté sa caisse sur ses épaules, est avec moi. Il a
-trouvé, je ne sais comment, le moyen de me procurer un
+trouvé, je ne sais comment, le moyen de se procurer un
 morceau de pain. Nous entrons chez un marchand de vin,
 place des Batignolles, au coin de la rue des Dames, et nous
 partageons le pain — quel pain! — en buvant, debout, un
@@ -1710,7 +1712,7 @@ les bâtiments inachevés du collège. Les volontaires sont
 plus nombreux que lors de notre séparation. Je serre la
 main du petit B., toujours jovial, et de son frère aîné,
 Ferdinand, (1) toujours mélancolique. Voici Benoist Malon,
-notre adjoint élu, notre ami à tous. Varenne de simple
+notre adjoint élu, notre ami à tous. Vareuse de simple
 garde, chapeau mou, bottes relevées sur le pantalon. Vers
 deux heures, un peu avant, nous sommes bien cent cinquante. Trois officiers. Le capitaine Fontaine, les lieutenants Jouvard et Hoemelle. Le capitaine Dauvergne n'est
 plus là.
@@ -1722,11 +1724,11 @@ tête, Fontaine. À ses côtés, Malon et Victor Clément, qui fut
 
 (1) « Il (Ferdinand Buisson) s'était trouvé à la manifestation du
 22 janvier, dans les rangs d'un bataillon des Batignolles, avec
-Varin et Malon. » (L'Internationale, par James Guillaume,
+Varlin et Malon... » (L'Internationale, par James Guillaume, tome II, page 127)
 
 [p. 70] Tout en marchant, nous poussions des cris. « Guerre à
 outrance! A bas les traîtres! » Je crie de toutes mes forces
-« A bas Trochu! Vive la Nation! » Bosquet lui furieusement sa caisse. Nous descendons la rue de Rome. Les
+« A bas Trochu! Vive la Nation! » Bousquet bat furieusement sa caisse. Nous descendons la rue de Rome. Les
 passants nous regardent. — « Où allez-vous? — Nous
 marchons sur l'Hôtel de Ville. Nous allons les flanquer par
 les fenêtres. » Place de l'Opéra, foule nombreuse sur les
@@ -1735,36 +1737,33 @@ poumons. « A bas Trochu! » Un monsieur bien mis a crié
 en gesticulant: « Oui! et vivent les Prussiens, hein! »
 Deux des nôtres se ruent sur l'insulteur. Il a déjà disparu
 dans la foule. Sur le boulevard, un gamin dit à son voisin:
-« Ça, c'est des hommes à Blanqui! » Un peloton de dragons, Ils tournant bride, dès que nous approchâmes, Boulevard
+« Çà, c'est des hommes à Blanqui! » Un peloton de dragons. Ils tournent bride, dès qu'ils nous aperçoivent. Boulevard
 Sébastopol. Square des Arts-et-Métiers. C'est là qu'est le
 rendez-vous, la concentration des forces insurrectionnelles.
 Malon nous quitte. (1) Il va rejoindre, à la mairie du
-deuxième, les maires et adjoints de Paris, réunis pour
-aviser à la situation. Nous nous rangeons le long du
+deuxième, les maires et adjoints de Paris, réunis pour « aviser à la situation ». Nous nous rangeons le long du
 square, face au théâtre de la Gaîté. Voilà une heure que
 nous sommes là. Quelques-uns s'impatientent. Je n'y puis
-plus tenir. Je quitte les rangs, et, le mousqueton en bandoulière, je tôle vers la place de Grève.
-Place de l'Hôtel-de-Ville, une foule énorme. Pas de combattants armés. Des groupes épais de badauds. Petits bourgeois, carriers, femmes, enfants. La façade de l'Hôtel de
+plus tenir. Je quitte les rangs, et, le mousqueton en bandoulière, je file vers la place de Grève.
+Place de l'Hôtel-de-Ville. Une foule énorme. Peu de combattants armés. Des groupes épais de badauds. Petits bourgeois, curieux, femmes, enfants. La façade de l'Hôtel de
 Ville est d'aspect sinistre. Portes et fenêtres closes. Que se
 passe-t-il à l'intérieur? J'arrive à la grille qui borde le
 monument. J'apprends que la salle du Trône est bondée
 de mobiles bretons... Il est à peu près trois heures... Tout
 à coup, roulement de tambours du côté de la rue de Rivoli.
 Quelqu'un dit: « C'est Belleville qui descend avec des
-canons. » C'est ces Belleville. Ce sont nos Batignollais
+canons. » Ce n'est pas Belleville. Ce sont nos Batignollais
 qui, déjà, longent le monument... A dix pas de moi, un
 grand gaillard, accroché à un réverbère, gesticule et parle
 haut...
 
-(1) Humbert a donc raison. Malon n'était pas place de l'Hôtel-de-Ville à 10 janvier (voir le récit précédent d'Humbert).
-
-HOTEL DE VILLE
+(1) Humbert a donc raison. Malon n'était pas place de l'Hôtel-de-Ville le 22 janvier (voir le récit précédent d'Humbert).
 
 [p. 71] Qu'y a-t-il? Que se passe-t-il?... Un grand bruit de fenêtres
 qui s'ouvrent... Des coups de feu... Un gros nuage gris,
-paresseuse de fumée... Autour de moi, des gens crient,
+parsemé de rouge... Autour de moi, des gens crient,
 courent, se bousculent, fuient de toute part... Encore des
-coups de feu... Cette fois, il en sortir devant moi, avenue
+coups de feu... Cette fois, il en éclate derrière moi, avenue
 Victoria... Je vois, à travers la fumée, les canons des
 fusils qui se croisent dans les embrasures des fenêtres, au
 premier, à la salle du Trône... Et je n'ai pas une seule
@@ -1776,21 +1775,21 @@ nouvelle décharge frappe au hasard, dans le tas... Ce sont
 bien des mobiles bretons, avec la croix blanche, l'hermine à
 leur képi... Je suis maintenant sur le trottoir du café de la
 Garde Nationale, au coin de la rue de Rivoli... Une balle
-frappe, devant moi, un vieillard, à la nuque... Le sergent de
+frappe, devant moi, un vieillard, à la nuque... Un sergent de
 mobiles de la Seine — je l'appris de sa bouche quelques
 minutes plus tard — décharge les six balles de son revolver
-sur nos assaillants: de vois le pére Malézieux, qui tire,
+sur nos assaillants. Je vois le père Malézieux, qui tire,
 debout, bien en vue, hurlant je ne sais quoi. Il a près de lui
 son fils, un gamin de quinze ans, qui tire, lui aussi, avec
-rage, à côté d'un gamin de quinze ans, un petit
-Bosquet tombe... Je me précipite vers lui. Il est blessé. On
+ardeur... Je cours avenue Victoria... Malheur! mon petit
+Bousquet tombe... Je me précipite vers lui. Il est blessé. On
 l'emporte... Qu'ai-je fait ensuite? Au coin du boulevard et
 de la rue de Rivoli, à l'angle du square Saint-Jacques, une
 ébauche de barricade... Les gendarmes à cheval... Ils
 chargent au galop... J'entre dans le couloir d'une maison,
-où un brave homme, à jambe de bois, me donne à boire.
+où un brave homme, à jambe de bois, est assis. —
 « Vous allez vous faire arrêter, me dit-il. Vous êtes une tête. » Et,
-entrant dans la loge, — c'était le concierge: — « Tenez,
+entrant dans la loge — c'était le concierge: — « Tenez,
 prenez ce chapeau. » C'est coiffé d'un chapeau melon, avec
 ma vareuse d'artilleur et mon mousqueton vierge de coups
 de feu, que je regagnai les Batignolles.
@@ -1803,17 +1802,21 @@ aucun coup de feu n'avait été tiré de la place?
 premier rang. Toute la volée des projectiles passa au-dessus
 de ma tête, allant frapper ceux qui étaient à l'autre bord
 de la place... Quels souvenirs! Parfois je songe à ceux qui
-étaient avec moi... Le Père Malézieux. Déporté après la
+étaient avec moi... Le père Malézieux. Déporté après la
 Commune, il rentra à Paris à l'amnistie, vieux et épuisé.
 Un jour, on le trouva pendu. La misère... Le lieutenant
-Jouvard. Tué sur sa barricade, le 22 mai, aux Batignolles...
-Le petit Bosquet, notre vaillant petit tambour. Quand on
+Jouvard. Tué sur une barricade, le 22 mai, aux Batignolles...
+Le petit Bousquet, notre vaillant petit tambour. Quand on
 le releva avenue Victoria, quelques amis le portèrent dans
 un petit café près du Châtelet. Après lui avoir mis des
 vêtements civils, on le conduisit à l'Hôtel-Dieu, où il
 mourut. Nous l'accompagnâmes, par une superbe matinée
 de février, au Père-Lachaise. Louise Michel parla sur sa
 tombe, où nous plantâmes un petit drapeau rouge...
+
+III
+
+L'ORDRE DE TIRER
 
 [p. 75] Pierre Denis
 
@@ -1841,7 +1844,7 @@ une fois attablé devant n'importe quoi, carafe d'eau,
 bock, mazagran — peu lui importait — une interminable
 discussion, soit avec Longuet, soit avec Paget-Lupicin,
 soit avec Édouard Roullier, proudhoniens comme lui.
-Vallès, tout près, écoutait, ou écoutait pas. Pendant
+Vallès, tout près, écoutait, ou n'écoutait pas. Pendant
 le Siège, Pierre Denis disparut de notre petite brasserie.
 Ce n'est qu'aujourd'hui, en lisant sa note sur le 22 janvier, que j'apprends son séjour au ministère de l'In-
 térieur, avec Gambetta et Antonin Proust. De temps à
@@ -1852,125 +1855,124 @@ presque journellement, le premier-Paris du Cri du
 Peuple. C'est lui qui, avec Vallès et Tridon, rédigea la
 Déclaration au Peuple Français, publiée à l'Officiel de
 la Commune du 20 avril. Il échappe aux conseils de
-guerre. Il se retrouve collaborant avec Portalis au
+guerre. On le retrouve collaborant avec Portalis au
 Corsaire. Il est le dernier conseiller du général Boulanger,
-dont l'étoile s'éteint. Il publie le Mémorial de Saintmeurt Brelade. Il fait jouer un drame A la Vie, à la Mort! Il meurt en 1907. Quelques mois avant sa fin, pour la
-première fois depuis la Commune, il se présente en
-omnibus, enfoncé dans un coin. Étrangère à ce qui
+dont l'étoile s'éteint. Il publie le Mémorial de Saint-Brelade. Il fait jouer un drame A la Vie, à la Mort! Il meurt en 1907. Quelques mois avant sa fin, pour la
+première fois depuis la Commune, je le rencontrai en
+omnibus, enfoncé dans un coin. Étranger à ce qui
 l'entourait, tout entier à la lecture hâtive d'une brochure dont il feuillette rapidement les pages. Enveloppé
 dans un ample mac-farlane, la crinière toute grise,
 la face jaune et ridée, l'œil toujours vif et mobile.
 Trente années ont passé sur le Pierre Denis d'autrefois,
-au dolman sanglé à la taille, soutaché de passemen-
-teries diverses. «
+au dolman sanglé à la taille, soutaché de passementeries diverses.
 
-[p. 77] note sur Chaudey »
+[p. 77] « note sur Chaudey »
 
 De la note sur Chaudey de Pierre Denis, j'extrais ce
 qui intéresse la journée du 22 janvier, que Denis passe,
-en grande partie, près de Ferry. Je noterai, en tas de
+en grande partie, près de Ferry. Je noterai, en bas de
 pages, les erreurs, assez nombreuses, de dates et de
 faits. Si incomplète qu'elle soit, la note de Pierre Denis
 va nous permettre d'établir la vérité sur la plus grave
 des accusations qui furent dirigées contre l'adjoint au
 maire de Paris, celle d'avoir, le 22 janvier, « fait balayer
 la place
-Voici l'extrait de la note de Pierre Denis:
+». Voici l'extrait de la note de Pierre Denis:
 
-... Le 22 janvier, Jules Ferry était venu déjeuner avec son
+... Le 22 janvier. Jules Ferry était venu déjeuner avec son
 frère à l'Intérieur et en même temps avec Proust (1) et
-Chambarand. J'étais resté seul au cabinet avec mon expéditionnaire. A ce moment, toutes les dépêches officielles
+Chambaraud. J'étais resté seul au cabinet avec mon expéditionnaire. A ce moment, toutes les dépêches officielles
 étaient adressées en copie au ministère de l'Intérieur en
 même temps qu'on les envoyait à leur destinataire. Vers
-quatre heures et quelques minutes, on m'apporta une première
-dépêche à Mairie de Paris à Vinoy » signée Chaudey, disant
+une heure et quelques minutes, on m'apporta une première
+dépêche « Mairie de Paris à Vinoy » signée Chaudey, disant
 à peu près: « Une foule qu'on dit être des insurgés vient
 par la rue de Rivoli. Envoyez de la cavalerie pour balayer
-la place. C'est très convenable. » A quelques minutes de là,
+la place. C'est très commode. » A quelques minutes de là,
 une autre dépêche, signée Chaudey encore, s'adressait au
 secteur du faubourg Saint-Jacques et demandait des mitrailleuses. Dès que j'eus vu ces dépêches, je montais vite à la
-salle à manger et les montrais à Ferry et à Proust,
+salle à manger et les montrais à Ferry et à Proust. (2)
 
 (1) Antonin Proust, ministre des beaux-arts du cabinet Gambetta
-(1881). — Chambarand, avocat, ami de Gambetta.
-(2) Ces deux dépêches n'ont pas été retrouvées par la Commission d'enquête parlementaire sur la Commune. Si elles avaient figuré
-sur le registre des membres du Ministère de l'Intérieur, la Commission n'eût
+(1881). — Chambaraud, avocat, ami de Gambetta.
+(2) Ces deux dépêches n'ont pas été retrouvées par la Commission d'enquête instituée par la Commune. Si elles avaient figuré
+sur le registre du Ministère de l'Intérieur, la Commission n'eût
 pas manqué de les publier, puisqu'elles chargeaient Chaudey.
 Cette demande de cavalerie et de mitrailleuses peut se rapporter
 
-[p. 78] — Ce Chaudey est fou, dit Jules Ferry.
+[p. 78] — Ce Chaudey est fou! dit Jules Ferry.
 Et on me demanda si j'avais des renseignements. Je n'en
 avais aucun. Je ne croyais à aucun mouvement.
 — Mettez-vous à table, me dit Proust.
 Sans s'émouvoir, Ferry nous dit que Chaudey voyait des
 insurgés partout et que si on envoyait de la cavalerie, elle
-en serait pour une promenade. Je restai durant, durant sûr
-d'un non expéditionnaire de monter toute nouvelle dépêche
+en serait pour une promenade. Je restai inquiet. J'avais dit à mon expéditionnaire de monter toute nouvelle dépêche
 qui viendrait de l'Hôtel de Ville. Quelques minutes après,
 en effet, survenait une troisième dépêche affolée signée
 Chaudey, suivie presque aussitôt d'une autre signée Cambon,
 assez longue, assez incohérente, mais dans laquelle était
 cette phrase: « Chaudey vient de donner l'ordre de tirer. » (1)
-Les assaillants étaient stupéfaits comme devant un événement. Jules Ferry répéta encore: Mais ce Chaudey est fou!
+Les assistants étaient stupéfaits comme devant un écroulement. Jules Ferry répéta encore: Mais ce Chaudey est fou!
 Qu'est-il arrivé? Et il partit en compagnie de son frère, en
 promettant de nous renseigner.
 Après son départ, Proust me dit qu'il faudrait faire une
 enquête, et qu'il serait peut-être bon de la faire immédiatement: il m'invita donc à aller sur les lieux voir ce qui
 s'était passé.
 Quand j'arrivai sur la place de l'Hôtel-de-Ville, il était
-près de quatre heures; elle était vide. Il n'y a qu'un café un
+près de quatre heures; elle était vide. Il n'y a qu'un café au
 
 à un ordre de Vinoy dont parle le capitaine de Mauduit dans une
 lettre publiée par le général Ducrot (La Défense de Paris, tome IV,
-page 25). Le capitaine de Mauduit commandait la compagnie
-du 1er bataillon des mobiles du Finistère qui gardait l'Hôtel de
+page 464). Le capitaine de Mauduit commandait la 6e compagnie
+du 3e bataillon des mobiles du Finistère qui gardaient l'Hôtel de
 Ville. C'est cette compagnie qui fit feu la première sur la place.
-Le général Vinoy avait dit au capitaine de Mauduit: « Faites-nous
-prévenir au pavillon Coulainvent (siège du Gouvernement) à la
+Le général Vinoy avait dit au capitaine de Mauduit: « Faites-moi
+prévenir au pavillon Caulaincourt (siège du Gouvernement) à la
 moindre tentative d'émeute, et je vous envoie immédiatement un
 escadron de cavalerie pour balayer la place, et si cela ne suffit pas,
 je ferai établir des mitrailleuses sur le pont d'Arcole. » Tout le
-monde reconnut des ordres, tout le monde commandait le 22 janvier, C'était, au Gouvernement, à l'Intérieur, à l'Hôtel de Ville,
-près des autorités militaires ou civiles, le régime habituel de désordre.
+monde recevait des ordres, tout le monde commandait le 22 janvier. C'était, au Gouvernement, à l'Intérieur, à l'Hôtel de Ville,
+près des autorités militaires ou civiles, le plus extraordinaire des
+désordres.
 (1) On trouvera plus loin les dépêches signées Cambon. Aucune
 d'elles ne porte la signature de Chaudey. Aucune d'elles ne dit
 que Chaudey ait donné l'ordre de tirer sur la foule.
 
 [p. 79] coin de la rue de Rivoli; là on ne put me renseigner que
 très vaguement. Il était venu en effet une assez grande
-foule, d'ailleurs inoffensive, sur la place. Un homme au macfarlane s'était porté fort avant, entouré d'une soixantaine
+foule, d'ailleurs inoffensive, sur la place. Un homme au mac-farlane d'assez forte allure, entouré d'une soixantaine
 d'autres, avait parlementé un moment à la porte (j'ai su
 depuis que c'était Tony Révillon); et brusquement (1) une
 décharge était partie des fenêtres de l'Hôtel de Ville occupé
-par des mobiles bretons. Heureusement que dans la précipitation, ces mobiles avaient tiré devant eux; les balles
+par des mobiles bretons. Heureusement que dans la précipitation, ces mobiles avaient tiré devant eux: les balles
 étaient allées frapper les murs d'en face ou se perdre dans
 l'avenue Victoria. S'ils avaient tiré en bas, c'eût été un
 massacre. Il y avait peu de victimes. (2) On me dit qu'une
 femme avait été tuée sur le trottoir, près du café, qu'un
 ouvrier avait été blessé à la jambe et porté à une pharmacie
-de la rue du Temple. Je l'ai trouvée, soignée et souriante.
-J'ai appris que La Cécilia (3) avait été tué dans d'un réverbère, c'est-à-dire près des maisons.
+de la rue du Temple. Je l'ai recherché, mais vainement.
+J'ai appris que La Cécilia (3) avait été tué près d'un réverbère, c'est-à-dire près des maisons.
 Supposant que je pourrais avoir d'autres renseignements,
 dans les cafés de la rive gauche les plus proches, j'allai
 d'abord rue Saint-Séverin, une brasserie où se rencontraient
 souvent des blanquistes et des révolutionnaires. Je tombai
 bien; je trouvai Callet (4) et trois ou quatre autres qui
 avaient été témoins de l'affaire. On parlait alors beaucoup
-de l'armistice on pivot de la capitulation, et l'on avait
+de l'armistice ou plutôt de la capitulation, et l'on avait
 raison d'en parler, car Jules Simon la préparait presque
 ouvertement. Il y avait eu la réunion des colonels de
 l'armée au ministère de l'Instruction publique, celle des
 maires de Paris au ministère de l'Intérieur dans le même
 but. Une délégation avait été envoyée à l'Hôtel de Ville
-pour demander des explications au Gouvernement et au
+pour demander des explications au Gouvernement ou au
 maire de Paris. C'est celle que conduisait Tony Révillon.
 
 (1) Il s'écoula environ trois quarts d'heure entre la sortie de
 Tony Révillon et la fusillade.
 (2) Six morts, le commandant Sapia, les capitaines Chateignaux
-(ce bataillon) et Thollain; le prêtre Gobert, deux inconnus. Qua-
+(82e bataillon) et Thiébart, le peintre Gobert, deux inconnus. Qua-
 torze blessés reconnus.
-Pas La Cécilia, Sapia.
+(3) Pas La Cécilia, Sapia.
 (4) Albert Callet, étudiant en droit, plus tard attaché à la délégation aux Affaires extérieures, avec Paschal Grousset.
 
 [p. 80] Naturellement cette délégation avait été suivie par des
@@ -1978,52 +1980,51 @@ curieux parmi lesquels ne se trouvaient que quelques
 gardes nationaux armés. Pendant que Tony Révillon parlementait pour entrer dans l'Hôtel de Ville, la fusillade avait
 éclaté tout à coup et la foule affolée s'était enfuie. Seuls
 deux gardes nationaux qui avaient leurs fusils et qui se
-trouvaient près du quai où était un bas de laine salarié
-répondit par trois ou quatre coups de feu et s'étaient
-retirés.
-Vers six heures, à la nuit, deux mitrailleuses, celles que
+trouvaient près du quai où était un tas de sable avaient répondu par trois ou quatre coups de feu et s'étaient
+retirés. (1)
+Vers six heures, à la nuit, deux mitrailleuses, (celles que
 la dépêche de une heure demandait) vinrent pour se mettre
-en batterie un pont en face l'Hôtel de Ville; ils recurent
+en batterie au pont en face l'Hôtel de Ville et reçurent
 l'ordre de partir. Quant à la cavalerie qui devait être
 « commode pour balayer la place » elle ne vint pas. L'affaire
 fut étouffée. Je suppose que Ferry lava fortement la tête à
 Chaudey, en l'invitant à rester chez lui.
 Quelques jours après, la capitulation, sous le nom honorable d'armistice, était signée. Je quittais le ministère avec
-Proust et Chambarand.
-J'ai dans ces papiers la copie exacte de l'une au moins des
+Proust et Chambaraud.
+J'ai dans mes papiers la copie exacte de l'une au moins des
 dépêches de Chaudey, la première ou la seconde. J'ai
-raconté par quel hasard je les avais connues, et qu'à mon
+raconté par quel hasard je fus ramené après le 18 mars au
 ministère de l'Intérieur et comment j'avais trouvé sur la
-table du chef de cabinet la dernière dépêche reçue dit de
+table du chef de cabinet la dernière dépêche du préfet du
 Gers disant: « Deux personnes, dont l'une est, dit-on,
 Blanqui, sont signalées. Que faut-il faire? » Je fis demander
 aussitôt le livre des dépêches pour savoir s'il y avait été
 répondu. En effet, on trouva la dernière dépêche envoyée par
-Picard disant: « Faites arrêter. » (2) Ce livre des dépêches reçues depuis que j'étais attaché à l'Intérieur.
+Picard disant: « Faites arrêter. » (2) Ce livre des dépêches était naturellement inconnu du délégué à l'Intérieur.
 Mais quand il l'eut, il put le compulser. On avait fait disparaître à l'Hôtel de Ville les dépêches de Chaudey et Cambon.
 On n'avait pas pris les mêmes précautions à l'Intérieur où
 elles étaient en double. Je suppose que c'est là que s'est
 
 (1) Toute cette partie du récit est inexacte.
-(2) Blanqui arrête le 17 mars à Bretenoux (Lot) par ordre du
+(2) Blanqui arrêté le 17 mars à Bretenoux (Lot) par ordre du
 parquet de Figeac. Voir ma chronique, *L'Homme qui arrêta
 Blanqui*, dans *L'Aurore* du 26 mars 1907.
 
 [p. 81] confirmé d'une façon formelle et authentique le fait que
 Chaudey avait donné l'ordre de tirer. Ce n'était pas absolument un secret, car Cambon et d'autres personnes présentes à l'Hôtel de Ville, les Ferry eux-mêmes, pour dégager
-leur responsabilité, l'avaient dit dire... Quant à la dépêche,
-elle n'est que une légende, ou du moins ce n'est pas une,
+leur responsabilité, l'avaient dû dire... Quant à la dépêche,
+elle n'est pas une légende, ou du moins ce n'est pas une,
 c'est trois ou quatre qui ont existé et la plus accusatrice
 est celle de Cambon, secrétaire de Ferry, adressée à ce dernier qui se trouvait à l'Intérieur, place Beauvau, dans
 laquelle est la phrase: « Chaudey vient de donner l'ordre de
-tirer. »
+tirer. »...
 
 les dépêches de Cambon
 
 Les dépêches lues par Pierre Denis dans les premières heures de l'après-midi du 22 janvier, transcrites,
-au ministère de l'Intérieur, sur le livre hoc, la Commune les a publiées. Le 15 avril, la Commune instituait
-une Commission d'enquête à ayant pour but de chercher
-tous les éléments pouvant établir la part de responsabilité
+au ministère de l'Intérieur, sur le livre ad hoc, la Commune les a publiées. Le 15 avril, la Commune instituait
+une Commission d'enquête « ayant pour but de chercher
+tous les éléments pour établir la part de responsabilité
 qui incombe à chacun de ceux qui ont participé aux
 actes du Gouvernement du 4 septembre ». Au lendemain
 de l'arrestation de Chaudey (13 avril), le but de ces
@@ -2031,12 +2032,12 @@ recherches ne pouvait échapper à personne. Il s'agissait
 de retrouver les dépêches lancées le 22 janvier de
 l'Hôtel de Ville, de les publier, d'étaler à tous les yeux
 la culpabilité de celui qui avait fait « balayer la place ».
-La publication ne tarda pas. Quatre fascicules (30 pages)
+La publication ne tarda pas. Quatre fascicules (32 pages)
 virent le jour. Sur ces trente-deux pages, douze sont
 consacrées au 22 janvier. Seize dépêches et rapports
 tirés du livre des dépêches de l'Intérieur, forment le
 dossier de la Commission d'enquête de la Commune.
-Pas une seule de ces dépêches n'a été envoyée par
+Pas une seule de ces dépêches n'est envoyée par
 Chaudey. Trois émanent de Cambon. Ce sont ces trois
 dépêches qui ont été lues par Pierre Denis. On doit
 
@@ -2047,23 +2048,29 @@ point douter, la publication de la Commission.
 
 Voici ces trois dépêches: (1)
 
-DÉPÊCHE TÉUBGRAPOIQUB. — N" 992
+DÉPÊCHE TÉLÉGRAPHIQUE. — N° 992
 
-Hôtel de Ville, aa janvier 1871. — i h. 55 m. soir. Cambon à Jules Ferry
+Hôtel de Ville, 22 janvier 1871. — 1 h. 55 m. soir.
+Cambon à Jules Ferry
 
 Il y a une tentative de surprise. Elle a échoué. Les portes
 sont fermées. Les mobiles occupent les issues. Chaudey
 reçoit en ce moment une délégation conduite par Tony
-Révillon. Je crois que la vue de nos préparatifs a impressionné les délégués. La place est à peu près vide. L'on s'est
-réfugié dans les rues avoisinantes. J'ai déferlé, quelque sont
-mobile se montrait. Reste devant la grille environ 300 personnes armées ou non armées. Le bataillon, après avoir
+Révillon. Je crois que la vue de nos préparatifs a impressionné les délégués. La place est à peu près vide. On s'est
+réfugié dans les rues avoisinantes. J'ai défendu qu'un seul
+mobile se montrât. Reste devant la grille environ 300 personnes armées ou non armées. Un bataillon, après avoir
 parcouru la place, s'est massé du côté de l'Hôtel de Ville. On
-m'a assuré que Flourens était; là je vais faire vérifier.
+m'a assuré que Flourens était là; je vais faire vérifier.
+
+DÉPÊCHE TÉLÉGRAPHIQUE. — N° 1006
+
+Hôtel de Ville, le 22 janvier 1871. — 2 h. 50 m. soir.
+Cambon à Jules Ferry
 
 Robinet arrive et me dit que vous ne prenez pas les
 manifestations au sérieux.
 Il y a beaucoup de monde et très-hostile.
-La seconde députation, reçue par Chaudey, sort et
+Une seconde députation, reçue par Chaudey, sort et
 harangue la foule. Un groupe de 3.000 personnes compactes
 est au milieu de la place. C'est beaucoup plus sérieux que
 vous ne croyez.
@@ -2072,14 +2079,19 @@ vous ne croyez.
 par la Commission d'enquête, afin de mettre en relief ce qui
 pouvait accuser Chaudey.
 
-[p. 83] Chaudey consent à rester; là mais prenez des mesures le
+[p. 83] Chaudey consent à rester là; mais prenez des mesures le
 plus tôt possible pour balayer la place.
 Je vous transmets, du reste, l'avis de Chaudey.
+
+DÉPÊCHE TÉLÉGRAPHIQUE. — N° 1008
+
+Hôtel de Ville, le 22 janvier 1871. — 2 h. 57 m. soir.
+Cambon à Jules Ferry
 
 Une compagnie de marche du 207e bataillon se range
 devant la porte en criant: Vive la Commune! Ils...
 — Coups de fusil sur la place, j'interromps dépêche.
-On tire sur la Joule, sur la place, je reprends dépêche.
+On tire sur la Joule, sur la place...
 Ils... grand guidon rouge, et sont acclamés par les individus bruyants de la foule. Le feu continue.
 
 A ces trois dépêches de Cambon à Jules Ferry, il
@@ -2087,16 +2099,18 @@ faut joindre la pièce suivante, émanant de la police
 municipale. Elle explique la phrase de la première
 dépêche (1 h. 55 m.) de Cambon: « La place est à peu
 près vide. » La place s'était vidée à la suite du geste
-des mobiles « braquant leurs fusils sur la place ». « La
-foule remplira à nouveau la place, dès qu'une son émotion
+des mobiles « braquant leurs fusils sur la place. » La foule remplira à nouveau la place, dès que son émotion
+se sera calmée. A 2 h. 50 m., il y aura « beaucoup de
 monde et très-hostile ».
 Voici cette pièce:
 
 POLICE MUNICIPALE
 
-Service de M. Bressaud, officier de paix. — Cabinet. — Bureau. Surveillance générale.
+Service de M. Bressaud, officier de paix. — Cabinet. — 1er Bureau. Surveillance générale.
 
-Paris, aa janvier 1871. — i b. 40 m. soir. RAPPORT
+Paris, 22 janvier 1871. — 1 h. 40 m. soir.
+
+RAPPORT
 
 La tentative faite par les gardes nationaux pour s'emparer de l'Hôtel de Ville, paraît, quant à présent, avoir
 échoué.
@@ -2106,9 +2120,9 @@ mobiles ont paru aux fenêtres du palais, braquant leurs
 fusils sur la place. Aussitôt, gardes nationaux et curieux
 se sont enfuis de tous côtés.
 La place est à peu près vide, mais les rues voisines sont
-encombrées. :
+encombrées.
 
-'Vu (un simple paraphe).
+Vu: (un simple paraphe).
 L'officier de paix:
 Signé : BRESSAUD
 
@@ -2118,23 +2132,22 @@ ni Cambon, n'ont télégraphié qu'ils avaient, comme le
 dit Pierre Denis, « donné l'ordre de tirer ». Cambon
 dit: « on tire sur la foule ». Il constate. Il ne dit pas:
 « nous avons fait tirer sur la foule ». Cambon demande
-à Ferry « et de faire balayer la place ». Balayer — et le
+à Ferry « de faire balayer la place ». Balayer — et ici
 Pierre Denis ne s'y trompe pas — avec de la cavalerie.
-Pourquoi Ferry n'a-t-il pas donné cet ordre sans tarder?
-On put se rendre compte, par le rapport de l'officier
+Pourquoi Ferry n'a-t-il pas donné cet ordre sans tarder! On peut se rendre compte, par le rapport de l'officier
 de paix Bressaud, combien cette opération eût été
 facile. La foule eût été rapidement repoussée dans les
 rues adjacentes. L'Hôtel de Ville entouré d'un cordon
 de troupes. Le sang n'eût pas coulé. La place « balayée
-c'était le salut. Et c'est cependant cette demande de
-« balayer la place faussement interprétée par la
+», c'était le salut. Et c'est cependant cette demande de
+« balayer la place », faussement interprétée par la
 légende, qui s'établit dès le lendemain, qui conduira
 Chaudey à la mort.
 
 Chaudey, Vabre, de Legge
 
-Trois hommes commandant, à des titres divers, à
-l'Hôtel de Ville dans la journée du 22 janvier.
+Trois hommes commandent, à des titres divers, à
+l'Hôtel de Ville dans la journée du 22 janvier. Chaudey, adjoint au maire Jules Ferry.
 
 [p. 85] Le gouverneur de l'Hôtel de Ville, colonel Vabre, qui
 présidera, en mai, la cour martiale du Châtelet.
@@ -2143,23 +2156,23 @@ plus tard député à l'Assemblée nationale de Versailles.
 Gustave Chaudey est, de longue date, dans les rangs
 des républicains. Il est du groupe des avocats d'opposition, Arago, Jules Favre, Bethmont, Jules Ferry,
 Maurice Joly, qui forment un clan au Palais.
-Né en 1817, Chaudey est journaliste dès 1855, où il
+Né en 1817, Chaudey est journaliste dès 1845, où il
 entre à la Presse. Il appuie en 1848 la candidature de
 Cavaignac à la présidence. Après le coup d'État, il est
-condamné à deux mois de prison. Il rentre en exil,
+condamné à deux mois de prison. Il subit sa peine, s'exile
 en Suisse, où il dirige le Républicain neuchâtelois.
 Rentré en France, il collabore au Courrier du Dimanche,
 puis au Siècle. Il est l'un des exécuteurs testamentaires
-de Proudhon. Il publie plusieurs brochures parmi lesquelles, en mars 1870, L'Empire parlementaire est-il
+de Proudhon. Il publie plusieurs brochures parmi lesquelles, en mars 70, l'Empire parlementaire est-il
 possible? Après le 4 septembre, il est nommé (octobre)
 maire du neuvième arrondissement. Aux élections du
-5 novembre, il n'est pas élu, et quitte ses fonctions.
+5 novembre, il n'est pas confirmé dans ses fonctions.
 Ferry vient de succéder à Arago. Le lendemain
 6, un décret nomme Chaudey adjoint au maire de
 Paris. C'est en cette qualité que Chaudey est à l'Hôtel
 de Ville le 22 janvier. Il démissionne le 10 mars. Le
 13 avril, il est arrêté, enfermé à Mazas, transféré le
-mai à Sainte-Pélagie.
+19 mai à Sainte-Pélagie.
 Républicain d'ordre, Chaudey, pendant toute la
 durée du Siège, a combattu l'agitation révolutionnaire.
 Nature obstinée, volontaire, violente même, il ne laisse
@@ -2167,27 +2180,27 @@ Nature obstinée, volontaire, violente même, il ne laisse
 légalité, en même temps que son mépris du désordre et
 de l'émeute. Dans cette même note manuscrite que
 
-[p. 86] nous citions du haut, Pierre Denis raconte qu'ayant
+[p. 86] nous citions plus haut, Pierre Denis raconte qu'ayant
 rencontré Chaudey à l'Hôtel de Ville, ce dernier l'invectiva rudement au sujet de sa collaboration au Combat
 de Félix Pyat, l'accusant « d'être, avec Vallès, Vermorel
-et d'autres, de la bande des révolutionnaires. Chaudey
+et d'autres, de la bande des révolutionnaires ». Chaudey
 compte pourtant des amis parmi ceux qui doivent bientôt
 faire la Commune. Entre autres, Gustave Courbet. Détail
 curieux, que je tiens de M. Ernest Courbet, Chaudey
 fut la cause directe du refus, par le peintre de l'Enterrement à Ornans, en juin 1870, de la Légion d'honneur.
-La nomination de Courbet avait paru, le 22 juin, à
+La nomination de Courbet avait paru, le 21 juin, à
 l'Officiel, sans que l'artiste eût été consulté. Chaudey, se
-trouvant avec Courbet et quelques amis, s'oppose « avec
+trouvant avec Courbet et quelques amis, s'opposa « avec
 emportement » à l'acceptation de la croix, donnée
 par M. Maurice Richard, alors ministre des beaux-arts.
 
 La scène
-m'écrit Ernest Courbet
+— m'écrit Ernest Courbet
 
-s'est passée dans
+— s'est passée dans
 un café, défunt depuis longtemps, rue Bourbon-le-Château,
-1, à l'angle de la rue de Buci. Castagnary (1) était présent.
-Il fut le rédacteur de la lettre de refus de la croix. Plusieurs
+n° 1, à l'angle de la rue de Buci. Castagnary (1) était présent.
+Il fut le rédacteur de la lettre de refus de la croix. D'autres
 notabilités du parti républicain se trouvaient au café, dont
 le propriétaire avait pour gendre Auguste Lepage, journaliste
 non républicain, mort il y a quelques années.
@@ -2195,22 +2208,24 @@ Le colonel Vabre n'a point le passé républicain de
 Chaudey. Son apparition sur la scène politique et militaire est toute récente. Ancien sous-officier, il était
 marchand de charbons à Asnières (2) quand, en août
 
+70,
+
 (1) Castagnary, journaliste et critique d'art. Président du Conseil
-municipal de Paris (1879). Directeur des Beaux-Arts (1887). Il reçoit,
+municipal de Paris (1879). Directeur des Beaux-Arts (1887). Il refusa,
 en 1880, la croix de la Légion d'honneur qui lui était offerte.
 (2) L. Vabre, successeur de Lecocheur, Chantier des Deux-
 Ponts, route d'Asnières, 185, Clichy (Seine). (Extrait du Bottin).
 
 [p. 87] il est nommé chef du 34e bataillon de la garde
-nationale. Au 31 octobre, Vabre est rentré à Paris.
+nationale. Au 31 octobre, Vabre se rend à Paris.
 Il entre à l'Hôtel de Ville. Dans sa déposition devant la
 Commission d'enquête des actes du Gouvernement
 de la Défense nationale, Vabre raconte qu'il escalade
 les grilles, passe par une fenêtre, « plein de boue
-et la passe-tresse au poing ». Il obtient un laissez-passer
-de Blanqui, — qui se le commît pas. Ce laissezpasser, Vabre s'en sert pour se rendre près du général
+et le revolver au poing ». Il obtient un laissez-passer
+de Blanqui, — qui ne le connaît pas. Ce laissez-passer, Vabre s'en sert pour se rendre chez le général
 Trochu, à qui il propose « de faire sauter les portes de
-l'Hôtel de Ville ». Le général Trochu « c'est toujours
+l'Hôtel de Ville ». Le général Trochu — c'est toujours
 Vabre qui parle — lui donne l'ordre « de monter à
 cheval et de se tenir à ses côtés ». Bref, Vabre rentre à
 Asnières, où va le trouver sa nomination de colonel
@@ -2227,7 +2242,7 @@ l'article de la loi, qui dit que tout officier commandant
 une force armée a le droit de faire une sommation à la
 place du commissaire de police. « Je m'étais procuré
 une écharpe — dit Vabre — et j'étais décidé à me
-servir des armes après la troisième sommation ». Vabre,
+servir des armes après la troisième sommation. » Vabre,
 on le voit, est, tout de suite après sa désignation
 comme gouverneur de l'Hôtel de Ville, hanté par la
 vision de l'émeute. Il est tout prêt à la recevoir,
@@ -2238,10 +2253,10 @@ mobiles du Finistère, à l'Hôtel de Ville, depuis le
 31 octobre. Le 22 janvier, de Legge est, avec Vabre,
 hors du palais, derrière la grille qui l'enclôt. Ses
 mobiles occupent la salle du Trône du premier étage,
-les deux grandes portes du gauche (rue de Rivoli) et
-de droite (quai de Gesvres), le cour d'honneur, l'entresol. Le capitaine Gourlauen commande la 2e
+les deux grandes portes de gauche (rue de Rivoli) et
+de droite (quai de Gesvres), la cour d'honneur, l'entresol. Le capitaine Gourlauen commande la 2e
 compagnie de la salle du Trône. Le capitaine Le Stimuf, la
-6e compagnie de l'entresol. Ce sont ces compagnies qui
+6e compagnie à l'entresol. Ce sont ces compagnies qui
 feront, les premières, feu sur la place.
 
 l'ordre de faire feu
@@ -2252,17 +2267,17 @@ Vabre? C'est lui le commandant militaire de l'Hôtel
 de Ville. Mais, au moment où la fusillade éclate des
 fenêtres de la salle du Trône, il est au dehors, près des
 grilles. Les trois coups frappés par lui, de la poignée
-de son sabre, à la grande porte, entendus — on l'a vu
+du sabre, sur la grande porte, entendus — on l'a vu
 plus haut — par Humbert et par Montels, sont-ils le
-signal donné aux troupes de l'intérieur? Vabre a-t-il
+signal donné aux troupes de l'intérieur? Vabre n'a-t-il
 frappé rudement à la porte que pour se faire ouvrir? Il
 se peut. Vabre est en danger. Les balles pleuvent autour
-de lui. Le capitaine de Mauduit, capitaine de la
+de lui. Le capitaine de Mauduit, qui commande la
 3e compagnie des mobiles du Finistère, a raconté que
 Vabre s'était jeté « à plat ventre » pour éviter les projectiles. (1) Ce geste, d'ailleurs compréhensible, montre
 
 (1) Voir dans: Ducrot, La Défense de Paris, tome IV, page
-la lettre de M. Henry de Mauduit, capitaine de la 6 compagnie
+464, la lettre de M. Henry de Mauduit, capitaine de la 6e compagnie
 du 3e bataillon des mobiles du Finistère.
 
 [p. 89] assez qu'il avait la plus grande envie de se mettre à
@@ -2274,7 +2289,7 @@ a pu donner l'ordre de faire feu. Il était, lui aussi, au
 dehors, près de Vabre.
 Est-ce Chaudey?
 Non.
-Chaudey n'a pu donner l'ordre de faire feu. Il n'a pu
+Chaudey n'a pas donné l'ordre de faire feu. Il a pu
 menacer les délégations, déclarer qu'il répondrait à la
 force par la force. L'heure venue, il s'est énergiquement
 opposé à la fusillade.
@@ -2284,32 +2299,34 @@ Voici ce que dit le commandant des mobiles du
 Finistère, alors député à l'Assemblée de Versailles, à
 la Commission d'enquête parlementaire:
 
-Quand je suis monté avec la deuxième compagnie (la
+Quand je suis monté avec la deuxième délégation (la
 délégation Montels) — dépose M. de Legge — Chaudey me
 dit: « Surtout, commandant, éviter de faire feu. » Je lui
 répondis: « Mais, enfin, on va nous assassiner. — Opposez
-de la patience, et surtout éviter de faire feu, » m'a-t-il répété
+de la patience, et surtout éviter de faire feu. » Il l'a répété
 plus de dix fois. Par son ordre, je fis même décharger les
 armes de mes soldats. (1)
 
 (1) Enquête parlementaire sur les actes du Gouvernement de la
 Défense nationale. Déposition des témoins. Tome II. Séance du
-juillet 1871.
+24 juillet 1871.
 
-[p. 90] Qui donc donna l'ordre de faire feu?
+[p. 90] mentalité
+
+Qui donc donna l'ordre de faire feu?
 Ce n'est très probablement pas Vabre. Ce n'est pas
 de Legge. Ce n'est pas non plus Chaudey.
 Les mobiles bretons, depuis la veille, ont le doigt sur
 la gâchette du fusil. Il a suffi d'un signe de leurs officiers
 — le capitaine Gourlauen, le capitaine Le Stimuf —
 pour qu'ils épaulent et tirent.
-C'est toute la mentalité régnait, depuis le
+La plus extraordinaire mentalité régnait, depuis le
 31 octobre, à l'Hôtel de Ville, comme, du reste, dans
 la population. On vivait dans une fièvre intense. La vie
 humaine ne comptait plus. On parlait de fusiller comme
 on eût parlé, avant le Siège, de la plus banale des
 représailles. Tu es mon ennemi politique, je te fais
-fusiller. Au besoin, de mon plein gré, moi-même. Cette
+fusiller. Au besoin, je te fusille moi-même. Cette
 mentalité barbare, elle apparaît à chaque ligne des dépositions devant la Commission d'enquête parlementaire.
 Le capitaine de Mauduit arrête Serizier, alors capitaine
 du 101e. Vabre veut le faire passer par les armes. Il
@@ -2318,24 +2335,24 @@ notamment Serizier. Je donne l'ordre de le fusiller de
 suite. » Et il ajoute, avec un accent de véritable
 regret: « Malheureusement, Ferry s'y oppose. » Le
 capitaine de Mauduit parle d'étouffer l'insurrection en
-faisant saisir, s'il y consentait les chefs et en les faisant
+faisant saisir, s'il est possible, les chefs et en les faisant
 fusiller séance tenante. Quant aux mobiles, le commandant de Legge nous définit ainsi leur état d'esprit.
-« Ils se massacraient — dit de Legge dans sa déposition
+« Ils comprenaient — dit de Legge dans sa déposition
 — toute l'importance du poste d'honneur qui leur était
-confié, et que, depuis le 31 octobre, où ils les avaient
+confié, et que, depuis le 31 octobre, où ils l'avaient
 
 [p. 91] conquis, ils s'étaient tous les jours attendus à
 défendre. »
 Comment, dans une telle atmosphère, les coups de
 feu n'eussent-ils pas éclaté!
-La fusillade fut-elle déchaînée par une provocation
+La fusillade fut-elle déchaînée après une provocation
 de la place, ou, brusquement, sans qu'un coup de fusil
 eût été tiré du côté de la foule? La question reste
 obscure. Et c'est pour tâcher de l'élucider que j'ai sollicité les souvenirs de quelques-uns de ceux qui prirent
 part à la journée du 22 janvier. On a vu que les témoignages sont discordants. Tandis que Montels et
-Girault entendent « un coup sourd « un coup de feu
-isolé tiré de la place, Humbert et Martine affirment
-n'avoir rien entendu.
+Girault entendent « un coup sourd », « un coup de feu
+isolé », tiré de la place, Humbert et Martine affirment
+n'avoir rien entendu. (1)
 Quoi qu'il en ait été, le conflit, ce jour-là, était inévitable. Il était voulu, préparé. Tout contribuait à le
 provoquer. L'atmosphère rougie à blanc. L'orage, grossissant depuis le 31 octobre.
 
@@ -2345,19 +2362,19 @@ Le rôle de Chaudey au 22 janvier est désormais en
 pleine lumière. Il n'a pas commandé le feu. Il n'a pas
 
 (1) Cette incertitude des témoignages se vérifie pour d'autres
-incidents historiques. Le 25 février 1848, la fusillade du boulevard
+incidents historiques. Le 23 février 1848, la fusillade du boulevard
 des Capucines aurait été provoquée, comme l'on sait, par le
 fameux coup de pistolet de Lagrange (ou d'un autre). M. Émile
 Levasseur, qui fut administrateur du Collège de France, et qui
-mourut l'an dernier à un âge fort avancé, se trouvait sur la place de
-la fusillade, — il avait alors vingt ans — s'est pris à de tôle
+mourut l'an dernier à un âge fort avancé, se trouvait, le jour de
+la fusillade, — il avait alors vingt ans — « très près » de la tête
 de colonne des manifestants, quand ces derniers se rencontrèrent
-avec le piquet. A ce moment que fait tiré le coup de pistolet.
+avec la troupe. C'est à ce moment que fut tiré le coup de pistolet.
 Or, M. Levasseur n'entendit pas ce coup de pistolet. « Pour moi,
-disait-il à M. Jules Claretie, je n'ai entendu aucun bruit précédent
-la fusillade générale. » C'est la même situation que la 22 janvier
+disait-il à M. Jules Claretie, je n'ai entendu aucun bruit précédant
+la fusillade générale. » C'est la même situation qu'au 22 janvier
 1871. (Voir la Vie de Paris, de M. Jules Claretie, dans le Temps du
-juillet 1911).
+14 juillet 1911).
 
 [p. 92] fait « balayer la place ». Cela résulte de l'examen
 impartial des documents. (1) Il s'est énergiquement
@@ -2371,7 +2388,7 @@ aux jours du Siège. Pourquoi Ferry quitte-t-il l'Hôtel de
 Ville, abandonnant à son adjoint la responsabilité d'une
 bataille possible? Depuis deux jours, l'émeute est dans
 l'air. Ce ne sont que dépêches sur dépêches des autorités militaires. De Vinoy, appelant des troupes, de
-l'artillerie, de la cavalerie. L'on a, en partout, place de la
+l'artillerie, de la cavalerie. Il y en a partout, place de la
 Concorde, dans les casernes, dans les secteurs, prêtes à
 descendre au premier appel. L'heure est vraiment
 angoissante. Et c'est cette heure que choisit Ferry pour
@@ -2379,12 +2396,12 @@ s'en aller au ministère de l'Intérieur, assister à un
 conseil du Gouvernement où la question des approvisionnements doit être agitée. « Je voulais — a dit Ferry
 dans sa déposition devant la Commission d'enquête —
 ouvrir les yeux à quelques membres du Gouvernement
-qui conservaient encore des illusions sur les approvisionnements, et j'avais insisté pour obtenir la présence
+qui conservaient encore des illusions sur les approvisionnements, et j'avais amené avec moi le directeur
 de la caisse de la Boulangerie, l'honorable M. Pelletier.
 Pendant que mon chef de service était là, exposant les
 
-(1) J'ai déjà été comment, à la Commission exécutive, Vermorel
-avait fait rechercher à l'Intérieur pour Cournet, la dépêche secoure
+(1) J'ai déjà dit comment, à la Commission exécutive, Vermorel
+avait fait rechercher à l'Intérieur par Cournet, la dépêche accusatrice.
 Cette dépêche n'ayant pas été trouvée, Vermorel réclama
 avec instance la mise en liberté de Chaudey. (Voir Mes Cahiers
 rouges, VII, pages 72 et 73).
@@ -2409,17 +2426,17 @@ Ferry, membre du Gouvernement, maire de Paris,
 possédait l'autorité nécessaire pour remettre un peu
 d'ordre dans l'extraordinaire désordre qui régnait à
 l'Hôtel de Ville. Chaudey, demandant à de Legge
-d'éviter de faire feu, n'est écouté qu'à demi. On peut du
+d'éviter de faire feu, n'est écouté qu'à demi. Ou pas du
 tout. Ferry est en situation d'ordonner. Un coup de feu
-isolé eût-il été tiré sur la place, un seul, il pût atteindre
+isolé eût-il été tiré sur la place, sans qu'il pût atteindre
 autre chose que les pierres de la façade, ce n'était pas
-la une provocation suffisante pour que l'ordre de la
-fusillade mortelle fût donné. Ferry, homme de sangfroid et de résolution — il l'a montré au 18 mars — eût
+là une provocation suffisante pour que l'ordre de la
+fusillade mortelle fût donné. Ferry, homme de sang-froid et de résolution — il l'a montré au 18 mars — eût
 maintenu en respect les partisans trop zélés du coup de
 
 (1) Enquête parlementaire sur les actes du Gouvernement de la
 Défense nationale. Déposition des témoins. Tome II, page
-(2) Le père, le Robinet, est adjoint à la municipalité du
+416. (2) Le père, le Dr Robinet, est adjoint à la municipalité du
 sixième arrondissement, mairie de la place Saint-Sulpice.
 
 [p. 94] feu. Il a su interdire l'exécution, demandée par Vabre
@@ -2438,39 +2455,30 @@ A la Bibliothèque Nationale. Je fais lire à Protot la
 déposition du commandant de Legge à la Commission
 d'enquête. Protot était délégué de la Commune à la
 Justice. C'est Protot qui a rédigé le décret dit des
-Otages du 5 avril, ainsi que le décret du 23 avril, organisant le Jury d'accusation. Je mets sous ses yeux les
+Otages du 5 avril, ainsi que le décret du 24 avril, organisant le Jury d'accusation. Je mets sous ses yeux les
 trois dépêches de Cambon à Jules Ferry. La déposition
 du commandant de Legge... Nous causons... Chaudey
-devait comparaître, le 23 mai, devant le Jury d'accusation
-de Versailles. Les Versaillais ayant
+devait comparaître, le 23 mai, devant le Jury d'accusation. Quel eût été son sort, si, les Versaillais ayant
 franchi les remparts quelques jours plus tard, le prisonnier
-de Sainte-Pélagie est comparu devant ses juges?
-me dit d'ancien délégué de la Commune
+de Sainte-Pélagie eût comparu devant ses juges?
+— Chaudey — me dit l'ancien délégué de la Commune
 à la Justice —
 devait comparaître devant le Jury d'accusation
 dans les premiers jours de la semaine qui suivit
 l'entrée des Versaillais. Le Jury d'accusation avait tenu sa
-première séance le 19 mai. Les juges étaient convoqués
+première séance le 19 mai. Les jurés étaient convoqués
 pour les séances suivantes des 22 et 23 mai. Chaudey eût
 été libre de produire tous les témoignages qu'il eût estimés
 utiles à sa défense. En particulier, ceux des personnalités,
 
 II. — Disposition du peloton d'exécution qui, au commandement de Raoul
-Rignault, fusilla Gustave Chaudey dans
+Rigault, fusilla Gustave Chaudey dans
 le chemin de ronde de Sainte-Pélagie,
-dans la nuit du 22 au 23 mai 1871, d'après
-un croquis manuscrit de Slom, secrétaire de Raoul Rignault, qui assistait à
+dans la nuit du 23 au 24 mai 1871, (d'après
+un croquis manuscrit de Slom, secrétaire de Raoul Rigault, qui assistait à
 l'exécution).
 
-"2° Disposition du chemin de ronde et places occupées par Chaudey et le peloton d'exécution."
-Labels: "ronde Sentier A [Chemin de]". Figure "Chaudey".
-Peloton list: "Rignault Peloton d'exécution Boitier Prean de Vidal Slom et Clermont".
-Marginal note the right: "Le pour Caillet pour voir Chaudey existait un effet mais à droite c'est à dire où le peloton d'exécution et le mur A. Donc, on [tirait] le peloton; à côté à lui à gauche était le mur B. R. Rignault."
-Signature: "Nestor Tony".
-
-[plate — second view photograph the same Slom facsimile sketch reproduced on leaf 0364. Same caption and layout.]
-
-L ORDRE DE TIRER
+[Fac-similé du croquis de Slom, signé: André Slom. Le texte en est imprimé plus loin, page 99.]
 
 militaires ou civiles, le commandant de Legge et Cambon,
 d'autres, à son gré, qui étaient à l'Hôtel de Ville le
@@ -2478,22 +2486,22 @@ d'autres, à son gré, qui étaient à l'Hôtel de Ville le
 son choix. Il pouvait se défendre lui-même. Les jurés
 étaient choisis parmi les délégués de la garde nationale,
 c'est-à-dire l'élite des bataillons, déjà choisis eux-mêmes par
-leurs pairs. Ces délégués étaient, en dehors des petits
-commerçants, des citoyens paisibles, modérés. Ils seraient
+leurs pairs. Ces délégués étaient, en général de petits
+commerçants, des citoyens paisibles, modérés. Ils eussent
 décidé du cas de Chaudey, comme nos jurés d'aujourd'hui
-d'une affaire d'assises. Le décret du 20 avril d'accusation
+d'une affaire d'assises. Le décret du Jury d'accusation
 exigeait, pour la condamnation, une majorité de huit voix
-sur douze (des douze jurés). La loi actuelle fixe cette majorité à sept voix... Chaudey avait choisi, je crois, Me Rousse
-pour avocat. M' Rousse vint lui voir au ministère et me
+sur douze (les douze jurés). La loi actuelle fixe cette majorité à sept voix... Chaudey avait choisi, je crois, Me Rousse
+pour avocat. Me Rousse vint me voir au ministère et me
 demanda l'autorisation de communiquer avec son client,
-autorisation qu'il lui accorda; la plus large possible... Je
+autorisation que je lui accordai la plus large possible... Je
 ne sais rien de plus... Je le répète, si Chaudey avait
 produit, devant le jury, des preuves, soit écrites, soit par
 témoins, démontrant qu'il n'avait pas donné l'ordre de tirer
 sur la foule le 22 janvier, il eût été mis hors de cause, et les
 portes de Sainte-Pélagie se fussent ouvertes devant lui.
 
-Et, pendant que parlait Protot, je songeais que, même si,
+Et, pendant que parlait Protot, je songeais que,
 malgré toutes les preuves que Chaudey eût pu fournir,
 soit par l'organe de son défenseur, soit au cours d'une
 défense personnelle, il eût trouvé devant lui un accusateur public implacable, en la personne de Raoul
@@ -2501,7 +2509,7 @@ Rigault. (1) Lorsqu'il avait établi les rôles du Jury
 d'accusation, Raoul Rigault, alors procureur de la
 Commune, s'était réservé de requérir de sa personne
 dans l'affaire Chaudey. Raoul Rigault, qui avait résolu
-d'envoyer la mort de son ami Sapia...
+de venger la mort de son ami Sapia...
 
 (1) Rigault avait tenu à faire lui-même — m'a dit Dacosta —
 l'instruction de l'affaire Chaudey. Celui-ci avait comparu deux fois
@@ -2511,7 +2519,7 @@ disparu dans l'incendie de la Préfecture et du Palais de Justice.
 le mur
 
 Quelques mois après la visite que je fis avec G. et
-à la vieille prison, le hasard me conduisait rue Monge.
+B. à la vieille prison, le hasard me conduisait rue Monge.
 Je voulus voir ce qui restait de Sainte-Pélagie, du
 pavillon de la Presse, du greffe, du « mur » peut-être...
 Où s'élevait la prison, un vaste espace vide, encombré
@@ -2527,8 +2535,10 @@ au pied duquel était tombé Gustave Chaudey.
 
 ANNEXE
 
+OBSERVATIONS ÉCRITES PAR ANDRÉ SLOM (1)
+
 Observation sur la gravure représentant l'exécution de
-Chaudey. — Slom n'a jamais porté aucun nom sous la
+Chaudey. — Slom n'a jamais porté aucun costume, sous la
 Commune, ni armes. Dans la nuit du 23 au 24 mai, alors
 qu'il se rendait avec Raoul Rigault à Sainte-Pélagie, on tira
 d'une fenêtre sur eux dans le trajet de la rue Berthollet à
@@ -2542,48 +2552,55 @@ compte qu'il n'avait jamais servi.
 Disposition du chemin de ronde et places occupées par
 Chaudey et le peloton d'exécution
 
+[Ici le croquis de Slom reproduit en fac-simile page 95]
+
 Le jour laissé pour voir
 Chaudey existait en effet,
-[ici le croquis de mais à droite, c'est-à-dire
-Slom entre le peloton d'exécution et
-fac-simile peloton; à côté de lui, à
-gauche, contre le mur
-taire, et Clermont, commissaire. Préau de Vedel, à droite,
+mais à droite, c'est-à-dire
+entre le peloton d'exécution et
+le mur A. Donc, en C, le
+peloton; à côté de lui, à
+gauche, contre le mur B,
+Raoul Rigault, Slom, secrétaire, et Clermont, commissaire. Préau de Vedel, à droite,
 contre le mur A.
 
 (1) Cette note, transcrite par Slom en tête d'un exemplaire de
-la brochure d'Édgar Monteil, L'Exécution de Gustave Chaudey et
+la brochure d'Edgar Monteil, L'Exécution de Gustave Chaudey et
 de trois gendarmes, réfute, page par page, les assertions de
-l'auteur. La brochure de Monteil a été publiée à un très
-petit nombre d'exemplaires, le lecteur pourra consulter l'exemplaire de la Bibliothèque Nationale, 8261.
+l'auteur. La brochure de Monteil ayant été publiée à un très
+petit nombre d'exemplaires, le lecteur pourra consulter l'exemplaire de la Bibliothèque Nationale, Lb57 8951.
+
+NOTES DE SLOM SUR LE TEXTE DE MONTEIL
 
 Page 13. — Si Raoul Rigault vint à Sainte-Pélagie, avec
 le projet de faire fusiller Chaudey, il n'en parla pas à
 Slom, qui fut convoqué pour affaire de service.
 
 Page 15. — Le procès-verbal n'a été dicté à Slom, secrétaire du Procureur de la Commune, qu'après l'exécution
-de Chaudey et avant celle des gendarmes; du reste, Préau
+de Chaudey et avant celle des gendarmes: du reste, Préau
 de Vedel le reconnaît. C'est certainement lui qui a donné
-le texte à l'instruction, qui avouo bien de le copie,
+le texte à l'instruction, qui avoue ne pas avoir la pièce,
 mais la tenir d'une déposition. Elle est du reste exacte
 dans sa teneur.
 
 Page 18. — Tout l'interrogatoire de Chaudey, jusqu'à la
-phrase: Vive la République! (page 21, au bas), est absolument inexact. Déjà en 1875, j'en ai donné les détails dans
+phrase: Vive la République! (page 21, au bas), est absolument inexact. Déjà en 1874, j'en ai donné les détails dans
 une lettre à Leloup. (1) Ces papiers ont dû être remis à
 M. Castagnary, du Siècle, après la mort de Leloup. Le voici,
 sinon textuellement, du moins dans le sens très complet:
 (Ici l'interrogatoire tel qu'il a été reproduit page 23 du
-L'interrogatoire pour plus long. On a accusé Préau
+présent cahier).
+
+L'interrogatoire ne fut pas plus long. On a accusé Préau
 de Vedel d'avoir tiré sur Chaudey: cela est faux.
 
 Page 23. — Lorsque Préau de Vedel vint dire à Rigault,
 après l'exécution de Chaudey, que le peloton d'exécution
 demandait à savoir ce qu'on lui faisait faire, Rigault lui
-dit: « Vous avez raison de ne pas faire penser à cela. »
-Il s'est alors qu'il envoya Slom lire en dicter le contenu du
-procès-verbal qu'il venait de dicter. Slom ne lit aucun
-interrogatoire et le peloton et les assistants crièrent: « Vive
+dit: « Vous avez raison de me faire penser à cela. » Et
+c'est alors qu'il envoya Slom lire ou dire le contenu du
+procès-verbal qu'il venait de dicter. Slom ne fit aucun
+commentaire et le peloton et les assistants crièrent: « Vive
 la Commune ! »
 
 Page 24. — Exécution des gendarmes. — Les gendarmes
@@ -2592,29 +2609,41 @@ Page 24. — Exécution des gendarmes. — Les gendarmes
 (1) Leloup (Félix), juge d'instruction près les tribunaux criminels
 de la Commune (8 avril), puis juge au tribunal civil (13 mai).
 
-ANNEXE
-
 Les acteurs et spectateurs du drame étaient placés comme
 je l'ai dit. Lorsque le commandement commença, un des
 gendarmes s'enfuit dans cette partie à droite. C'est alors
 que Clermont demanda à Slom son revolver (non chargé
-de reste) et passant derrière le peloton d'exécution, vers le
+du reste) et passant derrière le peloton d'exécution, vers le
 mur A, et devant Préau de Vedel, courut dans l'espace libre
 à droite. R. Rigault lui cria alors: « Ne le tue pas, au moins,
 ramène-le. »
 Je n'ai vu aucun des détails de ces exécutions, ni les
 coups de grâce à Chaudey, ni la fuite du gendarme, ni leur
 exécution. Placé derrière le peloton, c'est à peine si j'apercevais la silhouette de Chaudey. J'entendis, au moment
-de la détonation, le cri très prononcé du soldat: « Vive la
+de la détonation, le cri très prononcé de: « Vive la
 République ! »
 Voilà toute la vérité sur cet événement.
 
+Paris, le 23 juin 1887.
+
+ANDRÉ SLOM
+
+III. — ÉDOUARD MOREAU DE BAUVIÈRE
 Membre du Comité Central du 18 mars,
-directeur de l'Intendance à la délégation à la Guerre. Fusillé le 16 mai
+directeur de l'Intendance à la délégation à la Guerre. Fusillé le 25 mai
 1871, à la caserne Lobau.
+Photographie inédite, communiquée
 à l'auteur, et reproduite pour la première fois.
 
-[plate — photograph: Édouard Moreau de Bauvière portrait, head and shoulders, bearded.]
+[Planche: photographie d'Édouard Moreau de Bauvière.]
+
+ÉDOUARD MOREAU
+
+I
+
+LE SIÈGE
+
+Genève
 
 Genève, 1871. — Un soir, au sortir d'une réunion de
 la Société des Proscrits, (1) Arthur Arnould (2) a reçu de
@@ -2628,12 +2657,12 @@ directeur de l'Intendance... Gouhier, (3) qui a beaucoup
 connu Édouard Moreau, raconte que Moreau est à
 
 (1) Dès leur arrivée à Genève, les proscrits de la Commune
-s'étaient groupés en vue de l'assistance mutuelle. La plupart
-d'entre eux, ni ce n'est tous, avaient atteint la terre d'exil dans une
+s'étaient groupés en une Société d'aide fraternelle. La plupart
+d'entre eux, si ce n'est tous, avaient atteint la terre d'exil dans une
 situation précaire.
 (2) Arthur Arnould, membre de la Commune.
 (3) Charles Gouhier, membre du Comité Central. Voir Mes Cahiers
-rouges, VII, pages 52 et suivantes.
+rouges, VII, pages 50 et suivantes.
 
 Londres, ne voyant personne, vivant complètement
 isolé. Le bruit a couru qu'avant son départ il avait fait
@@ -2645,38 +2674,38 @@ dires de Gouhier. Voici la lettre d'Arthur Arnould, qui
 Moreau n'est pas vivant. Il a été fusillé à la caserne Lobau.
 Arrêté rue de Rivoli. Conduit à la Cour martiale du
 Châtelet... Cela s'était déjà dit... Les journaux l'avaient
-raconté... Mais, les journaux, n'avaient-ils pas dit
-aussi que Vallès avait été fusillé, et Billioray et
+raconté... Mais, les journaux... n'avaient-ils pas dit
+aussi que Vallès avait été fusillé. Et Billioray, et
 Vaillant, et le père Gaillard, (1) et tant d'autres...
 Or, Gaillard est là, avec nous, qui écoute la lecture de
 la lettre d'Arnould. Vallès est à Londres, de même que
 Vaillant. Les renseignements apportés par la lettre
 d'Arnould sont brefs. Moreau, pris au moment où il rentrait chez lui, le jeudi matin de la Semaine, avait été
-conduit aux barricades, ne pouvait y avoir le moindre doute. Edouard Moreau, fusillé à l'a jamais vu. Massenet (2)
-non plus. Noro, (3) qui a vécu longtemps dans le quartier de l'Hôtel-de-Ville, où habitait Moreau, ne le connaît
-pas. Arnould ne l'a rencontré à la Mairie qu'à de rares
-intervalles. Seul Gouhier l'a fréquenté assidûment. Il
-était avec lui au ministère de la Guerre. Il l'a suivi partout. Pourtant Gouhier n'a pas connu Moreau avant la
-fin du Siège. Il l'a vu à sa connaissance au Vaux-Hall,
-à la réunion d'où sortit la Fédération de la garde
-nationale... Moreau n'a jamais signé, pendant le Siège,
+emmené par les soldats. Quelqu'un l'avait reconnu, au
+milieu du peloton en armes, suivi, vu entrer au Châtelet, revu accoudé au balcon de la galerie du premier
+étage, ouverte sur la place. Il était parmi ceux qui
+attendaient d'être conduits à la mort... Il ne pouvait y
+avoir le moindre doute. Édouard Moreau, fusillé à la
+caserne Lobau, dormait en ce moment dans l'une des
+fosses creusées, pour l'ensevelissement des victimes, dans
+le square Saint-Jacques-de-la-Boucherie... Ou, relevé,
+avait été transporté vers l'un des charniers où l'on versait les cadavres, à Montparnasse, hors des murs... Où?
 
-(1) Voir Mes Cahiers rouges, II, page
-(2) Massenet de Marancourt, commandant d'armement.
-(3) Noro, chef du 20e bataillon, puis de la légion.
+(1) Gaillard père, directeur des barricades. Voir Mes Cahiers
+rouges, IV, pages 106 et suivantes.
 
 Et nous nous mettons à causer de Moreau. Qui
 parmi nous, l'a connu? Arnould évoque ses souvenirs.
 Trente à trente-cinq ans, portant haut la tête, les yeux
 bleus, la chevelure luxuriante, rejetée en arrière, la
 barbe blonde entière. Toujours en civil. Parfois un képi
-de simple grade... Massenet confirme... Moreau, d'après
+de simple garde... Gouhier interrompt... Moreau, d'après
 lui, a été joué aux Français. Il était de famille noble, et
 cachait son vrai nom. Et Gouhier s'engage dans un
 éloge enthousiaste de Moreau, qui a été son ami de
 tous les jours, depuis le 18 mars, où il l'a vu pour la
-première fois, on l'une des premières fois, jusqu'à la
-fin. Il ne l'a quitté que le lendemain de la mairie du
+première fois, ou l'une des premières fois, jusqu'à la
+fin. Il ne l'a quitté que le mercredi, à la mairie du
 onzième, après la fusillade de Beaufort. (1) Il n'a pas
 revu Moreau... Gouhier confirme, ce que nous savons
 tous, que Moreau fut désigné par ses collègues du
@@ -2687,16 +2716,17 @@ non plus. Noro, (3) qui a vécu longtemps dans le quartier de l'Hôtel-de-Ville,
 pas. Arnould ne l'a rencontré à la Mairie qu'à de rares
 intervalles. Seul Gouhier l'a fréquenté assidûment. Il
 était avec lui au ministère de la Guerre. Il l'a suivi partout. Pourtant Gouhier n'a pas connu Moreau avant la
-fin du Siège. Il l'a vu à fait sa connaissance au Vaux-Hall,
+fin du Siège. Il a fait sa connaissance au Vaux-Hall,
 à la réunion d'où sortit la Fédération de la garde
 nationale... Moreau n'a jamais signé, pendant le Siège,
 
 (1) Voir Mes Cahiers rouges, II, page
-(2) Massenet de Marancourt, commandant d'armement.
-(3) Noro, chef du 20e bataillon, puis de la légion.
+137.
+(2) Massenet de Marancour, commandant d'armement.
+(3) Noro, chef du 22e bataillon, puis de la 7e légion.
 
 [p. 112] aucune affiche. Ni l'Affiche Rouge du 5 janvier
-Ni l'affiche du jour de l'entrée des Prussiens... (1) Il
+71. Ni l'affiche du jour de l'entrée des Prussiens... (1) Il
 n'était pas du 31 octobre, ni du 22 janvier. Il n'était
 pas de la Corderie... (2) D'où vient-il? Comment a-t-il
 fait irruption, brusquement, sans antécédents révolutionnaires, dans le grand mouvement du 18 mars?... Sa
@@ -2713,7 +2743,7 @@ qui, tout de suite, quand nous fûmes seul à seule, met
 la conversation sur la Commune. Elle a lu mon récit
 des otages, (3) le chapitre de l'Archevêque, où je raconte
 la mort du capitaine de Beaufort. Nous causons. Les
-souvenirs se pressent sur les lèvres de mon interlocume nets, vivants.
+souvenirs se pressent sur les lèvres de mon interlocutrice, nets, vivants.
 
 — J'ai —
 
@@ -2725,15 +2755,13 @@ Bauvière, 10, rue de Rivoli... Édouard Moreau, arrivé à Paris
 dans les premiers jours d'août 70, y avait retrouvé son cousin.
 Depuis, ils ne s'étaient plus quittés... Beaufort, dans un
 bataillon de garde nationale du faubourg Saint-Antoine...
-Monsieur Moreau dans le 187e bataillon de la garde nationale. Arron-
+Monsieur Moreau dans le 183e bataillon du quatrième arron-
 
 (1) Voir la reproduction de ces deux affiches dans Les Murailles
-politiques françaises, pages 450-1 et 457. Paris, Lederwiller, 1878.
+politiques françaises, pages 490-1 et 971. Paris, Lechevalier, 1873.
 (2) Salle de la rue de la Corderie-du-Temple, où siégeait le
 Comité des Vingt arrondissements.
-(3) Mes Cahiers rouges, Cahier II, pages 187 et suivantes.
-
-LE SIÈGE
+(3) Mes Cahiers rouges, Cahier II, pages 137 et suivantes.
 
 [p. 113] dissement... Quand monsieur Moreau arriva à l'Hôtel de
 Ville au 18 mars, Charles de Beaufort l'y suivit, pour entrer,
@@ -2746,13 +2774,13 @@ vous le racontez, à la Roquette... Charles de Beaufort... Je le
 vois encore, grand, mince, toujours coquettement coiffé,
 avec sa chevelure noire, ses yeux bruns, très élégant dans
 son uniforme de capitaine adjudant-major, aux aiguillettes
-d'or sur la tunique bleue. Brave, dévoué. Sa mort, lui par
+d'or sur la tunique bleue. Brave, dévoué. Sa mort, tué par
 les siens, fut une abominable erreur...
 
 Ces quelques phrases de ma visiteuse m'apprenaient
 bien des choses. Peut-être allais-je savoir, en entier, qui
 était Édouard Moreau. Je hasardai une interrogation.
-— Monsieur Moreau? D'où venait-il, quand il arriva à Paris dans les premiers
+— Mais, avant la guerre, où était Édouard Moreau? D'où venait-il, quand il arriva à Paris dans les premiers
 jours d'août ?
 — Monsieur Moreau était à Londres quand éclata la
 déclaration de guerre. Il y était depuis 1868, date à laquelle
@@ -2761,18 +2789,18 @@ A Londres, il s'était intéressé dans une affaire de fabrication
 de fleurs artificielles. (1) Dès que la guerre fut déclarée, sa
 résolution fut vite prise. Il ne voulait pas, lui, très patriote,
 rester à l'étranger quand il pouvait servir son pays. Il
-rentra en France vers le 18 août, et se dirigea tout de suite
-sur Paris, où il arriva vers le 20. Je l'y voyais souvent.
+rentra en France vers le 15 août, et se dirigea tout de suite
+sur Paris, où il arriva vers le 20... Je l'y voyais souvent.
 Moi-même je m'étais engagée, pour la durée de la guerre,
 dans les ambulances des Sœurs de France. Je fus attachée,
-jusqu'à la fin, à la brigade du général de la Marionne, avec
-le séjour à Bobigny, route de Saint-Denis... Monsieur Moreau
+jusqu'à la fin, à la brigade du général de la Mariouse, avec
+séjour à Bobigny, route de Saint-Denis... Monsieur Moreau
 
-(1) C'est peut-être pour cela que Lisagaray (*Hist. Commune*,
-édition Dentu, page 121), qui ignorait les antécédents de Moreau,
-ainsi que sa parenté avec de Beaufort, secoue à son nom la qualification de « petit commissionnaire en marchandises ».
+(1) C'est peut-être pour cela que Lissagaray (*Hist. Commune*,
+édition Dentu, page 112), qui ignorait les antécédents de Moreau,
+ainsi que sa parenté avec de Beaufort, accole à son nom la qualification de « petit commissionnaire en marchandises ».
 
-[p. 114] était, lui, au 187° bataillon, commandant Boudin. Il marcha,
+[p. 114] était, lui, au 183e bataillon, commandant Boudin. Il marcha,
 dans les compagnies de guerre, à Champigny et à Buzenval...
 Il était brave, d'une bravoure froide, et d'un patriotisme
 ardent... J'ai encore des lettres de lui...
@@ -2782,8 +2810,8 @@ retournait tout entière vers ces lointains et poignants
 souvenirs.
 — Mais, demandai-je, monsieur Moreau... que faisait-il à
 Paris, avant de le quitter pour aller s'installer à Londres?
-— Monsieur Moreau... Je l'ai rencontré pour la première
-fois en 1865... Il était alors représentant, au Théâtre Rossini,
+— Monsieur Moreau... je l'ai rencontré pour la première
+fois en 1867... Il faisait alors représenter, au Théâtre Rossini,
 à Passy, rue de la Tour, un théâtre qui n'existe plus depuis
 longtemps, une petite pièce dont je ne me rappelle plus le
 titre. Vous retrouverez certainement le titre de cette pièce à
@@ -2791,24 +2819,24 @@ la Société des Auteurs dramatiques dont il était membre.
 La pièce, une comédie en un acte, était signée du nom qu'il
 portait alors, et qui est le sien, E. Moreau de Bauvière. Il
 donnait des articles à divers journaux littéraires. Il me
-lisait souvent des poésies, d'en il convint quelques-unes.
-Il composait des œuvres musicales. Il fut mise avec
+lisait souvent des poésies. J'en ai conservé quelques-unes.
+Il composait des œuvres musicales. Il fit une messe en
 musique qui fut exécutée. Il dessinait des scènes charmantes. Quand je l'ai vu pour la première fois, il venait
 d'épouser une jeune fille, titrée comme lui. Rien ne laissait
 entrevoir, à ce moment, sa destinée. Rien. Il n'était pas
 mêlé au mouvement politique. Personne n'eût pu prédire
 qu'il disparaîtrait à si brève échéance, victime de l'effroyable
-tempête révolutionnaire.
+tempête révolutionnaire...
 
 J'étais fixé sur la personnalité d'Édouard Moreau. Je
 compris, alors seulement, la raison du silence fait
 autour de lui. Absent depuis trois ans de Paris, sans
 aucun lien avec aucun groupe politique, nul ne le connaissait quand il y revint en 1870. Nul ne possédait ses
-traits, publiés pour la première fois ici, grâce à l'intelligence de mon interlocutrice, qui voulut bien me confier
+traits, publiés pour la première fois ici, grâce à l'obligeance de mon interlocutrice, qui voulut bien me confier
 
 [p. 115] la précieuse photographie qu'elle possédait. Elle me
 confia aussi quelques lettres, celles qui lui restaient et
-qu'elle avait pu garder de lui de retrouver. Car elle aussi
+qu'elle avait pu sauver de la tourmente. Car elle aussi
 dut fuir. Son crime était d'avoir continué à donner,
 comme ambulancière, aux blessés de la Commune, les
 soins qu'elle avait donnés aux blessés du Siège.
@@ -2821,89 +2849,89 @@ d'Argentan. Il est là avec son jeune fils. La lettre suivante, non datée, doit
 allusion à l'affaire de la Villette (1) qui est du 13 août,
 et au nouveau ministre de la Guerre, Palikao, ministre
 depuis le 10 août. Remarque extrêmement curieuse.
-Édouard Moreau, non seulement ne partage pas les sentiments hostiles à l'Empire. Il serait plutôt disposé à
+Édouard Moreau, non seulement n'affirme pas de sentiments hostiles à l'Empire. Il serait plutôt disposé à
 mettre en lui toute sa confiance, et à espérer encore
 que l'Empereur pût retirer la France de l'abîme où
 elle est déjà précipitée.
 Mardi soir.
 
 Votre lettre est désolée et désolante. Prenez garde de vous
-laisser aller à partager la mobilité du Parisien, qui compte
-aujourd'hui ce qu'il acclamait hier, qui compte l'acclamer de nouveau demain. Si les Athéniens sont morts, ils revivent
+laisser aller à partager la mobilité du Parisien, qui conspue
+aujourd'hui ce qu'il acclamait hier, quitte à l'acclamer de nouveau demain. Si les Athéniens sont morts, ils revivent
 dans les murs de Paris. Il faut voir la question sous toutes
 ses faces et avec ensemble; il est impossible que le nouveau
 
-(1) Le 15 août 1870, Blanqui et une centaine de ses amis, parmi
-lesquels Eudes et Brideau, qui furent condamnés à mort et délivrés le
+(1) Le 13 août 1870, Blanqui et une centaine de ses amis, parmi
+eux Eudes et Bridault, qui furent condamnés à mort et délivrés le
 4 septembre, tentèrent d'enlever le poste des pompiers du boulevard de la Villette.
 
-[p. 116] ministre (1) ne déroule en quarante-huit heures le chaos que
+[p. 116] ministre (1) débrouille en quarante-huit heures le chaos que
 lui a laissé le maréchal Lebœuf, et, avant de régulariser les
 mouvements secondaires, avant même de courir aux principes de l'émeute, qui est essentiellement prussienne, (2) il
-faut qu'il move et masse les éléments militaires, ce qui se
+faut qu'il meuve et masse les éléments militaires, ce qui se
 fait en ce moment avec vigueur. Vous voyez que nos agitateurs ont quitté la partie lorsque cette partie est devenue
 nationale: la Marseillaise s'est retirée avec Rochefort dès
-qu'à réduit le mot: Patrie! La révolution, qui s'est trouvée
-mal derrière le cercueil de Victor Noir, (3) fait dans les
+qu'a vibré le mot: Patrie! La révolution, qui s'est trouvée
+mal derrière le cercueil de Victor Noir, (3) fait dans ses
 culottes en entendant le canon prussien. Incapables de
 diriger, ils ne cherchent qu'à déconsidérer ceux qui dirigent.
 On ne marche pas, c'est vrai, mais on organise la plus
-puissante défense qui se soit jamais rénue, et vous allez
+puissante défense qui se soit jamais réunie, et vous allez
 voir bientôt un écrasement prodigieux; c'est avec plusieurs
-millions d'hommes de la France va tuer la Prusse, le passé
+millions d'hommes que la France va tuer la Prusse, le passé
 et le droit divin. D'ailleurs, vous voyez que les Prussiens le
 comprennent; l'arme au pied, ils ont peur de leurs premiers
-succès; ils sentent que l'Empereur, pendu, tombé, méprisé,
-est encore pour coup prodigieux, si quelqu'un de leurs
-assassins n'arrive pas à temps; on nous dit, ici ne savent
-perdus; ils savent qu'ils ne sont venus que pour s'engraisser
-nos silloris ». L'histoire nous prépare une grande page, et
-le temps que vous croyez perdu est le temps mystérieux où
-la forme se prépare à retourner le feuillet. Courage! Courage! Rien n'est perdu;
+succès; ils sentent que l'Empereur, perdu, tombé, méprisé,
+leur prépare un coup prodigieux, si quelqu'un de leurs
+assassins n'arrive pas à temps; en tous cas, ils se savent
+perdus; ils savent qu'ils ne sont venus que pour « engraisser
+nos sillons ». L'histoire nous prépare une grande page, et
+le temps que vous croyez perdu est le temps qu'elle met à retourner le feuillet. Courage! Courage! Rien n'est perdu;
 rien n'est dégénéré.
 
 ... Nous partîmes enfin de Rouen; on nous renvoya de
-gare en gare en changeant sans route, parce que le service
+gare en gare en changeant notre route, parce que le service
 de la ligne était désorganisé pour le transport des mobiles.
 Nous fîmes ainsi plus de cent vingt lieues la nuit, attendant deux heures à un point, trois heures à un autre. Vers
 
 (1) Maréchal de Palikao, qui avait succédé le 10 août, comme
 ministre de la Guerre, au maréchal Lebœuf.
 (2) Les journaux de l'Empire affirmaient que l'affaire de la Villette
-avait été préparée par des espions prussiens.
-(3) Allusion à un autre raconte des journaux, représentant
+avait été organisée par des espions prussiens.
+(3) Allusion à un autre racontar des journaux, représentant
 Rochefort s'évanouissant aux obsèques de Victor Noir, à Neuilly.
 
 [p. 117] minuit, on me déclara qu'on ne pouvait me conduire que
-le surlendemain à Éconché. Il me fallut me contenter
+le surlendemain à Écouché. Il me fallut me contenter
 d'aller à Argentan, où j'arrivai à trois heures du matin,
-ayant perdu mes malles dans les innombrables transbordements qu'on y avait faits; je les ai fait partir de leur
-recherche, et l'on me répondit qu'on les retrouverait à Serquigny, et, que je les recevrai le lendemain. J'allai donc à
-travers la ville, j'éveillai un loueur de voitures, et à quatre
+ayant perdu ma malle dans les innombrables transbordements qu'on y avait faits; je fis partir des dépêches à sa
+recherche, et l'on me répondit qu'on la retrouvait à Serquigny, et que je la recevrais le lendemain. J'allai donc à
+travers la ville; j'éveillai un loueur de voitures, et à quatre
 heures du matin je partis. A six heures, j'étais ici. A onze
 heures j'étais debout, quoique je me fusse couché brisé de
 cette longue traite. J'allai à Rânes. Gens effrayés, tremblants, revenant de tenter d'incendier le château de
-M. Lebœuf, découragés par le dépit précipité de toute
-la jeunesse. Je cours à droite, à gauche, chez le Maire à
+M. Lebœuf, découragés par le départ précipité de toute
+la jeunesse. Je courus à droite, à gauche, chez le Maire à
 qui je réussis de mettre le feu dans le cœur, dans les
-auberges où j'éveille le courage et la haine; je n'ai pas
+auberges où j'éveillai le courage et la haine; je n'ai pas
 perdu mon temps. A huit heures, je revenais et je me
-couchais, harassé, mais heureux, m'étant n'être pas déjà vu
+couchais, harassé, mais heureux de n'être pas déjà venu
 pour rien. Je n'aurai peut-être pas de volontaires, mais
-j'ai jeté un grain d'enthousiasme qui pourra repousser. Le Maire
+j'ai jeté un grain d'enthousiasme qui pousse déjà. Le Maire
 se plaint de n'avoir pas d'ordres. Eh bien, lui dis-je,
 agissez de vous-même; votre puissance est énorme, vous
-êtes la nation, c'est en vous qu'est sa force; debout!
-Merci, me répondit-il, je commence demain. Il me saisissant les mains: Vive la France! dit-il; je voterai les paysansmême élan.
+êtes la nation, c'est en vous qu'est sa force: debout!
+Merci, me répondit-il, je commence demain. Et me saisissant les mains: Vive la France! dit-il. J'ai vu les paysans:
+même élan.
 
-... En deux jours, j'aime Abel (1) a déjà rougi et bruni,
+... En deux jours, notre Abel (1) a déjà rougi et bruni,
 il fait l'admiration de tout le monde; on se le repasse de
-lèvres en lèvres. Est-il vif! Est-il resson! Est-il aimable! Est-il
-chérissable! Et fort! Et malin! Et fière! Et de fait, il rit à
+lèvres en lèvres. Est-i vif! Est-i résous! Est-i aimabe! Est-i
+chérissant! Et fort! Et malin! Et fûté! Et de fait, il rit à
 tout le monde, court après les poules, traîne les brouettes,
-porte des paniers deux fois lourds comme lui, se baribouille
-de cerise, initie le mouvement des vaches, apporte dans ses
-chevaux: dada! demande aux domestiques des coups de baguette à son
+porte des paniers deux fois lourds comme lui, se barbouille
+de cerises, imite le meuglement des vaches, appelle les
+chevaux: dada! administre des coups de baguette à son
 
 (1) Le jeune enfant d'Édouard Moreau. Nous n'avons pas cru
 devoir supprimer ce passage, qui témoigne de l'affection sans
@@ -2935,11 +2963,11 @@ aux yeux. C'est la première fois que ma plume me sert à quelque chose.
 
 Mais, ô formalités, le nom de M. R. ayant été écrit dans l'interrogatoire, il fallut me faire aller chez lui pour me faire reconnaître, et qu'il en donne un certificat. Je sortis, et cette fois, vingt mains se tendirent vers moi. Un agent en bourgeois m'accompagna à Passy. Le beau-frère de M. R. me reconnut, et, à huit heures, j'étais mis en liberté... moyennant deux francs pour la course de l'agent. Je n'en finirais pas de vous décrire toutes mes impressions...
 
-Nous voici à la veille de la grande sortie du 30 novembre. La fameuse proclamation du général Ducrot, affichée sur les murs, fait vibrer tous les cœurs. Moreau fait partie des compagnies de guerre du bataillon de la garde nationale. Simple garde, en capote « chocolat ». Les deux lettres suivantes témoignent de l'ardent patriotisme d'Édouard Moreau. La Patrie est pour lui « la grande Idole » à laquelle il est fier de se sacrifier. Où se battit-il? A Villiers? A Bonneuil? A Champigny? Il ne le dit pas.
+Nous voici à la veille de la grande sortie du 30 novembre. La fameuse proclamation du général Ducrot, affichée sur les murs, fait vibrer tous les cœurs. Moreau fait partie des compagnies de guerre du 183e bataillon de la garde nationale. Simple garde, en capote « chocolat ». Les deux lettres suivantes témoignent de l'ardent patriotisme d'Édouard Moreau. La Patrie est pour lui « la grande Idole » à laquelle il est fier de se sacrifier. Où se battit-il? A Villiers? A Bonneuil? A Champigny? Il ne le dit pas.
 
-... Nous recevons un ordre de départ pour la nuit prochaine; il y aura, nous dit-on, une grande affaire. Renseignement recueilli à la Place: « une fois dehors, nous serons peut-être un mois sans rentrer. » Tant mieux: car je vous avoue que je commence à être écœuré de toutes les lâchetés qui commencent à s'avouer. Si nous nous rencontrons, ne passons pas l'un à côté de l'autre sans nous voir — bataillon, commandant Boudin, réuni en régiment à deux autres, sous le commandement du lieutenant-colonel
+... Nous recevons un ordre de départ pour la nuit prochaine; il y aura, nous dit-on, une grande affaire. Renseignement recueilli à la Place: « une fois dehors, nous serons peut-être un mois sans rentrer. » Tant mieux: car je vous avoue que je commence à être écœuré de toutes les lâchetés qui commencent à s'avouer. Si nous nous rencontrons, ne passons pas l'un à côté de l'autre sans nous voir — 183e bataillon, commandant Boudin, réuni en régiment à deux autres, sous le commandement du lieutenant-colonel
 
-Duval; le a des capotes couleur chocolat, et nous ressemblons assez à des cochers de bonne maison. Avec ce renseignement, vous pourrez nous apercevoir de loin. Si j'étais blessé et que nous ne fussions pas de l'autre côté des Prussiens, car on veut, je crois, tenter une trouée, je tâcherais de me faire transporter, soit chez madame de Bauvière, soit à l'ambulance du Théâtre-Français, à moins qu'on ne m'ait fourré rue Vandrezanne. En tous cas, vous trouveriez des renseignements chez le commandant, 24, rue Jacques-Cœur. Je vous dis tout cela, parce que si j'étais grièvement frappé, je voudrais vous voir. En tout cas, il y a toujours chez mon concierge deux lettres à votre adresse, que je vous prierais de faire prendre et de garder. (1) Cela soit dit une fois pour toutes; car il est possible que les plans soient dérangés et que nous rentrions tout bonnement le soir, ou que nous restions à battre la semelle aux avant-postes.
+Duval; le 183e a des capotes couleur chocolat, et nous ressemblons assez à des cochers de bonne maison. Avec ce renseignement, vous pourrez nous apercevoir de loin. Si j'étais blessé et que nous ne fussions pas de l'autre côté des Prussiens, car on veut, je crois, tenter une trouée, je tâcherais de me faire transporter, soit chez madame de Bauvière, soit à l'ambulance du Théâtre-Français, à moins qu'on ne m'ait fourré rue Vandrezanne. En tous cas, vous trouveriez des renseignements chez le commandant, 24, rue Jacques-Cœur. Je vous dis tout cela, parce que si j'étais grièvement frappé, je voudrais vous voir. En tout cas, il y a toujours chez mon concierge deux lettres à votre adresse, que je vous prierais de faire prendre et de garder. (1) Cela soit dit une fois pour toutes; car il est possible que les plans soient dérangés et que nous rentrions tout bonnement le soir, ou que nous restions à battre la semelle aux avant-postes.
 
 Lundi soir.
 
@@ -2947,16 +2975,15 @@ Contre-ordre: nous ne partons plus que dans la nuit de mardi à mercredi, à qua
 
 (1) Nous avons eu en mains ces deux lettres d'Édouard Moreau. De l'une d'elles, datée du 26 novembre 1870, nous détachons le passage suivant, nouvelle profession de foi patriotique du futur membre du Comité Central: « Nous allons enfin partir. Dans quelques jours, nous aurons eu l'honneur de risquer notre vie pour la France. Demain nous recevons nos effets de campement; après-demain nous quittons Paris au point du jour, et nous avons la promesse d'être lancés sur la ligne d'attaque, à la première bataille, qui aura lieu sous trois jours, si rien ne vient entraver nos plans... »
 
-[p. 122] pendant les longues et soulnaires factions de nuit des
+[p. 122] pendant les longues et solitaires factions de nuit des
 sentinelles perdues. Plus d'une y a mis, à l'endroit de la
-poitrine, à la place du cœur, de ces baisers adolescents
+poitrine, à la place du cœur, de ces baisers superstitieux
 auxquels elles attachent la vertu de repousser les balles.
 Moi, rien!... Je ne crois certes pas à l'utilité de ces fétiches;
 mais je crois aux sentiments qu'ils représentent... Allons,
-allons, il ne faut pas se laisser aller à ces idées. Allons,
+allons, il ne faut pas se laisser aller à ces idées; sac au dos,
 fusil chargé et en avant... mourir pour la Patrie! Il faut se
-grisser dans le culte de cette grande idée, et n'espérer de lendemain pour pouvoir te
-lendemain poser soi que si on l'a fait plus beau pour elle...
+griser dans le culte de cette grande Idole, et n'espérer de lendemain pour soi que si on l'a fait plus beau pour elle...
 Je vais me coucher pour me préparer à la fatigue. On
 nous annonce pour la nuit prochaine une marche forcée...
 Au revoir ou adieu.
@@ -2974,8 +3001,8 @@ un petit être qui est à lui seul toute sa vie et tous ses
 espoirs. C'est à lui qu'il songe. Cœur patriote et aimant,
 c'est toujours à son fils chéri qu'ira la pensée de
 Moreau, quand, déjà condamné, il s'engouffrera, avec
-ses compagnons d'infortune, dans le large portail de l'horrible
-abattoir où la plus affreuse, et la plus inmérité des
+ses compagnons d'infortune, sous le portail de l'horrible
+abattoir où la plus affreuse, et la plus imméritée des
 morts, l'attend.
 
 31 décembre 1870. — 1er janvier 1871. Minuit.
@@ -2983,7 +3010,7 @@ morts, l'attend.
 Bonne année. Oui, malgré l'affreuse crise que nous traversons, je veux saluer avec vous le nouvel an. D'ailleurs,
 c'est quand on est malheureux que l'on peut, à plus juste
 titre, former des souhaits: le moment n'est donc jamais
-mieux venu. Puisse l'année aux premières qui vient
+mieux venu. Puisse l'année dont le glas sonne emporter
 
 [p. 123] avec elle les derniers débris de nos hontes et la dernière
 étape de nos revers; puisse celle qui vient, être l'aurore
@@ -2993,56 +3020,55 @@ comme un enfant divin dans des langes victorieux, langes
 aux trois couleurs flottant enfin sur nous au souffle de la
 liberté.
 Si, de ce haut aspect, nous nous abaissons à nous, je
-vous souhaite autant de force et de santé que nous avons
+vous souhaite autant de force et de santé que vous avez
 de courage; autant de repos et de bien-être dans l'avenir
 que vous avez maintenant de fatigues et de privations;
 d'autant plus de récompense que vous en cherchez peu.
 A moi, je me souhaite tout ce qui peut être désirable
-pour Baby... Croiriez-vous que je dois encore des rêves
+pour Baby... Croiriez-vous que je fais encore des rêves
 d'avenir heureux au milieu de l'horrible cauchemar où
 j'entends sans cesse une petite voix m'appeler? — Quand
-j'y l'ai quitté, il a étendu ses petites mains vers moi, il a
-dit: Papa, papa pleurant de me voir partir; pas une
-minute de ma vie ne s'est écoulée depuis sans que je vois
-en pensée au plus affectueux enfants; et, bien, pas moment,
+je l'ai quitté, il a étendu ses petites mains vers moi, il a
+dit: Papa, papa!, pleurant de me voir partir; pas une
+minute de ma vie ne s'est écoulée depuis sans que je sois
+en proie aux plus affreuses craintes; eh bien, par moment,
 il me passe dans l'esprit et dans le cœur des éclairs illuminant un tableau d'avenir où un foyer calme et heureux nous
-réunit avec ce cher petit être sur les genoux. — Quand
-paraîs! — Il faudrait pourtant bien ne pas de choses pour renverser tout cela...
-Voyons, arrière les idées noires! Le nouvel an régénérera,
+réunit avec ce cher petit être sur les genoux — oh! l'espérance! — Il faudrait pourtant bien peu de chose pour renverser tout cela...
+Voyons, arrière les idées noires! le nouvel an régénérera,
 réparera, édifiera... Quand le Nil déborde, c'est un fléau;
 quand il est rentré dans son lit, il a laissé des bienfaits.
-Telle cette guerre; elle sera 1870 après 1870. — Il est
-notre avenir. La fortune et la fortune courent souvent
-après ceux qui les fuient; vous êtes de ceux-là; tous deux nous attendent peutêtre au bout du chemin que nous suivons, chemin qui passe
+Telle cette guerre; telle sera 1871 après 1870. — Tel sera
+notre avenir. Le bonheur et la fortune courent souvent
+après ceux qui les fuient; tous deux nous attendent peut-être au bout du chemin que nous suivons, chemin qui passe
 à travers des champs de bataille et où nous ne serons
 peut-être pas renversés...
-Voilà donc nous quitter pour cela; mais
-comme en a coutume de nous battre le rappel vers
+Je pose la plume sans vous quitter pour cela; mais
+comme on a coutume de nous battre le rappel vers
 deux heures du matin sans que nous soyons prévenus, je
 vais me coucher à tout hasard.
+
+E.
 
 [p. 124] rêves
 
 Une lettre curieuse par ses conclusions. Le patriotisme de Moreau ne rencontrerait-il pas plus d'occasions
 d'être satisfait, si, au lieu de rester dans la garde
-nationale, il prenait rang dans un régiment de l'armée
-de ligne. La question avait été débattue entre lui et le destinataire des lettres ici publiées. Décidément, Édouard
-Moreau reste simple garde au 187e bataillon.
+nationale, il prenait rang dans un régiment de l'armée. La question avait été débattue entre lui et le destinataire des lettres ici publiées. Décidément, Édouard
+Moreau reste simple garde au 183e bataillon.
 
-Je ne vous ai pas répondu au sujet du 49e de ligne. La raison est que je ne puis rendre plus de services en donnant
-une impulsion quelconque dans la garde nationale qu'en
-rang dans une escouade de ligne. Occupé à cacher encore
-rien fait de bien appréciable, j'ai plus fait déjà que je
-l'avais été noüent dans l'armée. La formation, l'habillement, l'armement de mon bataillon, son emploi actif, ma
+Je ne vous ai pas répondu au sujet du 42e de ligne. La raison est que je puis rendre plus de services en donnant
+une impulsion quelconque qu'en
+tenant simplement mon rang dans une escouade de ligne. Quoique n'ayant encore
+rien fait de bien appréciable, j'ai plus fait déjà que si j'avais été soldat d'un régiment. La formation, l'habillement, l'armement de mon bataillon, son emploi actif, sa
 présence aux avant-postes, la rectification d'une tranchée,
 le prolongement d'une autre, la résistance aux idées de
-découragement, mille détails des généraux, et d'autres
+découragement, même auprès des généraux, et d'autres
 petits détails qui m'échappent à moi-même, m'ont rendu
 bon à quelque chose. — Laissez venir quelques rayons de
-soleil et les idées me pousseront. J'ai un peu du pigeon, de
+soleil et les idées me pousseront. J'ai un peu du général, de
 l'ingénieur, du chef de partisan et du tribun; de ce
 mélange sortira un résultat, soyez-en certain, d'autant
-mieux que je n'ai rien ni orgueil ni ambition.
+mieux que je n'ai ni orgueil ni ambition.
 
 E.
 
@@ -3050,7 +3076,7 @@ résistance
 
 La capitulation est signée. (1) Nous allons voir se
 réaliser les rêves de Moreau. De ce mélange, comme
-il l'a dit, de général, d'ingénieur, de chef de partisan
+il dit, de général, d'ingénieur, de chef de partisan
 et de tribun, va se dégager le membre du Comité
 
 (1) 28 janvier 1871.
@@ -3058,11 +3084,13 @@ et de tribun, va se dégager le membre du Comité
 [p. 125] Central, bientôt commissaire civil au ministère de la
 Guerre de la Commune. La dernière lettre, le dernier
 billet d'Édouard Moreau, avant le 18 mars, est le suivant :
-février.
+24 février.
 
 J'ai pesé de tout mon poids pour fortifier cet esprit de
 résistance à outrance. (1) Si vous ne devez plus me revoir,
 je vous dis adieu.
+
+E.
 
 Ces quelques lignes disent tout l'état d'esprit de
 Moreau, à la veille de l'entrée des Prussiens. (2) Il a
@@ -3073,16 +3101,16 @@ les armes à l'occupation allemande. Il a, encore une
 fois, fait le sacrifice de sa vie...
 
 (1) Une réunion des délégués de la garde nationale avait eu lieu
-le 18 février au Tivoli-Vauxhall, où il y avait été pris la résolution
-de se porter contre l'ennemi envahisseur, au premier signal de
-l'entrée des Prussiens à Moreau fait certainement ici allusion à
+le 24 février au Tivoli-Vauxhall, et il y avait été pris la résolution
+« de se porter contre l'ennemi envahisseur, au premier signal de
+l'entrée des Prussiens ». Moreau fait certainement ici allusion à
 cette réunion à laquelle il a dû assister.
 
-(2) 1" mars 183 1. f
+(2) 1er mars 1871.
 
-a assister.
+II
 
-[blank verso — bleed-through "II LA COMMUNE" visible from facing half-title]
+LA COMMUNE
 
 [p. 129] à l'Hôtel de Ville
 
@@ -3090,7 +3118,7 @@ Lendemain du Dix-Huit Mars. Avec tout le Comité
 Central, Édouard Moreau siège à l'Hôtel de Ville. C'est
 par ce billet triomphant qu'il l'annonce. A l'heure
 tardive où il l'écrit, il vient de rédiger le long manifeste
-qui paraîtra à l'Officiel du 20 mars. Il en est seulement l'auteur. La phrase finale est dans sa manière,
+qui paraîtra à l'Officiel du 20 mars. Il en est certainement l'auteur. La phrase finale est dans sa manière,
 parfois déclamatoire. Voici ce court billet:
 
 Hôtel de Ville, 19 mars. Nuit.
@@ -3103,7 +3131,7 @@ que son père a siégé à l'Hôtel de Ville et a signé des
 décrets.
 Merci d'avoir pensé à moi.
 
-Une lettre, cette fois plus longue, écrite, comme le
+E. Une lettre, cette fois plus longue, écrite, comme le
 précédent billet, dans la nuit, après quelque orageuse
 séance du pouvoir nouveau. Édouard Moreau explique
 
@@ -3114,25 +3142,29 @@ d'après la promesse faite dans la déclaration du
 leur avait confié.
 
 ADMINISTRATION
-mars.
-matin.
+DÉPARTEMENTALE
+et
+MAIRIE DE PARIS
 
-Je vais vous dire pourquoi j'ai persisté jusqu'ici. là. Je
+25 mars.
+1 h. matin.
+
+... Je vais vous dire pourquoi j'ai persisté jusque là. Je
 suis entré définitivement dans ce courant avec un but bien
 défini, bien arrêté. Je vous ai dit un jour: « ce n'est plus
-qu'une affaire de temps mais j'ai voulu que ce temps fût
-consacré à quelque chose. On vous êtes bien avengés, ou
-vous avez du voir qu'il me fallait quelque résolution grave,
+qu'une affaire de temps », mais j'ai voulu que ce temps fût
+consacré à quelque chose. Ou vous êtes bien aveugle, ou
+vous avez dû voir qu'il me fallait quelque résolution grave,
 pour me faire sortir d'une obscurité qui est pour moi une
-sorte d'orgueil et de conscience. Je sais que dans les révolutions radicales comme celle-ci, les haines et les ambitions
-montent bientôt à la première place; je sais que le premier
+sorte d'orgueil de conscience. Je sais que dans les révolutions radicales comme celle-ci, les haines et les ambitions
+montent bientôt à la première place: je sais que le premier
 mot qu'on y oublie est celui de Fraternité, et j'ai voulu dans
-cette fournaise déchaînée au moins une étincelle. Chacun de
+cette fournaise éteindre au moins une étincelle. Chacune de
 mes minutes a été employée à rattacher un lien qui se
 brisait, chacune de mes paroles a porté une idée de conciliation. Vingt fois, par un mot, une démarche, j'ai
 empêché que le sang coulât. J'entends, par démarche, ma
-simple personne au milieu d'ouvriers, mes frères, dont je
-n'étais fait des amis. Il n'a souvent suivi que je lui prie de
+simple présence au milieu d'ouvriers, mes frères, dont je
+m'étais fait des amis. Il n'a souvent tenu qu'à un fil, sur
 la place des Vosges, que des coups de feu ne partissent.
 Lorsque je fus porté à l'Hôtel de Ville, j'essayai, dans les
 conseils, de faire faire à ce peuple que j'aime, sa grande
@@ -3144,12 +3176,14 @@ montant simple et fort au gouvernement, déposant loyalement son mandat au terme
 
 [p. 131] élections fixées, comme on m'avait porté candidat, je suis
 allé déposer publiquement ce mandat, et refuser la place
-que la Commune m'offrait. Le lendemain, j'en recevais de
+que le triomphe m'oflrait. Le lendemain, j'en recevais de
 vous le conseil. Vous voyez que nous nous entendions
 mieux que vous ne croyiez. Bref, la bourgeoisie n'a pas
 voulu faire de concessions, et vraiment, elle en devait, et
 beaucoup; elle n'a pas voulu se mettre franchement dans
-la cause populaire; son mauvais vouloir paralysera peutêtre les efforts les mieux intentionnés. Nous verrons...
+la cause populaire; son mauvais vouloir paralysera peut-être les efforts les mieux intentionnés. Nous verrons...
+
+E.
 
 à Versailles
 
@@ -3161,33 +3195,35 @@ troupes de la Commune partirent comme pour une
 promenade militaire. Le réveil devait être terrible. Mais
 Édouard Moreau était de ceux qui se croyaient sûrs du
 triomphe. Si jamais l'écriture trahit la pensée, celle
-d'Édouard Moreau, fut, ce jour-là, l'expression même de
-son enthousiasme. D'habitude maigre et mince, l'écriture est large, haute, impérative. Le de Versailles
-lance orgueilleusement ses hampes enflées en acier
+d'Édouard Moreau fut, ce jour-là, l'expression même de
+son enthousiasme. D'habitude maigre et mince, l'écriture est large, haute, impérative. Le V de Versailles
+lance orgueilleusement ses branches. On sent qu'en
 traçant cette majuscule belliqueuse, Édouard Moreau a
 songé, en même temps qu'à Versailles, à la Victoire. (1)
 Voici cette ligne:
 
 Nous partons pour Versailles. A bientôt, j'espère.
 
-(1) Voir le fac-similé, page
+E.
+
+(1) Voir le fac-simile, page 143.
 
 [p. 132] Comité Central
 
 Édouard Moreau écrit rarement. Ses multiples occupations ont tari sa plume. Voici une lettre intéressante.
 Édouard Moreau semble avoir eu une influence prépondérante dans les conseils du Comité Central, quand ce
 dernier se mit résolument en lutte avec la Commune.
-Le 3 mai, date de la lettre qu'il va suivre, Rossel est,
+Le 3 mai, date de la lettre qui va suivre, Rossel est,
 depuis le 1er, délégué à la Guerre. Le Comité Central,
 qui a accaparé presque tous les services du ministère
 de la Guerre, voit en lui un obstacle. Rossel est militaire avant tout. Il exige de la discipline. Il est fermement décidé à mettre un peu d'ordre dans le désordre
 que l'inertie de Cluseret a laissé grandir. Il brisera le
 Comité Central. J'ai raconté déjà (1) qu'à cette date du
 3 mai où écrit Moreau, me trouvant avec Rossel dans
-son cabinet, le nouveau délégué à la Guerre apercevant dans la cour un groupe des membres du Comité
+son cabinet, le nouveau délégué à la Guerre apercevant dans la cour un groupe de membres du Comité
 Central en uniforme, se retourna brusquement: « Si je
 les faisais fusiller, là, tout de suite! » dit-il. Rossel
-partit quelques jours plus tard. Et cette attitude hostile
+partit quelques jours après. Le Comité Central continua
 d'intriguer, multipliant encore l'incroyable désordre qui
 régnait dans la direction des opérations militaires.
 Édouard Moreau écrit la lettre suivante au sortir d'une
@@ -3200,22 +3236,22 @@ MINISTÈRE 3 mai 1871.
 DE LA GUERRE 2 h. du matin.
 
 Nous sortons de séance. Le Comité Central avait appelé
-à sa réunion les vingt chefs de légion de Paris; quinze sont
+à sa réunion les vingt chefs de légion de Paris: quinze sont
 
-(1) Mes Cahiers rouges, III, page
+(1) Mes Cahiers rouges, III, page 317.
 
 [p. 133] venus. Cette convocation a été faite après un arrêté pris
 par le colonel Rossel, sur une nouvelle formation qui
 porte atteinte à notre Fédération de la garde nationale. Il
 a été décidé à l'unanimité que nous irions tous demain à la
-Commune fui faire part de notre volonté, qui est:
+Commune lui faire part de notre volonté qui est:
 1° La suppression du Ministère de la Guerre.
 2° Son remplacement par nous, Comité Central.
 Nous avons résolu enfin que, si la Commune ne nous
 accordait pas cela, nous passerions outre, en lui rappelant
 qu'elle n'est pas le gouvernement, mais simplement l'administration communale, et que la garde nationale, représentée
 par nous, était la seule force de résistance légitime de Paris.
-En un mot, les hommes du 18 mars s'opposent à la Révolution qu'ils ont faite, et vont agir révolutionnairement.
+En un mot, les hommes du 18 mars reprennent la Révolution qu'ils ont faite, et vont agir révolutionnairement.
 Si la Commune accepte, je propose le décret suivant,
 pour être immédiatement affiché:
 Considérant que tous les habitants de Paris sont solidaires pour la défense de leurs foyers attaqués par une
@@ -3230,7 +3266,7 @@ Sur la proposition du Comité Central de la garde nationale, et au nom d'une ré
 armes.
 La Commune de Paris décrète:
 1° La levée en masse est prononcée.
-2° Tout citoyen français recevra des titres ou fonctions de
+2° Tout citoyen français revêtu des titres ou fonctions de
 ministre, directeur général, maréchal, amiral, général,
 colonel ou chef de corps, à quelque titre que ce soit, qui,
 dans les trois jours, n'aura pas donné son adhésion à la
@@ -3247,10 +3283,10 @@ d'espionnage, de vol de fonds publics ou d'accaparement
 de denrées alimentaires.
 5° Seront sévèrement réprimées: toute arrestation faite
 sans un mandat régulier, toute atteinte individuelle à la
-liberté individuelle et à la propriété, toute attaque calomnieuse, par voie d'écrits, au gouvernement actuel de Paris.
+liberté individuelle ou à la propriété, toute attaque calomnieuse, par voie d'écrits, au gouvernement actuel de Paris.
 6° Sont requis selon les besoins de la défense: tous les
 docteurs en médecine et officiers de santé pour le service
-des ambulances et hôpitaux, selon l'âge; tous les mécaniciens, fondeurs et fabricants pourront servir à l'armement;
+des ambulances et hôpitaux, selon l'âge; tous les mécaniciens, fondeurs et fabricants pouvant servir à l'armement;
 tous les ingénieurs et architectes pouvant être employés
 aux travaux de terrassement.
 7° Les femmes et les enfants volontaires seront employés
@@ -3272,10 +3308,19 @@ résolu.
 [p. 135] Si nous réussissons, je demande, de suite après, les élections pour la Constituante.
 Je tombe de sommeil.
 
+E.
+
 Autre mot :
+
+MINISTÈRE
+DE LA GUERRE
+
+8 mai 71.
 
 Quoi qu'il arrive prochainement, ne vous étonnez pas.
 Venez me voir : il y a du nouveau et de l'important.
+
+E.
 
 Le lendemain, 9 mai, Moreau est nommé par le Comité
 de Salut public commissaire civil de la Commune auprès
@@ -3287,19 +3332,26 @@ lettre du 3 mai, traçait un programme si minutieusement détaillé de ce qu'il 
 — inexplicable aveuglement — à réclamer les élections
 pour une Constituante!
 
-[p. 139] J'ai retrouvé, à la Société des Auteurs dramatiques,
+III
+
+L'HOMME DE LETTRES
+
+[p. 139] au Théâtre Rossini
+
+J'ai retrouvé, à la Société des Auteurs dramatiques,
 le titre de la piécette donnée par Édouard Moreau au
 Théâtre Rossini de Passy, une Pointe d'Aiguille. Cette
 comédie en un acte fut représentée, à la soirée d'ouverture du théâtre, nouvellement édifié rue de la Tour,
+76,
 le 27 mars 1867, comme le mentionne le Figaro du dit
-jour, à la rubrique « Échos des Théâtres
+jour, à la rubrique « Échos des Théâtres » :
 
-C'est Ce soir, à 7 h. 1/4, que s'ouvre le Théâtre Rossini.
+C'est ce soir, à 7 h. 1/4, que s'ouvre le Théâtre Rossini.
 Si vous prenez une voiture sur le boulevard pour aller
 assister à cette inauguration, dites au cocher:
-— A Passy, rue de la Tour,
+— A Passy, rue de la Tour, 76.
 C'est là. On joue trois pièces. Un prologue, à Passy, de
-MM. Félix Savard et Baralle; une comédie en un acte, intitulée Une Pointe d'Aiguille, de M. E. Moreau de Bauvière,
+MM. Félix Savard et Baralle; une comédie en un acte intitulée Une Pointe d'Aiguille, de M. E. Moreau de Bauvière,
 et un opéra-comique en un acte: La Dernière Vendetta, de
 MM. Émile Thierry et Schubert.
 
@@ -3309,80 +3361,85 @@ jamais été éditée? La Bibliothèque Nationale possède
 une brochure de seize pages, qui doit être un article
 de revue tiré à part et mis sous couverture, intitulée
 l'Enquête Agricole, par E. Moreau de Bauvière, 1866
-(dépôt légal 3290). Mais nulle mention que celui
-de la comédie du Théâtre Rossini!
+(dépôt légal 3290). Mais est-ce le même auteur que celui
+de la comédie du Théâtre Rossini?
 La comédie d'Édouard Moreau ne semble pas avoir
 eu beaucoup de succès, au dire du Figaro. Le Théâtre
-Rossini, construit par un ancien commerçant du quartier, fut de reste, dès son ouverture, en proie à de
+Rossini, construit par un ancien commerçant du quartier, fut du reste, dès son ouverture, en proie à de
 multiples soucis, et il dut bientôt fermer ses portes.
 De cette même époque 1867, nous possédons d'Édouard
 Moreau, qui signait alors E. Moreau de Bauvière,
-— la manuscrite, la particule et le nom qui le suivait
+— il ne supprima la particule et le nom qui la suivait
 qu'après la guerre — quelques menues œuvres poétiques, écrites sans prétention, qu'on lira cependant avec
 curiosité :
 
 Lundi, nuit, 6 mai.
 
-A Mademoiselle
+A Mademoiselle .....
 
-Si j'étais amoureux de vous,
-Dans nos heures de tête à tête
-Mon regard plus tendre et plus doux
-Sans cesse vous ferait fête.
-Si j'étais amoureux de vous,
-Viendrait une minute adorée
-Où je dirais de mes deux fous
-Qu'on ne sait pas, mais qu'on invente,
+SI J'ÉTAIS AMOUREUX DE VOUS !
+
+Si j'étais amoureux de vous,  
+Dans nos heures de tête à tête  
+Mon regard plus tendre et plus doux  
+Sans cesse au vôtre ferait fête.  
+Si j'étais amoureux de vous,  
+Viendrait une minute ardente  
+Où je dirais de ces mots fous  
+Qu'on ne sait pas, mais qu'on invente,  
 Si j'étais amoureux de vous.
 
-Si j'étais amoureux de vous,
-Au moment où la sève monte,
-En mai, mois des nouveaux époux
-Où l'on aime, à ce qu'on raconte,
-Si j'étais amoureux de vous,
-Tout comme un chat dans la gouttière
-Je penserais des mi...a...ous!...
-A toucher une âme de pierre,
+Si j'étais amoureux de vous,  
+Au moment où la sève monte,  
+En mai, mois des nouveaux époux  
+Où l'on aime, à ce qu'on raconte,  
+Si j'étais amoureux de vous,  
+Tout comme un chat dans la gouttière  
+Je pousserais des mi...a...ous!...  
+A toucher une âme de pierre,  
 Si j'étais amoureux de vous.
 
-Si j'étais amoureux de vous,
-De vos bras et de leur tendresse
-Je voudrais faire des licous
-Qui m'emprisonneraient sans cesse.
-Si j'étais amoureux de vous,
-Vos yeux aux divines caresses
-Seraient mes trésors, mes bijoux,
-Et je compterais mes richesses
+Si j'étais amoureux de vous,  
+De vos bras et de leur tendresse  
+Je voudrais faire des licous  
+Qui m'emprisonneraient sans cesse.  
+Si j'étais amoureux de vous,  
+Vos yeux aux divines caresses  
+Seraient mes trésors, mes bijoux,  
+Et je compterais mes richesses  
 Si j'étais amoureux de vous.
 
-Si j'étais amoureux de vous,
-Avec une ardeur insensée
-Peut-être serais-je jaloux
-D'un regard ou d'une pensée,
-Mais quoique vous soyez sévère,
-Je trouverais, pour être absous,
-Quelque bon moyen, je l'espère,
+Si j'étais amoureux de vous,  
+Avec une ardeur insensée  
+Peut-être serais-je jaloux  
+D'un regard ou d'une pensée,  
+Si j'étais amoureux de vous.  
+Mais quoique vous soyez sévère,  
+Je trouverais, pour être absous,  
+Quelque bon moyen, je l'espère,  
 Si j'étais amoureux de vous.
 
-Si j'étais amoureux de vous,
-Lorsque quelque désir me gagne,
-Mon esprit sens dessus dessous
-Près de vous battrait la campagne.
-Si j'étais amoureux de vous,
-Je vous exciterais peut-être,
-En motivant votre courroux,
-A me jeter par la fenêtre,
+Si j'étais amoureux de vous,  
+Lorsque quelque désir me gagne,  
+Mon esprit sens dessus dessous  
+Près de vous battrait la campagne.  
+Si j'étais amoureux de vous,  
+Je vous exciterais peut-être,  
+En motivant votre courroux,  
+A me jeter par la fenêtre,  
 Si j'étais amoureux de vous.
 
-Si j'étais amoureux de vous,
-Dans mon bras, vous berçant penchée,
-Je vous tiendrais sur mes genoux
-Souriante et demi-couchée.
-Si j'étais amoureux de vous,
-A l'heure des teintes plus grises,
-Peut-être que vers les verrous...
-Mais chut! Je ferais des... bêtises
+Si j'étais amoureux de vous,  
+Dans mon bras, vous berçant penchée,  
+Je vous tiendrais sur mes genoux  
+Souriante et demi-couchée.  
+Si j'étais amoureux de vous,  
+A l'heure des teintes plus grises,  
+Peut-être que vers les verrous...  
+Mais chut! Je ferais des... bêtises  
 Si j'étais amoureux de vous.
+
+LA GOUTTE D'ENCRE
 
 Confidence noire
 
@@ -3390,22 +3447,26 @@ Il y a des hommes pratiques.
 (Physiologie du dix-neuvième
 siècle)
 
-Ma plume a pris dans l'écritoire
-La goutte d'encre que je vois,
-Que deviendras-tu, perle noire?
-Dis-moi ce qui se passe en toi?
-Je t'obéirai, mon poète.
-Je suis le grand et le banal,
-Le blasphème et le cri de fête,
+1
+
+Ma plume a pris dans l'écritoire  
+La goutte d'encre que je voi.  
+Que deviendras-tu, perle noire?  
+Dis-moi ce qui se passe en toi?  
+Je t'obéirai, mon poète.  
+Je suis le grand et le banal,  
+Le blasphème et le cri de fête,  
 Je suis et le Bien et le Mal !
 
-Parlons de Dieu; c'est le principe.
-Veux-tu prier ou blasphémer?
-Il est: de lui tout participe;
-On doit le connaître et l'aimer.
-Il n'est pas; sage est qui le nie;
-La raison condamne la foi,
-Le mot Dieu sans rien qui l'appuie,
+2
+
+Parlons de Dieu: c'est le principe.  
+Veux-tu prier ou blasphémer?  
+Il est: de lui tout participe;  
+On doit le connaître et l'aimer. —  
+Il n'est pas: sage est qui le nie;  
+La raison condamne la foi;  
+Le mot Dieu sans rien qui l'appuie,  
 N'est qu'une couronne sans roi!
 
 IV. — « Nous partons pour Versailles! »
@@ -3416,149 +3477,161 @@ certainement été écrit le 3 avril, au
 moment où les troupes fédérées vont
 marcher sur l'Assemblée.
 Au-dessous, le fac-simile des diverses
+signatures d'Édouard Moreau.
 
-Top page, cursive: "Nous partons pour Versailles. A bientôt, j'espère."
-"E. Moreau fils du faubourien" (with a flourish),
-"E. Moreau de Bauvière",
+[Fac-similé: « Nous partons pour Versailles. A bientôt, j'espère. » Signatures: E. Moreau sire de Bauvière; E. Moreau de Bauvière; E. Moreau.]
 
-[plate — duplicate second reproduction the same Édouard Moreau facsimile (same text "Nous partons pour Versailles. A bientôt, j'espère." and signatures). Page 144.]
+3
 
-La science éclaire le monde;
-Portons son livre grand ouvert!
-Que son rayon, lueur profonde
-Brille, illumine à découvert !
-La science nous nuit, mes sœurs;
-Elle émancipe les esprits:
-Sachons éteindre les lumières,
+La science éclaire le monde:  
+Portons son livre grand ouvert!  
+Que son rayon, lueur profonde  
+Brille, illumine à découvert ! —  
+La science nous nuit, mes frères;  
+Elle émancipe les esprits:  
+Sachons éteindre les lumières,  
 Les efforts, les élans, les bruits!
 
-Chacun pour tous! C'est la devise
-Qui doit régir l'humanité.
-A chacun la part de la bise
-Et de ton pain dur, Charité!
-— Chacun pour soi. Les gueux sont drôles...
-J'ai gagné mon toit, mes habits,
-Des fourrures pour mes épaules,
+4
+
+Chacun pour tous! C'est la devise  
+Qui doit régir l'humanité.  
+A chacun la part de ta bise  
+Et de ton pain dur, Charité! —  
+Chacun pour soi. Les gueux sont drôles...  
+J'ai gagné mon toit, mes habits,  
+Des fourrures pour mes épaules,  
 Eux n'ont rien su gagner: tant pis!
 
-Quand notre pauvreté se cache
-Sous les longs plis d'un fier lambeau,
-Ne laissons jamais voir de tache
-A travers les trous du manteau!
-Je prends mon bien où je le trouve...
-Bien sot qui n'en agit ainsi
-Je suis honnête, je le prouve,
+5
+
+Quand notre pauvreté se cache  
+Sous les longs plis d'un fier lambeau,  
+Ne laissons jamais voir de tache  
+A travers les trous du manteau ! —  
+Je prends mon bien où je le trouve...  
+Bien sot qui n'en agit ainsi  
+Je suis honnête, je le prouve,  
 Rien n'est plus clair: j'ai réussi!
 
-Se marier! Courage et joie!...
-A deux c'est chercher son bonheur;
-A deux, c'est lutter dans la voie;
-A deux, c'est garder son honneur!
+6
 
-[p. 146] Un contrat. C'est une facture
-Qu'acquitte au bas chaque conjoint.
-Un nom vaut tant... Mais la future
+Se marier! Courage et joie!...  
+A deux c'est chercher son bonheur;  
+A deux, c'est lutter dans la voie;  
+A deux, c'est garder son honneur ! —  
+[p. 146] Un contrat. C'est une facture  
+Qu'acquitte au bas chaque conjoint...  
+Un nom vaut tant... Mais la future  
 Donne en plus son corps pour appoint...
 
-L'amour, c'est le sang de notre être,
-Divine association...
-L'âme de l'enfant qui va naître...
-C'est presque une création!
-— Tout se vend! Chacun est à vendre...
-Pour qui sur la place a réussi.
-Achetons; mais sachons n'en prendre
+7
+
+L'amour, c'est le sang de notre être,  
+Divine association...  
+L'âme de l'enfant qui va naître...  
+C'est presque une création! —  
+Tout se vend : l'amour est à vendre...  
+Pour qui sur la place a crédit.  
+Achetons; mais sachons n'en prendre  
 Que le plaisir... ou le profit.
 
-Je puis encor, ô mon Poète;
-Je puis encor signer d'un trait
-L'ordre au bourreau pour une tête,
-Ou viser de Jean Huss, l'arrêt!
-Tout se vend, du martyr qu'on mutile,
-Glorifiant le nom flétri,
-Avec le seul mot: Évangile,
+8
+
+Je puis encor, ô mon Poète;  
+Je puis encor signer d'un trait  
+L'ordre au bourreau pour une tête,  
+Ou viser de Jean Huss, l'arrêt ! —  
+Je puis, du martyr qu'on mutile,  
+Glorifiant le nom flétri,  
+Avec le seul mot: Évangile,  
 Faire une Croix d'un pilori!
 
-Ainsi parla la perle noire;
-Puis elle dit: Ton plan conçu,
-Écris: je serai ton histoire!
-L'œuvre, c'est l'homme à son insu!
-O juifferont de la pensée
-Prends garde, car tu resteras...
-Car, ton existence passée,
+9
+
+Ainsi parla la perle noire;  
+Puis elle dit: Ton plan conçu,  
+Écris: je serai ton histoire!  
+L'œuvre, c'est l'homme à son insu!  
+O juif-errant de la pensée  
+Prends garde, car tu resteras...  
+Car, ton existence passée,  
 Glorieux, Maudit, tu vivras!
 
 [p. 147] LA DANSE DES SOUVENIRS
 
-La pincette et la main je rêve,
-Et tout en tisonnant mon feu,
-Au souvenir qui s'en élève
-Je vais dire un dernier adieu...
-Que vois-je? là C'est ma Lisette
-Du foyer gentil farfadet
-Qui, de vapeur de cigarette
+La pincette à la main je rêve,  
+Et tout en tisonnant mon feu,  
+Au souvenir qui s'en élève  
+Je vais dire un dernier adieu...  
+Que vois-je là? C'est ma Lisette  
+Du foyer gentil farfadet  
+Qui, de vapeur de cigarette  
 Voile son visage coquet.
 
-Dansez, dansez, cher souvenir,
+Dansez, dansez (bis)  
+Dansez, dansez, cher souvenir,  
+Dansez, dansez (bis)  
+De loin mon cœur veut vous bénir!
 
-Dans dansez (bis) De loin mon mauvais cœur vous venez bénir!
-
-Lisette, il fait un temps superbe:
-A Romainville!
-Un cervelas!
-Notre nappe, à nous, c'était l'herbe,
-Et le cabinet, les lilas.
-Puis, revenant de Romainville,
-Des bottines et du corset,
-Dans l'ardeur, ma main malhabile
-Faisait craquer le lacet.
+Lisette, il fait un temps superbe:  
+A Romainville! Un cervelas!  
+Notre nappe, à nous, c'était l'herbe,  
+Et le cabinet, les lilas.  
+Puis, revenant de Romainville,  
+Des bottines et du corset,  
+Dans l'ardeur, ma main malhabile  
+Faisait craquer le lacet.  
 Dansez, dansez (bis) Dansez, mes joyeux souvenirs, etc...
 
-Te souviens-tu de la mansarde
-Avec ses refrains de gaîté,
-Et puis, le soleil qui hasarde
-Vers toi, son regard effronté?
-Lorsqu'en sa recherche indiscrète
-Il venait, baisant tes seins blancs,
-Te tutinet sur ta couchette,
+Te souviens-tu de la mansarde  
+Avec ses refrains de gaîté,  
+Et puis, le soleil qui hasarde  
+Vers toi, son regard effronté?  
+Lorsqu'en sa recherche indiscrète  
+Il venait, baisant tes seins blancs,  
+Te lutiner sur ta couchette,  
 Ah! quels cris, quels rires d'enfant!
 
 Dansez, dansez (bis) Dansez, amoureux souvenirs, etc.
 
-[p. 148] Mais un jour, où donc est Lisette?
-Où donc est-elle? Et tout se tait.
-Dernier mot de ma pâquerette,
-Ma maîtresse m'abandonnait !
-Au ciel mon étoile se cache...
-Mon triste bonheur s'envola,
-Et doucement, sur ma moustache
-Ma première larme coula...
-Dansez, dansez (bis) Vous m'avez appris à souffrir.
-Mon cœur vent encor vous bénir...
+[p. 148] Mais un jour, où donc est Lisette?  
+Où donc est-elle? Et tout se tait.  
+Dernier mot de sa pâquerette,  
+Ma maîtresse m'abandonnait !  
+Au ciel mon étoile se cache...  
+Mon triste bonheur s'envola,  
+Et doucement, sur ma moustache  
+Ma première larme coula...  
+Dansez, dansez (bis) Vous m'avez appris à souffrir.  
+Dansez, dansez (bis)  
+Mon cœur veut encor vous bénir...
 
 1867.
 E. M. DE B.
 Voici, enfin, un badinage de E. Moreau, « sire de
-Bauvière en date du « sanctissime jour de Pas-
-ques »
+Bauvière », en date du « sanctissime jour de Pasques »:
 
 En cestui sanctissime jour de Pasques
 du present an mil huit cent soixante
 et sept
 
+Damoiselle,
+
 Si, comme Platon en donne le déduict, les hommes mènent
 le mieux à fin l'avancement et progrès de leur intellect en
-entredisourant, certes bien et hautement m'est précieux et
-à proffit l'heur de vostre entretien, en quel me sont semences
-et germes de graves et doulses leçons de sapience.
-Si mêmement sont véridiques les maximes du Pythagoras
-de Samos on ses théories mathématiques des sons musicaux, bien sûrs en est-il de devroit ensuyte vostre voix,
+entrediscourant, certes bien et haullement m'est précieux et
+à profit l'heur de vostre entretien, en quel me sont semences
+et germes de graves et doulces leçons de sapience.
+Si mêmement sont véridiques les maximes de Pythagoras
+de Samos en ses théories mathématiques des sons musicaux, bien m'en est de dévotement escouter vostre voix,
 laquelle j'infère en mon intérieur pour sa successivité des
 cycles concentriques agités en l'air.
-Point ne vous puis éclairer en tout cela comme fait
-Maitre Alcofribas Nasier l'abstracteur de quinte-essence et
-très sçavant dits du grant Gargantua Pantagruel; c'est son
-fils Pantagruel; mais, après lui, vous répétrerai: « il faut
-ouvrir la boite pour en tirer la drogue, et briser l'os pour
+Point ne vous puis éclaircir en tout cela comme faict
+Maitre Alcofribas Nasier l'abstracteur de quinte-essence en
+son livre des faicts et dits du géant Gargantua et de son
+fils Pantagruel; mais, après lui, vous répéterai: « Il faut
+ouvrir la boîte pour en tirer la drogue, et briser l'os pour
 
 [p. 149] en sucer la moëlle. » Cela dict à l'occasion des paroles non
 idoines à exprimer la pensée par le menu.
@@ -3571,25 +3644,29 @@ roy escrivit icelle sentence de sa propre main.
 Sur ce, veuillez me donner licence baiser à force respect
 et amitié vostre main, et je prie messire Dieu qu'il vous
 tienne en joye et vous ait en sa très sainte garde.
-De votre Grâce et Beauté le dcvôt et fidèle féal
+De votre Grâce et Beauté le dévôt et fidèle féal
 
-E. More AU Sire DE Bauvière
+E. MOREAU
 
-dévot et fidèle féal
+Sire DE BAUVIÈRE
 
-[blank verso — faint bleed-through a later chapter title "VI L'ABATTOIR" visible]
+IV
 
-[p. 153] La défaite frappe Édouard Moreau comme un coup
+LE CHATELET
+
+[p. 153] défaite
+
+La défaite frappe Édouard Moreau comme un coup
 de foudre. Le 3 mai, il rêvait d'une Constituante.
-Le 21 mai, l'armée de Versailles est à Paris. Une portée
+Le 21 mai, l'armée de Versailles est à une portée
 de fusil de son cabinet de chef du bureau des renseignements au ministère de la Guerre. J'ai devant
 moi, au moment où j'écris, l'enveloppe d'une lettre qui
 lui est adressée, en mai, par un journaliste étranger
 venant aux nouvelles, et qui porte comme suscription:
-« Monsieur Moreau, délégué à la Fédération, au Ministère de la Guerre, 98, rue Saint-Dominique-Saint-
+« Monsieur Moreau, délégué à la Fédération, au Ministère de la Guerre, 90, rue Saint-Dominique-Saint-
 Germain. » Édouard Moreau, qui reçoit tous les jours
-des ses reporters — le mot était déjà en circulation —
-des rapports circonstanciés, n'a pas encore appris que cent soixante-dix mille hommes attendent l'heure de se précipitent sur Paris, et que, si vaillante que soit la
+de ses reporters — le mot était déjà en circulation —
+des rapports circonstanciés, n'a pas encore appris que cent soixante-dix mille hommes attendent l'heure de se précipiter sur Paris, et que, si vaillante que soit la
 résistance, la Commune est d'avance vaincue, et la
 Constituante reléguée dans la plus lointaine nuit.
 Si la défaite surprend Moreau, les incendies, qui
@@ -3602,7 +3679,7 @@ que tout le monde du reste a quitté. (1) Avec ses amis
 Gouhier et Gaudier, ses collègues, il va de l'Hôtel de
 Ville à la rue Basfroi, où siègent les membres du
 Comité qui n'ont pas abandonné la lutte. Il semble
-qu'il se soit employé et dans tous les ordres à chercher un
+qu'il se soit employé de toutes ses forces à chercher un
 terrain de conciliation entre la Commune et le Gouvernement de Versailles. On ne le rencontre pas à la vérité,
 de sa personne, à la Ligue des Droits de Paris, qui
 siège en permanence et qui porte ses efforts vers un
@@ -3614,23 +3691,24 @@ ces suprêmes démarches. (2)
 Moreau est, le mercredi, à la mairie du onzième
 arrondissement, place de la Roquette, où se sont
 transportés les membres de la Commune, après que
-l'Hôtel de Ville eut été livré aux flammes. Il c'est là,
+l'Hôtel de Ville eut été livré aux flammes. Et c'est là,
 vers deux heures, qu'une scène tragique se déroule.
 Moreau arrive place de la Roquette au moment même
 où l'on vient d'arrêter Beaufort. (3) Charles de Beaufort,
 
 (1) Mes Cahiers rouges, VII, page
+60.
 (2) Voir Histoire de la Ligue Républicaine des Droits de Paris, par
-André Lefèvre (Paris, Charpentier, 1881), pages 24 et suivantes. Les
+André Lefèvre (Paris, Charpentier, 1881), pages 293 et suivantes. Les
 noms des membres du Comité Central qui se mettent en rapport
-avec la Ligue ne sont pas publiés dans ce livre. Mais, le procèsverbal manuscrit des séances de la Ligue pendant la Semaine de
+avec la Ligue ne sont pas publiés dans ce livre. Mais, le procès-verbal manuscrit des séances de la Ligue pendant la Semaine de
 Mai, que je possède, mentionne ces noms. Gouhier et Grélier,
 amis de Moreau.
-(3) Mes Cahiers rouges, II, pages 187 et suivantes.
+(3) Mes Cahiers rouges, II, pages 137 et suivantes.
 
 [p. 155] son cousin. Il le voit sortir de la boutique de la rue
 Sedaine, où Beaufort vient de passer devant une cour
-martiale présidée par le colonel Goïs. Delescluze est là,
+martiale présidée par le colonel Gois. Delescluze est là,
 monté sur un banc, qui cherche à apaiser les fureurs.
 Moreau se précipite vers lui. « Sauvez-le. Il est innocent.
 Je le jure. » Mais Beaufort est déjà en route vers la
@@ -3644,25 +3722,25 @@ Où va-t-il? (1) Il est rentré dans le quatrième
 arrondissement, occupé depuis la veille par les troupes.
 Il ne se cache pas. On dirait qu'il a fait, une
 dernière fois, le sacrifice d'une existence qui désormais lui est à charge. Où sont-ils, ses beaux rêves
-du siège, quand, garde au 187e bataillon, fier d'avoir
-sa capote « chocolat il découvrait qu'il y avait en lui
-« l'étoffe d'un général et d'un tribun Tribun, il l'a
+du siège, quand, garde au 183e bataillon, dans
+sa capote « chocolat », il découvrait qu'il y avait en lui
+« l'étoffe d'un général et d'un tribun »? Tribun, il l'a
 été. Général, pour le moins commissaire civil à la
 Guerre. Tous les grands mots qu'il a prononcés, aux
 jours du triomphe, lui reviennent à la mémoire. Et sa
 belle proclamation du 19 mars, le jour de la grande
 victoire, quand il disait au peuple: « Mon maître, tu
 t'es fait libre. Obscurs il y a quelques jours, nous
-allons rentrer obscurs dans les rangs, et montrer aux
+allons rentrer obscurs dans tes rangs, et montrer aux
 
-(1) Maxime Du Camp (Voir Convulsions, IV, page 110), qui a été
-très bien renseigné sur Édouard Moreau, dit qu'il fut arrêté le 26 mai,
-vers le mercredi 28, mais le jeudi 27, que Moreau rentra dans
+(1) Maxime Du Camp (Voir Convulsions, IV, page 101), qui a été
+très bien renseigné sur Édouard Moreau, dit qu'il fut arrêté le 26.
+Ce n'est pas, d'après le témoignage de la personne qui l'accompagnait, le vendredi 26, mais le jeudi 25, que Moreau rentra dans
 le quatrième arrondissement. Il fut arrêté dès qu'il eut mis le
 pied chez lui, rue de Rivoli, 10, vers midi.
 
 [p. 156] gouvernants que l'on peut descendre, la tête haute, les
-marches de son Hôtel de Ville, avec la certitude de
+marches de ton Hôtel de Ville, avec la certitude de
 trouver au bas l'étreinte de ta loyale et robuste
 main. » (1) L'Hôtel de Ville! Le voilà, flambant comme
 une gigantesque fournaise, jetant au ciel des nuages de
@@ -3680,20 +3758,17 @@ adresse est connue. Il passe le seuil. Il n'est pas seul.
 Une personne dévouée, celle à qui sont adressées les
 lettres reproduites ici, l'accompagne. Ils montent, ne
 restent qu'un instant, assez cependant pour se souvenir,
-causer du meurtre de la veille. Ils redescendent aux
-jours du triomphe. Ils reviennent à la mémoire. Et sa
-belle proclamation du 19 mars, le jour de la grande
-victoire, grand, mince, élégant dans son uniforme de capitaine
+causer du meurtre de la veille. Ils revoient Beaufort, grand, mince, élégant dans son uniforme de capitaine
 d'état-major... Où est-il? Où a-t-on jeté son cadavre?...
-Ils descendent, entrent chez le concierge pour échanger
+Ils descendent, entrent chez le concierge pour déposer
 les clefs de l'appartement... Les soldats... Un sergent
 et une dizaine d'hommes... « M. Édouard Moreau? Où
 demeurez-vous? Montons... Je vous arrête. »
-Une rapide perquisition. En route... Le groupe, soldats et prisonniers Les deux prisonniers, Édouard
+Une rapide perquisition. En route... Le groupe, soldats et prisonniers — les deux prisonniers, Édouard
 
 (1) Voir l'Officiel du 20 mars 1871. Moreau, que ses collègues du
 Comité Central avaient délégué à l'Officiel, rédigea entièrement ce
-beau manifeste, ni aussi plusieurs des autres affiches qui suivirent.
+beau manifeste, et aussi plusieurs des affiches qui suivirent.
 
 [p. 157] Moreau et la personne qui l'accompagne — se dirige
 vers l'Hôtel de Ville, enveloppé de fumée et de flammes.
@@ -3706,10 +3781,8 @@ Devant une table, quatre officiers. C'est à peine si les
 deux prisonniers attendent quelques minutes. On les
 interroge. « Vous êtes monsieur Édouard Moreau, de
 la Commune? — Non, du Comité Central. — C'est
-la même chose. » Des mots à l'oreille, entre juges. Puis à la personne: « Quelle est votre
-nom, madame, dès à la vôtre, entre juges. —
-« Encore une fille d'Ève! Allons, passez. » C'est tout.
-Tous les deux sont poussés vers la scène. Moreau
+la même chose. » Des mots à l'oreille, entre juges. Puis, à la personne qui ne quitte pas Moreau: « — Encore une fille d'Ève! Allons, passez. » C'est tout.
+Tous les deux sont poussés vers la sortie. Moreau
 allume une cigarette, sans mot dire. Un officier, un
 colonel, s'approche. Il s'adresse à la personne qui se
 tient près de Moreau: « Que faites-vous ici? Allons,
@@ -3723,7 +3796,7 @@ reste... » Mais, non. Le colonel commande durement:
 la caserne Lobau
 
 — Je ne sais comment — me disait ce témoin de la
-dernière heure d'Édouard Moreau — je me suis encore
+dernière heure d'Édouard Moreau — je me suis retrouvée
 sur la place, au pied de la façade du théâtre. Autour
 de moi, des gens criaient « à mort! » menaçant du poing
 les prisonniers, parqués, comme des bêtes fauves, dans
@@ -3735,27 +3808,30 @@ Il m'a certainement reconnue depuis quelques instants,
 car, dès que je l'aperçois, je remarque qu'il a les yeux
 fixés sur moi. Il se lève, me fait un signe... Je le regarde
 toujours. Une bousculade me rejette en arrière.
-Pendant la foule, une file d'hommes qu'on emmène,
-entourée de soldats. « — Où vont-ils? demandai-je
-à une femme, près de moi. — A Lobau. On va les fusiller
-là-bas, dès qu'ils y sont. Je ne vois plus monsieur Moreau... Je
+Fendant la foule, une file d'hommes qu'on emmène,
+entourés de soldats. « — Où vont-ils? demandai-je
+à une femme, près de moi. — A Lobau. On va les fusiller. » Je regarde... Je ne vois plus monsieur Moreau... Je
 restai là longtemps... Une dernière fois, n'allais-je pas
 le voir, quand il passerait, dans la file des condamnés...
 J'attendis... Rien... Je me sentais défaillir... Je courus
 vers la porte de la caserne Lobau... Je n'entendis que
 l'affreuse fusillade... Je ne sais plus rien... Personne
-n'a plus rien su... Pendant des mois, je crus dit que,
+n'a plus rien su... Pendant des mois, je me suis dit que,
 peut-être, il avait pu s'échapper de cet enfer... qu'il
 était caché quelque part... qu'il était retourné à
 Londres... qu'il embrassait peut-être, au moment où je
 songeais, cet enfant qu'il chérissait par dessus tout...
-J'écrivis partout. A M. Bonvalet, le maire du troisième
-arrondissement, qui me répondit beaucoup... On m'a fait
+J'écrivis partout... A M. Bonvalet, le maire du troisième
+arrondissement, qui l'estimait beaucoup... On me fit
 espérer longtemps... Mais il fallut bien abandonner
 tout espoir... Où a-t-il été déposé, après l'affreuse
-mort?... Oh! l'horrible destin...
+mort?... Oh! l'horrible destin......
 
-[scan artifact — two-page-spread view showing leaf 0440 (p.161 half-title [p. 163] LE DÉCRET DES OTAGES") on left and beginning leaf 0444 (p.163 content) on right]
+AUTRES DRAMES
+
+I
+
+[p. 163] LE DÉCRET DES OTAGES
 
 rédigé par Protot
 
@@ -3787,108 +3863,111 @@ me dit Protot, qui était alors
 délégué à la Justice —
 nous étions en séance depuis une
 demi-heure — il était dix heures environ — quand Chardon
-entra. Il était en uniforme de colonel. Membre de la Commune (du par le treizième arrondissement), Chardon avait
-accompagné les bataillons fédérés qui avaient tenté d'atteindre Versailles par le plateau de Châtillon. Extraordinairement ému, les yeux pleins de larmes, Chardon annonça
+entra. Il était en uniforme de colonel. Membre de la Commune élu par le treizième arrondissement. Chardon avait
+accompagné les bataillons fédérés qui avaient tenté d'atteindre Versailles par le plateau de Châtillon. Extraordinairement ému, les yeux gros de larmes, Chardon annonça
 que Duval avait été fusillé, dans la matinée, par l'ordre du
 général Vinoy. Les détails de l'exécution de Duval et de
 deux officiers de son état-major, au Petit Bicêtre, avaient
 été apportés à Chardon par un prisonnier, échappé on ne
 sait comment. Des cris de colère et de vengeance éclatent.
-Tout le monde est debout... « Il faut les tuer tous, dit-on.
-Les représailles, fusiller, nous aussi. » Les propositions les plus
-violentes sont émises. Rigault veut qu'on fusille l'archivêque, arrêté la veille, Mgr Darboy, le pape, l'on fusille les
+Tout le monde est debout... « Il faut les venger... Il faut, en
+représailles, fusiller, nous aussi. » Les propositions les plus
+violentes sont clamées. Rigault veut qu'on fusille l'archevêque, arrêté la veille, détenu à Mazas... que l'on fusille les
 curés et les jésuites arrêtés en même temps que lui. « Il
-faut ouvrir les prisons au peuple, lui fera justice », crie quelqu'un, et lui
-amener les détenus communs. Pendant que nous amis
-prenaient leur repas, je transcrivis le décret, tel qu'il parut
-le lendemain à l'Officiel. Le manuscrit était sans une rature.
-Nous regagnâmes l'Hôtel de Ville. Dès mon entrée en séance,
-je remis mon projet de décret au président. Il était environ
-
+faut ouvrir les prisons au peuple, qui fera justice », crie
+quelqu'un. Le tumulte et la fureur sont au comble...
+Je demande la parole. C'est à grand peine que je parviens
+à obtenir quelque silence. Je représente à la Commune
+l'énorme responsabilité qu'elle va endosser, si elle ne résiste
+pas au courant de violences vers lequel on cherche à l'entraîner. « On ne répond pas, dis-je, au massacre par le
 [p. 165] massacre. Nous ne pouvons pas violer le droit des gens. Il
-faut agir légalement. » La salle est trémissante. « Rasloul
+faut agir légalement. » La salle est frémissante. « Rastoul
 me crie: « Alors, si on continue à nous tuer, nous continuerons à ne faire que de la légalité. » Je lui réponds: « On
 peut être terrible avec ses ennemis en restant justes et
-humains... Du reste, il n'y a pas dans nos prisons que des
+humains... Du reste, il n'y a pas dans les prisons que des
 ennemis de la Commune, il s'y trouve des gens
 dénoncés, qui peuvent être des innocents... Ce que
 nous pouvons faire, c'est prendre une résolution légale,
-rédiger, discuter et adopter, si nous l'approuvons, une proposition qui statue un mode de représailles, tout en restant
+rédiger, discuter et adopter, si nous l'approuvons, une proposition qui institue un mode de représailles, tout en restant
 dans les limites du droit. »
 Mes collègues m'ont écouté presque sans interrompre.
 Certains m'approuvent franchement. « Protot a trouvé la
-vraie solution dit Avrial. Delescluze quitte sa place,
+vraie solution », dit Lefrançais. Delescluze quitte sa place,
 vient à moi, me donne l'accolade. « Il nous faut, dit Delescluze, charger le citoyen Protot, notre délégué à la Justice,
 le plus compétent de nous dans les questions de droit, de
 rédiger un projet de décret, qu'il nous soumettra à la prochaine séance. Afin d'en terminer sans retard, je propose
-de clore cette séance et de fixer la prochaine à une heure
+de clore notre séance et de fixer la prochaine à une heure
 du matin. Le citoyen Protot aura le temps de rédiger son
 projet. Nous nous en remettons entièrement à lui... » La
 séance est levée au milieu d'une extrême agitation...
 
 Sur la place de l'Hôtel-de-Ville, je suis rejoint par des amis
-qui attendaient la fin de la séance. Bricon, Fontaine, Dessesquelle. (1) Je les suis rapidement au courant. Tous quatre,
+qui attendaient la fin de la séance. Bricon, Fontaine, Dessesquelle. (1) Je les mets rapidement au courant. Tous quatre,
 nous nous dirigeons vers les Halles, pour nous y réconforter. Chemin faisant, je songeais à mon décret. Quand
 nous entrâmes au restaurant du Père Tranquille, la rédaction
-était tout entière dans mon cerveau. Pendant que nos amis
+était tout entière dans mon cerveau. Pendant que mes amis
 prenaient leur repas, je transcrivis le décret, tel qu'il parut
 le lendemain à l'Officiel. Le manuscrit était sans une rature.
 Nous regagnâmes l'Hôtel de Ville. Dès mon entrée en séance,
 je remis mon projet de décret au président. Il était environ
 
 (1) Bricon, Dessesquelle, attachés à la délégation à la Justice.
-Fontaine, qui devait être nommé (29 avril) directeur des Domaines.
+Fontaine, qui devait être nommé (12 avril) directeur des Domaines.
 
 [p. 166] deux heures du matin. Le président en donna lecture à
 l'assemblée, très nombreuse, très calme. Le projet fut adopté
 à l'unanimité. Les procès-verbaux de la Commune, qui sont
 à Carnavalet, font erreur, quand ils disent que le projet fut
-proposé par Delescluze. Ils connaîtront une autre erreur en
-disant que Chardon lui une lettre annonçant la mort de
+déposé par Delescluze. Ils commettent une autre erreur en
+disant que Chardon lut une lettre annonçant la mort de
 Duval. Chardon parla. Il ne lut aucune lettre. Il parla, tout
 en pleurs, et c'était un spectacle poignant que ce colosse,
-en uniforme de colonel, l'écharpe rouge barrant la large
+en uniforme de colonel, l'écharpe rouge barrant le large
 torse, pleurant comme un enfant, pendant, qu'à travers ses
 sanglots, il nous disait la mort de l'un des plus héroïques
 soldats de notre révolution.
 Voilà comment fut rédigé, et voté, le décret des otages.
 Versailles fut tenu en respect jusqu'au milieu de mai par la
 menace du talion. Il ne recommença ses assassinats que
-lorsque la trahison de la minorité de la Commune lui ont
+lorsque la trahison de la minorité de la Commune lui eut
 ouvert les portes de Paris. A la séance du 17 mai, Urbain,
 poussé par Montaut, agent de Versailles, réclama l'exécution
 de dix otages dans les vingt-quatre heures. Je combattis la
 proposition Urbain et la fis repousser. Rigault s'apaisa
 lorsque je lui eus fait remarquer que nous n'avions pas un
-seul prisonnier de M. Thiers désirât sauver...
+seul prisonnier que M. Thiers désirât sauver...
 
 les procès-verbaux
 
 Voici maintenant l'extrait des procès-verbaux manuscrits de la Commune, séance du 5 avril:
 
-Le citoyen Chardon lui une lettre, pour annoncer que le
+Le citoyen Chardon lit une lettre, pour annoncer que le
 citoyen Duval, général de la Commune, a été fusillé par les
 Versaillais.
 Le citoyen Delescluze dépose sur le bureau la proposition
 suivante :
+(Ici le texte du décret des otages)
+
 Le citoyen Delescluze ayant demandé l'urgence, la Commune adopte sans discussion le décret à l'unanimité.
 
-[p. 167] A peine dix lignes, c'est tout ce que disent les procèsverbaux sur les deux importantes séances de la nuit du
+[p. 167] A peine dix lignes, c'est tout ce que disent les procès-verbaux sur les deux importantes séances de la nuit du
+4 au 5 avril.
 Pas un mot de Protot, qui rédigea le décret.
 On s'explique que Lissagaray, dans son Histoire de
 la Commune de 1871, édition Dentu, page 199, ait
 écrit: « Le 5, Delescluze déposa un projet, et à l'unanimité, on décréta que tout prévenu de complicité avec
-Versailles, etc... ». Lissagaray a consulté les procèsverbaux, qui l'ont induit en erreur.
+Versailles, etc... ». Lissagaray a consulté les procès-verbaux, qui l'ont induit en erreur.
 
-[blank verso — bleed-through "LA MORT DE DELESCLUZE" visible]
+II
+
+LA MORT DE DELESCLUZE
 
 [p. 171] J'ai raconté (Cahier VII, pages 97 et suivantes),
 comment Delescluze, dans l'après-midi du jeudi 25 mai,
 fut arrêté, à la porte de Vincennes, par les fédérés,
-qui imprimèrent et le conduisirent, entre des gardes,
+qui l'injurièrent et le conduisirent, entre des gardes,
 baïonnette au fusil, dans un débit de la place de la
-Nation. De retour à la mairie du onzième arrondissement, Delescluze, accablé de douleur, à la nouvelle
-qu'il ne se faire tuer à la barricade du Château-d'Eau.
+Nation. De retour à la mairie du onzième arrondissement, Delescluze, accablé de douleur et de honte, alla se faire tuer à la barricade du Château-d'Eau.
 Après avoir lu notre récit, le citoyen Louis Pindy,
 ancien membre de la Commune, élu par le troisième
 arrondissement, gouverneur militaire de l'Hôtel de Ville,
@@ -3906,10 +3985,10 @@ Monsieur,
 Je viens de lire le septième Cahier rouge du citoyen
 Maxime Vuillaume, et comme je ne suis pas entièrement
 
-[p. 172] d'accord avec la version qu'il tiendrait d'Arnold, relativement aux faits qui ont précédé, et peut-être même la mort
+[p. 172] d'accord avec la version qu'il tiendrait d'Arnold, relativement aux faits qui ont précédé, et peut-être amené la mort
 de Delescluze, je tiens à vous apporter, en vous laissant la
-liberté de la publier si vous le jugez utile, le témoignage, on
-ne peut plus succinct, d'un acteur, en tout cas d'un témoin,
+liberté de le publier si vous le jugez utile, le témoignage, on
+ne peut plus succinct, d'un acteur, en tous cas d'un témoin,
 de ces faits.
 Quinze à vingt membres de la Commune étaient réunis
 dans la pièce servant de bureau à Delescluze, lorsque j'y
@@ -3924,40 +4003,41 @@ prussien, qui se trouvait au delà de Vincennes, et lui
 demanderaient d'intervenir auprès du Gouvernement de
 Versailles pour obtenir la cessation des massacres dans
 Paris.
-De notre côté, nous promotions de faire cesser le feu, et
+De notre côté, nous promettions de faire cesser le feu, et
 nous nous engagions à nous livrer sans autres conditions
 à la merci des Versaillais.
-Espoir puéril, enfantin et l'on veut, et certes, notre confiance au succès de cette démarche était bien limitée, mais
-nous ne pouvions faire plus que de nous montrer nousmêmes pour tâcher de sauver un plus grand nombre de
+Espoir puéril, enfantin si l'on veut, et, certes, notre confiance au succès de cette démarche était bien limitée, mais
+nous ne pouvions faire plus que de nous sacrifier nous-mêmes pour tâcher de sauver un plus grand nombre de
 victimes.
-Les paroles du Vaillant et Vermorel faisaient perdre la
+Je ne puis dire si Vaillant et Vermorel faisaient partie de la
 délégation, ainsi que l'écrit Vuillaume, d'après Arnold;
 mais, au moment de partir, Delescluze demanda à être
 remplacé comme délégué à la Guerre, et il me proposa
-d'accepter cette fonction; je me récusai énergiquement,
+d'accepter cette fonction; je me récriai énergiquement,
 avançant que d'autres étaient mieux qualifiés que moi pour
 endosser une pareille responsabilité.
-Quelques-uns me répondit par une formule grossisière, et finalement, Delescluze signa ma nomination,
-approuvée, ou du moins non combattue par mes collègues
+Je proposai Eudes, qui me répondit par une énorme grossièreté, et, finalement, Delescluze signa ma nomination,
+approuvée, ou du moins non combattue par nos collègues
 présents.
 N'ayant pas été à la porte de Vincennes, je laisse, à ceux
 
 [p. 173] qui en ont parlé, la responsabilité de leurs dires, mais voici
-comment les choses se sont passées au moment où Delescluze, profondément accablé par l'outrage qu'il venait de
-subir, courbait tristement sa pauvre tête blanche, répétant avec amertume: « Ils n'ont traité de lâche! »
+comment les choses se sont passées au retour:
+Delescluze, profondément accablé par l'outrage qu'il venait de
+subir, courbait tristement sa pauvre tête blanche, répétant avec amertume: « Ils m'ont traité de lâche! »
 Comme j'insistais, afin d'avoir des détails sur les motifs
 avancés par les gardes nationaux de la porte de Vincennes
-pour expliquer leur observation, Delescluze me dit textuellement: « Ils n'ont demandé un laissez-passer de nous... »
+pour expliquer leur obstruction, Delescluze me dit textuellement: « Ils m'ont demandé un laissez-passer de vous...
 — De moi? Mais à quel titre? — Parce que je leur ai dit que
-nous me remplaciez à la Guerre... »
+vous me remplaciez à la Guerre... »
 En même temps, et je m'étonne qu'Arnold ne s'en soit pas
 souvenu, il répétait lui-même à d'autres membres, mes
 collègues, qui s'informaient: « Ils ont exigé un ordre de
 Pindy. »
 Alors, profondément impressionné par le spectacle de la
-douleur de notre vénérable doyen, et fortuit contre la criminelle sottise de ceux qui l'avaient mis dans cet état, je
-m'écriai: « Je vais vous accompagner, Delescluze, et, puisqu'ils veulent un ordre de mon nom, je leur le signerai, s'il
-le faut, de la pointe de mon sabre... (l'infatuante peut-être,
+douleur de notre vénérable doyen, et furieux contre la criminelle sottise de ceux qui l'avaient mis dans cet état, je
+m'écriai: « Je vais vous accompagner, Delescluze, et, puisqu'ils veulent un ordre de moi, je le leur signerai, s'il
+le faut, de la pointe de mon sabre... (fanfaronnade peut-être,
 mais j'avais 30 ans, et du sang vif dans les veines). Nommez
 Parent (1) à ma place; je vais prendre des mesures pour
 vous faire livrer passage. »
@@ -3967,17 +4047,18 @@ dormaient à côté de leurs chevaux, sur le trottoir, en face
 de la mairie.
 Tout me porte à croire que c'est en ces moments que
 Delescluze écrivit la lettre d'adieu à sa sœur.
-Quand je revins, il se leva, l'air résigné, ennuit son pouvoir
+Quand je revins, il se leva, l'air résigné, remit son pouvoir
 à Parent, et, à la porte de la mairie, monta dans le fiacre où
 l'attendait le secrétaire de Washburne.
 
 (1) Parent était mon chef d'état-major à l'Hôtel de Ville (Note de
 Pindy).
 (2) Malroux (lieutenant-colonel), directeur de la cavalerie à la
+Guerre (16 mai).
 
 [p. 174] Les cavaliers, placés sur deux rangs, allaient entourer la
 voiture; j'étais à cheval, prêt à donner le signal du départ,
-lorsque Arnold, oui, Arnold, lieu empressée, me notifia que
+lorsque Arnold, oui, Arnold, très empressé, me notifia que
 ma présence là-haut était réclamée par Parent, comme
 urgente. Comme je refusais de croire à la nécessité
 d'ajourner notre départ, il en fit juge Delescluze, qui me
@@ -3986,7 +4067,7 @@ dit, en sortant de la voiture: « Oui, restez, nous n'avons rien
 main, ainsi qu'à Arnold, et tourna l'angle de la mairie et du
 boulevard Voltaire.
 Je ne me doutais pas qu'il allait chercher la mort.
-Quelques minutes plus tard, Theisz et Vermorel, amers
+Quelques minutes plus tard, Theisz et Vermorel, armés
 chacun d'un fusil, m'ayant aperçu, vinrent me demander
 pourquoi je n'étais pas sur la route de Vincennes, je leur
 répondis rapidement que Delescluze avait renoncé à l'affaire
@@ -3994,12 +4075,13 @@ et qu'il m'avait quitté devant la mairie.
 Ils se mirent à sa recherche, le virent mourir, et l'on
 ramena Vermorel blessé.
 Si, comme je l'espère, je parviens à publier mes Souvenirs,
-ils renfermeront plus de détails ayant trait aux faits icidessus, et à d'autres qui se produisirent en cette même
-nuit. Mon désir, en vous écrivant, n'a été que
+ils renfermeront plus de détails ayant trait aux faits ci-dessus, et à d'autres qui se produisirent en cette même
+journée du 25 mai. Mon désir, en vous écrivant, n'a été que
 d'apporter un peu de lumière sur les derniers moments de
 notre cher martyr Delescluze.
 Recevez, Monsieur le Directeur, les salutations empressées
-d'un vieux communard.
+d'un vieux communard,
+
 Louis PINDY, essayeur juré.
 
 La lettre de Pindy apporte une curieuse contribution
@@ -4019,28 +4101,30 @@ la Commune et Versailles. » J'ai déjà dit qu'Arnold,
 interrogé par moi, n'avait pu se souvenir du nom de
 l'intermédiaire.
 
-(1) Mes Cahiers rouges, IV, page 40, et VII, page
+(1) Mes Cahiers rouges, IV, page 40, et VII, page 101.
 
-[blank verso — faint bleed-through "III LE MUR" visible]
+III
+
+LE MUR
 
 14 [p. 179] janvier 1911. Rendez-vous a été pris, rue du Repos,
 chez Monsieur F., qui fut, pendant de longues années,
 à la tête d'une des grosses maisons de construction de
 monuments funéraires. Monsieur F. était là en 1871. Il a
 été témoin. Il a vu ensevelir, au pied du Mur, les fusillés
-du dimanche. Les 147 informés passés par les armes
-là-haut, sur le tertre fameux. Très correspondant, dont
+du dimanche. Les 147 infortunés passés par les armes
+là-haut, sur le tertre fameux. Un correspondant, dont
 j'ai trouvé la lettre parmi toutes celles qui me furent
 adressées, après la publication des Cahiers rouges, a
 bien voulu me présenter à Monsieur F. Tous trois, nous
 gravissons la rude côte qui conduit au Mur. Chemin
 faisant, Monsieur F., un vert vieillard, dont nous avons
-peine à suivre les jambes rapides, nous nomme les
+peine à suivre les enjambées rapides, nous nomme les
 tombes célèbres, celles qu'il a construites, ou réparées,
 dans sa longue existence de maître marbrier. Nous
 voici sur la hauteur, où les tombeaux tout neufs se
 pressent. Cette partie élevée de la nécropole était
-descrte en 1871. De place en place s'ouvraient là des
+déserte en 1871. De place en place s'ouvraient là des
 trous béants, ouvertures de carrières abandonnées.
 Du côté est, derrière le tertre qui fait face au Mur,
 
@@ -4053,10 +4137,7 @@ le fond, comme le rideau de pierre de la scène
 tragique.
 Oui,
 nous dit Monsieur F. Ils sont là... Là où je
-frappe
-le vieillard frappait du pied la terre durcie
-—
-
+frappe — le vieillard frappait du pied la terre durcie —
 à deux mètres de profondeur... C'est là qu'ils ont été
 inhumés. Et, comme pour les morts de Buzenval, on a
 noyé de goudron les cadavres... C'est le lundi matin qu'on
@@ -4066,16 +4147,16 @@ un ami, quand l'employé de la Conservation arriva... Il
 me dit qu'on allait mettre en terre des hommes fusillés
 la veille. Je me disposais à sortir, quand mon ami
 manifesta le désir de m'accompagner. Il me suivit. Nous
-montons, tous deux... « Mais... non côté... » Vous savez, il
-dis-je, pour vote cela, il faut avoir le cœur solide ». Les
-morts. Il y en a des tas sur le tertre. Des nus, étendus sur
+montons, l'ami, muet, à mon côté... « Vous savez, lui
+dis-je, pour voir cela, il faut avoir le cœur solide »... Les
+morts. Il y en a des tas sur le tertre. Les uns, étendus sur
 le dos, les bras en croix. Tous les pieds nus. D'autres
-repliés, recroisés. De gros tas, les visages, sur le tang.
+repliés, convulsés. Du sang sur les visages, sur le linge.
 Des poitrines toutes rouges. Et les yeux... les yeux...
 ouverts... Je me retourne. L'ami s'éloignait. Je le vois qui
-s'agrippe, vacillant, à un canon, arrêté là. Il est ivre...
-Des soldats sont venus là, le 22 mai, raconte qu'on a, la veille, fouillé les morts. Sur l'un d'eux, on a trouvé une
-lettre. Une feuille on nous montra. Quelque jeunes
+s'appuie, vacillant, à un camion, arrêté là. Il est livide...
+Des soldats sont restés. L'un d'eux me raconte qu'on a, la veille, fouillé les morts. Sur l'un d'eux, on a trouvé une
+lettre. Une feuille où sont tracées, au crayon, quelques
 lignes. Le soldat me tend la feuille, et je lis. Je n'ai pas
 oublié... « Ma chère femme, avait écrit le malheureux,
 je t'écris de la prison de Mazas. Je ne voulais pas servir
@@ -4088,42 +4169,42 @@ ont conduits à Mazas... » Par l'adresse, je vis que le fusillé
 Quelques incidents de la fusillade de la veille, qui m'ont
 été racontés ce jour-là... D'abord, ils ont tous été fusillés
 sur le tertre. Pas au Mur. De ce temps-là, la route que vous
-voyez, qui longe le mur d'enceinte à pou de distance,
+voyez, qui longe le mur d'enceinte à peu de distance,
 n'existait pas. Le tertre, troué de puits et de galeries, se
 prolongeait, en pente douce, jusqu'au Mur. La tranchée
 était beaucoup plus profonde. Ce sont eux qui l'ont comblée, avec la terre qu'on y a apportée pour les recouvrir.
 La fosse creusée, on les y a descendus un à un, de la
 hauteur où ils avaient été fusillés (1) et où ils étaient
 couchés depuis la veille... J'en ai compté 145. Des gardes
-nationaux, des gens en capote militaire, quelques bourgeois.
+nationaux, des gens en jaquette ou en blouse.
 Encore une chose qu'on m'a racontée. Pendant qu'on les
 fusillait, un d'eux se mit à courir. Un trou de carrière
-s'ouvrait devant lui. Il s'y jeta, dans le puits le poursuit,
+s'ouvrait devant lui. Il s'y précipite. Un soldat le poursuit,
 le rejoint au moment où il disparaît, abaisse son arme,
 et fait feu... Puis il retire le mort... J'ai vu le cadavre, à
 l'embouchure du trou...
 
 Monsieur F. s'était tu. Je lui posai une question.
-— Alors, les cent quarante-sept — ou cent quarantecinq — sont tous là au pied du Mur... Un conservateur,
+— Alors, les cent quarante-sept — ou cent quarante-cinq — sont tous là au pied du Mur... Un conservateur,
 M. Leprestre, m'avait dit, il y a une douzaine d'années,
 que, lui aussi, avait fait ensevelir des morts. Mais que
 ces morts, il les avait fait porter aux fosses creusées
 derrière le tertre. (2)
 — Cela se peut, répondit monsieur F. Il a été
 
-(1) Voir Monde Illustré du 27 juin 1871, une petite gravure représentant la descente des cadavres qui vont être ensevelis au Mur. (a) Mes Cahiers rouges, VII, 106.
+(1) Voir Monde Illustré du 27 juin 1871, une petite gravure représentant la descente des cadavres qui vont être ensevelis au Mur.
+(2) Mes Cahiers rouges, VII, 106.
 
 [p. 182] enterré ici, pendant ces jours de la Commune, bien du
 monde. Les cadavres qu'on ramassait dans le quartier.
-Ceux qui ont été fusillés à la Roquette... Oui, il on a
+Ceux qui ont été fusillés à la Roquette... Oui, il en a
 été enseveli, et beaucoup, dans les fosses communes. (1)
 Mais les 145, ils sont là. Là où je suis.
 Et, de sa canne, monsieur F. frappait encore sur le
-— sol.
-
-J'ai vu le Mur peu de temps après la Commune,
+sol.
+— J'ai vu le Mur peu de temps après la Commune,
 dit à son tour monsieur G., le correspondant qui m'avait
-présenté au vieil entrepreneur. Sur le tertre, des
+présenté au vieil entrepreneur. On y lisait encore des
 inscriptions. L'une d'elles: Charles, mort pour la Commune!
 Boulevard de Ménilmontant. Nous avons quitté la
 nécropole.
@@ -4131,22 +4212,24 @@ nécropole.
 horrible... Tout le long de ce mur, le mur d'enceinte du
 cimetière, on avait fusillé... Et, tout le long, pendant
 deux jours, on marcha sur des cervelles humaines...
-on avait relevé les cadavres. Mais on avait laissé ces
+On avait relevé les cadavres. Mais on avait laissé ces
 épouvantables témoins... Le mardi, je rencontrai le
 général Levassor, que je connaissais depuis quelques
 années... « On ne pouvait pas arrêter le soldat, me dit
 le général. Il tirait sur tout le monde. Sur le premier
-passant comme sur l'insurgé. » Et c'est au tout dit de
+passant comme sur l'insurgé. »... Je vous ai tout dit de
 ce que je sais sur le Père-Lachaise. Tout ce que j'ai vu,
 et dont, à mes soixante-quinze ans sonnés, je me souviens comme d'hier...
 
-(1) Le 2 novembre 1871 (jour des Morts), la toute s'arrêtait au
-Père-Lachaise, devant les six cents côté enterrés 188 fédérés,
+(1) Le 2 novembre 1871 (jour des Morts), la foule s'arrêtait au
+Père-Lachaise, devant un tertre où ont été enterrés 286 fédérés,
 fusillés en cet endroit, et un peu plus loin, près du Mur, devant
 une fosse qui renferme 700 à 800 de ces malheureux (Liberté du
-novembre 1871).
+3 novembre 1871).
 
-[blank verso — bleed-through "IV LE GRAVEUR CUCINOTTA" visible]
+IV
+
+LE GRAVEUR CUCINOTTA
 
 1910. [p. 185] Nous causons, avec un ami, Henri Saffrey, des
 cours martiales, autres que les grands abattoirs —
@@ -4160,27 +4243,27 @@ dans les mairies. Il n'est pas d'édifice dont les murs
 n'aient été écorchés par les balles des exécuteurs... Et
 nous supputons, Saffrey et moi, comme nous l'avons déjà
 fait bien des fois, le nombre des fusillés. De partout, il
-est sorti des morts... Où sont-ils? En saura-t-on
+est sorti des cadavres... Où sont-ils? En saura-t-on
 jamais le nombre?
-— Chaptal,
+— Chaptal...
 dit Saffrey.
 Mon père a souvent raconté
 devant moi une sinistre histoire. Quelqu'un qui a été conduit à Chaptal, et dont nul depuis n'eut jamais de nouvelles.
 
 [p. 186] Le graveur Cucinotta. (1) Un de ses amis. Mon père demeurait alors rue de Rome. Graveur lui aussi, il connaissait
-Cucinotta. Il fut de ceux qui se firent toutes les démarches
-pour le retrouver. Le graveur ne reparut pas. Que ne put
+Cucinotta. Il fut de ceux qui firent toutes les démarches
+pour le retrouver. Le graveur ne reparut pas. On ne put
 jamais retrouver sa trace. Et il fallut se résoudre à croire
-que l'infortuné avait péri, victime innocente, de
+que l'infortuné avait péri, victime, victime innocente, de
 l'abominable cour martiale.
 Saro Cucinotta, d'origine napolitaine, était, depuis une
 dizaine d'années, installé à Paris, quand la guerre éclata.
-Il avait son atelier, 67, rue de Rome, tout près du collège
+Il avait son atelier, 69, rue de Rome, tout près du collège
 Chaptal, encore en construction, et du boulevard des
 Batignolles. Graveur de talent, Cucinotta avait donné,
 à l'Artiste, à l'éditeur Cadart, de très belles œuvres. La
 Femme couchée, d'après Jules Lefebvre. La Femme au
-Poignard, Mademoiselle Pheyné, d'après Maréchal. Des
+Poignard, Mademoiselle Phryné, d'après Maréchal. Des
 portraits : Arsène Houssaye, Théophile Gautier, Henri
 Regnault, etc. Plusieurs de ses gravures ne furent publiées
 qu'après sa disparition. On les retrouvera en feuilletant
@@ -4195,13 +4278,13 @@ lui, assis devant sa planche commencée, quand l'armée de
 Versailles occupa le boulevard des Batignolles. Une barricade fermait l'entrée de la rue de Rome. Elle résistait encore.
 Parmi les combattants, un fédéré, concierge ou habitant
 de la maison occupée par le graveur. Le fédéré vient d'être
-blessé. Il git derrière la barricade. Sa femme, avertie,
+blessé. Il gît derrière la barricade. Sa femme, avertie,
 tremblante de voir achever le malheureux quand les
 troupes auront fait fuir les derniers combattants, monte à
 la hâte prévenir le graveur. Peut-être a-t-on encore le temps
 
 (1) Arsène Houssaye a publié, dans l'Artiste, de décembre 1871,
-un récit de la mort du Cucinotta.
+un récit de la mort de Cucinotta.
 
 [p. 187] de relever le blessé, de le mettre à l'abri. Cucinotta ne peut-il
 pas secourir l'infortuné, comme il a secouru les blessés du
@@ -4209,7 +4292,7 @@ Siège...
 
 Le graveur n'hésite pas un instant. Il passe à son bras
 gauche le brassard blanc à croix rouge du Siège, qui doit
-— il le croit du moins — lui assurer l'immunité, quitte sa
+— il le croit du moins — lui assurer l'immunité, coiffe sa
 casquette d'ambulancier, et descend. On le voit courir vers
 la barricade... Il l'atteint à l'instant même où les Versaillais
 escaladent les pavés... La troupe fait irruption dans la
@@ -4223,21 +4306,21 @@ fusillait dès que le boulevard fut occupé. Ou, s'il en est
 sorti, c'est pour être conduit à quelque autre endroit, d'où
 il n'est pas sorti non plus... Au Parc Monceau... C'était là
 qu'était déversé le trop-plein de Chaptal. Tué à Chaptal,
-tué à Monceau, Cucinotta n'a jamais reparu...
-Les amis de Cucinotta, le graveur Alfred Talé, l'éditeur
-Cadart, firent mille démarches. L'ambassadeur d'Italie
+tué à Monceau, Cucinotta n'a jamais reparu.
+Les amis de Cucinotta, le graveur Alfred Taiée, l'éditeur
+Cadart, firent mille démarches. L'ambassade d'Italie
 ouvrit une enquête. Les témoignages recueillis s'arrêtent
 à l'instant où le malheureux artiste est arrêté, pendant
-qu'il tente de relever le blessé. Cucinotta était là un homme
+qu'il tente de relever le blessé. Cucinotta était d'un naturel
 emporté, bien que d'une extrême douceur de caractère.
 Dans ses instants d'emportement, lui revenait aux lèvres le
-parler napolitain, mêlé à quelques mots de français. Les
-étrangers, polonais ou italiens, étaient, vous le savez, vous
+parler napolitain, mélangé à quelques mots de français. Les
+étrangers, polonais ou italiens, étaient, vous le savez, tous
 signalés comme partisans de la Commune. Cucinotta relevait
-le blessé fédéré... C'était assez... Saisi, il fut poussé, avec
+un blessé fédéré... C'était assez... Saisi, il fut poussé, avec
 d'autres, vers le tribunal — quel tribunal! — et vers le
 mur de mort.
-Chaptal... On disait encore Saffrey — il s'y passa
+Chaptal — me disait encore Saffrey — il s'y passa
 des choses effroyables. Vous voyez d'ici la grille, toute
 proche, qui longe le chemin de fer de l'Ouest. On
 entassait là les cadavres et on les précipitait sur la
@@ -4252,285 +4335,630 @@ que possédait alors, au bas de la rue de Rome,
 M. Riant, qui fut conseiller municipal. Sur l'emplacement de cette propriété a été édifié un lycée de jeunes
 filles, le lycée Racine...
 
-[blank verso — bleed-through "LES DEUX INDEX" visible]
+LES DEUX INDEX
 
-[p. 193] Le nom souligné est celui d'un membre
-de la Commune.
+INDEX ALPHABÉTIQUE GÉNÉRAL [p. 193] DES NOTICES BIOGRAPHIQUES INDIVIDUELLES
 
-Cambon (Paul). — 58. (et non Constant Martin.
-Clément (sous-greffier).
+Le nom souligné est celui d'un membre de la Commune.
 
-Villiaumé (le père, et non le
-Vinoy.
-Vabre.
-Wurth.
+Casse (Germain). — 64.  
+Castagnary. — 86.  
+*Dereure*. — 43.  
+Monteil (Edgar). — 28.  
+Proust (Antonin). — 77.  
+Slom (André). — 23.  
+Tibaldi. — 66.
+
+[p. 195] INDEX ALPHABÉTIQUE GÉNÉRAL DES NOMS PROPRES CITÉS
+
+A
+
+Arago. — 58. 85.  
+Arnold. — 172. 173. 174. 175.  
+Arnould. — 43. 109. 110. 111.
+
+B
+
+Badinguet. — 17.  
+Baralle. — 139.  
+Barbès. — 68.  
+Bauer. — 37. 65.  
+Bauvière (Mme de). — 112. 121. 156.  
+Beaufort (de). — 111. 112. 113. 154. 155. 156.  
+Benn. — 20. 21. 23.  
+Bergeret. — 65.  
+Bernard. — 44.  
+Berthier. — 23.  
+Bethmont. — 85.  
+Billioray. — 110.  
+Blanqui. — 37. 42. 50. 70. 80. 87. 115.  
+Bonvalet. — 158.  
+Boudin. — 114. 120.  
+Boulanger. — 76.  
+Bousquet. — 68. 69. 70. 71. 72.  
+Brandely. — 38. 55.  
+Bricon. — 165.  
+Bridault. — 115.  
+Bressaud. — 83. 84.  
+Buisson. — 69.
+
+C
+
+Cadart. — 186. 187.  
+Callet. — 79.  
+[p. 196] Cambon (Paul). — 58. (et non Jules). 61. 78. 80. 81. 82. 83. 84. 93. 94. 97.  
+Casse (Germain). — 64.  
+Castagnary. — 86. 100.  
+Castellane (de). — 37.  
+Cattelain. — 31. 33.  
+Cavaignac. — 85.  
+Chalain. — 31.  
+Chambaraud. — 77. 80.  
+Champy. — 32. 38. 43. 57. 58. 61.  
+Charavay. — 28.  
+Chardon. — 25. 31. 38. 164. 166.  
+Charpentier. — 154.  
+Charvet. — 54. 55. 56.  
+Chateignaux. — 79.  
+Chaudey (Gustave). — 15. 18. 19. 20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 41. 42. 43. 44. 45. 46. 47. 53. 54. 58. 59. 61. 62. 63. 77. 78. 80. 81. 82. 83. 84. 85. 86. 88. 89. 90. 91. 92. 93. 94. 95. 97. 98. 99. 100. 101.  
+Chaussevert. — 54. 55.  
+Claretie. — 91.  
+Clément (sous-greffier). — 20. 23.  
+Clément (J.-B). — 17.  
+Clément (Victor). — 69.  
+Clermont. — 21. 23. 25. 26. 27. 30. 31. 99. 101.  
+Cluseret. — 31. 132.  
+Combault. — 51. 53.  
+Constant Martin. — 57.  
+Courbet (Ernest). — 28 (rétablir le prénom Ernest). 44. 45. 47. 86.  
+Courbet (Gustave). — 86.  
+Cournet. — 43. 92.  
+Cucinotta. — 183. 185. 186. 187.
+
+D
+
+Da Costa (Charles). — 17.  
+Da Costa (Gaston). — 19. 31. 37. 97.  
+Dauvergne. — 68. 69.  
+Delescluze. — 43. 109. 135. 155. 165. 166. 167. 169. 171. 172. 173. 174.  
+Demay. — 64. 65.  
+Dentu. — 113. 167.  
+Dereure. — 43. 57.  
+Descaves (Lucien). — 75.  
+Dessesquelle. — 165.  
+Du Camp (Maxime). — 155.  
+Ducrot (général). — 78. 88. 120.  
+Dumont. — 49. 51. 53. 55. 57. 63. 66.  
+Dupas. — 55.  
+Duval (général). — 56. 63. 164. 166.  
+Duval (lieutenant-colonel). — 121.
+
+E
+
+Eudes. — 50. 115. 172.
+
+F
+
+[p. 197] Feltesse. — 64.  
+Ferré. — 34. 35.  
+Ferry (Jules). — 15. 42. 53. 57. 61. 62. 75. 77. 78. 80. 81. 82. 83. 84. 85. 90. 91. 92. 93. 94.  
+Flourens. — 41. 50. 55. 56. 65. 66. 82.  
+Fontaine. — 69. 165.  
+François Favre. — 68.
+
+G
+
+Gaillard (père). — 110. 111.  
+Gambetta. — 53. 76.  
+Gaudier. — 154.  
+Gautier (Théophile). — 186.  
+Gentelini. — 32. 38. 43. 57. 58. 61.  
+Gentil. — 23.  
+Giffault. — 31.  
+Gill. — 17.  
+Girault. — 45. 49. 64. 91.  
+Glaser. — 52.  
+Gobert. — 79.  
+Gois. — 155.  
+Gouhier. — 109. 110. 111. 154.  
+Goupil. — 50.  
+Gourlauen. — 88. 90.  
+Grêlier. — 154.  
+Grousset. — 17. 79.  
+Guillaume (James). — 64. 66. 67. 69.
+
+H
+
+Henneron. — 31. 32. 33. 34.  
+Hérisson. — 48.  
+Hoemelle. — 69.  
+Houssaye (Arsène). — 186.  
+Humbert. — 38. 41. 44. 48. 49. 52. 55. 64. 65. 66. 70. 88. 91.
+
+J
+
+Jean Huss. — 146.  
+Jourde. — 31.  
+Jouvard. — 69. 72.  
+Jules Favre. — 85.  
+Jules Simon. — 79.
+
+L
+
+La Cécilia. — 28. 79.  
+Lachaud. — 37.  
+Lagrange. — 91.  
+La Mariouse (de). — 113.  
+Lavalette. — 55. 57.  
+Laverdays. — 57.  
+Lebœuf. — 116. 117.  
+Lechevalier. — 112.  
+Lecocheur. — 86.  
+Lefebvre. — 186.  
+Lefèvre. — 154.  
+[p. 198] Lefrançais. — 165. 175.  
+Legge (de). — 44. 84. 85. 88. 89. 90. 92. 93. 94. 97.  
+Leloup. — 100.  
+Lepage. — 86.  
+Leprestre. — 181.  
+Le Stimuf. — 88. 90.  
+Levasseur. — 91.  
+Levassor. — 182.  
+Levraud. — 31. 43.  
+Lissagaray. — 113. 167.  
+Longuet. — 19. 20. 76.  
+Louise Michel. — 72.  
+Lucipia. — 38.  
+Lullier. — 37.
+
+M
+
+Mac-Kean. — 175.  
+Madame Roland. — 18.  
+Mahias. — 48.  
+Malézieux. — 68. 71. 72.  
+Malon. — 45. 51. 56. 63. 67. 68. 69. 70.  
+Malroux. — 173.  
+Maréchal. — 186.  
+Martelet. — 37. 38.  
+Martine. — 45. 68. 71. 91.  
+Massenet. — 111.  
+Mauduit (de). — 78. 88. 89. 90.  
+Maurice Joly. — 85.  
+Méchin. — 16. 17. 18.  
+Mégy. — 23.  
+Melliet (Léo). — 38. 41. 50. 55. 56. 65.  
+Monier. — 48.  
+Montaut. — 166.  
+Monteil. — 28. 29. 30. 99. 100.  
+Montels. — 32. 38. 43. 44. 46. 53. 54. 56. 59. 61. 88. 89. 91.  
+Moreau (Édouard). — 103. 105. 107. 109. 110. 111. 112. 113. 114. 115. 117. 118. 120. 121. 122. 124. 125. 129. 131. 132. 135. 139. 140. 143. 148. 149. 153. 154. 155. 156. 157. 158.  
+Moreau (Émile). — 55. 57.
+
+N
+
+Négrier (de). — 37.  
+Nief. — 54.  
+Noro. — 111.
+
+P
+
+Paget-Lupicin. — 76.  
+Pain. — 17.  
+Palikao. — 115. 116.  
+Parent. — 173. 174.  
+Pelletier. — 92.  
+Picard. — 32. 80.  
+Pierre Denis. — 53. 75. 76. 77. 81. 84. 86.  
+Pillot. — 41.  
+[p. 199] Pilotell. — 18. 25. 30. 31. 33. 34. 35.  
+Pindy. — 171. 173. 174.  
+Portalis. — 76.  
+Préau de Vedel. — 20. 22. 23. 26. 27. 28. 29. 30. 99. 100. 101.  
+Protot. — 23. 53. 94. 97. 163. 164. 165. 167.  
+Proudhon. — 85.  
+Proust. — 76. 77. 78. 80.  
+Pyat. — 76. 86.
+
+R
+
+Ranvier. — 20.  
+Rastoul. — 165.  
+Reeves. — 175.  
+Régère (Henri). — 19. 20.  
+Régère (Th.). — 19. 20. 38.  
+Regnard. — 31.  
+Regnault (Henri). — 186.  
+Replan. — 31.  
+Riant. — 188.  
+Richard (Maurice). — 86.  
+Rigault (Raoul). — 15. 19. 20. 21. 22. 23. 24. 25. 26. 27. 29. 30. 31. 33. 34. 35. 37. 53. 95. 97. 99. 100. 101. 164. 166.  
+Robinet. — 82. 93.  
+Rochebrune. — 57.  
+Rochefort. — 17. 21. 116.  
+Rossel. — 132. 133.  
+Roullier. — 31. 57. 76.  
+Rousse. — 97.
+
+S
+
+Saffrey. — 185. 187.  
+Salvador. — 48.  
+Sapia (Théodore). — 24. 25. 32. 34. 35. 36. 37. 38. 44. 45. 47. 52. 53. 54. 57. 79. 97.  
+Sapia (Mme). — 24. 25. 34.  
+Savard. — 139.  
+Schubert. — 139.  
+Seguin. — 65.  
+Serey. — 54. 56.  
+Serizier. — 56. 63. 90.  
+Slom (André). — 21. 23. 24. 25. 27. 29. 30. 31. 95. 99. 100. 101.  
+Slomczynska (Olga). — 23.  
+Soumain. — 37.
+
+T
+
+Taiée. — 187.  
+Theisz. — 31. 172. 174.  
+Thiébart. — 79.  
+Thierry. — 139.  
+Thiers. — 166.  
+Tibaldi. — 66.  
+[p. 200] Tolstoï. — 54.  
+Tony-Révillon. — 43. 46. 57. 79. 80. 82.  
+Tridon. — 54. 76.  
+Trochu. — 42. 70. 87.
+
+U
+
+Urbain. — 166.
+
+V
+
+Vabre. — 43. 50. 51. 52. 58. 84. 85. 86. 87. 88. 89. 90. 94.  
+Vaillant. — 57. 64. 110. 172.  
+Vallès. — 52. 57. 63. 76. 86. 110.  
+Varlin. — 69.  
+Vermorel. — 17. 22. 86. 92. 172. 174.  
+Victor Noir. — 116.  
+Villiaumé. — 31.  
+Villiaumé (le père, et non le frère du précédent). — 31.  
+Vinoy. — 42. 63. 67. 77. 78. 92. 164.  
+Vuillaume. — 16. 171. 172.
+
+W
+
+Washburne. — 172. 173. 174. 175.  
+Wurth. — 31.
 
 LA TABLE
 
-[blank verso — bleed-through "LA TABLE" visible]
+TABLE DE CE CAHIER
 
-MAXIME VUILLAUME. — mes cahiers rouges
+DU MÊME AUTEUR aux Cahiers de la Quinzaine, page 5  
+MAXIME VUILLAUME. — mes cahiers rouges, page 7  
+VIII. — deux drames, page 9
 
-onzième cahier de la treizième série
+Gustave Chaudey, page 11
 
-I. — Le capitaine Montels, qui, le 22 janvier 1871, conduisait la
-deuxième délégation reçue à l'Hôtel de Ville par Chaudey, une demiheure avant la fusillade.
+I. — SAINTE-PÉLAGIE, page 13  
+dans la prison, page 15  
+la porte, page 18  
+le prisonnier, page 20  
+l'interrogatoire, page 22  
+le chemin de ronde, page 26  
+« J'ai fait mon devoir. », page 28  
+André Slom, page 29  
+l'arrestation, page 30  
+Théodore Sapia, page 35
 
-« note sur Chaudey »
+II. — L'HOTEL DE VILLE, page 39  
+le 22 janvier, page 41  
+les deux délégations, page 45  
+de Mazas à la place de Grève, page 48  
+le capitaine Montels, page 53  
+Mazas et Belleville, page 54  
+la Bastille et l'Hôtel de Ville, page 56  
+la délégation devant Chaudey, page 58
 
-II. — Disposition du peloton d'exécution qui, au commandement
-de Raoul Rigault, fusilla Gustave Chaudey dans le chemin de ronde
-de Sainte-Pélagie, dans la nuit du 22 au 23 mai 1871, d'après un croquis manuscrit de Slom, secrétaire de Raoul Rigault, qui assistait à
+I. — Le capitaine Montels, qui, le 22 janvier 1871, conduisait la deuxième délégation reçue à l'Hôtel de Ville par Chaudey, une demi-heure avant la fusillade, page 59
 
-ANNEXE. — Observations écrites par André Slom.
-Observation sur la gravure représentant l'exécution
-Disposition du chemin de ronde et places occupées
-par Chaudey et le peloton d'exécution
+la fusillade, page 62  
+ceux de Belleville, page 64  
+le petit tambour, page 67
 
-Membre du Comité Central du 18 mars, directeur de l'Intendance
-à la délégation à la Guerre. Fusillé le 16 mai 1871, à la caserne Lobau.
-Photographie inédite, communiquée à l'auteur, et reproduite pour
+III. — L'ORDRE DE TIRER, page 73  
+Pierre Denis, page 75  
+« note sur Chaudey », page 77  
+les dépêches de Cambon, page 81  
+Chaudey, Vabre, de Legge, page 84  
+l'ordre de faire feu, page 88  
+mentalité, page 90  
+Jules Ferry, page 91  
+devant le Jury d'accusation, page 94
 
-IV. — « Nous partons pour Versailles! »
-Fac-simile d'un billet adressé par Édouard Moreau à une personne amie.
-Le billet n'est pas daté, mais il a certainement été écrit le 3 avril,
-au moment où les troupes fédérées vont marcher sur l'Assemblée.
-Au-dessous, le fac-simile des diverses signatures d'Édouard
+II. — Disposition du peloton d'exécution qui, au commandement de Raoul Rigault, fusilla Gustave Chaudey dans le chemin de ronde de Sainte-Pélagie, dans la nuit du 23 au 24 mai 1871, (d'après un croquis manuscrit de Slom, secrétaire de Raoul Rigault, qui assistait à l'exécution), page 95
 
-onzième cahier de la treizième série
+le mur, page 98
 
-INDEX alphabétique général des notices biographiques individuelles..........................
+ANNEXE. — Observations écrites par André Slom, page 99  
+Observation sur la gravure représentant l'exécution de Chaudey, page 99  
+Disposition du chemin de ronde et places occupées par Chaudey et le peloton d'exécution, page 99  
+NOTES DE SLOM SUR LE TEXTE DE MONTEIL, page 100
 
-INDEX alphabétique général des noms propres
+Édouard Moreau, page 103
 
-Nous avons donné le bon à tirer après corrections
-pour dix-huit cents exemplaires de ce onzième cahier
-et pour vingt-huit exemplaires sur whatman le mardi
-février 1912.
+I. — LE SIÈGE, page 105
+
+III. — ÉDOUARD MOREAU DE BAUVIÈRE.  
+Membre du Comité Central du 18 mars, directeur de l'Intendance à la délégation à la Guerre. Fusillé le 25 mai 1871, à la caserne Lobau.  
+Photographie inédite, communiquée à l'auteur, et reproduite pour la première fois, page 107
+
+Genève, page 109  
+rencontre, page 112  
+vers Paris, page 115  
+arrestation, page 118  
+Champigny, page 120  
+31 décembre 1870, page 122  
+rêves, page 124  
+résistance, page 124
+
+II. — LA COMMUNE, page 127  
+à l'Hôtel de Ville, page 129  
+à Versailles, page 131  
+Comité Central, page 132
+
+III. — L'HOMME DE LETTRES, page 137  
+au Théâtre Rossini, page 139
+
+IV. — « Nous partons pour Versailles! »  
+Fac-simile d'un billet adressé par Édouard Moreau à une personne amie.  
+Le billet n'est pas daté, mais il a certainement été écrit le 3 avril, au moment où les troupes fédérées vont marcher sur l'Assemblée.  
+Au-dessous, le fac-simile des diverses signatures d'Édouard Moreau, page 143
+
+IV. — LE CHATELET, page 151  
+défaite, page 153  
+la cour martiale, page 156  
+la caserne Lobau, page 157
+
+autres drames, page 159
+
+I. — LE DÉCRET DES OTAGES, page 161  
+rédigé par Protot, page 163  
+les procès-verbaux, page 166
+
+II. — LA MORT DE DELESCLUZE, page 169
+
+III. — LE MUR, page 177
+
+[p. 208] IV. — LE GRAVEUR CUCINOTTA, page 183
+
+les deux index, page 191  
+INDEX alphabétique général des notices biographiques individuelles, page 193  
+INDEX ALPHABÉTIQUE GÉNÉRAL des noms propres cités, page 195  
+la table, page 203  
+les neuf sommaires, page 211
+
+Nous avons donné le bon à tirer après corrections  
+pour dix-huit cents exemplaires de ce onzième cahier  
+et pour vingt-huit exemplaires sur whatman le mardi  
+13 février 1912.
+
 Le gérant : CHARLES PÉGUY.
 
 Ce cahier a été composé et tiré par des ouvriers syndiqués
 
-JULIEN CRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, SURESNES. — (180.)
+JULIEN CRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 6303
 
-[blank verso — bleed-through "LES NEUF SOMMAIRES" visible]
+[p. 211] LES NEUF SOMMAIRES
 
-I. — une journée à la cour martiale du Luxem-
-bourg.
-Avant-propos de Lucien Descaves:
-— déroute ; pantalons rouges ; pavés maudits ; lende-
-main de victoire; perquisitions;
-II. — Citoyen!; entre les deux gendarmes; ma montre;
-« le Socialisme je prête; le Prévôt; sur deux
-rangs ;
-III. — devant le tribunal; le Sabre; Interrogatoires; à la
-queue; ceux qui attendent; pensées;
-IV. — lueur d'espoir; pourparlers; angoisse; loin de
-l'Enfer; attendrissement; refuge;
-V. — l'abattoir du Luxembourg; errant; dénonciations;
-VI. — Petites cours martiales; l'Opéra; Au mur les
-godillots; le charnier de Charonne; le puits des
-Fédérés; le compte des morts.
+[p. 213] SOMMAIRE GÉNÉRAL DES HUIT CAHIERS ROUGES
 
-II. — un peu de vérité sur la mort des otages. —
-l'histoire qui ment.
+I. — une journée à la cour martiale du Luxembourg.
 
-[p. 214] L'ARCHEVÊQUE (mercredi 24 mai); le capitaine de Beaufort; premier cadavre; la cantinière Lachaise; Six
-fusillés, six otages; Nous voulons l'archevêque; Et
-notamment l'Archevêque; La Descente; Vers la mort;
-la fusillade; le main féroce; Devant le Conseil de guerre;
-Poignante confrontation; les acteurs du drame.
-L'HOMME DU MEXIQUE (vendredi 26 mai); Si Nous allons
-chercher Jecker; les cinq à la Roquette; Interrogatoire; La montée; Le « mur » de Jecker;
-LA RUE HAXO (vendredi 26 mai); Préparatifs; Il m'en faut
-cinquante; Conversation à la prison; les quatre otages
-civils; Largillière, Ruault et Greffe; Jusqu'à la mairie
-de Belleville; Rue de Paris; Rue Haxo; le mur; le
-massacre; le compte des morts; celui qui est de trop;
-Devant les juges; Saint-Omer; Émile Goïs; Aujourd'-
-hui ; Comparaison.
+Avant-propos de Lucien Descaves;  
+I. — déroute; pantalons rouges; pavés maudits; lendemain de victoire; perquisitions;  
+II. — Citoyen!; entre les deux gendarmes; ma montre; « le Socialisme »; un prêtre; le Prévôt; sur deux rangs;  
+III. — devant le tribunal; le Sabre; Interrogatoires; à la queue; ceux qui attendent; pensées;  
+IV. — lueur d'espoir; pourparlers; angoisse; loin de l'Enfer; attendrissement; refuge;  
+V. — l'abattoir du Luxembourg; errant; dénonciations;  
+VI. — Petites cours martiales; l'Opéra; Au mur les godillots; le charnier de Charonne; le puits des Fédérés; le compte des morts.
 
-III. — quand nous faisions le « Père Duchêne
-mars-avril-mai 1871. ». —
+II. — un peu de vérité sur la mort des otages. — 24 et 26 mai 1871.
 
-mersch; Colonne en tête; — II. — La République ou la
-Mort!; la mère Gaittet; l'argent; — III. — Est bougremement en colère; — IV. — Mort et Résurrection;
-Commune Proclamée; Celui qui n'est pas; là jusqu'à
-la mort; — III. — Le Canon du Père Duchêne; des
-Héros; — IV. — Henriette la jolie cantinière; à Beaujon; Funérailles rouges;
+l'histoire qui ment;
 
-QUELQUES amis; — I. — Félix Pyat; — IL — Rogeard; — ni. — Rossel; — IV. — Raoul Rigault; — V. — Déjeuner Beauchez Protot; — VI. — notre citoyen curé; — VII.
-Gaietés ; —
-un bataillon; Brillant uniforme; Ça ne va, pas! chez;
-Rossel; Déjeuner à la Caserne; — II. — Bataille;
+[p. 214] L'ARCHEVÊQUE (mercredi 24 mai); le capitaine de Beaufort; premier cadavre; la cantinière Lachaise; Six fusillés, six otages; Nous voulons l'archevêque; Et notamment l'archevêque; La Descente; Vers la mort; la fusillade; le nain féroce; Devant le Conseil de guerre; Poignante confrontation; les acteurs du drame;
 
-[p. 215] Reçu du citoyen Vuillaume;
-Jusqu'au Père-Lachaise;
-DERNIERS JOURS; — I. — Dîner chez Rachel; Le Père
-Duchêne a vécu; ce qu'était devenu Vermersch;
-— II. — notre ami Paget-Lupicin; — III. — notre fortune;
-collectionneurs, ouvrez l'œil.
+L'HOMME DU MEXIQUE (vendredi 26 mai); Si nous allions chercher Jecker; les cinq à la Roquette; Interrogatoire; La montée; Le « mur » de Jecker;
+
+LA RUE HAXO (vendredi 26 mai); Préparatifs; Il m'en faut cinquante; Conversation à la prison; les quatre otages civils; Largillière, Ruault et Greffe; Jusqu'à la mairie de Belleville; Rue de Paris; Rue Haxo; le mur; le massacre; le compte des morts; celui qui est de trop; Devant les juges; Saint-Omer; Émile Gois; Aujourd'hui; Comparaison.
+
+III. — quand nous faisions le « Père Duchêne ». — mars-avril-mai 1871.
+
+LA RÉPUBLIQUE OU LA MORT! — I. — Je rencontre Vermersch; Colonne en fête; — II. — La République ou la Mort!; la mère Gaittet; l'argent; — III. — Il est bougrement en colère; — IV. — Mort et Résurrection;
+
+NOS APRÈS-MIDI; — I. — dans la Fournaise; — II. — la Commune Proclamée; Celui qui n'est pas là; Jusqu'à la mort; — III. — le Canon du Père Duchêne; des Héros; — IV. — Henriette la jolie cantinière; à Beaujon; Funérailles rouges;
+
+QUELQUES AMIS; — I. — Félix Pyat; — II. — Rogeard; — III. — Rossel; — IV. — Raoul Rigault; — V. — Déjeuner chez Protot; — VI. — notre citoyen curé; — VII. — Gaietés;
+
+LE BATAILLON DU PÈRE DUCHÊNE; — I. — Si nous formions un bataillon!; Brillant uniforme; Ça ne va pas!; chez Rossel; Déjeuner à la Caserne; — II. — Bataille; [p. 215] Reçu du citoyen Vuillaume; Jusqu'au Père-Lachaise;
+
+DERNIERS JOURS; — I. — Dîner chez Rachel; Le Père Duchêne a vécu; ce qu'était devenu Vermersch; — II. — notre ami Paget-Lupicin; — III. — notre fortune; collectionneurs, ouvrez l'œil.
 
 IV. — quelques-uns de la Commune;
+
 ceux qui vont à la mort;
-court; Vision d'horreur; Légende et Vérité; Témoi-
-gnage ; Autre Témoignage ;
-VERMOREL; — Boulevard Voltaire; une mère;
-DELESCLUZE; — un nouveau Baudin; à Sainte-Élisabeth;
-l'anneau de plomb; l'acacia; résolution suprême;
-autre récit ;
+
+RAOUL RIGAULT; — Boulevard Saint-Michel; au d'Harcourt; Vision d'horreur; Légende et Vérité; Témoignage; Autre Témoignage;  
+VERMOREL; — Boulevard Voltaire; une mère;  
+DELESCLUZE; — un nouveau Baudin!; à Sainte-Élisabeth; l'anneau de plomb; l'acacia; résolution suprême; autre récit;
+
 deux amis du Père Duchêne;
 
-A l'Hotel-Dieu; — Cigares d'un sou; au Parvis; la gloire de Paget; autels et lilas; incendiaire;
-ceux du quartier; CHEZ Huber; AUX Cadrans; CHEZ Krœber; CHEZ Hoffmann; CHEZ GLASER; — l'Empire; la Guerre; la Commune;
-ceux de l'exil;
-LE PÈRE GAILLARD ; — Genève ;
+A L'HOTEL-DIEU; — Cigares d'un sou; au Parvis; la gloire de Paget; autels et lilas; incendiaire;  
+A LA JUSTICE;
 
-[p. 216] DIMANCHE A LA FRONTIÈRE ; — Genève ;
-PROTOT ; — Genève ;
-OISEAUX DE PASSAGE ; — Lausanne ;
-EUGÈNE VERMERSCH ; — Altorf.
+ceux du quartier;
+
+CHEZ HUBER;  
+AUX CADRANS;  
+CHEZ KRŒBER;  
+CHEZ HOFFMANN;  
+CHEZ GLASER; — l'Empire; la Guerre; la Commune;
+
+ceux de l'exil;
+
+MON AMI LE COLONEL; — Genève;  
+LE PÈRE GAILLARD; — Genève;  
+[p. 216] DIMANCHE A LA FRONTIÈRE; — Genève;  
+PROTOT; — Genève;  
+OISEAUX DE PASSAGE; — Lausanne;  
+EUGÈNE VERMERSCH; — Altorf.
 
 V. — par la ville révoltée;
-grands jours ;
-L'ENTRÉE DES PRUSSIENS; — Premier mars 1871; Bonjour,
-petit soldat!; Parisse!; Cochon de Prussien!;
-LE 18 MARS; — Aux armes! aux armes, aux Buttes
-Montmartre!; à Berlin les canons; Crosse en l'air; le
-plus beau jour de ma vie!;
-LA COLONNE; — Survivants d'Austerlitz; Place Vendôme;
-César écroulé; Victoire et Revers; quatre ans après;
+
+grands jours;
+
+L'ENTRÉE DES PRUSSIENS; — Premier mars 1871; Bonjour, petit soldat!; Parisse! Parisse!; Cochon de Prussien!; Cuirassiers blancs; Vergiss mein nicht;  
+LE 18 MARS; — Aux armes! aux armes; aux Buttes Montmartre!; à Berlin les canons; Crosse en l'air; le plus beau jour de ma vie!;  
+LA COLONNE; — Survivants d'Austerlitz; Place Vendôme; César écroulé; Victoire et Revers; quatre ans après;
+
 ceux qui se battent;
 
-AUX ARMES, CITOYENS! ; — la uuit du 3 avril; Bataillons qui défilent; dans les lilas;
-TYPES D'INSURGÉS; — l'Hercule; Voltaire et Rousseau;
-
-LE couvent des OISEAUX;
-
-fuite dans les catacombes CANAILLE HÉROÏQUE; — deux témoignages; les beaux
-brigands!; enfants de la Commune;
+AUX ARMES, CITOYENS!; — la nuit du 3 avril; Bataillons qui défilent; dans les lilas;  
+TYPES D'INSURGÉS; — l'Hercule; Voltaire et Rousseau;  
+LE COUVENT DES OISEAUX;  
+FUITE DANS LES CATACOMBES;  
+CANAILLE HÉROÏQUE; — deux témoignages; les beaux brigands!; enfants de la Commune;
 
 çà et là;
 
-LA PIÈCE DE LA COMMUNE ; — de la Monnaie au Onzième ;
-la pièce « au Trident Reliques;
+LA PIÈCE DE LA COMMUNE; — de la Monnaie au Onzième; — la pièce « au Trident »; Reliques;  
+A SAINT-LAURENT;  
+AU CLUB SÉVERIN;  
+CAFÉ D'ORSAY;  
+[p. 217] CONCERT AUX TUILERIES;
 
-[p. 217] matin de bataille;
-sous l'Odéon; un pavé, citoyen; chez Lapeyrouse; rue
-Gay-Lussac; le Panthéon va sauter!;
+matin de bataille;
+
+sous l'Odéon; un pavé, citoyen; chez Lapeyrouse; rue Gay-Lussac; le Panthéon va sauter!;
+
 la rue rouge;
-Petits chasseurs; Cluny; la boutique à Roullier; Saintdans ma prison; transes; Ceux qui dénoncent; On va
-perquisitionner; gardien de la paix!; Fuite;
-premières péripéties ;
-Imprudences; la garde champêtre; à la Mairie; Brave
-cœur !
 
-arrestation Troyes; les deux gendarmes; Consternation; Passeports;
-Oublié ! ; Joyeuse aventure ;
-mon oncle le maréchal;
-Accueil; la chambre aux Prussiens; Apparition; Malin
-commissaire ;
-hors frontière ;
+Petits chasseurs; Cluny; la boutique à Roullier; Saint-Séverin.
+
+VI. — au large;
+
+en pleine terreur;
+
+dans ma prison; transes; Ceux qui dénoncent; On va perquisitionner; gardien de la paix!; Fuite;
+
+premières péripéties;
+
+Imprudences; le garde champêtre; à la Mairie; Brave cœur!;
+
+arrestation;
+
+Troyes; les deux gendarmes; Consternation; Passeports; Oublié!; Joyeuse aventure;
+
+mon oncle le marchef;
+
+Accueil; la chambre aux Prussiens; Apparition; Malin commissaire;
+
+hors frontière;
+
 Départ; vers le Jura; Contrebandier; au Port;
 
-Genève Eugène Razoua ; en paix.
+Genève;
 
-[p. 218] VII. — dernier cahier ;
-autres otages ;
+Eugène Razoua; en paix.
 
-LES DOMINICAINS (Jeudi 25 mai);
+[p. 218] VII. — dernier cahier;
 
-conversation la lettre de Léo Melliet; le Moulin-
-Saquet; nous sommes trahis!; Serizier; protestation
-suprême; témoignages; Moreau le Dominicain;
-Lucipia, les acteurs du drame;
-autres hommes ;
-déjeuner chez Vaillant; au café de Rohan; Genève;
-évasion; Sylvère d'Espelceta; pauvreté; la mort;
-deux millions de tabac!; ministre pour de bon; tout
-près de la fusillade; pauvreté;
-Charles Gouhier; ses papiers; Édouard Moreau; Lullier
-et le Mont-Valérien; Picpus et Saint-Laurent; Oudet;
-autres faits ;
-LE 18 MARS raconté par un canonnier de Montmartre;
-à la porte de Vincennes; un témoin; l'intermédiaire;
-je ne veux plus vivre!;
+autres otages;
 
-le mur; dombrowski;
+LE FUSILLÉ DU PONT-NEUF (Mercredi 24 mai)  
+LES DOMINICAINS (Jeudi 25 mai);  
+conversation; la lettre de Léo Melliet; le Moulin-Saquet; nous sommes trahis!; Serizier; protestation suprême; témoignages; Moreau le Dominicain; Lucipia; les acteurs du drame;
 
-[p. 219] LE FAUX « LATRONCHE »
-PROTOT ET Me ROUSSE ;
-dernier mot ;
+autres hommes;
 
-MÉDAILLE DK LA TRAHISON.
+RAZOUA;  
+déjeuner chez Vaillant; au café de Rohan; Genève; évasion; Sylvère d'Ezpeleta; pauvreté; la mort;
+
+JOURDE;  
+deux millions de tabac!; ministre pour de bon; tout près de la fusillade; pauvreté;
+
+UN DU COMITÉ CENTRAL;  
+Charles Gouhier; ses papiers; Édouard Moreau; Lullier et le Mont-Valérien; Picpus et Saint-Laurent; Oudet;
+
+RANC;  
+LE CITOYEN PRIVÉ;  
+L'HOMME DU FEU GRÉGEOIS;
+
+autres faits;
+
+LE 18 MARS raconté par un canonnier de Montmartre;  
+POURQUOI DELESCLUZE MARCHA-T-IL A LA MORT?  
+à la porte de Vincennes; un témoin; l'intermédiaire; je ne veux plus vivre!;  
+LE MUR;  
+DOMBROWSKI;  
+[p. 219] LE « FLAMBEZ FINANCES »;  
+LE FAUX « LATRONCHE »;  
+PROTOT ET Me ROUSSE;  
+LE DERNIER JOUR DE LA MONNAIE;  
+LA MORT DE VERMERSCH;
+
+dernier mot;
+
+MÉDAILLE DE LA TRAHISON.
 
 VIII. — deux drames;
 
 Gustave Chaudey;
 
-I. — SAINTE-PÉLAGIE; — dans la prison; la porte; le prisonnier; l'interrogatoire; le chemin de ronde; « J'ai fait
-mon devoir André Slom; l'arrestation; Théodore
-Sapia.
-II. — L'HOTEL DE VILLE; — le 22 janvier; les deux délégations; de Mazas à la place de Grève; le capitaine
-Montels; Mazas et Belleville; la Bastille et l'Hôtel de
-Ville; la délégation devant Chaudey; la fusillade;
-ceux de Belleville; le petit tambour;
-III. — L'ORDRE DE TIRER; — Pierre Denis; « note sur
-Chaudey les dépêches de Cambon; Chaudey, Vabre,
-de Legge; l'ordre de faire feu; mentalité; Jules Ferry;
-devant le Jury d'accusation;
+I. — SAINTE-PÉLAGIE; — dans la prison; la porte; le prisonnier; l'interrogatoire; le chemin de ronde; « J'ai fait mon devoir. »; André Slom; l'arrestation; Théodore Sapia.  
+II. — L'HOTEL DE VILLE; — le 22 janvier; les deux délégations; de Mazas à la place de Grève; le capitaine Montels; Mazas et Belleville; la Bastille et l'Hôtel de Ville; la délégation devant Chaudey; la fusillade; ceux de Belleville; le petit tambour;  
+III. — L'ORDRE DE TIRER; — Pierre Denis; « note sur Chaudey »; les dépêches de Cambon; Chaudey, Vabre, de Legge; l'ordre de faire feu; mentalité; Jules Ferry; devant le Jury d'accusation;
 
-Edouard Moreau;
+Édouard Moreau;
 
-I. — LE SIÈGE; — Genève; rencontre; vers Paris; arrestation
-tance ;
-— LA COMMUNE ; — à l'Hôtel de Ville ; à Versailles Comité Central;
+I. — LE SIÈGE; — Genève; rencontre; vers Paris; arrestation; Champigny; 31 décembre 1870; rêves; résistance;  
+II. — LA COMMUNE; — à l'Hôtel de Ville; à Versailles; Comité Central;  
+III. — L'HOMME DE LETTRES; — au Théâtre Rossini;  
+[p. 220] IV. — LE CHATELET; — défaite; la cour martiale; la caserne Lobau;
 
-m. — l'homme de lettres; — au Théâtre Rossini; 219
+autres drames;
 
-;
+I. — LE DÉCRET DES OTAGES; — rédigé par Protot; les procès-verbaux;  
+II. — LA MORT DE DELESCLUZE;  
+III. — LE MUR;  
+IV. — LE GRAVEUR CUCINOTTA.
 
-[p. 220] — LE CHATELET ; — défaite ; la cour martiale ; la caserne Lobau;
-
-autres drames ;
-
-I. — LE DÉCRET DES OTAGES; — rédigé par Protot; les
-procès-verbaux ;
-
-Plusieurs de ces cahiers rouges étant épuisés, comme
-on l'a vu en tête du présent cahier, et les autres étant
-très près de leur épuisement, on a réimprimé chez Ollendorff, en un fort volume de 444 pages, à trois francs
-cinquante, intitulé Mes Cahiers Rouges au temps de
-la Commune, une très grande partie de la substance des sept premiers cahiers rouges.
+Plusieurs de ces cahiers rouges étant épuisés, comme on l'a vu en tête du présent cahier, et les autres étant très près de leur épuisement, on a réimprimé chez Ollendorff, en un fort volume de 444 pages, à trois francs cinquante, intitulé Mes Cahiers Rouges au temps de la Commune, une très grande partie de la substance des sept premiers cahiers rouges.
 
 Voici le sommaire du volume:
 
-temps de la Commune;
+MAXIME VUILLAUME. — Mes Cahiers Rouges au temps de la Commune;
+
 Une Journée à la Cour martiale du Luxembourg;
-Un peu de vérité sur la mort des Otages;
-L'Archevêque (Mercredi 24 Mai); Le Fusillé du Pont-
-Neuf (Mercredi 24 Mai); Les Dominicains (Jeudi
-Mai); l'Homme du Mexique (Vendredi 26 Mai); La
-Quand nous faisions le « Père Duchêne
-La République ou la Mort; Nos après-midi; Quelques
-amis; Le Bataillon du Père Duchêne; Derniers Jours;
 
-Par la Ville Révoltée;
-Chez Glaser; L'Entrée des Prussiens; La Colonne; A
-l'Hôtel-Dieu; A la Justice; Protot et Me Rousse; Voltaire et Rousseau; Au Club Séverin; Café d'Orsay;
-Concert aux Tuileries; La Pièce de la Commune;
-Pourquoi Delescluze marcha-t-il à la mort?; Matin de
-Bataille ; La Rue Rouge ;
-Au large !
-En pleine terreur ; Premières péripéties ; Arrestation ;
-Mon oncle le Maréchal; Hors Frontière; Genève;
-Ceux de l'Exil;
-Mon ami le Colonel; le Père Gaillard; Dimanche à la
-frontière; Protot; Oiseaux de passage; Razoua;
-Eugène Vermersch ;
-Après ;
-Le citoyen Privé; Rang; Dombrowski; Le Mur; A Bré-
-vannes.
+Un peu de vérité sur la mort des Otages;  
+L'Archevêque (Mercredi 24 Mai); Le Fusillé du Pont-Neuf (Mercredi 24 Mai); Les Dominicains (Jeudi 25 Mai); l'Homme du Mexique (Vendredi 26 Mai); La Rue Haxo (Vendredi 26 Mai);
 
-Ce volume est en vente à la librairie des cahiers.
-drames. — 13.
+Quand nous faisions le « Père Duchêne »;  
+La République ou la Mort; Nos après-midi; Quelques amis; Le Bataillon du Père Duchêne; Derniers Jours;
+
+Par la Ville Révoltée;  
+Chez Glaser; L'Entrée des Prussiens; La Colonne; A l'Hôtel-Dieu; A la Justice; Protot et Me Rousse; Voltaire et Rousseau; Au Club Séverin; Café d'Orsay; Concert aux Tuileries; La Pièce de la Commune; Pourquoi Delescluze marcha-t-il à la mort?; Matin de Bataille; La Rue Rouge;
+
+Au large!;  
+En pleine terreur; Premières péripéties; Arrestation; Mon oncle le Marchef; Hors Frontière; Genève;
+
+Ceux de l'Exil;  
+Mon ami le Colonel; le Père Gaillard; Dimanche à la frontière; Protot; Oiseaux de passage; Razoua; Eugène Vermersch;
+
+Après;  
+Le citoyen Privé; Ranc; Dombrowski; Le Mur; A Brévannes.
+
+Ce volume est en vente à la librairie des cahiers.  
