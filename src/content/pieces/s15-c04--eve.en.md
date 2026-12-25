@@ -6,6 +6,7 @@ title: Eve
 author: charles-peguy
 isAvertissement: false
 translationDate: "2026-12-24"
+readerNote: "This translation is provisional. Some quatrains and lines are machine drafts, awaiting the translator's own version."
 translationNotes: >-
   Translated by Wilson Pruitt; ingested 2026-08-24 from the Wroot Press 
   edition text, with his corrections of 2026-09-04. PROVISIONAL: 32 of the

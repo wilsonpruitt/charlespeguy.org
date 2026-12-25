@@ -61,6 +61,7 @@ const pieces = defineCollection({
     ocrSource: z.string().optional(),
     translationDate: z.string().optional(),
     translationNotes: z.string().optional(),
+    readerNote: z.string().optional(),   // shown to readers under the title
     wordCount: z.number().int().optional(),
   }),
 });

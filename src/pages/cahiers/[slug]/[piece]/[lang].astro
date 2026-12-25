@@ -64,6 +64,7 @@ const otherLangLabel = isFr ? 'Read in English' : 'Lire en français';
           <a href={`/cahiers/${d.cahier.id}/${d.pieceSlug}/${otherLang}`}>{otherLangLabel} →</a>
         </p>
       )}
+      {d.readerNote && <p class="piece-reader-note">{d.readerNote}</p>}
     </header>
 
     <div class="piece-body">
@@ -122,6 +123,7 @@ const otherLangLabel = isFr ? 'Read in English' : 'Lire en français';
   }
 
   /* Body — reading column. Markdown content. */
+  .piece-reader-note { max-width: 32rem; margin: 1.5rem auto 0; font-size: 0.9rem; font-style: italic; color: var(--ink-muted); }
   .piece-body { font-size: 1.08rem; line-height: 1.7; }
   .piece-body :global(p) { margin: 0 0 1.1em; text-indent: 0; }
   .piece-body :global(p + p) { text-indent: 1.5em; }
