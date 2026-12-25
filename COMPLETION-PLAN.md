@@ -82,6 +82,10 @@ No translation has run since v2. `translate-batch.ts` is not built.
      **Second free pass 2026-12-25** (`scripts/unsettled.py`, `settle_french.py --apply`, dictionary = macOS French spell checker): 2,607 more changes in 151 pieces
      (1,076 of them hyphens lost when lines were joined: euxmêmes, WaldeckRousseau). Most of the "17.8k wrong" were correct rare words, names or punctuation.
      Really left: ~6,500 garbled spots on ~4,070 pages in 158 pieces, + ~2,100 unknown names/capitals. Those need the page images (costs money: test, price, ask).
+     **Page-image test 2026-12-25** (40 pages, 59 spots, $1.26 of a $2 cap; `scripts/spots_sample.py`, `read-spots.mjs`, output `raw/spots-test/`): use Opus 5.6 at low effort.
+     On 7 pages checked by eye it was right on 14 of 15 spots (the 15th was on another page and it said so); Sonnet dropped words at line ends. $0.0206/page live, half that in a batch:
+     3,927 pages = ~$81 live, ~$40 batch. ⬜ Wilson's OK. Before applying: an answer longer than our text may repeat words we already have beside it, so check the neighbours;
+     skip answers marked unsure; spots at a page edge may be on the page before or after.
      It cannot help text restored from archive.org (one reading only).
 
 **Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →
