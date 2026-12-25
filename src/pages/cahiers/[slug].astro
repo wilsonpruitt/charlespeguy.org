@@ -125,7 +125,7 @@ const validWorks = works.filter(Boolean);
       <h2 class="colophon-head">Colophon</h2>
       <dl class="colophon-list">
         {d.bonATirer && (<>
-          <dt>Bon à tirer</dt>
+          <dt>{d.dateKind === 'cover' ? 'Cover date' : d.dateKind === 'finished' ? 'Printing finished' : 'Bon à tirer'}</dt>
           <dd>{d.bonATirer}</dd>
         </>)}
         {d.pageCount && (<>

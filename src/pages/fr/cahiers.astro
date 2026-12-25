@@ -7,7 +7,6 @@ let cahiers: Awaited<ReturnType<typeof getCollection<'cahiers'>>> = [];
 try {
   cahiers = await getCollection('cahiers');
   cahiers.sort((a, b) => {
-    if (a.data.bonATirer && b.data.bonATirer) return a.data.bonATirer.localeCompare(b.data.bonATirer);
     if (a.data.series !== b.data.series) return a.data.series - b.data.series;
     return a.data.issue - b.data.issue;
   });

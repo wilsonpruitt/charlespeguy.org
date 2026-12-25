@@ -19,7 +19,10 @@ const cahiers = defineCollection({
     label: z.string(),                 // 'IX-14' (catalog label)
     titleFr: z.string(),               // 'Quatorzième cahier de la neuvième série'
 
+    // Date read from the cahier itself (or Péguy's own catalogue). Blank when the scans give none.
     bonATirer: z.string().optional(),
+    // What that date is when it is not the bon à tirer: the date on the cover, or the 'fini d'imprimer'.
+    dateKind: z.enum(['cover', 'finished']).optional(),
     pageCount: z.number().int().optional(),
     printRun: z.number().int().optional(),
     whatmanCount: z.number().int().optional(),
